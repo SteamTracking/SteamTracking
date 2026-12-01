@@ -2849,6 +2849,44 @@ function ShowCompletedProcesses( strReferenceCode )
 }
 
 // support report side panel on a ticket
+// for the tabbed assistants (store page and build review); framed pages load the first time their tab is opened, not with the ticket
+function ShowAssistantTab( element, index )
+{
+	var parent = $J( element ).closest( '.requesttype_assistant' );
+	parent.find( '.storepagereview_tabs .store_section_tab' ).each( function( iTab ) {
+		$J( this ).toggleClass( 'store_section_tab_selected', iTab == index );
+	});
+	parent.find( '.storepagereview_tab_data' ).each( function( iContents ) {
+		$J( this ).toggle( iContents == index );
+	});
+	parent.find( '.storepagereview_tab_data' ).eq( index ).find( 'iframe[data-src]' ).each( function() {
+		this.src = this.dataset.src;
+		this.removeAttribute( 'data-src' );
+	});
+	return false;
+}
+
+// a localized store page text's language links swap in that language's version
+function StorePageReview_ShowLanguage( element )
+{
+	var container = $J( element ).closest( '.storepagereview_localizedtext' );
+	var version = container.children( 'template' ).filter( function() { return this.dataset.language === element.dataset.language; } );
+	container.children( '.storepagereview_localizedshown' ).html( version.html() );
+	ReportPanel.ShowSavedFlags();
+	return false;
+}
+
+// the framed content survey export sends its height, so the frame fits it instead of scrolling
+window.addEventListener( 'message', function( event ) {
+	if ( event.origin !== new URL( "https:\/\/partner.steamgames.com\/", window.location.href ).origin || !event.data || !event.data.nSurveyExportHeight )
+		return;
+
+	$J( 'iframe.storepagereview_surveyexport' ).each( function() {
+		if ( this.contentWindow === event.source )
+			this.style.height = event.data.nSurveyExportHeight + 'px';
+	});
+});
+
 function InitReportPanel( strReferenceCode, strAssetBaseURL )
 {
 	ReportPanel.strReferenceCode = strReferenceCode;

@@ -2497,6 +2497,7 @@ https://help.steampowered.com/wizard/ScamUserSearch/
 https://img.youtube.com/vi/${}/0.jpg
 https://instagram.com/dota2
 https://login.steampowered.com/jwt/ajaxrefresh
+https://partner.steamgames.com/
 https://partner.steamgames.com//apps/landing/${appid}
 https://partner.steamgames.com/actions/setlanguage/
 https://partner.steamgames.com/actions/waitforedits

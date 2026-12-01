@@ -532,6 +532,68 @@ td {
 	height: 100%;
 }
 
+/* [button] - mirrors BaseUI Button (Size-2, Variant-basic) */
+.documentation_bbcode a.bb_button {
+	display: inline-flex;
+	flex-direction: row;
+	justify-content: center;
+	align-items: center;
+	text-align: center;
+	box-sizing: border-box;
+	vertical-align: middle;
+
+	height: 36px;
+	min-height: 36px;
+	padding: 0 16px;
+	margin: 4px 0;
+	border: none;
+	border-radius: 2px;
+	outline: none;
+
+	font-size: 13px;
+	line-height: 17px;
+	letter-spacing: 0;
+			font-family: "Motiva Sans", Sans-serif;
+		font-weight: normal; /* normal */
+
+			color: #fff;
+	text-decoration: none;
+
+	user-select: none;
+	cursor: pointer;
+	background: var(--bb-button-background);
+
+	transition-property: opacity, background, color, box-shadow;
+	transition-duration: .2s;
+	transition-timing-function: ease-out;
+}
+
+.documentation_bbcode a.bb_button:hover {
+	background: var(--bb-button-hover-background, var(--bb-button-background));
+	color: #fff;
+	text-decoration: none;
+}
+
+.documentation_bbcode a.bb_button:focus-visible {
+	outline: 2px solid white;
+	outline-offset: -2px;
+}
+
+.documentation_bbcode a.bb_button_grey {
+	--bb-button-background: #3d4450;
+	--bb-button-hover-background: #67707b;
+}
+
+.documentation_bbcode a.bb_button_blue {
+	--bb-button-background: #1A9FFF;
+	--bb-button-hover-background: #56abff;
+}
+
+.documentation_bbcode a.bb_button_green {
+	--bb-button-background: #80A006;
+	--bb-button-hover-background: #A5CB00;
+}
+
 h2.editorOnly {
 	color: #ca5029;
 }

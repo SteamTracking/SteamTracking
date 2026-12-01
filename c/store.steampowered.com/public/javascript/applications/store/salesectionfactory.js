@@ -5620,517 +5620,6 @@ function _(_) {
   }
   return _;
 }
-function _(_) {
-  for (let _ of _.facetValues)
-    if (_.bEnabled && _.facetValue.filter != null) {
-      for (let _ of _.facetValue.filter.clauses)
-        for (let _ of _.or_tags) if (_.startsWith(`[Opt]`)) return !0;
-    }
-  return !1;
-}
-function _(_, _, _, _, _, _) {
-  let _ = {
-    m_facets: [],
-    m_nFilteredCapsuleCount: void 0,
-    m_facetCounts: void 0,
-    m_mapMultiFacetCounts: void 0,
-    m_bUnboundedScope: _,
-    m_facetSortKey: _,
-    m_language: _,
-    m_bHasHideIgnoredItemsFacetValue: !1,
-    m_strQuery: ``,
-    m_strURLParam: void 0,
-    m_strFacetDefinitionHash: ``,
-    m_nSelectedOptions: 0,
-    m_userPreferences: new Set(),
-    m_viewer: _,
-    m_rgPriceStops: _,
-    m_prunedFacets: [],
-    m_sortedFacets: [],
-    m_setCapsulesRemovedByUserPreferenceFilters: void 0,
-    m_nSolrMatchCount: 0,
-    BHasHideIgnoredItemsFacetValue() {
-      return this.m_bHasHideIgnoredItemsFacetValue;
-    },
-    GetFacets() {
-      return this.m_facets;
-    },
-    GetQuery() {
-      return this.m_strQuery;
-    },
-    GetURLParam() {
-      return this.m_strURLParam;
-    },
-    GetFacetDefinitionHash() {
-      return this.m_strFacetDefinitionHash;
-    },
-    GetSelectedOptionsCount() {
-      return this.m_nSelectedOptions;
-    },
-    BIsUserPreferenceEnabled(_) {
-      return this.m_userPreferences.has(_);
-    },
-    BIsAnyUserPreferenceEnabled() {
-      return this.m_userPreferences.size > 0;
-    },
-    GetSortedFacets() {
-      return this.m_sortedFacets;
-    },
-    GetMatchCount() {
-      return this.m_nFilteredCapsuleCount;
-    },
-    GetPriceStops() {
-      return this.m_rgPriceStops;
-    },
-    SetPriceStops(_) {
-      this.m_rgPriceStops = _;
-    },
-    SetViewer(_) {
-      ((this.m_viewer = _), this.PruneFacets());
-    },
-    SetCapsulesRemovedByUserPreferenceFilters(_) {
-      this.m_setCapsulesRemovedByUserPreferenceFilters = _;
-    },
-    Reset() {
-      (this.m_facets.forEach((_) => {
-        _.facetValues.forEach((_) => {
-          _.bEnabled = !!_.facetValue.bEnabledByDefault;
-        });
-      }),
-        this.UpdateFilter());
-    },
-    SetFromURLParam(_) {
-      _ !== this.m_strURLParam &&
-        (this.m_facets.forEach((_) => {
-          _.facetValues.forEach((_) => {
-            _.bEnabled = !!_.facetValue.bEnabledByDefault;
-          });
-        }),
-        (_?.split(`,`) || []).forEach((_) => {
-          let _ = _.split(`:`),
-            _ = Number(_[0]);
-          _[1].split(`|`).forEach((_) => {
-            if (_.includes(`_`)) {
-              let _ = _.split(`_`);
-              ((this.m_facets[_].facetValues[Number(_[0])].bEnabled = !0),
-                (this.m_facets[_].facetValues[Number(_[0])].nPriceStopIndex =
-                  Number(_[1])));
-            } else
-              this.m_facets[_].facetValues[Number(_)].bEnabled =
-                !this.m_facets[_].facetValues[Number(_)].facetValue
-                  .bEnabledByDefault;
-          });
-        }),
-        this.UpdateFilter());
-    },
-    SetFacetCounts(_) {
-      let _ = new Map();
-      if (_) for (let _ of Object.keys(_)) _.set(Number(_), Number(_[_]));
-      this.m_facetCounts = _;
-    },
-    SetMultiFacetCounts(_) {
-      let _ = new Map();
-      if (_)
-        for (let _ of Object.keys(_)) {
-          let _ = _[_],
-            _ = new Map();
-          if (_ === `discounted`) {
-            let _ = 0;
-            for (let _ of Object.keys(_)) _ += Number(_[_]);
-            _.set(`true`, _);
-          } else for (let _ of Object.keys(_)) _.set(_, Number(_[_]));
-          _.set(_, _);
-        }
-      this.m_mapMultiFacetCounts = _;
-    },
-    SetSolrMatchCount(_) {
-      this.m_nSolrMatchCount = _;
-    },
-    SetFacetValueSearchString(_, _, _) {
-      for (let _ of this.m_facets)
-        for (let _ of _.facetValues) _.bHiddenBySearch = !1;
-      if (!_) return;
-      let _ = _.toLocaleLowerCase().trim();
-      if (_.length !== 0)
-        for (let _ of this.m_facets)
-          for (let _ of _.facetValues)
-            (_(_.facetValue, _, _)?.toLocaleLowerCase().trim() || ``).includes(
-              _,
-            ) || (_.bHiddenBySearch = !0);
-    },
-    UpdateFilter() {
-      (this.UpdateQuery(),
-        this.UpdateURLParam(),
-        this.UpdateSelectedOptionsCount(),
-        this.UpdateUserPreferenceFilters());
-    },
-    UpdateFacetDefinitionHash(_) {
-      this.m_strFacetDefinitionHash = String(_(_(_)));
-    },
-    UpdateQuery() {
-      let _ = {
-        type: _.k_EStoreFilterClauseTypeAnd,
-        rgSubexpressions: [],
-      };
-      this.m_facets.forEach((_) => {
-        if (_(_)) return;
-        let _ = {
-          type: _.facet.logical_and
-            ? _.k_EStoreFilterClauseTypeAnd
-            : _.k_EStoreFilterClauseTypeOr,
-          rgSubexpressions: [],
-        };
-        (_.facetValues.forEach((_) => {
-          let _ = _.facetValue.rgStoreTagFilter;
-          if (_.bEnabled && _) {
-            if (_.facetValue.type === _.k_EUserPreference) return;
-            let _ = {
-              ..._,
-            };
-            if (_.facetValue.type === _.k_EPrice) {
-              let _ = this.m_rgPriceStops,
-                _ = _.nPriceStopIndex;
-              _.value =
-                _.length > 0 && _ != null && _ != -1 ? _[_].price : void 0;
-            }
-            (_.facetValue.type !== _.k_EPrice ||
-              this.m_rgPriceStops.length > 0) &&
-              _.rgSubexpressions.push(_);
-          }
-        }),
-          _.rgSubexpressions.length !== 0 && _.rgSubexpressions.push(_));
-      });
-      let _ = _(_);
-      this.m_strQuery = _ ? JSON.stringify(_) : ``;
-    },
-    UpdateURLParam() {
-      let _ = [];
-      (this.m_facets.forEach((_, _) => {
-        let _ = [];
-        if (
-          (_.facetValues.forEach((_, _) => {
-            _.bEnabled !== !!_.facetValue.bEnabledByDefault &&
-              (_.facetValue.type === _.k_EPrice
-                ? _.push(_ + `_` + _.nPriceStopIndex)
-                : _.push(_.toString()));
-          }),
-          _.length === 0)
-        )
-          return;
-        let _ = _.join(`|`);
-        _.push(_ + `:` + _);
-      }),
-        (this.m_strURLParam = _.length > 0 ? _.join(`,`) : void 0));
-    },
-    UpdateSelectedOptionsCount() {
-      ((this.m_nSelectedOptions = 0),
-        this.m_facets.forEach((_) => {
-          _.facetValues.forEach((_) => {
-            _.bEnabled !== !!_.facetValue.bEnabledByDefault &&
-              ++this.m_nSelectedOptions;
-          });
-        }));
-    },
-    UpdateUserPreferenceFilters() {
-      ((this.m_userPreferences = new Set()),
-        this.m_facets.forEach((_) => {
-          _.facetValues.forEach((_) => {
-            _.facetValue.type === _.k_EUserPreference &&
-              _.bEnabled &&
-              this.m_userPreferences.add(_.facetValue.userPreference);
-          });
-        }));
-    },
-    PruneFacets() {
-      ((this.m_prunedFacets = []),
-        this.m_facets.forEach((_) => {
-          (_.facetValues.forEach((_) => {
-            ((_.bDeactivated = !1), (_.nMatchingFilteredCapsules = void 0));
-          }),
-            this.m_prunedFacets.push({
-              facet: _,
-              facetValues: _.facetValues,
-            }));
-        }),
-        this.PruneFacetsForCurrentUser());
-    },
-    PruneFacetsForCurrentUser() {
-      let _ = this.m_viewer;
-      (this.m_prunedFacets.forEach((_) => {
-        _.facetValues = _.facetValues.filter((_) =>
-          _.facetValue.type === _.k_EContentDescriptor
-            ? !_ ||
-              !_.setExcludedContentDescriptors.has(
-                _.facetValue.contentDescriptor,
-              )
-            : _.facetValue.type === _.k_ELanguage
-              ? !_ || _.facetValue.language === 0
-                ? !0
-                : _.setSecondaryLanguages.size === 0 && _.ePrimaryLanguage === 0
-                  ? !1
-                  : _.ePrimaryLanguage === _.facetValue.language ||
-                    (_.facetValue.language != null &&
-                      _.setSecondaryLanguages.has(_.facetValue.language))
-              : _.facetValue.type !== _.k_EUserPreference || !!_?.bSignedIn,
-        );
-      }),
-        (this.m_prunedFacets = this.m_prunedFacets.filter(
-          (_) => _.facetValues.length > 0,
-        )));
-    },
-    UpdateMatchingFilteredCapsuleCounts() {
-      this.m_prunedFacets.forEach((_) => {
-        _.facetValues.forEach((_) => {
-          _.nMatchingFilteredCapsules = this.GetMatchCountForFacetValue(_);
-        });
-      });
-    },
-    GetMatchCountForFacetValue(_) {
-      let _ = this.m_mapMultiFacetCounts,
-        _ = this.m_facetCounts;
-      if (_) {
-        let _ = this.CollapseFilter(_.facetValue.rgStoreTagFilter ?? void 0);
-        switch (_.facetValue.type) {
-          case _.k_ESaleTagFilter:
-          case void 0:
-            if (
-              _?.type === _.k_EStoreFilterClauseTypeStoreTag &&
-              _.facetValue.nAtomicStoreTagID
-            )
-              return _.get(`tagidset`)?.get(
-                _.facetValue.nAtomicStoreTagID.toString(),
-              );
-            if (_?.type === _.k_EStoreFilterClauseTypeFeatureTag)
-              switch (_.value) {
-                case `windows`:
-                  return _.get(`platform_win`)?.get(`true`);
-                case `linux`:
-                  return _.get(`platform_linux`)?.get(`true`);
-                case `mac`:
-                  return _.get(`platform_mac`)?.get(`true`);
-                case `vr`:
-                  return _.get(`vrsupport`)?.get(`402`);
-                case `vr only`:
-                  return _.get(`vrsupport`)?.get(`401`);
-                case `full controller`:
-                  return _.get(`category`)?.get(`28`);
-                case `any controller`:
-                  return (
-                    _.get(`category`)?.get(`28`) || _.get(`category`)?.get(`18`)
-                  );
-                case `remote play`:
-                  return Math.max(
-                    _.get(`category`)?.get(`41`) ?? 0,
-                    _.get(`category`)?.get(`42`) ?? 0,
-                    _.get(`category`)?.get(`43`) ?? 0,
-                    _.get(`category`)?.get(`44`) ?? 0,
-                  );
-                case `remote play together`:
-                  return _.get(`category`)?.get(`44`);
-                case `free`:
-                  return _.get(`genre`)?.get(`37`);
-                case `discounted`:
-                  return _.get(`discounted`)?.get(`true`);
-                case `coop`:
-                  return _.get(`category`)?.get(`9`);
-                case `hdr`:
-                  return _.get(`category`)?.get(`61`);
-              }
-            break;
-          case _.k_EAppType: {
-            let _ = _.facetValue.appType;
-            return (
-              !_ &&
-                _?.type == _.k_EStoreFilterClauseTypeAppType &&
-                typeof _.value == `string` &&
-                _.value.length &&
-                (_ = _.value),
-              _ == null ? void 0 : _.get(`type`)?.get(_)
-            );
-          }
-          case _.k_ELanguage: {
-            let _ = _(_.facetValue.language);
-            return _.get(`supportedlang_` + _)?.get(`true`);
-          }
-          case _.k_EContentDescriptor:
-            return _.get(`descids`)?.get(
-              _.facetValue.contentDescriptor.toString(),
-            );
-        }
-      } else if (_) return _.get(_.facetValue.nAtomicStoreTagID);
-    },
-    CollapseFilter(_) {
-      if (!_) return _;
-      let _ = _;
-      for (
-        ;
-        (_.type == _.k_EStoreFilterClauseTypeOr ||
-          _.type == _.k_EStoreFilterClauseTypeAnd) &&
-        _.rgSubexpressions?.length == 1;
-      )
-        _ = _.rgSubexpressions[0];
-      return _;
-    },
-    DeactivateFacetValues() {
-      (this.m_prunedFacets.forEach((_) => {
-        _.facetValues.forEach((_) => {
-          _.bDeactivated = !1;
-        });
-      }),
-        this.m_prunedFacets.forEach((_) => {
-          let _ = _(_.facet.facet);
-          _.facetValues.forEach((_) => {
-            let _ = _.nMatchingFilteredCapsules;
-            _.bDeactivated =
-              !_.bEnabled &&
-              !_ &&
-              _ === 0 &&
-              _.facetValue.type !== _.k_EUserPreference;
-          });
-        }));
-    },
-    SortFacets() {
-      (this.UpdateMatchingFilteredCapsuleCounts(),
-        this.DeactivateFacetValues(),
-        (this.m_sortedFacets = []),
-        this.m_prunedFacets.forEach((_) => {
-          let _ = _.facetValues.slice();
-          (_.sort((_, _) => {
-            if (
-              _.facetValue.type === _.k_EPrice &&
-              _.facetValue.type !== _.k_EPrice
-            )
-              return 1;
-            if (
-              _.facetValue.type !== _.k_EPrice &&
-              _.facetValue.type == _.k_EPrice
-            )
-              return -1;
-            if (_.bEnabled !== _.bEnabled) return _.bEnabled ? 1 : -1;
-            if (_.bDeactivated !== _.bDeactivated)
-              return _.bDeactivated ? 1 : -1;
-            if (!_.bEnabled && !_.bDeactivated) {
-              if (
-                _.facetValue.type === _.k_ELanguage &&
-                _.facetValue.type === _.k_ELanguage
-              )
-                return _.facetValue.language === this.m_viewer?.ePrimaryLanguage
-                  ? 1
-                  : -1;
-              let _ = _.nMatchingFilteredCapsules || 0,
-                _ = _.nMatchingFilteredCapsules || 0;
-              if (
-                this.m_facetSortKey === _.k_ESortFacetsByMatchCount &&
-                _ !== _
-              )
-                return _ - _;
-            }
-            if (this.m_facetSortKey === _.k_ESortFacetsByName) {
-              let _ =
-                  _.GetWithFallback(_.facetValue.name, this.m_language) || ``,
-                _ = _.GetWithFallback(_.facetValue.name, this.m_language) || ``;
-              return _.localeCompare(_);
-            }
-            return 0;
-          }),
-            this.m_sortedFacets.push({
-              ..._,
-              facetValues: _,
-            }));
-        }));
-    },
-    UpdateMatchCount(_, _) {
-      (_
-        ? ((this.m_nFilteredCapsuleCount = this.m_nSolrMatchCount),
-          (this.m_nFilteredCapsuleCount -=
-            this.m_setCapsulesRemovedByUserPreferenceFilters?.size || 0))
-        : (this.m_nFilteredCapsuleCount = _),
-        this.SortFacets());
-    },
-  };
-  return (
-    _(_),
-    _.forEach((_) => {
-      let _ = [];
-      (_.facetValues.forEach((_) => {
-        _.push({
-          facetValue: _,
-          bEnabled: !!_.bEnabledByDefault,
-          nPriceStopIndex: _.length > 0 ? _.length - 1 : void 0,
-          bDeactivated: !1,
-          nMatchingFilteredCapsules: void 0,
-          bHiddenBySearch: !1,
-        });
-      }),
-        _.m_facets.push({
-          facet: _,
-          facetValues: _,
-          matchingCapsules: null,
-          matchingCapsulesInOtherFacets: null,
-        }));
-    }),
-    _.PruneFacets(),
-    _.UpdateFacetDefinitionHash(_),
-    _.UpdateFilter(),
-    (_.m_bHasHideIgnoredItemsFacetValue = _.some((_) =>
-      _.facetValues.some(
-        (_) =>
-          _.type === _.k_EUserPreference &&
-          _.userPreference === _.k_EHideIgnoredItems,
-      ),
-    )),
-    _.SortFacets(),
-    _
-  );
-}
-function _(_) {
-  return `facets` + _.unique_id;
-}
-function _(_) {
-  let _ = {
-    offset: null,
-  };
-  return (
-    _.GetSaleSections()
-      .filter((_) => _?.enable_faceted_browsing)
-      .forEach((_) => {
-        _[_(_)] = null;
-      }),
-    _
-  );
-}
-function _(_, _) {
-  return _.featured_app_tagid
-    ? {
-        tagid: _.featured_app_tagid,
-      }
-    : {
-        rgAppIDs: _.capsules
-          .filter((_) => _.type != `sub` && _.type != `bundle`)
-          .map((_) => _._),
-      };
-}
-function _(_, _, _, _, _, _) {
-  let _ = _(
-    _.facets ?? [],
-    _.facet_sort_order || _.k_ESortFacetsByMatchCount,
-    _,
-    _(_, _),
-    _,
-    _,
-  );
-  return (_ && _(_, _), _);
-}
-function _(_, _) {
-  try {
-    _.SetFromURLParam(_);
-  } catch (_) {
-    (console.log(
-      `Ignoring facet selection "${_}" that does not fit the section -- ${_}`,
-    ),
-      _.SetFromURLParam(void 0));
-  }
-}
 function _(_, _) {
   return `[` + _ + `] ` + _;
 }
@@ -6140,6 +5629,108 @@ function _(_) {
 }
 function _(_) {
   return _.replace(/^\[(.+)\]/, ``).trim();
+}
+function _(_, _, _) {
+  let _ = {
+    type: _.k_EStoreFilterClauseTypeAnd,
+    rgSubexpressions: [],
+  };
+  for (let _ of _.clauses) {
+    let _ = [];
+    for (let _ of _.or_tags) {
+      let _ = _(_),
+        _ = _(_).toLocaleLowerCase();
+      if (_ === `Store`) {
+        let _ = _.get(_);
+        if (_ === void 0)
+          throw Error(
+            `No matching categorized store tag found for sale tag: ` + _,
+          );
+        _.push({
+          type: _.k_EStoreFilterClauseTypeStoreTag,
+          value: _,
+        });
+      } else if (_ === `Feature`) {
+        let _ = {
+          "violence or gore": 2,
+          "nudity or sexual content": 1,
+          "gratuitous/frequent nudity or sexual content": 4,
+          "adult only sexual content": 3,
+        }[_];
+        _ === void 0
+          ? _.push({
+              type: _.k_EStoreFilterClauseTypeFeatureTag,
+              value: _ === `gamepad preferred` ? `gamepad recommended` : _,
+            })
+          : _.push({
+              type: _.k_EStoreFilterClauseTypeContentDescriptor,
+              value: _,
+            });
+      } else if (_ === `AppType`)
+        _.push({
+          type: _.k_EStoreFilterClauseTypeAppType,
+          value: _,
+        });
+      else if (_ === `Auto`) {
+        let _ = _?.get(_);
+        if (!_) {
+          console.error(`Could not find auto tag: ` + _);
+          continue;
+        }
+        let _ = _(_, _, _);
+        _ && _.push(_);
+      } else console.warn(`Sale tag not implemented for faceting: ` + _);
+    }
+    if (_.length === 0) return null;
+    _.rgSubexpressions.push({
+      type: _.k_EStoreFilterClauseTypeOr,
+      bNegated: _.type === `Must not have`,
+      rgSubexpressions: _,
+    });
+  }
+  return _.rgSubexpressions.length === 0 ? null : _(_);
+}
+function _(_) {
+  if (_.appType) return _.appType;
+  for (let _ of _.filter?.clauses ?? []) {
+    let _ = _.or_tags.find((_) => _(_) === `AppType`);
+    if (_) return _(_).toLocaleLowerCase();
+  }
+}
+function _(_, _, _) {
+  switch (_.type) {
+    case _.k_ELanguage:
+      return _.language === void 0
+        ? null
+        : {
+            type: _.k_EStoreFilterClauseTypeLanguage,
+            value: _(_.language),
+          };
+    case _.k_EContentDescriptor:
+      return _.contentDescriptor === void 0
+        ? null
+        : {
+            type: _.k_EStoreFilterClauseTypeContentDescriptor,
+            value: _.contentDescriptor,
+          };
+    case _.k_EUserPreference:
+      return null;
+    case _.k_EPrice:
+      return {
+        type: _.k_EStoreFilterClauseTypePrice,
+      };
+    case _.k_EAppType: {
+      let _ = _(_);
+      return _
+        ? {
+            type: _.k_EStoreFilterClauseTypeAppType,
+            value: _,
+          }
+        : null;
+    }
+    default:
+      return _.filter ? _(_.filter, _, _) : null;
+  }
 }
 function _() {
   return [`game`, `software`, `dlc`, `demo`, `music`, `video`, `hardware`];
@@ -6158,8 +5749,7 @@ function _(_) {
 }
 function _(_, _) {
   let _ = _(_);
-  if (
-    (_(_, _.mapTagNameForTagID),
+  (_(_, _.mapTagNameForTagID),
     _.bForceFeatureTagForFullController && _(_),
     _(_),
     _(_),
@@ -6168,9 +5758,10 @@ function _(_, _) {
     _(_),
     _(_),
     _(_),
-    _(_),
-    _.only_facets)
-  ) {
+    _(_));
+  for (let _ of _)
+    for (let _ of _.facetValues) _.rgStoreTagFilter ??= _(_, new Map(), null);
+  if (_.only_facets) {
     let _ = new Map(
         _.only_facets.map((_) => [
           _.loc_token,
@@ -6638,6 +6229,513 @@ function _(_) {
       },
     ],
   });
+}
+function _(_) {
+  for (let _ of _.facetValues)
+    if (_.bEnabled && _.facetValue.filter != null) {
+      for (let _ of _.facetValue.filter.clauses)
+        for (let _ of _.or_tags) if (_.startsWith(`[Opt]`)) return !0;
+    }
+  return !1;
+}
+function _(_, _, _, _, _, _) {
+  let _ = {
+    m_facets: [],
+    m_nFilteredCapsuleCount: void 0,
+    m_facetCounts: void 0,
+    m_mapMultiFacetCounts: void 0,
+    m_bUnboundedScope: _,
+    m_facetSortKey: _,
+    m_language: _,
+    m_bHasHideIgnoredItemsFacetValue: !1,
+    m_strQuery: ``,
+    m_strURLParam: void 0,
+    m_strFacetDefinitionHash: ``,
+    m_nSelectedOptions: 0,
+    m_userPreferences: new Set(),
+    m_viewer: _,
+    m_rgPriceStops: _,
+    m_prunedFacets: [],
+    m_sortedFacets: [],
+    m_setCapsulesRemovedByUserPreferenceFilters: void 0,
+    m_nSolrMatchCount: 0,
+    BHasHideIgnoredItemsFacetValue() {
+      return this.m_bHasHideIgnoredItemsFacetValue;
+    },
+    GetFacets() {
+      return this.m_facets;
+    },
+    GetQuery() {
+      return this.m_strQuery;
+    },
+    GetURLParam() {
+      return this.m_strURLParam;
+    },
+    GetFacetDefinitionHash() {
+      return this.m_strFacetDefinitionHash;
+    },
+    GetSelectedOptionsCount() {
+      return this.m_nSelectedOptions;
+    },
+    BIsUserPreferenceEnabled(_) {
+      return this.m_userPreferences.has(_);
+    },
+    BIsAnyUserPreferenceEnabled() {
+      return this.m_userPreferences.size > 0;
+    },
+    GetSortedFacets() {
+      return this.m_sortedFacets;
+    },
+    GetMatchCount() {
+      return this.m_nFilteredCapsuleCount;
+    },
+    GetPriceStops() {
+      return this.m_rgPriceStops;
+    },
+    SetPriceStops(_) {
+      this.m_rgPriceStops = _;
+    },
+    SetViewer(_) {
+      ((this.m_viewer = _), this.PruneFacets());
+    },
+    SetCapsulesRemovedByUserPreferenceFilters(_) {
+      this.m_setCapsulesRemovedByUserPreferenceFilters = _;
+    },
+    Reset() {
+      (this.m_facets.forEach((_) => {
+        _.facetValues.forEach((_) => {
+          _.bEnabled = !!_.facetValue.bEnabledByDefault;
+        });
+      }),
+        this.UpdateFilter());
+    },
+    SetFromURLParam(_) {
+      _ !== this.m_strURLParam &&
+        (this.m_facets.forEach((_) => {
+          _.facetValues.forEach((_) => {
+            _.bEnabled = !!_.facetValue.bEnabledByDefault;
+          });
+        }),
+        (_?.split(`,`) || []).forEach((_) => {
+          let _ = _.split(`:`),
+            _ = Number(_[0]);
+          _[1].split(`|`).forEach((_) => {
+            if (_.includes(`_`)) {
+              let _ = _.split(`_`);
+              ((this.m_facets[_].facetValues[Number(_[0])].bEnabled = !0),
+                (this.m_facets[_].facetValues[Number(_[0])].nPriceStopIndex =
+                  Number(_[1])));
+            } else
+              this.m_facets[_].facetValues[Number(_)].bEnabled =
+                !this.m_facets[_].facetValues[Number(_)].facetValue
+                  .bEnabledByDefault;
+          });
+        }),
+        this.UpdateFilter());
+    },
+    SetFacetCounts(_) {
+      let _ = new Map();
+      if (_) for (let _ of Object.keys(_)) _.set(Number(_), Number(_[_]));
+      this.m_facetCounts = _;
+    },
+    SetMultiFacetCounts(_) {
+      let _ = new Map();
+      if (_)
+        for (let _ of Object.keys(_)) {
+          let _ = _[_],
+            _ = new Map();
+          if (_ === `discounted`) {
+            let _ = 0;
+            for (let _ of Object.keys(_)) _ += Number(_[_]);
+            _.set(`true`, _);
+          } else for (let _ of Object.keys(_)) _.set(_, Number(_[_]));
+          _.set(_, _);
+        }
+      this.m_mapMultiFacetCounts = _;
+    },
+    SetSolrMatchCount(_) {
+      this.m_nSolrMatchCount = _;
+    },
+    SetFacetValueSearchString(_, _, _) {
+      for (let _ of this.m_facets)
+        for (let _ of _.facetValues) _.bHiddenBySearch = !1;
+      if (!_) return;
+      let _ = _.toLocaleLowerCase().trim();
+      if (_.length !== 0)
+        for (let _ of this.m_facets)
+          for (let _ of _.facetValues)
+            (_(_.facetValue, _, _)?.toLocaleLowerCase().trim() || ``).includes(
+              _,
+            ) || (_.bHiddenBySearch = !0);
+    },
+    UpdateFilter() {
+      (this.UpdateQuery(),
+        this.UpdateURLParam(),
+        this.UpdateSelectedOptionsCount(),
+        this.UpdateUserPreferenceFilters());
+    },
+    UpdateFacetDefinitionHash(_) {
+      this.m_strFacetDefinitionHash = String(_(_(_)));
+    },
+    UpdateQuery() {
+      let _ = {
+        type: _.k_EStoreFilterClauseTypeAnd,
+        rgSubexpressions: [],
+      };
+      this.m_facets.forEach((_) => {
+        if (_(_)) return;
+        let _ = {
+          type: _.facet.logical_and
+            ? _.k_EStoreFilterClauseTypeAnd
+            : _.k_EStoreFilterClauseTypeOr,
+          rgSubexpressions: [],
+        };
+        (_.facetValues.forEach((_) => {
+          let _ =
+            _.facetValue.type === _.k_EAppType
+              ? _(_.facetValue, new Map(), null)
+              : _.facetValue.rgStoreTagFilter;
+          if (_.bEnabled && _) {
+            if (_.facetValue.type === _.k_EUserPreference) return;
+            let _ = {
+              ..._,
+            };
+            if (_.facetValue.type === _.k_EPrice) {
+              let _ = this.m_rgPriceStops,
+                _ = _.nPriceStopIndex;
+              _.value =
+                _.length > 0 && _ != null && _ != -1 ? _[_].price : void 0;
+            }
+            (_.facetValue.type !== _.k_EPrice ||
+              this.m_rgPriceStops.length > 0) &&
+              _.rgSubexpressions.push(_);
+          }
+        }),
+          _.rgSubexpressions.length !== 0 && _.rgSubexpressions.push(_));
+      });
+      let _ = _(_);
+      this.m_strQuery = _ ? JSON.stringify(_) : ``;
+    },
+    UpdateURLParam() {
+      let _ = [];
+      (this.m_facets.forEach((_, _) => {
+        let _ = [];
+        if (
+          (_.facetValues.forEach((_, _) => {
+            _.bEnabled !== !!_.facetValue.bEnabledByDefault &&
+              (_.facetValue.type === _.k_EPrice
+                ? _.push(_ + `_` + _.nPriceStopIndex)
+                : _.push(_.toString()));
+          }),
+          _.length === 0)
+        )
+          return;
+        let _ = _.join(`|`);
+        _.push(_ + `:` + _);
+      }),
+        (this.m_strURLParam = _.length > 0 ? _.join(`,`) : void 0));
+    },
+    UpdateSelectedOptionsCount() {
+      ((this.m_nSelectedOptions = 0),
+        this.m_facets.forEach((_) => {
+          _.facetValues.forEach((_) => {
+            _.bEnabled !== !!_.facetValue.bEnabledByDefault &&
+              ++this.m_nSelectedOptions;
+          });
+        }));
+    },
+    UpdateUserPreferenceFilters() {
+      ((this.m_userPreferences = new Set()),
+        this.m_facets.forEach((_) => {
+          _.facetValues.forEach((_) => {
+            _.facetValue.type === _.k_EUserPreference &&
+              _.bEnabled &&
+              this.m_userPreferences.add(_.facetValue.userPreference);
+          });
+        }));
+    },
+    PruneFacets() {
+      ((this.m_prunedFacets = []),
+        this.m_facets.forEach((_) => {
+          (_.facetValues.forEach((_) => {
+            ((_.bDeactivated = !1), (_.nMatchingFilteredCapsules = void 0));
+          }),
+            this.m_prunedFacets.push({
+              facet: _,
+              facetValues: _.facetValues,
+            }));
+        }),
+        this.PruneFacetsForCurrentUser());
+    },
+    PruneFacetsForCurrentUser() {
+      let _ = this.m_viewer;
+      (this.m_prunedFacets.forEach((_) => {
+        _.facetValues = _.facetValues.filter((_) =>
+          _.facetValue.type === _.k_EContentDescriptor
+            ? !_ ||
+              !_.setExcludedContentDescriptors.has(
+                _.facetValue.contentDescriptor,
+              )
+            : _.facetValue.type === _.k_ELanguage
+              ? !_ || _.facetValue.language === 0
+                ? !0
+                : _.setSecondaryLanguages.size === 0 && _.ePrimaryLanguage === 0
+                  ? !1
+                  : _.ePrimaryLanguage === _.facetValue.language ||
+                    (_.facetValue.language != null &&
+                      _.setSecondaryLanguages.has(_.facetValue.language))
+              : _.facetValue.type !== _.k_EUserPreference || !!_?.bSignedIn,
+        );
+      }),
+        (this.m_prunedFacets = this.m_prunedFacets.filter(
+          (_) => _.facetValues.length > 0,
+        )));
+    },
+    UpdateMatchingFilteredCapsuleCounts() {
+      this.m_prunedFacets.forEach((_) => {
+        _.facetValues.forEach((_) => {
+          _.nMatchingFilteredCapsules = this.GetMatchCountForFacetValue(_);
+        });
+      });
+    },
+    GetMatchCountForFacetValue(_) {
+      let _ = this.m_mapMultiFacetCounts,
+        _ = this.m_facetCounts;
+      if (_) {
+        let _ = this.CollapseFilter(_.facetValue.rgStoreTagFilter ?? void 0);
+        switch (_.facetValue.type) {
+          case _.k_ESaleTagFilter:
+          case void 0:
+            if (
+              _?.type === _.k_EStoreFilterClauseTypeStoreTag &&
+              _.facetValue.nAtomicStoreTagID
+            )
+              return _.get(`tagidset`)?.get(
+                _.facetValue.nAtomicStoreTagID.toString(),
+              );
+            if (_?.type === _.k_EStoreFilterClauseTypeFeatureTag)
+              switch (_.value) {
+                case `windows`:
+                  return _.get(`platform_win`)?.get(`true`);
+                case `linux`:
+                  return _.get(`platform_linux`)?.get(`true`);
+                case `mac`:
+                  return _.get(`platform_mac`)?.get(`true`);
+                case `vr`:
+                  return _.get(`vrsupport`)?.get(`402`);
+                case `vr only`:
+                  return _.get(`vrsupport`)?.get(`401`);
+                case `full controller`:
+                  return _.get(`category`)?.get(`28`);
+                case `any controller`:
+                  return (
+                    _.get(`category`)?.get(`28`) || _.get(`category`)?.get(`18`)
+                  );
+                case `remote play`:
+                  return Math.max(
+                    _.get(`category`)?.get(`41`) ?? 0,
+                    _.get(`category`)?.get(`42`) ?? 0,
+                    _.get(`category`)?.get(`43`) ?? 0,
+                    _.get(`category`)?.get(`44`) ?? 0,
+                  );
+                case `remote play together`:
+                  return _.get(`category`)?.get(`44`);
+                case `free`:
+                  return _.get(`genre`)?.get(`37`);
+                case `discounted`:
+                  return _.get(`discounted`)?.get(`true`);
+                case `coop`:
+                  return _.get(`category`)?.get(`9`);
+                case `hdr`:
+                  return _.get(`category`)?.get(`61`);
+              }
+            break;
+          case _.k_EAppType: {
+            let _ = _(_.facetValue);
+            return _ ? _.get(`type`)?.get(_) : void 0;
+          }
+          case _.k_ELanguage: {
+            let _ = _(_.facetValue.language);
+            return _.get(`supportedlang_` + _)?.get(`true`);
+          }
+          case _.k_EContentDescriptor:
+            return _.get(`descids`)?.get(
+              _.facetValue.contentDescriptor.toString(),
+            );
+        }
+      } else if (_) return _.get(_.facetValue.nAtomicStoreTagID);
+    },
+    CollapseFilter(_) {
+      if (!_) return _;
+      let _ = _;
+      for (
+        ;
+        (_.type == _.k_EStoreFilterClauseTypeOr ||
+          _.type == _.k_EStoreFilterClauseTypeAnd) &&
+        _.rgSubexpressions?.length == 1;
+      )
+        _ = _.rgSubexpressions[0];
+      return _;
+    },
+    DeactivateFacetValues() {
+      (this.m_prunedFacets.forEach((_) => {
+        _.facetValues.forEach((_) => {
+          _.bDeactivated = !1;
+        });
+      }),
+        this.m_prunedFacets.forEach((_) => {
+          let _ = _(_.facet.facet);
+          _.facetValues.forEach((_) => {
+            let _ = _.nMatchingFilteredCapsules;
+            _.bDeactivated =
+              !_.bEnabled &&
+              !_ &&
+              _ === 0 &&
+              _.facetValue.type !== _.k_EUserPreference;
+          });
+        }));
+    },
+    SortFacets() {
+      (this.UpdateMatchingFilteredCapsuleCounts(),
+        this.DeactivateFacetValues(),
+        (this.m_sortedFacets = []),
+        this.m_prunedFacets.forEach((_) => {
+          let _ = _.facetValues.slice();
+          (_.sort((_, _) => {
+            if (
+              _.facetValue.type === _.k_EPrice &&
+              _.facetValue.type !== _.k_EPrice
+            )
+              return 1;
+            if (
+              _.facetValue.type !== _.k_EPrice &&
+              _.facetValue.type == _.k_EPrice
+            )
+              return -1;
+            if (_.bEnabled !== _.bEnabled) return _.bEnabled ? 1 : -1;
+            if (_.bDeactivated !== _.bDeactivated)
+              return _.bDeactivated ? 1 : -1;
+            if (!_.bEnabled && !_.bDeactivated) {
+              if (
+                _.facetValue.type === _.k_ELanguage &&
+                _.facetValue.type === _.k_ELanguage
+              )
+                return _.facetValue.language === this.m_viewer?.ePrimaryLanguage
+                  ? 1
+                  : -1;
+              let _ = _.nMatchingFilteredCapsules || 0,
+                _ = _.nMatchingFilteredCapsules || 0;
+              if (
+                this.m_facetSortKey === _.k_ESortFacetsByMatchCount &&
+                _ !== _
+              )
+                return _ - _;
+            }
+            if (this.m_facetSortKey === _.k_ESortFacetsByName) {
+              let _ =
+                  _.GetWithFallback(_.facetValue.name, this.m_language) || ``,
+                _ = _.GetWithFallback(_.facetValue.name, this.m_language) || ``;
+              return _.localeCompare(_);
+            }
+            return 0;
+          }),
+            this.m_sortedFacets.push({
+              ..._,
+              facetValues: _,
+            }));
+        }));
+    },
+    UpdateMatchCount(_, _) {
+      (_
+        ? ((this.m_nFilteredCapsuleCount = this.m_nSolrMatchCount),
+          (this.m_nFilteredCapsuleCount -=
+            this.m_setCapsulesRemovedByUserPreferenceFilters?.size || 0))
+        : (this.m_nFilteredCapsuleCount = _),
+        this.SortFacets());
+    },
+  };
+  return (
+    _(_),
+    _.forEach((_) => {
+      let _ = [];
+      (_.facetValues.forEach((_) => {
+        _.push({
+          facetValue: _,
+          bEnabled: !!_.bEnabledByDefault,
+          nPriceStopIndex: _.length > 0 ? _.length - 1 : void 0,
+          bDeactivated: !1,
+          nMatchingFilteredCapsules: void 0,
+          bHiddenBySearch: !1,
+        });
+      }),
+        _.m_facets.push({
+          facet: _,
+          facetValues: _,
+          matchingCapsules: null,
+          matchingCapsulesInOtherFacets: null,
+        }));
+    }),
+    _.PruneFacets(),
+    _.UpdateFacetDefinitionHash(_),
+    _.UpdateFilter(),
+    (_.m_bHasHideIgnoredItemsFacetValue = _.some((_) =>
+      _.facetValues.some(
+        (_) =>
+          _.type === _.k_EUserPreference &&
+          _.userPreference === _.k_EHideIgnoredItems,
+      ),
+    )),
+    _.SortFacets(),
+    _
+  );
+}
+function _(_) {
+  return `facets` + _.unique_id;
+}
+function _(_) {
+  let _ = {
+    offset: null,
+  };
+  return (
+    _.GetSaleSections()
+      .filter((_) => _?.enable_faceted_browsing)
+      .forEach((_) => {
+        _[_(_)] = null;
+      }),
+    _
+  );
+}
+function _(_, _) {
+  return _.featured_app_tagid
+    ? {
+        tagid: _.featured_app_tagid,
+      }
+    : {
+        rgAppIDs: _.capsules
+          .filter((_) => _.type != `sub` && _.type != `bundle`)
+          .map((_) => _._),
+      };
+}
+function _(_, _, _, _, _, _) {
+  let _ = _(
+    _.facets ?? [],
+    _.facet_sort_order || _.k_ESortFacetsByMatchCount,
+    _,
+    _(_, _),
+    _,
+    _,
+  );
+  return (_ && _(_, _), _);
+}
+function _(_, _) {
+  try {
+    _.SetFromURLParam(_);
+  } catch (_) {
+    (console.log(
+      `Ignoring facet selection "${_}" that does not fit the section -- ${_}`,
+    ),
+      _.SetFromURLParam(void 0));
+  }
 }
 var _ = `d3elVPeljM8-`,
   _ = `AkJq5-NyPT8-`,

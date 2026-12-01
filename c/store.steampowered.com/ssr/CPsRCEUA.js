@@ -326,13 +326,13 @@ function _(_, _) {
       month: `long`,
       day: `numeric`,
       hour: `numeric`,
+      minute: `2-digit`,
       timeZoneName: `short`,
       timeZone: _(),
     },
     _ = _
-      ? _.LocalizeReact(
-          `#Steamawards_Voting_Header_VoteSoon_Linebreak`,
-          (0, _.jsx)(`br`, {}),
+      ? _.Localize(
+          `#Steamawards_Voting_Header_VoteSoon_New`,
           _(_, _).toLocaleUpperCase(),
         )
       : _.Localize(`#Steamawards_VoteWinter`);
@@ -348,7 +348,11 @@ function _(_, _) {
       };
     case _.k_EVotingSoon:
       return {
-        callout: _,
+        callout: _.LocalizeReact(
+          `#Steamawards_Voting_Header_VoteSoon_Linebreak`,
+          (0, _.jsx)(`br`, {}),
+          _(_, _).toLocaleUpperCase(),
+        ),
         rgInfo: [_.Localize(`#Steamawards_Voting_Header_Dates_New`)],
       };
     case _.k_EVotingOpen:
