@@ -302,11 +302,11 @@ service ClientMetrics {
 	rpc ReportAccessibilitySettings (.CClientMetrics_ReportAccessibilitySettings_Notification) returns (.NoResponse);
 	// ePrivilege=1
 	rpc ReportClientArgs (.CClientMetrics_ReportClientArgs_Notification) returns (.NoResponse);
-	// ePrivilege=2, eWebAPIKeyRequirement=1, rgBrowserAPISites=ArrayExpression
+	// ePrivilege=2, eWebAPIKeyRequirement=1, rgBrowserAPISites=[all]
 	rpc ReportClientError (.CClientMetrics_ReportClientError_Notification) returns (.NoResponse);
-	// ePrivilege=1, rgBrowserAPISites=ArrayExpression
+	// ePrivilege=1, rgBrowserAPISites=[community]
 	rpc ReportClipRange (.CClientMetrics_ClipRange_Notification) returns (.NoResponse);
-	// ePrivilege=1, rgBrowserAPISites=ArrayExpression
+	// ePrivilege=1, rgBrowserAPISites=[community]
 	rpc ReportClipShare (.CClientMetrics_ClipShare_Notification) returns (.NoResponse);
 	// ePrivilege=1
 	rpc ReportEndGameRecording (.CClientMetrics_EndGameRecording_Notification) returns (.NoResponse);
@@ -314,7 +314,7 @@ service ClientMetrics {
 	rpc ReportGamePerformance (.CClientMetrics_GamePerformance_Notification) returns (.NoResponse);
 	// ePrivilege=1
 	rpc ReportLinuxStats (.CClientMetrics_ReportLinuxStats_Notification) returns (.NoResponse);
-	// ePrivilege=2, eWebAPIKeyRequirement=1, rgBrowserAPISites=ArrayExpression
+	// ePrivilege=2, eWebAPIKeyRequirement=1, rgBrowserAPISites=[partner,community]
 	rpc ReportReactUsage (.CClientMetrics_ReportReactUsage_Notification) returns (.NoResponse);
 	// ePrivilege=1
 	rpc SteamPipeWorkStatsReport (.CClientMetrics_SteamPipeWorkStats_Notification) returns (.NoResponse);

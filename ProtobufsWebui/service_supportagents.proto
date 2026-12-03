@@ -38,7 +38,7 @@ message CSupportData_QuickTextContent {
 }
 
 service SupportAgents {
-	// bConstMethod=true, ePrivilege=5, rgBrowserAPISites=ArrayExpression
+	// bConstMethod=true, ePrivilege=5, rgBrowserAPISites=[community]
 	rpc GetQuickText (.CSupportAgents_GetQuickText_Request) returns (.CSupportAgents_GetQuickText_Response);
 }
 

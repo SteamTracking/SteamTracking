@@ -63,15 +63,15 @@ message CSteamAwardsNomination {
 }
 
 service SteamAwards {
-	// bConstMethod=true, ePrivilege=1, rgBrowserAPISites=ArrayExpression
+	// bConstMethod=true, ePrivilege=1, rgBrowserAPISites=[community]
 	rpc GetNominationRecommendations (.CSteamAwards_GetNominationRecommendations_Request) returns (.CSteamAwards_GetNominationRecommendations_Response);
-	// ePrivilege=1, rgBrowserAPISites=ArrayExpression
+	// ePrivilege=1, rgBrowserAPISites=[community]
 	rpc GetNominationShareLink (.CSteamAwards_GetNominationShareLink_Request) returns (.CSteamAwards_GetNominationShareLink_Response);
-	// bConstMethod=true, ePrivilege=2, rgBrowserAPISites=ArrayExpression
+	// bConstMethod=true, ePrivilege=2, rgBrowserAPISites=[community]
 	rpc GetOtherUserNominations (.CSteamAwards_GetOtherUserNominations_Request) returns (.CSteamAwards_GetUserNominations_Response);
-	// bConstMethod=true, ePrivilege=1, rgBrowserAPISites=ArrayExpression
+	// bConstMethod=true, ePrivilege=1, rgBrowserAPISites=[community]
 	rpc GetUserNominations (.CSteamAwards_GetUserNominations_Request) returns (.CSteamAwards_GetUserNominations_Response);
-	// bConstMethod=true, ePrivilege=1, rgBrowserAPISites=ArrayExpression
+	// bConstMethod=true, ePrivilege=1, rgBrowserAPISites=[community]
 	rpc Nominate (.CSteamAwards_Nominate_Request) returns (.CSteamAwards_Nominate_Response);
 }
 

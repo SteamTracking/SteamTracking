@@ -1807,10 +1807,33 @@ function GetServiceMethodParams(properties: (Property | SpreadElement)[]): strin
 			continue;
 		}
 
-		serviceMethodParams.push((property.key as Identifier).name + "=" + EvaluateConstant(property.value));
+		serviceMethodParams.push((property.key as Identifier).name + "=" + FormatServiceMethodParam(property.value));
 	}
 
 	return serviceMethodParams;
+}
+
+// rgBrowserAPISites: [`store`, `checkout`] -> [store,checkout]
+function FormatServiceMethodParam(node: Node): string {
+	if (node.type !== Syntax.ArrayExpression) {
+		return String(EvaluateConstant(node));
+	}
+
+	const elements: string[] = [];
+
+	for (const element of node.elements) {
+		if (element === null) {
+			continue;
+		}
+
+		if (element.type === Syntax.TemplateLiteral && element.expressions.length === 0) {
+			elements.push(element.quasis[0].value.raw);
+		} else {
+			elements.push(String(EvaluateConstant(element)));
+		}
+	}
+
+	return "[" + elements.join(",") + "]";
 }
 
 /*

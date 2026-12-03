@@ -111,17 +111,17 @@ message SaleReward_ItemDefinition {
 }
 
 service SaleItemRewards {
-	// bConstMethod=true, ePrivilege=1, rgBrowserAPISites=ArrayExpression
+	// bConstMethod=true, ePrivilege=1, rgBrowserAPISites=[community]
 	rpc CanClaimItem (.CSaleItemRewards_CanClaimItem_Request) returns (.CSaleItemRewards_CanClaimItem_Response);
-	// ePrivilege=1, rgBrowserAPISites=ArrayExpression
+	// ePrivilege=1, rgBrowserAPISites=[community]
 	rpc ClaimItem (.CSaleItemRewards_ClaimItem_Request) returns (.CSaleItemRewards_ClaimItem_Response);
-	// bConstMethod=true, ePrivilege=1, rgBrowserAPISites=ArrayExpression
+	// bConstMethod=true, ePrivilege=1, rgBrowserAPISites=[community]
 	rpc GetClaimedSaleRewards (.CSaleItemRewards_GetClaimedSaleRewards_Request) returns (.CSaleItemRewards_GetClaimedSaleRewards_Response);
-	// bConstMethod=true, ePrivilege=0, eWebAPIKeyRequirement=1, rgBrowserAPISites=ArrayExpression
+	// bConstMethod=true, ePrivilege=0, eWebAPIKeyRequirement=1, rgBrowserAPISites=[community]
 	rpc GetCurrentDefinition (.CSaleItemRewards_GetCurrentDefinition_Request) returns (.CSaleItemRewards_GetCurrentDefinition_Response);
-	// bConstMethod=true, ePrivilege=4, rgBrowserAPISites=ArrayExpression
+	// bConstMethod=true, ePrivilege=4, rgBrowserAPISites=[community]
 	rpc GetRewardDefinitions (.CSaleItemRewards_GetRewardDefinitions_Request) returns (.CSaleItemRewards_GetRewardDefinitions_Response);
-	// ePrivilege=4, rgBrowserAPISites=ArrayExpression
+	// ePrivilege=4, rgBrowserAPISites=[community]
 	rpc SetRewardDefinitions (.CSaleItemRewards_SetRewardDefinitions_Request) returns (.CSaleItemRewards_SetRewardDefinitions_Response);
 }
 
