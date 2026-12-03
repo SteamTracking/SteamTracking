@@ -31,6 +31,11 @@ import {
   _,
   _,
   _,
+  _,
+  _,
+  _,
+  _,
+  _,
 } from "./chunk~de7f2df91c.js";
 import {
   _,
@@ -52,7 +57,8 @@ import {
   _,
   _,
   _,
-} from "./chunk~bd90a5fce7.js";
+  _,
+} from "./chunk~25a6634263.js";
 import { _, _, _, _ } from "./chunk~b4171a8747.js";
 import {
   _,
@@ -135,8 +141,6 @@ import { _, _ } from "./chunk~70c16cc80c.js";
 import { _, _, _, _, _ } from "./chunk~a825a84845.js";
 import { _ } from "./chunk~b390ee0f78.js";
 import { _ } from "./chunk~43407e91ef.js";
-import { _, _, _, _, _ } from "./chunk~96e60d7578.js";
-import { _ } from "./chunk~25a6634263.js";
 import { _, _, _, _, _ } from "./chunk~cbbb6ae37c.js";
 import { _ } from "./chunk~e7f5a67b58.js";
 import { _ } from "./chunk~8681f5c764.js";
@@ -553,7 +557,7 @@ function _(_, _, _, _) {
   let _ = _.GID ? _.GID : ``,
     _ = _.AnnouncementGID ? _.AnnouncementGID : ``,
     _ = _.BIsOGGEvent() && _.appid && _ && _.BHasSaleUpdateLandingPageVanity(),
-    _ = _.GetEventType() == 36;
+    _ = _.GetEventType() == 36 || _.BIsCreatorHomeSaleLanding();
   switch (_) {
     case `publish`:
       return (

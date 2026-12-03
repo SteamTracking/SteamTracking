@@ -102,6 +102,7 @@ import {
   _,
   _,
   _,
+  _,
 } from "./main.js";
 import { _ } from "./chunk~dfd7856dfa.js";
 import "./chunk~ec93a260ba.js";
@@ -1564,7 +1565,10 @@ function _(_) {
 }
 function _() {
   let _ = _();
-  return _(_(_));
+  return _({
+    ..._(_),
+    enabled: _.logged_in,
+  });
 }
 function _(_) {
   return (0, _.jsx)(_, {});

@@ -2,25 +2,25 @@
  ****/
 
 import { o as e } from "./chunk~f025431ab0.js";
-import { G as t, Pt as n, at as r } from "./chunk~01cfc309bf.js";
+import { It as t, q as n, st as r } from "./chunk~01cfc309bf.js";
 import { l as i } from "./chunk~1e67c3e4e4.js";
 import { t as a } from "./chunk~eefd71512b.js";
 import {
   N as o,
   Q as s,
-  Xp as c,
-  bu as l,
-  k as u,
-  ll as d,
-  mm as f,
-  th as p,
+  Ym as c,
+  _h as l,
+  bu as u,
+  k as d,
+  kp as f,
+  ll as p,
 } from "./main.js";
 var m = `_9-W7SdmsKXY-`,
   h = `ek4QiIo5ajA-`,
   g = `kJDQZr8W-ho-`,
   _ = `-LcpvovFNxA-`,
   v = `fMQqI-SP2pY-`,
-  y = e(n()),
+  y = e(t()),
   b = r();
 function x(e) {
   let t = i({ subject_type: 1, topic: e.gidTopic }),
@@ -65,7 +65,7 @@ function S(e) {
                 (0, b.jsx)(`button`, {
                   className: g,
                   onClick: o,
-                  children: (0, b.jsx)(d, {}),
+                  children: (0, b.jsx)(p, {}),
                 }),
               ],
             }),
@@ -89,7 +89,7 @@ function S(e) {
                   : (0, b.jsx)(
                       `div`,
                       {
-                        className: l(`moderatorToolLink`, `-LcpvovFNxA-`),
+                        className: u(`moderatorToolLink`, `-LcpvovFNxA-`),
                         children: `Bug - inform Valve`,
                       },
                       `bad-${c++}`,
@@ -157,16 +157,16 @@ function E(e) {
     ? (o = r === `0` ? `#forum_op_${t.coordinates?.topic}` : `#c${r}`)
     : t.subject_type === 2 && (o = `#comment_${r}`);
   let c = t.unresolved_dispute_count > 0 || t.unresolved_report_count > 0,
-    u = t.required_moderator_level === 10,
+    l = t.required_moderator_level === 10,
     d = t.required_moderator_level === 1;
   return (0, b.jsxs)(`div`, {
-    className: l(`moderatorToolLink`, _),
+    className: u(`moderatorToolLink`, _),
     children: [
       (0, b.jsxs)(`a`, {
         href: o,
         children: [
           c &&
-            !u &&
+            !l &&
             !d &&
             (0, b.jsx)(`img`, {
               className: `pSFLKLsjgbM-`,
@@ -175,15 +175,15 @@ function E(e) {
           !c &&
             (0, b.jsx)(`span`, { className: `pSFLKLsjgbM-`, children: `\xA0` }),
           c &&
-            u &&
+            l &&
             (0, b.jsx)(`span`, {
-              className: l(`pSFLKLsjgbM-`, `W8Ft0tBdYIM-`),
+              className: u(`pSFLKLsjgbM-`, `W8Ft0tBdYIM-`),
               children: `VO`,
             }),
           c &&
             d &&
             (0, b.jsx)(`span`, {
-              className: l(`pSFLKLsjgbM-`, `sERoHMrC-4o-`),
+              className: u(`pSFLKLsjgbM-`, `sERoHMrC-4o-`),
               children: `▲`,
             }),
           `\xA0`,
@@ -206,20 +206,20 @@ function E(e) {
     ],
   });
 }
-function D(e, n, r, i) {
+function D(e, t, r, i) {
   let a = c();
-  return t({
-    queryKey: [`comment_thread`, e, n, r, i],
+  return n({
+    queryKey: [`comment_thread`, e, t, r, i],
     queryFn: async () => {
-      let t = p.Init(u);
+      let n = l.Init(d);
       return (
-        t.Body().set_steamid(e),
-        t.Body().set_comment_thread_type(n),
-        r !== -1 && t.Body().set_gidfeature(r),
-        i !== -1 && t.Body().set_gidfeature2(i),
-        t.Body().set_include_deleted(!0),
-        t.Body().set_oldest_first(!0),
-        (await o.GetCommentThread(a, t)).Body().toObject()
+        n.Body().set_steamid(e),
+        n.Body().set_comment_thread_type(t),
+        r !== -1 && n.Body().set_gidfeature(r),
+        i !== -1 && n.Body().set_gidfeature2(i),
+        n.Body().set_include_deleted(!0),
+        n.Body().set_oldest_first(!0),
+        (await o.GetCommentThread(a, n)).Body().toObject()
       );
     },
   });

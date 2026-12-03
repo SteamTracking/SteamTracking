@@ -2,8 +2,8 @@
  ****/
 
 import { o as e } from "./chunk~f025431ab0.js";
-import { Pt as t, at as n } from "./chunk~01cfc309bf.js";
-import { Um as r, bu as i, im as a, nm as o } from "./main.js";
+import { It as t, st as n } from "./chunk~01cfc309bf.js";
+import { Np as r, _p as i, bu as a, yp as o } from "./main.js";
 var s = e(t()),
   c = `_5ZSIN7wAn6E-`,
   l = `zuEsqPx3FlM-`,
@@ -38,7 +38,7 @@ var s = e(t()),
     import.meta.url,
   ).href;
 function L() {
-  let e = a();
+  let e = o();
   return e ? r(e.LAUNCHER_TYPE) : !1;
 }
 var R = n(),
@@ -47,7 +47,7 @@ var R = n(),
         className: t,
         size: n,
         string: r,
-        position: a,
+        position: o,
         static: u,
         msDelayAppear: f,
       } = e,
@@ -64,8 +64,8 @@ var R = n(),
       t && p.push(t),
       u && p.push(l),
       (0, R.jsxs)(`div`, {
-        className: i(
-          a == `center` && `CnlxA61G8kY-`,
+        className: a(
+          o == `center` && `CnlxA61G8kY-`,
           !!f && `VF2yNCE0Yms-`,
           m && `uALx1rZZEbE-`,
         ),
@@ -76,7 +76,7 @@ var R = n(),
               className: p.join(` `),
               children: (0, R.jsx)(`div`, {
                 className: `Laj-8wPgPBM-`,
-                children: (0, R.jsx)(`img`, { src: o(I) }),
+                children: (0, R.jsx)(`img`, { src: i(I) }),
               }),
             }),
           !!r && (0, R.jsx)(`div`, { className: `flvSd6Licro-`, children: r }),
@@ -89,7 +89,7 @@ s.memo(function (e) {
       className: t,
       size: n,
       string: r,
-      position: a,
+      position: i,
       static: o,
       msDelayAppear: u,
     } = e,
@@ -105,8 +105,8 @@ s.memo(function (e) {
     t && f.push(t),
     o && f.push(l),
     (0, R.jsxs)(`div`, {
-      className: i(
-        a == `center` && `CnlxA61G8kY-`,
+      className: a(
+        i == `center` && `CnlxA61G8kY-`,
         !!u && `VF2yNCE0Yms-`,
         p && `uALx1rZZEbE-`,
       ),

@@ -1,7 +1,7 @@
 /**** (c) Valve Corporation. Use is governed by the terms of the Steam Subscriber Agreement http://store.steampowered.com/subscriber_agreement/.
  ****/
 
-import { Pp as e, eg as t, ep as n, rm as r, wp as i } from "./main.js";
+import { Qh as e, bm as t, np as n, um as r, vp as i } from "./main.js";
 function a(e, t) {
   if (e[t]) {
     if (t == `community_icon`) {
@@ -9,38 +9,38 @@ function a(e, t) {
         .replace(/^steam\//, `images/`)
         .replace("${FILENAME}", `${e[t]}.jpg`)
         .replace(/\?.*$/, ``);
-      return `${r.MEDIA_CDN_COMMUNITY_URL}${n}`;
+      return `${i.MEDIA_CDN_COMMUNITY_URL}${n}`;
     }
     if (typeof e[t] == `string`) {
       let n = e.asset_url_format.replace("${FILENAME}", e[t]);
-      return `${r.STORE_ITEM_BASE_URL}${n}`;
+      return `${i.STORE_ITEM_BASE_URL}${n}`;
     }
   }
 }
-function o(e, n = `full`) {
-  let i = ``;
+function o(t, n = `full`) {
+  let r = ``;
   switch (n) {
     case `thumb`:
-      i = `.116x65`;
+      r = `.116x65`;
       break;
     case `600x338`:
-      i = `.600x338`;
+      r = `.600x338`;
       break;
     case `1920x1080`:
-      i = `.1920x1080`;
+      r = `.1920x1080`;
       break;
     case `full`:
-      i = ``;
+      r = ``;
       break;
     default:
-      t(n, `Invalid size: ${n}`);
+      e(n, `Invalid size: ${n}`);
   }
   return (
-    r.STORE_ITEM_BASE_URL + e.filename.replace(/\.([^.]+)(\?.*)?$/, `${i}.$1$2`)
+    i.STORE_ITEM_BASE_URL + t.filename.replace(/\.([^.]+)(\?.*)?$/, `${r}.$1$2`)
   );
 }
-function s(t) {
-  let { data: r } = e(t),
+function s(e) {
+  let { data: r } = t(e),
     i = n();
   if (r)
     return [
@@ -51,7 +51,7 @@ function s(t) {
     ].sort((e, t) => e.ordinal - t.ordinal);
 }
 function c(e, t = !1) {
-  let { data: n } = i({ appid: e });
+  let { data: n } = r({ appid: e });
   if (n !== void 0)
     return n === null
       ? null
@@ -59,10 +59,10 @@ function c(e, t = !1) {
         ? a(n, `library_capsule_2x`)
         : n.library_capsule
           ? a(n, `library_capsule`)
-          : `${r.STORE_ITEM_BASE_URL}steam/apps/${e}/portrait.png`;
+          : `${i.STORE_ITEM_BASE_URL}steam/apps/${e}/portrait.png`;
 }
 function l(e, ...t) {
-  let { data: n } = i(e);
+  let { data: n } = r(e);
   return u(n, ...t);
 }
 function u(e, ...t) {

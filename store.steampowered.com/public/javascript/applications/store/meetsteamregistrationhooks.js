@@ -6,18 +6,18 @@ import { l as t, ot as n } from "./chunk~01cfc309bf.js";
 import { t as r } from "./chunk~93fc7377c2.js";
 import { t as i } from "./chunk~429133cc70.js";
 import {
-  Pb as a,
-  bb as o,
-  hb as s,
-  la as c,
-  mb as l,
-  rx as u,
-  xb as d,
+  Cb as a,
+  Lb as o,
+  _b as s,
+  ox as c,
+  ua as l,
+  vb as u,
+  wb as d,
 } from "./main.js";
 var f = `meetsteam/updateregistration`,
   p = `meetsteam/attendance_qrcode`;
 async function m(e, t) {
-  let n = new URL(u.STORE_BASE_URL + e);
+  let n = new URL(c.STORE_BASE_URL + e);
   for (let [e, r] of Object.entries(t)) n.searchParams.set(e, r);
   let r = await fetch(n, { credentials: `include` });
   if (!r.ok) throw Error(`${n} answered ${r.status}`);
@@ -47,7 +47,7 @@ async function y(e, t) {
   return await m(p, { gid: e, accountid: String(t) });
 }
 async function b(e) {
-  let t = u.STORE_BASE_URL + f,
+  let t = c.STORE_BASE_URL + f,
     n = new URLSearchParams({
       gid: e.gid,
       group_id: String(e.group_id),
@@ -67,7 +67,7 @@ function C(e, t) {
     queryKey: T(e, t),
     queryFn: () => h(t),
     enabled: r() == e,
-    staleTime: a.PerMinute * 10,
+    staleTime: o.PerMinute * 10,
   };
 }
 function w(e, t) {
@@ -93,7 +93,7 @@ function k(e) {
     queryKey: [`MeetSteamRegistrantInfo`, e],
     queryFn: () => v(),
     enabled: !!e,
-    staleTime: a.PerMinute * 10,
+    staleTime: o.PerMinute * 10,
   };
 }
 function A(e) {
@@ -104,7 +104,7 @@ function j(e, t) {
     queryKey: [`useMeetSteamQRCode`, e, t],
     queryFn: () => y(e, t),
     enabled: !!t && !0,
-    staleTime: a.PerMinute * 10,
+    staleTime: o.PerMinute * 10,
   };
 }
 function M(e, t) {
@@ -116,7 +116,7 @@ function N(e, t = Intl.DateTimeFormat().resolvedOptions().timeZone) {
     : t;
 }
 function P(e) {
-  let n = c();
+  let n = l();
   return t(() => ({
     rtime_start: e.rtime_start,
     rtime_end: e.rtime_end,
@@ -131,12 +131,12 @@ function F(e, t) {
 function I(e, t) {
   let n = F(e, t),
     r = new Date();
-  return n.getFullYear() == r.getFullYear() ? l(n) : s(n);
+  return n.getFullYear() == r.getFullYear() ? s(n) : u(n);
 }
 function L(e, t) {
   let n = x.default.unix(e),
     r = x.default.unix(e).tz(t).utcOffset() - n.utcOffset();
-  return o(e + r * 60);
+  return a(e + r * 60);
 }
 function R(e, t, n, r) {
   let i = x.default.unix(e),

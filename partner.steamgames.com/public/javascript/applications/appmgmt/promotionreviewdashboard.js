@@ -1,35 +1,35 @@
 /**** (c) Valve Corporation. Use is governed by the terms of the Steam Subscriber Agreement http://store.steampowered.com/subscriber_agreement/.
  ****/
 
-import { A as e, Pt as t, W as n, nt as r } from "./chunk~de7f2df91c.js";
+import { At as e, cn as t, it as n, vt as r } from "./chunk~de7f2df91c.js";
 import { A as i, x as a } from "./chunk~54f70c90c1.js";
 import { t as o } from "./chunk~eefd71512b.js";
-var s = t(r()),
-  c = n();
-function l(t) {
-  let n = i(),
+var s = t(e()),
+  c = r();
+function l(e) {
+  let t = i(),
     r = (0, s.useMemo)(() => {
-      if (n) {
-        let t = Math.floor(Date.now() / 1e3) - 345600,
-          r = t + 1728e3;
-        return n
+      if (t) {
+        let e = Math.floor(Date.now() / 1e3) - 345600,
+          r = e + 1728e3;
+        return t
           .filter(
-            (n) =>
-              n.start_date > t &&
-              n.start_date < r &&
-              ((!n.owner_account_id && n.creator_account_id == e.accountid) ||
-                n.owner_account_id == e.accountid ||
-                (n.artwork_owner_account_id == e.accountid &&
-                  !n.artwork_completed_time) ||
-                n.operator_account_id == e.accountid ||
-                n.watch_list?.includes(e.accountid)),
+            (t) =>
+              t.start_date > e &&
+              t.start_date < r &&
+              ((!t.owner_account_id && t.creator_account_id == n.accountid) ||
+                t.owner_account_id == n.accountid ||
+                (t.artwork_owner_account_id == n.accountid &&
+                  !t.artwork_completed_time) ||
+                t.operator_account_id == n.accountid ||
+                t.watch_list?.includes(n.accountid)),
           )
           .map((e) => e.id);
       }
       return null;
-    }, [n]);
-  return e.is_support
-    ? !r || n.length == 0
+    }, [t]);
+  return n.is_support
+    ? !r || t.length == 0
       ? (0, c.jsx)(o, { string: `loading`, size: `medium`, position: `center` })
       : r.length == 0
         ? (0, c.jsx)(`div`, {

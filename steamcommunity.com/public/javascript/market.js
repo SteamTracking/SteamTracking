@@ -276,53 +276,6 @@ function CancelMarketBuyOrder( buy_orderid )
 	CancelMarketBuyOrderDialog.Show( buy_orderid );
 }
 
-function GetLocalTaxRate( dialogHandle )
-{
-	dialogHandle.m_bHasLocalRate = false;
-	dialogHandle.m_rgLocalRate = {};
-
-	var billing_address = $J('#billing_address') ? $J('#billing_address').val() : '';
-	var billing_address_two = $J('#billing_address_two') ? $J('#billing_address_two').val() : '';
-	var billing_country = $J('#billing_country') ? $J('#billing_country').val() : '';
-	var billing_city = $J('#billing_city') ? $J('#billing_city').val() : '';
-	var billing_state = g_bHasBillingStates ? ( $J('#billing_state_select') ? $J('#billing_state_select').val() : '' ) : '';
-	var billing_postal_code = $J('#billing_postal_code') ? $J('#billing_postal_code').val() : '';
-
-	var caller = dialogHandle;
-	$J.ajax( {
-		url: 'https://steamcommunity.com/market/gettradefeetaxrate/',
-		type: 'GET',
-		data: {
-			sessionid: g_sessionID,
-			appid: dialogHandle.m_unAppId,
-			billing_address: billing_address,
-			billing_address_two: billing_address_two,
-			billing_country: billing_country,
-			billing_city: billing_city,
-			billing_state: billing_state,
-			billing_postal_code: billing_postal_code
-		},
-		crossDomain: true,
-		async: false,
-		xhrFields: { withCredentials: true }
-	} ).done( function ( data ) {
-		if ( data.success )
-		{
-			if ( data.tradefee_addtax && data.tradefee_taxrate > 0 )
-			{
-				caller.m_rgLocalRate.m_strState = billing_state;
-				caller.m_rgLocalRate.m_strCountry = billing_country;
-				caller.m_rgLocalRate.m_bAddTax = true;
-				caller.m_rgLocalRate.m_flRate = data.tradefee_taxrate;
-			}
-			caller.m_bHasLocalRate = true;
-		}
-	} ).fail( function( jqxhr ) {
-		console.log( 'couldn\'t determine sales tax rate for estimate' );
-		console.log( jqxhr.responseText );
-	} );
-}
-
 // break the total amount down to figure out the fees, then calculate tax on those fees
 function CalculateLocalTax( amtWithFee, quantity, flRate )
 {
@@ -391,11 +344,6 @@ CreateBuyOrderDialog = {
 		$J( '#market_buy_commodity_min_warning').html( $J( '#market_buy_commodity_min_warning').html().replace( '%price%', v_currencyformat( this.m_nMinPrice, GetCurrencyCode( g_rgWalletInfo['wallet_currency'] ))) );
 	},
 
-	UpdateLocalTaxRate: function() {
-		GetLocalTaxRate( this );
-		this.UpdateTotal();
-	},
-
 	Show: function( unAppId, strMarketHashName, strMarketItemName, divPopup ) {
 		if ( !this.m_bInitialized )
 			this.Initialize( unAppId, strMarketHashName, strMarketItemName, divPopup );
@@ -410,11 +358,6 @@ CreateBuyOrderDialog = {
 		}
 
 		GetPublisherFee( this );
-
-						if ( g_bRequiresBillingInfo && !this.m_bHasLocalRate )
-		{
-			GetLocalTaxRate( this );
-		}
 
 		this.m_bActive = true;
 
@@ -437,7 +380,6 @@ CreateBuyOrderDialog = {
 		$J('#market_buy_commodity_input_quantity').keyup( function() { CreateBuyOrderDialog.UpdateTotal(); } );
 		$J('#market_buyorder_dialog_purchase').click( function() { CreateBuyOrderDialog.StartPurchase(); } );
 		$J('#market_buyorder_dialog_addfunds').click( function() { CreateBuyOrderDialog.OnAddFunds(); } );
-		$J('#billing_state_select').change( function() { CreateBuyOrderDialog.UpdateLocalTaxRate();  } );
 		$J('#market_buy_commodity_input_price').blur( function() {
 			var sWalletCurrencyCode = GetCurrencyCode( g_rgWalletInfo['wallet_currency'] );
 			var currency = GetPriceValueAsInt( $J('#market_buy_commodity_input_price').val() );
@@ -834,504 +776,6 @@ function Market_ShowBuyOrderPopup( unAppId, sMarketHashName, strMarketItemName )
 	}
 }
 
-BuyItemDialog = {
-	m_bPurchaseClicked: false,
-	m_bPurchaseSuccess: false,
-	m_bInitialized: false,
-
-	m_oListingOriginalRow: null,
-	m_sElementPrefix: null,
-	m_ulListingId: false,
-	m_item: null,
-	m_fnDocumentKeyHandler: null,
-
-	m_nSubtotal: 0,
-	m_nFeeAmount: 0,
-	m_nTotal: 0,
-	m_nTaxAmount: 0,
-
-	m_sAddFundsReturnURL: null,
-	m_modal: null,
-
-	m_bHasLocalRate: false,
-	m_rgLocalRate: {},
-	m_confirmation: 0,
-	m_confirmationTries: 0,
-
-	Initialize: function() {
-		$('market_buynow_dialog_purchase').observe( 'click', this.OnAccept.bindAsEventListener(this) );
-		$('market_buynow_dialog_addfunds').observe( 'click', this.OnAddFunds.bindAsEventListener(this) );
-		$('market_buynow_dialog_cancel').observe( 'click', this.OnCancel.bindAsEventListener(this) );
-		$('market_buynow_dialog_cancel_close').observe( 'click', this.OnCancel.bindAsEventListener(this) );
-		$('market_buynow_dialog_close').observe( 'click', this.OnCancel.bindAsEventListener(this) );
-
-		this.m_bInitialized = true;
-	},
-
-	Show: function ( sElementPrefix, listingid, item ) {
-
-		if ( !this.m_bInitialized )
-			this.Initialize();
-
-		if ( g_bRequiresBillingInfo && !this.m_bHasLocalRate )
-		{
-			GetLocalTaxRate( this );
-		}
-
-		this.m_bPurchaseClicked = false;
-		this.m_bPurchaseSuccess = false;
-
-		$('market_buynow_dialog_error').hide();
-
-		$('market_buynow_dialog_title').update( 'Buy an item' );
-		$('market_buynow_dialog_purchase').show();
-		$('market_buynow_dialog_purchase_throbber').hide();
-		$('market_buynow_dialog_paymentinfo_frame_container').show();
-		$('market_buynow_dialog_bottom_buttons').hide();
-
-		$('market_buynow_dialog_cancel').show();
-		$('market_buynow_dialog_cancel_close').hide();
-
-		$J('#market_buynow_confirmation_required').hide();
-		$J('#market_buynow_purchase_successful').hide();
-
-		var sCurrentURL = window.location.protocol + "//" + window.location.host + window.location.pathname;
-		this.m_sAddFundsReturnURL = encodeURIComponent( sCurrentURL + '#buy' + sElementPrefix + '|' + listingid + '|' + item['appid'] + '|' + item['contextid'] + '|'  + item['id'] );
-		this.m_oListingOriginalRow = $(sElementPrefix + '_' + listingid);
-		if ( window.m_confirmationTimeout ) { clearTimeout( window.m_confirmationTimeout ); }
-		window.m_confirmationTimeout = 0;
-
-		var bNoWallet = g_rgWalletInfo['wallet_currency'] == 0;
-		var sWalletCurrencyCode = GetCurrencyCode( g_rgWalletInfo['wallet_currency'] );
-		var rgListing = g_rgListingInfo[listingid];
-		this.m_nTaxAmount = 0;
-		if ( rgListing['converted_fee_per_unit'] > 0 )
-		{
-			this.m_nSubtotal = rgListing['converted_price_per_unit'];
-			this.m_nFeeAmount = rgListing['converted_fee_per_unit'];
-
-			if ( this.m_nFeeAmount > 2 && this.m_bHasLocalRate && this.m_rgLocalRate.m_bAddTax && this.m_rgLocalRate.m_flRate > 0.0)
-			{
-				this.m_nTaxAmount = Math.floor(((this.m_nFeeAmount * this.m_rgLocalRate.m_flRate)/100) + 0.5);
-			}
-			if ( this.m_nTaxAmount > 0 )
-			{
-				$J('#market_buynow_dialog_localtax_ctn').show();
-				$J('#market_buy_taxloc').html(this.m_rgLocalRate.m_strState);
-			}
-
-			this.m_nTotal = rgListing['converted_price_per_unit'] + rgListing['converted_fee_per_unit'] + this.m_nTaxAmount;
-			var nFeePublisher = rgListing['converted_publisher_fee_per_unit'];
-			var nFeeSteam = rgListing['converted_steam_fee_per_unit'];
-
-			if ( this.m_nFeeAmount != nFeePublisher + nFeeSteam || this.m_nTotal != this.m_nSubtotal + nFeePublisher + nFeeSteam + this.m_nTaxAmount )
-			{
-				alert( "An unexpected error occurred trying to show the purchase dialog. Error: " + listingid + " " + this.m_nTotal + " " + this.m_nSubtotal + " " + this.m_nFeeAmount + " " + nFeePublisher + " " + nFeeSteam );
-				return;
-			}
-
-			$('market_buynow_dialog_totals_localtax').update( v_currencyformat( this.m_nTaxAmount, sWalletCurrencyCode ) );
-			$('market_buynow_dialog_totals_subtotal').update( v_currencyformat( this.m_nSubtotal, sWalletCurrencyCode ) );
-			$('market_buynow_dialog_totals_publisherfee').update( v_currencyformat( nFeePublisher, sWalletCurrencyCode ) );
-			$('market_buynow_dialog_totals_publisherfee_percent').update( ( rgListing['publisher_fee_percent'] * 100 ).toFixed(1) );
-			if ( typeof g_rgAppContextData[rgListing['publisher_fee_app']] != 'undefined' )
-			{
-				$J('#market_buynow_dialog_totals_publisherfee_gamename').text( g_rgAppContextData[rgListing['publisher_fee_app']].name );
-			}
-			else
-			{
-				// No app data for some reason
-				// Say "Game fee"
-				$J('#market_buynow_dialog_totals_publisherfee_gamename').text( 'Game' );
-			}
-			$('market_buynow_dialog_totals_transactionfee').update( v_currencyformat( nFeeSteam, sWalletCurrencyCode ) );
-			$('market_buynow_dialog_totals_transactionfee_percent').update( ( g_rgWalletInfo['wallet_fee_percent'] * 100 ).toFixed(1) );
-			$('market_buynow_dialog_totals_total').update( v_currencyformat( this.m_nTotal, sWalletCurrencyCode ) );
-			$('market_buynow_dialog_totals').show();
-		}
-		else
-		{
-			this.m_nSubtotal = rgListing['converted_price_per_unit'];
-			this.m_nFeeAmount = 0;
-			this.m_nTotal = rgListing['converted_price_per_unit'];
-			$('market_buynow_dialog_totals').hide();
-		}
-
-		var elEuSSA = $('market_buynow_dialog_eu_ssa');
-		if ( this.m_nTotal > g_rgWalletInfo['wallet_balance'] || bNoWallet )
-		{
-			$('market_buynow_dialog_purchase').hide();
-			$('market_buynow_dialog_addfunds').show();
-			$('market_buynow_dialog_accept_ssa_container').hide();
-			if ( elEuSSA )
-			{
-				elEuSSA.hide();
-			}
-		}
-		else
-		{
-			$('market_buynow_dialog_purchase').show();
-			$('market_buynow_dialog_addfunds').hide();
-			$('market_buynow_dialog_accept_ssa_container').show();
-			if ( elEuSSA )
-			{
-				elEuSSA.show();
-			}
-		}
-
-		if ( bNoWallet )
-		{
-			$('market_buynow_dialog_walletbalance').hide();
-		}
-		else
-		{
-			$('market_buynow_dialog_walletbalance').show();
-			$('market_buynow_dialog_walletbalance_amount').update( v_currencyformat( g_rgWalletInfo['wallet_balance'], sWalletCurrencyCode ) );
-		}
-
-		this.m_sElementPrefix = sElementPrefix;
-		this.m_ulListingId = listingid;
-		this.m_item = item;
-
-		var oListingRow = Element.clone( this.m_oListingOriginalRow, true );
-		var oListingTable = Element.clone( this.m_oListingOriginalRow.up(1), false );
-		var oListingTableRowHeader = Element.clone( this.m_oListingOriginalRow.up().down(), true);
-		var oListingTableRows = Element.clone( this.m_oListingOriginalRow.up(), false );
-		oListingTableRows.appendChild( oListingTableRowHeader );
-
-		oListingRow.id = oListingRow.id + 'Copy';
-		var oItemImg = oListingRow.select('.market_listing_item_img').first();
-		if ( typeof oItemImg != 'undefined' )
-			oItemImg.id = oItemImg.id + 'Copy';
-
-		var oItemActionMenuButton = oListingRow.select('.market_actionmenu_button').first();
-		if ( typeof oItemActionMenuButton != 'undefined' )
-		{
-			oItemActionMenuButton.id = oItemActionMenuButton.id + 'Copy';
-			$(oItemActionMenuButton).observe( 'click', function() {
-				var rgAsset = g_rgListingInfo[listingid].asset;
-				HandleMarketActionMenu( oItemActionMenuButton, g_rgAssets[rgAsset.appid][rgAsset.contextid][rgAsset.id], listingid );
-
-				return false;
-			} );
-		}
-
-		var oItemName = oListingRow.select('.market_listing_item_name').first();
-		oItemName.update( this.m_item.name.escapeHTML() ); // Remove any quantity from the item name
-		oItemName.id = oItemName.id + 'Copy';
-		oListingTableRows.appendChild( oListingRow );
-
-		var oAvatarLink = oListingTableRows.select('a').each( function( item ) {
-			item.target = '_new';
-		});
-
-		oListingTableRows.id = oListingTable.id + 'Copy';
-		oListingTable.appendChild( oListingTableRows );
-		oListingTable.id = oListingTable.id + 'Copy';
-
-		$('market_buynow_dialog_item').innerHTML = '';
-		$('market_buynow_dialog_item').appendChild( oListingTable );
-		if ( typeof oItemImg != 'undefined' )
-			CreateItemHoverFromContainer( g_rgAssets, oItemImg.id, item.appid, item.contextid, item.id, item.amount );
-		CreateItemHoverFromContainer( g_rgAssets, oItemName.id, item.appid, item.contextid, item.id, item.amount );
-		$('hover').style.zIndex = 1001;
-
-		this.m_fnDocumentKeyHandler = this.OnDocumentKeyPress.bindAsEventListener( this );
-		$(document).observe( 'keydown', this.m_fnDocumentKeyHandler );
-
-		var _this = this;
-		this.m_modal = new CModal( $J('#market_buynow_dialog' ) );
-		this.m_modal.GetContent().find('.newmodal_close' ).click( function() { _this.Dismiss() } );
-		this.m_modal.Show();
-		$('market_buynow_dialog').focus();
-	},
-
-	DisplayError: function( error ) {
-		$('market_buynow_dialog_error').show();
-		$('market_buynow_dialog_error_text').update( error );
-		$('market_buynow_dialog_error_text').style.color = '#ffffff';
-		new Effect.Morph( $('market_buynow_dialog_error_text'), { style: {color: '#ff0000'}, duration: 0.25 } );
-	},
-
-	Dismiss: function() {
-		if ( window.m_confirmationTimeout ) { clearTimeout( window.m_confirmationTimeout ); }
-		window.m_confirmationTimeout = 0;
-		$(document).stopObserving( 'keydown', this.m_fnDocumentKeyHandler );
-		if ( this.m_modal )
-		{
-			this.m_modal.Dismiss();
-			this.m_modal = null;
-		}
-	},
-
-	OnAddFunds: function( event ) {
-		event.stop();
-
-		window.location = 'https://store.steampowered.com/steamaccount/addfunds?marketlisting=' + this.m_ulListingId + '&returnurl=' + this.m_sAddFundsReturnURL;
-	},
-
-	OnAccept: function( event ) {
-		event.stop();
-
-		// If already accepted, ignore
-		if ( this.m_bPurchaseSuccess || this.m_bPurchaseClicked )
-		{
-			return;
-		}
-
-				if ( !$('market_buynow_dialog_accept_ssa') || !$('market_buynow_dialog_accept_ssa').checked )
-		{
-			this.DisplayError( 'You must agree to the terms of the Steam Subscriber Agreement to complete this transaction.' );
-			return;
-		}
-
-				if ( g_bRequiresBillingInfo )
-		{
-			var rgBadFields = {
-				first_name : false,
-				last_name : false,
-				billing_address : false,
-				security_code : false,
-				billing_city : false,
-				billing_state_text : false,
-				billing_phone : false,
-				billing_postal_code : false,
-				billing_state_select_trigger : false
-			}
-
-			var errorString = '';
-			errorString = BillingAddress_VerifyAddressFields( rgBadFields, g_bHasBillingStates, '_buynow' );
-
-			for ( var key in rgBadFields )
-			{
-				if ( rgBadFields[key] )
-					ValidationMarkFieldBad( key + '_buynow' );
-				else
-					ValidationMarkFieldOk( key + '_buynow' );
-			}
-
-			if ( errorString != '' )
-			{
-				this.DisplayError( errorString );
-				return;
-			}
-		}
-
-		this.m_bPurchaseClicked = true;
-		$('market_buynow_dialog_error').hide();
-
-		this.BuyListing();
-	},
-
-	BuyListing: function(data) {
-		$('market_buynow_dialog_purchase_throbber').clonePosition($('market_buynow_dialog_purchase') );
-		$('market_buynow_dialog_purchase').fade({ duration: 0.25 });
-		$('market_buynow_dialog_purchase_throbber').show();
-		$('market_buynow_dialog_purchase_throbber').fade({ duration: 0.25, from: 0, to: 1 });
-
-		var listingid = this.m_ulListingId;
-
-		var first_name = $J('#first_name_buynow') ? $J('#first_name_buynow').val() : '';
-		var last_name = $J('#last_name_buynow') ? $J('#last_name_buynow').val() : '';
-		var billing_address = $J('#billing_address_buynow') ? $J('#billing_address_buynow').val() : '';
-		var billing_address_two = $J('#billing_address_two_buynow') ? $J('#billing_address_two_buynow').val() : '';
-		var billing_country = $J('#billing_country_buynow') ? $J('#billing_country_buynow').val() : '';
-		var billing_city = $J('#billing_city_buynow') ? $J('#billing_city_buynow').val() : '';
-		var billing_state = g_bHasBillingStates ? ($J('#billing_state_select_buynow') ? $J('#billing_state_select_buynow').val() : '' ) : '';
-		var billing_postal_code = $J('#billing_postal_code_buynow') ? $J('#billing_postal_code_buynow').val() : '';
-		var save_my_address = $J('#save_my_address_buynow') ? $J('#save_my_address_buynow').prop('checked'): false;
-		var buyItemDialog = this;
-
-		$J.ajax({
-			url: 'https://steamcommunity.com/market/buylisting/' + listingid,
-			type: 'POST',
-			data: {
-				sessionid: g_sessionID,
-				currency: g_rgWalletInfo['wallet_currency'],
-				subtotal: this.m_nSubtotal,
-				fee: this.m_nFeeAmount,
-				total: this.m_nTotal,
-				quantity: 1,
-				first_name: first_name,
-				last_name: last_name,
-				billing_address: billing_address,
-				billing_address_two: billing_address_two,
-				billing_country: billing_country,
-				billing_city: billing_city,
-				billing_state: billing_state,
-				billing_postal_code: billing_postal_code,
-				save_my_address: save_my_address ? '1' : '0',
-				tradefee_tax:  GetPriceValueAsInt( $J('#market_buynow_dialog_totals_localtax').html() ),
-				confirmation: this.m_confirmation
-			},
-			crossDomain: true,
-			xhrFields: {withCredentials: true}
-		}).done(function (data) {
-			BuyItemDialog.OnSuccess({responseJSON: data});
-		}).fail(function (jqxhr) {
-			// jquery doesn't parse json on fail
-			var data = $J.parseJSON(jqxhr.responseText);
-			if ( data.need_confirmation )
-			{
-				new Effect.BlindUp( 'market_buynow_dialog_paymentinfo_frame_container', { duration: 0.25 } );
-				$J('#market_buynow_confirmation_required').show();
-
-				buyItemDialog.m_confirmation = data.confirmation.confirmation_id;
-				if ( buyItemDialog.m_confirmation )
-				{
-					window.m_confirmationTimeout = setTimeout(function () { buyItemDialog.GetConfirmationState(); }, 1500);
-				}
-			}
-			else if ( buyItemDialog.m_confirmation )
-			{
-				buyItemDialog.CancelConfirmation();
-			}
-			else
-			{
-				BuyItemDialog.OnFailure({responseJSON: data});
-			}
-		});
-	},
-
-	OnCancel: function( event ) {
-		this.Dismiss();
-		event.stop();
-	},
-
-	OnSuccessEffects: function() {
-		$('market_buynow_dialog_cancel').hide();
-		$('market_buynow_dialog_cancel_close').show();
-
-		$('market_buynow_dialog_purchase_throbber').fade({ duration: 0.25 });
-		new Effect.BlindUp( 'market_buynow_dialog_paymentinfo_frame_container', { duration: 0.25 } );
-		new Effect.BlindUp( 'market_buynow_confirmation_required', { duration: 0.25 } );
-		new Effect.BlindDown( 'market_buynow_purchase_successful', { duration: 0.25 } );
-		new Effect.BlindDown( 'market_buynow_dialog_bottom_buttons', { duration: 0.25 } );
-
-		// Replace the listing row with a message that says this was purchased
-		var oOriginalItemName = Element.clone( this.m_oListingOriginalRow.select('.market_listing_item_name').first(), true );
-		this.m_oListingOriginalRow.update('');
-
-		var elMessage = new Element( 'div', {'class': 'market_listing_purchase_message' } );
-		var sItemNameSpanId = this.m_sElementPrefix + '_purchased_' + this.m_ulListingId;
-		elMessage.update(
-				'You purchased this <%1$s></%2$s>. View it in your <%3$s>inventory</%4$s>.'
-					.replace( '%1$s', 'span id="' + sItemNameSpanId + '"' )
-					.replace( '%2$s', 'span' )
-					.replace( '%3$s', 'a href="https://steamcommunity.com/my/inventory/"' )
-					.replace( '%4$s', 'a' ) );
-
-		this.m_oListingOriginalRow.appendChild( elMessage );
-		$(sItemNameSpanId).appendChild( oOriginalItemName );
-	},
-
-	OnSuccess: function( transport ) {
-		this.m_bPurchaseSuccess = true;
-		this.m_confirmation = 0;
-
-		if ( transport.responseJSON )
-		{
-			var rgNewWalletInfo = transport.responseJSON.wallet_info;
-			if ( rgNewWalletInfo && rgNewWalletInfo.success )
-			{
-				g_rgWalletInfo = rgNewWalletInfo;
-			}
-
-			var sWalletCurrencyCode = GetCurrencyCode( g_rgWalletInfo['wallet_currency'] );
-			$('marketWalletBalanceAmount').update( v_currencyformat( g_rgWalletInfo['wallet_balance'], sWalletCurrencyCode ) );
-
-			this.OnSuccessEffects();
-		}
-		else
-		{
-			this.OnFailureEffects();
-			this.DisplayError( 'There was a problem purchasing your item. The listing may have been removed. Refresh the page and try again.' );
-		}
-	},
-
-	OnFailureEffects: function() {
-		var queue = Effect.Queues.get('global');
-		queue.each(function(effect) { effect.cancel(); });
-
-		$('market_buynow_dialog_purchase').show();
-		$('market_buynow_dialog_purchase').setOpacity('0');
-		$('market_buynow_dialog_purchase').fade({ duration: 0.25, from: 0, to: 1 });
-		$('market_buynow_dialog_purchase_throbber').fade({ duration: 0.25 });
-	},
-
-	OnFailure: function( transport ) {
-		this.m_bPurchaseClicked = false;
-		this.OnFailureEffects();
-
-		if ( transport.responseJSON && transport.responseJSON.message )
-		{
-			this.DisplayError( transport.responseJSON.message );
-		}
-		else
-		{
-			this.DisplayError( 'There was a problem purchasing your item. The listing may have been removed. Refresh the page and try again.' );
-		}
-	},
-
-	CancelConfirmation: function() {
-		this.m_confirmationTries = 0;
-		if ( window.m_confirmationTimeout ) { clearTimeout( window.m_confirmationTimeout ); }
-		window.m_confirmationTimeout = 0;
-		if ( !this.m_bPurchaseSuccess )
-		{
-			BuyItemDialog.OnFailure({responseJSON: {message: "There was a problem purchasing your item. Something went wrong while waiting for you to confirm this action. Refresh the page and try again."}});
-			this.m_confirmation = 0;
-		}
-	},
-
-	GetConfirmationState: function() {
-		this.m_confirmationTries++;
-		this.BuyListing();
-	},
-
-	OnDocumentKeyPress: function( event ) {
-		if ( event.keyCode == Event.KEY_ESC )
-		{
-			this.Dismiss();
-			event.stop();
-		}
-	},
-
-	OnInputKeyPress: function( event ) {
-		if ( event.keyCode == Event.KEY_RETURN )
-		{
-			if ( this.m_bPurchaseSuccess )
-			{
-				this.OnConfirmationAccept( event );
-			}
-			else
-			{
-				this.OnAccept( event );
-			}
-		}
-	},
-
-	OnInputKeyUp: function( event ) {
-
-	}
-};
-
-function BuyMarketListing( sElementPrefix, listingid, appid, contextid, itemid )
-{
-	if ( !g_bLoggedIn )
-	{
-		showModal( 'NotLoggedInWarning', true );
-		return;
-	}
-
-	if ( !g_rgAssets[appid] || !g_rgAssets[appid][contextid] || !g_rgAssets[appid][contextid][itemid] )
-	{
-		return;
-	}
-
-	BuyItemDialog.Show( sElementPrefix, listingid, g_rgAssets[appid][contextid][itemid] );
-}
-
 function ObjectIsEmpty( object )
 {
 	for ( var property in object )
@@ -1595,25 +1039,6 @@ function LoadMarketHistory()
 		},
 		onComplete: function() { g_bBusyLoadingMarketHistory = false; }
 	});
-}
-
-function MarketCheckHash()
-{
-	if ( window.location.hash.length > 4 && window.location.hash.substr(0,4) == "#buy" )
-	{
-		var rgListing = window.location.hash.substr(4).split('|');
-		BuyMarketListing( rgListing[0], rgListing[1], rgListing[2], rgListing[3], rgListing[4] );
-	}
-	else if ( window.location.hash.length > 5 && window.location.hash.substr(0,5) == "#sell" )
-	{
-		var strAsset = window.location.hash.substr(5);
-		ShowModalContent('https://steamcommunity.com/my/inventory/?modal=1&market=1&sellOnLoad=1#' + strAsset, 'Choose an item from your inventory', 'https://steamcommunity.com/my/inventory/?modal=1&market=1&sellOnLoad=1#' + strAsset, false);
-	}
-	else if ( window.location.hash == "#myhistory" )
-	{
-		var oTabMyMarketHistory = $('tabMyMarketHistory');
-		oTabMyMarketHistory.click();
-	}
 }
 
 function InstallMarketActionMenuButtons()
@@ -1885,8 +1310,9 @@ function ProcessFilterData( data )
 
 			if ( cTags > 20 )
 			{
-				var elCategory = $J('<div class="econ_tag_filter_category"><div class="econ_tag_filter_category_label">' + oCategory.localized_name + '</div></div>');
-				var elDropdown = $J('<select name="' + "category_" + sCategory + '[]" class=""></select>' );
+				var elCategory = $J('<div class="econ_tag_filter_category"><div class="econ_tag_filter_category_label"></div></div>');
+				elCategory.children().text( oCategory.localized_name );
+				var elDropdown = $J('<select name="' + "category_" + V_EscapeHTML( sCategory ) + '[]" class=""></select>' );
 				var elOption = $J('<option value="any"></option>');
 				elOption.text( 'Any' );
 				elDropdown.append( elOption );
@@ -1916,7 +1342,7 @@ function ProcessFilterData( data )
 
 				// Put the sorted tags into the dropdown
 				$J.each( rgTags, function( k, oTag ) {
-					var elOption = $J('<option value="tag_'+ oTag.internal_name + '"></option>');
+					var elOption = $J('<option value="tag_'+ V_EscapeHTML( oTag.internal_name ) + '"></option>');
 					elOption.text( oTag.localized_name /* + " (" + oTag.matches + ")" */ );
 
 					if ( oTag.selected )
@@ -1947,11 +1373,12 @@ function ProcessFilterData( data )
 
 			if ( cTags <= 20 )
 			{
-				var elCategory = $J('<div class="econ_tag_filter_category"><div class="econ_tag_filter_category_label">' + oCategory.localized_name + '</div></div>');
+				var elCategory = $J('<div class="econ_tag_filter_category"><div class="econ_tag_filter_category_label"></div></div>');
+				elCategory.children().text( oCategory.localized_name );
 				$J.each( oCategory.tags, function( k, oTag ) {
-					var sFilterId = 'tag_' + sCategory + '_' + k;
+					var sFilterId = V_EscapeHTML( 'tag_' + sCategory + '_' + k );
 					var elFilterContainer = $J('<div class="econ_tag_filter_container"/>');
-					var elCheckbox = $J('<input id="' + sFilterId + '" class="econ_tag_filter_checkbox" type="checkbox" name="category_' + sCategory + '[]" value="tag_' + k + '"></input>');
+					var elCheckbox = $J('<input id="' + sFilterId + '" class="econ_tag_filter_checkbox" type="checkbox" name="category_' + V_EscapeHTML( sCategory ) + '[]" value="tag_' + V_EscapeHTML( k ) + '"></input>');
 
 					if ( oTag.selected )
 					{

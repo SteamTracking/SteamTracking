@@ -3,14 +3,14 @@
 
 import { o as e } from "./chunk~f025431ab0.js";
 import {
-  I as t,
-  L as n,
-  Pt as r,
+  Ct as t,
+  It as n,
+  R as r,
   S as i,
-  at as a,
-  bt as o,
-  k as s,
-  xt as c,
+  V as a,
+  k as o,
+  st as s,
+  wt as c,
   z as l,
 } from "./chunk~01cfc309bf.js";
 import { X as u, c as d, dt as f, st as p } from "./chunk~35b0bf48ef.js";
@@ -21,20 +21,20 @@ import { t as v } from "./chunk~eefd71512b.js";
 import { o as y } from "./chunk~af36c62e9f.js";
 import { l as b } from "./chunk~0111fcd096.js";
 import {
-  Cu as x,
-  Df as S,
-  Gs as C,
-  Hs as w,
-  Ji as T,
-  Jo as E,
-  Lf as D,
-  Qd as O,
-  Tm as k,
+  Cp as x,
+  Cu as S,
+  Df as C,
+  Gs as w,
+  Hs as T,
+  Ji as E,
+  Jo as D,
+  Lf as O,
+  Qd as k,
   Uo as A,
   Vi as j,
   Ws as ee,
-  cm as M,
-  mm as N,
+  Yf as M,
+  kp as N,
   nd as P,
   qc as te,
   r as ne,
@@ -43,14 +43,14 @@ import {
   zr as ae,
 } from "./main.js";
 import "./chunk~bf4b546728.js";
-var F = e(r()),
-  I = e(s()),
+var F = e(n()),
+  I = e(o()),
   L = `_2QW4jBjN1Zk-`,
   R = `wBp0X6XIyYg-`,
   z = `JGRxCB9gdso-`,
   B = `oLJu698DJfs-`,
   V = `KoQBt-5Be2g-`,
-  H = a(),
+  H = s(),
   U = (e) => {
     let {
         strLabel: t,
@@ -83,7 +83,7 @@ var F = e(r()),
             try {
               let n = await g.SearchCreatorHomeStore(t, i, e);
               if (e.token.reason || !c.current) return;
-              o.current = w(
+              o.current = T(
                 (0, H.jsx)(W, { list: n, fnSetCurator: r }),
                 c.current.element,
                 {
@@ -97,7 +97,7 @@ var F = e(r()),
               );
             } catch (t) {
               if (e.token.reason) return;
-              let n = D(t);
+              let n = O(t);
               console.log(
                 `SearchForCurator.SearchCreatorHomeStore error ` +
                   n.strErrorMsg,
@@ -108,7 +108,7 @@ var F = e(r()),
       },
       [r, i],
     );
-    return (0, H.jsx)(x, {
+    return (0, H.jsx)(S, {
       children: (0, H.jsx)(A, {
         type: `text`,
         label: t,
@@ -125,7 +125,7 @@ var F = e(r()),
       className: V,
       children: t.map((e) =>
         (0, H.jsx)(
-          C,
+          w,
           {
             onSelected: () => n(e),
             children: (0, H.jsxs)(`div`, {
@@ -151,7 +151,7 @@ var F = e(r()),
     let t = se();
     if (!t)
       return (0, H.jsx)(v, {
-        string: O(`#Loading`),
+        string: k(`#Loading`),
         position: `center`,
         size: `medium`,
       });
@@ -200,7 +200,7 @@ var F = e(r()),
             n.length,
             `)`,
             (0, H.jsx)(`span`, { children: `\xA0` }),
-            (0, H.jsx)(E, {
+            (0, H.jsx)(D, {
               onClick: () => a(!i),
               children: i ? (0, H.jsx)(te, {}) : (0, H.jsx)(ie, {}),
             }),
@@ -208,9 +208,9 @@ var F = e(r()),
         }),
         (0, H.jsx)(`hr`, {}),
         i
-          ? (0, H.jsx)(E, {
+          ? (0, H.jsx)(D, {
               onClick: () => a(!1),
-              children: O(`#Sale_ShowContents`),
+              children: k(`#Sale_ShowContents`),
             })
           : (0, H.jsx)(H.Fragment, {
               children: n.map((e) =>
@@ -252,9 +252,10 @@ var F = e(r()),
                       href:
                         N.COMMUNITY_BASE_URL +
                         `gid/` +
-                        k
-                          .InitFromClanID(t.clan_account_id, N.EUNIVERSE)
-                          .ConvertTo64BitString() +
+                        M.InitFromClanID(
+                          t.clan_account_id,
+                          N.EUNIVERSE,
+                        ).ConvertTo64BitString() +
                         `/partnerevents/edit/` +
                         t.gid_clan_event,
                       children: `Migrated: Event Editor Links: State hidden: ${t.hidden} published: ${t.published} sale/ vanity?: ${t.valve_approved_sale_vanity_id}`,
@@ -263,8 +264,8 @@ var F = e(r()),
               ],
             }),
             !!(!t.gid_clan_event || (t.hidden && !t.published)) &&
-              (0, H.jsx)(E, {
-                onClick: (e) => T((0, H.jsx)(J, { record: t }), P(e)),
+              (0, H.jsx)(D, {
+                onClick: (e) => E((0, H.jsx)(J, { record: t }), P(e)),
                 children: `Migrate Sale Page`,
               }),
           ],
@@ -337,7 +338,7 @@ var F = e(r()),
                   href:
                     N.COMMUNITY_BASE_URL +
                     `gid/` +
-                    k.InitFromClanID(r, N.EUNIVERSE).ConvertTo64BitString() +
+                    M.InitFromClanID(r, N.EUNIVERSE).ConvertTo64BitString() +
                     `/partnerevents/edit/` +
                     d,
                   target: `_blank`,
@@ -351,7 +352,7 @@ var F = e(r()),
   },
   oe = (e) => {
     let { creatorHome: t } = e,
-      n = k.InitFromClanID(t.GetClanAccountID(), N.EUNIVERSE),
+      n = M.InitFromClanID(t.GetClanAccountID(), N.EUNIVERSE),
       r = t.GetClanAccountID();
     return t
       ? (0, H.jsxs)(`div`, {
@@ -419,37 +420,37 @@ var F = e(r()),
         ];
       try {
         let i = N.COMMUNITY_BASE_URL + `migrate/ajaxcreateupdatesalepage`,
-          a = new URLSearchParams();
-        (a.append(`sessionid`, M()),
-          a.append(`salePageID`, e),
-          a.append(`clanAccountID`, `` + t),
-          n && a.append(`gidClanEvent`, n));
-        let o = await I.default.post(i, a, { withCredentials: !0 });
-        if (o?.status == 200 && o?.data?.success == 1 && o?.data?.gidClanEvent)
+          o = new URLSearchParams();
+        (o.append(`sessionid`, x()),
+          o.append(`salePageID`, e),
+          o.append(`clanAccountID`, `` + t),
+          n && o.append(`gidClanEvent`, n));
+        let s = await I.default.post(i, o, { withCredentials: !0 });
+        if (s?.status == 200 && s?.data?.success == 1 && s?.data?.gidClanEvent)
           return (
-            l(() => {
+            a(() => {
               r.gid_clan_event ||
-                ((r.gid_clan_event = o.data.gidClanEvent),
+                ((r.gid_clan_event = s.data.gidClanEvent),
                 (r.clan_account_id = t),
                 (r.hidden = !0),
                 (r.published = !1),
                 (r.valve_approved_sale_vanity_id = !0));
             }),
-            [o.data.msg || `Success`, !0, o.data.gidClanEvent]
+            [s.data.msg || `Success`, !0, s.data.gidClanEvent]
           );
         {
-          let e = D(o);
+          let e = O(s);
           return (
             console.error(
               `CMigrateSaleStore.LoadSalePageMigrationInfo: failed with ` +
                 e.strErrorMsg,
               e,
             ),
-            [o.data.msg || `Failed`, !1, void 0]
+            [s.data.msg || `Failed`, !1, void 0]
           );
         }
       } catch (e) {
-        let t = D(e);
+        let t = O(e);
         console.error(
           `CMigrateSaleStore.MigrateOrUpdateSalePage: caught error with ` +
             t.strErrorMsg,
@@ -467,14 +468,14 @@ var F = e(r()),
     async InternalLoadSalePageMigrationInfo() {
       try {
         let e = N.COMMUNITY_BASE_URL + `migrate/ajaxgetsalepagestomigrate`,
-          t = { sessionid: M() },
+          t = { sessionid: x() },
           n = await I.default.get(e, { params: t, withCredentials: !0 });
         if (
           ((this.m_bLoadComplete = !0),
           n?.status == 200 && n?.data?.success == 1 && n?.data?.data)
         )
           return (
-            l(() => {
+            a(() => {
               n.data.data.forEach((e) => {
                 (this.m_mapSaleIDToInfo.set(e.sale_page_id, e),
                   this.m_listSaleState.push(
@@ -489,7 +490,7 @@ var F = e(r()),
             this.m_listSaleState
           );
         {
-          let e = D(n);
+          let e = O(n);
           console.error(
             `CMigrateSaleStore.LoadSalePageMigrationInfo: failed with ` +
               e.strErrorMsg,
@@ -497,7 +498,7 @@ var F = e(r()),
           );
         }
       } catch (e) {
-        let t = D(e);
+        let t = O(e);
         console.error(
           `CMigrateSaleStore.LoadSalePageMigrationInfo: caught error with ` +
             t.strErrorMsg,
@@ -511,11 +512,11 @@ var F = e(r()),
       return ((e.s_Singleton ||= new e()), e.s_Singleton);
     }
     constructor() {
-      t(this);
+      r(this);
     }
   };
-(S([n], Y.prototype, `m_mapSaleIDToInfo`, void 0),
-  S([n], Y.prototype, `m_listSaleState`, void 0));
+(C([l], Y.prototype, `m_mapSaleIDToInfo`, void 0),
+  C([l], Y.prototype, `m_listSaleState`, void 0));
 function se() {
   let [e, t] = F.useState(!Y.Get().BHasLoadCompleted());
   return (
@@ -530,7 +531,7 @@ function se() {
 }
 var X = class e {
   constructor() {
-    t(this);
+    r(this);
   }
   m_rgApps = [];
   m_rgClanAccountIDs = [];
@@ -567,17 +568,17 @@ var X = class e {
       i > 0;
     ) {
       let t = Math.min(i, 100),
-        a = { offset: e, nBatchSize: t, start_appid: n },
-        o = N.COMMUNITY_BASE_URL + `migrate/ajaxgetallapps`,
-        s = null;
+        o = { offset: e, nBatchSize: t, start_appid: n },
+        s = N.COMMUNITY_BASE_URL + `migrate/ajaxgetallapps`,
+        c = null;
       try {
-        let n = await I.default.get(o, {
-          params: a,
+        let n = await I.default.get(s, {
+          params: o,
           withCredentials: !0,
           cancelToken: r?.token,
         });
         if (n?.data?.success == 1 && n.data.apps) {
-          (l(() => {
+          (a(() => {
             if (e > this.m_rgApps.length)
               for (let t = this.m_rgApps.length; t < e; t++)
                 this.m_rgApps[t] = null;
@@ -587,15 +588,15 @@ var X = class e {
             (i -= t));
           continue;
         }
-        s = D(n?.data);
+        c = O(n?.data);
       } catch (e) {
-        s = D(e);
+        c = O(e);
       }
       throw Error(
         `ajax request failed with error ` +
-          s.errorCode +
+          c.errorCode +
           `:"` +
-          s.strErrorMsg +
+          c.strErrorMsg +
           `"`,
       );
     }
@@ -624,15 +625,15 @@ var X = class e {
         );
         return;
       }
-      a = D(e?.data);
+      a = O(e?.data);
     } catch (e) {
-      a = D(e);
+      a = O(e);
     }
     console.error(`FetchClans: ajax request failed with error`, a.strErrorMsg);
   }
 };
-(S([n.shallow], X.prototype, `m_rgApps`, void 0),
-  S([n.shallow], X.prototype, `m_rgClanAccountIDs`, void 0));
+(C([l.shallow], X.prototype, `m_rgApps`, void 0),
+  C([l.shallow], X.prototype, `m_rgClanAccountIDs`, void 0));
 var ce = `vvKfa--ozEA-`,
   le = `oZ8bKUw8W-4-`,
   ue = `EZ-PZVqoIHM-`,
@@ -842,25 +843,25 @@ async function ve(e, t, n, r, i) {
           i(a.AnnouncementGID, !0));
       }
     } catch (e) {
-      let t = D(e);
+      let t = O(e);
       (console.error(`MigrateEvents: ` + t.strErrorMsg.slice(0, 512), t),
         i(a.AnnouncementGID, !1));
     }
   }
 }
 function ye(e) {
-  let [t, n] = F.useState(!0);
+  let [n, r] = F.useState(!0);
   return (
     F.useEffect(() => {
-      (h.Init(), Promise.all([]).then(() => n(!1)));
+      (h.Init(), Promise.all([]).then(() => r(!1)));
     }, []),
-    t
+    n
       ? (0, H.jsx)(v, { position: `center`, size: `medium` })
       : (0, H.jsxs)(c, {
           children: [
-            (0, H.jsx)(o, { path: u.MigrateSaleEvents(), component: G }),
-            (0, H.jsx)(o, { path: u.MigrateEvents(), component: ge }),
-            (0, H.jsx)(o, { component: ae }),
+            (0, H.jsx)(t, { path: u.MigrateSaleEvents(), component: G }),
+            (0, H.jsx)(t, { path: u.MigrateEvents(), component: ge }),
+            (0, H.jsx)(t, { component: ae }),
           ],
         })
   );

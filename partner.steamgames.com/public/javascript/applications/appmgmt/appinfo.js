@@ -1,7 +1,7 @@
 /**** (c) Valve Corporation. Use is governed by the terms of the Steam Subscriber Agreement http://store.steampowered.com/subscriber_agreement/.
  ****/
 
-import { Dt as e, k as t } from "./chunk~de7f2df91c.js";
+import { rt as e, tn as t } from "./chunk~de7f2df91c.js";
 import { t as n } from "./chunk~0278ae6236.js";
 var r = `061818254b2c99ac49e6626adb128ed1282a392f`,
   i = class {
@@ -41,13 +41,13 @@ var r = `061818254b2c99ac49e6626adb128ed1282a392f`,
     BIsApplicationOrTool() {
       return this.apptype == 4 || this.apptype == 2;
     }
-    BuildAppURL(e, r) {
-      return e
-        ? t.MEDIA_CDN_COMMUNITY_URL +
+    BuildAppURL(t, r) {
+      return t
+        ? e.MEDIA_CDN_COMMUNITY_URL +
             `images/apps/` +
             this.appid +
             `/` +
-            e +
+            t +
             `.jpg`
         : n(r, `small`, `web`);
     }
@@ -78,7 +78,7 @@ var r = `061818254b2c99ac49e6626adb128ed1282a392f`,
     }
     SerializeToCacheObject() {
       return (
-        e(
+        t(
           this.m_bInitialized,
           `Attempting to serialize an uninitialized AppInfo object for caching!`,
         ),

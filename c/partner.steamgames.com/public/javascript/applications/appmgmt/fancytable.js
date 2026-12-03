@@ -1,5 +1,5 @@
 import { _, _, _, _, _, _, _, _, _, _, _, _, _ } from "./chunk~de7f2df91c.js";
-import { _, _, _, _, _, _ } from "./chunk~bd90a5fce7.js";
+import { _, _, _, _, _, _ } from "./chunk~25a6634263.js";
 import { _, _ } from "./chunk~1fa4b8f2ff.js";
 import { _ } from "./chunk~e7f5a67b58.js";
 import { _, _, _, _, _ } from "./chunk~5ab42519dc.js";
@@ -58,6 +58,11 @@ var _ = _(_(), 1),
               _: _.readUint32,
               _: _.writeUint32,
             },
+            steam_machine_sessions: {
+              _: 34,
+              _: _.readUint32,
+              _: _.writeUint32,
+            },
             total_playtime_percentagex100: {
               _: 27,
               _: _.readUint32,
@@ -90,6 +95,11 @@ var _ = _(_(), 1),
             },
             windows_playtime_percentagex100: {
               _: 33,
+              _: _.readUint32,
+              _: _.writeUint32,
+            },
+            steam_machine_playtime_percentagex100: {
+              _: 35,
               _: _.readUint32,
               _: _.writeUint32,
             },
@@ -311,6 +321,11 @@ var _ = _(_(), 1),
               _: _.readUint32,
               _: _.writeUint32,
             },
+            steam_machine_rank: {
+              _: 8,
+              _: _.readUint32,
+              _: _.writeUint32,
+            },
           },
         }),
         _.sm_m
@@ -519,6 +534,11 @@ var _ = _(_(), 1),
               _: 15,
               _: _.readUint32,
               _: _.writeUint32,
+            },
+            played_steam_machine: {
+              _: 17,
+              _: _.readBool,
+              _: _.writeBool,
             },
             parent_appid: {
               _: 16,
@@ -808,6 +828,10 @@ var _ = _(_(), 1),
             },
             windows_ranking: {
               _: 7,
+              _: _,
+            },
+            steam_machine_ranking: {
+              _: 8,
               _: _,
             },
           },

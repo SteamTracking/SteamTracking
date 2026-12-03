@@ -12,30 +12,30 @@ import {
 } from "./chunk~01cfc309bf.js";
 import { N as s } from "./chunk~f57d770d64.js";
 import {
-  $v as c,
-  Ad as l,
-  Il as u,
-  La as d,
-  Lc as f,
-  Sd as p,
-  Wv as m,
-  bx as h,
-  cx as g,
-  ei as _,
-  en as ee,
-  ht as te,
-  in as ne,
-  ou as v,
-  ox as y,
-  rx as b,
-  uu as x,
-  vx as S,
-  xd as C,
-  yy as w,
+  Bl as c,
+  Cx as l,
+  Cy as u,
+  Ed as d,
+  Jv as f,
+  Pd as p,
+  Ra as m,
+  Td as h,
+  Vc as g,
+  an as _,
+  dx as v,
+  gt as y,
+  lx as b,
+  mu as x,
+  ox as S,
+  ry as ee,
+  ti as te,
+  tn as ne,
+  uu as C,
+  xx as w,
 } from "./main.js";
 var T = e(t(), 1);
 function E(e) {
-  let { data: t } = m(e);
+  let { data: t } = f(e);
   return (0, T.useMemo)(
     () => (t ? (t.item_type == 0 ? [t.appid] : t.included_appids || []) : []),
     [t],
@@ -47,11 +47,11 @@ function D(e) {
   return Array.from(new Set(t));
 }
 function O(e) {
-  let { data: t } = m({ appid: e });
+  let { data: t } = f({ appid: e });
   return t?.appid || e;
 }
 function re(e) {
-  let { data: t } = m(e);
+  let { data: t } = f(e);
   return (0, T.useMemo)(() => {
     if (t && t.related_items && t.related_items.parent_appid)
       return { appid: t.related_items.parent_appid };
@@ -64,15 +64,15 @@ function ae(e) {
   return (0, T.useMemo)(() => (e ? { packageid: e } : void 0), [e]);
 }
 async function k(e, t) {
-  let n = C(S.STORE_BASE_URL, t, h.country_code);
+  let n = h(w.STORE_BASE_URL, t, l.country_code);
   return (await (await fetch(n)).json()).rgOwnedApps || [];
 }
 async function oe(e, t, n) {
   return (await k(e, t)).includes(n);
 }
 function A() {
-  let e = w(),
-    t = y.accountid;
+  let e = u(),
+    t = b.accountid;
   return a(j(e, t));
 }
 function j(e, t) {
@@ -94,14 +94,14 @@ function se(e, t, n) {
   };
 }
 function M(e) {
-  let t = w(),
-    n = y.accountid,
+  let t = u(),
+    n = b.accountid,
     { data: r } = a(se(t, n, e));
   return r === void 0 ? void 0 : r;
 }
 function N(e) {
   let t = o(),
-    n = y.accountid;
+    n = b.accountid;
   return T.useCallback(
     (r) => {
       t.setQueryData(P(n), (t) =>
@@ -115,7 +115,7 @@ function P(e) {
   return [`AccountOwnedApps`, e ?? 0];
 }
 function F(e) {
-  let { data: t } = m(e && `appid` in e ? void 0 : e),
+  let { data: t } = f(e && `appid` in e ? void 0 : e),
     { data: n } = A(),
     r;
   return (
@@ -144,7 +144,7 @@ var I = e(n(), 1),
   })({});
 function G(e) {
   let { id: t, active: n, bIsHoverMode: r, eGrowOnActivate: i } = e,
-    { data: a } = m(t),
+    { data: a } = f(t),
     o = T.useRef(0),
     s = T.useRef(null);
   T.useLayoutEffect(() => {
@@ -153,16 +153,16 @@ function G(e) {
   let c = (e) => {
       o.current = e.currentTarget.currentTime;
     },
-    u = l(t),
-    d = n && !u ? t : void 0,
-    f = x(d),
-    p = x(d, !0);
-  if ((r && b.IN_MOBILE) || !n || !a || !a.visible) return null;
-  if (u) return (0, V.jsx)(q, { id: t });
-  if (!f) return null;
-  let h = f.filter(K);
+    l = p(t),
+    u = n && !l ? t : void 0,
+    d = x(u),
+    m = x(u, !0);
+  if ((r && S.IN_MOBILE) || !n || !a || !a.visible) return null;
+  if (l) return (0, V.jsx)(q, { id: t });
+  if (!d) return null;
+  let h = d.filter(K);
   if (h.length === 0)
-    return p?.some(K)
+    return m?.some(K)
       ? (0, V.jsx)(q, { id: t })
       : a && a.related_items?.parent_appid && (a.type == 1 || a.type == 12)
         ? (0, V.jsx)(G, { ...e, id: { appid: a.related_items.parent_appid } })
@@ -193,7 +193,7 @@ function K(e) {
 }
 function q(e) {
   let { id: t } = e,
-    { data: n } = c(t),
+    { data: n } = ee(t),
     [r, i] = T.useState(0),
     a = T.useMemo(
       () =>
@@ -203,7 +203,7 @@ function q(e) {
       [n],
     );
   return (
-    u(() => {
+    c(() => {
       a.length > 0 && i((e) => (e + 1) % a.length);
     }, U),
     a.length == 0
@@ -215,7 +215,7 @@ function q(e) {
               `img`,
               {
                 className: (0, I.default)(B, t == r && `_8Ek7qtVBxvk-`),
-                src: f(e, `600x338`),
+                src: g(e, `600x338`),
                 alt: ``,
               },
               e.filename,
@@ -230,30 +230,30 @@ function J(e) {
     ? null
     : (0, V.jsx)(V.Fragment, {
         children: t.microtrailer?.map((e) =>
-          b.IN_CLIENT && e.type == `video/mp4`
+          S.IN_CLIENT && e.type == `video/mp4`
             ? null
             : (0, V.jsx)(
                 `source`,
-                { src: v(t, e.filename || ``), type: e.type },
+                { src: C(t, e.filename || ``), type: e.type },
                 e.filename,
               ),
         ),
       });
 }
 function ce(e, t, n) {
-  let i = ne(),
-    a = h.accountid;
+  let i = _(),
+    a = l.accountid;
   return r({
     mutationKey: [`useUpdateWishlist`, e, a, t],
     mutationFn: async () => {
       if (e == null) return;
       let r =
-          S.STORE_BASE_URL +
+          w.STORE_BASE_URL +
           `api/` +
           (t ? `addtowishlist` : `removefromwishlist`),
         i = new FormData();
       (i.append(`appid`, `` + e),
-        i.append(`sessionid`, g()),
+        i.append(`sessionid`, v()),
         n && i.append(`snr`, n));
       let a = await fetch(r, {
         method: `POST`,
@@ -272,7 +272,7 @@ function ce(e, t, n) {
       e != null && i(t ? void 0 : [e], t ? [e] : void 0);
     },
     onSuccess: () => {
-      p();
+      d();
     },
   });
 }
@@ -289,7 +289,7 @@ var de = (e) => {
         className: `ImpressionTrackedElement`,
         children: e.children,
       });
-    return t ? (0, V.jsx)(ee, { appID: t, children: n }) : n;
+    return t ? (0, V.jsx)(ne, { appID: t, children: n }) : n;
   },
   Y = T.createContext(!1),
   fe = `100% 0px 100% 0px`,
@@ -302,7 +302,7 @@ function Z() {
   return X() >= 940;
 }
 function Q() {
-  d();
+  m();
   let [e, t] = (0, T.useState)(() => X());
   return (
     (0, T.useEffect)(() => {
@@ -367,23 +367,23 @@ function be(e) {
     className: (0, I.default)(_e, n && `lDd-amB-eCU-`),
     children: [
       r == `X`
-        ? (0, V.jsx)(_, { button: `X`, "aria-label": `X` })
+        ? (0, V.jsx)(te, { button: `X`, "aria-label": `X` })
         : (0, V.jsx)(`img`, { src: ve, alt: `Y` }),
       (0, V.jsx)(`div`, { children: t }),
     ],
   });
 }
 function xe(e, t, n, i = 0) {
-  let a = te(),
-    o = h.accountid;
+  let a = y(),
+    o = l.accountid;
   return r({
     mutationKey: [`useUpdateAppIgnore`, e, o, t],
     mutationFn: async () => {
       if (e == null) return;
-      let r = S.STORE_BASE_URL + `recommended/ignorerecommendation`,
+      let r = w.STORE_BASE_URL + `recommended/ignorerecommendation`,
         a = new FormData();
       (a.append(`appid`, `` + e),
-        a.append(`sessionid`, g()),
+        a.append(`sessionid`, v()),
         a.append(`remove`, t ? `0` : `1`),
         n && a.append(`snr`, n),
         a.append(`ignore_reason`, `` + i));
@@ -404,7 +404,7 @@ function xe(e, t, n, i = 0) {
       e != null && a(t ? void 0 : [e], t ? [e] : void 0);
     },
     onSuccess: () => {
-      p();
+      d();
     },
   });
 }

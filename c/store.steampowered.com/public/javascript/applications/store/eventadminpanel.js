@@ -44,8 +44,6 @@ import {
   _,
   _,
   _,
-  _,
-  _,
 } from "./main.js";
 async function _(_) {
   let {
@@ -5749,18 +5747,13 @@ var _;
   _.GetOptInDemoStats = _;
 })((_ ||= {}));
 function _() {
-  let _ = _(`promotion_operation_token`, `application_config`);
-  return _
-    ? _(new _(_.WEBAPI_BASE_URL, _)).GetServiceTransport()
-    : (_(!1, `GetPromotionWriteAccess: promotion operation token is missing`),
-      null);
+  return _(new _(_.WEBAPI_BASE_URL)).GetServiceTransport();
 }
 function _(_, _) {
-  let [_] = (0, _.useState)(() => _());
+  let [_] = (0, _.useState)(_);
   return _({
     queryKey: [`usePromotionPlanBySalePage`, _],
     queryFn: async () => {
-      if (!_) return null;
       let _ = _.Init(_),
         _ = new _();
       (_.set_clan_account_id(_),
@@ -5774,7 +5767,6 @@ function _(_, _) {
         .map((_) => _.promotion_id());
     },
     placeholderData: null,
-    enabled: !!_,
   }).data;
 }
 var _ = 0;

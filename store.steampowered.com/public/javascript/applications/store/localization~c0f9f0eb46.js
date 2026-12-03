@@ -3,7 +3,7 @@
 
 import { o as e, r as t } from "./chunk~f025431ab0.js";
 import { It as n } from "./chunk~01cfc309bf.js";
-import { Lb as r, Rb as i } from "./main.js";
+import { Bb as r, Vb as i } from "./main.js";
 var a = e(n(), 1),
   ee = t({
     AchievementBlock: () => M,

@@ -236,6 +236,8 @@ import {
   _,
   _,
   _,
+  _,
+  _,
 } from "./chunk~6b8ddcaac8.js";
 import {
   _,
@@ -3782,6 +3784,19 @@ function _(_) {
       });
 }
 function _(_) {
+  let { data: _ } = _(_?.reservation_package),
+    { data: _ } = _(_?.psu_less_package),
+    _ = _(_?.reservation_package),
+    { data: _ } = _(_),
+    { eHardwareLoadingState: _ } = _(
+      (_?.purchase_requires_purchasable_packages ?? []).filter(Boolean),
+    );
+  return (
+    !_ ||
+    (!!_ && (!_.psu_less_package || !!_) && _ !== void 0 && _ != _.k_Loading)
+  );
+}
+function _(_) {
   let { reservationDef: _, section: _, reservedHardwareDetail: _ } = _,
     { data: _ } = _(_.reservation_package),
     { data: _ } = _(_.psu_less_package),
@@ -4297,71 +4312,79 @@ function _(_) {
       !!_.internal_section_data?.reservation_advanced
         ?.collection_time_allow_multiple_models,
   );
-  if ((_(_), !_ || !_ || !_)) return null;
-  let _ = _?.find((_) => _.reservation_package == _.package_id);
-  return (0, _.jsx)(_, {
-    reservationLayout: _,
-    children: (0, _.jsxs)(`div`, {
-      className: _,
-      children: [
-        (0, _.jsxs)(`div`, {
+  _(_);
+  let _ = _ && _?.find((_) => _.reservation_package == _.package_id),
+    _ = _(_),
+    [_, _] = (0, _.useState)(_?.reservation_package);
+  _ && _ != _?.reservation_package && _(_?.reservation_package);
+  let _ = _?.find((_) => _.reservation_package == _) ?? _,
+    _ = _ != _;
+  return !_ || !_ || !_
+    ? null
+    : (0, _.jsx)(_, {
+        reservationLayout: _,
+        children: (0, _.jsxs)(`div`, {
           className: _,
           children: [
-            (0, _.jsx)(`div`, {
+            (0, _.jsxs)(`div`, {
               className: _,
+              children: [
+                (0, _.jsx)(`div`, {
+                  className: _,
+                  children:
+                    _ &&
+                    (0, _.jsx)(_, {
+                      reservationDef: _,
+                    }),
+                }),
+                (0, _.jsx)(`div`, {
+                  className: _,
+                  children:
+                    _ &&
+                    (0, _.jsxs)(_.Fragment, {
+                      children: [
+                        (0, _.jsx)(_, {
+                          reservationDef: _,
+                        }),
+                        (0, _.jsx)(_, {
+                          reservationDef: _,
+                        }),
+                      ],
+                    }),
+                }),
+              ],
+            }),
+            (0, _.jsxs)(`div`, {
+              className: _,
+              children: [
+                (0, _.jsx)(_, {
+                  rgPackageTuples: _,
+                  rgHardwareDetails: _,
+                  bAllowMultipleModels: _,
+                  selectedProduct: _,
+                }),
+                (0, _.jsx)(_, {
+                  rgPackageTuples: _,
+                  rgProductConfigs: _,
+                  language: _,
+                  selected: _,
+                  setSelected: _,
+                }),
+              ],
+            }),
+            (0, _.jsx)(`div`, {
+              className: _(_, _ && `qdhpclZ0IzA-`),
+              inert: _,
               children:
                 _ &&
                 (0, _.jsx)(_, {
+                  ..._,
                   reservationDef: _,
                 }),
             }),
-            (0, _.jsx)(`div`, {
-              className: _,
-              children:
-                _ &&
-                (0, _.jsxs)(_.Fragment, {
-                  children: [
-                    (0, _.jsx)(_, {
-                      reservationDef: _,
-                    }),
-                    (0, _.jsx)(_, {
-                      reservationDef: _,
-                    }),
-                  ],
-                }),
-            }),
           ],
         }),
-        (0, _.jsxs)(`div`, {
-          className: _,
-          children: [
-            (0, _.jsx)(_, {
-              rgPackageTuples: _,
-              rgHardwareDetails: _,
-              bAllowMultipleModels: _,
-              selectedProduct: _,
-            }),
-            (0, _.jsx)(_, {
-              rgPackageTuples: _,
-              rgProductConfigs: _,
-              language: _,
-              selected: _,
-              setSelected: _,
-            }),
-          ],
-        }),
-        (0, _.jsx)(`div`, {
-          className: _,
-          children:
-            _ &&
-            (0, _.jsx)(_, {
-              ..._,
-              reservationDef: _,
-            }),
-        }),
-      ],
-    }),
-  });
+      });
 }
 function _(_, _, _) {
   if (_ && _.length != 0) {
@@ -4662,9 +4685,16 @@ function _(_) {
 }
 function _(_) {
   let _ = _(),
-    _ = _();
+    _ = _(),
+    _ = _(_());
   (0, _.useEffect)(() => {
     if (_ && _.length > 0) {
+      new Set(
+        _.flatMap((_) => [
+          _.psu_less_package,
+          ...(_.purchase_requires_purchasable_packages ?? []),
+        ]).filter((_) => !!_),
+      ).forEach((_) => _.prefetchQuery(_(_, _)));
       let _ = new Set(_.map((_) => _.reservation_package).filter((_) => !!_));
       _.size > 0 &&
         Array.from(_).forEach((_) => {
@@ -4678,7 +4708,7 @@ function _(_) {
           }
         });
     }
-  }, [_, _, _]);
+  }, [_, _, _, _]);
 }
 var _ = `CxHAWKdNnYI-`,
   _ = `aX8eDU3ZLpM-`,
@@ -6470,22 +6500,29 @@ function _(_, _, _, _, _, _) {
     PruneFacetsForCurrentUser() {
       let _ = this.m_viewer;
       (this.m_prunedFacets.forEach((_) => {
-        _.facetValues = _.facetValues.filter((_) =>
-          _.facetValue.type === _.k_EContentDescriptor
-            ? !_ ||
+        _.facetValues = _.facetValues.filter((_) => {
+          if (_.facetValue.type === _.k_EContentDescriptor)
+            return (
+              !_ ||
               !_.setExcludedContentDescriptors.has(
                 _.facetValue.contentDescriptor,
               )
-            : _.facetValue.type === _.k_ELanguage
-              ? !_ || _.facetValue.language === 0
-                ? !0
-                : _.setSecondaryLanguages.size === 0 && _.ePrimaryLanguage === 0
-                  ? !1
-                  : _.ePrimaryLanguage === _.facetValue.language ||
-                    (_.facetValue.language != null &&
-                      _.setSecondaryLanguages.has(_.facetValue.language))
-              : _.facetValue.type !== _.k_EUserPreference || !!_?.bSignedIn,
-        );
+            );
+          if (_.facetValue.type === _.k_ELanguage)
+            return !_ || _.facetValue.language === 0
+              ? !0
+              : _.setSecondaryLanguages.size === 0 && _.ePrimaryLanguage === 0
+                ? !1
+                : _.ePrimaryLanguage === _.facetValue.language ||
+                  (_.facetValue.language != null &&
+                    _.setSecondaryLanguages.has(_.facetValue.language));
+          if (_.facetValue.type === _.k_EUserPreference) return !!_?.bSignedIn;
+          if (_.facetValue.type === _.k_EAppType) {
+            let _ = _(_.facetValue);
+            return _ !== `video` && _ !== `hardware`;
+          }
+          return !0;
+        });
       }),
         (this.m_prunedFacets = this.m_prunedFacets.filter(
           (_) => _.facetValues.length > 0,
@@ -29299,8 +29336,7 @@ var _ = class _ {
         this.m_serviceTransport = _.GetServiceTransport();
         return;
       }
-      let _ = _(`loyalty_webapi_token`, `application_config`),
-        _ = _(new _(_.WEBAPI_BASE_URL, _ || void 0));
+      let _ = _(new _(_.WEBAPI_BASE_URL));
       this.m_serviceTransport = _.GetServiceTransport();
     }
     async GetDiscounts(_) {
@@ -34145,11 +34181,7 @@ var _ = class _ {
 _([_], _.prototype, `m_mapMasterAppToBenefitApps`, void 0);
 var _;
 function _() {
-  if (!_) {
-    let _ = _(`loyalty_webapi_token`, `application_config`);
-    _ = _(new _(_.WEBAPI_BASE_URL, _ || void 0)).GetServiceTransport();
-  }
-  return _;
+  return ((_ ||= _(new _(_.WEBAPI_BASE_URL)).GetServiceTransport()), _);
 }
 async function _(_) {
   try {
@@ -39786,8 +39818,7 @@ var _ = class _ {
         ));
   }
   constructor() {
-    let _ = _(`loyalty_webapi_token`, `application_config`),
-      _ = _(new _(_.WEBAPI_BASE_URL, _ || void 0));
+    let _ = _(new _(_.WEBAPI_BASE_URL));
     ((this.m_serviceTransport = _.GetServiceTransport()),
       (this.m_anonymousServiceTransport = _.GetAnonymousServiceTransport()));
   }

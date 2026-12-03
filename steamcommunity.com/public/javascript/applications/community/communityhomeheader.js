@@ -2,7 +2,7 @@
  ****/
 
 import { o as e } from "./chunk~f025431ab0.js";
-import { Ct as t, Pt as n, at as r, k as i } from "./chunk~01cfc309bf.js";
+import { Et as t, It as n, k as r, st as i } from "./chunk~01cfc309bf.js";
 import { t as a } from "./chunk~af36c62e9f.js";
 import { i as o } from "./chunk~a7c5e71e12.js";
 import {
@@ -11,10 +11,10 @@ import {
   Pd as l,
   Qd as u,
   Su as d,
-  Uo as f,
-  bu as p,
-  mm as m,
-  um as h,
+  Tp as f,
+  Uo as p,
+  bu as m,
+  kp as h,
   yl as g,
 } from "./main.js";
 var _ = e(n()),
@@ -43,13 +43,13 @@ var _ = e(n()),
   z = `Z6wvpAwZe1o-`,
   B = `PU7Ky5WGGPY-`,
   V = `_8HF2GkWbNoc-`,
-  H = e(i());
+  H = e(r());
 function U() {
   let e = (0, _.useMemo)(
-      () => h(`personalapps`, `application_config`) || [],
+      () => f(`personalapps`, `application_config`) || [],
       [],
     ),
-    t = (0, _.useMemo)(() => h(`popularapps`, `application_config`) || [], []),
+    t = (0, _.useMemo)(() => f(`popularapps`, `application_config`) || [], []),
     n = [...e, ...t];
   return n.length
     ? {
@@ -59,10 +59,10 @@ function U() {
     : { isLoading: !1, data: { personalAppIds: e, popularAppIds: t } };
 }
 async function W(e) {
-  let t = `${m.COMMUNITY_BASE_URL}actions/SearchApps/${e}`;
+  let t = `${h.COMMUNITY_BASE_URL}actions/SearchApps/${e}`;
   return (await H.default.get(t)).data;
 }
-var G = r();
+var G = i();
 function K() {
   let e = (0, _.useRef)(void 0);
   return (
@@ -90,7 +90,7 @@ function K() {
             }),
             (0, G.jsx)(c, {
               className: S,
-              href: `${m.COMMUNITY_BASE_URL}search/users/`,
+              href: `${h.COMMUNITY_BASE_URL}search/users/`,
               children: u(`#Community_Home_Header_AddFriend_Button`),
             }),
           ],
@@ -137,7 +137,7 @@ function q() {
                 children: [
                   (0, G.jsx)(`div`, {
                     className: D,
-                    children: (0, G.jsx)(f, {
+                    children: (0, G.jsx)(p, {
                       onChange: async (e) => {
                         t(e.target.value);
                         let n = await W(e.target.value);
@@ -163,7 +163,7 @@ function q() {
                     (0, G.jsx)(
                       c,
                       {
-                        href: `${m.COMMUNITY_BASE_URL}app/${e.appid}`,
+                        href: `${h.COMMUNITY_BASE_URL}app/${e.appid}`,
                         className: `-F05C2uuY7c-`,
                         children: e.name,
                       },
@@ -186,7 +186,7 @@ function J(e) {
           (0, G.jsx)(`div`, { className: j, children: n }),
           (0, G.jsx)(`div`, {
             "flow-children": `row`,
-            className: p(M, r ? F : null),
+            className: m(M, r ? F : null),
             children: t.map((e, t) => (0, G.jsx)(Y, { appId: e }, t)),
           }),
         ],
@@ -197,7 +197,7 @@ function Y(e) {
   return t
     ? (0, G.jsx)(c, {
         className: N,
-        href: `${m.COMMUNITY_BASE_URL}app/${e.appId}`,
+        href: `${h.COMMUNITY_BASE_URL}app/${e.appId}`,
         children: (0, G.jsx)(`img`, {
           className: P,
           src: t.GetAssets().GetLibraryCapsuleURL(),
@@ -250,13 +250,13 @@ function $(e) {
         let i = t ? t === e.id : r === 0,
           a = e.id ? `${X}=${e.id}` : ``,
           o = n ? `${Z}=${n}` : ``,
-          s = `${m.COMMUNITY_BASE_URL}${o || a ? `?` : ``}${o}${a ? `&` : ``}${a}`;
+          s = `${h.COMMUNITY_BASE_URL}${o || a ? `?` : ``}${o}${a ? `&` : ``}${a}`;
         return (0, G.jsx)(
           c,
           {
             id: e.id,
             href: s,
-            className: p(I, i ? L : null),
+            className: m(I, i ? L : null),
             children: u(e.label),
           },
           e.id,
@@ -282,10 +282,10 @@ function te(e) {
         let i = n ? n === e.id : r === 0,
           a = t ? `${X}=${t}` : ``,
           o = e.id ? `${Z}=${e.id}` : ``,
-          s = `${m.COMMUNITY_BASE_URL}${o || a ? `?` : ``}${o}${a ? `&` : ``}${a}`;
+          s = `${h.COMMUNITY_BASE_URL}${o || a ? `?` : ``}${o}${a ? `&` : ``}${a}`;
         return (0, G.jsx)(
           c,
-          { href: s, className: p(z, i ? B : null), children: u(e.label) },
+          { href: s, className: m(z, i ? B : null), children: u(e.label) },
           e.id,
         );
       }),

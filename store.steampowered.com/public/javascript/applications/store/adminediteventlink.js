@@ -15,101 +15,113 @@ import { u as l } from "./chunk~7b4b9eb713.js";
 import { n as u, t as d } from "./chunk~95ecbf576c.js";
 import { r as f } from "./chunk~fc8a9e4879.js";
 import {
-  AS as p,
-  Bl as m,
-  Gs as h,
-  In as g,
-  Or as _,
-  Pc as v,
-  Xa as y,
-  Xr as b,
-  Zo as x,
-  Zy as S,
-  cx as C,
-  ib as w,
-  ko as T,
-  lS as E,
-  pc as D,
-  vx as O,
-  xr as k,
-  yn as A,
+  $a as p,
+  Ln as m,
+  Mo as h,
+  NS as g,
+  Qy as _,
+  Rc as v,
+  Sr as y,
+  Wl as b,
+  Ys as x,
+  Zr as S,
+  _c as C,
+  bn as w,
+  dx as T,
+  es as E,
+  fS as D,
+  kr as O,
+  pr as k,
+  sb as A,
+  xx as j,
 } from "./main.js";
-var j = e(t()),
-  M = e(i()),
-  N = `_4hPz4YeujBg-`,
-  P = `p4so9IR0aGE-`,
-  F = `xFTpIMdpqCY-`,
-  I = `DIRIJGRo8us-`,
-  L = `FqVVL--jZ-o-`,
-  R = `yTvMODmO0CY-`,
-  z = `s4rSfzcETAg-`,
-  B = r();
-function V(e) {
-  let { clanAccountID: t } = e,
-    n = m(() => new S(t, O.EUNIVERSE, 7, 0)),
-    { bIsFetching: r, rgEventModels: i, fnRefetch: a } = H(n),
-    o = `${O.COMMUNITY_BASE_URL}gid/${n.ConvertTo64BitString()}/partnerevents/create?type=creatorhome`,
-    s = () => window.location.assign(o),
-    { creatorHome: u, isFetching: d, refetch: f } = l(t),
-    p = u?.GetLinkedEventGID(),
-    h = p && i?.some((e) => p == e.GID),
-    g = r || d,
-    _ = () => {
-      (a(), f());
+var M = e(t()),
+  N = e(i()),
+  P = `_4hPz4YeujBg-`,
+  F = `p4so9IR0aGE-`,
+  I = `xFTpIMdpqCY-`,
+  L = `DIRIJGRo8us-`,
+  R = `FqVVL--jZ-o-`,
+  z = `yTvMODmO0CY-`,
+  B = `s4rSfzcETAg-`,
+  V = r();
+function H(e) {
+  let { clanAccountID: t, bCanCreateSale: n } = e,
+    r = b(() => new _(t, j.EUNIVERSE, 7, 0)),
+    { bIsFetching: i, rgEventModels: a, fnRefetch: o } = U(r),
+    s = `${j.COMMUNITY_BASE_URL}gid/${r.ConvertTo64BitString()}/partnerevents/create?type=creatorhome`,
+    u = () => window.location.assign(s),
+    d = () => window.location.assign(s + `sale`),
+    { creatorHome: f, isFetching: p, refetch: m } = l(t),
+    h = f?.GetLinkedEventGID(),
+    g = h && a?.some((e) => h == e.GID),
+    v = i || p,
+    x = () => {
+      (o(), m());
     },
-    v = j.useMemo(
-      () => [...(i ?? [])].sort((e, t) => t.startTime - e.startTime),
-      [i],
+    C = M.useMemo(
+      () => [...(a ?? [])].sort((e, t) => t.startTime - e.startTime),
+      [a],
     ),
-    y = v.filter((e) => p && p == e.GID),
-    x = v.filter((e) => !p || p != e.GID);
-  return (0, B.jsxs)(B.Fragment, {
+    w = C.filter((e) => h && h == e.GID),
+    T = C.filter((e) => !h || h != e.GID);
+  return (0, V.jsxs)(V.Fragment, {
     children: [
-      (0, B.jsx)(b, {
-        toolTipContent: w(`#CreatorHome_EventLink_Create_ttip`),
+      (0, V.jsx)(S, {
+        toolTipContent: A(`#CreatorHome_EventLink_Create_ttip`),
         style: { width: `25%` },
-        children: (0, B.jsx)(k, {
-          onClick: s,
-          children: w(`#CreatorHome_EventLink_Create`),
+        children: (0, V.jsx)(y, {
+          onClick: u,
+          children: A(`#CreatorHome_EventLink_Create`),
         }),
       }),
-      (0, B.jsx)(`h4`, { children: w(`#CreatorHome_EventLink_Title`) }),
-      (0, B.jsx)(`p`, { children: w(`#CreatorHome_EventLink_Desc`) }),
-      (0, B.jsx)(`br`, {}),
-      (0, B.jsxs)(`div`, {
-        className: N,
+      n &&
+        g &&
+        (0, V.jsx)(S, {
+          toolTipContent: A(`#CreatorHome_EventLink_CreateSale_ttip`),
+          style: { width: `25%` },
+          children: (0, V.jsx)(k, {
+            onClick: d,
+            children: `(VO) ` + A(`#CreatorHome_EventLink_CreateSale`),
+          }),
+        }),
+      (0, V.jsx)(`h4`, { children: A(`#CreatorHome_EventLink_Title`) }),
+      (0, V.jsx)(`p`, { children: A(`#CreatorHome_EventLink_Desc`) }),
+      (0, V.jsx)(`br`, {}),
+      (0, V.jsxs)(`div`, {
+        className: P,
         children: [
-          !h &&
-            (0, B.jsxs)(B.Fragment, {
+          !g &&
+            (0, V.jsxs)(V.Fragment, {
               children: [
-                (0, B.jsx)(`h5`, {
-                  children: w(`#CreatorHome_EventLink_ActiveListTitle`),
+                (0, V.jsx)(`h5`, {
+                  children: A(`#CreatorHome_EventLink_ActiveListTitle`),
                 }),
-                (0, B.jsx)(`p`, {
-                  children: w(`#CreatorHome_EventLink_BasicActive`),
+                (0, V.jsx)(`p`, {
+                  children: A(`#CreatorHome_EventLink_BasicActive`),
                 }),
               ],
             }),
-          g && (0, B.jsx)(c, {}),
-          !g &&
-            (0, B.jsxs)(B.Fragment, {
+          v && (0, V.jsx)(c, {}),
+          !v &&
+            (0, V.jsxs)(V.Fragment, {
               children: [
-                y.length > 0 &&
-                  (0, B.jsxs)(B.Fragment, {
+                w.length > 0 &&
+                  (0, V.jsxs)(V.Fragment, {
                     children: [
-                      (0, B.jsx)(`h5`, {
-                        children: w(`#CreatorHome_EventLink_ActiveListTitle`),
+                      (0, V.jsx)(`h5`, {
+                        children: A(`#CreatorHome_EventLink_ActiveListTitle`),
                       }),
-                      (0, B.jsx)(`div`, {
+                      (0, V.jsx)(`div`, {
                         className: `hDuFdbr41vs-`,
-                        children: y.map((e) =>
-                          (0, B.jsx)(
-                            U,
+                        children: w.map((e) =>
+                          (0, V.jsx)(
+                            W,
                             {
-                              creatorHome: u,
-                              clanSteamID: n,
+                              creatorHome: f,
+                              clanSteamID: r,
                               eventModel: e,
-                              refetch: _,
+                              refetch: x,
                             },
                             e.GID,
                           ),
@@ -117,22 +129,22 @@ function V(e) {
                       }),
                     ],
                   }),
-                x.length > 0 &&
-                  (0, B.jsxs)(B.Fragment, {
+                T.length > 0 &&
+                  (0, V.jsxs)(V.Fragment, {
                     children: [
-                      (0, B.jsx)(`h5`, {
-                        children: w(`#CreatorHome_EventLink_InactiveListTitle`),
+                      (0, V.jsx)(`h5`, {
+                        children: A(`#CreatorHome_EventLink_InactiveListTitle`),
                       }),
-                      (0, B.jsx)(`div`, {
+                      (0, V.jsx)(`div`, {
                         className: `hDuFdbr41vs-`,
-                        children: x.map((e) =>
-                          (0, B.jsx)(
-                            U,
+                        children: T.map((e) =>
+                          (0, V.jsx)(
+                            W,
                             {
-                              creatorHome: u,
-                              clanSteamID: n,
+                              creatorHome: f,
+                              clanSteamID: r,
                               eventModel: e,
-                              refetch: _,
+                              refetch: x,
                             },
                             e.GID,
                           ),
@@ -147,7 +159,7 @@ function V(e) {
     ],
   });
 }
-function H(e) {
+function U(e) {
   let {
     data: t,
     isFetching: n,
@@ -156,12 +168,12 @@ function H(e) {
     queryKey: [`DraftAndHiddenPartnerEvents`, e.ConvertTo64BitString()],
     queryFn: async () => {
       let t =
-          O.STORE_BASE_URL +
+          j.STORE_BASE_URL +
           `/curator/` +
           e.GetAccountID() +
           `/admin/ajaxgetcreatorhomeevents`,
-        n = { l: O.LANGUAGE },
-        r = await M.default.get(t, { params: n }).catch(() => void 0),
+        n = { l: j.LANGUAGE },
+        r = await N.default.get(t, { params: n }).catch(() => void 0),
         i = [];
       return (
         i.push(
@@ -175,145 +187,145 @@ function H(e) {
   });
   return { bIsFetching: n, rgEventModels: t, fnRefetch: r };
 }
-function U(e) {
+function W(e) {
   let { clanSteamID: t, creatorHome: n, eventModel: r, refetch: i } = e,
-    [a, s] = j.useState(!1),
-    c = K(),
-    [l, u] = j.useState(!1),
-    [d, f] = j.useState(!1),
-    m = G(),
-    g = n?.GetLinkedEventGID(),
-    b = g && g == r.GID,
-    S = !b && r.BIsVisibleEvent(),
-    C = `${O.COMMUNITY_BASE_URL}gid/${t.ConvertTo64BitString()}/partnerevents/clone/${r.GID}?redir=${window.location.href}`;
-  return (0, B.jsxs)(B.Fragment, {
+    [a, s] = M.useState(!1),
+    c = q(),
+    [l, u] = M.useState(!1),
+    [d, f] = M.useState(!1),
+    m = K(),
+    _ = n?.GetLinkedEventGID(),
+    y = _ && _ == r.GID,
+    b = !y && r.BIsVisibleEvent(),
+    S = `${j.COMMUNITY_BASE_URL}gid/${t.ConvertTo64BitString()}/partnerevents/clone/${r.GID}?redir=${window.location.href}`;
+  return (0, V.jsxs)(V.Fragment, {
     children: [
-      (0, B.jsx)(W, {
+      (0, V.jsx)(G, {
         active: a,
         mutateAsync: () => c.mutateAsync({ clanSteamID: t, gid: r.GID }),
         onClose: (e) => {
           (s(!1), e && i());
         },
-        strTitle: w(`#Button_Delete`),
-        strDescription: w(`#CreatorHome_EventLink_Delete_Dialog_Desc`),
-        strError: w(`#CreatorHome_EventLink_Delete_Dialog_Error`),
+        strTitle: A(`#Button_Delete`),
+        strDescription: A(`#CreatorHome_EventLink_Delete_Dialog_Desc`),
+        strError: A(`#CreatorHome_EventLink_Delete_Dialog_Error`),
       }),
-      (0, B.jsx)(W, {
+      (0, V.jsx)(G, {
         active: l,
         mutateAsync: () => m.mutateAsync({ clanSteamID: t, gid: r.GID }),
         onClose: (e) => {
           (u(!1), e && i());
         },
-        strTitle: w(`#CreatorHome_EventLink_Select`),
-        strDescription: w(`#CreatorHome_EventLink_Select_Dialog_Desc`),
-        strError: w(`#CreatorHome_EventLink_Select_Dialog_Error`),
+        strTitle: A(`#CreatorHome_EventLink_Select`),
+        strDescription: A(`#CreatorHome_EventLink_Select_Dialog_Desc`),
+        strError: A(`#CreatorHome_EventLink_Select_Dialog_Error`),
       }),
-      (0, B.jsx)(W, {
+      (0, V.jsx)(G, {
         active: d,
         mutateAsync: () => m.mutateAsync({ clanSteamID: t, gid: `0` }),
         onClose: (e) => {
           (f(!1), e && i());
         },
-        strTitle: w(`#CreatorHome_EventLink_Clear`),
-        strDescription: w(`#CreatorHome_EventLink_Clear_Dialog_Desc`),
-        strError: w(`#CreatorHome_EventLink_Clear_Dialog_Error`),
+        strTitle: A(`#CreatorHome_EventLink_Clear`),
+        strDescription: A(`#CreatorHome_EventLink_Clear_Dialog_Desc`),
+        strError: A(`#CreatorHome_EventLink_Clear_Dialog_Error`),
       }),
-      (0, B.jsxs)(`div`, {
-        className: v(P, b && `rh4o7L-VRbU-`),
+      (0, V.jsxs)(`div`, {
+        className: v(F, y && `rh4o7L-VRbU-`),
         children: [
-          (0, B.jsxs)(`div`, {
-            className: I,
+          (0, V.jsxs)(`div`, {
+            className: L,
             children: [
-              (0, B.jsx)(`span`, {
-                className: F,
-                children: r.GetNameWithFallback(p(O.LANGUAGE)),
+              (0, V.jsx)(`span`, {
+                className: I,
+                children: r.GetNameWithFallback(g(j.LANGUAGE)),
               }),
               !r.BIsVisibleEvent() &&
-                (0, B.jsxs)(`span`, {
+                (0, V.jsxs)(`span`, {
                   className: `_-4utxQA1wCE-`,
                   children: [
-                    (0, B.jsx)(`span`, {
-                      children: w(`#CreatorHome_EventLink_Unpublished`),
+                    (0, V.jsx)(`span`, {
+                      children: A(`#CreatorHome_EventLink_Unpublished`),
                     }),
-                    (0, B.jsx)(_, {
-                      tooltip: w(`#CreatorHome_EventLink_Unpublished_ttip`),
+                    (0, V.jsx)(O, {
+                      tooltip: A(`#CreatorHome_EventLink_Unpublished_ttip`),
                       small: !0,
                     }),
                   ],
                 }),
               r.BIsVisibleEvent() &&
-                !b &&
-                (0, B.jsxs)(`span`, {
+                !y &&
+                (0, V.jsxs)(`span`, {
                   className: `MWHiEZVKTsA-`,
                   children: [
-                    (0, B.jsx)(`span`, {
-                      children: w(
+                    (0, V.jsx)(`span`, {
+                      children: A(
                         `#CreatorHome_EventLink_PublishedAndNotSelected`,
                       ),
                     }),
-                    (0, B.jsx)(_, {
-                      tooltip: w(
+                    (0, V.jsx)(O, {
+                      tooltip: A(
                         `#CreatorHome_EventLink_PublishedAndNotSelected_ttip`,
                       ),
                       small: !0,
                     }),
                   ],
                 }),
-              S
-                ? (0, B.jsx)(q, {
+              b
+                ? (0, V.jsx)(J, {
                     eventModel: r,
-                    label: w(`#CreatorHome_EventLink_Select`),
-                    icon: (0, B.jsx)(h, {}),
+                    label: A(`#CreatorHome_EventLink_Select`),
+                    icon: (0, V.jsx)(x, {}),
                     onClick: () => u(!0),
-                    tooltip: w(`#CreatorHome_EventLink_Select_ttip`),
+                    tooltip: A(`#CreatorHome_EventLink_Select_ttip`),
                   })
-                : !b &&
-                  (0, B.jsxs)(`div`, {
+                : !y &&
+                  (0, V.jsxs)(`div`, {
                     className: `_5nnQGBHwxWw-`,
                     children: [
-                      w(`#CreatorHome_EventLink_MustPublish`),
-                      (0, B.jsx)(_, {
-                        tooltip: w(`#CreatorHome_EventLink_MustPublish_ttip`),
+                      A(`#CreatorHome_EventLink_MustPublish`),
+                      (0, V.jsx)(O, {
+                        tooltip: A(`#CreatorHome_EventLink_MustPublish_ttip`),
                         small: !0,
                       }),
                     ],
                   }),
-              b &&
-                (0, B.jsx)(q, {
+              y &&
+                (0, V.jsx)(J, {
                   eventModel: r,
-                  label: w(`#CreatorHome_EventLink_Clear`),
-                  icon: (0, B.jsx)(h, { filled: !0 }),
+                  label: A(`#CreatorHome_EventLink_Clear`),
+                  icon: (0, V.jsx)(x, { filled: !0 }),
                   onClick: () => f(!0),
-                  tooltip: w(`#CreatorHome_EventLink_Clear_ttip`),
+                  tooltip: A(`#CreatorHome_EventLink_Clear_ttip`),
                 }),
             ],
           }),
-          (0, B.jsxs)(`div`, {
-            className: R,
+          (0, V.jsxs)(`div`, {
+            className: z,
             children: [
-              (0, B.jsx)(q, {
+              (0, V.jsx)(J, {
                 eventModel: r,
-                label: w(`#Button_Edit`),
-                icon: (0, B.jsx)(T, {}),
+                label: A(`#Button_Edit`),
+                icon: (0, V.jsx)(h, {}),
                 route: o.k_eCommunityEdit,
               }),
-              (0, B.jsx)(q, {
+              (0, V.jsx)(J, {
                 eventModel: r,
-                label: w(`#Button_Preview`),
-                icon: (0, B.jsx)(y, {}),
+                label: A(`#Button_Preview`),
+                icon: (0, V.jsx)(p, {}),
                 route: o.k_eCommunityPreviewSale,
               }),
-              (0, B.jsx)(q, {
+              (0, V.jsx)(J, {
                 eventModel: r,
-                label: w(`#Button_Clone`),
-                icon: (0, B.jsx)(x, {}),
-                onClick: () => window.location.assign(C),
+                label: A(`#Button_Clone`),
+                icon: (0, V.jsx)(E, {}),
+                onClick: () => window.location.assign(S),
               }),
-              !b &&
-                (0, B.jsx)(q, {
+              !y &&
+                (0, V.jsx)(J, {
                   eventModel: r,
-                  label: w(`#Button_Delete`),
-                  icon: (0, B.jsx)(D, {}),
+                  label: A(`#Button_Delete`),
+                  icon: (0, V.jsx)(C, {}),
                   onClick: () => s(!0),
                 }),
             ],
@@ -323,7 +335,7 @@ function U(e) {
     ],
   });
 }
-function W(e) {
+function G(e) {
   let {
       active: t,
       mutateAsync: n,
@@ -335,13 +347,13 @@ function W(e) {
     s = u();
   if (t)
     return s.bLoading
-      ? (0, B.jsx)(A, {
+      ? (0, V.jsx)(w, {
           active: !0,
-          children: (0, B.jsx)(d, { state: s, strDialogTitle: i }),
+          children: (0, V.jsx)(d, { state: s, strDialogTitle: i }),
         })
-      : (0, B.jsx)(A, {
+      : (0, V.jsx)(w, {
           active: !0,
-          children: (0, B.jsx)(g, {
+          children: (0, V.jsx)(m, {
             strTitle: i,
             strDescription: a,
             onCancel: () => r(!1),
@@ -357,43 +369,43 @@ function W(e) {
           }),
         });
 }
-function G() {
+function K() {
   return n({
     mutationFn: async (e) => {
       let t =
-          O.STORE_BASE_URL +
+          j.STORE_BASE_URL +
           `/curator/` +
           e.clanSteamID.GetAccountID() +
           `/admin/ajaxselectcreatorhome`,
         n = new FormData();
       return (
-        n.append(`sessionid`, C()),
+        n.append(`sessionid`, T()),
         n.append(`gid`, e.gid),
-        (await M.default.post(t, n, { withCredentials: !0 }))?.data?.success ==
+        (await N.default.post(t, n, { withCredentials: !0 }))?.data?.success ==
           1
       );
     },
   });
 }
-function K() {
+function q() {
   return n({
     mutationFn: async (e) => {
       let t =
-          O.STORE_BASE_URL +
+          j.STORE_BASE_URL +
           `/curator/` +
           e.clanSteamID.GetAccountID() +
           `/admin/ajaxdeletecreatorhomeevent`,
         n = new FormData();
       return (
-        n.append(`sessionid`, C()),
+        n.append(`sessionid`, T()),
         n.append(`gid`, e.gid),
-        (await M.default.post(t, n, { withCredentials: !0 }))?.data?.success ==
+        (await N.default.post(t, n, { withCredentials: !0 }))?.data?.success ==
           1
       );
     },
   });
 }
-function q(e) {
+function J(e) {
   let {
     eventModel: t,
     label: n,
@@ -402,21 +414,21 @@ function q(e) {
     route: a,
     onClick: o,
   } = e;
-  E(a || o, `Must specify route or onClick`);
+  D(a || o, `Must specify route or onClick`);
   let c =
     o ||
     (() => {
       let e = a ? s(t, null, a, `absolute`) : void 0;
       window.location.assign(e);
     });
-  return (0, B.jsxs)(`div`, {
-    className: L,
+  return (0, V.jsxs)(`div`, {
+    className: R,
     onClick: c,
     children: [
-      (0, B.jsx)(`div`, { className: z, children: i }),
+      (0, V.jsx)(`div`, { className: B, children: i }),
       n,
-      r && (0, B.jsx)(_, { tooltip: r, small: !0 }),
+      r && (0, V.jsx)(O, { tooltip: r, small: !0 }),
     ],
   });
 }
-export { V as default };
+export { H as default };

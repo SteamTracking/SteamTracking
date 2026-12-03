@@ -2,9 +2,9 @@
  ****/
 
 import { o as e } from "./chunk~f025431ab0.js";
-import { Pt as t } from "./chunk~01cfc309bf.js";
+import { It as t } from "./chunk~01cfc309bf.js";
 import { i as n } from "./chunk~727db9c01f.js";
-import { $h as r, Xm as i } from "./main.js";
+import { Bp as r, Zh as i } from "./main.js";
 var a = e(t(), 1),
   o = class {
     reactNodes = [];
@@ -34,7 +34,7 @@ var a = e(t(), 1),
   s = class {
     m_decoratedAccumulator;
     constructor(e) {
-      (r(e, `decorated accumulator cannot be null`),
+      (i(e, `decorated accumulator cannot be null`),
         (this.m_decoratedAccumulator = e));
     }
     AppendText(e, t = !1) {
@@ -74,7 +74,7 @@ var a = e(t(), 1),
     m_renderingLanguage;
     constructor(e, t, n) {
       (super(e, t ?? (() => new o())),
-        (this.m_renderingLanguage = typeof n == `string` ? i(n) : n));
+        (this.m_renderingLanguage = typeof n == `string` ? r(n) : n));
     }
     UpdateOverrideLanguage(e) {
       this.m_renderingLanguage = e;

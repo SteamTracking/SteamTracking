@@ -1,5 +1,5 @@
 import { _ } from "./chunk~f025431ab0.js";
-import { _, _, _ } from "./chunk~01cfc309bf.js";
+import { _, _, _, _ } from "./chunk~01cfc309bf.js";
 import { _, _, _, _, _, _, _ } from "./main.js";
 function _(_) {
   let { appid: _, profileUrl: _, dlc: _ } = _,
@@ -133,6 +133,25 @@ function _(_) {
     ..._,
     meta: _,
     persister: _?.GetPersister(_),
+  });
+}
+function _(_) {
+  let _ = _.useContext(_),
+    _ = _.useMemo(
+      () =>
+        _.queries.map((_) => {
+          let { area: _, maxAgeSeconds: _, meta: _, ..._ } = _;
+          return {
+            ..._,
+            meta: _(_, _, _),
+            persister: _?.GetPersister(_),
+          };
+        }),
+      [_.queries, _],
+    );
+  return _({
+    queries: _,
+    combine: _.combine,
   });
 }
 function _(_, _, _) {
@@ -396,6 +415,24 @@ function _(_, _) {
     ..._(_, _, _),
     select: _,
     ..._(_),
+  });
+}
+function _(_) {
+  return _.map((_) => _.data);
+}
+function _(_) {
+  let _ = _(),
+    { fnGetAchievementIconURL: _ = _, fnFetchLocalGameAchievements: _ } = _();
+  return _({
+    queries: (0, _.useMemo)(
+      () =>
+        _.map((_) => ({
+          ..._(_, _, _),
+          select: (_) => _(_, _),
+        })),
+      [_, _, _, _],
+    ),
+    combine: _,
   });
 }
 function _(_, _) {

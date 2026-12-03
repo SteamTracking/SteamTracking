@@ -373,6 +373,12 @@ div.rightcol {
 .radioopt {
 }
 
+/* Styles for required release elements on various pages */
+.section h2,
+.section .title2 {
+	position: relative;
+}
+
 .required {
 	color: #e24044;
 }
@@ -380,6 +386,47 @@ div.rightcol {
 .complete {
 	color: #A4D007;
 }
+
+.section h2 span.required::after,
+.section .title2 span.required::after {
+	content: '';
+	position: absolute;
+	left: -16px;
+	width: 4px;
+	height: 30px;
+	background: #e24044;
+}
+
+.section h2 span.required_check::after,
+.section .title2 span.required_check::after {
+	content: '';
+	position: absolute;
+	left: -16px;
+	width: 4px;
+	height: 30px;
+	background: #A4D007;
+}
+
+/* Required asterisk that swaps to a green checkmark once the field has content */
+.required_status .required,
+.required_status .required_check {
+	font-size: 20px;
+}
+
+.required_status .required_check {
+	display: none;
+	color: #A4D007;
+	margin-left: 4px;
+}
+
+.required_status.required_set .required {
+	display: none;
+}
+
+.required_status.required_set .required_check {
+	display: inline;
+}
+
 
 .reference {
 	color: #cccc75;
@@ -1047,26 +1094,6 @@ pre.results {
 .screenshot_thumb .screenshot_category label {
 	display: block;
 	margin-bottom: 2px;
-}
-
-/* Required asterisk that swaps to a green checkmark once the field has content */
-.required_status .required,
-.required_status .required_check {
-	font-size: 20px;
-}
-
-.required_status .required_check {
-	display: none;
-	color: #4c9a2a;
-	margin-left: 4px;
-}
-
-.required_status.required_set .required {
-	display: none;
-}
-
-.required_status.required_set .required_check {
-	display: inline;
 }
 
 .screenshot_thumb .screenshot_delete {
@@ -3765,10 +3792,17 @@ div.image_all_ages_appropriate
 .admin_new .option_header {
 	margin-top: 0px;
 }
+.option_ctn {
+	border: 1px solid rgba(255,255,255,0.2);
+	border-radius: 5px;
+	padding: 6px 8px;
+	margin-bottom: 6px;
+}
 .option_title {
-	font-size: 12px;
+	font-size: 14px;
 	color: #B5976D;
-	vertical-align: text-top;
+	vertical-align: text-bottom;
+	    margin-inline-start: 2px;
 }
 .option_title span {
 	color: #7f8184;

@@ -1,7 +1,5 @@
 
 [url=${HELP_BASE_URL}faqs/view/6C17-2BC1-2A01-9B76]${}[/url]
-${AUDIO_URL}international2020/${}.wav
-${AUDIO_URL}international2022/${}.wav
 ${BASE_URL_SHARED_CDN}/store_item_assets/${filename}
 ${BASE_URL_SHARED_CDN}/store_item_assets/${}
 ${BASE_URL_SHARED_CDN}app_config/timeline/${}/${}
@@ -13,11 +11,7 @@ ${BASE_URL_SHARED_CDN}store_item_assets/mm/${}/${}/${path}${}
 ${BASE_URL_SHARED_CDN}store_item_assets/optin/${}/${}/${}
 ${BASE_URL_SHARED_CDN}store_item_assets/steam/apps/${}/${}
 ${BASE_URL_SHARED_CDN}store_item_assets/steam/apps/${}/%s?t=${}
-${BASE_URL}${patch_website}
 ${BASE_URL}${}
-${BASE_URL}${}/checkforshortfilmownership/
-${BASE_URL}${}/grantshortfilmpackage
-${BASE_URL}${}/redirecttosteamcommunityshortfilm/
 ${BASE_URL}`matches/match/${}`?u=${}&appid=${DOTA_APP_ID}
 ${BASE_URL}`matches/match/${}`?u=${}&appid=${DOTA_APP_ID}&highlight=${}
 ${BASE_URL}app/${}
@@ -25,39 +19,9 @@ ${BASE_URL}app/${}?snr=${LINK_PARAM}
 ${BASE_URL}applications/dpc_get
 ${BASE_URL}applications/dpc_logout
 ${BASE_URL}applications/dpc_post
-${BASE_URL}blog
-${BASE_URL}datafeed/abilitydata
-${BASE_URL}datafeed/abilitylist
-${BASE_URL}datafeed/herodata
-${BASE_URL}datafeed/herolist
-${BASE_URL}datafeed/itemdata
-${BASE_URL}datafeed/itemlist
-${BASE_URL}datafeed/neutralitems
-${BASE_URL}datafeed/patchnotes
-${BASE_URL}datafeed/patchnoteslist
-${BASE_URL}eminenceofristul
-${BASE_URL}esports/ti11/schedule
-${BASE_URL}heroes
 ${BASE_URL}ingest
-${BASE_URL}international2023
-${BASE_URL}international2024
-${BASE_URL}items
-${BASE_URL}newsentry/3398555399418412272
-${BASE_URL}oauth/logout
-${BASE_URL}oauth/logout?goto=${}
-${BASE_URL}patches
 ${BASE_URL}persona/showplayerreact/
 ${BASE_URL}personadetails/${}?u=${}&appid=${DOTA_APP_ID}
-${BASE_URL}play
-${BASE_URL}quiz
-${BASE_URL}react/getfavoriteteams
-${BASE_URL}react/getlivestreams
-${BASE_URL}react/getspoilerblock
-${BASE_URL}react/getwatchedgames
-${BASE_URL}react/inference
-${BASE_URL}react/setspoilerblock
-${BASE_URL}react/setwatchedgame
-${BASE_URL}react/togglefavoriteteam
 ${BASE_URL}recommender/${STEAM_ID}/cart?snr=${LINK_PARAM}
 ${BASE_URL}recommender/${STEAM_ID}/details?appid=${}&sessionid=${SESSION_ID}
 ${BASE_URL}recommender/${STEAM_ID}/inputs?sessionid=${SESSION_ID}&steamid=${STEAM_ID}
@@ -66,20 +30,11 @@ ${BASE_URL}recommender/${STEAM_ID}/savesettings
 ${BASE_URL}recommender/${STEAM_ID}/stats
 ${BASE_URL}recommender/${STEAM_ID}/tags?sessionid=${SESSION_ID}
 ${BASE_URL}recommender/${STEAM_ID}/wishlist?snr=${LINK_PARAM}
-${BASE_URL}store
 ${BASE_URL}teams/getpersonaname/
 ${BASE_URL}teams/getugcfilelinks/
-${BASE_URL}theonetrueking
 ${BASE_URL}webapi/IDOTA2DPC/${}/v001
-${BASE_URL}webapi/IDOTA2DPC/GetDPCSearchResults/v001
-${BASE_URL}webapi/IDOTA2DPC/GetDPCStandings/v001
-${BASE_URL}webapi/IDOTA2DPC/GetLeagueMatchMinimal/v001
-${BASE_URL}webapi/IDOTA2DPC/GetLeagueResults/v001
-${BASE_URL}webapi/IDOTA2DPC/GetPlayerInfo/v001
 ${BASE_URL}webapi/IDOTA2Fantasy/GetPlayerInfo/v0001
-${BASE_URL}webapi/IDOTA2League/GetLeagueData/v001
 ${BASE_URL}webapi/IDOTA2League/GetLeaguesData/v001
-${BASE_URL}webapi/IDOTA2League/GetPrizePool/v001
 ${BASE_URL}webapi/IDOTA2Teams/AddTeamMember/v0001
 ${BASE_URL}webapi/IDOTA2Teams/EditTeamName/v0001
 ${BASE_URL}webapi/IDOTA2Teams/GetFanContentStatus/v0001
@@ -89,7 +44,6 @@ ${BASE_URL}webapi/IDOTA2Teams/GetTeamAuditInformation/v001
 ${BASE_URL}webapi/IDOTA2Teams/RemoveTeamMember/v0001
 ${BASE_URL}webapi/IDOTA2Teams/SetTeamAdmin/v0001
 ${BASE_URL}webapi/IDOTA2Teams/UpdateRegisteredTeamData/v0001?u=${}&appid=${DOTA_APP_ID}
-${BASE_URL}workshop/builds
 ${CDN_URL}/apps/dota2/images/
 ${CDN_URL}/apps/dota2/images/small_ranks/ranked_icons_emoticon_${}.png
 ${CDN_URL}apps/${}/header.jpg
@@ -97,7 +51,6 @@ ${CDN_URL}apps/dota2/images/leagues/${leagueID}/images/image_8.png
 ${CDN_URL}apps/dota2/images/leagues/${league_id}/images/image_9.png
 ${CDN_URL}apps/dota2/images/leagues/${}/images/image_8.png
 ${CDN_URL}apps/dota2/images/leagues/${}/images/image_9.png
-${CDN_URL}apps/dota2/teamlogos/${nTeamID}.png
 ${CDN_URL}apps/dota2/teamlogos/${}.png
 ${CHAT_BASE_URL}
 ${CHAT_BASE_URL}${offlineImage}
@@ -286,9 +239,8 @@ ${COMMUNITY_BASE_URL}market/${}${_ ? _ : ``}
 ${COMMUNITY_BASE_URL}market/ajaxfeestructure/?${}
 ${COMMUNITY_BASE_URL}market/appaccessories/${}
 ${COMMUNITY_BASE_URL}market/appfacets/${}
-${COMMUNITY_BASE_URL}market/cancelalllistings/
-${COMMUNITY_BASE_URL}market/deleteitembucket
 ${COMMUNITY_BASE_URL}market/faq/
+${COMMUNITY_BASE_URL}market/faq/#whatisit
 ${COMMUNITY_BASE_URL}market/listings/${}/${}
 ${COMMUNITY_BASE_URL}market/listings/${}/${}${_ ? `?sellorderassetid=${}` : ``}
 ${COMMUNITY_BASE_URL}market/pricehistory/?${}
@@ -296,7 +248,6 @@ ${COMMUNITY_BASE_URL}market/priceoverview/?${}
 ${COMMUNITY_BASE_URL}market/search?appid=${}
 ${COMMUNITY_BASE_URL}market/sellitem/
 ${COMMUNITY_BASE_URL}market/steamitemfiltersicon/${}
-${COMMUNITY_BASE_URL}market/suggestedapps
 ${COMMUNITY_BASE_URL}mediaconvert/ajaxgroupconvert/${}
 ${COMMUNITY_BASE_URL}mediaconvert/ajaxgroupconvertdimensions/${}
 ${COMMUNITY_BASE_URL}migrate/ajaxcreateupdatesalepage
@@ -478,11 +429,6 @@ ${COMMUNITY_CDN_URL}public/sounds/webui/ui_steam_smoother_friend_online.m4a
 ${COMMUNITY_CDN_URL}textfilter/gettextfilterdictionary?type=banned&language=${}&v=1&origin=${}
 ${COMMUNITY_CDN_URL}textfilter/gettextfilterdictionary?type=clean_public&language=${}&v=1&origin=${}
 ${COMMUNITY_CDN_URL}textfilter/gettextfilterdictionary?type=profanity&language=${}&v=1&origin=${}
-${COMMUNITY_URL}app/${DOTA_APP_ID}/guides
-${COMMUNITY_URL}app/570/guides
-${COMMUNITY_URL}broadcast/watchnew/${}?origin=https://${}&enablechat=0&enablevideo=1&iframe=1
-${COMMUNITY_URL}oauth/login?client_id=${CLIENT_ID}&response_type=token&state=${}
-${COMMUNITY_URL}oauth/login?client_id=${CLIENT_ID}&response_type=token&state=filmcontest/
 ${HELP_BASE_URL}
 ${HELP_BASE_URL}${strISOCode}/
 ${HELP_BASE_URL}${strISOCode}/faqs/view/0CAD-3B4D-B874-A065
@@ -493,7 +439,7 @@ ${HELP_BASE_URL}/faqs/view/4F8E-AE41-B6B1-F836
 ${HELP_BASE_URL}/wizard/HelpChangePassword
 ${HELP_BASE_URL}en/ticketmaster/ticket/${}
 ${HELP_BASE_URL}en/wizard/HelpRequest/${}
-${HELP_BASE_URL}faqs/view/${RVe}
+${HELP_BASE_URL}faqs/view/${qVe}
 ${HELP_BASE_URL}faqs/view/${url_code}
 ${HELP_BASE_URL}faqs/view/${}
 ${HELP_BASE_URL}faqs/view/02F5-ACB2-6038-0F36
@@ -525,91 +471,22 @@ ${HELP_BASE_URL}wizard/HelpWithPublishing?issueid=927
 ${HELP_BASE_URL}wizard/HelpWithPublishing?issueid=933
 ${HELP_BASE_URL}wizard/HelpWithSteamGuardCode
 ${IMG_URL}${_ ? "favorite_star.png" : "favorite_star_empty.png"}
-${IMG_URL}${image}
-${IMG_URL}${img_after}
-${IMG_URL}${img_before}
 ${IMG_URL}${strBackgroundImage}
-${IMG_URL}${strContentDir}/backgrounds/immortals2_teaser.png
 ${IMG_URL}${titleButtonImage}
 ${IMG_URL}${}
-${IMG_URL}${}.png
-${IMG_URL}${}.png 
-${IMG_URL}${}/icons/scroll_arrow.png
-${IMG_URL}${}/players/${nAccountID}.png
-${IMG_URL}${}/river_vials/river_vial_${}1.jpg
-${IMG_URL}${}/river_vials/river_vial_icon_${}.png
 ${IMG_URL}/${}
 ${IMG_URL}/cs2/audio.png
 ${IMG_URL}/cs2/header_ctt.png
 ${IMG_URL}/cs2/logo_cs2_header.svg
 ${IMG_URL}/cs2/smokes_vid3.mp4
 ${IMG_URL}/cs2/smokes_vid3.webm
-${IMG_URL}/dpc/dpc_logo.png
-${IMG_URL}/dpc/logo_lc_quals.png
-${IMG_URL}/dpc/ti10/facebook.png
-${IMG_URL}/dpc/ti10/insta.png
-${IMG_URL}/dpc/ti10/ti_short_logo.png
-${IMG_URL}/dpc/ti10/twitch.png
-${IMG_URL}/dpc/ti10/twitter.png
-${IMG_URL}/dpc/ti10/winners_statue.png
-${IMG_URL}/dpc/ti10/youtube.png
-${IMG_URL}/dpc/ti11/fantasy.png
-${IMG_URL}/dpc/ti11/key_heroes.png
-${IMG_URL}/dpc/ti11/predictions.png
-${IMG_URL}/dpc/ti11/supporters_club.png
-${IMG_URL}/heroes/stats/icon_armor.png
-${IMG_URL}/heroes/stats/icon_attack_range.png
-${IMG_URL}/heroes/stats/icon_attack_time.png
-${IMG_URL}/heroes/stats/icon_damage.png
-${IMG_URL}/heroes/stats/icon_magic_resist.png
-${IMG_URL}/heroes/stats/icon_movement_speed.png
-${IMG_URL}/heroes/stats/icon_projectile_speed.png
-${IMG_URL}/heroes/stats/icon_turn_rate.png
-${IMG_URL}/heroes/stats/icon_vision.png
-${IMG_URL}/home/battle_mobile.jpg
-${IMG_URL}/home/radiant_dire5.jpg
 ${IMG_URL}/home/workshop_images.png
-${IMG_URL}/international2022/logos/cm_persona_logo_${LANGUAGE}.png
-${IMG_URL}/international2022/logos/cm_persona_logo_english.png
-${IMG_URL}/international2022/logos/fv_arcana_logo_${LANGUAGE}.png
-${IMG_URL}/international2022/logos/fv_arcana_logo_english.png
-${IMG_URL}/international2022/logos/logo_battlepass_${LANGUAGE}.png
-${IMG_URL}/international2022/logos/logo_battlepass_english.png
-${IMG_URL}/international2022/logos/logo_battlepass_p2_${LANGUAGE}.png
-${IMG_URL}/international2022/logos/logo_battlepass_p2_english.png
-${IMG_URL}/international2022/logos/logo_bundles_${LANGUAGE}.png
-${IMG_URL}/international2022/logos/logo_bundles_english.png
-${IMG_URL}/international2022/logos/logo_diretide_${LANGUAGE}.png
-${IMG_URL}/international2022/logos/logo_diretide_english.png
-${IMG_URL}/international2022/logos/pa_persona_logo_${LANGUAGE}.png
-${IMG_URL}/international2022/logos/pa_persona_logo_english.png
-${IMG_URL}/international2022/logos/razor_logo_${LANGUAGE}.png
-${IMG_URL}/international2022/logos/razor_logo_english.png
-${IMG_URL}/international2022/sticker_book_main.png
-${IMG_URL}abilities/${name}.png
-${IMG_URL}abilities/${}.png
 ${IMG_URL}applications/community/
-${IMG_URL}arrow_left.png
 ${IMG_URL}arrow_over.png
-${IMG_URL}arrow_solid_left.png
 ${IMG_URL}arrow_solid_right.png
-${IMG_URL}augupdate23/FinalMapAfter.jpg
-${IMG_URL}augupdate23/FinalMapBefore.jpg
-${IMG_URL}augupdate23/armory_item_combos.png
-${IMG_URL}augupdate23/armory_item_highlight.png
-${IMG_URL}augupdate23/armory_sort_market_value.png
-${IMG_URL}augupdate23/armory_stack_duplicates.png
-${IMG_URL}augupdate23/behavior_good_reports.png
-${IMG_URL}augupdate23/behavior_matchmaking.png
-${IMG_URL}augupdate23/behavior_reporting.png
-${IMG_URL}augupdate23/behavior_toxic_chat.png
-${IMG_URL}augupdate23/browse_armory.png
-${IMG_URL}augupdate23/global_armory_items.png
-${IMG_URL}augupdate23/summary_behavior.png
 ${IMG_URL}back_arrow.png
 ${IMG_URL}check.png
 ${IMG_URL}check_gray.png
-${IMG_URL}close.png
 ${IMG_URL}cs2/map_s2tools.mp4
 ${IMG_URL}cs2/map_s2tools.webm
 ${IMG_URL}cs2/maps_s2tools.jpg
@@ -633,20 +510,6 @@ ${IMG_URL}cs2/vfx/explosions.mp4
 ${IMG_URL}cs2/vfx/explosions.webm
 ${IMG_URL}cs2/weapons.jpg
 ${IMG_URL}currency_icon_small.png
-${IMG_URL}dota_footer_logo.png
-${IMG_URL}dpc/autograph_guidelines/${imageName}
-${IMG_URL}dpc/autograph_guidelines/check-mark.png
-${IMG_URL}dpc/autograph_guidelines/example-signature-1.jpg
-${IMG_URL}dpc/autograph_guidelines/example-signature-2.jpg
-${IMG_URL}dpc/autograph_guidelines/guidelines-clarity.jpg
-${IMG_URL}dpc/autograph_guidelines/guidelines-imagery.jpg
-${IMG_URL}dpc/autograph_guidelines/guidelines-thickness.jpg
-${IMG_URL}dpc/dpc_logo.png
-${IMG_URL}dpc/portrait_guidelines/${imageName}
-${IMG_URL}dpc/portrait_guidelines/example-player-1.jpg
-${IMG_URL}dpc/portrait_guidelines/example-player-2.jpg
-${IMG_URL}dpc/request_for_proposal/dpc_2023_rfp.pdf
-${IMG_URL}dpc/request_for_proposal/dpc_major_2023_rfp.pdf
 ${IMG_URL}error_artwork.png
 ${IMG_URL}events/defaults/default_img_cover.jpg
 ${IMG_URL}events/defaults/default_img_header.jpg
@@ -672,206 +535,10 @@ ${IMG_URL}help_main_tournament.png
 ${IMG_URL}help_prediction_pick.png
 ${IMG_URL}help_prediction_wager.png
 ${IMG_URL}help_prediction_win.png
-${IMG_URL}heroes/${}.png
-${IMG_URL}heroes/crops/${}.png
-${IMG_URL}heroes/icons/${}.png
 ${IMG_URL}heroes/wide/${}.png
 ${IMG_URL}heroes/wide/unknown.png
-${IMG_URL}icons/${}.svg
-${IMG_URL}icons/facets/${facet_icon}.png
-${IMG_URL}icons/facets/${icon}.png
-${IMG_URL}icons/hero_${}.png
-${IMG_URL}icons/hero_agility.png
-${IMG_URL}icons/hero_intelligence.png
-${IMG_URL}icons/hero_strength.png
-${IMG_URL}icons/innate_icon.png
-${IMG_URL}icons/talent_tree_icon.png
-${IMG_URL}icons/talents.svg
-${IMG_URL}international2020/arrow_left.png
-${IMG_URL}international2020/assistant/assistant_1.png
-${IMG_URL}international2020/assistant/assistant_2.png
-${IMG_URL}international2020/assistant/assistant_3.png
-${IMG_URL}international2020/assistant/assistant_4.png
-${IMG_URL}international2020/assistant/assistant_6.png
-${IMG_URL}international2020/assistant/assistant_7.png
-${IMG_URL}international2020/benefactor_bg.png
-${IMG_URL}international2020/bp_level_shield.png
-${IMG_URL}international2020/bp_shield_small.png
-${IMG_URL}international2020/button_arrow.png
-${IMG_URL}international2020/cat_1.png
-${IMG_URL}international2020/cat_2.png
-${IMG_URL}international2020/chat_wheel_bg.png
-${IMG_URL}international2020/collector_1.png
-${IMG_URL}international2020/collector_2.png
-${IMG_URL}international2020/consumables/consumable_${}.png
-${IMG_URL}international2020/custom_tower_1.png
-${IMG_URL}international2020/custom_tower_2.png
-${IMG_URL}international2020/divine_overlay.png
-${IMG_URL}international2020/emblem_bg.png
-${IMG_URL}international2020/emoticon_mars.png
-${IMG_URL}international2020/emoticon_pango.png
-${IMG_URL}international2020/emoticons/general_emoticon_1.gif
-${IMG_URL}international2020/emoticons/general_emoticon_10.gif
-${IMG_URL}international2020/emoticons/general_emoticon_11.gif
-${IMG_URL}international2020/emoticons/general_emoticon_12.gif
-${IMG_URL}international2020/emoticons/general_emoticon_13.gif
-${IMG_URL}international2020/emoticons/general_emoticon_14.gif
-${IMG_URL}international2020/emoticons/general_emoticon_2.gif
-${IMG_URL}international2020/emoticons/general_emoticon_3.gif
-${IMG_URL}international2020/emoticons/general_emoticon_4.gif
-${IMG_URL}international2020/emoticons/general_emoticon_5.gif
-${IMG_URL}international2020/emoticons/general_emoticon_6.gif
-${IMG_URL}international2020/emoticons/general_emoticon_7.gif
-${IMG_URL}international2020/emoticons/general_emoticon_8.gif
-${IMG_URL}international2020/emoticons/general_emoticon_9.gif
-${IMG_URL}international2020/emoticons/guild_emoticon_1.gif
-${IMG_URL}international2020/emoticons/guild_emoticon_2.gif
-${IMG_URL}international2020/emoticons/guild_emoticon_3.gif
-${IMG_URL}international2020/emoticons/guild_emoticon_4.gif
-${IMG_URL}international2020/emoticons/guild_emoticon_5.gif
-${IMG_URL}international2020/gauntlet_1.png
-${IMG_URL}international2020/gauntlet_2.png
-${IMG_URL}international2020/gauntlet_3.png
-${IMG_URL}international2020/guilds_1.png
-${IMG_URL}international2020/guilds_2.png
-${IMG_URL}international2020/guilds_2b.png
-${IMG_URL}international2020/guilds_3.png
-${IMG_URL}international2020/icon_check.png
-${IMG_URL}international2020/icon_x.png
-${IMG_URL}international2020/immortal_treasure_1.png
-${IMG_URL}international2020/immortal_treasure_2.png
-${IMG_URL}international2020/immortal_treasure_3.png
-${IMG_URL}international2020/immortals/${}.jpg
-${IMG_URL}international2020/immortals/art/${}.png
-${IMG_URL}international2020/killstreak.png
-${IMG_URL}international2020/logo_${LANGUAGE}.png
-${IMG_URL}international2020/logo_english.png
-${IMG_URL}international2020/musicpack_keyart.png
-${IMG_URL}international2020/ping_cosmetics_bg.png
-${IMG_URL}international2020/qop_title_${LANGUAGE}.png
-${IMG_URL}international2020/qop_title_english.png
-${IMG_URL}international2020/rangedattack_keyart.png
-${IMG_URL}international2020/river_vials/river_vial_1.jpg
-${IMG_URL}international2020/river_vials/river_vial_2.jpg
-${IMG_URL}international2020/river_vials/river_vial_3.jpg
-${IMG_URL}international2020/river_vials/river_vial_4.jpg
-${IMG_URL}international2020/river_vials/river_vial_5.jpg
-${IMG_URL}international2020/river_vials/river_vial_6.jpg
-${IMG_URL}international2020/river_vials/river_vial_7.jpg
-${IMG_URL}international2020/river_vials/river_vial_icon_${}.png
-${IMG_URL}international2020/seasonal_effects/seasonal_effect_icon_${}.png
-${IMG_URL}international2020/shortfilm/header.jpg
-${IMG_URL}international2020/sprays/spray_${}.png
-${IMG_URL}international2020/sprays/spray_1.png
-${IMG_URL}international2020/sprays/spray_10.png
-${IMG_URL}international2020/sprays/spray_11.png
-${IMG_URL}international2020/sprays/spray_12.png
-${IMG_URL}international2020/sprays/spray_13.png
-${IMG_URL}international2020/sprays/spray_14.png
-${IMG_URL}international2020/sprays/spray_15.png
-${IMG_URL}international2020/sprays/spray_16.png
-${IMG_URL}international2020/sprays/spray_17.png
-${IMG_URL}international2020/sprays/spray_18.png
-${IMG_URL}international2020/sprays/spray_19.png
-${IMG_URL}international2020/sprays/spray_2.png
-${IMG_URL}international2020/sprays/spray_20.png
-${IMG_URL}international2020/sprays/spray_3.png
-${IMG_URL}international2020/sprays/spray_4.png
-${IMG_URL}international2020/sprays/spray_5.png
-${IMG_URL}international2020/sprays/spray_6.png
-${IMG_URL}international2020/sprays/spray_7.png
-${IMG_URL}international2020/sprays/spray_8.png
-${IMG_URL}international2020/sprays/spray_9.png
-${IMG_URL}international2020/stone_left.png
-${IMG_URL}international2020/stone_right.png
-${IMG_URL}international2020/taunt_1.png
-${IMG_URL}international2020/taunt_2.png
-${IMG_URL}international2020/taunt_3.png
-${IMG_URL}international2020/title_${LANGUAGE}.png
-${IMG_URL}international2020/title_english.png
-${IMG_URL}international2020/tribute_image.png
-${IMG_URL}international2020/voice_announcer_bg.png
-${IMG_URL}international2020/ward_bg.png
-${IMG_URL}international2020/wraith_king_title_${LANGUAGE}.png
-${IMG_URL}international2020/wraith_king_title_english.png
-${IMG_URL}international2022/2022_ti_tips.png
-${IMG_URL}international2022/arcana/fv_icons.png
-${IMG_URL}international2022/arcana/fv_mobile.jpg
-${IMG_URL}international2022/arcana/fv_mobile_02.jpg
-${IMG_URL}international2022/arcana/fv_thumb.jpg
-${IMG_URL}international2022/arcana/fv_thumb_02.jpg
-${IMG_URL}international2022/arcana/fv_wallpaper.jpg
-${IMG_URL}international2022/arcana/fv_wallpaper_02.jpg
-${IMG_URL}international2022/arcana/mobile_razor_thumb.jpg
-${IMG_URL}international2022/arcana/mobile_thumb.jpg
-${IMG_URL}international2022/arcana/mobile_thumb_02.jpg
-${IMG_URL}international2022/arcana/razor_icons.png
-${IMG_URL}international2022/arcana/razor_mobile.jpg
-${IMG_URL}international2022/arcana/razor_thumb.jpg
-${IMG_URL}international2022/arcana/razor_wallpaper.jpg
-${IMG_URL}international2022/backgrounds/candyworks_bg.png
-${IMG_URL}international2022/backgrounds/chat_wheels_spot.png
-${IMG_URL}international2022/cave_johnson.png
-${IMG_URL}international2022/consumables/consumables_${}.png
-${IMG_URL}international2022/diretide/battle_points_02.png
-${IMG_URL}international2022/diretide/jugg.png
-${IMG_URL}international2022/diretide/penguin_rider.png
-${IMG_URL}international2022/diretide/taffy_donkey_02.png
-${IMG_URL}international2022/diretide/taffy_eater.png
-${IMG_URL}international2022/diretide/taffy_well.png
-${IMG_URL}international2022/emoticons/${}.gif
-${IMG_URL}international2022/favorite_teams.png
-${IMG_URL}international2022/icons/carousel_mystery_mark.jpg
-${IMG_URL}international2022/icons/logo_bp_shield.png
-${IMG_URL}international2022/icons/molten_play_btn.png 
-${IMG_URL}international2022/icons/scroll_arrow.png
-${IMG_URL}international2022/icons/social_fb.png
-${IMG_URL}international2022/icons/social_insta.png
-${IMG_URL}international2022/icons/social_twitch.png
-${IMG_URL}international2022/icons/social_twitter.png
-${IMG_URL}international2022/icons/social_yt.png
-${IMG_URL}international2022/logos/ti_logo.png
-${IMG_URL}international2022/persona/cm_icons.png
-${IMG_URL}international2022/persona/cm_mobile.jpg
-${IMG_URL}international2022/persona/cm_mobile_02.jpg
-${IMG_URL}international2022/persona/cm_wallpaper.jpg
-${IMG_URL}international2022/persona/cm_wallpaper_02.jpg
-${IMG_URL}international2022/persona/pa_icons.png
-${IMG_URL}international2022/persona/pa_wp.jpg
-${IMG_URL}international2022/persona/pa_wp_02.jpg
-${IMG_URL}international2022/persona/pa_wp_mob.jpg
-${IMG_URL}international2022/persona/pa_wp_mob_02.jpg
-${IMG_URL}international2022/persona/thumb_cm_mobile.jpg
-${IMG_URL}international2022/persona/thumb_cm_mobile_02.jpg
-${IMG_URL}international2022/persona/thumb_cm_wallpaper.jpg
-${IMG_URL}international2022/persona/thumb_cm_wallpaper_02.jpg
-${IMG_URL}international2022/persona/thumb_mobile.jpg
-${IMG_URL}international2022/persona/thumb_mobile_02.jpg
-${IMG_URL}international2022/persona/thumb_wallpaper.jpg
-${IMG_URL}international2022/persona/thumb_wallpaper_02.jpg
-${IMG_URL}international2022/prestige/pb_prestige_side_overlay.png
-${IMG_URL}international2022/sprays/${filename}.png
-${IMG_URL}international2022/sprays/${}_icon.png
-${IMG_URL}international2022/sticker_book_main.png
-${IMG_URL}international2022/sticker_capsules.png
-${IMG_URL}international2022/swag_bag.png
-${IMG_URL}international2022/ti11_collectors_aegis.png
-${IMG_URL}international2022/truesight_logo.jpg
-${IMG_URL}international2022/weekly_quests.png
-${IMG_URL}international2023/icons/social_fb.png
-${IMG_URL}international2023/icons/social_insta.png
-${IMG_URL}international2023/icons/social_twitch.png
-${IMG_URL}international2023/icons/social_twitter.png
-${IMG_URL}international2023/icons/social_yt.png
-${IMG_URL}international2023/ti_logo_full_color.png
-${IMG_URL}international2024/esports_site/footer_bg01.png
-${IMG_URL}international2024/esports_site/logo_ti_gold.png
-${IMG_URL}international2025/ti2025_logo.png
-${IMG_URL}international2026/teamlogos/${nTeamID}.png
-${IMG_URL}international2026/ti2026_logo.png
 ${IMG_URL}items/${}.png
 ${IMG_URL}locked.png
-${IMG_URL}logo.png
 ${IMG_URL}minimap_ancient.png
 ${IMG_URL}minimap_racks${_ ? "45" : "90"}.png
 ${IMG_URL}minimap_tower${_ ? "45" : "90"}.png
@@ -879,18 +546,14 @@ ${IMG_URL}mobile/localizedimages/appleappstore/apple_store_
 ${IMG_URL}mobile/localizedimages/googleplaystore/google_play_store_
 ${IMG_URL}nav_tournaments_standings.png
 ${IMG_URL}nav_tournaments_white.png
-${IMG_URL}player_unknown.png
 ${IMG_URL}portrait_unknown.png
 ${IMG_URL}right_arrow.png
 ${IMG_URL}search.png
-${IMG_URL}shortfilmcontest2025/clapper_2025.png
 ${IMG_URL}team_15.png
 ${IMG_URL}team_2586976.png
 ${IMG_URL}team_unknown.png
 ${IMG_URL}team_unkown.png
-${IMG_URL}teams_fallback/${nTeamID}.png
 ${IMG_URL}teams_override/team_unknown_web.png
-${IMG_URL}valve_logo.png
 ${IMG_URL}webui/storeadmin/plus.png
 ${IMG_URL}x_close.png
 ${IMG_URL}x_red.png
@@ -904,7 +567,6 @@ ${MEDIA_CDN_COMMUNITY_URL}assets/market/${}/v1/${}/${}.avif
 ${MEDIA_CDN_COMMUNITY_URL}images/${image_small}
 ${MEDIA_CDN_COMMUNITY_URL}images/${}
 ${MEDIA_CDN_COMMUNITY_URL}images/apps/${appid}/${}.jpg
-${MEDIA_CDN_COMMUNITY_URL}images/apps/${}/${icon}
 ${MEDIA_CDN_COMMUNITY_URL}images/apps/${}/${img_icon_hash}.jpg
 ${MEDIA_CDN_COMMUNITY_URL}images/apps/${}/${}.jpg
 ${MEDIA_CDN_COMMUNITY_URL}images/apps/${}/${}_full.jpg
@@ -921,7 +583,6 @@ ${MEDIA_CDN_COMMUNITY_URL}images/items/${}/${item_image_small}
 ${MEDIA_CDN_COMMUNITY_URL}images/items/${}/${item_movie_mp4}
 ${MEDIA_CDN_COMMUNITY_URL}images/items/${}/${item_movie_webm}
 ${MEDIA_CDN_COMMUNITY_URL}images/items/${}/${}
-${MEDIA_CDN_COMMUNITY_URL}images/steamtv/${}/${}
 ${MEDIA_CDN_COMMUNITY_URL}images/steamworks_docs/${LANGUAGE}/${}
 ${MEDIA_CDN_COMMUNITY_URL}images/steamworks_docs/english/${}
 ${MEDIA_CDN_URL}appmgmt/artassets/capsule_dlc.png
@@ -1113,6 +774,7 @@ ${PARTNER_BASE_URL}gfxproxy/externalgfx/
 ${PARTNER_BASE_URL}gfxproxy/gfx/apps/${}/${}
 ${PARTNER_BASE_URL}giveaways/control/${}
 ${PARTNER_BASE_URL}images/uploadachievement
+${PARTNER_BASE_URL}kycrequirement/ajaxstartkycworkflow/${}/${}
 ${PARTNER_BASE_URL}kycrequirement/view/${partnerid}/${gid}
 ${PARTNER_BASE_URL}marketing/message/${gid}
 ${PARTNER_BASE_URL}marketingmessages/messagepreview/${gid}/?cc=${}&l=${}&bForceSteamChina=${}&low_bandwidth=${}&timezone=${_ ? _ : ``}&locale=${}&dlc_override=${_ ? _ : ``}
@@ -1347,7 +1009,9 @@ ${STATS_BASE_URL}sales/details/?gid=${}&clanid=${}
 ${STATS_BASE_URL}steamdeck/reservations/
 ${STEAMTV_BASE_URL}parental/ajaxunlock
 ${STORE_BASE_URL}
-${STORE_BASE_URL}${A8e}
+${STORE_BASE_URL}${D8e}?gid=${}
+${STORE_BASE_URL}${Nyi}
+${STORE_BASE_URL}${O8e}
 ${STORE_BASE_URL}${_ ? "events/ajaxgeteventdetailsforedit/" : "events/ajaxgeteventdetails/"}
 ${STORE_BASE_URL}${_ ? `events/ajaxgeteventdetailsforedit/` : `events/ajaxgeteventdetails/`}
 ${STORE_BASE_URL}${_ ? `saleaction/ajaxpreviewgetsaledynamicappqueryforuser` : `saleaction/ajaxgetsaledynamicappqueryforuser`}
@@ -1363,9 +1027,7 @@ ${STORE_BASE_URL}${strURLPath}
 ${STORE_BASE_URL}${type}
 ${STORE_BASE_URL}${url_path}
 ${STORE_BASE_URL}${url}
-${STORE_BASE_URL}${v8e}?gid=${}
-${STORE_BASE_URL}${xyi}
-${STORE_BASE_URL}${y8e}
+${STORE_BASE_URL}${z8e}
 ${STORE_BASE_URL}${}
 ${STORE_BASE_URL}${}${_ ? `?${}` : ``}
 ${STORE_BASE_URL}${}/${id}${_ ? `?${}` : ``}
@@ -1453,7 +1115,6 @@ ${STORE_BASE_URL}broadcast/ajaxgetuserbroadcastpreferences
 ${STORE_BASE_URL}bundle/${bundleid}
 ${STORE_BASE_URL}bundle/${id}
 ${STORE_BASE_URL}bundle/${nID}
-${STORE_BASE_URL}buyitem/${DOTA_APP_ID}/${}/${}
 ${STORE_BASE_URL}buyitem/${nAppID}/${nItemDefID}/${}
 ${STORE_BASE_URL}cart
 ${STORE_BASE_URL}cart/
@@ -1717,7 +1378,7 @@ ${STORE_BASE_URL}search/suggest
 ${STORE_BASE_URL}search/suggestmetrics
 ${STORE_BASE_URL}sitemap
 ${STORE_BASE_URL}sitemap/#genres
-${STORE_BASE_URL}specials
+${STORE_BASE_URL}specials${_ ? `?recnextbatch=${}` : ``}
 ${STORE_BASE_URL}specials/
 ${STORE_BASE_URL}stats/content/
 ${STORE_BASE_URL}steam_refunds
@@ -1801,8 +1462,6 @@ ${STORE_ITEM_BASE_URL}steam/apps/${}/portrait.png
 ${STORE_ITEM_BASE_URL}steam/clans/${}/${}
 ${STORE_ITEM_BASE_URL}steam/clusters/${}/${}/${}${}
 ${STORE_ITEM_BASE_URL}steam/spotlights/${}/${}${}
-${STORE_URL}app/${DOTA_APP_ID}/Dota_2/
-${STORE_URL}app/570/Dota_2/
 ${STORE_URL}app/730/CounterStrike_2/
 ${SUPPORT_BASE_URL}${}
 ${SUPPORT_BASE_URL}account/overview/${}
@@ -1815,114 +1474,15 @@ ${VIDEO_CDN_URL}/store_trailers/${}
 ${VIDEO_CDN_URL}store_trailers/${}
 ${VIDEO_URL}${strBackgroundVideo}.mp4
 ${VIDEO_URL}${strBackgroundVideo}.webm
-${VIDEO_URL}${strContentDir}/immortals/${}${_ ? "_gold" : ""}.jpg
-${VIDEO_URL}${strContentDir}/immortals/${}${_ ? "_gold" : ""}.mp4
-${VIDEO_URL}${strContentDir}/immortals/${}${_ ? "_gold" : ""}.png
-${VIDEO_URL}${strContentDir}/immortals/${}${_ ? "_gold" : ""}.webm
-${VIDEO_URL}${strContentDir}/immortals/${}_right.png
 ${VIDEO_URL}${strForegroundVideo}.mp4
 ${VIDEO_URL}${strForegroundVideo}.webm
-${VIDEO_URL}${video}.mp4
-${VIDEO_URL}${video}.webm
-${VIDEO_URL}${}.mp4
-${VIDEO_URL}${}.webm
-${VIDEO_URL}/augupdate23/${}.png
-${VIDEO_URL}/augupdate23/${}.webm
-${VIDEO_URL}abilities/${}/${name}.jpg
-${VIDEO_URL}abilities/${}/${name}.mp4
-${VIDEO_URL}abilities/${}/${name}.webm
-${VIDEO_URL}abilities/${}/${}.jpg
-${VIDEO_URL}abilities/${}/${}.mp4
-${VIDEO_URL}abilities/${}/${}.webm
 ${VIDEO_URL}cs2/competitive_clip.mp4
 ${VIDEO_URL}cs2/competitive_clip.webm
 ${VIDEO_URL}cs2/cs2_header.mp4
 ${VIDEO_URL}cs2/cs2_header.webm
 ${VIDEO_URL}cs2/maps_flythrough.mp4
 ${VIDEO_URL}cs2/maps_flythrough.webm
-${VIDEO_URL}heroes/renders/${}.mov${_ ? `?${}` : ""}
-${VIDEO_URL}heroes/renders/${}.png
-${VIDEO_URL}heroes/renders/${}.webm
-${VIDEO_URL}heroes/renders/${}.webm${_ ? `?${}` : ""}
-${VIDEO_URL}homepage/dota_montage_02.mp4
-${VIDEO_URL}homepage/dota_montage_webm.webm
-${VIDEO_URL}international2020/${}.mp4
-${VIDEO_URL}international2020/${}.webm
-${VIDEO_URL}international2020/bp_aegis_header.mp4
-${VIDEO_URL}international2020/bp_aegis_header2.webm
-${VIDEO_URL}international2020/consumables/${}.mp4
-${VIDEO_URL}international2020/consumables/${}.webm
-${VIDEO_URL}international2020/immortals/${}.mp4
-${VIDEO_URL}international2020/immortals/${}.webm
-${VIDEO_URL}international2020/item_effects/${}.mp4
-${VIDEO_URL}international2020/item_effects/${}.webm
-${VIDEO_URL}international2020/item_effects/attack_modifier.mp4
-${VIDEO_URL}international2020/item_effects/attack_modifier.webm
-${VIDEO_URL}international2020/shortfilm/header.mp4
-${VIDEO_URL}international2020/shortfilm/header.webm
-${VIDEO_URL}international2020/ti10_courier.mp4
-${VIDEO_URL}international2020/ti10_courier.webm
-${VIDEO_URL}international2020/ti10_mvp.mp4
-${VIDEO_URL}international2020/ti10_mvp.webm
-${VIDEO_URL}international2020/ti10_terrain_wide.mp4
-${VIDEO_URL}international2020/ti10_terrain_wide.webm
-${VIDEO_URL}international2020/ti10_versus.mp4
-${VIDEO_URL}international2020/ti10_versus.webm
-${VIDEO_URL}international2020/towers.mp4
-${VIDEO_URL}international2020/towers.webm
-${VIDEO_URL}international2022/aegis_loop.jpg
-${VIDEO_URL}international2022/aegis_loop.mp4
-${VIDEO_URL}international2022/aegis_loop.webm
-${VIDEO_URL}international2022/cm_persona.jpg
-${VIDEO_URL}international2022/cm_persona.mp4
-${VIDEO_URL}international2022/cm_persona.webm
-${VIDEO_URL}international2022/consumables/${}.jpg
-${VIDEO_URL}international2022/consumables/${}.mp4
-${VIDEO_URL}international2022/consumables/${}.webm
-${VIDEO_URL}international2022/crystal_pedestal.mp4
-${VIDEO_URL}international2022/crystal_pedestal.png
-${VIDEO_URL}international2022/crystal_pedestal.webm
-${VIDEO_URL}international2022/diretide/diretide_snow_loop.jpg
-${VIDEO_URL}international2022/diretide/diretide_snow_loop.mp4
-${VIDEO_URL}international2022/diretide/diretide_snow_loop2.webm
-${VIDEO_URL}international2022/faceless_void_arcana.jpg
-${VIDEO_URL}international2022/faceless_void_arcana.mp4
-${VIDEO_URL}international2022/faceless_void_arcana.webm
-${VIDEO_URL}international2022/fv_loadout.jpg
-${VIDEO_URL}international2022/fv_loadout.mp4
-${VIDEO_URL}international2022/fv_loadout.webm
-${VIDEO_URL}international2022/immortals/${}_2022.png
-${VIDEO_URL}international2022/misc/shader.jpg
-${VIDEO_URL}international2022/misc/shader.mp4
-${VIDEO_URL}international2022/misc/shader.webm
-${VIDEO_URL}international2022/misc/towers.jpg
-${VIDEO_URL}international2022/misc/towers.webm
-${VIDEO_URL}international2022/misc/versus_screen.jpg
-${VIDEO_URL}international2022/misc/versus_screen.mp4
-${VIDEO_URL}international2022/misc/versus_screen.webm
-${VIDEO_URL}international2022/pa_persona_turntable.mp4
-${VIDEO_URL}international2022/pa_persona_turntable.png
-${VIDEO_URL}international2022/pa_persona_turntable.webm
-${VIDEO_URL}international2022/phantom_assassin_persona.jpg
-${VIDEO_URL}international2022/phantom_assassin_persona.mp4
-${VIDEO_URL}international2022/phantom_assassin_persona.webm
-${VIDEO_URL}international2022/primal_beast.jpg
-${VIDEO_URL}international2022/primal_beast.mp4
-${VIDEO_URL}international2022/primal_beast.webm
-${VIDEO_URL}international2022/razor_arcana.mp4
-${VIDEO_URL}international2022/razor_arcana.png
-${VIDEO_URL}international2022/razor_arcana.webm
-${VIDEO_URL}international2022/razor_arcana_turntable.mp4
-${VIDEO_URL}international2022/razor_arcana_turntable.png
-${VIDEO_URL}international2022/razor_arcana_turntable.webm
-${VIDEO_URL}international2022/taunts/${}_taunt.jpg
-${VIDEO_URL}international2022/taunts/${}_taunt.mp4
-${VIDEO_URL}international2022/taunts/${}_taunt.webm
-${VIDEO_URL}international2022/truesight_logo.mp4
-${VIDEO_URL}international2022/truesight_logo.webm
-${VIDEO_URL}shortfilmcontest2025/clapper_2025.webm
 ${WEBAPI_BASE_URL}ISteamDirectory/GetCMListForConnect/v1/?cellid=0&cmtype=websockets&origin=${origin}
-${WEBAPI_BASE_URL}ISteamUserOAuth/GetUserSummaries/v2/
 ${WEBAPI_BASE_URL}dev
 ${agreement_session_url}&redir=${m_strBaseURL}
 ${anchorURL}${value}
@@ -2111,7 +1671,6 @@ ${m_strBaseURL}/actions/EmoticonList
 ${m_strBaseURL}/app/${appid}/broadcasts
 ${m_strBaseURL}/broadcast/getbroadcastinfo/
 ${m_strBaseURL}/broadcast/getbroadcastmpd/
-${m_strBaseURL}/broadcast/getbroadcastviewers/
 ${m_strBaseURL}/broadcast/heartbeat/
 ${m_strBaseURL}/broadcast/report
 ${m_strBaseURL}/broadcast/stopbroadcast
@@ -2129,7 +1688,6 @@ ${m_strRSSFeedURL}${}
 ${m_strRedirectURL}
 ${m_strWebAPIBaseURL}I${}Service/${}/v${}
 ${mp4_url}${}
-${mustBeURL}${}
 ${mustBeURL}1
 ${optional_url}${value}
 ${override_url}${}
@@ -2144,7 +1702,6 @@ ${profileUrl}/ajaxsetnickname/
 ${profile_url}games/?tab=all
 ${profile_url}recommended
 ${rateURL}${gid}
-${sCurrentURL}#buy${sElementPrefix}|${listingid}|${}|${}|${}
 ${sc_url}${}
 ${short_url}/${invite_token}
 ${store_page_asset_url}${}
@@ -2152,8 +1709,9 @@ ${strAssetBaseURL}${item}
 ${strBaseURL}${_ ? '' : '/'}${m_bIsMobile ? 'mobilelogin' : 'login'}/
 ${strBaseURL}${strLocation}
 ${strBaseURL}${}
+${strBaseURL}/broadcast/ajaxupdatechannelmod/
+${strBaseURL}/broadcast/ajaxupdateusermute/
 ${strBaseURL}?${}
-${strChatURL}${m_strChatURL}
 ${strClanURL}/deleteimage
 ${strClanURL}/getimages
 ${strClanURL}/uploadimage
@@ -2166,6 +1724,8 @@ ${strRssURL}${}
 ${strSearchBaseURL}${strQuery}
 ${strSearchBaseURL}Home
 ${strSeeMoreURL}
+${strSteamURL}openurl
+${strSteamURL}url
 ${strURL}${_ ? '&' : '?'}insideModal=1
 ${strURL}&l=${key}
 ${strURL}&l=english
@@ -2197,41 +1757,8 @@ ${wizard_url}Home
 ${youtube_trailer_public_url}${}
 /wishlist/id/${profile_url}/
 http://
-http://ns.adobe.com/AdobeIllustrator/10.0/
 http://steamloopback.host
 http://www.dota2.com
-http://www.dota2.com/700
-http://www.dota2.com/acolyteofthelostarts
-http://www.dota2.com/aegisofchampions/
-http://www.dota2.com/balanceofpower
-http://www.dota2.com/comics/are_we_heroes_yet/
-http://www.dota2.com/darkrift
-http://www.dota2.com/duelingfates/
-http://www.dota2.com/feastofabscession
-http://www.dota2.com/firstblood/
-http://www.dota2.com/frosthaven
-http://www.dota2.com/greeviling/
-http://www.dota2.com/international2013/home/overview/
-http://www.dota2.com/international2014/overview/
-http://www.dota2.com/international2015/compendium/
-http://www.dota2.com/international2015/overview/
-http://www.dota2.com/international2016/battlepass
-http://www.dota2.com/international2017/battlepass
-http://www.dota2.com/international2018/battlepass
-http://www.dota2.com/newbloom/part1
-http://www.dota2.com/newbloom2014/day1/
-http://www.dota2.com/oracle/day2
-http://www.dota2.com/plus
-http://www.dota2.com/reborn
-http://www.dota2.com/rekindlingsoul/
-http://www.dota2.com/shiftingsnows/
-http://www.dota2.com/spoilsofwar/
-http://www.dota2.com/springcleaning/
-http://www.dota2.com/techies/
-http://www.dota2.com/thebetaisover/
-http://www.dota2.com/threespirits/
-http://www.dota2.com/winter2016
-http://www.dota2.com/wraithnight/
 http://www.w3.org/2000/svg
 https://
 https://${strURL}/index.html
@@ -2242,7 +1769,6 @@ https://avatars.fastly.steamstatic.com/${strHash}${strSize}.jpg
 https://avatars.steamstatic.com/fef49e7fa7e1997310d705b2a6158ff8dc1cdfeb_full.jpg
 https://blog.counter-strike.net/
 https://calendar.google.com/calendar/render?action=TEMPLATE
-https://cdn.beta.steampowered.com/
 https://cdn.fastly.steamstatic.com/steam/apps/${appid}/
 https://cdn.fastly.steamstatic.com/steam/apps/${appid}/capsule_sm_120.jpg
 https://cdn.fastly.steamstatic.com/steamcommunity/public/assets//saliengame/attacks.json
@@ -2400,7 +1926,6 @@ https://community.fastly.steamstatic.com/public/images/trans.gif
 https://community.fastly.steamstatic.com/public/shared/images/responsive/youtube_16x9_placeholder.gif
 https://community.fastly.steamstatic.com/public/shared/javascript/crypto/jsbn.js
 https://community.fastly.steamstatic.com/public/shared/javascript/crypto/rsa.js
-https://facebook.com/dota2/
 https://help.steampowered.com
 https://help.steampowered.com/
 https://help.steampowered.com/${hash}
@@ -2435,6 +1960,7 @@ https://help.steampowered.com/ticketmaster/AjaxDeleteQuickTextExport/
 https://help.steampowered.com/ticketmaster/AjaxFindSimilarTickets/${strReferenceCode}
 https://help.steampowered.com/ticketmaster/AjaxFindUser
 https://help.steampowered.com/ticketmaster/AjaxFormatBBCode/
+https://help.steampowered.com/ticketmaster/AjaxGetClientSessions/
 https://help.steampowered.com/ticketmaster/AjaxGetLanguageRuleChanges/
 https://help.steampowered.com/ticketmaster/AjaxGetQuickText/
 https://help.steampowered.com/ticketmaster/AjaxGetQuickTextRevisionHistory/
@@ -2495,7 +2021,6 @@ https://help.steampowered.com/wizard/HelpWithPurchase
 https://help.steampowered.com/wizard/RefreshCaptcha
 https://help.steampowered.com/wizard/ScamUserSearch/
 https://img.youtube.com/vi/${}/0.jpg
-https://instagram.com/dota2
 https://login.steampowered.com/jwt/ajaxrefresh
 https://partner.steamgames.com/
 https://partner.steamgames.com//apps/landing/${appid}
@@ -2678,7 +2203,6 @@ https://steamcommunity.com/chat/group/${steamid}
 https://steamcommunity.com/comment/${strCommentThreadType}/formattinghelp
 https://steamcommunity.com/comment/${strCommentThreadType}/removenotification/${steamidOwner}/${gidFeature}
 https://steamcommunity.com/discussions/games/
-https://steamcommunity.com/dota2shortfilm/
 https://steamcommunity.com/faqs/steam-help/view/5ED2-ED8E-81F4-0C18
 https://steamcommunity.com/forum/0/0/setpreference
 https://steamcommunity.com/forum/0/General/gettopicdestinations/
@@ -2707,13 +2231,10 @@ https://steamcommunity.com/invites/ajaxrevoke
 https://steamcommunity.com/login/dologin/
 https://steamcommunity.com/login/getrsakey/
 https://steamcommunity.com/login/logout/
-https://steamcommunity.com/market/ajaxfeestructure/
 https://steamcommunity.com/market/appfilters/${unAppId}
-https://steamcommunity.com/market/buylisting/${listingid}
 https://steamcommunity.com/market/cancelbuyorder/
 https://steamcommunity.com/market/createbuyorder/
 https://steamcommunity.com/market/getbuyorderstatus/
-https://steamcommunity.com/market/gettradefeetaxrate/
 https://steamcommunity.com/market/itemordersactivity
 https://steamcommunity.com/market/itemordershistogram
 https://steamcommunity.com/market/listings/
@@ -2722,7 +2243,6 @@ https://steamcommunity.com/market/myhistory
 https://steamcommunity.com/market/myhistory/
 https://steamcommunity.com/market/mylistings
 https://steamcommunity.com/market/mylistings/
-https://steamcommunity.com/market/pricehistory/
 https://steamcommunity.com/market/priceoverview/
 https://steamcommunity.com/market/recent
 https://steamcommunity.com/market/recentcompleted
@@ -2739,7 +2259,6 @@ https://steamcommunity.com/moderation/ajaxupdateprofiletextcontentcheckresult/
 https://steamcommunity.com/my/edit/info/
 https://steamcommunity.com/my/inventory/
 https://steamcommunity.com/my/inventory/#${appid}_${contextid}_${assetid}
-https://steamcommunity.com/my/inventory/?modal=1&market=1&sellOnLoad=1#${strAsset}
 https://steamcommunity.com/my/tradeoffers/view/${tradeid}?partner=${g_ulTradePartnerSteamID}
 https://steamcommunity.com/news/ajaxratepost
 https://steamcommunity.com/news/post/${gid}
@@ -2748,7 +2267,6 @@ https://steamcommunity.com/news/sharepost/${gid}
 https://steamcommunity.com/notes/save/${noteid}
 https://steamcommunity.com/profiles/${m_strSteamID}/ajaxgroupinvite?select_primary=1
 https://steamcommunity.com/profiles/${steamIDInvitee}/
-https://steamcommunity.com/profiles/${steamID}
 https://steamcommunity.com/public/captcha.php?gid=${gid}
 https://steamcommunity.com/saliengame/ajaxcustomizesalien
 https://steamcommunity.com/saliengame/gettoken
@@ -2874,7 +2392,6 @@ https://store.steampowered.com/app/${appid}?announce_gid=${announcementid}
 https://store.steampowered.com/app/${appid}?snr=${g_SNR}
 https://store.steampowered.com/app/${unAppID}/
 https://store.steampowered.com/app/${unAppID}/${url_name}/
-https://store.steampowered.com/app/570/Dota_2/
 https://store.steampowered.com/appreport/${nAppId}/report/
 https://store.steampowered.com/bundle/${unBundleID}/
 https://store.steampowered.com/cart/addtocart
@@ -2946,7 +2463,6 @@ https://store.steampowered.com/search/suggest
 https://store.steampowered.com/search/tab
 https://store.steampowered.com/steam_refunds_methods
 https://store.steampowered.com/steamaccount/addfunds
-https://store.steampowered.com/steamaccount/addfunds?marketlisting=${m_ulListingId}&returnurl=${m_sAddFundsReturnURL}
 https://store.steampowered.com/steamaccount/addfunds?marketlisting=1&minneeded=${g_nOrderTotal}${}&returnurl=${location}
 https://store.steampowered.com/steamaccount/addfunds?marketlisting=1&minneeded=${price}${}&returnurl=${location}
 https://store.steampowered.com/steamaccount/addfunds?marketlisting=1&returnurl=${location}
@@ -2970,73 +2486,16 @@ https://store.steampowered.com/widget/${nAppId}/
 https://store.steampowered.com/widget/${nAppId}/${nSubId}/
 https://store.steampowered.com/wintercomic/
 https://support.steampowered.com/kb_article.php?ref=4577-TUJV-6223
-https://twitch.tv/
-https://twitch.tv/directory/game/Dota%202
-https://twitter.com/dota2ti
 https://www.counter-strike.net/workshop/workshop
-https://www.dota2.com.cn/theshanghaimajor/english/overview
-https://www.dota2.com/720
-https://www.dota2.com/aghanim
-https://www.dota2.com/battlepass2022
-https://www.dota2.com/bladeformlegacy
-https://www.dota2.com/crownfall
-https://www.dota2.com/darkcarnival
-https://www.dota2.com/dawnbreaker
-https://www.dota2.com/deadreckoning
-https://www.dota2.com/diretide
-https://www.dota2.com/diretide/2012
-https://www.dota2.com/disciplespath
-https://www.dota2.com/eminenceofristul
-https://www.dota2.com/flockheartsgamble
-https://www.dota2.com/frostivus2023
-https://www.dota2.com/grimstroke
-https://www.dota2.com/international/battlepass
-https://www.dota2.com/international2019/battlepass
-https://www.dota2.com/international2023
-https://www.dota2.com/international2024
-https://www.dota2.com/kez
-https://www.dota2.com/labyrinth
-https://www.dota2.com/largo
-https://www.dota2.com/marci
-https://www.dota2.com/mars
-https://www.dota2.com/mistwoods
-https://www.dota2.com/nemestice
-https://www.dota2.com/newfrontiers
-https://www.dota2.com/newsentry/2870472829293831072
-https://www.dota2.com/outlanders
-https://www.dota2.com/patches/7.36
-https://www.dota2.com/planetfall
-https://www.dota2.com/primalbeast
-https://www.dota2.com/risinggale
-https://www.dota2.com/springforward2025
-https://www.dota2.com/summer2023
-https://www.dota2.com/theonetrueking
-https://www.dota2.com/wanderingwaters
 https://www.example.com
-https://www.facebook.com/dota2/
-https://www.instagram.com/dota2
 https://www.paypal.com/cgi-bin/webscr?cmd=_express-checkout&token=%s
 https://www.paypal.com/sdk/js?disable-funding=credit,card,paylater,bancontact,blik&${src}
-https://www.twitch.tv/
-https://www.twitch.tv/directory/game/Dota%202
-https://www.valvesoftware.com/en/about
 https://www.youtube-nocookie.com
-https://www.youtube-nocookie.com/embed/LJ6CoMgr2U8
-https://www.youtube-nocookie.com/embed/d8N2A8KePP4
-https://www.youtube-nocookie.com/embed/p0qKpJXOJsY
 https://www.youtube.com/embed/${id}?showinfo=0&autohide=1&fs=1&hd=1&modestbranding=1&rel=0&showsearch=0&wmode=direct
 https://www.youtube.com/iframe_api
-https://www.youtube.com/user/dota2
-https://www.youtube.com/watch?v=
-https://www.youtube.com/watch?v=MZhBVH9UeAA
-https://youtu.be/
-https://youtube.com/user/dota2
 id/${profile_url}/
-linear-gradient( ${}${}, ${}${} ), url( '${IMG_URL}international2022/backgrounds/buy_bp_capsule_bg.jpg' )
-linear-gradient(90deg, rgba(3, 2, 2, 0) 22.92%, rgba(3, 2, 2, 0.6) 100%), url( ${IMG_URL}international2020/stone_rect_small.png )
 steam://
 steam://close
-steam://close/
 steam://friends/joinchat/${steamid}
 steam://friends/message/${steamid}
 steam://openurl/
@@ -3044,220 +2503,18 @@ steam://openurl/${href}
 steam://openurl_external/
 steam://openurl_external/${}
 steam://openurl_external/https://checkout.steampowered.com/checkout/externallinkex/?transid=${transID}
-steam://remoteplay/connect
 steam://store/${appid}?snr=${g_SNR}
 steam://subscriptioninstall/${packageid}
 steam://unlockh264/
 steam://url/GameHubBroadcast/${appid}
 steam://url/GameHubBroadcasts/
 url( "${BASE_URL_SHARED_CDN}community/${}" )
-url( ${CDN_URL}apps/dota2/images/leagues/${league_id}/images/image_8.png
-url( ${CDN_URL}apps/dota2/images/leagues/${}/images/image_8.png )
-url( ${CDN_URL}apps/dota2/images/leagues/${}/images/image_8.png ), linear-gradient( to right, ${} 49%, ${} 51% )
-url( ${CDN_URL}apps/dota2/teamlogos/${}.png )
 url( ${IMG_URL}${strPlayButton} )
-url( ${IMG_URL}${}/${} )
-url( ${IMG_URL}/arrow_left.png )
 url( ${IMG_URL}/global/arrow_left.png )
 url( ${IMG_URL}/global/cs2_icon_color_512x512.png )
-url( ${IMG_URL}/home/background4.png )
-url( ${IMG_URL}/icons/steam.svg )
-url( ${IMG_URL}/pastupdates/700_social.jpg )
-url( ${IMG_URL}/pastupdates/720_social.jpg )
-url( ${IMG_URL}/pastupdates/acolyte_social.jpg )
-url( ${IMG_URL}/pastupdates/aegis_social.jpg )
-url( ${IMG_URL}/pastupdates/aghs_share.png )
-url( ${IMG_URL}/pastupdates/am_social.png )
-url( ${IMG_URL}/pastupdates/balance_social.jpg )
-url( ${IMG_URL}/pastupdates/battlepass2022_social.png )
-url( ${IMG_URL}/pastupdates/beta_social.jpg )
-url( ${IMG_URL}/pastupdates/bladeform_social.jpg )
-url( ${IMG_URL}/pastupdates/cleaning_social.jpg )
-url( ${IMG_URL}/pastupdates/compendium_social.jpg )
-url( ${IMG_URL}/pastupdates/crownfall_social.png )
-url( ${IMG_URL}/pastupdates/darkcarnival_social.png )
-url( ${IMG_URL}/pastupdates/darkrift_social.jpg )
-url( ${IMG_URL}/pastupdates/dawnbreaker_social.jpg )
-url( ${IMG_URL}/pastupdates/deadreckoning_social.png )
-url( ${IMG_URL}/pastupdates/diretide2012_social.jpg )
-url( ${IMG_URL}/pastupdates/diretide_twitter.png )
-url( ${IMG_URL}/pastupdates/duelingfates_social.jpg )
-url( ${IMG_URL}/pastupdates/firstblood_social.jpg )
-url( ${IMG_URL}/pastupdates/flockheart_img.jpg )
-url( ${IMG_URL}/pastupdates/frosthaven_social.jpg )
-url( ${IMG_URL}/pastupdates/frostivus_2023_social.png )
-url( ${IMG_URL}/pastupdates/greevling_social.jpg )
-url( ${IMG_URL}/pastupdates/grimstroke_social.jpg )
-url( ${IMG_URL}/pastupdates/heroes_social.jpg )
-url( ${IMG_URL}/pastupdates/hoodwink_social.jpg )
-url( ${IMG_URL}/pastupdates/innates_facets_social.png )
-url( ${IMG_URL}/pastupdates/international2023_social.png )
-url( ${IMG_URL}/pastupdates/kez_social.png )
-url( ${IMG_URL}/pastupdates/labyrinth_social.jpg )
-url( ${IMG_URL}/pastupdates/largo_social.png )
-url( ${IMG_URL}/pastupdates/marci_social.jpg )
-url( ${IMG_URL}/pastupdates/mars_social.jpg )
-url( ${IMG_URL}/pastupdates/nemestice_social.jpg )
-url( ${IMG_URL}/pastupdates/newbloom2014_social.jpg )
-url( ${IMG_URL}/pastupdates/newbloom2015_social.jpg )
-url( ${IMG_URL}/pastupdates/newfrontiers_social.png )
-url( ${IMG_URL}/pastupdates/oracle_social.jpg )
-url( ${IMG_URL}/pastupdates/outlanders_social.jpg )
-url( ${IMG_URL}/pastupdates/planetfall_social.jpg )
-url( ${IMG_URL}/pastupdates/plus_social.jpg )
-url( ${IMG_URL}/pastupdates/primalbeast_social.jpg )
-url( ${IMG_URL}/pastupdates/pudge_social.jpg )
-url( ${IMG_URL}/pastupdates/qop_twitter.png )
-url( ${IMG_URL}/pastupdates/reborn_social.jpg )
-url( ${IMG_URL}/pastupdates/rekindling_social.jpg )
-url( ${IMG_URL}/pastupdates/ringmaster_social.png )
-url( ${IMG_URL}/pastupdates/shanghai_social.jpg )
-url( ${IMG_URL}/pastupdates/snows_social.jpg )
-url( ${IMG_URL}/pastupdates/spirits_social.jpg )
-url( ${IMG_URL}/pastupdates/spoils_social.jpg )
-url( ${IMG_URL}/pastupdates/spring_forward_social.png )
-url( ${IMG_URL}/pastupdates/summer_2023_social.png )
-url( ${IMG_URL}/pastupdates/techies_social.jpg )
-url( ${IMG_URL}/pastupdates/ti10_social.jpg )
-url( ${IMG_URL}/pastupdates/ti3_social.jpg )
-url( ${IMG_URL}/pastupdates/ti4_social.jpg )
-url( ${IMG_URL}/pastupdates/ti5_social.jpg )
-url( ${IMG_URL}/pastupdates/ti6_social.jpg )
-url( ${IMG_URL}/pastupdates/ti7_social.jpg )
-url( ${IMG_URL}/pastupdates/ti8_social.jpg )
-url( ${IMG_URL}/pastupdates/ti9_social.jpg )
-url( ${IMG_URL}/pastupdates/wanderingwaters_social.png )
-url( ${IMG_URL}/pastupdates/winterbp_social.jpg )
-url( ${IMG_URL}/pastupdates/wk_social.jpg )
-url( ${IMG_URL}/pastupdates/wr_social.png )
-url( ${IMG_URL}/pastupdates/wraith_social.jpg )
-url( ${IMG_URL}abilities/${_ ? _ : _}.png )
-url( ${IMG_URL}abilities/${name}.png )
 url( ${IMG_URL}abilities/${}.png
-url( ${IMG_URL}arrow_solid_left.png )
-url( ${IMG_URL}augupdate23/loadout_armory_2023_web_header_cropped.jpg )
-url( ${IMG_URL}augupdate23/repeater_grey_alt.jpg )
-url( ${IMG_URL}backgrounds/bg_granite_texture.jpg )
-url( ${IMG_URL}backgrounds/bg_granite_texture_sched.jpg )
-url( ${IMG_URL}backgrounds/bg_granite_texture_teams.jpg )
-url( ${IMG_URL}backgrounds/bg_grout_texture.jpg )
-url( ${IMG_URL}backgrounds/bg_stone_texture.png )
-url( ${IMG_URL}backgrounds/featured.jpg )
-url( ${IMG_URL}backgrounds/gameblur01.jpg )
-url( ${IMG_URL}backgrounds/grey_painterly.png )
-url( ${IMG_URL}backgrounds/grey_painterly_wide.png )
-url( ${IMG_URL}backgrounds/greyfade.jpg )
-url( ${IMG_URL}backgrounds/slate_bg_01.jpg )
-url( ${IMG_URL}close.png )
-url( ${IMG_URL}dota_icon_generic.png )
-url( ${IMG_URL}dpc/bottom_block.jpg )
-url( ${IMG_URL}dpc/dark_gray_bg.jpg )
-url( ${IMG_URL}dpc/dpc_about_seasons.jpg )
-url( ${IMG_URL}dpc/dpc_about_tournaments.jpg )
-url( ${IMG_URL}dpc/dpc_about_tours.jpg )
-url( ${IMG_URL}dpc/dpc_flowchart.png )
-url( ${IMG_URL}dpc/headers/dpc_header_event_${}.jpg )
-url( ${IMG_URL}dpc/headers/dpc_header_event_${}.jpg ), linear-gradient( to right, ${} 49%, ${} 51% )
-url( ${IMG_URL}dpc/headers/dpc_header_event_${}.png )
-url( ${IMG_URL}dpc/headers/dpc_header_event_${}.png ), linear-gradient( to right, ${} 49%, ${} 51% )
-url( ${IMG_URL}dpc/light_gray_bg.jpg )
-url( ${IMG_URL}dpc/top_block.jpg )
 url( ${IMG_URL}heroes/${}.png
-url( ${IMG_URL}heroes/icons/${}.png )
-url( ${IMG_URL}heroes/stats/aghs_scepter.png )
-url( ${IMG_URL}heroes/stats/aghs_shard.png )
-url( ${IMG_URL}herogrid/filter-agi-active.png )
-url( ${IMG_URL}herogrid/filter-diamond.png )
-url( ${IMG_URL}herogrid/filter-int-active.png )
-url( ${IMG_URL}herogrid/filter-str-active.png )
-url( ${IMG_URL}herogrid/filter-uni-active.png )
-url( ${IMG_URL}icons/${_ ? "star_gold" : "star_black"}.png )
-url( ${IMG_URL}icons/cooldown.png )
-url( ${IMG_URL}icons/external_arrow.png )
-url( ${IMG_URL}icons/facets/ripple_texture.png )
-url( ${IMG_URL}icons/innate_icon.png )
-url( ${IMG_URL}icons/search.svg )
-url( ${IMG_URL}icons/talents.svg )
-url( ${IMG_URL}international2020/antimage_arcana_bg.png )
-url( ${IMG_URL}international2020/backgrounds/background_1.jpg )
-url( ${IMG_URL}international2020/backgrounds/background_10.jpg )
-url( ${IMG_URL}international2020/backgrounds/background_11.jpg )
-url( ${IMG_URL}international2020/backgrounds/background_12.jpg )
-url( ${IMG_URL}international2020/backgrounds/background_13.jpg )
-url( ${IMG_URL}international2020/backgrounds/background_15.jpg )
-url( ${IMG_URL}international2020/backgrounds/background_2.jpg )
-url( ${IMG_URL}international2020/backgrounds/background_3.jpg )
-url( ${IMG_URL}international2020/backgrounds/background_4.jpg )
-url( ${IMG_URL}international2020/backgrounds/background_5.jpg )
-url( ${IMG_URL}international2020/backgrounds/background_6.jpg )
-url( ${IMG_URL}international2020/backgrounds/background_9.jpg )
-url( ${IMG_URL}international2020/bounty_bg.png )
-url( ${IMG_URL}international2020/divine_path_bg.png )
-url( ${IMG_URL}international2020/evolving_courier_bg.png )
-url( ${IMG_URL}international2020/gauntlet_bg.png )
-url( ${IMG_URL}international2020/gift_bg.png )
-url( ${IMG_URL}international2020/guilds_bg.png )
-url( ${IMG_URL}international2020/match_predictions_bg.png )
-url( ${IMG_URL}international2020/pause_screen_bg.png )
-url( ${IMG_URL}international2020/pudge_arcana_bg.png )
-url( ${IMG_URL}international2020/qop_arcana_bg.png )
-url( ${IMG_URL}international2020/returning_feature_1.png )
-url( ${IMG_URL}international2020/returning_feature_2.png )
-url( ${IMG_URL}international2020/returning_feature_3.png )
-url( ${IMG_URL}international2020/returning_feature_4.png )
-url( ${IMG_URL}international2020/returning_feature_5.png )
-url( ${IMG_URL}international2020/returning_feature_6.png )
-url( ${IMG_URL}international2020/returning_feature_7.png )
-url( ${IMG_URL}international2020/returning_feature_8.png )
-url( ${IMG_URL}international2020/returning_features_bg.png )
-url( ${IMG_URL}international2020/stone_rect.png )
-url( ${IMG_URL}international2020/summer_event_bg.png )
-url( ${IMG_URL}international2020/teams_gold/${}.png )
-url( ${IMG_URL}international2020/tribute_bg.png )
-url( ${IMG_URL}international2020/windranger_arcana_bg.png )
-url( ${IMG_URL}international2022/arcana/fv_keyart.jpg )
-url( ${IMG_URL}international2022/arcana/razor_keyart.png )
-url( ${IMG_URL}international2022/backgrounds/candyshop_bg.jpg )
-url( ${IMG_URL}international2022/backgrounds/cc_sets.png )
-url( ${IMG_URL}international2022/backgrounds/diretide_bg_03.jpg )
-url( ${IMG_URL}international2022/backgrounds/fv_bg_01.png )
-url( ${IMG_URL}international2022/backgrounds/fv_bg_02.jpg )
-url( ${IMG_URL}international2022/backgrounds/generic_bg_02.jpg )
-url( ${IMG_URL}international2022/backgrounds/generic_bg_03.jpg )
-url( ${IMG_URL}international2022/backgrounds/generic_bg_04.jpg )
-url( ${IMG_URL}international2022/backgrounds/icey_bg.jpg )
-url( ${IMG_URL}international2022/backgrounds/music_pack_bg.jpg )
-url( ${IMG_URL}international2022/backgrounds/razor_bg.jpg )
-url( ${IMG_URL}international2022/backgrounds/singapore_skyline.jpg )
-url( ${IMG_URL}international2022/backgrounds/sticker_book_bg.jpg )
-url( ${IMG_URL}international2022/backgrounds/swirl_bg.jpg )
-url( ${IMG_URL}international2022/backgrounds/swirl_bg_long.jpg )
-url( ${IMG_URL}international2022/courier.png )
-url( ${IMG_URL}international2022/diretide/candyworks_rewards_bg.jpg )
-url( ${IMG_URL}international2022/persona/cm_persona_keyart.jpg)
-url( ${IMG_URL}international2022/persona/pa_persona_bg.jpg )
-url( ${IMG_URL}international2022/persona/pa_persona_keyart.jpg )
-url( ${IMG_URL}international2022/prestige/pb_prestige_bg.jpg )
-url( ${IMG_URL}international2022/prestige/pb_prestige_header.jpg )
-url( ${IMG_URL}international2022/reward_montage/ti11_small_generaltreasure.png )
-url( ${IMG_URL}international2022/reward_montage/ti11_small_highfive.png )
-url( ${IMG_URL}international2022/reward_montage/ti11_small_hud.png )
-url( ${IMG_URL}international2022/reward_montage/ti11_small_itemfx.png )
-url( ${IMG_URL}international2022/reward_montage/ti11_small_loadingscreens.png )
-url( ${IMG_URL}international2022/reward_montage/ti11_small_mmrtokens.png )
-url( ${IMG_URL}international2022/reward_montage/ti11_small_themedtreasure.png )
-url( ${IMG_URL}international2022/reward_montage/ti11_small_trust.png )
-url( ${IMG_URL}international2022/wards.png )
-url( ${IMG_URL}international2025/players/${}.png )
-url( ${IMG_URL}international2025/teamlogos/${}.png )
-url( ${IMG_URL}international2026/teamlogos/${}.png )
 url( ${IMG_URL}items/${}.png
-url( ${IMG_URL}items/${}.png )
-url( ${IMG_URL}labyrinth/assistant_controller.jpg )
-url( ${IMG_URL}springcleaning22/featured.jpg )
-url( ${IMG_URL}springcleaning22/keyart.jpg )
-url( ${IMG_URL}springcleaning22/list.jpg )
-url( ${IMG_URL}units/${name}.png )
 url( ${strBackgroundImageURL} )
 url( '${COMMUNITY_CDN_URL}public/images/sharedfiles/ig/bg_top_workshop_v3.png' )
 url( '${thumb_url}' )

@@ -3,16 +3,16 @@
 
 import {
   A as e,
-  G as t,
-  Pt as n,
-  W as r,
-  k as i,
-  n as a,
-  nt as o,
-  r as s,
-  w as c,
+  At as t,
+  Q as n,
+  cn as r,
+  it as i,
+  j as a,
+  rt as o,
+  vt as s,
+  yt as c,
 } from "./chunk~de7f2df91c.js";
-import { A as l, Nt as u, Pt as d, ot as f } from "./chunk~bd90a5fce7.js";
+import { Ft as l, It as u, M as d, ct as f } from "./chunk~25a6634263.js";
 import {
   Bt as p,
   Da as m,
@@ -45,8 +45,8 @@ import { t as I } from "./chunk~b3f4ae92bc.js";
 import { t as L } from "./chunk~fb7b5d9c48.js";
 import { r as R } from "./chunk~ec644f97c6.js";
 import { t as z } from "./chunk~10ec219681.js";
-var B = n(o(), 1),
-  V = r(),
+var B = r(t(), 1),
+  V = s(),
   H = `m8TRNh1e3As-`;
 function U(e, t) {
   return e > t + 1 ? e - t : e + 12 - t;
@@ -184,7 +184,7 @@ function K(e) {
       })
     : t;
 }
-var q = c(`physical_goods`, `application_config`);
+var q = n(`physical_goods`, `application_config`);
 function J() {
   let [e] = (0, B.useState)(() => q);
   return e;
@@ -196,9 +196,9 @@ function oe(e) {
       t.product_identifier == e.product_identifier,
   );
 }
-var Y = class n {
+var Y = class e {
   m_mapProductPositionMsgList = new Map();
-  m_productListChangeCallback = new u();
+  m_productListChangeCallback = new l();
   m_messageListChangeCallback = new Map();
   m_steamInterface = null;
   GetKey(e) {
@@ -217,7 +217,7 @@ var Y = class n {
   GetPositionListViaKeyChangeCallback(e) {
     return (
       this.m_messageListChangeCallback.has(e) ||
-        this.m_messageListChangeCallback.set(e, new u()),
+        this.m_messageListChangeCallback.set(e, new l()),
       this.m_messageListChangeCallback.get(e)
     );
   }
@@ -237,44 +237,44 @@ var Y = class n {
       (this.m_mapProductPositionMsgList.set(t, []),
       this.GetProductListChangeCallback().Dispatch(this.GetAllProducts()));
   }
-  async SetPositionMessages(n) {
-    let r = t.Init(S);
-    if (n.length == 0)
+  async SetPositionMessages(e) {
+    let t = c.Init(S);
+    if (e.length == 0)
       return (
         console.log(
           `CReservationMessagingStore.SetPositionMessages - empty list`,
         ),
         !1
       );
-    n.forEach((e) => {
-      let t = r.Body().add_settings();
-      (t.set_edistributor(e.edistributor),
-        t.set_product_identifier(e.product_identifier),
-        t.set_start_queue_position(e.start_queue_position),
-        t.set_rtime_estimated_notification(e.rtime_estimated_notification),
-        t.set_localization_token(e.localization_token));
+    e.forEach((e) => {
+      let n = t.Body().add_settings();
+      (n.set_edistributor(e.edistributor),
+        n.set_product_identifier(e.product_identifier),
+        n.set_start_queue_position(e.start_queue_position),
+        n.set_rtime_estimated_notification(e.rtime_estimated_notification),
+        n.set_localization_token(e.localization_token));
     });
-    let i = null;
+    let n = null;
     try {
-      let t = await C.SetReservationPositionMessage(
+      let r = await C.SetReservationPositionMessage(
         this.m_steamInterface.GetServiceTransport(),
-        r,
+        t,
       );
-      if (t.GetEResult() == 1) {
+      if (r.GetEResult() == 1) {
         let t = new Set(),
-          r = Math.floor(Date.now() / 1e3);
+          n = Math.floor(Date.now() / 1e3);
         return (
-          n.forEach((n) => {
-            ((n.accountid = e.accountid), (n.rtime_created = r));
-            let i = this.GetKey(n),
-              a = this.m_mapProductPositionMsgList.get(i),
+          e.forEach((e) => {
+            ((e.accountid = i.accountid), (e.rtime_created = n));
+            let r = this.GetKey(e),
+              a = this.m_mapProductPositionMsgList.get(r),
               o = a.findIndex(
-                (e) => e.start_queue_position == n.start_queue_position,
+                (t) => t.start_queue_position == e.start_queue_position,
               ),
               s = [...a];
-            (o >= 0 ? (s[o] = n) : (s.push(n), this.SortList(s)),
-              this.m_mapProductPositionMsgList.set(i, s),
-              t.add(this.GetKey(n)));
+            (o >= 0 ? (s[o] = e) : (s.push(e), this.SortList(s)),
+              this.m_mapProductPositionMsgList.set(r, s),
+              t.add(this.GetKey(e)));
           }),
           Array.from(t).forEach((e) => {
             this.GetPositionListViaKeyChangeCallback(e).Dispatch(
@@ -284,31 +284,31 @@ var Y = class n {
           !0
         );
       }
-      i = D(t);
+      n = D(r);
     } catch (e) {
-      i = D(e);
+      n = D(e);
     }
     return (
       console.error(
         `CReservationMessagingStore.SetPositionMessages failed: ` +
-          i?.strErrorMsg,
-        i,
+          n?.strErrorMsg,
+        n,
       ),
       !1
     );
   }
   async DeletePositionMessage(e) {
-    let n = t.Init(T);
-    (n.Body().set_edistributor(e.edistributor),
-      n.Body().set_product_identifier(e.product_identifier),
-      n.Body().set_start_queue_position(e.start_queue_position));
-    let r = null;
+    let t = c.Init(T);
+    (t.Body().set_edistributor(e.edistributor),
+      t.Body().set_product_identifier(e.product_identifier),
+      t.Body().set_start_queue_position(e.start_queue_position));
+    let n = null;
     try {
-      let t = await C.DeleteReservationPositionMessage(
+      let r = await C.DeleteReservationPositionMessage(
         this.m_steamInterface.GetServiceTransport(),
-        n,
+        t,
       );
-      if (t.GetEResult() == 1) {
+      if (r.GetEResult() == 1) {
         let t = this.GetKey(e),
           n = this.m_mapProductPositionMsgList.get(t),
           r = n.findIndex(
@@ -322,21 +322,21 @@ var Y = class n {
           !0
         );
       }
-      r = D(t);
+      n = D(r);
     } catch (e) {
-      r = D(e);
+      n = D(e);
     }
     return (
       console.error(
         `CReservationMessagingStore.SetPositionMessages failed: ` +
-          r?.strErrorMsg,
-        r,
+          n?.strErrorMsg,
+        n,
       ),
       !1
     );
   }
   async ReloadReservationPositionMessages() {
-    let e = t.Init(w);
+    let e = c.Init(w);
     return await C.ReloadAllReservationPositionMessages(
       this.m_steamInterface.GetServiceTransport(),
       e,
@@ -345,14 +345,14 @@ var Y = class n {
   static s_Singleton;
   static Get() {
     return (
-      n.s_Singleton || ((n.s_Singleton = new n()), n.s_Singleton.Init()),
-      n.s_Singleton
+      e.s_Singleton || ((e.s_Singleton = new e()), e.s_Singleton.Init()),
+      e.s_Singleton
     );
   }
   constructor() {}
   Init() {
-    this.m_steamInterface = te(new ee(i.WEBAPI_BASE_URL));
-    let e = c(`reservation_queue_position_messages`, `application_config`);
+    this.m_steamInterface = te(new ee(o.WEBAPI_BASE_URL));
+    let e = n(`reservation_queue_position_messages`, `application_config`);
     this.ValidateInputDefault(e) &&
       (e.map((e) => {
         let t = this.GetKey(e);
@@ -376,17 +376,17 @@ var Y = class n {
     );
   }
 };
-(a([d], Y.prototype, `AddProductID`, null),
-  a([d], Y.prototype, `SetPositionMessages`, null),
-  a([d], Y.prototype, `DeletePositionMessage`, null),
-  a([d], Y.prototype, `ReloadReservationPositionMessages`, null));
+(e([u], Y.prototype, `AddProductID`, null),
+  e([u], Y.prototype, `SetPositionMessages`, null),
+  e([u], Y.prototype, `DeletePositionMessage`, null),
+  e([u], Y.prototype, `ReloadReservationPositionMessages`, null));
 function X() {
   let [e, t] = (0, B.useState)(() => Y.Get().GetAllProducts());
-  return (l(Y.Get().GetProductListChangeCallback(), t), e);
+  return (d(Y.Get().GetProductListChangeCallback(), t), e);
 }
 function se(e) {
   let [t, n] = (0, B.useState)(() => Y.Get().GetPositionMessagingForProduct(e));
-  return (l(Y.Get().GetPositionListChangeCallback(e), n), t);
+  return (d(Y.Get().GetPositionListChangeCallback(e), n), t);
 }
 function Z() {
   let e = Y.Get();
@@ -797,7 +797,7 @@ function xe(e) {
 }
 function Se(e) {
   return (0, V.jsxs)(`div`, {
-    className: s(void 0, F),
+    className: a(void 0, F),
     children: [
       (0, V.jsx)(`h1`, {
         className: ne,
@@ -826,7 +826,7 @@ function Se(e) {
                   (0, V.jsx)(`ul`, {
                     children: (0, V.jsx)(`li`, {
                       children: (0, V.jsx)(`a`, {
-                        href: `${i.STATS_BASE_URL}steamdeck/reservations/`,
+                        href: `${o.STATS_BASE_URL}steamdeck/reservations/`,
                         target: `_blank`,
                         children: `Steam Hardware reservation stats page`,
                       }),

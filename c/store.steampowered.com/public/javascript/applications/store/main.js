@@ -167,8 +167,8 @@ const __vite__mapDeps = (
       "./chunk~9265c24730.js",
       "../../../css/applications/store/chunk~9265c24730.css",
       "./chunk~6eb508043a.js",
-      "./chunk~04e3a455a5.js",
-      "../../../css/applications/store/chunk~04e3a455a5.css",
+      "./chunk~f116c95379.js",
+      "../../../css/applications/store/chunk~f116c95379.css",
       "./chunk~4c65b375ad.js",
       "../../../css/applications/store/chunk~da62e838c9.css",
       "./chunk~71ac6b59f3.js",
@@ -263,6 +263,7 @@ const __vite__mapDeps = (
       "../../../css/applications/store/chunk~1dc2296506.css",
       "../../../css/applications/store/chunk~3d56397c7b.css",
       "./chunk~6183326f73.js",
+      "./chunk~d598a62c27.js",
       "../../../css/applications/store/chunk~6183326f73.css",
       "./chunk~46a1109511.js",
       "../../../css/applications/store/chunk~46a1109511.css",
@@ -14319,7 +14320,6 @@ var _ = (function (_) {
     account_name: ``,
     token: void 0,
     token_use_id: void 0,
-    webapi_token: ``,
     authwgtoken: ``,
     is_support: !1,
     is_limited: !1,
@@ -16156,8 +16156,218 @@ var _ = {
   },
   _ = new _({
     defaultOptions: _,
-  }),
-  _ = _(_(), 1),
+  });
+function _(_, _) {
+  return !!_ && (_.includes(`all`) || _.includes(_));
+}
+var _ = _(_(), 1);
+async function _() {
+  try {
+    let _ = await fetch(`${_.LOGIN_BASE_URL}jwt/ajaxrefresh`, {
+      method: `POST`,
+      credentials: `include`,
+      body: new URLSearchParams({
+        redir: window.location.href,
+      }),
+    });
+    if (!_._) return !1;
+    let _ = await _.json();
+    if (!_.success || !_.login_url) return !1;
+    let _ = new URLSearchParams();
+    for (let [_, _] of Object.entries(_))
+      typeof _ == `string` && _.append(_, _);
+    return (
+      await fetch(_.login_url, {
+        method: `POST`,
+        credentials: `include`,
+        body: _,
+      })
+    )._;
+  } catch {
+    return !1;
+  }
+}
+var _ = class {
+  m_ServiceTransport;
+  m_AnonymousServiceTransport;
+  m_fallbackInterface;
+  m_strSiteName;
+  m_refreshLoginCookiePromise;
+  constructor(_, _ = `store`) {
+    ((this.m_fallbackInterface = _),
+      (this.m_strSiteName = _),
+      (this.m_ServiceTransport = {
+        SendMsg: this.SendMsgAndAwaitResponse.bind(this, {
+          bSendAuth: !0,
+        }),
+        SendNotification: this.SendNotification.bind(this, {
+          bSendAuth: !0,
+        }),
+        MakeReady: this.MakeReady.bind(this),
+      }),
+      (this.m_AnonymousServiceTransport = {
+        SendMsg: this.SendMsgAndAwaitResponse.bind(this, {
+          bSendAuth: !1,
+        }),
+        SendNotification: this.SendNotification.bind(this, {
+          bSendAuth: !1,
+        }),
+        MakeReady: this.MakeReady.bind(this),
+      }));
+  }
+  async SendMsgAndAwaitResponse(_, _, _, _, _) {
+    if (!this.BCanSendMessageViaBrowserAPI(_)) {
+      if (this.m_fallbackInterface)
+        return _.bSendAuth
+          ? this.m_fallbackInterface?.GetServiceTransport().SendMsg(_, _, _, _)
+          : this.m_fallbackInterface
+              ?.GetAnonymousServiceTransport()
+              .SendMsg(_, _, _, _);
+      console.error(`No browserapi version of`, _, `and no fallback`);
+    }
+    let _ = await this.SendMsgOnce(_, _, _, _, _);
+    return _.status !== 401 ||
+      !_.bSendAuth ||
+      !(await this.BEnsureLoginCookieRefreshed())
+      ? _.msgResult
+      : (await this.SendMsgOnce(_, _, _, _, _)).msgResult;
+  }
+  BCanSendMessageViaBrowserAPI(_) {
+    return _(_.rgBrowserAPISites, this.m_strSiteName);
+  }
+  BEnsureLoginCookieRefreshed() {
+    return (
+      (this.m_refreshLoginCookiePromise ??= _().finally(() => {
+        this.m_refreshLoginCookiePromise = void 0;
+      })),
+      this.m_refreshLoginCookiePromise
+    );
+  }
+  async SendMsgOnce(_, _, _, _, _) {
+    let _,
+      _ = 0;
+    try {
+      let _ = await this.Send(_, _, _, _);
+      if (((_ = _.status), _ == 200)) {
+        ((_ = _.Init(_, 147)),
+          _.headers &&
+            (_.headers.get(`x-eresult`) &&
+              _.Hdr().set_eresult(parseInt(_.headers.get(`x-eresult`))),
+            _.headers.get(`x-error_message`) &&
+              _.Hdr().set_error_message(_.headers.get(`x-error_message`))));
+        let _ = new _(await _.arrayBuffer());
+        _.ReadBodyFromBuffer(_, _);
+      }
+    } catch {}
+    let _ = _ === 401;
+    if (!_) {
+      let _ = _ ? `Unauthorized` : void 0;
+      _ = this.CreateFailedMsgProtobuf(_, 3, _);
+    }
+    return {
+      msgResult: _,
+      status: _,
+    };
+  }
+  SendNotification(_, _, _, _) {
+    if (!this.BCanSendMessageViaBrowserAPI(_)) {
+      if (this.m_fallbackInterface)
+        return _.bSendAuth
+          ? this.m_fallbackInterface
+              ?.GetServiceTransport()
+              .SendNotification(_, _, _)
+          : this.m_fallbackInterface
+              ?.GetAnonymousServiceTransport()
+              .SendNotification(_, _, _);
+      console.error(`No browserapi version of`, _, `and no fallback`);
+    }
+    return (this.SendNotificationAndRetryIfUnauthorized(_, _, _, _), !0);
+  }
+  async SendNotificationAndRetryIfUnauthorized(_, _, _, _) {
+    (await this.Send(_, _, _, _)).status === 401 &&
+      _.bSendAuth &&
+      (await this.BEnsureLoginCookieRefreshed()) &&
+      (await this.Send(_, _, _, _));
+  }
+  Send(_, _, _, _) {
+    let _ = this.CreateBrowserAPIURL(_),
+      _ = _.SerializeBody(),
+      _ = _.eWebAPIKeyRequirement,
+      _ = _.ePrivilege == 0 && _ == 1,
+      _ = {
+        credentials: `omit`,
+        headers: {
+          Accept: `application/octet-stream`,
+        },
+      },
+      _ = new URLSearchParams();
+    if (
+      (!_.bSendAuth &&
+        _ != 1 &&
+        console.error(
+          `Attempting to invoke service ${_} without auth, but auth is required.`,
+        ),
+      _.bSendAuth && !_ && (_.credentials = `same-origin`),
+      _.bConstMethod)
+    )
+      return (
+        _.append(`input_protobuf_encoded`, _.fromByteArray(_)),
+        fetch(`${_}?${_.toString()}`, _)
+      );
+    {
+      let _ = new Uint8Array(_.buffer, _.byteOffset, _.byteLength);
+      return fetch(_, {
+        ..._,
+        method: `POST`,
+        headers: {
+          ..._.headers,
+          "Content-Type": `application/octet-stream`,
+        },
+        body: _,
+      });
+    }
+  }
+  CreateBrowserAPIURL(_) {
+    let _ = _.match(/([^.]+)\.(.+)#(\d+)/);
+    if (!_ || _.length != 4) throw `Invalid service name: ${_}`;
+    return `/um/${_[1]}/${_[2]}/`;
+  }
+  CreateFailedMsgProtobuf(_, _, _) {
+    let _ = _.Init(_);
+    return (
+      _.Hdr().set_eresult(2),
+      _.Hdr().set_transport_error(_),
+      _ && _.Hdr().set_error_message(_),
+      _
+    );
+  }
+  MakeReady() {
+    return Promise.resolve({
+      result: 1,
+      message: `ready`,
+    });
+  }
+  GetServiceTransport() {
+    return this.m_ServiceTransport;
+  }
+  GetAnonymousServiceTransport() {
+    return this.m_AnonymousServiceTransport;
+  }
+  WaitUntilLoggedOn() {
+    return Promise.resolve();
+  }
+  GetServerRTime32() {
+    return Number(new Date());
+  }
+  RTime32ToDate(_) {
+    return new Date(_ * 1e3);
+  }
+};
+function _(_) {
+  let _ = _();
+  return _ && _ === _.STORE_CHECKOUT_BASE_URL ? new _(_, `checkout`) : new _(_);
+}
+var _ = _(),
   _ = class _ {
     m_ulSteamID = _.UZERO;
     constructor(_ = 0, _, _, _) {
@@ -16908,426 +17118,198 @@ function _() {
   return window.SSR?.renderContext?.cookiePrefs;
 }
 var _ = class {
-  m_ServiceTransport;
-  m_AnonymousServiceTransport;
-  m_strWebAPIBaseURL;
-  m_webApiAccessToken = ``;
-  m_bJsonMode = !1;
-  m_bJWTToken = !1;
-  m_fnRequestNewAccessToken;
-  m_refreshAccessTokenPromise;
-  m_dtLastExpireCheck = 0;
-  m_strSpoofedSteamID = ``;
-  constructor(_, _ = ``, _ = !1, _) {
-    ((this.m_strWebAPIBaseURL = _),
-      (this.m_webApiAccessToken = _),
-      (this.m_bJsonMode = _),
-      (this.m_fnRequestNewAccessToken = _),
-      (this.m_bJWTToken = _(_) != null),
-      (this.m_ServiceTransport = {
-        SendMsg: this.SendMsgAndAwaitResponse.bind(this, {
-          bSendAuth: !0,
-        }),
-        SendNotification: this.SendNotification.bind(this, {
-          bSendAuth: !0,
-        }),
-        MakeReady: this.MakeReady.bind(this),
-      }),
-      (this.m_AnonymousServiceTransport = {
-        SendMsg: this.SendMsgAndAwaitResponse.bind(this, {
-          bSendAuth: !1,
-        }),
-        SendNotification: this.SendNotification.bind(this, {
-          bSendAuth: !1,
-        }),
-        MakeReady: this.MakeReady.bind(this),
-      }));
-    let _ = _(_);
-    _ && /[0-9]+/g.test(_) && (this.m_strSpoofedSteamID = _);
-  }
-  WaitUntilLoggedOn() {
-    return Promise.resolve();
-  }
-  GetServerRTime32() {
-    return Number(new Date());
-  }
-  get steamid() {
-    return new _();
-  }
-  RTime32ToDate(_) {
-    return new Date(_ * 1e3);
-  }
-  MakeReady() {
-    return Promise.resolve({
-      result: 1,
-      message: `ready`,
-    });
-  }
-  GetServiceTransport() {
-    return this.m_ServiceTransport;
-  }
-  GetWebAPIAccessToken() {
-    return this.m_webApiAccessToken;
-  }
-  GetAnonymousServiceTransport() {
-    return this.m_AnonymousServiceTransport;
-  }
-  async SendMsgAndAwaitResponse(_, _, _, _, _) {
-    let _,
-      _ = 0;
-    try {
-      if (this.m_bJWTToken && _.bSendAuth && this.m_webApiAccessToken) {
-        let _ = Date.now() / 1e3;
-        this.m_refreshAccessTokenPromise
-          ? await this.m_refreshAccessTokenPromise
-          : (window.bForceTokenRefresh ||
-              (this.m_fnRequestNewAccessToken &&
-                _ - this.m_dtLastExpireCheck > 60)) &&
-            ((this.m_dtLastExpireCheck = _),
-            _(_(this.m_webApiAccessToken)) &&
-              (await this.AttemptTokenRefresh()));
-      }
-      let _ = await this.Send(_, _, _, _);
-      if (((_ = _.status), _ == 200)) {
-        if (
-          ((_ = _.Init(_, 147)),
-          _.headers &&
-            (_.headers.get(`x-eresult`) &&
-              _.Hdr().set_eresult(parseInt(_.headers.get(`x-eresult`))),
-            _.headers.get(`x-error_message`) &&
-              _.Hdr().set_error_message(_.headers.get(`x-error_message`))),
-          this.m_bJsonMode)
-        )
-          _.SetBodyJSON(await _.json());
-        else {
-          let _ = new _(await _.arrayBuffer());
-          _.ReadBodyFromBuffer(_, _);
-        }
-      }
-    } catch {}
-    let _ = _ === 401;
-    if (!_) {
-      let _ = _ ? `Unauthorized` : void 0,
-        _ = _ === 429 ? 84 : 2;
-      _ = this.CreateFailedMsgProtobuf(_, 3, _, _);
-    }
-    return (
-      _ &&
-        !this.m_refreshAccessTokenPromise &&
-        this.m_bJWTToken &&
-        _.bSendAuth &&
-        this.m_fnRequestNewAccessToken &&
-        this.m_webApiAccessToken &&
-        (await this.AttemptTokenRefresh()),
-      _
-    );
-  }
-  SendNotification(_, _, _, _) {
-    return (this.Send(_, _, _, _), !0);
-  }
-  Send(_, _, _, _) {
-    let _ = this.CreateWebAPIURL(_),
-      _ = _.SerializeBody(),
-      _ = _.fromByteArray(_),
-      _ = _.eWebAPIKeyRequirement,
-      _ = _.ePrivilege == 0 && _ == 1,
-      _ = {},
-      _ = new URLSearchParams();
-    if (
-      (!_.bSendAuth &&
-        _ != 1 &&
-        console.error(
-          `Attempting to invoke service ${_} without auth, but auth is required.`,
-        ),
-      _.bSendAuth,
-      this.m_webApiAccessToken &&
-        _.bSendAuth &&
-        !_ &&
-        (_.append(`access_token`, this.m_webApiAccessToken),
-        this.m_strSpoofedSteamID &&
-          _.append(`spoof_steamid`, this.m_strSpoofedSteamID)),
-      _.bConstMethod)
-    )
-      return (
-        typeof self < `u` && self.origin && _.append(`origin`, self.origin),
-        this.m_bJsonMode
-          ? _.append(`input_json`, JSON.stringify(_.Body().toObject()))
-          : _.append(`input_protobuf_encoded`, _),
-        fetch(`${_}?${_.toString()}`, _)
-      );
-    {
-      let _ = new FormData();
-      return (
-        this.m_bJsonMode
-          ? _.append(`input_json`, JSON.stringify(_.Body().toObject()))
-          : _.append(`input_protobuf_encoded`, _),
-        fetch(`${_}?${_.toString()}`, {
-          ..._,
-          method: `POST`,
-          body: _,
-        })
-      );
-    }
-  }
-  CreateWebAPIURL(_) {
-    let _ = _.match(/([^.]+)\.(.+)#(\d+)/);
-    if (!_ || _.length != 4) throw `Invalid service name: ${_}`;
-    return `${this.m_strWebAPIBaseURL}I${_[1]}Service/${_[2]}/v${_[3]}`;
-  }
-  CreateFailedMsgProtobuf(_, _, _, _) {
-    let _ = _.Init(_);
-    return (
-      _.Hdr().set_eresult(_),
-      _.Hdr().set_transport_error(_),
-      _ && _.Hdr().set_error_message(_),
-      _
-    );
-  }
-  async AttemptTokenRefresh() {
-    if (this.m_fnRequestNewAccessToken)
-      try {
-        this.m_refreshAccessTokenPromise = this.m_fnRequestNewAccessToken(
-          this.m_webApiAccessToken,
-        ).catch(
-          (_) => (console.error(`Failed to refresh access token: ${_}`), ``),
-        );
-        let _ = await this.m_refreshAccessTokenPromise;
-        _ && (this.m_webApiAccessToken = _);
-      } catch (_) {
-        console.error(`Failed to refresh access token: ${_}`);
-      } finally {
-        this.m_refreshAccessTokenPromise = void 0;
-      }
-  }
-};
-function _() {
-  let _ = window;
-  _.g_wapitRefreshEnabled = !1;
-  let _ = typeof _.g_wapitRefresh == `function`,
-    _;
-  return (
-    !_.IN_CLIENT &&
-      _ &&
-      (_ = () =>
-        new Promise((_, _) => {
-          (_.g_wapitRefresh((_) => {
-            _(_);
+    m_ServiceTransport;
+    m_AnonymousServiceTransport;
+    m_strWebAPIBaseURL;
+    m_webApiAccessToken = ``;
+    m_bJsonMode = !1;
+    m_bJWTToken = !1;
+    m_fnRequestNewAccessToken;
+    m_refreshAccessTokenPromise;
+    m_dtLastExpireCheck = 0;
+    m_strSpoofedSteamID = ``;
+    constructor(_, _ = ``, _ = !1, _) {
+      ((this.m_strWebAPIBaseURL = _),
+        (this.m_webApiAccessToken = _),
+        (this.m_bJsonMode = _),
+        (this.m_fnRequestNewAccessToken = _),
+        (this.m_bJWTToken = _(_) != null),
+        (this.m_ServiceTransport = {
+          SendMsg: this.SendMsgAndAwaitResponse.bind(this, {
+            bSendAuth: !0,
           }),
-            window.setTimeout(() => _(`Refresh Timeout`), 1e4));
-        })),
-    new _(_.WEBAPI_BASE_URL, _.g_wapit, !1, _)
-  );
-}
-function _(_, _) {
-  return !!_ && (_.includes(`all`) || _.includes(_));
-}
-async function _() {
-  try {
-    let _ = await fetch(`${_.LOGIN_BASE_URL}jwt/ajaxrefresh`, {
-      method: `POST`,
-      credentials: `include`,
-      body: new URLSearchParams({
-        redir: window.location.href,
-      }),
-    });
-    if (!_._) return !1;
-    let _ = await _.json();
-    if (!_.success || !_.login_url) return !1;
-    let _ = new URLSearchParams();
-    for (let [_, _] of Object.entries(_))
-      typeof _ == `string` && _.append(_, _);
-    return (
-      await fetch(_.login_url, {
-        method: `POST`,
-        credentials: `include`,
-        body: _,
-      })
-    )._;
-  } catch {
-    return !1;
-  }
-}
-var _ = class {
-  m_ServiceTransport;
-  m_AnonymousServiceTransport;
-  m_fallbackInterface;
-  m_strSiteName;
-  m_refreshLoginCookiePromise;
-  constructor(_, _ = `store`) {
-    ((this.m_fallbackInterface = _),
-      (this.m_strSiteName = _),
-      (this.m_ServiceTransport = {
-        SendMsg: this.SendMsgAndAwaitResponse.bind(this, {
-          bSendAuth: !0,
+          SendNotification: this.SendNotification.bind(this, {
+            bSendAuth: !0,
+          }),
+          MakeReady: this.MakeReady.bind(this),
         }),
-        SendNotification: this.SendNotification.bind(this, {
-          bSendAuth: !0,
-        }),
-        MakeReady: this.MakeReady.bind(this),
-      }),
-      (this.m_AnonymousServiceTransport = {
-        SendMsg: this.SendMsgAndAwaitResponse.bind(this, {
-          bSendAuth: !1,
-        }),
-        SendNotification: this.SendNotification.bind(this, {
-          bSendAuth: !1,
-        }),
-        MakeReady: this.MakeReady.bind(this),
-      }));
-  }
-  async SendMsgAndAwaitResponse(_, _, _, _, _) {
-    if (!this.BCanSendMessageViaBrowserAPI(_)) {
-      if (this.m_fallbackInterface)
-        return _.bSendAuth
-          ? this.m_fallbackInterface?.GetServiceTransport().SendMsg(_, _, _, _)
-          : this.m_fallbackInterface
-              ?.GetAnonymousServiceTransport()
-              .SendMsg(_, _, _, _);
-      console.error(`No browserapi version of`, _, `and no fallback`);
+        (this.m_AnonymousServiceTransport = {
+          SendMsg: this.SendMsgAndAwaitResponse.bind(this, {
+            bSendAuth: !1,
+          }),
+          SendNotification: this.SendNotification.bind(this, {
+            bSendAuth: !1,
+          }),
+          MakeReady: this.MakeReady.bind(this),
+        }));
+      let _ = _(_);
+      _ && /[0-9]+/g.test(_) && (this.m_strSpoofedSteamID = _);
     }
-    let _ = await this.SendMsgOnce(_, _, _, _, _);
-    return _.status !== 401 ||
-      !_.bSendAuth ||
-      !(await this.BEnsureLoginCookieRefreshed())
-      ? _.msgResult
-      : (await this.SendMsgOnce(_, _, _, _, _)).msgResult;
-  }
-  BCanSendMessageViaBrowserAPI(_) {
-    return _(_.rgBrowserAPISites, this.m_strSiteName);
-  }
-  BEnsureLoginCookieRefreshed() {
-    return (
-      (this.m_refreshLoginCookiePromise ??= _().finally(() => {
-        this.m_refreshLoginCookiePromise = void 0;
-      })),
-      this.m_refreshLoginCookiePromise
-    );
-  }
-  async SendMsgOnce(_, _, _, _, _) {
-    let _,
-      _ = 0;
-    try {
-      let _ = await this.Send(_, _, _, _);
-      if (((_ = _.status), _ == 200)) {
-        ((_ = _.Init(_, 147)),
-          _.headers &&
-            (_.headers.get(`x-eresult`) &&
-              _.Hdr().set_eresult(parseInt(_.headers.get(`x-eresult`))),
-            _.headers.get(`x-error_message`) &&
-              _.Hdr().set_error_message(_.headers.get(`x-error_message`))));
-        let _ = new _(await _.arrayBuffer());
-        _.ReadBodyFromBuffer(_, _);
-      }
-    } catch {}
-    let _ = _ === 401;
-    if (!_) {
-      let _ = _ ? `Unauthorized` : void 0;
-      _ = this.CreateFailedMsgProtobuf(_, 3, _);
+    WaitUntilLoggedOn() {
+      return Promise.resolve();
     }
-    return {
-      msgResult: _,
-      status: _,
-    };
-  }
-  SendNotification(_, _, _, _) {
-    if (!this.BCanSendMessageViaBrowserAPI(_)) {
-      if (this.m_fallbackInterface)
-        return _.bSendAuth
-          ? this.m_fallbackInterface
-              ?.GetServiceTransport()
-              .SendNotification(_, _, _)
-          : this.m_fallbackInterface
-              ?.GetAnonymousServiceTransport()
-              .SendNotification(_, _, _);
-      console.error(`No browserapi version of`, _, `and no fallback`);
+    GetServerRTime32() {
+      return Number(new Date());
     }
-    return (this.SendNotificationAndRetryIfUnauthorized(_, _, _, _), !0);
-  }
-  async SendNotificationAndRetryIfUnauthorized(_, _, _, _) {
-    (await this.Send(_, _, _, _)).status === 401 &&
-      _.bSendAuth &&
-      (await this.BEnsureLoginCookieRefreshed()) &&
-      (await this.Send(_, _, _, _));
-  }
-  Send(_, _, _, _) {
-    let _ = this.CreateBrowserAPIURL(_),
-      _ = _.SerializeBody(),
-      _ = _.eWebAPIKeyRequirement,
-      _ = _.ePrivilege == 0 && _ == 1,
-      _ = {
-        credentials: `omit`,
-        headers: {
-          Accept: `application/octet-stream`,
-        },
-      },
-      _ = new URLSearchParams();
-    if (
-      (!_.bSendAuth &&
-        _ != 1 &&
-        console.error(
-          `Attempting to invoke service ${_} without auth, but auth is required.`,
-        ),
-      _.bSendAuth && !_ && (_.credentials = `same-origin`),
-      _.bConstMethod)
-    )
-      return (
-        _.append(`input_protobuf_encoded`, _.fromByteArray(_)),
-        fetch(`${_}?${_.toString()}`, _)
-      );
-    {
-      let _ = new Uint8Array(_.buffer, _.byteOffset, _.byteLength);
-      return fetch(_, {
-        ..._,
-        method: `POST`,
-        headers: {
-          ..._.headers,
-          "Content-Type": `application/octet-stream`,
-        },
-        body: _,
+    get steamid() {
+      return new _();
+    }
+    RTime32ToDate(_) {
+      return new Date(_ * 1e3);
+    }
+    MakeReady() {
+      return Promise.resolve({
+        result: 1,
+        message: `ready`,
       });
     }
-  }
-  CreateBrowserAPIURL(_) {
-    let _ = _.match(/([^.]+)\.(.+)#(\d+)/);
-    if (!_ || _.length != 4) throw `Invalid service name: ${_}`;
-    return `/um/${_[1]}/${_[2]}/`;
-  }
-  CreateFailedMsgProtobuf(_, _, _) {
-    let _ = _.Init(_);
-    return (
-      _.Hdr().set_eresult(2),
-      _.Hdr().set_transport_error(_),
-      _ && _.Hdr().set_error_message(_),
-      _
-    );
-  }
-  MakeReady() {
-    return Promise.resolve({
-      result: 1,
-      message: `ready`,
-    });
-  }
-  GetServiceTransport() {
-    return this.m_ServiceTransport;
-  }
-  GetAnonymousServiceTransport() {
-    return this.m_AnonymousServiceTransport;
-  }
-  WaitUntilLoggedOn() {
-    return Promise.resolve();
-  }
-  GetServerRTime32() {
-    return Number(new Date());
-  }
-  RTime32ToDate(_) {
-    return new Date(_ * 1e3);
-  }
-};
-function _(_) {
-  let _ = _();
-  return _ && _ === _.STORE_CHECKOUT_BASE_URL ? new _(_, `checkout`) : new _(_);
-}
-var _ = _(),
+    GetServiceTransport() {
+      return this.m_ServiceTransport;
+    }
+    GetWebAPIAccessToken() {
+      return this.m_webApiAccessToken;
+    }
+    GetAnonymousServiceTransport() {
+      return this.m_AnonymousServiceTransport;
+    }
+    async SendMsgAndAwaitResponse(_, _, _, _, _) {
+      let _,
+        _ = 0;
+      try {
+        if (this.m_bJWTToken && _.bSendAuth && this.m_webApiAccessToken) {
+          let _ = Date.now() / 1e3;
+          this.m_refreshAccessTokenPromise
+            ? await this.m_refreshAccessTokenPromise
+            : (window.bForceTokenRefresh ||
+                (this.m_fnRequestNewAccessToken &&
+                  _ - this.m_dtLastExpireCheck > 60)) &&
+              ((this.m_dtLastExpireCheck = _),
+              _(_(this.m_webApiAccessToken)) &&
+                (await this.AttemptTokenRefresh()));
+        }
+        let _ = await this.Send(_, _, _, _);
+        if (((_ = _.status), _ == 200)) {
+          if (
+            ((_ = _.Init(_, 147)),
+            _.headers &&
+              (_.headers.get(`x-eresult`) &&
+                _.Hdr().set_eresult(parseInt(_.headers.get(`x-eresult`))),
+              _.headers.get(`x-error_message`) &&
+                _.Hdr().set_error_message(_.headers.get(`x-error_message`))),
+            this.m_bJsonMode)
+          )
+            _.SetBodyJSON(await _.json());
+          else {
+            let _ = new _(await _.arrayBuffer());
+            _.ReadBodyFromBuffer(_, _);
+          }
+        }
+      } catch {}
+      let _ = _ === 401;
+      if (!_) {
+        let _ = _ ? `Unauthorized` : void 0,
+          _ = _ === 429 ? 84 : 2;
+        _ = this.CreateFailedMsgProtobuf(_, 3, _, _);
+      }
+      return (
+        _ &&
+          !this.m_refreshAccessTokenPromise &&
+          this.m_bJWTToken &&
+          _.bSendAuth &&
+          this.m_fnRequestNewAccessToken &&
+          this.m_webApiAccessToken &&
+          (await this.AttemptTokenRefresh()),
+        _
+      );
+    }
+    SendNotification(_, _, _, _) {
+      return (this.Send(_, _, _, _), !0);
+    }
+    Send(_, _, _, _) {
+      let _ = this.CreateWebAPIURL(_),
+        _ = _.SerializeBody(),
+        _ = _.fromByteArray(_),
+        _ = _.eWebAPIKeyRequirement,
+        _ = _.ePrivilege == 0 && _ == 1,
+        _ = {},
+        _ = new URLSearchParams();
+      if (
+        (!_.bSendAuth &&
+          _ != 1 &&
+          console.error(
+            `Attempting to invoke service ${_} without auth, but auth is required.`,
+          ),
+        _.bSendAuth,
+        this.m_webApiAccessToken &&
+          _.bSendAuth &&
+          !_ &&
+          (_.append(`access_token`, this.m_webApiAccessToken),
+          this.m_strSpoofedSteamID &&
+            _.append(`spoof_steamid`, this.m_strSpoofedSteamID)),
+        _.bConstMethod)
+      )
+        return (
+          typeof self < `u` && self.origin && _.append(`origin`, self.origin),
+          this.m_bJsonMode
+            ? _.append(`input_json`, JSON.stringify(_.Body().toObject()))
+            : _.append(`input_protobuf_encoded`, _),
+          fetch(`${_}?${_.toString()}`, _)
+        );
+      {
+        let _ = new FormData();
+        return (
+          this.m_bJsonMode
+            ? _.append(`input_json`, JSON.stringify(_.Body().toObject()))
+            : _.append(`input_protobuf_encoded`, _),
+          fetch(`${_}?${_.toString()}`, {
+            ..._,
+            method: `POST`,
+            body: _,
+          })
+        );
+      }
+    }
+    CreateWebAPIURL(_) {
+      let _ = _.match(/([^.]+)\.(.+)#(\d+)/);
+      if (!_ || _.length != 4) throw `Invalid service name: ${_}`;
+      return `${this.m_strWebAPIBaseURL}I${_[1]}Service/${_[2]}/v${_[3]}`;
+    }
+    CreateFailedMsgProtobuf(_, _, _, _) {
+      let _ = _.Init(_);
+      return (
+        _.Hdr().set_eresult(_),
+        _.Hdr().set_transport_error(_),
+        _ && _.Hdr().set_error_message(_),
+        _
+      );
+    }
+    async AttemptTokenRefresh() {
+      if (this.m_fnRequestNewAccessToken)
+        try {
+          this.m_refreshAccessTokenPromise = this.m_fnRequestNewAccessToken(
+            this.m_webApiAccessToken,
+          ).catch(
+            (_) => (console.error(`Failed to refresh access token: ${_}`), ``),
+          );
+          let _ = await this.m_refreshAccessTokenPromise;
+          _ && (this.m_webApiAccessToken = _);
+        } catch (_) {
+          console.error(`Failed to refresh access token: ${_}`);
+        } finally {
+          this.m_refreshAccessTokenPromise = void 0;
+        }
+    }
+  },
   _ = 1003,
   _ = 1004,
   _ = 1005,
@@ -51590,6 +51572,300 @@ function _(_) {
       ],
     });
   }
+}
+function _(_, _) {
+  return _.map((_, _) =>
+    (0, _.jsx)(
+      `path`,
+      {
+        fillRule: _.evenOdd ? `evenodd` : void 0,
+        clipRule: _.evenOdd ? `evenodd` : void 0,
+        fill: _,
+        _: _._,
+      },
+      _,
+    ),
+  );
+}
+function _(_) {
+  let { className: _, paths: _, width: _, height: _ } = _,
+    [_, _] = _(),
+    [_, _] = _(),
+    _ = (110 * Math._) / 180,
+    _ = Math.sin(_),
+    _ = -Math.cos(_),
+    _ = (3 * _ * Math.abs(_) + _ * Math.abs(_)) / 2,
+    _ = 1.5 * _,
+    _ = _ / 2;
+  return (0, _.jsxs)(_.Fragment, {
+    children: [
+      (0, _.jsxs)(`defs`, {
+        children: [
+          (0, _.jsx)(`clipPath`, {
+            _: _,
+            children: _(_),
+          }),
+          (0, _.jsxs)(`linearGradient`, {
+            _: _,
+            gradientUnits: `userSpaceOnUse`,
+            _: _ - _ * _,
+            _: _ - _ * _,
+            _: _ + _ * _,
+            _: _ + _ * _,
+            children: [
+              (0, _.jsx)(`stop`, {
+                offset: `0.4`,
+                stopColor: `white`,
+                stopOpacity: `0`,
+              }),
+              (0, _.jsx)(`stop`, {
+                offset: `0.5`,
+                stopColor: `white`,
+              }),
+              (0, _.jsx)(`stop`, {
+                offset: `0.6`,
+                stopColor: `white`,
+                stopOpacity: `0`,
+              }),
+            ],
+          }),
+        ],
+      }),
+      (0, _.jsx)(`g`, {
+        clipPath: _,
+        pointerEvents: `none`,
+        children: (0, _.jsx)(`rect`, {
+          className: _,
+          _: `0`,
+          _: `0`,
+          width: 3 * _,
+          height: _,
+          fill: _,
+        }),
+      }),
+    ],
+  });
+}
+var _ = [
+  {
+    _: `M25.4278 43.2456V44.1845H4.21729V43.2456H25.4278ZM23.8378 40.4288H5.8073V42.3066H23.8378V40.4288ZM17.4343 38.3771H20.7699L24.612 29.7202H21.3489L17.4343 31.9455L17.4363 38.377L17.4343 38.3771Z`,
+    evenOdd: !0,
+  },
+  {
+    _: `M12.2118 38.3771H8.87618L5.03307 29.7202H9.07046L12.2118 31.9455V38.3771Z`,
+  },
+  {
+    _: `M19.0231 4.20573H25.1627V10.3453L29.3684 14.6842L25.1627 19.0231V25.1627H19.0231L14.6842 29.3684L10.3453 25.1627H4.20573V19.0231L0 14.6842L4.20573 10.3453V4.20573H10.3453L14.6842 0L19.0231 4.20573ZM17.0933 8.87034C15.9436 8.39411 14.6777 8.26919 13.4571 8.51184C12.2363 8.75467 11.1148 9.35458 10.2347 10.2347C9.35458 11.1148 8.75467 12.2363 8.51184 13.4571C8.26919 14.6777 8.39411 15.9436 8.87034 17.0933C9.34661 18.2427 10.1529 19.225 11.1873 19.9163C12.2222 20.6078 13.4395 20.9774 14.6842 20.9774C15.5112 20.9793 16.331 20.8178 17.0954 20.5022C17.8595 20.1866 18.5532 19.7224 19.1378 19.1378C19.7224 18.5532 20.1866 17.8595 20.5022 17.0954C20.8178 16.331 20.9793 15.5112 20.9774 14.6842C20.9774 13.4395 20.6078 12.2222 19.9163 11.1873C19.225 10.1529 18.2427 9.34661 17.0933 8.87034Z`,
+    evenOdd: !0,
+  },
+];
+function _(_) {
+  let {
+      shape: _ = `full`,
+      gradient: _ = !1,
+      inset: _ = !1,
+      shineClassName: _,
+      ..._
+    } = _,
+    [_, _] = _(),
+    [_, _] = _();
+  return (0, _.jsxs)(`svg`, {
+    xmlns: `http://www.w3.org/2000/svg`,
+    viewBox: _ == `full` ? `0 0 30 45` : `15 0 15 45`,
+    fill: `none`,
+    ..._,
+    children: [
+      (0, _.jsxs)(`defs`, {
+        children: [
+          _ &&
+            (0, _.jsxs)(`filter`, {
+              _: _,
+              children: [
+                (0, _.jsx)(`feGaussianBlur`, {
+                  _: `SourceAlpha`,
+                  stdDeviation: `0.5`,
+                  result: `blur`,
+                }),
+                (0, _.jsx)(`feOffset`, {
+                  _: `1`,
+                  _: `1`,
+                  result: `offset`,
+                }),
+                (0, _.jsx)(`feComposite`, {
+                  operator: `out`,
+                  _: `SourceAlpha`,
+                  in2: `offset`,
+                  result: `inverse`,
+                }),
+                (0, _.jsx)(`feFlood`, {
+                  floodColor: `#000000`,
+                  floodOpacity: `0.6`,
+                  result: `color`,
+                }),
+                (0, _.jsx)(`feComposite`, {
+                  operator: `in`,
+                  _: `color`,
+                  in2: `inverse`,
+                  result: `shadow`,
+                }),
+                (0, _.jsx)(`feComposite`, {
+                  operator: `in`,
+                  _: `shadow`,
+                  in2: `SourceAlpha`,
+                }),
+              ],
+            }),
+          _ &&
+            (0, _.jsxs)(`linearGradient`, {
+              _: _,
+              _: `0`,
+              _: `1`,
+              _: `0`,
+              _: `0`,
+              children: [
+                (0, _.jsx)(`stop`, {
+                  offset: `0%`,
+                  stopColor: `var(--gradient-from, black)`,
+                }),
+                (0, _.jsx)(`stop`, {
+                  offset: `100%`,
+                  stopColor: `var(--gradient-to, white)`,
+                }),
+              ],
+            }),
+        ],
+      }),
+      (0, _.jsx)(`g`, {
+        fill: _ ? _ : `currentColor`,
+        children: _(_),
+      }),
+      _ &&
+        (0, _.jsx)(`g`, {
+          fill: `#000000`,
+          filter: _,
+          children: _(_),
+        }),
+      _ &&
+        _ == `full` &&
+        (0, _.jsx)(_, {
+          className: _,
+          paths: _,
+          width: 30,
+          height: 45,
+        }),
+    ],
+  });
+}
+var _ = [
+  {
+    _: `M13.48 23.2439V23.8926H2.23582V23.2439H13.48ZM12.637 22.3516H3.07869V23.2439H12.637V22.3516ZM9.24241 21.1553H11.0107L13.0475 16.1082H11.3176L9.24241 17.4056L9.24348 21.1553L9.24241 21.1553Z`,
+    evenOdd: !0,
+  },
+  {
+    _: `M6.47385 21.1553H4.70556L2.66825 16.1082H4.80856L6.47385 17.4056V21.1553Z`,
+  },
+  {
+    _: `M10.0846 2.33648H13.3393V5.59121L15.5688 7.89135L13.3393 10.1915V13.4462H10.0846L7.78442 15.6758L5.48428 13.4462H2.22955V10.1915L0 7.89135L2.22955 5.59121V2.33648H5.48428L7.78442 0.106934L10.0846 2.33648ZM9.06155 4.80929C8.45205 4.55683 7.78095 4.49061 7.1339 4.61924C6.48675 4.74797 5.89221 5.066 5.42563 5.53257C4.95906 5.99914 4.64104 6.59368 4.51231 7.24084C4.38367 7.88789 4.4499 8.55898 4.70236 9.16848C4.95484 9.77777 5.38229 10.2985 5.93062 10.665C6.47925 11.0316 7.12458 11.2275 7.78442 11.2275C8.2228 11.2285 8.65743 11.1429 9.06263 10.9756C9.46772 10.8083 9.83546 10.5622 10.1454 10.2523C10.4553 9.94239 10.7013 9.57465 10.8686 9.16957C11.036 8.76436 11.1216 8.32974 11.1206 7.89135C11.1206 7.23152 10.9246 6.58619 10.558 6.03756C10.1916 5.48922 9.67084 5.06177 9.06155 4.80929Z`,
+    evenOdd: !0,
+  },
+];
+function _(_) {
+  let { dlc: _ = !1, cutout: _, shineClassName: _, ..._ } = _,
+    [_, _] = _(),
+    [_, _] = _(),
+    _ = _ ? `#B658C4` : `#1A9FFF`,
+    _ =
+      _ &&
+      `translate(${-(1 - _.overlap) * 16 * _.scale} ${12 * (1 - _.scale)}) scale(${_.scale})`;
+  return (0, _.jsxs)(`svg`, {
+    xmlns: `http://www.w3.org/2000/svg`,
+    viewBox: `0 0 16 24`,
+    fill: `none`,
+    ..._,
+    children: [
+      (0, _.jsxs)(`defs`, {
+        children: [
+          (0, _.jsxs)(`linearGradient`, {
+            _: _,
+            _: `7.8579`,
+            _: `14.3641`,
+            _: `7.8579`,
+            _: `25.1901`,
+            gradientUnits: `userSpaceOnUse`,
+            children: [
+              (0, _.jsx)(`stop`, {
+                offset: `0.168269`,
+                stopColor: _,
+              }),
+              (0, _.jsx)(`stop`, {
+                offset: `1`,
+                stopColor: _ ? `#8A3F97` : `#1465CF`,
+              }),
+            ],
+          }),
+          _ &&
+            (0, _.jsxs)(`mask`, {
+              _: _,
+              maskUnits: `userSpaceOnUse`,
+              _: `0`,
+              _: `0`,
+              width: `16`,
+              height: `24`,
+              children: [
+                (0, _.jsx)(`rect`, {
+                  _: `0`,
+                  _: `0`,
+                  width: `16`,
+                  height: `24`,
+                  fill: `white`,
+                }),
+                (0, _.jsx)(`g`, {
+                  transform: _,
+                  fill: `black`,
+                  stroke: `black`,
+                  strokeWidth: `3`,
+                  strokeLinejoin: `round`,
+                  children: _.map((_, _) =>
+                    (0, _.jsx)(
+                      `path`,
+                      {
+                        _: _._,
+                      },
+                      _,
+                    ),
+                  ),
+                }),
+              ],
+            }),
+        ],
+      }),
+      (0, _.jsxs)(`g`, {
+        mask: _ ? _ : void 0,
+        children: [
+          _(_.slice(0, 2), _),
+          _(_.slice(2), _),
+          _ &&
+            (0, _.jsx)(_, {
+              className: _,
+              paths: _,
+              width: 16,
+              height: 24,
+            }),
+        ],
+      }),
+    ],
+  });
+}
+function _(_) {
+  return (0, _.jsx)(`svg`, {
+    xmlns: `http://www.w3.org/2000/svg`,
+    viewBox: `0 0 24 24`,
+    fill: `currentColor`,
+    ..._,
+    children: (0, _.jsx)(`path`, {
+      _: `M0.587033 11.2579L5.19606 9.85212C7.18647 9.24314 8.76501 7.75052 9.43443 5.83676L11.3101 0.476669C11.3336 0.404102 11.3734 0.344339 11.419 0.283155C11.4425 0.254698 11.4646 0.227663 11.494 0.199205C11.5632 0.138022 11.6426 0.0825266 11.7338 0.0498009C11.7617 0.0384177 11.797 0.0270346 11.8309 0.0227661C11.8824 0.0056914 11.9397 0 11.9971 0C12.0545 0 12.1118 0.0056914 12.1633 0.0227661C12.1972 0.0284577 12.2325 0.0398408 12.2604 0.0498009C12.3634 0.0882182 12.4488 0.143714 12.5179 0.214857C12.5517 0.241892 12.5752 0.27604 12.5988 0.308769C12.6326 0.35857 12.6621 0.414065 12.6841 0.473825L14.5598 5.83391C15.235 7.74771 16.8076 9.24187 18.8025 9.84928L23.4116 11.2551C23.7602 11.3604 24 11.6748 24 12.0291C24 12.3663 23.7823 12.6709 23.4571 12.7932L18.4185 14.6629C16.6458 15.3217 15.2557 16.6934 14.6098 18.4236L12.6944 23.529C12.6782 23.5717 12.6444 23.603 12.6209 23.6414C12.6061 23.6656 12.5929 23.6884 12.5752 23.7112C12.5458 23.7496 12.5164 23.7837 12.4781 23.815C12.4193 23.8677 12.3516 23.9132 12.2766 23.9445C12.231 23.9616 12.1854 23.9787 12.1398 23.9829L11.9912 24C11.9456 24 11.9 23.9943 11.8544 23.9829C11.8088 23.9772 11.7632 23.9602 11.7176 23.9445C11.6455 23.9132 11.5808 23.8691 11.5219 23.8179C11.4837 23.7851 11.4528 23.751 11.4219 23.7112C11.4013 23.6855 11.3866 23.6571 11.3704 23.6286C11.3498 23.5945 11.3204 23.5674 11.3071 23.529L9.39176 18.4236C8.74005 16.6919 7.34989 15.3204 5.57709 14.6629L0.53844 12.7932C0.211861 12.6709 6.89772e-06 12.3664 6.89772e-06 12.0291C-0.00146421 11.6777 0.232497 11.3618 0.587033 11.2579Z`,
+    }),
+  });
 }
 function _() {
   return (0, _.jsxs)(`svg`, {
@@ -89684,6 +89960,7 @@ function _() {
           (await _.ValidateToken(_, _)).GetEResult()
         );
       },
+      enabled: !!_,
     });
   return !_.isSuccess || _.data !== 1;
 }
@@ -94598,6 +94875,7 @@ var _ = class _ extends _.Message {
       bConstMethod: !0,
       ePrivilege: 2,
       eWebAPIKeyRequirement: 1,
+      rgBrowserAPISites: [`store`],
     });
   }
   _.GetFrontPageConfig = _;
@@ -97830,7 +98108,7 @@ var _ = _(() =>
         52, 59, 125, 126, 127, 128, 129, 130, 33, 34, 35, 131, 132, 133, 134,
         135, 136, 137, 55, 56, 57, 138, 139, 38, 140, 58, 141, 142, 143, 144,
         145, 146, 68, 147, 148, 149, 150, 151, 29, 30, 152, 153, 154, 155, 64,
-        156, 51, 157, 158, 159, 160, 161, 162, 163, 72, 73, 74, 67, 164, 165,
+        156, 51, 157, 158, 159, 160, 161, 162, 163, 164, 165, 72, 73, 74, 67,
         82, 166, 167, 168, 169,
       ]),
       import.meta.url,
@@ -98095,11 +98373,11 @@ var _ = _(() =>
   ),
   _ = _(() =>
     _(
-      () => import(`./chunk~04e3a455a5.js`),
+      () => import(`./chunk~f116c95379.js`),
       __vite__mapDeps([
         164, 1, 2, 8, 5, 6, 7, 9, 112, 113, 114, 131, 3, 4, 10, 11, 12, 13, 14,
         15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 103, 77, 41, 78,
-        31, 32, 104, 105, 116, 123, 132, 88, 53, 165,
+        31, 32, 104, 105, 116, 123, 132, 165,
       ]),
       import.meta.url,
     ),
@@ -98162,7 +98440,7 @@ var _ = _(() =>
             GlobalFooter: _,
           };
         },
-        __vite__mapDeps([259, 1, 2, 154, 155, 93, 94, 260]),
+        __vite__mapDeps([259, 1, 2, 154, 155, 93, 94, 260, 261]),
         import.meta.url,
       )
     ).GlobalFooter,
@@ -98171,9 +98449,9 @@ var _ = _(() =>
     _(
       () => import(`./chunk~46a1109511.js`),
       __vite__mapDeps([
-        261, 1, 2, 129, 130, 131, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15,
+        262, 1, 2, 129, 130, 131, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15,
         16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 103, 77, 41, 78, 31,
-        32, 104, 105, 116, 123, 132, 88, 53, 179, 81, 180, 181, 262,
+        32, 104, 105, 116, 123, 132, 88, 53, 179, 81, 180, 181, 263,
       ]),
       import.meta.url,
     ),
@@ -98182,11 +98460,11 @@ var _ = _(() =>
     _(
       () => import(`./chunk~0540942c42.js`),
       __vite__mapDeps([
-        263, 1, 2, 8, 5, 6, 7, 9, 112, 113, 114, 116, 121, 3, 4, 10, 11, 12, 13,
+        264, 1, 2, 8, 5, 6, 7, 9, 112, 113, 114, 116, 121, 3, 4, 10, 11, 12, 13,
         14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 102, 86,
         103, 77, 41, 78, 31, 32, 104, 105, 106, 107, 108, 109, 122, 124, 52,
         222, 171, 133, 87, 88, 134, 110, 42, 43, 44, 111, 131, 123, 132, 135,
-        172, 173, 219, 220, 223, 143, 179, 81, 180, 181, 264,
+        172, 173, 219, 220, 223, 143, 179, 81, 180, 181, 265,
       ]),
       import.meta.url,
     ),
@@ -98194,7 +98472,7 @@ var _ = _(() =>
   _ = _(() =>
     _(
       () => import(`./chunk~6ee2c399d4.js`),
-      __vite__mapDeps([265, 1, 2, 17, 18, 51, 52, 24, 53, 81, 180, 181, 266]),
+      __vite__mapDeps([266, 1, 2, 17, 18, 51, 52, 24, 53, 81, 180, 181, 267]),
       import.meta.url,
     ),
   );
@@ -98753,7 +99031,7 @@ function _(_) {
 }
 function _(_) {
   let { children: _ } = _,
-    _ = _(_.useCallback(() => _(_()), [])),
+    _ = _(_.useCallback(() => _(new _(_.WEBAPI_BASE_URL)), [])),
     _ = _(_.useCallback(() => new _(), [])),
     _ = (0, _.useMemo)(
       () => ({

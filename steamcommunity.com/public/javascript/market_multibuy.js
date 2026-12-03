@@ -163,10 +163,18 @@ CBuyOrder.prototype.CancelConfirmation = function()
 		clearTimeout(window.m_confirmationTimeout);
 	}
 	window.m_confirmationTimeout = 0;
-	if (!this.m_bPurchaseSuccess) {
-		BuyItemDialog.OnFailure({responseJSON: {message: "There was a problem purchasing your item. Something went wrong while waiting for you to confirm this action. Refresh the page and try again."}});
-		this.m_confirmation = 0;
-	}
+	this.m_confirmation = 0;
+
+	// Bring the order list back from the confirmation prompt, then fail this row and move on to the next one
+	new Effect.BlindDown('multibuy_ctn', {duration: 0.25});
+	$J('#market_buy_confirmation_required').hide();
+	$J('#market_buy_commodity_throbber').show();
+
+	this.m_bOrderSuccess = false;
+	this.m_bOrderAjaxComplete = true;
+
+	PurchaseError( this.m_llNameId, 'There was a problem purchasing your item. Something went wrong while waiting for you to confirm this action. Refresh the page and try again.' );
+	PurchaseNextItem();
 };
 
 CBuyOrder.prototype.GetConfirmationState = function()

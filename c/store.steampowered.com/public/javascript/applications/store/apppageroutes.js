@@ -202,7 +202,7 @@ import {
   _,
   _,
 } from "./chunk~2185942436.js";
-import { _, _, _, _, _, _, _, _ } from "./chunk~4eed35ad1f.js";
+import { _, _, _, _, _, _, _ } from "./chunk~4eed35ad1f.js";
 import { _ } from "./chunk~8c66e1c7a5.js";
 import { _, _, _, _, _, _, _, _, _, _ } from "./chunk~cf3721cc1c.js";
 import { _, _ } from "./chunk~4c13037b22.js";
@@ -462,14 +462,13 @@ import {
   _,
   _,
   _,
-  _,
 } from "./main.js";
 import { GameRatingBlock as _, _ } from "./chunk~9265c24730.js";
 import { _ } from "./chunk~437071091c.js";
 import { _ } from "./chunk~6eb508043a.js";
+import _, { _, _ } from "./chunk~f116c95379.js";
 import { _ } from "./chunk~f169880238.js";
 import { _, _ } from "./chunk~15f90ada43.js";
-import _, { _, _ } from "./chunk~04e3a455a5.js";
 import { _, _ } from "./chunk~9eea33c2a2.js";
 import { _, _, _, _ } from "./chunk~4c65b375ad.js";
 import { _ } from "./chunk~71ac6b59f3.js";
@@ -1805,21 +1804,21 @@ function _(_) {
     })
   );
 }
-var _ = `ldWb6jgZfvY-`,
-  _ = `NKWB31pHc-k-`,
-  _ = `Y2-ks0gaz6E-`,
-  _ = `_8ad-y5MwlAM-`,
-  _ = `_86zdotJFKYs-`,
-  _ = `FRI8flteHN0-`,
-  _ = `QSQUGSN7NMg-`,
-  _ = `O69Qt34832M-`,
-  _ = `L1upjLLYkOs-`,
-  _ = `jkeKAkBr8lA-`,
-  _ = `BiCc1c0dnlc-`,
-  _ = `-Lm9ctFXaxs-`,
-  _ = `XdqYj7xUx4k-`,
-  _ = `D9KI9XMKGTs-`,
-  _ = `_4suFylh-u1Q-`;
+var _ = `_2AjCrVD3tNw-`,
+  _ = `S7CjJ4-TCk4-`,
+  _ = `SGAqJ5sWDFk-`,
+  _ = `Q8ubJXEDpd4-`,
+  _ = `_3nxRRZXgfjI-`,
+  _ = `Cwzva-7tPgI-`,
+  _ = `WIwkMbgLHtY-`,
+  _ = `_1Xwz28d7OIs-`,
+  _ = `Krp0-2CSDfw-`,
+  _ = `_0TvMEJF9krg-`,
+  _ = `XtS1zGf5ZRM-`,
+  _ = `-Q9NSciwO6k-`,
+  _ = `hY-CgdpCe3g-`,
+  _ = `UOHENiOK-nQ-`,
+  _ = `siXwYAR1y3M-`;
 function _(_) {
   let {
       clanID: _,
@@ -1882,22 +1881,23 @@ function _(_) {
     { creatorHome: _ } = _(_),
     _ = _?.GetCreatorHomeURL(_),
     [_, _] = _.useState(void 0),
-    { bShowSeeMoreHint: _, panelProps: _ } = _(_),
+    { panelProps: _ } = _(_, `X`),
     _ = _(910);
   if (!_) return;
   let _ = !_ && _ && (_ ? _ == 1 : _ <= 2) && _;
   return (0, _.jsx)(_, {
-    className: _(_, _ ? _ : ``, _ && `m6Zi3VVUIok-`),
+    className: _(_, _ ? _ : ``, _ && `_7mxZTFGRgJs-`),
     navEntryPreferPosition: _.PREFERRED_CHILD,
     ..._,
+    onSecondaryActionDescription: _ ? _(`#StoreApp_SeeAll`) : void 0,
     children: (0, _.jsxs)(_, {
       children: [
         _?.creator_page_bg_url &&
           (0, _.jsx)(`div`, {
-            className: `fyTBoA4Uknk-`,
+            className: `C2y1tBW8gJ8-`,
             children: (0, _.jsx)(_, {
               src: _.creator_page_bg_url,
-              className: `_2ELZkhGAUq4-`,
+              className: `_-2VLhOBTwEY-`,
             }),
           }),
         (0, _.jsxs)(_, {
@@ -1913,7 +1913,7 @@ function _(_) {
                       href: _,
                       focusable: _ !== _,
                       children: (0, _.jsx)(`img`, {
-                        className: `jkeKAkBr8lA-`,
+                        className: `_0TvMEJF9krg-`,
                         src: _.GetAvatarURLFullSize(),
                       }),
                     }),
@@ -1936,24 +1936,19 @@ function _(_) {
               children: [
                 !(_ || !_ || _) &&
                   (0, _.jsx)(_, {
-                    className: `gALZJvDHaGE-`,
+                    className: `gVfn9rrW4h4-`,
                     clanAccountID: _,
                   }),
                 !_ &&
                   (0, _.jsx)(_, {
                     url: _,
                   }),
-                _ &&
-                  (0, _.jsx)(_, {
-                    label: _(`#StoreApp_SeeAll`),
-                    shown: _,
-                  }),
               ],
             }),
           ],
         }),
         (0, _.jsxs)(_, {
-          className: _(_, _ && `sYo1J58T0-0-`),
+          className: _(_, _ && `OesjEzDhihU-`),
           preferredFocus: !0,
           children: [
             (0, _.jsx)(_, {
@@ -1967,7 +1962,7 @@ function _(_) {
             }),
             _ &&
               (0, _.jsx)(`div`, {
-                className: `-XvC9GcZR28-`,
+                className: `KG-MYUWr-bI-`,
                 children: (0, _.jsx)(_, {
                   clanID: _,
                   creatorName: _.GetName(),
@@ -1987,14 +1982,14 @@ function _(_) {
     _ = _?.GetCreatorHomeURL(_);
   if (_)
     return (0, _.jsxs)(`div`, {
-      className: _(_, _ && `m6Zi3VVUIok-`),
+      className: _(_, _ && `_7mxZTFGRgJs-`),
       children: [
         _?.creator_page_bg_url &&
           (0, _.jsx)(`div`, {
-            className: `fyTBoA4Uknk-`,
+            className: `C2y1tBW8gJ8-`,
             children: (0, _.jsx)(_, {
               src: _.creator_page_bg_url,
-              className: `_2ELZkhGAUq4-`,
+              className: `_-2VLhOBTwEY-`,
             }),
           }),
         (0, _.jsx)(`div`, {
@@ -2981,6 +2976,13 @@ var _ = _(_),
         strBannerType: `knight`,
       },
     ],
+    [
+      3669620,
+      {
+        strInternalAppName: `WarhammerSurvivors`,
+        strBannerType: `knight`,
+      },
+    ],
   ]),
   _ = new Map([
     [
@@ -3836,6 +3838,7 @@ function _(_) {
 function _(_, _) {
   return _.STORE_ITEM_BASE_URL + _.replace("${FILENAME}", _);
 }
+var _ = 7;
 function _(_) {
   let { appid: _, fnExitTheaterMode: _ } = _,
     { data: _ } = _({
@@ -3846,6 +3849,14 @@ function _(_) {
     }),
     { data: _ } = _({
       appid: _,
+    }),
+    [_, _] = _.useState(_),
+    _ = _((_) => {
+      let _ = parseFloat(
+        getComputedStyle(_.target.firstElementChild ?? _.target).lineHeight,
+      );
+      _ > 0 &&
+        _(Math.max(1, Math.min(_, Math.floor(_.contentRect.height / _))));
     }),
     { data: _ } = _(_),
     { mutateAsync: _ } = _(_),
@@ -3871,97 +3882,80 @@ function _(_) {
   }, []);
   if (!_) return null;
   let _ = _(_, _);
-  return (0, _.jsx)(_, {
+  return (0, _.jsxs)(_, {
     className: _,
     onActivate: _,
-    onSecondaryActionDescription: _,
-    onSecondaryButton: _,
-    onOptionsActionDescription: null,
-    onOptionsButton: () => {},
+    onOptionsActionDescription: _ ?? null,
+    onOptionsButton: _ ?? (() => {}),
     onFocus: _,
-    children: (0, _.jsxs)(_, {
-      position: `absolute`,
-      inset: `0 0 0 0`,
-      direction: `column`,
-      overflow: `hidden`,
-      children: [
-        (0, _.jsx)(`img`, {
-          className: void 0,
-          src: _(_.asset_url_format, _.header),
-          alt: ``,
-        }),
-        (0, _.jsxs)(_, {
-          className: _,
-          flexGrow: `1`,
-          flexShrink: `1`,
-          direction: `column`,
-          overflow: `hidden`,
-          padding: `3`,
-          paddingTop: `2`,
-          children: [
-            (0, _.jsx)(_, {
-              flexGrow: `0`,
-              flexShrink: `0`,
-              children: (0, _.jsx)(_, {
-                contrast: `title`,
-                weight: `heavy`,
-                size: {
-                  initial: `2`,
-                  _: `4`,
-                  _: `6`,
-                },
-                children: _?.name,
-              }),
-            }),
-            (0, _.jsx)(_, {
-              flexGrow: `1`,
-              overflow: `hidden`,
-              children: (0, _.jsx)(_, {
-                size: {
-                  initial: `1`,
-                  _: `2`,
-                  _: `4`,
-                },
-                lineClamp: 7,
-                contrast: `body`,
-                children: _?.short_description,
-              }),
-            }),
-            _?.best_purchase_option &&
-              (0, _.jsxs)(_, {
-                className: `LxSwKUAt72s-`,
+    children: [
+      _ && (0, _.jsx)(_, {}),
+      (0, _.jsxs)(_, {
+        position: `absolute`,
+        inset: `0 0 0 0`,
+        direction: `column`,
+        overflow: `hidden`,
+        children: [
+          (0, _.jsx)(`img`, {
+            className: void 0,
+            src: _(_.asset_url_format, _.header),
+            alt: ``,
+          }),
+          (0, _.jsxs)(_, {
+            className: _,
+            flexGrow: `1`,
+            flexShrink: `1`,
+            direction: `column`,
+            overflow: `hidden`,
+            padding: `3`,
+            paddingTop: `2`,
+            children: [
+              (0, _.jsx)(_, {
                 flexGrow: `0`,
                 flexShrink: `0`,
-                children: [
-                  (0, _.jsx)(_, {
+                children: (0, _.jsx)(_, {
+                  contrast: `title`,
+                  weight: `heavy`,
+                  size: {
+                    initial: `2`,
+                    _: `4`,
+                    _: `6`,
+                  },
+                  children: _?.name,
+                }),
+              }),
+              (0, _.jsx)(_, {
+                ref: _,
+                flexGrow: `1`,
+                overflow: `hidden`,
+                children: (0, _.jsx)(_, {
+                  size: {
+                    initial: `1`,
+                    _: `2`,
+                    _: `4`,
+                  },
+                  lineClamp: _,
+                  contrast: `body`,
+                  children: _?.short_description,
+                }),
+              }),
+              _?.best_purchase_option &&
+                (0, _.jsx)(_, {
+                  justify: `end`,
+                  flexGrow: `0`,
+                  flexShrink: `0`,
+                  children: (0, _.jsx)(_, {
                     _: {
                       appid: _,
                     },
                     bHideNewTag: !0,
                   }),
-                  _ &&
-                    (0, _.jsxs)(_, {
-                      className: `QilvZ2g5iKM-`,
-                      children: [
-                        _
-                          ? (0, _.jsx)(_, {
-                              className: `ruSTV5CjuqM-`,
-                            })
-                          : (0, _.jsx)(_, {
-                              className: `ruSTV5CjuqM-`,
-                            }),
-                        (0, _.jsx)(_, {
-                          button: `X`,
-                          className: `RlVUvFTc-UQ-`,
-                        }),
-                      ],
-                    }),
-                ],
-              }),
-          ],
-        }),
-      ],
-    }),
+                }),
+            ],
+          }),
+        ],
+      }),
+    ],
   });
 }
 var _ = `Z16CPxiJR6U-`,
@@ -12586,52 +12580,7 @@ function _(_, _) {
     staleTime: 36e5,
   };
 }
-function _(_) {
-  return _(_(_.accountid, _));
-}
-function _(_, _) {
-  return {
-    queryKey: [`RecommendationReasons`, `SimilarPlayedApps`, _, _],
-    queryFn: async () => {
-      let _ = await _.default.get(
-        `${_.STORE_BASE_URL}explore/ajaxgetstorerelevancedata`,
-        {
-          params: {
-            appid: _,
-          },
-          withCredentials: !0,
-          timeout: 1e4,
-        },
-      );
-      return _.data?.success == 1
-        ? (_.data.results?.similar_played_apps ?? []).map((_) => ({
-            appid: _.appid,
-            playtimeForever: _.playtime_forever,
-          }))
-        : [];
-    },
-    enabled: !!_,
-  };
-}
-function _(_) {
-  return _(_(_.accountid, _));
-}
-function _(_, _) {
-  return {
-    queryKey: [`RecommendationReasons`, `CuratorRecommendations`, _, _],
-    queryFn: async () => {
-      let _ = await (
-        await fetch(_(_.STORE_BASE_URL, _, _.country_code))
-      ).json();
-      return Object.entries(_.rgCurations?.[_] ?? {}).map(([_, _]) => ({
-        clan_accountid: Number(_),
-        recommendation: _,
-      }));
-    },
-    enabled: !!_,
-  };
-}
-function _(_) {
+function _(_, _, _) {
   let { data: _ } = _({
       appid: _,
     }),
@@ -12649,7 +12598,6 @@ function _(_) {
     }),
     { data: _ } = _(_),
     { data: _ } = _(),
-    { data: _ } = _(_),
     { data: _ } = _(),
     { data: _ } = _(),
     { data: _ } = _(_),
@@ -12657,12 +12605,9 @@ function _(_) {
     { data: _ } = _(_.steamid),
     { data: _ } = _(_),
     { data: _ } = _(),
-    { data: _ } = _(),
-    { data: _ } = _(_);
+    { data: _ } = _();
   return _.useMemo(() => {
     if (
-      !_ ||
-      !_ ||
       !_ ||
       !_ ||
       !_ ||
@@ -12678,9 +12623,11 @@ function _(_) {
       !_
     )
       return null;
-    let _ = {
-      appid: _,
-    };
+    let _ = _ ?? [],
+      _ = _ ?? [],
+      _ = {
+        appid: _,
+      };
     ((_.nCurrentUserPlaytimeMins = _.your_info?.minutes_played_forever || 0),
       (_.bCurrentUserOwns = !!_.your_info?.owned),
       (_.bFromInteractiveRecommender = _.includes(_)),
@@ -12731,10 +12678,18 @@ function _(_) {
           !_.rgDevelopersFollowed?.find(
             (_) => _.creator_clan_account_id == _.creator_clan_account_id,
           ),
-      )),
-      (_.rgCuratorsPositive = _.filter((_) => _.recommendation == 0).map(
-        (_) => _.clan_accountid,
-      )),
+      )));
+    let _ = new Set(
+        [
+          ...(_.rgDevelopersFollowed ?? []),
+          ...(_.rgPublishersFollowed ?? []),
+          ...(_.rgFranchisesFollowed ?? []),
+        ].map((_) => _.creator_clan_account_id),
+      ),
+      _ = _.filter((_) => !_.has(_.clan_accountid));
+    ((_.rgCuratorsPositive = _.filter((_) => _.recommendation == 0).map(
+      (_) => _.clan_accountid,
+    )),
       (_.rgCuratorsNegative = _.filter((_) => _.recommendation == 1).map(
         (_) => _.clan_accountid,
       )),
@@ -14069,7 +14024,13 @@ function _(_) {
       });
 }
 function _(_) {
-  let { appid: _, friendsRecommended: _, recommendedTags: _ } = _,
+  let {
+      appid: _,
+      friendsRecommended: _,
+      recommendedTags: _,
+      similarPlayedApps: _,
+      curatorRecommendations: _,
+    } = _,
     [_, _] = _.useState(!1),
     _ = _(),
     _ = _();
@@ -14081,6 +14042,8 @@ function _(_) {
       ? (0, _.jsx)(_.Suspense, {
           children: (0, _.jsx)(_, {
             appid: _,
+            similarPlayedApps: _,
+            curatorRecommendations: _,
           }),
         })
       : null
@@ -14103,8 +14066,8 @@ function _(_, _) {
   return _.Localize(_);
 }
 function _(_) {
-  let { appid: _ } = _,
-    _ = _(_);
+  let { appid: _, similarPlayedApps: _, curatorRecommendations: _ } = _,
+    _ = _(_, _, _);
   return !_ || !_.bStrongSignal
     ? null
     : (_.use(_.Ready()),

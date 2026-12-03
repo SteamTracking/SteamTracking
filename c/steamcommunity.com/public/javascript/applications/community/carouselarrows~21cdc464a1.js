@@ -303,7 +303,7 @@ function _(_, _, _, _) {
   let _ = _.GID ? _.GID : ``,
     _ = _.AnnouncementGID ? _.AnnouncementGID : ``,
     _ = _.BIsOGGEvent() && _.appid && _ && _.BHasSaleUpdateLandingPageVanity(),
-    _ = _.GetEventType() == 36;
+    _ = _.GetEventType() == 36 || _.BIsCreatorHomeSaleLanding();
   switch (_) {
     case `publish`:
       return (

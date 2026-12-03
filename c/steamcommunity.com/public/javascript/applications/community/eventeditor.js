@@ -7765,9 +7765,10 @@ function _(_) {
 function _(_) {
   let { salePage: _, updateLandingPage: _ } = _,
     _ = _.GetEditModel(),
-    [_, _] = _(() => [
+    [_, _, _] = _(() => [
       _.GetEventModel().jsondata.sale_opt_in_page_name,
       _.GetEventModel().jsondata.sale_show_creator,
+      _.BIsCreatorHomeSaleLanding(),
     ]);
   return (0, _.jsxs)(`div`, {
     className: _,
@@ -7775,7 +7776,7 @@ function _(_) {
       (0, _.jsxs)(`div`, {
         className: _,
         children: [
-          _ && (0, _.jsx)(_, {}),
+          _ && !_ && (0, _.jsx)(_, {}),
           _ && (0, _.jsx)(_, {}),
           _ && (0, _.jsx)(_, {}),
         ],
@@ -9580,7 +9581,12 @@ var _ = _((_) => {
           (_.background_gradient_angle = _.background_gradient_angle),
           (_.border_color = _.border_color),
           (_.border_width = _.border_width)),
-          _.SetSaleSectionType(_.GetEventType(), _, _),
+          _.SetSaleSectionType(
+            _.GetEventType(),
+            _,
+            _,
+            _.BIsCreatorHomeSaleLanding(),
+          ),
           _.GetEventModel().jsondata.sale_sections.push(_),
           _.SetDirty(_.jsondata_sales),
           _(_(_), !0),
@@ -9594,6 +9600,7 @@ var _ = _((_) => {
             children: (0, _.jsx)(_, {
               clanSteamID: _.GetClanSteamID(),
               eventType: _.GetEventType(),
+              bCreatorHomeSaleLanding: _.BIsCreatorHomeSaleLanding(),
               fnSectionTypeChosen: _,
               closeModal: _,
             }),
@@ -9611,11 +9618,12 @@ function _(_) {
   let {
       clanSteamID: _,
       eventType: _,
+      bCreatorHomeSaleLanding: _,
       fnSectionTypeChosen: _,
       closeModal: _,
     } = _,
     [_, _] = _.useState(`unselected_empty`),
-    _ = _(_, _);
+    _ = _(_, _, _);
   return (0, _.jsxs)(_, {
     strTitle: _(`#Sale_AddNewSection_Title`),
     strDescription: _(`#Sale_AddNewSection_Desc`),
@@ -11587,6 +11595,7 @@ function _(_) {
     className: _(_, `SaleContainer`),
     children: [
       !_ &&
+        !_.BIsCreatorHomeSaleLanding() &&
         (0, _.jsx)(_, {
           mode: _,
         }),
@@ -14965,9 +14974,11 @@ function _(_) {
 }
 var _ = `XzFUOm8Kn9I-`;
 function _(_, _) {
-  return _.BHasEmailEnabled() || _.clanSteamID.GetAccountID() == _()
-    ? !0
-    : (_.IS_OGG || _.IS_VALVE_GROUP) && !!_?.valve_admin;
+  return _.BIsCreatorHomeSaleLanding()
+    ? !1
+    : _.BHasEmailEnabled() || _.clanSteamID.GetAccountID() == _()
+      ? !0
+      : (_.IS_OGG || _.IS_VALVE_GROUP) && !!_?.valve_admin;
 }
 var _ = _((_) => {
     let { editModel: _ } = _,
@@ -16168,7 +16179,7 @@ function _(_) {
     _ = (_) => {
       _.SetLibrarySpotlight(_);
     },
-    [_, _, _, _, _, _, _, _, _] = _(() => [
+    [_, _, _, _, _, _, _, _, _, _] = _(() => [
       _.BIsAllowedOnLibraryOverview(),
       _.BIsAllowedOnLibraryDetail(),
       _.BIsAllowedOnStore(),
@@ -16178,6 +16189,7 @@ function _(_) {
       _.GetEventModel().BShowLibrarySpotlight(),
       !_.GetEventModel().BHasTag(`hide_store`),
       _.GetEventModel().BHasTag(`workshop`),
+      _.BIsCreatorHomeSaleLanding(),
     ]);
   return (0, _.jsx)(`div`, {
     className: _,
@@ -16191,73 +16203,85 @@ function _(_) {
         (0, _.jsxs)(`div`, {
           className: _(_, _),
           children: [
-            (0, _.jsx)(`div`, {
-              className: _,
-              children: _(
-                `#EventEditor_Options_Show_Warning`,
-                (0, _.jsx)(`a`, {
-                  href: `https://help.steampowered.com/faqs/view/6862-8119-C23E-EA7B`,
-                  target: _.IN_CLIENT ? void 0 : `_blank`,
-                  children: _(`#EventEditor_Options_Show_WarningLink`),
-                }),
-              ),
-            }),
-            (0, _.jsx)(_, {
-              onChange: (_) => _.SetTag(`hide_store`, !_),
-              label: _(`#EventEditor_Options_Show_Store`),
-              checked: _ ? _ : !1,
-              description: _
-                ? void 0
-                : _(`#EventEditor_Options_WontDisplayHere`, _),
-              disabled: !_,
-            }),
-            (0, _.jsx)(_, {
-              editModel: _,
-            }),
-            (0, _.jsx)(_, {
-              onChange: _,
-              label: _(`#EventEditor_Options_Show_Library_Overview`),
-              checked: _ ? _ : !1,
-              description: _
-                ? _(`#EventEditor_Options_Show_Library_Overview_Desc`)
-                : _(`#EventEditor_Options_WontDisplayHere`, _),
-              disabled: !_,
-              ref: _,
-            }),
-            (0, _.jsx)(_, {
-              onChange: (_) => _.SetTag(`hide_library_detail`, !_),
-              label: _(`#EventEditor_Options_Show_Library_Detail`),
-              checked: _ ? _ : !1,
-              description: _
-                ? void 0
-                : _(`#EventEditor_Options_WontDisplayHere`, _),
-              disabled: !_,
-            }),
-            (0, _.jsx)(`div`, {
-              className: _,
-              children: _(`#EventEditor_Options_Special_Desc`),
-            }),
-            (0, _.jsx)(_, {
-              onChange: _,
-              label: _(`#EventEditor_Options_Library_Spotlight_Label`),
-              checked: _,
-              description: _(`#EventEditor_Options_Library_Spotlight_Desc`),
-              disabled: !_ || !_,
-            }),
-            (0, _.jsx)(`div`, {
-              className: _,
-              children: _(`#EventEditor_Options_Desc`),
-            }),
-            (0, _.jsx)(_, {
-              onChange: (_) => _.SetTag(`workshop`, _),
-              label: _(`#EventEditor_Options_Workshop_Label`),
-              checked: _,
-              description: _(`#EventEditor_Options_Workshop_Desc`),
-            }),
-            !1,
+            !_ &&
+              (0, _.jsxs)(_.Fragment, {
+                children: [
+                  (0, _.jsx)(`div`, {
+                    className: `xR9DWAbxNRc-`,
+                    children: _(
+                      `#EventEditor_Options_Show_Warning`,
+                      (0, _.jsx)(`a`, {
+                        href: `https://help.steampowered.com/faqs/view/6862-8119-C23E-EA7B`,
+                        target: _.IN_CLIENT ? void 0 : `_blank`,
+                        children: _(`#EventEditor_Options_Show_WarningLink`),
+                      }),
+                    ),
+                  }),
+                  (0, _.jsx)(_, {
+                    onChange: (_) => _.SetTag(`hide_store`, !_),
+                    label: _(`#EventEditor_Options_Show_Store`),
+                    checked: _ ? _ : !1,
+                    description: _
+                      ? void 0
+                      : _(`#EventEditor_Options_WontDisplayHere`, _),
+                    disabled: !_,
+                  }),
+                ],
+              }),
             (0, _.jsx)(_, {
               editModel: _,
             }),
+            !_ &&
+              (0, _.jsxs)(_.Fragment, {
+                children: [
+                  (0, _.jsx)(_, {
+                    onChange: _,
+                    label: _(`#EventEditor_Options_Show_Library_Overview`),
+                    checked: _ ? _ : !1,
+                    description: _
+                      ? _(`#EventEditor_Options_Show_Library_Overview_Desc`)
+                      : _(`#EventEditor_Options_WontDisplayHere`, _),
+                    disabled: !_,
+                    ref: _,
+                  }),
+                  (0, _.jsx)(_, {
+                    onChange: (_) => _.SetTag(`hide_library_detail`, !_),
+                    label: _(`#EventEditor_Options_Show_Library_Detail`),
+                    checked: _ ? _ : !1,
+                    description: _
+                      ? void 0
+                      : _(`#EventEditor_Options_WontDisplayHere`, _),
+                    disabled: !_,
+                  }),
+                  (0, _.jsx)(`div`, {
+                    className: `ized0rR3LUQ-`,
+                    children: _(`#EventEditor_Options_Special_Desc`),
+                  }),
+                  (0, _.jsx)(_, {
+                    onChange: _,
+                    label: _(`#EventEditor_Options_Library_Spotlight_Label`),
+                    checked: _,
+                    description: _(
+                      `#EventEditor_Options_Library_Spotlight_Desc`,
+                    ),
+                    disabled: !_ || !_,
+                  }),
+                  (0, _.jsx)(`div`, {
+                    className: `ized0rR3LUQ-`,
+                    children: _(`#EventEditor_Options_Desc`),
+                  }),
+                  (0, _.jsx)(_, {
+                    onChange: (_) => _.SetTag(`workshop`, _),
+                    label: _(`#EventEditor_Options_Workshop_Label`),
+                    checked: _,
+                    description: _(`#EventEditor_Options_Workshop_Desc`),
+                  }),
+                  !1,
+                  (0, _.jsx)(_, {
+                    editModel: _,
+                  }),
+                ],
+              }),
             (0, _.jsx)(_, {
               editModel: _,
             }),
@@ -16292,7 +16316,10 @@ var _ = _((_) => {
       _ = !!_?.valve_admin,
       _ = _.useRef(void 0),
       _ = _.GetEventType(),
-      [_] = _(() => [_.GetEventModel().jsondata.country_restriction]);
+      [_, _] = _(() => [
+        _.GetEventModel().jsondata.country_restriction,
+        _.BIsCreatorHomeSaleLanding(),
+      ]);
     if (!_) return null;
     let _ = (_) => {
         _.BHasSaleEnabled() && _ && !_.BHasTag(`mod_hide_store`)
@@ -16322,16 +16349,25 @@ var _ = _((_) => {
         (0, _.jsxs)(`div`, {
           className: _(_, _, _),
           children: [
-            (0, _.jsx)(_, {
-              onChange: (_) => _.SetTag(`mod_hide_library_overview`, _),
-              label: _(`#EventEditor_Options_Hide_Library_Overview`),
-              checked: _.GetEventModel().BHasTag(`mod_hide_library_overview`),
-            }),
-            (0, _.jsx)(_, {
-              onChange: (_) => _.SetTag(`mod_hide_library_detail`, _),
-              label: _(`#EventEditor_Options_Hide_Library_Detail`),
-              checked: _.GetEventModel().BHasTag(`mod_hide_library_detail`),
-            }),
+            !_ &&
+              (0, _.jsxs)(_.Fragment, {
+                children: [
+                  (0, _.jsx)(_, {
+                    onChange: (_) => _.SetTag(`mod_hide_library_overview`, _),
+                    label: _(`#EventEditor_Options_Hide_Library_Overview`),
+                    checked: _.GetEventModel().BHasTag(
+                      `mod_hide_library_overview`,
+                    ),
+                  }),
+                  (0, _.jsx)(_, {
+                    onChange: (_) => _.SetTag(`mod_hide_library_detail`, _),
+                    label: _(`#EventEditor_Options_Hide_Library_Detail`),
+                    checked: _.GetEventModel().BHasTag(
+                      `mod_hide_library_detail`,
+                    ),
+                  }),
+                ],
+              }),
             (0, _.jsx)(_, {
               onChange: _,
               ref: _,
@@ -16352,19 +16388,24 @@ var _ = _((_) => {
                 checked: _.GetEventModel().BHasTag(`vo_sale_store_capsules`),
                 description: `Opens the store capsule uploader on the artwork tab to everyone who can edit this event. We can always reach it ourselves without this; turning it off hides it from them again but keeps whatever they uploaded.`,
               }),
-            (0, _.jsx)(_, {
-              onChange: (_) => _.SetLibraryHomeSpotlight(_),
-              label: `(VO) Force Spotlight on Library Home`,
-              checked: _.BHasLibaryHomeSpotlight(),
-              disabled: !_.BHasSpotlightArtwork(),
-              description: `Shows the spotlight artwork in the 'Whats New' section at the top of the library home for all owners.`,
-            }),
-            (0, _.jsx)(_, {
-              onChange: (_) => _.SetTag(`blog`, _),
-              label: `(VO) Mark as Blog for Valve Game Teams`,
-              checked: _.GetEventModel().BHasTag(`blog`),
-              description: `Add the 'blog' tag to this post. Allowing game team website to filter news posts intended for their blog.`,
-            }),
+            !_ &&
+              (0, _.jsxs)(_.Fragment, {
+                children: [
+                  (0, _.jsx)(_, {
+                    onChange: (_) => _.SetLibraryHomeSpotlight(_),
+                    label: `(VO) Force Spotlight on Library Home`,
+                    checked: _.BHasLibaryHomeSpotlight(),
+                    disabled: !_.BHasSpotlightArtwork(),
+                    description: `Shows the spotlight artwork in the 'Whats New' section at the top of the library home for all owners.`,
+                  }),
+                  (0, _.jsx)(_, {
+                    onChange: (_) => _.SetTag(`blog`, _),
+                    label: `(VO) Mark as Blog for Valve Game Teams`,
+                    checked: _.GetEventModel().BHasTag(`blog`),
+                    description: `Add the 'blog' tag to this post. Allowing game team website to filter news posts intended for their blog.`,
+                  }),
+                ],
+              }),
             (0, _.jsx)(_, {
               onChange: (_) => _.SetTag(`adult_only_content`, _),
               label: `(VO) Event Contains Adult Only Content`,
@@ -16408,12 +16449,13 @@ var _ = _((_) => {
                 label: `(VO) Tag as Content Hub`,
                 description: `Add the 'contenthub' tag to this event. Removes certain publishing restrictions for this event.`,
               }),
-            (0, _.jsx)(_, {
-              onChange: (_) => _.SetTag(`patchnotes`, _),
-              checked: _.GetEventModel().BHasTag(`patchnotes`),
-              label: `(VO) Tag as Patch Notes`,
-              description: `Add the 'patchnotes' tag to this event. Allows the event to show in certain contexts normally only showing Small Update/Patch Notes events such as Steam Client patch notes.`,
-            }),
+            !_ &&
+              (0, _.jsx)(_, {
+                onChange: (_) => _.SetTag(`patchnotes`, _),
+                checked: _.GetEventModel().BHasTag(`patchnotes`),
+                label: `(VO) Tag as Patch Notes`,
+                description: `Add the 'patchnotes' tag to this event. Allows the event to show in certain contexts normally only showing Small Update/Patch Notes events such as Steam Client patch notes.`,
+              }),
             !!_.IS_OGG &&
               (0, _.jsx)(_, {
                 onChange: (_) => {
@@ -16529,7 +16571,7 @@ var _ = _((_) => {
           _.GetEventModel().BIsVisibleEvent() &&
           _.GetEventModel().GetStartTimeAndDateUnixSeconds() <
             Math.floor(Date.now() / 1e3);
-      if (!_ || _) return null;
+      if (!_ || _ || _.BIsCreatorHomeSaleLanding()) return null;
       let _ = _.GetVisibilityPublishingSetup(),
         _ = _.GetStartTimeEditChoice() == _.k_ENow || _ == _.event_start;
       return (0, _.jsx)(`div`, {

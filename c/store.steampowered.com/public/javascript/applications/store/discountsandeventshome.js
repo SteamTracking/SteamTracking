@@ -1,16 +1,19 @@
 import { _ } from "./chunk~f025431ab0.js";
-import { _, _, _, _ } from "./chunk~01cfc309bf.js";
-import { _, _ } from "./chunk~f3699411bf.js";
-import { _ } from "./chunk~6b8ddcaac8.js";
+import { _, _, _, _, _ } from "./chunk~01cfc309bf.js";
+import { _, _, _ } from "./chunk~f3699411bf.js";
+import { _, _ } from "./chunk~6b8ddcaac8.js";
 import { _, _, _, _, _ } from "./chunk~4eed35ad1f.js";
 import { _ } from "./chunk~56437c278a.js";
 import { _ } from "./chunk~21cdc464a1.js";
 import { _ } from "./chunk~710e3cfd2f.js";
 import { _ } from "./chunk~4d16ce5d1a.js";
 import { _ } from "./chunk~b8ca037aae.js";
-import { _, _ } from "./chunk~3720b337f3.js";
+import { _, _, _ } from "./chunk~3720b337f3.js";
 import { _ } from "./chunk~379edc388d.js";
 import {
+  _,
+  _,
+  _,
   _,
   _,
   _,
@@ -48,6 +51,14 @@ function _(_) {
     bLoadNow: _,
   });
 }
+function _(_) {
+  let _ = _.useMemo(() => _.flatMap((_) => _(_([_], `event_capsule`))), [_]),
+    _ = _(_.LANGUAGE);
+  (_({
+    queries: _.map((_) => _(_, _)),
+  }),
+    _(_));
+}
 function _(_, _) {
   let _ = {
       ..._([_], `event_capsule`),
@@ -75,12 +86,12 @@ var _ = _(_(), 1),
   _ = `_9wiEHoTVAzs-`,
   _ = `vVq04EOZM2Y-`,
   _ = `oVUMaC22Mz0-`,
-  _ = `_3eoksPgeP-E-`,
   _ = `znS2DqGQQHM-`,
   _ = `_3VC9z5N0wHE-`,
   _ = `F6Wso3e7oqk-`,
   _ = `h8E3fLYHMcw-`,
   _ = `C3aRBmfT1yQ-`,
+  _ = `_3eoksPgeP-E-`,
   _ = `_5w6AlYMyKXw-`,
   _ = `I5xcEcLqHQE-`,
   _ = `OahpVA-2mkI-`,
@@ -241,12 +252,6 @@ function _(_) {
         ? `#DiscountsAndEvents_ExploreSpecialsPage`
         : `#DiscountsAndEvents_SeeMore`,
     ),
-    _ =
-      _.strSeeMoreURL === null
-        ? void 0
-        : (_.strSeeMoreURL ?? `${_.STORE_BASE_URL}specials`),
-    _ = _(_),
-    { bShowSeeMoreHint: _, panelProps: _ } = _(_, `X`),
     { rgPages: _, rgColumns: _ } = _.useMemo(() => {
       let _ = _ && _,
         _ = _(_ ?? [], _, _ ? _ : _, _, _ ? _ : _);
@@ -257,7 +262,19 @@ function _(_) {
           rgColumns: _.flat(),
         }
       );
-    }, [_, _, _]);
+    }, [_, _, _]),
+    [_, _] = _.useState(0),
+    _ = _ ? _.slice(0, _ + 1).flat() : _,
+    _ = _
+      ? _.reduce(
+          (_, _) => _ + _.items.filter((_) => _.appid && !_.sale_page).length,
+          0,
+        )
+      : 0,
+    _ = `${_.STORE_BASE_URL}specials${_ ? `?recnextbatch=${_}` : ``}`,
+    _ = _.strSeeMoreURL === null ? void 0 : (_.strSeeMoreURL ?? _),
+    _ = _(_),
+    { bShowSeeMoreHint: _, panelProps: _ } = _(_, `X`);
   if (!_ && _)
     return (0, _.jsx)(_, {
       bHideTitle: _,
@@ -283,6 +300,7 @@ function _(_) {
     gap: _,
     className: (0, _.default)(_, !_ && `tvKN6VPvEYo-`),
     onNavIntent: _ ? _ : void 0,
+    onSlide: _ ? (_) => _((_) => Math.max(_, _)) : void 0,
     children: _
       ? _.map((_, _) =>
           (0, _.jsxs)(
@@ -365,7 +383,6 @@ function _(_) {
             ],
           }),
           _,
-          !_ && !_ && _,
           !_ &&
             _ &&
             (0, _.jsx)(_, {
@@ -374,6 +391,7 @@ function _(_) {
               location: `mobile`,
               bShine: _,
             }),
+          !_ && !_ && _,
         ],
       }),
       _ && _,
@@ -674,12 +692,69 @@ function _(_) {
   return _ >= _ && _ < _ ? `blackfriday` : void 0;
 }
 function _(_) {
-  return _.type === `game`
-    ? (0, _.jsx)(_, {
-        appid: _._,
-        feature: `home-sale-crosspromo`,
-      })
-    : void 0;
+  let { sale: _, bValveOnly: _, bLoadNow: _ } = _,
+    _ = _.creator_clan_account_id,
+    _ = _.useCallback(
+      (_) => {
+        if (_.type === `game`)
+          return (0, _.jsx)(_, {
+            curator_clanid: _,
+            children: (0, _.jsx)(_, {
+              appid: _._,
+              feature: `home-sale-crosspromo`,
+            }),
+          });
+      },
+      [_],
+    );
+  return (0, _.jsx)(_, {
+    feature: `home-sale-crosspromo`,
+    children: (0, _.jsx)(_, {
+      value: _,
+      children: (0, _.jsx)(_, {
+        value: !0,
+        children: (0, _.jsx)(_, {
+          value: !0,
+          children: (0, _.jsx)(_, {
+            sale: _,
+            bValveOnly: _,
+            bLoadNow: _,
+          }),
+        }),
+      }),
+    }),
+  });
+}
+function _(_) {
+  let _ = _(),
+    _ = _.useMemo(() => {
+      let _ = new Set();
+      for (let _ of _ ?? [])
+        for (let _ of _.capsules ?? []) _.type === `game` && _._ && _.add(_._);
+      return [..._];
+    }, [_]),
+    _ = _.useCallback(
+      (_) => {
+        if (_.some((_) => _.isLoading)) return;
+        let _ = new Set();
+        return (
+          _.forEach((_, _) => {
+            (_.data?.best_purchase_option?.discount_pct ?? 0) > 0 &&
+              _.add(_[_]);
+          }),
+          _
+        );
+      },
+      [_],
+    );
+  return _({
+    queries: _.map((_) =>
+      _(_, {
+        appid: _,
+      }),
+    ),
+    combine: _,
+  });
 }
 function _(_, _) {
   let _ = new Set(),
@@ -726,6 +801,7 @@ function _(_) {
       switches: _,
       crossPromoSales: _,
       crossPromoValveOnly: _,
+      setDiscountedAppIDs: _,
     } = _,
     _ = _(_, _, _, _),
     [_, _] = _(),
@@ -745,37 +821,29 @@ function _(_) {
       [_.data, _, _, _],
     ),
     _ = _.useMemo(() => {
-      if (!_?.length || !_ || _) return [];
+      if (!_?.length || !_ || _ || !_) return [];
       let _ = new Set(_.map((_) => _.appid));
       return _(
         _,
-        (_) => _.has(_) || (!_ && (_.BIsGameOwned(_) || _.BIsGameIgnored(_))),
+        (_) =>
+          _.has(_) ||
+          !_.has(_) ||
+          (!_ && (_.BIsGameOwned(_) || _.BIsGameIgnored(_))),
       );
-    }, [_, _, _, _, _]),
-    [_, _] = _(_),
-    _ = _.map((_) =>
-      (0, _.jsx)(
-        _,
-        {
-          feature: `home-sale-crosspromo`,
-          children: (0, _.jsx)(_, {
-            value: _,
-            children: (0, _.jsx)(_, {
-              value: !0,
-              children: (0, _.jsx)(_, {
-                value: !0,
-                children: (0, _.jsx)(_, {
-                  sale: _,
-                  bValveOnly: _,
-                  bLoadNow: _.has(_(_)),
-                }),
-              }),
-            }),
-          }),
-        },
-        _(_),
-      ),
-    );
+    }, [_, _, _, _, _, _]),
+    [_, _] = _(_);
+  _(_);
+  let _ = _.map((_) =>
+    (0, _.jsx)(
+      _,
+      {
+        sale: _,
+        bValveOnly: _,
+        bLoadNow: _.has(_(_)),
+      },
+      _(_),
+    ),
+  );
   return (0, _.jsx)(_, {
     rgItems: _,
     bLoadError: _.isError,
@@ -787,11 +855,13 @@ function _(_) {
   });
 }
 function _(_) {
+  let _ = _(_.crossPromoSales);
   return (0, _.jsx)(_, {
     placeholderHeight: _,
     rootMargin: `100% 0px 100% 0px`,
     children: (0, _.jsx)(_, {
       ..._,
+      setDiscountedAppIDs: _,
     }),
   });
 }

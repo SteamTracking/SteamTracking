@@ -3897,7 +3897,7 @@ var _ = class _ extends _.Message {
   function _(_, _, _) {
     return _.SendMsg(`StoreCatalog.GetDevPageAllAppsLinked#1`, _(_, _, _), _, {
       ePrivilege: 1,
-      rgBrowserAPISites: [`partner`, `community`, `store`, `help`],
+      rgBrowserAPISites: [`partner`, `community`, `store`, `help`, `checkout`],
     });
   }
   _.GetDevPageAllAppsLinked = _;
@@ -5469,8 +5469,7 @@ var _ = class _ {
   }
   GetServiceTransport() {
     if (!this.m_serviceTransport) {
-      let _ = _(`loyalty_webapi_token`, `application_config`),
-        _ = _(new _(_.WEBAPI_BASE_URL, _ || void 0));
+      let _ = _(new _(_.WEBAPI_BASE_URL));
       this.m_serviceTransport = _.GetServiceTransport();
     }
     return this.m_serviceTransport;

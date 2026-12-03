@@ -450,80 +450,80 @@ import {
 import {
   $ as see,
   A as cee,
-  At as lee,
-  C as uee,
-  D as dee,
+  C as lee,
+  D as uee,
   Dt as Ko,
   E as qo,
-  Et as fee,
-  F as pee,
-  I as Jo,
-  J as mee,
-  K as hee,
-  Mt as gee,
-  N as Yo,
-  Nt as _ee,
-  O as Xo,
-  Ot as Zo,
+  Et as Jo,
+  F as dee,
+  I as Yo,
+  J as fee,
+  K as pee,
+  Mt as mee,
+  N as Xo,
+  Nt as hee,
+  O as Zo,
   P as Qo,
-  Pt as vee,
   S as $o,
-  T as yee,
+  T as gee,
   U as es,
-  W as bee,
-  X as xee,
-  Y as See,
-  a as Cee,
-  ct as wee,
+  W as _ee,
+  X as vee,
+  Y as yee,
+  a as bee,
+  ct as xee,
   ft as ts,
   g as ns,
-  h as Tee,
-  ht as Eee,
-  i as Dee,
-  j as Oee,
-  k as kee,
-  lt as Aee,
+  h as See,
+  ht as Cee,
+  i as wee,
+  j as Tee,
+  jt as Eee,
+  k as Dee,
+  kt as Oee,
+  lt as kee,
   m as rs,
   n as is,
   o as as,
-  s as jee,
-  t as Mee,
-  ut as Nee,
-  w as Pee,
+  s as Aee,
+  t as jee,
+  ut as Mee,
+  w as Nee,
   xt as os,
 } from "./chunk~37ff8cec8b.js";
 import {
   a as ss,
-  c as Fee,
+  c as Pee,
   i as U,
   l as W,
-  n as Iee,
-  r as Lee,
+  n as Fee,
+  r as Iee,
   s as cs,
-  t as Ree,
-  u as zee,
+  t as Lee,
+  u as Ree,
 } from "./chunk~0ef0cd2c00.js";
 import {
-  C as Bee,
-  D as Vee,
-  E as Hee,
-  S as Uee,
-  T as Wee,
-  _ as ls,
-  a as us,
-  b as ds,
-  c as fs,
-  f as Gee,
-  g as ps,
-  l as Kee,
-  m as qee,
-  o as Jee,
-  s as ms,
-  t as hs,
-  u as Yee,
-  v as gs,
-  w as _s,
-  x as vs,
+  C as zee,
+  D as Bee,
+  E as Vee,
+  O as Hee,
+  S as ls,
+  T as us,
+  _ as ds,
+  a as fs,
+  c as ps,
+  d as ms,
+  h as Uee,
+  l as hs,
+  o as Wee,
+  p as Gee,
+  s as Kee,
+  t as gs,
+  u as qee,
+  v as Jee,
+  w as Yee,
+  x as _s,
+  y as vs,
 } from "./chunk~10c934b72c.js";
 var Xee = {
     broadcastid: `0`,
@@ -1350,7 +1350,7 @@ function Ps(e, t) {
       I(!1, `Unknown realm: ` + t);
   }
 }
-var Fs = e(zee()),
+var Fs = e(Ree()),
   Is = class {
     m_bLogonFailed = !1;
     m_bForcedDisconnect = !1;
@@ -1830,19 +1830,19 @@ var Vs = class {
     }
   }
   FetchBroadcastStatus() {
-    let e = L.Init(Uee);
+    let e = L.Init(zee);
     return (
       e.Body().set_steamid(this.m_strBroadcasterID),
       e.Body().set_broadcast_id(this.m_strBroadcastID),
-      vs.GetBroadcastStatus(this.m_ServiceTransport, e)
+      ls.GetBroadcastStatus(this.m_ServiceTransport, e)
     );
   }
   FetchBroadcastThumbnail() {
-    let e = L.Init(Bee);
+    let e = L.Init(Yee);
     return (
       e.Body().set_steamid(this.m_strBroadcasterID),
       e.Body().set_broadcast_id(this.m_strBroadcastID),
-      vs.GetBroadcastThumbnail(this.m_ServiceTransport, e)
+      ls.GetBroadcastThumbnail(this.m_ServiceTransport, e)
     );
   }
   Unsubscribe() {
@@ -13970,7 +13970,7 @@ var ed = { dismisstimes: {} },
       });
     }
   },
-  rd = class extends Fee {
+  rd = class extends Pee {
     constructor(e) {
       (super(e), O(this));
     }
@@ -25160,7 +25160,7 @@ var Une = class extends Lp {
           t.watching_broadcast_accountid(),
           T.EUNIVERSE,
         ).ConvertTo64BitString();
-        e && ds.stream[e]
+        e && _s.stream[e]
           ? ((this.m_broadcastAccountId = t.watching_broadcast_accountid()),
             (this.m_broadcastAppId = t.watching_broadcast_appid()),
             (this.m_broadcastViewerCount = t.watching_broadcast_viewers()),
@@ -27306,11 +27306,11 @@ var Yp = class {
     this.GetOrCreateClan(e, t);
   }
   RespondToClanInvite(e, t) {
-    let n = L.Init(_ee);
+    let n = L.Init(mee);
     return (
       n.Body().set_steamid(e.ConvertTo64BitString()),
       n.Body().set_accept(t),
-      vee
+      hee
         .RespondToClanInvite(this.m_CMInterface.GetServiceTransport(), n)
         .then((e) => e.GetEResult() == 1)
     );
@@ -28312,8 +28312,8 @@ var Qp = `ChatStorePopupState`,
   w([y], em.prototype, `m_nTabActivationCount`, void 0),
   w([y], em.prototype, `m_bQamFriendsChatExpanded`, void 0),
   w([S], em.prototype, `OnFriendsParentalLockChanged`, null),
-  w([iv], em.prototype, `ShowFriendChatDialogWhenReady`, null),
-  w([iv], em.prototype, `ShowAndOrActivateChatRoomGroupWhenReady`, null),
+  w([ov], em.prototype, `ShowFriendChatDialogWhenReady`, null),
+  w([ov], em.prototype, `ShowAndOrActivateChatRoomGroupWhenReady`, null),
   w([C], em.prototype, `SerializePopupState`, null));
 var vre = class {
     m_popup;
@@ -29118,7 +29118,7 @@ var sm = new Go(`FriendsUI`).Debug,
               (this.m_equippedProfileItems.avatar_frame.image_large = t.frame));
           });
       } catch (e) {
-        let t = gs(e);
+        let t = vs(e);
         console.error(`Error when calling ajaxgetgoldenprofiledata: ${t}`);
       }
     }
@@ -29441,8 +29441,8 @@ var mm = class e {
       let h = !1,
         g = o.m_unGamePlayedAppID,
         _ = o.m_broadcastAppId;
-      (ds.bValid && f && f != ds.appID && (f = void 0),
-        ds.bValid && _ && _ != ds.appID && (_ = void 0));
+      (_s.bValid && f && f != _s.appID && (f = void 0),
+        _s.bValid && _ && _ != _s.appID && (_ = void 0));
       let v = !1;
       if (g || l || d || o.is_in_nonsteam_game || _ || f) {
         if (
@@ -30485,7 +30485,7 @@ var hm = (function (e) {
             (!t.persona.is_online ||
               t.persona.is_ingame ||
               (t.persona.m_broadcastAppId &&
-                t.persona.m_broadcastAppId == ds.appID))) ||
+                t.persona.m_broadcastAppId == _s.appID))) ||
           e.push(t);
       return e;
     }
@@ -38639,7 +38639,7 @@ var nie = `127.0.0.1`,
   w([C], _h.prototype, `OnWebsocketMessage`, null),
   w([C], _h.prototype, `OnStartShutdown`, null));
 var rie = new _h(),
-  vh = e(ls());
+  vh = e(Jee());
 function yh() {
   return T.IN_MOBILE ? gt : it();
 }
@@ -40846,7 +40846,7 @@ var kh = class extends Oh {
     }
   };
 (w([y], Ah.prototype, `m_bReceivedChatGroupList`, void 0),
-  w([iv], Ah.prototype, `JoinAndShowChatRoomGroup`, null),
+  w([ov], Ah.prototype, `JoinAndShowChatRoomGroup`, null),
   w([S], Ah.prototype, `AddCreatedChatRoomGroup`, null),
   w([S], Ah.prototype, `AddKnownChatRoomGroup`, null),
   w([S], Ah.prototype, `AddJoinedChatRoomGroup`, null),
@@ -46147,13 +46147,13 @@ var sg = class {
       this.m_CM.AddOnLogonCallback(() => {
         this.m_bReady ||
           (this.m_iFriendSettingsStore.InternalInit(), this.SetReady());
-        let e = L.Init(lee);
+        let e = L.Init(Oee);
         (e.Body().set_country_code(T.COUNTRY),
-          gee
-            .GetStorePreferences(this.m_CM.GetServiceTransport(), e)
-            .then((e) => {
+          Eee.GetStorePreferences(this.m_CM.GetServiceTransport(), e).then(
+            (e) => {
               this.m_StorePreferences = e.Body();
-            }),
+            },
+          ),
           (this.m_cLoadCommunityPrefsFailures = 0),
           this.LoadCommunityPreferences());
       }),
@@ -49466,7 +49466,7 @@ var vg = class e extends G.Message {
       return `CVRGamepadUI_Message_SetSpatializeEnabled_Response`;
     }
   },
-  eoe = class e extends G.Message {
+  Og = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -49519,7 +49519,7 @@ var vg = class e extends G.Message {
       return `CVRGamepadUI_Message_SetSpatializeSurroundEnabled_Request`;
     }
   },
-  toe = class e extends G.Message {
+  kg = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(), G.Message.initialize(this, e, 0, -1, void 0, null));
@@ -49554,7 +49554,7 @@ var vg = class e extends G.Message {
       return `CVRGamepadUI_Message_SetSpatializeSurroundEnabled_Response`;
     }
   },
-  noe = class e extends G.Message {
+  Ag = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -49610,7 +49610,7 @@ var vg = class e extends G.Message {
       return `CVRGamepadUI_Message_SetPeripheralIndicatorSuppressed_Request`;
     }
   },
-  Og = class e extends G.Message {
+  jg = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(), G.Message.initialize(this, e, 0, -1, void 0, null));
@@ -49645,7 +49645,7 @@ var vg = class e extends G.Message {
       return `CVRGamepadUI_Message_SetPeripheralIndicatorSuppressed_Response`;
     }
   },
-  kg = class e extends G.Message {
+  Mg = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -49698,7 +49698,7 @@ var vg = class e extends G.Message {
       return `CVRGamepadUI_Message_ExecuteSteamURL_Request`;
     }
   },
-  Ag = class e extends G.Message {
+  Ng = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(), G.Message.initialize(this, e, 0, -1, void 0, null));
@@ -49733,7 +49733,7 @@ var vg = class e extends G.Message {
       return `CVRGamepadUI_Message_ExecuteSteamURL_Response`;
     }
   },
-  jg = class e extends G.Message {
+  Pg = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(), G.Message.initialize(this, e, 0, -1, void 0, null));
@@ -49768,7 +49768,7 @@ var vg = class e extends G.Message {
       return `CVRGamepadUI_Message_InitFrameSystem_Request`;
     }
   },
-  Mg = class e extends G.Message {
+  Fg = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(), G.Message.initialize(this, e, 0, -1, void 0, null));
@@ -49803,7 +49803,7 @@ var vg = class e extends G.Message {
       return `CVRGamepadUI_Message_InitFrameSystem_Response`;
     }
   },
-  Ng = class e extends G.Message {
+  Ig = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -49882,7 +49882,7 @@ var vg = class e extends G.Message {
       return `CVRGamepadUI_Message_UpdateFrameUIs_Request`;
     }
   },
-  Pg = class e extends G.Message {
+  Lg = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -49895,7 +49895,7 @@ var vg = class e extends G.Message {
       return (
         (e.sm_m ||= {
           proto: e,
-          fields: { results: { n: 1, c: Fg, r: !0, q: !0 } },
+          fields: { results: { n: 1, c: Rg, r: !0, q: !0 } },
         }),
         e.sm_m
       );
@@ -49935,7 +49935,7 @@ var vg = class e extends G.Message {
       return `CVRGamepadUI_Message_UpdateFrameUIs_Response`;
     }
   },
-  Fg = class e extends G.Message {
+  Rg = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -49995,7 +49995,7 @@ var vg = class e extends G.Message {
       return `CVRGamepadUI_Message_UpdateFrameUIs_Response_FrameUpdateResult`;
     }
   },
-  Ig = class e extends G.Message {
+  zg = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -50048,7 +50048,7 @@ var vg = class e extends G.Message {
       return `CVRGamepadUI_Message_GetAppIcon_Request`;
     }
   },
-  Lg = class e extends G.Message {
+  Bg = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -50101,7 +50101,7 @@ var vg = class e extends G.Message {
       return `CVRGamepadUI_Message_GetAppIcon_Response`;
     }
   },
-  Rg = class e extends G.Message {
+  Vg = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -50154,7 +50154,7 @@ var vg = class e extends G.Message {
       return `CVRGamepadUI_Message_RequestAppQuit_Request`;
     }
   },
-  zg = class e extends G.Message {
+  Hg = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -50207,7 +50207,7 @@ var vg = class e extends G.Message {
       return `CVRGamepadUI_Message_RequestAppQuit_Response`;
     }
   },
-  Bg = class e extends G.Message {
+  Ug = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -50267,7 +50267,7 @@ var vg = class e extends G.Message {
       return `CVRGamepadUI_Message_NavigateInstance_Request`;
     }
   },
-  Vg = class e extends G.Message {
+  Wg = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(), G.Message.initialize(this, e, 0, -1, void 0, null));
@@ -50302,7 +50302,7 @@ var vg = class e extends G.Message {
       return `CVRGamepadUI_Message_NavigateInstance_Response`;
     }
   },
-  Hg = class e extends G.Message {
+  Gg = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(), G.Message.initialize(this, e, 0, -1, void 0, null));
@@ -50337,7 +50337,7 @@ var vg = class e extends G.Message {
       return `CVRGamepadUI_Message_ShowPowerMenu_Request`;
     }
   },
-  Ug = class e extends G.Message {
+  Kg = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(), G.Message.initialize(this, e, 0, -1, void 0, null));
@@ -50372,7 +50372,7 @@ var vg = class e extends G.Message {
       return `CVRGamepadUI_Message_ShowPowerMenu_Response`;
     }
   },
-  Wg = class e extends G.Message {
+  qg = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -50428,7 +50428,7 @@ var vg = class e extends G.Message {
       return `CVRGamepadUI_Message_SetAppVRInputPreference_Request`;
     }
   },
-  Gg = class e extends G.Message {
+  Jg = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(), G.Message.initialize(this, e, 0, -1, void 0, null));
@@ -50463,7 +50463,7 @@ var vg = class e extends G.Message {
       return `CVRGamepadUI_Message_SetAppVRInputPreference_Response`;
     }
   },
-  Kg = class {
+  Yg = class {
     m_Client;
     constructor(e) {
       ((this.m_Client = e),
@@ -50639,64 +50639,64 @@ var vg = class e extends G.Message {
     SetSpatializeSurroundEnabled(e, t) {
       return this.m_Client.SendVRGamepadUIRequest(
         `SetSpatializeSurroundEnabled#1`,
-        eoe.fromObject(e ?? {}),
-        toe,
+        Og.fromObject(e ?? {}),
+        kg,
         t,
       );
     }
     SetPeripheralIndicatorSuppressed(e, t) {
       return this.m_Client.SendVRGamepadUIRequest(
         `SetPeripheralIndicatorSuppressed#1`,
-        noe.fromObject(e ?? {}),
-        Og,
+        Ag.fromObject(e ?? {}),
+        jg,
         t,
       );
     }
   },
-  qg = {
+  Xg = {
     "ExecuteSteamURL#1": {
-      msgClassRequest_t: kg,
-      msgClassResponse_t: Ag,
+      msgClassRequest_t: Mg,
+      msgClassResponse_t: Ng,
       strMethod: `ExecuteSteamURL`,
     },
     "InitFrameSystem#1": {
-      msgClassRequest_t: jg,
-      msgClassResponse_t: Mg,
+      msgClassRequest_t: Pg,
+      msgClassResponse_t: Fg,
       strMethod: `InitFrameSystem`,
     },
     "UpdateFrameUIs#1": {
-      msgClassRequest_t: Ng,
-      msgClassResponse_t: Pg,
+      msgClassRequest_t: Ig,
+      msgClassResponse_t: Lg,
       strMethod: `UpdateFrameUIs`,
     },
     "GetAppIcon#1": {
-      msgClassRequest_t: Ig,
-      msgClassResponse_t: Lg,
+      msgClassRequest_t: zg,
+      msgClassResponse_t: Bg,
       strMethod: `GetAppIcon`,
     },
     "RequestAppQuit#1": {
-      msgClassRequest_t: Rg,
-      msgClassResponse_t: zg,
+      msgClassRequest_t: Vg,
+      msgClassResponse_t: Hg,
       strMethod: `RequestAppQuit`,
     },
     "NavigateInstance#1": {
-      msgClassRequest_t: Bg,
-      msgClassResponse_t: Vg,
+      msgClassRequest_t: Ug,
+      msgClassResponse_t: Wg,
       strMethod: `NavigateInstance`,
     },
     "ShowPowerMenu#1": {
-      msgClassRequest_t: Hg,
-      msgClassResponse_t: Ug,
+      msgClassRequest_t: Gg,
+      msgClassResponse_t: Kg,
       strMethod: `ShowPowerMenu`,
     },
     "SetAppVRInputPreference#1": {
-      msgClassRequest_t: Wg,
-      msgClassResponse_t: Gg,
+      msgClassRequest_t: qg,
+      msgClassResponse_t: Jg,
       strMethod: `SetAppVRInputPreference`,
     },
   },
-  Jg = 2 ** 32 - 1;
-function Yg(e) {
+  Zg = 2 ** 32 - 1;
+function Qg(e) {
   try {
     return hg.deserializeBinary(e).toObject();
   } catch (e) {
@@ -50707,14 +50707,14 @@ function Yg(e) {
     return;
   }
 }
-function Xg(e) {
+function $g(e) {
   try {
     return { result: e() };
   } catch (e) {
     return { error: e };
   }
 }
-var Zg = (function (e) {
+var e_ = (function (e) {
     return (
       (e[(e.Success = 0)] = `Success`),
       (e[(e.HeaderSerializationFailure = 1)] = `HeaderSerializationFailure`),
@@ -50723,7 +50723,7 @@ var Zg = (function (e) {
       e
     );
   })({}),
-  Qg = class extends Error {
+  t_ = class extends Error {
     info;
     messageID;
     constructor(e, t) {
@@ -50744,8 +50744,8 @@ var Zg = (function (e) {
         (this.messageID = e));
     }
   },
-  $g = { nMaxTimeoutRetries: 0, nTimeoutMS: 2e3, nRetryDelayMS: 1e3 };
-function e_(e = {}) {
+  n_ = { nMaxTimeoutRetries: 0, nTimeoutMS: 2e3, nRetryDelayMS: 1e3 };
+function r_(e = {}) {
   return !(
     (e.nMaxTimeoutRetries != null &&
       e.nMaxTimeoutRetries != `infinite` &&
@@ -50756,15 +50756,15 @@ function e_(e = {}) {
       (e.nRetryDelayMS <= 0 || Number.isNaN(e.nRetryDelayMS)))
   );
 }
-function t_(e) {
+function i_(e) {
   return (
     e.message_id != null && e.name != null && e.response_to_message_id == null
   );
 }
-function n_(e) {
+function a_(e) {
   return e.message_id != null && e.response_to_message_id != null;
 }
-var r_ = class {
+var o_ = class {
     m_mapRequestHandlers;
     m_Endpoint;
     m_mapMethods = new Map();
@@ -50817,10 +50817,10 @@ var r_ = class {
           is_error_response: !0,
         },
         a = this.m_Endpoint.SendVRGamepadUIMessage(i, r);
-      a != Zg.Success &&
+      a != e_.Success &&
         this.Log.Error(
           `Failed to send VRGamepadUI Message Error Response:`,
-          Zg[a],
+          e_[a],
           { requestHeader: e, responseHeader: i },
         );
     }
@@ -50849,7 +50849,7 @@ var r_ = class {
           );
         return;
       }
-      let i = Xg(() => n.msgClassRequest_t.deserializeBinary(t).toObject());
+      let i = $g(() => n.msgClassRequest_t.deserializeBinary(t).toObject());
       if (`error` in i) {
         this.SendErrorResponse(e, 7, i.error);
         return;
@@ -50874,7 +50874,7 @@ var r_ = class {
             header: e,
             payload: JSON.parse(JSON.stringify(a)),
           }));
-      let o = Xg(() => r(a));
+      let o = $g(() => r(a));
       `error` in o
         ? this.SendErrorResponse(e, 2, o.error)
         : (o.result instanceof Promise
@@ -50883,7 +50883,7 @@ var r_ = class {
           ).then(
             (t) => {
               let r = t ?? {},
-                i = Xg(() => n.msgClassResponse_t.fromObject(r));
+                i = $g(() => n.msgClassResponse_t.fromObject(r));
               if (`error` in i) {
                 this.SendErrorResponse(e, 6, i.error);
                 return;
@@ -50893,7 +50893,7 @@ var r_ = class {
                   response_to_message_id: e.message_id,
                 },
                 o = this.m_Endpoint.SendVRGamepadUIMessage(a, i.result);
-              if (o == Zg.Success)
+              if (o == e_.Success)
                 this.Log.IsDebugEnabled() &&
                   this.Log.Debug(`Sent response:`, e.name, {
                     header: a,
@@ -50901,14 +50901,14 @@ var r_ = class {
                   });
               else {
                 switch (o) {
-                  case Zg.HeaderSerializationFailure:
-                  case Zg.PayloadSerializationFailure:
-                    this.SendErrorResponse(e, 6, `Response ` + Zg[o]);
+                  case e_.HeaderSerializationFailure:
+                  case e_.PayloadSerializationFailure:
+                    this.SendErrorResponse(e, 6, `Response ` + e_[o]);
                     break;
                   default:
                     this.Log.Error(
                       `Failed to send VRGamepadUI Message Response:`,
-                      Zg[o],
+                      e_[o],
                       { requestHeader: e, responseHeader: a },
                     );
                 }
@@ -50921,7 +50921,7 @@ var r_ = class {
           );
     }
   },
-  i_ = (function (e) {
+  s_ = (function (e) {
     return (
       (e[(e.NotYetSent = 0)] = `NotYetSent`),
       (e[(e.InFlight = 1)] = `InFlight`),
@@ -50929,8 +50929,8 @@ var r_ = class {
       (e[(e.Finished = 3)] = `Finished`),
       e
     );
-  })(i_ || {}),
-  a_ = class {
+  })(s_ || {}),
+  c_ = class {
     m_Endpoint;
     m_mapPendingRequests = new Map();
     m_mapMessageIDsCancelledAfterSend = new Map();
@@ -50964,10 +50964,10 @@ var r_ = class {
         e.is_error_response)
       ) {
         let r,
-          i = Xg(() => gg.deserializeBinary(t).toObject());
+          i = $g(() => gg.deserializeBinary(t).toObject());
         ((r =
           `error` in i
-            ? new Qg(n.header.message_id, {
+            ? new t_(n.header.message_id, {
                 was_transmitted: n.bTransmitted,
                 error_code: 7,
                 origin: 1,
@@ -50975,7 +50975,7 @@ var r_ = class {
                   `Received a VRGamepadUI Message error response, but couldn't deserialize it. Response header: ` +
                   JSON.stringify(e),
               })
-            : new Qg(n.header.message_id, {
+            : new t_(n.header.message_id, {
                 ...i.result,
                 was_transmitted: !0,
                 origin: 2,
@@ -50987,7 +50987,7 @@ var r_ = class {
           n.fnReject(r));
         return;
       }
-      let r = Xg(() =>
+      let r = $g(() =>
         n.msgExpectedResponseClass_t.deserializeBinary(t).toObject(),
       );
       `error` in r
@@ -51008,7 +51008,7 @@ var r_ = class {
       Error.captureStackTrace(a);
       let o = new Promise((o, s) => {
         let c = (e) => {
-            ((i.eState = i_.Finished),
+            ((i.eState = s_.Finished),
               (i.bReceivedResponse = !0),
               this.DeletePendingRequest(i.header.message_id));
             try {
@@ -51021,14 +51021,14 @@ var r_ = class {
             }
           },
           l = (e) => {
-            (e instanceof Qg ||
-              (e = new Qg(i.header.message_id, {
+            (e instanceof t_ ||
+              (e = new t_(i.header.message_id, {
                 was_transmitted: i.bTransmitted,
                 error_description: `VRGamepadUIMessage PendingRequest object resolved with an error type other than VRGamepadUI_Message_Error`,
                 error_code: 2,
                 origin: 1,
               })),
-              (i.eState = i_.Finished),
+              (i.eState = s_.Finished),
               (i.bReceivedResponse = !0),
               this.DeletePendingRequest(i.header.message_id));
             let t = e?.stack ?? `Error`,
@@ -51059,12 +51059,12 @@ var r_ = class {
             message_id: this.m_Endpoint.CreateVRGamepadUIMessageId(),
           },
           payload: t,
-          opts: { ...$g, ...r },
+          opts: { ...n_, ...r },
           msgExpectedResponseClass_t: n,
           fnResolve: c,
           fnReject: l,
           stack: a.stack,
-          eState: i_.NotYetSent,
+          eState: s_.NotYetSent,
           eErrorOnLastAttempt: void 0,
           bCanceled: !1,
           bTransmitted: !1,
@@ -51079,7 +51079,7 @@ var r_ = class {
         cancel: () => this.CancelRequest(i),
         BTransmitted: () => i.bTransmitted,
         BCancelled: () => i.bCanceled,
-        BFinished: () => i.eState == i_.Finished,
+        BFinished: () => i.eState == s_.Finished,
         then: o.then.bind(o),
         catch: o.catch.bind(o),
         finally: o.finally.bind(o),
@@ -51087,9 +51087,9 @@ var r_ = class {
       };
     }
     AttemptToSendRequestMessage(e) {
-      if ((e.nAttemptsMade++, !e_(e.opts))) {
+      if ((e.nAttemptsMade++, !r_(e.opts))) {
         e.fnReject(
-          new Qg(e.header.message_id, {
+          new t_(e.header.message_id, {
             was_transmitted: e.bTransmitted,
             error_code: 0,
             error_description: `Invalid request options.`,
@@ -51103,13 +51103,13 @@ var r_ = class {
         return;
       }
       let t = this.m_Endpoint.SendVRGamepadUIMessage(e.header, e.payload);
-      t == Zg.Success
+      t == e_.Success
         ? (this.Log.IsDebugEnabled() &&
             this.Log.Debug(`Sent request:`, e.header.name, {
               header: e.header,
               payload: JSON.parse(JSON.stringify(e.payload.toObject())),
             }),
-          (e.eState = i_.InFlight),
+          (e.eState = s_.InFlight),
           (e.bTransmitted = !0),
           window.clearTimeout(e.nTimeoutHandle),
           e.opts.nTimeoutMS > 0 &&
@@ -51120,7 +51120,7 @@ var r_ = class {
         : this.ScheduleRequestMessageRetryOrFail(e, {
             error_code: 0,
             origin: 1,
-            error_description: `Request ` + Zg[t],
+            error_description: `Request ` + e_[t],
           });
     }
     ScheduleRequestMessageRetryOrFail(e, t) {
@@ -51143,7 +51143,7 @@ var r_ = class {
         });
       }
       n
-        ? ((e.eState = i_.WaitingToRetry),
+        ? ((e.eState = s_.WaitingToRetry),
           (e.eErrorOnLastAttempt = t.error_code ?? 0),
           window.clearTimeout(e.nTimeoutHandle),
           (e.nTimeoutHandle = window.setTimeout(
@@ -51151,7 +51151,7 @@ var r_ = class {
             e.opts.nRetryDelayMS,
           )))
         : e.fnReject(
-            new Qg(e.header.message_id, {
+            new t_(e.header.message_id, {
               ...t,
               was_transmitted: e.bTransmitted,
             }),
@@ -51161,7 +51161,7 @@ var r_ = class {
       if (e) {
         let e = !1;
         for (let t of this.m_mapPendingRequests.values())
-          t.eState == i_.WaitingToRetry &&
+          t.eState == s_.WaitingToRetry &&
             t.eErrorOnLastAttempt == 4 &&
             (!e &&
               this.Log.IsDebugEnabled() &&
@@ -51187,14 +51187,14 @@ var r_ = class {
             e.header.name,
           ),
         (e.bCanceled = !0),
-        (e.eState = i_.Finished),
+        (e.eState = s_.Finished),
         window.clearTimeout(e.nTimeoutHandle),
         this.DeletePendingRequest(e.header.message_id),
         e.bReceivedResponse
           ? 1
           : e.bTransmitted
             ? (e?.fnReject(
-                new Qg(e.header.message_id, {
+                new t_(e.header.message_id, {
                   was_transmitted: !0,
                   error_code: t,
                   origin: 0,
@@ -51202,7 +51202,7 @@ var r_ = class {
               ),
               0)
             : (e?.fnReject(
-                new Qg(e.header.message_id, {
+                new t_(e.header.message_id, {
                   was_transmitted: !1,
                   error_code: t,
                   origin: 1,
@@ -51227,12 +51227,12 @@ var r_ = class {
         this.m_mapPendingRequests.delete(e));
     }
   },
-  o_ = new Go(`VRGamepadUIMessages`),
-  s_ = new (class {
-    m_Steam_Provider = new r_(this, qg);
-    m_SteamVR_Client = new a_(this);
-    m_SteamVR_ClientMethods = new Kg(this.m_SteamVR_Client);
-    m_unNextVRGamepadUIMessageId = Math.floor((Math.random() * Jg) / 1e6) * 1e6;
+  l_ = new Go(`VRGamepadUIMessages`),
+  u_ = new (class {
+    m_Steam_Provider = new o_(this, Xg);
+    m_SteamVR_Client = new c_(this);
+    m_SteamVR_ClientMethods = new Yg(this.m_SteamVR_Client);
+    m_unNextVRGamepadUIMessageId = Math.floor((Math.random() * Zg) / 1e6) * 1e6;
     get Steam() {
       return this.m_Steam_Provider;
     }
@@ -51240,23 +51240,23 @@ var r_ = class {
       return this.m_SteamVR_ClientMethods;
     }
     get Log() {
-      return o_;
+      return l_;
     }
     async Init() {
       (mg.RegisterOnMsg(33, fg, (e) => {
-        let t = Yg(e.header());
+        let t = Qg(e.header());
         t &&
-          (t_(t)
+          (i_(t)
             ? this.m_Steam_Provider.HandleVRGamepadUIMessageRequest(
                 t,
                 e.payload(),
               )
-            : n_(t)
+            : a_(t)
               ? this.m_SteamVR_Client.HandleVRGamepadUIMessageResponse(
                   t,
                   e.payload(),
                 )
-              : o_.Error(
+              : l_.Error(
                   `Received message from SteamVR that's neither a request nor response. Header:`,
                   JSON.stringify(t),
                 ));
@@ -51273,7 +51273,7 @@ var r_ = class {
     }
     CreateVRGamepadUIMessageId() {
       return (
-        (this.m_unNextVRGamepadUIMessageId %= Jg - 1),
+        (this.m_unNextVRGamepadUIMessageId %= Zg - 1),
         this.m_unNextVRGamepadUIMessageId++
       );
     }
@@ -51282,26 +51282,26 @@ var r_ = class {
       try {
         n = hg.fromObject(e).serializeBinary();
       } catch {
-        return Zg.HeaderSerializationFailure;
+        return e_.HeaderSerializationFailure;
       }
       let r;
       try {
         r = t.serializeBinary();
       } catch {
-        return Zg.PayloadSerializationFailure;
+        return e_.PayloadSerializationFailure;
       }
       let i = new fg();
       return (
         i.set_header(n),
         i.set_payload(r),
-        mg.BSendMsg(33, i) ? Zg.Success : Zg.SendFailure
+        mg.BSendMsg(33, i) ? e_.Success : e_.SendFailure
       );
     }
     IsConnected() {
       return mg.IsConnected();
     }
   })(),
-  c_ = class e extends G.Message {
+  d_ = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(), G.Message.initialize(this, e, 0, -1, void 0, null));
@@ -51336,7 +51336,7 @@ var r_ = class {
       return `CSteamVR_VoiceChat_Ready_Notification`;
     }
   },
-  l_ = class e extends G.Message {
+  f_ = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(), G.Message.initialize(this, e, 0, -1, void 0, null));
@@ -51371,7 +51371,7 @@ var r_ = class {
       return `CSteamVR_VoiceChat_Active_Notification`;
     }
   },
-  u_ = class e extends G.Message {
+  eoe = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(), G.Message.initialize(this, e, 0, -1, void 0, null));
@@ -51406,7 +51406,7 @@ var r_ = class {
       return `CSteamVR_VoiceChat_Inactive_Notification`;
     }
   },
-  d_ = class e extends G.Message {
+  toe = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -51470,7 +51470,7 @@ var r_ = class {
       return `CSteamVR_VoiceChat_InitiateRoomChat_Request`;
     }
   },
-  roe = class e extends G.Message {
+  noe = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(), G.Message.initialize(this, e, 0, -1, void 0, null));
@@ -51505,7 +51505,7 @@ var r_ = class {
       return `CSteamVR_VoiceChat_InitiateRoomChat_Response`;
     }
   },
-  ioe = class e extends G.Message {
+  roe = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -51569,7 +51569,7 @@ var r_ = class {
       return `CSteamVR_VoiceChat_ExitRoomChat_Request`;
     }
   },
-  aoe = class e extends G.Message {
+  ioe = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(), G.Message.initialize(this, e, 0, -1, void 0, null));
@@ -51604,7 +51604,7 @@ var r_ = class {
       return `CSteamVR_VoiceChat_ExitRoomChat_Response`;
     }
   },
-  ooe = class e extends G.Message {
+  aoe = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -51672,7 +51672,7 @@ var r_ = class {
       return `CSteamVR_VoiceChat_NewGroupChatMsgAdded_Notification`;
     }
   },
-  soe = class e extends G.Message {
+  ooe = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -51727,7 +51727,7 @@ var r_ = class {
       return `CSteamVR_VoiceChat_SendGroupChatMessage_Request`;
     }
   },
-  coe = class e extends G.Message {
+  soe = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(), G.Message.initialize(this, e, 0, -1, void 0, null));
@@ -51762,7 +51762,7 @@ var r_ = class {
       return `CSteamVR_VoiceChat_SendGroupChatMessage_Response`;
     }
   },
-  loe = class e extends G.Message {
+  coe = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -51822,7 +51822,7 @@ var r_ = class {
       return `CSteamVR_VoiceChat_GetAvatarUrl_Request`;
     }
   },
-  uoe = class e extends G.Message {
+  loe = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -51877,7 +51877,7 @@ var r_ = class {
       return `CSteamVR_VoiceChat_GetAvatarUrl_Response`;
     }
   },
-  doe = class e extends G.Message {
+  uoe = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -51933,7 +51933,7 @@ var r_ = class {
       return `CSteamVR_VoiceChat_ConfigureVideo_Request`;
     }
   },
-  foe = class e extends G.Message {
+  doe = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(), G.Message.initialize(this, e, 0, -1, void 0, null));
@@ -51968,7 +51968,7 @@ var r_ = class {
       return `CSteamVR_VoiceChat_ConfigureVideo_Response`;
     }
   },
-  poe = class e extends G.Message {
+  foe = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -52032,7 +52032,7 @@ var r_ = class {
       return `CSteamVR_VoiceChat_SetDefaultSession_Notification`;
     }
   },
-  moe = class e extends G.Message {
+  poe = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -52089,7 +52089,7 @@ var r_ = class {
       return `CSteamVR_VoiceChat_PerUserGainValue_Notification`;
     }
   },
-  hoe = class e extends G.Message {
+  moe = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -52146,7 +52146,7 @@ var r_ = class {
       return `CSteamVR_VoiceChat_PerUserVoiceStatus_Notification`;
     }
   },
-  goe = class e extends G.Message {
+  hoe = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -52202,7 +52202,7 @@ var r_ = class {
       return `CSteamVR_VoiceChat_SetPerUserMuting_Request`;
     }
   },
-  _oe = class e extends G.Message {
+  goe = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(), G.Message.initialize(this, e, 0, -1, void 0, null));
@@ -52237,7 +52237,7 @@ var r_ = class {
       return `CSteamVR_VoiceChat_SetPerUserMuting_Response`;
     }
   },
-  voe = class e extends G.Message {
+  _oe = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -52293,7 +52293,7 @@ var r_ = class {
       return `CSteamVR_VoiceChat_SetPerUserVideo_Request`;
     }
   },
-  yoe = class e extends G.Message {
+  voe = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(), G.Message.initialize(this, e, 0, -1, void 0, null));
@@ -52328,7 +52328,7 @@ var r_ = class {
       return `CSteamVR_VoiceChat_SetPerUserVideo_Response`;
     }
   },
-  boe = class e extends G.Message {
+  yoe = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -52381,7 +52381,7 @@ var r_ = class {
       return `CSteamVR_VoiceChat_GroupName_Notification`;
     }
   },
-  f_ = class {
+  p_ = class {
     m_Supplier;
     m_Disposers = [];
     m_Session;
@@ -52407,7 +52407,7 @@ var r_ = class {
     }
     SendGroupName(e) {
       this.Log.Debug(`Group: `, e);
-      let t = new boe();
+      let t = new yoe();
       (t.set_name(e), mg.BSendMsg(32, t));
     }
     RegisterForNewChatMessages() {
@@ -52453,14 +52453,14 @@ var r_ = class {
       (this.SetSession({ groupID: n, roomID: r }),
         this.Log.Debug(`OnInitiateRoomChat: `, this.m_Session),
         this.m_Supplier?.InitiateRoomChat(n, r));
-      let i = new roe();
+      let i = new noe();
       mg.BSendMsg(11, i, t);
     }
     OnExitRoomChat(e, t) {
       (this.Log.Debug(`OnExitRoomChat: `, this),
         this.m_Session &&
           (this.SetSession(void 0), this.m_Supplier?.OnUserEndVoiceChat()));
-      let n = new aoe();
+      let n = new ioe();
       mg.BSendMsg(13, n, t);
     }
     OnChatGroupAdded(e) {
@@ -52481,16 +52481,16 @@ var r_ = class {
           (this.m_ChatGroupAddedHandle = J.ChatStore.RegisterForGroupAdded(
             this.OnChatGroupAdded,
           )));
-        let e = new l_();
+        let e = new f_();
         mg.BSendMsg(21, e);
       } else {
-        let e = new u_();
+        let e = new eoe();
         mg.BSendMsg(22, e);
       }
     }
     OnNewChatMsgAdded(e, t, n, r, i, a) {
       this.Log.Debug(`OnNewChatMsgAdded: `, e, t, n, r, i, a);
-      let o = new ooe();
+      let o = new aoe();
       (o.set_chat_group_id(e),
         o.set_chat_room_id(t),
         o.set_sender_accountid(n),
@@ -52514,7 +52514,7 @@ var r_ = class {
           case 2:
             i = Hn(r.m_strAvatarHash, `full`, `web`);
         }
-      let a = new uoe();
+      let a = new loe();
       (a.set_profile_avatar_url(i), mg.BSendMsg(17, a, t));
     }
     async OnSendGroupChatMessage(e, t) {
@@ -52529,28 +52529,28 @@ var r_ = class {
           }
         }
       }
-      let n = new coe();
+      let n = new soe();
       mg.BSendMsg(20, n, t);
     }
     async OnConfigureVideo(e, t) {
       this.m_Supplier?.ConfigureVideo(e.send(), e.receive());
-      let n = new foe();
+      let n = new doe();
       mg.BSendMsg(24, n, t);
     }
     OnSetPerUserMuting(e, t) {
       this.m_Supplier?.SetPerUserMuting(e.accountid(), e.muted());
-      let n = new _oe();
+      let n = new goe();
       mg.BSendMsg(31, n, t);
     }
     OnSetPerUserVideo(e, t) {
       this.m_Supplier?.SetReceivingVideo(e.accountid(), e.receive());
-      let n = new yoe();
+      let n = new voe();
       mg.BSendMsg(39, n, t);
     }
     OnSetSpatialAudioListener(e) {}
     OnSetSpatialAudioSource(e) {}
     OnAddPerUserGainLevel(e, t) {
-      let n = new moe();
+      let n = new poe();
       (n.set_accountid(e),
         n.set_muted(t.muted),
         n.set_gain(t.gain),
@@ -52573,7 +52573,7 @@ var r_ = class {
         ));
     }
     OnAddPerUserVoiceStatus(e, t) {
-      let n = new hoe();
+      let n = new moe();
       (n.set_accountid(e),
         n.set_mic_muted_locally(t.mic_muted_locally),
         n.set_output_muted_locally(t.output_muted_locally),
@@ -52597,7 +52597,7 @@ var r_ = class {
     }
     OnAddRemoteVideoStream(e, t) {
       mg.IsConnected() &&
-        s_.SteamVR.RemoteVideoStream({
+        u_.SteamVR.RemoteVideoStream({
           source_accountid: e,
           video_uniqueid: t,
         });
@@ -52633,30 +52633,30 @@ var r_ = class {
               mg.RegisterOnDisconnect(this.OnDisconnect),
             ),
             this.m_SteamVRMsgHandlers.push(
-              mg.RegisterOnMsg(10, d_, this.OnInitiateRoomChat),
+              mg.RegisterOnMsg(10, toe, this.OnInitiateRoomChat),
             ),
             this.m_SteamVRMsgHandlers.push(
-              mg.RegisterOnMsg(12, ioe, this.OnExitRoomChat),
+              mg.RegisterOnMsg(12, roe, this.OnExitRoomChat),
             ),
             this.m_SteamVRMsgHandlers.push(
-              mg.RegisterOnMsg(16, loe, this.OnGetAvatarUrlForVR),
+              mg.RegisterOnMsg(16, coe, this.OnGetAvatarUrlForVR),
             ),
             this.m_SteamVRMsgHandlers.push(
-              mg.RegisterOnMsg(19, soe, this.OnSendGroupChatMessage),
+              mg.RegisterOnMsg(19, ooe, this.OnSendGroupChatMessage),
             ),
             this.m_SteamVRMsgHandlers.push(
-              mg.RegisterOnMsg(23, doe, this.OnConfigureVideo),
+              mg.RegisterOnMsg(23, uoe, this.OnConfigureVideo),
             ),
             this.m_SteamVRMsgHandlers.push(
-              mg.RegisterOnMsg(30, goe, this.OnSetPerUserMuting),
+              mg.RegisterOnMsg(30, hoe, this.OnSetPerUserMuting),
             ),
             this.m_SteamVRMsgHandlers.push(
-              mg.RegisterOnMsg(38, voe, this.OnSetPerUserVideo),
+              mg.RegisterOnMsg(38, _oe, this.OnSetPerUserVideo),
             ),
             mg.WaitUntilConnected().then(this.SendReadyNotification))));
     }
     SendReadyNotification() {
-      this.m_Supplier && mg.BSendMsg(37, new c_());
+      this.m_Supplier && mg.BSendMsg(37, new d_());
     }
     get session() {
       return this.m_Session;
@@ -52672,28 +52672,28 @@ var r_ = class {
       )
         return;
       this.SetSession(e);
-      let t = new poe();
+      let t = new foe();
       (t.set_chat_group_id(e.groupID),
         t.set_chat_room_id(e.roomID),
         mg.BSendMsg(25, t));
     }
   };
-(w([C], f_.prototype, `OnDisconnect`, null),
-  w([C], f_.prototype, `OnInitiateRoomChat`, null),
-  w([C], f_.prototype, `OnExitRoomChat`, null),
-  w([C], f_.prototype, `OnChatGroupAdded`, null),
-  w([C], f_.prototype, `OnVoiceChatActiveStateChanged`, null),
-  w([C], f_.prototype, `OnNewChatMsgAdded`, null),
-  w([C], f_.prototype, `OnGetAvatarUrlForVR`, null),
-  w([C], f_.prototype, `OnSendGroupChatMessage`, null),
-  w([C], f_.prototype, `OnConfigureVideo`, null),
-  w([C], f_.prototype, `OnSetPerUserMuting`, null),
-  w([C], f_.prototype, `OnSetPerUserVideo`, null),
-  w([S.bound], f_.prototype, `OnSetSpatialAudioListener`, null),
-  w([S.bound], f_.prototype, `OnSetSpatialAudioSource`, null),
-  w([C], f_.prototype, `SendReadyNotification`, null));
-var p_ = new f_(),
-  xoe = class e extends G.Message {
+(w([C], p_.prototype, `OnDisconnect`, null),
+  w([C], p_.prototype, `OnInitiateRoomChat`, null),
+  w([C], p_.prototype, `OnExitRoomChat`, null),
+  w([C], p_.prototype, `OnChatGroupAdded`, null),
+  w([C], p_.prototype, `OnVoiceChatActiveStateChanged`, null),
+  w([C], p_.prototype, `OnNewChatMsgAdded`, null),
+  w([C], p_.prototype, `OnGetAvatarUrlForVR`, null),
+  w([C], p_.prototype, `OnSendGroupChatMessage`, null),
+  w([C], p_.prototype, `OnConfigureVideo`, null),
+  w([C], p_.prototype, `OnSetPerUserMuting`, null),
+  w([C], p_.prototype, `OnSetPerUserVideo`, null),
+  w([S.bound], p_.prototype, `OnSetSpatialAudioListener`, null),
+  w([S.bound], p_.prototype, `OnSetSpatialAudioSource`, null),
+  w([C], p_.prototype, `SendReadyNotification`, null));
+var m_ = new p_(),
+  boe = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(), G.Message.initialize(this, e, 0, -1, void 0, null));
@@ -52728,7 +52728,7 @@ var p_ = new f_(),
       return `CSteamVR_WebRTC_Active_Notification`;
     }
   },
-  Soe = class e extends G.Message {
+  xoe = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(), G.Message.initialize(this, e, 0, -1, void 0, null));
@@ -52763,7 +52763,7 @@ var p_ = new f_(),
       return `CSteamVR_WebRTC_Inactive_Notification`;
     }
   },
-  Coe = class e extends G.Message {
+  Soe = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -52821,7 +52821,7 @@ var p_ = new f_(),
       return `CSteamVR_WebRTC_CreateDataChannel_Request`;
     }
   },
-  woe = class e extends G.Message {
+  Coe = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -52874,7 +52874,7 @@ var p_ = new f_(),
       return `CSteamVR_WebRTC_CreateDataChannel_Response`;
     }
   },
-  Toe = class e extends G.Message {
+  woe = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -52927,7 +52927,7 @@ var p_ = new f_(),
       return `CSteamVR_WebRTC_CloseDataChannel_Request`;
     }
   },
-  Eoe = class e extends G.Message {
+  Toe = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(), G.Message.initialize(this, e, 0, -1, void 0, null));
@@ -52962,7 +52962,7 @@ var p_ = new f_(),
       return `CSteamVR_WebRTC_CloseDataChannel_Response`;
     }
   },
-  Doe = class e extends G.Message {
+  Eoe = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -53023,7 +53023,7 @@ var p_ = new f_(),
       return `CSteamVR_WebRTC_OnDataChannel_Notification`;
     }
   },
-  Ooe = class e extends G.Message {
+  Doe = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -53076,7 +53076,7 @@ var p_ = new f_(),
       return `CSteamVR_WebRTC_DataChannel_Open_Notification`;
     }
   },
-  m_ = class e extends G.Message {
+  h_ = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -53129,7 +53129,7 @@ var p_ = new f_(),
       return `CSteamVR_WebRTC_DataChannel_Close_Notification`;
     }
   },
-  h_ = class e extends G.Message {
+  g_ = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -53185,7 +53185,7 @@ var p_ = new f_(),
       return `CSteamVR_WebRTC_DataChannel_Error_Notification`;
     }
   },
-  g_ = class e extends G.Message {
+  __ = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -53241,7 +53241,7 @@ var p_ = new f_(),
       return `CSteamVR_WebRTC_DataChannel_Message_Notification`;
     }
   },
-  __ = class {
+  v_ = class {
     m_Supplier;
     m_Disposer;
     m_PeerConnection;
@@ -53284,7 +53284,7 @@ var p_ = new f_(),
           this.m_mapChannelStats.clear()));
     }
     BSendData(e, t) {
-      let n = new g_();
+      let n = new __();
       return (n.set_channel_id(e), n.set_data(t), mg.BSendMsg(9, n));
     }
     SetupChannel(e, t, n) {
@@ -53295,7 +53295,7 @@ var p_ = new f_(),
         (e.binaryType = `arraybuffer`),
         (e.onmessage = (e) => {
           if (typeof e.data == `string`) {
-            let n = new h_();
+            let n = new g_();
             (n.set_channel_id(t), n.set_reason(e.data), mg.BSendMsg(8, n));
             return;
           }
@@ -53319,7 +53319,7 @@ var p_ = new f_(),
       a == -1
         ? (i = n.label)
         : ((i = n.label.slice(0, a)), (r = n.label.slice(a)));
-      let o = new Doe();
+      let o = new Eoe();
       (o.set_channel_id(t),
         o.set_label(i),
         o.set_source_steamid(W.InitFromString(r).ConvertTo64BitString()),
@@ -53353,7 +53353,7 @@ var p_ = new f_(),
       this.m_DataChannels = this.m_DataChannels.filter(
         (e) => e.id !== n || (e.channel?.close(), !1),
       );
-      let r = new Eoe();
+      let r = new Toe();
       mg.BSendMsg(4, r, t);
     }
     OnCreateDataChannel(e, t) {
@@ -53371,20 +53371,20 @@ var p_ = new f_(),
           (this.m_Supplier.BSupportsDataChannels()
             ? this.CreateDataChannel(n)
             : this.m_Supplier.RenegotiateSDP()));
-      let r = new woe();
+      let r = new Coe();
       (r.set_channel_id(n.id), mg.BSendMsg(2, r, t));
     }
     OnDataChannelOpen(e, t) {
       (this.Log.Debug(`OnDataChannelOpen[${t}]${e?.label}`),
         this.m_OpenChannels.set(t, e),
-        (this.m_DataChannelCloseHandle ||= mg.RegisterOnMsg(7, m_, () => {})));
-      let n = new Ooe();
+        (this.m_DataChannelCloseHandle ||= mg.RegisterOnMsg(7, h_, () => {})));
+      let n = new Doe();
       (n.set_channel_id(t), mg.BSendMsg(6, n));
     }
     OnDataChannelClose(e, t) {
       (this.Log.Debug(`OnDataChannelClose[${t}]${e?.label}`),
         this.m_OpenChannels.delete(t));
-      let n = new m_();
+      let n = new h_();
       (n.set_channel_id(t),
         mg.BSendMsg(7, n),
         this.m_OpenChannels.size == 0 &&
@@ -53402,7 +53402,7 @@ var p_ = new f_(),
           (e.receivedAlert ? `, receivedAlert: ${e.receivedAlert}` : ``) +
           (e.sentAlert ? `, sentAlert: ${e.sentAlert}` : ``) +
           ` }`,
-        i = new h_();
+        i = new g_();
       (i.set_channel_id(n), i.set_reason(r), mg.BSendMsg(8, i));
     }
     OnDisconnect() {
@@ -53455,23 +53455,23 @@ var p_ = new f_(),
             )),
             (this.m_CloseDataChannelHandle = mg.RegisterOnMsg(
               3,
-              Toe,
+              woe,
               this.OnCloseDataChannel,
             )),
             (this.m_CreateDataChannelHandle = mg.RegisterOnMsg(
               1,
-              Coe,
+              Soe,
               this.OnCreateDataChannel,
             )),
             (this.m_DataChannelMessageHandle = mg.RegisterOnMsg(
               9,
-              g_,
+              __,
               this.OnDataChannelMessage,
             )));
-          let t = new xoe();
+          let t = new boe();
           mg.BSendMsg(14, t);
         } else {
-          let e = new Soe();
+          let e = new xoe();
           (mg.BSendMsg(15, e),
             this.SetPeerConnection(void 0),
             (this.m_DataChannels.length = 0),
@@ -53485,17 +53485,17 @@ var p_ = new f_(),
       return this.m_DataChannels.length > 0;
     }
   };
-(w([S.bound], __.prototype, `ProcessStatsReport`, null),
-  w([S.bound], __.prototype, `OnDataChannel`, null),
-  w([S.bound], __.prototype, `OnDataChannelMessage`, null),
-  w([S.bound], __.prototype, `OnCloseDataChannel`, null),
-  w([S.bound], __.prototype, `OnCreateDataChannel`, null),
-  w([S.bound], __.prototype, `OnDataChannelOpen`, null),
-  w([S.bound], __.prototype, `OnDataChannelClose`, null),
-  w([S.bound], __.prototype, `OnDataChannelError`, null),
-  w([S.bound], __.prototype, `OnDisconnect`, null));
-var v_ = new __(),
-  y_ = class e extends G.Message {
+(w([S.bound], v_.prototype, `ProcessStatsReport`, null),
+  w([S.bound], v_.prototype, `OnDataChannel`, null),
+  w([S.bound], v_.prototype, `OnDataChannelMessage`, null),
+  w([S.bound], v_.prototype, `OnCloseDataChannel`, null),
+  w([S.bound], v_.prototype, `OnCreateDataChannel`, null),
+  w([S.bound], v_.prototype, `OnDataChannelOpen`, null),
+  w([S.bound], v_.prototype, `OnDataChannelClose`, null),
+  w([S.bound], v_.prototype, `OnDataChannelError`, null),
+  w([S.bound], v_.prototype, `OnDisconnect`, null));
+var y_ = new v_(),
+  b_ = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -53554,7 +53554,7 @@ var v_ = new __(),
       return `CVoiceChat_RequestOneOnOneChat_Request`;
     }
   },
-  koe = class e extends G.Message {
+  Ooe = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -53613,7 +53613,7 @@ var v_ = new __(),
       return `CVoiceChat_RequestOneOnOneChat_Response`;
     }
   },
-  Aoe = class e extends G.Message {
+  koe = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -53677,7 +53677,7 @@ var v_ = new __(),
       return `CVoiceChat_OneOnOneChatRequested_Notification`;
     }
   },
-  b_ = class e extends G.Message {
+  x_ = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -53742,7 +53742,7 @@ var v_ = new __(),
       return `CVoiceChat_AnswerOneOnOneChat_Request`;
     }
   },
-  joe = class e extends G.Message {
+  Aoe = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(), G.Message.initialize(this, e, 0, -1, void 0, null));
@@ -53777,7 +53777,7 @@ var v_ = new __(),
       return `CVoiceChat_AnswerOneOnOneChat_Response`;
     }
   },
-  Moe = class e extends G.Message {
+  joe = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -53842,7 +53842,7 @@ var v_ = new __(),
       return `CVoiceChat_OneOnOneChatRequestResponse_Notification`;
     }
   },
-  x_ = class e extends G.Message {
+  S_ = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -53901,7 +53901,7 @@ var v_ = new __(),
       return `CVoiceChat_EndOneOnOneChat_Request`;
     }
   },
-  Noe = class e extends G.Message {
+  Moe = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(), G.Message.initialize(this, e, 0, -1, void 0, null));
@@ -53936,7 +53936,7 @@ var v_ = new __(),
       return `CVoiceChat_EndOneOnOneChat_Response`;
     }
   },
-  S_ = class e extends G.Message {
+  C_ = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -54000,7 +54000,7 @@ var v_ = new __(),
       return `CVoiceChat_LeaveOneOnOneChat_Request`;
     }
   },
-  Poe = class e extends G.Message {
+  Noe = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(), G.Message.initialize(this, e, 0, -1, void 0, null));
@@ -54035,7 +54035,7 @@ var v_ = new __(),
       return `CVoiceChat_LeaveOneOnOneChat_Response`;
     }
   },
-  Foe = class e extends G.Message {
+  Poe = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -54116,7 +54116,7 @@ var v_ = new __(),
       return `CVoiceChat_UserJoinedVoiceChat_Notification`;
     }
   },
-  C_ = class e extends G.Message {
+  w_ = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -54197,7 +54197,7 @@ var v_ = new __(),
       return `CVoiceChat_UserVoiceStatus_Notification`;
     }
   },
-  Ioe = class e extends G.Message {
+  Foe = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -54216,7 +54216,7 @@ var v_ = new __(),
               br: E.readFixed64String,
               bw: P.writeFixed64String,
             },
-            users: { n: 2, c: C_, r: !0, q: !0 },
+            users: { n: 2, c: w_, r: !0, q: !0 },
           },
         }),
         e.sm_m
@@ -54257,7 +54257,7 @@ var v_ = new __(),
       return `CVoiceChat_AllMembersStatus_Notification`;
     }
   },
-  w_ = class e extends G.Message {
+  T_ = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -54334,7 +54334,7 @@ var v_ = new __(),
       return `CVoiceChat_UpdateVoiceChatWebRTCData_Request`;
     }
   },
-  Loe = class e extends G.Message {
+  Ioe = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -54389,7 +54389,7 @@ var v_ = new __(),
       return `CVoiceChat_UpdateVoiceChatWebRTCData_Response`;
     }
   },
-  T_ = class e extends G.Message {
+  E_ = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -54454,7 +54454,7 @@ var v_ = new __(),
       return `CVoiceChat_UpdateUserVideoStatus_Request`;
     }
   },
-  Roe = class e extends G.Message {
+  Loe = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(), G.Message.initialize(this, e, 0, -1, void 0, null));
@@ -54489,7 +54489,7 @@ var v_ = new __(),
       return `CVoiceChat_UpdateUserVideoStatus_Response`;
     }
   },
-  E_ = class e extends G.Message {
+  D_ = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -54553,7 +54553,7 @@ var v_ = new __(),
       return `CVoiceChat_UploadClientVoiceChatLogs_Request`;
     }
   },
-  zoe = class e extends G.Message {
+  Roe = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(), G.Message.initialize(this, e, 0, -1, void 0, null));
@@ -54588,7 +54588,7 @@ var v_ = new __(),
       return `CVoiceChat_UploadClientVoiceChatLogs_Response`;
     }
   },
-  Boe = class e extends G.Message {
+  zoe = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -54647,7 +54647,7 @@ var v_ = new __(),
       return `CVoiceChat_LeaveVoiceChat_Request`;
     }
   },
-  Voe = class e extends G.Message {
+  Boe = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(), G.Message.initialize(this, e, 0, -1, void 0, null));
@@ -54682,7 +54682,7 @@ var v_ = new __(),
       return `CVoiceChat_LeaveVoiceChat_Response`;
     }
   },
-  Hoe = class e extends G.Message {
+  Voe = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -54763,7 +54763,7 @@ var v_ = new __(),
       return `CVoiceChat_UserLeftVoiceChat_Notification`;
     }
   },
-  Uoe = class e extends G.Message {
+  Hoe = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -54838,25 +54838,25 @@ var v_ = new __(),
       return `CVoiceChat_VoiceChatEnded_Notification`;
     }
   },
-  D_;
+  O_;
 (function (e) {
   function t(e, t, n) {
     return e.SendMsg(
       `VoiceChat.UpdateVoiceChatWebRTCData#1`,
-      x(w_, t, n),
-      Loe,
+      x(T_, t, n),
+      Ioe,
       { ePrivilege: 1 },
     );
   }
   e.UpdateVoiceChatWebRTCData = t;
   function n(e, t, n) {
-    return e.SendMsg(`VoiceChat.UpdateUserVideoStatus#1`, x(T_, t, n), Roe, {
+    return e.SendMsg(`VoiceChat.UpdateUserVideoStatus#1`, x(E_, t, n), Loe, {
       ePrivilege: 1,
     });
   }
   e.UpdateUserVideoStatus = n;
   function r(e, t) {
-    return e.SendNotification(`VoiceChat.NotifyUserVoiceStatus#1`, x(C_, t), {
+    return e.SendNotification(`VoiceChat.NotifyUserVoiceStatus#1`, x(w_, t), {
       ePrivilege: 1,
     });
   }
@@ -54864,75 +54864,75 @@ var v_ = new __(),
   function i(e, t, n) {
     return e.SendMsg(
       `VoiceChat.UploadClientVoiceChatLogs#1`,
-      x(E_, t, n),
-      zoe,
+      x(D_, t, n),
+      Roe,
       { ePrivilege: 1 },
     );
   }
   e.UploadClientVoiceChatLogs = i;
   function a(e, t, n) {
-    return e.SendMsg(`VoiceChat.LeaveVoiceChat#1`, x(Boe, t, n), Voe, {
+    return e.SendMsg(`VoiceChat.LeaveVoiceChat#1`, x(zoe, t, n), Boe, {
       ePrivilege: 1,
     });
   }
   e.LeaveVoiceChat = a;
   function o(e, t, n) {
-    return e.SendMsg(`VoiceChat.RequestOneOnOneChat#1`, x(y_, t, n), koe, {
+    return e.SendMsg(`VoiceChat.RequestOneOnOneChat#1`, x(b_, t, n), Ooe, {
       ePrivilege: 1,
     });
   }
   e.RequestOneOnOneChat = o;
   function s(e, t, n) {
-    return e.SendMsg(`VoiceChat.AnswerOneOnOneChat#1`, x(b_, t, n), joe, {
+    return e.SendMsg(`VoiceChat.AnswerOneOnOneChat#1`, x(x_, t, n), Aoe, {
       ePrivilege: 1,
     });
   }
   e.AnswerOneOnOneChat = s;
   function c(e, t, n) {
-    return e.SendMsg(`VoiceChat.EndOneOnOneChat#1`, x(x_, t, n), Noe, {
+    return e.SendMsg(`VoiceChat.EndOneOnOneChat#1`, x(S_, t, n), Moe, {
       ePrivilege: 1,
     });
   }
   e.EndOneOnOneChat = c;
   function l(e, t, n) {
-    return e.SendMsg(`VoiceChat.LeaveOneOnOneChat#1`, x(S_, t, n), Poe, {
+    return e.SendMsg(`VoiceChat.LeaveOneOnOneChat#1`, x(C_, t, n), Noe, {
       ePrivilege: 1,
     });
   }
   e.LeaveOneOnOneChat = l;
-})((D_ ||= {}));
-var O_;
+})((O_ ||= {}));
+var k_;
 (function (e) {
   ((e.NotifyUserJoinedVoiceChatHandler = {
     name: `VoiceChatClient.NotifyUserJoinedVoiceChat#1`,
-    request: Foe,
+    request: Poe,
   }),
     (e.NotifyUserLeftVoiceChatHandler = {
       name: `VoiceChatClient.NotifyUserLeftVoiceChat#1`,
-      request: Hoe,
+      request: Voe,
     }),
     (e.NotifyVoiceChatEndedHandler = {
       name: `VoiceChatClient.NotifyVoiceChatEnded#1`,
-      request: Uoe,
+      request: Hoe,
     }),
     (e.NotifyUserVoiceStatusHandler = {
       name: `VoiceChatClient.NotifyUserVoiceStatus#1`,
-      request: C_,
+      request: w_,
     }),
     (e.NotifyAllUsersVoiceStatusHandler = {
       name: `VoiceChatClient.NotifyAllUsersVoiceStatus#1`,
-      request: Ioe,
+      request: Foe,
     }),
     (e.NotifyOneOnOneChatRequestedHandler = {
       name: `VoiceChatClient.NotifyOneOnOneChatRequested#1`,
-      request: Aoe,
+      request: koe,
     }),
     (e.NotifyOneOnOneChatResponseHandler = {
       name: `VoiceChatClient.NotifyOneOnOneChatResponse#1`,
-      request: Moe,
+      request: joe,
     }));
-})((O_ ||= {}));
-var k_ = class e extends G.Message {
+})((k_ ||= {}));
+var A_ = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -54989,7 +54989,7 @@ var k_ = class e extends G.Message {
       return `CWebRTCClient_InitiateWebRTCConnection_Request`;
     }
   },
-  Woe = class e extends G.Message {
+  Uoe = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -55044,7 +55044,7 @@ var k_ = class e extends G.Message {
       return `CWebRTCClient_InitiateWebRTCConnection_Response`;
     }
   },
-  A_ = class e extends G.Message {
+  j_ = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -55111,7 +55111,7 @@ var k_ = class e extends G.Message {
       return `CWebRTCClient_UpdateWebRTCConnection_Request`;
     }
   },
-  Goe = class e extends G.Message {
+  Woe = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -55166,7 +55166,7 @@ var k_ = class e extends G.Message {
       return `CWebRTCClient_UpdateWebRTCConnection_Response`;
     }
   },
-  Koe = class e extends G.Message {
+  Goe = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -55225,7 +55225,7 @@ var k_ = class e extends G.Message {
       return `CWebRTC_WebRTCSessionConnected_Notification`;
     }
   },
-  qoe = class e extends G.Message {
+  Koe = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -55245,7 +55245,7 @@ var k_ = class e extends G.Message {
               br: E.readUint64String,
               bw: P.writeUint64String,
             },
-            ssrcs_to_accountids: { n: 3, c: Joe, r: !0, q: !0 },
+            ssrcs_to_accountids: { n: 3, c: qoe, r: !0, q: !0 },
           },
         }),
         e.sm_m
@@ -55286,7 +55286,7 @@ var k_ = class e extends G.Message {
       return `CWebRTC_WebRTCUpdateRemoteDescription_Notification`;
     }
   },
-  Joe = class e extends G.Message {
+  qoe = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -55342,7 +55342,7 @@ var k_ = class e extends G.Message {
       return `CWebRTC_WebRTCUpdateRemoteDescription_Notification_CSSRCToAccountIDMapping`;
     }
   },
-  j_ = class e extends G.Message {
+  M_ = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -55413,7 +55413,7 @@ var k_ = class e extends G.Message {
       return `CWebRTCClient_AcknowledgeUpdatedRemoteDescription_Request`;
     }
   },
-  Yoe = class e extends G.Message {
+  Joe = class e extends G.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(), G.Message.initialize(this, e, 0, -1, void 0, null));
@@ -55448,13 +55448,13 @@ var k_ = class e extends G.Message {
       return `CWebRTCClient_AcknowledgeUpdatedRemoteDescription_Response`;
     }
   },
-  M_;
+  N_;
 (function (e) {
   function t(e, t, n) {
     return e.SendMsg(
       `WebRTCClient.InitiateWebRTCConnection#1`,
-      x(k_, t, n),
-      Woe,
+      x(A_, t, n),
+      Uoe,
       { ePrivilege: 1 },
     );
   }
@@ -55462,8 +55462,8 @@ var k_ = class e extends G.Message {
   function n(e, t, n) {
     return e.SendMsg(
       `WebRTCClient.UpdateWebRTCConnection#1`,
-      x(A_, t, n),
-      Goe,
+      x(j_, t, n),
+      Woe,
       { ePrivilege: 1 },
     );
   }
@@ -55471,25 +55471,25 @@ var k_ = class e extends G.Message {
   function r(e, t, n) {
     return e.SendMsg(
       `WebRTCClient.AcknowledgeUpdatedRemoteDescription#1`,
-      x(j_, t, n),
-      Yoe,
+      x(M_, t, n),
+      Joe,
       { ePrivilege: 1 },
     );
   }
   e.AcknowledgeUpdatedRemoteDescription = r;
-})((M_ ||= {}));
-var N_;
+})((N_ ||= {}));
+var P_;
 (function (e) {
   ((e.NotifyWebRTCSessionConnectedHandler = {
     name: `WebRTCClientNotifications.NotifyWebRTCSessionConnected#1`,
-    request: Koe,
+    request: Goe,
   }),
     (e.NotifyWebRTCUpdateRemoteDescriptionHandler = {
       name: `WebRTCClientNotifications.NotifyWebRTCUpdateRemoteDescription#1`,
-      request: qoe,
+      request: Koe,
     }));
-})((N_ ||= {}));
-var Xoe = class e {
+})((P_ ||= {}));
+var Yoe = class e {
     constructor(e, t) {
       if (!(e instanceof BaseAudioContext)) throw `Not a valid audio context.`;
       t ||= {};
@@ -55571,7 +55571,7 @@ var Xoe = class e {
       return 10 * Math.log10(e);
     }
   },
-  P_ = class {
+  F_ = class {
     m_Analyser = void 0;
     m_rgInputNode = [];
     m_hUpdateInterval = 0;
@@ -55639,12 +55639,12 @@ var Xoe = class e {
       return this.m_flRoundedVolume;
     }
   };
-(w([y], P_.prototype, `m_lastTimeNonZero`, void 0),
-  w([y], P_.prototype, `m_flVolume`, void 0),
-  w([y], P_.prototype, `m_flRoundedVolume`, void 0),
-  w([S.bound], P_.prototype, `UpdateVolume`, null),
-  w([S.bound], P_.prototype, `stop`, null));
-var F_ = (function (e) {
+(w([y], F_.prototype, `m_lastTimeNonZero`, void 0),
+  w([y], F_.prototype, `m_flVolume`, void 0),
+  w([y], F_.prototype, `m_flRoundedVolume`, void 0),
+  w([S.bound], F_.prototype, `UpdateVolume`, null),
+  w([S.bound], F_.prototype, `stop`, null));
+var I_ = (function (e) {
     return (
       (e[(e.k_ENoiseGateLevel_Off = 0)] = `k_ENoiseGateLevel_Off`),
       (e[(e.k_ENoiseGateLevel_Low = 1)] = `k_ENoiseGateLevel_Low`),
@@ -55653,7 +55653,7 @@ var F_ = (function (e) {
       e
     );
   })({}),
-  I_ = (function (e) {
+  L_ = (function (e) {
     return (
       (e[(e.k_EMicTestRecordingState_Off = 0)] =
         `k_EMicTestRecordingState_Off`),
@@ -55668,7 +55668,7 @@ var F_ = (function (e) {
       e
     );
   })({}),
-  L_ = (function (e) {
+  R_ = (function (e) {
     return (
       (e[(e.k_EMicTestPlaybackState_Off = 0)] = `k_EMicTestPlaybackState_Off`),
       (e[(e.k_EMicTestPlaybackState_PlayConnecting = 1)] =
@@ -55680,8 +55680,8 @@ var F_ = (function (e) {
       e
     );
   })({}),
-  R_ = Lee(),
-  z_ = class {
+  z_ = Iee(),
+  B_ = class {
     constructor() {
       O(this);
     }
@@ -55699,10 +55699,10 @@ var F_ = (function (e) {
     muted = !1;
     volume_meter = void 0;
   };
-(w([y], z_.prototype, `accountid`, void 0),
-  w([y], z_.prototype, `muted`, void 0),
-  w([y], z_.prototype, `volume_meter`, void 0));
-var B_ = class {
+(w([y], B_.prototype, `accountid`, void 0),
+  w([y], B_.prototype, `muted`, void 0),
+  w([y], B_.prototype, `volume_meter`, void 0));
+var V_ = class {
   constructor() {
     O(this);
   }
@@ -55712,10 +55712,10 @@ var B_ = class {
   accountid = void 0;
   showOnDesktop = !1;
 };
-(w([y], B_.prototype, `stream`, void 0),
-  w([y], B_.prototype, `accountid`, void 0),
-  w([y], B_.prototype, `showOnDesktop`, void 0));
-function V_(e) {
+(w([y], V_.prototype, `stream`, void 0),
+  w([y], V_.prototype, `accountid`, void 0),
+  w([y], V_.prototype, `showOnDesktop`, void 0));
+function H_(e) {
   switch (e) {
     case 0:
       return `None`;
@@ -55741,7 +55741,7 @@ function V_(e) {
       return `Connected`;
   }
 }
-var H_ = class {
+var U_ = class {
   constructor() {
     O(this);
   }
@@ -55778,16 +55778,16 @@ var H_ = class {
     return this.m_chatRoom && this.m_chatRoom.groupID == e;
   }
 };
-(w([y], H_.prototype, `m_eState`, void 0),
-  w([y], H_.prototype, `m_targetAccountID`, void 0),
-  w([y], H_.prototype, `m_bInitiatedOneOnOneCall`, void 0),
-  w([y], H_.prototype, `m_bWaitingOnOneOnOneRejoin`, void 0),
-  w([y], H_.prototype, `m_bPostedOneOnOneEndedMsg`, void 0),
-  w([y], H_.prototype, `m_chatRoom`, void 0),
-  w([y], H_.prototype, `m_voiceChatID`, void 0),
-  w([y], H_.prototype, `m_nFailuresThisInitiate`, void 0),
-  w([y], H_.prototype, `m_bIsConnectionAttemptOverTwoSeconds`, void 0));
-var U_ = class {
+(w([y], U_.prototype, `m_eState`, void 0),
+  w([y], U_.prototype, `m_targetAccountID`, void 0),
+  w([y], U_.prototype, `m_bInitiatedOneOnOneCall`, void 0),
+  w([y], U_.prototype, `m_bWaitingOnOneOnOneRejoin`, void 0),
+  w([y], U_.prototype, `m_bPostedOneOnOneEndedMsg`, void 0),
+  w([y], U_.prototype, `m_chatRoom`, void 0),
+  w([y], U_.prototype, `m_voiceChatID`, void 0),
+  w([y], U_.prototype, `m_nFailuresThisInitiate`, void 0),
+  w([y], U_.prototype, `m_bIsConnectionAttemptOverTwoSeconds`, void 0));
+var W_ = class {
     m_SSRC = 0;
     m_BytesReceived = 0;
     m_HeaderBytesReceived = 0;
@@ -55801,7 +55801,7 @@ var U_ = class {
     m_JitterBufferMinimumDelay = 0;
     m_JitterBufferTargetDelay = 0;
   },
-  Zoe = class extends U_ {
+  Xoe = class extends W_ {
     m_PacketsDiscarded = 0;
     m_ConcealmentEvents = 0;
     m_ConcealedSamples = 0;
@@ -55811,7 +55811,7 @@ var U_ = class {
     m_TotalSamplesDuration = 0;
     m_TotalSamplesReceived = 0;
   },
-  Qoe = class extends U_ {
+  G_ = class extends W_ {
     m_FirCount = 0;
     m_PliCount = 0;
     m_NackCount = 0;
@@ -55823,11 +55823,11 @@ var U_ = class {
     m_FramesReceived = 0;
     m_FramesAssembledFromMultiplePackets = 0;
   },
-  W_ = `SteamVoiceSettings`,
-  G_ = class {
+  K_ = `SteamVoiceSettings`,
+  q_ = class {
     m_VoiceInputGain = 1;
     m_VoiceOutputGain = 1;
-    m_NoiseGateLevel = F_.k_ENoiseGateLevel_Medium;
+    m_NoiseGateLevel = I_.k_ENoiseGateLevel_Medium;
     m_VoiceUseEchoCancellation = !0;
     m_VoiceUseNoiseCancellation = !0;
     m_VoiceUseAutoGainControl = !0;
@@ -55843,10 +55843,10 @@ var U_ = class {
       (O(this), (this.m_SettingsStore = e));
     }
     RemoveSettingsFromLocalStorage() {
-      this.m_SettingsStore.StoreObjectInLocalStorage(W_, {});
+      this.m_SettingsStore.StoreObjectInLocalStorage(K_, {});
     }
     SaveToLocalStorage() {
-      this.m_SettingsStore.StoreObjectInLocalStorage(W_, {
+      this.m_SettingsStore.StoreObjectInLocalStorage(K_, {
         inputGain: this.m_VoiceInputGain,
         outputGain: this.m_VoiceOutputGain,
         noiseGateLevel: this.m_NoiseGateLevel,
@@ -55863,7 +55863,7 @@ var U_ = class {
     }
     LoadFromLocalStorage(e) {
       this.m_SettingsStore
-        .GetObjectFromLocalStorageWhenReady(W_, void 0)
+        .GetObjectFromLocalStorageWhenReady(K_, void 0)
         .then((t) => {
           if (
             t != null &&
@@ -55904,27 +55904,27 @@ var U_ = class {
         });
     }
   };
-(w([y], G_.prototype, `m_VoiceInputGain`, void 0),
-  w([y], G_.prototype, `m_VoiceOutputGain`, void 0),
-  w([y], G_.prototype, `m_NoiseGateLevel`, void 0),
-  w([y], G_.prototype, `m_VoiceUseEchoCancellation`, void 0),
-  w([y], G_.prototype, `m_VoiceUseNoiseCancellation`, void 0),
-  w([y], G_.prototype, `m_VoiceUseAutoGainControl`, void 0),
-  w([y], G_.prototype, `m_SelectedMicID`, void 0),
-  w([y], G_.prototype, `m_SelectedOutputID`, void 0),
-  w([y], G_.prototype, `m_bPlayPTTSounds`, void 0),
-  w([y], G_.prototype, `m_bSettingsLoaded`, void 0),
-  w([y], G_.prototype, `m_bHasResetOpenMicHotkey`, void 0),
-  w([y], G_.prototype, `m_bUseSteamAudioSpatialization`, void 0));
-var K_ = class {
+(w([y], q_.prototype, `m_VoiceInputGain`, void 0),
+  w([y], q_.prototype, `m_VoiceOutputGain`, void 0),
+  w([y], q_.prototype, `m_NoiseGateLevel`, void 0),
+  w([y], q_.prototype, `m_VoiceUseEchoCancellation`, void 0),
+  w([y], q_.prototype, `m_VoiceUseNoiseCancellation`, void 0),
+  w([y], q_.prototype, `m_VoiceUseAutoGainControl`, void 0),
+  w([y], q_.prototype, `m_SelectedMicID`, void 0),
+  w([y], q_.prototype, `m_SelectedOutputID`, void 0),
+  w([y], q_.prototype, `m_bPlayPTTSounds`, void 0),
+  w([y], q_.prototype, `m_bSettingsLoaded`, void 0),
+  w([y], q_.prototype, `m_bHasResetOpenMicHotkey`, void 0),
+  w([y], q_.prototype, `m_bUseSteamAudioSpatialization`, void 0));
+var J_ = class {
   constructor() {
     O(this);
   }
   muted = !1;
   gain = 1;
 };
-(w([y], K_.prototype, `muted`, void 0), w([y], K_.prototype, `gain`, void 0));
-var q_ = class {
+(w([y], J_.prototype, `muted`, void 0), w([y], J_.prototype, `gain`, void 0));
+var Y_ = class {
   constructor() {
     O(this);
   }
@@ -55933,11 +55933,11 @@ var q_ = class {
   has_no_mic_for_session = !1;
   sends_video = !1;
 };
-(w([y], q_.prototype, `mic_muted_locally`, void 0),
-  w([y], q_.prototype, `output_muted_locally`, void 0),
-  w([y], q_.prototype, `has_no_mic_for_session`, void 0),
-  w([y], q_.prototype, `sends_video`, void 0));
-var J_ = class {
+(w([y], Y_.prototype, `mic_muted_locally`, void 0),
+  w([y], Y_.prototype, `output_muted_locally`, void 0),
+  w([y], Y_.prototype, `has_no_mic_for_session`, void 0),
+  w([y], Y_.prototype, `sends_video`, void 0));
+var X_ = class {
   constructor() {
     O(this);
   }
@@ -55953,13 +55953,13 @@ var J_ = class {
         (this.audio_buffer.StopPlayback(), (this.audio_buffer = void 0)));
   }
 };
-(w([y], J_.prototype, `partner_accountid`, void 0),
-  w([y], J_.prototype, `voice_chatid`, void 0),
-  w([y], J_.prototype, `previously_joined`, void 0));
-var Y_ = class e {
+(w([y], X_.prototype, `partner_accountid`, void 0),
+  w([y], X_.prototype, `voice_chatid`, void 0),
+  w([y], X_.prototype, `previously_joined`, void 0));
+var Z_ = class e {
   static k_MicTestTimeoutMs = 3e4;
-  m_eMicTestRecordingState = I_.k_EMicTestRecordingState_Off;
-  m_eMicTestPlaybackState = L_.k_EMicTestPlaybackState_Off;
+  m_eMicTestRecordingState = L_.k_EMicTestRecordingState_Off;
+  m_eMicTestPlaybackState = R_.k_EMicTestPlaybackState_Off;
   m_micTestRecorder = null;
   m_strMicTestRecorderMIMEType = null;
   m_rgMicTestBlobs = [];
@@ -55977,8 +55977,8 @@ var Y_ = class e {
   }
   BMicTestCanStartRecording() {
     return !(
-      (this.m_eMicTestRecordingState != I_.k_EMicTestRecordingState_Off &&
-        this.m_eMicTestRecordingState != I_.k_EMicTestRecordingState_Ready) ||
+      (this.m_eMicTestRecordingState != L_.k_EMicTestRecordingState_Off &&
+        this.m_eMicTestRecordingState != L_.k_EMicTestRecordingState_Ready) ||
       this.m_fnGetVoiceCallState().m_eState != 0
     );
   }
@@ -55990,10 +55990,10 @@ var Y_ = class e {
   }
   BeginMicTestRecording() {
     this.BMicTestCanStartRecording() &&
-      (this.m_eMicTestRecordingState == I_.k_EMicTestRecordingState_Ready &&
+      (this.m_eMicTestRecordingState == L_.k_EMicTestRecordingState_Ready &&
         this.CancelMicTestRecording(),
       (this.m_eMicTestRecordingState =
-        I_.k_EMicTestRecordingState_RecordStarting),
+        L_.k_EMicTestRecordingState_RecordStarting),
       this.m_fnInitiateVoiceChat && this.m_fnInitiateVoiceChat());
   }
   RecordStream(t) {
@@ -56013,7 +56013,7 @@ var Y_ = class e {
         this.CancelMicTestRecording();
         return;
       }
-      ((this.m_eMicTestRecordingState = I_.k_EMicTestRecordingState_Recording),
+      ((this.m_eMicTestRecordingState = L_.k_EMicTestRecordingState_Recording),
         (this.m_nMicTestRecorderTimeout = SetBackgroundTimeout(
           () => this.EndMicTestRecording(),
           e.k_MicTestTimeoutMs,
@@ -56021,16 +56021,16 @@ var Y_ = class e {
     } else this.CancelMicTestRecording();
   }
   EndMicTestRecording() {
-    this.m_eMicTestRecordingState == I_.k_EMicTestRecordingState_Recording &&
+    this.m_eMicTestRecordingState == L_.k_EMicTestRecordingState_Recording &&
       ((this.m_micTestRecorder.onstop = (e) => {
         ((this.m_micTestRecorder = null),
-          (this.m_eMicTestRecordingState = I_.k_EMicTestRecordingState_Ready));
+          (this.m_eMicTestRecordingState = L_.k_EMicTestRecordingState_Ready));
       }),
       this.m_micTestRecorder.stop(),
       ClearBackgroundTimeout(this.m_nMicTestRecorderTimeout),
       (this.m_nMicTestRecorderTimeout = void 0),
       (this.m_eMicTestRecordingState =
-        I_.k_EMicTestRecordingState_RecordStopping),
+        L_.k_EMicTestRecordingState_RecordStopping),
       this.m_fnEndVoiceChat && this.m_fnEndVoiceChat());
   }
   CancelMicTestRecording() {
@@ -56050,13 +56050,13 @@ var Y_ = class e {
       (this.m_rgMicTestBlobs = []),
       ClearBackgroundTimeout(this.m_nMicTestRecorderTimeout),
       (this.m_nMicTestRecorderTimeout = void 0),
-      (this.m_eMicTestRecordingState = I_.k_EMicTestRecordingState_Off),
+      (this.m_eMicTestRecordingState = L_.k_EMicTestRecordingState_Off),
       this.EndMicTestPlayback());
   }
   BMicTestCanStartPlayback() {
     return (
-      this.m_eMicTestPlaybackState == L_.k_EMicTestPlaybackState_Off &&
-      this.m_eMicTestRecordingState == I_.k_EMicTestRecordingState_Ready
+      this.m_eMicTestPlaybackState == R_.k_EMicTestPlaybackState_Off &&
+      this.m_eMicTestRecordingState == L_.k_EMicTestRecordingState_Ready
     );
   }
   GetMicTestPlaybackState() {
@@ -56072,14 +56072,14 @@ var Y_ = class e {
     let n = new Audio(this.m_strMicTestURL);
     ((this.m_elMicTestAudio = n),
       (this.m_eMicTestPlaybackState =
-        L_.k_EMicTestPlaybackState_PlayConnecting),
+        R_.k_EMicTestPlaybackState_PlayConnecting),
       (n.volume = Math.min(1, t)),
       n
         .setSinkId(e)
         .then(() => {
           this.m_elMicTestAudio == n &&
             ((this.m_eMicTestPlaybackState =
-              L_.k_EMicTestPlaybackState_PlayStarting),
+              R_.k_EMicTestPlaybackState_PlayStarting),
             (n.onended = (e) => {
               this.m_elMicTestAudio == n && this.EndMicTestPlayback();
             }),
@@ -56091,7 +56091,7 @@ var Y_ = class e {
               .then(() => {
                 this.m_elMicTestAudio == n &&
                   (this.m_eMicTestPlaybackState =
-                    L_.k_EMicTestPlaybackState_Playing);
+                    R_.k_EMicTestPlaybackState_Playing);
               })
               .catch(() => {
                 this.m_elMicTestAudio == n && this.EndMicTestPlayback();
@@ -56107,15 +56107,15 @@ var Y_ = class e {
       (this.m_elMicTestAudio = null),
       URL.revokeObjectURL(this.m_strMicTestURL),
       (this.m_strMicTestURL = null),
-      (this.m_eMicTestPlaybackState = L_.k_EMicTestPlaybackState_Off));
+      (this.m_eMicTestPlaybackState = R_.k_EMicTestPlaybackState_Off));
   }
 };
-(w([y], Y_.prototype, `m_eMicTestRecordingState`, void 0),
-  w([y], Y_.prototype, `m_eMicTestPlaybackState`, void 0),
-  w([S.bound], Y_.prototype, `SetMicTestRecordingState`, null));
+(w([y], Z_.prototype, `m_eMicTestRecordingState`, void 0),
+  w([y], Z_.prototype, `m_eMicTestPlaybackState`, void 0),
+  w([S.bound], Z_.prototype, `SetMicTestRecordingState`, null));
 var q = class e {
   m_CMInterface;
-  m_VoiceCallState = new H_();
+  m_VoiceCallState = new U_();
   m_mapOneOnOneCallsWaitingJoinOrAccept = y.map();
   m_hRegisterForPushToTalkStateChange = null;
   m_VoiceChatActiveStateChangeCallbacks = new b();
@@ -56165,12 +56165,12 @@ var q = class e {
   m_mapRemotePoseForAccountID = new Map();
   constructor(e) {
     (O(this),
-      (this.m_Settings = new G_(e)),
+      (this.m_Settings = new q_(e)),
       this.m_Settings.LoadFromLocalStorage(this),
       this.DispatchSetVoiceChatActive(!1),
-      (p_.Supplier = this),
+      (m_.Supplier = this),
       this.GenerateVoicePositions(),
-      (this.m_micTestState = new Y_(
+      (this.m_micTestState = new Z_(
         () => this.m_VoiceCallState,
         () => this.InitiateVoiceChat(0, null),
         () => this.EndVoiceChatInternal(!1),
@@ -56189,7 +56189,7 @@ var q = class e {
       (window.SetVoiceForceConnectingStatus = this.ForceConnectingStatus),
       (window.SetVoiceAutoShowVideoStream = this.SetAutoShowVideoStream),
       this.m_CMInterface.messageHandlers.RegisterServiceNotificationHandler(
-        O_.NotifyOneOnOneChatRequestedHandler,
+        k_.NotifyOneOnOneChatRequestedHandler,
         (e) => {
           let t = new W(e.Body().steamid_partner()),
             n = e.Body().voice_chatid(),
@@ -56206,7 +56206,7 @@ var q = class e {
               ),
               1
             );
-          let i = new J_();
+          let i = new X_();
           ((i.partner_accountid = this.m_CMInterface.steamid.GetAccountID()),
             (i.voice_chatid = n),
             (i.previously_joined = !1));
@@ -56261,7 +56261,7 @@ var q = class e {
         },
       ),
       this.m_CMInterface.messageHandlers.RegisterServiceNotificationHandler(
-        O_.NotifyVoiceChatEndedHandler,
+        k_.NotifyVoiceChatEndedHandler,
         (e) => {
           let t = e.Body().voice_chatid();
           for (let e of Array.from(
@@ -56328,7 +56328,7 @@ var q = class e {
         },
       ),
       this.m_CMInterface.messageHandlers.RegisterServiceNotificationHandler(
-        O_.NotifyUserJoinedVoiceChatHandler,
+        k_.NotifyUserJoinedVoiceChatHandler,
         (e) => {
           if (e.Body().voice_chatid() == this.m_VoiceCallState.m_voiceChatID) {
             let t = new W(e.Body().user_steamid());
@@ -56345,7 +56345,7 @@ var q = class e {
         },
       ),
       this.m_CMInterface.messageHandlers.RegisterServiceNotificationHandler(
-        O_.NotifyUserLeftVoiceChatHandler,
+        k_.NotifyUserLeftVoiceChatHandler,
         (e) => {
           if (e.Body().voice_chatid() == this.m_VoiceCallState.m_voiceChatID) {
             let t = new W(e.Body().user_steamid());
@@ -56381,7 +56381,7 @@ var q = class e {
         },
       ),
       this.m_CMInterface.messageHandlers.RegisterServiceNotificationHandler(
-        N_.NotifyWebRTCUpdateRemoteDescriptionHandler,
+        P_.NotifyWebRTCUpdateRemoteDescriptionHandler,
         (e) =>
           this.m_VoiceCallState.m_eState < 5
             ? (this.LogMsg(
@@ -56399,7 +56399,7 @@ var q = class e {
               1),
       ),
       this.m_CMInterface.messageHandlers.RegisterServiceNotificationHandler(
-        N_.NotifyWebRTCSessionConnectedHandler,
+        P_.NotifyWebRTCSessionConnectedHandler,
         (e) =>
           this.m_VoiceCallState.m_eState < 5
             ? (this.LogMsg(
@@ -56429,7 +56429,7 @@ var q = class e {
               1),
       ),
       this.m_CMInterface.messageHandlers.RegisterServiceNotificationHandler(
-        O_.NotifyAllUsersVoiceStatusHandler,
+        k_.NotifyAllUsersVoiceStatusHandler,
         (e) => {
           if (this.m_VoiceCallState.m_voiceChatID != e.Body().voice_chatid())
             return 1;
@@ -56441,11 +56441,11 @@ var q = class e {
         },
       ),
       this.m_CMInterface.messageHandlers.RegisterServiceNotificationHandler(
-        O_.NotifyUserVoiceStatusHandler,
+        k_.NotifyUserVoiceStatusHandler,
         (e) => (this.UpdateUserVoiceStatus(e.Body()), 1),
       ),
       this.m_CMInterface.messageHandlers.RegisterServiceNotificationHandler(
-        O_.NotifyOneOnOneChatResponseHandler,
+        k_.NotifyOneOnOneChatResponseHandler,
         (e) => {
           if (this.m_VoiceCallState.m_eState >= 8) {
             let t = new W(e.Body().steamid_partner());
@@ -56611,14 +56611,14 @@ var q = class e {
       }
       let e = this.m_VoiceCallState.m_targetAccountID;
       this.m_VoiceCallState.m_targetAccountID = 0;
-      let t = L.Init(x_);
+      let t = L.Init(S_);
       (t
         .Body()
         .set_steamid_partner(
           W.InitFromAccountID(e, T.EUNIVERSE).ConvertTo64BitString(),
         ),
         this.DeleteOneOnOneCallWaitingJoinOrAccept(e),
-        D_.EndOneOnOneChat(this.m_CMInterface.GetServiceTransport(), t).then(
+        O_.EndOneOnOneChat(this.m_CMInterface.GetServiceTransport(), t).then(
           (t) => {
             t.GetEResult() == 1
               ? this.LogMsg(`(VoiceChat) Ended voice chat with ` + e)
@@ -56790,7 +56790,7 @@ var q = class e {
       t && !n && (this.AddPlaceholderVideoStream(e).receive = !0);
       return;
     }
-    let r = L.Init(T_);
+    let r = L.Init(E_);
     (r.Body().set_voice_chatid(this.m_VoiceCallState.m_voiceChatID),
       r
         .Body()
@@ -56798,7 +56798,7 @@ var q = class e {
           W.InitFromAccountID(e, T.EUNIVERSE).ConvertTo64BitString(),
         ),
       r.Body().set_accept_webrtc_video(t),
-      D_.UpdateUserVideoStatus(this.m_CMInterface.GetServiceTransport(), r)
+      O_.UpdateUserVideoStatus(this.m_CMInterface.GetServiceTransport(), r)
         .then((n) => {
           n.GetEResult() != 1 &&
             (this.LogMsg(`(WebRTC) Error updating video status for ` + e),
@@ -57007,7 +57007,7 @@ var q = class e {
     return this.m_rgVideoStreams;
   }
   AddPlaceholderVideoStream(e) {
-    let t = new B_();
+    let t = new V_();
     return (
       (t.accountid = e),
       this.m_rgVideoStreams.push(t),
@@ -57047,7 +57047,7 @@ var q = class e {
   }
   SetPerUserMuting(e, t) {
     let n = this.m_mapPerUserOutputGain.get(e);
-    ((n ??= new K_()),
+    ((n ??= new J_()),
       (n.muted = t || this.m_bOutputMuted),
       this.m_mapPerUserOutputGain.set(e, n),
       this.UpdateStreamsForPerUseGainChange(e));
@@ -57055,7 +57055,7 @@ var q = class e {
   SetPerUserGainLevel(e, t) {
     let n = Math.max(0, Math.min(4, t)),
       r = this.m_mapPerUserOutputGain.get(e);
-    ((r ??= new K_()),
+    ((r ??= new J_()),
       (r.gain = n),
       r.gain < 0.001 ? (r.muted = !0) : (r.muted = !1),
       this.m_mapPerUserOutputGain.set(e, r),
@@ -57068,7 +57068,7 @@ var q = class e {
   ApplyPersistedPerUserGainLevels(e) {
     e.forEach((e, t) => {
       if (this.m_mapPerUserOutputGain.has(t)) return;
-      let n = new K_();
+      let n = new J_();
       ((n.gain = Math.max(0, Math.min(4, e))),
         (n.muted = n.gain < 0.001),
         this.m_mapPerUserOutputGain.set(t, n),
@@ -57077,7 +57077,7 @@ var q = class e {
   }
   UpdateStreamsForPerUseGainChange(e) {
     let t = this.m_mapPerUserOutputGain.get(e);
-    t ??= new K_();
+    t ??= new J_();
     for (let n = 0; n < this.m_rgAudioStreams.length; ++n) {
       let r = this.m_rgAudioStreams[n];
       if (r.accountid == e && r.output_gain_node != null) {
@@ -57292,15 +57292,15 @@ var q = class e {
   GetNoiseGateOptions() {
     let e = { attack: 2, release: 0.01, threshold: -80, bufferSize: 1024 };
     switch (this.m_Settings.m_NoiseGateLevel) {
-      case F_.k_ENoiseGateLevel_Off:
+      case I_.k_ENoiseGateLevel_Off:
         break;
-      case F_.k_ENoiseGateLevel_Low:
+      case I_.k_ENoiseGateLevel_Low:
         e = { attack: 0.8, release: 0.06, threshold: -48, bufferSize: 1024 };
         break;
-      case F_.k_ENoiseGateLevel_Medium:
+      case I_.k_ENoiseGateLevel_Medium:
         e = { attack: 0.8, release: 0.06, threshold: -36, bufferSize: 1024 };
         break;
-      case F_.k_ENoiseGateLevel_High:
+      case I_.k_ENoiseGateLevel_High:
         e = { attack: 0.8, release: 0.09, threshold: -22, bufferSize: 1024 };
     }
     return e;
@@ -57340,7 +57340,7 @@ var q = class e {
           (this.m_MicVolumeMeter = void 0),
           e.volume_meter != null &&
             (e.volume_meter.stop(), (e.volume_meter = void 0)),
-          this.m_Settings.m_NoiseGateLevel == F_.k_ENoiseGateLevel_Off
+          this.m_Settings.m_NoiseGateLevel == I_.k_ENoiseGateLevel_Off
             ? this.m_MicInputGainNode.connect(e.destination_node)
             : this.SetupNoiseGateOnMic(e.destination_node));
         let t = e.source_node;
@@ -57348,7 +57348,7 @@ var q = class e {
           (t = this.m_MicNoiseGate.output
             ? this.m_MicNoiseGate.output
             : this.m_MicNoiseGate),
-          (this.m_MicVolumeMeter = new P_(t, this.m_AudioContext)),
+          (this.m_MicVolumeMeter = new F_(t, this.m_AudioContext)),
           (e.volume_meter = this.m_MicVolumeMeter),
           this.m_VoiceEchoLocalMic && this.m_MicNoiseGate == null
             ? this.m_MicInputGainNode.connect(e.output_gain_node)
@@ -57623,7 +57623,7 @@ var q = class e {
     let t = e.id.match(/Peer-(\d+)-(\d+)-/),
       n = t && t.length == 3 ? Number(t[2]) : 0;
     if (e.getAudioTracks().length > 0) {
-      let t = new z_();
+      let t = new B_();
       if (
         (this.SetupAudioStreamElementAndCreateSourceNode(t, e),
         (t.unique_id = e.id),
@@ -57653,7 +57653,7 @@ var q = class e {
         J.AudioPlaybackManager.GetActiveDestination().then((e) => {
           t.output_gain_node.connect(e);
         }),
-        (t.volume_meter = new P_(t.source_node, this.m_AudioContext)),
+        (t.volume_meter = new F_(t.source_node, this.m_AudioContext)),
         t.volume_meter.Connect(t.source_node));
     }
     if (n != 0 && e.getVideoTracks().length > 0) {
@@ -57668,7 +57668,7 @@ var q = class e {
             ` ` +
             t.unique_id,
         ),
-        p_.OnAddRemoteVideoStream(t.accountid, t.unique_id));
+        m_.OnAddRemoteVideoStream(t.accountid, t.unique_id));
     }
   }
   OnAddTrack(e, t) {
@@ -57774,14 +57774,14 @@ var q = class e {
       e
         .setLocalDescription(t)
         .then(function () {
-          let e = L.Init(k_);
+          let e = L.Init(A_);
           e.Body().set_sdp(JSON.stringify(t));
-          let r = new R_.UAParser(navigator.userAgent).getResult();
+          let r = new z_.UAParser(navigator.userAgent).getResult();
           (e.Body().set_browser_name(r.browser.name),
             e.Body().set_browser_version(r.browser.version),
             n.LogMsg(`(WebRTC) Offer (Local Description): ` + e.Body().sdp()),
             (n.m_VoiceCallState.m_eState = 5),
-            M_.InitiateWebRTCConnection(
+            N_.InitiateWebRTCConnection(
               n.m_CMInterface.GetServiceTransport(),
               e,
             )
@@ -57851,7 +57851,7 @@ var q = class e {
       e
         .setLocalDescription(t)
         .then(function () {
-          let e = L.Init(A_);
+          let e = L.Init(j_);
           (e.Body().set_ip_webrtc_server(n.m_VoiceCallState.m_webRTCServerIP),
             e
               .Body()
@@ -57871,7 +57871,7 @@ var q = class e {
               `(WebRTC) Updated Offer (Local Description): ` + e.Body().sdp(),
             ),
             (n.m_VoiceCallState.m_eState = 6),
-            M_.UpdateWebRTCConnection(n.m_CMInterface.GetServiceTransport(), e)
+            N_.UpdateWebRTCConnection(n.m_CMInterface.GetServiceTransport(), e)
               .then((e) => {
                 if (n.m_PeerConnection == null)
                   (n.LogMsg(
@@ -57996,7 +57996,7 @@ var q = class e {
       (this.LogMsg(
         `(VoiceChat) Browser doesn't support audio worklets, mic perf will suffer and may stutter/echo during repaint/high CPU usage`,
       ),
-      (this.m_MicNoiseGate = new Xoe(this.m_AudioContext, t)),
+      (this.m_MicNoiseGate = new Yoe(this.m_AudioContext, t)),
       this.m_MicInputGainNode.connect(this.m_MicNoiseGate.input),
       this.m_MicNoiseGate.output.connect(e));
   }
@@ -58024,7 +58024,7 @@ var q = class e {
           ),
           t.connect(this.m_MicInputGainNode));
         let r = this.m_AudioContext.createMediaStreamDestination();
-        (this.m_Settings.m_NoiseGateLevel == F_.k_ENoiseGateLevel_Off
+        (this.m_Settings.m_NoiseGateLevel == I_.k_ENoiseGateLevel_Off
           ? this.m_MicInputGainNode.connect(r)
           : this.SetupNoiseGateOnMic(r),
           e.getVideoTracks().forEach((e) => {
@@ -58035,7 +58035,7 @@ var q = class e {
               (e.enabled = this.m_bSendVideo));
           }),
           (e = r.stream));
-        let i = new z_();
+        let i = new B_();
         ((i.unique_id = e.id),
           (i.destination_node = r),
           (i.stream = e),
@@ -58066,7 +58066,7 @@ var q = class e {
               ? this.m_MicNoiseGate
               : this.m_MicNoiseGate.output),
           (this.m_MicVolumeMeter = void 0),
-          (this.m_MicVolumeMeter = new P_(a, this.m_AudioContext)),
+          (this.m_MicVolumeMeter = new F_(a, this.m_AudioContext)),
           (i.volume_meter = this.m_MicVolumeMeter),
           this.m_VoiceEchoLocalMic && this.m_MicNoiseGate == null
             ? this.m_MicInputGainNode.connect(i.output_gain_node)
@@ -58097,7 +58097,7 @@ var q = class e {
         ((this.m_VoiceCallState.m_eState = 3),
           (this.m_VoiceCallState.m_timeFinishedConnecting = performance.now()));
       this.m_micTestState.GetMicTestRecordingState() ==
-        I_.k_EMicTestRecordingState_RecordStarting &&
+        L_.k_EMicTestRecordingState_RecordStarting &&
         this.m_micTestState.RecordStream(e);
     }
   }
@@ -58168,7 +58168,7 @@ var q = class e {
       ((this.m_VoiceCallState.m_eState = 8),
       this.m_VoiceCallState.m_voiceChatID == ``)
     ) {
-      let e = L.Init(y_);
+      let e = L.Init(b_);
       (e
         .Body()
         .set_steamid_partner(
@@ -58181,7 +58181,7 @@ var q = class e {
           `(VoiceChat) InitiateOneOnOneVoiceChat request to ` +
             this.m_VoiceCallState.m_targetAccountID,
         ),
-        D_.RequestOneOnOneChat(
+        O_.RequestOneOnOneChat(
           this.m_CMInterface.GetServiceTransport(),
           e,
         ).then((e) => {
@@ -58284,7 +58284,7 @@ var q = class e {
   }
   OnSetUpdatedLocalDescriptionSuccess() {
     this.LogMsg(`(WebRTC) OnSetUpdatedLocalDescriptionSuccess`);
-    let e = L.Init(j_);
+    let e = L.Init(M_);
     (e.Body().set_ip_webrtc_server(this.m_VoiceCallState.m_webRTCServerIP),
       e.Body().set_port_webrtc_server(this.m_VoiceCallState.m_webRTCServerPort),
       e
@@ -58300,7 +58300,7 @@ var q = class e {
         .set_remote_description_version(
           this.m_VoiceCallState.m_nMostRecentRemoteDescriptionVersion,
         ),
-      M_.AcknowledgeUpdatedRemoteDescription(
+      N_.AcknowledgeUpdatedRemoteDescription(
         this.m_CMInterface.GetServiceTransport(),
         e,
       ).then((e) => {}));
@@ -58378,7 +58378,7 @@ var q = class e {
   SendVoiceStatusUpdate() {
     let e = this.IsMicMuted(),
       t = this.IsOutputMuted(),
-      n = L.Init(C_);
+      n = L.Init(w_);
     (n
       .Body()
       .set_user_steamid(this.m_CMInterface.steamid.ConvertTo64BitString()),
@@ -58394,7 +58394,7 @@ var q = class e {
           J.AudioPlaybackManager.GetLastObservedSampleRate(),
         ),
       n.Body().set_user_sends_video(this.m_bSendVideo),
-      D_.NotifyUserVoiceStatus(this.m_CMInterface.GetServiceTransport(), n),
+      O_.NotifyUserVoiceStatus(this.m_CMInterface.GetServiceTransport(), n),
       Ta(`WebChat.SetVoiceChatStatus`) &&
         SteamClient.WebChat.SetVoiceChatStatus(e, t));
   }
@@ -58402,7 +58402,7 @@ var q = class e {
     if (this.m_VoiceCallState.m_voiceChatID != e.voice_chatid()) return;
     let t = new W(e.user_steamid()).GetAccountID(),
       n = this.m_mapUserVoiceStatus.get(t);
-    ((n ??= new q_()),
+    ((n ??= new Y_()),
       (n.mic_muted_locally = e.user_muted_mic_locally()),
       (n.output_muted_locally = e.user_muted_output_locally()),
       (n.has_no_mic_for_session = e.user_has_no_mic_for_session()),
@@ -58450,7 +58450,7 @@ var q = class e {
           `(VoiceChat) Reached OnWebRTCConnectedAndVoiceChatConnected without voice chat id? Failing.`,
         ),
         this.EndVoiceChatInternal(!1)));
-    let t = L.Init(w_);
+    let t = L.Init(T_);
     (t.Body().set_voice_chatid(this.m_VoiceCallState.m_voiceChatID),
       t.Body().set_ssrc_my_sending_stream(e.ssrc()),
       t.Body().set_ip_webrtc_client(e.client_ip()),
@@ -58466,7 +58466,7 @@ var q = class e {
           J.AudioPlaybackManager.supports_audio_worklets,
         ),
       t.Body().set_user_agent(navigator.userAgent),
-      D_.UpdateVoiceChatWebRTCData(this.m_CMInterface.GetServiceTransport(), t)
+      O_.UpdateVoiceChatWebRTCData(this.m_CMInterface.GetServiceTransport(), t)
         .then((e) => {
           e.GetEResult() == 1
             ? ((this.m_VoiceCallState.m_eState = 10),
@@ -58483,7 +58483,7 @@ var q = class e {
               e.Body().send_client_voice_logs() &&
                 this.ScheduleClientVoiceLogsUpload(2),
               this.CheckConnection(),
-              this.BSupportsDataChannels() != v_.BHasDataChannels() &&
+              this.BSupportsDataChannels() != y_.BHasDataChannels() &&
                 this.RenegotiateSDP())
             : (this.LogMsg(
                 `(WebRTC) Error updating voice session with WebRTC session data ` +
@@ -58509,11 +58509,11 @@ var q = class e {
       (this.m_VoiceCallState.m_bPostedOneOnOneEndedMsg = !1),
       (this.m_VoiceCallState.m_chatRoom = null),
       (this.m_VoiceCallState.m_voiceChatID = t));
-    let n = L.Init(b_);
+    let n = L.Init(x_);
     (n.Body().set_steamid_partner(e.ConvertTo64BitString()),
       n.Body().set_accepted_request(!0),
       n.Body().set_voice_chatid(t),
-      D_.AnswerOneOnOneChat(this.m_CMInterface.GetServiceTransport(), n).then(
+      O_.AnswerOneOnOneChat(this.m_CMInterface.GetServiceTransport(), n).then(
         (t) => {
           t.GetEResult() == 1
             ? (e.GetAccountID() && this.DispatchSetVoiceChatActive(!0),
@@ -58527,11 +58527,11 @@ var q = class e {
       ));
   }
   OnRejectOneOnOneVoiceChat(e, t) {
-    let n = L.Init(b_);
+    let n = L.Init(x_);
     (n.Body().set_steamid_partner(e.ConvertTo64BitString()),
       n.Body().set_accepted_request(!1),
       n.Body().set_voice_chatid(t),
-      D_.AnswerOneOnOneChat(this.m_CMInterface.GetServiceTransport(), n).then(
+      O_.AnswerOneOnOneChat(this.m_CMInterface.GetServiceTransport(), n).then(
         (t) => {
           t.GetEResult() == 1 ||
             this.LogMsg(
@@ -58679,7 +58679,7 @@ var q = class e {
         t.forEach(function (t) {
           if (t.type == `inbound-rtp`) {
             if (t.mediaType == `audio`) {
-              let n = new Zoe();
+              let n = new Xoe();
               ((n.m_SSRC = t.ssrc),
                 (n.m_BytesReceived = t.bytesReceived),
                 (n.m_HeaderBytesReceived = t.headerBytesReceived),
@@ -58704,7 +58704,7 @@ var q = class e {
               let r = e.m_mapSSRCToAccountID.get(n.m_SSRC);
               r != null && e.m_mapAccountIDToAudioStats.set(r, n);
             } else if (t.mediaType == `video`) {
-              let n = new Qoe();
+              let n = new G_();
               ((n.m_SSRC = t.ssrc),
                 (n.m_BytesReceived = t.bytesReceived),
                 (n.m_HeaderBytesReceived = t.headerBytesReceived),
@@ -58871,7 +58871,7 @@ var q = class e {
         e > t &&
           (this.LogMsg(
             `(VoiceChat) Failure! Gave up after more than one minute trying to connect, last state was ` +
-              V_(this.m_VoiceCallState.m_eState) +
+              H_(this.m_VoiceCallState.m_eState) +
               `(` +
               this.m_VoiceCallState.m_eState +
               `)`,
@@ -58879,7 +58879,7 @@ var q = class e {
           this.EndVoiceChatInternal(!1)),
         this.LogMsg(
           `(VoiceChat) Still trying to connect to voice chat/webrtc ` +
-            V_(this.m_VoiceCallState.m_eState) +
+            H_(this.m_VoiceCallState.m_eState) +
             `(` +
             this.m_VoiceCallState.m_eState +
             `) ` +
@@ -58948,13 +58948,13 @@ var q = class e {
   }
   InitiateVoiceChat(e, t) {
     (this.m_micTestState.GetMicTestRecordingState() !=
-      I_.k_EMicTestRecordingState_Off &&
+      L_.k_EMicTestRecordingState_Off &&
       (e != 0 || t != null) &&
       this.m_micTestState.DiscardMicTestRecording(),
       t &&
-        ((v_.ActiveDataChannelSupplier = this),
-        (p_.session = { groupID: t.groupID, roomID: t.chatID })));
-    let n = new R_.UAParser(navigator.userAgent).getResult(),
+        ((y_.ActiveDataChannelSupplier = this),
+        (m_.session = { groupID: t.groupID, roomID: t.chatID })));
+    let n = new z_.UAParser(navigator.userAgent).getResult(),
       r = n.browser.name == `Chrome`,
       i = n.browser.name == `Edge` && n.engine.name == `Blink`;
     if (!r && !i) {
@@ -59138,7 +59138,7 @@ var q = class e {
       return;
     }
     this.m_bClientSideLogsUploadInProgress = !0;
-    let e = L.Init(E_);
+    let e = L.Init(D_);
     e.Body().set_voice_chatid(this.m_VoiceCallState.m_voiceChatID);
     let t = this.m_rgLogLines.slice(this.m_nLastLogLineUploaded);
     e.Body().set_client_voice_logs_new_lines(
@@ -59146,7 +59146,7 @@ var q = class e {
 `),
     );
     let n = t.length;
-    D_.UploadClientVoiceChatLogs(this.m_CMInterface.GetServiceTransport(), e)
+    O_.UploadClientVoiceChatLogs(this.m_CMInterface.GetServiceTransport(), e)
       .then((e) => {
         (e.GetEResult() == 1
           ? ((this.m_nLastLogLineUploaded += n),
@@ -59179,12 +59179,12 @@ var q = class e {
         (ClearBackgroundTimeout(this.m_StatsTimeout), 0)),
       this.DispatchSetVoiceChatActive(!1),
       this.m_micTestState.GetMicTestRecordingState() ==
-      I_.k_EMicTestRecordingState_RecordStarting
+      L_.k_EMicTestRecordingState_RecordStarting
         ? this.m_micTestState.SetMicTestRecordingState(
-            I_.k_EMicTestRecordingState_Off,
+            L_.k_EMicTestRecordingState_Off,
           )
         : this.m_micTestState.GetMicTestRecordingState() ==
-            I_.k_EMicTestRecordingState_Recording &&
+            L_.k_EMicTestRecordingState_Recording &&
           this.m_micTestState.DiscardMicTestRecording(),
       this.m_VoiceCallState.m_eState == 0)
     )
@@ -59194,7 +59194,7 @@ var q = class e {
         let e = this.m_VoiceCallState.m_targetAccountID;
         this.m_VoiceCallState.m_targetAccountID = 0;
         let t = this.m_VoiceCallState.m_voiceChatID,
-          n = L.Init(S_);
+          n = L.Init(C_);
         (n
           .Body()
           .set_steamid_partner(
@@ -59202,13 +59202,13 @@ var q = class e {
           ),
           n.Body().set_voice_chatid(this.m_VoiceCallState.m_voiceChatID));
         let r = this.m_VoiceCallState.m_eState;
-        D_.LeaveOneOnOneChat(this.m_CMInterface.GetServiceTransport(), n).then(
+        O_.LeaveOneOnOneChat(this.m_CMInterface.GetServiceTransport(), n).then(
           (n) => {
             if (n.GetEResult() == 1) {
               if (
                 (this.LogMsg(`(VoiceChat) Left voice chat with ` + e), r == 10)
               ) {
-                let n = new J_();
+                let n = new X_();
                 ((n.partner_accountid =
                   this.m_CMInterface.steamid.GetAccountID()),
                   (n.voice_chatid = t),
@@ -59244,7 +59244,7 @@ var q = class e {
           },
         );
       }
-      ((v_.ActiveDataChannelSupplier = void 0),
+      ((y_.ActiveDataChannelSupplier = void 0),
         this.m_mapUserVoiceStatus.clear());
     }
     (this.m_mapSSRCToAccountID.clear(),
@@ -59469,7 +59469,7 @@ var q = class e {
   w([S.bound], q.prototype, `ScheduledInitiate`, null),
   w([S.bound], q.prototype, `OnRequestMicrophoneAccess`, null),
   w([S.bound], q.prototype, `UploadClientSideVoiceLogs`, null));
-function X_(e, ...t) {
+function Q_(e, ...t) {
   let n = [],
     r = new RegExp(/(.*?)<(\d+)>(.*?)<\/(\2)>/, `gs`),
     i = 0,
@@ -59478,7 +59478,7 @@ function X_(e, ...t) {
     ((i += a[0].length), n.push(a[1]));
     let e = parseInt(a[2]),
       r = a[3] || ``,
-      o = X_(r, ...t),
+      o = Q_(r, ...t),
       s =
         e >= 1 && e <= t.length && t[e - 1]
           ? K.cloneElement(t[e - 1], {}, r ? o : null)
@@ -59487,10 +59487,10 @@ function X_(e, ...t) {
   }
   return (n.push(e.substr(i)), K.createElement(K.Fragment, null, ...n));
 }
-function Z_(e) {
+function $_(e) {
   return e.toLocaleString(qn());
 }
-async function Q_(e, t, n = !0, r) {
+async function ev(e, t, n = !0, r) {
   let i = performance.now(),
     a = [],
     o = (t, n) => {
@@ -59501,41 +59501,41 @@ async function Q_(e, t, n = !0, r) {
       let s = performance.now();
       try {
         let c = r();
-        if (tv(c))
+        if (rv(c))
           return c.then(
             () => {
-              ($_(`${e} - ${t}`, s), n && a.push(ev(`async ${t}`, i)));
+              (tv(`${e} - ${t}`, s), n && a.push(nv(`async ${t}`, i)));
             },
             (e) => o(e, t),
           );
-        ($_(`${e} - ${t}`, s), n && a.push(ev(t, s)));
+        (tv(`${e} - ${t}`, s), n && a.push(nv(t, s)));
       } catch (e) {
         o(e, t);
       }
       return null;
     }),
   ),
-    $_(e, i),
+    tv(e, i),
     n &&
-      (console.groupCollapsed(ev(e, i)),
+      (console.groupCollapsed(nv(e, i)),
       a.forEach((e) => console.log(e)),
       console.groupEnd()));
 }
-function $_(e, t) {
+function tv(e, t) {
   try {
     performance.measure(e, { start: t, end: performance.now() });
   } catch {}
 }
-function ev(e, t) {
-  return `${e} - ${Z_(performance.now() - t)}ms`;
+function nv(e, t) {
+  return `${e} - ${$_(performance.now() - t)}ms`;
 }
-function tv(e) {
+function rv(e) {
   return (
     e && typeof e == `object` && `then` in e && typeof e.then == `function`
   );
 }
-var nv = new Go(`FriendsUI`).Debug;
-function rv(e, t) {
+var iv = new Go(`FriendsUI`).Debug;
+function av(e, t) {
   return function (...t) {
     J.ready_to_render
       ? e.apply(this, t)
@@ -59547,15 +59547,15 @@ function rv(e, t) {
         );
   };
 }
-function iv(e, t, n) {
-  return { value: rv(n.value, t) };
+function ov(e, t, n) {
+  return { value: av(n.value, t) };
 }
-function av(e) {
-  return rv(e, e.name);
+function sv(e) {
+  return av(e, e.name);
 }
-var ov = class {},
-  sv = class {},
-  cv = class e {
+var cv = class {},
+  lv = class {},
+  uv = class e {
     m_CMInterface;
     m_BrowserContextDefaultTarget = zr;
     m_ChatRoomBBCodeParser;
@@ -59682,7 +59682,7 @@ var ov = class {},
     InitInternal(e, t, n = []) {
       ((this.m_CMInterface = e),
         (this.m_NotificationManager = t),
-        Q_(`FriendsUI ReadyToRender`, [
+        ev(`FriendsUI ReadyToRender`, [
           [`FriendStore (friendsui)`, () => this.m_FriendStore.Init(e)],
           [`ChatStore`, () => this.m_ChatStore.Init(e, this.m_VoiceChatStore)],
           [`Clock drift`, () => this.InitAdjustClockDriftFromServer()],
@@ -59699,7 +59699,7 @@ var ov = class {},
           ...n,
         ]).then(
           () => {
-            (nv(`Ready To Render promises succeeded`), this.SetReadyToRender());
+            (iv(`Ready To Render promises succeeded`), this.SetReadyToRender());
           },
           (e) => {
             (console.error(`Ready To Render promise failed: `, e),
@@ -59770,7 +59770,7 @@ var ov = class {},
     async SetReadyToRender() {
       if (
         !this.m_bReadyToRender &&
-        (nv(
+        (iv(
           `FriendsUI ready to render after ${performance.now() - e.sm_msStartup}ms`,
         ),
         (this.m_bReadyToRender = !0),
@@ -59794,7 +59794,7 @@ var ov = class {},
       return this.m_BrowserContextDefaultTarget;
     }
     SetDefaultPopupContext(e) {
-      (nv(`Set default popup context: ` + e.m_unPID),
+      (iv(`Set default popup context: ` + e.m_unPID),
         (this.m_BrowserContextDefaultTarget = e));
     }
     CreateNewTabFromUniqueID(e, t, n, r) {
@@ -59906,16 +59906,16 @@ var ov = class {},
       ]);
     }
   };
-(w([y], cv.prototype, `m_bReadyToRender`, void 0),
-  w([c], cv.prototype, `ready_to_render`, null));
+(w([y], uv.prototype, `m_bReadyToRender`, void 0),
+  w([c], uv.prototype, `ready_to_render`, null));
 var J = void 0;
-function lv() {
+function dv() {
   return ss(() => J.FriendStore.self?.persona?.m_gameid ?? `0`);
 }
-function uv() {
-  return lv() != `0`;
+function fv() {
+  return dv() != `0`;
 }
-var dv = class {
+var pv = class {
     m_FriendStore;
     constructor(e) {
       this.m_FriendStore = e;
@@ -59937,7 +59937,7 @@ var dv = class {
       return Promise.resolve(!0);
     }
   },
-  fv = class extends dv {
+  mv = class extends pv {
     DisplayNotification(e, t, n = {}) {
       if (e.tag) {
         let n = JSON.stringify(e);
@@ -59966,7 +59966,7 @@ var dv = class {
       return Promise.resolve();
     }
   },
-  pv = class extends dv {
+  hv = class extends pv {
     GetNotificationPermissionLevel() {
       if (typeof Notification > `u`) return `unsupported`;
       let e = Notification.permission;
@@ -60012,7 +60012,7 @@ var dv = class {
             });
     }
   },
-  mv = class e extends Im {
+  gv = class e extends Im {
     m_steamID;
     m_tabset;
     m_info = void 0;
@@ -60048,7 +60048,7 @@ var dv = class {
     }
     GetTabName() {
       let e = this.m_info && this.m_info.m_strTitle;
-      return !e && ds.bValid ? ds.name : e;
+      return !e && _s.bValid ? _s.name : e;
     }
     GetUniqueID() {
       return `br` + this.m_steamID.GetAccountID();
@@ -60086,12 +60086,12 @@ var dv = class {
     }
     FocusTextInput() {}
   };
-(w([y], mv.prototype, `m_info`, void 0),
-  w([y], mv.prototype, `m_bShowWatchPromptDialog`, void 0),
-  w([y], mv.prototype, `m_watchPromptInitialFriend`, void 0),
-  w([S], mv.prototype, `ShowWatchPromptDialog`, null),
-  w([S], mv.prototype, `HideWatchPromptDialog`, null));
-var hv = class {
+(w([y], gv.prototype, `m_info`, void 0),
+  w([y], gv.prototype, `m_bShowWatchPromptDialog`, void 0),
+  w([y], gv.prototype, `m_watchPromptInitialFriend`, void 0),
+  w([S], gv.prototype, `ShowWatchPromptDialog`, null),
+  w([S], gv.prototype, `HideWatchPromptDialog`, null));
+var _v = class {
     m_data;
     m_bDropConsumed = !1;
     m_onDropCompleteCallbacks = new b();
@@ -60152,8 +60152,8 @@ var hv = class {
       return this.m_onDropCompleteCallbacks.Register(e);
     }
   },
-  gv = 3,
-  _v = class {
+  vv = 3,
+  yv = class {
     m_fnFillAppUsabilityMetrics;
     constructor(e, t) {
       ((this.m_fnFillAppUsabilityMetrics = e),
@@ -60163,7 +60163,7 @@ var hv = class {
             let t = L.Init(ru);
             return (
               t.Body().set_metrics_run_id(e.Body().metrics_run_id()),
-              t.Body().set_metrics_version(gv),
+              t.Body().set_metrics_version(vv),
               t.Body().set_client_build(T.BUILD_TIMESTAMP),
               t.Body().set_in_web(!T.IN_CLIENT),
               J.ready_to_render || (await Ce(() => J.ready_to_render)),
@@ -60184,14 +60184,14 @@ var hv = class {
         ));
     }
   },
-  Y = Iee();
-function vv() {
+  Y = Fee();
+function bv() {
   return (0, Y.jsx)(di, {});
 }
-function yv() {
+function xv() {
   return je() ? (0, Y.jsx)(Ga, {}) : (0, Y.jsx)(Hr, {});
 }
-var bv = U((e) => {
+var Sv = U((e) => {
     let { persona: t, className: n, ...r } = e;
     if (!t || !t.is_online) return null;
     let i = t.HasStateFlag(512),
@@ -60206,7 +60206,7 @@ var bv = U((e) => {
             className: H(n, `da-aiolTzeA-`, `blHJJNodWx8-`, Ip(t)),
             title: F(`#Platform_Hint_Mobile`),
             ...r,
-            children: (0, Y.jsx)(vv, {}),
+            children: (0, Y.jsx)(bv, {}),
           }),
         a &&
           (0, Y.jsx)(`div`, {
@@ -60239,17 +60239,17 @@ var bv = U((e) => {
       ],
     });
   }),
-  xv = `SF1sJnuMqxw-`,
-  Sv = `rALHh8gNXzk-`,
-  Cv = `BPUdGzLfnOs-`,
-  wv = `JOLhLnwh07k-`,
-  Tv = `ZNkrEoiqVl8-`,
-  Ev = `QJ-7IJ25nrU-`,
-  Dv = `PxCAsy1vdvA-`,
-  Ov = `mJ-ovG6Q-Nw-`,
-  kv = class extends K.Component {
+  Cv = `SF1sJnuMqxw-`,
+  wv = `rALHh8gNXzk-`,
+  Tv = `BPUdGzLfnOs-`,
+  Ev = `JOLhLnwh07k-`,
+  Dv = `ZNkrEoiqVl8-`,
+  Ov = `QJ-7IJ25nrU-`,
+  kv = `PxCAsy1vdvA-`,
+  Av = `mJ-ovG6Q-Nw-`,
+  jv = class extends K.Component {
     static get hoverClass() {
-      return Ov;
+      return Av;
     }
     render() {
       let {
@@ -60262,10 +60262,10 @@ var bv = U((e) => {
         } = this.props,
         o = ``;
       return (
-        r == `medium` ? (o = Cv) : r == `large` && (o = wv),
+        r == `medium` ? (o = Tv) : r == `large` && (o = Ev),
         (0, Y.jsxs)(`div`, {
           className: H(
-            xv,
+            Cv,
             e.online_state,
             n,
             t && `h-MpRJExIDY-`,
@@ -60276,17 +60276,17 @@ var bv = U((e) => {
           children: [
             (0, Y.jsx)(`div`, {
               "data-text": `Z`,
-              className: H(Sv, Tv),
+              className: H(wv, Dv),
               children: `Z`,
             }),
             (0, Y.jsx)(`div`, {
               "data-text": `Z`,
-              className: H(Sv, Ev),
+              className: H(wv, Ov),
               children: `Z`,
             }),
             (0, Y.jsx)(`div`, {
               "data-text": `Z`,
-              className: H(Sv, Dv),
+              className: H(wv, kv),
               children: `Z`,
             }),
           ],
@@ -60294,44 +60294,44 @@ var bv = U((e) => {
       );
     }
   };
-kv = w([U], kv);
-var Av = `tJCpCo5r9dY-`,
-  jv = `vOGePKVOcl4-`,
-  Mv = `W9WrG6H-58k-`,
-  Nv = `gVMK7GEJtxc-`,
-  Pv = `y9n13dnyfCw-`,
-  Fv = `_84ZaP76AcBk-`,
-  Iv = `_5YE4gQ-Aa54-`,
-  Lv = `_11qqBHZE40o-`,
-  Rv = `muiMo43G1Mg-`,
-  zv = `c8rm5taJRsE-`,
-  Bv = `ih7RbrXvcd0-`,
-  Vv = `aLLtr4iXlQQ-`,
-  Hv = `yVNUkOCIdd4-`,
-  Uv = `_1m1KTkH3GjI-`,
-  Wv = `yjHG9mbKfm4-`,
-  Gv = `mwHzy7NJhJk-`,
-  Kv = `VuzjFfrri28-`,
-  qv = `Bw6VX4ofFas-`,
-  Jv = `A28yS0adoTw-`,
-  Yv = `W4juJFR0EN8-`,
-  Xv = `UGtn0gSxtMk-`,
-  Zv = `IdfuZLuribQ-`,
-  Qv = `DCC9W4izxl0-`,
-  $v = `KyChXFxK0cQ-`,
-  ey = `_4-gcw3hITg8-`,
-  ty = `Vu9XIZWBmwQ-`,
-  ny = `-ZWvjbdSHXw-`,
-  ry = `ayL7gitFbYs-`,
-  iy = `hTquQzAOTec-`,
-  ay = `fGoygYjbW50-`,
-  oy = `GfwCcJI8Vgc-`,
-  sy = `yk9Vhsv1R1I-`,
-  cy = `_09eWVnweoF8-`,
-  ly = `tF7oTMhWdDg-`,
-  uy = `_19GIiDBM-wg-`,
-  dy = `Uw1JA4OREuk-`;
-function fy(e) {
+jv = w([U], jv);
+var Mv = `tJCpCo5r9dY-`,
+  Nv = `vOGePKVOcl4-`,
+  Pv = `W9WrG6H-58k-`,
+  Fv = `gVMK7GEJtxc-`,
+  Iv = `y9n13dnyfCw-`,
+  Lv = `_84ZaP76AcBk-`,
+  Rv = `_5YE4gQ-Aa54-`,
+  zv = `_11qqBHZE40o-`,
+  Bv = `muiMo43G1Mg-`,
+  Vv = `c8rm5taJRsE-`,
+  Hv = `ih7RbrXvcd0-`,
+  Uv = `aLLtr4iXlQQ-`,
+  Wv = `yVNUkOCIdd4-`,
+  Gv = `_1m1KTkH3GjI-`,
+  Kv = `yjHG9mbKfm4-`,
+  qv = `mwHzy7NJhJk-`,
+  Jv = `VuzjFfrri28-`,
+  Yv = `Bw6VX4ofFas-`,
+  Xv = `A28yS0adoTw-`,
+  Zv = `W4juJFR0EN8-`,
+  Qv = `UGtn0gSxtMk-`,
+  $v = `IdfuZLuribQ-`,
+  ey = `DCC9W4izxl0-`,
+  ty = `KyChXFxK0cQ-`,
+  ny = `_4-gcw3hITg8-`,
+  ry = `Vu9XIZWBmwQ-`,
+  iy = `-ZWvjbdSHXw-`,
+  ay = `ayL7gitFbYs-`,
+  oy = `hTquQzAOTec-`,
+  sy = `fGoygYjbW50-`,
+  cy = `GfwCcJI8Vgc-`,
+  ly = `yk9Vhsv1R1I-`,
+  uy = `_09eWVnweoF8-`,
+  dy = `tF7oTMhWdDg-`,
+  fy = `_19GIiDBM-wg-`,
+  py = `Uw1JA4OREuk-`;
+function my(e) {
   let {
       rgSources: t,
       onIncrementalError: n,
@@ -60376,33 +60376,33 @@ function fy(e) {
     (0, Y.jsx)(`img`, { ref: m, ...o, src: f, onError: p, alt: i }, u)
   );
 }
-var py = `data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2NjIpLCBxdWFsaXR5ID0gOTAK/9sAQwADAgIDAgIDAwMDBAMDBAUIBQUEBAUKBwcGCAwKDAwLCgsLDQ4SEA0OEQ4LCxAWEBETFBUVFQwPFxgWFBgSFBUU/9sAQwEDBAQFBAUJBQUJFA0LDRQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQU/8AAEQgAIAAgAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8A/P4mW5nmllmeSR3LMzMSSc1a07R73V72KzsILi9u5TiOC2RpJHPoFGSarQ/ef6n+de4fAn9oaL4D+DfGX9i6Uf8AhO9XSKDT9eZY3WxiDZcBGByTkn0JCZBxQB41qeiX+iXslnqNtdWF3H9+3uo2jkX6q2CKpgy208MsUzxyI4ZWViCDmvsr9rrUdT1j9nb4T6h8RBbH4qXUs0zMsSxXJ04hivnKoAU5MPGBg7uM7q+NpvvJ9R/OgAh+8/1P867T4POI/iz4Mc6U+u7NZtG/suPbuu8TKfKG4hct93njnmuKIltp5opYXjkRyrKykEHNWbDVbvSr63vbKaezvLeRZYbi3ZkkidTlWVhyCCMgjpQB6l+1F411nx58dPFWpa5a3mnXaXP2ZNOvXVpLKNBhYflJUY5PB5JJ6k15LN95PqP51a1PWr7WtQnvtRuLm/vrhzJNc3TtJLIx6lmbJJ9zVQCW5nhiiheSR3CqqqSSc0Af/9k=`,
-  my = `data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2NjIpLCBxdWFsaXR5ID0gODAK/9sAQwAGBAUGBQQGBgUGBwcGCAoQCgoJCQoUDg8MEBcUGBgXFBYWGh0lHxobIxwWFiAsICMmJykqKRkfLTAtKDAlKCko/9sAQwEHBwcKCAoTCgoTKBoWGigoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgo/8AAEQgAQABAAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8A8Inmk8+T94/3j/EfWmedJ/z0f/vo0T/6+T/eP86ZQA/zpP8Ano//AH0aPOk/56P/AN9GmVo6Loeq65M0Wj6ddXrr94QRF9v1I6fjQBR86T/no/8A30aPOk/56P8A99GtHW/Dus6GV/tjS7yyD8K00RVW+h6GsugB/nSf89H/AO+jT4JpPPj/AHj/AHh/EfWoafB/r4/94fzoAJ/9fJ/vH+dMp8/+vk/3j/OmUAXdE099W1mw06Jgsl3PHApPYswUH9a+qPF3iHSPhF4S0+003TxK0hMcEAbZvIA3SO2OvIz6k18nW88ttcRz28jxTRMHSRGKsrA5BBHQg1b1TWdT1fy/7V1G8vfLzs+0TNJtz1xknHQUAfUXw+8c6Z8UdN1HS9V0xIpUTM1s7eYkiE43KcAgg/lxg180+NtEHhzxZqmkqxdLWcojHqUPK598EV9CfBbwpF4G8J3fiLxA4trm5hEsnmceRCOQD/tHqR9B1r568a63/wAJH4r1TVghRLqYuinqE6KD74AoAxafB/r4/wDeH86ZT4P9fH/vD+dABP8A6+T/AHj/ADplPn/18n+8f50ygArt/gtpltq/xK0e2vYxJArPMUYZDFEZhn2yBXEV0/w203VNX8YWdloOoHTtQkWQx3IZl2gISeV55AI/GgD1H9pvxPdi/s/DcDGOz8pbqfHWRizBQfYbc/U+1eD12PxW0fWtE8Tpa+I9UOqXpt0cTl2bCEthctz1B/OuOoAKfB/r4/8AeH86ZT4P9fH/ALw/nQAT/wCvk/3j/OmVNPDJ58n7t/vH+E+tM8mT/nm//fJoAZV7Q9Xv9C1KLUNJuGtryMEJIoBIyCD1BHQmqnkyf883/wC+TR5Mn/PN/wDvk0AaHiHXtT8RX4vdau2u7oIIxIygHaCSBwB6msyn+TJ/zzf/AL5NHkyf883/AO+TQAynwf6+P/eH86PJk/55v/3yafBDJ58f7t/vD+E+tAH/2Q==`,
-  hy = new URL(
+var hy = `data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2NjIpLCBxdWFsaXR5ID0gOTAK/9sAQwADAgIDAgIDAwMDBAMDBAUIBQUEBAUKBwcGCAwKDAwLCgsLDQ4SEA0OEQ4LCxAWEBETFBUVFQwPFxgWFBgSFBUU/9sAQwEDBAQFBAUJBQUJFA0LDRQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQU/8AAEQgAIAAgAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8A/P4mW5nmllmeSR3LMzMSSc1a07R73V72KzsILi9u5TiOC2RpJHPoFGSarQ/ef6n+de4fAn9oaL4D+DfGX9i6Uf8AhO9XSKDT9eZY3WxiDZcBGByTkn0JCZBxQB41qeiX+iXslnqNtdWF3H9+3uo2jkX6q2CKpgy208MsUzxyI4ZWViCDmvsr9rrUdT1j9nb4T6h8RBbH4qXUs0zMsSxXJ04hivnKoAU5MPGBg7uM7q+NpvvJ9R/OgAh+8/1P867T4POI/iz4Mc6U+u7NZtG/suPbuu8TKfKG4hct93njnmuKIltp5opYXjkRyrKykEHNWbDVbvSr63vbKaezvLeRZYbi3ZkkidTlWVhyCCMgjpQB6l+1F411nx58dPFWpa5a3mnXaXP2ZNOvXVpLKNBhYflJUY5PB5JJ6k15LN95PqP51a1PWr7WtQnvtRuLm/vrhzJNc3TtJLIx6lmbJJ9zVQCW5nhiiheSR3CqqqSSc0Af/9k=`,
+  gy = `data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2NjIpLCBxdWFsaXR5ID0gODAK/9sAQwAGBAUGBQQGBgUGBwcGCAoQCgoJCQoUDg8MEBcUGBgXFBYWGh0lHxobIxwWFiAsICMmJykqKRkfLTAtKDAlKCko/9sAQwEHBwcKCAoTCgoTKBoWGigoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgo/8AAEQgAQABAAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8A8Inmk8+T94/3j/EfWmedJ/z0f/vo0T/6+T/eP86ZQA/zpP8Ano//AH0aPOk/56P/AN9GmVo6Loeq65M0Wj6ddXrr94QRF9v1I6fjQBR86T/no/8A30aPOk/56P8A99GtHW/Dus6GV/tjS7yyD8K00RVW+h6GsugB/nSf89H/AO+jT4JpPPj/AHj/AHh/EfWoafB/r4/94fzoAJ/9fJ/vH+dMp8/+vk/3j/OmUAXdE099W1mw06Jgsl3PHApPYswUH9a+qPF3iHSPhF4S0+003TxK0hMcEAbZvIA3SO2OvIz6k18nW88ttcRz28jxTRMHSRGKsrA5BBHQg1b1TWdT1fy/7V1G8vfLzs+0TNJtz1xknHQUAfUXw+8c6Z8UdN1HS9V0xIpUTM1s7eYkiE43KcAgg/lxg180+NtEHhzxZqmkqxdLWcojHqUPK598EV9CfBbwpF4G8J3fiLxA4trm5hEsnmceRCOQD/tHqR9B1r568a63/wAJH4r1TVghRLqYuinqE6KD74AoAxafB/r4/wDeH86ZT4P9fH/vD+dABP8A6+T/AHj/ADplPn/18n+8f50ygArt/gtpltq/xK0e2vYxJArPMUYZDFEZhn2yBXEV0/w203VNX8YWdloOoHTtQkWQx3IZl2gISeV55AI/GgD1H9pvxPdi/s/DcDGOz8pbqfHWRizBQfYbc/U+1eD12PxW0fWtE8Tpa+I9UOqXpt0cTl2bCEthctz1B/OuOoAKfB/r4/8AeH86ZT4P9fH/ALw/nQAT/wCvk/3j/OmVNPDJ58n7t/vH+E+tM8mT/nm//fJoAZV7Q9Xv9C1KLUNJuGtryMEJIoBIyCD1BHQmqnkyf883/wC+TR5Mn/PN/wDvk0AaHiHXtT8RX4vdau2u7oIIxIygHaCSBwB6msyn+TJ/zzf/AL5NHkyf883/AO+TQAynwf6+P/eH86PJk/55v/3yafBDJ58f7t/vD+E+tAH/2Q==`,
+  _y = new URL(
     `../../images/webui/avatar_default_full.jpg?v=valveisgoodatcaching`,
     import.meta.url,
   ).href,
-  gy = `smhvevvCFp8-`,
-  _y = `EeWmhKXgAF8-`,
-  vy = `_2KbeoaNSkCU-`,
-  yy = `I42isOrglng-`;
-function by(e) {
+  vy = `smhvevvCFp8-`,
+  yy = `EeWmhKXgAF8-`,
+  by = `_2KbeoaNSkCU-`,
+  xy = `I42isOrglng-`;
+function Sy(e) {
   switch (e) {
     case `X-Small`:
     case `Small`:
-      return py;
+      return hy;
     case `Medium`:
     case `MediumLarge`:
-      return my;
+      return gy;
     case `Large`:
     case `X-Large`:
     case `FillArea`:
-      return hy;
+      return _y;
     default:
-      return (ne(e, `Unhandled size ${e}`), my);
+      return (ne(e, `Unhandled size ${e}`), gy);
   }
 }
-var xy = K.memo(function (e) {
+var Cy = K.memo(function (e) {
     let {
         strAvatarURL: t,
         size: n = `Medium`,
@@ -60416,14 +60416,14 @@ var xy = K.memo(function (e) {
         if (kn(t)) return { rgSources: [t], bClientAsset: !0 };
         let e = [];
         return (
-          t && e.push(t), e.push(by(n)), { rgSources: e, bClientAsset: !1 }
+          t && e.push(t), e.push(Sy(n)), { rgSources: e, bClientAsset: !1 }
         );
       }, [t, n]);
     return (0, Y.jsxs)(`div`, {
-      className: H(gy, `avatarHolder`, `no-drag`, n, r),
+      className: H(vy, `avatarHolder`, `no-drag`, n, r),
       ...s,
       children: [
-        (0, Y.jsx)(`div`, { className: H(_y, `avatarStatus`, a), style: i }),
+        (0, Y.jsx)(`div`, { className: H(yy, `avatarStatus`, a), style: i }),
         l &&
           (0, Y.jsx)(`img`, {
             className: H(`SZjygYPGg9E-`, `avatar`),
@@ -60431,7 +60431,7 @@ var xy = K.memo(function (e) {
             draggable: !1,
           }),
         !l &&
-          (0, Y.jsx)(fy, {
+          (0, Y.jsx)(my, {
             className: H(`SZjygYPGg9E-`, `avatar`),
             rgSources: c,
             draggable: !1,
@@ -60440,7 +60440,7 @@ var xy = K.memo(function (e) {
       ],
     });
   }),
-  Sy = class extends K.Component {
+  wy = class extends K.Component {
     render() {
       let {
           persona: e,
@@ -60461,7 +60461,7 @@ var xy = K.memo(function (e) {
                 : (t == `Large` || t == `X-Large` || t == `FillArea`) &&
                   (o = e.avatar_url_full))
             : i && (o = i),
-        (0, Y.jsx)(xy, {
+        (0, Y.jsx)(Cy, {
           strAvatarURL: o,
           size: t,
           className: H(Ip(e), r),
@@ -60470,8 +60470,8 @@ var xy = K.memo(function (e) {
       );
     }
   };
-Sy = w([U], Sy);
-var Cy = U((e) => {
+wy = w([U], wy);
+var Ty = U((e) => {
     let { profileItem: t, className: n, bDisableAnimation: r, ...i } = e;
     if (!t || !t.image_small || t.image_small.length == 0) return null;
     let a = r ? t.image_large : t.image_small;
@@ -60480,13 +60480,13 @@ var Cy = U((e) => {
       a.startsWith(`https://`) ||
         (a = T.MEDIA_CDN_COMMUNITY_URL + `images/` + a),
       (0, Y.jsx)(`div`, {
-        className: H(vy, n, `avatarFrame`),
+        className: H(by, n, `avatarFrame`),
         ...i,
-        children: (0, Y.jsx)(`img`, { className: yy, src: a }),
+        children: (0, Y.jsx)(`img`, { className: xy, src: a }),
       })
     );
   }),
-  wy = class extends K.Component {
+  Ey = class extends K.Component {
     m_timer;
     constructor(e) {
       (super(e),
@@ -60555,12 +60555,12 @@ var Cy = U((e) => {
         onMouseEnter: () =>
           this.setState({ bAnimate: this.props.loopDuration != `None` }),
         onMouseLeave: () => this.SetupAnimationTimer(),
-        children: (0, Y.jsxs)(Sy, {
+        children: (0, Y.jsxs)(wy, {
           animatedAvatar: c,
           ...s,
           children: [
             r,
-            (0, Y.jsx)(Cy, {
+            (0, Y.jsx)(Ty, {
               profileItem: n ?? null,
               bDisableAnimation: a && !this.state.bAnimate,
             }),
@@ -60569,8 +60569,8 @@ var Cy = U((e) => {
       });
     }
   };
-wy = w([U], wy);
-var Ty = class {
+Ey = w([U], Ey);
+var Dy = class {
     reactNodes = [];
     AppendText(e, t = !1) {
       e.length &&
@@ -60595,7 +60595,7 @@ var Ty = class {
       return this.reactNodes;
     }
   },
-  Ey = class {
+  Oy = class {
     m_decoratedAccumulator;
     constructor(e) {
       (I(e, `decorated accumulator cannot be null`),
@@ -60611,7 +60611,7 @@ var Ty = class {
       return this.m_decoratedAccumulator.GetElements();
     }
   },
-  Dy = class extends Ey {
+  ky = class extends Oy {
     constructor(e) {
       super(e);
     }
@@ -60634,7 +60634,7 @@ var Ty = class {
         }));
     }
   },
-  Oy = class {
+  Ay = class {
     m_fnAccumulatorFactory;
     m_dictComponents;
     constructor(e, t) {
@@ -60643,7 +60643,7 @@ var Ty = class {
         (this.m_fnAccumulatorFactory = t));
     }
     Parse(e, t, n = !0) {
-      let r = jy(e || ``, n);
+      let r = Ny(e || ``, n);
       return this.Parse_BuildElements(r, t);
     }
     Parse_BuildElements(e, t) {
@@ -60718,7 +60718,7 @@ var Ty = class {
       return n.GetElements();
     }
   };
-function ky(e, t, n = 0) {
+function jy(e, t, n = 0) {
   let { type: r, text: i = `` } = t;
   if (r == 2) {
     let t = i.indexOf(`=`),
@@ -60730,20 +60730,20 @@ function ky(e, t, n = 0) {
     (t > 0
       ? ((a = i.substr(0, t).toLocaleLowerCase()),
         (s = i.substr(t)),
-        (o = My(s)))
+        (o = Py(s)))
       : ((o = {}), (a = i.toLocaleLowerCase())),
       e.push({ type: r, text: i, tag: a, args: o, rawargs: s }));
   } else r != 0 && e.push({ type: r, text: i });
   return { type: n, text: `` };
 }
-function Ay(e) {
+function My(e) {
   let t = ``;
   return (
     e.type == 3 ? (t = `[/`) : e.type == 2 && (t = `[`),
     { type: 1, text: t + (e.text ?? ``) }
   );
 }
-function jy(e, t) {
+function Ny(e, t) {
   let n = [],
     r = { type: 0, text: `` },
     i = !1,
@@ -60760,16 +60760,16 @@ function jy(e, t) {
       case 2:
       case 3:
         if (c == `/` && a) ((r.type = 3), (r.text = ``), (a = !1));
-        else if (c == `[` && !i) ((r = ky(n, Ay(r), 2)), (a = !0));
+        else if (c == `[` && !i) ((r = jy(n, My(r), 2)), (a = !0));
         else if (c == `]` && !i) {
           let e = r.type == 2 && r.text?.toLocaleLowerCase() == `noparse`,
             t = r.type == 3 && r.text?.toLocaleLowerCase() == `noparse`;
           (a || (o && !t)
-            ? ((r = Ay(r)), (r.text += c))
+            ? ((r = My(r)), (r.text += c))
             : e
               ? (o = !0)
               : t && (o = !1),
-            (r = ky(n, r)),
+            (r = jy(n, r)),
             (a = !1));
         } else
           c == `\\` && t
@@ -60778,7 +60778,7 @@ function jy(e, t) {
         break;
       case 1:
         c == `[` && !i
-          ? ((r = ky(n, r, 2)), (a = !0))
+          ? ((r = jy(n, r, 2)), (a = !0))
           : c == `\\` && t
             ? (i && (r.text += c), (i = !i))
             : ((r.text += c), (i = !1));
@@ -60787,12 +60787,12 @@ function jy(e, t) {
   return (
     r.type != 0 &&
       (r.type == 2 || r.type == 3
-        ? n.push(Ay(r))
+        ? n.push(My(r))
         : n.push({ type: r.type, text: r.text ?? `` })),
     n
   );
 }
-function My(e) {
+function Py(e) {
   if (!e || e.length < 1) return {};
   let t = {},
     n = ``,
@@ -60838,10 +60838,10 @@ function My(e) {
   }
   return (i != 0 && (t[n] = r), t);
 }
-var Ny = class extends Oy {
+var Fy = class extends Ay {
   m_renderingLanguage;
   constructor(e, t, n) {
-    (super(e, t ?? (() => new Ty())),
+    (super(e, t ?? (() => new Dy())),
       (this.m_renderingLanguage = typeof n == `string` ? rt(n) : n));
   }
   UpdateOverrideLanguage(e) {
@@ -60871,7 +60871,7 @@ var Ny = class extends Oy {
         : null;
   }
 };
-function Py(e) {
+function Iy(e) {
   if (!e) return e;
   let t = e.trim(),
     n = t
@@ -60884,7 +60884,7 @@ function Py(e) {
     ? ``
     : t;
 }
-function Fy(e, t, n, r) {
+function Ly(e, t, n, r) {
   let i = (0, K.useRef)(void 0),
     a = (0, K.useRef)(void 0),
     o = Ya();
@@ -60981,27 +60981,27 @@ function Fy(e, t, n, r) {
   let S = es.Get().GetStoreItemWithLegacyVisibilityCheck(e, t);
   return S ? [S, 3] : [null, 2];
 }
-function Iy(e, t, n) {
-  return Fy(e, 0, t, n);
+function Ry(e, t, n) {
+  return Ly(e, 0, t, n);
 }
-var Ly = class extends K.Component {
+var zy = class extends K.Component {
   render() {
     let { community_data: e } = this.props,
       t = e && e.favorite_badge;
     return t
       ? (0, Y.jsxs)(`div`, {
-          className: H(iy, this.props.className),
+          className: H(oy, this.props.className),
           children: [
             (0, Y.jsx)(`div`, {
-              className: ay,
-              children: (0, Y.jsx)(`img`, { src: t.icon, className: oy }),
+              className: sy,
+              children: (0, Y.jsx)(`img`, { src: t.icon, className: cy }),
             }),
             (0, Y.jsxs)(`div`, {
-              className: H(sy, void 0),
+              className: H(ly, void 0),
               children: [
-                (0, Y.jsx)(`div`, { className: ly, children: t.name }),
+                (0, Y.jsx)(`div`, { className: dy, children: t.name }),
                 (0, Y.jsx)(`div`, {
-                  className: dy,
+                  className: py,
                   children: F(`#Hover_BadgeXP`, t.xp),
                 }),
               ],
@@ -61011,25 +61011,25 @@ var Ly = class extends K.Component {
       : null;
   }
 };
-Ly = w([U], Ly);
-var Ry = class extends K.Component {
+zy = w([U], zy);
+var By = class extends K.Component {
   render() {
     let { community_data: e, className: t } = this.props;
     return e
       ? (0, Y.jsxs)(`div`, {
-          className: H(iy, t),
+          className: H(oy, t),
           children: [
             (0, Y.jsx)(`div`, {
               className: e.level_class,
               children: (0, Y.jsx)(`span`, {
-                className: cy,
+                className: uy,
                 children: e.level,
               }),
             }),
             (0, Y.jsx)(`div`, {
-              className: sy,
+              className: ly,
               children: (0, Y.jsx)(`div`, {
-                className: ly,
+                className: dy,
                 children: F(`#Hover_SteamLevel`) + ` `,
               }),
             }),
@@ -61038,21 +61038,21 @@ var Ry = class extends K.Component {
       : null;
   }
 };
-Ry = w([U], Ry);
-var zy = class extends K.Component {
+By = w([U], By);
+var Vy = class extends K.Component {
   render() {
     let e = this.props.persona,
       t = this.props.community_data;
     return (0, Y.jsxs)(`div`, {
-      className: H(Zv, this.props.className),
+      className: H($v, this.props.className),
       children: [
         t?.in_game?.logo &&
           (0, Y.jsx)(`img`, { className: `DCC9W4izxl0-`, src: t.in_game.logo }),
         (0, Y.jsxs)(`div`, {
-          className: H(ry, Kv, $v, void 0),
+          className: H(ay, Jv, ty, void 0),
           children: [
             (0, Y.jsx)(`div`, {
-              className: ey,
+              className: ny,
               children: F(
                 e.is_in_nonsteam_game
                   ? `#PersonaStateInNonSteamGame`
@@ -61072,14 +61072,14 @@ var zy = class extends K.Component {
     });
   }
 };
-zy = w([U], zy);
-function By(e) {
+Vy = w([U], Vy);
+function Hy(e) {
   let { appID: t } = e,
-    [n] = Iy(t, { include_assets_without_overrides: !0 }),
+    [n] = Ry(t, { include_assets_without_overrides: !0 }),
     r = n?.GetAssetsWithoutOverrides()?.GetHeaderURL();
-  return r ? (0, Y.jsx)(`img`, { className: Qv, src: r }) : null;
+  return r ? (0, Y.jsx)(`img`, { className: ey, src: r }) : null;
 }
-var Vy = class extends K.Component {
+var Uy = class extends K.Component {
   render() {
     let e,
       t,
@@ -61087,18 +61087,18 @@ var Vy = class extends K.Component {
     return (
       n && ((e = F(`#PersonaStateWatchingBroadcast`)), (t = n)),
       (0, Y.jsxs)(`div`, {
-        className: H(Zv, this.props.className),
+        className: H($v, this.props.className),
         children: [
           this.props.persona.m_broadcastAppId &&
-            (0, Y.jsx)(By, { appID: this.props.persona.m_broadcastAppId }),
+            (0, Y.jsx)(Hy, { appID: this.props.persona.m_broadcastAppId }),
           (0, Y.jsxs)(`div`, {
-            className: H(ry, Kv, ty, void 0),
+            className: H(ay, Jv, ry, void 0),
             children: [
-              (0, Y.jsx)(`div`, { className: ey, children: e }),
+              (0, Y.jsx)(`div`, { className: ny, children: e }),
               t &&
                 (0, Y.jsx)(`div`, { className: `UxdrnEX3kUU-`, children: t }),
               (0, Y.jsx)(`div`, {
-                className: ny,
+                className: iy,
                 children: this.props.broadcast_thumbnail,
               }),
             ],
@@ -61108,8 +61108,8 @@ var Vy = class extends K.Component {
     );
   }
 };
-Vy = w([U], Vy);
-var Hy = class extends K.Component {
+Uy = w([U], Uy);
+var Wy = class extends K.Component {
   render() {
     let {
         className: e,
@@ -61131,20 +61131,20 @@ var Hy = class extends K.Component {
     r && (m = { ...m, ...r });
     let h = Object.keys((m && m.profile_background) || {}).length > 0,
       g,
-      _ = jv;
+      _ = Nv;
     t.is_ingame
-      ? (g = (0, Y.jsx)(zy, {
+      ? (g = (0, Y.jsx)(Vy, {
           ...this.props,
           community_data: m,
-          className: h ? zv : void 0,
+          className: h ? Vv : void 0,
         }))
       : t.is_watchingbroadcast
-        ? (g = (0, Y.jsx)(Vy, { ...this.props, className: h ? zv : void 0 }))
-        : (_ += ` ` + Yv);
+        ? (g = (0, Y.jsx)(Uy, { ...this.props, className: h ? Vv : void 0 }))
+        : (_ += ` ` + Zv);
     let v = !0,
       y = !1,
       ee = !1;
-    (a || ((_ += ` ` + Bv), (v = !1)), o && ((_ += ` undefined`), (ee = !0)));
+    (a || ((_ += ` ` + Hv), (v = !1)), o && ((_ += ` undefined`), (ee = !0)));
     let b = i !== void 0,
       te = t.is_awayOrSnooze,
       ne;
@@ -61153,31 +61153,31 @@ var Hy = class extends K.Component {
         ? (0, Y.jsxs)(`div`, {
             children: [
               (0, Y.jsxs)(`div`, {
-                className: qv,
+                className: Yv,
                 children: [
                   (0, Y.jsxs)(`div`, {
-                    className: H(Hv, Gv),
+                    className: H(Wv, qv),
                     children: [
                       (0, Y.jsx)(`div`, {
-                        className: Wv,
+                        className: Kv,
                         children: this.props.nickname,
                       }),
                       (0, Y.jsx)(`div`, {
-                        className: Jv,
+                        className: Xv,
                         title: F(`#isNickname`),
                         children: `*`,
                       }),
                     ],
                   }),
-                  (0, Y.jsx)(bv, { persona: t }),
+                  (0, Y.jsx)(Sv, { persona: t }),
                 ],
               }),
               (0, Y.jsxs)(`div`, {
-                className: H(Hv, Uv),
+                className: H(Wv, Gv),
                 children: [
                   `( `,
                   (0, Y.jsx)(`div`, {
-                    className: Wv,
+                    className: Kv,
                     children: t.m_strPlayerName,
                   }),
                   ` )`,
@@ -61186,16 +61186,16 @@ var Hy = class extends K.Component {
             ],
           })
         : (0, Y.jsxs)(`div`, {
-            className: qv,
+            className: Yv,
             children: [
               (0, Y.jsx)(`div`, {
-                className: Hv,
+                className: Wv,
                 children: (0, Y.jsx)(`div`, {
-                  className: Wv,
+                  className: Kv,
                   children: t.m_strPlayerName,
                 }),
               }),
-              (0, Y.jsx)(bv, { persona: t }),
+              (0, Y.jsx)(Sv, { persona: t }),
             ],
           })),
       this.props.friend_relationship == 2 && (y = !0),
@@ -61203,34 +61203,34 @@ var Hy = class extends K.Component {
         children: (0, Y.jsx)(
           `div`,
           {
-            className: H(this.props.className, Av),
+            className: H(this.props.className, Mv),
             ...p,
             children: (0, Y.jsxs)(`div`, {
               className: _,
               children: [
-                (0, Y.jsx)(Uy, { community_data: m, persona: t }),
+                (0, Y.jsx)(Gy, { community_data: m, persona: t }),
                 (0, Y.jsx)(`div`, {
-                  className: Mv,
+                  className: Pv,
                   children: (0, Y.jsxs)(`div`, {
-                    className: H(Nv, t.online_state, te && void 0, Ip(t)),
+                    className: H(Fv, t.online_state, te && void 0, Ip(t)),
                     children: [
-                      (0, Y.jsx)(Wy, {
+                      (0, Y.jsx)(Ky, {
                         persona: this.props.persona,
                         community_data: m,
                       }),
                       te &&
-                        (0, Y.jsx)(kv, {
+                        (0, Y.jsx)(jv, {
                           persona: t,
                           animating: !0,
                           className: `rUdBu1-c7IY-`,
                           size: `large`,
                         }),
                       (0, Y.jsx)(`div`, {
-                        className: Pv,
+                        className: Iv,
                         children: (0, Y.jsx)(`div`, {
                           className: void 0,
                           children: (0, Y.jsxs)(`div`, {
-                            className: Kv,
+                            className: Jv,
                             children: [
                               ne,
                               te &&
@@ -61273,15 +61273,15 @@ var Hy = class extends K.Component {
                 }),
                 g,
                 (0, Y.jsxs)(`div`, {
-                  className: H(Xv, h && `c8rm5taJRsE-`),
+                  className: H(Qv, h && `c8rm5taJRsE-`),
                   children: [
-                    (0, Y.jsx)(Ly, { community_data: m }),
-                    (0, Y.jsx)(Ry, { community_data: m }),
+                    (0, Y.jsx)(zy, { community_data: m }),
+                    (0, Y.jsx)(By, { community_data: m }),
                   ],
                 }),
                 f,
                 (0, Y.jsx)(`div`, {
-                  className: uy,
+                  className: fy,
                   children: this.props.mutual_friends,
                 }),
               ],
@@ -61293,17 +61293,17 @@ var Hy = class extends K.Component {
     );
   }
 };
-Hy = w([U], Hy);
-var Uy = ({ community_data: e, persona: t }) => {
+Wy = w([U], Wy);
+var Gy = ({ community_data: e, persona: t }) => {
     if (e && e.profile_background) {
       let { image: t, ...n } = e.profile_background;
       if (Object.keys(n).length)
         return (0, Y.jsx)(
           `div`,
           {
-            className: Rv,
+            className: Bv,
             children: (0, Y.jsx)(`video`, {
-              className: Lv,
+              className: zv,
               playsInline: !0,
               muted: !0,
               autoPlay: !0,
@@ -61318,68 +61318,68 @@ var Uy = ({ community_data: e, persona: t }) => {
         );
       if (t)
         return (0, Y.jsx)(`div`, {
-          className: Rv,
-          children: (0, Y.jsx)(`img`, { className: Lv, src: t }),
+          className: Bv,
+          children: (0, Y.jsx)(`img`, { className: zv, src: t }),
         });
     }
     return (0, Y.jsx)(`div`, {
-      className: Fv,
-      children: (0, Y.jsx)(`img`, { className: Iv, src: t.avatar_url }),
+      className: Lv,
+      children: (0, Y.jsx)(`img`, { className: Rv, src: t.avatar_url }),
     });
   },
-  Wy = (e) => {
+  Ky = (e) => {
     let { persona: t, community_data: n, size: r, ...i } = e,
       a =
         n &&
         n.avatar_frame &&
         (0, Y.jsx)(`img`, { src: n.avatar_frame, className: `lgtcHnfBxhs-` }),
       o = n && n.animated_avatar,
-      s = { size: r || `X-Large`, statusPosition: `bottom`, className: Vv };
+      s = { size: r || `X-Large`, statusPosition: `bottom`, className: Uv };
     return o
-      ? (0, Y.jsx)(xy, { ...i, strAvatarURL: o, ...s, children: a })
-      : (0, Y.jsx)(Sy, { persona: t, ...i, ...s, children: a });
+      ? (0, Y.jsx)(Cy, { ...i, strAvatarURL: o, ...s, children: a })
+      : (0, Y.jsx)(wy, { persona: t, ...i, ...s, children: a });
   },
-  Gy = e(Ree());
-function Ky(e) {
+  qy = e(Lee());
+function Jy(e) {
   return (0, Y.jsx)(Ht, {
     target: e.target,
     className: `friendHover miniProfileHover`,
     visibilityObserver: e.hoverInstance,
     onNoSpace: e.onNoSpace,
     direction: e.direction,
-    children: (0, Y.jsx)(Yy, { hoverInstance: e.hoverInstance }),
+    children: (0, Y.jsx)(Zy, { hoverInstance: e.hoverInstance }),
   });
 }
-var qy = class extends K.Component {
+var Yy = class extends K.Component {
   constructor(e) {
     super(e);
     let t =
       this.props.broadcastAccountID &&
       W.InitFromAccountID(this.props.broadcastAccountID, T.EUNIVERSE);
-    this.state = { broadcastInfo: t && hs.StartInfo(t.ConvertTo64BitString()) };
+    this.state = { broadcastInfo: t && gs.StartInfo(t.ConvertTo64BitString()) };
   }
   componentDidUpdate(e) {
     if (this.props.broadcastAccountID !== e.broadcastAccountID) {
-      this.state.broadcastInfo && hs.StopInfo(this.state.broadcastInfo);
+      this.state.broadcastInfo && gs.StopInfo(this.state.broadcastInfo);
       let e =
         this.props.broadcastAccountID &&
         W.InitFromAccountID(this.props.broadcastAccountID, T.EUNIVERSE);
       this.setState({
-        broadcastInfo: e && hs.StartInfo(e.ConvertTo64BitString()),
+        broadcastInfo: e && gs.StartInfo(e.ConvertTo64BitString()),
       });
     }
   }
   componentWillUnmount() {
-    this.state.broadcastInfo && hs.StopInfo(this.state.broadcastInfo);
+    this.state.broadcastInfo && gs.StopInfo(this.state.broadcastInfo);
   }
   render() {
     return this.state.broadcastInfo
-      ? (0, Y.jsx)(Ko, { src: this.state.broadcastInfo.m_strThumbnailUrl })
+      ? (0, Y.jsx)(Jo, { src: this.state.broadcastInfo.m_strThumbnailUrl })
       : null;
   }
 };
-qy = w([U], qy);
-var Jy = class extends K.Component {
+Yy = w([U], Yy);
+var Xy = class extends K.Component {
     render() {
       let e =
         J.FriendStore.FriendGroupStore.incoming_invites_group.map_steamid_to_mutual_friends.get(
@@ -61443,7 +61443,7 @@ var Jy = class extends K.Component {
       return (0, Y.jsx)(`div`, {});
     }
   },
-  Yy = class extends K.Component {
+  Zy = class extends K.Component {
     constructor(e) {
       super(e);
     }
@@ -61459,7 +61459,7 @@ var Jy = class extends K.Component {
         ((n.broadcast_description = e.friend.GetBroadcastDescription()),
         (n.broadcast_thumbnail = (0, Y.jsx)(`div`, {
           className: `watchingbroadcastThumbnail`,
-          children: (0, Y.jsx)(qy, {
+          children: (0, Y.jsx)(Yy, {
             broadcastAccountID: t.m_broadcastAccountId,
           }),
         }))),
@@ -61473,14 +61473,14 @@ var Jy = class extends K.Component {
         i &&
           i.friendGroup &&
           i.friendGroup.m_eDisplayType == hm.eIncomingInvites &&
-          (r = (0, Y.jsx)(Jy, { friend: e.friend })),
+          (r = (0, Y.jsx)(Xy, { friend: e.friend })),
         (n.mutual_friends = r),
-        (0, Y.jsx)(Hy, { ...n })
+        (0, Y.jsx)(Wy, { ...n })
       );
     }
   };
-Yy = w([U], Yy);
-var Xy = class extends Yt {
+Zy = w([U], Zy);
+var Qy = class extends Yt {
     m_hoverProps;
     m_reactRoot;
     constructor(e, t) {
@@ -61512,16 +61512,16 @@ var Xy = class extends Yt {
     }
     Render(e, t) {
       let n = this.InternalRender();
-      ((this.m_reactRoot = Gy.createRoot(t)),
+      ((this.m_reactRoot = qy.createRoot(t)),
         this.m_reactRoot.render(
-          (0, Y.jsx)(Qy, { ...this.m_hoverProps, popup: e, children: n }),
+          (0, Y.jsx)(eb, { ...this.m_hoverProps, popup: e, children: n }),
         ));
     }
     OnClose() {
       this.m_reactRoot?.unmount();
     }
   },
-  Zy = class extends Xy {
+  $y = class extends Qy {
     m_instance;
     constructor(e, t, n) {
       (super(
@@ -61538,10 +61538,10 @@ var Xy = class extends Yt {
     OnMove() {}
     OnResize() {}
     InternalRender() {
-      return (0, Y.jsx)(Yy, { hoverInstance: this.m_instance });
+      return (0, Y.jsx)(Zy, { hoverInstance: this.m_instance });
     }
   },
-  Qy = class extends K.Component {
+  eb = class extends K.Component {
     m_elHover;
     m_bNoSpace = !1;
     state = {
@@ -61634,10 +61634,10 @@ var Xy = class extends Yt {
           this.setState({ hoverPositionReady: !0 }));
     }
   };
-(w([C], Qy.prototype, `bindHover`, null), (Qy = w([U], Qy)));
-function $y(e, t, n) {
+(w([C], eb.prototype, `bindHover`, null), (eb = w([U], eb)));
+function tb(e, t, n) {
   to(
-    (0, Y.jsx)(eb, { player: t }),
+    (0, Y.jsx)(nb, { player: t }),
     n,
     `NicknameDialog`,
     {
@@ -61648,7 +61648,7 @@ function $y(e, t, n) {
     K9(n),
   );
 }
-var eb = class extends K.Component {
+var nb = class extends K.Component {
   constructor(e) {
     (super(e),
       (this.state = { strCurrentNameEntry: this.props.player.nickname || `` }));
@@ -61745,10 +61745,10 @@ var eb = class extends K.Component {
     );
   }
 };
-(w([C], eb.prototype, `HandleTextEntry`, null),
-  w([C], eb.prototype, `HandleSubmit`, null),
-  (eb = w([U], eb)));
-var tb = K.forwardRef(function (e, t) {
+(w([C], nb.prototype, `HandleTextEntry`, null),
+  w([C], nb.prototype, `HandleSubmit`, null),
+  (nb = w([U], nb)));
+var rb = K.forwardRef(function (e, t) {
     let {
         rgAcceptedTypes: n,
         bAcceptsFiles: r,
@@ -61758,7 +61758,7 @@ var tb = K.forwardRef(function (e, t) {
         fnDrop: s,
         ...c
       } = e,
-      l = rb({
+      l = ab({
         rgAcceptedTypes: n,
         bAcceptsFiles: r,
         fnDragEnter: i,
@@ -61773,7 +61773,7 @@ var tb = K.forwardRef(function (e, t) {
       ref: t,
     });
   }),
-  nb = K.forwardRef(function (e, t) {
+  ib = K.forwardRef(function (e, t) {
     let {
         rgAcceptedTypes: n,
         bAcceptsFiles: r,
@@ -61783,7 +61783,7 @@ var tb = K.forwardRef(function (e, t) {
         fnDrop: s,
         ...c
       } = e,
-      l = rb({
+      l = ab({
         rgAcceptedTypes: n,
         bAcceptsFiles: r,
         fnDragEnter: i,
@@ -61798,7 +61798,7 @@ var tb = K.forwardRef(function (e, t) {
       ref: t,
     });
   });
-function rb(e) {
+function ab(e) {
   let {
       rgAcceptedTypes: t,
       bAcceptsFiles: n,
@@ -61882,10 +61882,10 @@ function rb(e) {
     ),
   };
 }
-var ib = `KWtRH19ERaI-`;
-function ab(e) {
+var ob = `KWtRH19ERaI-`;
+function sb(e) {
   let { ownerWindow: t } = ma(),
-    n = typeof t.matchMedia == `function` ? t.matchMedia : ob,
+    n = typeof t.matchMedia == `function` ? t.matchMedia : cb,
     r = (0, K.useMemo)(() => n(e), [e, n]),
     [i, a] = (0, K.useState)(r ? r.matches : !1);
   return (
@@ -61903,54 +61903,54 @@ function ab(e) {
     i
   );
 }
-function ob() {
+function cb() {
   return null;
 }
-var sb = (0, K.createContext)({});
-function cb() {
-  return (0, K.useContext)(sb);
+var lb = (0, K.createContext)({});
+function ub() {
+  return (0, K.useContext)(lb);
 }
-var lb = [`initial`, `xs`, `sm`, `md`, `lg`],
-  ub = (0, K.createContext)({ xs: 375, sm: 768, md: 940, lg: 1240, ff: `lg` });
-function db(e = {}) {
-  let t = (0, K.useContext)(ub),
+var db = [`initial`, `xs`, `sm`, `md`, `lg`],
+  fb = (0, K.createContext)({ xs: 375, sm: 768, md: 940, lg: 1240, ff: `lg` });
+function pb(e = {}) {
+  let t = (0, K.useContext)(fb),
     n = e.xs ?? t.xs,
     r = e.sm ?? t.sm,
     i = e.md ?? t.md,
     a = e.lg ?? t.lg;
   return (0, K.useMemo)(() => ({ xs: n, sm: r, md: i, lg: a }), [n, r, i, a]);
 }
-function fb(e) {
+function mb(e) {
   let { ff: t, breakpoints: n, children: r } = e,
-    { xs: i, sm: a, md: o, lg: s } = db(n),
+    { xs: i, sm: a, md: o, lg: s } = pb(n),
     c = (0, K.useMemo)(
       () => ({ ff: t, xs: i, sm: a, md: o, lg: s }),
       [t, i, a, o, s],
     );
-  return (0, Y.jsx)(ub.Provider, { value: c, children: r });
-}
-function pb(e) {
-  let { children: t, breakpoints: n } = e,
-    r = db(n),
-    i = hb(r);
-  return (0, Y.jsx)(fb, { ff: i, breakpoints: r, children: t });
-}
-function mb(e) {
-  let { formFactor: t, children: n } = e,
-    r = (0, K.useContext)(ub),
-    i = (0, K.useMemo)(() => ({ ...r, ff: t ?? r.ff }), [r, t]);
-  return t
-    ? (0, Y.jsx)(ub.Provider, { value: i, children: n })
-    : (0, Y.jsx)(Y.Fragment, { children: n });
+  return (0, Y.jsx)(fb.Provider, { value: c, children: r });
 }
 function hb(e) {
-  let t = ab(`(min-width: ${e.xs}px)`),
-    n = ab(`(min-width: ${e.sm}px)`),
-    r = ab(`(min-width: ${e.md}px)`),
-    i = ab(`(min-width: ${e.lg}px)`),
+  let { children: t, breakpoints: n } = e,
+    r = pb(n),
+    i = _b(r);
+  return (0, Y.jsx)(mb, { ff: i, breakpoints: r, children: t });
+}
+function gb(e) {
+  let { formFactor: t, children: n } = e,
+    r = (0, K.useContext)(fb),
+    i = (0, K.useMemo)(() => ({ ...r, ff: t ?? r.ff }), [r, t]);
+  return t
+    ? (0, Y.jsx)(fb.Provider, { value: i, children: n })
+    : (0, Y.jsx)(Y.Fragment, { children: n });
+}
+function _b(e) {
+  let t = sb(`(min-width: ${e.xs}px)`),
+    n = sb(`(min-width: ${e.sm}px)`),
+    r = sb(`(min-width: ${e.md}px)`),
+    i = sb(`(min-width: ${e.lg}px)`),
     [a, o] = (0, K.useState)(!0);
   (0, K.useEffect)(() => o(!0), []);
-  let s = cb();
+  let s = ub();
   return a
     ? i
       ? `lg`
@@ -61973,12 +61973,12 @@ function hb(e) {
               : `initial`
       : `lg`;
 }
-function gb() {
-  return (0, K.useContext)(ub).ff;
+function vb() {
+  return (0, K.useContext)(fb).ff;
 }
-lb.reduce((e, t, n) => ((e[t] = n), e), {});
-var _b = `_3HgSSqEdwS4-`;
-function vb(e) {
+db.reduce((e, t, n) => ((e[t] = n), e), {});
+var yb = `_3HgSSqEdwS4-`;
+function bb(e) {
   let { children: t, "flow-children": n, ...r } = e,
     { gamepadEvents: i } = Jt(e);
   (n && (r.layout = rr(n)),
@@ -61995,18 +61995,18 @@ function vb(e) {
     children: K.cloneElement(t, { ...t.props, ref: l, tabIndex: a }),
   });
 }
-var yb = e(_r(), 1),
-  bb = lb.reduce((e, t, n) => ((e[t] = n), e), {});
-function xb(e, t) {
+var xb = e(_r(), 1),
+  Sb = db.reduce((e, t, n) => ((e[t] = n), e), {});
+function Cb(e, t) {
   if (typeof e != `object`) return e;
-  for (let n = bb[t]; n >= 0; n--) if (lb[n] in e) return e[lb[n]];
+  for (let n = Sb[t]; n >= 0; n--) if (db[n] in e) return e[db[n]];
   return e.initial;
 }
-var Sb = { none: !0, sm: !0, md: !0, lg: !0, full: !0 };
-function Cb(e) {
-  return !!Sb[e];
+var wb = { none: !0, sm: !0, md: !0, lg: !0, full: !0 };
+function Tb(e) {
+  return !!wb[e];
 }
-var wb = {
+var Eb = {
   0: !0,
   1: !0,
   2: !0,
@@ -62018,20 +62018,20 @@ var wb = {
   8: !0,
   9: !0,
 };
-function Tb(e) {
-  return !!wb[e];
+function Db(e) {
+  return !!Eb[e];
 }
-function Eb(e, t, n) {
+function Ob(e, t, n) {
   let r = [],
     i = {},
     a = {},
-    { extracted: o, remaining: s } = Db(e, t);
+    { extracted: o, remaining: s } = kb(e, t);
   for (let s of t) {
     if (!(s.prop in o)) continue;
     let t = o[s.prop];
     if (
       t !== void 0 &&
-      (s.responsive && (t = xb(t, n.formFactor)), t !== void 0)
+      (s.responsive && (t = Cb(t, n.formFactor)), t !== void 0)
     ) {
       if (s.className) {
         if (
@@ -62072,7 +62072,7 @@ function Eb(e, t, n) {
     { ...a, ...s, className: r.join(` `), style: i }
   );
 }
-function Db(e, t) {
+function kb(e, t) {
   let n = { remaining: { ...e }, extracted: {} };
   for (let e of t) {
     let t = e.prop;
@@ -62081,18 +62081,18 @@ function Db(e, t) {
   }
   return n;
 }
-function Ob(e, t) {
-  return Eb(e, t, { formFactor: gb() });
+function Ab(e, t) {
+  return Ob(e, t, { formFactor: vb() });
 }
-function kb(e) {
-  return Tb(e) ? `var(--spacing-${e})` : e;
+function jb(e) {
+  return Db(e) ? `var(--spacing-${e})` : e;
 }
-function Ab(e) {
+function Mb(e) {
   if (e[e.length - 1] != `%`) return `var(--color-${e})`;
   let [t, n] = e.split(` `);
   return `rgb( from ${`var(--color-${t})`} r g b / ${n} )`;
 }
-var jb = t({
+var Nb = t({
     AlignSelf: () => mC,
     AspectRatio: () => _C,
     Background: () => oC,
@@ -62130,106 +62130,106 @@ var jb = t({
     Width: () => VS,
     ZIndex: () => cC,
     default: () => pce,
-    "m-0": () => Mb,
-    "m-1": () => Nb,
-    "m-2": () => Pb,
-    "m-3": () => Fb,
-    "m-4": () => Ib,
-    "m-5": () => Lb,
-    "m-6": () => Rb,
-    "m-7": () => zb,
-    "m-8": () => Bb,
-    "m-9": () => Vb,
-    "mb-0": () => Ox,
-    "mb-1": () => kx,
-    "mb-2": () => Ax,
-    "mb-3": () => jx,
-    "mb-4": () => Mx,
-    "mb-5": () => Nx,
-    "mb-6": () => Px,
-    "mb-7": () => Fx,
-    "mb-8": () => Ix,
-    "mb-9": () => Lx,
-    "me-0": () => iS,
-    "me-1": () => aS,
-    "me-2": () => oS,
-    "me-3": () => sS,
-    "me-4": () => cS,
-    "me-5": () => lS,
-    "me-6": () => uS,
-    "me-7": () => dS,
-    "me-8": () => fS,
-    "me-9": () => pS,
-    "ml-0": () => Rx,
-    "ml-1": () => zx,
-    "ml-2": () => Bx,
-    "ml-3": () => Vx,
-    "ml-4": () => Hx,
-    "ml-5": () => Ux,
-    "ml-6": () => Wx,
-    "ml-7": () => Gx,
-    "ml-8": () => Kx,
-    "ml-9": () => qx,
-    "mr-0": () => vx,
-    "mr-1": () => yx,
-    "mr-2": () => bx,
-    "mr-3": () => xx,
-    "mr-4": () => Sx,
-    "mr-5": () => Cx,
-    "mr-6": () => wx,
-    "mr-7": () => Tx,
-    "mr-8": () => Ex,
-    "mr-9": () => Dx,
-    "ms-0": () => Jx,
-    "ms-1": () => Yx,
-    "ms-2": () => Xx,
-    "ms-3": () => Zx,
-    "ms-4": () => Qx,
-    "ms-5": () => $x,
-    "ms-6": () => eS,
-    "ms-7": () => tS,
-    "ms-8": () => nS,
-    "ms-9": () => rS,
-    "mt-0": () => cx,
-    "mt-1": () => lx,
-    "mt-2": () => ux,
-    "mt-3": () => dx,
-    "mt-4": () => fx,
-    "mt-5": () => px,
-    "mt-6": () => mx,
-    "mt-7": () => hx,
-    "mt-8": () => gx,
-    "mt-9": () => _x,
-    "mx-0": () => Hb,
-    "mx-1": () => Ub,
-    "mx-2": () => Wb,
-    "mx-3": () => Gb,
-    "mx-4": () => Kb,
-    "mx-5": () => qb,
-    "mx-6": () => Jb,
-    "mx-7": () => Yb,
-    "mx-8": () => Xb,
-    "mx-9": () => Zb,
-    "my-0": () => Qb,
-    "my-1": () => $b,
-    "my-2": () => ex,
-    "my-3": () => tx,
-    "my-4": () => nx,
-    "my-5": () => rx,
-    "my-6": () => ix,
-    "my-7": () => ax,
-    "my-8": () => ox,
-    "my-9": () => sx,
-    "p-0": () => mS,
-    "p-1": () => hS,
-    "p-2": () => gS,
-    "p-3": () => _S,
-    "p-4": () => vS,
-    "p-5": () => yS,
-    "p-6": () => bS,
-    "p-7": () => xS,
-    "p-8": () => SS,
-    "p-9": () => CS,
+    "m-0": () => Pb,
+    "m-1": () => Fb,
+    "m-2": () => Ib,
+    "m-3": () => Lb,
+    "m-4": () => Rb,
+    "m-5": () => zb,
+    "m-6": () => Bb,
+    "m-7": () => Vb,
+    "m-8": () => Hb,
+    "m-9": () => Ub,
+    "mb-0": () => Ax,
+    "mb-1": () => jx,
+    "mb-2": () => Mx,
+    "mb-3": () => Nx,
+    "mb-4": () => Px,
+    "mb-5": () => Fx,
+    "mb-6": () => Ix,
+    "mb-7": () => Lx,
+    "mb-8": () => Rx,
+    "mb-9": () => zx,
+    "me-0": () => oS,
+    "me-1": () => sS,
+    "me-2": () => cS,
+    "me-3": () => lS,
+    "me-4": () => uS,
+    "me-5": () => dS,
+    "me-6": () => fS,
+    "me-7": () => pS,
+    "me-8": () => mS,
+    "me-9": () => hS,
+    "ml-0": () => Bx,
+    "ml-1": () => Vx,
+    "ml-2": () => Hx,
+    "ml-3": () => Ux,
+    "ml-4": () => Wx,
+    "ml-5": () => Gx,
+    "ml-6": () => Kx,
+    "ml-7": () => qx,
+    "ml-8": () => Jx,
+    "ml-9": () => Yx,
+    "mr-0": () => bx,
+    "mr-1": () => xx,
+    "mr-2": () => Sx,
+    "mr-3": () => Cx,
+    "mr-4": () => wx,
+    "mr-5": () => Tx,
+    "mr-6": () => Ex,
+    "mr-7": () => Dx,
+    "mr-8": () => Ox,
+    "mr-9": () => kx,
+    "ms-0": () => Xx,
+    "ms-1": () => Zx,
+    "ms-2": () => Qx,
+    "ms-3": () => $x,
+    "ms-4": () => eS,
+    "ms-5": () => tS,
+    "ms-6": () => nS,
+    "ms-7": () => rS,
+    "ms-8": () => iS,
+    "ms-9": () => aS,
+    "mt-0": () => ux,
+    "mt-1": () => dx,
+    "mt-2": () => fx,
+    "mt-3": () => px,
+    "mt-4": () => mx,
+    "mt-5": () => hx,
+    "mt-6": () => gx,
+    "mt-7": () => _x,
+    "mt-8": () => vx,
+    "mt-9": () => yx,
+    "mx-0": () => Wb,
+    "mx-1": () => Gb,
+    "mx-2": () => Kb,
+    "mx-3": () => qb,
+    "mx-4": () => Jb,
+    "mx-5": () => Yb,
+    "mx-6": () => Xb,
+    "mx-7": () => Zb,
+    "mx-8": () => Qb,
+    "mx-9": () => $b,
+    "my-0": () => ex,
+    "my-1": () => tx,
+    "my-2": () => nx,
+    "my-3": () => rx,
+    "my-4": () => ix,
+    "my-5": () => ax,
+    "my-6": () => ox,
+    "my-7": () => sx,
+    "my-8": () => cx,
+    "my-9": () => lx,
+    "p-0": () => gS,
+    "p-1": () => _S,
+    "p-2": () => vS,
+    "p-3": () => yS,
+    "p-4": () => bS,
+    "p-5": () => xS,
+    "p-6": () => SS,
+    "p-7": () => CS,
+    "p-8": () => wS,
+    "p-9": () => TS,
     "pb-0": () => Sse,
     "pb-1": () => Cse,
     "pb-2": () => wse,
@@ -62290,144 +62290,144 @@ var jb = t({
     "pt-7": () => lse,
     "pt-8": () => use,
     "pt-9": () => dse,
-    "px-0": () => wS,
-    "px-1": () => TS,
-    "px-2": () => ES,
-    "px-3": () => DS,
-    "px-4": () => OS,
-    "px-5": () => kS,
-    "px-6": () => AS,
-    "px-7": () => jS,
-    "px-8": () => MS,
-    "px-9": () => NS,
-    "py-0": () => PS,
-    "py-1": () => FS,
-    "py-2": () => IS,
-    "py-3": () => LS,
-    "py-4": () => RS,
-    "py-5": () => zS,
-    "py-6": () => BS,
+    "px-0": () => ES,
+    "px-1": () => DS,
+    "px-2": () => OS,
+    "px-3": () => kS,
+    "px-4": () => AS,
+    "px-5": () => jS,
+    "px-6": () => MS,
+    "px-7": () => NS,
+    "px-8": () => PS,
+    "px-9": () => FS,
+    "py-0": () => IS,
+    "py-1": () => LS,
+    "py-2": () => RS,
+    "py-3": () => zS,
+    "py-4": () => BS,
+    "py-5": () => Zoe,
+    "py-6": () => Qoe,
     "py-7": () => $oe,
     "py-8": () => ese,
     "py-9": () => tse,
   }),
-  Mb = `eclzI6sdg2M-`,
-  Nb = `OET6f-D0V5E-`,
-  Pb = `_6sp8cDKTCLU-`,
-  Fb = `XySMHrD5hLY-`,
-  Ib = `J4MnNoFI-oI-`,
-  Lb = `uV-Qjqt1sVg-`,
-  Rb = `olAnEghDOr0-`,
-  zb = `_3BUaFjdV2LE-`,
-  Bb = `YmQQPtiNqmU-`,
-  Vb = `VruIH79rBqw-`,
-  Hb = `dURWKxl2Do0-`,
-  Ub = `qS-bkqlKzwU-`,
-  Wb = `tceW312QAsw-`,
-  Gb = `DJTK3K35ICQ-`,
-  Kb = `ZP65E-erOK4-`,
-  qb = `X7sE2S62NkI-`,
-  Jb = `_5-KblbnyKRg-`,
-  Yb = `Em3UumfVnuU-`,
-  Xb = `d4laauFH2Xk-`,
-  Zb = `_3SRN-rICSdA-`,
-  Qb = `C8Yx-FjgFW4-`,
-  $b = `_0RFSf5tFmz4-`,
-  ex = `X9cxQuOx9-M-`,
-  tx = `L9t-s63sM-g-`,
-  nx = `dBtOdloI9LI-`,
-  rx = `o3aO5wl7pYw-`,
-  ix = `_4bQujlF8l-w-`,
-  ax = `-MUHaqZOitw-`,
-  ox = `tEfXMPNeVPs-`,
-  sx = `a-RUQoByT1o-`,
-  cx = `mN19uo4aB9c-`,
-  lx = `FL6oGmLhByQ-`,
-  ux = `VLdURefDSgM-`,
-  dx = `LcmLHt-QJQs-`,
-  fx = `_9NWdntHSpFE-`,
-  px = `ymhJlaxKKdc-`,
-  mx = `J3LTpJFygpM-`,
-  hx = `_9FCSlvyFwt8-`,
-  gx = `FbQUL2kYjPw-`,
-  _x = `h8NcgWP-9cc-`,
-  vx = `ltev0FUbOrE-`,
-  yx = `hMYxPjTzIbg-`,
-  bx = `bZy0GT5PQKc-`,
-  xx = `_82MIx5F6PBs-`,
-  Sx = `ra7ZmAKw-Pk-`,
-  Cx = `APQ324IoHa4-`,
-  wx = `uFKnE5TLyX8-`,
-  Tx = `cHoV-Uqm1vU-`,
-  Ex = `gEfj9KNJ-6Y-`,
-  Dx = `_8yB7Wt5Bx5w-`,
-  Ox = `VOx62wXVslo-`,
-  kx = `TaAq10eoTwM-`,
-  Ax = `zFCPo1NnTZc-`,
-  jx = `K1bSlovaw8M-`,
-  Mx = `hoWhsU-UyYs-`,
-  Nx = `wKUUd9TJp-8-`,
-  Px = `WL0mLLVvUUw-`,
-  Fx = `uqdrWvuTvDc-`,
-  Ix = `muzrkQtyEyM-`,
-  Lx = `_0932hlwAxXU-`,
-  Rx = `_5zVVdcsEcIU-`,
-  zx = `sTT0BANqYOk-`,
-  Bx = `E-gcZsV1D2Q-`,
-  Vx = `_7NCaKn1lnXQ-`,
-  Hx = `bcJrKQvP1vI-`,
-  Ux = `x1ugUPtcqW0-`,
-  Wx = `PwO20KYqq9Q-`,
-  Gx = `G8SP7zRhw2M-`,
-  Kx = `Wfja8EAHLJ8-`,
-  qx = `H2wfJj1wboY-`,
-  Jx = `BVmiSv-Z3es-`,
-  Yx = `RKIoo3yKjug-`,
-  Xx = `JizR39R3hIA-`,
-  Zx = `fkHPsZfU3NE-`,
-  Qx = `xuEgsl8loAU-`,
-  $x = `EZMXk27jhS0-`,
-  eS = `aHy8BhW-71o-`,
-  tS = `CuGlODrVe7Q-`,
-  nS = `gGOe--gPQIE-`,
-  rS = `gtTCjeyt0d4-`,
-  iS = `-wWCN9Pi0UE-`,
-  aS = `nwn7dT0ciNM-`,
-  oS = `uyVpqZLchKg-`,
-  sS = `_1VY0i2RpHfU-`,
-  cS = `ri1GMR0bSCo-`,
-  lS = `pRB6wTtl9n4-`,
-  uS = `_4P-3S5YlUnU-`,
-  dS = `l8RDxa3uyrw-`,
-  fS = `KWAHE8bdQvw-`,
-  pS = `yi-8-oIqm3U-`,
-  mS = `NxUB7cL1MvU-`,
-  hS = `qUXb6MBcClg-`,
-  gS = `gEM5qnbRU58-`,
-  _S = `icJTR-r-wDw-`,
-  vS = `HEEsuypcul0-`,
-  yS = `_8xvqsidQRw8-`,
-  bS = `NQnLyMY1r-E-`,
-  xS = `bV2ueI7Mam8-`,
-  SS = `fKNsGNbPWHA-`,
-  CS = `p0lvEL23f1s-`,
-  wS = `M8eEjooTqwI-`,
-  TS = `bEoYeP62vKg-`,
-  ES = `JI70sNXU-F0-`,
-  DS = `QKlzhnHROyA-`,
-  OS = `Syca5vmthuQ-`,
-  kS = `VPvuSU7AjD8-`,
-  AS = `RXC1XNbMMW0-`,
-  jS = `mm3xzbHpm8k-`,
-  MS = `acp-9VVWd2o-`,
-  NS = `SDtfyXjgcSo-`,
-  PS = `oO8cHrFC6bc-`,
-  FS = `_2l8Zmi4dQh4-`,
-  IS = `mh8aBu-Ya2Y-`,
-  LS = `hA-ldQzzhLQ-`,
-  RS = `dscWMXtEYqA-`,
-  zS = `_1KyIjvCsRIg-`,
-  BS = `ctrqfHXnR5Q-`,
+  Pb = `eclzI6sdg2M-`,
+  Fb = `OET6f-D0V5E-`,
+  Ib = `_6sp8cDKTCLU-`,
+  Lb = `XySMHrD5hLY-`,
+  Rb = `J4MnNoFI-oI-`,
+  zb = `uV-Qjqt1sVg-`,
+  Bb = `olAnEghDOr0-`,
+  Vb = `_3BUaFjdV2LE-`,
+  Hb = `YmQQPtiNqmU-`,
+  Ub = `VruIH79rBqw-`,
+  Wb = `dURWKxl2Do0-`,
+  Gb = `qS-bkqlKzwU-`,
+  Kb = `tceW312QAsw-`,
+  qb = `DJTK3K35ICQ-`,
+  Jb = `ZP65E-erOK4-`,
+  Yb = `X7sE2S62NkI-`,
+  Xb = `_5-KblbnyKRg-`,
+  Zb = `Em3UumfVnuU-`,
+  Qb = `d4laauFH2Xk-`,
+  $b = `_3SRN-rICSdA-`,
+  ex = `C8Yx-FjgFW4-`,
+  tx = `_0RFSf5tFmz4-`,
+  nx = `X9cxQuOx9-M-`,
+  rx = `L9t-s63sM-g-`,
+  ix = `dBtOdloI9LI-`,
+  ax = `o3aO5wl7pYw-`,
+  ox = `_4bQujlF8l-w-`,
+  sx = `-MUHaqZOitw-`,
+  cx = `tEfXMPNeVPs-`,
+  lx = `a-RUQoByT1o-`,
+  ux = `mN19uo4aB9c-`,
+  dx = `FL6oGmLhByQ-`,
+  fx = `VLdURefDSgM-`,
+  px = `LcmLHt-QJQs-`,
+  mx = `_9NWdntHSpFE-`,
+  hx = `ymhJlaxKKdc-`,
+  gx = `J3LTpJFygpM-`,
+  _x = `_9FCSlvyFwt8-`,
+  vx = `FbQUL2kYjPw-`,
+  yx = `h8NcgWP-9cc-`,
+  bx = `ltev0FUbOrE-`,
+  xx = `hMYxPjTzIbg-`,
+  Sx = `bZy0GT5PQKc-`,
+  Cx = `_82MIx5F6PBs-`,
+  wx = `ra7ZmAKw-Pk-`,
+  Tx = `APQ324IoHa4-`,
+  Ex = `uFKnE5TLyX8-`,
+  Dx = `cHoV-Uqm1vU-`,
+  Ox = `gEfj9KNJ-6Y-`,
+  kx = `_8yB7Wt5Bx5w-`,
+  Ax = `VOx62wXVslo-`,
+  jx = `TaAq10eoTwM-`,
+  Mx = `zFCPo1NnTZc-`,
+  Nx = `K1bSlovaw8M-`,
+  Px = `hoWhsU-UyYs-`,
+  Fx = `wKUUd9TJp-8-`,
+  Ix = `WL0mLLVvUUw-`,
+  Lx = `uqdrWvuTvDc-`,
+  Rx = `muzrkQtyEyM-`,
+  zx = `_0932hlwAxXU-`,
+  Bx = `_5zVVdcsEcIU-`,
+  Vx = `sTT0BANqYOk-`,
+  Hx = `E-gcZsV1D2Q-`,
+  Ux = `_7NCaKn1lnXQ-`,
+  Wx = `bcJrKQvP1vI-`,
+  Gx = `x1ugUPtcqW0-`,
+  Kx = `PwO20KYqq9Q-`,
+  qx = `G8SP7zRhw2M-`,
+  Jx = `Wfja8EAHLJ8-`,
+  Yx = `H2wfJj1wboY-`,
+  Xx = `BVmiSv-Z3es-`,
+  Zx = `RKIoo3yKjug-`,
+  Qx = `JizR39R3hIA-`,
+  $x = `fkHPsZfU3NE-`,
+  eS = `xuEgsl8loAU-`,
+  tS = `EZMXk27jhS0-`,
+  nS = `aHy8BhW-71o-`,
+  rS = `CuGlODrVe7Q-`,
+  iS = `gGOe--gPQIE-`,
+  aS = `gtTCjeyt0d4-`,
+  oS = `-wWCN9Pi0UE-`,
+  sS = `nwn7dT0ciNM-`,
+  cS = `uyVpqZLchKg-`,
+  lS = `_1VY0i2RpHfU-`,
+  uS = `ri1GMR0bSCo-`,
+  dS = `pRB6wTtl9n4-`,
+  fS = `_4P-3S5YlUnU-`,
+  pS = `l8RDxa3uyrw-`,
+  mS = `KWAHE8bdQvw-`,
+  hS = `yi-8-oIqm3U-`,
+  gS = `NxUB7cL1MvU-`,
+  _S = `qUXb6MBcClg-`,
+  vS = `gEM5qnbRU58-`,
+  yS = `icJTR-r-wDw-`,
+  bS = `HEEsuypcul0-`,
+  xS = `_8xvqsidQRw8-`,
+  SS = `NQnLyMY1r-E-`,
+  CS = `bV2ueI7Mam8-`,
+  wS = `fKNsGNbPWHA-`,
+  TS = `p0lvEL23f1s-`,
+  ES = `M8eEjooTqwI-`,
+  DS = `bEoYeP62vKg-`,
+  OS = `JI70sNXU-F0-`,
+  kS = `QKlzhnHROyA-`,
+  AS = `Syca5vmthuQ-`,
+  jS = `VPvuSU7AjD8-`,
+  MS = `RXC1XNbMMW0-`,
+  NS = `mm3xzbHpm8k-`,
+  PS = `acp-9VVWd2o-`,
+  FS = `SDtfyXjgcSo-`,
+  IS = `oO8cHrFC6bc-`,
+  LS = `_2l8Zmi4dQh4-`,
+  RS = `mh8aBu-Ya2Y-`,
+  zS = `hA-ldQzzhLQ-`,
+  BS = `dscWMXtEYqA-`,
+  Zoe = `_1KyIjvCsRIg-`,
+  Qoe = `ctrqfHXnR5Q-`,
   $oe = `z-DfrUJmdSs-`,
   ese = `HCr-OXW32FQ-`,
   tse = `RFYtZOc5SNY-`,
@@ -62746,27 +62746,27 @@ var jb = t({
     AspectRatio: _C,
   },
   vC = [
-    { prop: `margin`, responsive: !0, className: (e) => jb[`m-${e}`] },
-    { prop: `marginX`, responsive: !0, className: (e) => jb[`mx-${e}`] },
-    { prop: `marginY`, responsive: !0, className: (e) => jb[`my-${e}`] },
-    { prop: `marginTop`, responsive: !0, className: (e) => jb[`mt-${e}`] },
-    { prop: `marginRight`, responsive: !0, className: (e) => jb[`mr-${e}`] },
-    { prop: `marginBottom`, responsive: !0, className: (e) => jb[`mb-${e}`] },
-    { prop: `marginLeft`, responsive: !0, className: (e) => jb[`ml-${e}`] },
-    { prop: `marginStart`, responsive: !0, className: (e) => jb[`ms-${e}`] },
-    { prop: `marginEnd`, responsive: !0, className: (e) => jb[`me-${e}`] },
+    { prop: `margin`, responsive: !0, className: (e) => Nb[`m-${e}`] },
+    { prop: `marginX`, responsive: !0, className: (e) => Nb[`mx-${e}`] },
+    { prop: `marginY`, responsive: !0, className: (e) => Nb[`my-${e}`] },
+    { prop: `marginTop`, responsive: !0, className: (e) => Nb[`mt-${e}`] },
+    { prop: `marginRight`, responsive: !0, className: (e) => Nb[`mr-${e}`] },
+    { prop: `marginBottom`, responsive: !0, className: (e) => Nb[`mb-${e}`] },
+    { prop: `marginLeft`, responsive: !0, className: (e) => Nb[`ml-${e}`] },
+    { prop: `marginStart`, responsive: !0, className: (e) => Nb[`ms-${e}`] },
+    { prop: `marginEnd`, responsive: !0, className: (e) => Nb[`me-${e}`] },
   ],
   yC = [
     ...vC,
-    { prop: `padding`, responsive: !0, className: (e) => jb[`p-${e}`] },
-    { prop: `paddingX`, responsive: !0, className: (e) => jb[`px-${e}`] },
-    { prop: `paddingY`, responsive: !0, className: (e) => jb[`py-${e}`] },
-    { prop: `paddingTop`, responsive: !0, className: (e) => jb[`pt-${e}`] },
-    { prop: `paddingRight`, responsive: !0, className: (e) => jb[`pr-${e}`] },
-    { prop: `paddingBottom`, responsive: !0, className: (e) => jb[`pb-${e}`] },
-    { prop: `paddingLeft`, responsive: !0, className: (e) => jb[`pl-${e}`] },
-    { prop: `paddingStart`, responsive: !0, className: (e) => jb[`ps-${e}`] },
-    { prop: `paddingEnd`, responsive: !0, className: (e) => jb[`pe-${e}`] },
+    { prop: `padding`, responsive: !0, className: (e) => Nb[`p-${e}`] },
+    { prop: `paddingX`, responsive: !0, className: (e) => Nb[`px-${e}`] },
+    { prop: `paddingY`, responsive: !0, className: (e) => Nb[`py-${e}`] },
+    { prop: `paddingTop`, responsive: !0, className: (e) => Nb[`pt-${e}`] },
+    { prop: `paddingRight`, responsive: !0, className: (e) => Nb[`pr-${e}`] },
+    { prop: `paddingBottom`, responsive: !0, className: (e) => Nb[`pb-${e}`] },
+    { prop: `paddingLeft`, responsive: !0, className: (e) => Nb[`pl-${e}`] },
+    { prop: `paddingStart`, responsive: !0, className: (e) => Nb[`ps-${e}`] },
+    { prop: `paddingEnd`, responsive: !0, className: (e) => Nb[`pe-${e}`] },
     { prop: `width`, responsive: !0, className: VS, cssProperty: `--width` },
     {
       prop: `minWidth`,
@@ -62811,7 +62811,7 @@ var jb = t({
       className: YS,
       cssProperty: `--flex-shrink`,
     },
-    { prop: `radius`, responsive: !0, className: (e) => jb[`Radius-${e}`] },
+    { prop: `radius`, responsive: !0, className: (e) => Nb[`Radius-${e}`] },
     { prop: `cursor`, responsive: !0, className: XS, cssProperty: `--cursor` },
     {
       prop: `position`,
@@ -62823,7 +62823,7 @@ var jb = t({
       prop: `inset`,
       responsive: !0,
       className: QS,
-      cssProperty: (e) => [`--inset`, kb(e)],
+      cssProperty: (e) => [`--inset`, jb(e)],
     },
     {
       prop: `gridColumn`,
@@ -62883,7 +62883,7 @@ var jb = t({
       prop: `background`,
       responsive: !0,
       className: oC,
-      cssProperty: (e) => [`--background`, Ab(e)],
+      cssProperty: (e) => [`--background`, Mb(e)],
     },
     {
       prop: `overflow`,
@@ -62909,13 +62909,13 @@ var jb = t({
       prop: `borderColor`,
       responsive: !0,
       className: [dC, fC].join(` `),
-      cssProperty: (e) => [`--border-color`, Ab(e)],
+      cssProperty: (e) => [`--border-color`, Mb(e)],
     },
     {
       prop: `outline`,
       responsive: !0,
       className: pC,
-      cssProperty: (e) => [`--outline-color`, Ab(e)],
+      cssProperty: (e) => [`--outline-color`, Mb(e)],
     },
     {
       prop: `textAlign`,
@@ -62937,11 +62937,11 @@ function hce() {
 function gce(e) {
   let { as: t = `div`, focusable: n, navProps: r, ref: i, ...a } = e,
     o = je(),
-    s = Ob({ ...a, className: (0, yb.default)(_b, hce(), e.className) }, _ce),
+    s = Ab({ ...a, className: (0, xb.default)(yb, hce(), e.className) }, _ce),
     c = n ?? r?.focusable ?? !!a.onClick,
     l = (0, Y.jsx)(t, { ref: i, ...s });
   return o && (c || r)
-    ? (0, Y.jsx)(vb, { ...(r || {}), focusable: c, children: l })
+    ? (0, Y.jsx)(bb, { ...(r || {}), focusable: c, children: l })
     : l;
 }
 var _ce = yC,
@@ -62957,16 +62957,16 @@ var _ce = yC,
 function Dce(e) {
   let { as: t = `div`, focusable: n, navProps: r, ref: i, ...a } = e,
     o = je(),
-    s = Ob({ ...a, className: (0, yb.default)(e.className, vce) }, Oce),
+    s = Ab({ ...a, className: (0, xb.default)(e.className, vce) }, Oce),
     c = n ?? r?.focusable ?? !!a.onClick,
     l = (0, Y.jsx)(t, { ref: i, ...s }),
-    u = gb();
+    u = vb();
   if (o) {
-    let e = xb(a.wrap, u),
-      t = xb(a.direction, u) ?? `row`;
+    let e = Cb(a.wrap, u),
+      t = Cb(a.direction, u) ?? `row`;
     return (
       e === `wrap` && t === `row` && (t = `grid`),
-      (0, Y.jsx)(vb, {
+      (0, Y.jsx)(bb, {
         ...(r || {}),
         focusable: c,
         "flow-children": t,
@@ -63168,10 +63168,10 @@ function $ce(e) {
     : (0, Y.jsx)(NC, { size: t, color: i, variant: s, ...o });
 }
 function NC(e) {
-  let { className: t, color: n, ...r } = Ob(e, ele);
+  let { className: t, color: n, ...r } = Ab(e, ele);
   return (0, Y.jsx)(`div`, {
     "data-accent-color": n,
-    className: (0, yb.default)(t, AC),
+    className: (0, xb.default)(t, AC),
     ...r,
   });
 }
@@ -63204,14 +63204,14 @@ function tle(e) {
     _ = SC(`Button`, t),
     v = {
       type: `button`,
-      ...Ob(
+      ...Ab(
         {
           ...d,
           variant: _,
           size: p,
           minWidth: r,
           color: i,
-          className: (0, yb.default)(TC, c && `hRuF7XXiT3w-`),
+          className: (0, xb.default)(TC, c && `hRuF7XXiT3w-`),
           onClick: h,
         },
         nle,
@@ -63326,7 +63326,7 @@ function ule(e) {
     ne !== te && (oe = (0, Y.jsx)(IC, { value: ie, children: oe })),
     ee && (oe = (0, Y.jsx)(Nce, { size: ee, children: oe })),
     p && (oe = (0, Y.jsx)(ile, { presentation: p, children: oe })),
-    d ? (0, Y.jsx)(pb, { breakpoints: d, children: oe }) : oe
+    d ? (0, Y.jsx)(hb, { breakpoints: d, children: oe }) : oe
   );
 }
 var IC = (0, K.createContext)({ defaultTextSize: `3`, controlRadius: `sm` });
@@ -63351,7 +63351,7 @@ function dle(e, t, n) {
     ((e[`--default-font-size`] = `var(--text-size-${s})`),
     (e[`--default-line-height`] = `var(--line-height-${s})`),
     (e[`--default-letter-spacing`] = `var(--letter-spacing-${s})`));
-  let l = Cb(c);
+  let l = Tb(c);
   return (
     (t.controlRadius || (l && i?.[c])) &&
       (e[`--control-radius`] = l ? `var(--radius-${c})` : c),
@@ -63392,12 +63392,12 @@ var fle = K.memo(function (e) {
   return (
     ple(g, t, n, o),
     (0, Y.jsx)(ole, {
-      children: (0, Y.jsx)(pb, {
+      children: (0, Y.jsx)(hb, {
         breakpoints: u,
         children: (0, Y.jsx)(mle, {
           children: (0, Y.jsx)(`div`, {
             ref: g,
-            className: (0, yb.default)(ib, `noOpinionatedGlobalStyles`),
+            className: (0, xb.default)(ob, `noOpinionatedGlobalStyles`),
             children: (0, Y.jsxs)(ule, {
               ...h,
               accentColor: t,
@@ -63442,7 +63442,7 @@ function ple(e, t, n, r) {
 function mle(e) {
   let { children: t } = e,
     { formFactorOverride: n } = sle();
-  return (0, Y.jsx)(mb, { formFactor: n, children: t });
+  return (0, Y.jsx)(gb, { formFactor: n, children: t });
 }
 function zC(e, t, n, r, i = F(`#Button_Cancel`), a, o, s) {
   return In(
@@ -63915,7 +63915,7 @@ var iw = class extends K.PureComponent {
                       }),
                     ],
                   }),
-                (0, Y.jsx)(tb, {
+                (0, Y.jsx)(rb, {
                   className: ``,
                   ...this.GetDragDropProps(),
                   children: (0, Y.jsx)($6, {
@@ -64926,8 +64926,8 @@ function Hle(e) {
         n(void 0);
         return;
       }
-      let t = hs.StartInfo(e);
-      return (n(t), () => hs.StopInfo(t));
+      let t = gs.StartInfo(e);
+      return (n(t), () => gs.StopInfo(t));
     }, [e]),
     t && t.m_steamIDBroadcast === e ? t : null
   );
@@ -64973,7 +64973,7 @@ var Wle = U((e) => {
       t &&
         (n = t.map((e) =>
           (0, Y.jsx)(
-            Jo,
+            Yo,
             {
               classNames: `heightcollapseandfade-anim`,
               timeout: 300,
@@ -65090,7 +65090,7 @@ var Kle = t({
   },
   Nw = ({ message: e, name: t, renderImage: n, ...r }) =>
     (0, Y.jsx)(
-      Jo,
+      Yo,
       {
         classNames: { ...Kle },
         timeout: 300,
@@ -67514,7 +67514,7 @@ var bT = class extends K.Component {
       f && (ne = f()));
     let ie = !m && !u;
     (u === !1 && (ie = !0),
-      n.is_awayOrSnooze && ie && (te = (0, Y.jsx)(kv, { persona: n })));
+      n.is_awayOrSnooze && ie && (te = (0, Y.jsx)(jv, { persona: n })));
     let S = (0, Y.jsx)(Y.Fragment, {});
     (t
       ? (S = (0, Y.jsx)(`div`, {
@@ -67565,7 +67565,7 @@ var bT = class extends K.Component {
                 title: F(`#isNickname`),
                 children: ` *`,
               }),
-            (0, Y.jsx)(bv, { persona: n }),
+            (0, Y.jsx)(Sv, { persona: n }),
             te,
             (n.m_bPlayerNamePending || n.m_bAvatarPending) &&
               se &&
@@ -67794,7 +67794,7 @@ var ST = (function (e) {
         (0, Y.jsxs)(`div`, {
           className: `friend online friendSettingsFakeFriend`,
           children: [
-            (0, Y.jsx)(Sy, {
+            (0, Y.jsx)(wy, {
               className: `fakeFriendAvatar`,
               persona: r,
               statusPosition: `right`,
@@ -68773,7 +68773,7 @@ var BE = (e) => {
         target: t,
         sticker: { name: n, appid: r },
       } = e,
-      [i] = Iy(r, {});
+      [i] = Ry(r, {});
     return (0, Y.jsx)(CE, {
       target: t,
       title: n,
@@ -68818,7 +68818,7 @@ var BE = (e) => {
         roomEffectSettings: i,
       } = e,
       a = i[n],
-      [o] = Iy(r, {});
+      [o] = Ry(r, {});
     return (0, Y.jsx)(CE, {
       target: t,
       title: n,
@@ -69031,7 +69031,7 @@ var XE = 1576780700,
               children: (0, Y.jsxs)(Xn, {
                 toolTipContent: n,
                 children: [
-                  this.props.buttonIcon || (0, Y.jsx)(yv, {}),
+                  this.props.buttonIcon || (0, Y.jsx)(xv, {}),
                   a && (0, Y.jsx)(GE, {}),
                 ],
               }),
@@ -69563,30 +69563,30 @@ var _D = class extends K.Component {
                     (0, Y.jsx)(Da, {
                       className:
                         `LocalMicTestButton ` +
-                        (l != I_.k_EMicTestRecordingState_Ready && `Primary`),
+                        (l != L_.k_EMicTestRecordingState_Ready && `Primary`),
                       disabled: !(
-                        c || l == I_.k_EMicTestRecordingState_Recording
+                        c || l == L_.k_EMicTestRecordingState_Recording
                       ),
                       onClick:
-                        l == I_.k_EMicTestRecordingState_Recording
+                        l == L_.k_EMicTestRecordingState_Recording
                           ? () => J.VoiceStore.EndMicTestRecording()
                           : () => J.VoiceStore.BeginMicTestRecording(),
                       children:
-                        l == I_.k_EMicTestRecordingState_Recording
+                        l == L_.k_EMicTestRecordingState_Recording
                           ? F(`#VoiceStopLocalMicTestRecording`)
                           : F(`#VoiceStartLocalMicTestRecording`),
                     }),
                     (0, Y.jsx)(Da, {
                       className:
                         `LocalMicTestButton ` +
-                        (l == I_.k_EMicTestRecordingState_Ready && `Primary`),
-                      disabled: !(u || d == L_.k_EMicTestPlaybackState_Playing),
+                        (l == L_.k_EMicTestRecordingState_Ready && `Primary`),
+                      disabled: !(u || d == R_.k_EMicTestPlaybackState_Playing),
                       onClick:
-                        d == L_.k_EMicTestPlaybackState_Playing
+                        d == R_.k_EMicTestPlaybackState_Playing
                           ? () => J.VoiceStore.EndMicTestPlayback()
                           : () => J.VoiceStore.BeginMicTestPlayback(),
                       children:
-                        d == L_.k_EMicTestPlaybackState_Playing
+                        d == R_.k_EMicTestPlaybackState_Playing
                           ? F(`#VoiceStopLocalMicTestPlayback`)
                           : F(`#VoiceStartLocalMicTestPlayback`),
                     }),
@@ -69789,7 +69789,7 @@ var _D = class extends K.Component {
 var vD = U((e) => {
   let { voiceStore: t } = e,
     n = t.GetUseNoiseGateLevel(),
-    r = n === F_.k_ENoiseGateLevel_Low ? F_.k_ENoiseGateLevel_Off : n,
+    r = n === I_.k_ENoiseGateLevel_Low ? I_.k_ENoiseGateLevel_Off : n,
     i = (e) => t.SetUseNoiseGateLevel(e),
     a = K.useId(),
     o = K.useId();
@@ -69809,11 +69809,11 @@ var vD = U((e) => {
         onChange: i,
         children: [
           (0, Y.jsx)(Mt, {
-            value: F_.k_ENoiseGateLevel_Off,
+            value: I_.k_ENoiseGateLevel_Off,
             children: F(`#VoiceTransmissionThresholdOff`),
           }),
           (0, Y.jsxs)(Mt, {
-            value: F_.k_ENoiseGateLevel_Medium,
+            value: I_.k_ENoiseGateLevel_Medium,
             children: [
               F(`#VoiceTransmissionThresholdMedium`),
               (0, Y.jsx)(`span`, {
@@ -69823,7 +69823,7 @@ var vD = U((e) => {
             ],
           }),
           (0, Y.jsx)(Mt, {
-            value: F_.k_ENoiseGateLevel_High,
+            value: I_.k_ENoiseGateLevel_High,
             children: F(`#VoiceTransmissionThresholdHigh`),
           }),
         ],
@@ -71440,7 +71440,7 @@ function WD() {
 async function GD(e, t) {
   let n = `https://steamloopback.host/` + t,
     r = await (0, Fs.default)({ url: n, method: `GET`, responseType: `blob` }),
-    i = Oee(n, `/`),
+    i = Tee(n, `/`),
     a = Nn(r.data, i);
   e.SetFileToUpload(a);
 }
@@ -76583,8 +76583,7 @@ var Rk = class {
   }
   CreateSteamInterface() {
     return (
-      (fee() ?? Lk.Get().GetCMInterface()) ||
-      us(new ms(T.WEBAPI_BASE_URL, v.webapi_token))
+      (Kee() ?? Lk.Get().GetCMInterface()) || fs(new ps(T.WEBAPI_BASE_URL))
     );
   }
   StartForSteamID(e, t) {
@@ -76608,13 +76607,13 @@ var Rk = class {
     let t = e.trim();
     if (t.length != 0)
       try {
-        let e = L.Init(Wee);
+        let e = L.Init(Vee);
         e.SetBodyFields({
           chat_id: this.m_ulChatID,
           message: t,
           instance_id: this.m_unInstanceID.toString(),
         });
-        let n = await vs.PostChatMessage(
+        let n = await ls.PostChatMessage(
             this.m_steamInterface.GetServiceTransport(),
             e,
           ),
@@ -76633,7 +76632,7 @@ var Rk = class {
                 ? F(`#BroadcastChat_Cooldown`, r.cooldown_time_seconds ?? 0)
                 : F(`#BroadcastChat_FailedToSendMsg`, t)),
             this.m_rgChatMessages.push({
-              type: ps.Error,
+              type: ds.Error,
               msg: e,
               client_ts: Number(new Date()),
               instance_id: this.m_unInstanceID,
@@ -76652,7 +76651,7 @@ var Rk = class {
             )));
       } catch {
         this.m_rgChatMessages.push({
-          type: ps.Error,
+          type: ds.Error,
           msg: F(`#BroadcastChat_FailedToSendMsg`, t),
           client_ts: Number(new Date()),
           instance_id: this.m_unInstanceID,
@@ -76687,7 +76686,7 @@ var Rk = class {
             e.emoticons && this.SetOwnedEmoticons(e.emoticons),
             (this.m_bHasAddedWelcomeChat ||=
               (this.m_rgChatMessages.push({
-                type: ps.Notification,
+                type: ds.Notification,
                 msg: F(`#BroadcastChat_DefaultMessage`),
                 client_ts: Number(new Date()),
                 instance_id: this.m_unInstanceID,
@@ -76726,7 +76725,7 @@ var Rk = class {
         this.FetchChatModerators(),
         (this.m_rgChatMessages = []),
         this.m_rgChatMessages.push({
-          type: ps.Notification,
+          type: ds.Notification,
           msg: F(`#BroadcastChat_DefaultMessage`),
           client_ts: Number(new Date()),
           instance_id: this.m_unInstanceID,
@@ -76782,7 +76781,7 @@ var Rk = class {
       let n = (await Fs.default.get(t, { params: e })).data;
       this.m_cConsecutiveErrors = 0;
       let r = n.messages
-        .map((e) => ({ ...e, type: ps.Chat, client_ts: Number(new Date()) }))
+        .map((e) => ({ ...e, type: ds.Chat, client_ts: Number(new Date()) }))
         .filter((e) => !this.IsUserMutedLocally(e.steamid));
       (this.m_rgChatMessages.push(...r), this.ReplaceChatAnnouncementIfAny(n));
       let i = this.m_bAutoScroll ? 150 : 300;
@@ -76797,7 +76796,7 @@ var Rk = class {
               ? F(`#BroadcastChat_YouMuted`, e.persona_name)
               : F(`#BroadcastChat_UserMuted`, e.persona_name);
           this.m_rgChatMessages.push({
-            type: ps.Notification,
+            type: ds.Notification,
             msg: t,
             client_ts: Number(new Date()),
             instance_id: this.m_unInstanceID,
@@ -76859,7 +76858,7 @@ var Rk = class {
       ) {
         if (this.m_tsFirstRequest == null) {
           this.m_rgChatMessages.push({
-            type: ps.Error,
+            type: ds.Error,
             msg: F(`#BroadcastChat_UnableToJoinChat`),
             client_ts: Number(new Date()),
             instance_id: this.m_unInstanceID,
@@ -76909,7 +76908,7 @@ var Rk = class {
             : `#BroadcastChat_RemovedModerator`,
           n,
         );
-        this.m_rgChatMessages.push({ type: ps.Notification, msg: i });
+        this.m_rgChatMessages.push({ type: ds.Notification, msg: i });
       } catch {
         let e = F(
           t
@@ -76917,7 +76916,7 @@ var Rk = class {
             : `#BroadcastChat_RemoveModeratorFailed`,
           n,
         );
-        this.m_rgChatMessages.push({ type: ps.Error, msg: e });
+        this.m_rgChatMessages.push({ type: ds.Error, msg: e });
       }
     }
   }
@@ -76962,20 +76961,20 @@ var Rk = class {
     if (!this.m_mapMutedUsers[e]) {
       this.m_mapMutedUsers[e] = t;
       try {
-        let t = L.Init(_s);
+        let t = L.Init(us);
         (t.SetBodyFields({
           chat_id: this.m_ulChatID,
           user_steamid: e,
           muted: !0,
         }),
-          await vs.MuteBroadcastChatUser(
+          await ls.MuteBroadcastChatUser(
             this.m_steamInterface.GetServiceTransport(),
             t,
           ));
       } catch {
         n &&
           (this.m_rgChatMessages.push({
-            type: ps.Error,
+            type: ds.Error,
             msg: F(`#BroadcastChat_UserMuteFailed`, t),
             client_ts: Number(new Date()),
             instance_id: this.m_unInstanceID,
@@ -76988,7 +76987,7 @@ var Rk = class {
     }
     n ||
       this.m_rgChatMessages.push({
-        type: ps.Notification,
+        type: ds.Notification,
         msg: F(`#BroadcastChat_UserMutedLocal`, t),
         client_ts: Number(new Date()),
         instance_id: this.m_unInstanceID,
@@ -77004,18 +77003,18 @@ var Rk = class {
         this.m_ulBroadcastSteamID == this.m_strUserSteamID)
       )
         try {
-          let n = L.Init(_s);
+          let n = L.Init(us);
           (n.SetBodyFields({
             chat_id: this.m_ulChatID,
             user_steamid: e,
             muted: !1,
           }),
-            await vs.MuteBroadcastChatUser(
+            await ls.MuteBroadcastChatUser(
               this.m_steamInterface.GetServiceTransport(),
               n,
             ),
             this.m_rgChatMessages.push({
-              type: ps.Notification,
+              type: ds.Notification,
               msg: F(`#BroadcastChat_UserUnmutedLocal`, t),
               client_ts: Number(new Date()),
               instance_id: this.m_unInstanceID,
@@ -77025,7 +77024,7 @@ var Rk = class {
             }));
         } catch {
           this.m_rgChatMessages.push({
-            type: ps.Error,
+            type: ds.Error,
             msg: F(`#BroadcastChat_UserUnmuteFailed`, t),
             client_ts: Number(new Date()),
             instance_id: this.m_unInstanceID,
@@ -77036,7 +77035,7 @@ var Rk = class {
         }
       else
         this.m_rgChatMessages.push({
-          type: ps.Notification,
+          type: ds.Notification,
           msg: F(`#BroadcastChat_UserUnmutedLocal`, t),
           client_ts: Number(new Date()),
           instance_id: this.m_unInstanceID,
@@ -77054,15 +77053,15 @@ var Rk = class {
   async RemoveUserMessagesServer(e, t) {
     if (e != this.m_strUserSteamID)
       try {
-        let t = L.Init(Hee);
+        let t = L.Init(Bee);
         (t.SetBodyFields({ chat_id: this.m_ulChatID, user_steamid: e }),
-          await vs.RemoveUserChatText(
+          await ls.RemoveUserChatText(
             this.m_steamInterface.GetServiceTransport(),
             t,
           ));
       } catch {
         this.m_rgChatMessages.push({
-          type: ps.Error,
+          type: ds.Error,
           msg: F(`#BroadcastChat_RemoveMessagesFailed`, t),
           client_ts: Number(new Date()),
           instance_id: this.m_unInstanceID,
@@ -77073,12 +77072,12 @@ var Rk = class {
       }
   }
   async UpdateChatMessageFlair(e) {
-    let t = L.Init(Vee);
+    let t = L.Init(Hee);
     (t.SetBodyFields({
       chat_id: this.m_ulChatID,
       flair: `^${this.m_strFlairGroupID}^:${e}:`,
     }),
-      await vs.UpdateChatMessageFlair(
+      await ls.UpdateChatMessageFlair(
         this.m_steamInterface.GetServiceTransport(),
         t,
       ));
@@ -80827,7 +80826,7 @@ var zk = new (class {
     return qo();
   }
   set nOverrideDateNow(e) {
-    dee(e);
+    uee(e);
   }
   get bRequireAllEventsLoadedInTimeBlock() {
     return !1;
@@ -80836,10 +80835,10 @@ var zk = new (class {
     return !0;
   }
   GetTimeNowWithOverride() {
-    return yee();
+    return gee();
   }
   GetTimeNowWithOverrideAsDate() {
-    return Pee();
+    return Nee();
   }
   BHasTimeOverride() {
     return !!qo();
@@ -80850,7 +80849,7 @@ var zk = new (class {
       new URLSearchParams(e[0] == `?` ? e.substring(1) : e).has(`t`);
   }
 })();
-(bee(`g_EventCalendarDevFeatures`, zk), Math.floor(new Date().getTime() / 1e3));
+(_ee(`g_EventCalendarDevFeatures`, zk), Math.floor(new Date().getTime() / 1e3));
 var Bk = class e {
   constructor() {
     O(this);
@@ -85275,7 +85274,7 @@ var iN = class {
   w([C], iN.prototype, `SetTokenToRevoke`, null));
 function aN(e) {
   let t = new FormData();
-  (t.append(`nonce`, e), t.append(`sessionid`, fs(Yee) ?? ``));
+  (t.append(`nonce`, e), t.append(`sessionid`, hs(ms) ?? ``));
   let n = new URL(location.href),
     r = new URLSearchParams(n.search);
   (r.has(`need_password`) &&
@@ -86202,6 +86201,7 @@ var cN = class e extends G.Message {
             generate_new_token: { n: 2, br: E.readBool, bw: P.writeBool },
             version: { n: 3, d: 1, br: E.readUint32, bw: P.writeUint32 },
             caller_version: { n: 4, br: E.readUint32, bw: P.writeUint32 },
+            device_identifier: { n: 5, br: E.readString, bw: P.writeString },
           },
         }),
         e.sm_m
@@ -86559,44 +86559,45 @@ async function AN(e) {
     );
   }
 }
-async function jN(e, t, n) {
-  let r, i;
+async function jN(e, t, n, r) {
+  let i, a;
   try {
     let n = L.Init(xN);
     (n.Body().set_sms_code(t),
       n.Body().set_generate_new_token(!0),
       n.Body().set_version(ON),
-      n.Body().set_caller_version(DN));
-    let a = await EN.RemoveAuthenticatorViaChallengeContinue(e, n);
-    r = a.GetEResult();
-    let o = a.Body().replacement_token();
-    r === 1 && a.Body().success() && o
-      ? (i = tN(o.toObject()))
-      : (a.DEBUG_LogToConsole(),
+      n.Body().set_caller_version(DN),
+      r && n.Body().set_device_identifier(r));
+    let o = await EN.RemoveAuthenticatorViaChallengeContinue(e, n);
+    i = o.GetEResult();
+    let s = o.Body().replacement_token();
+    i === 1 && o.Body().success() && s
+      ? (a = tN(s.toObject()))
+      : (o.DEBUG_LogToConsole(),
         ZM(
-          `RemoveAuthenticatorViaChallengeContinue failed, eresult: ${r}, success: ${a.Body().success()}`,
+          `RemoveAuthenticatorViaChallengeContinue failed, eresult: ${i}, success: ${o.Body().success()}`,
         ),
-        r === 1 && (r = 2));
+        i === 1 && (i = 2));
   } catch (e) {
     return (
       ZM(`Unexpected error from RemoveAuthenticatorViaChallengeContinue`, e),
       { eNextStep: 2, eResult: 2 }
     );
   }
-  if (i) {
-    let e = n ? await MN(n, i) : void 0;
-    return { eNextStep: 1, eResult: r, guardData: i, eSaveResult: e };
+  if (a) {
+    let e = n ? await MN(n, a) : void 0;
+    return { eNextStep: 1, eResult: i, guardData: a, eSaveResult: e };
   }
-  switch (r) {
+  switch (i) {
     case 94:
     case 27:
     case 10:
     case 20:
     case 16:
     case 3:
-      return { eNextStep: 0, eResult: r };
+      return { eNextStep: 0, eResult: i };
     default:
-      return { eNextStep: 2, eResult: r };
+      return { eNextStep: 2, eResult: i };
   }
 }
 async function MN(e, t) {
@@ -86970,7 +86971,7 @@ var NN = class extends iN {
     this.m_eStatus = 7;
   }
   async StartMoveAuthenticator() {
-    this.m_weakAuthWebInterface = new ms(
+    this.m_weakAuthWebInterface = new ps(
       f.WEBAPI_BASE_URL,
       this.m_strWeakAuthToken,
     );
@@ -86992,16 +86993,21 @@ var NN = class extends iN {
       (this.m_eMoveResult = void 0),
       (this.m_eStatus = 8));
   }
-  async FinishMoveAuthenticator(e, t) {
+  async FinishMoveAuthenticator(e, t, n) {
     I(
       !!this.m_weakAuthWebInterface,
       `Finishing authenticator move before StartMoveAuthenticator`,
     );
-    let n = await jN(this.m_weakAuthWebInterface.GetServiceTransport(), e, t);
-    switch (((this.m_eMoveResult = n.eResult), n.eNextStep)) {
+    let r = await jN(
+      this.m_weakAuthWebInterface.GetServiceTransport(),
+      e,
+      t,
+      n,
+    );
+    switch (((this.m_eMoveResult = r.eResult), r.eNextStep)) {
       case kN.MoveComplete:
-        ((this.m_replacementAuthenticator = n.guardData),
-          (this.m_eMoveSaveResult = n.eSaveResult),
+        ((this.m_replacementAuthenticator = r.guardData),
+          (this.m_eMoveSaveResult = r.eSaveResult),
           (this.m_bUsingCodeOverride = !1),
           (this.m_eStatus = 9));
         break;
@@ -87010,9 +87016,9 @@ var NN = class extends iN {
         break;
       case kN.Failed:
       default:
-        this.SetFailureStateWithEResult($M.MoveAuthenticator, n.eResult);
+        this.SetFailureStateWithEResult($M.MoveAuthenticator, r.eResult);
     }
-    return n.eResult;
+    return r.eResult;
   }
   FinishMoveRecovery() {
     this.m_eStatus = 5;
@@ -87590,7 +87596,7 @@ function mF(e) {
       ),
     );
   return (0, Y.jsxs)(z, {
-    className: (0, yb.default)(
+    className: (0, xb.default)(
       fF,
       a === `danger` && `faQ-XEuPsJg-`,
       s && `mIAxC7mq9-I-`,
@@ -88573,7 +88579,7 @@ function FF(e) {
   if (!c) return null;
   let l = `rgb(${a[0]}, ${a[1]}, ${a[2]})`;
   return (0, Y.jsx)(`div`, {
-    className: (0, yb.default)(kF, r),
+    className: (0, xb.default)(kF, r),
     style: { "--qr-bright-color": l },
     children: (0, Y.jsx)(`img`, { className: AF, src: c, alt: `` }),
   });
@@ -88649,7 +88655,7 @@ function BF(e) {
           activeBitColor: [21, 23, 28],
           inactiveBitColor: b ? [o, 0, o] : [o, o, o],
           quality: VF(h),
-          className: (0, yb.default)(
+          className: (0, xb.default)(
             LF,
             a == `deck` && `LfwdeqflbQQ-`,
             a == `vr` && `DlrZAVV1kSM-`,
@@ -88677,7 +88683,7 @@ function VF(e) {
 function HF(e) {
   let { size: t } = e;
   return (0, Y.jsx)(`div`, {
-    className: (0, yb.default)(
+    className: (0, xb.default)(
       zF,
       t == `small` && `UmXCdAcOnc0-`,
       (t == `medium` || !t) && `dkcbyneVVOc-`,
@@ -88837,7 +88843,7 @@ function $F(e) {
       a = `#Login_NoSteamworksAccount`;
   }
   return (0, Y.jsxs)(`div`, {
-    className: (0, yb.default)(iF, i && `Kv7QdVcb2UI-`),
+    className: (0, xb.default)(iF, i && `Kv7QdVcb2UI-`),
     children: [
       (0, Y.jsx)(`span`, { className: aF, children: _t.Localize(a) }),
       (0, Y.jsx)(QF, { variant: n, redirectUrl: r }),
@@ -88897,7 +88903,7 @@ function tI(e) {
   let te = f.EREALM !== pe.k_ESteamRealmChina;
   if (!y.bInPasswordFlow) {
     let n = (0, Y.jsxs)(`div`, {
-      className: (0, yb.default)(XN, ee && `rvRWTXNBcK4-`),
+      className: (0, xb.default)(XN, ee && `rvRWTXNBcK4-`),
       children: [
         (0, Y.jsx)(iI, {
           strAccountName: y.strAccountName,
@@ -88927,7 +88933,7 @@ function tI(e) {
       let t = f.IN_STEAMUI,
         r = vt()?.LAUNCHER_TYPE;
       return (0, Y.jsxs)(VI, {
-        className: (0, yb.default)(tF, t && `Kv7QdVcb2UI-`),
+        className: (0, xb.default)(tF, t && `Kv7QdVcb2UI-`),
         children: [
           !t && !1,
           !e.refreshInfo &&
@@ -88940,7 +88946,7 @@ function tI(e) {
           (0, Y.jsx)(nI, { refreshInfo: a }),
           n,
           (0, Y.jsxs)(`div`, {
-            className: (0, yb.default)(rF, t && `Kv7QdVcb2UI-`),
+            className: (0, xb.default)(rF, t && `Kv7QdVcb2UI-`),
             children: [
               (0, Y.jsx)(ZF, { variant: e.helpLinkVariant }),
               (0, Y.jsx)($F, { launcherType: r, variant: c, redirectUrl: m }),
@@ -89211,7 +89217,7 @@ function sI(e) {
         children: [
           (0, Y.jsx)(`div`, {
             className: eP,
-            children: X_(
+            children: Q_(
               _t.Localize(`#Login_Guest`),
               (0, Y.jsx)(`a`, {
                 href: `${t}`,
@@ -89309,7 +89315,7 @@ function dI(e) {
         }),
       (0, Y.jsx)(`div`, {
         className: dP,
-        children: X_(
+        children: Q_(
           _t.Localize(`#Login_UseMobileAppForQR_Inline`),
           (0, Y.jsx)(zI, {
             href: `${f.STORE_BASE_URL}mobile`,
@@ -89335,7 +89341,7 @@ function fI(e) {
 function pI(e) {
   let { children: t, inputId: n, highlight: r } = e;
   return (0, Y.jsx)(`label`, {
-    className: (0, yb.default)(hP, r && `jAjiX6ujKzY-`),
+    className: (0, xb.default)(hP, r && `jAjiX6ujKzY-`),
     htmlFor: n,
     children: t,
   });
@@ -89356,7 +89362,7 @@ function mI(e) {
     type: r,
     autoFocus: o,
     onChange: (e) => n(e.target.value),
-    className: (0, yb.default)(pP, i === `danger` && `kbZo38RXgJ0-`, a),
+    className: (0, xb.default)(pP, i === `danger` && `kbZo38RXgJ0-`, a),
     disabled: s,
     id: c,
   });
@@ -89364,7 +89370,7 @@ function mI(e) {
 function hI(e) {
   let { children: t, type: n } = e;
   return (0, Y.jsx)(`div`, {
-    className: (0, yb.default)(void 0, n === `error` && void 0),
+    className: (0, xb.default)(void 0, n === `error` && void 0),
     children: t,
   });
 }
@@ -89443,7 +89449,7 @@ function SI(e) {
   let { className: t, loading: n, disabled: r, children: i, ...a } = e,
     o = r || n;
   return (0, Y.jsxs)(`button`, {
-    className: (0, yb.default)(TP, n && `QAA-fChDQFA-`, t),
+    className: (0, xb.default)(TP, n && `QAA-fChDQFA-`, t),
     disabled: o,
     ...a,
     children: [
@@ -89465,11 +89471,11 @@ function wI() {
     compact: !0,
     children: (0, Y.jsxs)(VI, {
       alignItems: `center`,
-      className: (0, yb.default)(dF, f.IN_STEAMUI && `ZV64fnc7PdA-`),
+      className: (0, xb.default)(dF, f.IN_STEAMUI && `ZV64fnc7PdA-`),
       children: [
         (0, Y.jsx)(Xt, { size: `xlarge` }),
         (0, Y.jsx)(`div`, {
-          className: (0, yb.default)(MP),
+          className: (0, xb.default)(MP),
           children: _t.Localize(
             f.IN_STEAMUI
               ? `#Login_ConnectingToSteam`
@@ -89483,7 +89489,7 @@ function wI() {
 function TI(e) {
   let { size: t } = e;
   return (0, Y.jsx)(`div`, {
-    className: (0, yb.default)(
+    className: (0, xb.default)(
       uF,
       t == `small` && `-GciojHJFJo-`,
       (t == `medium` || !t) && `aNnjBlEgXeE-`,
@@ -89749,7 +89755,7 @@ function FI() {
         (0, Y.jsx)(`img`, { src: me(vF), alt: `` }),
         (0, Y.jsx)(`div`, {
           className: PP,
-          children: X_(_t.Localize(`#Login_AwaitingMobileConfirmation`)),
+          children: Q_(_t.Localize(`#Login_AwaitingMobileConfirmation`)),
         }),
       ],
     }),
@@ -89837,7 +89843,7 @@ function RI(e) {
 }
 function zI(e) {
   let { children: t, align: n, inline: r } = e,
-    i = (0, yb.default)(EP, n === `center` && `p1pxbjr1kTM-`);
+    i = (0, xb.default)(EP, n === `center` && `p1pxbjr1kTM-`);
   if (`href` in e) {
     let n = f.IN_STEAMUI ? `steam://openurl_external/${e.href}` : e.href;
     return (0, Y.jsx)(`a`, { className: i, href: n, children: t });
@@ -89865,7 +89871,7 @@ function VI(e) {
       ariaLabelledBy: a,
       children: o,
     } = e,
-    s = (0, yb.default)(
+    s = (0, xb.default)(
       OP,
       t === `center` && `mQfJWqZo0U8-`,
       n === `center` && `h53Pyn--gk4-`,
@@ -89925,7 +89931,7 @@ function GI(e) {
     o = (0, K.useId)();
   return (0, Y.jsxs)(VI, {
     gap: f.IN_STEAMUI ? 0 : 32,
-    className: (0, yb.default)(
+    className: (0, xb.default)(
       $N,
       a && `rvRWTXNBcK4-`,
       i && `L35Fcv9fbYo-`,
@@ -90149,7 +90155,7 @@ function tL() {
 function nL(e) {
   let { redirectURL: t, guestOption: n } = e,
     [r] = (0, K.useState)(
-      new Jee(new ms(T.WEBAPI_BASE_URL)).GetAnonymousServiceTransport(),
+      new Wee(new ps(T.WEBAPI_BASE_URL)).GetAnonymousServiceTransport(),
     ),
     [i, a] = (0, K.useState)(!1);
   return (0, Y.jsx)(`div`, {
@@ -90572,7 +90578,7 @@ async function LL(e, t, n, r) {
     if (t && t.version !== void 0 && t.version != 0) return t;
   }
   try {
-    let e = fs(Kee);
+    let e = hs(qee);
     if (e) {
       let t = JSON.parse(e);
       if (t && t.version !== void 0 && t.version != 0) return t;
@@ -90981,7 +90987,7 @@ function rR() {
   let e = Bn(),
     t = XL(),
     n = no();
-  return Zo({
+  return Ko({
     mutationFn: async (r) => {
       (e.setQueryData($L, () => new Set(r)), t && (await QL(n, r)));
     },
@@ -91380,10 +91386,10 @@ function NR(e) {
   });
 }
 function PR(e) {
-  let t = Py(gR(e.args));
+  let t = Iy(gR(e.args));
   if (!t) {
     let n = e.children;
-    typeof n == `string` && Xi(n) && (t = Py(n));
+    typeof n == `string` && Xi(n) && (t = Iy(n));
   }
   let n = gR(e.args, `style`) == `button` ? ML : void 0,
     r = n && gR(e.args, `buttoncolor`),
@@ -91420,7 +91426,7 @@ function FR(e) {
 }
 var IR = (e) => {
   let { href: t, ...n } = e,
-    r = Tee(t ?? ``),
+    r = See(t ?? ``),
     i;
   Ur(r)
     ? ((r = (T.IN_CLIENT ? `steam://openurl_external/` : ``) + _n(r)),
@@ -91695,14 +91701,14 @@ function $R(e) {
   });
 }
 function ez(e) {
-  return new Dy(new Ty());
+  return new ky(new Dy());
 }
 function tz() {
   return new Map([...Array.from(hR.entries())]);
 }
 function nz(e) {
   let { text: t, languageOverride: n } = e,
-    [r] = (0, K.useState)(new Ny(tz(), ez, n ?? f.LANGUAGE));
+    [r] = (0, K.useState)(new Fy(tz(), ez, n ?? f.LANGUAGE));
   return (0, Y.jsx)(Y.Fragment, { children: r.ParseBBCode(t, {}) });
 }
 var rz = `Ct9yU89TArw-`,
@@ -91710,7 +91716,7 @@ var rz = `Ct9yU89TArw-`,
   az = `PBXxHejQZTU-`,
   oz = `JX6irDhLeng-`,
   sz = U((e) => {
-    let t = uee(e.photo, rt(f.LANGUAGE)),
+    let t = lee(e.photo, rt(f.LANGUAGE)),
       n = t ? (typeof t == `string` ? t : t[1]) : void 0,
       r = !!e.title,
       i = !!e.company;
@@ -93248,7 +93254,7 @@ function OV(e) {
       !!l && (0, Y.jsx)(`div`, { style: c, className: `nCXGrQlbkbg-` }),
       (0, Y.jsx)(`span`, {
         className: qB,
-        children: kee(n.nPlaybackSeconds, !0),
+        children: Dee(n.nPlaybackSeconds, !0),
       }),
     ],
   });
@@ -97221,7 +97227,7 @@ var Oq = (e) => {
     }
     OnContextMenu(e, t) {
       let n = this.m_chat;
-      if (!n || t.type !== ps.Chat) return null;
+      if (!n || t.type !== ds.Chat) return null;
       let r = [],
         i = n.IsUserBroadcaster(n.GetUserSteamID()),
         a = n.BIsUserBroadcastModerator(n.GetUserSteamID());
@@ -97370,10 +97376,10 @@ var Oq = (e) => {
       );
     }
     GetTypeClassName(e) {
-      return e.type === ps.Notification ? gz : e.type === ps.Error ? _z : fz;
+      return e.type === ds.Notification ? gz : e.type === ds.Error ? _z : fz;
     }
     FormatMessage(e, t) {
-      if (e.type === ps.Chat) {
+      if (e.type === ds.Chat) {
         let n = t ? t.FilterText(e.steamid, e.msg) : e.msg;
         return this.AddLinksEmoticons(n, !1);
       }
@@ -97381,28 +97387,28 @@ var Oq = (e) => {
     }
     RenderUserChatLine(e, t, n, r) {
       let i = r?.get(t.steamid),
-        a = t.type === ps.Chat ? Dq(t.steamid, e, i) : ``;
+        a = t.type === ds.Chat ? Dq(t.steamid, e, i) : ``;
       return (0, Y.jsxs)(
         `div`,
         {
           className: this.GetTypeClassName(t),
           onContextMenu: (e) => this.OnContextMenu(e, t),
           children: [
-            t.type === ps.Chat && (0, Y.jsx)(kq, { userType: a }),
+            t.type === ds.Chat && (0, Y.jsx)(kq, { userType: a }),
             t.flair &&
               (0, Y.jsx)(`span`, {
                 className: `xDmEH9mDo3o-`,
                 children: this.AddLinksEmoticons(t.flair, !1),
               }),
-            t.type === ps.Chat &&
+            t.type === ds.Chat &&
               (0, Y.jsx)(Oq, { userType: a, msg: t, presenterInfo: i }),
-            t.type === ps.Chat &&
+            t.type === ds.Chat &&
               e.GetBroadcastSteamID() === t.steamid &&
               (0, Y.jsx)(`span`, {
                 className: `NFc5gI--APM- JhPLxwFuvY8-`,
                 children: ` (${F(`#BroadcastChat_Broadcaster`)})`,
               }),
-            t.type === ps.Chat &&
+            t.type === ds.Chat &&
               e.m_mapChannelModeratorUsers.get(t.steamid) &&
               (0, Y.jsx)(`span`, {
                 className: `NFc5gI--APM- JhPLxwFuvY8-`,
@@ -97411,7 +97417,7 @@ var Oq = (e) => {
             (0, Y.jsxs)(`span`, {
               className: `${mz} ${this.AddLinksEmoticons(t.msg, !1).filter((e) => e && typeof e == `string`).length ? `` : hz}`,
               children: [
-                t.type === ps.Chat ? ` : ` : ``,
+                t.type === ds.Chat ? ` : ` : ``,
                 this.FormatMessage(t, e.TextFilterStore),
               ],
             }),
@@ -101077,7 +101083,7 @@ function c1(e) {
 }
 function ude(e, t, n, r) {
   let i = vn();
-  return Zo({
+  return Ko({
     mutationKey: [`report_friend_chat_msg`, e, t, n, r],
     mutationFn: async (a) => {
       let o = L.Init(Am);
@@ -101103,7 +101109,7 @@ function ude(e, t, n, r) {
 }
 function dde(e, t, n, r, i, a) {
   let o = vn();
-  return Zo({
+  return Ko({
     mutationKey: [`report_chat_room_msg`, t, n, r, i, a],
     mutationFn: async (s) => {
       let c = L.Init(Wl);
@@ -101723,7 +101729,7 @@ var T1 = U((e) => {
       ee = t.strMessage,
       b = e.hideTimeStamp || r.IsChatRoom(),
       te = !b && J.FriendStore.GetPlayer(t.unAccountID),
-      ne = Xo(ee),
+      ne = Zo(ee),
       x,
       re;
     if (t.eErrorSending != Cu.None)
@@ -101765,7 +101771,7 @@ var T1 = U((e) => {
         {
           isCurrentUser: y.self.accountid === t.unAccountID,
           HasTimeStamp: !b,
-          EmojiOnly: Yo(ee),
+          EmojiOnly: Xo(ee),
         },
         u && `RevealSpoiler`,
       ),
@@ -101777,7 +101783,7 @@ var T1 = U((e) => {
         unOrdinal: t.unOrdinal,
         key: t.UniqueKey(),
         onLoad: i,
-        bUseLargeEmoticons: Xo(ee),
+        bUseLargeEmoticons: Zo(ee),
         bAnimate: t.eAnimationState === Su.Animating,
         onAnimationStart: h,
         onAnimationEnd: g,
@@ -102018,7 +102024,7 @@ var D1 = U((e) => {
                   className: `speakerHoverArea ` + t,
                   children: [
                     r,
-                    (0, Y.jsx)(wy, {
+                    (0, Y.jsx)(Ey, {
                       loopDuration: s && c ? `Medium` : `None`,
                       className: i,
                       persona: e.persona,
@@ -102291,7 +102297,7 @@ function nfe(e) {
   return (0, Y.jsxs)(B1, {
     children: [
       (0, Y.jsx)(`div`, {
-        className: (0, yb.default)(N1, P1),
+        className: (0, xb.default)(N1, P1),
         children: (0, Y.jsx)(fa, {}),
       }),
       (0, Y.jsxs)(`div`, {
@@ -102363,7 +102369,7 @@ function rfe(e) {
     },
     children: [
       (0, Y.jsx)(`div`, {
-        className: (0, yb.default)(N1, P1),
+        className: (0, xb.default)(N1, P1),
         children: (0, Y.jsx)(fa, {}),
       }),
       (0, Y.jsxs)(`div`, {
@@ -102428,7 +102434,7 @@ function ife(e) {
         },
         children: [
           (0, Y.jsx)(`div`, {
-            className: (0, yb.default)(Zde, P1),
+            className: (0, xb.default)(Zde, P1),
             children: (0, Y.jsx)(fa, {}),
           }),
           (0, Y.jsx)(`div`, {
@@ -103562,7 +103568,7 @@ var Z1 = class extends K.Component {
 Z1 = w([U], Z1);
 function Q1(e) {
   let { appID: t } = e,
-    [n] = Iy(t, { include_assets_without_overrides: !0 }),
+    [n] = Ry(t, { include_assets_without_overrides: !0 }),
     r = n?.GetAssetsWithoutOverrides()?.GetHeaderURL();
   return r ? (0, Y.jsx)(`img`, { src: r, className: e.strClassNames }) : null;
 }
@@ -104679,7 +104685,7 @@ var c0 = U((e) => {
                     }),
                   }),
               }),
-        ne = (0, Y.jsxs)(nb, {
+        ne = (0, Y.jsxs)(ib, {
           "flow-children": `column`,
           style: _,
           className: `chatHistoryAndMembers`,
@@ -104736,7 +104742,7 @@ var c0 = U((e) => {
       return (
         c && (re += ` GlobalChatVisible`),
         s && (re += ` GroupChatVisible`),
-        (0, Y.jsxs)(nb, {
+        (0, Y.jsxs)(ib, {
           fnCanTakeFocus: () => this.props.isActive,
           "flow-children": `column`,
           "data-activechat": this.props.isActive,
@@ -104986,7 +104992,7 @@ var c0 = U((e) => {
           (x.onSecondaryActionDescription = F(
             `#Chat_ChatRoomGroup_EndVoiceChat`,
           ))),
-        (0, Y.jsx)(nb, {
+        (0, Y.jsx)(ib, {
           fnCanTakeFocus: () => this.props.isActive,
           "flow-children": `row`,
           "data-activechat": this.props.isActive,
@@ -105905,7 +105911,7 @@ var Ofe = `LUogGjb84qw-`,
                       let n = this.props.activeTab == e,
                         r = (t) => this.OnTabRef(e.GetUniqueID(), t);
                       return (0, Y.jsx)(
-                        Jo,
+                        Yo,
                         {
                           classNames: {
                             enter: `OtG6hN1IreI-`,
@@ -106338,7 +106344,7 @@ var T0 = class extends K.Component {
             className: `ChatRoomGroupAvatar HasAvatar Smaller`,
             children: (0, Y.jsx)(`img`, {
               className: `ChatRoomGroupAvatar_Avatar`,
-              src: ds.tabIcon,
+              src: _s.tabIcon,
             }),
           }),
           (0, Y.jsx)(`div`, { className: v0, children: e }),
@@ -106834,7 +106840,7 @@ var zfe = K.lazy(() =>
                     }),
                   }),
               }),
-        v = (0, Y.jsxs)(nb, {
+        v = (0, Y.jsxs)(ib, {
           style: m,
           className: `chatHistoryAndMembers`,
           ...this.GetChatBodyDragDropProps(),
@@ -106908,7 +106914,7 @@ var zfe = K.lazy(() =>
         n &&
           ((ee.onSecondaryButton = () => e.ToggleVoiceChat()),
           (ee.onSecondaryActionDescription = F(`#Friend_Menu_StopVoiceChat`))),
-        (0, Y.jsxs)(nb, {
+        (0, Y.jsxs)(ib, {
           fnCanTakeFocus: () => this.props.isActive,
           "data-activechat": this.props.isActive,
           style: m,
@@ -106975,7 +106981,7 @@ var zfe = K.lazy(() =>
                 (n || t) &&
                 !this.context?.IN_GAMEPADUI &&
                 (0, Y.jsx)(
-                  Jo,
+                  Yo,
                   {
                     classNames: `OneOnOneVoice-anim`,
                     timeout: 300,
@@ -111877,7 +111883,7 @@ var j0 = K.lazy(() =>
           )
         );
       });
-      return (0, Y.jsxs)(nb, {
+      return (0, Y.jsxs)(ib, {
         className: `multiChatDialog`,
         rgAcceptedTypes: [`chattab`, `friend`, `chatroomgroup`, `text/plain`],
         fnDragEnter: this.OnDragEnter,
@@ -112058,7 +112064,7 @@ var P0 = class extends K.Component {
     f =
       e || i
         ? (0, Y.jsx)(
-            Jo,
+            Yo,
             {
               classNames: `friend-anim`,
               timeout: 320,
@@ -112080,7 +112086,7 @@ var P0 = class extends K.Component {
             t,
           )
         : (0, Y.jsx)(
-            Jo,
+            Yo,
             {
               classNames: `friend-anim`,
               timeout: 320,
@@ -112106,7 +112112,7 @@ var P0 = class extends K.Component {
       s || c
         ? p.push(
             (0, Y.jsx)(
-              Jo,
+              Yo,
               {
                 classNames: `friend-anim`,
                 timeout: 320,
@@ -112129,7 +112135,7 @@ var P0 = class extends K.Component {
           )
         : p.push(
             (0, Y.jsx)(
-              Jo,
+              Yo,
               {
                 classNames: `friend-anim`,
                 timeout: 320,
@@ -112583,7 +112589,7 @@ var R0 = ({ onClick: e, edge: t }) =>
       let e = this.props.groupView.GetPopoverChatView();
       return e
         ? (0, Y.jsx)(
-            Jo,
+            Yo,
             {
               classNames: `chatWindow-anim`,
               timeout: 320,
@@ -112639,7 +112645,7 @@ var B0 = class extends K.Component {
     return (0, Y.jsx)(Nw, {
       message: F(r ? `#Chat_DropToInviteGroup` : `#Chat_DropToInvite`),
       name: t.display_name,
-      renderImage: () => (0, Y.jsx)(Sy, { size: `Large`, persona: t.persona }),
+      renderImage: () => (0, Y.jsx)(wy, { size: `Large`, persona: t.persona }),
       ...n,
     });
   }
@@ -113239,7 +113245,7 @@ var Y0 = class extends K.Component {
             )
           : void 0;
         return (0, Y.jsx)(
-          Jo,
+          Yo,
           {
             classNames: `friend-anim`,
             timeout: 320,
@@ -113267,7 +113273,7 @@ var Y0 = class extends K.Component {
       (c = !0),
       s.push(
         (0, Y.jsx)(
-          Jo,
+          Yo,
           {
             classNames: `friend-anim`,
             timeout: 320,
@@ -113295,7 +113301,7 @@ var Y0 = class extends K.Component {
       n && a && (o += ` Visible`));
     let u = this.props.chat.IsUnsavedVoiceChannel(),
       d = this.props.chat.name;
-    return (0, Y.jsxs)(nb, {
+    return (0, Y.jsxs)(ib, {
       focusable: !0,
       className: l.join(` `),
       onClick: this.props.onSelect,
@@ -115542,13 +115548,13 @@ var v2 = class extends K.Component {
   constructor(e) {
     super(e);
     let t = this.GetBroadcastID(e.groupView);
-    this.state = { info: hs.StartInfo(t) };
+    this.state = { info: gs.StartInfo(t) };
   }
   GetBroadcastID(e) {
     return e.GetGroup().watching_broadcast_steamid.ConvertTo64BitString();
   }
   componentWillUnmount() {
-    hs.StopInfo(this.state.info);
+    gs.StopInfo(this.state.info);
   }
   OnRemoveBroadcast(e) {
     e.stopPropagation();
@@ -115608,7 +115614,7 @@ var v2 = class extends K.Component {
             className: `thumbnail`,
             children:
               t &&
-              (0, Y.jsx)(Ko, {
+              (0, Y.jsx)(Jo, {
                 className: `thumbnailImg`,
                 src: t,
                 duration: 2500,
@@ -115715,7 +115721,7 @@ var wpe = class extends K.Component {
   });
 function Epe(e) {
   let { appID: t } = e,
-    [n] = Iy(t, { include_assets_without_overrides: !0 }),
+    [n] = Ry(t, { include_assets_without_overrides: !0 }),
     r = n?.GetAssetsWithoutOverrides()?.GetHeaderURL();
   return r
     ? (0, Y.jsx)(`div`, {
@@ -115826,7 +115832,7 @@ var C2 = U((e) => {
         let r = cee(n),
           i = `ChatRoomGroupAvatar ` + t;
         return (
-          Yo(r) && (i += ` EmojiInitials`),
+          Xo(r) && (i += ` EmojiInitials`),
           (0, Y.jsx)(`div`, {
             className: i,
             children: (0, Y.jsx)(`div`, {
@@ -115914,7 +115920,7 @@ var E2 = class extends K.Component {
       t = this.m_ActiveDrag,
       n = `quickAccessFriends emptyQuickAccess`;
     if ((this.state.bHintDismissed && (n += ` hintDismissed`), !e.length && !t))
-      return (0, Y.jsxs)(tb, {
+      return (0, Y.jsxs)(rb, {
         className: n,
         ...this.GetDragDropProps(),
         children: [
@@ -115972,7 +115978,7 @@ var E2 = class extends K.Component {
         a = `quickAccessFriends`;
       return (
         r && (a += ` compactQuickAccess`),
-        (0, Y.jsxs)(nb, {
+        (0, Y.jsxs)(ib, {
           className: a,
           ...this.GetDragDropProps(),
           "flow-children": `grid`,
@@ -116193,7 +116199,7 @@ var Ope = U(function (e) {
       J.CMInterface.logged_on && n.LoadEquippedProfileItems();
     }, [s, n]),
       n.persona.is_awayOrSnooze &&
-        (i = (0, Y.jsx)(kv, {
+        (i = (0, Y.jsx)(jv, {
           persona: n.persona,
           className: `SnoozeContainer`,
           size: `medium`,
@@ -116249,7 +116255,7 @@ var Ope = U(function (e) {
           (0, Y.jsxs)(`div`, {
             children: [
               (0, Y.jsxs)(
-                wy,
+                Ey,
                 {
                   loopDuration: m ? `Medium` : `None`,
                   persona: n.persona,
@@ -116696,7 +116702,7 @@ var Ape = class extends K.Component {
               (0, Y.jsx)(`div`, {
                 className: `fakeMiniProfile`,
                 style: { zIndex: 5 },
-                children: (0, Y.jsx)(Yy, { hoverInstance: e }),
+                children: (0, Y.jsx)(Zy, { hoverInstance: e }),
               }),
               (0, Y.jsx)(K6, {
                 friend: J.FriendStore.GetPlayer(+t),
@@ -117309,7 +117315,7 @@ function ome(e) {
 }
 U(function (e) {
   let t = Array.from(J.RemotePlayStore.groups),
-    n = lv(),
+    n = dv(),
     r = !!e.browserContext.m_gameID,
     i = 0,
     a = !1;
@@ -117326,7 +117332,7 @@ U(function (e) {
   a && (i = o);
   let { hostPlayer: c, bAmHost: l, rgPlayers: u } = u6(i),
     d = c != null,
-    f = uv(),
+    f = fv(),
     p = (0, K.useContext)(Ie);
   return f
     ? i == 0 && !a
@@ -118025,7 +118031,7 @@ var vme = U(function (e) {
         }),
       ],
     });
-  return !c || s ? _ : (0, Y.jsx)(tb, { ...m, children: _ });
+  return !c || s ? _ : (0, Y.jsx)(rb, { ...m, children: _ });
 });
 function Q3(e) {
   let {
@@ -118309,7 +118315,7 @@ var Eme = U(function () {
           }),
         ],
       });
-    return i ? (0, Y.jsx)(tb, { ...s, children: d }) : d;
+    return i ? (0, Y.jsx)(rb, { ...s, children: d }) : d;
   }),
   kme = U(function (e) {
     let { index: t, player: n } = e,
@@ -118340,7 +118346,7 @@ var Eme = U(function () {
   }),
   Ame = U(function () {
     let { bDragHovered: e, dropTargetProps: t } = jme();
-    return (0, Y.jsx)(tb, {
+    return (0, Y.jsx)(rb, {
       ...t,
       children: (0, Y.jsx)(`div`, {
         className: H(u4, e && `bDetpRgtXsA-`),
@@ -120213,7 +120219,7 @@ var N6 = K.createContext({ bInQam: !1, appID: void 0 }),
                       children:
                         d &&
                         (0, Y.jsx)(
-                          Jo,
+                          Yo,
                           {
                             classNames: `activevoice-anim`,
                             timeout: 500,
@@ -120259,7 +120265,7 @@ var N6 = K.createContext({ bInQam: !1, appID: void 0 }),
                                       children:
                                         n &&
                                         (0, Y.jsx)(
-                                          Jo,
+                                          Yo,
                                           {
                                             classNames: `tab-search-anim`,
                                             timeout: 500,
@@ -120602,7 +120608,7 @@ var ohe = U((e) => {
     }
     let h = (0, Y.jsx)(`div`, {
       className: `currentUserAvatar`,
-      children: (0, Y.jsx)(wy, {
+      children: (0, Y.jsx)(Ey, {
         loopDuration: p ? (m ? `Medium` : `Infinite`) : `None`,
         bLimitProfileFrameAnimationTime: !p || m,
         size: `Medium`,
@@ -121680,7 +121686,7 @@ var B6 = class extends R6 {
             });
         r.push(
           (0, Y.jsx)(
-            Jo,
+            Yo,
             {
               className: i
                 ? `friendInviteContainer` + l
@@ -121818,7 +121824,7 @@ var B6 = class extends R6 {
         onMenuButton: f && this.OnContextMenu,
         onMenuActionDescription: f ? F(`#FriendGroup_Options`) : void 0,
       };
-    return (0, Y.jsxs)(tb, {
+    return (0, Y.jsxs)(rb, {
       className: s,
       ...this.GetDragDropProps(
         this.props.group.modifiable || this.props.group.accepts_group_removals,
@@ -121879,7 +121885,7 @@ var B6 = class extends R6 {
             i &&
               !this.context?.IN_GAMEPADUI &&
               (0, Y.jsx)(
-                Jo,
+                Yo,
                 {
                   classNames: `opacityfade-anim`,
                   timeout: 320,
@@ -122082,7 +122088,7 @@ var U6 = class extends R6 {
                       : `#FriendGroup_PlayerGroupFooter_Label_PlusYou`),
                 (t = e == 1 ? `firstInGroup` : `inGroup`),
                 (o = (0, Y.jsx)(
-                  Jo,
+                  Yo,
                   {
                     classNames: `friend-anim`,
                     timeout: 320,
@@ -122118,7 +122124,7 @@ var U6 = class extends R6 {
         let l;
         (this.props.bSingletonGroup &&
           (l = (0, Y.jsx)(W6, { appid: s.persona.m_unGamePlayedAppID })),
-          (e += ` ` + kv.hoverClass));
+          (e += ` ` + jv.hoverClass));
         let u = (e) =>
           J.UIStore.ShowFriendChatDialog(
             this.props.browserContext,
@@ -122128,7 +122134,7 @@ var U6 = class extends R6 {
           );
         (t.push(
           (0, Y.jsx)(
-            Jo,
+            Yo,
             {
               classNames: `friend-anim`,
               timeout: 320,
@@ -122190,7 +122196,7 @@ var U6 = class extends R6 {
             (a.onOptionsActionDescription = F(
               `#Friend_Menu_ViewGameStorePage`,
             )))),
-      (0, Y.jsxs)(tb, {
+      (0, Y.jsxs)(rb, {
         className: n,
         ...this.GetDragDropProps(
           this.props.group.modifiable ||
@@ -122527,7 +122533,7 @@ var K6 = U((e) => {
             }));
         }
         let ie = (0, Y.jsxs)(
-          wy,
+          Ey,
           {
             loopDuration: g ? `Medium` : `None`,
             persona: e.persona,
@@ -122757,7 +122763,7 @@ var Y6 = class extends K.Component {
       context: r,
       children: (0, Y.jsx)(`div`, {
         className: H(`friend`, `FriendAvatar`, Ip(e.persona), n),
-        children: (0, Y.jsx)(Sy, {
+        children: (0, Y.jsx)(wy, {
           persona: e.persona,
           size: t ? `Large` : `Medium`,
           className: n,
@@ -122777,7 +122783,7 @@ var X6 = class extends K.Component {
     return (
       this.props.bScrolledFromTop &&
         e > 0 &&
-        (t = (0, Y.jsx)(Jo, {
+        (t = (0, Y.jsx)(Yo, {
           classNames: `unread-messages-anim`,
           timeout: 320,
           children: (t) =>
@@ -122819,7 +122825,7 @@ var Z6 = class extends K.Component {
                 children: t,
               });
             return (0, Y.jsx)(
-              Jo,
+              Yo,
               {
                 classNames: `friend-anim`,
                 timeout: 320,
@@ -123693,7 +123699,7 @@ var o8 = class extends K.Component {
                   children: (0, Y.jsxs)(`div`, {
                     className: n,
                     children: [
-                      (0, Y.jsx)(Sy, {
+                      (0, Y.jsx)(wy, {
                         persona: this.props.player.persona,
                         size: `Large`,
                       }),
@@ -124293,7 +124299,7 @@ var f8 = class extends K.PureComponent {
               V,
               {
                 onSelected: () => {
-                  $y(e.browserContext, e.friend, e.ownerWindow);
+                  tb(e.browserContext, e.friend, e.ownerWindow);
                 },
                 children: F(
                   e.friend.has_nickname
@@ -124518,7 +124524,7 @@ var f8 = class extends K.PureComponent {
             V,
             {
               onSelected: () => {
-                $y(e.browserContext, e.friend, e.ownerWindow);
+                tb(e.browserContext, e.friend, e.ownerWindow);
               },
               children: F(
                 e.friend.has_nickname
@@ -124940,7 +124946,7 @@ var g8 = class extends K.Component {
   w([C], g8.prototype, `OnKickFriend`, null));
 function xhe(e) {
   let { appID: t } = e,
-    [n] = Iy(t, { include_assets_without_overrides: !0 }),
+    [n] = Ry(t, { include_assets_without_overrides: !0 }),
     r = n?.GetAssetsWithoutOverrides()?.GetHeaderURL();
   return r
     ? (0, Y.jsx)(`div`, {
@@ -125606,7 +125612,7 @@ var T8 = class e {
     ((t.visible = !0),
       t.m_OwningElement.ownerDocument.defaultView.setTimeout(() => {
         t.visible &&
-          ((t.popupWindow ||= new Zy(e, t, n)), t.popupWindow.Show());
+          ((t.popupWindow ||= new $y(e, t, n)), t.popupWindow.Show());
       }, 250),
       (t.m_BlurHandler = () => {
         this.HideByElement(t.m_OwningElement);
@@ -125639,7 +125645,7 @@ var T8 = class e {
     )
       this.ShowPopup(a, s, o);
     else {
-      let t = K.createElement(Ky, {
+      let t = K.createElement(Jy, {
         hoverInstance: s,
         target: a,
         direction: r,
@@ -126172,7 +126178,7 @@ var Ahe = `Ix9MSz04f9I-`,
   jhe = `mH-TBZpGDIQ-`;
 function Mhe(e) {
   let { inviter: t, inviteTarget: n, appID: r } = e,
-    [i] = Iy(r, {
+    [i] = Ry(r, {
       include_basic_info: !0,
       include_assets_without_overrides: !0,
     }),
@@ -126263,7 +126269,7 @@ function Nhe(e, t, n) {
     K9(n),
   );
 }
-var j8 = av(Nhe),
+var j8 = sv(Nhe),
   M8 = class extends K.Component {
     static contextType = Ie;
     AcceptInvite(e) {
@@ -129798,8 +129804,8 @@ function kge(e) {
     }, [n]),
     { data: d } = os({ appid: t }),
     { data: f, isError: p } = ts({ appid: t }),
-    { data: m } = Eee({ appid: t }),
-    { data: h } = Aee({ appid: t }),
+    { data: m } = Cee({ appid: t }),
+    { data: h } = kee({ appid: t }),
     g = !!d?.excluded_content_descriptorids.length;
   if (p) return (0, Y.jsx)(Mge, { unAccountIDSender: r, url: n });
   let _;
@@ -129868,7 +129874,7 @@ function kge(e) {
                       F(`#bbcode_steam_store_embed_ReleaseDate`),
                       (0, Y.jsx)(`span`, {
                         style: { color: `#fffc` },
-                        children: (0, Y.jsx)(Dee, { releaseInfo: m }),
+                        children: (0, Y.jsx)(wee, { releaseInfo: m }),
                       }),
                     ],
                   }),
@@ -129923,11 +129929,11 @@ function kge(e) {
 }
 function Age(e) {
   let { appid: t, OpenStoreLink: n } = e,
-    { data: r } = wee({ appid: t }),
+    { data: r } = xee({ appid: t }),
     { data: i } = os({ appid: t });
   if (i === void 0) return null;
   let a = !!i?.excluded_content_descriptorids?.length,
-    o = r?.header && !a ? Cee(r, `header`) : Mee;
+    o = r?.header && !a ? bee(r, `header`) : jee;
   return (0, Y.jsxs)(Y.Fragment, {
     children: [
       (0, Y.jsx)(`img`, { className: B8, src: o, onClick: n }),
@@ -129942,7 +129948,7 @@ function Age(e) {
 }
 function jge(e) {
   let { appid: t } = e,
-    { data: n } = Nee({ appid: t }),
+    { data: n } = Mee({ appid: t }),
     { data: r } = ts({ appid: t }),
     i = !!n?.discount_pct;
   return (0, Y.jsxs)(`div`, {
@@ -130000,8 +130006,8 @@ function Mge(e) {
 }
 function Nge(e) {
   let { appid: t, onLoad: n } = e,
-    r = xee({ appid: t }),
-    i = jee({ appid: t }),
+    r = vee({ appid: t }),
+    i = Aee({ appid: t }),
     [a, o] = K.useState(!1),
     [s, c] = K.useState(-1),
     l = K.useCallback(() => {
@@ -130025,7 +130031,7 @@ function Nge(e) {
               s < 0 && r
                 ? (0, Y.jsxs)(Y.Fragment, {
                     children: [
-                      (0, Y.jsx)(See, { trailer: r, onLoad: l }),
+                      (0, Y.jsx)(yee, { trailer: r, onLoad: l }),
                       (0, Y.jsx)(`div`, {
                         className: u5,
                         children: (0, Y.jsx)(Tr, {}),
@@ -130068,13 +130074,13 @@ function Pge(e) {
   if (!t) return null;
   let n = t.adaptive_trailers;
   if (!n || n.length == 0) return null;
-  let { rgDashTrailers: r, rgHlsTrailers: i } = mee(t);
+  let { rgDashTrailers: r, rgHlsTrailers: i } = fee(t);
   if (r.length == 0) return null;
   let a = i.length > 0 ? i[0] : ``;
   return (0, Y.jsx)(NH, {
     dashManifests: r,
     hlsManifest: a,
-    screenshot: hee(t),
+    screenshot: pee(t),
     altText: t.trailer_name,
     muteWhenAutoplayBlocked: !0,
   });
@@ -130292,7 +130298,7 @@ function zge(e) {
           l9
             .LoadProfiles([t.ConvertTo64BitString()])
             .catch((e) => {
-              let n = gs(e);
+              let n = vs(e);
               console.error(
                 `useUserProfile failed to load profile for ` +
                   t.ConvertTo64BitString() +
@@ -130862,7 +130868,7 @@ var x_e = U((e) => {
           let n = r.map_steamid_to_mutual_friends.get(e.steamid64)?.size || 0;
           return (
             (r.map_steamid_to_mutual_friends.get(t.steamid64)?.size || 0) - n ||
-            pee(e.display_name, t.display_name)
+            dee(e.display_name, t.display_name)
           );
         },
         [r],
@@ -131235,7 +131241,7 @@ function I_e(e) {
 function L_e(e, t, n) {
   let r = window,
     i = G9(r);
-  (0, Gy.createRoot)(n).render(
+  (0, qy.createRoot)(n).render(
     (0, Y.jsx)(R_e, {
       children: (0, Y.jsxs)(k9, {
         ownerWindow: r,
@@ -131262,7 +131268,7 @@ function O9(e) {
 function R_e(e) {
   let t = K.useCallback(() => J?.CMInterface, []),
     n = $i(K.useCallback(() => new nO(), []));
-  return (0, Y.jsx)(qee, {
+  return (0, Y.jsx)(Uee, {
     children: (0, Y.jsx)(ze, {
       IN_GAMEPADUI: !1,
       children: (0, Y.jsx)(Nr, {
@@ -131688,7 +131694,7 @@ var A9 = class extends nee {
                         bUsePopups: r.BUsePopups(),
                         children: [
                           e &&
-                            (0, Y.jsx)(nb, {
+                            (0, Y.jsx)(ib, {
                               className: `friendsListContainer fullheight ${i ? `collapsed` : ``}`,
                               style: t ? d : null,
                               ref: this.BindFriendsListContainer,
@@ -132053,7 +132059,7 @@ var U_e = 1500,
           l &&
           this.StartReconnectUpdateInterval(),
           (i || !J.ready_to_render) &&
-            (t = (0, Y.jsx)(Jo, {
+            (t = (0, Y.jsx)(Yo, {
               classNames: `modalbg-anim`,
               timeout: 300,
               children: (t) =>
@@ -132454,12 +132460,14 @@ var K_e = class extends tO {
         T.IN_CLIENT &&
           ((this.m_RootElement = document.createElement(`div`)),
           document.body.appendChild(this.m_RootElement),
-          Gy.createRoot(this.m_RootElement).render(
-            (0, Y.jsx)(Y_e, {
-              voiceChat: this.m_VoiceChatStore,
-              cm: this.m_CMInterface,
-            }),
-          )));
+          qy
+            .createRoot(this.m_RootElement)
+            .render(
+              (0, Y.jsx)(Y_e, {
+                voiceChat: this.m_VoiceChatStore,
+                cm: this.m_CMInterface,
+              }),
+            )));
     }
   },
   Y_e = U((e) => {
@@ -132570,7 +132578,7 @@ function K9(e) {
     ? t
     : null;
 }
-var q9 = class extends ov {
+var q9 = class extends cv {
     m_window;
     constructor(e) {
       (super(), (this.m_window = e));
@@ -132624,7 +132632,7 @@ var q9 = class extends ov {
       return this.m_window;
     }
   },
-  J9 = class extends sv {
+  J9 = class extends lv {
     m_popup;
     m_container;
     constructor(e) {
@@ -132677,7 +132685,7 @@ var q9 = class extends ov {
     m_bEmbeddedApp;
     m_WebLogonManager;
     m_FriendHoverStore = new khe();
-    m_DragDropManager = new hv();
+    m_DragDropManager = new _v();
     m_OverlayStore = new E8();
     m_VRPopupManager;
     m_UsabilityMetricsStore;
@@ -132982,7 +132990,7 @@ var q9 = class extends ov {
           ir.SetCurrentLoggedInAccountID(e.steamid.GetAccountID());
         }),
         (this.m_WebLogonManager = n),
-        (this.m_UsabilityMetricsStore = new _v(
+        (this.m_UsabilityMetricsStore = new yv(
           this.FillInChatUsabilityMetrics.bind(this),
           e,
         )),
@@ -133220,12 +133228,12 @@ var q9 = class extends ov {
   w([C], Z9.prototype, `HandleLibraryCommandMessage`, null),
   w([C], Z9.prototype, `HandlePersonaStateMessage`, null),
   w([C], Z9.prototype, `HandleWebLoaderPostMessage`, null),
-  w([iv], Z9.prototype, `SetUserPersonaStateWhenReady`, null),
+  w([ov], Z9.prototype, `SetUserPersonaStateWhenReady`, null),
   w([c], Z9.prototype, `UIDisplayPrefs`, null),
   w([S], Z9.prototype, `SetUIDisplayPref`, null),
-  w([iv], Z9.prototype, `ShowPopupFriendsList`, null),
-  w([iv], Z9.prototype, `ShowChatUnreadMessages`, null));
-var Q9 = class e extends cv {
+  w([ov], Z9.prototype, `ShowPopupFriendsList`, null),
+  w([ov], Z9.prototype, `ShowChatUnreadMessages`, null));
+var Q9 = class e extends uv {
   m_IdleTracker;
   m_AudioPlaybackManager = new z9();
   m_bLoadedInClientSharedJSContext;
@@ -133248,7 +133256,7 @@ var Q9 = class e extends cv {
       I(!T.IN_MOBILE, `DesktopApp initialized in mobile context`));
   }
   Init(e, t, n) {
-    let r = t ? new fv(this.m_FriendStore) : new pv(this.m_FriendStore),
+    let r = t ? new mv(this.m_FriendStore) : new hv(this.m_FriendStore),
       i = this.m_DesktopApp.Init(e, t, n);
     super.InitInternal(e, r, i);
   }
@@ -133482,7 +133490,7 @@ var Q9 = class e extends cv {
   CreateNewTabFromUniqueID(e, t, n, r) {
     let i = t.match(/^br(\d+)$/);
     return i && i[1]
-      ? new mv(e, parseInt(i[1]))
+      ? new gv(e, parseInt(i[1]))
       : super.CreateNewTabFromUniqueID(e, t, n, r);
   }
   BShowIncomingChatMessages() {
@@ -133561,7 +133569,7 @@ export {
   w2 as c,
   Lk as d,
   nO as f,
-  mv as g,
+  gv as g,
   JC as h,
   $ as i,
   Ds as k,

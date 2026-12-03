@@ -3,15 +3,15 @@
 
 import "./chunk~f025431ab0.js";
 import { It as e, dt as t } from "./chunk~01cfc309bf.js";
-import { Au as n, gl as r, ju as i } from "./main.js";
+import { Fu as n, Pu as r, bl as i } from "./main.js";
 e();
 var a = t();
 function o(e) {
   return !!(e.metaKey || e.altKey || e.ctrlKey || e.shiftKey);
 }
 function s(e) {
-  let { navigate: t, onClick: n, ...i } = e,
-    { target: s } = i,
+  let { navigate: t, onClick: n, ...r } = e,
+    { target: s } = r,
     c = (e) => {
       try {
         n && n(e);
@@ -24,12 +24,12 @@ function s(e) {
         o(e) ||
         (e.preventDefault(), t());
     };
-  return (0, a.jsx)(r, { ...i, onClick: c });
+  return (0, a.jsx)(i, { ...r, onClick: c });
 }
 function c(e) {
-  return (0, a.jsx)(i, { component: s, ...e });
+  return (0, a.jsx)(n, { component: s, ...e });
 }
 function l(e) {
-  return (0, a.jsx)(n, { component: s, ...e });
+  return (0, a.jsx)(r, { component: s, ...e });
 }
 export { c as n, l as t };

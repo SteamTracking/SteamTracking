@@ -2979,7 +2979,7 @@ var _ = _(_(), 1),
           fields: {
             reservation_status: {
               _: 1,
-              _,
+              _: _,
               _: !0,
               _: !0,
             },
@@ -5196,7 +5196,7 @@ var _ = _(_(), 1),
     return _.SendMsg(`Store.GetRecommendedTagsForUser#1`, _(_, _, _), _, {
       bConstMethod: !0,
       ePrivilege: 1,
-      rgBrowserAPISites: [`store`],
+      rgBrowserAPISites: [`store`, `checkout`],
     });
   }
   _.GetRecommendedTagsForUser = _;

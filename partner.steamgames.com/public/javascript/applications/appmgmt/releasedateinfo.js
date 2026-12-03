@@ -2,12 +2,12 @@
  ****/
 
 import {
-  Pt as e,
-  S as t,
-  W as n,
-  k as r,
-  nt as i,
-  r as a,
+  At as e,
+  X as t,
+  cn as n,
+  j as r,
+  rt as i,
+  vt as a,
 } from "./chunk~de7f2df91c.js";
 import {
   Aa as o,
@@ -38,9 +38,9 @@ import { t as re } from "./chunk~f4e4ed5c17.js";
 import { t as D } from "./chunk~eefd71512b.js";
 import { n as ie } from "./chunk~90fbfc6dc2.js";
 import { t as ae } from "./chunk~b3f4ae92bc.js";
-var O = e(i()),
+var O = n(e()),
   oe = `ZqSK587Dwus-`,
-  k = n();
+  k = a();
 function se(e) {
   let { rgGameProfileColorDefs: t } = e,
     n = t.map((e) =>
@@ -113,18 +113,18 @@ var ue = `Y-x6VTwvyUQ-`,
   I = `YM5o4lQjoAA-`,
   ve = `fpGGKKGNA1Y-`,
   ye = `l-KiBaPMWDY-`,
-  L = e(re()),
+  L = n(re()),
   R = 748,
   z = 896;
 function be(e, n) {
   return ee({
-    mutationFn: async (i) => {
+    mutationFn: async (r) => {
       let {
           rgEditionsToSave: a,
           rgGraphicsToDelete: o,
           mapGraphicsToUpload: s,
           mapAltText: c,
-        } = i,
+        } = r,
         l = new FormData();
       l.append(`sessionid`, t());
       let u = Math.max(n.length, a.length);
@@ -158,7 +158,7 @@ function be(e, n) {
       c.forEach((e, t) => {
         l.append(`app[assets][edition_comparison][image_alt_text][${t}]`, e);
       });
-      let d = `${r.PARTNER_BASE_URL}admin/game/quickupdateajax/${e}`;
+      let d = `${i.PARTNER_BASE_URL}admin/game/quickupdateajax/${e}`;
       return L.default.post(d, l);
     },
   });
@@ -189,8 +189,8 @@ var B = class {
 };
 function xe(e) {
   let [t, n] = (0, O.useState)(`closed`),
-    i = e.rgEditions,
-    [o, s] = (0, O.useState)(new B(i)),
+    a = e.rgEditions,
+    [o, s] = (0, O.useState)(new B(a)),
     c = new Map();
   for (let t of Object.keys(e.rgEditionsComparisonGraphics))
     c.set(t, e.rgEditionsComparisonGraphics[t]);
@@ -202,7 +202,7 @@ function xe(e) {
     }),
     [d, p] = (0, O.useState)(c),
     h = Object.keys(e.rgEditionsComparisonGraphics).length > 0,
-    v = be(e.nItemId, i),
+    v = be(e.nItemId, a),
     y = new Map();
   for (let t of e.rgCandidates) y.set(t.nId, t);
   let b = null;
@@ -236,7 +236,7 @@ function xe(e) {
         n(`alert`));
     },
     S = () => {
-      (s(new B(i)), n(`closed`));
+      (s(new B(a)), n(`closed`));
     },
     C = () => {
       (n(`refreshing`), window.location.reload());
@@ -312,7 +312,7 @@ function xe(e) {
                       `#StoreAdmin_EditEditions_NeedToPublishNotice`,
                       (0, k.jsx)(`a`, {
                         target: `_blank`,
-                        href: `${r.PARTNER_BASE_URL}admin/game/edit/${e.nItemId}?activetab=tab_publish`,
+                        href: `${i.PARTNER_BASE_URL}admin/game/edit/${e.nItemId}?activetab=tab_publish`,
                       }),
                     ),
                   }),
@@ -349,7 +349,7 @@ function xe(e) {
                         `#StoreAdmin_EditEditions_NeedToPublishAlert`,
                         (0, k.jsx)(`a`, {
                           target: `_blank`,
-                          href: `${r.PARTNER_BASE_URL}admin/game/edit/${e.nItemId}?activetab=tab_publish`,
+                          href: `${i.PARTNER_BASE_URL}admin/game/edit/${e.nItemId}?activetab=tab_publish`,
                         }),
                       ),
                     }),
@@ -369,7 +369,7 @@ function xe(e) {
       (e.rgCandidates.length > 1 || e.rgEditions.length > 0) &&
         (0, k.jsx)(k.Fragment, {
           children: (0, k.jsxs)(`div`, {
-            className: a(`-VtEdw9C43A-`, h && `pBh5PfMTwpg-`),
+            className: r(`-VtEdw9C43A-`, h && `pBh5PfMTwpg-`),
             children: [
               t === `closed` &&
                 (0, k.jsxs)(k.Fragment, {
@@ -396,7 +396,7 @@ function xe(e) {
                     (0, k.jsx)(`span`, {
                       children: h
                         ? (0, k.jsx)(`span`, {
-                            className: a(`_6XZF74-pNFM-`, `icon_check_green`),
+                            className: r(`_6XZF74-pNFM-`, `icon_check_green`),
                             children: m(
                               `#StoreAdmin_EditEditions_ManageEditions_HasComparisonGraphic`,
                             ),
@@ -420,16 +420,16 @@ function xe(e) {
 var Se = (e) =>
   e.eType === `bundle` ? { bundleid: e.nId } : { packageid: e.nId };
 function Ce(e) {
-  let { rgEditions: t, rgCandidates: n, setEditions: i } = e,
+  let { rgEditions: t, rgCandidates: n, setEditions: a } = e,
     o = new Map();
   for (let t of e.rgCandidates) o.set(t.nId, t);
   let [s, c] = (0, O.useState)(``),
     l = (e, n) => (r) => {
-      let a = new B(t);
+      let i = new B(t);
       (r.target.checked
-        ? a.add(e === `package` ? { packageid: n } : { bundleid: n })
-        : a.delete(e === `package` ? { packageid: n } : { bundleid: n }),
-        i(a));
+        ? i.add(e === `package` ? { packageid: n } : { bundleid: n })
+        : i.delete(e === `package` ? { packageid: n } : { bundleid: n }),
+        a(i));
     },
     u = (e) => {
       let t = e.target.value;
@@ -446,7 +446,7 @@ function Ce(e) {
           `#StoreAdmin_EditEditions_GroupEditionsIntro`,
           (0, k.jsx)(`a`, {
             target: `_blank`,
-            href: `${r.PARTNER_BASE_URL}doc/store/manageeditions`,
+            href: `${i.PARTNER_BASE_URL}doc/store/manageeditions`,
           }),
         ),
       }),
@@ -487,17 +487,17 @@ function Ce(e) {
           (0, k.jsx)(`tbody`, {
             children: d.map((e) => {
               let n = t.has(Se(e)),
-                r = fe;
+                i = fe;
               return (
                 e.strReleaseState === `Released`
-                  ? (r = pe)
+                  ? (i = pe)
                   : e.strReleaseState === `Prepurchase`
-                    ? (r = me)
-                    : e.strReleaseState === `Beta` && (r = he),
+                    ? (i = me)
+                    : e.strReleaseState === `Beta` && (i = he),
                 (0, k.jsxs)(
                   `tr`,
                   {
-                    className: a(r, void 0),
+                    className: r(i, void 0),
                     children: [
                       (0, k.jsx)(`td`, {
                         children: (0, k.jsx)(`input`, {
@@ -773,7 +773,7 @@ function Ge(e) {
     queryKey: [`ReleaseRequest`, e],
     queryFn: async () => {
       let t = await L.default.get(
-        `${r.PARTNER_BASE_URL}apprelease/ajaxgetreleaserequest/${e}`,
+        `${i.PARTNER_BASE_URL}apprelease/ajaxgetreleaserequest/${e}`,
       );
       if (typeof t.data == `string`) throw `Error loading release status`;
       return { appid: e, ...t?.data };
@@ -784,11 +784,11 @@ var Ke = O.memo(function (e) {
   let {
       appid: t,
       bCanUpdateComingSoonDate: n,
-      rtReleaseDate: i,
+      rtReleaseDate: r,
       strComingSoonDisplay: a,
     } = K(),
     { setOnOKButton: o, onCommit: s } = e,
-    [c, u] = O.useState(i),
+    [c, u] = O.useState(r),
     [d, f] = O.useState(a || void 0),
     [p, g] = O.useState(`none`),
     [v, y] = O.useState(),
@@ -851,7 +851,7 @@ var Ke = O.memo(function (e) {
             `#App_Landing_NeedHelpWithReleaseDates`,
             (0, k.jsx)(`a`, {
               target: `_blank`,
-              href: `${r.PARTNER_BASE_URL}doc/store/coming_soon`,
+              href: `${i.PARTNER_BASE_URL}doc/store/coming_soon`,
             }),
             (0, k.jsx)(`a`, {
               target: `_blank`,
@@ -996,11 +996,11 @@ function Xe(e) {
       });
 }
 async function Ze(e) {
-  let { unAppID: n, rtReleaseDate: i, strComingSoonDisplay: a } = e,
-    o = `${r.PARTNER_BASE_URL}apprelease/ajaxupdatereleaserequest/${n}`,
+  let { unAppID: n, rtReleaseDate: r, strComingSoonDisplay: a } = e,
+    o = `${i.PARTNER_BASE_URL}apprelease/ajaxupdatereleaserequest/${n}`,
     s = new FormData();
   (s.append(`sessionid`, t()),
-    i && s.append(`release_date`, i.toString()),
+    r && s.append(`release_date`, r.toString()),
     s.append(`coming_soon_display`, a));
   let c = await L.default.post(o, s);
   if (!c.data || c.data.success != 1)
@@ -1036,8 +1036,8 @@ var Z = {
   ],
   et = [`view`, `preparestore`, `revertstore`, `savestore`, `publish`];
 function tt(e) {
-  let { bIsGameEdit: t, unAppID: n, rgEarliestAdvancedAccessDate: r } = e,
-    [i, o] = O.useState(e.rtReleaseDate),
+  let { bIsGameEdit: t, unAppID: n, rgEarliestAdvancedAccessDate: i } = e,
+    [a, o] = O.useState(e.rtReleaseDate),
     [c, l] = O.useState(e.strComingSoonDisplay),
     [u, d] = O.useState(!1),
     [f, p] = O.useState(!1),
@@ -1052,20 +1052,20 @@ function tt(e) {
       f &&
         (0, k.jsx)(nt, { appid: n, bIsGameEdit: t, closeModal: () => p(!1) }),
       (0, k.jsxs)(`div`, {
-        className: a(Te, t && `rWtT1JIPT9Q-`),
+        className: r(Te, t && `rWtT1JIPT9Q-`),
         children: [
           (0, k.jsxs)(`div`, {
             className: Ee,
             children: [
               (0, k.jsx)($, {
                 label: m(`#App_Landing_SpecifiedReleaseDate`),
-                children: (0, k.jsx)(Q, { rtReleaseDate: i }),
+                children: (0, k.jsx)(Q, { rtReleaseDate: a }),
               }),
               (0, k.jsx)($, {
                 label: m(`#App_Landing_CustomersSeeReleaseDate`),
                 children: (0, k.jsx)(`div`, {
-                  className: a(H, c ? U : void 0),
-                  children: c ? T(c, i) : m(`#App_Landing_UnsetReleaseDate`),
+                  className: r(H, c ? U : void 0),
+                  children: c ? T(c, a) : m(`#App_Landing_UnsetReleaseDate`),
                 }),
               }),
             ],
@@ -1074,17 +1074,17 @@ function tt(e) {
             className: De,
             onClick: h,
             children: [
-              (0, k.jsx)(`div`, { className: a(V, Oe) }),
+              (0, k.jsx)(`div`, { className: r(V, Oe) }),
               (0, k.jsx)(`div`, { className: Ae, children: (0, k.jsx)(s, {}) }),
-              (0, k.jsx)(`div`, { className: a(V, ke) }),
+              (0, k.jsx)(`div`, { className: r(V, ke) }),
             ],
           }),
         ],
       }),
-      r * 1e3 > new Date().getTime() &&
+      i * 1e3 > new Date().getTime() &&
         (0, k.jsx)($, {
           label: m(`#App_Landing_EarliestAdvancedAccessDate`),
-          children: (0, k.jsx)(Q, { rtReleaseDate: r }),
+          children: (0, k.jsx)(Q, { rtReleaseDate: i }),
         }),
     ],
   });
@@ -1094,15 +1094,15 @@ function Q(e) {
   return t
     ? (0, k.jsxs)(k.Fragment, {
         children: [
-          (0, k.jsx)(`div`, { className: a(H, U), children: u(t) }),
+          (0, k.jsx)(`div`, { className: r(H, U), children: u(t) }),
           (0, k.jsx)(`div`, {
-            className: a(void 0, U),
+            className: r(void 0, U),
             children: o(t, {}, { timeZoneName: `short` }),
           }),
         ],
       })
     : (0, k.jsx)(`div`, {
-        className: a(H, void 0),
+        className: r(H, void 0),
         children: m(`#App_Landing_UnsetReleaseDate`),
       });
 }

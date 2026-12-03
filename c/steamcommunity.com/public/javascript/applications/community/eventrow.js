@@ -282,6 +282,8 @@ import {
   _,
   _,
   _,
+  _,
+  _,
 } from "./chunk~3f4314f3b4.js";
 import { _, _, _, _, _ } from "./chunk~6eb508043a.js";
 import { _, _, _, _, _, _, _, _ } from "./chunk~437071091c.js";
@@ -3917,303 +3919,6 @@ function _(_) {
   }
   return _;
 }
-var _ = `_1i4D-abW7us-`,
-  _ = `InaZA4MxyUE-`,
-  _ = `jPVI0mk1nqU-`,
-  _ = `Ypr-OC7lYjM-`,
-  _ = `RW-yCN2mjag-`,
-  _ = `-GGXIbckfGw-`,
-  _ = `GKABXApBGKQ-`,
-  _ = `capsule_index_`;
-function _(_) {
-  let {
-      capsule: _,
-      bShowParentApp: _,
-      elElementToAppendToHover: _,
-      index: _,
-      navKey: _,
-      bHideStoreHover: _,
-      onlyOneDiscountPct: _,
-      bPreferDemoStorePage: _,
-      bShowEarlyAccessBanner: _,
-    } = _,
-    _ = _(),
-    [_, _] = _.useState(!1),
-    [_, _] = _.useState(!1),
-    [_, _] = _.useState(!1),
-    _ = _.useRef(!1);
-  _.useEffect(() => {
-    if (_ && !_.current) {
-      let _ = window.setTimeout(() => {
-        ((_.current = !0), _(!0));
-      }, 500);
-      return () => window.clearTimeout(_);
-    }
-    return (_(_ || _), () => {});
-  }, [_, _]);
-  let { data: _ } = _(),
-    _ = !!_?.preferences?.disable_microtrailers,
-    _ = _(_),
-    { data: _ } = _(_),
-    _ = _(_ ? _?.related_items?.parent_appid : void 0),
-    { data: _ } = _(_),
-    _ = _(_);
-  if (!_ || !_) return null;
-  let _ = !!_ && !!_,
-    _ = (0, _.jsx)(_, {
-      ..._,
-      strExtraParams: _.strExtraParams,
-      _: _,
-      bIsHovered: _ && !_,
-      bHasParentAppToDisplay: _,
-      onlyOneDiscountPct: _,
-      bShowEarlyAccessBanner: _,
-      bUsePanel: !_ && !_,
-    });
-  return (0, _.jsxs)(_, {
-    className: _({
-      [_]: !0,
-      [_ + _]: _ == 0,
-    }),
-    navEntryPreferPosition: _.PREFERRED_CHILD,
-    navKey: _,
-    onFocusWithin: _,
-    ..._,
-    children: [
-      (0, _.jsxs)(_, {
-        appid: _.appid,
-        children: [
-          _
-            ? (0, _.jsx)(`div`, {
-                onMouseEnter: () => _(!0),
-                onMouseLeave: () => _(!1),
-                children: _,
-              })
-            : (0, _.jsx)(_, {
-                className: _,
-                _: _,
-                elElementToAppend: _.elElementToAppendToHover,
-                bShowDemoButton: _.bShowDemoButton,
-                bPreferDemoStorePage: _.bPreferDemoStorePage,
-                bShowDeckCompatibilityDialog: _.bShowDeckCompatibilityDialog,
-                eHardwareCompatibilityDisplay: _.eHardwareCompatibilityDisplay,
-                bHidePrice: _.bHidePrice,
-                bUseSubscriptionLayout: _.bUseSubscriptionLayout,
-                strExtraParams: _.strExtraParams,
-                nCreatorAccountID: _.creatorAccountID,
-                nWidthMultiplier: _.nWidthMultiplier,
-                bShowIgnoreButton: _.bShowIgnoreButton,
-                bShowDescription: _.bShowDescriptionInHover,
-                children: _,
-              }),
-          !!_ &&
-            (0, _.jsx)(_.Fragment, {
-              children: _,
-            }),
-        ],
-      }),
-      _ &&
-        (0, _.jsx)(_, {
-          strExtraParams: _.strExtraParams,
-          parentID: _,
-          parentStoreItemDefaultInfo: _,
-          childAppType: _.type,
-          bPreferDemoStorePage: !!_,
-        }),
-    ],
-  });
-}
-function _(_) {
-  let {
-      strExtraParams: _,
-      parentID: _,
-      parentStoreItemDefaultInfo: _,
-      childAppType: _,
-      bPreferDemoStorePage: _,
-    } = _,
-    _ = _(),
-    _ = _(),
-    { data: _ } = _(_),
-    _ = _(_);
-  return _
-    ? (0, _.jsx)(_, {
-        className: _,
-        ..._(_, _, _, _, _),
-        ..._,
-        children: (0, _.jsxs)(_, {
-          appid: _.appid,
-          children: [
-            (0, _.jsx)(`div`, {
-              className: _,
-              children: _(
-                _ == 11
-                  ? `#SalePage_ParentApp_SoundTrack`
-                  : `#SalePage_ParentApp_DLC`,
-              ),
-            }),
-            (0, _.jsx)(_, {
-              _: _,
-              strExtraParams: _,
-              children: (0, _.jsx)(`img`, {
-                loading: `lazy`,
-                className: _,
-                alt: _.name || ``,
-                src: _(_, `small_capsule`),
-                ..._(),
-              }),
-            }),
-          ],
-        }),
-      })
-    : null;
-}
-function _(_) {
-  let {
-      _: _,
-      bHideStatusBanners: _,
-      bUsePanel: _,
-      strExtraParams: _,
-      index: _,
-      imageType: _,
-      bHasParentAppToDisplay: _,
-      bIsHovered: _,
-      strDoubleCapsuleMessage: _,
-      bPreferDemoStorePage: _,
-      bShowEarlyAccessBanner: _,
-      bPreferAssetWithoutOverride: _,
-    } = _,
-    _ = _(),
-    _ = _(),
-    _ = _(),
-    _ = _(_),
-    { data: _ } = _(_);
-  if (!_) return null;
-  let _ = _ ? void 0 : _(_(`${_(_, _)}${_ ? `?${_}` : ``}`, _, _)),
-    _ = _ ? _ : _,
-    _ = _ && _,
-    _ = _ && _ == `library`,
-    _ = !!_;
-  return (0, _.jsxs)(_.Fragment, {
-    children: [
-      (0, _.jsxs)(`div`, {
-        className: _({
-          [_]: _,
-        }),
-        children: [
-          (0, _.jsxs)(_, {
-            href: _,
-            style: {
-              display: `block`,
-              cursor: `pointer`,
-              position: _ ? `relative` : void 0,
-            },
-            className: _({
-              [_]: _,
-            }),
-            preferredFocus: _,
-            focusable: !0,
-            children: [
-              (0, _.jsx)(_, {
-                appids: _,
-                hide_status_banners: _,
-                show_early_access: _,
-              }),
-              _ != `none` &&
-                (0, _.jsx)(_, {
-                  imageType: _,
-                  _: _,
-                  bPreferAssetWithoutOverride: _,
-                }),
-              (0, _.jsx)(_, {
-                _: _,
-              }),
-              (0, _.jsx)(`div`, {
-                className: _({
-                  [_]: _,
-                  [_]: _,
-                }),
-                children: (0, _.jsx)(_, {
-                  _: _,
-                  active: _,
-                  bIsHoverMode: !0,
-                  eGrowOnActivate: _ ? _.k_ETrailerGrowAmount_Implicit : void 0,
-                }),
-              }),
-            ],
-          }),
-          _ &&
-            (0, _.jsx)(_, {
-              _: _,
-              strDoubleCapsuleMessage: _,
-              index: _,
-            }),
-        ],
-      }),
-      (0, _.jsx)(_, {
-        ..._,
-      }),
-    ],
-  });
-}
-function _(_) {
-  let { _: _, strDoubleCapsuleMessage: _, index: _ } = _,
-    { data: _ } = _(_),
-    { data: _ } = _(_);
-  return (0, _.jsxs)(`div`, {
-    className: _(_, `TwoWidthSideInfo`),
-    children: [
-      (0, _.jsx)(`div`, {
-        className: _,
-        children: _,
-      }),
-      (0, _.jsx)(`div`, {
-        className: _,
-        children: (0, _.jsx)(`span`, {
-          children: _ ? _(_) : ``,
-        }),
-      }),
-      (0, _.jsx)(_, {
-        bHideTitle: !0,
-        rgTagIDs: _?.map((_) => _.tagid) || [],
-        instanceNum: _,
-      }),
-    ],
-  });
-}
-function _(_) {
-  let {
-      _: _,
-      bHidePriceIfOwned: _,
-      bHideStatusBanners: _,
-      bUseSubscriptionLayout: _,
-      elElementToAppendToHover: _,
-      bHidePrice: _,
-      bHidePlatforms: _,
-      creatorAccountID: _,
-      bIsHovered: _,
-      onlyOneDiscountPct: _,
-      strDoubleCapsuleMessage: _,
-    } = _,
-    { data: _ } = _(_),
-    { bIsOwned: _ } = _(_);
-  return _ && _ && _.item_type == 0 && _.appid
-    ? (0, _.jsx)(_, {
-        appid: _.appid,
-        bIsMuted: _,
-      })
-    : _
-      ? null
-      : (0, _.jsx)(_, {
-          _: _,
-          bHidePrice: _,
-          bShowInLibraryInsteadOfPrice: !!(_ && _),
-          bHidePlatforms: _,
-          creatorAccountID: _,
-          bShowName: _.bShowName,
-          onlyOneDiscountPct: _,
-          bShowWishlistButton: !!_,
-        });
-}
 var _ = (function (_) {
   return (
     (_.Store = `Store`),
@@ -4235,6 +3940,108 @@ function _(_) {
 function _(_) {
   return _.replace(/^\[(.+)\]/, ``).trim();
 }
+function _(_, _, _) {
+  let _ = {
+    type: _.k_EStoreFilterClauseTypeAnd,
+    rgSubexpressions: [],
+  };
+  for (let _ of _.clauses) {
+    let _ = [];
+    for (let _ of _.or_tags) {
+      let _ = _(_),
+        _ = _(_).toLocaleLowerCase();
+      if (_ === `Store`) {
+        let _ = _.get(_);
+        if (_ === void 0)
+          throw Error(
+            `No matching categorized store tag found for sale tag: ` + _,
+          );
+        _.push({
+          type: _.k_EStoreFilterClauseTypeStoreTag,
+          value: _,
+        });
+      } else if (_ === `Feature`) {
+        let _ = {
+          "violence or gore": 2,
+          "nudity or sexual content": 1,
+          "gratuitous/frequent nudity or sexual content": 4,
+          "adult only sexual content": 3,
+        }[_];
+        _ === void 0
+          ? _.push({
+              type: _.k_EStoreFilterClauseTypeFeatureTag,
+              value: _ === `gamepad preferred` ? `gamepad recommended` : _,
+            })
+          : _.push({
+              type: _.k_EStoreFilterClauseTypeContentDescriptor,
+              value: _,
+            });
+      } else if (_ === `AppType`)
+        _.push({
+          type: _.k_EStoreFilterClauseTypeAppType,
+          value: _,
+        });
+      else if (_ === `Auto`) {
+        let _ = _?.get(_);
+        if (!_) {
+          console.error(`Could not find auto tag: ` + _);
+          continue;
+        }
+        let _ = _(_, _, _);
+        _ && _.push(_);
+      } else console.warn(`Sale tag not implemented for faceting: ` + _);
+    }
+    if (_.length === 0) return null;
+    _.rgSubexpressions.push({
+      type: _.k_EStoreFilterClauseTypeOr,
+      bNegated: _.type === `Must not have`,
+      rgSubexpressions: _,
+    });
+  }
+  return _.rgSubexpressions.length === 0 ? null : _(_);
+}
+function _(_) {
+  if (_.appType) return _.appType;
+  for (let _ of _.filter?.clauses ?? []) {
+    let _ = _.or_tags.find((_) => _(_) === `AppType`);
+    if (_) return _(_).toLocaleLowerCase();
+  }
+}
+function _(_, _, _) {
+  switch (_.type) {
+    case _.k_ELanguage:
+      return _.language === void 0
+        ? null
+        : {
+            type: _.k_EStoreFilterClauseTypeLanguage,
+            value: _(_.language),
+          };
+    case _.k_EContentDescriptor:
+      return _.contentDescriptor === void 0
+        ? null
+        : {
+            type: _.k_EStoreFilterClauseTypeContentDescriptor,
+            value: _.contentDescriptor,
+          };
+    case _.k_EUserPreference:
+      return null;
+    case _.k_EPrice:
+      return {
+        type: _.k_EStoreFilterClauseTypePrice,
+      };
+    case _.k_EAppType: {
+      let _ = _(_);
+      return _
+        ? {
+            type: _.k_EStoreFilterClauseTypeAppType,
+            value: _,
+          }
+        : null;
+    }
+    default:
+      return _.filter ? _(_.filter, _, _) : null;
+  }
+}
 function _() {
   return [`game`, `software`, `dlc`, `demo`, `music`, `video`, `hardware`];
 }
@@ -4252,8 +4059,7 @@ function _(_) {
 }
 function _(_, _) {
   let _ = _(_);
-  if (
-    (_(_, _.mapTagNameForTagID),
+  (_(_, _.mapTagNameForTagID),
     _.bForceFeatureTagForFullController && _(_),
     _(_),
     _(_),
@@ -4262,9 +4068,10 @@ function _(_, _) {
     _(_),
     _(_),
     _(_),
-    _(_),
-    _.only_facets)
-  ) {
+    _(_));
+  for (let _ of _)
+    for (let _ of _.facetValues) _.rgStoreTagFilter ??= _(_, new Map(), null);
+  if (_.only_facets) {
     let _ = new Map(
         _.only_facets.map((_) => [
           _.loc_token,
@@ -4733,6 +4540,303 @@ function _(_) {
     ],
   });
 }
+var _ = `_1i4D-abW7us-`,
+  _ = `InaZA4MxyUE-`,
+  _ = `jPVI0mk1nqU-`,
+  _ = `Ypr-OC7lYjM-`,
+  _ = `RW-yCN2mjag-`,
+  _ = `-GGXIbckfGw-`,
+  _ = `GKABXApBGKQ-`,
+  _ = `capsule_index_`;
+function _(_) {
+  let {
+      capsule: _,
+      bShowParentApp: _,
+      elElementToAppendToHover: _,
+      index: _,
+      navKey: _,
+      bHideStoreHover: _,
+      onlyOneDiscountPct: _,
+      bPreferDemoStorePage: _,
+      bShowEarlyAccessBanner: _,
+    } = _,
+    _ = _(),
+    [_, _] = _.useState(!1),
+    [_, _] = _.useState(!1),
+    [_, _] = _.useState(!1),
+    _ = _.useRef(!1);
+  _.useEffect(() => {
+    if (_ && !_.current) {
+      let _ = window.setTimeout(() => {
+        ((_.current = !0), _(!0));
+      }, 500);
+      return () => window.clearTimeout(_);
+    }
+    return (_(_ || _), () => {});
+  }, [_, _]);
+  let { data: _ } = _(),
+    _ = !!_?.preferences?.disable_microtrailers,
+    _ = _(_),
+    { data: _ } = _(_),
+    _ = _(_ ? _?.related_items?.parent_appid : void 0),
+    { data: _ } = _(_),
+    _ = _(_);
+  if (!_ || !_) return null;
+  let _ = !!_ && !!_,
+    _ = (0, _.jsx)(_, {
+      ..._,
+      strExtraParams: _.strExtraParams,
+      _: _,
+      bIsHovered: _ && !_,
+      bHasParentAppToDisplay: _,
+      onlyOneDiscountPct: _,
+      bShowEarlyAccessBanner: _,
+      bUsePanel: !_ && !_,
+    });
+  return (0, _.jsxs)(_, {
+    className: _({
+      [_]: !0,
+      [_ + _]: _ == 0,
+    }),
+    navEntryPreferPosition: _.PREFERRED_CHILD,
+    navKey: _,
+    onFocusWithin: _,
+    ..._,
+    children: [
+      (0, _.jsxs)(_, {
+        appid: _.appid,
+        children: [
+          _
+            ? (0, _.jsx)(`div`, {
+                onMouseEnter: () => _(!0),
+                onMouseLeave: () => _(!1),
+                children: _,
+              })
+            : (0, _.jsx)(_, {
+                className: _,
+                _: _,
+                elElementToAppend: _.elElementToAppendToHover,
+                bShowDemoButton: _.bShowDemoButton,
+                bPreferDemoStorePage: _.bPreferDemoStorePage,
+                bShowDeckCompatibilityDialog: _.bShowDeckCompatibilityDialog,
+                eHardwareCompatibilityDisplay: _.eHardwareCompatibilityDisplay,
+                bHidePrice: _.bHidePrice,
+                bUseSubscriptionLayout: _.bUseSubscriptionLayout,
+                strExtraParams: _.strExtraParams,
+                nCreatorAccountID: _.creatorAccountID,
+                nWidthMultiplier: _.nWidthMultiplier,
+                bShowIgnoreButton: _.bShowIgnoreButton,
+                bShowDescription: _.bShowDescriptionInHover,
+                children: _,
+              }),
+          !!_ &&
+            (0, _.jsx)(_.Fragment, {
+              children: _,
+            }),
+        ],
+      }),
+      _ &&
+        (0, _.jsx)(_, {
+          strExtraParams: _.strExtraParams,
+          parentID: _,
+          parentStoreItemDefaultInfo: _,
+          childAppType: _.type,
+          bPreferDemoStorePage: !!_,
+        }),
+    ],
+  });
+}
+function _(_) {
+  let {
+      strExtraParams: _,
+      parentID: _,
+      parentStoreItemDefaultInfo: _,
+      childAppType: _,
+      bPreferDemoStorePage: _,
+    } = _,
+    _ = _(),
+    _ = _(),
+    { data: _ } = _(_),
+    _ = _(_);
+  return _
+    ? (0, _.jsx)(_, {
+        className: _,
+        ..._(_, _, _, _, _),
+        ..._,
+        children: (0, _.jsxs)(_, {
+          appid: _.appid,
+          children: [
+            (0, _.jsx)(`div`, {
+              className: _,
+              children: _(
+                _ == 11
+                  ? `#SalePage_ParentApp_SoundTrack`
+                  : `#SalePage_ParentApp_DLC`,
+              ),
+            }),
+            (0, _.jsx)(_, {
+              _: _,
+              strExtraParams: _,
+              children: (0, _.jsx)(`img`, {
+                loading: `lazy`,
+                className: _,
+                alt: _.name || ``,
+                src: _(_, `small_capsule`),
+                ..._(),
+              }),
+            }),
+          ],
+        }),
+      })
+    : null;
+}
+function _(_) {
+  let {
+      _: _,
+      bHideStatusBanners: _,
+      bUsePanel: _,
+      strExtraParams: _,
+      index: _,
+      imageType: _,
+      bHasParentAppToDisplay: _,
+      bIsHovered: _,
+      strDoubleCapsuleMessage: _,
+      bPreferDemoStorePage: _,
+      bShowEarlyAccessBanner: _,
+      bPreferAssetWithoutOverride: _,
+    } = _,
+    _ = _(),
+    _ = _(),
+    _ = _(),
+    _ = _(_),
+    { data: _ } = _(_);
+  if (!_) return null;
+  let _ = _ ? void 0 : _(_(`${_(_, _)}${_ ? `?${_}` : ``}`, _, _)),
+    _ = _ ? _ : _,
+    _ = _ && _,
+    _ = _ && _ == `library`,
+    _ = !!_;
+  return (0, _.jsxs)(_.Fragment, {
+    children: [
+      (0, _.jsxs)(`div`, {
+        className: _({
+          [_]: _,
+        }),
+        children: [
+          (0, _.jsxs)(_, {
+            href: _,
+            style: {
+              display: `block`,
+              cursor: `pointer`,
+              position: _ ? `relative` : void 0,
+            },
+            className: _({
+              [_]: _,
+            }),
+            preferredFocus: _,
+            focusable: !0,
+            children: [
+              (0, _.jsx)(_, {
+                appids: _,
+                hide_status_banners: _,
+                show_early_access: _,
+              }),
+              _ != `none` &&
+                (0, _.jsx)(_, {
+                  imageType: _,
+                  _: _,
+                  bPreferAssetWithoutOverride: _,
+                }),
+              (0, _.jsx)(_, {
+                _: _,
+              }),
+              (0, _.jsx)(`div`, {
+                className: _({
+                  [_]: _,
+                  [_]: _,
+                }),
+                children: (0, _.jsx)(_, {
+                  _: _,
+                  active: _,
+                  bIsHoverMode: !0,
+                  eGrowOnActivate: _ ? _.k_ETrailerGrowAmount_Implicit : void 0,
+                }),
+              }),
+            ],
+          }),
+          _ &&
+            (0, _.jsx)(_, {
+              _: _,
+              strDoubleCapsuleMessage: _,
+              index: _,
+            }),
+        ],
+      }),
+      (0, _.jsx)(_, {
+        ..._,
+      }),
+    ],
+  });
+}
+function _(_) {
+  let { _: _, strDoubleCapsuleMessage: _, index: _ } = _,
+    { data: _ } = _(_),
+    { data: _ } = _(_);
+  return (0, _.jsxs)(`div`, {
+    className: _(_, `TwoWidthSideInfo`),
+    children: [
+      (0, _.jsx)(`div`, {
+        className: _,
+        children: _,
+      }),
+      (0, _.jsx)(`div`, {
+        className: _,
+        children: (0, _.jsx)(`span`, {
+          children: _ ? _(_) : ``,
+        }),
+      }),
+      (0, _.jsx)(_, {
+        bHideTitle: !0,
+        rgTagIDs: _?.map((_) => _.tagid) || [],
+        instanceNum: _,
+      }),
+    ],
+  });
+}
+function _(_) {
+  let {
+      _: _,
+      bHidePriceIfOwned: _,
+      bHideStatusBanners: _,
+      bUseSubscriptionLayout: _,
+      elElementToAppendToHover: _,
+      bHidePrice: _,
+      bHidePlatforms: _,
+      creatorAccountID: _,
+      bIsHovered: _,
+      onlyOneDiscountPct: _,
+      strDoubleCapsuleMessage: _,
+    } = _,
+    { data: _ } = _(_),
+    { bIsOwned: _ } = _(_);
+  return _ && _ && _.item_type == 0 && _.appid
+    ? (0, _.jsx)(_, {
+        appid: _.appid,
+        bIsMuted: _,
+      })
+    : _
+      ? null
+      : (0, _.jsx)(_, {
+          _: _,
+          bHidePrice: _,
+          bShowInLibraryInsteadOfPrice: !!(_ && _),
+          bHidePlatforms: _,
+          creatorAccountID: _,
+          bShowName: _.bShowName,
+          onlyOneDiscountPct: _,
+          bShowWishlistButton: !!_,
+        });
+}
 function _(_) {
   let { _: _, type: _ } = _,
     _ = _({
@@ -5033,7 +5137,7 @@ function _(_, _) {
     );
   }
 }
-function _(_, _, _, _, _, _, _, _, _) {
+function _(_, _, _, _, _, _, _, _, _, _) {
   let {
     RenderEvent: _,
     RenderEventSummary: _,
@@ -5065,6 +5169,7 @@ function _(_, _, _, _, _, _, _, _, _) {
         ? _
           ? _.filter((_) => !_(_)).map((_) => ({
               Render: (_) => _(_, _),
+              bNoTallArt: _?.(_),
             }))
           : []
         : _.section_type === `itemdef`
@@ -5155,7 +5260,15 @@ function _(_, _, _, _, _, _, _, _, _, _) {
       : _ && _.length === 2 && _[0] === `tall` && (_ = [`grid`]));
   let _ = _ && (_ <= 1 || (!!_ && !_)),
     _ = Math.min(_[0], _);
-  if (_ && _) {
+  if (
+    (_ &&
+      !_ &&
+      _.every((_) => _ === `tall`) &&
+      _.length > _ &&
+      _.some((_) => _.bNoTallArt) &&
+      (_ = _(_, _ ? _ : void 0)),
+    _ && _)
+  ) {
     let _ = _ ? _ : _(_, _, _, _, _);
     _ = _(_, _, !_);
   }
@@ -5289,6 +5402,52 @@ function _(_, _, _) {
     _ = _.length % _;
   return _ === 0 || _ > _ ? _ : _.slice(0, _.length - _);
 }
+function _(_, _) {
+  let _ = [];
+  for (let _ = 0; _ < _.length; _++) {
+    let _ = _[_],
+      _ = _.bNoTallArt ? _[_ + 1] : void 0;
+    _
+      ? (_++,
+        _.push({
+          column: {
+            Render: (_) =>
+              (0, _.jsxs)(
+                `div`,
+                {
+                  className: _,
+                  children: [
+                    _.Render({
+                      ..._,
+                      capsuleStyle: `grid`,
+                    }),
+                    _.Render({
+                      ..._,
+                      capsuleStyle: `grid`,
+                    }),
+                  ],
+                },
+                `HalfColumn_` + _.index,
+              ),
+          },
+          bHalf: !0,
+        }))
+      : _.push({
+          column: _,
+          bHalf: !1,
+        });
+  }
+  if (!_) return _.map((_) => _.column);
+  let _ = _.length > _ ? _.length - (_.length % _) : _.length,
+    _ = [];
+  for (let _ = 0; _ < _; _ += _)
+    _.push(
+      ..._.slice(_, _ + _)
+        .sort((_, _) => Number(_.bHalf) - Number(_.bHalf))
+        .map((_) => _.column),
+    );
+  return _;
+}
 function _(_) {
   let {
     saleEvent: _,
@@ -5314,6 +5473,7 @@ function _(_) {
     _.rewards,
     _.curatorLists,
     _.renderers,
+    _.fnBCapsuleHasNoTallArt,
   );
   if (_.length === 0)
     return {
@@ -5388,6 +5548,115 @@ function _(_) {
           _,
         ),
     ),
+  });
+}
+function _(_) {
+  let {
+      _: _,
+      bHidePrice: _,
+      bShowInLibraryInsteadOfPrice: _,
+      bHidePlatforms: _,
+      strClassName: _,
+      creatorAccountID: _,
+      bShowName: _,
+      onlyOneDiscountPct: _,
+      bShowAddToCart: _,
+      bShowWishlistButton: _,
+    } = _,
+    _ = (0, _.useRef)(null),
+    [_, _] = (0, _.useState)(!1),
+    { data: _ } = _(_);
+  if (
+    ((0, _.useEffect)(() => {
+      _.current && _(_.current.offsetWidth < 370);
+    }, [_]),
+    !_ || !(`appid` in _ || `bundleid` in _ || `packageid` in _))
+  )
+    return null;
+  let _ = !!(_ && _?.item_type == 0);
+  return (0, _.jsxs)(_.Fragment, {
+    children: [
+      !(!_ && !_ && !_ && _ && _) &&
+        (0, _.jsxs)(`div`, {
+          ref: _,
+          className: _(`fNtXEMzHz58-`, `CapsuleBottomBar`, _),
+          children: [
+            _ &&
+              (0, _.jsx)(_, {
+                creatorAccountID: _,
+                ..._,
+              }),
+            _ &&
+              (0, _.jsx)(_, {
+                _: _,
+                className: _(`RAahmG4F6sc-`, `oqhyMK1Krt0-`),
+              }),
+            _ &&
+              `appid` in _ &&
+              (0, _.jsx)(_, {
+                appid: _.appid,
+                className: _(`RAahmG4F6sc-`, `GRw4r5TpD5s-`),
+              }),
+            !_ &&
+              (0, _.jsx)(_, {
+                _: _,
+                bMinimizePlatforms: _,
+                bHideWindows: !0,
+              }),
+            !_ &&
+              (0, _.jsx)(`span`, {
+                className: `_0MLgqm-W-nA-`,
+                children: (0, _.jsx)(_, {
+                  _: _,
+                  bShowInLibrary: _,
+                  onlyOneDiscountPct: _,
+                }),
+              }),
+          ],
+        }),
+      _ &&
+        (0, _.jsx)(_, {
+          _: _,
+        }),
+    ],
+  });
+}
+function _(_) {
+  let { _: _ } = _,
+    { data: _ } = _(_);
+  return _?.name
+    ? (0, _.jsx)(`div`, {
+        className: _,
+        children: _.name,
+      })
+    : null;
+}
+function _(_) {
+  let { creatorAccountID: _, strClassName: _ } = _,
+    _ = (0, _.useMemo)(
+      () => ({
+        creatorid: _,
+      }),
+      [_],
+    ),
+    { data: _ } = _(_),
+    { data: _ } = _(_);
+  if (!_) return null;
+  let _ = _(_?.clan_avatar, `Medium`),
+    _ = _.name || ``;
+  return (0, _.jsxs)(`div`, {
+    className: _(_, _),
+    children: [
+      (0, _.jsx)(`img`, {
+        className: _(_),
+        src: _,
+        alt: _,
+      }),
+      (0, _.jsx)(`span`, {
+        className: _,
+        children: _,
+      }),
+    ],
   });
 }
 var _ = [
@@ -5765,115 +6034,6 @@ function _(_, _) {
     () => _ && _(_, _ ? _ : void 0, _),
     [_, _, _, _, _, _, _, _, _],
   );
-}
-function _(_) {
-  let {
-      _: _,
-      bHidePrice: _,
-      bShowInLibraryInsteadOfPrice: _,
-      bHidePlatforms: _,
-      strClassName: _,
-      creatorAccountID: _,
-      bShowName: _,
-      onlyOneDiscountPct: _,
-      bShowAddToCart: _,
-      bShowWishlistButton: _,
-    } = _,
-    _ = (0, _.useRef)(null),
-    [_, _] = (0, _.useState)(!1),
-    { data: _ } = _(_);
-  if (
-    ((0, _.useEffect)(() => {
-      _.current && _(_.current.offsetWidth < 370);
-    }, [_]),
-    !_ || !(`appid` in _ || `bundleid` in _ || `packageid` in _))
-  )
-    return null;
-  let _ = !!(_ && _?.item_type == 0);
-  return (0, _.jsxs)(_.Fragment, {
-    children: [
-      !(!_ && !_ && !_ && _ && _) &&
-        (0, _.jsxs)(`div`, {
-          ref: _,
-          className: _(`fNtXEMzHz58-`, `CapsuleBottomBar`, _),
-          children: [
-            _ &&
-              (0, _.jsx)(_, {
-                creatorAccountID: _,
-                ..._,
-              }),
-            _ &&
-              (0, _.jsx)(_, {
-                _: _,
-                className: _(`RAahmG4F6sc-`, `oqhyMK1Krt0-`),
-              }),
-            _ &&
-              `appid` in _ &&
-              (0, _.jsx)(_, {
-                appid: _.appid,
-                className: _(`RAahmG4F6sc-`, `GRw4r5TpD5s-`),
-              }),
-            !_ &&
-              (0, _.jsx)(_, {
-                _: _,
-                bMinimizePlatforms: _,
-                bHideWindows: !0,
-              }),
-            !_ &&
-              (0, _.jsx)(`span`, {
-                className: `_0MLgqm-W-nA-`,
-                children: (0, _.jsx)(_, {
-                  _: _,
-                  bShowInLibrary: _,
-                  onlyOneDiscountPct: _,
-                }),
-              }),
-          ],
-        }),
-      _ &&
-        (0, _.jsx)(_, {
-          _: _,
-        }),
-    ],
-  });
-}
-function _(_) {
-  let { _: _ } = _,
-    { data: _ } = _(_);
-  return _?.name
-    ? (0, _.jsx)(`div`, {
-        className: _,
-        children: _.name,
-      })
-    : null;
-}
-function _(_) {
-  let { creatorAccountID: _, strClassName: _ } = _,
-    _ = (0, _.useMemo)(
-      () => ({
-        creatorid: _,
-      }),
-      [_],
-    ),
-    { data: _ } = _(_),
-    { data: _ } = _(_);
-  if (!_) return null;
-  let _ = _(_?.clan_avatar, `Medium`),
-    _ = _.name || ``;
-  return (0, _.jsxs)(`div`, {
-    className: _(_, _),
-    children: [
-      (0, _.jsx)(`img`, {
-        className: _(_),
-        src: _,
-        alt: _,
-      }),
-      (0, _.jsx)(`span`, {
-        className: _,
-        children: _,
-      }),
-    ],
-  });
 }
 function _(_) {
   let { language: _, link: _ } = _,
@@ -31925,6 +32085,18 @@ var _ = _((_) => {
             ],
           }),
           (0, _.jsxs)(`div`, {
+            children: [
+              `Sale Enabled (jsondata.bSaleEnabled): `,
+              String(_.GetEventModel().BHasSaleEnabled()),
+            ],
+          }),
+          (0, _.jsxs)(`div`, {
+            children: [
+              `Creator Home Sale (jsondata.creator_home_sale_landing): `,
+              String(_.BIsCreatorHomeSaleLanding()),
+            ],
+          }),
+          (0, _.jsxs)(`div`, {
             children: [`Announcement GID: `, _.GetEventModel().AnnouncementGID],
           }),
           (0, _.jsxs)(`div`, {
@@ -36450,6 +36622,17 @@ var _ = _(_()),
       icon: `36`,
       type: 36,
       initialSaleJSON: _(),
+    },
+    creatorhomesale: {
+      name: `#EventCategory_Creator_SalePage`,
+      description: `#EventCategory_Creator_SalePage_Desc`,
+      icon: `20`,
+      type: 20,
+      tags: [`curator`, `curator_public`, `audience_followers`],
+      initialSaleJSON: {
+        bSaleEnabled: !0,
+        creator_home_sale_landing: !0,
+      },
     },
   };
 ((0, _.default)(`2022-02-21T10:00:00-08:00`).unix(),
@@ -42969,9 +43152,13 @@ function _(_) {
       (_.list_jsondata = {}));
 }
 function _(_, _) {
-  ((_.localized_flat_title = _([], 32, null)),
-    (_.localized_flat_blurb = _([], 32, null)),
-    (_.localized_flat_link = _([], 32, null)),
+  let _ = {
+    ..._,
+    localized_flat_title: _([], 32, null),
+    localized_flat_blurb: _([], 32, null),
+    localized_flat_link: _([], 32, null),
+  };
+  return (
     _.title !== `0` && (_.localized_flat_title[_] = _.title),
     _.blurb !== `0` && (_.localized_flat_blurb[_] = _.blurb),
     _.link !== `0` && (_.localized_flat_link[_] = _.link),
@@ -42986,7 +43173,9 @@ function _(_, _) {
     _.link_localization.forEach((_) => {
       _.localized_string?.length > 0 &&
         (_.localized_flat_link[_.language] = _.localized_string);
-    }));
+    }),
+    _
+  );
 }
 var _ = class _ {
   m_mapList = new Map();
@@ -43017,14 +43206,13 @@ var _ = class _ {
         params: _,
         cancelToken: _?.token,
       });
-      if (_?.data?.success == 1) {
+      if (_?.data?.success == 1 && _.data.list_details) {
         let _ = {
           ..._.data.list_details,
         };
+        (_(_ == _.listid, `Wanted` + _ + `but got` + _.listid), _(_));
+        let _ = _(_.data.curation_language, _);
         return (
-          _(_ == _?.listid, `Wanted` + _ + `but got` + _?.listid),
-          _(_),
-          _(_.data.curation_language, _),
           this.m_mapList.set(_, _),
           this.m_mapListIDToClanAccount.set(_, _.GetAccountID()),
           _
@@ -43098,10 +43286,9 @@ var _ = class _ {
                     _.listid,
                     _.clan_account_id,
                   ),
-                    _(_),
-                    _(_.curation_language, _),
-                    this.m_mapList.set(_.listid, _),
-                    _.push(_));
+                    _(_));
+                  let _ = _(_.curation_language, _);
+                  (this.m_mapList.set(_.listid, _), _.push(_));
                 });
               }),
               this.m_mapEventGIDToLists.set(_, _));
@@ -43126,7 +43313,9 @@ var _ = class _ {
       _(() => {
         _.forEach((_) => {
           _.multi_detail_lists.forEach((_) => {
-            (_(_), _(_.curation_language, _), this.m_mapList.set(_.listid, _));
+            _(_);
+            let _ = _(_.curation_language, _);
+            this.m_mapList.set(_.listid, _);
           });
         });
       });
@@ -43145,8 +43334,9 @@ var _ = class _ {
 };
 _([_], _.prototype, `m_mapList`, void 0);
 function _(_) {
-  let _ = _ && _.GetClanInfoByClanAccountID(_),
-    [_, _] = (0, _.useState)(!!_);
+  let _ = null;
+  _ && (_ = _.GetClanInfoByClanAccountID(_) ?? null);
+  let [_, _] = (0, _.useState)(!!_);
   return (
     (0, _.useEffect)(() => {
       if (_ && _) {
@@ -46112,9 +46302,7 @@ var _ = class _ {
   }
   constructor() {}
   Init() {
-    let _ = _(`promotion_operation_token`, `application_config`);
-    (_(_, `CVirtualItemRewardDefStore: promotion operation token is missing`),
-      (this.m_SteamInterface = new _(new _(_.WEBAPI_BASE_URL, _))));
+    this.m_SteamInterface = new _(new _(_.WEBAPI_BASE_URL));
   }
 };
 (_([_], _.prototype, `CreateNewVirtualItemRewardDef`, null),
@@ -46251,12 +46439,7 @@ var _ = class _ {
   }
   constructor() {}
   Init() {
-    let _ = _(`promotion_operation_token`, `application_config`);
-    (_(
-      _,
-      `CSaleItemRewardsDefinitionStore: promotion operation token is missing`,
-    ),
-      (this.m_SteamInterface = new _(new _(_.WEBAPI_BASE_URL, _))));
+    this.m_SteamInterface = new _(new _(_.WEBAPI_BASE_URL));
   }
 };
 _([_], _.prototype, `SetSaleItemRewardDef`, null);
@@ -56072,10 +56255,10 @@ function _(_) {
       })
     : null;
 }
-function _(_, _) {
+function _(_, _, _) {
   let _ = _(_);
   return _.useMemo(() => {
-    let _ = _ == 36,
+    let _ = _ == 36 || _,
       _ = _([
         {
           label: _(`#Sale_NoChoiceMade`),
@@ -56156,6 +56339,11 @@ function _(_, _) {
           label: _(`#Sale_TabButtons`),
           data: `tab_buttons`,
           tooltip: _(`#Sale_TabButtons_ttip`),
+        },
+        _ && {
+          label: _(`#Sale_VOInternalSection_SaleItemBrowser`),
+          data: `sale_item_browser`,
+          tooltip: _(`#Sale_SaleItemBrowser_CreatorHome_ttip`),
         },
       ]);
     return (
@@ -56293,7 +56481,7 @@ function _(_, _) {
         ),
       _
     );
-  }, [_, _]);
+  }, [_, _, _]);
 }
 function _(_, _, _) {
   return _.disable_background
@@ -56349,7 +56537,12 @@ var _ = _((_) => {
       ));
   }, [_]);
   let _ = (_) => {
-      (_.SetSaleSectionType(_.GetEventType(), _, _),
+      (_.SetSaleSectionType(
+        _.GetEventType(),
+        _,
+        _,
+        _.BIsCreatorHomeSaleLanding(),
+      ),
         _.SetDirty(_.jsondata_sales));
     },
     _ = (_) => _(_(_), _),
@@ -56365,8 +56558,12 @@ var _ = _((_) => {
     },
     _ = _(),
     { bHighlighted: _, fnJumpTo: _ } = _(_.unique_id, _, _),
-    [_, _] = _(() => [_.GetClanSteamID(), _.GetEventType()]),
-    _ = _(_, _),
+    [_, _, _] = _(() => [
+      _.GetClanSteamID(),
+      _.GetEventType(),
+      _.BIsCreatorHomeSaleLanding(),
+    ]),
+    _ = _(_, _, _),
     {
       sale_font: _,
       sale_section_font_size: _,
@@ -56800,8 +56997,7 @@ function _(_) {
   });
 }
 function _() {
-  let _ = _(`partnerbrowse_webapi_token`, `application_config`);
-  return _(new _(_.WEBAPI_BASE_URL, _));
+  return _(new _(_.WEBAPI_BASE_URL));
 }
 function _(_) {
   return _(`use_partner_store_browse`, `application_config`)
@@ -61228,81 +61424,6 @@ function _(_) {
   for (let _ of _) _.set(_.tag_name.toLocaleLowerCase(), _.filter);
   return _;
 }
-function _(_, _, _) {
-  let _ = {
-    type: _.k_EStoreFilterClauseTypeAnd,
-    rgSubexpressions: [],
-  };
-  for (let _ of _.clauses) {
-    let _ = {
-      type: _.k_EStoreFilterClauseTypeOr,
-      bNegated: _.type === `Must not have`,
-      rgSubexpressions: [],
-    };
-    for (let _ of _.or_tags) {
-      let _ = _(_),
-        _ = _(_).toLocaleLowerCase();
-      if (_ === _.Store) {
-        if (!_?.has(_))
-          throw Error(
-            `No matching categorized store tag found for sale tag: ` + _,
-          );
-        let _ = _.get(_);
-        _.rgSubexpressions.push({
-          type: _.k_EStoreFilterClauseTypeStoreTag,
-          value: _,
-        });
-      } else if (_ == _.Feature)
-        switch (_) {
-          case `violence or gore`:
-            _.rgSubexpressions.push({
-              type: _.k_EStoreFilterClauseTypeContentDescriptor,
-              value: 2,
-            });
-            break;
-          case `nudity or sexual content`:
-            _.rgSubexpressions.push({
-              type: _.k_EStoreFilterClauseTypeContentDescriptor,
-              value: 1,
-            });
-            break;
-          case `gratuitous/frequent nudity or sexual content`:
-            _.rgSubexpressions.push({
-              type: _.k_EStoreFilterClauseTypeContentDescriptor,
-              value: 4,
-            });
-            break;
-          case `adult only sexual content`:
-            _.rgSubexpressions.push({
-              type: _.k_EStoreFilterClauseTypeContentDescriptor,
-              value: 3,
-            });
-            break;
-          default:
-            _.rgSubexpressions.push({
-              type: _.k_EStoreFilterClauseTypeFeatureTag,
-              value: _,
-            });
-        }
-      else if (_ === _.AppType)
-        _.rgSubexpressions.push({
-          type: _.k_EStoreFilterClauseTypeAppType,
-          value: _,
-        });
-      else if (_ === _.Auto) {
-        if (!_.has(_)) {
-          console.error(`Could not find auto tag: ` + _);
-          continue;
-        }
-        let _ = _.get(_);
-        _.rgSubexpressions.push(_(_, _, _));
-      } else console.warn(`Sale tag not implemented for faceting: ` + _);
-    }
-    if (_.rgSubexpressions.length === 0) return null;
-    _.rgSubexpressions.push(_);
-  }
-  return _.rgSubexpressions.length === 0 ? null : _(_);
-}
 function _(_, _) {
   for (let _ of _.clauses)
     for (let _ of _.or_tags) {
@@ -61320,38 +61441,13 @@ function _(_, _) {
     }
   return 0;
 }
-function _(_) {
-  return {
-    type: _.k_EStoreFilterClauseTypeLanguage,
-    value: _(_),
-  };
-}
-function _(_) {
-  return {
-    type: _.k_EStoreFilterClauseTypeContentDescriptor,
-    value: _,
-  };
-}
-function _(_) {
-  return {
-    type: _.k_EStoreFilterClauseTypeAppType,
-    value: _,
-  };
-}
 function _(_, _, _) {
   for (let _ of _.facets) {
     let _ = new Map(),
       _ = new Map();
     for (let _ of _.facetValues)
-      if (_.type === _.k_ELanguage) _.set(_, _(_.language));
-      else if (_.type === _.k_EContentDescriptor)
-        _.set(_, _(_.contentDescriptor));
-      else if (_.type === _.k_EUserPreference) _.set(_, null);
-      else if (_.type === _.k_EPrice)
-        _.set(_, {
-          type: _.k_EStoreFilterClauseTypePrice,
-        });
-      else if (_.type === _.k_EAppType) _.set(_, _(_.appType));
+      if (_.type !== void 0 && _.type !== _.k_ESaleTagFilter)
+        _.set(_, _(_, _, _));
       else {
         let _,
           _ = !1;
@@ -61719,6 +61815,9 @@ var _ = class _ {
   BHasSaleEnabled() {
     return this.m_curModel.jsondata.bSaleEnabled;
   }
+  BIsCreatorHomeSaleLanding() {
+    return this.m_curModel.BIsCreatorHomeSaleLanding();
+  }
   BHasScheduleEnabled() {
     return this.m_curModel.jsondata.bScheduleEnabled;
   }
@@ -61824,7 +61923,7 @@ var _ = class _ {
       !0)
     );
   }
-  static SetSaleSectionType(_, _, _) {
+  static SetSaleSectionType(_, _, _, _ = !1) {
     _.section_type !== _ &&
       ((_.internal_section_data =
         _ === `vo_internal`
@@ -61856,6 +61955,12 @@ var _ = class _ {
         (_.show_as_carousel = !0),
         (_.event_schedule_use_relative_time = !0),
         (_.default_label = `#Sale_default_label_269`)),
+      _ == `sale_item_browser` &&
+        _ &&
+        ((_.item_browse_section_data = {
+          ..._,
+        }),
+        (_.prefer_assets_without_overrides = !1)),
       _ == `crosspromotesalepage` &&
         ((_.default_label = `#Sale_default_label`), (_.localized_label = [])));
   }

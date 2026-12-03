@@ -2,104 +2,118 @@
  ****/
 
 import { o as e } from "./chunk~f025431ab0.js";
-import { It as t, M as n, dt as r, ot as i } from "./chunk~01cfc309bf.js";
-import { r as a, t as o } from "./chunk~f3699411bf.js";
-import { pr as s } from "./chunk~6b8ddcaac8.js";
-import { _ as c, l, n as u, r as d, v as f } from "./chunk~4eed35ad1f.js";
-import { n as p } from "./chunk~56437c278a.js";
-import { r as m } from "./chunk~21cdc464a1.js";
-import { n as h } from "./chunk~710e3cfd2f.js";
-import { n as g } from "./chunk~4d16ce5d1a.js";
-import { v as _ } from "./chunk~b8ca037aae.js";
-import { n as v, r as y } from "./chunk~3720b337f3.js";
-import { n as b } from "./chunk~379edc388d.js";
 import {
-  AS as x,
-  Dl as S,
-  Ed as C,
-  Fc as w,
-  Hv as T,
-  IS as E,
-  Ib as D,
-  Pu as O,
-  Tt as k,
-  Vc as A,
-  Wv as j,
-  ad as ee,
-  b as M,
-  c as te,
-  en as ne,
-  ex as re,
-  gl as ie,
-  gt as N,
-  id as ae,
-  rx as P,
-  u as oe,
-  wt as se,
-  zv as ce,
+  It as t,
+  M as n,
+  ct as r,
+  dt as i,
+  ot as a,
+} from "./chunk~01cfc309bf.js";
+import { i as o, r as s, t as c } from "./chunk~f3699411bf.js";
+import { hr as l, tt as u } from "./chunk~6b8ddcaac8.js";
+import { _ as d, l as f, n as p, r as m, v as h } from "./chunk~4eed35ad1f.js";
+import { n as g } from "./chunk~56437c278a.js";
+import { r as _ } from "./chunk~21cdc464a1.js";
+import { n as v } from "./chunk~710e3cfd2f.js";
+import { n as y } from "./chunk~4d16ce5d1a.js";
+import { v as b } from "./chunk~b8ca037aae.js";
+import { h as x, n as S, r as C } from "./chunk~3720b337f3.js";
+import { n as w } from "./chunk~379edc388d.js";
+import {
+  Ad as T,
+  Av as E,
+  Et as ee,
+  Gc as D,
+  Jv as O,
+  Kv as te,
+  NS as k,
+  Ru as A,
+  Tt as j,
+  Uv as ne,
+  _t as M,
+  bl as re,
+  c as N,
+  cd as ie,
+  d as ae,
+  jl as P,
+  ld as oe,
+  ox as F,
+  rd as I,
+  rx as L,
+  tn as se,
+  wv as ce,
+  x as R,
+  zS as z,
+  zb as B,
+  zc as le,
 } from "./main.js";
-import { t as le } from "./chunk~6417efccc1.js";
-var F = e(t(), 1),
-  I = r();
-function L(e) {
+import { t as ue } from "./chunk~6417efccc1.js";
+var V = e(t(), 1),
+  H = i();
+function U(e) {
   let { sale: t, bValveOnly: n, bLoadNow: r } = e,
-    { event: i, section: o } = F.useMemo(() => R(t, !!n), [t, n]);
-  return (0, I.jsx)(a, {
+    { event: i, section: a } = V.useMemo(() => W(t, !!n), [t, n]);
+  return (0, H.jsx)(s, {
     event: i,
-    section: o,
-    language: x(P.LANGUAGE),
+    section: a,
+    language: k(F.LANGUAGE),
     bLoadNow: r,
   });
 }
-function R(e, t) {
+function de(e) {
+  let t = V.useMemo(() => e.flatMap((e) => u(c([e], `event_capsule`))), [e]),
+    n = k(F.LANGUAGE);
+  (r({ queries: t.map((e) => o(e, n)) }), x(t));
+}
+function W(e, t) {
   let n = {
-      ...o([e], `event_capsule`),
+      ...c([e], `event_capsule`),
       hide_owned_items: !0,
       test_show_on_valve_ip_only: t,
     },
     r = e.clan_account_id || e.creator_clan_account_id || 0,
-    i = b(r, 1, `crosspromote`, Math.floor(Date.now() / 1e3));
+    i = w(r, 1, `crosspromote`, Math.floor(Date.now() / 1e3));
   return ((i.jsondata.sale_sections = [n]), { event: i, section: n });
 }
-var z = e(n(), 1),
-  B = `911px`,
-  V = `700px`,
-  H = `12px`,
-  U = `IvpvUTAlgCY-`,
-  W = `Ew9l-x2T9c0-`,
-  G = `tW10-at9cMc-`,
-  ue = `txCSzBxQT1Q-`,
-  K = `_9wiEHoTVAzs-`,
-  q = `vVq04EOZM2Y-`,
-  J = `oVUMaC22Mz0-`,
-  de = `_3eoksPgeP-E-`,
-  fe = `znS2DqGQQHM-`,
-  pe = `_3VC9z5N0wHE-`,
-  me = `F6Wso3e7oqk-`,
-  he = `h8E3fLYHMcw-`,
-  ge = `C3aRBmfT1yQ-`,
-  _e = `_5w6AlYMyKXw-`,
-  ve = `I5xcEcLqHQE-`,
-  ye = `OahpVA-2mkI-`,
-  be = `nL4oSzmS8Ds-`,
-  xe = `cV6I71ujCms-`,
-  Se = `VqHCjCKSpdg-`,
+var G = e(n(), 1),
+  K = `911px`,
+  q = `700px`,
+  fe = `12px`,
+  J = `IvpvUTAlgCY-`,
+  pe = `Ew9l-x2T9c0-`,
+  me = `tW10-at9cMc-`,
+  he = `txCSzBxQT1Q-`,
+  ge = `_9wiEHoTVAzs-`,
+  _e = `vVq04EOZM2Y-`,
+  ve = `oVUMaC22Mz0-`,
+  ye = `znS2DqGQQHM-`,
+  be = `_3VC9z5N0wHE-`,
+  xe = `F6Wso3e7oqk-`,
+  Se = `h8E3fLYHMcw-`,
+  Ce = `C3aRBmfT1yQ-`,
+  we = `_3eoksPgeP-E-`,
+  Te = `_5w6AlYMyKXw-`,
+  Ee = `I5xcEcLqHQE-`,
+  De = `OahpVA-2mkI-`,
+  Oe = `nL4oSzmS8Ds-`,
+  ke = `cV6I71ujCms-`,
+  Ae = `VqHCjCKSpdg-`,
   Y = `Wv-2-GahLGE-`,
-  Ce = `-qUG2JW7G8E-`,
-  we = `TSCZ-XXe31E-`,
-  Te = `NCC9qjeD1o8-`,
-  Ee = `baOqlTJHsx8-`,
-  De = {
+  je = `-qUG2JW7G8E-`,
+  Me = `TSCZ-XXe31E-`,
+  Ne = `NCC9qjeD1o8-`,
+  Pe = `baOqlTJHsx8-`,
+  Fe = {
     deal: `_3bi1SSQ1KQg-`,
     new: `_1wXSD0PiGyA-`,
     popular: `OthFRkqj-40-`,
     quality: `AQj-ehWmZNY-`,
     urgent: `YaIHfPAnyiE-`,
   };
-function Oe(e) {
-  return (0, z.default)(Ee, De[e]);
+function Ie(e) {
+  return (0, G.default)(Pe, Fe[e]);
 }
-function ke(e) {
+function Le(e) {
   switch (e) {
     case `first_time_on_sale`:
     case `newly_on_sale`:
@@ -119,19 +133,19 @@ function ke(e) {
   }
 }
 var X = 3,
-  Ae = 6,
-  je = 2,
-  Me = 1,
-  Ne = 3,
-  Pe = 2,
-  Fe = parseInt(B),
-  Ie = parseInt(V),
-  Le = parseInt(H),
+  Re = 6,
+  ze = 2,
+  Be = 1,
+  Ve = 3,
+  He = 2,
+  Ue = parseInt(K),
+  We = parseInt(q),
+  Ge = parseInt(fe),
   Z = `DiscountsAndEventsReady`;
 function Q(e) {
   return e.appid ? `app_${e.appid}` : `url_${e.url ?? ``}`;
 }
-function Re(e, t, n, r, i) {
+function Ke(e, t, n, r, i) {
   let a = e.filter((e) => e.style === `full`),
     o = e.filter((e) => e.style !== `full` && e.banner === `daily_deal`),
     s = e.filter((e) => e.style !== `full` && e.banner !== `daily_deal`),
@@ -161,47 +175,47 @@ function Re(e, t, n, r, i) {
   }
   return c;
 }
-function ze(e) {
+function qe(e) {
   switch (e.banner) {
     case `weekend_deal`:
-      return M.Localize(`#DiscountsAndEvents_Banner_WeekendDeal`);
+      return R.Localize(`#DiscountsAndEvents_Banner_WeekendDeal`);
     case `midweek_deal`:
-      return M.Localize(`#DiscountsAndEvents_Banner_MidweekDeal`);
+      return R.Localize(`#DiscountsAndEvents_Banner_MidweekDeal`);
     case `daily_deal`:
-      return M.Localize(`#DiscountsAndEvents_Banner_DailyDeal`);
+      return R.Localize(`#DiscountsAndEvents_Banner_DailyDeal`);
     case `largest_discount`:
-      return M.Localize(`#DiscountsAndEvents_Banner_LargestDiscount`);
+      return R.Localize(`#DiscountsAndEvents_Banner_LargestDiscount`);
     case `wishlist`:
-      return M.Localize(`#DiscountsAndEvents_Banner_Wishlist`);
+      return R.Localize(`#DiscountsAndEvents_Banner_Wishlist`);
     case `first_time_on_sale`:
-      return M.Localize(`#DiscountsAndEvents_Banner_FirstTimeOnSale`);
+      return R.Localize(`#DiscountsAndEvents_Banner_FirstTimeOnSale`);
     case `ending_soon`:
-      return M.Localize(`#DiscountsAndEvents_Banner_EndingSoon`);
+      return R.Localize(`#DiscountsAndEvents_Banner_EndingSoon`);
     case `newly_on_sale`:
-      return M.Localize(`#DiscountsAndEvents_Banner_NewlyOnSale`);
+      return R.Localize(`#DiscountsAndEvents_Banner_NewlyOnSale`);
     case `well_reviewed`:
-      return M.Localize(`#DiscountsAndEvents_Banner_WellReviewed`);
+      return R.Localize(`#DiscountsAndEvents_Banner_WellReviewed`);
     case `top_seller`:
-      return M.Localize(`#DiscountsAndEvents_Banner_TopSeller`);
+      return R.Localize(`#DiscountsAndEvents_Banner_TopSeller`);
     case `hot_deal`:
-      return M.Localize(`#DiscountsAndEvents_Banner_HotDeal`);
+      return R.Localize(`#DiscountsAndEvents_Banner_HotDeal`);
     case `deep_discount`:
-      return M.Localize(`#DiscountsAndEvents_Banner_DeepDiscount`);
+      return R.Localize(`#DiscountsAndEvents_Banner_DeepDiscount`);
     case `popular_in_region`:
-      return M.Localize(`#DiscountsAndEvents_Banner_PopularInRegion`);
+      return R.Localize(`#DiscountsAndEvents_Banner_PopularInRegion`);
     case `just_updated`:
-      return M.Localize(`#DiscountsAndEvents_Banner_JustUpdated`);
+      return R.Localize(`#DiscountsAndEvents_Banner_JustUpdated`);
     case `custom`:
       return e.title || void 0;
     case `none`:
       return e.feature === `discounts-none`
-        ? D.Localize(`#Sale_Specials_Label_BasedOnWhatYouPlay`)
+        ? B.Localize(`#Sale_Specials_Label_BasedOnWhatYouPlay`)
         : void 0;
     default:
       return;
   }
 }
-function Be(e) {
+function Je(e) {
   return e.feature
     ? e.feature
     : e.style === `full`
@@ -210,7 +224,7 @@ function Be(e) {
         ? `daily-deal`
         : `spotlight-specials`;
 }
-function Ve(e) {
+function Ye(e) {
   let {
       rgItems: t,
       bLoadError: n = !1,
@@ -220,68 +234,75 @@ function Ve(e) {
       strTheme: o,
       rgPageFooters: s = [],
       bHasFooterActionLegend: c = !1,
-      onNavIntent: f,
+      onNavIntent: l,
     } = e,
-    p = l(Fe),
-    h = re(),
-    g = p && !h,
-    _ = P.EREALM == E.k_ESteamRealmChina,
-    v = a && !_,
-    y = M.Localize(
+    u = f(Ue),
+    d = L(),
+    h = u && !d,
+    g = F.EREALM == z.k_ESteamRealmChina,
+    v = a && !g,
+    y = R.Localize(
       v
         ? `#DiscountsAndEvents_ExploreSpecialsPage`
         : `#DiscountsAndEvents_SeeMore`,
     ),
-    b =
-      e.strSeeMoreURL === null
-        ? void 0
-        : (e.strSeeMoreURL ?? `${P.STORE_BASE_URL}specials`),
-    x = ae(b),
-    { bShowSeeMoreHint: C, panelProps: w } = d(x, `X`),
-    { rgPages: T, rgColumns: O } = F.useMemo(() => {
-      let e = a && _,
-        n = Re(t ?? [], X, e ? Ne : je, Pe, e ? Me : Ae);
+    { rgPages: b, rgColumns: x } = V.useMemo(() => {
+      let e = a && g,
+        n = Ke(t ?? [], X, e ? Ve : ze, He, e ? Be : Re);
       return (
         a && n.length > 1 && n[n.length - 1].length < X && (n = n.slice(0, -1)),
         { rgPages: n, rgColumns: n.flat() }
       );
-    }, [t, a, _]);
-  if (!t && n) return (0, I.jsx)(He, { bHideTitle: r });
-  if (!t) return (0, I.jsx)(`div`, { className: (0, z.default)(U, W, Z) });
-  let k = s[0] ? (0, I.jsx)(`div`, { className: de, children: s[0] }) : null;
-  if (!O.length) return k;
-  let j = (0, I.jsx)(m, {
+    }, [t, a, g]),
+    [S, C] = V.useState(0),
+    w = h ? b.slice(0, S + 1).flat() : x,
+    T = v
+      ? w.reduce(
+          (e, t) => e + t.items.filter((e) => e.appid && !e.sale_page).length,
+          0,
+        )
+      : 0,
+    E = `${F.STORE_BASE_URL}specials${T ? `?recnextbatch=${T}` : ``}`,
+    ee = e.strSeeMoreURL === null ? void 0 : (e.strSeeMoreURL ?? E),
+    O = ie(ee),
+    { bShowSeeMoreHint: te, panelProps: k } = m(O, `X`);
+  if (!t && n) return (0, H.jsx)(Xe, { bHideTitle: r });
+  if (!t) return (0, H.jsx)(`div`, { className: (0, G.default)(J, pe, Z) });
+  let A = s[0] ? (0, H.jsx)(`div`, { className: we, children: s[0] }) : null;
+  if (!x.length) return A;
+  let j = (0, H.jsx)(_, {
     visibleElements: 1,
     disableEdgeWrap: !1,
     hideArrows: !1,
-    hidePips: h,
-    screenIsWide: p,
-    bForceSimpleCarousel: h,
-    gap: Le,
-    className: (0, z.default)(me, !g && `tvKN6VPvEYo-`),
-    onNavIntent: g ? f : void 0,
-    children: g
-      ? T.map((e, t) =>
-          (0, I.jsxs)(
+    hidePips: d,
+    screenIsWide: u,
+    bForceSimpleCarousel: d,
+    gap: Ge,
+    className: (0, G.default)(xe, !h && `tvKN6VPvEYo-`),
+    onNavIntent: h ? l : void 0,
+    onSlide: h ? (e) => C((t) => Math.max(t, e)) : void 0,
+    children: h
+      ? b.map((e, t) =>
+          (0, H.jsxs)(
             `div`,
             {
-              className: ge,
+              className: Ce,
               children: [
-                (0, I.jsx)(A, {
-                  className: _e,
+                (0, H.jsx)(D, {
+                  className: Te,
                   "flow-children": `row`,
                   role: `list`,
                   "aria-labelledby": `discounts_and_events_title`,
                   children: e.map((e) =>
-                    (0, I.jsx)(
-                      Ge,
+                    (0, H.jsx)(
+                      $e,
                       { column: e, depth: t + 1, bReactHover: i },
                       e.key,
                     ),
                   ),
                 }),
                 s.length > 0 &&
-                  (0, I.jsx)(`div`, {
+                  (0, H.jsx)(`div`, {
                     className: `_3eoksPgeP-E-`,
                     children: s[t % s.length],
                   }),
@@ -290,258 +311,258 @@ function Ve(e) {
             e[0].key,
           ),
         )
-      : O.map((e, t) =>
-          (0, I.jsx)(
-            Ge,
+      : x.map((e, t) =>
+          (0, H.jsx)(
+            $e,
             { column: e, depth: Math.floor(t / X) + 1, bReactHover: i },
             e.key,
           ),
         ),
   });
-  return (0, I.jsxs)(I.Fragment, {
+  return (0, H.jsxs)(H.Fragment, {
     children: [
-      (0, I.jsxs)(A, {
-        className: (0, z.default)(
-          U,
+      (0, H.jsxs)(D, {
+        className: (0, G.default)(
+          J,
           Z,
           v && `P-5zAQV9Nrw-`,
           v && o === `blackfriday` && `D7k0v382WJU-`,
         ),
-        navEntryPreferPosition: S.PREFERRED_CHILD,
-        ...w,
-        onSecondaryActionDescription: x
-          ? D.Localize(`#Sale_SectionLink_BrowseAll`)
+        navEntryPreferPosition: P.PREFERRED_CHILD,
+        ...k,
+        onSecondaryActionDescription: O
+          ? B.Localize(`#Sale_SectionLink_BrowseAll`)
           : void 0,
         children: [
-          (0, I.jsxs)(Ue, {
+          (0, H.jsxs)(Ze, {
             bHideTitle: r,
             children: [
-              !h &&
-                x &&
-                (0, I.jsx)(We, {
-                  url: x,
+              !d &&
+                O &&
+                (0, H.jsx)(Qe, {
+                  url: O,
                   label: y,
                   location: `desktop`,
                   bShine: v,
                 }),
-              h && !c && (0, I.jsx)(u, { label: y, shown: C, button: `X` }),
+              d && !c && (0, H.jsx)(p, { label: y, shown: te, button: `X` }),
             ],
           }),
           j,
-          !g && !h && k,
-          !h &&
-            x &&
-            (0, I.jsx)(We, { url: x, label: y, location: `mobile`, bShine: v }),
+          !d &&
+            O &&
+            (0, H.jsx)(Qe, { url: O, label: y, location: `mobile`, bShine: v }),
+          !h && !d && A,
         ],
       }),
-      h && k,
+      d && A,
     ],
   });
 }
-function He(e) {
-  return (0, I.jsxs)(`div`, {
-    className: (0, z.default)(U, Z),
+function Xe(e) {
+  return (0, H.jsxs)(`div`, {
+    className: (0, G.default)(J, Z),
     children: [
-      (0, I.jsx)(Ue, { bHideTitle: e.bHideTitle }),
-      (0, I.jsx)(`div`, {
-        className: pe,
-        children: M.Localize(`#DiscountsAndEvents_LoadError`),
+      (0, H.jsx)(Ze, { bHideTitle: e.bHideTitle }),
+      (0, H.jsx)(`div`, {
+        className: be,
+        children: R.Localize(`#DiscountsAndEvents_LoadError`),
       }),
     ],
   });
 }
-function Ue(e) {
+function Ze(e) {
   let { bHideTitle: t, children: n } = e;
-  return (0, I.jsxs)(`div`, {
-    className: (0, z.default)(G, t && `lwTekD10gdM-`),
+  return (0, H.jsxs)(`div`, {
+    className: (0, G.default)(me, t && `lwTekD10gdM-`),
     children: [
-      (0, I.jsx)(`div`, {
-        className: (0, z.default)(ue, t && `mMcECT5lSy0-`),
+      (0, H.jsx)(`div`, {
+        className: (0, G.default)(he, t && `mMcECT5lSy0-`),
         id: `discounts_and_events_title`,
         role: `heading`,
         "aria-level": 2,
-        children: M.Localize(`#DiscountsAndEvents_Title`),
+        children: R.Localize(`#DiscountsAndEvents_Title`),
       }),
       n,
     ],
   });
 }
-function We(e) {
+function Qe(e) {
   let { url: t, label: n, location: r, bShine: i = !1 } = e;
-  return (0, I.jsx)(`div`, {
-    className: (0, z.default)(K, r == `mobile` ? J : q),
-    children: (0, I.jsx)(`a`, {
+  return (0, H.jsx)(`div`, {
+    className: (0, G.default)(ge, r == `mobile` ? ve : _e),
+    children: (0, H.jsx)(`a`, {
       href: t,
-      className: (0, z.default)(fe, i && `TP90UHYnpbo-`),
+      className: (0, G.default)(ye, i && `TP90UHYnpbo-`),
       children: n,
     }),
   });
 }
-function Ge(e) {
+function $e(e) {
   let { column: t, depth: n, bReactHover: r } = e,
     i = t.items[0]?.style === `full`;
-  return (0, I.jsx)(A, {
-    className: (0, z.default)(he, i && `C4YUDj4Nzy4-`),
+  return (0, H.jsx)(D, {
+    className: (0, G.default)(Se, i && `C4YUDj4Nzy4-`),
     "flow-children": `column`,
-    navEntryPreferPosition: S.MAINTAIN_Y,
+    navEntryPreferPosition: P.MAINTAIN_Y,
     children: t.items.map((e) =>
-      (0, I.jsx)(qe, { item: e, depth: n, bReactHover: r }, Q(e)),
+      (0, H.jsx)(tt, { item: e, depth: n, bReactHover: r }, Q(e)),
     ),
   });
 }
-function Ke(e) {
+function et(e) {
   let { appid: t, feature: n } = e,
-    r = F.useMemo(
+    r = V.useMemo(
       () => ({ appid: t, style: `half`, banner: `none`, feature: n }),
       [t, n],
     );
-  return (0, I.jsx)(qe, { item: r, depth: 1, bReactHover: !1 });
+  return (0, H.jsx)(tt, { item: r, depth: 1, bReactHover: !1 });
 }
-function qe(e) {
+function tt(e) {
   let { item: t, depth: n, bReactHover: r } = e,
     i = t.style === `full`,
-    a = F.useMemo(() => (t.appid ? { appid: t.appid } : void 0), [t.appid]),
+    a = V.useMemo(() => (t.appid ? { appid: t.appid } : void 0), [t.appid]),
     o = !!t.url,
-    l = t.alt !== void 0,
-    u = !!t.image,
-    d = !!t.price || !!t.is_free || !!t.discount_text,
-    m = !o || !l || !d,
-    h = !u,
-    _ = !d,
-    { data: v } = j(m ? a : void 0),
-    { data: y } = ce(h ? a : void 0),
-    { data: b } = T(_ ? a : void 0),
-    { data: x } = C(),
+    s = t.alt !== void 0,
+    c = !!t.image,
+    u = !!t.price || !!t.is_free || !!t.discount_text,
+    f = !o || !s || !u,
+    p = !c,
+    m = !u,
+    { data: _ } = O(f ? a : void 0),
+    { data: v } = ne(p ? a : void 0),
+    { data: b } = te(m ? a : void 0),
+    { data: x } = T(),
     S = x?.preferences?.disable_microtrailers,
-    [E, D] = F.useState(!1),
-    [O, M] = F.useState(!1),
-    [te, re] = F.useState(!1),
-    N = p(a),
+    [C, w] = V.useState(!1),
+    [E, k] = V.useState(!1),
+    [A, M] = V.useState(!1),
+    N = g(a),
     P = !!a && !t.sale_page && !S,
-    L = P && (E || O || te),
-    R = Be(t),
-    B = ae(t.url, R, n),
-    V = ee(R, n),
-    H = k(v, R, n),
-    U = t.image || (i ? w(y, `hero_capsule`, `header`) : w(y, `header`)),
-    W = i && !!t.image_letterbox,
-    G = ze(t),
-    ue = t.alt ?? v?.name ?? ``;
-  if (a && ((!o && v === null) || (!u && y === null))) return null;
-  let K = (0, I.jsxs)(I.Fragment, {
+    F = P && (C || E || A),
+    I = Je(t),
+    L = ie(t.url, I, n),
+    ce = oe(I, n),
+    R = ee(_, I, n),
+    z = t.image || (i ? le(v, `hero_capsule`, `header`) : le(v, `header`)),
+    B = i && !!t.image_letterbox,
+    U = qe(t),
+    de = t.alt ?? _?.name ?? ``;
+  if (a && ((!o && _ === null) || (!c && v === null))) return null;
+  let W = (0, H.jsxs)(H.Fragment, {
       children: [
-        (0, I.jsxs)(`div`, {
-          className: be,
+        (0, H.jsxs)(`div`, {
+          className: Oe,
           children: [
-            U &&
-              W &&
-              (0, I.jsx)(`div`, {
+            z &&
+              B &&
+              (0, H.jsx)(`div`, {
                 className: `_4SKFun4gro0-`,
-                style: { backgroundImage: `url(${U})` },
+                style: { backgroundImage: `url(${z})` },
               }),
-            U &&
-              (0, I.jsx)(`img`, {
-                className: (0, z.default)(`auc77O9GIek-`, W && `Xu-5DhWCEgM-`),
-                src: U,
-                alt: ue,
+            z &&
+              (0, H.jsx)(`img`, {
+                className: (0, G.default)(`auc77O9GIek-`, B && `Xu-5DhWCEgM-`),
+                src: z,
+                alt: de,
               }),
             P &&
-              (0, I.jsx)(c, {
+              (0, H.jsx)(d, {
                 id: a,
-                active: L,
+                active: F,
                 bIsHoverMode: !0,
-                eGrowOnActivate: i ? f.k_ETrailerGrowAmount_Implicit : void 0,
+                eGrowOnActivate: i ? h.k_ETrailerGrowAmount_Implicit : void 0,
               }),
-            G &&
-              (0, I.jsx)(`div`, {
-                className: (0, z.default)(`jxYpM-g5fRs-`, Oe(ke(t.banner))),
-                children: G,
+            U &&
+              (0, H.jsx)(`div`, {
+                className: (0, G.default)(`jxYpM-g5fRs-`, Ie(Le(t.banner))),
+                children: U,
               }),
           ],
         }),
-        (0, I.jsx)(`div`, {
-          className: xe,
-          children: (0, I.jsx)(Je, {
+        (0, H.jsx)(`div`, {
+          className: ke,
+          children: (0, H.jsx)(nt, {
             item: t,
-            storeItem: v,
+            storeItem: _,
             purchaseOption: b,
           }),
         }),
       ],
     }),
-    q;
-  if (B) {
-    let e = (0, I.jsx)(ie, { href: B, className: Ce, children: K });
-    q = a
-      ? (0, I.jsx)(ne, { appID: a.appid, feature: R, depth: n, children: e })
+    K;
+  if (L) {
+    let e = (0, H.jsx)(re, { href: L, className: je, children: W });
+    K = a
+      ? (0, H.jsx)(se, { appID: a.appid, feature: I, depth: n, children: e })
       : e;
   } else
-    q = (0, I.jsx)(se, {
-      storeItem: v,
-      feature: R,
+    K = (0, H.jsx)(j, {
+      storeItem: _,
+      feature: I,
       depth: n,
-      className: Ce,
-      children: K,
+      className: je,
+      children: W,
     });
-  let J = (0, I.jsxs)(A, {
-    className: (0, z.default)(
-      ve,
-      i ? ye : Se,
+  let q = (0, H.jsxs)(D, {
+    className: (0, G.default)(
+      Ee,
+      i ? De : Ae,
       t.banner === `daily_deal` && void 0,
-      G && `i6bxdYcZVss-`,
-      L && `l6QUbDlbEUk-`,
+      U && `i6bxdYcZVss-`,
+      F && `l6QUbDlbEUk-`,
     ),
-    onGamepadFocus: () => M(!0),
-    onGamepadBlur: () => M(!1),
+    onGamepadFocus: () => k(!0),
+    onGamepadBlur: () => k(!1),
     ...N,
     onOKActionDescription: N.onOptionsButton ? null : void 0,
     children: [
       a
         ? r
-          ? (0, I.jsx)(s, {
+          ? (0, H.jsx)(l, {
               id: a,
               className: Y,
-              strChildLinkURL: B ?? H,
-              children: q,
+              strChildLinkURL: L ?? R,
+              children: K,
             })
-          : (0, I.jsx)(g, {
+          : (0, H.jsx)(y, {
               id: a,
               hoverClassName: Y,
-              fnHoverState: D,
+              fnHoverState: w,
               disableScreenshots: !0,
-              children: q,
+              children: K,
             })
-        : (0, I.jsx)(`div`, { className: Y, children: q }),
+        : (0, H.jsx)(`div`, { className: Y, children: K }),
       a &&
         !t.sale_page &&
-        (0, I.jsx)(le, { appid: a.appid, snr: V, onActiveChange: re }),
+        (0, H.jsx)(ue, { appid: a.appid, snr: ce, onActiveChange: M }),
     ],
   });
-  return a ? (0, I.jsx)(oe, { itemid: a, children: J }) : J;
+  return a ? (0, H.jsx)(ae, { itemid: a, children: q }) : q;
 }
-function Je(e) {
+function nt(e) {
   let { item: t, storeItem: n, purchaseOption: r } = e;
   if (t.discount_text)
-    return (0, I.jsx)(`div`, { className: we, children: t.discount_text });
+    return (0, H.jsx)(`div`, { className: Me, children: t.discount_text });
   let i = t.price ?? r;
   return i
-    ? (0, I.jsx)(te, { purchaseOption: i, size: `inline`, legacyStyle: !0 })
+    ? (0, H.jsx)(N, { purchaseOption: i, size: `inline`, legacyStyle: !0 })
     : t.is_free || n?.is_free
-      ? (0, I.jsx)(`div`, {
-          className: Te,
-          children: M.Localize(`#Price_Free`),
+      ? (0, H.jsx)(`div`, {
+          className: Ne,
+          children: R.Localize(`#Price_Free`),
         })
       : null;
 }
-var Ye = 2e4,
-  Xe = 3e5;
-function Ze(e, t, n, r, a = {}) {
-  return i(Qe(e, t, n, r, a));
+var rt = 2e4,
+  it = 3e5;
+function at(e, t, n, r, i = {}) {
+  return a(ot(e, t, n, r, i));
 }
-function Qe(e, t, n, r, i = {}) {
+function ot(e, t, n, r, i = {}) {
   let a = new URLSearchParams(r);
   n && a.set(`t`, n);
-  let o = `${P.STORE_BASE_URL}default/discounts_and_events_data/`,
+  let o = `${F.STORE_BASE_URL}default/discounts_and_events_data/`,
     s = a.toString();
   return (
     s && (o += `?${s}`),
@@ -552,39 +573,89 @@ function Qe(e, t, n, r, i = {}) {
       queryFn: async () => {
         let e = await fetch(o, {
           credentials: `include`,
-          signal: AbortSignal.timeout(Ye),
+          signal: AbortSignal.timeout(rt),
         });
         if (!e.ok) throw Error(`discounts_and_events_data failed: ${e.status}`);
         let t = await e.json();
         return { items: Array.isArray(t.items) ? t.items : [] };
       },
-      staleTime: Xe,
+      staleTime: it,
       ...i,
     }
   );
 }
-var $e = 3,
-  et = $e,
-  tt = 6,
-  nt = Date.UTC(2026, 10, 26, 18),
-  rt = Date.UTC(2026, 10, 30, 18);
-function it(e) {
+var st = 3,
+  ct = st,
+  lt = 6,
+  ut = Date.UTC(2026, 10, 26, 18),
+  dt = Date.UTC(2026, 10, 30, 18);
+function ft(e) {
   let t = (e && Date.parse(e)) || Date.now();
-  return t >= nt && t < rt ? `blackfriday` : void 0;
+  return t >= ut && t < dt ? `blackfriday` : void 0;
 }
-function at(e) {
-  return e.type === `game`
-    ? (0, I.jsx)(Ke, { appid: e.id, feature: `home-sale-crosspromo` })
-    : void 0;
+function pt(e) {
+  let { sale: t, bValveOnly: n, bLoadNow: r } = e,
+    i = t.creator_clan_account_id,
+    a = V.useCallback(
+      (e) => {
+        if (e.type === `game`)
+          return (0, H.jsx)(I, {
+            curator_clanid: i,
+            children: (0, H.jsx)(et, {
+              appid: e.id,
+              feature: `home-sale-crosspromo`,
+            }),
+          });
+      },
+      [i],
+    );
+  return (0, H.jsx)(M, {
+    feature: `home-sale-crosspromo`,
+    children: (0, H.jsx)(b, {
+      value: a,
+      children: (0, H.jsx)(C, {
+        value: !0,
+        children: (0, H.jsx)(S, {
+          value: !0,
+          children: (0, H.jsx)(U, { sale: t, bValveOnly: n, bLoadNow: r }),
+        }),
+      }),
+    }),
+  });
 }
-function ot(e, t) {
+function mt(e) {
+  let t = ce(),
+    n = V.useMemo(() => {
+      let t = new Set();
+      for (let n of e ?? [])
+        for (let e of n.capsules ?? [])
+          e.type === `game` && e.id && t.add(e.id);
+      return [...t];
+    }, [e]),
+    i = V.useCallback(
+      (e) => {
+        if (e.some((e) => e.isLoading)) return;
+        let t = new Set();
+        return (
+          e.forEach((e, r) => {
+            (e.data?.best_purchase_option?.discount_pct ?? 0) > 0 &&
+              t.add(n[r]);
+          }),
+          t
+        );
+      },
+      [n],
+    );
+  return r({ queries: n.map((e) => E(t, { appid: e })), combine: i });
+}
+function ht(e, t) {
   let n = new Set(),
     r = [];
   for (let i of e) {
-    if (r.length >= tt) break;
+    if (r.length >= lt) break;
     let e = (i.capsules ?? []).filter((e) => !n.has(e.id) && !t(e.id));
-    if (e.length >= et) {
-      let t = e.slice(0, $e);
+    if (e.length >= ct) {
+      let t = e.slice(0, st);
       (t.forEach((e) => n.add(e.id)), r.push({ ...i, capsules: t }));
     }
   }
@@ -593,14 +664,14 @@ function ot(e, t) {
 function $(e) {
   return e.event_gid ?? `creator_${e.creator_clan_account_id}`;
 }
-function st(e) {
-  let [t, n] = F.useState(() => new Set()),
-    r = F.useRef(e);
+function gt(e) {
+  let [t, n] = V.useState(() => new Set()),
+    r = V.useRef(e);
   return (
     (r.current = e),
     [
       t,
-      F.useCallback((e) => {
+      V.useCallback((e) => {
         let t = r.current,
           i = t.length ? t[e % t.length] : void 0;
         if (!i) return;
@@ -610,7 +681,7 @@ function st(e) {
     ]
   );
 }
-function ct(e) {
+function _t(e) {
   let {
       initialData: t,
       initialDataUpdatedAt: n,
@@ -618,71 +689,57 @@ function ct(e) {
       switches: i,
       crossPromoSales: a,
       crossPromoValveOnly: o,
+      setDiscountedAppIDs: s,
     } = e,
-    s = Ze(t, n, r, i),
-    [c, l] = O(),
-    u = !!i?.as_anon && i.as_anon !== `0`,
-    d = !!i?.accountid && i.accountid !== `0`,
-    f = u || d,
-    p = F.useMemo(
+    c = at(t, n, r, i),
+    [l, u] = A(),
+    d = !!i?.as_anon && i.as_anon !== `0`,
+    f = !!i?.accountid && i.accountid !== `0`,
+    p = d || f,
+    m = V.useMemo(
       () =>
-        !s.data || c || f
-          ? s.data?.items
-          : s.data.items.filter(
+        !c.data || l || p
+          ? c.data?.items
+          : c.data.items.filter(
               (e) =>
                 !e.appid ||
                 e.sale_page ||
-                (!l.BIsGameOwned(e.appid) && !l.BIsGameIgnored(e.appid)),
+                (!u.BIsGameOwned(e.appid) && !u.BIsGameIgnored(e.appid)),
             ),
-      [s.data, c, f, l],
+      [c.data, l, p, u],
     ),
-    m = F.useMemo(() => {
-      if (!a?.length || !p || c) return [];
-      let e = new Set(p.map((e) => e.appid));
-      return ot(
+    h = V.useMemo(() => {
+      if (!a?.length || !m || l || !s) return [];
+      let e = new Set(m.map((e) => e.appid));
+      return ht(
         a,
-        (t) => e.has(t) || (!f && (l.BIsGameOwned(t) || l.BIsGameIgnored(t))),
+        (t) =>
+          e.has(t) ||
+          !s.has(t) ||
+          (!p && (u.BIsGameOwned(t) || u.BIsGameIgnored(t))),
       );
-    }, [a, p, c, f, l]),
-    [h, g] = st(m),
-    b = m.map((e) =>
-      (0, I.jsx)(
-        N,
-        {
-          feature: `home-sale-crosspromo`,
-          children: (0, I.jsx)(_, {
-            value: at,
-            children: (0, I.jsx)(y, {
-              value: !0,
-              children: (0, I.jsx)(v, {
-                value: !0,
-                children: (0, I.jsx)(L, {
-                  sale: e,
-                  bValveOnly: o,
-                  bLoadNow: h.has($(e)),
-                }),
-              }),
-            }),
-          }),
-        },
-        $(e),
-      ),
-    );
-  return (0, I.jsx)(Ve, {
-    rgItems: p,
-    bLoadError: s.isError,
+    }, [a, m, l, s, p, u]),
+    [g, _] = gt(h);
+  de(h);
+  let v = h.map((e) =>
+    (0, H.jsx)(pt, { sale: e, bValveOnly: o, bLoadNow: g.has($(e)) }, $(e)),
+  );
+  return (0, H.jsx)(Ye, {
+    rgItems: m,
+    bLoadError: c.isError,
     bFrontPage: !0,
-    strTheme: it(r),
-    rgPageFooters: b,
+    strTheme: ft(r),
+    rgPageFooters: v,
     bHasFooterActionLegend: !0,
-    onNavIntent: g,
+    onNavIntent: _,
   });
 }
-function lt(e) {
-  return (0, I.jsx)(h, {
-    placeholderHeight: Ie,
+function vt(e) {
+  let t = mt(e.crossPromoSales);
+  return (0, H.jsx)(v, {
+    placeholderHeight: We,
     rootMargin: `100% 0px 100% 0px`,
-    children: (0, I.jsx)(ct, { ...e }),
+    children: (0, H.jsx)(_t, { ...e, setDiscountedAppIDs: t }),
   });
 }
-export { lt as default };
+export { vt as default };

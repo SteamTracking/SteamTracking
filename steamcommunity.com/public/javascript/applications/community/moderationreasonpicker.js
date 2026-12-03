@@ -2,39 +2,39 @@
  ****/
 
 import { o as e } from "./chunk~f025431ab0.js";
-import { Ft as t, G as n, Pt as r, at as i } from "./chunk~01cfc309bf.js";
+import { It as t, _t as n, q as r, st as i } from "./chunk~01cfc309bf.js";
 import { t as a } from "./chunk~75db1bf948.js";
 import {
   $ as o,
   Ah as s,
   B as c,
-  F as l,
-  Fh as u,
-  Gm as d,
-  I as f,
-  Ih as p,
+  Dh as l,
+  Eh as u,
+  F as d,
+  Fp as f,
+  I as p,
   L as m,
   Mh as h,
   Nh as g,
   Nt as _,
-  Ph as v,
+  Oh as v,
   Pt as y,
   U as b,
   W as x,
-  Xp as S,
-  jh as C,
-  kh as w,
-  mm as T,
-  nh as E,
-  th as D,
+  Ym as S,
+  _h as C,
+  jh as w,
+  kh as T,
+  kp as E,
+  vh as D,
   zt as O,
 } from "./main.js";
-var k = e(t(), 1),
+var k = e(n(), 1),
   A = class e extends k.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.quicktext_id || w(e.M()),
+        e.prototype.quicktext_id || u(e.M()),
         k.Message.initialize(this, t, 0, -1, [6, 10, 11], null));
     }
     static sm_m;
@@ -44,56 +44,56 @@ var k = e(t(), 1),
         (e.sm_m ||= {
           proto: e,
           fields: {
-            quicktext_id: { n: 1, br: h.readUint32, bw: p.writeUint32 },
-            requires_update: { n: 2, br: h.readBool, bw: p.writeBool },
-            title: { n: 3, br: h.readString, bw: p.writeString },
-            hidden: { n: 4, br: h.readBool, bw: p.writeBool },
-            approved: { n: 5, br: h.readBool, bw: p.writeBool },
+            quicktext_id: { n: 1, br: T.readUint32, bw: g.writeUint32 },
+            requires_update: { n: 2, br: T.readBool, bw: g.writeBool },
+            title: { n: 3, br: T.readString, bw: g.writeString },
+            hidden: { n: 4, br: T.readBool, bw: g.writeBool },
+            approved: { n: 5, br: T.readBool, bw: g.writeBool },
             help_request_types: {
               n: 6,
               r: !0,
               q: !0,
-              br: h.readUint32,
-              pbr: h.readPackedUint32,
-              bw: p.writeRepeatedUint32,
+              br: T.readUint32,
+              pbr: T.readPackedUint32,
+              bw: g.writeRepeatedUint32,
             },
             content: { n: 7, c: j },
-            button_text: { n: 8, br: h.readString, bw: p.writeString },
-            replacement: { n: 9, br: h.readBool, bw: p.writeBool },
+            button_text: { n: 8, br: T.readString, bw: g.writeString },
+            replacement: { n: 9, br: T.readBool, bw: g.writeBool },
             payment_methods: {
               n: 10,
               r: !0,
               q: !0,
-              br: h.readUint32,
-              pbr: h.readPackedUint32,
-              bw: p.writeRepeatedUint32,
+              br: T.readUint32,
+              pbr: T.readPackedUint32,
+              bw: g.writeRepeatedUint32,
             },
             appids: {
               n: 11,
               r: !0,
               q: !0,
-              br: h.readUint32,
-              pbr: h.readPackedUint32,
-              bw: p.writeRepeatedUint32,
+              br: T.readUint32,
+              pbr: T.readPackedUint32,
+              bw: g.writeRepeatedUint32,
             },
-            escalation_level: { n: 12, br: h.readEnum, bw: p.writeEnum },
-            partner_only: { n: 13, br: h.readBool, bw: p.writeBool },
+            escalation_level: { n: 12, br: T.readEnum, bw: g.writeEnum },
+            partner_only: { n: 13, br: T.readBool, bw: g.writeBool },
           },
         }),
         e.sm_m
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= g(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= s(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return u(e.M(), t, n);
+      return h(e.M(), t, n);
     }
     static fromObject(t) {
-      return C(e.M(), t);
+      return v(e.M(), t);
     }
     static deserializeBinary(t) {
       let n = new k.BinaryReader(t),
@@ -101,14 +101,14 @@ var k = e(t(), 1),
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return s(e.MBF(), t, n);
+      return l(e.MBF(), t, n);
     }
     serializeBinary() {
       var t = new k.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      v(e.M(), t, n);
+      w(e.M(), t, n);
     }
     serializeBase64String() {
       var t = new k.BinaryWriter();
@@ -122,7 +122,7 @@ var k = e(t(), 1),
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.content || w(e.M()),
+        e.prototype.content || u(e.M()),
         k.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
@@ -132,28 +132,28 @@ var k = e(t(), 1),
         (e.sm_m ||= {
           proto: e,
           fields: {
-            content: { n: 1, br: h.readString, bw: p.writeString },
-            major_revision: { n: 2, br: h.readUint32, bw: p.writeUint32 },
-            minor_revision: { n: 3, br: h.readUint32, bw: p.writeUint32 },
-            author: { n: 4, br: h.readUint32, bw: p.writeUint32 },
-            last_update: { n: 5, br: h.readUint32, bw: p.writeUint32 },
-            language: { n: 6, br: h.readInt32, bw: p.writeInt32 },
+            content: { n: 1, br: T.readString, bw: g.writeString },
+            major_revision: { n: 2, br: T.readUint32, bw: g.writeUint32 },
+            minor_revision: { n: 3, br: T.readUint32, bw: g.writeUint32 },
+            author: { n: 4, br: T.readUint32, bw: g.writeUint32 },
+            last_update: { n: 5, br: T.readUint32, bw: g.writeUint32 },
+            language: { n: 6, br: T.readInt32, bw: g.writeInt32 },
           },
         }),
         e.sm_m
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= g(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= s(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return u(e.M(), t, n);
+      return h(e.M(), t, n);
     }
     static fromObject(t) {
-      return C(e.M(), t);
+      return v(e.M(), t);
     }
     static deserializeBinary(t) {
       let n = new k.BinaryReader(t),
@@ -161,14 +161,14 @@ var k = e(t(), 1),
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return s(e.MBF(), t, n);
+      return l(e.MBF(), t, n);
     }
     serializeBinary() {
       var t = new k.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      v(e.M(), t, n);
+      w(e.M(), t, n);
     }
     serializeBase64String() {
       var t = new k.BinaryWriter();
@@ -182,7 +182,7 @@ var k = e(t(), 1),
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.quicktext_id || w(e.M()),
+        e.prototype.quicktext_id || u(e.M()),
         k.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
@@ -192,25 +192,25 @@ var k = e(t(), 1),
         (e.sm_m ||= {
           proto: e,
           fields: {
-            quicktext_id: { n: 1, br: h.readUint32, bw: p.writeUint32 },
-            language: { n: 2, br: h.readString, bw: p.writeString },
-            from_sql: { n: 3, br: h.readBool, bw: p.writeBool },
+            quicktext_id: { n: 1, br: T.readUint32, bw: g.writeUint32 },
+            language: { n: 2, br: T.readString, bw: g.writeString },
+            from_sql: { n: 3, br: T.readBool, bw: g.writeBool },
           },
         }),
         e.sm_m
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= g(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= s(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return u(e.M(), t, n);
+      return h(e.M(), t, n);
     }
     static fromObject(t) {
-      return C(e.M(), t);
+      return v(e.M(), t);
     }
     static deserializeBinary(t) {
       let n = new k.BinaryReader(t),
@@ -218,14 +218,14 @@ var k = e(t(), 1),
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return s(e.MBF(), t, n);
+      return l(e.MBF(), t, n);
     }
     serializeBinary() {
       var t = new k.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      v(e.M(), t, n);
+      w(e.M(), t, n);
     }
     serializeBase64String() {
       var t = new k.BinaryWriter();
@@ -239,7 +239,7 @@ var k = e(t(), 1),
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.quicktext || w(e.M()),
+        e.prototype.quicktext || u(e.M()),
         k.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
@@ -251,23 +251,23 @@ var k = e(t(), 1),
           fields: {
             quicktext: { n: 1, c: A },
             english_reference: { n: 2, c: j },
-            localization_url: { n: 3, br: h.readString, bw: p.writeString },
+            localization_url: { n: 3, br: T.readString, bw: g.writeString },
           },
         }),
         e.sm_m
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= g(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= s(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return u(e.M(), t, n);
+      return h(e.M(), t, n);
     }
     static fromObject(t) {
-      return C(e.M(), t);
+      return v(e.M(), t);
     }
     static deserializeBinary(t) {
       let n = new k.BinaryReader(t),
@@ -275,14 +275,14 @@ var k = e(t(), 1),
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return s(e.MBF(), t, n);
+      return l(e.MBF(), t, n);
     }
     serializeBinary() {
       var t = new k.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      v(e.M(), t, n);
+      w(e.M(), t, n);
     }
     serializeBase64String() {
       var t = new k.BinaryWriter();
@@ -296,7 +296,7 @@ var k = e(t(), 1),
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.appid || w(e.M()),
+        e.prototype.appid || u(e.M()),
         k.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
@@ -306,14 +306,14 @@ var k = e(t(), 1),
         (e.sm_m ||= {
           proto: e,
           fields: {
-            appid: { n: 1, br: h.readUint32, bw: p.writeUint32 },
-            log_type: { n: 2, br: h.readString, bw: p.writeString },
-            version_string: { n: 3, br: h.readString, bw: p.writeString },
-            log_contents: { n: 4, br: h.readString, bw: p.writeString },
+            appid: { n: 1, br: T.readUint32, bw: g.writeUint32 },
+            log_type: { n: 2, br: T.readString, bw: g.writeString },
+            version_string: { n: 3, br: T.readString, bw: g.writeString },
+            log_contents: { n: 4, br: T.readString, bw: g.writeString },
             request_id: {
               n: 5,
-              br: h.readUint64String,
-              bw: p.writeUint64String,
+              br: T.readUint64String,
+              bw: g.writeUint64String,
             },
           },
         }),
@@ -321,16 +321,16 @@ var k = e(t(), 1),
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= g(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= s(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return u(e.M(), t, n);
+      return h(e.M(), t, n);
     }
     static fromObject(t) {
-      return C(e.M(), t);
+      return v(e.M(), t);
     }
     static deserializeBinary(t) {
       let n = new k.BinaryReader(t),
@@ -338,14 +338,14 @@ var k = e(t(), 1),
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return s(e.MBF(), t, n);
+      return l(e.MBF(), t, n);
     }
     serializeBinary() {
       var t = new k.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      v(e.M(), t, n);
+      w(e.M(), t, n);
     }
     serializeBase64String() {
       var t = new k.BinaryWriter();
@@ -359,7 +359,7 @@ var k = e(t(), 1),
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.id || w(e.M()),
+        e.prototype.id || u(e.M()),
         k.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
@@ -369,23 +369,23 @@ var k = e(t(), 1),
         (e.sm_m ||= {
           proto: e,
           fields: {
-            id: { n: 1, br: h.readUint64String, bw: p.writeUint64String },
+            id: { n: 1, br: T.readUint64String, bw: g.writeUint64String },
           },
         }),
         e.sm_m
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= g(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= s(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return u(e.M(), t, n);
+      return h(e.M(), t, n);
     }
     static fromObject(t) {
-      return C(e.M(), t);
+      return v(e.M(), t);
     }
     static deserializeBinary(t) {
       let n = new k.BinaryReader(t),
@@ -393,14 +393,14 @@ var k = e(t(), 1),
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return s(e.MBF(), t, n);
+      return l(e.MBF(), t, n);
     }
     serializeBinary() {
       var t = new k.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      v(e.M(), t, n);
+      w(e.M(), t, n);
     }
     serializeBase64String() {
       var t = new k.BinaryWriter();
@@ -414,7 +414,7 @@ var k = e(t(), 1),
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.appid || w(e.M()),
+        e.prototype.appid || u(e.M()),
         k.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
@@ -423,22 +423,22 @@ var k = e(t(), 1),
       return (
         (e.sm_m ||= {
           proto: e,
-          fields: { appid: { n: 1, br: h.readUint32, bw: p.writeUint32 } },
+          fields: { appid: { n: 1, br: T.readUint32, bw: g.writeUint32 } },
         }),
         e.sm_m
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= g(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= s(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return u(e.M(), t, n);
+      return h(e.M(), t, n);
     }
     static fromObject(t) {
-      return C(e.M(), t);
+      return v(e.M(), t);
     }
     static deserializeBinary(t) {
       let n = new k.BinaryReader(t),
@@ -446,14 +446,14 @@ var k = e(t(), 1),
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return s(e.MBF(), t, n);
+      return l(e.MBF(), t, n);
     }
     serializeBinary() {
       var t = new k.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      v(e.M(), t, n);
+      w(e.M(), t, n);
     }
     serializeBase64String() {
       var t = new k.BinaryWriter();
@@ -467,7 +467,7 @@ var k = e(t(), 1),
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.request_id || w(e.M()),
+        e.prototype.request_id || u(e.M()),
         k.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
@@ -479,8 +479,8 @@ var k = e(t(), 1),
           fields: {
             request_id: {
               n: 1,
-              br: h.readUint64String,
-              bw: p.writeUint64String,
+              br: T.readUint64String,
+              bw: g.writeUint64String,
             },
           },
         }),
@@ -488,16 +488,16 @@ var k = e(t(), 1),
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= g(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= s(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return u(e.M(), t, n);
+      return h(e.M(), t, n);
     }
     static fromObject(t) {
-      return C(e.M(), t);
+      return v(e.M(), t);
     }
     static deserializeBinary(t) {
       let n = new k.BinaryReader(t),
@@ -505,14 +505,14 @@ var k = e(t(), 1),
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return s(e.MBF(), t, n);
+      return l(e.MBF(), t, n);
     }
     serializeBinary() {
       var t = new k.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      v(e.M(), t, n);
+      w(e.M(), t, n);
     }
     serializeBase64String() {
       var t = new k.BinaryWriter();
@@ -525,7 +525,7 @@ var k = e(t(), 1),
   R;
 (function (e) {
   function t(e, t, n) {
-    return e.SendMsg(`SupportAgents.GetQuickText#1`, E(M, t, n), N, {
+    return e.SendMsg(`SupportAgents.GetQuickText#1`, D(M, t, n), N, {
       bConstMethod: !0,
       ePrivilege: 5,
       rgBrowserAPISites: [`community`],
@@ -538,7 +538,7 @@ var z;
   function t(e, t, n) {
     return e.SendMsg(
       `HelpRequestLogs.UploadUserApplicationLog#1`,
-      E(P, t, n),
+      D(P, t, n),
       F,
       { ePrivilege: 1 },
     );
@@ -547,7 +547,7 @@ var z;
   function n(e, t, n) {
     return e.SendMsg(
       `HelpRequestLogs.GetApplicationLogDemand#1`,
-      E(I, t, n),
+      D(I, t, n),
       L,
       { ePrivilege: 1 },
     );
@@ -555,14 +555,14 @@ var z;
   e.GetApplicationLogDemand = n;
 })((z ||= {}));
 function B(e, t) {
-  let r = S();
-  return n({
+  let n = S();
+  return r({
     queryKey: [`get_quick_text`, e, t],
     queryFn: async () => {
       if (e == null || t === void 0) return null;
-      let n = D.Init(M);
-      (n.Body().set_quicktext_id(e), n.Body().set_language(d(t)));
-      let i = await R.GetQuickText(r, n);
+      let r = C.Init(M);
+      (r.Body().set_quicktext_id(e), r.Body().set_language(f(t)));
+      let i = await R.GetQuickText(n, r);
       if (i.GetEResult() !== 1)
         throw Error(`useQuickText failed with EResult ` + i.GetEResult());
       return i.Body().toObject();
@@ -571,13 +571,13 @@ function B(e, t) {
   });
 }
 function V(e) {
-  return n({
+  return r({
     queryKey: [`get_primary_language_for_user`, e],
     queryFn: async () => {
       if (e === `0` || !e) throw Error(`Invalid steamid`);
       let t = await (
         await fetch(
-          `${T.COMMUNITY_BASE_URL}profiles/${e}/ajaxlanguagepreferences`,
+          `${E.COMMUNITY_BASE_URL}profiles/${e}/ajaxlanguagepreferences`,
         )
       ).json();
       if (t.success === 1) return t.preferences;
@@ -602,13 +602,13 @@ function U(e, t) {
     n.data?.quicktext?.content?.content ?? n.data?.english_reference?.content
   );
 }
-var W = e(r(), 1),
+var W = e(t(), 1),
   G = i();
 function K(e) {
   let [t, n] = (0, W.useState)(null),
     [r, i] = (0, W.useState)([]),
-    [s, u] = (0, W.useState)(!1),
-    [d, p] = (0, W.useState)(!1),
+    [s, l] = (0, W.useState)(!1),
+    [u, f] = (0, W.useState)(!1),
     h = e.reasons;
   for (let e of r) h = h[e].children;
   let g = t === null ? null : x(t),
@@ -628,7 +628,7 @@ function K(e) {
             (0, G.jsx)(`div`, {
               className: `oBBLRDyMwQ0-`,
               children: h.map((t, a) =>
-                l(t)
+                d(t)
                   ? (0, G.jsx)(
                       y,
                       {
@@ -643,7 +643,7 @@ function K(e) {
                       _,
                       {
                         onClick: () => {
-                          if (f(t)) {
+                          if (p(t)) {
                             let e = [...r];
                             (e.push(a), i(e));
                           } else if (m(t))
@@ -660,11 +660,11 @@ function K(e) {
                           width: `100%`,
                           children: [
                             (0, G.jsx)(`span`, {
-                              children: f(t)
+                              children: p(t)
                                 ? o.Localize(t.strLocToken)
                                 : c(t.value),
                             }),
-                            f(t) && (0, G.jsx)(`span`, { children: `▶` }),
+                            p(t) && (0, G.jsx)(`span`, { children: `▶` }),
                           ],
                         }),
                       },
@@ -686,7 +686,7 @@ function K(e) {
                   (0, G.jsx)(`input`, {
                     type: `checkbox`,
                     checked: s,
-                    onChange: (e) => u(e.target.checked),
+                    onChange: (e) => l(e.target.checked),
                   }),
                   ` Targeted at women`,
                 ],
@@ -696,8 +696,8 @@ function K(e) {
                 children: [
                   (0, G.jsx)(`input`, {
                     type: `checkbox`,
-                    checked: d,
-                    onChange: (e) => p(e.target.checked),
+                    checked: u,
+                    onChange: (e) => f(e.target.checked),
                   }),
                   ` Deepfake`,
                 ],
@@ -711,7 +711,7 @@ function K(e) {
                     let n = t;
                     n !== null &&
                       (s && x(n) !== null && (n = x(n)),
-                      d && b(n) !== null && (n = b(n)),
+                      u && b(n) !== null && (n = b(n)),
                       e.onSelect(n));
                   },
                   children: `Continue`,

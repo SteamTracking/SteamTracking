@@ -7,11 +7,9 @@ const __vite__mapDeps = (
     (m.f = [
       "./chunk~1be18041c2.js",
       "./chunk~de7f2df91c.js",
-      "./chunk~1fa4b8f2ff.js",
-      "./chunk~bd90a5fce7.js",
-      "./chunk~44f252525d.js",
-      "./chunk~96e60d7578.js",
       "./chunk~25a6634263.js",
+      "./chunk~1fa4b8f2ff.js",
+      "./chunk~44f252525d.js",
       "../../../css/applications/appmgmt/chunk~1fc66b8190.css",
       "./chunk~6b8ddcaac8.js",
       "./chunk~68b7e78d68.js",
@@ -128,57 +126,61 @@ const __vite__mapDeps = (
 ) => i.map((i) => d[i]);
 
 import {
-  A as e,
-  Dt as t,
-  F as n,
-  Pt as r,
-  S as i,
-  T as a,
-  U as o,
-  W as s,
-  X as c,
-  d as l,
-  g as u,
-  k as d,
-  l as f,
-  n as p,
-  nt as m,
-  r as h,
-  w as g,
-  y as _,
-  z as ee,
+  $ as e,
+  A as t,
+  At as n,
+  C as r,
+  E as i,
+  L as a,
+  Q as o,
+  S as s,
+  W as c,
+  X as l,
+  _t as u,
+  cn as d,
+  it as f,
+  j as p,
+  lt as m,
+  pt as h,
+  q as g,
+  rt as _,
+  tn as v,
+  vt as y,
+  wt as b,
+  z as x,
 } from "./chunk~de7f2df91c.js";
 import {
-  P as v,
-  Pt as y,
-  W as b,
-  Y as x,
-  a as S,
-  lt as C,
-  ot as te,
-  pt as ne,
-  t as re,
-  zt as ie,
-} from "./chunk~bd90a5fce7.js";
-import { a as ae } from "./chunk~68b7e78d68.js";
+  I as S,
+  It as C,
+  K as w,
+  Vt as ee,
+  Z as T,
+  ct as te,
+  dt as ne,
+  ht as re,
+  r as ie,
+  s as ae,
+  t as E,
+} from "./chunk~25a6634263.js";
+import { a as oe } from "./chunk~68b7e78d68.js";
 import {
-  $i as oe,
-  Bi as se,
+  $i as se,
+  Bi as D,
   Bt as ce,
   Ci as le,
   Ei as ue,
   Ft as de,
   Gn as fe,
-  Gt as w,
-  Ha as T,
-  In as E,
+  Gt as O,
+  Ha as k,
+  In as A,
   Kt as pe,
   Nr as me,
-  Rn as D,
+  Rn as j,
   Si as he,
   Ti as ge,
   Tn as _e,
-  Ua as O,
+  Ua as M,
   Vt as ve,
   Xa as ye,
   _a as be,
@@ -187,65 +189,63 @@ import {
   ai as Ce,
   bi as we,
   ci as Te,
-  da as k,
+  da as N,
   di as Ee,
   ei as De,
   fi as Oe,
   ga as ke,
   gi as Ae,
-  h as A,
+  h as P,
   hi as je,
   hr as Me,
   ii as Ne,
-  l as j,
-  li as Pe,
-  mi as Fe,
-  oi as Ie,
-  on as Le,
-  pi as M,
-  r as Re,
-  si as ze,
-  u as Be,
-  ui as Ve,
-  vi as He,
-  wi as Ue,
-  wn as We,
-  xi as Ge,
-  yi as Ke,
+  l as Pe,
+  li as Fe,
+  mi as Ie,
+  oi as Le,
+  on as Re,
+  pi as ze,
+  r as Be,
+  si as Ve,
+  u as He,
+  ui as Ue,
+  vi as We,
+  wi as Ge,
+  wn as Ke,
+  xi as qe,
+  yi as Je,
 } from "./chunk~1fa4b8f2ff.js";
 import {
-  _ as N,
-  i as qe,
-  p as Je,
-  s as Ye,
-  v as Xe,
+  _ as F,
+  i as Ye,
+  p as Xe,
+  s as Ze,
+  v as Qe,
 } from "./chunk~0a99e05c44.js";
 import {
-  Dt as Ze,
-  F as Qe,
-  J as $e,
-  K as et,
-  N as tt,
-  Nt as nt,
-  Ot as rt,
-  Y as it,
-  c as at,
-  l as ot,
-  q as st,
-  rr as ct,
-  rt as lt,
-  s as ut,
+  Dt as $e,
+  F as et,
+  J as tt,
+  K as nt,
+  N as rt,
+  Nt as it,
+  Ot as at,
+  Y as ot,
+  c as st,
+  l as ct,
+  q as lt,
+  rr as ut,
+  rt as dt,
+  s as ft,
 } from "./chunk~6b8ddcaac8.js";
-import { C as P, w as F } from "./chunk~44f252525d.js";
-import { n as dt, r as ft } from "./chunk~f8b6a4beb3.js";
-import { i as pt } from "./chunk~8fb30ea08b.js";
-import { t as I } from "./chunk~ede3e357a2.js";
-import { t as mt } from "./chunk~6257ebd2d4.js";
-import { q as ht } from "./chunk~a825a84845.js";
-import { i as gt } from "./chunk~7b4b9eb713.js";
-import { n as _t, r as vt } from "./chunk~43407e91ef.js";
-import { S as yt, T as L, x as bt } from "./chunk~96e60d7578.js";
-import { t as R } from "./chunk~25a6634263.js";
+import { C as I, w as L } from "./chunk~44f252525d.js";
+import { n as pt, r as mt } from "./chunk~f8b6a4beb3.js";
+import { i as ht } from "./chunk~8fb30ea08b.js";
+import { t as R } from "./chunk~ede3e357a2.js";
+import { t as gt } from "./chunk~6257ebd2d4.js";
+import { q as _t } from "./chunk~a825a84845.js";
+import { i as vt } from "./chunk~7b4b9eb713.js";
+import { n as yt, r as bt } from "./chunk~43407e91ef.js";
 import { t as xt } from "./chunk~fc8a9e4879.js";
 import { n as St } from "./chunk~9d71b14b50.js";
 import { n as Ct, r as z } from "./chunk~8681f5c764.js";
@@ -282,12 +282,12 @@ import {
   u as Yt,
 } from "./chunk~3f2c78281d.js";
 import {
-  S as Xt,
-  _ as Zt,
+  _ as Xt,
+  g as Zt,
   n as Qt,
   t as $t,
   u as en,
-  v as tn,
+  x as tn,
 } from "./chunk~2f8c67b4de.js";
 import { a as nn, n as rn } from "./chunk~0111fcd096.js";
 import { t as an } from "./chunk~4d16ce5d1a.js";
@@ -319,17 +319,17 @@ function kn(e, t) {
   return [`GetClanAnnouncementVoteForUser`, t, e];
 }
 function An(e, t, n, r) {
-  let i = pt(),
-    a = kn(e, _.accountid),
-    { data: o } = I({
+  let i = ht(),
+    a = kn(e, g.accountid),
+    { data: o } = R({
       queryKey: a,
       queryFn: async () => await n.GetMyEventVote(e),
       initialData: r?.initialVote,
-      enabled: !!e && !!_.accountid && (r?.bAsk ?? !0),
+      enabled: !!e && !!g.accountid && (r?.bAsk ?? !0),
       staleTime: 1 / 0,
       gcTime: 1 / 0,
     }),
-    { mutate: s } = mt({
+    { mutate: s } = gt({
       mutationFn: async (r) => {
         let i = await n.RateEvent(e, t, r);
         if (i != 1) throw Error(`RateClanAnnouncement failed with ${i}`);
@@ -347,13 +347,13 @@ function An(e, t, n, r) {
 var jn = `partnereventaction/myvote`,
   Mn = `partnereventaction/rateevent`;
 async function Nn(e) {
-  let t = u.STORE_BASE_URL + jn + `?gid=` + encodeURIComponent(e),
+  let t = c.STORE_BASE_URL + jn + `?gid=` + encodeURIComponent(e),
     n = await fetch(t, { credentials: `include` });
   if (!n.ok) throw Error(`${t} answered ${n.status}`);
   return (await n.json()).vote ?? null;
 }
 async function Pn(e, t, n) {
-  let r = u.STORE_BASE_URL + Mn,
+  let r = c.STORE_BASE_URL + Mn,
     i = await fetch(r, {
       method: `POST`,
       credentials: `include`,
@@ -367,8 +367,8 @@ async function Pn(e, t, n) {
   return (await i.json()).success ?? 2;
 }
 var Fn = { GetMyEventVote: Nn, RateEvent: Pn },
-  V = r(m(), 1),
-  H = s(),
+  V = d(n(), 1),
+  H = y(),
   In = V.lazy(() =>
     ye(
       () =>
@@ -380,7 +380,7 @@ var Fn = { GetMyEventVote: Nn, RateEvent: Pn },
         20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37,
         38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55,
         56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73,
-        74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90,
+        74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88,
       ]),
       import.meta.url,
     ),
@@ -397,17 +397,17 @@ function Ln(e) {
 }
 function Rn(e) {
   let { eventModel: t, emoticonStore: n } = e,
-    [r, i, a] = v(),
+    [r, i, a] = S(),
     o = Wt(t);
   return (0, H.jsxs)(H.Fragment, {
     children: [
-      (0, H.jsxs)(O, {
+      (0, H.jsxs)(M, {
         focusable: !0,
-        className: h($t, tn, pn),
+        className: p($t, Xt, pn),
         onActivate: i,
         children: [
           (0, H.jsx)(Ne, { className: gn }),
-          (0, H.jsx)(`span`, { className: vn, children: k(`#Button_Share`) }),
+          (0, H.jsx)(`span`, { className: vn, children: N(`#Button_Share`) }),
         ],
       }),
       (0, H.jsx)(Ln, {
@@ -420,7 +420,7 @@ function Rn(e) {
     ],
   });
 }
-var zn = r(wt()),
+var zn = d(wt()),
   Bn = `m6H2njbbWSs-`,
   Vn = `BgrsKgSro1E-`,
   Hn = `z0NFw8S8xoo-`,
@@ -435,11 +435,11 @@ function Gn(e) {
 }
 function Kn(e) {
   let { appid: t } = e,
-    { data: n } = Xe({ appid: t });
+    { data: n } = Qe({ appid: t });
   return !n || n.length == 0
     ? null
     : (0, H.jsx)(qn, {
-        strTitle: k(`#EventDisplay_SocialTitle`),
+        strTitle: N(`#EventDisplay_SocialTitle`),
         id: `` + t,
         rgSocialMedia: n,
       });
@@ -449,7 +449,7 @@ function qn(e) {
   return (0, H.jsxs)(H.Fragment, {
     children: [
       (0, H.jsx)(`div`, {
-        className: h(en, `EventEditorTextTitle`),
+        className: p(en, `EventEditorTextTitle`),
         children: t,
       }),
       (0, H.jsx)(Yn, { id: n, rgSocialMedia: r }),
@@ -459,9 +459,9 @@ function qn(e) {
 var Jn = [6, 23, 18, 8, 9, 19, 24];
 function Yn(e) {
   let { id: t, rgSocialMedia: n, className: r } = e,
-    i = u.EREALM === o.k_ESteamRealmChina;
+    i = c.EREALM === u.k_ESteamRealmChina;
   return (0, H.jsx)(`div`, {
-    className: h(Vn, r),
+    className: p(Vn, r),
     children: n
       .filter((e) => !i || Jn.includes(e.link_type || 0))
       .map((e) =>
@@ -483,8 +483,8 @@ function Xn(e) {
   let { social: t } = e;
   return t.url
     ? (0, H.jsx)(`a`, {
-        href: E(t.url, !0),
-        target: u.IN_CLIENT ? void 0 : `_blank`,
+        href: A(t.url, !0),
+        target: c.IN_CLIENT ? void 0 : `_blank`,
         rel: `noopener noreferrer`,
         children: (0, H.jsx)(Se, {
           toolTipContent: t.url,
@@ -512,29 +512,29 @@ function Qn(e) {
 }
 var $n = {
   1: ue,
-  2: Pe,
+  2: Fe,
   3: he,
-  4: Ge,
-  5: ze,
-  6: M,
-  18: M,
-  23: M,
+  4: qe,
+  5: Ve,
+  6: ze,
+  18: ze,
+  23: ze,
   7: le,
   8: Ce,
   9: ge,
   10: je,
-  11: Ve,
+  11: Ue,
   12: we,
-  13: He,
-  14: Ke,
+  13: We,
+  14: Je,
   15: Ae,
   16: Ee,
-  17: Ue,
+  17: Ge,
   19: Te,
-  20: Ie,
+  20: Le,
   21: Oe,
   22: xe,
-  24: Fe,
+  24: Ie,
 };
 function er(e) {
   let { linkType: t, ...n } = e,
@@ -544,16 +544,16 @@ function er(e) {
 var tr = class e extends xt {
     async DeleteOldAnnouncement(e, t) {
       let n = new URLSearchParams();
-      n.append(`sessionid`, i());
+      n.append(`sessionid`, l());
       let r =
-          d.COMMUNITY_BASE_URL +
+          _.COMMUNITY_BASE_URL +
           `/gid/` +
           e.ConvertTo64BitString() +
           `/announcements/ajaxdeleteannouncement/` +
           t,
-        a = await zn.default.post(r, n);
-      if (a.data.success != 1) throw a.data;
-      return (this.RemoveGIDFromList(e, $e + t), a.data);
+        i = await zn.default.post(r, n);
+      if (i.data.success != 1) throw i.data;
+      return (this.RemoveGIDFromList(e, tt + t), i.data);
     }
     static sm_Instance;
     static sm_SummaryInstance;
@@ -575,7 +575,7 @@ var tr = class e extends xt {
   rr = `YHODzfld870-`;
 function ir(e) {
   let { id: t, event: n, className: r, dateRangeLayout: i = `horizontal` } = e,
-    [a, o, s] = F(() => [
+    [a, o, s] = L(() => [
       n.GetStartTimeAndDateUnixSeconds(),
       n.GetEndTimeAndDateUnixSeconds(),
       n.type,
@@ -585,11 +585,11 @@ function ir(e) {
     i == `vertical` && (c.ShortDateRange = rr),
     (0, H.jsx)(`div`, {
       id: t,
-      className: h(nr, r),
+      className: p(nr, r),
       children: (0, H.jsx)(Ft, {
         startDateAndTime: a,
         endDateAndTime: o,
-        bHideEndTime: !it(s),
+        bHideEndTime: !ot(s),
         stylesmodule: c,
       }),
     })
@@ -613,8 +613,8 @@ function ar(e, t) {
   };
 }
 function or() {
-  let { useActiveCMInterface: e } = ft(),
-    t = dt(),
+  let { useActiveCMInterface: e } = mt(),
+    t = pt(),
     n = !!e;
   return V.useMemo(
     () =>
@@ -649,20 +649,20 @@ async function cr(e, t, n, r) {
       ).GetEResult()
     : 21;
 }
-function lr(e) {
-  if (typeof window > `u`) t(!1, `GetVoteFromPageConfig is browser only`);
+function lr(t) {
+  if (typeof window > `u`) v(!1, `GetVoteFromPageConfig is browser only`);
   else
     return (
       U ||
         ((U = new Map()),
-        a(`uservotes`, `application_config`)?.forEach((e) => {
+        e(`uservotes`, `application_config`)?.forEach((e) => {
           e.clanAnnouncementGID &&
             U.set(
               e.clanAnnouncementGID,
               e.voted_up ? `up` : e.voted_down ? `down` : null,
             );
         })),
-      e ? U.get(e) : void 0
+      t ? U.get(t) : void 0
     );
 }
 function ur(e) {
@@ -677,7 +677,7 @@ function ur(e) {
     repost: c,
     share: l,
   } = e;
-  return (0, H.jsxs)(O, {
+  return (0, H.jsxs)(M, {
     className: yn,
     "flow-children": `row`,
     focusable: !1,
@@ -690,26 +690,26 @@ function ur(e) {
             children: [
               (0, H.jsxs)(`div`, {
                 className: dn,
-                children: [(0, H.jsx)(se, { className: ln }), St(t)],
+                children: [(0, H.jsx)(D, { className: ln }), St(t)],
               }),
-              (0, H.jsxs)(O, {
+              (0, H.jsxs)(M, {
                 focusable: !0,
-                className: h($t, tn, pn, r == `up` ? mn : ``),
+                className: p($t, Xt, pn, r == `up` ? mn : ``),
                 onActivate: () => i(`up`),
                 children: [
-                  (0, H.jsx)(se, { className: r == `up` ? un : fn }),
+                  (0, H.jsx)(D, { className: r == `up` ? un : fn }),
                   (0, H.jsx)(`span`, {
                     className: vn,
-                    children: k(`#Button_RateUp`),
+                    children: N(`#Button_RateUp`),
                   }),
                 ],
               }),
-              (0, H.jsx)(O, {
+              (0, H.jsx)(M, {
                 focusable: !0,
-                className: h($t, tn, pn, r == `down` ? mn : ``),
+                className: p($t, Xt, pn, r == `down` ? mn : ``),
                 onActivate: () => i(`down`),
-                "aria-label": k(`#Button_RateDown`),
-                children: (0, H.jsx)(se, { className: r == `down` ? xn : cn }),
+                "aria-label": N(`#Button_RateDown`),
+                children: (0, H.jsx)(D, { className: r == `down` ? xn : cn }),
               }),
             ],
           }),
@@ -736,29 +736,29 @@ function dr(e) {
         children: [(0, H.jsx)(Me, {}), St(t)],
       }),
       n &&
-        (0, H.jsx)(S, {
-          href: D(n),
+        (0, H.jsx)(ae, {
+          href: j(n),
           children: (0, H.jsxs)(`div`, {
-            className: h(`yYL-OrX9PtQ-`, `DPUYf3XM-3s-`, `yGT3R-m6gZk-`),
+            className: p(`yYL-OrX9PtQ-`, `DPUYf3XM-3s-`, `yGT3R-m6gZk-`),
             children: [
               (0, H.jsx)(Me, {}),
               (0, H.jsx)(`span`, {
                 className: `x25qTcshK-4-`,
-                children: k(`#Button_Discuss`),
+                children: N(`#Button_Discuss`),
               }),
             ],
           }),
         }),
       !n &&
-        (0, H.jsxs)(O, {
+        (0, H.jsxs)(M, {
           focusable: !0,
           onActivate: r,
-          className: h(`yYL-OrX9PtQ-`, `DPUYf3XM-3s-`, `yGT3R-m6gZk-`),
+          className: p(`yYL-OrX9PtQ-`, `DPUYf3XM-3s-`, `yGT3R-m6gZk-`),
           children: [
             (0, H.jsx)(Me, {}),
             (0, H.jsx)(`span`, {
               className: `x25qTcshK-4-`,
-              children: k(`#Button_Discuss`),
+              children: N(`#Button_Discuss`),
             }),
           ],
         }),
@@ -766,18 +766,18 @@ function dr(e) {
   });
 }
 function fr() {
-  return e.logged_in
-    ? !e.is_limited || (A((0, H.jsx)(ot, {}), window), !1)
-    : (d.IN_CLIENT
+  return f.logged_in
+    ? !f.is_limited || (P((0, H.jsx)(ct, {}), window), !1)
+    : (_.IN_CLIENT
         ? console.log(
             `EventDiscussionWidget: In Client: Cannot use login widget. We expect to be already logged in.`,
           )
-        : A(
-            (0, H.jsx)(j, {
-              strTitle: k(`#EventDisplay_Share_NotLoggedIn`),
-              strDescription: k(`#EventDisplay_Share_NotLoggedIn_Description`),
-              strOKButtonText: k(`#MobileLogin_SignIn`),
-              onOK: () => rt(),
+        : P(
+            (0, H.jsx)(Pe, {
+              strTitle: N(`#EventDisplay_Share_NotLoggedIn`),
+              strDescription: N(`#EventDisplay_Share_NotLoggedIn_Description`),
+              strOKButtonText: N(`#MobileLogin_SignIn`),
+              onOK: () => at(),
             }),
             window,
           ),
@@ -785,37 +785,37 @@ function fr() {
 }
 function pr(e) {
   let { eventModel: t, emoticonStore: n } = e,
-    r = l(),
-    { myVote: i, Vote: a } = ar(t),
-    o = (e) => {
-      fr() && i !== void 0 && a(e);
+    r = x(),
+    { myVote: i, Vote: o } = ar(t),
+    s = (e) => {
+      fr() && i !== void 0 && o(e);
     },
-    [, s] = En(t.clanSteamID.GetAccountID()),
-    u = (e) => {
+    [, c] = En(t.clanSteamID.GetAccountID()),
+    l = (e) => {
       let t = te(e);
       t &&
-        A(
-          (0, H.jsx)(Be, {
-            strDescription: k(`#EventDisplay_Share_CommentMigrationInProcess`),
+        P(
+          (0, H.jsx)(He, {
+            strDescription: N(`#EventDisplay_Share_CommentMigrationInProcess`),
           }),
           t,
         );
     },
-    [d, p, m, h] = F(() => [
-      c(t.nVotesUp - t.nVotesDown, 0, 2 ** 53 - 1),
-      E(t.GetDiscussionURL(s?.vanity_url)),
+    [u, d, f, p] = L(() => [
+      b(t.nVotesUp - t.nVotesDown, 0, 2 ** 53 - 1),
+      A(t.GetDiscussionURL(c?.vanity_url)),
       t.BIsUnlistedEvent(),
       t.nCommentCount,
     ]),
-    g = f();
+    m = a();
   return (0, H.jsx)(ur, {
-    nVoteCount: d,
-    nCommentCount: h,
+    nVoteCount: u,
+    nCommentCount: p,
     myVote: i ?? void 0,
-    onVote: o,
-    strDiscussionURL: p,
-    onDiscussionUnavailable: u,
-    bShowDiscussion: !g && !m,
+    onVote: s,
+    strDiscussionURL: d,
+    onDiscussionUnavailable: l,
+    bShowDiscussion: !m && !f,
     share: !r && (0, H.jsx)(Rn, { eventModel: t, emoticonStore: n }),
   });
 }
@@ -856,17 +856,17 @@ Cr[2026] = {
 function wr(e) {
   return Cr[e];
 }
-var W = r(nn(), 1);
+var W = d(nn(), 1);
 ((0, W.default)(`2026-11-23T09:30:00-08:00`).unix(),
   (0, W.default)(`2026-11-30T10:00:00-08:00`).unix());
 function Tr() {
   return 2026;
 }
 function Er(e) {
-  return `${u.MEDIA_CDN_URL}store/promo/${e}`;
+  return `${c.MEDIA_CDN_URL}store/promo/${e}`;
 }
 function Dr(e = ``) {
-  return `${u.STORE_BASE_URL}steamawards/${e}`;
+  return `${c.STORE_BASE_URL}steamawards/${e}`;
 }
 function Or() {
   return {
@@ -883,7 +883,7 @@ function Or() {
   };
 }
 function kr() {
-  return `${u.STORE_BASE_URL}steamawards/ajaxgetwidgetstyle`;
+  return `${c.STORE_BASE_URL}steamawards/ajaxgetwidgetstyle`;
 }
 ((0, W.default)(`2026-12-17T09:30:00-08:00`).unix(),
   (0, W.default)(`2027-01-02T10:00:00-08:00`).unix());
@@ -925,14 +925,14 @@ function Fr(e) {
   return [`StoreSales.GetUserVotes`, e, G];
 }
 function Ir(e, t) {
-  let n = pt(),
-    r = Pr(_.accountid),
-    { data: i, isPending: a } = I({
+  let n = ht(),
+    r = Pr(g.accountid),
+    { data: i, isPending: a } = R({
       queryKey: r,
       queryFn: async () => await t.GetMySteamAwardNominations(),
-      enabled: !!_.accountid,
+      enabled: !!g.accountid,
     }),
-    { mutate: o } = mt({
+    { mutate: o } = gt({
       mutationFn: async (n) => {
         let r = await t.NominateForSteamAward(n, e);
         if (r != 1)
@@ -949,19 +949,19 @@ function Ir(e, t) {
     });
   return {
     unNominatedAppID: i?.find((t) => t.category_id == e)?.appid,
-    bAnswered: i != null || !_.accountid || !a,
+    bAnswered: i != null || !g.accountid || !a,
     Nominate: o,
   };
 }
 function Lr(e, t) {
-  let n = pt(),
-    r = Fr(_.accountid),
-    { data: i, isPending: a } = I({
+  let n = ht(),
+    r = Fr(g.accountid),
+    { data: i, isPending: a } = R({
       queryKey: r,
       queryFn: async () => await t.GetMySteamAwardVotes(),
-      enabled: !!_.accountid,
+      enabled: !!g.accountid,
     }),
-    { mutate: o } = mt({
+    { mutate: o } = gt({
       mutationFn: async (n) => {
         let r = await t.SetSteamAwardVote(n, e);
         if (r != 1) throw Error(`StoreSales.SetVote failed with ${r}`);
@@ -975,7 +975,7 @@ function Lr(e, t) {
     });
   return {
     unVotedAppID: i?.find((t) => t.voteid == e)?.appid,
-    bAnswered: i != null || !_.accountid || !a,
+    bAnswered: i != null || !g.accountid || !a,
     Vote: o,
   };
 }
@@ -1027,7 +1027,7 @@ function ci(e) {
     };
   return (0, H.jsxs)(`div`, {
     style: c,
-    className: h(Rr, Xt),
+    className: p(Rr, tn),
     children: [
       (0, H.jsxs)(`div`, {
         className: zr,
@@ -1062,12 +1062,12 @@ function li() {
     className: Rr,
     size: `medium`,
     position: `center`,
-    string: T.Localize(`#Loading`),
+    string: k.Localize(`#Loading`),
   });
 }
 function ui(e) {
-  let { elDialogElement: t, fnShowLogonDialog: n } = Qe(),
-    [r, i, a] = v();
+  let { elDialogElement: t, fnShowLogonDialog: n } = et(),
+    [r, i, a] = S();
   return {
     elDialogElement: (0, H.jsxs)(H.Fragment, {
       children: [
@@ -1079,26 +1079,26 @@ function ui(e) {
       ],
     }),
     BCanTakeAction: () =>
-      _.logged_in ? !_.is_limited || (i(), !1) : (n(), !1),
+      g.logged_in ? !g.is_limited || (i(), !1) : (n(), !1),
   };
 }
 function di(e) {
   let { bVote: t, closeModal: n } = e;
-  return (0, H.jsx)(j, {
-    strTitle: T.Localize(`#Informational_Message`),
+  return (0, H.jsx)(Pe, {
+    strTitle: k.Localize(`#Informational_Message`),
     onCancel: n,
     onOK: n,
     bAlertDialog: !0,
     children: (0, H.jsx)(`div`, {
-      children: T.LocalizeReact(
+      children: k.LocalizeReact(
         t
           ? `#SteamAward_Vote_LimitedAccount`
           : `#SteamAward_Nominate_LimitedAccount`,
         (0, H.jsx)(`a`, {
-          href: `${u.HELP_BASE_URL}wizard/HelpWithLimitedAccount`,
-          target: u.IN_CLIENT ? void 0 : `_blank`,
+          href: `${c.HELP_BASE_URL}wizard/HelpWithLimitedAccount`,
+          target: c.IN_CLIENT ? void 0 : `_blank`,
           rel: `noreferrer`,
-          children: T.Localize(`#User_LimitedAccount_UrlInfo`),
+          children: k.Localize(`#User_LimitedAccount_UrlInfo`),
         }),
       ),
     }),
@@ -1112,15 +1112,15 @@ function fi(e) {
       fnOnConfirm: i,
       closeModal: a,
     } = e,
-    { data: o } = N({ appid: n }),
-    { data: s } = N({ appid: r }),
-    { data: c } = Je({ appid: n }),
-    { data: l } = Je({ appid: r }),
-    u = c ? ct(c, `small_capsule`) : void 0,
-    d = l ? ct(l, `small_capsule`) : void 0;
-  return (0, H.jsx)(j, {
+    { data: o } = F({ appid: n }),
+    { data: s } = F({ appid: r }),
+    { data: c } = Xe({ appid: n }),
+    { data: l } = Xe({ appid: r }),
+    u = c ? ut(c, `small_capsule`) : void 0,
+    d = l ? ut(l, `small_capsule`) : void 0;
+  return (0, H.jsx)(Pe, {
     modalClassName: ni,
-    strTitle: T.Localize(
+    strTitle: k.Localize(
       t == `Vote`
         ? `#SteamAward_VoteConflictWarning_Title`
         : `#SteamAward_NominationConflictWarning_Title`,
@@ -1131,7 +1131,7 @@ function fi(e) {
     children: (0, H.jsxs)(`div`, {
       className: ri,
       children: [
-        T.LocalizeReact(
+        k.LocalizeReact(
           t == `Vote`
             ? `#SteamAward_VoteConflictWarning_Explanation`
             : `#SteamAward_NominationConflictWarning_Explanation`,
@@ -1150,7 +1150,7 @@ function fi(e) {
           : (0, H.jsx)(B, {
               size: `small`,
               position: `center`,
-              string: T.Localize(`#Loading`),
+              string: k.Localize(`#Loading`),
             }),
       ],
     }),
@@ -1159,87 +1159,87 @@ function fi(e) {
 function pi(e) {
   let { unAppID: t, widget: n, actions: r, bNominationsOpen: i } = e,
     a = n.rgCategories[0],
-    { data: o } = N({ appid: t }),
+    { data: o } = F({ appid: t }),
     { unNominatedAppID: s, bAnswered: c, Nominate: l } = Ir(a.eCategoryID, r),
     { elDialogElement: u, BCanTakeAction: d } = ui(!1),
     {
       strButtonBGColor: f,
-      strButtonTextColor: p,
-      rgCategoryBackgrounds: m,
+      strButtonTextColor: m,
+      rgCategoryBackgrounds: h,
       strFallbackCategoryBGColor: g,
       strCategoryTextColor: _,
     } = si(),
-    [ee, y, b] = v(),
-    x = m?.[a.internal_name] ?? g;
+    [v, y, b] = S(),
+    x = h?.[a.internal_name] ?? g;
   if (!n.bNominationsLive) return null;
   if (!c) return (0, H.jsx)(li, {});
-  let S = E(Dr(`nominations/`)),
-    C = s == t,
-    te = n.rgCategories.length == 1,
-    ne = i && !a.bLaborOfLove;
+  let C = A(Dr(`nominations/`)),
+    w = s == t,
+    ee = n.rgCategories.length == 1,
+    T = i && !a.bLaborOfLove;
   return (0, H.jsxs)(ci, {
-    strMainTitle: T.Localize(`#SteamAwards_EventMainTitle`),
+    strMainTitle: k.Localize(`#SteamAwards_EventMainTitle`),
     subtitle: (0, H.jsxs)(`div`, {
       className: Ur,
       children: [
         i
-          ? T.Localize(`#SteamAwards_EventCallToAction`)
-          : T.Localize(`#SteamAwards_EventVotingDateTeaser`, Tr()),
+          ? k.Localize(`#SteamAwards_EventCallToAction`)
+          : k.Localize(`#SteamAwards_EventVotingDateTeaser`, Tr()),
         i &&
           (0, H.jsxs)(`a`, {
-            href: S,
+            href: C,
             className: `OztIiH5vYRE-`,
             children: [
               `(`,
-              T.Localize(`#EventDisplay_CallToAction_LearnMore`),
+              k.Localize(`#EventDisplay_CallToAction_LearnMore`),
               `)`,
             ],
           }),
       ],
     }),
     headerText: i
-      ? te
-        ? T.Localize(`#SteamAwards_EventNominateGamePrompt_Long`, o?.name ?? ``)
+      ? ee
+        ? k.Localize(`#SteamAwards_EventNominateGamePrompt_Long`, o?.name ?? ``)
         : (0, H.jsx)(`a`, {
             className: Gr,
-            href: S,
-            children: T.Localize(
+            href: C,
+            children: k.Localize(
               `#SteamAwards_EventNominateGamePrompt_NoCategory`,
               o?.name ?? ``,
             ),
           })
-      : T.Localize(`#SteamAwards_Event_NominationsClosed`),
+      : k.Localize(`#SteamAwards_Event_NominationsClosed`),
     footer:
-      ne &&
+      T &&
       (0, H.jsx)(`a`, {
-        href: S,
-        children: T.Localize(`#SteamAwards_EventNominationAlternativeLinkText`),
+        href: C,
+        children: k.Localize(`#SteamAwards_EventNominationAlternativeLinkText`),
       }),
     children: [
-      !!(te && (i || C)) &&
+      !!(ee && (i || w)) &&
         (0, H.jsx)(`div`, {
           style: { background: x },
-          className: h(`eU1VNUlajE0-`, `eWqTMj--x0o-`),
+          className: p(`eU1VNUlajE0-`, `eWqTMj--x0o-`),
           children: (0, H.jsxs)(`div`, {
             className: `gO70X8GBo-E-`,
             children: [
               (0, H.jsx)(`div`, {
-                style: { background: f, color: p },
-                className: h(`SNoK7p5tEVU-`, C && `eIE9nuLmVLE-`),
+                style: { background: f, color: m },
+                className: p(`SNoK7p5tEVU-`, w && `eIE9nuLmVLE-`),
                 children: (0, H.jsx)(pe, {
                   controlled: !0,
-                  className: h(`_1IIojhfpy34-`, C && `eIE9nuLmVLE-`),
-                  checked: C,
+                  className: p(`_1IIojhfpy34-`, w && `eIE9nuLmVLE-`),
+                  checked: w,
                   onChange: (e) => {
                     e && d() && (s && s != t ? y() : l(t));
                   },
-                  disabled: C,
-                  color: p,
-                  highlightColor: p,
+                  disabled: w,
+                  color: m,
+                  highlightColor: m,
                   label: (0, H.jsx)(`div`, {
                     className: `bwYOMwZYlP0-`,
-                    children: T.Localize(
-                      C
+                    children: k.Localize(
+                      w
                         ? `#SteamAwards_NominateWidget_CTA_PastTense`
                         : `#SteamAwards_NominateWidget_CTA`,
                       a.strTitle,
@@ -1257,7 +1257,7 @@ function pi(e) {
         }),
       u,
       (0, H.jsx)(z, {
-        active: ee,
+        active: v,
         children: (0, H.jsx)(fi, {
           strLocTokenInfix: `Nomination`,
           unCurrentAppID: s,
@@ -1271,16 +1271,16 @@ function pi(e) {
 }
 function mi(e) {
   let { unAppID: t, widget: n, actions: r, bVotesOpen: i } = e,
-    { data: a } = N({ appid: t }),
-    o = E(Dr());
+    { data: a } = F({ appid: t }),
+    o = A(Dr());
   return (0, H.jsx)(ci, {
-    strMainTitle: T.Localize(`#SteamAwards_EventMainTitleCombined`),
+    strMainTitle: k.Localize(`#SteamAwards_EventMainTitleCombined`),
     headerText: i
-      ? T.Localize(`#SteamAwards_EventVoteForGamePrompt`, a?.name ?? ``)
+      ? k.Localize(`#SteamAwards_EventVoteForGamePrompt`, a?.name ?? ``)
       : (0, H.jsx)(`a`, {
           href: o,
           className: Gr,
-          children: T.Localize(`#SteamAwards_Event_VotesClosed`),
+          children: k.Localize(`#SteamAwards_Event_VotesClosed`),
         }),
     headerContent: (0, H.jsx)(`div`, {
       className: ti,
@@ -1294,7 +1294,7 @@ function mi(e) {
     }),
     footer: (0, H.jsx)(`a`, {
       href: o,
-      children: T.Localize(`#EventDisplay_CallToAction_LearnMore`),
+      children: k.Localize(`#EventDisplay_CallToAction_LearnMore`),
     }),
   });
 }
@@ -1303,7 +1303,7 @@ function hi(e) {
     { unVotedAppID: a, bAnswered: o, Vote: s } = Lr(n.eCategoryID, r),
     { elDialogElement: c, BCanTakeAction: l } = ui(!0),
     { strFallbackCategoryBGColor: u, rgCategoryBackgrounds: d } = si(),
-    [f, p, m] = v(),
+    [f, m, h] = S(),
     g = d?.[n.internal_name] ?? u,
     _ = a == t;
   return !i && !_
@@ -1315,24 +1315,24 @@ function hi(e) {
           (0, H.jsxs)(`div`, {
             className: Xr,
             children: [
-              (0, H.jsx)(`div`, { className: h(qr, Jr), children: n.strTitle }),
+              (0, H.jsx)(`div`, { className: p(qr, Jr), children: n.strTitle }),
               (0, H.jsx)(`div`, { className: Yr, children: n.strDescription }),
               _
                 ? (0, H.jsx)(`button`, {
                     className: $r,
                     children: (0, H.jsx)(`span`, {
                       className: Qr,
-                      children: T.Localize(`#SteamAward_VoteButton_VotedText`),
+                      children: k.Localize(`#SteamAward_VoteButton_VotedText`),
                     }),
                   })
                 : (0, H.jsx)(`button`, {
                     className: Zr,
                     onClick: () => {
-                      o && l() && (a && a != t ? p() : s(t));
+                      o && l() && (a && a != t ? m() : s(t));
                     },
                     children: (0, H.jsx)(`span`, {
                       className: Qr,
-                      children: T.Localize(`#SteamAward_VoteButton_PromptText`),
+                      children: k.Localize(`#SteamAward_VoteButton_PromptText`),
                     }),
                   }),
             ],
@@ -1345,14 +1345,14 @@ function hi(e) {
               unCurrentAppID: a,
               unNewAppID: t,
               fnOnConfirm: () => s(t),
-              closeModal: m,
+              closeModal: h,
             }),
           }),
         ],
       });
 }
 function gi(e) {
-  let t = dt();
+  let t = pt();
   return (0, V.useMemo)(
     () => ({
       GetMySteamAwardNominations: () => At(t),
@@ -1382,7 +1382,7 @@ function vi(e, t, n) {
     : { bLoading: !1 };
 }
 function yi(e) {
-  let { data: t, isPending: n } = I({
+  let { data: t, isPending: n } = R({
     queryKey: [`SteamAwards.WidgetStyle`],
     queryFn: async () => {
       let e = await fetch(kr(), { credentials: `omit` });
@@ -1400,11 +1400,11 @@ function bi(e, t) {
   return t ? { ...e, bNominationsLive: !0 } : e;
 }
 function xi(e) {
-  return !!e && u.EUNIVERSE == 1;
+  return !!e && c.EUNIVERSE == 1;
 }
 function Si(e) {
   let { event: t, previewMode: n } = e,
-    [r, i] = F(() => [t.GetSteamAwardCategory(), t.appid]),
+    [r, i] = L(() => [t.GetSteamAwardCategory(), t.appid]),
     a = Ar(t, jt()),
     { widgets: o, bLoading: s } = vi([r], _i, a),
     { widgetStyle: c, bLoading: l } = yi(!!o?.nomination),
@@ -1489,10 +1489,10 @@ function ra(e) {
       strExtraBannerGroupStyle: a,
       actions: o,
     } = e,
-    s = t !== st,
+    s = t !== lt,
     c = V.useMemo(() => (t ? { appid: t } : { creatorid: n }), [t, n]),
-    u = (0, H.jsx)(`img`, { className: Ii, src: r });
-  return l()
+    l = (0, H.jsx)(`img`, { className: Ii, src: r });
+  return x()
     ? null
     : (0, H.jsxs)(`div`, {
         className: Ai,
@@ -1502,28 +1502,28 @@ function ra(e) {
             style: { backgroundImage: `url(${r})` },
           }),
           (0, H.jsxs)(`div`, {
-            className: h(Oi, a),
+            className: p(Oi, a),
             children: [
               s
                 ? t
-                  ? (0, H.jsx)(nt, {
+                  ? (0, H.jsx)(it, {
                       id: c,
                       className: Fi,
                       hoverProps: {
                         direction: `overlay`,
                         style: { minWidth: `320px` },
                       },
-                      children: u,
+                      children: l,
                     })
-                  : (0, H.jsx)(an, { id: c, hoverClassName: Fi, children: u })
-                : (0, H.jsxs)(`div`, { className: Fi, children: [u, ` `] }),
+                  : (0, H.jsx)(an, { id: c, hoverClassName: Fi, children: l })
+                : (0, H.jsxs)(`div`, { className: Fi, children: [l, ` `] }),
               (0, H.jsxs)(`div`, {
                 className: Ni,
                 children: [
                   i,
                   (0, H.jsx)(`div`, {
                     className: Pi,
-                    children: k(`#EventDisplay_NewsHubSubtitle`),
+                    children: N(`#EventDisplay_NewsHubSubtitle`),
                   }),
                 ],
               }),
@@ -1550,17 +1550,17 @@ function ia(e, t) {
                 strCapsuleUrl: t.GetAssets()?.GetHeaderURL(),
                 strGroupTitle: t.GetName(),
                 strStoreURL:
-                  (d.IN_CLIENT ? `steam://openurl/` : ``) + t.GetStorePageURL(),
+                  (_.IN_CLIENT ? `steam://openurl/` : ``) + t.GetStorePageURL(),
                 strCommunityURL:
-                  (d.IN_CLIENT ? `steam://openurl/` : ``) +
+                  (_.IN_CLIENT ? `steam://openurl/` : ``) +
                   t.GetCommunityPageURL(),
                 strForumURL:
-                  (d.IN_CLIENT ? `steam://openurl/` : ``) +
+                  (_.IN_CLIENT ? `steam://openurl/` : ``) +
                   t.GetCommunityDiscussionForumsURL(),
               });
           });
       else if (t) {
-        let e = R.InitFromClanID(t, d.EUNIVERSE);
+        let e = E.InitFromClanID(t, _.EUNIVERSE);
         Dn.LoadClanInfoForClanSteamID(e).then((n) => {
           n &&
             !i?.token?.reason &&
@@ -1568,14 +1568,14 @@ function ia(e, t) {
               strCapsuleUrl: n.avatar_full_url,
               strGroupTitle: n.group_name,
               strStoreURL:
-                (d.IN_CLIENT ? `steam://openurl/` : ``) +
-                d.STORE_BASE_URL +
+                (_.IN_CLIENT ? `steam://openurl/` : ``) +
+                _.STORE_BASE_URL +
                 `curator/` +
                 t +
                 `/`,
               strCommunityURL:
-                (d.IN_CLIENT ? `steam://openurl/` : ``) +
-                d.COMMUNITY_BASE_URL +
+                (_.IN_CLIENT ? `steam://openurl/` : ``) +
+                _.COMMUNITY_BASE_URL +
                 `gid/` +
                 e.ConvertTo64BitString(),
               strExtraBannerGroupStyle: Mi,
@@ -1588,44 +1588,44 @@ function ia(e, t) {
 }
 function aa(e) {
   let { appId: t, clanId: n, bShowRSSFeed: r } = e,
-    { strStoreURL: i, strCommunityURL: a, strForumURL: o } = ia(t, n),
-    s = f(),
-    c =
-      d.STORE_BASE_URL +
+    { strStoreURL: i, strCommunityURL: o, strForumURL: s } = ia(t, n),
+    c = a(),
+    l =
+      _.STORE_BASE_URL +
       `feeds/` +
       Kt() +
       (t ? `/app/` + t : `/group/` + n) +
       `/?cc=` +
-      d.COUNTRY +
+      _.COUNTRY +
       `&l=` +
-      d.LANGUAGE,
-    { data: l } = Vt(n),
-    u = !!(l?.can_edit || l?.support_user),
-    p = tt.Get().BOwnsApp(t),
-    m = (0, V.useMemo)(() => {
+      _.LANGUAGE,
+    { data: u } = Vt(n),
+    d = !!(u?.can_edit || u?.support_user),
+    f = rt.Get().BOwnsApp(t),
+    p = (0, V.useMemo)(() => {
       let e = [];
       return (
-        d.IN_CLIENT &&
-          p &&
+        _.IN_CLIENT &&
+          f &&
           e.push({
-            label: k(`#EventDisplay_ViewInLibrary_ExtraShort`),
+            label: N(`#EventDisplay_ViewInLibrary_ExtraShort`),
             data: `steam://nav/games/details/` + t,
           }),
         i &&
           e.push({
-            label: k(`#EventDisplay_ViewStorePage_ExtraShort`),
-            data: D(i),
+            label: N(`#EventDisplay_ViewStorePage_ExtraShort`),
+            data: j(i),
           }),
-        s ||
-          (a &&
+        c ||
+          (o &&
             e.push({
-              label: k(`#EventDisplay_ViewCommunityPage_ExtraShort`),
-              data: D(a),
+              label: N(`#EventDisplay_ViewCommunityPage_ExtraShort`),
+              data: j(o),
             }),
-          o &&
+          s &&
             e.push({
-              label: k(`#EventDisplay_ViewForum_ExtraShort`),
-              data: D(o),
+              label: N(`#EventDisplay_ViewForum_ExtraShort`),
+              data: j(s),
             }),
           r &&
             e.push({
@@ -1633,33 +1633,33 @@ function aa(e) {
                 className: Ui,
                 children: [
                   (0, H.jsx)(De, {}),
-                  k(`#EventDisplay_RSSFeed_ExtraShort`),
+                  N(`#EventDisplay_RSSFeed_ExtraShort`),
                 ],
               }),
-              data: c,
+              data: l,
             })),
-        u &&
+        d &&
           e.push({
-            label: k(`#EventDisplay_Admin_ExtraShort`),
-            data: Ut(t, R.InitFromClanID(n, d.EUNIVERSE), `admin`),
+            label: N(`#EventDisplay_Admin_ExtraShort`),
+            data: Ut(t, E.InitFromClanID(n, _.EUNIVERSE), `admin`),
           }),
         e
       );
-    }, [p, i, s, u, a, o, r, c, t, n]);
+    }, [f, i, c, d, o, s, r, l, t, n]);
   return (0, H.jsx)(de, {
-    strDefaultLabel: k(`#EventDisplay_LinksDropDown_ExtraShort`),
+    strDefaultLabel: N(`#EventDisplay_LinksDropDown_ExtraShort`),
     strClassName: zi,
     strDropDownButtonClassName: Bi,
     strDropDownMenuCtnClass: Hi,
     contextMenuPositionOptions: { bMatchWidth: !1 },
     arrowClassName: Vi,
-    rgOptions: m,
+    rgOptions: p,
     onChange: (e, t, n) => {
       n && _e(n, e.data);
     },
   });
 }
-var oa = P((e) => {
+var oa = I((e) => {
   let { appId: t, clanId: n } = e,
     {
       strCapsuleUrl: r,
@@ -1667,8 +1667,8 @@ var oa = P((e) => {
       strExtraBannerGroupStyle: a,
     } = ia(t, n),
     o = (0, V.useMemo)(() => (t ? { appid: t } : { creatorid: n }), [t, n]),
-    { data: s } = N(o),
-    c = tt.Get().BOwnsApp(t);
+    { data: s } = F(o),
+    c = rt.Get().BOwnsApp(t);
   return (0, H.jsx)(ra, {
     appId: t,
     clanId: n,
@@ -1684,14 +1684,14 @@ var oa = P((e) => {
               appid: t,
               bIsFree: !!s?.is_free,
               bIsComingSoon: !!s?.is_coming_soon,
-              className: h(void 0, `mJ5CX9X1A8E-`),
+              className: p(void 0, `mJ5CX9X1A8E-`),
             }),
           }),
         (0, H.jsx)(`div`, {
           className: Ri,
           children: t
-            ? (0, H.jsx)(ut, { appid: t, className: Li })
-            : (0, H.jsx)(at, { clanAccountID: n, className: Li }),
+            ? (0, H.jsx)(ft, { appid: t, className: Li })
+            : (0, H.jsx)(st, { clanAccountID: n, className: Li }),
         }),
         (0, H.jsx)(aa, { ...e }),
       ],
@@ -1700,17 +1700,17 @@ var oa = P((e) => {
 });
 function sa(e) {
   return (0, H.jsx)(`div`, {
-    className: h(Ti, `AppPartnerEventsBanner`),
+    className: p(Ti, `AppPartnerEventsBanner`),
     children: (0, H.jsx)(oa, { ...e }),
   });
 }
 var ca = `WbZZkptWLHg-`;
 function la(e) {
   let { event: t } = e,
-    n = F(() => t.jsondata?.referenced_appids || []),
-    r = qe(),
-    i = ae({
-      queries: n.map((e) => Ye(r, { appid: e })),
+    n = L(() => t.jsondata?.referenced_appids || []),
+    r = Ye(),
+    i = oe({
+      queries: n.map((e) => Ze(r, { appid: e })),
       combine: (e) => ({
         bLoaded: e.every((e) => !e.isPending),
         data: e.map((e) => e.data),
@@ -1719,9 +1719,9 @@ function la(e) {
   if (!n.length || !i.bLoaded) return null;
   let a = i.data
       .flatMap((e) =>
-        e?.store_url_path && e?.name ? [`[url="${Ze(e)}"]${e.name}[/url]`] : [],
+        e?.store_url_path && e?.name ? [`[url="${$e(e)}"]${e.name}[/url]`] : [],
       )
-      .join(k(`#EventDisplay_ReferencedApps_Joiner`)),
+      .join(N(`#EventDisplay_ReferencedApps_Joiner`)),
     o = ke(`#EventDisplay_ReferencedApps`, n.length, a);
   return (0, H.jsx)(`div`, {
     className: ca,
@@ -1730,8 +1730,8 @@ function la(e) {
 }
 function ua(e) {
   let { children: t } = e;
-  return l() && !d.IN_STEAMUI
-    ? (0, H.jsx)(Re, { className: Zt, children: t })
+  return x() && !_.IN_STEAMUI
+    ? (0, H.jsx)(Be, { className: Zt, children: t })
     : (0, H.jsx)(H.Fragment, { children: t });
 }
 var da = 56,
@@ -1740,12 +1740,12 @@ var da = 56,
     ye(
       () => import(`./chunk~404eafa76f.js`),
       __vite__mapDeps([
-        91, 1, 3, 2, 4, 5, 6, 7, 14, 15, 10, 11, 16, 8, 9, 12, 13, 17, 18, 19,
+        89, 1, 2, 3, 4, 5, 12, 13, 8, 9, 14, 6, 7, 10, 11, 15, 16, 17, 18, 19,
         20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37,
-        38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 92, 58, 59, 60,
-        61, 93, 94, 95, 77, 53, 73, 67, 81, 82, 96, 97, 98, 99, 100, 101, 102,
-        103, 104, 62, 105, 106, 107, 108, 109, 110, 111, 112, 113, 54, 63, 64,
-        65, 55, 66, 68, 114, 115, 116, 85, 86, 74, 87, 117, 118,
+        38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 90, 56, 57, 58, 59, 91,
+        92, 93, 75, 51, 71, 65, 79, 80, 94, 95, 96, 97, 98, 99, 100, 101, 102,
+        60, 103, 104, 105, 106, 107, 108, 109, 110, 111, 52, 61, 62, 63, 53, 64,
+        66, 112, 113, 114, 83, 84, 72, 85, 115, 116,
       ]),
       import.meta.url,
     ),
@@ -1759,7 +1759,7 @@ function ma(e) {
       ? (a = t?.GetAssets()?.GetCommunityIconURL() || ``)
       : e.clanID && (a = i?.avatar_full_url ?? ``),
     (0, H.jsx)(`div`, {
-      className: h(Xi, Yi, Zi),
+      className: p(Xi, Yi, Zi),
       onClick: e.onAppIconClick,
       children: !!a && (0, H.jsx)(`img`, { src: a, alt: `` }),
     })
@@ -1896,15 +1896,15 @@ var K = class extends V.Component {
   SuppressUnwantedScrollEventsBecauseSafariIsDumb(e, t) {
     let n = this.m_refScroll.current;
     if (!n) return;
-    let r = C(e.target) && x(n, e.target),
+    let r = ne(e.target) && T(n, e.target),
       i = t < 0 && n.scrollTop < 1,
       a = n.scrollHeight - n.scrollTop <= n.clientHeight;
     (!r || i || (t > 0 && a)) && e.cancelable && e.preventDefault();
   }
   SetGlobalHeaderHidden(e) {
-    let n = document.getElementsByClassName(`responsive_header`);
-    (t(n.length <= 1, `Must have at most one responsive_header`),
-      n.length >= 1 && (n[0].style.display = e ? `none` : ``));
+    let t = document.getElementsByClassName(`responsive_header`);
+    (v(t.length <= 1, `Must have at most one responsive_header`),
+      t.length >= 1 && (t[0].style.display = e ? `none` : ``));
   }
   SetFooterPinnedToBottom(e) {
     let t = document.getElementById(`footer`);
@@ -1912,7 +1912,7 @@ var K = class extends V.Component {
   }
   componentDidMount() {
     let e = this.m_refScroll.current;
-    e && !x(e, e.ownerDocument.activeElement) && e.focus();
+    e && !T(e, e.ownerDocument.activeElement) && e.focus();
     let t = this.m_refPage.current;
     (t &&
       (t.addEventListener(`touchstart`, this.OnTouchStart),
@@ -1925,7 +1925,7 @@ var K = class extends V.Component {
     if (n === null) return;
     let r = this.m_refScroll.current;
     if (!r) return;
-    x(r, r.ownerDocument.activeElement) || r.focus();
+    T(r, r.ownerDocument.activeElement) || r.focus();
     let i = this.m_refScrollAnchor.current
       ? this.m_refScrollAnchor.current.GetDOM()
       : null;
@@ -1973,30 +1973,30 @@ var K = class extends V.Component {
     }
     return (
       (this.m_nCurrentRenderCount = i.length),
-      (0, H.jsxs)(O, {
+      (0, H.jsxs)(M, {
         onCancelButton: this.props.closeModal,
         className: wi,
         ref: this.m_refPage,
         children: [
           this.props.showAppHeader &&
             (0, H.jsx)(sa, { appId: a ?? 0, clanId: o ?? 0 }),
-          (0, H.jsx)(O, {
-            className: h(Di, void 0),
+          (0, H.jsx)(M, {
+            className: p(Di, void 0),
             ref: this.m_refScroll,
             onScroll: this.OnScroll,
             onClick: this.OnBackgroundClick,
             tabIndex: -1,
             onKeyDown: this.OnKeyDown,
-            scrollIntoViewType: b.NoTransformSparseContent,
+            scrollIntoViewType: w.NoTransformSparseContent,
             children: n
               ? (0, H.jsx)(`div`, {
                   className: ki,
-                  children: k(`#EventDisplay_NoEventsToSee`),
+                  children: N(`#EventDisplay_NoEventsToSee`),
                 })
               : (0, H.jsxs)(H.Fragment, {
                   children: [
                     (0, H.jsx)(`div`, {
-                      className: h(
+                      className: p(
                         Ei,
                         !this.props.onAppIconClick && `R-q7sW-Xkg4-`,
                         t && `LIm3FCjFgqo-`,
@@ -2008,13 +2008,13 @@ var K = class extends V.Component {
                           children: [
                             !!this.props.closeModal &&
                               (0, H.jsx)(`div`, {
-                                className: h(`TlGGn2-aFiY-`, `ibKXDplBVRg-`),
+                                className: p(`TlGGn2-aFiY-`, `ibKXDplBVRg-`),
                                 onClick: this.Close,
-                                children: (0, H.jsx)(oe, {}),
+                                children: (0, H.jsx)(se, {}),
                               }),
                             !t &&
                               (0, H.jsx)(`div`, {
-                                className: h(
+                                className: p(
                                   `QHtC9T0nSOI-`,
                                   `yPve79a1Qm0-`,
                                   `ibKXDplBVRg-`,
@@ -2024,7 +2024,7 @@ var K = class extends V.Component {
                               }),
                             !t &&
                               (0, H.jsx)(`div`, {
-                                className: h(
+                                className: p(
                                   `QHtC9T0nSOI-`,
                                   `_4Lwn5F4-kiE-`,
                                   `ibKXDplBVRg-`,
@@ -2049,7 +2049,7 @@ var K = class extends V.Component {
                       }),
                     (0, H.jsx)(`div`, {
                       ref: this.m_refContent,
-                      className: h(
+                      className: p(
                         Wi,
                         !this.props.onAppIconClick && `R-q7sW-Xkg4-`,
                       ),
@@ -2068,18 +2068,18 @@ var K = class extends V.Component {
     );
   }
 };
-(p([y], K.prototype, `ScrollToNextEvent`, null),
-  p([y], K.prototype, `ScrollToPrevEvent`, null),
-  p([y], K.prototype, `OnScrollComplete`, null),
-  p([y], K.prototype, `Close`, null),
-  p([y], K.prototype, `OnBackgroundClick`, null),
-  p([y], K.prototype, `OnKeyDown`, null),
-  p([y], K.prototype, `OnScroll`, null),
-  p([y], K.prototype, `OnTouchStart`, null),
-  p([y], K.prototype, `OnTouchMove`, null),
-  p([y], K.prototype, `OnWheel`, null),
-  (K = p([P], K)));
-var ha = P((e) => {
+(t([C], K.prototype, `ScrollToNextEvent`, null),
+  t([C], K.prototype, `ScrollToPrevEvent`, null),
+  t([C], K.prototype, `OnScrollComplete`, null),
+  t([C], K.prototype, `Close`, null),
+  t([C], K.prototype, `OnBackgroundClick`, null),
+  t([C], K.prototype, `OnKeyDown`, null),
+  t([C], K.prototype, `OnScroll`, null),
+  t([C], K.prototype, `OnTouchStart`, null),
+  t([C], K.prototype, `OnTouchMove`, null),
+  t([C], K.prototype, `OnWheel`, null),
+  (K = t([I], K)));
+var ha = I((e) => {
     let t = e.loader.GetNewerState(),
       n = e.loader.GetOlderState();
     return t == 2 && n == 2
@@ -2089,15 +2089,15 @@ var ha = P((e) => {
             className: Qi,
             children: (0, H.jsx)(B, {
               position: `center`,
-              string: k(`#Loading`),
+              string: N(`#Loading`),
             }),
           })
         : null;
   }),
   ga = V.forwardRef(function (e, t) {
-    let n = l(),
+    let n = x(),
       [r, i] = Cn(e.event.appid, { include_assets: !0 }),
-      a = ht(e.event.appid),
+      a = _t(e.event.appid),
       o = sn();
     return (0, H.jsx)(q, {
       ref: t,
@@ -2110,7 +2110,7 @@ var ha = P((e) => {
   }),
   q = class extends V.Component {
     m_refContent = V.createRef();
-    m_sendReadInfo = new ne();
+    m_sendReadInfo = new re();
     m_bSentRead = !1;
     OnEnterVisible() {
       this.m_bSentRead ||
@@ -2139,27 +2139,27 @@ var ha = P((e) => {
           bShouldMaskImages: c,
           storeItem: l,
         } = this.props,
-        u = t || ee(d.LANGUAGE),
-        f = e.GetDescriptionWithFallback(u) || ``,
-        p = o,
+        u = t || h(_.LANGUAGE),
+        d = e.GetDescriptionWithFallback(u) || ``,
+        f = o,
         m = e.GetCategoryAsString(),
         g = e.type,
-        _ = ``;
+        v = ``;
       e.appid
-        ? (_ = l?.GetName() || ``)
+        ? (v = l?.GetName() || ``)
         : e.clanSteamID &&
-          (_ =
+          (v =
             Dn.GetClanInfoByClanAccountID(e.clanSteamID.GetAccountID())
               ?.group_name ?? ``);
-      let v = rn.GetTimeNowWithOverride(),
-        y = g !== 28 && v < e.GetStartTimeAndDateUnixSeconds() && !s,
-        b = null;
+      let y = rn.GetTimeNowWithOverride(),
+        b = g !== 28 && y < e.GetStartTimeAndDateUnixSeconds() && !s,
+        x = null;
       return (
-        e.jsondata.bSaleEnabled && e.jsondata.sale_vanity_id && (b = gt(e)),
+        e.jsondata.bSaleEnabled && e.jsondata.sale_vanity_id && (x = vt(e)),
         (0, H.jsx)(ua, {
           children: (0, H.jsxs)(`div`, {
             ref: this.m_refContent,
-            className: h(i, Gi, mr, p == `editor` ? hr : ``),
+            className: p(i, Gi, mr, f == `editor` ? hr : ``),
             children: [
               (0, H.jsx)(_a, { ...this.props, eLanguage: u }),
               (0, H.jsx)(`div`, {
@@ -2169,7 +2169,7 @@ var ha = P((e) => {
                   children: [
                     this.props.headerElement,
                     (0, H.jsxs)(`div`, {
-                      className: h($i, y && `EL3MaVqCn0g-`),
+                      className: p($i, b && `EL3MaVqCn0g-`),
                       children: [
                         (0, H.jsxs)(`div`, {
                           className: ea,
@@ -2179,15 +2179,15 @@ var ha = P((e) => {
                               className: na,
                               children: [
                                 ` `,
-                                k(`#EventDisplay_PostedBy`),
-                                _,
+                                N(`#EventDisplay_PostedBy`),
+                                v,
                                 ` `,
                               ],
                             }),
                             (0, H.jsx)(ir, { event: e, className: vr }),
                           ],
                         }),
-                        y &&
+                        b &&
                           !s &&
                           (0, H.jsx)(`div`, {
                             className: `Q4ZSdOUuSKg-`,
@@ -2220,7 +2220,7 @@ var ha = P((e) => {
                         }),
                     e.BHasSubTitle(u) &&
                       (0, H.jsx)(`div`, {
-                        className: h(`ay-K0NBOIuc-`, `ID9Ds4YdxDc-`),
+                        className: p(`ay-K0NBOIuc-`, `ID9Ds4YdxDc-`),
                         children: e.GetSubTitle(u),
                       }),
                     (0, H.jsx)(`div`, { className: _r }),
@@ -2250,24 +2250,24 @@ var ha = P((e) => {
                 className: Sr,
                 children: [
                   (0, H.jsxs)(`div`, {
-                    className: h(yr, Ki, c && `Vye1545x6hY-`),
-                    onContextMenu: d.IN_CLIENT ? fe : void 0,
+                    className: p(yr, Ki, c && `Vye1545x6hY-`),
+                    onContextMenu: _.IN_CLIENT ? fe : void 0,
                     children: [
-                      (0, H.jsx)(Nt, { text: f, event: e }),
+                      (0, H.jsx)(Nt, { text: d, event: e }),
                       (0, H.jsx)(`span`, { className: Qt }),
                     ],
                   }),
                   (0, H.jsx)(la, { event: this.props.event }),
                   !!e.jsondata.read_more_link &&
                     (0, H.jsx)(`div`, {
-                      className: h(`Hr-OMRnVpqk-`),
-                      children: (0, H.jsx)(We, {
-                        className: h(`yYL-OrX9PtQ-`),
+                      className: p(`Hr-OMRnVpqk-`),
+                      children: (0, H.jsx)(Ke, {
+                        className: p(`yYL-OrX9PtQ-`),
                         href: e.jsondata.read_more_link,
-                        children: k(`#EventEmail_Button_ClickForMoreDetails`),
+                        children: N(`#EventEmail_Button_ClickForMoreDetails`),
                       }),
                     }),
-                  b && (0, H.jsx)(wn, { event: e, language: u, strSaleURL: b }),
+                  x && (0, H.jsx)(wn, { event: e, language: u, strSaleURL: x }),
                   !!e.appid && (0, H.jsx)(Gn, { appid: e.appid }),
                 ],
               }),
@@ -2278,9 +2278,9 @@ var ha = P((e) => {
       );
     }
   };
-(p([y], q.prototype, `OnEnterVisible`, null),
-  p([y], q.prototype, `OnLeaveVisible`, null),
-  (q = p([P], q)));
+(t([C], q.prototype, `OnEnterVisible`, null),
+  t([C], q.prototype, `OnLeaveVisible`, null),
+  (q = t([I], q)));
 function _a(e) {
   let {
       event: t,
@@ -2291,7 +2291,7 @@ function _a(e) {
     } = e,
     o = t.BImageNeedScreenshotFallback(`background`, i),
     s = t.type,
-    c = Gt(t, `background`, i, lt.background_main, !o);
+    c = Gt(t, `background`, i, dt.background_main, !o);
   return (
     n && c && (c = n(c)),
     (0, H.jsxs)(H.Fragment, {
@@ -2300,7 +2300,7 @@ function _a(e) {
           !o &&
           c &&
           (0, H.jsx)(kt, {
-            className: h(`b5t8fHKcG3c-`, a && `Vye1545x6hY-`),
+            className: p(`b5t8fHKcG3c-`, a && `Vye1545x6hY-`),
             rgSources: c,
             onIncrementalError: (e, t, n) => r && r(t),
           }),
@@ -2318,14 +2318,14 @@ function _a(e) {
 var J = class {
   k_nMaxPerDirection = 3;
   m_nAppID = 0;
-  m_clanSteamID = new R();
+  m_clanSteamID = new E();
   m_partnerEventStore;
   m_additionalParams;
   m_rgEvents = [];
   m_eOlderDirection = 1;
   m_eNewerDirection = 1;
   constructor(e) {
-    (bt(this), (this.m_partnerEventStore = e));
+    (s(this), (this.m_partnerEventStore = e));
   }
   GetEvents() {
     return this.m_rgEvents;
@@ -2359,7 +2359,7 @@ var J = class {
         this.m_additionalParams,
       );
     } catch {}
-    L(() => {
+    i(() => {
       if (!r || r.length == 0) {
         ((this.m_eOlderDirection = 3), (this.m_eNewerDirection = 3));
         return;
@@ -2387,7 +2387,7 @@ var J = class {
         this.m_additionalParams,
       );
     } catch {}
-    L(() => {
+    i(() => {
       if (!t) {
         this.m_eOlderDirection = 1;
         return;
@@ -2417,7 +2417,7 @@ var J = class {
         this.m_additionalParams,
       );
     } catch {}
-    L(() => {
+    i(() => {
       if (!t) {
         this.m_eNewerDirection = 1;
         return;
@@ -2433,9 +2433,9 @@ var J = class {
     });
   }
 };
-(p([yt.shallow], J.prototype, `m_rgEvents`, void 0),
-  p([yt], J.prototype, `m_eOlderDirection`, void 0),
-  p([yt], J.prototype, `m_eNewerDirection`, void 0));
+(t([r.shallow], J.prototype, `m_rgEvents`, void 0),
+  t([r], J.prototype, `m_eOlderDirection`, void 0),
+  t([r], J.prototype, `m_eNewerDirection`, void 0));
 var va = `rde3mdS-0gs-`,
   Y = class extends V.Component {
     m_refFocus = V.createRef();
@@ -2461,7 +2461,7 @@ var va = `rde3mdS-0gs-`,
         ref: this.m_refFocus,
         className: va,
         onClick: this.OnBackgroundClick,
-        children: (0, H.jsx)(_t, {
+        children: (0, H.jsx)(yt, {
           children: (r) =>
             (0, H.jsx)(
               ga,
@@ -2479,9 +2479,9 @@ var va = `rde3mdS-0gs-`,
       });
     }
   };
-(p([y], Y.prototype, `escFunction`, null),
-  p([y], Y.prototype, `OnBackgroundClick`, null),
-  (Y = p([P], Y)));
+(t([C], Y.prototype, `escFunction`, null),
+  t([C], Y.prototype, `OnBackgroundClick`, null),
+  (Y = t([I], Y)));
 var ya = `CTh2D28nj8Q-`,
   ba = `_6Et65dUyXmI-`,
   xa = `TBpCjwaivo4-`,
@@ -2503,46 +2503,46 @@ var ya = `CTh2D28nj8Q-`,
   Ia = `uM-vzMkUMTY-`,
   La = `zwvQr7NqKZg-`;
 function Z(e, t, n) {
-  let r = e && e.length > n ? [...e] : ie(e || [], n + 1, ``);
+  let r = e && e.length > n ? [...e] : ee(e || [], n + 1, ``);
   return ((r[n] = t), r);
 }
 function Q(e, t) {
   return (e && e.length > t && e[t]) || ``;
 }
 function Ra(e, t) {
-  let r = !1,
-    i = !1;
-  for (let a = 0; a < 32; a++) {
-    let o = Q(e, a).trim(),
-      s = Q(t, a).trim();
-    if (!o && !s) continue;
-    let c = k(`#Language_` + n(a));
-    if (((r = !0), !o)) return k(`#BuildNotes_Error_MissingTitle`, c);
-    if (!s) return k(`#BuildNotes_Error_MissingDescription`, c);
-    if (o.length > 80) return k(`#BuildNotes_Error_TitleTooLong`, c);
-    if (s.length > 32768) return k(`#BuildNotes_Error_DescriptionTooLong`, c);
-    a === 0 && (i = !0);
+  let n = !1,
+    r = !1;
+  for (let i = 0; i < 32; i++) {
+    let a = Q(e, i).trim(),
+      o = Q(t, i).trim();
+    if (!a && !o) continue;
+    let s = N(`#Language_` + m(i));
+    if (((n = !0), !a)) return N(`#BuildNotes_Error_MissingTitle`, s);
+    if (!o) return N(`#BuildNotes_Error_MissingDescription`, s);
+    if (a.length > 80) return N(`#BuildNotes_Error_TitleTooLong`, s);
+    if (o.length > 32768) return N(`#BuildNotes_Error_DescriptionTooLong`, s);
+    i === 0 && (r = !0);
   }
-  return r
-    ? i
+  return n
+    ? r
       ? null
-      : k(`#BuildNotes_Error_NoEnglishProvided`)
-    : k(`#BuildNotes_Error_NoLanguagesProvided`);
+      : N(`#BuildNotes_Error_NoEnglishProvided`)
+    : N(`#BuildNotes_Error_NoLanguagesProvided`);
 }
 async function za(e, t, n) {
   if (Ra(t, n)) return null;
   let r = !!Q(t, 29).trim(),
-    a = new FormData();
-  (a.append(`sessionid`, i()),
-    a.append(`appid`, `` + e),
-    a.append(`post_steam_china`, `` + r),
-    a.append(`titles`, JSON.stringify(t)),
-    a.append(`descriptions`, JSON.stringify(n)),
-    a.append(`build_id`, `` + $.Get().GetPostedBuildVersion()),
-    a.append(`build_branch`, $.Get().GetBuildBranch()));
-  let o = d.PARTNER_BASE_URL + `partnerevents/ajaxpublishpatchnotes`;
+    i = new FormData();
+  (i.append(`sessionid`, l()),
+    i.append(`appid`, `` + e),
+    i.append(`post_steam_china`, `` + r),
+    i.append(`titles`, JSON.stringify(t)),
+    i.append(`descriptions`, JSON.stringify(n)),
+    i.append(`build_id`, `` + $.Get().GetPostedBuildVersion()),
+    i.append(`build_branch`, $.Get().GetBuildBranch()));
+  let a = _.PARTNER_BASE_URL + `partnerevents/ajaxpublishpatchnotes`;
   try {
-    let e = await zn.default.post(o, a, { withCredentials: !0 });
+    let e = await zn.default.post(a, i, { withCredentials: !0 });
     if (e?.data?.success == 1) return e.data;
     console.error(
       `buildpatchnotes: OnSubmitCreateEvent error code  ` +
@@ -2556,17 +2556,17 @@ async function za(e, t, n) {
   }
   return null;
 }
-function Ba(t, n) {
-  let r = new et();
-  ((r.GID = `PreviewPartnerEventRow_0`),
-    (r.clanSteamID = new R(e.steamid)),
-    (r.postTime = Date.now() / 1e3),
-    (r.startTime = Date.now() / 1e3),
-    (r.createTime = Date.now() / 1e3),
-    (r.type = 12));
-  for (let e = 0; e < 32; e++)
-    (r.name.set(e, Q(t, e)), r.description.set(e, Q(n, e)));
-  return r;
+function Ba(e, t) {
+  let n = new nt();
+  ((n.GID = `PreviewPartnerEventRow_0`),
+    (n.clanSteamID = new E(f.steamid)),
+    (n.postTime = Date.now() / 1e3),
+    (n.startTime = Date.now() / 1e3),
+    (n.createTime = Date.now() / 1e3),
+    (n.type = 12));
+  for (let r = 0; r < 32; r++)
+    (n.name.set(r, Q(e, r)), n.description.set(r, Q(t, r)));
+  return n;
 }
 function Va() {
   let e = new URLSearchParams(window.location.search);
@@ -2592,7 +2592,7 @@ var $ = class e {
     );
   }
   Init() {
-    let e = g(`build_notes`, `application_config`);
+    let e = o(`build_notes`, `application_config`);
     ((this.m_nBuildVersion = e?.build_version || 0),
       (this.m_bSteamChina = e?.steam_china || !1),
       (this.m_strBuildBranch = e?.build_branch || ``),
@@ -2617,44 +2617,44 @@ var $ = class e {
 function Ha(e) {
   let [t, n] = V.useState(0),
     [r, i] = V.useState(null),
-    [a, s] = V.useState(null),
-    [c, l] = V.useState(null),
-    [u, f] = V.useState(`editing`),
-    [p, m] = V.useState(null);
+    [a, o] = V.useState(null),
+    [s, c] = V.useState(null),
+    [l, d] = V.useState(`editing`),
+    [f, p] = V.useState(null);
   if (!$.Get().BShouldShowPatchNotesEditor()) return null;
-  let h = (e) => n(e),
-    g = () => l(Ba(r, a)),
-    _ = (e) => !!(Q(r, e) || Q(a, e)),
-    ee = () => l(null),
-    v = async () => {
-      (l(null), f(`submitting`));
+  let m = (e) => n(e),
+    h = () => c(Ba(r, a)),
+    g = (e) => !!(Q(r, e) || Q(a, e)),
+    v = () => c(null),
+    y = async () => {
+      (c(null), d(`submitting`));
       let t = await za(e.appId, r, a);
-      t ? (m(t.clan_event_gid), Va(), f(`submitted`)) : f(`failed`);
+      t ? (p(t.clan_event_gid), Va(), d(`submitted`)) : d(`failed`);
     },
-    y = (e, t) => {
+    b = (e, t) => {
       let n = [],
-        o = r,
+        s = r,
         c = a;
       for (let r of t) {
         let t = e.GetLocalization(`Title`, r) || ``,
           i = e.GetLocalization(`Description`, r) || ``;
-        ((t || i) && n.push(r), t && (o = Z(o, t, r)), i && (c = Z(c, i, r)));
+        ((t || i) && n.push(r), t && (s = Z(s, t, r)), i && (c = Z(c, i, r)));
       }
-      return (i(o), s(c), n);
+      return (i(s), o(c), n);
     },
-    b = $.Get().BCanSubmitSteamChinaPatchNotes()
-      ? [o.k_ESteamRealmChina, o.k_ESteamRealmGlobal]
-      : [o.k_ESteamRealmGlobal],
-    x = Ra(r, a),
-    S = d.COMMUNITY_BASE_URL + `ogg/` + e.appId + `/partnerevents/create/`;
-  return (0, H.jsxs)(re, {
+    x = $.Get().BCanSubmitSteamChinaPatchNotes()
+      ? [u.k_ESteamRealmChina, u.k_ESteamRealmGlobal]
+      : [u.k_ESteamRealmGlobal],
+    S = Ra(r, a),
+    C = _.COMMUNITY_BASE_URL + `ogg/` + e.appId + `/partnerevents/create/`;
+  return (0, H.jsxs)(ie, {
     children: [
       (0, H.jsxs)(`div`, {
         className: ya,
         children: [
           (0, H.jsx)(`div`, {
             className: Sa,
-            children: k(
+            children: N(
               `#BuildNotes_Title`,
               $.Get().GetPostedBuildVersion(),
               $.Get().GetBuildBranch() || `default`,
@@ -2668,56 +2668,56 @@ function Ha(e) {
                 children: [
                   (0, H.jsx)(`div`, {
                     className: Ca,
-                    children: k(`#BuildNotes_SubTitle`),
+                    children: N(`#BuildNotes_SubTitle`),
                   }),
                   (0, H.jsx)(`div`, {
                     className: wa,
-                    children: k(`#BuildNotes_Desc1`),
+                    children: N(`#BuildNotes_Desc1`),
                   }),
                   (0, H.jsx)(`div`, {
                     className: wa,
                     children: be(`#BuildNotes_Desc2`),
                   }),
                   (0, H.jsx)(`a`, {
-                    href: S,
-                    children: (0, H.jsx)(w, {
-                      children: k(`#BuildNotes_OpenFullEditor`),
+                    href: C,
+                    children: (0, H.jsx)(O, {
+                      children: N(`#BuildNotes_OpenFullEditor`),
                     }),
                   }),
                 ],
               }),
-              u === `editing` &&
+              l === `editing` &&
                 (0, H.jsx)(Ua, {
-                  sError: x,
+                  sError: S,
                   eLanguage: t,
-                  realms: b,
-                  fnHasLanguage: _,
-                  fnSetLanguage: h,
+                  realms: x,
+                  fnHasLanguage: g,
+                  fnSetLanguage: m,
                   fnGetTitle: (e) => Q(r, e),
                   fnSetTitle: (e, t) => i(Z(r, t, e)),
                   fnGetDescription: (e) => Q(a, e),
-                  fnSetDescription: (e, t) => s(Z(a, t, e)),
-                  fnOnPreviewEvent: g,
-                  fnApplyLoc: y,
+                  fnSetDescription: (e, t) => o(Z(a, t, e)),
+                  fnOnPreviewEvent: h,
+                  fnApplyLoc: b,
                 }),
-              u === `submitting` && (0, H.jsx)(Ga, {}),
-              u === `failed` &&
-                (0, H.jsx)(Ka, { fnOnReturnToEditor: () => f(`editing`) }),
-              u === `submitted` &&
-                (0, H.jsx)(qa, { appId: e.appId, eventGid: p }),
+              l === `submitting` && (0, H.jsx)(Ga, {}),
+              l === `failed` &&
+                (0, H.jsx)(Ka, { fnOnReturnToEditor: () => d(`editing`) }),
+              l === `submitted` &&
+                (0, H.jsx)(qa, { appId: e.appId, eventGid: f }),
             ],
           }),
         ],
       }),
-      !!(c && u === `editing`) &&
+      !!(s && l === `editing`) &&
         (0, H.jsx)(Wa, {
-          event: c,
+          event: s,
           eLanguage: t,
-          realms: b,
-          fnOnClose: ee,
-          fnOnSubmitEvent: v,
-          fnHasLanguage: _,
-          fnSetLanguage: h,
+          realms: x,
+          fnOnClose: v,
+          fnOnSubmitEvent: y,
+          fnHasLanguage: g,
+          fnSetLanguage: m,
         }),
     ],
   });
@@ -2729,18 +2729,18 @@ var Ua = (e) => {
         realms: r,
         fnHasLanguage: i,
         fnSetLanguage: a,
-        fnGetTitle: s,
-        fnSetTitle: c,
-        fnGetDescription: l,
-        fnSetDescription: u,
+        fnGetTitle: o,
+        fnSetTitle: s,
+        fnGetDescription: c,
+        fnSetDescription: l,
         fnOnPreviewEvent: d,
         fnApplyLoc: f,
       } = e,
-      p = vt(),
+      p = bt(),
       m = ``;
-    if (r.includes(o.k_ESteamRealmChina)) {
-      let e = s(29).trim() !== ``;
-      m = k(
+    if (r.includes(u.k_ESteamRealmChina)) {
+      let e = o(29).trim() !== ``;
+      m = N(
         e
           ? `#BuildNotes_SteamChina_Provided`
           : `#BuildNotes_SteamChina_NotProvided`,
@@ -2754,20 +2754,20 @@ var Ua = (e) => {
           children: [
             (0, H.jsx)(`div`, {
               className: Da,
-              children: k(`#BuildNotes_PatchnotesTitle`),
+              children: N(`#BuildNotes_PatchnotesTitle`),
             }),
             (0, H.jsxs)(`div`, {
               className: Ea,
               children: [
-                (0, H.jsx)(w, {
+                (0, H.jsx)(O, {
                   onClick: () => {
                     let e = new It(),
-                      t = k(`#BuildNotes_SampleTitle`),
-                      n = k(`#BuildNotes_SampleDescription`);
+                      t = N(`#BuildNotes_SampleTitle`),
+                      n = N(`#BuildNotes_SampleDescription`);
                     for (let r = 0; r < 32; r++)
                       (e.SetLocalization(`Title`, r, t),
                         e.SetLocalization(`Description`, r, n));
-                    A(
+                    P(
                       (0, H.jsx)(zt, {
                         sampleLocData: e,
                         sampleFilename: `patchnote_loc_sample`,
@@ -2776,7 +2776,7 @@ var Ua = (e) => {
                       window,
                     );
                   },
-                  children: k(`#BuildNotes_ImportLocalization`),
+                  children: N(`#BuildNotes_ImportLocalization`),
                 }),
                 (0, H.jsx)(On, {
                   selectedLang: n,
@@ -2789,20 +2789,20 @@ var Ua = (e) => {
           ],
         }),
         (0, H.jsx)(ce, {
-          value: s(n),
-          placeholder: k(`#BuildNotes_TitlePlaceholder`),
-          onChange: (e) => c(n, e.currentTarget.value),
+          value: o(n),
+          placeholder: N(`#BuildNotes_TitlePlaceholder`),
+          onChange: (e) => s(n, e.currentTarget.value),
           maxLength: 80,
         }),
         (0, H.jsx)(`div`, {
           className: Da,
-          children: k(`#BuildNotes_PatchnotesDesc`),
+          children: N(`#BuildNotes_PatchnotesDesc`),
         }),
         (0, H.jsx)(Jt, {
-          fnGetCurText: () => l(n),
-          fnOnTextChange: (e) => u(n, e.currentTarget.value),
-          fnSetText: (e) => u(n, e),
-          strPlaceholder: k(`#BuildNotes_DescPlaceholder`),
+          fnGetCurText: () => c(n),
+          fnOnTextChange: (e) => l(n, e.currentTarget.value),
+          fnSetText: (e) => l(n, e),
+          strPlaceholder: N(`#BuildNotes_DescPlaceholder`),
           emoticonStore: p,
           bSupportHTMLImport: !0,
           showFormatHelp: `PartnerEvents`,
@@ -2812,9 +2812,9 @@ var Ua = (e) => {
           className: Oa,
           children: [
             !t &&
-              (0, H.jsx)(Le, {
+              (0, H.jsx)(Re, {
                 onClick: d,
-                children: k(`#BuildNotes_Preview`),
+                children: N(`#BuildNotes_Preview`),
               }),
             !!t &&
               (0, H.jsx)(`div`, { className: `eCw9BjENLEs-`, children: t }),
@@ -2849,10 +2849,10 @@ var Ua = (e) => {
             (0, H.jsxs)(`div`, {
               className: Oa,
               children: [
-                (0, H.jsx)(w, { onClick: i, children: k(`#BuildNotes_Close`) }),
-                (0, H.jsx)(Le, {
+                (0, H.jsx)(O, { onClick: i, children: N(`#BuildNotes_Close`) }),
+                (0, H.jsx)(Re, {
                   onClick: a,
-                  children: k(`#BuildNotes_PostNotes`),
+                  children: N(`#BuildNotes_PostNotes`),
                 }),
               ],
             }),
@@ -2871,46 +2871,46 @@ var Ua = (e) => {
   },
   Ga = (e) =>
     (0, H.jsxs)(`div`, {
-      className: h(X, ja),
+      className: p(X, ja),
       children: [
         (0, H.jsx)(B, { className: Ma }),
         (0, H.jsx)(`div`, {
           className: void 0,
-          children: k(`#BuildNotes_Submitting`),
+          children: N(`#BuildNotes_Submitting`),
         }),
       ],
     }),
   Ka = (e) =>
     (0, H.jsxs)(`div`, {
-      className: h(X, Fa),
+      className: p(X, Fa),
       children: [
         (0, H.jsx)(`div`, {
           className: Ia,
-          children: k(`#BuildNotes_FailedDescription`),
+          children: N(`#BuildNotes_FailedDescription`),
         }),
         (0, H.jsx)(`div`, {
           className: La,
-          children: (0, H.jsx)(w, {
+          children: (0, H.jsx)(O, {
             onClick: e.fnOnReturnToEditor,
-            children: k(`#BuildNotes_ReturnToEditor`),
+            children: N(`#BuildNotes_ReturnToEditor`),
           }),
         }),
       ],
     }),
   qa = (e) => {
     let { appId: t, eventGid: n } = e,
-      r = `${d.STORE_BASE_URL}news/app/${t}/view/${n}`;
+      r = `${_.STORE_BASE_URL}news/app/${t}/view/${n}`;
     return (0, H.jsxs)(`div`, {
-      className: h(X, Na),
+      className: p(X, Na),
       children: [
         (0, H.jsx)(`div`, {
           className: void 0,
-          children: k(`#BuildNotes_Success`),
+          children: N(`#BuildNotes_Success`),
         }),
         (0, H.jsx)(`a`, {
           href: r,
           className: Pa,
-          children: (0, H.jsx)(w, { children: k(`#BuildNotes_ViewPublished`) }),
+          children: (0, H.jsx)(O, { children: N(`#BuildNotes_ViewPublished`) }),
         }),
       ],
     });

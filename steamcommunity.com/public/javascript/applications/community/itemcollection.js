@@ -2,13 +2,13 @@
  ****/
 
 import { o as e } from "./chunk~f025431ab0.js";
-import { Pt as t, at as n } from "./chunk~01cfc309bf.js";
+import { It as t, st as n } from "./chunk~01cfc309bf.js";
 import { a as r, t as i } from "./chunk~79ae1444d5.js";
 import { n as a } from "./chunk~a7c5e71e12.js";
 import {
   $d as o,
   Bu as s,
-  Jh as c,
+  Kh as c,
   Nu as l,
   Qd as u,
   Su as d,
@@ -17,13 +17,13 @@ import {
   _f as m,
   bu as h,
   ki as g,
-  lm as _,
-  rm as v,
+  vp as _,
+  wp as v,
 } from "./main.js";
 var y = e(t());
 function b() {
   let [e, t] = (0, y.useState)(() =>
-    _(`profile-itemcollection`, `itemcollection_config`),
+    v(`profile-itemcollection`, `itemcollection_config`),
   );
   return e;
 }
@@ -147,7 +147,7 @@ function X(e) {
         n
       );
     }, [a, l, o]),
-    _ = (0, y.useMemo)(() => {
+    v = (0, y.useMemo)(() => {
       if (g.has(3)) {
         let e = g
           .get(3)
@@ -188,7 +188,7 @@ function X(e) {
       children: (0, w.jsxs)(d, {
         className: D,
         children: [
-          _ &&
+          v &&
             (0, w.jsx)(`div`, {
               className: `ZTNO-ybI-Z0-`,
               children: (0, w.jsxs)(`video`, {
@@ -197,15 +197,15 @@ function X(e) {
                 muted: !0,
                 autoPlay: !0,
                 loop: !0,
-                poster: `${v.MEDIA_CDN_COMMUNITY_URL}images/items/${s}/${_.item_image_large}`,
+                poster: `${_.MEDIA_CDN_COMMUNITY_URL}images/items/${s}/${v.item_image_large}`,
                 children: [
                   (0, w.jsx)(`source`, {
-                    src: `${v.MEDIA_CDN_COMMUNITY_URL}images/items/${s}/${_.item_movie_webm}`,
+                    src: `${_.MEDIA_CDN_COMMUNITY_URL}images/items/${s}/${v.item_movie_webm}`,
                     type: `video/webm`,
                   }),
-                  !v.IN_CLIENT &&
+                  !_.IN_CLIENT &&
                     (0, w.jsx)(`source`, {
-                      src: `${v.MEDIA_CDN_COMMUNITY_URL}images/items/${s}/${_.item_movie_mp4}`,
+                      src: `${_.MEDIA_CDN_COMMUNITY_URL}images/items/${s}/${v.item_movie_mp4}`,
                       type: `video/mp4`,
                     }),
                 ],
@@ -333,7 +333,7 @@ function Z(e) {
                   o(
                     `#ItemCollection_ForFree_Discovery_desc2`,
                     (0, w.jsx)(l, {
-                      href: `${v.STORE_BASE_URL}explore?dq=widget`,
+                      href: `${_.STORE_BASE_URL}explore?dq=widget`,
                     }),
                   ),
                 ],
@@ -418,14 +418,14 @@ function ee(e) {
   let { itemClass: t, nAppID: n, bViewingOwnProfile: r, bHideItemStore: i } = e;
   return t == 2 && r
     ? (0, w.jsx)(l, {
-        href: `${v.COMMUNITY_BASE_URL}my/gamecards/${n}`,
+        href: `${_.COMMUNITY_BASE_URL}my/gamecards/${n}`,
         className: U,
         children: u(`#ItemCollection_Visit_Badge`),
       })
     : i
       ? null
       : (0, w.jsx)(l, {
-          href: `${v.STORE_BASE_URL}points/shop/app/${n}`,
+          href: `${_.STORE_BASE_URL}points/shop/app/${n}`,
           className: U,
           children: u(`#ItemCollection_Visit`),
         });

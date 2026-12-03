@@ -2,37 +2,44 @@
  ****/
 
 import {
-  Dt as e,
-  F as t,
-  Pt as n,
+  A as e,
+  C as t,
+  P as n,
   S as r,
-  X as i,
-  Z as a,
-  k as o,
-  n as s,
-  o as c,
-  z as l,
+  Tt as i,
+  X as a,
+  a as o,
+  cn as s,
+  lt as c,
+  pt as l,
+  rt as u,
+  tn as d,
+  wt as f,
 } from "./chunk~de7f2df91c.js";
-import { Pt as u, jt as d, mt as f, pt as p } from "./chunk~bd90a5fce7.js";
 import {
-  Ln as m,
-  da as h,
-  la as g,
-  qn as ee,
-  to as te,
+  It as p,
+  Nt as m,
+  gt as h,
+  ht as g,
+  t as ee,
+} from "./chunk~25a6634263.js";
+import {
+  Ln as te,
+  da as _,
+  la as v,
+  qn as ne,
+  to as re,
 } from "./chunk~1fa4b8f2ff.js";
-import { S as _, i as v, x as y } from "./chunk~96e60d7578.js";
-import { t as ne } from "./chunk~25a6634263.js";
-import { r as re } from "./chunk~9d71b14b50.js";
-import { t as ie } from "./chunk~f4e4ed5c17.js";
+import { r as ie } from "./chunk~9d71b14b50.js";
+import { t as ae } from "./chunk~f4e4ed5c17.js";
 import "./chunk~a6b9ae1345.js";
-var b = n(ie(), 1),
-  x = new d(`video`);
-x.Info;
-var S = x.Debug,
-  C = x.Error;
-x.Warning;
-function w(e) {
+var y = s(ae(), 1),
+  b = new m(`video`);
+b.Info;
+var x = b.Debug,
+  S = b.Error;
+b.Warning;
+function C(e) {
   let t = Math.floor(e / 3600),
     n = Math.floor(e / 60) % 60,
     r = Math.floor(e) % 60,
@@ -43,14 +50,14 @@ function w(e) {
     n < 10 && t > 0 && (a = `0` + a), (t > 0 ? t + `:` : ``) + a + `:` + i
   );
 }
-function ae() {
+function oe() {
   let e = !1;
   try {
     e = MediaSource.isTypeSupported(`video/mp4;codecs="avc1.4d4032,mp4a.40.2"`);
   } catch {}
   return e;
 }
-function oe() {
+function se() {
   let e = document
     .createElement(`video`)
     .canPlayType(
@@ -58,13 +65,13 @@ function oe() {
     );
   return e === `probably` || e === `maybe`;
 }
-var se = 5,
-  T = -1,
+var ce = 5,
+  w = -1,
+  T = 3,
   E = 3,
-  D = 3,
-  O = 1e6,
-  ce = 1024,
-  k = class {
+  D = 1e6,
+  le = 1024,
+  ue = class {
     steamid = ``;
     host = ``;
     playback_position = 0;
@@ -79,7 +86,7 @@ var se = 5,
     sessionid = ``;
     broadcast_origin = ``;
   },
-  le = class extends k {
+  de = class extends ue {
     video_buffer = 0;
     audio_buffer = 0;
     seconds_delta = 0;
@@ -96,7 +103,7 @@ var se = 5,
     ttff = 0;
     seg_duration = 0;
   },
-  ue = class extends k {
+  fe = class extends ue {
     last_segment_response = 0;
     audio_stalled = !1;
     active_downloads = 0;
@@ -109,7 +116,7 @@ var se = 5,
     segment3_bytes = 0;
     segment3_time = 0;
   },
-  A = class {
+  O = class {
     m_steamIDBroadcast = ``;
     m_steamIDViewer = ``;
     m_broadcastID = ``;
@@ -119,8 +126,8 @@ var se = 5,
     m_strStatsLink = ``;
     m_strStalledLink = ``;
     m_strEventLogLink = ``;
-    m_allTimeSnapshot = new j(0);
-    m_rgSnapShots = Array(new j(0));
+    m_allTimeSnapshot = new k(0);
+    m_rgSnapShots = Array(new k(0));
     m_bAtLeastOneUserRepresentation = !1;
     m_videoResolution = 0;
     m_audioRate = 0;
@@ -143,16 +150,16 @@ var se = 5,
     m_nSegmentDurationMS = 0;
     m_nPlaybackRate = 0;
     m_nPerfTimeCreated = 0;
-    m_nTimeToFirstFrameMS = T;
-    m_fpsMonitor = new M();
+    m_nTimeToFirstFrameMS = w;
+    m_fpsMonitor = new A();
     constructor() {
-      y(this);
+      r(this);
     }
     StartingPlayback() {
       this.m_nPerfTimeCreated = performance.now();
     }
     GetBytesReceivedToDisplay() {
-      return re(this.m_allTimeSnapshot.m_nBytesReceived, 1);
+      return ie(this.m_allTimeSnapshot.m_nBytesReceived, 1);
     }
     GetBufferingResolutionToDisplay() {
       return this.m_strBufferingVideoResolution;
@@ -184,26 +191,26 @@ var se = 5,
     }
     GetBufferedVideoSegmentForDisplay(e) {
       return this.m_videoBufferedRanges && e < this.m_videoBufferedRanges.length
-        ? w(this.m_videoBufferedRanges.start(e)) +
+        ? C(this.m_videoBufferedRanges.start(e)) +
             ` - ` +
-            w(this.m_videoBufferedRanges.end(e))
-        : h(`#DASHPlayerStats_VideoNoRangeInformation`);
+            C(this.m_videoBufferedRanges.end(e))
+        : _(`#DASHPlayerStats_VideoNoRangeInformation`);
     }
     GetBufferedAudioSegmentForDisplay(e) {
       return this.m_audioBufferedRanges && e < this.m_audioBufferedRanges.length
-        ? w(this.m_audioBufferedRanges.start(e)) +
+        ? C(this.m_audioBufferedRanges.start(e)) +
             ` - ` +
-            w(this.m_audioBufferedRanges.end(e))
-        : h(`#DASHPlayerStats_AudioNoRangeInformation`);
+            C(this.m_audioBufferedRanges.end(e))
+        : _(`#DASHPlayerStats_AudioNoRangeInformation`);
     }
     GetBandwidthStatsToDisplay() {
       if (this.m_rgSnapShots.length < 2)
         return (
-          (this.m_allTimeSnapshot.m_nBandwidthMin / O).toFixed(D) +
+          (this.m_allTimeSnapshot.m_nBandwidthMin / D).toFixed(E) +
           ` / ` +
-          (this.m_allTimeSnapshot.m_nBandwidthMax / O).toFixed(D) +
+          (this.m_allTimeSnapshot.m_nBandwidthMax / D).toFixed(E) +
           ` / ` +
-          (this.m_allTimeSnapshot.GetAverageBandwidth() / O).toFixed(D)
+          (this.m_allTimeSnapshot.GetAverageBandwidth() / D).toFixed(E)
         );
       {
         let e = this.m_rgSnapShots[this.m_rgSnapShots.length - 2],
@@ -212,12 +219,12 @@ var se = 5,
           (
             (t.m_nBandwidthMin == 0
               ? e.m_nBandwidthMin
-              : Math.min(e.m_nBandwidthMin, t.m_nBandwidthMin)) / O
-          ).toFixed(D) +
+              : Math.min(e.m_nBandwidthMin, t.m_nBandwidthMin)) / D
+          ).toFixed(E) +
           ` / ` +
-          (Math.max(e.m_nBandwidthMax, t.m_nBandwidthMax) / O).toFixed(D) +
+          (Math.max(e.m_nBandwidthMax, t.m_nBandwidthMax) / D).toFixed(E) +
           ` / ` +
-          (e.GetAverageBandwidthFromTwo(t) / O).toFixed(D)
+          (e.GetAverageBandwidthFromTwo(t) / D).toFixed(E)
         );
       }
     }
@@ -225,14 +232,14 @@ var se = 5,
       if (this.m_rgSnapShots.length < 2)
         return (
           (this.m_allTimeSnapshot.m_nSegmentDownloadTimeMinMS / 1e3).toFixed(
-            D,
+            E,
           ) +
           ` / ` +
           (this.m_allTimeSnapshot.m_nSegmentDownloadTimeMaxMS / 1e3).toFixed(
-            D,
+            E,
           ) +
           ` / ` +
-          (this.m_allTimeSnapshot.GetAverageDownloadTime() / 1e3).toFixed(D)
+          (this.m_allTimeSnapshot.GetAverageDownloadTime() / 1e3).toFixed(E)
         );
       {
         let e = this.m_rgSnapShots[this.m_rgSnapShots.length - 2],
@@ -245,16 +252,16 @@ var se = 5,
                   e.m_nSegmentDownloadTimeMinMS,
                   t.m_nSegmentDownloadTimeMinMS,
                 )) / 1e3
-          ).toFixed(D) +
+          ).toFixed(E) +
           ` / ` +
           (
             Math.max(
               e.m_nSegmentDownloadTimeMaxMS,
               t.m_nSegmentDownloadTimeMaxMS,
             ) / 1e3
-          ).toFixed(D) +
+          ).toFixed(E) +
           ` / ` +
-          (e.GetAverageDownloadTimeFromTwo(t) / 1e3).toFixed(D)
+          (e.GetAverageDownloadTimeFromTwo(t) / 1e3).toFixed(E)
         );
       }
     }
@@ -262,19 +269,19 @@ var se = 5,
       return this.m_allTimeSnapshot.m_nFramesDecoded > 0;
     }
     GetBandwidthRequiredToDisplay() {
-      return (this.m_nBandwidthRequired / O).toFixed(D);
+      return (this.m_nBandwidthRequired / D).toFixed(E);
     }
     GetBandwithVideoToDisplay() {
-      return (this.m_nCurBandwidthVideo / O).toFixed(D);
+      return (this.m_nCurBandwidthVideo / D).toFixed(E);
     }
     GetContentServerToDisplay() {
       return this.m_host;
     }
     GetVideoBufferedToDisplay() {
-      return (this.m_nVideoBufferedMS / 1e3).toFixed(E);
+      return (this.m_nVideoBufferedMS / 1e3).toFixed(T);
     }
     GetAudioBufferedToDisplay() {
-      return (this.m_nAudioBufferedMS / 1e3).toFixed(E);
+      return (this.m_nAudioBufferedMS / 1e3).toFixed(T);
     }
     GetActiveDownloadsToDisplay() {
       return String(this.m_nActiveDownloads);
@@ -285,7 +292,7 @@ var se = 5,
         : `100%`;
     }
     GetTimeToFirstFrameToDisplay() {
-      return this.m_nTimeToFirstFrameMS == T
+      return this.m_nTimeToFirstFrameMS == w
         ? `Unknown`
         : String(this.m_nTimeToFirstFrameMS);
     }
@@ -295,7 +302,7 @@ var se = 5,
     GetCurrentFPSForDisplay() {
       return this.m_fpsMonitor.BHasCurrentFPS()
         ? this.m_fpsMonitor.GetCurrentFPS().toFixed(1)
-        : h(`#DASHPlayerStats_Tracking`);
+        : _(`#DASHPlayerStats_Tracking`);
     }
     GetPlaybackRateForDisplay() {
       return this.m_nPlaybackRate.toFixed(1) + `x`;
@@ -390,7 +397,7 @@ var se = 5,
     }
     LogVideoError(e) {}
     LogVideoOnCanPlay() {
-      this.m_nTimeToFirstFrameMS === T &&
+      this.m_nTimeToFirstFrameMS === w &&
         (this.m_nTimeToFirstFrameMS = Math.ceil(
           performance.now() - this.m_nPerfTimeCreated,
         ));
@@ -404,11 +411,11 @@ var se = 5,
         return;
       let n = this.FindBehindSegmentLoader(e, t);
       if (!n) {
-        S(`DASHStats: Did not find any audio or video loaders`);
+        x(`DASHStats: Did not find any audio or video loaders`);
         return;
       }
       this.m_rgSnapShots[this.m_rgSnapShots.length - 1].m_nStallEvents += 1;
-      let r = new ue();
+      let r = new fe();
       (this.GatherCommonStats(
         r,
         t,
@@ -425,7 +432,7 @@ var se = 5,
         (r.vid_down_progress = this.m_nVideoDownloadProgress));
       let i = n.GetDownloadHistory(),
         a = 0;
-      for (let e = i.length - 1; e >= 0 && a < E; --e)
+      for (let e = i.length - 1; e >= 0 && a < T; --e)
         (++a,
           (r[`segment` + a + `_bytes`] = i[e].cubData),
           (r[`segment` + a + `_time`] = Math.round(i[e].nDownloadMS) / 1e3));
@@ -452,7 +459,7 @@ var se = 5,
           let r = e.getVideoPlaybackQuality();
           ((n = r.totalVideoFrames), (t = r.droppedVideoFrames));
         } catch (e) {
-          S(
+          x(
             `Browser does not support HTMLVideoElement.getVideoPlaybackQuality()`,
             e instanceof Error ? e.message : ``,
           );
@@ -509,7 +516,7 @@ var se = 5,
         return;
       }
       (this.LogFrameInfo(n), this.LogBufferDuration(e, t));
-      let r = new le(),
+      let r = new de(),
         i = this.m_rgSnapShots[this.m_rgSnapShots.length - 1];
       ((r.frames_decoded = i.m_nFramesDecoded),
         (r.frames_dropped = i.m_nFramesDropped),
@@ -563,16 +570,16 @@ var se = 5,
         i && r.append(`e`, i),
         (i = n.searchParams.get(`h`)),
         i && r.append(`h`, i),
-        S(`CDASHStats Sending Report to Server`, e),
-        b.default.post(t, r).catch((e) => {
-          S(`Failed to upload stats: `, e);
+        x(`CDASHStats Sending Report to Server`, e),
+        y.default.post(t, r).catch((e) => {
+          x(`Failed to upload stats: `, e);
         }));
     }
     CreateNewEmptySnapshot(e) {
-      (this.m_rgSnapShots.length >= se && this.m_rgSnapShots.shift(),
-        this.m_rgSnapShots.push(new j(e)));
+      (this.m_rgSnapShots.length >= ce && this.m_rgSnapShots.shift(),
+        this.m_rgSnapShots.push(new k(e)));
     }
-    GatherCommonStats(e, t, n, i) {
+    GatherCommonStats(e, t, n, r) {
       ((e.steamid = this.m_steamIDViewer),
         (e.host = this.m_host),
         (e.playback_position = Math.round(t.currentTime)),
@@ -580,37 +587,37 @@ var se = 5,
         (e.audio_rate = this.m_audioRate),
         (e.audio_ch = this.m_audioChannel),
         (e.bw_required = n),
-        (e.bw_avg = Math.round(i)),
+        (e.bw_avg = Math.round(r)),
         (e.broadcast_accountid = this.m_steamIDBroadcast
-          ? new ne(this.m_steamIDBroadcast).GetAccountID()
+          ? new ee(this.m_steamIDBroadcast).GetAccountID()
           : 0),
         (e.useragent = window.navigator.userAgent),
-        (e.sessionid = r()),
+        (e.sessionid = a()),
         (e.broadcast_origin = this.m_strBroadcastOrigin));
     }
   };
-(s([_], A.prototype, `m_allTimeSnapshot`, void 0),
-  s([_], A.prototype, `m_strBufferingVideoResolution`, void 0),
-  s([_], A.prototype, `m_strPlaybackVideoResolution`, void 0),
-  s([_], A.prototype, `m_strHtmlVideoDisplay`, void 0),
-  s([_], A.prototype, `m_nBandwidthRequired`, void 0),
-  s([_], A.prototype, `m_nCurBandwidthVideo`, void 0),
-  s([_], A.prototype, `m_nAudioBufferedMS`, void 0),
-  s([_], A.prototype, `m_nVideoBufferedMS`, void 0),
-  s([_], A.prototype, `m_nActiveDownloads`, void 0),
-  s([_], A.prototype, `m_nVideoDownloadProgress`, void 0),
-  s([_], A.prototype, `m_videoBufferedRanges`, void 0),
-  s([_], A.prototype, `m_audioBufferedRanges`, void 0),
-  s([_], A.prototype, `m_nPlaybackRate`, void 0),
-  s([v], A.prototype, `SetVideoPlaybackResolution`, null),
-  s([v], A.prototype, `SetRepresentation`, null),
-  s([v], A.prototype, `SetCurrentVideoBandwidth`, null),
-  s([v], A.prototype, `CaptureFrequentlyUpdatingInformation`, null),
-  s([v], A.prototype, `LogDownload`, null),
-  s([v], A.prototype, `LogSegmentDownloadFailure`, null),
-  s([v], A.prototype, `LogFrameInfo`, null),
-  s([v], A.prototype, `LogBufferDuration`, null));
-var j = class {
+(e([t], O.prototype, `m_allTimeSnapshot`, void 0),
+  e([t], O.prototype, `m_strBufferingVideoResolution`, void 0),
+  e([t], O.prototype, `m_strPlaybackVideoResolution`, void 0),
+  e([t], O.prototype, `m_strHtmlVideoDisplay`, void 0),
+  e([t], O.prototype, `m_nBandwidthRequired`, void 0),
+  e([t], O.prototype, `m_nCurBandwidthVideo`, void 0),
+  e([t], O.prototype, `m_nAudioBufferedMS`, void 0),
+  e([t], O.prototype, `m_nVideoBufferedMS`, void 0),
+  e([t], O.prototype, `m_nActiveDownloads`, void 0),
+  e([t], O.prototype, `m_nVideoDownloadProgress`, void 0),
+  e([t], O.prototype, `m_videoBufferedRanges`, void 0),
+  e([t], O.prototype, `m_audioBufferedRanges`, void 0),
+  e([t], O.prototype, `m_nPlaybackRate`, void 0),
+  e([o], O.prototype, `SetVideoPlaybackResolution`, null),
+  e([o], O.prototype, `SetRepresentation`, null),
+  e([o], O.prototype, `SetCurrentVideoBandwidth`, null),
+  e([o], O.prototype, `CaptureFrequentlyUpdatingInformation`, null),
+  e([o], O.prototype, `LogDownload`, null),
+  e([o], O.prototype, `LogSegmentDownloadFailure`, null),
+  e([o], O.prototype, `LogFrameInfo`, null),
+  e([o], O.prototype, `LogBufferDuration`, null));
+var k = class {
   m_timeMS = Date.now();
   m_nBytesReceived = 0;
   m_nInitialVideoResolution = 0;
@@ -627,7 +634,7 @@ var j = class {
   m_nFramesDecoded = 0;
   m_nFramesDropped = 0;
   constructor(e) {
-    (y(this), (this.m_nInitialVideoResolution = e));
+    (r(this), (this.m_nInitialVideoResolution = e));
   }
   GetAverageBandwidth() {
     return this.m_nBandwidthTotal / Math.max(1, this.m_nEntries);
@@ -648,7 +655,7 @@ var j = class {
     );
   }
   SegmentReceived(e, t) {
-    if (((this.m_nBytesReceived += e), e < ce)) return;
+    if (((this.m_nBytesReceived += e), e < le)) return;
     let n = Math.round((e * 8 * 1e3) / Math.max(t, 1));
     (this.m_nEntries == 0
       ? ((this.m_nSegmentDownloadTimeMinMS = t), (this.m_nBandwidthMin = n))
@@ -667,33 +674,33 @@ var j = class {
       (this.m_nEntries += 1));
   }
 };
-(s([_], j.prototype, `m_nBytesReceived`, void 0),
-  s([_], j.prototype, `m_nFailedSegments`, void 0),
-  s([_], j.prototype, `m_nStallEvents`, void 0),
-  s([_], j.prototype, `m_nSegmentDownloadTimeMaxMS`, void 0),
-  s([_], j.prototype, `m_nSegmentDownloadTimeMinMS`, void 0),
-  s([_], j.prototype, `m_nBandwidthMin`, void 0),
-  s([_], j.prototype, `m_nBandwidthMax`, void 0),
-  s([_], j.prototype, `m_nFramesDecoded`, void 0),
-  s([_], j.prototype, `m_nFramesDropped`, void 0),
-  s([v], j.prototype, `SegmentReceived`, null));
-var de = class {
+(e([t], k.prototype, `m_nBytesReceived`, void 0),
+  e([t], k.prototype, `m_nFailedSegments`, void 0),
+  e([t], k.prototype, `m_nStallEvents`, void 0),
+  e([t], k.prototype, `m_nSegmentDownloadTimeMaxMS`, void 0),
+  e([t], k.prototype, `m_nSegmentDownloadTimeMinMS`, void 0),
+  e([t], k.prototype, `m_nBandwidthMin`, void 0),
+  e([t], k.prototype, `m_nBandwidthMax`, void 0),
+  e([t], k.prototype, `m_nFramesDecoded`, void 0),
+  e([t], k.prototype, `m_nFramesDropped`, void 0),
+  e([o], k.prototype, `SegmentReceived`, null));
+var pe = class {
     bDropReading = !1;
     nTotalDecodedFrames = 0;
     reset(e, t) {
       ((this.bDropReading = e), (this.nTotalDecodedFrames = t));
     }
   },
-  M = class {
+  A = class {
     constructor() {
-      y(this);
+      r(this);
     }
     k_nTestFrequencyMS = 1e3;
     k_nSlidingWindow = 6;
     k_nDroppedFramesThreshold = 1;
     k_nFailThreshold = 3;
     k_nIgnoreReadingAroundResizeMS = 2e3;
-    m_schTracker = new p();
+    m_schTracker = new g();
     m_rgResultsWindow = [];
     m_nLastResizeMS = 0;
     m_lastFrameInfo = { framesDecoded: 0, framesDropped: 0 };
@@ -762,32 +769,32 @@ var de = class {
       ((n =
         this.m_rgResultsWindow.length >= this.k_nSlidingWindow
           ? this.m_rgResultsWindow.shift()
-          : new de()),
+          : new pe()),
         n.reset(e, t),
         this.m_rgResultsWindow.push(n));
     }
   };
-(s([_], M.prototype, `m_bDroppingFrameDetected`, void 0),
-  s([_], M.prototype, `m_nCurrentFPS`, void 0),
-  s([v.bound], M.prototype, `TakeReading`, null));
-function fe(e, t) {
+(e([t], A.prototype, `m_bDroppingFrameDetected`, void 0),
+  e([t], A.prototype, `m_nCurrentFPS`, void 0),
+  e([o.bound], A.prototype, `TakeReading`, null));
+function me(e, t) {
   let n = e.getElementsByTagName(`MPD`);
   return !n || n.length != 1 ? null : n[0];
 }
-function N(e, t) {
+function j(e, t) {
   for (let n = 0; n < e.children.length; n++) {
     let r = e.children[n];
     if (r.tagName == t) return r;
   }
   return null;
 }
-function pe(e, t) {
+function he(e, t) {
   let n = e.getAttribute(t);
   if (!n) return null;
   let r = new Date(n);
   return Object.prototype.toString.call(r) === `[object Date]` ? r : null;
 }
-function P(e, t) {
+function M(e, t) {
   let n = e.getAttribute(t);
   if (!n) return null;
   let r = 0,
@@ -801,39 +808,39 @@ function P(e, t) {
     r
   );
 }
-function me(e, t) {
+function ge(e, t) {
   let n = e.getAttribute(t);
   return n
     ? ((n = n.toLowerCase()), n == `true` || (n != `false` && null))
     : null;
 }
-function F(e, t) {
+function N(e, t) {
   let n = e.getAttribute(t);
   return n ? parseInt(n) : null;
 }
-function I(e, t) {
+function P(e, t) {
   return e.getAttribute(t) || ``;
 }
-function L(e, t, n) {
-  let r = F(e, `timescale`);
+function F(e, t, n) {
+  let r = N(e, `timescale`);
   if ((t.bContainsThumbnails && (r ??= 1), !r)) return null;
   let i = {
     nTimeScale: r,
-    nDuration: F(e, `duration`) || 0,
-    nStartNumber: F(e, `startNumber`) || 0,
-    strMedia: I(e, `media`),
-    strInitialization: I(e, `initialization`),
+    nDuration: N(e, `duration`) || 0,
+    nStartNumber: N(e, `startNumber`) || 0,
+    strMedia: P(e, `media`),
+    strInitialization: P(e, `initialization`),
   };
   return !i.nDuration ||
     !i.nStartNumber ||
     !i.strMedia ||
     (!t.bContainsThumbnails && !i.strInitialization)
     ? null
-    : ((i.strMedia = _e(i.strMedia, n)),
-      (i.strInitialization = _e(i.strInitialization, n)),
+    : ((i.strMedia = z(i.strMedia, n)),
+      (i.strInitialization = z(i.strInitialization, n)),
       i);
 }
-function R(e, t, n) {
+function I(e, t, n) {
   return (
     (e = e.replace(`$RepresentationID$`, t)),
     (e = e.replace(`$Number$`, n.toString())),
@@ -847,27 +854,27 @@ function R(e, t, n) {
     e
   );
 }
-function z(e) {
-  return m(e);
+function L(e) {
+  return te(e);
 }
-function he(e, t) {
+function R(e, t) {
   let n = e;
   n.endsWith(`/`) || (n += `/`);
   let r = +!!t.startsWith(`/`);
   return n + t.substring(r);
 }
-function ge(e) {
-  if (!z(e)) return ``;
+function _e(e) {
+  if (!L(e)) return ``;
   let t = new URL(e),
     n = t.pathname;
   return (
     (n.indexOf(`.mpd`) >= 0 || n.endsWith(`/`)) &&
       (n = n.substring(0, n.lastIndexOf(`/`))),
-    he(t.origin, n) + `/`
+    R(t.origin, n) + `/`
   );
 }
-function _e(e, t) {
-  return !e || z(e) || !z(t) ? e : he(t, e);
+function z(e, t) {
+  return !e || L(e) || !L(t) ? e : R(t, e);
 }
 function B(e) {
   return e.rgRoles.length == 0 || e.rgRoles.findIndex((e) => e == `main`) >= 0;
@@ -898,11 +905,11 @@ function U(e, t, n) {
 }
 function be(e) {
   let t = e.segmentTemplate.strInitialization;
-  return R(t, e.strID, 0);
+  return I(t, e.strID, 0);
 }
 function xe(e, t) {
   let n = e.segmentTemplate.strMedia;
-  return R(n, e.strID, t);
+  return I(n, e.strID, t);
 }
 function Se(e, t, n) {
   if (!e.IsLiveContent()) return 0;
@@ -1041,13 +1048,13 @@ var we = class {
         l = s % n.nTileWidthCount;
       if (l + 1 > n.nTileHeightCount)
         return (
-          S(`Asking for a thumbnail that is off the end of the tile sheet`),
+          x(`Asking for a thumbnail that is off the end of the tile sheet`),
           null
         );
       let u = n.nWidth / n.nTileWidthCount,
         d = n.nHeight / n.nTileHeightCount;
       return {
-        strTileURL: R(n.segmentTemplate.strMedia, n.strID, r),
+        strTileURL: I(n.segmentTemplate.strMedia, n.strID, r),
         x: l * u,
         y: c * d,
         nThumbnailWidth: u,
@@ -1062,37 +1069,37 @@ var we = class {
     GetDurationSinceStarted() {
       return performance.now() - this.m_tsLiveContentStart;
     }
-    ParseRepresentation(e, t, n, r, i) {
+    ParseRepresentation(e, t, n, r, a) {
       let o = null,
-        s = N(e, `SegmentTemplate`);
+        s = j(e, `SegmentTemplate`);
       if (s) {
-        let e = L(s, t, r);
+        let e = F(s, t, r);
         e && (o = e);
       } else n && (o = { ...n });
-      if (!o) return (S(`MPD - No segment template for representation`), null);
+      if (!o) return (x(`MPD - No segment template for representation`), null);
       let c = {
-        strID: I(e, `id`),
-        strMimeType: I(e, `mimeType`),
-        strCodecs: I(e, `codecs`),
-        nBandwidth: F(e, `bandwidth`) || 0,
+        strID: P(e, `id`),
+        strMimeType: P(e, `mimeType`),
+        strCodecs: P(e, `codecs`),
+        nBandwidth: N(e, `bandwidth`) || 0,
         segmentTemplate: o,
       };
-      if ((!c.strMimeType && i && (c.strMimeType = i), t.bContainsVideo)) {
+      if ((!c.strMimeType && a && (c.strMimeType = a), t.bContainsVideo)) {
         if (
-          ((c.nWidth = F(e, `width`) || 0),
-          (c.nHeight = F(e, `height`) || 0),
-          (c.nFrameRate = F(e, `frameRate`) || 0),
-          S(
+          ((c.nWidth = N(e, `width`) || 0),
+          (c.nHeight = N(e, `height`) || 0),
+          (c.nFrameRate = N(e, `frameRate`) || 0),
+          x(
             `representation: ${c.nWidth}w x ${c.nHeight}h x ${c.nFrameRate} fps`,
           ),
           !c.strID || !c.strMimeType || !c.strCodecs || !c.nBandwidth)
         )
-          return (S(`MPD - Representation Video Data Missing`), null);
+          return (x(`MPD - Representation Video Data Missing`), null);
       } else if (t.bContainsAudio) {
-        c.nAudioSamplingRate = F(e, `audioSamplingRate`) || 0;
-        let t = N(e, `AudioChannelConfiguration`);
+        c.nAudioSamplingRate = N(e, `audioSamplingRate`) || 0;
+        let t = j(e, `AudioChannelConfiguration`);
         if (
-          (t && (c.nAudioChannels = F(t, `value`) || 0),
+          (t && (c.nAudioChannels = N(t, `value`) || 0),
           (c.nAudioChannels ||= 2),
           !c.strID ||
             !c.strMimeType ||
@@ -1100,29 +1107,29 @@ var we = class {
             !c.nAudioSamplingRate ||
             !c.nAudioChannels)
         )
-          return (S(`MPD - Representation Audio Data Missing`), null);
+          return (x(`MPD - Representation Audio Data Missing`), null);
       } else if (t.bContainsThumbnails) {
         if (!Ce(c.strMimeType))
           return (
-            S(
+            x(
               `MPD - Representation Thumbnail MimeType not supported`,
               c.strMimeType,
             ),
             null
           );
-        ((c.nWidth = F(e, `width`) || 0), (c.nHeight = F(e, `height`) || 0));
-        let t = N(e, `EssentialProperty`);
+        ((c.nWidth = N(e, `width`) || 0), (c.nHeight = N(e, `height`) || 0));
+        let t = j(e, `EssentialProperty`);
         if (!t)
           return (
-            S(`MPD - Representation Thumbnail missing EssentialProperty`), null
+            x(`MPD - Representation Thumbnail missing EssentialProperty`), null
           );
-        let n = I(t, `schemeIdUri`);
+        let n = P(t, `schemeIdUri`);
         if (!n || n != `http://dashif.org/guidelines/thumbnail_tile`)
-          return (S(`MPD - Representation Thumbnail has invalid schema`), null);
-        let r = (I(t, `value`) || ``).split(`x`);
-        if (r.length != 2 || !a(r[0]) || !a(r[1]))
+          return (x(`MPD - Representation Thumbnail has invalid schema`), null);
+        let r = (P(t, `value`) || ``).split(`x`);
+        if (r.length != 2 || !i(r[0]) || !i(r[1]))
           return (
-            S(`MPD - Representation Thumbnail has invalid tile property`), null
+            x(`MPD - Representation Thumbnail has invalid tile property`), null
           );
         ((c.nTileWidthCount = parseInt(r[0])),
           (c.nTileHeightCount = parseInt(r[1])));
@@ -1131,17 +1138,17 @@ var we = class {
     }
     ParseAdaptationSetVTT(e, t) {
       e.rgRoles.push(`subtitle`);
-      let n = t.getElementsByTagName(`Role`);
-      for (let t = 0; t < n.length; t++) {
-        let r = I(n[t], `value`);
-        r && r != `subtitle` && e.rgRoles.push(r);
-      }
-      let r = t.getElementsByTagName(`Representation`);
+      let r = t.getElementsByTagName(`Role`);
       for (let t = 0; t < r.length; t++) {
-        let n = r[t],
-          i = {
-            strID: I(n, `id`),
-            nBandwidth: F(n, `bandwidth`) || 0,
+        let n = P(r[t], `value`);
+        n && n != `subtitle` && e.rgRoles.push(n);
+      }
+      let i = t.getElementsByTagName(`Representation`);
+      for (let t = 0; t < i.length; t++) {
+        let r = i[t],
+          a = {
+            strID: P(r, `id`),
+            nBandwidth: N(r, `bandwidth`) || 0,
             strClosedCaptionFile: ``,
             strMimeType: `text/vtt`,
             segmentTemplate: {
@@ -1152,106 +1159,106 @@ var we = class {
               strInitialization: ``,
             },
           },
-          a = N(n, `BaseURL`),
-          s = a ? a.textContent : ``;
+          o = j(r, `BaseURL`),
+          s = o ? o.textContent : ``;
         if (!s) {
-          S(`Closed Caption File has no BaseURL for (id): ` + i.strID);
+          x(`Closed Caption File has no BaseURL for (id): ` + a.strID);
           continue;
         }
-        ((i.strClosedCaptionFile = R(s, i.strID, 0)),
-          i.strClosedCaptionFile.startsWith(`http`) ||
-            (i.strClosedCaptionFile =
-              this.m_strBaseURL + i.strClosedCaptionFile));
-        let l = c();
-        if (l == `community`) {
-          let e = new URL(i.strClosedCaptionFile).pathname.split(`/video/`)[1];
-          i.strClosedCaptionFile = e
-            ? o.COMMUNITY_BASE_URL + `vtt/video/` + e
+        ((a.strClosedCaptionFile = I(s, a.strID, 0)),
+          a.strClosedCaptionFile.startsWith(`http`) ||
+            (a.strClosedCaptionFile =
+              this.m_strBaseURL + a.strClosedCaptionFile));
+        let c = n();
+        if (c == `community`) {
+          let e = new URL(a.strClosedCaptionFile).pathname.split(`/video/`)[1];
+          a.strClosedCaptionFile = e
+            ? u.COMMUNITY_BASE_URL + `vtt/video/` + e
             : ``;
-        } else if (l == `store`) {
-          let e = new URL(i.strClosedCaptionFile).pathname.split(`/video/`)[1];
-          i.strClosedCaptionFile = e ? o.STORE_BASE_URL + `vtt/video/` + e : ``;
+        } else if (c == `store`) {
+          let e = new URL(a.strClosedCaptionFile).pathname.split(`/video/`)[1];
+          a.strClosedCaptionFile = e ? u.STORE_BASE_URL + `vtt/video/` + e : ``;
         }
-        i.strClosedCaptionFile && e.rgRepresentations.push(i);
+        a.strClosedCaptionFile && e.rgRepresentations.push(a);
       }
     }
     BParse(e, t) {
       let n = new DOMParser().parseFromString(e, `application/xml`),
-        r = fe(n, `MPD`);
+        r = me(n, `MPD`);
       if (!r) return !1;
       let i = r.getAttribute(`type`);
       if (
-        ((this.m_nMinBufferTime = P(r, `minBufferTime`) || 0), i == `dynamic`)
+        ((this.m_nMinBufferTime = M(r, `minBufferTime`) || 0), i == `dynamic`)
       ) {
         if (
           ((this.m_strType = `dynamic`),
-          (this.m_dtAvailabilityStartTime = pe(r, `availabilityStartTime`)),
-          (this.m_dtPublishTime = pe(r, `publishTime`)),
-          (this.m_nMinimumUpdatePeriod = P(r, `minimumUpdatePeriod`) || 0),
-          (this.m_nTimeShiftBufferDepth = P(r, `timeShiftBufferDepth`) || 0),
+          (this.m_dtAvailabilityStartTime = he(r, `availabilityStartTime`)),
+          (this.m_dtPublishTime = he(r, `publishTime`)),
+          (this.m_nMinimumUpdatePeriod = M(r, `minimumUpdatePeriod`) || 0),
+          (this.m_nTimeShiftBufferDepth = M(r, `timeShiftBufferDepth`) || 0),
           !this.m_dtAvailabilityStartTime ||
             !this.m_dtPublishTime ||
             !this.m_nMinimumUpdatePeriod ||
             !this.m_nMinBufferTime)
         )
-          return (S(`MPD - Missing Dynamic Manifest Times`), !1);
+          return (x(`MPD - Missing Dynamic Manifest Times`), !1);
       } else if (i == `static`) {
         if (
           ((this.m_strType = `static`),
           (this.m_nMediaPresentationDuration =
-            P(r, `mediaPresentationDuration`) || 0),
+            M(r, `mediaPresentationDuration`) || 0),
           !this.m_nMinBufferTime || !this.m_nMediaPresentationDuration)
         )
-          return (S(`MPD - Missing Buffer Time or Presentation Duration`), !1);
-      } else return (S(`MPD - Unknown type`), !1);
-      let a = N(r, `BaseURL`);
-      this.m_strBaseURL = a && a.textContent ? a.textContent : ge(t);
-      let o = N(r, `Analytics`);
+          return (x(`MPD - Missing Buffer Time or Presentation Duration`), !1);
+      } else return (x(`MPD - Unknown type`), !1);
+      let a = j(r, `BaseURL`);
+      this.m_strBaseURL = a && a.textContent ? a.textContent : _e(t);
+      let o = j(r, `Analytics`);
       o &&
-        ((this.m_strStatsLink = I(o, `statslink`)),
-        (this.m_strStalledLink = I(o, `stalledlink`)),
-        (this.m_strEventLogLink = I(o, `eventlink`)));
+        ((this.m_strStatsLink = P(o, `statslink`)),
+        (this.m_strStalledLink = P(o, `stalledlink`)),
+        (this.m_strEventLogLink = P(o, `eventlink`)));
       let s = n.getElementsByTagName(`Period`);
-      if (s.length == 0) return (S(`MPD - Missing Periods`), !1);
+      if (s.length == 0) return (x(`MPD - Missing Periods`), !1);
       let c = s[0],
-        l = I(c, `id`),
-        u = P(c, `start`);
-      if (!l || u === null) return (S(`MPD - Missing Period Information`), !1);
+        l = P(c, `id`),
+        u = M(c, `start`);
+      if (!l || u === null) return (x(`MPD - Missing Period Information`), !1);
       let d = {
         strID: l,
         nStart: u,
-        nDuration: P(c, `duration`) || 0,
+        nDuration: M(c, `duration`) || 0,
         rgAdaptationSets: [],
       };
       ((this.m_rgPeriods = []), this.m_rgPeriods.push(d));
       let f = c.getElementsByTagName(`AdaptationSet`);
       for (let e = 0; e < f.length; e++) {
         let t = f[e],
-          n = I(t, `description`),
-          r = I(t, `lang`),
+          n = P(t, `description`),
+          r = P(t, `lang`),
           i = {
-            bSegmentAlignment: me(t, `segmentAlignment`) || !1,
-            bIsTimedText: I(t, `mimeType`) == `text/vtt`,
-            strLanguage: I(t, `lang`),
+            bSegmentAlignment: ge(t, `segmentAlignment`) || !1,
+            bIsTimedText: P(t, `mimeType`) == `text/vtt`,
+            strLanguage: P(t, `lang`),
             bContainsVideo: !1,
             bContainsAudio: !1,
             bContainsThumbnails: !1,
             strDescription: n || r,
-            strForceSub: I(t, `forceSub`),
-            strID: I(t, `id`),
+            strForceSub: P(t, `forceSub`),
+            strID: P(t, `id`),
             rgRoles: [],
             rgRepresentations: [],
           };
         d.rgAdaptationSets.push(i);
         let a = t.getElementsByTagName(`ContentComponent`);
         for (let e = 0; e < a.length; e++) {
-          let t = I(a[e], `contentType`);
+          let t = P(a[e], `contentType`);
           (t == `video` && (i.bContainsVideo = !0),
             t == `audio` && (i.bContainsAudio = !0),
             t == `image` && (i.bContainsThumbnails = !0));
         }
         if (a.length == 0) {
-          let e = I(t, `contentType`);
+          let e = P(t, `contentType`);
           (e == `video` && (i.bContainsVideo = !0),
             e == `audio` && (i.bContainsAudio = !0),
             e == `image` && (i.bContainsThumbnails = !0));
@@ -1262,22 +1269,22 @@ var we = class {
         }
         if (!i.bContainsThumbnails && !i.bSegmentAlignment)
           return (
-            S(`MPD - Only segment aligned dash manifests is supported`), !1
+            x(`MPD - Only segment aligned dash manifests is supported`), !1
           );
         let o = t.getElementsByTagName(`Role`);
         for (let e = 0; e < o.length; e++) {
-          let t = I(o[e], `value`);
+          let t = P(o[e], `value`);
           t && i.rgRoles.push(t);
         }
         let s = null,
-          c = N(t, `SegmentTemplate`);
+          c = j(t, `SegmentTemplate`);
         if (c) {
-          let e = L(c, i, this.m_strBaseURL);
+          let e = F(c, i, this.m_strBaseURL);
           if (!e)
-            return (S(`MPD - Failed to parse found Adaptation template`), !1);
+            return (x(`MPD - Failed to parse found Adaptation template`), !1);
           s = e;
         }
-        let l = I(t, `mimeType`),
+        let l = P(t, `mimeType`),
           u = t.getElementsByTagName(`Representation`);
         for (let e = 0; e < u.length; e++) {
           let t = u[e],
@@ -1290,18 +1297,18 @@ var we = class {
     }
     BUpdate(e) {
       let t = new DOMParser().parseFromString(e, `application/xml`),
-        n = fe(t, `MPD`);
+        n = me(t, `MPD`);
       if (!n) return !1;
       if (this.IsLiveContent()) {
-        switch (I(n, `type`)) {
+        switch (P(n, `type`)) {
           case `dynamic`:
             break;
           case `static`:
-            (S(`Converting MPD from dynamic to static`),
+            (x(`Converting MPD from dynamic to static`),
               (this.m_strType = `static`),
               (this.m_nMediaPresentationDuration =
-                P(n, `mediaPresentationDuration`) || 0),
-              (this.m_nMinBufferTime = P(n, `minBufferTime`) || 0),
+                M(n, `mediaPresentationDuration`) || 0),
+              (this.m_nMinBufferTime = M(n, `minBufferTime`) || 0),
               (this.m_dtAvailabilityStartTime = null),
               (this.m_dtPublishTime = null));
         }
@@ -1310,26 +1317,26 @@ var we = class {
         let r = e[0].getElementsByTagName(`AdaptationSet`);
         for (let e = 0; e < r.length; e++) {
           let t = r[e],
-            n = I(t, `id`),
+            n = P(t, `id`),
             i = this.GetAdaptationByTrackID(n);
           if (i) {
             let e = null,
-              n = N(t, `SegmentTemplate`);
+              n = j(t, `SegmentTemplate`);
             if (n) {
-              let t = L(n, i, this.m_strBaseURL);
+              let t = F(n, i, this.m_strBaseURL);
               if (!t)
                 return (
-                  S(`MPD - Failed to parse found Adaptation template`), !1
+                  x(`MPD - Failed to parse found Adaptation template`), !1
                 );
               e = t;
             }
-            let r = I(t, `mimeType`),
+            let r = P(t, `mimeType`),
               a = t.getElementsByTagName(`Representation`);
             if (a.length > 1)
               for (let t = 0; t < a.length; t++) {
                 let n = a[t],
                   o = this.ParseRepresentation(n, i, e, this.m_strBaseURL, r);
-                if (!o) return (S(`MPD - Failed to parse representation`), !1);
+                if (!o) return (x(`MPD - Failed to parse representation`), !1);
                 let s = null;
                 for (let e of i.rgRepresentations)
                   if (o.strID == e.strID) {
@@ -1344,12 +1351,12 @@ var we = class {
           }
         }
       }
-      let r = N(n, `Analytics`);
+      let r = j(n, `Analytics`);
       return (
         r &&
-          ((this.m_strStatsLink = I(r, `statslink`)),
-          (this.m_strStalledLink = I(r, `stalledlink`)),
-          (this.m_strEventLogLink = I(r, `eventlink`))),
+          ((this.m_strStatsLink = P(r, `statslink`)),
+          (this.m_strStalledLink = P(r, `stalledlink`)),
+          (this.m_strEventLogLink = P(r, `eventlink`))),
         !0
       );
     }
@@ -1411,26 +1418,26 @@ var Ee = class {
       let n = t.end(0) - e;
       return Math.floor(n * 1e3);
     }
-    AppendBuffer(t) {
-      (e(this.m_sourceBuffer != null, `Invalid source buffer`),
-        e(
+    AppendBuffer(e) {
+      (d(this.m_sourceBuffer != null, `Invalid source buffer`),
+        d(
           this.m_eBufferUpdate == 0,
           `Appending to source buffer with operation in flight`,
         ));
       try {
-        (this.m_sourceBuffer.appendBuffer(t), (this.m_eBufferUpdate = 1));
+        (this.m_sourceBuffer.appendBuffer(e), (this.m_eBufferUpdate = 1));
       } catch (e) {
         return e;
       }
       return null;
     }
-    Remove(t, n) {
-      (e(this.m_sourceBuffer != null, `Invalid source buffer`),
-        e(
+    Remove(e, t) {
+      (d(this.m_sourceBuffer != null, `Invalid source buffer`),
+        d(
           this.m_eBufferUpdate == 0,
           `Removing from source buffer with operation in flight`,
         ),
-        this.m_sourceBuffer.remove(t, n),
+        this.m_sourceBuffer.remove(e, t),
         (this.m_eBufferUpdate = 2));
     }
     RemoveAll() {
@@ -1471,9 +1478,9 @@ var Ee = class {
     m_bRemoveBufferState = !1;
     m_bSeekInProgress = !1;
     m_bSourceBufferQuotaExceeded = !1;
-    m_schNextDownload = new p();
+    m_schNextDownload = new g();
     m_xhrDownload = null;
-    m_listeners = new f();
+    m_listeners = new h();
     m_rgDownloadLog = [];
     m_nCurDownloadProgress = 0;
     m_nCurDownloadBitrate = 0;
@@ -1573,7 +1580,7 @@ var Ee = class {
           if (this.ContainsVideo()) {
             let t = e.nHeight || 0,
               n = Math.ceil(e.nBandwidth / 1e3);
-            S(
+            x(
               `${this.GetDebugName()} changing representation to ${t}p at ${n}KB for segment ${this.m_nNextSegment}`,
             );
           }
@@ -1587,14 +1594,14 @@ var Ee = class {
     CreateSourceBuffferIfNeeded(e) {
       if (this.m_sourceBuffer.HasAttachedBuffer()) return;
       if (!this.m_mediaSource) {
-        C(`Create buffer called before media source set`);
+        S(`Create buffer called before media source set`);
         return;
       }
       let t = e.strMimeType + `;codecs=` + e.strCodecs;
       try {
         let e = this.m_mediaSource.addSourceBuffer(t);
         (this.m_sourceBuffer.Attach(e),
-          S(t),
+          x(t),
           this.m_listeners.AddEventListener(
             e,
             `updateend`,
@@ -1645,7 +1652,7 @@ var Ee = class {
     OnSourceBufferUpdateEnd() {
       let e = this.m_callbacks.GetCurrentPlayTime(),
         t = this.m_sourceBuffer.GetAmountBufferedInPlayerMS(e);
-      S(
+      x(
         `${this.GetDebugName()} OnSourceBufferUpdateEnd: [playback=${e}][remaining=${t}][start=${this.m_sourceBuffer.GetBufferedStartSec()}][end=${this.m_sourceBuffer.GetBufferedEndSec()}]`,
       );
       let n = this.m_sourceBuffer.GetBufferState();
@@ -1681,27 +1688,27 @@ var Ee = class {
     }
     ScheduleNextDownload() {
       if ((this.m_schNextDownload.Cancel(), this.m_xhrDownload)) {
-        S(
+        x(
           `${this.GetDebugName()} ScheduleNextDownload - download already going`,
         );
         return;
       }
       if (this.m_bSeekInProgress) {
-        S(`${this.GetDebugName()} ScheduleNextDownload - seeking`);
+        x(`${this.GetDebugName()} ScheduleNextDownload - seeking`);
         return;
       }
       if (this.m_nNextSegment > this.GetMaxSegment()) {
-        S(`${this.GetDebugName()} ScheduleNextDownload - reached max segment`);
+        x(`${this.GetDebugName()} ScheduleNextDownload - reached max segment`);
         return;
       }
       if (!this.m_representation) {
-        C(
+        S(
           `${this.GetDebugName()} ScheduleNextDownload - Called without a representation`,
         );
         return;
       }
       if (!this.m_mapInitSegments.has(this.m_representation.strID)) {
-        (S(
+        (x(
           `${this.GetDebugName()} ScheduleNextDownload - downloading init segment for ${this.m_representation.strID}`,
         ),
           this.DownloadInitSegment(this.m_representation));
@@ -1709,14 +1716,14 @@ var Ee = class {
       }
       let e = Se(this.m_mpd, this.m_representation, this.m_nNextSegment);
       if (e > 0) {
-        (S(`${this.GetDebugName()} ScheduleNextDownload - segment in future`),
+        (x(`${this.GetDebugName()} ScheduleNextDownload - segment in future`),
           this.m_schNextDownload.Schedule(e, this.ScheduleNextDownload));
         return;
       }
       let t = this.m_callbacks.GetCurrentPlayTime(),
         n = this.m_callbacks.GetPlaybackRate();
       if (this.IsSegmentBuffered(this.m_nNextSegment)) {
-        (S(
+        (x(
           `${this.GetDebugName()} ScheduleNextDownload - buffered segment upgrade - downloading now`,
         ),
           this.DownloadNextSegment());
@@ -1724,7 +1731,7 @@ var Ee = class {
       }
       let r = this.GetAmountBufferedMS(t);
       if ((n > 1 && (r /= n), r < Ne * 1e3)) {
-        (S(
+        (x(
           `${this.GetDebugName()} ScheduleNextDownload - have ${r} buffered, desire ${Ne * 1e3} - downloading now`,
         ),
           this.DownloadNextSegment());
@@ -1734,7 +1741,7 @@ var Ee = class {
         a = this.m_sourceBuffer.GetAmountBufferedInPlayerMS(
           this.m_callbacks.GetCurrentPlayTime(),
         );
-      (S(
+      (x(
         `${this.GetDebugName()} ScheduleNextDownload - buffered, schedule later [sleep=${i}ms][buffer=${a}]`,
       ),
         this.m_schNextDownload.Schedule(i, this.ScheduleNextDownload));
@@ -1762,21 +1769,21 @@ var Ee = class {
       let e = xe(this.m_representation, this.m_nNextSegment);
       this.DownloadSegment(this.m_representation, this.m_nNextSegment, e);
     }
-    async DownloadSegment(t, n, r, i = performance.now()) {
-      (e(
+    async DownloadSegment(e, t, n, r = performance.now()) {
+      (d(
         this.m_xhrDownload === null,
         `Trying to download another segment while a download is already in flight`,
       ),
         this.m_schNextDownload.Cancel());
-      let a = this.m_callbacks.GetCDNAuthURLParameter(),
-        o = r;
-      (a && (o = r + a), S(`${this.GetDebugName()} Downloading: ` + o));
-      let s = null,
-        c = performance.now(),
-        l = b.default.CancelToken.source(),
-        u;
+      let i = this.m_callbacks.GetCDNAuthURLParameter(),
+        a = n;
+      (i && (a = n + i), x(`${this.GetDebugName()} Downloading: ` + a));
+      let o = null,
+        s = performance.now(),
+        c = y.default.CancelToken.source(),
+        l;
       try {
-        ((this.m_nCurDownloadProgress = 0), (this.m_xhrDownload = l));
+        ((this.m_nCurDownloadProgress = 0), (this.m_xhrDownload = c));
         let e = {
           cancelToken: this.m_xhrDownload.token,
           timeout: je,
@@ -1784,83 +1791,83 @@ var Ee = class {
           onDownloadProgress: (e) => {
             ((this.m_nCurDownloadProgress = e.loaded / e.total),
               (this.m_nCurDownloadBitrate =
-                (e.loaded * 8 * 1e3) / Math.max(1, performance.now() - c)));
+                (e.loaded * 8 * 1e3) / Math.max(1, performance.now() - s)));
           },
         };
-        s = await b.default.get(o, e);
+        o = await y.default.get(a, e);
       } catch (e) {
-        ((u = e), b.default.isAxiosError(e) && e.response && (s = e.response));
+        ((l = e), y.default.isAxiosError(e) && e.response && (o = e.response));
       }
-      if (!this.m_xhrDownload || this.m_xhrDownload != l) {
-        S(`Throwing away cancelled download: ${o}`);
+      if (!this.m_xhrDownload || this.m_xhrDownload != c) {
+        x(`Throwing away cancelled download: ${a}`);
         return;
       }
-      u && S(`${this.GetDebugName()} Failed to download segment: ${o}`, u);
-      let d = performance.now(),
-        f = Math.floor(performance.now() - c),
-        p = s ? s.status : 0;
+      l && x(`${this.GetDebugName()} Failed to download segment: ${a}`, l);
+      let u = performance.now(),
+        f = Math.floor(performance.now() - s),
+        p = o ? o.status : 0;
       if (((this.m_xhrDownload = null), this.m_bSeekInProgress)) {
-        (S(`${this.GetDebugName()} Throwing away download due to seek: ${o}`),
+        (x(`${this.GetDebugName()} Throwing away download due to seek: ${a}`),
           this.ContinueSeek());
         return;
       }
-      if (!s || s.status != 200) {
-        this.m_stats.LogSegmentDownloadFailure(f, s ? s.status : 444);
-        let e = De;
-        if (d - i > ke) {
+      if (!o || o.status != 200) {
+        this.m_stats.LogSegmentDownloadFailure(f, o ? o.status : 444);
+        let i = De;
+        if (u - r > ke) {
           if (this.m_callbacks.GetTimeoutAfterFailedDownload()) {
-            (S(
-              `${this.GetDebugName()} HTTP download failed.. stopping loader: ${d - i}ms`,
+            (x(
+              `${this.GetDebugName()} HTTP download failed.. stopping loader: ${u - r}ms`,
             ),
               this.DownloadFailed());
             return;
           }
-          e = Oe;
+          i = Oe;
         }
         if (p == 410) {
           ((this.m_nNumConsecutiveDownloadGones += 1),
-            S(
-              `${this.GetDebugName()} HTTP download gone.. informing the player: ${d - i}ms`,
+            x(
+              `${this.GetDebugName()} HTTP download gone.. informing the player: ${u - r}ms`,
             ),
             this.DownloadGone());
           return;
         }
-        this.m_schNextDownload.Schedule(e, () =>
-          this.DownloadSegment(t, n, r, i),
+        this.m_schNextDownload.Schedule(i, () =>
+          this.DownloadSegment(e, t, n, r),
         );
         return;
       }
       this.m_nNumConsecutiveDownloadGones = 0;
-      let m = new Uint8Array(s.data);
-      if (n == Me) this.m_mapInitSegments.set(t.strID, m);
+      let m = new Uint8Array(o.data);
+      if (t == Me) this.m_mapInitSegments.set(e.strID, m);
       else {
-        let e = this.m_rgBufferedSegments.find((e) => e.nSegmentIndex == n);
-        if (!this.BAdvanceNextSegment(n, e)) {
-          (S(
+        let n = this.m_rgBufferedSegments.find((e) => e.nSegmentIndex == t);
+        if (!this.BAdvanceNextSegment(t, n)) {
+          (x(
             `${this.GetDebugName()} Downloaded unexpected segment compared to buffers.. stopping playback`,
           ),
             this.DownloadFailed());
           return;
         }
-        if (e) ((e.representation = t), (e.data = m));
+        if (n) ((n.representation = e), (n.data = m));
         else {
-          let e = ve(t, n),
+          let n = ve(e, t),
             r = this.m_mpd.GetEndTime(),
-            i = V(t);
-          ((i = Math.min((r - e) * 1e3, i)),
+            i = V(e);
+          ((i = Math.min((r - n) * 1e3, i)),
             this.m_rgBufferedSegments.push({
-              representation: t,
-              nSegmentIndex: n,
-              nStartPTS: e,
+              representation: e,
+              nSegmentIndex: t,
+              nStartPTS: n,
               nDurationMS: i,
               data: m,
             }));
         }
-        (this.LogDownload(c, m.length),
+        (this.LogDownload(s, m.length),
           this.UpdateBuffer(),
           this.m_callbacks.OnSegmentDownloaded(this));
       }
-      (S(`HTTP ${p} (${f}ms, ${Math.floor(m.length / 1e3)}k): ${o}`),
+      (x(`HTTP ${p} (${f}ms, ${Math.floor(m.length / 1e3)}k): ${a}`),
         this.ScheduleNextDownload());
     }
     BAdvanceNextSegment(e, t) {
@@ -1896,11 +1903,11 @@ var Ee = class {
         return;
       }
       if (!this.m_sourceBuffer.HasAttachedBuffer()) {
-        S(`No source buffer?`);
+        x(`No source buffer?`);
         return;
       }
       if (!this.m_representation) {
-        C(`Update buffer - no representation?`);
+        S(`Update buffer - no representation?`);
         return;
       }
       let e = this.m_callbacks.GetCurrentPlayTime(),
@@ -1916,7 +1923,7 @@ var Ee = class {
         if (this.m_strLastFedInitSegmentRep != t) {
           let n = this.m_mapInitSegments.get(t);
           if (!n) {
-            (C(
+            (S(
               `${this.GetDebugName()} Missing init segment for representation=${t}`,
             ),
               this.m_callbacks.OnMediaSourceError(this));
@@ -1929,7 +1936,7 @@ var Ee = class {
           ((this.m_bSourceBufferQuotaExceeded = Te(n)),
           n && !this.m_bSourceBufferQuotaExceeded)
         ) {
-          S(`${this.GetDebugName()} MSE Buffer - Exception`, n);
+          x(`${this.GetDebugName()} MSE Buffer - Exception`, n);
           return;
         }
         if (!n) {
@@ -1950,7 +1957,7 @@ var Ee = class {
               (e) => e.nSegmentIndex >= t,
             )),
             (this.m_bSourceBufferQuotaExceeded = !1),
-            S(
+            x(
               `${this.GetDebugName()} Trim MSE buffer before ${n} (segment=${t})`,
             ));
           return;
@@ -1979,7 +1986,7 @@ var Ee = class {
         r = e >= t && e < n;
       if (
         (t == 0 && n == 0 && (r = !1),
-        S(
+        x(
           `${this.GetDebugName()} making an ${r ? `source buffer` : `out of source buffer`} seek to ${e}`,
         ),
         !this.m_bSeekInProgress && r)
@@ -1988,7 +1995,7 @@ var Ee = class {
         return;
       }
       if (!this.m_representation) {
-        C(`Seek without representation?`);
+        S(`Seek without representation?`);
         return;
       }
       let i = H(this.m_mpd, this.m_representation, e * 1e3),
@@ -1997,11 +2004,11 @@ var Ee = class {
         );
       if (a >= 0)
         ((this.m_rgBufferedSegments = this.m_rgBufferedSegments.slice(a)),
-          S(
+          x(
             `Partially buffered seek To Next Segment: ` +
               this.m_nNextSegment +
               ` at approx. ` +
-              w(
+              C(
                 ((this.m_nNextSegment - 1) *
                   this.GetCurrentSegmentDurationMS()) /
                   1e3,
@@ -2012,11 +2019,11 @@ var Ee = class {
         (this.ForceStopDownloads(), (this.m_rgBufferedSegments = []));
         let t = H(this.m_mpd, this.m_representation, e * 1e3);
         ((this.m_nNextSegment = Math.min(t, this.GetMaxSegment())),
-          S(
+          x(
             `Seek To Next Segment: ` +
               this.m_nNextSegment +
               ` at approx. ` +
-              w(
+              C(
                 ((this.m_nNextSegment - 1) *
                   this.GetCurrentSegmentDurationMS()) /
                   1e3,
@@ -2044,7 +2051,7 @@ var Ee = class {
         );
       r &&
         this.m_nNextSegment != r.nSegmentIndex &&
-        (S(
+        (x(
           `Upgrading buffered segment ${r.nSegmentIndex} from rep ${r.representation.strID} to ${this.m_representation.strID}`,
         ),
         this.ForceStopDownloads(),
@@ -2094,16 +2101,16 @@ var Ee = class {
       return this.m_rgDownloadLog.length;
     }
   };
-(s([u], K.prototype, `OnSourceBufferUpdateEnd`, null),
-  s([u], K.prototype, `OnMediaUnsupportedError`, null),
-  s([u], K.prototype, `OnSourceBufferError`, null),
-  s([u], K.prototype, `OnSourceBufferAbort`, null),
-  s([u], K.prototype, `ScheduleNextDownload`, null),
-  s([u], K.prototype, `DownloadInitSegment`, null),
-  s([u], K.prototype, `DownloadNextSegment`, null),
-  s([u], K.prototype, `DownloadFailed`, null),
-  s([u], K.prototype, `DownloadGone`, null),
-  s([u], K.prototype, `CurrentTimeChanged`, null));
+(e([p], K.prototype, `OnSourceBufferUpdateEnd`, null),
+  e([p], K.prototype, `OnMediaUnsupportedError`, null),
+  e([p], K.prototype, `OnSourceBufferError`, null),
+  e([p], K.prototype, `OnSourceBufferAbort`, null),
+  e([p], K.prototype, `ScheduleNextDownload`, null),
+  e([p], K.prototype, `DownloadInitSegment`, null),
+  e([p], K.prototype, `DownloadNextSegment`, null),
+  e([p], K.prototype, `DownloadFailed`, null),
+  e([p], K.prototype, `DownloadGone`, null),
+  e([p], K.prototype, `CurrentTimeChanged`, null));
 var q = `auto`;
 function J(e) {
   return e.id == q;
@@ -2140,8 +2147,8 @@ var Ie = 3e4,
       e
     );
   })({});
-function Z(t) {
-  e(t, `MPD assert failed`);
+function Z(e) {
+  d(e, `MPD assert failed`);
 }
 var Q = class {
   m_elVideo;
@@ -2152,7 +2159,7 @@ var Q = class {
   m_bTimeoutAfterFailedDownload = !0;
   m_bAlwaysStartWithSubtitles = !1;
   m_bMuteOnAutoplayBlocked = !1;
-  m_schUpdateMPD = new p();
+  m_schUpdateMPD = new g();
   m_xhrUpdateMPD = null;
   m_xhrCaptionManifest = null;
   m_mpd = null;
@@ -2165,9 +2172,9 @@ var Q = class {
   m_nLimitFPS = 0;
   m_bIsBuffering = !0;
   m_seekingToTime = null;
-  m_listeners = new f();
+  m_listeners = new h();
   m_resizeObserver = null;
-  m_schPlayerResizeDelay = new p();
+  m_schPlayerResizeDelay = new g();
   m_nPlayerHeightForAuto = 0;
   m_bFirstPlay = !0;
   m_bPlaybackStarted = !1;
@@ -2175,22 +2182,22 @@ var Q = class {
   m_nLastPlaytimeLoaders = 0;
   m_nTimedText = 0;
   m_strActiveTextTrack = null;
-  m_schReportPlayerTrigger = new p();
+  m_schReportPlayerTrigger = new g();
   m_bStatsViewVisible = !1;
-  m_schCaptureDisplayStatsTrigger = new p();
+  m_schCaptureDisplayStatsTrigger = new g();
   m_videoRepSelected = null;
   m_rgCaptions = null;
-  m_stats = new A();
+  m_stats = new O();
   m_bClosing = !1;
   m_hlsTimeOffset = 0;
   m_bUserPlayChoice = !0;
   m_bUserLiveEdgeChoice = !0;
-  m_schFirstFrameThrottler = new p();
+  m_schFirstFrameThrottler = new g();
   m_bookMarkAdapter = null;
-  m_schBookmarkUpdater = new p();
+  m_schBookmarkUpdater = new g();
   m_watchedIntervals = new rt();
   constructor(e) {
-    (y(this),
+    (r(this),
       (this.m_elVideo = e),
       this.m_schReportPlayerTrigger.Schedule(Re * 1e3, this.ReportPlayerStats));
   }
@@ -2202,7 +2209,7 @@ var Q = class {
     let t =
       (e ? new Date(e).getTime() : Date.now()) -
       this.m_mpd.GetAvailabilityStartTime().getTime();
-    (this.m_mpd.StartLiveContentNow(t), S(`server time: ` + e));
+    (this.m_mpd.StartLiveContentNow(t), x(`server time: ` + e));
   }
   GetMPDURL() {
     return this.m_strMPD;
@@ -2222,54 +2229,54 @@ var Q = class {
   SetMuteOnAutoplayBlocked(e) {
     this.m_bMuteOnAutoplayBlocked = e;
   }
-  async PlayMPD(t, n, r, i) {
+  async PlayMPD(e, t, n, r) {
     if (this.m_bClosing) {
-      e(!1, `PlayMPD called on a closed CDASHPlayer`);
+      d(!1, `PlayMPD called on a closed CDASHPlayer`);
       return;
     }
-    ((t = Array.isArray(t) ? t : [t]),
+    ((e = Array.isArray(e) ? e : [e]),
       this.m_stats.StartingPlayback(),
-      (this.m_strCDNAuthURLParameters = i || ``));
-    let a = null;
-    for (let e of t) {
-      let [t, n] = await this.DownloadMPD(e, this.m_strCDNAuthURLParameters);
+      (this.m_strCDNAuthURLParameters = r || ``));
+    let i = null;
+    for (let t of e) {
+      let [e, n] = await this.DownloadMPD(t, this.m_strCDNAuthURLParameters);
       if (!n) {
-        let e =
-          t == 3
+        let t =
+          e == 3
             ? `Failed to download MPD: 410 Gone`
             : `Timed out downloading MPD`;
-        this.CloseWithError(2, e);
+        this.CloseWithError(2, t);
         return;
       }
       let r = new we();
-      if (!r.BParse(n.data, e)) {
+      if (!r.BParse(n.data, t)) {
         this.CloseWithError(2, `Failed to parse MPD file`, this.m_strMPD);
         return;
       }
-      let i = $e(r),
-        o = et(i);
+      let a = $e(r),
+        o = et(a);
       if (
-        ((a = {
-          strMPD: e,
+        ((i = {
+          strMPD: t,
           mpd: r,
           strServerTime: n.headers.date,
-          strCanPlay: i,
+          strCanPlay: a,
           bCanPlay: o,
         }),
         o)
       )
         break;
     }
-    if (!a) this.CloseWithError(2, `Invalid manifest`);
+    if (!i) this.CloseWithError(2, `Invalid manifest`);
     else {
-      if (((this.m_strMPD = a.strMPD), (this.m_mpd = a.mpd), !a.bCanPlay)) {
-        if (!n || !tt(this.m_elVideo)) {
+      if (((this.m_strMPD = i.strMPD), (this.m_mpd = i.mpd), !i.bCanPlay)) {
+        if (!t || !tt(this.m_elVideo)) {
           (this.OnMediaUnsupportedError(), this.Close());
           return;
         }
-        ((this.m_strHLS = n), (this.m_bUseHLSManifest = !0));
+        ((this.m_strHLS = t), (this.m_bUseHLSManifest = !0));
       }
-      (r && (await this.DownloadCaptionManifest(r)),
+      (n && (await this.DownloadCaptionManifest(n)),
         this.DispatchEvent(`valve-metadatachanged`),
         this.IsLiveContent() &&
           (this.m_mpd.GetMinimumUpdatePeriod() > 0 &&
@@ -2277,7 +2284,7 @@ var Q = class {
               this.m_mpd.GetMinimumUpdatePeriod() * 1e3,
               this.UpdateMPD,
             ),
-          this.CalcVideoStartRelativeToSystemClock(a.strServerTime)),
+          this.CalcVideoStartRelativeToSystemClock(i.strServerTime)),
         this.IsLiveContent() || this.m_watchedIntervals.Enable(),
         this.m_bUseHLSManifest
           ? ((this.m_elVideo.src = this.m_strHLS),
@@ -2342,13 +2349,13 @@ var Q = class {
       for (let t of this.m_mpd.GetTimedTextAdaptionSet(0))
         t.rgRepresentations.length != 0 &&
           t.rgRepresentations[0].strClosedCaptionFile &&
-          t.strLanguage in g &&
+          t.strLanguage in v &&
           e.push({
             m_strURL: t.rgRepresentations[0].strClosedCaptionFile,
             m_strLanguageBCP47: t.strLanguage,
           });
     this.m_nTimedText = 0;
-    let t = l(o.LANGUAGE);
+    let t = l(u.LANGUAGE);
     for (let n of e) {
       let e = document.createElement(`track`);
       ((e.kind = `captions`),
@@ -2356,7 +2363,7 @@ var Q = class {
         (e.srclang = n.m_strLanguageBCP47),
         (e.src = n.m_strURL),
         (this.m_bAlwaysStartWithSubtitles || t != 0) &&
-          g[n.m_strLanguageBCP47] == t &&
+          v[n.m_strLanguageBCP47] == t &&
           (e.default = !0),
         this.m_elVideo.appendChild(e),
         (this.m_nTimedText += 1));
@@ -2365,7 +2372,7 @@ var Q = class {
   SetSubtitles(e) {
     for (let t = 0; t < this.m_elVideo.textTracks.length; t++) {
       let n = this.m_elVideo.textTracks[t];
-      n.mode = g[n.language] == e ? `showing` : `disabled`;
+      n.mode = v[n.language] == e ? `showing` : `disabled`;
     }
   }
   CheckActiveTextTrack() {
@@ -2431,7 +2438,7 @@ var Q = class {
       (this.m_videoRepSelected = null),
       (this.m_rgCaptions = null),
       this.m_stats && this.m_stats.GetFPSMonitor().Close(),
-      (this.m_stats = new A()),
+      (this.m_stats = new O()),
       (this.m_bFirstPlay = !0),
       (this.m_bPlaybackStarted = !1),
       (this.m_bPlaybackEnded = !1),
@@ -2459,26 +2466,26 @@ var Q = class {
   IsLiveContent() {
     return this.m_mpd ? this.m_mpd.IsLiveContent() : !1;
   }
-  async DownloadMPD(t, n) {
-    if (((n ||= ``), this.m_xhrUpdateMPD))
-      return (e(!1, `Multiple MPD download requests`), [2, null]);
-    let r = performance.now();
-    for (; performance.now() - r < Ie;) {
-      let e = null;
+  async DownloadMPD(e, t) {
+    if (((t ||= ``), this.m_xhrUpdateMPD))
+      return (d(!1, `Multiple MPD download requests`), [2, null]);
+    let n = performance.now();
+    for (; performance.now() - n < Ie;) {
+      let n = null;
       try {
-        this.m_xhrUpdateMPD = b.default.CancelToken.source();
-        let r = t + n;
-        e = await b.default.get(r, { cancelToken: this.m_xhrUpdateMPD.token });
+        this.m_xhrUpdateMPD = y.default.CancelToken.source();
+        let r = e + t;
+        n = await y.default.get(r, { cancelToken: this.m_xhrUpdateMPD.token });
       } catch {}
       if (((this.m_xhrUpdateMPD = null), this.m_bClosing)) return [4, null];
-      if (e && e.status == 200) return [1, e];
-      if (e && e.status == 410) return [3, null];
-      (S(`Failed to download, will retry: ` + this.m_strMPD), await te(200));
+      if (n && n.status == 200) return [1, n];
+      if (n && n.status == 410) return [3, null];
+      (x(`Failed to download, will retry: ` + this.m_strMPD), await re(200));
     }
-    return (S(`Failed to download: ` + this.m_strMPD), [2, null]);
+    return (x(`Failed to download: ` + this.m_strMPD), [2, null]);
   }
   async UpdateMPD() {
-    (Z(this.m_mpd), S(`Updating MPD in player from: ` + this.m_strMPD));
+    (Z(this.m_mpd), x(`Updating MPD in player from: ` + this.m_strMPD));
     let [e, t] = await this.DownloadMPD(
       this.m_strMPD,
       this.m_strCDNAuthURLParameters,
@@ -2504,8 +2511,8 @@ var Q = class {
   async DownloadCaptionManifest(e) {
     let t = null;
     try {
-      ((this.m_xhrCaptionManifest = b.default.CancelToken.source()),
-        (t = await b.default.get(e, {
+      ((this.m_xhrCaptionManifest = y.default.CancelToken.source()),
+        (t = await y.default.get(e, {
           cancelToken: this.m_xhrCaptionManifest.token,
         })));
     } catch {
@@ -2516,7 +2523,7 @@ var Q = class {
     if (n && Array.isArray(n.captions)) {
       this.m_rgCaptions = [];
       for (let t of n.captions) {
-        if (!t.url || !t.lang || !(t.lang in g)) continue;
+        if (!t.url || !t.lang || !(t.lang in v)) continue;
         let n = new URL(t.url, e).href;
         this.m_rgCaptions.push({ m_strURL: n, m_strLanguageBCP47: t.lang });
       }
@@ -2525,7 +2532,7 @@ var Q = class {
   }
   CloseWithError(e, ...t) {
     this.m_bClosing ||
-      (this.DispatchEvent(`valve-downloadfailed`, e), this.Close(), S(...t));
+      (this.DispatchEvent(`valve-downloadfailed`, e), this.Close(), x(...t));
   }
   BCreateLoaders() {
     Z(this.m_mpd);
@@ -2635,7 +2642,7 @@ var Q = class {
         this.OnLoadedMetadata,
       ),
       (this.m_nPlayerHeightForAuto = this.GetVideoPlayerHeight()),
-      (this.m_resizeObserver = ee(this.m_elVideo, this.OnPlayerResize)));
+      (this.m_resizeObserver = ne(this.m_elVideo, this.OnPlayerResize)));
   }
   OnPlayerResize(e, t) {
     (this.m_schPlayerResizeDelay.Cancel(),
@@ -2645,8 +2652,8 @@ var Q = class {
           this.UpdateVideoRepresentation(!0));
       }));
   }
-  OnMediaSourceOpen(t) {
-    (e(this.m_mediaSource, `Missing Media Source`), S(`OnMediaSourceOpen`));
+  OnMediaSourceOpen(e) {
+    (d(this.m_mediaSource, `Missing Media Source`), x(`OnMediaSourceOpen`));
     for (let e of this.m_rgLoaders) e.SetMediaSource(this.m_mediaSource);
     this.BeginPlayback();
   }
@@ -2654,15 +2661,15 @@ var Q = class {
     !this.m_bClosing && e.target == this.m_mediaSource && this.StopDownloads();
   }
   OnMediaSourceEnded(e) {
-    (S(`OnMediaSourceEnded`, e), this.HandleMediaSourceError(e));
+    (x(`OnMediaSourceEnded`, e), this.HandleMediaSourceError(e));
   }
   OnMediaSourceClose(e) {
-    (S(`OnMediaSourceClose`, e), this.HandleMediaSourceError(e));
+    (x(`OnMediaSourceClose`, e), this.HandleMediaSourceError(e));
   }
   OnVideoWaiting(e) {
     if (this.m_mpd) {
       if (this.IsAtEnd())
-        (S(
+        (x(
           `pausing playback due to OnVideoWaiting (endTime=${this.m_mpd.GetEndTime()}, currentPlaytime=${this.GetCurrentPlayTime()} )`,
         ),
           this.EndPlayback());
@@ -2679,7 +2686,7 @@ var Q = class {
             t = this.m_elVideo.buffered;
           for (let n = 0; n < t.length; ++n)
             if (
-              (S(
+              (x(
                 `OnVideoWaiting buffer ` +
                   n +
                   ` start:` +
@@ -2691,7 +2698,7 @@ var Q = class {
               ),
               t.start(n) <= e && e <= t.end(n))
             ) {
-              (S(`OnVideoWaiting - time splitting, jumping to buffer ` + n),
+              (x(`OnVideoWaiting - time splitting, jumping to buffer ` + n),
                 this.Seek(t.start(n)));
               return;
             }
@@ -2710,7 +2717,7 @@ var Q = class {
             (r &&
               !t.BIsCurrentRepresentation(r) &&
               (t.ChangeRepresentation(r, !1),
-              S(
+              x(
                 `OnVideoWaiting - Stalled, forced restart download at resolution: ` +
                   r.nWidth +
                   `x` +
@@ -2723,13 +2730,13 @@ var Q = class {
               this.Seek(this.m_elVideo.currentTime));
           }
           e &&
-            S(
+            x(
               `OnVideoWaiting - Stalled, already at lowest resolution. No action taken. BHasLoader: ` +
                 (t != null),
             );
         } else {
           let e = this.m_videoRepSelected;
-          S(
+          x(
             `OnVideoWaiting - Stalled, user explicitly chose a resolution: ${e.nWidth}x${e.nHeight}@${e.nFrameRate}`,
           );
         }
@@ -2747,7 +2754,7 @@ var Q = class {
     this.m_stats.GetFPSMonitor().SetWindowResized();
   }
   OnVideoError(e) {
-    S(`OnVideoError`);
+    x(`OnVideoError`);
   }
   OnVideoCanPlay(e) {
     (this.m_bIsBuffering || (this.m_bUserPlayChoice && this.PlayOnElement()),
@@ -2803,7 +2810,7 @@ var Q = class {
       ) {
         let t = e - this.m_elVideo.currentTime;
         ((this.m_elVideo.playbackRate = Y),
-          S(
+          x(
             `User is behind by ` +
               t.toFixed(2) +
               ` seconds, increasing playback speed to catch-up to live edge.`,
@@ -2812,7 +2819,7 @@ var Q = class {
         this.m_elVideo.playbackRate == Y &&
           this.m_elVideo.currentTime >= e - qe &&
           ((this.m_elVideo.playbackRate = X),
-          S(`User is caught up, returning to normal playrate`));
+          x(`User is caught up, returning to normal playrate`));
     } else {
       let e = this.GetAvailableVideoStartTime(),
         t = this.GetBufferedLiveEdgeTime() - e;
@@ -2875,7 +2882,7 @@ var Q = class {
       let t = Math.floor(this.m_mpd.GetDurationSinceStarted() / 1e3),
         n = this.GetBufferedLiveEdgeTime(),
         r = this.m_mpd.GetTimeShiftBufferDepth();
-      ((e = r ? t - r + Ge : 0), (e = i(e, 0, n)));
+      ((e = r ? t - r + Ge : 0), (e = f(e, 0, n)));
     } else e = this.m_mpd.GetStartTime();
     return e;
   }
@@ -2926,7 +2933,7 @@ var Q = class {
     return this.m_strCDNAuthURLParameters;
   }
   OnSegmentDownloaded(e) {
-    (S(e.GetDebugName() + ` OnSegmentDownloaded`),
+    (x(e.GetDebugName() + ` OnSegmentDownloaded`),
       this.UpdateVideoRepresentation(!1),
       this.OnVideoBufferProgress(),
       e == this.GetVideoLoader() &&
@@ -2942,18 +2949,18 @@ var Q = class {
     try {
       await this.m_elVideo.play();
     } catch (e) {
-      ((t = e), S(`Failed to play video`, e));
+      ((t = e), x(`Failed to play video`, e));
     }
     let n = this.BHasTimedText() || this.m_bMuteOnAutoplayBlocked;
     if ($(t) && !this.m_elVideo.muted && n) {
-      (S(`Trying to play again, this time muted with subtitles`),
+      (x(`Trying to play again, this time muted with subtitles`),
         (t = void 0),
         (this.m_elVideo.muted = !0),
-        this.SetSubtitles(l(o.LANGUAGE)));
+        this.SetSubtitles(l(u.LANGUAGE)));
       try {
         await this.m_elVideo.play();
       } catch (e) {
-        ((t = e), S(`Failed to play video when muted`, e));
+        ((t = e), x(`Failed to play video when muted`, e));
       }
     }
     e && $(t) && this.DispatchEvent(`valve-userinputneeded`);
@@ -2987,7 +2994,7 @@ var Q = class {
       ? this.Seek(
           this.GetCurrentPlayTime() + e.GetCurrentSegmentDurationMS() / 1e3,
         )
-      : (S(
+      : (x(
           `OnSegmentDownloadGone: too many consecutive 'gone', erroring the download: ` +
             e.GetNumConsecutiveDownloadGones(),
         ),
@@ -3024,14 +3031,14 @@ var Q = class {
   BeginPlaybackHLS() {
     ((this.m_bPlaybackStarted = !0),
       (this.m_seekingToTime = null),
-      S(`Starting HLS playback at 0`),
+      x(`Starting HLS playback at 0`),
       this.Seek(0));
   }
   BeginPlayback() {
     Z(this.m_mpd);
     let e = this.GetVideoLoader();
     if (!e || this.m_bUseHLSManifest) {
-      S(`No video loader for playback?`);
+      x(`No video loader for playback?`);
       return;
     }
     let t = this.DetermineBestVideoRepresentation();
@@ -3059,7 +3066,7 @@ var Q = class {
       this.SetTrackBufferMS(i);
       let a = this.GetBufferedLiveEdgeTime();
       ((n = this.GetPlaybackStartTime(a)),
-        S(
+        x(
           `Begin playback of live content [this.buffer=${this.m_nTrackBufferMS}][nStartTime=${n}][nLiveEdge=${a}]`,
         ));
     } else
@@ -3068,11 +3075,11 @@ var Q = class {
         this.m_bookMarkAdapter &&
           ((n = this.m_bookMarkAdapter.GetBeginPlaytime()),
           this.m_mpd.GetEndTime() - n < Be && (n = 0)),
-        S(
+        x(
           `Begin playback of non-live content [this.buffer=${this.m_nTrackBufferMS}][nStartTime=${n}]`,
         ));
     ((this.m_seekingToTime = null),
-      S(`Starting playback at ` + n),
+      x(`Starting playback at ` + n),
       this.m_stats.SetSegmentDurationMS(e.GetCurrentSegmentDurationMS()),
       this.m_stats.SetAnalyticLinks(
         this.m_mpd.GetStatsLink(),
@@ -3098,7 +3105,7 @@ var Q = class {
         !e.BIsCurrentRepresentation(t) &&
         (e.ChangeRepresentation(t, !1),
         e.ForceRestartDownload(),
-        S(
+        x(
           `Video download progressing too slowly, choosing ` +
             t.nWidth +
             `x` +
@@ -3110,45 +3117,45 @@ var Q = class {
     }
   }
   DetermineBestVideoRepresentation() {
-    let t = this.GetVideoLoader();
-    e(t, `Missing video loader`);
-    let n = this.GetAudioLoader(),
-      r = n && n != t ? n.GetEstimatedAudioRate() : 0,
-      i = t.GetAvgDownloadRateSampleCount() > 0 ? t.GetAvgDownloadRate() : -1,
-      a = Qe(this.m_nPlayerHeightForAuto),
-      o = t.GetRepresentationsCount() - 1,
-      s = t.GetAdaptation().rgRepresentations[o];
-    for (let e = o - 1; e >= 0; e--) {
-      let n = t.GetAdaptation().rgRepresentations[e],
-        o = (n.nBandwidth + r) * this.m_elVideo.playbackRate * 1.15;
-      if (i > 0 && i < o) {
-        S(`Video select: Skipping ${e} due to rate: [avg=${i}][required=${o}]`);
+    let e = this.GetVideoLoader();
+    d(e, `Missing video loader`);
+    let t = this.GetAudioLoader(),
+      n = t && t != e ? t.GetEstimatedAudioRate() : 0,
+      r = e.GetAvgDownloadRateSampleCount() > 0 ? e.GetAvgDownloadRate() : -1,
+      i = Qe(this.m_nPlayerHeightForAuto),
+      a = e.GetRepresentationsCount() - 1,
+      o = e.GetAdaptation().rgRepresentations[a];
+    for (let t = a - 1; t >= 0; t--) {
+      let a = e.GetAdaptation().rgRepresentations[t],
+        s = (a.nBandwidth + n) * this.m_elVideo.playbackRate * 1.15;
+      if (r > 0 && r < s) {
+        x(`Video select: Skipping ${t} due to rate: [avg=${r}][required=${s}]`);
         continue;
       }
-      let c = n.nFrameRate || 0;
+      let c = a.nFrameRate || 0;
       if (this.IsLiveContent() && c > We) {
-        let t = this.m_stats.GetFPSMonitor(),
-          n = t.BHasCurrentFPS() && Math.ceil(t.GetCurrentFPS()) < 29;
-        if (t.BIsDroppingFrames() || n) {
-          S(
-            `Video select: Skipping ${e} due to dropping frames and high FPS representation: [fps:${c}]`,
+        let e = this.m_stats.GetFPSMonitor(),
+          n = e.BHasCurrentFPS() && Math.ceil(e.GetCurrentFPS()) < 29;
+        if (e.BIsDroppingFrames() || n) {
+          x(
+            `Video select: Skipping ${t} due to dropping frames and high FPS representation: [fps:${c}]`,
           );
           continue;
         }
       }
       if (this.m_nLimitFPS > 0 && c > this.m_nLimitFPS) {
-        S(`Video select: Skipping ${e} due to frame rate limit`);
+        x(`Video select: Skipping ${t} due to frame rate limit`);
         continue;
       }
-      let l = s.nHeight || 0,
-        u = n.nHeight || 0;
-      if (a > 0 && l > 0 && u > 0 && u > a) {
-        S(`Video select: Stopped at ${l} due to player dimensions`);
+      let l = o.nHeight || 0,
+        u = a.nHeight || 0;
+      if (i > 0 && l > 0 && u > 0 && u > i) {
+        x(`Video select: Stopped at ${l} due to player dimensions`);
         break;
       }
-      s = n;
+      o = a;
     }
-    return s;
+    return o;
   }
   UpdateVideoRepresentation(e) {
     if (this.m_videoRepSelected) return;
@@ -3157,14 +3164,14 @@ var Q = class {
     let n = this.DetermineBestVideoRepresentation();
     t.ChangeRepresentation(n, e);
   }
-  GetPlaybackStartTime(t) {
-    if (!this.m_seekingToTime) return t;
-    e(this.m_bPlaybackStarted, `Missing mpd info to calculate seek time`);
-    let n =
+  GetPlaybackStartTime(e) {
+    if (!this.m_seekingToTime) return e;
+    d(this.m_bPlaybackStarted, `Missing mpd info to calculate seek time`);
+    let t =
       this.m_seekingToTime.eSeekType == 1
         ? this.GetAvailableVideoStartTime()
         : 0;
-    return this.m_seekingToTime.nTime + n;
+    return this.m_seekingToTime.nTime + t;
   }
   CanSeek() {
     return !0;
@@ -3178,12 +3185,12 @@ var Q = class {
     t == 1 && (e += this.GetAvailableVideoStartTime());
     let n = this.GetAvailableVideoStartTime(),
       r = this.GetBufferedLiveEdgeTime(),
-      a = e;
-    ((e = i(e, n, r)),
-      e != a && S(`Seek time ${a} was clamped to the range ${n} to ${r}`),
+      i = e;
+    ((e = f(e, n, r)),
+      e != i && x(`Seek time ${i} was clamped to the range ${n} to ${r}`),
       (this.m_bUserLiveEdgeChoice = e >= r - 5));
-    let o = this.m_elVideo.paused;
-    if ((o || this.m_elVideo.pause(), this.m_bUseHLSManifest))
+    let a = this.m_elVideo.paused;
+    if ((a || this.m_elVideo.pause(), this.m_bUseHLSManifest))
       ((this.m_elVideo.currentTime = e - this.m_hlsTimeOffset),
         this.PlayOnElement(),
         this.DispatchEvent(`valve-bufferupdate`));
@@ -3192,7 +3199,7 @@ var Q = class {
         (this.m_seekingToTime = { nTime: e, eSeekType: 0 }));
       for (let t of this.m_rgLoaders) t.Seek(e);
       (this.DispatchEvent(`valve-bufferupdate`),
-        o && this.OnVideoBufferProgress());
+        a && this.OnVideoBufferProgress());
     }
     return e;
   }
@@ -3213,7 +3220,7 @@ var Q = class {
     this.m_elVideo.muted = e;
   }
   SetVolume(e) {
-    ((e = i(e, 0, 1)), (this.m_elVideo.volume = e));
+    ((e = f(e, 0, 1)), (this.m_elVideo.volume = e));
   }
   GetVolume() {
     return this.m_elVideo.volume;
@@ -3327,7 +3334,7 @@ var Q = class {
       (e += Math.floor(this.m_mpd.GetThumbnailDurationMS() / 1e3)));
     let t = this.GetAvailableVideoStartTime(),
       n = this.GetBufferedLiveEdgeTime();
-    return ((e = i(e, t, n)), this.m_mpd.GetThumbnail(e * 1e3));
+    return ((e = f(e, t, n)), this.m_mpd.GetThumbnail(e * 1e3));
   }
   BHasTimedText() {
     return this.m_nTimedText > 0;
@@ -3339,7 +3346,7 @@ var Q = class {
     if (!this.m_mpd) return [];
     let e = [];
     for (let t of this.m_elVideo.textTracks)
-      e.push({ m_eLanguage: g[t.language], m_strLabel: t.label });
+      e.push({ m_eLanguage: v[t.language], m_strLabel: t.label });
     return e;
   }
   GetMaxWidthAndHeight() {
@@ -3350,45 +3357,45 @@ var Q = class {
     return { nWidth: t.nWidth || 0, nHeight: t.nHeight || 0 };
   }
 };
-(s([_], Q.prototype, `m_nTimedText`, void 0),
-  s([v], Q.prototype, `InitTimedText`, null),
-  s([u], Q.prototype, `CheckActiveTextTrack`, null),
-  s([u], Q.prototype, `OnLoadedMetadataForHLS`, null),
-  s([u], Q.prototype, `OnVisibilityChangeForHLS`, null),
-  s([u], Q.prototype, `OnEndedForHLS`, null),
-  s([u], Q.prototype, `UpdateMPD`, null),
-  s([u], Q.prototype, `OnPlayerResize`, null),
-  s([u], Q.prototype, `OnMediaSourceOpen`, null),
-  s([u], Q.prototype, `HandleMediaSourceError`, null),
-  s([u], Q.prototype, `OnMediaSourceEnded`, null),
-  s([u], Q.prototype, `OnMediaSourceClose`, null),
-  s([u], Q.prototype, `OnVideoWaiting`, null),
-  s([u], Q.prototype, `OnVideoPause`, null),
-  s([u], Q.prototype, `OnVideoResize`, null),
-  s([u], Q.prototype, `OnVideoError`, null),
-  s([u], Q.prototype, `OnVideoCanPlay`, null),
-  s([u], Q.prototype, `OnVideoCanPlayHLS`, null),
-  s([u], Q.prototype, `OnLoadedMetadata`, null),
-  s([u], Q.prototype, `GetCurrentPlayTime`, null),
-  s([u], Q.prototype, `GetBufferedEndTime`, null),
-  s([u], Q.prototype, `OnVideoTimeUpdate`, null),
-  s([u], Q.prototype, `SendUpdateToBookmarkServiceIfNeeded`, null),
-  s([u], Q.prototype, `OnVideoPlay`, null),
-  s([u], Q.prototype, `OnVideoSeeking`, null),
-  s([u], Q.prototype, `OnVideoSeeked`, null),
-  s([u], Q.prototype, `GetPlaybackRate`, null),
-  s([u], Q.prototype, `GetTimeoutAfterFailedDownload`, null),
-  s([u], Q.prototype, `GetCDNAuthURLParameter`, null),
-  s([u], Q.prototype, `OnSegmentDownloaded`, null),
-  s([u], Q.prototype, `OnSegmentBuffered`, null),
-  s([u], Q.prototype, `PlayOnElement`, null),
-  s([u], Q.prototype, `OnSegmentDownloadFailed`, null),
-  s([u], Q.prototype, `OnSegmentDownloadGone`, null),
-  s([u], Q.prototype, `OnMediaUnsupportedError`, null),
-  s([u], Q.prototype, `OnMediaSourceError`, null),
-  s([u], Q.prototype, `VerifyFirstSegmentDownloadProgress`, null),
-  s([u], Q.prototype, `ReportPlayerStats`, null),
-  s([v.bound], Q.prototype, `CaptureStatsForDisplay`, null));
+(e([t], Q.prototype, `m_nTimedText`, void 0),
+  e([o], Q.prototype, `InitTimedText`, null),
+  e([p], Q.prototype, `CheckActiveTextTrack`, null),
+  e([p], Q.prototype, `OnLoadedMetadataForHLS`, null),
+  e([p], Q.prototype, `OnVisibilityChangeForHLS`, null),
+  e([p], Q.prototype, `OnEndedForHLS`, null),
+  e([p], Q.prototype, `UpdateMPD`, null),
+  e([p], Q.prototype, `OnPlayerResize`, null),
+  e([p], Q.prototype, `OnMediaSourceOpen`, null),
+  e([p], Q.prototype, `HandleMediaSourceError`, null),
+  e([p], Q.prototype, `OnMediaSourceEnded`, null),
+  e([p], Q.prototype, `OnMediaSourceClose`, null),
+  e([p], Q.prototype, `OnVideoWaiting`, null),
+  e([p], Q.prototype, `OnVideoPause`, null),
+  e([p], Q.prototype, `OnVideoResize`, null),
+  e([p], Q.prototype, `OnVideoError`, null),
+  e([p], Q.prototype, `OnVideoCanPlay`, null),
+  e([p], Q.prototype, `OnVideoCanPlayHLS`, null),
+  e([p], Q.prototype, `OnLoadedMetadata`, null),
+  e([p], Q.prototype, `GetCurrentPlayTime`, null),
+  e([p], Q.prototype, `GetBufferedEndTime`, null),
+  e([p], Q.prototype, `OnVideoTimeUpdate`, null),
+  e([p], Q.prototype, `SendUpdateToBookmarkServiceIfNeeded`, null),
+  e([p], Q.prototype, `OnVideoPlay`, null),
+  e([p], Q.prototype, `OnVideoSeeking`, null),
+  e([p], Q.prototype, `OnVideoSeeked`, null),
+  e([p], Q.prototype, `GetPlaybackRate`, null),
+  e([p], Q.prototype, `GetTimeoutAfterFailedDownload`, null),
+  e([p], Q.prototype, `GetCDNAuthURLParameter`, null),
+  e([p], Q.prototype, `OnSegmentDownloaded`, null),
+  e([p], Q.prototype, `OnSegmentBuffered`, null),
+  e([p], Q.prototype, `PlayOnElement`, null),
+  e([p], Q.prototype, `OnSegmentDownloadFailed`, null),
+  e([p], Q.prototype, `OnSegmentDownloadGone`, null),
+  e([p], Q.prototype, `OnMediaUnsupportedError`, null),
+  e([p], Q.prototype, `OnMediaSourceError`, null),
+  e([p], Q.prototype, `VerifyFirstSegmentDownloadProgress`, null),
+  e([p], Q.prototype, `ReportPlayerStats`, null),
+  e([o.bound], Q.prototype, `CaptureStatsForDisplay`, null));
 function Qe(e) {
   return e < 410 ? 480 : e < 600 ? 720 : e < 910 ? 1080 : 2 ** 53 - 1;
 }
@@ -3426,7 +3433,7 @@ function $(e) {
   return !!e && e instanceof Error && e.name == `NotAllowedError`;
 }
 function nt(e) {
-  return e in g ? h(`#Language_` + t(g[e])) : ``;
+  return e in v ? _(`#Language_` + c(v[e])) : ``;
 }
 var rt = class {
   m_bEnabled = !1;
@@ -3493,12 +3500,12 @@ var rt = class {
 };
 export {
   q as a,
-  oe as c,
+  se as c,
   J as i,
-  w as l,
+  C as l,
   Xe as n,
-  A as o,
+  O as o,
   Ze as r,
-  ae as s,
+  oe as s,
   Q as t,
 };

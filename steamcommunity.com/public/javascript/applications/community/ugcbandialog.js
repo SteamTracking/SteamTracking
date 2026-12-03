@@ -2,19 +2,19 @@
  ****/
 
 import { o as e } from "./chunk~f025431ab0.js";
-import { Pt as t, at as n } from "./chunk~01cfc309bf.js";
+import { It as t, st as n } from "./chunk~01cfc309bf.js";
 import { t as r } from "./chunk~5412a9f1de.js";
 import { t as i } from "./chunk~91ffd0567f.js";
 import { n as a, t as o } from "./chunk~62cf132e0e.js";
 import { n as s, r as c } from "./chunk~75db1bf948.js";
 import {
   $ as l,
-  B as u,
-  G as d,
-  Nt as f,
-  Yf as p,
-  b as m,
-  hm as h,
+  Ap as u,
+  B as d,
+  G as f,
+  Nt as p,
+  Zf as m,
+  b as h,
   jt as g,
   tt as _,
   vf as v,
@@ -23,69 +23,69 @@ import {
 } from "./main.js";
 var x = {};
 ((x.arabic = () =>
-  p(() => import(`./chunk~95d786be91.js`), [], import.meta.url)),
+  m(() => import(`./chunk~95d786be91.js`), [], import.meta.url)),
   (x.brazilian = () =>
-    p(() => import(`./chunk~dfa4978ea4.js`), [], import.meta.url)),
+    m(() => import(`./chunk~dfa4978ea4.js`), [], import.meta.url)),
   (x.bulgarian = () =>
-    p(() => import(`./chunk~be9cef9ce0.js`), [], import.meta.url)),
+    m(() => import(`./chunk~be9cef9ce0.js`), [], import.meta.url)),
   (x.czech = () =>
-    p(() => import(`./chunk~ff406c26c2.js`), [], import.meta.url)),
+    m(() => import(`./chunk~ff406c26c2.js`), [], import.meta.url)),
   (x.danish = () =>
-    p(() => import(`./chunk~6faba78d92.js`), [], import.meta.url)),
+    m(() => import(`./chunk~6faba78d92.js`), [], import.meta.url)),
   (x.dutch = () =>
-    p(() => import(`./chunk~cabf7c4dda.js`), [], import.meta.url)),
+    m(() => import(`./chunk~cabf7c4dda.js`), [], import.meta.url)),
   (x.english = () =>
-    p(() => import(`./chunk~926d337c98.js`), [], import.meta.url)),
+    m(() => import(`./chunk~926d337c98.js`), [], import.meta.url)),
   (x.finnish = () =>
-    p(() => import(`./chunk~d1b17adbd0.js`), [], import.meta.url)),
+    m(() => import(`./chunk~d1b17adbd0.js`), [], import.meta.url)),
   (x.french = () =>
-    p(() => import(`./chunk~4bf1d2292c.js`), [], import.meta.url)),
+    m(() => import(`./chunk~4bf1d2292c.js`), [], import.meta.url)),
   (x.german = () =>
-    p(() => import(`./chunk~065ae91bd4.js`), [], import.meta.url)),
+    m(() => import(`./chunk~065ae91bd4.js`), [], import.meta.url)),
   (x.greek = () =>
-    p(() => import(`./chunk~67c921ccbb.js`), [], import.meta.url)),
+    m(() => import(`./chunk~67c921ccbb.js`), [], import.meta.url)),
   (x.hungarian = () =>
-    p(() => import(`./chunk~310d1ff6b2.js`), [], import.meta.url)),
+    m(() => import(`./chunk~310d1ff6b2.js`), [], import.meta.url)),
   (x.indonesian = () =>
-    p(() => import(`./chunk~e71c459a7f.js`), [], import.meta.url)),
+    m(() => import(`./chunk~e71c459a7f.js`), [], import.meta.url)),
   (x.italian = () =>
-    p(() => import(`./chunk~ea397e3eb7.js`), [], import.meta.url)),
+    m(() => import(`./chunk~ea397e3eb7.js`), [], import.meta.url)),
   (x.japanese = () =>
-    p(() => import(`./chunk~5fa3b8e767.js`), [], import.meta.url)),
+    m(() => import(`./chunk~5fa3b8e767.js`), [], import.meta.url)),
   (x.koreana = () =>
-    p(() => import(`./chunk~8f1c0a797a.js`), [], import.meta.url)),
+    m(() => import(`./chunk~8f1c0a797a.js`), [], import.meta.url)),
   (x.latam = () =>
-    p(() => import(`./chunk~da45a491dd.js`), [], import.meta.url)),
+    m(() => import(`./chunk~da45a491dd.js`), [], import.meta.url)),
   (x.malay = () =>
-    p(() => import(`./chunk~101e172848.js`), [], import.meta.url)),
+    m(() => import(`./chunk~101e172848.js`), [], import.meta.url)),
   (x.norwegian = () =>
-    p(() => import(`./chunk~236883e4cc.js`), [], import.meta.url)),
+    m(() => import(`./chunk~236883e4cc.js`), [], import.meta.url)),
   (x.polish = () =>
-    p(() => import(`./chunk~e76d643d11.js`), [], import.meta.url)),
+    m(() => import(`./chunk~e76d643d11.js`), [], import.meta.url)),
   (x.portuguese = () =>
-    p(() => import(`./chunk~cf8d3212f3.js`), [], import.meta.url)),
+    m(() => import(`./chunk~cf8d3212f3.js`), [], import.meta.url)),
   (x.romanian = () =>
-    p(() => import(`./chunk~75c2101ce6.js`), [], import.meta.url)),
+    m(() => import(`./chunk~75c2101ce6.js`), [], import.meta.url)),
   (x.russian = () =>
-    p(() => import(`./chunk~5f7c391bd2.js`), [], import.meta.url)),
+    m(() => import(`./chunk~5f7c391bd2.js`), [], import.meta.url)),
   (x.sc_schinese = () =>
-    p(() => import(`./chunk~7703ab2410.js`), [], import.meta.url)),
+    m(() => import(`./chunk~7703ab2410.js`), [], import.meta.url)),
   (x.schinese = () =>
-    p(() => import(`./chunk~844f8c9321.js`), [], import.meta.url)),
+    m(() => import(`./chunk~844f8c9321.js`), [], import.meta.url)),
   (x.spanish = () =>
-    p(() => import(`./chunk~b4481dcece.js`), [], import.meta.url)),
+    m(() => import(`./chunk~b4481dcece.js`), [], import.meta.url)),
   (x.swedish = () =>
-    p(() => import(`./chunk~182ba78061.js`), [], import.meta.url)),
+    m(() => import(`./chunk~182ba78061.js`), [], import.meta.url)),
   (x.tchinese = () =>
-    p(() => import(`./chunk~57e7fe1d51.js`), [], import.meta.url)),
+    m(() => import(`./chunk~57e7fe1d51.js`), [], import.meta.url)),
   (x.thai = () =>
-    p(() => import(`./chunk~7d99898a32.js`), [], import.meta.url)),
+    m(() => import(`./chunk~7d99898a32.js`), [], import.meta.url)),
   (x.turkish = () =>
-    p(() => import(`./chunk~5f9949cdb0.js`), [], import.meta.url)),
+    m(() => import(`./chunk~5f9949cdb0.js`), [], import.meta.url)),
   (x.ukrainian = () =>
-    p(() => import(`./chunk~990d663337.js`), [], import.meta.url)),
+    m(() => import(`./chunk~990d663337.js`), [], import.meta.url)),
   (x.vietnamese = () =>
-    p(() => import(`./chunk~6e86d06f0b.js`), [], import.meta.url)));
+    m(() => import(`./chunk~6e86d06f0b.js`), [], import.meta.url)));
 async function S(e) {
   if (x[e]) return await x[e]();
 }
@@ -129,7 +129,7 @@ var k = [
     other: `#Workshop_ItemAdmin_Ban_Category_Other`,
   };
 function P(e) {
-  return l.Localize(`#moderation_ugcban_default_note`, u(e));
+  return l.Localize(`#moderation_ugcban_default_note`, d(e));
 }
 function F(e, t) {
   let n = `Details: ${e.trim()}`;
@@ -191,8 +191,8 @@ function z(e) {
       bBanned: t,
       steamIDOwner: n,
       bIsSupport: l,
-      bWorkshopContent: p,
-      onConfirm: h,
+      bWorkshopContent: u,
+      onConfirm: m,
       onError: y,
       onClose: x,
     } = e,
@@ -216,14 +216,14 @@ function z(e) {
     $ = D && H == `malware`,
     ee = $ ? (W ?? ``) : F.trim(),
     te = $ ? W !== null : F.trim().length > 1,
-    ne = !K && te && !(S && L === null) && !(D && p && H === null);
+    ne = !K && te && !(S && L === null) && !(D && u && H === null);
   return B
-    ? (0, E.jsx)(m, {
+    ? (0, E.jsx)(h, {
         className: w,
         strTitle: Q,
         onClose: x,
         children: (0, E.jsx)(o, {
-          reasons: d(p),
+          reasons: f(u),
           onSelect: (e) => {
             (e !== null &&
               ((!F.trim() || (L !== null && F === P(L))) && I(P(e)), z(e)),
@@ -231,7 +231,7 @@ function z(e) {
           },
         }),
       })
-    : (0, E.jsxs)(m, {
+    : (0, E.jsxs)(h, {
         className: w,
         strTitle: Q,
         onClose: x,
@@ -251,7 +251,7 @@ function z(e) {
                       (0, E.jsx)(g, {
                         children: C.Localize(`#Workshop_ItemAdmin_Ban_Reason`),
                       }),
-                      (0, E.jsx)(f, {
+                      (0, E.jsx)(p, {
                         size: `1`,
                         color: `dull`,
                         onClick: () => V(!0),
@@ -260,7 +260,7 @@ function z(e) {
                             ? C.Localize(
                                 `#Workshop_ItemAdmin_Ban_Reason_Unselected`,
                               )
-                            : u(L),
+                            : d(L),
                       }),
                     ],
                   }),
@@ -304,7 +304,7 @@ function z(e) {
                       children: C.Localize(`#Workshop_ItemAdmin_Ban_Reason`),
                     }),
                     (0, E.jsx)(r, {
-                      options: p ? M : j,
+                      options: u ? M : j,
                       getOptionLabel: (e) => C.Localize(N[e]),
                       value: H,
                       onValueChange: (e) => {
@@ -350,7 +350,7 @@ function z(e) {
                 onClick: () => {
                   q(!0);
                   let e = $ ? 70 : (L ?? 0);
-                  Promise.resolve(h(ee, e)).then(x, (e) => {
+                  Promise.resolve(m(ee, e)).then(x, (e) => {
                     (q(!1), y?.(e));
                   });
                 },
@@ -388,7 +388,7 @@ function B() {
           {
             bBanned: !1,
             strBanReason: ``,
-            bIsSupport: !!h.is_support,
+            bIsSupport: !!u.is_support,
             bWorkshopContent: !!e.bWorkshopContent,
             onConfirm: (t, n) => e.fnOnConfirm(n, t),
             onClose: () => t(null),

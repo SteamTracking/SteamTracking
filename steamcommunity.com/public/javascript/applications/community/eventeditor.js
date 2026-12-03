@@ -86,21 +86,21 @@ const __vite__mapDeps = (
 
 import { o as e } from "./chunk~f025431ab0.js";
 import {
-  A as t,
-  C as n,
-  Et as r,
-  G as i,
-  I as a,
-  L as o,
-  N as s,
-  Pt as c,
-  S as l,
-  T as u,
-  at as d,
-  bt as f,
-  gt as p,
-  k as m,
-  xt as h,
+  C as t,
+  Ct as n,
+  F as r,
+  It as i,
+  M as a,
+  R as o,
+  S as s,
+  St as c,
+  T as l,
+  V as u,
+  k as d,
+  kt as f,
+  q as p,
+  st as m,
+  wt as h,
   yt as g,
   z as _,
 } from "./chunk~01cfc309bf.js";
@@ -113,119 +113,119 @@ import {
   B as ie,
   Bt as ae,
   C as oe,
-  Cn as se,
-  Cr as ce,
-  D as le,
-  Dn as ue,
-  Dr as de,
-  Dt as fe,
-  E as pe,
-  En as me,
-  Er as he,
-  Et as ge,
-  F as _e,
-  Fr as ve,
-  Ft as ye,
-  G as be,
-  Gn as xe,
-  Gt as Se,
-  H as Ce,
-  Hn as we,
-  Ht as Te,
-  I as Ee,
-  It as De,
-  J as Oe,
-  Jn as ke,
-  Jt as Ae,
-  K as je,
-  Kn as Me,
-  Kt as Ne,
-  Lt as Pe,
-  Mr as Fe,
-  Mt as Ie,
-  N as Le,
-  Ni as Re,
-  Nr as ze,
-  Nt as Be,
-  O as Ve,
-  On as He,
-  Or as Ue,
-  P as We,
-  Pr as Ge,
-  Pt as Ke,
-  Qt as qe,
-  Rt as Je,
-  S as Ye,
-  Sn as Xe,
-  Sr as Ze,
-  T as Qe,
-  Tn as $e,
-  U as et,
-  Un as tt,
-  Ut as nt,
-  V as rt,
-  Vn as it,
-  Vt as at,
-  Wn as ot,
-  Wt as st,
-  Xt as ct,
+  Ci as se,
+  Cn as ce,
+  Cr as le,
+  D as ue,
+  Dn as de,
+  Dr as fe,
+  Dt as pe,
+  E as me,
+  Ei as he,
+  En as ge,
+  Er as _e,
+  Et as ve,
+  F as ye,
+  Fi as be,
+  Fr as xe,
+  Ft as Se,
+  G as Ce,
+  Gn as we,
+  Gt as Te,
+  H as Ee,
+  Hn as De,
+  Ht as Oe,
+  I as ke,
+  It as Ae,
+  J as je,
+  Jn as Me,
+  Jt as Ne,
+  K as Pe,
+  Kn as Fe,
+  Kt as Ie,
+  Lt as Le,
+  Mr as Re,
+  Mt as ze,
+  N as Be,
+  Nr as Ve,
+  Nt as He,
+  O as Ue,
+  On as We,
+  Or as Ge,
+  P as Ke,
+  Pr as qe,
+  Pt as Je,
+  Qt as Ye,
+  Rt as Xe,
+  S as Ze,
+  Sn as Qe,
+  Sr as $e,
+  T as et,
+  Tn as tt,
+  U as nt,
+  Un as rt,
+  Ut as it,
+  V as at,
+  Vn as ot,
+  Vt as st,
+  Wn as ct,
+  Wt as lt,
+  Xt as ut,
   Y as y,
-  Yt as lt,
-  Zt as ut,
-  _ as dt,
-  _r as ft,
-  an as pt,
-  b as mt,
-  bn as ht,
-  br as gt,
-  bt as _t,
+  Yt as dt,
+  Zt as ft,
+  _ as pt,
+  _r as mt,
+  an as ht,
+  b as gt,
+  bn as _t,
+  br as vt,
+  bt as yt,
   c as b,
-  cr as vt,
-  d as yt,
-  dr as bt,
-  en as xt,
-  er as St,
-  et as Ct,
-  f as wt,
-  fr as Tt,
-  ft as Et,
-  g as Dt,
-  gr as Ot,
+  cr as bt,
+  d as xt,
+  dr as St,
+  en as Ct,
+  er as wt,
+  et as Tt,
+  f as Et,
+  fr as Dt,
+  ft as Ot,
+  g as kt,
+  gr as At,
   h as x,
-  hr as kt,
-  ht as At,
-  in as jt,
-  ir as Mt,
-  j as Nt,
-  jr as Pt,
-  jt as Ft,
-  k as It,
-  kr as Lt,
-  kt as Rt,
-  l as zt,
-  lr as Bt,
-  mt as Vt,
-  nr as Ht,
-  or as Ut,
-  pr as Wt,
-  pt as Gt,
-  q as Kt,
-  qn as qt,
-  rr as Jt,
-  s as Yt,
-  sr as Xt,
-  t as Zt,
-  tr as Qt,
-  u as $t,
-  ur as en,
-  v as tn,
-  vr as nn,
-  w as rn,
-  wi as an,
-  wn as on,
-  wr as sn,
-  x as cn,
-  xi as ln,
+  hr as jt,
+  ht as Mt,
+  in as Nt,
+  ir as Pt,
+  j as Ft,
+  jr as It,
+  jt as Lt,
+  k as Rt,
+  kr as zt,
+  kt as Bt,
+  l as Vt,
+  lr as Ht,
+  mt as Ut,
+  nr as Wt,
+  or as Gt,
+  pr as Kt,
+  pt as qt,
+  q as Jt,
+  qn as Yt,
+  rr as Xt,
+  s as Zt,
+  sr as Qt,
+  t as $t,
+  tr as en,
+  u as tn,
+  ur as nn,
+  v as rn,
+  vr as an,
+  w as on,
+  wn as sn,
+  wr as cn,
+  x as ln,
   xn as un,
   xr as dn,
   xt as fn,
@@ -288,57 +288,57 @@ import {
   z as pr,
 } from "./chunk~b986e50637.js";
 import {
-  $i as mr,
-  $t as hr,
-  Ai as gr,
-  Br as _r,
-  Ci as vr,
-  Ds as yr,
-  Fa as br,
-  Fi as xr,
-  Hn as Sr,
-  Jn as Cr,
-  Jr as wr,
-  Kr as Tr,
-  Ln as Er,
-  Mi as Dr,
-  Ni as Or,
-  Pa as kr,
-  Pi as Ar,
-  Qo as jr,
-  Qt as Mr,
-  Ri as Nr,
-  S as Pr,
-  Sn as Fr,
-  St as Ir,
-  Ui as Lr,
-  Un as Rr,
-  Uo as zr,
-  Ur as Br,
-  Zo as Vr,
-  as as S,
-  b as Hr,
-  d as Ur,
-  da as Wr,
-  fa as Gr,
-  fn as Kr,
-  ht as qr,
-  ji as Jr,
-  jn as Yr,
-  ka as Xr,
-  l as Zr,
+  $t as mr,
+  Bi as hr,
+  Ci as gr,
+  Fi as _r,
+  Gi as vr,
+  Hn as yr,
+  Ii as br,
+  Jn as xr,
+  Li as Sr,
+  Ln as Cr,
+  Mi as wr,
+  Na as Tr,
+  Ni as Er,
+  Os as Dr,
+  Pi as Or,
+  Qt as kr,
+  Ra as Ar,
+  S as jr,
+  Sn as Mr,
+  St as Nr,
+  Ti as Pr,
+  Un as Fr,
+  Vr as Ir,
+  Wr as Lr,
+  Yr as Rr,
+  _a as zr,
+  b as Br,
+  d as Vr,
+  fn as Hr,
+  ga as Ur,
+  ha as Wr,
+  ht as Gr,
+  ii as Kr,
+  jn as qr,
+  js as Jr,
+  l as Yr,
+  ls as S,
+  ma as Xr,
+  na as Zr,
   nn as Qr,
-  p as $r,
-  pa as ei,
+  ns as $r,
+  p as ei,
   qn as ti,
-  ra as ni,
-  ri,
-  tn as ii,
-  tr as ai,
-  u as oi,
-  ua as si,
-  ws as ci,
-  xi as li,
+  qo as ni,
+  qr as ri,
+  sa as ii,
+  tn as ai,
+  tr as oi,
+  ts as si,
+  u as ci,
+  za as li,
 } from "./chunk~3f4314f3b4.js";
 import {
   C as ui,
@@ -434,146 +434,146 @@ import { n as Ha } from "./chunk~a7c5e71e12.js";
 import { t as Ua } from "./chunk~f4fcdebd85.js";
 import {
   $d as Wa,
-  $h as Ga,
-  An as Ka,
-  Bm as qa,
-  Bn as Ja,
-  Bo as Ya,
+  An as Ga,
+  Ap as Ka,
+  Bn as qa,
+  Bo as Ja,
+  Bp as Ya,
   Cf as Xa,
-  Cs as Za,
+  Cp as Za,
+  Cs as Qa,
   Cu as D,
   Df as O,
-  Dn as Qa,
-  Ec as $a,
-  Er as eo,
-  Fc as to,
-  Fn as no,
-  Fr as ro,
+  Dn as $a,
+  Ec as eo,
+  Er as to,
+  Fc as no,
+  Fh as ro,
+  Fn as io,
+  Fp as ao,
+  Fr as oo,
   Gd as k,
-  Gi as io,
-  Gm as ao,
-  Go as oo,
-  Gs as so,
-  Hd as co,
-  Hi as lo,
-  Hs as uo,
-  In as fo,
-  Ir as po,
-  Is as mo,
-  Iu as ho,
-  Ji as A,
-  Jn as j,
-  Jo as M,
-  Kc as go,
-  Kd as _o,
-  Kh as vo,
-  Ki as yo,
-  Kr as bo,
-  Lf as N,
-  Lh as xo,
-  Lo as So,
-  Lr as Co,
-  Ls as wo,
-  Mr as To,
-  Nn as Eo,
-  On as Do,
-  Or as Oo,
-  Pd as ko,
-  Pn as P,
-  Qd as F,
-  Ql as Ao,
-  Qo as jo,
-  Qr as Mo,
-  Rh as I,
-  Ro as No,
-  Rr as Po,
-  Sn as Fo,
-  Sr as Io,
-  Ss as Lo,
-  Su as Ro,
-  Tc as zo,
-  Tm as Bo,
-  Tn as Vo,
-  Uo as L,
-  Vf as Ho,
-  Vi as R,
-  Vo as Uo,
-  Wf as Wo,
-  Wi as Go,
-  Ws as Ko,
-  Xm as qo,
-  Xn as z,
-  Xo as Jo,
-  Yf as Yo,
-  Yn as Xo,
-  Yo as B,
-  Zn as Zo,
-  _d as Qo,
-  _r as $o,
-  _t as es,
-  an as ts,
-  ap as ns,
-  as as rs,
-  bn as is,
-  br as as,
-  bu as V,
-  cd as os,
-  cm as ss,
-  cn as cs,
-  dd as ls,
-  dn as us,
-  en as ds,
-  es as fs,
-  fd as ps,
-  ff as ms,
-  fl as hs,
-  fn as gs,
-  gf as _s,
-  gm as vs,
-  gr as ys,
-  hm as bs,
+  Gh as so,
+  Gi as co,
+  Go as lo,
+  Gs as uo,
+  Hd as fo,
+  Hi as po,
+  Hs as mo,
+  Ih as A,
+  In as ho,
+  Ir as go,
+  Is as _o,
+  Iu as vo,
+  Jf as yo,
+  Ji as j,
+  Jn as M,
+  Jo as N,
+  Kc as bo,
+  Kd as xo,
+  Ki as So,
+  Kp as Co,
+  Kr as wo,
+  Lf as P,
+  Lo as To,
+  Lr as Eo,
+  Ls as Do,
+  Mr as Oo,
+  Nn as ko,
+  On as Ao,
+  Op as F,
+  Or as jo,
+  Pd as Mo,
+  Pn as I,
+  Qd as L,
+  Ql as No,
+  Qo as Po,
+  Qr as Fo,
+  Ro as Io,
+  Rr as Lo,
+  Sn as Ro,
+  Sr as zo,
+  Ss as Bo,
+  Su as Vo,
+  Tc as Ho,
+  Tn as Uo,
+  Uo as R,
+  Vf as Wo,
+  Vi as z,
+  Vo as Go,
+  Wf as Ko,
+  Wh as qo,
+  Wi as Jo,
+  Ws as Yo,
+  Xn as B,
+  Xo,
+  Yf as Zo,
+  Yn as Qo,
+  Yo as V,
+  Zf as $o,
+  Zh as es,
+  Zn as ts,
+  _d as ns,
+  _r as rs,
+  _t as is,
+  an as as,
+  as as os,
+  bn as ss,
+  br as cs,
+  bu as H,
+  cd as ls,
+  cn as us,
+  dd as ds,
+  dn as fs,
+  en as ps,
+  es as ms,
+  fd as hs,
+  ff as gs,
+  fl as _s,
+  fn as vs,
+  gf as ys,
+  gr as bs,
   hr as xs,
-  hs as H,
+  hs as U,
   i as Ss,
   jd as Cs,
   jf as ws,
   jn as Ts,
   kn as Es,
+  kp as W,
   ku as Ds,
   lf as Os,
   lr as ks,
   mc as As,
-  mm as U,
   mr as js,
   ms as Ms,
   n as Ns,
-  nd as W,
-  nf as G,
+  nd as G,
+  nf as K,
   o as Ps,
-  om as Fs,
-  pm as K,
-  pr as Is,
+  pr as Fs,
   ps as q,
-  qd as Ls,
-  qh as Rs,
-  qi as zs,
-  qo as Bs,
-  rm as Vs,
-  rr as Hs,
-  rs as Us,
-  s as Ws,
-  ss as Gs,
-  tl as Ks,
+  qd as Is,
+  qi as Ls,
+  qo as Rs,
+  rh as zs,
+  rr as Bs,
+  rs as Vs,
+  s as Hs,
+  sp as Us,
+  ss as Ws,
+  tl as Gs,
   ts as J,
-  uh as qs,
   us as Y,
-  uu as Js,
-  vf as Ys,
-  vn as Xs,
-  vt as Zs,
-  wn as Qs,
-  ws as $s,
-  xn as ec,
+  uu as Ks,
+  vf as qs,
+  vn as Js,
+  vp as Ys,
+  vt as Xs,
+  wn as Zs,
+  ws as Qs,
+  xn as $s,
+  xp as ec,
   xr as tc,
   xs as nc,
   yn as rc,
@@ -610,7 +610,7 @@ function Cc() {
   return { queryKey: Sc(), queryFn: () => bc(), staleTime: xc, retry: !1 };
 }
 function wc() {
-  let { data: e } = i(Cc());
+  let { data: e } = p(Cc());
   return e;
 }
 function Tc(e, t) {
@@ -627,7 +627,7 @@ var Ec = `KPvOrtNfyKw-`,
   Dc = `NocmFJ-s8IQ-`,
   Oc = `L99Zi3J6VvE-`,
   kc = `fCaYJgXg0-s-`,
-  X = d();
+  X = m();
 function Ac(e) {
   let t = e.eventType == 36;
   return (0, X.jsxs)(`div`, {
@@ -635,14 +635,14 @@ function Ac(e) {
     children: [
       (0, X.jsx)(`div`, {
         className: kc,
-        children: Lr.Localize(`#EventEditor_Loc_Title`),
+        children: vr.Localize(`#EventEditor_Loc_Title`),
       }),
       (0, X.jsxs)(`div`, {
         className: Oc,
         children: [
           t
-            ? Lr.Localize(`#EventEditor_Loc_Overview_Page`)
-            : Lr.Localize(`#EventEditor_Loc_Overview`),
+            ? vr.Localize(`#EventEditor_Loc_Overview_Page`)
+            : vr.Localize(`#EventEditor_Loc_Overview`),
           (0, X.jsx)(`div`, { className: Dc, children: e.children }),
         ],
       }),
@@ -650,11 +650,11 @@ function Ac(e) {
   });
 }
 var jc = `_9wARAhCZ86M-`,
-  Z = e(c(), 1),
+  Z = e(i(), 1),
   Mc = class {
     m_mapVisibleSections = new Map();
     constructor() {
-      a(this, { m_mapVisibleSections: o });
+      o(this, { m_mapVisibleSections: _ });
     }
   },
   Nc = (0, Z.createContext)(null);
@@ -715,7 +715,7 @@ var Lc = `ub-F6ByWbWM-`,
               id: `tc_` + n.strSectionId,
               role: `button`,
               tabIndex: 0,
-              className: V(
+              className: H(
                 { [zc]: !0, [Vc]: n.bSectionIsVisible, [Hc]: n.bIndent },
                 n.strClassName,
               ),
@@ -735,7 +735,7 @@ var Lc = `ub-F6ByWbWM-`,
         );
       }),
       (0, X.jsxs)(`div`, {
-        className: V(Lc, e.className),
+        className: H(Lc, e.className),
         children: [
           e.elHeader,
           (0, X.jsxs)(`div`, {
@@ -793,17 +793,17 @@ function Kc(e) {
       section: c,
       PreviewActions: l,
     } = e,
-    { data: u } = mr(t),
-    { data: d } = mr(i),
+    { data: u } = Zr(t),
+    { data: d } = Zr(i),
     f = (0, Z.useMemo)(
       () => [
         {
           unique_id: `reservation_bbcode_` + t,
           reservation_package: t,
           deposit_package: n,
-          localized_reservation_desc: Rs([], 32, null),
-          localized_out_of_stock_override: Rs([a || null], 32, null),
-          localized_delivery_override_desc: Rs([o || null], 32, null),
+          localized_reservation_desc: so([], 32, null),
+          localized_out_of_stock_override: so([a || null], 32, null),
+          localized_delivery_override_desc: so([o || null], 32, null),
           override_delivery_only_out_of_stock: !!s,
           psu_less_package: i,
         },
@@ -812,11 +812,11 @@ function Kc(e) {
     );
   if (!u || (i && !d))
     return (0, X.jsx)(C, {
-      string: F(`#Loading`),
+      string: L(`#Loading`),
       size: `small`,
       position: `center`,
     });
-  let p = !Fs.logged_in || !u.account_restricted_from_purchasing,
+  let p = !ec.logged_in || !u.account_restricted_from_purchasing,
     m =
       u.reservation_state == Vn.k_EPurchaseReservationState_Reserved
         ? u
@@ -864,29 +864,29 @@ function Yc(e) {
   let { appID: t, classOverride: n, styleOverride: r } = e,
     [i, a] = (0, Z.useState)(!1),
     o = zi(`GameHoverFollowButton`),
-    { elDialogElement: s, fnShowLogonDialog: c } = Er(),
-    l = hr(t),
-    { mutateAsync: u } = Mr(t, !l, void 0);
-  return (0, X.jsxs)(Ro, {
-    className: V(qc, n),
+    { elDialogElement: s, fnShowLogonDialog: c } = Cr(),
+    l = mr(t),
+    { mutateAsync: u } = kr(t, !l, void 0);
+  return (0, X.jsxs)(Vo, {
+    className: H(qc, n),
     onClick: async (e) => {
       (e.preventDefault(),
         e.stopPropagation(),
-        bs.logged_in ? (a(!0), await u(), o.token.reason || a(!1)) : c());
+        Ka.logged_in ? (a(!0), await u(), o.token.reason || a(!1)) : c());
     },
     style: r,
     children: [
-      l ? (0, X.jsx)(Ao, {}) : (0, X.jsx)(to, {}),
+      l ? (0, X.jsx)(No, {}) : (0, X.jsx)(no, {}),
       (0, X.jsx)(`div`, {
-        className: V(Jc, i && `ijKnSJ3VcqM-`, `FollowGameButton`),
-        children: F(l ? `#Sale_StopFollowingGame` : `#Sale_FollowGame`),
+        className: H(Jc, i && `ijKnSJ3VcqM-`, `FollowGameButton`),
+        children: L(l ? `#Sale_StopFollowingGame` : `#Sale_FollowGame`),
       }),
       s,
     ],
   });
 }
-var Q = e(m()),
-  Xc = e(u());
+var Q = e(d()),
+  Xc = e(l());
 function Zc(e) {
   let t = Number(e.args.packageid);
   return t
@@ -909,12 +909,12 @@ function tl(e) {
   let { clanAccountID: t, color: n, bgcolor: r } = e,
     [i, a] = Z.useState(!1);
   return (0, X.jsx)(`div`, {
-    className: V(el, i && `Cc5dEagASNE-`),
+    className: H(el, i && `Cc5dEagASNE-`),
     onMouseEnter: () => a(!0),
     onMouseLeave: () => a(!1),
-    children: (0, X.jsx)(Ir, {
+    children: (0, X.jsx)(Nr, {
       nCreatorAccountID: t,
-      classOverride: kr,
+      classOverride: Ar,
       styleOverride: { color: n, backgroundColor: r },
       followType: `group`,
     }),
@@ -932,15 +932,15 @@ var rl = `FClDTpQrpCc-`,
   il = `MYmTqhwexFc-`;
 function al(e) {
   let { appid: t, color: n, bgcolor: r } = e,
-    i = Mo(),
-    a = ci(t),
-    o = bo(i);
+    i = Fo(),
+    a = Dr(t),
+    o = wo(i);
   return (0, X.jsx)(`div`, {
     className: rl,
-    children: (0, X.jsx)(Xr, {
+    children: (0, X.jsx)(Tr, {
       snr: o,
       id: a,
-      classOverride: V(br, il, `WishlistButton`),
+      classOverride: H(li, il, `WishlistButton`),
       styleOverride: { color: n, backgroundColor: r },
       bShowInGamepadUI: !0,
     }),
@@ -976,13 +976,13 @@ function dl(e) {
     [o, s] = Z.useState(!0),
     c = 1063339200,
     l = Wi.GetTimeNowWithOverride(),
-    [u, d] = Z.useState(l - ns.PerMonth),
+    [u, d] = Z.useState(l - Us.PerMonth),
     [f, p] = Z.useState(l),
     [m, h] = Z.useState(-1),
     g = m >= 0;
-  return (0, X.jsx)(R, {
-    strTitle: F(`#EventDashboard_Stats_title`),
-    strDescription: F(`#EventDashboard_Stats_desc`),
+  return (0, X.jsx)(z, {
+    strTitle: L(`#EventDashboard_Stats_title`),
+    strDescription: L(`#EventDashboard_Stats_desc`),
     closeModal: n,
     bDisableBackgroundDismiss: !0,
     bOKDisabled: g,
@@ -990,7 +990,7 @@ function dl(e) {
     children:
       t.appid && !r
         ? (0, X.jsx)(C, {
-            string: F(`#Loading`),
+            string: L(`#Loading`),
             position: `center`,
             size: `medium`,
           })
@@ -999,13 +999,13 @@ function dl(e) {
             children: [
               (0, X.jsx)(`div`, {
                 className: `DialogLabel`,
-                children: F(`#EventDashboard_Stats_Oldest_Title`),
+                children: L(`#EventDashboard_Stats_Oldest_Title`),
               }),
               (0, X.jsxs)(`div`, {
                 className: `_DialogInputContainer _DialogLayout`,
                 children: [
-                  (0, X.jsx)(B, {
-                    label: F(`#EventDashboard_Stats_Oldest`),
+                  (0, X.jsx)(V, {
+                    label: L(`#EventDashboard_Stats_Oldest`),
                     onChange: a,
                     checked: i,
                     disabled: g,
@@ -1013,8 +1013,8 @@ function dl(e) {
                   !i &&
                     (0, X.jsxs)(`div`, {
                       children: [
-                        F(`#EventDashboard_Stats_Oldest_Override`),
-                        (0, X.jsx)(At, {
+                        L(`#EventDashboard_Stats_Oldest_Override`),
+                        (0, X.jsx)(Mt, {
                           nEarliestTime: c,
                           nLatestTime: o ? void 0 : f,
                           bShowTimeZone: !0,
@@ -1028,13 +1028,13 @@ function dl(e) {
               }),
               (0, X.jsx)(`div`, {
                 className: `DialogLabel`,
-                children: F(`#EventDashboard_Stats_Newest_Title`),
+                children: L(`#EventDashboard_Stats_Newest_Title`),
               }),
               (0, X.jsxs)(`div`, {
                 className: `_DialogInputContainer _DialogLayout`,
                 children: [
-                  (0, X.jsx)(B, {
-                    label: F(`#EventDashboard_Stats_Newest`),
+                  (0, X.jsx)(V, {
+                    label: L(`#EventDashboard_Stats_Newest`),
                     onChange: s,
                     checked: o,
                     disabled: g,
@@ -1042,8 +1042,8 @@ function dl(e) {
                   !o &&
                     (0, X.jsxs)(`div`, {
                       children: [
-                        F(`#EventDashboard_Stats_Newest_Override`),
-                        (0, X.jsx)(At, {
+                        L(`#EventDashboard_Stats_Newest_Override`),
+                        (0, X.jsx)(Mt, {
                           nEarliestTime: i ? c : u,
                           bShowTimeZone: !0,
                           fnGetTimeToUpdate: () => f,
@@ -1058,7 +1058,7 @@ function dl(e) {
                 (0, X.jsx)(C, {
                   position: `center`,
                   size: `medium`,
-                  string: F(`#EventDashboard_Stats_Progress`, m),
+                  string: L(`#EventDashboard_Stats_Progress`, m),
                 }),
             ],
           }),
@@ -1072,11 +1072,11 @@ async function fl(e, t, n, r, i) {
   let c = 0,
     l,
     u = [],
-    d = qo(U.LANGUAGE);
+    d = Ya(W.LANGUAGE);
   do
     if (
       ((c += 1),
-      (u = await Zr.LoadAdjacentPartnerEvents(
+      (u = await Yr.LoadAdjacentPartnerEvents(
         l,
         e.clanSteamID,
         void 0,
@@ -1097,7 +1097,7 @@ async function fl(e, t, n, r, i) {
         i(s),
         n.forEach((n) => {
           let r = Mn.GetStatsFor(e.clanSteamID, n),
-            i = Zr.GetClanEventModel(n),
+            i = Yr.GetClanEventModel(n),
             o = i.GetStartTimeAndDateUnixSeconds(),
             s = i.GetEndTimeAndDateUnixSeconds();
           a.push({
@@ -1105,8 +1105,8 @@ async function fl(e, t, n, r, i) {
             app_name: t?.GetName() || ``,
             event_name: i.GetNameWithFallback(d),
             event_type: i.GetEventTypeAsString(),
-            event_start_date: Os(o) + ` @ ` + ms(o),
-            event_end_date: Os(s) + ` @ ` + ms(s),
+            event_start_date: Os(o) + ` @ ` + gs(o),
+            event_end_date: Os(s) + ` @ ` + gs(s),
             ...r.m_stats,
             event_gid: `'` + n,
           });
@@ -1148,34 +1148,34 @@ function pl(e) {
             (0, X.jsxs)(`div`, {
               className: Qn,
               children: [
-                F(`#EventDashBoard_SummaryStats_Title`),
+                L(`#EventDashBoard_SummaryStats_Title`),
                 (0, X.jsx)(q, {
-                  tooltip: F(`#EventDashBoard_SummaryStats_Desc`),
+                  tooltip: L(`#EventDashBoard_SummaryStats_Desc`),
                 }),
               ],
             }),
             (0, X.jsxs)(`div`, {
               className: kn,
               children: [
-                (0, X.jsx)(M, {
+                (0, X.jsx)(N, {
                   onClick: (e) =>
-                    Za(
+                    Qa(
                       e,
-                      `${U.PARTNER_BASE_URL}/doc/marketing/event_tools/stats`,
+                      `${W.PARTNER_BASE_URL}/doc/marketing/event_tools/stats`,
                     ),
-                  children: F(`#EventDashBoard_SummaryStats_AboutStats`),
+                  children: L(`#EventDashBoard_SummaryStats_AboutStats`),
                 }),
-                (0, X.jsx)(M, {
-                  onClick: (e) => A((0, X.jsx)(dl, { clanInfo: l }), W(e)),
-                  children: F(`#EventDashBoard_SummaryStats_Export`),
+                (0, X.jsx)(N, {
+                  onClick: (e) => j((0, X.jsx)(dl, { clanInfo: l }), G(e)),
+                  children: L(`#EventDashBoard_SummaryStats_Export`),
                 }),
               ],
             }),
             (0, X.jsx)(`div`, {
               className: kn,
-              children: (0, X.jsx)(M, {
+              children: (0, X.jsx)(N, {
                 onClick: () => c(!s),
-                children: F(`#EventDashBoard_SummaryStats_Details`),
+                children: L(`#EventDashBoard_SummaryStats_Details`),
               }),
             }),
           ],
@@ -1188,8 +1188,8 @@ var ml = `_4PdojkXy0PM-`,
   _l = `LBB5d88tm-s-`,
   vl = (e) => {
     let { closeModal: t } = e,
-      n = pr(K.CLANACCOUNTID);
-    return (0, X.jsx)(R, {
+      n = pr(F.CLANACCOUNTID);
+    return (0, X.jsx)(z, {
       strTitle: `Publishing Audit History`,
       bAlertDialog: !0,
       onOK: t,
@@ -1199,7 +1199,7 @@ var ml = `_4PdojkXy0PM-`,
       children:
         n == null
           ? (0, X.jsx)(C, {
-              string: F(`#Loading`),
+              string: L(`#Loading`),
               position: `center`,
               size: `medium`,
             })
@@ -1210,7 +1210,7 @@ var ml = `_4PdojkXy0PM-`,
   },
   yl = (e) => {
     let { record: t } = e,
-      n = Z.useMemo(() => Bo.InitFromClanID(K.CLANACCOUNTID, U.EUNIVERSE), []);
+      n = Z.useMemo(() => Zo.InitFromClanID(F.CLANACCOUNTID, W.EUNIVERSE), []);
     return (0, X.jsxs)(`div`, {
       className: gl,
       children: [
@@ -1218,13 +1218,13 @@ var ml = `_4PdojkXy0PM-`,
           children: [
             `Clan Event GID:`,
             (0, X.jsx)(`a`, {
-              href: `${U.COMMUNITY_BASE_URL}gid/${n.ConvertTo64BitString()}/partnerevents/edit/${t.clan_event_gid}`,
+              href: `${W.COMMUNITY_BASE_URL}gid/${n.ConvertTo64BitString()}/partnerevents/edit/${t.clan_event_gid}`,
               target: `_blank`,
               children: t.clan_event_gid,
             }),
           ],
         }),
-        (0, X.jsxs)(`div`, { children: [`Type: `, Ar(t.event_type)] }),
+        (0, X.jsxs)(`div`, { children: [`Type: `, br(t.event_type)] }),
         (0, X.jsxs)(`div`, {
           children: [
             `Publish Time: `,
@@ -1232,7 +1232,7 @@ var ml = `_4PdojkXy0PM-`,
           ],
         }),
         (0, X.jsx)(`div`, {
-          children: (0, X.jsx)(Rt, {
+          children: (0, X.jsx)(Bt, {
             accountID: t.publish_account_id,
             locToken: `#EventDashbard_PublishingAccount`,
           }),
@@ -1388,8 +1388,8 @@ function ku(e, t, n, r) {
   }
   if (n && e.BHasEmailEnabled()) {
     let t = e.GetEmailSettings();
-    if (K.IS_VALVE_GROUP) {
-      let t = new Pt(e.GetEmailSettings());
+    if (F.IS_VALVE_GROUP) {
+      let t = new It(e.GetEmailSettings());
       for (let e = 0; e < 32; ++e)
         t.BHasLocalizedSubject(e) &&
           i.SetLocalization(jl, e, t.GetLocalizedSubject(e));
@@ -1847,7 +1847,7 @@ function Au(e, t, n, r) {
 }
 function ju(e, t, n, r) {
   for (let i of r ?? []) {
-    let r = n + an(i);
+    let r = n + he(i);
     (k.Get(i.rgLocalizedNames, t) &&
       e.SetLocalization(r, t, i.rgLocalizedNames[t]),
       ju(e, t, r + `/`, i.rgChildren));
@@ -1857,7 +1857,7 @@ function Mu(e, t, n) {
   let r = [],
     i = t.GetSortedTokenList();
   return (
-    _(() => {
+    u(() => {
       n.forEach((n) => {
         let a = !1;
         (i.forEach((r) => {
@@ -2007,14 +2007,14 @@ function Mu(e, t, n) {
             }
           if (e.BHasEmailEnabled()) {
             let t = e.GetEmailSettings();
-            if (K.IS_VALVE_GROUP && r === jl) {
-              let t = new wt(e);
+            if (F.IS_VALVE_GROUP && r === jl) {
+              let t = new Et(e);
               (i || t.BHasLocalizedSubject(n)) &&
                 t.SetLocalizedSubject(n, i) &&
                 (a = !0);
             }
             t.sections.forEach((t, o) => {
-              let s = new yt(t, e);
+              let s = new xt(t, e);
               (s.BHasHeadline() &&
                 r === Tl + o &&
                 (i || s.BHasHeadlineInLanguage(n)) &&
@@ -2675,7 +2675,7 @@ function Nu(e, t, n, r, i, a) {
 }
 function Pu(e, t, n, r, i, a) {
   for (let o of a ?? []) {
-    let a = i + an(o);
+    let a = i + he(o);
     if (t === a)
       return (
         k.Get(o.rgLocalizedNames, r) !== n &&
@@ -2689,7 +2689,7 @@ function Pu(e, t, n, r, i, a) {
 }
 function Fu(e) {
   return (0, X.jsx)(`div`, {
-    className: V(z),
+    className: H(B),
     children: (0, X.jsx)(Iu, { editModel: e.editModel }),
   });
 }
@@ -2697,23 +2697,23 @@ var Iu = (e) => {
     let { data: t } = Si(e.editModel.GetClanAccountID());
     return (0, X.jsxs)(X.Fragment, {
       children: [
-        (0, X.jsx)(H, {
-          className: V(is),
-          toolTipContent: F(`#EventEditor_Loc_Export_Desc0`),
+        (0, X.jsx)(U, {
+          className: H(ss),
+          toolTipContent: L(`#EventEditor_Loc_Export_Desc0`),
           children: (0, X.jsx)(`a`, {
             onClick: (n) => {
               (n.preventDefault(),
-                A(
+                j(
                   (0, X.jsx)(Lu, { editModel: e.editModel, permissions: t }),
-                  W(n),
+                  G(n),
                 ));
             },
-            children: F(`#EventEditor_Loc_Export_Short`),
+            children: L(`#EventEditor_Loc_Export_Short`),
           }),
         }),
         (0, X.jsx)(vc, {
-          strToolTip: F(`#EventEditor_Loc_Import_ttip`),
-          strLabel: F(`#EventEditor_Loc_Import_Short`),
+          strToolTip: L(`#EventEditor_Loc_Import_ttip`),
+          strLabel: L(`#EventEditor_Loc_Import_Short`),
           fnOnImportLocData: (t, n) => Mu(e.editModel, t, n),
         }),
       ],
@@ -2744,21 +2744,21 @@ var Iu = (e) => {
     }
     render() {
       let { closeModal: e, editModel: t, permissions: n } = this.props;
-      return (0, X.jsx)(io, {
-        title: F(`#EventEditor_Loc_Export`),
+      return (0, X.jsx)(co, {
+        title: L(`#EventEditor_Loc_Export`),
         onCancel: e,
         closeModal: e,
-        children: (0, X.jsxs)(oo, {
+        children: (0, X.jsxs)(lo, {
           children: [
-            (0, X.jsx)(Bs, {
+            (0, X.jsx)(Rs, {
               children: (0, X.jsxs)(`div`, {
-                className: V(j),
+                className: H(M),
                 children: [
                   (0, X.jsx)(`p`, {
-                    children: F(`#EventEditor_Loc_Export_Desc0`),
+                    children: L(`#EventEditor_Loc_Export_Desc0`),
                   }),
                   (0, X.jsxs)(`div`, {
-                    className: V(z, ic),
+                    className: H(B, ic),
                     children: [
                       (0, X.jsx)(`input`, {
                         type: `radio`,
@@ -2771,13 +2771,13 @@ var Iu = (e) => {
                       (0, X.jsx)(`label`, {
                         htmlFor: `EventEditor_ExportCSVOption`,
                         children: (0, X.jsx)(`span`, {
-                          children: F(`#EventEditor_Loc_Export_CSV`),
+                          children: L(`#EventEditor_Loc_Export_CSV`),
                         }),
                       }),
                     ],
                   }),
                   (0, X.jsxs)(`div`, {
-                    className: V(z, ic),
+                    className: H(B, ic),
                     children: [
                       (0, X.jsx)(`input`, {
                         type: `radio`,
@@ -2790,7 +2790,7 @@ var Iu = (e) => {
                       (0, X.jsx)(`label`, {
                         htmlFor: `EventEditor_ExportXMLOption`,
                         children: (0, X.jsx)(`span`, {
-                          children: F(`#EventEditor_Loc_Export_XML`),
+                          children: L(`#EventEditor_Loc_Export_XML`),
                         }),
                       }),
                     ],
@@ -2805,19 +2805,19 @@ var Iu = (e) => {
                         (0, X.jsx)(`p`, {
                           children: `(VO) Identify which sections to export`,
                         }),
-                        (0, X.jsx)(B, {
+                        (0, X.jsx)(V, {
                           label: `Export Event Body`,
                           onChange: (e) =>
                             this.setState({ bExportEventBody: e }),
                           checked: this.state.bExportEventBody,
                         }),
-                        (0, X.jsx)(B, {
+                        (0, X.jsx)(V, {
                           disabled: !t.BHasEmailEnabled(),
                           label: `Export Email`,
                           onChange: (e) => this.setState({ bExportEmail: e }),
                           checked: this.state.bExportEmail,
                         }),
-                        (0, X.jsx)(B, {
+                        (0, X.jsx)(V, {
                           disabled: !t.BHasSaleEnabled(),
                           label: `Export Sales`,
                           onChange: (e) => this.setState({ bExportSale: e }),
@@ -2829,30 +2829,30 @@ var Iu = (e) => {
                     ? (0, X.jsxs)(Z.Fragment, {
                         children: [
                           (0, X.jsx)(`p`, {
-                            children: F(`#EventEditor_Loc_Export_Desc`),
+                            children: L(`#EventEditor_Loc_Export_Desc`),
                           }),
                           (0, X.jsx)(`p`, {
-                            children: F(`#EventEditor_Loc_Export_Desc2`),
+                            children: L(`#EventEditor_Loc_Export_Desc2`),
                           }),
                           (0, X.jsx)(`p`, {
-                            children: F(`#EventEditor_Loc_Export_Desc3`),
+                            children: L(`#EventEditor_Loc_Export_Desc3`),
                           }),
                         ],
                       })
                     : (0, X.jsxs)(Z.Fragment, {
                         children: [
                           (0, X.jsx)(`p`, {
-                            children: F(`#EventEditor_Loc_Export_XMLDesc`),
+                            children: L(`#EventEditor_Loc_Export_XMLDesc`),
                           }),
                           (0, X.jsx)(`p`, {
-                            children: F(`#EventEditor_Loc_Export_XMLDesc2`),
+                            children: L(`#EventEditor_Loc_Export_XMLDesc2`),
                           }),
                         ],
                       }),
                 ],
               }),
             }),
-            (0, X.jsxs)(jo, {
+            (0, X.jsxs)(Po, {
               children: [
                 (0, X.jsx)(pc, {
                   fnGetLocData: this.GetLocalizationModel,
@@ -2862,7 +2862,7 @@ var Iu = (e) => {
                   lang: this.props.editModel.GetCurEditLanguage(),
                   closeModal: this.props.closeModal,
                 }),
-                (0, X.jsx)(M, { onClick: e, children: F(`#Button_Cancel`) }),
+                (0, X.jsx)(N, { onClick: e, children: L(`#Button_Cancel`) }),
               ],
             }),
           ],
@@ -2870,9 +2870,9 @@ var Iu = (e) => {
       });
     }
   };
-(O([I], Lu.prototype, `GetLocalizationModel`, null),
-  O([I], Lu.prototype, `OnExportTypeChange`, null),
-  (Lu = O([l], Lu)));
+(O([A], Lu.prototype, `GetLocalizationModel`, null),
+  O([A], Lu.prototype, `OnExportTypeChange`, null),
+  (Lu = O([s], Lu)));
 var Ru = `YBWwi-HOl1E-`,
   zu = `uCIxyA-LA3Q-`,
   Bu = `r0b7DWVF3e4-`,
@@ -2905,11 +2905,11 @@ function dd(e) {
   return t.bOldAnnouncement
     ? null
     : (0, X.jsx)(`div`, {
-        className: V(nd, ad),
+        className: H(nd, ad),
         onClick: (e) => {
           (e.stopPropagation(), fd(t, n));
         },
-        children: F(`#Button_Clone`),
+        children: L(`#Button_Clone`),
       });
 }
 function fd(e, t) {
@@ -2919,22 +2919,22 @@ function fd(e, t) {
         r = n.GetLanguagesWithTokens();
       r.length > 1
         ? (r.sort((e, t) =>
-            F(`#Language_` + ao(e)).localeCompare(F(`#Language_` + ao(t))),
+            L(`#Language_` + ao(e)).localeCompare(L(`#Language_` + ao(t))),
           ),
-          A((0, X.jsx)(md, { langs: r, locData: n, fnOnGotoPage: t }), window))
+          j((0, X.jsx)(md, { langs: r, locData: n, fnOnGotoPage: t }), window))
         : pd(t, n);
     })
     .catch((e) => {
-      let t = N(e);
-      A(
-        (0, X.jsx)(lo, {
-          strTitle: F(`#EventEditor_CloneError`),
+      let t = P(e);
+      j(
+        (0, X.jsx)(po, {
+          strTitle: L(`#EventEditor_CloneError`),
           bAlertDialog: !0,
           bDestructiveWarning: !0,
-          strDescription: F(`#EventEditor_CloneError_Desc`, t.strErrorMsg),
+          strDescription: L(`#EventEditor_CloneError_Desc`, t.strErrorMsg),
         }),
         window,
-        { strTitle: F(`#EventEditor_CloneError`) },
+        { strTitle: L(`#EventEditor_CloneError`) },
       );
     });
 }
@@ -2956,49 +2956,49 @@ function pd(e, t, n) {
 }
 function md(e) {
   let { langs: t, locData: n, closeModal: r, fnOnGotoPage: i } = e,
-    a = qo(U.LANGUAGE),
+    a = Ya(W.LANGUAGE),
     [o, s] = Z.useState(new Set(t.filter((e) => e != a)));
-  return (0, X.jsxs)(R, {
-    strTitle: F(`#Button_Clone`),
+  return (0, X.jsxs)(z, {
+    strTitle: L(`#Button_Clone`),
     onOK: () => pd(i, n, Array.from(o)),
-    strDescription: F(`#EventEditor_Clone_MultiLanguages`),
+    strDescription: L(`#EventEditor_Clone_MultiLanguages`),
     closeModal: r,
     children: [
       (0, X.jsx)(`div`, {
         className: sd,
-        children: F(`#EventEditor_Clone_Alert`),
+        children: L(`#EventEditor_Clone_Alert`),
       }),
       (0, X.jsx)(`div`, {
         className: cd,
         children: t.map((e) =>
           (0, X.jsx)(
-            B,
+            V,
             {
               className: ld,
               onChange: (t) => {
                 let n = new Set(o);
                 (t ? n.delete(e) : n.add(e), s(n));
               },
-              label: F(`#Language_` + ao(e)),
+              label: L(`#Language_` + ao(e)),
               checked: !o.has(e),
             },
             e,
           ),
         ),
       }),
-      (0, X.jsx)(M, {
+      (0, X.jsx)(N, {
         onClick: () => s(new Set()),
-        children: F(`#EventEditor_Clone_SelectAll`),
+        children: L(`#EventEditor_Clone_SelectAll`),
       }),
-      (0, X.jsx)(M, {
+      (0, X.jsx)(N, {
         onClick: () => s(new Set(t)),
-        children: F(`#EventEditor_Clone_DeSelectAll`),
+        children: L(`#EventEditor_Clone_DeSelectAll`),
       }),
     ],
   });
 }
 function hd(e) {
-  let [t, n] = Ur(e.GetEventModel());
+  let [t, n] = Vr(e.GetEventModel());
   return [
     t,
     n,
@@ -3027,27 +3027,27 @@ function Sd(e) {
 }
 function Cd(e) {
   let { eventModel: t, bAllowUpdate: n } = e,
-    [r, i] = Ur(t);
+    [r, i] = Vr(t);
   if (!Sd(t.type) && !r) return null;
   let a = (0, X.jsx)(`span`, {
-    className: V(_d, vd),
-    children: F(`#EventEditor_AssociateBuildBlank`),
+    className: H(_d, vd),
+    children: L(`#EventEditor_AssociateBuildBlank`),
   });
   if (r) {
     let e = (0, X.jsx)(`a`, {
-      className: V(xd),
-      href: `${U.PARTNER_BASE_URL}apps/builddetails/${t.appid}/${r}`,
+      className: H(xd),
+      href: `${W.PARTNER_BASE_URL}apps/builddetails/${t.appid}/${r}`,
       onClick: (e) => e.stopPropagation(),
       children: r,
     });
     a = i
       ? (0, X.jsx)(`span`, {
-          className: V(_d, yd),
-          children: G(`#EventEditor_AssociatedBuild`, e, i),
+          className: H(_d, yd),
+          children: K(`#EventEditor_AssociatedBuild`, e, i),
         })
       : (0, X.jsx)(`span`, {
-          className: V(_d, bd),
-          children: G(`#EventEditor_AssociatedBuild_Default`, e),
+          className: H(_d, bd),
+          children: K(`#EventEditor_AssociatedBuild_Default`, e),
         });
   } else if (!n) return null;
   return (0, X.jsxs)(`div`, {
@@ -3056,21 +3056,21 @@ function Cd(e) {
       e.children,
       a,
       (0, X.jsx)(q, {
-        tooltip: F(`#EventEditor_AssociateBuild_ttip`),
-        className: Po,
+        tooltip: L(`#EventEditor_AssociateBuild_ttip`),
+        className: Lo,
       }),
     ],
   });
 }
-var wd = l((e) => {
+var wd = s((e) => {
   let { editModel: t } = e,
     n = t.GetEventModel();
   return (0, X.jsx)(Cd, {
     eventModel: n,
     bAllowUpdate: !0,
-    children: (0, X.jsx)(M, {
-      onClick: (t) => A((0, X.jsx)(Dd, { editModel: e.editModel }), W(t)),
-      children: F(`#EventEditor_AssociateBuild`),
+    children: (0, X.jsx)(N, {
+      onClick: (t) => j((0, X.jsx)(Dd, { editModel: e.editModel }), G(t)),
+      children: L(`#EventEditor_AssociateBuild`),
     }),
   });
 });
@@ -3080,7 +3080,7 @@ function Td(e) {
     Z.useEffect(() => {
       if ((n(null), !e)) return;
       let t = Q.default.CancelToken.source(),
-        r = U.COMMUNITY_BASE_URL + `ogg/${e}/ajaxgetappbranches`;
+        r = W.COMMUNITY_BASE_URL + `ogg/${e}/ajaxgetappbranches`;
       return (
         Q.default
           .get(r, { withCredentials: !0, cancelToken: t.token })
@@ -3092,7 +3092,7 @@ function Td(e) {
           })
           .catch((e) => {
             if (!t.token.reason) {
-              let t = N(e);
+              let t = P(e);
               console.error(`useBranchInfo: ` + t.strErrorMsg, t);
             }
           }),
@@ -3103,10 +3103,10 @@ function Td(e) {
   );
 }
 function Ed(e) {
-  let t = new Date(e.date * 1e3).toLocaleDateString(Zs());
+  let t = new Date(e.date * 1e3).toLocaleDateString(Xs());
   return e.branch
-    ? F(`#EventEditor_AssociateBuildBranch`, e.branch, e.build_id, t)
-    : F(`#EventEditor_AssociateBuildDefaultBranch`, e.build_id, t);
+    ? L(`#EventEditor_AssociateBuildBranch`, e.branch, e.build_id, t)
+    : L(`#EventEditor_AssociateBuildDefaultBranch`, e.build_id, t);
 }
 var Dd = (e) => {
     let { editModel: t, closeModal: n } = e,
@@ -3123,25 +3123,25 @@ var Dd = (e) => {
     let u = !!r,
       d = [];
     return (
-      d.push({ label: F(`#EventEditor_AssociateBuildClear`), data: null }),
+      d.push({ label: L(`#EventEditor_AssociateBuildClear`), data: null }),
       r?.forEach((e) => {
         d.push({ label: Ed(e), data: e });
       }),
       (0, X.jsx)(D, {
-        children: (0, X.jsx)(wo, {
+        children: (0, X.jsx)(Do, {
           onEscKeypress: n,
-          children: (0, X.jsxs)(Jo, {
+          children: (0, X.jsxs)(Xo, {
             children: [
-              (0, X.jsx)(fs, {
-                children: F(`#EventEditor_AssociateBuildDialog`),
+              (0, X.jsx)(ms, {
+                children: L(`#EventEditor_AssociateBuildDialog`),
               }),
-              (0, X.jsxs)(oo, {
+              (0, X.jsxs)(lo, {
                 children: [
-                  (0, X.jsx)(Bs, {
-                    children: F(`#EventEditor_AssociateBuildDialogDesc`),
+                  (0, X.jsx)(Rs, {
+                    children: L(`#EventEditor_AssociateBuildDialogDesc`),
                   }),
                   u &&
-                    (0, X.jsx)(No, {
+                    (0, X.jsx)(Io, {
                       rgOptions: d,
                       selectedOption: i,
                       onChange: (e) => a(e.data),
@@ -3149,8 +3149,8 @@ var Dd = (e) => {
                   !u && (0, X.jsx)(C, {}),
                 ],
               }),
-              (0, X.jsx)(jo, {
-                children: (0, X.jsx)(Us, {
+              (0, X.jsx)(Po, {
+                children: (0, X.jsx)(Vs, {
                   onCancel: n,
                   bOKDisabled: !u,
                   onOK: l,
@@ -3162,7 +3162,7 @@ var Dd = (e) => {
       })
     );
   },
-  Od = l(function (e) {
+  Od = s(function (e) {
     let {
         eventModel: t,
         appid_or_vanity_str: n,
@@ -3171,26 +3171,26 @@ var Dd = (e) => {
       } = e,
       [a, o] = Z.useState(null),
       s = Z.useRef(!1),
-      c = Z.useCallback((e) => {
+      l = Z.useCallback((e) => {
         ((s.current = !1), o(e));
       }, []),
-      l = Z.useCallback(
+      u = Z.useCallback(
         (e) => {
           e.target instanceof HTMLButtonElement ||
             e.target instanceof HTMLAnchorElement ||
-            (c(`edit`), e.stopPropagation());
+            (l(`edit`), e.stopPropagation());
         },
-        [c],
+        [l],
       ),
-      u = Z.useCallback((e) => {
+      d = Z.useCallback((e) => {
         e.stopPropagation();
       }, []),
-      d = t.GID,
-      f = t.bOldAnnouncement;
+      f = t.GID,
+      p = t.bOldAnnouncement;
     if (a && !s.current)
       switch (((s.current = !0), a)) {
         case `clone`:
-          return (0, X.jsx)(g, { push: !0, to: y.Edit(n, ``) });
+          return (0, X.jsx)(c, { push: !0, to: y.Edit(n, ``) });
         case `edit`:
           return (0, X.jsx)(Ii, { eventModel: t, route: T.k_eCommunityEdit });
         case `view`:
@@ -3200,47 +3200,47 @@ var Dd = (e) => {
         default:
           console.log(`EventDisplayTile - Unexpected Case - ` + a);
       }
-    let p = qo(U.LANGUAGE);
-    t.BIsLanguageValidForRealms(p) || (p = t.BInRealmGlobal() ? 0 : 29);
-    let m = t.GetNameWithFallback(p),
-      h = t.BHasSubTitle(p),
+    let m = Ya(W.LANGUAGE);
+    t.BIsLanguageValidForRealms(m) || (m = t.BInRealmGlobal() ? 0 : 29);
+    let h = t.GetNameWithFallback(m),
+      g = t.BHasSubTitle(m),
       _ = t.BHasSaleEnabled(),
-      v = t.visibility_state != wr.k_EEventStateUnpublished,
-      ee = t.visibility_state != wr.k_EEventStateVisible,
-      te = t.visibility_state == wr.k_EEventStateUnlisted,
+      v = t.visibility_state != Rr.k_EEventStateUnpublished,
+      ee = t.visibility_state != Rr.k_EEventStateVisible,
+      te = t.visibility_state == Rr.k_EEventStateUnlisted,
       ne = t.BShowLibrarySpotlight(!0),
       re = v && ee && !te;
-    r && (m = (ko.Get().GetApp(t.appid)?.GetName() || ``) + `: ` + m);
+    r && (h = (Mo.Get().GetApp(t.appid)?.GetName() || ``) + `: ` + h);
     let ie =
         t.BIsPartnerEvent() &&
         t.BIsVisibleEvent() &&
-        Mn.GetStatsFor(t.clanSteamID, d),
+        Mn.GetStatsFor(t.clanSteamID, f),
       ae = mi.GetOGGClanInfo(t.appid),
       oe = !!(
-        f &&
+        p &&
         ae &&
         ae.is_ogg &&
         ae.clanAccountID != t.announcementClanSteamID.GetAccountID()
       );
     return (0, X.jsx)(D, {
       children: (0, X.jsxs)(`div`, {
-        className: V({ [Ru]: !0, [void 0]: !0, [td]: !1, [Bu]: i, [Vu]: ne }),
+        className: H({ [Ru]: !0, [void 0]: !0, [td]: !1, [Bu]: i, [Vu]: ne }),
         children: [
           ne && (0, X.jsx)(kd, {}),
           (0, X.jsxs)(`div`, {
             className: zu,
             children: [
-              (0, X.jsx)(Md, { fnOnFallbackClick: l, lang: p, eventModel: t }),
+              (0, X.jsx)(Md, { fnOnFallbackClick: u, lang: m, eventModel: t }),
               (0, X.jsx)(`div`, {
                 className: Yu,
-                onClick: l,
+                onClick: u,
                 children: (0, X.jsxs)(`div`, {
                   className: $u,
                   children: [
                     (0, X.jsxs)(`div`, {
                       style: { display: `flex` },
                       children: [
-                        (0, X.jsx)(`div`, { className: Xu, children: m }),
+                        (0, X.jsx)(`div`, { className: Xu, children: h }),
                         (0, X.jsxs)(`div`, {
                           className: Zu,
                           children: [
@@ -3250,16 +3250,16 @@ var Dd = (e) => {
                                 className: `_0OaWdB9ZMN8-`,
                                 children: [
                                   ` | `,
-                                  F(`#EventEditor_Status_HasSale`),
+                                  L(`#EventEditor_Status_HasSale`),
                                 ],
                               }),
                           ],
                         }),
                       ],
                     }),
-                    h && !1,
+                    g && !1,
                     (0, X.jsxs)(`div`, {
-                      className: gs,
+                      className: vs,
                       children: [
                         (0, X.jsxs)(`div`, {
                           className: Qu,
@@ -3275,13 +3275,13 @@ var Dd = (e) => {
                                   (0, X.jsx)(`br`, {}),
                                   (0, X.jsx)(`a`, {
                                     href:
-                                      U.STORE_BASE_URL +
+                                      W.STORE_BASE_URL +
                                       `curator/` +
                                       t.clanSteamID.GetAccountID() +
                                       `/admin/manage_rss/`,
                                     children:
                                       ` ` +
-                                      F(`#EventEditor_Status_FromRSSFeed`),
+                                      L(`#EventEditor_Status_FromRSSFeed`),
                                   }),
                                 ],
                               }),
@@ -3292,17 +3292,17 @@ var Dd = (e) => {
                           (0, X.jsxs)(`div`, {
                             className: `_0Y7me0J1IkA-`,
                             children: [
-                              G(
+                              K(
                                 `#EventDashBoard_Summary_Tile_Impressions`,
                                 (0, X.jsx)(`span`, {
-                                  children: es(ie.m_stats.total_showm),
+                                  children: is(ie.m_stats.total_showm),
                                 }),
                               ),
                               (0, X.jsx)(`br`, {}),
-                              G(
+                              K(
                                 `#EventDashBoard_Summary_Tile_Read`,
                                 (0, X.jsx)(`span`, {
-                                  children: es(ie.m_stats.total_read),
+                                  children: is(ie.m_stats.total_read),
                                 }),
                               ),
                             ],
@@ -3313,22 +3313,22 @@ var Dd = (e) => {
                     oe
                       ? (0, X.jsxs)(`div`, {
                           className: ed,
-                          onClick: u,
+                          onClick: d,
                           children: [
                             (0, X.jsx)(`div`, {
-                              children: F(
+                              children: L(
                                 `#EventEditor_DataFromConnectAnnouncement`,
                               ),
                             }),
                             (0, X.jsx)(ki, {
-                              className: V(nd, rd),
+                              className: H(nd, rd),
                               eventModel: t,
                               route: T.k_eView,
-                              children: F(`#Button_ViewPage`),
+                              children: L(`#Button_ViewPage`),
                             }),
                           ],
                         })
-                      : (0, X.jsx)(Nd, { fnOnGotoPage: c, ...e }),
+                      : (0, X.jsx)(Nd, { fnOnGotoPage: l, ...e }),
                     i &&
                       (0, X.jsx)(E, {
                         requireAdmin: !0,
@@ -3348,44 +3348,44 @@ function kd() {
   return (0, X.jsxs)(`div`, {
     className: Uu,
     children: [
-      F(`#EventDisplay_Visible_Featured`),
-      (0, X.jsx)(H, {
-        toolTipContent: F(`#EventDisplay_Visible_Featured_Tooltip`),
+      L(`#EventDisplay_Visible_Featured`),
+      (0, X.jsx)(U, {
+        toolTipContent: L(`#EventDisplay_Visible_Featured_Tooltip`),
         children: `\xA0(?)`,
       }),
     ],
   });
 }
-var Ad = l(function (e) {
+var Ad = s(function (e) {
     let { eventModel: t } = e,
       n = Wi.GetTimeNowWithOverride();
     return t.GetStartTimeAndDateUnixSeconds() > n
       ? (0, X.jsx)(`span`, {
           className: Wu,
-          children: F(`#EventDisplay_Upcoming`),
+          children: L(`#EventDisplay_Upcoming`),
         })
-      : gr(t.type) && t.GetEndTimeAndDateUnixSeconds() > n
+      : wr(t.type) && t.GetEndTimeAndDateUnixSeconds() > n
         ? (0, X.jsx)(`span`, {
             className: Gu,
-            children: F(`#EventDisplay_Active`),
+            children: L(`#EventDisplay_Active`),
           })
         : t.GetStartTimeAndDateUnixSeconds() > n + 3600
           ? (0, X.jsx)(`span`, {
               className: Ku,
-              children: F(`#EventDisplay_RecentlyActive`),
+              children: L(`#EventDisplay_RecentlyActive`),
             })
           : null;
   }),
-  jd = l(function (e) {
+  jd = s(function (e) {
     let { eventModel: t } = e;
     return t.visibilityStartTime == t.startTime
       ? (0, X.jsx)(`div`, {
           className: Qu,
-          children: F(`#EventEditor_Status_WillBeVisible_EventStart`),
+          children: L(`#EventEditor_Status_WillBeVisible_EventStart`),
         })
       : (0, X.jsx)(`div`, {
           className: Qu,
-          children: G(
+          children: K(
             `#EventEditor_Status_WillBeVisible_At`,
             (0, X.jsx)(Ki, {
               dateAndTime: t.GetVisibilityStartTimeAndDateUnixSeconds(),
@@ -3396,14 +3396,14 @@ var Ad = l(function (e) {
   });
 function Md(e) {
   let { fnOnFallbackClick: t, eventModel: n, lang: r } = e,
-    i = [Kr(n, `capsule`, r)];
+    i = [Hr(n, `capsule`, r)];
   return (0, X.jsx)(`div`, {
     className: Hu,
     onClick: (e) => t(e),
-    children: (0, X.jsx)(zr, { className: Ju, srcs: i }),
+    children: (0, X.jsx)(ni, { className: Ju, srcs: i }),
   });
 }
-var Nd = l(function (e) {
+var Nd = s(function (e) {
   let { eventModel: t, fnOnGotoPage: n, refresh: r } = e,
     i = Z.useCallback((e) => {
       e.stopPropagation();
@@ -3412,53 +3412,53 @@ var Nd = l(function (e) {
       n(`view`);
     }, [n]),
     o = t.bOldAnnouncement,
-    s = t.visibility_state != wr.k_EEventStateVisible,
-    c = t.visibility_state == wr.k_EEventStateUnlisted,
-    l = t.visibility_state != wr.k_EEventStateUnpublished;
+    s = t.visibility_state != Rr.k_EEventStateVisible,
+    c = t.visibility_state == Rr.k_EEventStateUnlisted,
+    l = t.visibility_state != Rr.k_EEventStateUnpublished;
   return (0, X.jsxs)(`div`, {
     className: ed,
     onClick: i,
     children: [
       !o &&
         (0, X.jsx)(ki, {
-          className: V(`_2nu-qoM02us-`, `_3bqlrKe3Els-`),
+          className: H(`_2nu-qoM02us-`, `_3bqlrKe3Els-`),
           eventModel: t,
           route: T.k_eCommunityEdit,
           onClick: i,
-          children: F(`#Button_Edit`),
+          children: L(`#Button_Edit`),
         }),
       o &&
         (0, X.jsx)(ki, {
-          className: V(`_2nu-qoM02us-`, `_3bqlrKe3Els-`),
+          className: H(`_2nu-qoM02us-`, `_3bqlrKe3Els-`),
           eventModel: t,
           route: T.k_eCommunityMigrate,
           onClick: i,
-          children: (0, X.jsx)(H, {
-            toolTipContent: F(
+          children: (0, X.jsx)(U, {
+            toolTipContent: L(
               `#EventEditor_Button_MigrateAndEdit_Announcement_ttip`,
             ),
-            children: F(`#EventEditor_Button_MigrateAndEdit`),
+            children: L(`#EventEditor_Button_MigrateAndEdit`),
           }),
         }),
       s &&
         !c &&
         (0, X.jsx)(ki, {
-          className: V(`_2nu-qoM02us-`, `_95D2NgvQrwc-`),
+          className: H(`_2nu-qoM02us-`, `_95D2NgvQrwc-`),
           eventModel: t,
           route: T.k_eCommunityPreview,
           onClick: i,
-          children: (0, X.jsx)(H, {
-            toolTipContent: F(`#EventEditor_Button_PreviewButton_ttip`),
-            children: F(`#EventDisplay_Preview`),
+          children: (0, X.jsx)(U, {
+            toolTipContent: L(`#EventEditor_Button_PreviewButton_ttip`),
+            children: L(`#EventDisplay_Preview`),
           }),
         }),
       (!s || c) &&
         (0, X.jsx)(ki, {
-          className: V(`_2nu-qoM02us-`, `_95D2NgvQrwc-`),
+          className: H(`_2nu-qoM02us-`, `_95D2NgvQrwc-`),
           eventModel: t,
           route: T.k_eView,
           onClick: i,
-          children: F(`#EventDisplay_View`),
+          children: L(`#EventDisplay_View`),
         }),
       !l && !o && (0, X.jsx)(Pd, { eventModel: t, OnPublishSuccess: a }),
       (0, X.jsx)(`div`, { className: qu, children: `\xA0` }),
@@ -3481,7 +3481,7 @@ function Pd(e) {
               i({ kind: `publish` });
             })
             .catch((e) => {
-              let t = N(e);
+              let t = P(e);
               i({ kind: `error`, strMessage: t.strErrorMsg });
             }));
       },
@@ -3490,11 +3490,11 @@ function Pd(e) {
   return (0, X.jsxs)(X.Fragment, {
     children: [
       (0, X.jsx)(`div`, {
-        className: V(nd, od),
+        className: H(nd, od),
         onClick: s,
-        children: F(`#EventDisplay_Publish`),
+        children: L(`#EventDisplay_Publish`),
       }),
-      (0, X.jsx)(mo, {
+      (0, X.jsx)(_o, {
         active: r.kind == `publish`,
         children:
           r.kind == `publish` &&
@@ -3506,15 +3506,15 @@ function Pd(e) {
             OnPublishSuccess: n,
           }),
       }),
-      (0, X.jsx)(mo, {
+      (0, X.jsx)(_o, {
         active: r.kind == `error`,
         children:
           r.kind == `error` &&
-          (0, X.jsx)(lo, {
-            strTitle: F(`#EventEditor_PublishingError`),
+          (0, X.jsx)(po, {
+            strTitle: L(`#EventEditor_PublishingError`),
             bAlertDialog: !0,
             bDestructiveWarning: !0,
-            strDescription: F(
+            strDescription: L(
               `#EventEditor_PublishingError_Desc`,
               r.strMessage,
             ),
@@ -3526,7 +3526,7 @@ function Pd(e) {
 }
 function Fd(e) {
   let { eventModel: t, refresh: n } = e,
-    [r, i, a] = ls(),
+    [r, i, a] = ds(),
     o = Z.useCallback(
       (e) => {
         (e.stopPropagation(), i());
@@ -3535,15 +3535,15 @@ function Fd(e) {
     );
   return (0, X.jsxs)(X.Fragment, {
     children: [
-      (0, X.jsx)(H, {
-        toolTipContent: F(`#EventEditor_Button_DeleteButton_ttip`),
+      (0, X.jsx)(U, {
+        toolTipContent: L(`#EventEditor_Button_DeleteButton_ttip`),
         children: (0, X.jsx)(`div`, {
-          className: V(nd, id),
+          className: H(nd, id),
           onClick: o,
-          children: F(`#Button_Delete`),
+          children: L(`#Button_Delete`),
         }),
       }),
-      (0, X.jsx)(mo, {
+      (0, X.jsx)(_o, {
         active: r,
         children: (0, X.jsx)(lr, {
           eventModel: t,
@@ -3585,7 +3585,7 @@ var Ld = (e) => {
           (0, X.jsxs)(`div`, {
             children: [
               `Total Size: `,
-              JSON.stringify(t.jsondata)?.length?.toLocaleString(Zs()),
+              JSON.stringify(t.jsondata)?.length?.toLocaleString(Xs()),
             ],
           }),
           n
@@ -3593,7 +3593,7 @@ var Ld = (e) => {
             .map((e) =>
               (0, X.jsxs)(
                 `div`,
-                { children: [e.key, `: `, es(e.size)] },
+                { children: [e.key, `: `, is(e.size)] },
                 e.key,
               ),
             ),
@@ -3602,7 +3602,7 @@ var Ld = (e) => {
     );
   },
   Rd = 10,
-  zd = l((e) => {
+  zd = s((e) => {
     let { match: t } = e,
       [n, r] = Z.useState(!1),
       [i, a] = Z.useState(``),
@@ -3610,7 +3610,7 @@ var Ld = (e) => {
       [c, l] = Z.useState(!1),
       [u, d] = Z.useState(0),
       f = Z.useRef(void 0),
-      p = Z.useMemo(() => new Bo(K.CLANSTEAMID), []),
+      p = Z.useMemo(() => new Zo(F.CLANSTEAMID), []),
       m = Z.useMemo(() => new Xa(), []),
       h = Z.useMemo(() => Q.default.CancelToken.source(), []),
       {
@@ -3618,7 +3618,7 @@ var Ld = (e) => {
         nHiddenEventCount: _,
         rgEventModels: v,
         fnRefetch: ee,
-      } = $t(p, !n),
+      } = tn(p, !n),
       {
         rgClanEventData: te,
         bHasNextPage: ne,
@@ -3628,18 +3628,18 @@ var Ld = (e) => {
         clanEventSummaryStatus: oe,
         clanEventSummaryLoadError: se,
         fnRefetch: ce,
-      } = oi(p, Rd, h);
+      } = ci(p, Rd, h);
     Z.useEffect(
       () => (ee(), ce(), () => h.cancel(`EventListView to unload`)),
       [h, ce, ee],
     );
     let le = Bd(ie, g),
-      ue = ps(ie),
+      ue = hs(ie),
       de = Z.useMemo(() => {
-        Ga(!v || v.every((e) => e != null), `draftClanEvents has a null event`);
+        es(!v || v.every((e) => e != null), `draftClanEvents has a null event`);
         let e = (e) => c || e.GetEventType() != 36,
           t = new Map(),
-          n = te?.pages.flatMap((e) => e).map((e) => ai(p, e)),
+          n = te?.pages.flatMap((e) => e).map((e) => oi(p, e)),
           r = n?.filter(e);
         r?.forEach((e) => t.set(e.GID, e));
         let i = v?.filter(e);
@@ -3657,10 +3657,10 @@ var Ld = (e) => {
     }, [h, p, de]),
       Z.useEffect(() => {
         if (oe == `error`) {
-          let e = N(se);
-          A(
-            (0, X.jsx)(lo, {
-              children: F(`#Error_Description`, e.errorCode, e.strErrorMsg),
+          let e = P(se);
+          j(
+            (0, X.jsx)(po, {
+              children: L(`#Error_Description`, e.errorCode, e.strErrorMsg),
             }),
             window,
           );
@@ -3678,14 +3678,14 @@ var Ld = (e) => {
                   t.visibility_state !== e ||
                   (o &&
                     !t
-                      .GetNameWithFallback(qo(U.LANGUAGE))
+                      .GetNameWithFallback(Ya(W.LANGUAGE))
                       ?.toLocaleLowerCase()
                       .includes(o))
                 ),
             )),
             a.sort(
               (e, t) => (
-                Ga(e !== t, `Unexpected duplicates in the list: ${e} ${t}`),
+                es(e !== t, `Unexpected duplicates in the list: ${e} ${t}`),
                 e.BShowLibrarySpotlight(!0) && !t.BShowLibrarySpotlight(!0)
                   ? -1
                   : !e.BShowLibrarySpotlight(!0) && t.BShowLibrarySpotlight(!0)
@@ -3716,7 +3716,7 @@ var Ld = (e) => {
               `div`,
               {
                 className: Ru,
-                children: (0, X.jsx)(ni, {
+                children: (0, X.jsx)(ii, {
                   capsules_per_row: [1],
                   is_event_dash_row: !0,
                 }),
@@ -3735,10 +3735,10 @@ var Ld = (e) => {
     Z.useEffect(() => {
       m.Schedule(200, () => s(i?.trim().toLocaleLowerCase()));
     }, [m, i]);
-    let me = fe(wr.k_EEventStateUnpublished, g ? _ : 0),
-      he = fe(wr.k_EEventStateStaged),
-      ge = fe(wr.k_EEventStateUnlisted),
-      _e = fe(wr.k_EEventStateVisible),
+    let me = fe(Rr.k_EEventStateUnpublished, g ? _ : 0),
+      he = fe(Rr.k_EEventStateStaged),
+      ge = fe(Rr.k_EEventStateUnlisted),
+      _e = fe(Rr.k_EEventStateVisible),
       ve = Z.useMemo(() => {
         if (!_e) return;
         if (ie || !ne) return _e;
@@ -3756,7 +3756,7 @@ var Ld = (e) => {
         ref: f,
         children: [
           (0, X.jsxs)(`div`, {
-            className: V(`maincontent`, ml),
+            className: H(`maincontent`, ml),
             children: [
               (0, X.jsx)(Vd, {
                 appid_or_vanity_str: t.params.appid_or_vanity_str,
@@ -3766,16 +3766,16 @@ var Ld = (e) => {
                 clanSteamID: p,
                 children: [
                   (0, X.jsxs)(`div`, {
-                    className: V(`maincontent`, ml, hl, z),
+                    className: H(`maincontent`, ml, hl, B),
                     children: [
-                      (0, X.jsx)(B, {
+                      (0, X.jsx)(V, {
                         label: `Show Event Metadata Size`,
                         tooltip: `Surfaces the size of the biggest sections in the event's metadata`,
                         onChange: r,
                         checked: n,
                       }),
-                      (0, X.jsx)(M, {
-                        onClick: (e) => A((0, X.jsx)(vl, {}), W(e)),
+                      (0, X.jsx)(N, {
+                        onClick: (e) => j((0, X.jsx)(vl, {}), G(e)),
                         children: `Show Publishing Audit History`,
                       }),
                     ],
@@ -3790,7 +3790,7 @@ var Ld = (e) => {
                         }),
                         (0, X.jsx)(`br`, {}),
                         (0, X.jsx)(`a`, {
-                          href: `${U.COMMUNITY_BASE_URL}groups/store_contenthubs/partnerevents/edit/3016840454305565993?tab=sale`,
+                          href: `${W.COMMUNITY_BASE_URL}groups/store_contenthubs/partnerevents/edit/3016840454305565993?tab=sale`,
                           children: `Open 'Default Contnet Hub Sale Page Editor'`,
                         }),
                       ],
@@ -3801,10 +3801,10 @@ var Ld = (e) => {
           }),
           (ie || ye || i.length > 0) &&
             (0, X.jsx)(`div`, {
-              className: V(`_4PdojkXy0PM-`, `HYcZxnWua4s-`, `maincontent`),
-              children: (0, X.jsx)(L, {
+              className: H(`_4PdojkXy0PM-`, `HYcZxnWua4s-`, `maincontent`),
+              children: (0, X.jsx)(R, {
                 type: `text`,
-                label: F(`#EventCalendar_UniversalSearch`),
+                label: L(`#EventCalendar_UniversalSearch`),
                 value: i,
                 onChange: (e) => a(e.target.value),
               }),
@@ -3812,7 +3812,7 @@ var Ld = (e) => {
           !c &&
             u > 0 &&
             (0, X.jsx)(`div`, {
-              className: V(`_4PdojkXy0PM-`, `maincontent`),
+              className: H(`_4PdojkXy0PM-`, `maincontent`),
               children: (0, X.jsx)(E, {
                 requireAdmin: !0,
                 clanSteamID: p,
@@ -3822,7 +3822,7 @@ var Ld = (e) => {
                 }),
               }),
             }),
-          g && (0, X.jsx)(C, { position: `center`, string: F(`#Loading`) }),
+          g && (0, X.jsx)(C, { position: `center`, string: L(`#Loading`) }),
           !le &&
             (0, X.jsxs)(`div`, {
               className: `uG7NrIMnglw-`,
@@ -3830,16 +3830,16 @@ var Ld = (e) => {
                 me.length > 0 &&
                   !g &&
                   (0, X.jsx)(`div`, {
-                    className: V(`s0sBjfH4scY-`, `-EXh8pc9P2A-`),
+                    className: H(`s0sBjfH4scY-`, `-EXh8pc9P2A-`),
                     children: (0, X.jsxs)(`div`, {
-                      className: V(`maincontent`, `eventlist`, `_4PdojkXy0PM-`),
+                      className: H(`maincontent`, `eventlist`, `_4PdojkXy0PM-`),
                       children: [
                         (0, X.jsxs)(`div`, {
                           className: `m5lh5kMJbds-`,
                           children: [
-                            F(`#EventDisplay_Unpublished_Title`),
+                            L(`#EventDisplay_Unpublished_Title`),
                             (0, X.jsx)(q, {
-                              tooltip: F(`#EventDisplay_Unpublished_SubTitle`),
+                              tooltip: L(`#EventDisplay_Unpublished_SubTitle`),
                             }),
                           ],
                         }),
@@ -3849,16 +3849,16 @@ var Ld = (e) => {
                   }),
                 he.length > 0 &&
                   (0, X.jsx)(`div`, {
-                    className: V(`s0sBjfH4scY-`, void 0),
+                    className: H(`s0sBjfH4scY-`, void 0),
                     children: (0, X.jsxs)(`div`, {
-                      className: V(`maincontent`, `eventlist`, `_4PdojkXy0PM-`),
+                      className: H(`maincontent`, `eventlist`, `_4PdojkXy0PM-`),
                       children: [
                         (0, X.jsxs)(`div`, {
                           className: `m5lh5kMJbds-`,
                           children: [
-                            F(`#EventDisplay_Stage_Title`),
+                            L(`#EventDisplay_Stage_Title`),
                             (0, X.jsx)(q, {
-                              tooltip: F(`#EventDisplay_Stage_SubTitle`),
+                              tooltip: L(`#EventDisplay_Stage_SubTitle`),
                             }),
                           ],
                         }),
@@ -3868,16 +3868,16 @@ var Ld = (e) => {
                   }),
                 ge.length > 0 &&
                   (0, X.jsx)(`div`, {
-                    className: V(`s0sBjfH4scY-`, void 0),
+                    className: H(`s0sBjfH4scY-`, void 0),
                     children: (0, X.jsxs)(`div`, {
-                      className: V(`maincontent`, `eventlist`, `_4PdojkXy0PM-`),
+                      className: H(`maincontent`, `eventlist`, `_4PdojkXy0PM-`),
                       children: [
                         (0, X.jsxs)(`div`, {
                           className: `m5lh5kMJbds-`,
                           children: [
-                            F(`#EventDisplay_Unlisted_Title`),
+                            L(`#EventDisplay_Unlisted_Title`),
                             (0, X.jsx)(q, {
-                              tooltip: F(`#EventDisplay_Unlisted_SubTitle`),
+                              tooltip: L(`#EventDisplay_Unlisted_SubTitle`),
                             }),
                           ],
                         }),
@@ -3886,36 +3886,36 @@ var Ld = (e) => {
                     }),
                   }),
                 (0, X.jsx)(`div`, {
-                  className: V(`s0sBjfH4scY-`, `xUn6krwwLL8-`, void 0),
+                  className: H(`s0sBjfH4scY-`, `xUn6krwwLL8-`, void 0),
                   children: (0, X.jsxs)(`div`, {
-                    className: V(`maincontent`, `eventlist`, `_4PdojkXy0PM-`),
+                    className: H(`maincontent`, `eventlist`, `_4PdojkXy0PM-`),
                     children: [
                       (0, X.jsx)(`div`, {
                         className: `m5lh5kMJbds-`,
-                        children: F(`#EventDisplay_Visible_Title`),
+                        children: L(`#EventDisplay_Visible_Title`),
                       }),
                       (0, X.jsx)(`div`, {
                         className: `Wk3-2me4FUA-`,
-                        children: F(`#EventDisplay_Visible_Title_WithRange`),
+                        children: L(`#EventDisplay_Visible_Title_WithRange`),
                       }),
                       ve,
                       !ie &&
                         !ve &&
                         (0, X.jsx)(`div`, {
-                          children: F(`#EventDisplay_NoPublic`),
+                          children: L(`#EventDisplay_NoPublic`),
                         }),
                       (ie || (ue && ne)) &&
                         (0, X.jsx)(C, {
                           position: `center`,
-                          string: F(`#Loading`),
+                          string: L(`#Loading`),
                         }),
                       !ne &&
                         (0, X.jsx)(`div`, {
-                          children: F(`#EventDisplay_AllPublicShown`),
+                          children: L(`#EventDisplay_AllPublicShown`),
                         }),
                       se &&
                         (0, X.jsx)(`div`, {
-                          children: F(`#EventDisplay_HitErrorInfiniteScroll`),
+                          children: L(`#EventDisplay_HitErrorInfiniteScroll`),
                         }),
                     ],
                   }),
@@ -3929,48 +3929,48 @@ var Ld = (e) => {
 function Bd(e, t) {
   let [n, r] = Z.useState(!0);
   return (
-    Qo(() => r(!1), 4e3),
+    ns(() => r(!1), 4e3),
     Z.useEffect(() => {
       !e && !t && r(!1);
     }, [t, e]),
     n
   );
 }
-var Vd = l((e) => {
+var Vd = s((e) => {
     let { appid_or_vanity_str: t } = e,
-      n = new Bo(K.CLANSTEAMID),
+      n = new Zo(F.CLANSTEAMID),
       r = mi.GetClanInfoByClanAccountID(n.GetAccountID()),
       i = Mn.GetTotalStats(n);
     return (0, X.jsxs)(`div`, {
-      className: Qa,
+      className: $a,
       children: [
         (0, X.jsx)(Ci, { identifier: t }),
         (0, X.jsxs)(`div`, {
           className: Es,
           children: [
             (0, X.jsxs)(`div`, {
-              className: po,
+              className: go,
               children: [
-                F(`#EventDisplay_Events`),
+                L(`#EventDisplay_Events`),
                 (0, X.jsx)(`div`, {
-                  className: Co,
-                  children: F(`#EventDisplay_Edit_Desc`),
+                  className: Eo,
+                  children: L(`#EventDisplay_Edit_Desc`),
                 }),
               ],
             }),
             (0, X.jsx)(`div`, {
-              className: Vo,
-              children: (0, X.jsx)(p, {
-                className: V(ts, $o),
+              className: Uo,
+              children: (0, X.jsx)(g, {
+                className: H(as, rs),
                 to: y.Create(t),
                 onClick: () => b.ResetModel(),
-                children: F(`#EventDisplay_CreateNewEvent`),
+                children: L(`#EventDisplay_CreateNewEvent`),
               }),
             }),
           ],
         }),
         (0, X.jsx)(`div`, {
-          className: Do,
+          className: Ao,
           children: (0, X.jsx)(pl, {
             summary: i.m_stats,
             clanSteamID: n,
@@ -3982,7 +3982,7 @@ var Vd = l((e) => {
   }),
   Hd = yn(zd),
   Ud = class extends Z.Component {
-    m_clanSteamID = new Bo(K.CLANSTEAMID);
+    m_clanSteamID = new Zo(F.CLANSTEAMID);
     componentDidMount() {
       b.GetEditModel() &&
         this.props.mode === `view` &&
@@ -3997,7 +3997,7 @@ var Vd = l((e) => {
       let { mode: e } = this.props;
       if (e === `view`) {
         let e = b.GetEditModel().GetEventModel(),
-          t = qo(U.LANGUAGE);
+          t = Ya(W.LANGUAGE);
         return e.BHasSaleEnabled()
           ? (0, X.jsx)(D, {
               children: (0, X.jsx)(sr, {
@@ -4016,11 +4016,11 @@ var Vd = l((e) => {
                     eventModel: e,
                     partnerEventStore: b,
                   }),
-                  otherEventRow: (0, X.jsx)(Zt, {
+                  otherEventRow: (0, X.jsx)($t, {
                     clanAccountID: e.clanSteamID.GetAccountID(),
                     trackingLocation: 6,
                     gidAnnouncement: e.AnnouncementGID,
-                    partnerEventStore: zt,
+                    partnerEventStore: Vt,
                     bViewAllShowInfiniteScroll: !e.BIsOGGEvent(),
                   }),
                 }),
@@ -4034,14 +4034,14 @@ var Vd = l((e) => {
       });
     }
   };
-Ud = O([l], Ud);
+Ud = O([s], Ud);
 var Wd = yn(Ud),
   Gd = (e) => {
     let t = null;
     e.artworkType === `capsule`
       ? (t = (0, X.jsxs)(Z.Fragment, {
           children: [
-            (0, X.jsx)(`p`, { children: F(`#selectimage_tip_capsule_1`) }),
+            (0, X.jsx)(`p`, { children: L(`#selectimage_tip_capsule_1`) }),
             (0, X.jsxs)(`div`, {
               children: [
                 (0, X.jsx)(`img`, {
@@ -4067,7 +4067,7 @@ var Wd = yn(Ud),
       : e.artworkType === `background`
         ? (t = (0, X.jsxs)(Z.Fragment, {
             children: [
-              (0, X.jsx)(`p`, { children: F(`#selectimage_tip_background_1`) }),
+              (0, X.jsx)(`p`, { children: L(`#selectimage_tip_background_1`) }),
               (0, X.jsx)(`img`, {
                 style: { width: `100%` },
                 src: `${S.GetBaseURL()}3703047/72feb03fa4eced13596f0ff7b9ec434865cb73e4.png`,
@@ -4088,10 +4088,10 @@ var Wd = yn(Ud),
               className: ba,
               children: [
                 (0, X.jsx)(`p`, {
-                  children: F(`#selectimage_tip_store_spotlight_2`),
+                  children: L(`#selectimage_tip_store_spotlight_2`),
                 }),
                 (0, X.jsx)(`p`, {
-                  children: F(`#selectimage_tip_store_spotlight_3`),
+                  children: L(`#selectimage_tip_store_spotlight_3`),
                 }),
                 (0, X.jsx)(`img`, {
                   style: { width: `100%` },
@@ -4105,13 +4105,13 @@ var Wd = yn(Ud),
             }),
           }));
     let n = (t) => {
-      A(
-        (0, X.jsx)(R, {
+      j(
+        (0, X.jsx)(z, {
           onOK: () => {},
           onCancel: () => {},
           bAlertDialog: !0,
-          strTitle: F(`#EventEditor_ExampleTitle_${e.artworkType}`),
-          strDescription: F(`#EventEditor_ExampleDescription`),
+          strTitle: L(`#EventEditor_ExampleTitle_${e.artworkType}`),
+          strDescription: L(`#EventEditor_ExampleDescription`),
           children: t,
         }),
         window,
@@ -4119,21 +4119,21 @@ var Wd = yn(Ud),
     };
     return t
       ? (0, X.jsxs)(`div`, {
-          className: z,
+          className: B,
           children: [
-            (0, X.jsx)(Gs, {
+            (0, X.jsx)(Ws, {
               style: { width: `160px`, margin: `0px 8px 0px 0px` },
               onClick: () => n(t),
-              children: F(`#EventEditor_ViewExamples`),
+              children: L(`#EventEditor_ViewExamples`),
             }),
-            (0, X.jsx)(Gs, {
+            (0, X.jsx)(Ws, {
               style: { width: `160px`, margin: `0px 8px 0px 0px` },
               onClick: (e) =>
-                Za(
+                Qa(
                   e,
                   `https://partner.steamgames.com/doc/store/assets/eventassets`,
                 ),
-              children: F(`#EventEditor_Learn_More`),
+              children: L(`#EventEditor_Learn_More`),
             }),
           ],
         })
@@ -4144,8 +4144,8 @@ var Wd = yn(Ud),
     e.artworkType === `sale_header`
       ? (t = (0, X.jsxs)(Z.Fragment, {
           children: [
-            (0, X.jsx)(`p`, { children: F(`#selectimage_tip_sale_header_1`) }),
-            (0, X.jsx)(`p`, { children: F(`#selectimage_tip_sale_header_2`) }),
+            (0, X.jsx)(`p`, { children: L(`#selectimage_tip_sale_header_1`) }),
+            (0, X.jsx)(`p`, { children: L(`#selectimage_tip_sale_header_2`) }),
             (0, X.jsxs)(`div`, {
               className: Ca,
               children: [
@@ -4186,7 +4186,7 @@ var Wd = yn(Ud),
         (t = (0, X.jsxs)(Z.Fragment, {
           children: [
             (0, X.jsx)(`p`, {
-              children: F(`#selectimage_tip_sale_product_banner`),
+              children: L(`#selectimage_tip_sale_product_banner`),
             }),
             (0, X.jsx)(`img`, {
               style: { width: `100%` },
@@ -4211,13 +4211,13 @@ var Wd = yn(Ud),
           ],
         }));
     let n = (t) => {
-      A(
-        (0, X.jsx)(R, {
+      j(
+        (0, X.jsx)(z, {
           onOK: () => {},
           onCancel: () => {},
           bAlertDialog: !0,
-          strTitle: F(`#EventEditor_ExampleTitle_${e.artworkType}`),
-          strDescription: F(`#EventEditor_ExampleDescription`),
+          strTitle: L(`#EventEditor_ExampleTitle_${e.artworkType}`),
+          strDescription: L(`#EventEditor_ExampleDescription`),
           children: t,
         }),
         window,
@@ -4225,21 +4225,21 @@ var Wd = yn(Ud),
     };
     return t
       ? (0, X.jsxs)(`div`, {
-          className: z,
+          className: B,
           children: [
-            (0, X.jsx)(Gs, {
+            (0, X.jsx)(Ws, {
               style: { width: `160px`, margin: `0px 8px 0px 0px` },
               onClick: () => n(t),
-              children: F(`#EventEditor_ViewExamples`),
+              children: L(`#EventEditor_ViewExamples`),
             }),
-            (0, X.jsx)(Gs, {
+            (0, X.jsx)(Ws, {
               style: { width: `160px`, margin: `0px 8px 0px 0px` },
               onClick: (e) =>
-                Za(
+                Qa(
                   e,
                   `https://partner.steamgames.com/doc/marketing/event_tools/sales/tools`,
                 ),
-              children: F(`#EventEditor_Learn_More`),
+              children: L(`#EventEditor_Learn_More`),
             }),
             (0, X.jsx)(`br`, {}),
           ],
@@ -4247,22 +4247,22 @@ var Wd = yn(Ud),
       : null;
   };
 function qd(e) {
-  let { editModel: t } = e,
-    r = t.GetEventModel(),
-    i = n(() => r.jsondata.bAutoUpdateVanityURLForContentHub),
-    a = n(() => r.jsondata.sale_defines_specific_contenthub),
-    o = n(() => r.jsondata.sale_defines_temporary_contenthub),
-    s = n(() => r.BContentHubDiscountedOnly()),
-    c = n(() => r.jsondata.content_hub_restricted_width),
-    l = n(() => r.jsondata.ignore_item_browser_overrides),
-    u = n(() => r.jsondata.contenthub_override_artwork),
-    d = n(() => r.jsondata.contenthub_override_section_styles),
-    f = n(() => r.jsondata.contenthub_override_tab_styles),
-    p = n(() => r.jsondata.contenthub_override_tab_definitions),
-    m = n(() => r.jsondata.contenthub_override_item_browser_flavors),
-    h = n(() => r.jsondata.contenthub_override_item_browser_facets),
-    g = n(() => r.jsondata.contenthub_disable_overrides),
-    _ = n(() => r.jsondata.contenthub_dlc_for_your_flavor_override),
+  let { editModel: n } = e,
+    r = n.GetEventModel(),
+    i = t(() => r.jsondata.bAutoUpdateVanityURLForContentHub),
+    a = t(() => r.jsondata.sale_defines_specific_contenthub),
+    o = t(() => r.jsondata.sale_defines_temporary_contenthub),
+    s = t(() => r.BContentHubDiscountedOnly()),
+    c = t(() => r.jsondata.content_hub_restricted_width),
+    l = t(() => r.jsondata.ignore_item_browser_overrides),
+    u = t(() => r.jsondata.contenthub_override_artwork),
+    d = t(() => r.jsondata.contenthub_override_section_styles),
+    f = t(() => r.jsondata.contenthub_override_tab_styles),
+    p = t(() => r.jsondata.contenthub_override_tab_definitions),
+    m = t(() => r.jsondata.contenthub_override_item_browser_flavors),
+    h = t(() => r.jsondata.contenthub_override_item_browser_facets),
+    g = t(() => r.jsondata.contenthub_disable_overrides),
+    _ = t(() => r.jsondata.contenthub_dlc_for_your_flavor_override),
     [v, ee] = (0, Z.useState)(
       () => r.jsondata.prune_list_optin_name?.length > 0,
     );
@@ -4272,36 +4272,36 @@ function qd(e) {
         style: { marginTop: `0px` },
         children: `Content Hub Specification`,
       }),
-      (0, X.jsx)(B, {
+      (0, X.jsx)(V, {
         label: `Auto update vanity URL based on configured content hub`,
         checked: i,
         onChange: (e) => {
           ((r.jsondata.bAutoUpdateVanityURLForContentHub = e),
-            e && pe(r.GetContentHub(), t),
-            t.SetDirty(x.jsondata_sales));
+            e && me(r.GetContentHub(), n),
+            n.SetDirty(x.jsondata_sales));
         },
       }),
-      (0, X.jsx)(B, {
+      (0, X.jsx)(V, {
         label: `This is an individual content hub...`,
         tooltip: `If checked, this sale page will be used to render only a specific content hub. Check this if you are defining tabs/merchandising for some specific hub, or if you're defining a theme sale.`,
         checked: a,
         onChange: (e) => {
           ((r.jsondata.sale_defines_specific_contenthub = e || void 0),
             r.jsondata.bAutoUpdateVanityURLForContentHub &&
-              pe(r.GetContentHub(), t),
-            t.SetDirty(x.jsondata_sales));
+              me(r.GetContentHub(), n),
+            n.SetDirty(x.jsondata_sales));
         },
       }),
       a && (0, X.jsx)(Jd, { ...e }),
-      (0, X.jsx)(B, {
+      (0, X.jsx)(V, {
         label: `This is a limited time sale event`,
         tooltip: `If checked, this sale page will be used when rendering content hubs only during the time period specified in the Options tab of the sale editor. Check this if you are defining a takeover for a seasonal sale, or if you're defining a theme sale.`,
         checked: o,
         onChange: (e) => {
           ((r.jsondata.sale_defines_temporary_contenthub = e || void 0),
             r.jsondata.bAutoUpdateVanityURLForContentHub &&
-              pe(r.GetContentHub(), t),
-            t.SetDirty(x.jsondata_sales));
+              me(r.GetContentHub(), n),
+            n.SetDirty(x.jsondata_sales));
         },
       }),
       a && o && (0, X.jsx)(Yd, { ...e }),
@@ -4309,106 +4309,106 @@ function qd(e) {
         style: { marginTop: `16px` },
         children: `App Inclusion`,
       }),
-      (0, X.jsx)(B, {
+      (0, X.jsx)(V, {
         label: `Show discounted (and free-to-play) items only`,
         checked: s,
         onChange: (e) => {
           ((r.jsondata.content_hub_discounted_only = e),
-            t.SetDirty(x.jsondata_sales));
+            n.SetDirty(x.jsondata_sales));
         },
       }),
-      (0, X.jsx)(B, {
+      (0, X.jsx)(V, {
         label: `Include/exclude items based on registration state... `,
         tooltip: `If checked, this hub will include opted-in games and exclude pruned out games from the selected opt-in event. Typically used when defining a theme sale.`,
         checked: v,
         onChange: (e) => {
           (ee(e),
             e || (r.jsondata.prune_list_optin_name = void 0),
-            t.SetDirty(x.jsondata_sales));
+            n.SetDirty(x.jsondata_sales));
         },
       }),
       v && (0, X.jsx)(Xd, { ...e }),
       (0, X.jsx)(J, { style: { marginTop: `16px` }, children: `Overrides` }),
-      (0, X.jsx)(B, {
+      (0, X.jsx)(V, {
         label: `Show restricted-width title and main carousel`,
         checked: c,
         onChange: (e) => {
           ((r.jsondata.content_hub_restricted_width = e),
-            t.SetDirty(x.jsondata_sales));
+            n.SetDirty(x.jsondata_sales));
         },
       }),
-      (0, X.jsx)(B, {
+      (0, X.jsx)(V, {
         label: `Override artwork`,
         tooltip: `If checked, use artwork (background, fonts, colors, etc.) from this sale page instead of the artwork defined in the sale page it inherits from.`,
         checked: u,
         onChange: (e) => {
           ((r.jsondata.contenthub_override_artwork = e),
-            t.SetDirty(x.jsondata_sales));
+            n.SetDirty(x.jsondata_sales));
         },
       }),
-      (0, X.jsx)(B, {
+      (0, X.jsx)(V, {
         label: `Override section styles`,
         tooltip: `If checked, for every section that exists in this sale page and the parent sale page, use section styles (colors, etc.) from this sale page instead of from the parent.`,
         checked: d,
         onChange: (e) => {
           ((r.jsondata.contenthub_override_section_styles = e),
-            t.SetDirty(x.jsondata_sales));
+            n.SetDirty(x.jsondata_sales));
         },
       }),
-      (0, X.jsx)(B, {
+      (0, X.jsx)(V, {
         label: `Override tab styles`,
         tooltip: `If checked, and a tabs section exists in this sale page and the parent sale page, use tab styles (colors, fonts, etc.) from this sale page instead of from the parent.`,
         checked: f,
         onChange: (e) => {
           ((r.jsondata.contenthub_override_tab_styles = e),
-            t.SetDirty(x.jsondata_sales));
+            n.SetDirty(x.jsondata_sales));
         },
       }),
-      (0, X.jsx)(B, {
+      (0, X.jsx)(V, {
         label: `Override tab definitions`,
         tooltip: `If checked, and a tabs section exists in this sale page and the parent sale page, use the tab definitions (names, filters, etc.) from this sale page instead of from the parent.`,
         checked: p,
         onChange: (e) => {
           ((r.jsondata.contenthub_override_tab_definitions = e),
-            t.SetDirty(x.jsondata_sales));
+            n.SetDirty(x.jsondata_sales));
         },
       }),
-      (0, X.jsx)(B, {
+      (0, X.jsx)(V, {
         label: `Override item browser flavor tabs`,
         tooltip: `If checked, and an item browser section exists in this sale page and the parent sale page, use the flavor definitions (e.g. Popular, Recently Released, etc.) from this sale page instead of from the parent.`,
         checked: m,
         onChange: (e) => {
           ((r.jsondata.contenthub_override_item_browser_flavors = e),
-            t.SetDirty(x.jsondata_sales));
+            n.SetDirty(x.jsondata_sales));
         },
       }),
-      (0, X.jsx)(B, {
+      (0, X.jsx)(V, {
         label: `Ignore item browser tab overrides during sale takeovers`,
         checked: l,
         onChange: (e) => {
           ((r.jsondata.ignore_item_browser_overrides = e),
-            t.SetDirty(x.jsondata_sales));
+            n.SetDirty(x.jsondata_sales));
         },
       }),
-      (0, X.jsx)(B, {
+      (0, X.jsx)(V, {
         label: `Override item browser facets`,
         tooltip: `If checked, and an item browser section exists in this sale page and the parent sale page, use the facet menu from this sale page instead of from the parent.`,
         checked: h,
         onChange: (e) => {
           ((r.jsondata.contenthub_override_item_browser_facets = e),
-            t.SetDirty(x.jsondata_sales));
+            n.SetDirty(x.jsondata_sales));
         },
       }),
-      (0, X.jsx)(B, {
+      (0, X.jsx)(V, {
         label: `Disable override logic`,
         tooltip: `If checked, the sections defined in this sale page will be used as-is, instead of being combined with parent sale pages via the override logic.`,
         checked: g,
         onChange: (e) => {
           ((r.jsondata.contenthub_disable_overrides = e),
-            t.SetDirty(x.jsondata_sales));
+            n.SetDirty(x.jsondata_sales));
         },
       }),
-      (0, X.jsx)(_t, {
+      (0, X.jsx)(yt, {
         strFlavor: _ || `popular`,
         fnSetFlavor: (e) => {
           r.jsondata.contenthub_dlc_for_your_flavor_override = e;
@@ -4420,11 +4420,11 @@ function qd(e) {
   });
 }
 function Jd(e) {
-  let { editModel: t } = e,
-    r = t.GetEventModel(),
-    i = n(() => r.GetContentHubType()),
-    a = n(() => r.GetContentHubCategory()),
-    o = n(() => r.GetContentHubTag()),
+  let { editModel: n } = e,
+    r = n.GetEventModel(),
+    i = t(() => r.GetContentHubType()),
+    a = t(() => r.GetContentHubCategory()),
+    o = t(() => r.GetContentHubTag()),
     { contentHubNames: s } = _n(),
     c = (0, Z.useMemo)(
       () => (s ? s.hubtypes.map((e) => ({ value: e, label: e })) : []),
@@ -4453,7 +4453,7 @@ function Jd(e) {
   return (0, X.jsxs)(`div`, {
     style: { marginLeft: `32px`, marginRight: `32px` },
     children: [
-      (0, X.jsx)(J, { children: F(`#Sale_BrowseSection_ContentHubType`) }),
+      (0, X.jsx)(J, { children: L(`#Sale_BrowseSection_ContentHubType`) }),
       (0, X.jsx)(`div`, {
         style: { marginBottom: `12px` },
         children: (0, X.jsx)(ae._default, {
@@ -4469,7 +4469,7 @@ function Jd(e) {
               category: e.value === `category` ? a : void 0,
               tagid: e.value === `tags` ? o : void 0,
             }),
-              t.SetDirty(x.jsondata_sales));
+              n.SetDirty(x.jsondata_sales));
           },
         }),
       }),
@@ -4477,7 +4477,7 @@ function Jd(e) {
         (0, X.jsxs)(X.Fragment, {
           children: [
             (0, X.jsx)(J, {
-              children: F(`#Sale_BrowseSection_ContentHubCategory`),
+              children: L(`#Sale_BrowseSection_ContentHubCategory`),
             }),
             (0, X.jsx)(`div`, {
               style: { marginBottom: `12px` },
@@ -4493,7 +4493,7 @@ function Jd(e) {
                     type: i,
                     category: e?.value,
                   }),
-                    t.SetDirty(x.jsondata_sales));
+                    n.SetDirty(x.jsondata_sales));
                 },
               }),
             }),
@@ -4502,7 +4502,7 @@ function Jd(e) {
       i === `tags` &&
         (0, X.jsxs)(X.Fragment, {
           children: [
-            (0, X.jsx)(J, { children: F(`#Sale_BrowseSection_ContentHubTag`) }),
+            (0, X.jsx)(J, { children: L(`#Sale_BrowseSection_ContentHubTag`) }),
             (0, X.jsx)(`div`, {
               style: { marginBottom: `12px` },
               children: (0, X.jsx)(ae._default, {
@@ -4517,7 +4517,7 @@ function Jd(e) {
                     type: i,
                     tagid: Number(e?.value),
                   }),
-                    t.SetDirty(x.jsondata_sales));
+                    n.SetDirty(x.jsondata_sales));
                 },
               }),
             }),
@@ -4527,20 +4527,20 @@ function Jd(e) {
   });
 }
 function Yd(e) {
-  let { editModel: t } = e,
-    r = t.GetEventModel(),
-    i = n(() => r.jsondata.contenthub_rerun_rtime_start ?? 0),
-    a = n(() => r.jsondata.contenthub_rerun_rtime_end ?? 0),
-    o = n(() => r.endTime),
+  let { editModel: n } = e,
+    r = n.GetEventModel(),
+    i = t(() => r.jsondata.contenthub_rerun_rtime_start ?? 0),
+    a = t(() => r.jsondata.contenthub_rerun_rtime_end ?? 0),
+    o = t(() => r.endTime),
     [s, c] = (0, Z.useState)(() => i > 0 || a > 0),
-    l = (e, n) => {
-      ((r.jsondata[e] = n > 0 ? n : void 0), t.SetDirty(x.jsondata_sales));
+    l = (e, t) => {
+      ((r.jsondata[e] = t > 0 ? t : void 0), n.SetDirty(x.jsondata_sales));
     },
     u = !i || !a || i < a,
     d = i > 0 && o > 0 && i < o;
   return (0, X.jsxs)(X.Fragment, {
     children: [
-      (0, X.jsx)(B, {
+      (0, X.jsx)(V, {
         label: `Run this theme sale again later...`,
         tooltip: `If checked, this theme sale replaces the seasonal sale page on its hub between the re-run dates, e.g. as part of the winter sale. The page keeps its own dates and opt-in, so make sure its opt-in tags still exist.`,
         checked: s,
@@ -4549,14 +4549,14 @@ function Yd(e) {
             e ||
               ((r.jsondata.contenthub_rerun_rtime_start = void 0),
               (r.jsondata.contenthub_rerun_rtime_end = void 0),
-              t.SetDirty(x.jsondata_sales)));
+              n.SetDirty(x.jsondata_sales)));
         },
       }),
       s &&
         (0, X.jsxs)(`div`, {
           style: { marginLeft: `32px`, marginRight: `32px` },
           children: [
-            (0, X.jsx)(At, {
+            (0, X.jsx)(Mt, {
               strDescription: `Re-run Start Date and Time`,
               nEarliestTime: o,
               fnGetTimeToUpdate: () => i,
@@ -4566,7 +4566,7 @@ function Yd(e) {
               bNoDefaultDate: !0,
               bAllowClear: !0,
             }),
-            (0, X.jsx)(At, {
+            (0, X.jsx)(Mt, {
               strDescription: `Re-run End Date and Time`,
               nEarliestTime: o,
               fnGetTimeToUpdate: () => a,
@@ -4597,17 +4597,17 @@ function Yd(e) {
   });
 }
 function Xd(e) {
-  let { editModel: t } = e,
-    r = t.GetEventModel(),
-    i = n(() => r.jsondata.prune_list_optin_name),
-    a = n(() => r.jsondata.optin_only),
-    { rgOptIns: o } = Lt(),
+  let { editModel: n } = e,
+    r = n.GetEventModel(),
+    i = t(() => r.jsondata.prune_list_optin_name),
+    a = t(() => r.jsondata.optin_only),
+    { rgOptIns: o } = zt(),
     s = (0, Z.useMemo)(
       () =>
         o
           ? o.map((e) => ({
               value: e.pageid,
-              label: `${e.title[U.LANGUAGE]} (${e.pageid})`,
+              label: `${e.title[W.LANGUAGE]} (${e.pageid})`,
             }))
           : [],
       [o],
@@ -4628,15 +4628,15 @@ function Xd(e) {
             value: s?.find((e) => e.value === i),
             onChange: (e) => {
               ((r.jsondata.prune_list_optin_name = e.value),
-                t.SetDirty(x.jsondata_sales));
+                n.SetDirty(x.jsondata_sales));
             },
           }),
-          (0, X.jsx)(B, {
+          (0, X.jsx)(V, {
             label: `Only show invited games`,
             tooltip: `If checked, this hub will only show games that have been invited to register for the event. Typically used when defining a theme sale.`,
             checked: a,
             onChange: (e) => {
-              ((r.jsondata.optin_only = e), t.SetDirty(x.jsondata_sales));
+              ((r.jsondata.optin_only = e), n.SetDirty(x.jsondata_sales));
             },
           }),
         ],
@@ -4645,14 +4645,14 @@ function Xd(e) {
   });
 }
 function Zd(e) {
-  let { editModel: t } = e,
-    r = t.GetEventModel(),
-    i = n(
+  let { editModel: n } = e,
+    r = n.GetEventModel(),
+    i = t(
       () =>
         !r.jsondata.sale_defines_specific_contenthub &&
         !r.jsondata.sale_defines_temporary_contenthub,
     ),
-    a = n(() => r.jsondata.contenthub_section_groups),
+    a = t(() => r.jsondata.contenthub_section_groups),
     [o, s] = Yn(!0);
   return !i && o
     ? null
@@ -4663,30 +4663,30 @@ function Zd(e) {
             style: { marginTop: `16px` },
             children: `Section Layout`,
           }),
-          (0, X.jsx)(St, {
+          (0, X.jsx)(wt, {
             items: a || [],
             onDelete: (e) => {
               ((r.jsondata.contenthub_section_groups = [
                 ...r.jsondata.contenthub_section_groups.slice(0, e),
                 ...r.jsondata.contenthub_section_groups.slice(e + 1),
               ]),
-                t.SetDirty(x.jsondata_sales));
+                n.SetDirty(x.jsondata_sales));
             },
             onReorder: () => {
-              t.SetDirty(x.jsondata_sales);
+              n.SetDirty(x.jsondata_sales);
             },
             render: (e) =>
               (0, X.jsx)(Qd, {
-                editModel: t,
+                editModel: n,
                 group: e,
                 isEditable: i,
                 baseEventJSON: s,
                 onChange: () => {
-                  t.SetDirty(x.jsondata_sales);
+                  n.SetDirty(x.jsondata_sales);
                 },
               }),
           }),
-          (0, X.jsx)(M, {
+          (0, X.jsx)(N, {
             style: { maxWidth: `200px`, margin: `0 auto` },
             onClick: () => {
               (a || (r.jsondata.contenthub_section_groups = []),
@@ -4694,7 +4694,7 @@ function Zd(e) {
                   ...r.jsondata.contenthub_section_groups,
                   { name: ``, sections: [] },
                 ]),
-                t.SetDirty(x.jsondata_sales));
+                n.SetDirty(x.jsondata_sales));
             },
             children: `Add Group`,
           }),
@@ -4703,16 +4703,16 @@ function Zd(e) {
 }
 function Qd(e) {
   let {
-      editModel: t,
+      editModel: n,
       group: r,
       isEditable: i,
       baseEventJSON: a,
       onChange: o,
     } = e,
-    s = n(() => r.name),
-    c = n(() => r.description),
-    l = n(() => r.sections),
-    u = n(() => r.override_type),
+    s = t(() => r.name),
+    c = t(() => r.description),
+    l = t(() => r.sections),
+    u = t(() => r.override_type),
     d = (0, Z.useMemo)(
       () =>
         !i && a && a.contenthub_section_groups
@@ -4731,14 +4731,14 @@ function Qd(e) {
           i
             ? (0, X.jsxs)(`div`, {
                 children: [
-                  (0, X.jsx)(L, {
+                  (0, X.jsx)(R, {
                     label: `Name`,
                     value: s,
                     onChange: (e) => {
                       ((r.name = e.target.value), o());
                     },
                   }),
-                  (0, X.jsx)(L, {
+                  (0, X.jsx)(R, {
                     label: `Description`,
                     value: c,
                     onChange: (e) => {
@@ -4756,7 +4756,7 @@ function Qd(e) {
                       (0, X.jsx)(J, {
                         children: `section group inherited from parent`,
                       }),
-                      (0, X.jsx)(No, {
+                      (0, X.jsx)(Io, {
                         rgOptions: d,
                         selectedOption: s,
                         onChange: (e) => {
@@ -4769,7 +4769,7 @@ function Qd(e) {
                     style: { flexGrow: 1, marginLeft: `4px` },
                     children: [
                       (0, X.jsx)(J, { children: `Override Type` }),
-                      (0, X.jsx)(No, {
+                      (0, X.jsx)(Io, {
                         rgOptions: [
                           { data: `replace`, label: `Replace` },
                           { data: `before`, label: `Add Before` },
@@ -4795,7 +4795,7 @@ function Qd(e) {
               (0, X.jsx)(J, {
                 children: `Locally Defined Sections To Display`,
               }),
-              (0, X.jsx)(St, {
+              (0, X.jsx)(wt, {
                 items: l,
                 onDelete: (e) => {
                   ((r.sections = [
@@ -4808,9 +4808,9 @@ function Qd(e) {
                   o();
                 },
                 render: (e) =>
-                  (0, X.jsx)($d, { editModel: t, sectionRef: e, onChange: o }),
+                  (0, X.jsx)($d, { editModel: n, sectionRef: e, onChange: o }),
               }),
-              (0, X.jsx)(M, {
+              (0, X.jsx)(N, {
                 style: { maxWidth: `150px`, margin: `0 auto` },
                 onClick: () => {
                   ((r.sections = [...r.sections, { sectionid: 0 }]), o());
@@ -4823,18 +4823,18 @@ function Qd(e) {
       });
 }
 function $d(e) {
-  let { editModel: t, sectionRef: r, onChange: i } = e,
-    a = t.GetEventModel(),
-    o = n(() => a.GetSaleSections()),
+  let { editModel: n, sectionRef: r, onChange: i } = e,
+    a = n.GetEventModel(),
+    o = t(() => a.GetSaleSections()),
     s = Qr(),
-    c = o.map((e, n) => ({
+    c = o.map((e, t) => ({
       data: e.unique_id,
-      label: Rr(s.eLocation, e, qo(U.LANGUAGE), t.GetEventModel(), n),
+      label: Fr(s.eLocation, e, Ya(W.LANGUAGE), n.GetEventModel(), t),
     })),
-    l = n(() => r.sectionid);
+    l = t(() => r.sectionid);
   return (0, X.jsx)(`div`, {
     style: { width: `100%` },
-    children: (0, X.jsx)(No, {
+    children: (0, X.jsx)(Io, {
       rgOptions: c,
       selectedOption: l,
       onChange: (e) => {
@@ -4844,38 +4844,38 @@ function $d(e) {
   });
 }
 function ef(e) {
-  let { model: t, fnOnDirty: r } = e,
+  let { model: n, fnOnDirty: r } = e,
     { openColorPicker: i } = yi(),
-    [a, o] = n(() => [t.sale_background_color, t.sale_background_repeat]);
+    [a, o] = t(() => [n.sale_background_color, n.sale_background_repeat]);
   return (0, X.jsxs)(`div`, {
-    className: V(z, xa),
+    className: H(B, xa),
     children: [
       (0, X.jsxs)(`div`, {
         className: ka,
         children: [
-          (0, X.jsx)(J, { children: F(`#Sale_Section_Background_Color`) }),
+          (0, X.jsx)(J, { children: L(`#Sale_Section_Background_Color`) }),
           (0, X.jsxs)(`div`, {
             className: Sa,
             children: [
-              (0, X.jsx)(M, {
+              (0, X.jsx)(N, {
                 className: Oa,
                 onClick: (e) => {
                   i(e, {
                     color: a,
                     onChange: (e) => {
-                      ((t.sale_background_color = e), r());
+                      ((n.sale_background_color = e), r());
                     },
                   });
                 },
                 style: { backgroundColor: a },
-                children: F(`#Sale_BackgroundColor`),
+                children: L(`#Sale_BackgroundColor`),
               }),
-              (0, X.jsx)(M, {
+              (0, X.jsx)(N, {
                 className: Pa,
                 onClick: (e) => {
-                  ((t.sale_background_color = ``), r());
+                  ((n.sale_background_color = ``), r());
                 },
-                children: F(`#Sale_BackgroundColor_Reset`),
+                children: L(`#Sale_BackgroundColor_Reset`),
               }),
             ],
           }),
@@ -4883,11 +4883,11 @@ function ef(e) {
       }),
       (0, X.jsx)(`div`, {
         className: ka,
-        children: (0, X.jsx)(Vt, {
+        children: (0, X.jsx)(Ut, {
           setting: o,
           fnUpdateSetting: (e) => {
-            t.sale_background_repeat != e &&
-              ((t.sale_background_repeat = e), r());
+            n.sale_background_repeat != e &&
+              ((n.sale_background_repeat = e), r());
           },
         }),
       }),
@@ -4899,13 +4899,13 @@ function tf(e) {
     { openColorPicker: i } = yi(),
     [a, o] = Z.useState(t == null);
   return (0, X.jsx)(X.Fragment, {
-    children: (0, X.jsxs)(M, {
+    children: (0, X.jsxs)(N, {
       className: Oa,
       onClick: (e) => i(e, { color: t, onChange: n }),
       children: [
         (0, X.jsx)(Ri, { direction: `left`, arrowFill: t, arrowStyle: r }),
-        F(`#EventEditor_BG_Arrow_Color`),
-        (0, X.jsx)(q, { tooltip: F(`#EventEditor_BG_Arrow_Color_ttip`) }),
+        L(`#EventEditor_BG_Arrow_Color`),
+        (0, X.jsx)(q, { tooltip: L(`#EventEditor_BG_Arrow_Color_ttip`) }),
         (0, X.jsx)(Ri, { direction: `right`, arrowFill: t, arrowStyle: r }),
       ],
     }),
@@ -4915,12 +4915,12 @@ function nf(e) {
   let { label: t, fnUpdateColor: n, strColorToChange: r } = e,
     { openColorPicker: i } = yi();
   return (0, X.jsx)(X.Fragment, {
-    children: (0, X.jsxs)(M, {
+    children: (0, X.jsxs)(N, {
       className: Oa,
       onClick: (e) => i(e, { color: r, onChange: n }),
       children: [
         t,
-        (0, X.jsx)(q, { tooltip: F(`#EventEditor_BG_Arrow_Color_ttip`) }),
+        (0, X.jsx)(q, { tooltip: L(`#EventEditor_BG_Arrow_Color_ttip`) }),
         (0, X.jsx)(Pi, { ...e, bIsActive: !1 }),
         (0, X.jsx)(Pi, { ...e, bIsActive: !0 }),
         (0, X.jsx)(Pi, { ...e, bIsActive: !1 }),
@@ -4935,50 +4935,50 @@ function rf(e) {
   });
 }
 function af(e) {
-  let { model: t, fnOnDirty: r } = e,
-    [i, a] = n(() => [
-      t.sale_carousel_arrow_color,
-      t.sale_carousel_arrow_style || Fi.k_ECutArrowStyle,
+  let { model: n, fnOnDirty: r } = e,
+    [i, a] = t(() => [
+      n.sale_carousel_arrow_color,
+      n.sale_carousel_arrow_style || Fi.k_ECutArrowStyle,
     ]),
     o = (0, Z.useMemo)(() => {
       let e = [];
       return (
         e.push({
-          label: F(`#Sale_Section_Carousel_CutArrowStyles`),
+          label: L(`#Sale_Section_Carousel_CutArrowStyles`),
           data: Fi.k_ECutArrowStyle,
         }),
         e.push({
-          label: F(`#Sale_Section_Carousel_DoubleArrowStyles`),
+          label: L(`#Sale_Section_Carousel_DoubleArrowStyles`),
           data: Fi.k_EDoubleArrowStyle,
         }),
         e.push({
-          label: F(`#Sale_Section_Carousel_ChevronStyles`),
+          label: L(`#Sale_Section_Carousel_ChevronStyles`),
           data: Fi.k_EThickChevron,
         }),
         e.push({
-          label: F(`#Sale_Section_Carousel_FlatArrowStyles`),
+          label: L(`#Sale_Section_Carousel_FlatArrowStyles`),
           data: Fi.k_EFilledArrow,
         }),
         e.push({
-          label: F(`#Sale_Section_Carousel_PointyArrowStyles`),
+          label: L(`#Sale_Section_Carousel_PointyArrowStyles`),
           data: Fi.k_EPointyArrow,
         }),
         e
       );
     }, []);
   return (0, X.jsxs)(`div`, {
-    className: V(z, xa),
+    className: H(B, xa),
     children: [
       (0, X.jsxs)(`div`, {
         className: ka,
         children: [
-          (0, X.jsx)(J, { children: F(`#Sale_Section_Carousel_Colors`) }),
+          (0, X.jsx)(J, { children: L(`#Sale_Section_Carousel_Colors`) }),
           (0, X.jsx)(tf, {
             strArrowColor: i,
             arrowStyle: a,
             fnUpdateArrowColor: (e) => {
-              t.sale_carousel_arrow_color != e &&
-                ((t.sale_carousel_arrow_color = e), r());
+              n.sale_carousel_arrow_color != e &&
+                ((n.sale_carousel_arrow_color = e), r());
             },
           }),
         ],
@@ -4986,14 +4986,14 @@ function af(e) {
       (0, X.jsxs)(`div`, {
         className: ka,
         children: [
-          (0, X.jsx)(J, { children: F(`#Sale_Section_Carousel_ArrowStyles`) }),
-          (0, X.jsx)(No, {
-            strDropDownClassName: Xs,
+          (0, X.jsx)(J, { children: L(`#Sale_Section_Carousel_ArrowStyles`) }),
+          (0, X.jsx)(Io, {
+            strDropDownClassName: Js,
             rgOptions: o,
             selectedOption: a,
             onChange: (e) => {
-              t.sale_carousel_arrow_style != e.data &&
-                ((t.sale_carousel_arrow_style = e.data), r());
+              n.sale_carousel_arrow_style != e.data &&
+                ((n.sale_carousel_arrow_style = e.data), r());
             },
             bDisableMouseOverlay: !0,
             contextMenuPositionOptions: { bDisableMouseOverlay: !0 },
@@ -5004,57 +5004,57 @@ function af(e) {
   });
 }
 function of(e) {
-  let { model: t, fnOnDirty: r } = e,
-    [i, a, o] = n(() => [
-      t.sale_carousel_breadcrumb_color,
-      t.sale_carousel_active_breadcrumb_color,
-      t.sale_carousel_breadcrumb_style || Li.k_EPillCrumb,
+  let { model: n, fnOnDirty: r } = e,
+    [i, a, o] = t(() => [
+      n.sale_carousel_breadcrumb_color,
+      n.sale_carousel_active_breadcrumb_color,
+      n.sale_carousel_breadcrumb_style || Li.k_EPillCrumb,
     ]),
     s = (0, Z.useMemo)(() => {
       let e = [];
       return (
         e.push({
-          label: F(`#Sale_Section_Carousel_BreadCrumb_PillStyles`),
+          label: L(`#Sale_Section_Carousel_BreadCrumb_PillStyles`),
           data: Li.k_EPillCrumb,
         }),
         e.push({
-          label: F(`#Sale_Section_Carousel_BreadCrumb_CircularStyles`),
+          label: L(`#Sale_Section_Carousel_BreadCrumb_CircularStyles`),
           data: Li.k_ECircularCrumb,
         }),
         e.push({
-          label: F(`#Sale_Section_Carousel_BreadCrumb_SquareStyles`),
+          label: L(`#Sale_Section_Carousel_BreadCrumb_SquareStyles`),
           data: Li.k_ESquareCrumb,
         }),
         e
       );
     }, []);
   return (0, X.jsxs)(`div`, {
-    className: V(z, xa),
+    className: H(B, xa),
     children: [
       (0, X.jsxs)(`div`, {
         className: ka,
         children: [
-          (0, X.jsx)(J, { children: F(`#Sale_Section_Carousel_BreadCrumb`) }),
+          (0, X.jsx)(J, { children: L(`#Sale_Section_Carousel_BreadCrumb`) }),
           (0, X.jsx)(nf, {
-            label: F(`#Sale_Section_Carousel_BreadCrumb_Color`),
+            label: L(`#Sale_Section_Carousel_BreadCrumb_Color`),
             strColorToChange: i,
             breadcrumbColor: i,
             breadcrumbActiveColor: a,
             breadcrumbStyle: o,
             fnUpdateColor: (e) => {
-              t.sale_carousel_breadcrumb_color != e &&
-                ((t.sale_carousel_breadcrumb_color = e), r());
+              n.sale_carousel_breadcrumb_color != e &&
+                ((n.sale_carousel_breadcrumb_color = e), r());
             },
           }),
           (0, X.jsx)(nf, {
-            label: F(`#Sale_Section_Carousel_ActiveBreadCrumb_Color`),
+            label: L(`#Sale_Section_Carousel_ActiveBreadCrumb_Color`),
             strColorToChange: a,
             breadcrumbColor: i,
             breadcrumbActiveColor: a,
             breadcrumbStyle: o,
             fnUpdateColor: (e) => {
-              t.sale_carousel_active_breadcrumb_color != e &&
-                ((t.sale_carousel_active_breadcrumb_color = e), r());
+              n.sale_carousel_active_breadcrumb_color != e &&
+                ((n.sale_carousel_active_breadcrumb_color = e), r());
             },
           }),
         ],
@@ -5063,15 +5063,15 @@ function of(e) {
         className: ka,
         children: [
           (0, X.jsx)(J, {
-            children: F(`#Sale_Section_Carousel_BreadCrumbStyles`),
+            children: L(`#Sale_Section_Carousel_BreadCrumbStyles`),
           }),
-          (0, X.jsx)(No, {
-            strDropDownClassName: Xs,
+          (0, X.jsx)(Io, {
+            strDropDownClassName: Js,
             rgOptions: s,
             selectedOption: o,
             onChange: (e) => {
-              t.sale_carousel_breadcrumb_style != e.data &&
-                ((t.sale_carousel_breadcrumb_style = e.data), r());
+              n.sale_carousel_breadcrumb_style != e.data &&
+                ((n.sale_carousel_breadcrumb_style = e.data), r());
             },
             bDisableMouseOverlay: !0,
             contextMenuPositionOptions: { bDisableMouseOverlay: !0 },
@@ -5082,47 +5082,47 @@ function of(e) {
   });
 }
 function sf(e) {
-  let { editModel: t } = e,
-    [r, i, a] = n(() => [
-      t.GetEventModel().jsondata.sale_header_offset,
-      t.GetEventModel().jsondata.localized_sale_logo?.filter(Boolean).length ||
+  let { editModel: n } = e,
+    [r, i, a] = t(() => [
+      n.GetEventModel().jsondata.sale_header_offset,
+      n.GetEventModel().jsondata.localized_sale_logo?.filter(Boolean).length ||
         0,
-      t.GetEventModel().jsondata.sale_header_disable_top_margin,
+      n.GetEventModel().jsondata.sale_header_disable_top_margin,
     ]);
   return (0, X.jsxs)(E, {
     requireAdmin: !0,
-    clanSteamID: t.GetClanSteamID(),
-    className: V(js, To, Io),
+    clanSteamID: n.GetClanSteamID(),
+    className: H(js, Oo, zo),
     children: [
       (0, X.jsx)(`div`, {
         className: `DialogLabel`,
-        children: F(`#Sale_HeaderOffset`) + ` (VO)`,
+        children: L(`#Sale_HeaderOffset`) + ` (VO)`,
       }),
       i > 0
-        ? (0, X.jsx)(`div`, { children: F(`#Sale_HeaderOffset_disabled`) })
+        ? (0, X.jsx)(`div`, { children: L(`#Sale_HeaderOffset_disabled`) })
         : (0, X.jsxs)(X.Fragment, {
             children: [
-              (0, X.jsx)(`div`, { children: F(`#Sale_HeaderOffset_Desc`) }),
+              (0, X.jsx)(`div`, { children: L(`#Sale_HeaderOffset_Desc`) }),
               (0, X.jsxs)(`div`, {
-                className: V(z, ys),
+                className: H(B, bs),
                 children: [
-                  (0, X.jsx)(L, {
+                  (0, X.jsx)(R, {
                     value: r,
                     onChange: (e) => {
-                      ((t.GetEventModel().jsondata.sale_header_offset =
+                      ((n.GetEventModel().jsondata.sale_header_offset =
                         Number(e?.target?.value) || 0),
-                        t.SetDirty(x.jsondata_sales));
+                        n.SetDirty(x.jsondata_sales));
                     },
                   }),
                   (0, X.jsxs)(`div`, {
                     className: xs,
                     children: [
                       (0, X.jsx)(`div`, {
-                        className: Is,
-                        children: F(`#Sale_HeaderOffset_Max`, `530`),
+                        className: Fs,
+                        children: L(`#Sale_HeaderOffset_Max`, `530`),
                       }),
                       (0, X.jsx)(`div`, {
-                        children: F(`#Sale_HeaderOffset_MaxDeck`),
+                        children: L(`#Sale_HeaderOffset_MaxDeck`),
                       }),
                     ],
                   }),
@@ -5130,70 +5130,70 @@ function sf(e) {
               }),
             ],
           }),
-      (0, X.jsx)(B, {
+      (0, X.jsx)(V, {
         checked: a,
         label: `Disable Sale Page Top Pixels`,
         onChange: (e) => {
-          ((t.GetEventModel().jsondata.sale_header_disable_top_margin = e),
-            t.SetDirty(x.jsondata_sales));
+          ((n.GetEventModel().jsondata.sale_header_disable_top_margin = e),
+            n.SetDirty(x.jsondata_sales));
         },
       }),
     ],
   });
 }
 function cf(e) {
-  let { editModel: t } = e,
-    [r, i] = n(() => [
-      t.GetEventModel().jsondata.sale_background_color,
-      t.GetEventModel().jsondata.sale_background_repeat,
+  let { editModel: n } = e,
+    [r, i] = t(() => [
+      n.GetEventModel().jsondata.sale_background_color,
+      n.GetEventModel().jsondata.sale_background_repeat,
     ]);
   return (0, X.jsxs)(X.Fragment, {
     children: [
       (0, X.jsx)(ef, {
-        model: t.GetEventModel().jsondata,
-        fnOnDirty: () => t.SetDirty(x.jsondata_sales),
+        model: n.GetEventModel().jsondata,
+        fnOnDirty: () => n.SetDirty(x.jsondata_sales),
       }),
       (0, X.jsx)(rf, {
-        model: t.GetEventModel().jsondata,
-        fnOnDirty: () => t.SetDirty(x.jsondata_sales),
+        model: n.GetEventModel().jsondata,
+        fnOnDirty: () => n.SetDirty(x.jsondata_sales),
       }),
-      (0, X.jsx)(sf, { editModel: t }),
-      (0, X.jsx)(uf, { editModel: t }),
-      (0, X.jsx)(lf, { editModel: t }),
+      (0, X.jsx)(sf, { editModel: n }),
+      (0, X.jsx)(uf, { editModel: n }),
+      (0, X.jsx)(lf, { editModel: n }),
     ],
   });
 }
 function lf(e) {
-  let { editModel: t } = e,
+  let { editModel: n } = e,
     r = Z.createRef(),
-    [i, a, o, s] = n(() => [
-      qs(t.GetNumberOfDays(), 5, 14),
-      t.GetNumSalesBackgroundHeader(),
-      t.GetEventStartTime(),
-      t.GetNumberOfDays(),
+    [i, a, o, s] = t(() => [
+      zs(n.GetNumberOfDays(), 5, 14),
+      n.GetNumSalesBackgroundHeader(),
+      n.GetEventStartTime(),
+      n.GetNumberOfDays(),
     ]),
     c = Z.useCallback(() => {
-      let e = [{ label: F(`#Sale_HeaderArtwork_Single`), data: 1 }];
+      let e = [{ label: L(`#Sale_HeaderArtwork_Single`), data: 1 }];
       if (i > 1)
         for (let t = 2; t <= i; t++)
-          e.push({ label: F(`#Sale_HeaderArtwork_Multi_Amount`, t), data: t });
+          e.push({ label: L(`#Sale_HeaderArtwork_Multi_Amount`, t), data: t });
       return e;
     }, [i]),
     l = Z.useCallback(
       (e) => {
-        let n = e.data;
-        a !== n &&
-          A(
-            (0, X.jsx)(R, {
-              strTitle: F(`#Button_Confirm`),
-              strDescription: F(`#Sale_HeaderArtwork_Warning`),
-              onOK: () => t.SetNumSalesBackgroundHeader(n),
+        let t = e.data;
+        a !== t &&
+          j(
+            (0, X.jsx)(z, {
+              strTitle: L(`#Button_Confirm`),
+              strDescription: L(`#Sale_HeaderArtwork_Warning`),
+              onOK: () => n.SetNumSalesBackgroundHeader(t),
               onCancel: () => r?.current?.SetSelectedOption(a),
             }),
             window,
           );
       },
-      [t, a, r],
+      [n, a, r],
     ),
     u = Z.useCallback(() => {
       let e = [];
@@ -5201,7 +5201,7 @@ function lf(e) {
         let n = 86400,
           r = o + n * t,
           i = {
-            label: G(
+            label: K(
               t + 1 == a
                 ? `#Sale_HeaderArtwork_DayTimeOnward`
                 : `#Sale_HeaderArtwork_DayTime`,
@@ -5217,11 +5217,11 @@ function lf(e) {
     }, [a, o]);
   return (0, X.jsxs)(X.Fragment, {
     children: [
-      (0, X.jsx)(No, {
+      (0, X.jsx)(Io, {
         dropDownControlRef: r,
-        strDropDownClassName: Xs,
-        label: F(`#Sale_HeaderArtwork_Multi`),
-        tooltip: F(`#Sale_HeaderArtwork_Multi_hint`),
+        strDropDownClassName: Js,
+        label: L(`#Sale_HeaderArtwork_Multi`),
+        tooltip: L(`#Sale_HeaderArtwork_Multi_hint`),
         rgOptions: c(),
         selectedOption: a,
         onChange: l,
@@ -5234,14 +5234,14 @@ function lf(e) {
         strClassName: void 0,
       }),
       a > 1 &&
-        (0, X.jsx)(No, {
+        (0, X.jsx)(Io, {
           strDropDownClassName: `ZsXFGEgobIY-`,
-          label: F(`#Sale_HeaderArtwork_EditDay`),
-          tooltip: F(`#Sale_HeaderArtwork_EditDay_hint`),
+          label: L(`#Sale_HeaderArtwork_EditDay`),
+          tooltip: L(`#Sale_HeaderArtwork_EditDay_hint`),
           rgOptions: u(),
-          selectedOption: t.GetEventModel().GetDayIndexFromEventStart(),
+          selectedOption: n.GetEventModel().GetDayIndexFromEventStart(),
           onChange: (e) => {
-            t.GetEventModel().m_overrideCurrentDay = e.data;
+            n.GetEventModel().m_overrideCurrentDay = e.data;
           },
           bDisableMouseOverlay: !0,
           contextMenuPositionOptions: {
@@ -5254,36 +5254,36 @@ function lf(e) {
   });
 }
 function uf(e) {
-  let { editModel: t } = e,
-    [r, i] = n(() => [
-      t.GetEventModel().jsondata.sale_background_video_webm,
-      t.GetEventModel().jsondata.sale_background_video_mp4,
+  let { editModel: n } = e,
+    [r, i] = t(() => [
+      n.GetEventModel().jsondata.sale_background_video_webm,
+      n.GetEventModel().jsondata.sale_background_video_mp4,
     ]);
   return (0, X.jsxs)(E, {
     requireAdmin: !0,
-    clanSteamID: t.GetClanSteamID(),
-    className: V(To, Io),
+    clanSteamID: n.GetClanSteamID(),
+    className: H(Oo, zo),
     children: [
       (0, X.jsx)(`div`, {
-        className: P,
-        children: F(`#Sale_BackgroundVideo_Title`),
+        className: I,
+        children: L(`#Sale_BackgroundVideo_Title`),
       }),
-      F(`#Sale_BackgroundVideo_Instructions`),
-      (0, X.jsx)(L, {
-        label: F(`#Sale_BackgroundVideo_WebM`),
+      L(`#Sale_BackgroundVideo_Instructions`),
+      (0, X.jsx)(R, {
+        label: L(`#Sale_BackgroundVideo_WebM`),
         onChange: (e) => {
-          ((t.GetEventModel().jsondata.sale_background_video_webm =
+          ((n.GetEventModel().jsondata.sale_background_video_webm =
             e?.target?.value || ``),
-            t.SetDirty(x.jsondata_sales));
+            n.SetDirty(x.jsondata_sales));
         },
         value: r,
       }),
-      (0, X.jsx)(L, {
-        label: F(`#Sale_BackgroundVideo_MP4`),
+      (0, X.jsx)(R, {
+        label: L(`#Sale_BackgroundVideo_MP4`),
         onChange: (e) => {
-          ((t.GetEventModel().jsondata.sale_background_video_mp4 =
+          ((n.GetEventModel().jsondata.sale_background_video_mp4 =
             e?.target?.value || ``),
-            t.SetDirty(x.jsondata_sales));
+            n.SetDirty(x.jsondata_sales));
         },
         value: i,
       }),
@@ -5301,67 +5301,67 @@ var df = `Bsl7UevRZFM-`,
   yf = `sale_cross_promo_background`,
   bf = [`sale_cross_promo_logo`];
 function xf(e) {
-  let { editModel: t } = e,
+  let { editModel: n } = e,
     { openColorPicker: r } = yi(),
-    i = n(() => at(yf)),
-    a = () => Se(yf),
-    [o, s, c] = n(() => [
-      t.GetEventModel().jsondata.sale_cross_promo_carousel_background,
-      t.GetEventModel().jsondata.sale_cross_promo_scrim_color,
-      t.GetEventModel().jsondata.sale_cross_promo_desktop_layout ?? `logo_left`,
+    i = t(() => st(yf)),
+    a = () => Te(yf),
+    [o, s, c] = t(() => [
+      n.GetEventModel().jsondata.sale_cross_promo_carousel_background,
+      n.GetEventModel().jsondata.sale_cross_promo_scrim_color,
+      n.GetEventModel().jsondata.sale_cross_promo_desktop_layout ?? `logo_left`,
     ]),
     l = (0, Z.useCallback)(
       (e) => {
-        _(() => {
-          ((t.GetEventModel().jsondata.sale_cross_promo_desktop_layout = e),
-            t.SetDirty(x.jsondata_sales));
+        u(() => {
+          ((n.GetEventModel().jsondata.sale_cross_promo_desktop_layout = e),
+            n.SetDirty(x.jsondata_sales));
         });
       },
-      [t],
-    ),
-    u = (0, Z.useCallback)(
-      (e) => {
-        _(() => {
-          ((t.GetEventModel().jsondata.sale_cross_promo_scrim_color =
-            e || void 0),
-            t.SetDirty(x.jsondata_sales));
-        });
-      },
-      [t],
+      [n],
     ),
     d = (0, Z.useCallback)(
-      (e, n, r, i, a, o, s) => {
-        let c = _e(e, n);
+      (e) => {
+        u(() => {
+          ((n.GetEventModel().jsondata.sale_cross_promo_scrim_color =
+            e || void 0),
+            n.SetDirty(x.jsondata_sales));
+        });
+      },
+      [n],
+    ),
+    f = (0, Z.useCallback)(
+      (e, t, r, i, a, o, s) => {
+        let c = ye(e, t);
         c?.image
-          ? ((c.aspect_ratio = Hr(o, s)),
-            _(() => {
-              ((t.GetEventModel().jsondata.sale_cross_promo_carousel_background =
+          ? ((c.aspect_ratio = Br(o, s)),
+            u(() => {
+              ((n.GetEventModel().jsondata.sale_cross_promo_carousel_background =
                 c),
-                t.SetDirty(x.jsondata_image));
+                n.SetDirty(x.jsondata_image));
             }))
-          : Ga(
+          : es(
               !1,
               `Cross-promote background conversion produced no image: ` + e,
             );
       },
-      [t],
+      [n],
     ),
-    f = (0, Z.useCallback)(() => {
-      _(() => {
-        (delete t.GetEventModel().jsondata.sale_cross_promo_carousel_background,
-          t.SetDirty(x.jsondata_image));
+    p = (0, Z.useCallback)(() => {
+      u(() => {
+        (delete n.GetEventModel().jsondata.sale_cross_promo_carousel_background,
+          n.SetDirty(x.jsondata_image));
       });
-    }, [t]),
-    p = Pr(t.GetClanAccountID(), o?.image),
-    m = Qi.sale_cross_promo_background;
+    }, [n]),
+    m = jr(n.GetClanAccountID(), o?.image),
+    h = Qi.sale_cross_promo_background;
   return (0, X.jsxs)(`div`, {
     className: Ma,
     children: [
       (0, X.jsxs)(`div`, {
-        className: V(Ra, Aa),
+        className: H(Ra, Aa),
         onClick: a,
         children: [
-          `(VO) ` + F(`#EventEditor_CrossPromoArt_Title`),
+          `(VO) ` + L(`#EventEditor_CrossPromoArt_Title`),
           (0, X.jsx)(Yi, { bIsMinimized: i, fnToggleMinimize: a }),
         ],
       }),
@@ -5369,56 +5369,56 @@ function xf(e) {
         (0, X.jsxs)(X.Fragment, {
           children: [
             (0, X.jsxs)(`div`, {
-              className: V(`XRZj1OeBHRk-`, `hvd5bQPy4pQ-`),
+              className: H(`XRZj1OeBHRk-`, `hvd5bQPy4pQ-`),
               children: [
                 (0, X.jsxs)(`p`, {
                   children: [
                     (0, X.jsx)(`b`, {
-                      children: F(`#selectimage_tip_usage_title`),
+                      children: L(`#selectimage_tip_usage_title`),
                     }),
                     `: `,
-                    F(`#EventEditor_CrossPromoArt_Tip`),
+                    L(`#EventEditor_CrossPromoArt_Tip`),
                   ],
                 }),
                 (0, X.jsxs)(`p`, {
                   children: [
                     (0, X.jsx)(`b`, {
-                      children: F(`#selectimage_tip_dimensions_title`),
+                      children: L(`#selectimage_tip_dimensions_title`),
                     }),
                     `: `,
-                    F(
+                    L(
                       `#EventEditor_CrossPromoArt_Dimensions`,
-                      na(m.width),
-                      na(m.height),
+                      na(h.width),
+                      na(h.height),
                     ),
                   ],
                 }),
               ],
             }),
             (0, X.jsx)(`div`, {
-              className: V(`XRZj1OeBHRk-`, `Bsl7UevRZFM-`),
+              className: H(`XRZj1OeBHRk-`, `Bsl7UevRZFM-`),
               children: (0, X.jsx)(hn, {
-                rgRealmList: t.GetIncludedRealmList(),
+                rgRealmList: n.GetIncludedRealmList(),
                 rgSupportArtwork: vf,
-                strUploadAjaxURL: Pe(t.GetClanSteamID()),
-                fnOnUploadSuccess: d,
+                strUploadAjaxURL: Le(n.GetClanSteamID()),
+                fnOnUploadSuccess: f,
                 bTwoPhaseUpload: !0,
                 bDirectTempStorageUpload: !0,
               }),
             }),
-            p &&
+            m &&
               (0, X.jsx)(`div`, {
-                className: V(`ndud1Kmayn8-`, `c9rtHy3soFw-`),
-                children: (0, X.jsx)(M, {
-                  className: V(`Ib3ChwuUeec-`, `_1k0t2Q-C2OU-`),
-                  onClick: f,
-                  children: F(`#EventEditor_CrossPromoArt_Remove`),
+                className: H(`ndud1Kmayn8-`, `c9rtHy3soFw-`),
+                children: (0, X.jsx)(N, {
+                  className: H(`Ib3ChwuUeec-`, `_1k0t2Q-C2OU-`),
+                  onClick: p,
+                  children: L(`#EventEditor_CrossPromoArt_Remove`),
                 }),
               }),
             (0, X.jsx)(`div`, {
-              className: V(`XRZj1OeBHRk-`, `hvd5bQPy4pQ-`),
+              className: H(`XRZj1OeBHRk-`, `hvd5bQPy4pQ-`),
               children: (0, X.jsx)(`p`, {
-                children: F(`#EventEditor_CrossPromoArt_DesktopLayout_Tip`),
+                children: L(`#EventEditor_CrossPromoArt_DesktopLayout_Tip`),
               }),
             }),
             (0, X.jsxs)(`div`, {
@@ -5427,23 +5427,23 @@ function xf(e) {
                 (0, X.jsx)(`span`, {
                   id: `SaleCrossPromoArt_DesktopLayout`,
                   className: `UuGnFTpGaZQ-`,
-                  children: F(`#EventEditor_CrossPromoArt_DesktopLayout_Label`),
+                  children: L(`#EventEditor_CrossPromoArt_DesktopLayout_Label`),
                 }),
-                (0, X.jsxs)(Uo, {
+                (0, X.jsxs)(Go, {
                   labelId: `SaleCrossPromoArt_DesktopLayout`,
                   classNames: `_3rZ-8HzcEEM-`,
                   value: c,
                   onChange: l,
                   children: [
-                    (0, X.jsx)(Ya, {
+                    (0, X.jsx)(Ja, {
                       value: `logo_left`,
-                      children: F(
+                      children: L(
                         `#EventEditor_CrossPromoArt_DesktopLayout_LogoLeft`,
                       ),
                     }),
-                    (0, X.jsx)(Ya, {
+                    (0, X.jsx)(Ja, {
                       value: `logo_top`,
-                      children: F(
+                      children: L(
                         `#EventEditor_CrossPromoArt_DesktopLayout_LogoTop`,
                       ),
                     }),
@@ -5452,9 +5452,9 @@ function xf(e) {
               ],
             }),
             (0, X.jsx)(`div`, {
-              className: V(`XRZj1OeBHRk-`, `hvd5bQPy4pQ-`),
+              className: H(`XRZj1OeBHRk-`, `hvd5bQPy4pQ-`),
               children: (0, X.jsx)(`p`, {
-                children: F(`#EventEditor_CrossPromoArt_ScrimColor_Tip`),
+                children: L(`#EventEditor_CrossPromoArt_ScrimColor_Tip`),
               }),
             }),
             (0, X.jsxs)(`div`, {
@@ -5462,38 +5462,38 @@ function xf(e) {
               children: [
                 (0, X.jsx)(`span`, {
                   className: `UuGnFTpGaZQ-`,
-                  children: F(`#EventEditor_CrossPromoArt_ScrimColor_Label`),
+                  children: L(`#EventEditor_CrossPromoArt_ScrimColor_Label`),
                 }),
                 (0, X.jsx)(`span`, {
-                  className: V(`r6WYpHbc7f8-`, !s && `_0pVtclCkHfg-`),
+                  className: H(`r6WYpHbc7f8-`, !s && `_0pVtclCkHfg-`),
                   style: s ? { background: s } : void 0,
                 }),
                 (0, X.jsx)(`span`, {
                   className: `dTHv3h5Lt04-`,
                   children:
-                    s || F(`#EventEditor_CrossPromoArt_ScrimColor_Unset`),
+                    s || L(`#EventEditor_CrossPromoArt_ScrimColor_Unset`),
                 }),
-                (0, X.jsx)(M, {
+                (0, X.jsx)(N, {
                   className: `Ib3ChwuUeec-`,
-                  onClick: (e) => r(e, { color: s, onChange: u }),
-                  children: F(`#EventEditor_CrossPromoArt_ScrimColor_Choose`),
+                  onClick: (e) => r(e, { color: s, onChange: d }),
+                  children: L(`#EventEditor_CrossPromoArt_ScrimColor_Choose`),
                 }),
                 s &&
-                  (0, X.jsx)(M, {
+                  (0, X.jsx)(N, {
                     className: `Ib3ChwuUeec-`,
-                    onClick: () => u(void 0),
-                    children: F(`#EventEditor_CrossPromoArt_ScrimColor_Reset`),
+                    onClick: () => d(void 0),
+                    children: L(`#EventEditor_CrossPromoArt_ScrimColor_Reset`),
                   }),
               ],
             }),
             (0, X.jsx)(Tf, {
-              editModel: t,
-              strBackgroundURL: p,
+              editModel: n,
+              strBackgroundURL: m,
               strScrimColor: s,
               eLayout: c,
             }),
-            (0, X.jsx)(wf, { editModel: t }),
-            (0, X.jsx)(Cf, { editModel: t }),
+            (0, X.jsx)(wf, { editModel: n }),
+            (0, X.jsx)(Cf, { editModel: n }),
           ],
         }),
     ],
@@ -5516,8 +5516,8 @@ function Cf(e) {
   let { editModel: t } = e,
     n = (e) => {
       let n = Sf.find((t) => t.data === e) ?? Sf[0],
-        r = `${U.STORE_BASE_URL}crosspromo_preview/${t.GetClanAccountID()}/${t.GetGID()}`;
-      Qt.Get().ShowPreviewWindow(r, t.GetEventModel(), !!n.size, n.size);
+        r = `${W.STORE_BASE_URL}crosspromo_preview/${t.GetClanAccountID()}/${t.GetGID()}`;
+      en.Get().ShowPreviewWindow(r, t.GetEventModel(), !!n.size, n.size);
     };
   return (0, X.jsx)(`div`, {
     className: ff,
@@ -5525,8 +5525,8 @@ function Cf(e) {
       type: `button`,
       className: pf,
       onClick: (e) => {
-        let t = Sf.map((e) => ({ label: F(e.strLabelToken), data: e.data }));
-        uo(
+        let t = Sf.map((e) => ({ label: L(e.strLabelToken), data: e.data }));
+        mo(
           (0, X.jsx)(oc, {
             rgOptions: t,
             onValueSelected: (e, t) => n(t.data),
@@ -5536,7 +5536,7 @@ function Cf(e) {
         );
       },
       children: [
-        F(`#EventEditor_CrossPromoArt_PreviewLayouts`),
+        L(`#EventEditor_CrossPromoArt_PreviewLayouts`),
         (0, X.jsx)(`svg`, {
           className: mf,
           viewBox: `0 0 20 12`,
@@ -5548,40 +5548,40 @@ function Cf(e) {
   });
 }
 function wf(e) {
-  let { editModel: t } = e,
-    [r, i] = n(() => [
-      t.GetAppID(),
-      t.GetEventModel().BHasSomeImage(`sale_cross_promo_logo`),
+  let { editModel: n } = e,
+    [r, i] = t(() => [
+      n.GetAppID(),
+      n.GetEventModel().BHasSomeImage(`sale_cross_promo_logo`),
     ]),
     a = (0, Z.useCallback)(() => {
-      _(() => {
-        (delete t.GetEventModel().jsondata
+      u(() => {
+        (delete n.GetEventModel().jsondata
           .localized_sale_cross_promo_logo_image,
-          t.SetDirty(x.jsondata_image));
+          n.SetDirty(x.jsondata_image));
       });
-    }, [t]);
+    }, [n]);
   return (0, X.jsxs)(X.Fragment, {
     children: [
       (0, X.jsx)(`div`, {
         className: df,
         children: (0, X.jsx)(ya, {
-          clanSteamID: t.GetClanSteamID(),
+          clanSteamID: n.GetClanSteamID(),
           rgSupportArtwork: bf,
-          fnSetImageURL: t.SetImageURL,
+          fnSetImageURL: n.SetImageURL,
           bAllowPreviousClanImageSelection: !0,
-          rgRealmList: t.GetIncludedRealmList(),
+          rgRealmList: n.GetIncludedRealmList(),
         }),
       }),
       (0, X.jsx)(Ta, {
         id: `SalePageEdit_CrossPromoLogo`,
         appid: r,
-        eventModel: t.GetEventModel(),
-        clanSteamID: t.GetClanSteamID(),
-        title: F(`#EventEditor_ArtworkType_sale_cross_promo_logo`),
+        eventModel: n.GetEventModel(),
+        clanSteamID: n.GetClanSteamID(),
+        title: L(`#EventEditor_ArtworkType_sale_cross_promo_logo`),
         artworkType: `sale_cross_promo_logo`,
-        fnLangHasData: (e) => t.BHasImage(`sale_cross_promo_logo`, e),
-        fnSetImageURL: t.SetImageURL,
-        fnGetImageHashAndExt: t.GetImageHashAndExt,
+        fnLangHasData: (e) => n.BHasImage(`sale_cross_promo_logo`, e),
+        fnSetImageURL: n.SetImageURL,
+        fnGetImageHashAndExt: n.GetImageHashAndExt,
         partnerEventStore: b,
         fnRemoveAllArtwork: i ? a : void 0,
       }),
@@ -5589,10 +5589,10 @@ function wf(e) {
   });
 }
 function Tf(e) {
-  let { editModel: t, strBackgroundURL: r, strScrimColor: i, eLayout: a } = e,
-    o = n(() => qr(t.GetEventModel(), qo(U.LANGUAGE)));
+  let { editModel: n, strBackgroundURL: r, strScrimColor: i, eLayout: a } = e,
+    o = t(() => Gr(n.GetEventModel(), Ya(W.LANGUAGE)));
   return (0, X.jsxs)(`div`, {
-    className: V(
+    className: H(
       hf,
       a === `logo_left` ? gf : _f,
       !r && `_1Sd0N8u6aBw-`,
@@ -5622,7 +5622,7 @@ function Tf(e) {
                   })
                 : (0, X.jsx)(`div`, {
                     className: `P7E9-6K46oc-`,
-                    children: F(`#EventEditor_CrossPromoArt_Preview_Logo`),
+                    children: L(`#EventEditor_CrossPromoArt_Preview_Logo`),
                   }),
             }),
             (0, X.jsxs)(`div`, {
@@ -5638,59 +5638,59 @@ function Tf(e) {
       !r &&
         (0, X.jsx)(`div`, {
           className: `tWqB2tcm1UY-`,
-          children: F(`#EventEditor_CrossPromoArt_None`),
+          children: L(`#EventEditor_CrossPromoArt_None`),
         }),
     ],
   });
 }
 var Ef = [`sale_secondary_background`],
-  Df = l((e) => {
-    let { editModel: t } = e,
-      [r, i] = n(() => [t.GetAppID(), t.GetEventType()]),
+  Df = s((e) => {
+    let { editModel: n } = e,
+      [r, i] = t(() => [n.GetAppID(), n.GetEventType()]),
       a = i == 36,
-      o = (e, t = !1) => at(e, t),
-      s = (e, t = !1) => Se(e, t),
-      c = t.GetEventModel().BHasSomeImage(`sale_logo`),
+      o = (e, t = !1) => st(e, t),
+      s = (e, t = !1) => Te(e, t),
+      c = n.GetEventModel().BHasSomeImage(`sale_logo`),
       l = [];
     return (
       a ? l.push(`sale_header`) : l.push(`sale_header`, `sale_logo`),
       (0, X.jsxs)(X.Fragment, {
         children: [
           (0, X.jsx)(ya, {
-            clanSteamID: t.GetClanSteamID(),
+            clanSteamID: n.GetClanSteamID(),
             rgSupportArtwork: l,
-            fnSetImageURL: t.SetImageURL,
+            fnSetImageURL: n.SetImageURL,
             bAllowPreviousClanImageSelection: !0,
-            rgRealmList: t.GetIncludedRealmList(),
+            rgRealmList: n.GetIncludedRealmList(),
           }),
           (0, X.jsx)(Ic, {
             strSectionId: `SalePageEdit_SaleBgImg`,
             children: (0, X.jsx)(Ta, {
               id: `SalePageEdit_SaleBgImg`,
               appid: r,
-              eventModel: t.GetEventModel(),
-              clanSteamID: t.GetClanSteamID(),
-              title: F(`#EventEditor_ArtworkType_sale_header`),
+              eventModel: n.GetEventModel(),
+              clanSteamID: n.GetClanSteamID(),
+              title: L(`#EventEditor_ArtworkType_sale_header`),
               artworkType: `sale_header`,
               elEventArtworkExample: (0, X.jsx)(Kd, {
                 artworkType: `sale_header`,
               }),
               bIsMinimized: o(`sale_header`),
-              fnLangHasData: (e) => t.BHasImage(`sale_header`, e),
-              fnSetImageURL: t.SetImageURL,
-              fnGetImageHashAndExt: t.GetImageHashAndExt,
+              fnLangHasData: (e) => n.BHasImage(`sale_header`, e),
+              fnSetImageURL: n.SetImageURL,
+              fnGetImageHashAndExt: n.GetImageHashAndExt,
               fnToggleMinimize: () => s(`sale_header`),
               partnerEventStore: b,
-              elAdditionalControls: (0, X.jsx)(cf, { editModel: t }),
+              elAdditionalControls: (0, X.jsx)(cf, { editModel: n }),
             }),
           }),
           (0, X.jsx)(Ic, {
             strSectionId: `SalePageEdit_SecondaryBg`,
             children: (0, X.jsx)(E, {
-              clanSteamID: t.GetClanSteamID(),
+              clanSteamID: n.GetClanSteamID(),
               requireAdmin: !0,
-              className: de,
-              children: (0, X.jsx)(Of, { editModel: t }),
+              className: fe,
+              children: (0, X.jsx)(Of, { editModel: n }),
             }),
           }),
           !a &&
@@ -5698,26 +5698,26 @@ var Ef = [`sale_secondary_background`],
               strSectionId: `SalePageEdit_SaleLogo`,
               children: (0, X.jsx)(Ta, {
                 id: `SalePageEdit_SaleLogo`,
-                clanSteamID: t.GetClanSteamID(),
-                eventModel: t.GetEventModel(),
+                clanSteamID: n.GetClanSteamID(),
+                eventModel: n.GetEventModel(),
                 appid: r,
-                title: F(`#EventEditor_ArtworkType_sale_logo`),
+                title: L(`#EventEditor_ArtworkType_sale_logo`),
                 artworkType: `sale_logo`,
                 elEventArtworkExample: (0, X.jsx)(Kd, {
                   artworkType: `sale_logo`,
                 }),
                 bIsMinimized: o(`sale_logo`),
-                fnLangHasData: (e) => t.BHasImage(`sale_logo`, e),
-                fnSetImageURL: t.SetImageURL,
-                fnGetImageHashAndExt: t.GetImageHashAndExt,
+                fnLangHasData: (e) => n.BHasImage(`sale_logo`, e),
+                fnSetImageURL: n.SetImageURL,
+                fnGetImageHashAndExt: n.GetImageHashAndExt,
                 fnToggleMinimize: () => s(`sale_logo`),
                 partnerEventStore: b,
-                elAdditionalControls: (0, X.jsx)(kf, { editModel: t }),
+                elAdditionalControls: (0, X.jsx)(kf, { editModel: n }),
                 fnRemoveAllArtwork: c
                   ? () => {
-                      _(() => {
-                        ((t.GetEventModel().jsondata.localized_sale_logo = []),
-                          t.SetDirty(x.jsondata_sales));
+                      u(() => {
+                        ((n.GetEventModel().jsondata.localized_sale_logo = []),
+                          n.SetDirty(x.jsondata_sales));
                       });
                     }
                   : void 0,
@@ -5727,17 +5727,17 @@ var Ef = [`sale_secondary_background`],
             (0, X.jsx)(Ic, {
               strSectionId: `SalePageEdit_CrossPromoArt`,
               children: (0, X.jsx)(E, {
-                clanSteamID: t.GetClanSteamID(),
+                clanSteamID: n.GetClanSteamID(),
                 requireAdmin: !0,
                 className: `VWsWPtbkW2o-`,
-                children: (0, X.jsx)(xf, { editModel: t }),
+                children: (0, X.jsx)(xf, { editModel: n }),
               }),
             }),
         ],
       })
     );
   }),
-  Of = l((e) => {
+  Of = s((e) => {
     let { editModel: t } = e,
       n = t.GetEventModel(),
       r = n.BHasSomeImage(`sale_secondary_background`);
@@ -5746,10 +5746,10 @@ var Ef = [`sale_secondary_background`],
       appid: t.GetAppID(),
       eventModel: n,
       clanSteamID: t.GetClanSteamID(),
-      title: F(`#EventEditor_ArtworkType_sale_secondary_background`),
+      title: L(`#EventEditor_ArtworkType_sale_secondary_background`),
       artworkType: `sale_secondary_background`,
-      bIsMinimized: at(`sale_secondary_background`),
-      fnToggleMinimize: () => Se(`sale_secondary_background`),
+      bIsMinimized: st(`sale_secondary_background`),
+      fnToggleMinimize: () => Te(`sale_secondary_background`),
       fnLangHasData: (e) => t.BHasImage(`sale_secondary_background`, e),
       fnSetImageURL: t.SetImageURL,
       fnGetImageHashAndExt: t.GetImageHashAndExt,
@@ -5764,11 +5764,11 @@ var Ef = [`sale_secondary_background`],
             rgRealmList: t.GetIncludedRealmList(),
           }),
           (0, X.jsx)(`div`, {
-            children: (0, X.jsx)(Vt, {
+            children: (0, X.jsx)(Ut, {
               bHideBlur: !0,
               setting: n.jsondata.sale_secondary_background_repeat,
               fnUpdateSetting: (e) => {
-                _(() => {
+                u(() => {
                   ((n.jsondata.sale_secondary_background_repeat =
                     e === `coverBlur` ? `no-repeat` : e),
                     t.SetDirty(x.jsondata_sales));
@@ -5780,7 +5780,7 @@ var Ef = [`sale_secondary_background`],
       }),
       fnRemoveAllArtwork: r
         ? () => {
-            _(() => {
+            u(() => {
               (delete n.jsondata.localized_sale_secondary_background_image,
                 t.SetDirty(x.jsondata_image));
             });
@@ -5788,20 +5788,20 @@ var Ef = [`sale_secondary_background`],
         : void 0,
     });
   }),
-  kf = l((e) => {
+  kf = s((e) => {
     let { editModel: t } = e,
       n = !!t.GetEventModel().jsondata.sale_logo_cross_promo_only;
     return (0, X.jsxs)(E, {
       clanSteamID: t.GetClanSteamID(),
       requireAdmin: !0,
-      className: Ue,
+      className: Ge,
       children: [
-        (0, X.jsx)(B, {
-          label: F(`#EventEditor_SaleLogo_CrossPromoOnly`),
-          tooltip: F(`#EventEditor_SaleLogo_CrossPromoOnly_ttip`),
+        (0, X.jsx)(V, {
+          label: L(`#EventEditor_SaleLogo_CrossPromoOnly`),
+          tooltip: L(`#EventEditor_SaleLogo_CrossPromoOnly_ttip`),
           checked: n,
           onChange: (e) => {
-            _(() => {
+            u(() => {
               ((t.GetEventModel().jsondata.sale_logo_cross_promo_only =
                 e || void 0),
                 t.SetDirty(x.jsondata_sales));
@@ -5810,7 +5810,7 @@ var Ef = [`sale_secondary_background`],
         }),
         n &&
           (0, X.jsx)(`div`, {
-            children: F(`#EventEditor_SaleLogo_CrossPromoOnly_Note`),
+            children: L(`#EventEditor_SaleLogo_CrossPromoOnly_Note`),
           }),
       ],
     });
@@ -5822,16 +5822,16 @@ var Ef = [`sale_secondary_background`],
   Pf = `Hnm-nE00SlA-`;
 async function Ff(e) {
   let t = { accountid: e, origin: self.origin },
-    n = `${U.COMMUNITY_BASE_URL}actions/ajaxgetuserpartnerinfo`;
-  Ho() == `partner` &&
-    (n = `${U.PARTNER_BASE_URL}actions/ajaxgetuserpartnerinfo`);
+    n = `${W.COMMUNITY_BASE_URL}actions/ajaxgetuserpartnerinfo`;
+  Wo() == `partner` &&
+    (n = `${W.PARTNER_BASE_URL}actions/ajaxgetuserpartnerinfo`);
   let r = await Q.default.get(n, { params: t, withCredentials: !0 });
   if (!r || r.status != 200 || r.data?.success != 1 || !r.data?.partners)
-    throw `Load single user partner info failed ${N(r).strErrorMsg}`;
+    throw `Load single user partner info failed ${P(r).strErrorMsg}`;
   return r.data.partners;
 }
 function If(e) {
-  let { data: t, isLoading: n } = i({
+  let { data: t, isLoading: n } = p({
     queryKey: [`PartnerInfoList`, e],
     queryFn: () => Ff(e),
   });
@@ -5855,7 +5855,7 @@ function Lf(e) {
     );
   return s == null
     ? null
-    : (0, X.jsx)(No, {
+    : (0, X.jsx)(Io, {
         label: i,
         tooltip: a,
         rgOptions: s,
@@ -5878,7 +5878,7 @@ function Rf(e) {
           }),
         ],
       }),
-      (0, X.jsx)(No, {
+      (0, X.jsx)(Io, {
         rgOptions: [
           {
             label: `Publisher/Developer Sale`,
@@ -5916,8 +5916,8 @@ function Rf(e) {
             tooltip: `For events organized around a particular franchise and are limited to only their linked apps to their creator home`,
           },
         ],
-        strDropDownClassName: Xs,
-        strDropDownMenuCtnClass: Xs,
+        strDropDownClassName: Js,
+        strDropDownMenuCtnClass: Js,
         strDropDownItemClassName: rc,
         selectedOption: t,
         onChange: (e) => n(e.data),
@@ -5928,9 +5928,9 @@ function Rf(e) {
 }
 function zf(e) {
   let { clanSteamID: t, gidClanEvent: n } = e,
-    { bLoading: r } = Ke(t.GetAccountID(), n);
+    { bLoading: r } = Je(t.GetAccountID(), n);
   return r
-    ? (0, X.jsx)(C, { string: F(`#Loading`) })
+    ? (0, X.jsx)(C, { string: L(`#Loading`) })
     : (0, X.jsx)(Bf, { ...e });
 }
 function Bf(e) {
@@ -5943,16 +5943,16 @@ function Bf(e) {
       bHasSettingForRequiresValveApproval: c,
       strExternalSaleEventType: l,
       fnSetExternalSaleEventType: u,
-    } = Ke(t.GetAccountID(), n),
+    } = Je(t.GetAccountID(), n),
     [d, f] = (0, Z.useState)(!c || i),
     [p, m] = (0, Z.useState)(o);
   return (
-    os(r, () => {
+    ls(r, () => {
       (a(d), s(p));
     }),
     (0, X.jsxs)(X.Fragment, {
       children: [
-        (0, X.jsx)(B, {
+        (0, X.jsx)(V, {
           checked: r ? d : !c || i,
           onChange: (e) => {
             (f(e), r || a(e));
@@ -5960,13 +5960,13 @@ function Bf(e) {
           label: `Require Approval by Valve Admin in order to publish this sales events`,
           tooltip: `They will see a warning indicating they cannot publish until Valve approves the page. Approval is done by Valve Admin in the same place.`,
         }),
-        (0, X.jsx)(B, {
+        (0, X.jsx)(V, {
           checked: r ? p : o,
           onChange: (e) => {
             (m(e), r || s(e));
           },
-          label: F(`#SalePresented_By_Admin`),
-          tooltip: F(`#SalePresneted_By_Admin_ttip`),
+          label: L(`#SalePresented_By_Admin`),
+          tooltip: L(`#SalePresneted_By_Admin_ttip`),
         }),
         (0, X.jsx)(Rf, {
           strExternalSaleEventType: l,
@@ -5991,14 +5991,14 @@ function Vf(e) {
       nAccountApproved: l,
       bRequiresHostDisclaimer: u,
       fnSetStoreRequireHostDisclaimer: d,
-    } = Ke(t.GetAccountID(), n),
-    { oPrivateData: f } = Ie(t.GetAccountID(), n),
+    } = Je(t.GetAccountID(), n),
+    { oPrivateData: f } = ze(t.GetAccountID(), n),
     p = Hf(t, n);
   if (o)
     return (
       p &&
       (0, X.jsx)(`div`, {
-        className: V(`QusoN4qyZiU-`, `_2af3SrVy-3M-`),
+        className: H(`QusoN4qyZiU-`, `_2af3SrVy-3M-`),
         children: (0, X.jsx)(`div`, {
           className: void 0,
           children: (0, X.jsx)(Uf, { clanSteamID: t, gidClanEvent: n }),
@@ -6007,14 +6007,14 @@ function Vf(e) {
     );
   if (!s && c && !l) {
     let e = (e) => {
-        A((0, X.jsx)(Jf, { clanSteamID: t, gidClanEvent: n }), W(e));
+        j((0, X.jsx)(Jf, { clanSteamID: t, gidClanEvent: n }), G(e));
       },
       a = (e) => {
-        A((0, X.jsx)(Kf, { clanSteamID: t, gidClanEvent: n }), W(e));
+        j((0, X.jsx)(Kf, { clanSteamID: t, gidClanEvent: n }), G(e));
       },
       o = f?.jsonData?.strSalePageApprovalHelpTicketReferenceCode;
     return (0, X.jsxs)(`div`, {
-      className: V(Af, o ? jf : ``),
+      className: H(Af, o ? jf : ``),
       children: [
         (0, X.jsx)(`div`, {
           className: void 0,
@@ -6023,10 +6023,10 @@ function Vf(e) {
                 children: [
                   (0, X.jsx)(`div`, {
                     className: Pf,
-                    children: F(`#EventEditor_SaleValveApproval_Title_Pending`),
+                    children: L(`#EventEditor_SaleValveApproval_Title_Pending`),
                   }),
                   (0, X.jsx)(`div`, {
-                    children: F(`#EventEditor_SaleValveApproval_Desc_Pending`),
+                    children: L(`#EventEditor_SaleValveApproval_Desc_Pending`),
                   }),
                 ],
               })
@@ -6034,10 +6034,10 @@ function Vf(e) {
                 children: [
                   (0, X.jsx)(`div`, {
                     className: Pf,
-                    children: F(`#EventEditor_SaleValveApproval_Title`),
+                    children: L(`#EventEditor_SaleValveApproval_Title`),
                   }),
                   (0, X.jsx)(`div`, {
-                    children: F(`#EventEditor_SaleValveApproval_Desc`),
+                    children: L(`#EventEditor_SaleValveApproval_Desc`),
                   }),
                 ],
               }),
@@ -6046,19 +6046,19 @@ function Vf(e) {
           className: Nf,
           children: [
             o
-              ? (0, X.jsx)(Lo, {
-                  href: `${U.HELP_BASE_URL}en/wizard/HelpRequest/${f?.jsonData?.strSalePageApprovalHelpTicketReferenceCode}`,
-                  className: V(is, ts),
+              ? (0, X.jsx)(Bo, {
+                  href: `${W.HELP_BASE_URL}en/wizard/HelpRequest/${f?.jsonData?.strSalePageApprovalHelpTicketReferenceCode}`,
+                  className: H(ss, as),
                   bForceExternal: !0,
-                  children: F(`#EventEditor_SaleValveApproval_Request_Link`),
+                  children: L(`#EventEditor_SaleValveApproval_Request_Link`),
                 })
-              : (0, X.jsx)(H, {
-                  toolTipContent: F(
+              : (0, X.jsx)(U, {
+                  toolTipContent: L(
                     `#EventEditor_SaleValveApproval_Request_Approval_ttip`,
                   ),
-                  children: (0, X.jsx)(rs, {
+                  children: (0, X.jsx)(os, {
                     onClick: e,
-                    children: F(
+                    children: L(
                       `#EventEditor_SaleValveApproval_Request_Button`,
                     ),
                   }),
@@ -6066,21 +6066,21 @@ function Vf(e) {
             (0, X.jsxs)(E, {
               clanSteamID: t,
               children: [
-                (0, X.jsxs)(M, {
+                (0, X.jsxs)(N, {
                   onClick: a,
                   children: [
                     `Approve... `,
                     (0, X.jsx)(q, {
-                      tooltip: F(
+                      tooltip: L(
                         `#EventEditor_SaleValveApproval_Admin_Tooltip`,
                       ),
                     }),
                   ],
                 }),
                 r?.length > 0 &&
-                  (0, X.jsx)(M, {
+                  (0, X.jsx)(N, {
                     onClick: i,
-                    children: F(`#SalePresented_By_ClearPresenters`),
+                    children: L(`#SalePresented_By_ClearPresenters`),
                   }),
               ],
             }),
@@ -6091,7 +6091,7 @@ function Vf(e) {
   }
   return !s && c && l
     ? (0, X.jsx)(`div`, {
-        className: V(Af, Mf),
+        className: H(Af, Mf),
         children: (0, X.jsxs)(`div`, {
           className: void 0,
           children: [
@@ -6099,11 +6099,11 @@ function Vf(e) {
               className: Pf,
               children: [
                 `✓ `,
-                F(`#EventEditor_SaleValveApproval_Approved_Title`),
+                L(`#EventEditor_SaleValveApproval_Approved_Title`),
               ],
             }),
             (0, X.jsx)(`div`, {
-              children: F(
+              children: L(
                 a
                   ? `#EventEditor_SaleValveApproval_Approved_Desc_OnPublish`
                   : `#EventEditor_SaleValveApproval_Approved_Desc`,
@@ -6122,7 +6122,7 @@ function Hf(e, t) {
     bAllowAddingAppsPackagesBundles: r,
     bAllowChangingVanityURL: i,
     bAllowMakingChangesToSalePage: a,
-  } = Ft(e.GetAccountID(), t);
+  } = Lt(e.GetAccountID(), t);
   return !n && (!r || !i || !a);
 }
 function Uf(e) {
@@ -6132,38 +6132,38 @@ function Uf(e) {
       bAllowAddingAppsPackagesBundles: i,
       bAllowChangingVanityURL: a,
       bAllowMakingChangesToSalePage: o,
-    } = Ft(t.GetAccountID(), n);
+    } = Lt(t.GetAccountID(), n);
   return r
     ? (0, X.jsxs)(`div`, {
         children: [
           (0, X.jsx)(`div`, {
-            children: F(`#EventEditor_SaleEditor_Restriction`),
+            children: L(`#EventEditor_SaleEditor_Restriction`),
           }),
           (0, X.jsxs)(`ul`, {
             children: [
               !a &&
                 (0, X.jsxs)(`li`, {
                   children: [
-                    F(`#EventEditor_SaleEditor_Block_URL`),
+                    L(`#EventEditor_SaleEditor_Block_URL`),
                     ` `,
                     (0, X.jsx)(q, {
-                      tooltip: F(`#EventEditor_SaleEditor_Block_URL_ttip`),
+                      tooltip: L(`#EventEditor_SaleEditor_Block_URL_ttip`),
                     }),
                   ],
                 }),
               !i &&
                 (0, X.jsxs)(`li`, {
                   children: [
-                    F(`#EventEditor_SaleEditor_Block_App`),
+                    L(`#EventEditor_SaleEditor_Block_App`),
                     ` `,
                     (0, X.jsx)(q, {
-                      tooltip: F(`#EventEditor_SaleEditor_Block_App_ttip`),
+                      tooltip: L(`#EventEditor_SaleEditor_Block_App_ttip`),
                     }),
                   ],
                 }),
               !o &&
                 (0, X.jsx)(`li`, {
-                  children: F(`#EventEditor_SaleEditor_Block_Sale`),
+                  children: L(`#EventEditor_SaleEditor_Block_Sale`),
                 }),
             ],
           }),
@@ -6181,10 +6181,10 @@ function Wf(e) {
       fnSetAllowAddingAppsPackagesBundles: c,
       fnSetAllowChangingVanityURL: l,
       fnSetAllowMakingChangesToSalePage: u,
-    } = Ft(t.GetAccountID(), n);
+    } = Lt(t.GetAccountID(), n);
   return r && i
     ? (0, X.jsx)(C, {
-        string: F(`#Loading`),
+        string: L(`#Loading`),
         size: `medium`,
         position: `center`,
       })
@@ -6192,19 +6192,19 @@ function Wf(e) {
         children: [
           (0, X.jsx)(`h3`, { children: `Post Approval Controls` }),
           (0, X.jsx)(`br`, {}),
-          (0, X.jsx)(B, {
+          (0, X.jsx)(V, {
             checked: a,
             onChange: l,
             label: `Allow Updating Vanity URL After Approval`,
             tooltip: `Unset when we plan to feature with a direct link to the landing page`,
           }),
-          (0, X.jsx)(B, {
+          (0, X.jsx)(V, {
             checked: o,
             onChange: c,
             label: `Allow Adding Apps/Packages/Bundles after Approval`,
             tooltip: `Use when we agreed to a specific app/package/bundle list for them to use.`,
           }),
-          (0, X.jsx)(B, {
+          (0, X.jsx)(V, {
             checked: s,
             onChange: u,
             label: `Allow Updating layout/artwork/ordering/carousels After Approval`,
@@ -6216,11 +6216,11 @@ function Wf(e) {
 function Gf(e) {
   let { clanSteamID: t, gidClanEvent: n, closeModal: r } = e,
     i = `Update Post Review Editability`,
-    [a, o, s] = Be(),
+    [a, o, s] = He(),
     c = sa();
   return c.bLoading
     ? (0, X.jsx)(oa, { state: c, strDialogTitle: i, closeModal: r })
-    : (0, X.jsx)(R, {
+    : (0, X.jsx)(z, {
         strTitle: i,
         onOK: () => {
           (c.fnSetLoading(!0),
@@ -6233,7 +6233,7 @@ function Gf(e) {
                     c.fnSetStrError(`Failed to update Private Data: ` + e));
               })
               .catch((e) => {
-                (o(), c.fnSetError(!0), c.fnSetStrError(N(e).strErrorMsg));
+                (o(), c.fnSetError(!0), c.fnSetStrError(P(e).strErrorMsg));
               }));
         },
         strOKButtonText: `Update`,
@@ -6250,18 +6250,18 @@ function Gf(e) {
 }
 function Kf(e) {
   let { clanSteamID: t, gidClanEvent: n, closeModal: r } = e,
-    { fnSetAccountApproved: i } = Ke(t.GetAccountID(), n),
-    [a, o, s] = Be(),
+    { fnSetAccountApproved: i } = Je(t.GetAccountID(), n),
+    [a, o, s] = He(),
     c = `APPROVE SALE PAGE?`,
     l = sa();
   return l.bLoading
     ? (0, X.jsx)(oa, { state: l, strDialogTitle: c, closeModal: r })
-    : (0, X.jsx)(R, {
+    : (0, X.jsx)(z, {
         strTitle: c,
         strDescription: `This will remove the publishing block and allow the partner to publish anytime afterward. As a reminder, these are the things we should check before approving:`,
         onOK: () => {
           (l.fnSetLoading(!0),
-            i(bs.accountid),
+            i(Ka.accountid),
             s(n)
               .then((e) => {
                 e == 1
@@ -6271,7 +6271,7 @@ function Kf(e) {
                     l.fnSetStrError(`Failed to update Private Data: ` + e));
               })
               .catch((e) => {
-                (o(), l.fnSetError(!0), l.fnSetStrError(N(e).strErrorMsg));
+                (o(), l.fnSetError(!0), l.fnSetStrError(P(e).strErrorMsg));
               }));
         },
         strOKButtonText: `Yes, Approve`,
@@ -6312,9 +6312,9 @@ function Kf(e) {
       });
 }
 async function qf(e, t, n, r) {
-  let i = U.COMMUNITY_BASE_URL + `partnereventdata/ajaxrequestsalepagereview`,
+  let i = W.COMMUNITY_BASE_URL + `partnereventdata/ajaxrequestsalepagereview`,
     a = new URLSearchParams();
-  (a.append(`sessionid`, ss()),
+  (a.append(`sessionid`, Za()),
     a.append(`clanAccountID`, `` + e.GetAccountID()),
     a.append(`gidClanEvent`, t),
     a.append(`partnerID`, `` + r),
@@ -6322,11 +6322,11 @@ async function qf(e, t, n, r) {
   try {
     let e = await Q.default.post(i, a, { withCredentials: !0 });
     return !e || e.status != 200 || e.data.success != 1
-      ? (console.error(`CreateReviewRequestTicket failed.`, e && N(e)),
+      ? (console.error(`CreateReviewRequestTicket failed.`, e && P(e)),
         e.data.success == 29 ? e.data : null)
       : e.data;
   } catch (e) {
-    let t = N(e);
+    let t = P(e);
     console.error(`CreateReviewRequestTicket failed: ` + t.strErrorMsg, t);
   }
   return null;
@@ -6337,19 +6337,19 @@ function Jf(e) {
       bLoading: i,
       oPrivateData: a,
       fnSetPrivateJsonNoDirty: o,
-    } = Ie(t.GetAccountID(), n),
+    } = ze(t.GetAccountID(), n),
     [s, c] = (0, Z.useState)(``),
     [l, u] = (0, Z.useState)(null),
     d = sa();
   return d.bLoading
     ? (0, X.jsx)(oa, {
         state: d,
-        strDialogTitle: F(`#EventEditor_SaleValveApproval_Request_Approval`),
+        strDialogTitle: L(`#EventEditor_SaleValveApproval_Request_Approval`),
         closeModal: r,
       })
-    : (0, X.jsxs)(R, {
-        strTitle: F(`#EventEditor_SaleValveApproval_Request_Approval`),
-        strDescription: F(`#EventEditor_SaleValveApproval_Request_Desc`),
+    : (0, X.jsxs)(z, {
+        strTitle: L(`#EventEditor_SaleValveApproval_Request_Approval`),
+        strDescription: L(`#EventEditor_SaleValveApproval_Request_Desc`),
         bDisableBackgroundDismiss: !0,
         bOKDisabled: i,
         onCancel: r,
@@ -6368,14 +6368,14 @@ function Jf(e) {
                       (0, X.jsxs)(`div`, {
                         children: [
                           (0, X.jsx)(`div`, {
-                            children: F(
+                            children: L(
                               `#EventEditor_SaleValveApproval_Request_Success`,
                             ),
                           }),
-                          (0, X.jsx)(Lo, {
+                          (0, X.jsx)(Bo, {
                             href: e.help_url,
                             bForceExternal: !0,
-                            children: F(
+                            children: L(
                               `#EventEditor_SaleValveApproval_Request_Link`,
                             ),
                           }),
@@ -6385,43 +6385,43 @@ function Jf(e) {
                   : e.success == 29
                     ? (d.fnSetError(!0),
                       d.fnSetStrError(
-                        F(
+                        L(
                           `#EventEditor_SaleValveApproval_Request_DuplicateError`,
                         ),
                       ))
                     : (d.fnSetError(!0),
                       d.fnSetStrError(
-                        F(`#EventEditor_SaleValveApproval_Request_Error`),
+                        L(`#EventEditor_SaleValveApproval_Request_Error`),
                       ));
               })
               .catch((e) => {
                 (d.fnSetError(!0),
                   d.fnSetStrError(
-                    F(`#EventEditor_SaleValveApproval_Request_Error`),
+                    L(`#EventEditor_SaleValveApproval_Request_Error`),
                   ));
               }));
         },
         children: [
           (0, X.jsx)(`br`, {}),
           (0, X.jsx)(`br`, {}),
-          F(`#EventEditor_SaleValveApproval_Request_Desc2`),
+          L(`#EventEditor_SaleValveApproval_Request_Desc2`),
           (0, X.jsx)(`br`, {}),
           (0, X.jsx)(`br`, {}),
-          F(`#EventEditor_SaleValveApproval_Request_Desc3`),
+          L(`#EventEditor_SaleValveApproval_Request_Desc3`),
           (0, X.jsx)(`br`, {}),
           (0, X.jsx)(`br`, {}),
-          (0, X.jsx)(L, {
+          (0, X.jsx)(R, {
             type: `text`,
-            label: F(`#EventEditor_SaleValveApproval_Request_InputText`),
+            label: L(`#EventEditor_SaleValveApproval_Request_InputText`),
             onChange: (e) => c(e.currentTarget.value || ``),
             value: s,
           }),
           (0, X.jsx)(Lf, {
-            accountID: bs.accountid,
+            accountID: Ka.accountid,
             partnerID: l,
             fnSetPartnerID: u,
-            strLabel: F(`#EventEditor_SaleValveApproval_Request_Partner`),
-            strTooltip: F(
+            strLabel: L(`#EventEditor_SaleValveApproval_Request_Partner`),
+            strTooltip: L(
               `#EventEditor_SaleValveApproval_Request_Partner_ttip`,
             ),
           }),
@@ -6442,20 +6442,20 @@ var Yf = `ikJZ2Wb699k-`,
   op = `-v5zTj5SD-I-`,
   sp = `fpGXzez-88A-`;
 function cp(e) {
-  let t = b.GetEditModel(),
+  let n = b.GetEditModel(),
     {
       bLoading: r,
       nAcceptingGuidelineAccount: i,
       bRequiresHostDisclaimer: a,
-    } = re(t.GetClanAccountID(), t.GetGID()),
-    [o, s] = n(() => [
-      t.BHasSaleEnabled(),
-      t.GetEventModel().jsondata.sale_presenters,
+    } = re(n.GetClanAccountID(), n.GetGID()),
+    [o, s] = t(() => [
+      n.BHasSaleEnabled(),
+      n.GetEventModel().jsondata.sale_presenters,
     ]),
-    c = pa(t.GetClanSteamID(), !0);
+    c = pa(n.GetClanSteamID(), !0);
   if (!o) return (0, X.jsx)(X.Fragment, {});
   let l = !!i;
-  return c || (l && (!a || s?.length >= 1)) || t.GetEventType() == 36
+  return c || (l && (!a || s?.length >= 1)) || n.GetEventType() == 36
     ? (0, X.jsx)(X.Fragment, { children: e.children })
     : r
       ? (0, X.jsx)(C, {})
@@ -6472,7 +6472,7 @@ function cp(e) {
                   }),
                   (0, X.jsx)(`div`, {
                     className: void 0,
-                    children: F(`#EventDisclaimer_GuidelineAccepted`),
+                    children: L(`#EventDisclaimer_GuidelineAccepted`),
                   }),
                 ],
               }),
@@ -6483,12 +6483,12 @@ function cp(e) {
                   (0, X.jsxs)(`div`, {
                     className: void 0,
                     children: [
-                      F(`#EventDisclaimer_desc`),
+                      L(`#EventDisclaimer_desc`),
                       (0, X.jsx)(`div`, {
                         className: $f,
-                        children: (0, X.jsx)(rs, {
-                          onClick: (e) => A((0, X.jsx)(gp, {}), W(e)),
-                          children: F(`#EventDisclaimer_button_enter`),
+                        children: (0, X.jsx)(os, {
+                          onClick: (e) => j((0, X.jsx)(gp, {}), G(e)),
+                          children: L(`#EventDisclaimer_button_enter`),
                         }),
                       }),
                     ],
@@ -6502,14 +6502,14 @@ function cp(e) {
             children: [
               (0, X.jsxs)(`div`, {
                 className: rp,
-                children: [` `, F(`#EventSaleGuidelines_desc`)],
+                children: [` `, L(`#EventSaleGuidelines_desc`)],
               }),
               (0, X.jsx)(`div`, {
                 className: $f,
-                children: (0, X.jsx)(rs, {
+                children: (0, X.jsx)(os, {
                   onClick: (e) =>
-                    A((0, X.jsx)(hp, { bCheckListReadOnly: !1 }), W(e)),
-                  children: F(`#EventSaleGuidelines_Review`),
+                    j((0, X.jsx)(hp, { bCheckListReadOnly: !1 }), G(e)),
+                  children: L(`#EventSaleGuidelines_Review`),
                 }),
               }),
             ],
@@ -6534,11 +6534,11 @@ function lp(e) {
 }
 function up() {
   let e = b.GetEditModel(),
-    { rtAcceptanceTime: t, strSalePageApprovalHelpTicketReferenceCode: r } = re(
+    { rtAcceptanceTime: n, strSalePageApprovalHelpTicketReferenceCode: r } = re(
       e.GetClanAccountID(),
       e.GetGID(),
     ),
-    i = n(() => {
+    i = t(() => {
       let t = e.GetEventModel().jsondata.sale_presenters;
       return (
         t?.length > 0 &&
@@ -6552,43 +6552,43 @@ function up() {
       (0, X.jsxs)(`div`, {
         className: ep,
         children: [
-          G(
+          K(
             `#EventSaleGuidelines_AlreadyReviewed`,
-            (0, X.jsx)(Ki, { dateAndTime: t, bSingleLine: !0 }),
+            (0, X.jsx)(Ki, { dateAndTime: n, bSingleLine: !0 }),
           ),
           !i &&
             (0, X.jsxs)(`div`, {
               className: `_0ZMze601Qbg-`,
-              children: [F(`#SalePresented_By_Instructions`), ` 🡆`],
+              children: [L(`#SalePresented_By_Instructions`), ` 🡆`],
             }),
         ],
       }),
       (0, X.jsxs)(`div`, {
         className: tp,
         children: [
-          (0, X.jsx)(M, {
-            onClick: (e) => A((0, X.jsx)(hp, { bCheckListReadOnly: !0 }), W(e)),
-            children: F(`#EventSaleGuidelines_Review`),
+          (0, X.jsx)(N, {
+            onClick: (e) => j((0, X.jsx)(hp, { bCheckListReadOnly: !0 }), G(e)),
+            children: L(`#EventSaleGuidelines_Review`),
           }),
           i
             ? (0, X.jsx)(X.Fragment, {
-                children: (0, X.jsx)(M, {
-                  onClick: (e) => A((0, X.jsx)(gp, {}), W(e)),
-                  children: F(`#EventDisclaimer_button`),
+                children: (0, X.jsx)(N, {
+                  onClick: (e) => j((0, X.jsx)(gp, {}), G(e)),
+                  children: L(`#EventDisclaimer_button`),
                 }),
               })
             : (0, X.jsx)(X.Fragment, {
-                children: (0, X.jsx)(rs, {
-                  onClick: (e) => A((0, X.jsx)(gp, {}), W(e)),
-                  children: F(`#EventDisclaimer_button_enter`),
+                children: (0, X.jsx)(os, {
+                  onClick: (e) => j((0, X.jsx)(gp, {}), G(e)),
+                  children: L(`#EventDisclaimer_button_enter`),
                 }),
               }),
           !!r &&
             (0, X.jsx)(X.Fragment, {
-              children: (0, X.jsx)(M, {
+              children: (0, X.jsx)(N, {
                 onClick: (e) =>
-                  $s(e, `${U.HELP_BASE_URL}en/wizard/HelpRequest/${r}`),
-                children: F(`#EventEditor_SaleValveApproval_Request_Link`),
+                  Qs(e, `${W.HELP_BASE_URL}en/wizard/HelpRequest/${r}`),
+                children: L(`#EventEditor_SaleValveApproval_Request_Link`),
               }),
             }),
           (0, X.jsx)(E, {
@@ -6604,19 +6604,19 @@ function dp(e) {
   let t = b.GetEditModel(),
     n = t.GetClanAccountID(),
     r = t.GetGID(),
-    [i, a, o] = ls(!1),
+    [i, a, o] = ds(!1),
     {
       bLoading: s,
       bPublishRequiresValveApproval: c,
       nAccountApproved: l,
       bRequiresHostDisclaimer: u,
       fnSetStoreRequireHostDisclaimer: d,
-    } = Ke(n, r);
+    } = Je(n, r);
   return !c || !l
     ? null
     : (0, X.jsxs)(X.Fragment, {
         children: [
-          (0, X.jsx)(M, {
+          (0, X.jsx)(N, {
             onClick: a,
             children: (0, X.jsx)(Ms, {
               toolTipContent: `Make the partner re-request reviewing the sale page because we are allowing them to make further changes`,
@@ -6625,7 +6625,7 @@ function dp(e) {
               }),
             }),
           }),
-          (0, X.jsx)(mo, {
+          (0, X.jsx)(_o, {
             active: i,
             children: (0, X.jsx)(fp, {
               clanSteamID: t.GetClanSteamID(),
@@ -6639,17 +6639,17 @@ function dp(e) {
 function fp(e) {
   let { clanSteamID: t, gidClanEvent: n, closeModal: r } = e,
     i = `Revert SALE PAGE Approval?`,
-    [a, o, s] = Be(),
-    { fnRemoveApprovalAccount: c } = Ke(t.GetAccountID(), n),
+    [a, o, s] = He(),
+    { fnRemoveApprovalAccount: c } = Je(t.GetAccountID(), n),
     {
       fnSetAllowAddingAppsPackagesBundles: l,
       fnSetAllowChangingVanityURL: u,
       fnSetAllowMakingChangesToSalePage: d,
-    } = Ft(t.GetAccountID(), n),
+    } = Lt(t.GetAccountID(), n),
     f = sa();
   return f.bLoading
     ? (0, X.jsx)(oa, { state: f, strDialogTitle: i, closeModal: r })
-    : (0, X.jsx)(R, {
+    : (0, X.jsx)(z, {
         strTitle: i,
         strDescription: `The sale is currently approved. This will revert this state and will require the sale operator to request permissions again. Are you sure?`,
         onOK: () => {
@@ -6657,7 +6657,7 @@ function fp(e) {
             l(!0),
             u(!0),
             d(!0),
-            c(bs.accountid),
+            c(Ka.accountid),
             s(n)
               .then((e) => {
                 e == 1
@@ -6667,7 +6667,7 @@ function fp(e) {
                     f.fnSetStrError(`Failed to update Private Data: ` + e));
               })
               .catch((e) => {
-                (o(), f.fnSetError(!0), f.fnSetStrError(N(e).strErrorMsg));
+                (o(), f.fnSetError(!0), f.fnSetStrError(P(e).strErrorMsg));
               }));
         },
         strOKButtonText: `Yes, Approve`,
@@ -6682,7 +6682,7 @@ function fp(e) {
 }
 function pp(e) {
   let t = b.GetEditModel(),
-    { bLoading: n, bPublishRequiresValveApproval: r } = Ke(
+    { bLoading: n, bPublishRequiresValveApproval: r } = Je(
       t.GetClanAccountID(),
       t.GetGID(),
     ),
@@ -6702,7 +6702,7 @@ function pp(e) {
 function mp() {
   let e = b.GetEditModel(),
     { nAcceptingGuidelineAccount: t } = re(e.GetClanAccountID(), e.GetGID());
-  return jr.includes(e.GetClanAccountID())
+  return $r.includes(e.GetClanAccountID())
     ? null
     : t
       ? (0, X.jsxs)(`div`, {
@@ -6713,7 +6713,7 @@ function mp() {
               className: Zf,
               children: [
                 `Accepted by:\xA0`,
-                (0, X.jsx)(Rt, {
+                (0, X.jsx)(Bt, {
                   accountID: t,
                   locToken: `#EventModTile_Signer`,
                 }),
@@ -6741,31 +6741,31 @@ function hp(e) {
       fnSetContactEmailAndName: c,
       strExternalSaleEventType: l,
     } = re(r.GetClanAccountID(), r.GetGID()),
-    [u, d, f] = Be(),
+    [u, d, f] = He(),
     p = !!i,
     [m, h] = Z.useState(p),
     [g, _] = Z.useState(p),
     [v, ee] = Z.useState(p),
-    te = `${U.PARTNER_BASE_URL}doc/store/promo/${l}_page`,
-    ne = F(`#EventSaleGuidelines_doc_${l}`),
+    te = `${W.PARTNER_BASE_URL}doc/store/promo/${l}_page`,
+    ne = L(`#EventSaleGuidelines_doc_${l}`),
     [ie, ae] = Z.useState(a || ``),
     [oe, se] = Z.useState(o || ``),
     [ce, le] = Z.useState(!1),
     [ue, de] = Z.useState(null),
     fe = m && g && v && ie.length > 0 && oe.length > 0;
-  return (0, X.jsx)(R, {
-    strTitle: F(`#EventSaleGuideLines_title`),
-    strDescription: F(`#EventSaleGuidelines_desc`),
+  return (0, X.jsx)(z, {
+    strTitle: L(`#EventSaleGuideLines_title`),
+    strDescription: L(`#EventSaleGuidelines_desc`),
     bOKDisabled: !fe || ce,
     onOK: () => {
-      (t || s(bs.accountid),
+      (t || s(Ka.accountid),
         c(ie, oe),
         !t && r.GetGID()
           ? (le(!0),
             f(r.GetGID())
               .then(n)
               .catch((e) => {
-                de(N(e).strErrorMsg);
+                de(P(e).strErrorMsg);
               }))
           : n && n());
     },
@@ -6777,7 +6777,7 @@ function hp(e) {
             children: [
               ce &&
                 (0, X.jsx)(C, {
-                  string: F(`#Saving`),
+                  string: L(`#Saving`),
                   size: `medium`,
                   position: `center`,
                 }),
@@ -6789,22 +6789,22 @@ function hp(e) {
             children: [
               (0, X.jsxs)(`div`, {
                 children: [
-                  (0, X.jsx)(B, {
-                    label: F(`#EventSaleGuidelines_rule_5`),
+                  (0, X.jsx)(V, {
+                    label: L(`#EventSaleGuidelines_rule_5`),
                     checked: m,
                     onChange: h,
                     disabled: t,
                   }),
-                  (0, X.jsx)(B, {
-                    label: F(`#EventSaleGuidelines_rule_1`),
+                  (0, X.jsx)(V, {
+                    label: L(`#EventSaleGuidelines_rule_1`),
                     checked: g,
                     onChange: _,
                     disabled: t,
                   }),
-                  (0, X.jsx)(B, {
+                  (0, X.jsx)(V, {
                     label: (0, X.jsx)(`span`, {
                       style: { display: `inline` },
-                      children: G(
+                      children: K(
                         `#EventSaleGuidelines_rule_6`,
                         (0, X.jsx)(`a`, {
                           href: te,
@@ -6824,18 +6824,18 @@ function hp(e) {
                 children: [
                   (0, X.jsx)(`div`, {
                     className: sp,
-                    children: F(`#EventSaleGuidelines_PrimaryContact`),
+                    children: L(`#EventSaleGuidelines_PrimaryContact`),
                   }),
                   (0, X.jsx)(`div`, {
-                    children: F(`#EventSaleGuidelines_PrimaryContact_desc`),
+                    children: L(`#EventSaleGuidelines_PrimaryContact_desc`),
                   }),
-                  (0, X.jsx)(L, {
-                    placeholder: F(`#EventSaleGuidelines_PrimaryContact_name`),
+                  (0, X.jsx)(R, {
+                    placeholder: L(`#EventSaleGuidelines_PrimaryContact_name`),
                     value: ie,
                     onChange: (e) => ae(e.currentTarget.value),
                   }),
-                  (0, X.jsx)(L, {
-                    placeholder: F(`#EventSaleGuidelines_PrimaryContact_email`),
+                  (0, X.jsx)(R, {
+                    placeholder: L(`#EventSaleGuidelines_PrimaryContact_email`),
                     value: oe,
                     onChange: (e) => se(e.currentTarget.value),
                   }),
@@ -6846,30 +6846,30 @@ function hp(e) {
   });
 }
 function gp(e) {
-  let { closeModal: t } = e,
+  let { closeModal: n } = e,
     r = b.GetEditModel(),
     [i, a] = Z.useState(!1),
-    o = n(() => r.GetEventModel().jsondata.sale_presenters || []),
+    o = t(() => r.GetEventModel().jsondata.sale_presenters || []),
     [s, c] = Z.useState(o);
-  return (0, X.jsxs)(R, {
-    strTitle: F(`#EventDisclaimer_title`),
-    strDescription: F(`#EventDisclaimer_desc_details`),
-    onCancel: t,
+  return (0, X.jsxs)(z, {
+    strTitle: L(`#EventDisclaimer_title`),
+    strDescription: L(`#EventDisclaimer_desc_details`),
+    onCancel: n,
     bDisableBackgroundDismiss: !0,
     bOKDisabled:
       !i &&
       (s.length == 0 ||
         s[0].url?.length == 0 ||
-        s.some((e) => !L.validateUrl(e.url)) ||
+        s.some((e) => !R.validateUrl(e.url)) ||
         s.some((e) => !(e.localized_presenter_name[0]?.length > 0))),
     onOK: () => {
       ((r.GetEventModel().jsondata.sale_presenters = s),
         r.SetDirty(x.jsondata_sales),
-        t());
+        n());
     },
     children: [
-      (0, X.jsx)(Kt, { editModel: r, eInitLangLanguage: 0 }),
-      (0, X.jsx)(St, {
+      (0, X.jsx)(Jt, { editModel: r, eInitLangLanguage: 0 }),
+      (0, X.jsx)(wt, {
         items: s,
         onDelete: (e) => c(s.length == 1 ? [] : [...s.splice(e, 1)]),
         onReorder: () => c([...s]),
@@ -6881,7 +6881,7 @@ function gp(e) {
             },
           }),
       }),
-      (0, X.jsx)(M, {
+      (0, X.jsx)(N, {
         onClick: () => {
           let e = Math.floor(1 + Math.random() * 1e5);
           for (; s && s.some((t) => t.unique_id === e);)
@@ -6891,7 +6891,7 @@ function gp(e) {
             { unique_id: e, localized_presenter_name: Array(32), url: `` },
           ]);
         },
-        children: F(`#EventDisclaimer_add`),
+        children: L(`#EventDisclaimer_add`),
       }),
       s?.length > 0 &&
         (0, X.jsxs)(`div`, {
@@ -6899,14 +6899,14 @@ function gp(e) {
           children: [
             (0, X.jsx)(`div`, {
               className: `ckeKG6BHXZQ-`,
-              children: F(`#EventDisclaimer_preview`),
+              children: L(`#EventDisclaimer_preview`),
             }),
             (0, X.jsx)(Dn, { rgPresenters: s }),
           ],
         }),
       (0, X.jsx)(E, {
         clanSteamID: r.GetClanSteamID(),
-        children: (0, X.jsx)(M, {
+        children: (0, X.jsx)(N, {
           onClick: () => {
             (c([]), a(!0));
           },
@@ -6917,32 +6917,32 @@ function gp(e) {
   });
 }
 function _p(e) {
-  let { presenter: t, setPresenter: r } = e,
-    [i] = n(() => [Xi.Get().GetCurEditLanguage()]);
+  let { presenter: n, setPresenter: r } = e,
+    [i] = t(() => [Xi.Get().GetCurEditLanguage()]);
   return (0, X.jsxs)(`div`, {
     className: np,
     children: [
-      (0, X.jsx)(L, {
-        label: F(`#EventDisclaimer_name`),
+      (0, X.jsx)(R, {
+        label: L(`#EventDisclaimer_name`),
         type: `text`,
-        value: k.Get(t.localized_presenter_name, i) || ``,
+        value: k.Get(n.localized_presenter_name, i) || ``,
         onChange: (e) => {
-          ((t.localized_presenter_name = k.Set(
-            t.localized_presenter_name,
+          ((n.localized_presenter_name = k.Set(
+            n.localized_presenter_name,
             i,
             e.currentTarget.value,
           )),
-            r(t));
+            r(n));
         },
       }),
-      (0, X.jsx)(L, {
-        label: F(`#EventDisclaimer_url`),
+      (0, X.jsx)(R, {
+        label: L(`#EventDisclaimer_url`),
         type: `text`,
         mustBeURL: !0,
         placeholder: `https://`,
-        value: t.url,
+        value: n.url,
         onChange: (e) => {
-          ((t.url = e.currentTarget.value), r(t));
+          ((n.url = e.currentTarget.value), r(n));
         },
       }),
     ],
@@ -7027,27 +7027,27 @@ var vp = (function (e) {
     }
   };
 function bp(e) {
-  let { editModel: t } = e,
-    [r] = n(() => [
-      t.GetEventModel().jsondata.sale_named_section_background_styles,
+  let { editModel: n } = e,
+    [r] = t(() => [
+      n.GetEventModel().jsondata.sale_named_section_background_styles,
     ]),
-    [i, a, o] = ls(),
+    [i, a, o] = ds(),
     [s, c] = (0, Z.useState)(void 0);
   return (0, X.jsxs)(X.Fragment, {
     children: [
-      (0, X.jsx)(M, {
+      (0, X.jsx)(N, {
         onClick: a,
-        children: F(`#Sale_ManageBackgroundStyles`),
+        children: L(`#Sale_ManageBackgroundStyles`),
       }),
-      (0, X.jsx)(mo, {
+      (0, X.jsx)(_o, {
         active: i,
-        children: (0, X.jsxs)(R, {
-          strTitle: F(`#Sale_ManageBackgroundStyles`),
-          strDescription: F(`#Sale_ManageBackgroundStyles_desc`),
+        children: (0, X.jsxs)(z, {
+          strTitle: L(`#Sale_ManageBackgroundStyles`),
+          strDescription: L(`#Sale_ManageBackgroundStyles_desc`),
           bAlertDialog: !0,
           closeModal: o,
           children: [
-            (0, X.jsx)(M, {
+            (0, X.jsx)(N, {
               onClick: () => {
                 let e = {};
                 do
@@ -7062,21 +7062,21 @@ function bp(e) {
                   )
                 );
                 (r
-                  ? (t.GetEventModel().jsondata.sale_named_section_background_styles =
+                  ? (n.GetEventModel().jsondata.sale_named_section_background_styles =
                       [
-                        ...t.GetEventModel().jsondata
+                        ...n.GetEventModel().jsondata
                           .sale_named_section_background_styles,
                         e,
                       ])
-                  : (t.GetEventModel().jsondata.sale_named_section_background_styles =
+                  : (n.GetEventModel().jsondata.sale_named_section_background_styles =
                       [e]),
-                  t.SetDirty(x.jsondata_sales));
+                  n.SetDirty(x.jsondata_sales));
               },
-              children: Ys.Localize(`#Button_Create`),
+              children: qs.Localize(`#Button_Create`),
             }),
             !r || r.length == 0
               ? (0, X.jsx)(`p`, {
-                  children: F(`#Sale_ManageBackgroundStyles_none`),
+                  children: L(`#Sale_ManageBackgroundStyles_none`),
                 })
               : (0, X.jsx)(`ul`, {
                   children: r.map((e, t) =>
@@ -7097,13 +7097,13 @@ function bp(e) {
                 children: [
                   (0, X.jsx)(`hr`, {}),
                   (0, X.jsx)(J, {
-                    children: F(
+                    children: L(
                       `#Sale_ManageBackgroundStyles_edit`,
                       r[s].background_style_identifier,
                     ),
                   }),
-                  (0, X.jsx)(Gt, {
-                    editModel: t,
+                  (0, X.jsx)(qt, {
+                    editModel: n,
                     backgroundSection: r[s],
                     bHasBackgroundImageControls: !0,
                     bDisallowNamedStyles: !0,
@@ -7117,38 +7117,39 @@ function bp(e) {
   });
 }
 function xp(e) {
-  let { salePage: t, updateLandingPage: r } = e,
+  let { salePage: n, updateLandingPage: r } = e,
     i = b.GetEditModel(),
-    [a, o] = n(() => [
+    [a, o, s] = t(() => [
       i.GetEventModel().jsondata.sale_opt_in_page_name,
       i.GetEventModel().jsondata.sale_show_creator,
+      i.BIsCreatorHomeSaleLanding(),
     ]);
   return (0, X.jsxs)(`div`, {
-    className: en,
+    className: nn,
     children: [
       (0, X.jsxs)(`div`, {
-        className: Ot,
+        className: At,
         children: [
-          t && (0, X.jsx)(Ep, {}),
+          n && !s && (0, X.jsx)(Ep, {}),
           r && (0, X.jsx)(Dp, {}),
-          t && (0, X.jsx)(Tp, {}),
+          n && (0, X.jsx)(Tp, {}),
         ],
       }),
       (0, X.jsxs)(`div`, {
-        className: ft,
+        className: mt,
         children: [
-          t && (0, X.jsx)(wp, {}),
-          t &&
+          n && (0, X.jsx)(wp, {}),
+          n &&
             (0, X.jsx)(E, {
               clanSteamID: i.GetClanSteamID(),
               className: `ugkEbNZ8MZc-`,
-              children: (0, X.jsx)(L, {
+              children: (0, X.jsx)(R, {
                 type: `text`,
-                label: F(`#Sale_OptInPageName`),
-                tooltip: F(`#Sale_OptInPageName_ttip`),
+                label: L(`#Sale_OptInPageName`),
+                tooltip: L(`#Sale_OptInPageName_ttip`),
                 value: a,
                 onChange: (e) => {
-                  _(() => {
+                  u(() => {
                     ((i.GetEventModel().jsondata.sale_opt_in_page_name =
                       e.target.value),
                       i.SetDirty(x.jsondata_sales));
@@ -7156,40 +7157,40 @@ function xp(e) {
                 },
               }),
             }),
-          t &&
-            (0, X.jsx)(H, {
-              toolTipContent: F(`#Sale_ShowCreatorHome_ttip`),
+          n &&
+            (0, X.jsx)(U, {
+              toolTipContent: L(`#Sale_ShowCreatorHome_ttip`),
               direction: `top`,
               children: (0, X.jsx)(`div`, {
                 className: `_6X-CA8E4ynU-`,
                 children: (0, X.jsx)(Y, {
                   onChange: (e) => {
-                    _(() => {
+                    u(() => {
                       ((i.GetEventModel().jsondata.sale_show_creator = e),
                         i.SetDirty(x.jsondata_sales));
                     });
                   },
-                  label: F(`#Sale_ShowCreatorHome`),
+                  label: L(`#Sale_ShowCreatorHome`),
                   checked: o,
                 }),
               }),
             }),
-          t &&
+          n &&
             (0, X.jsxs)(E, {
               clanSteamID: i.GetClanSteamID(),
               children: [
                 (0, X.jsx)(Cp, {}),
                 (0, X.jsx)(Sp, {}),
-                (0, X.jsx)(H, {
+                (0, X.jsx)(U, {
                   toolTipContent: `Update what a partner is able to change after a sale page is reviewed by Valve`,
-                  children: (0, X.jsx)(M, {
+                  children: (0, X.jsx)(N, {
                     onClick: (e) =>
-                      A(
+                      j(
                         (0, X.jsx)(Gf, {
                           clanSteamID: i.GetClanSteamID(),
                           gidClanEvent: i.GetGID(),
                         }),
-                        W(e),
+                        G(e),
                       ),
                     children: `Update Sale Page Editability`,
                   }),
@@ -7198,7 +7199,7 @@ function xp(e) {
             }),
           (0, X.jsx)(E, {
             clanSteamID: i.GetClanSteamID(),
-            children: (0, X.jsx)(ge, { editModel: i }),
+            children: (0, X.jsx)(ve, { editModel: i }),
           }),
           (0, X.jsx)(E, {
             clanSteamID: i.GetClanSteamID(),
@@ -7211,11 +7212,11 @@ function xp(e) {
 }
 function Sp(e) {
   let t = b.GetEditModel();
-  return (0, X.jsx)(H, {
+  return (0, X.jsx)(U, {
     toolTipContent: `Deep discount sale events are curated by Valve to promote successful older games, typically with a 90% discount`,
     direction: `top`,
     children: (0, X.jsx)(`div`, {
-      className: Hs,
+      className: Bs,
       children: (0, X.jsx)(Y, {
         onChange: (e) => t.SetTag(`vo_deep_discount_sale`, e),
         checked: t.GetEventModel().BHasTag(`vo_deep_discount_sale`),
@@ -7225,47 +7226,47 @@ function Sp(e) {
   });
 }
 function Cp(e) {
-  let t = b.GetEditModel(),
-    [r, i, a, o] = n(() => [
-      t.GetEventModel().jsondata.ownership_requirement_info?.bLockedToAppOwners,
-      t.GetEventModel().jsondata.ownership_requirement_info?.strRedirectURL,
-      t.GetEventModel().jsondata.sale_use_subscription_layout,
-      t.GetEventModel().jsondata.app_right_requirement_info
+  let n = b.GetEditModel(),
+    [r, i, a, o] = t(() => [
+      n.GetEventModel().jsondata.ownership_requirement_info?.bLockedToAppOwners,
+      n.GetEventModel().jsondata.ownership_requirement_info?.strRedirectURL,
+      n.GetEventModel().jsondata.sale_use_subscription_layout,
+      n.GetEventModel().jsondata.app_right_requirement_info
         ?.bLockedToPartnerAppRights,
     ]),
     [s, c] = Z.useState(
-      t.GetEventModel().BIsLockedToGameOwners()
-        ? t.GetEventModel().GetRequiredAppIDs()?.join(`,`)
+      n.GetEventModel().BIsLockedToGameOwners()
+        ? n.GetEventModel().GetRequiredAppIDs()?.join(`,`)
         : ``,
     ),
-    [l, u] = Z.useState(
-      t.GetEventModel().BIsLockedToGameOwners()
-        ? t.GetEventModel().GetRequiredPackageIDs()?.join(`,`)
+    [l, d] = Z.useState(
+      n.GetEventModel().BIsLockedToGameOwners()
+        ? n.GetEventModel().GetRequiredPackageIDs()?.join(`,`)
         : ``,
     );
   return (0, X.jsxs)(X.Fragment, {
     children: [
-      (0, X.jsx)(H, {
-        toolTipContent: F(`#Sale_OwnershipRestrictions_ttip`),
+      (0, X.jsx)(U, {
+        toolTipContent: L(`#Sale_OwnershipRestrictions_ttip`),
         direction: `top`,
         children: (0, X.jsx)(`div`, {
-          className: Hs,
+          className: Bs,
           children: (0, X.jsx)(Y, {
             onChange: (e) => {
-              _(() => {
-                let n = t.GetEventModel().jsondata;
-                (n.ownership_requirement_info
-                  ? (n.ownership_requirement_info.bLockedToAppOwners = e)
-                  : (n.ownership_requirement_info = {
+              u(() => {
+                let t = n.GetEventModel().jsondata;
+                (t.ownership_requirement_info
+                  ? (t.ownership_requirement_info.bLockedToAppOwners = e)
+                  : (t.ownership_requirement_info = {
                       bLockedToAppOwners: e,
                       rgRequiredAppIDs: [],
                       rgRequiredPackageIDs: [],
                       strRedirectURL: ``,
                     }),
-                  t.SetDirty(x.jsondata_sales));
+                  n.SetDirty(x.jsondata_sales));
               });
             },
-            label: F(`#Sale_OwnershipRestrictions`),
+            label: L(`#Sale_OwnershipRestrictions`),
             checked: r,
           }),
         }),
@@ -7273,92 +7274,92 @@ function Cp(e) {
       r &&
         (0, X.jsxs)(Z.Fragment, {
           children: [
-            (0, X.jsx)(L, {
+            (0, X.jsx)(R, {
               type: `text`,
-              label: F(`#Sale_RequiredApps`),
-              tooltip: F(`#Sale_RequiredApps_ttip`),
+              label: L(`#Sale_RequiredApps`),
+              tooltip: L(`#Sale_RequiredApps_ttip`),
               onChange: (e) => {
                 s != e.target.value &&
                   (c(e.target.value),
-                  _(() => {
-                    let n = t.GetEventModel().GetRequiredAppIDs(),
+                  u(() => {
+                    let t = n.GetEventModel().GetRequiredAppIDs(),
                       r = e.target.value
                         .split(`,`)
                         .map(Number)
                         .filter((e) => e > 0);
-                    (n.splice(0, n.length, ...r), t.SetDirty(x.jsondata_sales));
+                    (t.splice(0, t.length, ...r), n.SetDirty(x.jsondata_sales));
                   }));
               },
               value: s,
             }),
-            (0, X.jsx)(L, {
+            (0, X.jsx)(R, {
               type: `text`,
-              label: F(`#Sale_RequiredPackages`),
-              tooltip: F(`#Sale_RequiredPackages_ttip`),
+              label: L(`#Sale_RequiredPackages`),
+              tooltip: L(`#Sale_RequiredPackages_ttip`),
               onChange: (e) => {
                 l != e.target.value &&
-                  (u(e.target.value),
-                  _(() => {
-                    let n = t.GetEventModel().GetRequiredPackageIDs(),
+                  (d(e.target.value),
+                  u(() => {
+                    let t = n.GetEventModel().GetRequiredPackageIDs(),
                       r = e.target.value
                         .split(`,`)
                         .map(Number)
                         .filter((e) => e > 0);
-                    (n.splice(0, n.length, ...r), t.SetDirty(x.jsondata_sales));
+                    (t.splice(0, t.length, ...r), n.SetDirty(x.jsondata_sales));
                   }));
               },
               value: l,
             }),
-            (0, X.jsx)(L, {
+            (0, X.jsx)(R, {
               type: `text`,
-              label: F(`#Sale_OwnershipLockRedirect`),
-              tooltip: F(`#Sale_OwnershipLockRedirect_ttip`),
+              label: L(`#Sale_OwnershipLockRedirect`),
+              tooltip: L(`#Sale_OwnershipLockRedirect_ttip`),
               onChange: (e) => {
                 i != e.target.value &&
-                  _(() => {
-                    ((t.GetEventModel().jsondata.ownership_requirement_info.strRedirectURL =
+                  u(() => {
+                    ((n.GetEventModel().jsondata.ownership_requirement_info.strRedirectURL =
                       e.target.value),
-                      t.SetDirty(x.jsondata_sales));
+                      n.SetDirty(x.jsondata_sales));
                   });
               },
               value: i,
             }),
             (0, X.jsx)(E, {
-              clanSteamID: t.GetClanSteamID(),
-              children: (0, X.jsx)(B, {
+              clanSteamID: n.GetClanSteamID(),
+              children: (0, X.jsx)(V, {
                 onChange: (e) => {
-                  _(() => {
-                    ((t.GetEventModel().jsondata.sale_use_subscription_layout =
+                  u(() => {
+                    ((n.GetEventModel().jsondata.sale_use_subscription_layout =
                       e),
-                      t.SetDirty(x.jsondata_sales));
+                      n.SetDirty(x.jsondata_sales));
                   });
                 },
-                label: `(VO) ` + F(`#Sale_UseSubscriptionLayout`),
-                tooltip: F(`#Sale_UseSubscriptionLayout_ttip`),
+                label: `(VO) ` + L(`#Sale_UseSubscriptionLayout`),
+                tooltip: L(`#Sale_UseSubscriptionLayout_ttip`),
                 checked: !!a,
               }),
             }),
           ],
         }),
-      (0, X.jsx)(H, {
-        toolTipContent: F(`#Sale_PartnerAppEditRestrictions_ttip`),
+      (0, X.jsx)(U, {
+        toolTipContent: L(`#Sale_PartnerAppEditRestrictions_ttip`),
         direction: `top`,
         children: (0, X.jsx)(`div`, {
-          className: Hs,
+          className: Bs,
           children: (0, X.jsx)(Y, {
             onChange: (e) => {
-              _(() => {
-                let n = t.GetEventModel().jsondata;
-                (n.app_right_requirement_info
-                  ? (n.app_right_requirement_info.bLockedToPartnerAppRights = e)
-                  : (n.app_right_requirement_info = {
+              u(() => {
+                let t = n.GetEventModel().jsondata;
+                (t.app_right_requirement_info
+                  ? (t.app_right_requirement_info.bLockedToPartnerAppRights = e)
+                  : (t.app_right_requirement_info = {
                       bLockedToPartnerAppRights: e,
                       nAppRightFlag: yp.GetAppRightFlags([vp.EditInfo]),
                     }),
-                  t.SetDirty(x.jsondata_sales));
+                  n.SetDirty(x.jsondata_sales));
               });
             },
-            label: F(`#Sale_PartnerAppEditRestrictions`),
+            label: L(`#Sale_PartnerAppEditRestrictions`),
             checked: !!o,
           }),
         }),
@@ -7367,42 +7368,42 @@ function Cp(e) {
   });
 }
 function wp(e) {
-  let t = b.GetEditModel(),
-    r = n(() => t.GetEventModel().jsondata.sale_discount_event_id);
+  let n = b.GetEditModel(),
+    r = t(() => n.GetEventModel().jsondata.sale_discount_event_id);
   return (0, X.jsxs)(E, {
     requireAdmin: !0,
-    clanSteamID: t.GetClanSteamID(),
-    className: is,
+    clanSteamID: n.GetClanSteamID(),
+    className: ss,
     children: [
       (0, X.jsxs)(`div`, {
-        className: P,
+        className: I,
         children: [
-          F(`#Sale_CreateUpdateDiscountEventTitle`),
+          L(`#Sale_CreateUpdateDiscountEventTitle`),
           (0, X.jsx)(q, {
-            tooltip: F(`#Sale_CreateUpdateDiscountEventTitle_ttip`),
+            tooltip: L(`#Sale_CreateUpdateDiscountEventTitle_ttip`),
           }),
         ],
       }),
-      (0, X.jsx)(rs, {
+      (0, X.jsx)(os, {
         onClick: async () => {
           let e = new Set(),
-            n = [];
-          (t.GetEventModel().jsondata.sale_sections.forEach((e) => {
+            t = [];
+          (n.GetEventModel().jsondata.sale_sections.forEach((e) => {
             e.capsules.forEach(async (e) => {
               e.type === `bundle`
-                ? n.push(ko.Get().QueueBundleRequest(Number(e.id), {}))
+                ? t.push(Mo.Get().QueueBundleRequest(Number(e.id), {}))
                 : e.type === `sub` &&
-                  n.push(ko.Get().QueuePackageRequest(Number(e.id), {}));
+                  t.push(Mo.Get().QueuePackageRequest(Number(e.id), {}));
             });
           }),
-            await Promise.all(n),
-            t.GetEventModel().jsondata.sale_sections.forEach((t) => {
+            await Promise.all(t),
+            n.GetEventModel().jsondata.sale_sections.forEach((t) => {
               t.capsules.forEach(async (t) => {
                 if (t.type === `bundle` || t.type === `sub`) {
                   let n =
                     t.type === `bundle`
-                      ? ko.Get().GetBundle(Number(t.id))
-                      : ko.Get().GetPackage(Number(t.id));
+                      ? Mo.Get().GetBundle(Number(t.id))
+                      : Mo.Get().GetPackage(Number(t.id));
                   n && n.GetIncludedAppIDs().forEach((t) => e.add(t));
                 } else e.add(Number(t.id));
               });
@@ -7410,55 +7411,55 @@ function wp(e) {
           let r = Array.from(e);
           r.sort();
           let i = new FormData();
-          (i.append(`sessionid`, ss()),
-            i.append(`name`, `[AUTO] ` + t.GetName()),
+          (i.append(`sessionid`, Za()),
+            i.append(`name`, `[AUTO] ` + n.GetName()),
             i.append(`event`, `1`),
             i.append(`type`, `discount`),
-            i.append(`header`, t.GetName()),
+            i.append(`header`, n.GetName()),
             i.append(`appids`, r.join(`,`)),
-            i.append(`start_date`, t.GetEventStartTime().toString()),
-            i.append(`end_date`, t.GetEventEndTime().toString()),
+            i.append(`start_date`, n.GetEventStartTime().toString()),
+            i.append(`end_date`, n.GetEventEndTime().toString()),
             i.append(`description`, `#discount_desc_preset_special`),
-            t.GetEventModel().jsondata.sale_discount_event_id &&
+            n.GetEventModel().jsondata.sale_discount_event_id &&
               i.append(
                 `discount_id`,
-                t.GetEventModel().jsondata.sale_discount_event_id.toString(),
+                n.GetEventModel().jsondata.sale_discount_event_id.toString(),
               ));
           let a =
             (
               await Q.default.post(
-                U.COMMUNITY_BASE_URL + `actions/ajaxcreateupdatediscountevent`,
+                W.COMMUNITY_BASE_URL + `actions/ajaxcreateupdatediscountevent`,
                 i,
                 { withCredentials: !0 },
               )
             ).data.discountid ||
-            t.GetEventModel().jsondata.sale_discount_event_id;
-          (t.GetEventModel().jsondata.sale_discount_event_id ||
-            (t.GetEventModel().jsondata.sale_discount_event_id = a),
-            A(
+            n.GetEventModel().jsondata.sale_discount_event_id;
+          (n.GetEventModel().jsondata.sale_discount_event_id ||
+            (n.GetEventModel().jsondata.sale_discount_event_id = a),
+            j(
               (0, X.jsx)(Gn, {
-                editModel: t,
+                editModel: n,
                 bSkipChecks: !0,
                 partnerEventEditorStore: b,
                 OnSuccess: () => {
                   window.open(
-                    U.PARTNER_BASE_URL + `admin/editdiscountevent/` + a,
+                    W.PARTNER_BASE_URL + `admin/editdiscountevent/` + a,
                   );
                 },
               }),
               window,
             ));
         },
-        children: t.GetEventModel().jsondata.sale_discount_event_id
-          ? F(
+        children: n.GetEventModel().jsondata.sale_discount_event_id
+          ? L(
               `#Sale_UpdateDiscountEvent`,
-              t.GetEventModel().jsondata.sale_discount_event_id,
+              n.GetEventModel().jsondata.sale_discount_event_id,
             )
-          : F(`#Sale_CreateDiscountEvent`),
+          : L(`#Sale_CreateDiscountEvent`),
       }),
       !!r &&
         (0, X.jsx)(`a`, {
-          href: `${U.PARTNER_BASE_URL}admin/editdiscountevent/${r}`,
+          href: `${W.PARTNER_BASE_URL}admin/editdiscountevent/${r}`,
           target: `_blank`,
           children: `Edit Discount Event`,
         }),
@@ -7466,9 +7467,9 @@ function wp(e) {
   });
 }
 function Tp(e) {
-  let t = b.GetEditModel(),
-    [r, i, a, o, s] = n(() => {
-      let e = t.GetEventModel().jsondata;
+  let n = b.GetEditModel(),
+    [r, i, a, o, s] = t(() => {
+      let e = n.GetEventModel().jsondata;
       return [
         e.sale_section_disable_capitalize,
         e.sale_section_font_size,
@@ -7498,60 +7499,60 @@ function Tp(e) {
       label: (0, X.jsx)(`div`, { style: { ...e.data }, children: e.label }),
     })),
     l = c.find((e) => e.data.fontFamily == a && e.data.fontWeight == o),
-    u = l && l.data;
+    d = l && l.data;
   return (0, X.jsxs)(E, {
     requireAdmin: !0,
-    clanSteamID: t.GetClanSteamID(),
+    clanSteamID: n.GetClanSteamID(),
     children: [
-      (0, X.jsx)(No, {
-        label: F(`#Sale_SaleFont`),
-        tooltip: F(`#Sale_SaleFont_ttip`),
-        strDropDownClassName: Xs,
+      (0, X.jsx)(Io, {
+        label: L(`#Sale_SaleFont`),
+        tooltip: L(`#Sale_SaleFont_ttip`),
+        strDropDownClassName: Js,
         rgOptions: c,
-        selectedOption: u,
+        selectedOption: d,
         onChange: (e) => {
-          _(() => {
-            ((t.GetEventModel().jsondata.sale_font = e.data.fontFamily),
-              (t.GetEventModel().jsondata.sale_font_weight = e.data.fontWeight),
-              t.SetDirty(x.jsondata_sales));
+          u(() => {
+            ((n.GetEventModel().jsondata.sale_font = e.data.fontFamily),
+              (n.GetEventModel().jsondata.sale_font_weight = e.data.fontWeight),
+              n.SetDirty(x.jsondata_sales));
           });
         },
         contextMenuPositionOptions: { bDisablePopTop: !0 },
       }),
-      (0, X.jsx)(L, {
+      (0, X.jsx)(R, {
         type: `text`,
-        label: F(`#Sale_SectionTitleFontSize`),
-        tooltip: F(`#Sale_SectionTitleFontSize_ttip`),
+        label: L(`#Sale_SectionTitleFontSize`),
+        tooltip: L(`#Sale_SectionTitleFontSize_ttip`),
         onChange: (e) => {
-          _(() => {
-            ((t.GetEventModel().jsondata.sale_section_font_size = Number(
+          u(() => {
+            ((n.GetEventModel().jsondata.sale_section_font_size = Number(
               e.target.value,
             )),
-              t.SetDirty(x.jsondata_sales));
+              n.SetDirty(x.jsondata_sales));
           });
         },
         value: i,
       }),
-      (0, X.jsx)(B, {
-        label: F(`#Sale_DontCapitalizeSectionTitles`),
-        tooltip: F(`#Sale_DontCapitalizeSectionTitles_ttip`),
+      (0, X.jsx)(V, {
+        label: L(`#Sale_DontCapitalizeSectionTitles`),
+        tooltip: L(`#Sale_DontCapitalizeSectionTitles_ttip`),
         onChange: (e) => {
-          _(() => {
-            ((t.GetEventModel().jsondata.sale_section_disable_capitalize = e),
-              t.SetDirty(x.jsondata_sales));
+          u(() => {
+            ((n.GetEventModel().jsondata.sale_section_disable_capitalize = e),
+              n.SetDirty(x.jsondata_sales));
           });
         },
         checked: r,
       }),
-      (0, X.jsx)(L, {
+      (0, X.jsx)(R, {
         type: `number`,
-        label: F(`#Sale_AdvertisingApp_ID`),
-        tooltip: F(`#Sale_AdvertisingApp_ID_ttip`),
+        label: L(`#Sale_AdvertisingApp_ID`),
+        tooltip: L(`#Sale_AdvertisingApp_ID_ttip`),
         onChange: (e) => {
-          _(() => {
-            ((t.GetEventModel().jsondata.sale_associated_advertising_appid =
+          u(() => {
+            ((n.GetEventModel().jsondata.sale_associated_advertising_appid =
               Number(e.target.value)),
-              t.SetDirty(x.jsondata_sales));
+              n.SetDirty(x.jsondata_sales));
           });
         },
         value: s,
@@ -7560,39 +7561,39 @@ function Tp(e) {
   });
 }
 function Ep(e) {
-  let t = b.GetEditModel(),
-    { bAllowChangingVanityURL: r, bAllowMakingChangesToSalePage: i } = Ft(
-      t.GetClanAccountID(),
-      t.GetGID(),
+  let n = b.GetEditModel(),
+    { bAllowChangingVanityURL: r, bAllowMakingChangesToSalePage: i } = Lt(
+      n.GetClanAccountID(),
+      n.GetGID(),
     ),
-    [a, o, s] = n(() => [
-      t.GetEventModel().jsondata.sale_vanity_id,
-      t.GetEventModel().jsondata.sale_vanity_id_valve_approved_for_sale_subpath,
-      t.GetEventModel().jsondata.bAutoUpdateVanityURLForContentHub,
+    [a, o, s] = t(() => [
+      n.GetEventModel().jsondata.sale_vanity_id,
+      n.GetEventModel().jsondata.sale_vanity_id_valve_approved_for_sale_subpath,
+      n.GetEventModel().jsondata.bAutoUpdateVanityURLForContentHub,
     ]),
-    { creatorHome: c } = di(t.GetClanAccountID()),
+    { creatorHome: c } = di(n.GetClanAccountID()),
     l = null;
   a && !o
     ? (l = c
         ? c.GetCreatorHomeURL(`publisher`) + `sale/` + a
-        : `${U.STORE_BASE_URL}curator/${t.GetClanAccountID()}/sale/${a}`)
-    : a && o && (l = U.STORE_BASE_URL + `sale/` + a);
-  let u = null;
+        : `${W.STORE_BASE_URL}curator/${n.GetClanAccountID()}/sale/${a}`)
+    : a && o && (l = W.STORE_BASE_URL + `sale/` + a);
+  let d = null;
   if (l) {
-    let e = new URL(l, U.STORE_BASE_URL);
-    (e.searchParams.set(`preview`, `1`), (u = e.toString()));
+    let e = new URL(l, W.STORE_BASE_URL);
+    (e.searchParams.set(`preview`, `1`), (d = e.toString()));
   }
   return (0, X.jsxs)(X.Fragment, {
     children: [
-      (0, X.jsx)(L, {
+      (0, X.jsx)(R, {
         type: `text`,
-        label: F(`#Sale_VanityID`),
-        tooltip: F(`#Sale_VanityID_ttip`),
-        onChange: (e) => t.SetSaleVanityID(e.target.value),
+        label: L(`#Sale_VanityID`),
+        tooltip: L(`#Sale_VanityID_ttip`),
+        onChange: (e) => n.SetSaleVanityID(e.target.value),
         value: a,
         disabled: s || !r || !i,
       }),
-      t.GetEventModel().jsondata.bAutoUpdateVanityURLForContentHub &&
+      n.GetEventModel().jsondata.bAutoUpdateVanityURLForContentHub &&
         (0, X.jsx)(`div`, {
           className: `LongURL Note`,
           children: `The vanity URL for this sale page is automatically set based on its content hub configuration. Adjust the settings under Content Hub Settings to change this behavior.`,
@@ -7602,32 +7603,32 @@ function Ep(e) {
             children: [
               (0, X.jsx)(`span`, {
                 className: `DialogLabel`,
-                children: F(`#Sale_VanityID_Link`),
+                children: L(`#Sale_VanityID_Link`),
               }),
               (0, X.jsx)(`br`, {}),
               (0, X.jsx)(`a`, {
-                href: u,
+                href: d,
                 className: `LongURL`,
-                target: U.IN_CLIENT ? `` : `_blank`,
+                target: W.IN_CLIENT ? `` : `_blank`,
                 children: l,
               }),
             ],
           })
         : (0, X.jsx)(`div`, {
             className: ia,
-            children: F(`#EventEditor_SaleNotReady_SaleVanity_ttip`),
+            children: L(`#EventEditor_SaleNotReady_SaleVanity_ttip`),
           }),
       (0, X.jsx)(E, {
         requireAdmin: !0,
-        clanSteamID: t.GetClanSteamID(),
-        children: (0, X.jsx)(B, {
-          label: F(`#Sale_ValveTopSalePath`),
-          tooltip: F(`#Sale_ValveTopSalePath_ttip`),
+        clanSteamID: n.GetClanSteamID(),
+        children: (0, X.jsx)(V, {
+          label: L(`#Sale_ValveTopSalePath`),
+          tooltip: L(`#Sale_ValveTopSalePath_ttip`),
           onChange: (e) => {
-            _(() => {
-              ((t.GetEventModel().jsondata.sale_vanity_id_valve_approved_for_sale_subpath =
+            u(() => {
+              ((n.GetEventModel().jsondata.sale_vanity_id_valve_approved_for_sale_subpath =
                 e),
-                t.SetDirty(x.jsondata_sales));
+                n.SetDirty(x.jsondata_sales));
             });
           },
           checked: o,
@@ -7637,19 +7638,19 @@ function Ep(e) {
   });
 }
 function Dp(e) {
-  let t = b.GetEditModel(),
-    r = n(() => t.GetEventModel().jsondata.sale_update_landing_page_vanity_id),
-    [i, a] = fi(t.GetClanAccountID()),
+  let n = b.GetEditModel(),
+    r = t(() => n.GetEventModel().jsondata.sale_update_landing_page_vanity_id),
+    [i, a] = fi(n.GetClanAccountID()),
     [o] = Ha(a.appid, { include_basic_info: !0 });
   if (i || !o) return;
   let s = r?.length ? o.GetStorePageURL() + `/` + r : void 0;
   return (0, X.jsxs)(X.Fragment, {
     children: [
-      (0, X.jsx)(L, {
+      (0, X.jsx)(R, {
         type: `text`,
-        label: F(`#Sale_VanityID`),
-        tooltip: F(`#Sale_VanityID_ttip`),
-        onChange: (e) => t.SetSaleUpdateLandingPageVanityID(e.target.value),
+        label: L(`#Sale_VanityID`),
+        tooltip: L(`#Sale_VanityID_ttip`),
+        onChange: (e) => n.SetSaleUpdateLandingPageVanityID(e.target.value),
         value: r,
       }),
       s
@@ -7657,27 +7658,27 @@ function Dp(e) {
             children: [
               (0, X.jsx)(`span`, {
                 className: `DialogLabel`,
-                children: F(`#Sale_VanityID_Link`),
+                children: L(`#Sale_VanityID_Link`),
               }),
               (0, X.jsx)(`br`, {}),
               (0, X.jsx)(`a`, {
                 href: s,
                 className: `LongURL`,
-                target: U.IN_CLIENT ? `` : `_blank`,
+                target: W.IN_CLIENT ? `` : `_blank`,
                 children: s,
               }),
             ],
           })
         : (0, X.jsx)(`div`, {
             className: ia,
-            children: F(`#EventEditor_SaleNotReady_UpdateLandingPage_ttip`),
+            children: L(`#EventEditor_SaleNotReady_UpdateLandingPage_ttip`),
           }),
     ],
   });
 }
 function Op(e) {
   let {
-      strSectionId: t,
+      strSectionId: n,
       hasMinimize: r,
       strTitle: i,
       children: a,
@@ -7687,22 +7688,22 @@ function Op(e) {
       requireAdmin: l,
       dataToCopy: u,
     } = e,
-    d = n(() => r && at(t)),
+    d = t(() => r && st(n)),
     f = pa(c, l);
   if (c && !f) return null;
   let p = r
     ? (e) => {
-        (Se(t), e.preventDefault(), e.stopPropagation());
+        (Te(n), e.preventDefault(), e.stopPropagation());
       }
     : void 0;
   return (0, X.jsx)(Ic, {
-    strSectionId: t,
+    strSectionId: n,
     children: (0, X.jsxs)(`div`, {
-      id: t,
-      className: V({ [Ze]: !0, [he]: s || !!c }),
+      id: n,
+      className: H({ [$e]: !0, [_e]: s || !!c }),
       children: [
         (0, X.jsxs)(`div`, {
-          className: V(sn, r && `lhCOGpxKsVw-`),
+          className: H(cn, r && `lhCOGpxKsVw-`),
           onClick: p,
           children: [
             i,
@@ -7715,14 +7716,14 @@ function Op(e) {
                     !d &&
                     (0, X.jsxs)(X.Fragment, {
                       children: [
-                        (0, X.jsx)(ye, { dataToCopy: u }),
-                        (0, X.jsx)(De, { dataToPaste: u }),
+                        (0, X.jsx)(Se, { dataToCopy: u }),
+                        (0, X.jsx)(Ae, { dataToPaste: u }),
                       ],
                     }),
                   r &&
                     (0, X.jsx)(Yi, {
                       bIsMinimized: d,
-                      fnToggleMinimize: () => Se(t),
+                      fnToggleMinimize: () => Te(n),
                     }),
                 ],
               }),
@@ -7738,17 +7739,17 @@ var kp = `rxVTSdkm1jI-`,
   jp = `XdD9QmViKvQ-`,
   Mp = `key8hGiJm88-`;
 function Np(e) {
-  let { editModel: t } = e,
-    [r, i, a] = n(() => [
-      t.GetEventModel().BIsNextFest(),
-      t.GetEventModel().jsondata.sale_ml_recommender_delay_hours,
-      t.GetEventModel().jsondata.sale_ml_recommender_weight_exponent,
+  let { editModel: n } = e,
+    [r, i, a] = t(() => [
+      n.GetEventModel().BIsNextFest(),
+      n.GetEventModel().jsondata.sale_ml_recommender_delay_hours,
+      n.GetEventModel().jsondata.sale_ml_recommender_weight_exponent,
     ]);
   return r
     ? (0, X.jsxs)(`div`, {
-        className: Ze,
+        className: $e,
         children: [
-          (0, X.jsx)(`div`, { className: sn, children: `Next Fest` }),
+          (0, X.jsx)(`div`, { className: cn, children: `Next Fest` }),
           `For the Live Next Fest event make sure to clone, review and operate the Next Fest event using:`,
           (0, X.jsx)(`a`, {
             target: `_blank`,
@@ -7759,7 +7760,7 @@ function Np(e) {
             className: kp,
             children: [
               (0, X.jsx)(Pp, {
-                editModel: t,
+                editModel: n,
                 fnPredicate: (e) =>
                   !(e.jsondata.sale_ml_recommender_delay_hours > 0),
                 fnFixIt: (e) =>
@@ -7771,8 +7772,8 @@ function Np(e) {
                   }),
               }),
               (0, X.jsx)(Fp, {
-                editModel: t,
-                fnPredicate: (e) => Br(e.section_type) && !e.show_as_demos,
+                editModel: n,
+                fnPredicate: (e) => Lr(e.section_type) && !e.show_as_demos,
                 fnFixIt: (e) => (e.show_as_demos = !0),
                 children: (e) =>
                   (0, X.jsxs)(`span`, {
@@ -7784,9 +7785,9 @@ function Np(e) {
                   }),
               }),
               (0, X.jsx)(Fp, {
-                editModel: t,
+                editModel: n,
                 fnPredicate: (e) =>
-                  Br(e.section_type) && !e.prefer_demo_store_page,
+                  Lr(e.section_type) && !e.prefer_demo_store_page,
                 fnFixIt: (e) => (e.prefer_demo_store_page = !0),
                 children: (e) =>
                   (0, X.jsxs)(`span`, {
@@ -7800,42 +7801,42 @@ function Np(e) {
             ],
           }),
           (0, X.jsx)(`br`, {}),
-          (0, X.jsx)(L, {
+          (0, X.jsx)(R, {
             type: `number`,
             mustBeNumeric: !0,
             rangeMin: 0,
             label: `Randomization delay (hours)`,
             tooltip: `The number of hours from the start of Next Fest to show the items in random order instead of ML recommended order`,
             onChange: (e) => {
-              ((t.GetEventModel().jsondata.sale_ml_recommender_delay_hours =
+              ((n.GetEventModel().jsondata.sale_ml_recommender_delay_hours =
                 Number(e.target.value)),
-                t.SetDirty(x.jsondata_sales));
+                n.SetDirty(x.jsondata_sales));
             },
             placeholder: `10000`,
             value: i,
           }),
-          (0, X.jsx)(L, {
+          (0, X.jsx)(R, {
             type: `number`,
             mustBeNumeric: !0,
             rangeMin: -1,
             label: `Recommendation weight exponent`,
             tooltip:
               `After the randomization delay, items are shuffled weighted by their ML recommended rank. Higher values keep the top recommendations closer to the front. Leave empty or 0 to use the default of ` +
-              li +
+              gr +
               `. Set to -1 to disable shuffling and use the exact recommended order.`,
             onChange: (e) => {
-              ((t.GetEventModel().jsondata.sale_ml_recommender_weight_exponent =
+              ((n.GetEventModel().jsondata.sale_ml_recommender_weight_exponent =
                 Number(e.target.value)),
-                t.SetDirty(x.jsondata_sales));
+                n.SetDirty(x.jsondata_sales));
             },
-            placeholder: String(li),
+            placeholder: String(gr),
             value: a,
           }),
         ],
       })
     : null;
 }
-var Pp = l((e) => {
+var Pp = s((e) => {
     let {
       editModel: t,
       fnPredicate: n,
@@ -7854,12 +7855,12 @@ var Pp = l((e) => {
         (0, X.jsx)(`div`, {
           className: jp,
           children:
-            r && (0, X.jsx)(M, { onClick: () => o(), children: i || `Fix it` }),
+            r && (0, X.jsx)(N, { onClick: () => o(), children: i || `Fix it` }),
         }),
       ],
     });
   }),
-  Fp = l((e) => {
+  Fp = s((e) => {
     let {
         editModel: t,
         fnPredicate: n,
@@ -7876,7 +7877,7 @@ var Pp = l((e) => {
             (0, X.jsx)(
               `div`,
               {
-                children: (0, X.jsx)(Sr, {
+                children: (0, X.jsx)(yr, {
                   eventModel: t.GetEventModel(),
                   saleSection: e,
                   editLanguage: t.GetCurEditLanguage(),
@@ -7909,50 +7910,50 @@ var Pp = l((e) => {
         (0, X.jsx)(`div`, {
           className: jp,
           children:
-            r && (0, X.jsx)(M, { onClick: () => l(), children: i ?? `Fix it` }),
+            r && (0, X.jsx)(N, { onClick: () => l(), children: i ?? `Fix it` }),
         }),
       ],
     });
   }),
-  Ip = l((e) => {
+  Ip = s((e) => {
     let { editModel: t, fnOnOKCallback: n } = e,
       r = t.GetEventModel(),
       {
         fnSetStorePublishingRequiresValveApproval: i,
         fnSetUserWhoEnabledSalePage: a,
-      } = Ke(t.GetClanAccountID(), t.GetGID()),
+      } = Je(t.GetClanAccountID(), t.GetGID()),
       [o, s] = Z.useState(r.jsondata.sale_vanity_id ?? ``),
-      [c] = Z.useState(new xo()),
+      [c] = Z.useState(new ro()),
       l =
-        !bs.is_support &&
+        !Ka.is_support &&
         !pi.GetCreatorHome(t.GetClanSteamID())?.BHasClanAccountFlagSet(64),
-      u = Math.floor(Date.now() / 1e3),
-      d = new Date();
-    (d.setHours(10), d.setMinutes(0), d.setSeconds(0));
-    let f = new Date();
-    (f.setDate(d.getDate() + 1),
-      f.setHours(10),
-      f.setMinutes(0),
-      f.setSeconds(0));
-    let [p, m] = Z.useState(
-        r.startTime > u ? r.startTime : Math.floor(f.getTime() / 1e3),
+      d = Math.floor(Date.now() / 1e3),
+      f = new Date();
+    (f.setHours(10), f.setMinutes(0), f.setSeconds(0));
+    let p = new Date();
+    (p.setDate(f.getDate() + 1),
+      p.setHours(10),
+      p.setMinutes(0),
+      p.setSeconds(0));
+    let [m, h] = Z.useState(
+        r.startTime > d ? r.startTime : Math.floor(p.getTime() / 1e3),
       ),
-      h = new Date();
-    (h.setDate(f.getDate() + 1),
-      h.setHours(10),
-      h.setMinutes(0),
-      h.setSeconds(0));
-    let [g, v] = Z.useState(
-        r?.endTime > Math.floor(h.getTime() / 1e3)
+      g = new Date();
+    (g.setDate(p.getDate() + 1),
+      g.setHours(10),
+      g.setMinutes(0),
+      g.setSeconds(0));
+    let [_, v] = Z.useState(
+        r?.endTime > Math.floor(g.getTime() / 1e3)
           ? r.endTime
-          : Math.floor(h.getTime() / 1e3),
+          : Math.floor(g.getTime() / 1e3),
       ),
       ee = () => {
-        (_(() => {
+        (u(() => {
           (t.SetSaleVanityID(o),
-            t.SetEventStartTime(p),
-            t.SetEventEndTime(g),
-            a(bs.accountid),
+            t.SetEventStartTime(m),
+            t.SetEventEndTime(_),
+            a(Ka.accountid),
             l && i(!0),
             c.Dispatch(),
             n());
@@ -7960,53 +7961,53 @@ var Pp = l((e) => {
           e.closeModal && e.closeModal());
       },
       te = () => {
-        (_(() => {
+        (u(() => {
           ((t.GetEventModel().jsondata.bSaleEnabled = !1),
             t.SetDirty(x.jsondata_sales));
         }),
           e.closeModal && e.closeModal());
       },
-      ne = o.replace(/[^\w-]/g, ``).length > 0 && p && g;
+      ne = o.replace(/[^\w-]/g, ``).length > 0 && m && _;
     return (0, X.jsx)(D, {
-      children: (0, X.jsx)(wo, {
+      children: (0, X.jsx)(Do, {
         onEscKeypress: te,
-        children: (0, X.jsxs)(Jo, {
+        children: (0, X.jsxs)(Xo, {
           children: [
-            (0, X.jsx)(fs, { children: F(`#Sale_EnableTitle`) }),
-            (0, X.jsx)(oo, {
-              children: (0, X.jsx)(Bs, {
+            (0, X.jsx)(ms, { children: L(`#Sale_EnableTitle`) }),
+            (0, X.jsx)(lo, {
+              children: (0, X.jsx)(Rs, {
                 children: (0, X.jsxs)(`div`, {
-                  className: ce,
+                  className: le,
                   children: [
-                    (0, X.jsx)(`span`, { children: F(`#Sale_EnableDesc`) }),
+                    (0, X.jsx)(`span`, { children: L(`#Sale_EnableDesc`) }),
                     (0, X.jsxs)(`ol`, {
                       children: [
-                        (0, X.jsx)(`li`, { children: F(`#Sale_EnableDesc_1`) }),
-                        (0, X.jsx)(`li`, { children: F(`#Sale_EnableDesc_2`) }),
+                        (0, X.jsx)(`li`, { children: L(`#Sale_EnableDesc_1`) }),
+                        (0, X.jsx)(`li`, { children: L(`#Sale_EnableDesc_2`) }),
                       ],
                     }),
                     (0, X.jsx)(`br`, {}),
-                    (0, X.jsx)(L, {
+                    (0, X.jsx)(R, {
                       type: `text`,
-                      label: F(`#Sale_VanityID`),
-                      tooltip: F(`#Sale_VanityID_ttip`),
+                      label: L(`#Sale_VanityID`),
+                      tooltip: L(`#Sale_VanityID_ttip`),
                       onChange: (e) => s(e.target.value),
                       value: o,
                     }),
-                    (0, X.jsx)(At, {
-                      strDescription: F(`#Sale_New_Start`),
+                    (0, X.jsx)(Mt, {
+                      strDescription: L(`#Sale_New_Start`),
                       nEarliestTime: 0,
-                      fnGetTimeToUpdate: () => p,
-                      fnSetTimeToUpdate: m,
+                      fnGetTimeToUpdate: () => m,
+                      fnSetTimeToUpdate: h,
                       fnIsValidDateTime: () => !0,
                       bShowTimeZone: !0,
                     }),
-                    (0, X.jsx)(At, {
-                      strDescription: F(`#Sale_New_End`),
+                    (0, X.jsx)(Mt, {
+                      strDescription: L(`#Sale_New_End`),
                       nEarliestTime: 0,
-                      fnGetTimeToUpdate: () => g,
+                      fnGetTimeToUpdate: () => _,
                       fnSetTimeToUpdate: v,
-                      fnIsValidDateTime: () => g > p,
+                      fnIsValidDateTime: () => _ > m,
                       bShowTimeZone: !0,
                     }),
                     (0, X.jsx)(E, {
@@ -8022,8 +8023,8 @@ var Pp = l((e) => {
                 }),
               }),
             }),
-            (0, X.jsx)(jo, {
-              children: (0, X.jsx)(Us, {
+            (0, X.jsx)(Po, {
+              children: (0, X.jsx)(Vs, {
                 onCancel: te,
                 bOKDisabled: !ne,
                 onOK: ee,
@@ -8034,18 +8035,18 @@ var Pp = l((e) => {
       }),
     });
   }),
-  Lp = l((e) => {
+  Lp = s((e) => {
     let { editModel: t, fnOnOKCallback: n } = e,
       r = t.GetEventModel(),
       [i, a] = Z.useState(r.jsondata.sale_update_landing_page_vanity_id ?? ``),
       o = () => {
-        (_(() => {
+        (u(() => {
           (t.SetSaleUpdateLandingPageVanityID(i), n());
         }),
           e.closeModal && e.closeModal());
       },
       s = () => {
-        (_(() => {
+        (u(() => {
           ((t.GetEventModel().jsondata.bSaleEnabled = !1),
             t.SetDirty(x.jsondata_sales));
         }),
@@ -8053,26 +8054,26 @@ var Pp = l((e) => {
       },
       c = i.replace(/[^\w-]/g, ``).length > 0;
     return (0, X.jsx)(D, {
-      children: (0, X.jsx)(wo, {
+      children: (0, X.jsx)(Do, {
         onEscKeypress: s,
-        children: (0, X.jsxs)(Jo, {
+        children: (0, X.jsxs)(Xo, {
           children: [
-            (0, X.jsx)(fs, {
-              children: F(`#Sale_UpdateLandingPage_EnableTitle`),
+            (0, X.jsx)(ms, {
+              children: L(`#Sale_UpdateLandingPage_EnableTitle`),
             }),
-            (0, X.jsx)(oo, {
-              children: (0, X.jsx)(Bs, {
+            (0, X.jsx)(lo, {
+              children: (0, X.jsx)(Rs, {
                 children: (0, X.jsxs)(`div`, {
                   children: [
                     (0, X.jsx)(`span`, {
-                      children: F(`#Sale_UpdateLandingPage_EnableDesc`),
+                      children: L(`#Sale_UpdateLandingPage_EnableDesc`),
                     }),
                     (0, X.jsx)(`br`, {}),
                     (0, X.jsx)(`br`, {}),
-                    (0, X.jsx)(L, {
+                    (0, X.jsx)(R, {
                       type: `text`,
-                      label: F(`#Sale_UpdateLandingPageVanityID`),
-                      tooltip: F(`#Sale_UpdateLandingPageVanityID_ttip`),
+                      label: L(`#Sale_UpdateLandingPageVanityID`),
+                      tooltip: L(`#Sale_UpdateLandingPageVanityID_ttip`),
                       onChange: (e) => a(e.target.value),
                       value: i,
                     }),
@@ -8080,8 +8081,8 @@ var Pp = l((e) => {
                 }),
               }),
             }),
-            (0, X.jsx)(jo, {
-              children: (0, X.jsx)(Us, {
+            (0, X.jsx)(Po, {
+              children: (0, X.jsx)(Vs, {
                 onCancel: s,
                 bOKDisabled: !c,
                 onOK: o,
@@ -8101,7 +8102,7 @@ function Rp(e) {
     s = (e) => {
       (i(e),
         o?.current?.setState({ checked: e }),
-        _(() => {
+        u(() => {
           ((n.GetEventModel().jsondata.bSaleEnabled = e),
             n.SetDirty(x.jsondata_sales));
         }));
@@ -8112,17 +8113,17 @@ function Rp(e) {
       t != 2 &&
       (!a || !a.BHasClanAccountFlagSet(32)) &&
       !c,
-    u = t != 2;
+    d = t != 2;
   return (0, X.jsxs)(`div`, {
-    className: Hs,
+    className: Bs,
     children: [
       (0, X.jsx)(Y, {
         ref: o,
         onChange: (e) => {
-          e && u
+          e && d
             ? (o?.current?.setState({ checked: !1 }),
               i(!1),
-              A(
+              j(
                 t == 1
                   ? (0, X.jsx)(Lp, {
                       editModel: n,
@@ -8136,14 +8137,14 @@ function Rp(e) {
               ))
             : s(e);
         },
-        label: F(t == 1 ? `#Sale_option_updatelandingpage` : `#Sale_option`),
+        label: L(t == 1 ? `#Sale_option_updatelandingpage` : `#Sale_option`),
         disabled: l,
         checked: r,
       }),
       l &&
         (0, X.jsx)(`div`, {
           className: `gtudVzPP4AY-`,
-          children: F(`#Sale_Enable_Warning`),
+          children: L(`#Sale_Enable_Warning`),
         }),
     ],
   });
@@ -8167,17 +8168,17 @@ function Bp(e) {
       );
     }, []),
     (0, X.jsx)(D, {
-      children: (0, X.jsx)(wo, {
+      children: (0, X.jsx)(Do, {
         onEscKeypress: t,
-        children: (0, X.jsxs)(Jo, {
+        children: (0, X.jsxs)(Xo, {
           children: [
-            (0, X.jsx)(fs, { children: F(`#Sale_Debug_Title`) }),
-            (0, X.jsx)(oo, {
-              children: (0, X.jsx)(Bs, {
+            (0, X.jsx)(ms, { children: L(`#Sale_Debug_Title`) }),
+            (0, X.jsx)(lo, {
+              children: (0, X.jsx)(Rs, {
                 children: n
                   ? (0, X.jsxs)(`div`, {
                       children: [
-                        (0, X.jsx)(`div`, { children: F(`#Sale_Debug_Desc`) }),
+                        (0, X.jsx)(`div`, { children: L(`#Sale_Debug_Desc`) }),
                         (0, X.jsx)(Up, {
                           fnSetSaleItem: (e, t, n, r) => {
                             (a(e), s(t), l(n), d(r));
@@ -8191,26 +8192,26 @@ function Bp(e) {
                               bInLinkedItems: u,
                             })
                           : (0, X.jsx)(`div`, {
-                              children: F(`#Sale_Debug_NoMatchingItem`),
+                              children: L(`#Sale_Debug_NoMatchingItem`),
                             }),
                       ],
                     })
                   : (0, X.jsx)(C, {
-                      string: F(`#Sale_Debug_Loading`),
+                      string: L(`#Sale_Debug_Loading`),
                       size: `medium`,
                     }),
               }),
             }),
-            (0, X.jsx)(jo, {
-              children: (0, X.jsx)(Us, {
+            (0, X.jsx)(Po, {
+              children: (0, X.jsx)(Vs, {
                 onCancel: t,
                 bOKDisabled: !i,
-                strOKText: F(`#Button_Delete`),
+                strOKText: L(`#Button_Delete`),
                 onOK: () => {
-                  A(
-                    (0, X.jsx)(R, {
-                      strTitle: F(`#EventEditor_GenericAreYouSure`),
-                      strDescription: F(`#Sale_Debug_Delete`),
+                  j(
+                    (0, X.jsx)(z, {
+                      strTitle: L(`#EventEditor_GenericAreYouSure`),
+                      strDescription: L(`#Sale_Debug_Delete`),
                       onOK: () => {
                         (Kp(i), t());
                       },
@@ -8228,20 +8229,18 @@ function Bp(e) {
 }
 async function Vp() {
   let e = b.GetEditModel();
-  await ko
-    .Get()
-    .HintLoadStoreItems(
-      Array.from(e.GetAllSalePageFeaturedItems(`apps`)),
-      Array.from(e.GetAllSalePageFeaturedItems(`packages`)),
-      Array.from(e.GetAllSalePageFeaturedItems(`bundles`)),
-      null,
-      null,
-      null,
-      { include_assets: !0 },
-    );
+  await Mo.Get().HintLoadStoreItems(
+    Array.from(e.GetAllSalePageFeaturedItems(`apps`)),
+    Array.from(e.GetAllSalePageFeaturedItems(`packages`)),
+    Array.from(e.GetAllSalePageFeaturedItems(`bundles`)),
+    null,
+    null,
+    null,
+    { include_assets: !0 },
+  );
 }
 function Hp(e, t = ``) {
-  return ko.Get().GetStoreItem(e.id, ws(e.type))?.GetName() || t;
+  return Mo.Get().GetStoreItem(e.id, ws(e.type))?.GetName() || t;
 }
 function Up(e) {
   let { fnSetSaleItem: t } = e,
@@ -8276,7 +8275,7 @@ function Up(e) {
               l.tabs.forEach((e) => {
                 e.capsules && e.capsules.filter(s).forEach(c);
               }),
-              (r.current = uo(
+              (r.current = mo(
                 (0, X.jsx)(Wp, {
                   list: i,
                   fnChooseCapsule: (n) => {
@@ -8314,10 +8313,10 @@ function Up(e) {
     },
     [t],
   );
-  return (0, X.jsx)(L, {
+  return (0, X.jsx)(R, {
     type: `text`,
-    placeholder: F(`#Sale_Debug_Placeholder`),
-    tooltip: F(`#Sale_Debug_InputToolTip`),
+    placeholder: L(`#Sale_Debug_Placeholder`),
+    tooltip: L(`#Sale_Debug_InputToolTip`),
     onChange: o,
     onBlur: () => {
       setTimeout(() => r.current && r.current.Hide(), 200);
@@ -8327,17 +8326,17 @@ function Up(e) {
 }
 function Wp(e) {
   let { list: t, fnChooseCapsule: n } = e;
-  return (0, X.jsx)(Ko, {
+  return (0, X.jsx)(Yo, {
     className: zp,
     children: t.map((e) =>
       (0, X.jsx)(
-        so,
+        uo,
         {
           onSelected: () => n(e),
           children: (0, X.jsx)(`div`, {
-            children: F(
+            children: L(
               `#Sale_Debug_ContextItem`,
-              Hp(e, F(`#Sale_Debug_Unknown`)),
+              Hp(e, L(`#Sale_Debug_Unknown`)),
               e.type,
             ),
           }),
@@ -8354,13 +8353,13 @@ function Gp(e) {
   return (0, X.jsxs)(`div`, {
     children: [
       (0, X.jsx)(`div`, {
-        children: F(
+        children: L(
           `#Sale_Debug_MatchItem`,
-          Hp(t, F(`#Sale_Debug_Unknown`)),
+          Hp(t, L(`#Sale_Debug_Unknown`)),
           t.type,
         ),
       }),
-      (0, X.jsx)(`div`, { children: F(`#Sale_Debug_AppearsIn`) }),
+      (0, X.jsx)(`div`, { children: L(`#Sale_Debug_AppearsIn`) }),
       (0, X.jsx)(`ol`, {
         children:
           n && n.length > 0
@@ -8368,7 +8367,7 @@ function Gp(e) {
                 (0, X.jsx)(
                   `li`,
                   {
-                    children: (0, X.jsx)(Sr, {
+                    children: (0, X.jsx)(yr, {
                       saleSection: e,
                       editLanguage: o,
                       eventModel: a.GetEventModel(),
@@ -8378,19 +8377,19 @@ function Gp(e) {
                   e.unique_id,
                 ),
               )
-            : F(`#Sale_Debug_NoMatchingItem`),
+            : L(`#Sale_Debug_NoMatchingItem`),
       }),
-      (0, X.jsx)(`div`, { children: F(`#Sale_Debug_Tab_AppearsIn`) }),
+      (0, X.jsx)(`div`, { children: L(`#Sale_Debug_Tab_AppearsIn`) }),
       (0, X.jsx)(`ol`, {
         children:
           r && r.length > 0
             ? r.map((e) =>
-                (0, X.jsx)(`li`, { children: Le(e, o) }, e.unique_id),
+                (0, X.jsx)(`li`, { children: Be(e, o) }, e.unique_id),
               )
-            : F(`#Sale_Debug_NoMatchingItem`),
+            : L(`#Sale_Debug_NoMatchingItem`),
       }),
       (0, X.jsx)(`div`, {
-        children: F(
+        children: L(
           i ? `#Sale_Debug_LinkedSection` : `#Sale_Debug_Not_LinkedSection`,
         ),
       }),
@@ -8400,7 +8399,7 @@ function Gp(e) {
 function Kp(e) {
   if (!e) return;
   let t = b.GetEditModel();
-  _(() => {
+  u(() => {
     let n = 0,
       r = (t) => {
         let r = t.capsules.findIndex((t) => t.id == e.id && t.type == e.type);
@@ -8432,7 +8431,7 @@ function Yp() {
       let r = {
         type: `tab`,
         unique_id: n.unique_id,
-        strLabel: F(n.localized_label?.[0] || n.default_label),
+        strLabel: L(n.localized_label?.[0] || n.default_label),
       };
       (e.push(r),
         n.capsules.forEach((e) => {
@@ -8445,7 +8444,7 @@ function Yp() {
       let i = {
         type: `section`,
         unique_id: r.unique_id,
-        strLabel: F(
+        strLabel: L(
           ti(r, n.GetEventModel(), 1) ||
             r.localized_label[0] ||
             r.default_label,
@@ -8479,28 +8478,28 @@ function Xp(e) {
     let e = r.rgSections.filter((e) => e.type == `tab`).length,
       t = r.rgSections.length - e,
       n = r.mapItemLocations.size;
-    o = F(`#Sale_GameExport_ContentSummary`, e, t, n);
+    o = L(`#Sale_GameExport_ContentSummary`, e, t, n);
   }
   return (0, X.jsx)(D, {
-    children: (0, X.jsx)(wo, {
+    children: (0, X.jsx)(Do, {
       onEscKeypress: a,
-      children: (0, X.jsxs)(Jo, {
+      children: (0, X.jsxs)(Xo, {
         children: [
-          (0, X.jsx)(fs, { children: F(`#Sale_GameExport_Title`) }),
-          (0, X.jsxs)(oo, {
+          (0, X.jsx)(ms, { children: L(`#Sale_GameExport_Title`) }),
+          (0, X.jsxs)(lo, {
             children: [
-              (0, X.jsxs)(Bs, {
+              (0, X.jsxs)(Rs, {
                 children: [
-                  (0, X.jsx)(`div`, { children: F(`#Sale_GameExport_Desc`) }),
+                  (0, X.jsx)(`div`, { children: L(`#Sale_GameExport_Desc`) }),
                   (0, X.jsx)(`br`, {}),
                   t
                     ? o
                     : (0, X.jsx)(C, {
                         position: `center`,
-                        string: F(`#Sale_Debug_Loading`),
+                        string: L(`#Sale_Debug_Loading`),
                         size: `medium`,
                       }),
-                  (0, X.jsx)(M, {
+                  (0, X.jsx)(N, {
                     onClick: () => {
                       let { mapItemLocations: e, rgSections: t } = r,
                         n = [];
@@ -8508,8 +8507,7 @@ function Xp(e) {
                         let e = Jp(t),
                           r;
                         try {
-                          r = ko
-                            .Get()
+                          r = Mo.Get()
                             .GetStoreItem(e.id, ws(e.type))
                             ?.GetName();
                         } catch {}
@@ -8528,11 +8526,11 @@ function Xp(e) {
                       }
                       let s = `item_locations.csv`;
                       (ua.WriteCSVToFile(i, s),
-                        yo(
-                          (0, X.jsx)(R, {
-                            strTitle: F(`#Sale_GameExport_Title`),
+                        So(
+                          (0, X.jsx)(z, {
+                            strTitle: L(`#Sale_GameExport_Title`),
                             bAlertDialog: !0,
-                            strDescription: F(
+                            strDescription: L(
                               `#Sale_GameExport_FileExported`,
                               s,
                             ),
@@ -8542,18 +8540,18 @@ function Xp(e) {
                         a());
                     },
                     disabled: !t,
-                    children: F(`#Sale_Export`),
+                    children: L(`#Sale_Export`),
                   }),
                 ],
               }),
               (0, X.jsx)(E, {
                 clanSteamID: b.GetEditModel().GetClanSteamID(),
-                children: (0, X.jsxs)(Bs, {
+                children: (0, X.jsxs)(Rs, {
                   children: [
                     (0, X.jsx)(`div`, {
-                      children: F(`#Sale_GameExport_Desc2`),
+                      children: L(`#Sale_GameExport_Desc2`),
                     }),
-                    (0, X.jsx)(M, {
+                    (0, X.jsx)(N, {
                       onClick: () => {
                         let { mapItemLocations: e } = r,
                           t = [];
@@ -8569,7 +8567,7 @@ function Xp(e) {
                         for (let t of Array.from(e.keys())) {
                           let e = Jp(t);
                           try {
-                            let t = ko.Get().GetStoreItem(e.id, ws(e.type));
+                            let t = Mo.Get().GetStoreItem(e.id, ws(e.type));
                             n.push([e.type, t.GetName() || e.id.toString(), t]);
                           } catch {}
                         }
@@ -8590,11 +8588,11 @@ function Xp(e) {
                         }
                         let i = `item_pubs.csv`;
                         (ua.WriteCSVToFile(t, i),
-                          yo(
-                            (0, X.jsx)(R, {
-                              strTitle: F(`#Sale_GameExport_Title`),
+                          So(
+                            (0, X.jsx)(z, {
+                              strTitle: L(`#Sale_GameExport_Title`),
                               bAlertDialog: !0,
-                              strDescription: F(
+                              strDescription: L(
                                 `#Sale_GameExport_FileExported`,
                                 i,
                               ),
@@ -8604,17 +8602,17 @@ function Xp(e) {
                           a());
                       },
                       disabled: !t,
-                      children: F(`#Sale_Export`),
+                      children: L(`#Sale_Export`),
                     }),
                   ],
                 }),
               }),
             ],
           }),
-          (0, X.jsx)(jo, {
-            children: (0, X.jsx)(rs, {
+          (0, X.jsx)(Po, {
+            children: (0, X.jsx)(os, {
               onClick: a,
-              children: F(`#Button_Close`),
+              children: L(`#Button_Close`),
             }),
           }),
         ],
@@ -8636,24 +8634,24 @@ function rm(e) {
     a = pa(t.GetClanSteamID(), !0) && Oi(n),
     o = [
       {
-        label: F(`#Sale_Debug_LivePreview_Device_Desktop`),
+        label: L(`#Sale_Debug_LivePreview_Device_Desktop`),
         data: `desktop`,
         size: { width: 1500, height: 1100 },
       },
       {
-        label: F(`#Sale_Debug_LivePreview_Device_Mobile`),
+        label: L(`#Sale_Debug_LivePreview_Device_Mobile`),
         data: `mobile`,
         size: { width: 402, height: 874 },
       },
       {
-        label: F(`#Sale_Debug_LivePreview_Device_SteamDeck`),
+        label: L(`#Sale_Debug_LivePreview_Device_SteamDeck`),
         data: `steamdeck`,
         size: { width: 852, height: 532 },
         queryParams: [{ key: `force_gamepad_client_view`, value: `1` }],
       },
       {
-        label: F(`#Sale_Debug_LivePreview_Device_NewTab`),
-        tooltip: F(`#Sale_Debug_LivePreview_Device_NewTab_ttip`),
+        label: L(`#Sale_Debug_LivePreview_Device_NewTab`),
+        tooltip: L(`#Sale_Debug_LivePreview_Device_NewTab_ttip`),
         data: `window`,
         newWindow: !0,
       },
@@ -8672,44 +8670,44 @@ function rm(e) {
           ? t.queryParams
           : [{ key: `preview`, value: `1` }, ...(t?.queryParams ?? [])],
         a = !(t?.newWindow ?? !1);
-      Qt.Get().ShowPreviewWindow(t?.url ?? r, n, a, t?.size, i);
+      en.Get().ShowPreviewWindow(t?.url ?? r, n, a, t?.size, i);
     },
-    c = Ht(),
+    c = Wt(),
     l = (e) => {
-      uo(
+      mo(
         (0, X.jsx)(oc, { rgOptions: o, onValueSelected: (e, t) => s(t.data) }),
         e,
         { bOverlapHorizontal: !0 },
       );
     };
   return (0, X.jsxs)(`div`, {
-    className: V(em, c && `qY967uCB9TY-`),
+    className: H(em, c && `qY967uCB9TY-`),
     children: [
-      (0, X.jsx)(M, {
-        className: V(tm),
+      (0, X.jsx)(N, {
+        className: H(tm),
         onClick: () => s(void 0),
-        children: F(`#Sale_Debug_LivePreview`),
+        children: L(`#Sale_Debug_LivePreview`),
       }),
-      (0, X.jsx)(M, {
-        className: V(nm),
+      (0, X.jsx)(N, {
+        className: H(nm),
         onClick: (e) => l(e),
-        children: (0, X.jsx)(zo, {}),
+        children: (0, X.jsx)(Ho, {}),
       }),
     ],
   });
 }
 function im(e) {
-  return (0, X.jsx)(ii, { location: 3, children: (0, X.jsx)(am, { ...e }) });
+  return (0, X.jsx)(ai, { location: 3, children: (0, X.jsx)(am, { ...e }) });
 }
-var am = l((e) => {
-    let { editModel: t } = e,
-      r = Wo(),
+var am = s((e) => {
+    let { editModel: n } = e,
+      r = Ko(),
       i = Fc(),
-      [a, o, s, c] = n(() => [
+      [a, o, s, c] = t(() => [
         ie(),
-        rt(),
-        !!t.GetEventModel().jsondata.sale_sub_menu,
-        t.GetEventType(),
+        at(),
+        !!n.GetEventModel().jsondata.sale_sub_menu,
+        n.GetEventType(),
       ]),
       l = c == 36,
       u = (t) => {
@@ -8724,19 +8722,19 @@ var am = l((e) => {
           bSectionIsVisible: i.m_mapVisibleSections.has(n),
         });
       },
-      f = t.GetEventModel(),
+      f = n.GetEventModel(),
       p = [];
-    d(p, F(`#Sale_PageConfigOptions`), `SalePageEdit_Config`);
-    let m = pa(t.GetClanSteamID(), !1);
+    d(p, L(`#Sale_PageConfigOptions`), `SalePageEdit_Config`);
+    let m = pa(n.GetClanSteamID(), !1);
     ((m || f.GetTaggedItems().length > 0) &&
       d(
         p,
-        F(`#Sale_TaggedItemsSection`, f.GetTaggedItems().length),
+        L(`#Sale_TaggedItemsSection`, f.GetTaggedItems().length),
         `SalePageEdit_TaggedItems`,
       ),
       d(
         p,
-        F(l ? `#Sale_Artwork_Sections_Page` : `#Sale_Artwork_Sections`),
+        L(l ? `#Sale_Artwork_Sections_Page` : `#Sale_Artwork_Sections`),
         `SalePageEdit_AllArtworkCtn`,
       ),
       (f.BHasTag(`contenthub`) || f.BUsesContentHubForItemSource()) &&
@@ -8744,14 +8742,14 @@ var am = l((e) => {
     let h = !1,
       g = 0;
     return (
-      f.GetSaleSections().forEach((e, n) => {
-        if (h && a && !ln(o, e)) g += 1;
+      f.GetSaleSections().forEach((e, t) => {
+        if (h && a && !se(o, e)) g += 1;
         else {
-          let i = (0, X.jsx)(Sr, {
+          let i = (0, X.jsx)(yr, {
               saleSection: e,
-              eventModel: t.GetEventModel(),
-              editLanguage: t.GetCurEditLanguage(),
-              index: n,
+              eventModel: n.GetEventModel(),
+              editLanguage: n.GetCurEditLanguage(),
+              index: t,
             }),
             a = { ...oe(e, f, r), color: e.label_color },
             o = Ti + e.unique_id;
@@ -8764,15 +8762,15 @@ var am = l((e) => {
           (0, X.jsxs)(`div`, {
             className: Zp,
             onClick: (e) => {
-              (Ce(void 0), e.stopPropagation());
+              (Ee(void 0), e.stopPropagation());
             },
             children: [
               (0, X.jsx)(`div`, {
                 className: Qp,
-                children: (0, X.jsx)(Js, {}),
+                children: (0, X.jsx)(Ks, {}),
               }),
-              F(`#Sale_TOC_ClearFilter`),
-              (0, X.jsx)(q, { tooltip: F(`#Sale_TOC_ClearFilter_ttip`, g) }),
+              L(`#Sale_TOC_ClearFilter`),
+              (0, X.jsx)(q, { tooltip: L(`#Sale_TOC_ClearFilter_ttip`, g) }),
             ],
           }),
           `DummyTargetNotReal`,
@@ -8788,7 +8786,7 @@ var am = l((e) => {
             eventType: e.editModel.GetEventType(),
             children: (0, X.jsx)(Iu, { editModel: e.editModel }),
           }),
-          strHeader: F(`#Sale_TOC`),
+          strHeader: L(`#Sale_TOC`),
           rows: p,
           onSelected: u,
           elBottomContent: (0, X.jsx)(om, { editModel: e.editModel }),
@@ -8797,41 +8795,47 @@ var am = l((e) => {
     );
   }),
   om = (e) => {
-    let { editModel: n } = e,
-      [r, i, a] = ls(),
-      o = t((e) => {
-        let t = { ...Tr, unique_id: n.GenerateSaleSectionUniqueID() },
-          r = n.GetEventModel().jsondata.sale_sections.slice(-1)[0];
+    let { editModel: t } = e,
+      [n, r, i] = ds(),
+      o = a((e) => {
+        let n = { ...ri, unique_id: t.GenerateSaleSectionUniqueID() },
+          r = t.GetEventModel().jsondata.sale_sections.slice(-1)[0];
         (r &&
-          ((t.label_color = r.label_color),
-          (t.background_gradient_bottom = r.background_gradient_bottom),
-          (t.background_gradient_top = r.background_gradient_top),
-          (t.background_gradient_angle = r.background_gradient_angle),
-          (t.border_color = r.border_color),
-          (t.border_width = r.border_width)),
-          dt.SetSaleSectionType(n.GetEventType(), t, e),
-          n.GetEventModel().jsondata.sale_sections.push(t),
-          n.SetDirty(x.jsondata_sales),
-          Se(nt(t), !0),
-          a());
+          ((n.label_color = r.label_color),
+          (n.background_gradient_bottom = r.background_gradient_bottom),
+          (n.background_gradient_top = r.background_gradient_top),
+          (n.background_gradient_angle = r.background_gradient_angle),
+          (n.border_color = r.border_color),
+          (n.border_width = r.border_width)),
+          pt.SetSaleSectionType(
+            t.GetEventType(),
+            n,
+            e,
+            t.BIsCreatorHomeSaleLanding(),
+          ),
+          t.GetEventModel().jsondata.sale_sections.push(n),
+          t.SetDirty(x.jsondata_sales),
+          Te(it(n), !0),
+          i());
       });
     return (0, X.jsxs)(X.Fragment, {
       children: [
         (0, X.jsx)(D, {
-          children: (0, X.jsx)(mo, {
-            active: r,
+          children: (0, X.jsx)(_o, {
+            active: n,
             children: (0, X.jsx)(sm, {
-              clanSteamID: n.GetClanSteamID(),
-              eventType: n.GetEventType(),
+              clanSteamID: t.GetClanSteamID(),
+              eventType: t.GetEventType(),
+              bCreatorHomeSaleLanding: t.BIsCreatorHomeSaleLanding(),
               fnSectionTypeChosen: o,
-              closeModal: a,
+              closeModal: i,
             }),
           }),
         }),
-        (0, X.jsx)(rs, {
-          onClick: i,
-          className: ds,
-          children: F(`#Sale_AddNewSection`),
+        (0, X.jsx)(os, {
+          onClick: r,
+          className: ps,
+          children: L(`#Sale_AddNewSection`),
         }),
       ],
     });
@@ -8840,69 +8844,70 @@ function sm(e) {
   let {
       clanSteamID: t,
       eventType: n,
-      fnSectionTypeChosen: r,
-      closeModal: i,
+      bCreatorHomeSaleLanding: r,
+      fnSectionTypeChosen: i,
+      closeModal: a,
     } = e,
-    [a, o] = Z.useState(`unselected_empty`),
-    s = le(t, n);
-  return (0, X.jsxs)(R, {
-    strTitle: F(`#Sale_AddNewSection_Title`),
-    strDescription: F(`#Sale_AddNewSection_Desc`),
-    onOK: () => r(a),
-    onCancel: i,
-    closeModal: i,
+    [o, s] = Z.useState(`unselected_empty`),
+    c = ue(t, n, r);
+  return (0, X.jsxs)(z, {
+    strTitle: L(`#Sale_AddNewSection_Title`),
+    strDescription: L(`#Sale_AddNewSection_Desc`),
+    onOK: () => i(o),
+    onCancel: a,
+    closeModal: a,
     children: [
-      (0, X.jsx)(Qe, {
-        rgSectionTypeInfos: s,
-        sectionType: a,
-        fnSetSectionType: (e) => o(e),
+      (0, X.jsx)(et, {
+        rgSectionTypeInfos: c,
+        sectionType: o,
+        fnSetSectionType: (e) => s(e),
       }),
-      (0, X.jsx)(`div`, { className: V(j, void 0) }),
+      (0, X.jsx)(`div`, { className: H(M, void 0) }),
     ],
   });
 }
 function cm(e) {
   let t = b.GetEditModel(),
-    [n, r, i] = ls(),
-    { bSoloMode: a, SetSoloMode: o } = Ne();
+    [n, r, i] = ds(),
+    { bSoloMode: a, SetSoloMode: o } = Ie();
   return (0, X.jsxs)(`div`, {
-    className: qe,
+    className: Ye,
     children: [
       (0, X.jsx)(`div`, {
         children: (0, X.jsx)(Ms, {
-          toolTipContent: F(`#Sale_Debug_LivePreview_ttip`),
+          toolTipContent: L(`#Sale_Debug_LivePreview_ttip`),
           children: (0, X.jsx)(rm, { editModel: t }),
         }),
       }),
       (0, X.jsx)(`div`, {
         children: (0, X.jsx)(Ms, {
-          toolTipContent: F(`#Sale_Debug_Tooltip`),
-          children: (0, X.jsx)(M, {
-            onClick: (e) => A((0, X.jsx)(Bp, {}), W(e)),
-            children: (0, X.jsx)(go, {}),
+          toolTipContent: L(`#Sale_Debug_Tooltip`),
+          children: (0, X.jsx)(N, {
+            onClick: (e) => j((0, X.jsx)(Bp, {}), G(e)),
+            children: (0, X.jsx)(bo, {}),
           }),
         }),
       }),
       (0, X.jsx)(`div`, {
         children: (0, X.jsx)(Ms, {
-          toolTipContent: F(`#Sale_GameExport_Desc`),
-          children: (0, X.jsx)(M, {
-            onClick: (e) => A((0, X.jsx)(Xp, {}), W(e)),
-            children: (0, X.jsx)($a, {}),
+          toolTipContent: L(`#Sale_GameExport_Desc`),
+          children: (0, X.jsx)(N, {
+            onClick: (e) => j((0, X.jsx)(Xp, {}), G(e)),
+            children: (0, X.jsx)(eo, {}),
           }),
         }),
       }),
       (0, X.jsxs)(`div`, {
         children: [
-          (0, X.jsx)(mo, {
+          (0, X.jsx)(_o, {
             active: n,
             children: (0, X.jsx)(lm, { editModel: t, closeModal: i }),
           }),
           (0, X.jsx)(Ms, {
-            toolTipContent: F(`#Sale_ReorderSections_ttip`),
-            children: (0, X.jsx)(M, {
+            toolTipContent: L(`#Sale_ReorderSections_ttip`),
+            children: (0, X.jsx)(N, {
               onClick: () => r(),
-              children: (0, X.jsx)(hs, {}),
+              children: (0, X.jsx)(_s, {}),
             }),
           }),
         ],
@@ -8910,19 +8915,19 @@ function cm(e) {
       (0, X.jsx)(`div`, {
         className: void 0,
         children: (0, X.jsx)(Ms, {
-          toolTipContent: F(`#Sale_Section_MinimizeAll_Tooltip`),
-          children: (0, X.jsx)(M, {
-            onClick: st,
-            children: (0, X.jsx)(Ks, {}),
+          toolTipContent: L(`#Sale_Section_MinimizeAll_Tooltip`),
+          children: (0, X.jsx)(N, {
+            onClick: lt,
+            children: (0, X.jsx)(Gs, {}),
           }),
         }),
       }),
       (0, X.jsx)(`div`, {
         className: void 0,
         children: (0, X.jsx)(Ms, {
-          toolTipContent: F(`#Sale_Section_SoloMode_ttip`),
-          children: (0, X.jsx)(B, {
-            label: F(`#Sale_Section_SoloMode`),
+          toolTipContent: L(`#Sale_Section_SoloMode_ttip`),
+          children: (0, X.jsx)(V, {
+            label: L(`#Sale_Section_SoloMode`),
             checked: a,
             onChange: (e) => o(e),
           }),
@@ -8932,47 +8937,47 @@ function cm(e) {
   });
 }
 function lm(e) {
-  let { editModel: t, closeModal: r } = e,
-    i = n(() => t.GetSaleSections()),
+  let { editModel: n, closeModal: r } = e,
+    i = t(() => n.GetSaleSections()),
     [a, o] = Z.useState(null);
   Z.useEffect(() => (o([...i]), () => o(null)), [i]);
-  let s = Wo();
-  return (0, X.jsx)(ii, {
+  let s = Ko();
+  return (0, X.jsx)(ai, {
     location: 4,
-    children: (0, X.jsx)(R, {
-      strTitle: F(`#Sale_ReorderSections`),
+    children: (0, X.jsx)(z, {
+      strTitle: L(`#Sale_ReorderSections`),
       onOK: () => {
-        ((t.GetEventModel().jsondata.sale_sections = a),
-          t.SetDirty(x.jsondata_sales),
+        ((n.GetEventModel().jsondata.sale_sections = a),
+          n.SetDirty(x.jsondata_sales),
           o(null));
       },
       onCancel: () => o(null),
       closeModal: r,
       children: a
         ? (0, X.jsx)(`div`, {
-            className: tt,
+            className: rt,
             children: (0, X.jsx)(`div`, {
-              className: xe,
-              children: (0, X.jsx)(St, {
+              className: we,
+              children: (0, X.jsx)(wt, {
                 items: a,
                 onMove: (e, t) => {
                   let n = [...a];
-                  (vo(n, e, t), o(n));
+                  (qo(n, e, t), o(n));
                 },
                 render: (e) => {
-                  let n = t.GetSaleSections().findIndex((t) => e === t),
+                  let t = n.GetSaleSections().findIndex((t) => e === t),
                     r = {
-                      ...oe(e, t.GetEventModel(), s),
+                      ...oe(e, n.GetEventModel(), s),
                       color: e.label_color,
                     };
                   return (0, X.jsx)(`div`, {
-                    className: Me,
+                    className: Fe,
                     style: r,
-                    children: (0, X.jsx)(Sr, {
+                    children: (0, X.jsx)(yr, {
                       saleSection: e,
-                      editLanguage: t.GetCurEditLanguage(),
-                      eventModel: t.GetEventModel(),
-                      index: n,
+                      editLanguage: n.GetCurEditLanguage(),
+                      eventModel: n.GetEventModel(),
+                      index: t,
                     }),
                   });
                 },
@@ -8980,7 +8985,7 @@ function lm(e) {
             }),
           })
         : (0, X.jsx)(C, {
-            string: F(`#Loading`),
+            string: L(`#Loading`),
             size: `medium`,
             position: `center`,
           }),
@@ -8988,30 +8993,30 @@ function lm(e) {
   });
 }
 var um = Z.lazy(() =>
-  Yo(
+  $o(
     () => import(`./chunk~9d9747f239.js`).then((e) => e.t),
     __vite__mapDeps([0, 1, 2, 3, 4, 5]),
     import.meta.url,
   ),
 );
 function dm(e) {
-  let { editModel: t } = e,
+  let { editModel: n } = e,
     r = (e) => {
-      t.GetEventModel().jsondata.sale_custom_css != e &&
-        ((t.GetEventModel().jsondata.sale_custom_css = e),
-        t.SetDirty(x.jsondata_sales));
+      n.GetEventModel().jsondata.sale_custom_css != e &&
+        ((n.GetEventModel().jsondata.sale_custom_css = e),
+        n.SetDirty(x.jsondata_sales));
     },
-    i = t.GetEventModel().jsondata,
-    [a, o, s] = n(() => [
+    i = n.GetEventModel().jsondata,
+    [a, o, s] = t(() => [
       i.sale_custom_css,
       i.sale_vanity_id_valve_approved_for_sale_subpath,
-      t.GetName(),
+      n.GetName(),
     ]),
     [c, l] = Z.useState(() => s + `_custom.css`);
   return (0, X.jsx)(X.Fragment, {
     children: o
       ? (0, X.jsxs)(`div`, {
-          className: bt,
+          className: St,
           children: [
             (0, X.jsx)(`p`, {
               children: `Add custom CSS which is only added to the store's sale page header. Please include nocache=1 in url when viewing your latest changes on the store. Avoid targeting the generated class names like 'broadcast_embeddable_Event_1A0NY' as the 1A0NY is programmatically generated and can be changed by the compiler with future props.`,
@@ -9021,7 +9026,7 @@ function dm(e) {
               children: ` If you're going to import custom fonts you need to declare each family separately or they won't import correctly. `,
             }),
             (0, X.jsxs)(`div`, {
-              className: Bt,
+              className: Ht,
               children: [
                 (0, X.jsx)(`code`, { children: `'//For Example'` }),
                 (0, X.jsx)(`br`, {}),
@@ -9038,7 +9043,7 @@ function dm(e) {
               children: `Additionally, when you declare a font-family in your custom CSS do not wrap the name of the family in quotation marks.`,
             }),
             (0, X.jsxs)(`div`, {
-              className: Bt,
+              className: Ht,
               children: [
                 (0, X.jsx)(`code`, { children: `'//For Example'` }),
                 (0, X.jsx)(`br`, {}),
@@ -9051,26 +9056,26 @@ function dm(e) {
               ],
             }),
             (0, X.jsxs)(`div`, {
-              className: Xt,
+              className: Qt,
               children: [
                 (0, X.jsx)(`input`, {
                   type: `file`,
                   onChange: (e) => {
-                    let n = e.target.files?.[0];
-                    if (n) {
+                    let t = e.target.files?.[0];
+                    if (t) {
                       l(e.target.files[0].name);
                       let r = new FileReader();
-                      ((r.onload = (n) => {
-                        let r = n.target.result.toString();
-                        ((t.GetEventModel().jsondata.sale_custom_css = r),
-                          t.SetDirty(x.jsondata_sales),
+                      ((r.onload = (t) => {
+                        let r = t.target.result.toString();
+                        ((n.GetEventModel().jsondata.sale_custom_css = r),
+                          n.SetDirty(x.jsondata_sales),
                           (e.target.value = ``));
                       }),
-                        r.readAsText(n));
+                        r.readAsText(t));
                     }
                   },
                 }),
-                (0, X.jsx)(M, {
+                (0, X.jsx)(N, {
                   onClick: () => {
                     let e = document.createElement(`a`),
                       t = new Blob([a], { type: `text/css` });
@@ -9084,7 +9089,7 @@ function dm(e) {
               ],
             }),
             (0, X.jsx)(`div`, {
-              className: vt,
+              className: bt,
               children: (0, X.jsx)(Z.Suspense, {
                 fallback: null,
                 children: (0, X.jsx)(um, {
@@ -9107,7 +9112,7 @@ function dm(e) {
           ],
         })
       : (0, X.jsx)(`div`, {
-          className: Ze,
+          className: $e,
           children: (0, X.jsx)(`p`, {
             children: `The custom CSS editor is disabled. The sale page needs to be setup to use store/sale. This is a Valve Only setting found in the General Configuration Section`,
           }),
@@ -9122,7 +9127,7 @@ function mm(e) {
   let t = Z.useContext(fm);
   return t ? Xc.createPortal(e.children, t) : null;
 }
-var hm = l((e) => {
+var hm = s((e) => {
     let t = b.GetEditModel(),
       n = t.GetCategoryAsType(),
       r = t.BPublished(),
@@ -9130,26 +9135,26 @@ var hm = l((e) => {
       a = t.BVisible(),
       o = n == 36;
     return (0, X.jsxs)(`div`, {
-      className: V(uc, r && (a || i) ? hc : gc),
+      className: H(uc, r && (a || i) ? hc : gc),
       children: [
         (0, X.jsxs)(`div`, {
-          className: Fo,
+          className: Ro,
           children: [
             (0, X.jsx)(ki, {
               eventModel: t.GetEventModel(),
               route: T.k_eCommunityAdminPage,
-              className: ec,
-              children: F(`#EventDisplay_EventsDashBtn`),
+              className: $s,
+              children: L(`#EventDisplay_EventsDashBtn`),
             }),
             (0, X.jsx)(`div`, {
-              className: Qs,
-              children: (0, X.jsx)(Oe, { editModel: t }),
+              className: Zs,
+              children: (0, X.jsx)(je, { editModel: t }),
             }),
           ],
         }),
         (0, X.jsx)(`div`, {
-          className: Ja,
-          children: (0, X.jsx)(Kt, { editModel: t }),
+          className: qa,
+          children: (0, X.jsx)(Jt, { editModel: t }),
         }),
         (0, X.jsxs)(`div`, {
           className: Ts,
@@ -9159,7 +9164,7 @@ var hm = l((e) => {
                 eventModel: t.GetEventModel(),
                 route: T.k_eCommunityPreview,
                 className: `ugkEbNZ8MZc-`,
-                children: F(
+                children: L(
                   n == 28
                     ? `#EventEditor_Preview_News`
                     : `#EventEditor_Preview`,
@@ -9170,7 +9175,7 @@ var hm = l((e) => {
                 eventModel: t.GetEventModel(),
                 route: T.k_eCommunityPreviewSale,
                 className: `ugkEbNZ8MZc-`,
-                children: F(
+                children: L(
                   o
                     ? `#EventEditor_PreviewSale_Page`
                     : `#EventEditor_PreviewSale`,
@@ -9178,7 +9183,7 @@ var hm = l((e) => {
               }),
             t.BHasSaleEnabled() &&
               (0, X.jsx)(Ms, {
-                toolTipContent: F(`#Sale_Debug_LivePreview_ttip`),
+                toolTipContent: L(`#Sale_Debug_LivePreview_ttip`),
                 children: (0, X.jsx)(rm, { editModel: t }),
               }),
           ],
@@ -9186,7 +9191,7 @@ var hm = l((e) => {
       ],
     });
   }),
-  gm = l((e) => {
+  gm = s((e) => {
     let { setAdditionalContentDiv: t } = e,
       n = b.GetEditModel(),
       r = n.GetEventModel(),
@@ -9194,7 +9199,7 @@ var hm = l((e) => {
       { creatorHome: a } = di(n.GetClanAccountID()),
       o = i && a?.GetLinkedEventGID() == r.GID,
       s =
-        (n.GetVisibilityState() == wr.k_EEventStateVisible || n.BUnlisted()) &&
+        (n.GetVisibilityState() == Rr.k_EEventStateVisible || n.BUnlisted()) &&
         (!i || o);
     return (0, X.jsxs)(`div`, {
       className: fc,
@@ -9205,7 +9210,7 @@ var hm = l((e) => {
             eventModel: r,
             route: T.k_eCommunityPreview,
             className: `ugkEbNZ8MZc-`,
-            children: F(`#EventEditor_Preview`),
+            children: L(`#EventEditor_Preview`),
           }),
         s &&
           (0, X.jsxs)(Z.Fragment, {
@@ -9214,7 +9219,7 @@ var hm = l((e) => {
                 className: `ugkEbNZ8MZc-`,
                 eventModel: r,
                 route: T.k_eStoreView,
-                children: F(
+                children: L(
                   i
                     ? `#EventEditor_ViewLive_CreatorHome`
                     : `#EventEditor_ViewLive`,
@@ -9251,7 +9256,7 @@ function wm(e) {
               e.type === `qqlink`,
           )
           .map((e) => ({
-            label: F(`#StoreAdmin_SocialMedia_Type_${e.type}`),
+            label: L(`#StoreAdmin_SocialMedia_Type_${e.type}`),
             data: e.type,
           }))
           .sort((e, t) => (e.label < t.label ? -1 : 1)),
@@ -9263,7 +9268,7 @@ function wm(e) {
     },
     s = (e, r) => {
       let i = t.slice();
-      (vo(i, e, r), n(i));
+      (qo(i, e, r), n(i));
     },
     c = (e, r) => {
       let i = t.map((t, n) => (n === e ? { ...t, link: r } : t));
@@ -9278,7 +9283,7 @@ function wm(e) {
           (r.push({ type: e, link: `` }), n(r));
         },
       }),
-      (0, X.jsx)(St, {
+      (0, X.jsx)(wt, {
         items: t,
         onDelete: o,
         onMove: s,
@@ -9300,8 +9305,8 @@ function Tm(e) {
   let { options: t, onAddLink: n } = e;
   return (0, X.jsx)(`div`, {
     className: Cm,
-    children: (0, X.jsx)(So, {
-      strDefaultLabel: F(`#StoreAdmin_SocialMedia_Add`),
+    children: (0, X.jsx)(To, {
+      strDefaultLabel: L(`#StoreAdmin_SocialMedia_Add`),
       controlled: !0,
       rgOptions: t,
       onChange: (e) => {
@@ -9319,11 +9324,11 @@ function Em(e, t) {
     t.prefix
       ? ((r =
           e.type === `mastodon`
-            ? F(
+            ? L(
                 `#StoreAdmin_SocialMedia_ValidationMastodon`,
                 t.prefix.join(`, `),
               )
-            : F(
+            : L(
                 `#StoreAdmin_SocialMedia_ValidationPrefix`,
                 t.prefix.join(`, `),
               )),
@@ -9333,13 +9338,13 @@ function Em(e, t) {
             e.link.startsWith(t) && (n = !0);
           })))
       : t.number
-        ? ((r = F(`#StoreAdmin_SocialMedia_ValidationNumber`)),
+        ? ((r = L(`#StoreAdmin_SocialMedia_ValidationNumber`)),
           e.link && (n = /^\d+$/.test(e.link)))
         : t.text
-          ? (r = F(`#StoreAdmin_SocialMedia_ValidationText`))
+          ? (r = L(`#StoreAdmin_SocialMedia_ValidationText`))
           : t.regex &&
             e.type === `tumblr` &&
-            (r = F(`#StoreAdmin_SocialMedia_ValidationTumblr`)),
+            (r = L(`#StoreAdmin_SocialMedia_ValidationTumblr`)),
     { bValid: n, strTooltip: r }
   );
 }
@@ -9347,19 +9352,19 @@ function Dm(e) {
   let { item: t, onUpdateLink: n, validationData: r } = e,
     i;
   i = r.number
-    ? F(`#StoreAdmin_SocialMedia_EnterNumber`)
+    ? L(`#StoreAdmin_SocialMedia_EnterNumber`)
     : r.text
-      ? F(`#StoreAdmin_SocialMedia_EnterName`)
-      : F(`#StoreAdmin_SocialMedia_EnterLink`);
+      ? L(`#StoreAdmin_SocialMedia_EnterName`)
+      : L(`#StoreAdmin_SocialMedia_EnterLink`);
   let { bValid: a, strTooltip: o } = Em(t, r);
   return (0, X.jsxs)(`div`, {
     className: bm,
     children: [
       (0, X.jsx)(`div`, {
         className: xm,
-        children: F(`#StoreAdmin_SocialMedia_Type_${t.type}`),
+        children: L(`#StoreAdmin_SocialMedia_Type_${t.type}`),
       }),
-      (0, X.jsx)(ho, {
+      (0, X.jsx)(vo, {
         className: Sm,
         type: `text`,
         value: t.link,
@@ -9367,7 +9372,7 @@ function Dm(e) {
         onChange: (e) => n(e.target.value),
       }),
       o &&
-        (0, X.jsx)(H, {
+        (0, X.jsx)(U, {
           className: `vIGgULQ6INU-`,
           toolTipContent: o,
           children: `(?)`,
@@ -9377,10 +9382,10 @@ function Dm(e) {
   });
 }
 function Om() {
-  let e = i({
+  let e = p({
     queryKey: [`useSocialMediaSupports`],
     queryFn: async () => {
-      let e = `${U.COMMUNITY_BASE_URL}sale/ajaxgetsocialmediaeditsettings`,
+      let e = `${W.COMMUNITY_BASE_URL}sale/ajaxgetsocialmediaeditsettings`,
         t = { origin: self.origin },
         n = await Q.default.get(e, { params: t });
       return n?.status == 200 && n.data?.success == 1
@@ -9391,27 +9396,27 @@ function Om() {
   return e.isLoading ? null : e.data;
 }
 function km(e) {
-  let { editModel: t } = e;
-  return n(() => t.GetEventType()) == 36
-    ? (0, X.jsx)(jm, { editModel: t })
-    : (0, X.jsx)(Am, { editModel: t });
+  let { editModel: n } = e;
+  return t(() => n.GetEventType()) == 36
+    ? (0, X.jsx)(jm, { editModel: n })
+    : (0, X.jsx)(Am, { editModel: n });
 }
 function Am(e) {
-  let { editModel: t } = e,
-    r = t.GetCurEditLanguage(),
-    [i, a, o, s] = n(() => [
-      t.GetName(r) || ``,
-      t.GetSummary(r) || ``,
-      t.GetDescription(r) || ``,
-      t.GetImageURL(`capsule`, r) || null,
+  let { editModel: n } = e,
+    r = n.GetCurEditLanguage(),
+    [i, a, o, s] = t(() => [
+      n.GetName(r) || ``,
+      n.GetSummary(r) || ``,
+      n.GetDescription(r) || ``,
+      n.GetImageURL(`capsule`, r) || null,
     ]),
-    c = a || ri.GenerateSummaryFromText(o);
+    c = a || Kr.GenerateSummaryFromText(o);
   return (0, X.jsx)(Mm, {
-    editModel: t,
+    editModel: n,
     title: i,
-    titleTip: F(`#Sale_DefaultSocialModule_DefaultTitle`),
+    titleTip: L(`#Sale_DefaultSocialModule_DefaultTitle`),
     summary: c,
-    summaryTip: F(`#Sale_DefaultSocialModule_DefaultDesc`),
+    summaryTip: L(`#Sale_DefaultSocialModule_DefaultDesc`),
     imageUrl: s,
     socialMediaLinksEditor: !0,
   });
@@ -9422,16 +9427,16 @@ function jm(e) {
   return (0, X.jsx)(Mm, {
     editModel: t,
     title: r.curator_title,
-    titleTip: F(`#Sale_DefaultSocialModule_DefaultTitle_CreatorHome`),
+    titleTip: L(`#Sale_DefaultSocialModule_DefaultTitle_CreatorHome`),
     summary: r.curator_description,
-    summaryTip: F(`#Sale_DefaultSocialModule_DefaultDesc_CreatorHome`),
+    summaryTip: L(`#Sale_DefaultSocialModule_DefaultDesc_CreatorHome`),
     imageUrl: r.avatar_full_url,
     smallImage: !0,
   });
 }
 function Mm(e) {
   let {
-      editModel: t,
+      editModel: n,
       title: r,
       titleTip: i,
       summary: a,
@@ -9440,26 +9445,26 @@ function Mm(e) {
       socialMediaLinksEditor: c,
       smallImage: l,
     } = e,
-    u = t.GetEventModel(),
-    [d, f] = n(() => [
+    u = n.GetEventModel(),
+    [d, f] = t(() => [
       u.GetSaleSectionsByType(`social_share`) || [],
       u.jsondata.sale_default_social_media_disabled,
     ]),
     p = (e) => {
       ((u.jsondata.sale_default_social_media_disabled = !e),
-        t.SetDirty(x.jsondata_sales));
+        n.SetDirty(x.jsondata_sales));
     },
     m = d.length > 0,
     h = !(f || m);
   return (0, X.jsxs)(`div`, {
     children: [
-      (0, X.jsx)(`p`, { children: F(`#Sale_DefaultSocialModule_Description`) }),
+      (0, X.jsx)(`p`, { children: L(`#Sale_DefaultSocialModule_Description`) }),
       (0, X.jsx)(E, {
-        clanSteamID: t.GetClanSteamID(),
+        clanSteamID: n.GetClanSteamID(),
         requireAdmin: !0,
         children: (0, X.jsx)(`p`, {
           className: _m,
-          children: F(
+          children: L(
             m
               ? `#Sale_DefaultSocialModule_DisabledByOverride`
               : `#Sale_DefaultSocialModule_Override`,
@@ -9471,7 +9476,7 @@ function Mm(e) {
           className: `QMPAqEXFVPY-`,
           children: [
             (0, X.jsx)(`img`, {
-              className: V(`Cng3So-Ip-0-`, l && `TwBlEbBe-CE-`),
+              className: H(`Cng3So-Ip-0-`, l && `TwBlEbBe-CE-`),
               src: s,
             }),
             (0, X.jsxs)(`div`, {
@@ -9499,11 +9504,11 @@ function Mm(e) {
         }),
       (0, X.jsx)(Y, {
         onChange: p,
-        label: F(`#Sale_DefaultSocialModule_Toggle`),
+        label: L(`#Sale_DefaultSocialModule_Toggle`),
         checked: h,
         disabled: m,
       }),
-      !c && (0, X.jsx)(Nm, { editModel: t }),
+      !c && (0, X.jsx)(Nm, { editModel: n }),
     ],
   });
 }
@@ -9514,25 +9519,25 @@ function Nm(e) {
     );
   return (0, X.jsxs)(X.Fragment, {
     children: [
-      (0, X.jsx)(`p`, { children: F(`#Sale_DefaultSocialModule_LinkDesc`) }),
+      (0, X.jsx)(`p`, { children: L(`#Sale_DefaultSocialModule_LinkDesc`) }),
       n
         ? (0, X.jsx)(Pm, { editModel: t })
         : (0, X.jsx)(Y, {
             onChange: () => r(!0),
-            label: F(`#Sale_DefaultSocialModule_EnableSocialMediaLink`),
+            label: L(`#Sale_DefaultSocialModule_EnableSocialMediaLink`),
             checked: n,
           }),
     ],
   });
 }
 function Pm(e) {
-  let { editModel: t } = e,
+  let { editModel: n } = e,
     r = Om();
   (0, Z.useEffect)(() => {
-    let e = t.GetEventModel().jsondata;
+    let e = n.GetEventModel().jsondata;
     e.sale_social_media_items ||= [];
-  }, [t]);
-  let i = n(() => t.GetEventModel().jsondata.sale_social_media_items || []),
+  }, [n]);
+  let i = t(() => n.GetEventModel().jsondata.sale_social_media_items || []),
     [a, o] = (0, Z.useState)(() => i);
   return r
     ? r.success == 1
@@ -9543,17 +9548,17 @@ function Pm(e) {
               rgSupportedSocialMediaTypes: r.rgSupportedSocialMediaTypes,
               rgSocialMediaItems: a,
               fnSetItems: (e) => {
-                let n = r.rgValidationData;
-                ((t.GetEventModel().jsondata.sale_social_media_items = e
+                let t = r.rgValidationData;
+                ((n.GetEventModel().jsondata.sale_social_media_items = e
                   .filter((e) => !!e.link)
-                  .filter((e) => Em(e, n[e.type]).bValid)),
-                  t.SetDirty(x.jsondata_sales),
+                  .filter((e) => Em(e, t[e.type]).bValid)),
+                  n.SetDirty(x.jsondata_sales),
                   o(e));
               },
             }),
             i.length == 0 &&
               (0, X.jsx)(`div`, {
-                children: F(`#Sale_DefaultSocialModule_NoLinks`),
+                children: L(`#Sale_DefaultSocialModule_NoLinks`),
               }),
           ],
         })
@@ -9561,10 +9566,10 @@ function Pm(e) {
           className: vm,
           children: (0, X.jsx)(`div`, {
             className: ym,
-            children: F(`#GrantAwardError_Busy`),
+            children: L(`#GrantAwardError_Busy`),
           }),
         })
-    : (0, X.jsx)(C, { string: F(`#Loading`), position: `center` });
+    : (0, X.jsx)(C, { string: L(`#Loading`), position: `center` });
 }
 var Fm = `CKuXw36x-Lo-`,
   Im = `FYod3Y12L8w-`,
@@ -9586,7 +9591,7 @@ var Fm = `CKuXw36x-Lo-`,
       );
     }
     constructor() {
-      a(this);
+      o(this);
     }
     IsLoaded() {
       return this.m_bIsLoadComplete;
@@ -9607,13 +9612,13 @@ var Fm = `CKuXw36x-Lo-`,
       return this.GetNewsCuratorForAccount(e) !== void 0;
     }
     async Init() {
-      _o.GetLanguageListForRealms([U.EREALM]).forEach((e) =>
+      xo.GetLanguageListForRealms([W.EREALM]).forEach((e) =>
         this.m_mapLangToNewsCurators.set(e, []),
       );
-      let e = U.STORE_BASE_URL + `events/ajaxgetnewscurators`,
+      let e = W.STORE_BASE_URL + `events/ajaxgetnewscurators`,
         t = { origin: self.origin },
         n = await Q.default.get(e, { params: t });
-      _(() => {
+      u(() => {
         (n.data && n.data.success && this.HandleCuratorResponse(n.data),
           (this.m_bIsLoadComplete = !0));
       });
@@ -9631,11 +9636,11 @@ var Fm = `CKuXw36x-Lo-`,
         }
     }
   };
-(O([o], zm.prototype, `m_mapNewsCurators`, void 0),
-  O([o], zm.prototype, `m_bIsLoadComplete`, void 0),
-  O([o], zm.prototype, `m_mapLangToNewsCurators`, void 0),
-  O([s], zm.prototype, `allNewsCurators`, null),
-  O([t], zm.prototype, `HandleCuratorResponse`, null));
+(O([_], zm.prototype, `m_mapNewsCurators`, void 0),
+  O([_], zm.prototype, `m_bIsLoadComplete`, void 0),
+  O([_], zm.prototype, `m_mapLangToNewsCurators`, void 0),
+  O([r], zm.prototype, `allNewsCurators`, null),
+  O([a], zm.prototype, `HandleCuratorResponse`, null));
 var Bm = `_4gJW-1D-qoo-`,
   Vm = `g-Xc-fP6jvg-`,
   Hm = `_1Wx2O8pIAbo-`,
@@ -9698,10 +9703,10 @@ var Km = 300,
           if (
             (this.props.fnFilterSuggestion &&
               !this.props.fnFilterSuggestion(i)) ||
-            Yr.Get().BIsIgnoringCurator(t.clanAccountID)
+            qr.Get().BIsIgnoringCurator(t.clanAccountID)
           )
             continue;
-          let e = Yr.Get().BIsFollowingCurator(t.clanAccountID),
+          let e = qr.Get().BIsFollowingCurator(t.clanAccountID),
             r = (0, X.jsx)(
               Jm,
               {
@@ -9732,17 +9737,17 @@ var Km = 300,
         this.props.rgCorporaToSearch.indexOf(`dlc`) >= 0 &&
           (n.push(`dlc`), n.push(`music`)));
       let r = {
-          cc: U.COUNTRY,
-          l: U.LANGUAGE,
-          realm: qa.k_ESteamRealmGlobal,
+          cc: W.COUNTRY,
+          l: W.LANGUAGE,
+          realm: Co.k_ESteamRealmGlobal,
           origin: self.origin,
           f: `jsonfull`,
           term: e.replace(` `, `+`),
           require_type: n.join(`,`),
-          excluded_tags: Yr.Get().GetExcludedTagsSortedByID(),
-          excluded_content_descriptors: Yr.Get().ExcludedContentDescriptor,
+          excluded_tags: qr.Get().GetExcludedTagsSortedByID(),
+          excluded_content_descriptors: qr.Get().ExcludedContentDescriptor,
         },
-        i = `${U.STORE_BASE_URL}search/suggest`,
+        i = `${W.STORE_BASE_URL}search/suggest`,
         a = await Q.default.get(i, { params: r, withCredentials: !0 });
       if (t < (this.m_mapHighestReceivedRequestIDFromBackEnd.get(`apps`) ?? 0))
         return;
@@ -9817,7 +9822,7 @@ var Km = 300,
         d =
           u &&
           c &&
-          F(
+          L(
             n.indexOf(`dlc`) >= 0
               ? `#EventCalendar_SearchResultsHeader_GameAndDLCSection`
               : `#EventCalendar_SearchResultsHeader_GameSection`,
@@ -9831,7 +9836,7 @@ var Km = 300,
       return (0, X.jsxs)(`div`, {
         className: Bm,
         children: [
-          (0, X.jsx)(L, {
+          (0, X.jsx)(R, {
             type: `text`,
             label: e,
             onChange: this.UpdateSuggestions,
@@ -9840,7 +9845,7 @@ var Km = 300,
           }),
           s &&
             (0, X.jsxs)(`div`, {
-              className: V(`JjeIVeB00KI-`, r),
+              className: H(`JjeIVeB00KI-`, r),
               children: [
                 c &&
                   (0, X.jsxs)(
@@ -9865,7 +9870,7 @@ var Km = 300,
                         u &&
                           (0, X.jsx)(`div`, {
                             className: `KIFc7JoTW0c-`,
-                            children: F(
+                            children: L(
                               `#EventCalendar_SearchResultsHeader_CuratorSection`,
                             ),
                           }),
@@ -9879,7 +9884,7 @@ var Km = 300,
                     `div`,
                     {
                       className: `jciUsTxtI2I-`,
-                      children: F(`#EventCalendar_GameSearch_NoneFound`),
+                      children: L(`#EventCalendar_GameSearch_NoneFound`),
                     },
                     `empty-results`,
                   ),
@@ -9890,7 +9895,7 @@ var Km = 300,
       });
     }
   };
-O([I], qm.prototype, `UpdateSuggestions`, null);
+O([A], qm.prototype, `UpdateSuggestions`, null);
 var Jm = (e) =>
   (0, X.jsxs)(
     `div`,
@@ -9906,16 +9911,16 @@ var Jm = (e) =>
         e.bShowFollowingLabel &&
           (0, X.jsx)(`div`, {
             className: `uKt-HtVvtDo-`,
-            children: F(`#EventCalendar_FollowingCurator`),
+            children: L(`#EventCalendar_FollowingCurator`),
           }),
       ],
     },
     `suggestion-${e.suggestion.id}`,
   );
 function Ym(e) {
-  let { editModel: t } = e,
-    r = t.GetEventModel(),
-    i = n(() => r.jsondata.associated_appid || 0),
+  let { editModel: n } = e,
+    r = n.GetEventModel(),
+    i = t(() => r.jsondata.associated_appid || 0),
     [a, o] = (0, Z.useState)(!!i);
   return r.appid
     ? null
@@ -9923,39 +9928,39 @@ function Ym(e) {
       ? (0, X.jsxs)(X.Fragment, {
           children: [
             (0, X.jsxs)(`div`, {
-              className: no,
+              className: io,
               children: [
                 (0, X.jsx)(`span`, {
-                  className: P,
-                  children: F(`#EventEditor_Associated_App`),
+                  className: I,
+                  children: L(`#EventEditor_Associated_App`),
                 }),
                 (0, X.jsx)(q, {
-                  tooltip: F(`#EventEditor_Associated_App_ttip`),
-                  className: Po,
+                  tooltip: L(`#EventEditor_Associated_App_ttip`),
+                  className: Lo,
                 }),
               ],
             }),
             (0, X.jsx)(`div`, {
-              className: Hs,
+              className: Bs,
               children: (0, X.jsx)(`input`, {
                 type: `number`,
-                className: V(He, qt),
+                className: H(We, Yt),
                 value: i,
                 onChange: (e) => {
-                  let n = Number.parseInt(e.currentTarget.value);
-                  n !== r.jsondata.associated_appid &&
-                    ((r.jsondata.associated_appid = n || void 0),
-                    t.SetDirty(x.description));
+                  let t = Number.parseInt(e.currentTarget.value);
+                  t !== r.jsondata.associated_appid &&
+                    ((r.jsondata.associated_appid = t || void 0),
+                    n.SetDirty(x.description));
                 },
               }),
             }),
           ],
         })
-      : (0, X.jsx)(B, {
+      : (0, X.jsx)(V, {
           checked: a,
           onChange: o,
-          label: F(`#EventEditor_Associated_App_Question`),
-          tooltip: F(`#EventEditor_Associated_App_ttip`),
+          label: L(`#EventEditor_Associated_App_Question`),
+          tooltip: L(`#EventEditor_Associated_App_ttip`),
         });
 }
 var Xm = `Lk-UDnVSqiY-`;
@@ -9969,31 +9974,31 @@ function Qm(e) {
   return (0, X.jsxs)(`div`, {
     className: Xm,
     children: [
-      (0, X.jsx)(`p`, { children: F(`#PartnerEvent_MM_DescriptionTip1`) }),
+      (0, X.jsx)(`p`, { children: L(`#PartnerEvent_MM_DescriptionTip1`) }),
       (0, X.jsxs)(`ul`, {
         children: [
-          (0, X.jsx)(`li`, { children: F(`#PartnerEvent_MM_DescriptionTip2`) }),
-          (0, X.jsx)(`li`, { children: F(`#PartnerEvent_MM_DescriptionTip3`) }),
-          (0, X.jsx)(`li`, { children: F(`#PartnerEvent_MM_DescriptionTip4`) }),
+          (0, X.jsx)(`li`, { children: L(`#PartnerEvent_MM_DescriptionTip2`) }),
+          (0, X.jsx)(`li`, { children: L(`#PartnerEvent_MM_DescriptionTip3`) }),
+          (0, X.jsx)(`li`, { children: L(`#PartnerEvent_MM_DescriptionTip4`) }),
         ],
       }),
-      (0, X.jsx)(`p`, { children: F(`#PartnerEvent_MM_DescriptionTip5`) }),
+      (0, X.jsx)(`p`, { children: L(`#PartnerEvent_MM_DescriptionTip5`) }),
       (0, X.jsx)(`p`, {
         children: (0, X.jsx)(`a`, {
-          href: `${Vs.PARTNER_BASE_URL}doc/store/assets/promos#popup_update`,
-          children: F(`#PartnerEvent_MM_LearnMore`),
+          href: `${Ys.PARTNER_BASE_URL}doc/store/assets/promos#popup_update`,
+          children: L(`#PartnerEvent_MM_LearnMore`),
         }),
       }),
     ],
   });
 }
 function $m(e) {
-  let t = Z.useRef(void 0),
+  let n = Z.useRef(void 0),
     { editModel: r, bCanManuallyTagAssociatedApps: i } = e,
-    a = Z.useCallback((e, n) => {
-      t.current && t.current(e, n);
+    a = Z.useCallback((e, t) => {
+      n.current && n.current(e, t);
     }, []),
-    o = n(() => r.BHasTag(`vo_marketing_message`));
+    o = t(() => r.BHasTag(`vo_marketing_message`));
   return (0, X.jsxs)(X.Fragment, {
     children: [
       (0, X.jsx)(eh, { editModel: r }),
@@ -10005,9 +10010,9 @@ function $m(e) {
       (0, X.jsx)(Ym, { editModel: r }),
       o && (0, X.jsx)(Qm, {}),
       (0, X.jsxs)(`div`, {
-        className: us,
+        className: fs,
         children: [
-          (0, X.jsx)(sh, { editModel: r, refOnInsertImage: t }),
+          (0, X.jsx)(sh, { editModel: r, refOnInsertImage: n }),
           (0, X.jsx)(lh, { editModel: r, fnInsertImage: a }),
         ],
       }),
@@ -10020,15 +10025,15 @@ function eh(e) {
     r = n.isSuccess && !!n.data.crowdin_project_id;
   return (0, X.jsx)(`div`, {
     children: (0, X.jsx)(`div`, {
-      className: j,
+      className: M,
       children: (0, X.jsxs)(`div`, {
         className: te,
         children: [
-          F(`#EventEditor_LangaugeDesc`),
+          L(`#EventEditor_LangaugeDesc`),
           (0, X.jsxs)(`div`, {
-            className: V(z, Nt),
+            className: H(B, Ft),
             children: [
-              (0, X.jsx)(Kt, { editModel: t }),
+              (0, X.jsx)(Jt, { editModel: t }),
               (0, X.jsx)(Fu, { editModel: t }),
             ],
           }),
@@ -10039,53 +10044,53 @@ function eh(e) {
   });
 }
 function th(e) {
-  let { editModel: t } = e,
-    [r, i] = n(() => [
-      t.GetName(t.GetCurEditLanguage()) || ``,
-      t.GetEventType(),
+  let { editModel: n } = e,
+    [r, i] = t(() => [
+      n.GetName(n.GetCurEditLanguage()) || ``,
+      n.GetEventType(),
     ]),
     a = r.length >= 80,
-    o = n(() => t.BHasTag(`vo_marketing_message`)),
-    s = F(`#EventEditor_EventTitle`),
-    c = F(`#EventEditor_Title_General_ttip`);
+    o = t(() => n.BHasTag(`vo_marketing_message`)),
+    s = L(`#EventEditor_EventTitle`),
+    c = L(`#EventEditor_Title_General_ttip`);
   return (
     i == 28
-      ? (s = F(`#EventEditor_AnnouncementTitle`))
+      ? (s = L(`#EventEditor_AnnouncementTitle`))
       : i == 36 &&
-        ((s = F(`#EventEditor_CreatorHomeTitle`)),
-        (c = F(`#EventEditor_Title_CreatorHome_ttip`))),
+        ((s = L(`#EventEditor_CreatorHomeTitle`)),
+        (c = L(`#EventEditor_Title_CreatorHome_ttip`))),
     (0, X.jsxs)(X.Fragment, {
       children: [
         o && (0, X.jsx)(Zm, {}),
         (0, X.jsxs)(`div`, {
-          className: P,
+          className: I,
           children: [
             s,
             !!a &&
               (0, X.jsx)(`span`, {
                 className: `V-kPLnIlom8-`,
-                children: F(
+                children: L(
                   `#EventEditor_EventTitle_Max_Characters_Reached`,
                   80,
                 ),
               }),
-            (0, X.jsx)(q, { tooltip: c, className: Po }),
+            (0, X.jsx)(q, { tooltip: c, className: Lo }),
             (0, X.jsx)(`span`, {
-              className: V(pt, a ? jt : ``),
-              children: F(`#EventEditor_Input_Characters_Left`, 80 - r.length),
+              className: H(ht, a ? Nt : ``),
+              children: L(`#EventEditor_Input_Characters_Left`, 80 - r.length),
             }),
           ],
         }),
         (0, X.jsx)(`div`, {
-          className: Hs,
+          className: Bs,
           children: (0, X.jsx)(`input`, {
             type: `text`,
-            className: V({ [He]: !0, [gn]: !0, [$e]: a }),
+            className: H({ [We]: !0, [gn]: !0, [tt]: a }),
             value: r,
-            placeholder: F(`#EventEditor_Name_Placeholder`),
+            placeholder: L(`#EventEditor_Name_Placeholder`),
             onFocus: (e) => e?.target?.select(),
             onChange: (e) =>
-              t.SetName(t.GetCurEditLanguage(), e?.currentTarget?.value || ``),
+              n.SetName(n.GetCurEditLanguage(), e?.currentTarget?.value || ``),
             maxLength: 80,
           }),
         }),
@@ -10094,21 +10099,21 @@ function th(e) {
   );
 }
 function nh(e) {
-  let { editModel: t } = e,
-    r = n(() => t.GetSubTitle(t.GetCurEditLanguage()) || ``),
+  let { editModel: n } = e,
+    r = t(() => n.GetSubTitle(n.GetCurEditLanguage()) || ``),
     i = r.length >= 120;
   return (0, X.jsxs)(X.Fragment, {
     children: [
       (0, X.jsxs)(`div`, {
-        className: no,
+        className: io,
         children: [
           (0, X.jsx)(`span`, {
-            className: P,
-            children: F(`#EventEditor_Event_SubTitle`),
+            className: I,
+            children: L(`#EventEditor_Event_SubTitle`),
           }),
           (0, X.jsx)(`span`, {
-            className: fo,
-            children: F(
+            className: ho,
+            children: L(
               i
                 ? `#EventEditor_Event_SubTitle_Details_Reached`
                 : `#EventEditor_Event_SubTitle_Details`,
@@ -10116,26 +10121,26 @@ function nh(e) {
             ),
           }),
           (0, X.jsx)(q, {
-            tooltip: F(`#EventEditor_SubTitle_General_ttip`, 120),
-            className: Po,
+            tooltip: L(`#EventEditor_SubTitle_General_ttip`, 120),
+            className: Lo,
           }),
           (0, X.jsx)(`span`, {
-            className: V(pt, i ? jt : ``),
-            children: F(`#EventEditor_Input_Characters_Left`, 120 - r.length),
+            className: H(ht, i ? Nt : ``),
+            children: L(`#EventEditor_Input_Characters_Left`, 120 - r.length),
           }),
         ],
       }),
       (0, X.jsx)(`div`, {
-        className: Hs,
+        className: Bs,
         children: (0, X.jsx)(`input`, {
           type: `text`,
-          className: V(He, qt, i ? $e : ``),
+          className: H(We, Yt, i ? tt : ``),
           value: r,
-          placeholder: F(`#EventEditor_Name_SubTitle_Placeholder`),
+          placeholder: L(`#EventEditor_Name_SubTitle_Placeholder`),
           onFocus: (e) => e?.target?.select(),
           onChange: (e) =>
-            t.SetSubTitle(
-              t.GetCurEditLanguage(),
+            n.SetSubTitle(
+              n.GetCurEditLanguage(),
               e?.currentTarget?.value || ``,
             ),
           maxLength: 120,
@@ -10145,34 +10150,34 @@ function nh(e) {
   });
 }
 function rh(e) {
-  let { editModel: t } = e,
-    [r, i] = n(() => [
-      t.GetSummary(t.GetCurEditLanguage()) || ``,
-      t.GetDescription(t.GetCurEditLanguage()) || ``,
+  let { editModel: n } = e,
+    [r, i] = t(() => [
+      n.GetSummary(n.GetCurEditLanguage()) || ``,
+      n.GetDescription(n.GetCurEditLanguage()) || ``,
     ]),
     a = ``;
   r.trim().length == 0 &&
     (a =
       i.length == 0
-        ? F(`#EventEditor_Summary_Placeholder`, 180)
-        : F(`#EventEditor_Summary_Autogenerated`) +
-          ri.GenerateSummaryFromText(i));
+        ? L(`#EventEditor_Summary_Placeholder`, 180)
+        : L(`#EventEditor_Summary_Autogenerated`) +
+          Kr.GenerateSummaryFromText(i));
   let o = r.length >= 180;
   return (0, X.jsxs)(`div`, {
     children: [
       (0, X.jsxs)(`div`, {
-        className: ue,
+        className: de,
         children: [
           (0, X.jsxs)(`div`, {
-            className: no,
+            className: io,
             children: [
               (0, X.jsx)(`span`, {
-                className: P,
-                children: F(`#EventEditor_Summary_Title`),
+                className: I,
+                children: L(`#EventEditor_Summary_Title`),
               }),
               (0, X.jsx)(`span`, {
-                className: fo,
-                children: F(
+                className: ho,
+                children: L(
                   o
                     ? `#EventEditor_Summary_Title_Length_Reached`
                     : `#EventEditor_Summary_Title_Length`,
@@ -10180,12 +10185,12 @@ function rh(e) {
                 ),
               }),
               (0, X.jsx)(q, {
-                tooltip: F(`#EventEditor_Summary_Ttip`, 180),
-                className: Po,
+                tooltip: L(`#EventEditor_Summary_Ttip`, 180),
+                className: Lo,
               }),
               (0, X.jsx)(`span`, {
-                className: V(pt, o ? jt : ``),
-                children: F(
+                className: H(ht, o ? Nt : ``),
+                children: L(
                   `#EventEditor_Input_Characters_Left`,
                   180 - r.length,
                 ),
@@ -10193,13 +10198,13 @@ function rh(e) {
             ],
           }),
           (0, X.jsx)(`textarea`, {
-            className: V(He, ke, o ? $e : ``),
+            className: H(We, Me, o ? tt : ``),
             value: r,
             placeholder: a,
             onFocus: (e) => e?.target?.select(),
             onChange: (e) =>
-              t.SetSummary(
-                t.GetCurEditLanguage(),
+              n.SetSummary(
+                n.GetCurEditLanguage(),
                 e?.currentTarget?.value || ``,
               ),
             maxLength: 180,
@@ -10208,7 +10213,7 @@ function rh(e) {
           }),
         ],
       }),
-      (0, X.jsx)(`div`, { className: cs }),
+      (0, X.jsx)(`div`, { className: us }),
     ],
   });
 }
@@ -10217,22 +10222,22 @@ function ih(e) {
   return (0, X.jsxs)(`div`, {
     children: [
       (0, X.jsxs)(`div`, {
-        className: no,
+        className: io,
         children: [
           (0, X.jsx)(`span`, {
-            className: P,
-            children: F(`#EventEditor_ReferencedAppIDs_Header`),
+            className: I,
+            children: L(`#EventEditor_ReferencedAppIDs_Header`),
           }),
           (0, X.jsx)(q, {
-            tooltip: F(`#EventEditor_ReferencedAppIDs_Tooltip`),
-            className: Po,
+            tooltip: L(`#EventEditor_ReferencedAppIDs_Tooltip`),
+            className: Lo,
           }),
         ],
       }),
       (0, X.jsx)(`div`, {
         className: void 0,
         children: (0, X.jsx)(qm, {
-          strLabel: F(`#EventEditor_ReferencedAppIDs_SearchLabel`),
+          strLabel: L(`#EventEditor_ReferencedAppIDs_SearchLabel`),
           fnFilterSuggestion: (e) =>
             !t.GetReferencedAppIDArray().includes(Number(e.id)),
           fnOnSelected: (e) => {
@@ -10244,7 +10249,7 @@ function ih(e) {
         }),
       }),
       t.GetReferencedAppIDArray().length > 0 &&
-        (0, X.jsx)(St, {
+        (0, X.jsx)(wt, {
           items: t.GetReferencedAppIDArray(),
           onDelete: (e) => {
             (t.GetReferencedAppIDArray().splice(e),
@@ -10268,7 +10273,7 @@ function ah(e) {
   });
 }
 var oh = Z.lazy(() =>
-  Yo(
+  $o(
     () => import(`./chunk~550dc8d464.js`),
     __vite__mapDeps([
       6, 1, 2, 7, 8, 9, 3, 4, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21,
@@ -10280,10 +10285,10 @@ var oh = Z.lazy(() =>
   ),
 );
 function sh(e) {
-  let { editModel: t, refOnInsertImage: r } = e,
-    i = Ws(),
-    [a, o] = ch(t),
-    s = n(() => t.GetEventType()),
+  let { editModel: n, refOnInsertImage: r } = e,
+    i = Hs(),
+    [a, o] = ch(n),
+    s = t(() => n.GetEventType()),
     c = Cs(
       (e) => {
         if (!e) return;
@@ -10298,15 +10303,15 @@ function sh(e) {
       [r],
     ),
     l = Z.useMemo(() => {
-      let e = bs.is_support;
-      return Nr({ bIncludeMedia: K.CAN_UPLOAD_IMAGES, bIncludeValveOnly: e });
+      let e = Ka.is_support;
+      return hr({ bIncludeMedia: F.CAN_UPLOAD_IMAGES, bIncludeValveOnly: e });
     }, []);
   return (0, X.jsxs)(`div`, {
-    className: V(ks, Ve),
+    className: H(ks, Ue),
     children: [
       (0, X.jsx)(`div`, {
-        className: P,
-        children: F(
+        className: I,
+        children: L(
           s == 28 ? `#EventEditor_DescriptionNews` : `#EventEditor_Description`,
         ),
       }),
@@ -10317,33 +10322,33 @@ function sh(e) {
             checked: a,
             onChange: (e) => o(e.currentTarget.checked),
           }),
-          F(`#EventEditor_UseVisualEditor`),
+          L(`#EventEditor_UseVisualEditor`),
         ],
       }),
       a
         ? (0, X.jsx)(Z.Suspense, {
             children: (0, X.jsx)(oh, {
-              editModel: t,
+              editModel: n,
               refOnInsertImage: r,
               limitBBCode: l,
             }),
           })
         : (0, X.jsx)($i, {
-            fnGetCurText: () => t.GetDescription(t.GetCurEditLanguage()),
+            fnGetCurText: () => n.GetDescription(n.GetCurEditLanguage()),
             fnOnTextChange: (e) =>
-              t.SetDescription(
-                t.GetCurEditLanguage(),
+              n.SetDescription(
+                n.GetCurEditLanguage(),
                 e?.currentTarget?.value || ``,
               ),
-            fnSetText: (e) => t.SetDescription(t.GetCurEditLanguage(), e),
-            strPlaceholder: F(`#EventEditor_Description_PlaceHolder`),
+            fnSetText: (e) => n.SetDescription(n.GetCurEditLanguage(), e),
+            strPlaceholder: L(`#EventEditor_Description_PlaceHolder`),
             ref: c,
             emoticonStore: i,
             bSupportHTMLImport: !0,
             showFormatHelp: `PartnerEvents`,
             limitBBCode: l,
-            classNameForTextArea: on,
-            clanSteamID: t.GetClanSteamID(),
+            classNameForTextArea: sn,
+            clanSteamID: n.GetClanSteamID(),
           }),
     ],
   });
@@ -10362,23 +10367,23 @@ function ch(e) {
   ];
 }
 function lh(e) {
-  let { editModel: t, fnInsertImage: r } = e,
-    [i, a, o] = n(() => [
-      t.GetClanSteamID(),
-      t.GetAppID(),
-      t.GetIncludedRealmList(),
+  let { editModel: n, fnInsertImage: r } = e,
+    [i, a, o] = t(() => [
+      n.GetClanSteamID(),
+      n.GetAppID(),
+      n.GetIncludedRealmList(),
     ]);
-  return K.CAN_UPLOAD_IMAGES
+  return F.CAN_UPLOAD_IMAGES
     ? (0, X.jsxs)(`div`, {
-        className: V(as, Ve, It),
+        className: H(cs, Ue, Rt),
         children: [
           (0, X.jsxs)(`div`, {
-            className: P,
+            className: I,
             children: [
-              F(`#ImagePicker_PreviousImages2`),
+              L(`#ImagePicker_PreviousImages2`),
               (0, X.jsx)(q, {
-                tooltip: F(`#ImagePicker_Images_ttip`),
-                className: Po,
+                tooltip: L(`#ImagePicker_Images_ttip`),
+                className: Lo,
               }),
             ],
           }),
@@ -10387,10 +10392,10 @@ function lh(e) {
             appid: a,
             clanSteamID: i,
             imageInsertCallBack: r,
-            fnSetImageURL: t.SetImageURL,
+            fnSetImageURL: n.SetImageURL,
             rgRealmList: o,
-            fnLangHasData: t.BHasTitleImage,
-            fnGetImageHash: t.GetImageHashAndExt,
+            fnLangHasData: n.BHasTitleImage,
+            fnGetImageHash: n.GetImageHashAndExt,
             partnerEventStore: b,
           }),
         ],
@@ -10438,8 +10443,8 @@ function uh(e) {
   });
 }
 function dh(e) {
-  let { editModel: t } = e,
-    [r, i] = n(() => [t.GetGID(), t.GetClanAccountID()]),
+  let { editModel: n } = e,
+    [r, i] = t(() => [n.GetGID(), n.GetClanAccountID()]),
     a = !!r,
     { creatorHome: o } = di(i),
     s = o ? o.GetCreatorHomeURL(null) + `admin/curator_edit` : void 0,
@@ -10447,8 +10452,8 @@ function dh(e) {
   return (0, X.jsxs)(`div`, {
     className: Im,
     children: [
-      (0, X.jsx)(fh, { editModel: t }),
-      (0, X.jsx)(th, { editModel: t }),
+      (0, X.jsx)(fh, { editModel: n }),
+      (0, X.jsx)(th, { editModel: n }),
       a &&
         o &&
         (0, X.jsx)(X.Fragment, {
@@ -10460,7 +10465,7 @@ function dh(e) {
                 children: [
                   (0, X.jsx)(`div`, {
                     className: `UFI2p-R7F6s-`,
-                    children: F(
+                    children: L(
                       `#EventEditor_Event_CreatorHome_AdminAvatarLabel`,
                     ),
                   }),
@@ -10482,7 +10487,7 @@ function dh(e) {
                 children: [
                   (0, X.jsx)(`div`, {
                     className: `UFI2p-R7F6s-`,
-                    children: F(
+                    children: L(
                       `#EventEditor_Event_CreatorHome_AdminTaglineLabel`,
                     ),
                   }),
@@ -10505,28 +10510,28 @@ function dh(e) {
       !a &&
         (0, X.jsx)(`div`, {
           className: `_4b1xTV-MdoY-`,
-          children: F(`#Sale_SaveFirst_CreatorHome`),
+          children: L(`#Sale_SaveFirst_CreatorHome`),
         }),
       (0, X.jsx)(`br`, {}),
     ],
   });
 }
 function fh(e) {
-  let { editModel: t } = e,
-    [r, i, a] = n(() => [
-      t.GetGID(),
-      t.GetClanAccountID(),
-      t.BVisible() || t.BUnlisted(),
+  let { editModel: n } = e,
+    [r, i, a] = t(() => [
+      n.GetGID(),
+      n.GetClanAccountID(),
+      n.BVisible() || n.BUnlisted(),
     ]),
     { creatorHome: o } = di(i),
     s = o ? o.GetCreatorHomeURL(null) + `admin/creatorhome_link` : void 0,
     c = o?.GetLinkedEventGID() == r;
   return (0, X.jsxs)(`div`, {
-    className: V(Lm, (!a || !c) && `U-zW2IsEj04-`),
+    className: H(Lm, (!a || !c) && `U-zW2IsEj04-`),
     children: [
       !a &&
         (0, X.jsx)(`div`, {
-          children: F(`#EventEditor_Event_CreatorHome_Hidden`),
+          children: L(`#EventEditor_Event_CreatorHome_Hidden`),
         }),
       a &&
         !c &&
@@ -10549,59 +10554,59 @@ function fh(e) {
   });
 }
 function ph(e) {
-  let { editModel: t, mode: r } = e,
-    [i, a] = n(() => [t.GetGID(), t.GetEventType()]);
+  let { editModel: n, mode: r } = e,
+    [i, a] = t(() => [n.GetGID(), n.GetEventType()]);
   return i
-    ? (0, X.jsx)(Ct, {
+    ? (0, X.jsx)(Tt, {
         children: (0, X.jsx)(Pc, {
-          children: (0, X.jsx)(mh, { editModel: t, mode: r }),
+          children: (0, X.jsx)(mh, { editModel: n, mode: r }),
         }),
       })
     : a == 36
-      ? (0, X.jsx)(dh, { editModel: t })
+      ? (0, X.jsx)(dh, { editModel: n })
       : (0, X.jsx)(`div`, {
-          className: V(nn, `SaleContainer`),
-          children: F(`#Sale_SaveFirst`),
+          className: H(an, `SaleContainer`),
+          children: L(`#Sale_SaveFirst`),
         });
 }
 function mh(e) {
-  let { editModel: t, mode: r } = e,
-    [i, a, o, s, c, l, u] = n(() => [
-      t.GetEventType(),
-      t.GetEventModel().jsondata.sale_presenters,
-      t.GetEventModel().jsondata,
-      t.GetEventModel().clanSteamID,
-      t.GetGID(),
-      t.GetEventModel().jsondata.sale_presenters?.length > 0,
-      t.BVisible(),
+  let { editModel: n, mode: r } = e,
+    [i, a, o, s, c, l, u] = t(() => [
+      n.GetEventType(),
+      n.GetEventModel().jsondata.sale_presenters,
+      n.GetEventModel().jsondata,
+      n.GetEventModel().clanSteamID,
+      n.GetGID(),
+      n.GetEventModel().jsondata.sale_presenters?.length > 0,
+      n.BVisible(),
     ]),
     { creatorHome: d } = di(s.GetAccountID()),
     { bRequiresHostDisclaimer: f } = re(s.GetAccountID(), c),
-    p = jr.includes(s.GetAccountID()),
+    p = $r.includes(s.GetAccountID()),
     m = i == 36;
   (0, Z.useEffect)(() => {
-    (Te.Get().EnsureLoaded(t),
-      !Te.Get().BHasExplicitSettings(t) &&
-        t.GetSaleSectionCount() > 10 &&
-        st());
-  }, [t]);
+    (Oe.Get().EnsureLoaded(n),
+      !Oe.Get().BHasExplicitSettings(n) &&
+        n.GetSaleSectionCount() > 10 &&
+        lt());
+  }, [n]);
   let h = Z.useCallback((e) => {
-      at(e.strSectionId) && Se(e.strSectionId);
+      st(e.strSectionId) && Te(e.strSectionId);
     }, []),
-    g = pa(t.GetClanSteamID()),
-    _ = pa(t.GetClanSteamID(), !0);
+    g = pa(n.GetClanSteamID()),
+    _ = pa(n.GetClanSteamID(), !0);
   if (
-    !t.BIsSourceEventSaleEnabled() &&
+    !n.BIsSourceEventSaleEnabled() &&
     o.clone_from_event_gid &&
     o.clone_from_sale_enabled &&
     (!d || !d.BHasClanAccountFlagSet(32))
   )
     return (0, X.jsxs)(`div`, {
-      className: V(nn, `SaleContainer`),
+      className: H(an, `SaleContainer`),
       children: [
         (0, X.jsx)(`div`, {
           className: ra,
-          children: F(`#Sale_CloneNotReady`),
+          children: L(`#Sale_CloneNotReady`),
         }),
         (0, X.jsx)(Rp, { mode: r }),
       ],
@@ -10614,28 +10619,28 @@ function mh(e) {
     : r == 2 &&
       ((v = `#Sale_CreatorHome_title`),
       (ee = `doc/marketing/event_tools/creatorhome/tools`));
-  let { bVisible: te } = hi(t.GetEventModel(), _),
-    { bVisible: ne } = gi(t.GetEventModel(), _),
-    { bVisible: ie } = _i(t.GetEventModel()),
+  let { bVisible: te } = hi(n.GetEventModel(), _),
+    { bVisible: ne } = gi(n.GetEventModel(), _),
+    { bVisible: ie } = _i(n.GetEventModel()),
     ae = te || ne || (ie && g);
   return (0, X.jsxs)(`div`, {
-    className: V(nn, `SaleContainer`),
+    className: H(an, `SaleContainer`),
     children: [
-      !m && (0, X.jsx)(Rp, { mode: r }),
+      !m && !n.BIsCreatorHomeSaleLanding() && (0, X.jsx)(Rp, { mode: r }),
       (0, X.jsxs)(`div`, {
-        className: no,
+        className: io,
         children: [
-          (0, X.jsx)(`span`, { className: V(P, Xo), children: F(v) }),
-          (0, X.jsx)(Lo, {
-            href: U.PARTNER_BASE_URL + ee,
-            className: V(ro),
+          (0, X.jsx)(`span`, { className: H(I, Qo), children: L(v) }),
+          (0, X.jsx)(Bo, {
+            href: W.PARTNER_BASE_URL + ee,
+            className: H(oo),
             children: (0, X.jsx)(`span`, {
-              children: F(`#Broadcast_documentation`),
+              children: L(`#Broadcast_documentation`),
             }),
           }),
         ],
       }),
-      m && (0, X.jsx)(dh, { editModel: t }),
+      m && (0, X.jsx)(dh, { editModel: n }),
       (0, X.jsxs)(cp, {
         children: [
           !(p || (f && !l)) &&
@@ -10645,8 +10650,8 @@ function mh(e) {
               rgSalePresenters: a,
               bIsEventVisible: u,
               fnCleanSaleEventPresenters: () => {
-                ((t.GetEventModel().jsondata.sale_presenters = void 0),
-                  t.SetDirty(x.jsondata_sales));
+                ((n.GetEventModel().jsondata.sale_presenters = void 0),
+                  n.SetDirty(x.jsondata_sales));
               },
               bPublishTab: !1,
             }),
@@ -10654,20 +10659,20 @@ function mh(e) {
           (0, X.jsxs)(`div`, {
             children: [
               (0, X.jsx)(mm, { children: (0, X.jsx)(cm, {}) }),
-              (0, X.jsx)(im, { editModel: t, onSelected: h }),
-              (0, X.jsx)(Np, { editModel: t }),
+              (0, X.jsx)(im, { editModel: n, onSelected: h }),
+              (0, X.jsx)(Np, { editModel: n }),
               m &&
                 (0, X.jsx)(Op, {
                   strSectionId: `SalePageEdit_CreatorHomeTutorial`,
                   hasMinimize: !0,
-                  strTitle: F(`#Sale_PageCreatorHomeTutorial`),
+                  strTitle: L(`#Sale_PageCreatorHomeTutorial`),
                   children: (0, X.jsx)(uh, {}),
                 }),
               ae &&
                 (0, X.jsx)(Op, {
                   strSectionId: `SalePageEdit_Config`,
                   hasMinimize: !0,
-                  strTitle: F(`#Sale_PageConfigOptions`),
+                  strTitle: L(`#Sale_PageConfigOptions`),
                   children: (0, X.jsx)(xp, {
                     salePage: te,
                     updateLandingPage: ne,
@@ -10677,51 +10682,51 @@ function mh(e) {
               (0, X.jsx)(Op, {
                 strSectionId: `SalePageEdit_AllArtworkCtn`,
                 hasMinimize: !0,
-                strTitle: F(
+                strTitle: L(
                   m ? `#Sale_Artwork_Sections_Page` : `#Sale_Artwork_Sections`,
                 ),
-                children: (0, X.jsx)(Df, { editModel: t }),
+                children: (0, X.jsx)(Df, { editModel: n }),
               }),
-              (t.BHasTag(`contenthub`) ||
-                t.GetEventModel().BUsesContentHubForItemSource()) &&
+              (n.BHasTag(`contenthub`) ||
+                n.GetEventModel().BUsesContentHubForItemSource()) &&
                 (0, X.jsx)(Op, {
                   strSectionId: `SalePageEdit_ContentHub`,
                   hasMinimize: !0,
                   strTitle: `Content Hub Settings`,
                   strToolTip: `Manage settings for content hubs, including overrides for specific hubs and hub-based sales.`,
-                  children: (0, X.jsx)(qd, { editModel: t }),
+                  children: (0, X.jsx)(qd, { editModel: n }),
                 }),
-              (0, X.jsx)(gh, { editModel: t }),
+              (0, X.jsx)(gh, { editModel: n }),
               (0, X.jsx)(Op, {
                 strSectionId: `SalePageEdit_SocialModule`,
                 hasMinimize: !0,
-                strTitle: F(`#Sale_DefaultSocialModule`),
-                children: (0, X.jsx)(km, { editModel: t }),
+                strTitle: L(`#Sale_DefaultSocialModule`),
+                children: (0, X.jsx)(km, { editModel: n }),
               }),
               (0, X.jsx)(`div`, { className: dn }),
               !m &&
                 (0, X.jsx)(Op, {
                   strSectionId: `SalePageEdit_BrowseMore`,
-                  strTitle: `(VO) ${F(`#Sale_BrowseMore`)}`,
-                  valveOnlyClanSteamID: t.GetClanSteamID(),
+                  strTitle: `(VO) ${L(`#Sale_BrowseMore`)}`,
+                  valveOnlyClanSteamID: n.GetClanSteamID(),
                   requireAdmin: !0,
-                  children: (0, X.jsx)(vh, { editModel: t }),
+                  children: (0, X.jsx)(vh, { editModel: n }),
                 }),
               !m &&
                 (0, X.jsx)(Op, {
                   strSectionId: `SalePageEdit_SubMenuEditor`,
                   hasMinimize: !0,
                   strTitle: `(VO) Sub Menu Editor`,
-                  valveOnlyClanSteamID: t.GetClanSteamID(),
-                  dataToCopy: Je.k_EventData_SubMenu,
-                  children: (0, X.jsx)(We, { editModel: t }),
+                  valveOnlyClanSteamID: n.GetClanSteamID(),
+                  dataToCopy: Xe.k_EventData_SubMenu,
+                  children: (0, X.jsx)(Ke, { editModel: n }),
                 }),
               (0, X.jsx)(Op, {
                 strSectionId: `SalePageEdit_CustomCSSCode`,
                 hasMinimize: !0,
                 strTitle: `(VO) Custom CSS`,
-                valveOnlyClanSteamID: t.GetClanSteamID(),
-                children: (0, X.jsx)(dm, { editModel: t }),
+                valveOnlyClanSteamID: n.GetClanSteamID(),
+                children: (0, X.jsx)(dm, { editModel: n }),
               }),
             ],
           }),
@@ -10731,34 +10736,34 @@ function mh(e) {
   });
 }
 function hh(e) {
-  let { editModel: t, mode: r } = e,
-    [i, a, o, s] = n(() => [
-      t.GetEventType(),
-      t.GetEventModel().clanSteamID,
-      t.GetEventModel().GID,
-      t.GetEventModel().jsondata.sale_creator_home_filter_listid,
+  let { editModel: n, mode: r } = e,
+    [i, a, o, s] = t(() => [
+      n.GetEventType(),
+      n.GetEventModel().clanSteamID,
+      n.GetEventModel().GID,
+      n.GetEventModel().jsondata.sale_creator_home_filter_listid,
     ]),
-    c = Et(a.GetAccountID(), s),
+    c = Ot(a.GetAccountID(), s),
     {
       bLoading: l,
       strExternalSaleEventType: u,
       fnSetExternalSaleEventType: d,
-    } = Ke(a.GetAccountID(), o),
-    f = Mi(t.GetEventModel());
+    } = Je(a.GetAccountID(), o),
+    f = Mi(n.GetEventModel());
   if (l) return (0, X.jsx)(C, { size: `small` });
   let p = i == 36;
   return (0, X.jsx)(X.Fragment, {
     children: (0, X.jsxs)(Op, {
       strSectionId: `SalePageEdit_TaggedItems`,
       hasMinimize: !0,
-      strToolTip: F(`#Sale_TagFilter_SectionTooltip`),
-      strTitle: F(
+      strToolTip: L(`#Sale_TagFilter_SectionTooltip`),
+      strTitle: L(
         `#Sale_TaggedItemsSection`,
-        f ? (c?.length ?? 0) : t.GetEventModel().GetTaggedItems().length,
+        f ? (c?.length ?? 0) : n.GetEventModel().GetTaggedItems().length,
       ),
       children: [
-        f && (0, X.jsx)(pn, { editModel: t }),
-        !f && (0, X.jsx)(mt, { editModel: t }),
+        f && (0, X.jsx)(pn, { editModel: n }),
+        !f && (0, X.jsx)(gt, { editModel: n }),
         !p &&
           (0, X.jsxs)(E, {
             clanSteamID: a,
@@ -10775,16 +10780,16 @@ function hh(e) {
   });
 }
 function gh(e) {
-  let { editModel: t } = e,
-    r = t.GetCurEditLanguage(),
-    i = t.GetEventModel(),
-    [a, o, s, c] = n(() => {
+  let { editModel: n } = e,
+    r = n.GetCurEditLanguage(),
+    i = n.GetEventModel(),
+    [a, o, s, c] = t(() => {
       let e = -1,
         t = new Map();
       for (let [n, r] of i.GetSaleSections().entries())
         (t.set(r.section_type, (t.get(r.section_type) || 0) + 1),
           e == -1 && r.section_type == `tabs` && (e = n));
-      return [i.GetSaleSections().length, t, e, rt()];
+      return [i.GetSaleSections().length, t, e, at()];
     }),
     [l, u] = Z.useState(``),
     d = (e) => {
@@ -10795,28 +10800,28 @@ function gh(e) {
         e.section_type.includes(t)
       )
         return !0;
-      let n = Cr(e, i, r, i.clanSteamID.GetAccountID(), 1);
+      let n = xr(e, i, r, i.clanSteamID.GetAccountID(), 1);
       return typeof n == `string` && n.toLowerCase().includes(t);
     },
     f = c !== void 0 || l?.trim()?.length > 0,
     p = i
       .GetSaleSections()
-      .filter((e, t) => (c === void 0 || t < s || ln(c, e)) && d(e)),
+      .filter((e, t) => (c === void 0 || t < s || se(c, e)) && d(e)),
     m = yh(p);
   return (0, X.jsxs)(X.Fragment, {
     children: [
       (0, X.jsxs)(`div`, {
-        className: Tt,
+        className: Dt,
         children: [
           (0, X.jsx)(`div`, {
-            className: P,
-            children: F(`#Sale_Sections_Title`),
+            className: I,
+            children: L(`#Sale_Sections_Title`),
           }),
           (0, X.jsx)(`div`, {
-            className: Wt,
-            children: F(`#Sale_Sections_Search`),
+            className: Kt,
+            children: L(`#Sale_Sections_Search`),
           }),
-          (0, X.jsx)(L, {
+          (0, X.jsx)(R, {
             type: `text`,
             value: l,
             onChange: (e) => u(e.target.value),
@@ -10825,44 +10830,44 @@ function gh(e) {
       }),
       a == 0
         ? (0, X.jsx)(_h, {})
-        : (0, X.jsx)(St, {
+        : (0, X.jsx)(wt, {
             items: p,
             bDisabled: f,
-            onMove: (e, n) => {
-              (vo(t.GetEventModel().jsondata.sale_sections, e, n),
-                t.SetDirty(x.jsondata_sales));
+            onMove: (e, t) => {
+              (qo(n.GetEventModel().jsondata.sale_sections, e, t),
+                n.SetDirty(x.jsondata_sales));
             },
-            render: (e, n) => {
+            render: (e, t) => {
               let i = Ti + e.unique_id,
-                a = Ye(e.section_type) && o.get(e.section_type) > 1;
+                a = Ze(e.section_type) && o.get(e.section_type) > 1;
               return (0, X.jsx)(
                 Ic,
                 {
                   strSectionId: i,
-                  children: (0, X.jsx)(rn, {
+                  children: (0, X.jsx)(on, {
                     ref:
-                      n == p.length - 1 ? (e) => m(e, p[n].unique_id) : void 0,
-                    index: n,
+                      t == p.length - 1 ? (e) => m(e, p[t].unique_id) : void 0,
+                    index: t,
                     saleSection: e,
                     isDuplicateSingleton: a,
-                    editModel: t,
+                    editModel: n,
                     editLanguage: r,
                   }),
                 },
-                Ti + (e.unique_id ?? n),
+                Ti + (e.unique_id ?? t),
               );
             },
           }),
       (0, X.jsxs)(`div`, {
         id: `sale_editor_button_after_all_sections`,
-        className: Ut,
+        className: Gt,
         children: [
           (0, X.jsx)(`div`, {
-            className: V(eo, `SaleSectionHeader`),
-            children: F(`#Sale_AddNewSection_Title`),
+            className: H(to, `SaleSectionHeader`),
+            children: L(`#Sale_AddNewSection_Title`),
           }),
-          (0, X.jsx)(`p`, { children: F(`#Sale_AddNewSection_Desc`) }),
-          (0, X.jsx)(om, { editModel: t }),
+          (0, X.jsx)(`p`, { children: L(`#Sale_AddNewSection_Desc`) }),
+          (0, X.jsx)(om, { editModel: n }),
         ],
       }),
     ],
@@ -10871,23 +10876,23 @@ function gh(e) {
 function _h(e) {
   return (0, X.jsxs)(`div`, {
     id: `NoSaleSections`,
-    className: V(mn, kt),
+    className: H(mn, jt),
     children: [
       (0, X.jsx)(`div`, {
-        className: V(eo, `SaleSectionHeader`),
-        children: F(`#Sale_SectionListPlaceholder_Header`),
+        className: H(to, `SaleSectionHeader`),
+        children: L(`#Sale_SectionListPlaceholder_Header`),
       }),
       (0, X.jsx)(`div`, {
-        className: gt,
-        children: F(`#Sale_SectionListPlaceholder_Content`),
+        className: vt,
+        children: L(`#Sale_SectionListPlaceholder_Content`),
       }),
     ],
   });
 }
 function vh(e) {
-  let { editModel: t } = e,
-    r = t.GetEventModel().jsondata,
-    [i, a, o, s] = n(() => [
+  let { editModel: n } = e,
+    r = n.GetEventModel().jsondata,
+    [i, a, o, s] = t(() => [
       r.sale_browsemore_url,
       r.sale_browsemore_color,
       r.sale_browsemore_bgcolor,
@@ -10898,53 +10903,53 @@ function vh(e) {
       c(e, { color: a, onChange: (e) => p(e, `sale_browsemore_color`) });
     },
     u = (e) => {
-      let { sale_browsemore_bgcolor: n } = t.GetEventModel().jsondata;
-      c(e, { color: n, onChange: (e) => p(e, `sale_browsemore_bgcolor`) });
+      let { sale_browsemore_bgcolor: t } = n.GetEventModel().jsondata;
+      c(e, { color: t, onChange: (e) => p(e, `sale_browsemore_bgcolor`) });
     },
     d = (e) => {
-      ((t.GetEventModel().jsondata.sale_browse_more_button = e),
-        t.SetDirty(x.jsondata_sales));
+      ((n.GetEventModel().jsondata.sale_browse_more_button = e),
+        n.SetDirty(x.jsondata_sales));
     },
     f = (e) => {
-      let n = t.GetEventModel().jsondata;
-      ((n[e.target.name] = e.target.value), t.SetDirty(x.jsondata_sales));
+      let t = n.GetEventModel().jsondata;
+      ((t[e.target.name] = e.target.value), n.SetDirty(x.jsondata_sales));
     },
-    p = (e, n) => {
-      let r = t.GetEventModel().jsondata;
-      ((r[n] = e), t.SetDirty(x.jsondata_sales));
+    p = (e, t) => {
+      let r = n.GetEventModel().jsondata;
+      ((r[t] = e), n.SetDirty(x.jsondata_sales));
     };
   return (0, X.jsxs)(X.Fragment, {
     children: [
       (0, X.jsx)(Y, {
         onChange: d,
-        label: F(`#Sale_BrowseMore_Desc`),
+        label: L(`#Sale_BrowseMore_Desc`),
         checked: s,
       }),
       s &&
         (0, X.jsxs)(`div`, {
           children: [
-            (0, X.jsx)(L, {
+            (0, X.jsx)(R, {
               type: `text`,
-              label: F(`#Sale_BrowseMore_URL`),
+              label: L(`#Sale_BrowseMore_URL`),
               name: `sale_browsemore_url`,
-              placeholder: F(`#Sale_BrowseMore_URL`),
+              placeholder: L(`#Sale_BrowseMore_URL`),
               value: i,
               onChange: f,
             }),
-            (0, X.jsx)(M, {
+            (0, X.jsx)(N, {
               onClick: l,
               className: `ized0rR3LUQ-`,
               style: { color: a, backgroundColor: o },
-              children: F(`#Sale_Section_Label_Color`),
+              children: L(`#Sale_Section_Label_Color`),
             }),
-            (0, X.jsx)(M, {
+            (0, X.jsx)(N, {
               onClick: u,
               className: `ized0rR3LUQ-`,
               style: { color: a, backgroundColor: o },
-              children: F(`#Sale_Section_Background_Color`),
+              children: L(`#Sale_Section_Background_Color`),
             }),
             (0, X.jsx)(zn, {
-              text: F(`#Sale_SeeAllSpecials`),
+              text: L(`#Sale_SeeAllSpecials`),
               url: ``,
               color: a,
               bgcolor: o,
@@ -10970,11 +10975,11 @@ function yh(e) {
   );
 }
 function bh(e, t) {
-  let n = i({
+  let n = p({
     queryKey: [`useSaleSectionAggregateData`, e, t],
     queryFn: async () => {
-      let n = Bo.InitFromClanID(t, Vs.EUNIVERSE),
-        r = `${Vs.COMMUNITY_BASE_URL}gid/${n.ConvertTo64BitString()}/ajaxgetsalesectionstats?event_gid=${e}`,
+      let n = Zo.InitFromClanID(t, Ys.EUNIVERSE),
+        r = `${Ys.COMMUNITY_BASE_URL}gid/${n.ConvertTo64BitString()}/ajaxgetsalesectionstats?event_gid=${e}`,
         i = { event_gid: e };
       return (await Q.default.get(r, { params: i })).data.results || [];
     },
@@ -10983,12 +10988,12 @@ function bh(e, t) {
   return n.isLoading ? null : n.data;
 }
 function xh(e) {
-  let { editModel: t } = e,
+  let { editModel: n } = e,
     r = Gi(),
-    [i, a, o] = n(() => [
-      t.BHasSaleEnabled(),
-      t.BHidden(),
-      t.GetEventStartTime(),
+    [i, a, o] = t(() => [
+      n.BHasSaleEnabled(),
+      n.BHidden(),
+      n.GetEventStartTime(),
     ]);
   return !i || a || o > r
     ? (0, X.jsx)(`div`, {
@@ -11002,7 +11007,7 @@ function Sh(e) {
   return n
     ? (0, X.jsxs)(`div`, {
         children: [
-          (0, X.jsx)(M, {
+          (0, X.jsx)(N, {
             onClick: () => {
               let e = [];
               (e.push([
@@ -11044,7 +11049,7 @@ function Ch(e, t) {
   return !t || t == 0 ? `` : `` + ((e * 100) / t).toFixed(1);
 }
 function wh(e) {
-  return new Intl.NumberFormat(Ls(), {
+  return new Intl.NumberFormat(Is(), {
     minimumFractionDigits: 0,
     maximumFractionDigits: 0,
   }).format(e);
@@ -11200,14 +11205,14 @@ function Ph(e, t, n) {
   return e?.[t]?.[n] ?? null;
 }
 function Fh(e, t) {
-  return t ? `${U.STORE_ITEM_BASE_URL}steam/clans/${e}/${t}` : void 0;
+  return t ? `${W.STORE_ITEM_BASE_URL}steam/clans/${e}/${t}` : void 0;
 }
 function Ih(e, t) {
   let n = e?.[t];
   return n ? Array.from(n.keys()).filter((e) => !!n[e]?.image) : [];
 }
 function Lh(e, t, n, r) {
-  let i = Rs([...(e?.[t] ?? [])], 32, null);
+  let i = so([...(e?.[t] ?? [])], 32, null);
   return ((i[n] = r), { ...e, [t]: i });
 }
 function Rh(e, t) {
@@ -11228,67 +11233,67 @@ function Gh(e, t) {
     : !1;
 }
 function Kh(e) {
-  let { editModel: t } = e,
+  let { editModel: n } = e,
     r = (0, Z.useCallback)(
-      (e, n, r) => {
-        _(() => {
-          let i = t.GetEventModel().jsondata;
-          ((i.sale_store_capsules = Lh(i.sale_store_capsules, e, n, r)),
-            t.SetDirty(x.jsondata_image));
+      (e, t, r) => {
+        u(() => {
+          let i = n.GetEventModel().jsondata;
+          ((i.sale_store_capsules = Lh(i.sale_store_capsules, e, t, r)),
+            n.SetDirty(x.jsondata_image));
         });
       },
-      [t],
+      [n],
     ),
     i = (0, Z.useCallback)(
       (e) => {
-        _(() => {
-          let n = t.GetEventModel().jsondata;
-          ((n.sale_store_capsules = Rh(n.sale_store_capsules, e)),
-            t.SetDirty(x.jsondata_image));
+        u(() => {
+          let t = n.GetEventModel().jsondata;
+          ((t.sale_store_capsules = Rh(t.sale_store_capsules, e)),
+            n.SetDirty(x.jsondata_image));
         });
       },
-      [t],
+      [n],
     ),
     a = (0, Z.useCallback)(
       (e, t, n, i, a) => {
         let o = Nh(a);
         if (!o) {
-          Ga(!1, `Unexpected artwork type for a sale store capsule: ` + a);
+          es(!1, `Unexpected artwork type for a sale store capsule: ` + a);
           return;
         }
-        let s = _e(e, t);
+        let s = ye(e, t);
         s?.image
           ? r(o, n, s)
-          : Ga(!1, `Sale store capsule conversion produced no image: ` + e);
+          : es(!1, `Sale store capsule conversion produced no image: ` + e);
       },
       [r],
     ),
-    o = n(() => !t.BHasTag(kh));
+    o = t(() => !n.BHasTag(kh));
   return (0, X.jsxs)(`div`, {
-    className: V(Ma, o && `u6DPgTclyv4-`, o && `_32BBTTI3Gdk-`),
+    className: H(Ma, o && `u6DPgTclyv4-`, o && `_32BBTTI3Gdk-`),
     children: [
       (0, X.jsx)(`div`, {
         className: Ra,
         children:
-          (o ? `(VO) ` : ``) + F(`#EventEditor_SaleStoreCapsules_Title`),
+          (o ? `(VO) ` : ``) + L(`#EventEditor_SaleStoreCapsules_Title`),
       }),
       (0, X.jsxs)(`div`, {
-        className: V(_a, Fa),
+        className: H(_a, Fa),
         children: [
           (0, X.jsx)(`p`, {
-            children: F(`#EventEditor_SaleStoreCapsules_Tip1`),
+            children: L(`#EventEditor_SaleStoreCapsules_Tip1`),
           }),
           (0, X.jsx)(`p`, {
-            children: F(`#EventEditor_SaleStoreCapsules_Tip2`),
+            children: L(`#EventEditor_SaleStoreCapsules_Tip2`),
           }),
         ],
       }),
       (0, X.jsx)(`div`, {
-        className: V(_a, zh),
+        className: H(_a, zh),
         children: (0, X.jsx)(hn, {
-          rgRealmList: t.GetIncludedRealmList(),
+          rgRealmList: n.GetIncludedRealmList(),
           rgSupportArtwork: [...jh],
-          strUploadAjaxURL: Pe(t.GetClanSteamID()),
+          strUploadAjaxURL: Le(n.GetClanSteamID()),
           fnOnUploadSuccess: a,
           bTwoPhaseUpload: !0,
           bDirectTempStorageUpload: !0,
@@ -11297,7 +11302,7 @@ function Kh(e) {
       Ah.map((e) =>
         (0, X.jsx)(
           qh,
-          { editModel: t, info: e, fnSetCapsuleMedia: r, fnClearCapsule: i },
+          { editModel: n, info: e, fnSetCapsuleMedia: r, fnClearCapsule: i },
           e.type,
         ),
       ),
@@ -11305,9 +11310,9 @@ function Kh(e) {
   });
 }
 function qh(e) {
-  let { editModel: t, info: r, fnSetCapsuleMedia: i, fnClearCapsule: a } = e,
-    o = n(() => t.GetEventModel().jsondata.sale_store_capsules),
-    s = t.GetClanAccountID(),
+  let { editModel: n, info: r, fnSetCapsuleMedia: i, fnClearCapsule: a } = e,
+    o = t(() => n.GetEventModel().jsondata.sale_store_capsules),
+    s = n.GetClanAccountID(),
     c = (0, Z.useCallback)(
       (e) => {
         let t = Ph(o, r.type, e);
@@ -11323,7 +11328,7 @@ function qh(e) {
       (0, X.jsxs)(`div`, {
         className: Vh,
         children: [
-          F(Mh(r)),
+          L(Mh(r)),
           (0, X.jsxs)(`span`, {
             className: Hh,
             children: [na(u.width), `px x `, na(u.height), `px`],
@@ -11331,25 +11336,25 @@ function qh(e) {
         ],
       }),
       (0, X.jsxs)(`div`, {
-        className: V(_a, Fa),
+        className: H(_a, Fa),
         children: [
           (0, X.jsxs)(`p`, {
             children: [
-              (0, X.jsx)(`b`, { children: F(`#selectimage_tip_design_title`) }),
+              (0, X.jsx)(`b`, { children: L(`#selectimage_tip_design_title`) }),
               `: `,
-              F(r.strDesignToken),
+              L(r.strDesignToken),
             ],
           }),
           (0, X.jsxs)(`p`, {
             children: [
-              (0, X.jsx)(`b`, { children: F(`#selectimage_tip_usage_title`) }),
+              (0, X.jsx)(`b`, { children: L(`#selectimage_tip_usage_title`) }),
               `: `,
-              F(r.strUsageToken),
+              L(r.strUsageToken),
             ],
           }),
         ],
       }),
-      (0, X.jsx)(Ee, {
+      (0, X.jsx)(ke, {
         rgAssetLangs: l,
         fnGetAssetUrl: c,
         fnDeletAssetLang: (e) => i(r.type, e, null),
@@ -11363,7 +11368,7 @@ function qh(e) {
 var $ = class {
   m_editModel = void 0;
   constructor(e) {
-    (a(this), (this.m_editModel = e));
+    (o(this), (this.m_editModel = e));
   }
   GetJSONData() {
     return this.m_editModel.GetEventModel().jsondata;
@@ -11447,7 +11452,7 @@ var $ = class {
   SetWhiteListAccountPriority(e, t) {
     let n = this.GetJSONData().broadcast_whitelist.indexOf(e);
     if (n < 0) return;
-    let r = Rs(this.GetJSONData().broadcast_priority || [], n + 1, ``);
+    let r = so(this.GetJSONData().broadcast_priority || [], n + 1, ``);
     for (r[n] = t; r.length > 0 && !r[r.length - 1];) r.pop();
     ((this.GetJSONData().broadcast_priority = r),
       this.m_editModel.SetDirty(x.jsondata_broadcast));
@@ -11550,28 +11555,28 @@ var $ = class {
       this.m_editModel.SetDirty(x.jsondata_broadcast));
   }
 };
-(O([o], $.prototype, `m_editModel`, void 0),
-  O([t], $.prototype, `SetBroadcastEnabled`, null),
-  O([t], $.prototype, `SetBroadcastForceBanner`, null),
-  O([t], $.prototype, `SetChangeSetting`, null),
-  O([t], $.prototype, `SetTitleToken`, null),
-  O([t], $.prototype, `SetCustomTitleLocalize`, null),
-  O([t], $.prototype, `AddAccountToWhiteList`, null),
-  O([t], $.prototype, `DeleteWhiteListAccount`, null),
-  O([t], $.prototype, `SetWhiteListAccountLanguage`, null),
-  O([t], $.prototype, `SetWhiteListAccountPriority`, null),
-  O([t], $.prototype, `RemoveWhiteListAtIndex`, null),
-  O([t], $.prototype, `ClearWhiteList`, null),
-  O([t], $.prototype, `SetBroadcastContentType`, null),
-  O([t], $.prototype, `SetPrerollVODAppID`, null),
-  O([t], $.prototype, `SetPrerollTrailer`, null),
-  O([t], $.prototype, `SetDropsEnabled`, null),
-  O([t], $.prototype, `SetItemDropManual`, null),
-  O([t], $.prototype, `SetItemDropMinutes`, null),
-  O([t], $.prototype, `SetItemDropDetailEvents`, null),
-  O([t], $.prototype, `SetWidePlayerLayout`, null),
-  O([t], $.prototype, `SetWidePlayerSupportChat`, null),
-  O([t], $.prototype, `SetChatAnnouncementGiveawayGID`, null));
+(O([_], $.prototype, `m_editModel`, void 0),
+  O([a], $.prototype, `SetBroadcastEnabled`, null),
+  O([a], $.prototype, `SetBroadcastForceBanner`, null),
+  O([a], $.prototype, `SetChangeSetting`, null),
+  O([a], $.prototype, `SetTitleToken`, null),
+  O([a], $.prototype, `SetCustomTitleLocalize`, null),
+  O([a], $.prototype, `AddAccountToWhiteList`, null),
+  O([a], $.prototype, `DeleteWhiteListAccount`, null),
+  O([a], $.prototype, `SetWhiteListAccountLanguage`, null),
+  O([a], $.prototype, `SetWhiteListAccountPriority`, null),
+  O([a], $.prototype, `RemoveWhiteListAtIndex`, null),
+  O([a], $.prototype, `ClearWhiteList`, null),
+  O([a], $.prototype, `SetBroadcastContentType`, null),
+  O([a], $.prototype, `SetPrerollVODAppID`, null),
+  O([a], $.prototype, `SetPrerollTrailer`, null),
+  O([a], $.prototype, `SetDropsEnabled`, null),
+  O([a], $.prototype, `SetItemDropManual`, null),
+  O([a], $.prototype, `SetItemDropMinutes`, null),
+  O([a], $.prototype, `SetItemDropDetailEvents`, null),
+  O([a], $.prototype, `SetWidePlayerLayout`, null),
+  O([a], $.prototype, `SetWidePlayerSupportChat`, null),
+  O([a], $.prototype, `SetChatAnnouncementGiveawayGID`, null));
 var Jh = class e {
   m_rgFriendsList = null;
   GetFriendLiset() {
@@ -11580,16 +11585,16 @@ var Jh = class e {
   async LoadFriendList() {
     let e = null;
     if (this.m_rgFriendsList) return this.m_rgFriendsList;
-    if (!bs.logged_in) return [];
+    if (!Ka.logged_in) return [];
     try {
       let t = await Q.default.get(
-        U.COMMUNITY_BASE_URL + `actions/ajaxlistfriends`,
+        W.COMMUNITY_BASE_URL + `actions/ajaxlistfriends`,
       );
       if (t?.status == 200 && t.data?.success == 1 && t.data?.friends)
         return ((this.m_rgFriendsList = t.data.friends), this.m_rgFriendsList);
-      ((this.m_rgFriendsList = []), (e = N(t)));
+      ((this.m_rgFriendsList = []), (e = P(t)));
     } catch (t) {
-      e = N(t);
+      e = P(t);
     }
     return (
       console.error(
@@ -11635,38 +11640,38 @@ function Zh(e) {
   return (0, X.jsxs)(E, {
     requireAdmin: !0,
     clanSteamID: t.GetClanSteamID(),
-    className: V(To),
+    className: H(Oo),
     children: [
       (0, X.jsx)(`div`, {
-        className: P,
-        children: F(`#Broadcast_preroll_title`),
+        className: I,
+        children: L(`#Broadcast_preroll_title`),
       }),
       (0, X.jsx)(Hi, { tabs: i, bDisableRouting: !0 }),
     ],
   });
 }
 function Qh(e) {
-  let { editModel: t, broadcastEditModel: r } = e,
-    i = n(() => r?.GetPrerollTrailer()),
-    a = ci(i.strAppid ? Number.parseInt(i.strAppid) : void 0),
-    o = co(a, i.strTrailerid ? Number.parseInt(i.strTrailerid) : void 0),
+  let { editModel: n, broadcastEditModel: r } = e,
+    i = t(() => r?.GetPrerollTrailer()),
+    a = Dr(i.strAppid ? Number.parseInt(i.strAppid) : void 0),
+    o = fo(a, i.strTrailerid ? Number.parseInt(i.strTrailerid) : void 0),
     s = o?.microtrailer?.[0].filename;
   return (0, X.jsxs)(`div`, {
-    className: V(j, Ka),
+    className: H(M, Ga),
     children: [
-      (0, X.jsx)(`div`, { children: F(`#Broadcast_preroll_trailer_desc`) }),
-      (0, X.jsx)(L, {
+      (0, X.jsx)(`div`, { children: L(`#Broadcast_preroll_trailer_desc`) }),
+      (0, X.jsx)(R, {
         type: `text`,
-        placeholder: F(`#Broadcast_preroll_trailer_AppPrompt`),
+        placeholder: L(`#Broadcast_preroll_trailer_AppPrompt`),
         mustBeNumeric: !0,
         rangeMin: 1,
         value: i.strAppid || ``,
         onChange: (e) =>
           r.SetPrerollTrailer(e.target.value.trim(), i.strTrailerid ?? ``),
       }),
-      (0, X.jsx)(L, {
+      (0, X.jsx)(R, {
         type: `text`,
-        placeholder: F(`#Broadcast_preroll_trailer_TrailerPrompt`),
+        placeholder: L(`#Broadcast_preroll_trailer_TrailerPrompt`),
         mustBeNumeric: !0,
         rangeMin: 1,
         value: i.strTrailerid || ``,
@@ -11676,22 +11681,22 @@ function Qh(e) {
       o &&
         s &&
         (0, X.jsx)(`a`, {
-          href: `${U.STORE_BASE_URL}trailer/assets/?trailer=${s.substring(0, s.lastIndexOf(`/`))}`,
-          children: F(`#Broadcast_preroll_trailer_link`),
+          href: `${W.STORE_BASE_URL}trailer/assets/?trailer=${s.substring(0, s.lastIndexOf(`/`))}`,
+          children: L(`#Broadcast_preroll_trailer_link`),
         }),
     ],
   });
 }
 function $h(e) {
-  let { editModel: t, broadcastEditModel: r } = e,
-    i = n(() => r?.GetPrerollVideo());
+  let { editModel: n, broadcastEditModel: r } = e,
+    i = t(() => r?.GetPrerollVideo());
   return (0, X.jsxs)(`div`, {
-    className: V(j, Ka),
+    className: H(M, Ga),
     children: [
-      (0, X.jsx)(`div`, { children: F(`#Broadcast_preroll_desc`) }),
-      (0, X.jsx)(L, {
+      (0, X.jsx)(`div`, { children: L(`#Broadcast_preroll_desc`) }),
+      (0, X.jsx)(R, {
         type: `text`,
-        placeholder: F(`#Broadcast_preroll_prompt`),
+        placeholder: L(`#Broadcast_preroll_prompt`),
         mustBeNumeric: !0,
         rangeMin: 1,
         value: i || ``,
@@ -11699,8 +11704,8 @@ function $h(e) {
       }),
       !!i &&
         (0, X.jsx)(`a`, {
-          href: U.PARTNER_BASE_URL + `apps/landing/` + i,
-          children: F(`#Broadcast_preroll_app_link`),
+          href: W.PARTNER_BASE_URL + `apps/landing/` + i,
+          children: L(`#Broadcast_preroll_app_link`),
         }),
     ],
   });
@@ -11770,18 +11775,18 @@ var eg = class extends Z.Component {
         `#Broadcast_default_title_simple`,
         `#Broadcast_default_title_dev_chat`,
         `#Broadcast_default_title_ama`,
-      ].map((e) => ({ label: F(e), data: e })),
+      ].map((e) => ({ label: L(e), data: e })),
       r = [],
-      i = _o.GetLanguageListForRealms([qa.k_ESteamRealmGlobal]);
+      i = xo.GetLanguageListForRealms([Co.k_ESteamRealmGlobal]);
     for (let e of i) {
-      let t = { label: F(`#language_selection_` + ao(e)), data: e };
+      let t = { label: L(`#language_selection_` + ao(e)), data: e };
       r.push(t);
     }
-    let a = xr.map((t) =>
+    let a = Sr.map((t) =>
       (0, X.jsxs)(
         `div`,
         {
-          className: V(z, ic),
+          className: H(B, ic),
           children: [
             (0, X.jsx)(`input`, {
               type: `radio`,
@@ -11794,7 +11799,7 @@ var eg = class extends Z.Component {
             (0, X.jsx)(`label`, {
               htmlFor: `EventEditor_BroadcastSChat_` + t,
               children: (0, X.jsx)(`span`, {
-                children: F(`#Broadcast_chat_` + t),
+                children: L(`#Broadcast_chat_` + t),
               }),
             }),
           ],
@@ -11803,32 +11808,32 @@ var eg = class extends Z.Component {
       ),
     );
     return (0, X.jsxs)(`div`, {
-      className: ue,
+      className: de,
       children: [
         (0, X.jsxs)(`div`, {
-          className: no,
+          className: io,
           children: [
             (0, X.jsx)(`span`, {
-              className: V(P, Xo),
-              children: F(`#Broadcast_title`),
+              className: H(I, Qo),
+              children: L(`#Broadcast_title`),
             }),
             (0, X.jsx)(`a`, {
-              target: U.IN_CLIENT ? void 0 : `_blank`,
+              target: W.IN_CLIENT ? void 0 : `_blank`,
               href:
-                U.PARTNER_BASE_URL +
+                W.PARTNER_BASE_URL +
                 `doc/marketing/event_tools/sales/livestream`,
-              className: V(ro),
+              className: H(oo),
               children: (0, X.jsx)(`span`, {
-                children: F(`#Broadcast_documentation`),
+                children: L(`#Broadcast_documentation`),
               }),
             }),
           ],
         }),
         (0, X.jsx)(`div`, {
-          className: Hs,
+          className: Bs,
           children: (0, X.jsx)(Y, {
             onChange: this.OnBroadcastOptionChange,
-            label: F(`#Broadcast_option`),
+            label: L(`#Broadcast_option`),
             checked: e.GetEventModel().BHasBroadcastEnabled(),
           }),
         }),
@@ -11837,37 +11842,37 @@ var eg = class extends Z.Component {
             children: [
               (0, X.jsx)(`div`, {
                 className: `ized0rR3LUQ-`,
-                children: F(`#Broadcast_title_title`),
+                children: L(`#Broadcast_title_title`),
               }),
               (0, X.jsxs)(`div`, {
-                className: V(`_0UzWiVhBe8U-`, `nu6c4Lu0A9I-`),
+                className: H(`_0UzWiVhBe8U-`, `nu6c4Lu0A9I-`),
                 children: [
-                  (0, X.jsx)(`p`, { children: F(`#Broadcast_title_desc`) }),
-                  (0, X.jsx)(No, {
+                  (0, X.jsx)(`p`, { children: L(`#Broadcast_title_desc`) }),
+                  (0, X.jsx)(Io, {
                     rgOptions: n,
                     selectedOption: n[0].data,
                     onChange: this.OnTitleChange,
                   }),
                   (0, X.jsx)(`div`, {
-                    children: F(`#Broadcast_option_customtitle`),
+                    children: L(`#Broadcast_option_customtitle`),
                   }),
                   (0, X.jsxs)(`div`, {
                     className: `r0CsBXNrthw-`,
                     children: [
                       (0, X.jsxs)(`div`, {
-                        className: V(`befdhdeb-HY-`, `_7pYGpqdVmMk-`),
+                        className: H(`befdhdeb-HY-`, `_7pYGpqdVmMk-`),
                         children: [
                           (0, X.jsx)(`div`, {
                             style: { width: `400px` },
-                            children: (0, X.jsx)(L, {
-                              placeholder: F(`#Broadcast_use_custom`),
+                            children: (0, X.jsx)(R, {
+                              placeholder: L(`#Broadcast_use_custom`),
                               onChange: this.OnCustomTitleChange,
                               value: this.state.strCustomTitle,
                             }),
                           }),
                           (0, X.jsx)(`div`, {
                             className: `s1sf1GTXia8-`,
-                            children: (0, X.jsx)(No, {
+                            children: (0, X.jsx)(Io, {
                               bDisableMouseOverlay: !0,
                               strDropDownClassName: `ZsXFGEgobIY-`,
                               rgOptions: r,
@@ -11877,28 +11882,28 @@ var eg = class extends Z.Component {
                           }),
                           (0, X.jsx)(`div`, {
                             className: `_8MsFoLxqrO8-`,
-                            children: (0, X.jsx)(rs, {
+                            children: (0, X.jsx)(os, {
                               onClick: () => this.AddTitle(),
-                              children: F(`#Broadcast_add_title`),
+                              children: L(`#Broadcast_add_title`),
                             }),
                           }),
                         ],
                       }),
                       (0, X.jsx)(`p`, {
-                        children: F(`#Sale_option_customtitle_entered`),
+                        children: L(`#Sale_option_customtitle_entered`),
                       }),
                       (0, X.jsx)(`div`, {
-                        className: V(`_0UzWiVhBe8U-`),
+                        className: H(`_0UzWiVhBe8U-`),
                         children: t.localized_broadcast_title.map((e, t) =>
                           e
                             ? (0, X.jsxs)(
                                 `div`,
                                 {
-                                  className: V(`DiEM9fCHxAg-`, `befdhdeb-HY-`),
+                                  className: H(`DiEM9fCHxAg-`, `befdhdeb-HY-`),
                                   children: [
                                     e,
                                     ` (`,
-                                    F(`#language_selection_` + ao(t)),
+                                    L(`#language_selection_` + ao(t)),
                                     `)`,
                                     (0, X.jsx)(`div`, {
                                       style: { marginLeft: `auto` },
@@ -11921,9 +11926,9 @@ var eg = class extends Z.Component {
               }),
               (0, X.jsx)(`div`, {
                 className: `ized0rR3LUQ-`,
-                children: F(`#Broadcast_background`),
+                children: L(`#Broadcast_background`),
               }),
-              (0, X.jsx)(M, {
+              (0, X.jsx)(N, {
                 onClick: this.OnOpenGradientOuterColor,
                 className: `ized0rR3LUQ-`,
                 style: {
@@ -11931,9 +11936,9 @@ var eg = class extends Z.Component {
                     this.props.editModel.GetEventModel().jsondata
                       .broadcast_gradient_outer_color,
                 },
-                children: F(`#Broadcast_GradientOuterColor`),
+                children: L(`#Broadcast_GradientOuterColor`),
               }),
-              (0, X.jsx)(M, {
+              (0, X.jsx)(N, {
                 onClick: this.OnOpenGradientInnerColor,
                 className: `ized0rR3LUQ-`,
                 style: {
@@ -11941,7 +11946,7 @@ var eg = class extends Z.Component {
                     this.props.editModel.GetEventModel().jsondata
                       .broadcast_gradient_inner_color,
                 },
-                children: F(`#Broadcast_GradientInnerColor`),
+                children: L(`#Broadcast_GradientInnerColor`),
               }),
               e.GetEventType() != 36 &&
                 (0, X.jsx)(tg, {
@@ -11953,10 +11958,10 @@ var eg = class extends Z.Component {
               }),
               (0, X.jsx)(`div`, {
                 className: `ized0rR3LUQ-`,
-                children: F(`#Broadcast_chat_title`),
+                children: L(`#Broadcast_chat_title`),
               }),
               (0, X.jsx)(`div`, {
-                className: V(`_0UzWiVhBe8U-`, `nu6c4Lu0A9I-`),
+                className: H(`_0UzWiVhBe8U-`, `nu6c4Lu0A9I-`),
                 children: a,
               }),
               (0, X.jsx)(rg, {
@@ -11969,7 +11974,7 @@ var eg = class extends Z.Component {
               }),
               (0, X.jsx)(`div`, {
                 className: `ized0rR3LUQ-`,
-                children: F(`#Broadcast_artwork`),
+                children: L(`#Broadcast_artwork`),
               }),
               (0, X.jsx)(ya, {
                 clanSteamID: e.GetClanSteamID(),
@@ -11980,20 +11985,20 @@ var eg = class extends Z.Component {
               }),
               (0, X.jsx)(`div`, {
                 className: `ized0rR3LUQ-`,
-                children: F(`#Broadcast_artwork_options`),
+                children: L(`#Broadcast_artwork_options`),
               }),
               (0, X.jsx)(`div`, {
                 className: `_6X-CA8E4ynU-`,
                 children: (0, X.jsx)(Y, {
                   onChange: this.OnBroadcastForceBanner,
-                  label: F(`#Broadcast_artwork_banner`),
-                  tooltip: F(`#Broadcast_artwork_banner_hint`),
+                  label: L(`#Broadcast_artwork_banner`),
+                  tooltip: L(`#Broadcast_artwork_banner_hint`),
                   checked: e.GetEventModel().BHasBroadcastForceBanner(),
                 }),
               }),
               (0, X.jsx)(Ta, {
                 clanSteamID: e.GetClanSteamID(),
-                title: F(`#EventEditor_ArtworkType_broadcast_left`),
+                title: L(`#EventEditor_ArtworkType_broadcast_left`),
                 artworkType: `broadcast_left`,
                 appid: e.GetAppID(),
                 eventModel: e.GetEventModel(),
@@ -12005,7 +12010,7 @@ var eg = class extends Z.Component {
               }),
               (0, X.jsx)(Ta, {
                 clanSteamID: e.GetClanSteamID(),
-                title: F(`#EventEditor_ArtworkType_broadcast_right`),
+                title: L(`#EventEditor_ArtworkType_broadcast_right`),
                 eventModel: e.GetEventModel(),
                 artworkType: `broadcast_right`,
                 appid: e.GetAppID(),
@@ -12021,50 +12026,50 @@ var eg = class extends Z.Component {
     });
   }
 };
-(O([I], eg.prototype, `OnBroadcastOptionChange`, null),
-  O([I], eg.prototype, `OnBroadcastForceBanner`, null),
-  O([I], eg.prototype, `OnChatChange`, null),
-  O([I], eg.prototype, `OnTitleChange`, null),
-  O([I], eg.prototype, `OnCustomTitleChange`, null),
-  O([I], eg.prototype, `OnCustomTitleLanguageChange`, null),
-  O([I], eg.prototype, `AddTitle`, null),
-  O([I], eg.prototype, `RemoveTitle`, null),
-  O([I], eg.prototype, `OnSaleColorChange`, null),
-  O([I], eg.prototype, `OnOpenGradientInnerColor`, null),
-  O([I], eg.prototype, `OnOpenGradientOuterColor`, null),
-  (eg = O([l], eg)));
+(O([A], eg.prototype, `OnBroadcastOptionChange`, null),
+  O([A], eg.prototype, `OnBroadcastForceBanner`, null),
+  O([A], eg.prototype, `OnChatChange`, null),
+  O([A], eg.prototype, `OnTitleChange`, null),
+  O([A], eg.prototype, `OnCustomTitleChange`, null),
+  O([A], eg.prototype, `OnCustomTitleLanguageChange`, null),
+  O([A], eg.prototype, `AddTitle`, null),
+  O([A], eg.prototype, `RemoveTitle`, null),
+  O([A], eg.prototype, `OnSaleColorChange`, null),
+  O([A], eg.prototype, `OnOpenGradientInnerColor`, null),
+  O([A], eg.prototype, `OnOpenGradientOuterColor`, null),
+  (eg = O([s], eg)));
 function tg(e) {
-  let { broadcastEditModel: t } = e,
-    r = n(() => t.GetBroadcastAllowList() || []);
+  let { broadcastEditModel: n } = e,
+    r = t(() => n.GetBroadcastAllowList() || []);
   return (0, X.jsxs)(X.Fragment, {
     children: [
-      (0, X.jsx)(`div`, { className: P, children: F(`#Broadcast_whitelist`) }),
+      (0, X.jsx)(`div`, { className: I, children: L(`#Broadcast_whitelist`) }),
       (0, X.jsxs)(`div`, {
-        className: V(j, Ka),
+        className: H(M, Ga),
         children: [
-          (0, X.jsx)(`div`, { children: F(`#Broadcast_whitelist_desc`) }),
-          (0, X.jsx)(`div`, { children: F(`#Broadcast_option_drag_ttip`) }),
+          (0, X.jsx)(`div`, { children: L(`#Broadcast_whitelist_desc`) }),
+          (0, X.jsx)(`div`, { children: L(`#Broadcast_option_drag_ttip`) }),
           (0, X.jsx)(`div`, {
-            className: xt,
+            className: Ct,
             children: r.map((e) =>
               (0, X.jsx)(ag, { accountid: e }, `broadcastaccountrow_` + e),
             ),
           }),
-          (0, X.jsx)(ng, { broadcastEditModel: t }),
+          (0, X.jsx)(ng, { broadcastEditModel: n }),
           (0, X.jsx)(yc, {
             onButtonClick: async (e) => {
-              let n = new Bo(e);
-              return (t.AddAccountToWhiteList(n.GetAccountID()), !0);
+              let t = new Zo(e);
+              return (n.AddAccountToWhiteList(t.GetAccountID()), !0);
             },
-            buttonText: F(`#Broadcast_whitelist_adduser`),
+            buttonText: L(`#Broadcast_whitelist_adduser`),
           }),
           (0, X.jsx)(`div`, {
-            children: G(
+            children: K(
               `#Broadcast_whitelist_friendcode`,
               (0, X.jsx)(`a`, {
                 target: `_blank`,
-                href: U.COMMUNITY_BASE_URL + `my/friends/add`,
-                children: U.COMMUNITY_BASE_URL + `my/friends/add`,
+                href: W.COMMUNITY_BASE_URL + `my/friends/add`,
+                children: W.COMMUNITY_BASE_URL + `my/friends/add`,
               }),
             ),
           }),
@@ -12077,24 +12082,24 @@ function ng(e) {
   let { broadcastEditModel: t } = e,
     n = Yh();
   return (0, X.jsxs)(`div`, {
-    className: V(Zo),
+    className: H(ts),
     children: [
       (0, X.jsx)(`a`, {
-        onClick: () => t.AddAccountToWhiteList(bs.accountid),
-        className: is,
-        children: F(`#Broadcast_whitelist_addme`),
+        onClick: () => t.AddAccountToWhiteList(Ka.accountid),
+        className: ss,
+        children: L(`#Broadcast_whitelist_addme`),
       }),
       (0, X.jsx)(`a`, {
         onClick: (e) =>
-          uo(
+          mo(
             (0, X.jsx)(`div`, {
-              className: Xs,
+              className: Js,
               children: (n || []).map((e) =>
                 (0, X.jsx)(
-                  so,
+                  uo,
                   {
                     onSelected: () => {
-                      let n = new Bo(e.steamid);
+                      let n = new Zo(e.steamid);
                       t.AddAccountToWhiteList(n.GetAccountID());
                     },
                     children: (0, X.jsxs)(`div`, {
@@ -12114,52 +12119,52 @@ function ng(e) {
             }),
             e,
           ),
-        className: is,
-        children: F(`#Broadcast_whitelist_addfriend`),
+        className: ss,
+        children: L(`#Broadcast_whitelist_addfriend`),
       }),
       (0, X.jsx)(`a`, {
         onClick: () => t.ClearWhiteList(),
-        className: is,
-        children: F(`#Broadcast_whitelist_clear`),
+        className: ss,
+        children: L(`#Broadcast_whitelist_clear`),
       }),
     ],
   });
 }
 function rg(e) {
-  let { editModel: t, broadcastEditModel: r } = e,
-    [i, a, o, s, c, l] = n(() => [
-      t.GetEventModel().jsondata.broadcast_item_drops_enabled,
-      t.GetEventModel().jsondata.broadcast_item_drops_manual,
-      t.GetEventModel().jsondata.broadcast_item_drops_min_watch_time_minutes,
-      t.GetEventModel().jsondata.broadcast_item_drops_details_clan_accountid,
-      t.GetEventModel().jsondata.broadcast_item_drops_details_event_gid,
-      t.GetEventModel().jsondata.broadcast_chat_announcement_giveaway || 0,
+  let { editModel: n, broadcastEditModel: r } = e,
+    [i, a, o, s, c, l] = t(() => [
+      n.GetEventModel().jsondata.broadcast_item_drops_enabled,
+      n.GetEventModel().jsondata.broadcast_item_drops_manual,
+      n.GetEventModel().jsondata.broadcast_item_drops_min_watch_time_minutes,
+      n.GetEventModel().jsondata.broadcast_item_drops_details_clan_accountid,
+      n.GetEventModel().jsondata.broadcast_item_drops_details_event_gid,
+      n.GetEventModel().jsondata.broadcast_chat_announcement_giveaway || 0,
     ]);
   return (0, X.jsxs)(E, {
     requireAdmin: !0,
-    clanSteamID: t.GetClanSteamID(),
-    className: V(To),
+    clanSteamID: n.GetClanSteamID(),
+    className: H(Oo),
     children: [
       (0, X.jsx)(`div`, {
-        className: P,
-        children: `(VO) ` + F(`#Broadcast_DropsTitle`),
+        className: I,
+        children: `(VO) ` + L(`#Broadcast_DropsTitle`),
       }),
-      (0, X.jsx)(B, {
+      (0, X.jsx)(V, {
         onChange: (e) => r.SetDropsEnabled(e),
-        label: F(`#Broadcast_Drops_Enable`),
+        label: L(`#Broadcast_Drops_Enable`),
         checked: !!i,
       }),
       !!i &&
         (0, X.jsxs)(X.Fragment, {
           children: [
-            (0, X.jsx)(B, {
+            (0, X.jsx)(V, {
               onChange: (e) => r.SetItemDropManual(e),
-              label: F(`#Broadcast_Drops_IsManualDrops`),
+              label: L(`#Broadcast_Drops_IsManualDrops`),
               checked: !!a,
             }),
             (0, X.jsx)(`label`, {
               htmlFor: `broadcast_min_mintes`,
-              children: F(`#Broadcast_Drops_Minute`),
+              children: L(`#Broadcast_Drops_Minute`),
             }),
             (0, X.jsx)(`input`, {
               id: `broadcast_min_mintes`,
@@ -12171,11 +12176,11 @@ function rg(e) {
             }),
             (0, X.jsx)(`div`, {
               className: `xR9DWAbxNRc-`,
-              children: F(`#Broadcast_Drops_Details`),
+              children: L(`#Broadcast_Drops_Details`),
             }),
             (0, X.jsx)(`label`, {
               htmlFor: `broadcast_detail_clan_account`,
-              children: F(`#Broadcast_Drops_Details_Account`),
+              children: L(`#Broadcast_Drops_Details_Account`),
             }),
             (0, X.jsx)(`input`, {
               id: `broadcast_detail_clan_account`,
@@ -12187,7 +12192,7 @@ function rg(e) {
             }),
             (0, X.jsx)(`label`, {
               htmlFor: `broadcast_detail_clan_event_gid`,
-              children: F(`#Broadcast_Drops_Details_GID`),
+              children: L(`#Broadcast_Drops_Details_GID`),
             }),
             (0, X.jsx)(`input`, {
               id: `broadcast_detail_clan_event_gid`,
@@ -12198,51 +12203,51 @@ function rg(e) {
           ],
         }),
       (0, X.jsx)(`div`, {
-        className: P,
-        children: `(VO) ` + F(`#Broadcast_ChatAnnouncement_Giveaway_title`),
+        className: I,
+        children: `(VO) ` + L(`#Broadcast_ChatAnnouncement_Giveaway_title`),
       }),
-      (0, X.jsx)(L, {
+      (0, X.jsx)(R, {
         type: `number`,
         value: l,
-        tooltip: F(`#Broadcast_ChatAnnouncement_Giveaway_gid_ttip`),
-        label: F(`#Broadcast_ChatAnnouncement_Giveaway_gid`),
+        tooltip: L(`#Broadcast_ChatAnnouncement_Giveaway_gid_ttip`),
+        label: L(`#Broadcast_ChatAnnouncement_Giveaway_gid`),
         onChange: (e) => r.SetChatAnnouncementGiveawayGID(e.target.value),
       }),
     ],
   });
 }
 function ig(e) {
-  let { editModel: t, broadcastEditModel: r } = e,
-    i = n(() => t.GetEventModel().jsondata.broadcast_display_wide_player),
-    a = n(
-      () => t.GetEventModel().jsondata.broadcast_dispaly_wide_player_allow_chat,
+  let { editModel: n, broadcastEditModel: r } = e,
+    i = t(() => n.GetEventModel().jsondata.broadcast_display_wide_player),
+    a = t(
+      () => n.GetEventModel().jsondata.broadcast_dispaly_wide_player_allow_chat,
     );
   return (0, X.jsxs)(X.Fragment, {
     children: [
-      (0, X.jsx)(`div`, { className: P, children: F(`#Broadcast_WidePlayer`) }),
-      (0, X.jsx)(B, {
+      (0, X.jsx)(`div`, { className: I, children: L(`#Broadcast_WidePlayer`) }),
+      (0, X.jsx)(V, {
         onChange: (e) => r.SetWidePlayerLayout(e),
-        label: F(`#Broadcast_WidePlayer_Use`),
-        tooltip: F(`#Broadcast_WidePlayer_ttip`),
+        label: L(`#Broadcast_WidePlayer_Use`),
+        tooltip: L(`#Broadcast_WidePlayer_ttip`),
         checked: !!i,
       }),
-      (0, X.jsx)(B, {
+      (0, X.jsx)(V, {
         onChange: (e) => r.SetWidePlayerSupportChat(e),
-        label: F(`#Broadcast_WidePlayer_Chat_Use`),
-        tooltip: F(`#Broadcast_WidePlayer_Chat_ttip`),
+        label: L(`#Broadcast_WidePlayer_Chat_Use`),
+        tooltip: L(`#Broadcast_WidePlayer_Chat_ttip`),
         checked: !!a,
         disabled: !i,
       }),
       (0, X.jsxs)(E, {
         requireAdmin: !0,
-        clanSteamID: t.GetClanSteamID(),
-        className: V(To),
+        clanSteamID: n.GetClanSteamID(),
+        className: H(Oo),
         children: [
-          (0, X.jsx)(H, {
-            toolTipContent: F(`#Broadcast_ContentType_Desc`),
+          (0, X.jsx)(U, {
+            toolTipContent: L(`#Broadcast_ContentType_Desc`),
             children: (0, X.jsx)(`div`, {
-              className: P,
-              children: `(VO) ` + F(`#Broadcast_ContentType`),
+              className: I,
+              children: `(VO) ` + L(`#Broadcast_ContentType`),
             }),
           }),
           (0, X.jsx)(sg, {}),
@@ -12252,24 +12257,24 @@ function ig(e) {
   });
 }
 function ag(e) {
-  let { accountid: t } = e,
-    { isLoading: r, data: i } = Va(t),
+  let { accountid: n } = e,
+    { isLoading: r, data: i } = Va(n),
     a = () => new $(b.GetEditModel()),
     o = b.GetEditModel().GetEventModel(),
-    s = n(() => o.jsondata.broadcast_whitelist.indexOf(t)),
-    c = n(() => {
+    s = t(() => o.jsondata.broadcast_whitelist.indexOf(n)),
+    c = t(() => {
       let e = o.jsondata.broadcast_language,
         t = -1;
       return (s >= 0 && e && s < e.length && e[s] !== void 0 && (t = e[s]), t);
     });
   return r
-    ? (0, X.jsx)(C, { size: `small`, string: F(`#Loading`) })
+    ? (0, X.jsx)(C, { size: `small`, string: L(`#Loading`) })
     : i
       ? (0, X.jsxs)(`div`, {
-          className: V(Ns, Xh),
+          className: H(Ns, Xh),
           children: [
             (0, X.jsxs)(`a`, {
-              className: V(Ns, ee),
+              className: H(Ns, ee),
               href: i.GetCommunityProfileURL(),
               target: `_blank`,
               children: [
@@ -12282,29 +12287,29 @@ function ag(e) {
                 i ? i.m_strPlayerName : null,
               ],
             }),
-            (0, X.jsxs)(H, {
-              toolTipContent: F(`#Broadcast_Language_hint`),
+            (0, X.jsxs)(U, {
+              toolTipContent: L(`#Broadcast_Language_hint`),
               children: [
                 (0, X.jsxs)(`span`, {
-                  children: [F(`#EventEditor_Langauge`), `: `],
+                  children: [L(`#EventEditor_Langauge`), `: `],
                 }),
                 (0, X.jsx)(ta, {
                   bAllowUnsetOption: !0,
                   selectedLang: c,
                   fnOnLanguageChanged: (e) =>
-                    a().SetWhiteListAccountLanguage(t, e),
+                    a().SetWhiteListAccountLanguage(n, e),
                 }),
               ],
             }),
-            (0, X.jsx)(og, { accountid: t }),
+            (0, X.jsx)(og, { accountid: n }),
             (0, X.jsx)(`img`, {
-              className: V(Ns, Ss),
+              className: H(Ns, Ss),
               src: ma,
-              onClick: () => a().DeleteWhiteListAccount(t),
+              onClick: () => a().DeleteWhiteListAccount(n),
             }),
           ],
         })
-      : (0, X.jsx)(`div`, { children: F(`#Broadcast_FailedToLoadUser`) });
+      : (0, X.jsx)(`div`, { children: L(`#Broadcast_FailedToLoadUser`) });
 }
 function og(e) {
   let t = new $(b.GetEditModel()),
@@ -12312,36 +12317,36 @@ function og(e) {
       t.SetWhiteListAccountPriority(e.accountid, n.data);
     },
     r = [
-      { label: F(`#Broadcast_Priority_Primary`), data: ei },
-      { label: F(`#Broadcast_Priority_Featured`), data: Wr },
-      { label: F(`#Broadcast_Priority_DefaultFeatured`), data: si },
-      { label: F(`#Broadcast_Priority_General`), data: Gr },
+      { label: L(`#Broadcast_Priority_Primary`), data: zr },
+      { label: L(`#Broadcast_Priority_Featured`), data: Wr },
+      { label: L(`#Broadcast_Priority_DefaultFeatured`), data: Xr },
+      { label: L(`#Broadcast_Priority_General`), data: Ur },
     ],
-    i = t.GetWhiteListAccountPriority(e.accountid, Gr);
-  return (0, X.jsxs)(H, {
-    toolTipContent: F(`#Broadcast_Priority_hint`),
-    className: we,
+    i = t.GetWhiteListAccountPriority(e.accountid, Ur);
+  return (0, X.jsxs)(U, {
+    toolTipContent: L(`#Broadcast_Priority_hint`),
+    className: De,
     children: [
-      (0, X.jsxs)(`span`, { children: [F(`#Broadcast_Priority_label`), `: `] }),
-      (0, X.jsx)(No, { rgOptions: r, selectedOption: i, onChange: n }),
+      (0, X.jsxs)(`span`, { children: [L(`#Broadcast_Priority_label`), `: `] }),
+      (0, X.jsx)(Io, { rgOptions: r, selectedOption: i, onChange: n }),
     ],
   });
 }
 function sg(e) {
   let t = new $(b.GetEditModel()),
     n = [
-      { label: F(`#Broadcast_ContentType_Unknown`), data: void 0 },
-      { label: F(`#Broadcast_ContentType_Live`), data: `live` },
-      { label: F(`#Broadcast_ContentType_Premiere`), data: `premiere` },
-      { label: F(`#Broadcast_ContentType_Encore`), data: `encore` },
+      { label: L(`#Broadcast_ContentType_Unknown`), data: void 0 },
+      { label: L(`#Broadcast_ContentType_Live`), data: `live` },
+      { label: L(`#Broadcast_ContentType_Premiere`), data: `premiere` },
+      { label: L(`#Broadcast_ContentType_Encore`), data: `encore` },
     ],
     r = t.GetBroadcastContentType();
-  return (0, X.jsxs)(H, {
-    toolTipContent: F(`#Broadcast_ContentType_Desc`),
-    className: we,
+  return (0, X.jsxs)(U, {
+    toolTipContent: L(`#Broadcast_ContentType_Desc`),
+    className: De,
     children: [
-      (0, X.jsxs)(`span`, { children: [F(`#Broadcast_ContentType`), `: `] }),
-      (0, X.jsx)(No, {
+      (0, X.jsxs)(`span`, { children: [L(`#Broadcast_ContentType`), `: `] }),
+      (0, X.jsx)(Io, {
         rgOptions: n,
         selectedOption: r,
         onChange: (e) => t.SetBroadcastContentType(e.data),
@@ -12371,12 +12376,12 @@ var cg = class e {
     async InternalLoadDLCAndSoundTracksForAppID(e, t) {
       if (!this.m_mapAppIDToDLCs.has(e) && e != 0)
         try {
-          let n = { origin: self.origin, cc: U.COUNTRY || `US`, l: U.LANGUAGE },
+          let n = { origin: self.origin, cc: W.COUNTRY || `US`, l: W.LANGUAGE },
             r = ``;
           r =
-            Ho() == `partner`
-              ? `${U.PARTNER_BASE_URL}seasonpass/ajaxgetreleasedorupcomingdlc?parentappid=${e}`
-              : U.STORE_BASE_URL + `dlc/` + e + `/ajaxgetdlclist`;
+            Wo() == `partner`
+              ? `${W.PARTNER_BASE_URL}seasonpass/ajaxgetreleasedorupcomingdlc?parentappid=${e}`
+              : W.STORE_BASE_URL + `dlc/` + e + `/ajaxgetdlclist`;
           let i = await Q.default.get(r, { params: n, cancelToken: t?.token }),
             a = [];
           (i.data.dlcs &&
@@ -12399,7 +12404,7 @@ var cg = class e {
               }),
             this.m_mapAppIDToSoundTracks.set(e, a));
         } catch (t) {
-          let n = N(t);
+          let n = P(t);
           console.error(
             `LoadDLCAndSoundTracksForAppID for appid: ` +
               e +
@@ -12418,7 +12423,7 @@ var cg = class e {
       return ((e.s_Singleton ||= new e()), e.s_Singleton);
     }
     constructor() {
-      a(this);
+      o(this);
     }
   },
   lg = `Sj5pbkk23RM-`,
@@ -12483,12 +12488,12 @@ var cg = class e {
     }
     OnRemoveSubSection(e) {
       let { section: t, fnRemoveSection: n } = this.props;
-      A(
-        (0, X.jsx)(R, {
-          strTitle: F(`#EventEmail_Template_EditTitle`),
-          strDescription: F(
+      j(
+        (0, X.jsx)(z, {
+          strTitle: L(`#EventEmail_Template_EditTitle`),
+          strDescription: L(
             `#EventEmail_Template_RemoveSubSection`,
-            F(`#EventEmail_Template_Sub_` + e),
+            L(`#EventEmail_Template_Sub_` + e),
           ),
           onOK: () => {
             (t.RemoveSubSection(e), !t.BHasSomeSubSection() && n && n());
@@ -12498,11 +12503,11 @@ var cg = class e {
       );
     }
     GenerateTemplateRemove(e) {
-      let t = F(`#EventEmail_Template_Sub_` + e);
+      let t = L(`#EventEmail_Template_Sub_` + e);
       return (0, X.jsx)(`div`, {
         className: Og,
-        children: (0, X.jsx)(H, {
-          toolTipContent: F(`#EventEmail_Template_Remove`, t),
+        children: (0, X.jsx)(U, {
+          toolTipContent: L(`#EventEmail_Template_Remove`, t),
           children: (0, X.jsx)(`img`, {
             className: void 0,
             src: ma,
@@ -12522,7 +12527,7 @@ var cg = class e {
         bTemplateEditable: o,
       } = this.props;
       return (0, X.jsxs)(`div`, {
-        className: V(t, gg, Sg),
+        className: H(t, gg, Sg),
         children: [
           e.BHasHeadline() &&
             (0, X.jsxs)(Z.Fragment, {
@@ -12531,7 +12536,7 @@ var cg = class e {
                 (0, X.jsx)(`input`, {
                   type: `text`,
                   className: `_2BYjqkm2wEo-`,
-                  placeholder: F(`#EventEmail_EnterHeadline`),
+                  placeholder: L(`#EventEmail_EnterHeadline`),
                   value: e.GetHeadline(n),
                   onChange: this.OnHeadlineChange,
                 }),
@@ -12543,7 +12548,7 @@ var cg = class e {
                 o && this.GenerateTemplateRemove(`body`),
                 (0, X.jsx)(`textarea`, {
                   className: `idPs2pUwiY0-`,
-                  placeholder: F(`#EventEmail_EnterBodyCopy`),
+                  placeholder: L(`#EventEmail_EnterBodyCopy`),
                   value: e.GetBody(n),
                   rows: 8,
                   onChange: this.OnBodyChange,
@@ -12583,7 +12588,7 @@ var cg = class e {
                         className: `ds5rkAm8HH0-`,
                         children: [
                           (0, X.jsx)(`div`, {
-                            children: F(
+                            children: L(
                               `#EventEditor_InsertYouTube_Placholder`,
                             ),
                           }),
@@ -12594,11 +12599,11 @@ var cg = class e {
                           }),
                           (0, X.jsxs)(`div`, {
                             children: [
-                              F(`#EventEditor_InsertYouTube_UpdateThumbnail`),
+                              L(`#EventEditor_InsertYouTube_UpdateThumbnail`),
                               (0, X.jsx)(`a`, {
                                 href: `https://support.google.com/youtube/answer/72431`,
                                 target: `_blank`,
-                                children: F(
+                                children: L(
                                   `#EventEditor_InsertYouTube_LearnHow`,
                                 ),
                               }),
@@ -12614,11 +12619,11 @@ var cg = class e {
       });
     }
   };
-(O([I], n_.prototype, `OnHeadlineChange`, null),
-  O([I], n_.prototype, `OnBodyChange`, null),
-  O([I], n_.prototype, `OnVideoChange`, null),
-  O([I], n_.prototype, `OnRemoveSubSection`, null),
-  (n_ = O([l], n_)));
+(O([A], n_.prototype, `OnHeadlineChange`, null),
+  O([A], n_.prototype, `OnBodyChange`, null),
+  O([A], n_.prototype, `OnVideoChange`, null),
+  O([A], n_.prototype, `OnRemoveSubSection`, null),
+  (n_ = O([s], n_)));
 var r_ = class extends Z.Component {
   m_cancelSignal = Q.default.CancelToken.source();
   state = { dlcs: void 0 };
@@ -12640,18 +12645,18 @@ var r_ = class extends Z.Component {
   BuildTextOptions() {
     let e = [];
     return (
-      ze.forEach((t) => {
-        e.push((0, X.jsx)(`option`, { value: t, children: F(`#` + t) }, t));
+      Ve.forEach((t) => {
+        e.push((0, X.jsx)(`option`, { value: t, children: L(`#` + t) }, t));
       }),
       e
     );
   }
   BuildDestinationOptions() {
     let e = [];
-    for (let t in Fe)
+    for (let t in Re)
       if (!isNaN(Number(t))) {
-        let n = Ge[t];
-        e.push((0, X.jsx)(`option`, { value: t, children: F(`#` + n) }, n));
+        let n = qe[t];
+        e.push((0, X.jsx)(`option`, { value: t, children: L(`#` + n) }, n));
       }
     return (
       this.state.dlcs === void 0
@@ -12660,7 +12665,7 @@ var r_ = class extends Z.Component {
               `option`,
               {
                 children: (0, X.jsx)(C, {
-                  string: F(`#EventEmail_LoadingDLC`),
+                  string: L(`#EventEmail_LoadingDLC`),
                   size: `small`,
                 }),
               },
@@ -12673,7 +12678,7 @@ var r_ = class extends Z.Component {
                 `option`,
                 {
                   value: t.appid,
-                  children: F(
+                  children: L(
                     `#EventEmail_Destination_DLCPage`,
                     t.name,
                     t.appid,
@@ -12688,24 +12693,24 @@ var r_ = class extends Z.Component {
   }
   OnButtonLocChange(e) {
     let { section: t } = this.props;
-    ze.forEach((n) => {
+    Ve.forEach((n) => {
       n === e.target.value && t.SetButtonTextLock(n);
     });
   }
   OnDestinationChange(e) {
     let { section: t } = this.props,
       n = Number(e.target.value);
-    _(() => {
+    u(() => {
       n < 3
         ? (t.SetButtonDestination(n), t.SetButtonAppOverride(void 0))
-        : (t.SetButtonDestination(Fe.k_EStorePage), t.SetButtonAppOverride(n));
+        : (t.SetButtonDestination(Re.k_EStorePage), t.SetButtonAppOverride(n));
     });
   }
   OnChangeStorePageURL() {
     let { section: e } = this.props;
-    A(
+    j(
       (0, X.jsx)(i_, {
-        strExistingURL: U.STORE_BASE_URL + e.GetDestinationStorePath(),
+        strExistingURL: W.STORE_BASE_URL + e.GetDestinationStorePath(),
         fnUpdateURLOnSuccess: e.SetButtonDestinationStoreURL,
       }),
       window,
@@ -12725,7 +12730,7 @@ var r_ = class extends Z.Component {
           className: fg,
           children: [
             (0, X.jsx)(`span`, {
-              children: F(`#EventEmail_Section_ButtonText`),
+              children: L(`#EventEmail_Section_ButtonText`),
             }),
             (0, X.jsx)(`select`, {
               value: e.GetButtonTextLoc(),
@@ -12737,7 +12742,7 @@ var r_ = class extends Z.Component {
         (0, X.jsxs)(`div`, {
           children: [
             (0, X.jsx)(`span`, {
-              children: F(`#EventEmail_Section_Destination`),
+              children: L(`#EventEmail_Section_Destination`),
             }),
             (0, X.jsx)(`select`, {
               value: r,
@@ -12751,19 +12756,19 @@ var r_ = class extends Z.Component {
             children: [
               (0, X.jsxs)(`span`, {
                 children: [
-                  F(`#EventEmail_Section_EnterSalesPage`),
+                  L(`#EventEmail_Section_EnterSalesPage`),
                   ` `,
                   (0, X.jsx)(q, {
-                    tooltip: F(`#EventEmail_Section_EnterSalesPage_ttip`),
+                    tooltip: L(`#EventEmail_Section_EnterSalesPage_ttip`),
                   }),
                 ],
               }),
               (0, X.jsx)(`span`, {
-                children: U.STORE_BASE_URL + e.GetDestinationStorePath(),
+                children: W.STORE_BASE_URL + e.GetDestinationStorePath(),
               }),
-              (0, X.jsx)(rs, {
+              (0, X.jsx)(os, {
                 onClick: this.OnChangeStorePageURL,
-                children: F(`#EventEmail_Section_UpdateURL`),
+                children: L(`#EventEmail_Section_UpdateURL`),
               }),
             ],
           }),
@@ -12771,24 +12776,24 @@ var r_ = class extends Z.Component {
     });
   }
 };
-(O([I], r_.prototype, `OnButtonLocChange`, null),
-  O([I], r_.prototype, `OnDestinationChange`, null),
-  O([I], r_.prototype, `OnChangeStorePageURL`, null),
-  (r_ = O([l], r_)));
+(O([A], r_.prototype, `OnButtonLocChange`, null),
+  O([A], r_.prototype, `OnDestinationChange`, null),
+  O([A], r_.prototype, `OnChangeStorePageURL`, null),
+  (r_ = O([s], r_)));
 var i_ = class extends Z.Component {
   state = {
-    bIsValid: yt.IsValidStoreURL(this.props.strExistingURL),
+    bIsValid: xt.IsValidStoreURL(this.props.strExistingURL),
     strURL: this.props.strExistingURL ? this.props.strExistingURL : ``,
   };
   OnURLUpdate(e) {
     let t = e.currentTarget.value;
-    this.setState({ bIsValid: yt.IsValidStoreURL(t), strURL: t });
+    this.setState({ bIsValid: xt.IsValidStoreURL(t), strURL: t });
   }
   render() {
     let { fnUpdateURLOnSuccess: e, closeModal: t } = this.props;
-    return (0, X.jsx)(R, {
-      strDescription: F(`#EventEmail_Section_EnterSalesPage_ttip`),
-      strTitle: F(`#EventEmail_Section_UpdateURL`),
+    return (0, X.jsx)(z, {
+      strDescription: L(`#EventEmail_Section_EnterSalesPage_ttip`),
+      strTitle: L(`#EventEmail_Section_UpdateURL`),
       onOK: () => {
         (e(this.state.strURL), t());
       },
@@ -12805,9 +12810,9 @@ var i_ = class extends Z.Component {
     });
   }
 };
-(O([I], i_.prototype, `OnURLUpdate`, null), (i_ = O([l], i_)));
+(O([A], i_.prototype, `OnURLUpdate`, null), (i_ = O([s], i_)));
 function a_(e) {
-  let { clanSteamID: t, section: r, lang: i, bEditor: a, artworkType: o } = e,
+  let { clanSteamID: n, section: r, lang: i, bEditor: a, artworkType: o } = e,
     [s, c] = Z.useState(i),
     l = b.GetEditModel(),
     u = Z.useCallback(
@@ -12816,10 +12821,10 @@ function a_(e) {
       },
       [r],
     ),
-    [d, f, p] = n(() => [
+    [d, f, p] = t(() => [
       r.BHasSomeImage(),
       Qi[o],
-      r.GetEmailImageURLWithFallback(s, t),
+      r.GetEmailImageURLWithFallback(s, n),
     ]);
   return (0, X.jsxs)(`div`, {
     className: void 0,
@@ -12835,7 +12840,7 @@ function a_(e) {
           !!a &&
             (0, X.jsx)(o_, {
               section: r,
-              clanSteamID: t,
+              clanSteamID: n,
               lang: i,
               artworkType: o,
             }),
@@ -12843,7 +12848,7 @@ function a_(e) {
       }),
       d &&
         (0, X.jsx)(va, {
-          clanSteamID: t,
+          clanSteamID: n,
           langOverride: s,
           fnGetImageHash: (e) => r.GetImageHash(e),
           fnOnLanguagePreviewChange: (e) => c(e),
@@ -12885,7 +12890,7 @@ var o_ = class extends Z.Component {
           e.SetImage(n.uploadResult.image_hash + t, n.image.language);
         }
     } catch (e) {
-      console.error(`DoUpload failed:` + N(e).strErrorMsg);
+      console.error(`DoUpload failed:` + P(e).strErrorMsg);
     }
   }
   async OnDropFiles(e) {
@@ -12903,9 +12908,9 @@ var o_ = class extends Z.Component {
                 ` file=` +
                 i.name,
             ),
-            A(
-              (0, X.jsx)(lo, {
-                strDescription: F(`#ImagePicker_Error`, i.name),
+            j(
+              (0, X.jsx)(po, {
+                strDescription: L(`#ImagePicker_Error`, i.name),
               }),
               window,
             )));
@@ -12921,10 +12926,10 @@ var o_ = class extends Z.Component {
       children: [
         (0, X.jsx)(`span`, {
           className: mg,
-          children: F(`#EventEmail_SelectBrandingImage`),
+          children: L(`#EventEmail_SelectBrandingImage`),
         }),
         (0, X.jsx)(`span`, {
-          children: F(`#EventEmail_ImageDimension`, na(t.width), na(t.height)),
+          children: L(`#EventEmail_ImageDimension`, na(t.width), na(t.height)),
         }),
       ],
     });
@@ -12936,11 +12941,11 @@ var o_ = class extends Z.Component {
         try {
           await this.m_clanImageUploader.AddExistingClanImage(e, t);
         } catch (e) {
-          let t = N(e);
+          let t = P(e);
           (console.error(`AddExistingClanImage: ` + t.strErrorMsg, t),
-            A(
-              (0, X.jsx)(lo, {
-                strDescription: F(`#EventError_Code`, t.strErrorMsg),
+            j(
+              (0, X.jsx)(po, {
+                strDescription: L(`#EventError_Code`, t.strErrorMsg),
               }),
               window,
             ));
@@ -12956,7 +12961,7 @@ var o_ = class extends Z.Component {
         children: (0, X.jsx)(C, {
           position: `center`,
           size: `medium`,
-          string: F(`#Loading`),
+          string: L(`#Loading`),
         }),
       });
     let { clanSteamID: t } = this.props,
@@ -12987,11 +12992,11 @@ var o_ = class extends Z.Component {
     });
   }
 };
-(O([I], o_.prototype, `DoUpload`, null),
-  O([I], o_.prototype, `OnDropFiles`, null),
-  O([I], o_.prototype, `RenderInstructions`, null),
-  O([I], o_.prototype, `OnPreviousImageSelected`, null),
-  (o_ = O([l], o_)));
+(O([A], o_.prototype, `DoUpload`, null),
+  O([A], o_.prototype, `OnDropFiles`, null),
+  O([A], o_.prototype, `RenderInstructions`, null),
+  O([A], o_.prototype, `OnPreviousImageSelected`, null),
+  (o_ = O([s], o_)));
 var s_ = new URL(
     `../../../images/applications/community/Logo_Steamworks.png?v=valveisgoodatcaching`,
     import.meta.url,
@@ -13006,13 +13011,13 @@ var s_ = new URL(
     localized_headline: Array(32),
     localized_body: Array(32),
     localized_image: Array(32),
-    button_destination: Fe.k_EEventPage,
+    button_destination: Re.k_EEventPage,
     button_loc_token: `EventEmail_Button_ClickForMoreDetails`,
     video_link: ``,
   },
   f_ = class extends Z.Component {
     GetEmailEditModel() {
-      return new wt(this.props.editModel);
+      return new Et(this.props.editModel);
     }
     render() {
       let { editModel: e } = this.props,
@@ -13046,7 +13051,7 @@ var s_ = new URL(
             children: [
               (0, X.jsxs)(`span`, {
                 className: xg,
-                children: [F(`#LanguageTitle`), `: `],
+                children: [L(`#LanguageTitle`), `: `],
               }),
               (0, X.jsx)(ta, {
                 selectedLang: t,
@@ -13056,11 +13061,11 @@ var s_ = new URL(
             ],
           }),
           (0, X.jsxs)(`div`, {
-            className: V(z, Cg),
+            className: H(B, Cg),
             children: [
               (0, X.jsx)(`span`, {
                 className: xg,
-                children: F(`#EventEmail_Subject`),
+                children: L(`#EventEmail_Subject`),
               }),
               (0, X.jsx)(`input`, {
                 type: `text`,
@@ -13076,22 +13081,22 @@ var s_ = new URL(
             ],
           }),
           (0, X.jsxs)(`div`, {
-            className: V(Tg, Lg),
+            className: H(Tg, Lg),
             children: [
               (0, X.jsx)(`div`, {
-                className: V(lg, Bg),
+                className: H(lg, Bg),
                 children: (0, X.jsx)(`a`, {
-                  href: U.PARTNER_BASE_URL,
+                  href: W.PARTNER_BASE_URL,
                   children: (0, X.jsx)(`img`, { src: s_, className: zg }),
                 }),
               }),
               (0, X.jsx)(`div`, {
-                className: V(Rg),
+                className: H(Rg),
                 children: (0, X.jsx)(`div`, { className: Vg, children: i }),
               }),
               r,
               (0, X.jsxs)(`div`, {
-                className: V(Sg, t_),
+                className: H(Sg, t_),
                 children: [
                   (0, X.jsx)(`b`, { children: `Have Questions?` }),
                   (0, X.jsx)(`br`, {}),
@@ -13100,13 +13105,13 @@ var s_ = new URL(
                 ],
               }),
               (0, X.jsxs)(`div`, {
-                className: V(Rg),
+                className: H(Rg),
                 children: [
                   (0, X.jsx)(`img`, { src: c_, className: Hg }),
                   (0, X.jsx)(`div`, {
                     className: Ug,
                     children: (0, X.jsxs)(`div`, {
-                      children: [`- `, F(`#EventEmail_Developer_SignOff2`)],
+                      children: [`- `, L(`#EventEmail_Developer_SignOff2`)],
                     }),
                   }),
                 ],
@@ -13114,11 +13119,11 @@ var s_ = new URL(
             ],
           }),
           (0, X.jsxs)(`div`, {
-            className: V(Wg),
+            className: H(Wg),
             children: [
               (0, X.jsx)(`span`, {
                 className: Gg,
-                children: F(`#EventEmail_Developer_Footer_Reason`),
+                children: L(`#EventEmail_Developer_Footer_Reason`),
               }),
               (0, X.jsxs)(`div`, {
                 className: Kg,
@@ -13130,23 +13135,23 @@ var s_ = new URL(
                         className: qg,
                         children: (0, X.jsxs)(`strong`, {
                           children: [
-                            F(`#EventEmail_Developer_Footer_Valve`),
+                            L(`#EventEmail_Developer_Footer_Valve`),
                             (0, X.jsx)(`br`, {}),
-                            F(`#EventEmail_Developer_Footer_Valve2`),
+                            L(`#EventEmail_Developer_Footer_Valve2`),
                           ],
                         }),
                       }),
                       (0, X.jsx)(`div`, {
                         className: Jg,
-                        children: F(`#EventEmail_Developer_Footer_Valve3`),
+                        children: L(`#EventEmail_Developer_Footer_Valve3`),
                       }),
                       (0, X.jsx)(`div`, {
                         children: (0, X.jsxs)(`a`, {
-                          className: z,
+                          className: B,
                           href:
-                            (U.IN_CLIENT ? `steam://openurl/` : ``) +
+                            (W.IN_CLIENT ? `steam://openurl/` : ``) +
                             `https://twitter.com/steam_games`,
-                          target: U.IN_CLIENT ? void 0 : `_blank`,
+                          target: W.IN_CLIENT ? void 0 : `_blank`,
                           children: [
                             (0, X.jsx)(`img`, {
                               src: u_,
@@ -13155,7 +13160,7 @@ var s_ = new URL(
                             }),
                             (0, X.jsx)(`div`, {
                               className: Yg,
-                              children: F(
+                              children: L(
                                 `#EventEmail_Developer_Footer_Follow`,
                               ),
                             }),
@@ -13169,17 +13174,17 @@ var s_ = new URL(
             ],
           }),
           (0, X.jsx)(`button`, {
-            className: V(ts, lg),
+            className: H(as, lg),
             onClick: () => {
               n.AddSection(d_);
             },
-            children: F(`#EventEmail_Template_AddSection`),
+            children: L(`#EventEmail_Template_AddSection`),
           }),
         ],
       });
     }
   };
-f_ = O([l], f_);
+f_ = O([s], f_);
 var p_ = class extends Z.Component {
   state = {
     capabilities: void 0,
@@ -13203,7 +13208,7 @@ var p_ = class extends Z.Component {
       this.setState({ capabilities: e, selectedCapability: n }));
   }
   GetEmailEditModel() {
-    return new wt(this.props.editModel);
+    return new Et(this.props.editModel);
   }
   async OnFileChoice(e, t) {
     let n = t.target.files;
@@ -13247,9 +13252,9 @@ var p_ = class extends Z.Component {
         e == `app`
           ? t.GetInternalTargetAppIDs()
           : t.GetInternalTargetPublisherIDs();
-    A(
-      (0, X.jsx)(R, {
-        strTitle: F(
+    j(
+      (0, X.jsx)(z, {
+        strTitle: L(
           e == `app`
             ? `#EventEmail_Developer_ShowApps`
             : `#EventEmail_Developer_ShowPublisher`,
@@ -13271,7 +13276,7 @@ var p_ = class extends Z.Component {
   }
   render() {
     if (!this.state.capabilities)
-      return (0, X.jsx)(C, { string: F(`#Loading`) });
+      return (0, X.jsx)(C, { string: L(`#Loading`) });
     let e = this.GetEmailEditModel(),
       t = this.state.capabilities.map((e) => ({
         value: e,
@@ -13279,11 +13284,11 @@ var p_ = class extends Z.Component {
       })),
       n = yp.PubRights.map((t) =>
         (0, X.jsx)(
-          B,
+          V,
           {
             onChange: (n) => e.UpdateInternalTargetPublisherRights(t.flag, n),
-            label: F(`#PubRight_` + t.token),
-            tooltip: F(`#PubRight_` + t.token + `_Tooltip`),
+            label: L(`#PubRight_` + t.token),
+            tooltip: L(`#PubRight_` + t.token + `_Tooltip`),
             checked: e.BHasInternalTargetingPublisherRight(t.flag),
           },
           `PubRights` + t.flag,
@@ -13293,11 +13298,11 @@ var p_ = class extends Z.Component {
         (e) => ![vp.Download, vp.UploadCDKeys, vp.ManageCEG].includes(e.token),
       ).map((t) =>
         (0, X.jsx)(
-          B,
+          V,
           {
             onChange: (n) => e.UpdateInternalTargetAppRights(t.flag, n),
-            label: F(`#AppRight_` + t.token),
-            tooltip: F(`#AppRight_` + t.token + `_Tooltip`),
+            label: L(`#AppRight_` + t.token),
+            tooltip: L(`#AppRight_` + t.token + `_Tooltip`),
             checked: e.BHasInternalTargetingAppRight(t.flag),
           },
           `AppRights` + t.flag,
@@ -13307,16 +13312,16 @@ var p_ = class extends Z.Component {
       className: Ng,
       children: [
         (0, X.jsx)(`div`, {
-          className: V(P),
+          className: H(I),
           children: (0, X.jsx)(`span`, {
-            className: P,
-            children: F(`#EventEmail_Recipients`),
+            className: I,
+            children: L(`#EventEmail_Recipients`),
           }),
         }),
         (0, X.jsxs)(`div`, {
-          className: V(j, Ka),
+          className: H(M, Ga),
           children: [
-            (0, X.jsx)(`div`, { children: F(`#EventEmail_Recipients_desc`) }),
+            (0, X.jsx)(`div`, { children: L(`#EventEmail_Recipients_desc`) }),
             (0, X.jsx)(`table`, {
               className: Xg,
               children: (0, X.jsxs)(`tbody`, {
@@ -13324,12 +13329,12 @@ var p_ = class extends Z.Component {
                   (0, X.jsxs)(`tr`, {
                     children: [
                       (0, X.jsx)(`th`, {
-                        children: F(`#EventEmail_Developer_IsUrgent`),
+                        children: L(`#EventEmail_Developer_IsUrgent`),
                       }),
                       (0, X.jsx)(`td`, {
-                        children: (0, X.jsx)(B, {
+                        children: (0, X.jsx)(V, {
                           onChange: (t) => e.SetInternalTargetPriority(t),
-                          label: F(`#EventEmail_Developer_IsUrgent_Desc`),
+                          label: L(`#EventEmail_Developer_IsUrgent_Desc`),
                           checked: e.BHasInternalTargetingPriority(),
                         }),
                       }),
@@ -13338,7 +13343,7 @@ var p_ = class extends Z.Component {
                   (0, X.jsxs)(`tr`, {
                     children: [
                       (0, X.jsx)(`th`, {
-                        children: F(`#EventEmail_Developer_PartnerCapability`),
+                        children: L(`#EventEmail_Developer_PartnerCapability`),
                       }),
                       (0, X.jsx)(`td`, {
                         children: (0, X.jsx)(ae._default, {
@@ -13361,13 +13366,13 @@ var p_ = class extends Z.Component {
                   (0, X.jsx)(`tr`, {
                     children: (0, X.jsx)(`th`, {
                       colSpan: 2,
-                      children: F(`#EventEmail_Developer_RightDesc`),
+                      children: L(`#EventEmail_Developer_RightDesc`),
                     }),
                   }),
                   (0, X.jsxs)(`tr`, {
                     children: [
                       (0, X.jsx)(`th`, {
-                        children: F(`#EventEmail_Developer_PublisherRights`),
+                        children: L(`#EventEmail_Developer_PublisherRights`),
                       }),
                       (0, X.jsx)(`td`, { children: n }),
                     ],
@@ -13375,7 +13380,7 @@ var p_ = class extends Z.Component {
                   (0, X.jsxs)(`tr`, {
                     children: [
                       (0, X.jsx)(`th`, {
-                        children: F(`#EventEmail_Developer_AppRights`),
+                        children: L(`#EventEmail_Developer_AppRights`),
                       }),
                       (0, X.jsx)(`td`, { children: r }),
                     ],
@@ -13386,16 +13391,16 @@ var p_ = class extends Z.Component {
             this.state.readingFile && (0, X.jsx)(C, { size: `small` }),
             (0, X.jsx)(`div`, {
               children: (0, X.jsx)(`b`, {
-                children: F(`#EventEmail_Developer_FilterOptional`),
+                children: L(`#EventEmail_Developer_FilterOptional`),
               }),
             }),
             this.state.nDuplicatesRemoved > 0 &&
               (0, X.jsx)(`div`, {
                 className: `EHcr1piLxMU-`,
                 children: (0, X.jsx)(`b`, {
-                  children: F(
+                  children: L(
                     `#EventEmail_Developer_DuplicateRemoved`,
-                    es(this.state.nDuplicatesRemoved),
+                    is(this.state.nDuplicatesRemoved),
                   ),
                 }),
               }),
@@ -13423,7 +13428,7 @@ var p_ = class extends Z.Component {
                             className: `btn_blue_steamui btn_medium`,
                             onClick: () => this.ShowTargets(`app`),
                             children: (0, X.jsx)(`span`, {
-                              children: F(
+                              children: L(
                                 `#EventEmail_Developer_ShowApps`,
                                 e.GetInternalTargetAppCount(),
                               ),
@@ -13433,7 +13438,7 @@ var p_ = class extends Z.Component {
                             className: `btn_blue_steamui btn_medium`,
                             onClick: () => this.ClearTargets(`app`),
                             children: (0, X.jsx)(`span`, {
-                              children: F(
+                              children: L(
                                 `#EventEmail_Developer_ClearApps`,
                                 e.GetInternalTargetAppCount(),
                               ),
@@ -13444,11 +13449,11 @@ var p_ = class extends Z.Component {
                     (0, X.jsxs)(`div`, {
                       className: e_,
                       children: [
-                        F(`#EventEmail_Developer_AddApps`),
+                        L(`#EventEmail_Developer_AddApps`),
                         (0, X.jsx)(`label`, {
                           className: za,
                           htmlFor: `internal_loadappid`,
-                          children: F(`#EventEmail_Developer_SelectFile`),
+                          children: L(`#EventEmail_Developer_SelectFile`),
                         }),
                         (0, X.jsx)(`input`, {
                           ref: this.m_appFileInput,
@@ -13491,7 +13496,7 @@ var p_ = class extends Z.Component {
                             className: `btn_blue_steamui btn_medium`,
                             onClick: () => this.ShowTargets(`publisher`),
                             children: (0, X.jsx)(`span`, {
-                              children: F(
+                              children: L(
                                 `#EventEmail_Developer_ShowPublisher`,
                                 e.GetInternalTargetPublisherCount(),
                               ),
@@ -13501,7 +13506,7 @@ var p_ = class extends Z.Component {
                             className: `btn_blue_steamui btn_medium`,
                             onClick: () => this.ClearTargets(`publisher`),
                             children: (0, X.jsx)(`span`, {
-                              children: F(
+                              children: L(
                                 `#EventEmail_Developer_ClearApps`,
                                 e.GetInternalTargetAppCount(),
                               ),
@@ -13512,11 +13517,11 @@ var p_ = class extends Z.Component {
                     (0, X.jsxs)(`div`, {
                       className: e_,
                       children: [
-                        F(`#EventEmail_Developer_AddPublisher`),
+                        L(`#EventEmail_Developer_AddPublisher`),
                         (0, X.jsx)(`label`, {
                           className: za,
                           htmlFor: `internal_loadpubid`,
-                          children: F(`#EventEmail_Developer_SelectFile`),
+                          children: L(`#EventEmail_Developer_SelectFile`),
                         }),
                         (0, X.jsx)(`input`, {
                           ref: this.m_appFileInput,
@@ -13539,10 +13544,10 @@ var p_ = class extends Z.Component {
     });
   }
 };
-(O([I], p_.prototype, `OnFileChoice`, null),
-  O([I], p_.prototype, `ShowTargets`, null),
-  O([I], p_.prototype, `ClearTargets`, null),
-  (p_ = O([l], p_)));
+(O([A], p_.prototype, `OnFileChoice`, null),
+  O([A], p_.prototype, `ShowTargets`, null),
+  O([A], p_.prototype, `ClearTargets`, null),
+  (p_ = O([s], p_)));
 var m_ = `data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGcAAAAgCAYAAAAPHGYtAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAABo1JREFUeNrsWg1MVlUY/iDTElOcI9ZgZBorV8ywVFYGc05mZQbmMgoNk37NQq3IJZWoLf+l9eMqSQ1lpm4aWgStpauZYbl+wK3EssjKflYmtAyi59Hnbme3e7/v3o9PVtt9t2fnfPe+55x7z3Pe97znvV9cZ2dnKJD/pvTwqji5oLAPiuuAscBwYBDQR7dbgWZgP1APbN9UXXU8mN6uSVwkywEpyShKgTsMMiJJG1AJLAZJLcE0x5gckBKH4i5gCXBOlP3TesqACpAU+M9YkANieqN4GbgpRuPsYLcgqC2Y8i6QI2I4maNjPNYHwJhgL4qSHLmyzcCNUfTVAewGPtHvoUA2EG/o1DKoAEF/B1PvP1q7P0pidjFgwKR/YbPCdBQviSTKOOAR4Mlg6n1YDiYyBQUn92yffbwJXC/L4R6Va1ynFZ4B7FQITvkTyLATGci/xXQ5ZVEQw/NNkeo1wBxgr8D6awDZv026lF7AY8HUe7QcWE1/1I8AZ/lsvxYWMA3t6Q4n0jrw+y9ZIl1mHbAN157G73WoTzX2p1Rc/97D4XegiL4SSAR+VHCxBu0/ls5CFJdG6KoG+muk/wKKc130jkLvTofn4KKqAs4EGqCzyOV556IYCRyEzoMuOv0UDcfrPWpwrQD1nnw//H7dtJyJURBjRWBW+6UWMRTU23kNyNOlvUY7urrJHoi5GAUJuA8YpqwEX3wm8D7uD5DqKOCGCMgwus4No5fr8jh03ZOkU4axE130RkpnDnQud9HhgT5feoOhd772/1vNM6UVEIyNgpgTis5Ccoe/O+jwWm/V2233OGZFhDEYPPRV25kiipZUCHyGBfCz9J6hhapOEm5XfQHwi+r7Hfpnqmmjw8HZSYqMei9N5LMRnr/UflYEEbS8B2x6fI8kvcdgOznDoyDncUxOo+rvArcYZFlSaFy7yHbvCg9jDFTZjLFWq74HqMZLxhtWusV4+TyDnErc+ypM/024v9aDBZ+nSNN6V1rqdA/kTELbCzHGQeMayUo1lXj2g95WVGlp6+3kJPsk5j25LEsWA/swwAqU1iTSb19D4uWv7dmGZFxPwIO1hhnncyCHxEJ3h1ZWPdp0xOis1Fd7miktcsmmTJErJtGz5c4z0XYYdD8Kt6cDDykNZonjPoR+DqM47BSt8QEfBg55zJdN5QQZHR9FkSUX9JZAn5yle/Ptq0WSGGGsJ0Knst0UZsTfYOCCSVkQxuf7kWnAlzakhnFpm/A+DTpyhAwLdZK3Ae7BRbI8WuAYFJcBJPQ3T6E0BvwJoCWka7UzBHZbmSXQPeTA/BGgGEgTihl54IHmy/f6FvapTMMs4FNdZpQ1D/jQCAhOm2CMESiGWI+kstpy27jvFkh9A2xQBFaia7NVPuU7QyBXwRRLLQZNk2sqFlF8oANWOBrmZZK0h2XqfJMeRv1XDwTR7a0i0Pcl2uTzFbkxNF/ZhblntrzEg3VZZ7ocPEOOYfH9lFHZ4NJ2qebgbrTjgr9WVsf95UU/h1D7pHwNcIWmaSJITgYGmcG9woWY8SgalRFYGIGYHyLsN+wvQecl65kabZFO0mm2GlpFgX4maCGsVJrLkulh5rBJh3O6++26vMTrftnDw8o9oSo3/DbtTVwJV+HeMb0EQ+nlwD0+3n2fBx1OwgytuiaFsAXG/YYuzj83dbvlHMN7VaqeJ+s4OanAH4beUN0fjT4GObl6w4VNAAbooL/eV+JT4SeTk8+Hy3lpJXCD2yg/Wo56psx6iM+JqfegczOQ4kJ6nbEao5VsIylrCSOmSlsgwDNVqc2qUnWIjFNgMM9lzvZAd7fGWWEsds+Ws0tuaxY6YqT1nNId7S7tuC/lQzdLbXv6nJQOY3MNJ+N0VuK3pQsUznKFblHqyMk9fGeQ5vZxry5c+sbwBq3qa6vDpLdAp0LP1d+4ZWVCzBCbi2uEntuSnXKVzV6y0qtt8fi3iu/fsX9ihu5y5ZgOiEi/UoU+pwSpTe97ziKRYaVbUpQ+4QphFvkVnQPGKwLhSlgXxZj8ZFAeTH1kMVMgjMsftd3PVfi3TMm6zSLlauWWRkUxZnnwLce/5YSUiMzWOcKSVUoq8nzTIh+7TKT5lVqvB7BAgj94/D/cmuHe2rSvvBrDcU6SHRDTRXIMgnjGuDfk/J3GqxxXXmxC8J+1GLg1hxQGPyfM1UHL6z8/g7/jdgc5Zp4rdOpTrflHdivHZv6RnYfYbYEL60ZyAul++UeAAQDyv2dSS4HffQAAAABJRU5ErkJggg==`,
   h_ = (e) => {
     let [t, n] = (0, Z.useState)(e ? void 0 : !1);
@@ -13569,7 +13574,7 @@ var m_ = `data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGcAAAAgCAYAAAAPHGYtAAAA
     async HintLoadIsAppReleaseInSteamChina(e, t) {
       if (this.m_mapAppToSCVisibility.has(e))
         return this.m_mapAppToSCVisibility.get(e);
-      let n = U.COMMUNITY_BASE_URL + `ogg/${e}/ajaxisvisibleinsc`;
+      let n = W.COMMUNITY_BASE_URL + `ogg/${e}/ajaxisvisibleinsc`;
       try {
         let r = await Q.default.get(n, {
           withCredentials: !0,
@@ -13581,7 +13586,7 @@ var m_ = `data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGcAAAAgCAYAAAAPHGYtAAAA
             !!r.data.visible
           );
       } catch (e) {
-        let t = N(e);
+        let t = P(e);
         console.error(`HintLoadIsAppReleaseInSteamChina: ` + t.strErrorMsg, t);
       }
       return !1;
@@ -13592,16 +13597,16 @@ var m_ = `data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGcAAAAgCAYAAAAPHGYtAAAA
     }
   };
 function __(e) {
-  let { editModel: t } = e,
+  let { editModel: n } = e,
     r = Zi(),
-    i = new wt(t).GetSectionObj(0),
-    [a, o] = n(() => [i.GetHeadline(r), i.GetBody(r)]);
+    i = new Et(n).GetSectionObj(0),
+    [a, o] = t(() => [i.GetHeadline(r), i.GetBody(r)]);
   return (0, X.jsx)(`div`, {
     className: _g,
     children: (0, X.jsx)(`div`, {
       className: Tg,
       children: (0, X.jsxs)(`div`, {
-        className: V(gg, Sg),
+        className: H(gg, Sg),
         children: [
           (0, X.jsx)(`p`, {
             children: `This description and location information is automatically injected into the registration and reminder emails`,
@@ -13629,11 +13634,13 @@ function __(e) {
 }
 var v_ = `XzFUOm8Kn9I-`;
 function y_(e, t) {
-  return e.BHasEmailEnabled() || e.clanSteamID.GetAccountID() == ui()
-    ? !0
-    : (K.IS_OGG || K.IS_VALVE_GROUP) && !!t?.valve_admin;
+  return e.BIsCreatorHomeSaleLanding()
+    ? !1
+    : e.BHasEmailEnabled() || e.clanSteamID.GetAccountID() == ui()
+      ? !0
+      : (F.IS_OGG || F.IS_VALVE_GROUP) && !!t?.valve_admin;
 }
-var b_ = l((e) => {
+var b_ = s((e) => {
     let { editModel: t } = e,
       { bHasValidatedEmail: n } = xi(),
       { data: r } = Si(t.GetClanAccountID());
@@ -13645,25 +13652,25 @@ var b_ = l((e) => {
           className: pg,
           children: [
             (0, X.jsxs)(`div`, {
-              className: V(no),
+              className: H(io),
               children: [
                 (0, X.jsx)(`span`, {
-                  className: V(P, Xo),
-                  children: F(`#EventEmail_FeatureTitle`),
+                  className: H(I, Qo),
+                  children: L(`#EventEmail_FeatureTitle`),
                 }),
                 (0, X.jsx)(`a`, {
                   href: `#`,
-                  className: V(ro),
+                  className: H(oo),
                   children: (0, X.jsx)(`span`, {
-                    children: F(`#selectimage_see_documentation`),
+                    children: L(`#selectimage_see_documentation`),
                   }),
                 }),
               ],
             }),
             (0, X.jsx)(`div`, {
-              className: V(j),
+              className: H(M),
               children: (0, X.jsx)(Y, {
-                label: F(`#EventEmail_EnableEmailOption`),
+                label: L(`#EventEmail_EnableEmailOption`),
                 onChange: (t) => {
                   let { editModel: n } = e,
                     r = n.GetClanSteamID().GetAccountID();
@@ -13694,7 +13701,7 @@ var b_ = l((e) => {
                   ui() === t.GetClanAccountID()
                     ? (0, X.jsx)(__, { editModel: t })
                     : (0, X.jsx)(X.Fragment, {
-                        children: K.IS_VALVE_GROUP
+                        children: F.IS_VALVE_GROUP
                           ? (0, X.jsx)(f_, { editModel: t })
                           : (0, X.jsx)(C_, { editModel: t }),
                       }),
@@ -13702,7 +13709,7 @@ var b_ = l((e) => {
               (0, X.jsx)(x_, { editModel: t }),
               i &&
                 (0, X.jsx)(D, {
-                  children: K.IS_VALVE_GROUP
+                  children: F.IS_VALVE_GROUP
                     ? (0, X.jsx)(p_, { editModel: t })
                     : (0, X.jsxs)(Z.Fragment, {
                         children: [
@@ -13720,7 +13727,7 @@ var b_ = l((e) => {
     h_(e.editModel.GetAppID())
       ? (0, X.jsx)(`div`, {
           className: aa,
-          children: F(`#EventEmail_SteamChina_Warning`),
+          children: L(`#EventEmail_SteamChina_Warning`),
         })
       : null,
   S_ = class extends Z.Component {
@@ -13738,54 +13745,54 @@ var b_ = l((e) => {
         this.m_cancelSignal,
       )
         .then((e) => {
-          A(
-            (0, X.jsx)(R, {
-              strTitle: F(`#EventDisplay_Share_Success`),
+          j(
+            (0, X.jsx)(z, {
+              strTitle: L(`#EventDisplay_Share_Success`),
               onOK: () => {},
               onCancel: () => {},
               bAlertDialog: !0,
-              children: F(`#EventEmail_TestEmailQueue`),
+              children: L(`#EventEmail_TestEmailQueue`),
             }),
             window,
           );
         })
         .catch((e) => {
-          A((0, X.jsx)(lo, { children: N(e).strErrorMsg }), window);
+          j((0, X.jsx)(po, { children: P(e).strErrorMsg }), window);
         });
     }
     OnTestEmail(e) {
       let { editModel: t } = this.props;
       (e.preventDefault(),
         this.props.bHasValidatedEmail && !t.BIsDirtyType(x.jsondata_email)
-          ? zs(
-              (0, X.jsx)(R, {
-                strTitle: F(`#EventEmail_Test_Email`),
+          ? Ls(
+              (0, X.jsx)(z, {
+                strTitle: L(`#EventEmail_Test_Email`),
                 onOK: this.FireTestEmail,
                 onCancel: () => {},
-                children: G(
+                children: K(
                   `#EventEmail_Send_TestEmail_Desc`,
                   (0, X.jsx)(`a`, {
-                    target: U.IN_CLIENT ? void 0 : `blank`,
-                    href: U.STORE_BASE_URL + `account/`,
-                    children: U.STORE_BASE_URL + `account/`,
+                    target: W.IN_CLIENT ? void 0 : `blank`,
+                    href: W.STORE_BASE_URL + `account/`,
+                    children: W.STORE_BASE_URL + `account/`,
                   }),
                 ),
               }),
-              W(e),
+              G(e),
             )
           : t.BIsDirtyType(x.jsondata_email)
-            ? A(
-                (0, X.jsx)(lo, { children: F(`#EventEmail_Test_Dirty`) }),
+            ? j(
+                (0, X.jsx)(po, { children: L(`#EventEmail_Test_Dirty`) }),
                 window,
               )
-            : A(
-                (0, X.jsx)(lo, {
-                  children: G(
+            : j(
+                (0, X.jsx)(po, {
+                  children: K(
                     `#EventEmail_Test_Email_Fail`,
                     (0, X.jsx)(`a`, {
-                      target: U.IN_CLIENT ? void 0 : `blank`,
-                      href: U.STORE_BASE_URL + `account/`,
-                      children: U.STORE_BASE_URL + `account/`,
+                      target: W.IN_CLIENT ? void 0 : `blank`,
+                      href: W.STORE_BASE_URL + `account/`,
+                      children: W.STORE_BASE_URL + `account/`,
                     }),
                   ),
                 }),
@@ -13793,11 +13800,11 @@ var b_ = l((e) => {
               ));
     }
     OnPrepareEmail(e) {
-      A((0, X.jsx)(D_, { editModel: this.props.editModel }), W(e));
+      j((0, X.jsx)(D_, { editModel: this.props.editModel }), G(e));
     }
     OnSetupAndFireEmailConfirm(e) {
-      zs(
-        (0, X.jsx)(R, {
+      Ls(
+        (0, X.jsx)(z, {
           strTitle: `(VO) Setup and Send Email`,
           onOK: () =>
             this.setState({ bSettingUp: !0 }, this.OnSetupAndFireEmail),
@@ -13806,13 +13813,13 @@ var b_ = l((e) => {
             children: `(VO) Be thoughtful. Talk to Alden or Adil if not sure. By pressing this, we will setup a database entry to fire this email in its current form and target. Double check the audience make sense and the localization looks good. This will also begin firing immediately.`,
           }),
         }),
-        W(e),
+        G(e),
       );
     }
     async OnSetupAndFireEmail() {
       let { editModel: e } = this.props;
       try {
-        let t = K.IS_VALVE_GROUP
+        let t = F.IS_VALVE_GROUP
           ? await b.SetupInternalPartnerCommunication(
               this.m_cancelSignal,
               e.GetClanSteamID(),
@@ -13824,9 +13831,9 @@ var b_ = l((e) => {
               e.GetGID(),
               this.m_cancelSignal,
             );
-        A(
-          (0, X.jsxs)(R, {
-            strTitle: F(`#EventDisplay_Share_Success`),
+        j(
+          (0, X.jsxs)(z, {
+            strTitle: L(`#EventDisplay_Share_Success`),
             onOK: () => {},
             onCancel: () => {},
             bAlertDialog: !0,
@@ -13841,11 +13848,11 @@ var b_ = l((e) => {
           window,
         );
       } catch (e) {
-        let t = N(e);
+        let t = P(e);
         (console.error(`OnSetupAndFireEmail failed: ` + t.strErrorMsg),
-          A(
-            (0, X.jsx)(R, {
-              strTitle: F(`#Error_Message`),
+          j(
+            (0, X.jsx)(z, {
+              strTitle: L(`#Error_Message`),
               onOK: () => {},
               onCancel: () => {},
               bAlertDialog: !0,
@@ -13875,10 +13882,10 @@ var b_ = l((e) => {
         children: [
           (0, X.jsxs)(`a`, {
             onClick: this.OnTestEmail,
-            className: is,
+            className: ss,
             children: [
               this.state.bSettingUp && (0, X.jsx)(C, { size: `small` }),
-              F(`#EventEmail_Control_TestEmail`),
+              L(`#EventEmail_Control_TestEmail`),
             ],
           }),
           t &&
@@ -13891,33 +13898,33 @@ var b_ = l((e) => {
           t &&
             !n?.valve_admin &&
             (0, X.jsx)(`div`, {
-              children: F(`#EventEmail_Ready_ValveRequiredToSend`),
+              children: L(`#EventEmail_Ready_ValveRequiredToSend`),
             }),
           !t &&
             (0, X.jsx)(`a`, {
               onClick: this.OnPrepareEmail,
               className: `ugkEbNZ8MZc-`,
-              children: F(`#EventEmail_Control_Prepare`),
+              children: L(`#EventEmail_Control_Prepare`),
             }),
         ],
       });
     }
   };
-(O([I], S_.prototype, `FireTestEmail`, null),
-  O([I], S_.prototype, `OnTestEmail`, null),
-  O([I], S_.prototype, `OnPrepareEmail`, null),
-  O([I], S_.prototype, `OnSetupAndFireEmailConfirm`, null),
-  O([I], S_.prototype, `OnSetupAndFireEmail`, null),
-  (S_ = O([l], S_)));
-var C_ = l((e) => {
+(O([A], S_.prototype, `FireTestEmail`, null),
+  O([A], S_.prototype, `OnTestEmail`, null),
+  O([A], S_.prototype, `OnPrepareEmail`, null),
+  O([A], S_.prototype, `OnSetupAndFireEmailConfirm`, null),
+  O([A], S_.prototype, `OnSetupAndFireEmail`, null),
+  (S_ = O([s], S_)));
+var C_ = s((e) => {
     let { editModel: t } = e,
       n = (e) => {
         let t = [],
-          n = ko.Get().GetApp(e)?.GetName();
+          n = Mo.Get().GetApp(e)?.GetName();
         return (
-          ve.forEach((e) =>
+          xe.forEach((e) =>
             t.push(
-              (0, X.jsx)(`option`, { value: e, children: F(`#` + e, n) }, e),
+              (0, X.jsx)(`option`, { value: e, children: L(`#` + e, n) }, e),
             ),
           ),
           t
@@ -13927,18 +13934,18 @@ var C_ = l((e) => {
         e.editModel.SetCurEditLanguage(t);
       },
       i = (e) => {
-        ve.forEach((n) => {
-          n === e.target.value && new wt(t).SetSubjectTextLoc(n);
+        xe.forEach((n) => {
+          n === e.target.value && new Et(t).SetSubjectTextLoc(n);
         });
       },
-      a = new wt(t),
+      a = new Et(t),
       o = n(t.GetAppID()),
       s = t.GetCurEditLanguage(),
       c = t.GetAppID(),
       [l] = Ha(c, { include_basic_info: !0 });
     if (!l)
       return (0, X.jsx)(C, {
-        string: F(`#Loading`),
+        string: L(`#Loading`),
         position: `center`,
         size: `small`,
       });
@@ -13965,7 +13972,7 @@ var C_ = l((e) => {
         let e = a.GetSomeCreatorTarget(),
           t = l.GetAllCreatorClanIDs().find((t) => t == e);
         if (t) {
-          let e = Bo.InitFromClanID(t, U.EUNIVERSE),
+          let e = Zo.InitFromClanID(t, W.EUNIVERSE),
             n = pi.GetCreatorHome(e);
           if (n) {
             let e = `developer`;
@@ -13983,11 +13990,11 @@ var C_ = l((e) => {
       className: _g,
       children: [
         (0, X.jsxs)(`div`, {
-          className: V(z, Cg),
+          className: H(B, Cg),
           children: [
             (0, X.jsx)(`span`, {
               className: xg,
-              children: F(`#EventEmail_Subject`),
+              children: L(`#EventEmail_Subject`),
             }),
             (0, X.jsx)(`select`, {
               className: wg,
@@ -14002,7 +14009,7 @@ var C_ = l((e) => {
           children: [
             (0, X.jsxs)(`span`, {
               className: xg,
-              children: [F(`#LanguageTitle`), `: `],
+              children: [L(`#LanguageTitle`), `: `],
             }),
             (0, X.jsx)(ta, {
               selectedLang: s,
@@ -14015,17 +14022,17 @@ var C_ = l((e) => {
           className: Tg,
           children: [
             (0, X.jsx)(`div`, {
-              className: V(vg, lg),
+              className: H(vg, lg),
               children: (0, X.jsx)(`img`, { src: m_ }),
             }),
             (0, X.jsxs)(`div`, {
-              className: V(hg, void 0, Eg),
+              className: H(hg, void 0, Eg),
               children: [
                 (0, X.jsx)(`div`, {
                   className: jg,
-                  children: F(`#EventEmail_Hello`, F(`#EventEmail_UserName`)),
+                  children: L(`#EventEmail_Hello`, L(`#EventEmail_UserName`)),
                 }),
-                (0, X.jsx)(`div`, { className: Mg, children: F(f, g) }),
+                (0, X.jsx)(`div`, { className: Mg, children: L(f, g) }),
                 !p &&
                   (0, X.jsx)(`a`, {
                     className: `_5GrDXiuhSWk-`,
@@ -14054,39 +14061,39 @@ var C_ = l((e) => {
             (0, X.jsxs)(`div`, {
               className: Dg,
               children: [
-                (0, X.jsx)(`div`, { children: F(m) }),
+                (0, X.jsx)(`div`, { children: L(m) }),
                 (0, X.jsx)(`span`, {
-                  children: F(`#EventEmail_Footer_Game`, g),
+                  children: L(`#EventEmail_Footer_Game`, g),
                 }),
                 (0, X.jsx)(`div`, {
-                  children: F(`#EventEmail_Footer_OptOut_Desc_Game`),
+                  children: L(`#EventEmail_Footer_OptOut_Desc_Game`),
                 }),
                 (0, X.jsxs)(`span`, {
                   children: [
                     (0, X.jsx)(`a`, {
                       href: `#`,
-                      children: F(`#EventEmail_Footer_OptOut_Target`, g),
+                      children: L(`#EventEmail_Footer_OptOut_Target`, g),
                     }),
-                    ` ` + F(`#EventEmail_Footer_OptOut_Or`) + ` `,
+                    ` ` + L(`#EventEmail_Footer_OptOut_Or`) + ` `,
                     (0, X.jsx)(`a`, {
                       href: `#`,
-                      children: F(`#EventEmail_Footer_Optout_All`),
+                      children: L(`#EventEmail_Footer_Optout_All`),
                     }),
                   ],
                 }),
               ],
             }),
             (0, X.jsxs)(`div`, {
-              className: V(yg, z),
+              className: H(yg, B),
               children: [
                 (0, X.jsx)(`img`, { src: l_ }),
                 (0, X.jsxs)(`div`, {
                   children: [
                     (0, X.jsx)(`div`, {
-                      children: F(`#EventEmail_Footer_LegalWithAddress_Line1`),
+                      children: L(`#EventEmail_Footer_LegalWithAddress_Line1`),
                     }),
                     (0, X.jsx)(`div`, {
-                      children: F(`#EventEmail_Footer_LegalWithAddress_Line2`),
+                      children: L(`#EventEmail_Footer_LegalWithAddress_Line2`),
                     }),
                   ],
                 }),
@@ -14100,7 +14107,7 @@ var C_ = l((e) => {
   w_ = class extends Z.Component {
     state = {};
     GetEmailEditModel() {
-      return new wt(this.props.editModel);
+      return new Et(this.props.editModel);
     }
     async componentDidMount() {
       let e = await mi.LoadClanInfoForClanSteamID(
@@ -14116,40 +14123,40 @@ var C_ = l((e) => {
       let { editModel: e, permissions: t } = this.props;
       if (!t?.support_user) return null;
       if (!this.state.clanInfo)
-        return (0, X.jsx)(C, { string: F(`#Loading`), size: `medium` });
+        return (0, X.jsx)(C, { string: L(`#Loading`), size: `medium` });
       let n = this.GetEmailEditModel();
       return (0, X.jsxs)(`div`, {
-        className: V(To, Ng),
+        className: H(Oo, Ng),
         children: [
           (0, X.jsx)(`div`, {
-            className: V(P),
+            className: H(I),
             children: (0, X.jsx)(`span`, {
-              className: P,
-              children: F(`#EventEmail_Filter`),
+              className: I,
+              children: L(`#EventEmail_Filter`),
             }),
           }),
           (0, X.jsxs)(`div`, {
-            className: V(j, Ka),
+            className: H(M, Ga),
             children: [
-              (0, X.jsx)(`div`, { children: F(`#EventEmail_Filter_Desc`) }),
+              (0, X.jsx)(`div`, { children: L(`#EventEmail_Filter_Desc`) }),
               !!this.state.clanInfo.is_ogg &&
                 (0, X.jsx)(Y, {
                   onChange: (e) => this.GetEmailEditModel().SetFilterIRTopN(e),
-                  label: F(`#EventEmail_Filter_IR`),
+                  label: L(`#EventEmail_Filter_IR`),
                   checked: n.BIsIRTopNFiltering(),
                 }),
               !!this.state.clanInfo.is_ogg &&
                 (0, X.jsx)(Y, {
                   onChange: (e) =>
                     this.GetEmailEditModel().SetFilterWishlist(e),
-                  label: F(`#EventEmail_Filter_Wishlist`),
+                  label: L(`#EventEmail_Filter_Wishlist`),
                   checked: n.BIsWishListFiltering(),
                 }),
-              (0, X.jsx)(L, {
+              (0, X.jsx)(R, {
                 type: `number`,
                 min: `0`,
                 max: `99`,
-                label: F(`#EventEmail_Filter_ControlGroup`),
+                label: L(`#EventEmail_Filter_ControlGroup`),
                 value: n.GetControlGroupPercent(),
                 onChange: this.OnControlGroupSpinnerChange,
               }),
@@ -14159,14 +14166,14 @@ var C_ = l((e) => {
       });
     }
   };
-(O([I], w_.prototype, `OnControlGroupSpinnerChange`, null), (w_ = O([l], w_)));
+(O([A], w_.prototype, `OnControlGroupSpinnerChange`, null), (w_ = O([s], w_)));
 var T_ = class extends Z.Component {
   state = { bLoadingCreator: !0 };
   m_cancelSignal = Q.default.CancelToken.source();
   async LoadCreatorHome() {
     this.state.bLoadingCreator || this.setState({ bLoadingCreator: !0 });
     let { editModel: e } = this.props;
-    ko.Get().QueueAppRequest(e.GetAppID(), { include_basic_info: !0 });
+    Mo.Get().QueueAppRequest(e.GetAppID(), { include_basic_info: !0 });
     let t = [];
     ((
       await pi.LoadCreatorHomeListForAppIncludeHiddden(
@@ -14174,7 +14181,7 @@ var T_ = class extends Z.Component {
         this.m_cancelSignal,
       )
     ).forEach((e) => {
-      let n = Bo.InitFromClanID(e.clan_account_id, U.EUNIVERSE);
+      let n = Zo.InitFromClanID(e.clan_account_id, W.EUNIVERSE);
       t.push(pi.LoadCreatorHome(n, !1, this.m_cancelSignal));
     }),
       Promise.all(t).then((e) => {
@@ -14190,7 +14197,7 @@ var T_ = class extends Z.Component {
       this.LoadCreatorHome();
   }
   GetEmailEditModel() {
-    return new wt(this.props.editModel);
+    return new Et(this.props.editModel);
   }
   BuildCreatorHomeToggle(e) {
     let t = [],
@@ -14199,21 +14206,21 @@ var T_ = class extends Z.Component {
       t.push((0, X.jsx)(C, {}, `EmailRecipientControls_creator`));
     else {
       let { editModel: r } = this.props,
-        i = new wt(r);
+        i = new Et(r);
       (pi.GetCreatorHomeListForAppIncludeHidden(r.GetAppID()).forEach((r) => {
         let a = pi.GetCreatorHomeByID(r);
         if (a && !n.some((e) => e.clan_account_id === a.GetClanAccountID())) {
           let o = (0, X.jsxs)(`a`, {
-              target: U.IN_CLIENT ? void 0 : `_blank`,
+              target: W.IN_CLIENT ? void 0 : `_blank`,
               href: a.GetCreatorHomeURL(r.type),
               children: [
-                a.BIsHidden() ? F(`#EventEmail_CreatorHidden`) + ` ` : ``,
+                a.BIsHidden() ? L(`#EventEmail_CreatorHidden`) + ` ` : ``,
                 a.GetName(),
               ],
             }),
             s = (0, X.jsx)(E_, {
               audience: a.GetNumFollowers(),
-              label: G(`#EventEmail_Recipients_follower_creator`, o),
+              label: K(`#EventEmail_Recipients_follower_creator`, o),
             });
           (t.push(
             (0, X.jsx)(
@@ -14233,13 +14240,13 @@ var T_ = class extends Z.Component {
             e?.support_user &&
               ((s = (0, X.jsx)(E_, {
                 valveOnly: !0,
-                label: G(`#EventEmail_Recipients_player_creator`, o),
+                label: K(`#EventEmail_Recipients_player_creator`, o),
               })),
               t.push(
                 (0, X.jsx)(
                   `span`,
                   {
-                    className: V(To),
+                    className: H(Oo),
                     children: (0, X.jsx)(Y, {
                       onChange: (e) =>
                         this.GetEmailEditModel().SetTargetingCreatorPlayer(
@@ -14263,7 +14270,7 @@ var T_ = class extends Z.Component {
             (0, X.jsx)(
               `div`,
               {
-                children: G(
+                children: K(
                   `#EventEmail_Recipients_NoCreatorHome`,
                   (0, X.jsx)(`a`, {
                     href: `https://partner.steamgames.com/doc/store/creator_homepage`,
@@ -14279,39 +14286,39 @@ var T_ = class extends Z.Component {
   }
   render() {
     let { editModel: e } = this.props,
-      t = new wt(e),
+      t = new Et(e),
       { permissions: n } = this.props;
     return (0, X.jsxs)(`div`, {
       className: Ng,
       children: [
         (0, X.jsx)(`div`, {
-          className: V(P),
+          className: H(I),
           children: (0, X.jsx)(`span`, {
-            className: P,
-            children: F(`#EventEmail_Recipients`),
+            className: I,
+            children: L(`#EventEmail_Recipients`),
           }),
         }),
         (0, X.jsxs)(`div`, {
-          className: V(j, Ka),
+          className: H(M, Ga),
           children: [
-            (0, X.jsx)(`div`, { children: F(`#EventEmail_Recipients_desc`) }),
+            (0, X.jsx)(`div`, { children: L(`#EventEmail_Recipients_desc`) }),
             (0, X.jsx)(Y, {
               onChange: (e) =>
                 this.GetEmailEditModel().SetTargetingExistingPlayer(e),
-              label: F(`#EventEmail_Recipients_players`),
+              label: L(`#EventEmail_Recipients_players`),
               checked: t.BIsTargetingGamePlayers(),
             }),
             (0, X.jsx)(Y, {
               onChange: (e) =>
                 this.GetEmailEditModel().SetTargetingGameWishlist(e),
-              label: F(`#EventEmail_Recipients_wishlist`),
+              label: L(`#EventEmail_Recipients_wishlist`),
               checked: t.BIsTargetingGameWishlisters(),
             }),
             (0, X.jsx)(Y, {
               onChange: (e) =>
                 this.GetEmailEditModel().SetTargetingGameFollower(e),
               label: (0, X.jsx)(E_, {
-                label: F(`#EventEmail_Recipients_follower`),
+                label: L(`#EventEmail_Recipients_follower`),
                 audience: mi.GetClanMemberCount(e.GetAppID()),
               }),
               checked: t.BIsTargetingGameFollowers(),
@@ -14319,7 +14326,7 @@ var T_ = class extends Z.Component {
             (0, X.jsx)(Y, {
               onChange: (e) => this.GetEmailEditModel().SetExcludeGameOwners(e),
               label: (0, X.jsx)(E_, {
-                label: F(`#EventEmail_Recipients_exclude_owners`),
+                label: L(`#EventEmail_Recipients_exclude_owners`),
               }),
               checked: t.BIsExcludingGameOwners(),
             }),
@@ -14327,7 +14334,7 @@ var T_ = class extends Z.Component {
               onChange: (e) =>
                 this.GetEmailEditModel().SetOwnersWithNoPlaytime(e),
               label: (0, X.jsx)(E_, {
-                label: F(`#EventEmail_Recipients_no_playtime`),
+                label: L(`#EventEmail_Recipients_no_playtime`),
               }),
               checked: t.BIsTargetingGameOwnersWithoutPlaytime(),
             }),
@@ -14338,7 +14345,7 @@ var T_ = class extends Z.Component {
     });
   }
 };
-T_ = O([l], T_);
+T_ = O([s], T_);
 var E_ = class extends Z.Component {
     render() {
       let { valveOnly: e, label: t } = this.props;
@@ -14349,7 +14356,7 @@ var E_ = class extends Z.Component {
             children: [e && (0, X.jsx)(`span`, { children: `(VO) ` }), t],
           }),
           (0, X.jsx)(`span`, {
-            children: this.props.audience !== void 0 && es(this.props.audience),
+            children: this.props.audience !== void 0 && is(this.props.audience),
           }),
         ],
       });
@@ -14376,7 +14383,7 @@ var E_ = class extends Z.Component {
     }
     OnLockEmail() {
       let { editModel: e } = this.props;
-      (new wt(e).LockEmail(),
+      (new Et(e).LockEmail(),
         this.setState({ state: `saving` }, () => {
           b.SaveModel(e.GetClanSteamID()).then((e) => {
             this.setState({ state: `done` });
@@ -14386,61 +14393,61 @@ var E_ = class extends Z.Component {
     render() {
       switch (this.state.state) {
         case `loading`:
-          return (0, X.jsx)(R, {
-            strTitle: F(`#EventEmail_Preparation_Title`),
+          return (0, X.jsx)(z, {
+            strTitle: L(`#EventEmail_Preparation_Title`),
             onOK: this.props.closeModal,
             onCancel: this.props.closeModal,
             closeModal: this.props.closeModal,
             children: (0, X.jsx)(C, {}),
           });
         case `ready`:
-          return (0, X.jsx)(R, {
-            strTitle: F(`#EventEmail_Preparation_Title`),
-            strDescription: F(`#EventEmail_Preparation_Desc`),
+          return (0, X.jsx)(z, {
+            strTitle: L(`#EventEmail_Preparation_Title`),
+            strDescription: L(`#EventEmail_Preparation_Desc`),
             onOK: this.OnLockEmail,
             onCancel: this.props.closeModal,
           });
         case `readywithwarning`:
-          return (0, X.jsx)(R, {
-            strTitle: F(`#EventEmail_Preparation_Title`),
-            strDescription: F(`#EventEmail_Preparation_Desc`),
+          return (0, X.jsx)(z, {
+            strTitle: L(`#EventEmail_Preparation_Title`),
+            strDescription: L(`#EventEmail_Preparation_Desc`),
             onOK: this.OnLockEmail,
             onCancel: this.props.closeModal,
             closeModal: this.props.closeModal,
             children: (0, X.jsxs)(`div`, {
               children: [
                 (0, X.jsx)(`p`, {
-                  children: F(`#EventEmail_Preparation_DescWarning`),
+                  children: L(`#EventEmail_Preparation_DescWarning`),
                 }),
                 (0, X.jsx)(`ol`, { children: this.state.warning }),
               ],
             }),
           });
         case `unsaved`:
-          return (0, X.jsx)(lo, {
-            strTitle: F(`#EventEmail_Preparation_Title`),
-            strDescription: F(`#EventEmail_Preparation_Unsaved`),
+          return (0, X.jsx)(po, {
+            strTitle: L(`#EventEmail_Preparation_Title`),
+            strDescription: L(`#EventEmail_Preparation_Unsaved`),
             closeModal: this.props.closeModal,
           });
         case `saving`:
-          return (0, X.jsx)(R, {
-            strTitle: F(`#EventEmail_Preparation_Title`),
-            strDescription: F(`#EventEmail_Preparation_InProcess`),
+          return (0, X.jsx)(z, {
+            strTitle: L(`#EventEmail_Preparation_Title`),
+            strDescription: L(`#EventEmail_Preparation_InProcess`),
             onOK: this.props.closeModal,
             onCancel: this.props.closeModal,
             children: (0, X.jsx)(C, {}),
           });
         case `done`:
-          return (0, X.jsx)(R, {
-            strTitle: F(`#EventEmail_Preparation_Title`),
-            strDescription: F(`#EventEmail_Preparation_Done`),
+          return (0, X.jsx)(z, {
+            strTitle: L(`#EventEmail_Preparation_Title`),
+            strDescription: L(`#EventEmail_Preparation_Done`),
             onOK: this.props.closeModal,
             onCancel: this.props.closeModal,
           });
         default:
-          return (0, X.jsx)(lo, {
-            strTitle: F(`#EventEmail_Preparation_Title`),
-            strDescription: F(`#EventEmail_Preparation_Error`),
+          return (0, X.jsx)(po, {
+            strTitle: L(`#EventEmail_Preparation_Title`),
+            strDescription: L(`#EventEmail_Preparation_Error`),
             closeModal: this.props.closeModal,
             children: (0, X.jsxs)(`div`, {
               children: [
@@ -14449,7 +14456,7 @@ var E_ = class extends Z.Component {
                   (0, X.jsxs)(`div`, {
                     children: [
                       (0, X.jsx)(`p`, {
-                        children: F(`#EventEmail_Preparation_DescWarning`),
+                        children: L(`#EventEmail_Preparation_DescWarning`),
                       }),
                       (0, X.jsx)(`ol`, { children: this.state.warning }),
                     ],
@@ -14460,7 +14467,7 @@ var E_ = class extends Z.Component {
       }
     }
   };
-(O([I], D_.prototype, `OnLockEmail`, null), (D_ = O([l], D_)));
+(O([A], D_.prototype, `OnLockEmail`, null), (D_ = O([s], D_)));
 var O_ = 300,
   k_ = class extends Z.Component {
     state = { rtimeLastRefresh: 0, bRefreshing: !1 };
@@ -14476,17 +14483,17 @@ var O_ = 300,
     }
     async RefreshStats() {
       let { editModel: e } = this.props,
-        t = U.COMMUNITY_BASE_URL + `eventemail/ajaxgetpartneremailstats`,
+        t = W.COMMUNITY_BASE_URL + `eventemail/ajaxgetpartneremailstats`,
         n = {
           clanid: e.GetClanSteamID().GetAccountID(),
           gidevent: e.GetGID(),
-          sessionid: ss(),
+          sessionid: Za(),
         };
       try {
         let e = await Q.default.get(t, { params: n, withCredentials: !0 });
         this.setState({ stats: e.data.result, bRefreshing: !1 });
       } catch (e) {
-        this.setState({ bRefreshing: !1, err_msg: N(e).strErrorMsg });
+        this.setState({ bRefreshing: !1, err_msg: P(e).strErrorMsg });
       }
     }
     componentDidMount() {
@@ -14510,14 +14517,14 @@ var O_ = 300,
         return (0, X.jsx)(`div`, {});
       if (this.state.err_msg)
         return (0, X.jsxs)(`div`, {
-          className: ue,
+          className: de,
           children: [
             (0, X.jsx)(`div`, {
-              className: P,
-              children: F(`#EventEmail_Stats_Title`),
+              className: I,
+              children: L(`#EventEmail_Stats_Title`),
             }),
             (0, X.jsx)(`div`, {
-              className: V(j, Ka),
+              className: H(M, Ga),
               children: (0, X.jsx)(`span`, {
                 className: v_,
                 children: this.state.err_msg,
@@ -14527,49 +14534,49 @@ var O_ = 300,
         });
       if (!this.state.stats)
         return (0, X.jsxs)(`div`, {
-          className: ue,
+          className: de,
           children: [
             (0, X.jsx)(`div`, {
-              className: P,
-              children: F(`#EventEmail_Stats_Title`),
+              className: I,
+              children: L(`#EventEmail_Stats_Title`),
             }),
             (0, X.jsx)(`div`, {
-              className: V(j, Ka),
+              className: H(M, Ga),
               children: (0, X.jsx)(C, {}),
             }),
           ],
         });
       let t = this.state.stats;
       return (0, X.jsxs)(`div`, {
-        className: ue,
+        className: de,
         children: [
           (0, X.jsxs)(`div`, {
-            className: P,
+            className: I,
             children: [
-              F(`#EventEmail_Stats_Title`),
+              L(`#EventEmail_Stats_Title`),
               this.state.bRefreshing && (0, X.jsx)(C, { size: `small` }),
             ],
           }),
           (0, X.jsxs)(`div`, {
-            className: V(j, Ka),
+            className: H(M, Ga),
             children: [
               (0, X.jsx)(`div`, {
-                className: Eo,
-                children: F(
+                className: ko,
+                children: L(
                   `#EventEmail_Stats_State`,
-                  F(`#EventEmail_Stats_State_` + t.state),
+                  L(`#EventEmail_Stats_State_` + t.state),
                 ),
               }),
               t.state == `sending` &&
                 (0, X.jsx)(`div`, {
-                  children: F(
+                  children: L(
                     `#EventEmail_Stats_Started`,
                     Os(t.rtime_start_firing),
                   ),
                 }),
               (t.state == `complete` || t.state == `aborted`) &&
                 (0, X.jsx)(`div`, {
-                  children: F(
+                  children: L(
                     `#EventEmail_Stats_Completed`,
                     Os(t.rtime_start_firing),
                     Os(t.rtime_stop_firing),
@@ -14577,7 +14584,7 @@ var O_ = 300,
                 }),
               t.state == `window_closed` &&
                 (0, X.jsx)(`div`, {
-                  children: F(
+                  children: L(
                     `#EventEmail_Stats_WindowClosed`,
                     Os(t.rtime_stop_firing),
                   ),
@@ -14586,41 +14593,41 @@ var O_ = 300,
                 (0, X.jsxs)(Z.Fragment, {
                   children: [
                     (0, X.jsx)(`div`, {
-                      children: F(
+                      children: L(
                         `#EventEmail_Stats_Examined`,
-                        t.accounts_examined?.toLocaleString(Zs()) ?? 0,
+                        t.accounts_examined?.toLocaleString(Xs()) ?? 0,
                       ),
                     }),
                     (0, X.jsx)(`div`, {
-                      children: F(
+                      children: L(
                         `#EventEmail_Stats_Duplicates`,
-                        t.accounts_duplicates?.toLocaleString(Zs()) ?? 0,
+                        t.accounts_duplicates?.toLocaleString(Xs()) ?? 0,
                       ),
                     }),
                     (0, X.jsx)(`div`, {
-                      children: F(
+                      children: L(
                         `#EventEmail_Stats_Emailed`,
-                        t.accounts_emailed?.toLocaleString(Zs()) ?? 0,
+                        t.accounts_emailed?.toLocaleString(Xs()) ?? 0,
                       ),
                     }),
                     (0, X.jsx)(`div`, {
-                      children: F(
+                      children: L(
                         `#EventEmail_Stats_Skipped`,
-                        t.accounts_not_emailed?.toLocaleString(Zs()) ?? 0,
+                        t.accounts_not_emailed?.toLocaleString(Xs()) ?? 0,
                       ),
                     }),
                     (0, X.jsx)(`div`, {
-                      children: F(
+                      children: L(
                         `#EventEmail_Stats_Failed`,
-                        t.accounts_email_failed?.toLocaleString(Zs()) ?? 0,
+                        t.accounts_email_failed?.toLocaleString(Xs()) ?? 0,
                       ),
                     }),
                   ],
                 }),
               (0, X.jsx)(`div`, {
-                children: F(
+                children: L(
                   `#EventEmail_Stats_Last_Refresh_Time`,
-                  _s(this.state.rtimeLastRefresh),
+                  ys(this.state.rtimeLastRefresh),
                 ),
               }),
             ],
@@ -14629,317 +14636,348 @@ var O_ = 300,
       });
     }
   };
-(O([I], k_.prototype, `RefreshIfNeeded`, null),
-  O([I], k_.prototype, `RefreshStats`, null),
-  (k_ = O([l], k_)));
+(O([A], k_.prototype, `RefreshIfNeeded`, null),
+  O([A], k_.prototype, `RefreshStats`, null),
+  (k_ = O([s], k_)));
 var A_ = `-t8zrhkJpVk-`;
 function j_(e) {
   let t = h_(e.appid);
-  return e.appid ? t : K.IS_ALLOWED_SC;
+  return e.appid ? t : F.IS_ALLOWED_SC;
 }
-var M_ = l((e) => {
+var M_ = s((e) => {
   let { editModel: t } = e,
-    n = gr(t.GetEventType()),
+    n = wr(t.GetEventType()),
     { data: r } = Si(t.GetClanAccountID()),
     i = t.BHasTag(`curator`);
   return (0, X.jsxs)(`div`, {
-    className: us,
+    className: fs,
     children: [
       (0, X.jsxs)(`div`, {
-        className: V(ks),
+        className: H(ks),
         children: [
           (0, X.jsx)(L_, { editModel: t }),
           (0, X.jsx)(bn, { bHideEndRange: !n, editModel: t }),
           !!t.BHasTag(`steam_award_nomination_request`) && (0, X.jsx)(Pn, {}),
           (0, X.jsx)(I_, { editModel: t }),
           (!i || r?.valve_admin) && (0, X.jsx)(N_, { editModel: t }),
-          (0, X.jsx)(`div`, { className: cs }),
+          (0, X.jsx)(`div`, { className: us }),
         ],
       }),
       (0, X.jsxs)(`div`, {
-        className: V(it, as),
+        className: H(ot, cs),
         children: [
           (0, X.jsx)(`span`, {
-            className: P,
-            children: F(`#EventEditor_Time_Zone`),
+            className: I,
+            children: L(`#EventEditor_Time_Zone`),
           }),
-          F(`#EventEditor_Time_ttip`),
+          L(`#EventEditor_Time_ttip`),
         ],
       }),
     ],
   });
 });
 function N_(e) {
-  let { editModel: t } = e,
+  let { editModel: n } = e,
     r = Z.useRef(void 0),
     i = Z.useCallback(
       (e) => {
-        t.GetAppID() == 593110 && t.BHasTag(`hide_library_overview`) && e
-          ? A(
-              (0, X.jsx)(R, {
-                strTitle: F(`#EventEditor_GenericAreYouSure`),
+        n.GetAppID() == 593110 && n.BHasTag(`hide_library_overview`) && e
+          ? j(
+              (0, X.jsx)(z, {
+                strTitle: L(`#EventEditor_GenericAreYouSure`),
                 strDescription: `Showing on the library home page will pin this event into the first spot in the 'Whats New' section for ALL Steam Library. Are you sure this is an Steam update that applies to all Steam Library users? Be thoughtful.`,
-                onOK: () => t.ClearTags([`hide_library_overview`]),
+                onOK: () => n.ClearTags([`hide_library_overview`]),
                 onCancel: () =>
                   r?.current?.setState({ checked: !r.current.checked }),
               }),
               window,
             )
-          : t.SetTag(`hide_library_overview`, !e);
+          : n.SetTag(`hide_library_overview`, !e);
       },
-      [t],
+      [n],
     ),
     a = (e) => {
-      t.SetLibrarySpotlight(e);
+      n.SetLibrarySpotlight(e);
     },
-    [o, s, c, l, u, d, f, p, m] = n(() => [
-      t.BIsAllowedOnLibraryOverview(),
-      t.BIsAllowedOnLibraryDetail(),
-      t.BIsAllowedOnStore(),
-      t.GetCategoryAsString(),
-      !t.GetEventModel().BHasTag(`hide_library_detail`),
-      !t.GetEventModel().BHasTag(`hide_library_overview`),
-      t.GetEventModel().BShowLibrarySpotlight(),
-      !t.GetEventModel().BHasTag(`hide_store`),
-      t.GetEventModel().BHasTag(`workshop`),
+    [o, s, c, l, u, d, f, p, m, h] = t(() => [
+      n.BIsAllowedOnLibraryOverview(),
+      n.BIsAllowedOnLibraryDetail(),
+      n.BIsAllowedOnStore(),
+      n.GetCategoryAsString(),
+      !n.GetEventModel().BHasTag(`hide_library_detail`),
+      !n.GetEventModel().BHasTag(`hide_library_overview`),
+      n.GetEventModel().BShowLibrarySpotlight(),
+      !n.GetEventModel().BHasTag(`hide_store`),
+      n.GetEventModel().BHasTag(`workshop`),
+      n.BIsCreatorHomeSaleLanding(),
     ]);
   return (0, X.jsx)(`div`, {
-    className: ue,
+    className: de,
     children: (0, X.jsxs)(`div`, {
       className: ks,
       children: [
         (0, X.jsx)(`div`, {
-          className: P,
-          children: F(`#EventEditor_Options_Title`),
+          className: I,
+          children: L(`#EventEditor_Options_Title`),
         }),
         (0, X.jsxs)(`div`, {
-          className: V(j, Ka),
+          className: H(M, Ga),
           children: [
-            (0, X.jsx)(`div`, {
-              className: Eo,
-              children: G(
-                `#EventEditor_Options_Show_Warning`,
-                (0, X.jsx)(`a`, {
-                  href: `https://help.steampowered.com/faqs/view/6862-8119-C23E-EA7B`,
-                  target: U.IN_CLIENT ? void 0 : `_blank`,
-                  children: F(`#EventEditor_Options_Show_WarningLink`),
-                }),
-              ),
-            }),
-            (0, X.jsx)(Y, {
-              onChange: (e) => t.SetTag(`hide_store`, !e),
-              label: F(`#EventEditor_Options_Show_Store`),
-              checked: c ? p : !1,
-              description: c
-                ? void 0
-                : F(`#EventEditor_Options_WontDisplayHere`, l),
-              disabled: !c,
-            }),
-            (0, X.jsx)(P_, { editModel: t }),
-            (0, X.jsx)(Y, {
-              onChange: i,
-              label: F(`#EventEditor_Options_Show_Library_Overview`),
-              checked: o ? d : !1,
-              description: o
-                ? F(`#EventEditor_Options_Show_Library_Overview_Desc`)
-                : F(`#EventEditor_Options_WontDisplayHere`, l),
-              disabled: !o,
-              ref: r,
-            }),
-            (0, X.jsx)(Y, {
-              onChange: (e) => t.SetTag(`hide_library_detail`, !e),
-              label: F(`#EventEditor_Options_Show_Library_Detail`),
-              checked: s ? u : !1,
-              description: s
-                ? void 0
-                : F(`#EventEditor_Options_WontDisplayHere`, l),
-              disabled: !s,
-            }),
-            (0, X.jsx)(`div`, {
-              className: P,
-              children: F(`#EventEditor_Options_Special_Desc`),
-            }),
-            (0, X.jsx)(Y, {
-              onChange: a,
-              label: F(`#EventEditor_Options_Library_Spotlight_Label`),
-              checked: f,
-              description: F(`#EventEditor_Options_Library_Spotlight_Desc`),
-              disabled: !u || !s,
-            }),
-            (0, X.jsx)(`div`, {
-              className: P,
-              children: F(`#EventEditor_Options_Desc`),
-            }),
-            (0, X.jsx)(Y, {
-              onChange: (e) => t.SetTag(`workshop`, e),
-              label: F(`#EventEditor_Options_Workshop_Label`),
-              checked: m,
-              description: F(`#EventEditor_Options_Workshop_Desc`),
-            }),
-            !1,
-            (0, X.jsx)(U_, { editModel: t }),
-            (0, X.jsx)(V_, { editModel: t }),
+            !h &&
+              (0, X.jsxs)(X.Fragment, {
+                children: [
+                  (0, X.jsx)(`div`, {
+                    className: `xR9DWAbxNRc-`,
+                    children: K(
+                      `#EventEditor_Options_Show_Warning`,
+                      (0, X.jsx)(`a`, {
+                        href: `https://help.steampowered.com/faqs/view/6862-8119-C23E-EA7B`,
+                        target: W.IN_CLIENT ? void 0 : `_blank`,
+                        children: L(`#EventEditor_Options_Show_WarningLink`),
+                      }),
+                    ),
+                  }),
+                  (0, X.jsx)(Y, {
+                    onChange: (e) => n.SetTag(`hide_store`, !e),
+                    label: L(`#EventEditor_Options_Show_Store`),
+                    checked: c ? p : !1,
+                    description: c
+                      ? void 0
+                      : L(`#EventEditor_Options_WontDisplayHere`, l),
+                    disabled: !c,
+                  }),
+                ],
+              }),
+            (0, X.jsx)(P_, { editModel: n }),
+            !h &&
+              (0, X.jsxs)(X.Fragment, {
+                children: [
+                  (0, X.jsx)(Y, {
+                    onChange: i,
+                    label: L(`#EventEditor_Options_Show_Library_Overview`),
+                    checked: o ? d : !1,
+                    description: o
+                      ? L(`#EventEditor_Options_Show_Library_Overview_Desc`)
+                      : L(`#EventEditor_Options_WontDisplayHere`, l),
+                    disabled: !o,
+                    ref: r,
+                  }),
+                  (0, X.jsx)(Y, {
+                    onChange: (e) => n.SetTag(`hide_library_detail`, !e),
+                    label: L(`#EventEditor_Options_Show_Library_Detail`),
+                    checked: s ? u : !1,
+                    description: s
+                      ? void 0
+                      : L(`#EventEditor_Options_WontDisplayHere`, l),
+                    disabled: !s,
+                  }),
+                  (0, X.jsx)(`div`, {
+                    className: `ized0rR3LUQ-`,
+                    children: L(`#EventEditor_Options_Special_Desc`),
+                  }),
+                  (0, X.jsx)(Y, {
+                    onChange: a,
+                    label: L(`#EventEditor_Options_Library_Spotlight_Label`),
+                    checked: f,
+                    description: L(
+                      `#EventEditor_Options_Library_Spotlight_Desc`,
+                    ),
+                    disabled: !u || !s,
+                  }),
+                  (0, X.jsx)(`div`, {
+                    className: `ized0rR3LUQ-`,
+                    children: L(`#EventEditor_Options_Desc`),
+                  }),
+                  (0, X.jsx)(Y, {
+                    onChange: (e) => n.SetTag(`workshop`, e),
+                    label: L(`#EventEditor_Options_Workshop_Label`),
+                    checked: m,
+                    description: L(`#EventEditor_Options_Workshop_Desc`),
+                  }),
+                  !1,
+                  (0, X.jsx)(U_, { editModel: n }),
+                ],
+              }),
+            (0, X.jsx)(V_, { editModel: n }),
           ],
         }),
-        (0, X.jsx)(F_, { editModel: t }),
+        (0, X.jsx)(F_, { editModel: n }),
       ],
     }),
   });
 }
-var P_ = l((e) => {
+var P_ = s((e) => {
     let { editModel: t } = e,
       { data: n } = Si(t.GetClanAccountID());
-    if (!n?.valve_admin || K.IS_OGG || !t.BHasSaleEnabled()) return null;
-    let r = U.STORE_BASE_URL + `specials/`;
+    if (!n?.valve_admin || F.IS_OGG || !t.BHasSaleEnabled()) return null;
+    let r = W.STORE_BASE_URL + `specials/`;
     return (0, X.jsx)(`div`, {
-      className: V(j, To),
+      className: H(M, Oo),
       children: (0, X.jsx)(Y, {
-        onChange: (e) => t.SetTag(vr, e),
+        onChange: (e) => t.SetTag(Pr, e),
         label: `(VO) Hide this sale from the Specials page carousel`,
         tooltip: `Affects the sale events carousel on ` + r,
-        checked: t.GetEventModel().BHasTag(vr),
+        checked: t.GetEventModel().BHasTag(Pr),
         description: `Live sale pages are listed in the sale events carousel on the store's Specials page. Turn this on to keep this sale out of that carousel. The store takes a few minutes to pick up the change.`,
       }),
     });
   }),
-  F_ = l((e) => {
-    let { editModel: t } = e,
-      { data: r } = Si(t.GetClanAccountID()),
+  F_ = s((e) => {
+    let { editModel: n } = e,
+      { data: r } = Si(n.GetClanAccountID()),
       i = !!r?.valve_admin,
       a = Z.useRef(void 0),
-      o = t.GetEventType(),
-      [s] = n(() => [t.GetEventModel().jsondata.country_restriction]);
+      o = n.GetEventType(),
+      [s, c] = t(() => [
+        n.GetEventModel().jsondata.country_restriction,
+        n.BIsCreatorHomeSaleLanding(),
+      ]);
     if (!i) return null;
-    let c = (e) => {
-        t.BHasSaleEnabled() && e && !t.BHasTag(`mod_hide_store`)
-          ? A(
-              (0, X.jsx)(R, {
-                strTitle: F(`#EventEditor_Options_Hide_Store`),
+    let l = (e) => {
+        n.BHasSaleEnabled() && e && !n.BHasTag(`mod_hide_store`)
+          ? j(
+              (0, X.jsx)(z, {
+                strTitle: L(`#EventEditor_Options_Hide_Store`),
                 strDescription: `There is an active sale on this event. Setting this flag will HIDE the sale page completely. Are you sure?`,
-                onOK: () => t.AddTag(`mod_hide_store`),
+                onOK: () => n.AddTag(`mod_hide_store`),
                 onCancel: () => a.current.SetChecked(!1, !1),
               }),
               window,
             )
-          : t.SetTag(`mod_hide_store`, e);
+          : n.SetTag(`mod_hide_store`, e);
       },
-      l =
-        t.GetAppID() == 1675200
+      u =
+        n.GetAppID() == 1675200
           ? `Deck`
-          : t.GetAppID() == 4165890
+          : n.GetAppID() == 4165890
             ? `Frame`
             : void 0;
     return (0, X.jsxs)(X.Fragment, {
       children: [
         (0, X.jsx)(`div`, {
-          className: P,
-          children: F(`#EventEditor_Options_Moderation`),
+          className: I,
+          children: L(`#EventEditor_Options_Moderation`),
         }),
         (0, X.jsxs)(`div`, {
-          className: V(j, Ka, To),
+          className: H(M, Ga, Oo),
           children: [
-            (0, X.jsx)(Y, {
-              onChange: (e) => t.SetTag(`mod_hide_library_overview`, e),
-              label: F(`#EventEditor_Options_Hide_Library_Overview`),
-              checked: t.GetEventModel().BHasTag(`mod_hide_library_overview`),
-            }),
-            (0, X.jsx)(Y, {
-              onChange: (e) => t.SetTag(`mod_hide_library_detail`, e),
-              label: F(`#EventEditor_Options_Hide_Library_Detail`),
-              checked: t.GetEventModel().BHasTag(`mod_hide_library_detail`),
-            }),
-            (0, X.jsx)(Y, {
-              onChange: c,
-              ref: a,
-              label: F(`#EventEditor_Options_Hide_Store`),
-              checked: t.GetEventModel().BHasTag(`mod_hide_store`),
-            }),
-            !!K.IS_OGG &&
-              (0, X.jsx)(Y, {
-                onChange: (e) => t.SetSteamStoreSpotlight(e),
-                label: `(VO) Allow Spotlight on Steam Store Product Page`,
-                checked: t.BAllowedSteamStoreSpotlight(),
-                description: `Allows the partner to upload a store spotlight artwork to be shown on the product page for upto a week from the event start.`,
-              }),
-            !!Wh(t.GetEventModel(), i) &&
-              (0, X.jsx)(Y, {
-                onChange: (e) => t.SetTag(`vo_sale_store_capsules`, e),
-                label: `(VO) Let Partners Upload Store Capsules for this Sale`,
-                checked: t.GetEventModel().BHasTag(`vo_sale_store_capsules`),
-                description: `Opens the store capsule uploader on the artwork tab to everyone who can edit this event. We can always reach it ourselves without this; turning it off hides it from them again but keeps whatever they uploaded.`,
-              }),
-            (0, X.jsx)(Y, {
-              onChange: (e) => t.SetLibraryHomeSpotlight(e),
-              label: `(VO) Force Spotlight on Library Home`,
-              checked: t.BHasLibaryHomeSpotlight(),
-              disabled: !t.BHasSpotlightArtwork(),
-              description: `Shows the spotlight artwork in the 'Whats New' section at the top of the library home for all owners.`,
-            }),
-            (0, X.jsx)(Y, {
-              onChange: (e) => t.SetTag(`blog`, e),
-              label: `(VO) Mark as Blog for Valve Game Teams`,
-              checked: t.GetEventModel().BHasTag(`blog`),
-              description: `Add the 'blog' tag to this post. Allowing game team website to filter news posts intended for their blog.`,
-            }),
-            (0, X.jsx)(Y, {
-              onChange: (e) => t.SetTag(`adult_only_content`, e),
-              label: `(VO) Event Contains Adult Only Content`,
-              checked: t.GetEventModel().BHasTag(`adult_only_content`),
-              description: `Set this to on if the post contains adult only content so that it can be filtered accordingly.`,
-            }),
-            t.GetAppID() == 593110 &&
+            !c &&
               (0, X.jsxs)(X.Fragment, {
                 children: [
                   (0, X.jsx)(Y, {
-                    onChange: (e) => t.SetTag(`steam_blog`, e),
+                    onChange: (e) => n.SetTag(`mod_hide_library_overview`, e),
+                    label: L(`#EventEditor_Options_Hide_Library_Overview`),
+                    checked: n
+                      .GetEventModel()
+                      .BHasTag(`mod_hide_library_overview`),
+                  }),
+                  (0, X.jsx)(Y, {
+                    onChange: (e) => n.SetTag(`mod_hide_library_detail`, e),
+                    label: L(`#EventEditor_Options_Hide_Library_Detail`),
+                    checked: n
+                      .GetEventModel()
+                      .BHasTag(`mod_hide_library_detail`),
+                  }),
+                ],
+              }),
+            (0, X.jsx)(Y, {
+              onChange: l,
+              ref: a,
+              label: L(`#EventEditor_Options_Hide_Store`),
+              checked: n.GetEventModel().BHasTag(`mod_hide_store`),
+            }),
+            !!F.IS_OGG &&
+              (0, X.jsx)(Y, {
+                onChange: (e) => n.SetSteamStoreSpotlight(e),
+                label: `(VO) Allow Spotlight on Steam Store Product Page`,
+                checked: n.BAllowedSteamStoreSpotlight(),
+                description: `Allows the partner to upload a store spotlight artwork to be shown on the product page for upto a week from the event start.`,
+              }),
+            !!Wh(n.GetEventModel(), i) &&
+              (0, X.jsx)(Y, {
+                onChange: (e) => n.SetTag(`vo_sale_store_capsules`, e),
+                label: `(VO) Let Partners Upload Store Capsules for this Sale`,
+                checked: n.GetEventModel().BHasTag(`vo_sale_store_capsules`),
+                description: `Opens the store capsule uploader on the artwork tab to everyone who can edit this event. We can always reach it ourselves without this; turning it off hides it from them again but keeps whatever they uploaded.`,
+              }),
+            !c &&
+              (0, X.jsxs)(X.Fragment, {
+                children: [
+                  (0, X.jsx)(Y, {
+                    onChange: (e) => n.SetLibraryHomeSpotlight(e),
+                    label: `(VO) Force Spotlight on Library Home`,
+                    checked: n.BHasLibaryHomeSpotlight(),
+                    disabled: !n.BHasSpotlightArtwork(),
+                    description: `Shows the spotlight artwork in the 'Whats New' section at the top of the library home for all owners.`,
+                  }),
+                  (0, X.jsx)(Y, {
+                    onChange: (e) => n.SetTag(`blog`, e),
+                    label: `(VO) Mark as Blog for Valve Game Teams`,
+                    checked: n.GetEventModel().BHasTag(`blog`),
+                    description: `Add the 'blog' tag to this post. Allowing game team website to filter news posts intended for their blog.`,
+                  }),
+                ],
+              }),
+            (0, X.jsx)(Y, {
+              onChange: (e) => n.SetTag(`adult_only_content`, e),
+              label: `(VO) Event Contains Adult Only Content`,
+              checked: n.GetEventModel().BHasTag(`adult_only_content`),
+              description: `Set this to on if the post contains adult only content so that it can be filtered accordingly.`,
+            }),
+            n.GetAppID() == 593110 &&
+              (0, X.jsxs)(X.Fragment, {
+                children: [
+                  (0, X.jsx)(Y, {
+                    onChange: (e) => n.SetTag(`steam_blog`, e),
                     label: `(VO) Steam Official Blog`,
-                    checked: t.GetEventModel().BHasTag(`steam_blog`),
+                    checked: n.GetEventModel().BHasTag(`steam_blog`),
                     description: `When checked this event will surface on https://store.steampowered.com/news/app/593110. Make sure to set this before you publish, or it will have no effect.`,
                   }),
                   (0, X.jsx)(Y, {
-                    onChange: (e) => t.SetTag(`skip_megaphone`, e),
+                    onChange: (e) => n.SetTag(`skip_megaphone`, e),
                     label: `(VO) Skip Lighting Up Steam Client Megaphone`,
-                    checked: t.GetEventModel().BHasTag(`skip_megaphone`),
+                    checked: n.GetEventModel().BHasTag(`skip_megaphone`),
                     description: `By default small event (patch notes) do not light up the megaphone in the Steam client. Enabling this flag does the same for all other event type.`,
                   }),
                 ],
               }),
             (0, X.jsx)(Y, {
-              onChange: (e) => t.SetTag(`forced_featured`, e),
+              onChange: (e) => n.SetTag(`forced_featured`, e),
               label: `(VO) Force Feature this event in the NewsHub`,
-              checked: t.GetEventModel().BHasTag(`forced_featured`),
+              checked: n.GetEventModel().BHasTag(`forced_featured`),
               description: `Add the 'forced_featured' tag to this post. This will prioritize the event appearing in algorithmic featured newshub section.`,
             }),
-            !!t.GetEventModel().BIsOGGEvent() &&
+            !!n.GetEventModel().BIsOGGEvent() &&
               (0, X.jsx)(Y, {
-                onChange: (e) => t.SetTag(`seasonal_sale_featuring`, e),
+                onChange: (e) => n.SetTag(`seasonal_sale_featuring`, e),
                 label: `(VO) Feature this event during the Seasonal Sale`,
-                checked: t.GetEventModel().BHasTag(`seasonal_sale_featuring`),
+                checked: n.GetEventModel().BHasTag(`seasonal_sale_featuring`),
                 description: `Add the 'seasonal_sale_featuring' tag to this post. This will push the event to appear on the front page during a seasonal sale. This assume the content is specific to in-game items on sale for the underlying game`,
               }),
-            Vr(t.GetClanAccountID()) &&
+            si(n.GetClanAccountID()) &&
               (0, X.jsx)(Y, {
-                onChange: (e) => t.SetTag(`contenthub`, e),
-                checked: t.GetEventModel().BHasTag(`contenthub`),
+                onChange: (e) => n.SetTag(`contenthub`, e),
+                checked: n.GetEventModel().BHasTag(`contenthub`),
                 label: `(VO) Tag as Content Hub`,
                 description: `Add the 'contenthub' tag to this event. Removes certain publishing restrictions for this event.`,
               }),
-            (0, X.jsx)(Y, {
-              onChange: (e) => t.SetTag(`patchnotes`, e),
-              checked: t.GetEventModel().BHasTag(`patchnotes`),
-              label: `(VO) Tag as Patch Notes`,
-              description: `Add the 'patchnotes' tag to this event. Allows the event to show in certain contexts normally only showing Small Update/Patch Notes events such as Steam Client patch notes.`,
-            }),
-            !!K.IS_OGG &&
+            !c &&
+              (0, X.jsx)(Y, {
+                onChange: (e) => n.SetTag(`patchnotes`, e),
+                checked: n.GetEventModel().BHasTag(`patchnotes`),
+                label: `(VO) Tag as Patch Notes`,
+                description: `Add the 'patchnotes' tag to this event. Allows the event to show in certain contexts normally only showing Small Update/Patch Notes events such as Steam Client patch notes.`,
+              }),
+            !!F.IS_OGG &&
               (0, X.jsx)(Y, {
                 onChange: (e) => {
-                  (e && (t.setEventType(14), t.SetSteamStoreSpotlight(e)),
-                    t.SetTag(`vo_marketing_message`, e));
+                  (e && (n.setEventType(14), n.SetSteamStoreSpotlight(e)),
+                    n.SetTag(`vo_marketing_message`, e));
                 },
                 label: `(VO) Marketing Message Major Update`,
                 disabled:
-                  !t.GetEventModel().BHasTag(`vo_marketing_message`) && o != 14,
-                checked: t.GetEventModel().BHasTag(`vo_marketing_message`),
+                  !n.GetEventModel().BHasTag(`vo_marketing_message`) && o != 14,
+                checked: n.GetEventModel().BHasTag(`vo_marketing_message`),
                 description:
                   `This will surface on the event editor the rules and requirements behind being featured in a marketing message to better align them with customer information.` +
                   (o == 14
@@ -14947,65 +14985,65 @@ var P_ = l((e) => {
                     : ` This can only be enable for Major Update Type.`),
               }),
             (0, X.jsx)(Y, {
-              onChange: (e) => t.SetTag(`vo_prevent_delete`, e),
+              onChange: (e) => n.SetTag(`vo_prevent_delete`, e),
               label: `(VO) Prevent this event from being deleted.`,
-              checked: t.GetEventModel().BHasTag(`vo_prevent_delete`),
+              checked: n.GetEventModel().BHasTag(`vo_prevent_delete`),
               description: `To prevent a partner or Valve from deleting this event because something is featuring it or depends on it.`,
             }),
-            (t.GetClanAccountID() == 39049601 ||
-              ((U.EUNIVERSE == 2 || U.EUNIVERSE == 4) &&
-                t.GetClanAccountID() == 20)) &&
+            (n.GetClanAccountID() == 39049601 ||
+              ((W.EUNIVERSE == 2 || W.EUNIVERSE == 4) &&
+                n.GetClanAccountID() == 20)) &&
               (0, X.jsx)(Y, {
-                onChange: (e) => t.SetTag(`steam_top_releases`, e),
+                onChange: (e) => n.SetTag(`steam_top_releases`, e),
                 label: `(VO) Is Monthly Top Sellers?`,
-                checked: t.GetEventModel().BHasTag(`steam_top_releases`),
+                checked: n.GetEventModel().BHasTag(`steam_top_releases`),
                 description: `Add the 'steam_top_releases' tag to this post. This allows the Steam Top Release Charts to pull the official top releases events into those pages.`,
               }),
-            (t.GetClanAccountID() == 39049601 ||
-              ((U.EUNIVERSE == 2 || U.EUNIVERSE == 4) &&
-                t.GetClanAccountID() == 20)) &&
+            (n.GetClanAccountID() == 39049601 ||
+              ((W.EUNIVERSE == 2 || W.EUNIVERSE == 4) &&
+                n.GetClanAccountID() == 20)) &&
               (0, X.jsx)(Y, {
-                onChange: (e) => t.SetTag(`steam_best_of_year`, e),
+                onChange: (e) => n.SetTag(`steam_best_of_year`, e),
                 label: `(VO) Is Best of Year?`,
-                checked: t.GetEventModel().BHasTag(`steam_best_of_year`),
+                checked: n.GetEventModel().BHasTag(`steam_best_of_year`),
                 description: `Add the 'steam_best_of_year' tag to this post. This allows the Steam Best of Year to pull the official best of year events into those pages.`,
               }),
-            !!l &&
+            !!u &&
               (0, X.jsxs)(`div`, {
                 children: [
                   (0, X.jsx)(`p`, {
                     children: `Channels where we want to surface these events to. See for details: https://confluence.valve.org/pages/viewpage.action?pageId=214073964`,
                   }),
                   (0, X.jsx)(Y, {
-                    onChange: (e) => t.SetTag(`stablechannel`, e),
-                    label: `(VO) Steam ${l} Stable Channel`,
-                    checked: t.GetEventModel().BHasTag(`stablechannel`),
-                    description: `Surface this to users who are subscribed to Steam ${l} Stable Build. Only include Stable Steam ${l} Client or Stable SteamOS notes.`,
+                    onChange: (e) => n.SetTag(`stablechannel`, e),
+                    label: `(VO) Steam ${u} Stable Channel`,
+                    checked: n.GetEventModel().BHasTag(`stablechannel`),
+                    description: `Surface this to users who are subscribed to Steam ${u} Stable Build. Only include Stable Steam ${u} Client or Stable SteamOS notes.`,
                   }),
                   (0, X.jsx)(Y, {
-                    onChange: (e) => t.SetTag(`betachannel`, e),
-                    label: `(VO) Steam ${l} Beta Channel`,
-                    checked: t.GetEventModel().BHasTag(`betachannel`),
-                    description: `Surface this to users who are subscribed to Steam ${l} Beta Build. Only include Beta Steam ${l} Client or Stable SteamOS notes.`,
+                    onChange: (e) => n.SetTag(`betachannel`, e),
+                    label: `(VO) Steam ${u} Beta Channel`,
+                    checked: n.GetEventModel().BHasTag(`betachannel`),
+                    description: `Surface this to users who are subscribed to Steam ${u} Beta Build. Only include Beta Steam ${u} Client or Stable SteamOS notes.`,
                   }),
                   (0, X.jsx)(Y, {
-                    onChange: (e) => t.SetTag(`previewchannel`, e),
-                    label: `(VO) Steam ${l} Preview Channel`,
-                    checked: t.GetEventModel().BHasTag(`previewchannel`),
-                    description: `Surface this to users who are subscribed to Steam ${l} Preview Build. Only include Beta Steam ${l} Client or Beta SteamOS notes.`,
+                    onChange: (e) => n.SetTag(`previewchannel`, e),
+                    label: `(VO) Steam ${u} Preview Channel`,
+                    checked: n.GetEventModel().BHasTag(`previewchannel`),
+                    description: `Surface this to users who are subscribed to Steam ${u} Preview Build. Only include Beta Steam ${u} Client or Beta SteamOS notes.`,
                   }),
                 ],
               }),
-            (0, X.jsx)(L, {
+            (0, X.jsx)(R, {
               type: `text`,
-              label: F(`#EventEditor_Options_RegionRestrictions`),
-              placeholder: F(
+              label: L(`#EventEditor_Options_RegionRestrictions`),
+              placeholder: L(
                 `#EventEditor_Options_RegionRestrictions_placeholder`,
               ),
               onChange: (e) => {
-                ((t.GetEventModel().jsondata.country_restriction =
+                ((n.GetEventModel().jsondata.country_restriction =
                   e.currentTarget.value),
-                  t.SetDirty(x.description));
+                  n.SetDirty(x.description));
               },
               value: s,
             }),
@@ -15031,52 +15069,52 @@ var P_ = l((e) => {
     render() {
       let { editModel: e } = this.props,
         t = e.GetEventType(),
-        n = Jr(t),
+        n = Er(t),
         r =
           e.GetEventModel().BIsVisibleEvent() &&
           e.GetEventModel().GetStartTimeAndDateUnixSeconds() <
             Math.floor(Date.now() / 1e3);
-      if (!n || r) return null;
+      if (!n || r || e.BIsCreatorHomeSaleLanding()) return null;
       let i = e.GetVisibilityPublishingSetup(),
-        a = e.GetStartTimeEditChoice() == Dt.k_ENow || i == tn.event_start;
+        a = e.GetStartTimeEditChoice() == kt.k_ENow || i == rn.event_start;
       return (0, X.jsx)(`div`, {
-        className: V(ue),
+        className: H(de),
         children: (0, X.jsxs)(`div`, {
-          className: V(ks, A_),
+          className: H(ks, A_),
           children: [
             (0, X.jsx)(`div`, {
-              className: P,
-              children: F(`#EventEditor_Reminder_title`),
+              className: I,
+              children: L(`#EventEditor_Reminder_title`),
             }),
             (0, X.jsxs)(`div`, {
-              className: V(j, Ka),
+              className: H(M, Ga),
               children: [
                 (0, X.jsx)(`div`, {
-                  className: Eo,
-                  children: F(`#EventEditor_Reminder_desc`),
+                  className: ko,
+                  children: L(`#EventEditor_Reminder_desc`),
                 }),
                 (0, X.jsx)(`div`, {
-                  className: Eo,
-                  children: G(
+                  className: ko,
+                  children: K(
                     `#EventEditor_Reminder_desc2`,
                     (0, X.jsx)(`a`, {
-                      href: U.STORE_BASE_URL + `mobile?show=steamapp`,
-                      target: U.IN_CLIENT ? void 0 : `_blank`,
-                      children: F(`#EventEditor_Reminder_mobileapp`),
+                      href: W.STORE_BASE_URL + `mobile?show=steamapp`,
+                      target: W.IN_CLIENT ? void 0 : `_blank`,
+                      children: L(`#EventEditor_Reminder_mobileapp`),
                     }),
                   ),
                 }),
                 this.state.bSending &&
                   (0, X.jsx)(C, { size: `small`, position: `center` }),
                 (0, X.jsx)(`button`, {
-                  className: ts,
+                  className: as,
                   onClick: this.TestFireEvent,
                   disabled: a,
-                  children: F(`#EventEditor_Reminder_testfire`),
+                  children: L(`#EventEditor_Reminder_testfire`),
                 }),
                 a &&
                   (0, X.jsx)(`span`, {
-                    children: F(`#EventEditor_Reminder_disable`),
+                    children: L(`#EventEditor_Reminder_disable`),
                   }),
               ],
             }),
@@ -15085,38 +15123,38 @@ var P_ = l((e) => {
       });
     }
   };
-(O([I], I_.prototype, `TestFireEvent`, null), (I_ = O([l], I_)));
-var L_ = l((e) => {
+(O([A], I_.prototype, `TestFireEvent`, null), (I_ = O([s], I_)));
+var L_ = s((e) => {
   let { editModel: t } = e;
   return t.BIsEventForOGGWithoutVisibleStorePage()
     ? (0, X.jsx)(`div`, {
-        className: ue,
+        className: de,
         children: (0, X.jsxs)(`div`, {
           className: ks,
           children: [
             (0, X.jsxs)(`div`, {
-              className: P,
+              className: I,
               children: [
-                F(`#EventEditor_Options_VisibilityOptIn_Title`),
+                L(`#EventEditor_Options_VisibilityOptIn_Title`),
                 (0, X.jsx)(`span`, {
-                  className: ot,
-                  children: F(`#EventEditor_Required`),
+                  className: ct,
+                  children: L(`#EventEditor_Required`),
                 }),
               ],
             }),
             (0, X.jsxs)(`div`, {
-              className: V(j, Ka),
+              className: H(M, Ga),
               children: [
                 (0, X.jsx)(`div`, {
-                  className: Eo,
-                  children: F(
+                  className: ko,
+                  children: L(
                     `#EventEditor_Options_VisibilityOptIn_Description`,
                     t.GetAppID(),
                   ),
                 }),
                 (0, X.jsx)(Y, {
                   onChange: (e) => t.SetOptedInForOGGWithoutVisibleStorePage(e),
-                  label: F(`#EventEditor_Options_VisibilityOptIn_Label`),
+                  label: L(`#EventEditor_Options_VisibilityOptIn_Label`),
                   checked: t.BOptedInForOGGWithoutVisibleStorePage(),
                 }),
               ],
@@ -15129,16 +15167,16 @@ var L_ = l((e) => {
 function R_(e) {
   let t =
       e.BInRealmChina() &&
-      _o.IsELanguageValidInRealm(e.GetCurEditLanguage(), qa.k_ESteamRealmChina),
+      xo.IsELanguageValidInRealm(e.GetCurEditLanguage(), Co.k_ESteamRealmChina),
     n =
       e.BInRealmGlobal() &&
-      _o.IsELanguageValidInRealm(
+      xo.IsELanguageValidInRealm(
         e.GetCurEditLanguage(),
-        qa.k_ESteamRealmGlobal,
+        Co.k_ESteamRealmGlobal,
       );
   !t && !n && e.SetCurEditLanguage(e.BInRealmChina() ? 29 : 0);
 }
-var z_ = l((e) => {
+var z_ = s((e) => {
     let { editModel: t } = e;
     return (0, X.jsx)(Y, {
       onChange: (e) => {
@@ -15147,12 +15185,12 @@ var z_ = l((e) => {
           : t.ClearTags([`enable_steam_china`, `disable_steam_global`]),
           R_(t));
       },
-      label: F(`#EventEditor_Options_ShowInSteamChina`),
-      description: F(`#EventEditor_Options_ShowInSteamChina_Desc`),
+      label: L(`#EventEditor_Options_ShowInSteamChina`),
+      description: L(`#EventEditor_Options_ShowInSteamChina_Desc`),
       checked: t.BInRealmChina(),
     });
   }),
-  B_ = l((e) => {
+  B_ = s((e) => {
     let { editModel: t } = e;
     return t.BInRealmGlobal() && !t.BInRealmChina()
       ? null
@@ -15163,12 +15201,12 @@ var z_ = l((e) => {
               : t.ClearTags([`disable_steam_global`]),
               R_(t));
           },
-          label: F(`#EventEditor_Options_ShowInSteamGlobal`),
-          description: F(`#EventEditor_Options_ShowInSteamGlobal_Desc`),
+          label: L(`#EventEditor_Options_ShowInSteamGlobal`),
+          description: L(`#EventEditor_Options_ShowInSteamGlobal_Desc`),
           checked: !t.BInRealmGlobal(),
         });
   }),
-  V_ = l((e) => {
+  V_ = s((e) => {
     let { editModel: t } = e,
       n = j_(t.GetEventModel());
     return (0, X.jsxs)(`div`, {
@@ -15179,17 +15217,17 @@ var z_ = l((e) => {
     });
   }),
   H_ = (e) => {
-    let [t] = Ha(e, ko.k_DataRequest_CommonOnly);
+    let [t] = Ha(e, Mo.k_DataRequest_CommonOnly);
     return !!(t && t.HasContentDescriptorID(3));
   },
-  U_ = l((e) => {
+  U_ = s((e) => {
     let { editModel: t } = e;
     return H_(t.GetAppID())
       ? (0, X.jsx)(Y, {
           onChange: (e) => t.SetTag(`adult_only_content`, e),
-          label: F(`#EventEditor_Options_Has_Adult_Only_Content`),
+          label: L(`#EventEditor_Options_Has_Adult_Only_Content`),
           checked: t.GetEventModel().BHasTag(`adult_only_content`),
-          description: F(`#EventEditor_Options_Has_Adult_Only_Content_Desc`),
+          description: L(`#EventEditor_Options_Has_Adult_Only_Content_Desc`),
         })
       : null;
   }),
@@ -15198,17 +15236,17 @@ var z_ = l((e) => {
   K_ = `rO1ynldvvNw-`,
   q_ = `TP17QgKPcys-`;
 function J_(e) {
-  let { editModel: t } = e,
-    r = n(() => ({
-      bHidden: t.BHidden(),
-      bUnlisted: t.BUnlisted(),
-      bPublished: t.BPublished(),
+  let { editModel: n } = e,
+    r = t(() => ({
+      bHidden: n.BHidden(),
+      bUnlisted: n.BUnlisted(),
+      bPublished: n.BPublished(),
     }));
   return (!r.bHidden || r.bUnlisted) && r.bPublished
     ? null
     : (0, X.jsx)(Y_, { ...e });
 }
-var Y_ = l((e) => {
+var Y_ = s((e) => {
   let { editModel: t, bTakePublishAction: n } = e,
     r = Z.useRef(void 0),
     [i, a] = Z.useState(!1),
@@ -15218,7 +15256,7 @@ var Y_ = l((e) => {
       bLoading: c,
       bPublishRequiresValveApproval: l,
       nAccountApproved: u,
-    } = Ke(o.GetAccountID(), s);
+    } = Je(o.GetAccountID(), s);
   Z.useEffect(() => {
     n && r?.current && r.current.click();
   }, [n]);
@@ -15227,7 +15265,7 @@ var Y_ = l((e) => {
     p = pa(o, !0),
     m = !f && p,
     h = (e, n) => {
-      A(
+      j(
         (0, X.jsx)(fr, {
           editModel: t,
           bUnlistedMode: n,
@@ -15235,12 +15273,12 @@ var Y_ = l((e) => {
           OnPublishSuccess: () => a(!0),
           partnerEventEditorStore: b,
         }),
-        W(e),
+        G(e),
       );
     },
     g = (e) => {
-      (t.SetVisibilityPublishingSetup(tn.immediate),
-        A(
+      (t.SetVisibilityPublishingSetup(rn.immediate),
+        j(
           (0, X.jsx)(fr, {
             editModel: t,
             bValveAdmin: p,
@@ -15250,7 +15288,7 @@ var Y_ = l((e) => {
               t.ResetSetVisibilityStartTime();
             },
           }),
-          W(e),
+          G(e),
         ));
     };
   if (i)
@@ -15259,24 +15297,24 @@ var Y_ = l((e) => {
     v = t.BPublished(),
     ee = t.BUnlisted();
   if ((!_ || ee) && v) return null;
-  if (c) return (0, X.jsx)(C, { string: F(`#Loading`), size: `small` });
+  if (c) return (0, X.jsx)(C, { string: L(`#Loading`), size: `small` });
   let te = t.BAllowedToPublishStagedEvents(),
     ne = l && !u;
   return (0, X.jsxs)(`div`, {
-    className: V(j, W_),
+    className: H(M, W_),
     children: [
-      (0, X.jsx)(`div`, { className: P, children: F(`#Button_Publish`) }),
+      (0, X.jsx)(`div`, { className: I, children: L(`#Button_Publish`) }),
       (0, X.jsxs)(`div`, {
-        className: V(K_),
+        className: H(K_),
         children: [
           ne &&
             (0, X.jsxs)(X.Fragment, {
               children: [
                 (0, X.jsx)(`div`, {
-                  children: F(`#EventEditor_Publish_PublicBlock_Title`),
+                  children: L(`#EventEditor_Publish_PublicBlock_Title`),
                 }),
                 (0, X.jsx)(`div`, {
-                  children: F(`#EventEditor_Publish_PublicBlock_Desc`),
+                  children: L(`#EventEditor_Publish_PublicBlock_Desc`),
                 }),
               ],
             }),
@@ -15286,8 +15324,8 @@ var Y_ = l((e) => {
               children: [
                 !f &&
                   (0, X.jsx)(X_, {
-                    label: F(`#Button_Publish`),
-                    description: F(`#EventEditor_Publish_Desc`),
+                    label: L(`#Button_Publish`),
+                    description: L(`#EventEditor_Publish_Desc`),
                     refActionButton: r,
                     onClick: (e) => h(e, !1),
                   }),
@@ -15301,12 +15339,12 @@ var Y_ = l((e) => {
                         children: e,
                       }),
                     children: (0, X.jsx)(X_, {
-                      label: F(
+                      label: L(
                         d
                           ? `#EventEditor_Publish_Unlisted_CreatorHome`
                           : `#EventEditor_Publish_Unlisted`,
                       ),
-                      description: F(
+                      description: L(
                         d
                           ? `#EventEditor_Publish_Unlisted_CreatorHome_Desc`
                           : `#EventEditor_Publish_Unlisted_Desc`,
@@ -15321,12 +15359,12 @@ var Y_ = l((e) => {
             (0, X.jsx)(nc, {
               condition: !te,
               wrap: (e) =>
-                (0, X.jsx)(H, {
-                  toolTipContent: F(`#EventEditor_Publish_Disable_ttip`),
+                (0, X.jsx)(U, {
+                  toolTipContent: L(`#EventEditor_Publish_Disable_ttip`),
                   children: e,
                 }),
               children: (0, X.jsx)(X_, {
-                label: F(`#EventEditor_Publish_VisibleNow`),
+                label: L(`#EventEditor_Publish_VisibleNow`),
                 refActionButton: r,
                 disabled: !te,
                 onClick: g,
@@ -15349,9 +15387,9 @@ function X_(e) {
   return (0, X.jsxs)(`div`, {
     children: [
       n && (0, X.jsx)(`div`, { className: `_0vqPGLYzI4A-`, children: n }),
-      (0, X.jsxs)(M, {
+      (0, X.jsxs)(N, {
         onClick: o,
-        className: V(q_, `DialogButton Primary`, G_),
+        className: H(q_, `DialogButton Primary`, G_),
         ref: a,
         disabled: i,
         children: [t, r && (0, X.jsx)(q, { tooltip: r })],
@@ -15388,7 +15426,7 @@ var Z_ = `oeK-Js89pJ0-`,
         e == 0
           ? this.m_mapVisibilityUpdateChangeCallback
           : this.m_mapVisibilityLaunchChangeCallback;
-      return (n.has(t) || n.set(t, new xo()), n.get(t));
+      return (n.has(t) || n.set(t, new ro()), n.get(t));
     }
     async LoadVisibilityRounds(e, t) {
       let n =
@@ -15402,7 +15440,7 @@ var Z_ = `oeK-Js89pJ0-`,
     async InternalLoadVisibilityRounds(e, t) {
       let n = null;
       try {
-        let r = `${U.COMMUNITY_BASE_URL}ogg/${t}/ajaxgetappvisibilityrounds`,
+        let r = `${W.COMMUNITY_BASE_URL}ogg/${t}/ajaxgetappvisibilityrounds`,
           i = { type: e },
           a = await Q.default.get(r, { params: i, withCredentials: !0 });
         if (a?.status == 200 && a?.data?.success == 1) {
@@ -15417,9 +15455,9 @@ var Z_ = `oeK-Js89pJ0-`,
             r
           );
         }
-        n = N(a);
+        n = P(a);
       } catch (e) {
-        n = N(e);
+        n = P(e);
       }
       return (
         console.error(
@@ -15450,37 +15488,37 @@ function uv(e, t) {
           .LoadVisibilityRounds(e, t)
           .then((e) => r(e));
     }, [t, n, e]),
-    os(lv.Get().GetVisibilityRoundsChangeCallback(e, t), r),
+    ls(lv.Get().GetVisibilityRoundsChangeCallback(e, t), r),
     n
   );
 }
 var dv = 100;
 function fv(e) {
-  let { editModel: t } = e,
-    [r, i, a] = n(() => [
-      t.GetEventState(),
-      t.GetClanSteamID(),
-      t.GetEventModel().jsondata.clone_from_event_gid,
+  let { editModel: n } = e,
+    [r, i, a] = t(() => [
+      n.GetEventState(),
+      n.GetClanSteamID(),
+      n.GetEventModel().jsondata.clone_from_event_gid,
     ]),
     o = zi(`EventReplacePublishingControls`),
-    { rgClanEventData: s } = oi(i, dv, o);
-  return !a || !s?.pages?.length || r != wr.k_EEventStateUnpublished
+    { rgClanEventData: s } = ci(i, dv, o);
+  return !a || !s?.pages?.length || r != Rr.k_EEventStateUnpublished
     ? null
     : (0, X.jsxs)(`div`, {
-        className: V(j, nv),
+        className: H(M, nv),
         children: [
           (0, X.jsx)(`div`, {
-            className: P,
-            children: F(`#EventPublishing_Replace_To`),
+            className: I,
+            children: L(`#EventPublishing_Replace_To`),
           }),
           (0, X.jsxs)(`div`, {
-            className: V(tc),
+            className: H(tc),
             children: [
-              F(`#EventPublishing_Replace_To_Desc`),
+              L(`#EventPublishing_Replace_To_Desc`),
               (0, X.jsx)(`br`, {}),
               (0, X.jsx)(`br`, {}),
-              (0, X.jsx)(hv, { editModel: t }),
-              (0, X.jsx)(pv, { editModel: t, rgEventSummaries: s.pages[0] }),
+              (0, X.jsx)(hv, { editModel: n }),
+              (0, X.jsx)(pv, { editModel: n, rgEventSummaries: s.pages[0] }),
             ],
           }),
         ],
@@ -15489,7 +15527,7 @@ function fv(e) {
 function pv(e) {
   let { editModel: t, rgEventSummaries: n } = e,
     [r, i] = (0, Z.useState)(null),
-    [a, o, s] = ls(),
+    [a, o, s] = ds(),
     c = (0, Z.useMemo)(
       () =>
         n.map((e) => ({
@@ -15505,7 +15543,7 @@ function pv(e) {
     );
   return (0, X.jsxs)(X.Fragment, {
     children: [
-      (0, X.jsx)(`div`, { children: F(`#EventPublishing_Replace_Pick`) }),
+      (0, X.jsx)(`div`, { children: L(`#EventPublishing_Replace_Pick`) }),
       (0, X.jsx)(ae._default, {
         isSearchable: !0,
         isMulti: !1,
@@ -15517,12 +15555,12 @@ function pv(e) {
           e && i(e.value);
         },
       }),
-      (0, X.jsx)(M, {
+      (0, X.jsx)(N, {
         disabled: !r,
         onClick: o,
-        children: F(`#EventPublishing_Replace_Selected`),
+        children: L(`#EventPublishing_Replace_Selected`),
       }),
-      (0, X.jsx)(mo, {
+      (0, X.jsx)(_o, {
         active: a,
         children: (0, X.jsx)(mv, {
           editModel: t,
@@ -15534,14 +15572,14 @@ function pv(e) {
   });
 }
 function mv(e) {
-  let { closeModal: t, editModel: r, gidTargetClanEvent: i } = e,
+  let { closeModal: n, editModel: r, gidTargetClanEvent: i } = e,
     a = Zi(),
     [o, s] = (0, Z.useState)(),
-    [c] = (0, Z.useState)(() => new Yt()),
+    [c] = (0, Z.useState)(() => new Zt()),
     [l, u] = (0, Z.useState)(null),
     [d, f] = (0, Z.useState)(!1),
     [p, m] = (0, Z.useState)(!1),
-    [h, g, _] = n(() => [
+    [h, g, _] = t(() => [
       l?.GetClanSteamID(),
       l?.GetEventModel().GetNameWithFallback(a),
       l?.GetEventModel().GetLastUpdateTime(),
@@ -15554,7 +15592,7 @@ function mv(e) {
       }),
       i &&
         !o &&
-        Yt.GetLastUpdateTimeForEvent(r.GetClanSteamID(), i, null, null).then(
+        Zt.GetLastUpdateTimeForEvent(r.GetClanSteamID(), i, null, null).then(
           s,
         ));
   }, [r, i, l, c, o]);
@@ -15563,25 +15601,25 @@ function mv(e) {
   return te.bLoading
     ? (0, X.jsx)(oa, {
         state: te,
-        strDialogTitle: F(`#EventPublishing_Replace_To`),
-        closeModal: t,
+        strDialogTitle: L(`#EventPublishing_Replace_To`),
+        closeModal: n,
       })
     : v
       ? (0, X.jsx)(Gn, {
           editModel: l,
           partnerEventEditorStore: c,
           OnSuccess: () => {},
-          closeModal: t,
+          closeModal: n,
           bReplaceEventMode: !0,
           elSuccessDisplayLinks: (0, X.jsx)(`a`, {
-            href: `${Vs.COMMUNITY_BASE_URL}/gid/${h?.ConvertTo64BitString()}/partnerevents/edit/${i}`,
-            children: F(`#EventEdit_Replacing_Open`),
+            href: `${Ys.COMMUNITY_BASE_URL}/gid/${h?.ConvertTo64BitString()}/partnerevents/edit/${i}`,
+            children: L(`#EventEdit_Replacing_Open`),
           }),
         })
-      : (0, X.jsx)(R, {
-          onCancel: t,
-          strTitle: F(`#EventPublishing_Replace_To`),
-          strDescription: F(`#EventPublishing_Replace_Dialog_Desc1`),
+      : (0, X.jsx)(z, {
+          onCancel: n,
+          strTitle: L(`#EventPublishing_Replace_To`),
+          strDescription: L(`#EventPublishing_Replace_Dialog_Desc1`),
           bOKDisabled: !d,
           onOK: () => {
             p || (l.ReplaceFrom(r), ee(!0));
@@ -15593,33 +15631,33 @@ function mv(e) {
                     (0, X.jsxs)(`ul`, {
                       children: [
                         (0, X.jsx)(`li`, {
-                          children: F(
+                          children: L(
                             `#EventPublishing_Replace_Dialog_Desc2`,
                             g,
                           ),
                         }),
                         (0, X.jsx)(`li`, {
-                          children: F(
+                          children: L(
                             `#EventPublishing_Replace_Dialog_Desc3`,
                             Os(_) + ` @ ` + qi(_),
                           ),
                         }),
                         (0, X.jsx)(`li`, {
-                          children: F(
+                          children: L(
                             `#EventPublishing_Replace_Dialog_Desc4`,
                             o.persona_name,
                           ),
                         }),
                       ],
                     }),
-                    (0, X.jsx)(`div`, { children: F(`#Dialog_AreYouSure`) }),
-                    (0, X.jsx)(B, {
+                    (0, X.jsx)(`div`, { children: L(`#Dialog_AreYouSure`) }),
+                    (0, X.jsx)(V, {
                       checked: d,
                       onChange: f,
-                      label: F(`#EventPublishing_Replace_Confirm`),
+                      label: L(`#EventPublishing_Replace_Confirm`),
                     }),
-                    !!Fs.is_support &&
-                      (0, X.jsx)(fe, {
+                    !!ec.is_support &&
+                      (0, X.jsx)(pe, {
                         curEventModelJson: r.GetEventModel().jsondata,
                         prevEventModelJson: l.GetEventModel().jsondata,
                         onShowCallback: () => m(!0),
@@ -15627,33 +15665,33 @@ function mv(e) {
                       }),
                   ],
                 })
-              : (0, X.jsx)(C, { string: F(`#Loading`) }),
+              : (0, X.jsx)(C, { string: L(`#Loading`) }),
         });
 }
 function hv(e) {
-  let { editModel: t } = e,
+  let { editModel: n } = e,
     r = Zi(),
-    [i] = n(() => [t.GetEventModel().jsondata.clone_from_event_gid]),
-    a = $r(i),
-    [o, s, c] = ls();
+    [i] = t(() => [n.GetEventModel().jsondata.clone_from_event_gid]),
+    a = ei(i),
+    [o, s, c] = ds();
   if (!i) return null;
-  if (i && !a) return (0, X.jsx)(C, { string: F(`#Loading`) });
+  if (i && !a) return (0, X.jsx)(C, { string: L(`#Loading`) });
   let l = a.BIsVisibleEvent() || a.BIsUnlistedEvent();
   return (0, X.jsxs)(X.Fragment, {
     children: [
       (0, X.jsx)(`div`, {
-        children: G(
+        children: K(
           `#EventPublishing_Replace_CloneFrom`,
-          (0, X.jsx)(p, { to: `${i}`, children: a.GetNameWithFallback(r) }),
+          (0, X.jsx)(g, { to: `${i}`, children: a.GetNameWithFallback(r) }),
         ),
       }),
-      (0, X.jsxs)(M, {
+      (0, X.jsxs)(N, {
         disabled: !l,
         onClick: s,
         children: [
-          F(`#EventPublishing_Replace_CloneFrom_Replace`),
+          L(`#EventPublishing_Replace_CloneFrom_Replace`),
           (0, X.jsx)(q, {
-            tooltip: F(
+            tooltip: L(
               l
                 ? `#EventPublishing_Replace_CloneFrom_Replace_ttip`
                 : `#EventPublishing_Replace_CloneFrom_Replace_ttip_fail`,
@@ -15661,10 +15699,10 @@ function hv(e) {
           }),
         ],
       }),
-      (0, X.jsx)(mo, {
+      (0, X.jsx)(_o, {
         active: o,
         children: (0, X.jsx)(mv, {
-          editModel: t,
+          editModel: n,
           gidTargetClanEvent: i,
           closeModal: c,
         }),
@@ -15674,19 +15712,19 @@ function hv(e) {
 }
 var gv = `rKe1ooBZGpU-`;
 function _v(e) {
-  let { editModel: t } = e,
-    [r] = n(() => [t.BHasTag(`vo_marketing_message`)]);
+  let { editModel: n } = e,
+    [r] = t(() => [n.BHasTag(`vo_marketing_message`)]);
   if (r) return (0, X.jsx)(yv, { ...e });
 }
 var vv = 3;
 function yv(e) {
-  let { editModel: t } = e,
-    [r, i, a] = n(() => [
-      t.BHasTag(`vo_marketing_message`),
-      t.GetClanAccountID(),
-      t.GetGID(),
+  let { editModel: n } = e,
+    [r, i, a] = t(() => [
+      n.BHasTag(`vo_marketing_message`),
+      n.GetClanAccountID(),
+      n.GetGID(),
     ]),
-    o = Ie(i, a),
+    o = ze(i, a),
     [s, c] = (0, Z.useState)(
       () =>
         o?.oPrivateData?.jsonData
@@ -15704,22 +15742,22 @@ function yv(e) {
     o?.oPrivateData?.jsonData
       ?.strMarketingMessageMajorUpdateHelpTicketReferenceCode,
   ]);
-  let [d, f, p] = ls(!1);
+  let [d, f, p] = ds(!1);
   return (0, X.jsxs)(`div`, {
     className: gv,
     children: [
       (0, X.jsx)(`div`, {
-        className: P,
-        children: F(`#MM_MajorUpdate_Review_title`),
+        className: I,
+        children: L(`#MM_MajorUpdate_Review_title`),
       }),
       (0, X.jsx)(`div`, {
         children: s
           ? (0, X.jsx)(`p`, {
               children: Wa(
                 `#MM_MajorUpdate_Review_ticked_created`,
-                (0, X.jsx)(Lo, {
-                  href: `${U.HELP_BASE_URL}en/wizard/HelpRequest/${s}`,
-                  className: V(is, ts),
+                (0, X.jsx)(Bo, {
+                  href: `${W.HELP_BASE_URL}en/wizard/HelpRequest/${s}`,
+                  className: H(ss, as),
                   bForceExternal: !0,
                 }),
               ),
@@ -15727,25 +15765,25 @@ function yv(e) {
           : (0, X.jsxs)(X.Fragment, {
               children: [
                 (0, X.jsx)(`p`, {
-                  children: F(`#MM_MajorUpdate_Review_desc`, vv),
+                  children: L(`#MM_MajorUpdate_Review_desc`, vv),
                 }),
                 (0, X.jsx)(Lf, {
-                  accountID: bs.accountid,
+                  accountID: Ka.accountid,
                   partnerID: l,
                   fnSetPartnerID: u,
-                  strLabel: F(`#EventEditor_SaleValveApproval_Request_Partner`),
-                  strTooltip: F(
+                  strLabel: L(`#EventEditor_SaleValveApproval_Request_Partner`),
+                  strTooltip: L(
                     `#EventEditor_SaleValveApproval_Request_Partner_ttip`,
                   ),
                 }),
-                (0, X.jsx)(M, {
+                (0, X.jsx)(N, {
                   onClick: f,
-                  children: F(`#MM_MajorUpdate_Review_create`),
+                  children: L(`#MM_MajorUpdate_Review_create`),
                 }),
-                (0, X.jsx)(mo, {
+                (0, X.jsx)(_o, {
                   active: d,
                   children: (0, X.jsx)(bv, {
-                    editModel: t,
+                    editModel: n,
                     nPartnerID: l,
                     closeModal: p,
                     fnSetTicketID: c,
@@ -15777,22 +15815,22 @@ function bv(e) {
           o
             ? (i(o.reference_code), a.fnSetSuccess(!0))
             : (a.fnSetError(!0),
-              a.fnSetStrError(F(`#Login_Error_Network_Description`)));
+              a.fnSetStrError(L(`#Login_Error_Network_Description`)));
         })());
     }, [n, t, a.bLoading, a, i]),
     (0, X.jsx)(oa, {
       state: a,
-      strDialogTitle: F(`#MM_MajorUpdate_Review_create`),
+      strDialogTitle: L(`#MM_MajorUpdate_Review_create`),
       closeModal: r,
     })
   );
 }
 async function xv(e, t, n, r, i) {
   let a =
-      U.COMMUNITY_BASE_URL +
+      W.COMMUNITY_BASE_URL +
       `partnereventdata/ajaxrequestmarketingmessagemajorupdatereview`,
     o = new URLSearchParams();
-  (o.append(`sessionid`, ss()),
+  (o.append(`sessionid`, Za()),
     o.append(`clanAccountID`, `` + e.GetAccountID()),
     o.append(`appid`, `` + t),
     o.append(`gidClanEvent`, n),
@@ -15803,12 +15841,12 @@ async function xv(e, t, n, r, i) {
     return !e || e.status != 200 || e.data.success != 1
       ? (console.error(
           `CreateMarketingMessageMajorUpdateReviewRequestTicket failed.`,
-          e && N(e),
+          e && P(e),
         ),
         e.data.success == 29 ? e.data : null)
       : e.data;
   } catch (e) {
-    let t = N(e);
+    let t = P(e);
     console.error(
       `CreateMarketingMessageMajorUpdateReviewRequestTicket failed: ` +
         t.strErrorMsg,
@@ -15818,44 +15856,44 @@ async function xv(e, t, n, r, i) {
   return null;
 }
 function Sv(e) {
-  let { editModel: t } = e,
-    [r, i, a, o, s] = n(() => [
-      t.GetClanSteamID(),
-      t.GetGID(),
-      t.GetEventType(),
-      t.GetEventModel().jsondata.sale_presenters,
-      t.BVisible(),
+  let { editModel: n } = e,
+    [r, i, a, o, s] = t(() => [
+      n.GetClanSteamID(),
+      n.GetGID(),
+      n.GetEventType(),
+      n.GetEventModel().jsondata.sale_presenters,
+      n.BVisible(),
     ]),
-    { data: c } = Si(t.GetClanAccountID());
+    { data: c } = Si(n.GetClanAccountID());
   return (0, X.jsx)(`div`, {
-    className: V(void 0),
+    className: H(void 0),
     children: (0, X.jsx)(`div`, {
-      className: V(void 0),
+      className: H(void 0),
       children: (0, X.jsxs)(`div`, {
-        className: ue,
+        className: de,
         children: [
           (0, X.jsx)(Vf, {
             clanSteamID: r,
             gidClanEvent: i,
             rgSalePresenters: o,
             fnCleanSaleEventPresenters: () => {
-              ((t.GetEventModel().jsondata.sale_presenters = void 0),
-                t.SetDirty(x.jsondata_sales));
+              ((n.GetEventModel().jsondata.sale_presenters = void 0),
+                n.SetDirty(x.jsondata_sales));
             },
             bPublishTab: !0,
             bIsEventVisible: s,
           }),
-          (0, X.jsx)(Tv, { editModel: t }),
+          (0, X.jsx)(Tv, { editModel: n }),
           (0, X.jsxs)(`div`, {
-            className: V(z, tv),
+            className: H(B, tv),
             children: [
-              (0, X.jsx)(J_, { editModel: t, bTakePublishAction: !1 }),
-              (0, X.jsx)(fv, { editModel: t }),
+              (0, X.jsx)(J_, { editModel: n, bTakePublishAction: !1 }),
+              (0, X.jsx)(fv, { editModel: n }),
             ],
           }),
-          (0, X.jsx)(_v, { editModel: t }),
+          (0, X.jsx)(_v, { editModel: n }),
           (0, X.jsx)(Cv, { eventType: a, clanSteamID: r, permissions: c }),
-          (0, X.jsx)(`div`, { className: cs }),
+          (0, X.jsx)(`div`, { className: us }),
         ],
       }),
     }),
@@ -15884,23 +15922,23 @@ var Cv = class extends Z.Component {
       a =
         (e.BWillShowOnLibraryOverviewDueToSettings() ||
           e.BWillShowOnLibraryDetailDueToSettings()) &&
-        _r(e.GetEventModel());
+        Ir(e.GetEventModel());
     return (0, X.jsxs)(`div`, {
       className: `ReachCtn`,
       children: [
-        (0, X.jsx)(`div`, { className: P, children: F(`#EventReach_Title`) }),
+        (0, X.jsx)(`div`, { className: I, children: L(`#EventReach_Title`) }),
         (0, X.jsxs)(`div`, {
           className: Q_,
           children: [
             (0, X.jsx)(`div`, {
-              className: Eo,
-              children: F(`#EventReach_SubTitle`),
+              className: ko,
+              children: L(`#EventReach_SubTitle`),
             }),
             (0, X.jsx)(`div`, {
               className: av,
               children: (0, X.jsx)(`div`, {
                 className: ov,
-                children: F(`#EventReach_Location`),
+                children: L(`#EventReach_Location`),
               }),
             }),
             (0, X.jsxs)(`div`, {
@@ -15910,79 +15948,79 @@ var Cv = class extends Z.Component {
                   (0, X.jsxs)(`div`, {
                     className: `_9lP2K5bPXc8-`,
                     children: [
-                      F(`#EventReach_GamePage`),
+                      L(`#EventReach_GamePage`),
                       (0, X.jsx)(q, {
-                        tooltip: F(`#EventReach_GamePage_ttip`),
+                        tooltip: L(`#EventReach_GamePage_ttip`),
                       }),
                     ],
                   }),
                 (0, X.jsxs)(`div`, {
                   className: iv,
                   children: [
-                    F(`#EventReach_GameNewsPg`),
+                    L(`#EventReach_GameNewsPg`),
                     (0, X.jsx)(q, {
-                      tooltip: F(`#EventReach_GameNewsPg_ttip`),
+                      tooltip: L(`#EventReach_GameNewsPg_ttip`),
                     }),
                   ],
                 }),
                 (0, X.jsxs)(`div`, {
-                  className: V(iv),
+                  className: H(iv),
                   children: [
-                    F(`#EventReach_PersonalizedCalendar`),
+                    L(`#EventReach_PersonalizedCalendar`),
                     (0, X.jsx)(q, {
-                      tooltip: F(`#EventReach_PersonalizedCalendar_ttip`),
+                      tooltip: L(`#EventReach_PersonalizedCalendar_ttip`),
                     }),
                   ],
                 }),
                 (0, X.jsxs)(`div`, {
                   className: iv,
                   children: [
-                    F(`#EventReach_Community`),
-                    (0, X.jsx)(q, { tooltip: F(`#EventReach_Community_ttip`) }),
+                    L(`#EventReach_Community`),
+                    (0, X.jsx)(q, { tooltip: L(`#EventReach_Community_ttip`) }),
                   ],
                 }),
                 (0, X.jsxs)(`div`, {
                   className: iv,
                   children: [
-                    F(`#EventReach_FriendActivity`),
+                    L(`#EventReach_FriendActivity`),
                     (0, X.jsx)(q, {
-                      tooltip: F(`#EventReach_FriendActivity_ttip`),
+                      tooltip: L(`#EventReach_FriendActivity_ttip`),
                     }),
                   ],
                 }),
                 e.BWillShowOnLibraryOverviewDueToSettings() &&
                   (0, X.jsxs)(`div`, {
-                    className: V(`_9lP2K5bPXc8-`),
+                    className: H(`_9lP2K5bPXc8-`),
                     children: [
-                      F(`#EventReach_LibraryHome`),
+                      L(`#EventReach_LibraryHome`),
                       a &&
                         (0, X.jsxs)(`span`, {
                           className: `ctCW7tuCp6k-`,
                           children: [
                             `  `,
-                            F(`#EventReach_LibraryVisibilityPendingModeration`),
+                            L(`#EventReach_LibraryVisibilityPendingModeration`),
                           ],
                         }),
                       (0, X.jsx)(q, {
-                        tooltip: F(`#EventReach_LibraryHome_ttip`),
+                        tooltip: L(`#EventReach_LibraryHome_ttip`),
                       }),
                     ],
                   }),
                 e.BWillShowOnLibraryDetailDueToSettings() &&
                   (0, X.jsxs)(`div`, {
-                    className: V(`_9lP2K5bPXc8-`),
+                    className: H(`_9lP2K5bPXc8-`),
                     children: [
-                      F(`#EventReach_LibraryDetail`),
+                      L(`#EventReach_LibraryDetail`),
                       a &&
                         (0, X.jsxs)(`span`, {
                           className: `ctCW7tuCp6k-`,
                           children: [
                             `  `,
-                            F(`#EventReach_LibraryVisibilityPendingModeration`),
+                            L(`#EventReach_LibraryVisibilityPendingModeration`),
                           ],
                         }),
                       (0, X.jsx)(q, {
-                        tooltip: F(`#EventReach_LibraryDetail_ttip`),
+                        tooltip: L(`#EventReach_LibraryDetail_ttip`),
                       }),
                     ],
                   }),
@@ -15990,25 +16028,25 @@ var Cv = class extends Z.Component {
                   e.BIsAllowedInNotifications() && e.BIsVisibleBeforeStart()
                 ) &&
                   (0, X.jsxs)(`div`, {
-                    className: V(`_9lP2K5bPXc8-`, `_4e3PJiP9deM-`),
+                    className: H(`_9lP2K5bPXc8-`, `_4e3PJiP9deM-`),
                     children: [
-                      F(`#EventReach_Future`),
+                      L(`#EventReach_Future`),
                       ` `,
-                      F(`#EventReach_Reminder`),
+                      L(`#EventReach_Reminder`),
                       (0, X.jsx)(q, {
-                        tooltip: F(`#EventReach_Reminder_ttip`),
+                        tooltip: L(`#EventReach_Reminder_ttip`),
                       }),
                     ],
                   }),
                 !!e.BIsAllowedInNotifications() &&
                   (0, X.jsxs)(`div`, {
-                    className: V(`_9lP2K5bPXc8-`, `_4e3PJiP9deM-`),
+                    className: H(`_9lP2K5bPXc8-`, `_4e3PJiP9deM-`),
                     children: [
-                      F(`#EventReach_Future`),
+                      L(`#EventReach_Future`),
                       ` `,
-                      F(`#EventReach_EmailRollUp`),
+                      L(`#EventReach_EmailRollUp`),
                       (0, X.jsx)(q, {
-                        tooltip: F(`#EventReach_EmailRollUp_ttip`),
+                        tooltip: L(`#EventReach_EmailRollUp_ttip`),
                       }),
                     ],
                   }),
@@ -16021,7 +16059,7 @@ var Cv = class extends Z.Component {
                     className: `DQzwaTYjRLU-`,
                     children: (0, X.jsx)(`div`, {
                       className: `qZGMgAp5pfM-`,
-                      children: F(`#EventReach_OptionalLocation`),
+                      children: L(`#EventReach_OptionalLocation`),
                     }),
                   }),
                   r.is_ogg &&
@@ -16039,18 +16077,18 @@ var Cv = class extends Z.Component {
                                 }),
                                 (0, X.jsx)(`span`, {
                                   className: `uGTR8ycGstw-`,
-                                  children: F(`#EventReach_Workshop`),
+                                  children: L(`#EventReach_Workshop`),
                                 }),
                               ],
                             }),
                             (0, X.jsx)(q, {
-                              tooltip: F(`#EventReach_Workshop_ttip`),
+                              tooltip: L(`#EventReach_Workshop_ttip`),
                             }),
                           ],
                         }),
                         t == 14 && (0, X.jsx)(wv, {}),
                         (0, X.jsxs)(`div`, {
-                          className: V(`_9lP2K5bPXc8-`),
+                          className: H(`_9lP2K5bPXc8-`),
                           children: [
                             (0, X.jsxs)(`span`, {
                               className: `tWP3XkJX04Y-`,
@@ -16062,12 +16100,12 @@ var Cv = class extends Z.Component {
                                 }),
                                 (0, X.jsx)(`span`, {
                                   className: `uGTR8ycGstw-`,
-                                  children: F(`#EventReach_LibraySpotLight`),
+                                  children: L(`#EventReach_LibraySpotLight`),
                                 }),
                               ],
                             }),
                             (0, X.jsx)(q, {
-                              tooltip: F(`#EventReach_LibraySpotLight_ttip`),
+                              tooltip: L(`#EventReach_LibraySpotLight_ttip`),
                             }),
                           ],
                         }),
@@ -16081,7 +16119,7 @@ var Cv = class extends Z.Component {
     });
   }
 };
-Cv = O([l], Cv);
+Cv = O([s], Cv);
 function wv(e) {
   let t = b.GetEditModel(),
     n = uv(0, t.GetAppID());
@@ -16092,66 +16130,66 @@ function wv(e) {
         className: sv,
         children: [
           n == null || n == null
-            ? (0, X.jsx)(C, { size: `small`, string: F(`#Loading`) })
+            ? (0, X.jsx)(C, { size: `small`, string: L(`#Loading`) })
             : (0, X.jsx)(wi, {
                 bOn: n.some((e) => e.announcementid == t.GetAnnouncementGID()),
               }),
           (0, X.jsx)(`span`, {
             className: cv,
-            children: F(`#EventReach_RecentlyUpdatedPg`),
+            children: L(`#EventReach_RecentlyUpdatedPg`),
           }),
         ],
       }),
-      (0, X.jsx)(q, { tooltip: F(`#EventReach_RecentlyUpdatedPg_ttip`) }),
+      (0, X.jsx)(q, { tooltip: L(`#EventReach_RecentlyUpdatedPg_ttip`) }),
     ],
   });
 }
 function Tv(e) {
-  let { editModel: t } = e,
-    [r, i, a, o, s, c, l, u, d] = n(() => [
-      t.GetEventModel().GID,
-      t.GetEventModel().AnnouncementGID,
-      t.ComputeEditingModelTimeOverrides(),
-      t.BHidden(),
-      t.BPublished(),
-      t.GetEventVisibilityStartTime(),
-      t.GetVisibilitySetting(),
-      t.GetEventModel().GetVisibilityStartTimeAndDateUnixSeconds(),
-      t.GetEventType() == 36,
+  let { editModel: n } = e,
+    [r, i, a, o, s, c, l, u, d] = t(() => [
+      n.GetEventModel().GID,
+      n.GetEventModel().AnnouncementGID,
+      n.ComputeEditingModelTimeOverrides(),
+      n.BHidden(),
+      n.BPublished(),
+      n.GetEventVisibilityStartTime(),
+      n.GetVisibilitySetting(),
+      n.GetEventModel().GetVisibilityStartTimeAndDateUnixSeconds(),
+      n.GetEventType() == 36,
     ]),
     f;
   if (!s) {
-    if (t.GetStartTimeEditChoice() == Dt.k_ESpecified)
+    if (n.GetStartTimeEditChoice() == kt.k_ESpecified)
       switch (l) {
-        case tn.event_start:
+        case rn.event_start:
           f = (0, X.jsx)(`div`, {
             className: rv,
             children: (0, X.jsx)(`p`, {
-              children: F(`#EventEditor_Status_WillBeVisible_EventStart`),
+              children: L(`#EventEditor_Status_WillBeVisible_EventStart`),
             }),
           });
           break;
-        case tn.specified_time:
+        case rn.specified_time:
           f = (0, X.jsx)(`div`, {
             className: rv,
             children: (0, X.jsx)(`p`, {
-              children: G(
+              children: K(
                 `#EventEditor_Status_WillBeVisible_At`,
                 (0, X.jsx)(Ki, { dateAndTime: u, bSingleLine: !0 }),
               ),
             }),
           });
           break;
-        case tn.immediate:
+        case rn.immediate:
         default:
           f = (0, X.jsxs)(`div`, {
             className: rv,
             children: [
               (0, X.jsx)(`p`, {
-                children: F(`#EventPublishing_Summary_Immediate`),
+                children: L(`#EventPublishing_Summary_Immediate`),
               }),
               (0, X.jsx)(`p`, {
-                children: F(`#EventPublishing_Summary_ModerationNote`),
+                children: L(`#EventPublishing_Summary_ModerationNote`),
               }),
             ],
           });
@@ -16161,21 +16199,21 @@ function Tv(e) {
         className: rv,
         children: [
           (0, X.jsx)(`p`, {
-            children: F(`#EventPublishing_Summary_Immediate`),
+            children: L(`#EventPublishing_Summary_Immediate`),
           }),
           (0, X.jsx)(`p`, {
-            children: F(`#EventPublishing_Summary_ModerationNote`),
+            children: L(`#EventPublishing_Summary_ModerationNote`),
           }),
         ],
       });
   }
-  let p = Ai(t.GetEventModel());
+  let p = Ai(n.GetEventModel());
   return (0, X.jsxs)(`div`, {
     className: void 0,
     children: [
       (0, X.jsx)(`div`, {
-        className: P,
-        children: F(`#EventPublishing_Summary`),
+        className: I,
+        children: L(`#EventPublishing_Summary`),
       }),
       (0, X.jsxs)(`div`, {
         className: Z_,
@@ -16185,17 +16223,17 @@ function Tv(e) {
             children: [
               (0, X.jsx)(`div`, {
                 className: ev,
-                children: (0, X.jsx)(Oe, { editModel: t }),
+                children: (0, X.jsx)(je, { editModel: n }),
               }),
               s &&
                 !o &&
                 !d &&
                 (0, X.jsx)(`div`, {
                   children: (0, X.jsx)(ki, {
-                    className: V(`yYL-OrX9PtQ-`, `_3UP7lu7R3VU-`),
-                    eventModel: t.GetEventModel(),
+                    className: H(`yYL-OrX9PtQ-`, `_3UP7lu7R3VU-`),
+                    eventModel: n.GetEventModel(),
                     route: T.k_eStoreView,
-                    children: F(`#EventEditor_ViewLive`),
+                    children: L(`#EventEditor_ViewLive`),
                   }),
                 }),
             ],
@@ -16209,7 +16247,7 @@ function Tv(e) {
                     (0, X.jsxs)(`span`, {
                       children: [
                         (0, X.jsxs)(`b`, {
-                          children: [F(`#EventDisplay_TimeUpcoming`), `:`],
+                          children: [L(`#EventDisplay_TimeUpcoming`), `:`],
                         }),
                         `\xA0`,
                       ],
@@ -16227,7 +16265,7 @@ function Tv(e) {
                       children: [
                         (0, X.jsxs)(`b`, {
                           children: [
-                            F(`#EventPublishing_Summary_VisibilityStart`),
+                            L(`#EventPublishing_Summary_VisibilityStart`),
                             `:`,
                           ],
                         }),
@@ -16237,12 +16275,12 @@ function Tv(e) {
                     !!(s && o) &&
                       (0, X.jsxs)(`span`, {
                         children: [
-                          G(
+                          K(
                             `#EventEditor_Visibility_AutoVisible`,
                             (0, X.jsx)(Ki, { dateAndTime: c, bSingleLine: !0 }),
                           ),
                           `\xA0`,
-                          F(`#EventEditor_Visibility_NoAction`),
+                          L(`#EventEditor_Visibility_NoAction`),
                         ],
                       }),
                     f,
@@ -16261,7 +16299,7 @@ function Tv(e) {
           d &&
             (0, X.jsx)(`div`, {
               className: `befdhdeb-HY-`,
-              children: (0, X.jsx)(fh, { editModel: t }),
+              children: (0, X.jsx)(fh, { editModel: n }),
             }),
         ],
       }),
@@ -16269,16 +16307,16 @@ function Tv(e) {
   });
 }
 function Ev(e) {
-  let { bInitiatePublishDialog: t, clanSteamID: r } = e,
+  let { bInitiatePublishDialog: n, clanSteamID: r } = e,
     i = zi(`EventInputPane`),
     a = Ea(),
     o = a.GetEventModel();
   (0, Z.useEffect)(() => {
-    K.IS_CURATOR && pi.LoadCreatorHome(r, !1, i);
+    F.IS_CURATOR && pi.LoadCreatorHome(r, !1, i);
   }, [r, i]);
   let s = (0, Z.useCallback)(() => {
       let e = pi.GetCreatorHome(r);
-      return bs.is_support && K.CAN_UPLOAD_IMAGES && K.IS_CURATOR && e
+      return Ka.is_support && F.CAN_UPLOAD_IMAGES && F.IS_CURATOR && e
         ? !(
             e.BHasClanAccountFlagSet(2) ||
             e.BHasClanAccountFlagSet(1) ||
@@ -16290,11 +16328,11 @@ function Ev(e) {
     { data: c } = Si(o.clanSteamID.GetAccountID()),
     l = !!c?.valve_admin,
     u = hi(o, l),
-    d = n(() => jn(l)),
+    d = t(() => jn(l)),
     f = gi(o, l),
-    p = n(() => $n(l)),
+    p = t(() => $n(l)),
     m = _i(o);
-  Ga(
+  es(
     [u.bVisible, f.bVisible, m.bVisible].filter(Boolean).length <= 1,
     `Sale, Update Landing Page, and Creator Home should be mutually exclusive`,
   );
@@ -16305,14 +16343,14 @@ function Ev(e) {
       window.sessionStorage.setItem(`editorCurrentTab`, `?tab=${e.key}`),
     v = [
       {
-        name: F(`#EventEditor_Description_tab`),
+        name: L(`#EventEditor_Description_tab`),
         key: `description`,
         status: (0, X.jsx)(Ov, { fnGetStatus: Sn }),
         hidden: m.bVisible,
         contents: (0, X.jsx)(D, {
           children: (0, X.jsx)($m, {
             editModel: a,
-            bInitiatePublishDialog: t,
+            bInitiatePublishDialog: n,
             bCanManuallyTagAssociatedApps: g,
           }),
         }),
@@ -16320,47 +16358,47 @@ function Ev(e) {
       },
       {
         name:
-          (m.bValveOnly ? `(VO) ` : ``) + F(`#EventEditor_CreatorHome_Title`),
+          (m.bValveOnly ? `(VO) ` : ``) + L(`#EventEditor_CreatorHome_Title`),
         key: `creatorhome`,
         hidden: !m.bVisible,
-        vo_warning: s() && F(`#EventEditor_CuratorImageWarning`),
+        vo_warning: s() && L(`#EventEditor_CuratorImageWarning`),
         contents: (0, X.jsx)(D, {
           children: (0, X.jsx)(ph, { mode: 2, editModel: a }),
         }),
         onClick: _,
       },
       {
-        name: F(`#EventEditor_Visibility_Title`),
+        name: L(`#EventEditor_Visibility_Title`),
         key: `options`,
         status: (0, X.jsx)(Ov, { fnGetStatus: xn }),
         hidden: m.bVisible,
         contents: (0, X.jsxs)(D, {
           children: [
             (0, X.jsx)(M_, { editModel: a }),
-            (0, X.jsx)(`div`, { className: cs }),
+            (0, X.jsx)(`div`, { className: us }),
           ],
         }),
         onClick: _,
       },
       {
-        name: F(`#EventEditor_Artwork`),
+        name: L(`#EventEditor_Artwork`),
         key: `artwork`,
         status: (0, X.jsx)(Ov, { fnGetStatus: In }),
-        hidden: !K.CAN_UPLOAD_IMAGES || m.bVisible,
-        vo_warning: s() && F(`#EventEditor_CuratorImageWarning`),
+        hidden: !F.CAN_UPLOAD_IMAGES || m.bVisible,
+        vo_warning: s() && L(`#EventEditor_CuratorImageWarning`),
         contents: (0, X.jsx)(Iv, { editModel: a }),
         onClick: _,
       },
       {
-        name: F(`#Broadcast_tab`),
+        name: L(`#Broadcast_tab`),
         key: `broadcast`,
-        hidden: !K.CAN_UPLOAD_IMAGES || a.GetClanAccountID() == ui(),
-        vo_warning: s() && F(`#EventEditor_CuratorImageWarning`),
+        hidden: !F.CAN_UPLOAD_IMAGES || a.GetClanAccountID() == ui(),
+        vo_warning: s() && L(`#EventEditor_CuratorImageWarning`),
         contents: (0, X.jsx)(D, { children: (0, X.jsx)(eg, { editModel: a }) }),
         onClick: _,
       },
       {
-        name: (o.BHasEmailEnabled() ? `` : `(VO) `) + F(`#EventEmail_TabTitle`),
+        name: (o.BHasEmailEnabled() ? `` : `(VO) `) + L(`#EventEmail_TabTitle`),
         key: `email`,
         hidden: h,
         status:
@@ -16371,12 +16409,12 @@ function Ev(e) {
         onClick: _,
       },
       {
-        name: (u.bValveOnly ? `(VO) ` : ``) + F(`#Sale_TabTitle`),
+        name: (u.bValveOnly ? `(VO) ` : ``) + L(`#Sale_TabTitle`),
         key: `sale`,
         status: (0, X.jsx)(Ov, { fnGetStatus: () => d }),
         statusToolTip: d?.ttip,
         hidden: !u.bVisible,
-        vo_warning: s() && F(`#EventEditor_CuratorImageWarning`),
+        vo_warning: s() && L(`#EventEditor_CuratorImageWarning`),
         contents: (0, X.jsx)(D, {
           children: (0, X.jsx)(ph, { mode: 0, editModel: a }),
         }),
@@ -16385,19 +16423,19 @@ function Ev(e) {
       {
         name:
           (f.bValveOnly ? `(VO) ` : ``) +
-          F(`#EventEditor_UpdateLandingPage_Title`),
+          L(`#EventEditor_UpdateLandingPage_Title`),
         key: `updatelandingpage`,
         status: (0, X.jsx)(Ov, { fnGetStatus: () => p }),
         statusToolTip: p?.ttip,
         hidden: !f.bVisible,
-        vo_warning: s() && F(`#EventEditor_CuratorImageWarning`),
+        vo_warning: s() && L(`#EventEditor_CuratorImageWarning`),
         contents: (0, X.jsx)(D, {
           children: (0, X.jsx)(ph, { mode: 1, editModel: a }),
         }),
         onClick: _,
       },
       {
-        name: F(`#Button_Publish`),
+        name: L(`#Button_Publish`),
         key: `publishing`,
         contents: (0, X.jsx)(D, { children: (0, X.jsx)(Sv, { editModel: a }) }),
         onClick: _,
@@ -16420,27 +16458,27 @@ function Ev(e) {
   return (0, X.jsxs)(Dv, {
     children: [
       (0, X.jsx)(Hi, { tabs: v }),
-      (0, X.jsx)(`div`, { className: cs }),
+      (0, X.jsx)(`div`, { className: us }),
     ],
   });
 }
 function Dv(e) {
   let [t, n] = Z.useState();
   return (0, X.jsx)(`div`, {
-    className: me,
+    className: ge,
     children: (0, X.jsxs)(pm, {
       elContent: t,
       children: [
-        (0, X.jsx)(`div`, { className: ue, children: e.children }),
+        (0, X.jsx)(`div`, { className: de, children: e.children }),
         (0, X.jsx)(`div`, {
-          className: V(Oo),
+          className: H(jo),
           children: (0, X.jsx)(gm, { setAdditionalContentDiv: n }),
         }),
       ],
     }),
   });
 }
-var Ov = l(function (e) {
+var Ov = s(function (e) {
     let t = e.fnGetStatus();
     if (!t) return null;
     let { text: n, complete: r, total: i } = t;
@@ -16449,7 +16487,7 @@ var Ov = l(function (e) {
       children: n,
     });
   }),
-  kv = l((e) => {
+  kv = s((e) => {
     (0, Z.useEffect)(() => {
       mi.LoadOGGClanInfoForIdentifier(e.appid_or_vanity_str);
     }, [e.appid_or_vanity_str]);
@@ -16461,15 +16499,15 @@ var Ov = l(function (e) {
         appid_or_vanity_str: a,
       } = e,
       o =
-        K.IS_CREATOR_HOME || K.IS_CURATOR
-          ? K.VANITY_ID
-          : ko.Get().GetApp(r)?.GetName(),
+        F.IS_CREATOR_HOME || F.IS_CURATOR
+          ? F.VANITY_ID
+          : Mo.Get().GetApp(r)?.GetName(),
       s = b.GetEditModel();
     return (0, X.jsx)(la, {
       editModel: s,
-      children: (0, X.jsx)(cn, {
+      children: (0, X.jsx)(ln, {
         children: (0, X.jsxs)(`div`, {
-          className: V(v),
+          className: H(v),
           children: [
             (0, X.jsx)(hm, {
               clanSteamID: t,
@@ -16478,11 +16516,11 @@ var Ov = l(function (e) {
               appid_or_vanity_str: a,
             }),
             (0, X.jsxs)(`div`, {
-              className: V(j, ht),
+              className: H(M, _t),
               children: [
-                (0, X.jsx)(`div`, { className: Xe, children: o }),
+                (0, X.jsx)(`div`, { className: Qe, children: o }),
                 (0, X.jsxs)(`div`, {
-                  className: se,
+                  className: ce,
                   children: [
                     (0, X.jsx)(Av, { editModel: s }),
                     (0, X.jsx)(Ms, {
@@ -16514,19 +16552,19 @@ var Ov = l(function (e) {
     });
   });
 function Av(e) {
-  let { editModel: t } = e,
-    [r, i, a, o, s, c] = n(() => [
-      t.GetEventModel().bOldAnnouncement,
-      t.GetStrVanityOrAppID(),
-      t.GetCategoryAsString(),
-      t.GetAnnouncementGID(),
-      t.BHasGid() ? t.GetGID() : ``,
-      t.BHasTag(`vo_marketing_message`),
+  let { editModel: n } = e,
+    [r, i, a, o, s, c] = t(() => [
+      n.GetEventModel().bOldAnnouncement,
+      n.GetStrVanityOrAppID(),
+      n.GetCategoryAsString(),
+      n.GetAnnouncementGID(),
+      n.BHasGid() ? n.GetGID() : ``,
+      n.BHasTag(`vo_marketing_message`),
     ]),
-    { bCanChange: l, strReasonText: u } = Tn(t),
+    { bCanChange: l, strReasonText: u } = Tn(n),
     d = (0, X.jsxs)(X.Fragment, {
       children: [
-        (0, X.jsxs)(`span`, { children: [F(`#EventEditor_TypeTitle`), ` `] }),
+        (0, X.jsxs)(`span`, { children: [L(`#EventEditor_TypeTitle`), ` `] }),
         a,
         l &&
           (0, X.jsx)(`img`, {
@@ -16538,8 +16576,8 @@ function Av(e) {
   return (0, X.jsxs)(X.Fragment, {
     children: [
       l &&
-        (0, X.jsx)(p, {
-          className: V(`LOuAjg2drv4-`, `ES8aZ4XRC8g-`),
+        (0, X.jsx)(g, {
+          className: H(`LOuAjg2drv4-`, `ES8aZ4XRC8g-`),
           to: r ? y.MigrateCategory(i, o) : y.Category(i, s),
           children: d,
         }),
@@ -16548,7 +16586,7 @@ function Av(e) {
   });
 }
 function jv() {
-  let e = Mt(),
+  let e = Pt(),
     t = b.GetEditModel(),
     [n, r] = (0, Z.useState)(!1);
   return (
@@ -16556,12 +16594,12 @@ function jv() {
       if (!t?.BTagsNeedResync()) return;
       let n = !1;
       return (
-        Jt(e, t)
+        Xt(e, t)
           .then((e) => {
             !n &&
               e.length > 0 &&
-              Go(
-                F(
+              Jo(
+                L(
                   `#EventEditor_TagResyncIncomplete`,
                   e.length,
                   e
@@ -16587,8 +16625,8 @@ function jv() {
     { bResyncing: !!t?.BTagsNeedResync() && !n, bFailed: n }
   );
 }
-var Mv = l(function (e) {
-    let t = (0, Z.useMemo)(() => new Bo(K.CLANSTEAMID), []),
+var Mv = s(function (e) {
+    let t = (0, Z.useMemo)(() => new Zo(F.CLANSTEAMID), []),
       { bResyncing: n, bFailed: r } = jv();
     return n
       ? (0, X.jsxs)(`div`, {
@@ -16596,18 +16634,18 @@ var Mv = l(function (e) {
           children: [
             (0, X.jsx)(C, {}),
             (0, X.jsx)(`div`, {
-              children: F(`#EventEditor_TagResyncProgress`),
+              children: L(`#EventEditor_TagResyncProgress`),
             }),
           ],
         })
       : r
-        ? (0, X.jsx)(je, {
-            strErrorMsg: F(`#EventEditor_TagResyncFailed`),
+        ? (0, X.jsx)(Pe, {
+            strErrorMsg: L(`#EventEditor_TagResyncFailed`),
             appid_or_vanity_str: e.match.params.appid_or_vanity_str,
           })
         : (0, X.jsx)(kv, {
             appid_or_vanity_str: e.match.params.appid_or_vanity_str,
-            appid: K.APPID,
+            appid: F.APPID,
             gid: e.match.params.gid,
             clanSteamID: t,
             bInitiatePublishDialog: e.bInitiatePublishDialog,
@@ -16624,7 +16662,7 @@ var Mv = l(function (e) {
     }
     render() {
       return this.m_bRedirect
-        ? (0, X.jsx)(g, {
+        ? (0, X.jsx)(c, {
             to: y.Category(this.props.match.params.appid_or_vanity_str, ``),
           })
         : (0, X.jsx)(Nv, { ...this.props });
@@ -16634,24 +16672,24 @@ function Fv(e) {
   return e ? e.filter(Boolean).length : 0;
 }
 function Iv(e) {
-  let { editModel: t } = e,
-    r = pa(t.GetClanSteamID(), !0),
-    [i, a, o, s, c, l, u, d, f, p] = n(() => [
-      t.GetEventType(),
-      !!t.GetEventModel().BHasTag(`steam_best_of_year`),
-      t.GetClanSteamID(),
-      t.GetEventModel().vecTags,
-      t.GetIncludedRealmList(),
-      t.GetEventType() === 34,
-      Fv(t.GetEventModel().jsondata.localized_spotlight_image),
-      t.BAllowedSteamStoreSpotlight(),
-      t.GetAppID(),
-      Gh(t, r),
+  let { editModel: n } = e,
+    r = pa(n.GetClanSteamID(), !0),
+    [i, a, o, s, c, l, u, d, f, p] = t(() => [
+      n.GetEventType(),
+      !!n.GetEventModel().BHasTag(`steam_best_of_year`),
+      n.GetClanSteamID(),
+      n.GetEventModel().vecTags,
+      n.GetIncludedRealmList(),
+      n.GetEventType() === 34,
+      Fv(n.GetEventModel().jsondata.localized_spotlight_image),
+      n.BAllowedSteamStoreSpotlight(),
+      n.GetAppID(),
+      Gh(n, r),
     ]),
     m = [`background`, `capsule`];
   (u > 0
     ? m.push(`spotlight`)
-    : K.IS_OGG &&
+    : F.IS_OGG &&
       d &&
       (m.push(`localized_store_app_spotlight`),
       m.push(`localized_store_app_spotlight_mobile`)),
@@ -16662,7 +16700,7 @@ function Iv(e) {
   return (0, X.jsxs)(D, {
     children: [
       (0, X.jsxs)(`div`, {
-        className: ut,
+        className: ft,
         children: [
           (0, X.jsxs)(`div`, {
             className: void 0,
@@ -16670,18 +16708,18 @@ function Iv(e) {
               (0, X.jsxs)(`p`, {
                 children: [
                   (0, X.jsx)(`strong`, {
-                    children: F(`#selectimage_tip3_title`),
+                    children: L(`#selectimage_tip3_title`),
                   }),
                   `: `,
-                  G(
+                  K(
                     `#selectimage_tip3`,
                     (0, X.jsxs)(`span`, {
                       children: [
                         (0, X.jsx)(`br`, {}),
                         (0, X.jsx)(`a`, {
-                          target: U.IN_CLIENT ? void 0 : `_blank`,
+                          target: W.IN_CLIENT ? void 0 : `_blank`,
                           href: `https://partner.steamgames.com/doc/store/localization#supported_languages`,
-                          children: F(`#selectimage_see_documentation`),
+                          children: L(`#selectimage_see_documentation`),
                         }),
                       ],
                     }),
@@ -16692,26 +16730,26 @@ function Iv(e) {
                 children: (0, X.jsx)(`a`, {
                   href: `https://www.dropbox.com/scl/fo/cvkwbosmrimklcl9h0qko/AF5IPErKP-mQM_3YO1Dw2lA?rlkey=b3ad0izykq367g4luasrinw9z&dl=0`,
                   download: !0,
-                  children: F(`#selectimage_downloadtemplate`),
+                  children: L(`#selectimage_downloadtemplate`),
                 }),
               }),
             ],
           }),
           (0, X.jsxs)(`a`, {
             href: `https://partner.steamgames.com/doc/marketing/event_tools/event_examples`,
-            className: Ae,
-            target: U.IN_CLIENT ? void 0 : `_blank`,
+            className: Ne,
+            target: W.IN_CLIENT ? void 0 : `_blank`,
             children: [
               (0, X.jsx)(`div`, {
-                className: lt,
+                className: dt,
                 children: (0, X.jsx)(`img`, {
                   className: void 0,
-                  src: U.IMG_URL + `events/thumb_library_home.jpg`,
+                  src: W.IMG_URL + `events/thumb_library_home.jpg`,
                 }),
               }),
               (0, X.jsx)(`div`, {
-                className: ct,
-                children: F(`#selectimage_viewExamples`),
+                className: ut,
+                children: L(`#selectimage_viewExamples`),
               }),
             ],
           }),
@@ -16720,31 +16758,31 @@ function Iv(e) {
       (0, X.jsx)(ya, {
         clanSteamID: o,
         rgSupportArtwork: m,
-        fnSetImageURL: t.SetImageURL,
+        fnSetImageURL: n.SetImageURL,
         bAllowPreviousClanImageSelection: !0,
         rgRealmList: c,
       }),
       (0, X.jsx)(Ta, {
         clanSteamID: o,
         appid: f,
-        eventModel: t.GetEventModel(),
-        title: F(`#EventEditor_ArtworkType_capsule`),
+        eventModel: n.GetEventModel(),
+        title: L(`#EventEditor_ArtworkType_capsule`),
         artworkType: `capsule`,
-        fnLangHasData: t.BHasTitleImage,
-        fnSetImageURL: t.SetImageURL,
-        fnGetImageHashAndExt: t.GetImageHashAndExt,
-        headerHint: Dr(i, s) ? ja.k_Required : void 0,
+        fnLangHasData: n.BHasTitleImage,
+        fnSetImageURL: n.SetImageURL,
+        fnGetImageHashAndExt: n.GetImageHashAndExt,
+        headerHint: Or(i, s) ? ja.k_Required : void 0,
         elEventArtworkExample: (0, X.jsx)(Gd, { artworkType: `capsule` }),
         partnerEventStore: b,
       }),
       (0, X.jsx)(Ta, {
         clanSteamID: o,
         appid: f,
-        eventModel: t.GetEventModel(),
-        title: F(`#EventEditor_ArtworkType_background`),
-        fnLangHasData: t.BHasTitleImage,
-        fnSetImageURL: t.SetImageURL,
-        fnGetImageHashAndExt: t.GetImageHashAndExt,
+        eventModel: n.GetEventModel(),
+        title: L(`#EventEditor_ArtworkType_background`),
+        fnLangHasData: n.BHasTitleImage,
+        fnSetImageURL: n.SetImageURL,
+        fnGetImageHashAndExt: n.GetImageHashAndExt,
         artworkType: `background`,
         headerHint: ja.k_Suggested,
         elEventArtworkExample: (0, X.jsx)(Gd, { artworkType: `background` }),
@@ -16756,13 +16794,13 @@ function Iv(e) {
           children: [
             (0, X.jsx)(`div`, {
               className: `Y63LZFKwGXE-`,
-              children: F(`#EventEditor_ArtworkType_store_spotlight`),
+              children: L(`#EventEditor_ArtworkType_store_spotlight`),
             }),
             (0, X.jsx)(`div`, {
-              className: V(`XRZj1OeBHRk-`, `hvd5bQPy4pQ-`),
-              children: F(
+              className: H(`XRZj1OeBHRk-`, `hvd5bQPy4pQ-`),
+              children: L(
                 `#EventEditor_ArtworkType_SpotlightNotSupport`,
-                t.GetCategoryAsString(),
+                n.GetCategoryAsString(),
               ),
             }),
             (0, X.jsx)(`br`, {}),
@@ -16772,11 +16810,11 @@ function Iv(e) {
         (0, X.jsx)(Ta, {
           clanSteamID: o,
           appid: f,
-          eventModel: t.GetEventModel(),
-          title: F(`#EventEditor_ArtworkType_localized_store_app_spotlight`),
-          fnLangHasData: t.BHasTitleImage,
-          fnSetImageURL: t.SetImageURL,
-          fnGetImageHashAndExt: t.GetImageHashAndExt,
+          eventModel: n.GetEventModel(),
+          title: L(`#EventEditor_ArtworkType_localized_store_app_spotlight`),
+          fnLangHasData: n.BHasTitleImage,
+          fnSetImageURL: n.SetImageURL,
+          fnGetImageHashAndExt: n.GetImageHashAndExt,
           artworkType: `localized_store_app_spotlight`,
           elEventArtworkExample: (0, X.jsx)(Gd, {
             artworkType: `localized_store_app_spotlight`,
@@ -16788,13 +16826,13 @@ function Iv(e) {
         (0, X.jsx)(Ta, {
           clanSteamID: o,
           appid: f,
-          eventModel: t.GetEventModel(),
-          title: F(
+          eventModel: n.GetEventModel(),
+          title: L(
             `#EventEditor_ArtworkType_localized_store_app_spotlight_mobile`,
           ),
-          fnLangHasData: t.BHasTitleImage,
-          fnSetImageURL: t.SetImageURL,
-          fnGetImageHashAndExt: t.GetImageHashAndExt,
+          fnLangHasData: n.BHasTitleImage,
+          fnSetImageURL: n.SetImageURL,
+          fnGetImageHashAndExt: n.GetImageHashAndExt,
           artworkType: `localized_store_app_spotlight_mobile`,
           elEventArtworkExample: (0, X.jsx)(Gd, {
             artworkType: `localized_store_app_spotlight_mobile`,
@@ -16806,25 +16844,25 @@ function Iv(e) {
         (0, X.jsx)(Ta, {
           clanSteamID: o,
           appid: f,
-          eventModel: t.GetEventModel(),
-          title: F(`#EventEditor_ArtworkType_store_spotlight`),
-          fnLangHasData: t.BHasTitleImage,
-          fnSetImageURL: t.SetImageURL,
-          fnGetImageHashAndExt: t.GetImageHashAndExt,
+          eventModel: n.GetEventModel(),
+          title: L(`#EventEditor_ArtworkType_store_spotlight`),
+          fnLangHasData: n.BHasTitleImage,
+          fnSetImageURL: n.SetImageURL,
+          fnGetImageHashAndExt: n.GetImageHashAndExt,
           artworkType: `spotlight`,
-          headerHint: Or(i) ? ja.k_Suggested : void 0,
+          headerHint: _r(i) ? ja.k_Suggested : void 0,
           elEventArtworkExample: (0, X.jsx)(Gd, { artworkType: `spotlight` }),
           partnerEventStore: b,
         }),
-      !!K.IS_OGG &&
+      !!F.IS_OGG &&
         (0, X.jsx)(Ta, {
           clanSteamID: o,
           appid: f,
-          eventModel: t.GetEventModel(),
-          fnSetImageURL: t.SetImageURL,
-          fnGetImageHashAndExt: t.GetImageHashAndExt,
-          title: F(`#EventEditor_ArtworkType_hero`),
-          fnLangHasData: t.BHasTitleImage,
+          eventModel: n.GetEventModel(),
+          fnSetImageURL: n.SetImageURL,
+          fnGetImageHashAndExt: n.GetImageHashAndExt,
+          title: L(`#EventEditor_ArtworkType_hero`),
+          fnLangHasData: n.BHasTitleImage,
           artworkType: `hero`,
           partnerEventStore: b,
         }),
@@ -16834,28 +16872,28 @@ function Iv(e) {
             (0, X.jsx)(Ta, {
               clanSteamID: o,
               appid: f,
-              eventModel: t.GetEventModel(),
-              fnLangHasData: t.BHasTitleImage,
-              fnSetImageURL: t.SetImageURL,
-              fnGetImageHashAndExt: t.GetImageHashAndExt,
-              title: F(`#EventEditor_ArtworkType_bestofyear_banner`),
+              eventModel: n.GetEventModel(),
+              fnLangHasData: n.BHasTitleImage,
+              fnSetImageURL: n.SetImageURL,
+              fnGetImageHashAndExt: n.GetImageHashAndExt,
+              title: L(`#EventEditor_ArtworkType_bestofyear_banner`),
               artworkType: `bestofyear_banner`,
               partnerEventStore: b,
             }),
             (0, X.jsx)(Ta, {
               clanSteamID: o,
               appid: f,
-              eventModel: t.GetEventModel(),
-              fnLangHasData: t.BHasTitleImage,
-              fnSetImageURL: t.SetImageURL,
-              fnGetImageHashAndExt: t.GetImageHashAndExt,
-              title: F(`#EventEditor_ArtworkType_bestofyear_banner_mobile`),
+              eventModel: n.GetEventModel(),
+              fnLangHasData: n.BHasTitleImage,
+              fnSetImageURL: n.SetImageURL,
+              fnGetImageHashAndExt: n.GetImageHashAndExt,
+              title: L(`#EventEditor_ArtworkType_bestofyear_banner_mobile`),
               artworkType: `bestofyear_banner_mobile`,
               partnerEventStore: b,
             }),
           ],
         }),
-      !!p && (0, X.jsx)(Kh, { editModel: t }),
+      !!p && (0, X.jsx)(Kh, { editModel: n }),
     ],
   });
 }
@@ -16863,10 +16901,10 @@ var Lv = `XJDpqo3kSV4-`;
 function Rv(e) {
   let { appid: t, color: n, bgcolor: r } = e;
   return (
-    Mo(),
+    Fo(),
     (0, X.jsx)(Yc, {
       appID: t,
-      classOverride: V(kr, Lv),
+      classOverride: H(Ar, Lv),
       styleOverride: { color: n, backgroundColor: r },
     })
   );
@@ -16900,8 +16938,8 @@ function Hv(e) {
               className: `baDBPeinwws-`,
               children:
                 r > 0
-                  ? F(`#Giveaway_Closed`, es(r))
-                  : F(`#Giveaway_Closed_NoWinnerInfo`),
+                  ? L(`#Giveaway_Closed`, is(r))
+                  : L(`#Giveaway_Closed_NoWinnerInfo`),
             }),
           !i &&
             (0, X.jsxs)(Z.Fragment, {
@@ -16912,7 +16950,7 @@ function Hv(e) {
                       children: [
                         (0, X.jsx)(C, { size: `small` }),
                         (0, X.jsx)(`div`, {
-                          children: F(`#Giveaway_RandomDraw`),
+                          children: L(`#Giveaway_RandomDraw`),
                         }),
                       ],
                     })
@@ -16926,9 +16964,9 @@ function Hv(e) {
                         (0, X.jsxs)(`div`, {
                           className: `pnbvcAjswZk-`,
                           children: [
-                            F(`#Giveaway_CountDown2`),
+                            L(`#Giveaway_CountDown2`),
                             ` `,
-                            F(`#Giveaway_KeepWatching`),
+                            L(`#Giveaway_KeepWatching`),
                           ],
                         }),
                       ],
@@ -16939,11 +16977,11 @@ function Hv(e) {
                     children: [
                       (0, X.jsx)(`div`, {
                         className: `_4V6epCns4jI-`,
-                        children: es(r),
+                        children: is(r),
                       }),
                       (0, X.jsx)(`div`, {
                         className: `EVJMTmpF-Vc-`,
-                        children: F(`#Giveaway_Congratulation`),
+                        children: L(`#Giveaway_Congratulation`),
                       }),
                     ],
                   }),
@@ -16973,7 +17011,7 @@ function Uv(e) {
     }
     return (0, X.jsx)(`span`, {
       className: `DisplayBadgeProgress`,
-      children: es(e),
+      children: is(e),
     });
   }
   return null;
@@ -16994,13 +17032,13 @@ function Wv(e) {
     c = Math.min(n + s, r);
   return (0, X.jsx)(`span`, {
     className: `DisplayBadgeProgress`,
-    children: es(c),
+    children: is(c),
   });
 }
 function Gv(e) {
   let { event: t } = e.context,
     n = Number.parseInt(w(e.args, `eventid`));
-  return bs.logged_in && n
+  return Ka.logged_in && n
     ? (0, X.jsx)(Uv, { nEventBadgeID: n, eventModel: t })
     : null;
 }
@@ -17010,14 +17048,14 @@ function Kv(e) {
     i = Hn(),
     [a, o] = Z.useState(!1),
     [s, c] = Z.useState(!1),
-    { elDialogElement: l, fnShowLogonDialog: u } = Er();
+    { elDialogElement: l, fnShowLogonDialog: u } = Cr();
   return (0, X.jsxs)(X.Fragment, {
     children: [
-      (0, X.jsx)(M, {
+      (0, X.jsx)(N, {
         disabled: r,
         onClick: (e) => {
           a ||
-            (bs.logged_in
+            (Ka.logged_in
               ? (o(!0),
                 i({ iDoorIndex: t })
                   .then((e) => {
@@ -17029,7 +17067,7 @@ function Kv(e) {
               : u());
         },
         children: s
-          ? (0, X.jsx)(`div`, { children: F(`#GrantAwardError_Busy`) })
+          ? (0, X.jsx)(`div`, { children: L(`#GrantAwardError_Busy`) })
           : (0, X.jsxs)(X.Fragment, {
               children: [
                 !!a && (0, X.jsx)(C, { size: `small` }),
@@ -17048,7 +17086,7 @@ function qv(e) {
     ? (0, X.jsx)(Kv, { nDoorIndex: t, children: e.children })
     : null;
 }
-var Jv = r(Kn);
+var Jv = f(Kn);
 function Yv(e) {
   let t = Number.parseInt(w(e.args)),
     { event: n, showErrorInfo: r } = e.context;
@@ -17056,12 +17094,12 @@ function Yv(e) {
     let i = n?.jsondata?.sale_sections?.findIndex((e) => e.unique_id == t);
     if (i >= 0) {
       let t = n.GetDayIndexFromEventStart();
-      return (0, X.jsx)(ii, {
+      return (0, X.jsx)(ai, {
         location: r ? 2 : 0,
         children: (0, X.jsx)(Jv, {
           event: n,
           section: n.jsondata.sale_sections[i],
-          activeTab: new et(null, t),
+          activeTab: new nt(null, t),
           language: e.language,
           nSaleDayIndex: t,
           promotionName: ``,
@@ -17112,11 +17150,11 @@ function Qv(e) {
     r = Number.parseInt(w(e.args, `itemdefid`)),
     i = Number.parseInt(w(e.args, `maxquantity`)),
     a = w(e.args, `calltoaction`);
-  return !Re(n, r, !1) || !t
+  return !be(n, r, !1) || !t
     ? (0, X.jsx)(C, {
         size: `small`,
         position: `center`,
-        string: F(`#Loading`),
+        string: L(`#Loading`),
       })
     : (0, X.jsx)(qn, {
         language: e.language,
@@ -17129,10 +17167,10 @@ function $v(e) {
   let t = wc();
   if (!t) return (0, X.jsx)(C, { size: `small` });
   let n = Number.parseInt(w(e.args));
-  return (0, X.jsx)(`span`, { children: es(Number(Tc(t, n))) });
+  return (0, X.jsx)(`span`, { children: is(Number(Tc(t, n))) });
 }
 function ey(e) {
-  let t = er(bs.accountid, `library`);
+  let t = er(Ka.accountid, `library`);
   if (!t) return (0, X.jsx)(C, { size: `small` });
   let n = Number.parseInt(w(e.args)),
     r = t.verifiedList?.length || 0;
@@ -17146,7 +17184,7 @@ function ey(e) {
     case 0:
       r = t.unknownList?.length || 0;
   }
-  return (0, X.jsx)(`span`, { children: es(Number(r)) });
+  return (0, X.jsx)(`span`, { children: is(Number(r)) });
 }
 function ty(e) {
   let t = Number.parseInt(w(e.args)),
@@ -17166,7 +17204,7 @@ function ny(e) {
 }
 function ry(e) {
   return (0, X.jsx)(`span`, {
-    className: Fr,
+    className: Mr,
     children: Wa(
       e.children,
       (0, X.jsx)(`b`, {}),
@@ -17187,7 +17225,7 @@ function oy(e) {
 var sy = class extends Zn {
   state = { bLoading: !0 };
   GetRedirectRender() {
-    return (0, X.jsx)(g, {
+    return (0, X.jsx)(c, {
       push: !0,
       to: y.Edit(
         this.props.match.params.appid_or_vanity_str,
@@ -17199,7 +17237,7 @@ var sy = class extends Zn {
     return (
       super.render() ??
       (0, X.jsx)(kv, {
-        appid: K.APPID,
+        appid: F.APPID,
         appid_or_vanity_str: this.props.match.params.appid_or_vanity_str,
         gid: ``,
         clanSteamID: this.m_clanSteamID,
@@ -17207,7 +17245,7 @@ var sy = class extends Zn {
     );
   }
 };
-sy = O([l], sy);
+sy = O([s], sy);
 var cy = yn(ly);
 function ly(e) {
   let t = b.GetEditModel(),
@@ -17216,7 +17254,7 @@ function ly(e) {
   if ((Z.useEffect(() => fd(n, i), [n]), r))
     switch (r) {
       case `clone`:
-        return (0, X.jsx)(g, {
+        return (0, X.jsx)(c, {
           push: !0,
           to: y.Edit(e.match.params.appid_or_vanity_str, ``),
         });
@@ -17232,21 +17270,21 @@ function ly(e) {
   return (0, X.jsx)(ki, {
     eventModel: t.GetEventModel(),
     route: T.k_eCommunityAdminPage,
-    children: F(`#EventDisplay_ReturnToDashboard`),
+    children: L(`#EventDisplay_ReturnToDashboard`),
   });
 }
 function uy(e) {
-  let [t, n] = Z.useState(!0),
-    r = yr(U.LANGUAGE);
+  let [t, r] = Z.useState(!0),
+    i = Jr(W.LANGUAGE);
   return (
     Z.useEffect(() => {
-      (Ba.Init(ac(new vs(U.WEBAPI_BASE_URL))), Zr.Init(), b.Init(), n(!1));
+      (Ba.Init(ac(new yo(W.WEBAPI_BASE_URL))), Yr.Init(), b.Init(), r(!1));
     }, []),
-    t || !r
+    t || !i
       ? (0, X.jsx)(C, {
           position: `center`,
           size: `medium`,
-          string: F(`#Loading`),
+          string: L(`#Loading`),
         })
       : (0, X.jsx)(D, {
           children: (0, X.jsx)(ji, {
@@ -17254,25 +17292,25 @@ function uy(e) {
             children: (0, X.jsxs)(Di.Provider, {
               value: { bCanUseLink: !0 },
               children: [
-                (0, X.jsx)(be, {}),
+                (0, X.jsx)(Ce, {}),
                 (0, X.jsxs)(h, {
                   children: [
-                    (0, X.jsx)(f, {
+                    (0, X.jsx)(n, {
                       exact: !0,
                       path: y.Home(`:appid_or_vanity_str`),
                       component: Hd,
                     }),
-                    (0, X.jsx)(f, {
+                    (0, X.jsx)(n, {
                       exact: !0,
                       path: y.List(`:appid_or_vanity_str`),
                       component: Hd,
                     }),
-                    (0, X.jsx)(f, {
+                    (0, X.jsx)(n, {
                       exact: !0,
                       path: y.Create(`:appid_or_vanity_str`),
                       component: On,
                     }),
-                    (0, X.jsx)(f, {
+                    (0, X.jsx)(n, {
                       exact: !0,
                       path: y.Category(`:appid_or_vanity_str`, `:gid(\\d+)?`),
                       render: (e) =>
@@ -17281,12 +17319,12 @@ function uy(e) {
                           key: e.match.params.gid,
                         }),
                     }),
-                    (0, X.jsx)(f, {
+                    (0, X.jsx)(n, {
                       exact: !0,
                       path: y.EditRedirectToCategory(`:appid_or_vanity_str`),
                       render: (e) => (0, X.jsx)(Pv, { ...e }),
                     }),
-                    (0, X.jsx)(f, {
+                    (0, X.jsx)(n, {
                       exact: !0,
                       path: y.Edit(`:appid_or_vanity_str`, `:gid(\\d+)?`),
                       render: (e) =>
@@ -17295,7 +17333,7 @@ function uy(e) {
                           key: e.match.params.gid,
                         }),
                     }),
-                    (0, X.jsx)(f, {
+                    (0, X.jsx)(n, {
                       exact: !0,
                       path: y.Clone(`:appid_or_vanity_str`, `:gid(\\d+)?`),
                       render: (e) =>
@@ -17304,7 +17342,7 @@ function uy(e) {
                           key: e.match.params.gid,
                         }),
                     }),
-                    (0, X.jsx)(f, {
+                    (0, X.jsx)(n, {
                       exact: !0,
                       path: y.Publish(`:appid_or_vanity_str`, `:gid(\\d+)?`),
                       render: (e) =>
@@ -17314,7 +17352,7 @@ function uy(e) {
                           bInitiatePublishDialog: !0,
                         }),
                     }),
-                    (0, X.jsx)(f, {
+                    (0, X.jsx)(n, {
                       exact: !0,
                       path: y.PreviewSale(
                         `:appid_or_vanity_str`,
@@ -17327,7 +17365,7 @@ function uy(e) {
                           mode: `previewsale`,
                         }),
                     }),
-                    (0, X.jsx)(f, {
+                    (0, X.jsx)(n, {
                       exact: !0,
                       path: y.Preview(`:appid_or_vanity_str`, `:gid(\\d+)?`),
                       render: (e) =>
@@ -17337,7 +17375,7 @@ function uy(e) {
                           mode: `preview`,
                         }),
                     }),
-                    (0, X.jsx)(f, {
+                    (0, X.jsx)(n, {
                       exact: !0,
                       path: y.View(`:appid_or_vanity_str`, `:gid(\\d+)`),
                       render: (e) =>
@@ -17347,7 +17385,7 @@ function uy(e) {
                           mode: `view`,
                         }),
                     }),
-                    (0, X.jsx)(f, {
+                    (0, X.jsx)(n, {
                       exact: !0,
                       path: y.Migrate(
                         `:appid_or_vanity_str`,
@@ -17359,7 +17397,7 @@ function uy(e) {
                           key: e.match.params.oldAnnouncementGID,
                         }),
                     }),
-                    (0, X.jsx)(f, {
+                    (0, X.jsx)(n, {
                       exact: !0,
                       path: y.MigrateCategory(
                         `:appid_or_vanity_str`,
@@ -17371,7 +17409,7 @@ function uy(e) {
                           key: e.match.params.oldAnnouncementGID,
                         }),
                     }),
-                    (0, X.jsx)(f, {
+                    (0, X.jsx)(n, {
                       exact: !0,
                       path: y.ViewOldAnnouncement(
                         `:appid_or_vanity_str`,
@@ -17385,7 +17423,7 @@ function uy(e) {
                           bPreview: !1,
                         }),
                     }),
-                    (0, X.jsx)(f, {
+                    (0, X.jsx)(n, {
                       exact: !0,
                       path: y.PreviewOldAnnouncement(
                         `:appid_or_vanity_str`,
@@ -17399,7 +17437,7 @@ function uy(e) {
                           bPreview: !0,
                         }),
                     }),
-                    (0, X.jsx)(f, { component: sc }),
+                    (0, X.jsx)(n, { component: sc }),
                   ],
                 }),
               ],

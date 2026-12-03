@@ -5833,10 +5833,7 @@ var _ = class {
     return this.m_strUserSteamID;
   }
   CreateSteamInterface() {
-    return (
-      (_() ?? _.Get().GetCMInterface()) ||
-      _(new _(_.WEBAPI_BASE_URL, _.webapi_token))
-    );
+    return (_() ?? _.Get().GetCMInterface()) || _(new _(_.WEBAPI_BASE_URL));
   }
   StartForSteamID(_, _) {
     ((this.m_steamInterface = this.CreateSteamInterface()),

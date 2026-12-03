@@ -2,15 +2,15 @@
  ****/
 
 import {
-  M as e,
-  Pt as t,
-  W as n,
-  _ as r,
-  h as i,
-  nt as a,
-  r as o,
+  At as e,
+  G as t,
+  U as n,
+  cn as r,
+  j as i,
+  ot as a,
+  vt as o,
 } from "./chunk~de7f2df91c.js";
-var s = t(a()),
+var s = r(e()),
   c = `_5ZSIN7wAn6E-`,
   l = `zuEsqPx3FlM-`,
   u = `lSX5-sK13fE-`,
@@ -44,20 +44,20 @@ var s = t(a()),
     import.meta.url,
   ).href;
 function L() {
-  let t = r();
-  return t ? e(t.LAUNCHER_TYPE) : !1;
+  let e = t();
+  return e ? a(e.LAUNCHER_TYPE) : !1;
 }
-var R = n(),
+var R = o(),
   z = s.memo(function (e) {
     let {
         className: t,
-        size: n,
-        string: r,
-        position: a,
+        size: r,
+        string: a,
+        position: o,
         static: u,
         msDelayAppear: f,
       } = e,
-      p = [c, `SteamLogoThrobber`, B(n)],
+      p = [c, `SteamLogoThrobber`, B(r)],
       [m, h] = s.useState(!f),
       g = !L();
     return (
@@ -66,12 +66,12 @@ var R = n(),
         let e = setTimeout(() => h(!0), f);
         return () => clearTimeout(e);
       }, [f, m]),
-      r === void 0 && p.push(d),
+      a === void 0 && p.push(d),
       t && p.push(t),
       u && p.push(l),
       (0, R.jsxs)(`div`, {
-        className: o(
-          a == `center` && `CnlxA61G8kY-`,
+        className: i(
+          o == `center` && `CnlxA61G8kY-`,
           !!f && `VF2yNCE0Yms-`,
           m && `uALx1rZZEbE-`,
         ),
@@ -82,10 +82,10 @@ var R = n(),
               className: p.join(` `),
               children: (0, R.jsx)(`div`, {
                 className: `Laj-8wPgPBM-`,
-                children: (0, R.jsx)(`img`, { src: i(I) }),
+                children: (0, R.jsx)(`img`, { src: n(I) }),
               }),
             }),
-          !!r && (0, R.jsx)(`div`, { className: `flvSd6Licro-`, children: r }),
+          !!a && (0, R.jsx)(`div`, { className: `flvSd6Licro-`, children: a }),
         ],
       })
     );
@@ -95,8 +95,8 @@ s.memo(function (e) {
       className: t,
       size: n,
       string: r,
-      position: i,
-      static: a,
+      position: a,
+      static: o,
       msDelayAppear: u,
     } = e,
     f = [c, `SteamLogoThrobber`, B(n)],
@@ -109,10 +109,10 @@ s.memo(function (e) {
     }, [u, p]),
     r === void 0 && f.push(d),
     t && f.push(t),
-    a && f.push(l),
+    o && f.push(l),
     (0, R.jsxs)(`div`, {
-      className: o(
-        i == `center` && `CnlxA61G8kY-`,
+      className: i(
+        a == `center` && `CnlxA61G8kY-`,
         !!u && `VF2yNCE0Yms-`,
         p && `uALx1rZZEbE-`,
       ),

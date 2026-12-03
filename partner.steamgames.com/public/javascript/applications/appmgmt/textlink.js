@@ -1,13 +1,13 @@
 /**** (c) Valve Corporation. Use is governed by the terms of the Steam Subscriber Agreement http://store.steampowered.com/subscriber_agreement/.
  ****/
 
-import { W as e, d as t, jt as n, nt as r } from "./chunk~de7f2df91c.js";
+import { At as e, an as t, vt as n, z as r } from "./chunk~de7f2df91c.js";
 import { t as i } from "./chunk~4cdb5412a1.js";
 import { o as a } from "./chunk~5f339e9a5f.js";
 import { t as o } from "./chunk~b066ecd357.js";
 import { r as s } from "./chunk~a58194c5d9.js";
-r();
-var c = n({
+e();
+var c = t({
     TextLink: () => l,
     TextLinkButton: () => u,
     Truncate: () => d,
@@ -33,7 +33,7 @@ var c = n({
     "Underline-auto": `V-l7vWhrqVo-`,
     "Underline-hover": `Uv-RqseBiL0-`,
   },
-  _ = e();
+  _ = n();
 function v(e) {
   let { underline: t = `auto`, ...n } = e,
     r = a({ ...n, underline: t, className: l }, y);
@@ -41,12 +41,12 @@ function v(e) {
 }
 var y = [...s, { prop: `underline`, className: (e) => c[`Underline-${e}`] }];
 function b(e) {
-  let { underline: n = `auto`, focusable: r, navProps: o, ...s } = e,
-    c = t(),
-    l = r ?? o?.focusable ?? !!s.onClick,
+  let { underline: t = `auto`, focusable: n, navProps: o, ...s } = e,
+    c = r(),
+    l = n ?? o?.focusable ?? !!s.onClick,
     d = (0, _.jsx)(`span`, {
       role: `button`,
-      ...a({ ...s, underline: n, className: u }, y),
+      ...a({ ...s, underline: t, className: u }, y),
     });
   return c && (l || o)
     ? (0, _.jsx)(i, { ...(o || {}), focusable: l, children: d })

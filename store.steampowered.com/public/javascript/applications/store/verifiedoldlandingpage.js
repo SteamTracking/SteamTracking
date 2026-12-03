@@ -12,23 +12,23 @@ import { t as l } from "./chunk~4e9767668d.js";
 import { r as u } from "./chunk~38061b7abb.js";
 import { t as d } from "./chunk~4dd1695ad6.js";
 import {
-  AS as f,
-  Ic as p,
-  Pc as m,
-  Wv as h,
-  cu as g,
-  ex as _,
-  gl as v,
-  gt as y,
-  id as b,
-  ol as x,
-  rx as S,
-  su as C,
-  zv as w,
+  Bc as f,
+  Jv as p,
+  NS as m,
+  Rc as h,
+  Uv as g,
+  _t as _,
+  bl as v,
+  cd as y,
+  du as b,
+  fu as x,
+  ox as S,
+  rx as C,
+  ul as w,
 } from "./main.js";
 var T = n();
 function E(e) {
-  return _()
+  return C()
     ? (0, T.jsx)(c, { ...e })
     : s()
       ? (0, T.jsx)(c, { ...e, bShowReviewSummary: !0 })
@@ -51,7 +51,7 @@ var D = `eNekHvzmFIU-`,
 function V(e) {
   let { appid: t, strUrlOverride: n } = e,
     r = i(t),
-    { data: a } = h(r);
+    { data: a } = p(r);
   return (
     (0, B.useEffect)(() => {
       if (a) {
@@ -64,15 +64,15 @@ function V(e) {
     }, [a, n]),
     !a || !r
       ? null
-      : (0, T.jsx)(y, {
+      : (0, T.jsx)(_, {
           method: `verifiedprogram`,
-          children: (0, T.jsx)(x, { children: (0, T.jsx)(U, { id: r }) }),
+          children: (0, T.jsx)(w, { children: (0, T.jsx)(U, { id: r }) }),
         })
   );
 }
 function H(e) {
   let { id: t } = e,
-    { data: n } = h(t),
+    { data: n } = p(t),
     i = `${S.CLAN_CDN_ASSET_URL}images/41316928/846f603df6057b070667f2741730c2038648955d.png`;
   return (0, T.jsxs)(T.Fragment, {
     children: [
@@ -114,7 +114,7 @@ function U(e) {
     children: [
       (0, T.jsx)(W, { id: t }),
       (0, T.jsxs)(`div`, {
-        className: m(`page_content`),
+        className: h(`page_content`),
         children: [
           (0, T.jsx)(H, { id: t }),
           (0, T.jsx)(q, { id: t }),
@@ -127,9 +127,9 @@ function U(e) {
 }
 function W(e) {
   let { id: t } = e,
-    { data: n } = w(t);
+    { data: n } = g(t);
   if (!n) return null;
-  let r = p(n, `library_hero_2x`) ?? p(n, `library_hero`);
+  let r = f(n, `library_hero_2x`) ?? f(n, `library_hero`);
   return (0, T.jsxs)(T.Fragment, {
     children: [
       (0, T.jsx)(`div`, {
@@ -158,25 +158,25 @@ function G(e) {
   });
 }
 function K(e) {
-  let t = b(`${S.STORE_BASE_URL}steamdeck?utm_source=verifiedpage`, `banner`);
+  let t = y(`${S.STORE_BASE_URL}steamdeck?utm_source=verifiedpage`, `banner`);
   return (0, T.jsx)(v, {
     href: t,
-    className: m(R),
+    className: h(R),
     children: (0, T.jsx)(J, {}),
   });
 }
 function q(e) {
   let { id: t } = e,
-    { data: n } = h(t),
-    i = g(t);
+    { data: n } = p(t),
+    i = x(t);
   if (!i) return null;
   let a = `${S.CLAN_CDN_ASSET_URL}images/39049601/8f21143ba4f6331e117568740aa286e975a5afb1.png`,
-    { rgDashTrailers: o, rgHlsTrailers: s } = C(i);
+    { rgDashTrailers: o, rgHlsTrailers: s } = b(i);
   return (0, T.jsxs)(`div`, {
     className: P,
     children: [
       (0, T.jsxs)(`div`, {
-        className: m(I),
+        className: h(I),
         children: [
           (0, T.jsx)(d, {
             children: (0, T.jsx)(`div`, {
@@ -205,7 +205,7 @@ function q(e) {
 }
 function J(e) {
   let t = o(),
-    n = f(S.LANGUAGE);
+    n = m(S.LANGUAGE);
   return (0, T.jsx)(a, {
     language: n,
     strAltText: r.Localize(`#VerifiedProgram_DeckShopBannerAlt`),

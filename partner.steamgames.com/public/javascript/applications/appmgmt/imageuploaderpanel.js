@@ -2,16 +2,16 @@
  ****/
 
 import {
-  F as e,
-  Pt as t,
-  U as n,
-  W as r,
-  X as i,
-  nt as a,
-  r as o,
-  t as s,
+  At as e,
+  _t as t,
+  cn as n,
+  j as r,
+  lt as i,
+  t as a,
+  vt as o,
+  wt as s,
 } from "./chunk~de7f2df91c.js";
-import { A as c, J as l, Nt as u, ot as d } from "./chunk~bd90a5fce7.js";
+import { Ft as c, M as l, X as u, ct as d } from "./chunk~25a6634263.js";
 import {
   $i as f,
   Bn as p,
@@ -34,7 +34,7 @@ import "./chunk~8681f5c764.js";
 import { t as C } from "./chunk~c55709d290.js";
 import { t as w } from "./chunk~eefd71512b.js";
 import "./chunk~ca0c999570.js";
-import { m as oe } from "./chunk~2f8c67b4de.js";
+import { p as oe } from "./chunk~2f8c67b4de.js";
 import { t as se } from "./chunk~802e967112.js";
 import {
   f as ce,
@@ -44,7 +44,7 @@ import {
   r as fe,
 } from "./chunk~d6693aba87.js";
 import "./chunk~166eab4331.js";
-var T = t(a()),
+var T = n(e()),
   E = (e) => e != null;
 function D(e, t) {
   let [n, r] = T.useState(() => window.localStorage.getItem(e) ?? void 0),
@@ -73,7 +73,7 @@ function D(e, t) {
           ? (s = t.constructor(o !== `false`))
           : t != null && t != null && (s = t.constructor(o))
         : (s = o)),
-    c(O.Get().GetLocalStoreChangeCallback(e), r),
+    l(O.Get().GetLocalStoreChangeCallback(e), r),
     [s, a]
   );
 }
@@ -82,7 +82,7 @@ var O = class e {
   GetLocalStoreChangeCallback(e) {
     return (
       this.m_mapChangeCallback.has(e) ||
-        this.m_mapChangeCallback.set(e, new u()),
+        this.m_mapChangeCallback.set(e, new c()),
       this.m_mapChangeCallback.get(e)
     );
   }
@@ -227,15 +227,15 @@ function be(e) {
       e,
     );
   if (!t) return;
-  let [, n, r, a, o, s] = t,
-    c = o === void 0 ? 1 : parseFloat(o);
+  let [, n, r, i, a, o] = t,
+    c = a === void 0 ? 1 : parseFloat(a);
   return (
-    s && (c /= 100),
+    o && (c /= 100),
     {
-      r: i(Math.round(parseFloat(n)), 0, 255),
-      g: i(Math.round(parseFloat(r)), 0, 255),
-      b: i(Math.round(parseFloat(a)), 0, 255),
-      a: i(c, 0, 1),
+      r: s(Math.round(parseFloat(n)), 0, 255),
+      g: s(Math.round(parseFloat(r)), 0, 255),
+      b: s(Math.round(parseFloat(i)), 0, 255),
+      a: s(c, 0, 1),
     }
   );
 }
@@ -282,7 +282,7 @@ var Ce = `FcfcNn7MYQM-`,
   Le = `CJ0nwSBwrpE-`,
   R = `pS4NM2hdvRk-`,
   Re = `VSND6o6qGDA-`,
-  z = r(),
+  z = o(),
   ze =
     `#000000.#1b1b1b.#333333.#4d4d4d.#666666.#808080.#999999.#b3b3b3.#d9d9d9.#ffffff.#e53935.#fb8c00.#fdd835.#7cb342.#43a047.#00897b.#00acc1.#1e88e5.#8e24aa.#d81b60.#ef9a9a.#ffcc80.#fff59d.#c5e1a5.#a5d6a7.#80cbc4.#80deea.#90caf9.#ce93d8.#f48fb1.#b71c1c.#e65100.#f57f17.#33691e.#1b5e20.#004d40.#006064.#0d47a1.#4a148c.#880e4f`.split(
       `.`,
@@ -296,38 +296,38 @@ function We(e) {
   let {
       color: t,
       onChange: n,
-      strTitle: r,
-      disableAlpha: i,
-      onSubmit: a,
+      strTitle: i,
+      disableAlpha: a,
+      onSubmit: o,
       children: s,
     } = e,
-    [c, l] = (0, T.useState)(() => Ke(t, i)),
+    [c, l] = (0, T.useState)(() => Ke(t, a)),
     u = (0, T.useRef)(void 0);
   (0, T.useEffect)(() => {
     let e = I(t);
-    !e || (u.current && Ge(e, u.current, i)) || l((e) => V(t, e.h, i) ?? e);
-  }, [t, i]);
+    !e || (u.current && Ge(e, u.current, a)) || l((e) => V(t, e.h, a) ?? e);
+  }, [t, a]);
   let d = (0, T.useCallback)(
       (e) => {
-        let t = i ? { ...e, a: 1 } : e;
+        let t = a ? { ...e, a: 1 } : e;
         l(t);
         let r = j(t);
         ((u.current = r), n(N(r)));
       },
-      [i, n],
+      [a, n],
     ),
     f = j(c),
     p = M({ ...f, a: 1 }, `hex`),
     m = N(f);
   return (0, z.jsxs)(`div`, {
-    className: o(Ce, `noOpinionatedGlobalStyles`),
+    className: r(Ce, `noOpinionatedGlobalStyles`),
     style: {
       "--colorpicker-hue": `hsl( ${c.h}deg 100% 50% )`,
       "--colorpicker-opaque": p,
       "--colorpicker-current": m,
     },
     children: [
-      !!r && (0, z.jsx)(`div`, { className: `GEaX-EfeXNg-`, children: r }),
+      !!i && (0, z.jsx)(`div`, { className: `GEaX-EfeXNg-`, children: i }),
       (0, z.jsx)(Je, { hsva: c, fnSetColor: d }),
       (0, z.jsx)(U, {
         className: De,
@@ -337,7 +337,7 @@ function We(e) {
         strValueText: `${Math.round(c.h)}°`,
         fnSetValue: (e) => d({ ...c, h: e }),
       }),
-      !i &&
+      !a &&
         (0, z.jsx)(U, {
           className: `xV4lUfTUFc4-`,
           strLabel: g.Localize(`#ColorPicker_Opacity`),
@@ -346,12 +346,12 @@ function We(e) {
           strValueText: `${Math.round(c.a * 100)}%`,
           fnSetValue: (e) => d({ ...c, a: e / 100 }),
         }),
-      (0, z.jsx)(Ye, { hsva: c, disableAlpha: i, fnSetColor: d, onSubmit: a }),
+      (0, z.jsx)(Ye, { hsva: c, disableAlpha: a, fnSetColor: d, onSubmit: o }),
       (0, z.jsx)(Ze, {
         strCurrentHex: p,
         bOpaque: f.a >= 1,
         fnPick: (e) => {
-          let t = V(e, c.h, i);
+          let t = V(e, c.h, a);
           t && d(t);
         },
       }),
@@ -380,8 +380,8 @@ function qe(e) {
   let t = (t) => {
     let n = t.currentTarget.getBoundingClientRect(),
       r = n.width ? (t.clientX - n.left) / n.width : 0,
-      a = n.height ? (t.clientY - n.top) / n.height : 0;
-    e(i(r, 0, 1), i(a, 0, 1));
+      i = n.height ? (t.clientY - n.top) / n.height : 0;
+    e(s(r, 0, 1), s(i, 0, 1));
   };
   return {
     onPointerDown: (e) => {
@@ -415,10 +415,10 @@ function Je(e) {
     "aria-valuetext": `${Math.round(t.s * 100)}%, ${Math.round(t.v * 100)}%`,
     onKeyDown: (e) => {
       let r = H(e, `ArrowRight`, `ArrowLeft`),
-        a = H(e, `ArrowUp`, `ArrowDown`);
-      (r !== void 0 || a !== void 0) &&
+        i = H(e, `ArrowUp`, `ArrowDown`);
+      (r !== void 0 || i !== void 0) &&
         (e.preventDefault(),
-        n({ ...t, s: i(t.s + (r ?? 0), 0, 1), v: i(t.v + (a ?? 0), 0, 1) }));
+        n({ ...t, s: s(t.s + (r ?? 0), 0, 1), v: s(t.v + (i ?? 0), 0, 1) }));
     },
     ...r,
     children: (0, z.jsx)(`div`, {
@@ -431,28 +431,28 @@ function U(e) {
   let {
     className: t,
     strLabel: n,
-    nMax: r,
-    nValue: i,
-    strValueText: a,
+    nMax: i,
+    nValue: a,
+    strValueText: o,
     fnSetValue: s,
   } = e;
   return (0, z.jsx)(`div`, {
     className: Te,
     children: (0, z.jsx)(S.Root, {
       min: 0,
-      max: r,
-      value: [i],
+      max: i,
+      value: [a],
       onValueChange: (e) => s(e[0]),
       children: (0, z.jsx)(S.Track, {
-        render: (0, z.jsx)(`div`, { className: o(Ee, t) }),
+        render: (0, z.jsx)(`div`, { className: r(Ee, t) }),
         children: (0, z.jsx)(S.Handle, {
           render: (e) =>
             (0, z.jsx)(`span`, {
               ...e,
               className: L,
-              style: { insetInlineStart: `${(i / r) * 100}%` },
+              style: { insetInlineStart: `${(a / i) * 100}%` },
               "aria-label": n,
-              "aria-valuetext": a,
+              "aria-valuetext": o,
             }),
         }),
       }),
@@ -460,16 +460,16 @@ function U(e) {
   });
 }
 function Ye(e) {
-  let { hsva: t, disableAlpha: n, fnSetColor: r, onSubmit: i } = e,
-    [a, s] = D(Ve),
-    c = k.find((e) => e === a) ?? `hex`,
+  let { hsva: t, disableAlpha: n, fnSetColor: i, onSubmit: a } = e,
+    [o, s] = D(Ve),
+    c = k.find((e) => e === o) ?? `hex`,
     [l, u] = (0, T.useState)(void 0),
     d = M(j(t), c),
     f = l !== void 0 && l.trim() !== `` && !I(l),
     p = (e) => {
       u(e);
-      let i = V(e, t.h, n);
-      i && r(i);
+      let r = V(e, t.h, n);
+      r && i(r);
     },
     m = (e) => {
       (s(e), u(void 0));
@@ -482,7 +482,7 @@ function Ye(e) {
         children: [
           (0, z.jsx)(`div`, { className: Ae, "aria-hidden": !0 }),
           (0, z.jsx)(`input`, {
-            className: o(je, f && `_5Zk11eFAaLo-`),
+            className: r(je, f && `_5Zk11eFAaLo-`),
             type: `text`,
             spellCheck: !1,
             autoComplete: `off`,
@@ -492,10 +492,10 @@ function Ye(e) {
             onChange: (e) => p(e.currentTarget.value),
             onBlur: () => u(void 0),
             onKeyDown: (e) => {
-              e.key === `Enter` && (e.preventDefault(), u(void 0), i?.());
+              e.key === `Enter` && (e.preventDefault(), u(void 0), a?.());
             },
           }),
-          (0, z.jsx)(Xe, { hsva: t, disableAlpha: n, fnSetColor: r }),
+          (0, z.jsx)(Xe, { hsva: t, disableAlpha: n, fnSetColor: i }),
         ],
       }),
       f &&
@@ -513,7 +513,7 @@ function Ye(e) {
               type: `button`,
               role: `radio`,
               "aria-checked": e === c,
-              className: o(Pe, e === c && `wBwV8sUsuTo-`),
+              className: r(Pe, e === c && `wBwV8sUsuTo-`),
               onClick: () => m(e),
               children: e.toUpperCase(),
             },
@@ -554,23 +554,23 @@ function Xe(e) {
   });
 }
 function Ze(e) {
-  let { strCurrentHex: t, bOpaque: n, fnPick: r } = e;
+  let { strCurrentHex: t, bOpaque: n, fnPick: i } = e;
   return (0, z.jsx)(`div`, {
     className: Fe,
     role: `group`,
     "aria-label": g.Localize(`#ColorPicker_Palette`),
     children: ze.map((e) => {
-      let i = n && e === t;
+      let a = n && e === t;
       return (0, z.jsx)(
         `button`,
         {
           type: `button`,
-          className: o(Ie, i && `wBwV8sUsuTo-`),
+          className: r(Ie, a && `wBwV8sUsuTo-`),
           style: { background: e },
           "aria-label": e,
-          "aria-pressed": i,
+          "aria-pressed": a,
           title: e,
-          onClick: () => r(e),
+          onClick: () => i(e),
         },
         e,
       );
@@ -590,9 +590,9 @@ function $e(e) {
   let {
       color: t,
       onChange: n,
-      onRequestClose: r,
-      disableAlpha: i,
-      strTitle: a,
+      onRequestClose: i,
+      disableAlpha: a,
+      strTitle: o,
       bLivePreview: s = !0,
       fnRestoreChanges: c,
     } = e,
@@ -613,8 +613,8 @@ function $e(e) {
       [s, n],
     ),
     m = (0, T.useCallback)(() => {
-      ((d.current = !0), !s && u.current !== void 0 && n(u.current), r());
-    }, [s, n, r]);
+      ((d.current = !0), !s && u.current !== void 0 && n(u.current), i());
+    }, [s, n, i]);
   return (
     (0, T.useEffect)(
       () => () => {
@@ -631,10 +631,10 @@ function $e(e) {
     (0, T.useEffect)(() => {
       let e = l.current?.ownerDocument ?? document,
         t = (e) => {
-          l.current && !l.current.contains(e.target) && r();
+          l.current && !l.current.contains(e.target) && i();
         },
         n = (e) => {
-          e.key === `Escape` && (e.stopPropagation(), e.preventDefault(), r());
+          e.key === `Escape` && (e.stopPropagation(), e.preventDefault(), i());
         };
       return (
         e.addEventListener(`pointerdown`, t, !0),
@@ -644,13 +644,13 @@ function $e(e) {
             e.removeEventListener(`keydown`, n, !0));
         }
       );
-    }, [r]),
+    }, [i]),
     (0, z.jsx)(`div`, {
       ref: l,
       children: (0, z.jsx)(We, {
         color: t,
-        disableAlpha: i,
-        strTitle: a ?? g.Localize(`#Button_Color`),
+        disableAlpha: a,
+        strTitle: o ?? g.Localize(`#Button_Color`),
         onChange: p,
         onSubmit: m,
         children: (0, z.jsxs)(`div`, {
@@ -658,14 +658,14 @@ function $e(e) {
           children: [
             (0, z.jsx)(`button`, {
               type: `button`,
-              className: o(R, Re),
+              className: r(R, Re),
               onClick: m,
               children: g.Localize(`#Button_Save`),
             }),
             (0, z.jsx)(`button`, {
               type: `button`,
               className: R,
-              onClick: r,
+              onClick: i,
               children: g.Localize(`#Button_Cancel`),
             }),
           ],
@@ -696,7 +696,7 @@ function et() {
   let e = (0, T.useContext)(W);
   return { openColorPicker: (0, T.useCallback)((t, n) => G(t, n, e), [e]) };
 }
-var tt = t(s());
+var tt = n(a());
 function K(e, t) {
   let n = T.useRef(null),
     r = T.useCallback(
@@ -734,7 +734,7 @@ function q(e) {
           n(!0);
       }, []),
       onDragLeave: T.useCallback((e) => {
-        l(e) && n(!1);
+        u(e) && n(!1);
       }, []),
       onDragEnd: T.useCallback(() => n(!1), []),
       onDragOver: t ? J : void 0,
@@ -763,20 +763,20 @@ function Y(e) {
   let {
       onDropFiles: t,
       renderDesciption: n,
-      elAdditonalButtons: r,
-      elOverrideDragAndDropText: i,
+      elAdditonalButtons: i,
+      elOverrideDragAndDropText: a,
     } = e,
-    [a, s] = q(t),
+    [o, s] = q(t),
     [c, l] = K(t, {
       accept: `image/png, image/jpeg, image/gif, image/webp`,
       multiple: !0,
     });
   return (0, z.jsxs)(`div`, {
-    ...a,
-    className: o(s ? rt : nt, `DragAndDropContainer`),
+    ...o,
+    className: r(s ? rt : nt, `DragAndDropContainer`),
     children: [
       n?.(),
-      (0, z.jsx)(`div`, { children: i || _(`#ImagePicker_DragAndDrop`) }),
+      (0, z.jsx)(`div`, { children: a || _(`#ImagePicker_DragAndDrop`) }),
       (0, z.jsxs)(`div`, {
         className: it,
         children: [
@@ -795,7 +795,7 @@ function Y(e) {
           }),
         ],
       }),
-      r,
+      i,
       e.children,
     ],
   });
@@ -934,7 +934,7 @@ function ft(e) {
 }
 var pt = ae(mt);
 function mt(e) {
-  let t = (t) => {
+  let n = (t) => {
       if (t instanceof de) {
         t.ResetImage();
         let n = window,
@@ -952,19 +952,19 @@ function mt(e) {
           JSON.stringify(t.GetCurrentImageOption()),
         );
     },
-    { asset: r, fnOnRemove: i, languageRealms: a } = e,
-    s = r.ImageOptions?.map((e) => {
+    { asset: i, fnOnRemove: a, languageRealms: o } = e,
+    s = i.ImageOptions?.map((e) => {
       let t = e?.fnGetLabelText(),
         n;
       (e.bEnforceDimensions && (t += ` - ${e.width}x${e.height}`),
         e.bDeprecated &&
           ((t += ` ${_(`#ImageUpload_Deprecated`)}`),
           (n = _(`#ImageUpload_Deprecated_ttip`))));
-      let i;
+      let r;
       return (
-        (r.BIsOriginalMinimumDimensions(e) && r.FileTypeMatchesImageTypes(e)) ||
-          (i = ot),
-        { label: t, data: e, strOptionClass: i, tooltip: n }
+        (i.BIsOriginalMinimumDimensions(e) && i.FileTypeMatchesImageTypes(e)) ||
+          (r = ot),
+        { label: t, data: e, strOptionClass: r, tooltip: n }
       );
     }).filter((e) => !e.data.bHiddenFromDropdown),
     c = {
@@ -975,18 +975,18 @@ function mt(e) {
       success: _(`#ImageUpload_SuccessCard`),
       failed: _(`#ImageUpload_Failed`),
     },
-    l = r.BSupportsLanguages()
-      ? $(ee.GetLanguageListForRealms(a ?? [n.k_ESteamRealmGlobal]))
+    l = i.BSupportsLanguages()
+      ? $(ee.GetLanguageListForRealms(o ?? [t.k_ESteamRealmGlobal]))
       : null,
-    u = r.IsValidAssetType(e.forceResolution, e.forceFileType),
-    d = r.status == `pending`,
-    p = c[r.status];
-  r.status == `pending` &&
+    u = i.IsValidAssetType(e.forceResolution, e.forceFileType),
+    d = i.status == `pending`,
+    p = c[i.status];
+  i.status == `pending` &&
     (u.needsCrop
       ? (p = _(`#ImageUpload_NeedsCrop`))
       : u.error && (p = _(`#ImageUpload_Invalid`)));
   let h,
-    g = r.GetCurrentImageOption();
+    g = i.GetCurrentImageOption();
   return (
     g && (h = s?.find((e) => e.data.sKey == g.sKey)?.data),
     (h ||= s?.[0]?.data),
@@ -995,25 +995,25 @@ function mt(e) {
       children: [
         (0, z.jsx)(`div`, {
           className: lt,
-          onClick: () => i(r),
+          onClick: () => a(i),
           children: (0, z.jsx)(f, {}),
         }),
-        (0, z.jsx)(ht, { asset: r }),
+        (0, z.jsx)(ht, { asset: i }),
         l &&
           (0, z.jsx)(m, {
             strDropDownClassName: `ZsXFGEgobIY-`,
             rgOptions: l,
-            selectedOption: r.language,
-            onChange: (e) => (r.language = e.data),
+            selectedOption: i.language,
+            onChange: (e) => (i.language = e.data),
             disabled: !d,
           }),
         s &&
           s?.length > 1 &&
           (0, z.jsx)(m, {
-            label: r.GetImageOptionLabel(),
+            label: i.GetImageOptionLabel(),
             rgOptions: s,
             selectedOption: h,
-            onChange: (e) => r.SetCurrentImageOption(e.data),
+            onChange: (e) => i.SetCurrentImageOption(e.data),
             disabled: !d,
           }),
         d &&
@@ -1033,24 +1033,24 @@ function mt(e) {
             ),
           ),
         (0, z.jsxs)(`div`, {
-          className: o({ [oe]: !0, [X]: r.status == `failed` }),
+          className: r({ [oe]: !0, [X]: i.status == `failed` }),
           children: [
             p,
-            ue(r.status) &&
+            ue(i.status) &&
               (0, z.jsx)(`div`, {
                 className: `RPxGbDpMPvc-`,
                 children: (0, z.jsx)(w, { size: `small` }),
               }),
           ],
         }),
-        (0, z.jsx)(`div`, { className: X, children: r.message }),
+        (0, z.jsx)(`div`, { className: X, children: i.message }),
         d &&
           u.error &&
           (0, z.jsx)(`div`, { className: `_4l0OY5qTFkk-`, children: u.error }),
         d &&
           u.needsCrop &&
           (0, z.jsx)(re, {
-            onClick: () => t(r),
+            onClick: () => n(i),
             children: _(`#ImageUpload_OpenEditor`),
           }),
       ],
@@ -1102,18 +1102,18 @@ function gt(e) {
     }),
   });
 }
-function $(t) {
-  let n = [],
-    r = [];
-  for (let n of t) {
-    if (n == 25) continue;
-    let t = _(`#Language_` + e(n));
-    r.push({ label: t, data: n });
+function $(e) {
+  let t = [],
+    n = [];
+  for (let t of e) {
+    if (t == 25) continue;
+    let e = _(`#Language_` + i(t));
+    n.push({ label: e, data: t });
   }
   return (
-    r.sort((e, t) => e.label.localeCompare(t.label)),
-    r.forEach((e) => n.push({ label: e.label, data: e.data })),
-    r
+    n.sort((e, t) => e.label.localeCompare(t.label)),
+    n.forEach((e) => t.push({ label: e.label, data: e.data })),
+    n
   );
 }
 export {

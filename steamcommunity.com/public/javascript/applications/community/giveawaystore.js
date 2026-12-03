@@ -3,27 +3,27 @@
 
 import { o as e } from "./chunk~f025431ab0.js";
 import {
-  A as t,
-  C as n,
-  I as r,
-  L as i,
-  Pt as a,
+  C as t,
+  It as n,
+  M as r,
+  R as i,
+  V as a,
   k as o,
   z as s,
 } from "./chunk~01cfc309bf.js";
 import {
   Df as c,
-  Lh as l,
-  Rh as u,
-  ld as d,
-  lm as f,
-  mm as p,
+  Fh as l,
+  Ih as u,
+  kp as d,
+  ld as f,
+  wp as p,
 } from "./main.js";
 var m = e(o()),
-  h = e(a()),
+  h = e(n()),
   g = class e {
     constructor() {
-      r(this);
+      i(this);
     }
     giveaway_id = void 0;
     seconds_until_drawing = void 0;
@@ -54,15 +54,15 @@ var m = e(o()),
       );
     }
   };
-(c([i], g.prototype, `giveaway_id`, void 0),
-  c([i], g.prototype, `seconds_until_drawing`, void 0),
-  c([i], g.prototype, `rtime_start`, void 0),
-  c([i], g.prototype, `rtime_end`, void 0),
-  c([i], g.prototype, `closed`, void 0),
-  c([i], g.prototype, `winner_count`, void 0));
+(c([s], g.prototype, `giveaway_id`, void 0),
+  c([s], g.prototype, `seconds_until_drawing`, void 0),
+  c([s], g.prototype, `rtime_start`, void 0),
+  c([s], g.prototype, `rtime_end`, void 0),
+  c([s], g.prototype, `closed`, void 0),
+  c([s], g.prototype, `winner_count`, void 0));
 var _ = class e {
   constructor() {
-    r(this);
+    i(this);
   }
   m_mapGiveawayIDToNextDrawInfo = new Map();
   m_mapGiveawayIDAndInstanceToNextDrawInfo = new Map();
@@ -91,10 +91,10 @@ var _ = class e {
   }
   async ReloadGiveaway(e, t) {
     if (!e) return null;
-    let n = p.STORE_BASE_URL + `prizes/nextdraw/` + e,
+    let n = d.STORE_BASE_URL + `prizes/nextdraw/` + e,
       r = { origin: self.origin },
       i = await m.default.get(n, { params: r }),
-      a = s(() => {
+      o = a(() => {
         let n = this.m_mapGiveawayIDToNextDrawInfo.get(e);
         if (
           (n || ((n = new g()), this.m_mapGiveawayIDToNextDrawInfo.set(e, n)),
@@ -110,7 +110,7 @@ var _ = class e {
         }
         return n;
       });
-    return (this.GetNextDrawChangeCallback(e).Dispatch(a), a);
+    return (this.GetNextDrawChangeCallback(e).Dispatch(o), o);
   }
   static s_Singleton;
   static Get() {
@@ -121,7 +121,7 @@ var _ = class e {
   }
   Init() {
     if (!this.m_bLoadedFromConfig) {
-      let e = f(`giveawaynextdraw`, `application_config`);
+      let e = p(`giveawaynextdraw`, `application_config`);
       if (e && e.giveaway_id) {
         let t = new g();
         (this.CopyToGiveaway(e, t),
@@ -131,8 +131,8 @@ var _ = class e {
     }
   }
 };
-(c([i], _.prototype, `m_mapGiveawayIDToNextDrawInfo`, void 0),
-  c([t], _.prototype, `CopyToGiveaway`, null));
+(c([s], _.prototype, `m_mapGiveawayIDToNextDrawInfo`, void 0),
+  c([r], _.prototype, `CopyToGiveaway`, null));
 var v = class e {
   m_intervalID;
   m_intervalCountDownID;
@@ -191,26 +191,26 @@ function b(e, t) {
       }));
 }
 function x(e) {
-  let [t] = (0, h.useState)(new v()),
-    r = d();
+  let [n] = (0, h.useState)(new v()),
+    r = f();
   (0, h.useEffect)(
     () => (
       _.Get()
-        .ReloadGiveaway(e, t.m_myInstanceNumber)
-        .then((n) => {
-          n &&
-            (t.SetupRefreshDataInterval(n, () => b(e, t)),
-            t.SetupCountDown(n.seconds_until_drawing, () => y(e, t)),
+        .ReloadGiveaway(e, n.m_myInstanceNumber)
+        .then((t) => {
+          t &&
+            (n.SetupRefreshDataInterval(t, () => b(e, n)),
+            n.SetupCountDown(t.seconds_until_drawing, () => y(e, n)),
             r());
         }),
       () => {
-        (t.ClearRefreshInterval(), t.ClearCountDown());
+        (n.ClearRefreshInterval(), n.ClearCountDown());
       }
     ),
-    [t, e, r],
+    [n, e, r],
   );
-  let i = _.Get().GetInfoByInstance(e, t.m_myInstanceNumber),
-    [a, o, s] = n(() => [i?.winner_count, i?.closed, i?.seconds_until_drawing]);
+  let i = _.Get().GetInfoByInstance(e, n.m_myInstanceNumber),
+    [a, o, s] = t(() => [i?.winner_count, i?.closed, i?.seconds_until_drawing]);
   return !i || i.giveaway_id == null || !i.BStarted() || a === void 0
     ? { bLoadingGiveawayInfo: !0 }
     : {

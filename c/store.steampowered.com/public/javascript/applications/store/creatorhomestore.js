@@ -1142,8 +1142,7 @@ var _ = class _ {
   }
   GetServiceTransport() {
     if (!this.m_serviceTransport) {
-      let _ = _(`loyalty_webapi_token`, `application_config`),
-        _ = _(new _(_.WEBAPI_BASE_URL, _ || void 0));
+      let _ = _(new _(_.WEBAPI_BASE_URL));
       this.m_serviceTransport = _.GetServiceTransport();
     }
     return this.m_serviceTransport;

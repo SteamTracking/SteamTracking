@@ -17,11 +17,14 @@ import {
   _,
   _,
   _,
+  _,
+  _,
+  _,
+  _,
 } from "./chunk~de7f2df91c.js";
+import { _ } from "./chunk~25a6634263.js";
 import { _ } from "./chunk~ede3e357a2.js";
 import { _, _ } from "./chunk~70c16cc80c.js";
-import { _, _, _, _ } from "./chunk~96e60d7578.js";
-import { _ } from "./chunk~25a6634263.js";
 import { _ } from "./chunk~f4e4ed5c17.js";
 import "./chunk~a6b9ae1345.js";
 import { _ } from "./chunk~f3a565e188.js";
@@ -212,19 +215,19 @@ var _ = _(_(), 1),
             },
             title_localization: {
               _: 12,
-              _,
+              _: _,
               _: !0,
               _: !0,
             },
             blurb_localization: {
               _: 13,
-              _,
+              _: _,
               _: !0,
               _: !0,
             },
             link_localization: {
               _: 14,
-              _,
+              _: _,
               _: !0,
               _: !0,
             },
@@ -1575,7 +1578,7 @@ var _ = class _ extends _.Message {
   function _(_, _, _) {
     return _.SendMsg(`StoreCatalog.GetDevPageAllAppsLinked#1`, _(_, _, _), _, {
       ePrivilege: 1,
-      rgBrowserAPISites: [`partner`, `community`, `store`, `help`],
+      rgBrowserAPISites: [`partner`, `community`, `store`, `help`, `checkout`],
     });
   }
   _.GetDevPageAllAppsLinked = _;
@@ -3147,8 +3150,7 @@ var _ = class _ {
   }
   GetServiceTransport() {
     if (!this.m_serviceTransport) {
-      let _ = _(`loyalty_webapi_token`, `application_config`),
-        _ = _(new _(_.WEBAPI_BASE_URL, _ || void 0));
+      let _ = _(new _(_.WEBAPI_BASE_URL));
       this.m_serviceTransport = _.GetServiceTransport();
     }
     return this.m_serviceTransport;

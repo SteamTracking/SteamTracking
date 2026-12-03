@@ -2296,7 +2296,12 @@ var _ = (function (_) {
     return (
       (_.Summary = `summary`), (_.SummaryLargeImage = `summary_large_image`), _
     );
-  })({});
+  })({}),
+  _ = {
+    enable_search: !0,
+    tabs: [`all_released`, `popularpurchased`, `all_upcoming`, `discounted`],
+    prefer_assets_without_overrides: !1,
+  };
 function _(_) {
   return _ && !!_.show_as_carousel && !_.enable_faceted_browsing;
 }
@@ -3142,6 +3147,9 @@ var _ = [
     BHasSaleEnabled() {
       return !!this.jsondata.bSaleEnabled;
     }
+    BIsCreatorHomeSaleLanding() {
+      return !!this.jsondata.creator_home_sale_landing;
+    }
     BHasSaleVanity() {
       return !!this.jsondata.bSaleEnabled && !!this.jsondata.sale_vanity_id;
     }
@@ -3159,6 +3167,10 @@ var _ = [
     }
     GetSaleURL(_) {
       if (!this.jsondata.bSaleEnabled) return null;
+      if (this.jsondata.creator_home_sale_landing)
+        return (
+          _ ?? `${_.STORE_BASE_URL}curator/${this.clanSteamID.GetAccountID()}/`
+        );
       if (this.jsondata.sale_update_landing_page_vanity_id)
         return (
           _.STORE_BASE_URL +
@@ -3521,14 +3533,7 @@ var _ = [
         section_type: `sale_item_browser`,
         unique_id: _,
         item_browse_section_data: {
-          enable_search: !0,
-          tabs: [
-            `all_released`,
-            `popularpurchased`,
-            `all_upcoming`,
-            `discounted`,
-          ],
-          prefer_assets_without_overrides: !1,
+          ..._,
         },
         prefer_assets_without_overrides: !1,
         enable_faceted_browsing: _,

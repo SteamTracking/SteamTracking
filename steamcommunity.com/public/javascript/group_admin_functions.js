@@ -746,7 +746,7 @@ function OnSelectGame( GameSelector, rgAppData )
 
 	if ( !bAlreadySelected )
 	{
-		$('group_associated_games_edit').insert( {bottom: Template_AssociatedGame.evaluate( rgAppData ) } );
+		$('group_associated_games_edit').insert( {bottom: Template_AssociatedGame.evaluate( { appid: rgAppData.appid, icon: rgAppData.icon, name: V_EscapeHTML( rgAppData.name ) } ) } );
 
 		rgCurrentAppIDs.push( rgAppData.appid );
 		$('favorite_games').value = rgCurrentAppIDs.join( ',' );

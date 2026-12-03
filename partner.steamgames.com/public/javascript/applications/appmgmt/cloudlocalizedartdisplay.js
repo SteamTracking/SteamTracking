@@ -2,11 +2,11 @@
  ****/
 
 import {
-  F as e,
-  Pt as t,
-  W as n,
-  nt as r,
-  r as i,
+  At as e,
+  cn as t,
+  j as n,
+  lt as r,
+  vt as i,
 } from "./chunk~de7f2df91c.js";
 import { Qi as a, _n as o, da as s, gr as c } from "./chunk~1fa4b8f2ff.js";
 import { t as l } from "./chunk~f4e4ed5c17.js";
@@ -23,43 +23,43 @@ import {
   w as x,
   z as S,
 } from "./chunk~6110f63e8e.js";
-var C = t(r()),
+var C = t(e()),
   w = t(l()),
   T = `lGLGFqOzoyQ-`,
   E = `sxnrj8ps74s-`,
   D = `PXYBAa2tYnw-`,
   O = `_3-9LVAuBDdI-`,
   k = `-Mdp9nvfCIA-`,
-  A = n();
+  A = i();
 function j(e) {
-  let { bDone: t, name: n, tooltip: r } = e;
+  let { bDone: t, name: r, tooltip: i } = e;
   return (0, A.jsxs)(`div`, {
     className: E,
     children: [
       (0, A.jsx)(`span`, {
-        className: i(D, t ? O : k),
+        className: n(D, t ? O : k),
         children: t ? (0, A.jsx)(c, {}) : (0, A.jsx)(a, {}),
       }),
-      (0, A.jsx)(o, { toolTipContent: r, children: n }),
+      (0, A.jsx)(o, { toolTipContent: i, children: r }),
     ],
   });
 }
-function M(t) {
-  let { rgAssetURL: n, rgLang: r, bIsImage: i } = t,
+function M(e) {
+  let { rgAssetURL: t, rgLang: n, bIsImage: i } = e,
     [a, o] = (0, C.useState)([]);
   if (
     ((0, C.useEffect)(() => {
       let e = !1,
-        t = i ? N : P;
+        n = i ? N : P;
       return (
-        Promise.all(n.map((e) => t(e))).then((t) => {
+        Promise.all(t.map((e) => n(e))).then((t) => {
           e || o(t);
         }),
         () => {
           e = !0;
         }
       );
-    }, [n, i]),
+    }, [t, i]),
     !a)
   )
     return (0, A.jsx)(u, { size: `small`, string: `Checking Assets...` });
@@ -77,16 +77,16 @@ function M(t) {
             name: `${s.length} Asset(s) uploaded failed to fetch`,
           }),
           s
-            .map((e) => ({ url: n[e], lang: r[e] }))
-            .map((t) =>
+            .map((e) => ({ url: t[e], lang: n[e] }))
+            .map((e) =>
               (0, A.jsx)(
                 j,
                 {
                   bDone: !1,
-                  name: `${e(t.lang)} - Not found`,
-                  tooltip: `${t.url} not downloadable from the CDN`,
+                  name: `${r(e.lang)} - Not found`,
+                  tooltip: `${e.url} not downloadable from the CDN`,
                 },
-                t.url,
+                e.url,
               ),
             ),
         ],
@@ -178,14 +178,14 @@ function F(e) {
     ],
   });
 }
-function I(t) {
+function I(e) {
   let {
-      language: n,
-      selectedLanguage: r,
+      language: t,
+      selectedLanguage: n,
       setSelectedLanguage: i,
       deleteLanguage: o,
-    } = t,
-    s = e(n);
+    } = e,
+    s = r(t);
   return (0, A.jsxs)(
     `div`,
     {
@@ -194,17 +194,17 @@ function I(t) {
         (0, A.jsx)(`a`, {
           href: `#`,
           onClick: (e) => {
-            (e.preventDefault(), i(n));
+            (e.preventDefault(), i(t));
           },
           children:
-            n === r
+            t === n
               ? (0, A.jsx)(`span`, { className: x, children: `` + s })
               : (0, A.jsx)(`span`, { children: `` + s }),
         }),
         (0, A.jsx)(`a`, {
           href: `#`,
           onClick: (e) => {
-            (e.preventDefault(), o(n));
+            (e.preventDefault(), o(t));
           },
           children: (0, A.jsx)(a, {}),
         }),

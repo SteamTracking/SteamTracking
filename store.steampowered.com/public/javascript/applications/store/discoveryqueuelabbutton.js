@@ -5,13 +5,13 @@ import { o as e } from "./chunk~f025431ab0.js";
 import { It as t, dt as n } from "./chunk~01cfc309bf.js";
 import "./chunk~8681f5c764.js";
 import {
-  Hn as r,
-  Ln as i,
-  Vc as a,
-  bx as o,
-  h as s,
-  ib as c,
-  vx as l,
+  Cx as r,
+  Gc as i,
+  Rn as a,
+  Un as o,
+  g as s,
+  sb as c,
+  xx as l,
 } from "./main.js";
 import { t as u } from "./chunk~237be05bcf.js";
 var d = e(t()),
@@ -20,10 +20,10 @@ function p(e) {
   let t = u(),
     { showDiscoveryQueue: n } = s(0),
     p = d.useCallback(() => {
-      o.logged_in
+      r.logged_in
         ? n()
-        : r(
-            (0, f.jsx)(i, {
+        : o(
+            (0, f.jsx)(a, {
               onOK: () => {
                 window.location.href = `${l.STORE_BASE_URL}login?redir=${encodeURIComponent(document.location.href)}`;
               },
@@ -35,7 +35,7 @@ function p(e) {
           );
     }, [n]);
   return t
-    ? (0, f.jsx)(a, {
+    ? (0, f.jsx)(i, {
         children: (0, f.jsx)(`a`, {
           onClick: p,
           className: `experiment-button`,

@@ -2,14 +2,14 @@
  ****/
 
 import { o as e } from "./chunk~f025431ab0.js";
-import { Pt as t, at as n } from "./chunk~01cfc309bf.js";
+import { It as t, st as n } from "./chunk~01cfc309bf.js";
 import { r, t as i } from "./chunk~bb87983663.js";
 import {
-  $h as a,
-  Bt as o,
-  Cu as s,
-  Nt as c,
-  rm as l,
+  Bt as a,
+  Cu as o,
+  Nt as s,
+  Zh as c,
+  vp as l,
   zt as u,
 } from "./main.js";
 var d = e(t()),
@@ -20,7 +20,7 @@ function p(e) {
       bIsMarket: n,
       bInteractable: i = !0,
       bIncludeMarketInfo: a = !0,
-      bHideActionsForUnique: o = !1,
+      bHideActionsForUnique: s = !1,
       steamidOwner: c,
       strSelectItemAction: l,
     } = e,
@@ -33,12 +33,12 @@ function p(e) {
     u
       ? (0, f.jsx)(r, {
           steamidOwner: c,
-          children: (0, f.jsx)(s, {
+          children: (0, f.jsx)(o, {
             children: n
               ? (0, f.jsx)(g, {
                   description: u.description,
                   asset: u.asset,
-                  bHideActionsForUnique: o,
+                  bHideActionsForUnique: s,
                 })
               : (0, f.jsx)(m, {
                   description: u.description,
@@ -95,8 +95,8 @@ function h(e) {
     padding: `4`,
     gapY: `3`,
     direction: `column`,
-    children: (0, f.jsx)(o, {
-      children: (0, f.jsx)(c, {
+    children: (0, f.jsx)(a, {
+      children: (0, f.jsx)(s, {
         color: `green`,
         onClick: () => window.SelectItemDialogOnSelect(),
         size: `1`,
@@ -155,7 +155,7 @@ function v(e, t) {
   if (
     ((n.UpdateReactItemInfo ||= (e, t, n) => {
       let r = _.get(e);
-      r ? r(t, n) : a(!1, `Updater not registered: ${e}`);
+      r ? r(t, n) : c(!1, `Updater not registered: ${e}`);
     }),
     n.g_mapPendingItemInfo?.has(e))
   ) {

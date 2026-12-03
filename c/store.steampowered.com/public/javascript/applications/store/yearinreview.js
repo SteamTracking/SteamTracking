@@ -117,6 +117,7 @@ import { _ } from "./chunk~4c13037b22.js";
 import { _, _ } from "./chunk~5adf866415.js";
 import { _ } from "./chunk~684e72ad45.js";
 import "./chunk~8681f5c764.js";
+import { _ } from "./chunk~2f085f1384.js";
 import { _ } from "./chunk~eefd71512b.js";
 import { _ } from "./chunk~2f8c67b4de.js";
 import { _ } from "./chunk~91ae5e1167.js";
@@ -552,11 +553,28 @@ import {
   _,
   _,
   _,
+  _,
+  _,
 } from "./main.js";
 import { _ } from "./chunk~ec93a260ba.js";
 import { _ } from "./chunk~65da1d3223.js";
 import { _ } from "./chunk~d7992cfd18.js";
-import { _, _, _, _, _, _, _, _, _, _, _ } from "./chunk~4c65b375ad.js";
+import {
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+} from "./chunk~4c65b375ad.js";
 import { _, _ } from "./chunk~f6ebb80c8b.js";
 import { _, _, _ } from "./chunk~c0f9f0eb46.js";
 import { _ } from "./chunk~10ec219681.js";
@@ -3626,6 +3644,11 @@ var _ = {
               _: _.readUint32,
               _: _.writeUint32,
             },
+            steam_machine_sessions: {
+              _: 34,
+              _: _.readUint32,
+              _: _.writeUint32,
+            },
             total_playtime_percentagex100: {
               _: 27,
               _: _.readUint32,
@@ -3658,6 +3681,11 @@ var _ = {
             },
             windows_playtime_percentagex100: {
               _: 33,
+              _: _.readUint32,
+              _: _.writeUint32,
+            },
+            steam_machine_playtime_percentagex100: {
+              _: 35,
               _: _.readUint32,
               _: _.writeUint32,
             },
@@ -3879,6 +3907,11 @@ var _ = {
               _: _.readUint32,
               _: _.writeUint32,
             },
+            steam_machine_rank: {
+              _: 8,
+              _: _.readUint32,
+              _: _.writeUint32,
+            },
           },
         }),
         _.sm_m
@@ -4087,6 +4120,11 @@ var _ = {
               _: 15,
               _: _.readUint32,
               _: _.writeUint32,
+            },
+            played_steam_machine: {
+              _: 17,
+              _: _.readBool,
+              _: _.writeBool,
             },
             parent_appid: {
               _: 16,
@@ -4376,6 +4414,10 @@ var _ = {
             },
             windows_ranking: {
               _: 7,
+              _: _,
+            },
+            steam_machine_ranking: {
+              _: 8,
               _: _,
             },
           },
@@ -8001,6 +8043,240 @@ function _(_) {
     ..._,
   });
 }
+var _ = `ljyoG-DmAzQ-`,
+  _ = `lZEi3h4e520-`,
+  _ = `DCmcOlBUfIY-`,
+  _ = `JOlv77xMG8U-`,
+  _ = `wupAQDRU0Oc-`;
+function _(_) {
+  let {
+      complete: _,
+      maxComplete: _ = 3,
+      showCount: _ = `overmax`,
+      containerClassName: _,
+      textSize: _ = `5`,
+      size: _ = `36`,
+      isDlc: _ = !1,
+      shine: _ = !1,
+      sparkles: _ = !1,
+      className: _,
+    } = _,
+    _ = _ == `36` ? `${_}px` : _,
+    _ = Math.min(_, _, 3);
+  return (0, _.jsxs)(_, {
+    direction: `row`,
+    gap: `0`,
+    align: `center`,
+    className: _,
+    children: [
+      (_ == 1 || (_ == `overmax` && _ > _ && _ != 0)) &&
+        (0, _.jsx)(_, {
+          marginRight: `1`,
+          size: _,
+          color: _ ? `plum-10` : `blue-9`,
+          weight: `medium`,
+          children: _,
+        }),
+      (0, _.jsxs)(`span`, {
+        className: _(_, _ && `TXcYUD1Db2M-`),
+        style: {
+          "--award-base": _,
+        },
+        children: [
+          Array.from(Array(_).keys()).map((_) =>
+            (0, _.jsx)(
+              `span`,
+              {
+                className: _(_, _ > 0 && `TktgU7I-jzo-`, _),
+                style: {
+                  "--shine-index": _,
+                },
+                children: (0, _.jsx)(_, {
+                  dlc: _,
+                  cutout: _[_],
+                  shineClassName: _ ? _ : void 0,
+                }),
+              },
+              _,
+            ),
+          ),
+          _ && (0, _.jsx)(_, {}),
+        ],
+      }),
+    ],
+  });
+}
+function _() {
+  return (0, _.jsx)(`div`, {
+    className: _,
+    "aria-hidden": `true`,
+    children: [
+      [35, 20, 0, 12],
+      [80, 60, 0.3, 9],
+      [55, 85, 0.55, 11],
+      [95, 15, 0.8, 8],
+    ].map(([_, _, _, _], _) => {
+      let _ = {
+        "--sparkle-x": `${_}%`,
+        "--sparkle-y": `${_}%`,
+        "--sparkle-delay": `${_}`,
+        "--sparkle-size": `${_}px`,
+      };
+      return (0, _.jsx)(
+        _,
+        {
+          style: _,
+          className: _,
+        },
+        _,
+      );
+    }),
+  });
+}
+var _ = [
+    void 0,
+    {
+      scale: 1 / 0.875,
+      overlap: 0.3,
+    },
+    {
+      scale: 0.875 / 0.75,
+      overlap: 0.3,
+    },
+  ],
+  _ = `JEcKIoiDF1c-`,
+  _ = `cHkd0vy4qdI-`,
+  _ = `aQmSpTkc5b0-`,
+  _ = `ZvuxYwpaHpc-`,
+  _ = `-NULgSsRwxc-`,
+  _ = `hIS1tSDMJJc-`,
+  _ = `blue-8`,
+  _ = `plum-10`,
+  _ = _;
+function _(_) {
+  let { icons: _, rows: _, columns: _, iconSize: _ } = _,
+    _ = `achievement-icons-${_.useId().replace(/\W/g, ``)}`;
+  if (_.length == 0) return null;
+  let _ = _ * _,
+    _ = _ * _,
+    _ = Array.from(
+      {
+        length: _ * _,
+      },
+      (_, _) => _[_ % _.length],
+    );
+  return (0, _.jsx)(`div`, {
+    className: _,
+    style: {
+      "--tile-width": `${_}px`,
+    },
+    children: (0, _.jsxs)(`svg`, {
+      className: _,
+      "aria-hidden": `true`,
+      children: [
+        (0, _.jsx)(`defs`, {
+          children: (0, _.jsx)(`pattern`, {
+            _: _,
+            patternUnits: `userSpaceOnUse`,
+            width: _,
+            height: _,
+            children: _.map((_, _) =>
+              (0, _.jsx)(
+                `image`,
+                {
+                  href: _,
+                  _: (_ % _) * _,
+                  _: Math.floor(_ / _) * _,
+                  width: _,
+                  height: _,
+                },
+                _,
+              ),
+            ),
+          }),
+        }),
+        (0, _.jsx)(`rect`, {
+          width: `100%`,
+          height: `100%`,
+          fill: `url("#${_}")`,
+        }),
+      ],
+    }),
+  });
+}
+function _(_) {
+  let {
+    icons: _,
+    noStars: _ = !1,
+    className: _,
+    background: _,
+    dlcRatio: _,
+    rows: _ = 7,
+    columns: _ = 10,
+    iconSize: _ = 64,
+    starCount: _ = 20,
+  } = _;
+  return (0, _.jsxs)(_, {
+    className: _(_, _),
+    background: _,
+    children: [
+      (0, _.jsx)(_, {
+        icons: _,
+        rows: _,
+        columns: _,
+        iconSize: _,
+      }),
+      !_ &&
+        (0, _.jsx)(_, {
+          dlcRatio: _,
+          starCount: _,
+        }),
+    ],
+  });
+}
+var _ = [
+    0.8947, 0.7895, 0.5789, 0.9474, 0.3684, 0.3158, 1, 0.1579, 0.7368, 0.002,
+    0.4737, 0.2632, 0.8421, 0.4211, 0.6842, 0.1053, 0.0526, 0.6316, 0.2105,
+    0.5263,
+  ],
+  _ = 0.618034;
+function _(_) {
+  let { dlcRatio: _ = 0, starCount: _ } = _;
+  return (0, _.jsx)(_, {
+    className: _,
+    children: Array.from(
+      {
+        length: _,
+      },
+      (_, _) =>
+        (0, _.jsx)(
+          _,
+          {
+            delay: (_ + 0.5) / _,
+            scale: _[_ % _.length],
+            jitter: (_ * _) % 1,
+            color: _ / _ < _ ? _ : _,
+          },
+          _,
+        ),
+    ),
+  });
+}
+function _(_) {
+  let { delay: _, scale: _, jitter: _, color: _ } = _,
+    _ = {
+      "--delay": `${_}`,
+      "--scale": `${_}`,
+      "--jitter": `${_}`,
+    };
+  return (0, _.jsx)(_, {
+    style: _,
+    className: _,
+    width: `16`,
+    height: `16`,
+    fill: `var(--color-${_})`,
+  });
+}
 var _ = {
     19: [19, _, _, _, _, _],
     [_]: [_, _, _, _, _, _, _],
@@ -8651,6 +8927,21 @@ function _(_) {
       _
     );
 }
+function _(_) {
+  if (typeof _?.total_sets == `number`)
+    return (
+      _(
+        typeof _.total_base_game_sets == `number` &&
+          typeof _.total_dlc_sets == `number` &&
+          typeof _.total_games == `number`,
+        `YIR achievement sets missing expected fields!`,
+      ),
+      {
+        ..._,
+        games: _.games ?? [],
+      }
+    );
+}
 var _ = class {
     m_allStats;
     m_steamid;
@@ -8659,6 +8950,8 @@ var _ = class {
     m_globalPercentiles;
     m_globalGameplayDistribution;
     m_previousYearSummary;
+    m_achievementSets;
+    m_mapGameAchievementSets = new Map();
     m_rgTopGamesShown = [];
     m_rgTopGameShownAppIDs = [];
     m_rgMonthChartData = [];
@@ -8728,6 +9021,12 @@ var _ = class {
     GetPreviousYearSummary() {
       return this.m_previousYearSummary;
     }
+    GetAchievementSets() {
+      return this.m_achievementSets;
+    }
+    GetAchievementSetsForApp(_) {
+      return this.m_mapGameAchievementSets.get(_);
+    }
     GetChartMonthlyDataForApp(_) {
       return {
         gameChartData: this.m_rgMonthChartData.map((_) => ({
@@ -8741,7 +9040,7 @@ var _ = class {
     GetUserAggregateTagData() {
       return this.m_rgAggregateTagData;
     }
-    constructor(_, _, _, _) {
+    constructor(_, _, _, _, _) {
       let _ = _(_);
       if (
         ((this.m_allStats = _),
@@ -8752,6 +9051,10 @@ var _ = class {
         (this.m_globalPercentiles = _ ?? void 0),
         (this.m_globalGameplayDistribution = _(_)),
         (this.m_previousYearSummary = _(_)),
+        (this.m_achievementSets = _(_)),
+        this.m_achievementSets?.games.forEach((_) =>
+          this.m_mapGameAchievementSets.set(_.appid, _),
+        ),
         this.BHasPlaytimeData() &&
           _.playtime_stats.total_stats.total_sessions > 0)
       ) {
@@ -8875,6 +9178,22 @@ function _(_, _, _, _ = {}) {
 function _(_, _) {
   return _(_(_(), _, _));
 }
+function _(_, _, _) {
+  return {
+    queryKey: [`YIR`, `achievementsets`, _, _],
+    queryFn: async () => {
+      let _ = await _.GetUserYearAchievementSets(_, {
+          steamid: _,
+          year: _,
+        }),
+        _ = _.GetEResult();
+      if (_ == 1) return _.Body().toObject();
+      if (_ == 80 || _ == 15) return null;
+      throw Error(`GetUserYearAchievementSets failed: ${_}`);
+    },
+    staleTime: 1 / 0,
+  };
+}
 function _(_, _) {
   let { data: _, isLoading: _ } = _(_, _),
     {
@@ -8883,11 +9202,15 @@ function _(_, _) {
       percentiles: _,
       distribution: _,
       previous_year_summary: _,
-    } = _ ?? {};
+    } = _ ?? {},
+    { data: _ } = _({
+      ..._(_(), _, _),
+      enabled: _ == 1,
+    });
   return {
     userYearInReview: _.useMemo(() => {
-      if (_ == 1 && _) return new _(_, _, _, _);
-    }, [_, _, _, _, _]),
+      if (_ == 1 && _) return new _(_, _, _, _, _);
+    }, [_, _, _, _, _, _]),
     isLoading: _,
   };
 }
@@ -8994,47 +9317,18 @@ function _(_) {
   });
   return _;
 }
-function _(_, _, _) {
-  return {
-    queryKey: [`YIR`, `achievements`, `display`, _, _],
-    queryFn: async () => {
-      try {
-        let _ = await _.GetGameAchievements(_, {
-          appid: _,
-          language: _,
-        });
-        if (_.GetEResult() == 1)
-          return (_.Body().toObject().achievements ?? []).map((_) => ({
-            ..._,
-            internal_name: (_.internal_name ?? ``).toLowerCase(),
-          }));
-        console.error(`GetGameAchievements failed: ` + _.GetEResult());
-      } catch (_) {
-        console.error(`GetGameAchievements failed`, _);
-      }
-      return [];
-    },
-    staleTime: 1 / 0,
-  };
-}
-function _(_, _ = !0) {
-  let _ = _(),
-    { data: _ } = _({
-      ..._(_, _, _.LANGUAGE || `english`),
-      enabled: _ && !!_,
-    });
-  return _;
-}
 function _(_) {
-  let _ = _(_);
+  let { data: _ } = _(_);
   return _.useMemo(() => {
     let _ = new Map();
-    for (let _ of _ ?? []) _.internal_name && _.set(_.internal_name, _);
+    for (let _ of _?.groups ?? [])
+      for (let _ of _.achievements) _.set(_.api_name.toLowerCase(), _);
     return _;
   }, [_]);
 }
 function _(_) {
-  return _(_)?.length ?? 0;
+  let { data: _ } = _(_);
+  return _?.groups.reduce((_, _) => _ + _.achievements.length, 0) ?? 0;
 }
 async function _(_, _, _, _) {
   let _ = await _.GetUserYearScreenshots(_, {
@@ -9853,6 +10147,7 @@ function _() {
   );
 }
 var _ = _({
+    AchievementSetsCtn: () => _,
     Achievements: () => _,
     AllFirstPlayedCtn: () => _,
     AllPlayedContentCtn: () => _,
@@ -10006,6 +10301,7 @@ var _ = _({
   _ = `qK-bv0Ju3ZE-`,
   _ = `Tyh9FPCHRrc-`,
   _ = `xan-F7AKHTg-`,
+  _ = `EsP2uoTBMDw-`,
   _ = `msW7t3zPawc-`,
   _ = `zWuJ9eO1deE-`,
   _ = `HguwBviDKIo-`,
@@ -10093,6 +10389,7 @@ var _ = _({
     HardwareStats: _,
     GraphRelatedCtn: _,
     TimeRelatedCtn: _,
+    AchievementSetsCtn: _,
     TopHonorsSection: _,
     AllPlayedCtn: _,
     AllPlayedContentCtn: _,
@@ -11058,6 +11355,220 @@ function _(_) {
     className: void 0,
     children: _.children,
   });
+}
+var _ = `uCIgYz-9ebQ-`,
+  _ = `Eyayn3r-nME-`,
+  _ = `_9NwW08WwHSA-`,
+  _ = `did7czdIs5M-`,
+  _ = `IHBF00PNkmE-`,
+  _ = `_9bDNT-blDuQ-`,
+  _ = `NvE8Opox2MU-`,
+  _ = `TbskqAESNmw-`,
+  _ = `SbJpOKZlAoU-`,
+  _ = `HEvG9-oZXSE-`,
+  _ = `r0zjhcG6tMs-`,
+  _ = `F4mAC98Q-xc-`,
+  _ = 7,
+  _ = 10,
+  _ = 128,
+  _ = 40;
+function _(_) {
+  let { userYearInReview: _, icons: _, children: _ } = _,
+    _ = _.GetAchievementSets(),
+    _ = _?.total_sets ? _.total_dlc_sets / _.total_sets : 0;
+  return (0, _.jsxs)(`div`, {
+    className: (0, _.default)(_, _),
+    children: [
+      (0, _.jsx)(`div`, {
+        className: _,
+        children: (0, _.jsx)(_, {
+          className: _,
+          icons: _,
+          dlcRatio: _,
+          rows: _,
+          columns: _,
+          iconSize: _,
+          starCount: _,
+        }),
+      }),
+      (0, _.jsx)(`div`, {
+        className: _,
+        children: _,
+      }),
+    ],
+  });
+}
+var _ = 10;
+function _(_) {
+  let { userYearInReview: _ } = _,
+    _ = _.GetAchievementSets(),
+    _ = _?.total_sets ?? 0,
+    [_, _] = _.useState(!1),
+    _ = _(),
+    _ = _.useMemo(
+      () =>
+        (_?.games ?? [])
+          .flatMap((_) =>
+            (_.completed_sets ?? []).map((_) => ({
+              appid: _.appid,
+              ..._,
+            })),
+          )
+          .sort((_, _) => _.rtime_completed - _.rtime_completed),
+      [_],
+    ),
+    _ = _.useMemo(() => (_ ? _ : _.slice(0, _)), [_, _]),
+    _ = _.useMemo(() => Array.from(new Set(_.map((_) => _.appid))), [_]),
+    _ = _(_),
+    _ = _.useMemo(
+      () =>
+        _.map((_) => {
+          let _ = _[_.indexOf(_.appid)];
+          return {
+            set: {
+              ..._,
+              group: _?.groups.find((_) => _._ === _.groupid),
+            },
+            isSchemaLoaded: !!_,
+          };
+        })
+          .filter(({ set: _, isSchemaLoaded: _ }) => !_ || _.group)
+          .map(({ set: _ }) => _),
+      [_, _, _],
+    ),
+    _ = _.useMemo(() => _.slice(0, _), [_]),
+    _ = _.useMemo(
+      () =>
+        _(
+          _.map((_) =>
+            (_.group?.achievements ?? [])
+              .map((_) => _.icon_achieved)
+              .filter((_) => !!_),
+          ),
+        ),
+      [_],
+    );
+  return _ == 0
+    ? null
+    : (0, _.jsx)(_, {
+        userYearInReview: _,
+        icons: _,
+        children: (0, _.jsxs)(`div`, {
+          className: (0, _.default)(_, _),
+          children: [
+            (0, _.jsx)(`div`, {
+              className: _,
+              children: _(
+                _ > 1
+                  ? `#YIR_CompletedSets_Title`
+                  : `#YIR_CompletedSets_Title_Singular`,
+                _(_),
+              ),
+            }),
+            (0, _.jsx)(_, {
+              "flow-children": `grid`,
+              className: _,
+              children: _.map((_) =>
+                (0, _.jsx)(
+                  _,
+                  {
+                    set: _,
+                    drawerAppIDs: _,
+                  },
+                  `${_.appid}_${_.groupid}`,
+                ),
+              ),
+            }),
+            !_ &&
+              _.length > _ &&
+              (0, _.jsx)(`div`, {
+                className: `z4JPVbkRELk-`,
+                children: (0, _.jsx)(`button`, {
+                  type: `button`,
+                  className: `dUBouRPf5BM-`,
+                  onClick: () => _(!0),
+                  children: _.Localize(`#YIR_ShowMore`),
+                }),
+              }),
+          ],
+        }),
+      });
+}
+function _(_) {
+  let { set: _, drawerAppIDs: _ } = _,
+    _ = _(),
+    _ = _(_.indexOf(_.appid), _),
+    { item: _, bLoading: _ } = _(_.appid),
+    { item: _, bLoading: _ } = _(_.group?.dlcappid || void 0),
+    _ = _ || _,
+    _ = _(_?.assets, `header`, `small_capsule`),
+    _ = _(_?.assets, `header`, `small_capsule`),
+    [_, _] = _.useState(),
+    _ = [_, _].find((_) => _ && _ !== _),
+    _ = (_ && _ === _ ? void 0 : _?.info.name) ?? _?.info.name,
+    _ = _.groupid === 0 && (_ || _?.info.name) ? _?.info.name : _.group?.name;
+  return (0, _.jsxs)(_, {
+    className: _,
+    onActivate: _,
+    children: [
+      (0, _.jsxs)(`div`, {
+        className: _,
+        children: [
+          _ &&
+            (0, _.jsx)(`img`, {
+              loading: `lazy`,
+              src: _,
+              alt: _ ?? ``,
+              onError: () => _(_),
+            }),
+          !_ &&
+            _ &&
+            (0, _.jsx)(`div`, {
+              className: `Ing2FUTokDQ-`,
+              children: _,
+            }),
+          !_ &&
+            !_ &&
+            !_ &&
+            (0, _.jsx)(`img`, {
+              src: _,
+              alt: ``,
+            }),
+        ],
+      }),
+      (0, _.jsx)(_, {
+        containerClassName: _,
+        complete: 1,
+        isDlc: !!_.group?.dlcappid,
+        showCount: !1,
+        size: `var(--award-height)`,
+        shine: !0,
+        sparkles: !0,
+      }),
+      (0, _.jsxs)(`div`, {
+        className: _,
+        children: [
+          (0, _.jsx)(`div`, {
+            className: _,
+            children: _,
+          }),
+          (0, _.jsx)(`div`, {
+            className: _,
+            children: _.Localize(
+              `#YIR_CompletedSets_CompletedOn`,
+              _(_.rtime_completed),
+            ),
+          }),
+        ],
+      }),
+    ],
+  });
+}
+function _(_) {
+  let _ = [],
+    _ = Math.max(0, ..._.map((_) => _.length));
+  for (let _ = 0; _ < _; _++) for (let _ of _) _ < _.length && _.push(_[_]);
+  return _;
 }
 var _ = _({
     Active: () => _,
@@ -14130,7 +14641,9 @@ function _(_) {
   let _ = _.GetYear(),
     _ = _();
   if (!_) return null;
-  let _ = _(`achievement_grid_02.webp`),
+  let _ = _.GetAchievementSets(),
+    _ = _ && _.total_sets > 0,
+    _ = _(`achievement_grid_02.webp`),
     _;
   return (
     typeof _.total_achievements == `number` && _.total_achievements > 99999
@@ -14186,22 +14699,23 @@ function _(_) {
           (0, _.jsxs)(`div`, {
             className: _,
             children: [
-              (0, _.jsxs)(`div`, {
-                className: _,
-                children: [
-                  (0, _.jsx)(`div`, {
-                    className: (0, _.default)(_),
-                    children: _(_.total_games_with_achievements || 0),
-                  }),
-                  (0, _.jsx)(`div`, {
-                    className: _,
-                    children: _.LocalizePlural(
-                      `#YIR_YourSummary_Achievement_Games`,
-                      _.total_games_with_achievements,
-                    ),
-                  }),
-                ],
-              }),
+              !_ &&
+                (0, _.jsxs)(`div`, {
+                  className: `-DExq33nuLc-`,
+                  children: [
+                    (0, _.jsx)(`div`, {
+                      className: (0, _.default)(`ERwgqbs67Y0-`),
+                      children: _(_.total_games_with_achievements || 0),
+                    }),
+                    (0, _.jsx)(`div`, {
+                      className: `Ro3m9drEqnI-`,
+                      children: _.LocalizePlural(
+                        `#YIR_YourSummary_Achievement_Games`,
+                        _.total_games_with_achievements,
+                      ),
+                    }),
+                  ],
+                }),
               (0, _.jsxs)(`div`, {
                 className: _,
                 children: [
@@ -14218,6 +14732,22 @@ function _(_) {
                   }),
                 ],
               }),
+              _ &&
+                (0, _.jsxs)(`div`, {
+                  className: `-DExq33nuLc-`,
+                  children: [
+                    (0, _.jsx)(`div`, {
+                      className: `ERwgqbs67Y0-`,
+                      children: _(_.total_sets),
+                    }),
+                    (0, _.jsx)(`div`, {
+                      className: `Ro3m9drEqnI-`,
+                      children: _.Localize(
+                        `#YIR_YourSummary_Achievement_Sets_Completed`,
+                      ),
+                    }),
+                  ],
+                }),
             ],
           }),
         ],
@@ -14476,7 +15006,8 @@ function _(_) {
   });
 }
 var _ = `VliP-d3rrOA-`,
-  _ = `rN6Rp7gRK-8-`,
+  _ = `ljhBLkfoQoA-`,
+  _ = `LpT4rH42gQA-`,
   _ = `_0KyNXUd2ye8-`,
   _ = `XVKp9D8UO7c-`,
   _ = `RY2J6XyyEuM-`,
@@ -14630,58 +15161,62 @@ function _(_) {
       _ = _.length == 1 && _.length > 0;
     return (0, _.jsxs)(_, {
       style: {
-        background: _?.color ?? _.monthOthersColor,
+        "--hovered-color": _?.color ?? _.monthOthersColor,
       },
       className: _,
       children: [
         (0, _.jsx)(`div`, {
           className: _,
-        }),
-        (0, _.jsx)(`div`, {
-          className: _,
-          children:
-            _ &&
-            (0, _.jsxs)(_.Fragment, {
-              children: [
-                !_ &&
-                  (0, _.jsx)(_, {
-                    appId: _.name,
-                  }),
-                _ &&
-                  (0, _.jsx)(_, {
-                    appIds: _.slice(0, 7),
-                  }),
-              ],
-            }),
+          children: _(_, _, `#YIR_MonthlyCharts_PlayedTotalTooltip`),
         }),
         (0, _.jsxs)(`div`, {
           className: _,
           children: [
             (0, _.jsx)(`div`, {
-              className: void 0,
-              children: _(_, _, `#YIR_MonthlyCharts_PlayedTotalTooltip`),
+              className: _,
+              children:
+                _ &&
+                (0, _.jsxs)(_.Fragment, {
+                  children: [
+                    !_ &&
+                      (0, _.jsx)(_, {
+                        appId: _.name,
+                      }),
+                    _ &&
+                      (0, _.jsx)(_, {
+                        appIds: _.slice(0, 7),
+                      }),
+                  ],
+                }),
             }),
-            !_ &&
-              (0, _.jsxs)(_.Fragment, {
-                children: [
-                  (0, _.jsx)(`div`, {
-                    children: _.Localize(
-                      `#YIR_MonthlyCharts_PlayedSubtitleTooltip`,
-                    ),
+            (0, _.jsxs)(`div`, {
+              className: _,
+              children: [
+                !_ &&
+                  (0, _.jsxs)(_.Fragment, {
+                    children: [
+                      (0, _.jsx)(`div`, {
+                        children: _.Localize(
+                          `#YIR_MonthlyCharts_PlayedSubtitleTooltip`,
+                        ),
+                      }),
+                      _,
+                    ],
                   }),
-                  _,
-                ],
-              }),
-            _ &&
-              _ &&
-              (0, _.jsxs)(_.Fragment, {
-                children: [
-                  (0, _.jsx)(`div`, {
-                    children: _(`#YIR_MonthlyCharts_OtherGamesTooltip_Only`),
+                _ &&
+                  _ &&
+                  (0, _.jsxs)(_.Fragment, {
+                    children: [
+                      (0, _.jsx)(`div`, {
+                        children: _(
+                          `#YIR_MonthlyCharts_OtherGamesTooltip_Only`,
+                        ),
+                      }),
+                      _,
+                    ],
                   }),
-                  _,
-                ],
-              }),
+              ],
+            }),
           ],
         }),
       ],
@@ -14925,14 +15460,6 @@ function _(_) {
       }),
   });
 }
-function _(_) {
-  let _ = _(_),
-    _ = _(_, !1);
-  return _(_?.all_time_unlocked_achievements, _?.length ?? 0);
-}
-function _(_, _) {
-  return typeof _ == `number` && _ > 0 && _ > 0 && _ <= _;
-}
 var _ = 2022,
   _ = `_2fXTkYFuLL0-`,
   _ = `_5hU6-LHkC9I-`,
@@ -15052,6 +15579,7 @@ function _(_) {
     _ = _.appid;
   _(_, `Missing appid for achievements list!`);
   let _ = _(_),
+    { data: _ } = _(_),
     _ = (0, _.useMemo)(
       () =>
         [...(_.achievements ?? [])].sort(
@@ -15062,15 +15590,16 @@ function _(_) {
   return _?.length > 0
     ? (0, _.jsx)(_.Fragment, {
         children: _.map((_) => _.get(_.achievement_name_internal ?? ``))
-          .filter((_) => !!_?.icon)
+          .filter((_) => !!_?.icon_achieved)
           .map((_) =>
             (0, _.jsx)(
               _,
               {
                 appid: _,
-                display: _,
+                achievement: _,
+                globalUnlockPercent: _?.percentages[_.internal_key],
               },
-              `displayAch_` + _.internal_name,
+              `displayAch_` + _.api_name,
             ),
           ),
       })
@@ -15079,32 +15608,19 @@ function _(_) {
         string: _.Localize(`#Loading`),
       });
 }
-var _ = 10;
 function _(_) {
-  let { display: _, appid: _ } = _,
-    _ = `${_.MEDIA_CDN_COMMUNITY_URL}images/apps/${_}/${_.icon}`,
-    _ = Number.parseFloat(`` + _.player_percent_unlocked),
-    _ = _ < _,
-    _ = _.internal_key ?? 0,
+  let { achievement: _, appid: _, globalUnlockPercent: _ } = _,
+    _ = _(_),
     _ = {
-      internal_key: _,
-      api_name: _.internal_name ?? ``,
-      name: _.localized_name ?? _.internal_name,
-      description: _.localized_desc,
-      hidden: !!_.hidden,
-      archived: !!_.archived,
-      icon_achieved: _,
-      groupid: _.groupid,
+      internal_key: _.internal_key,
+      unlocked: !0,
+      unlock_time: 0,
     };
   return (0, _.jsx)(_, {
     appid: _,
     achievement: _,
-    progress: {
-      internal_key: _,
-      unlocked: !0,
-      unlock_time: 0,
-    },
-    globalUnlockPercent: Number.isNaN(_) ? void 0 : _,
+    progress: _,
+    globalUnlockPercent: _,
     isHidden: !1,
     hideUnlockLine: !0,
     children: (0, _.jsx)(`div`, {
@@ -15113,9 +15629,9 @@ function _(_) {
         [_]: !0,
       }),
       children: (0, _.jsx)(_, {
-        imgURL: _,
+        imgURL: _.icon_achieved,
         className: _,
-        alt: _.localized_name ?? _.internal_name,
+        alt: _.name ?? _.api_name,
         glow: _,
         hideNativeTooltip: !0,
       }),
@@ -15350,7 +15866,8 @@ var _ = _.memo(function (_) {
     _ = _.GetGameSummaryForApp(_),
     _ = _ ? _.parent_appid || _ : 0,
     { item: _, bLoading: _ } = _(_),
-    _ = _(_),
+    _ = _.GetAchievementSetsForApp(_)?.completed_sets?.length ?? 0,
+    _ = _ > 0,
     _ = _(_ ? _(_.info) : void 0),
     _ = _(),
     _ = _ % 2 ? `OddGradient` : `EvenGradient`,
@@ -15533,13 +16050,16 @@ var _ = _.memo(function (_) {
                           (0, _.jsxs)(`div`, {
                             className: `XEHQVJnV1Do-`,
                             children: [
-                              (0, _.jsx)(`div`, {
+                              (0, _.jsxs)(`div`, {
                                 className: `Jsbe84OZILs-`,
-                                children: (0, _.jsx)(_, {}),
+                                children: [_(_), (0, _.jsx)(_, {})],
                               }),
                               (0, _.jsx)(`div`, {
                                 className: `ao7jCFf5gSI-`,
-                                children: _.Localize(`#YIR_TopGames_100`),
+                                children: _.LocalizePlural(
+                                  `#YIR_TopGames_SetsCompleted`,
+                                  _,
+                                ),
                               }),
                             ],
                           }),
@@ -15838,6 +16358,14 @@ function _(_) {
             }),
           ],
         }),
+      (0, _.jsx)(`div`, {
+        className: _,
+        children: (0, _.jsx)(_, {
+          children: (0, _.jsx)(_, {
+            userYearInReview: _,
+          }),
+        }),
+      }),
       (0, _.jsx)(`div`, {
         className: _,
         children: (0, _.jsx)(_, {

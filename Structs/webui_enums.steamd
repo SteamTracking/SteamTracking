@@ -906,15 +906,6 @@ enum UnnamedEnum3dd1c4581017d7dd
 	PREFERRED_CHILD = 4;
 }
 
-enum UnnamedEnum3fcaac8de59d5e7c
-{
-	PRE_NAME = 0;
-	IN_NAME = 1;
-	POST_NAME = 2;
-	IN_VALUE = 3;
-	IN_QUOTED_VALUE = 4;
-}
-
 enum UnnamedEnum41ef8b0e788e0224
 {
 	All = 0;

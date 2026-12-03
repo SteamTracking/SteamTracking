@@ -4,12 +4,12 @@
 import { o as e } from "./chunk~f025431ab0.js";
 import { It as t, M as n, dt as r } from "./chunk~01cfc309bf.js";
 import {
-  Mc as i,
-  Tl as a,
-  Va as o,
-  Vc as s,
-  ex as c,
-  wl as l,
+  Gc as i,
+  Ha as a,
+  Ic as o,
+  Ol as s,
+  kl as c,
+  rx as l,
 } from "./main.js";
 var u = e(t(), 1),
   d = e(n(), 1),
@@ -30,7 +30,7 @@ function _(e) {
       className: n,
       navID: r,
       children: i,
-      allowScrollBehind: a,
+      allowScrollBehind: o,
       onPointerDown: s,
       onPointerUp: c,
       ...l
@@ -69,28 +69,28 @@ function _(e) {
     onClose: t,
     children: (0, m.jsx)(`dialog`, {
       ref: g,
-      className: (0, d.default)(f, !a && p && `egtbEvvs2Oc-`, n),
+      className: (0, d.default)(f, !o && p && `egtbEvvs2Oc-`, n),
       onClose: () => t(`onclose`),
       onClick: x,
       ...l,
       onPointerDown: y,
       onPointerUp: b,
-      children: (0, m.jsx)(o, { children: i }),
+      children: (0, m.jsx)(a, { children: i }),
     }),
   });
 }
 function v(e) {
   let { navID: t, onClose: n, children: r } = e,
     i = u.useCallback(() => n(`cancelbutton`), [n]),
-    o = u.useRef(void 0);
+    a = u.useRef(void 0);
   return (
-    l(o, !0, !0),
-    c()
-      ? (0, m.jsx)(a, {
+    s(a, !0, !0),
+    l()
+      ? (0, m.jsx)(c, {
           navID: t ?? `ModalDialog`,
           onCancelButton: i,
           modal: !0,
-          navTreeRef: o,
+          navTreeRef: a,
           children: r,
         })
       : (0, m.jsx)(m.Fragment, { children: r })
@@ -114,7 +114,7 @@ function w(e) {
     className: n,
     navID: r,
     children: a,
-    strTitle: o,
+    strTitle: s,
     wideMode: c,
     ...l
   } = e;
@@ -126,14 +126,14 @@ function w(e) {
       className: (0, d.default)(n, b, c && `GJxb9L6ppZw-`),
       children: [
         ` `,
-        (0, m.jsxs)(s, {
+        (0, m.jsxs)(i, {
           className: x,
           children: [
-            o && (0, m.jsx)(`div`, { className: `pxN-7GRnbkY-`, children: o }),
+            s && (0, m.jsx)(`div`, { className: `pxN-7GRnbkY-`, children: s }),
             (0, m.jsx)(`button`, {
               onClick: (e) => (t(`xclick`), e.preventDefault(), !1),
               className: S,
-              children: (0, m.jsx)(i, {}),
+              children: (0, m.jsx)(o, {}),
             }),
           ],
         }),

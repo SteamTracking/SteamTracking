@@ -35434,8 +35434,7 @@ function _(_) {
     _ = _(_);
   return _(_(_, _, _));
 }
-var _ = `kmwFKDlqNZM-`,
-  _ = `yYL-OrX9PtQ-`,
+var _ = `yYL-OrX9PtQ-`,
   _ = `fUnUYx6wf8w-`,
   _ = `QHCzNft3fEc-`,
   _ = `ewL7epZsubk-`,
@@ -36377,7 +36376,7 @@ var _ = class _ extends _.Message {
   function _(_, _, _) {
     return _.SendMsg(`StoreCatalog.GetDevPageAllAppsLinked#1`, _(_, _, _), _, {
       ePrivilege: 1,
-      rgBrowserAPISites: [`partner`, `community`, `store`, `help`],
+      rgBrowserAPISites: [`partner`, `community`, `store`, `help`, `checkout`],
     });
   }
   _.GetDevPageAllAppsLinked = _;
@@ -36576,8 +36575,7 @@ var _ = class _ {
   }
   GetServiceTransport() {
     if (!this.m_serviceTransport) {
-      let _ = _(`loyalty_webapi_token`, `application_config`),
-        _ = _(new _(_.WEBAPI_BASE_URL, _ || void 0));
+      let _ = _(new _(_.WEBAPI_BASE_URL));
       this.m_serviceTransport = _.GetServiceTransport();
     }
     return this.m_serviceTransport;
@@ -36882,8 +36880,7 @@ function _(_) {
         ? ((_ = _(`#Sale_SectionLink_BrowseAll`)),
           (_ = _(_, `SaleSectionLabelLinkButton`)))
         : _(_) === `deck_topplayed` &&
-          ((_ = _(`#EventBrowse_MoreEventsBtn`)),
-          (_ = _(_, `SaleSectionLabelLinkButton`))),
+          ((_ = _(`#EventBrowse_MoreEventsBtn`)), (_ = !0)),
     {
       strLinkButtonLabel: _,
       strLinkButtonClasses: _,
@@ -39854,6 +39851,7 @@ var _ = `Es-UANTRhdg-`,
   _ = `cSFkUHyVW24-`,
   _ = `yT92BfNEvpw-`,
   _ = `gxh8RxFKhr8-`,
+  _ = `xKMeNFV4-6I-`,
   _ = `AZSEWyNPfhc-`,
   _ = `gZNFN-cKUHw-`;
 _.createContext(!1);
@@ -39934,7 +39932,7 @@ function _(_) {
         ],
       }),
       (0, _.jsxs)(`div`, {
-        className: _(_, _ && `-NAWu4CYrl8-`),
+        className: _,
         children: [
           _ &&
             _ &&
@@ -39946,6 +39944,22 @@ function _(_) {
                 src: _,
                 alt: ``,
               }),
+            }),
+          _ &&
+            _ &&
+            (0, _.jsxs)(`div`, {
+              className: `_6jMisrq5Zfo-`,
+              children: [
+                (0, _.jsx)(`div`, {
+                  className: `XBv92QzB8Xc-`,
+                  children: _(_),
+                }),
+                _.strCreatorSubtitle &&
+                  (0, _.jsx)(`div`, {
+                    className: `_6iUHDist0Jc-`,
+                    children: _.strCreatorSubtitle,
+                  }),
+              ],
             }),
           !_ &&
             (0, _.jsxs)(`div`, {
@@ -39974,7 +39988,6 @@ function _(_) {
               ],
             }),
           _ &&
-            !_ &&
             !_ &&
             !_ &&
             (0, _.jsx)(_, {
@@ -40020,7 +40033,6 @@ function _(_) {
         ],
       }),
       _ &&
-        !_ &&
         !_ &&
         (0, _.jsx)(`div`, {
           className: _(`T1fHkhyvNkM-`, _ && `SAqjQ-F71kA-`),
@@ -40090,6 +40102,18 @@ function _(_) {
         loading: `lazy`,
       })
     : (0, _.jsx)(`div`, {});
+}
+function _(_) {
+  let _ = _.logged_in ? `Recommended_` : ``,
+    _ = _.strSaleURL
+      ? (0, _.jsx)(_, {
+          url: _.strSaleURL,
+          className: _,
+          bFocusable: !1,
+          children: _.strName,
+        })
+      : _.strName;
+  return _(`#Sale_CrossPromoCreator_Heading_${_}${_.eCreatorRole}`, _);
 }
 function _(_) {
   return _(

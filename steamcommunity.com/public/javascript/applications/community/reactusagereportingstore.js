@@ -2,20 +2,20 @@
  ****/
 
 import {
-  Ch as e,
-  Df as t,
-  Gu as n,
-  Rh as r,
-  Sh as i,
-  ap as a,
-  bh as o,
-  th as s,
-  xh as c,
-  yh as l,
+  Df as e,
+  Gu as t,
+  Ih as n,
+  _h as r,
+  fh as i,
+  gh as a,
+  hh as o,
+  mh as s,
+  ph as c,
+  sp as l,
 } from "./main.js";
-var u = new n(`ReactUsageReporting`).Debug,
+var u = new t(`ReactUsageReporting`).Debug,
   d = 100,
-  f = a.PerMinute * 1e3,
+  f = l.PerMinute * 1e3,
   p = class {
     m_strProduct;
     m_strVersion;
@@ -58,26 +58,26 @@ var u = new n(`ReactUsageReporting`).Debug,
     }
     SendMetrics() {
       if (!this.m_bInitialized) return;
-      let t = s.Init(l);
-      (t.Body().set_product(this.m_strProduct),
-        t.Body().set_version(this.m_strVersion),
-        this.m_mapRoutes.forEach((e, n) => {
-          let r = new i();
-          (r.set_route(n), r.set_count(e), t.Body().add_routes(r));
-        }),
-        this.m_mapComponents.forEach((e, n) => {
-          let r = new c();
-          (r.set_component(n), r.set_count(e), t.Body().add_components(r));
-        }),
-        this.m_mapActions.forEach((e, n) => {
+      let e = r.Init(i);
+      (e.Body().set_product(this.m_strProduct),
+        e.Body().set_version(this.m_strVersion),
+        this.m_mapRoutes.forEach((t, n) => {
           let r = new o();
-          (r.set_action(n), r.set_count(e), t.Body().add_actions(r));
+          (r.set_route(n), r.set_count(t), e.Body().add_routes(r));
+        }),
+        this.m_mapComponents.forEach((t, n) => {
+          let r = new s();
+          (r.set_component(n), r.set_count(t), e.Body().add_components(r));
+        }),
+        this.m_mapActions.forEach((t, n) => {
+          let r = new c();
+          (r.set_action(n), r.set_count(t), e.Body().add_actions(r));
         }),
         this.m_mapRoutes.clear(),
         this.m_mapComponents.clear(),
         this.m_mapActions.clear(),
         (this.m_reportCount = 0),
-        e.ReportReactUsage(this.m_transport, t));
+        a.ReportReactUsage(this.m_transport, e));
     }
     get version() {
       return this.m_strVersion;
@@ -86,6 +86,6 @@ var u = new n(`ReactUsageReporting`).Debug,
       return this.m_strProduct;
     }
   };
-t([r], p.prototype, `CheckSend`, null);
+e([n], p.prototype, `CheckSend`, null);
 var m = new p();
 export { m as t };

@@ -4,12 +4,12 @@
 import { o as e } from "./chunk~f025431ab0.js";
 import {
   C as t,
-  G as n,
-  Pt as r,
-  S as i,
-  V as a,
-  at as o,
-  k as s,
+  It as n,
+  S as r,
+  U as i,
+  k as a,
+  q as o,
+  st as s,
 } from "./chunk~01cfc309bf.js";
 import {
   $ as c,
@@ -62,57 +62,57 @@ import { V as S, x as Pe } from "./chunk~91ae5e1167.js";
 import { r as Fe } from "./chunk~739842ca30.js";
 import { j as C } from "./chunk~2bb3c0c267.js";
 import {
-  $h as w,
-  Bo as Ie,
-  Cu as Le,
-  Eo as Re,
-  Ga as ze,
-  Gd as T,
-  Ha as Be,
-  Hs as Ve,
+  Ap as Ie,
+  Bo as Le,
+  Cu as Re,
+  Eo as ze,
+  Ga as Be,
+  Gd as w,
+  Gh as T,
+  Ha as Ve,
+  Hs as He,
   Is as E,
-  Ja as He,
-  Jo as Ue,
-  Js as We,
-  Ka as Ge,
-  Nn as Ke,
-  Oc as qe,
-  Pn as Je,
-  Qa as Ye,
+  Ja as Ue,
+  Jo as We,
+  Js as Ge,
+  Ka as Ke,
+  Nn as qe,
+  Oc as Je,
+  Pn as Ye,
+  Qa as Xe,
   Qd as D,
-  Ro as Xe,
-  Td as Ze,
-  To as Qe,
-  Ua as $e,
+  Ro as Ze,
+  Td as Qe,
+  To as $e,
+  Ua as et,
   Uo as O,
-  Va as et,
+  Va as tt,
   Vi as k,
-  Vo as tt,
-  Wa as nt,
-  Xa as rt,
-  Xn as it,
-  Ya as at,
+  Vo as nt,
+  Wa as rt,
+  Xa as it,
+  Xn as at,
+  Ya as ot,
   Yo as A,
-  Za as ot,
-  ap as j,
-  au as st,
+  Za as st,
+  Zh as j,
+  au as ct,
   bu as M,
-  cd as ct,
+  cd as lt,
   dd as N,
-  df as lt,
-  ga as ut,
+  df as ut,
+  ga as dt,
   h as P,
-  hm as dt,
   jo as F,
-  m as ft,
-  mm as pt,
+  kp as ft,
+  m as pt,
   na as mt,
   ns as ht,
   os as gt,
   ps as _t,
   qa as vt,
-  qh as I,
   s as yt,
+  sp as I,
   ss as bt,
   ts as L,
   ua as R,
@@ -163,8 +163,8 @@ import { t as nn } from "./chunk~01d6da9524.js";
 function rn(e) {
   return Rt({ rules: [Bt(/^>$/, e.nodes.quote)] });
 }
-var W = e(r()),
-  G = o();
+var W = e(n()),
+  G = s();
 function an(e, t, n, r = y.left) {
   e.dispatch(
     e.state.tr.insert(e.state.selection.to, t.create({ videoID: n, align: r })),
@@ -286,7 +286,7 @@ var cn = `bkCqOWe6u70-`,
   fn = `UXQ6tbkrOG0-`,
   pn = `tKQoekDRds8-`,
   q = e(Ne()),
-  mn = e(s());
+  mn = e(a());
 function hn(e) {
   let { hideModal: n, fnUpdateSession: r } = e,
     [i, a] = (0, W.useState)(() => J(!0, null)),
@@ -361,10 +361,10 @@ function vn(e) {
       (0, G.jsx)(O, {
         type: `text`,
         label: D(`#MeetSteam_edit_session_name`),
-        value: T.Get(t.localized_session_title, r),
+        value: w.Get(t.localized_session_title, r),
         onChange: (e) => {
           let i = { ...t };
-          ((i.localized_session_title = T.Set(
+          ((i.localized_session_title = w.Set(
             i.localized_session_title,
             r,
             e.currentTarget.value,
@@ -375,11 +375,11 @@ function vn(e) {
       (0, G.jsx)(L, { children: D(`#MeetSteam_edit_session_desc`) }),
       (0, G.jsx)(`textarea`, {
         className: M(`DialogTextInputBase`, pn),
-        value: T.Get(t.localized_session_description, r),
+        value: w.Get(t.localized_session_description, r),
         rows: 5,
         onChange: (e) => {
           let i = { ...t };
-          ((i.localized_session_description = T.Set(
+          ((i.localized_session_description = w.Set(
             i.localized_session_description,
             r,
             e.currentTarget.value,
@@ -391,10 +391,10 @@ function vn(e) {
         type: `text`,
         label: `Intended Audience`,
         tooltip: `A short descriptions for whom then event is designed for to help partners self select`,
-        value: T.Get(t.localized_intended_audience, r),
+        value: w.Get(t.localized_intended_audience, r),
         onChange: (e) => {
           let i = { ...t };
-          ((i.localized_intended_audience = T.Set(
+          ((i.localized_intended_audience = w.Set(
             i.localized_intended_audience,
             r,
             e.currentTarget.value,
@@ -412,11 +412,11 @@ function vn(e) {
       }),
       (0, G.jsx)(`textarea`, {
         className: M(`DialogTextInputBase`, pn),
-        value: T.Get(t.localized_sesssion_faq, r),
+        value: w.Get(t.localized_sesssion_faq, r),
         rows: 5,
         onChange: (e) => {
           let i = { ...t };
-          ((i.localized_sesssion_faq = T.Set(
+          ((i.localized_sesssion_faq = w.Set(
             i.localized_sesssion_faq,
             r,
             e.currentTarget.value,
@@ -465,7 +465,7 @@ function yn(e) {
               `token` + e + `_` + r,
             ),
           ),
-          (0, G.jsx)(Ue, {
+          (0, G.jsx)(We, {
             onClick: () => {
               let e = { ...t };
               ((e.group_visibility_tokens = [
@@ -477,7 +477,7 @@ function yn(e) {
             children: `Add Token`,
           }),
           t.group_visibility_tokens.length > 0 &&
-            (0, G.jsx)(Ue, {
+            (0, G.jsx)(We, {
               onClick: () => {
                 let e = { ...t };
                 ((e.group_visibility_tokens = e.group_visibility_tokens.slice(
@@ -526,7 +526,7 @@ function bn(e) {
         nEarliestTime: 0,
         fnGetTimeToUpdate: () => i,
         fnSetTimeToUpdate: (e) =>
-          r({ ...n, rtime_start: e, rtime_end: e + j.PerMinute * d }),
+          r({ ...n, rtime_start: e, rtime_end: e + I.PerMinute * d }),
         fnIsValidDateTime: () => !0,
         bShowTimeZone: !0,
       }),
@@ -537,7 +537,7 @@ function bn(e) {
         label: D(`#MeetSteam_edit_duration`),
         onChange: (e) => {
           let t = Number.parseInt(e.currentTarget.value);
-          r({ ...n, rtime_end: n.rtime_start + j.PerMinute * t });
+          r({ ...n, rtime_end: n.rtime_start + I.PerMinute * t });
         },
         value: d,
       }),
@@ -555,7 +555,7 @@ function bn(e) {
             onChange: (e) =>
               r({ ...n, max_capacity: Number.parseInt(e.currentTarget.value) }),
           }),
-          (0, G.jsx)(Xe, {
+          (0, G.jsx)(Ze, {
             controlled: !0,
             label: D(`#MeetSteam_edit_guest_count`),
             tooltip: D(`#MeetSteam_edit_guest_count_ttip`),
@@ -582,7 +582,7 @@ function xn(e) {
         children: [
           D(`#MeetSteam_edit_displayed_start`),
           `: `,
-          lt(a.unix() + o * 60, !1, a.format(`z`)),
+          ut(a.unix() + o * 60, !1, a.format(`z`)),
           ` `,
         ],
       }),
@@ -590,7 +590,7 @@ function xn(e) {
         children: [
           D(`#MeetSteam_edit_displayed_end`),
           `: `,
-          lt(c.unix() + l * 60, !1, c.format(`z`)),
+          ut(c.unix() + l * 60, !1, c.format(`z`)),
           ` `,
         ],
       }),
@@ -617,25 +617,25 @@ function Sn(e) {
     children: [
       (0, G.jsx)(`div`, {
         id: u,
-        className: Je,
+        className: Ye,
         children: D(`#MeetSteam_edit_date_display_title`),
       }),
       (0, G.jsx)(`div`, {
         id: d,
-        className: Ke,
+        className: qe,
         children: D(`#MeetSteam_edit_date_display_desc`),
       }),
-      (0, G.jsxs)(tt, {
+      (0, G.jsxs)(nt, {
         labelId: u,
         descriptionId: d,
         value: n,
         onChange: (e) => r(e, i),
         children: [
-          (0, G.jsx)(Ie, {
+          (0, G.jsx)(Le, {
             value: `in_person`,
             children: D(`#MeetSteam_edit_date_display_in_person`),
           }),
-          (0, G.jsx)(Ie, {
+          (0, G.jsx)(Le, {
             value: `virtual`,
             children: D(`#MeetSteam_edit_date_display_virtual`),
           }),
@@ -657,10 +657,10 @@ function Sn(e) {
   });
 }
 function Cn(e) {
-  let t = n({
+  let t = o({
     queryKey: [`timezone`, e],
     queryFn: async () => {
-      let t = `${pt.COMMUNITY_BASE_URL}/eventadmin/ajaxgettimezones`,
+      let t = `${ft.COMMUNITY_BASE_URL}/eventadmin/ajaxgettimezones`,
         n = { reference_time: e };
       return (await mn.default.get(t, { params: n }))?.data.timezones;
     },
@@ -675,10 +675,10 @@ function J(e, t) {
     while (e && e.findIndex((e) => e.group_id == t) >= 0);
     return {
       group_id: t,
-      localized_session_title: I([], 32, null),
-      localized_session_description: I([], 32, null),
-      localized_sesssion_faq: I([], 32, null),
-      localized_intended_audience: I([], 32, null),
+      localized_session_title: T([], 32, null),
+      localized_session_description: T([], 32, null),
+      localized_sesssion_faq: T([], 32, null),
+      localized_intended_audience: T([], 32, null),
       group_visibility_tokens: [],
       ask_registration_question: !1,
       sessions: [],
@@ -694,7 +694,7 @@ function J(e, t) {
         group_visibility_tokens: [...(t.group_visibility_tokens || [])],
         ask_registration_question: t.ask_registration_question,
       }
-    : (w(
+    : (j(
         !1,
         `HelperCreateOrCloneGroupSessionModel Expect Create or previous model`,
       ),
@@ -713,15 +713,15 @@ function Y(e, t) {
     let r = Math.ceil(e / 3600) * 3600;
     return {
       id: n,
-      rtime_start: r + j.PerDay,
-      rtime_end: r + j.PerDay + j.PerHour,
+      rtime_start: r + I.PerDay,
+      rtime_end: r + I.PerDay + I.PerHour,
       max_capacity: 100,
       max_per_team: 3,
     };
   }
   return t
     ? { ...t }
-    : (w(
+    : (j(
         !1,
         `HelperCreateOrCloneSessionInstanceModel Expect Create or previous model`,
       ),
@@ -810,7 +810,7 @@ function On(e) {
                 (0, G.jsx)(B, {
                   onClick: () => {},
                   tooltip: `Limited visibility to those with the appropriate URLs`,
-                  children: (0, G.jsx)(st, {}),
+                  children: (0, G.jsx)(ct, {}),
                 }),
               !!o.ask_registration_question &&
                 (0, G.jsx)(B, {
@@ -894,7 +894,7 @@ function kn(e) {
 }
 function An(e) {
   let { sessionID: n, bShowOR: r, focusView: i } = e,
-    [a, o] = Ze(),
+    [a, o] = Qe(),
     s = t(() => {
       let { groupIndex: e, sessionIndex: t } = wn(n);
       return g.GetEditModel().GetEventModel().jsondata.meet_steam_groups[e]
@@ -1003,7 +1003,7 @@ function Mn(e) {
     ? (0, G.jsx)(H, {
         tooltip: D(`#FormattingToolbar_Tables_InsertTable`),
         command: s,
-        children: (0, G.jsx)(ze, {}),
+        children: (0, G.jsx)(Be, {}),
       })
     : null;
 }
@@ -1012,7 +1012,7 @@ function Nn(e) {
     { callbacks: r, view: i } = U(),
     [a, o] = W.useState(() => !!t.nodes.table && z(i.state));
   return (
-    ct(
+    lt(
       r,
       W.useCallback((e) => o(!!t.nodes.table && z(e.state)), [t.nodes.table]),
     ),
@@ -1033,7 +1033,7 @@ function Pn(e) {
       (0, G.jsx)(H, {
         tooltip: D(`#FormattingToolbar_Tables_AddRowBefore`),
         command: Nt,
-        children: (0, G.jsx)(Ge, {}),
+        children: (0, G.jsx)(Ke, {}),
       }),
       (0, G.jsx)(H, {
         tooltip: D(`#FormattingToolbar_Tables_AddRowAfter`),
@@ -1043,50 +1043,50 @@ function Pn(e) {
       (0, G.jsx)(H, {
         tooltip: D(`#FormattingToolbar_Tables_DeleteRow`),
         command: wt,
-        children: (0, G.jsx)(Be, {}),
+        children: (0, G.jsx)(Ve, {}),
       }),
       (0, G.jsx)(V, {}),
       (0, G.jsx)(H, {
         tooltip: D(`#FormattingToolbar_Tables_AddColumnBefore`),
         command: kt,
-        children: (0, G.jsx)($e, {}),
+        children: (0, G.jsx)(et, {}),
       }),
       (0, G.jsx)(H, {
         tooltip: D(`#FormattingToolbar_Tables_AddColumnAfter`),
         command: Et,
-        children: (0, G.jsx)(nt, {}),
+        children: (0, G.jsx)(rt, {}),
       }),
       (0, G.jsx)(H, {
         tooltip: D(`#FormattingToolbar_Tables_DeleteColumn`),
         command: tn,
-        children: (0, G.jsx)(et, {}),
+        children: (0, G.jsx)(tt, {}),
       }),
       (0, G.jsx)(V, {}),
       (0, G.jsx)(H, {
         tooltip: D(`#FormattingToolbar_Tables_HeaderRow`),
         command: At,
-        children: (0, G.jsx)(Ye, {}),
+        children: (0, G.jsx)(Xe, {}),
       }),
       (0, G.jsx)(H, {
         tooltip: D(`#FormattingToolbar_Tables_HeaderColumn`),
         command: Dt,
-        children: (0, G.jsx)(ot, {}),
+        children: (0, G.jsx)(st, {}),
       }),
       (0, G.jsx)(H, {
         tooltip: D(`#FormattingToolbar_Tables_HeaderCell`),
         command: Lt,
-        children: (0, G.jsx)(rt, {}),
+        children: (0, G.jsx)(it, {}),
       }),
       (0, G.jsx)(V, {}),
       (0, G.jsx)(H, {
         tooltip: D(`#FormattingToolbar_Tables_MergeCells`),
         command: Ot,
-        children: (0, G.jsx)(He, {}),
+        children: (0, G.jsx)(Ue, {}),
       }),
       (0, G.jsx)(H, {
         tooltip: D(`#FormattingToolbar_Tables_SplitCells`),
         command: It,
-        children: (0, G.jsx)(at, {}),
+        children: (0, G.jsx)(ot, {}),
       }),
       !1,
     ],
@@ -1109,7 +1109,7 @@ function Rn(e, t) {
   }
   return t
     ? { ...t }
-    : (w(
+    : (j(
         !1,
         `HelperCreateOrCloneMeetSteamSchedule Expect Create or previous model`,
       ),
@@ -1193,7 +1193,7 @@ function Bn(e) {
             `breakedit` + e.break_id,
           ),
         ),
-      (0, G.jsx)(Ue, {
+      (0, G.jsx)(We, {
         onClick: () => {
           let e = r.session_breaks ? [...r.session_breaks] : [],
             t = Math.floor(1 + Math.random() * 1e5);
@@ -1202,9 +1202,9 @@ function Bn(e) {
           s(
             {
               break_id: t,
-              localized_break_description: I([], 32, null),
+              localized_break_description: T([], 32, null),
               rtime_start: i,
-              rtime_end: i + j.PerHour,
+              rtime_end: i + I.PerHour,
             },
             r.session_breaks?.length || 0,
           );
@@ -1232,7 +1232,7 @@ function Vn(e) {
         nEarliestTime: 0,
         fnGetTimeToUpdate: () => s,
         fnSetTimeToUpdate: (e) =>
-          r({ ...n, rtime_start: e, rtime_end: e + j.PerMinute * u }),
+          r({ ...n, rtime_start: e, rtime_end: e + I.PerMinute * u }),
         fnIsValidDateTime: () => !0,
         bShowTimeZone: !0,
       }),
@@ -1243,7 +1243,7 @@ function Vn(e) {
         label: `Break duration in minutes`,
         onChange: (e) => {
           let t = Number.parseInt(e.currentTarget.value);
-          r({ ...n, rtime_end: n.rtime_start + j.PerMinute * t });
+          r({ ...n, rtime_end: n.rtime_start + I.PerMinute * t });
         },
         value: u,
       }),
@@ -1333,7 +1333,7 @@ function Hn(e) {
 function Un(e) {
   let { schema: t } = e,
     { callbacks: n, view: r } = U(),
-    [i, o] = W.useState(!1),
+    [a, o] = W.useState(!1),
     s = W.useCallback(
       (e, n) => {
         (r.dispatch(
@@ -1349,10 +1349,10 @@ function Un(e) {
     c = W.useCallback(
       (e) => {
         o(!0);
-        let t = Ve((0, G.jsx)(Wn, { OnSelected: s }), e, {
+        let t = He((0, G.jsx)(Wn, { OnSelected: s }), e, {
           bOverlapHorizontal: !0,
         });
-        a(
+        i(
           () => !t.visible,
           () => o(!1),
         );
@@ -1362,8 +1362,8 @@ function Un(e) {
   return (0, G.jsx)(B, {
     tooltip: D(`#Editor_Emoticon`),
     onClick: c,
-    toggled: i,
-    children: (0, G.jsx)(qe, {}),
+    toggled: a,
+    children: (0, G.jsx)(Je, {}),
   });
 }
 function Wn(e) {
@@ -1450,10 +1450,10 @@ function Xn(e) {
       (0, G.jsx)(O, {
         type: `text`,
         label: D(`#UserPolls_Description`),
-        value: T.Get(n.localized_poll_description, i),
+        value: w.Get(n.localized_poll_description, i),
         onChange: (e) => {
           let t = { ...n };
-          ((t.localized_poll_description = T.Set(
+          ((t.localized_poll_description = w.Set(
             t.localized_poll_description,
             i,
             e.currentTarget.value,
@@ -1466,7 +1466,7 @@ function Xn(e) {
       (0, G.jsx)(L, { children: D(`#UserPolls_Visibility`) }),
       (0, G.jsx)(`div`, {
         className: X,
-        children: (0, G.jsx)(Xe, {
+        children: (0, G.jsx)(Ze, {
           strDropDownClassName: xt,
           rgOptions: o,
           selectedOption: a,
@@ -1489,8 +1489,8 @@ function Zn(e) {
     [s] = t(() => [r.user_poll_background]),
     c = (0, W.useCallback)(
       (e, t, n, a, o) => {
-        (w(n != null && n >= 0 && n < 32, `Unexpected value for elang: ` + n),
-          w(o === `user_poll_background`, `Unexpected artwork type ` + o));
+        (j(n != null && n >= 0 && n < 32, `Unexpected value for elang: ` + n),
+          j(o === `user_poll_background`, `Unexpected artwork type ` + o));
         let s = u(e, t);
         s.image && i({ ...r, user_poll_background: s.image });
       },
@@ -1565,7 +1565,7 @@ function Qn(e) {
       (0, G.jsxs)(`div`, {
         className: X,
         children: [
-          (0, G.jsx)(Xe, {
+          (0, G.jsx)(Ze, {
             strDropDownClassName: xt,
             rgOptions: l,
             selectedOption: c,
@@ -1610,7 +1610,7 @@ function $n(e) {
         className: X,
         children: [
           (0, G.jsxs)(`div`, {
-            className: M(it, Ct),
+            className: M(at, Ct),
             children: [
               (0, G.jsx)(`input`, {
                 type: `radio`,
@@ -1653,7 +1653,7 @@ function $n(e) {
               }),
             }),
           (0, G.jsxs)(`div`, {
-            className: M(it, Ct),
+            className: M(at, Ct),
             children: [
               (0, G.jsx)(`input`, {
                 type: `radio`,
@@ -1716,7 +1716,7 @@ function $(e, t) {
     return {
       poll_id: t,
       options: [],
-      localized_poll_description: I([], 32, null),
+      localized_poll_description: T([], 32, null),
       poll_end_days_since_start: er * Q,
       poll_end_time: void 0,
       results_visibility_settings: b.k_EPollResult_Visible_On_Demand,
@@ -1725,7 +1725,7 @@ function $(e, t) {
   }
   return t
     ? { ...t, localized_poll_description: [...t.localized_poll_description] }
-    : (w(
+    : (j(
         !1,
         `HelperCreateOrCloneUserPollModel Expect Create or previous model`,
       ),
@@ -1755,11 +1755,11 @@ function nr(e) {
         children: (0, G.jsx)(O, {
           type: `text`,
           label: D(`#UserPolls_Option_Title`),
-          value: T.Get(a.localized_option, s),
+          value: w.Get(a.localized_option, s),
           onChange: (e) => {
             let t = { ...a };
             ((t.localized_option = [...t.localized_option]),
-              (t.localized_option = T.Set(
+              (t.localized_option = w.Set(
                 t.localized_option,
                 s,
                 e.currentTarget.value,
@@ -1780,11 +1780,11 @@ function rr(e, t) {
       t = 0;
     do t = Math.floor(1e4 + Math.random() * 9e4);
     while (e && e.findIndex((e) => e.option_id == t) >= 0);
-    return { option_id: t, localized_option: I([], 32, null) };
+    return { option_id: t, localized_option: T([], 32, null) };
   }
   return t
     ? { ...t }
-    : (w(
+    : (j(
         !1,
         `HelperCreateOrClonePollOptionModel Expect Create or previous model`,
       ),
@@ -1845,12 +1845,12 @@ function sr(e) {
               (0, G.jsx)(B, {
                 onClick: () => {},
                 tooltip: Yn(o.results_visibility_settings),
-                children: (0, G.jsx)(st, {}),
+                children: (0, G.jsx)(ct, {}),
               }),
               (0, G.jsx)(B, {
                 onClick: () => {},
                 tooltip: Z(o.voter_eligibility),
-                children: (0, G.jsx)(We, {}),
+                children: (0, G.jsx)(Ge, {}),
               }),
             ],
           }),
@@ -1994,7 +1994,7 @@ function lr(e) {
 }
 function ur(e) {
   let { optionID: n, focusView: r } = e,
-    [i, a] = Ze(),
+    [i, a] = Qe(),
     o = t(() => {
       let { optionIndex: e, pollIndex: t } = ir(n);
       return g.GetEditModel().GetEventModel().jsondata.user_polls[t].options[e];
@@ -2103,7 +2103,7 @@ var dr = W.memo(function (e) {
               }),
             n.nodes.meetsteamsessiongroup && (0, G.jsx)(gr, { schema: n }),
             n.nodes.meetsteamscheduleview && (0, G.jsx)(_r, { schema: n }),
-            n.nodes.userpolls && dt.is_support && (0, G.jsx)(pr, { schema: n }),
+            n.nodes.userpolls && Ie.is_support && (0, G.jsx)(pr, { schema: n }),
           ],
         }),
         (0, G.jsx)(Nn, { className: e.className, schema: n }),
@@ -2145,7 +2145,7 @@ function pr(e) {
         tooltip: D(`#UserPolls_Toolbar_ttip`),
         onClick: o,
         toggled: a,
-        children: (0, G.jsx)(Qe, {}),
+        children: (0, G.jsx)($e, {}),
       }),
     ],
   });
@@ -2181,14 +2181,14 @@ function mr(e) {
           tooltip: D(`#EventEditor_InsertImage_Title`),
           onClick: u,
           toggled: p == `image`,
-          children: (0, G.jsx)(ut, {}),
+          children: (0, G.jsx)(dt, {}),
         }),
       o &&
         (0, G.jsx)(B, {
           tooltip: D(`#EventEditor_EditVideo_Title`),
           onClick: d,
           toggled: p == `video`,
-          children: (0, G.jsx)(Re, {}),
+          children: (0, G.jsx)(ze, {}),
         }),
       s && (0, G.jsx)(hr, { schema: t }),
       (a || o || s) && (0, G.jsx)(V, {}),
@@ -2330,12 +2330,12 @@ function br(e, t, n) {
     return e.tr.replaceWith(i, a, s);
   });
 }
-var xr = i(function (e) {
+var xr = r(function (e) {
   let { editModel: t } = e,
     n = t.GetEventModel().loadedAllLanguages,
     r = t.GetCurEditLanguage();
   return n
-    ? (0, G.jsx)(Le, {
+    ? (0, G.jsx)(Re, {
         children: (0, G.jsx)(Cr, { ...e, eCurrentEditLanguage: r }),
       })
     : null;
@@ -2344,7 +2344,7 @@ function Sr(e, t, n, r) {
   let i = t.GetDescription(n);
   return (
     (i = i?.replace(
-      ft.GetUnvalidatedEmoticonReplaceRegex(),
+      pt.GetUnvalidatedEmoticonReplaceRegex(),
       `[emoticon]$1[/emoticon]`,
     )),
     new Tt(e, i, (e) => t.SetDescription(n, e), {

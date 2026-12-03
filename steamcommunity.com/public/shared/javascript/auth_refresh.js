@@ -3,48 +3,17 @@ document.addEventListener( "DOMContentLoaded", InitRefresh );
 
 function InitRefresh()
 {
-	if ( typeof window.g_wapit === 'string' || typeof window.g_wapitExpiry === 'number' )
+	if ( typeof window.g_wapitExpiry === 'number' )
 	{
-		try
-		{
-			var expiry;
-
-			if ( typeof window.g_wapit === 'string' )
-			{
-				var body = JSON.parse( atob( window.g_wapit.split( '.' )[1] ) );
-				if ( typeof body.exp === 'number' )
-				{
-					expiry = body.exp;
-				}
-			}
-			else
-			{
-				expiry = window.g_wapitExpiry;
-			}
-
-						var offset = Math.floor( Math.random() * 600 ) + 1800;
-			var timeout = ( expiry - offset ) * 1000 - Date.now();
-						window.setTimeout( AutoRefresh, timeout );
-		}
-		catch ( err ) {}
+				var offset = Math.floor( Math.random() * 600 ) + 1800;
+		var timeout = ( window.g_wapitExpiry - offset ) * 1000 - Date.now();
+				window.setTimeout( Refresh, timeout );
 	}
 }
 
-function AutoRefresh()
-{
-		if ( window.g_wapitRefreshEnabled )
-		Refresh();
-}
-
-function Refresh( onRefreshed )
+function Refresh()
 {
 	
-		function Finish( strToken )
-	{
-		if ( typeof onRefreshed === 'function' )
-			onRefreshed( strToken );
-	}
-
 	$J.ajax( {
 		type: 'POST',
 		url: 'https://login.steampowered.com/jwt/ajaxrefresh',
@@ -55,39 +24,20 @@ function Refresh( onRefreshed )
 	{
 		
 		if ( !response.success )
-		{
-			Finish( '' );
 			return;
-		}
 
 		$J.ajax( {
 			type: 'POST',
 			url: response.login_url,
-			data: Object.assign( response, { prior: window.g_wapit } ),
+			data: response,
 		} ).done( function( response )
 		{
 			
-			if ( response.result === 1 && response.token )
+			if ( response.result === 1 && typeof response.rtExpiry === 'number' )
 			{
-				window.g_wapit = response.token;
 				window.g_wapitExpiry = response.rtExpiry;
 				InitRefresh();
-
-				Finish( response.token );
 			}
-			else
-			{
-				Finish( '' );
-			}
-		} ).fail( function()
-		{
-			Finish( '' );
 		} );
-	} ).fail( function()
-	{
-		Finish( '' );
 	} );
 }
-
-window.g_wapitRefresh = Refresh;
-window.g_wapitRefreshEnabled = true;

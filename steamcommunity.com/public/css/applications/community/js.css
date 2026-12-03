@@ -9798,6 +9798,7 @@ body.in_global_drag .title-area {
 }
 .Throbber_Blur {
   filter: blur(12px);
+  will-change: filter;
   position: absolute;
   transform: scale(1.25);
 }

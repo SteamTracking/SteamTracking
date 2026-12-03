@@ -523,8 +523,25 @@ span.motd {
 		.landingRightCol .panel .labelExplanation {
 			padding-left: 25px;
 			padding-bottom: 10px;
-			font-size: 10px;
+			font-size: 12px;
 		}
+		.landingRightCol .panel.visibility_settings .setting_group {
+			border: 1px solid rgba(255,255,255,0.2);
+			padding: 2px 6px;
+			border-radius: 5px;
+			margin-bottom: 5px;
+		}
+		
+		.landingRightCol .panel.visibility_settings .setting_group:has(input:checked)  {
+			border: 1px solid #a4d007;
+		}
+		.landingRightCol .panel.visibility_settings .setting_group label {
+			color: white;
+		}
+		.landingRightCol .panel.visibility_settings .setting_group:has(:disabled) label {
+			color: #9e9e9e;
+			cursor: not-allowed;
+			}
 		.landingRightCol .releasedate {
 			padding-bottom: 5px;
 		}

@@ -7,27 +7,27 @@ import { i as a } from "./chunk~cf3721cc1c.js";
 import "./chunk~8681f5c764.js";
 import { t as o } from "./chunk~eefd71512b.js";
 import {
-  Jn as s,
-  L as c,
-  Mr as l,
-  Nu as u,
-  Xu as d,
-  ex as f,
-  i as p,
-  ol as m,
-  qb as h,
+  Lu as s,
+  Nr as c,
+  R as l,
+  Xb as u,
+  Yn as d,
+  bn as f,
+  ed as p,
+  i as m,
+  ox as h,
   rx as g,
   t as _,
-  yn as v,
+  ul as v,
 } from "./main.js";
 var y = e(i()),
   b = e(t()),
   x = r(),
   S = (e) => {
     let { bShowOnlyInitialEvent: t } = e,
-      n = f(),
-      r = c();
-    return (0, x.jsx)(m, {
+      n = g(),
+      r = l();
+    return (0, x.jsx)(v, {
       children: (0, x.jsx)(C, {
         ...e,
         bShowOnlyInitialEvent: t || n,
@@ -42,12 +42,12 @@ var y = e(i()),
     componentDidMount() {
       this.state.eventModel || this.setState({ bLoading: !0 }, this.LoadEvent);
       let e = this.GetBodyElement();
-      e && this.props.bPrimaryPageFeature && e.classList.add(s);
+      e && this.props.bPrimaryPageFeature && e.classList.add(d);
     }
     componentWillUnmount() {
       this.m_cancelSignal.cancel(`EventInfiniteScrollModal unmounting`);
       let e = this.GetBodyElement();
-      e && this.props.bPrimaryPageFeature && e.classList.remove(s);
+      e && this.props.bPrimaryPageFeature && e.classList.remove(d);
     }
     GetBodyElement() {
       return this.m_refParent.current
@@ -81,7 +81,7 @@ var y = e(i()),
               this.setState({ bLoading: !1 }));
         })
         .catch((e) => {
-          let t = d(e);
+          let t = p(e);
           (console.error(`EventInfiniteScrollModal failed ` + t.strErrorMsg, t),
             this.setState({ bLoading: !1 }));
         });
@@ -95,7 +95,7 @@ var y = e(i()),
       let { bShowOnlyInitialEvent: e } = this.props,
         { bLoading: t, eventModel: n } = this.state;
       if (t)
-        return (0, x.jsx)(v, {
+        return (0, x.jsx)(f, {
           active: !0,
           children: (0, x.jsx)(`div`, {
             className: _,
@@ -106,43 +106,43 @@ var y = e(i()),
       let {
           closeModal: r,
           appid: i,
-          clanSteamID: s,
-          className: c,
+          clanSteamID: l,
+          className: u,
           partnerEventStore: d,
-          showAppHeader: f,
-          bPrimaryPageFeature: m,
-          additionalParams: h,
+          showAppHeader: p,
+          bPrimaryPageFeature: g,
+          additionalParams: v,
           eventClassName: y,
         } = this.props,
         b;
-      g.IN_CLIENT &&
+      h.IN_CLIENT &&
         n?.appid &&
-        (u.Get().HintLoad(),
-        u.Get().BOwnsApp(n.appid) &&
-          (b = (e) => l(e, `steam://nav/games/details/` + n.appid)));
-      let S = (0, x.jsx)(p, {
+        (s.Get().HintLoad(),
+        s.Get().BOwnsApp(n.appid) &&
+          (b = (e) => c(e, `steam://nav/games/details/` + n.appid)));
+      let S = (0, x.jsx)(m, {
         children: (t) =>
           (0, x.jsx)(a, {
             initialEvent: n,
             appid: i,
-            clanSteamID: s,
+            clanSteamID: l,
             partnerEventStore: d,
             emoticonStore: t,
-            closeModal: m ? void 0 : r,
-            showAppHeader: f,
+            closeModal: g ? void 0 : r,
+            showAppHeader: p,
             bShowOnlyInitialEvent: e,
-            additionalParams: h,
+            additionalParams: v,
             eventClassName: y,
             onAppIconClick: b,
           }),
       });
-      return m
+      return g
         ? S
-        : (0, x.jsx)(v, {
+        : (0, x.jsx)(f, {
             active: !0,
-            children: (0, x.jsx)(`div`, { className: c, children: S }),
+            children: (0, x.jsx)(`div`, { className: u, children: S }),
           });
     }
   };
-C = h([n], C);
+C = u([n], C);
 export { S as t };

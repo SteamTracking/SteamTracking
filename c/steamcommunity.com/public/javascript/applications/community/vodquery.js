@@ -249,7 +249,6 @@ import {
   _,
   _,
   _,
-  _,
 } from "./main.js";
 var _ = _(_(), 1),
   _ = _(_(), 1);
@@ -265,35 +264,6 @@ function _() {
 }
 function _(_) {
   return !!_;
-}
-function _(_) {
-  return _
-    ? _ === `game` ||
-        _ === `dlc` ||
-        _ === `software` ||
-        _ === `music` ||
-        _ === `application` ||
-        _ === `demo` ||
-        _ === `hardware` ||
-        _ === `mod` ||
-        _ == `video` ||
-        _ === `beta` ||
-        _ === `advertising`
-    : !1;
-}
-function _(_) {
-  return _ == null
-    ? !1
-    : _ == 0 ||
-        _ == 4 ||
-        _ == 6 ||
-        _ == 11 ||
-        _ == 1 ||
-        _ == 10 ||
-        _ == 2 ||
-        _ == 7 ||
-        _ == 12 ||
-        _ == 14;
 }
 function _(_, _) {
   return _.filter((_) => !_.includes(_));
@@ -553,6 +523,35 @@ function _({ queries: _, ..._ }, _) {
 }
 function _(_, _) {
   return _(_, _, _);
+}
+function _(_) {
+  return _
+    ? _ === `game` ||
+        _ === `dlc` ||
+        _ === `software` ||
+        _ === `music` ||
+        _ === `application` ||
+        _ === `demo` ||
+        _ === `hardware` ||
+        _ === `mod` ||
+        _ == `video` ||
+        _ === `beta` ||
+        _ === `advertising`
+    : !1;
+}
+function _(_) {
+  return _ == null
+    ? !1
+    : _ == 0 ||
+        _ == 4 ||
+        _ == 6 ||
+        _ == 11 ||
+        _ == 1 ||
+        _ == 10 ||
+        _ == 2 ||
+        _ == 7 ||
+        _ == 12 ||
+        _ == 14;
 }
 var _ = class _ extends _.Message {
     static ImplementsStaticInterface() {}
@@ -5749,7 +5748,7 @@ var _ = class _ extends _.Message {
     return _.SendMsg(`Store.GetRecommendedTagsForUser#1`, _(_, _, _), _, {
       bConstMethod: !0,
       ePrivilege: 1,
-      rgBrowserAPISites: [`store`],
+      rgBrowserAPISites: [`store`, `checkout`],
     });
   }
   _.GetRecommendedTagsForUser = _;
@@ -19607,7 +19606,12 @@ var _ = (function (_) {
   _ =
     `sale_tag_filter.store_filter.smart_section_type.smart_section_tag.smart_section_category.smart_section_max_apps.smart_section_event_tags.smart_section_deck_compatibility.smart_section_data_source.smart_section_personalized_carousel_sort.smart_section_personalized_carousel_min_items.smart_section_personalized_carousel_randomize.smart_section_filter_by_deck_compatibility.smart_section_creator_listid.smart_section_min_discount_percent.smart_section_include_packages.smart_section_include_bundles.smart_section_include_dlc.smart_section_discount_reason.random_from_entire_set.prioritize_discounts.store_item_filter_require_discount.store_item_filter_require_coming_soon.store_item_filter_require_released.store_item_filter_require_free.store_item_filter_require_demo.store_item_filter_require_playtest`.split(
       `.`,
-    );
+    ),
+  _ = {
+    enable_search: !0,
+    tabs: [`all_released`, `popularpurchased`, `all_upcoming`, `discounted`],
+    prefer_assets_without_overrides: !1,
+  };
 function _(_) {
   return _ && !!_.show_as_carousel && !_.enable_faceted_browsing;
 }
@@ -20486,6 +20490,9 @@ var _ = [
     BHasSaleEnabled() {
       return !!this.jsondata.bSaleEnabled;
     }
+    BIsCreatorHomeSaleLanding() {
+      return !!this.jsondata.creator_home_sale_landing;
+    }
     BHasSaleVanity() {
       return !!this.jsondata.bSaleEnabled && !!this.jsondata.sale_vanity_id;
     }
@@ -20503,6 +20510,10 @@ var _ = [
     }
     GetSaleURL(_) {
       if (!this.jsondata.bSaleEnabled) return null;
+      if (this.jsondata.creator_home_sale_landing)
+        return (
+          _ ?? `${_.STORE_BASE_URL}curator/${this.clanSteamID.GetAccountID()}/`
+        );
       if (this.jsondata.sale_update_landing_page_vanity_id)
         return (
           _.STORE_BASE_URL +
@@ -20865,14 +20876,7 @@ var _ = [
         section_type: `sale_item_browser`,
         unique_id: _,
         item_browse_section_data: {
-          enable_search: !0,
-          tabs: [
-            `all_released`,
-            `popularpurchased`,
-            `all_upcoming`,
-            `discounted`,
-          ],
-          prefer_assets_without_overrides: !1,
+          ..._,
         },
         prefer_assets_without_overrides: !1,
         enable_faceted_browsing: _,
@@ -21007,6 +21011,7 @@ var _ = _({
     TabButton: () => _,
     TabButtonsCtn: () => _,
     TabContentsContainer: () => _,
+    TallHalfColumn: () => _,
     Visible: () => _,
     default: () => _,
     "duration-app-launch": () => _,
@@ -21041,6 +21046,7 @@ var _ = _({
   _ = `zct4M8EzfNo-`,
   _ = `FolDBzXMW2I-`,
   _ = `E6LHQcm-39c-`,
+  _ = `NubQWsrpIbw-`,
   _ = `_0pSO3K-0Hs4-`,
   _ = `_9D3431c8-XE-`,
   _ = `G-t-vlNhbRM-`,
@@ -21104,6 +21110,7 @@ var _ = _({
     AppSummaryWidgetCtn: _,
     CarouselSalePageCapsule: _,
     CarouselSalePageCapsuleTall: _,
+    TallHalfColumn: _,
     SaleBroadcastCtn: _,
     SaleOuterTopMargin: _,
     SaleOuterContainer: _,
@@ -21653,8 +21660,7 @@ function _(_) {
         ? ((_ = _(`#Sale_SectionLink_BrowseAll`)),
           (_ = _(_, `SaleSectionLabelLinkButton`)))
         : _(_) === `deck_topplayed` &&
-          ((_ = _(`#EventBrowse_MoreEventsBtn`)),
-          (_ = _(_, `SaleSectionLabelLinkButton`))),
+          ((_ = _(`#EventBrowse_MoreEventsBtn`)), (_ = !0)),
     {
       strLinkButtonLabel: _,
       strLinkButtonClasses: _,
@@ -22782,6 +22788,7 @@ function _(_) {
       placeholderWidth: _,
       placeholderHeight: _,
       holdGamepadFocus: _ = !1,
+      releaseGamepadFocusWhenEmpty: _ = !1,
       onRender: _,
       style: _,
       mode: _ = `JustLoad`,
@@ -22848,10 +22855,17 @@ function _(_) {
         style: {
           height: `100%`,
         },
+        fnCanTakeFocus: _ && _.bRenderChildren ? _ : void 0,
         children: _,
       })),
     _
   );
+}
+function _(_) {
+  return _.m_rgChildren.some((_) => {
+    let _ = _.GetFocusable();
+    return _ === `self` || (_ === `children` && _(_));
+  });
 }
 var _ = {
     eLocation: 0,
@@ -25596,6 +25610,7 @@ var _ = `Es-UANTRhdg-`,
   _ = `cSFkUHyVW24-`,
   _ = `yT92BfNEvpw-`,
   _ = `gxh8RxFKhr8-`,
+  _ = `xKMeNFV4-6I-`,
   _ = `AZSEWyNPfhc-`,
   _ = `gZNFN-cKUHw-`,
   _ = `AmB85SkEC3Q-`,
@@ -25678,7 +25693,7 @@ function _(_) {
         ],
       }),
       (0, _.jsxs)(`div`, {
-        className: _(_, _ && `-NAWu4CYrl8-`),
+        className: _,
         children: [
           _ &&
             _ &&
@@ -25690,6 +25705,22 @@ function _(_) {
                 src: _,
                 alt: ``,
               }),
+            }),
+          _ &&
+            _ &&
+            (0, _.jsxs)(`div`, {
+              className: `_6jMisrq5Zfo-`,
+              children: [
+                (0, _.jsx)(`div`, {
+                  className: `XBv92QzB8Xc-`,
+                  children: _(_),
+                }),
+                _.strCreatorSubtitle &&
+                  (0, _.jsx)(`div`, {
+                    className: `_6iUHDist0Jc-`,
+                    children: _.strCreatorSubtitle,
+                  }),
+              ],
             }),
           !_ &&
             (0, _.jsxs)(`div`, {
@@ -25718,7 +25749,6 @@ function _(_) {
               ],
             }),
           _ &&
-            !_ &&
             !_ &&
             !_ &&
             (0, _.jsx)(_, {
@@ -25764,7 +25794,6 @@ function _(_) {
         ],
       }),
       _ &&
-        !_ &&
         !_ &&
         (0, _.jsx)(`div`, {
           className: _(`T1fHkhyvNkM-`, _ && `SAqjQ-F71kA-`),
@@ -25834,6 +25863,18 @@ function _(_) {
         loading: `lazy`,
       })
     : (0, _.jsx)(`div`, {});
+}
+function _(_) {
+  let _ = _.logged_in ? `Recommended_` : ``,
+    _ = _.strSaleURL
+      ? (0, _.jsx)(_, {
+          url: _.strSaleURL,
+          className: _,
+          bFocusable: !1,
+          children: _.strName,
+        })
+      : _.strName;
+  return _(`#Sale_CrossPromoCreator_Heading_${_}${_.eCreatorRole}`, _);
 }
 function _(_) {
   return _(

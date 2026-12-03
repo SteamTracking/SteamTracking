@@ -12,38 +12,38 @@ import {
   rt as s,
 } from "./chunk~01cfc309bf.js";
 import {
-  Ax as c,
-  Jb as l,
-  K as u,
-  Ml as d,
-  Mx as ee,
-  Qb as te,
-  Vx as ne,
-  Yx as f,
-  Zy as p,
-  _S as m,
-  ct as h,
-  cx as g,
-  dS as _,
-  eS as v,
+  Fx as c,
+  Il as l,
+  J as u,
+  Mx as d,
+  Nx as f,
+  Qx as p,
+  Qy as m,
+  Wx as ee,
+  Xb as h,
+  Zb as te,
+  _S as g,
+  bS as _,
+  dt as ne,
+  dx as v,
   fS as y,
   gS as b,
   hS as x,
-  kx as S,
-  lS as C,
-  lt as re,
-  mS as w,
-  pS as T,
-  q as ie,
-  qb as E,
-  tt as ae,
-  ut as oe,
-  vS as D,
-  vx as O,
-  xS as se,
+  lt as S,
+  mS as C,
+  nt as re,
+  q as w,
+  rS as T,
+  tx as ie,
+  ut as ae,
+  vS as E,
+  wS as oe,
+  xS as D,
+  xx as O,
+  yS as k,
 } from "./main.js";
-var k = e(n(), 1),
-  ce = new (class {
+var A = e(n(), 1),
+  se = new (class {
     m_transport = null;
     m_registry = null;
     SetDefaultTransport(e) {
@@ -67,17 +67,17 @@ var k = e(n(), 1),
       return this.m_registry;
     }
   })();
-function A() {
-  return ce;
+function j() {
+  return se;
 }
-var le = e(s()),
-  j = e(a()),
-  M = class e extends k.Message {
+var ce = e(s()),
+  M = e(a()),
+  N = class e extends A.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.language || _(e.M()),
-        k.Message.initialize(this, t, 0, -1, void 0, null));
+        e.prototype.language || C(e.M()),
+        A.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -86,54 +86,54 @@ var le = e(s()),
         (e.sm_m ||= {
           proto: e,
           fields: {
-            language: { n: 1, br: w.readString, bw: D.writeString },
-            type: { n: 2, br: w.readString, bw: D.writeString },
+            language: { n: 1, br: g.readString, bw: D.writeString },
+            type: { n: 2, br: g.readString, bw: D.writeString },
           },
         }),
         e.sm_m
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= x(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= E(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return m(e.M(), t, n);
+      return _(e.M(), t, n);
     }
     static fromObject(t) {
-      return T(e.M(), t);
+      return b(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new k.BinaryReader(t),
+      let n = new A.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return y(e.MBF(), t, n);
+      return x(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new k.BinaryWriter();
+      var t = new A.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      b(e.M(), t, n);
+      k(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new k.BinaryWriter();
+      var t = new A.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CSteamEngine_UpdateTextFilterDictionary_Notification`;
     }
   },
-  N = class e extends k.Message {
+  P = class e extends A.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.language || _(e.M()),
-        k.Message.initialize(this, t, 0, -1, void 0, null));
+        e.prototype.language || C(e.M()),
+        A.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -142,54 +142,54 @@ var le = e(s()),
         (e.sm_m ||= {
           proto: e,
           fields: {
-            language: { n: 1, br: w.readString, bw: D.writeString },
-            type: { n: 2, br: w.readString, bw: D.writeString },
+            language: { n: 1, br: g.readString, bw: D.writeString },
+            type: { n: 2, br: g.readString, bw: D.writeString },
           },
         }),
         e.sm_m
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= x(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= E(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return m(e.M(), t, n);
+      return _(e.M(), t, n);
     }
     static fromObject(t) {
-      return T(e.M(), t);
+      return b(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new k.BinaryReader(t),
+      let n = new A.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return y(e.MBF(), t, n);
+      return x(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new k.BinaryWriter();
+      var t = new A.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      b(e.M(), t, n);
+      k(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new k.BinaryWriter();
+      var t = new A.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CSteamEngine_GetTextFilterDictionary_Request`;
     }
   },
-  P = class e extends k.Message {
+  F = class e extends A.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.dictionary || _(e.M()),
-        k.Message.initialize(this, t, 0, -1, void 0, null));
+        e.prototype.dictionary || C(e.M()),
+        A.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -197,52 +197,52 @@ var le = e(s()),
       return (
         (e.sm_m ||= {
           proto: e,
-          fields: { dictionary: { n: 1, br: w.readString, bw: D.writeString } },
+          fields: { dictionary: { n: 1, br: g.readString, bw: D.writeString } },
         }),
         e.sm_m
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= x(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= E(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return m(e.M(), t, n);
+      return _(e.M(), t, n);
     }
     static fromObject(t) {
-      return T(e.M(), t);
+      return b(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new k.BinaryReader(t),
+      let n = new A.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return y(e.MBF(), t, n);
+      return x(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new k.BinaryWriter();
+      var t = new A.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      b(e.M(), t, n);
+      k(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new k.BinaryWriter();
+      var t = new A.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CSteamEngine_GetTextFilterDictionary_Response`;
     }
   },
-  F = class e extends k.Message {
+  I = class e extends A.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.language || _(e.M()),
-        k.Message.initialize(this, t, 0, -1, void 0, null));
+        e.prototype.language || C(e.M()),
+        A.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -251,54 +251,54 @@ var le = e(s()),
         (e.sm_m ||= {
           proto: e,
           fields: {
-            language: { n: 1, br: w.readString, bw: D.writeString },
-            type: { n: 2, br: w.readString, bw: D.writeString },
+            language: { n: 1, br: g.readString, bw: D.writeString },
+            type: { n: 2, br: g.readString, bw: D.writeString },
           },
         }),
         e.sm_m
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= x(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= E(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return m(e.M(), t, n);
+      return _(e.M(), t, n);
     }
     static fromObject(t) {
-      return T(e.M(), t);
+      return b(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new k.BinaryReader(t),
+      let n = new A.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return y(e.MBF(), t, n);
+      return x(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new k.BinaryWriter();
+      var t = new A.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      b(e.M(), t, n);
+      k(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new k.BinaryWriter();
+      var t = new A.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CSteamEngine_TextFilterDictionaryChanged_Notification`;
     }
   },
-  I = class e extends k.Message {
+  L = class e extends A.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.pid || _(e.M()),
-        k.Message.initialize(this, t, 0, -1, void 0, null));
+        e.prototype.pid || C(e.M()),
+        A.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -306,52 +306,52 @@ var le = e(s()),
       return (
         (e.sm_m ||= {
           proto: e,
-          fields: { pid: { n: 1, br: w.readUint32, bw: D.writeUint32 } },
+          fields: { pid: { n: 1, br: g.readUint32, bw: D.writeUint32 } },
         }),
         e.sm_m
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= x(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= E(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return m(e.M(), t, n);
+      return _(e.M(), t, n);
     }
     static fromObject(t) {
-      return T(e.M(), t);
+      return b(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new k.BinaryReader(t),
+      let n = new A.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return y(e.MBF(), t, n);
+      return x(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new k.BinaryWriter();
+      var t = new A.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      b(e.M(), t, n);
+      k(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new k.BinaryWriter();
+      var t = new A.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CSteamEngine_GetGameIDForPID_Request`;
     }
   },
-  L = class e extends k.Message {
+  R = class e extends A.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.gameid || _(e.M()),
-        k.Message.initialize(this, t, 0, -1, void 0, null));
+        e.prototype.gameid || C(e.M()),
+        A.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -360,53 +360,53 @@ var le = e(s()),
         (e.sm_m ||= {
           proto: e,
           fields: {
-            gameid: { n: 1, br: w.readUint64String, bw: D.writeUint64String },
+            gameid: { n: 1, br: g.readUint64String, bw: D.writeUint64String },
           },
         }),
         e.sm_m
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= x(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= E(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return m(e.M(), t, n);
+      return _(e.M(), t, n);
     }
     static fromObject(t) {
-      return T(e.M(), t);
+      return b(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new k.BinaryReader(t),
+      let n = new A.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return y(e.MBF(), t, n);
+      return x(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new k.BinaryWriter();
+      var t = new A.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      b(e.M(), t, n);
+      k(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new k.BinaryWriter();
+      var t = new A.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CSteamEngine_GetGameIDForPID_Response`;
     }
   },
-  R = class e extends k.Message {
+  z = class e extends A.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.gameid || _(e.M()),
-        k.Message.initialize(this, t, 0, -1, void 0, null));
+        e.prototype.gameid || C(e.M()),
+        A.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -415,54 +415,54 @@ var le = e(s()),
         (e.sm_m ||= {
           proto: e,
           fields: {
-            gameid: { n: 1, br: w.readUint64String, bw: D.writeUint64String },
-            should_handle: { n: 2, br: w.readBool, bw: D.writeBool },
+            gameid: { n: 1, br: g.readUint64String, bw: D.writeUint64String },
+            should_handle: { n: 2, br: g.readBool, bw: D.writeBool },
           },
         }),
         e.sm_m
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= x(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= E(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return m(e.M(), t, n);
+      return _(e.M(), t, n);
     }
     static fromObject(t) {
-      return T(e.M(), t);
+      return b(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new k.BinaryReader(t),
+      let n = new A.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return y(e.MBF(), t, n);
+      return x(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new k.BinaryWriter();
+      var t = new A.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      b(e.M(), t, n);
+      k(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new k.BinaryWriter();
+      var t = new A.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CSteamEngine_SetOverlayEscapeKeyHandling_Notification`;
     }
   },
-  z = class e extends k.Message {
+  B = class e extends A.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.search_term || _(e.M()),
-        k.Message.initialize(this, t, 0, -1, void 0, null));
+        e.prototype.search_term || C(e.M()),
+        A.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -471,54 +471,54 @@ var le = e(s()),
         (e.sm_m ||= {
           proto: e,
           fields: {
-            search_term: { n: 1, br: w.readString, bw: D.writeString },
-            max_results: { n: 2, br: w.readUint32, bw: D.writeUint32 },
+            search_term: { n: 1, br: g.readString, bw: D.writeString },
+            max_results: { n: 2, br: g.readUint32, bw: D.writeUint32 },
           },
         }),
         e.sm_m
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= x(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= E(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return m(e.M(), t, n);
+      return _(e.M(), t, n);
     }
     static fromObject(t) {
-      return T(e.M(), t);
+      return b(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new k.BinaryReader(t),
+      let n = new A.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return y(e.MBF(), t, n);
+      return x(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new k.BinaryWriter();
+      var t = new A.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      b(e.M(), t, n);
+      k(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new k.BinaryWriter();
+      var t = new A.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CSteamEngine_SearchAppDataCacheByStoreKeywords_Request`;
     }
   },
-  B = class e extends k.Message {
+  V = class e extends A.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.appids || _(e.M()),
-        k.Message.initialize(this, t, 0, -1, [1], null));
+        e.prototype.appids || C(e.M()),
+        A.Message.initialize(this, t, 0, -1, [1], null));
     }
     static sm_m;
     static sm_mbf;
@@ -531,8 +531,8 @@ var le = e(s()),
               n: 1,
               r: !0,
               q: !0,
-              br: w.readUint32,
-              pbr: w.readPackedUint32,
+              br: g.readUint32,
+              pbr: g.readPackedUint32,
               bw: D.writeRepeatedUint32,
             },
           },
@@ -541,56 +541,56 @@ var le = e(s()),
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= x(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= E(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return m(e.M(), t, n);
+      return _(e.M(), t, n);
     }
     static fromObject(t) {
-      return T(e.M(), t);
+      return b(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new k.BinaryReader(t),
+      let n = new A.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return y(e.MBF(), t, n);
+      return x(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new k.BinaryWriter();
+      var t = new A.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      b(e.M(), t, n);
+      k(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new k.BinaryWriter();
+      var t = new A.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CSteamEngine_SearchAppDataCacheByStoreKeywords_Response`;
     }
   },
-  V;
+  H;
 (function (e) {
   e.UpdateTextFilterDictionaryHandler = {
     name: `SteamEngine.UpdateTextFilterDictionary#1`,
-    request: M,
+    request: N,
   };
   function t(e, t) {
     return (
-      (t ||= A().GetDefaultHandlerRegistry()),
+      (t ||= j().GetDefaultHandlerRegistry()),
       t == null
         ? (console.error(
             `Transport Error: no default registry is available for request`,
           ),
           null)
         : t.RegisterServiceNotificationHandler(
-            V.UpdateTextFilterDictionaryHandler,
+            H.UpdateTextFilterDictionaryHandler,
             e,
           )
     );
@@ -598,7 +598,7 @@ var le = e(s()),
   e.RegisterForUpdateTextFilterDictionary = t;
   function n(e, t) {
     return (
-      (t ||= A().GetDefaultTransport()),
+      (t ||= j().GetDefaultTransport()),
       t == null
         ? (console.error(
             `Transport Error: no transport is available for request`,
@@ -606,7 +606,7 @@ var le = e(s()),
           !1)
         : t.SendNotification(
             `SteamEngine.UpdateTextFilterDictionary#1`,
-            c(M, e),
+            f(N, e),
             { ePrivilege: 1, eClientExecutionSite: 2 },
           )
     );
@@ -614,7 +614,7 @@ var le = e(s()),
   e.UpdateTextFilterDictionary = n;
   function r(e, t) {
     return (
-      (t ||= A().GetDefaultTransport()),
+      (t ||= j().GetDefaultTransport()),
       t == null
         ? (console.error(
             `Transport Error: no transport is available for request`,
@@ -622,7 +622,7 @@ var le = e(s()),
           !1)
         : t.SendNotification(
             `SteamEngine.UpdateTextFilterDictionary#1`,
-            c(M, e),
+            f(N, e),
             { ePrivilege: 1, eClientExecutionSite: 2 },
           )
     );
@@ -630,12 +630,12 @@ var le = e(s()),
   ((e.SendMsgUpdateTextFilterDictionary = r),
     (e.GetTextFilterDictionaryHandler = {
       name: `SteamEngine.GetTextFilterDictionary#1`,
-      request: N,
-      response: P,
+      request: P,
+      response: F,
     }));
   function i(e, t) {
     return (
-      (t ||= A().GetDefaultTransport()),
+      (t ||= j().GetDefaultTransport()),
       t == null
         ? new Promise((e, t) => {
             (console.error(
@@ -643,7 +643,7 @@ var le = e(s()),
             ),
               t(`Transport Error: no transport is available for request`));
           })
-        : t.SendMsg(`SteamEngine.GetTextFilterDictionary#1`, c(N, e), P, {
+        : t.SendMsg(`SteamEngine.GetTextFilterDictionary#1`, f(P, e), F, {
             ePrivilege: 1,
             eClientExecutionSite: 2,
           })
@@ -652,7 +652,7 @@ var le = e(s()),
   e.GetTextFilterDictionary = i;
   function a(e, t) {
     return (
-      (t ||= A().GetDefaultTransport()),
+      (t ||= j().GetDefaultTransport()),
       t == null
         ? new Promise((e, t) => {
             (console.error(
@@ -660,7 +660,7 @@ var le = e(s()),
             ),
               t(`Transport Error: no transport is available for request`));
           })
-        : t.SendMsg(`SteamEngine.GetTextFilterDictionary#1`, c(N, e), P, {
+        : t.SendMsg(`SteamEngine.GetTextFilterDictionary#1`, f(P, e), F, {
             ePrivilege: 1,
             eClientExecutionSite: 2,
           })
@@ -669,18 +669,18 @@ var le = e(s()),
   ((e.SendMsgGetTextFilterDictionary = a),
     (e.NotifyTextFilterDictionaryChangedHandler = {
       name: `SteamEngine.NotifyTextFilterDictionaryChanged#1`,
-      request: F,
+      request: I,
     }));
   function o(e, t) {
     return (
-      (t ||= A().GetDefaultHandlerRegistry()),
+      (t ||= j().GetDefaultHandlerRegistry()),
       t == null
         ? (console.error(
             `Transport Error: no default registry is available for request`,
           ),
           null)
         : t.RegisterServiceNotificationHandler(
-            V.NotifyTextFilterDictionaryChangedHandler,
+            H.NotifyTextFilterDictionaryChangedHandler,
             e,
           )
     );
@@ -688,7 +688,7 @@ var le = e(s()),
   e.RegisterForNotifyTextFilterDictionaryChanged = o;
   function s(e, t) {
     return (
-      (t ||= A().GetDefaultTransport()),
+      (t ||= j().GetDefaultTransport()),
       t == null
         ? (console.error(
             `Transport Error: no transport is available for request`,
@@ -696,15 +696,15 @@ var le = e(s()),
           !1)
         : t.SendNotification(
             `SteamEngine.NotifyTextFilterDictionaryChanged#1`,
-            c(F, e),
+            f(I, e),
             { ePrivilege: 1, eClientExecutionSite: 2 },
           )
     );
   }
   e.NotifyTextFilterDictionaryChanged = s;
-  function l(e, t) {
+  function c(e, t) {
     return (
-      (t ||= A().GetDefaultTransport()),
+      (t ||= j().GetDefaultTransport()),
       t == null
         ? (console.error(
             `Transport Error: no transport is available for request`,
@@ -712,20 +712,37 @@ var le = e(s()),
           !1)
         : t.SendNotification(
             `SteamEngine.NotifyTextFilterDictionaryChanged#1`,
-            c(F, e),
+            f(I, e),
             { ePrivilege: 1, eClientExecutionSite: 2 },
           )
     );
   }
-  ((e.SendMsgNotifyTextFilterDictionaryChanged = l),
+  ((e.SendMsgNotifyTextFilterDictionaryChanged = c),
     (e.GetGameIDForPIDHandler = {
       name: `SteamEngine.GetGameIDForPID#1`,
-      request: I,
-      response: L,
+      request: L,
+      response: R,
     }));
+  function l(e, t) {
+    return (
+      (t ||= j().GetDefaultTransport()),
+      t == null
+        ? new Promise((e, t) => {
+            (console.error(
+              `Transport Error: no transport is available for request`,
+            ),
+              t(`Transport Error: no transport is available for request`));
+          })
+        : t.SendMsg(`SteamEngine.GetGameIDForPID#1`, f(L, e), R, {
+            ePrivilege: 1,
+            eClientExecutionSite: 2,
+          })
+    );
+  }
+  e.GetGameIDForPID = l;
   function u(e, t) {
     return (
-      (t ||= A().GetDefaultTransport()),
+      (t ||= j().GetDefaultTransport()),
       t == null
         ? new Promise((e, t) => {
             (console.error(
@@ -733,108 +750,72 @@ var le = e(s()),
             ),
               t(`Transport Error: no transport is available for request`));
           })
-        : t.SendMsg(`SteamEngine.GetGameIDForPID#1`, c(I, e), L, {
+        : t.SendMsg(`SteamEngine.GetGameIDForPID#1`, f(L, e), R, {
             ePrivilege: 1,
             eClientExecutionSite: 2,
           })
     );
   }
-  e.GetGameIDForPID = u;
-  function d(e, t) {
-    return (
-      (t ||= A().GetDefaultTransport()),
-      t == null
-        ? new Promise((e, t) => {
-            (console.error(
-              `Transport Error: no transport is available for request`,
-            ),
-              t(`Transport Error: no transport is available for request`));
-          })
-        : t.SendMsg(`SteamEngine.GetGameIDForPID#1`, c(I, e), L, {
-            ePrivilege: 1,
-            eClientExecutionSite: 2,
-          })
-    );
-  }
-  ((e.SendMsgGetGameIDForPID = d),
+  ((e.SendMsgGetGameIDForPID = u),
     (e.SetOverlayEscapeKeyHandlingHandler = {
       name: `SteamEngine.SetOverlayEscapeKeyHandling#1`,
-      request: R,
+      request: z,
     }));
-  function ee(e, t) {
+  function d(e, t) {
     return (
-      (t ||= A().GetDefaultHandlerRegistry()),
+      (t ||= j().GetDefaultHandlerRegistry()),
       t == null
         ? (console.error(
             `Transport Error: no default registry is available for request`,
           ),
           null)
         : t.RegisterServiceNotificationHandler(
-            V.SetOverlayEscapeKeyHandlingHandler,
+            H.SetOverlayEscapeKeyHandlingHandler,
             e,
           )
     );
   }
-  e.RegisterForSetOverlayEscapeKeyHandling = ee;
-  function te(e, t) {
-    return (
-      (t ||= A().GetDefaultTransport()),
-      t == null
-        ? (console.error(
-            `Transport Error: no transport is available for request`,
-          ),
-          !1)
-        : t.SendNotification(
-            `SteamEngine.SetOverlayEscapeKeyHandling#1`,
-            c(R, e),
-            { ePrivilege: 1, eClientExecutionSite: 2 },
-          )
-    );
-  }
-  e.SetOverlayEscapeKeyHandling = te;
-  function ne(e, t) {
-    return (
-      (t ||= A().GetDefaultTransport()),
-      t == null
-        ? (console.error(
-            `Transport Error: no transport is available for request`,
-          ),
-          !1)
-        : t.SendNotification(
-            `SteamEngine.SetOverlayEscapeKeyHandling#1`,
-            c(R, e),
-            { ePrivilege: 1, eClientExecutionSite: 2 },
-          )
-    );
-  }
-  ((e.SendMsgSetOverlayEscapeKeyHandling = ne),
-    (e.SearchAppDataCacheByStoreKeywordsHandler = {
-      name: `SteamEngine.SearchAppDataCacheByStoreKeywords#1`,
-      request: z,
-      response: B,
-    }));
-  function f(e, t) {
-    return (
-      (t ||= A().GetDefaultTransport()),
-      t == null
-        ? new Promise((e, t) => {
-            (console.error(
-              `Transport Error: no transport is available for request`,
-            ),
-              t(`Transport Error: no transport is available for request`));
-          })
-        : t.SendMsg(
-            `SteamEngine.SearchAppDataCacheByStoreKeywords#1`,
-            c(z, e),
-            B,
-            { ePrivilege: 1, eClientExecutionSite: 2 },
-          )
-    );
-  }
-  e.SearchAppDataCacheByStoreKeywords = f;
+  e.RegisterForSetOverlayEscapeKeyHandling = d;
   function p(e, t) {
     return (
-      (t ||= A().GetDefaultTransport()),
+      (t ||= j().GetDefaultTransport()),
+      t == null
+        ? (console.error(
+            `Transport Error: no transport is available for request`,
+          ),
+          !1)
+        : t.SendNotification(
+            `SteamEngine.SetOverlayEscapeKeyHandling#1`,
+            f(z, e),
+            { ePrivilege: 1, eClientExecutionSite: 2 },
+          )
+    );
+  }
+  e.SetOverlayEscapeKeyHandling = p;
+  function m(e, t) {
+    return (
+      (t ||= j().GetDefaultTransport()),
+      t == null
+        ? (console.error(
+            `Transport Error: no transport is available for request`,
+          ),
+          !1)
+        : t.SendNotification(
+            `SteamEngine.SetOverlayEscapeKeyHandling#1`,
+            f(z, e),
+            { ePrivilege: 1, eClientExecutionSite: 2 },
+          )
+    );
+  }
+  ((e.SendMsgSetOverlayEscapeKeyHandling = m),
+    (e.SearchAppDataCacheByStoreKeywordsHandler = {
+      name: `SteamEngine.SearchAppDataCacheByStoreKeywords#1`,
+      request: B,
+      response: V,
+    }));
+  function ee(e, t) {
+    return (
+      (t ||= j().GetDefaultTransport()),
       t == null
         ? new Promise((e, t) => {
             (console.error(
@@ -844,15 +825,34 @@ var le = e(s()),
           })
         : t.SendMsg(
             `SteamEngine.SearchAppDataCacheByStoreKeywords#1`,
-            c(z, e),
-            B,
+            f(B, e),
+            V,
             { ePrivilege: 1, eClientExecutionSite: 2 },
           )
     );
   }
-  e.SendMsgSearchAppDataCacheByStoreKeywords = p;
-})((V ||= {}));
-var H = class {
+  e.SearchAppDataCacheByStoreKeywords = ee;
+  function h(e, t) {
+    return (
+      (t ||= j().GetDefaultTransport()),
+      t == null
+        ? new Promise((e, t) => {
+            (console.error(
+              `Transport Error: no transport is available for request`,
+            ),
+              t(`Transport Error: no transport is available for request`));
+          })
+        : t.SendMsg(
+            `SteamEngine.SearchAppDataCacheByStoreKeywords#1`,
+            f(B, e),
+            V,
+            { ePrivilege: 1, eClientExecutionSite: 2 },
+          )
+    );
+  }
+  e.SendMsgSearchAppDataCacheByStoreKeywords = h;
+})((H ||= {}));
+var U = class {
   constructor() {
     r(this);
   }
@@ -873,7 +873,7 @@ var H = class {
               i.invoke(e, t);
             } catch (e) {
               e instanceof Error
-                ? f().ReportError(e)
+                ? p().ReportError(e)
                 : console.error(
                     `MessageHandlers failed to dispatch message to handler (${n}): `,
                     e,
@@ -891,7 +891,7 @@ var H = class {
             n.invoke(e);
           } catch (e) {
             e instanceof Error
-              ? f().ReportError(e)
+              ? p().ReportError(e)
               : console.error(
                   `MessageHandlers failed to dispatch message to handler: `,
                   e,
@@ -930,8 +930,8 @@ var H = class {
   }
   AddServiceMethodHandler(e, t) {
     let n = (n, r) => {
-      let i = S.InitFromMsg(e.request, n),
-        a = S.Init(e.response, 147),
+      let i = d.InitFromMsg(e.request, n),
+        a = d.Init(e.response, 147),
         o = t(i, a),
         s = (e) => {
           (a.Hdr().set_eresult(e), r(a));
@@ -962,7 +962,7 @@ var H = class {
   }
   AddServiceNotificationHandler(e, t) {
     let n = (n, r) => {
-        t(S.InitFromMsg(e.request, n));
+        t(d.InitFromMsg(e.request, n));
       },
       r = this.m_mapServiceMethodHandlers.get(e.name);
     return (
@@ -987,13 +987,13 @@ var H = class {
   }
   RegisterEMessageHandler(e, t, n) {
     return this.AddCallback(e, t, (e) => {
-      n(S.InitFromMsg(t, e));
+      n(d.InitFromMsg(t, e));
     });
   }
   RegisterEMessageAction(e, n, r) {
     return this.AddCallback(e, n, (e) => {
       t(() => {
-        r(S.InitFromMsg(n, e));
+        r(d.InitFromMsg(n, e));
       });
     });
   }
@@ -1026,14 +1026,14 @@ var H = class {
     });
   }
 };
-(E([o], H.prototype, `m_rgRegisteredEMsgs`, void 0),
-  E([o], H.prototype, `m_rgRegisteredServiceMethodHandlers`, void 0));
-var U = class e extends k.Message {
+(h([o], U.prototype, `m_rgRegisteredEMsgs`, void 0),
+  h([o], U.prototype, `m_rgRegisteredServiceMethodHandlers`, void 0));
+var W = class e extends A.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.auth_key || _(e.M()),
-        k.Message.initialize(this, t, 0, -1, void 0, null));
+        e.prototype.auth_key || C(e.M()),
+        A.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -1041,50 +1041,50 @@ var U = class e extends k.Message {
       return (
         (e.sm_m ||= {
           proto: e,
-          fields: { auth_key: { n: 1, br: w.readString, bw: D.writeString } },
+          fields: { auth_key: { n: 1, br: g.readString, bw: D.writeString } },
         }),
         e.sm_m
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= x(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= E(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return m(e.M(), t, n);
+      return _(e.M(), t, n);
     }
     static fromObject(t) {
-      return T(e.M(), t);
+      return b(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new k.BinaryReader(t),
+      let n = new A.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return y(e.MBF(), t, n);
+      return x(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new k.BinaryWriter();
+      var t = new A.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      b(e.M(), t, n);
+      k(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new k.BinaryWriter();
+      var t = new A.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CTransportAuth_Authenticate_Request`;
     }
   },
-  W = class e extends k.Message {
+  G = class e extends A.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
-      (super(), k.Message.initialize(this, e, 0, -1, void 0, null));
+      (super(), A.Message.initialize(this, e, 0, -1, void 0, null));
     }
     toObject(t = !1) {
       return e.toObject(t, this);
@@ -1096,7 +1096,7 @@ var U = class e extends k.Message {
       return new e();
     }
     static deserializeBinary(t) {
-      let n = new k.BinaryReader(t),
+      let n = new A.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -1104,22 +1104,22 @@ var U = class e extends k.Message {
       return e;
     }
     serializeBinary() {
-      var t = new k.BinaryWriter();
+      var t = new A.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(e, t) {}
     serializeBase64String() {
-      var t = new k.BinaryWriter();
+      var t = new A.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CTransportAuth_Authenticate_Response`;
     }
   },
-  G = class e extends k.Message {
+  K = class e extends A.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
-      (super(), k.Message.initialize(this, e, 0, -1, void 0, null));
+      (super(), A.Message.initialize(this, e, 0, -1, void 0, null));
     }
     toObject(t = !1) {
       return e.toObject(t, this);
@@ -1131,7 +1131,7 @@ var U = class e extends k.Message {
       return new e();
     }
     static deserializeBinary(t) {
-      let n = new k.BinaryReader(t),
+      let n = new A.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -1139,28 +1139,28 @@ var U = class e extends k.Message {
       return e;
     }
     serializeBinary() {
-      var t = new k.BinaryWriter();
+      var t = new A.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(e, t) {}
     serializeBase64String() {
-      var t = new k.BinaryWriter();
+      var t = new A.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CTransportAuth_StartShutdown_Notification`;
     }
   },
-  K;
+  q;
 (function (e) {
   e.AuthenticateHandler = {
     name: `TransportAuth.Authenticate#1`,
-    request: U,
-    response: W,
+    request: W,
+    response: G,
   };
   function t(e, t) {
     return (
-      (t ||= A().GetDefaultTransport()),
+      (t ||= j().GetDefaultTransport()),
       t == null
         ? new Promise((e, t) => {
             (console.error(
@@ -1168,7 +1168,7 @@ var U = class e extends k.Message {
             ),
               t(`Transport Error: no transport is available for request`));
           })
-        : t.SendMsg(`TransportAuth.Authenticate#1`, c(U, e), W, {
+        : t.SendMsg(`TransportAuth.Authenticate#1`, f(W, e), G, {
             ePrivilege: 1,
             eClientExecutionSite: 3,
           })
@@ -1177,7 +1177,7 @@ var U = class e extends k.Message {
   e.Authenticate = t;
   function n(e, t) {
     return (
-      (t ||= A().GetDefaultTransport()),
+      (t ||= j().GetDefaultTransport()),
       t == null
         ? new Promise((e, t) => {
             (console.error(
@@ -1185,7 +1185,7 @@ var U = class e extends k.Message {
             ),
               t(`Transport Error: no transport is available for request`));
           })
-        : t.SendMsg(`TransportAuth.Authenticate#1`, c(U, e), W, {
+        : t.SendMsg(`TransportAuth.Authenticate#1`, f(W, e), G, {
             ePrivilege: 1,
             eClientExecutionSite: 3,
           })
@@ -1194,29 +1194,29 @@ var U = class e extends k.Message {
   ((e.SendMsgAuthenticate = n),
     (e.NotifyStartShutdownHandler = {
       name: `TransportAuth.NotifyStartShutdown#1`,
-      request: G,
+      request: K,
     }));
   function r(e, t) {
     return (
-      (t ||= A().GetDefaultHandlerRegistry()),
+      (t ||= j().GetDefaultHandlerRegistry()),
       t == null
         ? (console.error(
             `Transport Error: no default registry is available for request`,
           ),
           null)
-        : t.RegisterServiceNotificationHandler(K.NotifyStartShutdownHandler, e)
+        : t.RegisterServiceNotificationHandler(q.NotifyStartShutdownHandler, e)
     );
   }
   e.RegisterForNotifyStartShutdown = r;
   function i(e, t) {
     return (
-      (t ||= A().GetDefaultTransport()),
+      (t ||= j().GetDefaultTransport()),
       t == null
         ? (console.error(
             `Transport Error: no transport is available for request`,
           ),
           !1)
-        : t.SendNotification(`TransportAuth.NotifyStartShutdown#1`, c(G, e), {
+        : t.SendNotification(`TransportAuth.NotifyStartShutdown#1`, f(K, e), {
             ePrivilege: 1,
             eClientExecutionSite: 3,
           })
@@ -1225,25 +1225,25 @@ var U = class e extends k.Message {
   e.NotifyStartShutdown = i;
   function a(e, t) {
     return (
-      (t ||= A().GetDefaultTransport()),
+      (t ||= j().GetDefaultTransport()),
       t == null
         ? (console.error(
             `Transport Error: no transport is available for request`,
           ),
           !1)
-        : t.SendNotification(`TransportAuth.NotifyStartShutdown#1`, c(G, e), {
+        : t.SendNotification(`TransportAuth.NotifyStartShutdown#1`, f(K, e), {
             ePrivilege: 1,
             eClientExecutionSite: 3,
           })
     );
   }
   e.SendMsgNotifyStartShutdown = a;
-})((K ||= {}));
-var q = class {
+})((q ||= {}));
+var J = class {
   m_socket = null;
   m_sName;
   m_sURL;
-  Log = new d(`CWebSocketConnection`, () => this.m_sName);
+  Log = new l(`CWebSocketConnection`, () => this.m_sName);
   m_bDisconnectRequested = !1;
   m_bConnecting = !1;
   m_fnOnMessageHandler;
@@ -1291,7 +1291,7 @@ var q = class {
     );
   }
   GetInterAttemptBackoffMs(e) {
-    return ne(e, 1, 5) * 1e3;
+    return ee(e, 1, 5) * 1e3;
   }
   async ConnectWithRetry(e, t, n) {
     this.m_bConnecting = !0;
@@ -1423,16 +1423,16 @@ var q = class {
     }
   }
 };
-(E([v], q.prototype, `OnSocketError`, null),
-  E([v], q.prototype, `OnSocketOpen`, null),
-  E([v], q.prototype, `OnSocketClose`, null),
-  E([v], q.prototype, `OnSocketMessage`, null));
-var ue = `127.0.0.1`,
-  J = new d(`WebUITransport`),
-  Y = class {
+(h([T], J.prototype, `OnSocketError`, null),
+  h([T], J.prototype, `OnSocketOpen`, null),
+  h([T], J.prototype, `OnSocketClose`, null),
+  h([T], J.prototype, `OnSocketMessage`, null));
+var le = `127.0.0.1`,
+  Y = new l(`WebUITransport`),
+  X = class {
     m_iMsgSeq = 1;
     m_mapPendingMethodRequests = new Map();
-    m_messageHandlers = new H();
+    m_messageHandlers = new U();
     m_mapServiceCallErrorCount = new Map();
     m_mapConnectionDetails = new Map();
     m_fnOnStatusEventHandler;
@@ -1457,8 +1457,8 @@ var ue = `127.0.0.1`,
       return 67108864;
     }
     ReportError(e) {
-      J.Warning(e);
-      let t = f();
+      Y.Warning(e);
+      let t = p();
       t &&
         t.ReportError(Error(e), {
           bIncludeMessageInIdentifier: !0,
@@ -1476,9 +1476,9 @@ var ue = `127.0.0.1`,
           e.portClientdll,
           e.authKeyClientdll,
         ),
-        A().SetDefaultTransport(this),
-        A().SetDefaultHandlerRegistry(this.m_messageHandlers),
-        K.RegisterForNotifyStartShutdown(this.OnStartShutdown));
+        j().SetDefaultTransport(this),
+        j().SetDefaultHandlerRegistry(this.m_messageHandlers),
+        q.RegisterForNotifyStartShutdown(this.OnStartShutdown));
     }
     get messageHandlers() {
       return this.m_messageHandlers;
@@ -1491,7 +1491,7 @@ var ue = `127.0.0.1`,
     }
     CreateConnection(e, t, n, r) {
       let i = {
-        connection: new q(t, {
+        connection: new J(t, {
           bReconnectOnFailure: !0,
           fnOnMessageHandler: this.OnWebsocketMessage,
           fnOnCloseHandler: this.OnWebsocketClose,
@@ -1502,7 +1502,7 @@ var ue = `127.0.0.1`,
           nReconnectAttemptsMax: 8,
           nReconnectAttemptTimeoutMs: 1e4,
         }),
-        sUrl: `ws://${ue}:${n}/transportsocket/`,
+        sUrl: `ws://${le}:${n}/transportsocket/`,
         sAuthKey: r,
         eClientExecutionSite: e,
       };
@@ -1512,13 +1512,13 @@ var ue = `127.0.0.1`,
       return new Promise((i, a) => {
         let o = r.eClientExecutionSite;
         if (o == null || o == 0) {
-          (J.Error(`SendMsg: Invalid client execution site: ${o}`),
+          (Y.Error(`SendMsg: Invalid client execution site: ${o}`),
             a(`Transport SendMsg: invalid client execution site ${o}`));
           return;
         }
         let s = this.m_mapConnectionDetails.get(o);
         if (s == null) {
-          (J.Error(
+          (Y.Error(
             `SendMsg: could not find connection for execution site: ${o}`,
           ),
             a(
@@ -1532,7 +1532,7 @@ var ue = `127.0.0.1`,
           this.m_mapServiceCallErrorCount.set(e, t + 1);
           let n = `SendMsg: Attempt to send message but socket wasn't ready: ${c.name} - ${e}`;
           (t == 1 && this.ReportError(n),
-            J.Warning(n + ` error count: ${t}`),
+            Y.Warning(n + ` error count: ${t}`),
             a(`Transport SendMsg: socket not ready`));
           return;
         }
@@ -1542,10 +1542,10 @@ var ue = `127.0.0.1`,
           t.Hdr().set_jobid_source(`` + l));
         let u = t.Serialize();
         if (u.byteLength >= this.m_nMaximumMsgSizeBytes) {
-          J.Error(
+          Y.Error(
             `SendMsg: message exceeds maximum size: ${u.byteLength} >= ${this.m_nMaximumMsgSizeBytes}`,
           );
-          let e = S.Init(n);
+          let e = d.Init(n);
           (e.Hdr().set_eresult(2), i(e));
         } else
           c.SendSerializedMessage(u) == 1
@@ -1556,7 +1556,7 @@ var ue = `127.0.0.1`,
                 m_fnCallback: i,
                 m_fnError: a,
               })
-            : (J.Error(`SendMsg: Failed to send message`),
+            : (Y.Error(`SendMsg: Failed to send message`),
               a(`Transport SendMsg: failed to send message`));
       });
     }
@@ -1564,12 +1564,12 @@ var ue = `127.0.0.1`,
       let r = n.eClientExecutionSite;
       if (r == null || r == 0)
         return (
-          J.Error(`SendNotification: Invalid client execution site: ${r}`), !1
+          Y.Error(`SendNotification: Invalid client execution site: ${r}`), !1
         );
       let i = this.m_mapConnectionDetails.get(r);
       if (i == null)
         return (
-          J.Error(
+          Y.Error(
             `SendNotification: could not find connection for execution site: ${r}`,
           ),
           !1
@@ -1580,7 +1580,7 @@ var ue = `127.0.0.1`,
         this.m_mapServiceCallErrorCount.set(e, t + 1);
         let n = `SendNotification: Attempt to send message but socket wasn't ready: ${a.name} - ${e}`;
         return (
-          t == 1 && this.ReportError(n), J.Warning(n + ` error count: ${t}`), !1
+          t == 1 && this.ReportError(n), Y.Warning(n + ` error count: ${t}`), !1
         );
       }
       return (
@@ -1610,7 +1610,7 @@ var ue = `127.0.0.1`,
       for (let [t, n] of this.m_mapConnectionDetails)
         if (n.connection === e) return n;
       return (
-        J.Error(`GetConnectionDetails: failed to identify connection`), null
+        Y.Error(`GetConnectionDetails: failed to identify connection`), null
       );
     }
     DispatchTransportStatusUpdate() {
@@ -1625,7 +1625,7 @@ var ue = `127.0.0.1`,
     }
     OnWebsocketReconnectFinish(e) {
       if ((this.DispatchTransportStatusUpdate(), e.eResult != 1)) {
-        (J.Warning(`OnWebsocketReconnect: Failed to reconnect to steam client`),
+        (Y.Warning(`OnWebsocketReconnect: Failed to reconnect to steam client`),
           this.m_fnOnReconnectErrorHandler?.({}));
         return;
       }
@@ -1637,8 +1637,8 @@ var ue = `127.0.0.1`,
       e.bIsExpectedToReconnect || this.FailAllPendingRequests();
     }
     OnWebsocketMessage(e) {
-      let t = new ee(e),
-        n = S.InitHeaderFromPacket(t);
+      let t = new c(e),
+        n = d.InitHeaderFromPacket(t);
       n.Hdr().jobid_target() &&
       n.Hdr().jobid_target() !== `18446744073709551615`
         ? this.DispatchMethodResponse(n)
@@ -1648,14 +1648,14 @@ var ue = `127.0.0.1`,
       let t = parseInt(e.Hdr().jobid_target()),
         n = this.m_mapPendingMethodRequests.get(t);
       if (n == null) {
-        C(!1, `Transport Error: no pending callback for request`);
+        y(!1, `Transport Error: no pending callback for request`);
         return;
       }
-      (C(t == n.m_iSeq, `Transport Error: mistmatched request sequence`),
+      (y(t == n.m_iSeq, `Transport Error: mistmatched request sequence`),
         this.m_mapPendingMethodRequests.delete(t));
-      let r = S.InitFromMsg(n.m_responseClass, e);
+      let r = d.InitFromMsg(n.m_responseClass, e);
       (r.BIsValid() ||
-        f()?.ReportError(
+        p()?.ReportError(
           Error(
             `WebUITransport: failed to parse response for ${n.m_sServiceName}`,
           ),
@@ -1665,7 +1665,7 @@ var ue = `127.0.0.1`,
     }
     DispatchNotification(e) {
       this.m_messageHandlers.DispatchMsgToHandlers(e, (e) => {
-        C(!1, `Transport Error: A notification should not generate a response`);
+        y(!1, `Transport Error: A notification should not generate a response`);
       });
     }
     FailAllPendingRequests() {
@@ -1673,18 +1673,18 @@ var ue = `127.0.0.1`,
         this.ReportError(
           `FailAllPendingRequests: forcing failure for request: ${t.m_responseClass.name}`,
         );
-        let e = S.Init(t.m_responseClass);
+        let e = d.Init(t.m_responseClass);
         (e.Hdr().set_eresult(2), t.m_fnCallback(e));
       }
       this.m_mapPendingMethodRequests.clear();
     }
     async SendAuthMessage(e) {
-      let t = K.AuthenticateHandler.name,
+      let t = q.AuthenticateHandler.name,
         n = { eClientExecutionSite: e.eClientExecutionSite },
-        r = S.Init(U);
+        r = d.Init(W);
       return (
         r.Hdr().set_webui_auth_key(e.sAuthKey),
-        await this.SendMsg(t, r, K.AuthenticateHandler.response, n)
+        await this.SendMsg(t, r, q.AuthenticateHandler.response, n)
       );
     }
     OnStartShutdown(e) {
@@ -1693,16 +1693,16 @@ var ue = `127.0.0.1`,
       return 1;
     }
   };
-(E([v], Y.prototype, `OnWebsocketReconnectStart`, null),
-  E([v], Y.prototype, `OnWebsocketReconnectFinish`, null),
-  E([v], Y.prototype, `OnWebsocketClose`, null),
-  E([v], Y.prototype, `OnWebsocketMessage`, null),
-  E([v], Y.prototype, `OnStartShutdown`, null));
-var de = new Y();
-function X() {
-  return O.IN_MOBILE ? te : l();
+(h([T], X.prototype, `OnWebsocketReconnectStart`, null),
+  h([T], X.prototype, `OnWebsocketReconnectFinish`, null),
+  h([T], X.prototype, `OnWebsocketClose`, null),
+  h([T], X.prototype, `OnWebsocketMessage`, null),
+  h([T], X.prototype, `OnStartShutdown`, null));
+var ue = new X();
+function Z() {
+  return O.IN_MOBILE ? ie : te();
 }
-function fe(e) {
+function de(e) {
   if (e === ``) return !1;
   try {
     return (RegExp(`\\b(` + e + `)\\b`, `ugi`), !0);
@@ -1713,10 +1713,10 @@ function fe(e) {
     );
   }
 }
-var Z = 15,
-  pe = 3600,
-  me = `(1)`,
-  Q = class {
+var Q = 15,
+  fe = 3600,
+  pe = `(1)`,
+  $ = class {
     m_WebUIServiceTransport;
     m_unAccountID;
     m_Transport = null;
@@ -1743,17 +1743,17 @@ var Z = 15,
     m_DataAccess;
     constructor(e) {
       r(this);
-      let t = new u();
+      let t = new w();
       ((this.m_TextFilterPreferences = {
         eTextFilterSetting: t.text_filter_setting(),
         bIgnoreFriends: t.text_filter_ignore_friends(),
       }),
-        (this.m_TextFilterWords = new h()),
+        (this.m_TextFilterWords = new S()),
         (this.m_DataAccess = e));
     }
     async Init(e = 0, t = null, n = null, r = null) {
       ((this.m_bInitialized = !1),
-        (this.m_WebUIServiceTransport = de),
+        (this.m_WebUIServiceTransport = ue),
         (this.m_unAccountID = e),
         (this.m_Transport = t),
         (this.m_Storage = n),
@@ -1767,7 +1767,7 @@ var Z = 15,
         await this.LoadTextFilterPreferences(),
         await this.LoadTextFilterWords(),
         await this.RequestUpdatedSettings(),
-        (this.m_nLoadLanguagesRetryDelaySec = Z),
+        (this.m_nLoadLanguagesRetryDelaySec = Q),
         await this.EnsureFiltersLoaded());
     }
     InitSteamEngineLanguages() {
@@ -1775,7 +1775,7 @@ var Z = 15,
         (this.m_fnUnregisterDictionaryChanged?.(),
         (this.m_fnUnregisterDictionaryChanged =
           this.m_WebUIServiceTransport.messageHandlers.RegisterServiceNotificationHandler(
-            V.NotifyTextFilterDictionaryChangedHandler,
+            H.NotifyTextFilterDictionaryChangedHandler,
             this.OnTextFilterDictionaryChanged,
           ).unregister),
         this.InitSteamEngineLanguage(O.LANGUAGE),
@@ -1785,7 +1785,7 @@ var Z = 15,
       return (
         !this.m_bInitialized && !this.m_bOngoingLoad
           ? (this.m_bFilterChangedWhileLoading = !0)
-          : ((this.m_nLoadLanguagesRetryDelaySec = Z),
+          : ((this.m_nLoadLanguagesRetryDelaySec = Q),
             this.EnsureFiltersLoaded()),
         1
       );
@@ -1815,7 +1815,7 @@ var Z = 15,
         e &&
           this.m_rgUnregisterPlayerNotifications.push(
             e.RegisterServiceNotificationHandler(
-              re.NotifyCommunityPreferencesChangedHandler,
+              ae.NotifyCommunityPreferencesChangedHandler,
               (e) => (
                 this.UpdateCommunityPreferences(e.Body().preferences()),
                 this.OnPlayerSettingsChanged(),
@@ -1823,7 +1823,7 @@ var Z = 15,
               ),
             ).unregister,
             e.RegisterServiceNotificationHandler(
-              re.NotifyTextFilterWordsChangedHandler,
+              ae.NotifyTextFilterWordsChangedHandler,
               (e) => (
                 this.UpdateTextFilterWords(e.Body().words()),
                 this.OnPlayerSettingsChanged(),
@@ -1836,19 +1836,19 @@ var Z = 15,
       this.m_bInitialized && !this.m_bOngoingLoad && this.OnFilterDataChanged();
     }
     InitSteamEngineLanguage(e) {
-      let t = S.Init(M);
+      let t = d.Init(N);
       (t.Body().set_language(e),
         t.Body().set_type(`profanity`),
-        V.SendMsgUpdateTextFilterDictionary(t, this.m_WebUIServiceTransport),
+        H.SendMsgUpdateTextFilterDictionary(t, this.m_WebUIServiceTransport),
         t.Body().set_type(`banned`),
-        V.SendMsgUpdateTextFilterDictionary(t, this.m_WebUIServiceTransport));
+        H.SendMsgUpdateTextFilterDictionary(t, this.m_WebUIServiceTransport));
     }
     GetSteamEngineTextFilterDictionary(e, t) {
-      let n = S.Init(N);
+      let n = d.Init(P);
       return (
         n.Body().set_language(e),
         n.Body().set_type(t),
-        V.SendMsgGetTextFilterDictionary(n, this.m_WebUIServiceTransport)
+        H.SendMsgGetTextFilterDictionary(n, this.m_WebUIServiceTransport)
       );
     }
     GetStorageKey(e) {
@@ -1871,17 +1871,17 @@ var Z = 15,
     }
     ObfuscateString(e) {
       try {
-        let t = new TextEncoder().encode(me + e);
-        return le.fromByteArray(t);
+        let t = new TextEncoder().encode(pe + e);
+        return ce.fromByteArray(t);
       } catch {
         return ``;
       }
     }
     DeobfuscateString(e) {
       try {
-        let t = le.toByteArray(e),
+        let t = ce.toByteArray(e),
           n = new TextDecoder().decode(t);
-        return n.startsWith(me)
+        return n.startsWith(pe)
           ? ((n = n.slice(3)), n)
           : (console.log(
               `DeobfuscateString given invalid base64 data, ignoring: ` + e,
@@ -1911,10 +1911,10 @@ var Z = 15,
       );
       if (e)
         try {
-          this.m_TextFilterWords = h.fromObject(JSON.parse(e));
+          this.m_TextFilterWords = S.fromObject(JSON.parse(e));
         } catch {
           (console.warn(`Error parsing cached text filter word list`, e),
-            (this.m_TextFilterWords = new h()));
+            (this.m_TextFilterWords = new S()));
         }
     }
     SaveTextFilterWords() {
@@ -1942,21 +1942,21 @@ var Z = 15,
         ));
     }
     async RequestUpdatedSettings() {
-      let e = new u();
+      let e = new w();
       if (this.m_unAccountID !== 0)
         try {
           if (this.m_Transport) {
-            let t = S.Init(ie);
-            e = (await oe.GetCommunityPreferences(this.m_Transport, t))
+            let t = d.Init(u);
+            e = (await ne.GetCommunityPreferences(this.m_Transport, t))
               .Body()
               .preferences();
           } else {
-            let t = { sessionid: g(), origin: X() },
-              n = await j.default.get(
+            let t = { sessionid: v(), origin: Z() },
+              n = await M.default.get(
                 O.COMMUNITY_BASE_URL + `textfilter/ajaxgetcommunitypreferences`,
                 { params: t, withCredentials: !0 },
               );
-            e = u.fromObject(n.data.preferences);
+            e = w.fromObject(n.data.preferences);
           }
         } catch {}
       if (
@@ -1964,22 +1964,22 @@ var Z = 15,
         e.text_filter_words_revision() !==
           this.m_TextFilterWords.text_filter_words_revision())
       ) {
-        let t = new h();
+        let t = new S();
         if (e.text_filter_words_revision() !== 0)
           try {
             if (this.m_Transport) {
-              let e = S.Init(ae);
-              t = (await oe.GetTextFilterWords(this.m_Transport, e))
+              let e = d.Init(re);
+              t = (await ne.GetTextFilterWords(this.m_Transport, e))
                 .Body()
                 .words();
             } else {
-              let e = { sessionid: g(), origin: X() },
-                n = await j.default.get(
+              let e = { sessionid: v(), origin: Z() },
+                n = await M.default.get(
                   O.COMMUNITY_BASE_URL +
                     `textfilter/ajaxgettextfiltercustomwords`,
                   { params: e, withCredentials: !0 },
                 );
-              t = h.fromObject(n.data.words);
+              t = S.fromObject(n.data.words);
             }
           } catch {}
         this.UpdateTextFilterWords(t);
@@ -2006,7 +2006,7 @@ var Z = 15,
       ((this.m_TextFilterWords = e), this.SaveTextFilterWords());
     }
     m_nLoadLanguagesRetryTimeout = void 0;
-    m_nLoadLanguagesRetryDelaySec = Z;
+    m_nLoadLanguagesRetryDelaySec = Q;
     async LoadLanguages() {
       ((this.m_strBannedWords = ``),
         (this.m_strProfanityWords = ``),
@@ -2022,12 +2022,12 @@ var Z = 15,
           !e)
         )
           throw Error(`clean_public dictionary unavailable`);
-        ((this.m_nLoadLanguagesRetryDelaySec = Z),
+        ((this.m_nLoadLanguagesRetryDelaySec = Q),
           (this.m_bWordListsComplete = !0));
       } catch (e) {
         this.m_nLoadLanguagesRetryDelaySec = Math.min(
           this.m_nLoadLanguagesRetryDelaySec * 2,
-          pe,
+          fe,
         );
         let t = this.m_nLoadLanguagesRetryDelaySec;
         (console.warn(`LoadLanguages caught`, e, `retry in`, t, `seconds`),
@@ -2058,22 +2058,22 @@ var Z = 15,
           console.warn(`LoadLanguage caught while loading from cache:`, e);
         }
       if (!n) {
-        t = `${O.COMMUNITY_CDN_URL}textfilter/gettextfilterdictionary?type=banned&language=${e}&v=1&origin=${X()}`;
+        t = `${O.COMMUNITY_CDN_URL}textfilter/gettextfilterdictionary?type=banned&language=${e}&v=1&origin=${Z()}`;
         {
-          let e = await j.default.get(t);
+          let e = await M.default.get(t);
           this.m_strBannedWords += e.data;
         }
-        t = `${O.COMMUNITY_CDN_URL}textfilter/gettextfilterdictionary?type=profanity&language=${e}&v=1&origin=${X()}`;
+        t = `${O.COMMUNITY_CDN_URL}textfilter/gettextfilterdictionary?type=profanity&language=${e}&v=1&origin=${Z()}`;
         {
-          let e = await j.default.get(t);
+          let e = await M.default.get(t);
           this.m_strProfanityWords += e.data;
         }
       }
       let r = this.m_WebUIServiceTransport.BIsValid(),
         i = `CTextFilterStore_strCleanPublic_` + e;
-      t = `${O.COMMUNITY_CDN_URL}textfilter/gettextfilterdictionary?type=clean_public&language=${e}&v=1&origin=${X()}`;
+      t = `${O.COMMUNITY_CDN_URL}textfilter/gettextfilterdictionary?type=clean_public&language=${e}&v=1&origin=${Z()}`;
       try {
-        let e = await j.default.get(t);
+        let e = await M.default.get(t);
         ((this.m_strCleanWords += e.data),
           r && this.SaveObfuscatedString(i, e.data));
       } catch (e) {
@@ -2086,7 +2086,7 @@ var Z = 15,
     }
     CreatePattern(e) {
       let t = e.filter(function (e) {
-        return fe(e);
+        return de(e);
       });
       return t.length > 0 ? `\\b(` + t.join(`|`) + `)\\b` : ``;
     }
@@ -2134,7 +2134,7 @@ var Z = 15,
           this.m_regexBannedWords = new RegExp(e, `ugi`);
         } catch (e) {
           (console.warn(`Couldn't compile textfilter bannedwords regex`),
-            f().ReportError(
+            p().ReportError(
               Error(`Couldn't compile textfilter bannedwords regex: ${e}`),
             ),
             (this.m_strBannedPattern = ``));
@@ -2148,7 +2148,7 @@ var Z = 15,
           this.m_regexCleanWords = new RegExp(t, `ugi`);
         } catch (e) {
           (console.warn(`Couldn't compile textfilter cleanwords regex`),
-            f().ReportError(
+            p().ReportError(
               Error(`Couldn't compile textfilter cleanwords regex: ${e}`),
             ),
             (this.m_strCleanPattern = ``));
@@ -2172,7 +2172,7 @@ var Z = 15,
       let n = 0;
       return (
         typeof e == `string` && e !== ``
-          ? (n = new p(e).GetAccountID())
+          ? (n = new m(e).GetAccountID())
           : typeof e == `number` && (n = e),
         !t ||
         n == this.m_unAccountID ||
@@ -2188,34 +2188,34 @@ var Z = 15,
       );
     }
   };
-(E([o], Q.prototype, `m_TextFilterPreferences`, void 0),
-  E([o], Q.prototype, `m_mapPlayerCache`, void 0),
-  E([o], Q.prototype, `m_regexBannedWords`, void 0),
-  E([o], Q.prototype, `m_regexCleanWords`, void 0),
-  E([o], Q.prototype, `m_bInitialized`, void 0),
-  E([o], Q.prototype, `m_bFilterChangedWhileLoading`, void 0),
-  E([o], Q.prototype, `m_bOngoingLoad`, void 0),
-  E([i], Q.prototype, `Init`, null),
-  E([v], Q.prototype, `OnTextFilterDictionaryChanged`, null),
-  E([i], Q.prototype, `UpdateCommunityPreferences`, null),
-  E([i], Q.prototype, `BRebuildFilter`, null));
-var $;
+(h([o], $.prototype, `m_TextFilterPreferences`, void 0),
+  h([o], $.prototype, `m_mapPlayerCache`, void 0),
+  h([o], $.prototype, `m_regexBannedWords`, void 0),
+  h([o], $.prototype, `m_regexCleanWords`, void 0),
+  h([o], $.prototype, `m_bInitialized`, void 0),
+  h([o], $.prototype, `m_bFilterChangedWhileLoading`, void 0),
+  h([o], $.prototype, `m_bOngoingLoad`, void 0),
+  h([i], $.prototype, `Init`, null),
+  h([T], $.prototype, `OnTextFilterDictionaryChanged`, null),
+  h([i], $.prototype, `UpdateCommunityPreferences`, null),
+  h([i], $.prototype, `BRebuildFilter`, null));
+var me;
 function he() {
-  if (!$) {
+  if (!me) {
     let e = new Set(),
-      t = { sessionid: g(), origin: X() };
-    (j.default
+      t = { sessionid: v(), origin: Z() };
+    (M.default
       .get(O.COMMUNITY_BASE_URL + `textfilter/ajaxgetfriendslist`, {
         params: t,
         withCredentials: !0,
       })
       .then((t) => {
         for (let n of t.data.friendslist?.friends ?? [])
-          se(n.efriendrelationship) &&
-            e.add(new p(n.ulfriendid).GetAccountID());
+          oe(n.efriendrelationship) &&
+            e.add(new m(n.ulfriendid).GetAccountID());
       }),
-      ($ = (t) => e.has(t)));
+      (me = (t) => e.has(t)));
   }
-  return $;
+  return me;
 }
-export { he as n, Q as t };
+export { he as n, $ as t };

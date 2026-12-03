@@ -134,9 +134,9 @@ import {
   Bt as g,
   Gt as _,
   ct as v,
-  in as y,
-  lt as b,
-  pr as x,
+  hr as y,
+  in as b,
+  lt as x,
   st as S,
   zn as C,
   zt as w,
@@ -211,128 +211,127 @@ import { a as lt, v as ut } from "./chunk~3720b337f3.js";
 import { t as dt } from "./chunk~d902bc74d6.js";
 import { n as ft, o as pt, t as mt } from "./chunk~fc8a9e4879.js";
 import {
-  $c as ht,
-  $y as k,
-  AS as A,
-  Ar as gt,
-  By as _t,
-  Dr as vt,
-  Ev as yt,
-  Gi as bt,
-  Gr as xt,
-  Gu as St,
-  Hn as Ct,
-  Hr as wt,
-  Hy as Tt,
-  Ib as j,
-  Ic as Et,
-  In as M,
-  Jr as Dt,
-  Kl as Ot,
-  Ku as kt,
-  L as At,
-  Lb as jt,
-  Ll as N,
-  Ln as Mt,
-  Lr as Nt,
-  Mb as Pt,
-  Mr as Ft,
-  Nu as It,
-  Ob as Lt,
-  Ol as Rt,
-  Ou as zt,
-  Pb as Bt,
-  Pc as P,
-  Rn as Vt,
-  Sc as Ht,
-  TS as Ut,
-  Ub as Wt,
-  Uy as Gt,
-  V as Kt,
-  Vc as F,
-  Vx as qt,
-  Wv as I,
-  Xr as Jt,
-  Yb as Yt,
-  Za as Xt,
-  Zb as Zt,
-  Zn as Qt,
-  Zr as $t,
-  Zy as en,
-  _b as tn,
-  _l as nn,
-  _r as rn,
-  a as an,
-  al as on,
-  bb as sn,
-  bv as cn,
-  bx as ln,
-  by as un,
+  $y as ht,
+  Av as gt,
+  Bb as _t,
+  Bc as vt,
+  Bn as yt,
+  Cb as bt,
+  Cx as xt,
+  Cy as k,
+  Ec as St,
+  Fb as Ct,
+  Fc as wt,
+  Fd as Tt,
+  Gc as A,
+  H as Et,
+  Hb as Dt,
+  Ho as Ot,
+  Jv as j,
+  Kb as kt,
+  Ki as At,
+  Kr as jt,
+  Lb as Mt,
+  Ln as M,
+  Lu as Nt,
+  Ml as Pt,
+  Mu as Ft,
+  NS as N,
+  Nr as It,
+  OS as Lt,
+  Or as Rt,
+  Qb as zt,
+  Qn as Bt,
+  Qr as Vt,
+  Qy as P,
+  R as Ht,
+  Rc as F,
+  Rn as Ut,
+  Rr as Wt,
+  Sr as Gt,
+  St as Kt,
+  Tn as qt,
+  Un as Jt,
+  Ur as Yt,
+  Uu as Xt,
+  Uv as Zt,
+  Vl as I,
+  Wx as Qt,
+  Wy as $t,
+  Xb as L,
+  Xl as en,
+  Xu as tn,
+  Yr as nn,
+  Yu as rn,
+  Zr as an,
+  a as on,
+  al as sn,
+  au as cn,
+  bb as ln,
+  bl as un,
+  bn as R,
   ca as dn,
-  cb as fn,
-  cr as pn,
-  cx as mn,
-  dr as hn,
-  eS as L,
+  cr as fn,
+  db as pn,
+  dx as mn,
+  eo as hn,
   ex as gn,
-  fr as R,
-  gl as _n,
-  gs as vn,
-  i as yn,
-  ib as z,
-  jc as bn,
-  jd as xn,
-  lS as Sn,
-  la as Cn,
-  lb as wn,
-  lo as Tn,
-  lr as En,
-  ol as Dn,
-  ox as B,
-  po as On,
-  pr as kn,
-  qb as V,
-  ra as An,
-  rr as jn,
-  rx as H,
-  sS as Mn,
-  sa as Nn,
-  sr as U,
-  ss as Pn,
-  sx as Fn,
-  tb as In,
-  tl as Ln,
-  tu as Rn,
-  uc as zn,
-  ux as Bn,
-  vr as Vn,
-  vx as W,
-  wn as Hn,
-  xr as Un,
-  xs as Wn,
-  xt as Gn,
-  yn as G,
-  yy as K,
-  zb as Kn,
-  zn as qn,
-  zo as Jn,
-  zu as Yn,
-  zv as Xn,
+  fS as _n,
+  fb as vn,
+  fo as yn,
+  fr as bn,
+  go as xn,
+  i as Sn,
+  ia as Cn,
+  ib as wn,
+  ir as Tn,
+  jb as En,
+  jr as Dn,
+  la as On,
+  ll as kn,
+  lr as An,
+  lx as z,
+  mc as jn,
+  mr as Mn,
+  nb as B,
+  ox as V,
+  pr as H,
+  px as Nn,
+  rS as U,
+  rl as Pn,
+  rx as Fn,
+  sb as W,
+  uS as In,
+  ua as Ln,
+  ul as Rn,
+  ur as zn,
+  us as Bn,
+  ux as Vn,
+  vr as Hn,
+  ws as Un,
+  wv as Wn,
+  wy as Gn,
+  xl as Kn,
+  xx as G,
+  yr as qn,
+  ys as Jn,
+  zb as K,
+  zn as Yn,
 } from "./main.js";
-import { n as Zn, t as Qn } from "./chunk~437071091c.js";
-import { t as $n } from "./chunk~dfd7856dfa.js";
+import { n as Xn, t as Zn } from "./chunk~437071091c.js";
+import { t as Qn } from "./chunk~dfd7856dfa.js";
 import {
-  c as er,
-  d as tr,
-  f as nr,
-  i as rr,
-  l as ir,
-  p as ar,
-  r as or,
-  s as sr,
-  u as cr,
+  c as $n,
+  d as er,
+  f as tr,
+  i as nr,
+  l as rr,
+  p as ir,
+  r as ar,
+  s as or,
+  u as sr,
 } from "./chunk~de7a25f8e2.js";
-function lr(e, t) {
+function cr(e, t) {
   return {
     clanid: e,
     appid: t,
@@ -347,112 +346,112 @@ function lr(e, t) {
     limited_user: !0,
   };
 }
-function ur(e, t) {
+function lr(e, t) {
   return !t || !(e.support_user || e.valve_admin)
     ? e
     : { ...e, can_edit: !0, support_user: !1, valve_admin: !1 };
 }
-async function dr(e, t, n) {
-  let r = Fn(),
-    i = Bn(`partnereventpermissions`, `application_config`);
-  if (fr(i)) {
+async function ur(e, t, n) {
+  let r = Vn(),
+    i = Nn(`partnereventpermissions`, `application_config`);
+  if (dr(i)) {
     let t = i.find((t) => t.clanid == e);
     if (t) {
       let { success: e, warn_msg: n, err_msg: i, ...a } = t;
-      return ur(a, r);
+      return lr(a, r);
     }
   }
-  if (B.logged_in) {
-    let t = en.InitFromClanID(e, H.EUNIVERSE),
-      n = `${H.COMMUNITY_BASE_URL}gid/${t.ConvertTo64BitString()}/ajaxgetpartnereventpermissions/`;
-    Yt() == `partner`
-      ? (n = `${H.PARTNER_BASE_URL}partnerevents/ajaxgetpartnereventpermissions?clanaccountid=${e}`)
-      : Yt() == `store` &&
-        (n = `${H.STORE_BASE_URL}events/ajaxgetpartnereventpermissions?clanaccountid=${e}`);
+  if (z.logged_in) {
+    let t = P.InitFromClanID(e, V.EUNIVERSE),
+      n = `${V.COMMUNITY_BASE_URL}gid/${t.ConvertTo64BitString()}/ajaxgetpartnereventpermissions/`;
+    zt() == `partner`
+      ? (n = `${V.PARTNER_BASE_URL}partnerevents/ajaxgetpartnereventpermissions?clanaccountid=${e}`)
+      : zt() == `store` &&
+        (n = `${V.STORE_BASE_URL}events/ajaxgetpartnereventpermissions?clanaccountid=${e}`);
     let i = await fetch(n, { method: `GET`, credentials: `include` });
     if (i.status == 200) {
       let e = await i.json();
       if (e) {
         let { success: t, warn_msg: n, err_msg: i, ...a } = e;
-        return ur(a, r);
+        return lr(a, r);
       }
     }
   }
-  return lr(e, void 0);
+  return cr(e, void 0);
 }
-function fr(e) {
+function dr(e) {
   let t = e;
   return t && Array.isArray(t) && t.length > 0 && typeof t[0] == `object`
     ? typeof t[0].clanid == `number` && typeof t[0].appid == `number`
     : !1;
 }
-function pr(e) {
+function fr(e) {
   let t = h(),
-    n = K();
-  return m(mr(e, t, n));
+    n = k();
+  return m(pr(e, t, n));
 }
-function mr(e, t, n) {
+function pr(e, t, n) {
   return {
-    queryKey: hr(e),
-    queryFn: async () => await dr(e, t, n),
+    queryKey: mr(e),
+    queryFn: async () => await ur(e, t, n),
     enabled: !!e,
   };
 }
-function hr(e) {
-  return [`useEventUserPermissions`, B.accountid, e];
+function mr(e) {
+  return [`useEventUserPermissions`, z.accountid, e];
 }
 var q = e(i()),
   J = u(),
   Y = t({
-    ActiveEvent: () => yr,
-    ActiveEventCallOut: () => br,
-    At: () => vr,
-    DateAndTime: () => gr,
-    DateAndTimeInline: () => _r,
-    DateToolTip: () => Sr,
-    RightSideTitles: () => xr,
-    ShortDateAndTime: () => Cr,
-    ShortDateRange: () => wr,
-    default: () => Tr,
+    ActiveEvent: () => vr,
+    ActiveEventCallOut: () => yr,
+    At: () => _r,
+    DateAndTime: () => hr,
+    DateAndTimeInline: () => gr,
+    DateToolTip: () => xr,
+    RightSideTitles: () => br,
+    ShortDateAndTime: () => Sr,
+    ShortDateRange: () => Cr,
+    default: () => wr,
   }),
-  gr = `pWmENeJ0-44-`,
-  _r = `FyNXXMXFmw0-`,
-  vr = `_9CQfpCiPrSo-`,
-  yr = `_2XvsAfXG3pE-`,
-  br = `NXUU0ns18S4-`,
-  xr = `Z-QZHH73ytw-`,
-  Sr = `OxCNfwcporA-`,
-  Cr = `wTXCXrhlyX8-`,
-  wr = `AKCBA7goWOo-`,
-  Tr = {
-    DateAndTime: gr,
-    DateAndTimeInline: _r,
-    At: vr,
-    ActiveEvent: yr,
-    ActiveEventCallOut: br,
-    RightSideTitles: xr,
-    DateToolTip: Sr,
-    ShortDateAndTime: Cr,
-    ShortDateRange: wr,
+  hr = `pWmENeJ0-44-`,
+  gr = `FyNXXMXFmw0-`,
+  _r = `_9CQfpCiPrSo-`,
+  vr = `_2XvsAfXG3pE-`,
+  yr = `NXUU0ns18S4-`,
+  br = `Z-QZHH73ytw-`,
+  xr = `OxCNfwcporA-`,
+  Sr = `wTXCXrhlyX8-`,
+  Cr = `AKCBA7goWOo-`,
+  wr = {
+    DateAndTime: hr,
+    DateAndTimeInline: gr,
+    At: _r,
+    ActiveEvent: vr,
+    ActiveEventCallOut: yr,
+    RightSideTitles: br,
+    DateToolTip: xr,
+    ShortDateAndTime: Sr,
+    ShortDateRange: Cr,
   },
   X = e(De());
-function Er(e, t) {
+function Tr(e, t) {
   let n = t ?? X.default.tz.guess(),
     r = X.default.unix(e).tz(n),
-    i = In();
+    i = wn();
   return (i && r.locale(i), r.format(`LT`));
 }
-function Dr(e, t, n) {
+function Er(e, t, n) {
   let r = n ?? X.default.tz.guess(),
     i = X.default.unix(e).tz(r),
-    a = In();
+    a = wn();
   return (
     a && i.locale(a),
     (0, J.jsxs)(q.Fragment, {
       children: [
         i.format(`LT`),
         t
-          ? (0, J.jsx)(Dt, {
+          ? (0, J.jsx)(nn, {
               toolTipContent: i.format(`Z`) + `, ` + r,
               children: (0, J.jsxs)(`span`, {
                 children: [`\xA0`, i.zoneAbbr()],
@@ -463,21 +462,21 @@ function Dr(e, t, n) {
     })
   );
 }
-function Or(e, t, n) {
-  return tn(e, { weekday: `short`, year: n ? void 0 : `numeric`, timeZone: t });
+function Dr(e, t, n) {
+  return ln(e, { weekday: `short`, year: n ? void 0 : `numeric`, timeZone: t });
 }
-function kr(e, t, n, r) {
+function Or(e, t, n, r) {
   return (
     (n ||= X.default.tz.guess()),
     X.default.unix(e).tz(n).isSame(X.default.unix(t).tz(n), r)
   );
 }
-var Ar = c((e) => {
+var kr = c((e) => {
     let { dateAndTime: t, bSingleLine: n, bOnlyTime: r, bOnlyDate: i } = e,
-      a = Cn(),
+      a = Ln(),
       o = !r && !!t,
       s = !i && !!t,
-      c = o && Or(t, a),
+      c = o && Dr(t, a),
       l = e.stylesmodule ? { ...Y, ...e.stylesmodule } : Y;
     return n
       ? (0, J.jsxs)(`span`, {
@@ -485,7 +484,7 @@ var Ar = c((e) => {
           children: [
             o && c,
             o && s ? (0, J.jsx)(`span`, { children: `\xA0` }) : void 0,
-            !!(t && s) && Dr(t, s, a),
+            !!(t && s) && Er(t, s, a),
           ],
         })
       : (0, J.jsxs)(`div`, {
@@ -501,27 +500,27 @@ var Ar = c((e) => {
                   ` `,
                   (0, J.jsx)(`span`, {
                     className: l.At,
-                    children: z(`#EventDisplay_DateAndTimeCombiner`),
+                    children: W(`#EventDisplay_DateAndTimeCombiner`),
                   }),
                 ],
               }),
             (0, J.jsx)(`div`, {
               className: l.LocalizedTime,
-              children: !!(t && s) && Dr(t, s, a),
+              children: !!(t && s) && Er(t, s, a),
             }),
           ],
         });
   }),
-  jr = (e) => {
+  Ar = (e) => {
     let t = (0, J.jsx)(`div`, {
       className: e.stylesmodule?.DateToolTip,
-      children: (0, J.jsx)(Ar, {
+      children: (0, J.jsx)(kr, {
         dateAndTime: e.rtFullDate,
         bSingleLine: !0,
         stylesmodule: e.stylesmodule,
       }),
     });
-    return (0, J.jsx)($t, {
+    return (0, J.jsx)(Vt, {
       toolTipContent: t,
       direction: `top`,
       className: e.className,
@@ -529,10 +528,10 @@ var Ar = c((e) => {
       children: e.children,
     });
   },
-  Mr = c((e) => {
+  jr = c((e) => {
     let { startDateAndTime: t, endDateAndTime: n = 0 } = e,
       r = e.stylesmodule ? { ...Y, ...e.stylesmodule } : Y,
-      i = Cn(),
+      i = Ln(),
       a = C(),
       o = e.bHideEndTime || e.endDateAndTime == null || e.endDateAndTime < 1;
     if (t == null || t == 0)
@@ -541,9 +540,9 @@ var Ar = c((e) => {
         children: [
           (0, J.jsx)(`span`, {
             className: r.RightSideTitles,
-            children: z(`#EventDisplay_TimeRange`),
+            children: W(`#EventDisplay_TimeRange`),
           }),
-          z(`#EventDisplay_TimeDisplayNone`),
+          W(`#EventDisplay_TimeDisplayNone`),
         ],
       });
     if (o)
@@ -553,7 +552,7 @@ var Ar = c((e) => {
           (0, J.jsxs)(`div`, {
             className: r.RightSideTitles,
             children: [
-              z(
+              W(
                 t < a
                   ? `#EventDisplay_TimeInPast`
                   : `#EventDisplay_TimeUpcoming`,
@@ -561,11 +560,11 @@ var Ar = c((e) => {
               `\xA0`,
             ],
           }),
-          (0, J.jsx)(Ar, { stylesmodule: r, dateAndTime: t }),
+          (0, J.jsx)(kr, { stylesmodule: r, dateAndTime: t }),
         ],
       });
     let s = t <= a && a <= n,
-      c = kr(t, n, i, `day`);
+      c = Or(t, n, i, `day`);
     return (0, J.jsxs)(`div`, {
       className: r.MultiDateAndTime,
       children: [
@@ -574,7 +573,7 @@ var Ar = c((e) => {
           children: [
             (0, J.jsx)(`span`, {
               className: r.RightSideTitles,
-              children: z(
+              children: W(
                 t >= a
                   ? `#EventDisplay_TimeBeginsOn`
                   : n >= a
@@ -582,7 +581,7 @@ var Ar = c((e) => {
                     : `#EventDisplay_TimeBeginsOn_StartAndEnd_Past`,
               ),
             }),
-            (0, J.jsx)(Ar, {
+            (0, J.jsx)(kr, {
               stylesmodule: r,
               bSingleLine: !0,
               dateAndTime: t,
@@ -594,13 +593,13 @@ var Ar = c((e) => {
           children: [
             (0, J.jsx)(`span`, {
               className: r.RightSideTitles,
-              children: z(
+              children: W(
                 n < a
                   ? `#EventDisplay_TimeEndsOn_Past`
                   : `#EventDisplay_TimeEndsOn`,
               ),
             }),
-            (0, J.jsx)(Ar, {
+            (0, J.jsx)(kr, {
               stylesmodule: r,
               bSingleLine: !0,
               bOnlyTime: c,
@@ -612,17 +611,17 @@ var Ar = c((e) => {
           (0, J.jsx)(`span`, {
             className: r.ActiveEvent,
             children: (0, J.jsx)(`span`, {
-              className: P(r.RightSideTitles, r.ActiveEventCallOut),
-              children: z(`#Time_Now`),
+              className: F(r.RightSideTitles, r.ActiveEventCallOut),
+              children: W(`#Time_Now`),
             }),
           }),
       ],
     });
   }),
-  Nr = c((e) => {
+  Mr = c((e) => {
     let { startDateAndTime: t, endDateAndTime: n, bHideEndTime: r } = e,
       i = e.stylesmodule ? { ...Y, ...e.stylesmodule } : Y,
-      a = Cn(),
+      a = Ln(),
       o = C();
     if (t == null || t == 0)
       return (0, J.jsxs)(`div`, {
@@ -630,23 +629,23 @@ var Ar = c((e) => {
         children: [
           (0, J.jsx)(`span`, {
             className: i.RightSideTitles,
-            children: z(`#EventDisplay_TimeRange`),
+            children: W(`#EventDisplay_TimeRange`),
           }),
-          z(`#EventDisplay_TimeDisplayNone`),
+          W(`#EventDisplay_TimeDisplayNone`),
         ],
       });
-    let s = kr(t, o, a, `year`),
+    let s = Or(t, o, a, `year`),
       c = (0, J.jsx)(`div`, {
         className: i.ShortDateAndTime,
-        children: Or(t, a, s),
+        children: Dr(t, a, s),
       }),
-      l = (0, J.jsxs)(jr, {
+      l = (0, J.jsxs)(Ar, {
         rtFullDate: t,
         stylesmodule: i,
         children: [
           (0, J.jsx)(`div`, {
             className: i.RightSideTitles,
-            children: z(
+            children: W(
               t < o ? `#EventDisplay_TimeInPast` : `#EventDisplay_TimeUpcoming`,
             ),
           }),
@@ -655,18 +654,18 @@ var Ar = c((e) => {
       });
     if (
       (o < t &&
-        t < o + Bt.PerWeek &&
-        (l = (0, J.jsx)(jr, {
+        t < o + Mt.PerWeek &&
+        (l = (0, J.jsx)(Ar, {
           rtFullDate: t,
           stylesmodule: i,
           children: (0, J.jsx)(`div`, {
             className: i.RightSideTitles,
-            children: wn(
+            children: vn(
               `#EventDisplay_EventUpcoming_WithDateAndTime`,
               c,
               (0, J.jsxs)(`div`, {
                 className: i.ShortDateAndTime,
-                children: [Dr(t, !1, a), ` `],
+                children: [Er(t, !1, a), ` `],
               }),
             ),
           }),
@@ -676,42 +675,42 @@ var Ar = c((e) => {
       return l;
     let u = t <= o && o <= n;
     u &&
-      (l = (0, J.jsx)(jr, {
+      (l = (0, J.jsx)(Ar, {
         rtFullDate: t,
         className: i.ActiveEvent,
         stylesmodule: i,
         children: (0, J.jsx)(`span`, {
           className: i.ActiveEventCallOut,
-          children: z(`#Time_Now`),
+          children: W(`#Time_Now`),
         }),
       }));
     let d = null,
       f = u ? n - o : n - t;
-    if (f <= Bt.PerDay) {
+    if (f <= Mt.PerDay) {
       let e = (0, J.jsx)(`div`, {
         className: i.ShortDateAndTime,
-        children: Lt(f, !0),
+        children: En(f, !0),
       });
       d =
         n < o
           ? (0, J.jsxs)(`div`, {
               className: i.RightSideTitles,
-              children: [z(`#EventDisplay_TimeEndsOn_Ran`), e],
+              children: [W(`#EventDisplay_TimeEndsOn_Ran`), e],
             })
           : (0, J.jsx)(`div`, {
               className: i.RightSideTitles,
-              children: wn(
+              children: vn(
                 u ? `#EventDisplay_TimeLeft` : `#EventDisplay_RunsForDuration`,
                 e,
               ),
             });
     } else {
-      let e = kr(n, o, a, `year`);
+      let e = Or(n, o, a, `year`);
       d = (0, J.jsxs)(q.Fragment, {
         children: [
           (0, J.jsx)(`div`, {
             className: i.RightSideTitles,
-            children: z(
+            children: W(
               n < o
                 ? `#EventDisplay_TimeEndsOn_Past`
                 : `#EventDisplay_TimeEndsOn`,
@@ -719,18 +718,18 @@ var Ar = c((e) => {
           }),
           (0, J.jsx)(`div`, {
             className: i.ShortDateAndTime,
-            children: Or(n, a, e),
+            children: Dr(n, a, e),
           }),
         ],
       });
     }
-    let p = (0, J.jsx)(jr, { rtFullDate: n, stylesmodule: i, children: d });
+    let p = (0, J.jsx)(Ar, { rtFullDate: n, stylesmodule: i, children: d });
     return (0, J.jsxs)(`div`, {
       className: i.ShortDateRange,
       children: [l, p],
     });
   });
-async function Pr(e, t) {
+async function Nr(e, t) {
   let n = await ze.GetCommunityInventory(e, { filter_appids: [t] });
   if (n.GetEResult() != 1)
     throw Error(
@@ -738,39 +737,36 @@ async function Pr(e, t) {
     );
   return n.Body().toObject().items ?? [];
 }
-var Fr;
-function Ir() {
-  let e = zt();
-  if (e) return e.GetServiceTransport();
-  if (!Fr) {
-    let e = Bn(`read_inventory_token`, `application_config`);
-    Fr = _t(e ? new Gt(H.WEBAPI_BASE_URL, e) : Tt());
-  }
-  return Fr.GetServiceTransport();
+var Pr;
+function Fr() {
+  let e = Ft();
+  return e
+    ? e.GetServiceTransport()
+    : ((Pr ||= ht(new $t(V.WEBAPI_BASE_URL))), Pr.GetServiceTransport());
 }
-async function Lr(e) {
-  return Pr(Ir(), e);
+async function Ir(e) {
+  return Nr(Fr(), e);
 }
-var Rr = 3e3,
-  zr = 5e3;
-function Br(e) {
+var Lr = 3e3,
+  Rr = 5e3;
+function zr(e) {
   return [`QuestCommunityInventory`, e];
 }
-function Vr(e) {
+function Br(e) {
   return {
-    queryKey: Br(e),
-    queryFn: () => Lr(e),
+    queryKey: zr(e),
+    queryFn: () => Ir(e),
     enabled: !!e,
     staleTime: 1 / 0,
     retry: !1,
   };
 }
-function Hr(e) {
-  let { data: t } = m(Vr(e));
+function Vr(e) {
+  let { data: t } = m(Br(e));
   return t;
 }
-function Ur(e, t) {
-  let n = Hr(e);
+function Hr(e, t) {
+  let n = Vr(e);
   return {
     communityItem: (0, q.useMemo)(
       () => n?.find((n) => n.appid == e && n.item_type == t),
@@ -779,25 +775,25 @@ function Ur(e, t) {
     bLoaded: n != null,
   };
 }
-function Wr() {
+function Ur() {
   let e = h();
-  return s({ mutationFn: (t) => Kr(e, t.appid, t.fnBHasExpectedItems) });
+  return s({ mutationFn: (t) => Gr(e, t.appid, t.fnBHasExpectedItems) });
 }
-var Gr = new WeakMap();
-function Kr(e, t, n) {
-  if (!t || n(e.getQueryData(Br(t)) ?? [])) return Promise.resolve();
-  let r = Gr.get(e);
-  r || ((r = new Map()), Gr.set(e, r));
+var Wr = new WeakMap();
+function Gr(e, t, n) {
+  if (!t || n(e.getQueryData(zr(t)) ?? [])) return Promise.resolve();
+  let r = Wr.get(e);
+  r || ((r = new Map()), Wr.set(e, r));
   let i = r.get(t);
-  return (i || ((i = qr(e, t, n).finally(() => r?.delete(t))), r.set(t, i)), i);
+  return (i || ((i = Kr(e, t, n).finally(() => r?.delete(t))), r.set(t, i)), i);
 }
-async function qr(e, t, n) {
-  let r = [0, Rr, Jr()];
+async function Kr(e, t, n) {
+  let r = [0, Lr, qr()];
   for (let i of r) {
-    i > 0 && (await Yr(i));
+    i > 0 && (await Jr(i));
     let r;
     try {
-      ((r = await Lr(t)), e.setQueryData(Br(t), r));
+      ((r = await Ir(t)), e.setQueryData(zr(t), r));
     } catch (e) {
       console.error(
         `Re-reading the community inventory for app ` + t + ` failed`,
@@ -807,28 +803,28 @@ async function qr(e, t, n) {
     if (n(r ?? [])) return;
   }
 }
-function Jr() {
-  return zr + Math.floor(Math.random() * 1e4);
+function qr() {
+  return Rr + Math.floor(Math.random() * 1e4);
 }
-function Yr(e) {
+function Jr(e) {
   return new Promise((t) => setTimeout(t, e));
 }
-function Xr(e, t, n) {
-  e.setQueryData(Br(t), n);
+function Yr(e, t, n) {
+  e.setQueryData(zr(t), n);
 }
-var Zr = `minigamev2/itemdefs`,
-  Qr = `appid`,
-  $r = `editor`;
-function ei() {
-  return (typeof self < `u` ? self.origin + `/` : ``) === H.STORE_BASE_URL
-    ? H.STORE_BASE_URL
-    : H.COMMUNITY_BASE_URL;
+var Xr = `minigamev2/itemdefs`,
+  Zr = `appid`,
+  Qr = `editor`;
+function $r() {
+  return (typeof self < `u` ? self.origin + `/` : ``) === V.STORE_BASE_URL
+    ? V.STORE_BASE_URL
+    : V.COMMUNITY_BASE_URL;
 }
-async function ti(e, t) {
+async function ei(e, t) {
   if (!e) return [];
-  let n = new URLSearchParams({ [Qr]: String(e), l: H.LANGUAGE });
-  t && n.set($r, `1`);
-  let r = `${ei()}${Zr}?${n}`,
+  let n = new URLSearchParams({ [Zr]: String(e), l: V.LANGUAGE });
+  t && n.set(Qr, `1`);
+  let r = `${$r()}${Xr}?${n}`,
     i = await fetch(r, { credentials: t ? `include` : `same-origin` });
   if (!i.ok) throw Error(`${r} answered ${i.status}`);
   let a = await i.json();
@@ -837,29 +833,29 @@ async function ti(e, t) {
     `Community item definitions for app ` + e + ` answered ` + a?.success,
   );
 }
-function ni(e, t) {
+function ti(e, t) {
   return [`MinigameCommunityItemDefs`, e, !!t];
 }
-function ri(e, t) {
+function ni(e, t) {
   return {
-    queryKey: ni(e, t),
-    queryFn: () => ti(e, t),
+    queryKey: ti(e, t),
+    queryFn: () => ei(e, t),
     enabled: !!e,
     retry: !1,
   };
 }
-function ii(e, t) {
-  let { data: n } = m(ri(e, t));
+function ri(e, t) {
+  let { data: n } = m(ni(e, t));
   return n;
 }
-function ai(e, t, n) {
-  let r = ii(e, n);
+function ii(e, t, n) {
+  let r = ri(e, n);
   return (0, q.useMemo)(
     () => r?.find((r) => (n || r.active) && r.appid == e && r.item_type == t),
     [r, e, t, n],
   );
 }
-function oi(e) {
+function ai(e) {
   let {
     appid: t,
     item_image_small: n,
@@ -869,9 +865,9 @@ function oi(e) {
     item_title: o,
   } = e;
   if (i && a) {
-    let r = `${H.MEDIA_CDN_COMMUNITY_URL}images/items/${t}/${n}`,
-      o = `${H.MEDIA_CDN_COMMUNITY_URL}images/items/${t}/${a}`,
-      s = `${H.MEDIA_CDN_COMMUNITY_URL}images/items/${t}/${i}`;
+    let r = `${V.MEDIA_CDN_COMMUNITY_URL}images/items/${t}/${n}`,
+      o = `${V.MEDIA_CDN_COMMUNITY_URL}images/items/${t}/${a}`,
+      s = `${V.MEDIA_CDN_COMMUNITY_URL}images/items/${t}/${i}`;
     return (0, J.jsx)(J.Fragment, {
       children: (0, J.jsxs)(`video`, {
         muted: !0,
@@ -883,57 +879,57 @@ function oi(e) {
         className: e.videoClassName,
         children: [
           (0, J.jsx)(`source`, { src: o, type: `video/webm` }),
-          !H.IN_CLIENT && (0, J.jsx)(`source`, { src: s, type: `video/mp4` }),
+          !V.IN_CLIENT && (0, J.jsx)(`source`, { src: s, type: `video/mp4` }),
         ],
       }),
     });
   }
   {
-    let i = `${H.MEDIA_CDN_COMMUNITY_URL}images/items/${t}/${n || r}`;
+    let i = `${V.MEDIA_CDN_COMMUNITY_URL}images/items/${t}/${n || r}`;
     return (0, J.jsx)(`img`, { className: e.className, src: i, alt: o });
   }
 }
-function si(e) {
+function oi(e) {
   let { appid: t, community_item_type: n, bForEdit: r } = e,
-    i = ai(t, n, r),
+    i = ii(t, n, r),
     a =
       i && !i.active
         ? (0, J.jsx)(`div`, {
             className: je,
-            children: z(`#Sale_Section_RewardShelf_ItemInActiveWarning`),
+            children: W(`#Sale_Section_RewardShelf_ItemInActiveWarning`),
           })
         : void 0;
   return i
-    ? (0, J.jsxs)(J.Fragment, { children: [(0, J.jsx)(oi, { ...i }), a] })
-    : (0, J.jsx)(D, { size: `small`, string: z(`#Loading`) });
+    ? (0, J.jsxs)(J.Fragment, { children: [(0, J.jsx)(ai, { ...i }), a] })
+    : (0, J.jsx)(D, { size: `small`, string: W(`#Loading`) });
 }
-function ci(e) {
+function si(e) {
   let { section: t, rewardDef: n, language: r } = e,
-    i = ai(n.appid ?? 0, n.community_item_type ?? 0),
+    i = ii(n.appid ?? 0, n.community_item_type ?? 0),
     [a] = p(() => [!!t.rewards?.show_reward_item_name]),
     o;
   switch (n.community_class) {
     case 14:
     case 15:
-      o = `${H.COMMUNITY_BASE_URL}my/edit/avatar`;
+      o = `${V.COMMUNITY_BASE_URL}my/edit/avatar`;
       break;
     case 1:
-      o = `${H.COMMUNITY_BASE_URL}my/edit/favoritebadge`;
+      o = `${V.COMMUNITY_BASE_URL}my/edit/favoritebadge`;
       break;
     case 3:
     case 8:
-      o = `${H.COMMUNITY_BASE_URL}my/edit/background`;
+      o = `${V.COMMUNITY_BASE_URL}my/edit/background`;
       break;
     case 13:
-      o = `${H.COMMUNITY_BASE_URL}my/edit/miniprofile`;
+      o = `${V.COMMUNITY_BASE_URL}my/edit/miniprofile`;
       break;
     case 11:
-      o = `${H.COMMUNITY_BASE_URL}chat`;
+      o = `${V.COMMUNITY_BASE_URL}chat`;
   }
   return (0, J.jsxs)(`a`, {
     href: o,
     children: [
-      (0, J.jsx)(si, {
+      (0, J.jsx)(oi, {
         appid: n.appid ?? 0,
         community_item_type: n.community_item_type ?? 0,
       }),
@@ -941,18 +937,18 @@ function ci(e) {
     ],
   });
 }
-var li = `sQ3oyZUR-zg-`,
-  ui = `xlE3GjrXwxc-`,
-  di = `-kwnh0mPXe8-`;
-function fi(e) {
+var ci = `sQ3oyZUR-zg-`,
+  li = `xlE3GjrXwxc-`,
+  ui = `-kwnh0mPXe8-`;
+function di(e) {
   let t = Be(),
     { bLoading: n } = t,
     { className: r, bPreviewMode: i, rewardType: a } = e,
-    [o, s, c] = N();
+    [o, s, c] = I();
   return (0, J.jsxs)(J.Fragment, {
     children: [
-      (0, J.jsx)(R, {
-        className: P(`CSSClaimItemButton`, r),
+      (0, J.jsx)(H, {
+        className: F(`CSSClaimItemButton`, r),
         onClick: () => {
           t.bCanClaimNewItem
             ? s()
@@ -965,42 +961,42 @@ function fi(e) {
         },
         disabled: n,
         children: n
-          ? (0, J.jsx)(D, { string: z(`#Loading`), size: `small` })
-          : (0, J.jsx)(pi, { claimState: t }),
+          ? (0, J.jsx)(D, { string: W(`#Loading`), size: `small` })
+          : (0, J.jsx)(fi, { claimState: t }),
       }),
-      (0, J.jsx)(G, {
+      (0, J.jsx)(R, {
         active: o,
-        children: (0, J.jsx)(mi, { rewardType: a, closeModal: c }),
+        children: (0, J.jsx)(pi, { rewardType: a, closeModal: c }),
       }),
     ],
   });
 }
-function pi(e) {
+function fi(e) {
   let { claimState: t, strButtonOverride: n, rewardType: r } = e;
   if (t.bAlreadyClaimedCurrentItem)
     return (0, J.jsxs)(`div`, {
-      className: P(li, `CSSClaimedState`),
+      className: F(ci, `CSSClaimedState`),
       children: [
-        (0, J.jsx)(On, {}),
+        (0, J.jsx)(xn, {}),
         (0, J.jsxs)(`span`, {
-          children: [` `, n || z(`#Sale_ClaimableReward_AlreadyClaimed`)],
+          children: [` `, n || W(`#Sale_ClaimableReward_AlreadyClaimed`)],
         }),
       ],
     });
-  let i = z(`#Sale_ClaimableReward_generic`);
+  let i = W(`#Sale_ClaimableReward_generic`);
   switch (t?.community_item_class || r) {
     case 11:
-      i = z(`#Sale_ClaimableReward_sticker`);
+      i = W(`#Sale_ClaimableReward_sticker`);
       break;
     case 8:
-      i = z(`#Sale_ClaimableReward_profilemodifier`);
+      i = W(`#Sale_ClaimableReward_profilemodifier`);
       break;
     case 15:
-      i = z(`#Sale_ClaimableReward_animatedavatar`);
+      i = W(`#Sale_ClaimableReward_animatedavatar`);
   }
   return (0, J.jsx)(`span`, { className: `CSSUnclaimedState`, children: i });
 }
-function mi(e) {
+function pi(e) {
   let { closeModal: t, rewardType: n } = e,
     { fnClaimItem: r } = Ve(),
     i = ke(),
@@ -1011,25 +1007,25 @@ function mi(e) {
       r()
         .then((e) => {
           if ((o(e), e.appid)) {
-            let t = z(`#Sale_ClaimableReward_completed_generic`),
+            let t = W(`#Sale_ClaimableReward_completed_generic`),
               r = a?.community_item_class || n;
             switch (r) {
               case 11:
-                t = z(`#Sale_ClaimableReward_completed_sticker`);
+                t = W(`#Sale_ClaimableReward_completed_sticker`);
                 break;
               case 8:
-                t = z(`#Sale_ClaimableReward_completed_profilemodifier`);
+                t = W(`#Sale_ClaimableReward_completed_profilemodifier`);
                 break;
               case 15:
-                t = z(`#Sale_ClaimableReward_completed_animatedavatar`);
+                t = W(`#Sale_ClaimableReward_completed_animatedavatar`);
             }
             (i.fnSetStrSuccess(`   `),
               i.fnSetElSuccess(
                 (0, J.jsxs)(`div`, {
-                  className: ui,
+                  className: li,
                   children: [
                     (0, J.jsx)(`span`, { children: t }),
-                    (0, J.jsx)(hi, {
+                    (0, J.jsx)(mi, {
                       appid: e.appid,
                       community_item_type: e.community_item_type,
                       rewardType: r,
@@ -1037,75 +1033,75 @@ function mi(e) {
                   ],
                 }),
               ));
-          } else i.fnSetStrError(z(`#Sale_ClaimableReward_Busy`));
+          } else i.fnSetStrError(W(`#Sale_ClaimableReward_Busy`));
         })
-        .catch(() => i.fnSetStrError(z(`#Sale_ClaimableReward_Busy`))));
+        .catch(() => i.fnSetStrError(W(`#Sale_ClaimableReward_Busy`))));
   }, [a?.community_item_class, i, r, n]);
-  let s = z(`#Sale_ClaimableReward_generic`);
+  let s = W(`#Sale_ClaimableReward_generic`);
   switch (a?.community_item_class || n) {
     case 11:
-      s = z(`#Sale_ClaimableReward_sticker`);
+      s = W(`#Sale_ClaimableReward_sticker`);
       break;
     case 8:
-      s = z(`#Sale_ClaimableReward_profilemodifier`);
+      s = W(`#Sale_ClaimableReward_profilemodifier`);
       break;
     case 15:
-      s = z(`#Sale_ClaimableReward_animatedavatar`);
+      s = W(`#Sale_ClaimableReward_animatedavatar`);
   }
   return (0, J.jsx)(Ae, { state: i, strDialogTitle: s, closeModal: t });
 }
-function hi(e) {
+function mi(e) {
   let { appid: t, community_item_type: n, rewardType: r } = e;
   return !t || !n
     ? null
     : (0, J.jsxs)(J.Fragment, {
         children: [
-          (0, J.jsx)(si, { appid: t, community_item_type: n }),
-          r == 8 && (0, J.jsx)(gi, { appid: t, community_item_type: n }),
+          (0, J.jsx)(oi, { appid: t, community_item_type: n }),
+          r == 8 && (0, J.jsx)(hi, { appid: t, community_item_type: n }),
         ],
       });
 }
-function gi(e) {
+function hi(e) {
   let { appid: t, community_item_type: n } = e,
-    r = Hr(t),
+    r = Vr(t),
     { mutate: i, isSuccess: a } = He();
   if (!r) return null;
   let o = r.find((e) => e.item_type == n);
   return o
     ? (0, J.jsxs)(`div`, {
-        className: di,
+        className: ui,
         children: [
           a
             ? (0, J.jsx)(`div`, {
-                children: z(
+                children: W(
                   `#Sale_ClaimableReward_profilemodifier_apply_success`,
                 ),
               })
-            : (0, J.jsx)(R, {
+            : (0, J.jsx)(H, {
                 onClick: () => i(o),
-                children: z(`#Sale_ClaimableReward_profilemodifier_apply`),
+                children: W(`#Sale_ClaimableReward_profilemodifier_apply`),
               }),
-          (0, J.jsx)(_n, {
-            href: `${H.COMMUNITY_BASE_URL}profiles/${B.steamid}`,
-            children: z(`#Sale_ClaimableReward_profilemodifier_view`),
+          (0, J.jsx)(un, {
+            href: `${V.COMMUNITY_BASE_URL}profiles/${z.steamid}`,
+            children: W(`#Sale_ClaimableReward_profilemodifier_view`),
           }),
         ],
       })
     : (0, J.jsxs)(`div`, {
         children: [
-          (0, J.jsx)(_n, {
-            href: `${H.COMMUNITY_BASE_URL}profiles/${B.steamid}/edit/goldenprofile`,
-            children: z(`#Sale_ClaimableReward_profilemodifier_choose`),
+          (0, J.jsx)(un, {
+            href: `${V.COMMUNITY_BASE_URL}profiles/${z.steamid}/edit/goldenprofile`,
+            children: W(`#Sale_ClaimableReward_profilemodifier_choose`),
           }),
-          (0, J.jsx)(_n, {
-            href: `${H.COMMUNITY_BASE_URL}profiles/${B.steamid}`,
-            children: z(`#Sale_ClaimableReward_profilemodifier_view`),
+          (0, J.jsx)(un, {
+            href: `${V.COMMUNITY_BASE_URL}profiles/${z.steamid}`,
+            children: W(`#Sale_ClaimableReward_profilemodifier_view`),
           }),
         ],
       });
 }
-var _i = q.lazy(() =>
-  jt(
+var gi = q.lazy(() =>
+  _t(
     () =>
       import(`./chunk~1be18041c2.js`).then((e) => ({
         default: e.ShareEventDialogBody,
@@ -1120,32 +1116,32 @@ var _i = q.lazy(() =>
     import.meta.url,
   ),
 );
-function vi(e) {
+function _i(e) {
   let { bActive: t, ...n } = e;
-  return (0, J.jsx)(G, {
+  return (0, J.jsx)(R, {
     active: t,
     children: (0, J.jsx)(q.Suspense, {
       fallback: null,
-      children: (0, J.jsx)(_i, { ...n }),
+      children: (0, J.jsx)(gi, { ...n }),
     }),
   });
 }
-function yi(e) {
+function vi(e) {
   let { eventModel: t, emoticonStore: n } = e,
-    [r, i, a] = N(),
+    [r, i, a] = I(),
     o = ge(t);
   return (0, J.jsxs)(J.Fragment, {
     children: [
-      (0, J.jsxs)(F, {
+      (0, J.jsxs)(A, {
         focusable: !0,
-        className: P(be, ye, $e),
+        className: F(be, ye, $e),
         onActivate: i,
         children: [
-          (0, J.jsx)(Wn, { className: We }),
-          (0, J.jsx)(`span`, { className: at, children: z(`#Button_Share`) }),
+          (0, J.jsx)(Un, { className: We }),
+          (0, J.jsx)(`span`, { className: at, children: W(`#Button_Share`) }),
         ],
       }),
-      (0, J.jsx)(vi, {
+      (0, J.jsx)(_i, {
         eventModel: t,
         strEventLink: o ?? ``,
         bActive: r,
@@ -1155,21 +1151,21 @@ function yi(e) {
     ],
   });
 }
-async function bi(e, t) {
+async function yi(e, t) {
   let n = new URLSearchParams();
   (n.append(`page_action`, String(e)),
-    n.append(`snr`, W.SNR),
+    n.append(`snr`, G.SNR),
     n.append(`uint_data`, String(t)),
-    n.append(`str_data`, xi()));
+    n.append(`str_data`, bi()));
   try {
-    await fetch(W.STORE_BASE_URL + `events/ajaxreportnewshubstats/`, {
+    await fetch(G.STORE_BASE_URL + `events/ajaxreportnewshubstats/`, {
       method: `POST`,
       body: n,
     });
   } catch {}
 }
-function xi() {
-  if (W.IN_CLIENT) return `steam`;
+function bi() {
+  if (G.IN_CLIENT) return `steam`;
   let e = navigator.userAgent;
   return /iPhone|iPad|iPod/i.test(e) ||
     (/Macintosh/i.test(e) && /Safari/i.test(e))
@@ -1197,32 +1193,32 @@ var Z = (function (e) {
       e
     );
   })({}),
-  Si = { nFutureViewedIndex: 0, nPastViewedIndex: 0, nLastRecordedFilter: 0 };
-function Ci() {
+  xi = { nFutureViewedIndex: 0, nPastViewedIndex: 0, nLastRecordedFilter: 0 };
+function Si() {
   return [`EventCalendarTrackingProgress`];
 }
-function wi(e) {
-  return e.getQueryData(Ci()) ?? Si;
+function Ci(e) {
+  return e.getQueryData(Si()) ?? xi;
 }
-function Ti(e, t) {
-  (e.setQueryDefaults(Ci(), { staleTime: 1 / 0, gcTime: 1 / 0 }),
-    e.setQueryData(Ci(), (e) => ({ ...(e ?? Si), ...t })));
+function wi(e, t) {
+  (e.setQueryDefaults(Si(), { staleTime: 1 / 0, gcTime: 1 / 0 }),
+    e.setQueryData(Si(), (e) => ({ ...(e ?? xi), ...t })));
 }
-function Ei(e, t, n) {
+function Ti(e, t, n) {
   return (clearTimeout(e), setTimeout(n, t));
 }
-function Di(e) {
-  bi(19, e);
+function Ei(e) {
+  yi(19, e);
 }
-function Oi(e, t) {
-  Ti(e, {
-    schFilter: Ei(wi(e).schFilter, 1e3, () => {
-      t != wi(e).nLastRecordedFilter &&
-        (Ti(e, { nLastRecordedFilter: t }), bi(16, t));
+function Di(e, t) {
+  wi(e, {
+    schFilter: Ti(Ci(e).schFilter, 1e3, () => {
+      t != Ci(e).nLastRecordedFilter &&
+        (wi(e, { nLastRecordedFilter: t }), yi(16, t));
     }),
   });
 }
-function ki(e, t, n, r) {
+function Oi(e, t, n, r) {
   let i = 0,
     a = 0,
     o,
@@ -1234,18 +1230,18 @@ function ki(e, t, n, r) {
     a++;
   }
   if (o === void 0 || !s) return;
-  let c = wi(e);
+  let c = Ci(e);
   if (o < i) {
     let t = i - o;
     if (c.nFutureViewedIndex >= t) return;
-    Ti(e, {
+    wi(e, {
       nFutureViewedIndex: t,
-      schFuture: Ei(c.schFuture, 500, () => {
-        bi(
+      schFuture: Ti(c.schFuture, 500, () => {
+        yi(
           18,
           Math.min(t, 4095) |
             (Math.min(i, 255) << 12) |
-            (Math.min(Ai(r), 2047) << 20),
+            (Math.min(ki(r), 2047) << 20),
         );
       }),
     });
@@ -1254,34 +1250,34 @@ function ki(e, t, n, r) {
   let l = o - i;
   if (c.nPastViewedIndex >= l) return;
   let u = Math.floor((r - s.start_time) / 86400);
-  Ti(e, {
+  wi(e, {
     nPastViewedIndex: l,
-    schPast: Ei(c.schPast, 500, () => {
-      bi(
+    schPast: Ti(c.schPast, 500, () => {
+      yi(
         17,
         Math.min(l, 4095) |
           (Math.min(u, 255) << 12) |
-          (Math.min(Ai(r), 2047) << 20),
+          (Math.min(ki(r), 2047) << 20),
       );
     }),
   });
 }
-function Ai(e) {
+function ki(e) {
   return Math.max(0, Math.floor(Date.now() / 1e3 - e));
 }
-function ji() {
+function Ai() {
   let e = h(),
     { mutate: t } = s({
       mutationFn: async (t) => {
         switch (t.type) {
           case `interaction`:
-            Di(t.interaction);
+            Ei(t.interaction);
             break;
           case `filter-change`:
-            Oi(e, t.nFilterBitMask);
+            Di(e, t.nFilterBitMask);
             break;
           case `event-viewed`:
-            ki(e, t.gidEvent, t.rgItemsInView, t.rtCalendarInit);
+            Oi(e, t.gidEvent, t.rgItemsInView, t.rtCalendarInit);
         }
       },
     });
@@ -1301,17 +1297,17 @@ function ji() {
     [t],
   );
 }
-function Mi(e, t) {
+function ji(e, t) {
   return [`GetClanAnnouncementVoteForUser`, t, e];
 }
-function Ni(e, t, n, r) {
+function Mi(e, t, n, r) {
   let i = h(),
-    a = Mi(e, B.accountid),
+    a = ji(e, z.accountid),
     { data: o } = m({
       queryKey: a,
       queryFn: async () => await n.GetMyEventVote(e),
       initialData: r?.initialVote,
-      enabled: !!e && !!B.accountid && (r?.bAsk ?? !0),
+      enabled: !!e && !!z.accountid && (r?.bAsk ?? !0),
       staleTime: 1 / 0,
       gcTime: 1 / 0,
     }),
@@ -1330,24 +1326,24 @@ function Ni(e, t, n, r) {
     },
   };
 }
-function Pi(e, t) {
+function Ni(e, t) {
   if (e.length == 0) return;
-  let n = t ?? Kt(`SetMyEventVotes`);
+  let n = t ?? Et(`SetMyEventVotes`);
   n &&
     e.forEach((e) =>
-      n.setQueryData(Mi(e.gidAnnouncement, B.accountid), e.vote),
+      n.setQueryData(ji(e.gidAnnouncement, z.accountid), e.vote),
     );
 }
-var Fi = `partnereventaction/myvote`,
-  Ii = `partnereventaction/rateevent`;
-async function Li(e) {
-  let t = H.STORE_BASE_URL + Fi + `?gid=` + encodeURIComponent(e),
+var Pi = `partnereventaction/myvote`,
+  Fi = `partnereventaction/rateevent`;
+async function Ii(e) {
+  let t = V.STORE_BASE_URL + Pi + `?gid=` + encodeURIComponent(e),
     n = await fetch(t, { credentials: `include` });
   if (!n.ok) throw Error(`${t} answered ${n.status}`);
   return (await n.json()).vote ?? null;
 }
-async function Ri(e, t, n) {
-  let r = H.STORE_BASE_URL + Ii,
+async function Li(e, t, n) {
+  let r = V.STORE_BASE_URL + Fi,
     i = await fetch(r, {
       method: `POST`,
       credentials: `include`,
@@ -1360,65 +1356,65 @@ async function Ri(e, t, n) {
   if (!i.ok) throw Error(`${r} answered ${i.status}`);
   return (await i.json()).success ?? 2;
 }
-var zi = { GetMyEventVote: Li, RateEvent: Ri },
-  Bi = `notificationaction/usercontactmethods`;
-async function Vi() {
-  let e = H.STORE_BASE_URL + Bi,
+var Ri = { GetMyEventVote: Ii, RateEvent: Li },
+  zi = `notificationaction/usercontactmethods`;
+async function Bi() {
+  let e = V.STORE_BASE_URL + zi,
     t = await fetch(e, { credentials: `include` });
   if (!t.ok) throw Error(`${e} answered ${t.status}`);
   return await t.json();
 }
-var Hi = { bHasValidatedEmail: !1, bHasPushNotification: !1 };
-function Ui() {
-  let { data: e } = m(Gi());
-  return e ?? Hi;
+var Vi = { bHasValidatedEmail: !1, bHasPushNotification: !1 };
+function Hi() {
+  let { data: e } = m(Wi());
+  return e ?? Vi;
 }
-function Wi(e) {
+function Ui(e) {
   return [`useUserContactMethods`, e];
 }
-function Gi() {
+function Wi() {
   return {
-    queryKey: Wi(B.accountid),
-    queryFn: Vi,
-    enabled: !!B.logged_in,
+    queryKey: Ui(z.accountid),
+    queryFn: Bi,
+    enabled: !!z.logged_in,
     initialData: () => {
-      let e = Bn(`notificationstore`, `application_config`);
-      return qi(e) ? Ki(e) : void 0;
+      let e = Nn(`notificationstore`, `application_config`);
+      return Ki(e) ? Gi(e) : void 0;
     },
   };
 }
-function Ki(e) {
+function Gi(e) {
   return {
     bHasValidatedEmail: !!e.email_validated,
     bHasPushNotification: (e.mobile_device_count ?? 0) > 0,
   };
 }
-function qi(e) {
+function Ki(e) {
   let t = e;
   return (
     !!t && typeof t == `object` && typeof t.mobile_device_count == `number`
   );
 }
-var Ji = `_5AgZEgYk43o-`,
-  Yi = `_8D33ZtA7ymg-`,
-  Xi = `KtGRAufC8Rg-`,
-  Zi = `Kd1BYtvJHJU-`,
-  Qi = `N7OtL5zwQl8-`,
-  $i = `s1rk-Hqt8Vo-`,
-  ea = `LQdMT5i8LTs-`,
-  ta = `Es2eMo59RY8-`,
-  na = `QcOIba5EbY0-`,
-  ra = `Rudc0MPiyKA-`,
-  ia = `cVnNrHICBDo-`,
-  aa = `NOqR9p4DLhY-`,
-  oa = `kuZjNUoyxrA-`;
-function sa(e) {
+var qi = `_5AgZEgYk43o-`,
+  Ji = `_8D33ZtA7ymg-`,
+  Yi = `KtGRAufC8Rg-`,
+  Xi = `Kd1BYtvJHJU-`,
+  Zi = `N7OtL5zwQl8-`,
+  Qi = `s1rk-Hqt8Vo-`,
+  $i = `LQdMT5i8LTs-`,
+  ea = `Es2eMo59RY8-`,
+  ta = `QcOIba5EbY0-`,
+  na = `Rudc0MPiyKA-`,
+  ra = `cVnNrHICBDo-`,
+  ia = `NOqR9p4DLhY-`,
+  aa = `kuZjNUoyxrA-`;
+function oa(e) {
   return (
     (e.bHasVerifiedEmail && e.bFollowsByEmail) ||
     (e.bHasPushNotification && e.bFollowsByPush)
   );
 }
-function ca(e) {
+function sa(e) {
   let {
       eventModel: t,
       rtNow: n,
@@ -1441,9 +1437,9 @@ function ca(e) {
         bOverlapVertical: !0,
         bDisablePopTop: !0,
         bMatchWidth: !0,
-        strClassName: P(Yi, Xi, xt),
+        strClassName: F(Ji, Yi, jt),
       };
-      ((f.current = Nt(a(p), d.current, e)),
+      ((f.current = Wt(a(p), d.current, e)),
         f.current.SetOnHideCallback(p),
         u(!0),
         c?.(`opened`));
@@ -1452,15 +1448,15 @@ function ca(e) {
       s ? (l ? p() : m(), e.stopPropagation(), e.preventDefault()) : o?.();
     },
     g = i && !l,
-    _ = sa(r);
+    _ = oa(r);
   return (t.startTime !== void 0 && t.startTime < n) || t.BIsUnlistedEvent()
     ? null
     : (0, J.jsxs)(`div`, {
-        className: P({
-          [ea]: !0,
+        className: F({
+          [$i]: !0,
           [Le]: !0,
-          [ta]: g,
-          [ra]: !g,
+          [ea]: g,
+          [na]: !g,
           ReminderSet: _,
           RemindMeWidget: !0,
         }),
@@ -1476,22 +1472,22 @@ function ca(e) {
           _ &&
             (0, J.jsx)(`div`, {
               className: `oz3mjoeUVmI-`,
-              children: (0, J.jsx)(On, {}),
+              children: (0, J.jsx)(xn, {}),
             }),
           g &&
             (0, J.jsx)(`div`, {
               className: `XaxmL5123ZA-`,
-              children: (0, J.jsx)(Xt, {}),
+              children: (0, J.jsx)(hn, {}),
             }),
           (0, J.jsx)(`div`, {
-            className: na,
-            children: z(`#EventDisplay_Reminder_SetReminder`),
+            className: ta,
+            children: W(`#EventDisplay_Reminder_SetReminder`),
           }),
-          (0, J.jsx)(`div`, { className: Xi }),
+          (0, J.jsx)(`div`, { className: Yi }),
         ],
       });
 }
-function la(e) {
+function ca(e) {
   let {
       eventModel: t,
       lang: n,
@@ -1507,7 +1503,7 @@ function la(e) {
     } = e,
     [f, p] = q.useState(!1),
     [m, h] = q.useState(void 0),
-    [g, _, v] = N(),
+    [g, _, v] = I(),
     y = async (e, n) => {
       if (t.GID && t.GID != `18446744073709551615`) {
         p(!0);
@@ -1532,19 +1528,19 @@ function la(e) {
       let e = encodeURIComponent(c),
         n = encodeURIComponent(S()),
         r = t.GetStartTimeAndDateUnixSeconds(),
-        i = ua(r),
-        a = ua(t.GetEndTimeAndDateUnixSeconds() || r + Bt.PerHour),
+        i = la(r),
+        a = la(t.GetEndTimeAndDateUnixSeconds() || r + Mt.PerHour),
         o =
-          (H.IN_CLIENT ? `steam://openurl_external/` : ``) +
+          (V.IN_CLIENT ? `steam://openurl_external/` : ``) +
           `https://calendar.google.com/calendar/r/eventedit?text=${e}&details=${n}&dates=${i}/${a}`;
-      return Ln(o);
+      return sn(o);
     },
     w = (e) => {
       let r = t.appid
           ? `app/` + t.appid
           : `group/` + t.clanSteamID.GetAccountID(),
-        i = `l=` + Ut(n);
-      return `${H.STORE_BASE_URL}${de()}/download/${r}/${e}/${t.GID}?${i}`;
+        i = `l=` + Lt(n);
+      return `${V.STORE_BASE_URL}${de()}/download/${r}/${e}/${t.GID}?${i}`;
     },
     {
       bHasVerifiedEmail: T,
@@ -1556,7 +1552,7 @@ function la(e) {
   return (0, J.jsxs)(`div`, {
     children: [
       (0, J.jsxs)(`div`, {
-        className: P(ea, s ? ta : ra, `RemindMeWidget`),
+        className: F($i, s ? ea : na, `RemindMeWidget`),
         role: `button`,
         tabIndex: 0,
         onClick: d,
@@ -1564,25 +1560,25 @@ function la(e) {
           (e.key === `Enter` || e.key === ` `) && (e.preventDefault(), d());
         },
         children: [
-          sa(i) &&
+          oa(i) &&
             (0, J.jsx)(`div`, {
               className: `oz3mjoeUVmI-`,
-              children: (0, J.jsx)(On, {}),
+              children: (0, J.jsx)(xn, {}),
             }),
           s &&
             (0, J.jsx)(`div`, {
               className: `XaxmL5123ZA-`,
-              children: (0, J.jsx)(Xt, {}),
+              children: (0, J.jsx)(hn, {}),
             }),
           (0, J.jsx)(`div`, {
-            className: na,
-            children: z(`#EventDisplay_Reminder_SetReminder`),
+            className: ta,
+            children: W(`#EventDisplay_Reminder_SetReminder`),
           }),
-          (0, J.jsx)(`div`, { className: ia }),
+          (0, J.jsx)(`div`, { className: ra }),
         ],
       }),
       (0, J.jsxs)(`div`, {
-        className: P(Ji, Zi, o && `_4kHkgBu8y8A-`),
+        className: F(qi, Xi, o && `_4kHkgBu8y8A-`),
         children: [
           f &&
             (0, J.jsx)(D, {
@@ -1593,29 +1589,29 @@ function la(e) {
           ne &&
             (0, J.jsx)(`div`, {
               className: `QivD6fzvu-Q-`,
-              children: wn(
+              children: vn(
                 `#EventDisplay_EventUpcoming_WithDateAndTime`,
-                tn(ne, Pt(new Date(ne * 1e3), new Date(r * 1e3))),
-                Dr(ne, !0),
+                ln(ne, Ct(new Date(ne * 1e3), new Date(r * 1e3))),
+                Er(ne, !0),
               ),
             }),
           (0, J.jsx)(`div`, {
-            className: aa,
-            children: z(`#EventDisplay_Reminder_GetNotification_Via`),
+            className: ia,
+            children: W(`#EventDisplay_Reminder_GetNotification_Via`),
           }),
           (0, J.jsxs)(`div`, {
-            className: P(Qi, !T && `jtgpkfFhOJ8-`),
+            className: F(Zi, !T && `jtgpkfFhOJ8-`),
             children: [
-              (0, J.jsx)(Jt, {
-                className: $i,
+              (0, J.jsx)(an, {
+                className: Qi,
                 bTopmost: !0,
-                toolTipContent: z(
+                toolTipContent: W(
                   T
                     ? `#EventReminder_NotifyByEmail_ttip`
                     : `#EventReminder_NotifyByEmail_Missing`,
                 ),
-                children: (0, J.jsx)(kn, {
-                  label: z(`#EventDisplay_Reminder_ViaEmail`),
+                children: (0, J.jsx)(Mn, {
+                  label: W(`#EventDisplay_Reminder_ViaEmail`),
                   disabled: !T,
                   checked: ee,
                   onChange: (e) => y(e, `email`),
@@ -1625,28 +1621,28 @@ function la(e) {
                 (0, J.jsx)(`div`, {
                   className: `_0UzWiVhBe8U-`,
                   children: (0, J.jsx)(`a`, {
-                    href: H.STORE_BASE_URL + `account/`,
-                    target: H.IN_CLIENT ? void 0 : `_blank`,
+                    href: V.STORE_BASE_URL + `account/`,
+                    target: V.IN_CLIENT ? void 0 : `_blank`,
                     onClick: () => u?.(`email-unverified`),
                     rel: `noreferrer`,
-                    children: z(`#EventReminder_NotifyByEmail_Missing_Add`),
+                    children: W(`#EventReminder_NotifyByEmail_Missing_Add`),
                   }),
                 }),
             ],
           }),
           (0, J.jsxs)(`div`, {
-            className: P(Qi, !E && `jtgpkfFhOJ8-`),
+            className: F(Zi, !E && `jtgpkfFhOJ8-`),
             children: [
-              (0, J.jsx)(Jt, {
-                className: $i,
+              (0, J.jsx)(an, {
+                className: Qi,
                 bTopmost: !0,
-                toolTipContent: z(
+                toolTipContent: W(
                   E
                     ? `#EventReminder_NotifyByMobile_ttip`
                     : `#EventReminder_NotifyByMobile_Missing`,
                 ),
-                children: (0, J.jsx)(kn, {
-                  label: z(`#EventDisplay_Reminder_ViaMobileApp`),
+                children: (0, J.jsx)(Mn, {
+                  label: W(`#EventDisplay_Reminder_ViaMobileApp`),
                   disabled: !E,
                   checked: te,
                   onChange: (e) => y(e, `push`),
@@ -1656,11 +1652,11 @@ function la(e) {
                 (0, J.jsx)(`div`, {
                   className: `_0UzWiVhBe8U-`,
                   children: (0, J.jsx)(`a`, {
-                    href: H.STORE_BASE_URL + `mobile/?show=steamapp`,
-                    target: H.IN_CLIENT ? void 0 : `_blank`,
+                    href: V.STORE_BASE_URL + `mobile/?show=steamapp`,
+                    target: V.IN_CLIENT ? void 0 : `_blank`,
                     onClick: () => u?.(`push-missing`),
                     rel: `noreferrer`,
-                    children: z(`#EventReminder_NotifyByMobile_Install`),
+                    children: W(`#EventReminder_NotifyByMobile_Install`),
                   }),
                 }),
             ],
@@ -1668,31 +1664,31 @@ function la(e) {
           (0, J.jsxs)(q.Fragment, {
             children: [
               (0, J.jsx)(`div`, {
-                className: aa,
-                children: z(`#EventDisplay_Reminder_AddToCalendar`),
+                className: ia,
+                children: W(`#EventDisplay_Reminder_AddToCalendar`),
               }),
               (0, J.jsxs)(`div`, {
-                className: oa,
+                className: aa,
                 children: [
                   (0, J.jsx)(`a`, {
-                    className: Qi,
+                    className: Zi,
                     href: w(`ics`),
                     onClick: () => u?.(`calendar-apple`),
-                    children: z(`#EventDisplay_Reminder_AppleCalendar_Short`),
+                    children: W(`#EventDisplay_Reminder_AppleCalendar_Short`),
                   }),
                   (0, J.jsx)(`a`, {
-                    className: Qi,
-                    target: H.IN_CLIENT ? void 0 : `_blank`,
+                    className: Zi,
+                    target: V.IN_CLIENT ? void 0 : `_blank`,
                     href: C(),
                     onClick: () => u?.(`calendar-google`),
                     rel: `noreferrer`,
-                    children: z(`#EventDisplay_Reminder_GoogleCalendar_Short`),
+                    children: W(`#EventDisplay_Reminder_GoogleCalendar_Short`),
                   }),
                   (0, J.jsx)(`a`, {
-                    className: Qi,
+                    className: Zi,
                     href: w(`outlook`),
                     onClick: () => u?.(`calendar-outlook`),
-                    children: z(`#EventDisplay_Reminder_OutlookCalendar_Short`),
+                    children: W(`#EventDisplay_Reminder_OutlookCalendar_Short`),
                   }),
                 ],
               }),
@@ -1701,11 +1697,11 @@ function la(e) {
           !1,
         ],
       }),
-      (0, J.jsx)(G, {
+      (0, J.jsx)(R, {
         active: g,
-        children: (0, J.jsx)(Mt, {
-          strTitle: z(`#EventDisplay_Reminder_FollowEvent_Error`),
-          strDescription: z(`#EventDisplay_Reminder_FollowEvent_ErrorDesc`),
+        children: (0, J.jsx)(Ut, {
+          strTitle: W(`#EventDisplay_Reminder_FollowEvent_Error`),
+          strDescription: W(`#EventDisplay_Reminder_FollowEvent_ErrorDesc`),
           closeModal: v,
           children: m,
         }),
@@ -1713,13 +1709,13 @@ function la(e) {
     ],
   });
 }
-function ua(e) {
+function la(e) {
   return new Date(e * 1e3)
     .toISOString()
     .replace(/[-:]/g, ``)
     .replace(/\.\d{3}Z$/, `Z`);
 }
-var da = (function (e) {
+var ua = (function (e) {
   return (
     (e[(e.k_ENotifyFlagNone = 0)] = `k_ENotifyFlagNone`),
     (e[(e.k_ENotifyFlagByEmail = 1)] = `k_ENotifyFlagByEmail`),
@@ -1727,38 +1723,38 @@ var da = (function (e) {
     e
   );
 })({});
-function fa(e, t) {
+function da(e, t) {
   let n = h(),
-    r = K(),
-    { data: i } = m(mr(e, n, r)),
-    a = Ui(),
-    o = ma(i, t);
+    r = k(),
+    { data: i } = m(pr(e, n, r)),
+    a = Hi(),
+    o = pa(i, t);
   return {
     bHasVerifiedEmail: a.bHasValidatedEmail,
     bHasPushNotification: a.bHasPushNotification,
-    bFollowsByEmail: (o & da.k_ENotifyFlagByEmail) != 0,
-    bFollowsByPush: (o & da.k_ENotifyFlagByPush) != 0,
+    bFollowsByEmail: (o & ua.k_ENotifyFlagByEmail) != 0,
+    bFollowsByPush: (o & ua.k_ENotifyFlagByPush) != 0,
   };
 }
-function pa(e, t) {
+function fa(e, t) {
   let n = h(),
-    r = mr(e, n, K());
+    r = pr(e, n, k());
   return async (i, a) => {
     if (!t) return;
     let o = n.getQueryData(r.queryKey),
-      s = a == `email` ? da.k_ENotifyFlagByEmail : da.k_ENotifyFlagByPush,
-      c = ma(o, t);
-    (await ha(e, t, i ? c | s : c & ~s),
+      s = a == `email` ? ua.k_ENotifyFlagByEmail : ua.k_ENotifyFlagByPush,
+      c = pa(o, t);
+    (await ma(e, t, i ? c | s : c & ~s),
       await n.invalidateQueries({ queryKey: r.queryKey }));
   };
 }
-function ma(e, t) {
+function pa(e, t) {
   let n = t ? (e?.event_followed?.indexOf(t) ?? -1) : -1;
   return n == -1 ? 0 : (e?.event_followed_flags?.[n] ?? 0);
 }
-async function ha(e, t, n) {
+async function ma(e, t, n) {
   let r = n == 0,
-    i = `${`${H.STORE_BASE_URL}events/`}${r ? `unfolloworunignoreevent` : `followorignoreevent`}`,
+    i = `${`${V.STORE_BASE_URL}events/`}${r ? `unfolloworunignoreevent` : `followorignoreevent`}`,
     a = new URLSearchParams();
   (a.append(`sessionid`, mn()),
     a.append(`ignore`, `false`),
@@ -1768,28 +1764,28 @@ async function ha(e, t, n) {
   let o = await fetch(i, { method: `POST`, body: a, credentials: `include` });
   if (!o.ok) throw Error(`${i} answered ${o.status}`);
 }
-function ga(e) {
+function ha(e) {
   let { eventModel: t, bOnlyShowIcon: n, onTrack: r } = e,
     i = C(),
-    a = fa(t.clanSteamID.GetAccountID(), t.GID),
+    a = da(t.clanSteamID.GetAccountID(), t.GID),
     { elDialogElement: o, fnShowLogonDialog: s } = _();
   return (0, J.jsxs)(J.Fragment, {
     children: [
-      (0, J.jsx)(ca, {
+      (0, J.jsx)(sa, {
         eventModel: t,
         rtNow: i,
         notifyState: a,
         bOnlyShowIcon: n,
-        bSignedIn: !!B.logged_in || H.IN_CLIENT,
+        bSignedIn: !!z.logged_in || V.IN_CLIENT,
         onRequestSignIn: s,
         onTrack: r,
-        renderPanel: (t) => (0, J.jsx)(_a, { ...e, rtNow: i, fnHidePanel: t }),
+        renderPanel: (t) => (0, J.jsx)(ga, { ...e, rtNow: i, fnHidePanel: t }),
       }),
       o,
     ],
   });
 }
-function _a(e) {
+function ga(e) {
   let {
       eventModel: t,
       lang: n,
@@ -1802,11 +1798,11 @@ function _a(e) {
       fnHidePanel: l,
     } = e,
     u = t.clanSteamID.GetAccountID(),
-    d = fa(u, t.GID),
-    f = pa(u, t.GID),
+    d = da(u, t.GID),
+    f = fa(u, t.GID),
     p = t.GetNameWithFallback(n) ?? ``,
     m = r ? `${r}: ${p}` : p;
-  return (0, J.jsx)(la, {
+  return (0, J.jsx)(ca, {
     eventModel: t,
     lang: n,
     rtNow: c,
@@ -1820,7 +1816,7 @@ function _a(e) {
     fnHidePanel: l,
   });
 }
-function va(e) {
+function _a(e) {
   let {
       eventModel: t,
       lang: n,
@@ -1828,26 +1824,26 @@ function va(e) {
       bExpandLeft: i,
       bOnlyShowIcon: a,
     } = e,
-    o = ji(),
-    s = ya(t);
-  return (0, J.jsx)(ga, {
+    o = Ai(),
+    s = va(t);
+  return (0, J.jsx)(ha, {
     eventModel: t,
     lang: n,
     strHubName: s,
     bShowStartTime: r,
     bExpandLeft: i,
     bOnlyShowIcon: a,
-    onTrack: (e) => o.RecordInteraction(ba[e]),
+    onTrack: (e) => o.RecordInteraction(ya[e]),
   });
 }
-function ya(e) {
+function va(e) {
   let t = e.appid || void 0,
     n = ae(t),
-    { data: r } = I(n),
+    { data: r } = j(n),
     { data: i } = oe(t ? void 0 : e.clanSteamID.GetAccountID());
   return (t ? r?.name : i?.group_name) || void 0;
 }
-var ba = {
+var ya = {
     opened: Z.k_eReminder_Opened,
     "notify-email": Z.k_eReminder_Email,
     "notify-push": Z.k_eReminder_MobilePush,
@@ -1857,45 +1853,45 @@ var ba = {
     "calendar-google": Z.k_eReminder_CalendarGoogle,
     "calendar-outlook": Z.k_eReminder_CalendarOutlook,
   },
-  xa = e(d()),
-  Sa = e(Te(), 1),
-  Ca = t({
-    DateAndTime: () => Aa,
-    EndDate: () => Da,
-    EventDetailTimeInfo: () => Ta,
-    MultiDateAndTime: () => Oa,
-    RightSideTitles: () => ka,
-    StartDate: () => Ea,
-    VerticalLocalDateAndTime: () => ja,
-    default: () => Ma,
-    narrowWidth: () => wa,
+  ba = e(d()),
+  xa = e(Te(), 1),
+  Sa = t({
+    DateAndTime: () => ka,
+    EndDate: () => Ea,
+    EventDetailTimeInfo: () => wa,
+    MultiDateAndTime: () => Da,
+    RightSideTitles: () => Oa,
+    StartDate: () => Ta,
+    VerticalLocalDateAndTime: () => Aa,
+    default: () => ja,
+    narrowWidth: () => Ca,
   }),
-  wa = `500px`,
-  Ta = `PIDa4iwF6Qw-`,
-  Ea = `_4UxlTCOSE90-`,
-  Da = `okJSO6KUIW4-`,
-  Oa = `eOfJfzt9Vmk-`,
-  ka = `ezwq3bm0cG4-`,
-  Aa = `j7kT1VnCe70-`,
-  ja = `YHODzfld870-`,
-  Ma = {
-    narrowWidth: wa,
-    EventDetailTimeInfo: Ta,
-    StartDate: Ea,
-    EndDate: Da,
-    MultiDateAndTime: Oa,
-    RightSideTitles: ka,
-    DateAndTime: Aa,
-    VerticalLocalDateAndTime: ja,
+  Ca = `500px`,
+  wa = `PIDa4iwF6Qw-`,
+  Ta = `_4UxlTCOSE90-`,
+  Ea = `okJSO6KUIW4-`,
+  Da = `eOfJfzt9Vmk-`,
+  Oa = `ezwq3bm0cG4-`,
+  ka = `j7kT1VnCe70-`,
+  Aa = `YHODzfld870-`,
+  ja = {
+    narrowWidth: Ca,
+    EventDetailTimeInfo: wa,
+    StartDate: Ta,
+    EndDate: Ea,
+    MultiDateAndTime: Da,
+    RightSideTitles: Oa,
+    DateAndTime: ka,
+    VerticalLocalDateAndTime: Aa,
   };
-function Na(e) {
+function Ma(e) {
   let {
       event: t,
       className: n,
       nOverrideStartTime: r,
       nOverrideEndTime: i,
     } = e,
-    a = e.stylesmodule ? { ...Ca, ...e.stylesmodule } : Ca,
+    a = e.stylesmodule ? { ...Sa, ...e.stylesmodule } : Sa,
     [o, s, c] = p(() => [
       r ||
         (t.bOldAnnouncement ? t.postTime : t.GetStartTimeAndDateUnixSeconds()),
@@ -1904,8 +1900,8 @@ function Na(e) {
     ]),
     l = !E(c);
   return (0, J.jsx)(`div`, {
-    className: P(a.EventDetailTimeInfo, n),
-    children: (0, J.jsx)(Mr, {
+    className: F(a.EventDetailTimeInfo, n),
+    children: (0, J.jsx)(jr, {
       startDateAndTime: o,
       endDateAndTime: s,
       bHideEndTime: l,
@@ -1913,7 +1909,7 @@ function Na(e) {
     }),
   });
 }
-function Pa(e) {
+function Na(e) {
   let { id: t, event: n, className: r, dateRangeLayout: i = `horizontal` } = e,
     [a, o, s] = p(() => [
       n.GetStartTimeAndDateUnixSeconds(),
@@ -1922,11 +1918,11 @@ function Pa(e) {
     ]),
     c = {};
   return (
-    i == `vertical` && (c.ShortDateRange = ja),
+    i == `vertical` && (c.ShortDateRange = Aa),
     (0, J.jsx)(`div`, {
       id: t,
-      className: P(Ta, r),
-      children: (0, J.jsx)(Nr, {
+      className: F(wa, r),
+      children: (0, J.jsx)(Mr, {
         startDateAndTime: a,
         endDateAndTime: o,
         bHideEndTime: !E(s),
@@ -1935,38 +1931,38 @@ function Pa(e) {
     })
   );
 }
-var Fa = /(?<!\\)\[(meetsteamsessiongroup|meetsteamscheduleview)\b([^\]]*)\]/gi,
-  Ia = /\b(?:group_id|schedule_id)\s*=\s*"?(\d+)/i;
-function La(e) {
+var Pa = /(?<!\\)\[(meetsteamsessiongroup|meetsteamscheduleview)\b([^\]]*)\]/gi,
+  Fa = /\b(?:group_id|schedule_id)\s*=\s*"?(\d+)/i;
+function Ia(e) {
   let t = [];
-  for (let n of e.matchAll(Fa))
+  for (let n of e.matchAll(Pa))
     t.push({
       strTag: n[1].toLowerCase(),
-      nID: Number(Ia.exec(n[2])?.[1] ?? 0),
+      nID: Number(Fa.exec(n[2])?.[1] ?? 0),
     });
   return t;
 }
-function Ra(e, t) {
+function La(e, t) {
   return (
     e === void 0 ||
-    La(e).find((e) => e.strTag == `meetsteamsessiongroup`)?.nID == t
+    Ia(e).find((e) => e.strTag == `meetsteamsessiongroup`)?.nID == t
   );
 }
-function za(e, t, n) {
+function Ra(e, t, n) {
   if (e === void 0) return !0;
-  let r = La(e),
+  let r = Ia(e),
     i = r[r.length - 1];
   return i?.strTag == t && i.nID == n;
 }
-var Ba = q.createContext(null);
-function Va() {
-  return q.useContext(Ba);
+var za = q.createContext(null);
+function Ba() {
+  return q.useContext(za);
 }
-var Ha = void 0;
-function Ua(e, t) {
+var Va = void 0;
+function Ha(e, t) {
   let n = e?.AnnouncementGID,
-    { myVote: r, Vote: i } = Ni(n, e?.clanSteamID.GetAccountID() ?? 0, Wa(), {
-      initialVote: qa(n),
+    { myVote: r, Vote: i } = Mi(n, e?.clanSteamID.GetAccountID() ?? 0, Ua(), {
+      initialVote: Ka(n),
       ...t,
     });
   return {
@@ -1979,24 +1975,24 @@ function Ua(e, t) {
     },
   };
 }
-function Wa() {
-  let { useActiveCMInterface: e } = un(),
-    t = K(),
+function Ua() {
+  let { useActiveCMInterface: e } = Gn(),
+    t = k(),
     n = !!e;
   return q.useMemo(
     () =>
       n
         ? {
-            GetMyEventVote: async (e) => await Ga(t, e),
-            RateEvent: async (e, n, r) => await Ka(t, e, n, r),
+            GetMyEventVote: async (e) => await Wa(t, e),
+            RateEvent: async (e, n, r) => await Ga(t, e, n, r),
           }
-        : zi,
+        : Ri,
     [n, t],
   );
 }
-async function Ga(e, t) {
+async function Wa(e, t) {
   if (!e) return null;
-  let n = await on.GetClanAnnouncementVoteForUser(e, { announcementid: t });
+  let n = await kn.GetClanAnnouncementVoteForUser(e, { announcementid: t });
   return n.BSuccess()
     ? n.Body().voted_up()
       ? `up`
@@ -2005,10 +2001,10 @@ async function Ga(e, t) {
         : null
     : null;
 }
-async function Ka(e, t, n, r) {
+async function Ga(e, t, n, r) {
   return e
     ? (
-        await on.RateClanAnnouncement(e, {
+        await kn.RateClanAnnouncement(e, {
           announcementid: t,
           vote_up: r == `up`,
           clan_accountid: n,
@@ -2016,23 +2012,23 @@ async function Ka(e, t, n, r) {
       ).GetEResult()
     : 21;
 }
-function qa(e) {
-  if (typeof window > `u`) Sn(!1, `GetVoteFromPageConfig is browser only`);
+function Ka(e) {
+  if (typeof window > `u`) _n(!1, `GetVoteFromPageConfig is browser only`);
   else
     return (
-      Ha ||
-        ((Ha = new Map()),
-        Bn(`uservotes`, `application_config`)?.forEach((e) => {
+      Va ||
+        ((Va = new Map()),
+        Nn(`uservotes`, `application_config`)?.forEach((e) => {
           e.clanAnnouncementGID &&
-            Ha.set(
+            Va.set(
               e.clanAnnouncementGID,
               e.voted_up ? `up` : e.voted_down ? `down` : null,
             );
         })),
-      e ? Ha.get(e) : void 0
+      e ? Va.get(e) : void 0
     );
 }
-function Ja(e) {
+function qa(e) {
   let {
     nVoteCount: t,
     nCommentCount: n,
@@ -2044,7 +2040,7 @@ function Ja(e) {
     repost: c,
     share: l,
   } = e;
-  return (0, J.jsxs)(F, {
+  return (0, J.jsxs)(A, {
     className: ot,
     "flow-children": `row`,
     focusable: !1,
@@ -2057,31 +2053,31 @@ function Ja(e) {
             children: [
               (0, J.jsxs)(`div`, {
                 className: nt,
-                children: [(0, J.jsx)(zn, { className: Xe }), Gn(t)],
+                children: [(0, J.jsx)(jn, { className: Xe }), Kt(t)],
               }),
-              (0, J.jsxs)(F, {
+              (0, J.jsxs)(A, {
                 focusable: !0,
-                className: P(be, ye, $e, r == `up` ? Ge : ``),
+                className: F(be, ye, $e, r == `up` ? Ge : ``),
                 onActivate: () => i(`up`),
                 children: [
-                  (0, J.jsx)(zn, { className: r == `up` ? Je : qe }),
+                  (0, J.jsx)(jn, { className: r == `up` ? Je : qe }),
                   (0, J.jsx)(`span`, {
                     className: at,
-                    children: z(`#Button_RateUp`),
+                    children: W(`#Button_RateUp`),
                   }),
                 ],
               }),
-              (0, J.jsx)(F, {
+              (0, J.jsx)(A, {
                 focusable: !0,
-                className: P(be, ye, $e, r == `down` ? Ge : ``),
+                className: F(be, ye, $e, r == `down` ? Ge : ``),
                 onActivate: () => i(`down`),
-                "aria-label": z(`#Button_RateDown`),
-                children: (0, J.jsx)(zn, { className: r == `down` ? tt : Ue }),
+                "aria-label": W(`#Button_RateDown`),
+                children: (0, J.jsx)(jn, { className: r == `down` ? tt : Ue }),
               }),
             ],
           }),
           s &&
-            (0, J.jsx)(Ya, {
+            (0, J.jsx)(Ja, {
               commentCount: n,
               discussionURL: a,
               gotoDiscussion: o,
@@ -2093,89 +2089,89 @@ function Ja(e) {
     ],
   });
 }
-function Ya(e) {
+function Ja(e) {
   let { commentCount: t, discussionURL: n, gotoDiscussion: r } = e;
   return (0, J.jsxs)(`div`, {
     className: Qe,
     children: [
       (0, J.jsxs)(`div`, {
         className: rt,
-        children: [(0, J.jsx)(Tn, {}), Gn(t)],
+        children: [(0, J.jsx)(yn, {}), Kt(t)],
       }),
       n &&
-        (0, J.jsx)(_n, {
-          href: Ln(n),
+        (0, J.jsx)(un, {
+          href: sn(n),
           children: (0, J.jsxs)(`div`, {
-            className: P(`yYL-OrX9PtQ-`, `DPUYf3XM-3s-`, `yGT3R-m6gZk-`),
+            className: F(`yYL-OrX9PtQ-`, `DPUYf3XM-3s-`, `yGT3R-m6gZk-`),
             children: [
-              (0, J.jsx)(Tn, {}),
+              (0, J.jsx)(yn, {}),
               (0, J.jsx)(`span`, {
                 className: `x25qTcshK-4-`,
-                children: z(`#Button_Discuss`),
+                children: W(`#Button_Discuss`),
               }),
             ],
           }),
         }),
       !n &&
-        (0, J.jsxs)(F, {
+        (0, J.jsxs)(A, {
           focusable: !0,
           onActivate: r,
-          className: P(`yYL-OrX9PtQ-`, `DPUYf3XM-3s-`, `yGT3R-m6gZk-`),
+          className: F(`yYL-OrX9PtQ-`, `DPUYf3XM-3s-`, `yGT3R-m6gZk-`),
           children: [
-            (0, J.jsx)(Tn, {}),
+            (0, J.jsx)(yn, {}),
             (0, J.jsx)(`span`, {
               className: `x25qTcshK-4-`,
-              children: z(`#Button_Discuss`),
+              children: W(`#Button_Discuss`),
             }),
           ],
         }),
     ],
   });
 }
-function Xa() {
-  return ln.logged_in
-    ? !ln.is_limited || (Ct((0, J.jsx)(b, {}), window), !1)
-    : (W.IN_CLIENT
+function Ya() {
+  return xt.logged_in
+    ? !xt.is_limited || (Jt((0, J.jsx)(x, {}), window), !1)
+    : (G.IN_CLIENT
         ? console.log(
             `EventDiscussionWidget: In Client: Cannot use login widget. We expect to be already logged in.`,
           )
-        : Ct(
+        : Jt(
             (0, J.jsx)(M, {
-              strTitle: z(`#EventDisplay_Share_NotLoggedIn`),
-              strDescription: z(`#EventDisplay_Share_NotLoggedIn_Description`),
-              strOKButtonText: z(`#MobileLogin_SignIn`),
+              strTitle: W(`#EventDisplay_Share_NotLoggedIn`),
+              strDescription: W(`#EventDisplay_Share_NotLoggedIn_Description`),
+              strOKButtonText: W(`#MobileLogin_SignIn`),
               onOK: () => le(),
             }),
             window,
           ),
       !1);
 }
-function Za(e) {
+function Xa(e) {
   let { eventModel: t, emoticonStore: n } = e,
-    r = gn(),
-    { myVote: i, Vote: a } = Ua(t),
+    r = Fn(),
+    { myVote: i, Vote: a } = Ha(t),
     o = (e) => {
-      Xa() && i !== void 0 && a(e);
+      Ya() && i !== void 0 && a(e);
     },
-    [, s] = Zn(t.clanSteamID.GetAccountID()),
+    [, s] = Xn(t.clanSteamID.GetAccountID()),
     c = (e) => {
-      let t = St(e);
+      let t = rn(e);
       t &&
-        Ct(
-          (0, J.jsx)(Mt, {
-            strDescription: z(`#EventDisplay_Share_CommentMigrationInProcess`),
+        Jt(
+          (0, J.jsx)(Ut, {
+            strDescription: W(`#EventDisplay_Share_CommentMigrationInProcess`),
           }),
           t,
         );
     },
     [l, u, d, f] = p(() => [
-      qt(t.nVotesUp - t.nVotesDown, 0, 2 ** 53 - 1),
-      ht(t.GetDiscussionURL(s?.vanity_url)),
+      Qt(t.nVotesUp - t.nVotesDown, 0, 2 ** 53 - 1),
+      Pn(t.GetDiscussionURL(s?.vanity_url)),
       t.BIsUnlistedEvent(),
       t.nCommentCount,
     ]),
-    m = Zt();
-  return (0, J.jsx)(Ja, {
+    m = gn();
+  return (0, J.jsx)(qa, {
     nVoteCount: l,
     nCommentCount: f,
     myVote: i ?? void 0,
@@ -2183,50 +2179,50 @@ function Za(e) {
     strDiscussionURL: u,
     onDiscussionUnavailable: c,
     bShowDiscussion: !m && !d,
-    share: !r && (0, J.jsx)(yi, { eventModel: t, emoticonStore: n }),
+    share: !r && (0, J.jsx)(vi, { eventModel: t, emoticonStore: n }),
   });
 }
-var Qa = `m7T1AR0hEMQ-`;
-function $a(e) {
+var Za = `m7T1AR0hEMQ-`;
+function Qa(e) {
   let { MissingEventFallback: t } = e,
     { event: n, showErrorInfo: r } = e.context,
     i = O(e.args),
     a = !!i && i != n?.GID,
-    { data: o, isPending: s } = y(
+    { data: o, isPending: s } = b(
       a && n
         ? { clanAccountID: n.clanSteamID.GetAccountID(), eventGID: i }
         : void 0,
     );
-  if (!a) return n ? (0, J.jsx)(va, { eventModel: n, lang: e.language }) : null;
+  if (!a) return n ? (0, J.jsx)(_a, { eventModel: n, lang: e.language }) : null;
   if (n) {
-    if (o) return (0, J.jsx)(va, { eventModel: o, lang: e.language });
+    if (o) return (0, J.jsx)(_a, { eventModel: o, lang: e.language });
     if (s) return null;
   }
   return t
     ? (0, J.jsx)(t, { eventGID: i, lang: e.language, bShowErrorInfo: !!r })
     : r
-      ? (0, J.jsx)(eo, { eventGID: i })
+      ? (0, J.jsx)($a, { eventGID: i })
       : null;
 }
-function eo({ eventGID: e }) {
+function $a({ eventGID: e }) {
   return (0, J.jsx)(`div`, {
-    className: Qa,
-    children: z(`#EventDidplay_Reminder_EventNotVisible`, e),
+    className: Za,
+    children: W(`#EventDidplay_Reminder_EventNotVisible`, e),
   });
 }
-var to = new Map([[`remindme`, { Constructor: no, autocloses: !1 }]]);
-function no(e) {
-  return (0, J.jsx)($a, { ...e, MissingEventFallback: ro });
+var eo = new Map([[`remindme`, { Constructor: to, autocloses: !1 }]]);
+function to(e) {
+  return (0, J.jsx)(Qa, { ...e, MissingEventFallback: no });
 }
-function ro({ eventGID: e, lang: t, bShowErrorInfo: n }) {
+function no({ eventGID: e, lang: t, bShowErrorInfo: n }) {
   let r = pt(e);
   return r
-    ? (0, J.jsx)(va, { eventModel: r, lang: t })
+    ? (0, J.jsx)(_a, { eventModel: r, lang: t })
     : n
-      ? (0, J.jsx)(eo, { eventGID: e })
+      ? (0, J.jsx)($a, { eventGID: e })
       : null;
 }
-function io(e) {
+function ro(e) {
   if (e === `GameAwardDrop2022`) {
     let t = Ze(e),
       n = Ke();
@@ -2252,45 +2248,45 @@ function io(e) {
   }
   return { bInitialState: !0 };
 }
-function ao(e) {
+function io(e) {
   let t = O(e.args, `action`),
     n = O(e.args, `initialToken`),
     r = O(e.args, `successToken`),
     i = O(e.args, `failToken`),
-    a = io(t),
+    a = ro(t),
     { elDialogElement: o, fnShowLogonDialog: s } = _(),
-    [c, l, u] = N();
+    [c, l, u] = I();
   return !t || !n || !r || !i
     ? e.context.showErrorInfo
       ? (0, J.jsx)(`div`, {
           children: `Failed to provide all tokens. Dialog will not appear`,
         })
       : null
-    : !B.logged_in && t != `test` && t != `nologinrequired`
+    : !z.logged_in && t != `test` && t != `nologinrequired`
       ? (0, J.jsxs)(J.Fragment, {
           children: [
-            (0, J.jsx)(R, {
+            (0, J.jsx)(H, {
               className: `CSSActionDialogButton`,
               onClick: s,
-              children: z(`#Login_SignIn`),
+              children: W(`#Login_SignIn`),
             }),
             o,
           ],
         })
       : (0, J.jsxs)(J.Fragment, {
           children: [
-            (0, J.jsxs)(R, {
+            (0, J.jsxs)(H, {
               className: `CSSActionDialogButton`,
               onClick: l,
               children: [
-                !!a.bInitialState && z(n),
-                !!a.bSuccessState && z(r),
-                !!a.bFailedState && z(i),
+                !!a.bInitialState && W(n),
+                !!a.bSuccessState && W(r),
+                !!a.bFailedState && W(i),
               ],
             }),
-            (0, J.jsx)(G, {
+            (0, J.jsx)(R, {
               active: c,
-              children: (0, J.jsx)(oo, {
+              children: (0, J.jsx)(ao, {
                 strAction: t,
                 strInitialToken: n,
                 strSuccessToken: r,
@@ -2302,7 +2298,7 @@ function ao(e) {
           ],
         });
 }
-function oo(e) {
+function ao(e) {
   let {
       strAction: t,
       children: n,
@@ -2311,7 +2307,7 @@ function oo(e) {
       strSuccessToken: a,
       strFailToken: o,
     } = e,
-    s = io(t),
+    s = ro(t),
     [c, l] = q.useState(!!s.fnAction),
     u = q.useRef(!1);
   q.useEffect(() => {
@@ -2320,28 +2316,28 @@ function oo(e) {
       ((u.current = !0), l(!0), s.fnAction().finally(() => l(!1)));
   }, [s]);
   let d = q.useId();
-  return (0, J.jsxs)(qn, {
+  return (0, J.jsxs)(yt, {
     bDisableBackgroundDismiss: !0,
     closeModal: r,
     onCancel: r,
     className: `CSSActionDialogDialog`,
     "aria-labelledby": d,
     children: [
-      (0, J.jsxs)(rn, {
+      (0, J.jsxs)(Hn, {
         id: d,
         children: [
-          !!s.bInitialState && z(i),
-          !!s.bSuccessState && z(a),
-          !!s.bFailedState && z(o),
+          !!s.bInitialState && W(i),
+          !!s.bSuccessState && W(a),
+          !!s.bFailedState && W(o),
         ],
       }),
-      (0, J.jsx)(En, {
-        children: (0, J.jsx)(hn, {
+      (0, J.jsx)(zn, {
+        children: (0, J.jsx)(bn, {
           children: c
             ? (0, J.jsx)(D, {
                 size: `medium`,
                 position: `center`,
-                string: z(`#Loading`),
+                string: W(`#Loading`),
               })
             : n,
         }),
@@ -2349,16 +2345,16 @@ function oo(e) {
     ],
   });
 }
-function so(e) {
+function oo(e) {
   let t = !!e.context.showErrorInfo,
     { elDialogElement: n, fnShowLogonDialog: r } = _();
-  if (!B.logged_in)
+  if (!z.logged_in)
     return (0, J.jsxs)(J.Fragment, {
       children: [
-        (0, J.jsx)(R, {
+        (0, J.jsx)(H, {
           onClick: r,
           className: `CSSClaimItemLoginButton`,
-          children: z(`#Sale_ClaimableReward_Login`),
+          children: W(`#Sale_ClaimableReward_Login`),
         }),
         n,
       ],
@@ -2373,9 +2369,9 @@ function so(e) {
       case `sticker`:
         a = 11;
     }
-  return (0, J.jsx)(fi, { bPreviewMode: t, rewardType: a });
+  return (0, J.jsx)(di, { bPreviewMode: t, rewardType: a });
 }
-function co(e) {
+function so(e) {
   let t = O(e.args, `name`),
     n = (O(e.args, `visible`) || `false`).toLowerCase() === `true`,
     r = Ze(t);
@@ -2389,14 +2385,14 @@ function co(e) {
       ? (0, J.jsx)(`div`, { children: `Failed to provide giveaway name` })
       : null;
 }
-function lo(e, t) {
+function co(e, t) {
   let n = q.useCallback(
     (e) => {
       (e.preventDefault(), (e.returnValue = t));
     },
     [t],
   );
-  (Ot(window, `beforeunload`, e ? n : void 0),
+  (en(window, `beforeunload`, e ? n : void 0),
     q.useEffect(() => {
       if (!e || !window.navigation) return;
       let n = (e) => {
@@ -2413,21 +2409,21 @@ function lo(e, t) {
       );
     }, [e, t]));
 }
-var uo = new Map(),
-  fo = ``,
-  po = 0;
-function mo(e, t) {
+var lo = new Map(),
+  uo = ``,
+  fo = 0;
+function po(e, t) {
   return [`MeetSteamRegistrations`, e, t];
 }
-function ho(e, t) {
+function mo(e, t) {
   return [`MeetSteamSelections`, e, t];
 }
-function go(e) {
+function ho(e) {
   return {
-    queryKey: mo(e?.gidClanEvent ?? fo, e?.userAccountID ?? po),
+    queryKey: po(e?.gidClanEvent ?? uo, e?.userAccountID ?? fo),
     queryFn: async () => {
-      if (!e) return uo;
-      let t = await nr(e.gidClanEvent),
+      if (!e) return lo;
+      let t = await tr(e.gidClanEvent),
         n = new Map();
       return (
         t.forEach((e) => {
@@ -2445,39 +2441,39 @@ function go(e) {
     enabled: !!e && ce() == e?.clanAccountID && !!e?.userAccountID,
   };
 }
-function _o(e, t) {
+function go(e, t) {
   return {
-    queryKey: ho(e, t),
+    queryKey: mo(e, t),
     queryFn: () => null,
     initialData: null,
     staleTime: 1 / 0,
     gcTime: 1 / 0,
   };
 }
-var vo = q.createContext(void 0);
-function yo(e) {
+var _o = q.createContext(void 0);
+function vo(e) {
   let { clanAccountID: t, gidClanEvent: n, userAccountID: r, children: i } = e,
     a = q.useMemo(
       () => ({ clanAccountID: t, gidClanEvent: n, userAccountID: r }),
       [t, n, r],
     );
-  return (0, J.jsx)(vo.Provider, { value: a, children: i });
+  return (0, J.jsx)(_o.Provider, { value: a, children: i });
 }
 function Q() {
-  let e = q.useContext(vo),
-    t = m(go(e)),
-    n = m(_o(e?.gidClanEvent ?? fo, e?.userAccountID ?? po)),
-    r = t.data ?? uo;
+  let e = q.useContext(_o),
+    t = m(ho(e)),
+    n = m(go(e?.gidClanEvent ?? uo, e?.userAccountID ?? fo)),
+    r = t.data ?? lo;
   return q.useMemo(
     () => ({
       registrations: r,
-      selections: n.data ?? bo(r),
+      selections: n.data ?? yo(r),
       bLoading: t.isFetching,
     }),
     [r, n.data, t.isFetching],
   );
 }
-function bo(e) {
+function yo(e) {
   let t = new Map();
   return (
     e.forEach((e, n) => {
@@ -2486,29 +2482,29 @@ function bo(e) {
     t
   );
 }
-function xo(e, t) {
+function bo(e, t) {
   return t === void 0 ? void 0 : e.selections.get(t);
 }
-function So(e) {
+function xo(e) {
   return Array.from(e.selections.keys());
 }
-function Co(e, t, n) {
+function So(e, t, n) {
   if (t === void 0 || n === void 0) return 0;
   let r = e.registrations.get(t)?.session_id == n,
     i = e.selections.get(t) == n;
   return r && i ? 1 : !r && i ? 2 : r && !i ? 3 : 0;
 }
-function wo(e, t, n) {
+function Co(e, t, n) {
   if (t === void 0 || n === void 0) return !1;
   let r = !!e.registrations.get(t),
     i = e.selections.get(t) == n,
     a = e.registrations.get(t)?.session_id == e.selections.get(t);
   return r && !i && a;
 }
-function To(e, t) {
+function wo(e, t) {
   return t === void 0 ? void 0 : e.registrations.get(t)?.session_id;
 }
-function Eo(e) {
+function To(e) {
   return e.selections.size == 0 && e.registrations.size == 0
     ? !1
     : e.selections.size != e.registrations.size ||
@@ -2516,60 +2512,60 @@ function Eo(e) {
           (t) => e.registrations.get(t[0])?.session_id == t[1],
         );
 }
-function Do(e) {
+function Eo(e) {
   return Array.from(e.selections.entries()).some((t) => {
     let n = e.registrations.get(t[0]);
     return !n || n.session_id != t[1];
   });
 }
-function Oo(e) {
+function Do(e) {
   return e.registrations.size > 0;
 }
-function ko() {
+function Oo() {
   return Q().bLoading;
 }
+function ko() {
+  return To(Q());
+}
 function Ao() {
-  return Eo(Q());
+  return Do(Q());
 }
-function jo() {
-  return Oo(Q());
-}
-function Mo(e, t) {
-  return No(
+function jo(e, t) {
+  return Mo(
     Q(),
     e.filter((e) => !!e.ask_registration_question),
     t,
   );
 }
-function No(e, t, n) {
+function Mo(e, t, n) {
   return t
-    .filter((t) => t.sessions.some((r) => Co(e, t.group_id, r.id) == n))
+    .filter((t) => t.sessions.some((r) => So(e, t.group_id, r.id) == n))
     .map((e) => e.group_id)
     .filter((e) => e !== void 0);
 }
-function Po(e, t, n, r) {
+function No(e, t, n, r) {
   n !== void 0 &&
-    e.setQueryData(ho(t.gidClanEvent, t.userAccountID), (i) => {
-      let a = e.getQueryData(mo(t.gidClanEvent, t.userAccountID)) ?? uo,
-        o = new Map(i ?? bo(a));
+    e.setQueryData(mo(t.gidClanEvent, t.userAccountID), (i) => {
+      let a = e.getQueryData(po(t.gidClanEvent, t.userAccountID)) ?? lo,
+        o = new Map(i ?? yo(a));
       return (r !== void 0 && r > 0 ? o.set(n, r) : o.delete(n), o);
     });
 }
-function Fo() {
-  let e = q.useContext(vo),
+function Po() {
+  let e = q.useContext(_o),
     t = h(),
     n = Q();
   return q.useCallback(
     (r, i) => {
       if (!e) return;
-      let a = xo(n, r) == i;
-      Po(t, e, r, a ? void 0 : i);
+      let a = bo(n, r) == i;
+      No(t, e, r, a ? void 0 : i);
     },
     [e, t, n],
   );
 }
-function Io() {
-  let e = q.useContext(vo),
+function Fo() {
+  let e = q.useContext(_o),
     t = h(),
     n = Q(),
     { mutateAsync: r } = s({
@@ -2602,13 +2598,13 @@ function Io() {
             });
         let o = !0;
         for (let e = 0; e < a.length; e++) {
-          let t = await ar({ ...a[e], skip_email: e != a.length - 1 });
+          let t = await ir({ ...a[e], skip_email: e != a.length - 1 });
           o &&= t == 1;
         }
         return (
-          t.setQueryData(ho(e.gidClanEvent, e.userAccountID), null),
+          t.setQueryData(mo(e.gidClanEvent, e.userAccountID), null),
           await t.invalidateQueries({
-            queryKey: mo(e.gidClanEvent, e.userAccountID),
+            queryKey: po(e.gidClanEvent, e.userAccountID),
           }),
           o
         );
@@ -2616,34 +2612,34 @@ function Io() {
     });
   return r;
 }
-var Lo = `W-F7GLCqlcg-`,
-  Ro = `bilOH9M934k-`,
-  zo = `agQ2BkMSeCM-`,
-  Bo = `_9pkUjSUWRSQ-`,
-  Vo = `BCyPVJOGhgM-`,
-  Ho = `JpmP7DWHpp0-`,
-  Uo = `q8jAq4KzxAM-`,
-  Wo = `deh5s-2tc5M-`,
-  Go = `mQfwtw56WrA-`,
-  Ko = `S1RYAnxBfII-`,
-  qo = `B3xO2i-k6cM-`,
-  Jo = `nZIJPOo7vBM-`,
-  Yo = `nbc1xcxJWEU-`,
-  Xo = `lC5ou-9b3nc-`,
-  Zo = `OUTrt07mRK4-`,
-  Qo = `kZyobSpKcm8-`,
-  $o = `Q2G049jKL5A-`,
-  es = `FvT0LzOkuOg-`,
-  ts = `R5xCQ-5jSoc-`,
-  ns = `RRmxXSqY2J4-`,
-  rs = `OEZsEKTEoHM-`,
-  is = `pZUqA-PH2Go-`,
-  as = `_5FwT-TqGtrc-`,
-  os = `wO3Xgsj1Sm0-`,
-  ss = `gBWKuzZ3gZU-`,
-  cs = `AmH6OYf5Hbw-`,
-  ls = [];
-function us(e) {
+var Io = `W-F7GLCqlcg-`,
+  Lo = `bilOH9M934k-`,
+  Ro = `agQ2BkMSeCM-`,
+  zo = `_9pkUjSUWRSQ-`,
+  Bo = `BCyPVJOGhgM-`,
+  Vo = `JpmP7DWHpp0-`,
+  Ho = `q8jAq4KzxAM-`,
+  Uo = `deh5s-2tc5M-`,
+  Wo = `mQfwtw56WrA-`,
+  Go = `S1RYAnxBfII-`,
+  Ko = `B3xO2i-k6cM-`,
+  qo = `nZIJPOo7vBM-`,
+  Jo = `nbc1xcxJWEU-`,
+  Yo = `lC5ou-9b3nc-`,
+  Xo = `OUTrt07mRK4-`,
+  Zo = `kZyobSpKcm8-`,
+  Qo = `Q2G049jKL5A-`,
+  $o = `FvT0LzOkuOg-`,
+  es = `R5xCQ-5jSoc-`,
+  ts = `RRmxXSqY2J4-`,
+  ns = `OEZsEKTEoHM-`,
+  rs = `pZUqA-PH2Go-`,
+  is = `_5FwT-TqGtrc-`,
+  as = `wO3Xgsj1Sm0-`,
+  os = `gBWKuzZ3gZU-`,
+  ss = `AmH6OYf5Hbw-`,
+  cs = [];
+function ls(e) {
   let {
       eventModel: t,
       fnConfirm: n,
@@ -2651,7 +2647,7 @@ function us(e) {
       nMaxPerTeam: i,
       bAddingOrChangingSessions: a,
     } = e,
-    o = A(H.LANGUAGE),
+    o = N(V.LANGUAGE),
     [s, c] = q.useState({}),
     [l, u] = q.useState(!1),
     d = q.useCallback(
@@ -2660,21 +2656,21 @@ function us(e) {
       },
       [s],
     ),
-    f = er(t.clanSteamID.GetAccountID(), t.GID ?? ``, B.accountid),
-    { data: p } = cr(B.accountid),
+    f = $n(t.clanSteamID.GetAccountID(), t.GID ?? ``, z.accountid),
+    { data: p } = sr(z.accountid),
     m = p?.realname ?? ``,
     h = p?.email ?? ``,
-    g = p?.partners ?? ls,
+    g = p?.partners ?? cs,
     [_, v] = q.useState(void 0),
     [y, b] = q.useState(void 0),
     x = q.useMemo(() => {
       let e = [];
       return (
-        y ?? e.push({ data: void 0, label: z(`#MeetSteam_ChoosePartner`) }),
+        y ?? e.push({ data: void 0, label: W(`#MeetSteam_ChoosePartner`) }),
         e.push(
           ...g.map((e, t) => ({ data: e.partnerid, label: e.partner_name })),
         ),
-        e.push({ data: 0, label: z(`#MeetSteam_ChoosePartnerOther`) }),
+        e.push({ data: 0, label: W(`#MeetSteam_ChoosePartnerOther`) }),
         e
       );
     }, [g, y]);
@@ -2708,12 +2704,12 @@ function us(e) {
               t.partneruseremail?.length > 0 ? t.partneruseremail : void 0,
             partner_id: t.partnerid,
           }),
-      Object.values(e).some((e) => e != null) && d(ds(e)));
+      Object.values(e).some((e) => e != null) && d(us(e)));
   }, [C, w, S, y, _, g, h, m, d]);
   let T = f.isLoading || l,
     E = a
-      ? z(`#MeetSteam_Register_title`, t.GetNameWithFallback(o) ?? ``)
-      : z(`#MeetSteam_Unregister_title`),
+      ? W(`#MeetSteam_Register_title`, t.GetNameWithFallback(o) ?? ``)
+      : W(`#MeetSteam_Unregister_title`),
     ee =
       !a ||
       (C &&
@@ -2721,19 +2717,19 @@ function us(e) {
         (!s.guest_names || s.guest_names.every((e) => e.length > 0)) &&
         !!s.email_override &&
         !!s.company);
-  return (0, J.jsxs)(G, {
+  return (0, J.jsxs)(R, {
     active: !0,
     children: [
       T &&
-        (0, J.jsx)(qn, {
-          "aria-label": z(l ? `#Saving` : `#Loading`),
+        (0, J.jsx)(yt, {
+          "aria-label": W(l ? `#Saving` : `#Loading`),
           bOKDisabled: !0,
           bHideCloseIcon: !0,
           onCancel: () => !1,
           children: (0, J.jsx)(D, {
             size: `medium`,
             position: `center`,
-            string: z(l ? `#Saving` : `#Loading`),
+            string: W(l ? `#Saving` : `#Loading`),
           }),
         }),
       !T &&
@@ -2748,12 +2744,12 @@ function us(e) {
             a &&
             (0, J.jsxs)(J.Fragment, {
               children: [
-                (0, J.jsx)(`div`, { children: z(`#MeetSteam_Reg_Intro`) }),
+                (0, J.jsx)(`div`, { children: W(`#MeetSteam_Reg_Intro`) }),
                 (0, J.jsx)(`br`, {}),
                 S &&
-                  (0, J.jsx)(jn, {
-                    label: z(`#MeetSteam_Reg_Preset`),
-                    tooltip: z(`#MeetSteam_Reg_Preset_ttip`),
+                  (0, J.jsx)(Tn, {
+                    label: W(`#MeetSteam_Reg_Preset`),
+                    tooltip: W(`#MeetSteam_Reg_Preset_ttip`),
                     rgOptions: x,
                     selectedOption: y,
                     onChange: (e) => b(e.data),
@@ -2761,36 +2757,36 @@ function us(e) {
                 C &&
                   (0, J.jsxs)(J.Fragment, {
                     children: [
-                      (0, J.jsx)(U, {
+                      (0, J.jsx)(fn, {
                         type: `text`,
-                        label: z(`#MeetSteam_Reg_Name`),
+                        label: W(`#MeetSteam_Reg_Name`),
                         value: s.name || ``,
                         onChange: (e) => d({ name: e.currentTarget.value }),
                       }),
-                      (0, J.jsx)(U, {
+                      (0, J.jsx)(fn, {
                         type: `text`,
-                        label: z(`#MeetSteam_Reg_Email`),
+                        label: W(`#MeetSteam_Reg_Email`),
                         value: s.email_override || ``,
                         mustBeEmail: !0,
                         onChange: (e) =>
                           d({ email_override: e.currentTarget.value }),
                       }),
-                      (0, J.jsx)(U, {
+                      (0, J.jsx)(fn, {
                         type: `text`,
-                        label: z(`#MeetSteam_Reg_Company`),
+                        label: W(`#MeetSteam_Reg_Company`),
                         value: s.company || ``,
                         onChange: (e) => d({ company: e.currentTarget.value }),
                       }),
-                      (0, J.jsx)(U, {
+                      (0, J.jsx)(fn, {
                         type: `text`,
-                        label: z(`#MeetSteam_Reg_Game`),
+                        label: W(`#MeetSteam_Reg_Game`),
                         value: s.game || ``,
                         onChange: (e) => d({ game: e.currentTarget.value }),
                       }),
                       i > 0 &&
-                        (0, J.jsx)(jn, {
-                          label: z(`#MeetSteam_Reg_GuestCount`),
-                          tooltip: z(`#MeetSteam_Reg_GuestCount_ttip`),
+                        (0, J.jsx)(Tn, {
+                          label: W(`#MeetSteam_Reg_GuestCount`),
+                          tooltip: W(`#MeetSteam_Reg_GuestCount_ttip`),
                           rgOptions: Array.from({ length: i + 1 }).map(
                             (e, t) => ({ data: t, label: t }),
                           ),
@@ -2802,7 +2798,7 @@ function us(e) {
                               guest_names:
                                 t.length > e.data
                                   ? t.slice(0, e.data)
-                                  : Mn(t, e.data, ``),
+                                  : In(t, e.data, ``),
                             });
                           },
                         }),
@@ -2810,15 +2806,15 @@ function us(e) {
                         (0, J.jsxs)(`div`, {
                           children: [
                             (0, J.jsx)(`div`, {
-                              children: z(`#MeetSteam_Reg_Others`),
+                              children: W(`#MeetSteam_Reg_Others`),
                             }),
                             (0, J.jsx)(`br`, {}),
                             (s.guest_names ?? []).map((e, t) =>
                               (0, J.jsx)(
-                                U,
+                                fn,
                                 {
                                   type: `text`,
-                                  label: z(`#MeetSteam_Reg_Others_name`),
+                                  label: W(`#MeetSteam_Reg_Others_name`),
                                   value: e,
                                   onChange: (e) => {
                                     let n = [...(s.guest_names ?? [])];
@@ -2831,7 +2827,7 @@ function us(e) {
                             ),
                           ],
                         }),
-                      (0, J.jsx)(fs, {
+                      (0, J.jsx)(ds, {
                         eventModel: t,
                         oReg: s,
                         fnUpdateRegistration: d,
@@ -2844,23 +2840,23 @@ function us(e) {
     ],
   });
 }
-function ds(e) {
+function us(e) {
   return Object.fromEntries(Object.entries(e).filter(([e, t]) => t !== void 0));
 }
-function fs(e) {
+function ds(e) {
   let { eventModel: t, oReg: n, fnUpdateRegistration: r } = e,
-    i = Mo(t.jsondata.meet_steam_groups ?? [], 2);
+    i = jo(t.jsondata.meet_steam_groups ?? [], 2);
   return !i || i.length == 0
     ? null
     : (0, J.jsxs)(`div`, {
         children: [
-          (0, J.jsx)(`h3`, { children: z(`#MeetSteam_Reg_Question_title`) }),
-          (0, J.jsx)(`p`, { children: z(`#MeetSteam_Reg_Question_desc`) }),
+          (0, J.jsx)(`h3`, { children: W(`#MeetSteam_Reg_Question_title`) }),
+          (0, J.jsx)(`p`, { children: W(`#MeetSteam_Reg_Question_desc`) }),
           i.map((e) => {
             let i = t.jsondata.meet_steam_groups?.find((t) => t.group_id == e);
             return i
               ? (0, J.jsx)(
-                  ps,
+                  fs,
                   {
                     groupInfo: i,
                     oReg: n,
@@ -2882,37 +2878,37 @@ function fs(e) {
         ],
       });
 }
-function ps(e) {
+function fs(e) {
   let { fnUpdateText: t, groupInfo: n, oReg: r } = e,
-    i = A(H.LANGUAGE),
+    i = N(V.LANGUAGE),
     [a, o] = p(() => [
-      k.GetWithFallback(n.localized_session_title, i) ?? ``,
+      B.GetWithFallback(n.localized_session_title, i) ?? ``,
       r.pre_event_partner_questions?.find((e) => e.group_id == n.group_id)
         ?.question || ``,
     ]);
   return (0, J.jsxs)(`div`, {
     children: [
-      (0, J.jsx)(Vn, { children: a }),
+      (0, J.jsx)(qn, { children: a }),
       (0, J.jsx)(`div`, {
         className: `DialogInput_Wrapper`,
         children: (0, J.jsx)(`textarea`, {
           value: o,
-          className: P(`DialogTextInputBase`, `_DialogInputContainer`),
+          className: F(`DialogTextInputBase`, `_DialogInputContainer`),
           cols: 80,
           rows: 3,
-          placeholder: z(`#MeetSteam_Reg_Question_placeholder`),
+          placeholder: W(`#MeetSteam_Reg_Question_placeholder`),
           onChange: (e) => t(e.currentTarget.value),
         }),
       }),
     ],
   });
 }
-function ms(e) {
+function ps(e) {
   let t = e.context.event,
     n = e.context.showErrorInfo,
     r = O(e.args, `group_id`),
     i = Number.parseInt(r),
-    a = p(() => ws(t, i));
+    a = p(() => Cs(t, i));
   if (!a || !t)
     return n
       ? (0, J.jsxs)(`div`, {
@@ -2923,45 +2919,45 @@ function ms(e) {
     return n
       ? (0, J.jsx)(`div`, { children: `Only support on special group` })
       : null;
-  let o = Ra(e.context.bbcode, i),
-    s = za(e.context.bbcode, `meetsteamsessiongroup`, i);
-  return (0, J.jsxs)(yo, {
+  let o = La(e.context.bbcode, i),
+    s = Ra(e.context.bbcode, `meetsteamsessiongroup`, i);
+  return (0, J.jsxs)(vo, {
     clanAccountID: t.clanSteamID.GetAccountID(),
     gidClanEvent: t.GID ?? ``,
-    userAccountID: B.accountid,
+    userAccountID: z.accountid,
     children: [
-      o && (0, J.jsx)(hs, { eventModel: t }),
-      (0, J.jsx)(_s, { groupData: a, eventModel: t }),
-      (0, J.jsx)(Cs, { eventModel: t, bIsLast: s }),
+      o && (0, J.jsx)(ms, { eventModel: t }),
+      (0, J.jsx)(gs, { groupData: a, eventModel: t }),
+      (0, J.jsx)(Ss, { eventModel: t, bIsLast: s }),
     ],
   });
 }
-function hs(e) {
+function ms(e) {
   let { eventModel: t } = e;
-  return jo()
-    ? (0, J.jsx)(gs, { eventModel: t, accountID: B.accountid })
+  return Ao()
+    ? (0, J.jsx)(hs, { eventModel: t, accountID: z.accountid })
     : null;
 }
-function gs(e) {
+function hs(e) {
   let { eventModel: t, accountID: n } = e,
-    r = ir(t.GID ?? ``, n);
+    r = rr(t.GID ?? ``, n);
   return (0, J.jsx)(`div`, {
     children:
       !!r &&
       (0, J.jsxs)(J.Fragment, {
         children: [
-          (0, J.jsx)(`div`, { children: z(`#MeetSteam_QR_CheckIn`) }),
+          (0, J.jsx)(`div`, { children: W(`#MeetSteam_QR_CheckIn`) }),
           (0, J.jsx)(`img`, { src: r, alt: `` }),
         ],
       }),
   });
 }
-function _s(e) {
+function gs(e) {
   let { groupData: t, eventModel: n } = e,
     r = w(),
-    i = Va(),
-    a = ko(),
-    o = sr(n.clanSteamID.GetAccountID(), n.GID ?? ``),
+    i = Ba(),
+    a = Oo(),
+    o = or(n.clanSteamID.GetAccountID(), n.GID ?? ``),
     s = (0, q.useMemo)(
       () =>
         t?.sessions &&
@@ -2970,31 +2966,31 @@ function _s(e) {
         ),
       [t?.sessions],
     ),
-    { elLogInDialog: c, fnRequireLogIn: l } = Es(),
+    { elLogInDialog: c, fnRequireLogIn: l } = Ts(),
     u = Q(),
     d = p(() =>
-      s?.reduce((e, n) => e.set(n.id ?? 0, Co(u, t.group_id, n.id)), new Map()),
+      s?.reduce((e, n) => e.set(n.id ?? 0, So(u, t.group_id, n.id)), new Map()),
     ),
-    f = Fo(),
-    m = er(n.clanSteamID.GetAccountID(), n.GID ?? ``, B.accountid),
+    f = Po(),
+    m = $n(n.clanSteamID.GetAccountID(), n.GID ?? ``, z.accountid),
     h = m.isSuccess && !!m.data.allow_registration_if_full,
     g = o.data;
   if (o.isError)
     return (0, J.jsx)(`div`, {
-      children: z(`#Error_ErrorCommunicatingWithNetwork`),
+      children: W(`#Error_ErrorCommunicatingWithNetwork`),
     });
-  if (!g || (a && B.accountid))
+  if (!g || (a && z.accountid))
     return (0, J.jsx)(D, {
       size: `medium`,
       position: `center`,
-      string: z(`#Loading`),
+      string: W(`#Loading`),
     });
   let _ = (e) => f(t.group_id, e),
     v = t.group_visibility_tokens ?? [],
     y = i !== null && v.includes(i);
   return v.length > 0 && !y && !r
     ? null
-    : (0, J.jsxs)(vs, {
+    : (0, J.jsxs)(_s, {
         groupData: t,
         children: [
           s?.map((e, n) => {
@@ -3008,8 +3004,8 @@ function _s(e) {
               {
                 children: [
                   (0, J.jsx)(`div`, {
-                    className: Wo,
-                    children: (0, J.jsx)(bs, {
+                    className: Uo,
+                    children: (0, J.jsx)(ys, {
                       sessionData: e,
                       onClick: () => l(() => _(e.id)),
                       nGuestReservations: r?.guest_count || 0,
@@ -3017,7 +3013,7 @@ function _s(e) {
                       bAllowedToRegisterIfFull: h,
                     }),
                   }),
-                  a && (0, J.jsx)(Ss, {}),
+                  a && (0, J.jsx)(xs, {}),
                 ],
               },
               `timecol_` + t.group_id + `_` + e.id,
@@ -3027,21 +3023,21 @@ function _s(e) {
         ],
       });
 }
-function vs(e) {
+function _s(e) {
   let { groupData: t, children: n } = e,
-    r = A(H.LANGUAGE),
-    i = k.GetWithFallback(t?.localized_session_title, r),
-    a = k.GetWithFallback(t?.localized_session_description, r),
-    o = k.GetWithFallback(t?.localized_intended_audience, r),
-    s = k.GetWithFallback(t?.localized_sesssion_faq, r),
+    r = N(V.LANGUAGE),
+    i = B.GetWithFallback(t?.localized_session_title, r),
+    a = B.GetWithFallback(t?.localized_session_description, r),
+    o = B.GetWithFallback(t?.localized_intended_audience, r),
+    s = B.GetWithFallback(t?.localized_sesssion_faq, r),
     c = w(),
     [l, u] = (0, q.useState)(!1);
   return t
     ? (0, J.jsxs)(`div`, {
-        className: P({
-          [Lo]: !0,
-          [zo]: !1,
-          [Ro]: c && (t.group_visibility_tokens?.length ?? 0) > 0,
+        className: F({
+          [Io]: !0,
+          [Ro]: !1,
+          [Lo]: c && (t.group_visibility_tokens?.length ?? 0) > 0,
         }),
         children: [
           !!i && (0, J.jsx)(`div`, { className: `_9pkUjSUWRSQ-`, children: i }),
@@ -3049,17 +3045,17 @@ function vs(e) {
           !!o &&
             (0, J.jsx)(`div`, {
               className: `Z3-m6-rkasQ-`,
-              children: z(`#MeetSteam_Session_Audience`, o ?? ``),
+              children: W(`#MeetSteam_Session_Audience`, o ?? ``),
             }),
-          (0, J.jsx)(`div`, { className: Ho, children: n }),
+          (0, J.jsx)(`div`, { className: Vo, children: n }),
           !!s &&
             (0, J.jsxs)(J.Fragment, {
               children: [
                 (0, J.jsxs)(`div`, {
                   className: `kWmpNwJ92-k-`,
                   children: [
-                    (0, J.jsx)($n, { bExpanded: l, setExpanded: u }),
-                    (0, J.jsx)(`div`, { children: z(`#MeetSteam_FAQ`) }),
+                    (0, J.jsx)(Qn, { bExpanded: l, setExpanded: u }),
+                    (0, J.jsx)(`div`, { children: W(`#MeetSteam_FAQ`) }),
                   ],
                 }),
                 l &&
@@ -3073,22 +3069,22 @@ function vs(e) {
       })
     : null;
 }
-function ys(e, t, n, r) {
+function vs(e, t, n, r) {
   let i = n || (e === 0 && t > 0) || e === 1 || e === 2 || e === 3,
     a = null,
     o = null;
   return (
     e == 1
-      ? ((a = z(`#MeetSteam_Registered`)), (o = Zo))
+      ? ((a = W(`#MeetSteam_Registered`)), (o = Xo))
       : e == 2
-        ? ((a = z(`#MeetSteam_Registering`)), (o = Xo))
+        ? ((a = W(`#MeetSteam_Registering`)), (o = Yo))
         : e == 3
-          ? ((a = z(`#MeetSteam_Unegistering`)), (o = $o))
-          : r && ((a = z(`#MeetSteam_Already`)), (o = Qo)),
+          ? ((a = W(`#MeetSteam_Unegistering`)), (o = Qo))
+          : r && ((a = W(`#MeetSteam_Already`)), (o = Zo)),
     { bEnabled: i, strStatusClass: o, strStatusToken: a }
   );
 }
-function bs(e) {
+function ys(e) {
   let {
       sessionData: t,
       onClick: n,
@@ -3098,33 +3094,33 @@ function bs(e) {
     } = e,
     o = p(() => t.max_capacity ?? 0),
     s = Math.max(0, o - (r || 0)),
-    { strStatusClass: c, strStatusToken: l, bEnabled: u } = ys(i, s, !!a),
-    { sDisplayTimeZone: d, rtime_start: f, rtime_end: m } = tr(t),
-    h = or(f ?? 0, d),
-    g = rr(f ?? 0, m ?? 0, d);
+    { strStatusClass: c, strStatusToken: l, bEnabled: u } = vs(i, s, !!a),
+    { sDisplayTimeZone: d, rtime_start: f, rtime_end: m } = er(t),
+    h = ar(f ?? 0, d),
+    g = nr(f ?? 0, m ?? 0, d);
   return (0, J.jsx)(J.Fragment, {
     children: (0, J.jsxs)(`div`, {
-      className: P(Go, c),
+      className: F(Wo, c),
       children: [
         (0, J.jsx)(`div`, {
-          className: es,
+          className: $o,
           children: (0, J.jsx)(`span`, { children: l }),
         }),
         (0, J.jsxs)(`button`, {
-          className: P(qo, Ko),
+          className: F(Ko, Go),
           disabled: !u,
           onClick: n,
           children: [
-            (0, J.jsx)(`div`, { className: Jo, children: h }),
-            (0, J.jsx)(`div`, { className: Yo, children: g }),
+            (0, J.jsx)(`div`, { className: qo, children: h }),
+            (0, J.jsx)(`div`, { className: Jo, children: g }),
           ],
         }),
-        (0, J.jsx)(xs, { nAvailableSpace: s, bAllowedToRegisterIfFull: a }),
+        (0, J.jsx)(bs, { nAvailableSpace: s, bAllowedToRegisterIfFull: a }),
       ],
     }),
   });
 }
-function xs(e) {
+function bs(e) {
   let { nAvailableSpace: t, bAllowedToRegisterIfFull: n } = e;
   return (0, J.jsx)(J.Fragment, {
     children:
@@ -3135,52 +3131,52 @@ function xs(e) {
           t < 1
             ? (0, J.jsx)(`div`, {
                 className: `oojf8t--dHM-`,
-                children: z(`#MeetSteam_SoldOut`),
+                children: W(`#MeetSteam_SoldOut`),
               })
             : (0, J.jsx)(`div`, {
                 className: `LG2AAuUnr-g-`,
-                children: fn(`#MeetSteam_Spot`, t.toLocaleString(dn())),
+                children: pn(`#MeetSteam_Spot`, t.toLocaleString(On())),
               }),
           ` `,
         ],
       }),
   });
 }
-function Ss() {
-  return (0, J.jsx)(`div`, { className: Uo, children: `◆` });
+function xs() {
+  return (0, J.jsx)(`div`, { className: Ho, children: `◆` });
 }
-function Cs(e) {
+function Ss(e) {
   let { eventModel: t, bIsLast: n } = e,
     [r, i] = q.useState(!1),
     [a, o] = q.useState(!1),
-    s = sr(t.clanSteamID.GetAccountID(), t.GID ?? ``),
-    [c, l, u] = N(),
-    { elLogInDialog: d, fnRequireLogIn: f } = Es(),
-    m = Io(),
+    s = or(t.clanSteamID.GetAccountID(), t.GID ?? ``),
+    [c, l, u] = I(),
+    { elLogInDialog: d, fnRequireLogIn: f } = Ts(),
+    m = Fo(),
     h = async (e) => {
       (i(!0), (await m(e)) || l(), s.refetch(), i(!1));
     },
-    g = ko(),
+    g = Oo(),
     _ = r || g,
-    v = Ao(),
+    v = ko(),
     y = Q(),
-    b = Do(y),
-    x = Oo(y),
+    b = Eo(y),
+    x = Do(y),
     S = p(() =>
-      So(y).reduce((e, n) => {
-        let r = ws(t, n),
-          i = xo(y, r?.group_id),
+      xo(y).reduce((e, n) => {
+        let r = Cs(t, n),
+          i = bo(y, r?.group_id),
           a = r?.sessions?.find((e) => e.id == i)?.max_per_team ?? 0;
         return Math.max(e, a);
       }, 1),
     );
   return (
-    lo(v, z(`#EventEditor_UnsavedChanges`)),
+    co(v, W(`#EventEditor_UnsavedChanges`)),
     (0, J.jsxs)(`div`, {
-      className: P(ts, n && v && `_1Uk08Y71bw4-`),
+      className: F(es, n && v && `_1Uk08Y71bw4-`),
       children: [
         (0, J.jsx)(`p`, {
-          children: z(
+          children: W(
             x
               ? `#MeetSteam_UpdateRegistration_Desc`
               : `#MeetSteam_CompleteRegistration_Desc`,
@@ -3190,10 +3186,10 @@ function Cs(e) {
           (0, J.jsxs)(J.Fragment, {
             children: [
               !_ &&
-                (0, J.jsx)(Un, {
+                (0, J.jsx)(Gt, {
                   disabled: !v,
                   onClick: () => f(() => o(!0)),
-                  children: z(
+                  children: W(
                     x
                       ? `#MeetSteam_UpdateRegistration`
                       : `#MeetSteam_CompleteRegistration`,
@@ -3203,10 +3199,10 @@ function Cs(e) {
                 (0, J.jsx)(D, {
                   size: `small`,
                   position: `center`,
-                  string: z(`#Saving`),
+                  string: W(`#Saving`),
                 }),
               a &&
-                (0, J.jsx)(us, {
+                (0, J.jsx)(ls, {
                   eventModel: t,
                   fnConfirm: h,
                   fnHideModal: () => o(!1),
@@ -3214,11 +3210,11 @@ function Cs(e) {
                   bAddingOrChangingSessions: b,
                 }),
               c &&
-                (0, J.jsx)(G, {
+                (0, J.jsx)(R, {
                   active: !0,
-                  children: (0, J.jsx)(Vt, {
-                    strTitle: z(`#Error_Generic`),
-                    strDescription: z(`#MeetSteam_RegistrationFailed`),
+                  children: (0, J.jsx)(Yn, {
+                    strTitle: W(`#Error_Generic`),
+                    strDescription: W(`#MeetSteam_RegistrationFailed`),
                     closeModal: u,
                   }),
                 }),
@@ -3229,31 +3225,31 @@ function Cs(e) {
     })
   );
 }
-function ws(e, t) {
+function Cs(e, t) {
   return (e?.jsondata?.meet_steam_groups || [])?.find((e) => e.group_id == t);
 }
-function Ts(e, t) {
+function ws(e, t) {
   return (e?.jsondata?.meet_steam_schedules || [])?.find(
     (e) => e.schedule_id == t,
   );
 }
-function Es() {
+function Ts() {
   let { elDialogElement: e, fnShowLogonDialog: t } = _(
-    z(`#EventDisplay_Share_NotLoggedIn_Description`),
+    W(`#EventDisplay_Share_NotLoggedIn_Description`),
   );
   return {
     elLogInDialog: e,
     fnRequireLogIn: (e) => {
-      B.logged_in ? e() : t();
+      z.logged_in ? e() : t();
     },
   };
 }
-function Ds(e) {
+function Es(e) {
   let t = e.context.event,
     n = e.context.showErrorInfo,
     r = O(e.args, `schedule_id`),
     i = Number.parseInt(r),
-    a = p(() => Ts(t, i));
+    a = p(() => ws(t, i));
   if (!a || !t)
     return n
       ? (0, J.jsxs)(`div`, {
@@ -3264,40 +3260,40 @@ function Ds(e) {
     return n
       ? (0, J.jsx)(`div`, { children: `Only support on special group` })
       : null;
-  let o = za(e.context.bbcode, `meetsteamscheduleview`, i);
-  return (0, J.jsxs)(yo, {
+  let o = Ra(e.context.bbcode, `meetsteamscheduleview`, i);
+  return (0, J.jsxs)(vo, {
     clanAccountID: t.clanSteamID.GetAccountID(),
     gidClanEvent: t.GID ?? ``,
-    userAccountID: B.accountid,
+    userAccountID: z.accountid,
     children: [
-      (0, J.jsx)(Os, { scheduleData: a, eventModel: t }),
-      (0, J.jsx)(Cs, { eventModel: t, bIsLast: o }),
+      (0, J.jsx)(Ds, { scheduleData: a, eventModel: t }),
+      (0, J.jsx)(Ss, { eventModel: t, bIsLast: o }),
     ],
   });
 }
-function Os(e) {
+function Ds(e) {
   let { eventModel: t } = e,
-    n = Fo(),
-    r = ko(),
-    i = sr(t.clanSteamID.GetAccountID(), t.GID ?? ``),
-    a = er(t.clanSteamID.GetAccountID(), t.GID ?? ``, B.accountid),
+    n = Po(),
+    r = Oo(),
+    i = or(t.clanSteamID.GetAccountID(), t.GID ?? ``),
+    a = $n(t.clanSteamID.GetAccountID(), t.GID ?? ``, z.accountid),
     o = i.data;
   return i.isError
-    ? (0, J.jsx)(`div`, { children: z(`#Error_ErrorCommunicatingWithNetwork`) })
-    : !o || (r && B.accountid)
+    ? (0, J.jsx)(`div`, { children: W(`#Error_ErrorCommunicatingWithNetwork`) })
+    : !o || (r && z.accountid)
       ? (0, J.jsx)(D, {
           size: `medium`,
           position: `center`,
-          string: z(`#Loading`),
+          string: W(`#Loading`),
         })
-      : (0, J.jsx)(ks, {
+      : (0, J.jsx)(Os, {
           ...e,
           fnOnClick: n,
           rgAvailability: o,
           bAllowedToRegisterIfFull: a.data?.allow_registration_if_full,
         });
 }
-function ks(e) {
+function Os(e) {
   let {
       eventModel: t,
       scheduleData: n,
@@ -3306,8 +3302,8 @@ function ks(e) {
       rgAvailability: a,
     } = e,
     o = g(),
-    s = Va(),
-    c = Cn(),
+    s = Ba(),
+    c = Ln(),
     [l, u, d] = p(() => [
       t.jsondata.meet_steam_groups,
       n.in_person_time_zone ?? `America/Los_Angeles`,
@@ -3353,8 +3349,8 @@ function ks(e) {
           return (0, J.jsx)(
             `div`,
             {
-              className: ns,
-              children: (0, J.jsx)(As, {
+              className: ts,
+              children: (0, J.jsx)(ks, {
                 scheduleData: n,
                 bAllowedToRegisterIfFull: !!r,
                 fnOnClick: i,
@@ -3371,7 +3367,7 @@ function ks(e) {
         children: `No Meet Steam Events; please create some first.`,
       });
 }
-function As(e) {
+function ks(e) {
   let {
       scheduleData: t,
       rgDayGroupSessions: n,
@@ -3389,16 +3385,16 @@ function As(e) {
           : e[e.length - 1].push(t);
       return e;
     }, [n]),
-    { sDisplayTimeZone: c, rtime_start: l } = tr(n[0].session),
-    u = or(l ?? 0, c);
+    { sDisplayTimeZone: c, rtime_start: l } = er(n[0].session),
+    u = ar(l ?? 0, c);
   return (0, J.jsxs)(J.Fragment, {
     children: [
-      (0, J.jsx)(`h2`, { className: rs, children: u }),
+      (0, J.jsx)(`h2`, { className: ns, children: u }),
       r
         .filter((e) => (e.rtime_end ?? 0) <= (s[0][0].session.rtime_start ?? 0))
         .map((e) =>
           (0, J.jsx)(
-            js,
+            As,
             { scheduleData: t, breakSession: e },
             `breaks_${t.schedule_id}_${e.break_id}`,
           ),
@@ -3416,7 +3412,7 @@ function As(e) {
           q.Fragment,
           {
             children: [
-              (0, J.jsx)(Ms, {
+              (0, J.jsx)(js, {
                 bAllowedToRegisterIfFull: i,
                 fnOnClick: a,
                 scheduleData: t,
@@ -3425,7 +3421,7 @@ function As(e) {
               }),
               c.map((e) =>
                 (0, J.jsx)(
-                  js,
+                  As,
                   { scheduleData: t, breakSession: e },
                   `breaks_${t.schedule_id}_${e.break_id}`,
                 ),
@@ -3442,7 +3438,7 @@ function As(e) {
         )
         .map((e) =>
           (0, J.jsx)(
-            js,
+            As,
             { scheduleData: t, breakSession: e },
             `breaks_${t.schedule_id}_${e.break_id}`,
           ),
@@ -3450,10 +3446,10 @@ function As(e) {
     ],
   });
 }
-function js(e) {
+function As(e) {
   let { scheduleData: t, breakSession: n } = e,
-    r = A(H.LANGUAGE),
-    i = p(() => k.GetWithFallback(n.localized_break_description, r) ?? ``),
+    r = N(V.LANGUAGE),
+    i = p(() => B.GetWithFallback(n.localized_break_description, r) ?? ``),
     a = p(() => ({
       rtime_start: n.rtime_start,
       rtime_end: n.rtime_end,
@@ -3461,14 +3457,14 @@ function js(e) {
       in_person_time_zone: t.in_person_time_zone,
     }));
   return (0, J.jsxs)(`div`, {
-    className: is,
+    className: rs,
     children: [
-      (0, J.jsx)(Ns, { session: a }),
+      (0, J.jsx)(Ms, { session: a }),
       (0, J.jsx)(`div`, { children: i }),
     ],
   });
 }
-function Ms(e) {
+function js(e) {
   let {
     scheduleData: t,
     rgSlotSessions: n,
@@ -3477,14 +3473,14 @@ function Ms(e) {
     rgAvailability: a,
   } = e;
   return (0, J.jsxs)(`div`, {
-    className: is,
+    className: rs,
     children: [
-      (0, J.jsx)(Ns, { session: n[0].session }),
+      (0, J.jsx)(Ms, { session: n[0].session }),
       (0, J.jsx)(`div`, {
-        className: ss,
+        className: os,
         children: n.map((e) =>
           (0, J.jsx)(
-            Ps,
+            Ns,
             {
               bAllowedToRegisterIfFull: r,
               fnOnClick: i,
@@ -3498,84 +3494,84 @@ function Ms(e) {
     ],
   });
 }
-function Ns(e) {
+function Ms(e) {
   let { session: t } = e,
-    { sDisplayTimeZone: n, rtime_start: r, rtime_end: i } = tr(t),
-    a = or(r ?? 0, n),
-    o = rr(r ?? 0, i ?? 0, n);
+    { sDisplayTimeZone: n, rtime_start: r, rtime_end: i } = er(t),
+    a = ar(r ?? 0, n),
+    o = nr(r ?? 0, i ?? 0, n);
   return (0, J.jsxs)(`div`, {
-    className: as,
+    className: is,
     children: [
       (0, J.jsx)(`div`, { children: o }),
-      (0, J.jsx)(`div`, { className: os, children: a }),
+      (0, J.jsx)(`div`, { className: as, children: a }),
     ],
   });
 }
-function Ps(e) {
+function Ns(e) {
   let {
       session: t,
       bAllowedToRegisterIfFull: n,
       fnOnClick: r,
       rgAvailability: i,
     } = e,
-    a = A(H.LANGUAGE),
+    a = N(V.LANGUAGE),
     [o, s, c, l] = p(() => [
-      k.GetWithFallback(t.group.localized_session_title, a) ?? ``,
-      k.GetWithFallback(t.group.localized_intended_audience, a) ?? ``,
-      k.GetWithFallback(t.group.localized_sesssion_faq, a) ?? ``,
-      k.GetWithFallback(t.group.localized_session_description, a) ?? ``,
+      B.GetWithFallback(t.group.localized_session_title, a) ?? ``,
+      B.GetWithFallback(t.group.localized_intended_audience, a) ?? ``,
+      B.GetWithFallback(t.group.localized_sesssion_faq, a) ?? ``,
+      B.GetWithFallback(t.group.localized_session_description, a) ?? ``,
     ]),
-    [u, d, f] = N(!1),
+    [u, d, f] = I(!1),
     m = Q(),
     [h, g, _] = p(() => [
+      So(m, t.group.group_id, t.session.id),
       Co(m, t.group.group_id, t.session.id),
-      wo(m, t.group.group_id, t.session.id),
-      To(m, t.group.group_id),
+      wo(m, t.group.group_id),
     ]),
     v = i?.find(
       (e) => e.group_id === t.group.group_id && e.session_id === t.session.id,
     )?.guest_count,
     y = Math.max(0, (t.session.max_capacity ?? 0) - (v || 0)),
-    { strStatusClass: b, strStatusToken: x, bEnabled: S } = ys(h, y, n, g),
+    { strStatusClass: b, strStatusToken: x, bEnabled: S } = vs(h, y, n, g),
     C = g && _ ? t.group.sessions.find((e) => e.id == _)?.rtime_start : void 0;
-  return (0, J.jsx)(Dt, {
-    toolTipContent: C ? z(`#MeetSteam_AlreadyReg`, tn(C), sn(C)) : void 0,
+  return (0, J.jsx)(nn, {
+    toolTipContent: C ? W(`#MeetSteam_AlreadyReg`, ln(C), bt(C)) : void 0,
     children: (0, J.jsxs)(`div`, {
-      className: P(Go, b),
+      className: F(Wo, b),
       children: [
         (0, J.jsx)(`div`, {
-          className: es,
+          className: $o,
           children: (0, J.jsx)(`span`, { children: x }),
         }),
         (0, J.jsxs)(`div`, {
-          className: Ko,
+          className: Go,
           children: [
-            (0, J.jsx)(`div`, { className: Bo, children: o }),
+            (0, J.jsx)(`div`, { className: zo, children: o }),
             s &&
               (0, J.jsx)(`div`, {
                 className: `Z3-m6-rkasQ-`,
-                children: z(`#MeetSteam_Session_Audience`, s),
+                children: W(`#MeetSteam_Session_Audience`, s),
               }),
             (0, J.jsx)(`button`, {
               type: `button`,
-              className: Vo,
+              className: Bo,
               onClick: d,
-              children: z(`#MeetSteam_Session_Details`),
+              children: W(`#MeetSteam_Session_Details`),
             }),
             (0, J.jsx)(`div`, {
-              className: cs,
-              children: (0, J.jsx)(R, {
+              className: ss,
+              children: (0, J.jsx)(H, {
                 onClick: () => {
                   r && r(t.group.group_id, t.session.id);
                 },
                 disabled: !S,
-                children: z(h == 1 ? `#Button_Unselect` : `#Button_Select`),
+                children: W(h == 1 ? `#Button_Unselect` : `#Button_Select`),
               }),
             }),
           ],
         }),
-        (0, J.jsx)(xs, { nAvailableSpace: y, bAllowedToRegisterIfFull: n }),
-        (0, J.jsx)(G, {
+        (0, J.jsx)(bs, { nAvailableSpace: y, bAllowedToRegisterIfFull: n }),
+        (0, J.jsx)(R, {
           active: u,
           children: (0, J.jsxs)(M, {
             strTitle: o,
@@ -3588,7 +3584,7 @@ function Ps(e) {
               !!c &&
                 (0, J.jsxs)(J.Fragment, {
                   children: [
-                    (0, J.jsx)(`div`, { children: z(`#MeetSteam_FAQ`) }),
+                    (0, J.jsx)(`div`, { children: W(`#MeetSteam_FAQ`) }),
                     (0, J.jsx)(Fe, { text: c }),
                   ],
                 }),
@@ -3599,12 +3595,12 @@ function Ps(e) {
     }),
   });
 }
-function Fs(e) {
+function Ps(e) {
   let t = Number.parseInt(O(e.args, `id`)) || 0,
     n = (O(e.args, `visible`) || `false`).toLowerCase() === `true`,
     r = e.context.showErrorInfo,
     i = ie(t),
-    { data: a, isPending: o } = I(i);
+    { data: a, isPending: o } = j(i);
   if (!t)
     return r
       ? (0, J.jsx)(`div`, { children: `Error: PackageID Not Set` })
@@ -3618,7 +3614,7 @@ function Fs(e) {
     ? (0, J.jsx)(J.Fragment, { children: e.children })
     : null;
 }
-function Is() {
+function Fs() {
   return r(
     {
       exportFn: void 0,
@@ -3650,9 +3646,9 @@ function Is() {
     },
   );
 }
-var Ls = class {
+var Is = class {
   m_Callbacks;
-  m_fileUploadProps = Is();
+  m_fileUploadProps = Fs();
   m_onComplete;
   constructor(e) {
     (a(this, {
@@ -3698,7 +3694,7 @@ var Ls = class {
       (this.m_fileUploadProps.displayFileName = n));
   }
   async SetImageFileToUpload(e, t = {}) {
-    let { processor: n = Rs, info: r } = t;
+    let { processor: n = Ls, info: r } = t;
     if (!e) {
       this.SetFileToUpload(void 0);
       return;
@@ -3708,7 +3704,7 @@ var Ls = class {
     if (e.size > this.m_Callbacks.GetMaxFileSizeMB() * 1024 * 1024) {
       this.SetUploadFileError(
         4,
-        z(
+        W(
           `#Chat_Settings_Error_ChatFileTooLarge_dynamic`,
           i,
           this.m_Callbacks.GetMaxFileSizeMB(),
@@ -3734,7 +3730,7 @@ var Ls = class {
       let e = o || i;
       this.SetUploadFileError(
         5,
-        z(`#Chat_Settings_Error_ChatUploadFileTypeNotSupported`, e),
+        W(`#Chat_Settings_Error_ChatUploadFileTypeNotSupported`, e),
       );
       return;
     }
@@ -3753,7 +3749,7 @@ var Ls = class {
     if (e.size > this.m_Callbacks.GetMaxFileSizeMB() * 1024 * 1024) {
       this.SetUploadFileError(
         4,
-        z(
+        W(
           `#Chat_Settings_Error_ChatFileTooLarge_dynamic`,
           n,
           this.m_Callbacks.GetMaxFileSizeMB(),
@@ -3765,7 +3761,7 @@ var Ls = class {
       i = e.name.split(`.`).pop()?.toLowerCase() ?? ``;
     if (r.indexOf(i) == -1) {
       let e = i || n;
-      this.SetUploadFileError(5, z(`#Chat_Settings_Error_FileTypeNotZip`, e));
+      this.SetUploadFileError(5, W(`#Chat_Settings_Error_FileTypeNotZip`, e));
     } else this.SetFileToUpload(e);
   }
   SetFileToUpload(e) {
@@ -3825,7 +3821,7 @@ var Ls = class {
       );
       if (e != 1 || !t)
         return (
-          this.SetUploadFileError(3, z(`#Chat_Settings_Error_ExportFailed`)),
+          this.SetUploadFileError(3, W(`#Chat_Settings_Error_ExportFailed`)),
           new Response()
         );
       ((this.m_fileUploadProps.file = t),
@@ -3835,14 +3831,14 @@ var Ls = class {
     let t = this.m_fileUploadProps.file;
     if (!t)
       throw (
-        Sn(!1, `Must SetImageFileToUpload before calling BeginFileUpload`),
+        _n(!1, `Must SetImageFileToUpload before calling BeginFileUpload`),
         Error(`Invalid State`)
       );
     ((this.m_fileUploadProps.eUploadState = 2),
       (this.m_fileUploadProps.uploadInfo = e));
     let r = new FormData();
     (r.append(`sessionid`, mn()),
-      r.append(`l`, H.LANGUAGE),
+      r.append(`l`, V.LANGUAGE),
       r.append(`file_size`, t.size.toString()),
       r.append(`file_name`, this.m_fileUploadProps.uploadFileName),
       r.append(`file_sha`, this.m_fileUploadProps.sha1),
@@ -3863,7 +3859,7 @@ var Ls = class {
         ));
     try {
       let e = await fetch(
-          this.m_Callbacks.GetBeginFileUploadURL() + `?l=${H.LANGUAGE}`,
+          this.m_Callbacks.GetBeginFileUploadURL() + `?l=${V.LANGUAGE}`,
           { method: `POST`, body: r, credentials: `include` },
         ),
         i;
@@ -3878,8 +3874,8 @@ var Ls = class {
               this.LogFileUploadMessage(e),
               (t = i?.message
                 ? i?.message
-                : z(`#Chat_Settings_Error_ServerError`)),
-              (this.m_fileUploadProps.strErrorDescription = z(
+                : W(`#Chat_Settings_Error_ServerError`)),
+              (this.m_fileUploadProps.strErrorDescription = W(
                 `#Chat_Upload_ErrorStart`,
                 t,
               )));
@@ -3894,11 +3890,11 @@ var Ls = class {
         this.DoFileUpload(i.result, t)
       );
     } catch (e) {
-      let t = e || z(`#ConnectionTrouble_FailedToConnect`);
+      let t = e || W(`#ConnectionTrouble_FailedToConnect`);
       throw (
         n(() => {
           ((this.m_fileUploadProps.eUploadState = 3),
-            (this.m_fileUploadProps.strErrorDescription = z(
+            (this.m_fileUploadProps.strErrorDescription = W(
               `#Chat_Upload_ErrorStart`,
               t,
             )));
@@ -3937,13 +3933,13 @@ var Ls = class {
     };
     try {
       return (
-        await xa.default.put(r, t, a), this.CommitFileUpload(!0, e.ugcid, t)
+        await ba.default.put(r, t, a), this.CommitFileUpload(!0, e.ugcid, t)
       );
     } catch (r) {
       throw (
         this.LogFileUploadMessage(r.response),
         n(() => {
-          ((this.m_fileUploadProps.strErrorDescription = z(
+          ((this.m_fileUploadProps.strErrorDescription = W(
             `#Chat_Upload_ErrorCloud`,
           )),
             (this.m_fileUploadProps.eUploadState = 3),
@@ -3958,7 +3954,7 @@ var Ls = class {
     let i = this.m_fileUploadProps.sha1,
       a = new FormData();
     (a.append(`sessionid`, mn()),
-      a.append(`l`, H.LANGUAGE),
+      a.append(`l`, V.LANGUAGE),
       a.append(`file_name`, this.m_fileUploadProps.uploadFileName),
       a.append(`file_sha`, i),
       a.append(`success`, e ? `1` : `0`),
@@ -4010,8 +4006,8 @@ var Ls = class {
               e && e.success,
               (i = e.message
                 ? e.message
-                : z(`#Chat_Settings_Error_ServerError`)));
-          } else i = z(`#ConnectionTrouble_FailedToConnect`);
+                : W(`#Chat_Settings_Error_ServerError`)));
+          } else i = W(`#ConnectionTrouble_FailedToConnect`);
           ((this.m_fileUploadProps.strErrorDescription = `Failed to commit upload: ${i}`),
             this.m_onComplete && this.m_onComplete(2, r.size));
         }),
@@ -4029,13 +4025,13 @@ var Ls = class {
     this.SetFileToUpload(void 0);
   }
 };
-function Rs(e) {
+function Ls(e) {
   return new Promise((t) => {
     let n = new FileReader();
     ((n.onload = () => {
       let r = e,
         i = n.result,
-        a = zs(i),
+        a = Rs(i),
         o = new Blob([a], { type: e.type });
       if (o) {
         let t = o;
@@ -4054,7 +4050,7 @@ function Rs(e) {
       n.readAsArrayBuffer(e));
   });
 }
-function zs(e) {
+function Rs(e) {
   let t = new DataView(e),
     n = 0,
     r = 0,
@@ -4090,12 +4086,12 @@ function zs(e) {
   }
   return e;
 }
-var Bs = `PA1GbfX4Jak-`;
-function Vs(e) {
+var zs = `PA1GbfX4Jak-`;
+function Bs(e) {
   let { fileUploadManager: t } = e,
     n = (0, q.useRef)(null);
   return (0, J.jsxs)(`div`, {
-    className: Bs,
+    className: zs,
     children: [
       (0, J.jsx)(`input`, {
         type: `file`,
@@ -4109,79 +4105,79 @@ function Vs(e) {
             (t.SetImageFileToUpload(n[0]), (e.currentTarget.value = ``));
         },
       }),
-      (0, J.jsx)(nn, {
+      (0, J.jsx)(Kn, {
         type: `button`,
-        title: z(`#Button_Upload`),
-        onOKActionDescription: z(`#Button_Upload`),
+        title: W(`#Button_Upload`),
+        onOKActionDescription: W(`#Button_Upload`),
         onClick: () => n.current?.click(),
-        children: (0, J.jsx)(Pn, {}),
+        children: (0, J.jsx)(Bn, {}),
       }),
     ],
   });
 }
-var Hs = `lcuTEjXO8Io-`,
-  Us = `YEGC6ugnl7c-`,
-  Ws = `_2B1-NsNzm7s-`,
-  Gs = `EP9i3QuHHYI-`,
-  Ks = `PIibQBztc3I-`,
-  qs = `_5bCd1bDYPEM-`,
-  Js = `_80jOlfR7esU-`;
-function Ys(e) {
+var Vs = `lcuTEjXO8Io-`,
+  Hs = `YEGC6ugnl7c-`,
+  Us = `_2B1-NsNzm7s-`,
+  Ws = `EP9i3QuHHYI-`,
+  Gs = `PIibQBztc3I-`,
+  Ks = `_5bCd1bDYPEM-`,
+  qs = `_80jOlfR7esU-`;
+function Js(e) {
   let { fileUploadManager: t } = e,
     n = p(() => t.file_upload_props.eUploadState);
   return n == 1
-    ? (0, J.jsx)(Xs, { fileUploadManager: t })
+    ? (0, J.jsx)(Ys, { fileUploadManager: t })
     : n == 3 || n == 5 || n == 4
-      ? (0, J.jsx)(Qs, { fileUploadManager: t })
+      ? (0, J.jsx)(Zs, { fileUploadManager: t })
       : n == 0
         ? null
-        : (0, J.jsx)(Zs, { fileUploadManager: t });
+        : (0, J.jsx)(Xs, { fileUploadManager: t });
 }
-function Xs(e) {
+function Ys(e) {
   let { fileUploadManager: t } = e,
     n = t.file;
   return n
     ? (0, J.jsxs)(`div`, {
-        className: Hs,
+        className: Vs,
         children: [
           n.type.indexOf(`image`) != -1 &&
             (0, J.jsx)(`img`, {
               className: `e8e5WRBahao-`,
               src: t.file_upload_data_url,
             }),
-          n.type.indexOf(`video`) != -1 && (0, J.jsx)(Ht, {}),
-          (0, J.jsxs)(`div`, { className: Us, children: [`'`, n.name, `'`] }),
+          n.type.indexOf(`video`) != -1 && (0, J.jsx)(St, {}),
+          (0, J.jsxs)(`div`, { className: Hs, children: [`'`, n.name, `'`] }),
           (0, J.jsx)(`div`, {
-            className: Ws,
+            className: Us,
             onClick: () => t.Reset(),
-            children: (0, J.jsx)(bn, {}),
+            children: (0, J.jsx)(wt, {}),
           }),
-          (0, J.jsx)(Un, {
-            className: Gs,
+          (0, J.jsx)(Gt, {
+            className: Ws,
             onClick: async () => {
               (await t.BeginFileUpload(), t.Reset());
             },
-            children: z(`#Button_Upload`),
+            children: W(`#Button_Upload`),
           }),
         ],
       })
     : null;
 }
-function Zs(e) {
+function Xs(e) {
   let { fileUploadManager: t } = e,
     [n, r, i] = p(() => [
       t.file_upload_props.file,
       t.file_upload_props.displayFileName,
       t.file_upload_props.uploadProgress,
     ]),
-    a = n ? z(`#Uploading_Item`, r ?? ``) : ``,
+    a = n ? W(`#Uploading_Item`, r ?? ``) : ``,
     o = { width: i + `%` };
   return (0, J.jsxs)(`div`, {
-    className: Ks,
+    className: Gs,
     children: [
-      (0, J.jsx)(`div`, { className: Js, children: a }),
+      (0, J.jsx)(`div`, { className: qs, children: a }),
       (0, J.jsx)(`div`, {
-        className: P(qs, `DialogProgressBar_ProgressBarContainer`),
+        className: F(Ks, `DialogProgressBar_ProgressBarContainer`),
         children: (0, J.jsx)(`div`, {
           className: `DialogProgressBar_Value`,
           style: o,
@@ -4190,35 +4186,35 @@ function Zs(e) {
     ],
   });
 }
-function Qs(e) {
+function Zs(e) {
   let { fileUploadManager: t } = e,
     [n, r, i] = p(() => [
       t.file_upload_props.strErrorDescription,
       t.file_upload_props.displayFileName,
       t.file_upload_props.eUploadState,
     ]),
-    a = r ? z(`#Uploading_Item`, r) : ``,
-    o = n || z(`#Chat_Upload_ErrorCloud`);
+    a = r ? W(`#Uploading_Item`, r) : ``,
+    o = n || W(`#Chat_Upload_ErrorCloud`);
   return (0, J.jsxs)(`div`, {
-    className: Ks,
+    className: Gs,
     children: [
-      (0, J.jsx)(`div`, { className: Js, children: a }),
+      (0, J.jsx)(`div`, { className: qs, children: a }),
       (0, J.jsx)(`div`, { className: void 0, children: o }),
       (0, J.jsx)(`div`, {
         className: void 0,
-        children: (0, J.jsxs)(vt, {
+        children: (0, J.jsxs)(Rt, {
           className: `DialogLayout_NoMinWidth`,
           children: [
             i == 3 &&
-              (0, J.jsx)(Un, {
+              (0, J.jsx)(Gt, {
                 onClick: async () => {
                   (await t.RetryFileUpload(), t.Reset());
                 },
-                children: z(`#Chat_Upload_ErrorAction_Retry`),
+                children: W(`#Chat_Upload_ErrorAction_Retry`),
               }),
-            (0, J.jsx)(R, {
+            (0, J.jsx)(H, {
               onClick: () => t.ClearFileUploadError(),
-              children: z(`#Chat_Upload_ErrorAction_Close`),
+              children: W(`#Chat_Upload_ErrorAction_Close`),
             }),
           ],
         }),
@@ -4226,29 +4222,29 @@ function Qs(e) {
     ],
   });
 }
-function $s(e) {
+function Qs(e) {
   let { showErrorInfo: t, event: n } = e.context,
     r = n?.clanSteamID.GetAccountID() ?? 0;
   return r == 39049601 ||
     r == 41316928 ||
-    (H.EUNIVERSE == 2 && r == 20) ||
-    (H.EUNIVERSE == 1 && r == 4)
-    ? (0, J.jsx)(Dn, { children: (0, J.jsx)(ec, { clanAccountID: r }) })
+    (V.EUNIVERSE == 2 && r == 20) ||
+    (V.EUNIVERSE == 1 && r == 4)
+    ? (0, J.jsx)(Rn, { children: (0, J.jsx)($s, { clanAccountID: r }) })
     : t
-      ? (0, J.jsx)(`div`, { children: z(`#CloudUpload_NotSupport`) })
+      ? (0, J.jsx)(`div`, { children: W(`#CloudUpload_NotSupport`) })
       : null;
 }
-function ec(e) {
+function $s(e) {
   let { clanAccountID: t } = e,
-    [n] = q.useState(() => new Ls(tc(t)));
+    [n] = q.useState(() => new Is(ec(t)));
   return (0, J.jsxs)(`div`, {
     children: [
-      (0, J.jsx)(Vs, { fileUploadManager: n }),
-      (0, J.jsx)(Ys, { fileUploadManager: n }),
+      (0, J.jsx)(Bs, { fileUploadManager: n }),
+      (0, J.jsx)(Js, { fileUploadManager: n }),
     ],
   });
 }
-function tc(e) {
+function ec(e) {
   return {
     PopulateBeginFileUploadFormData: (t) => {
       t.append(`clan_account_id`, `` + e);
@@ -4257,17 +4253,17 @@ function tc(e) {
       t.append(`clan_account_id`, `` + e);
     },
     GetBeginFileUploadURL: () =>
-      H.STORE_BASE_URL + `saleaction/ajaxbeginfileupload`,
+      V.STORE_BASE_URL + `saleaction/ajaxbeginfileupload`,
     GetCommitFileUploadURL: () =>
-      H.STORE_BASE_URL + `saleaction/ajaxcommitfileupload`,
+      V.STORE_BASE_URL + `saleaction/ajaxcommitfileupload`,
     LogFileUploadMessage: (e) => {
       console.log(`UploadFileButton: `, e);
     },
     GetMaxFileSizeMB: () => 100,
   };
 }
-function nc(e, t, n) {
-  let r = rc(e, t);
+function tc(e, t, n) {
+  let r = nc(e, t);
   return (0, q.useMemo)(() => {
     let e = r.results.find((e) => n == e.unique_id);
     return {
@@ -4279,13 +4275,13 @@ function nc(e, t, n) {
     };
   }, [r, n]);
 }
-function rc(e, t) {
+function nc(e, t) {
   let n = m({
-    queryKey: oc(e, t),
+    queryKey: ac(e, t),
     queryFn: async () =>
-      ac(
+      ic(
         await (
-          await fetch(cc(e, t, !1), { method: `GET`, credentials: `include` })
+          await fetch(sc(e, t, !1), { method: `GET`, credentials: `include` })
         ).json(),
       ),
     placeholderData: {
@@ -4304,13 +4300,13 @@ function rc(e, t) {
         userPollSubmitData: { user_poll_option_votes: [] },
       };
 }
-function ic(e, t) {
+function rc(e, t) {
   let n = h();
   return s({
     mutationKey: [`useSetPartnerEventCastVoteUserPoll`, e.GetAccountID(), t],
     mutationFn: async (n) => {
       let r = { votes: n.votes },
-        i = await fetch(cc(e, t, !0), {
+        i = await fetch(sc(e, t, !0), {
           method: `POST`,
           headers: { "Content-Type": `application/json` },
           body: JSON.stringify(r),
@@ -4320,18 +4316,18 @@ function ic(e, t) {
       return await i.json();
     },
     onSuccess: (r, i) => {
-      if (r.success == 1) n.setQueryData(oc(e, t), () => ac(r));
+      if (r.success == 1) n.setQueryData(ac(e, t), () => ic(r));
       else {
-        let i = n.getQueryData(oc(e, t));
+        let i = n.getQueryData(ac(e, t));
         if (i) {
           let a = { ...i, success: r.success, error_message: r.error_message };
-          n.setQueryData(oc(e, t), () => a);
+          n.setQueryData(ac(e, t), () => a);
         }
       }
     },
   });
 }
-function ac(e) {
+function ic(e) {
   return {
     ...e,
     bLoading: !1,
@@ -4342,30 +4338,30 @@ function ac(e) {
     },
   };
 }
-function oc(e, t) {
-  return sc(e.ConvertTo64BitString(), t);
+function ac(e, t) {
+  return oc(e.ConvertTo64BitString(), t);
 }
-function sc(e, t) {
+function oc(e, t) {
   return [`usePartnerEventUserPoll`, e, t];
 }
-function cc(e, t, n) {
-  return `${H.COMMUNITY_BASE_URL}partnerevents/${e.ConvertTo64BitString()}/userpoll/${t}/${n ? `ajaxcastvote` : `ajaxloaddata`}/?origin=${encodeURIComponent(location.origin)}`;
+function sc(e, t, n) {
+  return `${V.COMMUNITY_BASE_URL}partnerevents/${e.ConvertTo64BitString()}/userpoll/${t}/${n ? `ajaxcastvote` : `ajaxloaddata`}/?origin=${encodeURIComponent(location.origin)}`;
 }
-var lc = 86400;
-function uc(e, t) {
+var cc = 86400;
+function lc(e, t) {
   let n = 0;
   return (
     (n = t.poll_end_time
       ? t.poll_end_time
       : (e.rtime32_visibility_start ?? e.rtime32_start_time ?? 0) +
-        (t.poll_end_days_since_start || lc)),
+        (t.poll_end_days_since_start || cc)),
     n
   );
 }
-function dc(e, t) {
-  return uc(e, t) < Math.floor(Date.now() / 1e3);
+function uc(e, t) {
+  return lc(e, t) < Math.floor(Date.now() / 1e3);
 }
-var fc = (function (e) {
+var dc = (function (e) {
     return (
       (e.k_EPollResult_NotVisible = `not_visible`),
       (e.k_EPollResult_Visible_After_Vote = `after_vote`),
@@ -4375,45 +4371,45 @@ var fc = (function (e) {
       e
     );
   })({}),
-  pc = `UfoLzSTxTuA-`,
-  mc = `YhWjKAr35yQ-`,
-  hc = `PP2xaI-f6Ek-`,
-  gc = `vcEow-tUZwo-`,
-  _c = `_2kvsAdIW-7M-`,
-  vc = `_8aI8-jd1icQ-`,
-  yc = `dNzBZMJItoE-`,
-  bc = `w0JrdYGNpkE-`,
-  xc = `wsXRKtszMHI-`,
-  Sc = `_0xYjduHFIA0-`,
-  Cc = `ia46etUoIVc-`,
-  wc = `YZZ1ufCMojA-`,
-  Tc = `ppFEAMbJ96c-`;
-function Ec(e) {
+  fc = `UfoLzSTxTuA-`,
+  pc = `YhWjKAr35yQ-`,
+  mc = `PP2xaI-f6Ek-`,
+  hc = `vcEow-tUZwo-`,
+  gc = `_2kvsAdIW-7M-`,
+  _c = `_8aI8-jd1icQ-`,
+  vc = `dNzBZMJItoE-`,
+  yc = `w0JrdYGNpkE-`,
+  bc = `wsXRKtszMHI-`,
+  xc = `_0xYjduHFIA0-`,
+  Sc = `ia46etUoIVc-`,
+  Cc = `YZZ1ufCMojA-`,
+  wc = `ppFEAMbJ96c-`;
+function Tc(e) {
   let t = e.context.event,
     n = e.context.showErrorInfo,
     r = O(e.args, `poll_id`),
     i = Number.parseInt(r),
-    a = p(() => Dc(t, i));
+    a = p(() => Ec(t, i));
   if (!a || !t)
     return n
       ? (0, J.jsx)(`div`, {
           className: Oe,
-          children: z(`#UserPolls_Editor_FailToFindModel`, i),
+          children: W(`#UserPolls_Editor_FailToFindModel`, i),
         })
       : null;
-  let o = A(H.LANGUAGE);
-  return (0, J.jsx)(Dn, {
-    children: (0, J.jsx)(Oc, { userPollDef: a, lang: o, eventModel: t }),
+  let o = N(V.LANGUAGE);
+  return (0, J.jsx)(Rn, {
+    children: (0, J.jsx)(Dc, { userPollDef: a, lang: o, eventModel: t }),
   });
 }
-function Dc(e, t) {
+function Ec(e, t) {
   return (e?.jsondata?.user_polls || [])?.find((e) => e.poll_id == t) || null;
 }
-function Oc(e) {
+function Dc(e) {
   let { eventModel: t, userPollDef: n, lang: r } = e,
-    { userPollData: i, ...a } = nc(t.clanSteamID, t.GID || `0`, n.poll_id),
+    { userPollData: i, ...a } = tc(t.clanSteamID, t.GID || `0`, n.poll_id),
     o = !!(a.error_message && a.error_message?.length > 0),
-    s = ic(t.clanSteamID, t.GID || `0`),
+    s = rc(t.clanSteamID, t.GID || `0`),
     [c, l] = (0, q.useState)(void 0),
     [u, d] = (0, q.useState)(!1),
     [f, p] = (0, q.useState)(!1),
@@ -4422,9 +4418,9 @@ function Oc(e) {
   return (
     (0, q.useEffect)(() => {
       !f &&
-        n.results_visibility_settings != fc.k_EPollResult_NotVisible &&
+        n.results_visibility_settings != dc.k_EPollResult_NotVisible &&
         m &&
-        (dc(
+        (uc(
           {
             rtime32_visibility_start:
               t.GetVisibilityStartTimeAndDateUnixSeconds(),
@@ -4435,7 +4431,7 @@ function Oc(e) {
           h) &&
         p(!0);
     }, [m, h, f, t, n]),
-    (0, J.jsxs)(kc, {
+    (0, J.jsxs)(Oc, {
       ...e,
       children: [
         n.options?.map((e) => {
@@ -4444,7 +4440,7 @@ function Oc(e) {
               i?.voted_option_id.includes(e.option_id || 0) ||
               c === e.option_id;
           return (0, J.jsx)(
-            Ac,
+            kc,
             {
               lang: r,
               pollOptionDef: e,
@@ -4458,7 +4454,7 @@ function Oc(e) {
           );
         }),
         !!c &&
-          (0, J.jsx)(R, {
+          (0, J.jsx)(H, {
             onClick: async () => {
               if (!a.userPollSubmitData.user_poll_option_votes.includes(c)) {
                 d(!0);
@@ -4473,20 +4469,20 @@ function Oc(e) {
                   d(!1));
               }
             },
-            children: z(`#Button_Submit`),
+            children: W(`#Button_Submit`),
           }),
         (u || a.bLoading) &&
           (0, J.jsx)(D, {
             size: `small`,
             position: `center`,
-            string: a.bLoading ? z(`#Loading`) : void 0,
+            string: a.bLoading ? W(`#Loading`) : void 0,
           }),
         m &&
           !h &&
           !f &&
           (0, J.jsx)(_e, {
             onClick: () => p(!0),
-            children: z(`#UserPolls_JustSeeResults`),
+            children: W(`#UserPolls_JustSeeResults`),
           }),
         o &&
           (0, J.jsx)(`div`, {
@@ -4497,11 +4493,11 @@ function Oc(e) {
     })
   );
 }
-function kc(e) {
+function Oc(e) {
   let { userPollDef: t, lang: n, eventModel: r, children: i } = e,
     a = C(),
     [o, s] = p(() => [
-      k.GetWithFallback(t.localized_poll_description, n),
+      B.GetWithFallback(t.localized_poll_description, n),
       t.user_poll_background,
     ]),
     c,
@@ -4513,12 +4509,12 @@ function kc(e) {
       backgroundSize: `cover`,
       backgroundPosition: `center`,
     });
-  let { userPollData: u } = nc(
-      (0, q.useMemo)(() => en.InitFromClanID(l, H.EUNIVERSE), [l]),
+  let { userPollData: u } = tc(
+      (0, q.useMemo)(() => P.InitFromClanID(l, V.EUNIVERSE), [l]),
       r.GID || `0`,
       t.poll_id,
     ),
-    d = uc(
+    d = lc(
       {
         rtime32_visibility_start: r.GetVisibilityStartTimeAndDateUnixSeconds(),
         rtime32_start_time: r.GetStartTimeAndDateUnixSeconds(),
@@ -4526,26 +4522,26 @@ function kc(e) {
       t,
     );
   return (0, J.jsx)(`div`, {
-    className: pc,
+    className: fc,
     style: c,
     children: (0, J.jsxs)(`div`, {
-      className: mc,
+      className: pc,
       children: [
-        (0, J.jsx)(`div`, { className: hc, children: o }),
-        (0, J.jsx)(`div`, { className: gc, children: i }),
+        (0, J.jsx)(`div`, { className: mc, children: o }),
+        (0, J.jsx)(`div`, { className: hc, children: i }),
         (0, J.jsxs)(`div`, {
-          className: Tc,
+          className: wc,
           children: [
             (0, J.jsx)(`div`, {
-              children: fn(
+              children: pn(
                 `#UserPolls_status_N_Votes`,
-                Nn(u?.total_votes || 0),
+                dn(u?.total_votes || 0),
               ),
             }),
             u?.display_message
               ? (0, J.jsx)(`div`, { children: u?.display_message })
               : (0, J.jsx)(`div`, {
-                  children: wn(`#UserPolls_status_N_TimeRemaining`, An(d - a)),
+                  children: vn(`#UserPolls_status_N_TimeRemaining`, Cn(d - a)),
                 }),
           ],
         }),
@@ -4553,7 +4549,7 @@ function kc(e) {
     }),
   });
 }
-function Ac(e) {
+function kc(e) {
   let {
       pollOptionDef: t,
       onClick: n,
@@ -4562,11 +4558,11 @@ function Ac(e) {
       bSelected: a,
       nPercentage: o,
     } = e,
-    [s] = p(() => [k.GetWithFallback(t.localized_option, r)]),
+    [s] = p(() => [B.GetWithFallback(t.localized_option, r)]),
     c = Math.round((o ?? 0) * 100),
     l = !i && !!n;
   return (0, J.jsxs)(`div`, {
-    className: P({ [_c]: !0, [vc]: a, [bc]: i }),
+    className: F({ [gc]: !0, [_c]: a, [yc]: i }),
     role: `button`,
     "aria-pressed": !!a,
     "aria-disabled": !!i,
@@ -4578,32 +4574,32 @@ function Ac(e) {
         }
       : void 0,
     children: [
-      (0, J.jsx)(`div`, { className: Sc }),
-      (0, J.jsx)(`div`, { className: Cc, style: { width: `${c}%` } }),
+      (0, J.jsx)(`div`, { className: xc }),
+      (0, J.jsx)(`div`, { className: Sc, style: { width: `${c}%` } }),
       (0, J.jsxs)(`div`, {
-        className: xc,
+        className: bc,
         children: [
-          (0, J.jsx)(`div`, { className: yc }),
+          (0, J.jsx)(`div`, { className: vc }),
           o !== void 0 &&
             (0, J.jsxs)(`div`, {
               className: `PTiNIjMkeqY-`,
               children: [c, `%`],
             }),
-          (0, J.jsx)(`span`, { className: wc, children: s }),
+          (0, J.jsx)(`span`, { className: Cc, children: s }),
         ],
       }),
     ],
   });
 }
-function jc(e) {
+function Ac(e) {
   let { dynamicImport: t, fallback: n, ...r } = e,
     [i] = (0, q.useState)(() =>
       q.lazy(async () => {
         let e = await t();
-        return (await Kn(), { default: e });
+        return (await Dt(), { default: e });
       }),
     );
-  return (0, J.jsx)(Qt, {
+  return (0, J.jsx)(Bt, {
     fallback: n,
     children: (0, J.jsx)(q.Suspense, {
       fallback: n,
@@ -4611,23 +4607,23 @@ function jc(e) {
     }),
   });
 }
-var Mc = `_8eEm0FMiv8s-`,
-  Nc = (e) => {
+var jc = `_8eEm0FMiv8s-`,
+  Mc = (e) => {
     let { vodInfo: t, bLoading: n } = it(e.appid);
     return !t && e.bPreviewMode
       ? (0, J.jsx)(`div`, {
-          children: z(
+          children: W(
             n ? `#VODPlayer_Loading` : `#VODPlayer_ErrorLoading`,
             e.appid,
           ),
         })
       : (0, J.jsx)(`div`, {
-          className: Mc,
-          children: (0, J.jsx)(Dn, {
-            children: (0, J.jsx)(jc, {
+          className: jc,
+          children: (0, J.jsx)(Rn, {
+            children: (0, J.jsx)(Ac, {
               dynamicImport: async () =>
                 (
-                  await jt(
+                  await _t(
                     async () => {
                       let { default: e } = await import(
                         `./chunk~eee3bbd4cd.js`
@@ -4650,102 +4646,102 @@ var Mc = `_8eEm0FMiv8s-`,
           }),
         });
   };
-function Pc(e) {
+function Nc(e) {
   let t = Ne(e.args, `appid`, 0);
-  return (0, J.jsx)(Nc, { appid: t, bPreviewMode: !!e.context.showErrorInfo });
+  return (0, J.jsx)(Mc, { appid: t, bPreviewMode: !!e.context.showErrorInfo });
 }
-var Fc = null;
-function Ic() {
+var Pc = null;
+function Fc() {
   return (
-    (Fc ??= new Map([
-      [`remindme`, { Constructor: $a, autocloses: !1 }],
-      [`vod`, { Constructor: Pc, autocloses: !1 }],
-      [`giveawayeligible`, { Constructor: co, autocloses: !1 }],
-      [`claimitem`, { Constructor: so, autocloses: !0 }],
-      [`packagepurchaseable`, { Constructor: Fs, autocloses: !1 }],
-      [`actiondialog`, { Constructor: ao, autocloses: !1 }],
-      [`uploadfilebutton`, { Constructor: $s, autocloses: !0 }],
-      [`userpolls`, { Constructor: Ec, autocloses: !1 }],
-      [`meetsteamsessiongroup`, { Constructor: ms, autocloses: !1 }],
-      [`meetsteamscheduleview`, { Constructor: Ds, autocloses: !1 }],
+    (Pc ??= new Map([
+      [`remindme`, { Constructor: Qa, autocloses: !1 }],
+      [`vod`, { Constructor: Nc, autocloses: !1 }],
+      [`giveawayeligible`, { Constructor: so, autocloses: !1 }],
+      [`claimitem`, { Constructor: oo, autocloses: !0 }],
+      [`packagepurchaseable`, { Constructor: Ps, autocloses: !1 }],
+      [`actiondialog`, { Constructor: io, autocloses: !1 }],
+      [`uploadfilebutton`, { Constructor: Qs, autocloses: !0 }],
+      [`userpolls`, { Constructor: Tc, autocloses: !1 }],
+      [`meetsteamsessiongroup`, { Constructor: ps, autocloses: !1 }],
+      [`meetsteamscheduleview`, { Constructor: Es, autocloses: !1 }],
     ])),
-    Fc
+    Pc
   );
 }
-var Lc = null;
-function Rc() {
+var Ic = null;
+function Lc() {
   return (
-    (Lc ??= new Map([
-      ...Array.from(Ic().entries()),
-      ...Array.from(to.entries()),
+    (Ic ??= new Map([
+      ...Array.from(Fc().entries()),
+      ...Array.from(eo.entries()),
     ])),
-    Lc
+    Ic
   );
+}
+function Rc(e) {
+  return (0, J.jsx)(zc, { children: (0, J.jsx)(Fe, { ...e }) });
 }
 function zc(e) {
-  return (0, J.jsx)(Bc, { children: (0, J.jsx)(Fe, { ...e }) });
+  return (0, J.jsx)(Pe, { dictionary: Lc(), children: e.children });
 }
-function Bc(e) {
-  return (0, J.jsx)(Pe, { dictionary: Rc(), children: e.children });
-}
-var Vc = `FCDwJOWV1GM-`,
-  Hc = `txlNpNdL6ek-`,
-  Uc = `Lz8xvnLQ5-w-`,
-  Wc = `_3TchWdVwz8s-`,
-  Gc = `MCGIDfV4nO0-`,
-  Kc = `V-UPj6R9FQU-`,
-  qc = `X60rhq3vCCI-`,
-  Jc = `KXp1skLG3-I-`,
-  Yc = `q7dZi0jYxLw-`,
-  Xc = `xgATxxvgldU-`,
-  Zc = `DwYwmDj0vwI-`,
-  Qc = `_4OTq0--XlTY-`,
-  $c = `hSFWQBRmqTY-`,
-  el = `si-5WbiV7Zo-`,
-  tl = `ZUZG5K1lErM-`,
-  nl = `u0Scnt9OeIA-`,
-  rl = `udKyBXdwthE-`,
-  il = `zU-vHqqb-eQ-`,
-  al = `zMH1K8bigkM-`,
-  ol = `TyI03RMpz2I-`,
-  sl = `PJL3cTty0Ls-`,
-  cl = `DCoTBaIhgjA-`,
-  ll = `-wy0zbfIpXg-`,
-  ul = `QHeuRajwcnQ-`,
-  dl = `_87rt595tHvU-`,
-  fl = `wu5bVGwl0TE-`,
-  pl = `_8J5uJ6Ccisw-`,
-  ml = `qpxV4nQHXMc-`,
-  hl = `HWbJ1A3y1Vk-`,
-  gl = `aFhUTUuEGZ4-`,
-  _l = `_7Wxxgtnu5oA-`,
-  vl = `cd6NBhGLkfw-`,
-  yl = `T-oflieec2c-`,
-  bl = `_5q65CKymFcE-`,
-  xl = `_3wNjVve5vqc-`,
-  Sl = `bD0kY0dKy3k-`,
-  Cl = `ay-K0NBOIuc-`,
-  wl = `Dw62Gq5AJZE-`,
-  Tl = `iv48xfQdA94-`,
-  El = `kSHlVJTPUms-`,
-  Dl = `tSbTvpNvWOQ-`,
-  Ol = `WgF5nilVEJk-`,
-  kl = `fhefwW6bGXQ-`,
-  Al = `bSRjbpQs554-`,
-  jl = `Y0F9HI70evM-`,
-  Ml = `FWx4hiffwLs-`,
-  Nl = `y9pBu-aZo-k-`,
-  Pl = `ZlbFAmu86SM-`,
-  Fl = `_7rUyZ-4uXHM-`,
-  Il = `WTcfl-4gbXY-`,
-  Ll = `fsvOA1PS33M-`,
-  Rl = `CYRhg26l0dc-`,
-  zl = `_09V7NXTmtlY-`,
-  Bl = `W-arcmNojEY-`,
-  Vl = `MjUEpAp0LdA-`,
-  Hl = `iMj27DR-pkY-`,
-  Ul = {};
-Ul[2026] = {
+var Bc = `FCDwJOWV1GM-`,
+  Vc = `txlNpNdL6ek-`,
+  Hc = `Lz8xvnLQ5-w-`,
+  Uc = `_3TchWdVwz8s-`,
+  Wc = `MCGIDfV4nO0-`,
+  Gc = `V-UPj6R9FQU-`,
+  Kc = `X60rhq3vCCI-`,
+  qc = `KXp1skLG3-I-`,
+  Jc = `q7dZi0jYxLw-`,
+  Yc = `xgATxxvgldU-`,
+  Xc = `DwYwmDj0vwI-`,
+  Zc = `_4OTq0--XlTY-`,
+  Qc = `hSFWQBRmqTY-`,
+  $c = `si-5WbiV7Zo-`,
+  el = `ZUZG5K1lErM-`,
+  tl = `u0Scnt9OeIA-`,
+  nl = `udKyBXdwthE-`,
+  rl = `zU-vHqqb-eQ-`,
+  il = `zMH1K8bigkM-`,
+  al = `TyI03RMpz2I-`,
+  ol = `PJL3cTty0Ls-`,
+  sl = `DCoTBaIhgjA-`,
+  cl = `-wy0zbfIpXg-`,
+  ll = `QHeuRajwcnQ-`,
+  ul = `_87rt595tHvU-`,
+  dl = `wu5bVGwl0TE-`,
+  fl = `_8J5uJ6Ccisw-`,
+  pl = `qpxV4nQHXMc-`,
+  ml = `HWbJ1A3y1Vk-`,
+  hl = `aFhUTUuEGZ4-`,
+  gl = `_7Wxxgtnu5oA-`,
+  _l = `cd6NBhGLkfw-`,
+  vl = `T-oflieec2c-`,
+  yl = `_5q65CKymFcE-`,
+  bl = `_3wNjVve5vqc-`,
+  xl = `bD0kY0dKy3k-`,
+  Sl = `ay-K0NBOIuc-`,
+  Cl = `Dw62Gq5AJZE-`,
+  wl = `iv48xfQdA94-`,
+  Tl = `kSHlVJTPUms-`,
+  El = `tSbTvpNvWOQ-`,
+  Dl = `WgF5nilVEJk-`,
+  Ol = `fhefwW6bGXQ-`,
+  kl = `bSRjbpQs554-`,
+  Al = `Y0F9HI70evM-`,
+  jl = `FWx4hiffwLs-`,
+  Ml = `y9pBu-aZo-k-`,
+  Nl = `ZlbFAmu86SM-`,
+  Pl = `_7rUyZ-4uXHM-`,
+  Fl = `WTcfl-4gbXY-`,
+  Il = `fsvOA1PS33M-`,
+  Ll = `CYRhg26l0dc-`,
+  Rl = `_09V7NXTmtlY-`,
+  zl = `W-arcmNojEY-`,
+  Bl = `MjUEpAp0LdA-`,
+  Vl = `iMj27DR-pkY-`,
+  Hl = {};
+Hl[2026] = {
   strTileAssetDir: `steamawards2026/tiles/`,
   nTileVersion: 1,
   strPageTileAsset: `steamawards2026/page_tile.svg?v=1`,
@@ -4769,64 +4765,64 @@ Ul[2026] = {
   nCategoryEdgeDarkenPercent: 35,
   mapCategoryEdgeColors: {},
 };
-function Wl(e) {
-  return Ul[e];
+function Ul(e) {
+  return Hl[e];
 }
-var Gl = (0, Sa.default)(`2026-11-23T09:30:00-08:00`).unix(),
-  Kl = (0, Sa.default)(`2026-11-30T10:00:00-08:00`).unix();
-function ql() {
+var Wl = (0, xa.default)(`2026-11-23T09:30:00-08:00`).unix(),
+  Gl = (0, xa.default)(`2026-11-30T10:00:00-08:00`).unix();
+function Kl() {
   return 2026;
 }
-function Jl(e) {
-  return `${H.MEDIA_CDN_URL}store/promo/${e}`;
+function ql(e) {
+  return `${V.MEDIA_CDN_URL}store/promo/${e}`;
 }
-function Yl(e = ``) {
-  return `${H.STORE_BASE_URL}steamawards/${e}`;
+function Jl(e = ``) {
+  return `${V.STORE_BASE_URL}steamawards/${e}`;
 }
-function Xl() {
+function Yl() {
   return {
     strBackgroundColor: `#000000`,
-    strBackgroundImageURL: Jl(`steamawards2026/page_tile.svg?v=1`),
-    strTrophyImageURL: Jl(`steamawards2026/trophy_220.png?v=1`),
+    strBackgroundImageURL: ql(`steamawards2026/page_tile.svg?v=1`),
+    strTrophyImageURL: ql(`steamawards2026/trophy_220.png?v=1`),
     strButtonBGColor: `#ffd979`,
     strButtonTextColor: `#000000`,
     strTextColor: `#ffd979`,
     strCategoryTextColor: `#ffffff`,
     strTitleColor: `#ffd979`,
-    rgCategoryBackgrounds: Wl(ql())?.mapCategoryColors ?? {},
+    rgCategoryBackgrounds: Ul(Kl())?.mapCategoryColors ?? {},
     strFallbackCategoryBGColor: `#000000`,
   };
 }
-function Zl() {
-  return `${H.STORE_BASE_URL}steamawards/ajaxgetwidgetstyle`;
+function Xl() {
+  return `${V.STORE_BASE_URL}steamawards/ajaxgetwidgetstyle`;
 }
-var Ql = (0, Sa.default)(`2026-12-17T09:30:00-08:00`).unix(),
-  $l = (0, Sa.default)(`2027-01-02T10:00:00-08:00`).unix(),
-  eu = 5350740;
-function tu(e) {
-  return e >= Gl && e < Kl;
+var Zl = (0, xa.default)(`2026-12-17T09:30:00-08:00`).unix(),
+  Ql = (0, xa.default)(`2027-01-02T10:00:00-08:00`).unix(),
+  $l = 5350740;
+function eu(e) {
+  return e >= Wl && e < Gl;
 }
-function nu(e, t) {
+function tu(e, t) {
   return e.BIsEventActionEnabled(t) || t < e.GetStartTimeAndDateUnixSeconds();
 }
-function ru(e, t, n, r) {
-  let i = ou(e, t),
-    a = ou(e, n);
+function nu(e, t, n, r) {
+  let i = au(e, t),
+    a = au(e, n);
   if (i.length || a.length)
     return {
       nomination: i.length ? { rgCategories: i, bNominationsLive: r } : void 0,
       vote: a.length ? { rgCategories: a, bNominationsLive: r } : void 0,
     };
 }
-function iu(e) {
-  return e >= Ql && e < $l;
+function ru(e) {
+  return e >= Zl && e < Ql;
 }
-function au(e) {
+function iu(e) {
   return e > 0;
 }
-function ou(e, t) {
+function au(e, t) {
   let n = [];
-  for (let r of t.filter(au)) {
+  for (let r of t.filter(iu)) {
     let t = e.find((e) => e.voteid == r);
     t?.localization?.title &&
       n.push({
@@ -4839,19 +4835,19 @@ function ou(e, t) {
   }
   return n;
 }
-function su(e) {
+function ou(e) {
   return [`SteamAwards.GetUserNominations`, e];
 }
-function cu(e) {
-  return [`StoreSales.GetUserVotes`, e, eu];
+function su(e) {
+  return [`StoreSales.GetUserVotes`, e, $l];
 }
-function lu(e, t) {
+function cu(e, t) {
   let n = h(),
-    r = su(B.accountid),
+    r = ou(z.accountid),
     { data: i, isPending: a } = m({
       queryKey: r,
       queryFn: async () => await t.GetMySteamAwardNominations(),
-      enabled: !!B.accountid,
+      enabled: !!z.accountid,
     }),
     { mutate: o } = s({
       mutationFn: async (n) => {
@@ -4870,17 +4866,17 @@ function lu(e, t) {
     });
   return {
     unNominatedAppID: i?.find((t) => t.category_id == e)?.appid,
-    bAnswered: i != null || !B.accountid || !a,
+    bAnswered: i != null || !z.accountid || !a,
     Nominate: o,
   };
 }
-function uu(e, t) {
+function lu(e, t) {
   let n = h(),
-    r = cu(B.accountid),
+    r = su(z.accountid),
     { data: i, isPending: a } = m({
       queryKey: r,
       queryFn: async () => await t.GetMySteamAwardVotes(),
-      enabled: !!B.accountid,
+      enabled: !!z.accountid,
     }),
     { mutate: o } = s({
       mutationFn: async (n) => {
@@ -4896,20 +4892,20 @@ function uu(e, t) {
     });
   return {
     unVotedAppID: i?.find((t) => t.voteid == e)?.appid,
-    bAnswered: i != null || !B.accountid || !a,
+    bAnswered: i != null || !z.accountid || !a,
     Vote: o,
   };
 }
-function du(e) {
+function uu(e) {
   return [`StoreSales.GetVoteDefinitions`, e ?? 0];
 }
-function fu(e, t) {
+function du(e, t) {
   return {
-    queryKey: du(t),
+    queryKey: uu(t),
     queryFn: async () => {
       let n = await ee.GetVoteDefinitions(e, {
         sale_appid: t,
-        language: bt().strLanguage,
+        language: At().strLanguage,
       });
       return n.BSuccess() ? n.Body().toObject() : null;
     },
@@ -4917,18 +4913,18 @@ function fu(e, t) {
     staleTime: 1 / 0,
   };
 }
-function pu(e) {
-  return m(fu(K(), e));
+function fu(e) {
+  return m(du(k(), e));
 }
-async function mu(e) {
+async function pu(e) {
   let t = await re.GetUserNominations(e, {});
   return t.BSuccess() ? (t.Body().toObject().nominations ?? []) : [];
 }
-async function hu(e, t) {
+async function mu(e, t) {
   let n = await ee.GetUserVotes(e, { sale_appid: t });
   return n.BSuccess() ? (n.Body().toObject().user_votes ?? []) : [];
 }
-async function gu(e, t, n, r) {
+async function hu(e, t, n, r) {
   let i = await re.Nominate(e, { category_id: n, nominated_id: t, source: r });
   return (
     i.BSuccess() ||
@@ -4936,7 +4932,7 @@ async function gu(e, t, n, r) {
     [i.GetEResult(), i.Body().toObject().nominations ?? []]
   );
 }
-async function _u(e, t, n, r) {
+async function gu(e, t, n, r) {
   let i = await ee.SetVote(e, { voteid: n, appid: t, sale_appid: r });
   return (
     i.BSuccess() ||
@@ -4944,38 +4940,38 @@ async function _u(e, t, n, r) {
     [i.GetEResult(), i.Body().toObject().user_votes ?? []]
   );
 }
-var vu = `ilr1AjdCJXo-`,
-  yu = `TxDyNEm1M8k-`,
-  bu = `sUNGbyAayyI-`,
-  xu = `Sc8nD8CrRck-`,
-  Su = `-z2wNnnSVlM-`,
-  Cu = `ghuFYTHFeow-`,
-  wu = `r-d74eApzAI-`,
-  Tu = `sSLI2In7TtI-`,
-  Eu = `eWqTMj--x0o-`,
-  Du = `bwYOMwZYlP0-`,
-  Ou = `Z7-r2VQgpeM-`,
-  ku = `C-uxCDYX7oo-`,
-  Au = `i7PGUODutQI-`,
-  ju = `tg9BVvJK4L0-`,
-  Mu = `gJlraqCGBwc-`,
-  Nu = `q-NADf-GkR0-`,
-  Pu = `Nxnaq9LeCh0-`,
-  Fu = `o00cvSBJI98-`,
-  Iu = `ycbLF-HTlIE-`,
-  Lu = `iYxHUHZvg5o-`,
-  Ru = `_15SY61ywDwg-`,
-  zu = q.createContext(void 0);
-function Bu(e) {
-  return (0, J.jsx)(zu.Provider, {
+var _u = `ilr1AjdCJXo-`,
+  vu = `TxDyNEm1M8k-`,
+  yu = `sUNGbyAayyI-`,
+  bu = `Sc8nD8CrRck-`,
+  xu = `-z2wNnnSVlM-`,
+  Su = `ghuFYTHFeow-`,
+  Cu = `r-d74eApzAI-`,
+  wu = `sSLI2In7TtI-`,
+  Tu = `eWqTMj--x0o-`,
+  Eu = `bwYOMwZYlP0-`,
+  Du = `Z7-r2VQgpeM-`,
+  Ou = `C-uxCDYX7oo-`,
+  ku = `i7PGUODutQI-`,
+  Au = `tg9BVvJK4L0-`,
+  ju = `gJlraqCGBwc-`,
+  Mu = `q-NADf-GkR0-`,
+  Nu = `Nxnaq9LeCh0-`,
+  Pu = `o00cvSBJI98-`,
+  Fu = `ycbLF-HTlIE-`,
+  Iu = `iYxHUHZvg5o-`,
+  Lu = `_15SY61ywDwg-`,
+  Ru = q.createContext(void 0);
+function zu(e) {
+  return (0, J.jsx)(Ru.Provider, {
     value: e.widgetStyle,
     children: e.children,
   });
 }
-function Vu() {
-  return q.useContext(zu) ?? Xl();
+function Bu() {
+  return q.useContext(Ru) ?? Yl();
 }
-function Hu(e) {
+function Vu(e) {
   let {
       strMainTitle: t,
       subtitle: n,
@@ -4984,7 +4980,7 @@ function Hu(e) {
       children: a,
       footer: o,
     } = e,
-    s = Vu(),
+    s = Bu(),
     c = {
       backgroundColor: s.strBackgroundColor,
       backgroundImage: `url( ${s.strBackgroundImageURL} )`,
@@ -4992,26 +4988,26 @@ function Hu(e) {
     };
   return (0, J.jsxs)(`div`, {
     style: c,
-    className: P(vu, Se),
+    className: F(_u, Se),
     children: [
       (0, J.jsxs)(`div`, {
-        className: yu,
+        className: vu,
         children: [
           (0, J.jsx)(`img`, {
-            className: bu,
+            className: yu,
             src: s.strTrophyImageURL,
             alt: ``,
           }),
           (0, J.jsxs)(`div`, {
-            className: xu,
+            className: bu,
             children: [
               (0, J.jsx)(`div`, {
                 style: { color: s.strTitleColor },
-                className: Su,
+                className: xu,
                 children: t,
               }),
               n,
-              (0, J.jsx)(`div`, { className: wu, children: r }),
+              (0, J.jsx)(`div`, { className: Cu, children: r }),
               i,
             ],
           }),
@@ -5022,54 +5018,54 @@ function Hu(e) {
     ],
   });
 }
-function Uu() {
+function Hu() {
   return (0, J.jsx)(D, {
-    className: vu,
+    className: _u,
     size: `medium`,
     position: `center`,
-    string: j.Localize(`#Loading`),
+    string: K.Localize(`#Loading`),
   });
 }
-function Wu(e) {
+function Uu(e) {
   let { elDialogElement: t, fnShowLogonDialog: n } = _(),
-    [r, i, a] = N();
+    [r, i, a] = I();
   return {
     elDialogElement: (0, J.jsxs)(J.Fragment, {
       children: [
         t,
-        (0, J.jsx)(G, {
+        (0, J.jsx)(R, {
           active: r,
-          children: (0, J.jsx)(Gu, { bVote: e, closeModal: a }),
+          children: (0, J.jsx)(Wu, { bVote: e, closeModal: a }),
         }),
       ],
     }),
     BCanTakeAction: () =>
-      B.logged_in ? !B.is_limited || (i(), !1) : (n(), !1),
+      z.logged_in ? !z.is_limited || (i(), !1) : (n(), !1),
   };
 }
-function Gu(e) {
+function Wu(e) {
   let { bVote: t, closeModal: n } = e;
   return (0, J.jsx)(M, {
-    strTitle: j.Localize(`#Informational_Message`),
+    strTitle: K.Localize(`#Informational_Message`),
     onCancel: n,
     onOK: n,
     bAlertDialog: !0,
     children: (0, J.jsx)(`div`, {
-      children: j.LocalizeReact(
+      children: K.LocalizeReact(
         t
           ? `#SteamAward_Vote_LimitedAccount`
           : `#SteamAward_Nominate_LimitedAccount`,
         (0, J.jsx)(`a`, {
-          href: `${H.HELP_BASE_URL}wizard/HelpWithLimitedAccount`,
-          target: H.IN_CLIENT ? void 0 : `_blank`,
+          href: `${V.HELP_BASE_URL}wizard/HelpWithLimitedAccount`,
+          target: V.IN_CLIENT ? void 0 : `_blank`,
           rel: `noreferrer`,
-          children: j.Localize(`#User_LimitedAccount_UrlInfo`),
+          children: K.Localize(`#User_LimitedAccount_UrlInfo`),
         }),
       ),
     }),
   });
 }
-function Ku(e) {
+function Gu(e) {
   let {
       strLocTokenInfix: t,
       unCurrentAppID: n,
@@ -5077,15 +5073,15 @@ function Ku(e) {
       fnOnConfirm: i,
       closeModal: a,
     } = e,
-    { data: o } = I({ appid: n }),
-    { data: s } = I({ appid: r }),
-    { data: c } = Xn({ appid: n }),
-    { data: l } = Xn({ appid: r }),
-    u = c ? Et(c, `small_capsule`) : void 0,
-    d = l ? Et(l, `small_capsule`) : void 0;
+    { data: o } = j({ appid: n }),
+    { data: s } = j({ appid: r }),
+    { data: c } = Zt({ appid: n }),
+    { data: l } = Zt({ appid: r }),
+    u = c ? vt(c, `small_capsule`) : void 0,
+    d = l ? vt(l, `small_capsule`) : void 0;
   return (0, J.jsx)(M, {
-    modalClassName: Iu,
-    strTitle: j.Localize(
+    modalClassName: Fu,
+    strTitle: K.Localize(
       t == `Vote`
         ? `#SteamAward_VoteConflictWarning_Title`
         : `#SteamAward_NominationConflictWarning_Title`,
@@ -5094,18 +5090,18 @@ function Ku(e) {
     onOK: i,
     onCancel: a,
     children: (0, J.jsxs)(`div`, {
-      className: Lu,
+      className: Iu,
       children: [
-        j.LocalizeReact(
+        K.LocalizeReact(
           t == `Vote`
             ? `#SteamAward_VoteConflictWarning_Explanation`
             : `#SteamAward_NominationConflictWarning_Explanation`,
-          (0, J.jsx)(`span`, { className: Pu, children: o?.name }),
-          (0, J.jsx)(`span`, { className: Pu, children: s?.name }),
+          (0, J.jsx)(`span`, { className: Nu, children: o?.name }),
+          (0, J.jsx)(`span`, { className: Nu, children: s?.name }),
         ),
         u && d
           ? (0, J.jsxs)(`div`, {
-              className: Ru,
+              className: Lu,
               children: [
                 (0, J.jsx)(`img`, { src: u, alt: `` }),
                 `→`,
@@ -5115,48 +5111,48 @@ function Ku(e) {
           : (0, J.jsx)(D, {
               size: `small`,
               position: `center`,
-              string: j.Localize(`#Loading`),
+              string: K.Localize(`#Loading`),
             }),
       ],
     }),
   });
 }
-function qu(e) {
+function Ku(e) {
   let { unAppID: t, widget: n, actions: r, bNominationsOpen: i } = e,
     a = n.rgCategories[0],
-    { data: o } = I({ appid: t }),
-    { unNominatedAppID: s, bAnswered: c, Nominate: l } = lu(a.eCategoryID, r),
-    { elDialogElement: u, BCanTakeAction: d } = Wu(!1),
+    { data: o } = j({ appid: t }),
+    { unNominatedAppID: s, bAnswered: c, Nominate: l } = cu(a.eCategoryID, r),
+    { elDialogElement: u, BCanTakeAction: d } = Uu(!1),
     {
       strButtonBGColor: f,
       strButtonTextColor: p,
       rgCategoryBackgrounds: m,
       strFallbackCategoryBGColor: h,
       strCategoryTextColor: g,
-    } = Vu(),
-    [_, v, y] = N(),
+    } = Bu(),
+    [_, v, y] = I(),
     b = m?.[a.internal_name] ?? h;
   if (!n.bNominationsLive) return null;
-  if (!c) return (0, J.jsx)(Uu, {});
-  let x = ht(Yl(`nominations/`)),
+  if (!c) return (0, J.jsx)(Hu, {});
+  let x = Pn(Jl(`nominations/`)),
     S = s == t,
     C = n.rgCategories.length == 1,
     w = i && !a.bLaborOfLove;
-  return (0, J.jsxs)(Hu, {
-    strMainTitle: j.Localize(`#SteamAwards_EventMainTitle`),
+  return (0, J.jsxs)(Vu, {
+    strMainTitle: K.Localize(`#SteamAwards_EventMainTitle`),
     subtitle: (0, J.jsxs)(`div`, {
-      className: Cu,
+      className: Su,
       children: [
         i
-          ? j.Localize(`#SteamAwards_EventCallToAction`)
-          : j.Localize(`#SteamAwards_EventVotingDateTeaser`, ql()),
+          ? K.Localize(`#SteamAwards_EventCallToAction`)
+          : K.Localize(`#SteamAwards_EventVotingDateTeaser`, Kl()),
         i &&
           (0, J.jsxs)(`a`, {
             href: x,
             className: `OztIiH5vYRE-`,
             children: [
               `(`,
-              j.Localize(`#EventDisplay_CallToAction_LearnMore`),
+              K.Localize(`#EventDisplay_CallToAction_LearnMore`),
               `)`,
             ],
           }),
@@ -5164,36 +5160,36 @@ function qu(e) {
     }),
     headerText: i
       ? C
-        ? j.Localize(`#SteamAwards_EventNominateGamePrompt_Long`, o?.name ?? ``)
+        ? K.Localize(`#SteamAwards_EventNominateGamePrompt_Long`, o?.name ?? ``)
         : (0, J.jsx)(`a`, {
-            className: Tu,
+            className: wu,
             href: x,
-            children: j.Localize(
+            children: K.Localize(
               `#SteamAwards_EventNominateGamePrompt_NoCategory`,
               o?.name ?? ``,
             ),
           })
-      : j.Localize(`#SteamAwards_Event_NominationsClosed`),
+      : K.Localize(`#SteamAwards_Event_NominationsClosed`),
     footer:
       w &&
       (0, J.jsx)(`a`, {
         href: x,
-        children: j.Localize(`#SteamAwards_EventNominationAlternativeLinkText`),
+        children: K.Localize(`#SteamAwards_EventNominationAlternativeLinkText`),
       }),
     children: [
       !!(C && (i || S)) &&
         (0, J.jsx)(`div`, {
           style: { background: b },
-          className: P(`eU1VNUlajE0-`, `eWqTMj--x0o-`),
+          className: F(`eU1VNUlajE0-`, `eWqTMj--x0o-`),
           children: (0, J.jsxs)(`div`, {
             className: `gO70X8GBo-E-`,
             children: [
               (0, J.jsx)(`div`, {
                 style: { background: f, color: p },
-                className: P(`SNoK7p5tEVU-`, S && `eIE9nuLmVLE-`),
-                children: (0, J.jsx)(kn, {
+                className: F(`SNoK7p5tEVU-`, S && `eIE9nuLmVLE-`),
+                children: (0, J.jsx)(Mn, {
                   controlled: !0,
-                  className: P(`_1IIojhfpy34-`, S && `eIE9nuLmVLE-`),
+                  className: F(`_1IIojhfpy34-`, S && `eIE9nuLmVLE-`),
                   checked: S,
                   onChange: (e) => {
                     e && d() && (s && s != t ? v() : l(t));
@@ -5203,7 +5199,7 @@ function qu(e) {
                   highlightColor: p,
                   label: (0, J.jsx)(`div`, {
                     className: `bwYOMwZYlP0-`,
-                    children: j.Localize(
+                    children: K.Localize(
                       S
                         ? `#SteamAwards_NominateWidget_CTA_PastTense`
                         : `#SteamAwards_NominateWidget_CTA`,
@@ -5221,9 +5217,9 @@ function qu(e) {
           }),
         }),
       u,
-      (0, J.jsx)(G, {
+      (0, J.jsx)(R, {
         active: _,
-        children: (0, J.jsx)(Ku, {
+        children: (0, J.jsx)(Gu, {
           strLocTokenInfix: `Nomination`,
           unCurrentAppID: s,
           unNewAppID: t,
@@ -5234,24 +5230,24 @@ function qu(e) {
     ],
   });
 }
-function Ju(e) {
+function qu(e) {
   let { unAppID: t, widget: n, actions: r, bVotesOpen: i } = e,
-    { data: a } = I({ appid: t }),
-    o = ht(Yl());
-  return (0, J.jsx)(Hu, {
-    strMainTitle: j.Localize(`#SteamAwards_EventMainTitleCombined`),
+    { data: a } = j({ appid: t }),
+    o = Pn(Jl());
+  return (0, J.jsx)(Vu, {
+    strMainTitle: K.Localize(`#SteamAwards_EventMainTitleCombined`),
     headerText: i
-      ? j.Localize(`#SteamAwards_EventVoteForGamePrompt`, a?.name ?? ``)
+      ? K.Localize(`#SteamAwards_EventVoteForGamePrompt`, a?.name ?? ``)
       : (0, J.jsx)(`a`, {
           href: o,
-          className: Tu,
-          children: j.Localize(`#SteamAwards_Event_VotesClosed`),
+          className: wu,
+          children: K.Localize(`#SteamAwards_Event_VotesClosed`),
         }),
     headerContent: (0, J.jsx)(`div`, {
-      className: Fu,
+      className: Pu,
       children: n.rgCategories.map((e) =>
         (0, J.jsx)(
-          Yu,
+          Ju,
           { unAppID: t, category: e, actions: r, bVotesOpen: i },
           e.eCategoryID,
         ),
@@ -5259,53 +5255,53 @@ function Ju(e) {
     }),
     footer: (0, J.jsx)(`a`, {
       href: o,
-      children: j.Localize(`#EventDisplay_CallToAction_LearnMore`),
+      children: K.Localize(`#EventDisplay_CallToAction_LearnMore`),
     }),
   });
 }
-function Yu(e) {
+function Ju(e) {
   let { unAppID: t, category: n, actions: r, bVotesOpen: i } = e,
-    { unVotedAppID: a, bAnswered: o, Vote: s } = uu(n.eCategoryID, r),
-    { elDialogElement: c, BCanTakeAction: l } = Wu(!0),
-    { strFallbackCategoryBGColor: u, rgCategoryBackgrounds: d } = Vu(),
-    [f, p, m] = N(),
+    { unVotedAppID: a, bAnswered: o, Vote: s } = lu(n.eCategoryID, r),
+    { elDialogElement: c, BCanTakeAction: l } = Uu(!0),
+    { strFallbackCategoryBGColor: u, rgCategoryBackgrounds: d } = Bu(),
+    [f, p, m] = I(),
     h = d?.[n.internal_name] ?? u,
     g = a == t;
   return !i && !g
     ? null
     : (0, J.jsxs)(`div`, {
         style: { backgroundColor: h },
-        className: Eu,
+        className: Tu,
         children: [
           (0, J.jsxs)(`div`, {
-            className: Au,
+            className: ku,
             children: [
-              (0, J.jsx)(`div`, { className: P(Du, Ou), children: n.strTitle }),
-              (0, J.jsx)(`div`, { className: ku, children: n.strDescription }),
+              (0, J.jsx)(`div`, { className: F(Eu, Du), children: n.strTitle }),
+              (0, J.jsx)(`div`, { className: Ou, children: n.strDescription }),
               g
                 ? (0, J.jsx)(`button`, {
-                    className: Nu,
+                    className: Mu,
                     children: (0, J.jsx)(`span`, {
-                      className: Mu,
-                      children: j.Localize(`#SteamAward_VoteButton_VotedText`),
+                      className: ju,
+                      children: K.Localize(`#SteamAward_VoteButton_VotedText`),
                     }),
                   })
                 : (0, J.jsx)(`button`, {
-                    className: ju,
+                    className: Au,
                     onClick: () => {
                       o && l() && (a && a != t ? p() : s(t));
                     },
                     children: (0, J.jsx)(`span`, {
-                      className: Mu,
-                      children: j.Localize(`#SteamAward_VoteButton_PromptText`),
+                      className: ju,
+                      children: K.Localize(`#SteamAward_VoteButton_PromptText`),
                     }),
                   }),
             ],
           }),
           c,
-          (0, J.jsx)(G, {
+          (0, J.jsx)(R, {
             active: f,
-            children: (0, J.jsx)(Ku, {
+            children: (0, J.jsx)(Gu, {
               strLocTokenInfix: `Vote`,
               unCurrentAppID: a,
               unNewAppID: t,
@@ -5316,41 +5312,41 @@ function Yu(e) {
         ],
       });
 }
-function Xu(e) {
-  let t = K();
+function Yu(e) {
+  let t = k();
   return (0, q.useMemo)(
     () => ({
-      GetMySteamAwardNominations: () => mu(t),
+      GetMySteamAwardNominations: () => pu(t),
       NominateForSteamAward: async (n, r) => {
         if (e) return 1;
-        let [i] = await gu(t, n, r, 4);
+        let [i] = await hu(t, n, r, 4);
         return i;
       },
-      GetMySteamAwardVotes: () => hu(t, eu),
+      GetMySteamAwardVotes: () => mu(t, $l),
       SetSteamAwardVote: async (n, r) => {
         if (e) return 1;
-        let [i] = await _u(t, n, r, eu);
+        let [i] = await gu(t, n, r, $l);
         return i;
       },
     }),
     [t, e],
   );
 }
-var Zu = [];
-function Qu(e, t, n) {
-  let r = e.some(au) || t.some(au),
-    i = pu(r ? eu : void 0);
+var Xu = [];
+function Zu(e, t, n) {
+  let r = e.some(iu) || t.some(iu),
+    i = fu(r ? $l : void 0);
   return r
     ? i.data
-      ? { widgets: ru(i.data.votes ?? [], e, t, n), bLoading: !1 }
+      ? { widgets: nu(i.data.votes ?? [], e, t, n), bLoading: !1 }
       : { bLoading: i.isPending }
     : { bLoading: !1 };
 }
-function $u(e) {
+function Qu(e) {
   let { data: t, isPending: n } = m({
     queryKey: [`SteamAwards.WidgetStyle`],
     queryFn: async () => {
-      let e = await fetch(Zl(), { credentials: `omit` });
+      let e = await fetch(Xl(), { credentials: `omit` });
       if (!e.ok)
         throw Error(`steamawards/ajaxgetwidgetstyle failed with ${e.status}`);
       return await e.json();
@@ -5361,49 +5357,49 @@ function $u(e) {
   });
   return { widgetStyle: t, bLoading: e && n };
 }
-function ed(e, t) {
+function $u(e, t) {
   return t ? { ...e, bNominationsLive: !0 } : e;
 }
-function td(e) {
-  return !!e && H.EUNIVERSE == 1;
+function ed(e) {
+  return !!e && V.EUNIVERSE == 1;
 }
-function nd(e) {
+function td(e) {
   let { event: t, previewMode: n } = e,
     [r, i] = p(() => [t.GetSteamAwardCategory(), t.appid]),
-    a = nu(t, C()),
-    { widgets: o, bLoading: s } = Qu([r], Zu, a),
-    { widgetStyle: c, bLoading: l } = $u(!!o?.nomination),
-    u = Xu(td(n));
+    a = tu(t, C()),
+    { widgets: o, bLoading: s } = Zu([r], Xu, a),
+    { widgetStyle: c, bLoading: l } = Qu(!!o?.nomination),
+    u = Yu(ed(n));
   return s || l
-    ? (0, J.jsx)(Uu, {})
+    ? (0, J.jsx)(Hu, {})
     : o?.nomination
-      ? (0, J.jsx)(Bu, {
+      ? (0, J.jsx)(zu, {
           widgetStyle: c,
-          children: (0, J.jsx)(qu, {
+          children: (0, J.jsx)(Ku, {
             unAppID: i,
             actions: u,
-            widget: ed(o.nomination, !!n),
+            widget: $u(o.nomination, !!n),
             bNominationsOpen: a,
           }),
         })
       : null;
 }
-function rd(e) {
+function nd(e) {
   let {
       appID: t,
       voteCategories: n,
       bIsEventActionEnabled: r,
       previewMode: i,
     } = e,
-    { widgets: a, bLoading: o } = Qu(Zu, n ?? Zu, !1),
-    { widgetStyle: s, bLoading: c } = $u(!!a?.vote),
-    l = Xu(td(i));
+    { widgets: a, bLoading: o } = Zu(Xu, n ?? Xu, !1),
+    { widgetStyle: s, bLoading: c } = Qu(!!a?.vote),
+    l = Yu(ed(i));
   return o || c
-    ? (0, J.jsx)(Uu, {})
+    ? (0, J.jsx)(Hu, {})
     : a?.vote
-      ? (0, J.jsx)(Bu, {
+      ? (0, J.jsx)(zu, {
           widgetStyle: s,
-          children: (0, J.jsx)(Ju, {
+          children: (0, J.jsx)(qu, {
             unAppID: t,
             widget: a.vote,
             actions: l,
@@ -5412,42 +5408,42 @@ function rd(e) {
         })
       : null;
 }
-var id = `CmGdbGDNSV4-`,
-  ad = `iPOPhGzC-a0-`,
-  od = `xrOiSU9R97s-`,
-  sd = `LwJMhK0HNVM-`,
-  cd = `ZGGCLp-BDTo-`,
-  ld = `M7DOVjQK--s-`,
-  ud = `gKDPu8oCj8M-`,
-  dd = `CI7Kfj6g0IA-`,
-  fd = `wkqGxJzBufw-`,
-  pd = `iBRlCPA5wLk-`,
-  md = `ia4XSgYUjLE-`,
-  hd = `wqku6E-Abwg-`,
-  gd = `gg4cpQLGyDc-`,
-  _d = `_7YWF9gABggY-`,
-  vd = `_5p-Wrlk9bgc-`,
-  yd = `_72FICgCQSdY-`,
-  bd = `UnBqYIhvFvg-`,
-  xd = `nT35pSNPuYs-`,
-  Sd = `_2XopQbI8Bi8-`,
-  Cd = `o6bVF1-qPXQ-`,
-  wd = `qvYW3H-Yr-I-`,
-  Td = `Cfio5qjFtHU-`,
-  Ed = `oN6p82rKRck-`,
-  Dd = `vO1QeI3w9Dk-`,
-  Od = `_3aW3Mxt8m1Q-`,
-  kd = `Qe4MY8-rwjI-`,
-  Ad = `jcxmsuUFA2M-`,
-  jd = `KdR0M-oN1oY-`,
-  Md = `QHtC9T0nSOI-`,
-  Nd = `ibKXDplBVRg-`,
-  Pd = `CmfveJtv4Vo-`,
-  Fd = `W178nE7W-R0-`,
-  Id = `fY9hFy-ZiKw-`,
-  Ld = `KwOhtU9RR3w-`,
-  Rd = `_9QcJ0ABITrA-`;
-function zd(e) {
+var rd = `CmGdbGDNSV4-`,
+  id = `iPOPhGzC-a0-`,
+  ad = `xrOiSU9R97s-`,
+  od = `LwJMhK0HNVM-`,
+  sd = `ZGGCLp-BDTo-`,
+  cd = `M7DOVjQK--s-`,
+  ld = `gKDPu8oCj8M-`,
+  ud = `CI7Kfj6g0IA-`,
+  dd = `wkqGxJzBufw-`,
+  fd = `iBRlCPA5wLk-`,
+  pd = `ia4XSgYUjLE-`,
+  md = `wqku6E-Abwg-`,
+  hd = `gg4cpQLGyDc-`,
+  gd = `_7YWF9gABggY-`,
+  _d = `_5p-Wrlk9bgc-`,
+  vd = `_72FICgCQSdY-`,
+  yd = `UnBqYIhvFvg-`,
+  bd = `nT35pSNPuYs-`,
+  xd = `_2XopQbI8Bi8-`,
+  Sd = `o6bVF1-qPXQ-`,
+  Cd = `qvYW3H-Yr-I-`,
+  wd = `Cfio5qjFtHU-`,
+  Td = `oN6p82rKRck-`,
+  Ed = `vO1QeI3w9Dk-`,
+  Dd = `_3aW3Mxt8m1Q-`,
+  Od = `Qe4MY8-rwjI-`,
+  kd = `jcxmsuUFA2M-`,
+  Ad = `KdR0M-oN1oY-`,
+  jd = `QHtC9T0nSOI-`,
+  Md = `ibKXDplBVRg-`,
+  Nd = `CmfveJtv4Vo-`,
+  Pd = `W178nE7W-R0-`,
+  Fd = `fY9hFy-ZiKw-`,
+  Id = `KwOhtU9RR3w-`,
+  Ld = `_9QcJ0ABITrA-`;
+function Rd(e) {
   let {
       appId: t,
       clanId: n,
@@ -5458,39 +5454,39 @@ function zd(e) {
     } = e,
     s = t !== te,
     c = q.useMemo(() => (t ? { appid: t } : { creatorid: n }), [t, n]),
-    l = (0, J.jsx)(`img`, { className: vd, src: r });
-  return gn()
+    l = (0, J.jsx)(`img`, { className: _d, src: r });
+  return Fn()
     ? null
     : (0, J.jsxs)(`div`, {
-        className: ud,
+        className: ld,
         children: [
           (0, J.jsx)(`div`, {
-            className: dd,
+            className: ud,
             style: { backgroundImage: `url(${r})` },
           }),
           (0, J.jsxs)(`div`, {
-            className: P(cd, a),
+            className: F(sd, a),
             children: [
               s
                 ? t
-                  ? (0, J.jsx)(x, {
+                  ? (0, J.jsx)(y, {
                       id: c,
-                      className: _d,
+                      className: gd,
                       hoverProps: {
                         direction: `overlay`,
                         style: { minWidth: `320px` },
                       },
                       children: l,
                     })
-                  : (0, J.jsx)(Re, { id: c, hoverClassName: _d, children: l })
-                : (0, J.jsxs)(`div`, { className: _d, children: [l, ` `] }),
+                  : (0, J.jsx)(Re, { id: c, hoverClassName: gd, children: l })
+                : (0, J.jsxs)(`div`, { className: gd, children: [l, ` `] }),
               (0, J.jsxs)(`div`, {
-                className: hd,
+                className: md,
                 children: [
                   i,
                   (0, J.jsx)(`div`, {
-                    className: gd,
-                    children: z(`#EventDisplay_NewsHubSubtitle`),
+                    className: hd,
+                    children: W(`#EventDisplay_NewsHubSubtitle`),
                   }),
                 ],
               }),
@@ -5501,51 +5497,51 @@ function zd(e) {
         ],
       });
 }
-function Bd(e, t) {
+function zd(e, t) {
   let [n, r] = (0, q.useState)({}),
     i = ve(`useEventHeaderData`);
   return (
     (0, q.useEffect)(() => {
       if (e)
-        Rn.Get()
+        cn.Get()
           .QueueAppRequest(e, { include_assets: !0, include_screenshots: !0 })
           .then(() => {
-            let t = Rn.Get().GetApp(e);
+            let t = cn.Get().GetApp(e);
             t &&
               !i?.token?.reason &&
               r({
                 strCapsuleUrl: t.GetAssets()?.GetHeaderURL(),
                 strGroupTitle: t.GetName(),
                 strStoreURL:
-                  (W.IN_CLIENT ? `steam://openurl/` : ``) + t.GetStorePageURL(),
+                  (G.IN_CLIENT ? `steam://openurl/` : ``) + t.GetStorePageURL(),
                 strCommunityURL:
-                  (W.IN_CLIENT ? `steam://openurl/` : ``) +
+                  (G.IN_CLIENT ? `steam://openurl/` : ``) +
                   t.GetCommunityPageURL(),
                 strForumURL:
-                  (W.IN_CLIENT ? `steam://openurl/` : ``) +
+                  (G.IN_CLIENT ? `steam://openurl/` : ``) +
                   t.GetCommunityDiscussionForumsURL(),
               });
           });
       else if (t) {
-        let e = en.InitFromClanID(t, W.EUNIVERSE);
-        Qn.LoadClanInfoForClanSteamID(e).then((n) => {
+        let e = P.InitFromClanID(t, G.EUNIVERSE);
+        Zn.LoadClanInfoForClanSteamID(e).then((n) => {
           n &&
             !i?.token?.reason &&
             r({
               strCapsuleUrl: n.avatar_full_url,
               strGroupTitle: n.group_name,
               strStoreURL:
-                (W.IN_CLIENT ? `steam://openurl/` : ``) +
-                W.STORE_BASE_URL +
+                (G.IN_CLIENT ? `steam://openurl/` : ``) +
+                G.STORE_BASE_URL +
                 `curator/` +
                 t +
                 `/`,
               strCommunityURL:
-                (W.IN_CLIENT ? `steam://openurl/` : ``) +
-                W.COMMUNITY_BASE_URL +
+                (G.IN_CLIENT ? `steam://openurl/` : ``) +
+                G.COMMUNITY_BASE_URL +
                 `gid/` +
                 e.ConvertTo64BitString(),
-              strExtraBannerGroupStyle: fd,
+              strExtraBannerGroupStyle: dd,
             });
         });
       }
@@ -5553,90 +5549,90 @@ function Bd(e, t) {
     n
   );
 }
-function Vd(e) {
+function Bd(e) {
   let { appId: t, clanId: n, bShowRSSFeed: r } = e,
-    { strStoreURL: i, strCommunityURL: a, strForumURL: o } = Bd(t, n),
-    s = Zt(),
+    { strStoreURL: i, strCommunityURL: a, strForumURL: o } = zd(t, n),
+    s = gn(),
     c =
-      W.STORE_BASE_URL +
+      G.STORE_BASE_URL +
       `feeds/` +
       de() +
       (t ? `/app/` + t : `/group/` + n) +
       `/?cc=` +
-      W.COUNTRY +
+      G.COUNTRY +
       `&l=` +
-      W.LANGUAGE,
-    { data: l } = pr(n),
+      G.LANGUAGE,
+    { data: l } = fr(n),
     u = !!(l?.can_edit || l?.support_user),
-    d = It.Get().BOwnsApp(t),
+    d = Nt.Get().BOwnsApp(t),
     f = (0, q.useMemo)(() => {
       let e = [];
       return (
-        W.IN_CLIENT &&
+        G.IN_CLIENT &&
           d &&
           e.push({
-            label: z(`#EventDisplay_ViewInLibrary_ExtraShort`),
+            label: W(`#EventDisplay_ViewInLibrary_ExtraShort`),
             data: `steam://nav/games/details/` + t,
           }),
         i &&
           e.push({
-            label: z(`#EventDisplay_ViewStorePage_ExtraShort`),
-            data: Ln(i),
+            label: W(`#EventDisplay_ViewStorePage_ExtraShort`),
+            data: sn(i),
           }),
         s ||
           (a &&
             e.push({
-              label: z(`#EventDisplay_ViewCommunityPage_ExtraShort`),
-              data: Ln(a),
+              label: W(`#EventDisplay_ViewCommunityPage_ExtraShort`),
+              data: sn(a),
             }),
           o &&
             e.push({
-              label: z(`#EventDisplay_ViewForum_ExtraShort`),
-              data: Ln(o),
+              label: W(`#EventDisplay_ViewForum_ExtraShort`),
+              data: sn(o),
             }),
           r &&
             e.push({
               label: (0, J.jsxs)(`div`, {
-                className: Td,
+                className: wd,
                 children: [
-                  (0, J.jsx)(vn, {}),
-                  z(`#EventDisplay_RSSFeed_ExtraShort`),
+                  (0, J.jsx)(Jn, {}),
+                  W(`#EventDisplay_RSSFeed_ExtraShort`),
                 ],
               }),
               data: c,
             })),
         u &&
           e.push({
-            label: z(`#EventDisplay_Admin_ExtraShort`),
-            data: pe(t, en.InitFromClanID(n, W.EUNIVERSE), `admin`),
+            label: W(`#EventDisplay_Admin_ExtraShort`),
+            data: pe(t, P.InitFromClanID(n, G.EUNIVERSE), `admin`),
           }),
         e
       );
     }, [d, i, s, u, a, o, r, c, t, n]);
-  return (0, J.jsx)(jn, {
-    strDefaultLabel: z(`#EventDisplay_LinksDropDown_ExtraShort`),
-    strClassName: xd,
-    strDropDownButtonClassName: Sd,
-    strDropDownMenuCtnClass: wd,
+  return (0, J.jsx)(Tn, {
+    strDefaultLabel: W(`#EventDisplay_LinksDropDown_ExtraShort`),
+    strClassName: bd,
+    strDropDownButtonClassName: xd,
+    strDropDownMenuCtnClass: Cd,
     contextMenuPositionOptions: { bMatchWidth: !1 },
-    arrowClassName: Cd,
+    arrowClassName: Sd,
     rgOptions: f,
     onChange: (e, t, n) => {
-      n && Ft(n, e.data);
+      n && It(n, e.data);
     },
   });
 }
-var Hd = c((e) => {
+var Vd = c((e) => {
   let { appId: t, clanId: n } = e,
     {
       strCapsuleUrl: r,
       strGroupTitle: i,
       strExtraBannerGroupStyle: a,
-    } = Bd(t, n),
+    } = zd(t, n),
     o = (0, q.useMemo)(() => (t ? { appid: t } : { creatorid: n }), [t, n]),
-    { data: s } = I(o),
-    c = It.Get().BOwnsApp(t);
-  return (0, J.jsx)(zd, {
+    { data: s } = j(o),
+    c = Nt.Get().BOwnsApp(t);
+  return (0, J.jsx)(Rd, {
     appId: t,
     clanId: n,
     strCapsuleUrl: r,
@@ -5651,33 +5647,33 @@ var Hd = c((e) => {
               appid: t,
               bIsFree: !!s?.is_free,
               bIsComingSoon: !!s?.is_coming_soon,
-              className: P(void 0, `mJ5CX9X1A8E-`),
+              className: F(void 0, `mJ5CX9X1A8E-`),
             }),
           }),
         (0, J.jsx)(`div`, {
-          className: bd,
+          className: yd,
           children: t
-            ? (0, J.jsx)(S, { appid: t, className: yd })
-            : (0, J.jsx)(v, { clanAccountID: n, className: yd }),
+            ? (0, J.jsx)(S, { appid: t, className: vd })
+            : (0, J.jsx)(v, { clanAccountID: n, className: vd }),
         }),
-        (0, J.jsx)(Vd, { ...e }),
+        (0, J.jsx)(Bd, { ...e }),
       ],
     }),
   });
 });
-function Ud(e) {
+function Hd(e) {
   return (0, J.jsx)(`div`, {
-    className: P(ad, `AppPartnerEventsBanner`),
-    children: (0, J.jsx)(Hd, { ...e }),
+    className: F(id, `AppPartnerEventsBanner`),
+    children: (0, J.jsx)(Vd, { ...e }),
   });
 }
-var Wd = `WbZZkptWLHg-`;
-function Gd(e) {
+var Ud = `WbZZkptWLHg-`;
+function Wd(e) {
   let { event: t } = e,
     n = p(() => t.jsondata?.referenced_appids || []),
-    r = cn(),
+    r = Wn(),
     i = l({
-      queries: n.map((e) => yt(r, { appid: e })),
+      queries: n.map((e) => gt(r, { appid: e })),
       combine: (e) => ({
         bLoaded: e.every((e) => !e.isPending),
         data: e.map((e) => e.data),
@@ -5688,23 +5684,23 @@ function Gd(e) {
       .flatMap((e) =>
         e?.store_url_path && e?.name ? [`[url="${ue(e)}"]${e.name}[/url]`] : [],
       )
-      .join(z(`#EventDisplay_ReferencedApps_Joiner`)),
-    o = fn(`#EventDisplay_ReferencedApps`, n.length, a);
+      .join(W(`#EventDisplay_ReferencedApps_Joiner`)),
+    o = pn(`#EventDisplay_ReferencedApps`, n.length, a);
   return (0, J.jsx)(`div`, {
-    className: Wd,
+    className: Ud,
     children: (0, J.jsx)(Fe, { text: o, event: t }),
   });
 }
-function Kd(e) {
+function Gd(e) {
   let { children: t } = e;
-  return gn() && !W.IN_STEAMUI
-    ? (0, J.jsx)(Hn, { className: Ce, children: t })
+  return Fn() && !G.IN_STEAMUI
+    ? (0, J.jsx)(qt, { className: Ce, children: t })
     : (0, J.jsx)(J.Fragment, { children: t });
 }
-var qd = 56,
-  Jd = 136,
-  Yd = q.lazy(() =>
-    jt(
+var Kd = 56,
+  qd = 136,
+  Jd = q.lazy(() =>
+    _t(
       () => import(`./chunk~404eafa76f.js`),
       __vite__mapDeps([
         93, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19,
@@ -5716,16 +5712,16 @@ var qd = 56,
       import.meta.url,
     ),
   );
-function Xd(e) {
+function Yd(e) {
   let [t, n] = st(e.appid, { include_assets: !0 }),
-    [r, i] = Zn(e.clanID),
+    [r, i] = Xn(e.clanID),
     a = ``;
   return (
     e.appid
       ? (a = t?.GetAssets()?.GetCommunityIconURL() || ``)
       : e.clanID && (a = i?.avatar_full_url ?? ``),
     (0, J.jsx)(`div`, {
-      className: P(Md, jd, Nd),
+      className: F(jd, Ad, Md),
       onClick: e.onAppIconClick,
       children: !!a && (0, J.jsx)(`img`, { src: a, alt: `` }),
     })
@@ -5743,7 +5739,7 @@ var $ = class extends q.Component {
   m_nCurrentRenderCount = 0;
   constructor(e) {
     (super(e),
-      (this.m_loader = new tf(this.props.partnerEventStore)),
+      (this.m_loader = new ef(this.props.partnerEventStore)),
       !this.props.bShowOnlyInitialEvent &&
         this.props.initialEvent &&
         this.m_loader.InitAroundEvent(
@@ -5765,7 +5761,7 @@ var $ = class extends q.Component {
     return -1;
   }
   GetPaddingTop() {
-    return this.props.showAppHeader ? Jd : qd;
+    return this.props.showAppHeader ? qd : Kd;
   }
   GetScrollTopForComparison(e) {
     return Math.ceil(e.scrollTop + this.GetPaddingTop() + 24);
@@ -5784,7 +5780,7 @@ var $ = class extends q.Component {
       timing: `cubic-in-out`,
       onComplete: this.OnScrollComplete,
     };
-    ((this.m_scrollAnimation = new pn(t, { scrollTop: e }, n)),
+    ((this.m_scrollAnimation = new An(t, { scrollTop: e }, n)),
       this.m_scrollAnimation.Start());
   }
   ScrollToBottom() {
@@ -5862,14 +5858,14 @@ var $ = class extends q.Component {
   SuppressUnwantedScrollEventsBecauseSafariIsDumb(e, t) {
     let n = this.m_refScroll.current;
     if (!n) return;
-    let r = kt(e.target) && Yn(n, e.target),
+    let r = tn(e.target) && Xt(n, e.target),
       i = t < 0 && n.scrollTop < 1,
       a = n.scrollHeight - n.scrollTop <= n.clientHeight;
     (!r || i || (t > 0 && a)) && e.cancelable && e.preventDefault();
   }
   SetGlobalHeaderHidden(e) {
     let t = document.getElementsByClassName(`responsive_header`);
-    (Sn(t.length <= 1, `Must have at most one responsive_header`),
+    (_n(t.length <= 1, `Must have at most one responsive_header`),
       t.length >= 1 && (t[0].style.display = e ? `none` : ``));
   }
   SetFooterPinnedToBottom(e) {
@@ -5878,7 +5874,7 @@ var $ = class extends q.Component {
   }
   componentDidMount() {
     let e = this.m_refScroll.current;
-    e && !Yn(e, e.ownerDocument.activeElement) && e.focus();
+    e && !Xt(e, e.ownerDocument.activeElement) && e.focus();
     let t = this.m_refPage.current;
     (t &&
       (t.addEventListener(`touchstart`, this.OnTouchStart),
@@ -5891,7 +5887,7 @@ var $ = class extends q.Component {
     if (n === null) return;
     let r = this.m_refScroll.current;
     if (!r) return;
-    Yn(r, r.ownerDocument.activeElement) || r.focus();
+    Xt(r, r.ownerDocument.activeElement) || r.focus();
     let i = this.m_refScrollAnchor.current
       ? this.m_refScrollAnchor.current.GetDOM()
       : null;
@@ -5918,7 +5914,7 @@ var $ = class extends q.Component {
         r = n;
       (i.push(
         (0, J.jsx)(
-          Qd,
+          Zd,
           {
             ref: n ? this.m_refScrollAnchor : null,
             event: t,
@@ -5939,67 +5935,67 @@ var $ = class extends q.Component {
     }
     return (
       (this.m_nCurrentRenderCount = i.length),
-      (0, J.jsxs)(F, {
+      (0, J.jsxs)(A, {
         onCancelButton: this.props.closeModal,
-        className: id,
+        className: rd,
         ref: this.m_refPage,
         children: [
           this.props.showAppHeader &&
-            (0, J.jsx)(Ud, { appId: a ?? 0, clanId: o ?? 0 }),
-          (0, J.jsx)(F, {
-            className: P(sd, void 0),
+            (0, J.jsx)(Hd, { appId: a ?? 0, clanId: o ?? 0 }),
+          (0, J.jsx)(A, {
+            className: F(od, void 0),
             ref: this.m_refScroll,
             onScroll: this.OnScroll,
             onClick: this.OnBackgroundClick,
             tabIndex: -1,
             onKeyDown: this.OnKeyDown,
-            scrollIntoViewType: Rt.NoTransformSparseContent,
+            scrollIntoViewType: Pt.NoTransformSparseContent,
             children: n
               ? (0, J.jsx)(`div`, {
-                  className: ld,
-                  children: z(`#EventDisplay_NoEventsToSee`),
+                  className: cd,
+                  children: W(`#EventDisplay_NoEventsToSee`),
                 })
               : (0, J.jsxs)(J.Fragment, {
                   children: [
                     (0, J.jsx)(`div`, {
-                      className: P(
-                        od,
+                      className: F(
+                        ad,
                         !this.props.onAppIconClick && `R-q7sW-Xkg4-`,
                         t && `LIm3FCjFgqo-`,
                       ),
                       children: (0, J.jsx)(`div`, {
-                        className: kd,
+                        className: Od,
                         children: (0, J.jsxs)(`div`, {
-                          className: Ad,
+                          className: kd,
                           children: [
                             !!this.props.closeModal &&
                               (0, J.jsx)(`div`, {
-                                className: P(`TlGGn2-aFiY-`, `ibKXDplBVRg-`),
+                                className: F(`TlGGn2-aFiY-`, `ibKXDplBVRg-`),
                                 onClick: this.Close,
-                                children: (0, J.jsx)(bn, {}),
+                                children: (0, J.jsx)(wt, {}),
                               }),
                             !t &&
                               (0, J.jsx)(`div`, {
-                                className: P(
+                                className: F(
                                   `QHtC9T0nSOI-`,
                                   `yPve79a1Qm0-`,
                                   `ibKXDplBVRg-`,
                                 ),
                                 onClick: this.ScrollToPrevEvent,
-                                children: (0, J.jsx)(Jn, { angle: 0 }),
+                                children: (0, J.jsx)(Ot, { angle: 0 }),
                               }),
                             !t &&
                               (0, J.jsx)(`div`, {
-                                className: P(
+                                className: F(
                                   `QHtC9T0nSOI-`,
                                   `_4Lwn5F4-kiE-`,
                                   `ibKXDplBVRg-`,
                                 ),
                                 onClick: this.ScrollToNextEvent,
-                                children: (0, J.jsx)(Jn, { angle: 180 }),
+                                children: (0, J.jsx)(Ot, { angle: 180 }),
                               }),
                             this.props.onAppIconClick &&
-                              (0, J.jsx)(Xd, {
+                              (0, J.jsx)(Yd, {
                                 appid: a,
                                 clanID: o ?? 0,
                                 onAppIconClick: this.props.onAppIconClick,
@@ -6009,20 +6005,20 @@ var $ = class extends q.Component {
                       }),
                     }),
                     !t &&
-                      (0, J.jsx)(Zd, {
+                      (0, J.jsx)(Xd, {
                         loader: this.m_loader,
                         location: `top`,
                       }),
                     (0, J.jsx)(`div`, {
                       ref: this.m_refContent,
-                      className: P(
-                        Ed,
+                      className: F(
+                        Td,
                         !this.props.onAppIconClick && `R-q7sW-Xkg4-`,
                       ),
                       children: i,
                     }),
                     !t &&
-                      (0, J.jsx)(Zd, {
+                      (0, J.jsx)(Xd, {
                         loader: this.m_loader,
                         location: `bottom`,
                       }),
@@ -6034,38 +6030,38 @@ var $ = class extends q.Component {
     );
   }
 };
-(V([L], $.prototype, `ScrollToNextEvent`, null),
-  V([L], $.prototype, `ScrollToPrevEvent`, null),
-  V([L], $.prototype, `OnScrollComplete`, null),
-  V([L], $.prototype, `Close`, null),
-  V([L], $.prototype, `OnBackgroundClick`, null),
-  V([L], $.prototype, `OnKeyDown`, null),
-  V([L], $.prototype, `OnScroll`, null),
-  V([L], $.prototype, `OnTouchStart`, null),
-  V([L], $.prototype, `OnTouchMove`, null),
-  V([L], $.prototype, `OnWheel`, null),
-  ($ = V([c], $)));
-var Zd = c((e) => {
+(L([U], $.prototype, `ScrollToNextEvent`, null),
+  L([U], $.prototype, `ScrollToPrevEvent`, null),
+  L([U], $.prototype, `OnScrollComplete`, null),
+  L([U], $.prototype, `Close`, null),
+  L([U], $.prototype, `OnBackgroundClick`, null),
+  L([U], $.prototype, `OnKeyDown`, null),
+  L([U], $.prototype, `OnScroll`, null),
+  L([U], $.prototype, `OnTouchStart`, null),
+  L([U], $.prototype, `OnTouchMove`, null),
+  L([U], $.prototype, `OnWheel`, null),
+  ($ = L([c], $)));
+var Xd = c((e) => {
     let t = e.loader.GetNewerState(),
       n = e.loader.GetOlderState();
     return t == 2 && n == 2
       ? null
       : (e.location == `top` ? t : n) == 2
         ? (0, J.jsx)(`div`, {
-            className: Pd,
+            className: Nd,
             children: (0, J.jsx)(D, {
               position: `center`,
-              string: z(`#Loading`),
+              string: W(`#Loading`),
             }),
           })
         : null;
   }),
-  Qd = q.forwardRef(function (e, t) {
-    let n = gn(),
+  Zd = q.forwardRef(function (e, t) {
+    let n = Fn(),
       [r, i] = st(e.event.appid, { include_assets: !0 }),
-      a = xn(e.event.appid),
-      o = At();
-    return (0, J.jsx)($d, {
+      a = Tt(e.event.appid),
+      o = Ht();
+    return (0, J.jsx)(Qd, {
       ref: t,
       ...e,
       bInGamepadUI: n,
@@ -6074,9 +6070,9 @@ var Zd = c((e) => {
       tracker: o,
     });
   }),
-  $d = class extends q.Component {
+  Qd = class extends q.Component {
     m_refContent = q.createRef();
-    m_sendReadInfo = new Wt();
+    m_sendReadInfo = new kt();
     m_bSentRead = !1;
     OnEnterVisible() {
       this.m_bSentRead ||
@@ -6105,7 +6101,7 @@ var Zd = c((e) => {
           bShouldMaskImages: c,
           storeItem: l,
         } = this.props,
-        u = t || A(W.LANGUAGE),
+        u = t || N(G.LANGUAGE),
         d = e.GetDescriptionWithFallback(u) || ``,
         f = o,
         p = e.GetCategoryAsString(),
@@ -6115,49 +6111,49 @@ var Zd = c((e) => {
         ? (h = l?.GetName() || ``)
         : e.clanSteamID &&
           (h =
-            Qn.GetClanInfoByClanAccountID(e.clanSteamID.GetAccountID())
+            Zn.GetClanInfoByClanAccountID(e.clanSteamID.GetAccountID())
               ?.group_name ?? ``);
       let g = Ee.GetTimeNowWithOverride(),
         _ = m !== 28 && g < e.GetStartTimeAndDateUnixSeconds() && !s,
         v = null;
       return (
         e.jsondata.bSaleEnabled && e.jsondata.sale_vanity_id && (v = we(e)),
-        (0, J.jsx)(Kd, {
+        (0, J.jsx)(Gd, {
           children: (0, J.jsxs)(`div`, {
             ref: this.m_refContent,
-            className: P(i, Dd, al, f == `editor` ? ol : ``),
+            className: F(i, Ed, il, f == `editor` ? al : ``),
             children: [
-              (0, J.jsx)(ef, { ...this.props, eLanguage: u }),
+              (0, J.jsx)($d, { ...this.props, eLanguage: u }),
               (0, J.jsx)(`div`, {
-                className: cl,
+                className: sl,
                 children: (0, J.jsxs)(`div`, {
-                  className: Sl,
+                  className: xl,
                   children: [
                     this.props.headerElement,
                     (0, J.jsxs)(`div`, {
-                      className: P(Fd, _ && `EL3MaVqCn0g-`),
+                      className: F(Pd, _ && `EL3MaVqCn0g-`),
                       children: [
                         (0, J.jsxs)(`div`, {
-                          className: Id,
+                          className: Fd,
                           children: [
-                            (0, J.jsx)(`span`, { className: Ld, children: p }),
+                            (0, J.jsx)(`span`, { className: Id, children: p }),
                             (0, J.jsxs)(`span`, {
-                              className: Rd,
+                              className: Ld,
                               children: [
                                 ` `,
-                                z(`#EventDisplay_PostedBy`),
+                                W(`#EventDisplay_PostedBy`),
                                 h,
                                 ` `,
                               ],
                             }),
-                            (0, J.jsx)(Pa, { event: e, className: ml }),
+                            (0, J.jsx)(Na, { event: e, className: pl }),
                           ],
                         }),
                         _ &&
                           !s &&
                           (0, J.jsx)(`div`, {
                             className: `Q4ZSdOUuSKg-`,
-                            children: (0, J.jsx)(va, {
+                            children: (0, J.jsx)(_a, {
                               eventModel: e,
                               lang: u,
                               bExpandLeft: !0,
@@ -6175,21 +6171,21 @@ var Zd = c((e) => {
                       }),
                     this.props.bInGamepadUI
                       ? (0, J.jsx)(`div`, {
-                          className: xl,
+                          className: bl,
                           children: e.GetNameWithFallback(u),
                         })
                       : (0, J.jsx)(he, {
                           eventModel: e,
                           route: me.k_eView,
-                          className: xl,
+                          className: bl,
                           children: e.GetNameWithFallback(u),
                         }),
                     e.BHasSubTitle(u) &&
                       (0, J.jsx)(`div`, {
-                        className: P(`ay-K0NBOIuc-`, `ID9Ds4YdxDc-`),
+                        className: F(`ay-K0NBOIuc-`, `ID9Ds4YdxDc-`),
                         children: e.GetSubTitle(u),
                       }),
-                    (0, J.jsx)(`div`, { className: fl }),
+                    (0, J.jsx)(`div`, { className: dl }),
                   ],
                 }),
               }),
@@ -6201,53 +6197,53 @@ var Zd = c((e) => {
                   className: `hSFWQBRmqTY-`,
                   children: (0, J.jsx)(q.Suspense, {
                     fallback: null,
-                    children: (0, J.jsx)(Yd, { event: this.props.event }),
+                    children: (0, J.jsx)(Jd, { event: this.props.event }),
                   }),
                 }),
               e.BHasTag(`steam_award_nomination_request`) &&
-                (0, J.jsx)(nd, { event: e, lang: u }),
+                (0, J.jsx)(td, { event: e, lang: u }),
               e.BHasTag(`steam_award_vote_request`) &&
-                (0, J.jsx)(rd, {
+                (0, J.jsx)(nd, {
                   appID: e.appid,
                   bIsEventActionEnabled: e.BIsEventActionEnabled(),
                   voteCategories: e.GetSteamAwardNomineeCategories(),
                 }),
               (0, J.jsxs)(`div`, {
-                className: wl,
+                className: Cl,
                 children: [
                   (0, J.jsxs)(`div`, {
-                    className: P(gl, Od, c && `Vye1545x6hY-`),
-                    onContextMenu: W.IN_CLIENT ? wt : void 0,
+                    className: F(hl, Dd, c && `Vye1545x6hY-`),
+                    onContextMenu: G.IN_CLIENT ? Yt : void 0,
                     children: [
-                      (0, J.jsx)(zc, { text: d, event: e }),
+                      (0, J.jsx)(Rc, { text: d, event: e }),
                       (0, J.jsx)(`span`, { className: xe }),
                     ],
                   }),
-                  (0, J.jsx)(Gd, { event: this.props.event }),
+                  (0, J.jsx)(Wd, { event: this.props.event }),
                   !!e.jsondata.read_more_link &&
                     (0, J.jsx)(`div`, {
-                      className: P(`Hr-OMRnVpqk-`),
-                      children: (0, J.jsx)(gt, {
-                        className: P(`yYL-OrX9PtQ-`),
+                      className: F(`Hr-OMRnVpqk-`),
+                      children: (0, J.jsx)(Dn, {
+                        className: F(`yYL-OrX9PtQ-`),
                         href: e.jsondata.read_more_link,
-                        children: z(`#EventEmail_Button_ClickForMoreDetails`),
+                        children: W(`#EventEmail_Button_ClickForMoreDetails`),
                       }),
                     }),
                   v && (0, J.jsx)(lt, { event: e, language: u, strSaleURL: v }),
                   !!e.appid && (0, J.jsx)(ct, { appid: e.appid }),
                 ],
               }),
-              !s && (0, J.jsx)(Za, { eventModel: e, emoticonStore: r }),
+              !s && (0, J.jsx)(Xa, { eventModel: e, emoticonStore: r }),
             ],
           }),
         })
       );
     }
   };
-(V([L], $d.prototype, `OnEnterVisible`, null),
-  V([L], $d.prototype, `OnLeaveVisible`, null),
-  ($d = V([c], $d)));
-function ef(e) {
+(L([U], Qd.prototype, `OnEnterVisible`, null),
+  L([U], Qd.prototype, `OnLeaveVisible`, null),
+  (Qd = L([c], Qd)));
+function $d(e) {
   let {
       event: t,
       fnFilterImageURLsForKnownFailures: n,
@@ -6266,7 +6262,7 @@ function ef(e) {
           !o &&
           c &&
           (0, J.jsx)(se, {
-            className: P(`b5t8fHKcG3c-`, a && `Vye1545x6hY-`),
+            className: F(`b5t8fHKcG3c-`, a && `Vye1545x6hY-`),
             rgSources: c,
             onIncrementalError: (e, t, n) => r && r(t),
           }),
@@ -6281,10 +6277,10 @@ function ef(e) {
     })
   );
 }
-var tf = class {
+var ef = class {
   k_nMaxPerDirection = 3;
   m_nAppID = 0;
-  m_clanSteamID = new en();
+  m_clanSteamID = new P();
   m_partnerEventStore;
   m_additionalParams;
   m_rgEvents = [];
@@ -6399,20 +6395,20 @@ var tf = class {
     });
   }
 };
-(V([f.shallow], tf.prototype, `m_rgEvents`, void 0),
-  V([f], tf.prototype, `m_eOlderDirection`, void 0),
-  V([f], tf.prototype, `m_eNewerDirection`, void 0));
-var nf = class e extends mt {
+(L([f.shallow], ef.prototype, `m_rgEvents`, void 0),
+  L([f], ef.prototype, `m_eOlderDirection`, void 0),
+  L([f], ef.prototype, `m_eNewerDirection`, void 0));
+var tf = class e extends mt {
     async DeleteOldAnnouncement(e, t) {
       let n = new URLSearchParams();
       n.append(`sessionid`, mn());
       let r =
-          W.COMMUNITY_BASE_URL +
+          G.COMMUNITY_BASE_URL +
           `/gid/` +
           e.ConvertTo64BitString() +
           `/announcements/ajaxdeleteannouncement/` +
           t,
-        i = await xa.default.post(r, n);
+        i = await ba.default.post(r, n);
       if (i.data.success != 1) throw i.data;
       return (this.RemoveGIDFromList(e, T + t), i.data);
     }
@@ -6432,10 +6428,10 @@ var nf = class e extends mt {
       );
     }
   },
-  rf = `rde3mdS-0gs-`;
-function af(e) {
+  nf = `rde3mdS-0gs-`;
+function rf(e) {
   let { event: t, closeModal: n } = e,
-    r = an();
+    r = on();
   return (0, J.jsx)($, {
     initialEvent: t,
     bShowOnlyInitialEvent: !0,
@@ -6445,10 +6441,10 @@ function af(e) {
     closeModal: n,
   });
 }
-function of(e, t) {
-  Ct((0, J.jsx)(af, { event: e }), t);
+function af(e, t) {
+  Jt((0, J.jsx)(rf, { event: e }), t);
 }
-var sf = class extends q.Component {
+var of = class extends q.Component {
   m_refFocus = q.createRef();
   componentDidMount() {
     this.props.fnClose &&
@@ -6470,16 +6466,16 @@ var sf = class extends q.Component {
     let { event: e, langOverride: t, isPreview: n } = this.props;
     return (0, J.jsx)(`div`, {
       ref: this.m_refFocus,
-      className: rf,
+      className: nf,
       onClick: this.OnBackgroundClick,
-      children: (0, J.jsx)(yn, {
+      children: (0, J.jsx)(Sn, {
         children: (r) =>
           (0, J.jsx)(
-            Qd,
+            Zd,
             {
               event: e,
               emoticonStore: r,
-              partnerEventStore: nf.Get(),
+              partnerEventStore: tf.Get(),
               langOverride: t,
               isPreview: n,
               bDisableBroadcastPlayer: !1,
@@ -6490,102 +6486,102 @@ var sf = class extends q.Component {
     });
   }
 };
-(V([L], sf.prototype, `escFunction`, null),
-  V([L], sf.prototype, `OnBackgroundClick`, null),
-  (sf = V([c], sf)));
+(L([U], of.prototype, `escFunction`, null),
+  L([U], of.prototype, `OnBackgroundClick`, null),
+  (of = L([c], of)));
 export {
-  fl as $,
-  Nl as A,
-  ji as At,
-  Xc as B,
-  pr as Bt,
-  Al as C,
-  Ua as Ct,
-  Jc as D,
+  dl as $,
+  Ml as A,
+  Ai as At,
+  Yc as B,
+  fr as Bt,
+  kl as C,
+  Ha as Ct,
+  qc as D,
   Z as Dt,
-  qc as E,
-  Pi as Et,
-  Bl as F,
-  Ur as Ft,
-  Yc as G,
-  $c as H,
-  Vl as I,
-  Wr as It,
-  pl as J,
-  tl as K,
-  Kc as L,
-  Ar as Lt,
-  El as M,
-  fi as Mt,
-  Ll as N,
-  ci as Nt,
-  jl as O,
-  Oi as Ot,
-  Il as P,
-  Xr as Pt,
-  ul as Q,
-  Gc as R,
-  Er as Rt,
-  Dl as S,
-  Za as St,
-  ll as T,
-  va as Tt,
-  el as U,
-  Zc as V,
-  il as W,
-  xl as X,
-  ml as Y,
-  Sl as Z,
-  Jl as _,
-  kl as _t,
-  Qd as a,
-  Cl as at,
-  yl as b,
-  Qa as bt,
-  Hd as c,
-  Wc as ct,
-  nd as d,
-  Fl as dt,
-  _l as et,
-  rd as f,
-  nl as ft,
-  Yl as g,
-  Ml as gt,
-  ql as h,
-  rl as ht,
+  Kc as E,
+  Ni as Et,
+  zl as F,
+  Hr as Ft,
+  Jc as G,
+  Qc as H,
+  Bl as I,
+  Ur as It,
+  fl as J,
+  el as K,
+  Gc as L,
+  kr as Lt,
+  Tl as M,
+  di as Mt,
+  Il as N,
+  si as Nt,
+  Al as O,
+  Di as Ot,
+  Fl as P,
+  Yr as Pt,
+  ll as Q,
+  Wc as R,
+  Tr as Rt,
+  El as S,
+  Xa as St,
+  cl as T,
+  _a as Tt,
+  $c as U,
+  Xc as V,
+  rl as W,
+  bl as X,
+  pl as Y,
+  xl as Z,
+  ql as _,
+  Ol as _t,
+  Zd as a,
+  Sl as at,
+  vl as b,
+  Za as bt,
+  Vd as c,
+  Uc as ct,
+  td as d,
+  Pl as dt,
+  gl as et,
+  nd as f,
+  tl as ft,
+  Jl as g,
+  jl as gt,
+  Kl as h,
+  nl as ht,
   $ as i,
-  dl as it,
-  Rl as j,
-  vi as jt,
-  Pl as k,
-  Di as kt,
-  pd as l,
-  Uc as lt,
-  iu as m,
-  Tl as mt,
-  sf as n,
-  hl as nt,
-  Gd as o,
-  bl as ot,
-  tu as p,
-  Hl as pt,
-  sl as q,
-  nf as r,
-  Vc as rt,
-  Ud as s,
-  Hc as st,
-  of as t,
-  gl as tt,
-  md as u,
-  vl as ut,
-  Kl as v,
-  Bc as vt,
-  Ol as w,
-  Na as wt,
-  zl as x,
-  Xa as xt,
-  $l as y,
-  zc as yt,
-  Qc as z,
-  jr as zt,
+  ul as it,
+  Ll as j,
+  _i as jt,
+  Nl as k,
+  Ei as kt,
+  fd as l,
+  Hc as lt,
+  ru as m,
+  wl as mt,
+  of as n,
+  ml as nt,
+  Wd as o,
+  yl as ot,
+  eu as p,
+  Vl as pt,
+  ol as q,
+  tf as r,
+  Bc as rt,
+  Hd as s,
+  Vc as st,
+  af as t,
+  hl as tt,
+  pd as u,
+  _l as ut,
+  Gl as v,
+  zc as vt,
+  Dl as w,
+  Ma as wt,
+  Rl as x,
+  Ya as xt,
+  Ql as y,
+  Rc as yt,
+  Zc as z,
+  Ar as zt,
 };

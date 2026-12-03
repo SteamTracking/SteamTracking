@@ -4,7 +4,7 @@
 import "./chunk~f025431ab0.js";
 import { It as e, dt as t } from "./chunk~01cfc309bf.js";
 import "./chunk~5214caf193.js";
-import { Pc as n, ib as r, lb as i, vx as a } from "./main.js";
+import { Rc as n, fb as r, sb as i, xx as a } from "./main.js";
 import {
   a as o,
   c as s,
@@ -60,9 +60,9 @@ var p = `lzdS-shJ99Q-`,
     t.forEach((t) => {
       let n = t.eGenre,
         o = a.STORE_BASE_URL + `sale/` + t.strSalePage,
-        s = i(
+        s = r(
           `#Summer_21_Story_Enter`,
-          (0, K.jsx)(`span`, { children: r(t.strGenreName) }),
+          (0, K.jsx)(`span`, { children: i(t.strGenreName) }),
         );
       if (e.has(n)) {
         let r = ``;
@@ -129,22 +129,22 @@ var p = `lzdS-shJ99Q-`,
                     children: [
                       (0, K.jsx)(`div`, {
                         className: v,
-                        children: r(`#Summer_21_Overview_Title_Prefix`),
+                        children: i(`#Summer_21_Overview_Title_Prefix`),
                       }),
-                      r(`#Summer_21_Overview_Title`),
+                      i(`#Summer_21_Overview_Title`),
                     ],
                   }),
                   (0, K.jsx)(`div`, {
                     className: n(S, w),
-                    children: r(`#Summer_21_Overview_Description1`),
+                    children: i(`#Summer_21_Overview_Description1`),
                   }),
                   (0, K.jsx)(`div`, {
                     className: n(S, w),
-                    children: r(`#Summer_21_Overview_Description3`),
+                    children: i(`#Summer_21_Overview_Description3`),
                   }),
                   (0, K.jsx)(`div`, {
                     className: n(S, w),
-                    children: r(`#Summer_21_Overview_Description4`),
+                    children: i(`#Summer_21_Overview_Description4`),
                   }),
                   (0, K.jsxs)(`a`, {
                     id: `wallpapers`,
@@ -152,19 +152,19 @@ var p = `lzdS-shJ99Q-`,
                       a.MEDIA_CDN_URL +
                       `store/promo/summer2021/Steam_Summer_Sale_2021_Wallpapers.zip`,
                     className: n(S, w, C),
-                    children: [`*`, r(`#Summer21_Story_DownloadWallpaper`)],
+                    children: [`*`, i(`#Summer21_Story_DownloadWallpaper`)],
                   }),
                   (0, K.jsx)(`div`, {
                     className: n(x, w),
-                    children: r(`#Summer_21_Overview_Description2`),
+                    children: i(`#Summer_21_Overview_Description2`),
                   }),
                   (0, K.jsx)(`div`, {
                     className: n(x, w),
-                    children: r(`#Summer_21_Story_Intro`),
+                    children: i(`#Summer_21_Story_Intro`),
                   }),
                   (0, K.jsx)(`div`, {
                     className: n(b, w),
-                    children: r(`#Summer_21_Story_Next`),
+                    children: i(`#Summer_21_Story_Next`),
                   }),
                   (0, K.jsx)(`div`, { className: n(g), children: E }),
                 ],
@@ -178,33 +178,33 @@ var p = `lzdS-shJ99Q-`,
   },
   J = (e) => {
     let t = u(),
-      i;
+      r;
     if (t == 51)
-      i = {
+      r = {
         badge_name: `#Summer21_Badge_Outcome1_Title`,
         badge_desc: `#Summer21_Badge_Outcome1_Description`,
         badge_class: B,
       };
     else if (t == 52)
-      i = {
+      r = {
         badge_name: `#Summer21_Badge_Outcome2_Title`,
         badge_desc: `#Summer21_Badge_Outcome2_Description`,
         badge_class: V,
       };
     else if (t == 53)
-      i = {
+      r = {
         badge_name: `#Summer21_Badge_Outcome3_Title`,
         badge_desc: `#Summer21_Badge_Outcome3_Description`,
         badge_class: H,
       };
     else if (t == 54)
-      i = {
+      r = {
         badge_name: `#Summer21_Badge_Outcome4_Title`,
         badge_desc: `#Summer21_Badge_Outcome4_Description`,
         badge_class: U,
       };
     else if (t == 55)
-      i = {
+      r = {
         badge_name: `#Summer21_Badge_Outcome5_Title`,
         badge_desc: `#Summer21_Badge_Outcome5_Description`,
         badge_class: W,
@@ -214,7 +214,7 @@ var p = `lzdS-shJ99Q-`,
       children: [
         (0, K.jsx)(`div`, {
           className: n(S, w, A),
-          children: r(`#Summer21_Badge_Unlocked_Description`),
+          children: i(`#Summer21_Badge_Unlocked_Description`),
         }),
         (0, K.jsxs)(`div`, {
           id: `badge`,
@@ -225,31 +225,31 @@ var p = `lzdS-shJ99Q-`,
               children: [
                 (0, K.jsx)(`div`, {
                   className: P,
-                  children: r(`#Summer21_Badge_Prelude`),
+                  children: i(`#Summer21_Badge_Prelude`),
                 }),
-                (0, K.jsx)(`div`, { className: N, children: r(i.badge_name) }),
-                (0, K.jsx)(`div`, { className: I, children: r(i.badge_desc) }),
+                (0, K.jsx)(`div`, { className: N, children: i(r.badge_name) }),
+                (0, K.jsx)(`div`, { className: I, children: i(r.badge_desc) }),
               ],
             }),
             (0, K.jsxs)(`div`, {
               className: G,
               children: [
                 (0, K.jsx)(`a`, {
-                  className: n(L, i.badge_class),
+                  className: n(L, r.badge_class),
                   href: a.COMMUNITY_BASE_URL + `my/badges/` + t,
                 }),
                 (0, K.jsx)(`div`, {
                   className: F,
-                  children: r(`#Summer21_Badge_Congrats1`),
+                  children: i(`#Summer21_Badge_Congrats1`),
                 }),
                 (0, K.jsx)(`div`, {
                   className: F,
-                  children: r(`#Summer21_Badge_Congrats2`),
+                  children: i(`#Summer21_Badge_Congrats2`),
                 }),
                 (0, K.jsx)(`a`, {
                   className: R,
                   href: a.COMMUNITY_BASE_URL + `my/edit/avatar/` + t,
-                  children: r(`#Summer21_Badge_View`),
+                  children: i(`#Summer21_Badge_View`),
                 }),
                 (0, K.jsx)(`a`, {
                   className: z,
@@ -261,7 +261,7 @@ var p = `lzdS-shJ99Q-`,
         }),
         (0, K.jsx)(`div`, {
           className: n(j, w),
-          children: r(`#Summer21_Story_End`),
+          children: i(`#Summer21_Story_End`),
         }),
       ],
     });
@@ -278,10 +278,10 @@ var p = `lzdS-shJ99Q-`,
           className: D,
           children: [
             (0, K.jsx)(`div`, { className: n(E, w), children: e.strSubheader }),
-            (0, K.jsx)(`div`, { className: y, children: r(e.strTitle) }),
+            (0, K.jsx)(`div`, { className: y, children: i(e.strTitle) }),
             (0, K.jsx)(`div`, {
               className: n(k, w),
-              children: r(e.strSummary),
+              children: i(e.strSummary),
             }),
           ],
         }),

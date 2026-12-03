@@ -2,18 +2,17 @@
  ****/
 
 import {
-  Pt as e,
-  S as t,
-  T as n,
-  W as r,
-  k as i,
-  nt as a,
-  o,
+  $ as e,
+  At as t,
+  P as n,
+  X as r,
+  cn as i,
+  rt as a,
+  vt as o,
 } from "./chunk~de7f2df91c.js";
-import { Wt as s } from "./chunk~bd90a5fce7.js";
-import { i as c } from "./chunk~8fb30ea08b.js";
-import { t as l } from "./chunk~ede3e357a2.js";
-import { t as u } from "./chunk~25a6634263.js";
+import { Kt as s, t as c } from "./chunk~25a6634263.js";
+import { i as l } from "./chunk~8fb30ea08b.js";
+import { t as u } from "./chunk~ede3e357a2.js";
 import { t as d } from "./chunk~726542bc75.js";
 import { t as f } from "./chunk~f4e4ed5c17.js";
 import { t as p } from "./chunk~c55709d290.js";
@@ -38,19 +37,19 @@ function v(e, t) {
     return (e.set(i, [...a, n]), e);
   }, new Map());
 }
-var y = e(f());
+var y = i(f());
 async function b(e) {
   let t = { accountid: e, origin: self.origin },
-    n = `${i.COMMUNITY_BASE_URL}actions/ajaxgetuserpartnerinfo`;
-  o() == `partner` &&
-    (n = `${i.PARTNER_BASE_URL}actions/ajaxgetuserpartnerinfo`);
-  let r = await y.default.get(n, { params: t, withCredentials: !0 });
-  if (!r || r.status != 200 || r.data?.success != 1 || !r.data?.partners)
-    throw `Load single user partner info failed ${p(r).strErrorMsg}`;
-  return r.data.partners;
+    r = `${a.COMMUNITY_BASE_URL}actions/ajaxgetuserpartnerinfo`;
+  n() == `partner` &&
+    (r = `${a.PARTNER_BASE_URL}actions/ajaxgetuserpartnerinfo`);
+  let i = await y.default.get(r, { params: t, withCredentials: !0 });
+  if (!i || i.status != 200 || i.data?.success != 1 || !i.data?.partners)
+    throw `Load single user partner info failed ${p(i).strErrorMsg}`;
+  return i.data.partners;
 }
 function x(e) {
-  let { data: t, isLoading: n } = l({
+  let { data: t, isLoading: n } = u({
     queryKey: [`PartnerInfoList`, e],
     queryFn: () => b(e),
   });
@@ -59,7 +58,7 @@ function x(e) {
 function S(e, t) {
   return x(e)?.find((e) => e.partnerid === t);
 }
-var C = e(a(), 1);
+var C = i(t(), 1);
 function w(e, t = {}) {
   let {
       nTimeoutMS: n = 350,
@@ -90,20 +89,20 @@ function w(e, t = {}) {
     a
   );
 }
-var T = class e {
+var T = class t {
   m_mapPartnerToContactInfo = new Map();
   m_mapPromisePartnerLoading = new Map();
   async FetchValvePartnerContacts(e) {
-    let n = i.PARTNER_BASE_URL + `actions/ajaxgetpartnervalvecontacts`,
-      r = { sessionid: t(), strPartnerIDs: e.join(`,`) },
-      a = await y.default.get(n, { params: r, withCredentials: !0 });
-    return a?.status == 200 && a?.data.success == 1
-      ? (a.data.contacts.forEach((e) => {
+    let t = a.PARTNER_BASE_URL + `actions/ajaxgetpartnervalvecontacts`,
+      n = { sessionid: r(), strPartnerIDs: e.join(`,`) },
+      i = await y.default.get(t, { params: n, withCredentials: !0 });
+    return i?.status == 200 && i?.data.success == 1
+      ? (i.data.contacts.forEach((e) => {
           (this.m_mapPartnerToContactInfo.has(e.partnerid) ||
             this.m_mapPartnerToContactInfo.set(e.partnerid, []),
             this.m_mapPartnerToContactInfo.get(e.partnerid).push(e));
         }),
-        a.data.contacts)
+        i.data.contacts)
       : [];
   }
   async LoadValvePartnerContact(e) {
@@ -139,7 +138,7 @@ var T = class e {
             (n == `business` && e.is_business_contact) ||
             (n == `tech` && e.is_tech_contact),
         )
-        .map((e) => new u(e.steamid).GetAccountID());
+        .map((e) => new c(e.steamid).GetAccountID());
       return s(e);
     }
     return [];
@@ -147,14 +146,14 @@ var T = class e {
   static s_Singleton;
   static Get() {
     return (
-      e.s_Singleton || ((e.s_Singleton = new e()), e.s_Singleton.Init()),
-      e.s_Singleton
+      t.s_Singleton || ((t.s_Singleton = new t()), t.s_Singleton.Init()),
+      t.s_Singleton
     );
   }
   Init() {
-    let e = n(`partner_valve_contact_list`, `application_config`);
-    e &&
-      e.forEach((e) => {
+    let t = e(`partner_valve_contact_list`, `application_config`);
+    t &&
+      t.forEach((e) => {
         this.m_mapPartnerToContactInfo.has(e.partnerid)
           ? this.m_mapPartnerToContactInfo.get(e.partnerid).push(e)
           : this.m_mapPartnerToContactInfo.set(e.partnerid, [e]);
@@ -165,7 +164,7 @@ function E(e) {
   return [`PartnerValveContactByPartnerID`, e];
 }
 function D(e) {
-  let { data: t, isLoading: n } = l({
+  let { data: t, isLoading: n } = u({
     queryKey: E(e),
     queryFn: async () => T.Get().LoadValvePartnerContact(e),
   });
@@ -194,8 +193,8 @@ function j(e, t, n) {
   );
 }
 function M(e) {
-  let t = c();
-  return l({
+  let t = l();
+  return u({
     queryKey: [`multiloadpartnerconatact`, ...(e || [])],
     queryFn: async () => {
       let n = await T.Get().InternalLoadMultiplePartnerContact(e);
@@ -211,7 +210,7 @@ function M(e) {
   });
 }
 var N = `_0vUrwCDzuXw-`,
-  P = r();
+  P = o();
 function F(e) {
   let t = e.getValue();
   return t?.length > 0 ? (0, P.jsx)(I, { text: t, regExp: /\r\n|\r|\n/ }) : ``;

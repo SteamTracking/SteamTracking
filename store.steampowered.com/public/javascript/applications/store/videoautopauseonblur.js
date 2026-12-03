@@ -3,7 +3,7 @@
 
 import { o as e } from "./chunk~f025431ab0.js";
 import { It as t } from "./chunk~01cfc309bf.js";
-import { Kl as n } from "./main.js";
+import { Xl as n } from "./main.js";
 var r = e(t()),
   i = 2e4;
 function a(e) {

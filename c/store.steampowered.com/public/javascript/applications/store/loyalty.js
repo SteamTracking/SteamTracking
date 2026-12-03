@@ -133,6 +133,7 @@ import {
   _,
   _,
   _,
+  _,
 } from "./main.js";
 import { _ } from "./chunk~85f65a382b.js";
 import { _, _, _, _ } from "./chunk~65da1d3223.js";
@@ -2567,12 +2568,14 @@ var _ = `xON8oDeeQhs-`,
     return _.SendMsg(`UserAccount.GetOptOutEmailOptions#1`, _(_, _, _), _, {
       bConstMethod: !0,
       ePrivilege: 2,
+      rgBrowserAPISites: [`store`],
     });
   }
   _.GetOptOutEmailOptions = _;
   function _(_, _, _) {
     return _.SendMsg(`UserAccount.SetOptOutEmailOptions#1`, _(_, _, _), _, {
       ePrivilege: 2,
+      rgBrowserAPISites: [`store`],
     });
   }
   _.SetOptOutEmailOptions = _;
@@ -3940,22 +3943,20 @@ var _ = `home`,
       return this.m_persona;
     }
     async RetrievePersonaState() {
-      let _ = {
-        access_token: this.m_config.webapi_token,
-        steamids: _.steamid,
-      };
-      return _.default
-        .get(`${_.WEBAPI_BASE_URL}ISteamUserOAuth/GetUserSummaries/v2/`, {
-          params: _,
-        })
-        .then((_) => {
-          if (_ && _.data && _.data.players && _.data.players.length != 0) {
-            let _ = _.data.players[0];
-            ((this.m_persona.m_strPlayerName = _.personaname),
-              (this.m_persona.m_ePersonaState = _.personastate),
-              (this.m_persona.m_strAvatarHash = _.avatarhash));
-          }
-        });
+      let _ = (
+          await _.GetPlayerLinkDetails(this.m_transport, {
+            steamids: [_.steamid],
+          })
+        )
+          .Body()
+          .toObject().accounts?.[0],
+        _ = _?.public_data;
+      _ &&
+        ((this.m_persona.m_strPlayerName = _.persona_name ?? ``),
+        _.private_data?.persona_state !== void 0 &&
+          (this.m_persona.m_ePersonaState = _.private_data.persona_state),
+        _.sha_digest_avatar &&
+          (this.m_persona.m_strAvatarHash = _(_.sha_digest_avatar)));
     }
     GetEquippedItems() {
       return this.m_equippedItems;
@@ -17223,7 +17224,7 @@ var _ = _({
   };
 async function _() {
   let _ = _(`loyaltystore`, `application_config`),
-    _ = _(_());
+    _ = _(new _(_.WEBAPI_BASE_URL));
   (_.Init(_), await _(), await _.Get().HintLoad(), _.Get().Init(_, _));
 }
 var _ = _();

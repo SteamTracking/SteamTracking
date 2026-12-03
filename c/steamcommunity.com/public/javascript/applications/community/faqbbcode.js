@@ -2778,8 +2778,7 @@ var _ = _(_()),
           (this.ReadInitialPayload(), this.SetUpWebAPIInterface()));
     }
     SetUpWebAPIInterface() {
-      let _ = _(`faqstore`, `application_config`)?.webapi_token;
-      this.m_steamInterface = _(new _(_.WEBAPI_BASE_URL, _));
+      this.m_steamInterface = _(new _(_.WEBAPI_BASE_URL));
     }
     ReadInitialPayload() {
       let _ = _(`faqstore`, `application_config`);

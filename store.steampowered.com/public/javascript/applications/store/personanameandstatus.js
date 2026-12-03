@@ -7,20 +7,20 @@ import { n as i } from "./chunk~7e995db925.js";
 import { n as a } from "./chunk~a35e3605eb.js";
 import { n as o } from "./chunk~e3c69795ea.js";
 import {
-  Do as s,
-  Pc as c,
-  Qa as l,
-  Zs as u,
-  bS as d,
-  ho as f,
-  ib as p,
-  ix as m,
-  qb as h,
-  qo as g,
-  wo as ee,
-  xS as te,
-  xc as _,
-  yS as v,
+  Ao as s,
+  CS as c,
+  Do as l,
+  Rc as u,
+  SS as d,
+  Tc as f,
+  Xb as p,
+  Xo as ee,
+  sb as m,
+  sx as h,
+  tc as g,
+  to as _,
+  vo as te,
+  wS as v,
 } from "./main.js";
 var y = e(t()),
   b = `SF1sJnuMqxw-`,
@@ -49,7 +49,7 @@ var y = e(t()),
       return (
         r == `medium` ? (o = S) : r == `large` && (o = C),
         (0, O.jsxs)(`div`, {
-          className: c(
+          className: u(
             b,
             e.online_state,
             n,
@@ -61,17 +61,17 @@ var y = e(t()),
           children: [
             (0, O.jsx)(`div`, {
               "data-text": `Z`,
-              className: c(x, w),
+              className: u(x, w),
               children: `Z`,
             }),
             (0, O.jsx)(`div`, {
               "data-text": `Z`,
-              className: c(x, T),
+              className: u(x, T),
               children: `Z`,
             }),
             (0, O.jsx)(`div`, {
               "data-text": `Z`,
-              className: c(x, E),
+              className: u(x, E),
               children: `Z`,
             }),
           ],
@@ -79,51 +79,51 @@ var y = e(t()),
       );
     }
   };
-k = h([n], k);
+k = p([n], k);
 var A = n((e) => {
     let { persona: t, className: n, ...r } = e;
     if (!t || !t.is_online) return null;
     let s = t.HasStateFlag(512),
-      d = t.HasStateFlag(i),
-      f = t.m_eGamingDeviceType == 544,
-      m = t.m_eGamingDeviceType == 545,
-      h = !f && !m && !d && t.HasStateFlag(1024);
+      c = t.HasStateFlag(i),
+      l = t.m_eGamingDeviceType == 544,
+      d = t.m_eGamingDeviceType == 545,
+      p = !l && !d && !c && t.HasStateFlag(1024);
     return (0, O.jsxs)(y.Fragment, {
       children: [
         s &&
           (0, O.jsx)(`div`, {
-            className: c(n, `da-aiolTzeA-`, `blHJJNodWx8-`, a(t)),
-            title: p(`#Platform_Hint_Mobile`),
+            className: u(n, `da-aiolTzeA-`, `blHJJNodWx8-`, a(t)),
+            title: m(`#Platform_Hint_Mobile`),
             ...r,
             children: (0, O.jsx)(o, {}),
           }),
-        d &&
+        c &&
           (0, O.jsx)(`div`, {
-            className: c(n, `da-aiolTzeA-`, `BcFXA8lWH3E-`, a(t)),
-            title: p(`#Platform_Hint_VR`),
+            className: u(n, `da-aiolTzeA-`, `BcFXA8lWH3E-`, a(t)),
+            title: m(`#Platform_Hint_VR`),
+            ...r,
+            children: (0, O.jsx)(f, {}),
+          }),
+        p &&
+          (0, O.jsx)(`div`, {
+            className: u(n, `da-aiolTzeA-`, void 0, a(t)),
+            title: m(`#Platform_Hint_BigPicture`),
             ...r,
             children: (0, O.jsx)(_, {}),
           }),
-        h &&
+        l &&
           (0, O.jsx)(`div`, {
-            className: c(n, `da-aiolTzeA-`, void 0, a(t)),
-            title: p(`#Platform_Hint_BigPicture`),
+            className: u(n, `da-aiolTzeA-`, `mTNeCLqRe-M-`, a(t)),
+            title: m(`#Platform_Hint_SteamDeck`),
             ...r,
-            children: (0, O.jsx)(l, {}),
+            children: (0, O.jsx)(g, {}),
           }),
-        f &&
+        d &&
           (0, O.jsx)(`div`, {
-            className: c(n, `da-aiolTzeA-`, `mTNeCLqRe-M-`, a(t)),
-            title: p(`#Platform_Hint_SteamDeck`),
+            className: u(n, `da-aiolTzeA-`, `mTNeCLqRe-M-`, a(t)),
+            title: m(`#Platform_Hint_LegionGoS`),
             ...r,
-            children: (0, O.jsx)(u, {}),
-          }),
-        m &&
-          (0, O.jsx)(`div`, {
-            className: c(n, `da-aiolTzeA-`, `mTNeCLqRe-M-`, a(t)),
-            title: p(`#Platform_Hint_LegionGoS`),
-            ...r,
-            children: (0, O.jsx)(u, {}),
+            children: (0, O.jsx)(g, {}),
           }),
       ],
     });
@@ -142,7 +142,7 @@ var A = n((e) => {
 function re(e) {
   return (0, O.jsxs)(y.Fragment, {
     children: [
-      (0, O.jsx)(`span`, { className: R, children: p(`#User_WantsToPlay`) }),
+      (0, O.jsx)(`span`, { className: R, children: m(`#User_WantsToPlay`) }),
       `\xA0–\xA0`,
       e.persona.GetCurrentGameName(),
     ],
@@ -157,9 +157,9 @@ var V = class extends y.Component {
         eFriendRelationship: r,
         bIsSelf: i,
         bParenthesizeNicknames: o,
-        strNickname: l,
-        bCompactView: u,
-        bHideGameName: h,
+        strNickname: f,
+        bCompactView: p,
+        bHideGameName: g,
         bHideEnhancedRichPresenceLabel: _,
         bHideSnooze: y,
         bHideStatus: b,
@@ -177,20 +177,20 @@ var V = class extends y.Component {
       U = null,
       W = null,
       G = null,
-      K = [e, void 0, a(n), u ? B : void 0, D ? I : void 0];
+      K = [e, void 0, a(n), p ? B : void 0, D ? I : void 0];
     (T || n.has_public_party_beacon
       ? (W = (0, O.jsx)(re, { persona: n }))
-      : d(r)
-        ? ((W = p(`#PersonaStateBlocked`)), K.push(N))
+      : c(r)
+        ? ((W = m(`#PersonaStateBlocked`)), K.push(N))
         : n.is_ingame
           ? ((W =
-              !n.is_in_nonsteam_game || i || te(r)
+              !n.is_in_nonsteam_game || i || v(r)
                 ? n.GetCurrentGameName()
-                : p(`#PersonaStateInNonSteamGame`)),
+                : m(`#PersonaStateInNonSteamGame`)),
             !i && !C
               ? (G = n.GetCurrentGameRichPresence())
-              : i && n.is_awayOrSnooze && (G = p(`#PersonaStateAway`)))
-          : n.m_broadcastAccountId && (W = p(`#PersonaStateWatchingBroadcast`)),
+              : i && n.is_awayOrSnooze && (G = m(`#PersonaStateAway`)))
+          : n.m_broadcastAccountId && (W = m(`#PersonaStateWatchingBroadcast`)),
       (W ||= n.GetLocalizedOnlineStatus()),
       x && (W = x()));
     let q = !C && !y;
@@ -206,44 +206,44 @@ var V = class extends y.Component {
       : K.push(ne),
       C && K.push(z),
       S && (G = S()),
-      (h || !G) && K.push(L));
+      (g || !G) && K.push(L));
     let Y = !n.is_ingame && !b,
       X = !_ && G,
-      Z = W && (!h || !X),
-      ie = v(m()?.LAUNCHER_TYPE ?? 0),
-      Q = l && !o,
-      ae = Q ? l : n.m_strPlayerName,
+      Z = W && (!g || !X),
+      ie = d(h()?.LAUNCHER_TYPE ?? 0),
+      Q = f && !o,
+      ae = Q ? f : n.m_strPlayerName,
       $ = !C && (Z || Y) && X;
     return (0, O.jsxs)(`div`, {
       ...H,
-      className: c(...K),
+      className: u(...K),
       onContextMenu: t,
       children: [
         (0, O.jsxs)(`div`, {
-          className: c(j, $ ? M : void 0),
+          className: u(j, $ ? M : void 0),
           children: [
             (0, O.jsxs)(`div`, {
-              className: c(P, R ? F : void 0),
+              className: u(P, R ? F : void 0),
               children: [
                 ae || `\xA0`,
                 o &&
-                  l &&
+                  f &&
                   (0, O.jsxs)(`span`, {
                     className: `eOmjO6XkTx4-`,
-                    children: [`(`, l, `)`],
+                    children: [`(`, f, `)`],
                   }),
               ],
             }),
             w &&
               (0, O.jsx)(`div`, {
                 className: `TGKbpc7Wcyk-`,
-                title: p(`#User_ToggleDoNotDisturb`),
-                children: (0, O.jsx)(ee, {}),
+                title: m(`#User_ToggleDoNotDisturb`),
+                children: (0, O.jsx)(l, {}),
               }),
             Q &&
               (0, O.jsx)(`span`, {
                 className: `-oIKqTeuyo8-`,
-                title: p(`#isNickname`),
+                title: m(`#isNickname`),
                 children: ` *`,
               }),
             (0, O.jsx)(A, { persona: n }),
@@ -252,8 +252,8 @@ var V = class extends y.Component {
               ie &&
               (0, O.jsx)(`div`, {
                 className: `qAItuMOYwsU-`,
-                title: p(`#SteamChina_PendingPersonaName`),
-                children: (0, O.jsx)(f, {}),
+                title: m(`#SteamChina_PendingPersonaName`),
+                children: (0, O.jsx)(te, {}),
               }),
             J,
           ],
@@ -264,7 +264,7 @@ var V = class extends y.Component {
             children: [
               (Z || Y) &&
                 (0, O.jsxs)(`div`, {
-                  className: c(
+                  className: u(
                     `-rLUGeiOB5k-`,
                     $ ? `j-7wpj1lnTs-` : void 0,
                     `KzNkmPbkAaI-`,
@@ -275,15 +275,15 @@ var V = class extends y.Component {
                     E &&
                       (0, O.jsx)(`div`, {
                         className: `RUAwoGhbIvU-`,
-                        title: p(`#User_GameInfoHidden`),
-                        children: (0, O.jsx)(g, {}),
+                        title: m(`#User_GameInfoHidden`),
+                        children: (0, O.jsx)(ee, {}),
                       }),
                     W,
                   ],
                 }),
               X &&
                 (0, O.jsxs)(`div`, {
-                  className: c(`KzNkmPbkAaI-`, V && `VWRtCEXAYxQ-`, `no-drag`),
+                  className: u(`KzNkmPbkAaI-`, V && `VWRtCEXAYxQ-`, `no-drag`),
                   children: [G, ` `],
                 }),
             ],
@@ -292,7 +292,7 @@ var V = class extends y.Component {
     });
   }
 };
-V = h([n], V);
+V = p([n], V);
 var H = n((e) => {
   let {
       persona: t,
@@ -301,16 +301,16 @@ var H = n((e) => {
       bIgnorePersonaStatus: i,
       bDisableColoring: o,
       className: s,
-      ...l
+      ...c
     } = e,
-    u = r && !n ? r : t.m_strPlayerName;
+    l = r && !n ? r : t.m_strPlayerName;
   return (0, O.jsx)(`span`, {
-    ...l,
-    className: c(s, o && `Zhs6svnnbFQ-`, !i && a(t)),
+    ...c,
+    className: u(s, o && `Zhs6svnnbFQ-`, !i && a(t)),
     children: (0, O.jsxs)(`span`, {
       className: P,
       children: [
-        u || `\xA0`,
+        l || `\xA0`,
         n &&
           r &&
           (0, O.jsxs)(`span`, {

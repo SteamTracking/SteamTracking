@@ -5,29 +5,29 @@ import { o as e, t } from "./chunk~f025431ab0.js";
 import {
   C as n,
   G as r,
-  I as i,
-  L as a,
-  Pt as o,
-  S as s,
-  U as c,
-  at as l,
-  k as u,
+  It as i,
+  R as a,
+  S as o,
+  V as s,
+  k as c,
+  q as l,
+  st as u,
   z as d,
 } from "./chunk~01cfc309bf.js";
 import {
-  Go as f,
-  Ki as p,
-  as as m,
-  fn as h,
-  fs as g,
-  gs as _,
-  hi as v,
-  is as y,
-  on as b,
-  rs as x,
-  tn as S,
-  ws as C,
-  xa as w,
+  Ji as f,
+  Os as p,
+  Ta as m,
+  Yo as h,
+  bs as g,
+  cs as _,
+  fn as v,
+  gi as y,
+  gs as b,
+  ls as x,
+  on as S,
+  ss as C,
+  tn as w,
 } from "./chunk~3f4314f3b4.js";
 import { i as T, n as E, r as D } from "./chunk~018ae802ee.js";
 import { t as O } from "./chunk~eefd71512b.js";
@@ -35,125 +35,125 @@ import { dt as k } from "./chunk~05a38bc848.js";
 import { en as A, n as j, yt as M } from "./chunk~77ea210942.js";
 import { D as N, U as P, W as ee } from "./chunk~21cdc464a1.js";
 import { t as F } from "./chunk~2e61cac879.js";
-import { a as te } from "./chunk~79ae1444d5.js";
-import { i as I, p as L, t as ne } from "./chunk~ec644f97c6.js";
+import { a as I } from "./chunk~79ae1444d5.js";
+import { i as L, p as R, t as te } from "./chunk~ec644f97c6.js";
 import {
-  B as re,
-  L as R,
-  R as z,
-  V as ie,
-  _ as ae,
-  c as oe,
-  g as se,
-  h as ce,
-  i as le,
-  l as ue,
-  o as de,
-  p as fe,
-  r as pe,
-  t as me,
-  u as he,
-  v as ge,
-  z as _e,
+  B as ne,
+  L as z,
+  R as B,
+  V as re,
+  _ as ie,
+  c as ae,
+  g as oe,
+  h as se,
+  i as ce,
+  l as le,
+  o as ue,
+  p as de,
+  r as fe,
+  t as pe,
+  u as me,
+  v as he,
+  z as ge,
 } from "./chunk~91ae5e1167.js";
 import "./chunk~739842ca30.js";
-import { n as ve } from "./chunk~a7c5e71e12.js";
+import { n as _e } from "./chunk~a7c5e71e12.js";
 import {
-  $f as ye,
-  $h as be,
-  Bm as xe,
-  Cu as Se,
-  Df as Ce,
-  Ei as we,
-  Ep as Te,
-  Gi as Ee,
-  Gm as De,
-  Go as Oe,
-  Hi as B,
-  Is as ke,
-  Ji as V,
-  Jn as Ae,
-  Jo as je,
-  Kd as Me,
-  Lf as H,
+  Ap as ve,
+  Bp as ye,
+  Cu as be,
+  Df as xe,
+  Ei as Se,
+  Fp as Ce,
+  Gh as we,
+  Gi as Te,
+  Go as Ee,
+  Hi as V,
+  Ih as De,
+  Is as Oe,
+  Ji as H,
+  Jn as ke,
+  Jo as Ae,
+  Kd as je,
+  Kp as Me,
+  Lf as U,
   Mr as Ne,
-  Op as Pe,
-  Qd as U,
-  Qr as Fe,
-  Rc as Ie,
-  Rh as Le,
-  Rn as W,
-  Ro as Re,
-  Su as ze,
-  Tm as G,
-  Vf as Be,
+  Qd as W,
+  Qr as Pe,
+  Rc as Fe,
+  Rn as G,
+  Ro as Ie,
+  Su as Le,
+  Vf as Re,
   Vi as K,
-  Wf as Ve,
-  Xm as He,
-  Xn as Ue,
-  Xp as We,
-  Yo as Ge,
-  an as Ke,
-  as as qe,
-  bu as q,
-  dd as Je,
-  du as Ye,
-  fi as Xe,
-  hm as Ze,
-  hs as Qe,
-  jr as $e,
-  ll as et,
-  md as tt,
-  mm as J,
+  Wf as ze,
+  Xn as Be,
+  Yf as q,
+  Ym as Ve,
+  Yo as He,
+  Zh as Ue,
+  _h as We,
+  an as Ge,
+  as as Ke,
+  bu as J,
+  dd as qe,
+  du as Je,
+  fi as Ye,
+  fm as Xe,
+  hs as Ze,
+  jr as Qe,
+  kp as Y,
+  ll as $e,
+  md as et,
+  mm as tt,
   nd as nt,
   nf as rt,
   ps as it,
-  qh as at,
-  qi as ot,
-  qo as st,
-  rm as ct,
-  s as lt,
-  th as ut,
-  vf as dt,
-  wp as ft,
-  zn as pt,
-  zt as mt,
+  qi as at,
+  qo as ot,
+  s as st,
+  tp as ct,
+  um as lt,
+  vf as ut,
+  vp as dt,
+  zn as ft,
+  zt as pt,
 } from "./main.js";
-var Y = e(o(), 1),
-  X = l(),
-  ht = `KPyQrAYKerM-`,
-  gt = `wGsVN7BCL-8-`,
-  _t = `_3k6zW2BR0Ec-`,
-  vt = `ALwt1eWVvf0-`,
-  yt = `_630lLH8fjII-`,
-  bt = `_6lXwKbKQRZM-`,
-  xt = `O2ZRoYfc1Qk-`,
-  St = `WVCDoL13yGg-`,
-  Ct = `pBwTyvQh7iI-`,
-  wt = `lWa9AGKkKhU-`,
-  Tt = `_2w1L-tFibuk-`,
-  Et = `FNsnxK3tYRI-`,
-  Dt = `AYD-9JVfXTU-`,
-  Ot = `R-OtVF8pTAw-`,
-  kt = `XfQfXm4a0JE-`,
-  At = `_5IGBtrxnWJ0-`,
-  jt = `bVbljBZi-wU-`,
-  Mt = `v2ki0uInhRU-`,
-  Nt = `_7R6l0Of6MJ0-`,
-  Pt = `mjoUDFuJ0D8-`,
-  Ft = `_4cqzz9ahZPc-`,
-  It = `_4MdgvcokN4Y-`,
-  Lt = `oO24eF-LkHU-`,
-  Rt = `_6X7TrhHGdHU-`,
-  zt = `_6tosRWogfkw-`,
-  Bt = `czSq3Y-Vo18-`,
-  Vt = `geYaW-yNkbE-`,
-  Ht = `lhECTe0HdME-`,
-  Ut = `_27-voxUdjLY-`,
-  Wt = `yTHSTjHKUiU-`;
-function Gt(e) {
-  let t = (0, Y.useRef)(null);
-  (0, Y.useEffect)(() => {
+var X = e(i(), 1),
+  Z = u(),
+  mt = `KPyQrAYKerM-`,
+  ht = `wGsVN7BCL-8-`,
+  gt = `_3k6zW2BR0Ec-`,
+  _t = `ALwt1eWVvf0-`,
+  vt = `_630lLH8fjII-`,
+  yt = `_6lXwKbKQRZM-`,
+  bt = `O2ZRoYfc1Qk-`,
+  xt = `WVCDoL13yGg-`,
+  St = `pBwTyvQh7iI-`,
+  Ct = `lWa9AGKkKhU-`,
+  wt = `_2w1L-tFibuk-`,
+  Tt = `FNsnxK3tYRI-`,
+  Et = `AYD-9JVfXTU-`,
+  Dt = `R-OtVF8pTAw-`,
+  Ot = `XfQfXm4a0JE-`,
+  kt = `_5IGBtrxnWJ0-`,
+  At = `bVbljBZi-wU-`,
+  jt = `v2ki0uInhRU-`,
+  Mt = `_7R6l0Of6MJ0-`,
+  Nt = `mjoUDFuJ0D8-`,
+  Pt = `_4cqzz9ahZPc-`,
+  Ft = `_4MdgvcokN4Y-`,
+  It = `oO24eF-LkHU-`,
+  Lt = `_6X7TrhHGdHU-`,
+  Rt = `_6tosRWogfkw-`,
+  zt = `czSq3Y-Vo18-`,
+  Bt = `geYaW-yNkbE-`,
+  Vt = `lhECTe0HdME-`,
+  Ht = `_27-voxUdjLY-`,
+  Ut = `yTHSTjHKUiU-`;
+function Wt(e) {
+  let t = (0, X.useRef)(null);
+  (0, X.useEffect)(() => {
     t.current?.showModal();
     let e = document.body.style.overflow;
     return (
@@ -167,20 +167,20 @@ function Gt(e) {
   typeof e.imageTitle == `string` && (n = e.imageTitle);
   let r =
       typeof e.prevSrc == `string`
-        ? (0, X.jsx)(`img`, { src: e.prevSrc, alt: `` })
+        ? (0, Z.jsx)(`img`, { src: e.prevSrc, alt: `` })
         : e.prevSrc,
     i =
       typeof e.mainSrc == `string`
-        ? (0, X.jsx)(`img`, { src: e.mainSrc, alt: n })
+        ? (0, Z.jsx)(`img`, { src: e.mainSrc, alt: n })
         : e.mainSrc,
     a =
       typeof e.nextSrc == `string`
-        ? (0, X.jsx)(`img`, { src: e.nextSrc, alt: `` })
+        ? (0, Z.jsx)(`img`, { src: e.nextSrc, alt: `` })
         : e.nextSrc,
-    o = [Rt, ...(e.backgroundClassName ? [e.backgroundClassName] : [])];
-  return (0, X.jsxs)(`dialog`, {
+    o = [Lt, ...(e.backgroundClassName ? [e.backgroundClassName] : [])];
+  return (0, Z.jsxs)(`dialog`, {
     ref: t,
-    className: q(...o),
+    className: J(...o),
     onClose: (t) => e.onCloseRequest(t),
     onKeyDown: (t) => {
       t.key === `ArrowRight` && e.nextSrc
@@ -189,12 +189,12 @@ function Gt(e) {
     },
     children: [
       e.prevSrc &&
-        (0, X.jsx)(`div`, {
-          className: q(`_6tosRWogfkw-`, `_3pkZtcu2gT0-`),
+        (0, Z.jsx)(`div`, {
+          className: J(`_6tosRWogfkw-`, `_3pkZtcu2gT0-`),
           children: r,
         }),
-      (0, X.jsx)(`div`, {
-        className: q(zt, Bt),
+      (0, Z.jsx)(`div`, {
+        className: J(Rt, zt),
         role: `presentation`,
         onClick: (t) => {
           t.target.nodeName !== `IMG` && e.onCloseRequest(t);
@@ -202,44 +202,44 @@ function Gt(e) {
         children: i,
       }),
       e.nextSrc &&
-        (0, X.jsx)(`div`, {
-          className: q(`_6tosRWogfkw-`, `_9o7P2rSt6LQ-`),
+        (0, Z.jsx)(`div`, {
+          className: J(`_6tosRWogfkw-`, `_9o7P2rSt6LQ-`),
           children: a,
         }),
-      (0, X.jsxs)(`div`, {
-        className: Vt,
+      (0, Z.jsxs)(`div`, {
+        className: Bt,
         children: [
-          (0, X.jsx)(`span`, { className: Ht, children: e.imageTitle }),
-          (0, X.jsxs)(`div`, {
-            className: Ut,
+          (0, Z.jsx)(`span`, { className: Vt, children: e.imageTitle }),
+          (0, Z.jsxs)(`div`, {
+            className: Ht,
             children: [
               e.toolbarButtons,
-              (0, X.jsx)(`button`, {
-                className: Wt,
+              (0, Z.jsx)(`button`, {
+                className: Ut,
                 onClick: e.onCloseRequest,
-                "aria-label": dt.Localize(`#Button_Close`),
+                "aria-label": ut.Localize(`#Button_Close`),
               }),
             ],
           }),
         ],
       }),
       e.prevSrc &&
-        (0, X.jsx)(`button`, {
+        (0, Z.jsx)(`button`, {
           className: `wTPZkg9t8hE-`,
           onClick: e.onMovePrevRequest,
-          "aria-label": dt.Localize(`#Carousel_Prev`),
+          "aria-label": ut.Localize(`#Carousel_Prev`),
         }),
       e.nextSrc &&
-        (0, X.jsx)(`button`, {
+        (0, Z.jsx)(`button`, {
           className: `M1P5xCXwbro-`,
           onClick: e.onMoveNextRequest,
-          "aria-label": dt.Localize(`#Carousel_Next`),
+          "aria-label": ut.Localize(`#Carousel_Next`),
         }),
     ],
   });
 }
-var Kt = 30;
-function qt(e) {
+var Gt = 30;
+function Kt(e) {
   let {
       event: t,
       imageURLOverride: r,
@@ -250,156 +250,156 @@ function qt(e) {
       bHidePrices: c,
       nSummaryMaxLength: l,
     } = e,
-    u = ye(t.appid),
-    d = L(),
-    f = a || He(ct.LANGUAGE),
-    p = h(r === void 0 ? t : void 0, `capsule`, f, x.capsule_main) ?? r,
-    m = h(r === void 0 ? t : void 0, `capsule`, f, x.full) ?? r,
-    [g, _, y, b] = n(() => [
+    u = ct(t.appid),
+    d = R(),
+    f = a || ye(dt.LANGUAGE),
+    m = v(r === void 0 ? t : void 0, `capsule`, f, C.capsule_main) ?? r,
+    h = v(r === void 0 ? t : void 0, `capsule`, f, C.full) ?? r,
+    [g, _, b, x] = n(() => [
       t.GetNameWithFallback(f) || ``,
       t.GetCategoryAsString(),
       t.GetSummaryWithFallback(f, l),
       t.GetSubTitleWithLanguageFallback(f) || ``,
     ]),
-    S = C(t.appid),
-    { data: w } = ft(S),
+    S = p(t.appid),
+    { data: w } = lt(S),
     T = [];
-  if ((p && T.push(p), m && m !== p && T.push(m), w)) {
+  if ((m && T.push(m), h && h !== m && T.push(h), w)) {
     let e = F(w, `main_capsule`);
     e && T.push(e);
   }
-  let [E, D] = (0, Y.useState)(p),
+  let [E, D] = (0, X.useState)(m),
     O = (e, t, n) => {
       (n >= T.length && D(void 0), D(T[n + 1]));
     };
-  if (!t) return (0, X.jsx)(`div`, { className: yt });
+  if (!t) return (0, Z.jsx)(`div`, { className: vt });
   let A = t ? t.GetStartTimeAndDateUnixSeconds() : 0,
-    j = b;
+    j = x;
   return (
-    b && (b.length > Kt || g.length > Kt) && (j = void 0),
-    (0, X.jsxs)(`div`, {
-      className: vt,
+    x && (x.length > Gt || g.length > Gt) && (j = void 0),
+    (0, Z.jsxs)(`div`, {
+      className: _t,
       children: [
-        (0, X.jsxs)(ee, {
-          className: q(yt, `OtherEvents_EventCtn`, Tt),
+        (0, Z.jsxs)(ee, {
+          className: J(vt, `OtherEvents_EventCtn`, wt),
           eventModel: t,
           route: s || P.k_eView,
           onClick: o,
           preferredFocus: !0,
           children: [
-            (0, X.jsxs)(`div`, {
-              className: q(St, Ct),
+            (0, Z.jsxs)(`div`, {
+              className: J(xt, St),
               children: [
-                (0, X.jsx)(`div`, { className: At, children: _ }),
-                (0, X.jsx)(`div`, { className: bt, children: y }),
+                (0, Z.jsx)(`div`, { className: kt, children: _ }),
+                (0, Z.jsx)(`div`, { className: yt, children: b }),
               ],
             }),
-            (0, X.jsx)(`div`, {
-              className: jt,
+            (0, Z.jsx)(`div`, {
+              className: At,
               style: {
                 backgroundColor: `#ffffff`,
-                backgroundImage: E ? `url(${v(E)})` : `none`,
+                backgroundImage: E ? `url(${y(E)})` : `none`,
               },
             }),
-            (0, X.jsxs)(`div`, {
-              className: wt,
+            (0, Z.jsxs)(`div`, {
+              className: Ct,
               children: [
-                (0, X.jsx)(`div`, {
-                  className: q(gt, u && `olyf0KJqJlE-`),
-                  children: (0, X.jsx)(k, {
+                (0, Z.jsx)(`div`, {
+                  className: J(ht, u && `olyf0KJqJlE-`),
+                  children: (0, Z.jsx)(k, {
                     rgSources: T,
                     onIncrementalError: O,
-                    className: kt,
+                    className: Ot,
                     alt: ``,
                   }),
                 }),
-                (0, X.jsxs)(`div`, {
-                  className: Mt,
+                (0, Z.jsxs)(`div`, {
+                  className: jt,
                   children: [
-                    (0, X.jsx)(`div`, { className: Et, children: g }),
-                    (0, X.jsx)(`div`, {
-                      className: q(Dt, !j && `R-OtVF8pTAw-`),
+                    (0, Z.jsx)(`div`, { className: Tt, children: g }),
+                    (0, Z.jsx)(`div`, {
+                      className: J(Et, !j && `R-OtVF8pTAw-`),
                       children: j,
                     }),
-                    (0, X.jsxs)(mt, {
+                    (0, Z.jsxs)(pt, {
                       direction: `row`,
                       gap: `3`,
                       align: `center`,
                       children: [
-                        (0, X.jsx)(`div`, {
-                          className: q(Pt, xt),
+                        (0, Z.jsx)(`div`, {
+                          className: J(Nt, bt),
                           children: _,
                         }),
                         A > d
-                          ? (0, X.jsx)(`div`, {
-                              className: q(Nt, `UpcomingCtn`),
-                              children: (0, X.jsx)(I, {
+                          ? (0, Z.jsx)(`div`, {
+                              className: J(Mt, `UpcomingCtn`),
+                              children: (0, Z.jsx)(L, {
                                 bSingleLine: !0,
                                 dateAndTime: t.GetStartTimeAndDateUnixSeconds(),
                               }),
                             })
-                          : (0, X.jsx)(I, {
+                          : (0, Z.jsx)(L, {
                               bSingleLine: !0,
                               bOnlyDate: !0,
                               dateAndTime: t.GetStartTimeAndDateUnixSeconds(),
                             }),
                       ],
                     }),
-                    (0, X.jsx)(`div`, { className: q(bt, xt), children: y }),
+                    (0, Z.jsx)(`div`, { className: J(yt, bt), children: b }),
                   ],
                 }),
               ],
             }),
           ],
         }),
-        !!(i && t.appid) && (0, X.jsx)(Jt, { appid: t.appid, bHidePrice: c }),
+        !!(i && t.appid) && (0, Z.jsx)(qt, { appid: t.appid, bHidePrice: c }),
       ],
     })
   );
 }
-function Jt(e) {
+function qt(e) {
   let { appid: t, bHidePrice: n } = e,
-    r = C(t),
-    { data: i } = Pe(r),
-    { data: a } = ft(r),
-    { data: o } = Te(r),
-    s = Fe(),
-    c = Ve();
+    r = p(t),
+    { data: i } = tt(r),
+    { data: a } = lt(r),
+    { data: o } = Xe(r),
+    s = Pe(),
+    c = ze();
   if (!a || !i) return null;
   let l = o && o.hide_discount_pct_for_compliance;
-  return (0, X.jsx)(te, {
+  return (0, Z.jsx)(I, {
     appID: t,
-    children: (0, X.jsxs)(ze, {
-      className: q(Lt, `AppCapsuleCtn`),
-      ...p(i, s, c, !1),
+    children: (0, Z.jsxs)(Le, {
+      className: J(It, `AppCapsuleCtn`),
+      ...f(i, s, c, !1),
       children: [
-        (0, X.jsx)(w, {
+        (0, Z.jsx)(m, {
           id: r,
           hoverProps: { direction: `overlay`, style: { minWidth: `320px` } },
-          children: (0, X.jsx)(`img`, {
-            className: q(Ft, It),
+          children: (0, Z.jsx)(`img`, {
+            className: J(Pt, Ft),
             src: F(a, `small_capsule`),
             alt: i.name,
           }),
         }),
         !n &&
           !i.is_free &&
-          (0, X.jsxs)(`span`, {
-            className: q(`KTGJoQErGog-`, o?.discount_pct ? `PON8X0ze5G8-` : ``),
+          (0, Z.jsxs)(`span`, {
+            className: J(`KTGJoQErGog-`, o?.discount_pct ? `PON8X0ze5G8-` : ``),
             children: [
               !!(o?.discount_pct && l) &&
-                (0, X.jsx)(`div`, {
+                (0, Z.jsx)(`div`, {
                   className: `NqZ9uMSo13A-`,
-                  children: (0, X.jsx)(Ie, {}),
+                  children: (0, Z.jsx)(Fe, {}),
                 }),
               !(!o?.discount_pct || l) &&
-                (0, X.jsx)(`span`, {
+                (0, Z.jsx)(`span`, {
                   className: `kjiBcsaqA8o-`,
                   children: `-${o?.discount_pct}%`,
                 }),
               o &&
                 o.final_price_in_cents &&
-                (0, X.jsx)(`span`, {
+                (0, Z.jsx)(`span`, {
                   className: `OySWwOLLxFc-`,
                   children: o.formatted_final_price,
                 }),
@@ -409,8 +409,8 @@ function Jt(e) {
     }),
   });
 }
-var Yt = e(c()),
-  Z = e(u()),
+var Jt = e(r()),
+  Yt = e(c()),
   Q = (function (e) {
     return (
       (e[(e.k_eInsertThumbnail = 1)] = `k_eInsertThumbnail`),
@@ -422,8 +422,8 @@ var Yt = e(c()),
   })({});
 function Xt(e, t = !1) {
   return t
-    ? `${_}/${e.clanAccountID}/${m.GetThumbHashAndExt(e)}`
-    : `${_}/${e.clanAccountID}/${m.GetHashAndExt(e)}`;
+    ? `${g}/${e.clanAccountID}/${x.GetThumbHashAndExt(e)}`
+    : `${g}/${e.clanAccountID}/${x.GetHashAndExt(e)}`;
 }
 function Zt(e, t, n) {
   let r = ``,
@@ -462,14 +462,14 @@ var Qt = `MBOGLVBsJno-`,
   _n = `AmP7BU2J8Pw-`;
 function vn(e) {
   let { fnSetImageSearch: t } = e,
-    n = (0, Y.useRef)(null);
-  return (0, X.jsx)(`div`, {
+    n = (0, X.useRef)(null);
+  return (0, Z.jsx)(`div`, {
     className: _n,
-    children: (0, X.jsx)(`input`, {
+    children: (0, Z.jsx)(`input`, {
       ref: n,
       className: gn,
       type: `text`,
-      placeholder: U(`#ImagePicker_Search`),
+      placeholder: W(`#ImagePicker_Search`),
       onChange: (e) => t(e.currentTarget.value),
       onKeyDown: (e) => {
         e.key == `Escape` && (t(``), n.current && (n.current.value = ``));
@@ -477,7 +477,7 @@ function vn(e) {
     }),
   });
 }
-var yn = Y.memo(function (e) {
+var yn = X.memo(function (e) {
   let {
     fileNameSearch: t,
     clanAccountID: n,
@@ -486,12 +486,12 @@ var yn = Y.memo(function (e) {
     showImageActions: a = !0,
     InternalOpenLocalizeImageGroup: o,
   } = e;
-  return (0, X.jsx)(bn, {
+  return (0, Z.jsx)(bn, {
     clanAccountID: n,
     fileNameSearch: t,
     children: (e, t) =>
       e.map((e) =>
-        (0, X.jsx)(
+        (0, Z.jsx)(
           Sn,
           {
             clanImage: e,
@@ -508,33 +508,33 @@ var yn = Y.memo(function (e) {
 });
 function bn(e) {
   let { clanAccountID: t, fileNameSearch: n, children: r } = e,
-    i = z(t),
+    i = B(t),
     a = n.trim().toLowerCase() || ``,
-    o = R.GetFilteredClanImagesList(i, a);
+    o = z.GetFilteredClanImagesList(i, a);
   if (o.length == 0) {
-    let e = G.InitFromClanID(t, J.EUNIVERSE),
-      n = R.GetLoadState(e);
+    let e = q.InitFromClanID(t, Y.EUNIVERSE),
+      n = z.GetLoadState(e);
     return n && n.loaded
-      ? (0, X.jsx)(
+      ? (0, Z.jsx)(
           `div`,
           {
             className: nn,
             children:
               a.length > 0
-                ? U(`#ImagePicker_EmptySearch`)
-                : U(`#ImagePicker_Empty`),
+                ? W(`#ImagePicker_EmptySearch`)
+                : W(`#ImagePicker_Empty`),
           },
           `ImagePicker_Result`,
         )
       : n && n.errMsg
-        ? (0, X.jsx)(
+        ? (0, Z.jsx)(
             `div`,
-            { className: rn, children: U(`#ImagePicker_Error`, n.errMsg) },
+            { className: rn, children: W(`#ImagePicker_Error`, n.errMsg) },
             `ImagePicker_Result`,
           )
-        : (0, X.jsx)(
+        : (0, Z.jsx)(
             `div`,
-            { className: nn, children: U(`#Loading`) },
+            { className: nn, children: W(`#Loading`) },
             `ImagePicker_Result`,
           );
   }
@@ -547,14 +547,14 @@ function xn(e) {
     onImageSelected: r,
     selectedItem: i,
   } = e;
-  return (0, X.jsx)(bn, {
+  return (0, Z.jsx)(bn, {
     clanAccountID: t,
     fileNameSearch: n,
     children: (e) =>
-      (0, X.jsx)(`div`, {
+      (0, Z.jsx)(`div`, {
         className: cn,
         children: e.map((e) =>
-          (0, X.jsx)(
+          (0, Z.jsx)(
             Tn,
             { clanImage: e, selected: e == i, onImageSelected: r },
             e.imageid,
@@ -572,128 +572,128 @@ function Sn(e) {
       showImageActions: a,
       fnOnOpenLocalizedImageGroup: o,
     } = e,
-    [s, c] = Y.useState(!1),
+    [s, c] = X.useState(!1),
     l = () => r(t, Q.k_eInsertFullImage),
     u = () => r(t, Q.k_eInsertVideo),
     d = () => r(t, Q.k_eInsertThumbnail),
     f = (e) => {
       t.url &&
         (e.dataTransfer.setData(`text`, t.url),
-        R.GetClanImageDragListener().forEach((e) => {
-          e(G.InitFromClanID(t.clanAccountID, J.EUNIVERSE), !0);
+        z.GetClanImageDragListener().forEach((e) => {
+          e(q.InitFromClanID(t.clanAccountID, Y.EUNIVERSE), !0);
         }));
     },
     p = (e) => {
       t.url &&
-        R.GetClanImageDragListener().forEach((e) => {
-          e(G.InitFromClanID(t.clanAccountID, J.EUNIVERSE), !1);
+        z.GetClanImageDragListener().forEach((e) => {
+          e(q.InitFromClanID(t.clanAccountID, Y.EUNIVERSE), !1);
         });
     },
-    h = (e) => {
-      V(
-        (0, X.jsx)(K, {
-          strTitle: U(`#ImagePicker_DeleteImageTitle`),
+    m = (e) => {
+      H(
+        (0, Z.jsx)(K, {
+          strTitle: W(`#ImagePicker_DeleteImageTitle`),
           strDescription: ``,
-          onOK: _,
-          onCancel: v,
-          closeModal: v,
-          children: (0, X.jsxs)(Y.Fragment, {
+          onOK: g,
+          onCancel: _,
+          closeModal: _,
+          children: (0, Z.jsxs)(X.Fragment, {
             children: [
-              (0, X.jsx)(`div`, {
-                children: U(`#ImagePicker_DeleteAreYouSure`, t.file_name ?? ``),
+              (0, Z.jsx)(`div`, {
+                children: W(`#ImagePicker_DeleteAreYouSure`, t.file_name ?? ``),
               }),
-              (0, X.jsx)(`br`, {}),
-              (0, X.jsx)(`br`, {}),
-              (0, X.jsx)(`div`, { children: U(`#ImagePicker_DeleteWarning`) }),
+              (0, Z.jsx)(`br`, {}),
+              (0, Z.jsx)(`br`, {}),
+              (0, Z.jsx)(`div`, { children: W(`#ImagePicker_DeleteWarning`) }),
             ],
           }),
         }),
         nt(e) ?? window,
       );
     },
-    g = (e) => {
+    h = (e) => {
       (console.log(`ClanImageWrapper on delete error: ` + e),
-        V(
-          (0, X.jsx)(B, {
-            strTitle: U(`#Error_FailureNotice`),
-            strDescription: U(`#EventDisplay_DeleteEvent_Error`),
-            children: (0, X.jsx)(`p`, { children: e }),
+        H(
+          (0, Z.jsx)(V, {
+            strTitle: W(`#Error_FailureNotice`),
+            strDescription: W(`#EventDisplay_DeleteEvent_Error`),
+            children: (0, Z.jsx)(`p`, { children: e }),
           }),
           window,
         ));
     },
-    _ = () => {
+    g = () => {
       c(!0);
-      let e = G.InitFromClanID(t.clanAccountID, J.EUNIVERSE);
-      R.DeleteClanImage(e, t)
+      let e = q.InitFromClanID(t.clanAccountID, Y.EUNIVERSE);
+      z.DeleteClanImage(e, t)
         .then((e) => {
-          (e.success != 1 && g(H(e).strErrorMsg), c(!1));
+          (e.success != 1 && h(U(e).strErrorMsg), c(!1));
         })
         .catch((e) => {
-          (g(H(e).strErrorMsg), c(!1));
+          (h(U(e).strErrorMsg), c(!1));
         });
     },
-    v = () => {},
-    y = () => {
+    _ = () => {},
+    v = () => {
       i && i(t);
     },
-    x = t.file_name ? t.file_name : ``,
-    S = ce(n, x, String(t.imageid), an),
-    C = m.BIsClanImageVideo(t),
+    y = t.file_name ? t.file_name : ``,
+    b = se(n, y, String(t.imageid), an),
+    C = x.BIsClanImageVideo(t),
     w = a && !s && !C,
     T = a && !s && !C,
     E = a && !s && C,
     D = a && !s && !C;
-  return (0, X.jsx)(b, {
+  return (0, Z.jsx)(S, {
     placeholderHeight: `100vh`,
     className: Qt,
     rootMargin: `0px 0px 100% 0px`,
-    children: (0, X.jsxs)(`div`, {
+    children: (0, Z.jsxs)(`div`, {
       className: on,
       children: [
-        (0, X.jsx)(`div`, {
+        (0, Z.jsx)(`div`, {
           className: $t,
           style: { backgroundImage: C ? `` : `url( '${t.thumb_url}' )` },
           draggable: !0,
           onDragStart: f,
           onDragEnd: p,
           onDoubleClick: l,
-          onClick: y,
-          children: (0, X.jsx)(wn, { clanImage: t, className: en }),
+          onClick: v,
+          children: (0, Z.jsx)(wn, { clanImage: t, className: en }),
         }),
         w &&
-          (0, X.jsx)(`span`, {
+          (0, Z.jsx)(`span`, {
             className: `escPuFxqCbM-`,
             onClick: l,
-            children: U(`#ImagePicker_FullSize`),
+            children: W(`#ImagePicker_FullSize`),
           }),
-        s && (0, X.jsx)(O, { size: `medium`, className: `_9dVXPw6twXc-` }),
+        s && (0, Z.jsx)(O, { size: `medium`, className: `_9dVXPw6twXc-` }),
         T &&
-          (0, X.jsx)(`span`, {
+          (0, Z.jsx)(`span`, {
             className: `_9em3bZdejR0-`,
             onClick: d,
-            children: U(`#ImagePicker_Thumbnail`),
+            children: W(`#ImagePicker_Thumbnail`),
           }),
         D &&
           o &&
-          (0, X.jsx)(Cn, {
+          (0, Z.jsx)(Cn, {
             bDeleting: s,
             clanImage: t,
             fnOnOpenLocalizedImageGroup: o,
           }),
         E &&
-          (0, X.jsx)(`span`, {
+          (0, Z.jsx)(`span`, {
             className: `escPuFxqCbM-`,
             onClick: u,
-            children: U(`#ImagePicker_Video`),
+            children: W(`#ImagePicker_Video`),
           }),
         !s &&
-          (0, X.jsx)(`span`, {
+          (0, Z.jsx)(`span`, {
             className: `LzW73RDKl40-`,
-            onClick: h,
-            children: (0, X.jsx)(`img`, {}),
+            onClick: m,
+            children: (0, Z.jsx)(`img`, {}),
           }),
-        (0, X.jsx)(`div`, { className: tn, title: x, children: S }),
+        (0, Z.jsx)(`div`, { className: tn, title: y, children: b }),
       ],
     }),
   });
@@ -703,21 +703,21 @@ function Cn(e) {
     { data: i } = A(t.clanAccountID);
   return r || !i?.valve_admin
     ? null
-    : (0, X.jsx)(`span`, {
-        className: q(sn, Ne),
+    : (0, Z.jsx)(`span`, {
+        className: J(sn, Ne),
         onClick: () => n?.(t),
-        children: `(VO) ` + U(`#ImagePicker_Localized`),
+        children: `(VO) ` + W(`#ImagePicker_Localized`),
       });
 }
 function wn(e) {
   let { clanImage: t, className: n } = e;
-  return m.BIsClanImageVideo(t)
-    ? (0, X.jsx)(`video`, {
+  return x.BIsClanImageVideo(t)
+    ? (0, Z.jsx)(`video`, {
         autoPlay: !0,
         loop: !0,
         muted: !0,
         className: n,
-        children: (0, X.jsx)(`source`, {
+        children: (0, Z.jsx)(`source`, {
           src: t.url,
           type: `video/` + (t.file_type == 4 ? `mp4` : `webm`),
         }),
@@ -726,40 +726,40 @@ function wn(e) {
 }
 function Tn(e) {
   let { clanImage: t, onImageSelected: n, selected: r } = e;
-  return (0, X.jsxs)(`div`, {
-    className: q(ln, r && `l3B7r5zxFCQ-`),
+  return (0, Z.jsxs)(`div`, {
+    className: J(ln, r && `l3B7r5zxFCQ-`),
     onClick: () => n(t, !1),
     onDoubleClick: () => n(t, !0),
     title: t.file_name,
     children: [
-      (0, X.jsx)(`div`, {
+      (0, Z.jsx)(`div`, {
         className: un,
-        children: m.BIsClanImageVideo(t)
-          ? (0, X.jsx)(wn, { clanImage: t })
-          : (0, X.jsx)(`img`, { src: t.url, loading: `lazy` }),
+        children: x.BIsClanImageVideo(t)
+          ? (0, Z.jsx)(wn, { clanImage: t })
+          : (0, Z.jsx)(`img`, { src: t.url, loading: `lazy` }),
       }),
-      (0, X.jsx)(`div`, { className: dn, children: t.file_name }),
+      (0, Z.jsx)(`div`, { className: dn, children: t.file_name }),
     ],
   });
 }
 function En(e) {
   let { clanSteamID: t, closeModal: n, OnClanImageSelected: r } = e,
-    i = Y.useCallback(
+    i = X.useCallback(
       (e, t) => {
         (r?.(e, t), n?.());
       },
       [r, n],
     ),
-    [a, o] = Y.useState(``);
-  return (0, X.jsxs)(K, {
-    strTitle: U(`#ImagePicker_Images`),
-    strDescription: U(`#ImagePicker_DoubleClickToSelect`),
+    [a, o] = X.useState(``);
+  return (0, Z.jsxs)(K, {
+    strTitle: W(`#ImagePicker_Images`),
+    strDescription: W(`#ImagePicker_DoubleClickToSelect`),
     bAlertDialog: !0,
     onOK: n,
     onCancel: n,
     children: [
-      (0, X.jsx)(vn, { fnSetImageSearch: o }),
-      (0, X.jsx)(yn, {
+      (0, Z.jsx)(vn, { fnSetImageSearch: o }),
+      (0, Z.jsx)(yn, {
         clanAccountID: t.GetAccountID(),
         fileNameSearch: a,
         imageInsertCallBack: i,
@@ -770,28 +770,28 @@ function En(e) {
 }
 function Dn(e) {
   let { clanSteamID: t, OnClanImageSelected: n } = e;
-  return (0, X.jsxs)(`div`, {
+  return (0, Z.jsxs)(`div`, {
     className: mn,
     children: [
-      (0, X.jsxs)(`label`, {
+      (0, Z.jsxs)(`label`, {
         htmlFor: `clanimagedialog`,
         children: [
-          (0, X.jsxs)(`span`, {
-            children: [U(`#ImagePicker_PreviousImages`), ` `],
+          (0, Z.jsxs)(`span`, {
+            children: [W(`#ImagePicker_PreviousImages`), ` `],
           }),
-          (0, X.jsx)(`span`, {
+          (0, Z.jsx)(`span`, {
             className: hn,
-            children: U(`#ImagePicker_PreviousImages2`),
+            children: W(`#ImagePicker_PreviousImages2`),
           }),
         ],
       }),
-      (0, X.jsx)(`input`, {
+      (0, Z.jsx)(`input`, {
         style: { display: `none` },
         id: `clanimagedialog`,
         type: `button`,
         onClick: (e) => {
-          V(
-            (0, X.jsx)(En, { clanSteamID: t, OnClanImageSelected: n }),
+          H(
+            (0, Z.jsx)(En, { clanSteamID: t, OnClanImageSelected: n }),
             nt(e) ?? window,
           );
         },
@@ -803,17 +803,17 @@ var On = class e {
   m_curLocImageGroup = null;
   m_curLocImageGroupType = null;
   constructor() {
-    i(this);
+    a(this);
   }
   static async BDoesClanImageFileExistsOnCDNOrOrigin(e, t, n, r) {
     let i =
-        J.COMMUNITY_BASE_URL +
+        Y.COMMUNITY_BASE_URL +
         `gid/` +
         t.ConvertTo64BitString() +
         `/hasclanimagefile`,
       a = { image_hash_and_ext: n, lang: `` + r };
     return (
-      (await Z.default.get(i, { params: a, cancelToken: e && e.token })).data
+      (await Yt.default.get(i, { params: a, cancelToken: e && e.token })).data
         .success == 1
     );
   }
@@ -823,7 +823,7 @@ var On = class e {
       t == this.m_curLocImageGroupType) ||
       ((this.m_curLocImageGroup = { primaryImage: e, localized_images: [] }),
       (this.m_curLocImageGroupType = t),
-      (this.m_curLocImageGroup.localized_images = at(
+      (this.m_curLocImageGroup.localized_images = we(
         this.m_curLocImageGroup.localized_images,
         32,
         null,
@@ -843,27 +843,27 @@ var On = class e {
       let n = this.m_curLocImageGroup.primaryImage;
       return this.m_curLocImageGroup.localized_images[t]
         ? this.m_curLocImageGroup.localized_images[t]
-        : m.GenerateURLFromHashAndExt(e, m.GetHashAndExt(n) ?? ``);
+        : x.GenerateURLFromHashAndExt(e, x.GetHashAndExt(n) ?? ``);
     }
     return null;
   }
   async DetermineAvailableLocalizationForGroup(t) {
     if (!this.m_curLocImageGroup) return;
     let n = this.m_curLocImageGroup.primaryImage,
-      r = G.InitFromClanID(n.clanAccountID, J.EUNIVERSE),
-      i = m.GetHashAndExt(n) ?? ``,
+      r = q.InitFromClanID(n.clanAccountID, Y.EUNIVERSE),
+      i = x.GetHashAndExt(n) ?? ``,
       a = [];
     for (let n = 0; n < 32; ++n)
       a.push(e.BDoesClanImageFileExistsOnCDNOrOrigin(t, r, i, n));
     let o = await Promise.all(a);
-    d(() => {
+    s(() => {
       for (let e = 0; e < 32; ++e)
         o[e] &&
           (this.m_curLocImageGroup.localized_images[e] =
-            m.GenerateURLFromHashAndExtAndLang(
+            x.GenerateURLFromHashAndExtAndLang(
               r,
               i,
-              x.full,
+              C.full,
               e,
               this.m_curLocImageGroupType ?? void 0,
             ));
@@ -872,10 +872,10 @@ var On = class e {
   SetLocalizedImageGroupAtLang(e, t, n) {
     this.m_curLocImageGroup &&
       (this.m_curLocImageGroup.localized_images[e] = n
-        ? m.GenerateURLFromHashAndExtAndLang(
+        ? x.GenerateURLFromHashAndExtAndLang(
             t,
             n,
-            x.full,
+            C.full,
             e,
             this.m_curLocImageGroupType ?? void 0,
           )
@@ -885,14 +885,14 @@ var On = class e {
     if (!this.m_curLocImageGroup) return;
     let n = this.m_curLocImageGroup.primaryImage;
     if (n?.image_hash == e) {
-      let e = G.InitFromClanID(n.clanAccountID, J.EUNIVERSE),
-        r = m.GetHashAndExt(n);
+      let e = q.InitFromClanID(n.clanAccountID, Y.EUNIVERSE),
+        r = x.GetHashAndExt(n);
       r &&
         (this.m_curLocImageGroup.localized_images[t] =
-          m.GenerateURLFromHashAndExtAndLang(
+          x.GenerateURLFromHashAndExtAndLang(
             e,
             r,
-            x.full,
+            C.full,
             t,
             this.m_curLocImageGroupType ?? void 0,
           ));
@@ -907,10 +907,10 @@ var On = class e {
   GetAllLocalizedGroupImageHashAndExts() {
     return this.GetAllLocalizedGroupImages()
       .filter(Boolean)
-      .map((e) => m.GetHashAndExtFromURL(e));
+      .map((e) => x.GetHashAndExtFromURL(e));
   }
 };
-Ce([a], On.prototype, `m_curLocImageGroup`, void 0);
+xe([d], On.prototype, `m_curLocImageGroup`, void 0);
 var kn = new On(),
   An = `data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAcJJREFUeNqkUz1PAkEQfStggjESejU0GozlGqn8SGywkYIYY0IsaLCwIBTQUN5fMLGm8S8QSWwslVAYjAlUBEJDhCgWwp3nzN6eHqIVl8zN7rx5b+dm9oRt25jlmcOMj59f10JAkPcBcXIGWdECyqYn6TfGdZ9S9d4K4gQYx4WCtJzE+G/sKJudwpQABUGnGSf5vKzX60jmctL8SYzz+iCdls1mEzuplMIsLSC4iSUh1ClUlpHIZGStVkM0GsVNqVRlIJZIyG63i1AohMdKpUrZRQqXz4j7LWA7VSiR/WRSNhsNRRgOh+i02wgGg3hrtRSZelLmI6cExs7nKJGVtTX50uupMn0+H157PUWmZpYDXLoWUFPo6MC87jivx4MBFtxOWZYS11VipNdT98DWDVsPh2XQNLFIMdc4xpg9OZ3JMdIpRowSXVKt36+yuXvGxn+N0XS+3zj0kG+JSPEi261H5FCLmN9lUyNWyZ+Qag54eA6Hbfa8j1A88g+2qrlqCkKIZdovbAG7m8D5E3B5D9xR7IPsk/u7DextABd14OrBwd6J23YFligQ0IPwXE7lbedXUAPya5yHMiLuq5j1d/4SYAAj3NATBGE4PgAAAABJRU5ErkJggg==`;
 function jn(e, t) {
@@ -924,15 +924,15 @@ function Mn(e, t) {
 function Nn(e) {
   let { clanSteamID: t, id: n } = e;
   return Mn(t, e.requireAdmin)
-    ? (0, X.jsx)(`div`, {
+    ? (0, Z.jsx)(`div`, {
         id: n,
-        className: q(e.className, e.requireAdmin ? $e : Ne),
+        className: J(e.className, e.requireAdmin ? Qe : Ne),
         children: e.children,
       })
     : null;
 }
 var Pn = { editModel: null, bClanImagesV2: !1, setClanImagesV2: void 0 },
-  Fn = Y.createContext(Pn);
+  Fn = X.createContext(Pn);
 function In(e) {
   return {
     fnSnapshot: () => {
@@ -944,33 +944,33 @@ function In(e) {
 function Ln(e) {
   let { children: t, editModel: n } = e,
     { bClanImagesV2: r, setClanImagesV2: i } = Bn(),
-    a = Y.useMemo(() => n && In(n), [n]);
-  return (0, X.jsx)(Fn.Provider, {
+    a = X.useMemo(() => n && In(n), [n]);
+  return (0, Z.jsx)(Fn.Provider, {
     value: { ...Pn, editModel: n, bClanImagesV2: r, setClanImagesV2: i },
-    children: (0, X.jsx)(T.Provider, {
+    children: (0, Z.jsx)(T.Provider, {
       value: a,
-      children: (0, X.jsx)(S, { location: 1, children: t }),
+      children: (0, Z.jsx)(w, { location: 1, children: t }),
     }),
   });
 }
 function Rn() {
-  return Y.useContext(Fn);
+  return X.useContext(Fn);
 }
 function zn() {
   return Rn().editModel;
 }
 function Bn() {
   let e = `storeUseClanImagesV2`,
-    [t, n] = Y.useState(() => !!localStorage.getItem(e));
+    [t, n] = X.useState(() => !!localStorage.getItem(e));
   return {
     bClanImagesV2: t,
-    setClanImagesV2: Y.useCallback((t) => {
+    setClanImagesV2: X.useCallback((t) => {
       (t ? localStorage.setItem(e, `1`) : localStorage.removeItem(e), n(t));
     }, []),
   };
 }
 function Vn() {
-  let e = Y.useContext(Fn);
+  let e = X.useContext(Fn);
   return {
     bClanImagesV2: e.bClanImagesV2 && !1,
     bClanImagesV2Allowed: !1,
@@ -979,14 +979,14 @@ function Vn() {
 }
 var Hn = `nicknames`;
 function Un(e) {
-  let t = We(),
-    { data: n, isLoading: i } = r({
+  let t = Ve(),
+    { data: n, isLoading: r } = l({
       queryKey: [Hn],
       queryFn: async () => {
         let e = new Map();
-        if (Ze.logged_in) {
-          let n = ut.Init(Xe),
-            r = (await we.GetNicknameList(t, n)).Body().toObject();
+        if (ve.logged_in) {
+          let n = We.Init(Ye),
+            r = (await Se.GetNicknameList(t, n)).Body().toObject();
           r?.nicknames &&
             r.nicknames.length > 0 &&
             r.nicknames.forEach((t) => {
@@ -1000,39 +1000,39 @@ function Un(e) {
 }
 async function Wn(e) {
   if (!e || e.length == 0) return [];
-  let t = Be() == `community` ? J.COMMUNITY_BASE_URL : J.STORE_BASE_URL;
+  let t = Re() == `community` ? Y.COMMUNITY_BASE_URL : Y.STORE_BASE_URL;
   if (e.length == 1) {
     let n = { accountid: e[0], origin: self.origin },
-      r = await Z.default.get(`${t}actions/ajaxgetavatarpersona`, {
+      r = await Yt.default.get(`${t}actions/ajaxgetavatarpersona`, {
         params: n,
       });
     if (!r || r.status != 200 || r.data?.success != 1 || !r.data?.userinfo)
-      throw `Load single avatar/persona failed ${H(r).strErrorMsg}`;
+      throw `Load single avatar/persona failed ${U(r).strErrorMsg}`;
     return [r.data.userinfo];
   }
   {
     let n = { accountids: e.join(`,`), origin: self.origin },
-      r = await Z.default.get(`${t}actions/ajaxgetmultiavatarpersona`, {
+      r = await Yt.default.get(`${t}actions/ajaxgetmultiavatarpersona`, {
         params: n,
       });
     if (!r || r.status != 200 || r.data?.success != 1 || !r.data?.userinfos)
-      throw `Load single avatar/persona failed ${H(r).strErrorMsg}`;
+      throw `Load single avatar/persona failed ${U(r).strErrorMsg}`;
     let i = new Map();
     return (
       r.data.userinfos.forEach((e) =>
-        i.set(new G(e.steamid).GetAccountID(), e),
+        i.set(new q(e.steamid).GetAccountID(), e),
       ),
       e.map((e) => i.get(e))
     );
   }
 }
-var Gn = new Yt.default((e) => Wn(e), { cache: !1 }),
+var Gn = new Jt.default((e) => Wn(e), { cache: !1 }),
   Kn = `avatarandpersonas`;
 function qn(e) {
   return [Kn, e];
 }
 function Jn(e) {
-  let { data: t, isLoading: n } = r({
+  let { data: t, isLoading: n } = l({
     queryKey: qn(e),
     queryFn: () => Gn.load(e),
   });
@@ -1048,26 +1048,26 @@ function Xn(e) {
     } = e,
     [a] = Jn(t),
     o = Un(t),
-    s = Y.useMemo(() => G.InitFromAccountID(t, J.EUNIVERSE), [t]),
-    c = `${J.COMMUNITY_BASE_URL}profiles/${s.ConvertTo64BitString()}`;
-  return (0, X.jsx)(X.Fragment, {
+    s = X.useMemo(() => q.InitFromAccountID(t, Y.EUNIVERSE), [t]),
+    c = `${Y.COMMUNITY_BASE_URL}profiles/${s.ConvertTo64BitString()}`;
+  return (0, Z.jsx)(Z.Fragment, {
     children: a
-      ? (0, X.jsxs)(i ? `a` : `span`, {
+      ? (0, Z.jsxs)(i ? `a` : `span`, {
           href: i ? c : void 0,
           children: [
-            (0, X.jsx)(`img`, {
+            (0, Z.jsx)(`img`, {
               className: Yn,
               src: a.avatar_url,
               "data-miniprofile": `s` + s.ConvertTo64BitString(),
             }),
             !r &&
-              (0, X.jsx)(`span`, {
+              (0, Z.jsx)(`span`, {
                 children: o ? `${o} (${a.persona_name})` : a.persona_name,
               }),
           ],
         })
-      : (0, X.jsx)(X.Fragment, {
-          children: !n && (0, X.jsx)(`span`, { children: t }),
+      : (0, Z.jsx)(Z.Fragment, {
+          children: !n && (0, Z.jsx)(`span`, { children: t }),
         }),
   });
 }
@@ -1673,20 +1673,20 @@ var Zn = t((e, t, n) => {
             w = [],
             T = [],
             E = (f = 0);
-          if (!s) return I();
+          if (!s) return L();
           if (o || (!1 !== o && s.indexOf(u) === -1)) {
             for (var D = s.split(n), O = 0; O < D.length; O++) {
               if (((T = D[O]), (f += T.length), O !== D.length - 1))
                 f += n.length;
-              else if (g) return I();
+              else if (g) return L();
               if (!r || T.substring(0, b) !== r) {
                 if (S) {
-                  if (((C = []), P(T.split(t)), L(), p)) return I();
+                  if (((C = []), P(T.split(t)), R(), p)) return L();
                 } else P(T.split(t));
-                if (a && a <= O) return ((C = C.slice(0, a)), I(!0));
+                if (a && a <= O) return ((C = C.slice(0, a)), L(!0));
               }
             }
-            return I();
+            return L();
           }
           for (
             var k = s.indexOf(t, f),
@@ -1730,13 +1730,13 @@ var Zn = t((e, t, n) => {
                   ) {
                     if (
                       (T.push(s.substring(f, M).replace(j, u)),
-                      te(M + 1 + N + y),
+                      I(M + 1 + N + y),
                       (k = s.indexOf(t, f)),
                       (M = s.indexOf(u, f)),
-                      S && (L(), p))
+                      S && (R(), p))
                     )
-                      return I();
-                    if (a && C.length >= a) return I(!0);
+                      return L();
+                    if (a && C.length >= a) return L(!0);
                     break;
                   }
                   (w.push({
@@ -1750,15 +1750,15 @@ var Zn = t((e, t, n) => {
                 }
               }
             else if (r && T.length === 0 && s.substring(f, f + b) === r) {
-              if (A === -1) return I();
+              if (A === -1) return L();
               ((f = A + y), (A = s.indexOf(n, f)), (k = s.indexOf(t, f)));
             } else if (k !== -1 && (k < A || A === -1))
               (T.push(s.substring(f, k)), (f = k + v), (k = s.indexOf(t, f)));
             else {
               if (A === -1) break;
-              if ((T.push(s.substring(f, A)), te(A + y), S && (L(), p)))
-                return I();
-              if (a && C.length >= a) return I(!0);
+              if ((T.push(s.substring(f, A)), I(A + y), S && (R(), p)))
+                return L();
+              if (a && C.length >= a) return L(!0);
             }
           return F();
           function P(e) {
@@ -1778,14 +1778,14 @@ var Zn = t((e, t, n) => {
                 T.push(e),
                 (f = _),
                 P(T),
-                S && L()),
-              I()
+                S && R()),
+              L()
             );
           }
-          function te(e) {
+          function I(e) {
             ((f = e), P(T), (T = []), (A = s.indexOf(n, f)));
           }
-          function I(r) {
+          function L(r) {
             if (e.header && !h && C.length && !l) {
               var i = C[0],
                 a = Object.create(null),
@@ -1823,8 +1823,8 @@ var Zn = t((e, t, n) => {
               },
             };
           }
-          function L() {
-            (i(I()), (C = []), (w = []));
+          function R() {
+            (i(L()), (C = []), (w = []));
           }
         }),
           (this.abort = function () {
@@ -2261,25 +2261,25 @@ function er(e) {
       accept: `image/png, image/jpeg, image/gif, image/webp`,
       multiple: !0,
     });
-  return (0, X.jsxs)(`div`, {
+  return (0, Z.jsxs)(`div`, {
     ...a,
-    className: q(o ? pn : fn, `DragAndDropContainer`),
+    className: J(o ? pn : fn, `DragAndDropContainer`),
     children: [
       n?.(),
-      (0, X.jsx)(`div`, { children: i || U(`#ImagePicker_DragAndDrop`) }),
-      (0, X.jsxs)(`div`, {
+      (0, Z.jsx)(`div`, { children: i || W(`#ImagePicker_DragAndDrop`) }),
+      (0, Z.jsxs)(`div`, {
         className: mn,
         children: [
           s,
-          (0, X.jsxs)(`label`, {
+          (0, Z.jsxs)(`label`, {
             onClick: c,
             children: [
-              (0, X.jsxs)(`span`, {
-                children: [U(`#ImagePicker_OrBrowse`), ` `],
+              (0, Z.jsxs)(`span`, {
+                children: [W(`#ImagePicker_OrBrowse`), ` `],
               }),
-              (0, X.jsx)(`span`, {
+              (0, Z.jsx)(`span`, {
                 className: hn,
-                children: U(`#selectimage_select_file`),
+                children: W(`#selectimage_select_file`),
               }),
             ],
           }),
@@ -2307,16 +2307,16 @@ function lr(e) {
       elAdditonalButtons: o,
       rgRealmList: s,
     } = e,
-    [c, l] = n(() => [t.GetUploadImages(), re.Get().GetCurEditLanguage()]),
-    u = Y.useCallback(
+    [c, l] = n(() => [t.GetUploadImages(), ne.Get().GetCurEditLanguage()]),
+    u = X.useCallback(
       async (e) => {
         let n = Array.from(e),
           r = !0;
         for (let e = 0; e < n.length; e++) {
           let i = n[e],
-            { language: a } = oe(i?.name, l);
+            { language: a } = ae(i?.name, l);
           try {
-            let n = ue(a, l, s);
+            let n = le(a, l, s);
             ((r = await t.AddImageForLanguage(i, n)),
               r ||
                 (console.error(
@@ -2325,21 +2325,21 @@ function lr(e) {
                     ` file=` +
                     i.name,
                 ),
-                V(
-                  (0, X.jsx)(B, {
-                    strDescription: U(`#ImagePicker_Error`, i.name),
+                H(
+                  (0, Z.jsx)(V, {
+                    strDescription: W(`#ImagePicker_Error`, i.name),
                   }),
                   window,
                 )));
           } catch (e) {
-            let t = H(e);
+            let t = U(e);
             (console.error(
               `ImageUploaderPanel.OnDropFiles: ` + t.strErrorMsg,
               t,
             ),
-              V(
-                (0, X.jsx)(B, {
-                  strDescription: U(`#EventError_Code`, t.strErrorMsg ?? ``),
+              H(
+                (0, Z.jsx)(V, {
+                  strDescription: W(`#EventError_Code`, t.strErrorMsg ?? ``),
                 }),
                 window,
               ));
@@ -2349,25 +2349,25 @@ function lr(e) {
       },
       [l, t, s],
     ),
-    d = Y.useMemo(
+    d = X.useMemo(
       () =>
         o instanceof Array
           ? o
-          : [(0, X.jsx)(Y.Fragment, { children: o }, `elAdditonalButtons`)],
+          : [(0, Z.jsx)(X.Fragment, { children: o }, `elAdditonalButtons`)],
       [o],
     );
   return (
     n(() => c.map((e) => ({ a: e.GetCurrentImageOption(), b: e.language }))),
-    (0, X.jsxs)(er, {
+    (0, Z.jsxs)(er, {
       onDropFiles: u,
       elAdditonalButtons: d,
       elOverrideDragAndDropText: i,
       children: [
-        (0, X.jsx)(Y.Fragment, {
-          children: (0, X.jsx)(`div`, {
+        (0, Z.jsx)(X.Fragment, {
+          children: (0, Z.jsx)(`div`, {
             className: nr,
             children: c.map((e) =>
-              (0, X.jsx)(
+              (0, Z.jsx)(
                 fr,
                 {
                   asset: e,
@@ -2380,7 +2380,7 @@ function lr(e) {
             ),
           }),
         }),
-        (0, X.jsx)(ur, {
+        (0, Z.jsx)(ur, {
           imageUploader: t,
           fnOnUploadImageRequested: async () => {
             let e = await t.UploadAllImages(a);
@@ -2401,23 +2401,23 @@ function ur(e) {
         e.status == `uploading` ||
         e.status == `processing`,
     );
-  return (0, X.jsxs)(`div`, {
+  return (0, Z.jsxs)(`div`, {
     style: { display: `flex` },
     className: rr,
     children: [
       !!i.length &&
-        (0, X.jsx)(je, {
+        (0, Z.jsx)(Ae, {
           style: { margin: `8px` },
           onClick: r,
           disabled: !a,
-          children: U(`#ImageUpload_Upload`),
+          children: W(`#ImageUpload_Upload`),
         }),
       !!i.length &&
-        (0, X.jsx)(je, {
+        (0, Z.jsx)(Ae, {
           style: { margin: `8px` },
           onClick: t.ClearImages,
           disabled: o,
-          children: U(`#ImageUpload_Clear`),
+          children: W(`#ImageUpload_Clear`),
         }),
     ],
   });
@@ -2427,7 +2427,7 @@ function dr(e, t, n, r, i) {
   return (
     e.GetUploadImages().forEach((o) => {
       a.push(
-        (0, X.jsx)(
+        (0, Z.jsx)(
           fr,
           {
             asset: o,
@@ -2443,19 +2443,19 @@ function dr(e, t, n, r, i) {
     a
   );
 }
-var fr = s(pr);
+var fr = o(pr);
 function pr(e) {
   let t = (t) => {
-      if (t instanceof he) {
+      if (t instanceof me) {
         t.ResetImage();
         let n = window,
-          r = (0, X.jsx)(se, {
+          r = (0, Z.jsx)(oe, {
             ownerWin: n,
             uploadFile: t,
             forceResolution: e.forceResolution,
             fileType: e.forceFileType || 3,
           });
-        ot(r, n, `CropModal`, { strTitle: U(`#ImageUpload_CropModalTitle`) });
+        at(r, n, `CropModal`, { strTitle: W(`#ImageUpload_CropModalTitle`) });
       } else
         console.log(
           `ImageUploadEmbeddedDialog trying to crop non image`,
@@ -2469,8 +2469,8 @@ function pr(e) {
         r;
       (e.bEnforceDimensions && (t += ` - ${e.width}x${e.height}`),
         e.bDeprecated &&
-          ((t += ` ${U(`#ImageUpload_Deprecated`)}`),
-          (r = U(`#ImageUpload_Deprecated_ttip`))));
+          ((t += ` ${W(`#ImageUpload_Deprecated`)}`),
+          (r = W(`#ImageUpload_Deprecated_ttip`))));
       let i;
       return (
         (n.BIsOriginalMinimumDimensions(e) && n.FileTypeMatchesImageTypes(e)) ||
@@ -2479,39 +2479,39 @@ function pr(e) {
       );
     }).filter((e) => !e.data.bHiddenFromDropdown),
     o = {
-      pending: U(`#ImageUpload_Pending`),
-      waiting: U(`#ImageUpload_Waiting`),
-      uploading: U(`#ImageUpload_Uploading`),
-      processing: U(`#ImageUpload_Processing`),
-      success: U(`#ImageUpload_SuccessCard`),
-      failed: U(`#ImageUpload_Failed`),
+      pending: W(`#ImageUpload_Pending`),
+      waiting: W(`#ImageUpload_Waiting`),
+      uploading: W(`#ImageUpload_Uploading`),
+      processing: W(`#ImageUpload_Processing`),
+      success: W(`#ImageUpload_SuccessCard`),
+      failed: W(`#ImageUpload_Failed`),
     },
     s = n.BSupportsLanguages()
-      ? gr(Me.GetLanguageListForRealms(i ?? [xe.k_ESteamRealmGlobal]))
+      ? gr(je.GetLanguageListForRealms(i ?? [Me.k_ESteamRealmGlobal]))
       : null,
     c = n.IsValidAssetType(e.forceResolution, e.forceFileType),
     l = n.status == `pending`,
     u = o[n.status];
   n.status == `pending` &&
     (c.needsCrop
-      ? (u = U(`#ImageUpload_NeedsCrop`))
-      : c.error && (u = U(`#ImageUpload_Invalid`)));
+      ? (u = W(`#ImageUpload_NeedsCrop`))
+      : c.error && (u = W(`#ImageUpload_Invalid`)));
   let d,
     f = n.GetCurrentImageOption();
   return (
     f && (d = a?.find((e) => e.data.sKey == f.sKey)?.data),
     (d ||= a?.[0]?.data),
-    (0, X.jsxs)(`div`, {
+    (0, Z.jsxs)(`div`, {
       className: or,
       children: [
-        (0, X.jsx)(`div`, {
+        (0, Z.jsx)(`div`, {
           className: ir,
           onClick: () => r(n),
-          children: (0, X.jsx)(Ye, {}),
+          children: (0, Z.jsx)(Je, {}),
         }),
-        (0, X.jsx)(mr, { asset: n }),
+        (0, Z.jsx)(mr, { asset: n }),
         s &&
-          (0, X.jsx)(Re, {
+          (0, Z.jsx)(Ie, {
             strDropDownClassName: `ZsXFGEgobIY-`,
             rgOptions: s,
             selectedOption: n.language,
@@ -2520,7 +2520,7 @@ function pr(e) {
           }),
         a &&
           a?.length > 1 &&
-          (0, X.jsx)(Re, {
+          (0, Z.jsx)(Ie, {
             label: n.GetImageOptionLabel(),
             rgOptions: a,
             selectedOption: d,
@@ -2529,7 +2529,7 @@ function pr(e) {
           }),
         l &&
           c.warnings?.map((e, t) =>
-            (0, X.jsx)(
+            (0, Z.jsx)(
               `div`,
               { className: `hb0m5mPiE2A-`, children: e },
               `warning${t}`,
@@ -2537,32 +2537,32 @@ function pr(e) {
           ),
         l &&
           c.messages?.map((e, t) =>
-            (0, X.jsx)(
+            (0, Z.jsx)(
               `div`,
               { className: `CGM5a4V3nBU-`, children: e },
               `message${t}`,
             ),
           ),
-        (0, X.jsxs)(`div`, {
-          className: q({ [Ae]: !0, [ar]: n.status == `failed` }),
+        (0, Z.jsxs)(`div`, {
+          className: J({ [ke]: !0, [ar]: n.status == `failed` }),
           children: [
             u,
-            fe(n.status) &&
-              (0, X.jsx)(`div`, {
+            de(n.status) &&
+              (0, Z.jsx)(`div`, {
                 className: `RPxGbDpMPvc-`,
-                children: (0, X.jsx)(O, { size: `small` }),
+                children: (0, Z.jsx)(O, { size: `small` }),
               }),
           ],
         }),
-        (0, X.jsx)(`div`, { className: ar, children: n.message }),
+        (0, Z.jsx)(`div`, { className: ar, children: n.message }),
         l &&
           c.error &&
-          (0, X.jsx)(`div`, { className: `_4l0OY5qTFkk-`, children: c.error }),
+          (0, Z.jsx)(`div`, { className: `_4l0OY5qTFkk-`, children: c.error }),
         l &&
           c.needsCrop &&
-          (0, X.jsx)(qe, {
+          (0, Z.jsx)(Ke, {
             onClick: () => t(n),
-            children: U(`#ImageUpload_OpenEditor`),
+            children: W(`#ImageUpload_OpenEditor`),
           }),
       ],
     })
@@ -2571,28 +2571,28 @@ function pr(e) {
 function mr(e) {
   let { asset: t } = e;
   return t.BIsVideo()
-    ? (0, X.jsxs)(`div`, {
+    ? (0, Z.jsxs)(`div`, {
         className: sr,
-        onClick: (e) => V((0, X.jsx)(hr, { asset: t }), nt(e)),
+        onClick: (e) => H((0, Z.jsx)(hr, { asset: t }), nt(e)),
         children: [
-          (0, X.jsxs)(`span`, {
+          (0, Z.jsxs)(`span`, {
             className: cr,
             children: [t.width, ` x `, t.height],
           }),
-          (0, X.jsx)(`video`, {
+          (0, Z.jsx)(`video`, {
             height: 120,
             controls: !1,
             autoPlay: !0,
             loop: !0,
             muted: !0,
-            children: (0, X.jsx)(`source`, { src: t.dataUrl }),
+            children: (0, Z.jsx)(`source`, { src: t.dataUrl }),
           }),
         ],
       })
-    : (0, X.jsx)(`div`, {
+    : (0, Z.jsx)(`div`, {
         className: sr,
         style: { backgroundImage: `url(${t.dataUrl})` },
-        children: (0, X.jsxs)(`span`, {
+        children: (0, Z.jsxs)(`span`, {
           className: cr,
           children: [t.width, ` x `, t.height],
         }),
@@ -2600,16 +2600,16 @@ function mr(e) {
 }
 function hr(e) {
   let { asset: t, closeModal: n } = e;
-  return (0, X.jsx)(K, {
+  return (0, Z.jsx)(K, {
     bAlertDialog: !0,
     closeModal: n,
     bAllowFullSize: !0,
-    children: (0, X.jsx)(`video`, {
+    children: (0, Z.jsx)(`video`, {
       controls: !0,
       autoPlay: !0,
       loop: !0,
       muted: !0,
-      children: (0, X.jsx)(`source`, { src: t.dataUrl }),
+      children: (0, Z.jsx)(`source`, { src: t.dataUrl }),
     }),
   });
 }
@@ -2618,7 +2618,7 @@ function gr(e) {
     n = [];
   for (let t of e) {
     if (t == 25) continue;
-    let e = U(`#Language_` + De(t));
+    let e = W(`#Language_` + Ce(t));
     n.push({ label: e, data: t });
   }
   return (
@@ -2636,24 +2636,24 @@ function _r(e) {
       fnSetImageURL: o,
       rgRealmList: s,
     } = e,
-    [c] = n(() => [re.Get().GetCurEditLanguage()]),
-    l = de(t, r, i),
+    [c] = n(() => [ne.Get().GetCurEditLanguage()]),
+    l = ue(t, r, i),
     u = e.uploaderOverride || l,
-    [d, f] = Y.useState(!1),
-    p = Y.useCallback(
+    [d, f] = X.useState(!1),
+    p = X.useCallback(
       async (e, t) => {
         if (!d) {
           f(!0);
           try {
-            let { language: t } = oe(e.file_name ?? ``, c),
-              n = ue(t, c, s);
+            let { language: t } = ae(e.file_name ?? ``, c),
+              n = le(t, c, s);
             await u.AddExistingClanImage(e, n);
           } catch (e) {
-            let t = H(e);
+            let t = U(e);
             (console.error(`AddExistingClanImage: ` + t.strErrorMsg, t),
-              V(
-                (0, X.jsx)(B, {
-                  strDescription: U(`#EventError_Code`, t.strErrorMsg ?? ``),
+              H(
+                (0, Z.jsx)(V, {
+                  strDescription: W(`#EventError_Code`, t.strErrorMsg ?? ``),
                 }),
                 window,
               ));
@@ -2663,12 +2663,12 @@ function _r(e) {
       },
       [d, u, c, s],
     ),
-    m = Y.useMemo(
+    m = X.useMemo(
       () =>
         a
           ? [
               [
-                (0, X.jsx)(
+                (0, Z.jsx)(
                   Dn,
                   { clanSteamID: t, OnClanImageSelected: p },
                   `clanartworkpicker`,
@@ -2682,27 +2682,27 @@ function _r(e) {
       for (let n of e) {
         let e = n.uploadResult;
         if (e?.origimagehash) {
-          let t = ue(e.language, c, s);
+          let t = le(e.language, c, s);
           kn.AddLocalizeImageUploaded(e.origimagehash, t);
         } else {
-          let r = R.GetClanImageByImageHash(t, e?.image_hash ?? ``),
+          let r = z.GetClanImageByImageHash(t, e?.image_hash ?? ``),
             i = n.image.GetCurrentImageOption();
           if (r && i) {
-            let e = ue(n.image.language, c, s);
+            let e = le(n.image.language, c, s);
             o(i.artworkType, r, e);
           }
         }
       }
     };
-  return (0, X.jsx)(lr, {
+  return (0, Z.jsx)(lr, {
     ...e,
     imageUploader: u,
     rgRealmList: s,
     elAdditonalButtons: d
       ? [
-          (0, X.jsx)(
+          (0, Z.jsx)(
             O,
-            { position: `center`, size: `medium`, string: U(`#Loading`) },
+            { position: `center`, size: `medium`, string: W(`#Loading`) },
             `throbbing`,
           ),
         ]
@@ -2746,23 +2746,23 @@ function Gr(e) {
       realms: o,
       fnLangHasData: s,
     } = e,
-    [c, l] = (0, Y.useState)(i),
-    u = G.InitFromClanID(t.clanAccountID, J.EUNIVERSE),
-    d = n(() => m.GenerateURLFromHashAndExt(u, m.GetHashAndExt(t) ?? ``));
-  return (0, X.jsx)(K, {
-    strTitle: U(`#selectimage_change_artwork_lang_title`),
-    strDescription: U(`#selectimage_change_artworl_lang_desc`),
+    [c, l] = (0, X.useState)(i),
+    u = q.InitFromClanID(t.clanAccountID, Y.EUNIVERSE),
+    d = n(() => x.GenerateURLFromHashAndExt(u, x.GetHashAndExt(t) ?? ``));
+  return (0, Z.jsx)(K, {
+    strTitle: W(`#selectimage_change_artwork_lang_title`),
+    strDescription: W(`#selectimage_change_artworl_lang_desc`),
     onOK: () => a?.(t, i, c),
     onCancel: r,
     closeModal: r,
-    children: (0, X.jsxs)(`div`, {
-      className: q(Ae, yr),
+    children: (0, Z.jsxs)(`div`, {
+      className: J(ke, yr),
       children: [
-        (0, X.jsx)(`div`, {
+        (0, Z.jsx)(`div`, {
           className: br,
-          children: (0, X.jsx)(`img`, { className: vr, src: d }),
+          children: (0, Z.jsx)(`img`, { className: vr, src: d }),
         }),
-        (0, X.jsx)(me, {
+        (0, Z.jsx)(pe, {
           selectedLang: c,
           fnLangHasData: s,
           fnOnLanguageChanged: l,
@@ -2786,18 +2786,18 @@ function Yr(e) {
     fnLangHasData: r,
     fnOnRemoveImage: i,
   } = e;
-  _e(t.GetAccountID());
-  let a = Y.useMemo(() => {
+  ge(t.GetAccountID());
+  let a = X.useMemo(() => {
       let e = [],
-        t = Me.GetLanguageListForRealms([
-          xe.k_ESteamRealmGlobal,
-          xe.k_ESteamRealmChina,
+        t = je.GetLanguageListForRealms([
+          Me.k_ESteamRealmGlobal,
+          Me.k_ESteamRealmChina,
         ]);
       for (let r of t) {
         let t = n(r);
         if (t) {
-          let n = De(r),
-            i = U(`#Language_` + n);
+          let n = Ce(r),
+            i = W(`#Language_` + n);
           e.push({ lang: r, strLang: n, locLang: i, imgHash: t });
         }
       }
@@ -2808,18 +2808,18 @@ function Yr(e) {
         e
       );
     }, [n]),
-    [o, s, c] = Je();
-  return (0, X.jsxs)(`div`, {
+    [o, s, c] = qe();
+  return (0, Z.jsxs)(`div`, {
     className: Ar,
     children: [
-      (0, X.jsx)(`div`, {
+      (0, Z.jsx)(`div`, {
         className: jr,
-        children: U(`#selectimage_uploaded_languages`),
+        children: W(`#selectimage_uploaded_languages`),
       }),
-      (0, X.jsx)(`div`, {
+      (0, Z.jsx)(`div`, {
         className: Er,
         children: a.map((n) =>
-          (0, X.jsx)(
+          (0, Z.jsx)(
             Xr,
             { langData: n, ...e },
             `lang_select_` + t.GetAccountID() + ` ` + n.strLang,
@@ -2827,19 +2827,19 @@ function Yr(e) {
         ),
       }),
       !!i &&
-        (0, X.jsxs)(je, {
+        (0, Z.jsxs)(Ae, {
           className: `_1k0t2Q-C2OU-`,
           onClick: s,
           children: [
-            U(`#Sale_RemoveAll`),
-            (0, X.jsx)(it, { tooltip: U(`#Sale_RemoveAll_Tooltip`) }),
+            W(`#Sale_RemoveAll`),
+            (0, Z.jsx)(it, { tooltip: W(`#Sale_RemoveAll_Tooltip`) }),
           ],
         }),
-      (0, X.jsx)(ke, {
+      (0, Z.jsx)(Oe, {
         active: o,
-        children: (0, X.jsx)(K, {
-          strTitle: U(`#Dialog_AreYouSure`),
-          strDescription: U(`#ImageUpload_DeleteAll_Confirm`),
+        children: (0, Z.jsx)(K, {
+          strTitle: W(`#Dialog_AreYouSure`),
+          strDescription: W(`#ImageUpload_DeleteAll_Confirm`),
           closeModal: c,
           onOK: () => {
             for (let e = 0; e < 32; e++) r && i && r(e) && i(e);
@@ -2859,41 +2859,41 @@ function Xr(e) {
       fnOnRemoveImage: s,
     } = e,
     [c, l] = n(() => {
-      let e = R.GetClanImageByImageHash(t, r.imgHash),
+      let e = z.GetClanImageByImageHash(t, r.imgHash),
         n = ``;
       e &&
-        (n = m.GenerateURLFromHashAndExtAndLang(
+        (n = x.GenerateURLFromHashAndExtAndLang(
           t,
-          m.GetHashAndExt(e),
-          x.full,
+          x.GetHashAndExt(e),
+          C.full,
           r.lang,
         ));
       let a = Sr;
       return (i != r.lang && (a = r.imgHash ? xr : Cr), [n, a]);
     });
-  return (0, X.jsxs)(`div`, {
+  return (0, Z.jsxs)(`div`, {
     id: r.strLang,
     className: wr,
     onClick: (e) => {
-      let t = He(e.currentTarget.id);
+      let t = ye(e.currentTarget.id);
       a(t);
     },
     children: [
-      (0, X.jsx)(`div`, { className: l, children: r.locLang }),
-      (0, X.jsxs)(`span`, {
+      (0, Z.jsx)(`div`, { className: l, children: r.locLang }),
+      (0, Z.jsxs)(`span`, {
         className: Tr,
         children: [
           !!c &&
-            (0, X.jsx)(`a`, {
+            (0, Z.jsx)(`a`, {
               href: c,
               target: `_blank`,
-              children: (0, X.jsx)(Qe, {
-                toolTipContent: U(`#selectimage_viewimage_ttip`),
-                children: et(),
+              children: (0, Z.jsx)(Ze, {
+                toolTipContent: W(`#selectimage_viewimage_ttip`),
+                children: $e(),
               }),
             }),
-          !!o && (0, X.jsx)(Zr, { ...e }),
-          !!s && (0, X.jsx)(Qr, { fnOnRemoveImage: s, langData: r }),
+          !!o && (0, Z.jsx)(Zr, { ...e }),
+          !!s && (0, Z.jsx)(Qr, { fnOnRemoveImage: s, langData: r }),
         ],
       }),
     ],
@@ -2908,33 +2908,33 @@ function Zr(e) {
       fnLangHasData: o,
       realms: s,
     } = e,
-    [c, l, u] = Je(),
+    [c, l, u] = qe(),
     d = n(() => {
       let e = a(r.lang);
       return (
-        be(
+        Ue(
           !e || !e.includes(`.`),
           `ChangeLanguageButton: Unexpected File Extension: ` + e,
         ),
-        R.GetClanImageByImageHash(t, e)
+        z.GetClanImageByImageHash(t, e)
       );
     });
   if (!d) console.error(`image does not exists on server`);
   else
-    return (0, X.jsxs)(X.Fragment, {
+    return (0, Z.jsxs)(Z.Fragment, {
       children: [
-        (0, X.jsx)(Qe, {
-          toolTipContent: U(`#selectimage_reassign_image_ttip`),
-          children: (0, X.jsx)(`img`, {
+        (0, Z.jsx)(Ze, {
+          toolTipContent: W(`#selectimage_reassign_image_ttip`),
+          children: (0, Z.jsx)(`img`, {
             "data-lang": r.lang,
             src: Jr,
             onClick: () => l(),
           }),
         }),
-        (0, X.jsx)(Se, {
-          children: (0, X.jsx)(ke, {
+        (0, Z.jsx)(be, {
+          children: (0, Z.jsx)(Oe, {
             active: c,
-            children: (0, X.jsx)(Gr, {
+            children: (0, Z.jsx)(Gr, {
               clanImage: d,
               lang: r.lang,
               fnOnArtworkLangChange: i,
@@ -2949,25 +2949,25 @@ function Zr(e) {
 }
 function Qr(e) {
   let { fnOnRemoveImage: t, langData: n } = e,
-    [r, i, a] = Je();
-  return (0, X.jsxs)(X.Fragment, {
+    [r, i, a] = qe();
+  return (0, Z.jsxs)(Z.Fragment, {
     children: [
-      (0, X.jsx)(Qe, {
-        toolTipContent: U(`#selectimage_delete_image_ttip`),
-        children: (0, X.jsx)(`img`, {
+      (0, Z.jsx)(Ze, {
+        toolTipContent: W(`#selectimage_delete_image_ttip`),
+        children: (0, Z.jsx)(`img`, {
           "data-lang": n.lang,
           src: An,
           onClick: i,
         }),
       }),
-      (0, X.jsx)(Se, {
-        children: (0, X.jsx)(ke, {
+      (0, Z.jsx)(be, {
+        children: (0, Z.jsx)(Oe, {
           active: r,
-          children: (0, X.jsx)(K, {
-            strTitle: U(`#selectimage_remove_image`),
-            strDescription: U(
+          children: (0, Z.jsx)(K, {
+            strTitle: W(`#selectimage_remove_image`),
+            strDescription: W(
               `#selectimage_remove_details`,
-              U(`#Language_` + De(n.lang)),
+              W(`#Language_` + Ce(n.lang)),
             ),
             onOK: () => {
               t(n.lang);
@@ -2998,75 +2998,75 @@ function li(e) {
       fnFilterImageURLsForKnownFailures: o,
       langOverride: s,
     } = e,
-    c = f(),
-    l = Y.useCallback(
+    c = h(),
+    l = X.useCallback(
       (e) => {
         (e.preventDefault(), i && i(t));
       },
       [t, i],
     ),
-    u = s || He(J.LANGUAGE),
-    [d, p, m] = n(() => [
+    u = s || ye(Y.LANGUAGE),
+    [d, f, p] = n(() => [
       t.GetSummaryWithFallback(u),
       t.GetNameWithFallback(u),
       t.BShowLibrarySpotlightText(),
     ]),
-    h = `spotlight`,
-    g = x.spotlight_main;
-  (t.appid == 2434320 || J.EUNIVERSE == 2) &&
-    ((h = c
+    m = `spotlight`,
+    g = C.spotlight_main;
+  (t.appid == 2434320 || Y.EUNIVERSE == 2) &&
+    ((m = c
       ? `localized_store_app_spotlight_mobile`
       : `localized_store_app_spotlight`),
-    (g = x.full));
-  let _ = N(r === void 0 ? t : void 0, h, u, g) ?? (r === void 0 ? [] : [r]);
+    (g = C.full));
+  let _ = N(r === void 0 ? t : void 0, m, u, g) ?? (r === void 0 ? [] : [r]);
   o && _ && (_ = o(_));
   let v = d.replace(/https:\/\/[^ ]*/gi, ``).trimLeft();
-  return (0, X.jsx)(Y.Fragment, {
-    children: (0, X.jsx)(`div`, {
+  return (0, Z.jsx)(X.Fragment, {
+    children: (0, Z.jsx)(`div`, {
       className: si,
       ref: e.containerRef,
-      children: (0, X.jsxs)(ze, {
-        className: q(ci, $r),
+      children: (0, Z.jsxs)(Le, {
+        className: J(ci, $r),
         onActivate: l,
         focusable: !0,
         children: [
-          (0, X.jsx)(`div`, {
+          (0, Z.jsx)(`div`, {
             className: ai,
-            children: (0, X.jsx)(k, {
+            children: (0, Z.jsx)(k, {
               className: oi,
               rgSources: _,
               onIncrementalError: (e, t, n) => a && a(t),
             }),
           }),
-          (0, X.jsxs)(`div`, {
+          (0, Z.jsxs)(`div`, {
             className: ei,
             children: [
-              (0, X.jsx)(k, {
+              (0, Z.jsx)(k, {
                 className: ti,
                 rgSources: _,
                 onIncrementalError: (e, t, n) => a && a(t),
               }),
-              (0, X.jsx)(`div`, { className: ii }),
-              (0, X.jsx)(`div`, {
+              (0, Z.jsx)(`div`, { className: ii }),
+              (0, Z.jsx)(`div`, {
                 className: ri,
                 children:
-                  m &&
-                  (0, X.jsxs)(`div`, {
+                  p &&
+                  (0, Z.jsxs)(`div`, {
                     className: `Kirdf-ZVux8-`,
                     children: [
-                      (0, X.jsx)(k, {
+                      (0, Z.jsx)(k, {
                         className: `D6QCZmpoq5M-`,
                         rgSources: _,
                         onIncrementalError: (e, t, n) => a && a(t),
                       }),
-                      (0, X.jsxs)(`div`, {
+                      (0, Z.jsxs)(`div`, {
                         className: `SPJgXF8Oqn4-`,
                         children: [
-                          (0, X.jsx)(`div`, {
+                          (0, Z.jsx)(`div`, {
                             className: `mTAOqZLWhOo-`,
-                            children: p,
+                            children: f,
                           }),
-                          (0, X.jsx)(`div`, {
+                          (0, Z.jsx)(`div`, {
                             className: `_9RjQ-a9Uc6o-`,
                             children: v,
                           }),
@@ -3077,7 +3077,7 @@ function li(e) {
               }),
             ],
           }),
-          (0, X.jsx)(`div`, { className: ni }),
+          (0, Z.jsx)(`div`, { className: ni }),
         ],
       }),
     }),
@@ -3111,20 +3111,20 @@ function Ci(e) {
       fnGetImageHashAndExt: f,
     } = e,
     p = f(r, t),
-    h = p ? m.GenerateURLFromHashAndExtAndLang(a, p, x.full, t) : ``,
-    [g] = n(() => [Mi(r, f)]);
-  return g == 0
-    ? (0, X.jsxs)(`div`, {
+    m = p ? x.GenerateURLFromHashAndExtAndLang(a, p, C.full, t) : ``,
+    [h] = n(() => [Mi(r, f)]);
+  return h == 0
+    ? (0, Z.jsxs)(`div`, {
         className: br,
         children: [
           r === `capsule` &&
-            (0, X.jsx)(Ei, {
-              imgURL: J.IMG_URL + `events/defaults/default_img_cover.jpg`,
+            (0, Z.jsx)(Ei, {
+              imgURL: Y.IMG_URL + `events/defaults/default_img_cover.jpg`,
               eventModel: o,
             }),
           r === `background` &&
-            (0, X.jsx)(Di, {
-              imgURL: J.IMG_URL + `events/defaults/default_img_header.jpg`,
+            (0, Z.jsx)(Di, {
+              imgURL: Y.IMG_URL + `events/defaults/default_img_header.jpg`,
               lang: t,
               eventModel: o,
               partnerEventStore: s,
@@ -3134,47 +3134,47 @@ function Ci(e) {
             `localized_store_app_spotlight`,
             `localized_store_app_spotlight_mobile`,
           ].includes(r) &&
-            (0, X.jsx)(wi, { langOverride: t, artworkType: r, eventModel: o }),
-          (0, X.jsx)(`div`, { children: U(`#EventEditor_ArtworkMissing`) }),
+            (0, Z.jsx)(wi, { langOverride: t, artworkType: r, eventModel: o }),
+          (0, Z.jsx)(`div`, { children: W(`#EventEditor_ArtworkMissing`) }),
         ],
       })
-    : (0, X.jsxs)(`div`, {
+    : (0, Z.jsxs)(`div`, {
         className: br,
         children: [
           r === `capsule` &&
-            (0, X.jsx)(Ei, { imgURL: h, eventModel: o, langOverride: t }),
+            (0, Z.jsx)(Ei, { imgURL: m, eventModel: o, langOverride: t }),
           r === `background` &&
-            (0, X.jsx)(Di, {
-              imgURL: h,
+            (0, Z.jsx)(Di, {
+              imgURL: m,
               lang: t,
               eventModel: o,
               partnerEventStore: s,
             }),
-          r === `spotlight` && (0, X.jsx)(Oi, { imgURL: h, event: o, lang: t }),
+          r === `spotlight` && (0, Z.jsx)(Oi, { imgURL: m, event: o, lang: t }),
           r === `localized_store_app_spotlight` &&
-            (0, X.jsx)(Oi, { imgURL: h, event: o, lang: t }),
+            (0, Z.jsx)(Oi, { imgURL: m, event: o, lang: t }),
           r === `localized_store_app_spotlight_mobile` &&
-            (0, X.jsx)(Oi, { imgURL: h, event: o, lang: t }),
+            (0, Z.jsx)(Oi, { imgURL: m, event: o, lang: t }),
           (r === `broadcast_left` || r === `broadcast_right`) &&
-            (0, X.jsx)(ki, {
-              imgURL: h,
+            (0, Z.jsx)(ki, {
+              imgURL: m,
               side: r === `broadcast_right` ? `right` : `left`,
             }),
-          r === `sale_header` && (0, X.jsx)(Ai, { imgURL: h }),
-          r === `sale_secondary_background` && (0, X.jsx)(Ai, { imgURL: h }),
-          r === `sale_overlay` && (0, X.jsx)(ji, { imgURL: h }),
-          y.includes(r) &&
-            (0, X.jsx)(`img`, {
+          r === `sale_header` && (0, Z.jsx)(Ai, { imgURL: m }),
+          r === `sale_secondary_background` && (0, Z.jsx)(Ai, { imgURL: m }),
+          r === `sale_overlay` && (0, Z.jsx)(ji, { imgURL: m }),
+          _.includes(r) &&
+            (0, Z.jsx)(`img`, {
               className: `_1MBhWd0--I8-`,
               src: kn.GetLocalizedImageGroupForEditAsURL(a, t) ?? void 0,
             }),
-          r === `product_banner` && (0, X.jsx)($, { imgURL: h }),
-          r === `product_mobile_banner` && (0, X.jsx)($, { imgURL: h }),
-          r === `sale_logo` && (0, X.jsx)($, { imgURL: h }),
-          r === `sale_cross_promo_logo` && (0, X.jsx)($, { imgURL: h }),
-          r === `bestofyear_banner` && (0, X.jsx)($, { imgURL: h }),
-          r === `bestofyear_banner_mobile` && (0, X.jsx)($, { imgURL: h }),
-          (0, X.jsx)(Yr, {
+          r === `product_banner` && (0, Z.jsx)($, { imgURL: m }),
+          r === `product_mobile_banner` && (0, Z.jsx)($, { imgURL: m }),
+          r === `sale_logo` && (0, Z.jsx)($, { imgURL: m }),
+          r === `sale_cross_promo_logo` && (0, Z.jsx)($, { imgURL: m }),
+          r === `bestofyear_banner` && (0, Z.jsx)($, { imgURL: m }),
+          r === `bestofyear_banner_mobile` && (0, Z.jsx)($, { imgURL: m }),
+          (0, Z.jsx)(Yr, {
             langOverride: t,
             clanSteamID: a,
             fnOnLanguagePreviewChange: i,
@@ -3189,12 +3189,12 @@ function Ci(e) {
 }
 function wi(e) {
   let { artworkType: t, langOverride: n, eventModel: r } = e,
-    i = ae[t],
-    a = Y.useMemo(
-      () => Ti(U(`#EventEditor_ArtworkType_` + t), `${i.width} X ${i.height}`),
+    i = ie[t],
+    a = X.useMemo(
+      () => Ti(W(`#EventEditor_ArtworkType_` + t), `${i.width} X ${i.height}`),
       [i.height, i.width, t],
     );
-  return (0, X.jsx)(Oi, { lang: n, imgURL: a, event: r });
+  return (0, Z.jsx)(Oi, { lang: n, imgURL: a, event: r });
 }
 function Ti(e, t) {
   let n = document.createElement(`canvas`);
@@ -3226,10 +3226,10 @@ function Ti(e, t) {
 }
 function Ei(e) {
   let { imgURL: t, eventModel: n, langOverride: r } = e,
-    i = ie();
-  return (0, X.jsx)(`div`, {
+    i = re();
+  return (0, Z.jsx)(`div`, {
     style: { display: `flex`, width: `304px` },
-    children: (0, X.jsx)(qt, {
+    children: (0, Z.jsx)(Kt, {
       event: n,
       imageURLOverride: t,
       langOverride: r ?? i,
@@ -3238,7 +3238,7 @@ function Ei(e) {
 }
 function Di(e) {
   let { lang: t, eventModel: r, partnerEventStore: i } = e,
-    a = lt(),
+    a = st(),
     [o, s, c, l, u] = n(() => [
       r.GetNameWithFallback(t),
       r.GetDescriptionWithFallback(t),
@@ -3247,43 +3247,43 @@ function Di(e) {
       r.AnnouncementGID,
     ]),
     d = s
-      ? (0, X.jsx)(M, {
+      ? (0, Z.jsx)(M, {
           text: s || ``,
           showErrorInfo: !1,
           event: r,
-          languageOverride: re.Get().GetCurEditLanguage(),
+          languageOverride: ne.Get().GetCurEditLanguage(),
         })
-      : U(`#selectimage_display_event_body`);
-  return (0, X.jsxs)(`div`, {
+      : W(`#selectimage_display_event_body`);
+  return (0, Z.jsxs)(`div`, {
     className: ui,
     children: [
-      (0, X.jsx)(`div`, {
+      (0, Z.jsx)(`div`, {
         className: di,
-        children: U(`#selectimage_preview_title_1`),
+        children: W(`#selectimage_preview_title_1`),
       }),
-      (0, X.jsx)(`div`, {
-        className: q(fi, `DetailPageExample`),
-        children: (0, X.jsxs)(`div`, {
+      (0, Z.jsx)(`div`, {
+        className: J(fi, `DetailPageExample`),
+        children: (0, Z.jsxs)(`div`, {
           className: pi,
           children: [
-            (0, X.jsx)(`div`, {
+            (0, Z.jsx)(`div`, {
               className: mi,
-              children: (0, X.jsx)(`img`, { src: e.imgURL }),
+              children: (0, Z.jsx)(`img`, { src: e.imgURL }),
             }),
-            (0, X.jsx)(`div`, {
+            (0, Z.jsx)(`div`, {
               className: hi,
-              children: (0, X.jsxs)(`div`, {
+              children: (0, Z.jsxs)(`div`, {
                 className: gi,
                 children: [
-                  (0, X.jsx)(`div`, {
+                  (0, Z.jsx)(`div`, {
                     className: _i,
-                    children: o || U(`#selectimage_display_event_title`),
+                    children: o || W(`#selectimage_display_event_title`),
                   }),
-                  (0, X.jsx)(`div`, {
+                  (0, Z.jsx)(`div`, {
                     className: vi,
-                    children: c || U(`#selectimage_display_event_subtitle`),
+                    children: c || W(`#selectimage_display_event_subtitle`),
                   }),
-                  (0, X.jsx)(`div`, { className: yi, children: d }),
+                  (0, Z.jsx)(`div`, { className: yi, children: d }),
                 ],
               }),
             }),
@@ -3291,18 +3291,18 @@ function Di(e) {
         }),
       }),
       l != 12 &&
-        (0, X.jsxs)(Y.Fragment, {
+        (0, Z.jsxs)(X.Fragment, {
           children: [
-            (0, X.jsx)(`div`, { className: `y-gExtn9yi8-` }),
-            (0, X.jsx)(`div`, {
+            (0, Z.jsx)(`div`, { className: `y-gExtn9yi8-` }),
+            (0, Z.jsx)(`div`, {
               className: `snS7KDov-nE-`,
-              children: U(`#selectimage_preview_title_2`),
+              children: W(`#selectimage_preview_title_2`),
             }),
-            (0, X.jsx)(`div`, {
-              className: q(`nvWdGclp6FI-`, `DetailPageExample`),
-              children: (0, X.jsx)(`div`, {
+            (0, Z.jsx)(`div`, {
+              className: J(`nvWdGclp6FI-`, `DetailPageExample`),
+              children: (0, Z.jsx)(`div`, {
                 className: `wm--jcPYtBE-`,
-                children: (0, X.jsx)(
+                children: (0, Z.jsx)(
                   j,
                   {
                     event: r,
@@ -3322,13 +3322,13 @@ function Di(e) {
   });
 }
 var Oi = (e) => {
-    let [t] = ve(e.event.appid, { include_assets: !0 });
+    let [t] = _e(e.event.appid, { include_assets: !0 });
     if (!t) return null;
     let n = t.GetName(),
       r = t.GetAssets()?.GetCommunityIconURL();
-    return (0, X.jsx)(`div`, {
+    return (0, Z.jsx)(`div`, {
       className: bi,
-      children: (0, X.jsx)(li, {
+      children: (0, Z.jsx)(li, {
         event: e.event,
         strDisplayName: n ?? ``,
         gameIconUrl: r,
@@ -3339,28 +3339,28 @@ var Oi = (e) => {
   },
   ki = (e) => {
     let t = [
-      (0, X.jsx)(`img`, { src: e.imgURL }, `img`),
-      (0, X.jsx)(`div`, { className: Lr }, `video`),
+      (0, Z.jsx)(`img`, { src: e.imgURL }, `img`),
+      (0, Z.jsx)(`div`, { className: Lr }, `video`),
     ];
     return (
       e.side === `right` && t.reverse(),
-      (0, X.jsx)(`div`, { className: xi, children: t })
+      (0, Z.jsx)(`div`, { className: xi, children: t })
     );
   },
   Ai = (e) =>
-    (0, X.jsx)(`div`, {
+    (0, Z.jsx)(`div`, {
       className: Si,
-      children: (0, X.jsx)(`img`, { style: { width: `100%` }, src: e.imgURL }),
+      children: (0, Z.jsx)(`img`, { style: { width: `100%` }, src: e.imgURL }),
     }),
   ji = (e) =>
-    (0, X.jsx)(`div`, {
+    (0, Z.jsx)(`div`, {
       className: Si,
-      children: (0, X.jsx)(`img`, { style: { width: `100%` }, src: e.imgURL }),
+      children: (0, Z.jsx)(`img`, { style: { width: `100%` }, src: e.imgURL }),
     }),
   $ = (e) =>
-    (0, X.jsx)(`div`, {
+    (0, Z.jsx)(`div`, {
       className: Si,
-      children: (0, X.jsx)(`img`, { style: { width: `100%` }, src: e.imgURL }),
+      children: (0, Z.jsx)(`img`, { style: { width: `100%` }, src: e.imgURL }),
     });
 function Mi(e, t) {
   let n = 0;
@@ -3390,183 +3390,183 @@ function Fi(e) {
       fnSetImageURL: u,
       partnerEventStore: d,
     } = e,
-    [f] = ve(i, { include_assets: !0 }),
+    [f] = _e(i, { include_assets: !0 }),
     [p, m] = n(() => [s?.GetEventType(), s?.BHasTag(`vo_marketing_message`)]),
     h = p == 36,
     g = null;
   r === 2
-    ? (g = (0, X.jsx)(`span`, {
+    ? (g = (0, Z.jsx)(`span`, {
         style: { color: `#C6512B` },
-        children: U(`#EventEditor_Required`),
+        children: W(`#EventEditor_Required`),
       }))
     : r === 1
-      ? (g = (0, X.jsx)(`span`, {
+      ? (g = (0, Z.jsx)(`span`, {
           style: { color: `#D7BC86` },
-          children: U(`#EventEditor_Suggested`),
+          children: W(`#EventEditor_Suggested`),
         }))
       : r === 3 &&
-        (g = (0, X.jsx)(`span`, {
+        (g = (0, Z.jsx)(`span`, {
           style: { color: `#D7BC86` },
-          children: U(`#EventEditor_Requested`),
+          children: W(`#EventEditor_Requested`),
         }));
   let _ = null;
   t === `capsule`
     ? (_ = h
-        ? (0, X.jsxs)(X.Fragment, {
+        ? (0, Z.jsxs)(Z.Fragment, {
             children: [
-              (0, X.jsxs)(`p`, {
+              (0, Z.jsxs)(`p`, {
                 children: [
-                  (0, X.jsx)(`strong`, {
-                    children: U(`#selectimage_tip_design_title`),
+                  (0, Z.jsx)(`strong`, {
+                    children: W(`#selectimage_tip_design_title`),
                   }),
                   `: `,
-                  U(`#selectimage_tip_capsule_creatorhome_1`),
+                  W(`#selectimage_tip_capsule_creatorhome_1`),
                 ],
               }),
-              (0, X.jsxs)(`p`, {
+              (0, Z.jsxs)(`p`, {
                 children: [
-                  (0, X.jsx)(`strong`, {
-                    children: U(`#selectimage_tip_usage_title`),
+                  (0, Z.jsx)(`strong`, {
+                    children: W(`#selectimage_tip_usage_title`),
                   }),
                   `: `,
-                  U(`#selectimage_tip_capsule_creatorhome_2`),
+                  W(`#selectimage_tip_capsule_creatorhome_2`),
                 ],
               }),
             ],
           })
-        : (0, X.jsxs)(X.Fragment, {
+        : (0, Z.jsxs)(Z.Fragment, {
             children: [
               !!m &&
-                (0, X.jsxs)(`div`, {
+                (0, Z.jsxs)(`div`, {
                   className: `GF-R3pK6u-A-`,
                   children: [
-                    (0, X.jsx)(`p`, {
-                      children: U(`#PartnerEvent_MM_ArtworkTip`),
+                    (0, Z.jsx)(`p`, {
+                      children: W(`#PartnerEvent_MM_ArtworkTip`),
                     }),
-                    (0, X.jsx)(`p`, {
-                      children: (0, X.jsx)(`a`, {
-                        href: `${J.PARTNER_BASE_URL}doc/store/assets/promos#popup_update`,
-                        children: U(`#PartnerEvent_MM_LearnMore`),
+                    (0, Z.jsx)(`p`, {
+                      children: (0, Z.jsx)(`a`, {
+                        href: `${Y.PARTNER_BASE_URL}doc/store/assets/promos#popup_update`,
+                        children: W(`#PartnerEvent_MM_LearnMore`),
                       }),
                     }),
                   ],
                 }),
-              (0, X.jsxs)(`p`, {
+              (0, Z.jsxs)(`p`, {
                 children: [
-                  (0, X.jsx)(`strong`, {
-                    children: U(`#selectimage_tip_design_title`),
+                  (0, Z.jsx)(`strong`, {
+                    children: W(`#selectimage_tip_design_title`),
                   }),
                   `: `,
-                  U(`#selectimage_tip_capsule_1`),
+                  W(`#selectimage_tip_capsule_1`),
                 ],
               }),
-              (0, X.jsxs)(`p`, {
+              (0, Z.jsxs)(`p`, {
                 children: [
-                  (0, X.jsx)(`strong`, {
-                    children: U(`#selectimage_tip_usage_title`),
+                  (0, Z.jsx)(`strong`, {
+                    children: W(`#selectimage_tip_usage_title`),
                   }),
                   `: `,
-                  U(`#selectimage_tip_capsule_2`),
+                  W(`#selectimage_tip_capsule_2`),
                 ],
               }),
             ],
           }))
     : t === `background`
-      ? (_ = (0, X.jsx)(X.Fragment, {
-          children: (0, X.jsxs)(`p`, {
+      ? (_ = (0, Z.jsx)(Z.Fragment, {
+          children: (0, Z.jsxs)(`p`, {
             children: [
-              (0, X.jsx)(`strong`, {
-                children: U(`#selectimage_tip_design_title`),
+              (0, Z.jsx)(`strong`, {
+                children: W(`#selectimage_tip_design_title`),
               }),
               `: `,
-              U(`#selectimage_tip_background_1`),
+              W(`#selectimage_tip_background_1`),
             ],
           }),
         }))
       : t === `spotlight` || t === `localized_store_app_spotlight`
-        ? (_ = (0, X.jsx)(X.Fragment, {
-            children: (0, X.jsxs)(`p`, {
+        ? (_ = (0, Z.jsx)(Z.Fragment, {
+            children: (0, Z.jsxs)(`p`, {
               children: [
-                (0, X.jsx)(`strong`, {
-                  children: U(`#selectimage_tip_usage_title`),
+                (0, Z.jsx)(`strong`, {
+                  children: W(`#selectimage_tip_usage_title`),
                 }),
                 `: `,
-                U(`#selectimage_tip_store_spotlight_1`),
+                W(`#selectimage_tip_store_spotlight_1`),
               ],
             }),
           }))
         : t === `localized_store_app_spotlight_mobile`
-          ? (_ = (0, X.jsx)(X.Fragment, {
-              children: (0, X.jsxs)(`p`, {
+          ? (_ = (0, Z.jsx)(Z.Fragment, {
+              children: (0, Z.jsxs)(`p`, {
                 children: [
-                  (0, X.jsx)(`strong`, {
-                    children: U(`#selectimage_tip_usage_title`),
+                  (0, Z.jsx)(`strong`, {
+                    children: W(`#selectimage_tip_usage_title`),
                   }),
                   `: `,
-                  U(`#selectimage_tip_store_mobile_spotlight`),
+                  W(`#selectimage_tip_store_mobile_spotlight`),
                 ],
               }),
             }))
           : t === `broadcast_left` || t === `broadcast_right`
-            ? (_ = (0, X.jsx)(X.Fragment, {
-                children: (0, X.jsx)(`p`, {
-                  children: U(`#selectimage_tip_broadcast_1`),
+            ? (_ = (0, Z.jsx)(Z.Fragment, {
+                children: (0, Z.jsx)(`p`, {
+                  children: W(`#selectimage_tip_broadcast_1`),
                 }),
               }))
             : t === `sale_header`
-              ? (_ = (0, X.jsxs)(X.Fragment, {
+              ? (_ = (0, Z.jsxs)(Z.Fragment, {
                   children: [
-                    (0, X.jsx)(`div`, {
-                      className: pt,
-                      children: U(`#selectimage_tip_required_title`),
+                    (0, Z.jsx)(`div`, {
+                      className: ft,
+                      children: W(`#selectimage_tip_required_title`),
                     }),
-                    (0, X.jsxs)(`p`, {
+                    (0, Z.jsxs)(`p`, {
                       children: [
-                        (0, X.jsx)(`b`, {
-                          children: U(`#selectimage_tip_usage_title`),
+                        (0, Z.jsx)(`b`, {
+                          children: W(`#selectimage_tip_usage_title`),
                         }),
                         `: `,
-                        U(`#selectimage_tip_sale_header_1`),
+                        W(`#selectimage_tip_sale_header_1`),
                       ],
                     }),
-                    (0, X.jsxs)(`p`, {
+                    (0, Z.jsxs)(`p`, {
                       children: [
-                        (0, X.jsx)(`b`, {
-                          children: U(`#selectimage_tip_design_title`),
+                        (0, Z.jsx)(`b`, {
+                          children: W(`#selectimage_tip_design_title`),
                         }),
                         `: `,
-                        U(`#selectimage_tip_sale_header_2`),
+                        W(`#selectimage_tip_sale_header_2`),
                       ],
                     }),
-                    (0, X.jsx)(`p`, {
-                      children: U(`#selectimage_tip_sale_header_4`),
+                    (0, Z.jsx)(`p`, {
+                      children: W(`#selectimage_tip_sale_header_4`),
                     }),
-                    (0, X.jsxs)(`p`, {
+                    (0, Z.jsxs)(`p`, {
                       children: [
-                        (0, X.jsx)(`b`, {
-                          children: U(`#selectimage_tip_template_title`),
+                        (0, Z.jsx)(`b`, {
+                          children: W(`#selectimage_tip_template_title`),
                         }),
                         `: `,
-                        (0, X.jsx)(`a`, {
+                        (0, Z.jsx)(`a`, {
                           href: `https://www.dropbox.com/scl/fo/mhf604o6bdbcfr1scq7bx/h?rlkey=9bk0ggiwuvs4o1jdnej4xsy0c&dl=0`,
-                          children: U(`#selectimage_tip_sale_header_3`),
+                          children: W(`#selectimage_tip_sale_header_3`),
                         }),
                       ],
                     }),
-                    (0, X.jsx)(`br`, {}),
+                    (0, Z.jsx)(`br`, {}),
                   ],
                 }))
               : t === `hero`
                 ? f &&
-                  (_ = (0, X.jsxs)(X.Fragment, {
+                  (_ = (0, Z.jsxs)(Z.Fragment, {
                     children: [
-                      (0, X.jsx)(`p`, {
-                        children: U(`#selectimage_tip_hero_1`),
+                      (0, Z.jsx)(`p`, {
+                        children: W(`#selectimage_tip_hero_1`),
                       }),
                       !f.GetAssets()?.GetLibraryHeroURL() &&
-                        (0, X.jsx)(`p`, {
+                        (0, Z.jsx)(`p`, {
                           className: `_9rhLFCwqjPg-`,
-                          children: U(`#EventEdtior_ArtworkType_hero_warning`),
+                          children: W(`#EventEdtior_ArtworkType_hero_warning`),
                         }),
                     ],
                   }))
@@ -3575,37 +3575,37 @@ function Fi(e) {
                     t === `sale_section_title` ||
                     t === `schedule_track_art` ||
                     t === `localized_background_art`
-                  ? (_ = (0, X.jsxs)(X.Fragment, {
+                  ? (_ = (0, Z.jsxs)(Z.Fragment, {
                       children: [
-                        (0, X.jsx)(`p`, {
-                          children: U(`#ImagePickerLoc_Desc`),
+                        (0, Z.jsx)(`p`, {
+                          children: W(`#ImagePickerLoc_Desc`),
                         }),
-                        (0, X.jsx)(`p`, {
+                        (0, Z.jsx)(`p`, {
                           children: rt(
                             `#ImagePickerLoc_Files`,
-                            (0, X.jsx)(`a`, {
+                            (0, Z.jsx)(`a`, {
                               href: Ni,
-                              target: J.IN_CLIENT ? void 0 : `_blank`,
-                              children: U(`#ImagePickerLoc_URL`),
+                              target: Y.IN_CLIENT ? void 0 : `_blank`,
+                              children: W(`#ImagePickerLoc_URL`),
                             }),
                           ),
                         }),
                       ],
                     }))
                   : t === `product_banner`
-                    ? (_ = (0, X.jsxs)(X.Fragment, {
+                    ? (_ = (0, Z.jsxs)(Z.Fragment, {
                         children: [
-                          (0, X.jsx)(`div`, {
-                            className: W,
-                            children: U(`#selectimage_tip_optional_title`),
+                          (0, Z.jsx)(`div`, {
+                            className: G,
+                            children: W(`#selectimage_tip_optional_title`),
                           }),
-                          (0, X.jsxs)(`p`, {
+                          (0, Z.jsxs)(`p`, {
                             children: [
-                              (0, X.jsx)(`b`, {
-                                children: U(`#selectimage_tip_usage_title`),
+                              (0, Z.jsx)(`b`, {
+                                children: W(`#selectimage_tip_usage_title`),
                               }),
                               `: `,
-                              U(`#selectimage_tip_sale_product_banner`),
+                              W(`#selectimage_tip_sale_product_banner`),
                             ],
                           }),
                         ],
@@ -3613,24 +3613,24 @@ function Fi(e) {
                     : t === `product_mobile_banner` ||
                         t === `product_banner_override` ||
                         t === `product_mobile_banner_override`
-                      ? (_ = (0, X.jsxs)(X.Fragment, {
+                      ? (_ = (0, Z.jsxs)(Z.Fragment, {
                           children: [
-                            (0, X.jsx)(`div`, {
-                              className: W,
-                              children: U(`#selectimage_tip_optional_title`),
+                            (0, Z.jsx)(`div`, {
+                              className: G,
+                              children: W(`#selectimage_tip_optional_title`),
                             }),
-                            (0, X.jsxs)(`p`, {
+                            (0, Z.jsxs)(`p`, {
                               children: [
-                                (0, X.jsx)(`b`, {
-                                  children: U(`#selectimage_tip_usage_title`),
+                                (0, Z.jsx)(`b`, {
+                                  children: W(`#selectimage_tip_usage_title`),
                                 }),
                                 `: `,
-                                U(`#selectimage_tip_sale_product_banner`),
+                                W(`#selectimage_tip_sale_product_banner`),
                                 t === `product_mobile_banner` &&
-                                  (0, X.jsxs)(`span`, {
+                                  (0, Z.jsxs)(`span`, {
                                     children: [
                                       `  `,
-                                      U(
+                                      W(
                                         `#selectimage_tip_sale_product_banner_mobile`,
                                       ),
                                     ],
@@ -3640,70 +3640,70 @@ function Fi(e) {
                           ],
                         }))
                       : t === `tab_bar_background`
-                        ? (_ = (0, X.jsxs)(X.Fragment, {
+                        ? (_ = (0, Z.jsxs)(Z.Fragment, {
                             children: [
-                              (0, X.jsxs)(`p`, {
+                              (0, Z.jsxs)(`p`, {
                                 children: [
-                                  (0, X.jsx)(`strong`, {
-                                    children: U(
+                                  (0, Z.jsx)(`strong`, {
+                                    children: W(
                                       `#selectimage_tip_design_title`,
                                     ),
                                   }),
                                   `:`,
-                                  U(`#Sale_Tabs_Background_Design`),
+                                  W(`#Sale_Tabs_Background_Design`),
                                 ],
                               }),
-                              (0, X.jsxs)(`p`, {
+                              (0, Z.jsxs)(`p`, {
                                 children: [
-                                  (0, X.jsx)(`strong`, {
-                                    children: U(`#selectimage_tip_usage_title`),
+                                  (0, Z.jsx)(`strong`, {
+                                    children: W(`#selectimage_tip_usage_title`),
                                   }),
                                   `:`,
-                                  U(`#Sale_Tabs_Background_Usage`),
+                                  W(`#Sale_Tabs_Background_Usage`),
                                 ],
                               }),
                             ],
                           }))
                         : t === `sale_logo`
-                          ? (_ = (0, X.jsxs)(X.Fragment, {
+                          ? (_ = (0, Z.jsxs)(Z.Fragment, {
                               children: [
-                                (0, X.jsx)(`div`, {
-                                  className: W,
-                                  children: U(
+                                (0, Z.jsx)(`div`, {
+                                  className: G,
+                                  children: W(
                                     `#selectimage_tip_optional_title`,
                                   ),
                                 }),
-                                (0, X.jsxs)(`p`, {
+                                (0, Z.jsxs)(`p`, {
                                   children: [
-                                    (0, X.jsx)(`b`, {
-                                      children: U(
+                                    (0, Z.jsx)(`b`, {
+                                      children: W(
                                         `#selectimage_tip_usage_title`,
                                       ),
                                     }),
                                     `: `,
-                                    U(`#selectimage_tip_pageLogo`),
+                                    W(`#selectimage_tip_pageLogo`),
                                   ],
                                 }),
                               ],
                             }))
                           : t === `sale_cross_promo_logo`
-                            ? (_ = (0, X.jsxs)(X.Fragment, {
+                            ? (_ = (0, Z.jsxs)(Z.Fragment, {
                                 children: [
-                                  (0, X.jsx)(`div`, {
-                                    className: W,
-                                    children: U(
+                                  (0, Z.jsx)(`div`, {
+                                    className: G,
+                                    children: W(
                                       `#selectimage_tip_optional_title`,
                                     ),
                                   }),
-                                  (0, X.jsxs)(`p`, {
+                                  (0, Z.jsxs)(`p`, {
                                     children: [
-                                      (0, X.jsx)(`b`, {
-                                        children: U(
+                                      (0, Z.jsx)(`b`, {
+                                        children: W(
                                           `#selectimage_tip_usage_title`,
                                         ),
                                       }),
                                       `: `,
-                                      U(
+                                      W(
                                         `#selectimage_tip_sale_cross_promo_logo`,
                                       ),
                                     ],
@@ -3711,23 +3711,23 @@ function Fi(e) {
                                 ],
                               }))
                             : t === `sale_secondary_background`
-                              ? (_ = (0, X.jsxs)(X.Fragment, {
+                              ? (_ = (0, Z.jsxs)(Z.Fragment, {
                                   children: [
-                                    (0, X.jsx)(`div`, {
-                                      className: W,
-                                      children: U(
+                                    (0, Z.jsx)(`div`, {
+                                      className: G,
+                                      children: W(
                                         `#selectimage_tip_optional_title`,
                                       ),
                                     }),
-                                    (0, X.jsxs)(`p`, {
+                                    (0, Z.jsxs)(`p`, {
                                       children: [
-                                        (0, X.jsx)(`b`, {
-                                          children: U(
+                                        (0, Z.jsx)(`b`, {
+                                          children: W(
                                             `#selectimage_tip_usage_title`,
                                           ),
                                         }),
                                         `: `,
-                                        U(
+                                        W(
                                           `#selectimage_tip_sale_secondary_background`,
                                         ),
                                       ],
@@ -3736,95 +3736,95 @@ function Fi(e) {
                                 }))
                               : (t === `bestofyear_banner` ||
                                   t === `bestofyear_banner_mobile`) &&
-                                (_ = (0, X.jsxs)(X.Fragment, {
+                                (_ = (0, Z.jsxs)(Z.Fragment, {
                                   children: [
-                                    (0, X.jsx)(`div`, {
-                                      className: pt,
-                                      children: U(
+                                    (0, Z.jsx)(`div`, {
+                                      className: ft,
+                                      children: W(
                                         `#selectimage_tip_required_title`,
                                       ),
                                     }),
-                                    (0, X.jsxs)(`p`, {
+                                    (0, Z.jsxs)(`p`, {
                                       children: [
-                                        (0, X.jsx)(`b`, {
-                                          children: U(
+                                        (0, Z.jsx)(`b`, {
+                                          children: W(
                                             `#selectimage_tip_usage_title`,
                                           ),
                                         }),
                                         `: `,
-                                        U(`#selectimage_tip_bestofyear`),
+                                        W(`#selectimage_tip_bestofyear`),
                                       ],
                                     }),
                                   ],
                                 }));
-  let v = ae[e.artworkType].width,
-    y = ae[e.artworkType].height;
-  return (0, X.jsxs)(`div`, {
+  let v = ie[e.artworkType].width,
+    y = ie[e.artworkType].height;
+  return (0, Z.jsxs)(`div`, {
     id: e.id,
     className: Mr,
     children: [
       !!e.title &&
-        (0, X.jsxs)(`div`, {
-          className: q(`Y63LZFKwGXE-`, a && `tU9SaxlQ-9k-`),
+        (0, Z.jsxs)(`div`, {
+          className: J(`Y63LZFKwGXE-`, a && `tU9SaxlQ-9k-`),
           onClick: a,
           children: [
             e.title,
-            (0, X.jsx)(`span`, { children: `\xA0` }),
+            (0, Z.jsx)(`span`, { children: `\xA0` }),
             g,
             a &&
-              (0, X.jsx)(ne, {
+              (0, Z.jsx)(te, {
                 bIsMinimized: !!e.bIsMinimized,
                 fnToggleMinimize: a,
               }),
           ],
         }),
       !e.bIsMinimized &&
-        (0, X.jsxs)(`div`, {
-          className: q(`XRZj1OeBHRk-`, `hvd5bQPy4pQ-`),
+        (0, Z.jsxs)(`div`, {
+          className: J(`XRZj1OeBHRk-`, `hvd5bQPy4pQ-`),
           children: [
             _,
             !!(v && y) &&
-              (0, X.jsxs)(`p`, {
+              (0, Z.jsxs)(`p`, {
                 children: [
-                  (0, X.jsx)(`b`, {
-                    children: U(`#selectimage_tip_dimensions_title`),
+                  (0, Z.jsx)(`b`, {
+                    children: W(`#selectimage_tip_dimensions_title`),
                   }),
                   `:\xA0`,
-                  rt(`#selectimage_tip1`, ge(v), ge(y)),
+                  rt(`#selectimage_tip1`, he(v), he(y)),
                 ],
               }),
             !!e.strWarning &&
-              (0, X.jsx)(`div`, {
-                children: (0, X.jsx)(`p`, {
+              (0, Z.jsx)(`div`, {
+                children: (0, Z.jsx)(`p`, {
                   className: `n7RXDTH-Wf8-`,
                   children: e.strWarning,
                 }),
               }),
             e.elEventArtworkExample,
             !!(e.elAdditionalControls || e.fnRemoveAllArtwork) &&
-              (0, X.jsxs)(`div`, {
+              (0, Z.jsxs)(`div`, {
                 className: `WWzuGfx5KX0-`,
                 children: [
                   e.elAdditionalControls,
                   !!e.fnRemoveAllArtwork &&
-                    (0, X.jsx)(je, {
+                    (0, Z.jsx)(Ae, {
                       className: `_1k0t2Q-C2OU-`,
                       onClick: (t) => {
-                        V(
-                          (0, X.jsx)(Ii, {
+                        H(
+                          (0, Z.jsx)(Ii, {
                             fnRemoveAllArtwork: e.fnRemoveAllArtwork,
                           }),
                           nt(t) ?? window,
                         );
                       },
-                      children: U(`#Sale_RemoveAll`),
+                      children: W(`#Sale_RemoveAll`),
                     }),
                 ],
               }),
           ],
         }),
       !e.bIsMinimized &&
-        (0, X.jsx)(Li, {
+        (0, Z.jsx)(Li, {
           clanSteamID: e.clanSteamID,
           title: e.title ?? ``,
           eventModel: s,
@@ -3841,9 +3841,9 @@ function Fi(e) {
 }
 function Ii(e) {
   let { fnRemoveAllArtwork: t, closeModal: n } = e;
-  return (0, X.jsx)(K, {
-    strTitle: U(`#Sale_RemoveAll`),
-    strDescription: U(`#ImageUpload_DeleteAll_Confirm`),
+  return (0, Z.jsx)(K, {
+    strTitle: W(`#Sale_RemoveAll`),
+    strDescription: W(`#ImageUpload_DeleteAll_Confirm`),
     onOK: () => {
       (t?.(), n?.());
     },
@@ -3858,14 +3858,14 @@ function Li(e) {
       fnLangHasData: i,
       fnGetImageHashAndExt: a,
       fnSetImageURL: o,
-      eventModel: s,
-      appid: c,
-      partnerEventStore: l,
+      eventModel: c,
+      appid: l,
+      partnerEventStore: u,
     } = e,
-    u = t === `localized_image_group`,
-    [f, p] = Y.useState(ie()),
-    [m, h] = Y.useState([]),
-    g = Y.useCallback(
+    d = t === `localized_image_group`,
+    [f, p] = X.useState(re()),
+    [m, h] = X.useState([]),
+    g = X.useCallback(
       (e, t, n) => {
         let r = [];
         (m.find((t) => t.clanImage.imageid == e.imageid)
@@ -3877,9 +3877,9 @@ function Li(e) {
       },
       [m],
     ),
-    _ = Y.useCallback(
+    _ = X.useCallback(
       (e, n, r) => {
-        d(() => {
+        s(() => {
           (Kr(a(t, n) ?? ``) == e.image_hash && o(t, null, n),
             o(t, e, r),
             g(e, r, !1));
@@ -3888,57 +3888,57 @@ function Li(e) {
       [a, t, o, g],
     );
   return t === `hero`
-    ? (0, X.jsx)(`div`, {
+    ? (0, Z.jsx)(`div`, {
         style: { padding: `16px` },
-        children: (0, X.jsx)(je, {
+        children: (0, Z.jsx)(Ae, {
           style: { textTransform: `uppercase`, width: `200px` },
           onClick: () =>
             window.open(
-              `${J.PARTNER_BASE_URL}admin/game/editbyappid/${c}?activetab=tab_graphicalassets`,
+              `${Y.PARTNER_BASE_URL}admin/game/editbyappid/${l}?activetab=tab_graphicalassets`,
             ),
-          children: U(`#ImageUpload_EditHeroImage`),
+          children: W(`#ImageUpload_EditHeroImage`),
         }),
       })
-    : (0, X.jsxs)(`div`, {
+    : (0, Z.jsxs)(`div`, {
         children: [
-          (0, X.jsx)(Ri, {
+          (0, Z.jsx)(Ri, {
             list: m,
             fnOnArtworkLanguageChange: _,
             realms: n,
             fnLangHasData: i,
           }),
-          (0, X.jsx)(`div`, {
-            children: (0, X.jsx)(`div`, {
-              className: q(Dr, Or),
-              children: (0, X.jsx)(Ci, {
-                eventModel: s,
+          (0, Z.jsx)(`div`, {
+            children: (0, Z.jsx)(`div`, {
+              className: J(Dr, Or),
+              children: (0, Z.jsx)(Ci, {
+                eventModel: c,
                 clanSteamID: r,
                 fnOnLanguagePreviewChange: (e) => {
                   e != f && p(e);
                 },
                 langOverride: f,
-                fnOnArtworkLangChange: u ? null : _,
+                fnOnArtworkLangChange: d ? null : _,
                 artworkType: t,
-                fnOnRemoveImage: u ? null : (e) => o(t, null, e),
+                fnOnRemoveImage: d ? null : (e) => o(t, null, e),
                 realms: n,
                 fnLangHasData: i,
                 fnGetImageHashAndExt: a,
-                partnerEventStore: l,
+                partnerEventStore: u,
               }),
             }),
           }),
         ],
       });
 }
-var Ri = class extends Y.Component {
+var Ri = class extends X.Component {
   ShowLangChangeDialog(e, t) {
     let {
       fnOnArtworkLanguageChange: n,
       realms: r,
       fnLangHasData: i,
     } = this.props;
-    V(
-      (0, X.jsx)(Gr, {
+    H(
+      (0, Z.jsx)(Gr, {
         clanImage: e,
         lang: t,
         fnOnArtworkLangChange: n,
@@ -3954,23 +3954,23 @@ var Ri = class extends Y.Component {
     return (
       t.forEach((t) => {
         let { clanImage: n, lang: r } = t,
-          i = U(`#Language_` + De(r));
+          i = W(`#Language_` + Ce(r));
         e.push(
-          (0, X.jsxs)(
+          (0, Z.jsxs)(
             `div`,
             {
-              className: Ue,
+              className: Be,
               children: [
-                (0, X.jsx)(`span`, {
-                  children: U(
+                (0, Z.jsx)(`span`, {
+                  children: W(
                     `#ImageUpload_Success_Mapping`,
                     n.file_name ?? ``,
                     i,
                   ),
                 }),
-                (0, X.jsx)(`a`, {
+                (0, Z.jsx)(`a`, {
                   onClick: () => this.ShowLangChangeDialog(n, r),
-                  children: U(`#ImageUpload_Success_Mapping_Change`),
+                  children: W(`#ImageUpload_Success_Mapping_Change`),
                 }),
               ],
             },
@@ -3983,16 +3983,16 @@ var Ri = class extends Y.Component {
   }
   render() {
     let { list: e } = this.props;
-    if (!e || e.length == 0) return (0, X.jsx)(`div`, {});
+    if (!e || e.length == 0) return (0, Z.jsx)(`div`, {});
     let t = this.GenerateImageMappings();
-    return (0, X.jsx)(`div`, { className: Wr, children: t });
+    return (0, Z.jsx)(`div`, { className: Wr, children: t });
   }
 };
-(Ce([Le], Ri.prototype, `ShowLangChangeDialog`, null), (Ri = Ce([s], Ri)));
+(xe([De], Ri.prototype, `ShowLangChangeDialog`, null), (Ri = xe([o], Ri)));
 var zi = `_0K9D8c3MMwY-`,
   Bi = `b19PwxErdL4-`,
   Vi = `YHd3rTa2Hms-`,
-  Hi = s((e) => {
+  Hi = o((e) => {
     let {
         closeModal: t,
         appid: n,
@@ -4004,106 +4004,106 @@ var zi = `_0K9D8c3MMwY-`,
         fnLangHasData: c,
         fnGetImageHash: l,
       } = e,
-      [u, d] = Y.useState(),
-      [f, p] = Y.useState(!0),
-      [h, _] = Y.useState(),
-      v = tt(() => Z.default.CancelToken.source());
-    Y.useEffect(
-      () => () => v.cancel(`LocalizedImageDialog component unmounted`),
-      [v],
+      [u, d] = X.useState(),
+      [f, p] = X.useState(!0),
+      [m, h] = X.useState(),
+      g = et(() => Yt.default.CancelToken.source());
+    X.useEffect(
+      () => () => g.cancel(`LocalizedImageDialog component unmounted`),
+      [g],
     );
-    let y = Y.useCallback(async () => {
+    let _ = X.useCallback(async () => {
         try {
-          let e = G.InitFromClanID(i.clanAccountID, J.EUNIVERSE),
-            t = await m.AsyncGetImageResolution(
+          let e = q.InitFromClanID(i.clanAccountID, Y.EUNIVERSE),
+            t = await x.AsyncGetImageResolution(
               e,
               i.image_hash,
               i.file_type,
-              v,
+              g,
               !1,
             );
-          if (v.token.reason) return;
+          if (g.token.reason) return;
           if (t.success != 1 || !t.width || !t.height) {
             (console.error(
               `LocalizedImageDialog : failed to determine the primary image resolution. ` +
                 (t.err_msg ?? ``),
             ),
-              _({ strMsg: t.err_msg }));
+              h({ strMsg: t.err_msg }));
             return;
           }
-          (_(void 0), d(t));
+          (h(void 0), d(t));
         } catch (e) {
-          let t = H(e);
+          let t = U(e);
           (console.error(`LocalizedImageDialog : ` + t.strErrorMsg, t),
-            _({ strMsg: t.strErrorMsg }));
+            h({ strMsg: t.strErrorMsg }));
         }
-      }, [v, i.clanAccountID, i.file_type, i.image_hash]),
-      b = Y.useCallback(async () => {
+      }, [g, i.clanAccountID, i.file_type, i.image_hash]),
+      v = X.useCallback(async () => {
         try {
-          (await kn.DetermineAvailableLocalizationForGroup(v),
-            v.token.reason || p(!1));
+          (await kn.DetermineAvailableLocalizationForGroup(g),
+            g.token.reason || p(!1));
         } catch (e) {
-          let t = H(e);
+          let t = U(e);
           console.error(`LocalizedImageDialog : ` + t.strErrorMsg, t);
         }
-      }, [v]),
-      x = Y.useCallback(() => y().then(b), [b, y]),
-      S = Y.useCallback(() => {
-        (_(void 0), x());
-      }, [x]);
-    Y.useEffect(() => {
-      t && (kn.SetPrimaryImageForImageGroup(i, `localized_image_group`), x());
-    }, [t, x, i]);
+      }, [g]),
+      y = X.useCallback(() => _().then(v), [v, _]),
+      S = X.useCallback(() => {
+        (h(void 0), y());
+      }, [y]);
+    X.useEffect(() => {
+      t && (kn.SetPrimaryImageForImageGroup(i, `localized_image_group`), y());
+    }, [t, y, i]);
     let C = !f && u,
       w = u ? ` - ${u.width}x${u.height}` : ``,
-      T = g(i.file_type).slice(1),
+      T = b(i.file_type).slice(1),
       E = u?.width && u?.height ? { width: u.width, height: u.height } : void 0,
-      D = m.GenerateURLFromHashAndExt(a, m.GetHashAndExt(i));
-    return (0, X.jsx)(Ee, {
+      D = x.GenerateURLFromHashAndExt(a, x.GetHashAndExt(i));
+    return (0, Z.jsx)(Te, {
       bAllowFullSize: !0,
-      title: U(`#ImagePickerLoc_Title`),
+      title: W(`#ImagePickerLoc_Title`),
       onCancel: t,
       closeModal: t,
-      children: (0, X.jsx)(Oe, {
-        children: (0, X.jsxs)(st, {
+      children: (0, Z.jsx)(Ee, {
+        children: (0, Z.jsxs)(ot, {
           children: [
-            (0, X.jsx)(`div`, {
-              className: Ue,
-              children: (0, X.jsxs)(`span`, {
-                className: Ae,
+            (0, Z.jsx)(`div`, {
+              className: Be,
+              children: (0, Z.jsxs)(`span`, {
+                className: ke,
                 children: [
-                  (0, X.jsxs)(`div`, {
+                  (0, Z.jsxs)(`div`, {
                     children: [
-                      U(`#ImagePickerLoc_Default`),
-                      (0, X.jsx)(it, {
-                        tooltip: U(`#ImagePickerLoc_Default_Hint`),
+                      W(`#ImagePickerLoc_Default`),
+                      (0, Z.jsx)(it, {
+                        tooltip: W(`#ImagePickerLoc_Default_Hint`),
                       }),
                     ],
                   }),
-                  (0, X.jsx)(`img`, { className: qr, src: D }),
-                  (0, X.jsx)(`div`, { children: i.file_name + w + ` - ` + T }),
+                  (0, Z.jsx)(`img`, { className: qr, src: D }),
+                  (0, Z.jsx)(`div`, { children: i.file_name + w + ` - ` + T }),
                 ],
               }),
             }),
-            !!h &&
-              (0, X.jsxs)(`div`, {
+            !!m &&
+              (0, Z.jsxs)(`div`, {
                 children: [
-                  (0, X.jsx)(`div`, { children: U(`#Error_Message`) }),
-                  !!h?.strMsg && (0, X.jsx)(`div`, { children: h.strMsg }),
-                  (0, X.jsx)(`div`, {
+                  (0, Z.jsx)(`div`, { children: W(`#Error_Message`) }),
+                  !!m?.strMsg && (0, Z.jsx)(`div`, { children: m.strMsg }),
+                  (0, Z.jsx)(`div`, {
                     className: `yYL-OrX9PtQ-`,
                     onClick: S,
-                    children: U(`#Button_Retry`),
+                    children: W(`#Button_Retry`),
                   }),
                 ],
               }),
             !C &&
-              !h &&
-              (0, X.jsx)(O, { position: `center`, string: U(`#Loading`) }),
+              !m &&
+              (0, Z.jsx)(O, { position: `center`, string: W(`#Loading`) }),
             C &&
-              (0, X.jsxs)(Y.Fragment, {
+              (0, Z.jsxs)(X.Fragment, {
                 children: [
-                  (0, X.jsx)(_r, {
+                  (0, Z.jsx)(_r, {
                     clanSteamID: a,
                     rgSupportArtwork: [],
                     localizedPrimaryImage: i,
@@ -4112,13 +4112,13 @@ var zi = `_0K9D8c3MMwY-`,
                     fnSetImageURL: o,
                     rgRealmList: s,
                   }),
-                  (0, X.jsx)(`div`, {
+                  (0, Z.jsx)(`div`, {
                     className: `D-rfVSNga3g-`,
-                    children: (0, X.jsx)(Fi, {
+                    children: (0, Z.jsx)(Fi, {
                       clanSteamID: a,
                       eventModel: void 0,
                       artworkType: `localized_image_group`,
-                      title: U(`#ImagePickerLoc_Title`),
+                      title: W(`#ImagePickerLoc_Title`),
                       realms: s,
                       fnLangHasData: c,
                       appid: n,
@@ -4135,7 +4135,7 @@ var zi = `_0K9D8c3MMwY-`,
     });
   }),
   Ui = 1,
-  Wi = s((e) => {
+  Wi = o((e) => {
     let {
         clanSteamID: t,
         appid: n,
@@ -4148,28 +4148,28 @@ var zi = `_0K9D8c3MMwY-`,
         fnLangHasData: l,
         fnGetImageHash: u,
       } = e,
-      [d, f] = Y.useState(``),
-      [p, m] = Y.useState(0),
-      [h, g] = Y.useState(),
-      [_, v] = Y.useState(void 0),
-      [y, b] = Y.useState(!R.BHasLoadedClanImages(t)),
-      [x, S] = Y.useState(void 0),
-      C = tt(() => Z.default.CancelToken.source());
-    Y.useEffect(
+      [d, f] = X.useState(``),
+      [p, m] = X.useState(0),
+      [h, g] = X.useState(),
+      [_, v] = X.useState(void 0),
+      [y, b] = X.useState(!z.BHasLoadedClanImages(t)),
+      [x, S] = X.useState(void 0),
+      C = et(() => Yt.default.CancelToken.source());
+    X.useEffect(
       () => () => C.cancel(`ClanImagePicker component unmounted`),
       [C],
     );
-    let w = tt(() => new Map()),
-      [T, E] = (0, Y.useState)(null),
+    let w = et(() => new Map()),
+      [T, E] = (0, X.useState)(null),
       { bClanImagesV2: D } = Vn(),
       k = t.GetAccountID(),
-      A = Y.useCallback(() => R.LoadClanImages(t, !1, C.token), [C, k]),
-      j = Y.useCallback(async () => {
+      A = X.useCallback(() => z.LoadClanImages(t, !1, C.token), [C, k]),
+      j = X.useCallback(async () => {
         if (!w.has(t.GetAccountID()))
           try {
             (await A(), C.token.reason || b(!1));
           } catch (e) {
-            let n = H(e);
+            let n = U(e);
             (console.error(
               `ClanImagePicker Failed: ` +
                 n.strErrorMsg +
@@ -4180,17 +4180,17 @@ var zi = `_0K9D8c3MMwY-`,
               C.token.reason || (b(!1), S(n.strErrorMsg)));
           }
       }, [C, t, w, A]);
-    Y.useEffect(() => {
+    X.useEffect(() => {
       y && j();
     }, [j, y]);
-    let M = Y.useCallback(() => {
+    let M = X.useCallback(() => {
       (b(!0), j());
     }, [j]);
-    Y.useEffect(() => {
+    X.useEffect(() => {
       M();
     }, [k, M]);
-    let N = R.BHasLoadedClanImages(t);
-    Y.useEffect(() => {
+    let N = z.BHasLoadedClanImages(t);
+    X.useEffect(() => {
       N || M();
     }, [N, M]);
     let P = () => {
@@ -4198,7 +4198,7 @@ var zi = `_0K9D8c3MMwY-`,
       },
       ee = async (e) => {
         if (e && e.length > 0) {
-          let n = D ? new le(t, null) : new pe(t, null);
+          let n = D ? new ce(t, null) : new fe(t, null);
           E(n);
           let r = !0,
             i = Array.from(e);
@@ -4212,9 +4212,9 @@ var zi = `_0K9D8c3MMwY-`,
                     ` file=` +
                     t.name,
                 ),
-                V(
-                  (0, X.jsx)(B, {
-                    strDescription: U(`#ImagePicker_Error`, t.name),
+                H(
+                  (0, Z.jsx)(V, {
+                    strDescription: W(`#ImagePicker_Error`, t.name),
                   }),
                   window,
                 )));
@@ -4225,32 +4225,32 @@ var zi = `_0K9D8c3MMwY-`,
       },
       F = (e) => {
         if (e && o) {
-          let n = R.GetFilteredClanImages(t, d.trim().toLowerCase()),
+          let n = z.GetFilteredClanImages(t, d.trim().toLowerCase()),
             r = n.findIndex((t, n, r) => e.imageid == t.imageid);
           r >= 0 && (g(r), v(n));
         }
       },
-      te = () => {
+      I = () => {
         (g(void 0), v(void 0));
       },
-      I = (e) => {
+      L = (e) => {
         if (h != null) {
           let t = _[h];
-          (te(),
+          (I(),
             requestAnimationFrame(() => {
               r(t, e);
             }));
         }
       },
-      L = () => {
-        I(Q.k_eInsertFullImage);
+      R = () => {
+        L(Q.k_eInsertFullImage);
       },
-      ne = () => {
-        I(Q.k_eInsertThumbnail);
+      te = () => {
+        L(Q.k_eInsertThumbnail);
       },
-      re = (e) => {
-        V(
-          (0, X.jsx)(Hi, {
+      ne = (e) => {
+        H(
+          (0, Z.jsx)(Hi, {
             primaryLocalizedImage: e,
             appid: n,
             clanSteamID: t,
@@ -4264,81 +4264,81 @@ var zi = `_0K9D8c3MMwY-`,
         );
       };
     if (x)
-      return (0, X.jsxs)(`div`, {
+      return (0, Z.jsxs)(`div`, {
         children: [
-          (0, X.jsx)(`div`, { children: U(`#Error_Message`) }),
-          (0, X.jsx)(`div`, { children: x }),
-          (0, X.jsx)(`div`, {
-            className: q(Ke),
+          (0, Z.jsx)(`div`, { children: W(`#Error_Message`) }),
+          (0, Z.jsx)(`div`, { children: x }),
+          (0, Z.jsx)(`div`, {
+            className: J(Ge),
             onClick: j,
-            children: U(`#Button_Retry`),
+            children: W(`#Button_Retry`),
           }),
         ],
       });
-    if (y) return (0, X.jsx)(O, { position: `center`, string: U(`#Loading`) });
-    let z = _;
-    return (0, X.jsxs)(`div`, {
-      className: q(zi),
+    if (y) return (0, Z.jsx)(O, { position: `center`, string: W(`#Loading`) });
+    let B = _;
+    return (0, Z.jsxs)(`div`, {
+      className: J(zi),
       children: [
-        (0, X.jsx)(vn, { fnSetImageSearch: (e) => f(e) }),
-        (0, X.jsx)(`div`, {
+        (0, Z.jsx)(vn, { fnSetImageSearch: (e) => f(e) }),
+        (0, Z.jsx)(`div`, {
           className: Bi,
-          children: (0, X.jsx)(yn, {
+          children: (0, Z.jsx)(yn, {
             clanAccountID: t.GetAccountID(),
             fileNameSearch: d,
             imageInsertCallBack: r,
             fnOnExpandImage: F,
-            InternalOpenLocalizeImageGroup: re,
+            InternalOpenLocalizeImageGroup: ne,
           }),
         }),
         p > 0 &&
-          (0, X.jsx)(
+          (0, Z.jsx)(
             Ki,
             { uploader: T, onDismiss: P },
             `clanimageuploaderview` + p,
           ),
-        !a && (0, X.jsx)(er, { onDropFiles: ee }),
+        !a && (0, Z.jsx)(er, { onDropFiles: ee }),
         h != null &&
-          (0, X.jsx)(Gt, {
-            mainSrc: z[h].url,
-            imageTitle: z[h].file_name,
-            nextSrc: h < z.length - 1 ? z[h + 1].url : void 0,
-            prevSrc: h > 0 ? z[h - 1].url : void 0,
+          (0, Z.jsx)(Wt, {
+            mainSrc: B[h].url,
+            imageTitle: B[h].file_name,
+            nextSrc: h < B.length - 1 ? B[h + 1].url : void 0,
+            prevSrc: h > 0 ? B[h - 1].url : void 0,
             onMoveNextRequest: () => g(h + 1),
             onMovePrevRequest: () => g(h - 1),
-            onCloseRequest: te,
+            onCloseRequest: I,
             toolbarButtons: [
-              (0, X.jsx)(
+              (0, Z.jsx)(
                 `button`,
                 {
                   className: void 0,
-                  onClick: L,
-                  children: U(`#ImagePicker_FullSize`),
+                  onClick: R,
+                  children: W(`#ImagePicker_FullSize`),
                 },
                 `fullsize`,
               ),
-              (0, X.jsx)(
+              (0, Z.jsx)(
                 `button`,
                 {
                   className: void 0,
-                  onClick: ne,
-                  children: U(`#ImagePicker_Thumbnail`),
+                  onClick: te,
+                  children: W(`#ImagePicker_Thumbnail`),
                 },
                 `thumbnail`,
               ),
             ],
           }),
-        (0, X.jsx)(Gi, {}),
+        (0, Z.jsx)(Gi, {}),
       ],
     });
   });
 function Gi(e) {
   let { bClanImagesV2: t, bClanImagesV2Allowed: n, setClanImagesV2: r } = Vn();
-  return (0, X.jsx)(X.Fragment, {
+  return (0, Z.jsx)(Z.Fragment, {
     children:
       n &&
       r &&
-      (0, X.jsx)(Ge, {
+      (0, Z.jsx)(He, {
         className: `_0Ja-rgK4nrE-`,
         label: `New media conversion`,
         checked: t,
@@ -4350,128 +4350,128 @@ function Ki(e) {
   let { uploader: t, onDismiss: r } = e,
     [i, a] = n(() => [t.BAllDone(), !t.BAllDone() && !t.BHasError()]),
     o = t.GetLastErrorFile();
-  return (0, X.jsxs)(`div`, {
+  return (0, Z.jsxs)(`div`, {
     className: Vi,
     children: [
       a &&
-        (0, X.jsxs)(`div`, {
+        (0, Z.jsxs)(`div`, {
           className: `zUOcF2T681w-`,
           children: [
-            (0, X.jsx)(`div`, {
+            (0, Z.jsx)(`div`, {
               className: `_8o2e76PWsg4-`,
-              children: U(
+              children: W(
                 `#ImageUpload_Desc`,
                 t.GetCompletedFiles(),
                 t.GetTotalFiles(),
               ),
             }),
-            (0, X.jsx)(`button`, {
+            (0, Z.jsx)(`button`, {
               className: `DialogButton`,
               onClick: () => {
                 (t.CancelAllUploads(), r());
               },
-              children: U(`#Button_Cancel`),
+              children: W(`#Button_Cancel`),
             }),
           ],
         }),
       t.BHasError() &&
         o &&
-        (0, X.jsxs)(`div`, {
+        (0, Z.jsxs)(`div`, {
           className: `wpM8bM9qRVU-`,
           children: [
-            (0, X.jsx)(`div`, {
+            (0, Z.jsx)(`div`, {
               className: `c62o1ZlOdck-`,
-              children: U(
+              children: W(
                 `#ImageUpload_Error`,
                 o.file.name,
                 o.status,
                 o.message,
               ),
             }),
-            (0, X.jsx)(`button`, {
+            (0, Z.jsx)(`button`, {
               className: void 0,
               onClick: r,
-              children: U(`#Button_Cancel`),
+              children: W(`#Button_Cancel`),
             }),
-            (0, X.jsx)(`button`, {
+            (0, Z.jsx)(`button`, {
               className: void 0,
               onClick: () => t.RetryAllFailedUploads(),
-              children: U(`#Button_Retry`),
+              children: W(`#Button_Retry`),
             }),
           ],
         }),
       !!i &&
-        (0, X.jsx)(`div`, {
+        (0, Z.jsx)(`div`, {
           className: `wpM8bM9qRVU-`,
-          children: (0, X.jsx)(`div`, {
+          children: (0, Z.jsx)(`div`, {
             className: `nulT7BBB8Xc-`,
-            children: U(`#ImageUpload_Success`),
+            children: W(`#ImageUpload_Success`),
           }),
         }),
     ],
   });
 }
 export {
-  Tt as $,
+  wt as $,
   Ln as A,
   Q as B,
   lr as C,
   Zn as D,
   $n as E,
   kn as F,
-  Ft as G,
+  Pt as G,
   Zt as H,
   Dn as I,
-  St as J,
-  Ot as K,
+  xt as J,
+  Dt as K,
   xn as L,
   Nn as M,
   Mn as N,
   Xn as O,
   An as P,
-  Ct as Q,
+  St as Q,
   vn as R,
   ur as S,
   er as T,
-  Jt as U,
+  qt as U,
   Xt as V,
-  qt as W,
-  At as X,
-  bt as Y,
-  Pt as Z,
+  Kt as W,
+  kt as X,
+  yt as Y,
+  Nt as Z,
   Dr as _,
   Yr as a,
-  kt as at,
+  Ot as at,
   _r as b,
   Rr as c,
-  Mt as ct,
+  jt as ct,
   zr as d,
-  Nt as dt,
-  _t as et,
+  Mt as dt,
+  gt as et,
   Vr as f,
   Fr as g,
   Ir as h,
   Fi as i,
-  yt as it,
+  vt as it,
   zn as j,
   In as k,
   Hr as l,
-  Et as lt,
+  Tt as lt,
   Br as m,
   Hi as n,
-  jt as nt,
+  At as nt,
   Kr as o,
-  gt as ot,
+  ht as ot,
   Pr as p,
-  vt as q,
+  _t as q,
   Pi as r,
-  wt as rt,
+  Ct as rt,
   Mr as s,
-  Dt as st,
+  Et as st,
   Wi as t,
-  ht as tt,
+  mt as tt,
   Ur as u,
-  xt as ut,
+  bt as ut,
   kr as v,
   nr as w,
   dr as x,

@@ -70,11 +70,11 @@ import {
 } from "./chunk~8ef2f32a67.js";
 import { l as N } from "./chunk~37ff8cec8b.js";
 import { l as P, u as ue } from "./chunk~0ef0cd2c00.js";
-import { _ as de, y as fe } from "./chunk~10c934b72c.js";
+import { b as de, v as fe } from "./chunk~10c934b72c.js";
 function pe(e) {
   return `unknown EMsg ( ` + e + ` )`;
 }
-var F = e(de()),
+var F = e(fe()),
   me = class {
     m_bRunOnce = !1;
     m_ClientConnectionCallbacks = new a();
@@ -4154,7 +4154,7 @@ async function Ve() {
 document.addEventListener(`DOMContentLoaded`, async function () {
   (d(), k(), await He(f.LANGUAGE));
   let e = !0;
-  (u.steamid && fe(u.steamid),
+  (u.steamid && de(u.steamid),
     !f.IN_CLIENT &&
       ce.STEAM_TV &&
       (r.logged_in ? M(u.steamid) : ((e = !1), Ve())),

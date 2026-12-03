@@ -1,8 +1,8 @@
 /**** (c) Valve Corporation. Use is governed by the terms of the Steam Subscriber Agreement http://store.steampowered.com/subscriber_agreement/.
  ****/
 
-import { Ot as e, Pt as t, nt as n } from "./chunk~de7f2df91c.js";
-var r = t(n(), 1),
+import { At as e, cn as t, nn as n } from "./chunk~de7f2df91c.js";
+var r = t(e(), 1),
   i = r.createContext(void 0),
   a = i.Provider,
   o = () => {
@@ -13,16 +13,16 @@ var r = t(n(), 1),
       );
     return e;
   };
-function s(t) {
-  let { useStorage: n, children: i } = t,
+function s(e) {
+  let { useStorage: t, children: i } = e,
     o,
     s;
-  if (`useActiveCMInterface` in t) s = o = t.useActiveCMInterface;
-  else if (`useActiveSteamInterface` in t) s = t.useActiveSteamInterface;
+  if (`useActiveCMInterface` in e) s = o = e.useActiveCMInterface;
+  else if (`useActiveSteamInterface` in e) s = e.useActiveSteamInterface;
   else
     return (
-      e(
-        t,
+      n(
+        e,
         `neither useActiveCMInterface nor useActiveSteamInterface were provided`,
       ),
       i
@@ -31,9 +31,9 @@ function s(t) {
     () => ({
       useActiveSteamInterface: s,
       useActiveCMInterface: o,
-      useStorage: n,
+      useStorage: t,
     }),
-    [s, o, n],
+    [s, o, t],
   );
   return r.createElement(a, { value: c }, i);
 }

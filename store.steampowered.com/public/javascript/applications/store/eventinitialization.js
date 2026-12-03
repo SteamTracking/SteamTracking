@@ -5,13 +5,13 @@ import { o as e } from "./chunk~f025431ab0.js";
 import { It as t, U as n, dt as r, ot as i } from "./chunk~01cfc309bf.js";
 import {
   Ft as a,
-  Gn as o,
-  Gt as s,
-  La as c,
-  Lt as l,
-  Pt as u,
-  Va as d,
-  ot as f,
+  Gt as o,
+  Kn as s,
+  Lt as c,
+  Pt as l,
+  Ua as u,
+  ot as d,
+  za as f,
 } from "./chunk~6b8ddcaac8.js";
 import {
   C as p,
@@ -28,44 +28,44 @@ import {
   wt as b,
   y as x,
 } from "./chunk~2185942436.js";
-import { k as S } from "./chunk~4eed35ad1f.js";
-import { bt as ie } from "./chunk~cf3721cc1c.js";
-import { o as C, s as ae } from "./chunk~f4c928a27a.js";
-import { t as oe } from "./chunk~92931c6310.js";
-import { t as w } from "./chunk~eefd71512b.js";
-import { v as T } from "./chunk~a19d1add1e.js";
-import { t as se } from "./chunk~466a63c735.js";
-import { i as ce, n as le, t as ue } from "./chunk~4180b1a25d.js";
-import { n as de, s as E } from "./chunk~5a091db425.js";
-import { c as D } from "./chunk~618fb52a90.js";
-import { t as O } from "./chunk~c55d6473b2.js";
-import { n as k } from "./chunk~fc8a9e4879.js";
+import { k as ie } from "./chunk~4eed35ad1f.js";
+import { bt as ae } from "./chunk~cf3721cc1c.js";
+import { o as S, s as oe } from "./chunk~f4c928a27a.js";
+import { t as se } from "./chunk~92931c6310.js";
+import { t as C } from "./chunk~eefd71512b.js";
+import { v as w } from "./chunk~a19d1add1e.js";
+import { t as ce } from "./chunk~466a63c735.js";
+import { i as le, n as ue, t as de } from "./chunk~4180b1a25d.js";
+import { n as fe, s as T } from "./chunk~5a091db425.js";
+import { c as E } from "./chunk~618fb52a90.js";
+import { t as D } from "./chunk~c55d6473b2.js";
+import { n as O } from "./chunk~fc8a9e4879.js";
 import {
-  Bo as A,
-  By as j,
-  El as M,
-  Pc as N,
-  Uy as P,
-  Vc as F,
-  _c as I,
-  ab as L,
-  bx as R,
-  fr as z,
+  $y as k,
+  Al as A,
+  Cx as j,
+  Gc as M,
+  Rc as N,
+  Uo as P,
+  Wy as F,
+  Zc as I,
+  ca as L,
+  cb as R,
+  go as z,
   ib as B,
-  nd as V,
-  ol as H,
-  ox as fe,
-  po as pe,
-  qc as me,
-  sS as U,
-  sa as W,
-  tb as he,
-  vx as ge,
+  lx as V,
+  od as H,
+  pr as pe,
+  sb as U,
+  uS as W,
+  ul as me,
+  xc as he,
+  xx as ge,
 } from "./main.js";
 import { a as _e } from "./chunk~7401689b78.js";
 import { t as ve } from "./chunk~383ae316bd.js";
 async function ye() {
-  let e = await d(`ajaxgetuserdeckcompatcounts`, new URLSearchParams());
+  let e = await u(`ajaxgetuserdeckcompatcounts`, new URLSearchParams());
   if (!e.counts)
     throw Error(`ajaxgetuserdeckcompatcounts answered without counts`);
   return e.counts;
@@ -95,7 +95,7 @@ var G = e(t(), 1),
   K = r();
 function q(e) {
   let { event: t } = e.context,
-    n = Number.parseInt(T(e.args)),
+    n = Number.parseInt(w(e.args)),
     r = G.useMemo(() => {
       if (t)
         return t.jsondata.sale_sections?.find(
@@ -106,11 +106,11 @@ function q(e) {
         );
     }, [t]);
   if (n && r) {
-    let t = Number.parseInt(T(e.args, `depositpackageid`)),
-      i = Number.parseInt(T(e.args, `psulesspackageid`)),
-      a = T(e.args, `out_of_stock_override`),
-      o = T(e.args, `delivery_override`),
-      s = T(e.args, `delivery_override_out_of_stock`);
+    let t = Number.parseInt(w(e.args, `depositpackageid`)),
+      i = Number.parseInt(w(e.args, `psulesspackageid`)),
+      a = w(e.args, `out_of_stock_override`),
+      o = w(e.args, `delivery_override`),
+      s = w(e.args, `delivery_override_out_of_stock`);
     return (0, K.jsx)(Te, {
       section: r,
       reservationPackageID: n,
@@ -131,40 +131,40 @@ function Te(e) {
       bIsPreview: r,
       psuLessPackageID: i,
       strOutOfStockOverride: a,
-      strDeliveryOverride: s,
+      strDeliveryOverride: o,
       bDeliveryOverrideOnlyIfOutOfStock: c,
       section: l,
       PreviewActions: u,
     } = e,
-    { data: d } = o(t),
-    { data: f } = o(i),
+    { data: d } = s(t),
+    { data: f } = s(i),
     p = (0, G.useMemo)(
       () => [
         {
           unique_id: `reservation_bbcode_` + t,
           reservation_package: t,
           deposit_package: n,
-          localized_reservation_desc: U([], 32, null),
-          localized_out_of_stock_override: U([a || null], 32, null),
-          localized_delivery_override_desc: U([s || null], 32, null),
+          localized_reservation_desc: W([], 32, null),
+          localized_out_of_stock_override: W([a || null], 32, null),
+          localized_delivery_override_desc: W([o || null], 32, null),
           override_delivery_only_out_of_stock: !!c,
           psu_less_package: i,
         },
       ],
-      [t, n, a, s, c, i],
+      [t, n, a, o, c, i],
     );
   if (!d || (i && !f))
-    return (0, K.jsx)(w, {
-      string: B(`#Loading`),
+    return (0, K.jsx)(C, {
+      string: U(`#Loading`),
       size: `small`,
       position: `center`,
     });
-  let m = !fe.logged_in || !d.account_restricted_from_purchasing,
+  let m = !V.logged_in || !d.account_restricted_from_purchasing,
     h =
       d.reservation_state == te.k_EPurchaseReservationState_Reserved
         ? d
         : void 0;
-  return (0, K.jsxs)(H, {
+  return (0, K.jsxs)(me, {
     children: [
       u &&
         (0, K.jsx)(G.Suspense, {
@@ -205,40 +205,40 @@ var Ee = `wKSQT4ZMQNA-`,
   De = `NQcSXUQ7jyY-`;
 function Oe(e) {
   let { appID: t, classOverride: n, styleOverride: r } = e,
-    [i, o] = (0, G.useState)(!1),
-    c = oe(`GameHoverFollowButton`),
-    { elDialogElement: l, fnShowLogonDialog: d } = s(),
+    [i, s] = (0, G.useState)(!1),
+    c = se(`GameHoverFollowButton`),
+    { elDialogElement: u, fnShowLogonDialog: d } = o(),
     f = a(t),
-    { mutateAsync: p } = u(t, !f, void 0);
-  return (0, K.jsxs)(F, {
+    { mutateAsync: p } = l(t, !f, void 0);
+  return (0, K.jsxs)(M, {
     className: N(Ee, n),
     onClick: async (e) => {
       (e.preventDefault(),
         e.stopPropagation(),
-        R.logged_in ? (o(!0), await p(), c.token.reason || o(!1)) : d());
+        j.logged_in ? (s(!0), await p(), c.token.reason || s(!1)) : d());
     },
     style: r,
     children: [
-      f ? (0, K.jsx)(I, {}) : (0, K.jsx)(A, {}),
+      f ? (0, K.jsx)(he, {}) : (0, K.jsx)(P, {}),
       (0, K.jsx)(`div`, {
         className: N(De, i && `ijKnSJ3VcqM-`, `FollowGameButton`),
-        children: B(f ? `#Sale_StopFollowingGame` : `#Sale_FollowGame`),
+        children: U(f ? `#Sale_StopFollowingGame` : `#Sale_FollowGame`),
       }),
-      l,
+      u,
     ],
   });
 }
-var ke = e(se());
+var ke = e(ce());
 function Ae(e) {
   let t = Number(e.args.packageid);
   return t
-    ? (0, K.jsx)(ue, { packageID: t, display_style: ce(e.args.display) })
+    ? (0, K.jsx)(de, { packageID: t, display_style: le(e.args.display) })
     : null;
 }
 function je(e) {
   let t = Number(e.args.packageid),
     n = Number(e.args.compareid);
-  return !t || !n ? null : (0, K.jsx)(le, { packageID: t, compareID: n });
+  return !t || !n ? null : (0, K.jsx)(ue, { packageID: t, compareID: n });
 }
 function Me(e) {
   let t = e.args[``]?.trim();
@@ -254,9 +254,9 @@ function Pe(e) {
     className: N(Ne, i && `Cc5dEagASNE-`),
     onMouseEnter: () => a(!0),
     onMouseLeave: () => a(!1),
-    children: (0, K.jsx)(f, {
+    children: (0, K.jsx)(d, {
       nCreatorAccountID: t,
-      classOverride: C,
+      classOverride: S,
       styleOverride: { color: n, backgroundColor: r },
       followType: `group`,
     }),
@@ -266,23 +266,23 @@ function Fe(e) {
   let { event: t } = e.context,
     n = Number(e.args.groupid) || t?.clanSteamID.GetAccountID();
   if (!n) return null;
-  let r = E(e.args.color, `black`),
-    i = E(e.args.bgcolor, `white`);
+  let r = T(e.args.color, `black`),
+    i = T(e.args.bgcolor, `white`);
   return (0, K.jsx)(Pe, { clanAccountID: n, color: r, bgcolor: i });
 }
 var Ie = `FClDTpQrpCc-`,
   Le = `MYmTqhwexFc-`;
 function Re(e) {
   let { appid: t, color: n, bgcolor: r } = e,
-    i = V(),
-    a = S(t),
-    o = me(i);
+    i = H(),
+    a = ie(t),
+    o = I(i);
   return (0, K.jsx)(`div`, {
     className: Ie,
-    children: (0, K.jsx)(c, {
+    children: (0, K.jsx)(f, {
       snr: o,
       id: a,
-      classOverride: N(ae, Le, `WishlistButton`),
+      classOverride: N(oe, Le, `WishlistButton`),
       styleOverride: { color: n, backgroundColor: r },
       bShowInGamepadUI: !0,
     }),
@@ -291,8 +291,8 @@ function Re(e) {
 function ze(e) {
   let t = Number(e.args.appid);
   if (!t) return null;
-  let n = E(e.args.color, `black`),
-    r = E(e.args.bgcolor, `white`);
+  let n = T(e.args.color, `black`),
+    r = T(e.args.bgcolor, `white`);
   return (0, K.jsx)(Re, { appid: t, color: n, bgcolor: r });
 }
 var J = null;
@@ -313,10 +313,10 @@ var Ve = `XJDpqo3kSV4-`;
 function He(e) {
   let { appid: t, color: n, bgcolor: r } = e;
   return (
-    V(),
+    H(),
     (0, K.jsx)(Oe, {
       appID: t,
-      classOverride: N(C, Ve),
+      classOverride: N(S, Ve),
       styleOverride: { color: n, backgroundColor: r },
     })
   );
@@ -324,8 +324,8 @@ function He(e) {
 function Ue(e) {
   let t = Number(e.args.appid);
   if (!t) return null;
-  let n = E(e.args.color, `black`),
-    r = E(e.args.bgcolor, `white`);
+  let n = T(e.args.color, `black`),
+    r = T(e.args.bgcolor, `white`);
   return (0, K.jsx)(He, { appid: t, color: n, bgcolor: r });
 }
 var We = `PrWjrQm2y8g-`;
@@ -350,8 +350,8 @@ function Ge(e) {
               className: `baDBPeinwws-`,
               children:
                 r > 0
-                  ? B(`#Giveaway_Closed`, W(r))
-                  : B(`#Giveaway_Closed_NoWinnerInfo`),
+                  ? U(`#Giveaway_Closed`, L(r))
+                  : U(`#Giveaway_Closed_NoWinnerInfo`),
             }),
           !i &&
             (0, K.jsxs)(G.Fragment, {
@@ -360,9 +360,9 @@ function Ge(e) {
                   ? (0, K.jsxs)(`div`, {
                       className: `Yb8JolxIPe0-`,
                       children: [
-                        (0, K.jsx)(w, { size: `small` }),
+                        (0, K.jsx)(C, { size: `small` }),
                         (0, K.jsx)(`div`, {
-                          children: B(`#Giveaway_RandomDraw`),
+                          children: U(`#Giveaway_RandomDraw`),
                         }),
                       ],
                     })
@@ -376,9 +376,9 @@ function Ge(e) {
                         (0, K.jsxs)(`div`, {
                           className: `pnbvcAjswZk-`,
                           children: [
-                            B(`#Giveaway_CountDown2`),
+                            U(`#Giveaway_CountDown2`),
                             ` `,
-                            B(`#Giveaway_KeepWatching`),
+                            U(`#Giveaway_KeepWatching`),
                           ],
                         }),
                       ],
@@ -389,11 +389,11 @@ function Ge(e) {
                     children: [
                       (0, K.jsx)(`div`, {
                         className: `_4V6epCns4jI-`,
-                        children: W(r),
+                        children: L(r),
                       }),
                       (0, K.jsx)(`div`, {
                         className: `EVJMTmpF-Vc-`,
-                        children: B(`#Giveaway_Congratulation`),
+                        children: U(`#Giveaway_Congratulation`),
                       }),
                     ],
                   }),
@@ -423,7 +423,7 @@ function Ke(e) {
     }
     return (0, K.jsx)(`span`, {
       className: `DisplayBadgeProgress`,
-      children: W(e),
+      children: L(e),
     });
   }
   return null;
@@ -444,13 +444,13 @@ function qe(e) {
     c = Math.min(n + s, r);
   return (0, K.jsx)(`span`, {
     className: `DisplayBadgeProgress`,
-    children: W(c),
+    children: L(c),
   });
 }
 function Je(e) {
   let { event: t } = e.context,
-    n = Number.parseInt(T(e.args, `eventid`));
-  return R.logged_in && n
+    n = Number.parseInt(w(e.args, `eventid`));
+  return j.logged_in && n
     ? (0, K.jsx)(Ke, { nEventBadgeID: n, eventModel: t })
     : null;
 }
@@ -458,32 +458,32 @@ function Ye(e) {
   let { nDoorIndex: t, children: n } = e,
     r = g(t),
     i = b(),
-    [a, o] = G.useState(!1),
+    [a, s] = G.useState(!1),
     [c, l] = G.useState(!1),
-    { elDialogElement: u, fnShowLogonDialog: d } = s();
+    { elDialogElement: u, fnShowLogonDialog: d } = o();
   return (0, K.jsxs)(K.Fragment, {
     children: [
-      (0, K.jsx)(z, {
+      (0, K.jsx)(pe, {
         disabled: r,
         onClick: (e) => {
           a ||
-            (R.logged_in
-              ? (o(!0),
+            (j.logged_in
+              ? (s(!0),
                 i({ iDoorIndex: t })
                   .then((e) => {
-                    (e || l(!0), o(!1));
+                    (e || l(!0), s(!1));
                   })
                   .catch(() => {
-                    (l(!0), o(!1));
+                    (l(!0), s(!1));
                   }))
               : d());
         },
         children: c
-          ? (0, K.jsx)(`div`, { children: B(`#GrantAwardError_Busy`) })
+          ? (0, K.jsx)(`div`, { children: U(`#GrantAwardError_Busy`) })
           : (0, K.jsxs)(K.Fragment, {
               children: [
-                !!a && (0, K.jsx)(w, { size: `small` }),
-                !!r && (0, K.jsx)(pe, {}),
+                !!a && (0, K.jsx)(C, { size: `small` }),
+                !!r && (0, K.jsx)(z, {}),
                 n,
               ],
             }),
@@ -493,20 +493,20 @@ function Ye(e) {
   });
 }
 function Xe(e) {
-  let t = Number.parseInt(T(e.args)) || 0;
+  let t = Number.parseInt(w(e.args)) || 0;
   return t >= 0 && t < 32
     ? (0, K.jsx)(Ye, { nDoorIndex: t, children: e.children })
     : null;
 }
 var Ze = n(re);
 function X(e) {
-  let t = Number.parseInt(T(e.args)),
+  let t = Number.parseInt(w(e.args)),
     { event: n, showErrorInfo: r } = e.context;
   if (t) {
     let i = n?.jsondata?.sale_sections?.findIndex((e) => e.unique_id == t);
     if (i >= 0) {
       let t = n.GetDayIndexFromEventStart();
-      return (0, K.jsx)(l, {
+      return (0, K.jsx)(c, {
         location: r ? 2 : 0,
         children: (0, K.jsx)(Ze, {
           event: n,
@@ -522,7 +522,7 @@ function X(e) {
     }
     if (r)
       return (0, K.jsxs)(`div`, {
-        className: ie,
+        className: ae,
         children: [`Error could not find sale section `, t],
       });
   }
@@ -558,15 +558,15 @@ function Qe() {
 }
 function $e(e) {
   let { event: t } = e.context,
-    n = Number.parseInt(T(e.args, `appid`)),
-    r = Number.parseInt(T(e.args, `itemdefid`)),
-    i = Number.parseInt(T(e.args, `maxquantity`)),
-    a = T(e.args, `calltoaction`);
+    n = Number.parseInt(w(e.args, `appid`)),
+    r = Number.parseInt(w(e.args, `itemdefid`)),
+    i = Number.parseInt(w(e.args, `maxquantity`)),
+    a = w(e.args, `calltoaction`);
   return !_(n, r, !1) || !t
-    ? (0, K.jsx)(w, {
+    ? (0, K.jsx)(C, {
         size: `small`,
         position: `center`,
-        string: B(`#Loading`),
+        string: U(`#Loading`),
       })
     : (0, K.jsx)(p, {
         language: e.language,
@@ -577,14 +577,14 @@ function $e(e) {
 }
 function et(e) {
   let t = Ce();
-  if (!t) return (0, K.jsx)(w, { size: `small` });
-  let n = Number.parseInt(T(e.args));
-  return (0, K.jsx)(`span`, { children: W(Number(we(t, n))) });
+  if (!t) return (0, K.jsx)(C, { size: `small` });
+  let n = Number.parseInt(w(e.args));
+  return (0, K.jsx)(`span`, { children: L(Number(we(t, n))) });
 }
 function tt(e) {
-  let t = m(R.accountid, `library`);
-  if (!t) return (0, K.jsx)(w, { size: `small` });
-  let n = Number.parseInt(T(e.args)),
+  let t = m(j.accountid, `library`);
+  if (!t) return (0, K.jsx)(C, { size: `small` });
+  let n = Number.parseInt(w(e.args)),
     r = t.verifiedList?.length || 0;
   switch (n) {
     case 2:
@@ -596,11 +596,11 @@ function tt(e) {
     case 0:
       r = t.unknownList?.length || 0;
   }
-  return (0, K.jsx)(`span`, { children: W(Number(r)) });
+  return (0, K.jsx)(`span`, { children: L(Number(r)) });
 }
 function nt(e) {
-  let t = Number.parseInt(T(e.args)),
-    n = `hide` in e.args && !!Number.parseInt(T(e.args, `hide`));
+  let t = Number.parseInt(w(e.args)),
+    n = `hide` in e.args && !!Number.parseInt(w(e.args, `hide`));
   return t >= 0
     ? (0, K.jsx)(rt, { nDoorIndex: t, bHide: n, children: e.children })
     : null;
@@ -616,8 +616,8 @@ function rt(e) {
 }
 function it(e) {
   return (0, K.jsx)(`span`, {
-    className: D,
-    children: L(
+    className: E,
+    children: R(
       e.children,
       (0, K.jsx)(`b`, {}),
       (0, K.jsx)(`b`, {}),
@@ -627,7 +627,7 @@ function it(e) {
   });
 }
 function at(e) {
-  let t = T(e.args);
+  let t = w(e.args);
   return t ? (0, K.jsx)(Ge, { giveawayid: t }) : (0, K.jsx)(G.Fragment, {});
 }
 var ot = void 0;
@@ -641,7 +641,7 @@ function $(e, t) {
       return (
         Q++,
         () => {
-          --Q == 0 && M();
+          --Q == 0 && A();
         }
       );
   }, [e, t]);
@@ -660,15 +660,15 @@ function lt(e) {
   return (
     $(n, t),
     G.useEffect(() => {
-      (O.Init(j(new P(ge.WEBAPI_BASE_URL))), k.Init(), r(!0));
+      (D.Init(k(new F(ge.WEBAPI_BASE_URL))), O.Init(), r(!0));
     }, []),
     G.useEffect(() => {
-      let e = he();
+      let e = B();
       e && ke.locale(e);
     }, []),
     n
       ? t
-        ? (0, K.jsx)(de, { dictionary: Qe(), children: e.children })
+        ? (0, K.jsx)(fe, { dictionary: Qe(), children: e.children })
         : e.children
       : null
   );

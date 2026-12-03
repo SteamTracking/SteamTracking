@@ -2,25 +2,28 @@
  ****/
 
 import {
-  Pt as e,
-  g as t,
-  k as n,
-  n as r,
-  nt as i,
+  A as e,
+  At as t,
+  C as n,
+  S as r,
+  W as i,
+  a,
+  cn as o,
+  k as s,
+  rt as c,
 } from "./chunk~de7f2df91c.js";
-import { O as a, S as o, i as s, x as c } from "./chunk~96e60d7578.js";
 import { t as l } from "./chunk~f4e4ed5c17.js";
-function u(e, n) {
-  return n
-    ? t.COMMUNITY_CDN_URL + `economy/emoticonlarge/` + e
-    : t.COMMUNITY_CDN_URL + `economy/emoticon/` + e;
+function u(e, t) {
+  return t
+    ? i.COMMUNITY_CDN_URL + `economy/emoticonlarge/` + e
+    : i.COMMUNITY_CDN_URL + `economy/emoticon/` + e;
 }
-i();
+t();
 var d = 50,
   f = 604800,
   p = class e {
     constructor() {
-      c(this);
+      r(this);
     }
     m_bEmoticonListRequested = !1;
     m_bInitialized = !1;
@@ -98,7 +101,7 @@ var d = 50,
     async BAwaitInitialized() {
       return (
         this.m_bInitialized ||
-          (this.UpdateEmoticonList(), await a(() => this.m_bInitialized)),
+          (this.UpdateEmoticonList(), await s(() => this.m_bInitialized)),
         this.m_bInitialized
       );
     }
@@ -255,11 +258,11 @@ var d = 50,
         (this.m_bEmoticonListRequested = !1));
     }
   };
-(r([o], p.prototype, `m_bInitialized`, void 0),
-  r([o], p.prototype, `m_rtMostRecentEmoticon`, void 0),
-  r([o], p.prototype, `m_rtLastStickerOrEffect`, void 0),
-  r([s], p.prototype, `TrackEmoticonUsage`, null));
-var m = e(l()),
+(e([n], p.prototype, `m_bInitialized`, void 0),
+  e([n], p.prototype, `m_rtMostRecentEmoticon`, void 0),
+  e([n], p.prototype, `m_rtLastStickerOrEffect`, void 0),
+  e([a], p.prototype, `TrackEmoticonUsage`, null));
+var m = o(l()),
   h = class extends p {
     constructor() {
       super();
@@ -268,12 +271,12 @@ var m = e(l()),
       return !0;
     }
     GetServerTime() {
-      return n.PAGE_TIMESTAMP + Math.floor(performance.now() / 1e3);
+      return c.PAGE_TIMESTAMP + Math.floor(performance.now() / 1e3);
     }
     async RequestEmoticonListInternal() {
       let e = [];
       try {
-        let t = await m.default.get(n.CHAT_BASE_URL + `actions/EmoticonData`, {
+        let t = await m.default.get(c.CHAT_BASE_URL + `actions/EmoticonData`, {
           withCredentials: !0,
         });
         if (t.data.emoticons)

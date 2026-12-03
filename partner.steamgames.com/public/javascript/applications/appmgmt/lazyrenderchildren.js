@@ -1,11 +1,11 @@
 /**** (c) Valve Corporation. Use is governed by the terms of the Steam Subscriber Agreement http://store.steampowered.com/subscriber_agreement/.
  ****/
 
-import { Pt as e, W as t, nt as n } from "./chunk~de7f2df91c.js";
-import { Tt as r, bt as i } from "./chunk~bd90a5fce7.js";
+import { At as e, cn as t, vt as n } from "./chunk~de7f2df91c.js";
+import { Dt as r, St as i } from "./chunk~25a6634263.js";
 import { Kn as a, Ua as o } from "./chunk~1fa4b8f2ff.js";
-var s = e(n(), 1),
-  c = t(),
+var s = t(e(), 1),
+  c = n(),
   l = class e extends s.Component {
     static GetScrollableClassname() {
       return `vt-scrollable`;
@@ -112,64 +112,72 @@ function d(e) {
       placeholderWidth: t,
       placeholderHeight: n,
       holdGamepadFocus: r = !1,
-      onRender: i,
-      style: a,
-      mode: d = `JustLoad`,
-      children: f,
-      ...p
+      releaseGamepadFocusWhenEmpty: i = !1,
+      onRender: a,
+      style: d,
+      mode: p = `JustLoad`,
+      children: m,
+      ...h
     } = e,
-    m = s.useContext(u),
-    [h, g] = s.useState(() => ({
-      bRenderChildren: !m.enabled,
+    g = s.useContext(u),
+    [_, v] = s.useState(() => ({
+      bRenderChildren: !g.enabled,
       nPrevRenderHeight: 0,
       nPrevRenderWidth: 0,
     })),
-    _ = s.useRef(null),
-    v = d === `LoadAndUnload` && m.enabled,
-    y = s.useCallback(
+    y = s.useRef(null),
+    b = p === `LoadAndUnload` && g.enabled,
+    x = s.useCallback(
       (e) => {
-        g((t) => {
-          if (t.bRenderChildren === e || (t.bRenderChildren && !v)) return t;
+        v((t) => {
+          if (t.bRenderChildren === e || (t.bRenderChildren && !b)) return t;
           let n = 0,
             r = 0;
-          if (_.current) {
-            let e = _.current.getBoundingClientRect();
+          if (y.current) {
+            let e = y.current.getBoundingClientRect();
             e && ((n = e.width), (r = e.height));
           }
           return (
-            e && i && i(),
+            e && a && a(),
             { bRenderChildren: e, nPrevRenderWidth: n, nPrevRenderHeight: r }
           );
         });
       },
-      [v, i],
+      [b, a],
     );
   s.useEffect(() => {
-    m.enabled || y(!0);
-  }, [m.enabled, y]);
-  let b = a;
-  if (!h.bRenderChildren) {
-    let e = h.nPrevRenderWidth || t,
-      r = h.nPrevRenderHeight || n;
-    (r !== void 0 || e !== void 0) && (b = { ...a, minHeight: r, minWidth: e });
+    g.enabled || x(!0);
+  }, [g.enabled, x]);
+  let S = d;
+  if (!_.bRenderChildren) {
+    let e = _.nPrevRenderWidth || t,
+      r = _.nPrevRenderHeight || n;
+    (r !== void 0 || e !== void 0) && (S = { ...d, minHeight: r, minWidth: e });
   }
-  let x = v ? `repeated` : `once`,
-    S = (0, c.jsx)(l, {
-      containerRef: _,
-      style: b,
-      ...p,
-      onVisibilityChange: y,
-      trigger: x,
-      children: h.bRenderChildren && f,
+  let C = b ? `repeated` : `once`,
+    w = (0, c.jsx)(l, {
+      containerRef: y,
+      style: S,
+      ...h,
+      onVisibilityChange: x,
+      trigger: C,
+      children: _.bRenderChildren && m,
     });
   return (
     r &&
-      (S = (0, c.jsx)(o, {
+      (w = (0, c.jsx)(o, {
         focusableIfEmpty: !0,
         style: { height: `100%` },
-        children: S,
+        fnCanTakeFocus: i && _.bRenderChildren ? f : void 0,
+        children: w,
       })),
-    S
+    w
   );
+}
+function f(e) {
+  return e.m_rgChildren.some((e) => {
+    let t = e.GetFocusable();
+    return t === `self` || (t === `children` && f(e));
+  });
 }
 export { l as n, d as t };

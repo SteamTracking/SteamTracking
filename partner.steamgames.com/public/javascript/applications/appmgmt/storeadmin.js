@@ -8,13 +8,11 @@ const __vite__mapDeps = (
       "./chunk~e97d53a9c62.js",
       "./chunk~e97d53a9c6.js",
       "./chunk~de7f2df91c.js",
-      "./chunk~bd90a5fce7.js",
+      "./chunk~25a6634263.js",
       "./chunk~b4171a8747.js",
       "./chunk~ca0c999570.js",
       "./chunk~1fa4b8f2ff.js",
       "./chunk~44f252525d.js",
-      "./chunk~96e60d7578.js",
-      "./chunk~25a6634263.js",
       "../../../css/applications/appmgmt/chunk~1fc66b8190.css",
       "./chunk~6257ebd2d4.js",
       "./chunk~8fb30ea08b.js",
@@ -57,51 +55,53 @@ const __vite__mapDeps = (
 
 import {
   A as e,
-  Ct as t,
-  Dt as n,
-  F as r,
-  G as i,
-  K as a,
-  Pt as o,
-  S as s,
-  St as c,
-  U as l,
-  W as u,
-  _t as d,
-  bt as f,
-  d as p,
-  g as m,
-  gt as h,
-  jt as g,
-  k as _,
-  n as v,
-  nt as ee,
-  o as te,
-  r as y,
-  vt as b,
-  w as x,
-  wt as S,
-  xt as C,
-  y as ne,
-  yt as w,
-  z as re,
+  At as t,
+  Gt as n,
+  Jt as r,
+  Kt as i,
+  P as a,
+  Q as o,
+  Qt as s,
+  S as c,
+  W as l,
+  Wt as u,
+  X as d,
+  Xt as f,
+  Yt as p,
+  Zt as m,
+  _t as h,
+  an as g,
+  bt as _,
+  cn as v,
+  it as y,
+  j as b,
+  lt as x,
+  pt as S,
+  q as C,
+  qt as w,
+  rt as T,
+  tn as ee,
+  vt as E,
+  yt as te,
+  z as ne,
 } from "./chunk~de7f2df91c.js";
 import {
-  A as ie,
-  I as ae,
-  Nt as oe,
-  P as T,
-  Pt as se,
-  Rt as ce,
-  Tt as le,
-  U as ue,
-  a as de,
-  c as fe,
-  ot as pe,
+  Bt as re,
+  Dt as ie,
+  Ft as ae,
+  G as oe,
+  I as D,
+  It as se,
+  M as ce,
+  R as le,
+  ct as ue,
+  f as de,
+  l as fe,
+  r as pe,
   s as me,
   t as he,
   u as ge,
-} from "./chunk~bd90a5fce7.js";
+} from "./chunk~25a6634263.js";
 import { a as _e, n as ve } from "./chunk~68b7e78d68.js";
 import {
   $ as ye,
@@ -109,16 +109,16 @@ import {
   B as xe,
   Bt as Se,
   Ct as Ce,
-  Da as E,
+  Da as O,
   Dr as we,
   Et as Te,
   Ft as Ee,
   G as De,
-  Gt as D,
+  Gt as k,
   H as Oe,
   Ht as ke,
   In as Ae,
-  Kt as O,
+  Kt as A,
   Lt as je,
   Pt as Me,
   Q as Ne,
@@ -136,11 +136,11 @@ import {
   aa as Ge,
   at as Ke,
   ca as qe,
-  da as k,
+  da as j,
   dn as Je,
   en as Ye,
   f as Xe,
-  fa as A,
+  fa as M,
   fn as Ze,
   gn as Qe,
   h as $e,
@@ -148,208 +148,206 @@ import {
   in as tt,
   it as nt,
   k as rt,
-  l as j,
+  l as N,
   ln as it,
-  mn as M,
-  nn as at,
-  nt as ot,
-  on as st,
-  qt as ct,
-  sa as lt,
-  sn as ut,
-  ut as dt,
-  vn as ft,
-  wn as pt,
-  ya as mt,
-  yn as ht,
-  za as gt,
+  mn as at,
+  nn as ot,
+  nt as st,
+  on as ct,
+  qt as lt,
+  sa as ut,
+  sn as dt,
+  ut as ft,
+  vn as pt,
+  wn as mt,
+  ya as ht,
+  yn as gt,
+  za as _t,
 } from "./chunk~1fa4b8f2ff.js";
-import { T as _t, _ as vt, p as yt, x as bt } from "./chunk~0a99e05c44.js";
+import { T as vt, _ as yt, p as bt, x as xt } from "./chunk~0a99e05c44.js";
 import {
-  Dn as xt,
-  Dt as St,
-  Et as Ct,
-  Kt as wt,
-  Mt as Tt,
-  Nt as Et,
-  On as Dt,
-  Pt as Ot,
-  Ut as kt,
-  dr as At,
-  fn as jt,
-  jt as Mt,
-  kt as Nt,
-  ln as Pt,
-  n as Ft,
-  o as It,
-  on as Lt,
-  pn as Rt,
-  pr as zt,
-  qt as Bt,
-  rr as Vt,
-  tn as Ht,
-  un as Ut,
-  wt as Wt,
+  Dn as St,
+  Dt as Ct,
+  Et as wt,
+  Kt as Tt,
+  Mt as Et,
+  Nt as Dt,
+  On as Ot,
+  Pt as kt,
+  Ut as At,
+  dr as jt,
+  fn as Mt,
+  jt as Nt,
+  kt as Pt,
+  ln as Ft,
+  n as It,
+  o as Lt,
+  on as Rt,
+  pn as zt,
+  pr as Bt,
+  qt as Vt,
+  rr as Ht,
+  tn as Ut,
+  un as Wt,
+  wt as Gt,
 } from "./chunk~6b8ddcaac8.js";
-import { r as Gt } from "./chunk~9a06851bec.js";
-import { a as Kt, r as N } from "./chunk~44f252525d.js";
-import { i as qt } from "./chunk~8fb30ea08b.js";
-import { t as Jt } from "./chunk~ede3e357a2.js";
-import { t as Yt } from "./chunk~9aa05d2c7d.js";
-import { t as Xt } from "./chunk~6257ebd2d4.js";
+import { r as Kt } from "./chunk~9a06851bec.js";
+import { a as qt, r as P } from "./chunk~44f252525d.js";
+import { i as Jt } from "./chunk~8fb30ea08b.js";
+import { t as Yt } from "./chunk~ede3e357a2.js";
+import { t as Xt } from "./chunk~9aa05d2c7d.js";
+import { t as Zt } from "./chunk~6257ebd2d4.js";
 import {
-  a as Zt,
-  c as Qt,
-  f as $t,
-  l as en,
-  m as tn,
-  n as nn,
-  o as rn,
-  p as an,
-  s as on,
-  v as sn,
+  a as Qt,
+  c as $t,
+  f as en,
+  l as tn,
+  m as nn,
+  n as rn,
+  o as an,
+  p as on,
+  s as sn,
+  v as cn,
 } from "./chunk~03224452d3.js";
-import { t as cn } from "./chunk~4406a7b793.js";
-import { R as ln } from "./chunk~a825a84845.js";
+import { t as ln } from "./chunk~4406a7b793.js";
+import { R as un } from "./chunk~a825a84845.js";
 import {
-  c as un,
-  d as dn,
-  l as fn,
-  o as pn,
-  s as mn,
-  u as hn,
+  c as dn,
+  d as fn,
+  l as pn,
+  o as mn,
+  s as hn,
+  u as gn,
 } from "./chunk~7b4b9eb713.js";
-import { n as gn, r as _n } from "./chunk~b390ee0f78.js";
-import { n as vn } from "./chunk~fa5480ab25.js";
-import { x as yn } from "./chunk~96e60d7578.js";
-import { t as bn } from "./chunk~25a6634263.js";
-import { t as xn } from "./chunk~e29b7ee76a.js";
+import { n as _n, r as vn } from "./chunk~b390ee0f78.js";
+import { n as yn } from "./chunk~fa5480ab25.js";
+import { t as bn } from "./chunk~e29b7ee76a.js";
 import {
-  d as Sn,
-  m as Cn,
-  n as wn,
-  p as Tn,
-  r as En,
-  t as Dn,
+  d as xn,
+  m as Sn,
+  n as Cn,
+  p as wn,
+  r as Tn,
+  t as En,
 } from "./chunk~cbbb6ae37c.js";
-import { n as P, t as F } from "./chunk~971d501580.js";
-import { a as On, n as kn, o as An } from "./chunk~5f339e9a5f.js";
-import { r as jn } from "./chunk~a292304e38.js";
-import { r as Mn, t as Nn } from "./chunk~baca8b8889.js";
-import { n as I } from "./chunk~a58194c5d9.js";
-import { n as Pn, o as Fn, r as In, s as Ln } from "./chunk~c12081e677.js";
-import { t as Rn } from "./chunk~e53a8c8667.js";
-import { s as zn, t as Bn } from "./chunk~0aa5028ef4.js";
-import { t as Vn } from "./chunk~93195fc4a9.js";
+import { n as F, t as I } from "./chunk~971d501580.js";
+import { a as Dn, n as On, o as kn } from "./chunk~5f339e9a5f.js";
+import { r as An } from "./chunk~a292304e38.js";
+import { r as jn, t as Mn } from "./chunk~baca8b8889.js";
+import { n as L } from "./chunk~a58194c5d9.js";
+import { n as Nn, o as Pn, r as Fn, s as In } from "./chunk~c12081e677.js";
+import { t as Ln } from "./chunk~e53a8c8667.js";
+import { s as Rn, t as zn } from "./chunk~0aa5028ef4.js";
+import { t as Bn } from "./chunk~93195fc4a9.js";
 import {
-  $ as Hn,
-  Q as Un,
-  et as Wn,
-  nt as Gn,
-  tt as Kn,
+  $ as Vn,
+  Q as Hn,
+  et as Un,
+  nt as Wn,
+  tt as Gn,
 } from "./chunk~360b8fa68b.js";
-import { r as qn, t as Jn } from "./chunk~8681f5c764.js";
-import { l as Yn } from "./chunk~2201b8cb3d.js";
-import { t as Xn } from "./chunk~f4e4ed5c17.js";
-import { t as L } from "./chunk~c55709d290.js";
-import { r as Zn } from "./chunk~af36c62e9f.js";
-import { t as Qn } from "./chunk~eefd71512b.js";
+import { r as R, t as Kn } from "./chunk~8681f5c764.js";
+import { l as qn } from "./chunk~2201b8cb3d.js";
+import { t as Jn } from "./chunk~f4e4ed5c17.js";
+import { t as z } from "./chunk~c55709d290.js";
+import { r as Yn } from "./chunk~af36c62e9f.js";
+import { t as Xn } from "./chunk~eefd71512b.js";
 import {
-  a as $n,
-  d as er,
-  f as tr,
-  i as nr,
-  l as rr,
-  o as ir,
-  u as ar,
+  a as Zn,
+  d as Qn,
+  f as $n,
+  i as er,
+  l as tr,
+  o as nr,
+  u as rr,
 } from "./chunk~38a44beba7.js";
-import { c as or, s as sr } from "./chunk~8ceeb46076.js";
+import { c as ir, s as ar } from "./chunk~8ceeb46076.js";
 import "./chunk~a6b9ae1345.js";
-import { l as cr, u as lr } from "./chunk~2f8c67b4de.js";
-import { r as ur, t as dr } from "./chunk~0111fcd096.js";
-import { n as fr, t as pr } from "./chunk~802e967112.js";
-import { i as mr, l as hr } from "./chunk~739842ca30.js";
-import { t as gr } from "./chunk~4d16ce5d1a.js";
-import { n as _r, t as vr } from "./chunk~95ecbf576c.js";
-import { t as yr } from "./chunk~3ee5188744.js";
-import { a as br, i as xr, n as Sr, t as Cr } from "./chunk~a7c5e71e12.js";
+import { l as or, u as sr } from "./chunk~2f8c67b4de.js";
+import { r as cr, t as lr } from "./chunk~0111fcd096.js";
+import { n as ur, t as dr } from "./chunk~802e967112.js";
+import { i as fr, l as pr } from "./chunk~739842ca30.js";
+import { t as mr } from "./chunk~4d16ce5d1a.js";
+import { n as hr, t as gr } from "./chunk~95ecbf576c.js";
+import { t as _r } from "./chunk~3ee5188744.js";
+import { a as vr, i as yr, n as br, t as xr } from "./chunk~a7c5e71e12.js";
+import { n as Sr } from "./chunk~d902bc74d6.js";
 import "./chunk~55bac8fc8b.js";
-import { n as wr } from "./chunk~d902bc74d6.js";
-import { t as Tr } from "./chunk~234d4d786c.js";
-import { t as Er } from "./chunk~58c6c52d52.js";
-import { G as Dr, W as Or, r as kr } from "./chunk~6110f63e8e.js";
+import { t as Cr } from "./chunk~234d4d786c.js";
+import { t as wr } from "./chunk~58c6c52d52.js";
+import { G as Tr, W as Er, r as Dr } from "./chunk~6110f63e8e.js";
 import {
-  a as R,
-  c as Ar,
-  i as jr,
-  l as Mr,
-  n as Nr,
-  o as Pr,
-  r as Fr,
-  s as Ir,
-  t as Lr,
+  a as B,
+  c as Or,
+  i as kr,
+  l as Ar,
+  n as jr,
+  o as Mr,
+  r as Nr,
+  s as Pr,
+  t as Fr,
 } from "./chunk~eae65d56a7.js";
-import { t as Rr } from "./chunk~9b35b2d482.js";
-import { t as zr } from "./chunk~b3f4ae92bc.js";
-import { n as Br, t as Vr } from "./chunk~437071091c.js";
-import { r as Hr, t as Ur } from "./chunk~91ae5e1167.js";
-import { t as Wr } from "./chunk~fb7b5d9c48.js";
-import { t as Gr } from "./chunk~ea4856d3e2.js";
-import { a as Kr, r as qr } from "./chunk~8255136f90.js";
-import { r as Jr } from "./chunk~ec644f97c6.js";
-import { t as Yr } from "./chunk~10ec219681.js";
-import { a as Xr } from "./chunk~4f3a47e991.js";
+import { t as Ir } from "./chunk~9b35b2d482.js";
+import { t as Lr } from "./chunk~b3f4ae92bc.js";
+import { n as Rr, t as zr } from "./chunk~437071091c.js";
+import { r as Br, t as Vr } from "./chunk~91ae5e1167.js";
+import { t as Hr } from "./chunk~fb7b5d9c48.js";
+import { t as Ur } from "./chunk~ea4856d3e2.js";
+import { a as Wr, r as Gr } from "./chunk~8255136f90.js";
+import { r as Kr } from "./chunk~ec644f97c6.js";
+import { t as qr } from "./chunk~10ec219681.js";
+import { a as Jr } from "./chunk~4f3a47e991.js";
 import {
-  _ as Zr,
-  a as Qr,
-  c as $r,
-  d as ei,
-  f as ti,
-  g as ni,
-  h as ri,
-  i as ii,
-  l as ai,
-  m as oi,
-  n as si,
-  o as ci,
-  p as li,
-  r as ui,
-  s as di,
-  t as fi,
-  u as pi,
+  _ as Yr,
+  a as Xr,
+  c as Zr,
+  d as Qr,
+  f as $r,
+  g as ei,
+  h as ti,
+  i as ni,
+  l as ri,
+  m as ii,
+  n as ai,
+  o as oi,
+  p as si,
+  r as ci,
+  s as li,
+  t as ui,
+  u as di,
 } from "./chunk~e97d53a9c6.js";
-var mi = g({
-    Handle: () => bi,
-    Root: () => hi,
-    "Size-1": () => gi,
-    "Size-2": () => _i,
-    "Size-3": () => vi,
-    Track: () => yi,
-    default: () => xi,
+var fi = g({
+    Handle: () => vi,
+    Root: () => pi,
+    "Size-1": () => mi,
+    "Size-2": () => hi,
+    "Size-3": () => gi,
+    Track: () => _i,
+    default: () => yi,
   }),
-  hi = `d-BLqkeCLbk-`,
-  gi = `_7hcdKp0UbyA-`,
-  _i = `MAUEgPZQNE8-`,
-  vi = `brbpWizcZX0-`,
-  yi = `Ehgs1xAPJUY-`,
-  bi = `BiPJnzSoYb4-`,
-  xi = {
-    Root: hi,
+  pi = `d-BLqkeCLbk-`,
+  mi = `_7hcdKp0UbyA-`,
+  hi = `MAUEgPZQNE8-`,
+  gi = `brbpWizcZX0-`,
+  _i = `Ehgs1xAPJUY-`,
+  vi = `BiPJnzSoYb4-`,
+  yi = {
+    Root: pi,
     "Size-1": `_7hcdKp0UbyA-`,
     "Size-2": `MAUEgPZQNE8-`,
     "Size-3": `brbpWizcZX0-`,
-    Track: yi,
-    Handle: bi,
+    Track: _i,
+    Handle: vi,
   },
-  z = o(ee(), 1),
-  B = u();
-function Si(e) {
-  return (0, B.jsxs)(Ei.Root, {
+  V = v(t(), 1),
+  H = E();
+function bi(e) {
+  return (0, H.jsxs)(wi.Root, {
     ...e,
-    children: [(0, B.jsx)(Ei.Track, {}), (0, B.jsx)(Ei.Handle, {})],
+    children: [(0, H.jsx)(wi.Track, {}), (0, H.jsx)(wi.Handle, {})],
   });
 }
-function Ci(e) {
+function xi(e) {
   let {
       value: t,
       onChange: n,
@@ -359,8 +357,8 @@ function Ci(e) {
       children: o,
       ...s
     } = e,
-    c = jn(r);
-  return (0, B.jsx)(P, {
+    c = An(r);
+  return (0, H.jsx)(F, {
     ref: a,
     role: `switch`,
     "aria-checked": !!t,
@@ -371,67 +369,67 @@ function Ci(e) {
     },
     tabIndex: 0,
     "data-accent-color": i,
-    ...An({ ...s, size: c, className: hi }, Di),
+    ...kn({ ...s, size: c, className: pi }, Ti),
     children: o,
   });
 }
-function wi(e) {
-  return (0, B.jsx)(`div`, { className: yi, ...e });
+function Si(e) {
+  return (0, H.jsx)(`div`, { className: _i, ...e });
 }
-function Ti(e) {
-  return (0, B.jsx)(`div`, { className: bi, ...e });
+function Ci(e) {
+  return (0, H.jsx)(`div`, { className: vi, ...e });
 }
-var Ei = Object.assign(Si, { Root: Ci, Track: wi, Handle: Ti }),
-  Di = [
-    ...kn,
-    { prop: `size`, className: (e) => mi[`Size-${e}`], responsive: !0 },
+var wi = Object.assign(bi, { Root: xi, Track: Si, Handle: Ci }),
+  Ti = [
+    ...On,
+    { prop: `size`, className: (e) => fi[`Size-${e}`], responsive: !0 },
   ],
-  Oi = g({
-    Separator: () => ki,
-    "Size-1": () => Ai,
-    "Size-2": () => ji,
-    "Size-3": () => Mi,
-    "Size-4": () => Ni,
-    default: () => Pi,
+  Ei = g({
+    Separator: () => Di,
+    "Size-1": () => Oi,
+    "Size-2": () => ki,
+    "Size-3": () => Ai,
+    "Size-4": () => ji,
+    default: () => Mi,
   }),
-  ki = `vNNhEahPBA0-`,
-  Ai = `cG3Bl0aMLsI-`,
-  ji = `sTGfTmWlAtM-`,
-  Mi = `SaUen44WwpY-`,
-  Ni = `KZc7C2EnUyw-`,
-  Pi = {
-    Separator: ki,
+  Di = `vNNhEahPBA0-`,
+  Oi = `cG3Bl0aMLsI-`,
+  ki = `sTGfTmWlAtM-`,
+  Ai = `SaUen44WwpY-`,
+  ji = `KZc7C2EnUyw-`,
+  Mi = {
+    Separator: Di,
     "Size-1": `cG3Bl0aMLsI-`,
     "Size-2": `sTGfTmWlAtM-`,
     "Size-3": `SaUen44WwpY-`,
     "Size-4": `KZc7C2EnUyw-`,
   };
-function Fi(e) {
+function Ni(e) {
   let { orientation: t = `horizontal`, size: n = `1`, ...r } = e;
-  return (0, B.jsx)(`div`, {
+  return (0, H.jsx)(`div`, {
     role: `separator`,
     "aria-orientation": t,
-    ...An({ ...r, size: n, className: ki }, Ii),
+    ...kn({ ...r, size: n, className: Di }, Pi),
   });
 }
-var Ii = [
-  ...kn,
-  { prop: `size`, className: (e) => Oi[`Size-${e}`], responsive: !0 },
-  { prop: `color`, cssProperty: (e) => [`--separator-color`, On(e)] },
+var Pi = [
+  ...On,
+  { prop: `size`, className: (e) => Ei[`Size-${e}`], responsive: !0 },
+  { prop: `color`, cssProperty: (e) => [`--separator-color`, Dn(e)] },
 ];
-function Li() {
+function Fi() {
   return { width: 231, height: 87 };
 }
-var Ri = `_4cqzz9ahZPc-`,
-  zi = `_1i4D-abW7us-`,
-  Bi = `InaZA4MxyUE-`,
-  Vi = `jPVI0mk1nqU-`,
-  Hi = `Ypr-OC7lYjM-`,
-  Ui = `RW-yCN2mjag-`,
-  Wi = `-GGXIbckfGw-`,
-  Gi = `GKABXApBGKQ-`,
-  Ki = `capsule_index_`;
-function qi(e) {
+var Ii = `_4cqzz9ahZPc-`,
+  Li = `_1i4D-abW7us-`,
+  Ri = `InaZA4MxyUE-`,
+  zi = `jPVI0mk1nqU-`,
+  Bi = `Ypr-OC7lYjM-`,
+  Vi = `RW-yCN2mjag-`,
+  Hi = `-GGXIbckfGw-`,
+  Ui = `GKABXApBGKQ-`,
+  Wi = `capsule_index_`;
+function Gi(e) {
   let {
       capsule: t,
       bShowParentApp: n,
@@ -443,58 +441,58 @@ function qi(e) {
       bPreferDemoStorePage: c,
       bShowEarlyAccessBanner: l,
     } = e,
-    u = p(),
-    [d, f] = z.useState(!1),
-    [m, h] = z.useState(!1),
-    [g, _] = z.useState(!1),
-    v = z.useRef(!1);
-  z.useEffect(() => {
-    if (m && !v.current) {
+    u = ne(),
+    [d, f] = V.useState(!1),
+    [p, m] = V.useState(!1),
+    [h, g] = V.useState(!1),
+    _ = V.useRef(!1);
+  V.useEffect(() => {
+    if (p && !_.current) {
       let e = window.setTimeout(() => {
-        ((v.current = !0), _(!0));
+        ((_.current = !0), g(!0));
       }, 500);
       return () => window.clearTimeout(e);
     }
-    return (_(m || d), () => {});
-  }, [m, d]);
-  let { data: ee } = zt(),
-    te = !!ee?.preferences?.disable_microtrailers,
-    b = Sn(t),
-    { data: x } = vt(b),
-    S = _n(n ? x?.related_items?.parent_appid : void 0),
-    { data: C } = vt(S),
-    ne = wn(b);
-  if (!x || !b) return null;
-  let w = !!C && !!S,
-    re = (0, B.jsx)(Yi, {
+    return (g(p || d), () => {});
+  }, [p, d]);
+  let { data: v } = Bt(),
+    y = !!v?.preferences?.disable_microtrailers,
+    x = xn(t),
+    { data: S } = yt(x),
+    C = vn(n ? S?.related_items?.parent_appid : void 0),
+    { data: w } = yt(C),
+    T = Cn(x);
+  if (!S || !x) return null;
+  let ee = !!w && !!C,
+    E = (0, H.jsx)(qi, {
       ...e,
       strExtraParams: e.strExtraParams,
-      id: b,
-      bIsHovered: g && !te,
-      bHasParentAppToDisplay: w,
+      id: x,
+      bIsHovered: h && !y,
+      bHasParentAppToDisplay: ee,
       onlyOneDiscountPct: s,
       bShowEarlyAccessBanner: l,
       bUsePanel: !o && !u,
     });
-  return (0, B.jsxs)(Ie, {
-    className: y({ [xt]: !0, [Ki + i]: i == 0 }),
-    navEntryPreferPosition: ue.PREFERRED_CHILD,
+  return (0, H.jsxs)(Ie, {
+    className: b({ [St]: !0, [Wi + i]: i == 0 }),
+    navEntryPreferPosition: oe.PREFERRED_CHILD,
     navKey: a,
-    onFocusWithin: h,
-    ...ne,
+    onFocusWithin: m,
+    ...T,
     children: [
-      (0, B.jsxs)(Ot, {
-        appid: x.appid,
+      (0, H.jsxs)(kt, {
+        appid: S.appid,
         children: [
           o
-            ? (0, B.jsx)(`div`, {
+            ? (0, H.jsx)(`div`, {
                 onMouseEnter: () => f(!0),
                 onMouseLeave: () => f(!1),
-                children: re,
+                children: E,
               })
-            : (0, B.jsx)(Et, {
-                className: Lt,
-                id: b,
+            : (0, H.jsx)(Dt, {
+                className: Rt,
+                id: x,
                 elElementToAppend: e.elElementToAppendToHover,
                 bShowDemoButton: e.bShowDemoButton,
                 bPreferDemoStorePage: e.bPreferDemoStorePage,
@@ -507,23 +505,23 @@ function qi(e) {
                 nWidthMultiplier: e.nWidthMultiplier,
                 bShowIgnoreButton: e.bShowIgnoreButton,
                 bShowDescription: e.bShowDescriptionInHover,
-                children: re,
+                children: E,
               }),
-          !!r && (0, B.jsx)(B.Fragment, { children: r }),
+          !!r && (0, H.jsx)(H.Fragment, { children: r }),
         ],
       }),
-      w &&
-        (0, B.jsx)(Ji, {
+      ee &&
+        (0, H.jsx)(Ki, {
           strExtraParams: e.strExtraParams,
-          parentID: S,
-          parentStoreItemDefaultInfo: C,
-          childAppType: x.type,
+          parentID: C,
+          parentStoreItemDefaultInfo: w,
+          childAppType: S.type,
           bPreferDemoStorePage: !!c,
         }),
     ],
   });
 }
-function Ji(e) {
+function Ki(e) {
   let {
       strExtraParams: t,
       parentID: n,
@@ -531,35 +529,35 @@ function Ji(e) {
       childAppType: i,
       bPreferDemoStorePage: a,
     } = e,
-    o = Gt(),
-    s = p(),
-    { data: c } = yt(n),
-    l = wn(n);
+    o = Kt(),
+    s = ne(),
+    { data: c } = bt(n),
+    l = Cn(n);
   return c
-    ? (0, B.jsx)(me, {
-        className: Ut,
-        ...Dn(r, o, s, a, t),
+    ? (0, H.jsx)(fe, {
+        className: Wt,
+        ...En(r, o, s, a, t),
         ...l,
-        children: (0, B.jsxs)(Ot, {
+        children: (0, H.jsxs)(kt, {
           appid: r.appid,
           children: [
-            (0, B.jsx)(`div`, {
-              className: Dt,
-              children: k(
+            (0, H.jsx)(`div`, {
+              className: Ot,
+              children: j(
                 i == 11
                   ? `#SalePage_ParentApp_SoundTrack`
                   : `#SalePage_ParentApp_DLC`,
               ),
             }),
-            (0, B.jsx)(gr, {
+            (0, H.jsx)(mr, {
               id: n,
               strExtraParams: t,
-              children: (0, B.jsx)(`img`, {
+              children: (0, H.jsx)(`img`, {
                 loading: `lazy`,
-                className: Ri,
+                className: Ii,
                 alt: r.name || ``,
-                src: Vt(c, `small_capsule`),
-                ...Li(),
+                src: Ht(c, `small_capsule`),
+                ...Fi(),
               }),
             }),
           ],
@@ -567,7 +565,7 @@ function Ji(e) {
       })
     : null;
 }
-function Yi(e) {
+function qi(e) {
   let {
       id: t,
       bHideStatusBanners: n,
@@ -582,78 +580,78 @@ function Yi(e) {
       bShowEarlyAccessBanner: d,
       bPreferAssetWithoutOverride: f,
     } = e,
-    m = Gt(),
-    h = Ct(),
-    g = p(),
-    _ = gn(t),
-    { data: v } = vt(t);
-  if (!v) return null;
-  let ee = r ? void 0 : Ae(or(`${St(v, u)}${i ? `?${i}` : ``}`, m, h)),
-    te = r ? Ie : de,
-    b = c && g,
-    x = b && o == `library`,
-    S = !!l;
-  return (0, B.jsxs)(B.Fragment, {
+    p = Kt(),
+    m = wt(),
+    h = ne(),
+    g = _n(t),
+    { data: _ } = yt(t);
+  if (!_) return null;
+  let v = r ? void 0 : Ae(ir(`${Ct(_, u)}${i ? `?${i}` : ``}`, p, m)),
+    y = r ? Ie : me,
+    x = c && h,
+    S = x && o == `library`,
+    C = !!l;
+  return (0, H.jsxs)(H.Fragment, {
     children: [
-      (0, B.jsxs)(`div`, {
-        className: y({ [zi]: S }),
+      (0, H.jsxs)(`div`, {
+        className: b({ [Li]: C }),
         children: [
-          (0, B.jsxs)(te, {
-            href: ee,
+          (0, H.jsxs)(y, {
+            href: v,
             style: {
               display: `block`,
               cursor: `pointer`,
-              position: g ? `relative` : void 0,
+              position: h ? `relative` : void 0,
             },
-            className: y({ [Bi]: S }),
+            className: b({ [Ri]: C }),
             preferredFocus: s,
             focusable: !0,
             children: [
-              (0, B.jsx)(En, {
-                appids: _,
+              (0, H.jsx)(Tn, {
+                appids: g,
                 hide_status_banners: n,
                 show_early_access: d,
               }),
               o != `none` &&
-                (0, B.jsx)(Cn, {
+                (0, H.jsx)(Sn, {
                   imageType: o,
                   id: t,
                   bPreferAssetWithoutOverride: f,
                 }),
-              (0, B.jsx)(Tn, { id: t }),
-              (0, B.jsx)(`div`, {
-                className: y({ [Wi]: b, [Gi]: x }),
-                children: (0, B.jsx)(wt, {
+              (0, H.jsx)(wn, { id: t }),
+              (0, H.jsx)(`div`, {
+                className: b({ [Hi]: x, [Ui]: S }),
+                children: (0, H.jsx)(Tt, {
                   id: t,
                   active: c,
                   bIsHoverMode: !0,
-                  eGrowOnActivate: x
-                    ? Bt.k_ETrailerGrowAmount_Implicit
+                  eGrowOnActivate: S
+                    ? Vt.k_ETrailerGrowAmount_Implicit
                     : void 0,
                 }),
               }),
             ],
           }),
-          S && (0, B.jsx)(Xi, { id: t, strDoubleCapsuleMessage: l, index: a }),
+          C && (0, H.jsx)(Ji, { id: t, strDoubleCapsuleMessage: l, index: a }),
         ],
       }),
-      (0, B.jsx)(Zi, { ...e }),
+      (0, H.jsx)(Yi, { ...e }),
     ],
   });
 }
-function Xi(e) {
+function Ji(e) {
   let { id: t, strDoubleCapsuleMessage: n, index: r } = e,
-    { data: i } = bt(t),
-    { data: a } = _t(t);
-  return (0, B.jsxs)(`div`, {
-    className: y(Vi, `TwoWidthSideInfo`),
+    { data: i } = xt(t),
+    { data: a } = vt(t);
+  return (0, H.jsxs)(`div`, {
+    className: b(zi, `TwoWidthSideInfo`),
     children: [
-      (0, B.jsx)(`div`, { className: Hi, children: n }),
-      (0, B.jsx)(`div`, {
-        className: Ui,
-        children: (0, B.jsx)(`span`, { children: i ? kt(i) : `` }),
+      (0, H.jsx)(`div`, { className: Bi, children: n }),
+      (0, H.jsx)(`div`, {
+        className: Vi,
+        children: (0, H.jsx)(`span`, { children: i ? At(i) : `` }),
       }),
-      (0, B.jsx)(Ft, {
+      (0, H.jsx)(It, {
         bHideTitle: !0,
         rgTagIDs: a?.map((e) => e.tagid) || [],
         instanceNum: r,
@@ -661,7 +659,7 @@ function Xi(e) {
     ],
   });
 }
-function Zi(e) {
+function Yi(e) {
   let {
       id: t,
       bHidePriceIfOwned: n,
@@ -675,13 +673,13 @@ function Zi(e) {
       onlyOneDiscountPct: u,
       strDoubleCapsuleMessage: d,
     } = e,
-    { data: f } = vt(t),
-    { bIsOwned: p } = At(t);
+    { data: f } = yt(t),
+    { bIsOwned: p } = jt(t);
   return i && f && f.item_type == 0 && f.appid
-    ? (0, B.jsx)(Nt, { appid: f.appid, bIsMuted: l })
+    ? (0, H.jsx)(Pt, { appid: f.appid, bIsMuted: l })
     : a
       ? null
-      : (0, B.jsx)(ta, {
+      : (0, H.jsx)($i, {
           id: t,
           bHidePrice: o,
           bShowInLibraryInsteadOfPrice: !!(p && n),
@@ -692,17 +690,17 @@ function Zi(e) {
           bShowWishlistButton: !!d,
         });
 }
-var Qi = `fef49e7fa7e1997310d705b2a6158ff8dc1cdfeb`;
-function $i(e, t) {
+var Xi = `fef49e7fa7e1997310d705b2a6158ff8dc1cdfeb`;
+function Zi(e, t) {
   let n = `0000000000000000000000000000000000000000`;
-  typeof e == `string` ? (n = e) : e && (n = ea(e) || n);
+  typeof e == `string` ? (n = e) : e && (n = Qi(e) || n);
   let r = `.jpg`;
-  (n === `0000000000000000000000000000000000000000` && (n = Qi),
+  (n === `0000000000000000000000000000000000000000` && (n = Xi),
     n.length == 44 && ((r = n.slice(-4)), (n = n.slice(0, 40))));
-  let i = m.AVATAR_BASE_URL;
+  let i = l.AVATAR_BASE_URL;
   switch (
     (i ||
-      ((i = m.MEDIA_CDN_COMMUNITY_URL + `images/avatars/`),
+      ((i = l.MEDIA_CDN_COMMUNITY_URL + `images/avatars/`),
       (i += n.slice(0, 2) + `/`)),
     (i += n),
     t)
@@ -721,7 +719,7 @@ function $i(e, t) {
   }
   return ((i += r), i);
 }
-function ea(e) {
+function Qi(e) {
   return e
     ? (typeof e[Symbol.iterator] == `function`
         ? Array.from(e)
@@ -731,7 +729,7 @@ function ea(e) {
         .join(``)
     : ``;
 }
-function ta(e) {
+function $i(e) {
   let {
       id: t,
       bHidePrice: n,
@@ -744,46 +742,46 @@ function ta(e) {
       bShowAddToCart: l,
       bShowWishlistButton: u,
     } = e,
-    d = (0, z.useRef)(null),
-    [f, p] = (0, z.useState)(!1),
-    { data: m } = vt(t);
+    d = (0, V.useRef)(null),
+    [f, p] = (0, V.useState)(!1),
+    { data: m } = yt(t);
   if (
-    ((0, z.useEffect)(() => {
+    ((0, V.useEffect)(() => {
       d.current && p(d.current.offsetWidth < 370);
     }, [d]),
     !t || !(`appid` in t || `bundleid` in t || `packageid` in t))
   )
     return null;
   let h = !!(u && m?.item_type == 0);
-  return (0, B.jsxs)(B.Fragment, {
+  return (0, H.jsxs)(H.Fragment, {
     children: [
       !(!o && !l && !h && i && n) &&
-        (0, B.jsxs)(`div`, {
+        (0, H.jsxs)(`div`, {
           ref: d,
-          className: y(`fNtXEMzHz58-`, `CapsuleBottomBar`, a),
+          className: b(`fNtXEMzHz58-`, `CapsuleBottomBar`, a),
           children: [
-            o && (0, B.jsx)(ra, { creatorAccountID: o, ...e }),
+            o && (0, H.jsx)(ta, { creatorAccountID: o, ...e }),
             l &&
-              (0, B.jsx)(Wt, {
+              (0, H.jsx)(Gt, {
                 id: t,
-                className: y(`RAahmG4F6sc-`, `oqhyMK1Krt0-`),
+                className: b(`RAahmG4F6sc-`, `oqhyMK1Krt0-`),
               }),
             h &&
               `appid` in t &&
-              (0, B.jsx)(wr, {
+              (0, H.jsx)(Sr, {
                 appid: t.appid,
-                className: y(`RAahmG4F6sc-`, `GRw4r5TpD5s-`),
+                className: b(`RAahmG4F6sc-`, `GRw4r5TpD5s-`),
               }),
             !i &&
-              (0, B.jsx)(Tt, {
+              (0, H.jsx)(Et, {
                 id: t,
                 bMinimizePlatforms: f,
                 bHideWindows: !0,
               }),
             !n &&
-              (0, B.jsx)(`span`, {
+              (0, H.jsx)(`span`, {
                 className: `_0MLgqm-W-nA-`,
-                children: (0, B.jsx)(Mt, {
+                children: (0, H.jsx)(Nt, {
                   id: t,
                   bShowInLibrary: r,
                   onlyOneDiscountPct: c,
@@ -791,85 +789,85 @@ function ta(e) {
               }),
           ],
         }),
-      s && (0, B.jsx)(na, { id: t }),
+      s && (0, H.jsx)(ea, { id: t }),
     ],
   });
 }
-function na(e) {
+function ea(e) {
   let { id: t } = e,
-    { data: n } = vt(t);
+    { data: n } = yt(t);
   return n?.name
-    ? (0, B.jsx)(`div`, { className: Pt, children: n.name })
+    ? (0, H.jsx)(`div`, { className: Ft, children: n.name })
     : null;
 }
-function ra(e) {
+function ta(e) {
   let { creatorAccountID: t, strClassName: n } = e,
-    r = (0, z.useMemo)(() => ({ creatorid: t }), [t]),
-    { data: i } = vt(r),
-    { data: a } = yt(r);
+    r = (0, V.useMemo)(() => ({ creatorid: t }), [t]),
+    { data: i } = yt(r),
+    { data: a } = bt(r);
   if (!i) return null;
-  let o = $i(a?.clan_avatar, `Medium`),
+  let o = Zi(a?.clan_avatar, `Medium`),
     s = i.name || ``;
-  return (0, B.jsxs)(`div`, {
-    className: y(Ht, n),
+  return (0, H.jsxs)(`div`, {
+    className: b(Ut, n),
     children: [
-      (0, B.jsx)(`img`, { className: y(jt), src: o, alt: s }),
-      (0, B.jsx)(`span`, { className: Rt, children: s }),
+      (0, H.jsx)(`img`, { className: b(Mt), src: o, alt: s }),
+      (0, H.jsx)(`span`, { className: zt, children: s }),
     ],
   });
 }
-var ia = `jVrrbr8-yq0-`,
-  aa = `wHTwYZgt1aE-`,
-  oa = `_5MTf-osqPjQ-`,
-  sa = `E8lBOOHiEFg-`,
-  ca = `f91HINLj8gM-`,
-  la = `GMZfIVrEZB0-`,
-  ua = `TM-gf0Qc-hM-`,
-  da = `kMCVIwCpXwE-`,
-  fa = `gOWLvh1zsGE-`,
-  pa = `TP4hd63bK9g-`,
-  ma = `bPw46i25ToU-`,
-  ha = `_4HJ4TxI7VGA-`,
-  ga = `_3z50y552VaM-`,
-  _a = `zNam2sH3JOc-`,
-  va = `xFCMLN1hRNQ-`;
-function ya(e) {
+var na = `jVrrbr8-yq0-`,
+  ra = `wHTwYZgt1aE-`,
+  ia = `_5MTf-osqPjQ-`,
+  aa = `E8lBOOHiEFg-`,
+  oa = `f91HINLj8gM-`,
+  sa = `GMZfIVrEZB0-`,
+  ca = `TM-gf0Qc-hM-`,
+  la = `kMCVIwCpXwE-`,
+  ua = `gOWLvh1zsGE-`,
+  da = `TP4hd63bK9g-`,
+  fa = `bPw46i25ToU-`,
+  pa = `_4HJ4TxI7VGA-`,
+  ma = `_3z50y552VaM-`,
+  ha = `zNam2sH3JOc-`,
+  ga = `xFCMLN1hRNQ-`;
+function U(e) {
   let t = e.strSecondaryCategory
-      ? `${_.STORE_BASE_URL}search/?controllersupport=${e.strCategory}%2C${e.strSecondaryCategory}`
-      : `${_.STORE_BASE_URL}search/?controllersupport=${e.strCategory}`,
-    n = (0, B.jsxs)(B.Fragment, {
+      ? `${T.STORE_BASE_URL}search/?controllersupport=${e.strCategory}%2C${e.strSecondaryCategory}`
+      : `${T.STORE_BASE_URL}search/?controllersupport=${e.strCategory}`,
+    n = (0, H.jsxs)(H.Fragment, {
       children: [
-        (0, B.jsx)(`div`, {
-          className: y(
-            fa,
+        (0, H.jsx)(`div`, {
+          className: b(
+            ua,
             e.bHightlightRow && `VFEhs8s4XjQ-`,
             e.bHighlightGPRequired && `XXKNqeXLmoo-`,
           ),
           children: e.tagImage,
         }),
-        (0, B.jsxs)(`div`, {
-          className: y(
-            ua,
+        (0, H.jsxs)(`div`, {
+          className: b(
+            ca,
             e.bHighlightText && `op0rZhgyRd8-`,
             e.bHightlightRow && `VFEhs8s4XjQ-`,
             e.bHighlightGPRequired && `XXKNqeXLmoo-`,
           ),
           children: [
-            (0, B.jsx)(`div`, {
-              className: y(
-                da,
+            (0, H.jsx)(`div`, {
+              className: b(
+                la,
                 e.bHighlightText && `op0rZhgyRd8-`,
                 e.bHightlightRow && `VFEhs8s4XjQ-`,
                 e.bHighlightGPRequired && `XXKNqeXLmoo-`,
                 e.bPersonalized && `aYsYtJOhj9Q-`,
               ),
-              children: k(e.strLocalizationToken),
+              children: j(e.strLocalizationToken),
             }),
             e.strTooltipString &&
-              (0, B.jsx)(Ue, {
-                toolTipContent: k(e.strTooltipString),
+              (0, H.jsx)(Ue, {
+                toolTipContent: j(e.strTooltipString),
                 className: `fGXAfQIw1s8-`,
-                children: (0, B.jsx)(`span`, {
+                children: (0, H.jsx)(`span`, {
                   className: `Tu69Vg196Wk-`,
                   children: `?`,
                 }),
@@ -879,43 +877,43 @@ function ya(e) {
       ],
     });
   return e.strCategory
-    ? (0, B.jsx)(`a`, { href: t, className: la, children: n })
-    : (0, B.jsx)(`div`, { className: la, children: n });
+    ? (0, H.jsx)(`a`, { href: t, className: sa, children: n })
+    : (0, H.jsx)(`div`, { className: sa, children: n });
 }
-function ba(e) {
-  return (0, B.jsx)(`div`, {
-    className: ma,
-    children: (0, B.jsx)(wa, { bPreview: !0, ...e }),
+function _a(e) {
+  return (0, H.jsx)(`div`, {
+    className: fa,
+    children: (0, H.jsx)(xa, { bPreview: !0, ...e }),
   });
 }
-function xa() {
-  return (0, B.jsx)(ya, {
-    tagImage: (0, B.jsx)(Ne, { className: y(va, pa), role: `presentation` }),
+function va() {
+  return (0, H.jsx)(U, {
+    tagImage: (0, H.jsx)(Ne, { className: b(ga, da), role: `presentation` }),
     strLocalizationToken: `#Store_ControllerSupport_GamepadRequired`,
     bHighlightGPRequired: !0,
     strTooltipString: `#Store_ControllerSupport_Tooltip_ControllerRequired`,
   });
 }
-function Sa() {
-  return (0, B.jsxs)(`div`, {
-    className: y(ha),
+function ya() {
+  return (0, H.jsxs)(`div`, {
+    className: b(pa),
     children: [
-      (0, B.jsx)(ot, { className: y(ga), role: `presentation` }),
-      (0, B.jsx)(`div`, {
-        className: y(void 0),
-        children: k(`#Store_ControllerSupport_GamepadPreferred`),
+      (0, H.jsx)(st, { className: b(ma), role: `presentation` }),
+      (0, H.jsx)(`div`, {
+        className: b(void 0),
+        children: j(`#Store_ControllerSupport_GamepadPreferred`),
       }),
     ],
   });
 }
-function Ca(e) {
+function ba(e) {
   let { bNoKeyboardSupport: t, bGamepadPreferred: n } = e;
-  return (0, B.jsxs)(`div`, {
-    className: y(_a),
-    children: [t && (0, B.jsx)(xa, {}), n && !t && (0, B.jsx)(Sa, {})],
+  return (0, H.jsxs)(`div`, {
+    className: b(ha),
+    children: [t && (0, H.jsx)(va, {}), n && !t && (0, H.jsx)(ya, {})],
   });
 }
-function wa(e) {
+function xa(e) {
   let {
       bControllerSupportWizardComplete: t,
       bPS4ControllerSupport: n,
@@ -933,16 +931,16 @@ function wa(e) {
     } = e,
     m = [];
   if (n && r && i && a) {
-    let e = (0, B.jsx)(Le, {
-        className: pa,
+    let e = (0, H.jsx)(Le, {
+        className: da,
         controllerType: 34,
         partial: !o,
         role: `presentation`,
       }),
       t = u || d;
     m.push(
-      (0, B.jsx)(
-        ya,
+      (0, H.jsx)(
+        U,
         {
           tagImage: e,
           strLocalizationToken: t
@@ -957,16 +955,16 @@ function wa(e) {
     );
   } else {
     if (n) {
-      let e = (0, B.jsx)(Le, {
-        className: pa,
+      let e = (0, H.jsx)(Le, {
+        className: da,
         controllerType: 34,
         partial: !o,
         role: `presentation`,
       });
       i
         ? m.push(
-            (0, B.jsx)(
-              ya,
+            (0, H.jsx)(
+              U,
               {
                 tagImage: e,
                 strLocalizationToken: u
@@ -979,8 +977,8 @@ function wa(e) {
             ),
           )
         : m.push(
-            (0, B.jsx)(
-              ya,
+            (0, H.jsx)(
+              U,
               {
                 tagImage: e,
                 strLocalizationToken: u
@@ -994,16 +992,16 @@ function wa(e) {
           );
     }
     if (r) {
-      let e = (0, B.jsx)(Le, {
-        className: pa,
+      let e = (0, H.jsx)(Le, {
+        className: da,
         controllerType: 45,
         partial: !o,
         role: `presentation`,
       });
       a
         ? m.push(
-            (0, B.jsx)(
-              ya,
+            (0, H.jsx)(
+              U,
               {
                 tagImage: e,
                 strLocalizationToken: d
@@ -1016,8 +1014,8 @@ function wa(e) {
             ),
           )
         : m.push(
-            (0, B.jsx)(
-              ya,
+            (0, H.jsx)(
+              U,
               {
                 tagImage: e,
                 strLocalizationToken: d
@@ -1031,21 +1029,21 @@ function wa(e) {
           );
     }
   }
-  return (0, B.jsx)(B.Fragment, {
+  return (0, H.jsx)(H.Fragment, {
     children:
       (s || o) &&
-      (0, B.jsxs)(B.Fragment, {
+      (0, H.jsxs)(H.Fragment, {
         children: [
-          (0, B.jsx)(`div`, {
+          (0, H.jsx)(`div`, {
             className: `_1jp-rCKW9iQ-`,
-            children: k(
+            children: j(
               o
                 ? `#Store_ControllerSupport_FullController`
                 : `#Store_ControllerSupport_PartialController`,
             ),
           }),
-          (0, B.jsx)(ya, {
-            tagImage: (0, B.jsx)(Le, {
+          (0, H.jsx)(U, {
+            tagImage: (0, H.jsx)(Le, {
               className: `TP4hd63bK9g-`,
               controllerType: 32,
               partial: !o,
@@ -1059,8 +1057,8 @@ function wa(e) {
           }),
           m,
           c &&
-            (0, B.jsx)(ya, {
-              tagImage: (0, B.jsx)(ze, {
+            (0, H.jsx)(U, {
+              tagImage: (0, H.jsx)(ze, {
                 className: `kFzhb-mNMzc-`,
                 bGreyOutRightSide: !o,
                 role: `presentation`,
@@ -1070,8 +1068,8 @@ function wa(e) {
               strCategory: `59`,
             }),
           ((!p && !t) || (!c && l && !f)) &&
-            (0, B.jsx)(ya, {
-              tagImage: (0, B.jsx)(Te, {
+            (0, H.jsx)(U, {
+              tagImage: (0, H.jsx)(Te, {
                 className: `kFzhb-mNMzc-`,
                 role: `presentation`,
               }),
@@ -1081,42 +1079,42 @@ function wa(e) {
                   : `#Store_ControllerSupport_Unknown`,
               bPersonalized: l || u || d,
             }),
-          (0, B.jsx)(Ca, { ...e }),
+          (0, H.jsx)(ba, { ...e }),
         ],
       }),
   });
 }
-var Ta = `CrNfIb97lo0-`,
-  Ea = `_5B4qwoPZ5mU-`,
-  Da = `lwJYgtUofCo-`,
-  Oa = `zaMEZ3qo1ng-`,
-  ka = `_-5YOSsqut1s-`,
-  Aa = `dBuODJ98Qu4-`,
-  ja = `TlddyxBrzjE-`,
-  Ma = `oBLEua4MMFo-`,
-  Na = `CvUWooQdT8g-`,
-  Pa = `L7gNL9e63mA-`,
-  Fa = `uTpROzGpjCw-`;
-function V(e, t) {
+var Sa = `CrNfIb97lo0-`,
+  Ca = `_5B4qwoPZ5mU-`,
+  wa = `lwJYgtUofCo-`,
+  Ta = `zaMEZ3qo1ng-`,
+  Ea = `_-5YOSsqut1s-`,
+  Da = `dBuODJ98Qu4-`,
+  Oa = `TlddyxBrzjE-`,
+  ka = `oBLEua4MMFo-`,
+  Aa = `CvUWooQdT8g-`,
+  ja = `L7gNL9e63mA-`,
+  Ma = `uTpROzGpjCw-`;
+function W(e, t) {
   let n = document.getElementById(e);
   n && n.setAttribute(`value`, t ? `true` : ``);
 }
-async function Ia(e) {
-  (V(`gamepadsupport_input_1`, e.bPartialXboxControllerSupport),
-    V(`gamepadsupport_input_2`, e.bFullXboxControllerSupport),
-    V(`controllersupport_input_3`, e.bPS4ControllerSupport),
-    V(`controllersupport_input_4`, e.bPS4ControllerBTSupport),
-    V(`controllersupport_input_5`, e.bPS5ControllerSupport),
-    V(`controllersupport_input_6`, e.bPS5ControllerBTSupport),
-    V(`controllersupport_input_7`, e.bSteamInputAPISupport),
-    V(`controllersupport_input_8`, e.bNoKeyboardSupport),
-    V(`controllersupport_input_8_input`, e.bNoKeyboardSupport),
-    V(`controllersupport_input_9`, e.bGamepadPreferred),
-    V(`controllersupport_input_10`, !0));
+async function Na(e) {
+  (W(`gamepadsupport_input_1`, e.bPartialXboxControllerSupport),
+    W(`gamepadsupport_input_2`, e.bFullXboxControllerSupport),
+    W(`controllersupport_input_3`, e.bPS4ControllerSupport),
+    W(`controllersupport_input_4`, e.bPS4ControllerBTSupport),
+    W(`controllersupport_input_5`, e.bPS5ControllerSupport),
+    W(`controllersupport_input_6`, e.bPS5ControllerBTSupport),
+    W(`controllersupport_input_7`, e.bSteamInputAPISupport),
+    W(`controllersupport_input_8`, e.bNoKeyboardSupport),
+    W(`controllersupport_input_8_input`, e.bNoKeyboardSupport),
+    W(`controllersupport_input_9`, e.bGamepadPreferred),
+    W(`controllersupport_input_10`, !0));
   let t = document.getElementById(`submitBtn`);
   t && t.click();
 }
-function La(e) {
+function Pa(e) {
   let {
       nPageNum: t,
       currentValues: n,
@@ -1174,8 +1172,8 @@ function La(e) {
       },
     ],
     c = a,
-    l = (0, B.jsx)(`div`, {
-      children: (0, B.jsx)(Fe, {
+    l = (0, H.jsx)(`div`, {
+      children: (0, H.jsx)(Fe, {
         labelId: null,
         value: c,
         onChange: (e) => {
@@ -1183,15 +1181,15 @@ function La(e) {
           (r({ ...n, ...t?.settings }), i(t?.bSkipToEnd ?? !1), o(e));
         },
         children: s.map((e) =>
-          (0, B.jsxs)(
+          (0, H.jsxs)(
             je,
             {
               value: e.id,
               children: [
-                (0, B.jsx)(`div`, {
-                  className: y(ka, c == e.id && `WcqiysDrcMg-`),
+                (0, H.jsx)(`div`, {
+                  className: b(Ea, c == e.id && `WcqiysDrcMg-`),
                 }),
-                (0, B.jsx)(`div`, { className: Aa, children: k(e.locString) }),
+                (0, H.jsx)(`div`, { className: Da, children: j(e.locString) }),
               ],
             },
             e.id,
@@ -1199,25 +1197,25 @@ function La(e) {
         ),
       }),
     }),
-    u = (0, B.jsxs)(`div`, {
+    u = (0, H.jsxs)(`div`, {
       children: [
-        (0, B.jsx)(`p`, {
-          children: k(`#ControllerSupportModal_PgOne_Instructions`),
+        (0, H.jsx)(`p`, {
+          children: j(`#ControllerSupportModal_PgOne_Instructions`),
         }),
-        (0, B.jsx)(`p`, {
-          children: k(`#ControllerSupportModal_PgOne_Instructions_VR`),
+        (0, H.jsx)(`p`, {
+          children: j(`#ControllerSupportModal_PgOne_Instructions_VR`),
         }),
       ],
     });
-  return (0, B.jsx)(Ka, {
-    strStepName: k(`#ControllerSupportModal_StepString`, t + 1),
+  return (0, H.jsx)(Ua, {
+    strStepName: j(`#ControllerSupportModal_StepString`, t + 1),
     strStepSubHeaderToken: `#ControllerSupportModal_PgOne_Header`,
     strInstructionsToken: u,
     strQuestionToken: `#ControllerSupportModal_PgOne_Question`,
     leftColumnContent: l,
   });
 }
-function Ra(e) {
+function Fa(e) {
   let {
       nPageNum: t,
       currentValues: n,
@@ -1226,7 +1224,7 @@ function Ra(e) {
       selectedOption: a,
       setSelectedOption: o,
     } = e,
-    s = z.useMemo(
+    s = V.useMemo(
       () => [
         {
           id: 0,
@@ -1248,7 +1246,7 @@ function Ra(e) {
       ],
       [],
     ),
-    c = z.useCallback(
+    c = V.useCallback(
       (e) => {
         let t = s.find((t) => t.id == e);
         (r({ ...n, ...t?.settings }), i(t?.bSkipToEnd ?? !1), o(e));
@@ -1256,21 +1254,21 @@ function Ra(e) {
       [n, s, r, i, o],
     ),
     l = a,
-    u = (0, B.jsx)(`div`, {
-      children: (0, B.jsx)(Fe, {
+    u = (0, H.jsx)(`div`, {
+      children: (0, H.jsx)(Fe, {
         labelId: null,
         value: l,
         onChange: c,
         children: s.map((e) =>
-          (0, B.jsxs)(
+          (0, H.jsxs)(
             je,
             {
               value: e.id,
               children: [
-                (0, B.jsx)(`div`, {
-                  className: y(ka, l == e.id && `WcqiysDrcMg-`),
+                (0, H.jsx)(`div`, {
+                  className: b(Ea, l == e.id && `WcqiysDrcMg-`),
                 }),
-                (0, B.jsx)(`div`, { className: Aa, children: k(e.locString) }),
+                (0, H.jsx)(`div`, { className: Da, children: j(e.locString) }),
               ],
             },
             e.id,
@@ -1278,39 +1276,39 @@ function Ra(e) {
         ),
       }),
     }),
-    d = (0, B.jsxs)(`div`, {
+    d = (0, H.jsxs)(`div`, {
       children: [
-        (0, B.jsx)(`p`, {
-          children: k(`#ControllerSupportModal_PgTwo_Instructions`),
+        (0, H.jsx)(`p`, {
+          children: j(`#ControllerSupportModal_PgTwo_Instructions`),
         }),
-        (0, B.jsxs)(`ol`, {
+        (0, H.jsxs)(`ol`, {
           children: [
-            (0, B.jsx)(`li`, {
-              children: k(`#ControllerSupportModal_PgTwo_Instructions_pt1`),
+            (0, H.jsx)(`li`, {
+              children: j(`#ControllerSupportModal_PgTwo_Instructions_pt1`),
             }),
-            (0, B.jsx)(`li`, {
-              children: k(`#ControllerSupportModal_PgThree_Instructions_pt1`),
+            (0, H.jsx)(`li`, {
+              children: j(`#ControllerSupportModal_PgThree_Instructions_pt1`),
             }),
-            (0, B.jsx)(`li`, {
-              children: k(`#ControllerSupportModal_PgTwo_Instructions_pt4`),
+            (0, H.jsx)(`li`, {
+              children: j(`#ControllerSupportModal_PgTwo_Instructions_pt4`),
             }),
-            (0, B.jsx)(`li`, {
-              children: k(`#ControllerSupportModal_PgTwo_Instructions_pt5`),
+            (0, H.jsx)(`li`, {
+              children: j(`#ControllerSupportModal_PgTwo_Instructions_pt5`),
             }),
           ],
         }),
       ],
     });
-  return (0, B.jsx)(Ka, {
-    stepIMG: (0, B.jsx)(xe, { type: `xbox` }),
-    strStepName: k(`#ControllerSupportModal_StepString`, t + 1),
+  return (0, H.jsx)(Ua, {
+    stepIMG: (0, H.jsx)(xe, { type: `xbox` }),
+    strStepName: j(`#ControllerSupportModal_StepString`, t + 1),
     strStepSubHeaderToken: `#ControllerSupportModal_PgTwo_Header`,
     strInstructionsToken: d,
     strQuestionToken: `#ControllerSupportModal_PgTwo_Question`,
     leftColumnContent: u,
   });
 }
-function za(e) {
+function Ia(e) {
   let { nPageNum: t, currentValues: n, setCurrentValues: r } = e,
     i = [
       {
@@ -1367,47 +1365,47 @@ function za(e) {
     a = (e) => {
       r({ ...n, ...e });
     },
-    o = (0, B.jsx)(`div`, {
+    o = (0, H.jsx)(`div`, {
       children: i.map((e) =>
-        (0, B.jsx)(
-          O,
+        (0, H.jsx)(
+          A,
           {
             checked: e.bValue,
             onChange: (t) => a(t ? e.settings : e.invertedSettings),
-            label: k(e.locString),
+            label: j(e.locString),
           },
           e.id,
         ),
       ),
     }),
-    s = (0, B.jsxs)(`div`, {
+    s = (0, H.jsxs)(`div`, {
       children: [
-        (0, B.jsx)(`p`, {
-          children: k(`#ControllerSupportModal_PgThree_Instructions`),
+        (0, H.jsx)(`p`, {
+          children: j(`#ControllerSupportModal_PgThree_Instructions`),
         }),
-        (0, B.jsx)(`ol`, {
-          children: (0, B.jsx)(`li`, {
-            children: k(`#ControllerSupportModal_PgThree_Instructions_pt1`),
+        (0, H.jsx)(`ol`, {
+          children: (0, H.jsx)(`li`, {
+            children: j(`#ControllerSupportModal_PgThree_Instructions_pt1`),
           }),
         }),
-        (0, B.jsx)(`p`, {
-          children: A(
+        (0, H.jsx)(`p`, {
+          children: M(
             `#ControllerSupportModal_PgThree_Instructions_note`,
-            (0, B.jsx)(`span`, { style: { fontWeight: `bold` } }),
+            (0, H.jsx)(`span`, { style: { fontWeight: `bold` } }),
           ),
         }),
       ],
     });
-  return (0, B.jsx)(Ka, {
-    stepIMG: (0, B.jsx)(xe, { type: `ps4` }),
-    strStepName: k(`#ControllerSupportModal_StepString`, t + 1),
+  return (0, H.jsx)(Ua, {
+    stepIMG: (0, H.jsx)(xe, { type: `ps4` }),
+    strStepName: j(`#ControllerSupportModal_StepString`, t + 1),
     strStepSubHeaderToken: `#ControllerSupportModal_PgThree_Header`,
     strInstructionsToken: s,
     strQuestionToken: `#ControllerSupportModal_PgThree_Question`,
     leftColumnContent: o,
   });
 }
-function Ba(e) {
+function La(e) {
   let {
       nPageNum: t,
       currentValues: n,
@@ -1435,22 +1433,22 @@ function Ba(e) {
       (r({ ...n, ...t?.settings }), i(t?.bSkipToEnd ?? !1), o(e));
     },
     l = a,
-    u = (0, B.jsx)(`div`, {
-      children: (0, B.jsx)(Fe, {
+    u = (0, H.jsx)(`div`, {
+      children: (0, H.jsx)(Fe, {
         labelId: null,
         value: l,
         onChange: c,
         classNames: void 0,
         children: s.map((e) =>
-          (0, B.jsxs)(
+          (0, H.jsxs)(
             je,
             {
               value: e.id,
               children: [
-                (0, B.jsx)(`div`, {
-                  className: y(ka, l == e.id && `WcqiysDrcMg-`),
+                (0, H.jsx)(`div`, {
+                  className: b(Ea, l == e.id && `WcqiysDrcMg-`),
                 }),
-                (0, B.jsx)(`div`, { className: Aa, children: k(e.locString) }),
+                (0, H.jsx)(`div`, { className: Da, children: j(e.locString) }),
               ],
             },
             e.id,
@@ -1458,57 +1456,57 @@ function Ba(e) {
         ),
       }),
     }),
-    d = (0, B.jsxs)(`div`, {
+    d = (0, H.jsxs)(`div`, {
       children: [
-        (0, B.jsx)(`p`, {
-          children: k(`#ControllerSupportModal_PgFour_Instructions`),
+        (0, H.jsx)(`p`, {
+          children: j(`#ControllerSupportModal_PgFour_Instructions`),
         }),
-        (0, B.jsxs)(`ol`, {
+        (0, H.jsxs)(`ol`, {
           children: [
-            (0, B.jsx)(`li`, {
-              children: k(`#ControllerSupportModal_PgFour_Instructions_pt1`),
+            (0, H.jsx)(`li`, {
+              children: j(`#ControllerSupportModal_PgFour_Instructions_pt1`),
             }),
-            (0, B.jsx)(`li`, {
-              children: k(`#ControllerSupportModal_PgFour_Instructions_pt2`),
+            (0, H.jsx)(`li`, {
+              children: j(`#ControllerSupportModal_PgFour_Instructions_pt2`),
             }),
-            (0, B.jsx)(`li`, {
-              children: k(`#ControllerSupportModal_PgFour_Instructions_pt3`),
+            (0, H.jsx)(`li`, {
+              children: j(`#ControllerSupportModal_PgFour_Instructions_pt3`),
             }),
           ],
         }),
-        (0, B.jsx)(`p`, {
-          children: k(`#ControllerSupportModal_PgFour_Instructions_note`),
+        (0, H.jsx)(`p`, {
+          children: j(`#ControllerSupportModal_PgFour_Instructions_note`),
         }),
       ],
     });
-  return (0, B.jsx)(Ka, {
-    strStepName: k(`#ControllerSupportModal_StepString`, t + 1),
+  return (0, H.jsx)(Ua, {
+    strStepName: j(`#ControllerSupportModal_StepString`, t + 1),
     strStepSubHeaderToken: `#ControllerSupportModal_PgFour_Header`,
     strInstructionsToken: d,
     strQuestionToken: `#ControllerSupportModal_PgFour_Question`,
     leftColumnContent: u,
   });
 }
-function Va(e) {
+function Ra(e) {
   let { currentValues: t } = e,
-    n = (0, B.jsx)(`div`, {
+    n = (0, H.jsx)(`div`, {
       children:
         (t.bFullXboxControllerSupport || t.bPartialXboxControllerSupport) &&
-        (0, B.jsx)(ba, { ...e.currentValues }),
+        (0, H.jsx)(_a, { ...e.currentValues }),
     }),
     r =
       t.bFullXboxControllerSupport || t.bPartialXboxControllerSupport
         ? `#ControllerSupportModal_PgFive_Question`
         : `#ControllerSupportModal_PgFive_QuestionNoController`;
-  return (0, B.jsx)(Ka, {
-    strStepName: k(`#ControllerSupportModal_StepString`, 5),
+  return (0, H.jsx)(Ua, {
+    strStepName: j(`#ControllerSupportModal_StepString`, 5),
     strStepSubHeaderToken: `#ControllerSupportModal_PgFive_Header`,
     strInstructionsToken: void 0,
     strQuestionToken: r,
     leftColumnContent: n,
   });
 }
-function Ha(e, t) {
+function za(e, t) {
   let n = t.bFullXboxControllerSupport || t.bPartialXboxControllerSupport;
   switch (e) {
     case 0:
@@ -1521,23 +1519,23 @@ function Ha(e, t) {
       return;
   }
 }
-function Ua(e) {
+function Ba(e) {
   let { appid: t, onClose: n, onCommit: r, params: i } = e,
-    [a, o] = z.useState(i),
-    [s, c] = z.useState(i),
-    [l, u] = z.useState(
-      () => !!i.bControllerSupportWizardComplete && Ha(0, i) == 0,
+    [a, o] = V.useState(i),
+    [s, c] = V.useState(i),
+    [l, u] = V.useState(
+      () => !!i.bControllerSupportWizardComplete && za(0, i) == 0,
     ),
-    [d, f] = z.useState(0),
-    [p, m] = z.useState({}),
-    h = z.useCallback((e) => m((t) => ({ ...t, [d]: e })), [d]),
+    [d, f] = V.useState(0),
+    [p, m] = V.useState({}),
+    h = V.useCallback((e) => m((t) => ({ ...t, [d]: e })), [d]),
     g = !!i.bControllerSupportWizardComplete,
-    _ = p[d] ?? (g ? Ha(d, s) : void 0),
+    _ = p[d] ?? (g ? za(d, s) : void 0),
     v = (d == 0 || d == 1 || d == 3) && _ === void 0,
-    ee = z.useCallback(() => {
-      (Ia(s), r(!1));
+    y = V.useCallback(() => {
+      (Na(s), r(!1));
     }, [r, s]),
-    te = () => {
+    b = () => {
       (c(a),
         m((e) => {
           let { [d]: t, ...n } = e;
@@ -1546,14 +1544,14 @@ function Ua(e) {
       let e = d - 1;
       (l && d == 4 && (e = 0), f(e));
     },
-    y = () => {
+    x = () => {
       (o(s), f(l ? 4 : d + 1));
     },
-    b;
+    S;
   switch (d) {
     default:
     case 0:
-      b = (0, B.jsx)(La, {
+      S = (0, H.jsx)(Pa, {
         nPageNum: d,
         currentValues: s,
         setCurrentValues: c,
@@ -1563,7 +1561,7 @@ function Ua(e) {
       });
       break;
     case 1:
-      b = (0, B.jsx)(Ra, {
+      S = (0, H.jsx)(Fa, {
         nPageNum: d,
         currentValues: s,
         setCurrentValues: c,
@@ -1573,7 +1571,7 @@ function Ua(e) {
       });
       break;
     case 2:
-      b = (0, B.jsx)(za, {
+      S = (0, H.jsx)(Ia, {
         nPageNum: d,
         currentValues: s,
         setCurrentValues: c,
@@ -1581,7 +1579,7 @@ function Ua(e) {
       });
       break;
     case 3:
-      b = (0, B.jsx)(Ba, {
+      S = (0, H.jsx)(La, {
         nPageNum: d,
         currentValues: s,
         setCurrentValues: c,
@@ -1591,48 +1589,48 @@ function Ua(e) {
       });
       break;
     case 4:
-      b = (0, B.jsx)(Va, { currentValues: s });
+      S = (0, H.jsx)(Ra, { currentValues: s });
   }
-  let x = (0, B.jsx)(Ga, {
+  let C = (0, H.jsx)(Ha, {
       nPageIdx: d,
       nPages: 5,
-      strHeaderText: k(`#ControllerSupportModal_Title`),
+      strHeaderText: j(`#ControllerSupportModal_Title`),
     }),
-    S = d == 4;
-  return (0, B.jsx)(Wa.Provider, {
+    w = d == 4;
+  return (0, H.jsx)(Va.Provider, {
     value: s,
-    children: (0, B.jsx)(qa, {
-      fnNext: S ? () => ee() : y,
-      fnBack: d > 0 ? te : n,
-      header: x,
-      strOkButtonLabel: S ? `Save and Exit` : `Next`,
+    children: (0, H.jsx)(Wa, {
+      fnNext: w ? () => y() : x,
+      fnBack: d > 0 ? b : n,
+      header: C,
+      strOkButtonLabel: w ? `Save and Exit` : `Next`,
       bNextDisabled: v,
-      children: b,
+      children: S,
     }),
   });
 }
-var Wa = z.createContext(null);
-function Ga(e) {
+var Va = V.createContext(null);
+function Ha(e) {
   let { nPages: t, nPageIdx: n, strHeaderText: r } = e,
     i = (100 * (n + 1)) / (t + 1);
-  return (0, B.jsxs)(`div`, {
-    className: y(void 0),
+  return (0, H.jsxs)(`div`, {
+    className: b(void 0),
     children: [
       !1,
-      (0, B.jsx)(`div`, { className: Ma, children: k(r) }),
-      (0, B.jsx)(`div`, {
-        className: y(ja, n == t - 1 && `WmNSSwbcAEk-`),
+      (0, H.jsx)(`div`, { className: ka, children: j(r) }),
+      (0, H.jsx)(`div`, {
+        className: b(Oa, n == t - 1 && `WmNSSwbcAEk-`),
         children:
           n < t - 1 &&
-          (0, B.jsx)(`div`, {
-            className: y(`wBBogABkCCg-`),
+          (0, H.jsx)(`div`, {
+            className: b(`wBBogABkCCg-`),
             style: { width: i + `%` },
           }),
       }),
     ],
   });
 }
-var Ka = z.memo(function (e) {
+var Ua = V.memo(function (e) {
   let {
     strStepName: t,
     strStepSubHeaderToken: n,
@@ -1642,38 +1640,38 @@ var Ka = z.memo(function (e) {
     leftColumnContent: o,
     rightColumnContent: s,
   } = e;
-  return (0, B.jsxs)(`div`, {
-    className: Da,
+  return (0, H.jsxs)(`div`, {
+    className: wa,
     children: [
-      (0, B.jsxs)(`div`, {
-        className: Na,
+      (0, H.jsxs)(`div`, {
+        className: Aa,
         children: [
           r &&
-            (0, B.jsxs)(`div`, {
+            (0, H.jsxs)(`div`, {
               className: `UWaFu65r-SE-`,
               children: [` `, r, ` `],
             }),
-          (0, B.jsxs)(`div`, {
-            className: Pa,
-            children: [t, (0, B.jsx)(it, { children: k(n) })],
+          (0, H.jsxs)(`div`, {
+            className: ja,
+            children: [t, (0, H.jsx)(it, { children: j(n) })],
           }),
         ],
       }),
-      i && (0, B.jsx)(`div`, { className: `Ef5RrILbX5A-`, children: i }),
-      (0, B.jsx)(`div`, {
-        className: Fa,
-        children: A(a, (0, B.jsx)(`span`, { style: { fontWeight: `bold` } })),
+      i && (0, H.jsx)(`div`, { className: `Ef5RrILbX5A-`, children: i }),
+      (0, H.jsx)(`div`, {
+        className: Ma,
+        children: M(a, (0, H.jsx)(`span`, { style: { fontWeight: `bold` } })),
       }),
-      (0, B.jsxs)(Je, {
+      (0, H.jsxs)(Je, {
         children: [
-          (0, B.jsx)(ct, { children: o }),
-          (0, B.jsx)(ct, { children: s }),
+          (0, H.jsx)(lt, { children: o }),
+          (0, H.jsx)(lt, { children: s }),
         ],
       }),
     ],
   });
 });
-function qa(e) {
+function Wa(e) {
   let {
     fnNext: t,
     fnBack: n,
@@ -1682,14 +1680,14 @@ function qa(e) {
     strOkButtonLabel: a,
     bNextDisabled: o,
   } = e;
-  return (0, B.jsxs)(Jn, {
+  return (0, H.jsxs)(Kn, {
     active: !0,
-    className: Ta,
+    className: Sa,
     children: [
       i,
-      (0, B.jsx)(ke, { className: Oa, children: r }),
-      (0, B.jsx)(tt, {
-        className: Ea,
+      (0, H.jsx)(ke, { className: Ta, children: r }),
+      (0, H.jsx)(tt, {
+        className: Ca,
         bCancelDisabled: !n,
         onCancel: n,
         strCancelText: `Back`,
@@ -1700,94 +1698,94 @@ function qa(e) {
     ],
   });
 }
-function Ja(e) {
+function Ga(e) {
   let { unAppID: t } = e,
-    [n, r] = z.useState(!1),
-    i = z.useCallback(() => r(!0), []),
-    a = z.useCallback(() => r(!1), []),
+    [n, r] = V.useState(!1),
+    i = V.useCallback(() => r(!0), []),
+    a = V.useCallback(() => r(!1), []),
     o =
       e.bControllerSupportWizardComplete &&
       (e.bFullXboxControllerSupport || e.bPartialXboxControllerSupport);
-  return (0, B.jsxs)(B.Fragment, {
+  return (0, H.jsxs)(H.Fragment, {
     children: [
-      n && (0, B.jsx)(Ua, { appid: t, onClose: a, onCommit: a, params: e }),
-      (0, B.jsxs)(ke, {
+      n && (0, H.jsx)(Ba, { appid: t, onClose: a, onCommit: a, params: e }),
+      (0, H.jsxs)(ke, {
         children: [
-          (0, B.jsx)(`div`, {
-            className: oa,
-            children: k(`#App_Landing_ControllerSupport_WizardPrompt_Desc`),
+          (0, H.jsx)(`div`, {
+            className: ia,
+            children: j(`#App_Landing_ControllerSupport_WizardPrompt_Desc`),
           }),
           e.bControllerSupportWizardComplete &&
-            (0, B.jsx)(`div`, {
+            (0, H.jsx)(`div`, {
               className: `_5MTf-osqPjQ-`,
-              children: k(
+              children: j(
                 `#App_Landing_ControllerSupport_WizardPrompt_CustomerView`,
               ),
             }),
         ],
       }),
-      (0, B.jsxs)(`div`, {
-        className: y(ia),
+      (0, H.jsxs)(`div`, {
+        className: b(na),
         children: [
-          (0, B.jsxs)(`div`, {
-            className: aa,
+          (0, H.jsxs)(`div`, {
+            className: ra,
             children: [
               !e.bControllerSupportWizardComplete &&
-                (0, B.jsx)(Ya, { onClick: i }),
+                (0, H.jsx)(Ka, { onClick: i }),
               e.bControllerSupportWizardComplete &&
                 !o &&
-                (0, B.jsx)(Xa, { onClick: i }),
+                (0, H.jsx)(qa, { onClick: i }),
               e.bControllerSupportWizardComplete &&
                 o &&
-                (0, B.jsx)(ba, { ...e }),
+                (0, H.jsx)(_a, { ...e }),
             ],
           }),
           e.bControllerSupportWizardComplete &&
             o &&
-            (0, B.jsxs)(`div`, {
+            (0, H.jsxs)(`div`, {
               className: `YRxeGPP-2Y8-`,
               onClick: i,
               children: [
-                (0, B.jsx)(`div`, {
-                  className: y(`eZGIk5Qqo00-`, `fALc4GmLpP4-`),
+                (0, H.jsx)(`div`, {
+                  className: b(`eZGIk5Qqo00-`, `fALc4GmLpP4-`),
                 }),
-                (0, B.jsx)(`div`, {
+                (0, H.jsx)(`div`, {
                   className: `aUzBfV7Mr8c-`,
-                  children: (0, B.jsx)(we, {}),
+                  children: (0, H.jsx)(we, {}),
                 }),
-                (0, B.jsx)(`div`, {
-                  className: y(`eZGIk5Qqo00-`, `-MtRKHZ31n4-`),
+                (0, H.jsx)(`div`, {
+                  className: b(`eZGIk5Qqo00-`, `-MtRKHZ31n4-`),
                 }),
               ],
             }),
         ],
       }),
-      (0, B.jsx)(`br`, {}),
-      (0, B.jsx)(`div`, {
-        className: oa,
-        children: k(`#App_Landing_ControllerSupport_WizardPrompt_Upcoming`),
+      (0, H.jsx)(`br`, {}),
+      (0, H.jsx)(`div`, {
+        className: ia,
+        children: j(`#App_Landing_ControllerSupport_WizardPrompt_Upcoming`),
       }),
     ],
   });
 }
-function Ya(e) {
-  return (0, B.jsx)(`div`, {
-    children: (0, B.jsxs)(ke, {
+function Ka(e) {
+  return (0, H.jsx)(`div`, {
+    children: (0, H.jsxs)(ke, {
       children: [
-        (0, B.jsx)(Re, {
-          children: (0, B.jsx)(`div`, {
-            className: sa,
-            children: k(
+        (0, H.jsx)(Re, {
+          children: (0, H.jsx)(`div`, {
+            className: aa,
+            children: j(
               `#App_Landing_ControllerSupport_WizardPrompt_StatusNotStarted`,
             ),
           }),
         }),
-        (0, B.jsxs)(st, {
-          className: ca,
+        (0, H.jsxs)(ct, {
+          className: oa,
           onClick: e.onClick,
           children: [
             ` `,
-            k(`#App_Landing_ControllerSupport_WizardPrompt_EditButton`),
+            j(`#App_Landing_ControllerSupport_WizardPrompt_EditButton`),
             ` `,
           ],
         }),
@@ -1795,24 +1793,24 @@ function Ya(e) {
     }),
   });
 }
-function Xa(e) {
-  return (0, B.jsx)(`div`, {
-    children: (0, B.jsxs)(ke, {
+function qa(e) {
+  return (0, H.jsx)(`div`, {
+    children: (0, H.jsxs)(ke, {
       children: [
-        (0, B.jsx)(Re, {
-          children: (0, B.jsx)(`div`, {
-            className: sa,
-            children: k(
+        (0, H.jsx)(Re, {
+          children: (0, H.jsx)(`div`, {
+            className: aa,
+            children: j(
               `#App_Landing_ControllerSupport_WizardPrompt_StatusNoController`,
             ),
           }),
         }),
-        (0, B.jsxs)(D, {
-          className: ca,
+        (0, H.jsxs)(k, {
+          className: oa,
           onClick: e.onClick,
           children: [
             ` `,
-            k(`#App_Landing_ControllerSupport_WizardPrompt_EditButton`),
+            j(`#App_Landing_ControllerSupport_WizardPrompt_EditButton`),
             ` `,
           ],
         }),
@@ -1820,28 +1818,28 @@ function Xa(e) {
     }),
   });
 }
-function Za(e) {
+function Ja(e) {
   let { language: t, rctToolbarControls: n, mapValues: r } = e,
     i = r.get(t),
-    a = z.createRef();
-  return (0, B.jsxs)(B.Fragment, {
+    a = V.createRef();
+  return (0, H.jsxs)(H.Fragment, {
     children: [
-      (0, B.jsx)(Qa, { refTextArea: a, value: i, rctToolbarControls: n }),
-      (0, B.jsx)(eo, { language: t, value: i, refTextArea: a }),
+      (0, H.jsx)(Ya, { refTextArea: a, value: i, rctToolbarControls: n }),
+      (0, H.jsx)(Za, { language: t, value: i, refTextArea: a }),
     ],
   });
 }
-function Qa(e) {
+function Ya(e) {
   let { refTextArea: t, value: n, rctToolbarControls: r } = e,
-    i = z.useCallback(
+    i = V.useCallback(
       (e, r) => {
-        to(t.current, n, e, r);
+        Qa(t.current, n, e, r);
       },
       [t, n],
     ),
-    a = z.useCallback(
+    a = V.useCallback(
       (e, r) => {
-        to(t.current, n, e, r, (e) =>
+        Qa(t.current, n, e, r, (e) =>
           e.replace(
             /(\r\n|\n|\r)/gm,
             `\r
@@ -1851,88 +1849,88 @@ function Qa(e) {
       },
       [t, n],
     );
-  return (0, B.jsxs)($r, {
+  return (0, H.jsxs)(Zr, {
     children: [
-      (0, B.jsx)($a, {
+      (0, H.jsx)(Xa, {
         fnInsertText: i,
-        tooltip: k(`#FormattingToolbar_Bold`),
+        tooltip: j(`#FormattingToolbar_Bold`),
         start: `[b]`,
         end: `[/b]`,
-        children: (0, B.jsx)(nt, {}),
+        children: (0, H.jsx)(nt, {}),
       }),
-      (0, B.jsx)($a, {
+      (0, H.jsx)(Xa, {
         fnInsertText: i,
-        tooltip: k(`#FormattingToolbar_Italic`),
+        tooltip: j(`#FormattingToolbar_Italic`),
         start: `[i]`,
         end: `[/i]`,
-        children: (0, B.jsx)(et, {}),
+        children: (0, H.jsx)(et, {}),
       }),
-      (0, B.jsx)($a, {
+      (0, H.jsx)(Xa, {
         fnInsertText: i,
-        tooltip: k(`#FormattingToolbar_Underline`),
+        tooltip: j(`#FormattingToolbar_Underline`),
         start: `[u]`,
         end: `[/u]`,
-        children: (0, B.jsx)(Ce, {}),
+        children: (0, H.jsx)(Ce, {}),
       }),
-      (0, B.jsx)(Qr, {}),
-      (0, B.jsx)($a, {
+      (0, H.jsx)(Xr, {}),
+      (0, H.jsx)(Xa, {
         fnInsertText: a,
-        tooltip: k(`#FormattingToolbar_BulletedList`),
+        tooltip: j(`#FormattingToolbar_BulletedList`),
         start: `[list][*]`,
         end: `[/list]`,
-        children: (0, B.jsx)(Ke, {}),
+        children: (0, H.jsx)(Ke, {}),
       }),
-      (0, B.jsx)($a, {
+      (0, H.jsx)(Xa, {
         fnInsertText: i,
-        tooltip: k(`#FormattingToolbar_HeadingLevel2`),
+        tooltip: j(`#FormattingToolbar_HeadingLevel2`),
         start: `[h2]`,
         end: `[/h2]`,
-        children: (0, B.jsx)(dt, {}),
+        children: (0, H.jsx)(ft, {}),
       }),
-      (0, B.jsx)(Qr, {}),
-      (0, B.jsx)($a, {
+      (0, H.jsx)(Xr, {}),
+      (0, H.jsx)(Xa, {
         fnInsertText: i,
-        tooltip: k(`#FormattingToolbar_InsertLink`),
+        tooltip: j(`#FormattingToolbar_InsertLink`),
         start: `[url]`,
         end: `[/url]`,
-        children: (0, B.jsx)(We, {}),
+        children: (0, H.jsx)(We, {}),
       }),
-      (0, B.jsx)($a, {
+      (0, H.jsx)(Xa, {
         fnInsertText: i,
-        tooltip: k(`#EventEditor_InsertImage`),
+        tooltip: j(`#EventEditor_InsertImage`),
         start: `[img]`,
         end: `[/img]`,
-        children: (0, B.jsx)(ye, {}),
+        children: (0, H.jsx)(ye, {}),
       }),
-      (0, B.jsx)(ci, {}),
+      (0, H.jsx)(oi, {}),
       r,
     ],
   });
 }
-function $a(e) {
+function Xa(e) {
   let { fnInsertText: t, tooltip: n, start: r, end: i, children: a } = e;
-  return (0, B.jsx)(di, { onClick: () => t(r, i), tooltip: n, children: a });
+  return (0, H.jsx)(li, { onClick: () => t(r, i), tooltip: n, children: a });
 }
-function eo(e) {
+function Za(e) {
   let { language: t, value: n, refTextArea: r } = e,
-    i = z.useCallback((e) => n.Set(e.currentTarget.value), [n]),
-    a = ae(n),
-    o = z.useCallback(
+    i = V.useCallback((e) => n.Set(e.currentTarget.value), [n]),
+    a = le(n),
+    o = V.useCallback(
       (e) => {
-        le(r, e?.textarea);
+        ie(r, e?.textarea);
       },
       [r],
     );
-  return (0, B.jsx)(rt, {
-    className: ni,
+  return (0, H.jsx)(rt, {
+    className: ei,
     ref: o,
     nMinHeight: 96,
     value: a,
     onChange: i,
-    lang: lt(t),
+    lang: ut(t),
   });
 }
-function to(e, t, n, r, i) {
+function Qa(e, t, n, r, i) {
   if (e.selectionStart || e.selectionStart === 0) {
     let a = e.selectionStart,
       o = e.selectionEnd,
@@ -1942,18 +1940,18 @@ function to(e, t, n, r, i) {
       u = i ? i(c) : c,
       d = u.length - c.length,
       f = e.scrollTop;
-    no(t, s + n + u + r + l, () => {
+    $a(t, s + n + u + r + l, () => {
       (e.focus(),
         (e.selectionStart = a + n.length),
         (e.selectionEnd = o + n.length + d),
         (e.scrollTop = f));
     });
-  } else no(t, e.value + n + ` ` + r, () => e.focus());
+  } else $a(t, e.value + n + ` ` + r, () => e.focus());
 }
-function no(e, t, n) {
+function $a(e, t, n) {
   (e.Set(t), window.setTimeout(n, 1));
 }
-function ro(e) {
+function eo(e) {
   switch (e) {
     case `Demo`:
       return `#StoreAdmin_GameDescription_AboutThisDemo`;
@@ -1967,18 +1965,18 @@ function ro(e) {
       return `#StoreAdmin_GameDescription_AboutThisGame`;
   }
 }
-var io = z.lazy(() =>
+var to = V.lazy(() =>
   Be(
     () => import(`./chunk~e97d53a9c62.js`),
     __vite__mapDeps([
       0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20,
       21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38,
-      39, 40, 41, 42, 43, 44, 45, 46,
+      39, 40, 41, 42, 43, 44,
     ]),
     import.meta.url,
   ),
 );
-function ao(e) {
+function no(e) {
   let {
       rgLanguages: t,
       value: n,
@@ -1988,32 +1986,32 @@ function ao(e) {
       asset_mtime: o,
       appType: s,
     } = e,
-    c = z.useMemo(() => new Map(t), [t]),
-    l = z.useMemo(() => Array.from(c.keys()).map(re), [c]),
+    c = V.useMemo(() => new Map(t), [t]),
+    l = V.useMemo(() => Array.from(c.keys()).map(S), [c]),
     {
       strActiveLanguage: u,
       mapValues: d,
       rctLanguageSelect: f,
       rctHiddenInputs: p,
-    } = oi(c, n, r, i),
-    m = oo(),
-    h = ti(),
-    g = a == `aboutthegame` ? (0, B.jsx)(si, { children: k(ro(s)) }) : void 0;
-  return (0, B.jsxs)(`div`, {
-    className: ri,
+    } = ii(c, n, r, i),
+    m = ro(),
+    h = $r(),
+    g = a == `aboutthegame` ? (0, H.jsx)(ai, { children: j(eo(s)) }) : void 0;
+  return (0, H.jsxs)(`div`, {
+    className: ti,
     children: [
-      a == `aboutthegame` && (0, B.jsx)(so, {}),
-      a == `aboutthegame` && !h && (0, B.jsx)(co, {}),
-      (0, B.jsxs)(
-        he,
+      a == `aboutthegame` && (0, H.jsx)(io, {}),
+      a == `aboutthegame` && !h && (0, H.jsx)(ao, {}),
+      (0, H.jsxs)(
+        pe,
         {
           children: [
             ` `,
-            (0, B.jsx)(z.Suspense, {
+            (0, H.jsx)(V.Suspense, {
               fallback: null,
-              children: (0, B.jsx)(Zr.Provider, {
+              children: (0, H.jsx)(Yr.Provider, {
                 value: o,
-                children: (0, B.jsx)(m, {
+                children: (0, H.jsx)(m, {
                   language: u,
                   mapValues: d,
                   languages: l,
@@ -2031,124 +2029,124 @@ function ao(e) {
     ],
   });
 }
-function oo() {
-  return ti() ? io : Za;
+function ro() {
+  return $r() ? to : Ja;
 }
-function so() {
-  let e = ti(),
-    t = li();
-  return (0, B.jsx)(O, {
+function io() {
+  let e = $r(),
+    t = si();
+  return (0, H.jsx)(A, {
     style: { width: `fit-content` },
     checked: e,
-    label: k(`#StoreAdmin_GameDescription_UseRichEditor`),
+    label: j(`#StoreAdmin_GameDescription_UseRichEditor`),
     onChange: t,
   });
 }
-function co() {
-  return (0, B.jsxs)(`div`, {
+function ao() {
+  return (0, H.jsxs)(`div`, {
     children: [
       He(
         `#StoreAdmin_GameDescription_PlainEditorImageInstructions1`,
-        (0, B.jsx)(Oe, { className: `inline_svg` }),
+        (0, H.jsx)(Oe, { className: `inline_svg` }),
       ),
-      (0, B.jsx)(`br`, {}),
-      k(`#StoreAdmin_GameDescription_PlainEditorImageInstructions2`),
-      (0, B.jsx)(`br`, {}),
-      (0, B.jsx)(`br`, {}),
+      (0, H.jsx)(`br`, {}),
+      j(`#StoreAdmin_GameDescription_PlainEditorImageInstructions2`),
+      (0, H.jsx)(`br`, {}),
+      (0, H.jsx)(`br`, {}),
     ],
   });
 }
-var lo = `_36Mr-zFxrGg-`,
-  uo = `vDk4ZmssF0c-`,
-  fo = `D0pD3KsBa-k-`,
-  po = `FAhSNGdBt8k-`,
-  mo = `_8ETjP3g09U0-`,
-  ho = `_4LAwpd6wUqQ-`,
-  go = `dcVJ2J-ApVw-`;
-function _o(e) {
+var oo = `_36Mr-zFxrGg-`,
+  so = `vDk4ZmssF0c-`,
+  co = `D0pD3KsBa-k-`,
+  lo = `FAhSNGdBt8k-`,
+  uo = `_8ETjP3g09U0-`,
+  fo = `_4LAwpd6wUqQ-`,
+  po = `dcVJ2J-ApVw-`;
+function mo(e) {
   let { rgCreatorHomes: t, groupvanityinfo: n } = e,
-    [r, i] = (0, z.useState)(!0);
+    [r, i] = (0, V.useState)(!0);
   return (
-    (0, z.useEffect)(() => {
+    (0, V.useEffect)(() => {
       n
         ? (async () => {
-            (await Vr.AddGroupVanities(n), i(!1));
+            (await zr.AddGroupVanities(n), i(!1));
           })()
         : i(!1);
     }, [n]),
     r
       ? null
-      : (0, B.jsxs)(he, {
+      : (0, H.jsxs)(pe, {
           children: [
-            (0, B.jsxs)(`div`, {
+            (0, H.jsxs)(`div`, {
               className: `instructions`,
               children: [
-                (0, B.jsxs)(`h2`, {
+                (0, H.jsxs)(`h2`, {
                   children: [
-                    k(`#Create_Home_Title`),
+                    j(`#Create_Home_Title`),
                     ` `,
-                    (0, B.jsx)(`span`, {
+                    (0, H.jsx)(`span`, {
                       className: `small`,
-                      children: (0, B.jsx)(`a`, {
-                        href: `${m.STORE_BASE_URL}news/group/4145017/view/4578559379959234050`,
+                      children: (0, H.jsx)(`a`, {
+                        href: `${l.STORE_BASE_URL}news/group/4145017/view/4578559379959234050`,
                         target: `_blank`,
-                        children: k(`#AssetRequest_General_SeeDocs`),
+                        children: j(`#AssetRequest_General_SeeDocs`),
                       }),
                     }),
                   ],
                 }),
-                (0, B.jsx)(`hr`, {}),
+                (0, H.jsx)(`hr`, {}),
                 !t || t.length == 0
-                  ? (0, B.jsx)(`div`, {
-                      className: po,
-                      children: A(
+                  ? (0, H.jsx)(`div`, {
+                      className: lo,
+                      children: M(
                         `#Create_Home_None`,
-                        (0, B.jsx)(`a`, {
-                          href: `${m.PARTNER_BASE_URL}doc/store/creator_homepage`,
+                        (0, H.jsx)(`a`, {
+                          href: `${l.PARTNER_BASE_URL}doc/store/creator_homepage`,
                           target: `_blank`,
                         }),
-                        (0, B.jsx)(`a`, {
-                          href: `${m.PARTNER_BASE_URL}doc/store/franchise_pages`,
+                        (0, H.jsx)(`a`, {
+                          href: `${l.PARTNER_BASE_URL}doc/store/franchise_pages`,
                           target: `_blank`,
                         }),
                       ),
                     })
-                  : (0, B.jsx)(yo, { ...e, baseGameAppID: e.appid }),
+                  : (0, H.jsx)(go, { ...e, baseGameAppID: e.appid }),
               ],
             }),
-            (0, B.jsx)(`br`, {}),
-            (0, B.jsx)(`br`, {}),
+            (0, H.jsx)(`br`, {}),
+            (0, H.jsx)(`br`, {}),
           ],
         })
   );
 }
-function vo(e, t) {
+function ho(e, t) {
   if (e >= t) return [];
   let n = [];
   for (let r = e; r < t; r++) n.push(r);
   return n;
 }
-function yo(e) {
+function go(e) {
   let {
       rgCreatorHomes: t,
       oInputFeatured: n,
       creatorNames: r,
       baseGameAppID: i,
     } = e,
-    [a, o] = (0, z.useState)(() => {
+    [a, o] = (0, V.useState)(() => {
       if (n) return n;
       for (let e of r.rgFrachises) {
         let n = t.find((t) => t.linkname == e);
         if (n)
           return {
-            clan_account_id: new bn(n.clan_steamid).GetAccountID(),
+            clan_account_id: new he(n.clan_steamid).GetAccountID(),
             sort_order: `salesrank`,
             featured_appids: void 0,
           };
       }
       return { clan_account_id: 0 };
     }),
-    s = (0, z.useCallback)(
+    s = (0, V.useCallback)(
       (e, t) => {
         a.clan_account_id == -1
           ? o({
@@ -2163,19 +2161,19 @@ function yo(e) {
       },
       [a],
     ),
-    c = (0, z.useMemo)(() => {
+    c = (0, V.useMemo)(() => {
       if (a.clan_account_id == -1) {
         let e = new Set();
-        t.forEach((t) => e.add(new bn(t.clan_steamid).GetAccountID()));
+        t.forEach((t) => e.add(new he(t.clan_steamid).GetAccountID()));
         let n = [];
         return (
           e.forEach((e) => {
-            let t = Vr.GetClanInfoByClanAccountID(e);
+            let t = zr.GetClanInfoByClanAccountID(e);
             n.push({
               name: t?.group_name || `` + e,
               key: `clanid` + e,
-              contents: (0, B.jsx)(he, {
-                children: (0, B.jsx)(Oo, {
+              contents: (0, H.jsx)(pe, {
+                children: (0, H.jsx)(To, {
                   creatorHomeClanAccountID: e,
                   fnAddAppToFeaturedAppList: s,
                   baseGameAppID: i,
@@ -2189,41 +2187,41 @@ function yo(e) {
       }
       return null;
     }, [i, s, a.clan_account_id, a.featured_appids, t]);
-  return (0, B.jsxs)(`div`, {
+  return (0, H.jsxs)(`div`, {
     children: [
-      (0, B.jsx)(`div`, { children: k(`#Create_Home_Desc`) }),
-      (0, B.jsx)(`br`, {}),
-      (0, B.jsx)(`div`, {
-        className: lr,
-        children: k(`#Create_Home_SelectedSource`),
+      (0, H.jsx)(`div`, { children: j(`#Create_Home_Desc`) }),
+      (0, H.jsx)(`br`, {}),
+      (0, H.jsx)(`div`, {
+        className: sr,
+        children: j(`#Create_Home_SelectedSource`),
       }),
-      (0, B.jsx)(Do, { rgCreatorHomes: t, oFeatured: a, fnSetFeatured: o }),
-      (0, B.jsx)(`div`, {
+      (0, H.jsx)(wo, { rgCreatorHomes: t, oFeatured: a, fnSetFeatured: o }),
+      (0, H.jsx)(`div`, {
         style: { display: `flex`, flexDirection: `column` },
-        className: cr,
+        className: or,
         children: a.clan_account_id
-          ? (0, B.jsx)(B.Fragment, {
+          ? (0, H.jsx)(H.Fragment, {
               children:
                 a.clan_account_id > 0
-                  ? (0, B.jsx)(Oo, {
+                  ? (0, H.jsx)(To, {
                       creatorHomeClanAccountID: a.clan_account_id,
                       fnAddAppToFeaturedAppList: s,
                       baseGameAppID: i,
                       rgFeaturedList: a.featured_appids,
                     })
-                  : (0, B.jsx)(Yn, { tabs: c }),
+                  : (0, H.jsx)(qn, { tabs: c }),
             })
-          : (0, B.jsx)(`span`, { children: k(`#Create_Home_Selected_None`) }),
+          : (0, H.jsx)(`span`, { children: j(`#Create_Home_Selected_None`) }),
       }),
-      (0, B.jsxs)(`div`, {
+      (0, H.jsxs)(`div`, {
         className: void 0,
         children: [
           !!(
             a.clan_account_id || a.featured_creator_clan_account_id?.length > 0
           ) &&
-            (0, B.jsxs)(B.Fragment, {
+            (0, H.jsxs)(H.Fragment, {
               children: [
-                (0, B.jsx)(Co, {
+                (0, H.jsx)(bo, {
                   rgFeaturedList: a.featured_appids,
                   strFeaturedFirstAppToken: a.featured_first_app_token,
                   rgFeaturedClanList: a.featured_creator_clan_account_id,
@@ -2236,33 +2234,33 @@ function yo(e) {
                     });
                   },
                 }),
-                (0, B.jsx)(ko, { oFeatured: a, fnSetFeatured: o }),
+                (0, H.jsx)(Eo, { oFeatured: a, fnSetFeatured: o }),
               ],
             }),
-          (0, B.jsx)(bo, { oFeatured: a }),
+          (0, H.jsx)(_o, { oFeatured: a }),
         ],
       }),
     ],
   });
 }
-function bo(e) {
+function _o(e) {
   let { oFeatured: t } = e,
-    [n, r] = (0, z.useState)(() => t?.featured_appids?.length || 0);
-  (0, z.useEffect)(() => {
+    [n, r] = (0, V.useState)(() => t?.featured_appids?.length || 0);
+  (0, V.useEffect)(() => {
     n < (t?.featured_appids?.length || 0) && r(t.featured_appids.length);
   }, [t, n]);
-  let i = vo(t?.featured_appids?.length || 0, n),
+  let i = ho(t?.featured_appids?.length || 0, n),
     a =
       !t?.featured_first_app_token ||
       t?.featured_first_app_token == `#Featured_App_None`;
-  return (0, B.jsxs)(B.Fragment, {
+  return (0, H.jsxs)(H.Fragment, {
     children: [
-      (0, B.jsx)(`input`, {
+      (0, H.jsx)(`input`, {
         type: `hidden`,
         name: `app[featured_creator_home][clan_account_id]`,
         value: t?.clan_account_id || 0,
       }),
-      (0, B.jsx)(
+      (0, H.jsx)(
         `input`,
         {
           type: `hidden`,
@@ -2272,24 +2270,24 @@ function bo(e) {
         a ? `empty` : `feating`,
       ),
       t?.clan_account_id
-        ? (0, B.jsxs)(B.Fragment, {
+        ? (0, H.jsxs)(H.Fragment, {
             children: [
-              (0, B.jsx)(`input`, {
+              (0, H.jsx)(`input`, {
                 type: `hidden`,
                 name: `app[featured_creator_home][sort_order]`,
                 value: t.sort_order || `salesrank`,
               }),
               t.featured_appids?.map((e, n) =>
-                (0, B.jsxs)(
-                  z.Fragment,
+                (0, H.jsxs)(
+                  V.Fragment,
                   {
                     children: [
-                      (0, B.jsx)(`input`, {
+                      (0, H.jsx)(`input`, {
                         type: `hidden`,
                         name: `app[featured_creator_home][featured_appids][${n}]`,
                         value: e,
                       }),
-                      (0, B.jsx)(`input`, {
+                      (0, H.jsx)(`input`, {
                         type: `hidden`,
                         name: `app[featured_creator_home][featured_creator_clan_account_id][${n}]`,
                         value: t.featured_creator_clan_account_id?.[n],
@@ -2301,22 +2299,22 @@ function bo(e) {
               ),
             ],
           })
-        : (0, B.jsx)(`input`, {
+        : (0, H.jsx)(`input`, {
             type: `hidden`,
             name: `app[featured_creator_home][sort_order]`,
             value: void 0,
           }),
       i.map((e) =>
-        (0, B.jsxs)(
-          z.Fragment,
+        (0, H.jsxs)(
+          V.Fragment,
           {
             children: [
-              (0, B.jsx)(`input`, {
+              (0, H.jsx)(`input`, {
                 type: `hidden`,
                 name: `app[featured_creator_home][featured_appids][${e}]`,
                 value: void 0,
               }),
-              (0, B.jsx)(`input`, {
+              (0, H.jsx)(`input`, {
                 type: `hidden`,
                 name: `app[featured_creator_home][featured_creator_clan_account_id][${e}]`,
                 value: void 0,
@@ -2329,25 +2327,25 @@ function bo(e) {
     ],
   });
 }
-var xo = { include_assets: !0, include_release: !0 };
-function So(e) {
+var vo = { include_assets: !0, include_release: !0 };
+function yo(e) {
   let {
       creatorHomeClanAccountID: t,
       rgFeaturedList: n,
       fnAddAppToFeaturedAppList: r,
       baseGameAppID: i,
     } = e,
-    a = Kr(),
-    [o, s] = (0, z.useState)(null),
-    c = pn(a, t, !0),
-    l = br(c, xo),
-    u = (0, z.useMemo)(
+    a = Wr(),
+    [o, s] = (0, V.useState)(null),
+    c = mn(a, t, !0),
+    l = vr(c, vo),
+    u = (0, V.useMemo)(
       () =>
         l != 1 && c
           ? c
               .filter((e) => e != i)
               .map((e) => {
-                let t = yr.Get().GetApp(e);
+                let t = _r.Get().GetApp(e);
                 return {
                   value: e,
                   label: `${t ? t.GetName() : ``} (Appid: ${e})`,
@@ -2357,74 +2355,74 @@ function So(e) {
       [c, l, i],
     );
   return !c || l == 1
-    ? (0, B.jsx)(Qn, { size: `small`, string: k(`#Loading`) })
-    : (0, B.jsxs)(`div`, {
-        className: mo,
+    ? (0, H.jsx)(Xn, { size: `small`, string: j(`#Loading`) })
+    : (0, H.jsxs)(`div`, {
+        className: uo,
         children: [
-          (0, B.jsx)(`div`, {
+          (0, H.jsx)(`div`, {
             className: `DialogLabel`,
-            children: k(`#Create_Home_ManuallyFeature`),
+            children: j(`#Create_Home_ManuallyFeature`),
           }),
-          (0, B.jsx)(`div`, { children: k(`#Create_Home_Select_App_Desc`) }),
-          (0, B.jsxs)(`div`, {
-            className: go,
+          (0, H.jsx)(`div`, { children: j(`#Create_Home_Select_App_Desc`) }),
+          (0, H.jsxs)(`div`, {
+            className: po,
             children: [
-              (0, B.jsx)(Wr._default, {
+              (0, H.jsx)(Hr._default, {
                 className: `react-select-container`,
                 classNamePrefix: `react-select`,
                 isSearchable: !0,
                 isMulti: !1,
-                placeholder: k(`#Create_Home_Select_App`),
+                placeholder: j(`#Create_Home_Select_App`),
                 options: u,
                 value: u.find((e) => e.value === o),
                 onChange: (e) => s(e.value),
                 controlShouldRenderValue: !!o,
               }),
-              (0, B.jsx)(st, {
+              (0, H.jsx)(ct, {
                 disabled: !o,
                 onClick: () => {
                   ((n && n.findIndex((e) => e === o) != -1) || r(t, o),
                     s(null));
                 },
-                children: k(`#Create_Home_Add_App`),
+                children: j(`#Create_Home_Add_App`),
               }),
             ],
           }),
         ],
       });
 }
-function Co(e) {
+function bo(e) {
   let {
     rgFeaturedList: t,
     rgFeaturedClanList: n,
     fnSetFeatureAppAndClans: r,
     strFeaturedFirstAppToken: i,
   } = e;
-  return (0, B.jsxs)(`div`, {
-    className: mo,
+  return (0, H.jsxs)(`div`, {
+    className: uo,
     children: [
-      (0, B.jsx)(`div`, {
+      (0, H.jsx)(`div`, {
         className: `DialogLabel`,
-        children: k(`#Create_Home_App_Featured`),
+        children: j(`#Create_Home_App_Featured`),
       }),
-      (0, B.jsxs)(`div`, {
+      (0, H.jsxs)(`div`, {
         style: { display: `flex`, flexDirection: `column` },
-        className: cr,
+        className: or,
         children: [
-          (0, B.jsx)(`p`, { children: k(`#Create_Home_App_Featured_Desc`) }),
+          (0, H.jsx)(`p`, { children: j(`#Create_Home_App_Featured_Desc`) }),
           !t || t.length == 0
-            ? (0, B.jsx)(`div`, { children: k(`#Create_Home_No_Featured`) })
-            : (0, B.jsx)(Gr, {
+            ? (0, H.jsx)(`div`, { children: j(`#Create_Home_No_Featured`) })
+            : (0, H.jsx)(Ur, {
                 items: t || [],
                 render: (e, a) =>
-                  (0, B.jsx)(
-                    To,
+                  (0, H.jsx)(
+                    So,
                     {
                       appid: e,
                       creatorClanID: n?.[a],
                       elEditor:
                         a == 0
-                          ? (0, B.jsx)(wo, {
+                          ? (0, H.jsx)(xo, {
                               strFeaturedFirstAppToken: i,
                               fnSetFeaturedFirstAppToken: (e) => r(t, n, e),
                             })
@@ -2440,9 +2438,9 @@ function Co(e) {
                 },
                 onMove: (e, a) => {
                   let o = [...t];
-                  ce(o, e, a);
+                  re(o, e, a);
                   let s;
-                  (n && ((s = [...n]), ce(s, e, a)), r(o, s, i));
+                  (n && ((s = [...n]), re(s, e, a)), r(o, s, i));
                 },
               }),
         ],
@@ -2450,44 +2448,44 @@ function Co(e) {
     ],
   });
 }
-function wo(e) {
+function xo(e) {
   let { strFeaturedFirstAppToken: t, fnSetFeaturedFirstAppToken: n } = e,
-    r = (0, z.useMemo)(() => {
+    r = (0, V.useMemo)(() => {
       let e = [];
       return (
-        e.push({ label: k(`#Featured_App_None`), data: null }),
+        e.push({ label: j(`#Featured_App_None`), data: null }),
         e.push({
-          label: k(`#Featured_App_Reason_Next`),
+          label: j(`#Featured_App_Reason_Next`),
           data: `#Featured_App_Reason_Next`,
         }),
         e.push({
-          label: k(`#Featured_App_Reason_Franchise`),
+          label: j(`#Featured_App_Reason_Franchise`),
           data: `#Featured_App_Reason_Franchise`,
         }),
         e.push({
-          label: k(`#Featured_App_Reason_Similar`),
+          label: j(`#Featured_App_Reason_Similar`),
           data: `#Featured_App_Reason_Similar`,
         }),
         e.push({
-          label: k(`#Featured_App_Reason_Upcoming`),
+          label: j(`#Featured_App_Reason_Upcoming`),
           data: `#Featured_App_Reason_Upcoming`,
         }),
         e.push({
-          label: k(`#Featured_App_Reason_YouMight`),
+          label: j(`#Featured_App_Reason_YouMight`),
           data: `#Featured_App_Reason_YouMight`,
         }),
         e.push({
-          label: k(`#Featured_App_Reason_LatestEdition`),
+          label: j(`#Featured_App_Reason_LatestEdition`),
           data: `#Featured_App_Reason_LatestEdition`,
         }),
         e
       );
     }, []);
-  return (0, B.jsx)(`div`, {
-    className: po,
-    children: (0, B.jsx)(Ee, {
-      label: k(`#Featured_App_Name`),
-      tooltip: k(`#Featured_App_Tooltip`),
+  return (0, H.jsx)(`div`, {
+    className: lo,
+    children: (0, H.jsx)(Ee, {
+      label: j(`#Featured_App_Name`),
+      tooltip: j(`#Featured_App_Tooltip`),
       rgOptions: r,
       selectedOption: t || null,
       onChange: (e) => {
@@ -2496,18 +2494,18 @@ function wo(e) {
     }),
   });
 }
-function To(e) {
+function So(e) {
   let { appid: t, elEditor: n, creatorClanID: r } = e,
-    [i] = Sr(t, xo),
-    a = (0, z.useMemo)(() => ({ id: t, type: `game` }), [t]),
-    o = (0, z.useMemo)(() => Eo(r), [r]);
-  return (0, B.jsxs)(`div`, {
-    className: fo,
+    [i] = br(t, vo),
+    a = (0, V.useMemo)(() => ({ id: t, type: `game` }), [t]),
+    o = (0, V.useMemo)(() => Co(r), [r]);
+  return (0, H.jsxs)(`div`, {
+    className: co,
     children: [
       i
-        ? (0, B.jsx)(`div`, {
-            className: lo,
-            children: (0, B.jsx)(qi, {
+        ? (0, H.jsx)(`div`, {
+            className: oo,
+            children: (0, H.jsx)(Gi, {
               capsule: a,
               imageType: `header`,
               bShowParentApp: !1,
@@ -2515,24 +2513,24 @@ function To(e) {
               bPreferAssetWithoutOverride: !1,
             }),
           })
-        : (0, B.jsxs)(`div`, {
-            className: uo,
+        : (0, H.jsxs)(`div`, {
+            className: so,
             children: [
-              (0, B.jsx)(`div`, {
-                children: k(`#Create_Home_Missing_Capsule`),
+              (0, H.jsx)(`div`, {
+                children: j(`#Create_Home_Missing_Capsule`),
               }),
-              (0, B.jsxs)(`div`, { children: [`appid: (`, t, `)`] }),
+              (0, H.jsxs)(`div`, { children: [`appid: (`, t, `)`] }),
             ],
           }),
       !!o &&
-        (0, B.jsxs)(`div`, {
+        (0, H.jsxs)(`div`, {
           className: `iLIDoOqGT1U-`,
           children: [
-            (0, B.jsx)(`div`, {
+            (0, H.jsx)(`div`, {
               className: `DialogLabel`,
-              children: k(`#Create_Home_App_FeaturedSource`),
+              children: j(`#Create_Home_App_FeaturedSource`),
             }),
-            (0, B.jsx)($t, {
+            (0, H.jsx)(en, {
               creatorID: o,
               bShowTagline: !1,
               bHideCreatorType: !0,
@@ -2545,43 +2543,43 @@ function To(e) {
     ],
   });
 }
-function Eo(e) {
+function Co(e) {
   return e
     ? {
-        name: Vr.GetClanInfoByClanAccountID(e)?.group_name || `(${e})`,
+        name: zr.GetClanInfoByClanAccountID(e)?.group_name || `(${e})`,
         clan_account_id: e,
         type: `developer`,
       }
     : null;
 }
-function Do(e) {
+function wo(e) {
   let { rgCreatorHomes: t, oFeatured: n, fnSetFeatured: r } = e,
-    i = (0, z.useMemo)(() => {
+    i = (0, V.useMemo)(() => {
       let e = new Set();
-      t.forEach((t) => e.add(new bn(t.clan_steamid).GetAccountID()));
+      t.forEach((t) => e.add(new he(t.clan_steamid).GetAccountID()));
       let n = [];
       return (
         n.push({
-          label: k(`#Create_Home_None_Selected`),
+          label: j(`#Create_Home_None_Selected`),
           data: 0,
-          tooltip: k(`#Create_Home_None_Selected_ttip`),
+          tooltip: j(`#Create_Home_None_Selected_ttip`),
         }),
         e.forEach((e) => {
-          let t = Vr.GetClanInfoByClanAccountID(e);
+          let t = zr.GetClanInfoByClanAccountID(e);
           n.push({ label: t?.group_name || `(${e})`, data: e });
         }),
         n.length > 2 &&
           n.push({
-            label: k(`#Create_Home_All_Creators`) + ` (?)`,
+            label: j(`#Create_Home_All_Creators`) + ` (?)`,
             data: -1,
-            tooltip: k(`#Create_Home_All_Creators_ttip`),
+            tooltip: j(`#Create_Home_All_Creators_ttip`),
           }),
         n
       );
     }, [t]);
-  return (0, B.jsx)(`div`, {
-    className: po,
-    children: (0, B.jsx)(Ee, {
+  return (0, H.jsx)(`div`, {
+    className: lo,
+    children: (0, H.jsx)(Ee, {
       rgOptions: i,
       selectedOption: n?.clan_account_id || 0,
       onChange: (e) => {
@@ -2596,66 +2594,66 @@ function Do(e) {
     }),
   });
 }
-function Oo(e) {
+function To(e) {
   let { creatorHomeClanAccountID: t } = e,
-    [n, r] = (0, z.useState)(() => Eo(t));
+    [n, r] = (0, V.useState)(() => Co(t));
   return (
-    (0, z.useEffect)(() => {
-      n?.clan_account_id != t && r(Eo(t));
+    (0, V.useEffect)(() => {
+      n?.clan_account_id != t && r(Co(t));
     }, [t, n?.clan_account_id]),
-    (0, B.jsxs)(`div`, {
+    (0, H.jsxs)(`div`, {
       className: void 0,
       children: [
-        (0, B.jsx)($t, {
+        (0, H.jsx)(en, {
           creatorID: n,
           bShowTagline: !0,
           bHideCreatorType: !0,
           bSmallFormat: !0,
           bHideFollowButton: !0,
         }),
-        (0, B.jsx)(`br`, {}),
-        (0, B.jsx)(So, { ...e }),
+        (0, H.jsx)(`br`, {}),
+        (0, H.jsx)(yo, { ...e }),
       ],
     })
   );
 }
-function ko(e) {
+function Eo(e) {
   let { oFeatured: t, fnSetFeatured: n } = e;
-  return (0, B.jsxs)(Ve, {
+  return (0, H.jsxs)(Ve, {
     children: [
-      (0, B.jsx)(`br`, {}),
-      (0, B.jsx)(`div`, {
+      (0, H.jsx)(`br`, {}),
+      (0, H.jsx)(`div`, {
         className: `DialogLabel`,
-        children: k(`#Create_Home_SortBy`),
+        children: j(`#Create_Home_SortBy`),
       }),
-      (0, B.jsxs)(`div`, {
+      (0, H.jsxs)(`div`, {
         style: { display: `flex`, flexDirection: `column` },
-        className: cr,
+        className: or,
         children: [
-          (0, B.jsx)(`p`, { children: k(`#Create_Home_SortBy_Desc`) }),
-          (0, B.jsxs)(`div`, {
-            className: ho,
+          (0, H.jsx)(`p`, { children: j(`#Create_Home_SortBy_Desc`) }),
+          (0, H.jsxs)(`div`, {
+            className: fo,
             children: [
-              (0, B.jsx)(ut, {
+              (0, H.jsx)(dt, {
                 checked: t.sort_order == `salesrank`,
                 controlled: !0,
                 onChange: (e) => e && n({ ...t, sort_order: `salesrank` }),
-                label: k(`#Create_Home_SortBy_Sales`),
-                tooltip: k(`#Create_Home_SortBy_Sales_ttip`),
+                label: j(`#Create_Home_SortBy_Sales`),
+                tooltip: j(`#Create_Home_SortBy_Sales_ttip`),
               }),
-              (0, B.jsx)(ut, {
+              (0, H.jsx)(dt, {
                 checked: t.sort_order == `releasedate`,
                 controlled: !0,
                 onChange: (e) => e && n({ ...t, sort_order: `releasedate` }),
-                label: k(`#Create_Home_SortBy_Release`),
-                tooltip: k(`#Create_Home_SortBy_Release_ttip`),
+                label: j(`#Create_Home_SortBy_Release`),
+                tooltip: j(`#Create_Home_SortBy_Release_ttip`),
               }),
-              (0, B.jsx)(ut, {
+              (0, H.jsx)(dt, {
                 checked: t.sort_order == `tags`,
                 controlled: !0,
                 onChange: (e) => e && n({ ...t, sort_order: `tags` }),
-                label: k(`#Create_Home_SortBy_Tag`),
-                tooltip: k(`#Create_Home_SortBy_Tag_ttip`),
+                label: j(`#Create_Home_SortBy_Tag`),
+                tooltip: j(`#Create_Home_SortBy_Tag_ttip`),
               }),
             ],
           }),
@@ -2664,14 +2662,14 @@ function ko(e) {
     ],
   });
 }
-var H = o(Xn());
-function Ao(e) {
-  let { data: t, isLoading: n } = Jt({
+var G = v(Jn());
+function Do(e) {
+  let { data: t, isLoading: n } = Yt({
     queryKey: [`useAppDLCListPartnerSite`, e],
     queryFn: async () => {
-      let t = `${m.PARTNER_BASE_URL}apps/ajaxgetdlc`,
-        n = { appid: e, sessionid: s() },
-        r = await H.default.get(t, { params: n });
+      let t = `${l.PARTNER_BASE_URL}apps/ajaxgetdlc`,
+        n = { appid: e, sessionid: d() },
+        r = await G.default.get(t, { params: n });
       if (r?.data?.success != 1)
         throw (
           `Fail to load DLC list for appid ` +
@@ -2685,17 +2683,17 @@ function Ao(e) {
   });
   return n ? null : t;
 }
-var jo = `AC7X8LBY40w-`,
-  Mo = `_0bsNxg5LTNk-`;
-function No(e) {
+var Oo = `AC7X8LBY40w-`,
+  ko = `_0bsNxg5LTNk-`;
+function Ao(e) {
   let { rgDLCSettings: t, parentAppID: n, dlcAppID: r } = e,
-    [i, a] = (0, z.useState)(() => t);
-  return (0, B.jsxs)(Rr, {
+    [i, a] = (0, V.useState)(() => t);
+  return (0, H.jsxs)(Ir, {
     children: [
-      (0, B.jsx)(`h2`, { children: k(`#DLC_Dependency_Title`) }),
-      (0, B.jsx)(`hr`, {}),
-      (0, B.jsx)(`p`, { children: k(`#DLC_Dependency_Desc`) }),
-      (0, B.jsx)(zo, {
+      (0, H.jsx)(`h2`, { children: j(`#DLC_Dependency_Title`) }),
+      (0, H.jsx)(`hr`, {}),
+      (0, H.jsx)(`p`, { children: j(`#DLC_Dependency_Desc`) }),
+      (0, H.jsx)(Io, {
         parentAppID: n,
         dlcAppID: r,
         fnSelectedDLCAppID: (e) => {
@@ -2703,22 +2701,22 @@ function No(e) {
             a([...i, { dlc_appid: e, config: `dlc_required` }]);
         },
       }),
-      (0, B.jsx)(Io, { rgDLCInfo: i, fnSetDLCInfo: a }),
-      (0, B.jsx)(Po, { rgDLCInfo: i }),
+      (0, H.jsx)(No, { rgDLCInfo: i, fnSetDLCInfo: a }),
+      (0, H.jsx)(jo, { rgDLCInfo: i }),
     ],
   });
 }
-function Po(e) {
+function jo(e) {
   let { rgDLCInfo: t } = e,
-    [n, r] = (0, z.useState)(() => t?.length || 0);
-  (0, z.useEffect)(() => {
+    [n, r] = (0, V.useState)(() => t?.length || 0);
+  (0, V.useEffect)(() => {
     t?.length > n && r(t.length);
   }, [n, t]);
-  let i = (0, z.useMemo)(() => {
+  let i = (0, V.useMemo)(() => {
     let e = [];
     for (let r = t.length || 0; r < n; ++r)
       e.push(
-        (0, B.jsx)(
+        (0, H.jsx)(
           `input`,
           { type: `hidden`, name: `app[dlc_dependency][${r}]`, value: void 0 },
           `dependancy_del` + r,
@@ -2726,19 +2724,19 @@ function Po(e) {
       );
     return e;
   }, [n, t]);
-  return (0, B.jsxs)(B.Fragment, {
+  return (0, H.jsxs)(H.Fragment, {
     children: [
       t?.map((e, t) =>
-        (0, B.jsxs)(
+        (0, H.jsxs)(
           `div`,
           {
             children: [
-              (0, B.jsx)(`input`, {
+              (0, H.jsx)(`input`, {
                 type: `hidden`,
                 name: `app[dlc_dependency][${t}][dlc_appid]`,
                 value: e.dlc_appid,
               }),
-              (0, B.jsx)(`input`, {
+              (0, H.jsx)(`input`, {
                 type: `hidden`,
                 name: `app[dlc_dependency][${t}][config]`,
                 value: e.config,
@@ -2752,55 +2750,55 @@ function Po(e) {
     ],
   });
 }
-var Fo = { include_assets: !0, include_release: !0 };
-function Io(e) {
-  let { rgDLCInfo: t, fnSetDLCInfo: r } = e;
-  return (0, B.jsx)(Gr, {
+var Mo = { include_assets: !0, include_release: !0 };
+function No(e) {
+  let { rgDLCInfo: t, fnSetDLCInfo: n } = e;
+  return (0, H.jsx)(Ur, {
     items: t,
-    render: (e, i) =>
-      (0, B.jsx)(
-        Ro,
+    render: (e, r) =>
+      (0, H.jsx)(
+        Fo,
         {
           dependency: e,
-          index: i,
+          index: r,
           fnSetDLCInfo: (e) => {
-            let a = [...t];
-            (n(a[i].dlc_appid == e.dlc_appid, `AppID don't match, what gives`),
+            let i = [...t];
+            (ee(i[r].dlc_appid == e.dlc_appid, `AppID don't match, what gives`),
               console.log(),
-              (a[i].config = e.config),
-              r(a));
+              (i[r].config = e.config),
+              n(i));
           },
         },
         `row` + e.dlc_appid,
       ),
     onDelete: (e) => {
-      let n = [...t];
-      (n.splice(e, 1), r(n));
+      let r = [...t];
+      (r.splice(e, 1), n(r));
     },
-    onReorder: (e) => r([...e]),
+    onReorder: (e) => n([...e]),
   });
 }
-var Lo = [
+var Po = [
   {
-    label: k(`#DLC_Dependency_Require`),
-    tooltip: k(`#DLC_Dependency_Require_ttip`),
+    label: j(`#DLC_Dependency_Require`),
+    tooltip: j(`#DLC_Dependency_Require_ttip`),
     data: `dlc_required`,
   },
   {
-    label: k(`#DLC_Dependency_Recommended`),
-    tooltip: k(`#DLC_Dependency_Recommended_ttip`),
+    label: j(`#DLC_Dependency_Recommended`),
+    tooltip: j(`#DLC_Dependency_Recommended_ttip`),
     data: `dlc_recommended`,
   },
 ];
-function Ro(e) {
+function Fo(e) {
   let { dependency: t, fnSetDLCInfo: n } = e;
-  return (0, B.jsx)(To, {
+  return (0, H.jsx)(So, {
     appid: t.dlc_appid,
-    elEditor: (0, B.jsx)(`div`, {
-      className: Mo,
-      children: (0, B.jsx)(Ee, {
-        label: k(`#DLC_Dependency_Relationship`),
-        rgOptions: Lo,
+    elEditor: (0, H.jsx)(`div`, {
+      className: ko,
+      children: (0, H.jsx)(Ee, {
+        label: j(`#DLC_Dependency_Relationship`),
+        rgOptions: Po,
         selectedOption: t.config,
         onChange: (e) => {
           if (t.config != e.data) {
@@ -2812,18 +2810,18 @@ function Ro(e) {
     }),
   });
 }
-function zo(e) {
+function Io(e) {
   let { parentAppID: t, fnSelectedDLCAppID: n, dlcAppID: r } = e,
-    [i, a] = (0, z.useState)(null),
-    o = Ao(t),
-    s = br(o, Fo),
-    c = (0, z.useMemo)(
+    [i, a] = (0, V.useState)(null),
+    o = Do(t),
+    s = vr(o, Mo),
+    c = (0, V.useMemo)(
       () =>
         s != 1 && o
           ? o
               .filter((e) => e != r)
               .map((e) => {
-                let t = yr.Get().GetApp(e);
+                let t = _r.Get().GetApp(e);
                 return {
                   value: e,
                   label: `${t ? t.GetName() : ``} (Appid: ${e})`,
@@ -2833,75 +2831,75 @@ function zo(e) {
       [s, o, r],
     );
   return !o || s == 1
-    ? (0, B.jsx)(Qn, { size: `small`, string: k(`#Loading`) })
-    : (0, B.jsxs)(`div`, {
-        className: jo,
+    ? (0, H.jsx)(Xn, { size: `small`, string: j(`#Loading`) })
+    : (0, H.jsxs)(`div`, {
+        className: Oo,
         children: [
-          (0, B.jsx)(Wr._default, {
+          (0, H.jsx)(Hr._default, {
             className: `react-select-container`,
             classNamePrefix: `react-select`,
             isSearchable: !0,
             isMulti: !1,
-            placeholder: k(`#Create_Home_Select_App`),
+            placeholder: j(`#Create_Home_Select_App`),
             options: c,
             value: c.find((e) => e.value === i),
             onChange: (e) => a(e.value),
           }),
-          (0, B.jsx)(D, {
+          (0, H.jsx)(k, {
             disabled: !i,
             onClick: () => {
               (n(i), a(void 0));
             },
-            children: k(`#DLC_Dependency_Select`),
+            children: j(`#DLC_Dependency_Select`),
           }),
         ],
       });
 }
-var Bo = `_6R-zrM08IHs-`,
-  Vo = `FPLX-MeuvWI-`,
-  Ho = `Z25dbXSGb28-`,
-  Uo = `R5809O-0rqM-`,
-  Wo = `HmHoLhmfJjE-`;
-function Go(e) {
+var Lo = `_6R-zrM08IHs-`,
+  Ro = `FPLX-MeuvWI-`,
+  zo = `Z25dbXSGb28-`,
+  Bo = `R5809O-0rqM-`,
+  Vo = `HmHoLhmfJjE-`;
+function Ho(e) {
   let { rgDLC: t, parentappid: n } = e,
-    [r, i] = z.useState(t ? [...t] : []),
-    [a, o] = z.useState([]);
-  z.useEffect(() => {
+    [r, i] = V.useState(t ? [...t] : []),
+    [a, o] = V.useState([]);
+  V.useEffect(() => {
     i(e?.rgDLC ? [...e.rgDLC] : []);
   }, [e]);
   let s = (e) => {
     let t = [...r];
     ((t[e].bDeleted = !0), i(t));
   };
-  z.useEffect(() => {
+  V.useEffect(() => {
     let e = [],
       n = 0;
     for (
       r.forEach((t) => {
         t.bDeleted ||
           (e.push(
-            z.createElement(`input`, {
+            V.createElement(`input`, {
               type: `hidden`,
               name: `app[related_items][dlc][${n}][appid]`,
               value: t.appid,
             }),
           ),
           e.push(
-            z.createElement(`input`, {
+            V.createElement(`input`, {
               type: `hidden`,
               name: `app[related_items][dlc][${n}][itemid]`,
               value: t.itemid,
             }),
           ),
           e.push(
-            z.createElement(`input`, {
+            V.createElement(`input`, {
               type: `hidden`,
               name: `app[related_items][dlc][${n}][highlight]`,
               value: n == 0 && t.highlight ? t.highlight : ``,
             }),
           ),
           e.push(
-            z.createElement(`input`, {
+            V.createElement(`input`, {
               type: `hidden`,
               name: `app[related_items][dlc][${n}][highlight_reason]`,
               value: n == 0 && t.highlight_reason ? t.highlight_reason : ``,
@@ -2911,7 +2909,7 @@ function Go(e) {
       });
       n < t.length;
     ) {
-      let t = z.createElement(`input`, {
+      let t = V.createElement(`input`, {
         type: `hidden`,
         name: `app[related_items][dlc][${n}]`,
         value: ``,
@@ -2931,11 +2929,11 @@ function Go(e) {
         (n[e].highlight_reason = t.highlight_reason),
         i(n));
     },
-    u = (0, B.jsx)(D, {
-      className: Wo,
+    u = (0, H.jsx)(k, {
+      className: Vo,
       onClick: (e) =>
         $e(
-          (0, B.jsx)(Ko, {
+          (0, H.jsx)(Uo, {
             rgDLCItems: r,
             parentAppID: n,
             onSelected: (e, t, n, a) => {
@@ -2944,20 +2942,20 @@ function Go(e) {
               i(s);
             },
           }),
-          pe(e),
+          ue(e),
         ),
-      children: k(`#StoreAdmin_Add_DLC`) + `...`,
+      children: j(`#StoreAdmin_Add_DLC`) + `...`,
     });
-  return (0, B.jsxs)(B.Fragment, {
+  return (0, H.jsxs)(H.Fragment, {
     children: [
       u,
-      (0, B.jsx)(Gr, {
+      (0, H.jsx)(Ur, {
         items: r,
         onDelete: (e) => s(e),
         onMove: (e, t) => c(e, t),
         render: (e, t) =>
-          (0, B.jsx)(
-            qo,
+          (0, H.jsx)(
+            Wo,
             { item: e, index: t, fnUpdateHighlight: l },
             e?.itemid ?? e?.appid,
           ),
@@ -2966,30 +2964,30 @@ function Go(e) {
     ],
   });
 }
-function Ko(e) {
+function Uo(e) {
   let { closeModal: t, rgDLCItems: n, onSelected: r, parentAppID: i } = e,
-    [a, o] = z.useState(null),
+    [a, o] = V.useState(null),
     s = (e, t) => {
       o({ appid: e, itemid: t });
     },
-    [c] = Cr(a?.appid, 0, { include_basic_info: !0, include_assets: !0 }),
-    l = z.useCallback(
+    [c] = xr(a?.appid, 0, { include_basic_info: !0, include_assets: !0 }),
+    l = V.useCallback(
       (e) => {
         r(a?.appid, a?.itemid, c?.GetName(), e);
       },
       [a, r, c],
     );
-  return (0, B.jsxs)(Xe, {
-    title: k(`#StoreAdmin_Add_DLC`),
+  return (0, H.jsxs)(Xe, {
+    title: j(`#StoreAdmin_Add_DLC`),
     closeModal: t,
-    className: Vo,
+    className: Ro,
     children: [
-      (0, B.jsx)(ke, {
-        children: (0, B.jsxs)(`div`, {
-          className: Uo,
+      (0, H.jsx)(ke, {
+        children: (0, H.jsxs)(`div`, {
+          className: Bo,
           children: [
-            (0, B.jsx)(`div`, { children: k(`#StoreAdmin_Add_DLC_Desc`) }),
-            (0, B.jsx)(en, {
+            (0, H.jsx)(`div`, { children: j(`#StoreAdmin_Add_DLC_Desc`) }),
+            (0, H.jsx)(tn, {
               fnSetItemID: s,
               itemType: 0,
               fnFilterID: (e) =>
@@ -3000,15 +2998,15 @@ function Ko(e) {
               bRunQueryOnLoad: !0,
             }),
             !!a?.appid &&
-              (0, B.jsxs)(`div`, {
+              (0, H.jsxs)(`div`, {
                 className: `V1-59qaPkWA-`,
                 children: [
-                  (0, B.jsx)(`div`, {
+                  (0, H.jsx)(`div`, {
                     children: c?.GetName()
                       ? c.GetName() + ` (` + c.GetID() + `)`
                       : a.appid,
                   }),
-                  (0, B.jsx)(`img`, {
+                  (0, H.jsx)(`img`, {
                     src:
                       c?.GetAssets().GetSmallCapsuleURL() ||
                       c?.GetAssets().GetHeaderURL(),
@@ -3018,46 +3016,46 @@ function Ko(e) {
           ],
         }),
       }),
-      (0, B.jsxs)(Ye, {
-        className: Ho,
+      (0, H.jsxs)(Ye, {
+        className: zo,
         children: [
-          (0, B.jsx)(st, {
+          (0, H.jsx)(ct, {
             disabled: !a,
             onClick: () => {
               (l(!0), t && t());
             },
-            children: k(`#StoreAdmin_Add_To_Top`),
+            children: j(`#StoreAdmin_Add_To_Top`),
           }),
-          (0, B.jsx)(D, {
+          (0, H.jsx)(k, {
             disabled: !a,
             onClick: () => {
               (l(!1), t && t());
             },
-            children: k(`#StoreAdmin_Add_To_Bottom`),
+            children: j(`#StoreAdmin_Add_To_Bottom`),
           }),
-          (0, B.jsx)(D, {
+          (0, H.jsx)(k, {
             onClick: () => {
               t && t();
             },
-            children: k(`#Button_Cancel`),
+            children: j(`#Button_Cancel`),
           }),
         ],
       }),
     ],
   });
 }
-function qo(e) {
+function Wo(e) {
   let { item: t, index: n, fnUpdateHighlight: r } = e,
     i = !t.bRetired && !t.bUnlisted,
     a = n == 0 && i,
-    o = z.useMemo(
+    o = V.useMemo(
       () => [
-        { label: k(`#StoreAdmin_Highlight_NoneSelected`), data: `` },
-        { label: k(`#StoreAdmin_Highlight_New`), data: 1 },
-        { label: k(`#StoreAdmin_Highlight_ComingSoon`), data: 2 },
-        { label: k(`#StoreAdmin_Highlight_PlayerFavorite`), data: 3 },
-        { label: k(`#StoreAdmin_Highlight_Recommended`), data: 4 },
-        { label: k(`#StoreAdmin_Highlight_NewPlayer`), data: 5 },
+        { label: j(`#StoreAdmin_Highlight_NoneSelected`), data: `` },
+        { label: j(`#StoreAdmin_Highlight_New`), data: 1 },
+        { label: j(`#StoreAdmin_Highlight_ComingSoon`), data: 2 },
+        { label: j(`#StoreAdmin_Highlight_PlayerFavorite`), data: 3 },
+        { label: j(`#StoreAdmin_Highlight_Recommended`), data: 4 },
+        { label: j(`#StoreAdmin_Highlight_NewPlayer`), data: 5 },
       ],
       [],
     ),
@@ -3068,44 +3066,44 @@ function qo(e) {
       ((t.highlight_reason = e.data), r(n, t));
     };
   if (!t) return null;
-  let l = y(Bo, t.bDeleted && `wWwt59hM-dY-`, !i && `gsX5IuRSdVQ-`);
-  return (0, B.jsxs)(`div`, {
+  let l = b(Lo, t.bDeleted && `wWwt59hM-dY-`, !i && `gsX5IuRSdVQ-`);
+  return (0, H.jsxs)(`div`, {
     className: l,
     children: [
-      (0, B.jsx)(`a`, {
-        href: _.PARTNER_BASE_URL + `apps/landing/` + t.appid,
+      (0, H.jsx)(`a`, {
+        href: T.PARTNER_BASE_URL + `apps/landing/` + t.appid,
         children: t.name || t.appid,
       }),
       t.bRetired &&
-        (0, B.jsxs)(`span`, {
+        (0, H.jsxs)(`span`, {
           className: `KCA34Yd2Ii8-`,
-          children: [`(`, k(`#StoreAdmin_Retired`), `)`],
+          children: [`(`, j(`#StoreAdmin_Retired`), `)`],
         }),
       !t.bRetired &&
         t.bUnlisted &&
-        (0, B.jsxs)(`span`, {
+        (0, H.jsxs)(`span`, {
           className: `KCA34Yd2Ii8-`,
-          children: [`(`, k(`#StoreAdmin_Unlisted`), `)`],
+          children: [`(`, j(`#StoreAdmin_Unlisted`), `)`],
         }),
       a &&
-        (0, B.jsxs)(B.Fragment, {
+        (0, H.jsxs)(H.Fragment, {
           children: [
-            (0, B.jsx)(O, {
+            (0, H.jsx)(A, {
               className: `XiJaNY-2OMA-`,
               checked: t.highlight,
               onClick: s,
-              label: k(`#StoreAdmin_Highlight_Checkbox`),
+              label: j(`#StoreAdmin_Highlight_Checkbox`),
             }),
             t.highlight &&
-              (0, B.jsxs)(B.Fragment, {
+              (0, H.jsxs)(H.Fragment, {
                 children: [
-                  (0, B.jsx)(`div`, {
+                  (0, H.jsx)(`div`, {
                     className: `vp-rU-Vbl0M-`,
-                    children: k(`#StoreAdmin_Highlight_Reason`),
+                    children: j(`#StoreAdmin_Highlight_Reason`),
                   }),
-                  (0, B.jsx)(`div`, {
+                  (0, H.jsx)(`div`, {
                     className: `_3olLFH72leE-`,
-                    children: (0, B.jsx)(Me, {
+                    children: (0, H.jsx)(Me, {
                       rgOptions: o,
                       onChange: c,
                       selectedOption: t.highlight_reason
@@ -3120,23 +3118,23 @@ function qo(e) {
     ],
   });
 }
-var Jo = `-wR-IWHipyE-`;
-function Yo(e) {
+var Go = `-wR-IWHipyE-`;
+function Ko(e) {
   let { rgPinnedBundles: t, rgEnabledBundles: n } = e,
-    [r, i] = (0, z.useState)(t),
+    [r, i] = (0, V.useState)(t),
     a = n.filter((e) => r.findIndex((t) => t.bundleid === e.bundleid) === -1);
-  return (0, B.jsxs)(B.Fragment, {
+  return (0, H.jsxs)(H.Fragment, {
     children: [
-      (0, B.jsx)(Zo, {
+      (0, H.jsx)(Jo, {
         pinnedBundles: r,
         unpinnedBundles: a,
         setPinnedBundles: i,
       }),
-      (0, B.jsx)(Xo, { pinnedBundles: r, nInitialPinnedBundles: t.length }),
+      (0, H.jsx)(qo, { pinnedBundles: r, nInitialPinnedBundles: t.length }),
     ],
   });
 }
-function Xo(e) {
+function qo(e) {
   let { pinnedBundles: t, nInitialPinnedBundles: n } = e,
     r = 0,
     i = [];
@@ -3147,10 +3145,10 @@ function Xo(e) {
     } else i.push({ index: r, value: `` });
     r++;
   }
-  return (0, B.jsx)(`div`, {
+  return (0, H.jsx)(`div`, {
     className: void 0,
     children: i.map((e) =>
-      (0, B.jsx)(
+      (0, H.jsx)(
         `input`,
         {
           type: `hidden`,
@@ -3162,12 +3160,12 @@ function Xo(e) {
     ),
   });
 }
-function Zo(e) {
+function Jo(e) {
   let { pinnedBundles: t, unpinnedBundles: n, setPinnedBundles: r } = e;
-  return (0, B.jsxs)(`div`, {
+  return (0, H.jsxs)(`div`, {
     className: void 0,
     children: [
-      (0, B.jsx)(Qo, {
+      (0, H.jsx)(Yo, {
         unpinnedBundles: n,
         onChange: (e) => {
           let i = n.find((t) => t.bundleid === e.value);
@@ -3176,7 +3174,7 @@ function Zo(e) {
           r(a);
         },
       }),
-      (0, B.jsx)($o, {
+      (0, H.jsx)(Xo, {
         pinnedBundles: t,
         onDelete: (e) => {
           let n = [...t];
@@ -3191,76 +3189,76 @@ function Zo(e) {
     ],
   });
 }
-function Qo(e) {
+function Yo(e) {
   let { unpinnedBundles: t, onChange: n } = e,
     r = t.map((e) => ({ value: e.bundleid, label: e.name }));
-  return (0, B.jsx)(Wr._default, {
+  return (0, H.jsx)(Hr._default, {
     className: `react-select-container`,
     classNamePrefix: `react-select`,
     isSearchable: !0,
     isMulti: !1,
-    placeholder: k(`#PinnedBundles_Placeholder`),
+    placeholder: j(`#PinnedBundles_Placeholder`),
     options: r,
     onChange: n,
     controlShouldRenderValue: !1,
-    noOptionsMessage: () => k(`#PinnedBundles_NoOptions`),
+    noOptionsMessage: () => j(`#PinnedBundles_NoOptions`),
   });
 }
-function $o(e) {
+function Xo(e) {
   let { pinnedBundles: t, onDelete: n, onMove: r } = e;
   return t.length === 0
-    ? (0, B.jsx)(`div`, {
-        className: Jo,
-        children: k(`#PinnedBundles_NoPinnedBundles`),
+    ? (0, H.jsx)(`div`, {
+        className: Go,
+        children: j(`#PinnedBundles_NoPinnedBundles`),
       })
-    : (0, B.jsx)(Gr, {
+    : (0, H.jsx)(Ur, {
         items: t,
         onDelete: n,
         onMove: r,
         render: (e, t) =>
-          (0, B.jsx)(`div`, {
+          (0, H.jsx)(`div`, {
             className: void 0,
-            children: (0, B.jsxs)(`a`, {
-              href: `${_.PARTNER_BASE_URL}bundles/view/${e.bundleid}`,
+            children: (0, H.jsxs)(`a`, {
+              href: `${T.PARTNER_BASE_URL}bundles/view/${e.bundleid}`,
               children: [e.name, ` (`, e.bundleid, `)`],
             }),
           }),
       });
 }
-function es() {
+function Zo() {
   let e = new Map();
   return (
-    x(`current_prices`, `application_config`).forEach((t) => {
+    o(`current_prices`, `application_config`).forEach((t) => {
       e.set(t.packageid, t);
     }),
     e
   );
 }
-function ts() {
-  let [e, t] = (0, z.useState)(() => es());
+function Qo() {
+  let [e, t] = (0, V.useState)(() => Zo());
   return e;
 }
-var ns = o(cn()),
-  rs = 20,
-  is = 9e5,
-  as = `PackagePriceChanges`,
-  os = new Map();
-async function ss(e) {
+var $o = v(ln()),
+  es = 20,
+  ts = 9e5,
+  ns = `PackagePriceChanges`,
+  rs = new Map();
+async function is(e) {
   let t = { packageids: e.join(`,`) },
-    n = await H.default.get(
-      `${_.PARTNER_BASE_URL}pricing/admin/packagepricechanges`,
+    n = await G.default.get(
+      `${T.PARTNER_BASE_URL}pricing/admin/packagepricechanges`,
       { params: t, withCredentials: !0 },
     );
   if (!n || n.status != 200 || n.data?.success != 1)
-    throw `Load package price changes failed ${L(n).strErrorMsg}`;
+    throw `Load package price changes failed ${z(n).strErrorMsg}`;
   let r = new Map();
   return (
     n.data.packages?.forEach((e) => r.set(e.packageid, e)),
     e.map((e) => r.get(e) || { packageid: e, total_changes: 0, changes: [] })
   );
 }
-var cs = new ns.default((e) => ss(e), { cache: !1, maxBatchSize: rs });
-function ls(e, t) {
+var as = new $o.default((e) => is(e), { cache: !1, maxBatchSize: es });
+function os(e, t) {
   let n = new Map();
   return (
     t.forEach((t, r) => {
@@ -3268,23 +3266,23 @@ function ls(e, t) {
         ? n.set(t.data.packageid, t.data)
         : t.isError && n.set(e[r], { packageid: e[r], bLoadFailed: !0 });
     }),
-    n.size > 0 ? n : os
+    n.size > 0 ? n : rs
   );
 }
-function us(e) {
-  let t = (0, z.useMemo)(() => Array.from(new Set(e)).filter(Boolean), [e]),
-    n = (0, z.useCallback)((e) => ls(t, e), [t]);
+function ss(e) {
+  let t = (0, V.useMemo)(() => Array.from(new Set(e)).filter(Boolean), [e]),
+    n = (0, V.useCallback)((e) => os(t, e), [t]);
   return _e({
     queries: t.map((e) => ({
-      queryKey: [as, e],
-      queryFn: () => cs.load(e),
-      staleTime: is,
+      queryKey: [ns, e],
+      queryFn: () => as.load(e),
+      staleTime: ts,
       retry: 1,
     })),
     combine: n,
   });
 }
-var ds = class e {
+var cs = class e {
   m_mapPackageToPartners = new Map();
   GetMap() {
     return this.m_mapPackageToPartners;
@@ -3298,21 +3296,21 @@ var ds = class e {
   }
   constructor() {}
   Init() {
-    x(`package_to_paid_partners`, `application_config`).forEach((e) => {
+    o(`package_to_paid_partners`, `application_config`).forEach((e) => {
       (this.m_mapPackageToPartners.has(e.packageid) ||
         this.m_mapPackageToPartners.set(e.packageid, []),
         this.m_mapPackageToPartners.get(e.packageid).push(e.partnerid));
     });
   }
 };
-function fs() {
-  let [e, t] = (0, z.useState)(() => ds.Get().GetMap());
+function ls() {
+  let [e, t] = (0, V.useState)(() => cs.Get().GetMap());
   return e;
 }
-var ps = class e {
+var us = class e {
   m_rgMapProposal = new Map();
   m_nTotalItems = 0;
-  m_proposalAddRemoveCallback = new oe();
+  m_proposalAddRemoveCallback = new ae();
   GetProposals() {
     return Array.from(this.m_rgMapProposal.values());
   }
@@ -3326,13 +3324,13 @@ var ps = class e {
     let r = null;
     try {
       let i = new FormData();
-      (i.append(`sessionid`, s()),
+      (i.append(`sessionid`, d()),
         i.append(`packageid`, `` + e),
         i.append(`json`, `1`),
         i.append(`reason_code`, t.join(`,`) || ``),
         i.append(`email_message`, n));
-      let a = `${_.PARTNER_BASE_URL}packages/rejectpricing`,
-        o = await H.default.post(a, i, { withCredentials: !0 });
+      let a = `${T.PARTNER_BASE_URL}packages/rejectpricing`,
+        o = await G.default.post(a, i, { withCredentials: !0 });
       if (o.status == 200 && o.data?.success == 1)
         return (
           console.log(`Proposal for package ${e} successfully rejected`),
@@ -3340,9 +3338,9 @@ var ps = class e {
           this.m_proposalAddRemoveCallback.Dispatch(this.GetProposals()),
           !0
         );
-      r = L(o);
+      r = z(o);
     } catch (e) {
-      r = L(e);
+      r = z(e);
     }
     return (
       console.error(
@@ -3357,13 +3355,13 @@ var ps = class e {
     let r = null;
     try {
       let i = new FormData();
-      (i.append(`sessionid`, s()),
+      (i.append(`sessionid`, d()),
         i.append(`packageid`, `` + e),
         i.append(`json`, `1`),
         i.append(`proposalkey`, `` + n),
         i.append(`partner_will_publish`, t ? `1` : `0`));
-      let a = `${_.PARTNER_BASE_URL}packages/approvepricing`,
-        o = await H.default.post(a, i, { withCredentials: !0 });
+      let a = `${T.PARTNER_BASE_URL}packages/approvepricing`,
+        o = await G.default.post(a, i, { withCredentials: !0 });
       if (o.status == 200 && o.data?.success == 1)
         return (
           console.log(
@@ -3374,7 +3372,7 @@ var ps = class e {
           this.m_proposalAddRemoveCallback.Dispatch(this.GetProposals()),
           null
         );
-      if (((r = L(o)), o?.data?.output))
+      if (((r = z(o)), o?.data?.output))
         return (
           console.log(
             `CPriceProposalReviewRequiredStore::AcceptProposal message information:`,
@@ -3384,7 +3382,7 @@ var ps = class e {
           o.data.output
         );
     } catch (e) {
-      r = L(e);
+      r = z(e);
     }
     return (
       console.error(
@@ -3400,32 +3398,32 @@ var ps = class e {
     return ((e.s_Singleton ||= new e()), e.s_Singleton);
   }
   constructor() {
-    let e = x(`proposed_prices`, `application_config`);
+    let e = o(`proposed_prices`, `application_config`);
     (this.ValidateInputDefault(e) &&
       e.forEach((e) => this.m_rgMapProposal.set(e.packageid, e)),
-      (this.m_nTotalItems = x(`total_proposed_prices`, `application_config`)));
+      (this.m_nTotalItems = o(`total_proposed_prices`, `application_config`)));
   }
   ValidateInputDefault(e) {
     let t = e;
     return t && Array.isArray(t) && t.length > 0 && t[0].packageid > 0;
   }
 };
-(v([se], ps.prototype, `LoadMoreProposal`, null),
-  v([se], ps.prototype, `RejectProposal`, null),
-  v([se], ps.prototype, `AcceptProposal`, null));
-function ms() {
-  let [e, t] = (0, z.useState)(() => ps.Get().GetProposals());
-  return (ie(ps.Get().GetProposalListChange(), t), e);
+(e([se], us.prototype, `LoadMoreProposal`, null),
+  e([se], us.prototype, `RejectProposal`, null),
+  e([se], us.prototype, `AcceptProposal`, null));
+function ds() {
+  let [e, t] = (0, V.useState)(() => us.Get().GetProposals());
+  return (ce(us.Get().GetProposalListChange(), t), e);
 }
-function hs() {
+function fs() {
   return {
-    fnLoadMoreProposal: ps.Get().LoadMoreProposal,
-    fnRejectProposal: ps.Get().RejectProposal,
-    fnAcceptProposal: ps.Get().AcceptProposal,
+    fnLoadMoreProposal: us.Get().LoadMoreProposal,
+    fnRejectProposal: us.Get().RejectProposal,
+    fnAcceptProposal: us.Get().AcceptProposal,
   };
 }
-var gs = { include_release: !0 },
-  _s = (function (e) {
+var ps = { include_release: !0 },
+  ms = (function (e) {
     return (
       (e[(e.None = 0)] = `None`),
       (e[(e.Approved = 1)] = `Approved`),
@@ -3441,7 +3439,7 @@ var gs = { include_release: !0 },
       e
     );
   })({}),
-  vs = {
+  hs = {
     0: `None`,
     1: `Auto-Approvable`,
     2: `Contains Country-Override Pricing`,
@@ -3453,36 +3451,36 @@ var gs = { include_release: !0 },
     8: `Auto-Approval Failed`,
     9: `Price Raised and Lowered Recently`,
   },
-  ys = er();
-tr();
-var bs = ar();
-function xs(e) {
+  gs = Qn();
+$n();
+var _s = rr();
+function vs(e) {
   let t = [];
   return (
-    ys.forEach((n) => {
+    gs.forEach((n) => {
       e.proposed_prices.base_amounts.some((e) => e.amount.currency_code == n) ||
-        t.push(nr(n));
+        t.push(er(n));
     }),
-    bs.forEach((n) => {
-      let r = Wn(n);
+    _s.forEach((n) => {
+      let r = Un(n);
       e.proposed_prices.region_amounts.some((e) => e.name == r) ||
-        t.push(Un(n));
+        t.push(Hn(n));
     }),
     t
   );
 }
-function Ss(e) {
+function ys(e) {
   let t = [];
   return (
     e.proposed_prices.base_amounts.forEach((e) => {
-      ys.includes(e.amount.currency_code) ||
+      gs.includes(e.amount.currency_code) ||
         (console.log(`Unexpected currency code: ` + e.amount.currency_code, e),
         t.push(
           `Currency Code: "${e.amount.currency_code}" with price in cents ${e.amount.amount}`,
         ));
     }),
     e.proposed_prices.region_amounts.forEach((e) => {
-      bs.includes(Gn(e.name.toUpperCase())) ||
+      _s.includes(Wn(e.name.toUpperCase())) ||
         (console.log(
           `Unexpected region code: ${e.name} and currency code ${e.amount.currency_code} with price in cents ${e.amount.amount}`,
         ),
@@ -3491,36 +3489,36 @@ function Ss(e) {
     t
   );
 }
-function Cs(e, t, n) {
+function bs(e, t, n) {
   if (t) {
-    let n = Un(t);
+    let n = Hn(t);
     return e?.current_costs?.region_amounts?.find((e) => e.region == n)?.amount
       .amount;
   }
   return e?.current_costs?.base_amounts?.find((e) => e.currency_code == n)
     ?.amount;
 }
-function ws(e, t, n, r, i, a) {
+function xs(e, t, n, r, i, a) {
   r.price * 2.25 < t.amount.amount
     ? i.push({
-        strCurrency: n ? Un(n) : ir(t.amount.currency_code),
+        strCurrency: n ? Hn(n) : nr(t.amount.currency_code),
         nAmountCents: t.amount.amount,
         nPercent: Math.floor((t.amount.amount / r.price) * 100) - 100,
         nProposedPrice: t.amount.amount,
         nGuidancePrice: r.price,
-        nOriginalPrice: Cs(e, n, t.amount.currency_code),
+        nOriginalPrice: bs(e, n, t.amount.currency_code),
       })
     : r.price * 0.5 > t.amount.amount &&
       a.push({
-        strCurrency: n ? Un(n) : ir(t.amount.currency_code),
+        strCurrency: n ? Hn(n) : nr(t.amount.currency_code),
         nAmountCents: t.amount.amount,
         nPercent: 100 - Math.floor((t.amount.amount / r.price) * 100),
         nProposedPrice: t.amount.amount,
         nGuidancePrice: r.price,
-        nOriginalPrice: Cs(e, n, t.amount.currency_code),
+        nOriginalPrice: bs(e, n, t.amount.currency_code),
       });
 }
-function Ts(e, t, n, r) {
+function Ss(e, t, n, r) {
   let i = [],
     a = [],
     o = t.get(r.packageid);
@@ -3529,13 +3527,13 @@ function Ts(e, t, n, r) {
       let r =
         n.GetRecommendPrice(e, t.amount.currency_code) ||
         n.GetScaledRecommendedPrice(e, t.amount.currency_code);
-      ws(o, t, null, r, i, a);
+      xs(o, t, null, r, i, a);
     }),
     r.proposed_prices.region_amounts.map((t) => {
-      let r = Gn(t.name),
+      let r = Wn(t.name),
         s =
           n.GetRecommendPrice(e, 1, r) || n.GetScaledRecommendedPrice(e, 1, r);
-      ws(o, t, r, s, i, a);
+      xs(o, t, r, s, i, a);
     }),
     {
       rgAboveThreshold: i.sort((e, t) => t.nPercent - e.nPercent),
@@ -3543,144 +3541,144 @@ function Ts(e, t, n, r) {
     }
   );
 }
-function Es(e) {
+function Cs(e) {
   let t = Math.floor(Date.now() / 1e3);
   return e.BIsReleased() && e.GetReleaseDateRTime() + 2592e3 > t;
 }
-var Ds = `zOG1XzzITdA-`,
-  Os = `iMD58Fd55bk-`,
-  ks = `EdsCg4G3MUg-`,
-  As = `ri55DbWsjgk-`,
-  js = `YNa-ehVzPgs-`,
-  Ms = `ru3C9owQ0dQ-`,
-  Ns = `rSx6-CJXFJQ-`,
-  Ps = `_8xXDF-FrB4Q-`,
-  Fs = `Z-TW4aCKgBw-`,
-  Is = `Te-mu78zdY8-`,
-  Ls = `C50y3--9Ovo-`,
-  Rs = `Jpo8TgNpbDU-`,
-  zs = `Z0twxkNs3fo-`,
-  Bs = `_4DFOqvCxZ0M-`,
-  Vs = `_2uvPzzOBjGQ-`,
-  Hs = `V2gNAwo-rAo-`,
-  Us = `uhBx-lh9xBE-`,
-  Ws = `MUHP1uD5cv8-`,
-  Gs = `bExJGYkAOO4-`,
-  Ks = `J835g2r5JtI-`,
-  qs = `_2Q5cW4fR6qY-`,
-  Js = `pjPEgV6-L4c-`,
-  Ys = `aHq3Qp56Iqw-`,
-  Xs = `egFHzKpvYSg-`,
-  Zs = `FedvZtvNBCs-`,
-  Qs = `Bclh165t7PI-`,
-  $s = `e5JK4o9xxOA-`,
-  ec = `HKFPUvQHDoY-`,
-  tc = `_2SKkRcv78K0-`,
-  nc = `RLIhmx2oHpo-`,
-  rc = `BfJlny2q1AE-`,
-  ic = `-BITBWzdfck-`,
-  ac = `FE-HleGvmDk-`,
-  oc = `_-1qvnnTDKq4-`,
-  sc = `ho4dckBOcXU-`,
-  cc = `rcUCWq2ePhU-`,
-  lc = `gJJEDWy-t4M-`,
-  uc = `j2ku0FBs8AA-`,
-  dc = `lYCi0eLFt28-`,
-  fc = `vu8QBoNVfsc-`,
-  pc = `c5-r1yv9rgc-`,
-  mc = `Tc3W5o3bAjI-`,
-  hc = `ieaSqZ63d3w-`,
-  gc = `zNCKwmXcuPE-`,
-  _c = `eA7cHiBfOpQ-`,
-  vc = 2592e3;
-function yc(e) {
+var ws = `zOG1XzzITdA-`,
+  Ts = `iMD58Fd55bk-`,
+  Es = `EdsCg4G3MUg-`,
+  Ds = `ri55DbWsjgk-`,
+  Os = `YNa-ehVzPgs-`,
+  ks = `ru3C9owQ0dQ-`,
+  As = `rSx6-CJXFJQ-`,
+  js = `_8xXDF-FrB4Q-`,
+  Ms = `Z-TW4aCKgBw-`,
+  Ns = `Te-mu78zdY8-`,
+  Ps = `C50y3--9Ovo-`,
+  Fs = `Jpo8TgNpbDU-`,
+  Is = `Z0twxkNs3fo-`,
+  Ls = `_4DFOqvCxZ0M-`,
+  Rs = `_2uvPzzOBjGQ-`,
+  zs = `V2gNAwo-rAo-`,
+  Bs = `uhBx-lh9xBE-`,
+  Vs = `MUHP1uD5cv8-`,
+  Hs = `bExJGYkAOO4-`,
+  Us = `J835g2r5JtI-`,
+  Ws = `_2Q5cW4fR6qY-`,
+  Gs = `pjPEgV6-L4c-`,
+  Ks = `aHq3Qp56Iqw-`,
+  qs = `egFHzKpvYSg-`,
+  Js = `FedvZtvNBCs-`,
+  Ys = `Bclh165t7PI-`,
+  Xs = `e5JK4o9xxOA-`,
+  Zs = `HKFPUvQHDoY-`,
+  Qs = `_2SKkRcv78K0-`,
+  $s = `RLIhmx2oHpo-`,
+  ec = `BfJlny2q1AE-`,
+  tc = `-BITBWzdfck-`,
+  nc = `FE-HleGvmDk-`,
+  rc = `_-1qvnnTDKq4-`,
+  ic = `ho4dckBOcXU-`,
+  ac = `rcUCWq2ePhU-`,
+  oc = `gJJEDWy-t4M-`,
+  sc = `j2ku0FBs8AA-`,
+  cc = `lYCi0eLFt28-`,
+  lc = `vu8QBoNVfsc-`,
+  uc = `c5-r1yv9rgc-`,
+  dc = `Tc3W5o3bAjI-`,
+  fc = `ieaSqZ63d3w-`,
+  pc = `zNCKwmXcuPE-`,
+  mc = `eA7cHiBfOpQ-`,
+  hc = 2592e3;
+function gc(e) {
   let { packageID: t, priceChanges: n } = e,
     r = n?.changes?.[0];
-  return (0, B.jsxs)(`div`, {
-    className: ec,
+  return (0, H.jsxs)(`div`, {
+    className: Zs,
     children: [
-      (0, B.jsx)(bc, { priceChanges: n }),
-      (0, B.jsx)(`a`, {
-        href: `${_.PARTNER_BASE_URL}packages/pricehistory/${t}`,
+      (0, H.jsx)(_c, { priceChanges: n }),
+      (0, H.jsx)(`a`, {
+        href: `${T.PARTNER_BASE_URL}packages/pricehistory/${t}`,
         target: `_blank`,
         rel: `noreferrer`,
         children: `Show Package Price History`,
       }),
-      !!r && (0, B.jsx)(xc, { priceChanges: n }),
+      !!r && (0, H.jsx)(vc, { priceChanges: n }),
     ],
   });
 }
-function bc(e) {
+function _c(e) {
   let { priceChanges: t } = e;
   if (!t)
-    return (0, B.jsx)(`div`, {
-      className: tc,
+    return (0, H.jsx)(`div`, {
+      className: Qs,
       children: `Looking up published price changes...`,
     });
   if (t.bLoadFailed)
-    return (0, B.jsx)(`div`, {
-      className: nc,
+    return (0, H.jsx)(`div`, {
+      className: $s,
       children: `Could not load published price changes`,
     });
   let n = t.changes?.[0];
   if (!n)
-    return (0, B.jsx)(`div`, {
-      className: tc,
+    return (0, H.jsx)(`div`, {
+      className: Qs,
       children: `No previously published price change`,
     });
-  let r = Date.now() / 1e3 - n.time < vc;
-  return (0, B.jsx)(ft, {
-    toolTipContent: (0, B.jsx)(Sc, { priceChanges: t }),
+  let r = Date.now() / 1e3 - n.time < hc;
+  return (0, H.jsx)(pt, {
+    toolTipContent: (0, H.jsx)(yc, { priceChanges: t }),
     direction: `right`,
     nDelayShowMS: 150,
-    children: (0, B.jsxs)(`div`, {
-      className: y(rc, r && `Q6-Pa-7lTas-`),
-      children: [`Price last published `, E(n.time), ` (`, gt(n.time), `)`],
+    children: (0, H.jsxs)(`div`, {
+      className: b(ec, r && `Q6-Pa-7lTas-`),
+      children: [`Price last published `, O(n.time), ` (`, _t(n.time), `)`],
     }),
   });
 }
-function xc(e) {
+function vc(e) {
   let { priceChanges: t } = e,
     n = t.total_changes || 0;
-  return (0, B.jsxs)(`div`, {
-    className: ic,
+  return (0, H.jsxs)(`div`, {
+    className: tc,
     children: [n, ` published price `, n == 1 ? `change` : `changes`, ` total`],
   });
 }
-function Sc(e) {
+function yc(e) {
   let { priceChanges: t } = e,
     n = t.changes || [];
-  return (0, B.jsxs)(`div`, {
-    className: ac,
+  return (0, H.jsxs)(`div`, {
+    className: nc,
     children: [
-      (0, B.jsx)(`div`, {
-        className: oc,
+      (0, H.jsx)(`div`, {
+        className: rc,
         children: `Recent published price changes`,
       }),
-      (0, B.jsxs)(`table`, {
-        className: cc,
+      (0, H.jsxs)(`table`, {
+        className: ac,
         children: [
-          (0, B.jsx)(`thead`, {
-            children: (0, B.jsxs)(`tr`, {
-              className: lc,
+          (0, H.jsx)(`thead`, {
+            children: (0, H.jsxs)(`tr`, {
+              className: oc,
               children: [
-                (0, B.jsx)(`th`, { children: `Published` }),
-                (0, B.jsx)(`th`, { children: `USD` }),
-                (0, B.jsx)(`th`, { children: `Change` }),
-                (0, B.jsx)(`th`, { children: `Currencies` }),
-                (0, B.jsx)(`th`, { children: `By` }),
+                (0, H.jsx)(`th`, { children: `Published` }),
+                (0, H.jsx)(`th`, { children: `USD` }),
+                (0, H.jsx)(`th`, { children: `Change` }),
+                (0, H.jsx)(`th`, { children: `Currencies` }),
+                (0, H.jsx)(`th`, { children: `By` }),
               ],
             }),
           }),
-          (0, B.jsx)(`tbody`, {
+          (0, H.jsx)(`tbody`, {
             children: n.map((e, t) =>
-              (0, B.jsx)(Cc, { change: e }, `${e.time}_${t}`),
+              (0, H.jsx)(bc, { change: e }, `${e.time}_${t}`),
             ),
           }),
         ],
       }),
       t.total_changes > n.length &&
-        (0, B.jsxs)(`div`, {
+        (0, H.jsxs)(`div`, {
           className: `ho4dckBOcXU-`,
           children: [
             `Showing the last `,
@@ -3690,50 +3688,50 @@ function Sc(e) {
             ` published changes`,
           ],
         }),
-      (0, B.jsx)(`div`, {
-        className: sc,
+      (0, H.jsx)(`div`, {
+        className: ic,
         children: `Open the package price history for the full per-currency detail.`,
       }),
     ],
   });
 }
-function Cc(e) {
+function bc(e) {
   let { change: t } = e;
-  return (0, B.jsxs)(B.Fragment, {
+  return (0, H.jsxs)(H.Fragment, {
     children: [
-      (0, B.jsxs)(`tr`, {
-        className: uc,
+      (0, H.jsxs)(`tr`, {
+        className: sc,
         children: [
-          (0, B.jsxs)(`td`, {
+          (0, H.jsxs)(`td`, {
             children: [
-              E(t.time),
-              (0, B.jsx)(`div`, { className: dc, children: gt(t.time) }),
+              O(t.time),
+              (0, H.jsx)(`div`, { className: cc, children: _t(t.time) }),
             ],
           }),
-          (0, B.jsx)(`td`, {
-            className: fc,
+          (0, H.jsx)(`td`, {
+            className: lc,
             children: t.usd_amount ? ve(t.usd_amount, 1) : `--`,
           }),
-          (0, B.jsx)(`td`, { children: (0, B.jsx)(wc, { change: t }) }),
-          (0, B.jsxs)(`td`, {
-            className: pc,
+          (0, H.jsx)(`td`, { children: (0, H.jsx)(xc, { change: t }) }),
+          (0, H.jsxs)(`td`, {
+            className: uc,
             children: [
               t.currency_count || 0,
               !!t.country_count &&
-                (0, B.jsxs)(`span`, {
+                (0, H.jsxs)(`span`, {
                   children: [` +`, t.country_count, ` country`],
                 }),
             ],
           }),
-          (0, B.jsx)(`td`, {
-            children: (0, B.jsx)(Yr, { accountID: t.account }),
+          (0, H.jsx)(`td`, {
+            children: (0, H.jsx)(qr, { accountID: t.account }),
           }),
         ],
       }),
       !!t.notes &&
-        (0, B.jsx)(`tr`, {
+        (0, H.jsx)(`tr`, {
           className: `j2ku0FBs8AA-`,
-          children: (0, B.jsx)(`td`, {
+          children: (0, H.jsx)(`td`, {
             className: `_2cVW5YisORc-`,
             colSpan: 5,
             children: t.notes,
@@ -3742,26 +3740,26 @@ function Cc(e) {
     ],
   });
 }
-function wc(e) {
+function xc(e) {
   let { change: t } = e;
   if (!t.usd_amount)
-    return (0, B.jsx)(`span`, { className: gc, children: `no USD price` });
+    return (0, H.jsx)(`span`, { className: pc, children: `no USD price` });
   if (t.first_published)
-    return (0, B.jsx)(`span`, {
-      className: _c,
+    return (0, H.jsx)(`span`, {
+      className: mc,
       children: `first published price`,
     });
   if (!t.usd_previous)
-    return (0, B.jsx)(`span`, {
-      className: gc,
+    return (0, H.jsx)(`span`, {
+      className: pc,
       children: `previous USD price unknown`,
     });
   if (t.usd_amount == t.usd_previous)
-    return (0, B.jsx)(`span`, { className: gc, children: `USD unchanged` });
+    return (0, H.jsx)(`span`, { className: pc, children: `USD unchanged` });
   let n = t.usd_amount > t.usd_previous,
     r = Math.round(((t.usd_amount - t.usd_previous) / t.usd_previous) * 100);
-  return (0, B.jsxs)(`span`, {
-    className: n ? mc : hc,
+  return (0, H.jsxs)(`span`, {
+    className: n ? dc : fc,
     children: [
       n ? `▲` : `▼`,
       ` `,
@@ -3771,26 +3769,26 @@ function wc(e) {
     ],
   });
 }
-var Tc = `zDNB2F0lnUw-`,
-  Ec = `UuIVSy9RwhU-`;
-function Dc(e) {
+var Sc = `zDNB2F0lnUw-`,
+  Cc = `UuIVSy9RwhU-`;
+function wc(e) {
   let { proposal: t, mapCurrentPrices: n, oGuideline: r } = e,
-    { fnAcceptProposal: i } = hs(),
-    [a, o] = (0, z.useState)(!1),
-    [s, c] = (0, z.useState)(null),
-    [l] = xr(t.packageid, gs);
+    { fnAcceptProposal: i } = fs(),
+    [a, o] = (0, V.useState)(!1),
+    [s, c] = (0, V.useState)(null),
+    [l] = yr(t.packageid, ps);
   return a
-    ? (0, B.jsx)(`div`, {
-        children: (0, B.jsx)(Qn, {
+    ? (0, H.jsx)(`div`, {
+        children: (0, H.jsx)(Xn, {
           string: `Accepting`,
           size: `small`,
           position: `center`,
         }),
       })
-    : (0, B.jsxs)(`div`, {
-        className: Tc,
+    : (0, H.jsxs)(`div`, {
+        className: Sc,
         children: [
-          (0, B.jsxs)(D, {
+          (0, H.jsxs)(k, {
             onClick: async () => {
               (o(!0),
                 i(t.packageid, t.partner_will_publish, t.proposal_key)
@@ -3800,47 +3798,47 @@ function Dc(e) {
             children: [`Publish Proposal `, s ? ` (FORCE)` : ``],
           }),
           !!s &&
-            (0, B.jsxs)(`div`, {
+            (0, H.jsxs)(`div`, {
               children: [
                 `Publish failed with: `,
                 s,
                 `, publish again to bypass check`,
               ],
             }),
-          (0, B.jsx)(D, {
+          (0, H.jsx)(k, {
             onClick: (e) => {
               let i = [];
-              xs(t).length > 0 && i.push(`currency_missing`);
+              vs(t).length > 0 && i.push(`currency_missing`);
               let a = t.proposed_prices.base_amounts.find(
                   (e) => e.amount.currency_code == 1,
                 )?.amount.amount,
-                o = Ts(a, n, r, t);
+                o = Ss(a, n, r, t);
               ((o.rgAboveThreshold.length > 0 ||
                 o.rgBelowThreshold.length > 0) &&
                 i.push(`out_of_guideline`),
-                l && Es(l) && i.push(`within_30_days`),
-                $e((0, B.jsx)(kc, { proposal: t, errors: i }), pe(e)));
+                l && Cs(l) && i.push(`within_30_days`),
+                $e((0, H.jsx)(Ec, { proposal: t, errors: i }), ue(e)));
             },
             children: `Reject...`,
           }),
         ],
       });
 }
-var Oc = new Map([
+var Tc = new Map([
   [`within_30_days`, `Within 30 Days of Release`],
   [`currency_missing`, `Missing one or more currency`],
   [`out_of_guideline`, `One or more currency out of expected range`],
 ]);
-function kc(e) {
+function Ec(e) {
   let { proposal: t, closeModal: n, errors: r } = e,
-    [i, a] = (0, z.useState)(() => r),
-    [o, s] = (0, z.useState)(``),
-    { fnRejectProposal: c } = hs(),
+    [i, a] = (0, V.useState)(() => r),
+    [o, s] = (0, V.useState)(``),
+    { fnRejectProposal: c } = fs(),
     l = `Reject pricing proposal for package ${t.packageid}`,
-    u = _r();
+    u = hr();
   return u.bLoading
-    ? (0, B.jsx)(vr, { state: u, strDialogTitle: l, closeModal: n })
-    : (0, B.jsxs)(j, {
+    ? (0, H.jsx)(gr, { state: u, strDialogTitle: l, closeModal: n })
+    : (0, H.jsxs)(N, {
         strTitle: l,
         strDescription: `Select the appropriate reasons for rejecting this price proposal. Each will surface to the user in the reject email.`,
         bDisableBackgroundDismiss: !0,
@@ -3864,53 +3862,53 @@ function kc(e) {
               }));
         },
         children: [
-          (0, B.jsx)(at, { children: `Rejection type:` }),
-          Array.from(Oc.keys()).map((e) =>
-            (0, B.jsx)(
-              O,
+          (0, H.jsx)(ot, { children: `Rejection type:` }),
+          Array.from(Tc.keys()).map((e) =>
+            (0, H.jsx)(
+              A,
               {
                 checked: i.includes(e),
                 onChange: (t) => {
                   let n = i.filter((t) => t != e);
                   (t && n.push(e), a(n));
                 },
-                label: Oc.get(e),
+                label: Tc.get(e),
               },
               `check` + e,
             ),
           ),
-          (0, B.jsx)(`br`, {}),
-          (0, B.jsx)(`hr`, {}),
-          (0, B.jsx)(at, {
+          (0, H.jsx)(`br`, {}),
+          (0, H.jsx)(`hr`, {}),
+          (0, H.jsx)(ot, {
             children: `Optionally include custom message text in rejection email`,
           }),
-          (0, B.jsx)(`textarea`, {
+          (0, H.jsx)(`textarea`, {
             onChange: (e) => s(e.target.value),
             value: o,
-            className: Ec,
+            className: Cc,
           }),
         ],
       });
 }
-var Ac = `q-hOeY9tNP0-`,
-  jc = `PlELCJWOxlY-`,
-  Mc = `eVlaEM3Il5M-`,
-  Nc = `uapJQPy-OlM-`,
-  Pc = `vxSAzgYrmsQ-`,
-  Fc = `_6A0TgN0d89Y-`,
-  Ic = `xmqIJV-IszY-`,
-  Lc = `qMvgfUy26iw-`,
-  Rc = `SNe8yGihpL4-`,
-  zc = `SoRRfqI9a0E-`,
-  Bc = `xMqacDD-w8Q-`,
-  Vc = `vXxK9V2HCsE-`,
-  U = o(S(), 1),
-  Hc = class e extends U.Message {
+var Dc = `q-hOeY9tNP0-`,
+  Oc = `PlELCJWOxlY-`,
+  kc = `eVlaEM3Il5M-`,
+  Ac = `uapJQPy-OlM-`,
+  jc = `vxSAzgYrmsQ-`,
+  Mc = `_6A0TgN0d89Y-`,
+  Nc = `xmqIJV-IszY-`,
+  Pc = `qMvgfUy26iw-`,
+  Fc = `SNe8yGihpL4-`,
+  Ic = `SoRRfqI9a0E-`,
+  Lc = `xMqacDD-w8Q-`,
+  Rc = `vXxK9V2HCsE-`,
+  K = v(s(), 1),
+  zc = class e extends K.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.quicktext_id || h(e.M()),
-        U.Message.initialize(this, t, 0, -1, [6, 10, 11], null));
+        e.prototype.quicktext_id || u(e.M()),
+        K.Message.initialize(this, t, 0, -1, [6, 10, 11], null));
     }
     static sm_m;
     static sm_mbf;
@@ -3919,29 +3917,29 @@ var Ac = `q-hOeY9tNP0-`,
         (e.sm_m ||= {
           proto: e,
           fields: {
-            quicktext_id: { n: 1, br: w.readUint32, bw: t.writeUint32 },
-            requires_update: { n: 2, br: w.readBool, bw: t.writeBool },
-            title: { n: 3, br: w.readString, bw: t.writeString },
-            hidden: { n: 4, br: w.readBool, bw: t.writeBool },
-            approved: { n: 5, br: w.readBool, bw: t.writeBool },
+            quicktext_id: { n: 1, br: w.readUint32, bw: m.writeUint32 },
+            requires_update: { n: 2, br: w.readBool, bw: m.writeBool },
+            title: { n: 3, br: w.readString, bw: m.writeString },
+            hidden: { n: 4, br: w.readBool, bw: m.writeBool },
+            approved: { n: 5, br: w.readBool, bw: m.writeBool },
             help_request_types: {
               n: 6,
               r: !0,
               q: !0,
               br: w.readUint32,
               pbr: w.readPackedUint32,
-              bw: t.writeRepeatedUint32,
+              bw: m.writeRepeatedUint32,
             },
-            content: { n: 7, c: Uc },
-            button_text: { n: 8, br: w.readString, bw: t.writeString },
-            replacement: { n: 9, br: w.readBool, bw: t.writeBool },
+            content: { n: 7, c: Bc },
+            button_text: { n: 8, br: w.readString, bw: m.writeString },
+            replacement: { n: 9, br: w.readBool, bw: m.writeBool },
             payment_methods: {
               n: 10,
               r: !0,
               q: !0,
               br: w.readUint32,
               pbr: w.readPackedUint32,
-              bw: t.writeRepeatedUint32,
+              bw: m.writeRepeatedUint32,
             },
             appids: {
               n: 11,
@@ -3949,56 +3947,56 @@ var Ac = `q-hOeY9tNP0-`,
               q: !0,
               br: w.readUint32,
               pbr: w.readPackedUint32,
-              bw: t.writeRepeatedUint32,
+              bw: m.writeRepeatedUint32,
             },
-            escalation_level: { n: 12, br: w.readEnum, bw: t.writeEnum },
-            partner_only: { n: 13, br: w.readBool, bw: t.writeBool },
+            escalation_level: { n: 12, br: w.readEnum, bw: m.writeEnum },
+            partner_only: { n: 13, br: w.readBool, bw: m.writeBool },
           },
         }),
         e.sm_m
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= f(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= r(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return c(e.M(), t, n);
+      return f(e.M(), t, n);
     }
     static fromObject(t) {
-      return b(e.M(), t);
+      return i(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new U.BinaryReader(t),
+      let n = new K.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
-    static deserializeBinaryFromReader(t, n) {
-      return d(e.MBF(), t, n);
+    static deserializeBinaryFromReader(t, r) {
+      return n(e.MBF(), t, r);
     }
     serializeBinary() {
-      var t = new U.BinaryWriter();
+      var t = new K.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      C(e.M(), t, n);
+      p(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new U.BinaryWriter();
+      var t = new K.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CSupportData_QuickText`;
     }
   },
-  Uc = class e extends U.Message {
+  Bc = class e extends K.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.content || h(e.M()),
-        U.Message.initialize(this, t, 0, -1, void 0, null));
+        e.prototype.content || u(e.M()),
+        K.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -4007,58 +4005,58 @@ var Ac = `q-hOeY9tNP0-`,
         (e.sm_m ||= {
           proto: e,
           fields: {
-            content: { n: 1, br: w.readString, bw: t.writeString },
-            major_revision: { n: 2, br: w.readUint32, bw: t.writeUint32 },
-            minor_revision: { n: 3, br: w.readUint32, bw: t.writeUint32 },
-            author: { n: 4, br: w.readUint32, bw: t.writeUint32 },
-            last_update: { n: 5, br: w.readUint32, bw: t.writeUint32 },
-            language: { n: 6, br: w.readInt32, bw: t.writeInt32 },
+            content: { n: 1, br: w.readString, bw: m.writeString },
+            major_revision: { n: 2, br: w.readUint32, bw: m.writeUint32 },
+            minor_revision: { n: 3, br: w.readUint32, bw: m.writeUint32 },
+            author: { n: 4, br: w.readUint32, bw: m.writeUint32 },
+            last_update: { n: 5, br: w.readUint32, bw: m.writeUint32 },
+            language: { n: 6, br: w.readInt32, bw: m.writeInt32 },
           },
         }),
         e.sm_m
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= f(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= r(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return c(e.M(), t, n);
+      return f(e.M(), t, n);
     }
     static fromObject(t) {
-      return b(e.M(), t);
+      return i(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new U.BinaryReader(t),
+      let n = new K.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
-    static deserializeBinaryFromReader(t, n) {
-      return d(e.MBF(), t, n);
+    static deserializeBinaryFromReader(t, r) {
+      return n(e.MBF(), t, r);
     }
     serializeBinary() {
-      var t = new U.BinaryWriter();
+      var t = new K.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      C(e.M(), t, n);
+      p(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new U.BinaryWriter();
+      var t = new K.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CSupportData_QuickTextContent`;
     }
   },
-  Wc = class e extends U.Message {
+  Vc = class e extends K.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.quicktext_id || h(e.M()),
-        U.Message.initialize(this, t, 0, -1, void 0, null));
+        e.prototype.quicktext_id || u(e.M()),
+        K.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -4067,55 +4065,55 @@ var Ac = `q-hOeY9tNP0-`,
         (e.sm_m ||= {
           proto: e,
           fields: {
-            quicktext_id: { n: 1, br: w.readUint32, bw: t.writeUint32 },
-            language: { n: 2, br: w.readString, bw: t.writeString },
-            from_sql: { n: 3, br: w.readBool, bw: t.writeBool },
+            quicktext_id: { n: 1, br: w.readUint32, bw: m.writeUint32 },
+            language: { n: 2, br: w.readString, bw: m.writeString },
+            from_sql: { n: 3, br: w.readBool, bw: m.writeBool },
           },
         }),
         e.sm_m
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= f(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= r(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return c(e.M(), t, n);
+      return f(e.M(), t, n);
     }
     static fromObject(t) {
-      return b(e.M(), t);
+      return i(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new U.BinaryReader(t),
+      let n = new K.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
-    static deserializeBinaryFromReader(t, n) {
-      return d(e.MBF(), t, n);
+    static deserializeBinaryFromReader(t, r) {
+      return n(e.MBF(), t, r);
     }
     serializeBinary() {
-      var t = new U.BinaryWriter();
+      var t = new K.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      C(e.M(), t, n);
+      p(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new U.BinaryWriter();
+      var t = new K.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CSupportAgents_GetQuickText_Request`;
     }
   },
-  Gc = class e extends U.Message {
+  Hc = class e extends K.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.quicktext || h(e.M()),
-        U.Message.initialize(this, t, 0, -1, void 0, null));
+        e.prototype.quicktext || u(e.M()),
+        K.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -4124,55 +4122,55 @@ var Ac = `q-hOeY9tNP0-`,
         (e.sm_m ||= {
           proto: e,
           fields: {
-            quicktext: { n: 1, c: Hc },
-            english_reference: { n: 2, c: Uc },
-            localization_url: { n: 3, br: w.readString, bw: t.writeString },
+            quicktext: { n: 1, c: zc },
+            english_reference: { n: 2, c: Bc },
+            localization_url: { n: 3, br: w.readString, bw: m.writeString },
           },
         }),
         e.sm_m
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= f(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= r(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return c(e.M(), t, n);
+      return f(e.M(), t, n);
     }
     static fromObject(t) {
-      return b(e.M(), t);
+      return i(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new U.BinaryReader(t),
+      let n = new K.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
-    static deserializeBinaryFromReader(t, n) {
-      return d(e.MBF(), t, n);
+    static deserializeBinaryFromReader(t, r) {
+      return n(e.MBF(), t, r);
     }
     serializeBinary() {
-      var t = new U.BinaryWriter();
+      var t = new K.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      C(e.M(), t, n);
+      p(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new U.BinaryWriter();
+      var t = new K.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CSupportAgents_GetQuickText_Response`;
     }
   },
-  Kc = class e extends U.Message {
+  Uc = class e extends K.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.appid || h(e.M()),
-        U.Message.initialize(this, t, 0, -1, void 0, null));
+        e.prototype.appid || u(e.M()),
+        K.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -4181,14 +4179,14 @@ var Ac = `q-hOeY9tNP0-`,
         (e.sm_m ||= {
           proto: e,
           fields: {
-            appid: { n: 1, br: w.readUint32, bw: t.writeUint32 },
-            log_type: { n: 2, br: w.readString, bw: t.writeString },
-            version_string: { n: 3, br: w.readString, bw: t.writeString },
-            log_contents: { n: 4, br: w.readString, bw: t.writeString },
+            appid: { n: 1, br: w.readUint32, bw: m.writeUint32 },
+            log_type: { n: 2, br: w.readString, bw: m.writeString },
+            version_string: { n: 3, br: w.readString, bw: m.writeString },
+            log_contents: { n: 4, br: w.readString, bw: m.writeString },
             request_id: {
               n: 5,
               br: w.readUint64String,
-              bw: t.writeUint64String,
+              bw: m.writeUint64String,
             },
           },
         }),
@@ -4196,46 +4194,46 @@ var Ac = `q-hOeY9tNP0-`,
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= f(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= r(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return c(e.M(), t, n);
+      return f(e.M(), t, n);
     }
     static fromObject(t) {
-      return b(e.M(), t);
+      return i(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new U.BinaryReader(t),
+      let n = new K.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
-    static deserializeBinaryFromReader(t, n) {
-      return d(e.MBF(), t, n);
+    static deserializeBinaryFromReader(t, r) {
+      return n(e.MBF(), t, r);
     }
     serializeBinary() {
-      var t = new U.BinaryWriter();
+      var t = new K.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      C(e.M(), t, n);
+      p(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new U.BinaryWriter();
+      var t = new K.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CHelpRequestLogs_UploadUserApplicationLog_Request`;
     }
   },
-  qc = class e extends U.Message {
+  Wc = class e extends K.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.id || h(e.M()),
-        U.Message.initialize(this, t, 0, -1, void 0, null));
+        e.prototype.id || u(e.M()),
+        K.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -4244,53 +4242,53 @@ var Ac = `q-hOeY9tNP0-`,
         (e.sm_m ||= {
           proto: e,
           fields: {
-            id: { n: 1, br: w.readUint64String, bw: t.writeUint64String },
+            id: { n: 1, br: w.readUint64String, bw: m.writeUint64String },
           },
         }),
         e.sm_m
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= f(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= r(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return c(e.M(), t, n);
+      return f(e.M(), t, n);
     }
     static fromObject(t) {
-      return b(e.M(), t);
+      return i(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new U.BinaryReader(t),
+      let n = new K.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
-    static deserializeBinaryFromReader(t, n) {
-      return d(e.MBF(), t, n);
+    static deserializeBinaryFromReader(t, r) {
+      return n(e.MBF(), t, r);
     }
     serializeBinary() {
-      var t = new U.BinaryWriter();
+      var t = new K.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      C(e.M(), t, n);
+      p(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new U.BinaryWriter();
+      var t = new K.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CHelpRequestLogs_UploadUserApplicationLog_Response`;
     }
   },
-  Jc = class e extends U.Message {
+  Gc = class e extends K.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.appid || h(e.M()),
-        U.Message.initialize(this, t, 0, -1, void 0, null));
+        e.prototype.appid || u(e.M()),
+        K.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -4298,52 +4296,52 @@ var Ac = `q-hOeY9tNP0-`,
       return (
         (e.sm_m ||= {
           proto: e,
-          fields: { appid: { n: 1, br: w.readUint32, bw: t.writeUint32 } },
+          fields: { appid: { n: 1, br: w.readUint32, bw: m.writeUint32 } },
         }),
         e.sm_m
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= f(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= r(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return c(e.M(), t, n);
+      return f(e.M(), t, n);
     }
     static fromObject(t) {
-      return b(e.M(), t);
+      return i(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new U.BinaryReader(t),
+      let n = new K.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
-    static deserializeBinaryFromReader(t, n) {
-      return d(e.MBF(), t, n);
+    static deserializeBinaryFromReader(t, r) {
+      return n(e.MBF(), t, r);
     }
     serializeBinary() {
-      var t = new U.BinaryWriter();
+      var t = new K.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      C(e.M(), t, n);
+      p(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new U.BinaryWriter();
+      var t = new K.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CHelpRequestLogs_GetApplicationLogDemand_Request`;
     }
   },
-  Yc = class e extends U.Message {
+  Kc = class e extends K.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.request_id || h(e.M()),
-        U.Message.initialize(this, t, 0, -1, void 0, null));
+        e.prototype.request_id || u(e.M()),
+        K.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -4355,7 +4353,7 @@ var Ac = `q-hOeY9tNP0-`,
             request_id: {
               n: 1,
               br: w.readUint64String,
-              bw: t.writeUint64String,
+              bw: m.writeUint64String,
             },
           },
         }),
@@ -4363,58 +4361,58 @@ var Ac = `q-hOeY9tNP0-`,
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= f(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= r(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return c(e.M(), t, n);
+      return f(e.M(), t, n);
     }
     static fromObject(t) {
-      return b(e.M(), t);
+      return i(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new U.BinaryReader(t),
+      let n = new K.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
-    static deserializeBinaryFromReader(t, n) {
-      return d(e.MBF(), t, n);
+    static deserializeBinaryFromReader(t, r) {
+      return n(e.MBF(), t, r);
     }
     serializeBinary() {
-      var t = new U.BinaryWriter();
+      var t = new K.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      C(e.M(), t, n);
+      p(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new U.BinaryWriter();
+      var t = new K.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CHelpRequestLogs_GetApplicationLogDemand_Response`;
     }
   },
-  Xc;
+  qc;
 (function (e) {
   function t(e, t, n) {
-    return e.SendMsg(`SupportAgents.GetQuickText#1`, a(Wc, t, n), Gc, {
+    return e.SendMsg(`SupportAgents.GetQuickText#1`, _(Vc, t, n), Hc, {
       bConstMethod: !0,
       ePrivilege: 5,
       rgBrowserAPISites: [`community`],
     });
   }
   e.GetQuickText = t;
-})((Xc ||= {}));
-var Zc;
+})((qc ||= {}));
+var Jc;
 (function (e) {
   function t(e, t, n) {
     return e.SendMsg(
       `HelpRequestLogs.UploadUserApplicationLog#1`,
-      a(Kc, t, n),
-      qc,
+      _(Uc, t, n),
+      Wc,
       { ePrivilege: 1 },
     );
   }
@@ -4422,30 +4420,30 @@ var Zc;
   function n(e, t, n) {
     return e.SendMsg(
       `HelpRequestLogs.GetApplicationLogDemand#1`,
-      a(Jc, t, n),
-      Yc,
+      _(Gc, t, n),
+      Kc,
       { ePrivilege: 1 },
     );
   }
   e.GetApplicationLogDemand = n;
-})((Zc ||= {}));
-function Qc(e, t, n) {
-  return Jt({
+})((Jc ||= {}));
+function Yc(e, t, n) {
+  return Yt({
     queryKey: [`PartnerTickets`, e, t, n],
     queryFn: async () => {
       let r = { nPublisherId: e, eHelpIssue: t, eHelpRequestType: n };
       return (
-        await H.default.get(
-          `${_.PARTNER_BASE_URL}admin/ajaxfetchsupportticketforpartner`,
+        await G.default.get(
+          `${T.PARTNER_BASE_URL}admin/ajaxfetchsupportticketforpartner`,
           { params: r, withCredentials: !0 },
         )
       ).data.tickets;
     },
   });
 }
-function $c(e, t, n, r, i) {
-  let a = qt();
-  return Xt({
+function Xc(e, t, n, r, i) {
+  let a = Jt();
+  return Zt({
     mutationFn: async (a) => {
       i.fnSetLoading(!0);
       let o = new FormData();
@@ -4454,17 +4452,17 @@ function $c(e, t, n, r, i) {
         o.append(`appid`, `` + a.appid),
         o.append(`initial_text`, a.strRequestTitle),
         o.append(`issue_text`, a.strRequestBody),
-        o.append(`sessionid`, s()),
+        o.append(`sessionid`, d()),
         o.append(`steamid`, e),
         o.append(`publisherid_selected`, `` + t));
-      let c = await H.default.post(
-        `${_.PARTNER_BASE_URL}admin/ajaxcreatesupportticketforrequest/`,
+      let s = await G.default.post(
+        `${T.PARTNER_BASE_URL}admin/ajaxcreatesupportticketforrequest/`,
         o,
       );
-      if (c?.data?.success != 1)
+      if (s?.data?.success != 1)
         throw (
-          c?.data?.message && i.fnSetStrError(c?.data?.message),
-          c?.data?.message || `create ticket failed generic`
+          s?.data?.message && i.fnSetStrError(s?.data?.message),
+          s?.data?.message || `create ticket failed generic`
         );
     },
     onSuccess() {
@@ -4478,26 +4476,26 @@ function $c(e, t, n, r, i) {
     },
   });
 }
-var el = `c-Yi01qMXbU-`;
-function tl(e) {
+var Zc = `c-Yi01qMXbU-`;
+function Qc(e) {
   let { partnerID: t, setTicketCount: n } = e,
-    { data: r } = Qc(t, 920, 55),
-    [i, a] = (0, z.useState)(2);
+    { data: r } = Yc(t, 920, 55),
+    [i, a] = (0, V.useState)(2);
   return (
-    (0, z.useEffect)(() => {
+    (0, V.useEffect)(() => {
       r?.length > 0 && n(r?.length);
     }, [r, n]),
     !r || r.length == 0
       ? null
-      : (0, B.jsxs)(`div`, {
+      : (0, H.jsxs)(`div`, {
           children: [
-            (0, B.jsx)(`br`, {}),
-            (0, B.jsxs)(`h3`, { children: [`Tickets `, r.length, `:`] }),
+            (0, H.jsx)(`br`, {}),
+            (0, H.jsxs)(`h3`, { children: [`Tickets `, r.length, `:`] }),
             r
               .slice(0, i)
-              .map((e) => (0, B.jsx)(rl, { helpReq: e }, e.help_requestid)),
+              .map((e) => (0, H.jsx)(el, { helpReq: e }, e.help_requestid)),
             i < r.length &&
-              (0, B.jsxs)(`a`, {
+              (0, H.jsxs)(`a`, {
                 href: `#`,
                 onClick: () => a(r.length),
                 children: [`Show all `, r.length, ` Tickets`],
@@ -4506,104 +4504,104 @@ function tl(e) {
         })
   );
 }
-function nl(e) {
+function $c(e) {
   return e.startsWith(`HT`) && e.length === 14
     ? `${e.slice(0, 2)}-${e.slice(2, 6)}-${e.slice(6, 10)}-${e.slice(10)}`
     : e;
 }
-function rl(e) {
+function el(e) {
   let { helpReq: t } = e,
-    n = qr();
+    n = Gr();
   return n
-    ? (0, B.jsxs)(`div`, {
+    ? (0, H.jsxs)(`div`, {
         children: [
-          (0, B.jsxs)(`div`, {
-            className: y({
-              [el]: n.findIndex((e) => e.id === t.accountid) >= 0,
+          (0, H.jsxs)(`div`, {
+            className: b({
+              [Zc]: n.findIndex((e) => e.id === t.accountid) >= 0,
             }),
             children: [
               n.findIndex((e) => e.id == t.assigned_agent_accountid) >= 0
-                ? (0, B.jsxs)(B.Fragment, {
+                ? (0, H.jsxs)(H.Fragment, {
                     children: [
                       `Owned By: `,
-                      (0, B.jsx)(Yr, { accountID: t.assigned_agent_accountid }),
+                      (0, H.jsx)(qr, { accountID: t.assigned_agent_accountid }),
                       `,`,
                     ],
                   })
-                : (0, B.jsxs)(B.Fragment, {
+                : (0, H.jsxs)(H.Fragment, {
                     children: [
                       `Created by: `,
-                      (0, B.jsx)(Yr, { accountID: t.accountid }),
+                      (0, H.jsx)(qr, { accountID: t.accountid }),
                       `,`,
                     ],
                   }),
               `Created on `,
-              E(t.time_created),
+              O(t.time_created),
             ],
           }),
-          (0, B.jsx)(`br`, {}),
-          (0, B.jsx)(`p`, { children: t.issue_text }),
-          (0, B.jsx)(`div`, {}),
+          (0, H.jsx)(`br`, {}),
+          (0, H.jsx)(`p`, { children: t.issue_text }),
+          (0, H.jsx)(`div`, {}),
           !!(t.time_last_response && t.time_last_response > t.time_created) &&
-            (0, B.jsxs)(`div`, {
-              children: [`Last Update `, E(t.time_last_response)],
+            (0, H.jsxs)(`div`, {
+              children: [`Last Update `, O(t.time_last_response)],
             }),
-          (0, B.jsx)(`br`, {}),
-          (0, B.jsx)(`a`, {
-            href: `${_.HELP_BASE_URL}en/ticketmaster/ticket/${nl(t.reference_code)}`,
+          (0, H.jsx)(`br`, {}),
+          (0, H.jsx)(`a`, {
+            href: `${T.HELP_BASE_URL}en/ticketmaster/ticket/${$c(t.reference_code)}`,
             target: `_blank`,
             children: `Open Ticket`,
           }),
         ],
       })
-    : (0, B.jsx)(Qn, { size: `small` });
+    : (0, H.jsx)(Xn, { size: `small` });
 }
-function il(e) {
+function tl(e) {
   let { nAccountIDProposer: t, packageID: n, mapPartnerPaidByPackage: r } = e,
     i = r.get(n);
   return i
-    ? (0, B.jsx)(D, {
+    ? (0, H.jsx)(k, {
         onClick: (e) =>
           $e(
-            (0, B.jsx)(ol, {
+            (0, H.jsx)(rl, {
               nAccountIDProposer: t,
               packageID: n,
               partnerID: i[0],
             }),
-            pe(e),
+            ue(e),
           ),
         children: `Create Ticket`,
       })
-    : (0, B.jsx)(`div`, {
-        className: hr,
+    : (0, H.jsx)(`div`, {
+        className: pr,
         children: `Warning: Package isn't associated with a partner... Cannot create ticket`,
       });
 }
-var al = {};
-function ol(e) {
+var nl = {};
+function rl(e) {
   let { partnerID: t, packageID: n, closeModal: r, nAccountIDProposer: i } = e,
-    [a] = Xr(t),
-    [o] = xr(n, al),
-    s = (0, z.useMemo)(
-      () => bn.InitFromAccountID(i, _.EUNIVERSE).ConvertTo64BitString(),
+    [a] = Jr(t),
+    [o] = yr(n, nl),
+    s = (0, V.useMemo)(
+      () => he.InitFromAccountID(i, T.EUNIVERSE).ConvertTo64BitString(),
       [i],
     ),
-    [c, l] = (0, z.useState)(() => o?.GetAppID() || 0),
-    [u] = Sr(c, al),
-    [d, f] = (0, z.useState)(`Question about pricing for package ${n}`),
-    [p, m] = (0, z.useState)(``);
-  (0, z.useEffect)(() => {
+    [c, l] = (0, V.useState)(() => o?.GetAppID() || 0),
+    [u] = br(c, nl),
+    [d, f] = (0, V.useState)(`Question about pricing for package ${n}`),
+    [p, m] = (0, V.useState)(``);
+  (0, V.useEffect)(() => {
     o && c == 0 && l(o.GetAppID());
   }, [o, c]);
-  let h = _r(),
-    g = $c(s, t, 920, 55, h);
+  let h = hr(),
+    g = Xc(s, t, 920, 55, h);
   return h.bLoading
-    ? (0, B.jsx)(vr, {
+    ? (0, H.jsx)(gr, {
         state: h,
         strDialogTitle: `Create Ticket for Partner`,
         closeModal: r,
       })
-    : (0, B.jsxs)(j, {
+    : (0, H.jsxs)(N, {
         strTitle: `Create Ticket for Partner`,
         strDescription: `Create a pricing ticket for partner ${a?.name} (${t}) for Package ${n}. App ${u?.GetName() || ``} with ${c}. Please update ticket title and body`,
         bOKDisabled: !c || d.trim().length == 0 || p.trim().length == 0,
@@ -4613,21 +4611,21 @@ function ol(e) {
         onCancel: r,
         bDisableBackgroundDismiss: p.trim().length > 0,
         children: [
-          (0, B.jsx)(Se, {
+          (0, H.jsx)(Se, {
             type: `text`,
             label: `Ticket Title`,
             placeholder: `Enter Ticket Title`,
             value: d,
             onChange: (e) => f(e.currentTarget.value || ``),
           }),
-          (0, B.jsx)(at, { children: `Enter Ticket Body` }),
-          (0, B.jsx)(`textarea`, {
+          (0, H.jsx)(ot, { children: `Enter Ticket Body` }),
+          (0, H.jsx)(`textarea`, {
             value: p,
             onChange: (e) => m(e.currentTarget.value),
             cols: 80,
             rows: 20,
           }),
-          (0, B.jsx)(Se, {
+          (0, H.jsx)(Se, {
             type: `number`,
             label: `AppID to Associate with Ticket`,
             value: c,
@@ -4636,116 +4634,116 @@ function ol(e) {
         ],
       });
 }
-function sl(e) {
+function il(e) {
   let { proposal: t, mapPartnerPaidByPackage: n, mapPriceChanges: r } = e,
-    [i] = xr(t.packageid, gs),
-    [a] = xr(i?.GetIncludedAppIDsOrSelf()?.[0], gs),
-    o = `${_.PARTNER_BASE_URL}store/packagelanding/${t.packageid}`;
-  return (0, B.jsxs)(`div`, {
-    className: y(Rc, Os),
+    [i] = yr(t.packageid, ps),
+    [a] = yr(i?.GetIncludedAppIDsOrSelf()?.[0], ps),
+    o = `${T.PARTNER_BASE_URL}store/packagelanding/${t.packageid}`;
+  return (0, H.jsxs)(`div`, {
+    className: b(Fc, Ts),
     children: [
-      (0, B.jsxs)(`div`, {
-        className: zc,
+      (0, H.jsxs)(`div`, {
+        className: Ic,
         children: [
           i
-            ? (0, B.jsxs)(`span`, {
+            ? (0, H.jsxs)(`span`, {
                 children: [
-                  (0, B.jsx)(`a`, { href: o, children: i.GetName() }),
+                  (0, H.jsx)(`a`, { href: o, children: i.GetName() }),
                   ` `,
                   `(${t.packageid})`,
                 ],
               })
-            : (0, B.jsx)(`a`, { href: o, children: `Package ${t.packageid}` }),
-          a?.GetAppType() == 4 && (0, B.jsx)(`span`, { children: ` (DLC)` }),
-          a?.GetAppType() == 2 && (0, B.jsx)(`span`, { children: ` (MOD)` }),
+            : (0, H.jsx)(`a`, { href: o, children: `Package ${t.packageid}` }),
+          a?.GetAppType() == 4 && (0, H.jsx)(`span`, { children: ` (DLC)` }),
+          a?.GetAppType() == 2 && (0, H.jsx)(`span`, { children: ` (MOD)` }),
           a?.GetAppType() == 10 &&
-            (0, B.jsx)(`span`, { children: ` (HARDWARE)` }),
+            (0, H.jsx)(`span`, { children: ` (HARDWARE)` }),
         ],
       }),
-      (0, B.jsx)(`div`, {
+      (0, H.jsx)(`div`, {
         className: void 0,
         children:
           i && i.BIsVisible()
             ? `Release On: ` +
               (i.GetReleaseDateRTime()
-                ? E(i.GetReleaseDateRTime())
+                ? O(i.GetReleaseDateRTime())
                 : ` No Release date`)
             : `Store Visibility: Hidden`,
       }),
-      (0, B.jsx)(yc, {
+      (0, H.jsx)(gc, {
         packageID: t.packageid,
         priceChanges: r.get(t.packageid),
       }),
-      (0, B.jsx)(`div`, {
-        className: Bc,
-        children: (0, B.jsx)(Yr, { accountID: t.account }),
+      (0, H.jsx)(`div`, {
+        className: Lc,
+        children: (0, H.jsx)(qr, { accountID: t.account }),
       }),
-      (0, B.jsx)(Dc, { ...e }),
-      (0, B.jsx)(il, {
+      (0, H.jsx)(wc, { ...e }),
+      (0, H.jsx)(tl, {
         nAccountIDProposer: t.account_proposer,
         packageID: t.packageid,
         mapPartnerPaidByPackage: n,
       }),
-      (0, B.jsx)(cl, { packageID: t.packageid, mapPartnerPaidByPackage: n }),
+      (0, H.jsx)(al, { packageID: t.packageid, mapPartnerPaidByPackage: n }),
     ],
   });
 }
-function cl(e) {
+function al(e) {
   let { packageID: t, mapPartnerPaidByPackage: n } = e,
     r = n.get(t);
   return r
-    ? (0, B.jsx)(`div`, {
-        children: r.map((e) => (0, B.jsx)(ll, { partnerID: e }, `partner` + e)),
+    ? (0, H.jsx)(`div`, {
+        children: r.map((e) => (0, H.jsx)(ol, { partnerID: e }, `partner` + e)),
       })
     : null;
 }
-function ll(e) {
+function ol(e) {
   let { partnerID: t } = e,
-    [n] = Xr(t);
+    [n] = Jr(t);
   return n
-    ? (0, B.jsxs)(`a`, {
-        href: `${_.PARTNER_BASE_URL}admin/reviewpricesubmissions/?publisherID=${n.partnerid}`,
+    ? (0, H.jsxs)(`a`, {
+        href: `${T.PARTNER_BASE_URL}admin/reviewpricesubmissions/?publisherID=${n.partnerid}`,
         children: [n.name, ` (`, n.partnerid, `)`],
       })
     : null;
 }
-function ul(e) {
+function sl(e) {
   let { amountInCents: t, className: n } = e;
   return t
-    ? (0, B.jsx)(`div`, { className: n, children: W(t) })
-    : (0, B.jsx)(`div`, { className: n });
+    ? (0, H.jsx)(`div`, { className: n, children: q(t) })
+    : (0, H.jsx)(`div`, { className: n });
 }
-function W(e) {
+function q(e) {
   return e
-    ? (e / 100).toLocaleString(xn(), {
+    ? (e / 100).toLocaleString(bn(), {
         minimumFractionDigits: 2,
         maximumFractionDigits: 2,
       })
     : ``;
 }
-function dl(e) {
-  return (0, B.jsx)(`thead`, {
-    children: (0, B.jsxs)(`tr`, {
+function cl(e) {
+  return (0, H.jsx)(`thead`, {
+    children: (0, H.jsxs)(`tr`, {
       children: [
-        ys.map((e) =>
-          (0, B.jsx)(
+        gs.map((e) =>
+          (0, H.jsx)(
             `td`,
             {
-              children: (0, B.jsx)(Ue, {
-                toolTipContent: $n(e),
-                children: nr(e),
+              children: (0, H.jsx)(Ue, {
+                toolTipContent: Zn(e),
+                children: er(e),
               }),
             },
             `header` + e,
           ),
         ),
-        bs.map((e) =>
-          (0, B.jsx)(
+        _s.map((e) =>
+          (0, H.jsx)(
             `td`,
             {
-              children: (0, B.jsx)(Ue, {
-                toolTipContent: Hn(e),
-                children: Wn(e),
+              children: (0, H.jsx)(Ue, {
+                toolTipContent: Vn(e),
+                children: Un(e),
               }),
             },
             `header_region` + e,
@@ -4755,28 +4753,28 @@ function dl(e) {
     }),
   });
 }
-function fl(e) {
+function ll(e) {
   let { proposal: t, oGuideline: n, mapCurrentPrices: r } = e,
     i = r.get(t.packageid),
     a = t.proposed_prices.base_amounts.find((e) => e.amount.currency_code == 1)
       ?.amount.amount;
-  return (0, B.jsxs)(`tr`, {
+  return (0, H.jsxs)(`tr`, {
     children: [
-      ys.map((e) => {
+      gs.map((e) => {
         let r = n.GetRecommendPrice(a, e) || n.GetScaledRecommendedPrice(a, e);
-        return (0, B.jsx)(
-          pl,
+        return (0, H.jsx)(
+          ul,
           { eCurrencyCode: e, proposal: t, curPrice: i, guidePrice: r },
           t.packageid + `-` + e,
         );
       }),
-      bs.map((e) => {
-        let r = Kn(e),
+      _s.map((e) => {
+        let r = Gn(e),
           o =
             n.GetRecommendPrice(a, r, e) ||
             n.GetScaledRecommendedPrice(a, r, e);
-        return (0, B.jsx)(
-          ml,
+        return (0, H.jsx)(
+          dl,
           {
             eCurrencyCode: r,
             eRegionCode: e,
@@ -4790,59 +4788,59 @@ function fl(e) {
     ],
   });
 }
-function pl(e) {
+function ul(e) {
   let { eCurrencyCode: t, curPrice: n, proposal: r, guidePrice: i } = e,
     a = r.proposed_prices.base_amounts.find((e) => e.amount.currency_code == t),
     o = n?.current_costs?.base_amounts.find((e) => e.currency_code == t);
-  return (0, B.jsx)(hl, { proposed: a, originalAmount: o, guidePrice: i });
+  return (0, H.jsx)(fl, { proposed: a, originalAmount: o, guidePrice: i });
 }
-function ml(e) {
+function dl(e) {
   let { eRegionCode: t, curPrice: n, proposal: r, guidePrice: i } = e,
-    a = Wn(t),
+    a = Un(t),
     o = r.proposed_prices.region_amounts.find((e) => e.name == a),
     s = n?.current_costs?.region_amounts.find((e) => e.region == a);
-  return (0, B.jsx)(hl, {
+  return (0, H.jsx)(fl, {
     proposed: o,
     originalAmount: s?.amount,
     guidePrice: i,
   });
 }
-function hl(e) {
+function fl(e) {
   let { proposed: t, originalAmount: n, guidePrice: r } = e,
     i,
     a;
   return (
     t &&
       (r && r.price > t.amount.amount
-        ? ((i = Ic),
-          (a = `Suggested price ${W(r.price)} - ${Math.floor(100 - (t.amount.amount / r.price) * 100)}% ▼`))
+        ? ((i = Nc),
+          (a = `Suggested price ${q(r.price)} - ${Math.floor(100 - (t.amount.amount / r.price) * 100)}% ▼`))
         : r && r.price < t.amount.amount
-          ? ((i = Fc),
-            (a = `Suggested price ${W(r.price)} - ${Math.floor((t.amount.amount / r.price) * 100 - 100)}% ▲`))
+          ? ((i = Mc),
+            (a = `Suggested price ${q(r.price)} - ${Math.floor((t.amount.amount / r.price) * 100 - 100)}% ▲`))
           : n
             ? n.amount > t.amount.amount
-              ? (i = Pc)
-              : n.amount < t.amount.amount && (i = Nc)
-            : (i = Mc)),
-    (0, B.jsxs)(`td`, {
-      className: Vc,
+              ? (i = jc)
+              : n.amount < t.amount.amount && (i = Ac)
+            : (i = kc)),
+    (0, H.jsxs)(`td`, {
+      className: Rc,
       children: [
-        (0, B.jsx)(Ue, {
+        (0, H.jsx)(Ue, {
           toolTipContent: a,
-          children: (0, B.jsx)(ul, {
+          children: (0, H.jsx)(sl, {
             className: i,
             amountInCents: t?.amount.amount,
           }),
         }),
         n?.amount != t?.amount.amount &&
-          (0, B.jsx)(ul, { amountInCents: n?.amount }),
-        !n && (0, B.jsx)(`div`, { children: `--` }),
+          (0, H.jsx)(sl, { amountInCents: n?.amount }),
+        !n && (0, H.jsx)(`div`, { children: `--` }),
       ],
     })
   );
 }
-var gl = 2e4;
-function _l(e) {
+var pl = 2e4;
+function ml(e) {
   let {
       rgProposals: t,
       oGuideline: n,
@@ -4850,51 +4848,51 @@ function _l(e) {
       mapPartnerPaidByPackage: i,
       mapPriceChanges: a,
     } = e,
-    [o, s] = (0, z.useState)(!1),
-    [c, l] = (0, z.useState)(!0);
-  return (0, B.jsxs)(`div`, {
-    className: y(Ds),
+    [o, s] = (0, V.useState)(!1),
+    [c, l] = (0, V.useState)(!0);
+  return (0, H.jsxs)(`div`, {
+    className: b(ws),
     children: [
-      (0, B.jsxs)(Jr, {
+      (0, H.jsxs)(Kr, {
         title: `Reasons Auto-Publish is blocked`,
         children: [
-          (0, B.jsx)(`p`, {
+          (0, H.jsx)(`p`, {
             children: `This page will surface the reason why the package did not auto-publish and may require work to correct`,
           }),
-          (0, B.jsxs)(`ol`, {
-            className: Ms,
+          (0, H.jsxs)(`ol`, {
+            className: ks,
             children: [
-              (0, B.jsx)(`li`, {
-                className: Ns,
+              (0, H.jsx)(`li`, {
+                className: As,
                 children: `Missing Currencies`,
               }),
-              (0, B.jsx)(`li`, {
-                className: Ps,
+              (0, H.jsx)(`li`, {
+                className: js,
                 children: `Outside of acceptable threshold (more than 125% above or 50% below the guideline)`,
               }),
-              (0, B.jsx)(`li`, {
-                className: Fs,
+              (0, H.jsx)(`li`, {
+                className: Ms,
                 children: `USD Price doesn't match any guideline price point`,
               }),
-              (0, B.jsx)(`li`, {
-                className: Vs,
+              (0, H.jsx)(`li`, {
+                className: Rs,
                 children: `USD Price above 200$ USD`,
               }),
-              (0, B.jsx)(`li`, {
+              (0, H.jsx)(`li`, {
                 className: void 0,
                 children: `Raising Price during 30 days during launch window`,
               }),
-              (0, B.jsx)(`li`, {
+              (0, H.jsx)(`li`, {
                 className: void 0,
                 children: `Has Country specific pricing`,
               }),
             ],
           }),
-          (0, B.jsxs)(`p`, {
+          (0, H.jsxs)(`p`, {
             children: [
               `You can filter the list by choosing `,
-              (0, B.jsx)(`a`, {
-                href: `${_.PARTNER_BASE_URL}admin/reviewpricesubmissions/?myPartners=1`,
+              (0, H.jsx)(`a`, {
+                href: `${T.PARTNER_BASE_URL}admin/reviewpricesubmissions/?myPartners=1`,
                 children: `my partners`,
               }),
               ` view`,
@@ -4902,30 +4900,30 @@ function _l(e) {
           }),
         ],
       }),
-      (0, B.jsx)(O, {
+      (0, H.jsx)(A, {
         label: `Show All Price Comparison Rows`,
         tooltip: `Displays the price comparison rows for all of the section below.`,
         checked: o,
         onChange: s,
       }),
-      (0, B.jsx)(O, {
+      (0, H.jsx)(A, {
         label: `Show Prices with Open Tickets`,
         tooltip: `Displays the price comparison rows for those with open tickets against them.`,
         checked: c,
         onChange: l,
       }),
-      (0, B.jsx)(`div`, {
-        className: y(As),
-        children: (0, B.jsx)(`div`, {
-          className: Os,
+      (0, H.jsx)(`div`, {
+        className: b(Ds),
+        children: (0, H.jsx)(`div`, {
+          className: Ts,
           children: `Package Info`,
         }),
       }),
       t.map((e) =>
-        (0, B.jsx)(
+        (0, H.jsx)(
           `div`,
           {
-            children: (0, B.jsx)(vl, {
+            children: (0, H.jsx)(hl, {
               oGuideline: n,
               proposal: e,
               mapCurrentPrices: r,
@@ -4941,118 +4939,118 @@ function _l(e) {
     ],
   });
 }
-function vl(e) {
+function hl(e) {
   let { bShowWithOpenTickets: t } = e,
-    [n, r] = (0, z.useState)(0);
+    [n, r] = (0, V.useState)(0);
   return n > 0 && !t
     ? null
-    : (0, B.jsxs)(`div`, {
-        className: ks,
+    : (0, H.jsxs)(`div`, {
+        className: Es,
         children: [
-          (0, B.jsxs)(`div`, {
-            className: As,
+          (0, H.jsxs)(`div`, {
+            className: Ds,
             children: [
-              (0, B.jsx)(sl, { ...e }),
-              (0, B.jsx)(yl, { ...e, setOpenTicketCount: r }),
-              (0, B.jsx)(Ol, { ...e }),
+              (0, H.jsx)(il, { ...e }),
+              (0, H.jsx)(gl, { ...e, setOpenTicketCount: r }),
+              (0, H.jsx)(Tl, { ...e }),
             ],
           }),
-          (0, B.jsx)(Al, { ...e }),
+          (0, H.jsx)(Dl, { ...e }),
         ],
       });
 }
-function yl(e) {
+function gl(e) {
   let { proposal: t, setOpenTicketCount: n } = e,
     r = e.mapPartnerPaidByPackage.get(t.packageid)?.[0] || 0;
-  return (0, B.jsxs)(`div`, {
-    className: js,
+  return (0, H.jsxs)(`div`, {
+    className: Os,
     children: [
-      (0, B.jsx)(bl, { ...e }),
-      (0, B.jsx)(`div`, {
-        className: Rs,
+      (0, H.jsx)(_l, { ...e }),
+      (0, H.jsx)(`div`, {
+        className: Fs,
         children: `Web Auto-Approval Checks`,
       }),
-      (0, B.jsx)(Sl, { ...e }),
-      (0, B.jsx)(Cl, { ...e }),
-      (0, B.jsx)(kl, { ...e }),
-      (0, B.jsx)(wl, { ...e }),
-      (0, B.jsx)(xl, { ...e }),
-      (0, B.jsx)(tl, { partnerID: r, setTicketCount: n }),
+      (0, H.jsx)(yl, { ...e }),
+      (0, H.jsx)(bl, { ...e }),
+      (0, H.jsx)(El, { ...e }),
+      (0, H.jsx)(xl, { ...e }),
+      (0, H.jsx)(vl, { ...e }),
+      (0, H.jsx)(Qc, { partnerID: r, setTicketCount: n }),
     ],
   });
 }
-function bl(e) {
+function _l(e) {
   let { proposal: t } = e,
-    n = t.auto_approval_state || _s.None,
-    r = vs[n] || `Unknown (${n})`;
-  return (0, B.jsxs)(`div`, {
-    className: zs,
+    n = t.auto_approval_state || ms.None,
+    r = hs[n] || `Unknown (${n})`;
+  return (0, H.jsxs)(`div`, {
+    className: Is,
     children: [
-      (0, B.jsx)(`div`, {
-        className: Rs,
+      (0, H.jsx)(`div`, {
+        className: Fs,
         children: `Server Auto-Approval Checks`,
       }),
-      (0, B.jsx)(`div`, { className: Ls, children: r }),
+      (0, H.jsx)(`div`, { className: Ps, children: r }),
       !!t.auto_approval_notes &&
-        (0, B.jsxs)(`div`, {
+        (0, H.jsxs)(`div`, {
           className: `a-vQMUP7-qk-`,
           children: [`- `, t.auto_approval_notes],
         }),
     ],
   });
 }
-function xl(e) {
+function vl(e) {
   let { proposal: t, mapCurrentPrices: n } = e,
     r = t.proposed_prices.base_amounts.find((e) => e.amount.currency_code == 1)
       ?.amount.amount,
     i = n
       .get(t.packageid)
       ?.current_costs.base_amounts.find((e) => e.currency_code == 1)?.amount;
-  return (0, B.jsxs)(B.Fragment, {
+  return (0, H.jsxs)(H.Fragment, {
     children: [
-      r > gl &&
-        (0, B.jsxs)(`div`, {
+      r > pl &&
+        (0, H.jsxs)(`div`, {
           className: `_2uvPzzOBjGQ-`,
-          children: [`USD Price $`, W(r), ` is above $200 USD Threshold`],
+          children: [`USD Price $`, q(r), ` is above $200 USD Threshold`],
         }),
       !!(i && r > 2 * i) &&
-        (0, B.jsxs)(`div`, {
+        (0, H.jsxs)(`div`, {
           className: `_2uvPzzOBjGQ-`,
           children: [
             `USD price $`,
-            W(r),
+            q(r),
             ` is more than twice existing USD Price $`,
-            W(i),
+            q(i),
           ],
         }),
     ],
   });
 }
-function Sl(e) {
+function yl(e) {
   let { proposal: t } = e,
-    n = (0, z.useMemo)(() => xs(t), [t]);
+    n = (0, V.useMemo)(() => vs(t), [t]);
   return n?.length > 0
-    ? (0, B.jsxs)(`div`, {
-        className: Is,
+    ? (0, H.jsxs)(`div`, {
+        className: Ns,
         children: [
-          (0, B.jsxs)(`div`, {
-            className: Ls,
+          (0, H.jsxs)(`div`, {
+            className: Ps,
             children: [`Missing `, n.length, ` currencies: `],
           }),
-          n.map(rr).join(`, `),
+          n.map(tr).join(`, `),
         ],
       })
     : null;
 }
-function Cl(e) {
+function bl(e) {
   let { proposal: t } = e,
-    n = (0, z.useMemo)(() => Ss(t), [t]);
+    n = (0, V.useMemo)(() => ys(t), [t]);
   return n?.length > 0
-    ? (0, B.jsxs)(`div`, {
-        className: Is,
+    ? (0, H.jsxs)(`div`, {
+        className: Ns,
         children: [
-          (0, B.jsxs)(`div`, {
-            className: Ls,
+          (0, H.jsxs)(`div`, {
+            className: Ps,
             children: [`Unexpected `, n.length, ` currencies: `],
           }),
           n.join(`, `),
@@ -5060,100 +5058,100 @@ function Cl(e) {
       })
     : null;
 }
-function wl(e) {
+function xl(e) {
   let { proposal: t, oGuideline: n } = e,
     r = t.proposed_prices.base_amounts.find((e) => e.amount.currency_code == 1)
       ?.amount.amount,
     i = n.GetRecommendPrice(r, 1);
-  return (0, B.jsxs)(B.Fragment, {
+  return (0, H.jsxs)(H.Fragment, {
     children: [
       !i &&
-        (0, B.jsxs)(`div`, {
+        (0, H.jsxs)(`div`, {
           className: `lUhksFuvP3g-`,
           children: [
             `$`,
-            W(r),
+            q(r),
             ` USD Price doesn't align with any matrix price point. Will compare proposal to scaled guideline.`,
           ],
         }),
-      (0, B.jsx)(Dl, { ...e, USDPriceCents: r }),
+      (0, H.jsx)(wl, { ...e, USDPriceCents: r }),
     ],
   });
 }
-function Tl(e) {
+function Sl(e) {
   let { thresholdData: t, strDirection: n } = e,
     r = null;
   return (
-    t.nOriginalPrice == t.nProposedPrice && (r = Js),
-    (0, B.jsxs)(`tr`, {
-      className: Gs,
+    t.nOriginalPrice == t.nProposedPrice && (r = Gs),
+    (0, H.jsxs)(`tr`, {
+      className: Hs,
       children: [
-        (0, B.jsx)(`td`, { className: qs, children: t.strCurrency }),
-        (0, B.jsx)(`td`, {
-          className: y(Ys, r),
-          children: t.nOriginalPrice ? `${W(t.nOriginalPrice)}` : `--`,
+        (0, H.jsx)(`td`, { className: Ws, children: t.strCurrency }),
+        (0, H.jsx)(`td`, {
+          className: b(Ks, r),
+          children: t.nOriginalPrice ? `${q(t.nOriginalPrice)}` : `--`,
         }),
-        (0, B.jsx)(`td`, {
-          className: y(Xs, r),
-          children: `${W(t.nProposedPrice)}`,
+        (0, H.jsx)(`td`, {
+          className: b(qs, r),
+          children: `${q(t.nProposedPrice)}`,
         }),
-        (0, B.jsx)(`td`, { className: Zs, children: `${W(t.nGuidancePrice)}` }),
-        (0, B.jsx)(`td`, { className: Qs, children: `${t.nPercent}% ${n}` }),
+        (0, H.jsx)(`td`, { className: Js, children: `${q(t.nGuidancePrice)}` }),
+        (0, H.jsx)(`td`, { className: Ys, children: `${t.nPercent}% ${n}` }),
       ],
     })
   );
 }
-function El(e) {
+function Cl(e) {
   let { strGuidanceMessage: t, strDirection: n } = e;
-  return (0, B.jsxs)(`thead`, {
+  return (0, H.jsxs)(`thead`, {
     children: [
-      (0, B.jsx)(`tr`, {
-        children: (0, B.jsxs)(`td`, {
+      (0, H.jsx)(`tr`, {
+        children: (0, H.jsxs)(`td`, {
           colSpan: 5,
-          className: y(Hs, n == `above` ? Us : Ws),
+          className: b(zs, n == `above` ? Bs : Vs),
           children: [
-            (0, B.jsx)(`b`, { children: n == `above` ? `▲` : `▼` }),
+            (0, H.jsx)(`b`, { children: n == `above` ? `▲` : `▼` }),
             ` `,
             t,
           ],
         }),
       }),
-      (0, B.jsxs)(`tr`, {
-        className: y(Gs, Ks),
+      (0, H.jsxs)(`tr`, {
+        className: b(Hs, Us),
         children: [
-          (0, B.jsx)(`td`, { className: qs, children: `Currency` }),
-          (0, B.jsx)(`td`, { className: Ys, children: `Current` }),
-          (0, B.jsx)(`td`, { className: Xs, children: `Proposed` }),
-          (0, B.jsx)(`td`, { className: Zs, children: `Recommended` }),
-          (0, B.jsx)(`td`, { className: Qs, children: `% diff` }),
+          (0, H.jsx)(`td`, { className: Ws, children: `Currency` }),
+          (0, H.jsx)(`td`, { className: Ks, children: `Current` }),
+          (0, H.jsx)(`td`, { className: qs, children: `Proposed` }),
+          (0, H.jsx)(`td`, { className: Js, children: `Recommended` }),
+          (0, H.jsx)(`td`, { className: Ys, children: `% diff` }),
         ],
       }),
     ],
   });
 }
-function Dl(e) {
+function wl(e) {
   let { proposal: t, oGuideline: n, USDPriceCents: r, mapCurrentPrices: i } = e,
-    { rgAboveThreshold: a, rgBelowThreshold: o } = (0, z.useMemo)(
-      () => Ts(r, i, n, t),
+    { rgAboveThreshold: a, rgBelowThreshold: o } = (0, V.useMemo)(
+      () => Ss(r, i, n, t),
       [r, i, n, t],
     );
   if (a.length > 0 || o.length > 0) {
-    let e = W(r);
-    return (0, B.jsxs)(`div`, {
-      className: Bs,
+    let e = q(r);
+    return (0, H.jsxs)(`div`, {
+      className: Ls,
       children: [
         a.length > 0 &&
-          (0, B.jsxs)(`table`, {
+          (0, H.jsxs)(`table`, {
             className: `g-B7IhXyCUA-`,
             children: [
-              (0, B.jsx)(El, {
+              (0, H.jsx)(Cl, {
                 strGuidanceMessage: `${a.length} currencies above guidance threshold for USD $ ${e}`,
                 strDirection: `above`,
               }),
-              (0, B.jsx)(`tbody`, {
+              (0, H.jsx)(`tbody`, {
                 children: a.map((e) =>
-                  (0, B.jsx)(
-                    Tl,
+                  (0, H.jsx)(
+                    Sl,
                     { thresholdData: e, strDirection: `▲` },
                     t.packageid + `_` + e.strCurrency,
                   ),
@@ -5162,17 +5160,17 @@ function Dl(e) {
             ],
           }),
         o.length > 0 &&
-          (0, B.jsxs)(`table`, {
+          (0, H.jsxs)(`table`, {
             className: `g-B7IhXyCUA-`,
             children: [
-              (0, B.jsx)(El, {
+              (0, H.jsx)(Cl, {
                 strGuidanceMessage: `${o.length} currencies below guidance threshold for USD $ ${e}`,
                 strDirection: `below`,
               }),
-              (0, B.jsx)(`tbody`, {
+              (0, H.jsx)(`tbody`, {
                 children: o.map((e) =>
-                  (0, B.jsx)(
-                    Tl,
+                  (0, H.jsx)(
+                    Sl,
                     { thresholdData: e, strDirection: `▼` },
                     t.packageid + `_` + e.strCurrency,
                   ),
@@ -5185,10 +5183,10 @@ function Dl(e) {
   }
   return null;
 }
-function Ol(e) {
+function Tl(e) {
   let { proposal: t } = e;
   return t.proposed_prices.country_amounts?.length > 0
-    ? (0, B.jsxs)(`div`, {
+    ? (0, H.jsxs)(`div`, {
         children: [
           `Package has Country price overrides for Countries:`,
           t.proposed_prices.country_amounts.map((e) => e.name).join(`,`),
@@ -5196,33 +5194,33 @@ function Ol(e) {
       })
     : null;
 }
-function kl(e) {
+function El(e) {
   let { proposal: t } = e,
-    [n] = xr(t.packageid, gs);
-  return n && Es(n)
-    ? (0, B.jsxs)(`div`, {
-        className: $s,
+    [n] = yr(t.packageid, ps);
+  return n && Cs(n)
+    ? (0, H.jsxs)(`div`, {
+        className: Xs,
         children: [
           `This game released less than 30 days ago, on `,
-          E(n.GetReleaseDateRTime()),
+          O(n.GetReleaseDateRTime()),
         ],
       })
     : null;
 }
-function Al(e) {
+function Dl(e) {
   let { bForceShowComparisonRows: t } = e,
-    [n, r] = (0, z.useState)(!1);
+    [n, r] = (0, V.useState)(!1);
   return !n && !t
-    ? (0, B.jsx)(O, {
+    ? (0, H.jsx)(A, {
         label: `Show Price Comparison Row`,
         onChange: () => r(!0),
       })
-    : (0, B.jsxs)(`div`, {
-        className: y(void 0),
-        children: [(0, B.jsx)(dl, {}), (0, B.jsx)(fl, { ...e })],
+    : (0, H.jsxs)(`div`, {
+        className: b(void 0),
+        children: [(0, H.jsx)(cl, {}), (0, H.jsx)(ll, { ...e })],
       });
 }
-function jl(e) {
+function Ol(e) {
   let {
     rgProposals: t,
     oGuideline: n,
@@ -5230,19 +5228,19 @@ function jl(e) {
     mapPartnerPaidByPackage: i,
     mapPriceChanges: a,
   } = e;
-  return (0, B.jsxs)(B.Fragment, {
+  return (0, H.jsxs)(H.Fragment, {
     children: [
-      (0, B.jsx)(Fl, {}),
-      (0, B.jsx)(Ml, { oGuideline: n }),
-      (0, B.jsx)(`hr`, {}),
-      (0, B.jsx)(`hr`, {}),
+      (0, H.jsx)(Ml, {}),
+      (0, H.jsx)(kl, { oGuideline: n }),
+      (0, H.jsx)(`hr`, {}),
+      (0, H.jsx)(`hr`, {}),
       t.map((e) =>
-        (0, B.jsxs)(
+        (0, H.jsxs)(
           `div`,
           {
             children: [
-              (0, B.jsx)(`hr`, {}),
-              (0, B.jsx)(Nl, {
+              (0, H.jsx)(`hr`, {}),
+              (0, H.jsx)(Al, {
                 oGuideline: n,
                 proposal: e,
                 mapCurrentPrices: r,
@@ -5257,44 +5255,44 @@ function jl(e) {
     ],
   });
 }
-function Ml(e) {
-  return (0, B.jsxs)(`div`, {
-    className: y(Ac, jc),
+function kl(e) {
+  return (0, H.jsxs)(`div`, {
+    className: b(Dc, Oc),
     children: [
-      (0, B.jsx)(`div`, { className: Rc, children: `Package Info` }),
-      (0, B.jsx)(dl, {}),
+      (0, H.jsx)(`div`, { className: Fc, children: `Package Info` }),
+      (0, H.jsx)(cl, {}),
     ],
   });
 }
-function Nl(e) {
-  return (0, B.jsxs)(B.Fragment, {
+function Al(e) {
+  return (0, H.jsxs)(H.Fragment, {
     children: [
-      (0, B.jsxs)(`div`, {
-        className: Ac,
-        children: [(0, B.jsx)(sl, { ...e }), (0, B.jsx)(fl, { ...e })],
+      (0, H.jsxs)(`div`, {
+        className: Dc,
+        children: [(0, H.jsx)(il, { ...e }), (0, H.jsx)(ll, { ...e })],
       }),
-      (0, B.jsx)(Pl, { ...e }),
+      (0, H.jsx)(jl, { ...e }),
     ],
   });
 }
-function Pl(e) {
+function jl(e) {
   let { proposal: t } = e,
     n = t.proposed_prices.country_amounts;
   return n?.length > 0
-    ? (0, B.jsxs)(`div`, {
-        className: Ac,
+    ? (0, H.jsxs)(`div`, {
+        className: Dc,
         children: [
-          (0, B.jsx)(`div`, { children: `^^^^` }),
+          (0, H.jsx)(`div`, { children: `^^^^` }),
           n.map((e) =>
-            (0, B.jsxs)(
+            (0, H.jsxs)(
               `div`,
               {
                 children: [
                   e.name,
                   `/`,
-                  ir(e.amount.currency_code),
+                  nr(e.amount.currency_code),
                   ` @ `,
-                  W(e.account),
+                  q(e.account),
                 ],
               },
               `country_${t.packageid}_${e.amount.currency_code}`,
@@ -5304,98 +5302,98 @@ function Pl(e) {
       })
     : null;
 }
-function Fl(e) {
-  return (0, B.jsx)(Jr, {
+function Ml(e) {
+  return (0, H.jsx)(Kr, {
     title: `Legend`,
     tooltip: `Explains the color scheme per proposed pricing color`,
     bStartMinimized: !0,
-    children: (0, B.jsxs)(`div`, {
-      className: Lc,
+    children: (0, H.jsxs)(`div`, {
+      className: Pc,
       children: [
-        (0, B.jsx)(`div`, { className: Pc, children: `Price Decreases` }),
-        (0, B.jsx)(`div`, { className: Nc, children: `Price Increases` }),
-        (0, B.jsx)(`div`, { className: Mc, children: `Price is New` }),
-        (0, B.jsx)(`div`, {
-          className: Fc,
+        (0, H.jsx)(`div`, { className: jc, children: `Price Decreases` }),
+        (0, H.jsx)(`div`, { className: Ac, children: `Price Increases` }),
+        (0, H.jsx)(`div`, { className: kc, children: `Price is New` }),
+        (0, H.jsx)(`div`, {
+          className: Mc,
           children: `Price is higher than guideline. Mouseover to see suggested price.`,
         }),
-        (0, B.jsx)(`div`, {
-          className: Ic,
+        (0, H.jsx)(`div`, {
+          className: Nc,
           children: `Price is lower than guideline. Mouseover to see suggested price.`,
         }),
       ],
     }),
   });
 }
-function Il(e) {
-  let [t] = (0, z.useState)(() => x(`filter_name`, `application_config`) || ``),
-    n = ms(),
-    r = vn(),
-    i = ts(),
-    a = fs(),
-    o = us((0, z.useMemo)(() => n.map((e) => e.packageid), [n])),
-    [s, c] = Zn(`tab`, `delta`);
-  if (!r) return (0, B.jsx)(Qn, { string: `Loading Pricing Guidelines` });
-  let l = (e) => c(e.key),
-    u = [
+function Nl(e) {
+  let [t] = (0, V.useState)(() => o(`filter_name`, `application_config`) || ``),
+    n = ds(),
+    r = yn(),
+    i = Qo(),
+    a = ls(),
+    s = ss((0, V.useMemo)(() => n.map((e) => e.packageid), [n])),
+    [c, l] = Yn(`tab`, `delta`);
+  if (!r) return (0, H.jsx)(Xn, { string: `Loading Pricing Guidelines` });
+  let u = (e) => l(e.key),
+    d = [
       {
         name: `Price Delta`,
         key: `delta`,
-        contents: (0, B.jsx)(he, {
-          children: (0, B.jsx)(_l, {
+        contents: (0, H.jsx)(pe, {
+          children: (0, H.jsx)(ml, {
             rgProposals: n,
             oGuideline: r,
             mapCurrentPrices: i,
             mapPartnerPaidByPackage: a,
-            mapPriceChanges: o,
+            mapPriceChanges: s,
           }),
         }),
-        onClick: l,
+        onClick: u,
       },
       {
         name: `Submissions Raw Table`,
         key: `raw`,
-        contents: (0, B.jsx)(he, {
-          children: (0, B.jsx)(jl, {
+        contents: (0, H.jsx)(pe, {
+          children: (0, H.jsx)(Ol, {
             rgProposals: n,
             oGuideline: r,
             mapCurrentPrices: i,
             mapPartnerPaidByPackage: a,
-            mapPriceChanges: o,
+            mapPriceChanges: s,
           }),
         }),
-        onClick: l,
+        onClick: u,
       },
     ];
-  return (0, B.jsx)(Rr, {
-    children: (0, B.jsx)(he, {
-      children: (0, B.jsxs)(`div`, {
-        className: y(kr, Dr),
+  return (0, H.jsx)(Ir, {
+    children: (0, H.jsx)(pe, {
+      children: (0, H.jsxs)(`div`, {
+        className: b(Dr, Tr),
         children: [
-          (0, B.jsx)(`h1`, { children: `Package Prices Submissions Reviews` }),
-          (0, B.jsx)(`p`, { children: t }),
-          (0, B.jsx)(`hr`, {}),
-          (0, B.jsx)(Yn, { tabs: u, startingTab: s }),
+          (0, H.jsx)(`h1`, { children: `Package Prices Submissions Reviews` }),
+          (0, H.jsx)(`p`, { children: t }),
+          (0, H.jsx)(`hr`, {}),
+          (0, H.jsx)(qn, { tabs: d, startingTab: c }),
         ],
       }),
     }),
   });
 }
-var Ll = 10,
-  Rl = `orange-9 20%`,
-  zl = {
+var Pl = 10,
+  Fl = `orange-9 20%`,
+  Il = {
     background: `rgb( from var(--color-orange-9) r g b / 20% )`,
     padding: `0 4px`,
   },
-  Bl = 1,
-  Vl = 1;
-function Hl(e, t) {
+  Ll = 1,
+  Rl = 1;
+function zl(e, t) {
   return `${e}|${t}`;
 }
-function Ul(e, t) {
+function Bl(e, t) {
   let n = new Map(),
     r = (e, t) => {
-      let r = Hl(e, t),
+      let r = zl(e, t),
         i = n.get(r);
       return (
         i ||
@@ -5414,7 +5412,7 @@ function Ul(e, t) {
   }
   return n;
 }
-function Wl(e, t, n, r) {
+function Vl(e, t, n, r) {
   let i = [],
     a = new Set([...e.keys(), ...t.keys()]);
   for (let o of a) {
@@ -5439,11 +5437,11 @@ function Wl(e, t, n, r) {
             flPercentDiff: ((n - t) / t) * 100,
           });
     }
-    let p = pu(n, c),
-      m = pu(r, c),
-      h = d.map((e) => ql(e, p, m)).filter((e) => e !== null),
-      g = Gl(d, (e) => e.nExistingAmount, p),
-      _ = Gl(d, (e) => e.nStagedAmount, m);
+    let p = uu(n, c),
+      m = uu(r, c),
+      h = d.map((e) => Wl(e, p, m)).filter((e) => e !== null),
+      g = Hl(d, (e) => e.nExistingAmount, p),
+      _ = Hl(d, (e) => e.nStagedAmount, m);
     i.push({
       eCurrencyCode: c,
       eRegionCode: l,
@@ -5471,11 +5469,11 @@ function Wl(e, t, n, r) {
   }
   return (
     i.sort((e, t) => {
-      let n = Xl(e.eRegionCode),
-        r = Xl(t.eRegionCode);
+      let n = ql(e.eRegionCode),
+        r = ql(t.eRegionCode);
       return (e.eRegionCode === 0) == (t.eRegionCode === 0)
         ? n.localeCompare(r) ||
-            nr(e.eCurrencyCode).localeCompare(nr(t.eCurrencyCode))
+            er(e.eCurrencyCode).localeCompare(er(t.eCurrencyCode))
         : e.eRegionCode === 0
           ? -1
           : 1;
@@ -5483,20 +5481,20 @@ function Wl(e, t, n, r) {
     i
   );
 }
-function Gl(e, t, n) {
+function Hl(e, t, n) {
   return n === null || e.length === 0
     ? null
-    : e.reduce((e, r) => e + Kl(t(r), n, r.nUSDPricepoint), 0) / e.length;
+    : e.reduce((e, r) => e + Ul(t(r), n, r.nUSDPricepoint), 0) / e.length;
 }
-function Kl(e, t, n) {
+function Ul(e, t, n) {
   return (1 - (e * t) / n) * 100;
 }
-function ql(e, t, n) {
+function Wl(e, t, n) {
   if (t === null || n === null) return null;
   let r = Math.round(e.nExistingAmount * t);
   return r ? ((Math.round(e.nStagedAmount * n) - r) / r) * 100 : null;
 }
-function Jl(e) {
+function Gl(e) {
   return e.rgPricepointDiffs.length === 0
     ? null
     : e.nPricepointsIncreasing > e.nPricepointsDecreasing &&
@@ -5507,19 +5505,19 @@ function Jl(e) {
         ? `decreasing`
         : `unchanged`;
 }
-function Yl(e, t) {
+function Kl(e, t) {
   return e.flAvgPercentDiff !== null && Math.abs(e.flAvgPercentDiff) > t;
 }
-function Xl(e) {
-  return e === 0 ? `None` : Wn(e);
+function ql(e) {
+  return e === 0 ? `None` : Un(e);
 }
-function Zl(e) {
-  return e.eRegionCode === 0 ? nr(e.eCurrencyCode) : Wn(e.eRegionCode);
+function Jl(e) {
+  return e.eRegionCode === 0 ? er(e.eCurrencyCode) : Un(e.eRegionCode);
 }
-function Ql(e) {
-  return e.eRegionCode === 0 ? $n(e.eCurrencyCode) : Hn(e.eRegionCode);
+function Yl(e) {
+  return e.eRegionCode === 0 ? Zn(e.eCurrencyCode) : Vn(e.eRegionCode);
 }
-var $l = [
+var Xl = [
     {
       eColumn: `currency`,
       strLabel: `Currency/Region
@@ -5609,26 +5607,26 @@ Eg. "do we discount more or less from USD with the staged set of pricing".
 Positive is less discount, negative is more discount.`,
     },
   ],
-  eu = new Map([
+  Zl = new Map([
     [`increasing`, 1],
     [`unchanged`, 0],
     [`decreasing`, -1],
   ]),
-  tu = { fontVariantNumeric: `tabular-nums` },
-  nu = { whiteSpace: `pre-line` },
-  ru = { color: `#c7821a` },
-  iu = { visibility: `hidden` },
-  au = { listStyleType: `disc` };
-function ou(e, t) {
+  Ql = { fontVariantNumeric: `tabular-nums` },
+  $l = { whiteSpace: `pre-line` },
+  eu = { color: `#c7821a` },
+  tu = { visibility: `hidden` },
+  nu = { listStyleType: `disc` };
+function ru(e, t) {
   switch (t) {
     case `currency`:
-      return Zl(e);
+      return Jl(e);
     case `name`:
-      return Ql(e);
+      return Yl(e);
     case `region`:
       return e.eRegionCode === 0 ? 0 : 1;
     case `movement`:
-      return eu.get(Jl(e)) ?? null;
+      return Zl.get(Gl(e)) ?? null;
     case `avgPercentDiff`:
       return e.flAvgPercentDiff;
     case `avgPercentDiffUSD`:
@@ -5647,19 +5645,19 @@ function ou(e, t) {
       return e.flAvgUSDDiscountChange;
   }
 }
-function su(e, t, n) {
+function iu(e, t, n) {
   return [...e].sort((e, r) => {
-    let i = ou(e, t),
-      a = ou(r, t);
+    let i = ru(e, t),
+      a = ru(r, t);
     if (i === null || a === null) return (i === null) - +(a === null);
     let o = typeof i == `string` ? i.localeCompare(a) : i - a;
     return n ? o : -o;
   });
 }
-function G(e) {
-  return (0, B.jsx)(P, { paddingY: `1`, paddingX: `2`, ...e });
+function J(e) {
+  return (0, H.jsx)(F, { paddingY: `1`, paddingX: `2`, ...e });
 }
-function cu(e) {
+function au(e) {
   let {
       column: t,
       eSortColumn: n,
@@ -5668,148 +5666,148 @@ function cu(e) {
       strTooltip: a,
     } = e,
     o = t.eColumn === n;
-  return (0, B.jsx)(G, {
+  return (0, H.jsx)(J, {
     background: `dull-9 20%`,
     textAlign: t.bNumeric ? `end` : `start`,
     onClick: () => i(t.eColumn),
     style: { cursor: `pointer`, userSelect: `none` },
-    children: (0, B.jsxs)(F, {
+    children: (0, H.jsxs)(I, {
       direction: `column`,
       justify: `between`,
       height: `100%`,
       children: [
-        (0, B.jsxs)(I, {
+        (0, H.jsxs)(L, {
           contrast: o ? `title` : `subtitle`,
           whiteSpace: `pre-line`,
           children: [
             t.strLabel,
             o &&
-              (0, B.jsx)(Ln, {
+              (0, H.jsx)(In, {
                 direction: r ? `up` : `down`,
                 marginStart: `1`,
               }),
           ],
         }),
         a &&
-          (0, B.jsx)(P, {
+          (0, H.jsx)(F, {
             textAlign: `end`,
-            children: (0, B.jsx)(M, {
+            children: (0, H.jsx)(at, {
               small: !0,
-              tooltip: (0, B.jsx)(`span`, { style: nu, children: a }),
+              tooltip: (0, H.jsx)(`span`, { style: $l, children: a }),
             }),
           }),
       ],
     }),
   });
 }
-function lu(e) {
+function ou(e) {
   let { flPercent: t, strTooltip: n } = e;
   return t === null
-    ? (0, B.jsx)(G, {
+    ? (0, H.jsx)(J, {
         textAlign: `end`,
-        children: (0, B.jsx)(I, { contrast: `note`, children: `—` }),
+        children: (0, H.jsx)(L, { contrast: `note`, children: `—` }),
       })
-    : (0, B.jsx)(G, {
+    : (0, H.jsx)(J, {
         textAlign: `end`,
-        children: (0, B.jsxs)(I, {
+        children: (0, H.jsxs)(L, {
           color: t < 0 ? `text-error` : t > 0 ? `text-success` : `text-body`,
-          style: tu,
+          style: Ql,
           children: [
             t > 0 ? `+` : ``,
             t.toFixed(1),
             `%`,
-            n && (0, B.jsx)(M, { small: !0, tooltip: n }),
+            n && (0, H.jsx)(at, { small: !0, tooltip: n }),
           ],
         }),
       });
 }
-function uu(e) {
+function su(e) {
   let { eMovement: t } = e;
   return t === `increasing`
-    ? (0, B.jsx)(G, {
+    ? (0, H.jsx)(J, {
         textAlign: `center`,
-        children: (0, B.jsx)(I, {
+        children: (0, H.jsx)(L, {
           color: `text-success`,
-          children: (0, B.jsx)(Ln, { direction: `up` }),
+          children: (0, H.jsx)(In, { direction: `up` }),
         }),
       })
     : t === `decreasing`
-      ? (0, B.jsx)(G, {
+      ? (0, H.jsx)(J, {
           textAlign: `center`,
-          children: (0, B.jsx)(I, {
+          children: (0, H.jsx)(L, {
             color: `text-error`,
-            children: (0, B.jsx)(Ln, { direction: `down` }),
+            children: (0, H.jsx)(In, { direction: `down` }),
           }),
         })
       : t === `unchanged`
-        ? (0, B.jsx)(G, {
+        ? (0, H.jsx)(J, {
             textAlign: `center`,
-            children: (0, B.jsx)(I, { color: `text-body`, children: `–` }),
+            children: (0, H.jsx)(L, { color: `text-body`, children: `–` }),
           })
-        : (0, B.jsx)(G, {});
+        : (0, H.jsx)(J, {});
 }
-function du(e) {
-  return (0, B.jsx)(G, {
+function cu(e) {
+  return (0, H.jsx)(J, {
     textAlign: `end`,
-    children: (0, B.jsx)(I, { style: tu, children: e.nCount }),
+    children: (0, H.jsx)(L, { style: Ql, children: e.nCount }),
   });
 }
-function fu(e) {
+function lu(e) {
   let { flPercent: t, bStarred: n } = e;
   return t === null
-    ? (0, B.jsx)(G, {
+    ? (0, H.jsx)(J, {
         textAlign: `end`,
-        children: (0, B.jsx)(I, { contrast: `note`, children: `—` }),
+        children: (0, H.jsx)(L, { contrast: `note`, children: `—` }),
       })
-    : (0, B.jsx)(G, {
+    : (0, H.jsx)(J, {
         textAlign: `end`,
-        children: (0, B.jsxs)(I, {
+        children: (0, H.jsxs)(L, {
           color: `text-body`,
           contrast: `body`,
-          style: tu,
+          style: Ql,
           children: [t.toFixed(1), `%`, n && `*`],
         }),
       });
 }
-function pu(e, t) {
+function uu(e, t) {
   return t === 1 ? 1 : e?.rates[t] || null;
 }
-function mu(e) {
+function du(e) {
   let { nAmount: t, eCurrencyCode: n, bBold: r } = e;
   return t === null
-    ? (0, B.jsx)(G, {
+    ? (0, H.jsx)(J, {
         textAlign: `end`,
-        children: (0, B.jsx)(I, { contrast: `note`, children: `—` }),
+        children: (0, H.jsx)(L, { contrast: `note`, children: `—` }),
       })
-    : (0, B.jsx)(G, {
+    : (0, H.jsx)(J, {
         textAlign: `end`,
-        children: (0, B.jsx)(I, {
+        children: (0, H.jsx)(L, {
           weight: r ? `heavy` : void 0,
-          style: tu,
+          style: Ql,
           children: ve(t, n),
         }),
       });
 }
-function hu(e) {
+function fu(e) {
   let { nDifference: t, eCurrencyCode: n } = e;
   return t === null
-    ? (0, B.jsx)(G, {
+    ? (0, H.jsx)(J, {
         textAlign: `end`,
-        children: (0, B.jsx)(I, { contrast: `note`, children: `—` }),
+        children: (0, H.jsx)(L, { contrast: `note`, children: `—` }),
       })
-    : (0, B.jsx)(G, {
+    : (0, H.jsx)(J, {
         textAlign: `end`,
-        children: (0, B.jsxs)(I, {
+        children: (0, H.jsxs)(L, {
           color: t < 0 ? `text-error` : t > 0 ? `text-success` : `text-body`,
-          style: tu,
+          style: Ql,
           children: [t > 0 ? `+` : ``, ve(t, n)],
         }),
       });
 }
-function gu(e) {
+function pu(e) {
   return new Date(e * 1e3).toISOString().slice(0, 10);
 }
-function _u(e) {
+function mu(e) {
   let {
       row: t,
       bExpanded: n,
@@ -5820,164 +5818,164 @@ function _u(e) {
       flSignificantPercentDiff: s,
       bNearCNYDiscount: c,
     } = e,
-    l = pu(i, t.eCurrencyCode),
-    u = pu(a, t.eCurrencyCode),
-    d = Yl(t, s),
+    l = uu(i, t.eCurrencyCode),
+    u = uu(a, t.eCurrencyCode),
+    d = Kl(t, s),
     f;
   return (
     t.flAvgPercentDiff !== null &&
       t.flAvgPercentDiffUSD !== null &&
-      Math.abs(t.flAvgPercentDiff) > Bl &&
-      Math.abs(t.flAvgPercentDiffUSD) > Bl &&
+      Math.abs(t.flAvgPercentDiff) > Ll &&
+      Math.abs(t.flAvgPercentDiffUSD) > Ll &&
       (t.flAvgPercentDiff > 0 && t.flAvgPercentDiffUSD < 0
         ? (f = `Currency FX rates decreased more than local pricing multipliers increased`)
         : t.flAvgPercentDiff < 0 &&
           t.flAvgPercentDiffUSD > 0 &&
           (f = `Currency FX rates increased more than local pricing multipliers decreased`)),
-    (0, B.jsxs)(B.Fragment, {
+    (0, H.jsxs)(H.Fragment, {
       children: [
-        (0, B.jsxs)(Vn, {
+        (0, H.jsxs)(Bn, {
           columns: `subgrid`,
           gridColumn: `1 / -1`,
           alignItems: `center`,
-          background: d ? Rl : `dull-9 10%`,
+          background: d ? Fl : `dull-9 10%`,
           onClick: r,
           style: { cursor: `pointer` },
           children: [
-            (0, B.jsx)(G, {
-              children: (0, B.jsxs)(I, {
+            (0, H.jsx)(J, {
+              children: (0, H.jsxs)(L, {
                 whiteSpace: `nowrap`,
                 children: [
-                  (0, B.jsx)(Ln, {
+                  (0, H.jsx)(In, {
                     direction: n ? `down` : `right`,
                     marginEnd: `1`,
                   }),
-                  Zl(t),
+                  Jl(t),
                 ],
               }),
             }),
-            (0, B.jsx)(G, {
-              children: (0, B.jsx)(I, {
+            (0, H.jsx)(J, {
+              children: (0, H.jsx)(L, {
                 whiteSpace: `nowrap`,
-                children: Ql(t),
+                children: Yl(t),
               }),
             }),
-            (0, B.jsx)(G, {
+            (0, H.jsx)(J, {
               textAlign: `center`,
-              children: t.eRegionCode !== 0 && (0, B.jsx)(Fn, { size: `4` }),
+              children: t.eRegionCode !== 0 && (0, H.jsx)(Pn, { size: `4` }),
             }),
-            (0, B.jsx)(uu, { eMovement: Jl(t) }),
-            (0, B.jsx)(lu, { flPercent: t.flAvgPercentDiff }),
-            (0, B.jsx)(lu, { flPercent: t.flAvgPercentDiffUSD, strTooltip: f }),
-            (0, B.jsx)(du, { nCount: t.nPricepointsIncreasing }),
-            (0, B.jsx)(du, { nCount: t.nPricepointsDecreasing }),
-            (0, B.jsx)(du, { nCount: t.nPricepointsUnchanged }),
-            (0, B.jsx)(fu, { flPercent: t.flAvgUSDDiscountExisting }),
-            (0, B.jsx)(fu, {
+            (0, H.jsx)(su, { eMovement: Gl(t) }),
+            (0, H.jsx)(ou, { flPercent: t.flAvgPercentDiff }),
+            (0, H.jsx)(ou, { flPercent: t.flAvgPercentDiffUSD, strTooltip: f }),
+            (0, H.jsx)(cu, { nCount: t.nPricepointsIncreasing }),
+            (0, H.jsx)(cu, { nCount: t.nPricepointsDecreasing }),
+            (0, H.jsx)(cu, { nCount: t.nPricepointsUnchanged }),
+            (0, H.jsx)(lu, { flPercent: t.flAvgUSDDiscountExisting }),
+            (0, H.jsx)(lu, {
               flPercent: t.flAvgUSDDiscountStaged,
               bStarred: c,
             }),
-            (0, B.jsx)(fu, { flPercent: t.flAvgUSDDiscountChange }),
+            (0, H.jsx)(lu, { flPercent: t.flAvgUSDDiscountChange }),
           ],
         }),
         n &&
-          (0, B.jsx)(P, {
+          (0, H.jsx)(F, {
             gridColumn: `1 / -1`,
             paddingStart: `6`,
             paddingBottom: `2`,
-            children: (0, B.jsxs)(Vn, {
+            children: (0, H.jsxs)(Bn, {
               columns: `repeat( 11, max-content )`,
               gap: `1`,
               children: [
-                (0, B.jsx)(G, {
+                (0, H.jsx)(J, {
                   textAlign: `end`,
-                  children: (0, B.jsx)(I, {
+                  children: (0, H.jsx)(L, {
                     contrast: `subtitle`,
                     children: `USD Pricepoint`,
                   }),
                 }),
-                (0, B.jsx)(G, {
+                (0, H.jsx)(J, {
                   textAlign: `end`,
-                  children: (0, B.jsx)(I, {
+                  children: (0, H.jsx)(L, {
                     contrast: `subtitle`,
                     children: `Existing`,
                   }),
                 }),
-                (0, B.jsx)(G, {
+                (0, H.jsx)(J, {
                   textAlign: `end`,
-                  children: (0, B.jsx)(I, {
+                  children: (0, H.jsx)(L, {
                     contrast: `subtitle`,
                     children: `Staged`,
                   }),
                 }),
-                (0, B.jsx)(G, {
+                (0, H.jsx)(J, {
                   textAlign: `end`,
-                  children: (0, B.jsx)(I, {
+                  children: (0, H.jsx)(L, {
                     contrast: `subtitle`,
                     children: `Difference`,
                   }),
                 }),
-                (0, B.jsx)(G, {
+                (0, H.jsx)(J, {
                   textAlign: `end`,
-                  children: (0, B.jsx)(I, {
+                  children: (0, H.jsx)(L, {
                     contrast: `subtitle`,
                     children: `% Difference`,
                   }),
                 }),
-                (0, B.jsx)(G, {
+                (0, H.jsx)(J, {
                   textAlign: `end`,
-                  children: (0, B.jsx)(I, {
+                  children: (0, H.jsx)(L, {
                     contrast: `subtitle`,
                     children: `Existing (USD)`,
                   }),
                 }),
-                (0, B.jsx)(G, {
+                (0, H.jsx)(J, {
                   textAlign: `end`,
-                  children: (0, B.jsx)(I, {
+                  children: (0, H.jsx)(L, {
                     contrast: `subtitle`,
                     children: `Staged (USD)`,
                   }),
                 }),
-                (0, B.jsx)(G, {
+                (0, H.jsx)(J, {
                   textAlign: `end`,
-                  children: (0, B.jsx)(I, {
+                  children: (0, H.jsx)(L, {
                     contrast: `subtitle`,
                     children: `Difference (USD)`,
                   }),
                 }),
-                (0, B.jsx)(G, {
+                (0, H.jsx)(J, {
                   textAlign: `end`,
-                  children: (0, B.jsxs)(I, {
+                  children: (0, H.jsxs)(L, {
                     contrast: `subtitle`,
                     whiteSpace: `nowrap`,
                     children: [
                       `USD Discount (Existing, At Launch)`,
                       i &&
-                        (0, B.jsx)(M, {
+                        (0, H.jsx)(at, {
                           small: !0,
-                          tooltip: `USD @ ${gu(i.rt_date)}`,
+                          tooltip: `USD @ ${pu(i.rt_date)}`,
                         }),
                     ],
                   }),
                 }),
-                (0, B.jsx)(G, {
+                (0, H.jsx)(J, {
                   textAlign: `end`,
-                  children: (0, B.jsxs)(I, {
+                  children: (0, H.jsxs)(L, {
                     contrast: `subtitle`,
                     whiteSpace: `nowrap`,
                     children: [
                       `USD Discount (Staged)`,
                       a &&
-                        (0, B.jsx)(M, {
+                        (0, H.jsx)(at, {
                           small: !0,
-                          tooltip: `USD @ ${gu(a.rt_date)}`,
+                          tooltip: `USD @ ${pu(a.rt_date)}`,
                         }),
                     ],
                   }),
                 }),
-                (0, B.jsx)(G, {
+                (0, H.jsx)(J, {
                   textAlign: `end`,
-                  children: (0, B.jsx)(I, {
+                  children: (0, H.jsx)(L, {
                     contrast: `subtitle`,
                     children: `USD Discount Change`,
                   }),
@@ -5989,43 +5987,43 @@ function _u(e) {
                     a =
                       l === null
                         ? null
-                        : Kl(e.nExistingAmount, l, e.nUSDPricepoint),
+                        : Ul(e.nExistingAmount, l, e.nUSDPricepoint),
                     o =
                       u === null
                         ? null
-                        : Kl(e.nStagedAmount, u, e.nUSDPricepoint);
-                  return (0, B.jsxs)(
-                    Vn,
+                        : Ul(e.nStagedAmount, u, e.nUSDPricepoint);
+                  return (0, H.jsxs)(
+                    Bn,
                     {
                       columns: `subgrid`,
                       gridColumn: `1 / -1`,
                       alignItems: `center`,
                       background: `dull-9 10%`,
                       children: [
-                        (0, B.jsx)(mu, {
+                        (0, H.jsx)(du, {
                           nAmount: e.nUSDPricepoint,
                           eCurrencyCode: 1,
                           bBold: !0,
                         }),
-                        (0, B.jsx)(mu, {
+                        (0, H.jsx)(du, {
                           nAmount: e.nExistingAmount,
                           eCurrencyCode: t.eCurrencyCode,
                         }),
-                        (0, B.jsx)(mu, {
+                        (0, H.jsx)(du, {
                           nAmount: e.nStagedAmount,
                           eCurrencyCode: t.eCurrencyCode,
                         }),
-                        (0, B.jsx)(hu, {
+                        (0, H.jsx)(fu, {
                           nDifference: e.nStagedAmount - e.nExistingAmount,
                           eCurrencyCode: t.eCurrencyCode,
                         }),
-                        (0, B.jsx)(lu, { flPercent: e.flPercentDiff }),
-                        (0, B.jsx)(mu, { nAmount: n, eCurrencyCode: 1 }),
-                        (0, B.jsx)(mu, { nAmount: r, eCurrencyCode: 1 }),
-                        (0, B.jsx)(hu, { nDifference: i, eCurrencyCode: 1 }),
-                        (0, B.jsx)(fu, { flPercent: a }),
-                        (0, B.jsx)(fu, { flPercent: o }),
-                        (0, B.jsx)(fu, {
+                        (0, H.jsx)(ou, { flPercent: e.flPercentDiff }),
+                        (0, H.jsx)(du, { nAmount: n, eCurrencyCode: 1 }),
+                        (0, H.jsx)(du, { nAmount: r, eCurrencyCode: 1 }),
+                        (0, H.jsx)(fu, { nDifference: i, eCurrencyCode: 1 }),
+                        (0, H.jsx)(lu, { flPercent: a }),
+                        (0, H.jsx)(lu, { flPercent: o }),
+                        (0, H.jsx)(lu, {
                           flPercent: a === null || o === null ? null : o - a,
                         }),
                       ],
@@ -6040,7 +6038,7 @@ function _u(e) {
     })
   );
 }
-function vu(e) {
+function hu(e) {
   let {
       rgRows: t,
       flSignificantPercentDiff: n,
@@ -6053,14 +6051,14 @@ function vu(e) {
     c = 0,
     l = 0;
   for (let e of t) {
-    let t = Jl(e);
+    let t = Gl(e);
     t === `increasing`
-      ? (a++, Yl(e, n) && o++)
+      ? (a++, Kl(e, n) && o++)
       : t === `decreasing`
-        ? (c++, Yl(e, n) && l++)
+        ? (c++, Kl(e, n) && l++)
         : t === `unchanged` && s++;
   }
-  return (0, B.jsx)(Vn, {
+  return (0, H.jsx)(Bn, {
     columns: `max-content max-content`,
     alignItems: `center`,
     gapX: `2`,
@@ -6071,22 +6069,22 @@ function vu(e) {
       { eMovement: `unchanged`, nCount: s, nShaded: 0 },
       { eMovement: `decreasing`, nCount: c, nShaded: l },
     ].map((e) =>
-      (0, B.jsxs)(
-        z.Fragment,
+      (0, H.jsxs)(
+        V.Fragment,
         {
           children: [
-            (0, B.jsxs)(I, {
+            (0, H.jsxs)(L, {
               children: [
                 `Currencies/Regions `,
                 e.eMovement,
                 `: `,
                 e.nCount,
-                (0, B.jsxs)(`span`, {
-                  style: e.nShaded > 0 ? void 0 : iu,
+                (0, H.jsxs)(`span`, {
+                  style: e.nShaded > 0 ? void 0 : tu,
                   children: [
                     ` (`,
-                    (0, B.jsxs)(`span`, {
-                      style: ru,
+                    (0, H.jsxs)(`span`, {
+                      style: eu,
                       children: [e.nShaded, ` significantly`],
                     }),
                     `)`,
@@ -6094,10 +6092,10 @@ function vu(e) {
                 }),
               ],
             }),
-            (0, B.jsx)(P, {
+            (0, H.jsx)(F, {
               children:
                 e.nCount > 0 &&
-                (0, B.jsxs)(Nn, {
+                (0, H.jsxs)(Mn, {
                   size: `1`,
                   variant: `outline`,
                   onClick: () => i(e.eMovement),
@@ -6115,7 +6113,7 @@ function vu(e) {
     ),
   });
 }
-function yu(e) {
+function gu(e) {
   let {
       strTitle: t,
       rgRows: n,
@@ -6126,64 +6124,64 @@ function yu(e) {
     } = e,
     s =
       r && i
-        ? `Compares the staged pricing at current FX rates (${gu(i.rt_date)}) against the existing pricing at launch FX rates (${gu(r.rt_date)})`
+        ? `Compares the staged pricing at current FX rates (${pu(i.rt_date)}) against the existing pricing at launch FX rates (${pu(r.rt_date)})`
         : void 0,
     c = r
-      ? `The average discount from the USD pricepoints for this existing values.\n\nThis is calculated using the PRIOR fx rate (${gu(r.rt_date)})\n\nEg. 'How did we relate to USD when we shipped this pricing'`
+      ? `The average discount from the USD pricepoints for this existing values.\n\nThis is calculated using the PRIOR fx rate (${pu(r.rt_date)})\n\nEg. 'How did we relate to USD when we shipped this pricing'`
       : void 0,
     l = new Map([
       [`avgPercentDiffUSD`, s],
       [`avgDiscountExisting`, c],
     ]),
-    [u, d] = (0, z.useState)(`avgPercentDiff`),
-    [f, p] = (0, z.useState)(!1),
+    [u, d] = (0, V.useState)(`avgPercentDiff`),
+    [f, p] = (0, V.useState)(!1),
     m = (e) => {
       (p(e !== u || !f), d(e));
     },
-    [h, g] = (0, z.useState)(null),
-    [_, v] = (0, z.useState)(null),
-    ee = (e) => v(e === _ ? null : e),
-    te = _ === `all` ? n : n.filter((e) => Jl(e) === _),
-    y = n.reduce((e, t) => e + t.nSkippedPricepoints, 0),
-    b = o
+    [h, g] = (0, V.useState)(null),
+    [_, v] = (0, V.useState)(null),
+    y = (e) => v(e === _ ? null : e),
+    b = _ === `all` ? n : n.filter((e) => Gl(e) === _),
+    x = n.reduce((e, t) => e + t.nSkippedPricepoints, 0),
+    S = o
       ? (n.find((e) => e.eCurrencyCode === 23 && e.eRegionCode === 0)
           ?.flAvgUSDDiscountStaged ?? null)
       : null;
-  return (0, B.jsxs)(P, {
+  return (0, H.jsxs)(F, {
     marginTop: `4`,
     children: [
-      (0, B.jsxs)(F, {
+      (0, H.jsxs)(I, {
         align: `center`,
         gap: `4`,
         children: [
-          (0, B.jsx)(Rn, { level: `3`, children: t }),
-          (0, B.jsx)(Nn, {
+          (0, H.jsx)(Ln, { level: `3`, children: t }),
+          (0, H.jsx)(Mn, {
             size: `1`,
             variant: `outline`,
-            onClick: () => ee(`all`),
+            onClick: () => y(`all`),
             children: _ === `all` ? `Hide all` : `Show all`,
           }),
         ],
       }),
-      (0, B.jsx)(vu, {
+      (0, H.jsx)(hu, {
         rgRows: n,
         flSignificantPercentDiff: a,
         eTableFilter: _,
-        OnToggleFilter: ee,
+        OnToggleFilter: y,
       }),
       _ !== null &&
-        (0, B.jsxs)(B.Fragment, {
+        (0, H.jsxs)(H.Fragment, {
           children: [
-            (0, B.jsx)(`br`, {}),
-            (0, B.jsxs)(`ul`, {
+            (0, H.jsx)(`br`, {}),
+            (0, H.jsxs)(`ul`, {
               children: [
-                (0, B.jsxs)(I, {
+                (0, H.jsxs)(L, {
                   as: `li`,
                   size: `3`,
-                  style: au,
+                  style: nu,
                   children: [
-                    (0, B.jsx)(`span`, {
-                      style: zl,
+                    (0, H.jsx)(`span`, {
+                      style: Il,
                       children: `Orange shaded rows`,
                     }),
                     ` flag an average movement of greater than +/-`,
@@ -6191,30 +6189,30 @@ function yu(e) {
                     `% in local currency amounts`,
                   ],
                 }),
-                b !== null &&
-                  (0, B.jsxs)(I, {
+                S !== null &&
+                  (0, H.jsxs)(L, {
                     as: `li`,
                     size: `3`,
-                    style: au,
+                    style: nu,
                     children: [
                       `* - Staged USD Discount is within +/-`,
-                      Vl,
+                      Rl,
                       `% of China's discount (`,
-                      b.toFixed(1),
+                      S.toFixed(1),
                       `%)`,
                     ],
                   }),
               ],
             }),
-            (0, B.jsxs)(Vn, {
-              columns: `repeat( ${$l.length}, max-content )`,
+            (0, H.jsxs)(Bn, {
+              columns: `repeat( ${Xl.length}, max-content )`,
               gap: `1`,
               alignContent: `center`,
               marginTop: `3`,
               children: [
-                $l.map((e) =>
-                  (0, B.jsx)(
-                    cu,
+                Xl.map((e) =>
+                  (0, H.jsx)(
+                    au,
                     {
                       column: e,
                       eSortColumn: u,
@@ -6225,15 +6223,15 @@ function yu(e) {
                     e.eColumn,
                   ),
                 ),
-                su(te, u, f).map((e) => {
-                  let t = Hl(e.eCurrencyCode, e.eRegionCode),
+                iu(b, u, f).map((e) => {
+                  let t = zl(e.eCurrencyCode, e.eRegionCode),
                     n =
-                      b !== null &&
+                      S !== null &&
                       e.flAvgUSDDiscountStaged !== null &&
                       e.eCurrencyCode !== 23 &&
-                      Math.abs(e.flAvgUSDDiscountStaged - b) <= Vl;
-                  return (0, B.jsx)(
-                    _u,
+                      Math.abs(e.flAvgUSDDiscountStaged - S) <= Rl;
+                  return (0, H.jsx)(
+                    mu,
                     {
                       row: e,
                       bExpanded: t === h,
@@ -6249,12 +6247,12 @@ function yu(e) {
                 }),
               ],
             }),
-            (0, B.jsxs)(I, {
+            (0, H.jsxs)(L, {
               as: `div`,
               contrast: `note`,
               marginTop: `2`,
               children: [
-                y,
+                x,
                 ` currency / pricepoint pairs were priced on only one side and are not included above.`,
               ],
             }),
@@ -6263,85 +6261,85 @@ function yu(e) {
     ],
   });
 }
-function bu(e) {
+function _u(e) {
   let { currentFXRates: t, latestPricingMultiplierSet: n } = e,
-    [r, i, a] = T(),
-    [o, c] = (0, z.useState)(null),
-    [l, u] = (0, z.useState)(null);
-  return (0, B.jsxs)(P, {
+    [r, i, a] = D(),
+    [o, s] = (0, V.useState)(null),
+    [c, l] = (0, V.useState)(null);
+  return (0, H.jsxs)(F, {
     marginTop: `6`,
     children: [
-      (0, B.jsx)(Nn, {
+      (0, H.jsx)(Mn, {
         onClick: i,
         disabled: !t || !n,
         children: `Stage New Pricing`,
       }),
       !t &&
-        (0, B.jsx)(I, {
+        (0, H.jsx)(L, {
           as: `div`,
           contrast: `note`,
           marginTop: `2`,
           children: `No FX rates are available to stage with`,
         }),
       !n &&
-        (0, B.jsx)(I, {
+        (0, H.jsx)(L, {
           as: `div`,
           contrast: `note`,
           marginTop: `2`,
           children: `No pricing multiplier set is available to stage with`,
         }),
-      l && (0, B.jsx)(I, { as: `div`, marginTop: `2`, children: l }),
-      (0, B.jsx)(qn, {
+      c && (0, H.jsx)(L, { as: `div`, marginTop: `2`, children: c }),
+      (0, H.jsx)(R, {
         active: r,
-        children: (0, B.jsx)(j, {
+        children: (0, H.jsx)(N, {
           strTitle: `Stage New Pricing`,
           onOK: async () => {
             if (!t || !n) return;
             let e = new FormData();
-            (e.append(`sessionid`, s()),
+            (e.append(`sessionid`, d()),
               e.append(
                 `pricing_multiplier_id`,
                 String(n.pricing_multiplier_id),
               ),
               e.append(`rt_date_fx`, String(t.rt_date)));
             try {
-              let t = await H.default.post(
-                `${_.PARTNER_BASE_URL}admin/ajaxstagenewpricingguidelines/`,
+              let t = await G.default.post(
+                `${T.PARTNER_BASE_URL}admin/ajaxstagenewpricingguidelines/`,
                 e,
               );
               t.data.success === 1
-                ? (u(null), c(t.data.rows_written))
-                : u(`Staging failed, EResult ${t.data.success}`);
+                ? (l(null), s(t.data.rows_written))
+                : l(`Staging failed, EResult ${t.data.success}`);
             } catch {
-              u(`Staging failed, the request did not complete`);
+              l(`Staging failed, the request did not complete`);
             }
           },
           closeModal: a,
           strDescription: `Generate new staged pricing for every pricing method using the following values?`,
-          children: (0, B.jsxs)(`ul`, {
+          children: (0, H.jsxs)(`ul`, {
             children: [
-              (0, B.jsxs)(`li`, {
-                style: au,
-                children: [`Exchange Rate Date: `, t && gu(t.rt_date)],
+              (0, H.jsxs)(`li`, {
+                style: nu,
+                children: [`Exchange Rate Date: `, t && pu(t.rt_date)],
               }),
-              (0, B.jsxs)(`li`, {
-                style: au,
+              (0, H.jsxs)(`li`, {
+                style: nu,
                 children: [`Pricing Multiplier ID: `, n?.pricing_multiplier_id],
               }),
-              (0, B.jsxs)(`li`, {
-                style: au,
+              (0, H.jsxs)(`li`, {
+                style: nu,
                 children: [
                   `Pricing Multiplier Date: `,
-                  n && gu(n.rt_date_source),
+                  n && pu(n.rt_date_source),
                 ],
               }),
             ],
           }),
         }),
       }),
-      (0, B.jsx)(qn, {
+      (0, H.jsx)(R, {
         active: o !== null,
-        children: (0, B.jsx)(j, {
+        children: (0, H.jsx)(N, {
           strTitle: `New Pricing Staged`,
           strDescription: `Staged ${o} rows. Reload the page to compare them.`,
           bAlertDialog: !0,
@@ -6354,31 +6352,31 @@ function bu(e) {
     ],
   });
 }
-var xu = {
+var vu = {
   2: `Purchasing Power Conversion`,
   3: `Exchange-rate Conversion`,
   1: `Multi-variable conversion`,
 };
-function Su(e) {
-  let t = (0, z.useMemo)(
-      () => x(`current_fx_rates`, `application_config`) ?? null,
+function yu(e) {
+  let t = (0, V.useMemo)(
+      () => o(`current_fx_rates`, `application_config`) ?? null,
       [],
     ),
-    n = (0, z.useMemo)(
-      () => x(`latest_pricing_multiplier_set`, `application_config`) ?? null,
+    n = (0, V.useMemo)(
+      () => o(`latest_pricing_multiplier_set`, `application_config`) ?? null,
       [],
     ),
-    [r, i] = (0, z.useState)(String(Ll)),
+    [r, i] = (0, V.useState)(String(Pl)),
     a = Number(r),
-    o = r.trim() !== `` && a >= 0 && a <= 100,
-    s = o ? a : Ll,
-    c = (0, z.useMemo)(() => {
-      let e = x(`existing_price_points`, `application_config`) ?? [];
-      return (x(`pricing_methods`, `application_config`) ?? []).map((n) => {
+    s = r.trim() !== `` && a >= 0 && a <= 100,
+    c = s ? a : Pl,
+    l = (0, V.useMemo)(() => {
+      let e = o(`existing_price_points`, `application_config`) ?? [];
+      return (o(`pricing_methods`, `application_config`) ?? []).map((n) => {
         let r = n.launch_fx_rates ?? null,
-          i = Wl(
-            Ul(e, n.convert_method),
-            Ul(n.staged_price_points ?? []),
+          i = Vl(
+            Bl(e, n.convert_method),
+            Bl(n.staged_price_points ?? []),
             r,
             t,
           ).filter((e) => e.eCurrencyCode !== 1 || e.eRegionCode !== 0);
@@ -6389,43 +6387,43 @@ function Su(e) {
         };
       });
     }, [t]);
-  return (0, B.jsxs)(`div`, {
-    className: kr,
+  return (0, H.jsxs)(`div`, {
+    className: Dr,
     children: [
-      (0, B.jsx)(`br`, {}),
-      (0, B.jsx)(`h2`, {
-        className: Or,
+      (0, H.jsx)(`br`, {}),
+      (0, H.jsx)(`h2`, {
+        className: Er,
         children: `Package Pricing Guideline Comparison`,
       }),
-      (0, B.jsxs)(`ul`, {
+      (0, H.jsxs)(`ul`, {
         children: [
-          (0, B.jsx)(I, {
+          (0, H.jsx)(L, {
             as: `li`,
             size: `3`,
-            style: au,
+            style: nu,
             children: `This page shows staged package pricing guidelines against the currently live package pricing guidelines, per USD pricepoint.`,
           }),
-          (0, B.jsxs)(I, {
+          (0, H.jsxs)(L, {
             as: `li`,
             size: `3`,
-            style: au,
+            style: nu,
             children: [
-              (0, B.jsx)(`span`, {
-                style: ru,
+              (0, H.jsx)(`span`, {
+                style: eu,
                 children: `Significant movement`,
               }),
               `: Currencies or regions moving more than +/-`,
-              (0, B.jsx)(P, {
+              (0, H.jsx)(F, {
                 display: `inline-block`,
                 width: `48px`,
                 marginX: `1`,
-                children: (0, B.jsx)(zn, {
+                children: (0, H.jsx)(Rn, {
                   size: `1`,
                   variant: `underline`,
                   inputMode: `decimal`,
                   value: r,
                   onTextChange: i,
-                  status: o ? void 0 : `error`,
+                  status: s ? void 0 : `error`,
                 }),
               }),
               `% in local currency amounts`,
@@ -6433,18 +6431,18 @@ function Su(e) {
           }),
         ],
       }),
-      c.map((e, n) =>
-        (0, B.jsxs)(
-          z.Fragment,
+      l.map((e, n) =>
+        (0, H.jsxs)(
+          V.Fragment,
           {
             children: [
-              n > 0 && (0, B.jsx)(Fi, { size: `4`, marginY: `6` }),
-              (0, B.jsx)(yu, {
-                strTitle: xu[e.eConvertMethod] ?? `Unknown`,
+              n > 0 && (0, H.jsx)(Ni, { size: `4`, marginY: `6` }),
+              (0, H.jsx)(gu, {
+                strTitle: vu[e.eConvertMethod] ?? `Unknown`,
                 rgRows: e.rgRows,
                 launchFXRates: e.launchFXRates,
                 currentFXRates: t,
-                flSignificantPercentDiff: s,
+                flSignificantPercentDiff: c,
                 bCompareToCNY: e.eConvertMethod === 1,
               }),
             ],
@@ -6452,77 +6450,77 @@ function Su(e) {
           e.eConvertMethod,
         ),
       ),
-      (0, B.jsx)(bu, { currentFXRates: t, latestPricingMultiplierSet: n }),
+      (0, H.jsx)(_u, { currentFXRates: t, latestPricingMultiplierSet: n }),
     ],
   });
 }
-var Cu = `_8nPW5oRGHpc-`,
-  wu = `D8BFNdXtMLw-`,
-  Tu = `gGAJ9XPNso0-`,
-  Eu = `sojDRJx02y4-`,
-  Du = `leALpWLb3xU-`,
-  Ou = `y2P4m13xtgo-`,
-  ku = `q5O0szsUKuo-`,
-  Au = `MPNwTHn0eEg-`,
-  ju = `eJRzCYWeq8g-`,
-  Mu = `QJNLkKaa9I4-`,
-  Nu = `a6Rb6j63v7o-`,
-  Pu = `H9M3RtkI--s-`,
-  Fu = `wjYQ5CXuaew-`,
-  Iu = `AYWb5sTbnZM-`,
-  Lu = `A7l-U7vZNUk-`,
-  Ru = `n1o--6tc3YY-`,
-  zu = `RNcWqFf972U-`,
-  Bu = `pYzjiD2uguo-`,
-  Vu = `dDcaMxYKDUI-`,
-  Hu = `Zr9MshfNwDo-`,
-  Uu = `_9CFrsSY6uNk-`,
-  Wu = `0`,
-  Gu = `1`,
-  Ku = `2`,
-  K = `3`,
-  q = `4`;
-function qu(e) {
+var bu = `_8nPW5oRGHpc-`,
+  xu = `D8BFNdXtMLw-`,
+  Su = `gGAJ9XPNso0-`,
+  Cu = `sojDRJx02y4-`,
+  wu = `leALpWLb3xU-`,
+  Tu = `y2P4m13xtgo-`,
+  Eu = `q5O0szsUKuo-`,
+  Du = `MPNwTHn0eEg-`,
+  Ou = `eJRzCYWeq8g-`,
+  ku = `QJNLkKaa9I4-`,
+  Au = `a6Rb6j63v7o-`,
+  ju = `H9M3RtkI--s-`,
+  Mu = `wjYQ5CXuaew-`,
+  Nu = `AYWb5sTbnZM-`,
+  Pu = `A7l-U7vZNUk-`,
+  Fu = `n1o--6tc3YY-`,
+  Iu = `RNcWqFf972U-`,
+  Lu = `pYzjiD2uguo-`,
+  Ru = `dDcaMxYKDUI-`,
+  zu = `Zr9MshfNwDo-`,
+  Bu = `_9CFrsSY6uNk-`,
+  Vu = `0`,
+  Hu = `1`,
+  Uu = `2`,
+  Wu = `3`,
+  Gu = `4`;
+function Ku(e) {
   return !!e && Object.values(e).some((e) => e && e.trim().length !== 0);
 }
-function Ju(e) {
+function qu(e) {
   switch (e.kind) {
+    case Vu:
+      return j(`#StoreAdmin_PurchaseOptionsOrder_InvalidKindError`);
     case Wu:
-      return k(`#StoreAdmin_PurchaseOptionsOrder_InvalidKindError`);
-    case K:
-      return qu(e.header)
+      return Ku(e.header)
         ? null
-        : k(`#StoreAdmin_PurchaseOptionsOrder_MissingHeaderError`);
-    case Gu:
+        : j(`#StoreAdmin_PurchaseOptionsOrder_MissingHeaderError`);
+    case Hu:
       return e.package_id
         ? null
-        : k(`#StoreAdmin_PurchaseOptionsOrder_MissingPackageError`);
-    case Ku:
+        : j(`#StoreAdmin_PurchaseOptionsOrder_MissingPackageError`);
+    case Uu:
       return e.bundle_id
         ? null
-        : k(`#StoreAdmin_PurchaseOptionsOrder_MissingBundleError`);
-    case q:
-      return qu(e.dropdown_title)
+        : j(`#StoreAdmin_PurchaseOptionsOrder_MissingBundleError`);
+    case Gu:
+      return Ku(e.dropdown_title)
         ? !e.dropdown_items || e.dropdown_items.length < 2
-          ? k(`#StoreAdmin_PurchaseOptionsOrder_MissingDropdownItemsError`)
+          ? j(`#StoreAdmin_PurchaseOptionsOrder_MissingDropdownItemsError`)
           : null
-        : k(`#StoreAdmin_PurchaseOptionsOrder_MissingDropdownTitleError`);
+        : j(`#StoreAdmin_PurchaseOptionsOrder_MissingDropdownTitleError`);
   }
 }
-var Yu = (0, z.createContext)(null);
-function Xu(e, t) {
+var Ju = (0, V.createContext)(null);
+function Yu(e, t) {
   if (e.length === 0) return !1;
   for (let n of e)
     switch (n.kind) {
-      case Ku:
+      case Uu:
         return !1;
-      case K:
-        continue;
       case Wu:
+        continue;
+      case Vu:
         return !1;
-      case Gu:
+      case Hu:
         return t.includes(n.package_id);
-      case q:
+      case Gu:
         return (
           n.dropdown_items &&
           n.dropdown_items.length > 0 &&
@@ -6532,7 +6530,7 @@ function Xu(e, t) {
     }
   return !1;
 }
-function Zu(e) {
+function Xu(e) {
   let {
       appid: t,
       rgBaseGamePackageIds: n,
@@ -6540,20 +6538,20 @@ function Zu(e) {
       rgAllPackages: i,
       rgValidLanguages: a,
     } = e,
-    [o, s] = (0, z.useState)(e.bManualPurchaseOptionsOrder),
-    [c, l] = (0, z.useState)(e.rgPurchaseOptionsOrder),
-    [u, d] = (0, z.useMemo)(() => {
+    [o, s] = (0, V.useState)(e.bManualPurchaseOptionsOrder),
+    [c, l] = (0, V.useState)(e.rgPurchaseOptionsOrder),
+    [u, d] = (0, V.useMemo)(() => {
       let e = new Set(),
         t = new Set();
       for (let n of c)
         switch (n.kind) {
-          case Gu:
+          case Hu:
             t.add(n.package_id);
             break;
-          case Ku:
+          case Uu:
             e.add(n.bundle_id && n.bundle_id);
             break;
-          case q:
+          case Gu:
             for (let e of n.dropdown_items ?? []) t.add(e.package_id);
         }
       return [
@@ -6561,7 +6559,7 @@ function Zu(e) {
           .filter((e) => !t.has(e.packageid))
           .map((e) => ({
             value: e.packageid,
-            label: k(
+            label: j(
               `#StoreAdmin_PurchaseOptionsOrder_NameWithId`,
               e.name,
               e.packageid,
@@ -6571,7 +6569,7 @@ function Zu(e) {
           .filter((t) => !e.has(t.bundleid))
           .map((e) => ({
             value: e.bundleid,
-            label: k(
+            label: j(
               `#StoreAdmin_PurchaseOptionsOrder_NameWithId`,
               e.name,
               e.bundleid,
@@ -6579,79 +6577,79 @@ function Zu(e) {
           })),
       ];
     }, [r, i, c]),
-    f = (0, z.useMemo)(
-      () => a.map((e) => ({ value: e, label: k(`#Language_${e}`) })),
+    f = (0, V.useMemo)(
+      () => a.map((e) => ({ value: e, label: j(`#Language_${e}`) })),
       [a],
     ),
-    p = n.length === 0 || Xu(c, n),
+    p = n.length === 0 || Yu(c, n),
     m = {
       appid: t,
       rgUnusedBundles: d,
       rgUnusedPackages: u,
       rgValidLanguages: f,
-      bHasErrors: c.some((e) => Ju(e) !== null) || !p,
+      bHasErrors: c.some((e) => qu(e) !== null) || !p,
       rgAllPackages: i,
       rgAllBundles: r,
     };
-  return (0, B.jsxs)(`div`, {
-    className: Nu,
+  return (0, H.jsxs)(`div`, {
+    className: Au,
     children: [
-      (0, B.jsx)(`h2`, {
-        children: k(`#StoreAdmin_PurchaseOptionsOrder_Title`),
+      (0, H.jsx)(`h2`, {
+        children: j(`#StoreAdmin_PurchaseOptionsOrder_Title`),
       }),
-      (0, B.jsx)(`p`, {
-        children: k(`#StoreAdmin_PurchaseOptionsOrder_Description`),
+      (0, H.jsx)(`p`, {
+        children: j(`#StoreAdmin_PurchaseOptionsOrder_Description`),
       }),
-      (0, B.jsxs)(`div`, {
-        className: Pu,
+      (0, H.jsxs)(`div`, {
+        className: ju,
         children: [
-          (0, B.jsx)(Ze, { value: o, onChange: (e) => s(e) }),
-          (0, B.jsx)(`div`, {
+          (0, H.jsx)(Ze, { value: o, onChange: (e) => s(e) }),
+          (0, H.jsx)(`div`, {
             className: void 0,
-            children: k(`#StoreAdmin_PurchaseOptionsOrder_ToggleLabel`),
+            children: j(`#StoreAdmin_PurchaseOptionsOrder_ToggleLabel`),
           }),
-          (0, B.jsx)(`input`, {
+          (0, H.jsx)(`input`, {
             type: `hidden`,
             name: `app[purchase_options_order][method]`,
             value: o ? `manual` : `original`,
           }),
         ],
       }),
-      (0, B.jsxs)(Yu.Provider, {
+      (0, H.jsxs)(Ju.Provider, {
         value: m,
         children: [
           o &&
-            (0, B.jsxs)(B.Fragment, {
+            (0, H.jsxs)(H.Fragment, {
               children: [
                 !p &&
-                  (0, B.jsxs)(`div`, {
+                  (0, H.jsxs)(`div`, {
                     className: `wjYQ5CXuaew-`,
                     children: [
-                      (0, B.jsx)(De, { className: `AYWb5sTbnZM-` }),
-                      k(
+                      (0, H.jsx)(De, { className: `AYWb5sTbnZM-` }),
+                      j(
                         `#StoreAdmin_PurchaseOptionsOrder_FirstItemMustBeBaseGame`,
                       ),
                       `\xA0 `,
                       n.join(`, `),
                     ],
                   }),
-                (0, B.jsx)(sd, {
+                (0, H.jsx)(od, {
                   appid: e.appid,
                   items: c,
                   setItems: l,
-                  component: ed,
-                  noItemsPlaceholder: (0, B.jsx)(`p`, {
+                  component: $u,
+                  noItemsPlaceholder: (0, H.jsx)(`p`, {
                     className: `JieVCTtA-aE-`,
-                    children: k(
+                    children: j(
                       `#StoreAdmin_PurchaseOptionsOrder_NoPurchaseOptionsPlaceholder`,
                     ),
                   }),
-                  emptyItem: () => ({ kind: Wu }),
-                  addText: k(`#StoreAdmin_PurchaseOptionsOrder_Add`),
+                  emptyItem: () => ({ kind: Vu }),
+                  addText: j(`#StoreAdmin_PurchaseOptionsOrder_Add`),
                 }),
               ],
             }),
-          (0, B.jsx)(Qu, {
+          (0, H.jsx)(Zu, {
             rgOptions: c,
             rgOriginalOptions: e.rgPurchaseOptionsOrder,
           }),
@@ -6660,17 +6658,17 @@ function Zu(e) {
     ],
   });
 }
-function Qu(e) {
+function Zu(e) {
   let { rgOptions: t, rgOriginalOptions: n } = e;
-  if ((0, z.useContext)(Yu).bHasErrors) return null;
+  if ((0, V.useContext)(Ju).bHasErrors) return null;
   let r = [];
   for (let e = 0; e < Math.max(t.length, n.length); e++)
     e < t.length
       ? r.push(
-          (0, B.jsx)(
+          (0, H.jsx)(
             `div`,
             {
-              children: (0, B.jsx)($u, {
+              children: (0, H.jsx)(Qu, {
                 option: t[e],
                 originalOption: n[e] ?? null,
                 index: e,
@@ -6680,7 +6678,7 @@ function Qu(e) {
           ),
         )
       : r.push(
-          (0, B.jsx)(
+          (0, H.jsx)(
             `input`,
             {
               type: `hidden`,
@@ -6690,23 +6688,23 @@ function Qu(e) {
             e,
           ),
         );
-  return (0, B.jsx)(B.Fragment, { children: r });
+  return (0, H.jsx)(H.Fragment, { children: r });
 }
-function $u(e) {
+function Qu(e) {
   let { option: t, originalOption: n, index: r } = e,
     i = `app[purchase_options_order][order][${r}]`;
   if (
-    (0, z.useContext)(Yu).bHasErrors ||
+    (0, V.useContext)(Ju).bHasErrors ||
     !n ||
-    (t.kind === n.kind && t.kind !== q && t.kind !== K)
+    (t.kind === n.kind && t.kind !== Gu && t.kind !== Wu)
   )
     return null;
-  if (t.kind === q && n.kind === q) {
+  if (t.kind === Gu && n.kind === Gu) {
     let e = [];
     if (t.dropdown_items.length < n.dropdown_items.length)
       for (let r = t.dropdown_items.length; r < n.dropdown_items.length; r++)
         e.push(
-          (0, B.jsx)(`input`, {
+          (0, H.jsx)(`input`, {
             type: `hidden`,
             name: `${i}[dropdown_items][${r}]`,
             value: ``,
@@ -6716,7 +6714,7 @@ function $u(e) {
       a.trim().length !== 0 &&
         ((t.dropdown_title && t.dropdown_title[r].trim().length > 0) ||
           e.push(
-            (0, B.jsx)(`input`, {
+            (0, H.jsx)(`input`, {
               type: `hidden`,
               name: `${i}[dropdown_title][${r}]`,
               value: ``,
@@ -6726,62 +6724,62 @@ function $u(e) {
       a.trim().length !== 0 &&
         ((t.description && t.description[r].trim().length > 0) ||
           e.push(
-            (0, B.jsx)(`input`, {
+            (0, H.jsx)(`input`, {
               type: `hidden`,
               name: `${i}[description][${r}]`,
               value: ``,
             }),
           ));
-    return (0, B.jsx)(B.Fragment, { children: e });
+    return (0, H.jsx)(H.Fragment, { children: e });
   }
-  if (t.kind === K && n.kind === K) {
+  if (t.kind === Wu && n.kind === Wu) {
     let e = [];
     for (let [r, a] of Object.entries(n.header ?? {}))
       a.trim().length !== 0 &&
         ((t.header && t.header[r].trim().length > 0) ||
           e.push(
-            (0, B.jsx)(`input`, {
+            (0, H.jsx)(`input`, {
               type: `hidden`,
               name: `${i}[header][${r}]`,
               value: ``,
             }),
           ));
-    return (0, B.jsx)(B.Fragment, { children: e });
+    return (0, H.jsx)(H.Fragment, { children: e });
   }
   switch (n.kind) {
-    case Gu:
-      return (0, B.jsx)(`input`, {
+    case Hu:
+      return (0, H.jsx)(`input`, {
         type: `hidden`,
         name: `${i}[package_id]`,
         value: ``,
       });
-    case Ku:
-      return (0, B.jsx)(`input`, {
+    case Uu:
+      return (0, H.jsx)(`input`, {
         type: `hidden`,
         name: `${i}[bundle_id]`,
         value: ``,
       });
-    case K:
-      return (0, B.jsx)(`input`, {
+    case Wu:
+      return (0, H.jsx)(`input`, {
         type: `hidden`,
         name: `${i}[header]`,
         value: ``,
       });
-    case q:
-      return (0, B.jsxs)(B.Fragment, {
+    case Gu:
+      return (0, H.jsxs)(H.Fragment, {
         children: [
-          (0, B.jsx)(`input`, {
+          (0, H.jsx)(`input`, {
             type: `hidden`,
             name: `${i}[dropdown_title]`,
             value: ``,
           }),
-          (0, B.jsx)(`input`, {
+          (0, H.jsx)(`input`, {
             type: `hidden`,
             name: `${i}[description]`,
             value: ``,
           }),
           n.dropdown_items?.map((e, t) =>
-            (0, B.jsx)(
+            (0, H.jsx)(
               `input`,
               { type: `hidden`, name: `${i}[dropdown_items][${t}]`, value: `` },
               t,
@@ -6789,88 +6787,88 @@ function $u(e) {
           ),
         ],
       });
-    case Wu:
+    case Vu:
       return null;
   }
 }
-function ed(e) {
+function $u(e) {
   let { index: t, item: n, setItem: r, removeItem: i } = e,
-    a = (0, z.useContext)(Yu),
+    a = (0, V.useContext)(Ju),
     o = (e) => {
       let t = structuredClone(n);
       ((t.kind = e.target.value), r(t));
     },
     s = [
-      { value: Gu, label: k(`#StoreAdmin_PurchaseOptionsOrder_Package`) },
-      { value: Ku, label: k(`#StoreAdmin_PurchaseOptionsOrder_Bundle`) },
-      { value: K, label: k(`#StoreAdmin_PurchaseOptionsOrder_Header`) },
-      { value: q, label: k(`#StoreAdmin_PurchaseOptionsOrder_Dropdown`) },
+      { value: Hu, label: j(`#StoreAdmin_PurchaseOptionsOrder_Package`) },
+      { value: Uu, label: j(`#StoreAdmin_PurchaseOptionsOrder_Bundle`) },
+      { value: Wu, label: j(`#StoreAdmin_PurchaseOptionsOrder_Header`) },
+      { value: Gu, label: j(`#StoreAdmin_PurchaseOptionsOrder_Dropdown`) },
     ],
     c;
   switch (n.kind) {
+    case Vu:
+      c = (0, H.jsx)(td, { item: n, index: t });
+      break;
+    case Hu:
+      c = (0, H.jsx)(nd, { item: n, setItem: r, index: t });
+      break;
+    case Uu:
+      c = (0, H.jsx)(rd, { item: n, setItem: r, index: t });
+      break;
     case Wu:
-      c = (0, B.jsx)(nd, { item: n, index: t });
+      c = (0, H.jsx)(id, { item: n, setItem: r, index: t });
       break;
     case Gu:
-      c = (0, B.jsx)(rd, { item: n, setItem: r, index: t });
-      break;
-    case Ku:
-      c = (0, B.jsx)(id, { item: n, setItem: r, index: t });
-      break;
-    case K:
-      c = (0, B.jsx)(ad, { item: n, setItem: r, index: t });
-      break;
-    case q:
-      c = (0, B.jsx)(od, { item: n, setItem: r, index: t });
+      c = (0, H.jsx)(ad, { item: n, setItem: r, index: t });
   }
-  return (0, B.jsxs)(`div`, {
-    className: Du,
+  return (0, H.jsxs)(`div`, {
+    className: wu,
     children: [
       !a.bHasErrors &&
-        (0, B.jsx)(`input`, {
+        (0, H.jsx)(`input`, {
           type: `hidden`,
           name: `app[purchase_options_order][order][${t}][kind]`,
           value: n.kind,
         }),
-      (0, B.jsxs)(`div`, {
-        className: Ou,
+      (0, H.jsxs)(`div`, {
+        className: Tu,
         children: [
-          (0, B.jsxs)(`select`, {
+          (0, H.jsxs)(`select`, {
             onChange: o,
             value: n.kind,
             children: [
-              (0, B.jsx)(`option`, { hidden: !0, value: Wu }),
+              (0, H.jsx)(`option`, { hidden: !0, value: Vu }),
               s.map((e, t) =>
-                (0, B.jsx)(`option`, { value: e.value, children: e.label }, t),
+                (0, H.jsx)(`option`, { value: e.value, children: e.label }, t),
               ),
             ],
           }),
-          (0, B.jsx)(`a`, {
-            className: ku,
+          (0, H.jsx)(`a`, {
+            className: Eu,
             onClick: i,
-            children: k(`#StoreAdmin_PurchaseOptionsOrder_Remove`),
+            children: j(`#StoreAdmin_PurchaseOptionsOrder_Remove`),
           }),
         ],
       }),
-      (0, B.jsx)(`div`, { className: Au, children: c }),
+      (0, H.jsx)(`div`, { className: Du, children: c }),
     ],
   });
 }
-function td(e) {
+function ed(e) {
   return e.message === null
     ? null
-    : (0, B.jsxs)(`div`, {
-        className: Fu,
-        children: [(0, B.jsx)(De, { className: Iu }), e.message],
+    : (0, H.jsxs)(`div`, {
+        className: Mu,
+        children: [(0, H.jsx)(De, { className: Nu }), e.message],
       });
 }
-function nd(e) {
-  let t = Ju(e.item);
-  return (0, B.jsx)(B.Fragment, { children: (0, B.jsx)(td, { message: t }) });
+function td(e) {
+  let t = qu(e.item);
+  return (0, H.jsx)(H.Fragment, { children: (0, H.jsx)(ed, { message: t }) });
 }
-function rd(e) {
+function nd(e) {
   let { item: t, index: n, setItem: r } = e,
-    i = (0, z.useContext)(Yu),
+    i = (0, V.useContext)(Ju),
     a = (e) => {
       let n = structuredClone(t);
       ((n.package_id = e.value), r(n));
@@ -6878,13 +6876,13 @@ function rd(e) {
     o = i.rgAllPackages.find((e) => e.packageid === t.package_id),
     s = {
       value: t.package_id,
-      label: o ? o.name : k(`#StoreAdmin_PurchaseOptionsOrder_Loading`),
+      label: o ? o.name : j(`#StoreAdmin_PurchaseOptionsOrder_Loading`),
     };
-  return (0, B.jsxs)(`div`, {
-    className: Lu,
+  return (0, H.jsxs)(`div`, {
+    className: Pu,
     children: [
-      (0, B.jsx)(td, { message: Ju(t) }),
-      (0, B.jsx)(Wr._default, {
+      (0, H.jsx)(ed, { message: qu(t) }),
+      (0, H.jsx)(Hr._default, {
         className: `react-select-container`,
         classNamePrefix: `react-select`,
         isSearchable: !0,
@@ -6892,7 +6890,7 @@ function rd(e) {
         name: i.bHasErrors
           ? void 0
           : `app[purchase_options_order][order][${n}][package_id]`,
-        placeholder: k(`#StoreAdmin_PurchaseOptionsOrder_PackagePlaceholder`),
+        placeholder: j(`#StoreAdmin_PurchaseOptionsOrder_PackagePlaceholder`),
         options: i.rgUnusedPackages,
         value: s,
         onChange: a,
@@ -6900,8 +6898,8 @@ function rd(e) {
     ],
   });
 }
-function id(e) {
-  let t = (0, z.useContext)(Yu),
+function rd(e) {
+  let t = (0, V.useContext)(Ju),
     { item: n, setItem: r, index: i } = e,
     a = (e) => {
       let t = structuredClone(n);
@@ -6912,18 +6910,18 @@ function id(e) {
     let e = t.rgAllBundles.find((e) => e.bundleid === n.bundle_id);
     o = {
       value: n.bundle_id,
-      label: k(
+      label: j(
         `#StoreAdmin_PurchaseOptionsOrder_NameWithId`,
         e.name,
         n.bundle_id,
       ),
     };
   }
-  return (0, B.jsxs)(`div`, {
+  return (0, H.jsxs)(`div`, {
     className: void 0,
     children: [
-      (0, B.jsx)(td, { message: Ju(n) }),
-      (0, B.jsx)(Wr._default, {
+      (0, H.jsx)(ed, { message: qu(n) }),
+      (0, H.jsx)(Hr._default, {
         className: `react-select-container`,
         classNamePrefix: `react-select`,
         isSearchable: !0,
@@ -6932,30 +6930,30 @@ function id(e) {
         name: t.bHasErrors
           ? void 0
           : `app[purchase_options_order][order][${i}][bundle_id]`,
-        placeholder: k(`#StoreAdmin_PurchaseOptionsOrder_BundlePlaceholder`),
+        placeholder: j(`#StoreAdmin_PurchaseOptionsOrder_BundlePlaceholder`),
         options: t.rgUnusedBundles,
         onChange: a,
       }),
     ],
   });
 }
-function ad(e) {
-  let t = (0, z.useContext)(Yu),
+function id(e) {
+  let t = (0, V.useContext)(Ju),
     { index: n, item: r, setItem: i } = e,
-    [a, o] = (0, z.useState)(`english`),
+    [a, o] = (0, V.useState)(`english`),
     s = (r.header && r.header[a]) || ``;
-  return (0, B.jsxs)(B.Fragment, {
+  return (0, H.jsxs)(H.Fragment, {
     children: [
-      (0, B.jsx)(td, { message: Ju(r) }),
-      (0, B.jsxs)(`div`, {
-        className: ju,
+      (0, H.jsx)(ed, { message: qu(r) }),
+      (0, H.jsxs)(`div`, {
+        className: Ou,
         children: [
-          (0, B.jsx)(`input`, {
+          (0, H.jsx)(`input`, {
             type: `hidden`,
-            value: K,
+            value: Wu,
             name: `app[purchase_options_order][order][${n}][kind]`,
           }),
-          (0, B.jsx)(`input`, {
+          (0, H.jsx)(`input`, {
             type: `text`,
             onInput: (e) => {
               let t = e.target.value,
@@ -6964,14 +6962,14 @@ function ad(e) {
             },
             value: s,
             name: `app[purchase_options_order][order][${n}][header][${a}]`,
-            className: Mu,
+            className: ku,
             placeholder: `Header text`,
           }),
           t.rgValidLanguages.map((e, t) =>
             e.value === a
               ? null
               : r.header && r.header[e.value]
-                ? (0, B.jsx)(
+                ? (0, H.jsx)(
                     `input`,
                     {
                       type: `hidden`,
@@ -6982,7 +6980,7 @@ function ad(e) {
                   )
                 : null,
           ),
-          (0, B.jsx)(`select`, {
+          (0, H.jsx)(`select`, {
             value: a,
             onChange: (e) => {
               let t = e.target.value;
@@ -6990,7 +6988,7 @@ function ad(e) {
             },
             className: void 0,
             children: t.rgValidLanguages.map((e, t) =>
-              (0, B.jsx)(`option`, { value: e.value, children: e.label }, t),
+              (0, H.jsx)(`option`, { value: e.value, children: e.label }, t),
             ),
           }),
         ],
@@ -6998,11 +6996,11 @@ function ad(e) {
     ],
   });
 }
-function od(e) {
-  let t = (0, z.useContext)(Yu),
+function ad(e) {
+  let t = (0, V.useContext)(Ju),
     { item: n, setItem: r, index: i } = e,
-    [a, o] = (0, z.useState)(`english`),
-    [s, c] = (0, z.useState)(`english`),
+    [a, o] = (0, V.useState)(`english`),
+    [s, c] = (0, V.useState)(`english`),
     l = (e) => {
       let t = structuredClone(n);
       ((t.dropdown_title ||= {}), (t.dropdown_title[a] = e.target.value), r(t));
@@ -7021,22 +7019,22 @@ function od(e) {
       value: [`package`, e.value],
       label: e.label,
     }));
-  return (0, B.jsxs)(`div`, {
-    className: Ru,
+  return (0, H.jsxs)(`div`, {
+    className: Fu,
     children: [
-      (0, B.jsx)(td, { message: Ju(n) }),
-      (0, B.jsxs)(`div`, {
-        className: zu,
+      (0, H.jsx)(ed, { message: qu(n) }),
+      (0, H.jsxs)(`div`, {
+        className: Iu,
         children: [
-          (0, B.jsx)(`label`, {
-            children: k(`#StoreAdmin_PurchaseOptionsOrder_DropdownTitleLabel`),
+          (0, H.jsx)(`label`, {
+            children: j(`#StoreAdmin_PurchaseOptionsOrder_DropdownTitleLabel`),
           }),
-          (0, B.jsx)(`input`, {
+          (0, H.jsx)(`input`, {
             type: `text`,
-            className: Bu,
+            className: Lu,
             name: `app[purchase_options_order][order][${i}][dropdown_title][${a}]`,
             value: (n.dropdown_title && n.dropdown_title[a]) || ``,
-            placeholder: k(
+            placeholder: j(
               `#StoreAdmin_PurchaseOptionsOrder_DropdownTitlePlaceholder`,
             ),
             onChange: l,
@@ -7047,7 +7045,7 @@ function od(e) {
               : n.dropdown_title &&
                   n.dropdown_title[e.value] &&
                   n.dropdown_title[e.value].trim().length > 0
-                ? (0, B.jsx)(
+                ? (0, H.jsx)(
                     `input`,
                     {
                       type: `hidden`,
@@ -7058,41 +7056,41 @@ function od(e) {
                   )
                 : null,
           ),
-          (0, B.jsx)(`select`, {
+          (0, H.jsx)(`select`, {
             value: a,
             onChange: (e) => o(e.target.value),
             className: void 0,
             children: t.rgValidLanguages.map((e, t) =>
-              (0, B.jsx)(`option`, { value: e.value, children: e.label }, t),
+              (0, H.jsx)(`option`, { value: e.value, children: e.label }, t),
             ),
           }),
         ],
       }),
-      (0, B.jsxs)(`div`, {
-        className: Vu,
+      (0, H.jsxs)(`div`, {
+        className: Ru,
         children: [
-          (0, B.jsx)(`label`, {
-            children: k(
+          (0, H.jsx)(`label`, {
+            children: j(
               `#StoreAdmin_PurchaseOptionsOrder_DropdownDescriptionLabel`,
             ),
           }),
-          (0, B.jsx)(`select`, {
+          (0, H.jsx)(`select`, {
             value: s,
             onChange: (e) => c(e.target.value),
             className: void 0,
             children: t.rgValidLanguages.map((e, t) =>
-              (0, B.jsx)(`option`, { value: e.value, children: e.label }, t),
+              (0, H.jsx)(`option`, { value: e.value, children: e.label }, t),
             ),
           }),
         ],
       }),
-      (0, B.jsx)(`input`, {
+      (0, H.jsx)(`input`, {
         type: `text`,
-        className: Hu,
+        className: zu,
         name: `app[purchase_options_order][order][${i}][description][${s}]`,
         value: (n.description && n.description[s]) || ``,
         onChange: u,
-        placeholder: k(
+        placeholder: j(
           `#StoreAdmin_PurchaseOptionsOrder_DropdownDescriptionPlaceholder`,
         ),
       }),
@@ -7102,7 +7100,7 @@ function od(e) {
           : n.description &&
               n.description[e.value] &&
               n.description[e.value].trim().length > 0
-            ? (0, B.jsx)(
+            ? (0, H.jsx)(
                 `input`,
                 {
                   type: `hidden`,
@@ -7113,35 +7111,35 @@ function od(e) {
               )
             : null,
       ),
-      (0, B.jsxs)(`div`, {
-        className: Uu,
+      (0, H.jsxs)(`div`, {
+        className: Bu,
         children: [
-          (0, B.jsx)(`label`, {
-            children: k(`#StoreAdmin_PurchaseOptionsOrder_DropdownItemsLabel`),
+          (0, H.jsx)(`label`, {
+            children: j(`#StoreAdmin_PurchaseOptionsOrder_DropdownItemsLabel`),
           }),
-          (0, B.jsx)(Wr._default, {
+          (0, H.jsx)(Hr._default, {
             className: `react-select-container`,
             classNamePrefix: `react-select`,
             isSearchable: !0,
             isMulti: !1,
-            placeholder: k(
+            placeholder: j(
               `#StoreAdmin_PurchaseOptionsOrder_PackagePlaceholder`,
             ),
             options: f,
             onChange: d,
             controlShouldRenderValue: !1,
           }),
-          (0, B.jsx)(Gr, {
+          (0, H.jsx)(Ur, {
             render: (e) => {
               if (e.package_id) {
                 let n = t.rgAllPackages.find(
                   (t) => t.packageid === e.package_id,
                 );
-                return (0, B.jsx)(`div`, {
+                return (0, H.jsx)(`div`, {
                   className: void 0,
-                  children: (0, B.jsx)(`a`, {
-                    href: `${_.PARTNER_BASE_URL}store/packagelanding/${e.package_id}`,
-                    children: k(
+                  children: (0, H.jsx)(`a`, {
+                    href: `${T.PARTNER_BASE_URL}store/packagelanding/${e.package_id}`,
+                    children: j(
                       `#StoreAdmin_PurchaseOptionsOrder_NameWithId`,
                       n.name,
                       e.package_id,
@@ -7151,11 +7149,11 @@ function od(e) {
               }
               if (e.bundle_id) {
                 let n = t.rgAllBundles.find((t) => t.bundleid === e.bundle_id);
-                return (0, B.jsx)(`div`, {
+                return (0, H.jsx)(`div`, {
                   className: void 0,
-                  children: (0, B.jsx)(`a`, {
-                    href: `${_.PARTNER_BASE_URL}bundles/view/${e.bundle_id}`,
-                    children: k(
+                  children: (0, H.jsx)(`a`, {
+                    href: `${T.PARTNER_BASE_URL}bundles/view/${e.bundle_id}`,
+                    children: j(
                       `#StoreAdmin_PurchaseOptionsOrder_NameWithId`,
                       n.name,
                       e.bundle_id,
@@ -7178,16 +7176,16 @@ function od(e) {
             items: n.dropdown_items ?? [],
           }),
           (n.dropdown_items ?? []).map((e, t) =>
-            (0, B.jsxs)(
+            (0, H.jsxs)(
               `div`,
               {
                 children: [
-                  (0, B.jsx)(`input`, {
+                  (0, H.jsx)(`input`, {
                     type: `hidden`,
                     name: `app[purchase_options_order][order][${i}][dropdown_items][${t}][kind]`,
                     value: `package`,
                   }),
-                  (0, B.jsx)(`input`, {
+                  (0, H.jsx)(`input`, {
                     type: `hidden`,
                     name: `app[purchase_options_order][order][${i}][dropdown_items][${t}][package_id]`,
                     value: e.package_id,
@@ -7202,7 +7200,7 @@ function od(e) {
     ],
   });
 }
-function sd(e) {
+function od(e) {
   let {
       items: t,
       setItems: n,
@@ -7232,13 +7230,13 @@ function sd(e) {
       let r = [...t];
       (r.splice(e, 1), n(r));
     };
-  return (0, B.jsxs)(`div`, {
-    className: Cu,
+  return (0, H.jsxs)(`div`, {
+    className: bu,
     children: [
       t.length > 0 &&
         t.map((e, t) =>
-          (0, B.jsx)(
-            cd,
+          (0, H.jsx)(
+            sd,
             {
               index: t,
               item: e,
@@ -7252,11 +7250,11 @@ function sd(e) {
           ),
         ),
       t.length === 0 && a,
-      (0, B.jsx)(`a`, { onClick: l, children: o }),
+      (0, H.jsx)(`a`, { onClick: l, children: o }),
     ],
   });
 }
-function cd(e) {
+function sd(e) {
   let {
     index: t,
     item: n,
@@ -7265,19 +7263,19 @@ function cd(e) {
     moveDown: a,
     removeItem: o,
   } = e;
-  return (0, B.jsxs)(`div`, {
-    className: wu,
+  return (0, H.jsxs)(`div`, {
+    className: xu,
     children: [
-      (0, B.jsxs)(`div`, {
-        className: Tu,
+      (0, H.jsxs)(`div`, {
+        className: Su,
         children: [
-          (0, B.jsx)(`div`, { onClick: () => i(), children: `▲` }),
-          (0, B.jsx)(`div`, { onClick: () => a(), children: `▼` }),
+          (0, H.jsx)(`div`, { onClick: () => i(), children: `▲` }),
+          (0, H.jsx)(`div`, { onClick: () => a(), children: `▼` }),
         ],
       }),
-      (0, B.jsx)(`div`, {
-        className: Eu,
-        children: (0, B.jsx)(e.component, {
+      (0, H.jsx)(`div`, {
+        className: Cu,
+        children: (0, H.jsx)(e.component, {
           index: t,
           item: n,
           setItem: r,
@@ -7287,27 +7285,27 @@ function cd(e) {
     ],
   });
 }
-var ld = `vZHzprwxhsg-`,
-  ud = `CptO57fOS6U-`,
-  dd = `PBHL2qey-s8-`,
-  fd = { include_assets: !0, include_basic_info: !0 };
-function pd(e) {
+var cd = `vZHzprwxhsg-`,
+  ld = `CptO57fOS6U-`,
+  ud = `PBHL2qey-s8-`,
+  dd = { include_assets: !0, include_basic_info: !0 };
+function fd(e) {
   let { appid: t } = e,
-    [n] = Sr(t, fd),
-    r = Gt(),
+    [n] = br(t, dd),
+    r = Kt(),
     i = n?.GetAssets();
   return !n || !t || !i
     ? null
-    : (0, B.jsx)(`div`, {
-        className: ld,
-        children: (0, B.jsx)(`div`, {
-          className: ud,
-          children: (0, B.jsxs)(`a`, {
-            href: sr(n.GetStorePageURL(), r),
+    : (0, H.jsx)(`div`, {
+        className: cd,
+        children: (0, H.jsx)(`div`, {
+          className: ld,
+          children: (0, H.jsxs)(`a`, {
+            href: ar(n.GetStorePageURL(), r),
             children: [
-              (0, B.jsx)(`img`, { src: i.GetSmallCapsuleURL() }),
-              (0, B.jsxs)(`div`, {
-                className: dd,
+              (0, H.jsx)(`img`, { src: i.GetSmallCapsuleURL() }),
+              (0, H.jsxs)(`div`, {
+                className: ud,
                 children: [n.GetShortDescription(), ` `],
               }),
             ],
@@ -7315,64 +7313,64 @@ function pd(e) {
         }),
       });
 }
-function md(e) {
+function pd(e) {
   let {
       text: t,
       placeholderToken: n,
-      kvName: i,
-      onChangeText: a,
-      bOnlyDisplay: o,
-      rgRealms: s,
-      className: c,
+      kvName: r,
+      onChangeText: i,
+      bOnlyDisplay: a,
+      rgRealms: o,
+      className: s,
     } = e,
-    l = fr(),
-    u = Ge.GetLanguageListForRealms(s),
-    d = [];
-  i &&
-    u.forEach((e) => {
-      d.push(
-        (0, B.jsx)(
+    c = ur(),
+    l = Ge.GetLanguageListForRealms(o),
+    u = [];
+  r &&
+    l.forEach((e) => {
+      u.push(
+        (0, H.jsx)(
           `input`,
-          { type: `hidden`, name: `${i}[${r(e, `english`)}]`, value: Zt(t, e) },
-          i + `_` + e,
+          { type: `hidden`, name: `${r}[${x(e, `english`)}]`, value: Qt(t, e) },
+          r + `_` + e,
         ),
       );
     });
-  let f = Zt(t, l) || ``;
-  return (0, B.jsxs)(`div`, {
-    className: c,
+  let d = Qt(t, c) || ``;
+  return (0, H.jsxs)(`div`, {
+    className: s,
     children: [
-      o
-        ? (0, B.jsx)(`div`, { children: f || (0, B.jsx)(`i`, { children: n }) })
-        : (0, B.jsx)(`input`, {
+      a
+        ? (0, H.jsx)(`div`, { children: d || (0, H.jsx)(`i`, { children: n }) })
+        : (0, H.jsx)(`input`, {
             type: `text`,
-            placeholder: k(n || `#KVInputBox_Default`),
-            value: f,
-            onChange: (e) => a(e.currentTarget.value, l),
+            placeholder: j(n || `#KVInputBox_Default`),
+            value: d,
+            onChange: (e) => i(e.currentTarget.value, c),
           }),
-      d,
+      u,
     ],
   });
 }
-var hd = `EV26XGJ0bfw-`,
-  gd = `S-FF-anRU6U-`,
-  _d = `J1B9T7QTEZ4-`,
-  vd = `u7YYJD07Y7I-`,
-  yd = `YwOglbSI-9o-`,
-  bd = `jRtkH99oVXc-`,
-  xd = `_2Kw0vRVMD7I-`,
-  Sd = `ZF5GqmNvp70-`,
-  Cd = `C-hJ8WEOm8s-`,
-  wd = `_7d-6-UUePSY-`,
-  Td = `YuZ3Jp276RI-`,
-  Ed = `yOj-PKUuZp8-`,
-  Dd = `Tso4jy9-TJc-`,
-  Od = `K8rSblffGIQ-`,
-  kd = `LTIsCl4TZRE-`,
-  Ad = `-uU-N3t0Q8g-`,
-  jd = `mzdUmT7SEtk-`,
-  Md = `fXqFM2N4HKA-`,
-  Nd = class e {
+var md = `EV26XGJ0bfw-`,
+  hd = `S-FF-anRU6U-`,
+  gd = `J1B9T7QTEZ4-`,
+  _d = `u7YYJD07Y7I-`,
+  vd = `YwOglbSI-9o-`,
+  yd = `jRtkH99oVXc-`,
+  bd = `_2Kw0vRVMD7I-`,
+  xd = `ZF5GqmNvp70-`,
+  Sd = `C-hJ8WEOm8s-`,
+  Cd = `_7d-6-UUePSY-`,
+  wd = `YuZ3Jp276RI-`,
+  Td = `yOj-PKUuZp8-`,
+  Ed = `Tso4jy9-TJc-`,
+  Dd = `K8rSblffGIQ-`,
+  Od = `LTIsCl4TZRE-`,
+  kd = `-uU-N3t0Q8g-`,
+  Ad = `mzdUmT7SEtk-`,
+  jd = `fXqFM2N4HKA-`,
+  Md = class e {
     m_mapAppIDToDLCs = new Map();
     m_mapAppIDToSoundTracks = new Map();
     m_mapPromise = new Map();
@@ -7394,35 +7392,35 @@ var hd = `EV26XGJ0bfw-`,
     async InternalLoadDLCAndSoundTracksForAppID(e, t) {
       if (!this.m_mapAppIDToDLCs.has(e) && e != 0)
         try {
-          let n = { origin: self.origin, cc: _.COUNTRY || `US`, l: _.LANGUAGE },
+          let n = { origin: self.origin, cc: T.COUNTRY || `US`, l: T.LANGUAGE },
             r = ``;
           r =
-            te() == `partner`
-              ? `${_.PARTNER_BASE_URL}seasonpass/ajaxgetreleasedorupcomingdlc?parentappid=${e}`
-              : _.STORE_BASE_URL + `dlc/` + e + `/ajaxgetdlclist`;
-          let i = await H.default.get(r, { params: n, cancelToken: t?.token }),
-            a = [];
+            a() == `partner`
+              ? `${T.PARTNER_BASE_URL}seasonpass/ajaxgetreleasedorupcomingdlc?parentappid=${e}`
+              : T.STORE_BASE_URL + `dlc/` + e + `/ajaxgetdlclist`;
+          let i = await G.default.get(r, { params: n, cancelToken: t?.token }),
+            o = [];
           (i.data.dlcs &&
             i.data.dlcs.forEach((e) => {
-              a.push({
+              o.push({
                 appid: e.appid,
                 name: e.name,
                 is_released_somewhere: !!e.is_released_somewhere,
               });
             }),
-            this.m_mapAppIDToDLCs.set(e, a),
-            (a = []),
+            this.m_mapAppIDToDLCs.set(e, o),
+            (o = []),
             i.data.soundtracks &&
               i.data.soundtracks.forEach((e) => {
-                a.push({
+                o.push({
                   appid: e.appid,
                   name: e.name,
                   is_released_somewhere: !!e.is_released_somewhere,
                 });
               }),
-            this.m_mapAppIDToSoundTracks.set(e, a));
+            this.m_mapAppIDToSoundTracks.set(e, o));
         } catch (t) {
-          let n = L(t);
+          let n = z(t);
           console.error(
             `LoadDLCAndSoundTracksForAppID for appid: ` +
               e +
@@ -7441,17 +7439,17 @@ var hd = `EV26XGJ0bfw-`,
       return ((e.s_Singleton ||= new e()), e.s_Singleton);
     }
     constructor() {
-      yn(this);
+      c(this);
     }
   };
-function Pd(e) {
-  let [t, n] = (0, z.useState)(e),
-    [r, i] = (0, z.useState)(Nd.Get().GetDLCForAppID(t));
+function Nd(e) {
+  let [t, n] = (0, V.useState)(e),
+    [r, i] = (0, V.useState)(Md.Get().GetDLCForAppID(t));
   return (
-    (0, z.useEffect)(() => {
+    (0, V.useEffect)(() => {
       e &&
         (e != t || !r) &&
-        Nd.Get()
+        Md.Get()
           .LoadDLCAndSoundTracksForAppID(t, null)
           .then((t) => {
             (i(t.dlcs), n(e));
@@ -7460,14 +7458,14 @@ function Pd(e) {
     r
   );
 }
-function Fd(e) {
-  let [t, n] = (0, z.useState)(e),
-    [r, i] = (0, z.useState)(Nd.Get().GetSoundTracksForAppID(t));
+function Pd(e) {
+  let [t, n] = (0, V.useState)(e),
+    [r, i] = (0, V.useState)(Md.Get().GetSoundTracksForAppID(t));
   return (
-    (0, z.useEffect)(() => {
+    (0, V.useEffect)(() => {
       e &&
         (e != t || !r) &&
-        Nd.Get()
+        Md.Get()
           .LoadDLCAndSoundTracksForAppID(t, null)
           .then((t) => {
             (i(t.soundtracks), n(e));
@@ -7476,7 +7474,7 @@ function Fd(e) {
     r
   );
 }
-function Id(e) {
+function Fd(e) {
   let {
       appid: t,
       setAppID: n,
@@ -7487,24 +7485,24 @@ function Id(e) {
       strLocalizedTooltip: s,
       fnResetAppID: c,
     } = e,
-    l = Pd(i.parentAppID),
-    u = Fd(i.parentAppID),
-    d = (0, z.useMemo)(
+    l = Nd(i.parentAppID),
+    u = Pd(i.parentAppID),
+    d = (0, V.useMemo)(
       () => [
         ...(l?.filter((e) => !a || !!e.is_released_somewhere) || []),
         ...(u?.filter((e) => !a || !!e.is_released_somewhere) || []),
       ],
       [l, u, a],
     ),
-    f = (0, z.useMemo)(
+    f = (0, V.useMemo)(
       () => d?.filter((e) => !r || !r.includes(e.appid)),
       [d, r],
     ),
-    p = (0, z.useMemo)(
+    p = (0, V.useMemo)(
       () =>
         f
           ? f.map((e) => ({
-              label: (0, B.jsx)(Rd, { appInfo: e }),
+              label: (0, H.jsx)(Ld, { appInfo: e }),
               data: e.appid,
             }))
           : [],
@@ -7512,95 +7510,95 @@ function Id(e) {
     );
   return f
     ? p.length == 0 && a
-      ? (0, B.jsx)(`div`, {
-          className: y(mr, `ErrorCtn`),
-          children: k(`#SeasonPass_NoDLC`),
+      ? (0, H.jsx)(`div`, {
+          className: b(fr, `ErrorCtn`),
+          children: j(`#SeasonPass_NoDLC`),
         })
-      : (0, B.jsxs)(B.Fragment, {
+      : (0, H.jsxs)(H.Fragment, {
           children: [
-            (0, B.jsx)(Ee, {
-              label: o || k(`#SeasonPass_ShipDLC`),
-              tooltip: s || k(`#SeasonPass_ShipDLC_ttip`),
+            (0, H.jsx)(Ee, {
+              label: o || j(`#SeasonPass_ShipDLC`),
+              tooltip: s || j(`#SeasonPass_ShipDLC_ttip`),
               selectedOption: t,
               onChange: (e) => n(e.data),
               rgOptions: p,
             }),
             !!(t && c) &&
-              (0, B.jsx)(D, {
+              (0, H.jsx)(k, {
                 onClick: c,
-                children: k(`#SeasonPass_CustomerComingSoonDLC_clear`),
+                children: j(`#SeasonPass_CustomerComingSoonDLC_clear`),
               }),
           ],
         })
-    : (0, B.jsx)(Qn, {
+    : (0, H.jsx)(Xn, {
         size: `small`,
         position: `center`,
-        string: k(`#Loading`),
+        string: j(`#Loading`),
       });
 }
-var Ld = { include_release: !0 };
-function Rd(e) {
+var Id = { include_release: !0 };
+function Ld(e) {
   let { appInfo: t } = e,
-    [n] = Sr(t.appid, Ld);
+    [n] = br(t.appid, Id);
   return n
-    ? (0, B.jsxs)(`span`, {
+    ? (0, H.jsxs)(`span`, {
         children: [
           t.name,
           ` - (`,
           n.BIsComingSoon()
-            ? k(`#SeasonPass_Customer_ComingSoon_Mark`)
-            : E(n.GetReleaseDateRTime()),
+            ? j(`#SeasonPass_Customer_ComingSoon_Mark`)
+            : O(n.GetReleaseDateRTime()),
           `)`,
         ],
       })
-    : (0, B.jsx)(`span`, { children: t.name });
+    : (0, H.jsx)(`span`, { children: t.name });
 }
-function zd(e) {
+function Rd(e) {
   let {
       mileStone: t,
       index: n,
-      bCreate: i,
-      bAppHasSteamChinaToolsEnabled: a,
-      rgShippedMilestoneIDs: o,
+      bCreate: r,
+      bAppHasSteamChinaToolsEnabled: i,
+      rgShippedMilestoneIDs: a,
     } = e,
-    [s, c, l] = T(),
-    u = z.useMemo(() => qe(a), [a]),
-    d = z.useMemo(
-      () => Qt(t?.milestone_desc || { english: `` }),
+    [o, s, c] = D(),
+    l = V.useMemo(() => qe(i), [i]),
+    u = V.useMemo(
+      () => $t(t?.milestone_desc || { english: `` }),
       [t?.milestone_desc],
     ),
-    f = z.useMemo(
+    d = V.useMemo(
       () => [`seasonpass`, `commitments`, `` + n, `milestone_desc`],
       [n],
     ),
-    p = oi(u, d, `app`, i ? void 0 : f);
+    f = ii(l, u, `app`, r ? void 0 : d);
   return (
-    (0, z.useEffect)(() => {
-      if (s) {
-        let e = re(p.strActiveLanguage, 0);
-        pr.Get().SetCurEditLanguage(e);
+    (0, V.useEffect)(() => {
+      if (o) {
+        let e = S(f.strActiveLanguage, 0);
+        dr.Get().SetCurEditLanguage(e);
       }
-    }, [p.strActiveLanguage, s]),
-    ie(pr.Get().GetCallback(), (e) => {
-      p.setActiveLanguage(r(e));
+    }, [f.strActiveLanguage, o]),
+    ce(dr.Get().GetCallback(), (e) => {
+      f.setActiveLanguage(x(e));
     }),
-    (0, B.jsxs)(`div`, {
-      className: y(wd, _d),
+    (0, H.jsxs)(`div`, {
+      className: b(Cd, gd),
       children: [
-        s && (0, B.jsx)(Bd, { hideModal: l, bCreate: i, ...e, ...p }),
-        !i && p.rctHiddenInputs,
-        (0, B.jsxs)(D, {
-          onClick: c,
+        o && (0, H.jsx)(zd, { hideModal: c, bCreate: r, ...e, ...f }),
+        !r && f.rctHiddenInputs,
+        (0, H.jsxs)(k, {
+          onClick: s,
           children: [
-            k(i ? `#SeasonPass_ItemNew` : `#Button_Edit`),
-            i && (0, B.jsx)(M, { tooltip: k(`#SeasonPass_ItemNew_desc`) }),
+            j(r ? `#SeasonPass_ItemNew` : `#Button_Edit`),
+            r && (0, H.jsx)(at, { tooltip: j(`#SeasonPass_ItemNew_desc`) }),
           ],
         }),
       ],
     })
   );
 }
-function Bd(e) {
+function zd(e) {
   let {
       hideModal: t,
       seasonPassID: n,
@@ -7610,166 +7608,166 @@ function Bd(e) {
       strActiveLanguage: o,
       rgLanguages: s,
       rctLanguageSelect: c,
-      mapValues: u,
-      bAppHasSteamChinaToolsEnabled: d,
-      bCreate: f,
-      rgShippedMilestoneIDs: p,
+      mapValues: l,
+      bAppHasSteamChinaToolsEnabled: u,
+      bCreate: d,
+      rgShippedMilestoneIDs: f,
     } = e,
-    m = ur(),
-    [h, g] = (0, z.useState)(r?.internal_desc || ``),
-    [_, v] = (0, z.useState)(r?.expected_delivery || m + 86400),
-    [ee, te] = (0, z.useState)(r?.display_format || `date_quarter`),
-    [y, b] = (0, z.useState)(r?.localized_title || { english: `` }),
-    [x] = (0, z.useState)(r?.milestone_desc || {}),
-    [S, C] = (0, z.useState)(r?.coming_soon_appid),
-    [w, re] = (0, z.useState)(!!r?.backfilled_release),
-    ie = (0, z.useRef)(void 0),
-    [ae, oe] = (0, z.useState)(!1),
-    T = (0, z.useMemo)(
+    p = cr(),
+    [m, g] = (0, V.useState)(r?.internal_desc || ``),
+    [_, v] = (0, V.useState)(r?.expected_delivery || p + 86400),
+    [y, b] = (0, V.useState)(r?.display_format || `date_quarter`),
+    [x, S] = (0, V.useState)(r?.localized_title || { english: `` }),
+    [w] = (0, V.useState)(r?.milestone_desc || {}),
+    [T, ee] = (0, V.useState)(r?.coming_soon_appid),
+    [E, te] = (0, V.useState)(!!r?.backfilled_release),
+    ne = (0, V.useRef)(void 0),
+    [re, ie] = (0, V.useState)(!1),
+    ae = (0, V.useMemo)(
       () =>
-        d
-          ? [l.k_ESteamRealmGlobal, l.k_ESteamRealmChina]
-          : [l.k_ESteamRealmGlobal],
-      [d],
+        u
+          ? [h.k_ESteamRealmGlobal, h.k_ESteamRealmChina]
+          : [h.k_ESteamRealmGlobal],
+      [u],
     ),
-    se = k(r ? `#SeasonPass_Update` : `#SeasonPass_Create`),
-    ce = p?.includes(i);
-  return (0, B.jsx)(qn, {
+    oe = j(r ? `#SeasonPass_Update` : `#SeasonPass_Create`),
+    D = f?.includes(i);
+  return (0, H.jsx)(R, {
     active: !0,
-    children: (0, B.jsx)(j, {
-      strTitle: se,
-      strDescription: k(`#SeasonPass_Create_desc`),
+    children: (0, H.jsx)(N, {
+      strTitle: oe,
+      strDescription: j(`#SeasonPass_Create_desc`),
       bAllowFullSize: !0,
       bDisableBackgroundDismiss: !0,
-      strOKButtonText: k(r ? `#Button_Update` : `#Button_Create`),
-      bOKDisabled: y.english.length < 3,
+      strOKButtonText: j(r ? `#Button_Update` : `#Button_Create`),
+      bOKDisabled: x.english.length < 3,
       onOK: () => {
         let e = {};
-        (u.forEach((t, n) => {
+        (l.forEach((t, n) => {
           e[n] = t.Value;
         }),
           a({
             milestone_id: i,
-            internal_desc: h,
+            internal_desc: m,
             expected_delivery: _,
-            submit_time: m,
-            submit_accountid: ne.accountid,
-            display_format: ee,
-            localized_title: y,
+            submit_time: p,
+            submit_accountid: C.accountid,
+            display_format: y,
+            localized_title: x,
             milestone_desc: e,
             milestone_image: void 0,
-            backfilled_release: w,
-            coming_soon_appid: S,
+            backfilled_release: E,
+            coming_soon_appid: T,
           }),
-          f && u.forEach((e, t) => u.get(t).Set(``)),
+          d && l.forEach((e, t) => l.get(t).Set(``)),
           t());
       },
       onCancel: () => {
-        (u.forEach((e, t) => {
-          x?.[t] ? u.get(t).Set(x[t]) : u.get(t).Set(``);
+        (l.forEach((e, t) => {
+          w?.[t] ? l.get(t).Set(w[t]) : l.get(t).Set(``);
         }),
           t());
       },
-      children: (0, B.jsxs)(`div`, {
-        className: Ed,
+      children: (0, H.jsxs)(`div`, {
+        className: Td,
         children: [
-          (0, B.jsxs)(`h3`, {
+          (0, H.jsxs)(`h3`, {
             children: [
-              k(`#SeasonPass_CustomerTitle`),
-              (0, B.jsx)(`span`, {
+              j(`#SeasonPass_CustomerTitle`),
+              (0, H.jsx)(`span`, {
                 className: `DialogInputRequirementLabel`,
-                children: k(`#Steamworks_Generic_Required`),
+                children: j(`#Steamworks_Generic_Required`),
               }),
             ],
           }),
-          (0, B.jsx)(`p`, { children: k(`#SeasonPass_CustomerSubtitle`) }),
-          (0, B.jsx)(md, {
-            text: y,
-            className: kd,
+          (0, H.jsx)(`p`, { children: j(`#SeasonPass_CustomerSubtitle`) }),
+          (0, H.jsx)(pd, {
+            text: x,
+            className: Od,
             onChangeText: (e, t) => {
-              (on(y, t, e), b({ ...y }));
+              (sn(x, t, e), S({ ...x }));
             },
             kvName: void 0,
-            rgRealms: T,
+            rgRealms: ae,
           }),
-          (0, B.jsxs)(`h3`, {
+          (0, H.jsxs)(`h3`, {
             children: [
-              k(`#SeasonPass_CustomerDescription_Title`),
-              (0, B.jsx)(`span`, {
+              j(`#SeasonPass_CustomerDescription_Title`),
+              (0, H.jsx)(`span`, {
                 className: `DialogInputRequirementLabel`,
-                children: k(`#Steamworks_Generic_Required`),
+                children: j(`#Steamworks_Generic_Required`),
               }),
             ],
           }),
-          (0, B.jsx)(`p`, {
-            children: k(`#SeasonPass_CustomerDescription_Subtitle`),
+          (0, H.jsx)(`p`, {
+            children: j(`#SeasonPass_CustomerDescription_Subtitle`),
           }),
-          (0, B.jsx)(`p`, {
-            children: k(`#SeasonPass_CustomerDescription_Images`),
+          (0, H.jsx)(`p`, {
+            children: j(`#SeasonPass_CustomerDescription_Images`),
           }),
-          (0, B.jsx)(fi, {
+          (0, H.jsx)(ui, {
             language: o,
             languages: s,
             editorType: `milestone`,
             rctToolbarControls: c,
-            mapValues: u,
-            rctAboveEditor: (0, B.jsx)(pd, { appid: r?.completed_appid || S }),
+            mapValues: l,
+            rctAboveEditor: (0, H.jsx)(fd, { appid: r?.completed_appid || T }),
           }),
-          !ce &&
-            (0, B.jsx)(Id, {
-              appid: S,
-              setAppID: C,
+          !D &&
+            (0, H.jsx)(Fd, {
+              appid: T,
+              setAppID: ee,
               rgExcludeAppIDs: null,
               seasonPassID: n,
-              strLocalizedLabel: k(`#SeasonPass_CustomerComingSoonDLC`),
-              strLocalizedTooltip: k(`#SeasonPass_CustomerComingSoonDLC_ttip`),
+              strLocalizedLabel: j(`#SeasonPass_CustomerComingSoonDLC`),
+              strLocalizedTooltip: j(`#SeasonPass_CustomerComingSoonDLC_ttip`),
             }),
-          !ce &&
-            (0, B.jsxs)(`div`, {
+          !D &&
+            (0, H.jsxs)(`div`, {
               children: [
-                (0, B.jsxs)(`div`, {
+                (0, H.jsxs)(`div`, {
                   className: `_1nQGdj5fd04-`,
                   children: [
-                    (0, B.jsxs)(`div`, {
+                    (0, H.jsxs)(`div`, {
                       children: [
-                        (0, B.jsx)(`h3`, {
-                          children: k(
-                            w
+                        (0, H.jsx)(`h3`, {
+                          children: j(
+                            E
                               ? `#SeasonPass_Backfill_date`
                               : `#SeasonPass_Delivery`,
                           ),
                         }),
-                        (0, B.jsx)(`p`, {
-                          children: k(
-                            w
+                        (0, H.jsx)(`p`, {
+                          children: j(
+                            E
                               ? `#SeasonPass_Backfill_date_ttip`
                               : `#SeasonPass_Delivery_ttip`,
                           ),
                         }),
-                        (0, B.jsx)(zr, {
-                          nEarliestTime: w ? 0 : m,
+                        (0, H.jsx)(Lr, {
+                          nEarliestTime: E ? 0 : p,
                           fnGetTimeToUpdate: () => _,
                           fnSetTimeToUpdate: v,
-                          fnIsValidDateTime: () => (w ? _ < m : m < _),
-                          strInvalidDateTimeLocalizedMsg: w
-                            ? k(`#SeasonPass_BackFill_invalid_date`)
+                          fnIsValidDateTime: () => (E ? _ < p : p < _),
+                          strInvalidDateTimeLocalizedMsg: E
+                            ? j(`#SeasonPass_BackFill_invalid_date`)
                             : void 0,
                         }),
                       ],
                     }),
-                    !w &&
-                      (0, B.jsxs)(`div`, {
+                    !E &&
+                      (0, H.jsxs)(`div`, {
                         children: [
-                          (0, B.jsx)(`h3`, {
-                            children: k(`#SeasonPass_CustomerDisplay`),
+                          (0, H.jsx)(`h3`, {
+                            children: j(`#SeasonPass_CustomerDisplay`),
                           }),
-                          (0, B.jsx)(`p`, {
-                            children: k(`#SeasonPass_CustomerDisplay_ttip`),
+                          (0, H.jsx)(`p`, {
+                            children: j(`#SeasonPass_CustomerDisplay_ttip`),
                           }),
-                          (0, B.jsx)(Pr, {
-                            value: ee,
-                            onChange: te,
-                            rgComingSoonOptionOverride: Ir,
+                          (0, H.jsx)(Mr, {
+                            value: y,
+                            onChange: b,
+                            rgComingSoonOptionOverride: Pr,
                             rtSteamReleaseDate: _,
                             bExpandedDisplay: !0,
                           }),
@@ -7777,53 +7775,53 @@ function Bd(e) {
                       }),
                   ],
                 }),
-                (0, B.jsx)(O, {
-                  ref: ie,
-                  label: k(`#SeasonPass_Backfill_check`),
-                  tooltip: k(`#SeasonPass_Backfill_check_ttip`),
+                (0, H.jsx)(A, {
+                  ref: ne,
+                  label: j(`#SeasonPass_Backfill_check`),
+                  tooltip: j(`#SeasonPass_Backfill_check_ttip`),
                   onChange: (e) => {
-                    let t = !(!e && _ < m);
-                    (oe(!t), t ? re(e) : ie.current.SetChecked(!0, !1));
+                    let t = !(!e && _ < p);
+                    (ie(!t), t ? te(e) : ne.current.SetChecked(!0, !1));
                   },
-                  checked: w,
+                  checked: E,
                 }),
-                ae &&
-                  (0, B.jsx)(`div`, {
+                re &&
+                  (0, H.jsx)(`div`, {
                     className: `n7RXDTH-Wf8-`,
-                    children: k(`#SeasonPass_Backfill_warning`),
+                    children: j(`#SeasonPass_Backfill_warning`),
                   }),
               ],
             }),
-          (0, B.jsx)(`br`, {}),
+          (0, H.jsx)(`br`, {}),
         ],
       }),
     }),
   });
 }
-function Vd(e) {
+function Bd(e) {
   let { milestoneID: t, rgPublishedMilestoneIDs: n, onDelete: r } = e,
-    [i, a, o] = T();
+    [i, a, o] = D();
   return !n || n?.includes(t)
     ? null
-    : (0, B.jsxs)(`div`, {
-        className: y(wd, _d),
+    : (0, H.jsxs)(`div`, {
+        className: b(Cd, gd),
         children: [
-          (0, B.jsx)(qn, {
+          (0, H.jsx)(R, {
             active: i,
-            children: (0, B.jsx)(j, {
-              strTitle: k(`#Button_Delete`),
-              strDescription: k(`#Dialog_AreYouSure`),
+            children: (0, H.jsx)(N, {
+              strTitle: j(`#Button_Delete`),
+              strDescription: j(`#Dialog_AreYouSure`),
               onOK: r,
               bDestructiveWarning: !0,
               bDisableBackgroundDismiss: !1,
               closeModal: o,
             }),
           }),
-          (0, B.jsx)(D, { onClick: a, children: k(`#Button_Delete`) }),
+          (0, H.jsx)(k, { onClick: a, children: j(`#Button_Delete`) }),
         ],
       });
 }
-function Hd(e) {
+function Vd(e) {
   let {
       hideModal: t,
       inputMilestone: n,
@@ -7833,15 +7831,15 @@ function Hd(e) {
     } = e,
     o = !n.completed_appid,
     s = !n.completed_event_gid,
-    [c, l] = (0, z.useState)(null),
-    [u, d] = (0, z.useState)(null);
-  return (0, B.jsx)(qn, {
+    [c, l] = (0, V.useState)(null),
+    [u, d] = (0, V.useState)(null);
+  return (0, H.jsx)(R, {
     active: !0,
-    children: (0, B.jsxs)(j, {
+    children: (0, H.jsxs)(N, {
       bAllowFullSize: !0,
       bDisableBackgroundDismiss: !0,
-      strTitle: k(`#SeasonPass_PostShipLink`),
-      strDescription: k(`#SeasonPass_PostShipLink_Desc`),
+      strTitle: j(`#SeasonPass_PostShipLink`),
+      strDescription: j(`#SeasonPass_PostShipLink_Desc`),
       closeModal: t,
       bOKDisabled: !c && !u,
       onOK: () => {
@@ -7852,11 +7850,11 @@ function Hd(e) {
       },
       children: [
         o &&
-          (0, B.jsxs)(`div`, {
+          (0, H.jsxs)(`div`, {
             className: `Hpp3eg4SQiA-`,
             children: [
-              (0, B.jsx)(at, { children: k(`#SeasonPass_UpdateLaunch_dlc`) }),
-              (0, B.jsx)(Id, {
+              (0, H.jsx)(ot, { children: j(`#SeasonPass_UpdateLaunch_dlc`) }),
+              (0, H.jsx)(Fd, {
                 appid: c,
                 setAppID: l,
                 rgExcludeAppIDs: a,
@@ -7866,25 +7864,25 @@ function Hd(e) {
             ],
           }),
         s &&
-          (0, B.jsxs)(`div`, {
+          (0, H.jsxs)(`div`, {
             className: `Hpp3eg4SQiA-`,
             children: [
-              (0, B.jsxs)(at, {
+              (0, H.jsxs)(ot, {
                 children: [
-                  k(`#SeasonPass_UpdateLaunch_update`),
-                  (0, B.jsx)(M, { tooltip: k(`#SeasonPass_AddLaunchEvent`) }),
+                  j(`#SeasonPass_UpdateLaunch_update`),
+                  (0, H.jsx)(at, { tooltip: j(`#SeasonPass_AddLaunchEvent`) }),
                 ],
               }),
-              (0, B.jsx)(nn, {
+              (0, H.jsx)(rn, {
                 appid: i.parentAppID,
                 selectedEventGID: u,
                 fnSetUpdateEvent: (e, t) => d(t),
                 bFilterOutDrafts: !0,
               }),
-              !!ne.is_support &&
-                (0, B.jsx)(`div`, {
+              !!C.is_support &&
+                (0, H.jsx)(`div`, {
                   className: `u6DPgTclyv4-`,
-                  children: (0, B.jsxs)(`div`, {
+                  children: (0, H.jsxs)(`div`, {
                     children: [`Selected GID: `, u],
                   }),
                 }),
@@ -7894,8 +7892,8 @@ function Hd(e) {
     }),
   });
 }
-var Ud = { include_release: !0, include_included_items: !0 };
-function Wd(e) {
+var Hd = { include_release: !0, include_included_items: !0 };
+function Ud(e) {
   let {
       inputMilestone: t,
       setCurrentMilestone: n,
@@ -7904,57 +7902,57 @@ function Wd(e) {
       index: a,
       rgShippedMilestoneIDs: o,
     } = e,
-    [s] = Sr(t.completed_appid, Ud),
-    [c, l, u] = T(),
-    [d, f, p] = T(),
+    [s] = br(t.completed_appid, Hd),
+    [c, l, u] = D(),
+    [d, f, p] = D(),
     m = !!o.includes(t.milestone_id),
     h = !(!m || (t.completed_appid && t.completed_event_gid));
-  return (0, B.jsxs)(`div`, {
-    className: Td,
+  return (0, H.jsxs)(`div`, {
+    className: wd,
     children: [
       !!m &&
-        (0, B.jsx)(B.Fragment, {
-          children: (0, B.jsx)(`div`, {
+        (0, H.jsx)(H.Fragment, {
+          children: (0, H.jsx)(`div`, {
             className: `UDkhgohXIGQ-`,
             children: `✓`,
           }),
         }),
       !!t.completed_appid &&
-        (0, B.jsxs)(`a`, {
-          href: `${_.STORE_BASE_URL}app/${t.completed_appid}`,
+        (0, H.jsxs)(`a`, {
+          href: `${T.STORE_BASE_URL}app/${t.completed_appid}`,
           target: `_blank`,
           children: [s?.GetName() || ``, ` (`, t.completed_appid, `)`],
         }),
-      (0, B.jsx)(`input`, {
+      (0, H.jsx)(`input`, {
         type: `hidden`,
         name: `app[seasonpass][commitments][${a}][completed_appid]`,
         value: t.completed_appid ? t.completed_appid : ``,
       }),
-      (0, B.jsx)(`input`, {
+      (0, H.jsx)(`input`, {
         type: `hidden`,
         name: `app[seasonpass][commitments][${a}][completed_event_gid]`,
         value: t.completed_event_gid ? `` + t.completed_event_gid : ``,
       }),
       !!t.completed_event_gid &&
-        (0, B.jsx)(`a`, {
-          href: `${_.STORE_BASE_URL}news/app/${r.parentAppID}/view/${t.completed_event_gid}`,
+        (0, H.jsx)(`a`, {
+          href: `${T.STORE_BASE_URL}news/app/${r.parentAppID}/view/${t.completed_event_gid}`,
           target: `_blank`,
-          children: k(`#SeasonPass_ViewLaunchEvent`),
+          children: j(`#SeasonPass_ViewLaunchEvent`),
         }),
       !m &&
-        (0, B.jsxs)(B.Fragment, {
+        (0, H.jsxs)(H.Fragment, {
           children: [
             c &&
-              (0, B.jsx)(Kd, {
+              (0, H.jsx)(Gd, {
                 inputMilestone: t,
                 setCurrentMilestone: n,
-                rgExcludedAppIDs: Gd(i, r, t.milestone_id),
+                rgExcludedAppIDs: Wd(i, r, t.milestone_id),
                 seasonPassID: r,
                 hideModal: u,
               }),
-            (0, B.jsx)(D, {
+            (0, H.jsx)(k, {
               onClick: l,
-              children: k(
+              children: j(
                 t.completed_appid ||
                   t.completed_event_gid ||
                   t.backfilled_release
@@ -7965,23 +7963,23 @@ function Wd(e) {
           ],
         }),
       !!h &&
-        (0, B.jsxs)(B.Fragment, {
+        (0, H.jsxs)(H.Fragment, {
           children: [
             d &&
-              (0, B.jsx)(Hd, {
+              (0, H.jsx)(Vd, {
                 setCurrentMilestone: n,
                 inputMilestone: t,
                 hideModal: p,
-                rgExcludedAppIDs: Gd(i, r, t.milestone_id),
+                rgExcludedAppIDs: Wd(i, r, t.milestone_id),
                 seasonPassID: r,
               }),
-            (0, B.jsx)(Qe, {
-              toolTipContent: k(`#SeasonPass_PostShipLink_Button_ttip`),
-              children: (0, B.jsxs)(D, {
+            (0, H.jsx)(Qe, {
+              toolTipContent: j(`#SeasonPass_PostShipLink_Button_ttip`),
+              children: (0, H.jsxs)(k, {
                 onClick: f,
                 children: [
-                  k(`#SeasonPass_PostShipLink_Button`),
-                  (0, B.jsx)(M, { tooltip: void 0 }),
+                  j(`#SeasonPass_PostShipLink_Button`),
+                  (0, H.jsx)(at, { tooltip: void 0 }),
                 ],
               }),
             }),
@@ -7990,7 +7988,7 @@ function Wd(e) {
     ],
   });
 }
-function Gd(e, t, n) {
+function Wd(e, t, n) {
   let r = [];
   return (
     r.push(t.dlcAppID),
@@ -8000,7 +7998,7 @@ function Gd(e, t, n) {
     r
   );
 }
-function Kd(e) {
+function Gd(e) {
   let {
       hideModal: t,
       inputMilestone: n,
@@ -8008,20 +8006,20 @@ function Kd(e) {
       seasonPassID: i,
       rgExcludedAppIDs: a,
     } = e,
-    [o, s] = (0, z.useState)(n.completed_appid),
-    [c, l] = (0, z.useState)(n.completed_event_gid),
-    [u, d] = (0, z.useState)(() => !!n.completed_appid),
-    [f, p] = (0, z.useState)(!!n.completed_event_gid);
-  return (0, B.jsx)(qn, {
+    [o, s] = (0, V.useState)(n.completed_appid),
+    [c, l] = (0, V.useState)(n.completed_event_gid),
+    [u, d] = (0, V.useState)(() => !!n.completed_appid),
+    [f, p] = (0, V.useState)(!!n.completed_event_gid);
+  return (0, H.jsx)(R, {
     active: !0,
-    children: (0, B.jsx)(j, {
+    children: (0, H.jsx)(N, {
       bAllowFullSize: !0,
       bDisableBackgroundDismiss: !0,
       strTitle: He(
         `#SeasonPass_UpdateLaunch_title`,
-        n.localized_title?.[_.LANGUAGE] || n.localized_title?.english,
+        n.localized_title?.[T.LANGUAGE] || n.localized_title?.english,
       ),
-      strDescription: k(
+      strDescription: j(
         n.backfilled_release
           ? `#SeasonPass_UpdateLaunch_desc_backfill`
           : `#SeasonPass_UpdateLaunch_desc`,
@@ -8031,63 +8029,65 @@ function Kd(e) {
       onOK: () => {
         r({ ...n, completed_appid: o, completed_event_gid: c });
       },
-      children: (0, B.jsxs)(`div`, {
-        className: y(Dd),
+      children: (0, H.jsxs)(`div`, {
+        className: b(Ed),
         children: [
-          (0, B.jsx)(`div`, {
-            className: y(Od),
-            children: (0, B.jsxs)(Ve, {
+          (0, H.jsx)(`div`, {
+            className: b(Dd),
+            children: (0, H.jsxs)(Ve, {
               children: [
-                (0, B.jsx)(Pe, {
-                  children: k(`#SeasonPass_UpdateLaunch_radio_label`),
+                (0, H.jsx)(Pe, {
+                  children: j(`#SeasonPass_UpdateLaunch_radio_label`),
                 }),
-                (0, B.jsx)(ut, {
+                (0, H.jsx)(dt, {
                   checked: !u,
                   onChange: (e) => e && d(!1),
-                  label: k(`#SeasonPass_UpdateLaunch_radio_label_1`),
+                  label: j(`#SeasonPass_UpdateLaunch_radio_label_1`),
                 }),
-                (0, B.jsx)(ut, {
+                (0, H.jsx)(dt, {
                   checked: u,
                   onChange: (e) => e && d(!0),
-                  label: k(`#SeasonPass_UpdateLaunch_radio_label_2`),
-                  tooltip: k(`#SeasonPass_UpdateLaunch_radio_label_2_ttip`),
+                  label: j(`#SeasonPass_UpdateLaunch_radio_label_2`),
+                  tooltip: j(`#SeasonPass_UpdateLaunch_radio_label_2_ttip`),
                 }),
               ],
             }),
           }),
-          (0, B.jsx)(`hr`, {}),
-          (0, B.jsx)(`br`, {}),
+          (0, H.jsx)(`hr`, {}),
+          (0, H.jsx)(`br`, {}),
           !(u && !f) &&
-            (0, B.jsxs)(`div`, {
+            (0, H.jsxs)(`div`, {
               className: `Hpp3eg4SQiA-`,
               children: [
-                (0, B.jsxs)(at, {
+                (0, H.jsxs)(ot, {
                   children: [
-                    k(`#SeasonPass_UpdateLaunch_update`),
-                    (0, B.jsx)(M, { tooltip: k(`#SeasonPass_AddLaunchEvent`) }),
+                    j(`#SeasonPass_UpdateLaunch_update`),
+                    (0, H.jsx)(at, {
+                      tooltip: j(`#SeasonPass_AddLaunchEvent`),
+                    }),
                   ],
                 }),
-                (0, B.jsx)(nn, {
+                (0, H.jsx)(rn, {
                   appid: i.parentAppID,
                   selectedEventGID: c,
                   fnSetUpdateEvent: (e, t) => l(t),
                   bFilterOutDrafts: !0,
                 }),
-                !!ne.is_support &&
-                  (0, B.jsx)(`div`, {
+                !!C.is_support &&
+                  (0, H.jsx)(`div`, {
                     className: `u6DPgTclyv4-`,
-                    children: (0, B.jsxs)(`div`, {
+                    children: (0, H.jsxs)(`div`, {
                       children: [`Selected GID: `, c],
                     }),
                   }),
               ],
             }),
           u &&
-            (0, B.jsxs)(`div`, {
+            (0, H.jsxs)(`div`, {
               className: `Hpp3eg4SQiA-`,
               children: [
-                (0, B.jsx)(at, { children: k(`#SeasonPass_UpdateLaunch_dlc`) }),
-                (0, B.jsx)(Id, {
+                (0, H.jsx)(ot, { children: j(`#SeasonPass_UpdateLaunch_dlc`) }),
+                (0, H.jsx)(Fd, {
                   appid: o,
                   setAppID: s,
                   rgExcludeAppIDs: a,
@@ -8101,10 +8101,10 @@ function Kd(e) {
             }),
           u &&
             !f &&
-            (0, B.jsx)(`div`, {
+            (0, H.jsx)(`div`, {
               className: `Hpp3eg4SQiA-`,
-              children: (0, B.jsx)(O, {
-                label: k(`#SeaosnPass_OptionalEvents`),
+              children: (0, H.jsx)(A, {
+                label: j(`#SeaosnPass_OptionalEvents`),
                 checked: f,
                 onChange: (e) => p(e),
               }),
@@ -8114,7 +8114,7 @@ function Kd(e) {
     }),
   });
 }
-function qd(e) {
+function Kd(e) {
   let {
     seasonPassData: t,
     seasonPassID: n,
@@ -8123,27 +8123,27 @@ function qd(e) {
     fnDeleteMilestoneByID: a,
     rgShippedMilestoneIDs: o,
   } = e;
-  return (0, B.jsxs)(`div`, {
-    className: xd,
+  return (0, H.jsxs)(`div`, {
+    className: bd,
     children: [
-      (0, B.jsx)(at, { children: k(`#SeasonPass_Milestone_table`) }),
-      (0, B.jsxs)(`table`, {
+      (0, H.jsx)(ot, { children: j(`#SeasonPass_Milestone_table`) }),
+      (0, H.jsxs)(`table`, {
         className: `landingTable`,
         children: [
-          (0, B.jsx)(`thead`, {
-            children: (0, B.jsxs)(`tr`, {
+          (0, H.jsx)(`thead`, {
+            children: (0, H.jsxs)(`tr`, {
               children: [
-                (0, B.jsx)(`th`, {
-                  children: k(`#SeasonPass_Milestone_Title`),
+                (0, H.jsx)(`th`, {
+                  children: j(`#SeasonPass_Milestone_Title`),
                 }),
-                (0, B.jsx)(`th`, {}),
+                (0, H.jsx)(`th`, {}),
               ],
             }),
           }),
-          (0, B.jsx)(`tbody`, {
+          (0, H.jsx)(`tbody`, {
             children: t?.commitments?.map((e, s) =>
-              (0, B.jsx)(
-                Yd,
+              (0, H.jsx)(
+                Jd,
                 {
                   inputMilestone: e,
                   index: s,
@@ -8163,59 +8163,59 @@ function qd(e) {
     ],
   });
 }
-function Jd(e) {
+function qd(e) {
   let { milestone: t, index: n } = e;
-  return (0, B.jsxs)(B.Fragment, {
+  return (0, H.jsxs)(H.Fragment, {
     children: [
-      (0, B.jsx)(`input`, {
+      (0, H.jsx)(`input`, {
         type: `hidden`,
         name: `app[seasonpass][commitments][${n}][milestone_id]`,
         value: t ? t.milestone_id : void 0,
       }),
-      (0, B.jsx)(`input`, {
+      (0, H.jsx)(`input`, {
         type: `hidden`,
         name: `app[seasonpass][commitments][${n}][internal_desc]`,
         value: t ? t.internal_desc : void 0,
       }),
-      (0, B.jsx)(`input`, {
+      (0, H.jsx)(`input`, {
         type: `hidden`,
         name: `app[seasonpass][commitments][${n}][submit_time]`,
         value: t ? t.submit_time : void 0,
       }),
-      (0, B.jsx)(`input`, {
+      (0, H.jsx)(`input`, {
         type: `hidden`,
         name: `app[seasonpass][commitments][${n}][submit_accountid]`,
         value: t ? t.submit_accountid : void 0,
       }),
-      (0, B.jsx)(`input`, {
+      (0, H.jsx)(`input`, {
         type: `hidden`,
         name: `app[seasonpass][commitments][${n}][expected_delivery]`,
         value: t ? t.expected_delivery : void 0,
       }),
-      (0, B.jsx)(`input`, {
+      (0, H.jsx)(`input`, {
         type: `hidden`,
         name: `app[seasonpass][commitments][${n}][display_format]`,
         value: t ? t.display_format : void 0,
       }),
-      (0, B.jsx)(`input`, {
+      (0, H.jsx)(`input`, {
         type: `hidden`,
         name: `app[seasonpass][commitments][${n}][backfilled_release]`,
         value: t ? String(!!t.backfilled_release) : void 0,
       }),
-      (0, B.jsx)(`input`, {
+      (0, H.jsx)(`input`, {
         type: `hidden`,
         name: `app[seasonpass][commitments][${n}][coming_soon_appid]`,
         value: t ? t.coming_soon_appid : void 0,
       }),
       !t &&
-        (0, B.jsxs)(B.Fragment, {
+        (0, H.jsxs)(H.Fragment, {
           children: [
-            (0, B.jsx)(`input`, {
+            (0, H.jsx)(`input`, {
               type: `hidden`,
               name: `app[seasonpass][commitments][${n}][localized_title]`,
               value: void 0,
             }),
-            (0, B.jsx)(`input`, {
+            (0, H.jsx)(`input`, {
               type: `hidden`,
               name: `app[seasonpass][commitments][${n}][milestone_desc]`,
               value: void 0,
@@ -8225,86 +8225,86 @@ function Jd(e) {
     ],
   });
 }
-function Yd(e) {
+function Jd(e) {
   let {
       inputMilestone: t,
       index: n,
-      seasonPassID: i,
-      rgAllMilestones: a,
-      bAppHasSteamChinaToolsEnabled: o,
-      rgPublishedMilestoneIDs: s,
-      fnDeleteMilestone: c,
-      rgShippedMilestoneIDs: u,
+      seasonPassID: r,
+      rgAllMilestones: i,
+      bAppHasSteamChinaToolsEnabled: a,
+      rgPublishedMilestoneIDs: o,
+      fnDeleteMilestone: s,
+      rgShippedMilestoneIDs: c,
     } = e,
-    [d, f] = (0, z.useState)(t),
-    p = dr(),
-    m = !!u.includes(d.milestone_id),
-    h = !m && d.expected_delivery < p,
-    g = (0, z.useMemo)(
+    [l, u] = (0, V.useState)(t),
+    d = lr(),
+    f = !!c.includes(l.milestone_id),
+    p = !f && l.expected_delivery < d,
+    m = (0, V.useMemo)(
       () =>
-        o
-          ? [l.k_ESteamRealmGlobal, l.k_ESteamRealmChina]
-          : [l.k_ESteamRealmGlobal],
-      [o],
+        a
+          ? [h.k_ESteamRealmGlobal, h.k_ESteamRealmChina]
+          : [h.k_ESteamRealmGlobal],
+      [a],
     ),
-    _ = fr(),
-    v = Ge.GetELanguageFallback(_);
-  return (0, B.jsxs)(`tr`, {
+    g = ur(),
+    _ = Ge.GetELanguageFallback(g);
+  return (0, H.jsxs)(`tr`, {
     children: [
-      (0, B.jsx)(`td`, {
-        children: (0, B.jsxs)(`div`, {
-          className: y({ [Ad]: !0, [jd]: m }),
+      (0, H.jsx)(`td`, {
+        children: (0, H.jsxs)(`div`, {
+          className: b({ [kd]: !0, [Ad]: f }),
           children: [
-            (0, B.jsx)(Jd, { milestone: d, index: n }),
-            (0, B.jsx)(md, {
-              text: d.localized_title,
+            (0, H.jsx)(qd, { milestone: l, index: n }),
+            (0, H.jsx)(pd, {
+              text: l.localized_title,
               className: void 0,
               onChangeText: null,
               kvName: `app[seasonpass][commitments][${n}][localized_title]`,
               bOnlyDisplay: !0,
-              placeholderToken: k(
+              placeholderToken: j(
                 `#SeasonPass_NoLang_Fallback`,
-                k(`#Language_` + r(_)),
-                k(`#Language_` + r(v)),
+                j(`#Language_` + x(g)),
+                j(`#Language_` + x(_)),
               ),
-              rgRealms: g,
+              rgRealms: m,
             }),
-            m
-              ? (0, B.jsx)(`div`, {
-                  className: y(Sd, Cd),
-                  children: k(`#SeasonPass_Released`),
+            f
+              ? (0, H.jsx)(`div`, {
+                  className: b(xd, Sd),
+                  children: j(`#SeasonPass_Released`),
                 })
-              : (0, B.jsx)(B.Fragment, {
-                  children: d?.backfilled_release
-                    ? (0, B.jsx)(`div`, {
-                        className: Md,
-                        children: k(`#SeasonPass_Backfill_require_publish`),
+              : (0, H.jsx)(H.Fragment, {
+                  children: l?.backfilled_release
+                    ? (0, H.jsx)(`div`, {
+                        className: jd,
+                        children: j(`#SeasonPass_Backfill_require_publish`),
                       })
-                    : (0, B.jsxs)(`div`, {
-                        className: y(Sd),
+                    : (0, H.jsxs)(`div`, {
+                        className: b(xd),
                         children: [
-                          (0, B.jsxs)(Ue, {
+                          (0, H.jsxs)(Ue, {
                             toolTipContent:
-                              k(`#SeasonPass_Delivery`) +
+                              j(`#SeasonPass_Delivery`) +
                               `: ` +
-                              E(d.expected_delivery) +
+                              O(l.expected_delivery) +
                               ` @ ` +
-                              be(d.expected_delivery),
+                              be(l.expected_delivery),
                             children: [
-                              k(`#SeasonPass_Coming`),
-                              (0, B.jsx)(`br`, {}),
-                              ln(
-                                d.display_format,
-                                d.expected_delivery,
+                              j(`#SeasonPass_Coming`),
+                              (0, H.jsx)(`br`, {}),
+                              un(
+                                l.display_format,
+                                l.expected_delivery,
                                 null,
                                 !0,
                               ),
                             ],
                           }),
-                          h &&
-                            (0, B.jsx)(`div`, {
-                              className: y(h ? `wizbFzhGtBc-` : void 0),
-                              children: k(`#SeasonPass_PassDueNote`),
+                          p &&
+                            (0, H.jsx)(`div`, {
+                              className: b(p ? `wizbFzhGtBc-` : void 0),
+                              children: j(`#SeasonPass_PassDueNote`),
                             }),
                         ],
                       }),
@@ -8312,31 +8312,31 @@ function Yd(e) {
           ],
         }),
       }),
-      (0, B.jsx)(`td`, {
-        children: (0, B.jsxs)(`div`, {
-          className: bd,
+      (0, H.jsx)(`td`, {
+        children: (0, H.jsxs)(`div`, {
+          className: yd,
           children: [
-            (0, B.jsx)(Wd, {
-              inputMilestone: d,
-              setCurrentMilestone: f,
-              seasonPassID: i,
-              rgAllMilestones: a,
+            (0, H.jsx)(Ud, {
+              inputMilestone: l,
+              setCurrentMilestone: u,
+              seasonPassID: r,
+              rgAllMilestones: i,
               index: n,
-              rgShippedMilestoneIDs: u,
+              rgShippedMilestoneIDs: c,
             }),
-            (0, B.jsx)(zd, {
-              milestoneID: d.milestone_id,
-              mileStone: d,
-              onSave: f,
+            (0, H.jsx)(Rd, {
+              milestoneID: l.milestone_id,
+              mileStone: l,
+              onSave: u,
               index: n,
-              bAppHasSteamChinaToolsEnabled: o,
-              rgShippedMilestoneIDs: u,
-              seasonPassID: i,
+              bAppHasSteamChinaToolsEnabled: a,
+              rgShippedMilestoneIDs: c,
+              seasonPassID: r,
             }),
-            (0, B.jsx)(Vd, {
-              milestoneID: d.milestone_id,
-              onDelete: c,
-              rgPublishedMilestoneIDs: s,
+            (0, H.jsx)(Bd, {
+              milestoneID: l.milestone_id,
+              onDelete: s,
+              rgPublishedMilestoneIDs: o,
             }),
           ],
         }),
@@ -8344,38 +8344,38 @@ function Yd(e) {
     ],
   });
 }
-function Xd(e) {
+function Yd(e) {
   let {
       seasonPassID: t,
       seasonPassData: n,
       rgPublishedMilestoneIDs: r,
       rgShippedMilestoneIDs: i,
     } = e,
-    [a, o] = (0, z.useState)(n || { commitments: [] }),
-    { bAppHasSteamChinaToolsEnabled: s } = pi(),
-    [c, l] = (0, z.useState)(n?.commitments?.length || 0),
-    u = (0, z.useMemo)(() => {
+    [a, o] = (0, V.useState)(n || { commitments: [] }),
+    { bAppHasSteamChinaToolsEnabled: s } = di(),
+    [c, l] = (0, V.useState)(n?.commitments?.length || 0),
+    u = (0, V.useMemo)(() => {
       let e = 0;
       do e = Math.floor(Math.random() * 9e4) + 1e4;
       while (a?.commitments?.findIndex((t) => t.milestone_id == e) >= 0);
       return e;
     }, [a]),
-    d = (0, z.useCallback)(
+    d = (0, V.useCallback)(
       (e) =>
         !!a.commitments?.some(
-          (t) => rn(t.localized_title, e) || rn(t.milestone_desc, e),
+          (t) => an(t.localized_title, e) || an(t.milestone_desc, e),
         ),
       [a.commitments],
     ),
     f = [];
   if (c > a.commitments?.length)
     for (let e = a.commitments?.length; e < c; e++)
-      f.push((0, B.jsx)(Jd, { index: e, milestone: null }, e));
-  return (0, B.jsxs)(`div`, {
-    className: hd,
+      f.push((0, H.jsx)(qd, { index: e, milestone: null }, e));
+  return (0, H.jsxs)(`div`, {
+    className: md,
     children: [
-      (0, B.jsx)(Ur, { fnLangHasData: d }),
-      (0, B.jsx)(Zd, {
+      (0, H.jsx)(Vr, { fnLangHasData: d }),
+      (0, H.jsx)(Xd, {
         seasonPassID: t,
         nNextMilestoneID: u,
         index: a?.commitments?.length || 0,
@@ -8386,8 +8386,8 @@ function Xd(e) {
         bAppHasSteamChinaToolsEnabled: s,
         rgShippedMilestoneIDs: i,
       }),
-      (0, B.jsx)(Qd, { seasonPassData: a, rgShippedMilestoneIDs: i }),
-      (0, B.jsx)(qd, {
+      (0, H.jsx)(Zd, { seasonPassData: a, rgShippedMilestoneIDs: i }),
+      (0, H.jsx)(Kd, {
         seasonPassID: t,
         seasonPassData: a,
         bAppHasSteamChinaToolsEnabled: s,
@@ -8401,28 +8401,28 @@ function Xd(e) {
         },
       }),
       f,
-      !!ne.is_support &&
-        (0, B.jsx)(`div`, {
+      !!C.is_support &&
+        (0, H.jsx)(`div`, {
           className: `u6DPgTclyv4-`,
-          children: (0, B.jsx)(D, {
+          children: (0, H.jsx)(k, {
             onClick: (e) =>
               $e(
-                (0, B.jsx)(j, {
+                (0, H.jsx)(N, {
                   strTitle: `Clear?`,
                   strDescription: `Are you sure?`,
                   onOK: () => o({ commitments: [] }),
                 }),
-                pe(e),
+                ue(e),
               ),
             children: `(VO) Clear All Milestones (in memory)`,
           }),
         }),
-      (0, B.jsx)(`br`, {}),
-      (0, B.jsx)(`br`, {}),
+      (0, H.jsx)(`br`, {}),
+      (0, H.jsx)(`br`, {}),
     ],
   });
 }
-function Zd(e) {
+function Xd(e) {
   let {
     seasonPassID: t,
     fnAppendSeasonPass: n,
@@ -8431,68 +8431,68 @@ function Zd(e) {
     bAppHasSteamChinaToolsEnabled: a,
     rgShippedMilestoneIDs: o,
   } = e;
-  return (0, B.jsxs)(B.Fragment, {
+  return (0, H.jsxs)(H.Fragment, {
     children: [
-      (0, B.jsxs)(`div`, {
-        className: y(`instructions`),
+      (0, H.jsxs)(`div`, {
+        className: b(`instructions`),
         children: [
-          (0, B.jsxs)(`div`, {
-            className: y(`title2`),
+          (0, H.jsxs)(`div`, {
+            className: b(`title2`),
             children: [
-              k(`#SeasonPass_Title`),
+              j(`#SeasonPass_Title`),
               ` `,
-              (0, B.jsx)(`span`, {
+              (0, H.jsx)(`span`, {
                 className: `small`,
-                children: (0, B.jsx)(`a`, {
-                  href: `${_.PARTNER_BASE_URL}doc/store/seasonpass`,
+                children: (0, H.jsx)(`a`, {
+                  href: `${T.PARTNER_BASE_URL}doc/store/seasonpass`,
                   target: `_blank`,
-                  children: k(`#AssetRequest_General_SeeDocs`),
+                  children: j(`#AssetRequest_General_SeeDocs`),
                 }),
               }),
             ],
           }),
-          (0, B.jsx)(`br`, { style: { clear: `left` } }),
-          (0, B.jsx)(`div`, { className: `grayRule`, children: ` ` }),
-          (0, B.jsxs)(`div`, {
+          (0, H.jsx)(`br`, { style: { clear: `left` } }),
+          (0, H.jsx)(`div`, { className: `grayRule`, children: ` ` }),
+          (0, H.jsxs)(`div`, {
             className: `instructions_table`,
             children: [
-              (0, B.jsxs)(`div`, {
+              (0, H.jsxs)(`div`, {
                 className: `instructions_table_row`,
                 children: [
-                  (0, B.jsx)(`div`, {
+                  (0, H.jsx)(`div`, {
                     className: `instructions_table_cell left`,
-                    children: (0, B.jsx)(`strong`, {
-                      children: k(`#Appmgmg_Generic_Title_Overview`),
+                    children: (0, H.jsx)(`strong`, {
+                      children: j(`#Appmgmg_Generic_Title_Overview`),
                     }),
                   }),
-                  (0, B.jsxs)(`div`, {
+                  (0, H.jsxs)(`div`, {
                     className: `instructions_table_cell`,
                     children: [
-                      (0, B.jsx)(`p`, { children: k(`#SeasonPass_Desc`) }),
-                      (0, B.jsx)(`p`, { children: k(`#SeasonPass_Desc2`) }),
-                      (0, B.jsx)(`p`, { children: k(`#SeasonPass_Desc3`) }),
+                      (0, H.jsx)(`p`, { children: j(`#SeasonPass_Desc`) }),
+                      (0, H.jsx)(`p`, { children: j(`#SeasonPass_Desc2`) }),
+                      (0, H.jsx)(`p`, { children: j(`#SeasonPass_Desc3`) }),
                     ],
                   }),
                 ],
               }),
-              (0, B.jsxs)(`div`, {
+              (0, H.jsxs)(`div`, {
                 className: `instructions_table_row`,
                 children: [
-                  (0, B.jsx)(`div`, {
+                  (0, H.jsx)(`div`, {
                     className: `instructions_table_cell left`,
-                    children: (0, B.jsx)(`strong`, {
-                      children: k(`#Appmgmg_Generic_Title_Releasing`),
+                    children: (0, H.jsx)(`strong`, {
+                      children: j(`#Appmgmg_Generic_Title_Releasing`),
                     }),
                   }),
-                  (0, B.jsx)(`div`, {
+                  (0, H.jsx)(`div`, {
                     className: `instructions_table_cell`,
-                    children: (0, B.jsxs)(`p`, {
+                    children: (0, H.jsxs)(`p`, {
                       children: [
                         ` `,
-                        A(
+                        M(
                           `#SeasonPass_Desc_Releasing`,
-                          (0, B.jsx)(`a`, {
-                            href: `${_.PARTNER_BASE_URL}doc/store/seasonpass#release`,
+                          (0, H.jsx)(`a`, {
+                            href: `${T.PARTNER_BASE_URL}doc/store/seasonpass#release`,
                             target: `_blank`,
                           }),
                         ),
@@ -8505,13 +8505,13 @@ function Zd(e) {
           }),
         ],
       }),
-      (0, B.jsxs)(`div`, {
-        className: yd,
+      (0, H.jsxs)(`div`, {
+        className: vd,
         children: [
-          (0, B.jsx)(`span`, { className: vd, children: (0, B.jsx)(Hr, {}) }),
-          (0, B.jsx)(`div`, {
-            className: gd,
-            children: (0, B.jsx)(zd, {
+          (0, H.jsx)(`span`, { className: _d, children: (0, H.jsx)(Br, {}) }),
+          (0, H.jsx)(`div`, {
+            className: hd,
+            children: (0, H.jsx)(Rd, {
               onSave: n,
               milestoneID: r,
               index: i,
@@ -8526,10 +8526,10 @@ function Zd(e) {
     ],
   });
 }
-function Qd(e) {
+function Zd(e) {
   let { seasonPassData: t, rgShippedMilestoneIDs: n } = e,
-    r = dr(),
-    [i, a, o] = (0, z.useMemo)(() => {
+    r = lr(),
+    [i, a, o] = (0, V.useMemo)(() => {
       let e =
           t?.commitments?.filter(
             (e) => !e.completed_time && !n.includes(e.milestone_id),
@@ -8541,45 +8541,45 @@ function Qd(e) {
       return [e.length > 0, i.length > 0, a.length > 0];
     }, [t, r, n]);
   return i
-    ? (0, B.jsx)(B.Fragment, {
+    ? (0, H.jsx)(H.Fragment, {
         children:
           o &&
-          (0, B.jsx)(`div`, {
+          (0, H.jsx)(`div`, {
             className: `wizbFzhGtBc-`,
-            children: k(`#SeasonPass_PassDue`),
+            children: j(`#SeasonPass_PassDue`),
           }),
       })
     : null;
 }
-var $d = `ZlgE-RXiZVA-`,
-  ef = `YLQlq21lYYY-`,
-  tf = `UuWHe0byT9Y-`,
-  nf = `ksCbmUv2cR4-`;
-function rf(e) {
+var Qd = `ZlgE-RXiZVA-`,
+  $d = `YLQlq21lYYY-`,
+  ef = `UuWHe0byT9Y-`,
+  tf = `ksCbmUv2cR4-`;
+function nf(e) {
   let { rgSocialMedia: t } = e,
-    [n, r] = z.useState(t ? [...t] : []),
-    [i, a] = z.useState(n.length),
-    o = z.useCallback(
+    [n, r] = V.useState(t ? [...t] : []),
+    [i, a] = V.useState(n.length),
+    o = V.useCallback(
       (e) => {
         (e.length > i && a(e.length), r(e));
       },
       [i],
     );
-  return (0, B.jsxs)(`div`, {
+  return (0, H.jsxs)(`div`, {
     children: [
-      (0, B.jsx)(af, { ...e, rgSocialMediaItems: n, fnSetItems: o }),
-      (0, B.jsx)(uf, { items: n, maxSeen: i }),
+      (0, H.jsx)(rf, { ...e, rgSocialMediaItems: n, fnSetItems: o }),
+      (0, H.jsx)(lf, { items: n, maxSeen: i }),
     ],
   });
 }
-function af(e) {
+function rf(e) {
   let {
       rgSocialMediaItems: t,
       fnSetItems: n,
       rgSupportedSocialMediaTypes: r,
       rgValidationData: i,
     } = e,
-    a = z.useMemo(
+    a = V.useMemo(
       () =>
         r
           .filter(
@@ -8589,7 +8589,7 @@ function af(e) {
               e.type === `qqlink`,
           )
           .map((e) => ({
-            label: k(`#StoreAdmin_SocialMedia_Type_${e.type}`),
+            label: j(`#StoreAdmin_SocialMedia_Type_${e.type}`),
             data: e.type,
           }))
           .sort((e, t) => (e.label < t.label ? -1 : 1)),
@@ -8601,28 +8601,28 @@ function af(e) {
     },
     s = (e, r) => {
       let i = t.slice();
-      (ce(i, e, r), n(i));
+      (re(i, e, r), n(i));
     },
     c = (e, r) => {
       let i = t.map((t, n) => (n === e ? { ...t, link: r } : t));
       n(i);
     };
-  return (0, B.jsxs)(B.Fragment, {
+  return (0, H.jsxs)(H.Fragment, {
     children: [
-      (0, B.jsx)(of, {
+      (0, H.jsx)(af, {
         options: a,
         onAddLink: (e) => {
           let r = t.slice();
           (r.push({ type: e, link: `` }), n(r));
         },
       }),
-      (0, B.jsx)(Gr, {
+      (0, H.jsx)(Ur, {
         items: t,
         onDelete: o,
         onMove: s,
         render: (e, t) =>
-          (0, B.jsx)(
-            cf,
+          (0, H.jsx)(
+            sf,
             {
               item: e,
               onUpdateLink: (e) => c(t, e),
@@ -8634,12 +8634,12 @@ function af(e) {
     ],
   });
 }
-function of(e) {
+function af(e) {
   let { options: t, onAddLink: n } = e;
-  return (0, B.jsx)(`div`, {
-    className: nf,
-    children: (0, B.jsx)(Me, {
-      strDefaultLabel: k(`#StoreAdmin_SocialMedia_Add`),
+  return (0, H.jsx)(`div`, {
+    className: tf,
+    children: (0, H.jsx)(Me, {
+      strDefaultLabel: j(`#StoreAdmin_SocialMedia_Add`),
       controlled: !0,
       rgOptions: t,
       onChange: (e) => {
@@ -8650,18 +8650,18 @@ function of(e) {
     }),
   });
 }
-function sf(e, t) {
+function of(e, t) {
   let n = !0,
     r = ``;
   return (
     t.prefix
       ? ((r =
           e.type === `mastodon`
-            ? k(
+            ? j(
                 `#StoreAdmin_SocialMedia_ValidationMastodon`,
                 t.prefix.join(`, `),
               )
-            : k(
+            : j(
                 `#StoreAdmin_SocialMedia_ValidationPrefix`,
                 t.prefix.join(`, `),
               )),
@@ -8671,64 +8671,64 @@ function sf(e, t) {
             e.link.startsWith(t) && (n = !0);
           })))
       : t.number
-        ? ((r = k(`#StoreAdmin_SocialMedia_ValidationNumber`)),
+        ? ((r = j(`#StoreAdmin_SocialMedia_ValidationNumber`)),
           e.link && (n = /^\d+$/.test(e.link)))
         : t.text
-          ? (r = k(`#StoreAdmin_SocialMedia_ValidationText`))
+          ? (r = j(`#StoreAdmin_SocialMedia_ValidationText`))
           : t.regex &&
             e.type === `tumblr` &&
-            (r = k(`#StoreAdmin_SocialMedia_ValidationTumblr`)),
+            (r = j(`#StoreAdmin_SocialMedia_ValidationTumblr`)),
     { bValid: n, strTooltip: r }
   );
 }
-function cf(e) {
+function sf(e) {
   let { item: t, onUpdateLink: n, validationData: r } = e,
     i;
   i = r.number
-    ? k(`#StoreAdmin_SocialMedia_EnterNumber`)
+    ? j(`#StoreAdmin_SocialMedia_EnterNumber`)
     : r.text
-      ? k(`#StoreAdmin_SocialMedia_EnterName`)
-      : k(`#StoreAdmin_SocialMedia_EnterLink`);
-  let { bValid: a, strTooltip: o } = sf(t, r);
-  return (0, B.jsxs)(`div`, {
-    className: $d,
+      ? j(`#StoreAdmin_SocialMedia_EnterName`)
+      : j(`#StoreAdmin_SocialMedia_EnterLink`);
+  let { bValid: a, strTooltip: o } = of(t, r);
+  return (0, H.jsxs)(`div`, {
+    className: Qd,
     children: [
-      (0, B.jsx)(`div`, {
-        className: ef,
-        children: k(`#StoreAdmin_SocialMedia_Type_${t.type}`),
+      (0, H.jsx)(`div`, {
+        className: $d,
+        children: j(`#StoreAdmin_SocialMedia_Type_${t.type}`),
       }),
-      (0, B.jsx)(fe, {
-        className: tf,
+      (0, H.jsx)(ge, {
+        className: ef,
         type: `text`,
         value: t.link,
         placeholder: i,
         onChange: (e) => n(e.target.value),
       }),
       o &&
-        (0, B.jsx)(Ue, {
+        (0, H.jsx)(Ue, {
           className: `vIGgULQ6INU-`,
           toolTipContent: o,
           children: `(?)`,
         }),
-      !a && (0, B.jsx)(`div`, { className: `TDokO-aV6BA-`, children: o }),
+      !a && (0, H.jsx)(`div`, { className: `TDokO-aV6BA-`, children: o }),
     ],
   });
 }
-function lf(e, t) {
+function cf(e, t) {
   let n = [],
     r = 0;
   for (
     e.forEach((e) => {
       e.link &&
         (n.push(
-          z.createElement(`input`, {
+          V.createElement(`input`, {
             type: `hidden`,
             name: `app[content][ordered_social_links][${r}][type]`,
             value: e.type,
           }),
         ),
         n.push(
-          z.createElement(`input`, {
+          V.createElement(`input`, {
             type: `hidden`,
             name: `app[content][ordered_social_links][${r}][link]`,
             value: e.link,
@@ -8739,7 +8739,7 @@ function lf(e, t) {
     r < t;
   )
     (n.push(
-      z.createElement(`input`, {
+      V.createElement(`input`, {
         type: `hidden`,
         name: `app[content][ordered_social_links][${r}]`,
         value: ``,
@@ -8750,7 +8750,7 @@ function lf(e, t) {
     [`discord_server`, `youtube`, `facebook`, `twitter`, `twitch`].forEach(
       (e) => {
         n.push(
-          z.createElement(`input`, {
+          V.createElement(`input`, {
             type: `hidden`,
             name: `app[content][links][${e}]`,
             value: ``,
@@ -8761,32 +8761,32 @@ function lf(e, t) {
     n
   );
 }
-function uf(e) {
+function lf(e) {
   let { items: t, maxSeen: n } = e,
-    r = z.useMemo(() => lf(t, n), [t, n]);
-  return (0, B.jsx)(B.Fragment, { children: [...r] });
+    r = V.useMemo(() => cf(t, n), [t, n]);
+  return (0, H.jsx)(H.Fragment, { children: [...r] });
 }
-var df = `hkoqMyDbq1g-`,
-  ff = `_0gMysPNWjHE-`,
-  pf = `fhDwM8O-VHY-`,
-  mf = `_1T4mbgOoeVY-`,
-  hf = `_1tPmq0Pxy5U-`,
-  gf = `p9O4ZiXu2T4-`,
-  _f = `ezWNw9wWLOI-`,
-  vf = `uZKHqqtlTTo-`,
-  yf = `jCzgr-K82jM-`;
-function bf(e) {
+var uf = `hkoqMyDbq1g-`,
+  df = `_0gMysPNWjHE-`,
+  ff = `fhDwM8O-VHY-`,
+  pf = `_1T4mbgOoeVY-`,
+  mf = `_1tPmq0Pxy5U-`,
+  hf = `p9O4ZiXu2T4-`,
+  gf = `ezWNw9wWLOI-`,
+  _f = `uZKHqqtlTTo-`,
+  vf = `jCzgr-K82jM-`;
+function yf(e) {
   let {
       rgAntiCheatData: t,
       rgSupportedAntiCheatOptions: n,
       rgLanguages: r,
       rgSupportedAntiCheatBootProtections: i,
     } = e,
-    a = z.useMemo(() => new Map(r), [r]),
-    o = (0, z.useMemo)(
+    a = V.useMemo(() => new Map(r), [r]),
+    o = (0, V.useMemo)(
       () =>
         Object.entries(n).map(([e, t]) => ({
-          label: k(`#StoreAdmin_AntiCheat_Type_${e}`),
+          label: j(`#StoreAdmin_AntiCheat_Type_${e}`),
           data: e,
         })),
       [n],
@@ -8799,33 +8799,33 @@ function bf(e) {
           e.data !== `other` &&
           d(n[e.data].kernel));
     },
-    [c, l] = (0, z.useState)(t.type),
-    [u, d] = (0, z.useState)(t.kernel),
-    [f, p] = (0, z.useState)(t.uninstall),
-    [m, h] = (0, z.useState)(t.bootprotect),
+    [c, l] = (0, V.useState)(t.type),
+    [u, d] = (0, V.useState)(t.kernel),
+    [f, p] = (0, V.useState)(t.uninstall),
+    [m, h] = (0, V.useState)(t.bootprotect),
     g = c !== `none` && c !== `unspecified`;
-  return (0, B.jsxs)(`div`, {
+  return (0, H.jsxs)(`div`, {
     className: `section`,
     id: `anti_cheat`,
     children: [
-      (0, B.jsx)(`h2`, { children: k(`#StoreAdmin_AntiCheat_Header`) }),
-      (0, B.jsx)(`div`, { className: `grayRule` }),
-      (0, B.jsx)(`p`, { children: k(`#StoreAdmin_AntiCheat_Description`) }),
-      (0, B.jsx)(`p`, { children: k(`#StoreAdmin_AntiCheat_Description2`) }),
-      (0, B.jsx)(xf, {
-        label: k(`#StoreAdmin_AntiCheat_ServiceLabel`),
-        children: (0, B.jsx)(wf, {
+      (0, H.jsx)(`h2`, { children: j(`#StoreAdmin_AntiCheat_Header`) }),
+      (0, H.jsx)(`div`, { className: `grayRule` }),
+      (0, H.jsx)(`p`, { children: j(`#StoreAdmin_AntiCheat_Description`) }),
+      (0, H.jsx)(`p`, { children: j(`#StoreAdmin_AntiCheat_Description2`) }),
+      (0, H.jsx)(bf, {
+        label: j(`#StoreAdmin_AntiCheat_ServiceLabel`),
+        children: (0, H.jsx)(Cf, {
           options: o,
           selectedOption: c,
           onSelectionChanged: s,
         }),
       }),
       c === `other` &&
-        (0, B.jsx)(Tf, { values: t.otherNameLoc, mapLanguages: a }),
-      g && (0, B.jsx)(Ef, { checked: u, onChange: d }),
-      g && u && (0, B.jsx)(Df, { checked: f, onChange: p }),
-      g && (0, B.jsx)(kf, { supported: i, currentValue: m, onChange: h }),
-      (0, B.jsx)(jf, {
+        (0, H.jsx)(wf, { values: t.otherNameLoc, mapLanguages: a }),
+      g && (0, H.jsx)(Tf, { checked: u, onChange: d }),
+      g && u && (0, H.jsx)(Ef, { checked: f, onChange: p }),
+      g && (0, H.jsx)(Of, { supported: i, currentValue: m, onChange: h }),
+      (0, H.jsx)(Af, {
         selectedOption: c === `unspecified` ? `` : c,
         kernelMode: g ? u : !1,
         uninstallsCompletely: g && u ? f : !1,
@@ -8834,34 +8834,34 @@ function bf(e) {
     ],
   });
 }
-function xf(e) {
+function bf(e) {
   let { label: t, children: n } = e;
-  return (0, B.jsxs)(`div`, {
+  return (0, H.jsxs)(`div`, {
     className: `formrow flexRow`,
     children: [
       t
-        ? (0, B.jsx)(`div`, { className: `formlabel`, children: t })
-        : (0, B.jsx)(`div`, { className: `formlabel`, children: `\xA0` }),
-      (0, B.jsx)(`div`, {
+        ? (0, H.jsx)(`div`, { className: `formlabel`, children: t })
+        : (0, H.jsx)(`div`, { className: `formlabel`, children: `\xA0` }),
+      (0, H.jsx)(`div`, {
         className: `formdata settingsBlock`,
-        children: (0, B.jsx)(`div`, { className: `left`, children: n }),
+        children: (0, H.jsx)(`div`, { className: `left`, children: n }),
       }),
     ],
   });
 }
+function xf(e) {
+  let { children: t } = e;
+  return (0, H.jsx)(`div`, { className: gf, children: t });
+}
 function Sf(e) {
   let { children: t } = e;
-  return (0, B.jsx)(`div`, { className: _f, children: t });
+  return (0, H.jsx)(`div`, { className: _f, children: t });
 }
 function Cf(e) {
-  let { children: t } = e;
-  return (0, B.jsx)(`div`, { className: vf, children: t });
-}
-function wf(e) {
   let { options: t, selectedOption: n, onSelectionChanged: r } = e;
-  return (0, B.jsx)(`div`, {
-    className: df,
-    children: (0, B.jsx)(Me, {
+  return (0, H.jsx)(`div`, {
+    className: uf,
+    children: (0, H.jsx)(Me, {
       controlled: !0,
       rgOptions: t,
       onChange: r,
@@ -8869,21 +8869,21 @@ function wf(e) {
     }),
   });
 }
-function Tf(e) {
+function wf(e) {
   let { values: t, mapLanguages: n } = e,
     {
       strActiveLanguage: r,
       mapValues: i,
       rctLanguageSelect: a,
       rctHiddenInputs: o,
-    } = oi(n, t, `app`, [`game`, `3panticheat`, `othernameloc`]),
+    } = ii(n, t, `app`, [`game`, `3panticheat`, `othernameloc`]),
     s = i.get(r),
-    c = ae(s);
-  return (0, B.jsxs)(xf, {
+    c = le(s);
+  return (0, H.jsxs)(bf, {
     children: [
-      (0, B.jsx)(`div`, { className: gf, children: a }),
-      (0, B.jsx)(Se, {
-        className: ff,
+      (0, H.jsx)(`div`, { className: hf, children: a }),
+      (0, H.jsx)(Se, {
+        className: df,
         type: `text`,
         value: c,
         placeholder: `Enter the service name`,
@@ -8894,65 +8894,65 @@ function Tf(e) {
     ],
   });
 }
-function Ef(e) {
+function Tf(e) {
   let { checked: t, onChange: n } = e;
-  return (0, B.jsxs)(xf, {
+  return (0, H.jsxs)(bf, {
     children: [
-      (0, B.jsx)(O, {
-        className: y(pf, mf),
-        label: k(`#StoreAdmin_AntiCheat_KernelModeLabel`),
+      (0, H.jsx)(A, {
+        className: b(ff, pf),
+        label: j(`#StoreAdmin_AntiCheat_KernelModeLabel`),
         checked: t,
         onChange: n,
       }),
-      (0, B.jsx)(`div`, {
-        className: hf,
-        children: k(`#StoreAdmin_AntiCheat_KernelModelDescription_Other`),
+      (0, H.jsx)(`div`, {
+        className: mf,
+        children: j(`#StoreAdmin_AntiCheat_KernelModelDescription_Other`),
+      }),
+    ],
+  });
+}
+function Ef(e) {
+  let { checked: t, onChange: n } = e;
+  return (0, H.jsxs)(bf, {
+    children: [
+      (0, H.jsx)(A, {
+        className: pf,
+        label: j(`#StoreAdmin_AntiCheat_UninstallCompletelyLabel`),
+        checked: t,
+        onChange: n,
+      }),
+      (0, H.jsx)(`div`, {
+        className: mf,
+        children: j(`#StoreAdmin_AntiCheat_UninstallCompletelyDescription`),
       }),
     ],
   });
 }
 function Df(e) {
-  let { checked: t, onChange: n } = e;
-  return (0, B.jsxs)(xf, {
-    children: [
-      (0, B.jsx)(O, {
-        className: mf,
-        label: k(`#StoreAdmin_AntiCheat_UninstallCompletelyLabel`),
-        checked: t,
-        onChange: n,
-      }),
-      (0, B.jsx)(`div`, {
-        className: hf,
-        children: k(`#StoreAdmin_AntiCheat_UninstallCompletelyDescription`),
-      }),
-    ],
-  });
-}
-function Of(e) {
   return e == `none`
-    ? k(`#StoreAdmin_AntiCheat_BootProtection_None`)
+    ? j(`#StoreAdmin_AntiCheat_BootProtection_None`)
     : e == `secureboot_tpm2`
-      ? k(`#StoreAdmin_AntiCheat_BootProtection_SecureBootTPM2`)
+      ? j(`#StoreAdmin_AntiCheat_BootProtection_SecureBootTPM2`)
       : e;
 }
-function kf(e) {
+function Of(e) {
   let { supported: t, currentValue: n, onChange: r } = e;
   if (t.length == 0) return null;
-  let i = t.map((e) => ({ label: Of(e), data: e })),
+  let i = t.map((e) => ({ label: Df(e), data: e })),
     a = t.find((e) => e == n) ? n : t[0];
-  return (0, B.jsx)(xf, {
-    children: (0, B.jsxs)(Sf, {
+  return (0, H.jsx)(bf, {
+    children: (0, H.jsxs)(xf, {
       children: [
-        (0, B.jsxs)(Cf, {
-          children: [k(`#StoreAdmin_AntiCheat_BootProtectionLabel`), ` `],
+        (0, H.jsxs)(Sf, {
+          children: [j(`#StoreAdmin_AntiCheat_BootProtectionLabel`), ` `],
         }),
-        (0, B.jsx)(`div`, {
-          className: yf,
-          children: k(`#StoreAdmin_AntiCheat_BootProtectionDescription`),
+        (0, H.jsx)(`div`, {
+          className: vf,
+          children: j(`#StoreAdmin_AntiCheat_BootProtectionDescription`),
         }),
-        (0, B.jsx)(`div`, {
-          className: df,
-          children: (0, B.jsx)(Me, {
+        (0, H.jsx)(`div`, {
+          className: uf,
+          children: (0, H.jsx)(Me, {
             controlled: !0,
             rgOptions: i,
             onChange: (e) => {
@@ -8965,39 +8965,39 @@ function kf(e) {
     }),
   });
 }
-function Af(e, t, n, r) {
+function kf(e, t, n, r) {
   let i = [];
   return (
     i.push(
-      z.createElement(`input`, {
+      V.createElement(`input`, {
         type: `hidden`,
         name: `app[game][3panticheat][type]`,
         value: e,
       }),
     ),
     i.push(
-      z.createElement(`input`, {
+      V.createElement(`input`, {
         type: `hidden`,
         name: `app[game][3panticheat][kernel]`,
         value: t ? `1` : ``,
       }),
     ),
     i.push(
-      z.createElement(`input`, {
+      V.createElement(`input`, {
         type: `hidden`,
         name: `app[game][3panticheat][uninst]`,
         value: n ? `1` : ``,
       }),
     ),
     i.push(
-      z.createElement(`input`, {
+      V.createElement(`input`, {
         type: `hidden`,
         name: `app[game][3panticheat][othername]`,
         value: ``,
       }),
     ),
     i.push(
-      z.createElement(`input`, {
+      V.createElement(`input`, {
         type: `hidden`,
         name: `app[game][3panticheat][bootprotect]`,
         value: r,
@@ -9006,26 +9006,26 @@ function Af(e, t, n, r) {
     i
   );
 }
-function jf(e) {
+function Af(e) {
   let {
       selectedOption: t,
       kernelMode: n,
       uninstallsCompletely: r,
       bootProtection: i,
     } = e,
-    a = z.useMemo(() => Af(t, n, r, i), [t, n, r, i]);
-  return (0, B.jsx)(B.Fragment, { children: [...a] });
+    a = V.useMemo(() => kf(t, n, r, i), [t, n, r, i]);
+  return (0, H.jsx)(H.Fragment, { children: [...a] });
 }
-var Mf = `LCC3VOQgOZE-`,
-  Nf = `jJET3QqamWA-`,
-  Pf = `GsgNhyoncZU-`,
-  Ff = `tSjo8Rvk4qI-`,
-  If = `oQBjAgJLZiU-`,
-  Lf = `yI3iGdS9kqQ-`,
-  Rf = `_--OQJgbnFnc-`,
-  zf = `HbYq5YNkEiM-`;
-function Bf(e) {
-  let [t, n] = z.useState(e),
+var jf = `LCC3VOQgOZE-`,
+  Mf = `jJET3QqamWA-`,
+  Nf = `GsgNhyoncZU-`,
+  Pf = `tSjo8Rvk4qI-`,
+  Ff = `oQBjAgJLZiU-`,
+  If = `yI3iGdS9kqQ-`,
+  Lf = `_--OQJgbnFnc-`,
+  Rf = `HbYq5YNkEiM-`;
+function zf(e) {
+  let [t, n] = V.useState(e),
     r = (e, r) => {
       let i = [...t];
       ((i[e] = r), n(i));
@@ -9056,85 +9056,85 @@ function Bf(e) {
     }),
   };
 }
-function Vf(e) {
-  let [t, n] = z.useState(!1);
-  return (0, B.jsxs)(B.Fragment, {
+function Bf(e) {
+  let [t, n] = V.useState(!1);
+  return (0, H.jsxs)(H.Fragment, {
     children: [
-      (0, B.jsx)(Jn, {
+      (0, H.jsx)(Kn, {
         active: t,
         onDismiss: () => n(!1),
-        children: (0, B.jsx)(Uf, {
+        children: (0, H.jsx)(Hf, {
           originalItems: e.rgItems,
           onDismiss: () => n(!1),
           packageid: e.packageid,
         }),
       }),
-      (0, B.jsxs)(`table`, {
+      (0, H.jsxs)(`table`, {
         className: `landingTable`,
         children: [
-          (0, B.jsx)(`thead`, {
-            children: (0, B.jsxs)(`tr`, {
+          (0, H.jsx)(`thead`, {
+            children: (0, H.jsxs)(`tr`, {
               className: `tr heading`,
               children: [
-                (0, B.jsx)(`th`, {
-                  children: k(`#StoreAdmin_NonAppContent_TableHeader_Name`),
+                (0, H.jsx)(`th`, {
+                  children: j(`#StoreAdmin_NonAppContent_TableHeader_Name`),
                 }),
-                (0, B.jsx)(`th`, {
-                  children: k(`#StoreAdmin_NonAppContent_TableHeader_Visible`),
+                (0, H.jsx)(`th`, {
+                  children: j(`#StoreAdmin_NonAppContent_TableHeader_Visible`),
                 }),
               ],
             }),
           }),
-          (0, B.jsxs)(`tbody`, {
+          (0, H.jsxs)(`tbody`, {
             children: [
               e.rgItems.length === 0 &&
-                (0, B.jsx)(`tr`, {
-                  children: (0, B.jsx)(`td`, {
+                (0, H.jsx)(`tr`, {
+                  children: (0, H.jsx)(`td`, {
                     colSpan: 2,
-                    children: k(`#StoreAdmin_NonAppContent_NoNonAppItems`),
+                    children: j(`#StoreAdmin_NonAppContent_NoNonAppItems`),
                   }),
                 }),
               e.rgItems.length > 0 &&
                 e.rgItems.map((t, n) =>
-                  (0, B.jsx)(Hf, { item: t, language: e.language }, n),
+                  (0, H.jsx)(Vf, { item: t, language: e.language }, n),
                 ),
             ],
           }),
         ],
       }),
-      (0, B.jsx)(`div`, {
-        children: (0, B.jsx)(`button`, {
-          className: y(`btnv6_blue_hoverfade btn_small`),
+      (0, H.jsx)(`div`, {
+        children: (0, H.jsx)(`button`, {
+          className: b(`btnv6_blue_hoverfade btn_small`),
           onClick: () => n(!0),
-          children: (0, B.jsx)(`span`, {
-            children: k(`#StoreAdmin_NonAppContent_Edit`),
+          children: (0, H.jsx)(`span`, {
+            children: j(`#StoreAdmin_NonAppContent_Edit`),
           }),
         }),
       }),
     ],
   });
 }
-function Hf(e) {
+function Vf(e) {
   let { item: t, language: n } = e,
-    r = k(`#StoreAdmin_NonAppContent_MissingLanguage`);
+    r = j(`#StoreAdmin_NonAppContent_MissingLanguage`);
   return (
     t.localized_title &&
       (r =
         t.localized_title[n] ??
         t.localized_title.english ??
-        k(`#StoreAdmin_NonAppContent_MissingLanguage`)),
-    k(`#StoreAdmin_NonAppContent_MissingLanguage`),
+        j(`#StoreAdmin_NonAppContent_MissingLanguage`)),
+    j(`#StoreAdmin_NonAppContent_MissingLanguage`),
     t.localized_description &&
       (t.localized_description[n] ??
         t.localized_description.english ??
-        k(`#StoreAdmin_NonAppContent_MissingLanguage`)),
-    (0, B.jsxs)(`tr`, {
+        j(`#StoreAdmin_NonAppContent_MissingLanguage`)),
+    (0, H.jsxs)(`tr`, {
       className: `tr highlightHover`,
       children: [
-        (0, B.jsx)(`td`, { className: `td`, children: r }),
-        (0, B.jsx)(`td`, {
+        (0, H.jsx)(`td`, { className: `td`, children: r }),
+        (0, H.jsx)(`td`, {
           className: `td`,
-          children: k(
+          children: j(
             t.visible === `1`
               ? `#StoreAdmin_NonAppContent_Editor_Yes`
               : `#StoreAdmin_NonAppContent_Editor_No`,
@@ -9144,7 +9144,7 @@ function Hf(e) {
     })
   );
 }
-function Uf(e) {
+function Hf(e) {
   let { originalItems: t, packageid: n, onDismiss: r } = e,
     i = [];
   for (let e of t)
@@ -9153,9 +9153,9 @@ function Uf(e) {
       localized_description: e.localized_description ?? {},
       visible: e.visible,
     });
-  let a = Bf(i),
-    [o, s] = z.useState(`editor`),
-    [c, l] = z.useState(null),
+  let a = zf(i),
+    [o, s] = V.useState(`editor`),
+    [c, l] = V.useState(null),
     u = () => {
       a.appendItem({
         localized_title: {},
@@ -9163,7 +9163,7 @@ function Uf(e) {
         visible: `0`,
       });
     },
-    d = Gf(n),
+    d = Wf(n),
     f = async () => {
       (s(`throbber`),
         await d
@@ -9185,96 +9185,96 @@ function Uf(e) {
       window.location.reload();
     };
   return o === `editor`
-    ? (0, B.jsxs)(`div`, {
-        className: Mf,
+    ? (0, H.jsxs)(`div`, {
+        className: jf,
         children: [
-          (0, B.jsx)(`h1`, {
-            children: k(`#StoreAdmin_NonAppContent_Editor_Header`),
+          (0, H.jsx)(`h1`, {
+            children: j(`#StoreAdmin_NonAppContent_Editor_Header`),
           }),
-          (0, B.jsxs)(`div`, {
-            className: Pf,
+          (0, H.jsxs)(`div`, {
+            className: Nf,
             children: [
               a.items.length > 0 &&
-                (0, B.jsx)(Gr, {
+                (0, H.jsx)(Ur, {
                   onMove: a.moveItem,
                   rowClassName: `_7K7c-gTd-P4-`,
                   items: a.items,
-                  render: (e, t) => (0, B.jsx)(Wf, { state: a.getState(t) }),
+                  render: (e, t) => (0, H.jsx)(Uf, { state: a.getState(t) }),
                   onDelete: a.deleteItem,
                 }),
               a.items.length === 0 &&
-                (0, B.jsx)(`div`, {
-                  children: k(
+                (0, H.jsx)(`div`, {
+                  children: j(
                     `#StoreAdmin_NonAppContent_Editor_NoNonAppItems`,
-                    k(`#StoreAdmin_NonAppContent_Editor_AddItemButton`),
+                    j(`#StoreAdmin_NonAppContent_Editor_AddItemButton`),
                   ),
                 }),
-              (0, B.jsx)(`button`, {
-                className: y(`btn_green_white_innerfade`, Nf),
+              (0, H.jsx)(`button`, {
+                className: b(`btn_green_white_innerfade`, Mf),
                 onClick: u,
-                children: k(`#StoreAdmin_NonAppContent_Editor_AddItemButton`),
+                children: j(`#StoreAdmin_NonAppContent_Editor_AddItemButton`),
               }),
             ],
           }),
-          (0, B.jsxs)(`div`, {
-            className: Ff,
+          (0, H.jsxs)(`div`, {
+            className: Pf,
             children: [
-              (0, B.jsx)(`button`, {
+              (0, H.jsx)(`button`, {
                 className: `btn_green_white_innerfade`,
                 onClick: f,
-                children: k(`#StoreAdmin_NonAppContent_Save`),
+                children: j(`#StoreAdmin_NonAppContent_Save`),
               }),
-              (0, B.jsx)(`button`, {
+              (0, H.jsx)(`button`, {
                 onClick: p,
-                children: k(`#StoreAdmin_NonAppContent_Cancel`),
+                children: j(`#StoreAdmin_NonAppContent_Cancel`),
               }),
             ],
           }),
         ],
       })
     : o === `throbber`
-      ? (0, B.jsx)(Qn, { size: `large` })
+      ? (0, H.jsx)(Xn, { size: `large` })
       : c === null
-        ? (0, B.jsxs)(`div`, {
+        ? (0, H.jsxs)(`div`, {
             children: [
-              (0, B.jsx)(`h1`, {
-                children: k(
+              (0, H.jsx)(`h1`, {
+                children: j(
                   `#StoreAdmin_NonAppContent_Editor_SuccessfullySaved_Header`,
                 ),
               }),
-              (0, B.jsx)(`p`, {
-                children: k(
+              (0, H.jsx)(`p`, {
+                children: j(
                   `#StoreAdmin_NonAppContent_Editor_SuccessfullySaved_Description`,
                 ),
               }),
-              (0, B.jsx)(`button`, {
+              (0, H.jsx)(`button`, {
                 onClick: m,
-                children: k(`#StoreAdmin_NonAppContent_Editor_OK`),
+                children: j(`#StoreAdmin_NonAppContent_Editor_OK`),
               }),
             ],
           })
-        : (0, B.jsxs)(`div`, {
+        : (0, H.jsxs)(`div`, {
             children: [
-              (0, B.jsx)(`h1`, {
-                children: k(`#StoreAdmin_NonAppContent_Editor_Error_Header`),
+              (0, H.jsx)(`h1`, {
+                children: j(`#StoreAdmin_NonAppContent_Editor_Error_Header`),
               }),
-              (0, B.jsx)(`p`, {
-                children: k(
+              (0, H.jsx)(`p`, {
+                children: j(
                   `#StoreAdmin_NonAppContent_Editor_Error_Description`,
                 ),
               }),
-              (0, B.jsx)(`p`, { children: c }),
-              (0, B.jsx)(`button`, {
+              (0, H.jsx)(`p`, { children: c }),
+              (0, H.jsx)(`button`, {
                 onClick: m,
-                children: k(`#StoreAdmin_NonAppContent_Editor_OK`),
+                children: j(`#StoreAdmin_NonAppContent_Editor_OK`),
               }),
             ],
           });
 }
-function Wf(e) {
+function Uf(e) {
   let { state: t } = e,
     { item: n, setItem: r, deleteItem: i } = t,
-    [a, o] = z.useState(`english`),
+    [a, o] = V.useState(`english`),
     s = qe(!1),
     c = (e) => {
       o(e.target.value);
@@ -9295,48 +9295,48 @@ function Wf(e) {
     n.localized_description &&
       n.localized_description[a] &&
       (p = n.localized_description[a]),
-    (0, B.jsxs)(`div`, {
-      className: If,
+    (0, H.jsxs)(`div`, {
+      className: Ff,
       children: [
-        (0, B.jsxs)(`div`, {
-          className: Lf,
+        (0, H.jsxs)(`div`, {
+          className: If,
           children: [
-            (0, B.jsx)(`input`, {
+            (0, H.jsx)(`input`, {
               className: void 0,
               type: `text`,
-              placeholder: k(
+              placeholder: j(
                 `#StoreAdmin_NonAppContent_Editor_TitlePlaceholder`,
               ),
               value: f,
               onChange: l,
               maxLength: 120,
             }),
-            (0, B.jsx)(`select`, {
+            (0, H.jsx)(`select`, {
               onChange: c,
-              children: mt(s, (e, t) =>
-                (0, B.jsx)(`option`, { value: t, children: e }, t),
+              children: ht(s, (e, t) =>
+                (0, H.jsx)(`option`, { value: t, children: e }, t),
               ),
             }),
           ],
         }),
-        (0, B.jsxs)(`div`, {
-          className: Rf,
+        (0, H.jsxs)(`div`, {
+          className: Lf,
           children: [
-            (0, B.jsx)(Ze, { value: n.visible === `1`, onChange: d }),
+            (0, H.jsx)(Ze, { value: n.visible === `1`, onChange: d }),
             ` `,
-            (0, B.jsx)(`span`, {
-              children: k(`#StoreAdmin_NonAppContent_Editor_Visible`),
+            (0, H.jsx)(`span`, {
+              children: j(`#StoreAdmin_NonAppContent_Editor_Visible`),
             }),
           ],
         }),
-        (0, B.jsxs)(`div`, {
-          className: zf,
+        (0, H.jsxs)(`div`, {
+          className: Rf,
           children: [
-            (0, B.jsx)(`p`, {
-              children: k(`#StoreAdmin_NonAppContent_Editor_Description`),
+            (0, H.jsx)(`p`, {
+              children: j(`#StoreAdmin_NonAppContent_Editor_Description`),
             }),
-            (0, B.jsx)(`textarea`, {
-              placeholder: k(
+            (0, H.jsx)(`textarea`, {
+              placeholder: j(
                 `#StoreAdmin_NonAppContent_Editor_DescriptionPlaceholder`,
               ),
               maxLength: 300,
@@ -9350,12 +9350,12 @@ function Wf(e) {
     })
   );
 }
-function Gf(e) {
-  return Xt({
+function Wf(e) {
+  return Zt({
     mutationKey: [`save_nonapp_contents`, e],
     mutationFn: async (t) => {
       let n = new FormData();
-      n.append(`sessionid`, s());
+      n.append(`sessionid`, d());
       let r = `nonapp_contents`;
       for (let e = 0; e < t.length; e++) {
         let i = t[e];
@@ -9369,30 +9369,30 @@ function Gf(e) {
         n.append(`${r}[${e}][visible]`, i.visible);
       }
       t.length === 0 && n.append(r, ``);
-      let i = `${_.PARTNER_BASE_URL}store/ajaxpackagesave/${e}`,
-        a = await H.default.post(i, n);
+      let i = `${T.PARTNER_BASE_URL}store/ajaxpackagesave/${e}`,
+        a = await G.default.post(i, n);
       if (a.status !== 200) return a.data;
       if (a.data.success != 1) throw a.data;
       let o = new FormData();
-      (o.append(`sessionid`, s()),
+      (o.append(`sessionid`, d()),
         o.append(`changenotes`, `Change non-app items in package`));
-      let c = `${_.PARTNER_BASE_URL}admin/store/packagepublish/${e}`,
-        l = await H.default.post(c, o);
-      if (l.status !== 200) return l.data;
+      let s = `${T.PARTNER_BASE_URL}admin/store/packagepublish/${e}`,
+        c = await G.default.post(s, o);
+      if (c.status !== 200) return c.data;
       if (a.data.success != 1) throw a.data;
       return { success: 1, errors: [] };
     },
   });
 }
-var Kf = `hVh3wNIo7As-`,
-  qf = `jCoiqPzYcP4-`;
-function Jf(e) {
+var Gf = `hVh3wNIo7As-`,
+  Kf = `jCoiqPzYcP4-`;
+function qf(e) {
   let { packageid: t } = e,
-    [n, r] = z.useState(e.bShowCapsuleArt),
-    [i, a] = z.useState(e.bHideItemPrefixes),
-    [o, s] = z.useState(null),
-    c = Yf(t),
-    [l, u] = z.useState(null),
+    [n, r] = V.useState(e.bShowCapsuleArt),
+    [i, a] = V.useState(e.bHideItemPrefixes),
+    [o, s] = V.useState(null),
+    c = Jf(t),
+    [l, u] = V.useState(null),
     d = (e) => {
       s(`edit`);
     },
@@ -9422,37 +9422,37 @@ function Jf(e) {
     g = () => {
       window.location.reload();
     };
-  return (0, B.jsxs)(`div`, {
-    className: Kf,
+  return (0, H.jsxs)(`div`, {
+    className: Gf,
     children: [
-      (0, B.jsxs)(Jn, {
+      (0, H.jsxs)(Kn, {
         active: o !== null,
         onDismiss: m,
         children: [
           o === `edit` &&
-            (0, B.jsxs)(B.Fragment, {
+            (0, H.jsxs)(H.Fragment, {
               children: [
-                (0, B.jsx)(`h1`, {
-                  children: k(`#StoreAdmin_EditPackageDisplay_Header`),
+                (0, H.jsx)(`h1`, {
+                  children: j(`#StoreAdmin_EditPackageDisplay_Header`),
                 }),
                 !e.bHideShowCapsuleCheckbox &&
-                  (0, B.jsxs)(B.Fragment, {
+                  (0, H.jsxs)(H.Fragment, {
                     children: [
-                      (0, B.jsx)(`p`, {
-                        children: k(
+                      (0, H.jsx)(`p`, {
+                        children: j(
                           `#StoreAdmin_EditPackageDisplay_ShowCapsuleArt_Description`,
                         ),
                       }),
-                      (0, B.jsxs)(`label`, {
+                      (0, H.jsxs)(`label`, {
                         children: [
-                          (0, B.jsx)(`input`, {
+                          (0, H.jsx)(`input`, {
                             type: `checkbox`,
                             checked: n,
                             onChange: f,
                           }),
-                          (0, B.jsx)(`span`, {
+                          (0, H.jsx)(`span`, {
                             className: `v-vFVKJQ-iU-`,
-                            children: k(
+                            children: j(
                               `#StoreAdmin_EditPackageDisplay_ShowCapsuleArt_Label`,
                             ),
                           }),
@@ -9460,112 +9460,112 @@ function Jf(e) {
                       }),
                     ],
                   }),
-                (0, B.jsx)(`p`, {
-                  children: k(
+                (0, H.jsx)(`p`, {
+                  children: j(
                     `#StoreAdmin_EditPackageDisplay_HidePrefix_Description`,
                   ),
                 }),
-                (0, B.jsxs)(`label`, {
+                (0, H.jsxs)(`label`, {
                   children: [
-                    (0, B.jsx)(`input`, {
+                    (0, H.jsx)(`input`, {
                       type: `checkbox`,
                       checked: i,
                       onChange: p,
                     }),
-                    (0, B.jsx)(`span`, {
+                    (0, H.jsx)(`span`, {
                       className: `v-vFVKJQ-iU-`,
-                      children: k(
+                      children: j(
                         `#StoreAdmin_EditPackageDisplay_HidePrefix_Label`,
                       ),
                     }),
                   ],
                 }),
-                (0, B.jsxs)(`div`, {
+                (0, H.jsxs)(`div`, {
                   className: `dpPOA513BFA-`,
                   children: [
-                    (0, B.jsx)(`button`, {
+                    (0, H.jsx)(`button`, {
                       className: `btn_green_white_innerfade btn_medium`,
                       onClick: h,
                       disabled:
                         n === e.bShowCapsuleArt && i === e.bHideItemPrefixes,
-                      children: k(`#StoreAdmin_ShowCapsuleArt_SaveAndPublish`),
+                      children: j(`#StoreAdmin_ShowCapsuleArt_SaveAndPublish`),
                     }),
-                    (0, B.jsx)(`button`, {
+                    (0, H.jsx)(`button`, {
                       className: `btnv6_blue_hoverfade btn_medium`,
                       onClick: m,
-                      children: k(`#StoreAdmin_ShowCapsuleArt_Cancel`),
+                      children: j(`#StoreAdmin_ShowCapsuleArt_Cancel`),
                     }),
                   ],
                 }),
               ],
             }),
           o === `working` &&
-            (0, B.jsxs)(B.Fragment, {
+            (0, H.jsxs)(H.Fragment, {
               children: [
-                (0, B.jsx)(`h1`, {
-                  children: k(`#StoreAdmin_EditPackageDisplay_Header`),
+                (0, H.jsx)(`h1`, {
+                  children: j(`#StoreAdmin_EditPackageDisplay_Header`),
                 }),
-                (0, B.jsx)(Qn, { size: `large` }),
+                (0, H.jsx)(Xn, { size: `large` }),
               ],
             }),
           o === `message` &&
             l === null &&
-            (0, B.jsxs)(B.Fragment, {
+            (0, H.jsxs)(H.Fragment, {
               children: [
-                (0, B.jsx)(`h1`, {
-                  children: k(`#StoreAdmin_EditPackageDisplay_Header`),
+                (0, H.jsx)(`h1`, {
+                  children: j(`#StoreAdmin_EditPackageDisplay_Header`),
                 }),
-                (0, B.jsx)(`p`, {
-                  children: k(
+                (0, H.jsx)(`p`, {
+                  children: j(
                     `#StoreAdmin_NonAppContent_Editor_SuccessfullySaved_Description`,
                   ),
                 }),
-                (0, B.jsx)(`button`, {
+                (0, H.jsx)(`button`, {
                   onClick: g,
-                  children: k(`#StoreAdmin_NonAppContent_Editor_OK`),
+                  children: j(`#StoreAdmin_NonAppContent_Editor_OK`),
                 }),
               ],
             }),
           o === `message` &&
             l !== null &&
-            (0, B.jsxs)(B.Fragment, {
+            (0, H.jsxs)(H.Fragment, {
               children: [
-                (0, B.jsx)(`h1`, {
-                  children: k(`#StoreAdmin_EditPackageDisplay_Header`),
+                (0, H.jsx)(`h1`, {
+                  children: j(`#StoreAdmin_EditPackageDisplay_Header`),
                 }),
-                (0, B.jsx)(`p`, {
-                  children: k(
+                (0, H.jsx)(`p`, {
+                  children: j(
                     `#StoreAdmin_NonAppContent_Editor_Error_Description`,
                   ),
                 }),
-                (0, B.jsx)(`p`, { children: l }),
-                (0, B.jsx)(`button`, {
+                (0, H.jsx)(`p`, { children: l }),
+                (0, H.jsx)(`button`, {
                   onClick: g,
-                  children: k(`#StoreAdmin_NonAppContent_Editor_OK`),
+                  children: j(`#StoreAdmin_NonAppContent_Editor_OK`),
                 }),
               ],
             }),
         ],
       }),
       !e.bHideShowCapsuleCheckbox &&
-        (0, B.jsxs)(`div`, {
+        (0, H.jsxs)(`div`, {
           className: `jCoiqPzYcP4-`,
           children: [
-            (0, B.jsx)(`input`, {
+            (0, H.jsx)(`input`, {
               type: `checkbox`,
               className: void 0,
               checked: n,
               onChange: d,
             }),
-            (0, B.jsx)(Qe, {
-              toolTipContent: k(
+            (0, H.jsx)(Qe, {
+              toolTipContent: j(
                 `#StoreAdmin_EditPackageDisplay_ShowCapsuleArt_Description`,
               ),
-              children: (0, B.jsxs)(`div`, {
+              children: (0, H.jsxs)(`div`, {
                 className: void 0,
                 children: [
-                  (0, B.jsx)(`span`, {
-                    children: k(
+                  (0, H.jsx)(`span`, {
+                    children: j(
                       `#StoreAdmin_EditPackageDisplay_ShowCapsuleArt_Label`,
                     ),
                   }),
@@ -9576,31 +9576,31 @@ function Jf(e) {
           ],
         }),
       e.bHideShowCapsuleCheckbox &&
-        (0, B.jsxs)(`div`, {
+        (0, H.jsxs)(`div`, {
           className: `jCoiqPzYcP4-`,
           children: [
-            (0, B.jsx)(`input`, {
+            (0, H.jsx)(`input`, {
               type: `checkbox`,
               className: void 0,
               checked: n,
               disabled: !0,
             }),
-            (0, B.jsx)(Qe, {
-              toolTipContent: k(
+            (0, H.jsx)(Qe, {
+              toolTipContent: j(
                 `#StoreAdmin_EditPackageDisplay_ShowCapsuleArt_Description`,
               ),
-              children: (0, B.jsxs)(`div`, {
+              children: (0, H.jsxs)(`div`, {
                 className: void 0,
                 children: [
-                  (0, B.jsx)(`span`, {
-                    children: k(
+                  (0, H.jsx)(`span`, {
+                    children: j(
                       `#StoreAdmin_EditPackageDisplay_ShowCapsuleArt_Label`,
                     ),
                   }),
                   ` (?)`,
-                  (0, B.jsx)(`br`, {}),
-                  (0, B.jsx)(`span`, {
-                    children: k(
+                  (0, H.jsx)(`br`, {}),
+                  (0, H.jsx)(`span`, {
+                    children: j(
                       `#StoreAdmin_EditPackageDisplay_UseEditStorePackage`,
                     ),
                   }),
@@ -9609,24 +9609,24 @@ function Jf(e) {
             }),
           ],
         }),
-      (0, B.jsxs)(`div`, {
-        className: qf,
+      (0, H.jsxs)(`div`, {
+        className: Kf,
         children: [
-          (0, B.jsx)(`input`, {
+          (0, H.jsx)(`input`, {
             type: `checkbox`,
             className: void 0,
             checked: i,
             onChange: d,
           }),
-          (0, B.jsx)(Qe, {
-            toolTipContent: k(
+          (0, H.jsx)(Qe, {
+            toolTipContent: j(
               `#StoreAdmin_EditPackageDisplay_HidePrefix_Description`,
             ),
-            children: (0, B.jsxs)(`div`, {
+            children: (0, H.jsxs)(`div`, {
               className: void 0,
               children: [
-                (0, B.jsx)(`span`, {
-                  children: k(
+                (0, H.jsx)(`span`, {
+                  children: j(
                     `#StoreAdmin_EditPackageDisplay_HidePrefix_Label`,
                   ),
                 }),
@@ -9639,45 +9639,45 @@ function Jf(e) {
     ],
   });
 }
-function Yf(e) {
-  return Xt({
+function Jf(e) {
+  return Zt({
     mutationKey: [`save_show_capsule_art_toggle`, e],
     mutationFn: async (t) => {
       let n = new FormData();
-      (n.append(`sessionid`, s()),
+      (n.append(`sessionid`, d()),
         n.append(
           `show_capsule_art_in_purchase_option`,
           t.bShowCapsuleArt ? `1` : `0`,
         ),
         n.append(`hide_shared_prefix_on_items`, t.bHideItemPrefix ? `1` : `0`));
-      let r = `${_.PARTNER_BASE_URL}store/ajaxpackagesave/${e}`,
-        i = await H.default.post(r, n);
+      let r = `${T.PARTNER_BASE_URL}store/ajaxpackagesave/${e}`,
+        i = await G.default.post(r, n);
       if (i.status !== 200) return i.data;
       if (i.data.success != 1) throw i.data;
       let a = new FormData();
-      (a.append(`sessionid`, s()),
+      (a.append(`sessionid`, d()),
         a.append(`changenotes`, `Configure package purchase display options.`),
         a.append(`packages[0]`, `` + e));
-      let o = `${_.PARTNER_BASE_URL}store/ajaxpublishpackages`,
-        c = await H.default.post(o, a);
-      if (c.status !== 200) return c.data;
+      let o = `${T.PARTNER_BASE_URL}store/ajaxpublishpackages`,
+        s = await G.default.post(o, a);
+      if (s.status !== 200) return s.data;
       if (i.data.success != 1) throw i.data;
       return { success: 1, errors: [] };
     },
   });
 }
-var Xf = `xGaHmkLHZZM-`,
-  Zf = `u4jHCTT050Y-`,
-  Qf = `Z-7bnbxk-tE-`,
-  $f = `WiQV847AsNA-`,
-  ep = `d5aRMUq2Vrc-`,
-  tp = `_6syK10pZiBI-`,
-  np = `lsrv9AtI7lc-`;
-function rp(e) {
-  let [t, n] = (0, z.useState)([]),
-    [r, i] = (0, z.useState)(!1),
+var Yf = `xGaHmkLHZZM-`,
+  Xf = `u4jHCTT050Y-`,
+  Zf = `Z-7bnbxk-tE-`,
+  Qf = `WiQV847AsNA-`,
+  $f = `d5aRMUq2Vrc-`,
+  ep = `_6syK10pZiBI-`,
+  tp = `lsrv9AtI7lc-`;
+function np(e) {
+  let [t, n] = (0, V.useState)([]),
+    [r, i] = (0, V.useState)(!1),
     { itemid: a, apptype: o, altasset: s, altpostfix: c } = e;
-  (0, z.useEffect)(
+  (0, V.useEffect)(
     () => (
       (window.ShowImageConfirmationDialog = (e) => {
         (n(e), i(!0));
@@ -9691,13 +9691,13 @@ function rp(e) {
   let l = () => {
       i(!1);
     },
-    u = z.useCallback(() => {
+    u = V.useCallback(() => {
       (window.SubmitImageUpload(a, o, s, c, !0), l());
     }, [s, c, o, a]);
-  return (0, B.jsx)(he, {
-    children: (0, B.jsx)(qn, {
+  return (0, H.jsx)(pe, {
+    children: (0, H.jsx)(R, {
       active: r,
-      children: (0, B.jsx)(ap, {
+      children: (0, H.jsx)(ip, {
         rgImages: t,
         fnOnSuccess: u,
         fnCloseDialog: l,
@@ -9705,7 +9705,7 @@ function rp(e) {
     }),
   });
 }
-function ip(e) {
+function rp(e) {
   let t = [];
   switch (e) {
     case `Small Capsule`:
@@ -9730,42 +9730,42 @@ function ip(e) {
       t = [`TransparentBG`, `NoAdditionalText`];
       break;
     default:
-      n(!1, `Unknown uploaded image provided: ${e}`);
+      ee(!1, `Unknown uploaded image provided: ${e}`);
   }
   return t;
 }
-function ap(e) {
+function ip(e) {
   let { rgImages: t, fnOnSuccess: n, fnCloseDialog: r } = e,
-    [i, a] = (0, z.useState)({}),
-    o = (0, z.useCallback)(
+    [i, a] = (0, V.useState)({}),
+    o = (0, V.useCallback)(
       (e, t, n) => a({ ...i, [e]: { ...i[e], [t]: n } }),
       [i],
     ),
     s = !0;
   t.forEach((e) => {
-    ip(e.image_def.name).forEach((t) => {
+    rp(e.image_def.name).forEach((t) => {
       (i[e.image_def.name] && i[e.image_def.name][t]) || (s = !1);
     });
   });
   let c = t.map((e) =>
-    (0, B.jsx)(op, { image: e, onCheckboxChange: o }, e.image_def.name),
+    (0, H.jsx)(ap, { image: e, onCheckboxChange: o }, e.image_def.name),
   );
-  return (0, B.jsxs)(j, {
-    className: Xf,
-    strTitle: k(`#StoreAdmin_GraphicalAssets_ConfirmDialog_Title`),
+  return (0, H.jsxs)(N, {
+    className: Yf,
+    strTitle: j(`#StoreAdmin_GraphicalAssets_ConfirmDialog_Title`),
     bOKDisabled: !s,
     closeModal: r,
-    strOKButtonText: k(`#StoreAdmin_GraphicalAssets_ConfirmDialog_ConfirmBtn`),
+    strOKButtonText: j(`#StoreAdmin_GraphicalAssets_ConfirmDialog_ConfirmBtn`),
     onOK: n,
     bDestructiveWarning: !s,
     bDisableBackgroundDismiss: !0,
     children: [
-      (0, B.jsx)(`div`, {
-        className: Zf,
-        children: A(
+      (0, H.jsx)(`div`, {
+        className: Xf,
+        children: M(
           `#StoreAdmin_GraphicalAssets_ConfirmDialog_Desc`,
-          (0, B.jsx)(pt, {
-            href: `${m.PARTNER_BASE_URL}doc/store/assets/rules`,
+          (0, H.jsx)(mt, {
+            href: `${l.PARTNER_BASE_URL}doc/store/assets/rules`,
           }),
         ),
       }),
@@ -9773,43 +9773,43 @@ function ap(e) {
     ],
   });
 }
-function op(e) {
+function ap(e) {
   let { image: t, onCheckboxChange: n } = e,
-    r = ip(t.image_def.name),
+    r = rp(t.image_def.name),
     i = [];
   for (let e of r)
     i.push(
-      (0, B.jsx)(
-        O,
+      (0, H.jsx)(
+        A,
         {
           onChange: (r) => n(t.image_def.name, e, r),
-          label: k(`#StoreAdmin_GraphicalAssets_ConfirmDialog_${e}`),
+          label: j(`#StoreAdmin_GraphicalAssets_ConfirmDialog_${e}`),
         },
         `${t.image_def.name}_Checkbox_${e}`,
       ),
     );
-  return (0, B.jsxs)(`div`, {
-    className: Qf,
+  return (0, H.jsxs)(`div`, {
+    className: Zf,
     children: [
-      (0, B.jsx)(`div`, { className: $f, children: t.image_def.name }),
-      (0, B.jsx)(`div`, {
-        className: ep,
-        children: (0, B.jsx)(`img`, { className: tp, src: t.image_src }),
+      (0, H.jsx)(`div`, { className: Qf, children: t.image_def.name }),
+      (0, H.jsx)(`div`, {
+        className: $f,
+        children: (0, H.jsx)(`img`, { className: ep, src: t.image_src }),
       }),
-      (0, B.jsx)(`div`, { className: np, children: i }),
+      (0, H.jsx)(`div`, { className: tp, children: i }),
     ],
   });
 }
-var sp = `usePartnerActiveCreatorClans`;
-function cp(e, t) {
-  return sn({
-    queryKey: [sp, e],
+var op = `usePartnerActiveCreatorClans`;
+function sp(e, t) {
+  return cn({
+    queryKey: [op, e],
     queryFn: async () => {
-      let n = i.Init(fn);
+      let n = te.Init(pn);
       n.Body().set_partnerid(e);
       let r;
       try {
-        r = await dn.GetDevPagesForPartner(t, n);
+        r = await fn.GetDevPagesForPartner(t, n);
       } catch (t) {
         throw (
           console.error(
@@ -9834,15 +9834,15 @@ function cp(e, t) {
     enabled: e > 0,
   });
 }
-var lp = `useCreatorHomeClanLinksByApp`;
-function up(e) {
-  let t = Kr(),
-    n = Jt({
-      queryKey: [lp, e],
+var cp = `useCreatorHomeClanLinksByApp`;
+function lp(e) {
+  let t = Wr(),
+    n = Yt({
+      queryKey: [cp, e],
       queryFn: async () => {
-        let n = i.Init(un);
+        let n = te.Init(dn);
         n.Body().set_appid(e);
-        let r = await dn.GetDevPageLinks(t, n);
+        let r = await fn.GetDevPageLinks(t, n);
         return r.GetEResult() == 1
           ? r
               .Body()
@@ -9857,28 +9857,28 @@ function up(e) {
     });
   return n.isLoading ? null : n.data;
 }
-async function dp(e) {
-  let t = `${_.PARTNER_BASE_URL}apps/creatorhomelinkroles?clanids=${e.join(`,`)}`,
+async function up(e) {
+  let t = `${T.PARTNER_BASE_URL}apps/creatorhomelinkroles?clanids=${e.join(`,`)}`,
     n = await fetch(t, { credentials: `include` });
   if (!n.ok) throw Error(`${t} answered ${n.status}`);
   let r = await n.json();
   if (r.success != 1) throw Error(r.msg || `EResult ${r.success}`);
   return r.verdicts ?? [];
 }
-var fp = `useCreatorHomeFranchiseVerdict`;
-function pp(e, t, n) {
-  return Jt({
-    queryKey: [fp, e],
+var dp = `useCreatorHomeFranchiseVerdict`;
+function fp(e, t, n) {
+  return Yt({
+    queryKey: [dp, e],
     queryFn: async () =>
-      (await dp([e])).find((t) => t.clan_account_id === e) ?? null,
+      (await up([e])).find((t) => t.clan_account_id === e) ?? null,
     initialData: n,
     enabled: t && e > 0,
     staleTime: 1 / 0,
   });
 }
-function mp(e, t, n) {
-  let r = gp();
-  return Xt({
+function pp(e, t, n) {
+  let r = hp();
+  return Zt({
     mutationFn: async ({ clanAccountID: i, bReuseExistingClan: a }) => {
       let o = {
         appid: t,
@@ -9888,8 +9888,8 @@ function mp(e, t, n) {
         partner_id: e,
         link: {
           appid: t,
-          clan_steamid: bn
-            .InitFromClanID(i, _.EUNIVERSE)
+          clan_steamid: he
+            .InitFromClanID(i, T.EUNIVERSE)
             .ConvertTo64BitString(),
           relation: 0,
           linkname: n,
@@ -9900,9 +9900,9 @@ function mp(e, t, n) {
     },
   });
 }
-function hp(e, t, n) {
-  let r = gp();
-  return Xt({
+function mp(e, t, n) {
+  let r = hp();
+  return Zt({
     mutationFn: async () => {
       let i = {
         appid: e,
@@ -9910,8 +9910,8 @@ function hp(e, t, n) {
         update_json_only: !1,
         link: {
           appid: e,
-          clan_steamid: bn
-            .InitFromClanID(t, _.EUNIVERSE)
+          clan_steamid: he
+            .InitFromClanID(t, T.EUNIVERSE)
             .ConvertTo64BitString(),
           relation: 0,
           linkname: n,
@@ -9922,11 +9922,11 @@ function hp(e, t, n) {
     },
   });
 }
-function gp() {
-  let e = Kr();
-  return Xt({
+function hp() {
+  let e = Wr();
+  return Zt({
     mutationFn: async (t) => {
-      let n = i.Init(hn);
+      let n = te.Init(gn);
       (n.Body().set_appid(t.appid),
         n.Body().set_remove(t.remove),
         n.Body().set_update_json_only(t.update_json_only),
@@ -9937,9 +9937,9 @@ function gp() {
         n.Body().link().set_relation(t.link.relation),
         n.Body().link().set_linkname(t.link.linkname),
         n.Body().link().set_json(t.link.json));
-      let r = await dn.SetDevPageLink(e, n);
+      let r = await fn.SetDevPageLink(e, n);
       return r.GetEResult() == 1
-        ? (Yt.invalidateQueries({ queryKey: [lp, t.appid] }), !0)
+        ? (Xt.invalidateQueries({ queryKey: [cp, t.appid] }), !0)
         : (console.error(
             `useSetDevPageLink on AppID ${t.appid} failed with ${r.GetEResult()}`,
           ),
@@ -9947,74 +9947,74 @@ function gp() {
     },
   });
 }
-function _p(e) {
-  let [t, n, r] = T();
-  return (0, B.jsxs)(B.Fragment, {
+function gp(e) {
+  let [t, n, r] = D();
+  return (0, H.jsxs)(H.Fragment, {
     children: [
-      (0, B.jsx)(D, { onClick: n, children: k(`#Button_Unlink`) }),
-      (0, B.jsx)(qn, {
+      (0, H.jsx)(k, { onClick: n, children: j(`#Button_Unlink`) }),
+      (0, H.jsx)(R, {
         active: t,
-        children: (0, B.jsx)(vp, { ...e, closeModal: r }),
+        children: (0, H.jsx)(_p, { ...e, closeModal: r }),
       }),
     ],
   });
 }
-function vp(e) {
+function _p(e) {
   let { pageLink: t, clanAccountID: n, clanName: r, closeModal: i } = e,
-    a = hp(t.appid, n, t.linkname),
-    o = _r();
+    a = mp(t.appid, n, t.linkname),
+    o = hr();
   return o.bLoading
-    ? (0, B.jsx)(vr, {
+    ? (0, H.jsx)(gr, {
         state: o,
-        strDialogTitle: k(`#Button_Unlink`),
+        strDialogTitle: j(`#Button_Unlink`),
         closeModal: i,
       })
-    : (0, B.jsx)(j, {
+    : (0, H.jsx)(N, {
         onCancel: i,
-        strTitle: k(`#Button_Unlink`),
-        strDescription: k(`#AppLanding_Creator_UnlinkDesc`, r || n, t.linkname),
+        strTitle: j(`#Button_Unlink`),
+        strDescription: j(`#AppLanding_Creator_UnlinkDesc`, r || n, t.linkname),
         onOK: () => {
           (o.fnSetLoading(!0),
             a
               .mutateAsync()
               .then((e) => {
                 e
-                  ? (o.fnSetStrSuccess(k(`#EventDisplay_Share_Success`)),
+                  ? (o.fnSetStrSuccess(j(`#EventDisplay_Share_Success`)),
                     o.fnSetSuccess(!0))
-                  : (o.fnSetStrError(k(`#Error_ErrorCommunicatingWithNetwork`)),
+                  : (o.fnSetStrError(j(`#Error_ErrorCommunicatingWithNetwork`)),
                     o.fnSetError(!0));
               })
               .catch((e) => {
-                (o.fnSetStrError(k(`#Error_ErrorCommunicatingWithNetwork`)),
+                (o.fnSetStrError(j(`#Error_ErrorCommunicatingWithNetwork`)),
                   o.fnSetError(!0),
                   console.error(
-                    `unlinking failed appid ${t.appid} with error ${L(e).strErrorMsg} `,
+                    `unlinking failed appid ${t.appid} with error ${z(e).strErrorMsg} `,
                   ));
               }));
         },
-        children: (0, B.jsx)(I, {
+        children: (0, H.jsx)(L, {
           as: `p`,
           size: `2`,
-          children: k(`#Dialog_AreYouSure`),
+          children: j(`#Dialog_AreYouSure`),
         }),
       });
 }
-var yp = `QAHIS4yjZBQ-`,
-  bp = `s4J9wBMZqyY-`,
-  xp = `cj0Nws4rX38-`,
-  Sp = `wb-tIma93jE-`,
-  Cp = `useClanLinkableForMeViaCreatorHome`;
-function wp() {
-  return sn({
-    queryKey: [Cp, e.accountid],
+var vp = `QAHIS4yjZBQ-`,
+  yp = `s4J9wBMZqyY-`,
+  bp = `cj0Nws4rX38-`,
+  xp = `wb-tIma93jE-`,
+  Sp = `useClanLinkableForMeViaCreatorHome`;
+function Cp() {
+  return cn({
+    queryKey: [Sp, y.accountid],
     queryFn: async () => {
-      let e = `${_.PARTNER_BASE_URL}creatorhome/ajaxgetgroupsforuser`,
-        t = { sessionid: s() },
+      let e = `${T.PARTNER_BASE_URL}creatorhome/ajaxgetgroupsforuser`,
+        t = { sessionid: d() },
         n;
       try {
-        n = await H.default.get(e, { params: t });
+        n = await G.default.get(e, { params: t });
       } catch (e) {
-        let { strErrorMsg: t, errorCode: n } = L(e);
+        let { strErrorMsg: t, errorCode: n } = z(e);
         throw (
           console.error(
             `useClanLinkableForMeViaCreatorHome: request failed, EResult ${n}: ${t}`,
@@ -10032,166 +10032,166 @@ function wp() {
         Error(`ajaxgetgroupsforuser answered EResult ${n?.data?.success}`)
       );
     },
-    enabled: e.logged_in,
+    enabled: y.logged_in,
   });
 }
-var Tp = `X0myRC5gFN0-`,
-  Ep = `mS7NNiaKUWM-`;
-function Dp(e) {
+var wp = `X0myRC5gFN0-`,
+  Tp = `mS7NNiaKUWM-`;
+function Ep(e) {
   let { nAppID: t, nPartnerID: n } = e,
-    [r, i, a] = T();
-  return (0, B.jsxs)(B.Fragment, {
+    [r, i, a] = D();
+  return (0, H.jsxs)(H.Fragment, {
     children: [
-      (0, B.jsx)(D, { onClick: i, children: k(`#Button_Link`) }),
-      (0, B.jsx)(qn, {
+      (0, H.jsx)(k, { onClick: i, children: j(`#Button_Link`) }),
+      (0, H.jsx)(R, {
         active: r,
-        children: (0, B.jsx)(Ap, { closeModal: a, ...e }),
+        children: (0, H.jsx)(kp, { closeModal: a, ...e }),
       }),
     ],
   });
 }
-var Op = [],
-  kp = [];
-function Ap(t) {
-  let { nAppID: n, nPartnerID: r, linkname: i, closeModal: a } = t,
-    o = mp(r, n, i),
-    [s, c] = (0, z.useState)(null),
-    l = Kr(),
-    u = r > 0,
-    d = Jt(cp(r, l)),
-    f = d.data ?? Op,
-    p = Jt(wp()),
-    m = p.data ?? kp;
-  (0, z.useEffect)(() => {
-    (u ||
+var Dp = [],
+  Op = [];
+function kp(e) {
+  let { nAppID: t, nPartnerID: n, linkname: r, closeModal: i } = e,
+    a = pp(n, t, r),
+    [o, s] = (0, V.useState)(null),
+    c = Wr(),
+    l = n > 0,
+    u = Yt(sp(n, c)),
+    d = u.data ?? Dp,
+    f = Yt(Cp()),
+    p = f.data ?? Op;
+  (0, V.useEffect)(() => {
+    (l ||
       console.warn(
-        `LinkDialog: no partner for app ${n} (got ${r}), offering only the groups the user owns or officers`,
+        `LinkDialog: no partner for app ${t} (got ${n}), offering only the groups the user owns or officers`,
       ),
-      e.logged_in ||
+      y.logged_in ||
         console.warn(
           `LinkDialog: UserConfig says signed out, so the groups the user owns or officers were not requested`,
         ));
-  }, [u, n, r]);
-  let { rgClanChoices: h, setExistingLinks: g } = (0, z.useMemo)(() => {
-      let e = new Set(f.map((e) => e.clan_accountid)),
-        t = new Set([...m, ...e]);
+  }, [l, t, n]);
+  let { rgClanChoices: m, setExistingLinks: h } = (0, V.useMemo)(() => {
+      let e = new Set(d.map((e) => e.clan_accountid)),
+        t = new Set([...p, ...e]);
       return { rgClanChoices: Array.from(t), setExistingLinks: e };
-    }, [f, m]),
-    _ = In({ rgOptions: h, selectedValue: s, onSelectionChange: c }),
-    v = _r();
-  return d.isLoading || p.isLoading
-    ? (0, B.jsx)(j, {
-        strTitle: k(`#Button_Link`),
+    }, [d, p]),
+    g = Fn({ rgOptions: m, selectedValue: o, onSelectionChange: s }),
+    _ = hr();
+  return u.isLoading || f.isLoading
+    ? (0, H.jsx)(N, {
+        strTitle: j(`#Button_Link`),
         bAlertDialog: !0,
-        closeModal: a,
-        children: (0, B.jsxs)(F, {
+        closeModal: i,
+        children: (0, H.jsxs)(I, {
           align: `center`,
           gap: `2`,
           children: [
-            (0, B.jsx)(Mn, { size: `1` }),
-            (0, B.jsx)(I, {
+            (0, H.jsx)(jn, { size: `1` }),
+            (0, H.jsx)(L, {
               size: `2`,
               contrast: `description`,
-              children: k(`#Loading`),
+              children: j(`#Loading`),
             }),
           ],
         }),
       })
-    : d.isError || p.isError
-      ? (0, B.jsx)(j, {
-          strTitle: k(`#Button_Link`),
+    : u.isError || f.isError
+      ? (0, H.jsx)(N, {
+          strTitle: j(`#Button_Link`),
           bAlertDialog: !0,
-          closeModal: a,
-          children: (0, B.jsx)(I, {
+          closeModal: i,
+          children: (0, H.jsx)(L, {
             as: `p`,
             size: `2`,
             color: `text-error`,
-            children: k(`#AppLanding_Creator_Linking_Failed`),
+            children: j(`#AppLanding_Creator_Linking_Failed`),
           }),
         })
-      : v.bLoading
-        ? (0, B.jsx)(vr, {
-            state: v,
-            strDialogTitle: k(`#Button_Link`),
-            closeModal: a,
+      : _.bLoading
+        ? (0, H.jsx)(gr, {
+            state: _,
+            strDialogTitle: j(`#Button_Link`),
+            closeModal: i,
           })
-        : (0, B.jsx)(j, {
-            onCancel: a,
+        : (0, H.jsx)(N, {
+            onCancel: i,
             bAllowFullSize: !0,
-            strTitle: k(`#AppLAnding_Creator_LinkingTitle`, i),
-            strDescription: k(`#AppLAnding_Creator_LinkingDesc`, i),
-            bOKDisabled: !s,
+            strTitle: j(`#AppLAnding_Creator_LinkingTitle`, r),
+            strDescription: j(`#AppLAnding_Creator_LinkingDesc`, r),
+            bOKDisabled: !o,
             onOK: async () => {
-              v.fnSetLoading(!0);
-              let e = { clanAccountID: s, bReuseExistingClan: g.has(s) };
-              await o
+              _.fnSetLoading(!0);
+              let e = { clanAccountID: o, bReuseExistingClan: h.has(o) };
+              await a
                 .mutateAsync(e)
                 .then((e) => {
                   e
-                    ? (v.fnSetStrSuccess(k(`#EventDisplay_Share_Success`)),
-                      v.fnSetSuccess(!0))
-                    : (v.fnSetStrError(
-                        k(`#Error_ErrorCommunicatingWithNetwork`),
+                    ? (_.fnSetStrSuccess(j(`#EventDisplay_Share_Success`)),
+                      _.fnSetSuccess(!0))
+                    : (_.fnSetStrError(
+                        j(`#Error_ErrorCommunicatingWithNetwork`),
                       ),
-                      v.fnSetError(!0));
+                      _.fnSetError(!0));
                 })
                 .catch((e) => {
-                  (v.fnSetStrError(k(`#Error_ErrorCommunicatingWithNetwork`)),
-                    v.fnSetError(!0),
+                  (_.fnSetStrError(j(`#Error_ErrorCommunicatingWithNetwork`)),
+                    _.fnSetError(!0),
                     console.error(
-                      `linking failed appid ${n} with error ${L(e).strErrorMsg} `,
+                      `linking failed appid ${t} with error ${z(e).strErrorMsg} `,
                     ));
                 });
             },
-            children: (0, B.jsxs)(F, {
+            children: (0, H.jsxs)(I, {
               direction: `column`,
               gap: `3`,
               children: [
-                (0, B.jsx)(I, {
+                (0, H.jsx)(L, {
                   as: `p`,
                   size: `2`,
-                  children: k(`#AppLanding_Creator_LinkingNote`),
+                  children: j(`#AppLanding_Creator_LinkingNote`),
                 }),
-                !u &&
-                  (0, B.jsx)(I, {
+                !l &&
+                  (0, H.jsx)(L, {
                     as: `p`,
                     size: `2`,
                     contrast: `description`,
-                    children: k(`#AppLanding_Creator_Linking_NoPartner`),
+                    children: j(`#AppLanding_Creator_Linking_NoPartner`),
                   }),
-                h.length == 0
-                  ? (0, B.jsx)(I, {
+                m.length == 0
+                  ? (0, H.jsx)(L, {
                       as: `p`,
                       size: `2`,
                       contrast: `description`,
-                      children: k(`#AppLanding_Creator_Linking_NoOptions`),
+                      children: j(`#AppLanding_Creator_Linking_NoOptions`),
                     })
-                  : (0, B.jsx)(`div`, {
-                      className: Tp,
-                      children: (0, B.jsxs)(Pn.Root, {
-                        state: _,
+                  : (0, H.jsx)(`div`, {
+                      className: wp,
+                      children: (0, H.jsxs)(Nn.Root, {
+                        state: g,
                         size: `2`,
                         popoverWidth: `target`,
                         children: [
-                          (0, B.jsx)(Pn.Trigger, {
-                            children: s
-                              ? (0, B.jsx)(jp, {
-                                  clanAccountID: s,
-                                  bExistingLink: g.has(s),
+                          (0, H.jsx)(Nn.Trigger, {
+                            children: o
+                              ? (0, H.jsx)(Ap, {
+                                  clanAccountID: o,
+                                  bExistingLink: h.has(o),
                                 })
-                              : (0, B.jsx)(Pn.Placeholder, {
-                                  children: k(`#AppLanding_Creator_Choice`),
+                              : (0, H.jsx)(Nn.Placeholder, {
+                                  children: j(`#AppLanding_Creator_Choice`),
                                 }),
                           }),
-                          (0, B.jsx)(Pn.Options, {
-                            children: h.map((e) =>
-                              (0, B.jsx)(
-                                Pn.Option,
+                          (0, H.jsx)(Nn.Options, {
+                            children: m.map((e) =>
+                              (0, H.jsx)(
+                                Nn.Option,
                                 {
                                   value: e,
-                                  children: (0, B.jsx)(jp, {
+                                  children: (0, H.jsx)(Ap, {
                                     clanAccountID: e,
-                                    bExistingLink: g.has(e),
+                                    bExistingLink: h.has(e),
                                   }),
                                 },
                                 e,
@@ -10205,19 +10205,19 @@ function Ap(t) {
             }),
           });
 }
-function jp(e) {
+function Ap(e) {
   let { clanAccountID: t, bExistingLink: n } = e,
-    [r, i] = Br(t),
+    [r, i] = Rr(t),
     a = i ? i.group_name + `(${t})` : `` + t;
-  return (0, B.jsx)(Qe, {
-    toolTipContent: n ? k(`#AppLanding_Creator_Existing`) : void 0,
-    children: (0, B.jsxs)(F, {
+  return (0, H.jsx)(Qe, {
+    toolTipContent: n ? j(`#AppLanding_Creator_Existing`) : void 0,
+    children: (0, H.jsxs)(I, {
       align: `center`,
       gap: `2`,
       wrap: `nowrap`,
       children: [
-        (0, B.jsx)(`img`, { className: Ep, src: i?.avatar_full_url }),
-        (0, B.jsxs)(I, {
+        (0, H.jsx)(`img`, { className: Tp, src: i?.avatar_full_url }),
+        (0, H.jsxs)(L, {
           size: `2`,
           truncate: !0,
           children: [a, ` `, n ? `*` : ``],
@@ -10226,7 +10226,7 @@ function jp(e) {
     }),
   });
 }
-function Mp(e) {
+function jp(e) {
   let {
       nAppID: t,
       nPrimaryPartnerID: n,
@@ -10239,47 +10239,47 @@ function Mp(e) {
       rgNameMustMatchLinks: l,
       strMatchKey: u,
     } = e,
-    [d, f] = (0, z.useState)(() => r),
-    p = zp(t, n),
-    m = up(t)?.find(
+    [d, f] = (0, V.useState)(() => r),
+    p = Rp(t, n),
+    m = lp(t)?.find(
       (e) =>
         e.linkname.trim().toLocaleLowerCase() == r.trim().toLocaleLowerCase(),
     ),
-    h = (0, z.useMemo)(
-      () => (m ? new bn(m.clan_steamid).GetAccountID() : 0),
+    h = (0, V.useMemo)(
+      () => (m ? new he(m.clan_steamid).GetAccountID() : 0),
       [m],
     ),
-    { data: g } = pp(
+    { data: g } = fp(
       h,
       !!(s || c),
       o?.find((e) => e.clan_account_id === h),
     ),
-    _ = (0, z.useMemo)(() => {
+    _ = (0, V.useMemo)(() => {
       if (!m) return null;
       if (a?.includes(h))
-        return { strIssue: k(`#AppLanding_Creator_FranchiseSameAsDevPub`) };
+        return { strIssue: j(`#AppLanding_Creator_FranchiseSameAsDevPub`) };
       if (s && g?.franchise_links_suppressed)
         return {
-          strIssue: k(`#AppLanding_Creator_FranchiseIsDevPubElsewhere`),
+          strIssue: j(`#AppLanding_Creator_FranchiseIsDevPubElsewhere`),
           rgDevPubAppIDs: g.devpub_appids,
           cDevPubApps: g.devpub_app_count,
         };
       if (c && g?.franchise_too_few_games)
-        return { strIssue: k(`#AppLanding_Creator_FranchiseTooFewGames`) };
+        return { strIssue: j(`#AppLanding_Creator_FranchiseTooFewGames`) };
       let e = l?.filter((e) => e.clanAccountID === h);
       return e?.length && !e.some((e) => e.strMatchKey === u)
-        ? { strIssue: k(`#AppLanding_Creator_DeveloperNameMismatch`) }
+        ? { strIssue: j(`#AppLanding_Creator_DeveloperNameMismatch`) }
         : null;
     }, [m, h, a, s, c, g, l, u]);
-  return (0, B.jsxs)(F, {
+  return (0, H.jsxs)(I, {
     align: `start`,
     gap: `2`,
     wrap: `nowrap`,
-    className: yp,
+    className: vp,
     children: [
-      (0, B.jsx)(Qe, {
-        toolTipContent: m && k(`#AppLanding_CreatorLocked`),
-        children: (0, B.jsx)(`input`, {
+      (0, H.jsx)(Qe, {
+        toolTipContent: m && j(`#AppLanding_CreatorLocked`),
+        children: (0, H.jsx)(`input`, {
           type: `text`,
           size: 30,
           value: d,
@@ -10288,33 +10288,33 @@ function Mp(e) {
           },
         }),
       }),
-      (0, B.jsx)(`input`, {
+      (0, H.jsx)(`input`, {
         name: i,
         type: `hidden`,
         value: d,
         onChange: () => {},
       }),
       !!(m && r?.toLocaleLowerCase() === d?.toLocaleLowerCase()) &&
-        (0, B.jsx)(Fp, { pageLink: m, strKvTargetName: i, linkIssue: _ }),
+        (0, H.jsx)(Pp, { pageLink: m, strKvTargetName: i, linkIssue: _ }),
       !m &&
         d?.trim().length > 0 &&
-        (0, B.jsx)(Dp, { nPartnerID: p, nAppID: t, linkname: d.trim() }),
+        (0, H.jsx)(Ep, { nPartnerID: p, nAppID: t, linkname: d.trim() }),
       d?.toLocaleLowerCase() !== r?.toLocaleLowerCase() &&
-        (0, B.jsx)(I, {
+        (0, H.jsx)(L, {
           size: `2`,
           contrast: `description`,
           marginTop: `2`,
-          children: k(`#AppLanding_Creator_SaveRequires`),
+          children: j(`#AppLanding_Creator_SaveRequires`),
         }),
     ],
   });
 }
-var Np = { direction: `right`, style: { minWidth: `350px` } };
-function Pp(e, t) {
-  let n = (0, z.useMemo)(() => new bn(e.clan_steamid).GetAccountID(), [e]),
-    { creatorHome: r } = mn(n),
-    [i, a] = Br(n),
-    o = (0, z.useMemo)(() => {
+var Mp = { direction: `right`, style: { minWidth: `350px` } };
+function Np(e, t) {
+  let n = (0, V.useMemo)(() => new he(e.clan_steamid).GetAccountID(), [e]),
+    { creatorHome: r } = hn(n),
+    [i, a] = Rr(n),
+    o = (0, V.useMemo)(() => {
       let e = `developer`;
       return (
         t.includes(`[publisher`)
@@ -10329,47 +10329,47 @@ function Pp(e, t) {
     strURL: r?.GetCreatorHomeURL(o.type),
   };
 }
-function Fp(e) {
+function Pp(e) {
   let { pageLink: t, strKvTargetName: n, linkIssue: r } = e,
     i = r?.strIssue,
-    { clanAccountID: a, clanInfo: o, strURL: s } = Pp(t, n);
-  return (0, B.jsxs)(F, {
+    { clanAccountID: a, clanInfo: o, strURL: s } = Np(t, n);
+  return (0, H.jsxs)(I, {
     justify: `between`,
     align: `start`,
     gap: `2`,
     wrap: `nowrap`,
     flexGrow: `1`,
     children: [
-      (0, B.jsxs)(F, {
+      (0, H.jsxs)(I, {
         direction: `column`,
         children: [
-          (0, B.jsxs)(F, {
+          (0, H.jsxs)(I, {
             align: `center`,
             gap: `2`,
             wrap: `nowrap`,
-            className: y(bp, i && `HboqRPf-5uw-`),
+            className: b(yp, i && `HboqRPf-5uw-`),
             children: [
               !!i &&
-                (0, B.jsx)(I, {
+                (0, H.jsx)(L, {
                   color: `text-error`,
                   weight: `heavy`,
                   children: `✖`,
                 }),
               He(
                 `#AppLanding_CreatorLinked`,
-                (0, B.jsx)(Rp, { clanAccountID: a, strURL: s, clanInfo: o }),
+                (0, H.jsx)(Lp, { clanAccountID: a, strURL: s, clanInfo: o }),
               ),
             ],
           }),
           !!i &&
-            (0, B.jsx)(Qe, {
+            (0, H.jsx)(Qe, {
               toolTipContent:
                 r.rgDevPubAppIDs?.length > 0 &&
-                (0, B.jsx)(Ip, {
+                (0, H.jsx)(Fp, {
                   rgAppIDs: r.rgDevPubAppIDs,
                   cTotal: r.cDevPubApps ?? 0,
                 }),
-              children: (0, B.jsx)(I, {
+              children: (0, H.jsx)(L, {
                 as: `p`,
                 size: `2`,
                 color: `text-error`,
@@ -10380,7 +10380,7 @@ function Fp(e) {
             }),
         ],
       }),
-      (0, B.jsx)(_p, {
+      (0, H.jsx)(gp, {
         pageLink: t,
         clanAccountID: a,
         clanName: o?.group_name || `` + a,
@@ -10388,18 +10388,18 @@ function Fp(e) {
     ],
   });
 }
-function Ip(e) {
+function Fp(e) {
   let { rgAppIDs: t, cTotal: n } = e;
-  return (0, B.jsxs)(F, {
+  return (0, H.jsxs)(I, {
     direction: `column`,
     children: [
-      (0, B.jsx)(`div`, {
-        children: k(`#AppLanding_Creator_FranchiseIsDevPubElsewhere_Apps`),
+      (0, H.jsx)(`div`, {
+        children: j(`#AppLanding_Creator_FranchiseIsDevPubElsewhere_Apps`),
       }),
-      t.map((e) => (0, B.jsx)(Lp, { appid: e }, e)),
+      t.map((e) => (0, H.jsx)(Ip, { appid: e }, e)),
       n > t.length &&
-        (0, B.jsx)(`div`, {
-          children: k(
+        (0, H.jsx)(`div`, {
+          children: j(
             `#AppLanding_Creator_FranchiseIsDevPubElsewhere_More`,
             n - t.length,
           ),
@@ -10407,28 +10407,28 @@ function Ip(e) {
     ],
   });
 }
-function Lp(e) {
+function Ip(e) {
   let { appid: t } = e,
-    { data: n } = vt({ appid: t });
-  return (0, B.jsx)(`div`, {
+    { data: n } = yt({ appid: t });
+  return (0, H.jsx)(`div`, {
     children: n?.visible && n.name ? `${n.name} (${t})` : t,
   });
 }
-function Rp(e) {
+function Lp(e) {
   let { clanAccountID: t, clanInfo: n, strURL: r } = e,
     i = n?.group_name || `` + t;
-  return (0, B.jsxs)(B.Fragment, {
+  return (0, H.jsxs)(H.Fragment, {
     children: [
-      (0, B.jsx)(Bn, { href: r, target: `_blank`, children: i }),
-      (0, B.jsx)(It, {
-        className: xp,
-        hoverProps: Np,
-        hoverContent: (0, B.jsx)(an, { clanInfo: n }),
-        children: (0, B.jsx)(Bn, {
+      (0, H.jsx)(zn, { href: r, target: `_blank`, children: i }),
+      (0, H.jsx)(Lt, {
+        className: bp,
+        hoverProps: Mp,
+        hoverContent: (0, H.jsx)(on, { clanInfo: n }),
+        children: (0, H.jsx)(zn, {
           href: r,
           target: `_blank`,
-          children: (0, B.jsx)(`img`, {
-            className: Sp,
+          children: (0, H.jsx)(`img`, {
+            className: xp,
             src: n?.avatar_full_url,
           }),
         }),
@@ -10436,11 +10436,11 @@ function Rp(e) {
     ],
   });
 }
-function zp(e, t) {
-  let [n, r] = (0, z.useState)(() => (t > 0 ? t : null)),
-    i = tn(n > 0 ? null : e);
+function Rp(e, t) {
+  let [n, r] = (0, V.useState)(() => (t > 0 ? t : null)),
+    i = nn(n > 0 ? null : e);
   return (
-    (0, z.useEffect)(() => {
+    (0, V.useEffect)(() => {
       !n &&
         i &&
         (i.length > 0
@@ -10452,50 +10452,50 @@ function zp(e, t) {
     n
   );
 }
-function Bp(e) {
-  let [t, n, i] = T(),
-    { rgScreenshots: a, refetch: o, isFetching: s } = Vp(t),
-    { mutateAsync: c, isPending: l } = Hp(),
-    u = z.useMemo(
-      () => a?.map((e, t) => ({ key: t, mapAltText: e.alt_text })) ?? [],
-      [a],
+function zp(e) {
+  let [t, n, r] = D(),
+    { rgScreenshots: i, refetch: a, isFetching: o } = Bp(t),
+    { mutateAsync: s, isPending: c } = Vp(),
+    l = V.useMemo(
+      () => i?.map((e, t) => ({ key: t, mapAltText: e.alt_text })) ?? [],
+      [i],
     ),
-    d = async (e, t) => (await c({ nIndex: e, mapAltText: t })) !== !1,
-    f = (e, t) => {
-      let n = r(t),
-        i = r(t == 29 ? 6 : 0);
-      return n in a[e].urls
-        ? a[e].urls[n]
-        : i in a[e].urls
-          ? a[e].urls[i]
+    u = async (e, t) => (await s({ nIndex: e, mapAltText: t })) !== !1,
+    d = (e, t) => {
+      let n = x(t),
+        r = x(t == 29 ? 6 : 0);
+      return n in i[e].urls
+        ? i[e].urls[n]
+        : r in i[e].urls
+          ? i[e].urls[r]
           : null;
     };
-  return (0, B.jsxs)(`div`, {
+  return (0, H.jsxs)(`div`, {
     children: [
       t &&
-        (0, B.jsx)(ii, {
-          entries: u,
-          isLoading: s || l,
-          hideModal: i,
-          fnRefetch: o,
-          mutateAltTextAsync: d,
-          isMutatePending: l,
-          fnGetImage: (e, t) => (0, B.jsx)(`img`, { src: f(e, t) }),
+        (0, H.jsx)(ni, {
+          entries: l,
+          isLoading: o || c,
+          hideModal: r,
+          fnRefetch: a,
+          mutateAltTextAsync: u,
+          isMutatePending: c,
+          fnGetImage: (e, t) => (0, H.jsx)(`img`, { src: d(e, t) }),
         }),
-      (0, B.jsx)(Nn, {
+      (0, H.jsx)(Mn, {
         onClick: n,
-        children: k(`#StoreAdmin_EditAltText_Button`),
+        children: j(`#StoreAdmin_EditAltText_Button`),
       }),
     ],
   });
 }
-function Vp(e) {
-  let t = ei(`screenshots`),
+function Bp(e) {
+  let t = Qr(`screenshots`),
     {
       data: n,
       refetch: r,
       isFetching: i,
-    } = Jt({
+    } = Yt({
       queryKey: [`StoreAppScreenshots`, t],
       queryFn: async () => {
         let e = await fetch(t);
@@ -10511,13 +10511,13 @@ function Vp(e) {
     });
   return { rgScreenshots: n, refetch: r, isFetching: i };
 }
-function Hp() {
-  let e = ei(`quickupdateajax`);
-  return Xt({
+function Vp() {
+  let e = Qr(`quickupdateajax`);
+  return Zt({
     mutationFn: async ({ nIndex: t, mapAltText: n }) => {
       if (t == null || !n) return !1;
       let r = new FormData();
-      r.append(`sessionid`, s());
+      r.append(`sessionid`, d());
       for (let [e, i] of Object.entries(n))
         r.append(`app[assets][screenshots][${t}][alt_text][${e}]`, i);
       let i = await fetch(e, { method: `post`, body: r }),
@@ -10527,7 +10527,7 @@ function Hp() {
     },
     onError: (e) => {
       console.error(
-        k(
+        j(
           `#StoreAdmin_UploadError_Generic`,
           typeof e == `string` ? e : e.message,
         ),
@@ -10535,12 +10535,12 @@ function Hp() {
     },
   });
 }
-var Up = `_6axFEDDKFoQ-`,
-  Wp = `yP5iBIK4jNg-`;
-function Gp(e) {
+var Hp = `_6axFEDDKFoQ-`,
+  Up = `yP5iBIK4jNg-`;
+function Wp(e) {
   let { nAppID: t, rgAllCreatorHomeNames: n, nPrimaryPartnerID: r } = e,
-    i = up(t),
-    a = (0, z.useMemo)(
+    i = lp(t),
+    a = (0, V.useMemo)(
       () =>
         i
           ? i
@@ -10562,83 +10562,83 @@ function Gp(e) {
     );
   return a.length == 0
     ? null
-    : (0, B.jsxs)(`div`, {
+    : (0, H.jsxs)(`div`, {
         children: [
-          (0, B.jsx)(`h3`, { children: k(`#AppLinding_Creator_Broken`) }),
-          (0, B.jsx)(`p`, { children: k(`#AppLinding_Creator_Broken_desc`) }),
-          a.map((e) => (0, B.jsx)(Kp, { pageLink: e }, `dp_` + e.linkname)),
+          (0, H.jsx)(`h3`, { children: j(`#AppLinding_Creator_Broken`) }),
+          (0, H.jsx)(`p`, { children: j(`#AppLinding_Creator_Broken_desc`) }),
+          a.map((e) => (0, H.jsx)(Gp, { pageLink: e }, `dp_` + e.linkname)),
         ],
       });
 }
-function Kp(e) {
+function Gp(e) {
   let { pageLink: t } = e,
-    { clanAccountID: n, clanInfo: r, strURL: i } = Pp(t, `developer`);
-  return (0, B.jsxs)(`div`, {
-    className: Up,
+    { clanAccountID: n, clanInfo: r, strURL: i } = Np(t, `developer`);
+  return (0, H.jsxs)(`div`, {
+    className: Hp,
     children: [
-      (0, B.jsx)(_p, {
+      (0, H.jsx)(gp, {
         pageLink: t,
         clanAccountID: n,
         clanName: r?.group_name || `` + n,
       }),
-      (0, B.jsx)(`div`, {
-        className: Wp,
+      (0, H.jsx)(`div`, {
+        className: Up,
         children: He(
           `#AppLanding_Creator_Broken_Link`,
-          (0, B.jsx)(B.Fragment, { children: t.linkname }),
-          (0, B.jsx)(Rp, { clanAccountID: n, strURL: i, clanInfo: r }),
+          (0, H.jsx)(H.Fragment, { children: t.linkname }),
+          (0, H.jsx)(Lp, { clanAccountID: n, strURL: i, clanInfo: r }),
         ),
       }),
     ],
   });
 }
-var qp = class extends Error {
+var Kp = class extends Error {
   eResult;
   constructor(e, t) {
     (super(t), (this.eResult = e));
   }
 };
-async function Jp(e) {
-  let t = `${_.PARTNER_BASE_URL}apps/creatorhomelinkhistory?appid=${e}`,
+async function qp(e) {
+  let t = `${T.PARTNER_BASE_URL}apps/creatorhomelinkhistory?appid=${e}`,
     n = await fetch(t, { credentials: `include` });
   if (!n.ok) throw Error(`${t} answered ${n.status}`);
   let r = await n.json();
-  if (r.success != 1) throw new qp(r.success, r.msg || `EResult ${r.success}`);
+  if (r.success != 1) throw new Kp(r.success, r.msg || `EResult ${r.success}`);
   return r.entries ?? [];
 }
-var Yp = `useCreatorHomeLinkHistory`;
-function Xp(e, t) {
-  return Jt({
-    queryKey: [Yp, e],
-    queryFn: () => Jp(e),
+var Jp = `useCreatorHomeLinkHistory`;
+function Yp(e, t) {
+  return Yt({
+    queryKey: [Jp, e],
+    queryFn: () => qp(e),
     enabled: t && e > 0,
     staleTime: 1 / 0,
   });
 }
-var Zp = `_9JcrL-59Dfc-`,
-  Qp = `pnx8m255ZRs-`,
-  $p = `I6JxXG2HY4c-`,
-  em = `PNrx-uoC9y8-`,
-  tm = `toVgzPkEL88-`;
-function nm(e) {
+var Xp = `_9JcrL-59Dfc-`,
+  Zp = `pnx8m255ZRs-`,
+  Qp = `I6JxXG2HY4c-`,
+  $p = `PNrx-uoC9y8-`,
+  em = `toVgzPkEL88-`;
+function tm(e) {
   let { nAppID: t } = e,
-    [n, r] = (0, z.useState)(!1);
-  return (0, B.jsxs)(P, {
+    [n, r] = (0, V.useState)(!1);
+  return (0, H.jsxs)(F, {
     marginTop: `5`,
     children: [
-      (0, B.jsxs)(F, {
+      (0, H.jsxs)(I, {
         align: `center`,
         gap: `4`,
         children: [
-          (0, B.jsx)(Rn, {
+          (0, H.jsx)(Ln, {
             level: `3`,
-            children: k(`#AppLanding_Creator_History`),
+            children: j(`#AppLanding_Creator_History`),
           }),
-          (0, B.jsx)(Nn, {
+          (0, H.jsx)(Mn, {
             size: `1`,
             variant: `outline`,
             onClick: () => r(!n),
-            children: k(
+            children: j(
               n
                 ? `#AppLanding_Creator_History_Hide`
                 : `#AppLanding_Creator_History_Show`,
@@ -10646,38 +10646,38 @@ function nm(e) {
           }),
         ],
       }),
-      n && (0, B.jsx)(rm, { nAppID: t }),
+      n && (0, H.jsx)(nm, { nAppID: t }),
     ],
   });
 }
-function rm(e) {
+function nm(e) {
   let { nAppID: t } = e,
-    n = Xp(t, !0),
-    [r, i] = (0, z.useState)(!1),
-    a = (0, z.useMemo)(() => [...(n.data ?? [])].reverse(), [n.data]),
-    o = (0, z.useMemo)(() => (r ? a.filter((e) => !!e.is_active) : a), [a, r]);
+    n = Yp(t, !0),
+    [r, i] = (0, V.useState)(!1),
+    a = (0, V.useMemo)(() => [...(n.data ?? [])].reverse(), [n.data]),
+    o = (0, V.useMemo)(() => (r ? a.filter((e) => !!e.is_active) : a), [a, r]);
   if (n.isLoading)
-    return (0, B.jsxs)(F, {
+    return (0, H.jsxs)(I, {
       align: `center`,
       gap: `2`,
       marginTop: `3`,
       children: [
-        (0, B.jsx)(Mn, { size: `1` }),
-        (0, B.jsx)(I, {
+        (0, H.jsx)(jn, { size: `1` }),
+        (0, H.jsx)(L, {
           size: `2`,
           contrast: `description`,
-          children: k(`#AppLanding_Creator_History_Loading`),
+          children: j(`#AppLanding_Creator_History_Loading`),
         }),
       ],
     });
   if (n.isError) {
-    let e = n.error instanceof qp && n.error.eResult == 15;
-    return (0, B.jsx)(I, {
+    let e = n.error instanceof Kp && n.error.eResult == 15;
+    return (0, H.jsx)(L, {
       as: `p`,
       size: `2`,
       color: `text-error`,
       marginTop: `3`,
-      children: k(
+      children: j(
         e
           ? `#AppLanding_Creator_History_Denied`
           : `#AppLanding_Creator_History_Failed`,
@@ -10685,57 +10685,57 @@ function rm(e) {
     });
   }
   return a.length == 0
-    ? (0, B.jsx)(I, {
+    ? (0, H.jsx)(L, {
         as: `p`,
         size: `2`,
         contrast: `description`,
         marginTop: `3`,
-        children: k(`#AppLanding_Creator_History_Empty`),
+        children: j(`#AppLanding_Creator_History_Empty`),
       })
-    : (0, B.jsxs)(F, {
+    : (0, H.jsxs)(I, {
         direction: `column`,
         gap: `3`,
         marginTop: `3`,
         children: [
-          (0, B.jsxs)(F, {
+          (0, H.jsxs)(I, {
             align: `center`,
             gap: `2`,
             children: [
-              (0, B.jsx)(Ei, { size: `1`, value: r, onChange: i }),
-              (0, B.jsx)(I, {
+              (0, H.jsx)(wi, { size: `1`, value: r, onChange: i }),
+              (0, H.jsx)(L, {
                 size: `2`,
-                children: k(`#AppLanding_Creator_History_HideRemoved`),
+                children: j(`#AppLanding_Creator_History_HideRemoved`),
               }),
             ],
           }),
           o.length == 0
-            ? (0, B.jsx)(I, {
+            ? (0, H.jsx)(L, {
                 as: `p`,
                 size: `2`,
                 contrast: `description`,
-                children: k(`#AppLanding_Creator_History_NoneActive`),
+                children: j(`#AppLanding_Creator_History_NoneActive`),
               })
-            : (0, B.jsxs)(Vn, {
+            : (0, H.jsxs)(Bn, {
                 columns: `minmax(140px, 1fr) 2fr 2fr 2fr`,
                 gapX: `4`,
                 alignItems: `center`,
-                className: Zp,
+                className: Xp,
                 children: [
-                  (0, B.jsx)(im, {
+                  (0, H.jsx)(rm, {
                     strToken: `#AppLanding_Creator_History_Name`,
                   }),
-                  (0, B.jsx)(im, {
+                  (0, H.jsx)(rm, {
                     strToken: `#AppLanding_Creator_History_CreatorHome`,
                   }),
-                  (0, B.jsx)(im, {
+                  (0, H.jsx)(rm, {
                     strToken: `#AppLanding_Creator_History_Linked`,
                   }),
-                  (0, B.jsx)(im, {
+                  (0, H.jsx)(rm, {
                     strToken: `#AppLanding_Creator_History_Status`,
                   }),
                   o.map((e, t) =>
-                    (0, B.jsx)(
-                      am,
+                    (0, H.jsx)(
+                      im,
                       { entry: e },
                       `${e.link?.clan_steamid}_${e.link?.linkname}_${e.time_created}_${t}`,
                     ),
@@ -10745,26 +10745,26 @@ function rm(e) {
         ],
       });
 }
-function im(e) {
-  return (0, B.jsx)(P, {
+function rm(e) {
+  return (0, H.jsx)(F, {
     paddingY: `1`,
-    className: Qp,
-    children: (0, B.jsx)(I, {
+    className: Zp,
+    children: (0, H.jsx)(L, {
       size: `1`,
       contrast: `description`,
       whiteSpace: `nowrap`,
-      children: k(e.strToken),
+      children: j(e.strToken),
     }),
   });
 }
-function am(e) {
+function im(e) {
   let { entry: t } = e,
     n = t.link ?? {},
     {
       clanAccountID: r,
       clanInfo: i,
       strURL: a,
-    } = Pp(
+    } = Np(
       n,
       n.relation == 1
         ? `game[publishers]`
@@ -10774,93 +10774,93 @@ function am(e) {
     ),
     o = !!t.is_active,
     s = o ? void 0 : `description`;
-  return (0, B.jsxs)(B.Fragment, {
+  return (0, H.jsxs)(H.Fragment, {
     children: [
-      (0, B.jsx)(P, {
+      (0, H.jsx)(F, {
         paddingY: `2`,
-        className: $p,
-        children: (0, B.jsx)(I, {
+        className: Qp,
+        children: (0, H.jsx)(L, {
           size: `2`,
           contrast: s,
           whiteSpace: `nowrap`,
-          className: y(!o && `_5N9OOVjz5G8-`),
+          className: b(!o && `_5N9OOVjz5G8-`),
           children: n.linkname,
         }),
       }),
-      (0, B.jsx)(P, {
+      (0, H.jsx)(F, {
         paddingY: `2`,
-        className: $p,
-        children: (0, B.jsx)(F, {
+        className: Qp,
+        children: (0, H.jsx)(I, {
           align: `center`,
           gap: `2`,
           wrap: `nowrap`,
-          className: em,
-          children: (0, B.jsx)(Rp, {
+          className: $p,
+          children: (0, H.jsx)(Lp, {
             clanAccountID: r,
             strURL: a,
             clanInfo: i,
           }),
         }),
       }),
-      (0, B.jsx)(P, {
+      (0, H.jsx)(F, {
         paddingY: `2`,
-        className: $p,
-        children: (0, B.jsx)(I, {
+        className: Qp,
+        children: (0, H.jsx)(L, {
           size: `2`,
           contrast: s,
           children: He(
             `#AppLanding_Creator_History_ByOn`,
-            (0, B.jsx)(om, { accountID: t.created_by_accountid }),
-            (0, B.jsx)(B.Fragment, { children: sm(t.time_created) }),
+            (0, H.jsx)(am, { accountID: t.created_by_accountid }),
+            (0, H.jsx)(H.Fragment, { children: om(t.time_created) }),
           ),
         }),
       }),
-      (0, B.jsx)(P, {
+      (0, H.jsx)(F, {
         paddingY: `2`,
-        className: $p,
-        children: (0, B.jsx)(I, {
+        className: Qp,
+        children: (0, H.jsx)(L, {
           size: `2`,
           contrast: s,
           children: o
-            ? k(`#AppLanding_Creator_History_Active`)
+            ? j(`#AppLanding_Creator_History_Active`)
             : He(
                 `#AppLanding_Creator_History_RemovedByOn`,
-                (0, B.jsx)(om, { accountID: t.updated_by_accountid }),
-                (0, B.jsx)(B.Fragment, { children: sm(t.time_modified) }),
+                (0, H.jsx)(am, { accountID: t.updated_by_accountid }),
+                (0, H.jsx)(H.Fragment, { children: om(t.time_modified) }),
               ),
         }),
       }),
     ],
   });
 }
-function om(e) {
+function am(e) {
   let { accountID: t } = e;
   return (t ?? 0) > 0
-    ? (0, B.jsx)(F, {
+    ? (0, H.jsx)(I, {
         inline: !0,
         align: `center`,
-        className: tm,
-        children: (0, B.jsx)(Yr, { accountID: t }),
+        className: em,
+        children: (0, H.jsx)(qr, { accountID: t }),
       })
-    : (0, B.jsx)(B.Fragment, {
-        children: k(`#AppLanding_Creator_History_UnknownAccount`),
+    : (0, H.jsx)(H.Fragment, {
+        children: j(`#AppLanding_Creator_History_UnknownAccount`),
       });
 }
-function sm(e) {
-  return (e ?? 0) > 0 ? E(e) : ``;
+function om(e) {
+  return (e ?? 0) > 0 ? O(e) : ``;
 }
-var cm = `ut9Zlzvv8tU-`,
-  lm = `_918ET1T3Q44-`,
-  um = `QNmSW6M-UmM-`,
-  dm = `kAJxJuJ2QLc-`,
-  fm = `LtwI-MuOmiI-`,
-  pm = `x8oQENqyJ1s-`,
-  mm = `d7THf9xgFO0-`,
-  hm = `iontxnFO5hk-`,
-  gm = `d7UCTQDYGFg-`,
-  _m = `_2Pn7yJB3D4M-`,
-  vm = `_0JhQq90Mrho-`,
-  ym = {
+var sm = `ut9Zlzvv8tU-`,
+  cm = `_918ET1T3Q44-`,
+  lm = `QNmSW6M-UmM-`,
+  um = `kAJxJuJ2QLc-`,
+  dm = `LtwI-MuOmiI-`,
+  fm = `x8oQENqyJ1s-`,
+  pm = `d7THf9xgFO0-`,
+  mm = `iontxnFO5hk-`,
+  hm = `d7UCTQDYGFg-`,
+  gm = `_2Pn7yJB3D4M-`,
+  _m = `_0JhQq90Mrho-`,
+  vm = {
     bAccessibilityDifficultyLevels: `#Accessibility_Feature_AdjustableDifficulty`,
     bAccessibilitySaveAnytime: `#Accessibility_Feature_SaveAnytime`,
     bAccessibilityNarratedMenus: `#Accessibility_Feature_NarratedMenus`,
@@ -10882,7 +10882,7 @@ var cm = `ut9Zlzvv8tU-`,
     bAccessibilityPlayableWithoutVision: `#Accessibility_Feature_PlayableWithoutVision`,
     bAccessibilityContrastControls: `#Accessibility_Feature_ContrastControls`,
   },
-  bm = {
+  ym = {
     bAccessibilityDifficultyLevels: `adjustable_difficulty`,
     bAccessibilitySaveAnytime: `save_anytime`,
     bAccessibilityNarratedMenus: `narrated_game_menus`,
@@ -10904,7 +10904,7 @@ var cm = `ut9Zlzvv8tU-`,
     bAccessibilityPlayableWithoutVision: `playable_without_vision`,
     bAccessibilityContrastControls: `contrast_controls`,
   },
-  xm = {
+  bm = {
     bAccessibilityDifficultyLevels: `gameplay`,
     bAccessibilitySaveAnytime: `gameplay`,
     bAccessibilityNarratedMenus: `audio`,
@@ -10926,50 +10926,50 @@ var cm = `ut9Zlzvv8tU-`,
     bAccessibilityChatSpeechtoText: `input`,
     bAccessibilityPlayableAtYourOwnPace: `input`,
   },
-  Sm = {
+  xm = {
     gameplay: `#Accessibility_Group_Gameplay`,
     visual: `#Accessibility_Group_Visual`,
     audio: `#Accessibility_Group_Audio`,
     input: `#Accessibility_Group_Input`,
   };
-function Cm(e) {
-  let [t, n] = (0, z.useState)(e.initialOpen ?? !1),
-    r = z.useId(),
+function Sm(e) {
+  let [t, n] = (0, V.useState)(e.initialOpen ?? !1),
+    r = V.useId(),
     i = Object.entries(e.features)
       .filter(([e, t]) => t)
       .map(([e]) => e);
   if (i.length === 0) return null;
   let a = {};
   i.forEach((e) => {
-    let t = xm[e];
+    let t = bm[e];
     ((a[t] ??= []), a[t].push(e));
   });
   let o = Object.keys(a).length > 1;
-  return (0, B.jsxs)(`details`, {
-    className: cm,
+  return (0, H.jsxs)(`details`, {
+    className: sm,
     open: t,
     onToggle: (e) => n(e.currentTarget.open),
     children: [
-      (0, B.jsxs)(ge, {
-        className: lm,
+      (0, H.jsxs)(de, {
+        className: cm,
         children: [
-          (0, B.jsx)(`div`, {
-            className: _m,
-            children: (0, B.jsx)(wm, { className: dm, "aria-label": `` }),
+          (0, H.jsx)(`div`, {
+            className: gm,
+            children: (0, H.jsx)(Cm, { className: um, "aria-label": `` }),
           }),
-          (0, B.jsxs)(`span`, {
-            className: fm,
+          (0, H.jsxs)(`span`, {
+            className: dm,
             id: r,
             children: [
-              (0, B.jsx)(`span`, {
-                className: gm,
+              (0, H.jsx)(`span`, {
+                className: hm,
                 children: t
-                  ? k(`#AccessibilityFeatures`)
-                  : k(`#AccessibilityFeaturesWithCount`, i.length),
+                  ? j(`#AccessibilityFeatures`)
+                  : j(`#AccessibilityFeaturesWithCount`, i.length),
               }),
-              (0, B.jsx)(`a`, {
-                className: vm,
-                href: `${_.HELP_BASE_URL}faqs/view/02F5-ACB2-6038-0F36`,
+              (0, H.jsx)(`a`, {
+                className: _m,
+                href: `${T.HELP_BASE_URL}faqs/view/02F5-ACB2-6038-0F36`,
                 target: `_blank`,
                 children: `?`,
               }),
@@ -10977,40 +10977,40 @@ function Cm(e) {
           }),
         ],
       }),
-      (0, B.jsxs)(`ul`, {
-        className: um,
+      (0, H.jsxs)(`ul`, {
+        className: lm,
         "aria-labelledby": r,
         children: [
           o &&
-            (0, B.jsxs)(B.Fragment, {
+            (0, H.jsxs)(H.Fragment, {
               children: [
                 a.gameplay &&
-                  (0, B.jsx)(`li`, {
-                    children: (0, B.jsx)(Tm, {
+                  (0, H.jsx)(`li`, {
+                    children: (0, H.jsx)(wm, {
                       group: `gameplay`,
                       features: a.gameplay,
                       open: t,
                     }),
                   }),
                 a.visual &&
-                  (0, B.jsx)(`li`, {
-                    children: (0, B.jsx)(Tm, {
+                  (0, H.jsx)(`li`, {
+                    children: (0, H.jsx)(wm, {
                       group: `visual`,
                       features: a.visual,
                       open: t,
                     }),
                   }),
                 a.audio &&
-                  (0, B.jsx)(`li`, {
-                    children: (0, B.jsx)(Tm, {
+                  (0, H.jsx)(`li`, {
+                    children: (0, H.jsx)(wm, {
                       group: `audio`,
                       features: a.audio,
                       open: t,
                     }),
                   }),
                 a.input &&
-                  (0, B.jsx)(`li`, {
-                    children: (0, B.jsx)(Tm, {
+                  (0, H.jsx)(`li`, {
+                    children: (0, H.jsx)(wm, {
                       group: `input`,
                       features: a.input,
                       open: t,
@@ -11020,9 +11020,9 @@ function Cm(e) {
             }),
           !o &&
             i.map((e) =>
-              (0, B.jsx)(
+              (0, H.jsx)(
                 `li`,
-                { children: (0, B.jsx)(Em, { feature: e, open: t }) },
+                { children: (0, H.jsx)(Tm, { feature: e, open: t }) },
                 e,
               ),
             ),
@@ -11031,24 +11031,24 @@ function Cm(e) {
     ],
   });
 }
-function wm(e) {
-  return (0, B.jsxs)(`svg`, {
+function Cm(e) {
+  return (0, H.jsxs)(`svg`, {
     xmlns: `http://www.w3.org/2000/svg`,
     version: `1.1`,
     viewBox: `0 0 1200 1200`,
     ...e,
     children: [
-      (0, B.jsx)(`path`, {
+      (0, H.jsx)(`path`, {
         fill: `currentColor`,
         d: `m600 60c-298.03 0-540 241.97-540 540s241.97 540 540 540 540-241.97 540-540-241.97-540-540-540zm0 95.555c245.3 0 444.46 199.14 444.46 444.45s-199.15 444.45-444.46 444.45c-245.29 0-444.45-199.14-444.45-444.45s199.15-444.45 444.45-444.45z`,
         fillRule: `evenodd`,
       }),
-      (0, B.jsx)(`path`, {
+      (0, H.jsx)(`path`, {
         fill: `currentColor`,
         d: `m521.1 573.13c-9.3242 107.1-33.887 210.97-72.18 311.96-9.3477 24.66 3.0859 52.262 27.73 61.609 24.66 9.3477 52.262-3.0703 61.609-27.73 27.109-71.496 47.832-144.32 61.738-218.58 13.906 74.258 34.633 147.09 61.738 218.58 9.3477 24.66 36.949 37.078 61.609 27.73 24.66-9.3477 37.078-36.949 27.73-61.609-38.27-100.93-62.82-204.76-72.156-311.76 57.227-2.8086 114.48-8.8086 171.73-18.109 26.027-4.2344 43.727-28.801 39.492-54.828-4.2227-26.016-28.789-43.715-54.816-39.492-156.98 25.512-313.96 24.504-470.94-0.046875-26.051-4.0664-50.508 13.777-54.59 39.828-4.0664 26.051 13.777 50.508 39.828 54.574 57.145 8.9414 114.3 14.941 171.47 17.867z`,
         fillRule: `evenodd`,
       }),
-      (0, B.jsx)(`path`, {
+      (0, H.jsx)(`path`, {
         fill: `currentColor`,
         d: `m686.23 353.69c0 47.625-38.605 86.234-86.23 86.234s-86.23-38.609-86.23-86.234 38.605-86.23 86.23-86.23 86.23 38.605 86.23 86.23`,
         fillRule: `evenodd`,
@@ -11056,18 +11056,18 @@ function wm(e) {
     ],
   });
 }
-function Tm(e) {
-  let t = z.useId();
-  return (0, B.jsxs)(B.Fragment, {
+function wm(e) {
+  let t = V.useId();
+  return (0, H.jsxs)(H.Fragment, {
     children: [
-      (0, B.jsx)(`span`, { className: pm, id: t, children: k(Sm[e.group]) }),
-      (0, B.jsx)(`ul`, {
-        className: mm,
+      (0, H.jsx)(`span`, { className: fm, id: t, children: j(xm[e.group]) }),
+      (0, H.jsx)(`ul`, {
+        className: pm,
         "aria-labelledby": t,
         children: e.features.map((t) =>
-          (0, B.jsx)(
+          (0, H.jsx)(
             `li`,
-            { children: (0, B.jsx)(Em, { feature: t, open: e.open }) },
+            { children: (0, H.jsx)(Tm, { feature: t, open: e.open }) },
             t,
           ),
         ),
@@ -11075,76 +11075,76 @@ function Tm(e) {
     ],
   });
 }
-function Em(e) {
-  return (0, B.jsx)(de, {
-    href: `${_.STORE_BASE_URL}category/${bm[e.feature]}`,
-    className: hm,
+function Tm(e) {
+  return (0, H.jsx)(me, {
+    href: `${T.STORE_BASE_URL}category/${ym[e.feature]}`,
+    className: mm,
     focusable: e.open,
-    children: (0, B.jsx)(`span`, {
-      className: fm,
-      children: (0, B.jsx)(`span`, {
-        className: gm,
-        children: k(ym[e.feature]),
+    children: (0, H.jsx)(`span`, {
+      className: dm,
+      children: (0, H.jsx)(`span`, {
+        className: hm,
+        children: j(vm[e.feature]),
       }),
     }),
   });
 }
-var Dm = `_-3Y-jjXizWk-`,
-  Om = `_2A6QTL8eyDA-`,
-  km = `M-sj-csriYQ-`,
-  J = `xjBsqiHr-3Q-`,
-  Am = `PdV-oy1zj6Q-`,
-  jm = `_3tE1Gj-pDe0-`,
-  Mm = `gd--YuP96Wo-`,
-  Nm = `N5ekii0FuqM-`,
-  Pm = `gXxQHoZ-fqY-`,
-  Fm = `VnxbllcHQJM-`,
-  Y = `DQnPNUgHr7s-`,
+var Em = `_-3Y-jjXizWk-`,
+  Dm = `_2A6QTL8eyDA-`,
+  Om = `M-sj-csriYQ-`,
+  Y = `xjBsqiHr-3Q-`,
+  km = `PdV-oy1zj6Q-`,
+  Am = `_3tE1Gj-pDe0-`,
+  jm = `gd--YuP96Wo-`,
+  Mm = `N5ekii0FuqM-`,
+  Nm = `gXxQHoZ-fqY-`,
+  Pm = `VnxbllcHQJM-`,
+  Fm = `DQnPNUgHr7s-`,
   X = `n-2BabGuBWE-`;
 function Im() {
-  return (0, B.jsxs)(`div`, {
-    className: J,
+  return (0, H.jsxs)(`div`, {
+    className: Y,
     children: [
-      (0, B.jsx)(Z, {
-        subtitle: k(`#App_Landing_AccessibilityFeatures_Wizard_Gameplay`),
+      (0, H.jsx)(Z, {
+        subtitle: j(`#App_Landing_AccessibilityFeatures_Wizard_Gameplay`),
       }),
-      (0, B.jsxs)(`div`, {
+      (0, H.jsxs)(`div`, {
         className: X,
         children: [
-          (0, B.jsx)(`p`, {
-            children: k(`#App_Landing_AccessibilityFeatures_WizardPrompt_Desc`),
+          (0, H.jsx)(`p`, {
+            children: j(`#App_Landing_AccessibilityFeatures_WizardPrompt_Desc`),
           }),
-          (0, B.jsx)(`p`, {
-            children: A(
+          (0, H.jsx)(`p`, {
+            children: M(
               `#App_Landing_AccessibilityFeatures_Wizard_Gameplay_Instructions`,
-              (0, B.jsx)(`a`, {
-                href: `${_.PARTNER_BASE_URL}doc/accessibility_features#gameplay`,
+              (0, H.jsx)(`a`, {
+                href: `${T.PARTNER_BASE_URL}doc/accessibility_features#gameplay`,
                 target: `_blank`,
               }),
             ),
           }),
         ],
       }),
-      (0, B.jsx)(`div`, {
-        className: Y,
-        children: k(
+      (0, H.jsx)(`div`, {
+        className: Fm,
+        children: j(
           `#App_Landing_AccessibilityFeatures_Wizard_Gameplay_Question`,
         ),
       }),
-      (0, B.jsx)(Q, {
-        name: k(
+      (0, H.jsx)(Q, {
+        name: j(
           `#App_Landing_AccessibilityFeatures_Wizard_Feature_AdjustableDifficulty`,
         ),
-        description: k(
+        description: j(
           `#App_Landing_AccessibilityFeatures_Wizard_Feature_AdjustableDifficulty_Desc`,
         ),
         id: `bAccessibilityDifficultyLevels`,
       }),
-      (0, B.jsx)(Q, {
-        name: k(
+      (0, H.jsx)(Q, {
+        name: j(
           `#App_Landing_AccessibilityFeatures_Wizard_Feature_SaveAnytime`,
         ),
-        description: k(
+        description: j(
           `#App_Landing_AccessibilityFeatures_Wizard_Feature_SaveAnytime_Desc`,
         ),
         id: `bAccessibilitySaveAnytime`,
@@ -11154,50 +11154,50 @@ function Im() {
 }
 function Lm() {
   let { currentValues: e, fnSetValue: t } = Ym(),
-    n = z.useId();
-  return (0, B.jsxs)(`div`, {
-    className: J,
+    n = V.useId();
+  return (0, H.jsxs)(`div`, {
+    className: Y,
     children: [
-      (0, B.jsx)(Z, {
-        subtitle: k(
+      (0, H.jsx)(Z, {
+        subtitle: j(
           `#App_Landing_AccessibilityFeatures_Wizard_Feature_NarratedMenus`,
         ),
       }),
-      (0, B.jsx)(`div`, {
+      (0, H.jsx)(`div`, {
         className: X,
-        children: (0, B.jsx)(`p`, {
-          children: A(
+        children: (0, H.jsx)(`p`, {
+          children: M(
             `#App_Landing_AccessibilityFeatures_Wizard_NarratedMenus_Instructions`,
-            (0, B.jsx)(`a`, {
+            (0, H.jsx)(`a`, {
               href: `https://learn.microsoft.com/windows/win32/winauto/entry-uiauto-win32`,
               target: `_blank`,
             }),
-            (0, B.jsx)(`a`, {
-              href: `${_.PARTNER_BASE_URL}doc/accessibility_features#narrated_menus`,
+            (0, H.jsx)(`a`, {
+              href: `${T.PARTNER_BASE_URL}doc/accessibility_features#narrated_menus`,
               target: `_blank`,
             }),
           ),
         }),
       }),
-      (0, B.jsx)(`div`, {
+      (0, H.jsx)(`div`, {
         id: n,
-        className: Y,
-        children: k(
+        className: Fm,
+        children: j(
           `#App_Landing_AccessibilityFeatures_Wizard_NarratedMenus_Question`,
         ),
       }),
-      (0, B.jsx)($m, {
+      (0, H.jsx)($m, {
         labelId: n,
         options: [
           {
             id: `yes`,
-            name: k(
+            name: j(
               `#App_Landing_AccessibilityFeatures_Wizard_NarratedMenus_Yes`,
             ),
           },
           {
             id: `no`,
-            name: k(
+            name: j(
               `#App_Landing_AccessibilityFeatures_Wizard_NarratedMenus_No`,
             ),
           },
@@ -11216,42 +11216,42 @@ function Lm() {
 }
 function Rm() {
   let { currentValues: e, fnSetValue: t } = Ym(),
-    n = z.useId();
-  return (0, B.jsxs)(`div`, {
-    className: J,
+    n = V.useId();
+  return (0, H.jsxs)(`div`, {
+    className: Y,
     children: [
-      (0, B.jsx)(Z, {
-        subtitle: k(
+      (0, H.jsx)(Z, {
+        subtitle: j(
           `#App_Landing_AccessibilityFeatures_Wizard_Feature_PlayableWithoutVision`,
         ),
       }),
-      (0, B.jsx)(`div`, {
+      (0, H.jsx)(`div`, {
         className: X,
-        children: (0, B.jsx)(`p`, {
-          children: k(
+        children: (0, H.jsx)(`p`, {
+          children: j(
             `#App_Landing_AccessibilityFeatures_Wizard_PlayableWithoutVision_Instructions`,
           ),
         }),
       }),
-      (0, B.jsx)(`div`, {
+      (0, H.jsx)(`div`, {
         id: n,
-        className: Y,
-        children: k(
+        className: Fm,
+        children: j(
           `#App_Landing_AccessibilityFeatures_Wizard_PlayableWithoutVision_Question`,
         ),
       }),
-      (0, B.jsx)($m, {
+      (0, H.jsx)($m, {
         labelId: n,
         options: [
           {
             id: `yes`,
-            name: k(
+            name: j(
               `#App_Landing_AccessibilityFeatures_Wizard_PlayableWithoutVision_Yes`,
             ),
           },
           {
             id: `no`,
-            name: k(
+            name: j(
               `#App_Landing_AccessibilityFeatures_Wizard_PlayableWithoutVision_No`,
             ),
           },
@@ -11270,46 +11270,46 @@ function Rm() {
 }
 function zm() {
   let { currentValues: e, fnSetValue: t } = Ym(),
-    n = z.useId();
-  return (0, B.jsxs)(`div`, {
-    className: J,
+    n = V.useId();
+  return (0, H.jsxs)(`div`, {
+    className: Y,
     children: [
-      (0, B.jsx)(Z, {
-        subtitle: k(
+      (0, H.jsx)(Z, {
+        subtitle: j(
           `#App_Landing_AccessibilityFeatures_Wizard_Feature_CustomVolumeControls`,
         ),
       }),
-      (0, B.jsx)(`div`, {
+      (0, H.jsx)(`div`, {
         className: X,
-        children: (0, B.jsx)(`p`, {
-          children: A(
+        children: (0, H.jsx)(`p`, {
+          children: M(
             `#App_Landing_AccessibilityFeatures_Wizard_CustomVolumeControls_Instructions`,
-            (0, B.jsx)(`a`, {
-              href: `${_.PARTNER_BASE_URL}doc/accessibility_features#volume_controls`,
+            (0, H.jsx)(`a`, {
+              href: `${T.PARTNER_BASE_URL}doc/accessibility_features#volume_controls`,
               target: `_blank`,
             }),
           ),
         }),
       }),
-      (0, B.jsx)(`div`, {
+      (0, H.jsx)(`div`, {
         id: n,
-        className: Y,
-        children: k(
+        className: Fm,
+        children: j(
           `#App_Landing_AccessibilityFeatures_Wizard_CustomVolumeControls_Question`,
         ),
       }),
-      (0, B.jsx)($m, {
+      (0, H.jsx)($m, {
         labelId: n,
         options: [
           {
             id: `yes`,
-            name: k(
+            name: j(
               `#App_Landing_AccessibilityFeatures_Wizard_CustomVolumeControls_Yes`,
             ),
           },
           {
             id: `no`,
-            name: k(
+            name: j(
               `#App_Landing_AccessibilityFeatures_Wizard_CustomVolumeControls_No`,
             ),
           },
@@ -11328,48 +11328,48 @@ function zm() {
 }
 function Bm() {
   let { currentValues: e, fnSetValue: t } = Ym(),
-    n = z.useId();
-  return (0, B.jsxs)(`div`, {
-    className: J,
+    n = V.useId();
+  return (0, H.jsxs)(`div`, {
+    className: Y,
     children: [
-      (0, B.jsx)(Z, {
-        subtitle: k(
+      (0, H.jsx)(Z, {
+        subtitle: j(
           `#App_Landing_AccessibilityFeatures_Wizard_DirectionalAudio`,
         ),
       }),
-      (0, B.jsx)(`div`, {
+      (0, H.jsx)(`div`, {
         className: X,
-        children: (0, B.jsx)(`p`, {
-          children: k(
+        children: (0, H.jsx)(`p`, {
+          children: j(
             `#App_Landing_AccessibilityFeatures_Wizard_DirectionalAudio_Instructions`,
           ),
         }),
       }),
-      (0, B.jsx)(`div`, {
+      (0, H.jsx)(`div`, {
         id: n,
-        className: Y,
-        children: k(
+        className: Fm,
+        children: j(
           `#App_Landing_AccessibilityFeatures_Wizard_DirectionalAudio_Question`,
         ),
       }),
-      (0, B.jsx)($m, {
+      (0, H.jsx)($m, {
         labelId: n,
         options: [
           {
             id: `surround`,
-            name: k(
+            name: j(
               `#App_Landing_AccessibilityFeatures_Wizard_DirectionalAudio_SurroundSound`,
             ),
           },
           {
             id: `stereo`,
-            name: k(
+            name: j(
               `#App_Landing_AccessibilityFeatures_Wizard_DirectionalAudio_StereoSound`,
             ),
           },
           {
             id: `none`,
-            name: k(
+            name: j(
               `#App_Landing_AccessibilityFeatures_Wizard_DirectionalAudio_None`,
             ),
           },
@@ -11396,78 +11396,78 @@ function Bm() {
   });
 }
 function Vm() {
-  return (0, B.jsxs)(`div`, {
-    className: J,
+  return (0, H.jsxs)(`div`, {
+    className: Y,
     children: [
-      (0, B.jsx)(Z, {
-        subtitle: k(`#App_Landing_AccessibilityFeatures_Wizard_Visual`),
+      (0, H.jsx)(Z, {
+        subtitle: j(`#App_Landing_AccessibilityFeatures_Wizard_Visual`),
       }),
-      (0, B.jsx)(`div`, {
+      (0, H.jsx)(`div`, {
         className: X,
-        children: (0, B.jsx)(`p`, {
-          children: A(
+        children: (0, H.jsx)(`p`, {
+          children: M(
             `#App_Landing_AccessibilityFeatures_Wizard_Visual_Instructions`,
-            (0, B.jsx)(`a`, {
-              href: `${_.PARTNER_BASE_URL}doc/accessibility_features#visual_recommendations`,
+            (0, H.jsx)(`a`, {
+              href: `${T.PARTNER_BASE_URL}doc/accessibility_features#visual_recommendations`,
               target: `_blank`,
             }),
           ),
         }),
       }),
-      (0, B.jsx)(`div`, {
-        className: Y,
-        children: k(
+      (0, H.jsx)(`div`, {
+        className: Fm,
+        children: j(
           `#App_Landing_AccessibilityFeatures_Wizard_Visual_Question`,
         ),
       }),
-      (0, B.jsx)(Q, {
-        name: k(
+      (0, H.jsx)(Q, {
+        name: j(
           `#App_Landing_AccessibilityFeatures_Wizard_Feature_AdjustableTextSize`,
         ),
-        description: k(
+        description: j(
           `#App_Landing_AccessibilityFeatures_Wizard_Feature_AdjustableTextSize_Desc`,
         ),
         id: `bAccessibilityResizableUI`,
       }),
-      (0, B.jsx)(Q, {
-        name: k(`#App_Landing_AccessibilityFeatures_Wizard_Feature_Captions`),
-        description: k(
+      (0, H.jsx)(Q, {
+        name: j(`#App_Landing_AccessibilityFeatures_Wizard_Feature_Captions`),
+        description: j(
           `#App_Landing_AccessibilityFeatures_Wizard_Feature_Captions_Desc`,
         ),
         id: `bAccessibilityCaptions`,
       }),
-      (0, B.jsx)(Q, {
-        name: k(
+      (0, H.jsx)(Q, {
+        name: j(
           `#App_Landing_AccessibilityFeatures_Wizard_Feature_SubtitleOptions`,
         ),
-        description: k(
+        description: j(
           `#App_Landing_AccessibilityFeatures_Wizard_Feature_SubtitleOptions_Desc`,
         ),
         id: `bAccessibilitySubtitles`,
       }),
-      (0, B.jsx)(Q, {
-        name: k(
+      (0, H.jsx)(Q, {
+        name: j(
           `#App_Landing_AccessibilityFeatures_Wizard_Feature_ColorAlternatives`,
         ),
-        description: k(
+        description: j(
           `#App_Landing_AccessibilityFeatures_Wizard_Feature_ColorAlternatives_Desc`,
         ),
         id: `bAccessibilityColorAlternatives`,
       }),
-      (0, B.jsx)(Q, {
-        name: k(
+      (0, H.jsx)(Q, {
+        name: j(
           `#App_Landing_AccessibilityFeatures_Wizard_Feature_ContrastControls`,
         ),
-        description: k(
+        description: j(
           `#App_Landing_AccessibilityFeatures_Wizard_Feature_ContrastControls_Desc`,
         ),
         id: `bAccessibilityContrastControls`,
       }),
-      (0, B.jsx)(Q, {
-        name: k(
+      (0, H.jsx)(Q, {
+        name: j(
           `#App_Landing_AccessibilityFeatures_Wizard_Feature_CameraComfort`,
         ),
-        description: k(
+        description: j(
           `#App_Landing_AccessibilityFeatures_Wizard_Feature_CameraComfort_Desc`,
         ),
         id: `bAccessibilityCameraComfort`,
@@ -11476,51 +11476,51 @@ function Vm() {
   });
 }
 function Hm() {
-  return (0, B.jsxs)(`div`, {
-    className: J,
+  return (0, H.jsxs)(`div`, {
+    className: Y,
     children: [
-      (0, B.jsx)(Z, {
-        subtitle: k(`#App_Landing_AccessibilityFeatures_Wizard_Input`),
+      (0, H.jsx)(Z, {
+        subtitle: j(`#App_Landing_AccessibilityFeatures_Wizard_Input`),
       }),
-      (0, B.jsx)(`div`, {
+      (0, H.jsx)(`div`, {
         className: X,
-        children: (0, B.jsx)(`p`, {
-          children: A(
+        children: (0, H.jsx)(`p`, {
+          children: M(
             `#App_Landing_AccessibilityFeatures_Wizard_Input_Instructions`,
-            (0, B.jsx)(`a`, {
-              href: `${_.PARTNER_BASE_URL}doc/accessibility_features#input_recommendations`,
+            (0, H.jsx)(`a`, {
+              href: `${T.PARTNER_BASE_URL}doc/accessibility_features#input_recommendations`,
               target: `_blank`,
             }),
           ),
         }),
       }),
-      (0, B.jsx)(`div`, {
-        className: Y,
-        children: k(`#App_Landing_AccessibilityFeatures_Wizard_Input_Question`),
+      (0, H.jsx)(`div`, {
+        className: Fm,
+        children: j(`#App_Landing_AccessibilityFeatures_Wizard_Input_Question`),
       }),
-      (0, B.jsx)(Q, {
-        name: k(
+      (0, H.jsx)(Q, {
+        name: j(
           `#App_Landing_AccessibilityFeatures_Wizard_Feature_KeyboardOnlyOption`,
         ),
-        description: k(
+        description: j(
           `#App_Landing_AccessibilityFeatures_Wizard_Feature_KeyboardOnlyOption_Desc`,
         ),
         id: `bAccessibilityKeyboardOnlyOption`,
       }),
-      (0, B.jsx)(Q, {
-        name: k(
+      (0, H.jsx)(Q, {
+        name: j(
           `#App_Landing_AccessibilityFeatures_Wizard_Feature_MouseOnlyOption`,
         ),
-        description: k(
+        description: j(
           `#App_Landing_AccessibilityFeatures_Wizard_Feature_MouseOnlyOption_Desc`,
         ),
         id: `bAccessibilityMouseOnlyOption`,
       }),
-      (0, B.jsx)(Q, {
-        name: k(
+      (0, H.jsx)(Q, {
+        name: j(
           `#App_Landing_AccessibilityFeatures_Wizard_Feature_TouchOnlyOption`,
         ),
-        description: k(
+        description: j(
           `#App_Landing_AccessibilityFeatures_Wizard_Feature_TouchOnlyOption_Desc`,
         ),
         id: `bAccessibilityTouchOnlyOption`,
@@ -11530,48 +11530,48 @@ function Hm() {
 }
 function Um() {
   let { currentValues: e, fnSetValue: t } = Ym(),
-    n = z.useId();
-  return (0, B.jsxs)(`div`, {
-    className: J,
+    n = V.useId();
+  return (0, H.jsxs)(`div`, {
+    className: Y,
     children: [
-      (0, B.jsx)(Z, {
-        subtitle: k(
+      (0, H.jsx)(Z, {
+        subtitle: j(
           `#App_Landing_AccessibilityFeatures_Wizard_QuickTimeEvents`,
         ),
       }),
-      (0, B.jsx)(`div`, {
+      (0, H.jsx)(`div`, {
         className: X,
-        children: (0, B.jsx)(`p`, {
-          children: k(
+        children: (0, H.jsx)(`p`, {
+          children: j(
             `#App_Landing_AccessibilityFeatures_Wizard_QuickTimeEvents_Instructions`,
           ),
         }),
       }),
-      (0, B.jsx)(`div`, {
+      (0, H.jsx)(`div`, {
         id: n,
-        className: Y,
-        children: k(
+        className: Fm,
+        children: j(
           `#App_Landing_AccessibilityFeatures_Wizard_QuickTimeEvents_Question`,
         ),
       }),
-      (0, B.jsx)($m, {
+      (0, H.jsx)($m, {
         labelId: n,
         options: [
           {
             id: `no`,
-            name: k(
+            name: j(
               `#App_Landing_AccessibilityFeatures_Wizard_QuickTimeEvents_No`,
             ),
           },
           {
             id: `playable_without_quick_time_events`,
-            name: k(
+            name: j(
               `#App_Landing_AccessibilityFeatures_Wizard_QuickTimeEvents_NoQTE`,
             ),
           },
           {
             id: `playable_at_your_own_pace`,
-            name: k(
+            name: j(
               `#App_Landing_AccessibilityFeatures_Wizard_QuickTimeEvents_NoTimedInput`,
             ),
           },
@@ -11603,46 +11603,46 @@ function Um() {
   });
 }
 function Wm() {
-  return (0, B.jsxs)(`div`, {
-    className: J,
+  return (0, H.jsxs)(`div`, {
+    className: Y,
     children: [
-      (0, B.jsx)(Z, {
-        subtitle: k(
+      (0, H.jsx)(Z, {
+        subtitle: j(
           `#App_Landing_AccessibilityFeatures_Wizard_TextToSpeechAndSpeechToText`,
         ),
       }),
-      (0, B.jsx)(`div`, {
+      (0, H.jsx)(`div`, {
         className: X,
-        children: (0, B.jsx)(`p`, {
-          children: A(
+        children: (0, H.jsx)(`p`, {
+          children: M(
             `#App_Landing_AccessibilityFeatures_Wizard_TextToSpeechAndSpeechToText_Instructions`,
-            (0, B.jsx)(`a`, {
-              href: `${_.PARTNER_BASE_URL}doc/accessibility_features#tts`,
+            (0, H.jsx)(`a`, {
+              href: `${T.PARTNER_BASE_URL}doc/accessibility_features#tts`,
               target: `_blank`,
             }),
           ),
         }),
       }),
-      (0, B.jsx)(`div`, {
-        className: Y,
-        children: k(
+      (0, H.jsx)(`div`, {
+        className: Fm,
+        children: j(
           `#App_Landing_AccessibilityFeatures_Wizard_TextToSpeechAndSpeechToText_Question`,
         ),
       }),
-      (0, B.jsx)(Q, {
-        name: k(
+      (0, H.jsx)(Q, {
+        name: j(
           `#App_Landing_AccessibilityFeatures_Wizard_Feature_TextToSpeech`,
         ),
-        description: k(
+        description: j(
           `#App_Landing_AccessibilityFeatures_Wizard_Feature_TextToSpeech_Desc`,
         ),
         id: `bAccessibilityChatTexttoSpeech`,
       }),
-      (0, B.jsx)(Q, {
-        name: k(
+      (0, H.jsx)(Q, {
+        name: j(
           `#App_Landing_AccessibilityFeatures_Wizard_Feature_SpeechToText`,
         ),
-        description: k(
+        description: j(
           `#App_Landing_AccessibilityFeatures_Wizard_Feature_SpeechToText_Desc`,
         ),
         id: `bAccessibilityChatSpeechtoText`,
@@ -11651,204 +11651,204 @@ function Wm() {
   });
 }
 function Gm() {
-  return (0, B.jsxs)(`div`, {
-    className: J,
+  return (0, H.jsxs)(`div`, {
+    className: Y,
     children: [
-      (0, B.jsx)(Z, {
-        subtitle: k(`#App_Landing_AccessibilityFeatures_Wizard_Summary`),
+      (0, H.jsx)(Z, {
+        subtitle: j(`#App_Landing_AccessibilityFeatures_Wizard_Summary`),
       }),
-      (0, B.jsx)(`div`, {
+      (0, H.jsx)(`div`, {
         className: X,
-        children: (0, B.jsx)(`p`, {
-          children: k(
+        children: (0, H.jsx)(`p`, {
+          children: j(
             `#App_Landing_AccessibilityFeatures_Wizard_Summary_Instructions`,
           ),
         }),
       }),
-      (0, B.jsxs)(Je, {
+      (0, H.jsxs)(Je, {
         children: [
-          (0, B.jsxs)(ct, {
+          (0, H.jsxs)(lt, {
             children: [
-              (0, B.jsx)(Q, {
-                name: k(
+              (0, H.jsx)(Q, {
+                name: j(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_AdjustableDifficulty`,
                 ),
-                description: k(
+                description: j(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_AdjustableDifficulty_Desc`,
                 ),
                 id: `bAccessibilityDifficultyLevels`,
               }),
-              (0, B.jsx)(Q, {
-                name: k(
+              (0, H.jsx)(Q, {
+                name: j(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_SaveAnytime`,
                 ),
-                description: k(
+                description: j(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_SaveAnytime_Desc`,
                 ),
                 id: `bAccessibilitySaveAnytime`,
               }),
-              (0, B.jsx)(Q, {
-                name: k(
+              (0, H.jsx)(Q, {
+                name: j(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_CustomVolumeControls`,
                 ),
-                description: k(
+                description: j(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_CustomVolumeControls_Desc`,
                 ),
                 id: `bAccessibilityBackgroundVolumeControls`,
               }),
-              (0, B.jsx)(Q, {
-                name: k(
+              (0, H.jsx)(Q, {
+                name: j(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_NarratedMenus`,
                 ),
-                description: k(
+                description: j(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_NarratedMenus_Desc`,
                 ),
                 id: `bAccessibilityNarratedMenus`,
               }),
-              (0, B.jsx)(Q, {
-                name: k(
+              (0, H.jsx)(Q, {
+                name: j(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_StereoSound`,
                 ),
-                description: k(
+                description: j(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_StereoSound_Desc`,
                 ),
                 id: `bAccessibilityStereoSound`,
               }),
-              (0, B.jsx)(Q, {
-                name: k(
+              (0, H.jsx)(Q, {
+                name: j(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_SurroundSound`,
                 ),
-                description: k(
+                description: j(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_SurroundSound_Desc`,
                 ),
                 id: `bAccessibilitySurroundSound`,
               }),
-              (0, B.jsx)(Q, {
-                name: k(
+              (0, H.jsx)(Q, {
+                name: j(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_AdjustableTextSize`,
                 ),
-                description: k(
+                description: j(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_AdjustableTextSize_Desc`,
                 ),
                 id: `bAccessibilityResizableUI`,
               }),
-              (0, B.jsx)(Q, {
-                name: k(
+              (0, H.jsx)(Q, {
+                name: j(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_Captions`,
                 ),
-                description: k(
+                description: j(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_Captions_Desc`,
                 ),
                 id: `bAccessibilityCaptions`,
               }),
-              (0, B.jsx)(Q, {
-                name: k(
+              (0, H.jsx)(Q, {
+                name: j(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_SubtitleOptions`,
                 ),
-                description: k(
+                description: j(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_SubtitleOptions_Desc`,
                 ),
                 id: `bAccessibilitySubtitles`,
               }),
-              (0, B.jsx)(Q, {
-                name: k(
+              (0, H.jsx)(Q, {
+                name: j(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_ColorAlternatives`,
                 ),
-                description: k(
+                description: j(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_ColorAlternatives_Desc`,
                 ),
                 id: `bAccessibilityColorAlternatives`,
               }),
             ],
           }),
-          (0, B.jsxs)(ct, {
+          (0, H.jsxs)(lt, {
             children: [
-              (0, B.jsx)(Q, {
-                name: k(
+              (0, H.jsx)(Q, {
+                name: j(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_ContrastControls`,
                 ),
-                description: k(
+                description: j(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_ContrastControls_Desc`,
                 ),
                 id: `bAccessibilityContrastControls`,
               }),
-              (0, B.jsx)(Q, {
-                name: k(
+              (0, H.jsx)(Q, {
+                name: j(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_CameraComfort`,
                 ),
-                description: k(
+                description: j(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_CameraComfort_Desc`,
                 ),
                 id: `bAccessibilityCameraComfort`,
               }),
-              (0, B.jsx)(Q, {
-                name: k(
+              (0, H.jsx)(Q, {
+                name: j(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_PlayableWithoutVision`,
                 ),
-                description: k(
+                description: j(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_PlayableWithoutVision_Desc`,
                 ),
                 id: `bAccessibilityPlayableWithoutVision`,
               }),
-              (0, B.jsx)(Q, {
-                name: k(
+              (0, H.jsx)(Q, {
+                name: j(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_KeyboardOnlyOption`,
                 ),
-                description: k(
+                description: j(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_KeyboardOnlyOption_Desc`,
                 ),
                 id: `bAccessibilityKeyboardOnlyOption`,
               }),
-              (0, B.jsx)(Q, {
-                name: k(
+              (0, H.jsx)(Q, {
+                name: j(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_MouseOnlyOption`,
                 ),
-                description: k(
+                description: j(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_MouseOnlyOption_Desc`,
                 ),
                 id: `bAccessibilityMouseOnlyOption`,
               }),
-              (0, B.jsx)(Q, {
-                name: k(
+              (0, H.jsx)(Q, {
+                name: j(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_TouchOnlyOption`,
                 ),
-                description: k(
+                description: j(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_TouchOnlyOption_Desc`,
                 ),
                 id: `bAccessibilityTouchOnlyOption`,
               }),
-              (0, B.jsx)(Q, {
-                name: k(
+              (0, H.jsx)(Q, {
+                name: j(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_WithoutQuickTimeEvents`,
                 ),
-                description: k(
+                description: j(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_WithoutQuickTimeEvents_Desc`,
                 ),
                 id: `bAccessibilityPlayableWithoutQuicktimeEvents`,
               }),
-              (0, B.jsx)(Q, {
-                name: k(
+              (0, H.jsx)(Q, {
+                name: j(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_PlayableAtYourOwnPace`,
                 ),
-                description: k(
+                description: j(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_PlayableAtYourOwnPace_Desc`,
                 ),
                 id: `bAccessibilityPlayableAtYourOwnPace`,
               }),
-              (0, B.jsx)(Q, {
-                name: k(
+              (0, H.jsx)(Q, {
+                name: j(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_TextToSpeech`,
                 ),
-                description: k(
+                description: j(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_TextToSpeech_Desc`,
                 ),
                 id: `bAccessibilityChatTexttoSpeech`,
               }),
-              (0, B.jsx)(Q, {
-                name: k(
+              (0, H.jsx)(Q, {
+                name: j(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_SpeechToText`,
                 ),
-                description: k(
+                description: j(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_SpeechToText_Desc`,
                 ),
                 id: `bAccessibilityChatSpeechtoText`,
@@ -11862,7 +11862,7 @@ function Gm() {
 }
 var Km = { 2: [Rm, Vm, Um] };
 function qm(e, t, n, r) {
-  return (0, z.useMemo)(() => {
+  return (0, V.useMemo)(() => {
     if (e) return [Gm];
     if (!r)
       return [Im, Lm, Rm, zm, Bm, Vm, Hm, Um, t ? Wm : void 0, Gm].filter(
@@ -11873,12 +11873,12 @@ function qm(e, t, n, r) {
     return [...i, Gm];
   }, [e, t, n, r]);
 }
-var Jm = z.createContext(void 0);
+var Jm = V.createContext(void 0);
 function Ym() {
-  return z.useContext(Jm);
+  return V.useContext(Jm);
 }
 function Xm(e) {
-  let t = z.useMemo(
+  let t = V.useMemo(
     () => ({
       currentValues: e.currentValues,
       fnSetValue: e.fnSetValue,
@@ -11887,7 +11887,7 @@ function Xm(e) {
     }),
     [e.currentValues, e.fnSetValue, e.nPageIndex, e.bEditMode],
   );
-  return (0, B.jsx)(Jm.Provider, { value: t, children: e.children });
+  return (0, H.jsx)(Jm.Provider, { value: t, children: e.children });
 }
 function Zm(e) {
   let {
@@ -11898,47 +11898,47 @@ function Zm(e) {
       isMultiplayer: a,
       nLastVersionCompleted: o,
     } = e,
-    [s, c] = (0, z.useState)(0),
+    [s, c] = (0, V.useState)(0),
     l = qm(
       r,
       a || n.bAccessibilityChatSpeechtoText || n.bAccessibilityChatTexttoSpeech,
       o,
       i,
     ),
-    [u, d] = z.useState(n),
+    [u, d] = V.useState(n),
     f = () => c((e) => e - 1),
     p = () => c((e) => e + 1),
     m = f;
   s === 0 && (m = t);
   let h = p,
-    g = k(`#Wizard_NextButton`);
+    g = j(`#Wizard_NextButton`);
   s === l.length - 1 &&
     ((h = () => {
       (eh(u), t());
     }),
-    (g = k(`#Wizard_SaveAndExitButton`)));
+    (g = j(`#Wizard_SaveAndExitButton`)));
   let _ = (e, t) => {
       d((n) => ({ ...n, [e]: t }));
     },
     v = l[s];
-  return (0, B.jsxs)(Jn, {
+  return (0, H.jsxs)(Kn, {
     active: !0,
-    className: Om,
+    className: Dm,
     children: [
-      (0, B.jsxs)(Xm, {
+      (0, H.jsxs)(Xm, {
         fnSetValue: _,
         currentValues: u,
         nPageIndex: s,
         bEditMode: r,
         children: [
-          (0, B.jsx)(Qm, { nPages: l.length }),
-          (0, B.jsx)(ke, { className: void 0, children: (0, B.jsx)(v, {}) }),
+          (0, H.jsx)(Qm, { nPages: l.length }),
+          (0, H.jsx)(ke, { className: void 0, children: (0, H.jsx)(v, {}) }),
         ],
       }),
-      (0, B.jsx)(tt, {
-        className: km,
+      (0, H.jsx)(tt, {
+        className: Om,
         onCancel: m,
-        strCancelText: k(`#Wizard_BackButton`),
+        strCancelText: j(`#Wizard_BackButton`),
         onOK: h,
         strOKText: g,
       }),
@@ -11949,18 +11949,18 @@ function Qm(e) {
   let { nPages: t } = e,
     { nPageIndex: n } = Ym(),
     r = (100 * (n + 1)) / (t + 1);
-  return (0, B.jsxs)(`div`, {
+  return (0, H.jsxs)(`div`, {
     children: [
-      (0, B.jsx)(`div`, {
-        className: Am,
-        children: k(`#App_Landing_AccessibilityFeatures_Wizard_Title`),
+      (0, H.jsx)(`div`, {
+        className: km,
+        children: j(`#App_Landing_AccessibilityFeatures_Wizard_Title`),
       }),
-      (0, B.jsx)(`div`, {
-        className: y(Dm, n == t - 1 && `hhq9DnjJtjs-`),
+      (0, H.jsx)(`div`, {
+        className: b(Em, n == t - 1 && `hhq9DnjJtjs-`),
         children:
           n < t - 1 &&
-          (0, B.jsx)(`div`, {
-            className: y(`_69fcWRPTdVQ-`),
+          (0, H.jsx)(`div`, {
+            className: b(`_69fcWRPTdVQ-`),
             style: { width: r + `%` },
           }),
       }),
@@ -11971,38 +11971,38 @@ function Z(e) {
   let { nPageIndex: t, bEditMode: n } = Ym();
   return n
     ? null
-    : (0, B.jsx)(`div`, {
-        className: jm,
-        children: (0, B.jsxs)(`div`, {
-          className: Mm,
+    : (0, H.jsx)(`div`, {
+        className: Am,
+        children: (0, H.jsxs)(`div`, {
+          className: jm,
           children: [
-            k(`#Wizard_StepNumber`, t + 1),
-            e.subtitle && (0, B.jsx)(it, { children: e.subtitle }),
+            j(`#Wizard_StepNumber`, t + 1),
+            e.subtitle && (0, H.jsx)(it, { children: e.subtitle }),
           ],
         }),
       });
 }
 function Q(e) {
   let { currentValues: t, fnSetValue: n } = Ym();
-  return (0, B.jsx)(O, {
-    label: (0, B.jsxs)(`div`, {
-      className: Fm,
+  return (0, H.jsx)(A, {
+    label: (0, H.jsxs)(`div`, {
+      className: Pm,
       children: [
-        (0, B.jsxs)(`span`, {
+        (0, H.jsxs)(`span`, {
           children: [
             e.name,
             ` `,
             e.tooltip &&
-              (0, B.jsx)(M, {
+              (0, H.jsx)(at, {
                 customTooltip: !0,
-                tooltip: (0, B.jsx)(ht, {
+                tooltip: (0, H.jsx)(gt, {
                   className: `NsfGoNs6DSg-`,
                   children: e.tooltip,
                 }),
               }),
           ],
         }),
-        (0, B.jsx)(`p`, { children: e.description }),
+        (0, H.jsx)(`p`, { children: e.description }),
       ],
     }),
     checked: t[e.id],
@@ -12011,20 +12011,20 @@ function Q(e) {
 }
 function $m(e) {
   let t = e.fnCalculateSelectedOption();
-  return (0, B.jsx)(Fe, {
+  return (0, H.jsx)(Fe, {
     labelId: e.labelId,
     value: t,
     onChange: e.fnSetValues,
     children: e.options.map((e) =>
-      (0, B.jsxs)(
+      (0, H.jsxs)(
         je,
         {
           value: e.id,
           children: [
-            (0, B.jsx)(`div`, {
-              className: y(Nm, t == e.id && `R0zkKZzrcMM-`),
+            (0, H.jsx)(`div`, {
+              className: b(Mm, t == e.id && `R0zkKZzrcMM-`),
             }),
-            (0, B.jsx)(`div`, { className: Pm, children: k(e.name) }),
+            (0, H.jsx)(`div`, { className: Nm, children: j(e.name) }),
           ],
         },
         e.id,
@@ -12033,11 +12033,11 @@ function $m(e) {
   });
 }
 function $(e, t) {
-  let r = document.querySelector(
+  let n = document.querySelector(
     `[name="app[classification][category][category_${e}]"]`,
   );
-  (n(r, `Missing category input for`, e),
-    r && r.setAttribute(`value`, t ? `true` : ``));
+  (ee(n, `Missing category input for`, e),
+    n && n.setAttribute(`value`, t ? `true` : ``));
 }
 function eh(e) {
   ($(64, e.bAccessibilityResizableUI),
@@ -12088,11 +12088,11 @@ function fh(e) {
       ...i
     } = e,
     a = Object.entries(i).some(([e, t]) => e.startsWith(`bAccessibility`) && t),
-    [o, s] = z.useState(0);
-  return (0, B.jsxs)(B.Fragment, {
+    [o, s] = V.useState(0);
+  return (0, H.jsxs)(H.Fragment, {
     children: [
       o !== 0 &&
-        (0, B.jsx)(Zm, {
+        (0, H.jsx)(Zm, {
           editMode: o === 2,
           changedMode: o === 3,
           close: () => s(0),
@@ -12100,7 +12100,7 @@ function fh(e) {
           isMultiplayer: t,
           nLastVersionCompleted: r,
         }),
-      (0, B.jsx)(ph, {
+      (0, H.jsx)(ph, {
         bWizardCompleted: n,
         nLastVersionCompleted: r,
         bHasAnyAccessibilityFeatures: a,
@@ -12119,7 +12119,7 @@ function ph(e) {
     features: a,
   } = e;
   return t || n
-    ? (0, B.jsx)(hh, {
+    ? (0, H.jsx)(hh, {
         bHasAnyAccessibilityFeatures: t,
         onEdit: () => i(2),
         onStart: () => i(1),
@@ -12127,19 +12127,19 @@ function ph(e) {
         features: a,
         nLastVersionCompleted: r,
       })
-    : (0, B.jsx)(mh, { onStart: () => i(1) });
+    : (0, H.jsx)(mh, { onStart: () => i(1) });
 }
 function mh(e) {
-  return (0, B.jsxs)(ke, {
+  return (0, H.jsxs)(ke, {
     children: [
-      (0, B.jsx)(Re, {
+      (0, H.jsx)(Re, {
         className: th,
-        children: k(`#App_Landing_AccessibilityFeatures_WizardPrompt_Desc`),
+        children: j(`#App_Landing_AccessibilityFeatures_WizardPrompt_Desc`),
       }),
-      (0, B.jsx)(st, {
+      (0, H.jsx)(ct, {
         className: lh,
         onClick: e.onStart,
-        children: k(
+        children: j(
           `#App_Landing_AccessibilityFeatures_WizardPrompt_StartButton`,
         ),
       }),
@@ -12147,56 +12147,56 @@ function mh(e) {
   });
 }
 function hh(e) {
-  return (0, B.jsxs)(ke, {
+  return (0, H.jsxs)(ke, {
     children: [
-      (0, B.jsx)(Re, {
+      (0, H.jsx)(Re, {
         className: th,
         children: e.bHasAnyAccessibilityFeatures
-          ? k(`#App_Landing_AccessibilityFeatures_Summary`)
-          : k(`#App_Landing_AccessibilityFeatures_Summary_NoFeatures`),
+          ? j(`#App_Landing_AccessibilityFeatures_Summary`)
+          : j(`#App_Landing_AccessibilityFeatures_Summary_NoFeatures`),
       }),
       e.bHasAnyAccessibilityFeatures &&
-        (0, B.jsx)(gh, { features: e.features, onEdit: e.onEdit }),
-      (0, B.jsx)(`div`, {
+        (0, H.jsx)(gh, { features: e.features, onEdit: e.onEdit }),
+      (0, H.jsx)(`div`, {
         className: uh,
-        children: (0, B.jsx)(st, {
+        children: (0, H.jsx)(ct, {
           className: lh,
           onClick: e.onStart,
-          children: k(
+          children: j(
             `#App_Landing_AccessibilityFeatures_WizardPrompt_StartButton`,
           ),
         }),
       }),
       2 > e.nLastVersionCompleted &&
-        (0, B.jsxs)(`div`, {
+        (0, H.jsxs)(`div`, {
           className: `CUVVzwQpqzA-`,
           children: [
-            (0, B.jsx)(`div`, {
+            (0, H.jsx)(`div`, {
               className: `qIUPAIKcRAM-`,
-              children: (0, B.jsx)(`span`, {
+              children: (0, H.jsx)(`span`, {
                 className: `BkqJ6iwg4Ho-`,
-                children: k(`#Callout_NEW`),
+                children: j(`#Callout_NEW`),
               }),
             }),
-            (0, B.jsxs)(`div`, {
+            (0, H.jsxs)(`div`, {
               children: [
-                (0, B.jsx)(`p`, {
-                  children: k(
+                (0, H.jsx)(`p`, {
+                  children: j(
                     `#App_Landing_AccessibilityFeatures_WizardPrompt_Update_Desc`,
                   ),
                 }),
-                (0, B.jsxs)(`div`, {
+                (0, H.jsxs)(`div`, {
                   className: `vX67tzlTw4U-`,
                   children: [
-                    (0, B.jsx)(st, {
+                    (0, H.jsx)(ct, {
                       className: `EDLrEp6Q3Mg-`,
                       onClick: e.onChanged,
-                      children: k(
+                      children: j(
                         `#App_Landing_AccessibilityFeatures_WizardPrompt_UpdateButton`,
                       ),
                     }),
-                    (0, B.jsx)(`span`, {
-                      children: k(
+                    (0, H.jsx)(`span`, {
+                      children: j(
                         `#App_Landing_AccessibilityFeatures_WizardPrompt_UpdateButton_Desc`,
                       ),
                     }),
@@ -12210,118 +12210,118 @@ function hh(e) {
   });
 }
 function gh(e) {
-  return (0, B.jsxs)(`div`, {
+  return (0, H.jsxs)(`div`, {
     className: nh,
     children: [
-      (0, B.jsx)(`div`, {
+      (0, H.jsx)(`div`, {
         className: rh,
-        children: (0, B.jsx)(`div`, {
+        children: (0, H.jsx)(`div`, {
           className: dh,
-          children: (0, B.jsx)(Cm, { features: e.features, initialOpen: !0 }),
+          children: (0, H.jsx)(Sm, { features: e.features, initialOpen: !0 }),
         }),
       }),
-      (0, B.jsxs)(`div`, {
+      (0, H.jsxs)(`div`, {
         className: ih,
         onClick: e.onEdit,
         children: [
-          (0, B.jsx)(`div`, { className: y(ah, oh) }),
-          (0, B.jsx)(`div`, { className: ch, children: (0, B.jsx)(we, {}) }),
-          (0, B.jsx)(`div`, { className: y(ah, sh) }),
+          (0, H.jsx)(`div`, { className: b(ah, oh) }),
+          (0, H.jsx)(`div`, { className: ch, children: (0, H.jsx)(we, {}) }),
+          (0, H.jsx)(`div`, { className: b(ah, sh) }),
         ],
       }),
     ],
   });
 }
 function _h(e) {
-  return (0, B.jsxs)(Kt, {
+  return (0, H.jsxs)(qt, {
     children: [
-      (0, B.jsx)(N, {
-        path: R.GameEdit(`:action(${Fr.join(`|`)})`, `:itemid`),
-        children: (0, B.jsx)(ai, {
-          children: (0, B.jsx)(Tr, {
+      (0, H.jsx)(P, {
+        path: B.GameEdit(`:action(${Nr.join(`|`)})`, `:itemid`),
+        children: (0, H.jsx)(ri, {
+          children: (0, H.jsx)(Cr, {
             config: {
               "storeadmin-releasedateinfo": (e) =>
-                (0, B.jsx)(Lr, { bIsGameEdit: !0, ...e }),
+                (0, H.jsx)(Fr, { bIsGameEdit: !0, ...e }),
               "storeadmin-controllersupportinfo": (e) =>
-                (0, B.jsx)(Ja, { ...e }),
+                (0, H.jsx)(Ga, { ...e }),
               "storeadmin-app-description-editor": (e) =>
-                (0, B.jsx)(ao, { ...e }),
-              "storeadmin-app-extraassetslist": (e) => (0, B.jsx)(ui, { ...e }),
-              "storeadmin-season-pass-survey": (e) => (0, B.jsx)(Xd, { ...e }),
+                (0, H.jsx)(no, { ...e }),
+              "storeadmin-app-extraassetslist": (e) => (0, H.jsx)(ci, { ...e }),
+              "storeadmin-season-pass-survey": (e) => (0, H.jsx)(Yd, { ...e }),
               "storeadmin-creator-home-display-edit": (e) =>
-                (0, B.jsx)(_o, { ...e }),
-              "storeadmin-dlc-edit": (e) => (0, B.jsx)(Go, { ...e }),
-              "storeadmin-dlc-dependancy-edit": (e) => (0, B.jsx)(No, { ...e }),
-              "storeadmin-social-media-edit": (e) => (0, B.jsx)(rf, { ...e }),
-              "storeadmin-anticheat-edit": (e) => (0, B.jsx)(bf, { ...e }),
+                (0, H.jsx)(mo, { ...e }),
+              "storeadmin-dlc-edit": (e) => (0, H.jsx)(Ho, { ...e }),
+              "storeadmin-dlc-dependancy-edit": (e) => (0, H.jsx)(Ao, { ...e }),
+              "storeadmin-social-media-edit": (e) => (0, H.jsx)(nf, { ...e }),
+              "storeadmin-anticheat-edit": (e) => (0, H.jsx)(yf, { ...e }),
               "storeadmin-graphicalassets-confirmdialog": (e) =>
-                (0, B.jsx)(rp, { ...e }),
-              "storeadmin-pinnedbundles-edit": (e) => (0, B.jsx)(Yo, { ...e }),
+                (0, H.jsx)(np, { ...e }),
+              "storeadmin-pinnedbundles-edit": (e) => (0, H.jsx)(Ko, { ...e }),
               "storeadmin-purchaseoptionsorder-edit": (e) =>
-                (0, B.jsx)(Zu, { ...e }),
+                (0, H.jsx)(Xu, { ...e }),
               "storeadmin-accessibilityfeatures": (e) =>
-                (0, B.jsx)(fh, { ...e }),
-              "storeadmin-creator-home-edit": (e) => (0, B.jsx)(Mp, { ...e }),
+                (0, H.jsx)(fh, { ...e }),
+              "storeadmin-creator-home-edit": (e) => (0, H.jsx)(jp, { ...e }),
               "storeadmin-app-screenshot-alttext": (e) =>
-                (0, B.jsx)(Bp, { ...e }),
-              "storeadmin-creator-home-fixup": (e) => (0, B.jsx)(Gp, { ...e }),
+                (0, H.jsx)(zp, { ...e }),
+              "storeadmin-creator-home-fixup": (e) => (0, H.jsx)(Wp, { ...e }),
               "storeadmin-creator-home-link-history": (e) =>
-                (0, B.jsx)(nm, { ...e }),
-              "storeadmin-editions-editor": (e) => (0, B.jsx)(Ar, { ...e }),
+                (0, H.jsx)(tm, { ...e }),
+              "storeadmin-editions-editor": (e) => (0, H.jsx)(Or, { ...e }),
             },
           }),
         }),
       }),
-      (0, B.jsx)(N, {
-        path: R.PackageEdit(`:action(${jr.join(`|`)})`, `:itemid`),
-        children: (0, B.jsx)(Tr, {
+      (0, H.jsx)(P, {
+        path: B.PackageEdit(`:action(${kr.join(`|`)})`, `:itemid`),
+        children: (0, H.jsx)(Cr, {
           config: {
             "storeadmin-graphicalassets-confirmdialog": (e) =>
-              (0, B.jsx)(rp, { ...e }),
+              (0, H.jsx)(np, { ...e }),
           },
         }),
       }),
-      (0, B.jsx)(N, {
-        path: R.BundleEdit(`:action(${Nr.join(`|`)})`, `:itemid`),
-        children: (0, B.jsx)(Tr, {
+      (0, H.jsx)(P, {
+        path: B.BundleEdit(`:action(${jr.join(`|`)})`, `:itemid`),
+        children: (0, H.jsx)(Cr, {
           config: {
             "storeadmin-graphicalassets-confirmdialog": (e) =>
-              (0, B.jsx)(rp, { ...e }),
+              (0, H.jsx)(np, { ...e }),
           },
         }),
       }),
-      (0, B.jsx)(N, { path: R.ReviewPriceProposals(), component: Il }),
-      (0, B.jsx)(N, { path: R.PackagePricingComparison(), component: Su }),
-      (0, B.jsx)(N, {
-        path: R.PackageLanding(`:packageid`),
-        children: (0, B.jsx)(Tr, {
+      (0, H.jsx)(P, { path: B.ReviewPriceProposals(), component: Nl }),
+      (0, H.jsx)(P, { path: B.PackagePricingComparison(), component: yu }),
+      (0, H.jsx)(P, {
+        path: B.PackageLanding(`:packageid`),
+        children: (0, H.jsx)(Cr, {
           config: {
             "packagelanding-nonappcontents-edit": (e) =>
-              (0, B.jsx)(Vf, { ...e }),
+              (0, H.jsx)(Bf, { ...e }),
             "packagelanding-packagepurchasedisplay": (e) =>
-              (0, B.jsx)(Jf, { ...e }),
+              (0, H.jsx)(qf, { ...e }),
           },
         }),
       }),
-      (0, B.jsx)(N, {
-        path: R.FrontPageEdit(`:clusterid`),
-        children: (0, B.jsx)(Tr, {
-          config: { "storeadmin-colors": (e) => (0, B.jsx)(Mr, { ...e }) },
+      (0, H.jsx)(P, {
+        path: B.FrontPageEdit(`:clusterid`),
+        children: (0, H.jsx)(Cr, {
+          config: { "storeadmin-colors": (e) => (0, H.jsx)(Ar, { ...e }) },
         }),
       }),
-      (0, B.jsx)(N, {
-        path: R.FrontPageSteamChinaEdit(`:clusterid`),
-        children: (0, B.jsx)(Tr, {
-          config: { "storeadmin-colors": (e) => (0, B.jsx)(Mr, { ...e }) },
+      (0, H.jsx)(P, {
+        path: B.FrontPageSteamChinaEdit(`:clusterid`),
+        children: (0, H.jsx)(Cr, {
+          config: { "storeadmin-colors": (e) => (0, H.jsx)(Ar, { ...e }) },
         }),
       }),
-      (0, B.jsx)(N, {
-        path: R.ContentHubEditor(`:suffix`, `:clusterid`),
-        children: (0, B.jsx)(Tr, {
-          config: { "storeadmin-colors": (e) => (0, B.jsx)(Mr, { ...e }) },
+      (0, H.jsx)(P, {
+        path: B.ContentHubEditor(`:suffix`, `:clusterid`),
+        children: (0, H.jsx)(Cr, {
+          config: { "storeadmin-colors": (e) => (0, H.jsx)(Ar, { ...e }) },
         }),
       }),
-      (0, B.jsx)(N, { component: Er }),
+      (0, H.jsx)(P, { component: wr }),
     ],
   });
 }

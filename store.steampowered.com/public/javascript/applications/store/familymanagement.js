@@ -17,7 +17,7 @@ import {
   vt as f,
   z as p,
 } from "./chunk~01cfc309bf.js";
-import { er as m, pr as h, wa as g } from "./chunk~6b8ddcaac8.js";
+import { Ea as m, hr as h, nr as g } from "./chunk~6b8ddcaac8.js";
 import { k as _ } from "./chunk~4eed35ad1f.js";
 import { t as v } from "./chunk~8681f5c764.js";
 import { t as y } from "./chunk~eefd71512b.js";
@@ -42,136 +42,137 @@ import {
   t as de,
 } from "./chunk~aeb15068c6.js";
 import {
-  $l as fe,
-  A as pe,
-  C as me,
-  Ci as he,
-  Cr as ge,
-  Cy as O,
-  D as _e,
-  Db as ve,
-  Di as ye,
-  Dl as be,
-  Du as xe,
-  E as Se,
-  Eu as Ce,
-  F as k,
-  Fn as we,
-  Fo as Te,
-  Gu as Ee,
-  I as De,
-  In as A,
-  Io as Oe,
-  Ko as ke,
-  La as Ae,
-  Ll as je,
+  A as fe,
+  Ab as pe,
+  Au as me,
+  Bn as O,
+  Bo as he,
+  Br as ge,
+  Cb as _e,
+  Cl as ve,
+  Cr as ye,
+  Cx as be,
+  Cy as xe,
+  D as Se,
+  Dy as k,
+  E as Ce,
+  F as we,
+  Fc as Te,
+  Gc as A,
+  Hc as Ee,
+  Hr as De,
+  I as j,
+  In as Oe,
+  J as ke,
+  Jv as Ae,
+  L as je,
+  Ln as M,
   Lo as Me,
-  Lr as Ne,
-  Mr as Pe,
-  N as Fe,
-  O as Ie,
-  P as Le,
-  Pc as j,
-  Po as Re,
-  Qo as ze,
-  Rc as Be,
-  Sb as Ve,
-  Sr as He,
-  T as Ue,
-  Tb as We,
-  Tu as Ge,
-  Vc as M,
-  Vr as Ke,
-  Wa as qe,
-  Wv as Je,
-  Xr as Ye,
-  Zr as Xe,
-  Zy as N,
-  _b as Ze,
-  _r as Qe,
-  _y as $e,
-  ab as et,
-  bb as tt,
-  bn as nt,
+  Mb as Ne,
+  Mn as Pe,
+  Mo as Fe,
+  Mx as Ie,
+  Nl as Le,
+  Nr as Re,
+  O as ze,
+  Ob as Be,
+  Oi as Ve,
+  P as He,
+  Qr as Ue,
+  Qy as N,
+  Ra as We,
+  Rc as P,
+  Ro as Ge,
+  Rr as Ke,
+  Sr as F,
+  Tb as qe,
+  Vl as Je,
+  Yo as Ye,
+  Yu as Xe,
+  Zr as Ze,
+  aS as Qe,
+  au as $e,
+  bb as et,
+  bl as I,
+  bn as L,
+  br as tt,
+  by as nt,
   cb as rt,
-  dr as it,
-  eu as at,
-  ex as ot,
-  fr as P,
-  gl as F,
-  gy as st,
-  ib as I,
-  jc as ct,
-  jn as lt,
-  k as ut,
-  kb as dt,
-  kl as ft,
-  ko as pt,
-  kx as mt,
-  lS as ht,
-  lb as L,
-  ml as gt,
-  nS as _t,
-  nr as vt,
-  nu as yt,
-  pr as bt,
-  q as xt,
-  rb as St,
-  so as Ct,
-  sr as wt,
-  ti as Tt,
-  tu as Et,
-  ub as Dt,
-  ut as Ot,
-  vx as R,
-  xo as kt,
-  xr as z,
-  yl as At,
-  yn as B,
-  yr as jt,
-  yy as Mt,
-  zn as V,
-  zr as Nt,
+  cr as it,
+  db as at,
+  dt as ot,
+  fS as st,
+  fb as R,
+  fr as ct,
+  iu as lt,
+  j as ut,
+  jl as dt,
+  ju as ft,
+  k as pt,
+  ku as mt,
+  mr as ht,
+  ni as gt,
+  ob as _t,
+  ou as vt,
+  pb as yt,
+  pr as z,
+  qa as bt,
+  rr as xt,
+  ru as St,
+  rx as Ct,
+  sb as B,
+  ts as wt,
+  uo as Tt,
+  vl as Et,
+  vr as Dt,
+  w as Ot,
+  wi as kt,
+  wo as At,
+  wr as jt,
+  xn as Mt,
+  xx as V,
+  xy as Nt,
+  zo as Pt,
 } from "./main.js";
-import { t as Pt } from "./chunk~dfd7856dfa.js";
+import { t as Ft } from "./chunk~dfd7856dfa.js";
 import "./chunk~ec93a260ba.js";
 import {
-  C as Ft,
-  D as It,
-  E as Lt,
-  O as Rt,
-  S as zt,
+  C as It,
+  D as Lt,
+  E as Rt,
+  O as zt,
+  S as Bt,
   T as H,
-  _ as Bt,
-  a as Vt,
+  _ as Vt,
+  a as Ht,
   b as U,
-  c as Ht,
-  d as Ut,
+  c as Ut,
+  d as Wt,
   f as W,
-  g as Wt,
-  h as Gt,
-  i as Kt,
-  k as qt,
-  l as Jt,
-  m as Yt,
-  n as Xt,
-  o as Zt,
+  g as Gt,
+  h as Kt,
+  i as qt,
+  k as Jt,
+  l as Yt,
+  m as Xt,
+  n as Zt,
+  o as Qt,
   p as G,
-  r as Qt,
-  s as $t,
+  r as $t,
+  s as en,
   t as K,
-  u as en,
-  v as tn,
-  w as nn,
-  x as rn,
+  u as tn,
+  v as nn,
+  w as rn,
+  x as an,
   y as q,
 } from "./chunk~0ef7cd9db7.js";
 import { i as J } from "./chunk~65da1d3223.js";
-import { n as an, t as on } from "./chunk~1f9175251c.js";
-import { n as sn } from "./chunk~f6ebb80c8b.js";
-import { t as cn } from "./chunk~0411c935a1.js";
-import { s as ln } from "./chunk~915930a63a.js";
-function un(e, t, n) {
+import { n as on, t as sn } from "./chunk~1f9175251c.js";
+import { n as cn } from "./chunk~f6ebb80c8b.js";
+import { t as ln } from "./chunk~0411c935a1.js";
+import { s as un } from "./chunk~915930a63a.js";
+function dn(e, t, n) {
   let r = n.initialDeps ?? [],
     i;
   function a() {
@@ -212,30 +213,30 @@ function un(e, t, n) {
     a
   );
 }
-function dn(e, t) {
+function fn(e, t) {
   if (e === void 0) throw Error(`Unexpected undefined${t ? `: ${t}` : ``}`);
   return e;
 }
-var fn = (e, t) => Math.abs(e - t) < 1.01,
-  pn = (e, t, n) => {
+var pn = (e, t) => Math.abs(e - t) < 1.01,
+  mn = (e, t, n) => {
     let r;
     return function (...i) {
       (e.clearTimeout(r), (r = e.setTimeout(() => t.apply(this, i), n)));
     };
   },
-  mn = (e) => {
+  hn = (e) => {
     let { offsetWidth: t, offsetHeight: n } = e;
     return { width: t, height: n };
   },
-  hn = (e) => e,
-  gn = (e) => {
+  gn = (e) => e,
+  _n = (e) => {
     let t = Math.max(e.startIndex - e.overscan, 0),
       n = Math.min(e.endIndex + e.overscan, e.count - 1),
       r = [];
     for (let e = t; e <= n; e++) r.push(e);
     return r;
   },
-  _n = (e, t) => {
+  vn = (e, t) => {
     let n = e.scrollElement;
     if (!n) return;
     let r = e.targetWindow;
@@ -244,7 +245,7 @@ var fn = (e, t) => Math.abs(e - t) < 1.01,
       let { width: n, height: r } = e;
       t({ width: Math.round(n), height: Math.round(r) });
     };
-    if ((i(mn(n)), !r.ResizeObserver)) return () => {};
+    if ((i(hn(n)), !r.ResizeObserver)) return () => {};
     let a = new r.ResizeObserver((t) => {
       let r = () => {
         let e = t[0];
@@ -255,7 +256,7 @@ var fn = (e, t) => Math.abs(e - t) < 1.01,
             return;
           }
         }
-        i(mn(n));
+        i(hn(n));
       };
       e.options.useAnimationFrameWithResizeObserver
         ? requestAnimationFrame(r)
@@ -268,8 +269,8 @@ var fn = (e, t) => Math.abs(e - t) < 1.01,
       }
     );
   },
-  vn = { passive: !0 },
-  yn = (e, t) => {
+  yn = { passive: !0 },
+  bn = (e, t) => {
     let n = e.scrollElement;
     if (!n) return;
     let r = () => {
@@ -277,23 +278,23 @@ var fn = (e, t) => Math.abs(e - t) < 1.01,
     };
     return (
       r(),
-      n.addEventListener(`resize`, r, vn),
+      n.addEventListener(`resize`, r, yn),
       () => {
         n.removeEventListener(`resize`, r);
       }
     );
   },
-  bn = typeof window > `u` || `onscrollend` in window,
-  xn = (e, t) => {
+  xn = typeof window > `u` || `onscrollend` in window,
+  Sn = (e, t) => {
     let n = e.scrollElement;
     if (!n) return;
     let r = e.targetWindow;
     if (!r) return;
     let i = 0,
       a =
-        e.options.useScrollendEvent && bn
+        e.options.useScrollendEvent && xn
           ? () => void 0
-          : pn(
+          : mn(
               r,
               () => {
                 t(i, !1);
@@ -306,26 +307,26 @@ var fn = (e, t) => Math.abs(e - t) < 1.01,
       },
       s = o(!0),
       c = o(!1);
-    (c(), n.addEventListener(`scroll`, s, vn));
-    let l = e.options.useScrollendEvent && bn;
+    (c(), n.addEventListener(`scroll`, s, yn));
+    let l = e.options.useScrollendEvent && xn;
     return (
-      l && n.addEventListener(`scrollend`, c, vn),
+      l && n.addEventListener(`scrollend`, c, yn),
       () => {
         (n.removeEventListener(`scroll`, s),
           l && n.removeEventListener(`scrollend`, c));
       }
     );
   },
-  Sn = (e, t) => {
+  Cn = (e, t) => {
     let n = e.scrollElement;
     if (!n) return;
     let r = e.targetWindow;
     if (!r) return;
     let i = 0,
       a =
-        e.options.useScrollendEvent && bn
+        e.options.useScrollendEvent && xn
           ? () => void 0
-          : pn(
+          : mn(
               r,
               () => {
                 t(i, !1);
@@ -337,17 +338,17 @@ var fn = (e, t) => Math.abs(e - t) < 1.01,
       },
       s = o(!0),
       c = o(!1);
-    (c(), n.addEventListener(`scroll`, s, vn));
-    let l = e.options.useScrollendEvent && bn;
+    (c(), n.addEventListener(`scroll`, s, yn));
+    let l = e.options.useScrollendEvent && xn;
     return (
-      l && n.addEventListener(`scrollend`, c, vn),
+      l && n.addEventListener(`scrollend`, c, yn),
       () => {
         (n.removeEventListener(`scroll`, s),
           l && n.removeEventListener(`scrollend`, c));
       }
     );
   },
-  Cn = (e, t, n) => {
+  wn = (e, t, n) => {
     if (t?.borderBoxSize) {
       let e = t.borderBoxSize[0];
       if (e)
@@ -355,19 +356,19 @@ var fn = (e, t) => Math.abs(e - t) < 1.01,
     }
     return e[n.options.horizontal ? `offsetWidth` : `offsetHeight`];
   },
-  wn = (e, { adjustments: t = 0, behavior: n }, r) => {
-    var i, a;
-    let o = e + t;
-    (a = (i = r.scrollElement)?.scrollTo) == null ||
-      a.call(i, { [r.options.horizontal ? `left` : `top`]: o, behavior: n });
-  },
   Tn = (e, { adjustments: t = 0, behavior: n }, r) => {
     var i, a;
     let o = e + t;
     (a = (i = r.scrollElement)?.scrollTo) == null ||
       a.call(i, { [r.options.horizontal ? `left` : `top`]: o, behavior: n });
   },
-  En = class {
+  En = (e, { adjustments: t = 0, behavior: n }, r) => {
+    var i, a;
+    let o = e + t;
+    (a = (i = r.scrollElement)?.scrollTo) == null ||
+      a.call(i, { [r.options.horizontal ? `left` : `top`]: o, behavior: n });
+  },
+  Dn = class {
     constructor(e) {
       ((this.unsubs = []),
         (this.scrollElement = null),
@@ -420,10 +421,10 @@ var fn = (e, t) => Math.abs(e - t) < 1.01,
               scrollPaddingStart: 0,
               scrollPaddingEnd: 0,
               horizontal: !1,
-              getItemKey: hn,
-              rangeExtractor: gn,
+              getItemKey: gn,
+              rangeExtractor: _n,
               onChange: () => {},
-              measureElement: Cn,
+              measureElement: wn,
               initialRect: { width: 0, height: 0 },
               scrollMargin: 0,
               gap: 0,
@@ -442,7 +443,7 @@ var fn = (e, t) => Math.abs(e - t) < 1.01,
           var t, n;
           (n = (t = this.options).onChange) == null || n.call(t, this, e);
         }),
-        (this.maybeNotify = un(
+        (this.maybeNotify = dn(
           () => (
             this.calculateRange(),
             [
@@ -548,7 +549,7 @@ var fn = (e, t) => Math.abs(e - t) < 1.01,
               )[0]
             : void 0;
         }),
-        (this.getMeasurementOptions = un(
+        (this.getMeasurementOptions = dn(
           () => [
             this.options.count,
             this.options.paddingStart,
@@ -568,7 +569,7 @@ var fn = (e, t) => Math.abs(e - t) < 1.01,
           ),
           { key: !1 },
         )),
-        (this.getMeasurements = un(
+        (this.getMeasurements = dn(
           () => [this.getMeasurementOptions(), this.itemSizeCache],
           (
             {
@@ -612,7 +613,7 @@ var fn = (e, t) => Math.abs(e - t) < 1.01,
           },
           { key: !1, debug: () => this.options.debug },
         )),
-        (this.calculateRange = un(
+        (this.calculateRange = dn(
           () => [
             this.getMeasurements(),
             this.getSize(),
@@ -622,7 +623,7 @@ var fn = (e, t) => Math.abs(e - t) < 1.01,
           (e, t, n, r) =>
             (this.range =
               e.length > 0 && t > 0
-                ? On({
+                ? kn({
                     measurements: e,
                     outerSize: t,
                     scrollOffset: n,
@@ -631,7 +632,7 @@ var fn = (e, t) => Math.abs(e - t) < 1.01,
                 : null),
           { key: !1, debug: () => this.options.debug },
         )),
-        (this.getVirtualIndexes = un(
+        (this.getVirtualIndexes = dn(
           () => {
             let e = null,
               t = null,
@@ -701,7 +702,7 @@ var fn = (e, t) => Math.abs(e - t) < 1.01,
                   (this.observer.unobserve(e), this.elementsCache.delete(t));
               });
         }),
-        (this.getVirtualItems = un(
+        (this.getVirtualItems = dn(
           () => [this.getVirtualIndexes(), this.getMeasurements()],
           (e, t) => {
             let n = [];
@@ -716,7 +717,7 @@ var fn = (e, t) => Math.abs(e - t) < 1.01,
         (this.getVirtualItemForOffset = (e) => {
           let t = this.getMeasurements();
           if (t.length !== 0)
-            return dn(t[Dn(0, t.length - 1, (e) => dn(t[e]).start, e)]);
+            return fn(t[On(0, t.length - 1, (e) => fn(t[e]).start, e)]);
         }),
         (this.getOffsetForAlignment = (e, t, n = 0) => {
           let r = this.getSize(),
@@ -780,7 +781,7 @@ var fn = (e, t) => Math.abs(e - t) < 1.01,
                   let t = this.getScrollOffset(),
                     n = this.getOffsetForIndex(e, o);
                   n
-                    ? fn(n[0], t) || a(o)
+                    ? pn(n[0], t) || a(o)
                     : console.warn(`Failed to get offset for index:`, e);
                 }));
             },
@@ -834,7 +835,7 @@ var fn = (e, t) => Math.abs(e - t) < 1.01,
         this.setOptions(e));
     }
   },
-  Dn = (e, t, n, r) => {
+  On = (e, t, n, r) => {
     for (; e <= t;) {
       let i = ((e + t) / 2) | 0,
         a = n(i);
@@ -844,11 +845,11 @@ var fn = (e, t) => Math.abs(e - t) < 1.01,
     }
     return e > 0 ? e - 1 : 0;
   };
-function On({ measurements: e, outerSize: t, scrollOffset: n, lanes: r }) {
+function kn({ measurements: e, outerSize: t, scrollOffset: n, lanes: r }) {
   let i = e.length - 1,
     a = (t) => e[t].start;
   if (e.length <= r) return { startIndex: 0, endIndex: i };
-  let o = Dn(0, i, a, n),
+  let o = On(0, i, a, n),
     s = o;
   if (r === 1) for (; s < i && e[s].end < n + t;) s++;
   else if (r > 1) {
@@ -867,51 +868,51 @@ function On({ measurements: e, outerSize: t, scrollOffset: n, lanes: r }) {
   return { startIndex: o, endIndex: s };
 }
 var Y = e(a(), 1),
-  kn = e(n(), 1),
-  An = typeof document < `u` ? Y.useLayoutEffect : Y.useEffect;
-function jn(e) {
+  An = e(n(), 1),
+  jn = typeof document < `u` ? Y.useLayoutEffect : Y.useEffect;
+function Mn(e) {
   let t = Y.useReducer(() => ({}), {})[1],
     n = {
       ...e,
       onChange: (n, r) => {
         var i;
-        (r ? (0, kn.flushSync)(t) : t(),
+        (r ? (0, An.flushSync)(t) : t(),
           (i = e.onChange) == null || i.call(e, n, r));
       },
     },
-    [r] = Y.useState(() => new En(n));
+    [r] = Y.useState(() => new Dn(n));
   return (
-    r.setOptions(n), An(() => r._didMount(), []), An(() => r._willUpdate()), r
+    r.setOptions(n), jn(() => r._didMount(), []), jn(() => r._willUpdate()), r
   );
 }
-function Mn(e) {
-  return jn({
-    observeElementRect: _n,
-    observeElementOffset: xn,
-    scrollToFn: Tn,
+function Nn(e) {
+  return Mn({
+    observeElementRect: vn,
+    observeElementOffset: Sn,
+    scrollToFn: En,
     ...e,
   });
 }
-function Nn(e) {
-  return jn({
+function Pn(e) {
+  return Mn({
     getScrollElement: () => (typeof document < `u` ? window : null),
-    observeElementRect: yn,
-    observeElementOffset: Sn,
-    scrollToFn: wn,
+    observeElementRect: bn,
+    observeElementOffset: Cn,
+    scrollToFn: Tn,
     initialOffset: () => (typeof document < `u` ? window.scrollY : 0),
     ...e,
   });
 }
-var Pn = `F0yrVzJ4EkQ-`,
-  Fn = `EYebA7kYJcU-`,
-  In = `kTBEffSCimA-`,
-  Ln = new URL(
+var Fn = `F0yrVzJ4EkQ-`,
+  In = `EYebA7kYJcU-`,
+  Ln = `kTBEffSCimA-`,
+  Rn = new URL(
     `../../../images/applications/store/defaultappimage.png?v=valveisgoodatcaching`,
     import.meta.url,
   ).href,
-  Rn = `k03Dln9WiwM-`,
+  zn = `k03Dln9WiwM-`,
   X = u(),
-  zn = Y.memo(function (e) {
+  Bn = Y.memo(function (e) {
     let {
         virtualizer: t,
         bDynamic: n,
@@ -925,7 +926,7 @@ var Pn = `F0yrVzJ4EkQ-`,
         (e, n, i) => (t.scrollToIndex(a, { align: r }), !0),
         [t, a, r],
       );
-    return (0, X.jsx)(M, {
+    return (0, X.jsx)(A, {
       ref: n ? t.measureElement : void 0,
       navKey: `VirtualizedListIndex-${a}`,
       "data-index": a,
@@ -935,8 +936,8 @@ var Pn = `F0yrVzJ4EkQ-`,
       children: s(a),
     });
   });
-function Bn(e) {
-  return at(
+function Vn(e) {
+  return lt(
     (t) => {
       if (!t) return;
       let n = new t.ownerDocument.defaultView.ResizeObserver((t) => {
@@ -952,13 +953,13 @@ function Bn(e) {
     [e],
   );
 }
-function Vn(e, t) {
+function Hn(e, t) {
   let n = e.getBoundingClientRect().top;
   return t
     ? n - t.getBoundingClientRect().top - t.clientTop + t.scrollTop
     : n + (e.ownerDocument.defaultView?.scrollY ?? 0);
 }
-var Hn = Y.forwardRef(function (e, t) {
+var Un = Y.forwardRef(function (e, t) {
   let {
       nRows: n,
       nItemHeight: r,
@@ -987,8 +988,8 @@ var Hn = Y.forwardRef(function (e, t) {
     ne = Y.useCallback(
       (e) => {
         if (!e) return;
-        let t = ft(e, `y`),
-          n = Vn(e, d == `window` ? null : t),
+        let t = Le(e, `y`),
+          n = Hn(e, d == `window` ? null : t),
           r = t?.getBoundingClientRect(),
           i = () => {
             (d != `window` &&
@@ -1010,16 +1011,16 @@ var Hn = Y.forwardRef(function (e, t) {
     ),
     re = Y.useRef(x);
   re.current = x;
-  let ie = Bn(
+  let ie = Vn(
       Y.useCallback(() => {
         if (!E.current) return;
-        let e = Vn(E.current, re.current);
+        let e = Hn(E.current, re.current);
         (0, Y.startTransition)(() => {
           T(e);
         });
       }, []),
     ),
-    ae = fe(ne, E, ie, t),
+    ae = St(ne, E, ie, t),
     D = {
       nRows: n,
       nItemHeight: r,
@@ -1038,25 +1039,25 @@ var Hn = Y.forwardRef(function (e, t) {
       initialOffset: _,
       onOffsetChange: v,
     };
-  return (0, X.jsx)(M, {
+  return (0, X.jsx)(A, {
     className: u,
     ref: ae,
     ...y,
     children: (0, X.jsxs)(Y.Suspense, {
       children: [
         b === `element` &&
-          (0, X.jsx)(qn, {
+          (0, X.jsx)(Jn, {
             ...D,
             nScrollMargin: w,
             elScrollable: x,
             rectScrollable: C,
           }),
-        b === `window` && (0, X.jsx)(Kn, { ...D, nScrollMargin: w }),
+        b === `window` && (0, X.jsx)(qn, { ...D, nScrollMargin: w }),
       ],
     }),
   });
 });
-function Un(e, t, n) {
+function Wn(e, t, n) {
   Y.useEffect(() => {
     n ||
       (0, Y.startTransition)(() => {
@@ -1064,7 +1065,7 @@ function Un(e, t, n) {
       });
   }, [e, t, n]);
 }
-function Wn(e, t, n) {
+function Gn(e, t, n) {
   if (!t) return `first`;
   let r = e.options.scrollMargin,
     i = r + e.getTotalSize(),
@@ -1075,28 +1076,28 @@ function Wn(e, t, n) {
       ? `last`
       : `all`;
 }
-function Gn(e, t, n) {
+function Kn(e, t, n) {
   let [, r] = (0, Y.useState)(0),
     i = Y.useRef({ bPositionKnown: t, nMargin: n, eRowWindow: `all` });
   ((i.current.bPositionKnown = t), (i.current.nMargin = n));
   let a = Y.useCallback(
     (e, t) =>
-      Xn(e, (n, a) => {
+      Zn(e, (n, a) => {
         t(n, a);
         let { bPositionKnown: o, nMargin: s, eRowWindow: c } = i.current;
-        Wn(e, o, s) != c && r((e) => e + 1);
+        Gn(e, o, s) != c && r((e) => e + 1);
       }),
     [],
   );
   return {
-    observeElementOffset: e ? a : Xn,
+    observeElementOffset: e ? a : Zn,
     fnGetRowWindow: (r) => {
-      let a = e ? Wn(r, t, n) : `all`;
+      let a = e ? Gn(r, t, n) : `all`;
       return ((i.current.eRowWindow = a), a);
     },
   };
 }
-function Kn(e) {
+function qn(e) {
   let {
     nScrollMargin: t,
     nRows: n,
@@ -1111,10 +1112,10 @@ function Kn(e) {
     bNoOverscanOffscreen: d,
     bBrowserScrollAnchoring: f,
   } = e;
-  Ae();
+  We();
   let p = r + i,
-    { observeElementOffset: m, fnGetRowWindow: h } = Gn(d, t !== void 0, a * p),
-    g = Nn({
+    { observeElementOffset: m, fnGetRowWindow: h } = Kn(d, t !== void 0, a * p),
+    g = Pn({
       count: n,
       scrollMargin: t,
       estimateSize: Y.useCallback(() => p, [p]),
@@ -1124,7 +1125,7 @@ function Kn(e) {
       initialOffset: o ?? (() => window.scrollY),
       initialRect: void 0,
       observeElementOffset: m,
-      observeElementRect: Zn,
+      observeElementRect: Qn,
       onChange(e, t) {
         s?.(e.scrollOffset);
       },
@@ -1132,11 +1133,11 @@ function Kn(e) {
   return (
     (g.shouldAdjustScrollPositionOnItemSizeChange = (e) =>
       !f && t !== void 0 && e.start < (g.scrollOffset ?? 0)),
-    Un(g, p, u),
-    (0, X.jsx)(Jn, { ...e, virtualizer: g, eRowWindow: h(g) })
+    Wn(g, p, u),
+    (0, X.jsx)(Yn, { ...e, virtualizer: g, eRowWindow: h(g) })
   );
 }
-function qn(e) {
+function Jn(e) {
   let {
       nRows: t,
       nScrollMargin: n,
@@ -1154,13 +1155,13 @@ function qn(e) {
       bBrowserScrollAnchoring: m,
     } = e,
     h = a + o,
-    g = Ae(),
-    { observeElementOffset: _, fnGetRowWindow: v } = Gn(
+    g = We(),
+    { observeElementOffset: _, fnGetRowWindow: v } = Kn(
       p,
       r !== void 0 && n !== void 0,
       s * h,
     ),
-    y = Mn({
+    y = Nn({
       count: t,
       scrollMargin: n ?? 0,
       getScrollElement: () => (
@@ -1182,7 +1183,7 @@ function qn(e) {
           },
       initialOffset: c,
       observeElementOffset: _,
-      observeElementRect: Qn,
+      observeElementRect: $n,
       onChange(e, t) {
         l?.(e.scrollOffset);
       },
@@ -1190,11 +1191,11 @@ function qn(e) {
   return (
     (y.shouldAdjustScrollPositionOnItemSizeChange = (e) =>
       !m && r !== void 0 && e.start < (y.scrollOffset ?? 0)),
-    Un(y, h, f),
-    (0, X.jsx)(Jn, { ...e, virtualizer: y, eRowWindow: v(y) })
+    Wn(y, h, f),
+    (0, X.jsx)(Yn, { ...e, virtualizer: y, eRowWindow: v(y) })
   );
 }
-function Jn(e) {
+function Yn(e) {
   let {
       virtualizer: t,
       eRowWindow: n,
@@ -1212,9 +1213,9 @@ function Jn(e) {
     u = n == `all` ? c : l ? [l] : [],
     d = u.length ? u[0].start - t.options.scrollMargin : 0,
     f = Math.max(0, t.getTotalSize());
-  return (0, X.jsx)(M, {
+  return (0, X.jsx)(A, {
     "flow-children": `column`,
-    navEntryPreferPosition: be.MAINTAIN_Y,
+    navEntryPreferPosition: dt.MAINTAIN_Y,
     style: { height: `${f}px`, width: `100%`, position: `relative` },
     children: (0, X.jsx)(`div`, {
       style: {
@@ -1226,7 +1227,7 @@ function Jn(e) {
       },
       children: u.map((e) =>
         (0, X.jsx)(
-          zn,
+          Bn,
           {
             virtualizer: t,
             bDynamic: a,
@@ -1242,7 +1243,7 @@ function Jn(e) {
     }),
   });
 }
-function Yn(e) {
+function Xn(e) {
   return (...t) => {
     queueMicrotask(() => {
       (0, Y.startTransition)(() => {
@@ -1251,14 +1252,14 @@ function Yn(e) {
     });
   };
 }
-function Xn(e, t) {
+function Zn(e, t) {
   let n = e.scrollElement;
   if (!n) return;
   let r;
   r =
     `scrollX` in n
-      ? Yn((r) => t(n[e.options.horizontal ? `scrollX` : `scrollY`], r))
-      : Yn((r) => t(n[e.options.horizontal ? `scrollLeft` : `scrollTop`], r));
+      ? Xn((r) => t(n[e.options.horizontal ? `scrollX` : `scrollY`], r))
+      : Xn((r) => t(n[e.options.horizontal ? `scrollLeft` : `scrollTop`], r));
   let i = () => r(!0),
     a = () => r(!1);
   return (
@@ -1271,10 +1272,10 @@ function Xn(e, t) {
     }
   );
 }
-function Zn(e, t) {
+function Qn(e, t) {
   let n = e.scrollElement;
   if (!n) return;
-  let r = Yn(() => t({ width: n.innerWidth, height: n.innerHeight }));
+  let r = Xn(() => t({ width: n.innerWidth, height: n.innerHeight }));
   return (
     r(),
     n.addEventListener(`resize`, r, { passive: !0 }),
@@ -1283,10 +1284,10 @@ function Zn(e, t) {
     }
   );
 }
-function Qn(e, t) {
+function $n(e, t) {
   let n = e.scrollElement;
   if (!n) return;
-  let r = Yn((e) =>
+  let r = Xn((e) =>
     t({ width: Math.round(e.width), height: Math.round(e.height) }),
   );
   r(n.getBoundingClientRect());
@@ -1307,7 +1308,7 @@ function Qn(e, t) {
     }
   );
 }
-function $n(e) {
+function er(e) {
   let {
       idxStart: t,
       idxEnd: n,
@@ -1318,13 +1319,13 @@ function $n(e) {
     } = e,
     s = [];
   for (let e = t; e < n; e++) s.push(r(e, a));
-  return (0, X.jsx)(M, {
-    className: Rn,
+  return (0, X.jsx)(A, {
+    className: zn,
     style: { height: i, gap: o },
     children: s,
   });
 }
-function er(e) {
+function tr(e) {
   let {
       nItems: t,
       renderItem: n,
@@ -1349,15 +1350,15 @@ function er(e) {
       },
       [s],
     ),
-    m = gt(p);
-  return (0, X.jsx)(Hn, {
+    m = Et(p);
+  return (0, X.jsx)(Un, {
     ref: m,
     nRows: u,
     nItemHeight: f,
     nRowGap: o,
     renderItem: (e) =>
       (0, X.jsx)(
-        $n,
+        er,
         {
           idxStart: e * i,
           idxEnd: Math.min(t, (e + 1) * i),
@@ -1370,11 +1371,11 @@ function er(e) {
       ),
   });
 }
-var tr = e(o(), 1);
-function nr(e) {
+var nr = e(o(), 1);
+function rr(e) {
   let { app: t, width: n, index: r, renderItem: i } = e,
     [a, o] = Y.useState(`loading`),
-    s = Be(t.appid);
+    s = Ee(t.appid);
   if (s === void 0) return null;
   let c = a == `error` || !s,
     l;
@@ -1383,75 +1384,75 @@ function nr(e) {
       ? (0, X.jsxs)(X.Fragment, {
           children: [
             (0, X.jsx)(`img`, {
-              className: Fn,
-              src: Ln,
+              className: In,
+              src: Rn,
               alt: t.name,
               loading: `lazy`,
             }),
-            (0, X.jsx)(`div`, { className: In, children: t.name }),
+            (0, X.jsx)(`div`, { className: Ln, children: t.name }),
           ],
         })
       : (0, X.jsx)(`img`, {
-          className: Fn,
+          className: In,
           src: s,
           alt: t.name,
           onLoad: () => o(`loaded`),
           onError: () => o(`error`),
         })),
     i(t, r, {
-      className: (0, tr.default)(Pn, (c || a == `loaded`) && `VrF8YC9c1R8-`),
+      className: (0, nr.default)(Fn, (c || a == `loaded`) && `VrF8YC9c1R8-`),
       style: { width: n },
       fnScrollIntoViewHandler: () => !0,
       children: l,
     })
   );
 }
-function rr(e) {
+function ir(e) {
   let { rgApps: t, renderItem: n, ...r } = e,
     i = Y.useCallback(
       (e, r) => {
         let i = t[e];
         return (0, X.jsx)(
-          nr,
+          rr,
           { app: i, width: r, index: e, renderItem: n },
           i.appid,
         );
       },
       [t, n],
     );
-  return (0, X.jsx)(er, {
+  return (0, X.jsx)(tr, {
     nItems: t.length,
     renderItem: i,
     nAspectRatio: 600 / 900,
     ...r,
   });
 }
-var ir = `Y40SQPXX5oQ-`,
-  ar = `zCRrFtmBzfE-`,
-  or = `L5LbiQQqjag-`,
-  sr = `qmn8k6ba2eU-`,
-  cr = `KoZvs-2luog-`,
-  lr = `cuyTu9NS4KM-`,
-  ur = `iWLBT-TcMv4-`,
-  dr = `niLIWmhI1js-`,
-  fr = `oopo3Ku8mhg-`,
-  pr = `CxU4ntOFsQQ-`,
-  mr = `_9osVXUhcbdU-`,
-  hr = `NIvLAfv4LAU-`,
-  gr = `GlXtC9FjEn0-`,
-  _r = `giqUsooCFVw-`,
-  vr = `p3HBhguzwZk-`,
-  yr = `j4i41f9JjvI-`,
-  br = `O3Jk02D0k5M-`,
-  xr = `lZjvDTc7fbY-`,
-  Sr = `BWetszd5oQ8-`,
-  Cr = `G57tn4BJPXw-`;
-function wr(e) {
+var ar = `Y40SQPXX5oQ-`,
+  or = `zCRrFtmBzfE-`,
+  sr = `L5LbiQQqjag-`,
+  cr = `qmn8k6ba2eU-`,
+  lr = `KoZvs-2luog-`,
+  ur = `cuyTu9NS4KM-`,
+  dr = `iWLBT-TcMv4-`,
+  fr = `niLIWmhI1js-`,
+  pr = `oopo3Ku8mhg-`,
+  mr = `CxU4ntOFsQQ-`,
+  hr = `_9osVXUhcbdU-`,
+  gr = `NIvLAfv4LAU-`,
+  _r = `GlXtC9FjEn0-`,
+  vr = `giqUsooCFVw-`,
+  yr = `p3HBhguzwZk-`,
+  br = `j4i41f9JjvI-`,
+  xr = `O3Jk02D0k5M-`,
+  Sr = `lZjvDTc7fbY-`,
+  Cr = `BWetszd5oQ8-`,
+  wr = `G57tn4BJPXw-`;
+function Tr(e) {
   return {
     queryKey: [`communitypreferences`],
     queryFn: async () => {
-      let t = mt.Init(xt),
-        n = await Ot.GetCommunityPreferences(e, t);
+      let t = Ie.Init(ke),
+        n = await ot.GetCommunityPreferences(e, t);
       if (n.GetEResult() != 1)
         throw Error(
           `Error from GetCommunityPreferences: ${n.GetEResult()} ${n.GetErrorMessage()}`,
@@ -1462,22 +1463,22 @@ function wr(e) {
   };
 }
 function Z() {
-  let e = Mt();
-  return d(wr(e));
-}
-function Tr(e) {
-  return (0, X.jsx)(Oe, {});
+  let e = xe();
+  return d({ ...Tr(e), enabled: be.logged_in });
 }
 function Er(e) {
-  return (0, X.jsx)(Me, {});
+  return (0, X.jsx)(Pt, {});
 }
 function Dr(e) {
-  return (0, X.jsx)(`div`, {
-    className: j(gr, e.className),
-    children: e.role == 2 ? (0, X.jsx)(Er, {}) : (0, X.jsx)(Tr, {}),
-  });
+  return (0, X.jsx)(he, {});
 }
 function Or(e) {
+  return (0, X.jsx)(`div`, {
+    className: P(_r, e.className),
+    children: e.role == 2 ? (0, X.jsx)(Dr, {}) : (0, X.jsx)(Er, {}),
+  });
+}
+function kr(e) {
   let { steamid: t } = e,
     n = C(t),
     r = D(),
@@ -1494,7 +1495,7 @@ function Or(e) {
     ],
   });
 }
-function kr(e) {
+function Ar(e) {
   let { role: t, persona: n, isSelf: r } = e,
     i = e.size || `Large`,
     a = D(),
@@ -1504,7 +1505,7 @@ function kr(e) {
   return (0, X.jsxs)(X.Fragment, {
     children: [
       (0, X.jsxs)(`div`, {
-        className: _r,
+        className: vr,
         children: [
           (0, X.jsx)(J, {
             className: void 0,
@@ -1512,8 +1513,8 @@ function kr(e) {
             size: i,
             statusPosition: `right`,
           }),
-          (0, X.jsx)(an, {
-            className: vr,
+          (0, X.jsx)(on, {
+            className: yr,
             bIsSelf: r,
             bHideStatus: !1,
             bHidePersona: !1,
@@ -1527,56 +1528,56 @@ function kr(e) {
         ],
       }),
       (0, X.jsxs)(`div`, {
-        className: yr,
+        className: br,
         children: [
-          (0, X.jsx)(Dr, { className: void 0, role: t }),
+          (0, X.jsx)(Or, { className: void 0, role: t }),
           (0, X.jsx)(`div`, {
-            className: br,
-            children: I(`#FamilyManagement_Role_${t}`),
+            className: xr,
+            children: B(`#FamilyManagement_Role_${t}`),
           }),
         ],
       }),
     ],
   });
 }
-function Ar(e) {
-  let t = (0, Y.useContext)(Xt);
+function jr(e) {
+  let t = (0, Y.useContext)(Zt);
   return t.errorMessage
-    ? (0, X.jsx)(`div`, { className: xr, children: t.errorMessage })
+    ? (0, X.jsx)(`div`, { className: Sr, children: t.errorMessage })
     : null;
 }
-function jr(e) {
+function Mr(e) {
   let { persona: t, role: n, invitePending: r } = e,
-    i = O() == t.GetSteamIDAsString();
+    i = k() == t.GetSteamIDAsString();
   return (0, X.jsxs)(`div`, {
-    className: Sr,
+    className: Cr,
     children: [
-      (0, X.jsx)(kr, { role: n, persona: t, isSelf: i }),
+      (0, X.jsx)(Ar, { role: n, persona: t, isSelf: i }),
       r &&
         (0, X.jsx)(`div`, {
           className: `AlTotQVWTmI-`,
-          children: I(`#FamilyManagement_InvitePending`),
+          children: B(`#FamilyManagement_InvitePending`),
         }),
       i &&
         (0, X.jsx)(`span`, {
           className: `BeFK8ZlH3Wk-`,
-          children: I(`#FamilyManagement_Me`),
+          children: B(`#FamilyManagement_Me`),
         }),
     ],
   });
 }
-function Mr(e, t) {
+function Nr(e, t) {
   return new URLSearchParams(e.search).get(t);
 }
-var Nr = `invitation`,
-  Pr = `nonce`;
-function Fr(e) {
+var Pr = `invitation`,
+  Fr = `nonce`;
+function Ir(e) {
   let { cooldownSecondsRemaining: t } = e;
   return (0, X.jsx)(`div`, {
-    className: hr,
-    children: I(
+    className: gr,
+    children: B(
       `#FamilyManagement_CooldownAllowed`,
-      Ze(Date.now() / 1e3 + t, {
+      et(Date.now() / 1e3 + t, {
         month: `long`,
         day: `numeric`,
         year: `numeric`,
@@ -1585,20 +1586,20 @@ function Fr(e) {
     ),
   });
 }
-function Ir(e) {
+function Lr(e) {
   let { inviterSteamID: n, familyGroupID: r, role: i, inviteID: a } = e,
-    o = O(),
-    s = Zt(r),
-    c = $t(r, o),
+    o = k(),
+    s = Qt(r),
+    c = en(r, o),
     l = C(n),
-    u = Jt(r, a),
+    u = Yt(r, a),
     [d, f] = (0, Y.useState)(!1),
     [m, h] = (0, Y.useState)(!1),
     [g, _] = (0, Y.useState)(``),
     { setErrorMessage: v } = H();
   U(l, `#FamilyManagement_ErrorLoadFamilyInviteGeneric`);
   let b = p(),
-    ee = !!Mr(t(), Nr);
+    ee = !!Nr(t(), Pr);
   (q(s, `#FamilyManagement_ErrorAcceptInvite`, K.k_EFamilyQueryJoinFamily),
     q(
       c,
@@ -1614,14 +1615,14 @@ function Ir(e) {
   )
     return null;
   if (l.isLoading)
-    return (0, X.jsx)(`div`, { className: mr, children: (0, X.jsx)(y, {}) });
+    return (0, X.jsx)(`div`, { className: hr, children: (0, X.jsx)(y, {}) });
   let S = () => {
       (v(null),
         s.mutate(null, {
           onSuccess: (e) => {
             (e.cooldown_skip_granted() && h(!0),
               e.two_factor_method() === 1
-                ? R.IN_MOBILE_WEBVIEW
+                ? V.IN_MOBILE_WEBVIEW
                   ? (window.location.href = `steammobile://confirmations?first_of_type=11`)
                   : f(`awaitmobile2fa`)
                 : e.two_factor_method() === 2
@@ -1637,45 +1638,45 @@ function Ir(e) {
     T = () => f(!1),
     E = () => b.push(`/account/familymanagement`);
   return (0, X.jsxs)(`div`, {
-    className: ir,
+    className: ar,
     children: [
-      (0, X.jsxs)(B, {
+      (0, X.jsxs)(L, {
         active: !!d,
         children: [
           d === `explanation` &&
-            (0, X.jsxs)(V, {
-              title: I(`#FamilyManagement_RoleDescriptionLongHeader_${i}`),
+            (0, X.jsxs)(O, {
+              title: B(`#FamilyManagement_RoleDescriptionLongHeader_${i}`),
               closeModal: T,
               children: [
-                i === 1 ? (0, X.jsx)(Lr, {}) : (0, X.jsx)(Rr, {}),
-                (0, X.jsx)(P, {
+                i === 1 ? (0, X.jsx)(Rr, {}) : (0, X.jsx)(zr, {}),
+                (0, X.jsx)(z, {
                   onClick: T,
-                  children: I(`#FamilyManagement_Close`),
+                  children: B(`#FamilyManagement_Close`),
                 }),
               ],
             }),
           d === `confirm` &&
-            (0, X.jsx)(A, {
+            (0, X.jsx)(M, {
               closeModal: T,
               onCancel: T,
               onOK: S,
-              strTitle: I(`#FamilyManagement_ConfirmJoinDialog`),
-              children: et(
+              strTitle: B(`#FamilyManagement_ConfirmJoinDialog`),
+              children: rt(
                 `#FamilyManagement_ConfirmJoin_${i}`,
                 (0, X.jsx)(`b`, {}),
               ),
             }),
           d === `awaitmobile2fa` &&
-            (0, X.jsxs)(V, {
-              title: I(`#FamilyManagement_Await2FAForJoin_Header`),
+            (0, X.jsxs)(O, {
+              title: B(`#FamilyManagement_Await2FAForJoin_Header`),
               closeModal: E,
               children: [
                 (0, X.jsx)(`div`, {
                   className: `NIvLAfv4LAU-`,
-                  children: I(
+                  children: B(
                     ((e) =>
                       e
-                        ? R.IN_MOBILE_WEBVIEW
+                        ? V.IN_MOBILE_WEBVIEW
                           ? `#FamilyManagement_Await2FAForJoin_Description_Mobile_MobileApp`
                           : `#FamilyManagement_Await2FAForJoin_Description_Mobile`
                         : `#FamilyManagement_Await2FAForJoin_Description_Email`)(
@@ -1684,82 +1685,82 @@ function Ir(e) {
                   ),
                 }),
                 m &&
-                  (0, X.jsx)(Fr, {
+                  (0, X.jsx)(Ir, {
                     cooldownSecondsRemaining:
                       x.data.cooldown_seconds_remaining(),
                   }),
                 m &&
                   (0, X.jsx)(`div`, {
                     className: `NIvLAfv4LAU-`,
-                    children: I(`#FamilyManagement_CooldownAllowed_2_Join`),
+                    children: B(`#FamilyManagement_CooldownAllowed_2_Join`),
                   }),
-                (0, X.jsx)(P, {
+                (0, X.jsx)(z, {
                   onClick: E,
-                  children: I(`#FamilyManagement_Close`),
+                  children: B(`#FamilyManagement_Close`),
                 }),
               ],
             }),
           d === `awaitemail2fa` &&
-            (0, X.jsxs)(V, {
-              title: I(`#FamilyManagement_Await2FAForJoin_Header`),
+            (0, X.jsxs)(O, {
+              title: B(`#FamilyManagement_Await2FAForJoin_Header`),
               closeModal: E,
               children: [
                 i === 2 &&
-                  (0, X.jsxs)(M, {
+                  (0, X.jsxs)(A, {
                     className: `PYI2fW8ZVOY-`,
                     children: [
-                      (0, X.jsx)(M, {
+                      (0, X.jsx)(A, {
                         className: `NIvLAfv4LAU-`,
-                        children: I(
+                        children: B(
                           `#FamilyManagement_Await2FAForJoin_ChildWarning_1`,
                         ),
                       }),
-                      (0, X.jsx)(M, {
+                      (0, X.jsx)(A, {
                         className: `NIvLAfv4LAU-`,
-                        children: et(
+                        children: rt(
                           `#FamilyManagement_Await2FAForJoin_ChildWarning_2`,
                           (0, X.jsx)(`a`, {
-                            href: `${R.HELP_BASE_URL}/wizard/HelpChangePassword`,
+                            href: `${V.HELP_BASE_URL}/wizard/HelpChangePassword`,
                           }),
                         ),
                       }),
                     ],
                   }),
-                (0, X.jsx)(M, {
+                (0, X.jsx)(A, {
                   className: `NIvLAfv4LAU-`,
-                  children: I(
+                  children: B(
                     `#FamilyManagement_Await2FAForJoin_Description_Email`,
                   ),
                 }),
-                (0, X.jsx)(M, {
+                (0, X.jsx)(A, {
                   className: `e61iZLcZtvg-`,
-                  children: (0, X.jsx)(At, {
+                  children: (0, X.jsx)(ve, {
                     className: void 0,
                     type: `text`,
                     onChange: (e) => {
                       (_(e.target.value), v(null));
                     },
                     value: g,
-                    placeholder: I(
+                    placeholder: B(
                       `#FamilyManagement_Await2FAForJoin_InputPlaceholder`,
                     ),
                     maxLength: 128,
                   }),
                 }),
-                (0, X.jsxs)(M, {
+                (0, X.jsxs)(A, {
                   className: `_5ru43GZ9T0M-`,
                   children: [
-                    (0, X.jsx)(z, {
+                    (0, X.jsx)(F, {
                       onClick: async () => {
                         u.mutateAsync(g).then(E);
                       },
-                      children: I(
+                      children: B(
                         `#FamilyManagement_AwaitCodeFromEmail_Confirm`,
                       ),
                     }),
-                    (0, X.jsx)(P, {
+                    (0, X.jsx)(z, {
                       onClick: T,
-                      children: I(
+                      children: B(
                         `#FamilyManagement_AwaitCodeFromEmail_Cancel`,
                       ),
                     }),
@@ -1768,30 +1769,30 @@ function Ir(e) {
               ],
             }),
           d == `alreadyaccepted` &&
-            (0, X.jsxs)(V, {
-              title: I(`#FamilyManagement_AlreadyAccepted_Header`),
+            (0, X.jsxs)(O, {
+              title: B(`#FamilyManagement_AlreadyAccepted_Header`),
               closeModal: E,
               children: [
                 (0, X.jsx)(`div`, {
                   className: `NIvLAfv4LAU-`,
-                  children: I(`#FamilyManagement_AlreadyAccepted_Text`),
+                  children: B(`#FamilyManagement_AlreadyAccepted_Text`),
                 }),
-                (0, X.jsx)(P, {
+                (0, X.jsx)(z, {
                   onClick: E,
-                  children: I(`#FamilyManagement_Close`),
+                  children: B(`#FamilyManagement_Close`),
                 }),
               ],
             }),
         ],
       }),
       (0, X.jsxs)(`div`, {
-        className: ar,
+        className: or,
         children: [
           (0, X.jsx)(`a`, {
             className: void 0,
             href: w.GetCommunityProfileURL(),
             children: (0, X.jsx)(J, {
-              className: or,
+              className: sr,
               persona: w,
               size: `Large`,
               statusPosition: `right`,
@@ -1799,7 +1800,7 @@ function Ir(e) {
           }),
           (0, X.jsx)(`div`, {
             className: void 0,
-            children: L(
+            children: R(
               i === 1
                 ? `#FamilyManagement_PendingFamilyInviteInviteText_Adult`
                 : `#FamilyManagement_PendingFamilyInviteInviteText_Child`,
@@ -1807,17 +1808,17 @@ function Ir(e) {
                 className: void 0,
                 href: w.GetCommunityProfileURL(),
                 children: (0, X.jsx)(`span`, {
-                  className: sr,
+                  className: cr,
                   children: w?.m_strPlayerName,
                 }),
               }),
               (0, X.jsxs)(`div`, {
-                className: lr,
+                className: ur,
                 children: [
-                  (0, X.jsx)(Dr, { className: cr, role: i }),
+                  (0, X.jsx)(Or, { className: lr, role: i }),
                   (0, X.jsx)(`span`, {
-                    className: ur,
-                    children: I(`#FamilyManagement_Role_${i}`),
+                    className: dr,
+                    children: B(`#FamilyManagement_Role_${i}`),
                   }),
                 ],
               }),
@@ -1829,7 +1830,7 @@ function Ir(e) {
         (0, X.jsx)(`div`, {
           className: `zvWwBXuj4Us-`,
           children: (0, X.jsx)(`p`, {
-            children: et(
+            children: rt(
               `#FamilyManagement_RoleDescriptionShort_Adult`,
               (0, X.jsx)(`span`, { className: `iWLBT-TcMv4-` }),
               (0, X.jsx)(`a`, {
@@ -1844,7 +1845,7 @@ function Ir(e) {
           className: `zvWwBXuj4Us-`,
           children: [
             (0, X.jsx)(`p`, {
-              children: et(
+              children: rt(
                 `#FamilyManagement_RoleDescriptionShort_Child`,
                 (0, X.jsx)(`span`, { className: `iWLBT-TcMv4-` }),
                 (0, X.jsx)(`a`, {
@@ -1857,52 +1858,30 @@ function Ir(e) {
               className: `y1l6NhH-DV4-`,
               children: [
                 (0, X.jsx)(`li`, {
-                  children: I(`#FamilyManagement_RoleDescriptionShort_Child_1`),
+                  children: B(`#FamilyManagement_RoleDescriptionShort_Child_1`),
                 }),
                 (0, X.jsx)(`li`, {
-                  children: I(`#FamilyManagement_RoleDescriptionShort_Child_2`),
+                  children: B(`#FamilyManagement_RoleDescriptionShort_Child_2`),
                 }),
                 (0, X.jsx)(`li`, {
-                  children: I(`#FamilyManagement_RoleDescriptionShort_Child_3`),
+                  children: B(`#FamilyManagement_RoleDescriptionShort_Child_3`),
                 }),
               ],
             }),
           ],
         }),
       (0, X.jsxs)(`div`, {
-        className: dr,
+        className: fr,
         children: [
-          (0, X.jsx)(P, {
-            className: fr,
-            onClick: () => f(`confirm`),
-            children: I(`#FamilyManagement_AcceptInviteButton`),
-          }),
-          (0, X.jsx)(P, {
+          (0, X.jsx)(z, {
             className: pr,
+            onClick: () => f(`confirm`),
+            children: B(`#FamilyManagement_AcceptInviteButton`),
+          }),
+          (0, X.jsx)(z, {
+            className: mr,
             onClick: te,
-            children: I(`#FamilyManagement_DeclineInviteButton`),
-          }),
-        ],
-      }),
-    ],
-  });
-}
-function Lr() {
-  return (0, X.jsxs)(`div`, {
-    className: j(`account_settings_container`),
-    children: [
-      (0, X.jsx)(`p`, { children: I(`#FamilyManagement_AdultDescription_1`) }),
-      (0, X.jsx)(`p`, { children: I(`#FamilyManagement_AdultDescription_2`) }),
-      (0, X.jsxs)(`ul`, {
-        children: [
-          (0, X.jsx)(`li`, {
-            children: I(`#FamilyManagement_AdultDescription_3`),
-          }),
-          (0, X.jsx)(`li`, {
-            children: I(`#FamilyManagement_AdultDescription_4`),
-          }),
-          (0, X.jsx)(`li`, {
-            children: I(`#FamilyManagement_AdultDescription_5`),
+            children: B(`#FamilyManagement_DeclineInviteButton`),
           }),
         ],
       }),
@@ -1911,70 +1890,92 @@ function Lr() {
 }
 function Rr() {
   return (0, X.jsxs)(`div`, {
-    className: j(`account_settings_container`),
+    className: P(`account_settings_container`),
     children: [
-      (0, X.jsx)(`p`, { children: I(`#FamilyManagement_ChildDescription_1`) }),
+      (0, X.jsx)(`p`, { children: B(`#FamilyManagement_AdultDescription_1`) }),
+      (0, X.jsx)(`p`, { children: B(`#FamilyManagement_AdultDescription_2`) }),
       (0, X.jsxs)(`ul`, {
         children: [
           (0, X.jsx)(`li`, {
-            children: I(`#FamilyManagement_ChildDescription_2`),
+            children: B(`#FamilyManagement_AdultDescription_3`),
           }),
           (0, X.jsx)(`li`, {
-            children: I(`#FamilyManagement_ChildDescription_3`),
+            children: B(`#FamilyManagement_AdultDescription_4`),
           }),
           (0, X.jsx)(`li`, {
-            children: I(`#FamilyManagement_ChildDescription_4`),
+            children: B(`#FamilyManagement_AdultDescription_5`),
           }),
         ],
       }),
-      (0, X.jsx)(`p`, { children: I(`#FamilyManagement_ChildDescription_5`) }),
     ],
   });
 }
-var zr = `familyid`,
-  Br = `invite`;
-function Vr() {
+function zr() {
+  return (0, X.jsxs)(`div`, {
+    className: P(`account_settings_container`),
+    children: [
+      (0, X.jsx)(`p`, { children: B(`#FamilyManagement_ChildDescription_1`) }),
+      (0, X.jsxs)(`ul`, {
+        children: [
+          (0, X.jsx)(`li`, {
+            children: B(`#FamilyManagement_ChildDescription_2`),
+          }),
+          (0, X.jsx)(`li`, {
+            children: B(`#FamilyManagement_ChildDescription_3`),
+          }),
+          (0, X.jsx)(`li`, {
+            children: B(`#FamilyManagement_ChildDescription_4`),
+          }),
+        ],
+      }),
+      (0, X.jsx)(`p`, { children: B(`#FamilyManagement_ChildDescription_5`) }),
+    ],
+  });
+}
+var Br = `familyid`,
+  Vr = `invite`;
+function Hr() {
   let e = p(),
     n = t(),
-    r = Mr(n, zr),
-    i = Mr(n, Br),
-    a = Mr(n, Pr);
+    r = Nr(n, Br),
+    i = Nr(n, Vr),
+    a = Nr(n, Fr);
   return (
-    Ht(r, i, a).mutate(null, {
+    Ut(r, i, a).mutate(null, {
       onSuccess: () => e.push(`/account/familymanagement`),
     }),
     (0, X.jsx)(y, {})
   );
 }
-var Hr = `GgRcoJkBp2M-`,
-  Ur = `zQlOx4nbipE-`,
-  Wr = `YbaWsmdnzFc-`,
-  Gr = `b-MA-Yvg7Qo-`,
-  Kr = `_2YQN1GiqfGk-`,
-  qr = `TmhoSaLpJFQ-`,
-  Jr = `xJTOQ481NXA-`,
-  Yr = `KR6LcgQwd0A-`,
-  Xr = `UUWCl9G6jT4-`,
-  Zr = `h4of3OtdDco-`,
-  Qr = `GKpyofqaoJw-`,
-  $r = `MBXSJd-rZFs-`,
-  ei = `sOxlykuOBOQ-`,
-  ti = `s7hRiIihIEs-`,
-  ni = `_4suPU-6CM1E-`,
-  ri = `Pjng-K5PwOk-`,
-  ii = `sL-vIk-k1rQ-`,
-  ai = `T5JpFOy8mno-`,
-  oi = `PXvDMnEMI9M-`,
-  si = `_4utYhFQr0cY-`,
-  ci = `_8tN8sPDXurg-`,
-  li = `FQcM42O2G1E-`;
-function ui(e) {
+var Ur = `GgRcoJkBp2M-`,
+  Wr = `zQlOx4nbipE-`,
+  Gr = `YbaWsmdnzFc-`,
+  Kr = `b-MA-Yvg7Qo-`,
+  qr = `_2YQN1GiqfGk-`,
+  Jr = `TmhoSaLpJFQ-`,
+  Yr = `xJTOQ481NXA-`,
+  Xr = `KR6LcgQwd0A-`,
+  Zr = `UUWCl9G6jT4-`,
+  Qr = `h4of3OtdDco-`,
+  $r = `GKpyofqaoJw-`,
+  ei = `MBXSJd-rZFs-`,
+  ti = `sOxlykuOBOQ-`,
+  ni = `s7hRiIihIEs-`,
+  ri = `_4suPU-6CM1E-`,
+  ii = `Pjng-K5PwOk-`,
+  ai = `sL-vIk-k1rQ-`,
+  oi = `T5JpFOy8mno-`,
+  si = `PXvDMnEMI9M-`,
+  ci = `_4utYhFQr0cY-`,
+  li = `_8tN8sPDXurg-`,
+  ui = `FQcM42O2G1E-`;
+function di(e) {
   return new URLSearchParams(e.search).get(`inviteuser`);
 }
-function di(e) {
+function fi(e) {
   let { familyGroupID: n } = e,
     r = t(),
-    [i, a] = (0, Y.useState)(ui(r)),
+    [i, a] = (0, Y.useState)(di(r)),
     [o, s] = (0, Y.useState)(i == null ? `splash` : `selectRole`),
     c = W(n),
     l =
@@ -1984,46 +1985,46 @@ function di(e) {
       (a(e), s(`selectRole`));
     };
   return o === `splash`
-    ? (0, X.jsx)(fi, { onClick: () => s(`selectMethod`) })
+    ? (0, X.jsx)(pi, { onClick: () => s(`selectMethod`) })
     : o === `selectMethod` && !l
-      ? (0, X.jsx)(mi, {
+      ? (0, X.jsx)(hi, {
           familyGroupID: n,
           onCancel: () => s(`splash`),
           onSelect: u,
         })
       : o === `selectMethod` && l
-        ? (0, X.jsx)(hi, {
+        ? (0, X.jsx)(gi, {
             slotCooldownSeconds: c.data.slot_cooldown_remaining_seconds(),
             familyGroupID: n,
             onCancel: () => s(`splash`),
             onSelect: u,
           })
         : o === `selectRole`
-          ? (0, X.jsx)(gi, {
+          ? (0, X.jsx)(_i, {
               familyGroupID: n,
               steamid: i,
               onCancel: () => s(`splash`),
             })
           : null;
 }
-function fi(e) {
+function pi(e) {
   return (0, X.jsx)(`div`, {
-    className: Hr,
-    children: (0, X.jsxs)(z, {
+    className: Ur,
+    children: (0, X.jsxs)(F, {
       noFocusRing: !1,
-      className: Ur,
+      className: Wr,
       onClick: e.onClick,
       children: [
-        Te({}),
-        (0, X.jsx)(`span`, { children: I(`#FamilyManagement_InviteAMember`) }),
+        Ge({}),
+        (0, X.jsx)(`span`, { children: B(`#FamilyManagement_InviteAMember`) }),
       ],
     }),
   });
 }
-function pi(e) {
+function mi(e) {
   let { familyGroupID: t, onSelect: n } = e,
     r = W(t),
-    i = qt(t),
+    i = Jt(t),
     a = ie();
   q(
     i,
@@ -2039,49 +2040,49 @@ function pi(e) {
     : (0, X.jsxs)(X.Fragment, {
         children: [
           (0, X.jsx)(`div`, {
-            className: qr,
-            children: I(`#FamilyManagement_PreviousUsers`),
+            className: Jr,
+            children: B(`#FamilyManagement_PreviousUsers`),
           }),
           i.isLoading
-            ? (0, X.jsx)(`div`, { className: li, children: (0, X.jsx)(y, {}) })
-            : (0, X.jsx)(bi, { steamids: o, onSelect: n }),
+            ? (0, X.jsx)(`div`, { className: ui, children: (0, X.jsx)(y, {}) })
+            : (0, X.jsx)(xi, { steamids: o, onSelect: n }),
         ],
       });
 }
-function mi(e) {
+function hi(e) {
   let { familyGroupID: t, onSelect: n, onCancel: r } = e;
   return (0, X.jsxs)(`div`, {
-    className: Wr,
+    className: Gr,
     children: [
-      (0, X.jsx)(ge, {
-        className: Kr,
+      (0, X.jsx)(jt, {
+        className: qr,
         onClick: r,
-        children: (0, X.jsx)(ct, {}),
+        children: (0, X.jsx)(Te, {}),
+      }),
+      (0, X.jsx)(`div`, {
+        className: Yr,
+        children: B(`#FamilyManagement_InviteAMember`),
       }),
       (0, X.jsx)(`div`, {
         className: Jr,
-        children: I(`#FamilyManagement_InviteAMember`),
+        children: B(`#FamilyManagement_InviteMethodText`),
       }),
-      (0, X.jsx)(`div`, {
-        className: qr,
-        children: I(`#FamilyManagement_InviteMethodText`),
+      (0, X.jsx)(A, {
+        className: Xr,
+        children: (0, X.jsx)(bi, { familyGroupID: t, onSelect: n }),
       }),
-      (0, X.jsx)(M, {
-        className: Yr,
-        children: (0, X.jsx)(yi, { familyGroupID: t, onSelect: n }),
-      }),
-      (0, X.jsx)(pi, { familyGroupID: t, onSelect: n }),
+      (0, X.jsx)(mi, { familyGroupID: t, onSelect: n }),
     ],
   });
 }
-function hi(e) {
+function gi(e) {
   let {
       familyGroupID: t,
       onSelect: n,
       onCancel: r,
       slotCooldownSeconds: i,
     } = e,
-    a = (0, Y.useRef)(Ze(Math.floor(new Date().getTime() / 1e3) + i, !1, !0)),
+    a = (0, Y.useRef)(et(Math.floor(new Date().getTime() / 1e3) + i, !1, !0)),
     o = W(t),
     s = ie();
   if (!s.isSuccess) return null;
@@ -2090,34 +2091,34 @@ function hi(e) {
     .map((e) => e.steamid())
     .filter((e) => s.data.indexOf(e) === -1);
   return (0, X.jsxs)(`div`, {
-    className: Wr,
+    className: Gr,
     children: [
-      (0, X.jsx)(ge, {
-        className: Kr,
+      (0, X.jsx)(jt, {
+        className: qr,
         noFocusRing: !1,
         onClick: r,
-        children: (0, X.jsx)(ct, {}),
+        children: (0, X.jsx)(Te, {}),
+      }),
+      (0, X.jsx)(`div`, {
+        className: Yr,
+        children: B(`#FamilyManagement_InviteAMember`),
       }),
       (0, X.jsx)(`div`, {
         className: Jr,
-        children: I(`#FamilyManagement_InviteAMember`),
+        children: B(`#FamilyManagement_CooldownAndReinvite`, a.current),
       }),
-      (0, X.jsx)(`div`, {
-        className: qr,
-        children: I(`#FamilyManagement_CooldownAndReinvite`, a.current),
-      }),
-      (0, X.jsx)(bi, { steamids: c, onSelect: n }),
+      (0, X.jsx)(xi, { steamids: c, onSelect: n }),
     ],
   });
 }
-function gi(e) {
+function _i(e) {
   let { familyGroupID: t, steamid: n, onCancel: r } = e,
     { setErrorMessage: i } = H(),
     a = C(n);
   U(a, `#FamilyManagement_ErrorLoadFamilyGeneric`);
   let [o, s] = (0, Y.useState)(0),
     [c, l] = (0, Y.useState)(null),
-    u = Wt(t, n, o);
+    u = Gt(t, n, o);
   q(u, `#FamilyManagement_ErrorInvite`, K.k_EFamilyQueryInviteToFamily);
   let d = () => {
     u.mutateAsync(null, {
@@ -2131,118 +2132,118 @@ function gi(e) {
     });
   };
   if (a.isLoading)
-    return (0, X.jsx)(`div`, { className: li, children: (0, X.jsx)(y, {}) });
+    return (0, X.jsx)(`div`, { className: ui, children: (0, X.jsx)(y, {}) });
   let f = a.data,
     p = (e) => {
       (i(``), s(e));
     };
   return (0, X.jsxs)(`div`, {
-    className: Gr,
+    className: Kr,
     children: [
-      (0, X.jsx)(B, {
+      (0, X.jsx)(L, {
         active: o !== 0,
         children:
           c === `awaitmobile2fa` || c === `awaitemail2fa`
-            ? (0, X.jsx)(_i, {
+            ? (0, X.jsx)(vi, {
                 onClose: r,
                 eMethod: c === `awaitemail2fa` ? 2 : 1,
               })
-            : (0, X.jsx)(vi, {
+            : (0, X.jsx)(yi, {
                 steamid: n,
                 role: o,
                 onCancel: () => s(0),
                 onConfirm: d,
               }),
       }),
-      (0, X.jsx)(M, {
-        className: Kr,
+      (0, X.jsx)(A, {
+        className: qr,
         onActivate: r,
-        children: (0, X.jsx)(ct, {}),
+        children: (0, X.jsx)(Te, {}),
       }),
       (0, X.jsxs)(`div`, {
-        className: Jr,
+        className: Yr,
         children: [
           (0, X.jsx)(`span`, {
-            className: Xr,
-            children: I(`#FamilyManagement_Invite`),
+            className: Zr,
+            children: B(`#FamilyManagement_Invite`),
           }),
           (0, X.jsx)(J, {
-            className: ri,
+            className: ii,
             persona: f,
             size: `Large`,
             statusPosition: `right`,
           }),
-          (0, X.jsx)(`div`, { className: Zr, children: f?.m_strPlayerName }),
+          (0, X.jsx)(`div`, { className: Qr, children: f?.m_strPlayerName }),
         ],
       }),
       (0, X.jsx)(`div`, {
-        className: qr,
-        children: I(`#FamilyManagement_ChooseRole`),
+        className: Jr,
+        children: B(`#FamilyManagement_ChooseRole`),
       }),
-      (0, X.jsxs)(M, {
-        className: Hr,
+      (0, X.jsxs)(A, {
+        className: Ur,
         children: [
-          (0, X.jsx)(Si, { role: 1, onSelect: () => p(1) }),
-          (0, X.jsx)(Si, { role: 2, onSelect: () => p(2) }),
+          (0, X.jsx)(Ci, { role: 1, onSelect: () => p(1) }),
+          (0, X.jsx)(Ci, { role: 2, onSelect: () => p(2) }),
         ],
       }),
-    ],
-  });
-}
-function _i(e) {
-  let { eMethod: t, onClose: n } = e,
-    r;
-  if (t === 1 && R.IN_MOBILE_WEBVIEW)
-    r = `#FamilyManagement_Await2FAForInvite_MobileAuth_InMobileApp`;
-  else if (t === 1) r = `#FamilyManagement_Await2FAForInvite_MobileAuth`;
-  else if (t === 2) r = `#FamilyManagement_Await2FAForInvite_EmailAuth`;
-  else return null;
-  return (0, X.jsxs)(A, {
-    bAlertDialog: !0,
-    onOK: n,
-    closeModal: n,
-    strTitle: I(`#FamilyManagement_ConfirmInviteTitle`),
-    children: [
-      (0, X.jsx)(Ar, {}),
-      (0, X.jsx)(`div`, { className: qr, children: I(r) }),
     ],
   });
 }
 function vi(e) {
-  let { onCancel: t, onConfirm: n, steamid: r, role: i } = e,
-    a = C(r).data;
-  return (0, X.jsxs)(A, {
-    onCancel: t,
-    strTitle: I(`#FamilyManagement_ConfirmInviteTitle`),
+  let { eMethod: t, onClose: n } = e,
+    r;
+  if (t === 1 && V.IN_MOBILE_WEBVIEW)
+    r = `#FamilyManagement_Await2FAForInvite_MobileAuth_InMobileApp`;
+  else if (t === 1) r = `#FamilyManagement_Await2FAForInvite_MobileAuth`;
+  else if (t === 2) r = `#FamilyManagement_Await2FAForInvite_EmailAuth`;
+  else return null;
+  return (0, X.jsxs)(M, {
+    bAlertDialog: !0,
     onOK: n,
-    strOKButtonText: I(`#FamilyManagement_Invite`),
+    closeModal: n,
+    strTitle: B(`#FamilyManagement_ConfirmInviteTitle`),
     children: [
-      (0, X.jsx)(Ar, {}),
-      (0, X.jsxs)(`div`, {
-        className: $r,
-        children: [
-          (0, X.jsx)(J, {
-            className: ri,
-            persona: a,
-            size: `Large`,
-            statusPosition: `right`,
-          }),
-          (0, X.jsx)(`div`, { className: Zr, children: a?.m_strPlayerName }),
-          (0, X.jsx)(Dr, { className: Qr, role: i }),
-          (0, X.jsx)(`div`, {
-            className: ei,
-            children: I(`#FamilyManagement_Role_${i}`),
-          }),
-        ],
-      }),
-      (0, X.jsx)(`div`, {
-        className: qr,
-        children: I(`#FamilyManagement_ConfirmInvite`),
-      }),
+      (0, X.jsx)(jr, {}),
+      (0, X.jsx)(`div`, { className: Jr, children: B(r) }),
     ],
   });
 }
 function yi(e) {
+  let { onCancel: t, onConfirm: n, steamid: r, role: i } = e,
+    a = C(r).data;
+  return (0, X.jsxs)(M, {
+    onCancel: t,
+    strTitle: B(`#FamilyManagement_ConfirmInviteTitle`),
+    onOK: n,
+    strOKButtonText: B(`#FamilyManagement_Invite`),
+    children: [
+      (0, X.jsx)(jr, {}),
+      (0, X.jsxs)(`div`, {
+        className: ei,
+        children: [
+          (0, X.jsx)(J, {
+            className: ii,
+            persona: a,
+            size: `Large`,
+            statusPosition: `right`,
+          }),
+          (0, X.jsx)(`div`, { className: Qr, children: a?.m_strPlayerName }),
+          (0, X.jsx)(Or, { className: $r, role: i }),
+          (0, X.jsx)(`div`, {
+            className: ti,
+            children: B(`#FamilyManagement_Role_${i}`),
+          }),
+        ],
+      }),
+      (0, X.jsx)(`div`, {
+        className: Jr,
+        children: B(`#FamilyManagement_ConfirmInvite`),
+      }),
+    ],
+  });
+}
+function bi(e) {
   let { familyGroupID: t, onSelect: n } = e,
     [r, i] = (0, Y.useState)(!1),
     a = W(t)
@@ -2250,37 +2251,37 @@ function yi(e) {
       .map((e) => e.steamid());
   return (0, X.jsxs)(X.Fragment, {
     children: [
-      (0, X.jsx)(B, {
+      (0, X.jsx)(L, {
         active: r,
-        children: (0, X.jsx)(V, {
-          title: I(`#FamilyManagement_InviteMethodFriend`),
-          className: ii,
+        children: (0, X.jsx)(O, {
+          title: B(`#FamilyManagement_InviteMethodFriend`),
+          className: ai,
           onCancel: () => i(!1),
-          children: (0, X.jsx)(Ci, {
+          children: (0, X.jsx)(wi, {
             setSelectedFriendSteamID: n,
             excludeSteamIDs: a,
           }),
         }),
       }),
-      (0, X.jsx)(P, {
+      (0, X.jsx)(z, {
         noFocusRing: !1,
         onClick: () => i(!0),
-        children: I(`#FamilyManagement_InviteMethodFriend`),
+        children: B(`#FamilyManagement_InviteMethodFriend`),
       }),
     ],
   });
 }
-function bi(e) {
+function xi(e) {
   let { steamids: t, onSelect: n } = e;
-  return (0, X.jsx)(M, {
-    className: ti,
+  return (0, X.jsx)(A, {
+    className: ni,
     "flow-children": `grid`,
     children: t.map((e) =>
-      (0, X.jsx)(xi, { steamid: e, onClick: () => n(e) }, e),
+      (0, X.jsx)(Si, { steamid: e, onClick: () => n(e) }, e),
     ),
   });
 }
-function xi(e) {
+function Si(e) {
   let { steamid: t, onClick: n } = e,
     r = new N(t),
     i = C(t),
@@ -2290,21 +2291,21 @@ function xi(e) {
   if ((U(i, `#FamilyManagement_ErrorLoadFamilyGeneric`), i.isLoading))
     return null;
   let c = i.data;
-  return (0, X.jsxs)(M, {
-    className: ni,
+  return (0, X.jsxs)(A, {
+    className: ri,
     onActivate: n,
     children: [
       (0, X.jsx)(`div`, {
-        className: ri,
+        className: ii,
         children: (0, X.jsx)(J, {
-          className: ri,
+          className: ii,
           persona: c,
           size: `Large`,
           statusPosition: `right`,
         }),
       }),
-      (0, X.jsx)(an, {
-        className: Zr,
+      (0, X.jsx)(on, {
+        className: Qr,
         bParenthesizeNicknames: o,
         bIsSelf: !1,
         bHideStatus: !0,
@@ -2317,36 +2318,36 @@ function xi(e) {
     ],
   });
 }
-function Si(e) {
+function Ci(e) {
   let { role: t, onSelect: n } = e;
-  return (0, X.jsxs)(z, {
-    className: j(Ur),
+  return (0, X.jsxs)(F, {
+    className: P(Wr),
     noFocusRing: !1,
     onClick: () => n(t),
     children: [
-      t == 2 ? (0, X.jsx)(Me, {}) : (0, X.jsx)(Oe, {}),
+      t == 2 ? (0, X.jsx)(he, {}) : (0, X.jsx)(Pt, {}),
       (0, X.jsx)(`span`, {
-        children: I(`#FamilyManagement_InviteAsRoleButton_${t}`),
+        children: B(`#FamilyManagement_InviteAsRoleButton_${t}`),
       }),
     ],
   });
 }
-function Ci(e) {
+function wi(e) {
   let { setSelectedFriendSteamID: t, excludeSteamIDs: n } = e,
     r = ae();
   U(r, `#FamilyManagement_ErrorLoadFriendListGeneric`);
   let i = r.data;
   return r.isLoading
-    ? (0, X.jsx)(`div`, { className: li, children: (0, X.jsx)(y, {}) })
+    ? (0, X.jsx)(`div`, { className: ui, children: (0, X.jsx)(y, {}) })
     : r.isError
       ? null
-      : (0, X.jsx)(wi, {
+      : (0, X.jsx)(Ti, {
           setSelectedFriendSteamID: t,
           steamIDs: i,
           excludeSteamIDs: n,
         });
 }
-function wi(e) {
+function Ti(e) {
   let { setSelectedFriendSteamID: t, steamIDs: n, excludeSteamIDs: r } = e,
     i = te(n),
     a = D(),
@@ -2374,7 +2375,7 @@ function wi(e) {
           .filter(
             (e) =>
               s == `` ||
-              Ei(
+              Di(
                 s.toLowerCase(),
                 e?.m_strPlayerName,
                 a.data?.get(e?.m_steamid.GetAccountID()),
@@ -2390,7 +2391,7 @@ function wi(e) {
     ),
     f = Y.useCallback(
       (e) =>
-        (0, X.jsx)(Di, {
+        (0, X.jsx)(Oi, {
           persona: d[e].persona,
           nickname: d[e].nickname,
           setSelectedFriendSteamID: t,
@@ -2398,24 +2399,24 @@ function wi(e) {
       [d, t],
     ),
     p = i.some((e) => e.isLoading);
-  return (0, X.jsxs)(M, {
-    className: ai,
+  return (0, X.jsxs)(A, {
+    className: oi,
     children: [
       (0, X.jsx)(`p`, {
-        className: ci,
-        children: I(`#FamilyManagement_SelectFriend`),
+        className: li,
+        children: B(`#FamilyManagement_SelectFriend`),
       }),
       p && (0, X.jsx)(y, { size: `xlarge` }),
       !p &&
         (0, X.jsxs)(X.Fragment, {
           children: [
-            (0, X.jsx)(M, {
+            (0, X.jsx)(A, {
               className: `ea59pn3WsAg-`,
-              children: (0, X.jsx)(Ti, { strFilter: s, setFilter: c }),
+              children: (0, X.jsx)(Ei, { strFilter: s, setFilter: c }),
             }),
-            (0, X.jsx)(M, {
+            (0, X.jsx)(A, {
               className: `_3xFGyRrcMG8-`,
-              children: (0, X.jsx)(Hn, {
+              children: (0, X.jsx)(Un, {
                 nRows: d.length,
                 nItemHeight: 84,
                 renderItem: f,
@@ -2426,42 +2427,42 @@ function wi(e) {
     ],
   });
 }
-function Ti(e) {
+function Ei(e) {
   let { strFilter: t, setFilter: n } = e;
-  return (0, X.jsx)(wt, {
+  return (0, X.jsx)(it, {
     autoFocus: !0,
     bShowClearAction: !0,
-    className: oi,
+    className: si,
     type: `text`,
     onChange: (e) => n(e.target.value),
     value: t,
-    placeholder: I(`#FamilyManagement_InviteFriendNamePlaceholder`),
+    placeholder: B(`#FamilyManagement_InviteFriendNamePlaceholder`),
   });
 }
-function Ei(e, t, n) {
+function Di(e, t, n) {
   return (
     !e ||
     (t && t.toLowerCase().includes(e)) ||
     (n && n.toLowerCase().includes(e))
   );
 }
-function Di(e) {
+function Oi(e) {
   let { persona: t, nickname: n, setSelectedFriendSteamID: r } = e,
     i = Z().data?.preferences().parenthesize_nicknames();
-  return (0, X.jsxs)(M, {
-    className: si,
+  return (0, X.jsxs)(A, {
+    className: ci,
     onActivate: (e) => {
       r(t.m_steamid.ConvertTo64BitString());
     },
     children: [
       (0, X.jsx)(J, {
-        className: ri,
+        className: ii,
         persona: t,
         size: `Large`,
         statusPosition: `right`,
       }),
-      (0, X.jsx)(an, {
-        className: Zr,
+      (0, X.jsx)(on, {
+        className: Qr,
         bIsSelf: !1,
         bHideStatus: !1,
         bHidePersona: !1,
@@ -2474,64 +2475,64 @@ function Di(e) {
     ],
   });
 }
-var Oi = `30px`,
-  ki = `#ffc82c`,
-  Ai = `_2wpmAkkROyw-`,
-  ji = `trHLHf35hJM-`,
-  Mi = `l1-FlOrpK8g-`,
-  Ni = `uESgUq6zgBE-`,
-  Pi = `qZ72lYd3uVA-`,
-  Fi = `yQG1LU0zHT0-`,
-  Ii = `PKLNf1vgmHk-`,
-  Li = `SXbNYxT3eQQ-`,
-  Ri = `RJ4OJA3v2bo-`,
-  zi = `_6U1pbqGKD-A-`,
-  Bi = `ggTobEj7L-w-`,
-  Vi = `TGL7HPcl79E-`,
-  Hi = `eQfDz-t4EzA-`,
-  Ui = `_-05gZFHjqbY-`,
-  Wi = `tqBJiOQiMuM-`,
-  Gi = `aeyjCdmvamw-`,
-  Ki = `nnZaN0IIE8s-`,
-  qi = `wCKd8tQhPGI-`,
-  Ji = `pp6GqWM-FxI-`,
-  Yi = `omHaP36p-tQ-`,
-  Xi = `ekNC13HSWps-`,
-  Zi = `_6fcLRK-WJ2A-`,
-  Qi = `WOi8Ki7cvjE-`,
-  $i = `X9fUi3lkrv0-`,
-  ea = `_4QmR-iOiLuc-`,
-  ta = `tf04-wL8lP4-`,
-  na = `nX45hTAJ35c-`,
-  ra = `_2ZF7pqHzY1k-`,
-  ia = `lBC51EASQcw-`,
-  aa = `rtDwRYVllRQ-`,
-  oa = `blhTghmSy3g-`,
-  sa = `ndoIwncT2-g-`,
-  ca = `TXXyeTSgIA4-`,
-  la = `A6WFrEgT3pM-`,
-  ua = `t3dKX4zNIa4-`,
-  da = `QTzm4wcNnDQ-`,
-  fa = `mEhxSyYlPAk-`,
+var ki = `30px`,
+  Ai = `#ffc82c`,
+  ji = `_2wpmAkkROyw-`,
+  Mi = `trHLHf35hJM-`,
+  Ni = `l1-FlOrpK8g-`,
+  Pi = `uESgUq6zgBE-`,
+  Fi = `qZ72lYd3uVA-`,
+  Ii = `yQG1LU0zHT0-`,
+  Li = `PKLNf1vgmHk-`,
+  Ri = `SXbNYxT3eQQ-`,
+  zi = `RJ4OJA3v2bo-`,
+  Bi = `_6U1pbqGKD-A-`,
+  Vi = `ggTobEj7L-w-`,
+  Hi = `TGL7HPcl79E-`,
+  Ui = `eQfDz-t4EzA-`,
+  Wi = `_-05gZFHjqbY-`,
+  Gi = `tqBJiOQiMuM-`,
+  Ki = `aeyjCdmvamw-`,
+  qi = `nnZaN0IIE8s-`,
+  Ji = `wCKd8tQhPGI-`,
+  Yi = `pp6GqWM-FxI-`,
+  Xi = `omHaP36p-tQ-`,
+  Zi = `ekNC13HSWps-`,
+  Qi = `_6fcLRK-WJ2A-`,
+  $i = `WOi8Ki7cvjE-`,
+  ea = `X9fUi3lkrv0-`,
+  ta = `_4QmR-iOiLuc-`,
+  na = `tf04-wL8lP4-`,
+  ra = `nX45hTAJ35c-`,
+  ia = `_2ZF7pqHzY1k-`,
+  aa = `lBC51EASQcw-`,
+  oa = `rtDwRYVllRQ-`,
+  sa = `blhTghmSy3g-`,
+  ca = `ndoIwncT2-g-`,
+  la = `TXXyeTSgIA4-`,
+  ua = `A6WFrEgT3pM-`,
+  da = `t3dKX4zNIa4-`,
+  fa = `QTzm4wcNnDQ-`,
+  pa = `mEhxSyYlPAk-`,
   Q = `LQbzNANFyto-`,
-  pa = `O1JgPqxFsiY-`,
-  ma = `rHYCQ76LgEk-`,
-  ha = `KeP-QVvyIIs-`;
-function ga(e) {
+  ma = `O1JgPqxFsiY-`,
+  ha = `rHYCQ76LgEk-`,
+  ga = `KeP-QVvyIIs-`;
+function _a(e) {
   return typeof e.cooldown_seconds_remaining == `function`;
 }
-function _a(e) {
+function va(e) {
   let { familyGroupID: t, member: n } = e,
     r = C(n.steamid());
   U(r, `#FamilyManagement_ErrorLoadFamilyGeneric`);
-  let [i, a, o] = je(!1);
+  let [i, a, o] = Je(!1);
   if (!r.isSuccess) return null;
   let s = r.data,
     c = !1,
     l = null;
   return (
-    ga(n)
-      ? ((l = (0, X.jsx)(ba, {
+    _a(n)
+      ? ((l = (0, X.jsx)(xa, {
           active: i,
           onClose: o,
           familyGroupID: t,
@@ -2539,7 +2540,7 @@ function _a(e) {
           persona: s,
         })),
         (c = !0))
-      : (l = (0, X.jsx)(Sa, {
+      : (l = (0, X.jsx)(Ca, {
           active: i,
           onClose: o,
           familyGroupID: t,
@@ -2549,12 +2550,12 @@ function _a(e) {
     (0, X.jsxs)(X.Fragment, {
       children: [
         l,
-        (0, X.jsx)(M, {
-          className: j(Cr, da),
+        (0, X.jsx)(A, {
+          className: P(wr, fa),
           onActivate: a,
           children: (0, X.jsx)(`div`, {
-            className: fa,
-            children: (0, X.jsx)(jr, {
+            className: pa,
+            children: (0, X.jsx)(Mr, {
               persona: s,
               role: n.role(),
               invitePending: !c,
@@ -2565,11 +2566,11 @@ function _a(e) {
     })
   );
 }
-function va(e) {
+function ya(e) {
   let t = new Date(e.time_joined() * 1e3);
   return (new Date().getTime() - t.getTime()) / 864e5 < 30;
 }
-function ya(e) {
+function ba(e) {
   let {
       active: n,
       onClose: r,
@@ -2579,48 +2580,48 @@ function ya(e) {
       isSelf: s,
     } = e,
     { setErrorMessage: c } = H(),
-    l = zt(i, a.steamid()),
+    l = Bt(i, a.steamid()),
     u = p(),
     d = t(),
     f = Math.ceil(a.cooldown_seconds_remaining() / 86400 || 0),
     m = s
-      ? I(`#FamilyManagement_RemoveMemberConfirmationText_Self`)
-      : I(`#FamilyManagement_RemoveMemberConfirmationText`, o?.m_strPlayerName);
+      ? B(`#FamilyManagement_RemoveMemberConfirmationText_Self`)
+      : B(`#FamilyManagement_RemoveMemberConfirmationText`, o?.m_strPlayerName);
   f !== 0 &&
     (m +=
       ` ` +
       (s
-        ? rt(`#FamilyManagement_CannotJoinFor_Self`, f)
-        : I(`#FamilyManagement_CannotJoinFor`, f)));
-  let h = I(
+        ? at(`#FamilyManagement_CannotJoinFor_Self`, f)
+        : B(`#FamilyManagement_CannotJoinFor`, f)));
+  let h = B(
     s
       ? `#FamilyManagement_RemoveMemberConfirmationTitle_Self`
       : `#FamilyManagement_RemoveMemberConfirmationTitle`,
   );
-  return (0, X.jsx)(B, {
+  return (0, X.jsx)(L, {
     active: n,
-    children: (0, X.jsx)(A, {
+    children: (0, X.jsx)(M, {
       strTitle: h,
       onOK: () => {
         (c(null), l.mutate(null, { onSuccess: () => u.push(d.pathname) }));
       },
       closeModal: r,
-      children: (0, X.jsx)(`div`, { className: ha, children: m }),
+      children: (0, X.jsx)(`div`, { className: ga, children: m }),
     }),
   });
 }
-function ba(e) {
+function xa(e) {
   let { active: t, onClose: n, familyGroupID: i, member: a, persona: o } = e,
-    [s, c, l] = je(!1),
-    u = zt(i, a.steamid()),
+    [s, c, l] = Je(!1),
+    u = Bt(i, a.steamid()),
     { setErrorMessage: d } = H();
   q(
     u,
     `#FamilyManagement_ErrorRemovingFromFamily`,
     K.k_EFamilyQueryRemoveFromFamily,
   );
-  let f = O() == a.steamid(),
-    m = va(a),
+  let f = k() == a.steamid(),
+    m = ya(a),
     h = G().data?.role(),
     g = W(i).data.members().length === 1,
     _ = p(),
@@ -2631,25 +2632,25 @@ function ba(e) {
     b = () => {
       let e = new N(a.steamid());
       window.location.href =
-        R.HELP_BASE_URL +
+        V.HELP_BASE_URL +
         `wizard/HelpRecoverFamilyMember?childid=` +
         e.GetAccountID();
     },
     ee = () => {
-      window.location.href = R.COMMUNITY_BASE_URL + `profiles/` + a.steamid();
+      window.location.href = V.COMMUNITY_BASE_URL + `profiles/` + a.steamid();
     },
     x = () => {
       window.location.href =
-        R.STORE_BASE_URL + `wishlist/profiles/` + a.steamid();
+        V.STORE_BASE_URL + `wishlist/profiles/` + a.steamid();
     },
     S = () => {
       let e = v.endsWith(`/`) ? v.slice(0, -1) : v;
       _.push(`${e}/parentalcontrols/${a.steamid()}`);
     },
-    C = I(`#FamilyManagement_ManageDialogTitle`, o?.m_strPlayerName);
+    C = B(`#FamilyManagement_ManageDialogTitle`, o?.m_strPlayerName);
   return (0, X.jsxs)(X.Fragment, {
     children: [
-      (0, X.jsx)(ya, {
+      (0, X.jsx)(ba, {
         active: s,
         onClose: l,
         familyGroupID: i,
@@ -2657,63 +2658,63 @@ function ba(e) {
         persona: o,
         isSelf: f,
       }),
-      (0, X.jsx)(B, {
+      (0, X.jsx)(L, {
         active: t,
-        children: (0, X.jsx)(V, {
-          className: sa,
-          titleClassName: ca,
+        children: (0, X.jsx)(O, {
+          className: ca,
+          titleClassName: la,
           title: C,
           bAllowFullSize: !0,
           bOKDisabled: !0,
           closeModal: n,
           bHideCloseIcon: !0,
           children: (0, X.jsxs)(`div`, {
-            className: ua,
+            className: da,
             children: [
-              (0, X.jsx)(P, {
+              (0, X.jsx)(z, {
                 className: Q,
                 onClick: ee,
-                children: I(`#FamilyManagement_ProfileLink`),
+                children: B(`#FamilyManagement_ProfileLink`),
               }),
-              (0, X.jsx)(P, {
+              (0, X.jsx)(z, {
                 className: Q,
                 onClick: x,
-                children: I(`#FamilyManagement_WishlistLink`),
+                children: B(`#FamilyManagement_WishlistLink`),
               }),
-              (0, X.jsx)(we, { className: la }),
+              (0, X.jsx)(Oe, { className: ua }),
               !f &&
                 a.role() == 2 &&
-                (0, X.jsx)(P, {
+                (0, X.jsx)(z, {
                   className: `LQbzNANFyto-`,
                   onClick: S,
-                  children: I(`#FamilyManagement_ParentalControls`),
+                  children: B(`#FamilyManagement_ParentalControls`),
                 }),
               !m &&
                 !f &&
                 a.role() == 2 &&
-                (0, X.jsx)(P, {
+                (0, X.jsx)(z, {
                   className: `LQbzNANFyto-`,
                   disabled: m,
                   onClick: b,
-                  children: I(`#FamilyManagement_RecoverMember`),
+                  children: B(`#FamilyManagement_RecoverMember`),
                 }),
               !g &&
                 h !== 2 &&
-                (0, X.jsx)(P, {
-                  className: j(`LQbzNANFyto-`, `AtVQCBI7J-w-`),
+                (0, X.jsx)(z, {
+                  className: P(`LQbzNANFyto-`, `AtVQCBI7J-w-`),
                   onClick: y,
-                  children: I(
+                  children: B(
                     f
                       ? `#FamilyManagement_RemoveMember_Self`
                       : `#FamilyManagement_RemoveMember`,
                   ),
                 }),
-              g && (0, X.jsx)(Ca, { familyGroupID: i }),
-              (0, X.jsx)(we, { className: la }),
-              (0, X.jsx)(P, {
+              g && (0, X.jsx)(wa, { familyGroupID: i }),
+              (0, X.jsx)(Oe, { className: ua }),
+              (0, X.jsx)(z, {
                 className: Q,
                 onClick: n,
-                children: I(`#FamilyManagement_Cancel`),
+                children: B(`#FamilyManagement_Cancel`),
               }),
             ],
           }),
@@ -2722,79 +2723,79 @@ function ba(e) {
     ],
   });
 }
-function xa(e) {
+function Sa(e) {
   let { active: t, onClose: n, familyGroupID: r, invited: i, persona: a } = e,
-    o = $t(r, i.steamid()),
+    o = en(r, i.steamid()),
     { setErrorMessage: s } = H();
   q(o, `#FamilyManagement_ErrorCancelInvite`, K.k_EFamilyQueryDeclineInvite);
   let c = () => {
       (s(null), o.mutate());
     },
-    l = I(
+    l = B(
       `#FamilyManagement_CancelInvitationConfirmationText`,
       a?.m_strPlayerName,
     );
-  return (0, X.jsx)(B, {
+  return (0, X.jsx)(L, {
     active: t,
-    children: (0, X.jsx)(A, {
-      strTitle: I(`#FamilyManagement_CancelInvitationConfirmationTitle`),
+    children: (0, X.jsx)(M, {
+      strTitle: B(`#FamilyManagement_CancelInvitationConfirmationTitle`),
       strDescription: l,
       onOK: c,
       closeModal: n,
     }),
   });
 }
-function Sa(e) {
+function Ca(e) {
   let { active: t, onClose: n, familyGroupID: r, invited: i, persona: a } = e,
-    [o, s, c] = je(!1),
-    l = $t(r, i.steamid()),
+    [o, s, c] = Je(!1),
+    l = en(r, i.steamid()),
     { setErrorMessage: u } = H();
   q(l, `#FamilyManagement_ErrorCancelInvite`, K.k_EFamilyQueryDeclineInvite);
   let d = () => {
-      window.location.href = R.COMMUNITY_BASE_URL + `profiles/` + i.steamid();
+      window.location.href = V.COMMUNITY_BASE_URL + `profiles/` + i.steamid();
     },
     f = () => {
       (u(null), s(), n());
     },
-    p = I(`#FamilyManagement_ManageDialogTitle`, a?.m_strPlayerName);
+    p = B(`#FamilyManagement_ManageDialogTitle`, a?.m_strPlayerName);
   return (0, X.jsxs)(X.Fragment, {
     children: [
-      (0, X.jsx)(xa, {
+      (0, X.jsx)(Sa, {
         active: o,
         onClose: c,
         familyGroupID: r,
         invited: i,
         persona: a,
       }),
-      (0, X.jsx)(B, {
+      (0, X.jsx)(L, {
         active: t,
-        children: (0, X.jsx)(V, {
-          className: sa,
-          titleClassName: ca,
+        children: (0, X.jsx)(O, {
+          className: ca,
+          titleClassName: la,
           title: p,
           bAllowFullSize: !0,
           bOKDisabled: !0,
           closeModal: n,
           bHideCloseIcon: !0,
           children: (0, X.jsxs)(`div`, {
-            className: ua,
+            className: da,
             children: [
-              (0, X.jsx)(P, {
+              (0, X.jsx)(z, {
                 className: Q,
                 onClick: d,
-                children: I(`#FamilyManagement_ProfileLink`),
+                children: B(`#FamilyManagement_ProfileLink`),
               }),
-              (0, X.jsx)(we, { className: la }),
-              (0, X.jsx)(P, {
-                className: j(Q, ma),
+              (0, X.jsx)(Oe, { className: ua }),
+              (0, X.jsx)(z, {
+                className: P(Q, ha),
                 onClick: f,
-                children: I(`#FamilyManagement_CancelInviteButton`),
+                children: B(`#FamilyManagement_CancelInviteButton`),
               }),
-              (0, X.jsx)(we, { className: la }),
-              (0, X.jsx)(P, {
+              (0, X.jsx)(Oe, { className: ua }),
+              (0, X.jsx)(z, {
                 className: Q,
                 onClick: n,
-                children: I(`#FamilyManagement_Cancel`),
+                children: B(`#FamilyManagement_Cancel`),
               }),
             ],
           }),
@@ -2803,24 +2804,24 @@ function Sa(e) {
     ],
   });
 }
-function Ca(e) {
+function wa(e) {
   let { familyGroupID: t } = e,
-    [n, r, i] = je(!1),
-    a = Ut(t),
+    [n, r, i] = Je(!1),
+    a = Wt(t),
     { setErrorMessage: o } = H();
   q(a, `#FamilyManagement_ErrorDeleteFamily`, K.k_EFamilyQueryDeleteFamily);
   let s = G().data.cooldown_seconds_remaining(),
     c = Date.now() / 1e3 + s,
-    l = Ze(c),
+    l = et(c),
     u = p();
   return a.isPending
     ? (0, X.jsx)(`div`, { className: void 0, children: (0, X.jsx)(y, {}) })
     : (0, X.jsxs)(X.Fragment, {
         children: [
-          (0, X.jsx)(B, {
+          (0, X.jsx)(L, {
             active: n,
-            children: (0, X.jsxs)(A, {
-              strTitle: I(`#FamilyManagement_DeleteFamilyConfirmationTitle`),
+            children: (0, X.jsxs)(M, {
+              strTitle: B(`#FamilyManagement_DeleteFamilyConfirmationTitle`),
               onOK: () => {
                 (o(null),
                   a.mutate(null, {
@@ -2833,25 +2834,25 @@ function Ca(e) {
                   (0, X.jsxs)(X.Fragment, {
                     children: [
                       (0, X.jsx)(`p`, {
-                        children: I(
+                        children: B(
                           `#FamilyManagement_DeleteFamilyConfirmationText_1`,
                         ),
                       }),
                       (0, X.jsxs)(`ul`, {
                         children: [
                           (0, X.jsx)(`li`, {
-                            children: I(
+                            children: B(
                               `#FamilyManagement_DeleteFamilyConfirmationText_2`,
                               l,
                             ),
                           }),
                           (0, X.jsx)(`li`, {
-                            children: I(
+                            children: B(
                               `#FamilyManagement_DeleteFamilyConfirmationText_3`,
                             ),
                           }),
                           (0, X.jsx)(`li`, {
-                            children: I(
+                            children: B(
                               `#FamilyManagement_DeleteFamilyConfirmationText_4`,
                             ),
                           }),
@@ -2861,42 +2862,42 @@ function Ca(e) {
                   }),
                 s === 0 &&
                   (0, X.jsx)(`p`, {
-                    children: I(
+                    children: B(
                       `#FamilyManagement_DeleteFamilyConfirmationText_NoCooldown`,
                     ),
                   }),
               ],
             }),
           }),
-          (0, X.jsx)(P, {
-            className: j(pa, Q),
+          (0, X.jsx)(z, {
+            className: P(ma, Q),
             noFocusRing: !1,
             onClick: () => {
               (o(null), r());
             },
-            children: I(`#FamilyManagement_DeleteFamilyButton`),
+            children: B(`#FamilyManagement_DeleteFamilyButton`),
           }),
         ],
       });
 }
-function wa(e) {
+function Ta(e) {
   let { familyGroupID: t, ...n } = e,
-    r = Yt(t);
+    r = Xt(t);
   q(r, `#FamilyManagement_ErrorLoadHistory`, K.k_EFamilyQueryLoadHistory);
   let i = (0, Y.useMemo)(() => r.data?.slice(0).reverse() || [], [r]),
     a = parseInt(n.nFamilyHistoryRowHeight),
     o = Y.useCallback(
       (t) =>
-        (0, X.jsx)(Ta, {
+        (0, X.jsx)(Ea, {
           entry: i[t],
           styleProps: n,
           fnRenderName: e.FnRenderName,
         }),
       [i, n, e.FnRenderName],
     );
-  return (0, X.jsx)(M, {
+  return (0, X.jsx)(A, {
     className: n.FamilyHistory,
-    children: (0, X.jsx)(Hn, {
+    children: (0, X.jsx)(Un, {
       bDynamic: !0,
       nRows: i.length,
       nItemHeight: a,
@@ -2904,9 +2905,9 @@ function wa(e) {
     }),
   });
 }
-function Ta(e) {
+function Ea(e) {
   let { entry: t, styleProps: n, fnRenderName: r, ...i } = e,
-    a = Intl.DateTimeFormat(St.GetPreferredLocales(), {
+    a = Intl.DateTimeFormat(_t.GetPreferredLocales(), {
       month: `numeric`,
       year: `numeric`,
       day: `numeric`,
@@ -2915,7 +2916,7 @@ function Ta(e) {
     }),
     o = new Date(parseInt(t.timestamp()) * 1e3),
     s = a.format(o),
-    c = I(`#FamilyHistory_SteamSupport`),
+    c = B(`#FamilyHistory_SteamSupport`),
     l = C(t.actor_steamid()),
     u,
     d = r(t.actor_steamid());
@@ -2933,208 +2934,208 @@ function Ta(e) {
     : c;
   let f = JSON.parse(t.body()),
     p = r(f.account),
-    m = f.seconds && ve(f.seconds),
+    m = f.seconds && pe(f.seconds),
     h = f.reason ? f.reason : ``,
     g;
   switch (t.type()) {
     case 1:
-      g = L(`#FamilyHistory_FamilyCreated`, u, f.name);
+      g = R(`#FamilyHistory_FamilyCreated`, u, f.name);
       break;
     case 2:
-      g = L(`#FamilyHistory_FamilyModified`, u, f.name);
+      g = R(`#FamilyHistory_FamilyModified`, u, f.name);
       break;
     case 3:
-      g = L(`#FamilyHistory_FamilyDeleted`, u);
+      g = R(`#FamilyHistory_FamilyDeleted`, u);
       break;
     case 4:
-      let e = I(`#FamilyManagement_Role_${f.role}`).toLocaleLowerCase();
-      g = L(`#FamilyHistory_AccountInvited`, u, e, p);
+      let e = B(`#FamilyManagement_Role_${f.role}`).toLocaleLowerCase();
+      g = R(`#FamilyHistory_AccountInvited`, u, e, p);
       break;
     case 5:
-      g = L(`#FamilyHistory_InviteDeniedByFamilySize`, u, p);
+      g = R(`#FamilyHistory_InviteDeniedByFamilySize`, u, p);
       break;
     case 6:
-      g = L(`#FamilyHistory_JoinedFamily`, u);
+      g = R(`#FamilyHistory_JoinedFamily`, u);
       break;
     case 7:
-      g = L(`#FamilyHistory_JoinDeniedByRegionMismatch`, u);
+      g = R(`#FamilyHistory_JoinDeniedByRegionMismatch`, u);
       break;
     case 24:
-      g = L(`#FamilyHistory_JoinDenied`, u, h);
+      g = R(`#FamilyHistory_JoinDenied`, u, h);
       break;
     case 8:
-      g = L(`#FamilyHistory_JoinDeniedByMissingIpAddress`, u);
+      g = R(`#FamilyHistory_JoinDeniedByMissingIpAddress`, u);
       break;
     case 9:
-      g = L(`#FamilyHistory_JoinDeniedByFamilyCooldown`, u, m);
+      g = R(`#FamilyHistory_JoinDeniedByFamilyCooldown`, u, m);
       break;
     case 10:
-      g = L(`#FamilyHistory_JoinDeniedByUserCooldown`, u, m);
+      g = R(`#FamilyHistory_JoinDeniedByUserCooldown`, u, m);
       break;
     case 11:
-      g = L(`#FamilyHistory_JoinDeniedByOtherFamily`, u);
+      g = R(`#FamilyHistory_JoinDeniedByOtherFamily`, u);
       break;
     case 12:
-      g = L(`#FamilyHistory_AccountRemoved`, u, p);
+      g = R(`#FamilyHistory_AccountRemoved`, u, p);
       break;
     case 13:
       g =
         t.actor_steamid() === f.account
-          ? L(`#FamilyHistory_InviteRejected`, u)
-          : L(`#FamilyHistory_InviteCancelled`, u, p);
+          ? R(`#FamilyHistory_InviteRejected`, u)
+          : R(`#FamilyHistory_InviteCancelled`, u, p);
       break;
     case 14:
-      g = L(`#FamilyHistory_PurchaseRequested`, u);
+      g = R(`#FamilyHistory_PurchaseRequested`, u);
       break;
     case 16:
-      g = L(`#FamilyHistory_ParentalSettingsDisabled`, u, p);
+      g = R(`#FamilyHistory_ParentalSettingsDisabled`, u, p);
       break;
     case 15:
-      g = L(`#FamilyHistory_ParentalSettingsEnabled`, u, p);
+      g = R(`#FamilyHistory_ParentalSettingsEnabled`, u, p);
       break;
     case 17:
-      g = L(`#FamilyHistory_ParentalSettingsChanged`, u, p);
+      g = R(`#FamilyHistory_ParentalSettingsChanged`, u, p);
       break;
     case 18:
-      g = L(`#FamilyHistory_FamilyCooldownOverridesChanged`, u, f.count);
+      g = R(`#FamilyHistory_FamilyCooldownOverridesChanged`, u, f.count);
       break;
     case 19:
-      g = L(`#FamilyHistory_PurchaseRequestCanceled`, u);
+      g = R(`#FamilyHistory_PurchaseRequestCanceled`, u);
       break;
     case 20:
-      g = L(`#FamilyHistory_PurchaseRequestApproved`, u, p);
+      g = R(`#FamilyHistory_PurchaseRequestApproved`, u, p);
       break;
     case 21:
-      g = L(`#FamilyHistory_PurchaseRequestDeclined`, u, p);
+      g = R(`#FamilyHistory_PurchaseRequestDeclined`, u, p);
       break;
     case 22:
-      g = L(`#FamilyHistory_CooldownSkipConsumed`, u);
+      g = R(`#FamilyHistory_CooldownSkipConsumed`, u);
       break;
     case 23:
-      g = L(`#FamilyHistory_FamilyRestored`, u);
+      g = R(`#FamilyHistory_FamilyRestored`, u);
       break;
     case 25:
-      g = L(`#FamilyHistory_ForceAcceptedInvite`, u, p);
+      g = R(`#FamilyHistory_ForceAcceptedInvite`, u, p);
       break;
     default:
-      g = L(`#FamilyHistory_UnknownChange`);
+      g = R(`#FamilyHistory_UnknownChange`);
   }
-  return (0, X.jsxs)(M, {
-    className: j(n.Entry),
+  return (0, X.jsxs)(A, {
+    className: P(n.Entry),
     focusable: !0,
     ...i,
     children: [
-      (0, X.jsx)(`div`, { className: j(n.Timestamp), children: s }),
-      (0, X.jsx)(`div`, { className: j(n.EntryText), children: g }),
+      (0, X.jsx)(`div`, { className: P(n.Timestamp), children: s }),
+      (0, X.jsx)(`div`, { className: P(n.EntryText), children: g }),
     ],
   });
 }
-var Ea = `qF3oLbTunrs-`,
-  Da = `phiDicDWyos-`,
-  Oa = `CLDB0mS3ypU-`,
-  ka = `lG-sfWfbD88-`,
-  Aa = `_7ohp2MEUGzY-`,
-  ja = `AdHik7YD4go-`,
-  Ma = `_7XDMq4s1SiY-`,
-  Na = `WrqTEGgITTI-`,
-  Pa = `a99hjle9o6E-`,
-  Fa = `sPAXW0lw6qY-`,
-  Ia = `_0Swl2LUBTBk-`,
-  La = `l2KY-Q6SPTM-`,
-  Ra = `SMvJOZVL8Cg-`,
-  za = `gnF4b62Z-vI-`,
-  Ba = `AscbB7bZ43o-`,
-  Va = `u4A-Q-Hbc-g-`,
+var Da = `qF3oLbTunrs-`,
+  Oa = `phiDicDWyos-`,
+  ka = `CLDB0mS3ypU-`,
+  Aa = `lG-sfWfbD88-`,
+  ja = `_7ohp2MEUGzY-`,
+  Ma = `AdHik7YD4go-`,
+  Na = `_7XDMq4s1SiY-`,
+  Pa = `WrqTEGgITTI-`,
+  Fa = `a99hjle9o6E-`,
+  Ia = `sPAXW0lw6qY-`,
+  La = `_0Swl2LUBTBk-`,
+  Ra = `l2KY-Q6SPTM-`,
+  za = `SMvJOZVL8Cg-`,
+  Ba = `gnF4b62Z-vI-`,
+  Va = `AscbB7bZ43o-`,
+  Ha = `u4A-Q-Hbc-g-`,
   $ = e(ee()),
-  Ha = e(cn()),
-  Ua = `40px`,
-  Wa = `LF2R0QrVwr0-`,
-  Ga = `a6XG5kmAneo-`,
-  Ka = `zEYhEEGdwfI-`,
-  qa = `CJeJJrjlpc4-`,
-  Ja = `ojeW56-hyDo-`,
-  Ya = `bdDbF19-IiU-`,
-  Xa = `NFlZs5BUV0g-`,
-  Za = `hkmjDaVtr-c-`,
-  Qa = `ZHsY2YrQN4g-`,
-  $a = `A6rs7mUnxQQ-`,
-  eo = `hIZQaoRTEg4-`,
-  to = `DXb9ZYXN5cw-`,
-  no = `euNsDY1STfk-`,
-  ro = `mKfANkRB-zk-`,
-  io = `jzHjQP8-K9M-`,
-  ao = `YjhMqCkqLuc-`,
-  oo = `ywr-LwPJSJ4-`,
-  so = `_9lbbJMJcIE0-`,
-  co = `-WR7BmwqGwc-`,
-  lo = `TcEIS4khspQ-`,
-  uo = `yXXC7D7U9JY-`,
-  fo = `xU1dPTLSNqA-`,
-  po = `_7jo-AdZx3sc-`,
-  mo = `p9OB3qTRAgo-`,
-  ho = `UhkJlPPhlbI-`,
-  go = `beTZ0bQCTeo-`,
-  _o = `k6JuSlfBGOU-`,
-  vo = `pDLqdh2fdGY-`,
-  yo = `LFajRuGr4GE-`,
-  bo = `GUwMnXmhcys-`,
-  xo = `tka2yLdlWuw-`,
-  So = `j7B7-KYjCt8-`,
-  Co = `USNIZMyYKxQ-`,
-  wo = `GCArileYweo-`,
-  To = `FVQS2NH-D30-`,
-  Eo = `S7U5HG5G76o-`,
-  Do = `yGtCw2YCxXg-`,
-  Oo = `og-eU1fjmi4-`,
-  ko = `KX0hJhxrF2w-`,
-  Ao = `HXJO37-r-xg-`,
-  jo = `uoHre03qso0-`,
-  Mo = `gYFO6tsY26k-`,
-  No = `bN7ZsBC6FNk-`,
-  Po = `fwx54ooQm-Q-`,
-  Fo = `O-RI4zs-zqM-`,
-  Io = `UfK8xzRh8DM-`,
-  Lo = `lGkP5BiYu20-`,
-  Ro = `I2C2ZUEJv4U-`,
-  zo = `JnxJuW43sRo-`,
-  Bo = `O4FEp-ReEQo-`,
-  Vo = `_8zEmALGjutM-`,
-  Ho = `_6b9Z3WITKss-`,
-  Uo = `hdiCVW-TUIQ-`,
-  Wo = `QrOV5jeMP4E-`,
-  Go = `_4EAxpNwKsio-`,
-  Ko = `H1m92BJ--s4-`,
-  qo = `f0Tq89nyQe8-`,
-  Jo = `xPZK11Sc1JQ-`,
-  Yo = `b1MUSj1oHnw-`,
-  Xo = `T8tJM1F3udo-`,
-  Zo = `hW-hKolSoxE-`,
-  Qo = `aGZ-5Q30Ngk-`,
-  $o = `uB59PztRaCQ-`,
-  es = `en11dmsuJBY-`,
-  ts = `xBRR1g0yEMI-`,
-  ns = `oPgGHbh2NoY-`,
-  rs = `L6PbUyknlek-`,
-  is = `bS0DIyS4a8A-`,
-  as = `_33R6t1oxzWA-`,
-  os = `IlXaXZNRfqM-`,
-  ss = `_-4jLfc3JHMk-`,
-  cs = `i2KdgpD0ejQ-`,
-  ls = `_04yjrdfbuOE-`,
-  us = `kY8RkeLneFg-`,
-  ds = `jtjrzYcH64A-`,
-  fs = `DG4SF3Ttgvw-`,
-  ps = `HSL873gT3pI-`,
-  ms = `GuW88zLPj1E-`;
-function hs(e, t) {
-  Pe(e, `steam://open/games/details/${t}`);
-}
+  Ua = e(ln()),
+  Wa = `40px`,
+  Ga = `LF2R0QrVwr0-`,
+  Ka = `a6XG5kmAneo-`,
+  qa = `zEYhEEGdwfI-`,
+  Ja = `CJeJJrjlpc4-`,
+  Ya = `ojeW56-hyDo-`,
+  Xa = `bdDbF19-IiU-`,
+  Za = `NFlZs5BUV0g-`,
+  Qa = `hkmjDaVtr-c-`,
+  $a = `ZHsY2YrQN4g-`,
+  eo = `A6rs7mUnxQQ-`,
+  to = `hIZQaoRTEg4-`,
+  no = `DXb9ZYXN5cw-`,
+  ro = `euNsDY1STfk-`,
+  io = `mKfANkRB-zk-`,
+  ao = `jzHjQP8-K9M-`,
+  oo = `YjhMqCkqLuc-`,
+  so = `ywr-LwPJSJ4-`,
+  co = `_9lbbJMJcIE0-`,
+  lo = `-WR7BmwqGwc-`,
+  uo = `TcEIS4khspQ-`,
+  fo = `yXXC7D7U9JY-`,
+  po = `xU1dPTLSNqA-`,
+  mo = `_7jo-AdZx3sc-`,
+  ho = `p9OB3qTRAgo-`,
+  go = `UhkJlPPhlbI-`,
+  _o = `beTZ0bQCTeo-`,
+  vo = `k6JuSlfBGOU-`,
+  yo = `pDLqdh2fdGY-`,
+  bo = `LFajRuGr4GE-`,
+  xo = `GUwMnXmhcys-`,
+  So = `tka2yLdlWuw-`,
+  Co = `j7B7-KYjCt8-`,
+  wo = `USNIZMyYKxQ-`,
+  To = `GCArileYweo-`,
+  Eo = `FVQS2NH-D30-`,
+  Do = `S7U5HG5G76o-`,
+  Oo = `yGtCw2YCxXg-`,
+  ko = `og-eU1fjmi4-`,
+  Ao = `KX0hJhxrF2w-`,
+  jo = `HXJO37-r-xg-`,
+  Mo = `uoHre03qso0-`,
+  No = `gYFO6tsY26k-`,
+  Po = `bN7ZsBC6FNk-`,
+  Fo = `fwx54ooQm-Q-`,
+  Io = `O-RI4zs-zqM-`,
+  Lo = `UfK8xzRh8DM-`,
+  Ro = `lGkP5BiYu20-`,
+  zo = `I2C2ZUEJv4U-`,
+  Bo = `JnxJuW43sRo-`,
+  Vo = `O4FEp-ReEQo-`,
+  Ho = `_8zEmALGjutM-`,
+  Uo = `_6b9Z3WITKss-`,
+  Wo = `hdiCVW-TUIQ-`,
+  Go = `QrOV5jeMP4E-`,
+  Ko = `_4EAxpNwKsio-`,
+  qo = `H1m92BJ--s4-`,
+  Jo = `f0Tq89nyQe8-`,
+  Yo = `xPZK11Sc1JQ-`,
+  Xo = `b1MUSj1oHnw-`,
+  Zo = `T8tJM1F3udo-`,
+  Qo = `hW-hKolSoxE-`,
+  $o = `aGZ-5Q30Ngk-`,
+  es = `uB59PztRaCQ-`,
+  ts = `en11dmsuJBY-`,
+  ns = `xBRR1g0yEMI-`,
+  rs = `oPgGHbh2NoY-`,
+  is = `L6PbUyknlek-`,
+  as = `bS0DIyS4a8A-`,
+  os = `_33R6t1oxzWA-`,
+  ss = `IlXaXZNRfqM-`,
+  cs = `_-4jLfc3JHMk-`,
+  ls = `i2KdgpD0ejQ-`,
+  us = `_04yjrdfbuOE-`,
+  ds = `kY8RkeLneFg-`,
+  fs = `jtjrzYcH64A-`,
+  ps = `DG4SF3Ttgvw-`,
+  ms = `HSL873gT3pI-`,
+  hs = `GuW88zLPj1E-`;
 function gs(e, t) {
-  t && (R.IN_CLIENT ? (window.location.href = t) : Pe(e, t));
+  Re(e, `steam://open/games/details/${t}`);
 }
-function _s(e) {
+function _s(e, t) {
+  t && (V.IN_CLIENT ? (window.location.href = t) : Re(e, t));
+}
+function vs(e) {
   let { app: t, sort: n } = e,
-    r = O(),
+    r = k(),
     i = S(t.appid),
     a = t.owner_steamids.filter((e) => e != r),
     o = te(a),
@@ -3222,9 +3223,9 @@ function _s(e) {
     t.rt_time_acquired &&
     (u = (0, X.jsx)(`div`, {
       className: void 0,
-      children: I(
+      children: B(
         `#FamilyGame_DateAcquired`,
-        Ze(t.rt_time_acquired, {
+        et(t.rt_time_acquired, {
           month: `long`,
           day: `numeric`,
           year: `numeric`,
@@ -3232,17 +3233,17 @@ function _s(e) {
         }),
       ),
     }));
-  let d = (e) => ys(o[e].data, s.data?.get(new N(a[e]).GetAccountID()), c),
+  let d = (e) => bs(o[e].data, s.data?.get(new N(a[e]).GetAccountID()), c),
     f,
     p;
   if (
     (l &&
       (f = (0, X.jsxs)(X.Fragment, {
         children: [
-          (0, X.jsx)(`div`, { className: void 0, children: I(l) }),
+          (0, X.jsx)(`div`, { className: void 0, children: B(l) }),
           (0, X.jsx)(`div`, {
-            className: ms,
-            children: I(`#FamilyGame_ExcludedCode`, t.exclude_reason),
+            className: hs,
+            children: B(`#FamilyGame_ExcludedCode`, t.exclude_reason),
           }),
         ],
       })),
@@ -3253,7 +3254,7 @@ function _s(e) {
         !f &&
         (f = (0, X.jsx)(`div`, {
           className: void 0,
-          children: I(`#FamilyGame_Excluded_Private`),
+          children: B(`#FamilyGame_Excluded_Private`),
         })),
       a.length == 0 || o.some((e) => !e.isSuccess))
     )
@@ -3264,7 +3265,7 @@ function _s(e) {
         a.length == 1
           ? (0, X.jsx)(`div`, {
               className: void 0,
-              children: I(
+              children: B(
                 e
                   ? `#FamilyGames_FromTheLibraryOf_Single_Owned`
                   : `#FamilyGames_FromTheLibraryOf_Single`,
@@ -3275,8 +3276,8 @@ function _s(e) {
               className: void 0,
               children: [
                 (0, X.jsx)(`div`, {
-                  className: Zo,
-                  children: I(
+                  className: Qo,
+                  children: B(
                     e
                       ? `#FamilyGames_FromTheLibraryOf_Header_Owned`
                       : `#FamilyGames_FromTheLibraryOf_Header`,
@@ -3291,96 +3292,96 @@ function _s(e) {
             });
     }
   }
-  return (0, X.jsxs)(`div`, { className: ps, children: [f, p, u] });
+  return (0, X.jsxs)(`div`, { className: ms, children: [f, p, u] });
 }
-function vs(e) {
+function ys(e) {
   let { item: t } = e,
     n = S(t.appid),
-    r = O(),
+    r = k(),
     i = t.owner_steamids.length;
   return (
     n && t.owner_steamids.includes(r) && --i,
-    i <= 1 ? null : (0, X.jsx)(`div`, { className: os, children: i })
+    i <= 1 ? null : (0, X.jsx)(`div`, { className: ss, children: i })
   );
 }
-function ys(e, t, n) {
+function bs(e, t, n) {
   let r = e.m_strPlayerName;
   return (t && (r = n ? `${e.m_strPlayerName} (${t})` : `${t}*`), r);
 }
-function bs(e) {
+function xs(e) {
   let t = new N(e),
     n = C(e),
     r = D(),
     i = Z(),
     a = r.data?.get(t.GetAccountID()),
     o = i.data?.preferences().parenthesize_nicknames();
-  return !n.isSuccess || !r.isSuccess || !i.isSuccess ? null : ys(n.data, a, o);
+  return !n.isSuccess || !r.isSuccess || !i.isSuccess ? null : bs(n.data, a, o);
 }
-function xs(e) {
+function Ss(e) {
   let { item: t, strSteamID: n } = e,
-    r = bs(n),
+    r = xs(n),
     i = t.appid,
-    { settings: a, mapAppsAllowed: o } = Le(n).data,
+    { settings: a, mapAppsAllowed: o } = we(n).data,
     s = o?.get(t.appid) || !1,
-    c = k(n),
+    c = j(n),
     l = Y.useCallback(() => {
-      (Ue(a, !s, [i]), c.mutate(a));
+      (Ce(a, !s, [i]), c.mutate(a));
     }, [i, a, c, s]);
   return !r || !a || !a.is_enabled || a.applist_base_id == 0
     ? null
-    : (0, X.jsx)(Ke, {
+    : (0, X.jsx)(De, {
         onSelected: l,
-        children: I(
+        children: B(
           s ? `#FamilyGame_DenyForChild` : `#FamilyGame_AllowForChild`,
           r,
         ),
       });
 }
-function Ss(e) {
+function Cs(e) {
   let { item: t, bOwnsGame: n, familyContext: r } = e,
-    i = O(),
+    i = k(),
     { familyGroup: a, invalidateGamesList: o } = r,
     s = a.members.find((e) => e.steamid == i).role == 1,
-    { data: c } = Je({ appid: t.appid }),
+    { data: c } = Ae({ appid: t.appid }),
     l = n || t.exclude_reason == 0,
     u = S(t.appid),
     { mutateAsync: d } = x(t.appid),
-    f = R.IN_CLIENT,
+    f = V.IN_CLIENT,
     p = Y.useCallback(async () => {
       (await d(!u), o());
     }, [d, u, o]),
-    h = Y.useCallback(
+    m = Y.useCallback(
       (e) => {
-        c && gs(Ee(e), `${R.STORE_BASE_URL}${c.store_url_path}`);
+        c && _s(Xe(e), `${V.STORE_BASE_URL}${c.store_url_path}`);
       },
       [c],
     ),
-    g = Y.useCallback(
+    h = Y.useCallback(
       (e) => {
-        hs(Ee(e), t.appid);
+        gs(Xe(e), t.appid);
       },
       [t],
     ),
     _ = f && l;
-  return (0, X.jsxs)(Nt, {
+  return (0, X.jsxs)(ge, {
     children: [
       l &&
-        (0, X.jsx)(Ke, {
+        (0, X.jsx)(De, {
           onSelected: () => {
-            m(t.appid, t.name);
+            g(t.appid, t.name);
           },
-          children: I(`#FamilyGame_PlayGame`),
+          children: B(`#FamilyGame_PlayGame`),
         }),
       _ &&
-        (0, X.jsx)(Ke, {
-          onSelected: g,
-          children: I(`#FamilyGame_OpenAppDetails`),
+        (0, X.jsx)(De, {
+          onSelected: h,
+          children: B(`#FamilyGame_OpenAppDetails`),
         }),
       c?.visible &&
-        (0, X.jsx)(Ke, { onSelected: h, children: I(`#FamilyGame_ViewStore`) }),
-      (0, X.jsx)(Ke, {
+        (0, X.jsx)(De, { onSelected: m, children: B(`#FamilyGame_ViewStore`) }),
+      (0, X.jsx)(De, {
         onSelected: p,
-        children: I(
+        children: B(
           u ? `#FamilyGame_UnmarkAsPrivate` : `#FamilyGame_MarkAsPrivate`,
         ),
       }),
@@ -3388,12 +3389,12 @@ function Ss(e) {
         a.members
           .filter((e) => e.role == 2)
           .map((e) =>
-            (0, X.jsx)(xs, { item: t, strSteamID: e.steamid }, e.steamid),
+            (0, X.jsx)(Ss, { item: t, strSteamID: e.steamid }, e.steamid),
           ),
     ],
   });
 }
-function Cs(e) {
+function ws(e) {
   let {
       app: t,
       item: n,
@@ -3403,19 +3404,19 @@ function Cs(e) {
       children: o,
       ...s
     } = e,
-    c = O(),
-    l = Y.useContext(Ps),
-    u = (0, X.jsx)(_s, { app: n, sort: i }),
+    c = k(),
+    l = Y.useContext(Fs),
+    u = (0, X.jsx)(vs, { app: n, sort: i }),
     d = { direction: `right`, style: { minWidth: `320px` } },
     f = _(n.appid),
-    { data: p } = Je(f),
+    { data: p } = Ae(f),
     m = n.exclude_reason == 0 || n.exclude_reason == 3,
     g = n.owner_steamids.some((e) => e == c),
-    v = R.IN_CLIENT,
+    v = V.IN_CLIENT,
     y = p && p.visible,
     b = Y.useCallback(
       (e) => {
-        (Ne((0, X.jsx)(Ss, { item: n, bOwnsGame: g, familyContext: l }), e),
+        (Ke((0, X.jsx)(Cs, { item: n, bOwnsGame: g, familyContext: l }), e),
           e.stopPropagation(),
           e.preventDefault());
       },
@@ -3425,8 +3426,8 @@ function Cs(e) {
     x = Y.useCallback(
       (e) => {
         v && (m || g)
-          ? hs(Ee(e), t.appid)
-          : y && gs(Ee(e), `${R.STORE_BASE_URL}${p.store_url_path}`);
+          ? gs(Xe(e), t.appid)
+          : y && _s(Xe(e), `${V.STORE_BASE_URL}${p.store_url_path}`);
       },
       [t.appid, m, g, p, y, v],
     );
@@ -3437,19 +3438,19 @@ function Cs(e) {
     bHidePrice: g,
     bShowWishlistButton: !g,
     hoverProps: d,
-    className: as,
+    className: os,
     elElementToAppend: u,
-    children: (0, X.jsxs)(M, {
-      className: j(a, is, ee && `_2kADWaqVyG8-`),
+    children: (0, X.jsxs)(A, {
+      className: P(a, as, ee && `_2kADWaqVyG8-`),
       focusable: !0,
       onActivate: ee ? x : void 0,
       onContextMenu: b,
       ...s,
-      children: [o, r && (0, X.jsx)(vs, { item: n })],
+      children: [o, r && (0, X.jsx)(ys, { item: n })],
     }),
   });
 }
-function ws() {
+function Ts() {
   let [e, t] = Y.useState(7);
   return [
     e,
@@ -3459,7 +3460,7 @@ function ws() {
     }, []),
   ];
 }
-function Ts(e) {
+function Es(e) {
   let { nRows: t, setShowAll: n, setRows: r, nIncrement: i = 2 } = e,
     a = Y.useRef(void 0);
   return (
@@ -3471,34 +3472,34 @@ function Ts(e) {
           .scrollIntoView({ block: `end` }),
         a.current?.Node().ForceMeasureFocusRing());
     }, [t]),
-    (0, X.jsxs)(M, {
-      className: Qo,
+    (0, X.jsxs)(A, {
+      className: $o,
       children: [
         (0, X.jsx)(`div`, {
-          className: $o,
-          children: (0, X.jsx)(P, {
-            className: es,
+          className: es,
+          children: (0, X.jsx)(z, {
+            className: ts,
             navRef: a,
             onClick: () => {
               r(t + i);
             },
-            children: I(`#FamilyGames_ShowMore`),
+            children: B(`#FamilyGames_ShowMore`),
           }),
         }),
         (0, X.jsx)(`div`, {
-          className: $o,
-          children: (0, X.jsx)(P, {
-            className: es,
+          className: es,
+          children: (0, X.jsx)(z, {
+            className: ts,
             onClick: () => n(!0),
-            children: I(`#FamilyGames_ShowAll`),
+            children: B(`#FamilyGames_ShowAll`),
           }),
         }),
       ],
     })
   );
 }
-function Es(e, t) {
-  let [n, r] = ws(),
+function Ds(e, t) {
+  let [n, r] = Ts(),
     [i, a] = Y.useState(2),
     [o, s] = Y.useState(t),
     c = Y.useMemo(
@@ -3520,7 +3521,7 @@ function Es(e, t) {
     OnWidthChanged: r,
   };
 }
-function Ds(e) {
+function Os(e) {
   let { rgSortedGames: t, strLabel: n, bShowLicenseCount: r = !0, sort: i } = e,
     {
       rgApps: a,
@@ -3530,10 +3531,10 @@ function Ds(e) {
       setShowAll: l,
       nColumns: u,
       OnWidthChanged: d,
-    } = Es(t, !1),
+    } = Ds(t, !1),
     f = Y.useCallback(
       (e, n, a) =>
-        (0, X.jsx)(Cs, {
+        (0, X.jsx)(ws, {
           app: e,
           item: t[n],
           bShowLicenseCount: r,
@@ -3544,69 +3545,69 @@ function Ds(e) {
     );
   return t?.length
     ? (0, X.jsxs)(`div`, {
-        className: ts,
+        className: ns,
         children: [
           (0, X.jsxs)(`div`, {
-            className: Zo,
+            className: Qo,
             children: [
-              (0, X.jsx)(`div`, { className: ns, children: n }),
+              (0, X.jsx)(`div`, { className: rs, children: n }),
               (0, X.jsx)(`div`, {
-                className: rs,
-                children: I(`#FamilyGames_Count`, t.length),
+                className: is,
+                children: B(`#FamilyGames_Count`, t.length),
               }),
             ],
           }),
-          (0, X.jsx)(rr, {
+          (0, X.jsx)(ir, {
             rgApps: a,
             nColumns: u,
             onWidthChanged: d,
             renderItem: f,
           }),
-          !c && (0, X.jsx)(Ts, { nRows: o, setRows: s, setShowAll: l }),
+          !c && (0, X.jsx)(Es, { nRows: o, setRows: s, setShowAll: l }),
         ],
       })
     : null;
 }
-function Os(e) {
+function ks(e) {
   let { rgOptions: t, sort: n, setSort: r, bAscending: i, children: a } = e,
     o = t.findIndex((e) => e == n),
     s = o != -1,
     c = t[(o + 1) % t.length];
-  return (0, X.jsxs)(M, {
-    className: j(ds, s && `pCRgxrY3i3Q-`),
+  return (0, X.jsxs)(A, {
+    className: P(fs, s && `pCRgxrY3i3Q-`),
     onActivate: () => r(c),
     children: [
       a,
       (0, X.jsx)(`div`, {
-        className: fs,
-        children: s && (0, X.jsx)(Tt, { direction: i ? `up` : `down` }),
-      }),
-    ],
-  });
-}
-function ks(e) {
-  let { sort: t, setSort: n } = e;
-  return (0, X.jsxs)(M, {
-    className: us,
-    children: [
-      (0, X.jsx)(Os, {
-        rgOptions: [`alpha-asc`, `alpha-desc`],
-        sort: t,
-        setSort: n,
-        bAscending: t == `alpha-asc`,
-        children: I(`#FamilyGames_Sort_Alphabetical`),
-      }),
-      (0, X.jsx)(Os, {
-        rgOptions: [`date_acquired-desc`, `date_acquired-asc`],
-        sort: t,
-        setSort: n,
-        bAscending: t == `date_acquired-asc`,
-        children: I(`#FamilyGames_Sort_DateAcquired`),
+        className: ps,
+        children: s && (0, X.jsx)(gt, { direction: i ? `up` : `down` }),
       }),
     ],
   });
 }
 function As(e) {
+  let { sort: t, setSort: n } = e;
+  return (0, X.jsxs)(A, {
+    className: ds,
+    children: [
+      (0, X.jsx)(ks, {
+        rgOptions: [`alpha-asc`, `alpha-desc`],
+        sort: t,
+        setSort: n,
+        bAscending: t == `alpha-asc`,
+        children: B(`#FamilyGames_Sort_Alphabetical`),
+      }),
+      (0, X.jsx)(ks, {
+        rgOptions: [`date_acquired-desc`, `date_acquired-asc`],
+        sort: t,
+        setSort: n,
+        bAscending: t == `date_acquired-asc`,
+        children: B(`#FamilyGames_Sort_DateAcquired`),
+      }),
+    ],
+  });
+}
+function js(e) {
   let { strFilter: t, setFilter: n } = e,
     r = Y.useCallback(
       (e) => {
@@ -3614,30 +3615,30 @@ function As(e) {
       },
       [n],
     );
-  return (0, X.jsx)(M, {
-    className: ss,
-    children: (0, X.jsx)(wt, {
-      className: cs,
+  return (0, X.jsx)(A, {
+    className: cs,
+    children: (0, X.jsx)(it, {
+      className: ls,
       value: t,
       onChange: r,
-      placeholder: I(`#Parental_GameList_Search`),
+      placeholder: B(`#Parental_GameList_Search`),
     }),
   });
 }
-function js(e) {
+function Ms(e) {
   let { strFilter: t, setFilter: n, sort: r, setSort: i } = e;
-  return (0, X.jsxs)(M, {
-    className: ls,
+  return (0, X.jsxs)(A, {
+    className: us,
     children: [
-      (0, X.jsx)(ks, { sort: r, setSort: i }),
-      (0, X.jsx)(As, { strFilter: t, setFilter: n }),
+      (0, X.jsx)(As, { sort: r, setSort: i }),
+      (0, X.jsx)(js, { strFilter: t, setFilter: n }),
     ],
   });
 }
-var Ms = { bIncludeOwn: !0, bIncludeExcluded: !0 };
-function Ns(e) {
+var Ns = { bIncludeOwn: !0, bIncludeExcluded: !0 };
+function Ps(e) {
   let { familyGroupID: t, children: n } = e,
-    r = Gt(t, Ms),
+    r = Kt(t, Ns),
     i = W(t),
     a = Y.useMemo(
       () => ({
@@ -3647,22 +3648,22 @@ function Ns(e) {
       }),
       [t, i.data, r],
     );
-  return (0, X.jsx)(Ps.Provider, { value: a, children: n });
+  return (0, X.jsx)(Fs.Provider, { value: a, children: n });
 }
-var Ps = Y.createContext(void 0);
-function Fs(e) {
+var Fs = Y.createContext(void 0);
+function Is(e) {
   let { familyGroupID: t } = e,
     [n, r] = Y.useState(``),
     [i, a] = Y.useState(`alpha-asc`),
-    o = Lt(t, Ms),
-    s = It(o.data, i, n),
+    o = Rt(t, Ns),
+    s = Lt(o.data, i, n),
     c = Y.useMemo(() => s?.filter((e) => e.exclude_reason == 0), [s]),
     l = Y.useMemo(
       () => s?.filter((e) => e.exclude_reason != 0 && e.exclude_reason != 3),
       [s],
     ),
     u = Y.useMemo(() => s?.filter((e) => e.exclude_reason == 3), [s]);
-  return (0, X.jsxs)(Ns, {
+  return (0, X.jsxs)(Ps, {
     familyGroupID: t,
     children: [
       o.isFetching &&
@@ -3673,7 +3674,7 @@ function Fs(e) {
       o.isError &&
         (0, X.jsx)(`div`, {
           className: `_5EqFKLlbQGM-`,
-          children: I(`#FamilyGames_Error`, o.error),
+          children: B(`#FamilyGames_Error`, o.error),
         }),
       o.isSuccess &&
         (0, X.jsxs)(`div`, {
@@ -3682,54 +3683,54 @@ function Fs(e) {
             o.data?.length > 0 &&
               (0, X.jsxs)(X.Fragment, {
                 children: [
-                  (0, X.jsx)(js, {
+                  (0, X.jsx)(Ms, {
                     strFilter: n,
                     setFilter: r,
                     sort: i,
                     setSort: a,
                   }),
-                  (0, X.jsx)(Ds, {
+                  (0, X.jsx)(Os, {
                     rgSortedGames: c,
-                    strLabel: I(`#FamilyGames_IncludedGames`),
+                    strLabel: B(`#FamilyGames_IncludedGames`),
                     sort: i,
                   }),
-                  (0, X.jsx)(Ds, {
+                  (0, X.jsx)(Os, {
                     rgSortedGames: l,
                     bShowLicenseCount: !1,
-                    strLabel: I(`#FamilyGames_ExcludedGames`),
+                    strLabel: B(`#FamilyGames_ExcludedGames`),
                     sort: i,
                   }),
-                  (0, X.jsx)(Ds, {
+                  (0, X.jsx)(Os, {
                     rgSortedGames: u,
                     bShowLicenseCount: !1,
-                    strLabel: I(`#FamilyGames_FreeGames`),
+                    strLabel: B(`#FamilyGames_FreeGames`),
                     sort: i,
                   }),
                   s?.length == 0 &&
                     (0, X.jsx)(`div`, {
                       className: void 0,
-                      children: I(`#FamilyGames_EmptySearch`),
+                      children: B(`#FamilyGames_EmptySearch`),
                     }),
                 ],
               }),
             o.data?.length == 0 &&
               (0, X.jsx)(`div`, {
                 className: void 0,
-                children: I(`#FamilyGames_NoGames`),
+                children: B(`#FamilyGames_NoGames`),
               }),
           ],
         }),
     ],
   });
 }
-function Is(e, t) {
+function Ls(e, t) {
   let n = (0, $.default)()
       .startOf(`day`)
       .add(30 * e, `minutes`),
     r = (0, $.default)()
       .startOf(`day`)
       .add(30 * t, `minutes`),
-    i = Intl.DateTimeFormat(St.GetPreferredLocales(), {
+    i = Intl.DateTimeFormat(_t.GetPreferredLocales(), {
       hour: `numeric`,
       minute: `numeric`,
     });
@@ -3739,45 +3740,45 @@ function Is(e, t) {
     i.format(r.toDate()).replace(` `, `\xA0`)
   );
 }
-function Ls(e) {
-  if (e == BigInt(0)) return I(`#Parental_Playtime_Never`);
-  if (e == BigInt(0xffffffffffff)) return I(`#Parental_Playtime_AnyTime`);
+function Rs(e) {
+  if (e == BigInt(0)) return B(`#Parental_Playtime_Never`);
+  if (e == BigInt(0xffffffffffff)) return B(`#Parental_Playtime_AnyTime`);
   let t = [],
     n = -1;
   for (let r = 0; r < 48; r++)
     e & (BigInt(1) << BigInt(r))
       ? n == -1 && (n = r)
-      : n != -1 && (t.push(Is(n, r)), (n = -1));
-  return (n != -1 && (t.push(Is(n, 48)), (n = -1)), t.join(`, `));
+      : n != -1 && (t.push(Ls(n, r)), (n = -1));
+  return (n != -1 && (t.push(Ls(n, 48)), (n = -1)), t.join(`, `));
 }
-function Rs(e, t) {
+function zs(e, t) {
   return t
     .members()
     .filter((t) => t.role() == 2 && t.steamid() != e)
     .map((e) => e.steamid());
 }
-function zs(e) {
+function Bs(e) {
   let { steamid: t, settings: n, familyGroup: r } = e,
-    i = pe(t, n),
-    a = ut(t),
+    i = ut(t, n),
+    a = fe(t),
     { setErrorMessage: o } = H();
   (U(i, `#FamilyManagement_ErrorModifyParentalSettingsGeneric`),
     U(a, `#FamilyManagement_ErrorModifyParentalSettingsGeneric`));
   let [s, c] = (0, Y.useState)(``),
-    l = Rs(t, r),
+    l = zs(t, r),
     u = te(l),
-    d = _t(u, (e) => e.isSuccess),
+    d = Qe(u, (e) => e.isSuccess),
     f = (0, Y.useMemo)(() => {
       let e = [];
       if (
-        (e.push({ label: I(`#Parental_EnabledSetting`), data: `enabled` }),
-        e.push({ label: I(`#Parental_DisabledSetting`), data: `disabled` }),
+        (e.push({ label: B(`#Parental_EnabledSetting`), data: `enabled` }),
+        e.push({ label: B(`#Parental_DisabledSetting`), data: `disabled` }),
         d > 0)
       ) {
         e.push({ bIsSeparator: !0 });
         for (let t of u) {
           if (!t.isSuccess) continue;
-          let n = I(`#Parental_CopySettingsFrom`, t.data.m_strPlayerName);
+          let n = B(`#Parental_CopySettingsFrom`, t.data.m_strPlayerName);
           e.push({ label: n, data: `copy_${t.data.GetSteamIDAsString()}` });
         }
       }
@@ -3799,17 +3800,17 @@ function zs(e) {
     m = n.is_enabled ? `enabled` : `disabled`;
   return (0, X.jsxs)(X.Fragment, {
     children: [
-      (0, X.jsx)(Bs, {
+      (0, X.jsx)(Vs, {
         steamid: t,
         otherChildrenQuery: u,
         confirmCopy: s,
         setConfirmCopy: c,
       }),
-      (0, X.jsx)(lt, {
-        strClassName: Ga,
+      (0, X.jsx)(Pe, {
+        strClassName: Ka,
         controlled: !0,
         bottomSeparator: `none`,
-        label: I(`#Parental_EnableDropdown`),
+        label: B(`#Parental_EnableDropdown`),
         rgOptions: f,
         selectedOption: m,
         onChange: p,
@@ -3818,7 +3819,7 @@ function zs(e) {
     ],
   });
 }
-function Bs(e) {
+function Vs(e) {
   let {
       steamid: t,
       otherChildrenQuery: n,
@@ -3826,7 +3827,7 @@ function Bs(e) {
       setConfirmCopy: i,
     } = e,
     a = C(t),
-    o = Ie(),
+    o = pt(),
     s = Y.useCallback(() => {
       r.length != 0 && (o.mutate({ steamidSrc: r, steamidDest: t }), i(``));
     }, [t, r, i, o]),
@@ -3840,26 +3841,26 @@ function Bs(e) {
   }
   let l = t;
   a.isSuccess && (l = a.data.m_strPlayerName);
-  let u = I(`#Parental_CopySettingsConfirmation_Desc`, l, c);
-  return (0, X.jsx)(B, {
+  let u = B(`#Parental_CopySettingsConfirmation_Desc`, l, c);
+  return (0, X.jsx)(L, {
     active: r.length > 0,
-    children: (0, X.jsx)(A, {
+    children: (0, X.jsx)(M, {
       closeModal: () => i(``),
       onOK: s,
-      strTitle: I(`#Parental_CopySettingsConfirmation_Title`),
-      children: (0, X.jsx)(`div`, { className: Za, children: u }),
+      strTitle: B(`#Parental_CopySettingsConfirmation_Title`),
+      children: (0, X.jsx)(`div`, { className: Qa, children: u }),
     }),
   });
 }
-function Vs(e) {
+function Hs(e) {
   let { steamid: t, settings: n } = e,
-    r = k(t),
+    r = j(t),
     { setErrorMessage: i } = H();
   U(r, `#FamilyManagement_ErrorModifyParentalSettingsGeneric`);
   let a = Y.useMemo(
       () => [
-        { label: I(`#Parental_Baselist_AllGames`), data: 0 },
-        { label: I(`#Parental_Baselist_NoGames`), data: 1 },
+        { label: B(`#Parental_Baselist_AllGames`), data: 0 },
+        { label: B(`#Parental_Baselist_NoGames`), data: 1 },
       ],
       [],
     ),
@@ -3869,19 +3870,19 @@ function Vs(e) {
       },
       [n, r, i],
     );
-  return (0, X.jsx)(lt, {
+  return (0, X.jsx)(Pe, {
     focusable: !0,
-    strClassName: Ga,
+    strClassName: Ka,
     bottomSeparator: `none`,
-    label: I(`#Parental_Baselist_Label`),
+    label: B(`#Parental_Baselist_Label`),
     rgOptions: a,
     selectedOption: n.applist_base_id,
     onChange: o,
   });
 }
-function Hs(e) {
+function Us(e) {
   let { steamid: t, settings: n, game: r, ...i } = e,
-    a = k(t),
+    a = j(t),
     o = r.appid,
     s = n.applist_custom.find((e) => e.appid == o),
     { setErrorMessage: c } = H();
@@ -3890,28 +3891,28 @@ function Hs(e) {
     u =
       r.img_icon_url ||
       (r.img_icon_hash &&
-        R.MEDIA_CDN_COMMUNITY_URL +
+        V.MEDIA_CDN_COMMUNITY_URL +
           `images/apps/` +
           o +
           `/` +
           r.img_icon_hash +
           `.jpg`),
     d = Y.useCallback(() => {
-      (c(null), Ue(n, !l, [o]), a.mutate(n));
+      (c(null), Ce(n, !l, [o]), a.mutate(n));
     }, [o, n, a, c, l]);
-  return (0, X.jsxs)(M, {
-    className: j(so, l && `WKEuj5y5CYU-`),
+  return (0, X.jsxs)(A, {
+    className: P(co, l && `WKEuj5y5CYU-`),
     onActivate: d,
     ...i,
     children: [
       u && (0, X.jsx)(`img`, { className: `wQy1iBjpNNI-`, src: u }),
       !u && (0, X.jsx)(`div`, { className: `wQy1iBjpNNI-` }),
-      (0, X.jsx)(`div`, { className: co, children: r.name }),
-      (0, X.jsx)(He, { className: lo, checked: l, onChange: d }),
+      (0, X.jsx)(`div`, { className: lo, children: r.name }),
+      (0, X.jsx)(ye, { className: uo, checked: l, onChange: d }),
     ],
   });
 }
-function Us(e) {
+function Ws(e) {
   let {
       setContentDescriptors: t,
       selectedContentDescriptors: n,
@@ -3932,47 +3933,47 @@ function Us(e) {
       s(n);
     },
     l = [
-      { label: I(`#Parental_GameList_ShowAllFilter`), data: `show_all` },
+      { label: B(`#Parental_GameList_ShowAllFilter`), data: `show_all` },
       {
-        label: I(`#Parental_GameList_ShowAllowedOnlyFilter`),
+        label: B(`#Parental_GameList_ShowAllowedOnlyFilter`),
         data: `show_allowed_only`,
       },
       {
-        label: I(`#Parental_GameList_ShowDeniedOnlyFilter`),
+        label: B(`#Parental_GameList_ShowDeniedOnlyFilter`),
         data: `show_denied_only`,
       },
     ];
   return (0, X.jsxs)(X.Fragment, {
     children: [
-      (0, X.jsx)(Qe, {
-        children: I(`#Parental_GameList_ShowGamesThatAreFilterHeader`),
+      (0, X.jsx)(Dt, {
+        children: B(`#Parental_GameList_ShowGamesThatAreFilterHeader`),
       }),
-      (0, X.jsx)(M, {
-        className: Mo,
-        children: (0, X.jsx)(vt, {
+      (0, X.jsx)(A, {
+        className: No,
+        children: (0, X.jsx)(xt, {
           focusable: !0,
           rgOptions: l,
           selectedOption: r,
           onChange: (e) => i(e.data),
         }),
       }),
-      (0, X.jsx)(Qe, {
-        children: I(`#Parental_GameList_ContentDescriptorFilterHeader`),
+      (0, X.jsx)(Dt, {
+        children: B(`#Parental_GameList_ContentDescriptorFilterHeader`),
       }),
-      (0, X.jsx)(M, {
-        className: No,
+      (0, X.jsx)(A, {
+        className: Po,
         children: oe.map((e) => {
           let t = o.includes(e),
             n = c(e);
           return (0, X.jsxs)(
-            M,
+            A,
             {
-              className: Po,
+              className: Fo,
               children: [
-                (0, X.jsx)(M, { className: Fo, children: se(e) }),
-                (0, X.jsx)(M, {
-                  className: Io,
-                  children: (0, X.jsx)(bt, { checked: t, onChange: n }),
+                (0, X.jsx)(A, { className: Io, children: se(e) }),
+                (0, X.jsx)(A, {
+                  className: Lo,
+                  children: (0, X.jsx)(ht, { checked: t, onChange: n }),
                 }),
               ],
             },
@@ -3980,18 +3981,18 @@ function Us(e) {
           );
         }),
       }),
-      (0, X.jsx)(jt, {
+      (0, X.jsx)(tt, {
         onCancel: a,
         onOK: () => {
           (t(o), a());
         },
-        strOKText: I(`#Parental_GameList_Button_Apply`),
-        className: Lo,
+        strOKText: B(`#Parental_GameList_Button_Apply`),
+        className: Ro,
       }),
     ],
   });
 }
-function Ws(e) {
+function Gs(e) {
   let {
       strFilter: t,
       setFilter: n,
@@ -4009,7 +4010,7 @@ function Ws(e) {
         active: l,
         onDismiss: () => u(!1),
         className: void 0,
-        children: (0, X.jsx)(Us, {
+        children: (0, X.jsx)(Ws, {
           selectedContentDescriptors: o,
           setContentDescriptors: a,
           showFilter: s,
@@ -4017,44 +4018,44 @@ function Ws(e) {
           onDismiss: () => u(!1),
         }),
       }),
-      (0, X.jsxs)(M, {
-        className: eo,
+      (0, X.jsxs)(A, {
+        className: to,
         children: [
           (0, X.jsx)(`div`, {
-            className: $a,
-            children: I(`#Parental_GameList_Header`),
+            className: eo,
+            children: B(`#Parental_GameList_Header`),
           }),
-          (0, X.jsxs)(M, {
-            className: to,
+          (0, X.jsxs)(A, {
+            className: no,
             children: [
               (0, X.jsxs)(`div`, {
-                className: no,
+                className: ro,
                 children: [
-                  (0, X.jsx)(M, {
-                    className: j(jo, r == `list` && `fVIhhOlMec8-`),
+                  (0, X.jsx)(A, {
+                    className: P(Mo, r == `list` && `fVIhhOlMec8-`),
                     onActivate: () => i(`list`),
-                    children: (0, X.jsx)(Ye, {
-                      toolTipContent: I(`#Parental_GameList_List`),
-                      children: (0, X.jsx)(he, {}),
+                    children: (0, X.jsx)(Ze, {
+                      toolTipContent: B(`#Parental_GameList_List`),
+                      children: (0, X.jsx)(kt, {}),
                     }),
                   }),
-                  (0, X.jsx)(M, {
-                    className: j(jo, r == `grid` && `fVIhhOlMec8-`),
+                  (0, X.jsx)(A, {
+                    className: P(Mo, r == `grid` && `fVIhhOlMec8-`),
                     onActivate: () => i(`grid`),
-                    children: (0, X.jsx)(Ye, {
-                      toolTipContent: I(`#Parental_GameList_Grid`),
-                      children: (0, X.jsx)(ye, {}),
+                    children: (0, X.jsx)(Ze, {
+                      toolTipContent: B(`#Parental_GameList_Grid`),
+                      children: (0, X.jsx)(Ve, {}),
                     }),
                   }),
                 ],
               }),
-              (0, X.jsx)(As, { strFilter: t, setFilter: n }),
-              (0, X.jsx)(M, {
-                className: Ro,
+              (0, X.jsx)(js, { strFilter: t, setFilter: n }),
+              (0, X.jsx)(A, {
+                className: zo,
                 onActivate: () => u(!0),
-                children: (0, X.jsx)(Ye, {
-                  toolTipContent: I(`#Parental_GameList_Filter`),
-                  children: (0, X.jsx)(qe, {}),
+                children: (0, X.jsx)(Ze, {
+                  toolTipContent: B(`#Parental_GameList_Filter`),
+                  children: (0, X.jsx)(bt, {}),
                 }),
               }),
             ],
@@ -4064,25 +4065,25 @@ function Ws(e) {
     ],
   });
 }
-function Gs(e) {
-  let t = Mt(),
+function Ks(e) {
+  let t = xe(),
     n = [`ParentalSearchSuggestions`, e];
   return d({
     queryKey: n,
     queryFn: async () => {
       if (e.length < 2) return [];
-      let r = mt.Init(st);
+      let r = Ie.Init(nt);
       (r.Body().set_query_name(JSON.stringify(n)),
         r.Body().set_search_term(e),
-        Ge(r),
-        Ce(r, { include_basic_info: !0, include_assets: !0 }),
-        xe(r, {
+        mt(r),
+        me(r, { include_basic_info: !0, include_assets: !0 }),
+        ft(r, {
           type_filters: { include_games: !0 },
           price_filters: { only_free_items: !0 },
         }),
         r.Body().set_max_results(20),
         r.Body().set_use_spellcheck(!0));
-      let i = await $e.SearchSuggestions(t, r);
+      let i = await Nt.SearchSuggestions(t, r);
       return i.BSuccess()
         ? i
             .Body()
@@ -4103,7 +4104,7 @@ function Gs(e) {
     placeholderData: f,
   });
 }
-function Ks(e) {
+function qs(e) {
   let t = e.applist_custom.map((e) => e.appid),
     n = w(t, { include_assets: !0 });
   return d({
@@ -4111,7 +4112,7 @@ function Ks(e) {
     queryFn: async () =>
       t
         .map((e) => {
-          let t = Et.Get().GetApp(e);
+          let t = $e.Get().GetApp(e);
           return (
             t && {
               appid: t.GetAppID(),
@@ -4127,20 +4128,20 @@ function Ks(e) {
     placeholderData: f,
   });
 }
-function qs(e, t, n) {
+function Js(e, t, n) {
   let r = G()?.data.family_groupid(),
-    i = Lt(r, {
+    i = Rt(r, {
       bIncludeOwn: !0,
       bIncludeExcluded: !0,
       bIncludeNonGames: !0,
       for_account_id: parseInt(e.steamid),
     }).data,
-    a = Ks(e).data,
-    o = Gs(t).data,
+    a = qs(e).data,
+    o = Ks(t).data,
     [s, c] = Y.useMemo(() => {
       let n = N.InitFromAccountID(
           parseInt(e.steamid),
-          R.EUNIVERSE,
+          V.EUNIVERSE,
         ).ConvertTo64BitString(),
         r = i?.filter(
           (e) =>
@@ -4160,9 +4161,9 @@ function qs(e, t, n) {
       Array.from(e.values())
     );
   }, [s, a]);
-  return [It(l, `alpha-asc`, t, n), It(c, `alpha-asc`, t, n)];
+  return [Lt(l, `alpha-asc`, t, n), Lt(c, `alpha-asc`, t, n)];
 }
-function Js(e) {
+function Ys(e) {
   let {
       strToken: t,
       steamid: n,
@@ -4170,32 +4171,32 @@ function Js(e) {
       nTotal: i,
       setAllowAllApps: a,
     } = e,
-    o = bs(n);
+    o = xs(n);
   return (0, X.jsxs)(`div`, {
-    className: oo,
+    className: so,
     children: [
       (0, X.jsx)(`div`, {
-        className: $a,
-        children: I(t + (i ? `_Count` : ``), r, i, o),
+        className: eo,
+        children: B(t + (i ? `_Count` : ``), r, i, o),
       }),
       a &&
-        (0, X.jsxs)(M, {
+        (0, X.jsxs)(A, {
           className: `euNsDY1STfk-`,
           children: [
-            (0, X.jsx)(P, {
+            (0, X.jsx)(z, {
               onClick: () => a(!0),
-              children: I(`#Parental_GameList_AllowAll`),
+              children: B(`#Parental_GameList_AllowAll`),
             }),
-            (0, X.jsx)(P, {
+            (0, X.jsx)(z, {
               onClick: () => a(!1),
-              children: I(`#Parental_GameList_DenyAll`),
+              children: B(`#Parental_GameList_DenyAll`),
             }),
           ],
         }),
     ],
   });
 }
-function Ys(e) {
+function Xs(e) {
   let {
       strTitleToken: t,
       nAllowed: n,
@@ -4211,15 +4212,15 @@ function Ys(e) {
       bDisplayingAll: u,
       nColumns: d,
       OnWidthChanged: f,
-    } = Es(c, !0);
+    } = Ds(c, !0);
   return (
-    ht(u, `Parental Control Library not displaying all`),
+    st(u, `Parental Control Library not displaying all`),
     c.length == 0
       ? null
       : (0, X.jsxs)(`div`, {
-          className: ao,
+          className: oo,
           children: [
-            (0, X.jsx)(Js, {
+            (0, X.jsx)(Ys, {
               strToken: t,
               steamid: o,
               nAllowed: n,
@@ -4227,9 +4228,9 @@ function Ys(e) {
               setAllowAllApps: i,
             }),
             a == `list` &&
-              (0, X.jsx)(Zs, { steamid: o, settings: s, rgSortedGames: c }),
+              (0, X.jsx)(Qs, { steamid: o, settings: s, rgSortedGames: c }),
             a == `grid` &&
-              (0, X.jsx)($s, {
+              (0, X.jsx)(ec, {
                 steamid: o,
                 settings: s,
                 rgSortedGames: l,
@@ -4240,21 +4241,21 @@ function Ys(e) {
         })
   );
 }
-function Xs(e) {
+function Zs(e) {
   let { steamid: t, settings: n, mapAppsAllowed: r } = e,
-    i = k(t),
+    i = j(t),
     [a, o] = Y.useState(``),
     [s, c] = Y.useState([]),
     [l, u] = Y.useState(`show_all`),
     [d, f] = Y.useState(`grid`),
-    [p, m] = qs(n, a, s),
-    h = p?.filter((e) => !me(e.appid, !0, n, r)),
+    [p, m] = Js(n, a, s),
+    h = p?.filter((e) => !Ot(e.appid, !0, n, r)),
     g = new Set(h.map((e) => e.appid)),
     _ = h?.length || 0,
     v = (!a && p?.length) || 0,
     y = Y.useCallback(
       (e) => {
-        (Ue(
+        (Ce(
           n,
           e,
           p.map((e) => e.appid),
@@ -4269,9 +4270,9 @@ function Xs(e) {
         ? (p = p.filter((e) => g.has(e.appid)))
         : l === `show_denied_only` && (p = p.filter((e) => !g.has(e.appid))),
       (0, X.jsxs)(`div`, {
-        className: ro,
+        className: io,
         children: [
-          (0, X.jsx)(Ws, {
+          (0, X.jsx)(Gs, {
             strFilter: a,
             setFilter: o,
             strView: d,
@@ -4282,9 +4283,9 @@ function Xs(e) {
             setShowFilter: u,
           }),
           (0, X.jsxs)(`div`, {
-            className: io,
+            className: ao,
             children: [
-              (0, X.jsx)(Ys, {
+              (0, X.jsx)(Xs, {
                 strTitleToken: `#Parental_GameList_Library`,
                 strView: d,
                 nAllowed: _,
@@ -4294,7 +4295,7 @@ function Xs(e) {
                 settings: n,
                 rgAllApps: p,
               }),
-              (0, X.jsx)(Ys, {
+              (0, X.jsx)(Xs, {
                 strTitleToken: `#Parental_GameList_Store`,
                 strView: d,
                 steamid: t,
@@ -4304,28 +4305,28 @@ function Xs(e) {
               p.length + m.length == 0 &&
                 (0, X.jsx)(`div`, {
                   className: `VYrViP5dwRQ-`,
-                  children: I(`#Parental_GameList_Empty`),
+                  children: B(`#Parental_GameList_Empty`),
                 }),
             ],
           }),
         ],
       }));
 }
-function Zs(e) {
+function Qs(e) {
   let { steamid: t, settings: n, rgSortedGames: r } = e,
-    i = parseInt(Ua),
+    i = parseInt(Wa),
     a = Y.useCallback(
-      (e) => (0, X.jsx)(Hs, { steamid: t, settings: n, game: r[e] }, e),
+      (e) => (0, X.jsx)(Us, { steamid: t, settings: n, game: r[e] }, e),
       [t, n, r],
     );
-  return (0, X.jsx)(Hn, {
+  return (0, X.jsx)(Un, {
     nRows: r?.length,
     nItemHeight: i,
     nRowGap: 0,
     renderItem: a,
   });
 }
-function Qs(e) {
+function $s(e) {
   let {
     app: t,
     item: n,
@@ -4335,15 +4336,15 @@ function Qs(e) {
     children: o,
     ...s
   } = e;
-  return (0, X.jsx)(M, {
-    className: j(a, Ao, r && `WKEuj5y5CYU-`),
+  return (0, X.jsx)(A, {
+    className: P(a, jo, r && `WKEuj5y5CYU-`),
     focusable: !0,
     onActivate: () => i(t, !r),
     ...s,
     children: o,
   });
 }
-function $s(e) {
+function ec(e) {
   let {
       steamid: t,
       settings: n,
@@ -4351,11 +4352,11 @@ function $s(e) {
       nColumns: i,
       onWidthChanged: a,
     } = e,
-    o = k(t),
+    o = j(t),
     s = Y.useMemo(() => r?.map((e) => ({ appid: e.appid, name: e.name })), [r]),
     c = Y.useCallback(
       (e, t) => {
-        (Ue(n, t, [e.appid]), o.mutate(n));
+        (Ce(n, t, [e.appid]), o.mutate(n));
       },
       [n, o],
     ),
@@ -4363,7 +4364,7 @@ function $s(e) {
       (e, t, r) => {
         let i =
           n.applist_custom.find((t) => t.appid == e.appid)?.is_allowed || !1;
-        return (0, X.jsx)(Qs, {
+        return (0, X.jsx)($s, {
           app: e,
           item: s[t],
           bIsAllowed: i,
@@ -4373,27 +4374,27 @@ function $s(e) {
       },
       [s, n, c],
     );
-  return (0, X.jsx)(rr, {
+  return (0, X.jsx)(ir, {
     rgApps: s,
     nColumns: i,
     onWidthChanged: a,
     renderItem: l,
   });
 }
-function ec(e) {
+function tc(e) {
   let { steamid: t, settings: n, mapAppsAllowed: r } = e;
   return (0, X.jsxs)(`div`, {
     children: [
-      (0, X.jsx)(Vs, { steamid: t, settings: n }),
+      (0, X.jsx)(Hs, { steamid: t, settings: n }),
       n.applist_base_id != 0 &&
-        (0, X.jsx)(Xs, { steamid: t, settings: n, mapAppsAllowed: r }),
+        (0, X.jsx)(Zs, { steamid: t, settings: n, mapAppsAllowed: r }),
     ],
   });
 }
-function tc(e) {
+function nc(e) {
   let { steamid: t, settings: n, feature: r, label: i } = e,
     a = !!(n.enabled_features & (1 << r)),
-    o = k(t),
+    o = j(t),
     s = Y.useCallback(
       (e) => {
         let t = n.enabled_features ^ (1 << r);
@@ -4401,15 +4402,15 @@ function tc(e) {
       },
       [o, n, r],
     );
-  return (0, X.jsx)(nt, {
-    className: Ka,
+  return (0, X.jsx)(Mt, {
+    className: qa,
     bottomSeparator: `none`,
-    label: I(i),
+    label: B(i),
     checked: a,
     onChange: s,
   });
 }
-var nc = {
+var rc = {
   0: null,
   1: {
     featureDescription: `#Parental_Feature_Store`,
@@ -4469,7 +4470,7 @@ var nc = {
   },
   17: null,
 };
-function rc(e) {
+function ic(e) {
   let { steamid: t, settings: n } = e,
     r = Y.useRef(n.enabled_features),
     i = [1, 2, 3, 4],
@@ -4478,20 +4479,20 @@ function rc(e) {
   for (let e = 1; e < 17; e++)
     !a.includes(e) && (i.includes(e) || r.current & (1 << e)) && o.push(e);
   return (0, X.jsxs)(`div`, {
-    className: uo,
+    className: fo,
     children: [
       (0, X.jsx)(`hr`, {}),
       o.map((e) =>
-        nc[e]
+        rc[e]
           ? (0, X.jsxs)(
               Y.Fragment,
               {
                 children: [
-                  (0, X.jsx)(tc, {
+                  (0, X.jsx)(nc, {
                     steamid: t,
                     settings: n,
                     feature: e,
-                    label: nc[e].featureDescription,
+                    label: rc[e].featureDescription,
                   }),
                   (0, X.jsx)(`hr`, {}),
                 ],
@@ -4503,7 +4504,7 @@ function rc(e) {
     ],
   });
 }
-function ic(e) {
+function ac(e) {
   let {
       className: t,
       enabled: n,
@@ -4532,10 +4533,10 @@ function ic(e) {
     g = () => {
       (!r && !l && a(i), s(null), u(!1));
     };
-  return (0, X.jsx)(M, {
+  return (0, X.jsx)(A, {
     ref: d,
     ...c,
-    className: j(t, Co, n && `_0-foDtgz9l8-`, r && `_2A5i29Vzbts-`),
+    className: P(t, wo, n && `_0-foDtgz9l8-`, r && `_2A5i29Vzbts-`),
     onActivate: g,
     onPointerDown: m,
     onPointerEnter: f,
@@ -4543,10 +4544,10 @@ function ic(e) {
     onPointerUp: h,
   });
 }
-function ac(e) {
+function oc(e) {
   let { className: t, nWindows: n, nLockedWindows: r, onToggle: i } = e,
     a = [],
-    o = Intl.DateTimeFormat(St.GetPreferredLocales(), {
+    o = Intl.DateTimeFormat(_t.GetPreferredLocales(), {
       hour: `numeric`,
       minute: `numeric`,
     }),
@@ -4556,7 +4557,7 @@ function ac(e) {
       o = r && r & (BigInt(1) << BigInt(e));
     a.push(
       (0, X.jsx)(
-        ic,
+        ac,
         {
           enabled: !!t,
           locked: !!o,
@@ -4574,7 +4575,7 @@ function ac(e) {
     a.push(
       (0, X.jsx)(
         `div`,
-        { className: j(So, `HashMark` + e), style: t },
+        { className: P(Co, `HashMark` + e), style: t },
         `HashMark` + e,
       ),
     );
@@ -4590,40 +4591,40 @@ function ac(e) {
     a.push(
       (0, X.jsx)(
         `div`,
-        { className: j(xo, `Hour` + e), style: s, children: n },
+        { className: P(So, `Hour` + e), style: s, children: n },
         `Hour` + e,
       ),
     );
   }
-  return (0, X.jsx)(M, {
-    className: j(bo, t),
+  return (0, X.jsx)(A, {
+    className: P(xo, t),
     onMouseLeave: () => c(null),
     children: a,
   });
 }
-function oc(e) {
+function sc(e) {
   let { steamid: t, settings: n, dayIndexStart: r, closeModal: i } = e,
     [a, o] = Y.useState(r),
     s = Y.useRef(Object.assign({}, n)),
-    c = k(t);
-  return (0, X.jsx)(A, {
-    className: _o,
+    c = j(t);
+  return (0, X.jsx)(M, {
+    className: vo,
     closeModal: i,
     onOK: () => {
       (c.mutate(s.current), i());
     },
-    strTitle: (0, X.jsx)(Qe, {
-      className: $a,
-      children: I(`#Parental_PlaytimeWindows_Title`),
+    strTitle: (0, X.jsx)(Dt, {
+      className: eo,
+      children: B(`#Parental_PlaytimeWindows_Title`),
     }),
-    children: (0, X.jsx)(cc, {
+    children: (0, X.jsx)(lc, {
       restrictions: s.current.playtime_restrictions?.playtime_days[a],
       dayIndex: a,
       setDayIndex: o,
     }),
   });
 }
-function sc(e) {
+function cc(e) {
   let { dayIndex: t, onChange: n } = e,
     r = Y.useCallback(
       (e) => {
@@ -4631,12 +4632,12 @@ function sc(e) {
       },
       [n],
     ),
-    i = hc();
-  return (0, X.jsx)(vt, {
+    i = gc();
+  return (0, X.jsx)(xt, {
     rgOptions: i,
     selectedOption: t,
     onChange: r,
-    strDropDownButtonClassName: Eo,
+    strDropDownButtonClassName: Do,
     arrowClassName: void 0,
     contextMenuPositionOptions: {
       bMatchWidth: !0,
@@ -4645,10 +4646,10 @@ function sc(e) {
     },
   });
 }
-function cc(e) {
+function lc(e) {
   let { restrictions: t, dayIndex: n, setDayIndex: r } = e,
     [i, a] = Y.useState(BigInt(parseInt(t?.allowed_time_windows) || 0)),
-    o = ot();
+    o = Ct();
   Y.useEffect(() => {
     a(BigInt(parseInt(t?.allowed_time_windows) || 0));
   }, [t]);
@@ -4672,28 +4673,28 @@ function cc(e) {
       [t],
     );
   return (0, X.jsxs)(`div`, {
-    className: wo,
+    className: To,
     children: [
-      (0, X.jsxs)(M, {
-        className: To,
+      (0, X.jsxs)(A, {
+        className: Eo,
         children: [
-          (0, X.jsx)(sc, { dayIndex: n, onChange: r }),
+          (0, X.jsx)(cc, { dayIndex: n, onChange: r }),
           (0, X.jsxs)(`div`, {
-            className: Do,
+            className: Oo,
             children: [
-              (0, X.jsx)(`div`, { className: Oo, children: Ls(i) }),
-              (0, X.jsxs)(M, {
-                className: ko,
+              (0, X.jsx)(`div`, { className: ko, children: Rs(i) }),
+              (0, X.jsxs)(A, {
+                className: Ao,
                 children: [
                   i == BigInt(0) &&
-                    (0, X.jsx)(F, {
+                    (0, X.jsx)(I, {
                       onClick: () => c(BigInt(0xffffffffffff)),
-                      children: I(`#Parental_PlaytimeWindows_AllowAll`),
+                      children: B(`#Parental_PlaytimeWindows_AllowAll`),
                     }),
                   i != BigInt(0) &&
-                    (0, X.jsx)(F, {
+                    (0, X.jsx)(I, {
                       onClick: () => c(BigInt(0)),
-                      children: I(`#Parental_PlaytimeWindows_ClearAll`),
+                      children: B(`#Parental_PlaytimeWindows_ClearAll`),
                     }),
                 ],
               }),
@@ -4702,18 +4703,18 @@ function cc(e) {
         ],
       }),
       (0, X.jsxs)(`div`, {
-        className: vo,
+        className: yo,
         children: [
-          (0, X.jsx)(ac, { className: yo, nWindows: i, onToggle: s }),
+          (0, X.jsx)(oc, { className: bo, nWindows: i, onToggle: s }),
           !o &&
-            (0, X.jsx)(uc, {
+            (0, X.jsx)(dc, {
               className: `pFHGbAueY40-`,
               nWindows: i,
               onSet: c,
             }),
         ],
       }),
-      (0, X.jsx)(pc, {
+      (0, X.jsx)(mc, {
         strLabel: `#Parental_Playtime_Limit`,
         nMinutes: t.allowed_daily_minutes || 0,
         onSelected: l,
@@ -4721,13 +4722,13 @@ function cc(e) {
     ],
   });
 }
-function lc(e, t) {
+function uc(e, t) {
   let n = BigInt(0),
     r = BigInt(1) << BigInt(e);
   for (let i = e; i < t; i++) ((n |= r), (r <<= BigInt(1)));
   return n;
 }
-function uc(e) {
+function dc(e) {
   let { className: t, nWindows: n, onSet: r, ...i } = e,
     [a, o] = Y.useState((0, $.default)().startOf(`day`)),
     [s, c] = Y.useState((0, $.default)().startOf(`day`).add(1, `day`)),
@@ -4736,11 +4737,11 @@ function uc(e) {
     d = (l.hour() ?? 0) * 2 + (l.minute() ?? 0) / 30,
     f = (u.hour() ?? 0) * 2 + (u.minute() ?? 0) / 30 + (u.day() - l.day()) * 48,
     p = Y.useCallback(() => {
-      let e = lc(d, f);
+      let e = uc(d, f);
       r(n | e);
     }, [r, n, d, f]),
     m = Y.useCallback(() => {
-      let e = lc(d, f);
+      let e = uc(d, f);
       r(n & ~e);
     }, [r, n, d, f]),
     h = Y.useCallback(
@@ -4762,14 +4763,14 @@ function uc(e) {
       [l],
     );
   return (0, X.jsxs)(`div`, {
-    className: j(zo, t),
+    className: P(Bo, t),
     ...i,
     children: [
-      (0, X.jsx)(`div`, { children: I(`#Parental_PlaytimeWindows_From`) }),
-      (0, X.jsx)(`div`, { children: I(`#Parental_PlaytimeWindows_To`) }),
+      (0, X.jsx)(`div`, { children: B(`#Parental_PlaytimeWindows_From`) }),
+      (0, X.jsx)(`div`, { children: B(`#Parental_PlaytimeWindows_To`) }),
       (0, X.jsx)(`div`, {}),
-      (0, X.jsx)(Ha.default, {
-        className: Ho,
+      (0, X.jsx)(Ua.default, {
+        className: Uo,
         value: l,
         onChange: h,
         dateFormat: !1,
@@ -4777,8 +4778,8 @@ function uc(e) {
         input: !1,
         timeConstraints: { minutes: { min: 0, max: 59, step: 30 } },
       }),
-      (0, X.jsx)(Ha.default, {
-        className: Ho,
+      (0, X.jsx)(Ua.default, {
+        className: Uo,
         value: u,
         onChange: g,
         dateFormat: !1,
@@ -4787,21 +4788,21 @@ function uc(e) {
         timeConstraints: { minutes: { min: 0, max: 59, step: 30 } },
       }),
       (0, X.jsxs)(`div`, {
-        className: qa,
+        className: Ja,
         children: [
           (0, X.jsx)(`div`, {
-            className: Vo,
-            children: (0, X.jsx)(P, {
-              className: Bo,
+            className: Ho,
+            children: (0, X.jsx)(z, {
+              className: Vo,
               disabled: d >= f,
               onClick: p,
               children: `+`,
             }),
           }),
           (0, X.jsx)(`div`, {
-            className: Vo,
-            children: (0, X.jsx)(P, {
-              className: Bo,
+            className: Ho,
+            children: (0, X.jsx)(z, {
+              className: Vo,
               disabled: d >= f,
               onClick: m,
               children: `-`,
@@ -4812,19 +4813,19 @@ function uc(e) {
     ],
   });
 }
-function dc(e) {
-  let t = rt(`#Parental_Playtime_Hours`, e);
+function fc(e) {
+  let t = at(`#Parental_Playtime_Hours`, e);
   return (
     e == 0
-      ? (t = I(`#Parental_Playtime_Hours_None`))
-      : e == 24 && (t = I(`#Parental_Playtime_Hours_NoRestriction`)),
+      ? (t = B(`#Parental_Playtime_Hours_None`))
+      : e == 24 && (t = B(`#Parental_Playtime_Hours_NoRestriction`)),
     t
   );
 }
-function fc(e) {
-  return dc(Math.floor(e / 60));
-}
 function pc(e) {
+  return fc(Math.floor(e / 60));
+}
+function mc(e) {
   let {
       strLabel: t,
       nMinutes: n,
@@ -4832,7 +4833,7 @@ function pc(e) {
       nMin: i = 0,
       nMax: a = 25,
     } = e,
-    o = ln() === `mobile` ? `below` : `inline`,
+    o = un() === `mobile` ? `below` : `inline`,
     s = Y.useCallback(
       (e) => {
         r(e.data * 60);
@@ -4840,10 +4841,10 @@ function pc(e) {
       [r],
     ),
     c = [];
-  for (let e = i; e < a; e++) c.push({ data: e, label: dc(e) });
-  return (0, X.jsx)(lt, {
+  for (let e = i; e < a; e++) c.push({ data: e, label: fc(e) });
+  return (0, X.jsx)(Pe, {
     layout: o,
-    label: I(t),
+    label: B(t),
     bottomSeparator: `none`,
     rgOptions: c,
     selectedOption: Math.floor(n / 60),
@@ -4857,7 +4858,7 @@ function pc(e) {
     },
   });
 }
-function mc(e) {
+function hc(e) {
   let { steamid: t, settings: n, dayIndex: r, strDay: i } = e,
     [a, o] = Y.useState(!1),
     s = BigInt(
@@ -4868,26 +4869,26 @@ function mc(e) {
     c = n.playtime_restrictions?.playtime_days[r]?.allowed_daily_minutes || 0;
   return (0, X.jsxs)(X.Fragment, {
     children: [
-      (0, X.jsxs)(M, {
-        className: po,
+      (0, X.jsxs)(A, {
+        className: mo,
         onActivate: () => o(!0),
         children: [
-          (0, X.jsx)(`div`, { className: mo, children: i }),
-          (0, X.jsx)(`div`, { className: ho, children: Ls(s) }),
+          (0, X.jsx)(`div`, { className: ho, children: i }),
+          (0, X.jsx)(`div`, { className: go, children: Rs(s) }),
           (0, X.jsxs)(`div`, {
-            className: go,
+            className: _o,
             children: [
               (0, X.jsxs)(`div`, {
-                children: [I(`#Parental_Playtime_Limit`), `:`],
+                children: [B(`#Parental_Playtime_Limit`), `:`],
               }),
-              (0, X.jsx)(`div`, { children: fc(c) }),
+              (0, X.jsx)(`div`, { children: pc(c) }),
             ],
           }),
         ],
       }),
-      (0, X.jsx)(B, {
+      (0, X.jsx)(L, {
         active: a,
-        children: (0, X.jsx)(oc, {
+        children: (0, X.jsx)(sc, {
           steamid: t,
           settings: n,
           dayIndexStart: r,
@@ -4897,28 +4898,28 @@ function mc(e) {
     ],
   });
 }
-function hc() {
-  let e = $.default.localeData(St.GetPreferredLocales()[0]).firstDayOfWeek(),
-    t = Intl.DateTimeFormat(St.GetPreferredLocales(), { weekday: `long` });
+function gc() {
+  let e = $.default.localeData(_t.GetPreferredLocales()[0]).firstDayOfWeek(),
+    t = Intl.DateTimeFormat(_t.GetPreferredLocales(), { weekday: `long` });
   return Array.from({ length: 7 }, (n, r) => {
     let i = (r + e) % 7;
     return { data: i, label: t.format((0, $.default)().day(i).toDate()) };
   });
 }
-function gc(e) {
+function _c(e) {
   let { steamid: t, settings: n } = e,
-    r = hc().map((e) =>
+    r = gc().map((e) =>
       (0, X.jsx)(
-        mc,
+        hc,
         { steamid: t, settings: n, dayIndex: e.data, strDay: e.label },
         e.data,
       ),
     );
-  return (0, X.jsx)(`div`, { className: fo, children: r });
+  return (0, X.jsx)(`div`, { className: po, children: r });
 }
-function _c(e) {
+function vc(e) {
   let { steamid: t, settings: n } = e,
-    r = k(t),
+    r = j(t),
     i = Y.useCallback(
       (e) => {
         if (
@@ -4937,25 +4938,25 @@ function _c(e) {
   return (0, X.jsxs)(`div`, {
     className: void 0,
     children: [
-      (0, X.jsx)(nt, {
-        className: Ka,
+      (0, X.jsx)(Mt, {
+        className: qa,
         bottomSeparator: `none`,
-        label: I(`#Parental_EnablePlaytimeRestrictions`),
+        label: B(`#Parental_EnablePlaytimeRestrictions`),
         checked: a,
         onChange: i,
       }),
-      a && (0, X.jsx)(gc, { steamid: t, settings: n }),
+      a && (0, X.jsx)(_c, { steamid: t, settings: n }),
     ],
   });
 }
-function vc(e) {
+function yc(e) {
   let {
       steamid: t,
       eContentDescriptor: n,
       settings: r,
       fnSelectContentDescriptor: i,
     } = e,
-    a = k(t),
+    a = j(t),
     o = se(n),
     s = ue(n, !0),
     c = (e) => e.excluded_store_content_descriptors,
@@ -4984,43 +4985,43 @@ function vc(e) {
     },
     p = !r.excluded_store_content_descriptors.includes(n.valueOf()),
     m = !r.excluded_community_content_descriptors.includes(n.valueOf());
-  return (0, X.jsxs)(M, {
-    className: Go,
-    navEntryPreferPosition: be.MAINTAIN_X,
+  return (0, X.jsxs)(A, {
+    className: Ko,
+    navEntryPreferPosition: dt.MAINTAIN_X,
     children: [
-      (0, X.jsxs)(M, {
-        className: Ko,
+      (0, X.jsxs)(A, {
+        className: qo,
         children: [
-          (0, X.jsx)(`div`, { className: qo, children: o }),
+          (0, X.jsx)(`div`, { className: Jo, children: o }),
           (0, X.jsxs)(`div`, {
-            className: Jo,
+            className: Yo,
             children: [
               s,
               (0, X.jsx)(`br`, {}),
-              (0, X.jsx)(F, {
+              (0, X.jsx)(I, {
                 className: void 0,
                 onClick: () => i(n),
-                children: I(`#ContentDescriptors_ViewExampleProducts`),
+                children: B(`#ContentDescriptors_ViewExampleProducts`),
               }),
             ],
           }),
         ],
       }),
-      (0, X.jsx)(M, {
-        className: Yo,
-        children: (0, X.jsx)(bt, { checked: p, onChange: f(c, l) }),
+      (0, X.jsx)(A, {
+        className: Xo,
+        children: (0, X.jsx)(ht, { checked: p, onChange: f(c, l) }),
       }),
-      (0, X.jsx)(M, {
-        className: Yo,
-        children: (0, X.jsx)(bt, { checked: m, onChange: f(u, d) }),
+      (0, X.jsx)(A, {
+        className: Xo,
+        children: (0, X.jsx)(ht, { checked: m, onChange: f(u, d) }),
       }),
     ],
   });
 }
-function yc(e) {
+function bc(e) {
   let { strName: t, strLogoUrl: n } = e;
-  return (0, X.jsxs)(M, {
-    className: Xo,
+  return (0, X.jsxs)(A, {
+    className: Zo,
     focusable: !0,
     children: [
       (0, X.jsx)(`img`, { src: n }),
@@ -5028,58 +5029,58 @@ function yc(e) {
     ],
   });
 }
-function bc(e) {
+function xc(e) {
   let { eSelectedContentDescriptor: t, fnSelectDescriptor: n } = e,
     r = le(t);
-  return (0, X.jsx)(B, {
+  return (0, X.jsx)(L, {
     active: t !== null,
-    children: (0, X.jsxs)(V, {
-      title: I(`#ContentDescriptor_ExampleProductsHeader`),
+    children: (0, X.jsxs)(O, {
+      title: B(`#ContentDescriptor_ExampleProductsHeader`),
       closeModal: () => n(null),
       children: [
         !r.data && (0, X.jsx)(y, {}),
         r.data?.length === 0 &&
-          (0, X.jsx)(`p`, { children: I(`#ContentDescriptorExample_NoGames`) }),
+          (0, X.jsx)(`p`, { children: B(`#ContentDescriptorExample_NoGames`) }),
         r.data?.length > 0 &&
           r.data.map((e, t) =>
-            (0, X.jsx)(yc, { strName: e.name, strLogoUrl: e.logo }, t),
+            (0, X.jsx)(bc, { strName: e.name, strLogoUrl: e.logo }, t),
           ),
       ],
     }),
   });
 }
-function xc(e) {
+function Sc(e) {
   let { steamid: t, settings: n } = e,
     [r, i] = (0, Y.useState)(null);
   return (0, X.jsxs)(X.Fragment, {
     children: [
-      (0, X.jsx)(bc, { eSelectedContentDescriptor: r, fnSelectDescriptor: i }),
-      (0, X.jsxs)(M, {
-        className: Uo,
+      (0, X.jsx)(xc, { eSelectedContentDescriptor: r, fnSelectDescriptor: i }),
+      (0, X.jsxs)(A, {
+        className: Wo,
         children: [
           (0, X.jsx)(`p`, {
-            children: I(`#Parental_ContentDescriptors_Intro`),
+            children: B(`#Parental_ContentDescriptors_Intro`),
           }),
-          (0, X.jsxs)(M, {
-            className: Wo,
+          (0, X.jsxs)(A, {
+            className: Go,
             children: [
-              (0, X.jsxs)(M, {
-                className: Go,
+              (0, X.jsxs)(A, {
+                className: Ko,
                 children: [
-                  (0, X.jsx)(M, { className: Ko }),
-                  (0, X.jsx)(M, {
-                    className: Yo,
-                    children: I(`#Parental_ContentDescriptors_Store`),
+                  (0, X.jsx)(A, { className: qo }),
+                  (0, X.jsx)(A, {
+                    className: Xo,
+                    children: B(`#Parental_ContentDescriptors_Store`),
                   }),
-                  (0, X.jsx)(M, {
-                    className: Yo,
-                    children: I(`#Parental_ContentDescriptors_Community`),
+                  (0, X.jsx)(A, {
+                    className: Xo,
+                    children: B(`#Parental_ContentDescriptors_Community`),
                   }),
                 ],
               }),
               oe.map((e) =>
                 (0, X.jsx)(
-                  vc,
+                  yc,
                   {
                     steamid: t,
                     eContentDescriptor: e,
@@ -5096,108 +5097,108 @@ function xc(e) {
     ],
   });
 }
-function Sc(e) {
+function Cc(e) {
   return (0, X.jsx)(`div`, {
-    className: Xa,
-    children: I(`#Parental_Settings_PageError`),
+    className: Za,
+    children: B(`#Parental_Settings_PageError`),
   });
 }
-function Cc(e) {
+function wc(e) {
   let t = l(),
-    n = O(),
+    n = k(),
     r = t.steamid,
     i = p(),
     a = () => {
       i.push(`/account/familymanagement`);
     },
     o = G(!0),
-    s = Le(r),
+    s = we(r),
     c = C(r),
     u = o.isLoading || s.isLoading || c.isLoading,
     d = o.isError || s.isError || c.isError;
   if (u && !d) return (0, X.jsx)(y, { position: `center` });
-  if (d || !s.data.settings) return (0, X.jsx)(Sc, {});
+  if (d || !s.data.settings) return (0, X.jsx)(Cc, {});
   let f = o.data.family_group(),
-    m = Kt(f, n),
-    h = Kt(f, t.steamid);
-  if (!m || !h || m.role() != 1 || h.role() != 2) return (0, X.jsx)(Sc, {});
+    m = qt(f, n),
+    h = qt(f, t.steamid);
+  if (!m || !h || m.role() != 1 || h.role() != 2) return (0, X.jsx)(Cc, {});
   let { settings: g, mapAppsAllowed: _ } = s.data,
     v = c.data;
   return (0, X.jsxs)(`div`, {
-    className: Wa,
+    className: Ga,
     children: [
-      (0, X.jsx)(M, {
-        className: Ja,
+      (0, X.jsx)(A, {
+        className: Ya,
         onActivate: a,
-        children: I(`#Parental_Settings_Return`),
+        children: B(`#Parental_Settings_Return`),
       }),
       (0, X.jsxs)(`div`, {
-        className: Ya,
+        className: Xa,
         children: [
-          (0, X.jsx)(wc, { member: h, persona: v }),
-          (0, X.jsx)(zs, { steamid: r, settings: g, familyGroup: f }),
+          (0, X.jsx)(Tc, { member: h, persona: v }),
+          (0, X.jsx)(Bs, { steamid: r, settings: g, familyGroup: f }),
         ],
       }),
       g.is_enabled &&
-        (0, X.jsx)(Tc, { steamID: r, settings: g, mapAppsAllowed: _ }),
-    ],
-  });
-}
-function wc(e) {
-  let { member: t, persona: n } = e;
-  return (0, X.jsxs)(`div`, {
-    className: Qa,
-    children: [
-      (0, X.jsx)(`div`, {
-        className: $a,
-        children: I(`#Parental_Settings_For`),
-      }),
-      (0, X.jsx)(jr, { persona: n, role: t.role() }),
+        (0, X.jsx)(Ec, { steamID: r, settings: g, mapAppsAllowed: _ }),
     ],
   });
 }
 function Tc(e) {
+  let { member: t, persona: n } = e;
+  return (0, X.jsxs)(`div`, {
+    className: $a,
+    children: [
+      (0, X.jsx)(`div`, {
+        className: eo,
+        children: B(`#Parental_Settings_For`),
+      }),
+      (0, X.jsx)(Mr, { persona: n, role: t.role() }),
+    ],
+  });
+}
+function Ec(e) {
   let { steamID: t, settings: n, mapAppsAllowed: r } = e,
     i = (0, Y.useMemo)(
       () => [
         {
-          name: I(`#Parental_Tab_AllowedGames`),
+          name: B(`#Parental_Tab_AllowedGames`),
           key: `games`,
-          contents: (0, X.jsx)(ec, {
+          contents: (0, X.jsx)(tc, {
             steamid: t,
             settings: n,
             mapAppsAllowed: r,
           }),
         },
         {
-          name: I(`#Parental_Tab_Settings`),
+          name: B(`#Parental_Tab_Settings`),
           key: `settings`,
-          contents: (0, X.jsx)(Ec, { steamid: t, settings: n }),
+          contents: (0, X.jsx)(Dc, { steamid: t, settings: n }),
         },
         {
-          name: I(`#Parental_Tab_PlaytimeLimits`),
+          name: B(`#Parental_Tab_PlaytimeLimits`),
           key: `playtime`,
-          contents: (0, X.jsx)(_c, { steamid: t, settings: n }),
+          contents: (0, X.jsx)(vc, { steamid: t, settings: n }),
         },
       ],
       [t, n, r],
     );
-  return (0, X.jsx)(g, { tabs: i, classNameCtn: Ni, classNameTab: Pi });
+  return (0, X.jsx)(m, { tabs: i, classNameCtn: Pi, classNameTab: Fi });
 }
-function Ec(e) {
+function Dc(e) {
   let { steamid: t, settings: n } = e;
   return (0, X.jsxs)(X.Fragment, {
     children: [
-      (0, X.jsx)(rc, { steamid: t, settings: n }),
-      (0, X.jsx)(xc, { steamid: t, settings: n }),
+      (0, X.jsx)(ic, { steamid: t, settings: n }),
+      (0, X.jsx)(Sc, { steamid: t, settings: n }),
     ],
   });
 }
-function Dc(e) {
-  O();
+function Oc(e) {
+  k();
   let t = Y.useRef(Math.floor(Date.now() / 1e3)).current - 2592e3,
-    n = Fe(e, t),
-    r = tn(e, t);
+    n = He(e, t),
+    r = nn(e, t);
   if (!n.isSuccess || !r.isSuccess) return [];
   let i = n.data
     .feature_requests()
@@ -5232,11 +5233,11 @@ function Dc(e) {
     i
   );
 }
-function Oc(e) {
+function kc(e) {
   let { item: t, closeModal: n } = e,
     r = Se(t),
     [i, a] = Y.useState(3600),
-    o = ln() === `mobile` ? `below` : `inline`,
+    o = un() === `mobile` ? `below` : `inline`,
     s = Y.useCallback(() => {
       r.mutateAsync({ bApprove: !0, durationSec: i });
     }, [r, i]),
@@ -5244,25 +5245,25 @@ function Oc(e) {
       a(e.data);
     }, []),
     l = [
-      { label: I(`#FeatureRequest_AcceptDialog_1Hour`), data: 3600 },
-      { label: I(`#FeatureRequest_AcceptDialog_4Hours`), data: 14400 },
-      { label: I(`#FeatureRequest_AcceptDialog_24Hours`), data: 86400 },
-      { label: I(`#FeatureRequest_AcceptDialog_Permanently`), data: 0 },
+      { label: B(`#FeatureRequest_AcceptDialog_1Hour`), data: 3600 },
+      { label: B(`#FeatureRequest_AcceptDialog_4Hours`), data: 14400 },
+      { label: B(`#FeatureRequest_AcceptDialog_24Hours`), data: 86400 },
+      { label: B(`#FeatureRequest_AcceptDialog_Permanently`), data: 0 },
     ];
-  return (0, X.jsxs)(A, {
+  return (0, X.jsxs)(M, {
     className: void 0,
     closeModal: n,
     onOK: s,
-    strTitle: (0, X.jsx)(Qe, {
+    strTitle: (0, X.jsx)(Dt, {
       className: void 0,
-      children: I(`#FeatureRequest_AcceptDialog_Title`),
+      children: B(`#FeatureRequest_AcceptDialog_Title`),
     }),
     children: [
-      (0, X.jsx)(it, { children: I(`#FeatureRequest_AcceptDialog_BodyText`) }),
-      (0, X.jsx)(lt, {
+      (0, X.jsx)(ct, { children: B(`#FeatureRequest_AcceptDialog_BodyText`) }),
+      (0, X.jsx)(Pe, {
         layout: o,
         bottomSeparator: `none`,
-        label: I(`#FeatureRequest_AcceptDialog_AllowAccess`),
+        label: B(`#FeatureRequest_AcceptDialog_AllowAccess`),
         rgOptions: l,
         selectedOption: i,
         onChange: c,
@@ -5270,7 +5271,7 @@ function Oc(e) {
     ],
   });
 }
-function kc(e) {
+function Ac(e) {
   let {
       currentMinutes: t,
       currentWindows: n,
@@ -5299,22 +5300,22 @@ function kc(e) {
     s && (d = `#PlaytimeRequest_AcceptDialog_BodyText_UnlimitedWindows`),
     c && (d = `#PlaytimeRequest_AcceptDialog_BodyText_UnlimitedHours`),
     (0, X.jsxs)(`div`, {
-      className: Va,
+      className: Ha,
       children: [
-        (0, X.jsx)(it, { children: I(d) }),
+        (0, X.jsx)(ct, { children: B(d) }),
         !s &&
           (0, X.jsxs)(`div`, {
             className: void 0,
             children: [
-              (0, X.jsx)(`div`, { className: `EFhHT8zkCyk-`, children: Ls(a) }),
-              (0, X.jsx)(ac, { nWindows: a, nLockedWindows: n, onToggle: l }),
+              (0, X.jsx)(`div`, { className: `EFhHT8zkCyk-`, children: Rs(a) }),
+              (0, X.jsx)(oc, { nWindows: a, nLockedWindows: n, onToggle: l }),
             ],
           }),
         !c &&
           (0, X.jsxs)(`div`, {
             className: `w7tEMhTubis-`,
             children: [
-              rt(
+              at(
                 `#PlaytimeRequest_AcceptDialog_CurrentHours`,
                 Math.floor(t / 60),
               ),
@@ -5324,10 +5325,10 @@ function kc(e) {
         c &&
           (0, X.jsx)(`div`, {
             className: `w7tEMhTubis-`,
-            children: I(`#PlaytimeRequest_AcceptDialog_UnlimitedHours`),
+            children: B(`#PlaytimeRequest_AcceptDialog_UnlimitedHours`),
           }),
         !c &&
-          (0, X.jsx)(pc, {
+          (0, X.jsx)(mc, {
             strLabel: `#PlaytimeRequest_AcceptDialog_AdditionalTime`,
             nMinutes: r,
             onSelected: u,
@@ -5337,9 +5338,9 @@ function kc(e) {
     })
   );
 }
-function Ac(e) {
+function jc(e) {
   let { item: t, closeModal: n } = e,
-    r = _e(t),
+    r = ze(t),
     [i, a] = Y.useState(!1),
     o = t.current_playtime_restrictions().allowed_daily_minutes(),
     s = BigInt(
@@ -5351,22 +5352,22 @@ function Ac(e) {
     a(c == 0 && s == u);
   }, [c, s, u]);
   let f = Y.useCallback(() => {
-    let e = new De();
+    let e = new je();
     (e.restrictions(!0).set_allowed_daily_minutes(o + c),
       e.restrictions(!0).set_allowed_time_windows(u.toString()),
       e.set_rtime_expires(t.time_expires()),
       r.mutateAsync({ bApprove: !0, restrictions: e }));
   }, [r, o, c, u, t]);
-  return (0, X.jsx)(A, {
+  return (0, X.jsx)(M, {
     className: void 0,
     closeModal: n,
     onOK: f,
     bOKDisabled: i,
-    strTitle: (0, X.jsx)(Qe, {
+    strTitle: (0, X.jsx)(Dt, {
       className: void 0,
-      children: I(`#FeatureRequest_AcceptDialog_Title`),
+      children: B(`#FeatureRequest_AcceptDialog_Title`),
     }),
-    children: (0, X.jsx)(kc, {
+    children: (0, X.jsx)(Ac, {
       currentMinutes: o,
       currentWindows: s,
       additionalMinutes: c,
@@ -5376,16 +5377,16 @@ function Ac(e) {
     }),
   });
 }
-function jc(e) {
+function Mc(e) {
   let { steamIDResponder: t, resultMessage: n, timeResponded: r } = e,
     i = C(t.ConvertTo64BitString()),
     a = i?.data,
-    o = sn(t.GetAccountID()),
+    o = cn(t.GetAccountID()),
     s = Z();
   return (
-    a || (n = I(`#ParentalRequest_Canceled`)),
+    a || (n = B(`#ParentalRequest_Canceled`)),
     (0, X.jsxs)(`div`, {
-      className: Na,
+      className: Pa,
       children: [
         (0, X.jsx)(`div`, { className: void 0, children: n }),
         !!a &&
@@ -5398,7 +5399,7 @@ function jc(e) {
                 size: `Medium`,
                 statusPosition: `right`,
               }),
-              (0, X.jsx)(on, {
+              (0, X.jsx)(sn, {
                 persona: i.data,
                 bParenthesizeNicknames: s.data
                   ?.preferences()
@@ -5407,20 +5408,20 @@ function jc(e) {
               }),
             ],
           }),
-        (0, X.jsx)(`div`, { className: Aa, children: dt(r) }),
+        (0, X.jsx)(`div`, { className: ja, children: Ne(r) }),
       ],
     })
   );
 }
-function Mc(e) {
+function Nc(e) {
   let { steamID: t, locToken: n, locTokenPlurality: r } = e,
     i = C(t.ConvertTo64BitString()),
     a = i?.data,
-    o = sn(t.GetAccountID()),
+    o = cn(t.GetAccountID()),
     s = Z();
   return i.isSuccess
     ? (0, X.jsxs)(`div`, {
-        className: Ma,
+        className: Na,
         children: [
           (0, X.jsx)(J, {
             className: void 0,
@@ -5428,10 +5429,10 @@ function Mc(e) {
             size: `Medium`,
             statusPosition: `right`,
           }),
-          Dt(
+          yt(
             n,
             r,
-            (0, X.jsx)(on, {
+            (0, X.jsx)(sn, {
               persona: i.data,
               bParenthesizeNicknames: s.data
                 ?.preferences()
@@ -5443,9 +5444,9 @@ function Mc(e) {
       })
     : null;
 }
-function Nc(e) {
+function Pc(e) {
   let { item: t, nFeatures: n, onReject: r, renderApproveDialog: i } = e,
-    a = O(),
+    a = k(),
     o = t.steamid() == a,
     s = !n,
     [c, l] = Y.useState(!1),
@@ -5457,28 +5458,28 @@ function Nc(e) {
   for (let e = 0; e < 32; e++)
     if (f & (1 << e)) {
       let t = e,
-        n = o ? nc[t]?.requestDescriptionSelf : nc[t]?.requestDescription;
-      n && d.push(I(n));
+        n = o ? rc[t]?.requestDescriptionSelf : rc[t]?.requestDescription;
+      n && d.push(B(n));
     }
   return d.length == 0 && !s
     ? null
     : (0, X.jsxs)(`div`, {
-        className: j(Ea, Pa),
+        className: P(Da, Fa),
         children: [
           (0, X.jsxs)(`div`, {
-            className: Da,
+            className: Oa,
             children: [
               o &&
                 (0, X.jsx)(`div`, {
                   className: `hHB2RrlwISw-`,
-                  children: I(
+                  children: B(
                     s
                       ? `#PlaytimeRequest_UserRequested_Self`
                       : `#FeatureRequest_UserRequested_Self`,
                   ),
                 }),
               !o &&
-                (0, X.jsx)(Mc, {
+                (0, X.jsx)(Nc, {
                   steamID: new N(t.steamid()),
                   locToken: s
                     ? `#PlaytimeRequest_UserRequested`
@@ -5486,49 +5487,49 @@ function Nc(e) {
                   locTokenPlurality: 1,
                 }),
               (0, X.jsxs)(`ul`, {
-                className: ka,
+                className: Aa,
                 children: [
                   d.map((e) =>
-                    (0, X.jsx)(`li`, { className: Oa, children: e }, e),
+                    (0, X.jsx)(`li`, { className: ka, children: e }, e),
                   ),
                   (0, X.jsx)(`div`, {
-                    className: Aa,
-                    children: dt(t.time_requested()),
+                    className: ja,
+                    children: Ne(t.time_requested()),
                   }),
                 ],
               }),
             ],
           }),
           (0, X.jsxs)(`div`, {
-            className: ja,
+            className: Ma,
             children: [
               !o &&
                 !t.time_responded() &&
-                (0, X.jsxs)(M, {
+                (0, X.jsxs)(A, {
                   className: `_7KXfklfuGPw-`,
                   children: [
-                    (0, X.jsx)(z, {
+                    (0, X.jsx)(F, {
                       noFocusRing: !1,
                       onClick: u,
-                      children: I(`#ParentalRequest_Accept`),
+                      children: B(`#ParentalRequest_Accept`),
                     }),
-                    (0, X.jsx)(P, {
+                    (0, X.jsx)(z, {
                       noFocusRing: !1,
                       onClick: r,
-                      children: I(`#ParentalRequest_Reject`),
+                      children: B(`#ParentalRequest_Reject`),
                     }),
                   ],
                 }),
               o &&
                 !t.time_responded() &&
                 (0, X.jsx)(`div`, {
-                  className: j(`_7KXfklfuGPw-`, `l-R1A4yiKt4-`),
-                  children: I(`#ParentalRequest_Pending`),
+                  className: P(`_7KXfklfuGPw-`, `l-R1A4yiKt4-`),
+                  children: B(`#ParentalRequest_Pending`),
                 }),
               !!t.time_responded() &&
-                (0, X.jsx)(jc, {
+                (0, X.jsx)(Mc, {
                   steamIDResponder: new N(t.steamid_responder()),
-                  resultMessage: I(
+                  resultMessage: B(
                     t.approved()
                       ? `#ParentalRequest_AcceptedBy`
                       : `#ParentalRequest_RejectedBy`,
@@ -5536,37 +5537,37 @@ function Nc(e) {
                   timeResponded: t.time_responded(),
                 }),
               !t.time_responded() &&
-                (0, X.jsx)(B, { active: c, children: i(() => l(!1)) }),
+                (0, X.jsx)(L, { active: c, children: i(() => l(!1)) }),
             ],
           }),
         ],
       });
 }
-function Pc(e) {
+function Fc(e) {
   let { item: t } = e,
     n = Se(t),
     r = Y.useCallback(() => {
       n.mutateAsync({ bApprove: !1, durationSec: 0 });
     }, [n]),
-    i = Y.useCallback((e) => (0, X.jsx)(Oc, { item: t, closeModal: e }), [t]),
+    i = Y.useCallback((e) => (0, X.jsx)(kc, { item: t, closeModal: e }), [t]),
     a = t.features();
-  return (0, X.jsx)(Nc, {
+  return (0, X.jsx)(Pc, {
     item: t,
     nFeatures: a,
     onReject: r,
     renderApproveDialog: i,
   });
 }
-function Fc(e) {
+function Ic(e) {
   let { item: t } = e,
-    n = _e(t),
+    n = ze(t),
     r = Y.useCallback(() => {
       n.mutateAsync({ bApprove: !1, restrictions: null });
     }, [n]),
-    i = Y.useCallback((e) => (0, X.jsx)(Ac, { item: t, closeModal: e }), [t]);
-  return (0, X.jsx)(Nc, { item: t, onReject: r, renderApproveDialog: i });
+    i = Y.useCallback((e) => (0, X.jsx)(jc, { item: t, closeModal: e }), [t]);
+  return (0, X.jsx)(Pc, { item: t, onReject: r, renderApproveDialog: i });
 }
-function Ic(e) {
+function Lc(e) {
   let { packageIDs: t, bundleIDs: n } = e;
   return !t.length && !n.length
     ? null
@@ -5574,90 +5575,90 @@ function Ic(e) {
         children: [
           (0, X.jsx)(`div`, {
             className: void 0,
-            children: rt(`#PurchaseRequest_Purchased`, t.length + n.length),
+            children: at(`#PurchaseRequest_Purchased`, t.length + n.length),
           }),
-          (0, X.jsx)(Lc, { packageIDs: t, bundleIDs: n }),
+          (0, X.jsx)(Rc, { packageIDs: t, bundleIDs: n }),
         ],
       });
 }
-function Lc(e) {
+function Rc(e) {
   let { packageIDs: t, bundleIDs: n } = e,
     [r, i] = (0, Y.useState)(!1);
   if (!t.length && !n.length) return null;
   let a = t.length + n.length,
     o = null;
-  if (r || a <= 5) o = Rc(t, n, a);
+  if (r || a <= 5) o = zc(t, n, a);
   else {
-    ((o = Rc(t, n, 5)),
+    ((o = zc(t, n, 5)),
       o.push(
         (0, X.jsx)(
           `span`,
-          { children: I(`#PurchaseRequest_PackageLinksFinalSeparator`) },
+          { children: B(`#PurchaseRequest_PackageLinksFinalSeparator`) },
           `sepand`,
         ),
       ));
     let e = t.length + n.length - 5;
     o.push(
       (0, X.jsx)(
-        M,
+        A,
         {
           onActivate: () => i(!0),
-          className: j(Ba, void 0),
+          className: P(Va, void 0),
           focusable: !0,
-          children: I(`#PurchaseRequest_PackageLinksShowMore`, e),
+          children: B(`#PurchaseRequest_PackageLinksShowMore`, e),
         },
         `showMore`,
       ),
     );
   }
-  return (0, X.jsx)(`div`, { className: La, children: o });
+  return (0, X.jsx)(`div`, { className: Ra, children: o });
 }
-function Rc(e, t, n) {
+function zc(e, t, n) {
   let r = [],
     i = 0;
   for (let t = 0; t < e.length && i < n; t++, i++) {
     let a = e[t];
-    (r.push((0, X.jsx)(zc, { packageID: a }, a)),
+    (r.push((0, X.jsx)(Bc, { packageID: a }, a)),
       i < n - 1 &&
         r.push(
           (0, X.jsx)(
             `span`,
-            { children: I(`#PurchaseRequest_PackageLinksSeparator`) },
+            { children: B(`#PurchaseRequest_PackageLinksSeparator`) },
             `sep` + a,
           ),
         ));
   }
   for (let e = 0; e < t.length && i < n; e++, i++) {
     let a = t[e];
-    (r.push((0, X.jsx)(Bc, { bundleID: a }, a)),
+    (r.push((0, X.jsx)(Vc, { bundleID: a }, a)),
       i < n - 1 &&
         r.push(
           (0, X.jsx)(
             `span`,
-            { children: I(`#PurchaseRequest_PackageLinksSeparator`) },
+            { children: B(`#PurchaseRequest_PackageLinksSeparator`) },
             `sep` + a,
           ),
         ));
   }
   return r;
 }
-function zc(e) {
+function Bc(e) {
   let { packageID: t } = e,
     [n] = T(t, {});
-  return (0, X.jsx)(Vc, { storeItem: n });
-}
-function Bc(e) {
-  let { bundleID: t } = e,
-    [n] = re(t, {});
-  return (0, X.jsx)(Vc, { storeItem: n });
+  return (0, X.jsx)(Hc, { storeItem: n });
 }
 function Vc(e) {
+  let { bundleID: t } = e,
+    [n] = re(t, {});
+  return (0, X.jsx)(Hc, { storeItem: n });
+}
+function Hc(e) {
   let { storeItem: t } = e,
     n = { direction: `right`, style: { minWidth: `320px` } },
-    r = yt(t),
+    r = vt(t),
     i = Y.useCallback(
       (e) => {
-        gs(Ee(e), t.GetStorePageURL());
+        _s(Xe(e), t.GetStorePageURL());
       },
       [t],
     );
@@ -5670,21 +5671,21 @@ function Vc(e) {
         bHidePrice: !1,
         bShowWishlistButton: !1,
         hoverProps: n,
-        className: Ia,
-        children: (0, X.jsx)(M, {
-          className: j(Ra, void 0),
+        className: La,
+        children: (0, X.jsx)(A, {
+          className: P(za, void 0),
           focusable: !0,
           onActivate: i,
-          children: (0, X.jsx)(`div`, { className: za, children: t.GetName() }),
+          children: (0, X.jsx)(`div`, { className: Ba, children: t.GetName() }),
         }),
       }))
     : null;
 }
-function Hc(e) {
+function Uc(e) {
   let { item: t, familyGroupID: n } = e,
-    r = O(),
+    r = k(),
     i = t.requester_steamid() === r,
-    a = Ft(n, t.request_id(), i ? 4 : 1),
+    a = It(n, t.request_id(), i ? 4 : 1),
     { setErrorMessage: o } = H();
   q(
     a,
@@ -5693,7 +5694,7 @@ function Hc(e) {
       : `#FamilyManagement_ErrorDeclinePurchaseRequest`,
     K.k_EFamilyQueryDeclinePurchaseRequest,
   );
-  let s = Vt(n, t.request_id()),
+  let s = Ht(n, t.request_id()),
     c = () => {
       (o(null), a.mutate());
     },
@@ -5704,16 +5705,16 @@ function Hc(e) {
       case 5:
         break;
       case 1:
-        l = I(`#PurchaseRequest_DeclinedBy`);
+        l = B(`#PurchaseRequest_DeclinedBy`);
         break;
       case 2:
-        l = I(`#PurchaseRequest_PurchasedBy`);
+        l = B(`#PurchaseRequest_PurchasedBy`);
         break;
       case 3:
-        l = I(`#PurchaseRequest_Abandoned`);
+        l = B(`#PurchaseRequest_Abandoned`);
         break;
       case 4:
-        l = I(`#PurchaseRequest_CanceledBy`);
+        l = B(`#PurchaseRequest_CanceledBy`);
     }
   let u = !1;
   return (
@@ -5725,56 +5726,56 @@ function Hc(e) {
       t.purchased_bundleids().length == t.requested_bundleids().length &&
       (u = !0),
     (0, X.jsxs)(`div`, {
-      className: j(Ea, Fa),
+      className: P(Da, Ia),
       children: [
         (0, X.jsxs)(`div`, {
-          className: Da,
+          className: Oa,
           children: [
             i &&
               (0, X.jsx)(`div`, {
                 className: `hHB2RrlwISw-`,
-                children: rt(
+                children: at(
                   `#PurchaseRequest_UserRequested_Self`,
                   t.requested_packageids()?.length,
                 ),
               }),
             !i &&
-              (0, X.jsx)(Mc, {
+              (0, X.jsx)(Nc, {
                 steamID: new N(t.requester_steamid()),
                 locToken: `#PurchaseRequest_UserRequested`,
                 locTokenPlurality: t.requested_packageids()?.length,
               }),
-            (0, X.jsx)(Lc, {
+            (0, X.jsx)(Rc, {
               packageIDs: t.requested_packageids(),
               bundleIDs: t.requested_bundleids(),
             }),
             !u &&
-              (0, X.jsx)(Ic, {
+              (0, X.jsx)(Lc, {
                 packageIDs: t.purchased_packageids(),
                 bundleIDs: t.purchased_bundleids(),
               }),
           ],
         }),
         (0, X.jsxs)(`div`, {
-          className: ja,
+          className: Ma,
           children: [
             !t.time_responded() &&
-              (0, X.jsxs)(M, {
+              (0, X.jsxs)(A, {
                 className: `_7KXfklfuGPw-`,
                 children: [
                   !i &&
                     !t.time_responded() &&
                     (0, X.jsx)(`a`, {
                       href: s,
-                      children: (0, X.jsx)(z, {
+                      children: (0, X.jsx)(F, {
                         noFocusRing: !1,
-                        children: I(`#PurchaseRequest_View`),
+                        children: B(`#PurchaseRequest_View`),
                       }),
                     }),
-                  (0, X.jsx)(P, {
+                  (0, X.jsx)(z, {
                     noFocusRing: !1,
                     onClick: c,
-                    children: I(
+                    children: B(
                       i
                         ? `#PurchaseRequest_Cancel`
                         : `#PurchaseRequest_Decline`,
@@ -5783,7 +5784,7 @@ function Hc(e) {
                 ],
               }),
             t.time_responded() &&
-              (0, X.jsx)(jc, {
+              (0, X.jsx)(Mc, {
                 steamIDResponder: new N(t.responder_steamid()),
                 resultMessage: l,
                 timeResponded: t.time_responded(),
@@ -5794,25 +5795,25 @@ function Hc(e) {
     })
   );
 }
-function Uc(e) {
+function Wc(e) {
   let { item: t, familyGroupID: n } = e,
     r;
   switch (t.type) {
     case 0:
-      r = (0, X.jsx)(Pc, { item: t.data });
-      break;
-    case 1:
       r = (0, X.jsx)(Fc, { item: t.data });
       break;
+    case 1:
+      r = (0, X.jsx)(Ic, { item: t.data });
+      break;
     case 2:
-      r = (0, X.jsx)(Hc, { item: t.data, familyGroupID: n });
+      r = (0, X.jsx)(Uc, { item: t.data, familyGroupID: n });
       break;
     default:
       r = null;
   }
   return r;
 }
-function Wc(e) {
+function Gc(e) {
   let { rgRequests: t, familyGroupID: n } = e,
     r = t.length > 0;
   return (0, X.jsxs)(X.Fragment, {
@@ -5820,50 +5821,50 @@ function Wc(e) {
       !r &&
         (0, X.jsx)(`div`, {
           className: void 0,
-          children: I(`#FamilyManagement_NoCurrentRequests`),
+          children: B(`#FamilyManagement_NoCurrentRequests`),
         }),
       r &&
         (0, X.jsx)(`div`, {
           className: `woHeMzP52eU-`,
           children: t.map((e) =>
-            (0, X.jsx)(Uc, { item: e, familyGroupID: n }, e.key),
+            (0, X.jsx)(Wc, { item: e, familyGroupID: n }, e.key),
           ),
         }),
     ],
   });
 }
-var Gc = `_0-FZqOUzDlc-`,
-  Kc = `EVvaYNdNnEA-`,
-  qc = `#1a9fff`,
-  Jc = `rgba(255, 255, 255, 0.1)`,
-  Yc = `-B9JuEjgX1w-`,
-  Xc = `QPAYDnk6EIg-`,
-  Zc = `w0D3nFNatyk-`,
-  Qc = `UO--Fvrpn5c-`,
-  $c = `iHOuJ8etUNE-`,
-  el = `RFXvJWT1XBU-`,
-  tl = `r351c7U-moI-`,
-  nl = `AVoWfWXi0a8-`,
-  rl = `i0XsOg0rw-c-`,
-  il = `yKr0aQXMsT4-`,
-  al = `a1R4qfWWLP0-`,
-  ol = `QL0WsSH56Qc-`,
-  sl = `qBByTNg5CCA-`,
-  cl = `_7awDc8oYD5M-`,
-  ll = `HaVgAD9hUMg-`,
-  ul = `QHjYWVWP5ss-`,
-  dl = new URL(
+var Kc = `_0-FZqOUzDlc-`,
+  qc = `EVvaYNdNnEA-`,
+  Jc = `#1a9fff`,
+  Yc = `rgba(255, 255, 255, 0.1)`,
+  Xc = `-B9JuEjgX1w-`,
+  Zc = `QPAYDnk6EIg-`,
+  Qc = `w0D3nFNatyk-`,
+  $c = `UO--Fvrpn5c-`,
+  el = `iHOuJ8etUNE-`,
+  tl = `RFXvJWT1XBU-`,
+  nl = `r351c7U-moI-`,
+  rl = `AVoWfWXi0a8-`,
+  il = `i0XsOg0rw-c-`,
+  al = `yKr0aQXMsT4-`,
+  ol = `a1R4qfWWLP0-`,
+  sl = `QL0WsSH56Qc-`,
+  cl = `qBByTNg5CCA-`,
+  ll = `_7awDc8oYD5M-`,
+  ul = `HaVgAD9hUMg-`,
+  dl = `QHjYWVWP5ss-`,
+  fl = new URL(
     `../../../images/applications/store/defaultappimage.png?v=valveisgoodatcaching`,
     import.meta.url,
   ).href,
-  fl = 1,
-  pl = 24 / fl,
-  ml = 14;
-function hl(e) {
+  pl = 1,
+  ml = 24 / pl,
+  hl = 14;
+function gl(e) {
   let { steamid: t } = e,
-    n = rn(t);
+    n = an(t);
   if ((ne(), n.isLoading))
-    return (0, X.jsx)(`div`, { className: Yc, children: (0, X.jsx)(y, {}) });
+    return (0, X.jsx)(`div`, { className: Xc, children: (0, X.jsx)(y, {}) });
   let r = (e) => {
       let t = e.getTime() / 1e3,
         r = new Date(e);
@@ -5875,35 +5876,35 @@ function hl(e) {
     },
     i = new Date();
   i.setHours(0, 0, 0, 0);
-  let a = [...Array(ml).keys()].map((e) => {
+  let a = [...Array(hl).keys()].map((e) => {
     let t = new Date(i);
     return (t.setDate(t.getDate() - e), t);
   });
   return (0, X.jsx)(
     `div`,
     {
-      className: Xc,
+      className: Zc,
       children: a.map((e, t) =>
-        (0, X.jsx)(gl, { date: e, vecSessions: r(e) }, t),
+        (0, X.jsx)(_l, { date: e, vecSessions: r(e) }, t),
       ),
     },
     t,
   );
 }
-function gl(e) {
+function _l(e) {
   let { date: t, vecSessions: n } = e,
     r = new Date(t);
   r.setDate(r.getDate() + 1);
   let i = t.getTime() / 1e3,
     a = r.getTime() / 1e3,
-    o = We(i, !0, !0, !1, !0),
+    o = Be(i, !0, !0, !1, !0),
     [s, c] = (0, Y.useState)(!1),
     l = 0;
   for (let e of n) l += Math.min(e.time_end, a) - Math.max(e.time_start, i);
-  let u = l === 0 ? I(`#FamilyPlaytime_NoPlaytime`) : Ve(l),
+  let u = l === 0 ? B(`#FamilyPlaytime_NoPlaytime`) : qe(l),
     d = (e) => {
-      let t = i + fl * 3600 * e,
-        r = i + fl * 3600 * (e + 1);
+      let t = i + pl * 3600 * e,
+        r = i + pl * 3600 * (e + 1);
       return n.filter((e) => e.time_start <= r && e.time_end >= t);
     },
     f = new Map();
@@ -5915,48 +5916,48 @@ function gl(e) {
   let p = Array.from(f.entries());
   p.sort((e, t) => t[1] - e[1]);
   let m = n.length == 0;
-  return (0, X.jsxs)(M, {
-    className: j(Zc, m && `PR1QBc3WtJ4-`),
+  return (0, X.jsxs)(A, {
+    className: P(Qc, m && `PR1QBc3WtJ4-`),
     children: [
-      (0, X.jsxs)(M, {
-        className: Qc,
+      (0, X.jsxs)(A, {
+        className: $c,
         onClick: m ? void 0 : () => c(!s),
         children: [
-          (0, X.jsxs)(M, {
-            className: $c,
+          (0, X.jsxs)(A, {
+            className: el,
             onActivate: m ? void 0 : () => c(!s),
             children: [
               o,
               (0, X.jsx)(`br`, {}),
-              (0, X.jsx)(`span`, { className: el, children: u }),
+              (0, X.jsx)(`span`, { className: tl, children: u }),
             ],
           }),
           l > 0 &&
-            [...Array(pl).keys()].map((e) =>
-              (0, X.jsx)(yl, { nDate: i, nBin: e, vecSessions: d(e) }, e),
+            [...Array(ml).keys()].map((e) =>
+              (0, X.jsx)(bl, { nDate: i, nBin: e, vecSessions: d(e) }, e),
             ),
-          !m && (0, X.jsx)(Pt, { bExpanded: s, setExpanded: c }),
+          !m && (0, X.jsx)(Ft, { bExpanded: s, setExpanded: c }),
         ],
       }),
       s &&
         !m &&
-        (0, X.jsx)(M, {
+        (0, X.jsx)(A, {
           className: `RUeYA1OokLE-`,
           children: p.map((e, t) =>
-            (0, X.jsx)(bl, { appid: e[0], nSecondsPlayed: e[1] }, t),
+            (0, X.jsx)(xl, { appid: e[0], nSecondsPlayed: e[1] }, t),
           ),
         }),
     ],
   });
 }
-function _l(e) {
+function vl(e) {
   let { appid: t } = e,
     [n, r] = Y.useState(0),
     [i, a] = Y.useState(!1),
-    [o] = E(t, Et.k_DataRequest_Assets);
+    [o] = E(t, $e.k_DataRequest_Assets);
   if (!o) return null;
-  let s = `${R.STORE_ITEM_BASE_URL}steam/apps/`,
-    c = [`${s}${t}/library_600x900.jpg`, `${s}${t}/portrait.png`, dl];
+  let s = `${V.STORE_ITEM_BASE_URL}steam/apps/`,
+    c = [`${s}${t}/library_600x900.jpg`, `${s}${t}/portrait.png`, fl];
   o.GetAssets()?.GetLibraryCapsuleURL() &&
     (c = [o.GetAssets()?.GetLibraryCapsuleURL(), ...c]);
   let l = () => {
@@ -5967,41 +5968,41 @@ function _l(e) {
     },
     d = c[n];
   return (0, X.jsx)(`img`, {
-    className: j(ul, i && `oUbDv5hUlwY-`),
+    className: P(dl, i && `oUbDv5hUlwY-`),
     onLoad: l,
     onError: u,
     src: d,
   });
 }
-function vl(e) {
+function yl(e) {
   let { appid: t } = e,
-    [n] = E(t, Et.k_DataRequest_Assets);
+    [n] = E(t, $e.k_DataRequest_Assets);
   return n
-    ? (0, X.jsx)(F, {
+    ? (0, X.jsx)(I, {
         href: n.GetStorePageURL(),
-        children: (0, X.jsx)(_l, { appid: t }),
+        children: (0, X.jsx)(vl, { appid: t }),
       })
     : null;
 }
-function yl(e) {
+function bl(e) {
   let { nDate: t, nBin: n, vecSessions: r } = e,
-    i = t + fl * 3600 * n,
-    a = t + fl * 3600 * (n + 1),
+    i = t + pl * 3600 * n,
+    a = t + pl * 3600 * (n + 1),
     [o, s] = (0, Y.useState)(!1),
     c = 0,
     l = new Set();
   for (let e of r)
     ((c += Math.min(e.time_end, a) - Math.max(e.time_start, i)),
       l.add(e.appid));
-  let u = qc,
-    d = Jc,
-    f = Math.round((100 * c) / (fl * 3600)),
+  let u = Jc,
+    d = Yc,
+    f = Math.round((100 * c) / (pl * 3600)),
     p = `linear-gradient(0deg, ${u} 0%, ${u} ${f}%, ${d} ${f}%, ${d} 100%)`,
     m = (e) => {
-      if (e === 0 || e === pl) return ``;
-      let t = Math.round(pl / 6);
+      if (e === 0 || e === ml) return ``;
+      let t = Math.round(ml / 6);
       return e % t === t / 2
-        ? new Date(i * 1e3).toLocaleTimeString(St.GetPreferredLocales(), {
+        ? new Date(i * 1e3).toLocaleTimeString(_t.GetPreferredLocales(), {
             hour: `numeric`,
           })
         : ``;
@@ -6009,18 +6010,18 @@ function yl(e) {
     h =
       l.size === 0
         ? null
-        : (0, X.jsx)(M, {
-            className: cl,
-            children: Array.from(l).map((e) => (0, X.jsx)(vl, { appid: e }, e)),
+        : (0, X.jsx)(A, {
+            className: ll,
+            children: Array.from(l).map((e) => (0, X.jsx)(yl, { appid: e }, e)),
           }),
     g = (0, X.jsxs)(`div`, {
-      className: ll,
+      className: ul,
       children: [
-        (0, X.jsxs)(`div`, { className: rl, children: [tt(i), ` - `, tt(a)] }),
+        (0, X.jsxs)(`div`, { className: il, children: [_e(i), ` - `, _e(a)] }),
         h,
       ],
     });
-  return (0, X.jsxs)(M, {
+  return (0, X.jsxs)(A, {
     focusable: l.size > 0,
     onOKButton: () => s(!0),
     children: [
@@ -6029,45 +6030,45 @@ function yl(e) {
         onDismiss: () => s(!1),
         children: [
           (0, X.jsx)(`div`, {
-            className: rl,
-            children: I(`#FamilyPlaytime_GamesPlayedBetween`, tt(i), tt(a)),
+            className: il,
+            children: B(`#FamilyPlaytime_GamesPlayedBetween`, _e(i), _e(a)),
           }),
           h,
         ],
       }),
-      (0, X.jsx)(Xe, {
+      (0, X.jsx)(Ue, {
         toolTipContent: g,
         nDelayShowMS: 0,
         children: (0, X.jsx)(`div`, {
-          className: j(tl),
+          className: P(nl),
           style: { background: p },
-          children: (0, X.jsx)(`span`, { className: nl, children: m(n) }),
+          children: (0, X.jsx)(`span`, { className: rl, children: m(n) }),
         }),
       }),
     ],
   });
 }
-function bl(e) {
+function xl(e) {
   let { appid: t, nSecondsPlayed: n } = e,
-    [r] = E(t, Et.k_DataRequest_Assets);
+    [r] = E(t, $e.k_DataRequest_Assets);
   return r
-    ? (0, X.jsx)(F, {
+    ? (0, X.jsx)(I, {
         href: r.GetStorePageURL(),
-        children: (0, X.jsxs)(M, {
-          className: il,
+        children: (0, X.jsxs)(A, {
+          className: al,
           children: [
             (0, X.jsx)(`div`, {
-              className: al,
-              children: (0, X.jsx)(_l, { appid: t }),
+              className: ol,
+              children: (0, X.jsx)(vl, { appid: t }),
             }),
-            (0, X.jsx)(`div`, { className: ol, children: Ve(n) }),
-            (0, X.jsx)(`div`, { className: sl, children: r.GetName() }),
+            (0, X.jsx)(`div`, { className: sl, children: qe(n) }),
+            (0, X.jsx)(`div`, { className: cl, children: r.GetName() }),
           ],
         }),
       })
     : null;
 }
-function xl(e) {
+function Sl(e) {
   let { familyGroupID: t } = e,
     n = W(t),
     r = n.data
@@ -6079,11 +6080,11 @@ function xl(e) {
     o = Z(),
     [s, c] = (0, Y.useState)(r ? r[0] : null);
   if (n.isLoading || i.some((e) => e.isLoading) || a.isLoading)
-    return (0, X.jsx)(`div`, { className: Gc, children: (0, X.jsx)(y, {}) });
+    return (0, X.jsx)(`div`, { className: Kc, children: (0, X.jsx)(y, {}) });
   if (r.length === 0)
-    return (0, X.jsx)(`p`, { children: I(`#FamilyPlaytime_NoChildren`) });
+    return (0, X.jsx)(`p`, { children: B(`#FamilyPlaytime_NoChildren`) });
   let l = i.map((e) => ({
-    label: (0, X.jsx)(on, {
+    label: (0, X.jsx)(sn, {
       persona: e.data,
       bIgnorePersonaStatus: !0,
       bParenthesizeNicknames: o.data?.preferences().parenthesize_nicknames(),
@@ -6091,45 +6092,45 @@ function xl(e) {
     }),
     data: e.data.m_steamid.ConvertTo64BitString(),
   }));
-  return (0, X.jsxs)(M, {
-    className: Kc,
+  return (0, X.jsxs)(A, {
+    className: qc,
     children: [
-      (0, X.jsx)(lt, {
+      (0, X.jsx)(Pe, {
         rgOptions: l,
         selectedOption: s,
         onChange: (e) => c(e.data),
-        label: I(`#FamilyPlaytime_ShowPlaytimeFor`),
+        label: B(`#FamilyPlaytime_ShowPlaytimeFor`),
         layout: `inline`,
         childrenContainerWidth: `max`,
       }),
-      (0, X.jsx)(hl, { steamid: s }),
+      (0, X.jsx)(gl, { steamid: s }),
     ],
   });
 }
-var Sl = function () {
+var Cl = function () {
   let [e, t] = (0, Y.useState)(null),
     n = r(),
     a = G();
   if (a.isError) return null;
   let o = !a.data?.is_not_member_of_any_group(),
-    s = R.HELP_BASE_URL + `faqs/view/054C-3167-DD7F-49D4`;
-  return (0, X.jsx)(Qt, {
+    s = V.HELP_BASE_URL + `faqs/view/054C-3167-DD7F-49D4`;
+  return (0, X.jsx)($t, {
     staleTimeMs: 3e3,
-    children: (0, X.jsxs)(Xt.Provider, {
+    children: (0, X.jsxs)(Zt.Provider, {
       value: { errorMessage: e, setErrorMessage: t },
       children: [
-        (0, X.jsx)(Ar, {}),
-        (0, X.jsxs)(Ml, {
+        (0, X.jsx)(jr, {}),
+        (0, X.jsxs)(Nl, {
           children: [
-            (0, X.jsx)(Re, {}),
+            (0, X.jsx)(Me, {}),
             (0, X.jsx)(`span`, {
               className: void 0,
-              children: I(`#FamilyManagement_Title`),
+              children: B(`#FamilyManagement_Title`),
             }),
-            (0, X.jsx)(F, {
+            (0, X.jsx)(I, {
               className: void 0,
               href: s,
-              children: (0, X.jsx)(ke, {}),
+              children: (0, X.jsx)(Ye, {}),
             }),
           ],
         }),
@@ -6141,26 +6142,26 @@ var Sl = function () {
         !a.isLoading &&
           (0, X.jsx)(`div`, {
             className: `j6sN-xNfa0w-`,
-            children: (0, X.jsx)(M, {
+            children: (0, X.jsx)(A, {
               className: `G56z-wA-GqE-`,
               children: (0, X.jsxs)(i, {
                 children: [
-                  (0, X.jsx)(c, { path: `${n.path}/create`, component: Ol }),
-                  (0, X.jsx)(c, { path: `${n.path}/join`, component: kl }),
+                  (0, X.jsx)(c, { path: `${n.path}/create`, component: kl }),
+                  (0, X.jsx)(c, { path: `${n.path}/join`, component: Al }),
                   (0, X.jsx)(c, {
                     path: `${n.path}/confirm_invite`,
-                    component: Vr,
+                    component: Hr,
                   }),
                   (0, X.jsx)(c, {
                     path: `${n.path}/parentalcontrols/:steamid`,
-                    component: Cc,
+                    component: wc,
                   }),
                   (0, X.jsx)(c, {
                     children: o
-                      ? (0, X.jsx)(Il, {
+                      ? (0, X.jsx)(Ll, {
                           familyGroupID: a.data.family_groupid(),
                         })
-                      : (0, X.jsx)(El, {}),
+                      : (0, X.jsx)(Dl, {}),
                   }),
                 ],
               }),
@@ -6170,36 +6171,36 @@ var Sl = function () {
     }),
   });
 };
-function Cl(e) {
-  let t = [
-    {
-      name: I(`#FamilyManagement_SetupTab`),
-      key: `setup`,
-      contents: e.children,
-    },
-  ];
-  return (0, X.jsx)(g, { tabs: t, classNameCtn: Ni });
-}
 function wl(e) {
   let t = [
     {
-      name: I(`#FamilyManagement_JoinAFamily`),
+      name: B(`#FamilyManagement_SetupTab`),
       key: `setup`,
       contents: e.children,
     },
   ];
-  return (0, X.jsx)(g, { tabs: t, classNameCtn: Ni });
+  return (0, X.jsx)(m, { tabs: t, classNameCtn: Pi });
 }
 function Tl(e) {
-  let { familyGroupID: t } = e,
-    { mutate: n } = Rt(t);
-  return (0, X.jsx)(z, {
-    className: qi,
-    onClick: () => n(),
-    children: I(`#FamilyManagement_UndeleteButton`),
-  });
+  let t = [
+    {
+      name: B(`#FamilyManagement_JoinAFamily`),
+      key: `setup`,
+      contents: e.children,
+    },
+  ];
+  return (0, X.jsx)(m, { tabs: t, classNameCtn: Pi });
 }
 function El(e) {
+  let { familyGroupID: t } = e,
+    { mutate: n } = zt(t);
+  return (0, X.jsx)(F, {
+    className: Ji,
+    onClick: () => n(),
+    children: B(`#FamilyManagement_UndeleteButton`),
+  });
+}
+function Dl(e) {
   let t = p(),
     n = G(),
     { setErrorMessage: r } = H();
@@ -6216,22 +6217,22 @@ function El(e) {
     i === 0
       ? null
       : i === 1
-        ? I(`#FamilyManagement_SelectJoinButtonPendingInvite`)
-        : I(`#FamilyManagement_SelectJoinButtonPendingInvites`, i);
+        ? B(`#FamilyManagement_SelectJoinButtonPendingInvite`)
+        : B(`#FamilyManagement_SelectJoinButtonPendingInvites`, i);
   let c = n.data.cooldown_seconds_remaining() > 0,
     l = n.data.can_undelete_last_joined_family();
-  return (0, X.jsx)(Cl, {
+  return (0, X.jsx)(wl, {
     children: (0, X.jsxs)(`div`, {
-      className: Gi,
+      className: Ki,
       children: [
         (0, X.jsxs)(`div`, {
-          className: Ki,
+          className: qi,
           children: [
             (0, X.jsx)(`p`, {
-              children: I(`#FamilyManagement_CreateInstructions`),
+              children: B(`#FamilyManagement_CreateInstructions`),
             }),
             (0, X.jsx)(`p`, {
-              children: I(`#FamilyManagement_CreateInstructions_2`),
+              children: B(`#FamilyManagement_CreateInstructions_2`),
             }),
           ],
         }),
@@ -6239,51 +6240,51 @@ function El(e) {
           (0, X.jsxs)(`div`, {
             className: `_4Igk3YwHgW0-`,
             children: [
-              (0, X.jsx)(Ct, { color: `#ffc82c` }),
+              (0, X.jsx)(Tt, { color: `#ffc82c` }),
               (0, X.jsxs)(`div`, {
                 children: [
-                  !l && I(`#FamilyManagement_CanRejoin`),
-                  l && I(`#FamilyManagement_CanUndelete`),
+                  !l && B(`#FamilyManagement_CanRejoin`),
+                  l && B(`#FamilyManagement_CanUndelete`),
                 ],
               }),
               l &&
                 (0, X.jsx)(X.Fragment, {
-                  children: (0, X.jsx)(Tl, {
+                  children: (0, X.jsx)(El, {
                     familyGroupID: n.data.latest_joined_family_groupid(),
                   }),
                 }),
             ],
           }),
         (0, X.jsxs)(`div`, {
-          className: Ji,
+          className: Yi,
           children: [
-            (0, X.jsxs)(z, {
-              className: Yi,
+            (0, X.jsxs)(F, {
+              className: Xi,
               onClick: o,
               children: [
                 (0, X.jsx)(`div`, {
-                  className: Xi,
-                  children: I(`#FamilyManagement_SelectJoinButton`),
+                  className: Zi,
+                  children: B(`#FamilyManagement_SelectJoinButton`),
                 }),
                 (0, X.jsx)(`div`, {
                   className: void 0,
-                  children: (0, X.jsx)(ze, {}),
+                  children: (0, X.jsx)(wt, {}),
                 }),
                 i > 0 &&
                   (0, X.jsx)(`div`, { className: `WXSieSksNro-`, children: s }),
               ],
             }),
-            (0, X.jsxs)(z, {
-              className: Yi,
+            (0, X.jsxs)(F, {
+              className: Xi,
               onClick: a,
               children: [
                 (0, X.jsx)(`div`, {
-                  className: Xi,
-                  children: I(`#FamilyManagement_SelectCreateButton`),
+                  className: Zi,
+                  children: B(`#FamilyManagement_SelectCreateButton`),
                 }),
                 (0, X.jsx)(`div`, {
                   className: void 0,
-                  children: (0, X.jsx)(kt, {}),
+                  children: (0, X.jsx)(At, {}),
                 }),
               ],
             }),
@@ -6293,24 +6294,24 @@ function El(e) {
     }),
   });
 }
-function Dl(e) {
+function Ol(e) {
   let { active: t, isCreate: n, closeModal: r, cooldownSeconds: i } = e;
-  return (0, X.jsx)(B, {
+  return (0, X.jsx)(L, {
     active: t,
-    children: (0, X.jsxs)(A, {
+    children: (0, X.jsxs)(M, {
       bAlertDialog: !0,
       onOK: r,
       closeModal: r,
-      strTitle: I(
+      strTitle: B(
         n
           ? `#FamilyManagement_FamilyCreated`
           : `#FamilyManagement_FamilyJoined`,
       ),
       children: [
-        (0, X.jsx)(Fr, { cooldownSecondsRemaining: i }),
+        (0, X.jsx)(Ir, { cooldownSecondsRemaining: i }),
         (0, X.jsx)(`div`, {
-          className: oa,
-          children: I(
+          className: sa,
+          children: B(
             n
               ? `#FamilyManagement_CooldownAllowed_2_Create`
               : `#FamilyManagement_CooldownAllowed_2_Join`,
@@ -6320,50 +6321,50 @@ function Dl(e) {
     }),
   });
 }
-function Ol(e) {
+function kl(e) {
   let [t, n] = (0, Y.useState)(``),
-    r = en();
+    r = tn();
   p();
   let i = G(),
-    [a, o, c] = je(!1),
+    [a, o, c] = Je(!1),
     { setErrorMessage: l } = H();
   return (
     q(r, `#FamilyManagement_ErrorCreateFamily`, K.k_EFamilyQueryCreateFamily),
     i.data && !i.data?.is_not_member_of_any_group() && !a
       ? (0, X.jsx)(s, { to: `/account/familymanagement` })
       : r.isPending
-        ? (0, X.jsx)(`div`, { className: Fi, children: (0, X.jsx)(y, {}) })
-        : (0, X.jsxs)(Cl, {
+        ? (0, X.jsx)(`div`, { className: Ii, children: (0, X.jsx)(y, {}) })
+        : (0, X.jsxs)(wl, {
             children: [
-              (0, X.jsx)(Dl, {
+              (0, X.jsx)(Ol, {
                 active: a,
                 isCreate: !0,
                 closeModal: c,
                 cooldownSeconds: i.data.cooldown_seconds_remaining(),
               }),
               (0, X.jsxs)(`div`, {
-                className: na,
+                className: ra,
                 children: [
-                  (0, X.jsx)(jl, {
-                    children: I(`#FamilyManagement_CreateAFamilyHeader`),
+                  (0, X.jsx)(Ml, {
+                    children: B(`#FamilyManagement_CreateAFamilyHeader`),
                   }),
                   (0, X.jsx)(`p`, {
-                    children: I(`#FamilyManagement_CreateAFamilyText`),
+                    children: B(`#FamilyManagement_CreateAFamilyText`),
                   }),
                   (0, X.jsxs)(`div`, {
-                    className: ra,
+                    className: ia,
                     children: [
-                      (0, X.jsx)(At, {
+                      (0, X.jsx)(ve, {
                         type: `text`,
                         onChange: (e) => {
                           (n(e.target.value), l(null));
                         },
                         value: t,
-                        placeholder: I(
+                        placeholder: B(
                           `#FamilyManagement_InputNamePlaceholder`,
                         ),
                       }),
-                      (0, X.jsx)(z, {
+                      (0, X.jsx)(F, {
                         disabled: t.length === 0,
                         onClick: () => {
                           (l(null),
@@ -6373,7 +6374,7 @@ function Ol(e) {
                               },
                             }));
                         },
-                        children: I(`#FamilyManagement_FinalizeCreateFamily`),
+                        children: B(`#FamilyManagement_FinalizeCreateFamily`),
                       }),
                     ],
                   }),
@@ -6383,14 +6384,14 @@ function Ol(e) {
           })
   );
 }
-function kl(e) {
+function Al(e) {
   let n = G(),
     r = n.data?.pending_group_invites().length,
     [i, a] = (0, Y.useState)(!1),
     o = p(),
     [c, l] = (0, Y.useState)(!1),
-    u = Mr(t(), Nr),
-    d = Zt(u);
+    u = Nr(t(), Pr),
+    d = Qt(u);
   if (n.data && !n.data?.is_not_member_of_any_group() && !i)
     return u
       ? (0, X.jsx)(s, { to: `/account/familymanagement?invitation=${u}` })
@@ -6404,12 +6405,12 @@ function kl(e) {
   return (
     f !== null &&
       f.awaiting_2fa() &&
-      R.IN_MOBILE_WEBVIEW &&
+      V.IN_MOBILE_WEBVIEW &&
       (d.mutate(),
       (window.location.href = `steammobile://confirmations?first_of_type=11`)),
     i
-      ? (0, X.jsx)(wl, {
-          children: (0, X.jsx)(Dl, {
+      ? (0, X.jsx)(Tl, {
+          children: (0, X.jsx)(Ol, {
             active: i,
             isCreate: !1,
             closeModal: () => {
@@ -6419,22 +6420,22 @@ function kl(e) {
           }),
         })
       : f
-        ? (0, X.jsx)(wl, {
+        ? (0, X.jsx)(Tl, {
             children: (0, X.jsxs)(`div`, {
-              className: ia,
+              className: aa,
               children: [
                 (0, X.jsxs)(`p`, {
                   children: [
-                    et(
+                    rt(
                       `#FamilyManagement_PendingInvitesText`,
-                      (0, X.jsx)(`span`, { className: aa }),
+                      (0, X.jsx)(`span`, { className: oa }),
                       (0, X.jsx)(`b`, {}),
                     ),
                     ` `,
                   ],
                 }),
                 (0, X.jsx)(
-                  Ir,
+                  Lr,
                   {
                     inviteID: f.invite_id(),
                     inviterSteamID: f.inviter_steamid(),
@@ -6449,7 +6450,7 @@ function kl(e) {
                   (0, X.jsx)(X.Fragment, {
                     children: (0, X.jsxs)(`p`, {
                       children: [
-                        I(
+                        B(
                           m.length === 1
                             ? `#FamilyManagement_OtherInvite`
                             : `#FamilyManagement_OtherInvites`,
@@ -6458,7 +6459,7 @@ function kl(e) {
                         ` `,
                         (0, X.jsx)(`a`, {
                           onClick: () => l(!0),
-                          children: I(`#FamilyManagement_Expand`),
+                          children: B(`#FamilyManagement_Expand`),
                         }),
                       ],
                     }),
@@ -6469,7 +6470,7 @@ function kl(e) {
                     children: [
                       (0, X.jsxs)(`p`, {
                         children: [
-                          I(
+                          B(
                             m.length === 1
                               ? `#FamilyManagement_OtherInvite`
                               : `#FamilyManagement_OtherInvites`,
@@ -6478,14 +6479,14 @@ function kl(e) {
                           ` `,
                           (0, X.jsx)(`a`, {
                             onClick: () => l(!1),
-                            children: I(`#FamilyManagement_Collapse`),
+                            children: B(`#FamilyManagement_Collapse`),
                           }),
                         ],
                       }),
                       (0, X.jsx)(`div`, {
                         children: m.map((e) =>
                           (0, X.jsx)(
-                            Ir,
+                            Lr,
                             {
                               inviterSteamID: e.inviter_steamid(),
                               inviteID: e.invite_id(),
@@ -6502,31 +6503,31 @@ function kl(e) {
               ],
             }),
           })
-        : (0, X.jsx)(wl, {
+        : (0, X.jsx)(Tl, {
             children: (0, X.jsxs)(`div`, {
-              className: ia,
+              className: aa,
               children: [
                 u &&
                   (0, X.jsx)(`div`, {
                     className: `tf04-wL8lP4-`,
-                    children: I(`#FamilyManagement_IncomingInviteGone`),
+                    children: B(`#FamilyManagement_IncomingInviteGone`),
                   }),
-                (0, X.jsx)(jl, {
-                  children: I(`#FamilyManagement_JoinAFamily`),
+                (0, X.jsx)(Ml, {
+                  children: B(`#FamilyManagement_JoinAFamily`),
                 }),
                 (0, X.jsx)(`p`, {
-                  children: I(`#FamilyManagement_ToJoinInstructions`),
+                  children: B(`#FamilyManagement_ToJoinInstructions`),
                 }),
                 (0, X.jsx)(`br`, {}),
                 r > 0 &&
                   (0, X.jsxs)(X.Fragment, {
                     children: [
-                      (0, X.jsx)(jl, {
-                        children: I(`#FamilyManagement_PendingInvitesHeader`),
+                      (0, X.jsx)(Ml, {
+                        children: B(`#FamilyManagement_PendingInvitesHeader`),
                       }),
                       (0, X.jsxs)(`p`, {
                         children: [
-                          et(
+                          rt(
                             `#FamilyManagement_PendingInvitesText`,
                             (0, X.jsx)(`span`, { className: `rtDwRYVllRQ-` }),
                             (0, X.jsx)(`b`, {}),
@@ -6538,7 +6539,7 @@ function kl(e) {
                         ?.pending_group_invites()
                         .map((e) =>
                           (0, X.jsx)(
-                            Ir,
+                            Lr,
                             {
                               inviteID: e.invite_id(),
                               inviterSteamID: e.inviter_steamid(),
@@ -6556,7 +6557,7 @@ function kl(e) {
           })
   );
 }
-function Al(e) {
+function jl(e) {
   let t = G(),
     n = t.data.family_groupid(),
     r = t.data.role() === 1,
@@ -6565,58 +6566,58 @@ function Al(e) {
     q(i, `#FamilyManagement_ErrorLoadFamily`, K.k_EFamilyQueryLoadFamily),
     i.isLoading
       ? (0, X.jsx)(`div`, {
-          className: Ii,
+          className: Li,
           children: (0, X.jsx)(`div`, {
-            className: Fi,
+            className: Ii,
             children: (0, X.jsx)(y, {}),
           }),
         })
       : i.isError
         ? null
-        : (0, X.jsxs)(M, {
-            className: Ii,
+        : (0, X.jsxs)(A, {
+            className: Li,
             children: [
-              (0, X.jsx)(Nl, {}),
-              (0, X.jsx)(Pl, { familyGroupID: n, isAdult: r }),
-              (0, X.jsx)(Ll, { familyGroupID: n }),
+              (0, X.jsx)(Pl, {}),
+              (0, X.jsx)(Fl, { familyGroupID: n, isAdult: r }),
+              (0, X.jsx)(Rl, { familyGroupID: n }),
             ],
           })
   );
 }
-function jl(e) {
-  return (0, X.jsx)(`div`, { className: Mi, children: e.children });
-}
 function Ml(e) {
+  return (0, X.jsx)(`div`, { className: Ni, children: e.children });
+}
+function Nl(e) {
   let t = p();
   function n() {
     t.push(`/account/familymanagement`);
   }
   return (0, X.jsx)(`div`, {
-    className: ji,
+    className: Mi,
     children: (0, X.jsx)(`div`, {
-      className: j(Ai, `account_header_line noicon`),
+      className: P(ji, `account_header_line noicon`),
       onClick: n,
       children: e.children,
     }),
   });
 }
-function Nl() {
-  let e = Mr(t(), Nr),
+function Pl() {
+  let e = Nr(t(), Pr),
     n = G(),
     r = !n.data.is_not_member_of_any_group();
   return !e || !r || e === n.data.family_groupid()
     ? null
     : (0, X.jsxs)(`div`, {
-        className: ta,
+        className: na,
         children: [
-          (0, X.jsx)(Ct, { color: ki }),
+          (0, X.jsx)(Tt, { color: Ai }),
           (0, X.jsx)(`span`, {
-            children: I(`#FamilyManagement_CannotJoinWhileAlreadyMember`),
+            children: B(`#FamilyManagement_CannotJoinWhileAlreadyMember`),
           }),
         ],
       });
 }
-function Pl(e) {
+function Fl(e) {
   let { familyGroupID: t, isAdult: n } = e,
     r = W(t);
   q(r, `#FamilyManagement_ErrorLoadFamily`, K.k_EFamilyQueryLoadFamily);
@@ -6624,89 +6625,89 @@ function Pl(e) {
     a = i.members().length + i.pending_invites().length,
     o = i.free_spots() + i.members().length + i.pending_invites().length;
   return (0, X.jsxs)(`div`, {
-    className: Li,
+    className: Ri,
     children: [
-      (0, X.jsx)(Rl, { familyGroupID: t, isAdult: n }),
+      (0, X.jsx)(zl, { familyGroupID: t, isAdult: n }),
       n &&
         (0, X.jsx)(`div`, {
           className: void 0,
-          children: I(`#FamilyManagement_MemberCount`, a, o),
+          children: B(`#FamilyManagement_MemberCount`, a, o),
         }),
     ],
   });
 }
-function Fl(e) {
+function Il(e) {
   let t = C(e),
-    n = `${R.COMMUNITY_BASE_URL}profiles/${e}`;
+    n = `${V.COMMUNITY_BASE_URL}profiles/${e}`;
   return t.isSuccess
-    ? (0, X.jsx)(F, {
+    ? (0, X.jsx)(I, {
         className: void 0,
         href: n,
-        children: (0, X.jsx)(`b`, { children: (0, X.jsx)(Or, { steamid: e }) }),
+        children: (0, X.jsx)(`b`, { children: (0, X.jsx)(kr, { steamid: e }) }),
       })
     : null;
 }
-function Il(e) {
+function Ll(e) {
   let { familyGroupID: t } = e,
-    n = Dc(t),
-    r = nn(t),
+    n = Oc(t),
+    r = rn(t),
     i = [
       {
-        name: I(`#FamilyManagement_ManageTab`),
+        name: B(`#FamilyManagement_ManageTab`),
         key: `manage`,
-        contents: (0, X.jsx)(Al, {}),
+        contents: (0, X.jsx)(jl, {}),
       },
     ];
   return (
     i.push({
-      name: I(`#FamilyManagement_LibraryTab`),
+      name: B(`#FamilyManagement_LibraryTab`),
       key: `library`,
-      contents: (0, X.jsx)(Fs, { familyGroupID: t }),
+      contents: (0, X.jsx)(Is, { familyGroupID: t }),
     }),
     i.push({
-      name: I(`#FamilyManagement_RequestsTab`),
+      name: B(`#FamilyManagement_RequestsTab`),
       key: `requests`,
-      contents: (0, X.jsx)(Wc, { rgRequests: n, familyGroupID: t }),
+      contents: (0, X.jsx)(Gc, { rgRequests: n, familyGroupID: t }),
     }),
     r === 1 &&
       (i.push({
-        name: I(`#FamilyManagement_PlaytimeTab`),
+        name: B(`#FamilyManagement_PlaytimeTab`),
         key: `playtime`,
-        contents: (0, X.jsx)(xl, { familyGroupID: t }),
+        contents: (0, X.jsx)(Sl, { familyGroupID: t }),
       }),
       i.push({
-        name: I(`#FamilyManagement_HistoryTab`),
+        name: B(`#FamilyManagement_HistoryTab`),
         key: `history`,
-        contents: (0, X.jsx)(wa, {
+        contents: (0, X.jsx)(Ta, {
           familyGroupID: t,
-          nFamilyHistoryRowHeight: Oi,
-          FamilyHistory: Zi,
-          Entry: Qi,
-          Timestamp: $i,
-          EntryText: ea,
-          FnRenderName: Fl,
+          nFamilyHistoryRowHeight: ki,
+          FamilyHistory: Qi,
+          Entry: $i,
+          Timestamp: ea,
+          EntryText: ta,
+          FnRenderName: Il,
         }),
       })),
-    (0, X.jsx)(M, {
+    (0, X.jsx)(A, {
       autoFocus: !0,
       focusableIfEmpty: !0,
-      children: (0, X.jsx)(g, {
+      children: (0, X.jsx)(m, {
         tabs: i,
-        classNameCtn: Ni,
-        classNameTab: Pi,
+        classNameCtn: Pi,
+        classNameTab: Fi,
         preferredFocus: !0,
       }),
     })
   );
 }
-function Ll(e) {
+function Rl(e) {
   let { familyGroupID: t } = e,
-    n = nn(t),
+    n = rn(t),
     r = W(t);
   q(r, `#FamilyManagement_ErrorLoadFamily`, K.k_EFamilyQueryLoadFamily);
-  let i = O();
+  let i = k();
   if (r.isLoading)
-    return (0, X.jsx)(`div`, { className: Fi, children: (0, X.jsx)(y, {}) });
+    return (0, X.jsx)(`div`, { className: Ii, children: (0, X.jsx)(y, {}) });
   if (r.isError) return null;
   let a = n == 1,
     o = r.data.members().findIndex((e) => e.steamid() === i),
@@ -6717,87 +6718,87 @@ function Ll(e) {
     (0, X.jsxs)(X.Fragment, {
       children: [
         o !== -1 &&
-          (0, X.jsx)(_a, { familyGroupID: t, member: s }, s.steamid()),
+          (0, X.jsx)(va, { familyGroupID: t, member: s }, s.steamid()),
         c.map((e) =>
-          (0, X.jsx)(_a, { familyGroupID: t, member: e }, e.steamid()),
+          (0, X.jsx)(va, { familyGroupID: t, member: e }, e.steamid()),
         ),
         a &&
           r.data
             ?.pending_invites()
             .map((e) =>
-              (0, X.jsx)(_a, { familyGroupID: t, member: e }, e.steamid()),
+              (0, X.jsx)(va, { familyGroupID: t, member: e }, e.steamid()),
             ),
-        a && r.data.free_spots() > 0 && (0, X.jsx)(di, { familyGroupID: t }),
+        a && r.data.free_spots() > 0 && (0, X.jsx)(fi, { familyGroupID: t }),
       ],
     })
   );
 }
-function Rl(e) {
+function zl(e) {
   let { familyGroupID: t, isAdult: n } = e,
     [r, i] = (0, Y.useState)(!1),
     a = W(t),
     { setErrorMessage: o } = H();
   q(a, `#FamilyManagement_ErrorLoadFamily`, K.k_EFamilyQueryLoadFamily);
   let [s, c] = (0, Y.useState)(a.data?.name()),
-    l = Bt(t);
+    l = Vt(t);
   q(l, `#FamilyManagement_ErrorModifyFamily`, K.k_EFamilyQueryModifyFamily);
   let u = (e) => {
     (o(null), l.mutate(e), i(!1));
   };
   return r && n
-    ? (0, X.jsxs)(M, {
-        className: Ri,
+    ? (0, X.jsxs)(A, {
+        className: zi,
         children: [
           (0, X.jsx)(`span`, {
-            className: zi,
-            children: I(`#FamilyManagement_YourFamily`),
+            className: Bi,
+            children: B(`#FamilyManagement_YourFamily`),
           }),
-          (0, X.jsx)(At, {
-            className: Hi,
+          (0, X.jsx)(ve, {
+            className: Ui,
             type: `text`,
             onChange: (e) => {
               (c(e.target.value), o(null));
             },
             value: s,
-            placeholder: I(`#FamilyManagement_InputNamePlaceholder`),
+            placeholder: B(`#FamilyManagement_InputNamePlaceholder`),
             maxLength: 128,
           }),
-          (0, X.jsx)(P, {
-            className: Ui,
+          (0, X.jsx)(z, {
+            className: Wi,
             noFocusRing: !1,
             onClick: () => u(s),
-            children: I(`#FamilyManagement_EditFamilyNameSaveButton`),
+            children: B(`#FamilyManagement_EditFamilyNameSaveButton`),
           }),
-          (0, X.jsx)(P, {
-            className: Wi,
+          (0, X.jsx)(z, {
+            className: Gi,
             noFocusRing: !1,
             onClick: () => {
               (i(!1), o(null));
             },
-            children: I(`#FamilyManagement_EditFamilyNameCancelButton`),
+            children: B(`#FamilyManagement_EditFamilyNameCancelButton`),
           }),
         ],
       })
     : (0, X.jsxs)(`div`, {
-        className: Ri,
+        className: zi,
         children: [
           (0, X.jsx)(`span`, {
-            className: zi,
-            children: I(`#FamilyManagement_YourFamily`),
+            className: Bi,
+            children: B(`#FamilyManagement_YourFamily`),
           }),
-          (0, X.jsxs)(M, {
-            className: Vi,
+          (0, X.jsxs)(A, {
+            className: Hi,
             onActivate: n
               ? () => {
                   (i(!0), o(null));
                 }
               : void 0,
             children: [
-              (0, X.jsx)(`div`, { className: Bi, children: s }),
+              (0, X.jsx)(`div`, { className: Vi, children: s }),
               n &&
-                (0, X.jsx)(M, {
+                (0, X.jsx)(A, {
                   className: `_4pQtapRnbvg-`,
-                  children: (0, X.jsx)(pt, {}),
+                  children: (0, X.jsx)(Fe, {}),
                 }),
             ],
           }),
@@ -6805,7 +6806,7 @@ function Rl(e) {
       });
 }
 export {
-  Il as FamilyTabContainer,
-  Fl as GenerateNameElementForHistory,
-  Sl as default,
+  Ll as FamilyTabContainer,
+  Il as GenerateNameElementForHistory,
+  Cl as default,
 };

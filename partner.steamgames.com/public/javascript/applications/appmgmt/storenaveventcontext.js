@@ -1,14 +1,14 @@
 /**** (c) Valve Corporation. Use is governed by the terms of the Steam Subscriber Agreement http://store.steampowered.com/subscriber_agreement/.
  ****/
 
-import { Pt as e, W as t, g as n, nt as r } from "./chunk~de7f2df91c.js";
+import { At as e, W as t, cn as n, vt as r } from "./chunk~de7f2df91c.js";
 var i =
     /((?:(?:https?:)|(?:www[.,])|(?:[!#-;=?-Z\\^-~]+[.,](?:(?:[a-zA-Z]{2,4}[.?]*[/\\?#])|(?:(?:biz|com|gallery|in|name|net|online|org|tech|trade|xyz)(?=\W|$)))))(?:[^ː\s"<>[\]]*[^\s"<>[\],.ː:])?)/,
   a = /^(steam|ftp|https?):\/\//;
 function o(e) {
   return a.test(e) ? e : `https://` + e;
 }
-var s = e(r(), 1),
+var s = n(e(), 1),
   c = {
     unknown: 0,
     "store.steampowered.com": 1,
@@ -716,6 +716,20 @@ var s = e(r(), 1),
     "salesmartdiscountreason-deepdiscount": 100815,
     "salesmartdiscountreason-popularinregion": 100816,
     "salesmartdiscountreason-justupdated": 100817,
+    "discounts-wishlist": 100818,
+    "discounts-firsttimeonsale": 100819,
+    "discounts-largestdiscount": 100820,
+    "discounts-endingsoon": 100821,
+    "discounts-newlyonsale": 100822,
+    "discounts-wellreviewed": 100823,
+    "discounts-topseller": 100824,
+    "discounts-hotdeal": 100825,
+    "discounts-deepdiscount": 100826,
+    "discounts-popularinregion": 100827,
+    "discounts-justupdated": 100828,
+    "discounts-none": 100829,
+    "home-sale-crosspromo": 100830,
+    "sale-crosspromo": 100831,
   };
 function l(e) {
   return e in c;
@@ -803,7 +817,7 @@ function d(e) {
     depth: e.depth || 0,
   };
 }
-var f = t(),
+var f = r(),
   p = s.createContext({});
 s.createContext(void 0);
 function m(e) {
@@ -830,13 +844,13 @@ function h() {
 function g(e, t) {
   return _(h(), e, t);
 }
-function _(e, t, r) {
+function _(e, n, r) {
   return {
     ...e,
-    feature: t || e.feature,
+    feature: n || e.feature,
     depth: r || e.depth,
-    countrycode: n.COUNTRY,
-    is_client: n.IN_CLIENT,
+    countrycode: t.COUNTRY,
+    is_client: t.IN_CLIENT,
   };
 }
 function v(e, t, n) {

@@ -30889,7 +30889,6 @@ var EVRHapticEffect = (function (_) {
     account_name: ``,
     token: void 0,
     token_use_id: void 0,
-    webapi_token: ``,
     authwgtoken: ``,
     is_support: !1,
     is_limited: !1,

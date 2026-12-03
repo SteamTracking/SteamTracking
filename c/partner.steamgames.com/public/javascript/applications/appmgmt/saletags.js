@@ -34,6 +34,9 @@ import {
   _,
   _,
   _,
+  _,
+  _,
+  _,
 } from "./chunk~de7f2df91c.js";
 import {
   _,
@@ -50,7 +53,8 @@ import {
   _,
   _,
   _,
-} from "./chunk~bd90a5fce7.js";
+  _,
+} from "./chunk~25a6634263.js";
 import { _, _, _, _ } from "./chunk~68b7e78d68.js";
 import { _, _, _ } from "./chunk~b4171a8747.js";
 import {
@@ -127,8 +131,6 @@ import { _, _ } from "./chunk~70c16cc80c.js";
 import { _, _, _, _, _, _, _, _ } from "./chunk~a825a84845.js";
 import { _, _, _, _ } from "./chunk~7b4b9eb713.js";
 import { _, _ } from "./chunk~b390ee0f78.js";
-import { _, _, _ } from "./chunk~96e60d7578.js";
-import { _ } from "./chunk~25a6634263.js";
 import { _ } from "./chunk~90b9831ad2.js";
 import { _ } from "./chunk~e29b7ee76a.js";
 import { _ } from "./chunk~8681f5c764.js";
@@ -143,7 +145,7 @@ import { _, _, _, _, _ } from "./chunk~8ceeb46076.js";
 import "./chunk~a6b9ae1345.js";
 import "./chunk~ca0c999570.js";
 import { _ } from "./chunk~521597d5f9.js";
-import { _, _, _, _ } from "./chunk~2f8c67b4de.js";
+import { _, _, _ } from "./chunk~2f8c67b4de.js";
 import { _ } from "./chunk~0278ae6236.js";
 import { _ } from "./chunk~ada233e34d.js";
 function _(_) {
@@ -9667,6 +9669,11 @@ function _(_) {
     delete _.sale_page_cross_promo_clan_account_id,
     delete _.sale_page_cross_promo_featured_app_tagid);
 }
+var _ = {
+  enable_search: !0,
+  tabs: [`all_released`, `popularpurchased`, `all_upcoming`, `discounted`],
+  prefer_assets_without_overrides: !1,
+};
 function _(_) {
   switch (_) {
     case `items`:
@@ -10418,6 +10425,9 @@ var _ = [
     BHasSaleEnabled() {
       return !!this.jsondata.bSaleEnabled;
     }
+    BIsCreatorHomeSaleLanding() {
+      return !!this.jsondata.creator_home_sale_landing;
+    }
     BHasSaleVanity() {
       return !!this.jsondata.bSaleEnabled && !!this.jsondata.sale_vanity_id;
     }
@@ -10435,6 +10445,10 @@ var _ = [
     }
     GetSaleURL(_) {
       if (!this.jsondata.bSaleEnabled) return null;
+      if (this.jsondata.creator_home_sale_landing)
+        return (
+          _ ?? `${_.STORE_BASE_URL}curator/${this.clanSteamID.GetAccountID()}/`
+        );
       if (this.jsondata.sale_update_landing_page_vanity_id)
         return (
           _.STORE_BASE_URL +
@@ -10797,14 +10811,7 @@ var _ = [
         section_type: `sale_item_browser`,
         unique_id: _,
         item_browse_section_data: {
-          enable_search: !0,
-          tabs: [
-            `all_released`,
-            `popularpurchased`,
-            `all_upcoming`,
-            `discounted`,
-          ],
-          prefer_assets_without_overrides: !1,
+          ..._,
         },
         prefer_assets_without_overrides: !1,
         enable_faceted_browsing: _,
@@ -11371,8 +11378,7 @@ function _(_) {
         ? ((_ = _(`#Sale_SectionLink_BrowseAll`)),
           (_ = _(_, `SaleSectionLabelLinkButton`)))
         : _(_) === `deck_topplayed` &&
-          ((_ = _(`#EventBrowse_MoreEventsBtn`)),
-          (_ = _(_, `SaleSectionLabelLinkButton`))),
+          ((_ = _(`#EventBrowse_MoreEventsBtn`)), (_ = !0)),
     {
       strLinkButtonLabel: _,
       strLinkButtonClasses: _,

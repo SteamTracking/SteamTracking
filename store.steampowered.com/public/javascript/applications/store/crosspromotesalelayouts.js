@@ -5,57 +5,58 @@ import { o as e } from "./chunk~f025431ab0.js";
 import { It as t, ct as n, dt as r } from "./chunk~01cfc309bf.js";
 import {
   $ as i,
-  Dn as a,
-  G as o,
-  K as s,
-  Ls as c,
-  Rs as l,
-  cn as u,
-  cr as d,
-  i as f,
-  rt as p,
-  u as m,
+  Bs as a,
+  Dn as o,
+  G as s,
+  K as c,
+  cn as l,
+  i as u,
+  rt as d,
+  u as f,
+  ur as p,
+  zs as m,
 } from "./chunk~6b8ddcaac8.js";
 import { A as h, st as g } from "./chunk~f57d770d64.js";
 import { n as _, r as ee, s as te } from "./chunk~4eed35ad1f.js";
 import { a as v, i as y } from "./chunk~f4c928a27a.js";
-import { c as b } from "./chunk~7b4b9eb713.js";
-import { f as ne } from "./chunk~618fb52a90.js";
-import { r as re } from "./chunk~e70aabe4d7.js";
-import { n as ie } from "./chunk~710e3cfd2f.js";
+import { c as ne } from "./chunk~7b4b9eb713.js";
+import { f as re } from "./chunk~618fb52a90.js";
+import { r as ie } from "./chunk~e70aabe4d7.js";
+import { n as ae } from "./chunk~710e3cfd2f.js";
 import {
-  Bc as ae,
-  Dl as oe,
-  Ib as x,
-  Kr as S,
-  Pc as C,
-  Tv as se,
-  Vc as w,
-  Zi as ce,
-  bv as le,
-  ex as ue,
-  ib as T,
-  la as de,
-  ox as fe,
-  rx as E,
-  sa as pe,
+  Gc as b,
+  Qi as oe,
+  Rc as x,
+  Wc as se,
+  ca as ce,
+  fb as le,
+  jl as ue,
+  kv as de,
+  lx as S,
+  ox as C,
+  qr as w,
+  rx as fe,
+  sb as T,
+  ua as pe,
+  wv as me,
+  zb as E,
 } from "./main.js";
 var D = e(t(), 1);
 function O(e, t) {
   return !t || t.startsWith(`https://`) || t.startsWith(`http://`)
     ? t
-    : `${E.CLAN_CDN_ASSET_URL}images/clan/${e}/${t}`;
+    : `${C.CLAN_CDN_ASSET_URL}images/clan/${e}/${t}`;
 }
 var k = `poster`,
-  me = `${k}.avif`,
-  he = /^([0-9a-f]{32})(?:_2x)?\.[a-z0-9.]+$/i;
-function ge(e) {
+  he = `${k}.avif`,
+  ge = /^([0-9a-f]{32})(?:_2x)?\.[a-z0-9.]+$/i;
+function _e(e) {
   let t = e.video_webm_src || e.video_mp4_src;
   if (!t || e.image?.includes(`.${k}.`)) return e.image;
-  let n = he.exec(t);
-  return n ? `${n[1]}.${me}` : e.image;
+  let n = ge.exec(t);
+  return n ? `${n[1]}.${he}` : e.image;
 }
-function _e(e, t) {
+function ve(e, t) {
   return !e?.creator_clan_id || !e.appids
     ? null
     : {
@@ -63,12 +64,12 @@ function _e(e, t) {
         strEventGID: ``,
         strName: e.name ?? ``,
         strCapsuleURL: e.avatar_url_full_size || void 0,
-        strSaleURL: l(e, t === `creator` ? null : t),
+        strSaleURL: a(e, t === `creator` ? null : t),
         eCreatorRole: t,
         rgCreatorAppIDs: e.appids,
       };
 }
-function ve(e) {
+function ye(e) {
   if (!e?.clan_accountid || !e.clan_event_gid) return null;
   let t = e.cross_promo;
   return {
@@ -78,7 +79,7 @@ function ve(e) {
     rtEndTime: e.rtime32_end_time || void 0,
     strSummary: e.summary || void 0,
     strCapsuleURL: M(e),
-    strSaleURL: e.store_path ? E.STORE_BASE_URL + e.store_path : void 0,
+    strSaleURL: e.store_path ? C.STORE_BASE_URL + e.store_path : void 0,
     strBackgroundURL: O(e.clan_accountid, t?.background_image),
     strScrimColor: t?.scrim_color || void 0,
     strLogoURL: j(e.clan_accountid, t?.logo?.image),
@@ -86,7 +87,7 @@ function ve(e) {
   };
 }
 function A(e, t) {
-  let n = re(e ?? void 0, `capsule`, t);
+  let n = ie(e ?? void 0, `capsule`, t);
   if (!e) return;
   let r = e.clanSteamID.GetAccountID();
   return {
@@ -96,7 +97,7 @@ function A(e, t) {
     rtEndTime: e.endTime || void 0,
     strSummary: e.GetSummaryWithFallback(t) || void 0,
     strCapsuleURL: n,
-    strSaleURL: b(e) ?? void 0,
+    strSaleURL: ne(e) ?? void 0,
     strBackgroundURL: O(
       r,
       e.jsondata.sale_cross_promo_carousel_background?.image,
@@ -123,76 +124,76 @@ function N(e) {
   return (e ?? []).slice(0, 48).map((e) => ({ appid: e }));
 }
 function P(e) {
-  return o(e) ? (p(e)[0]?.capsules ?? []).flatMap((e) => d(e) ?? []) : [];
+  return s(e) ? (d(e)[0]?.capsules ?? []).flatMap((e) => p(e) ?? []) : [];
 }
-function F(e, t) {
-  let r = le(),
+function be(e, t) {
+  let r = me(),
     i = n({
       queries: e.map((e) => {
-        let n = o(e),
-          r = c(n);
+        let n = s(e),
+          r = m(n);
         return t ? { ...r, enabled: !1 } : r;
       }),
     }),
     a = e.map(P),
-    l = n({
+    o = n({
       queries: a.flat().map((e) => {
-        let n = se(r, e);
+        let n = de(r, e);
         return t ? { ...n, enabled: !1 } : n;
       }),
     }),
-    u = 0;
+    l = 0;
   return e.map((e, t) => {
     let n = a[t].length,
-      r = l.slice(u, u + n);
-    u += n;
-    let c = o(e);
-    if (!c) return { data: void 0, bPending: !1 };
+      r = o.slice(l, l + n);
+    l += n;
+    let u = s(e);
+    if (!u) return { data: void 0, bPending: !1 };
     let d = i[t];
     if (d.isPending || r.some((e) => e.isPending))
       return { data: void 0, bPending: !0 };
-    let f = s(
-      c,
+    let f = c(
+      u,
       r.map((e) => e.data),
     );
-    return { data: _e(d.data, f), bPending: !1 };
+    return { data: ve(d.data, f), bPending: !1 };
   });
 }
-var I = `Es-UANTRhdg-`,
-  ye = `dv9UZEOxkuA-`,
-  be = `DsfJ3U7A71o-`,
-  xe = `CUTWfXkiCwY-`,
-  Se = `KiJVH4vp4eM-`,
-  Ce = `YJT5S54fzP0-`,
-  we = `KNEaTOnJJWw-`,
-  Te = `KoPPnD8UeHY-`,
-  Ee = `P-rHowg9bhA-`,
-  L = `FsYxDNcAXaI-`,
-  De = `cSFkUHyVW24-`,
-  Oe = `oztjxXYIBAk-`,
-  R = `yT92BfNEvpw-`,
-  ke = `_6jMisrq5Zfo-`,
-  Ae = `XBv92QzB8Xc-`,
-  je = `_6iUHDist0Jc-`,
-  z = `gxh8RxFKhr8-`,
-  Me = `tYvCiFSJDdI-`,
-  Ne = `xKMeNFV4-6I-`,
-  Pe = `AZSEWyNPfhc-`,
-  Fe = `gZNFN-cKUHw-`,
-  Ie = `VCRuNjWNqVc-`,
-  Le = `AmB85SkEC3Q-`,
-  Re = `P5j4maR0i14-`,
-  ze = `onuExqD0nzM-`,
-  Be = `LZEiK-08jms-`,
-  Ve = `P1C9O-r-7FI-`,
-  B = r(),
-  V = D.createContext(!1),
-  He = D.createContext(void 0),
-  Ue = D.createContext(!1),
-  H = D.createContext(null);
-function U(e, t, n) {
+var F = `Es-UANTRhdg-`,
+  xe = `dv9UZEOxkuA-`,
+  Se = `DsfJ3U7A71o-`,
+  Ce = `CUTWfXkiCwY-`,
+  we = `KiJVH4vp4eM-`,
+  Te = `YJT5S54fzP0-`,
+  Ee = `KNEaTOnJJWw-`,
+  De = `KoPPnD8UeHY-`,
+  Oe = `P-rHowg9bhA-`,
+  I = `FsYxDNcAXaI-`,
+  ke = `cSFkUHyVW24-`,
+  Ae = `oztjxXYIBAk-`,
+  L = `yT92BfNEvpw-`,
+  je = `_6jMisrq5Zfo-`,
+  Me = `XBv92QzB8Xc-`,
+  Ne = `_6iUHDist0Jc-`,
+  R = `gxh8RxFKhr8-`,
+  Pe = `tYvCiFSJDdI-`,
+  Fe = `xKMeNFV4-6I-`,
+  Ie = `AZSEWyNPfhc-`,
+  Le = `gZNFN-cKUHw-`,
+  Re = `VCRuNjWNqVc-`,
+  ze = `AmB85SkEC3Q-`,
+  Be = `P5j4maR0i14-`,
+  Ve = `onuExqD0nzM-`,
+  He = `LZEiK-08jms-`,
+  Ue = `P1C9O-r-7FI-`,
+  z = r(),
+  B = D.createContext(!1),
+  We = D.createContext(void 0),
+  Ge = D.createContext(!1),
+  V = D.createContext(null);
+function H(e, t, n) {
   let { bShowSeeMoreHint: r, panelProps: i } = ee(n ? e : void 0, `X`),
-    a = D.useContext(H),
+    a = D.useContext(V),
     o = !!a && n && !!e;
   return (
     D.useEffect(() => {
@@ -201,8 +202,8 @@ function U(e, t, n) {
     { bShowSeeMoreHint: r, panelProps: i, bHintInHeading: o }
   );
 }
-var We = { logo_left: Ge, logo_top: Ke, event_capsule: W };
-function Ge(e) {
+var Ke = { logo_left: qe, logo_top: Je, event_capsule: U };
+function qe(e) {
   let {
       promotedSaleEvent: t,
       children: n,
@@ -212,18 +213,18 @@ function Ge(e) {
     } = e,
     o = t?.strSaleURL,
     s = $(i),
-    { bShowSeeMoreHint: c, panelProps: l, bHintInHeading: u } = U(o, s, a);
-  return (0, B.jsxs)(X, {
+    { bShowSeeMoreHint: c, panelProps: l, bHintInHeading: u } = H(o, s, a);
+  return (0, z.jsxs)(X, {
     ...e,
-    className: xe,
+    className: Ce,
     panelProps: l,
     children: [
-      (0, B.jsx)(Z, { promotedSaleEvent: t }),
-      (0, B.jsxs)(`div`, {
-        className: Te,
+      (0, z.jsx)(Z, { promotedSaleEvent: t }),
+      (0, z.jsxs)(`div`, {
+        className: De,
         children: [
-          (0, B.jsx)(Q, { promotedSaleEvent: t }),
-          (0, B.jsx)(Y, {
+          (0, z.jsx)(Q, { promotedSaleEvent: t }),
+          (0, z.jsx)(Y, {
             nItemsToFeature: r,
             strSaleURL: o,
             strExploreLabel: s,
@@ -235,7 +236,7 @@ function Ge(e) {
     ],
   });
 }
-function Ke(e) {
+function Je(e) {
   let {
       promotedSaleEvent: t,
       children: n,
@@ -245,18 +246,18 @@ function Ke(e) {
     } = e,
     o = t?.strSaleURL,
     s = $(i),
-    { bShowSeeMoreHint: c, panelProps: l, bHintInHeading: u } = U(o, s, a);
-  return (0, B.jsxs)(X, {
+    { bShowSeeMoreHint: c, panelProps: l, bHintInHeading: u } = H(o, s, a);
+  return (0, z.jsxs)(X, {
     ...e,
-    className: Se,
+    className: we,
     panelProps: l,
     children: [
-      (0, B.jsx)(Z, { promotedSaleEvent: t }),
-      (0, B.jsxs)(`div`, {
-        className: Ee,
+      (0, z.jsx)(Z, { promotedSaleEvent: t }),
+      (0, z.jsxs)(`div`, {
+        className: Oe,
         children: [
-          (0, B.jsx)(Q, { promotedSaleEvent: t }),
-          (0, B.jsx)(Y, {
+          (0, z.jsx)(Q, { promotedSaleEvent: t }),
+          (0, z.jsx)(Y, {
             nItemsToFeature: r,
             strSaleURL: o,
             strExploreLabel: s,
@@ -268,7 +269,7 @@ function Ke(e) {
     ],
   });
 }
-function W(e) {
+function U(e) {
   let {
       promotedSaleEvent: t,
       children: n,
@@ -281,39 +282,40 @@ function W(e) {
       bShowSeeMoreHint: s,
       panelProps: c,
       bHintInHeading: l,
-    } = U(t?.strSaleURL, o, i);
-  return (0, B.jsx)(X, {
+    } = H(t?.strSaleURL, o, i);
+  return (0, z.jsx)(X, {
     ...e,
-    className: L,
+    className: I,
     "flow-children": `row`,
-    panelProps: { ...c, navEntryPreferPosition: oe.PREFERRED_CHILD },
-    children: (0, B.jsx)(G, {
+    panelProps: { ...c, navEntryPreferPosition: ue.PREFERRED_CHILD },
+    children: (0, z.jsx)(W, {
       saleEvent: t,
       bShowExploreHint: s,
+      strCreatorSubtitle: a.default_subtitle ? T(a.default_subtitle) : void 0,
       bExploreHintInHeading: l,
       strExploreLabel: $(a),
-      children: (0, B.jsx)(Y, {
+      children: (0, z.jsx)(Y, {
         nItemsToFeature: r,
         eCreatorRole: t?.eCreatorRole,
-        children: (0, B.jsx)(w, { preferredFocus: !0, children: n }),
+        children: (0, z.jsx)(b, { preferredFocus: !0, children: n }),
       }),
     }),
   });
 }
-function qe(e) {
+function Ye(e) {
   let { event: t, language: n, strSaleURL: r } = e,
     i = A(t, n);
   if (!i) return null;
   let a = r ? { ...i, strSaleURL: r } : i;
   return a.strSaleURL
-    ? (0, B.jsx)(w, {
-        className: C(I, L, De),
+    ? (0, z.jsx)(b, {
+        className: x(F, I, ke),
         "flow-children": `row`,
-        children: (0, B.jsx)(G, { saleEvent: a, bExploreButtonBelow: !0 }),
+        children: (0, z.jsx)(W, { saleEvent: a, bExploreButtonBelow: !0 }),
       })
     : null;
 }
-function G(e) {
+function W(e) {
   let {
       saleEvent: t,
       bExploreButtonBelow: n,
@@ -325,58 +327,74 @@ function G(e) {
     s = t?.eCreatorRole,
     c = s || !e.strExploreLabel ? J(s) : e.strExploreLabel,
     l = t?.strCapsuleURL,
-    u = t?.strSummary,
-    d = de(),
-    p = ue(),
+    d = t?.strSummary,
+    f = pe(),
+    p = fe(),
     m = p && r !== void 0,
-    h = D.useContext(He),
+    h = D.useContext(We),
     g = t?.rtEndTime
-      ? ce(t.rtEndTime, {
+      ? oe(t.rtEndTime, {
           weekday: void 0,
           year: void 0,
           month: `short`,
           day: `numeric`,
-          timeZone: d,
+          timeZone: f,
         })
       : void 0;
-  return (0, B.jsxs)(B.Fragment, {
+  return (0, z.jsxs)(z.Fragment, {
     children: [
-      (0, B.jsxs)(`div`, {
-        className: ye,
+      (0, z.jsxs)(`div`, {
+        className: xe,
         children: [
           l &&
             !s &&
-            (0, B.jsx)(`div`, {
+            (0, z.jsx)(`div`, {
               className: `qbRGxo4aWcc-`,
               style: { backgroundImage: `url(${l})` },
             }),
           l &&
-            (0, B.jsx)(`div`, {
-              className: C(`HgvxVtFlDis-`, s && `Lp2CuPiW8Lo-`),
+            (0, z.jsx)(`div`, {
+              className: x(`HgvxVtFlDis-`, s && `Lp2CuPiW8Lo-`),
               style: { backgroundImage: `url(${l})` },
             }),
           s &&
-            (0, B.jsx)(Xe, { rgAppIDs: t?.rgCreatorAppIDs, strAvatarURL: l }),
+            (0, z.jsx)(Ze, { rgAppIDs: t?.rgCreatorAppIDs, strAvatarURL: l }),
         ],
       }),
-      (0, B.jsxs)(`div`, {
-        className: C(R, s && `-NAWu4CYrl8-`),
+      (0, z.jsxs)(`div`, {
+        className: L,
         children: [
           s &&
             l &&
-            (0, B.jsx)(f, {
+            (0, z.jsx)(u, {
               url: o,
               className: `X4LW9zxgdTo-`,
               bFocusable: !1,
-              children: (0, B.jsx)(`img`, { src: l, alt: `` }),
+              children: (0, z.jsx)(`img`, { src: l, alt: `` }),
             }),
-          !s &&
-            (0, B.jsxs)(`div`, {
+          s &&
+            t &&
+            (0, z.jsxs)(`div`, {
               className: `_6jMisrq5Zfo-`,
               children: [
-                (0, B.jsx)(`div`, {
+                (0, z.jsx)(`div`, {
                   className: `XBv92QzB8Xc-`,
-                  children: (0, B.jsx)(f, {
+                  children: q(t),
+                }),
+                e.strCreatorSubtitle &&
+                  (0, z.jsx)(`div`, {
+                    className: `_6iUHDist0Jc-`,
+                    children: e.strCreatorSubtitle,
+                  }),
+              ],
+            }),
+          !s &&
+            (0, z.jsxs)(`div`, {
+              className: `_6jMisrq5Zfo-`,
+              children: [
+                (0, z.jsx)(`div`, {
+                  className: `XBv92QzB8Xc-`,
+                  children: (0, z.jsx)(u, {
                     url: o,
                     className: `NjUCqxvhkHk-`,
                     bFocusable: !1,
@@ -385,12 +403,12 @@ function G(e) {
                 }),
                 h === void 0
                   ? g &&
-                    (0, B.jsx)(`div`, {
+                    (0, z.jsx)(`div`, {
                       className: `_6iUHDist0Jc-`,
                       children: T(`#Sale_CrossPromoSale_NowThrough`, g),
                     })
                   : h &&
-                    (0, B.jsx)(`div`, {
+                    (0, z.jsx)(`div`, {
                       className: `_6iUHDist0Jc-`,
                       children: h,
                     }),
@@ -399,32 +417,31 @@ function G(e) {
           o &&
             !n &&
             !m &&
-            !s &&
-            (0, B.jsx)(f, {
+            (0, z.jsx)(u, {
               url: o,
-              className: C(`_6O6T0vupYYc-`, `DuNM8zA4oz0-`),
-              fnCanTakeFocus: S,
+              className: x(`_6O6T0vupYYc-`, `DuNM8zA4oz0-`),
+              fnCanTakeFocus: w,
               children: c,
             }),
-          o && m && !i && (0, B.jsx)(_, { label: c, shown: !!r, button: `X` }),
+          o && m && !i && (0, z.jsx)(_, { label: c, shown: !!r, button: `X` }),
         ],
       }),
-      (0, B.jsxs)(`div`, {
-        className: C(z, s && `ZONqp3dzTMI-`),
+      (0, z.jsxs)(`div`, {
+        className: x(R, s && `ZONqp3dzTMI-`),
         children: [
           l &&
-            (0, B.jsxs)(f, {
+            (0, z.jsxs)(u, {
               url: o,
-              className: C(`oztjxXYIBAk-`, s && `CDF-2WDX3lg-`),
+              className: x(`oztjxXYIBAk-`, s && `CDF-2WDX3lg-`),
               bFocusable: !!p,
               children: [
-                (0, B.jsx)(`img`, { src: l, alt: `` }),
-                u &&
-                  (0, B.jsx)(`div`, {
+                (0, z.jsx)(`img`, { src: l, alt: `` }),
+                d &&
+                  (0, z.jsx)(`div`, {
                     className: `_7CUHH8Trg28-`,
-                    children: (0, B.jsx)(`div`, {
+                    children: (0, z.jsx)(`div`, {
                       className: `ZMGnYjKDOEI-`,
-                      children: u,
+                      children: d,
                     }),
                   }),
               ],
@@ -434,88 +451,108 @@ function G(e) {
       }),
       o &&
         !m &&
-        !s &&
-        (0, B.jsx)(`div`, {
-          className: C(`T1fHkhyvNkM-`, n && `SAqjQ-F71kA-`),
-          children: (0, B.jsx)(f, {
+        (0, z.jsx)(`div`, {
+          className: x(`T1fHkhyvNkM-`, n && `SAqjQ-F71kA-`),
+          children: (0, z.jsx)(u, {
             url: o,
             className: `_6O6T0vupYYc-`,
-            fnCanTakeFocus: S,
+            fnCanTakeFocus: w,
             children: c,
           }),
         }),
     ],
   });
 }
-var Je = 60,
-  Ye = 4;
-function Xe(e) {
+var G = 60,
+  Xe = 4;
+function Ze(e) {
   let { rgAppIDs: t, strAvatarURL: n } = e,
     r = D.useMemo(() => N(t), [t]),
-    i = m(r, !1),
+    i = f(r, !1),
     a = D.useMemo(() => {
       let e = (i ?? []).slice(0, 24);
-      return e.length < Ye
+      return e.length < Xe
         ? []
-        : Array.from({ length: Je }, (t, n) => e[n % e.length]);
+        : Array.from({ length: G }, (t, n) => e[n % e.length]);
     }, [i]);
   return a.length
-    ? (0, B.jsxs)(`div`, {
-        className: Pe,
+    ? (0, z.jsxs)(`div`, {
+        className: Ie,
         "aria-hidden": !0,
         children: [
           n &&
-            (0, B.jsx)(`div`, {
+            (0, z.jsx)(`div`, {
               className: `ODb7GVMZzG8-`,
               style: { backgroundImage: `url(${n})` },
             }),
-          (0, B.jsx)(`div`, {
-            className: Fe,
-            children: a.map((e, t) => (0, B.jsx)(Ze, { id: e }, t)),
+          (0, z.jsx)(`div`, {
+            className: Le,
+            children: a.map((e, t) => (0, z.jsx)(Qe, { id: e }, t)),
           }),
         ],
       })
     : null;
 }
-function Ze(e) {
-  let t = ae(e.id, `header`);
+function Qe(e) {
+  let t = se(e.id, `header`);
   return t
-    ? (0, B.jsx)(`img`, { src: t, alt: ``, loading: `lazy` })
-    : (0, B.jsx)(`div`, {});
+    ? (0, z.jsx)(`img`, { src: t, alt: ``, loading: `lazy` })
+    : (0, z.jsx)(`div`, {});
 }
-function K(e) {
+function $e(e) {
   let { children: t, nItemsToFeature: n } = e;
-  return (0, B.jsxs)(X, {
+  return (0, z.jsxs)(X, {
     ...e,
-    className: L,
+    className: I,
     children: [
-      (0, B.jsx)(y, {
-        className: R,
-        children: (0, B.jsxs)(`div`, {
-          className: ke,
+      (0, z.jsx)(y, {
+        className: L,
+        children: (0, z.jsxs)(`div`, {
+          className: je,
           children: [
-            (0, B.jsx)(`div`, { className: C(Ae, v), children: `\xA0` }),
-            (0, B.jsx)(`div`, { className: C(je, v), children: `\xA0` }),
+            (0, z.jsx)(`div`, { className: x(Me, v), children: `\xA0` }),
+            (0, z.jsx)(`div`, { className: x(Ne, v), children: `\xA0` }),
           ],
         }),
       }),
-      (0, B.jsxs)(`div`, {
-        className: z,
+      (0, z.jsxs)(`div`, {
+        className: R,
         children: [
-          (0, B.jsx)(y, {
-            className: Oe,
-            children: (0, B.jsx)(`div`, { className: C(v, Me) }),
+          (0, z.jsx)(y, {
+            className: Ae,
+            children: (0, z.jsx)(`div`, { className: x(v, Pe) }),
           }),
-          (0, B.jsx)(Y, { nItemsToFeature: n, children: t }),
+          (0, z.jsx)(Y, { nItemsToFeature: n, children: t }),
         ],
       }),
     ],
   });
 }
-var q = {
+var K = {
   strSignedIn: `#Sale_CrossPromoSale_RecommendedFromEvent`,
   strSignedOut: `#Sale_CrossPromoSale_RecommendedFromEvent_notloggedin`,
 };
+function et(e) {
+  let t = e[0];
+  if (t?.eCreatorRole && e.every((e) => !!e?.eCreatorRole))
+    return e.length > 1
+      ? T(
+          `#Sale_CrossPromoCreator_Heading_${S.logged_in ? `Recommended_` : ``}Several`,
+        )
+      : (0, z.jsx)(`div`, { children: q(t) });
+}
+function q(e) {
+  let t = S.logged_in ? `Recommended_` : ``,
+    n = e.strSaleURL
+      ? (0, z.jsx)(u, {
+          url: e.strSaleURL,
+          className: Fe,
+          bFocusable: !1,
+          children: e.strName,
+        })
+      : e.strName;
+  return le(`#Sale_CrossPromoCreator_Heading_${t}${e.eCreatorRole}`, n);
+}
 function J(e) {
   return T(
     e
@@ -532,32 +569,32 @@ function Y(e) {
       exploreHint: a,
     } = e,
     o = !!r && !a,
-    s = D.useContext(V),
+    s = D.useContext(B),
     c = !i && !s,
     l = i || !e.strExploreLabel ? J(i) : e.strExploreLabel,
-    u = fe.logged_in
-      ? x.Localize(q.strSignedIn)
-      : x.LocalizePlural(q.strSignedOut, n ?? 0);
-  return (0, B.jsxs)(`div`, {
-    className: we,
+    d = S.logged_in
+      ? E.Localize(K.strSignedIn)
+      : E.LocalizePlural(K.strSignedOut, n ?? 0);
+  return (0, z.jsxs)(`div`, {
+    className: Ee,
     children: [
       (c || o || (a && !a.bInHeading)) &&
-        (0, B.jsxs)(`div`, {
+        (0, z.jsxs)(`div`, {
           className: `ypQ9RrTsvmE-`,
           children: [
-            c && (0, B.jsx)(`div`, { className: `aMHZOpwLiBw-`, children: u }),
+            c && (0, z.jsx)(`div`, { className: `aMHZOpwLiBw-`, children: d }),
             o &&
-              (0, B.jsx)(f, {
+              (0, z.jsx)(u, {
                 url: r,
-                className: C(`_6O6T0vupYYc-`, `DuNM8zA4oz0-`),
-                fnCanTakeFocus: S,
+                className: x(`_6O6T0vupYYc-`, `DuNM8zA4oz0-`),
+                fnCanTakeFocus: w,
                 children: l,
               }),
             a &&
               !a.bInHeading &&
-              (0, B.jsx)(`div`, {
+              (0, z.jsx)(`div`, {
                 className: `Ri7uYDYJ-bo-`,
-                children: (0, B.jsx)(_, {
+                children: (0, z.jsx)(_, {
                   label: l,
                   shown: a.bShown,
                   button: `X`,
@@ -567,12 +604,12 @@ function Y(e) {
         }),
       t,
       o &&
-        (0, B.jsx)(`div`, {
+        (0, z.jsx)(`div`, {
           className: `T1fHkhyvNkM-`,
-          children: (0, B.jsx)(f, {
+          children: (0, z.jsx)(u, {
             url: r,
             className: `_6O6T0vupYYc-`,
-            fnCanTakeFocus: S,
+            fnCanTakeFocus: w,
             children: l,
           }),
         }),
@@ -585,23 +622,23 @@ function X(e) {
     bInGamepadUI: n,
     placeholderHeight: r,
     className: i,
-    "flow-children": o,
+    "flow-children": a,
     panelProps: s,
     children: c,
   } = e;
-  return (0, B.jsx)(ie, {
+  return (0, z.jsx)(ae, {
     placeholderHeight: r,
-    className: C({
-      [a]: !0,
-      [u]: h(t),
-      [ne]: !0,
+    className: x({
+      [o]: !0,
+      [l]: h(t),
+      [re]: !0,
       SaleSectionForCustomCSS: !0,
-      [I]: !0,
+      [F]: !0,
       [i]: !0,
     }),
     rootMargin: te,
     holdGamepadFocus: n,
-    "flow-children": o,
+    "flow-children": a,
     ...s,
     children: c,
   });
@@ -611,52 +648,52 @@ function Z(e) {
   if (!t) return null;
   let { strBackgroundURL: n, strScrimColor: r } = t,
     i = n ? { backgroundImage: `url(${n})` } : void 0;
-  return (0, B.jsxs)(`div`, {
-    className: C(be, r && `Q2Etnziq-Ow-`),
+  return (0, z.jsxs)(`div`, {
+    className: x(Se, r && `Q2Etnziq-Ow-`),
     style: r ? { backgroundColor: r } : void 0,
     children: [
-      i && (0, B.jsx)(`div`, { className: `hcF0Za7ucCA-`, style: i }),
-      i && (0, B.jsx)(`div`, { className: `Rya5E4ml32o-`, style: i }),
+      i && (0, z.jsx)(`div`, { className: `hcF0Za7ucCA-`, style: i }),
+      i && (0, z.jsx)(`div`, { className: `Rya5E4ml32o-`, style: i }),
     ],
   });
 }
 function Q(e) {
   let { promotedSaleEvent: t } = e;
   return t?.strLogoURL
-    ? (0, B.jsx)(f, {
+    ? (0, z.jsx)(u, {
         url: t.strSaleURL,
-        className: Ce,
+        className: Te,
         bFocusable: !1,
-        children: (0, B.jsx)(`img`, { src: t.strLogoURL, alt: t.strName }),
+        children: (0, z.jsx)(`img`, { src: t.strLogoURL, alt: t.strName }),
       })
     : null;
 }
-var Qe = [1e3, 500, 250, 100, 50, 20];
+var tt = [1e3, 500, 250, 100, 50, 20];
 function $(e) {
   let t = e.sale_page_cross_promo_sales?.[0]?.total_items ?? 0,
-    n = Qe.find((e) => t >= e);
+    n = tt.find((e) => t >= e);
   return n
-    ? T(`#Sale_CrossPromoSale_ExploreItems`, pe(n))
+    ? T(`#Sale_CrossPromoSale_ExploreItems`, ce(n))
     : T(`#Sale_CrossPromoSale_ExploreEvent`);
 }
 export {
   A as _,
-  qe as a,
-  Ne as c,
-  Ve as d,
-  Ie as f,
-  ve as g,
-  F as h,
-  W as i,
-  Le as l,
-  Re as m,
-  V as n,
-  K as o,
-  ze as p,
-  Ue as r,
-  We as s,
-  H as t,
-  Be as u,
+  Ye as a,
+  Ke as c,
+  Ue as d,
+  Re as f,
+  ye as g,
+  be as h,
+  U as i,
+  ze as l,
+  Be as m,
+  B as n,
+  $e as o,
+  Ve as p,
+  Ge as r,
+  et as s,
+  V as t,
+  He as u,
   O as v,
-  ge as y,
+  _e as y,
 };

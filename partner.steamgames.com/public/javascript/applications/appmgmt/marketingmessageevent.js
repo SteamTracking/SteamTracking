@@ -2,87 +2,86 @@
  ****/
 /* Third-party software licenses can be found at licenses.txt */
 import {
-  Dt as e,
-  F as t,
-  Pt as n,
-  U as r,
-  W as i,
-  g as a,
-  k as o,
-  nt as s,
-  r as c,
+  At as e,
+  W as t,
+  _t as n,
+  cn as r,
+  j as i,
+  lt as a,
+  rt as o,
+  tn as s,
+  vt as c,
 } from "./chunk~de7f2df91c.js";
-import { a as l, pt as u, t as d } from "./chunk~bd90a5fce7.js";
+import { ht as l, r as u, s as d, t as f } from "./chunk~25a6634263.js";
 import {
-  Bt as f,
-  Da as p,
-  Ft as m,
-  Kt as h,
-  Rn as g,
-  Ua as _,
-  da as v,
-  fa as y,
-  gn as b,
-  mn as x,
-  nn as S,
+  Bt as p,
+  Da as m,
+  Ft as h,
+  Kt as g,
+  Rn as _,
+  Ua as v,
+  da as y,
+  fa as b,
+  gn as x,
+  mn as S,
+  nn as C,
 } from "./chunk~1fa4b8f2ff.js";
-import { _ as C, k as w } from "./chunk~0a99e05c44.js";
+import { _ as w, k as T } from "./chunk~0a99e05c44.js";
 import {
-  C as T,
-  D as E,
-  O as D,
-  P as O,
-  S as k,
-  T as A,
-  _ as j,
-  b as M,
-  c as N,
-  d as P,
-  f as F,
-  g as I,
-  k as L,
-  m as ee,
-  p as te,
-  u as ne,
-  v as re,
-  w as ie,
-  x as R,
-  y as ae,
+  C as E,
+  D,
+  O,
+  P as k,
+  S as A,
+  T as j,
+  _ as M,
+  b as N,
+  c as P,
+  d as F,
+  f as I,
+  g as ee,
+  k as te,
+  m as ne,
+  p as re,
+  u as ie,
+  v as ae,
+  w as oe,
+  x as L,
+  y as se,
 } from "./chunk~6b8ddcaac8.js";
-import { n as oe, r as se } from "./chunk~9a06851bec.js";
-import { w as z } from "./chunk~44f252525d.js";
-import { t as ce } from "./chunk~ede3e357a2.js";
-import { S as le, _ as ue } from "./chunk~a825a84845.js";
-import { s as de } from "./chunk~7b4b9eb713.js";
-import { t as fe } from "./chunk~25a6634263.js";
-import { n as pe } from "./chunk~9d71b14b50.js";
-import { t as me } from "./chunk~f4e4ed5c17.js";
-import { t as B } from "./chunk~c55709d290.js";
-import { t as V } from "./chunk~eefd71512b.js";
-import { a as he } from "./chunk~8ceeb46076.js";
+import { n as ce, r as le } from "./chunk~9a06851bec.js";
+import { w as R } from "./chunk~44f252525d.js";
+import { t as ue } from "./chunk~ede3e357a2.js";
+import { S as de, _ as fe } from "./chunk~a825a84845.js";
+import { s as pe } from "./chunk~7b4b9eb713.js";
+import { n as me } from "./chunk~9d71b14b50.js";
+import { t as he } from "./chunk~f4e4ed5c17.js";
+import { t as z } from "./chunk~c55709d290.js";
+import { t as B } from "./chunk~eefd71512b.js";
+import { a as ge } from "./chunk~8ceeb46076.js";
 import "./chunk~a6b9ae1345.js";
-import { h as H, m as U } from "./chunk~2f8c67b4de.js";
-import { r as ge } from "./chunk~0111fcd096.js";
-import { i as W } from "./chunk~739842ca30.js";
-import { t as _e } from "./chunk~ada233e34d.js";
-import { t as ve } from "./chunk~a7c5e71e12.js";
-import { r as ye } from "./chunk~437071091c.js";
-function G(e) {
+import { m as V, p as H } from "./chunk~2f8c67b4de.js";
+import { r as _e } from "./chunk~0111fcd096.js";
+import { i as U } from "./chunk~739842ca30.js";
+import { t as ve } from "./chunk~ada233e34d.js";
+import { t as ye } from "./chunk~a7c5e71e12.js";
+import { r as be } from "./chunk~437071091c.js";
+function W(e) {
   return e;
 }
-var K = n(me()),
-  q = n(s()),
-  J = i();
-function be(e) {
+var G = r(he()),
+  K = r(e()),
+  q = c();
+function xe(e) {
   let { children: t, ...n } = e,
-    r = se(),
-    i = q.useMemo(
-      () => ({ ...he.GetDefaultParams(), ...r, ...n }),
+    r = le(),
+    i = K.useMemo(
+      () => ({ ...ge.GetDefaultParams(), ...r, ...n }),
       [r, n.domain, n.controller, n.method, n.submethod, n.feature, n.depth],
     );
-  return (0, J.jsx)(oe, { ...i, children: t });
+  return (0, q.jsx)(ce, { ...i, children: t });
 }
-var Y = class e {
+var J = class e {
   m_mapAppIDToPaymentPartners = new Map();
   m_mapAppIDToPromise = new Map();
   m_mapPackageIDToPaymentPartners = new Map();
@@ -178,7 +177,7 @@ var Y = class e {
     try {
       let i = { appid: e, packageid: t, bundleid: n },
         a = o.PARTNER_BASE_URL + `promotion/dailydeals/ajaxgetpartner`,
-        s = await K.default.get(a, { params: i, withCredentials: !0 });
+        s = await G.default.get(a, { params: i, withCredentials: !0 });
       if (s?.status == 200 && s.data?.success == 1)
         return e
           ? (this.m_mapAppIDToPaymentPartners.set(e, s.data.partnerinfo),
@@ -188,9 +187,9 @@ var Y = class e {
               this.m_mapPackageIDToPaymentPartners.get(t))
             : (this.m_mapBundleIDToPaymentPartners.set(n, s.data.partnerinfo),
               this.m_mapBundleIDToPaymentPartners.get(n));
-      r = B(s);
+      r = z(s);
     } catch (e) {
-      r = B(e);
+      r = z(e);
     }
     return (
       console.error(
@@ -206,37 +205,37 @@ var Y = class e {
   }
   constructor() {}
 };
-function xe(e) {
-  return X(e, 0);
-}
 function Se(e) {
-  return X(e.id, le(e));
+  return Y(e, 0);
 }
-function X(e, t) {
-  let [n, r] = q.useState(() => Y.Get().GetInfoForStoreItem(e, t));
+function Ce(e) {
+  return Y(e.id, de(e));
+}
+function Y(e, t) {
+  let [n, r] = K.useState(() => J.Get().GetInfoForStoreItem(e, t));
   return (
-    q.useEffect(() => {
+    K.useEffect(() => {
       e
-        ? !Y.Get().BHasInfoForStoreItem(e, t) || n == null
-          ? Y.Get().LoadStoreItemPartnerInfo(e, t).then(r)
-          : Y.Get().BHasInfoForStoreItem(e, t) &&
-            n != Y.Get().GetInfoForStoreItem(e, t) &&
-            r(Y.Get().GetInfoForStoreItem(e, t))
+        ? !J.Get().BHasInfoForStoreItem(e, t) || n == null
+          ? J.Get().LoadStoreItemPartnerInfo(e, t).then(r)
+          : J.Get().BHasInfoForStoreItem(e, t) &&
+            n != J.Get().GetInfoForStoreItem(e, t) &&
+            r(J.Get().GetInfoForStoreItem(e, t))
         : r(null);
     }, [e, t, n]),
     n
   );
 }
-function Ce(e) {
-  let [t, n] = (0, q.useState)(null);
+function we(e) {
+  let [t, n] = (0, K.useState)(null);
   return (
-    (0, q.useEffect)(() => {
+    (0, K.useEffect)(() => {
       if (e?.length > 0) {
-        let t = e.map((e) => Y.Get().LoadStoreItemPartnerInfo(e, 0));
+        let t = e.map((e) => J.Get().LoadStoreItemPartnerInfo(e, 0));
         Promise.all(t).then(() => {
           let t = new Map();
           (e.forEach((e) => {
-            Y.Get().BHasInfoForApp(e) && t.set(e, Y.Get().GetInfoForApp(e));
+            J.Get().BHasInfoForApp(e) && t.set(e, J.Get().GetInfoForApp(e));
           }),
             n(t));
         });
@@ -245,91 +244,91 @@ function Ce(e) {
     t
   );
 }
-function Z(e) {
-  let { href: t, children: n, bAllowFocuseableAnchor: i, ...o } = e;
-  return a.EREALM === r.k_ESteamRealmChina
-    ? (0, J.jsx)(`div`, { ...o, children: n })
-    : i
-      ? (0, J.jsx)(l, { href: t, ...o, children: n })
-      : (0, J.jsx)(`a`, { href: t, ...o, children: n });
+function X(e) {
+  let { href: r, children: i, bAllowFocuseableAnchor: a, ...o } = e;
+  return t.EREALM === n.k_ESteamRealmChina
+    ? (0, q.jsx)(`div`, { ...o, children: i })
+    : a
+      ? (0, q.jsx)(d, { href: r, ...o, children: i })
+      : (0, q.jsx)(`a`, { href: r, ...o, children: i });
 }
-function we(e) {
+function Te(e) {
   let {
     strURL: t,
     strName: n,
     strAvatarURL: r,
-    nFollowers: i,
-    strCreatorType: a,
-    strTagLine: o,
-    strMemberListURL: s,
+    nFollowers: a,
+    strCreatorType: o,
+    strTagLine: s,
+    strMemberListURL: c,
     followButton: l,
     bSmallFormat: u,
     bMinimalDisplay: d,
     bCompact: f,
   } = e;
-  return (0, J.jsx)(be, {
+  return (0, q.jsx)(xe, {
     feature: `salecreatorhome`,
-    children: (0, J.jsxs)(_, {
-      className: c(M, u ? D : A, d ? E : ``, f ? F : ``),
+    children: (0, q.jsxs)(v, {
+      className: i(N, u ? O : j, d ? D : ``, f ? I : ``),
       "flow-children": `row`,
       children: [
-        !!a && (0, J.jsx)(`span`, { className: `SG9Xn5tF5a0-`, children: a }),
-        (0, J.jsxs)(`div`, {
-          className: R,
+        !!o && (0, q.jsx)(`span`, { className: `SG9Xn5tF5a0-`, children: o }),
+        (0, q.jsxs)(`div`, {
+          className: L,
           children: [
-            (0, J.jsx)(`div`, {
-              className: re,
+            (0, q.jsx)(`div`, {
+              className: ae,
               style: { backgroundImage: `url(${r} )` },
             }),
-            (0, J.jsxs)(`div`, {
-              className: c(ae),
+            (0, q.jsxs)(`div`, {
+              className: i(se),
               children: [
-                (0, J.jsxs)(`div`, {
-                  className: H,
+                (0, q.jsxs)(`div`, {
+                  className: V,
                   children: [
-                    (0, J.jsx)(Z, {
-                      href: g(t),
-                      className: P,
+                    (0, q.jsx)(X, {
+                      href: _(t),
+                      className: F,
                       bAllowFocuseableAnchor: !0,
-                      children: (0, J.jsx)(`img`, {
-                        className: c(ne, `Avatar_Trgt`),
+                      children: (0, q.jsx)(`img`, {
+                        className: i(ie, `Avatar_Trgt`),
                         src: r,
                         alt: ``,
                       }),
                     }),
-                    (0, J.jsxs)(`div`, {
-                      className: c(U, te),
+                    (0, q.jsxs)(`div`, {
+                      className: i(H, re),
                       children: [
-                        (0, J.jsxs)(`div`, {
-                          className: c(I, U),
+                        (0, q.jsxs)(`div`, {
+                          className: i(ee, H),
                           children: [
-                            (0, J.jsx)(Z, {
-                              href: g(t),
-                              className: ee,
+                            (0, q.jsx)(X, {
+                              href: _(t),
+                              className: ne,
                               children: n,
                             }),
-                            !!o &&
-                              (0, J.jsx)(`div`, {
-                                className: c(`_0UzWiVhBe8U-`, `ct7kvDppls0-`),
-                                children: o,
+                            !!s &&
+                              (0, q.jsx)(`div`, {
+                                className: i(`_0UzWiVhBe8U-`, `ct7kvDppls0-`),
+                                children: s,
                               }),
                           ],
                         }),
-                        (0, J.jsx)(`div`, {
-                          className: c({ [U]: u, [H]: !u, [L]: !0 }),
-                          children: (0, J.jsxs)(`div`, {
-                            className: c(k),
+                        (0, q.jsx)(`div`, {
+                          className: i({ [H]: u, [V]: !u, [te]: !0 }),
+                          children: (0, q.jsxs)(`div`, {
+                            className: i(A),
                             children: [
                               l,
-                              (0, J.jsxs)(`div`, {
-                                className: c({ [ie]: !0 }),
+                              (0, q.jsxs)(`div`, {
+                                className: i({ [oe]: !0 }),
                                 children: [
-                                  (0, J.jsx)(`span`, {
-                                    children: v(`#CreatorHome_JustFollowers`),
+                                  (0, q.jsx)(`span`, {
+                                    children: y(`#CreatorHome_JustFollowers`),
                                   }),
-                                  (0, J.jsx)(`span`, {
-                                    className: T,
-                                    children: pe(i),
+                                  (0, q.jsx)(`span`, {
+                                    className: E,
+                                    children: me(a),
                                   }),
                                 ],
                               }),
@@ -340,13 +339,13 @@ function we(e) {
                     }),
                   ],
                 }),
-                !!s &&
-                  (0, J.jsx)(`a`, {
-                    href: s,
+                !!c &&
+                  (0, q.jsx)(`a`, {
+                    href: c,
                     target: `_blank`,
                     rel: `noopener noreferrer`,
                     className: `GEroszngeLM-`,
-                    children: v(`#ClanMembershipList`),
+                    children: y(`#ClanMembershipList`),
                   }),
               ],
             }),
@@ -356,16 +355,16 @@ function we(e) {
     }),
   });
 }
-function Te(e) {
+function Ee(e) {
   switch (e) {
     case `publisher`:
-      return v(`#CreatorHome_PublishedBy`);
+      return y(`#CreatorHome_PublishedBy`);
     case `franchise`:
-      return v(`#CreatorHome_InFranchise`);
+      return y(`#CreatorHome_InFranchise`);
   }
-  return v(`#CreatorHome_DevelopedBy`);
+  return y(`#CreatorHome_DevelopedBy`);
 }
-function Ee(e) {
+function De(e) {
   let {
       creatorID: t,
       bShowTagline: n,
@@ -376,35 +375,35 @@ function Ee(e) {
       bMinimalDisplay: c,
       bCompact: l,
     } = e,
-    { creatorHome: u, isFetching: f } = de(t.clan_account_id),
-    [p] = O();
-  return p || (!u && f)
-    ? (0, J.jsx)(`div`, {
-        className: R,
-        children: (0, J.jsx)(V, {
-          string: v(`#Loading`),
+    { creatorHome: d, isFetching: f } = pe(t.clan_account_id),
+    [p] = k();
+  return p || (!d && f)
+    ? (0, q.jsx)(`div`, {
+        className: L,
+        children: (0, q.jsx)(B, {
+          string: y(`#Loading`),
           size: `medium`,
           position: `center`,
         }),
       })
-    : u
-      ? (0, J.jsx)(d, {
-          children: (0, J.jsx)(we, {
-            strURL: u.GetCreatorHomeURL(t.type),
-            strName: u.GetName(),
-            strAvatarURL: u.GetAvatarURLFullSize(),
-            nFollowers: u.GetNumFollowers(),
-            strCreatorType: r ? void 0 : Te(t.type),
-            strTagLine: n ? u.GetTagLine() : void 0,
+    : d
+      ? (0, q.jsx)(u, {
+          children: (0, q.jsx)(Te, {
+            strURL: d.GetCreatorHomeURL(t.type),
+            strName: d.GetName(),
+            strAvatarURL: d.GetAvatarURLFullSize(),
+            nFollowers: d.GetNumFollowers(),
+            strCreatorType: r ? void 0 : Ee(t.type),
+            strTagLine: n ? d.GetTagLine() : void 0,
             strMemberListURL: s
               ? o.COMMUNITY_BASE_URL +
                 `gid/` +
-                u.GetClanSteamID().ConvertTo64BitString() +
+                d.GetClanSteamID().ConvertTo64BitString() +
                 `/members/`
               : void 0,
             followButton: a
               ? void 0
-              : (0, J.jsx)(N, {
+              : (0, q.jsx)(P, {
                   clanAccountID: t.clan_account_id,
                   creatorID: t,
                 }),
@@ -415,39 +414,39 @@ function Ee(e) {
         })
       : null;
 }
-function De(t) {
-  let { clanInfo: n, bAddLinkToMemberList: r } = t;
+function Oe(e) {
+  let { clanInfo: t, bAddLinkToMemberList: n } = e;
   if (
-    (e(
-      n && n.clanAccountID,
+    (s(
+      t && t.clanAccountID,
       `CuratorHoverContent expect clanInfo, not supplied`,
     ),
-    !n)
+    !t)
   )
     return null;
-  let i = {
-    clan_account_id: n.clanAccountID,
-    name: n.group_name,
+  let r = {
+    clan_account_id: t.clanAccountID,
+    name: t.group_name,
     type: `developer`,
   };
-  return (0, J.jsx)(`div`, {
-    className: j,
-    children: (0, J.jsx)(Ee, {
-      creatorID: i,
+  return (0, q.jsx)(`div`, {
+    className: M,
+    children: (0, q.jsx)(De, {
+      creatorID: r,
       bSmallFormat: !0,
       bShowTagline: !0,
       bHideCreatorType: !0,
-      bAddLinkToMemberList: r,
+      bAddLinkToMemberList: n,
     }),
   });
 }
-var Oe = `_9LqpNw7qjdM-`,
-  ke = `_93Z4fzffJcU-`,
-  Ae = `dR6hKqARMhQ-`,
-  je = `JRk3rj5vGwI-`,
-  Me = `iGL3Ei3Dyak-`,
-  Ne = `BFCBEAWk9Ws-`;
-function Pe(e) {
+var ke = `_9LqpNw7qjdM-`,
+  Ae = `_93Z4fzffJcU-`,
+  je = `dR6hKqARMhQ-`,
+  Me = `JRk3rj5vGwI-`,
+  Ne = `iGL3Ei3Dyak-`,
+  Pe = `BFCBEAWk9Ws-`;
+function Fe(e) {
   let {
       fnSetItemID: t,
       strLabel: n,
@@ -456,25 +455,25 @@ function Pe(e) {
       className: a,
       tooltip: s,
       autoFocus: c,
-      bIncludeRetired: l,
+      bIncludeRetired: u,
       bShowDLCToggle: d,
-      bOnlyDLC: p,
+      bOnlyDLC: f,
       bRunQueryOnLoad: m,
-      rgParentAppIDs: g,
+      rgParentAppIDs: h,
     } = e,
-    [_, y] = q.useState(``),
-    [b, x] = q.useState(!1),
-    [S, C] = q.useState(!1),
-    [w] = q.useState(new u()),
-    [T, E] = q.useState([]),
-    [D, O] = q.useState([]),
-    [k, A] = q.useState([]),
-    j = q.createRef(),
-    M = q.createRef(),
-    N = (0, q.useCallback)(
+    [_, v] = K.useState(``),
+    [b, x] = K.useState(!1),
+    [S, C] = K.useState(!1),
+    [w] = K.useState(new l()),
+    [T, E] = K.useState([]),
+    [D, O] = K.useState([]),
+    [k, A] = K.useState([]),
+    j = K.createRef(),
+    M = K.createRef(),
+    N = (0, K.useCallback)(
       async (e, t) => {
         C(!0);
-        let n = { json: 1, term: e, bexcluderetired: !l },
+        let n = { json: 1, term: e, bexcluderetired: !u },
           a = `${o.PARTNER_BASE_URL}appsearch/suggestapps`;
         switch (r) {
           case 1:
@@ -484,12 +483,12 @@ function Pe(e) {
             a = `${o.PARTNER_BASE_URL}bundles/suggestbundle`;
             break;
           default:
-            (p ? (n.includedlc = !0) : t === !1 && (n.includedlc = !1),
-              g &&
+            (f ? (n.includedlc = !0) : t === !1 && (n.includedlc = !1),
+              h &&
                 ((n.bfilterappids = !0),
-                (n.rgParentAppIds = JSON.stringify(g))));
+                (n.rgParentAppIds = JSON.stringify(h))));
         }
-        let s = await K.default.get(a, { params: n, withCredentials: !0 });
+        let s = await G.default.get(a, { params: n, withCredentials: !0 });
         (s?.status == 200 && s.data?.success == 1
           ? i
             ? (E(s.data.matches?.filter((e) => i(e.id)) || []),
@@ -501,45 +500,45 @@ function Pe(e) {
           : (E([]), O([]), A([])),
           C(!1));
       },
-      [i, r, l, p, g],
+      [i, r, u, f, h],
     ),
-    P = (0, q.useCallback)(
+    P = (0, K.useCallback)(
       (e) => {
         (x(e), N(j.current?.value, e));
       },
       [N, j],
     ),
-    F = (0, q.useCallback)(
+    F = (0, K.useCallback)(
       (e) => {
         let t = e?.target?.value?.toLocaleLowerCase() ?? ``;
-        y(t);
+        v(t);
         let n = M.current?.checked;
         w.Schedule(1e3, () => N(t, n));
       },
       [N, w, M],
     );
-  q.useEffect(() => {
+  K.useEffect(() => {
     m && N(_);
   }, []);
   let I;
   switch (r) {
     case 1:
-      I = v(`#StoreAdmin_Search_Placeholder_package`);
+      I = y(`#StoreAdmin_Search_Placeholder_package`);
       break;
     case 2:
-      I = v(`#StoreAdmin_Search_Placeholder_bundle`);
+      I = y(`#StoreAdmin_Search_Placeholder_bundle`);
       break;
     default:
-      I = v(`#StoreAdmin_Search_Placeholder`);
+      I = y(`#StoreAdmin_Search_Placeholder`);
   }
-  let L = d && !p && r == 0;
-  return (0, J.jsxs)(`div`, {
+  let ee = d && !f && r == 0;
+  return (0, q.jsxs)(`div`, {
     className: a,
     children: [
-      (0, J.jsxs)(`div`, {
-        className: Ne,
+      (0, q.jsxs)(`div`, {
+        className: Pe,
         children: [
-          (0, J.jsx)(f, {
+          (0, q.jsx)(p, {
             type: `text`,
             ref: j,
             className: void 0,
@@ -551,28 +550,28 @@ function Pe(e) {
             bAlwaysShowClearAction: _.length > 0,
             focusOnMount: c,
           }),
-          L &&
-            (0, J.jsx)(h, {
+          ee &&
+            (0, q.jsx)(g, {
               ref: M,
               checked: b,
               onChange: P,
               className: `XvBYAJ74wLA-`,
-              label: v(`#StoreAdmin_Search_IncludeDLC`),
+              label: y(`#StoreAdmin_Search_IncludeDLC`),
             }),
         ],
       }),
-      (0, J.jsxs)(`div`, {
-        className: Oe,
+      (0, q.jsxs)(`div`, {
+        className: ke,
         children: [
           S &&
-            (0, J.jsx)(`div`, {
+            (0, q.jsx)(`div`, {
               className: `dtnEhnhLM-A-`,
-              children: (0, J.jsx)(_e, { size: `small` }),
+              children: (0, q.jsx)(ve, { size: `small` }),
             }),
           T?.length > 0 &&
             T.map((e) =>
-              (0, J.jsx)(
-                Q,
+              (0, q.jsx)(
+                Z,
                 {
                   name: e.match,
                   id: e.id,
@@ -587,8 +586,8 @@ function Pe(e) {
             ),
           D?.length > 0 &&
             D.map((e) =>
-              (0, J.jsx)(
-                Q,
+              (0, q.jsx)(
+                Z,
                 {
                   name: e.name,
                   id: e.packageid,
@@ -603,8 +602,8 @@ function Pe(e) {
             ),
           k?.length > 0 &&
             k.map((e) =>
-              (0, J.jsx)(
-                Q,
+              (0, q.jsx)(
+                Z,
                 {
                   name: e.name,
                   id: e.bundleid,
@@ -622,35 +621,35 @@ function Pe(e) {
     ],
   });
 }
-function Q(e) {
-  let { name: t, id: n, type: r, is_visible: i, fnSetItemID: a } = e,
-    [o] = ve(n, r, { include_assets: !0 }),
-    s = `#DailyDeals_HeaderArtMissing`;
+function Z(e) {
+  let { name: t, id: n, type: r, is_visible: a, fnSetItemID: o } = e,
+    [s] = ye(n, r, { include_assets: !0 }),
+    c = `#DailyDeals_HeaderArtMissing`;
   switch (r) {
     case 1:
-      s = `#DailyDeals_PackageHeaderArtMissing`;
+      c = `#DailyDeals_PackageHeaderArtMissing`;
       break;
     case 2:
-      s = `#DailyDeals_BundleHeaderArtMissing`;
+      c = `#DailyDeals_BundleHeaderArtMissing`;
   }
-  return (0, J.jsxs)(`div`, {
-    className: ke,
-    onClick: () => a(),
+  return (0, q.jsxs)(`div`, {
+    className: Ae,
+    onClick: () => o(),
     children: [
-      (0, J.jsx)(`div`, {
-        className: c(je, `AvatarImageCtn`),
-        children: (0, J.jsx)(`img`, {
-          src: o?.GetAssets()?.GetHeaderURL(),
-          className: Me,
-          alt: v(s),
+      (0, q.jsx)(`div`, {
+        className: i(Me, `AvatarImageCtn`),
+        children: (0, q.jsx)(`img`, {
+          src: s?.GetAssets()?.GetHeaderURL(),
+          className: Ne,
+          alt: y(c),
         }),
       }),
-      (0, J.jsxs)(`div`, {
-        className: Ae,
+      (0, q.jsxs)(`div`, {
+        className: je,
         children: [
-          !i &&
-            (0, J.jsxs)(`span`, {
-              children: [v(`#Sale_FeaturingHidden`), ` `],
+          !a &&
+            (0, q.jsxs)(`span`, {
+              children: [y(`#Sale_FeaturingHidden`), ` `],
             }),
           t,
           r == 1 ? ` (${n})` : ``,
@@ -659,55 +658,55 @@ function Q(e) {
     ],
   });
 }
-function Fe(e, n) {
-  let r = t(n);
-  return e ? e[r] : ``;
+function Ie(e, t) {
+  let n = a(t);
+  return e ? e[n] : ``;
 }
-function Ie(e, n, r) {
-  let i = t(n);
-  return e[i] != r && ((e[i] = r), !0);
+function Le(e, t, n) {
+  let r = a(t);
+  return e[r] != n && ((e[r] = n), !0);
 }
-function Le(e, n) {
-  let r = t(n);
-  return !!e?.[r];
-}
-function Re(e) {
-  if (!e) return 0;
-  let n = 0;
-  for (let r = 0; r < 32; ++r) e[t(r)] && (n += 1);
-  return n;
+function Re(e, t) {
+  let n = a(t);
+  return !!e?.[n];
 }
 function ze(e) {
-  let n = [];
-  for (let r = 0; r < 32; ++r) {
-    let i = t(r);
-    e[i] && n.push([i, e[i]]);
-  }
-  return n;
+  if (!e) return 0;
+  let t = 0;
+  for (let n = 0; n < 32; ++n) e[a(n)] && (t += 1);
+  return t;
 }
-var $ = `partnerevents/ajaxgetdraftandrecentsnippets`;
-function Be(e, t) {
-  return G({
+function Be(e) {
+  let t = [];
+  for (let n = 0; n < 32; ++n) {
+    let r = a(n);
+    e[r] && t.push([r, e[r]]);
+  }
+  return t;
+}
+var Q = `partnerevents/ajaxgetdraftandrecentsnippets`;
+function Ve(e, t) {
+  return W({
     queryKey: [`eventdraftrecent`, e, t],
-    queryFn: () => He(e, t),
-    select: Ue,
+    queryFn: () => Ue(e, t),
+    select: We,
     enabled: !!e,
   });
 }
-function Ve(e, t) {
-  return ce(Be(e, t));
+function He(e, t) {
+  return ue(Ve(e, t));
 }
-async function He(e, t) {
-  let n = new URLSearchParams({ clan_accountid: `` + e });
-  t && n.set(`rtime_oldest`, `` + t);
-  let r = `${a.PARTNER_BASE_URL}${$}?${n}`,
-    i = await fetch(r, { credentials: `include` });
-  if (!i.ok) throw Error(`${$} answered HTTP ${i.status}`);
-  let o = await i.json();
-  if (o?.success != 1) throw Error(`${$} failed with result ${o?.success}`);
+async function Ue(e, n) {
+  let r = new URLSearchParams({ clan_accountid: `` + e });
+  n && r.set(`rtime_oldest`, `` + n);
+  let i = `${t.PARTNER_BASE_URL}${Q}?${r}`,
+    a = await fetch(i, { credentials: `include` });
+  if (!a.ok) throw Error(`${Q} answered HTTP ${a.status}`);
+  let o = await a.json();
+  if (o?.success != 1) throw Error(`${Q} failed with result ${o?.success}`);
   return o.snippets ?? [];
 }
-function Ue(e) {
+function We(e) {
   return [...e].sort((e, t) =>
     e.hidden == t.hidden
       ? e.hidden && e.published != t.published
@@ -720,75 +719,75 @@ function Ue(e) {
         : 1,
   );
 }
-function We(e, t) {
-  let { data: n } = Ve(e, t);
+function Ge(e, t) {
+  let { data: n } = He(e, t);
   return n ?? null;
 }
-function Ge(e) {
+function Ke(e) {
   let { oEditableMessage: t } = e,
-    [n] = z(() => [t.GetStoreItemKey()]);
+    [n] = R(() => [t.GetStoreItemKey()]);
   return !n || n.item_type != `app`
-    ? (0, J.jsx)(`div`, {
-        className: W,
+    ? (0, q.jsx)(`div`, {
+        className: U,
         children: `Error: Major Update does not support anything but targeting app`,
       })
-    : (0, J.jsx)(Ke, { oEditableMessage: t, idKey: n });
+    : (0, q.jsx)(qe, { oEditableMessage: t, idKey: n });
 }
-function Ke(e) {
+function qe(e) {
   let { oEditableMessage: t, idKey: n } = e,
-    [r, i] = z(() => [t.GetUpdateEventClanAccountID(), t.GetUpdateEventGID()]),
-    { data: a } = C(w({ item_type: ue(n.item_type), id: n.id })),
-    s = (0, q.useMemo)(() => fe.InitFromClanID(r, o.EUNIVERSE), [r]),
+    [r, i] = R(() => [t.GetUpdateEventClanAccountID(), t.GetUpdateEventGID()]),
+    { data: a } = w(T({ item_type: fe(n.item_type), id: n.id })),
+    s = (0, K.useMemo)(() => f.InitFromClanID(r, o.EUNIVERSE), [r]),
     c = a?.type == 12 ? void 0 : a?.related_items?.parent_appid;
-  return (0, J.jsxs)(`div`, {
+  return (0, q.jsxs)(`div`, {
     children: [
-      (0, J.jsx)(qe, {
+      (0, q.jsx)($, {
         appid: c || n.id,
         selectedEventGID: i,
         fnSetUpdateEvent: t.SetUpdateEvent,
-        label: v(`#EventDropDown_MM_FeaturedEvent`),
-        tooltip: v(`#EventDropDown_MM_FeaturedEvent_ttip`),
+        label: y(`#EventDropDown_MM_FeaturedEvent`),
+        tooltip: y(`#EventDropDown_MM_FeaturedEvent_ttip`),
         strUrlLearnMore: `https://confluence.valve.org/display/SteamBiz/Steam+Promotions+Assets+Guide#SteamPromotionsAssetsGuide-MarketingMessageforUpdates`,
       }),
       !!r &&
-        (0, J.jsxs)(J.Fragment, {
+        (0, q.jsxs)(q.Fragment, {
           children: [
-            (0, J.jsx)(`a`, {
+            (0, q.jsx)(`a`, {
               href: `${o.COMMUNITY_BASE_URL}gid/${s.ConvertTo64BitString()}/partnerevents/edit/${i}`,
               target: `_blank`,
               children: `open event for edit`,
             }),
             `\xA0 \xA0`,
-            (0, J.jsx)(b, {
+            (0, q.jsx)(x, {
               toolTipContent: `Once the event is published, go here to verify it is not awaiting moderation review. Games in the moderator review queue are not visible in the library`,
-              children: (0, J.jsx)(`a`, {
+              children: (0, q.jsx)(`a`, {
                 href: `${o.STORE_BASE_URL}events_admin/?selectedTags=vo_marketing_message&excludedTags=mod_reviewed&excludedTags=auto_migrated`,
                 target: `_blank`,
                 children: `open event moderation tool`,
               }),
             }),
-            (0, J.jsx)(`br`, {}),
-            (0, J.jsx)(`br`, {}),
+            (0, q.jsx)(`br`, {}),
+            (0, q.jsx)(`br`, {}),
           ],
         }),
     ],
   });
 }
-function qe(e) {
+function $(e) {
   let {
       appid: t,
       selectedEventGID: n,
       fnSetUpdateEvent: r,
-      label: i,
-      tooltip: a,
-      strUrlLearnMore: s,
+      label: a,
+      tooltip: s,
+      strUrlLearnMore: c,
       bFilterOutDrafts: l,
     } = e,
-    u = ge(),
-    { clanInfo: d, bLoadingClanInfo: f } = ye(t),
-    h = We(d?.clanAccountID, u - 2592e3),
-    g = (0, q.useMemo)(() => (l ? h?.filter((e) => !e.hidden) : h), [h, l]),
-    _ = (0, q.useMemo)(
+    u = _e(),
+    { clanInfo: d, bLoadingClanInfo: f } = be(t),
+    p = Ge(d?.clanAccountID, u - 2592e3),
+    g = (0, K.useMemo)(() => (l ? p?.filter((e) => !e.hidden) : p), [p, l]),
+    _ = (0, K.useMemo)(
       () =>
         g
           ? g.map((e) => {
@@ -798,31 +797,31 @@ function qe(e) {
                   : `#EventDropDown_Hidden`
                 : `#EventDropDown_Visible`;
               return {
-                label: v(t, p(e.rtime32_start_time), e.event_name),
+                label: y(t, m(e.rtime32_start_time), e.event_name),
                 data: e,
               };
             })
           : [],
       [g],
     ),
-    b = g?.find((e) => e.gid === n);
+    v = g?.find((e) => e.gid === n);
   return !g && (f || d?.appid)
-    ? (0, J.jsx)(V, {
-        string: v(`#Loading`),
+    ? (0, q.jsx)(B, {
+        string: y(`#Loading`),
         size: `small`,
         position: `center`,
       })
     : !g || g.length == 0
-      ? (0, J.jsxs)(J.Fragment, {
+      ? (0, q.jsxs)(q.Fragment, {
           children: [
-            (0, J.jsxs)(S, {
-              children: [i, ` `, (0, J.jsx)(x, { tooltip: a })],
+            (0, q.jsxs)(C, {
+              children: [a, ` `, (0, q.jsx)(S, { tooltip: s })],
             }),
-            (0, J.jsx)(`div`, {
-              className: c(W, `ErrorCtn`),
-              children: y(
+            (0, q.jsx)(`div`, {
+              className: i(U, `ErrorCtn`),
+              children: b(
                 `#EventDropDown_NoEventFound`,
-                (0, J.jsx)(`a`, {
+                (0, q.jsx)(`a`, {
                   href: `${o.COMMUNITY_BASE_URL}ogg/${t}/partnerevents`,
                   target: `_blank`,
                 }),
@@ -830,21 +829,21 @@ function qe(e) {
             }),
           ],
         })
-      : (0, J.jsxs)(J.Fragment, {
+      : (0, q.jsxs)(q.Fragment, {
           children: [
-            !!s &&
-              (0, J.jsx)(`a`, {
-                href: s,
+            !!c &&
+              (0, q.jsx)(`a`, {
+                href: c,
                 target: `_blank`,
                 style: { float: `right` },
-                children: v(
+                children: y(
                   `#DiscountDashboard_DetailView_BatchDiscount_MaxDiscountDocumentationLink`,
                 ),
               }),
-            (0, J.jsx)(m, {
-              label: i,
-              tooltip: a,
-              selectedOption: b,
+            (0, q.jsx)(h, {
+              label: a,
+              tooltip: s,
+              selectedOption: v,
               onChange: (e) => r(d.clanAccountID, e.data.gid),
               rgOptions: _,
             }),
@@ -852,22 +851,22 @@ function qe(e) {
         });
 }
 export {
-  Ce as _,
-  Fe as a,
-  ze as c,
-  je as d,
-  Ee as f,
-  X as g,
-  Se as h,
-  Re as i,
-  Pe as l,
-  xe as m,
-  qe as n,
-  Le as o,
-  De as p,
-  Ve as r,
-  Ie as s,
-  Ge as t,
-  Me as u,
-  G as v,
+  we as _,
+  Ie as a,
+  Be as c,
+  Me as d,
+  De as f,
+  Y as g,
+  Ce as h,
+  ze as i,
+  Fe as l,
+  Se as m,
+  $ as n,
+  Re as o,
+  Oe as p,
+  He as r,
+  Le as s,
+  Ke as t,
+  Ne as u,
+  W as v,
 };

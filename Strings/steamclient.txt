@@ -182,6 +182,7 @@
  --force
  --label
  --openvr
+ --openvr_steaminput
  --relay
  --sdr_config
  --settingsdata
@@ -3019,6 +3020,7 @@ $bucketdir/steam_pipeline_cache.foz;$bucketdir/steamapp_pipeline_cache.foz
 ../common/hiddevices.cpp
 ../common/hiddevicesdl.cpp
 ../common/hiddevicesdl.h
+../common/hiddevicesteamvr.cpp
 ../common/html/chrome_ipc_client.cpp
 ../common/html/chrome_ipc_shared.cpp
 ../common/http.cpp
@@ -19089,6 +19091,7 @@ Failed to forget bond for %u.%u because it's already invalid\n
 Failed to forget bond for %u.%u: %u\n
 Failed to forget dongle bond for %u because it's already invalid\n
 Failed to fork process
+Failed to get Chip ID - skipping controller identification.\n
 Failed to get IAutomaticUpdates
 Failed to get ISystemInformation
 Failed to get IUpdateDownloader
@@ -29271,6 +29274,13 @@ SteamVProf::CVProfile::Validate(CValidator&, char const*)
 SteamVProf::CVProfile::~CVProfile()
 SteamVR Sample
 SteamVR Virtualized Controller uses generic hid protocol handler\n
+SteamVR controller read buffer too small
+SteamVR controller: %s %s input report, version %u: left %s, right %s\n
+SteamVR controller: %s device haptic write failed (only logged once)\n
+SteamVR controller: %s device read returned %d, disconnecting after %u reports\n
+SteamVR controller: creating abstraction for %s device '%s' %04x/%04x, caps %llx\n
+SteamVR controller: ignoring unexpected %s input report: %d bytes, type %u, version %u (expected %u bytes, type %u, version %u-%u, only logged once)\n
+SteamVR controller: local device setup failed, VR manager isn't initialized\n
 SteamVRDevices
 SteamVRSupport
 SteamVirtualGamepadInfo
@@ -34806,7 +34816,6 @@ cef_log.previous.txt
 cef_log.txt
 cegpublickey
 ceil
-ceilf
 cellid
 cellmap
 center_trackpad
@@ -37144,6 +37153,7 @@ firmware-debug1
 firmware-missing
 firmware_node/path
 firmware_revision
+first
 first num too large
 first octet invalid
 first reliable streampos
@@ -38284,6 +38294,7 @@ handle-volume-up
 handle-wait
 handle=0x%.16llx\n
 handler
+hands changed in
 handshake failure
 haptic_click_gain_modifier
 haptic_intensity
@@ -43309,7 +43320,7 @@ nRichPresenceUploadThrottleSecs
 nRowCount == 0
 nSDR_POPID
 nSRecord
-nScanCode < V_ARRAYSIZE( s_HidToXKeySym)
+nScanCode < V_ARRAYSIZE( s_HidToXKeySym )
 nScore >= 0 || m_vecAvailableTransports.size() == 1
 nSegBegin < nSegEnd
 nSeq >= GetSeqStart() && nSeq <= GetSeqEnd()
@@ -46931,7 +46942,7 @@ stderr
 stdin
 stdout
 steam
-steam Nov 24 2026 22:23:31
+steam Dec  3 2026 00:14:55
 steam-runtime-launch-client
 steam-runtime-launch-client --alongside-steam --
 steam-runtime-launch-client --alongside-steam -- bash -c "for i in \`xrandr | grep ' connected' | cut -d' ' -f1 | xargs\`; do xrandr --output \$i --gamma %f:%f:%f; done" &

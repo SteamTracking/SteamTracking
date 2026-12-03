@@ -2,15 +2,15 @@
  ****/
 
 import {
-  Pt as e,
+  At as e,
   W as t,
-  d as n,
-  g as r,
-  k as i,
-  nt as a,
-  r as o,
+  cn as n,
+  j as r,
+  rt as i,
+  vt as a,
+  z as o,
 } from "./chunk~de7f2df91c.js";
-import { U as s, s as c } from "./chunk~bd90a5fce7.js";
+import { G as s, l as c } from "./chunk~25a6634263.js";
 import {
   Aa as l,
   Ha as u,
@@ -115,8 +115,8 @@ function Ge(e) {
         e == 12 ||
         e == 14;
 }
-var K = e(a(), 1),
-  q = t(),
+var K = n(e(), 1),
+  q = a(),
   J = 6;
 function Ke(e) {
   let { id: t, bHideInLibraryApps: n } = e,
@@ -223,9 +223,9 @@ function Et(e) {
   let {
     capsules_per_row: t,
     is_generic: n,
-    is_generic_trailer: r,
-    is_event_dash_row: i,
-    is_trailer_carousel: a,
+    is_generic_trailer: i,
+    is_event_dash_row: a,
+    is_trailer_carousel: o,
     is_spotlights: s,
     is_item_browser: c,
     is_maincap: l,
@@ -237,12 +237,12 @@ function Et(e) {
   if (typeof m == `string`)
     return (0, q.jsx)($, {
       children: (0, q.jsx)(`div`, {
-        className: o(Ye, Xe),
+        className: r(Ye, Xe),
         children: [0, 1, 2, 3, 4].map((e) =>
           (0, q.jsx)(
             `div`,
             {
-              className: o(Ze, m === `tall_capsule` && `RDPLi3Xo-Mk-`),
+              className: r(Ze, m === `tall_capsule` && `RDPLi3Xo-Mk-`),
               children: (0, q.jsx)(`div`, { className: Y }),
             },
             e,
@@ -271,14 +271,14 @@ function Et(e) {
         children: (0, q.jsx)(`div`, { className: X }),
       }),
     });
-  if (r)
+  if (i)
     return (0, q.jsx)($, {
       children: (0, q.jsx)(`div`, {
         className: $e,
         children: (0, q.jsx)(`div`, { className: X }),
       }),
     });
-  if (a)
+  if (o)
     return (0, q.jsxs)($, {
       children: [
         (0, q.jsxs)(`div`, {
@@ -301,18 +301,18 @@ function Et(e) {
           }),
       ],
     });
-  if (i)
+  if (a)
     return (0, q.jsx)($, {
       children: (0, q.jsxs)(`div`, {
         className: ut,
         children: [
-          (0, q.jsx)(`div`, { className: o(dt, Y) }),
+          (0, q.jsx)(`div`, { className: r(dt, Y) }),
           (0, q.jsxs)(`div`, {
-            className: o(ft),
+            className: r(ft),
             children: [
-              (0, q.jsx)(`div`, { className: o(pt, Y) }),
-              (0, q.jsx)(`div`, { className: o(mt, Y) }),
-              (0, q.jsx)(`div`, { className: o(ht, Y) }),
+              (0, q.jsx)(`div`, { className: r(pt, Y) }),
+              (0, q.jsx)(`div`, { className: r(mt, Y) }),
+              (0, q.jsx)(`div`, { className: r(ht, Y) }),
             ],
           }),
         ],
@@ -338,17 +338,17 @@ function Et(e) {
   if (l)
     return (0, q.jsx)($, {
       children: (0, q.jsxs)(`div`, {
-        className: o({ [St]: !0, [void 0]: u }),
+        className: r({ [St]: !0, [void 0]: u }),
         children: [
           (0, q.jsx)(`div`, { className: Y }),
           (0, q.jsxs)(`div`, {
-            className: o(ft),
+            className: r(ft),
             children: [
-              (0, q.jsx)(`div`, { className: o(pt, Y) }),
-              (0, q.jsx)(`div`, { className: o(mt, Y) }),
-              (0, q.jsx)(`div`, { className: o(Ct, Y) }),
-              (0, q.jsx)(`div`, { className: o(wt, Y) }),
-              (0, q.jsx)(`div`, { className: o(Tt, Y) }),
+              (0, q.jsx)(`div`, { className: r(pt, Y) }),
+              (0, q.jsx)(`div`, { className: r(mt, Y) }),
+              (0, q.jsx)(`div`, { className: r(Ct, Y) }),
+              (0, q.jsx)(`div`, { className: r(wt, Y) }),
+              (0, q.jsx)(`div`, { className: r(Tt, Y) }),
             ],
           }),
         ],
@@ -359,8 +359,8 @@ function Et(e) {
       children: (0, q.jsxs)(`div`, {
         className: yt,
         children: [
-          (0, q.jsx)(`div`, { className: o(bt, Y) }),
-          (0, q.jsx)(`div`, { className: o(xt, Y) }),
+          (0, q.jsx)(`div`, { className: r(bt, Y) }),
+          (0, q.jsx)(`div`, { className: r(xt, Y) }),
         ],
       }),
     });
@@ -417,7 +417,7 @@ function Et(e) {
               className: it,
               children: [
                 (0, q.jsxs)(`div`, {
-                  className: o(Z, Q),
+                  className: r(Z, Q),
                   children: [
                     (0, q.jsx)(`div`, { className: Y }),
                     (0, q.jsx)(`div`, { className: Y }),
@@ -425,7 +425,7 @@ function Et(e) {
                   ],
                 }),
                 (0, q.jsxs)(`div`, {
-                  className: o(Z, Q),
+                  className: r(Z, Q),
                   children: [
                     (0, q.jsx)(`div`, { className: Y }),
                     (0, q.jsx)(`div`, { className: Y }),
@@ -440,14 +440,14 @@ function Et(e) {
               className: it,
               children: [
                 (0, q.jsxs)(`div`, {
-                  className: o(Z, at),
+                  className: r(Z, at),
                   children: [
                     (0, q.jsx)(`div`, { className: Y }),
                     (0, q.jsx)(`div`, { className: Y }),
                   ],
                 }),
                 (0, q.jsxs)(`div`, {
-                  className: o(Z, Q),
+                  className: r(Z, Q),
                   children: [
                     (0, q.jsx)(`div`, { className: Y }),
                     (0, q.jsx)(`div`, { className: Y }),
@@ -462,14 +462,14 @@ function Et(e) {
             className: ot,
             children: [
               (0, q.jsxs)(`div`, {
-                className: o(Z, at),
+                className: r(Z, at),
                 children: [
                   (0, q.jsx)(`div`, { className: Y }),
                   (0, q.jsx)(`div`, { className: Y }),
                 ],
               }),
               (0, q.jsxs)(`div`, {
-                className: o(Z, Q),
+                className: r(Z, Q),
                 children: [
                   (0, q.jsx)(`div`, { className: Y }),
                   (0, q.jsx)(`div`, { className: Y }),
@@ -477,7 +477,7 @@ function Et(e) {
                 ],
               }),
               (0, q.jsxs)(`div`, {
-                className: o(Z, st),
+                className: r(Z, st),
                 children: [
                   (0, q.jsx)(`div`, { className: Y }),
                   (0, q.jsx)(`div`, { className: Y }),
@@ -491,7 +491,7 @@ function Et(e) {
 }
 function $(e) {
   return (0, q.jsx)(p, {
-    className: o(Je, e.className),
+    className: r(Je, e.className),
     focusableIfEmpty: !0,
     children: e.children,
   });
@@ -540,9 +540,9 @@ function At(e) {
   let {
       id: t,
       bShowDemoButton: n,
-      bShowPurchaseOptionsButton: r,
-      fnOnPurchaseOptionsClick: i,
-      bHidePrice: a,
+      bShowPurchaseOptionsButton: i,
+      fnOnPurchaseOptionsClick: a,
+      bHidePrice: o,
       bShowDeckCompatibilityDialog: s,
       eHardwareCompatibilityDisplay: c,
       className: u,
@@ -577,24 +577,24 @@ function At(e) {
     });
   }
   return (0, q.jsxs)(`div`, {
-    className: o(le, u),
+    className: r(le, u),
     children: [
       T,
       (0, q.jsxs)(`div`, {
         className: ge,
         children: [
           !!w && (0, q.jsx)(k, { id: t, className: `R0sGSaFdUWo-` }),
-          !a &&
+          !o &&
             p.type !== 1 &&
             (0, q.jsxs)(q.Fragment, {
               children: [
-                !(!r || p.is_free) &&
-                  (0, q.jsx)(jt, { fnOnPurchaseOptionsClick: i }),
+                !(!i || p.is_free) &&
+                  (0, q.jsx)(jt, { fnOnPurchaseOptionsClick: a }),
                 !(!d || p.is_free) &&
                   (0, q.jsx)(H, { id: t, className: `CartBtn` }),
               ],
             }),
-          !a && (0, q.jsx)(De, { id: t }),
+          !o && (0, q.jsx)(De, { id: t }),
           v && (0, q.jsx)(G, { id: t, compatibility: b }),
         ],
       }),
@@ -613,7 +613,7 @@ function jt(e) {
 function Mt(e) {
   let {
       id: t,
-      type: r,
+      type: n,
       bShowDemoButton: a,
       bPreferDemoStorePage: l,
       bHidePrice: u,
@@ -629,7 +629,7 @@ function Mt(e) {
       bIsMarketingMessage: x,
       bPreferAssetWithoutOverride: S,
     } = e,
-    w = Ue(t, r),
+    w = Ue(t, n),
     [T, E] = (0, K.useState)(!1),
     te = Ie(),
     { data: k, isPending: de } = O(w),
@@ -639,7 +639,7 @@ function Mt(e) {
     _e = Le(w),
     N = (0, K.useRef)(null),
     [P, Te] = (0, K.useState)(!1),
-    F = n(),
+    F = o(),
     [I, R] = (0, K.useState)(!1);
   ((0, K.useEffect)(() => {
     if (!I) {
@@ -674,7 +674,7 @@ function Mt(e) {
     qe = F || !j?.is_coming_soon || J,
     [Je, Y] = ie(ee, v);
   return (0, q.jsxs)(p, {
-    className: o({ [ye]: !0, [void 0]: h, StoreSaleWidgetOuterContainer: !0 }),
+    className: r({ [ye]: !0, [void 0]: h, StoreSaleWidgetOuterContainer: !0 }),
     "flow-children": `grid`,
     navEntryPreferPosition: s.PREFERRED_CHILD,
     autoFocus: y,
@@ -685,13 +685,13 @@ function Mt(e) {
         appid: W && `appid` in w ? w.appid : void 0,
         children: (0, q.jsxs)(c, {
           onClick: x ? b : void 0,
-          className: o({ [ne]: !0, [re]: !0, [Pe]: x }),
+          className: r({ [ne]: !0, [re]: !0, [Pe]: x }),
           ...He(k, te, F, !!l, void 0, b),
           preferredFocus: H,
           onFocusWithin: F ? R : void 0,
           children: [
             (0, q.jsx)(`div`, {
-              className: o(be),
+              className: r(be),
               children: (0, q.jsx)(Nt, {
                 id: Ee,
                 strURL: z,
@@ -718,12 +718,12 @@ function Mt(e) {
               }),
             }),
             (0, q.jsxs)(`div`, {
-              className: o({ [ae]: !0, [ke]: H }),
+              className: r({ [ae]: !0, [ke]: H }),
               children: [
                 !(!W || b) &&
                   (0, q.jsx)(pe, {
                     id: w,
-                    classOverride: o(`x33TRfA9NLE-`, `WishlistButton`),
+                    classOverride: r(`x33TRfA9NLE-`, `WishlistButton`),
                     snr: Ae,
                   }),
                 (0, q.jsx)(`div`, {
@@ -733,7 +733,7 @@ function Mt(e) {
                     target: i.IN_CLIENT ? void 0 : `_blank`,
                     onClick: b,
                     children: (0, q.jsx)(`div`, {
-                      className: o(ue, `StoreSaleWidgetTitle`),
+                      className: r(ue, `StoreSaleWidgetTitle`),
                       children: Ge,
                     }),
                   }),
@@ -830,16 +830,16 @@ function Pt(e) {
 function Ft(e) {
   let { id: t } = e,
     { data: n } = O(t),
-    { data: r } = C(t),
-    { data: i } = T(t),
-    { data: a } = L();
-  if (!n || !i || !i.short_description || !a) return null;
-  let s = r?.discount_pct || 0,
+    { data: i } = C(t),
+    { data: a } = T(t),
+    { data: o } = L();
+  if (!n || !a || !a.short_description || !o) return null;
+  let s = i?.discount_pct || 0,
     c = n.included_appids?.length || 0,
-    l = n.included_appids?.filter((e) => a?.has(e))?.length || 0,
-    u = i.short_description,
+    l = n.included_appids?.filter((e) => o?.has(e))?.length || 0,
+    u = a.short_description,
     d = n.item_type == 1 && c == 1,
-    f = n.item_type == 2 && !!r?.must_purchase_as_set;
+    f = n.item_type == 2 && !!i?.must_purchase_as_set;
   return (
     (n.item_type == 2 || (n.item_type == 1 && !d)) &&
       (u =
@@ -849,7 +849,7 @@ function Ft(e) {
             ? h(`#Sale_BundleSave_WithDiscount`, s, c)
             : h(`#Sale_BundleSave`, c)),
     (0, q.jsx)(`div`, {
-      className: o(A, `StoreSaleWidgetShortDesc`),
+      className: r(A, `StoreSaleWidgetShortDesc`),
       children:
         u.startsWith(`#`) && u.indexOf(` `) == -1
           ? (0, q.jsx)(`span`, {
@@ -879,34 +879,34 @@ var It = `yFKurY5xd-8-`,
   Kt = `L-E-bGfH1Sw-`,
   qt = `-pV6HCIaaqM-`,
   Jt = `MUbRKQFMT7E-`;
-function Yt(e, t, n) {
+function Yt(e, n, r) {
   return {
-    queryKey: Xt(n),
-    enabled: !!n?.GID,
+    queryKey: Xt(r),
+    enabled: !!r?.GID,
     queryFn: async () => {
-      if (!n) return null;
-      let i = n.appid
-          ? await e.ensureQueryData(S(t, { appid: n.appid }))
+      if (!r) return null;
+      let i = r.appid
+          ? await e.ensureQueryData(S(n, { appid: r.appid }))
           : null,
-        a = await e.ensureQueryData(R(n.clanSteamID.GetAccountID(), e));
-      if (n.appid) {
+        a = await e.ensureQueryData(R(r.clanSteamID.GetAccountID(), e));
+      if (r.appid) {
         if (i) {
           if (i.all_ages_screenshots && i.all_ages_screenshots.length > 0) {
             let e = Number(
-              n.bOldAnnouncement
-                ? n.AnnouncementGID
-                : n.GID == null
+              r.bOldAnnouncement
+                ? r.AnnouncementGID
+                : r.GID == null
                   ? 0
-                  : n.GID,
+                  : r.GID,
             );
             return (
               (e %= i.all_ages_screenshots.length),
-              `${r.STORE_ITEM_BASE_URL}${i.all_ages_screenshots[e].filename}`
+              `${t.STORE_ITEM_BASE_URL}${i.all_ages_screenshots[e].filename}`
             );
           }
         } else return ``;
       }
-      return n.GetEventType() != 36 &&
+      return r.GetEventType() != 36 &&
         a &&
         ((a.is_creator_home && !a.is_ogg) || a.is_curator)
         ? (a.avatar_full_url ?? null)
@@ -925,35 +925,35 @@ function Zt(e, t, n, r = V.full, i = !0) {
 function Qt(e, t, n, r = V.full, i = !0) {
   return [`useEventImageURLWithFallback`, e?.GID, t, n, r, i];
 }
-function $t(e, t, n, i, a, o = V.full, s = !0) {
+function $t(e, n, r, i, a, o = V.full, s = !0) {
   return {
-    queryKey: Qt(n, i, a, o, s),
-    enabled: !!n?.GID,
-    initialData: () => en(n, i, a, o, s),
+    queryKey: Qt(r, i, a, o, s),
+    enabled: !!r?.GID,
+    initialData: () => en(r, i, a, o, s),
     queryFn: async () => {
-      if (!n) return null;
-      let c = en(n, i, a, o, s);
+      if (!r) return null;
+      let c = en(r, i, a, o, s);
       if (c) return c;
-      let l = await e.ensureQueryData(R(n.clanSteamID.GetAccountID(), e));
+      let l = await e.ensureQueryData(R(r.clanSteamID.GetAccountID(), e));
       if (i == `capsule`) {
-        let i = n.appid;
+        let i = r.appid;
         if (!i && l && ((l.is_creator_home && !l.is_ogg) || l.is_curator)) {
-          if (n.jsondata?.referenced_appids?.length)
-            i = n.jsondata.referenced_appids[0];
+          if (r.jsondata?.referenced_appids?.length)
+            i = r.jsondata.referenced_appids[0];
           else return l.avatar_full_url ?? null;
         }
-        let a = await e.ensureQueryData(b(t, { appid: i }));
+        let a = await e.ensureQueryData(b(n, { appid: i }));
         return a
           ? (B(a, `main_capsule`) ?? null)
           : l?.avatar_full_url
             ? l.avatar_full_url
-            : `${r.STORE_ITEM_BASE_URL}steam/apps/${i}/header.jpg`;
+            : `${t.STORE_ITEM_BASE_URL}steam/apps/${i}/header.jpg`;
       }
       return i == `background` &&
         l &&
         ((l.is_creator_home && !l.is_ogg) || l.is_curator)
         ? (l.creator_page_bg_url ?? null)
-        : await e.ensureQueryData(Yt(e, t, n));
+        : await e.ensureQueryData(Yt(e, n, r));
     },
   };
 }

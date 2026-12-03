@@ -10,28 +10,28 @@ import {
   ut as a,
 } from "./chunk~01cfc309bf.js";
 import {
-  X as o,
-  Xu as s,
-  Yb as c,
-  Zy as l,
-  bx as u,
-  kx as d,
-  ut as f,
-  vx as p,
-  yy as m,
+  Cx as o,
+  Cy as s,
+  Mx as c,
+  Qb as l,
+  Qy as u,
+  Z as d,
+  dt as f,
+  ed as p,
+  xx as m,
 } from "./main.js";
 var h = e(n()),
   g = e(i()),
   _ = e(t()),
   v = `nicknames`;
 function y(e) {
-  let t = m(),
+  let t = s(),
     { data: n, isLoading: i } = r({
       queryKey: [v],
       queryFn: async () => {
         let e = new Map();
-        if (u.logged_in) {
-          let n = d.Init(o),
+        if (o.logged_in) {
+          let n = c.Init(d),
             r = (await f.GetNicknameList(t, n)).Body().toObject();
           r?.nicknames &&
             r.nicknames.length > 0 &&
@@ -46,14 +46,14 @@ function y(e) {
 }
 async function b(e) {
   if (!e || e.length == 0) return [];
-  let t = c() == `community` ? p.COMMUNITY_BASE_URL : p.STORE_BASE_URL;
+  let t = l() == `community` ? m.COMMUNITY_BASE_URL : m.STORE_BASE_URL;
   if (e.length == 1) {
     let n = { accountid: e[0], origin: self.origin },
       r = await h.default.get(`${t}actions/ajaxgetavatarpersona`, {
         params: n,
       });
     if (!r || r.status != 200 || r.data?.success != 1 || !r.data?.userinfo)
-      throw `Load single avatar/persona failed ${s(r).strErrorMsg}`;
+      throw `Load single avatar/persona failed ${p(r).strErrorMsg}`;
     return [r.data.userinfo];
   }
   {
@@ -62,11 +62,11 @@ async function b(e) {
         params: n,
       });
     if (!r || r.status != 200 || r.data?.success != 1 || !r.data?.userinfos)
-      throw `Load single avatar/persona failed ${s(r).strErrorMsg}`;
+      throw `Load single avatar/persona failed ${p(r).strErrorMsg}`;
     let i = new Map();
     return (
       r.data.userinfos.forEach((e) =>
-        i.set(new l(e.steamid).GetAccountID(), e),
+        i.set(new u(e.steamid).GetAccountID(), e),
       ),
       e.map((e) => i.get(e))
     );
@@ -93,7 +93,7 @@ function T(e) {
         return (
           n.forEach((e) => {
             if (e instanceof Error) return;
-            let n = [S, new l(e.steamid).GetAccountID()];
+            let n = [S, new u(e.steamid).GetAccountID()];
             t.setQueryData(n, e);
           }),
           n

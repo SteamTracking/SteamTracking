@@ -4,13 +4,13 @@
 import { o as e } from "./chunk~f025431ab0.js";
 import { It as t, dt as n } from "./chunk~01cfc309bf.js";
 import {
-  $c as r,
-  Kc as i,
-  Zt as a,
-  gl as o,
-  nd as s,
-  rx as c,
-  sy as l,
+  Qt as r,
+  Xc as i,
+  bl as a,
+  dy as o,
+  od as s,
+  ox as c,
+  rl as l,
 } from "./main.js";
 var u = e(t(), 1),
   d = n();
@@ -28,21 +28,21 @@ function p(e) {
       fnGetIDOverride: r,
       fnHoverState: i,
       disableScreenshots: a,
-      children: o,
+      children: s,
     } = e,
-    s = u.useRef(null),
-    c = u.useCallback(
+    c = u.useRef(null),
+    l = u.useCallback(
       (e) => {
         let n = f(t);
         n &&
           (i && i(!0),
           window.GameHover &&
-            (s.current &&
+            (c.current &&
               a &&
-              (s.current.dataset.hoverDisableScreenshots = `true`),
-            window.GameHover(r ? r() : s.current, e, `global_hover`, {
+              (c.current.dataset.hoverDisableScreenshots = `true`),
+            window.GameHover(r ? r() : c.current, e, `global_hover`, {
               type: n,
-              id: l(t).id,
+              id: o(t).id,
               v6: 1,
             })));
       },
@@ -53,37 +53,37 @@ function p(e) {
         f(t) &&
           (i && e.relatedTarget && i(!1),
           window.HideGameHover &&
-            window.HideGameHover(r ? r() : s.current, e, `global_hover`));
+            window.HideGameHover(r ? r() : c.current, e, `global_hover`));
       },
       [t, i, r],
     );
   return (0, d.jsx)(`div`, {
-    ref: s,
+    ref: c,
     className: n,
-    onMouseEnter: c,
+    onMouseEnter: l,
     onMouseLeave: p,
-    onFocus: c,
+    onFocus: l,
     onBlur: p,
-    children: o,
+    children: s,
   });
 }
 function m(e) {
   let { id: t, strExtraParams: n, fnOnClickOverride: u, strOverrideURL: m } = e,
     h = s(),
-    g = a(),
-    _ = r(
+    g = r(),
+    _ = l(
       m ||
         (t && `creatorid` in t
-          ? i(`${c.STORE_BASE_URL}curator/${l(t).id}${n ? `?${n}` : ``}`, h, g)
+          ? i(`${c.STORE_BASE_URL}curator/${o(t).id}${n ? `?${n}` : ``}`, h, g)
           : i(
-              `${c.STORE_BASE_URL}${f(t)}/${l(t).id}${n ? `?${n}` : ``}`,
+              `${c.STORE_BASE_URL}${f(t)}/${o(t).id}${n ? `?${n}` : ``}`,
               h,
               g,
             )),
     );
   return (0, d.jsx)(p, {
     ...e,
-    children: (0, d.jsx)(o, {
+    children: (0, d.jsx)(a, {
       className: e.className,
       href: u ? void 0 : _,
       target: c.IN_CLIENT || u ? void 0 : `_blank`,

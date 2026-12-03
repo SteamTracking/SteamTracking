@@ -280,7 +280,6 @@ import {
   _,
   _,
   _,
-  _,
 } from "./main.js";
 function _(_, _) {
   return {
@@ -373,12 +372,9 @@ async function _(_, _) {
 var _;
 function _() {
   let _ = _();
-  if (_) return _.GetServiceTransport();
-  if (!_) {
-    let _ = _(`read_inventory_token`, `application_config`);
-    _ = _(_ ? new _(_.WEBAPI_BASE_URL, _) : _());
-  }
-  return _.GetServiceTransport();
+  return _
+    ? _.GetServiceTransport()
+    : ((_ ||= _(new _(_.WEBAPI_BASE_URL))), _.GetServiceTransport());
 }
 async function _(_) {
   return _(_(), _);
@@ -1734,12 +1730,9 @@ async function _(_, _, _, _) {
 var _;
 function _() {
   let _ = _();
-  if (_) return _.GetServiceTransport();
-  if (!_) {
-    let _ = _(`loyalty_webapi_token`, `application_config`);
-    _ = _(_ ? new _(_.WEBAPI_BASE_URL, _) : _());
-  }
-  return _.GetServiceTransport();
+  return _
+    ? _.GetServiceTransport()
+    : ((_ ||= _(new _(_.WEBAPI_BASE_URL))), _.GetServiceTransport());
 }
 async function _(_) {
   return _(_(), _);

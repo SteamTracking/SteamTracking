@@ -1,5 +1,5 @@
 import { _, _, _, _, _, _, _, _, _, _, _ } from "./chunk~de7f2df91c.js";
-import { _, _, _, _, _, _ } from "./chunk~bd90a5fce7.js";
+import { _, _, _, _, _, _, _ } from "./chunk~25a6634263.js";
 import {
   _,
   _,
@@ -84,7 +84,6 @@ import { _ } from "./chunk~ede3e357a2.js";
 import "./chunk~a825a84845.js";
 import { _ } from "./chunk~7b4b9eb713.js";
 import { _ } from "./chunk~b0a84aab1b.js";
-import { _ } from "./chunk~25a6634263.js";
 import { _, _ } from "./chunk~fc8a9e4879.js";
 import { _ } from "./chunk~9d71b14b50.js";
 import { _, _, _, _, _, _ } from "./chunk~0aa5028ef4.js";
@@ -2594,9 +2593,9 @@ function _(_, _) {
       };
     case 11:
       return {
-        sHeader: ``,
-        sTitle: ``,
-        bUrgent: !1,
+        sHeader: _(`#Dashboard_UpcomingEvents_EventType_IdentityVerification`),
+        sTitle: _(`#Dashboard_UpcomingEvents_EventType_IdentityVerification`),
+        bUrgent: !0,
         element: (0, _.jsx)(_, {
           deadline: _,
           json: _,
@@ -2792,16 +2791,16 @@ function _(_) {
   let { deadline: _, json: _ } = _,
     _ = `${_.PARTNER_BASE_URL}kycrequirement/view/${_.partnerid}/${_.gid}`,
     _ = _(),
-    _ = `You have a KYC requirement`;
+    _ = _(`#PartnerDeadline_KYCRequirement_Body`);
   return (
     _ ||
-      (_ += ` ` + _(`#PartnerDeadline_TaxRequirement_ActualAuthorityRequired`)),
+      (_ += ` ` + _(`#PartnerDeadline_KYCRequirement_ActualAuthorityRequired`)),
     (0, _.jsx)(_, {
-      title: `KYC Requirement`,
+      title: _(`#PartnerDeadline_KYCRequirement_Title`),
       body: _,
       rightCol: (0, _.jsx)(_, {
         url: _,
-        children: _(`#PartnerDeadline_TaxRequirement_ButtonViewDetails`),
+        children: _(`#PartnerDeadline_KYCRequirement_ButtonViewDetails`),
       }),
     })
   );

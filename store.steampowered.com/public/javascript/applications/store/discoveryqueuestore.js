@@ -5,20 +5,20 @@ import { o as e } from "./chunk~f025431ab0.js";
 import { It as t, Ot as n, kt as r } from "./chunk~01cfc309bf.js";
 import { n as i, t as a } from "./chunk~e867464c75.js";
 import {
-  $x as o,
-  Dy as s,
-  Kb as c,
-  My as l,
-  Pl as u,
-  Qy as d,
-  Vl as f,
-  bx as p,
-  dt as m,
-  ft as h,
-  kx as g,
-  ky as _,
-  lx as v,
-  qb as y,
+  Cx as o,
+  Gl as s,
+  Iy as c,
+  Mx as l,
+  Ny as u,
+  Rl as d,
+  Xb as f,
+  Yb as p,
+  ft as m,
+  fx as h,
+  jy as g,
+  nS as _,
+  pt as v,
+  tb as y,
 } from "./main.js";
 var b = e(t());
 function x(e, t) {
@@ -82,7 +82,7 @@ var w = class e {
     let n = x(e, t);
     return (
       this.m_mapInClientCompletedCallback.has(n) ||
-        this.m_mapInClientCompletedCallback.set(n, new o()),
+        this.m_mapInClientCompletedCallback.set(n, new _()),
       this.m_mapInClientCompletedCallback.get(n)
     );
   }
@@ -90,7 +90,7 @@ var w = class e {
     let n = x(e, t);
     return (
       this.m_mapExhuastedCallback.has(n) ||
-        this.m_mapExhuastedCallback.set(n, c(!1)),
+        this.m_mapExhuastedCallback.set(n, p(!1)),
       this.m_mapExhuastedCallback.get(n)
     );
   }
@@ -103,8 +103,8 @@ var w = class e {
     if (!this.m_transport) return 2;
     try {
       let i = m(this.m_transport, e, t, n);
-      t && (await d.invalidateQueries({ queryKey: i.queryKey }));
-      let a = await d.fetchQuery(i);
+      t && (await y.invalidateQueries({ queryKey: i.queryKey }));
+      let a = await y.fetchQuery(i);
       return (
         this.m_mapDiscoveryQueues.set(r, a),
         a.exhausted
@@ -151,23 +151,23 @@ var w = class e {
           i,
           (this.m_mapSkippedAppCount.get(i) || 0) + 1,
         ));
-      let s = g.Init(_);
+      let s = l.Init(u);
       if (
         (s.Body().set_appid(e),
         s.Body().set_queue_type(t),
         (n?.nSaleTagID || n?.strContentHubType) &&
-          s.Body().set_store_page_filter(h(n, !0)),
+          s.Body().set_store_page_filter(v(n, !0)),
         !this.m_transport)
       ) {
         (console.warn(`Error`, `no transport`, `failed to skip appid `, e),
           this.m_mapSkippedApps.delete(r));
         return;
       }
-      let c = (
-        await l.SkipDiscoveryQueueItem(this.m_transport, s)
+      let d = (
+        await c.SkipDiscoveryQueueItem(this.m_transport, s)
       ).GetEResult();
-      c != 1 && c != 29
-        ? (console.warn(`Error`, c, `failed to skip appid `, e),
+      d != 1 && d != 29
+        ? (console.warn(`Error`, d, `failed to skip appid `, e),
           this.m_mapSkippedApps.delete(r))
         : o && this.MarkDiscoveryQueueCompleted(t, n);
     }
@@ -184,12 +184,12 @@ var w = class e {
   }
   async LoadSkippedApps(e, t) {
     x(e, t);
-    let n = g.Init(s);
+    let n = l.Init(g);
     if (
-      (n.Body().set_steamid(p.steamid),
+      (n.Body().set_steamid(o.steamid),
       n.Body().set_queue_type(e),
       (t?.nSaleTagID || t?.strContentHubType) &&
-        n.Body().set_store_page_filter(h(t, !0)),
+        n.Body().set_store_page_filter(v(t, !0)),
       !this.m_transport)
     )
       return (
@@ -200,7 +200,7 @@ var w = class e {
         ),
         []
       );
-    let r = await l.GetDiscoveryQueueSkippedApps(this.m_transport, n);
+    let r = await c.GetDiscoveryQueueSkippedApps(this.m_transport, n);
     return r.GetEResult() === 1
       ? r.Body().appids() || []
       : (console.warn(
@@ -227,16 +227,16 @@ var w = class e {
     n(this);
   }
 };
-y([r], w.prototype, `m_mapDiscoveryQueues`, void 0);
+f([r], w.prototype, `m_mapDiscoveryQueues`, void 0);
 function T(e, t) {
   let [n, r] = (0, b.useState)(w.Get().GetInClientCompletedQueues(e, t));
-  return (u(w.Get().GetInClientCompletedQueuesCallback(e, t), r), n);
+  return (d(w.Get().GetInClientCompletedQueuesCallback(e, t), r), n);
 }
 function E(e, t) {
-  return f(w.Get().GetExhaustedCallback(e, t));
+  return s(w.Get().GetExhaustedCallback(e, t));
 }
 function D(e, t) {
-  let n = b.useMemo(() => v(`discovery_queue_name`, `application_config`), []);
+  let n = b.useMemo(() => h(`discovery_queue_name`, `application_config`), []);
   return typeof n == `string` && n.length > 0 ? n : ``;
 }
 export { T as a, D as i, w as n, E as o, C as r, S as t };

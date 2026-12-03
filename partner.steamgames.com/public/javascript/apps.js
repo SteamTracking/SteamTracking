@@ -296,13 +296,13 @@ function EconomyFlushAssetAppearanceCache( appid )
 //
 // Set the workshop info
 //
-function SetAppWorkshopInfo( appid, hashParams )
+function SetAppWorkshopInfo( appid, hashParams, strOutputElementID )
 {
     AppsAjaxRequest( g_szBaseURL + '/apps/setworkshopinfo/' + appid, hashParams,
 		function( results )
 		{
 			// now reflect results
-			CommonSetHandler( results );
+			StandardCallback( results, strOutputElementID || 'infoOutput' );
 		},
 		"POST"
 		);

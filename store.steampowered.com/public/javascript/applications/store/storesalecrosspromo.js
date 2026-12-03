@@ -11,29 +11,29 @@ import {
 } from "./chunk~01cfc309bf.js";
 import {
   a as o,
-  i as s,
+  c as s,
   n as c,
   o as l,
   s as u,
   t as d,
 } from "./chunk~f3699411bf.js";
-import { Q as f, lr as p, tt as m } from "./chunk~6b8ddcaac8.js";
+import { Q as f, dr as p, tt as m } from "./chunk~6b8ddcaac8.js";
 import { r as h } from "./chunk~f4c928a27a.js";
 import { t as g } from "./chunk~710e3cfd2f.js";
 import { r as _, t as v } from "./chunk~b8ca037aae.js";
 import { g as y, i as b, o as x } from "./chunk~3720b337f3.js";
 import { n as S } from "./chunk~379edc388d.js";
 import {
-  AS as C,
-  L as w,
-  Wv as T,
-  bv as E,
-  ex as D,
-  fl as O,
-  gt as k,
-  ib as A,
-  ly as j,
-  rx as M,
+  Jv as C,
+  NS as w,
+  R as T,
+  _t as E,
+  gl as D,
+  ox as O,
+  py as k,
+  rx as A,
+  sb as j,
+  wv as M,
 } from "./main.js";
 var N = `saleaction/storeitemsalecrosspromoitems`;
 function P(e) {
@@ -52,7 +52,7 @@ function P(e) {
   );
 }
 async function F(e) {
-  let t = `${M.STORE_BASE_URL}${N}?${P(e)}`,
+  let t = `${O.STORE_BASE_URL}${N}?${P(e)}`,
     n = await fetch(t, { credentials: `include` });
   if (!n.ok) throw Error(`${t} answered ${n.status}`);
   let r = await n.json();
@@ -61,10 +61,10 @@ async function F(e) {
 }
 var I = e(t(), 1);
 function L(e) {
-  return [`StoreItemSaleCrossPromo`, j(e)];
+  return [`StoreItemSaleCrossPromo`, k(e)];
 }
 function R(e, t) {
-  return [`StoreItemSaleCrossPromoItems`, j(e), t.strEventGID];
+  return [`StoreItemSaleCrossPromoItems`, k(e), t.strEventGID];
 }
 function z(e) {
   let { data: t } = r({ queryKey: L(e), queryFn: a, staleTime: 1 / 0 });
@@ -103,10 +103,10 @@ function K(e, t, n, r) {
 function q(e) {
   let { item: t } = e,
     n = z(t),
-    { data: r } = T(t),
+    { data: r } = C(t),
     i = n?.rgSales.length ?? 0,
     [a, o] = I.useState(!1),
-    s = O({
+    s = D({
       onEnter: () => {
         o(!0);
       },
@@ -154,8 +154,8 @@ function q(e) {
         e.strEventGID,
       ),
     ),
-    w = r?.name
-      ? A(`#Sale_CrossPromoSale_EventCapsuleHeading_StoreItem`, r.name)
+    T = r?.name
+      ? j(`#Sale_CrossPromoSale_EventCapsuleHeading_StoreItem`, r.name)
       : void 0;
   return (0, U.jsx)(`div`, {
     ref: s,
@@ -164,8 +164,8 @@ function q(e) {
       children: (0, U.jsx)(c, {
         event: x.event,
         section: x.section,
-        language: C(M.LANGUAGE),
-        strHeading: w,
+        language: w(O.LANGUAGE),
+        strHeading: T,
         children:
           i === 1
             ? S[0]
@@ -190,7 +190,7 @@ function J(e) {
       bPreloadImages: f,
       bRecordImpression: p,
     } = e,
-    m = C(M.LANGUAGE),
+    m = w(O.LANGUAGE),
     h = r({
       ..._(
         {
@@ -205,19 +205,19 @@ function J(e) {
     g = B(t, n, a, d),
     v = h.data,
     x = g.data,
-    S = w();
+    S = T();
   I.useEffect(() => {
     p &&
       c &&
       v &&
       (`${a.strEventGID}`, S.MarkEventShown(v.strEventGID, v.clanAccountID, 3));
   }, [p, c, v, a, S]);
-  let { event: T, section: D } = I.useMemo(() => Z(a, x ?? []), [a, x]),
-    O = i(),
-    k = E();
+  let { event: C, section: E } = I.useMemo(() => Z(a, x ?? []), [a, x]),
+    D = i(),
+    k = M();
   I.useEffect(() => {
-    d && x?.length && o({ queryClient: O, storeItemLoader: k }, D, Q(x));
-  }, [d, x, D, O, k]);
+    d && x?.length && l({ queryClient: D, storeItemLoader: k }, E, Q(x));
+  }, [d, x, E, D, k]);
   let A = I.useRef(!1);
   return (
     I.useEffect(() => {
@@ -229,14 +229,14 @@ function J(e) {
         !A.current &&
         ((A.current = !0),
         `${a.strEventGID}`,
-        v.strCapsuleURL && u(v.strCapsuleURL, 0),
-        l({ queryClient: O, storeItemLoader: k }, T, D, Q(x), W));
-    }, [f, d, c, v, x, a, T, D, O, k]),
+        v.strCapsuleURL && s(v.strCapsuleURL, 0),
+        u({ queryClient: D, storeItemLoader: k }, C, E, Q(x), W));
+    }, [f, d, c, v, x, a, C, E, D, k]),
     !c || !v || !x?.length
-      ? (0, U.jsx)(Y, { event: T, section: D })
-      : (0, U.jsx)(s, {
-          event: T,
-          section: D,
+      ? (0, U.jsx)(Y, { event: C, section: E })
+      : (0, U.jsx)(o, {
+          event: C,
+          section: E,
           language: m,
           promotedSaleEvent: v,
           Frame: b,
@@ -246,11 +246,11 @@ function J(e) {
 }
 function Y(e) {
   let { event: t, section: n } = e,
-    r = D();
+    r = A();
   return (0, U.jsx)(x, {
     event: t,
     section: n,
-    language: C(M.LANGUAGE),
+    language: w(O.LANGUAGE),
     bInGamepadUI: r,
     placeholderHeight: G,
     children: (0, U.jsx)(X, {}),
@@ -296,7 +296,7 @@ function ee(e) {
       (o(t, n, r), a(!0));
     }, [t, n, r, o]),
     i
-      ? (0, U.jsx)(k, {
+      ? (0, U.jsx)(E, {
           feature: `sale-crosspromo`,
           children: (0, U.jsx)(`div`, {
             className: $,

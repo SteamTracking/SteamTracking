@@ -10,14 +10,14 @@ import { n as s, t as c } from "./chunk~3135e25ddf.js";
 import { t as l } from "./chunk~eefd71512b.js";
 import { n as u } from "./chunk~fc8a9e4879.js";
 import {
-  Dd as d,
-  Zy as f,
+  Qy as d,
+  Sx as f,
   _t as p,
-  _x as m,
-  gt as h,
-  ib as g,
+  bx as m,
+  jd as h,
+  sb as g,
   t as _,
-  yx as v,
+  vt as v,
 } from "./main.js";
 var y = e(t()),
   b = n();
@@ -30,20 +30,20 @@ function x(e) {
 }
 function S(e) {
   let { promotionName: t, language: n, overrideEventModel: c } = e,
-    [d, x] = y.useState(
-      c ?? u.GetClanEventFromAnnouncementGID(v.ANNOUNCEMENT_GID),
+    [h, x] = y.useState(
+      c ?? u.GetClanEventFromAnnouncementGID(f.ANNOUNCEMENT_GID),
     );
   y.useEffect(() => {
-    if (!c && d?.AnnouncementGID != v.ANNOUNCEMENT_GID) {
-      let e = new f(m.CLANSTEAMID);
+    if (!c && h?.AnnouncementGID != f.ANNOUNCEMENT_GID) {
+      let e = new d(m.CLANSTEAMID);
       u.LoadPartnerEventFromAnnoucementGIDAndClanSteamID(
         e,
-        v.ANNOUNCEMENT_GID,
+        f.ANNOUNCEMENT_GID,
         null,
       ).then(x);
     }
-  }, [d, c]);
-  let S = a() ?? d,
+  }, [h, c]);
+  let S = a() ?? h,
     w = i();
   if ((s(1500), !S))
     return (0, b.jsx)(`div`, {
@@ -57,8 +57,8 @@ function S(e) {
     w;
   return (0, b.jsx)(C, {
     eventModel: S,
-    children: (0, b.jsx)(p, {
-      children: (0, b.jsx)(h, {
+    children: (0, b.jsx)(v, {
+      children: (0, b.jsx)(p, {
         curator_clanid: S?.clanSteamID?.GetAccountID(),
         children: (0, b.jsx)(o, {
           promotionName: t,
@@ -73,7 +73,7 @@ function S(e) {
 function C(e) {
   let { eventModel: t, children: n } = e,
     r = t.GetContentHubType() == `adultonly`;
-  return (0, b.jsx)(d, {
+  return (0, b.jsx)(h, {
     eAdultOnlyMediaBehavior: r ? `allowed` : `masked`,
     children: n,
   });

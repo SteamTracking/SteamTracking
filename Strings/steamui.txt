@@ -4755,7 +4755,6 @@ ${LANGUAGE}
 18CSingleProcessPipe
 18CStartAudioDataMsg
 18CStartVideoDataMsg
-18CSteamOSController
 18CSteamUIController
 18CSteamVRPathRecord
 18CStreamDataLostMsg
@@ -8430,6 +8429,7 @@ ${LANGUAGE}
 <![CDATA[
 <-loopback>
 </strong>
+<18CSteamOSController
 <= or is NULL
 <>|~$`"'\!&*?%#\n\r;
 <ABSENT>\n
@@ -9373,6 +9373,7 @@ Administrator OK
 Adobe APP14 marker: version %d, flags 0x%04x 0x%04x, transform %d
 Adult Content
 Advertisement
+Advertising SteamVR controller report version %u to the client\n
 Affiliation Changed
 Africa/Casablanca
 Africa/Harare
@@ -11977,6 +11978,7 @@ CScopedJobLock already holds lock, can't take another one.
 CScreensaverController::OnAppLifetimeNotice
 CScreensaverController::OnBatteryStateChanged
 CScreensaverController::OnUIModeChanged
+CScreensaverController::OnVRModeChanged
 CSendSteamURLListJob
 CServerBrowserController::OnFavoritesListChanged
 CServerPipe::SerializeCallbacks()
@@ -12058,8 +12060,10 @@ CSteamDoc::OnSteamLogon
 CSteamDoc::OnUnlockH264Result
 CSteamDoc::SetCurrentLanguage: invalid ELanguage %u
 CSteamGamesUIModule::LoadSteamClient
+CSteamOSControllerLinux::OnBatteryStateChanged
 CSteamOSControllerLinux::OnClientLanguageChanged
 CSteamOSControllerLinux::OnRemoteClientStreamingActive
+CSteamOSControllerLinux::OnSystemSuspending
 CSteamOSControllerLinux::YldInit
 CSteamOSManager::OnControllerActionTriggered
 CSteamOSManager::OnScreenReaderInterfaceConnected
@@ -13626,6 +13630,7 @@ Deactivated
 Debit Card (Nodwin)
 Debug
 DebugStatsSystem
+Dec  3 2026 00:14:58
 December
 Decipher Only
 Deckard
@@ -13851,6 +13856,7 @@ Disabled/RuntimeDetect
 Disabled/Software
 Disabled/Unknown
 Disables new faster overlay HTML path (or enables if on a branch it's not on by default)
+Disabling VR playtime mode (%s): switching to profile %s
 DisarmItem
 Discarding stale first frame, presented %lldms ago
 Disconnect
@@ -18937,6 +18943,7 @@ N22CGameSessionController37CCallbackInternal_OnScreenshotStartedE
 N22CGameSessionController37CCallbackInternal_OnScreenshotWrittenE
 N22CGameSessionController43CCallbackInternal_OnAppLifetimeNotificationE
 N22CScreensaverController33CCallbackInternal_OnUIModeChangedE
+N22CScreensaverController33CCallbackInternal_OnVRModeChangedE
 N22CScreensaverController37CCallbackInternal_OnAppLifetimeNoticeE
 N22CScreensaverController39CCallbackInternal_OnBatteryStateChangedE
 N22CSteamUILocalDownloads32CCallbackInternal_OnDlcInstalledE
@@ -18964,6 +18971,8 @@ N23CNotificationController55CCallbackInternal_OnRemoteClientStreamingEnabledChan
 N23CSettingsProfileManager16LegacySettings_tE
 N23CSettingsProfileManager29CCallback_OnActiveGameChangedE
 N23CSettingsProfileManager31CCallback_OnBatteryStateChangedE
+N23CSteamOSControllerLinux36CCallbackInternal_OnSystemSuspendingE
+N23CSteamOSControllerLinux39CCallbackInternal_OnBatteryStateChangedE
 N23CSteamOSControllerLinux41CCallbackInternal_OnClientLanguageChangedE
 N23CSteamOSControllerLinux47CCallbackInternal_OnRemoteClientStreamingActiveE
 N23CSteamUIInputController20ControllerListItem_tE
@@ -19962,7 +19971,6 @@ NotifyText: %s
 NotifyTouchDown
 NotifyTouchMotion
 NotifyTouchUp
-Nov 24 2026 22:23:33
 November
 NullMetrics()
 Num Lock
@@ -23435,6 +23443,7 @@ SteamNetworkingSockets %s\n
 SteamNetworkingSockets connected state, transport in state 'ready'\n
 SteamNetworkingSockets connection in state '%s', transport in state 'negotiating'\n
 SteamNetworkingSockets connection: %s\n
+SteamOS/LastBatteryChargeLevel
 SteamOSGeneric
 SteamOSLogSubmitterHelper
 SteamOSLogSubmitterHelperProxy
@@ -27949,6 +27958,7 @@ basicui_controller_legion_go_s.vdf
 basicui_gamepad.vdf
 basicui_neptune.vdf
 basque
+battery charged while asleep or off
 battery-charge-limit1
 battery-provider-manager1
 battery1
@@ -39324,6 +39334,7 @@ please put the Steam client in developer mode to use devkit features: Settings -
 please put the Steam client in pairing mode: Settings -> Developer -> Pair new host
 pledged buffer stability condition is not respected
 plogs
+plugged into AC power
 plugin
 pm"U
 pm-enabled

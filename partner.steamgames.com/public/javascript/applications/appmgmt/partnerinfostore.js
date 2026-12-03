@@ -2,20 +2,20 @@
  ****/
 
 import {
-  Pt as e,
-  S as t,
-  k as n,
-  n as r,
-  nt as i,
-  w as a,
+  A as e,
+  At as t,
+  Q as n,
+  X as r,
+  cn as i,
+  rt as a,
 } from "./chunk~de7f2df91c.js";
-import { Pt as o } from "./chunk~bd90a5fce7.js";
+import { It as o } from "./chunk~25a6634263.js";
 import { t as s } from "./chunk~f4e4ed5c17.js";
 import { t as c } from "./chunk~c55709d290.js";
-var l = e(s()),
-  u = e(i());
+var l = i(s()),
+  u = i(t());
 function d() {
-  return n.EUNIVERSE == 2 ? 12 : 1;
+  return a.EUNIVERSE == 2 ? 12 : 1;
 }
 var f = class e {
   m_mapOptInToPartners = new Map();
@@ -34,21 +34,21 @@ var f = class e {
     );
   }
   async InternalFindPartnerByName(e) {
-    let r = [];
+    let t = [];
     try {
-      let i = n.PARTNER_BASE_URL + `pub/ajaxfindpublishers`,
-        a = { sessionid: t(), searchtext: e, origin: self.origin },
-        o = await l.default.get(i, { params: a });
+      let n = a.PARTNER_BASE_URL + `pub/ajaxfindpublishers`,
+        i = { sessionid: r(), searchtext: e, origin: self.origin },
+        o = await l.default.get(n, { params: i });
       o?.status == 200 && o?.data?.success == 1
         ? o.data.publishers.forEach((e) => {
-            let t = {
+            let n = {
               partnerid: e.publisherid,
               name: e.publishername,
               partner_url:
-                n.PARTNER_BASE_URL + `pub/publisher/${e.publisherid}/`,
+                a.PARTNER_BASE_URL + `pub/publisher/${e.publisherid}/`,
               contacts: e.contacts,
             };
-            (this.m_mapOptInToPartners.set(e.publisherid, t), r.push(t));
+            (this.m_mapOptInToPartners.set(e.publisherid, n), t.push(n));
           })
         : console.log(
             `CPartnerInfoStore.FindPartnerByName failed with status ${o?.status} eresult ${o?.data?.success} and msg ${o?.data?.msg}`,
@@ -60,7 +60,7 @@ var f = class e {
         t,
       );
     }
-    return r;
+    return t;
   }
   async LoadPartnerInfo(e) {
     return (
@@ -83,7 +83,7 @@ var f = class e {
     return ((e.s_Singleton ||= new e()), e.s_Singleton);
   }
   constructor() {
-    let e = JSON.parse(JSON.stringify(a(`partner_info`, `application_config`)));
+    let e = JSON.parse(JSON.stringify(n(`partner_info`, `application_config`)));
     this.ValidateStoreDefault(e) &&
       e.forEach((e) => this.m_mapOptInToPartners.set(e.partnerid, e));
   }
@@ -94,7 +94,7 @@ var f = class e {
       : !1;
   }
 };
-r([o], f.prototype, `FindPartnerByName`, null);
+e([o], f.prototype, `FindPartnerByName`, null);
 function p(e) {
   let [t, n] = (0, u.useState)(!1);
   return (

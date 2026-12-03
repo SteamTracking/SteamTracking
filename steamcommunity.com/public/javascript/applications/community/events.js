@@ -3,12 +3,12 @@
 
 import { o as e } from "./chunk~f025431ab0.js";
 import {
-  B as t,
-  Pt as n,
-  S as r,
-  at as i,
-  bt as a,
-  xt as o,
+  Ct as t,
+  H as n,
+  It as r,
+  S as i,
+  st as a,
+  wt as o,
 } from "./chunk~01cfc309bf.js";
 import { Z as s, c } from "./chunk~35b0bf48ef.js";
 import { $ as l, r as u } from "./chunk~b986e50637.js";
@@ -18,34 +18,34 @@ import { i as m } from "./chunk~437071091c.js";
 import { t as h } from "./chunk~eefd71512b.js";
 import { H as g, Q as _, U as v, W as y } from "./chunk~21cdc464a1.js";
 import { W as b } from "./chunk~2bb3c0c267.js";
-import { t as x } from "./chunk~c55d6473b2.js";
+import { t as ee } from "./chunk~c55d6473b2.js";
 import {
-  $l as S,
-  Bu as C,
-  Df as w,
-  Fu as T,
+  $l as x,
+  Bu as S,
+  Df as C,
+  Fu as w,
+  Ih as T,
   Is as E,
-  Mi as D,
-  Qd as ee,
-  Rh as O,
-  Su as k,
-  Vs as A,
-  Wf as j,
-  Zt as M,
-  dd as N,
-  gm as P,
+  Jf as D,
+  Mi as O,
+  Qd as k,
+  Su as A,
+  Vs as j,
+  Wf as M,
+  Zt as N,
+  dd as P,
   hf as F,
-  l as I,
-  lm as L,
-  mm as R,
-  rm as z,
-  vf as B,
+  kp as I,
+  l as L,
+  vf as R,
+  vp as z,
+  wp as B,
   zf as V,
   zr as H,
 } from "./main.js";
 import "./chunk~bf4b546728.js";
-var U = e(n(), 1),
-  W = i(),
+var U = e(r(), 1),
+  W = a(),
   G = `OdUWUqw0tkM-`,
   K = `d-5nAi7tljQ-`,
   q = `k8EMgG-4Stg-`,
@@ -62,9 +62,9 @@ function Q(e) {
       bViewAllShowInfiniteScroll: a,
       nSummaryMaxLength: o,
     } = e,
-    s = M(),
-    c = A(),
-    l = j(),
+    s = N(),
+    c = j(),
+    l = M(),
     u = 2,
     d = 501;
   return (
@@ -74,7 +74,7 @@ function Q(e) {
     (u = d <= Z ? 1 : 2),
     n && n.length == 0 && !i
       ? null
-      : (0, W.jsxs)(k, {
+      : (0, W.jsxs)(A, {
           className: t,
           "flow-children": `row`,
           children: [
@@ -82,20 +82,20 @@ function Q(e) {
               n.length > 0 &&
               (0, W.jsx)(`div`, {
                 className: `OdUWUqw0tkM-`,
-                children: (0, W.jsxs)(D, {
+                children: (0, W.jsxs)(O, {
                   children: [
                     (0, W.jsxs)(`h2`, {
                       children: [
-                        B.Localize(`#EventBrowse_RecentEvents`),
+                        R.Localize(`#EventBrowse_RecentEvents`),
                         !l &&
                           !!n &&
                           (0, W.jsx)(W.Fragment, {
                             children:
                               a && r
-                                ? (0, W.jsx)(T, {
+                                ? (0, W.jsx)(w, {
                                     className: `d-5nAi7tljQ-`,
                                     onClick: () => r(n[0]),
-                                    children: B.Localize(
+                                    children: R.Localize(
                                       `#EventBrowse_MoreEventsBtn`,
                                     ),
                                   })
@@ -103,7 +103,7 @@ function Q(e) {
                                     eventModel: n[0],
                                     route: v.k_eViewWebSiteHub,
                                     className: `d-5nAi7tljQ-`,
-                                    children: B.Localize(
+                                    children: R.Localize(
                                       `#EventBrowse_MoreEventsBtn`,
                                     ),
                                   }),
@@ -136,16 +136,16 @@ function Q(e) {
 }
 function te(e) {
   let { nUpdateTime: t, onClick: n, eventModel: r } = e,
-    i = B.Localize(`#EventBrowse_LatestUpdateTime_Button`, F(t));
+    i = R.Localize(`#EventBrowse_LatestUpdateTime_Button`, F(t));
   return (0, W.jsxs)(`div`, {
     className: J,
     children: [
       (0, W.jsx)(`div`, {
         className: Y,
-        children: (0, W.jsx)(S, { role: `presentation` }),
+        children: (0, W.jsx)(x, { role: `presentation` }),
       }),
       n || !r
-        ? (0, W.jsx)(T, { className: X, onClick: n, children: i })
+        ? (0, W.jsx)(w, { className: X, onClick: n, children: i })
         : (0, W.jsx)(y, {
             eventModel: r,
             route: v.k_eView,
@@ -169,26 +169,26 @@ function ne(e) {
     children: [
       (0, W.jsxs)(`h2`, {
         children: [
-          B.Localize(`#EventBrowse_LastUpdateDate`, F(t)),
+          R.Localize(`#EventBrowse_LastUpdateDate`, F(t)),
           o || !i
-            ? (0, W.jsx)(T, {
+            ? (0, W.jsx)(w, {
                 className: K,
                 onClick: o,
-                children: B.Localize(`#EventBrowse_MoreEventsBtn`),
+                children: R.Localize(`#EventBrowse_MoreEventsBtn`),
               })
             : (0, W.jsx)(y, {
                 eventModel: i,
                 route: v.k_eViewWebSiteHub,
                 className: K,
-                children: B.Localize(`#EventBrowse_MoreEventsBtn`),
+                children: R.Localize(`#EventBrowse_MoreEventsBtn`),
               }),
         ],
       }),
       !!i &&
-        (0, W.jsx)(k, {
+        (0, W.jsx)(A, {
           className: `YZMD3BYfIGw-`,
           "flow-children": `column`,
-          navEntryPreferPosition: C.PREFERRED_CHILD,
+          navEntryPreferPosition: S.PREFERRED_CHILD,
           children: (0, W.jsx)(a, { event: i, onClick: o }),
         }),
     ],
@@ -212,10 +212,10 @@ var re = (e) =>
           });
     }
     async LoadAppAndFirstEvent() {
-      let e = L(`eventinfinitescrolllanding`, `application_config`),
-        n;
-      e && typeof e == `string` && (n = e);
-      let r = window.location.href.startsWith(R.COMMUNITY_BASE_URL + `groups`),
+      let e = B(`eventinfinitescrolllanding`, `application_config`),
+        t;
+      e && typeof e == `string` && (t = e);
+      let r = window.location.href.startsWith(I.COMMUNITY_BASE_URL + `groups`),
         i = r
           ? await m.LoadOGGClanInfoForGroupVanity(
               this.props.match.params.appid_or_vanity_str,
@@ -223,10 +223,10 @@ var re = (e) =>
           : await m.LoadOGGClanInfoForIdentifier(
               this.props.match.params.appid_or_vanity_str,
             );
-      if ((console.log(`output: `, t(i), r), i)) {
+      if ((console.log(`output: `, n(i), r), i)) {
         if (i.partner_events_enabled) {
           let e = await d.LoadAdjacentPartnerEventsByAnnouncement(
-            n,
+            t,
             i.clanSteamID,
             i.appid,
             3,
@@ -264,21 +264,21 @@ var re = (e) =>
             bPrimaryPageFeature: e,
           })
         : this.state.bLoadedLandingState
-          ? (0, W.jsx)(h, { string: ee(`#Loading`) })
+          ? (0, W.jsx)(h, { string: k(`#Loading`) })
           : (0, W.jsx)(`div`, {});
     }
   };
-(w([O], $.prototype, `HideModal`, null), ($ = w([r], $)));
+(C([T], $.prototype, `HideModal`, null), ($ = C([i], $)));
 function ie(e) {
   let {
       trackingLocation: t,
       strClassName: n,
       bViewAllShowInfiniteScroll: r,
     } = e,
-    [i, a, o] = N(),
+    [i, a, o] = P(),
     [s, c] = (0, U.useState)(null),
     [l, u] = (0, U.useState)(void 0),
-    d = I(),
+    d = L(),
     f = (0, U.useCallback)(() => {
       (c(null), o());
     }, [o]),
@@ -312,7 +312,7 @@ function ie(e) {
     ),
     [a],
   );
-  let _ = j(),
+  let _ = M(),
     v = !!m && !!m.rtime,
     y =
       v && m.announcement_gid && (!h || h.length == 0)
@@ -362,7 +362,7 @@ function ae(e) {
     } = e,
     [o, s] = (0, U.useState)(null),
     [c, u] = (0, U.useState)(null),
-    p = I(),
+    p = L(),
     [m] = l(`emgid`, void 0),
     [h] = l(`announce_gid`, void 0);
   return (
@@ -426,7 +426,7 @@ function se(e) {
       eventModel: a,
       closeModal: o,
     } = e,
-    s = j();
+    s = M();
   return (0, W.jsx)(p, {
     className: s ? void 0 : q,
     eventClassName: void 0,
@@ -456,18 +456,18 @@ function ce(e) {
   });
 }
 function le(e) {
-  let [t, n] = U.useState(!0);
+  let [n, r] = U.useState(!0);
   return (
     U.useEffect(() => {
-      (x.Init(V(new P(R.WEBAPI_BASE_URL))), d.Init(), n(!1));
+      (ee.Init(V(new D(I.WEBAPI_BASE_URL))), d.Init(), r(!1));
     }, []),
-    t
+    n
       ? null
       : (0, W.jsx)(_.Provider, {
           value: { bCanUseLink: !0 },
           children: (0, W.jsxs)(o, {
             children: [
-              (0, W.jsx)(a, {
+              (0, W.jsx)(t, {
                 exact: !0,
                 path: s.ViewEventDetails(
                   `:appid_or_vanity_str`,
@@ -475,7 +475,7 @@ function le(e) {
                 ),
                 render: (e) => (0, W.jsx)(re, { ...e }),
               }),
-              (0, W.jsx)(a, {
+              (0, W.jsx)(t, {
                 exact: !0,
                 path: s.Listing(`:appid_or_vanity_str`),
                 render: (e) =>
@@ -485,7 +485,7 @@ function le(e) {
                     `InfScroll_NoDismissApp_` + e.match.params.appid,
                   ),
               }),
-              (0, W.jsx)(a, {
+              (0, W.jsx)(t, {
                 exact: !0,
                 path: s.WorkshopHub(`:appid(\\d+)`),
                 render: (e) =>
@@ -495,7 +495,7 @@ function le(e) {
                     key: `Workshop` + e.match.params.appid,
                   }),
               }),
-              (0, W.jsx)(a, {
+              (0, W.jsx)(t, {
                 path: s.AppHub(`:appid`),
                 render: (e) =>
                   (0, U.createElement)($, {
@@ -504,7 +504,7 @@ function le(e) {
                     trackingLocation: 6,
                   }),
               }),
-              (0, W.jsx)(a, {
+              (0, W.jsx)(t, {
                 path: s.GroupHub(`:group_vanity`),
                 render: (e) =>
                   (0, U.createElement)($, {
@@ -513,7 +513,7 @@ function le(e) {
                     trackingLocation: 6,
                   }),
               }),
-              (0, W.jsx)(a, { component: H }),
+              (0, W.jsx)(t, { component: H }),
             ],
           }),
         })

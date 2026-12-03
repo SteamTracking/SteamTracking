@@ -3,94 +3,94 @@ const __vite__mapDeps = (
   _ = __vite__mapDeps,
   _ = _._ ||
     (_._ = [
-      "./chunk~10c934b72c.js?contenthash=7fORn_3O",
+      "./chunk~10c934b72c.js?contenthash=DfgTbTwA",
       "./chunk~f025431ab0.js?contenthash=C8f2gWku",
       "./chunk~3126832f23.js?contenthash=B40GC_DU",
       "./chunk~ede3e357a2.js?contenthash=Cc5o6zVM",
       "./chunk~9302435e81.js?contenthash=DpC9ZrAj",
-      "./library.js?contenthash=t9xy63v9",
+      "./library.js?contenthash=BB-VKQKg",
       "./chunk~7f38fefeac.js?contenthash=B2NENpWg",
       "./chunk~6efc40bd45.js?contenthash=BD8MmAIt",
       "./chunk~25a6634263.js?contenthash=DFHxRlLQ",
       "./css/chunk~7c8d31ab0c.css?contenthash=CVi2CKiF",
-      "./chunk~70c16cc80c.js?contenthash=BtQf2cNP",
-      "./chunk~b980797e15.js?contenthash=boiT35Ob",
+      "./chunk~70c16cc80c.js?contenthash=CzPLM41J",
+      "./chunk~b980797e15.js?contenthash=BngbDoL4",
       "./chunk~103fa94b69.js?contenthash=jEOtRBMw",
       "./chunk~e29b7ee76a.js?contenthash=BUwfEH00",
       "./chunk~31ad425656.js?contenthash=_TsKeIxN",
-      "./chunk~0550778148.js?contenthash=BnfN3Z3d",
-      "./chunk~1fa4b8f2ff.js?contenthash=BmfmDRCl",
-      "./chunk~6780060d19.js?contenthash=D23mWcHU",
-      "./chunk~fac4c69429.js?contenthash=Coq9a0Uf",
+      "./chunk~0550778148.js?contenthash=Db6vBHBt",
+      "./chunk~1fa4b8f2ff.js?contenthash=CZbZFeUg",
+      "./chunk~6780060d19.js?contenthash=DY1KwpyA",
+      "./chunk~fac4c69429.js?contenthash=6PIMSVfL",
       "./css/chunk~51ff8f3773.css?contenthash=C8ofiqUo",
       "./css/chunk~258181182a2.css?contenthash=B7B06xJI",
       "./css/chunk~1fc66b8190.css?contenthash=BEStu0F7",
-      "./chunk~6a0f174a11.js?contenthash=RueWgzul",
-      "./chunk~198b531c82.js?contenthash=BXV7JsxF",
+      "./chunk~6a0f174a11.js?contenthash=Dux8-HaU",
+      "./chunk~198b531c82.js?contenthash=BB5MQm4v",
       "./css/chunk~0550778148.css?contenthash=Qv3GjLUk",
-      "./chunk~1be18041c2.js?contenthash=CYBr3FIL",
-      "./chunk~6b8ddcaac8.js?contenthash=UFt9dk73",
+      "./chunk~1be18041c2.js?contenthash=7TGl23k-",
+      "./chunk~6b8ddcaac8.js?contenthash=ghTqZieM",
       "./chunk~68b7e78d68.js?contenthash=CsFhGy-4",
-      "./chunk~008c00a198.js?contenthash=BdzYwNzG",
+      "./chunk~008c00a198.js?contenthash=CCuH9dZg",
       "./chunk~19394a4118.js?contenthash=Bcss-IZs",
       "./chunk~4406a7b793.js?contenthash=CjP8U_b4",
-      "./chunk~8681f5c764.js?contenthash=Cs0z1bZr",
-      "./chunk~a292304e38.js?contenthash=CzbXsf2A",
+      "./chunk~8681f5c764.js?contenthash=Cp5lgvij",
+      "./chunk~a292304e38.js?contenthash=9xqNvcqF",
       "./css/chunk~909c5188bd.css?contenthash=BW2vKi2i",
       "./css/chunk~5c3bf7f497.css?contenthash=DuT1Mnk-",
-      "./chunk~92931c6310.js?contenthash=Cks2NbVq",
+      "./chunk~92931c6310.js?contenthash=0gzPAWIg",
       "./css/chunk~7e3e341a02.css?contenthash=CAdl7_rm",
-      "./chunk~cbbb6ae37c.js?contenthash=Czxw05ZN",
+      "./chunk~cbbb6ae37c.js?contenthash=ehHkdWfI",
       "./chunk~ca0c999570.js?contenthash=BCFlMf8K",
       "./css/chunk~9f001c4d7c.css?contenthash=E__476iG",
       "./chunk~f25232ab1e.js?contenthash=DxqY1Uao",
-      "./chunk~c55d6473b2.js?contenthash=FtX7CKb3",
-      "./chunk~a19d1add1e.js?contenthash=CgJyrdit",
-      "./chunk~a7c5e71e12.js?contenthash=Dw1-Ud6H",
+      "./chunk~c55d6473b2.js?contenthash=C9QC2ZSr",
+      "./chunk~a19d1add1e.js?contenthash=CasPS3Le",
+      "./chunk~a7c5e71e12.js?contenthash=oXN0fkuB",
       "./chunk~af1574091f.js?contenthash=Dpj-LM_5",
       "./css/chunk~bc29451df5.css?contenthash=DmXoZDJA",
       "./css/chunk~3a19a61cd4.css?contenthash=DLHwYDYU",
-      "./chunk~967b42dac9.js?contenthash=Dp9_XcYj",
+      "./chunk~967b42dac9.js?contenthash=ai3ZPDYP",
       "./css/chunk~f5475c231f.css?contenthash=Cv8dXrVv",
-      "./chunk~874b4cd3a1.js?contenthash=C9LAdbZz",
+      "./chunk~874b4cd3a1.js?contenthash=Cg4jygK8",
       "./css/chunk~12e15c8243.css?contenthash=BkRypmQ4",
       "./chunk~56e6a40e9e.js?contenthash=DGaEvP8i",
       "./css/chunk~1be18041c2.css?contenthash=cPnkFoqP",
-      "./chunk~fe021c3c3a.js?contenthash=DTkK8A1j",
-      "./chunk~eee3bbd4cd.js?contenthash=BUtxBxtl",
-      "./chunk~9a3ef4764b.js?contenthash=D9-KxIzI",
-      "./chunk~7b4b9eb713.js?contenthash=BeV7c0ED",
+      "./chunk~fe021c3c3a.js?contenthash=7ef8sxsG",
+      "./chunk~eee3bbd4cd.js?contenthash=SjRf3FQy",
+      "./chunk~9a3ef4764b.js?contenthash=CMcLm7mx",
+      "./chunk~7b4b9eb713.js?contenthash=C26Rj8fj",
       "./css/chunk~6c2150e274.css?contenthash=CBFZLs_b",
       "./css/chunk~6bd2e40da3.css?contenthash=DOh61pDO",
-      "./chunk~4b79ccdaa8.js?contenthash=Dwi3p18h",
-      "./chunk~b0b4327181.js?contenthash=CuyAW7QR",
-      "./chunk~971d501580.js?contenthash=CV-11tlz",
-      "./chunk~5f339e9a5f.js?contenthash=mQIjrg3y",
+      "./chunk~4b79ccdaa8.js?contenthash=BP9CeYpu",
+      "./chunk~b0b4327181.js?contenthash=plcON8bY",
+      "./chunk~971d501580.js?contenthash=7lHmpdbz",
+      "./chunk~5f339e9a5f.js?contenthash=0nZhV1TM",
       "./css/chunk~14131c2b6b.css?contenthash=EKLaQj2e",
       "./css/chunk~2deb5b0668.css?contenthash=LKqXWYdL",
       "./css/chunk~ae57ddf2c1.css?contenthash=Dm5pUbe9",
       "./css/chunk~4b79ccdaa8.css?contenthash=DLwrs7u4",
-      "./chunk~fc13f9dff4.js?contenthash=BTauGRFq",
-      "./chunk~4c84692d6e.js?contenthash=CFPgoDyE",
+      "./chunk~fc13f9dff4.js?contenthash=Bv9Csjwg",
+      "./chunk~4c84692d6e.js?contenthash=DpGF0RZD",
       "./chunk~ee1261e57e.js?contenthash=cMKHMRzT",
       "./css/chunk~fc13f9dff4.css?contenthash=CL-XacFS",
-      "./chunk~486e25f986.js?contenthash=BoLm7ioC",
+      "./chunk~486e25f986.js?contenthash=D4qoqHHx",
       "./css/chunk~486e25f986.css?contenthash=DAcahQCP",
-      "./chunk~91057a6c77.js?contenthash=DbETNSdJ",
-      "./chunk~25756a3d72.js?contenthash=C9nByQjh",
+      "./chunk~91057a6c77.js?contenthash=DbSy7e3B",
+      "./chunk~25756a3d72.js?contenthash=D7F8m-4f",
       "./chunk~9658266888.js?contenthash=Dw_hXRxO",
       "./css/chunk~a22934a9e6.css?contenthash=DRGLv1tG",
       "./css/chunk~bf0dac4a05.css?contenthash=iJTd-N1z",
       "./chunk~726542bc75.js?contenthash=Pe9U2pKI",
       "./css/chunk~91057a6c77.css?contenthash=BPxwdu6k",
-      "./chunk~0a349b2968.js?contenthash=CDrenOUV",
+      "./chunk~0a349b2968.js?contenthash=Bu6_nl8i",
       "./css/chunk~0a349b2968.css?contenthash=uARQsl8g",
-      "./chunk~61cfadc62b.js?contenthash=CGhwIyOt",
-      "./chunk~404eafa76f.js?contenthash=Ca1L4qfa",
+      "./chunk~61cfadc62b.js?contenthash=CK31qk0b",
+      "./chunk~404eafa76f.js?contenthash=vUZfoCAL",
       "./css/chunk~404eafa76f.css?contenthash=xK_BQZUG",
-      "./chunk~51a72c6b13.js?contenthash=BpEYeHs_",
-      "./css/chunk~51a72c6b13.css?contenthash=DaMsTixf",
-      "./chunk~afd6b5d460.js?contenthash=BsNZPEkk",
+      "./chunk~51a72c6b13.js?contenthash=Cns13QTp",
+      "./css/chunk~51a72c6b13.css?contenthash=CnCcB9yJ",
+      "./chunk~afd6b5d460.js?contenthash=BQgAq4fN",
       "./css/chunk~afd6b5d460.css?contenthash=DEvhHi6i",
     ]),
 ) => _.map((_) => _[_]);
@@ -921,7 +921,7 @@ import {
   _,
   _,
   _,
-} from "./chunk~6780060d19.js?contenthash=D23mWcHU";
+} from "./chunk~6780060d19.js?contenthash=DY1KwpyA";
 import { _ } from "./chunk~7f38fefeac.js?contenthash=B2NENpWg";
 import {
   _,
@@ -1161,7 +1161,7 @@ import {
   _,
   _,
   _,
-} from "./chunk~1fa4b8f2ff.js?contenthash=BmfmDRCl";
+} from "./chunk~1fa4b8f2ff.js?contenthash=CZbZFeUg";
 import { _, _ } from "./chunk~68b7e78d68.js?contenthash=CsFhGy-4";
 import {
   _,
@@ -1233,7 +1233,7 @@ import {
   _,
   _,
   _,
-} from "./chunk~fac4c69429.js?contenthash=Coq9a0Uf";
+} from "./chunk~fac4c69429.js?contenthash=6PIMSVfL";
 import {
   _,
   _,
@@ -1401,8 +1401,8 @@ import {
   _,
   _,
   _,
-} from "./chunk~6b8ddcaac8.js?contenthash=UFt9dk73";
-import { _, _, _, _ } from "./chunk~008c00a198.js?contenthash=BdzYwNzG";
+} from "./chunk~6b8ddcaac8.js?contenthash=ghTqZieM";
+import { _, _, _, _ } from "./chunk~008c00a198.js?contenthash=CCuH9dZg";
 import {
   _,
   _,
@@ -1453,7 +1453,7 @@ import {
   _,
   _,
   _,
-} from "./chunk~cbbb6ae37c.js?contenthash=Czxw05ZN";
+} from "./chunk~cbbb6ae37c.js?contenthash=ehHkdWfI";
 import { _ } from "./chunk~9302435e81.js?contenthash=DpC9ZrAj";
 import {
   _,
@@ -1463,7 +1463,7 @@ import {
   _,
   _,
   _,
-} from "./chunk~25756a3d72.js?contenthash=C9nByQjh";
+} from "./chunk~25756a3d72.js?contenthash=D7F8m-4f";
 import {
   _,
   _,
@@ -1560,8 +1560,8 @@ import {
   _,
   _,
   _,
-} from "./library.js?contenthash=t9xy63v9";
-import { _, _, _, _, _, _ } from "./chunk~10c934b72c.js?contenthash=7fORn_3O";
+} from "./library.js?contenthash=BB-VKQKg";
+import { _, _, _, _, _, _ } from "./chunk~10c934b72c.js?contenthash=DfgTbTwA";
 import { _, _, _ } from "./chunk~103fa94b69.js?contenthash=jEOtRBMw";
 import {
   _,
@@ -1592,7 +1592,7 @@ import {
   _,
   _,
 } from "./chunk~f25232ab1e.js?contenthash=DxqY1Uao";
-import { _, _, _ } from "./chunk~c55d6473b2.js?contenthash=FtX7CKb3";
+import { _, _, _ } from "./chunk~c55d6473b2.js?contenthash=C9QC2ZSr";
 import {
   _,
   _,
@@ -1652,9 +1652,9 @@ import {
   _,
   _,
   _,
-} from "./chunk~b0b4327181.js?contenthash=CuyAW7QR";
-import { _, _, _, _, _, _ } from "./chunk~73f829e6f9.js?contenthash=rhOju9_d";
-import { _, _, _, _ } from "./chunk~70c16cc80c.js?contenthash=BtQf2cNP";
+} from "./chunk~b0b4327181.js?contenthash=plcON8bY";
+import { _, _, _, _, _, _ } from "./chunk~73f829e6f9.js?contenthash=BnSk32N9";
+import { _, _, _, _ } from "./chunk~70c16cc80c.js?contenthash=CzPLM41J";
 import {
   _,
   _,
@@ -1717,7 +1717,7 @@ import {
   _,
   _,
   _,
-} from "./chunk~a19d1add1e.js?contenthash=CgJyrdit";
+} from "./chunk~a19d1add1e.js?contenthash=CasPS3Le";
 import {
   _,
   _,
@@ -1734,10 +1734,10 @@ import {
   _,
   _,
   _,
-} from "./chunk~9a3ef4764b.js?contenthash=D9-KxIzI";
+} from "./chunk~9a3ef4764b.js?contenthash=CMcLm7mx";
 import { _ } from "./chunk~e29b7ee76a.js?contenthash=BUwfEH00";
 import { _ } from "./chunk~726542bc75.js?contenthash=Pe9U2pKI";
-import { _, _, _, _, _ } from "./chunk~b980797e15.js?contenthash=boiT35Ob";
+import { _, _, _, _, _ } from "./chunk~b980797e15.js?contenthash=BngbDoL4";
 import {
   _,
   _,
@@ -1770,7 +1770,7 @@ import {
   _,
   _,
   _,
-} from "./chunk~a7c5e71e12.js?contenthash=Dw1-Ud6H";
+} from "./chunk~a7c5e71e12.js?contenthash=oXN0fkuB";
 import {
   _,
   _,
@@ -1813,7 +1813,7 @@ import {
   _,
   _,
   _,
-} from "./chunk~8681f5c764.js?contenthash=Cs0z1bZr";
+} from "./chunk~8681f5c764.js?contenthash=Cp5lgvij";
 import {
   _,
   _,
@@ -1824,9 +1824,9 @@ import {
   _,
   _,
   _,
-} from "./chunk~a292304e38.js?contenthash=CzbXsf2A";
-import { _, _, _, _ } from "./chunk~971d501580.js?contenthash=CV-11tlz";
-import { _, _, _, _, _, _ } from "./chunk~5f339e9a5f.js?contenthash=mQIjrg3y";
+} from "./chunk~a292304e38.js?contenthash=9xqNvcqF";
+import { _, _, _, _ } from "./chunk~971d501580.js?contenthash=7lHmpdbz";
+import { _, _, _, _, _, _ } from "./chunk~5f339e9a5f.js?contenthash=0nZhV1TM";
 import {
   _,
   _,
@@ -1851,7 +1851,7 @@ import {
   _,
   _,
   _,
-} from "./chunk~4c84692d6e.js?contenthash=CFPgoDyE";
+} from "./chunk~4c84692d6e.js?contenthash=DpGF0RZD";
 import {
   _,
   _,
@@ -1955,10 +1955,10 @@ import {
   _,
   _,
   _,
-} from "./chunk~6a0f174a11.js?contenthash=RueWgzul";
-import { _ } from "./chunk~198b531c82.js?contenthash=BXV7JsxF";
+} from "./chunk~6a0f174a11.js?contenthash=Dux8-HaU";
+import { _ } from "./chunk~198b531c82.js?contenthash=BB5MQm4v";
 import { _, _, _ } from "./chunk~ee1261e57e.js?contenthash=cMKHMRzT";
-import { _ } from "./chunk~92931c6310.js?contenthash=Cks2NbVq";
+import { _ } from "./chunk~92931c6310.js?contenthash=0gzPAWIg";
 import {
   _,
   _,
@@ -1978,8 +1978,8 @@ import {
   _,
   _,
   _,
-} from "./chunk~967b42dac9.js?contenthash=Dp9_XcYj";
-import { _, _ } from "./chunk~7b4b9eb713.js?contenthash=BeV7c0ED";
+} from "./chunk~967b42dac9.js?contenthash=ai3ZPDYP";
+import { _, _ } from "./chunk~7b4b9eb713.js?contenthash=C26Rj8fj";
 import {
   _,
   _,
@@ -14968,43 +14968,148 @@ var _ = {
 function _(_) {
   return `https://s.team/chat/${_}`;
 }
-var _ = class extends _ {
-  constructor(_) {
-    (super(_), _(this));
-  }
-  BIsExpired() {
-    return _.GetServerRTime32() >= this.m_rtTimeExpires;
-  }
-  InitFromInviteLinkInfo(_) {
-    ((this.m_ulChatRoomGroupID = _.group_summary().chat_group_id()),
-      (this.m_ulChatID = _.chat_id()));
-    let _ = new _(_.steamid_sender());
-    (_.BIsIndividualAccount() && (this.m_unAccountIDInviter = _.GetAccountID()),
-      (this.m_rtTimeExpires = _.time_expires()),
-      (this.m_bIsBanned = _.banned()),
-      (this.m_rtKickExpires = _.time_kick_expire()),
-      (this.m_bValid = !0),
-      (this.m_bReady = !0));
-  }
-  InitInvalid() {
-    ((this.m_bValid = !1), (this.m_bReady = !0));
-  }
-  InitDirectInvite(_, _, _ = !1, _ = void 0) {
-    ((this.m_ulChatRoomGroupID = _),
-      (this.m_ulChatID = _),
-      (this.m_bIsBanned = _),
-      (this.m_rtKickExpires = _),
-      (this.m_rtTimeExpires = _),
-      (this.m_bValid = !0),
-      (this.m_bReady = !0));
-  }
-};
+function _(_) {
+  return !!_?.chatid && _.chatid != `0`;
+}
+function _(_) {
+  return _.startsWith(`[invite `)
+    ? _(_).every(
+        (_) =>
+          (_.type == 2 && _.tag == `invite` && _(_.args)) ||
+          (_.type == 3 && _.text == `invite`) ||
+          (_.type == 1 && !_.text.trim()),
+      )
+    : !1;
+}
+var _ = class {
+    unAccountIDInviter;
+    rtTimestamp;
+    ulChatRoomGroupID;
+    ulChatID;
+    constructor(_, _, _, _) {
+      ((this.unAccountIDInviter = _),
+        (this.rtTimestamp = _),
+        (this.ulChatRoomGroupID = _),
+        (this.ulChatID = _));
+    }
+  },
+  _ = `VoiceChannelInvites`,
+  _ = 21600,
+  _ = class extends _ {
+    constructor(_) {
+      (super(_), _(this));
+    }
+    BIsExpired() {
+      return _.GetServerRTime32() >= this.m_rtTimeExpires;
+    }
+    InitFromInviteLinkInfo(_) {
+      ((this.m_ulChatRoomGroupID = _.group_summary().chat_group_id()),
+        (this.m_ulChatID = _.chat_id()));
+      let _ = new _(_.steamid_sender());
+      (_.BIsIndividualAccount() &&
+        (this.m_unAccountIDInviter = _.GetAccountID()),
+        (this.m_rtTimeExpires = _.time_expires()),
+        (this.m_bIsBanned = _.banned()),
+        (this.m_rtKickExpires = _.time_kick_expire()),
+        (this.m_bValid = !0),
+        (this.m_bReady = !0));
+    }
+    InitInvalid() {
+      ((this.m_bValid = !1), (this.m_bReady = !0));
+    }
+    InitDirectInvite(_, _, _ = !1, _ = void 0) {
+      ((this.m_ulChatRoomGroupID = _),
+        (this.m_ulChatID = _),
+        (this.m_bIsBanned = _),
+        (this.m_rtKickExpires = _),
+        (this.m_rtTimeExpires = _),
+        (this.m_bValid = !0),
+        (this.m_bReady = !0));
+    }
+  };
 _([_], _.prototype, `InitFromInviteLinkInfo`, null);
 var _ = class {
   m_ChatStore;
   m_mapInviteByCode = new Map();
+  m_mapLatestVoiceChannelInvite = _.map(void 0, {
+    deep: !1,
+  });
+  m_mapVoiceChannelInviteDismissTimes = _.map();
+  m_bVoiceChannelInviteDismissTimesLoaded = !1;
   constructor(_) {
     this.m_ChatStore = _;
+  }
+  Init() {
+    ((this.m_bVoiceChannelInviteDismissTimesLoaded = !1),
+      _.SettingsStore.GetObjectFromLocalStorageWhenReady(_, {
+        dismisstimes: {},
+      }).then(
+        _((_) => {
+          let _ = Date.now() / 1e3 - 2 * _,
+            _ = this.m_mapVoiceChannelInviteDismissTimes.size > 0;
+          for (let _ of Object.keys(_.dismisstimes)) {
+            let _ = Number(_),
+              _ = Number(_.dismisstimes[_]);
+            _ > _ &&
+              !(this.m_mapVoiceChannelInviteDismissTimes.get(_) >= _) &&
+              this.m_mapVoiceChannelInviteDismissTimes.set(_, _);
+          }
+          ((this.m_bVoiceChannelInviteDismissTimesLoaded = !0),
+            _ && this.WriteVoiceChannelInviteDismissTimes());
+        }),
+      ));
+  }
+  RegisterVoiceChannelInvitesInMessage(_, _, _) {
+    if (!(!_ || _.indexOf(`[invite `) < 0 || _ == _.FriendStore.self.accountid))
+      for (let _ of _(_))
+        _.type == 2 &&
+          _.tag == `invite` &&
+          _(_.args) &&
+          (this.m_mapLatestVoiceChannelInvite.get(_)?.rtTimestamp >= _ ||
+            this.m_mapLatestVoiceChannelInvite.set(
+              _,
+              new _(_, _, _.args.chatgroupid, _.args.chatid),
+            ));
+  }
+  GetPendingVoiceChannelInvites(_) {
+    let _ = [],
+      _ = _.GetServerRTime32(),
+      _ = this.m_ChatStore.VoiceChat.GetActiveVoiceChatID();
+    return (
+      this.m_mapLatestVoiceChannelInvite.forEach((_, _) => {
+        _(_) &&
+          (_.rtTimestamp <= this.m_mapVoiceChannelInviteDismissTimes.get(_) ||
+            _ - _.rtTimestamp > _ ||
+            _.ulChatID == _ ||
+            _.push(_));
+      }),
+      _.sort((_, _) => _.rtTimestamp - _.rtTimestamp)
+    );
+  }
+  DismissVoiceChannelInvite(_) {
+    this.m_mapVoiceChannelInviteDismissTimes.get(_.unAccountIDInviter) >=
+      _.rtTimestamp ||
+      (this.m_mapVoiceChannelInviteDismissTimes.set(
+        _.unAccountIDInviter,
+        _.rtTimestamp,
+      ),
+      this.m_bVoiceChannelInviteDismissTimesLoaded &&
+        this.WriteVoiceChannelInviteDismissTimes());
+  }
+  AcceptVoiceChannelInvite(_, _) {
+    return this.JoinChatGroup(_.ulChatRoomGroupID, _.ulChatID, _).then(
+      (_) => (
+        (_.result == 1 || _.result == 42) && this.DismissVoiceChannelInvite(_),
+        _
+      ),
+    );
+  }
+  WriteVoiceChannelInviteDismissTimes() {
+    _.SettingsStore.StoreObjectInLocalStorage(_, {
+      dismisstimes: Object.fromEntries(
+        this.m_mapVoiceChannelInviteDismissTimes,
+      ),
+    });
   }
   JoinChatGroup(_, _, _) {
     let _ = new _();
@@ -15098,6 +15203,7 @@ var _ = class {
     return _;
   }
 };
+_([_], _.prototype, `DismissVoiceChannelInvite`, null);
 function _(_) {
   if (_.result == 15) {
     _.time == 0 && console.log(`no longer valid`);
@@ -25875,11 +25981,16 @@ var _ = `FriendRecentChats`,
                 _ = this.GetFriendChat(_.GetAccountID(), !_);
               !_ &&
                 !_.is_blocked &&
-                this.m_ChatStore.GameInviteStore.RegisterGameInvitesInMessage(
+                (this.m_ChatStore.GameInviteStore.RegisterGameInvitesInMessage(
                   _.GetAccountID(),
                   _.Body().rtime32_server_timestamp(),
                   _.Body().message(),
-                );
+                ),
+                this.m_ChatStore.InviteStore.RegisterVoiceChannelInvitesInMessage(
+                  _.GetAccountID(),
+                  _.Body().rtime32_server_timestamp(),
+                  _.Body().message(),
+                ));
               let _ = _?.GetVisibilityState() ?? 0;
               if (
                 (_ ||
@@ -26186,11 +26297,16 @@ var _ = class extends _ {
   }
   AddMessagesToHistory(_, _) {
     for (let _ of _)
-      this.m_ChatStore.GameInviteStore.RegisterGameInvitesInMessage(
+      (this.m_ChatStore.GameInviteStore.RegisterGameInvitesInMessage(
         _.unAccountID,
         _.rtTimestamp,
         _.strMessage,
-      );
+      ),
+        this.m_ChatStore.InviteStore.RegisterVoiceChannelInvitesInMessage(
+          _.unAccountID,
+          _.rtTimestamp,
+          _.strMessage,
+        ));
     super.AddMessagesToHistory(_, _);
   }
   GetLastMessage() {
@@ -27687,7 +27803,7 @@ var _ = class extends _ {
             ),
               this.m_FriendChatStore.OnLogon(),
               (_ = !0));
-          this.m_GameInviteStore.Init();
+          (this.m_GameInviteStore.Init(), this.m_InviteStore.Init());
         }, 102),
         this.m_CMInterface.AddOnDisconnectCallback(
           () => (_ = Date.now() / 1e3),
@@ -52712,7 +52828,7 @@ var _ = class {
       let { BroadcastWatchStore: _ } = await _(
         async () => {
           let { BroadcastWatchStore: _ } = await import(
-            `./chunk~10c934b72c.js?contenthash=7fORn_3O`
+            `./chunk~10c934b72c.js?contenthash=DfgTbTwA`
           ).then((_) => _._);
           return {
             BroadcastWatchStore: _,
@@ -79104,7 +79220,7 @@ function _() {
 }
 var _ = _.lazy(() =>
   _(
-    () => import(`./chunk~0550778148.js?contenthash=BnfN3Z3d`),
+    () => import(`./chunk~0550778148.js?contenthash=Db6vBHBt`),
     __vite__mapDeps([
       15, 1, 2, 16, 17, 6, 18, 4, 5, 7, 8, 3, 9, 12, 19, 20, 14, 21, 22, 23, 24,
     ]),
@@ -93027,7 +93143,7 @@ function _(_, _) {
 var _ = _.lazy(() =>
   _(
     () =>
-      import(`./chunk~1be18041c2.js?contenthash=CYBr3FIL`).then((_) => ({
+      import(`./chunk~1be18041c2.js?contenthash=7TGl23k-`).then((_) => ({
         default: _.ShareEventDialogBody,
       })),
     __vite__mapDeps([
@@ -118000,34 +118116,34 @@ var _ = class extends _.Component {
         };
         _.eDeleteState != _.Deleting &&
           _.eDeleteState != _.Deleted &&
-          ((!_ &&
-            this.context?.IN_GAMEPADUI &&
-            _.unAccountID != this.props.chatView.chat.self.accountid &&
-            _(_.strMessage)) ||
-            (_.GetSlashCommand() === `/me`
-              ? _.push(
-                  (0, _.jsx)(_, {
-                    ..._,
-                  }),
-                )
-              : _ instanceof _
-                ? ((_ = !1),
-                  _.push(
-                    (0, _.jsx)(
-                      _,
-                      {
-                        ..._,
-                      },
-                      _.UniqueKey(),
-                    ),
-                  ))
-                : _.push(
-                    (0, _.createElement)(_, {
+          (_ ||
+            !this.context?.IN_GAMEPADUI ||
+            _.unAccountID == this.props.chatView.chat.self.accountid ||
+            (!_(_.strMessage) && !_(_.strMessage))) &&
+          (_.GetSlashCommand() === `/me`
+            ? _.push(
+                (0, _.jsx)(_, {
+                  ..._,
+                }),
+              )
+            : _ instanceof _
+              ? ((_ = !1),
+                _.push(
+                  (0, _.jsx)(
+                    _,
+                    {
                       ..._,
-                      key: _.UniqueKey(),
-                      speakerWidth: this.props.speakerWidth,
-                    }),
-                  )));
+                    },
+                    _.UniqueKey(),
+                  ),
+                ))
+              : _.push(
+                  (0, _.createElement)(_, {
+                    ..._,
+                    key: _.UniqueKey(),
+                    speakerWidth: this.props.speakerWidth,
+                  }),
+                ));
       }
     } else
       (_.push(
@@ -119241,10 +119357,19 @@ var _ = class extends _.Component {
 var _ = _.box(0),
   _ = _(function (_) {
     let { unAccountIDFriend: _, group: _ } = _,
-      _ = _.ChatStore.GameInviteStore.GetPendingInvites((_) =>
-        _ ? _.readyToRender && _.IsInRoom(_) : _ == _,
-      );
-    if (!_.length) return null;
+      _ = (_) => (_ ? _.readyToRender && _.IsInRoom(_) : _ == _),
+      _ = _.VoiceStore,
+      _ = _.FriendStore.self.accountid,
+      _ = Array.from(_.GetOneOnOneCallsWaitingForJoinOrAccept().keys()).filter(
+        (_) =>
+          _ != _ &&
+          _(_) &&
+          _.BPartnerHasRequestedAndIsInOneOnOneChat(_) &&
+          !_.BSelfHasAcceptedOrInitiatedOneOnOneChat(_),
+      ),
+      _ = _.ChatStore.InviteStore.GetPendingVoiceChannelInvites(_),
+      _ = _.ChatStore.GameInviteStore.GetPendingInvites(_);
+    if (!_.length && !_.length && !_.length) return null;
     let _ = _.get(),
       _ =
         _ > 1
@@ -119255,19 +119380,39 @@ var _ = _.box(0),
               () => _,
             ).flat()
           : _;
-    return (0, _.jsx)(_, {
+    return (0, _.jsxs)(_, {
       scrollDirection: `x`,
       className: `PendingGameInvitesBar`,
       "flow-children": `row`,
-      children: _.map((_, _) =>
-        (0, _.jsx)(
-          _,
-          {
-            invite: _,
-          },
-          _.unAccountIDInviter + `_` + Math.floor(_ / _.length),
+      children: [
+        _.map((_) =>
+          (0, _.jsx)(
+            _,
+            {
+              unAccountIDPartner: _,
+            },
+            `voice_` + _,
+          ),
         ),
-      ),
+        _.map((_) =>
+          (0, _.jsx)(
+            _,
+            {
+              invite: _,
+            },
+            `voicechannel_` + _.unAccountIDInviter,
+          ),
+        ),
+        _.map((_, _) =>
+          (0, _.jsx)(
+            _,
+            {
+              invite: _,
+            },
+            _.unAccountIDInviter + `_` + Math.floor(_ / _.length),
+          ),
+        ),
+      ],
     });
   }),
   _ = _(function (_) {
@@ -119316,15 +119461,8 @@ var _ = _.box(0),
               className: `PendingGameInviteLabel`,
               children: _(
                 _,
-                (0, _.jsxs)(`span`, {
-                  className: `PendingGameInviteInviter`,
-                  children: [
-                    (0, _.jsx)(_, {
-                      friend: _,
-                      context: null,
-                    }),
-                    _.display_name,
-                  ],
+                (0, _.jsx)(_, {
+                  inviter: _,
                 }),
               ),
             }),
@@ -119357,6 +119495,134 @@ var _ = _.box(0),
           noFocusRing: !0,
           className: `PendingGameInviteButton Dismiss`,
           onActivate: () => _.DismissInvite(),
+          onOKActionDescription: _(`#ChatRoom_GameInvite_Dismiss`),
+          children: (0, _.jsx)(_, {}),
+        }),
+      ],
+    });
+  });
+function _(_) {
+  return (0, _.jsxs)(`span`, {
+    className: `PendingGameInviteInviter`,
+    children: [
+      (0, _.jsx)(_, {
+        friend: _.inviter,
+        context: null,
+      }),
+      _.inviter.display_name,
+    ],
+  });
+}
+var _ = _(function (_) {
+    let { unAccountIDPartner: _ } = _,
+      _ = _.VoiceStore,
+      _ = _.FriendStore.GetPlayer(_),
+      _ = _.BSelfHadPreviouslyJoinedOneOnOneChat(_)
+        ? `#Voice_ChannelRejoinAvailable`
+        : `#Voice_ChannelAvailable`;
+    return (0, _.jsxs)(_, {
+      className: `PendingGameInvite PendingVoiceInvite`,
+      "flow-children": `row`,
+      scrollIntoViewWhenChildFocused: !0,
+      children: [
+        (0, _.jsx)(`div`, {
+          className: `PendingVoiceInviteIcon`,
+          children: (0, _.jsx)(_, {}),
+        }),
+        (0, _.jsx)(`div`, {
+          className: `PendingGameInviteText`,
+          children: (0, _.jsx)(`div`, {
+            className: `PendingGameInviteLabel`,
+            children: _(
+              _,
+              (0, _.jsx)(_, {
+                inviter: _,
+              }),
+            ),
+          }),
+        }),
+        (0, _.jsx)(_, {
+          noFocusRing: !0,
+          className: `PendingGameInviteButton Accept`,
+          onActivate: () => _.InitiateFriendChat(_),
+          onOKActionDescription: _(`#Voice_StartTalking`),
+          children: (0, _.jsx)(_, {}),
+        }),
+        (0, _.jsx)(_, {
+          noFocusRing: !0,
+          className: `PendingGameInviteButton Dismiss`,
+          onActivate: () => _.OnRejectOneOnOneVoiceChatForPartner(_),
+          onOKActionDescription: _(`#Voice_DeclineVoiceChat`),
+          children: (0, _.jsx)(_, {}),
+        }),
+      ],
+    });
+  }),
+  _ = _(function (_) {
+    let { invite: _ } = _,
+      _ = _.ChatStore.InviteStore,
+      _ = _.useMemo(
+        () =>
+          _.GetDirectInviteInfo(
+            _.ulChatRoomGroupID,
+            _.ulChatID,
+            _.FriendStore.self.accountid,
+          ),
+        [_, _],
+      );
+    if (!_.BIsReady() || !_.BIsValid()) return null;
+    let _ = _.ChatStore.GetChatRoomGroup(_.ulChatRoomGroupID),
+      _ = _.BIsUserBanned() || _.GetTimeKickExpires() > _.GetServerRTime32();
+    if (!_ || _) return null;
+    let _ = _.FriendStore.GetPlayer(_.unAccountIDInviter),
+      _ = _.GetChatRoom(_.ulChatID)?.name;
+    return (0, _.jsxs)(_, {
+      className: `PendingGameInvite PendingVoiceInvite`,
+      "flow-children": `row`,
+      scrollIntoViewWhenChildFocused: !0,
+      children: [
+        (0, _.jsx)(_, {
+          group: _,
+          large: !0,
+        }),
+        (0, _.jsxs)(`div`, {
+          className: `PendingGameInviteText`,
+          children: [
+            (0, _.jsx)(`div`, {
+              className: `PendingGameInviteLabel`,
+              children: _(
+                `#bbcode_invite_voice_description`,
+                (0, _.jsx)(_, {
+                  inviter: _,
+                }),
+                _.name,
+              ),
+            }),
+            _ &&
+              (0, _.jsx)(`div`, {
+                className: `PendingGameInviteAppName`,
+                children: _,
+              }),
+          ],
+        }),
+        (0, _.jsx)(_, {
+          noFocusRing: !0,
+          className: `PendingGameInviteButton Accept`,
+          onActivate: (_) => {
+            let _ = _(_);
+            _.AcceptVoiceChannelInvite(_, _(_)).then((_) => {
+              let _ = _(_);
+              _ &&
+                _(_, _(`#ChatRoom_InviteMessage_Header`), _, _(`#Button_OK`));
+            });
+          },
+          onOKActionDescription: _(`#Voice_StartTalking`),
+          children: (0, _.jsx)(_, {}),
+        }),
+        (0, _.jsx)(_, {
+          noFocusRing: !0,
+          className: `PendingGameInviteButton Dismiss`,
+          onActivate: () => _.DismissVoiceChannelInvite(_),
           onOKActionDescription: _(`#ChatRoom_GameInvite_Dismiss`),
           children: (0, _.jsx)(_, {}),
         }),
@@ -120061,7 +120327,7 @@ function _(_) {
 }
 var _ = _.lazy(() =>
     _(
-      () => import(`./chunk~fe021c3c3a.js?contenthash=DTkK8A1j`),
+      () => import(`./chunk~fe021c3c3a.js?contenthash=7ef8sxsG`),
       __vite__mapDeps([
         53, 1, 2, 16, 17, 6, 18, 4, 5, 7, 8, 3, 9, 12, 19, 20, 14, 21, 54, 26,
         27, 28, 29, 10, 13, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 0, 11, 55,
@@ -122456,7 +122722,7 @@ var _ = class extends _.Component {
 var _ = _.lazy(() =>
     _(
       () =>
-        import(`./chunk~eee3bbd4cd.js?contenthash=BUtxBxtl`).then((_) => _._),
+        import(`./chunk~eee3bbd4cd.js?contenthash=SjRf3FQy`).then((_) => _._),
       __vite__mapDeps([
         54, 1, 2, 17, 6, 18, 4, 5, 7, 8, 3, 9, 12, 19, 20, 16, 14, 21, 26, 27,
         28, 29, 10, 13, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 0, 11, 55, 56,
@@ -129517,7 +129783,7 @@ function _(_) {
 }
 var _ = _.lazy(() =>
     _(
-      () => import(`./chunk~4b79ccdaa8.js?contenthash=Dwi3p18h`),
+      () => import(`./chunk~4b79ccdaa8.js?contenthash=BP9CeYpu`),
       __vite__mapDeps([
         59, 1, 2, 17, 6, 18, 4, 5, 7, 8, 3, 9, 12, 19, 20, 16, 14, 21, 0, 10,
         11, 13, 60, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40,
@@ -146654,7 +146920,7 @@ var _,
   _ = 1280,
   _ = _.lazy(() =>
     _(
-      () => import(`./chunk~fc13f9dff4.js?contenthash=BTauGRFq`),
+      () => import(`./chunk~fc13f9dff4.js?contenthash=Bv9Csjwg`),
       __vite__mapDeps([
         67, 1, 2, 17, 6, 18, 4, 5, 7, 8, 3, 9, 12, 19, 20, 68, 41, 29, 38, 22,
         23, 69, 70,
@@ -148615,6 +148881,7 @@ var _ = class extends _ {
     }
   },
   _ = class extends _ {
+    static contextType = _;
     constructor(_) {
       (super(_),
         (this.state = {
@@ -148646,11 +148913,15 @@ var _ = class extends _ {
       );
     }
     render() {
-      return (0, _.jsx)(_, {
-        invite: this.state.invite,
-        inviter: this.state.inviter,
-        invitee: this.state.invitee,
-      });
+      return this.context?.IN_GAMEPADUI &&
+        this.state.inviter != this.props.context.chat.self &&
+        _(this.props.args)
+        ? null
+        : (0, _.jsx)(_, {
+            invite: this.state.invite,
+            inviter: this.state.inviter,
+            invitee: this.state.invitee,
+          });
     }
   },
   _ = class extends _ {
@@ -186026,6 +186297,7 @@ var _ = class {
   m_nLastFetchTimeMS = 0;
   m_nNextFetchTimeMS = void 0;
   m_timeoutNextFetch;
+  m_nConsecutiveFailures = 0;
   m_params;
   constructor(_) {
     (_(this), (this.m_params = _));
@@ -186050,6 +186322,10 @@ var _ = class {
       this.m_nNextFetchTimeMS !== void 0 && (this.m_nNextFetchTimeMS = 0),
       this.RefreshDataIfNeeded()
     );
+  }
+  RetryAfterFailure() {
+    this.m_nConsecutiveFailures > 0 &&
+      ((this.m_nConsecutiveFailures = 0), this.Refresh());
   }
   IsOlderThan(_) {
     return this.m_nLastFetchTimeMS < Date.now() - _;
@@ -186087,23 +186363,30 @@ var _ = class {
     ) {
       this.m_nNextFetchTimeMS = void 0;
       let _ = await this.FetchData();
-      _ === void 0
-        ? this.ScheduleRefresh(this.GetFailureRetryIntervalMS())
-        : ((this.m_data = _),
+      if (_ !== void 0)
+        ((this.m_data = _),
           (this.m_nLastFetchTimeMS = Date.now()),
+          (this.m_nConsecutiveFailures = 0),
           this.m_params.onUpdate && this.m_params.onUpdate(this.m_data),
           await this.SaveToStorage(),
           this.ScheduleRefresh(this.GetMaxLifetimeMS()));
+      else {
+        let _ = this.GetFailureRetryIntervalMS();
+        (this.m_params.nMaxFailureRetryIntervalMS &&
+          (_ = Math.min(
+            _ * 2 ** this.m_nConsecutiveFailures,
+            this.m_params.nMaxFailureRetryIntervalMS,
+          )),
+          this.m_nConsecutiveFailures++,
+          this.ScheduleRefresh(_));
+      }
     }
     return this.m_data;
   }
   ScheduleRefresh(_) {
     (clearTimeout(this.m_timeoutNextFetch),
       (this.m_nNextFetchTimeMS = Date.now() + _),
-      (this.m_timeoutNextFetch = window.setTimeout(
-        this.RefreshDataIfNeeded,
-        _,
-      )));
+      (this.m_timeoutNextFetch = window.setTimeout(() => this.Refresh(), _)));
   }
 };
 (_([_.ref], _.prototype, `m_data`, void 0),
@@ -186130,16 +186413,19 @@ var _ = class extends _ {
   _ = class {
     m_dataMap;
     m_timeoutTocSave;
+    m_bTableOfContentsLoaded = !1;
     m_params;
     m_fetch;
     m_nMinRefreshTime;
     m_onUpdate;
-    constructor(_, _, _, _) {
+    m_fnIsKeyNeeded;
+    constructor(_, _, _, _, _) {
       ((this.m_params = _),
         (this.m_fetch = _),
         (this.m_nMinRefreshTime = _),
         (this.m_dataMap = new _()),
-        (this.m_onUpdate = _));
+        (this.m_onUpdate = _),
+        (this.m_fnIsKeyNeeded = _));
     }
     GetStorage() {
       return this.m_params.storage;
@@ -186152,19 +186438,29 @@ var _ = class extends _ {
     }
     async Init() {
       let _ = await this.LoadTableOfContents();
-      if (!_) return;
-      let _ = [];
-      (_.m_rgStorageKeys.forEach((_) => {
+      this.m_bTableOfContentsLoaded = !0;
+      let _ = _?.m_rgStorageKeys ?? [],
+        _ = !1;
+      (_.forEach((_) => {
         if (!this.m_dataMap.has(_)) {
-          let _ = this.AddCacheItem(_);
-          _.concat(_.Init());
+          if (this.m_fnIsKeyNeeded && !this.m_fnIsKeyNeeded(_)) {
+            (this.GetStorage().RemoveObject(
+              this.m_params.strStorageKey + `_` + JSON.stringify(_),
+            ),
+              (_ = !0));
+            return;
+          }
+          this.AddCacheItem(_);
         }
       }),
-        await Promise.all(_));
+        (_ || this.m_dataMap.size != _.length) && this.ScheduleSave());
     }
     RefreshItem(_) {
       let _ = this.m_dataMap.get(_);
       _ && _.IsOlderThan(this.m_nMinRefreshTime) && _.Refresh();
+    }
+    RetryFailedItem(_) {
+      this.m_dataMap.get(_)?.RetryAfterFailure();
     }
     LoadTableOfContents() {
       return this.GetStorage().GetObject(this.GetStorageKey());
@@ -186176,7 +186472,8 @@ var _ = class extends _ {
       return this.GetStorage().StoreObject(this.GetStorageKey(), _);
     }
     ScheduleSave() {
-      (clearTimeout(this.m_timeoutTocSave),
+      this.m_bTableOfContentsLoaded &&
+        (clearTimeout(this.m_timeoutTocSave),
         (this.m_timeoutTocSave = window.setTimeout(() => {
           this.SaveTableOfContents();
         }, _)));
@@ -186210,7 +186507,8 @@ var _ = class extends _ {
 var _ = `FriendsOwnedGames_storage`,
   _ = 1,
   _ = _.PerDay * 1e3,
-  _ = _.PerMinute * 1e3,
+  _ = 5 * _.PerMinute * 1e3,
+  _ = 4 * _.PerHour * 1e3,
   _ = _.PerMinute * 1e3;
 function _() {
   return _(() => _.allFriends);
@@ -186312,13 +186610,15 @@ function _() {
   }).data;
 }
 var _ = class {
-    constructor(_) {
-      this.setApps = new Set(_);
+    constructor(_, _ = !1) {
+      ((this.setApps = new Set(_)), (this.bAccessDenied = _));
     }
     setApps;
+    bAccessDenied;
     toJSON() {
       return {
         setApps: Array.from(this.setApps),
+        bAccessDenied: this.bAccessDenied,
       };
     }
     static Revive(_, _) {
@@ -186338,6 +186638,7 @@ var _ = class {
         nStorageVersion: _,
         nMaxLifetimeMS: _,
         nFailureRetryIntervalMS: _,
+        nMaxFailureRetryIntervalMS: _,
         reviver: _.Revive,
       },
       this.FetchOwnedGames,
@@ -186345,13 +186646,22 @@ var _ = class {
       (_, _) => {
         _.OnFriendOwnedAppsChanged(_);
       },
+      (_) => _.BIsFriendInAnyCollection(_) || _.BIsFriendInSavedFilter(_),
     );
     m_mapOwnedGamesCacheErrors = new Map();
     async Init(_, _) {
       ((this.m_CMInterface = _),
         (this.m_FriendsUIFriendStore = _),
-        this.m_ownedGamesCache.Init(),
+        this.m_CMInterface.AddOnLogonCallback(this.RetryFailedOwnedGames),
         await this.LoadCachedFriendData());
+    }
+    RetryFailedOwnedGames() {
+      this.m_mapOwnedGamesCacheErrors.forEach((_, _) => {
+        _ != 84 && this.m_ownedGamesCache.RetryFailedItem(_);
+      });
+    }
+    InitOwnedGamesCache() {
+      return this.m_ownedGamesCache.Init();
     }
     async LoadCachedFriendData() {
       let _ = await _.GetCachedFriendData({});
@@ -186396,11 +186706,13 @@ var _ = class {
       switch (this.m_mapOwnedGamesCacheErrors.get(_)) {
         case void 0:
         case 1:
-          return !1;
+          return !!this.m_ownedGamesCache.Get(_)?.bAccessDenied;
         case 15:
           return !0;
-        default:
-          return this.GetOwnedGames(_).entries.length == 0;
+        default: {
+          let _ = this.m_ownedGamesCache.Get(_);
+          return !_ || !!_.bAccessDenied;
+        }
       }
     }
     GetOwnedGames(_) {
@@ -186426,22 +186738,22 @@ var _ = class {
           .map((_) => _.appid())),
           this.m_mapOwnedGamesCacheErrors.delete(_));
       else {
-        (_ != 15 &&
-          (_().ReportError(
-            Error(
-              `Failed to retrieve friend's games data, result was ${_.GetEResult()}`,
-            ),
-            {
-              bIncludeMessageInIdentifier: !0,
-            },
+        if ((this.m_mapOwnedGamesCacheErrors.set(_, _.GetEResult()), _ == 15))
+          return new _([], !0);
+        (_().ReportError(
+          Error(
+            `Failed to retrieve friend's games data, result was ${_.GetEResult()}`,
           ),
+          {
+            bIncludeMessageInIdentifier: !0,
+          },
+        ),
           console.log(
             `Failed to retrieve friend's games data for steamid`,
             _,
             `result was`,
             _.GetEResult(),
-          )),
-          this.m_mapOwnedGamesCacheErrors.set(_, _.GetEResult()));
+          ));
         return;
       }
       return new _(_);
@@ -186452,6 +186764,7 @@ var _ = class {
     }
   };
 (_([_], _.prototype, `m_mapOwnedGamesCacheErrors`, void 0),
+  _([_], _.prototype, `RetryFailedOwnedGames`, null),
   _([_], _.prototype, `FetchOwnedGames`, null),
   _([_], _.prototype, `LoadPersonaState`, null));
 var _ = new _();
@@ -232899,14 +233212,15 @@ function _(_, _, _, _, _, _) {
   (_(_),
     _.useLayoutEffect(() => {
       if (!_.current || !_) return;
+      let _ = _.current;
+      if (!_ && !_.current && _.width === 0 && _.height === 0) return;
       let _ = _.current.getBoundingClientRect(),
         _ = {
           _: _.left,
           _: _.top,
           width: _.right - _.left,
           height: _.bottom - _.top,
-        },
-        _ = _.current;
+        };
       if (
         _._ != _._ ||
         _._ != _._ ||
@@ -238566,6 +238880,18 @@ function _(_, _) {
 }
 var _ = new _();
 window.overlayStore = _;
+function _(_) {
+  let _ = _.indexOf(`://`);
+  if (_ == -1 || !_(_.substring(0, _ + 1))) return;
+  let _,
+    _ = _(`url`, _);
+  if (_.strSteamURL == `url`) {
+    let [_, ..._] = _.strRest.split(`/`);
+    _ = _.ResolveURL(_, ..._);
+  }
+  let _ = _(`openurl`, _);
+  if ((_.strSteamURL == `openurl` && (_ = _.strRest), _ && _(_))) return _;
+}
 var _ = class {
   m_cbOverlayDialogsChanged = new _();
   m_rgOverlayDialogRequests = [];
@@ -238729,11 +239055,17 @@ var _ = class {
     }
   }
   AddWebPageRequest(_) {
-    _.MainInstanceUIMode != 4 &&
-    _.eWebPageMode != _.k_EActivateGameOverlayToWebPageMode_Modal
-      ? this.RouteNavigateToSteamWeb(_, _.strDialog)
-      : (this.m_rgOverlayDialogRequests.push(_),
-        this.m_cbOverlayDialogsChanged.Dispatch());
+    let _ = _(_.strDialog);
+    (_ &&
+      (_ = {
+        ..._,
+        strDialog: _,
+      }),
+      _.MainInstanceUIMode != 4 &&
+      _.eWebPageMode != _.k_EActivateGameOverlayToWebPageMode_Modal
+        ? this.RouteNavigateToSteamWeb(_, _.strDialog)
+        : (this.m_rgOverlayDialogRequests.push(_),
+          this.m_cbOverlayDialogsChanged.Dispatch()));
   }
   OnSteamURLOpenExternalForPID(_) {
     let _ = _.indexOf(`steam://openexternalforpid/`);
@@ -241948,7 +242280,8 @@ function _(_) {
       [_, _],
     );
   if (!_) return null;
-  let _ = _ ? null : _(`#UserManagement_OfflineMode_NoNetwork`);
+  let _ = _ ? null : _(`#UserManagement_OfflineMode_NoNetwork`),
+    _ = _ && !_;
   return (0, _.jsx)(_, {
     icon: _
       ? (0, _.jsx)(_, {
@@ -241964,8 +242297,8 @@ function _(_) {
     bottomSeparator: `none`,
     childrenContainerWidth: `min`,
     onClick: _,
-    focusable: _,
-    disabled: !_,
+    focusable: !_,
+    disabled: _,
     accessibilityNameOrder: [`button`],
     children: _(_ ? `#GoOnline` : `#GoOffline`),
   });
@@ -245438,6 +245771,91 @@ var _ = `TMbLxXO0hoY-`,
   _ = new URL(`images/magnify_generic.png`, import.meta.url).href,
   _ = new URL(`images/osk2.png`, import.meta.url).href,
   _ = new URL(`images/osk_generic.png`, import.meta.url).href,
+  _ = class {
+    m_mapControllers = new Map();
+    m_registrations = new _();
+    m_fnDisposeControllerList;
+    m_targetWindow;
+    m_callbacks;
+    constructor(_, _) {
+      ((this.m_targetWindow = _),
+        (this.m_callbacks = _),
+        this.m_registrations.Add(
+          _.RegisterForNotifyButtonStateChanged(this.OnButtonStateChanged),
+        ),
+        (this.m_fnDisposeControllerList = _(
+          () =>
+            _.GetControllers().map((_) => ({
+              nControllerIndex: _.nControllerIndex,
+              strSerialNumber: _.strSerialNumber,
+            })),
+          this.OnControllerListChanged,
+          {
+            fireImmediately: !0,
+          },
+        )));
+    }
+    Destroy() {
+      (this.m_fnDisposeControllerList(),
+        this.m_registrations.Unregister(),
+        this.m_mapControllers.forEach((_, _) => {
+          _.EndControllerStateFlow({
+            controller_index: _,
+            flow_mode: 0,
+          });
+        }),
+        this.m_mapControllers.clear());
+    }
+    OnControllerListChanged = (_) => {
+      (this.m_mapControllers.forEach((_, _) => {
+        _.some(
+          (_) =>
+            _.nControllerIndex == _ && _.strSerialNumber == _.strSerialNumber,
+        ) || this.m_mapControllers.delete(_);
+      }),
+        _.forEach((_) => {
+          this.m_mapControllers.has(_.nControllerIndex) ||
+            (this.m_mapControllers.set(_.nControllerIndex, {
+              strSerialNumber: _.strSerialNumber,
+              bSeenFirstState: !1,
+              bOKDown: !1,
+              bCancelDown: !1,
+            }),
+            _.StartControllerStateFlow({
+              controller_index: _.nControllerIndex,
+              flow_mode: 0,
+            }));
+        }));
+    };
+    OnButtonStateChanged = (_) => {
+      let _ = _.Body().toObject(),
+        _ = this.m_mapControllers.get(_.controller_index ?? 0);
+      if (!_) return 1;
+      let _ = !!_.button_south && !_.bOKDown,
+        _ = !!_.button_east && !_.bCancelDown,
+        _ = !_.bSeenFirstState;
+      return (
+        (_.bSeenFirstState = !0),
+        (_.bOKDown = !!_.button_south),
+        (_.bCancelDown = !!_.button_east),
+        _ || (!_ && !_)
+          ? 1
+          : this.m_targetWindow.document.hasFocus()
+            ? (_
+                ? this.m_callbacks.fnOnOK()
+                : _ && this.m_callbacks.fnOnCancel(),
+              1)
+            : (this.TakeFocus(), 1)
+      );
+    };
+    TakeFocus() {
+      _(this.m_targetWindow, `Window.BringToFront`)
+        ? this.m_targetWindow.SteamClient.Window.BringToFront(
+            _.k_EWindowBringToFrontAndForceOS,
+          )
+        : this.m_targetWindow.focus();
+    }
+  },
   _ = `FuxMqOLrHf0-`,
   _ = `cRXejg4RXxE-`,
   _ = `Y4R-6qY-Owk-`,
@@ -251841,6 +252259,18 @@ function _(_, _) {
       case 81:
         ((_ = 12), (_ = 13));
         break;
+      case 84:
+        ((_ = 3), (_ = 50));
+        break;
+      case 85:
+        ((_ = 12), (_ = 50));
+        break;
+      case 86:
+        ((_ = 3), (_ = 0));
+        break;
+      case 87:
+        ((_ = 12), (_ = 0));
+        break;
       case 1:
         ((_ = 13), (_ = 1));
         break;
@@ -256334,8 +256764,8 @@ var _ = _(function (_) {
 function _(_) {
   let { actionSetOptions: _, dropdownLabel: _, onResult: _, ..._ } = _,
     [_, _] = _.useState(_[0]),
-    [_, _] = _.useState(!0),
-    [_, _] = _.useState(!0),
+    [_, _] = _.useState(!1),
+    [_, _] = _.useState(!1),
     _ = _.map((_) =>
       typeof _ == `number`
         ? {
@@ -256706,6 +257136,8 @@ function _(_) {
     _ = _ || _,
     _ = _(),
     _ = !_(_.EditingConfiguration) && (_?.set || _?.baseSet),
+    _ = _?.set && _.baseSet == null && !(_.BaseActionSet?.layers?.length > 0),
+    _ = _ || _,
     _ = (_) => {
       let _ = _(_);
       _?.actionKey >= 0
@@ -277399,6 +277831,7 @@ var _ = (_) => {
     [_, _] = _.useState(0),
     [_, _] = _.useState(0);
   _.useEffect(() => {
+    if (_) return;
     SteamClient.Input.SetKeyboardActionset(!0, !0);
     let _ = window.setInterval(
       () => SteamClient.Input.SetKeyboardActionset(!0, !0),
@@ -277407,7 +277840,9 @@ var _ = (_) => {
     return () => {
       (window.clearInterval(_), SteamClient.Input.SetKeyboardActionset(!1, !1));
     };
-  }, []);
+  }, [_]);
+  let _ = _.useRef(void 0);
+  _(_, _);
   let _ = _?.[_];
   if (!_) return null;
   let _ = _ + 1 >= _.length && !_,
@@ -277440,8 +277875,12 @@ var _ = (_) => {
     },
     _ = () => {
       (_.CloseInterstitials(_, !0, _), _ && _());
-    },
-    _ = {};
+    };
+  _.current = {
+    fnOnOK: _,
+    fnOnCancel: _ == 0 ? _ : _,
+  };
+  let _ = {};
   (_ == _ - 1
     ? (_[_._] = _(`#Generic_Close`))
     : (_[_._] = _(`#ControllerConfigurator_Interstitial_NextPage`)),
@@ -277977,24 +278416,20 @@ function _(_, _, _) {
       },
     ));
 }
-function _() {
-  let _ = _(),
-    _ = _();
+function _(_, _) {
+  let _ = _();
   _.useEffect(() => {
-    let _ = new _();
-    if (_ && _?.ownerWindow && _.NavigationManager) {
-      let _ = new _();
-      (_.Push(_.NavigationManager.RegisterInputSource(_)),
-        _.Push(() => _.Destroy()),
-        _.Push(_.NavigationManager.RegisterInputSource(new _(_?.ownerWindow))));
-    }
-    return () => _.Unregister();
-  }, [_, _]);
+    if (!_ || !_?.ownerWindow) return;
+    let _ = new _(_.ownerWindow, {
+      fnOnOK: () => _.current?.fnOnOK(),
+      fnOnCancel: () => _.current?.fnOnCancel(),
+    });
+    return () => _.Destroy();
+  }, [_, _, _]);
 }
 function _(_) {
-  let { appid: _, onOk: _, onCancel: _, closeModal: _ } = _;
-  _();
-  let _ = _(_.appid),
+  let { appid: _, onOk: _, onCancel: _, closeModal: _ } = _,
+    _ = _(_.appid),
     _ = _?.length > 0,
     _ = _(),
     _ = _.useRef(!1),
@@ -292605,7 +293040,7 @@ function _(_, _, _, _) {
   return _.useCallback(() => {
     if (_ || !_ || _.loading) return null;
     let _;
-    if (_) {
+    if (_ && _.data) {
       for (let _ of Object.values(_.data.achieved))
         if (
           (_.strID || _.strName) &&
@@ -318408,7 +318843,7 @@ var _ = `Rt1W3uXgXFk-`,
   _ = _.lazy(() =>
     _(
       () =>
-        import(`./chunk~486e25f986.js?contenthash=BoLm7ioC`).then((_) => ({
+        import(`./chunk~486e25f986.js?contenthash=D4qoqHHx`).then((_) => ({
           default: _.AwardIconList,
         })),
       __vite__mapDeps([71, 1, 2, 6, 18, 4, 5, 7, 8, 3, 9, 12, 19, 72]),
@@ -319816,8 +320251,8 @@ var _ = _((_) => {
   },
   _ = `_5UPRr10HRlY-`,
   _ = `h7VTB2G0C50-`,
-  _ = () => {
-    let _ = _(`steam://open/goonline`);
+  _ = (_) => {
+    let _ = _();
     return (0, _.jsx)(_, {
       className: void 0,
       availableOffline: !0,
@@ -319827,7 +320262,8 @@ var _ = _((_) => {
           _(`#AppDetails_InOfflineMode`),
           (0, _.jsx)(_, {
             className: _,
-            onClick: _,
+            onClick: (_) => _(_, _),
+            autoFocus: _.autoFocus,
             children: _(`#AppDetails_GoOnline`),
           }),
         ],
@@ -342792,44 +343228,28 @@ function _(_) {
 }
 function _(_) {
   let _ = _.device,
-    _ = _.Input,
     _ = _(!0).ON_FRAME && _.BOnboardAudio(),
     [_, _, _, _, _] = _(_._, _),
     _ = _;
-  return (0, _.jsxs)(_, {
-    label: _(`#Audio_Header_Voice`),
-    children: [
-      (0, _.jsx)(_, {
-        direction: _,
-      }),
-      (0, _.jsx)(_, {
-        direction: _,
-        label: _(`#Audio_InputDevice`),
-      }),
-      _ &&
-        (0, _.jsxs)(_.Fragment, {
-          children: [
-            (0, _.jsx)(_, {
-              label: _(`#Audio_EnableEchoCancellation`),
-              description: _(`#Audio_EnableEchoCancellation_Description`),
-              disabled: _,
-              checked: _ || _,
-              onChange: _,
-            }),
-            (0, _.jsx)(_, {
-              label: _(`#Audio_EnableNoiseSuppression`),
-              description: _(`#Audio_EnableNoiseSuppression_Description`),
-              checked: _,
-              onChange: _,
-            }),
-          ],
-        }),
-      _(!0).ON_FRAME &&
-        (0, _.jsx)(_, {
-          voiceStore: _.GetVoiceInterface(),
-        }),
-    ],
-  });
+  return _
+    ? (0, _.jsxs)(_.Fragment, {
+        children: [
+          (0, _.jsx)(_, {
+            label: _(`#Audio_EnableEchoCancellation`),
+            description: _(`#Audio_EnableEchoCancellation_Description`),
+            disabled: _,
+            checked: _ || _,
+            onChange: _,
+          }),
+          (0, _.jsx)(_, {
+            label: _(`#Audio_EnableNoiseSuppression`),
+            description: _(`#Audio_EnableNoiseSuppression_Description`),
+            checked: _,
+            onChange: _,
+          }),
+        ],
+      })
+    : null;
 }
 function _(_) {
   let _ = _.Input,
@@ -342841,8 +343261,25 @@ function _(_) {
         icon: (0, _.jsx)(_, {}),
         label: _(`#Audio_No_Input_Devices_Detected`),
       })
-    : _({
-        device: _,
+    : (0, _.jsxs)(_, {
+        label: _(`#Audio_Header_Voice`),
+        children: [
+          (0, _.jsx)(_, {
+            direction: _,
+          }),
+          (0, _.jsx)(_, {
+            direction: _,
+            label: _(`#Audio_InputDevice`),
+          }),
+          _ &&
+            (0, _.jsx)(_, {
+              device: _,
+            }),
+          _(!0).ON_FRAME &&
+            (0, _.jsx)(_, {
+              voiceStore: _.GetVoiceInterface(),
+            }),
+        ],
       });
 }
 function _(_) {
@@ -362469,7 +362906,7 @@ var _ = _.forwardRef(function (_, _) {
       }
       (window.nDownloadHeaderAppid || this.state.appidForceHeader,
         !_ && _ && _[0] && _[0].appid);
-      let _ = _ > 0,
+      let _ = _ > 0 || _,
         _ = {
           focusable: !_,
           autoFocus: !_,
@@ -362523,7 +362960,9 @@ var _ = _.forwardRef(function (_, _) {
                 _ &&
                   (0, _.jsx)(`div`, {
                     className: `CE2V5nys19M-`,
-                    children: (0, _.jsx)(_, {}),
+                    children: (0, _.jsx)(_, {
+                      autoFocus: !0,
+                    }),
                   }),
                 !_ &&
                   this.state.elRoot &&
@@ -365151,7 +365590,7 @@ function _(_) {
 }
 var _ = _.lazy(() =>
     _(
-      () => import(`./chunk~3199095768.js?contenthash=Cr-uVjXQ`),
+      () => import(`./chunk~3199095768.js?contenthash=Byrawbu8`),
       [],
       import.meta.url,
     ),
@@ -365712,7 +366151,7 @@ function _(_) {
     [_] = _(`b24HourClock`),
     _ = _(_(_.CurrentTimeZoneID)),
     _ = _.nSteamVersion > 0 ? _.nSteamVersion.toString() : `local`,
-    _ = _(1795556565, _, _),
+    _ = _(1796254048, _, _),
     _ = ((_.nCPUHz || 0) / 1e3 / 1e3 / 1e3).toFixed(2) + ` GHz`,
     _ = _(_.nSystemRAMSizeMB * 1024 * 1024, 0),
     _ = _(_.nVideoRAMSizeMB * 1024 * 1024, 0),
@@ -368713,7 +369152,7 @@ function _(_) {
   let { appid: _, mode: _, movementRight: _ } = _,
     _ = _(_),
     _ = _(_);
-  if (!_) return null;
+  if (!_ || !_) return null;
   let _ = ``;
   return (
     _ != `preload` && (_ = _(_, _ == `inactive` && `NXfsmc--N-U-`, _ ? _ : _)),
@@ -373933,7 +374372,7 @@ function _(_) {
 }
 var _ = _.lazy(() =>
   _(
-    () => import(`./chunk~91057a6c77.js?contenthash=DbETNSdJ`),
+    () => import(`./chunk~91057a6c77.js?contenthash=DbSy7e3B`),
     __vite__mapDeps([
       73, 1, 2, 17, 6, 18, 4, 5, 7, 8, 3, 9, 12, 19, 20, 16, 14, 21, 26, 27, 28,
       29, 10, 13, 30, 31, 32, 33, 34, 35, 36, 74, 41, 38, 11, 75, 76, 77, 78,
@@ -380928,7 +381367,7 @@ function _(_) {
   let _ = _(_, _.internal_key),
     _ = _?.groupid ?? 0,
     _ = _.groups.find((_) => _._ == _),
-    _ = _.groups[_].is_completed,
+    _ = _.groups[_]?.is_completed ?? !1,
     _ = _?.achievements?.[_.internal_key]?.unlocked ?? !1,
     _ = !!_?.hidden && !_,
     _ = _.has_groups;
@@ -383796,7 +384235,7 @@ var _ = `BWLiOQeNSPs-`,
   _ = (0, _.lazy)(() =>
     _(
       () =>
-        import(`./chunk~0a349b2968.js?contenthash=CDrenOUV`).then((_) => ({
+        import(`./chunk~0a349b2968.js?contenthash=Bu6_nl8i`).then((_) => ({
           default: _.PinnedAchievementsList,
         })),
       __vite__mapDeps([
@@ -384561,7 +385000,7 @@ var _ = _(function (_) {
   }),
   _ = _.lazy(() =>
     _(
-      () => import(`./chunk~37f46d878b.js?contenthash=CmHls44D`),
+      () => import(`./chunk~37f46d878b.js?contenthash=JbqezKdR`),
       [],
       import.meta.url,
     ),
@@ -389086,7 +389525,7 @@ function _(_) {
 }
 var _ = _.lazy(() =>
   _(
-    () => import(`./chunk~61cfadc62b.js?contenthash=CGhwIyOt`),
+    () => import(`./chunk~61cfadc62b.js?contenthash=CK31qk0b`),
     __vite__mapDeps([
       82, 1, 2, 16, 17, 6, 18, 4, 5, 7, 8, 3, 9, 12, 19, 20, 14, 21,
     ]),
@@ -389139,7 +389578,7 @@ function _(_) {
 var _ = _.Fragment,
   _ = _.lazy(() =>
     _(
-      () => import(`./chunk~03f221b53a.js?contenthash=DUMXDaeY`),
+      () => import(`./chunk~03f221b53a.js?contenthash=Cv-qc5Od`),
       [],
       import.meta.url,
     ),
@@ -400584,8 +401023,8 @@ for (
       221: `}`,
       222: `"`,
     },
-    efi = typeof navigator < `u` && /Mac/.test(navigator.platform),
-    tfi =
+    ffi = typeof navigator < `u` && /Mac/.test(navigator.platform),
+    pfi =
       typeof navigator < `u` &&
       /MSIE \d|Trident\/(?:[7-9]|\d{2,})\..*rv:(\d+)/.exec(navigator.userAgent),
     _ = 0;
@@ -400596,12 +401035,12 @@ for (
 for (var _ = 1; _ <= 24; _++) _[_ + 111] = `F` + _;
 for (var _ = 65; _ <= 90; _++)
   ((_[_] = String.fromCharCode(_ + 32)), (_[_] = String.fromCharCode(_)));
-for (var nfi in _) _.hasOwnProperty(nfi) || (_[nfi] = _[nfi]);
+for (var mfi in _) _.hasOwnProperty(mfi) || (_[mfi] = _[mfi]);
 function _(_) {
   var _ =
     (!(
-      (efi && _.metaKey && _.shiftKey && !_.ctrlKey && !_.altKey) ||
-      (tfi && _.shiftKey && _.key && _.key.length == 1) ||
+      (ffi && _.metaKey && _.shiftKey && !_.ctrlKey && !_.altKey) ||
+      (pfi && _.shiftKey && _.key && _.key.length == 1) ||
       _.key == `Unidentified`
     ) &&
       _.key) ||
@@ -411652,7 +412091,7 @@ var _ = `_8eEm0FMiv8s-`,
                   await _(
                     async () => {
                       let { default: _ } = await import(
-                        `./chunk~eee3bbd4cd.js?contenthash=BUtxBxtl`
+                        `./chunk~eee3bbd4cd.js?contenthash=SjRf3FQy`
                       ).then((_) => _._);
                       return {
                         default: _,
@@ -412886,7 +413325,7 @@ var _ = 56,
   _ = 136,
   _ = _.lazy(() =>
     _(
-      () => import(`./chunk~404eafa76f.js?contenthash=Ca1L4qfa`),
+      () => import(`./chunk~404eafa76f.js?contenthash=vUZfoCAL`),
       __vite__mapDeps([
         83, 1, 2, 17, 6, 18, 4, 5, 7, 8, 3, 9, 12, 19, 20, 16, 14, 21, 26, 27,
         28, 29, 10, 13, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 0, 11, 60, 40,
@@ -426962,7 +427401,7 @@ var _ = _(function (_) {
                 onError: () => _(!0),
               }),
             })
-          : _.icon?.appid && !_
+          : _.icon?.appid && _ && !_
             ? (0, _.jsx)(`div`, {
                 className: _(_, _),
                 children: (0, _.jsx)(_, {
@@ -430401,10 +430840,11 @@ var _ = `bJ4Imc3knvY-`,
     })(),
   ),
   _ = 5e3,
-  _ = 500;
-function _() {
-  return _(
-    () => import(`./chunk~51a72c6b13.js?contenthash=BpEYeHs_`),
+  _ = 500,
+  _;
+async function _() {
+  let _ = await _(
+    () => import(`./chunk~51a72c6b13.js?contenthash=Cns13QTp`),
     __vite__mapDeps([
       85, 1, 2, 17, 6, 18, 4, 5, 7, 8, 3, 9, 12, 19, 20, 16, 14, 21, 26, 27, 28,
       29, 10, 13, 30, 31, 32, 33, 34, 35, 36, 42, 37, 38, 39, 11, 43, 44, 45,
@@ -430412,12 +430852,15 @@ function _() {
     ]),
     import.meta.url,
   );
+  return ((_ = _.VirtualKeyboard), _);
 }
 var _ = _.lazy(async () => ({
   default: (await _()).VirtualKeyboard,
 }));
 function _() {
-  _().catch((_) => console.warn(`Failed to preload virtual keyboard`, _));
+  _()
+    .then((_) => _.WatchKeyboardTheme())
+    .catch((_) => console.warn(`Failed to preload virtual keyboard`, _));
 }
 function _(_) {
   let { refNavTree: _, bActive: _ } = _;
@@ -430427,6 +430870,10 @@ function _(_) {
     }, []),
     null
   );
+}
+function _(_) {
+  let { fnSetMounted: _ } = _;
+  return (_.useLayoutEffect(() => (_(!0), () => _(!1)), [_]), null);
 }
 var _ = Number.parseInt(_),
   _ = Number.parseInt(_);
@@ -430453,9 +430900,7 @@ function _(_) {
   let _ = _(_, 100);
   (_(_, `VirtualKeyboardContainer`),
     _.useEffect(() => {
-      _ &&
-        _.current &&
-        (console.log(`giving focus to keyboard 2`), _.current.Activate());
+      _ && _.current && _.current.Activate();
     }),
     _.useEffect(() => {
       _.InitKeyboardLocation(_, _ || _, _.BrowserWindow);
@@ -430467,45 +430912,58 @@ function _(_) {
     [_],
   );
   _(_.OnActiveElementChanged, _);
-  let _ = _(_.GamepadUI.GameAPIOSK()),
-    _ = _(_.GamepadUI.AppRunning());
-  if (_.BUseVRKeyboard() || (!_ && !_)) return null;
-  let _ = (0, _.jsx)(_, {
-    navID: `virtual keyboard`,
-    onGlobalButtonDown: _,
-    navTreeRef: _,
-    virtualFocus: !0,
-    className: _(_, !_ && !_ ? _ : _, _ && `QyGa9mmxGRQ-`, _ && `d0nuGif3MrM-`),
-    onCancelButton: () => _.SetVirtualKeyboardHidden(),
-    onPointerDown: _()
-      ? () => {
-          _.current?.Activate();
-        }
-      : void 0,
-    children: (0, _.jsx)(_, {
-      name: `Virtual Keyboard`,
-      children: (0, _.jsxs)(_.Suspense, {
-        fallback: null,
-        children: [
-          (0, _.jsx)(_, {
-            bVRFloatingKeyboard: !1,
-            bStandalone: _,
-            bModal: _,
-            windowInstance: _,
-            VirtualKeyboardManager: _,
-          }),
-          (0, _.jsx)(_, {
-            refNavTree: _,
-            bActive: _,
-          }),
-        ],
+  let [_, _] = _.useState(!1),
+    _ = _.useRef(void 0),
+    _ = _(_.GamepadUI.GameAPIOSK()),
+    _ = _(_.GamepadUI.AppRunning()),
+    _ = _ && _;
+  if (_.BUseVRKeyboard() || (!_ && !_)) return ((_.current = void 0), null);
+  _.current ||= _ ?? _;
+  let _ = _.current,
+    _ = (0, _.jsx)(_, {
+      navID: `virtual keyboard`,
+      onGlobalButtonDown: _,
+      navTreeRef: _,
+      virtualFocus: !0,
+      className: _(
+        _,
+        !_ && !_ ? _ : _,
+        _ && `QyGa9mmxGRQ-`,
+        _ && `d0nuGif3MrM-`,
+      ),
+      onCancelButton: () => _.SetVirtualKeyboardHidden(),
+      onPointerDown: _()
+        ? () => {
+            _.current?.Activate();
+          }
+        : void 0,
+      children: (0, _.jsx)(_, {
+        name: `Virtual Keyboard`,
+        children: (0, _.jsxs)(_.Suspense, {
+          fallback: null,
+          children: [
+            (0, _.jsx)(_, {
+              bVRFloatingKeyboard: !1,
+              bStandalone: _,
+              bModal: _,
+              windowInstance: _,
+              VirtualKeyboardManager: _,
+            }),
+            (0, _.jsx)(_, {
+              refNavTree: _,
+              bActive: _,
+            }),
+            (0, _.jsx)(_, {
+              fnSetMounted: _,
+            }),
+          ],
+        }),
       }),
-    }),
-  });
+    });
   return _ || _ || _ || _
     ? _
     : (0, _.jsxs)(`div`, {
-        className: _,
+        className: _(_, _ && `oi6T8XVAxf4-`, _ && `QyGa9mmxGRQ-`),
         children: [
           (0, _.jsx)(_, {
             appearance: `darkblur`,
@@ -436479,7 +436937,7 @@ function _() {
       _.nSteamVersion > 0
         ? _.nSteamVersion.toString()
         : _(`#Settings_System_SteamLocalBuild`),
-    _ = _(1795556565, _, _),
+    _ = _(1796254048, _, _),
     _ = _.sSteamBuildDate,
     _ = _() ? ` GMT+0000` : ` GMT-0800`,
     _ = Date.parse(_ + _) / 1e3,
@@ -437613,7 +438071,7 @@ var _ = 1024,
   _ = `ud7CNjXN20U-`,
   _ = _.lazy(() =>
     _(
-      () => import(`./chunk~37f46d878b.js?contenthash=CmHls44D`),
+      () => import(`./chunk~37f46d878b.js?contenthash=JbqezKdR`),
       [],
       import.meta.url,
     ),
@@ -437658,7 +438116,7 @@ function _(_) {
 var _ = `ASeGpOxEMuk-`,
   _ = _.lazy(() =>
     _(
-      () => import(`./chunk~0ccfa34748.js?contenthash=D2bI0ASS`),
+      () => import(`./chunk~0ccfa34748.js?contenthash=BnxD8_Wz`),
       [],
       import.meta.url,
     ),
@@ -443969,7 +444427,7 @@ function _() {
 }
 var _ = _.lazy(() =>
   _(
-    () => import(`./chunk~afd6b5d460.js?contenthash=BsNZPEkk`),
+    () => import(`./chunk~afd6b5d460.js?contenthash=BQgAq4fN`),
     __vite__mapDeps([
       87, 1, 2, 16, 17, 6, 18, 4, 5, 7, 8, 3, 9, 12, 19, 20, 14, 21, 31, 32, 33,
       34, 82, 88,
@@ -458693,7 +459151,7 @@ var _ = class {
   },
   _ = _.lazy(() =>
     _(
-      () => import(`./chunk~7f7a933e18.js?contenthash=BY7o8Tg8`),
+      () => import(`./chunk~7f7a933e18.js?contenthash=Dg1iyikL`),
       [],
       import.meta.url,
     ),
@@ -460467,7 +460925,7 @@ function _() {
 }
 var _ = _.lazy(() =>
   _(
-    () => import(`./chunk~61cfadc62b.js?contenthash=CGhwIyOt`),
+    () => import(`./chunk~61cfadc62b.js?contenthash=CK31qk0b`),
     __vite__mapDeps([
       82, 1, 2, 16, 17, 6, 18, 4, 5, 7, 8, 3, 9, 12, 19, 20, 14, 21,
     ]),
@@ -473860,7 +474318,7 @@ function _() {
 }
 function _() {
   return [
-    _(!0).IN_GAMESCOPE,
+    _(!0).IN_GAMESCOPE && !!SteamClient.System.Perf,
     _(() => _.Get().msgSettingsGlobal?.sdr_to_hdr_brightness ?? 1),
     _.Get().SetHDRSDRContentBrightness,
   ];
@@ -487116,7 +487574,8 @@ var _ = new _(`LibraryUIStore/BasicUIStore`),
             )),
             this.SaveLocalState(),
             (this.m_currentAppFilter = this.m_collectionsAppFilter));
-        }));
+        }),
+        _.InitOwnedGamesCache());
       let _ =
         this.currentCollectionID && _.GetCollection(this.currentCollectionID);
       (this.m_eSelectedGameListView != 1 &&
@@ -487222,6 +487681,13 @@ var _ = new _(`LibraryUIStore/BasicUIStore`),
     }
     get collectionsAppFilterVR() {
       return this.m_collectionsAppFilterVR;
+    }
+    BIsFriendInSavedFilter(_) {
+      return [
+        this.m_collectionsAppFilter,
+        this.m_collectionsAppFilterGamepad,
+        this.m_collectionsAppFilterVR,
+      ].some((_) => _?.GetSelectedOptions(6).includes(_));
     }
     get selectedGameListView() {
       return this.BIsSearchActive() ? 11 : this.m_eSelectedGameListView;

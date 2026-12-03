@@ -2,7 +2,7 @@
  ****/
 
 import { ot as e, ut as t } from "./chunk~01cfc309bf.js";
-import { Zy as n, rx as r } from "./main.js";
+import { Qy as n, ox as r } from "./main.js";
 async function i(e) {
   return c(
     `${r.COMMUNITY_BASE_URL}ogg/${e}/ajaxgetvanityandclanid/?origin=${location.origin}`,

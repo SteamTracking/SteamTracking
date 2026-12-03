@@ -30,7 +30,6 @@ import {
   _,
   _,
   _,
-  _,
 } from "./chunk~6b8ddcaac8.js";
 import { _, _ } from "./chunk~f57d770d64.js";
 import { _, _, _, _, _ } from "./chunk~4eed35ad1f.js";
@@ -57,26 +56,7 @@ import {
 } from "./chunk~b8ca037aae.js";
 import { _, _, _, _, _, _, _, _, _, _ } from "./chunk~3720b337f3.js";
 import { _ } from "./chunk~379edc388d.js";
-import {
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-} from "./main.js";
+import { _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _ } from "./main.js";
 async function _(_, _ = 1e3) {
   return await new Promise((_, _) => {
     let _ = new Image();
@@ -526,23 +506,6 @@ function _(_) {
   );
 }
 function _(_) {
-  let _ = _[0];
-  if (!_?.eCreatorRole || !_.every((_) => !!_?.eCreatorRole)) return;
-  let _ = _.logged_in ? `Recommended_` : ``;
-  if (_.length > 1) return _(`#Sale_CrossPromoCreator_Heading_${_}Several`);
-  let _ = _.strSaleURL
-    ? (0, _.jsx)(_, {
-        url: _.strSaleURL,
-        className: _,
-        bFocusable: !1,
-        children: _.strName,
-      })
-    : _.strName;
-  return (0, _.jsx)(`div`, {
-    children: _(`#Sale_CrossPromoCreator_Heading_${_}${_.eCreatorRole}`, _),
-  });
-}
-function _(_) {
   let { section: _, children: _ } = _,
     _ = _(_)[0]?.comparison_label;
   return (0, _.jsxs)(`div`, {
@@ -561,7 +524,7 @@ function _(_) {
   let { section: _, language: _, rgLayouts: _, strHeading: _, children: _ } = _,
     _ = _.useContext(_),
     _ = _(_, _);
-  if (_(_) || (!_ && (!_.some(_) || (_ && !_))))
+  if (_(_) || (!_ && _ && _(_)) || (!_ && (!_.some(_) || (_ && !_))))
     return (0, _.jsx)(_.Fragment, {
       children: _,
     });
@@ -582,6 +545,9 @@ function _(_) {
       }),
     })
   );
+}
+function _(_) {
+  return _.length === 1 && _[0] === `event_capsule`;
 }
 function _(_) {
   let {

@@ -29,107 +29,107 @@ import {
   dt as l,
   et as u,
   kt as d,
-  l as f,
-  ot as p,
-  r as ee,
-  z as te,
+  l as ee,
+  ot as f,
+  r as te,
+  z as ne,
 } from "./chunk~01cfc309bf.js";
 import {
-  $o as ne,
   Ft as re,
-  _o as ie,
-  go as ae,
-  ks as oe,
-  n as se,
-  tr as ce,
+  bo as ie,
+  js as ae,
+  n as oe,
+  rr as se,
+  ts as ce,
   vo as le,
+  yo as ue,
 } from "./chunk~6b8ddcaac8.js";
-import { S as ue, p as de, x as fe } from "./chunk~4eed35ad1f.js";
-import { t as m } from "./chunk~4c13037b22.js";
+import { S as de, p as fe, x as pe } from "./chunk~4eed35ad1f.js";
+import { t as p } from "./chunk~4c13037b22.js";
 import "./chunk~19394a4118.js";
-import { n as pe } from "./chunk~cbbb6ae37c.js";
-import { t as me } from "./chunk~f4c928a27a.js";
-import { o as he } from "./chunk~af36c62e9f.js";
-import { t as ge } from "./chunk~eefd71512b.js";
-import { t as _e } from "./chunk~429133cc70.js";
-import { r as ve } from "./chunk~e70aabe4d7.js";
+import { n as me } from "./chunk~cbbb6ae37c.js";
+import { t as he } from "./chunk~f4c928a27a.js";
+import { o as ge } from "./chunk~af36c62e9f.js";
+import { t as _e } from "./chunk~eefd71512b.js";
+import { t as ve } from "./chunk~429133cc70.js";
+import { r as ye } from "./chunk~e70aabe4d7.js";
 import {
-  a as ye,
-  c as be,
-  f as xe,
-  l as Se,
-  o as Ce,
-  p as we,
-  s as Te,
-  t as Ee,
+  a as be,
+  c as xe,
+  f as Se,
+  l as Ce,
+  o as we,
+  p as Te,
+  s as Ee,
+  t as De,
 } from "./chunk~7dcf2f426f.js";
-import { n as De } from "./chunk~3ea79bd96d.js";
-import { t as Oe } from "./chunk~166d91af35.js";
-import { a as ke } from "./chunk~fc8a9e4879.js";
+import { n as Oe } from "./chunk~3ea79bd96d.js";
+import { t as ke } from "./chunk~166d91af35.js";
+import { a as Ae } from "./chunk~fc8a9e4879.js";
 import {
-  $v as Ae,
-  AS as h,
-  Ab as je,
-  Cc as Me,
-  Cu as g,
-  ES as Ne,
-  Eu as Pe,
-  Gu as Fe,
-  Hv as Ie,
-  Ic as Le,
-  Ju as Re,
-  Kl as ze,
-  Lb as Be,
-  Pc as _,
-  Su as Ve,
-  TS as v,
-  Tb as He,
-  Tu as Ue,
-  Vc as y,
-  Vv as We,
-  Wv as b,
-  Xr as Ge,
-  Z as Ke,
-  Zb as qe,
-  Zu as x,
-  _b as Je,
-  _r as Ye,
-  _v as Xe,
-  bu as Ze,
-  bx as S,
-  cb as Qe,
-  cc as $e,
-  cy as et,
-  eb as C,
-  ex as w,
-  gl as T,
-  gt as E,
-  gu as tt,
-  gx as nt,
-  ib as D,
-  id as rt,
-  kx as O,
-  lS as it,
-  lr as at,
-  lx as ot,
-  mr as st,
-  nl as ct,
-  ol as lt,
-  qb as ut,
-  ql as dt,
-  rb as ft,
-  rn as pt,
-  ry as mt,
-  sa as ht,
-  ut as gt,
-  uu as _t,
-  vx as k,
-  xu as vt,
-  xy as yt,
-  yb as bt,
-  yu as xt,
-  yy as St,
-  zv as Ct,
+  Au as je,
+  Bb as Me,
+  Bc as Ne,
+  Cu as Pe,
+  Cx as m,
+  Cy as Fe,
+  Dc as Ie,
+  Du as h,
+  Eu as Le,
+  Gc as g,
+  Gv as Re,
+  Jv as _,
+  Kv as ze,
+  Mx as v,
+  NS as y,
+  Nb as Be,
+  OS as b,
+  Ob as Ve,
+  Q as He,
+  Qu as Ue,
+  Rc as x,
+  Sb as We,
+  Tu as Ge,
+  Ty as Ke,
+  Uv as qe,
+  Xb as Je,
+  Xl as Ye,
+  Yu as Xe,
+  Zl as Ze,
+  Zr as Qe,
+  _t as S,
+  bb as $e,
+  bl as C,
+  bu as et,
+  ca as tt,
+  cd as nt,
+  db as rt,
+  dt as it,
+  ex as at,
+  fS as ot,
+  fc as st,
+  fx as w,
+  fy as ct,
+  hr as lt,
+  in as ut,
+  kS as dt,
+  ku as ft,
+  mu as pt,
+  ob as mt,
+  ol as ht,
+  rb as T,
+  rx as E,
+  ry as gt,
+  sb as D,
+  sy as _t,
+  td as O,
+  ul as vt,
+  ur as yt,
+  vr as bt,
+  wu as xt,
+  xv as St,
+  xx as k,
+  yx as Ct,
 } from "./main.js";
 import { t as wt } from "./chunk~d7992cfd18.js";
 import { t as Tt } from "./chunk~c20130a1f0.js";
@@ -148,21 +148,21 @@ var A = l(),
     }
     static Get() {
       return (
-        it(e.sm_Instance, `MarketingMessages store not initialized`),
+        ot(e.sm_Instance, `MarketingMessages store not initialized`),
         e.sm_Instance
       );
     }
     async GetMessageList(t, n = !1) {
-      if (!S.logged_in) return [];
-      let r = O.Init(Ze);
+      if (!m.logged_in) return [];
+      let r = v.Init(xt);
       (r.Body().set_country_code(k.COUNTRY),
-        r.Body().set_elanguage(h(k.LANGUAGE)),
+        r.Body().set_elanguage(y(k.LANGUAGE)),
         r.Body().set_client_package_version(t.nClientPackageVersion),
         r.Body().set_operating_system(t.eOSType),
         n && r.Body().set_include_seen_messages(!0),
-        Ue(r),
-        Pe(r, e.sm_DefaultDataRequest));
-      let i = await g.GetMarketingMessagesForUser(
+        ft(r),
+        je(r, e.sm_DefaultDataRequest));
+      let i = await h.GetMarketingMessagesForUser(
         this.m_SteamInterface.GetServiceTransport(),
         r,
       );
@@ -176,17 +176,17 @@ var A = l(),
       return i.Body().messages();
     }
     async GetSingleMessage(t, n) {
-      let r = O.Init(xt);
-      (r.Body().set_gid(t), Ue(r), Pe(r, e.sm_DefaultDataRequest));
+      let r = v.Init(Pe);
+      (r.Body().set_gid(t), ft(r), je(r, e.sm_DefaultDataRequest));
       let i;
       if (
         ((i =
-          n || S.logged_in
-            ? await g.GetDisplayMarketingMessageForUser(
+          n || m.logged_in
+            ? await h.GetDisplayMarketingMessageForUser(
                 this.m_SteamInterface.GetServiceTransport(),
                 r,
               )
-            : await g.GetDisplayMarketingMessage(
+            : await h.GetDisplayMarketingMessage(
                 this.m_SteamInterface.GetAnonymousServiceTransport(),
                 r,
               )),
@@ -197,11 +197,11 @@ var A = l(),
     }
     MarkMessageSeen(e, t, n) {
       if (this.m_setMessagesSeen.has(e)) return;
-      let r = O.Init(Ve);
+      let r = v.Init(Le);
       (r.Body().set_gid(e),
         r.Body().set_display_index(t),
         r.Body().set_template_type(n),
-        g.MarkMessageSeen(this.m_SteamInterface.GetServiceTransport(), r),
+        h.MarkMessageSeen(this.m_SteamInterface.GetServiceTransport(), r),
         this.m_setMessagesSeen.add(e));
     }
     BIsMessageSeen(e) {
@@ -239,7 +239,7 @@ var N = class {
       (this.m_templateVars = Et(e.template_vars_json()) ?? { ll_image: {} }));
     let t = e.associated_item(!1);
     ((this.m_associatedItemKey = t
-      ? et({ item_type: t.item_type(), id: t.id() })
+      ? ct({ item_type: t.item_type(), id: t.id() })
       : void 0),
       (this.m_rgRecommendedAppIDs = e
         .recommended_items()
@@ -311,16 +311,16 @@ var N = class {
   GetLocalizedAltText(e) {
     return (
       this.m_templateVars?.localized_alt_text?.[e] ||
-      this.m_templateVars?.localized_alt_text?.[C.GetELanguageFallback(e)] ||
+      this.m_templateVars?.localized_alt_text?.[T.GetELanguageFallback(e)] ||
       void 0
     );
   }
   GetTemplateImage() {
     let e = this.m_templateVars.ll_image?.[k.LANGUAGE],
-      t = h(k.LANGUAGE);
+      t = y(k.LANGUAGE);
     return (
       !e &&
-        k.LANGUAGE == v(27) &&
+        k.LANGUAGE == b(27) &&
         ((e = this.m_templateVars.ll_image?.LATAM), (t = 27)),
       e || ((e = this.m_templateVars.ll_image?.english), (t = 0)),
       [e?.path, t]
@@ -328,7 +328,7 @@ var N = class {
   }
   GetTemplateBackgroundImage() {
     let e = this.m_templateVars.background?.[k.LANGUAGE],
-      t = h(k.LANGUAGE);
+      t = y(k.LANGUAGE);
     return (
       e || ((e = this.m_templateVars.background?.english), (t = 0)),
       [e?.path, t]
@@ -348,7 +348,7 @@ var N = class {
   }
   GetPosterImage() {
     let e = this.m_templateVars.poster?.[k.LANGUAGE],
-      t = h(k.LANGUAGE);
+      t = y(k.LANGUAGE);
     return (
       e || ((e = this.m_templateVars.poster?.english), (t = 0)), [e?.path, t]
     );
@@ -396,31 +396,31 @@ var N = class {
     return !!this.m_templateVars.has_animated_assets;
   }
   BHasTemplateAnimatedAssetForLanguage(e) {
-    let t = v(e);
+    let t = b(e);
     return !!this.m_templateVars.mp4?.[t];
   }
   GetTemplateWebM(e) {
-    let t = v(e);
+    let t = b(e);
     return this.m_templateVars.webm?.[t]?.path;
   }
   GetTemplateWebMWithFallback(e) {
-    let t = v(e),
+    let t = b(e),
       n = this.m_templateVars.webm?.[t]?.path;
     if (n) return [n, e];
-    let r = C.GetELanguageFallback(e),
-      i = v(r);
+    let r = T.GetELanguageFallback(e),
+      i = b(r);
     return [this.m_templateVars.webm?.[i]?.path, r];
   }
   GetTemplateMP4(e) {
-    let t = v(e);
+    let t = b(e);
     return this.m_templateVars.mp4?.[t]?.path;
   }
   GetTemplateMP4WithFallback(e) {
-    let t = v(e),
+    let t = b(e),
       n = this.m_templateVars.mp4?.[t]?.path;
     if (n) return [n, e];
-    let r = C.GetELanguageFallback(e),
-      i = v(r);
+    let r = T.GetELanguageFallback(e),
+      i = b(r);
     return [this.m_templateVars.mp4?.[i]?.path, r];
   }
   GetLegalHTML() {
@@ -438,7 +438,7 @@ var N = class {
     return this.m_message.associated_item(!1);
   }
 };
-ut([d], N.prototype, `m_templateVars`, void 0);
+Je([d], N.prototype, `m_templateVars`, void 0);
 var Ot = `^(replay)([0-9]{4})`;
 function kt(e) {
   return e.match(Ot)?.[2];
@@ -456,13 +456,13 @@ function jt(e, t, n) {
       data: a,
       isLoading: o,
       isError: s,
-    } = p({
+    } = f({
       queryKey: [`MarketingMessages`, `List`, i, { bIncludeSeenMessages: !!r }],
       queryFn: () => e.GetMessageList(i, r),
       ...n,
     }),
     c = j.useMemo(() => a?.map((e) => new N(e.message())), [a]),
-    l = Xe(),
+    l = St(),
     u = j.useRef(new Set());
   return (
     l &&
@@ -476,7 +476,7 @@ function jt(e, t, n) {
   );
 }
 function Mt(e, t, n) {
-  let { data: r, isError: i } = p({
+  let { data: r, isError: i } = f({
       queryKey: [`MarketingMessages`, n ? `SinglePreivew` : `Single`, t],
       queryFn: () => e.GetSingleMessage(t, n),
       enabled: !!t,
@@ -485,7 +485,7 @@ function Mt(e, t, n) {
       if (r) {
         let e = new N(r);
         if (n) {
-          let t = ot(`marketingmessage_preview_config`, `application_config`);
+          let t = w(`marketingmessage_preview_config`, `application_config`);
           (t?.dlc_appid_overrides?.length &&
             e.SetDLCAppIDOverride(t.dlc_appid_overrides),
             t?.recommended_appid_overrides?.length &&
@@ -494,7 +494,7 @@ function Mt(e, t, n) {
         return e;
       }
     }, [r, n]),
-    o = Xe(),
+    o = St(),
     s = j.useRef(new Set()),
     c = a?.id;
   if (o && a && c && !s.current.has(c)) {
@@ -504,12 +504,12 @@ function Mt(e, t, n) {
   return { message: a, isError: i };
 }
 function Nt(e, t, n, r, i) {
-  let a = O.Init(vt);
+  let a = v.Init(Ge);
   (a.Body().set_gid(t),
     a.Body().set_display_index(n),
     a.Body().set_template_type(r),
     a.Body().set_click_location(i),
-    g.MarkMessageClicked(e, a));
+    h.MarkMessageClicked(e, a));
 }
 var P = j.createContext({ setLegalText: void 0 });
 function Pt() {
@@ -520,8 +520,8 @@ function Ft() {
 }
 function It(e) {
   let [t, n] = j.useState(),
-    r = Re(`BrowserView.RegisterForMessageFromParent`),
-    i = w(),
+    r = Ue(`BrowserView.RegisterForMessageFromParent`),
+    i = E(),
     a = j.useMemo(() => ({ setLegalText: r && !i ? n : void 0 }), [r, n, i]);
   return (0, A.jsxs)(P.Provider, {
     value: a,
@@ -578,7 +578,7 @@ function zt(e) {
 }
 function Bt(e, t, n) {
   if (!n && e.BHasTemplateAnimatedAssets()) {
-    let n = C.GetELanguageFallback(t);
+    let n = T.GetELanguageFallback(t);
     return (
       e.BHasTemplateAnimatedAssetForLanguage(t) ||
       e.BHasTemplateAnimatedAssetForLanguage(n)
@@ -615,7 +615,7 @@ function Ht(e) {
           : l.current.paused || (l.current.pause(), (u.current = !0)));
     }, []);
   return (
-    ze(document, `visibilitychange`, d),
+    Ye(document, `visibilitychange`, d),
     (0, j.useEffect)(() => d(), [d]),
     (0, A.jsxs)(`video`, {
       ...a,
@@ -666,10 +666,10 @@ function R(e) {
     r = X(),
     i = Q(r.GetTemplateVars().linkurl, 1),
     [a, o] = n ? r.GetTemplateBackgroundImage() : r.GetTemplateImage();
-  return (0, A.jsx)(y, {
+  return (0, A.jsx)(g, {
     focusable: !0,
     noFocusRing: !0,
-    className: _(tn, t && `_0b6eHRCoMso-`),
+    className: x(tn, t && `_0b6eHRCoMso-`),
     onActivate: i,
     children: a && (0, A.jsx)(Vt, { message: r, path: a, eLanguage: o }),
   });
@@ -677,20 +677,20 @@ function R(e) {
 function hn(e) {
   let { fnOnClick: t } = e,
     n = X(),
-    r = h(k.LANGUAGE),
+    r = y(k.LANGUAGE),
     [i, a] = n.GetTemplateMP4WithFallback(r),
     [o, s] = n.GetTemplateWebMWithFallback(r);
   return (
-    it(
+    ot(
       a == s,
       `GameAnimatedImageViaVideo mismatch fallback languages eLang ${r} mp4 ${a} webm ${s}`,
     ),
     (0, A.jsx)(`div`, {
       className: nn,
-      children: (0, A.jsx)(y, {
+      children: (0, A.jsx)(g, {
         focusable: !0,
         noFocusRing: !0,
-        className: _(tn),
+        className: x(tn),
         onActivate: t,
         children: (0, A.jsx)(Ht, {
           muted: !0,
@@ -708,13 +708,13 @@ function hn(e) {
 }
 function z(e) {
   let { id: t } = e,
-    { data: n } = Ct(t),
-    r = n ? Le(n, `main_capsule`) : void 0;
+    { data: n } = qe(t),
+    r = n ? Ne(n, `main_capsule`) : void 0;
   return r ? (0, A.jsx)(gn, { strImageURL: r }) : null;
 }
 function gn(e) {
   return (0, A.jsx)(`div`, {
-    className: _(tn, rn, $t),
+    className: x(tn, rn, $t),
     children: (0, A.jsx)(`img`, { src: e.strImageURL }),
   });
 }
@@ -723,17 +723,17 @@ function _n(e) {
   return (0, A.jsxs)(A.Fragment, {
     children: [
       (0, A.jsx)(`div`, { className: an, children: t }),
-      (0, A.jsx)(`div`, { className: _(on, r && `RhkqxwedI4w-`), children: n }),
+      (0, A.jsx)(`div`, { className: x(on, r && `RhkqxwedI4w-`), children: n }),
     ],
   });
 }
 function vn(e) {
   let { id: t, bPreview: n, bPreferAssetWithoutOverride: r } = e,
-    { data: i } = b(t),
+    { data: i } = _(t),
     a = i?.appid,
-    o = w(),
-    { bIsOwned: s } = ue(t),
-    c = pt(a),
+    o = E(),
+    { bIsOwned: s } = de(t),
+    c = ut(a),
     l = re(a),
     u = Hr(a ?? 0),
     d = (0, j.useMemo)(
@@ -746,20 +746,20 @@ function vn(e) {
           : u,
       [u, n],
     ),
-    f = `steam://openurl/` + (m(i) ?? ``);
+    ee = `steam://openurl/` + (p(i) ?? ``);
   s &&
     a &&
-    (f = o
+    (ee = o
       ? `steam://open/games/details/${a}`
       : `steam://nav/games/details/${a}`);
-  let p = Q(f, 4, s);
+  let f = Q(ee, 4, s);
   return (0, A.jsxs)(`div`, {
     className: sn,
     children: [
-      (0, A.jsx)(T, {
+      (0, A.jsx)(C, {
         className: cn,
-        onClick: p,
-        children: (0, A.jsx)(pe, {
+        onClick: f,
+        children: (0, A.jsx)(me, {
           id: t,
           bPreferLibrary: !0,
           bPreferAssetWithoutOverride: r,
@@ -770,18 +770,18 @@ function vn(e) {
         children: [
           (0, A.jsx)(`div`, {
             className: un,
-            children: (0, A.jsx)(T, {
+            children: (0, A.jsx)(C, {
               className: dn,
-              onClick: p,
+              onClick: f,
               children: i?.name,
             }),
           }),
           (0, A.jsxs)(`div`, {
             className: fn,
             children: [
-              (0, A.jsx)(T, {
-                onClick: p,
-                className: _(pn, mn),
+              (0, A.jsx)(C, {
+                onClick: f,
+                className: x(pn, mn),
                 children: D(
                   s
                     ? `#EventDisplay_ViewInLibrary`
@@ -815,7 +815,7 @@ function vn(e) {
                           (0, A.jsx)(`span`, {
                             children: D(`#MarketingMessages_DLC_lastplayed`),
                           }),
-                          He(d.rtime_last_played),
+                          Ve(d.rtime_last_played),
                         ],
                       }),
                     !!d?.playtime_forever &&
@@ -825,7 +825,7 @@ function vn(e) {
                           (0, A.jsx)(`span`, {
                             children: D(`#MarketingMessages_DLC_hours`),
                           }),
-                          Oe(d.playtime_forever),
+                          ke(d.playtime_forever),
                         ],
                       }),
                   ],
@@ -844,25 +844,25 @@ function B(e) {
 function V(e) {
   let { bHidePrice: t, fnOnClickButton: n } = e,
     r = X(),
-    [i, a] = f(() => [
+    [i, a] = ee(() => [
       r.GetTemplateVars().button_text_custom || r.GetTemplateVars().button_text,
       !!r.GetTemplateVars().hide_price,
     ]),
     o = !!(t || a);
   return (0, A.jsxs)(`div`, {
-    className: _(Kt, !1),
+    className: x(Kt, !1),
     children: [
       (0, A.jsxs)(`div`, {
         className: qt,
         children: [
-          (0, A.jsx)(y, {
+          (0, A.jsx)(g, {
             focusable: !0,
             noFocusRing: !0,
             className: Yt,
             onActivate: n,
             children: i,
           }),
-          !o && (0, A.jsx)(lt, { children: (0, A.jsx)(yn, {}) }),
+          !o && (0, A.jsx)(vt, { children: (0, A.jsx)(yn, {}) }),
         ],
       }),
       (0, A.jsx)(bn, {}),
@@ -871,10 +871,10 @@ function V(e) {
 }
 function yn() {
   let e = X().associated_item_key,
-    { data: t } = Ie(e);
+    { data: t } = ze(e);
   return !t || !t.formatted_final_price
     ? (0, A.jsx)(`div`, { className: Zt })
-    : (0, A.jsx)(`div`, { className: Xt, children: (0, A.jsx)(ce, { id: e }) });
+    : (0, A.jsx)(`div`, { className: Xt, children: (0, A.jsx)(se, { id: e }) });
 }
 function bn(e) {
   let t = X();
@@ -888,7 +888,7 @@ function bn(e) {
 function H(e) {
   let { id: t, type: n, eClickLocation: r } = e,
     i = Kr(t, n, r);
-  return (0, A.jsx)(me, {
+  return (0, A.jsx)(he, {
     id: t,
     type: n,
     fnOnClickOverride: (e) => {
@@ -905,7 +905,7 @@ function U(e) {
     onClick: (e) => {
       (e.preventDefault(), i(e));
     },
-    children: (0, A.jsx)(De, {
+    children: (0, A.jsx)(Oe, {
       capsule: t,
       imageType: n,
       bShowParentApp: !1,
@@ -918,17 +918,17 @@ function xn(e) {
   let t = X(),
     n = t.GetTemplateVars().update_event_clan_accountid,
     r = t.GetTemplateVars().update_event_gid,
-    { eventModel: i, bLoading: a, sErrorMessage: o } = ke(n, r, e);
+    { eventModel: i, bLoading: a, sErrorMessage: o } = Ae(n, r, e);
   return { message: t, eventModel: i };
 }
 function Sn(e) {
   let { bPreview: t, bUseAnimated: n } = e,
     { message: r, eventModel: i } = xn(t),
-    { data: a } = b(r.associated_item_key),
-    o = m(a) ?? ``,
+    { data: a } = _(r.associated_item_key),
+    o = p(a) ?? ``,
     s = wn(i, o, 1),
     c = wn(i, o, 2);
-  return (0, A.jsx)(E, {
+  return (0, A.jsx)(S, {
     submethod: `partner_event`,
     children: (0, A.jsxs)(I, {
       children: [
@@ -956,7 +956,7 @@ function Sn(e) {
 function Cn(e) {
   let { message: t, fnOnClickButton: n, eventModel: r, bUseAnimated: i } = e,
     [a, o] = t.GetTemplateImage(),
-    s = h(k.LANGUAGE);
+    s = y(k.LANGUAGE);
   return (0, A.jsxs)(`div`, {
     className: Ut,
     children: [
@@ -964,10 +964,10 @@ function Cn(e) {
         strType: D(`#MarketingMessages_MajorUpdate`),
         strTitle: r?.GetNameWithFallback(s),
       }),
-      (0, A.jsxs)(y, {
+      (0, A.jsxs)(g, {
         focusable: !0,
         noFocusRing: !0,
-        className: _(Wt),
+        className: x(Wt),
         onActivate: n,
         children: [
           a && !i && (0, A.jsx)(Vt, { message: t, path: a, eLanguage: o }),
@@ -978,10 +978,10 @@ function Cn(e) {
   });
 }
 function wn(e, t, n) {
-  let r = fe(e?.appid),
-    i = rt(Wr(t), `partner_event`);
+  let r = pe(e?.appid),
+    i = nt(Wr(t), `partner_event`);
   if (e?.BIsVisibleEvent() && r && e.BIsValidForRealm(k.EREALM)) {
-    let n = nt();
+    let n = Ct();
     k.IN_CLIENT && (n > 1726604483 || n == 0)
       ? (t = `steam://open/library/event/${e.appid}|${e.GID}`)
       : ((t = `${k.STORE_BASE_URL}news/app/${e.appid}?emclan=${e.clanSteamID.ConvertTo64BitString()}&emgid=${e.GID}`),
@@ -998,7 +998,7 @@ function En(e) {
     isLoading: t,
     isError: n,
     data: r,
-  } = p({
+  } = f({
     queryKey: [`useDLCHubCount`, e],
     queryFn: async () => Dn(e),
     enabled: !!(e && e != 0),
@@ -1032,13 +1032,13 @@ function jn(e) {
     (0, j.useEffect)(() => {
       if (n) {
         let e = i
-          ? Qe(`#MarketingMessages_See_Count_Items`, i)
+          ? rt(`#MarketingMessages_See_Count_Items`, i)
           : D(`#MarketingMessages_See_All_Items`);
         (n.OverrideCustomText(e),
           n.OverrideURL(`${k.STORE_BASE_URL}dlc/${n.associated_item_appid}`));
       }
     }, [n, i]),
-    (0, A.jsx)(E, {
+    (0, A.jsx)(S, {
       submethod: `dlc_override`,
       children: (0, A.jsxs)(I, {
         children: [
@@ -1193,8 +1193,8 @@ function Rn(e) {
     i = (0, j.useRef)(null);
   wt(i);
   let a = Q(t.GetTemplateVars().linkurl, 1),
-    o = w();
-  return (0, A.jsx)(y, {
+    o = E();
+  return (0, A.jsx)(g, {
     focusable: !0,
     noFocusRing: !0,
     onActivate: (e) => (!o && t.GetFeaturedVideoAutoPlay() ? a(e) : r(!0)),
@@ -1210,12 +1210,12 @@ function Rn(e) {
           crossOrigin: `anonymous`,
           children: [
             (0, A.jsx)(`source`, {
-              src: ct(t.GetFeaturedVideoWebMURL()),
+              src: ht(t.GetFeaturedVideoWebMURL()),
               type: `video/webm`,
             }),
             !k.IN_CLIENT &&
               (0, A.jsx)(`source`, {
-                src: ct(t.GetFeaturedVideoMP4URL()),
+                src: ht(t.GetFeaturedVideoMP4URL()),
                 type: `video/mp4`,
               }),
             (0, A.jsx)(Bn, { message: t }),
@@ -1232,7 +1232,7 @@ function zn(e) {
   return (0, A.jsxs)(A.Fragment, {
     children: [
       (0, A.jsx)(`img`, { src: a, className: In }),
-      (0, A.jsx)(Me, {}),
+      (0, A.jsx)(Ie, {}),
     ],
   });
 }
@@ -1243,8 +1243,8 @@ function Bn(e) {
         n = t.GetTemplateVars()?.last_asset_mtime,
         r = [];
       for (let i = 0; i < 32; ++i) {
-        if (!C.IsELanguageValidInRealm(i, k.EREALM)) continue;
-        let a = v(i);
+        if (!T.IsELanguageValidInRealm(i, k.EREALM)) continue;
+        let a = b(i);
         if (e && e[a]) {
           let o = e[a].path,
             s = F(t.id, i, n, { type: `file`, path: o });
@@ -1254,9 +1254,9 @@ function Bn(e) {
               {
                 src: s,
                 kind: `subtitles`,
-                srcLang: Ne(i),
+                srcLang: dt(i),
                 default: k.LANGUAGE == a,
-                label: D(`#language_selection_` + v(i)),
+                label: D(`#language_selection_` + b(i)),
               },
               t.id + ` ` + i,
             ),
@@ -1271,7 +1271,7 @@ function Vn(e) {
   let { bLowBandwidthMode: t } = e,
     n = X(),
     r = !t && n.GetTemplateVars().custom_display === `featured_video`;
-  return (0, A.jsx)(E, {
+  return (0, A.jsx)(S, {
     children: (0, A.jsxs)(I, {
       children: [
         (0, A.jsx)(R, { isBackgroundBlur: !0, bOverrideUseBackgroundImage: r }),
@@ -1288,7 +1288,7 @@ function Vn(e) {
 }
 function Hn(e) {
   let t = Q(X().GetTemplateVars().linkurl, 6);
-  return (0, A.jsx)(E, {
+  return (0, A.jsx)(S, {
     children: (0, A.jsxs)(I, {
       children: [
         (0, A.jsx)(R, { isBackgroundBlur: !0 }),
@@ -1298,10 +1298,10 @@ function Hn(e) {
     }),
   });
 }
-var Un = e(_e());
+var Un = e(ve());
 function Wn(e) {
   let { id: t } = e,
-    { data: n } = b(t),
+    { data: n } = _(t),
     r = (0, j.useMemo)(() => {
       if (!n) return [];
       let e = n.categories?.supported_player_categoryids?.slice(0, 1) || [];
@@ -1317,11 +1317,11 @@ function Wn(e) {
   return !r || r.length == 0
     ? null
     : (0, A.jsx)(`div`, {
-        className: _(ne, `SaleTagBlockCtn`),
+        className: x(ce, `SaleTagBlockCtn`),
         children:
           r?.length > 0
             ? (0, A.jsx)(`div`, {
-                className: _(oe, ae),
+                className: x(ae, le),
                 children: r.map((e) =>
                   (0, A.jsx)(Kn, { categoryID: e }, `cat_` + e),
                 ),
@@ -1332,7 +1332,7 @@ function Wn(e) {
 var Gn = class e {
   m_rgCategories;
   constructor() {
-    this.m_rgCategories = ot(`feature_categories`, `application_config`);
+    this.m_rgCategories = w(`feature_categories`, `application_config`);
   }
   static g_Self = null;
   static Get() {
@@ -1344,11 +1344,11 @@ function Kn(e) {
     n = Gn.Get().m_rgCategories.find((e) => e.categoryid == t);
   return n
     ? (0, A.jsx)(`div`, {
-        className: ie,
-        children: (0, A.jsx)(Ge, {
+        className: ue,
+        children: (0, A.jsx)(Qe, {
           toolTipContent: n.display_name,
           children: (0, A.jsx)(`div`, {
-            className: le,
+            className: ie,
             style: {
               background: `url(${k.STORE_CDN_URL}${n.image_url}) no-repeat center center/cover`,
             },
@@ -1364,17 +1364,17 @@ function qn(e) {
       bLowBandwidthMode: r,
       bUseAssetWithoutOverride: i,
     } = e,
-    { data: a } = Ae(t),
-    { data: o } = b(t),
-    s = _t(t);
+    { data: a } = gt(t),
+    { data: o } = _(t),
+    s = pt(t);
   return !a || !o
     ? (0, A.jsx)(`div`, {
-        className: _(Te, xe),
-        children: (0, A.jsx)(ge, { size: `medium` }),
+        className: x(Ee, Se),
+        children: (0, A.jsx)(_e, { size: `medium` }),
       })
     : (0, A.jsx)(`div`, {
-        className: _(Te, xe),
-        children: (0, A.jsx)(Ee, {
+        className: x(Ee, Se),
+        children: (0, A.jsx)(De, {
           id: t,
           elFeaturedInCenter: (0, A.jsx)(Jn, {
             id: t,
@@ -1390,30 +1390,30 @@ function qn(e) {
 }
 function Jn(e) {
   let { id: t, fnOnClickButton: n, bUseAssetWithoutOverride: r } = e,
-    [, i] = dt(),
-    { data: a } = Ct(t, r),
-    { data: o } = b(t),
-    { data: s } = We(t),
-    { data: c } = mt(t);
+    [, i] = Ze(),
+    { data: a } = qe(t, r),
+    { data: o } = _(t),
+    { data: s } = Re(t),
+    { data: c } = _t(t);
   if (!a || !s || !o) return null;
-  let l = Le(a, `main_capsule`);
-  return (0, A.jsxs)(y, {
+  let l = Ne(a, `main_capsule`);
+  return (0, A.jsxs)(g, {
     focusable: !0,
     noFocusRing: !0,
-    className: Se,
+    className: Ce,
     ...i,
     onActivate: n,
     children: [
-      (0, A.jsx)(`img`, { className: be, src: l, alt: o.name || `` }),
+      (0, A.jsx)(`img`, { className: xe, src: l, alt: o.name || `` }),
       (0, A.jsxs)(`div`, {
-        className: ye,
+        className: be,
         children: [
-          (0, A.jsx)(`div`, { className: _(Ce), children: o.name || `` }),
+          (0, A.jsx)(`div`, { className: x(we), children: o.name || `` }),
           (0, A.jsxs)(`div`, {
-            className: we,
+            className: Te,
             children: [s.short_description, ` `],
           }),
-          (0, A.jsx)(se, {
+          (0, A.jsx)(oe, {
             rgTagIDs: c ? c.slice(0, 10).map((e) => e.tagid || 0) : [],
             instanceNum: 0,
             bLargeText: !0,
@@ -1435,7 +1435,7 @@ function Qn(e) {
     r = X(),
     i = Q(r.GetTemplateVars().linkurl, 5),
     a = r.associated_item_key;
-  return (0, A.jsx)(E, {
+  return (0, A.jsx)(S, {
     submethod: `mm-auto-render`,
     children: (0, A.jsxs)(I, {
       children: [
@@ -1454,7 +1454,7 @@ function Qn(e) {
                   (0, A.jsx)($n, { message: r, id: a }),
                 ],
               }),
-              (0, A.jsx)(de, {
+              (0, A.jsx)(fe, {
                 appid: r.associated_item_appid,
                 children: (0, A.jsx)(qn, {
                   id: a,
@@ -1477,14 +1477,14 @@ function Qn(e) {
 }
 function $n(e) {
   let { message: t, id: n } = e,
-    { data: r } = b(n),
+    { data: r } = _(n),
     i = r?.free_weekend,
-    [a] = he(`timezone`),
-    [o] = he(`locale`);
+    [a] = ge(`timezone`),
+    [o] = ge(`locale`);
   if (t.GetType() == 14) {
     if (i?.text) return (0, A.jsx)(`div`, { className: Y, children: i.text });
     if (i?.end_time) {
-      o && ft.SetPreferredLocales([o]);
+      o && mt.SetPreferredLocales([o]);
       let e = a || Intl.DateTimeFormat().resolvedOptions().timeZone,
         t = i.end_time,
         n = Un.unix(t).tz(e),
@@ -1492,7 +1492,7 @@ function $n(e) {
         s = r.match(/^-?\d/)
           ? `UTC${Un.unix(t).tz(e).format(`Z`).replace(`:00`, ``)}`
           : r,
-        c = bt(n.unix(), !1, s, a);
+        c = We(n.unix(), !1, s, a);
       return (0, A.jsx)(`div`, {
         className: Y,
         children: D(`#msg_free_play_until`, c),
@@ -1515,8 +1515,8 @@ var er = `OdjDhjB2yrA-`,
 function or() {
   let e = X(),
     { sale_clan_account: t, sale_clan_event_gid: n } = e.GetTemplateVars(),
-    { eventModel: r, bLoading: i } = ke(t ? Number(t) : void 0, n),
-    a = ve(r, `capsule`, h(k.LANGUAGE)),
+    { eventModel: r, bLoading: i } = Ae(t ? Number(t) : void 0, n),
+    a = ye(r, `capsule`, y(k.LANGUAGE)),
     o = e.GetRecommendedAppIDs().length >= 4,
     s = (0, j.useMemo)(
       () =>
@@ -1530,9 +1530,9 @@ function or() {
     (0, j.useEffect)(() => {
       let t = sr(e.GetSaleItemCount());
       t &&
-        e.OverrideCustomText(D(`#MarketingMessages_See_AtLeast_Items`, ht(t)));
+        e.OverrideCustomText(D(`#MarketingMessages_See_AtLeast_Items`, tt(t)));
     }, [e]),
-    (0, A.jsx)(E, {
+    (0, A.jsx)(S, {
       submethod: `sale_items`,
       children: (0, A.jsxs)(I, {
         children: [
@@ -1577,10 +1577,10 @@ function cr(e) {
     a = Q(i, 1);
   if (r) return (0, A.jsx)(`div`, { className: er });
   if (!t || !n) return (0, A.jsx)(R, {});
-  let o = t.GetNameWithFallback(h(k.LANGUAGE)),
+  let o = t.GetNameWithFallback(y(k.LANGUAGE)),
     s = t.endTime,
-    c = !!s && s > je();
-  return (0, A.jsxs)(y, {
+    c = !!s && s > Be();
+  return (0, A.jsxs)(g, {
     focusable: !0,
     noFocusRing: !0,
     className: er,
@@ -1598,7 +1598,7 @@ function cr(e) {
           c &&
             (0, A.jsx)(`div`, {
               className: `HY39mN5xR8M-`,
-              children: D(`#MarketingMessages_SaleEvent_Through`, Je(s, ir)),
+              children: D(`#MarketingMessages_SaleEvent_Through`, $e(s, ir)),
             }),
         ],
       }),
@@ -1627,7 +1627,7 @@ function ur(e) {
   );
 }
 var dr = j.lazy(() =>
-  Be(
+  Me(
     () => import(`./chunk~035fbeff8f.js`),
     __vite__mapDeps([0, 1, 2, 3, 4, 5, 6, 7, 8]),
     import.meta.url,
@@ -1635,9 +1635,9 @@ var dr = j.lazy(() =>
 );
 function fr(e) {
   let { message: t, active: n, preview: r } = e,
-    i = h(k.LANGUAGE),
+    i = y(k.LANGUAGE),
     { bLowBandwidthMode: a } = Rt();
-  if (At(t.GetTemplateVars().custom_display || ``) && S.logged_in) {
+  if (At(t.GetTemplateVars().custom_display || ``) && m.logged_in) {
     let e = Number(kt(t.GetTemplateVars().custom_display || ``));
     return isNaN(e) ? null : (0, A.jsx)(dr, { active: n, year: e });
   }
@@ -1690,7 +1690,7 @@ function Fr(e) {
     [a, o] = j.useState(!1),
     [s, c] = j.useState(0);
   Tt(pr);
-  let l = te();
+  let l = ne();
   if (
     (j.useEffect(() => {
       r &&
@@ -1746,8 +1746,8 @@ function Ir(e) {
         ),
       })
     : (0, A.jsx)(`div`, {
-        className: _(Cr, wr),
-        children: (0, A.jsx)(ge, { size: `xxlarge`, msDelayAppear: 500 }),
+        className: x(Cr, wr),
+        children: (0, A.jsx)(_e, { size: `xxlarge`, msDelayAppear: 500 }),
       });
 }
 function Lr(e) {
@@ -1768,9 +1768,9 @@ function Lr(e) {
           className: _r,
           children: [
             (0, A.jsx)(`div`, {
-              className: _(vr, s && `gHoA3r84Hvo-`),
+              className: x(vr, s && `gHoA3r84Hvo-`),
               onClick: s,
-              children: (0, A.jsx)($e, { angle: 180 }),
+              children: (0, A.jsx)(st, { angle: 180 }),
             }),
             (0, A.jsx)(`div`, { className: yr }),
             (0, A.jsx)(`div`, {
@@ -1779,9 +1779,9 @@ function Lr(e) {
             }),
             (0, A.jsx)(`div`, { className: yr }),
             (0, A.jsx)(`div`, {
-              className: _(vr, c && `gHoA3r84Hvo-`),
+              className: x(vr, c && `gHoA3r84Hvo-`),
               onClick: c,
-              children: (0, A.jsx)($e, { angle: 0 }),
+              children: (0, A.jsx)(st, { angle: 0 }),
             }),
           ],
         }),
@@ -1793,7 +1793,7 @@ function Rr(e) {
   let { active: t, iMessage: n, setMessage: r } = e,
     i = j.useCallback(() => r(n), [r, n]);
   return (0, A.jsx)(`div`, {
-    className: _(Sr, t && `gHoA3r84Hvo-`),
+    className: x(Sr, t && `gHoA3r84Hvo-`),
     onClick: i,
   });
 }
@@ -1813,11 +1813,11 @@ function zr(e) {
   );
 }
 function Z(e) {
-  return (0, A.jsxs)(st, {
+  return (0, A.jsxs)(lt, {
     style: { maxWidth: `400px`, margin: `0 auto` },
     children: [
-      (0, A.jsxs)(Ye, { children: [D(`#Error_Generic`), ` `] }),
-      (0, A.jsx)(at, { children: e.children }),
+      (0, A.jsxs)(bt, { children: [D(`#Error_Generic`), ` `] }),
+      (0, A.jsx)(yt, { children: e.children }),
     ],
   });
 }
@@ -1846,7 +1846,7 @@ function Vr(e) {
     exitActive: Ar,
     exitDone: jr,
   };
-  return (0, A.jsx)(ee, {
+  return (0, A.jsx)(te, {
     in: r,
     nodeRef: o,
     classNames: c,
@@ -1856,7 +1856,7 @@ function Vr(e) {
     children: (0, A.jsx)(Nr.Provider, {
       value: a,
       children: (0, A.jsx)(`div`, {
-        className: _(Tr, r && `gHoA3r84Hvo-`),
+        className: x(Tr, r && `gHoA3r84Hvo-`),
         ref: o,
         children: (0, A.jsx)(ur, { message: t, active: r }),
       }),
@@ -1864,8 +1864,8 @@ function Vr(e) {
   });
 }
 function Hr(e) {
-  let t = St(),
-    n = p({
+  let t = Fe(),
+    n = f({
       queryKey: [`useGamePlaytimeInfo`, e],
       queryFn: async () => Ur(e, t),
       enabled: !!(e && e != 0),
@@ -1873,21 +1873,21 @@ function Hr(e) {
   return n.isSuccess ? n.data : null;
 }
 async function Ur(e, t) {
-  let n = O.Init(Ke);
-  (n.Body().set_steamid(S.steamid),
+  let n = v.Init(He);
+  (n.Body().set_steamid(m.steamid),
     n.Body().set_appids_filter([e]),
     n.Body().set_include_played_free_games(!0),
     n.Body().set_language(k.LANGUAGE));
-  let r = await gt.GetOwnedGames(t, n);
+  let r = await it.GetOwnedGames(t, n);
   return r.Body().games().length > 0 ? r.Body().games()[0].toObject() : {};
 }
 function Wr(e) {
-  return qe() && e?.startsWith(`https://store.steampowered.com/`)
+  return at() && e?.startsWith(`https://store.steampowered.com/`)
     ? e.replace(`https://store.steampowered.com/`, k.STORE_BASE_URL)
     : e;
 }
 function Gr(e) {
-  let t = St(),
+  let t = Fe(),
     n = X(),
     r = Pr();
   return (
@@ -1911,14 +1911,14 @@ function Q(e, t, n = !1) {
           : t == 5
             ? (i = `game_capsule`)
             : t == 6 && (i = `partner_event`);
-  let a = rt(Wr(e), i);
+  let a = nt(Wr(e), i);
   return (
     n && (a = e),
     a.startsWith(`steam://`) || (a = `steam://openurl/${a}`),
     (0, j.useCallback)(
       (e) => {
         r();
-        let t = Fe(e);
+        let t = Xe(e);
         t.location.href = a;
       },
       [a, r],
@@ -1926,9 +1926,9 @@ function Q(e, t, n = !1) {
   );
 }
 function Kr(e, t, n) {
-  let r = et({ item_type: tt(t), id: e }),
-    { data: i } = b(r);
-  return Q(m(i) ?? k.STORE_BASE_URL, n);
+  let r = ct({ item_type: et(t), id: e }),
+    { data: i } = _(r);
+  return Q(p(i) ?? k.STORE_BASE_URL, n);
 }
 var qr = j.createContext({ prioritized_list: !1 });
 function Jr(e) {
@@ -1937,7 +1937,7 @@ function Jr(e) {
     a = j.useMemo(() => (new URLSearchParams(i.search), {}), [i.search]);
   return (
     j.useEffect(() => {
-      (ot(`marketingmessage_config`, `application_config`), r({}));
+      (w(`marketingmessage_config`, `application_config`), r({}));
     }, [a]),
     t
       ? (0, A.jsxs)(qr.Provider, { value: t, children: [e.children, ` `] })
@@ -1946,14 +1946,14 @@ function Jr(e) {
 }
 var Yr = t({ MarketingMessageRoutes: () => $, default: () => Xr }),
   $ = {
-    List: () => `${x.MarketingMessages()}list/`,
-    Message: (e) => `${x.MarketingMessages()}${e}`,
-    MessagePreview: (e) => `${x.MarketingMessages()}preview/${e}`,
+    List: () => `${O.MarketingMessages()}list/`,
+    Message: (e) => `${O.MarketingMessages()}${e}`,
+    MessagePreview: (e) => `${O.MarketingMessages()}preview/${e}`,
   };
 function Xr(e) {
   let t = $r();
   return t
-    ? (0, A.jsx)(E, {
+    ? (0, A.jsx)(S, {
         domain: `store.steampowered.com`,
         controller: `message`,
         method: `default`,
@@ -1992,7 +1992,7 @@ function Qr(e) {
 }
 function $r() {
   let [e, t] = j.useState(null),
-    n = yt();
+    n = Ke();
   return (
     j.useEffect(() => {
       e || t(Qr(n));

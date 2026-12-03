@@ -3,51 +3,51 @@
 
 import { o as e } from "./chunk~f025431ab0.js";
 import {
-  G as t,
-  Pt as n,
-  S as r,
-  at as i,
-  k as a,
-  z as o,
+  It as t,
+  S as n,
+  V as r,
+  k as i,
+  q as a,
+  st as o,
 } from "./chunk~01cfc309bf.js";
 import {
-  Qr as s,
-  Zr as c,
-  c as l,
-  jn as u,
-  wi as d,
-  xl as f,
+  $r as s,
+  Cl as c,
+  Ei as l,
+  Qr as u,
+  c as d,
+  jn as f,
 } from "./chunk~3f4314f3b4.js";
-import { t as ee } from "./chunk~eefd71512b.js";
-import { t as p } from "./chunk~77ea210942.js";
+import { t as p } from "./chunk~eefd71512b.js";
+import { t as ee } from "./chunk~77ea210942.js";
 import {
-  $h as m,
-  Cs as h,
-  Cu as g,
-  Df as te,
-  Gd as ne,
+  Ap as m,
+  Bm as h,
+  Bp as te,
+  Cp as ne,
+  Cs as re,
+  Cu as ie,
+  Df as ae,
+  Gd as g,
   Is as _,
-  Jf as re,
-  Lf as v,
-  Mm as y,
-  Nf as b,
-  Pd as x,
-  Qd as S,
-  Wf as ie,
-  Xm as ae,
-  Yp as oe,
-  cm as se,
-  hm as ce,
-  jf as C,
-  km as le,
+  Jm as v,
+  Lf as y,
+  Lm as b,
+  Nf as x,
+  Pd as S,
+  Qd as C,
+  Wf as oe,
+  Xf as se,
+  Yp as ce,
+  Zh as w,
+  _h as le,
+  jf as T,
+  kp as E,
   l as ue,
-  lm as w,
-  lp as de,
-  mm as T,
-  n as fe,
-  o as pe,
-  rm as E,
-  th as D,
+  n as de,
+  o as fe,
+  vp as pe,
+  wp as D,
   zs as O,
 } from "./main.js";
 function k(e) {
@@ -58,29 +58,29 @@ function A(e, t) {
   return { queryKey: k(n), queryFn: async () => j(e, n), staleTime: 864e5 };
 }
 async function j(e, t) {
-  let n = D.Init(le);
+  let n = le.Init(b);
   n.Body().set_country_code(t);
-  let r = await y.GetPriceStops(e, n);
+  let r = await h.GetPriceStops(e, n);
   if (!r.BSuccess()) throw `Error loading price stops: ${r.GetErrorMessage()}`;
   return r.Body().toObject().price_stops || [];
 }
 function M(e) {
   return e?.length
     ? [
-        { price: 0, label: S(`#FacetedBrowse_Price_Free`) },
+        { price: 0, label: C(`#FacetedBrowse_Price_Free`) },
         ...e.map((e) => ({
           price: Number(e.amount_in_cents ?? 0) / 100,
-          label: S(`#FacetedBrowse_Price_Under`, e.formatted_amount ?? ``),
+          label: C(`#FacetedBrowse_Price_Under`, e.formatted_amount ?? ``),
         })),
-        { price: void 0, label: S(`#FacetedBrowse_Price_Any`) },
+        { price: void 0, label: C(`#FacetedBrowse_Price_Any`) },
       ]
     : [];
 }
 function N() {
-  let e = de(),
-    n = oe(),
-    { data: r } = t({ ...A(n, e), select: M });
-  return r ?? [];
+  let e = ce(),
+    t = v(),
+    { data: n } = a({ ...A(t, e), select: M });
+  return n ?? [];
 }
 function P(e, t) {
   return M(e.getQueryData(k(t)));
@@ -91,7 +91,7 @@ function F(e, t, n) {
     let e = parseInt(r[0].substring(7));
     if (e > 0) return n && n[e];
   }
-  return S((ne.GetWithFallback(r, t) || ``).trim());
+  return C((g.GetWithFallback(r, t) || ``).trim());
 }
 function I(e) {
   return String(e.type) + e.id;
@@ -111,7 +111,7 @@ function R(e) {
   return !1;
 }
 function z(e) {
-  m(!0, `Unexpected code running in SSR Server: ` + e);
+  w(!0, `Unexpected code running in SSR Server: ` + e);
 }
 var B = {
     include_assets: !0,
@@ -164,16 +164,16 @@ function he(e, t, n, r, i, a) {
     l = [];
   if (!e || e.length == 0) return o;
   let u = [
-    b.k_RejectSupportedLanguage,
-    b.k_RejectAlreadyDisplayed,
-    b.k_RejectNoTrailer,
+    x.k_RejectSupportedLanguage,
+    x.k_RejectAlreadyDisplayed,
+    x.k_RejectNoTrailer,
   ];
   for (let a of e) {
     let e = a.id,
-      d = b.k_NotRejected;
+      d = x.k_NotRejected;
     switch (a.item_type) {
       case `sub`:
-        let i = x.Get().GetPackage(e);
+        let i = S.Get().GetPackage(e);
         if (i?.GetIncludedAppIDs()?.length !== 1) {
           d = _e(e, t, r, !0);
           break;
@@ -186,12 +186,12 @@ function he(e, t, n, r, i, a) {
         d = ve(e, t, r, !0);
     }
     if (
-      (d == b.k_NotRejected
-        ? ((a.rejected = b.k_NotRejected), o.push({ ...a, priority: 1 }))
+      (d == x.k_NotRejected
+        ? ((a.rejected = x.k_NotRejected), o.push({ ...a, priority: 1 }))
         : u.includes(d)
-          ? ((a.rejected = b.k_NotRejected), s.push(a))
+          ? ((a.rejected = x.k_NotRejected), s.push(a))
           : ((a.rejected = d),
-            d == b.k_RejectIgnoredGame ? c.push(a) : l.push(a)),
+            d == x.k_RejectIgnoredGame ? c.push(a) : l.push(a)),
       o.length > i)
     )
       break;
@@ -208,7 +208,7 @@ function V(e, t, n, r) {
     e.push({ ...t[i], priority: r });
 }
 function H(e, t) {
-  let n = u.Get();
+  let n = f.Get();
   if (
     t.only_current_platform &&
     n.BHasPlatformPreferenceSet() &&
@@ -218,104 +218,104 @@ function H(e, t) {
       (e.GetPlatforms()?.steamos_linux && n.BIsPreferredPlatform(`linux`))
     )
   )
-    return b.k_RejectWrongPlatform;
-  if (!t.prepurchase && e.BIsComingSoon()) return b.k_RejectNoComingSoon;
+    return x.k_RejectWrongPlatform;
+  if (!t.prepurchase && e.BIsComingSoon()) return x.k_RejectNoComingSoon;
   let r = e.GetPlatforms();
   return !t.virtual_reality && r && r.vr_support && r.vr_support.vrhmd_only
-    ? b.k_RejectNoVR
+    ? x.k_RejectNoVR
     : e.GetAllCreatorClanIDs()?.some((e) => n.BIsIgnoringCurator(e))
-      ? b.k_RejectCreatorClan
-      : b.k_NotRejected;
+      ? x.k_RejectCreatorClan
+      : x.k_NotRejected;
 }
 function U(e, t) {
   if (t.localized) {
-    let t = ae(T.LANGUAGE);
+    let t = te(E.LANGUAGE);
     if (!e.GetAllLanguagesWithSomeSupport()?.includes(t))
-      return b.k_RejectSupportedLanguage;
+      return x.k_RejectSupportedLanguage;
   }
-  return b.k_NotRejected;
+  return x.k_NotRejected;
 }
 function ge(e, t, n, r, i) {
-  let a = x.Get().GetApp(e);
-  if (!a) return b.k_RejectNotLoaded;
+  let a = S.Get().GetApp(e);
+  if (!a) return x.k_RejectNotLoaded;
   let o = H(a, t);
-  if (o != b.k_NotRejected) return o;
-  let s = u.Get();
-  if (s.BIsGameIgnored(e)) return b.k_RejectIgnoredGame;
-  if (s.BExcludeTagIDs(a.GetTagIDs())) return b.k_RejectIgnoreGameTags;
+  if (o != x.k_NotRejected) return o;
+  let s = f.Get();
+  if (s.BIsGameIgnored(e)) return x.k_RejectIgnoredGame;
+  if (s.BExcludeTagIDs(a.GetTagIDs())) return x.k_RejectIgnoreGameTags;
   if (s.BExcludesContentDescriptor(a.GetContentDescriptorIDs()))
-    return b.k_RejectIgnoreContentDescriptors;
-  if (!t.early_access && a.BIsEarlyAccess()) return b.k_RejectEarlyAccess;
+    return x.k_RejectIgnoreContentDescriptors;
+  if (!t.early_access && a.BIsEarlyAccess()) return x.k_RejectEarlyAccess;
   let c = a.GetAppType();
-  if (!t.software && c == 6) return b.k_RejectSoftware;
+  if (!t.software && c == 6) return x.k_RejectSoftware;
   if (t.games_already_in_library && s.BIsGameOwned(e))
-    return b.k_RejectInLibrary;
+    return x.k_RejectInLibrary;
   if (t.games_not_in_library && !s.BIsGameOwned(e))
-    return b.k_RejectNotInLibrary;
-  if (!t.video && [7, 8, 9].includes(c)) return b.k_RejectVideo;
+    return x.k_RejectNotInLibrary;
+  if (!t.video && [7, 8, 9].includes(c)) return x.k_RejectVideo;
   if (t.has_discount) {
     let e = a.GetBestPurchaseOption();
-    if (!e || !e.discount_pct) return b.k_RejectNoDiscount;
+    if (!e || !e.discount_pct) return x.k_RejectNoDiscount;
   }
   return n != `adultonly` &&
     t.no_ao_content &&
     (a.HasContentDescriptorID(3) || a.HasContentDescriptorID(4))
-    ? b.k_RejectAO
+    ? x.k_RejectAO
     : c == 1 &&
         t.games_already_in_library &&
         s.BIsGameOwned(a.GetParentAppID() || 0)
-      ? b.k_RejectInLibrary
+      ? x.k_RejectInLibrary
       : i
         ? (c == 1 && r.BHasAppID(a.GetParentAppID() || 0)) || r.BHasAppID(e)
-          ? b.k_RejectAlreadyDisplayed
+          ? x.k_RejectAlreadyDisplayed
           : t.has_trailer && !a.BHasTrailers(!1)
-            ? b.k_RejectNoTrailer
+            ? x.k_RejectNoTrailer
             : U(a, t)
-        : b.k_NotRejected;
+        : x.k_NotRejected;
 }
 function W(e, t) {
-  let n = u.Get(),
+  let n = f.Get(),
     r = !1;
   for (let t of e) {
-    if (n.BIsGameIgnored(t)) return b.k_RejectIgnoredGame;
+    if (n.BIsGameIgnored(t)) return x.k_RejectIgnoredGame;
     n.BIsGameOwned(t) && (r = !0);
   }
   return t.games_not_in_library && r
-    ? b.k_RejectInLibrary
+    ? x.k_RejectInLibrary
     : t.games_not_in_library && !r
-      ? b.k_RejectNotInLibrary
-      : b.k_NotRejected;
+      ? x.k_RejectNotInLibrary
+      : x.k_NotRejected;
 }
 function _e(e, t, n, r) {
-  let i = x.Get().GetPackage(e);
-  if (!i) return b.k_RejectNotLoaded;
+  let i = S.Get().GetPackage(e);
+  if (!i) return x.k_RejectNotLoaded;
   let a = H(i, t);
-  if (a != b.k_NotRejected) return a;
+  if (a != x.k_NotRejected) return a;
   let o = W(i.GetIncludedAppIDs(), t);
-  if (o != b.k_NotRejected) return o;
-  let s = u.Get();
+  if (o != x.k_NotRejected) return o;
+  let s = f.Get();
   return t.games_already_in_library && s.BOwnsPackage(e)
-    ? b.k_RejectInLibrary
+    ? x.k_RejectInLibrary
     : s.BIsPackageIgnored(e)
-      ? b.k_RejectIgnoredGame
+      ? x.k_RejectIgnoredGame
       : r
         ? n.BHasPackageID(e)
-          ? b.k_RejectAlreadyDisplayed
+          ? x.k_RejectAlreadyDisplayed
           : U(i, t)
-        : b.k_NotRejected;
+        : x.k_NotRejected;
 }
 function ve(e, t, n, r) {
-  let i = x.Get().GetBundle(e);
-  if (!i) return b.k_RejectNotLoaded;
+  let i = S.Get().GetBundle(e);
+  if (!i) return x.k_RejectNotLoaded;
   let a = H(i, t);
-  if (a != b.k_NotRejected) return a;
+  if (a != x.k_NotRejected) return a;
   let o = W(i.GetIncludedAppIDs(), t);
-  return o == b.k_NotRejected
+  return o == x.k_NotRejected
     ? r
       ? n.BHasBundleID(e)
-        ? b.k_RejectAlreadyDisplayed
+        ? x.k_RejectAlreadyDisplayed
         : U(i, t)
-      : b.k_NotRejected
+      : x.k_NotRejected
     : o;
 }
 var G = class e {
@@ -335,9 +335,9 @@ var G = class e {
     );
   }
   constructor() {
-    let e = w(`home_view_setting`, `application_config`);
+    let e = D(`home_view_setting`, `application_config`);
     this.ValidateHomeViewData(e) && this.SetHomeViewSetting(e);
-    let t = w(`home_view_setting_override`, `application_config`);
+    let t = D(`home_view_setting_override`, `application_config`);
     this.ValidateHomeViewDataOverride(t) && this.SetHomeViewSettingOverride(t);
   }
   ValidateHomeViewData(e) {
@@ -366,7 +366,7 @@ var G = class e {
   }
 };
 function ye(e) {
-  return x.Get().BIsStoreItemMissing(e.id, C(e.type));
+  return S.Get().BIsStoreItemMissing(e.id, T(e.type));
 }
 function be(e, t, n) {
   let r = [];
@@ -379,63 +379,63 @@ function be(e, t, n) {
 }
 function xe(e) {
   return (
-    (x.Get().GetStoreItem(e.id, C(e.type))?.GetBestPurchaseOption()
+    (S.Get().GetStoreItem(e.id, T(e.type))?.GetBestPurchaseOption()
       ?.discount_pct ?? 0) > 0
   );
 }
 function Se(e) {
   if (!G.Get().GetHomeView()?.localized) return !0;
-  let t = x.Get().GetStoreItem(e.id, C(e.type));
+  let t = S.Get().GetStoreItem(e.id, T(e.type));
   return (
-    !t || u.Get().BIsAnyLanguageEnabled(t.GetAllLanguagesWithSomeSupport())
+    !t || f.Get().BIsAnyLanguageEnabled(t.GetAllLanguagesWithSomeSupport())
   );
 }
 async function K(e, t, n) {
   if (!e || e.length == 0) return [];
-  let r = e.filter((e) => f(e.type)).map((e) => e.id),
+  let r = e.filter((e) => c(e.type)).map((e) => e.id),
     i = e.filter((e) => e.type === `sub`).map((e) => e.id),
     a = e.filter((e) => e.type === `bundle`).map((e) => e.id);
   {
-    let e = r.filter((e) => !x.Get().BHasApp(e, t)),
-      n = i.filter((e) => !x.Get().BHasApp(e, t)),
-      o = a.filter((e) => !x.Get().BHasApp(e, t));
+    let e = r.filter((e) => !S.Get().BHasApp(e, t)),
+      n = i.filter((e) => !S.Get().BHasApp(e, t)),
+      o = a.filter((e) => !S.Get().BHasApp(e, t));
     (e.length > 0 || n.length > 0 || o.length > 0) &&
       (await Promise.all([
-        x.Get().QueueMultipleAppRequests(e, t),
-        x.Get().QueueMultiplePackageRequests(n, t),
-        x.Get().QueueMultipleBundleRequests(o, t),
+        S.Get().QueueMultipleAppRequests(e, t),
+        S.Get().QueueMultiplePackageRequests(n, t),
+        S.Get().QueueMultipleBundleRequests(o, t),
       ]));
   }
   let o = new Set();
   (a?.forEach((e) => {
-    x.Get()
+    S.Get()
       .GetBundle(e)
       ?.GetIncludedAppIDs()
       .forEach((e) => o.add(e));
   }),
     i?.forEach((e) => {
-      x.Get()
+      S.Get()
         .GetPackage(e)
         ?.GetIncludedAppIDs()
         .forEach((e) => o.add(e));
     }));
-  let s = Array.from(o).filter((e) => !x.Get().BHasApp(e, t));
+  let s = Array.from(o).filter((e) => !S.Get().BHasApp(e, t));
   if (
-    (s.length > 0 && (await x.Get().QueueMultipleAppRequests(s, t)),
+    (s.length > 0 && (await S.Get().QueueMultipleAppRequests(s, t)),
     r.forEach((e) => o.add(e)),
     n)
   ) {
     let e = Array.from(o)
       .map((e) => {
-        let t = x.Get().GetApp(e)?.GetParentAppID();
+        let t = S.Get().GetApp(e)?.GetParentAppID();
         return t ? (o.add(t), t) : null;
       })
       .filter((e) => e !== null)
-      .filter((e) => !x.Get().BHasApp(e, t));
-    e.length > 0 && (await x.Get().QueueMultipleAppRequests(e, t));
+      .filter((e) => !S.Get().BHasApp(e, t));
+    e.length > 0 && (await S.Get().QueueMultipleAppRequests(e, t));
   }
   return Array.from(o).filter((e) => {
-    let t = x.Get().GetApp(e);
+    let t = S.Get().GetApp(e);
     return t && !t.GetParentAppID();
   });
 }
@@ -446,9 +446,9 @@ var Ce = {
 };
 function q(e, t = !1) {
   if (!e) return !0;
-  let n = u.Get();
+  let n = f.Get();
   if (
-    (m(n.BIsLoaded(), `Dynamic Store not loaded`),
+    (w(n.BIsLoaded(), `Dynamic Store not loaded`),
     !t && e.GetStoreItemType() == 0)
   ) {
     let t = e.GetParentAppID();
@@ -478,24 +478,24 @@ async function J(e, t, n, r) {
     o = [];
   await K(e, B, t);
   for (let s of e) {
-    let e = x.Get().GetStoreItem(s.id, C(s.type));
+    let e = S.Get().GetStoreItem(s.id, T(s.type));
     if (!e) {
       i++;
       continue;
     }
     let c = e
       .GetIncludedAppIDs()
-      .map((e) => x.Get().GetApp(e))
+      .map((e) => S.Get().GetApp(e))
       .filter((e) => !!e);
     if ((c.push(e), t)) {
       let e = new Set(c.map((e) => e.GetParentAppID()).filter((e) => !!e)),
         t = Array.from(e)
-          .map((e) => x.Get().GetApp(e))
+          .map((e) => S.Get().GetApp(e))
           .filter((e) => !!e);
       t && c.push(...t);
     }
     c.some((e) => (r || q)(e))
-      ? (a++, n && (u.Get().BIsStoreItemOwned(e) || n.push(s)))
+      ? (a++, n && (f.Get().BIsStoreItemOwned(e) || n.push(s)))
       : o.push(s);
   }
   return o;
@@ -508,71 +508,71 @@ async function we(e, t, n, r, i, a, o) {
       i
         ? (e) =>
             !e ||
-            u.Get().BExcludesContentDescriptor(e.GetContentDescriptorIDs()) ||
-            u.Get().BExcludeTagIDs(e.GetTagIDs())
+            f.Get().BExcludesContentDescriptor(e.GetContentDescriptorIDs()) ||
+            f.Get().BExcludeTagIDs(e.GetTagIDs())
         : q,
     ),
     c = [];
   for (let e of s) {
-    let t = x.Get().GetStoreItem(e.id, C(e.type));
+    let t = S.Get().GetStoreItem(e.id, T(e.type));
     if (!t) continue;
     let i = t?.GetIncludedAppIDsOrSelf(),
       s = !1;
-    (n && (s ||= i.every((e) => u.Get().BIsGameOwned(e))),
-      r && (s ||= i.every((e) => u.Get().BIsGameWishlisted(e))),
-      a && (s ||= i.every((e) => u.Get().BIsGameIgnored(e))),
+    (n && (s ||= i.every((e) => f.Get().BIsGameOwned(e))),
+      r && (s ||= i.every((e) => f.Get().BIsGameWishlisted(e))),
+      a && (s ||= i.every((e) => f.Get().BIsGameIgnored(e))),
       s ? o && o.push(e) : c.push(e));
   }
   return c;
 }
 function Y() {
-  let e = u.Get();
+  let e = f.Get();
   if (e.BIsLoaded())
     return {
-      bSignedIn: !!ce.logged_in,
+      bSignedIn: !!m.logged_in,
       ePrimaryLanguage: e.GetPrimaryLanguage(),
       setSecondaryLanguages: e.GetSecondaryLanguages(),
       setExcludedContentDescriptors: new Set(e.ExcludedContentDescriptor),
     };
 }
 function Te() {
-  return P(re, T.COUNTRY);
+  return P(se, E.COUNTRY);
 }
 function Ee(e) {
   return !(
     !e?.BHasHideIgnoredItemsFacetValue() ||
-    e.BIsUserPreferenceEnabled(c.k_EHideIgnoredItems)
+    e.BIsUserPreferenceEnabled(u.k_EHideIgnoredItems)
   );
 }
-async function De(e, t, n, r) {
-  let i = e.BHasHideIgnoredItemsFacetValue(),
-    a = e.BIsUserPreferenceEnabled(c.k_EHideOwnedItems),
-    s = e.BIsUserPreferenceEnabled(c.k_EHideWishlistedItems),
-    l = e.BIsUserPreferenceEnabled(c.k_EHideIgnoredItems),
-    u = [],
-    d = await we(t, n, a, s, i, l, u);
+async function De(e, t, n, i) {
+  let a = e.BHasHideIgnoredItemsFacetValue(),
+    o = e.BIsUserPreferenceEnabled(u.k_EHideOwnedItems),
+    s = e.BIsUserPreferenceEnabled(u.k_EHideWishlistedItems),
+    c = e.BIsUserPreferenceEnabled(u.k_EHideIgnoredItems),
+    l = [],
+    d = await we(t, n, o, s, a, c, l);
   return (
-    o(() => {
-      e.SetCapsulesRemovedByUserPreferenceFilters(new Set(u.map(I)));
+    r(() => {
+      e.SetCapsulesRemovedByUserPreferenceFilters(new Set(l.map(I)));
     }),
-    r?.push(...u),
+    i?.push(...l),
     d
   );
 }
-var X = e(a()),
-  Oe = class e extends l {
+var X = e(i()),
+  Oe = class e extends d {
     async DeleteOldAnnouncement(e, t) {
       let n = new URLSearchParams();
-      n.append(`sessionid`, se());
+      n.append(`sessionid`, ne());
       let r =
-          T.COMMUNITY_BASE_URL +
+          E.COMMUNITY_BASE_URL +
           `/gid/` +
           e.ConvertTo64BitString() +
           `/announcements/ajaxdeleteannouncement/` +
           t,
         i = await X.default.post(r, n);
       if (i.data.success != 1) throw i.data;
-      return (this.RemoveGIDFromList(e, d + t), i.data);
+      return (this.RemoveGIDFromList(e, l + t), i.data);
     }
     static sm_Instance;
     static sm_SummaryInstance;
@@ -590,13 +590,13 @@ var X = e(a()),
       );
     }
   },
-  Z = e(n()),
-  Q = i(),
+  Z = e(t()),
+  Q = o(),
   ke = (e) => {
     let { bShowOnlyInitialEvent: t } = e,
-      n = ie(),
+      n = oe(),
       r = ue();
-    return (0, Q.jsx)(g, {
+    return (0, Q.jsx)(ie, {
       children: (0, Q.jsx)($, {
         ...e,
         bShowOnlyInitialEvent: t || n,
@@ -650,7 +650,7 @@ var X = e(a()),
               this.setState({ bLoading: !1 }));
         })
         .catch((e) => {
-          let t = v(e);
+          let t = y(e);
           (console.error(`EventInfiniteScrollModal failed ` + t.strErrorMsg, t),
             this.setState({ bLoading: !1 }));
         });
@@ -667,9 +667,9 @@ var X = e(a()),
         return (0, Q.jsx)(_, {
           active: !0,
           children: (0, Q.jsx)(`div`, {
-            className: fe,
+            className: de,
             style: { height: `400px` },
-            children: (0, Q.jsx)(ee, {}),
+            children: (0, Q.jsx)(p, {}),
           }),
         });
       let {
@@ -680,18 +680,18 @@ var X = e(a()),
           partnerEventStore: s,
           showAppHeader: c,
           bPrimaryPageFeature: l,
-          additionalParams: d,
-          eventClassName: f,
+          additionalParams: u,
+          eventClassName: d,
         } = this.props,
         m;
-      E.IN_CLIENT &&
+      pe.IN_CLIENT &&
         n?.appid &&
-        (u.Get().HintLoad(),
-        u.Get().BOwnsApp(n.appid) &&
-          (m = (e) => h(e, `steam://nav/games/details/` + n.appid)));
-      let g = (0, Q.jsx)(pe, {
+        (f.Get().HintLoad(),
+        f.Get().BOwnsApp(n.appid) &&
+          (m = (e) => re(e, `steam://nav/games/details/` + n.appid)));
+      let h = (0, Q.jsx)(fe, {
         children: (t) =>
-          (0, Q.jsx)(p, {
+          (0, Q.jsx)(ee, {
             initialEvent: n,
             appid: i,
             clanSteamID: a,
@@ -700,20 +700,20 @@ var X = e(a()),
             closeModal: l ? void 0 : r,
             showAppHeader: c,
             bShowOnlyInitialEvent: e,
-            additionalParams: d,
-            eventClassName: f,
+            additionalParams: u,
+            eventClassName: d,
             onAppIconClick: m,
           }),
       });
       return l
-        ? g
+        ? h
         : (0, Q.jsx)(_, {
             active: !0,
-            children: (0, Q.jsx)(`div`, { className: o, children: g }),
+            children: (0, Q.jsx)(`div`, { className: o, children: h }),
           });
     }
   };
-$ = te([r], $);
+$ = ae([n], $);
 export {
   N as S,
   he as _,

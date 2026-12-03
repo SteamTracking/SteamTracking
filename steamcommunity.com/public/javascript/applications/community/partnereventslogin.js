@@ -2,20 +2,20 @@
  ****/
 
 import { o as e } from "./chunk~f025431ab0.js";
-import { Pt as t, at as n } from "./chunk~01cfc309bf.js";
+import { It as t, st as n } from "./chunk~01cfc309bf.js";
 import {
-  Ji as r,
-  Ls as i,
-  Qd as a,
-  gm as o,
-  mm as s,
+  Jf as r,
+  Ji as i,
+  Ls as a,
+  Qd as o,
+  kp as s,
   qf as c,
 } from "./main.js";
 import { i as l, n as u, r as d, t as f } from "./chunk~2e8feda0b1.js";
 var p = e(t()),
   m = n();
 function h(e) {
-  return (0, m.jsx)(i, {
+  return (0, m.jsx)(a, {
     onEscKeypress: e.closeModal,
     bDisableBackgroundDismiss: !0,
     children: (0, m.jsx)(_, {
@@ -25,27 +25,27 @@ function h(e) {
   });
 }
 function g() {
-  r(
+  i(
     (0, m.jsx)(h, { ownerWin: window, redirectURL: window.location.href }),
     window,
-    { strTitle: a(`#Login_SignInTitle`) },
+    { strTitle: o(`#Login_SignInTitle`) },
   );
 }
 function _(e) {
   let { redirectURL: t, guestOption: n } = e,
-    [r] = (0, p.useState)(
-      new c(new o(s.WEBAPI_BASE_URL)).GetAnonymousServiceTransport(),
+    [i] = (0, p.useState)(
+      new c(new r(s.WEBAPI_BASE_URL)).GetAnonymousServiceTransport(),
     ),
-    [i, a] = (0, p.useState)(!1);
+    [a, o] = (0, p.useState)(!1);
   return (0, m.jsx)(`div`, {
-    children: i
+    children: a
       ? (0, m.jsx)(u, {})
       : (0, m.jsx)(f, {
           autoFocus: !0,
-          transport: r,
+          transport: i,
           platform: 2,
           onComplete: (e) => {
-            e == l.k_PrimaryDomainFail ? a(!0) : window.location.assign(t);
+            e == l.k_PrimaryDomainFail ? o(!0) : window.location.assign(t);
           },
           redirectUrl: t,
           theme: `modal`,

@@ -6,11 +6,9 @@ const __vite__mapDeps = (
       "./chunk~eee3bbd4cd2.js",
       "./chunk~eee3bbd4cd.js",
       "./chunk~de7f2df91c.js",
-      "./chunk~bd90a5fce7.js",
+      "./chunk~25a6634263.js",
       "./chunk~1fa4b8f2ff.js",
       "./chunk~44f252525d.js",
-      "./chunk~96e60d7578.js",
-      "./chunk~25a6634263.js",
       "../../../css/applications/appmgmt/chunk~1fc66b8190.css",
       "./chunk~9aa05d2c7d.js",
       "./chunk~8fb30ea08b.js",
@@ -103,8 +101,13 @@ import {
   _,
   _,
   _,
+  _,
+  _,
+  _,
+  _,
+  _,
 } from "./chunk~de7f2df91c.js";
-import { _, _, _, _, _, _ } from "./chunk~bd90a5fce7.js";
+import { _, _, _, _, _, _, _ } from "./chunk~25a6634263.js";
 import {
   _,
   _,
@@ -161,8 +164,6 @@ import { _ } from "./chunk~6257ebd2d4.js";
 import { _ } from "./chunk~e70aabe4d7.js";
 import { _, _ } from "./chunk~70c16cc80c.js";
 import { _, _ } from "./chunk~b390ee0f78.js";
-import { _, _, _, _, _ } from "./chunk~96e60d7578.js";
-import { _ } from "./chunk~25a6634263.js";
 import { _, _ } from "./chunk~fc8a9e4879.js";
 import { _ } from "./chunk~e29b7ee76a.js";
 import { _ } from "./chunk~726542bc75.js";
@@ -663,24 +664,6 @@ function _(_) {
     className: _,
     children: [_(_, _, _), ` `],
   });
-}
-function _() {
-  let _ = window;
-  _.g_wapitRefreshEnabled = !1;
-  let _ = typeof _.g_wapitRefresh == `function`,
-    _;
-  return (
-    !_.IN_CLIENT &&
-      _ &&
-      (_ = () =>
-        new Promise((_, _) => {
-          (_.g_wapitRefresh((_) => {
-            _(_);
-          }),
-            window.setTimeout(() => _(`Refresh Timeout`), 1e4));
-        })),
-    new _(_.WEBAPI_BASE_URL, _.g_wapit, !1, _)
-  );
 }
 var _ = class _ extends _.Message {
     static ImplementsStaticInterface() {}
@@ -1928,12 +1911,9 @@ async function _(_, _) {
 var _;
 function _() {
   let _ = _();
-  if (_) return _.GetServiceTransport();
-  if (!_) {
-    let _ = _(`read_inventory_token`, `application_config`);
-    _ = _(_ ? new _(_.WEBAPI_BASE_URL, _) : _());
-  }
-  return _.GetServiceTransport();
+  return _
+    ? _.GetServiceTransport()
+    : ((_ ||= _(new _(_.WEBAPI_BASE_URL))), _.GetServiceTransport());
 }
 async function _(_) {
   return _(_(), _);
@@ -3343,12 +3323,9 @@ async function _(_, _) {
 var _;
 function _() {
   let _ = _();
-  if (_) return _.GetServiceTransport();
-  if (!_) {
-    let _ = _(`loyalty_webapi_token`, `application_config`);
-    _ = _(_ ? new _(_.WEBAPI_BASE_URL, _) : _());
-  }
-  return _.GetServiceTransport();
+  return _
+    ? _.GetServiceTransport()
+    : ((_ ||= _(new _(_.WEBAPI_BASE_URL))), _.GetServiceTransport());
 }
 async function _(_) {
   return _(_(), _);
@@ -7095,7 +7072,7 @@ var _ = `_8eEm0FMiv8s-`,
                       17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30,
                       31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44,
                       45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58,
-                      59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69,
+                      59, 60, 61, 62, 63, 64, 65, 66, 67,
                     ]),
                     import.meta.url,
                   )

@@ -1,7 +1,7 @@
 /**** (c) Valve Corporation. Use is governed by the terms of the Steam Subscriber Agreement http://store.steampowered.com/subscriber_agreement/.
  ****/
 /* Third-party software licenses can be found at licenses.txt */
-import { Pt as e, k as t, nt as n } from "./chunk~de7f2df91c.js";
+import { At as e, cn as t, rt as n } from "./chunk~de7f2df91c.js";
 import {
   S as r,
   _ as i,
@@ -56,11 +56,11 @@ var p = {
 };
 function m() {
   let e = document.createElement(`a`);
-  e.href = t.PARTNER_BASE_URL;
-  let n = e.pathname;
-  return (n.endsWith(`/`) || (n += `/`), n);
+  e.href = n.PARTNER_BASE_URL;
+  let t = e.pathname;
+  return (t.endsWith(`/`) || (t += `/`), t);
 }
-var h = e(n()),
+var h = t(e()),
   g = (function (e) {
     f(t, e);
     function t() {

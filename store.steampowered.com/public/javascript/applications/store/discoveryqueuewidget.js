@@ -6,20 +6,20 @@ import { It as t, dt as n, l as r, ot as i } from "./chunk~01cfc309bf.js";
 import "./chunk~9e9562d60b.js";
 import { r as a } from "./chunk~cb3200f06e.js";
 import {
-  Ed as o,
-  Pc as s,
-  Pu as c,
-  Tb as l,
-  bx as u,
-  cS as d,
-  ex as f,
-  h as p,
-  ib as m,
+  Ad as o,
+  Cx as s,
+  Ob as c,
+  Rc as l,
+  Ru as u,
+  au as d,
+  dS as f,
+  g as p,
+  h as m,
   m as h,
-  p as g,
-  rS as _,
-  tu as v,
-  vx as y,
+  oS as g,
+  rx as _,
+  sb as v,
+  xx as y,
 } from "./main.js";
 import { n as b } from "./chunk~7401689b78.js";
 import { t as x } from "./chunk~237be05bcf.js";
@@ -41,13 +41,13 @@ function I(e) {
     ? (0, F.jsxs)(L, {
         children: [
           (0, F.jsx)(U, {}),
-          u.logged_in ? (0, F.jsx)(z, { ...e }) : (0, F.jsx)(V, { ...e }),
+          s.logged_in ? (0, F.jsx)(z, { ...e }) : (0, F.jsx)(V, { ...e }),
         ],
       })
     : null;
 }
 function L(e) {
-  let [t, n] = c(),
+  let [t, n] = u(),
     i = r(() => n.ExcludedContentDescriptor),
     a = w.useMemo(() => ({ content_descriptors_excluded: i }), [i]);
   return t ? null : (0, F.jsx)(C, { defaultOptions: a, children: e.children });
@@ -59,13 +59,13 @@ function R(e, t) {
       let { appids: n, exhausted: r } = await b
           .Get()
           .GetDiscoveryQueueAppsOfType(e, !1, t),
-        i = { ...h, include_screenshots: !0 };
+        i = { ...m, include_screenshots: !0 };
       return (
-        await v.Get().QueueMultipleAppRequests(n ?? [], i),
+        await d.Get().QueueMultipleAppRequests(n ?? [], i),
         { rgDiscoveryApps: n, exhausted: r }
       );
     },
-    enabled: u.logged_in,
+    enabled: s.logged_in,
   });
   return [n?.rgDiscoveryApps, n?.exhausted];
 }
@@ -80,7 +80,7 @@ function z(e) {
     }, [l, i]),
     f = w.useId();
   return (0, F.jsx)(F.Fragment, {
-    children: (0, F.jsx)(g, {
+    children: (0, F.jsx)(h, {
       "aria-labelledby": f,
       onClick: d,
       arrDiscoveryApps: c,
@@ -92,14 +92,14 @@ function z(e) {
 }
 function B(e) {
   let { strQueueDescriptionOverride: t, id: n } = e,
-    r = t ?? m(`#DiscoveryQueue_WidgetHeader`);
+    r = t ?? v(`#DiscoveryQueue_WidgetHeader`);
   return (0, F.jsxs)(`div`, {
     id: n,
-    className: s(T, `WidgetHeaderCtn`),
+    className: l(T, `WidgetHeaderCtn`),
     children: [
       (0, F.jsx)(`div`, {
         className: D,
-        children: m(`#DiscoveryQueue_WidgetHeader_Yours`),
+        children: v(`#DiscoveryQueue_WidgetHeader_Yours`),
       }),
       (0, F.jsx)(`div`, { className: O, children: r }),
     ],
@@ -110,23 +110,23 @@ function V(e) {
     n = w.useCallback(() => {
       window.location.href = `${y.STORE_BASE_URL}login?redir=${encodeURIComponent(document.location.href)}`;
     }, []);
-  return (0, F.jsx)(g, {
+  return (0, F.jsx)(h, {
     onClick: n,
-    arrDiscoveryApps: t ? _(t) : void 0,
+    arrDiscoveryApps: t ? g(t) : void 0,
     children: (0, F.jsxs)(`div`, {
-      className: s(T, `WidgetHeaderCtn`),
+      className: l(T, `WidgetHeaderCtn`),
       children: [
         (0, F.jsx)(`div`, {
           className: D,
-          children: m(`#DiscoveryQueue_WidgetHeader_Yours`),
+          children: v(`#DiscoveryQueue_WidgetHeader_Yours`),
         }),
         (0, F.jsx)(`div`, {
           className: O,
-          children: m(`#DiscoveryQueue_WidgetHeader_LoggedOut`),
+          children: v(`#DiscoveryQueue_WidgetHeader_LoggedOut`),
         }),
         (0, F.jsx)(`div`, {
           className: k,
-          children: m(`#DiscoveryQueue_Error_Login_Title`),
+          children: v(`#DiscoveryQueue_Error_Login_Title`),
         }),
       ],
     }),
@@ -141,29 +141,29 @@ function H(e) {
       count: 12,
       filters: { type_filters: { include_games: !0 } },
     },
-    { ...h, include_screenshots: !0 },
+    { ...m, include_screenshots: !0 },
     { reactQuery: { enabled: e, staleTime: 1 / 0 } },
   );
   return (0, w.useMemo)(() => t && t.GetItemIDs().map((e) => e.appid), [t]);
 }
 function U() {
   let e = a(2, y.LANGUAGE, !0),
-    t = f();
+    t = _();
   if (!e.data?.definition || (e.data?.reward_items?.length ?? 0) == 0)
     return null;
   let n = e?.data.reward_items ?? [];
-  d(n);
+  f(n);
   let r = n.slice(0, 3),
     i = null;
   return (
-    u.logged_in &&
+    s.logged_in &&
       !t &&
       (i = (0, F.jsxs)(F.Fragment, {
         children: [
           ` - `,
           (0, F.jsx)(`a`, {
             href: y.COMMUNITY_BASE_URL + `my/itemcollection`,
-            children: m(`#DiscoveryQueue_SaleStatus_Link`),
+            children: v(`#DiscoveryQueue_SaleStatus_Link`),
           }),
         ],
       })),
@@ -176,13 +176,13 @@ function U() {
           children: [
             (0, F.jsx)(`div`, {
               className: P,
-              children: m(`#DiscoveryQueue_Widget_SaleDesc`),
+              children: v(`#DiscoveryQueue_Widget_SaleDesc`),
             }),
             (0, F.jsxs)(`div`, {
               children: [
-                m(
+                v(
                   `#DiscoveryQueue_Widget_SaleTitle`,
-                  l(e.data.definition.rtime_end_time ?? 0, !1, !1, !1, !1),
+                  c(e.data.definition.rtime_end_time ?? 0, !1, !1, !1, !1),
                 ),
                 i,
               ],
@@ -205,6 +205,6 @@ function W(e) {
         e.community_definition.item_name.toString(),
       );
     });
-  return (0, F.jsx)(`div`, { className: j, children: _(n) });
+  return (0, F.jsx)(`div`, { className: j, children: g(n) });
 }
 export { I as t };

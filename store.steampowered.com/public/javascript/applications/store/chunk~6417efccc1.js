@@ -6,21 +6,21 @@ import { It as t, M as n, dt as r, ut as i } from "./chunk~01cfc309bf.js";
 import { g as a, t as o } from "./chunk~4eed35ad1f.js";
 import {
   Br as s,
-  Gr as c,
-  Ib as l,
-  Lr as u,
-  Vr as d,
-  ex as f,
-  mt as p,
-  nn as m,
-  ox as h,
-  pi as g,
-  pt as _,
-  rn as v,
-  rx as y,
-  y as b,
-  yy as x,
-  zr as S,
+  Cy as c,
+  Hr as l,
+  Kr as u,
+  Rr as d,
+  Vr as f,
+  b as p,
+  ht as m,
+  in as h,
+  lx as g,
+  mi as _,
+  mt as v,
+  ox as y,
+  rn as b,
+  rx as x,
+  zb as S,
 } from "./main.js";
 var C = e(t(), 1),
   w = e(n(), 1),
@@ -32,75 +32,75 @@ var C = e(t(), 1),
   A = 150;
 function j(e) {
   let { appid: t, snr: n, onActiveChange: r } = e,
-    a = f(),
+    a = x(),
     o = i(),
-    s = x(),
-    [l, d] = C.useState(!1),
-    [p, v] = C.useState(!1),
-    y = l || p;
+    s = c(),
+    [l, f] = C.useState(!1),
+    [m, h] = C.useState(!1),
+    y = l || m;
   return (
     C.useEffect(() => r?.(y), [y, r]),
-    !h.logged_in || a
+    !g.logged_in || a
       ? null
       : (0, k.jsx)(`div`, {
-          className: (0, w.default)(T, p && `-IgNR6MyqQY-`),
+          className: (0, w.default)(T, m && `-IgNR6MyqQY-`),
           onPointerEnter: () => {
-            (d(!0),
-              o.prefetchQuery(m(s, h.accountid)),
-              o.prefetchQuery(_(s, h.accountid)));
+            (f(!0),
+              o.prefetchQuery(b(s, g.accountid)),
+              o.prefetchQuery(v(s, g.accountid)));
           },
-          onPointerLeave: () => d(!1),
+          onPointerLeave: () => f(!1),
           children: (0, k.jsx)(`button`, {
             type: `button`,
             className: E,
-            "aria-label": b(`#CapsuleOptions_Label`),
-            "aria-expanded": p,
+            "aria-label": p(`#CapsuleOptions_Label`),
+            "aria-expanded": m,
             onClick: (e) => {
-              (u((0, k.jsx)(M, { appid: t, snr: n }), e.currentTarget, {
+              (d((0, k.jsx)(M, { appid: t, snr: n }), e.currentTarget, {
                 bOverlapHorizontal: !0,
                 bOverlapVertical: !0,
                 bPreferPopLeft: !0,
                 bDisableMouseOverlay: !0,
-                strClassName: (0, w.default)(c, D),
-              }).SetOnHideCallback(() => v(!1)),
-                v(!0));
+                strClassName: (0, w.default)(u, D),
+              }).SetOnHideCallback(() => h(!1)),
+                h(!0));
             },
-            children: (0, k.jsx)(g, { width: 16, height: 16 }),
+            children: (0, k.jsx)(_, { width: 16, height: 16 }),
           }),
         })
   );
 }
 function M(e) {
   let { appid: t, snr: n } = e,
-    { instance: r } = C.useContext(s),
-    i = v(t),
-    c = p(t),
+    { instance: r } = C.useContext(f),
+    i = h(t),
+    c = m(t),
     { mutate: u } = a(t, !i, n),
-    { mutate: f } = o(t, !c, n);
-  return (0, k.jsxs)(S, {
+    { mutate: d } = o(t, !c, n);
+  return (0, k.jsxs)(s, {
     onMouseEnter: () => r.CancelHideMenuTimer(),
     onMouseLeave: () => r.Hide(A),
     children: [
-      (0, k.jsx)(d, {
+      (0, k.jsx)(l, {
         className: (0, w.default)(O, i === void 0 && `UAGSKkYCRlo-`),
         disabled: i === void 0,
         onSelected: () => u(),
-        children: l.Localize(
+        children: S.Localize(
           i ? `#Sale_RemoveFromWishlist` : `#Sale_AddToWishlist`,
         ),
       }),
-      (0, k.jsx)(d, {
+      (0, k.jsx)(l, {
         className: (0, w.default)(O, c === void 0 && `UAGSKkYCRlo-`),
         disabled: c === void 0,
-        onSelected: () => f(),
-        children: l.Localize(c ? `#Sale_RemoveFromIgnored` : `#Sale_Ignore`),
+        onSelected: () => d(),
+        children: S.Localize(c ? `#Sale_RemoveFromIgnored` : `#Sale_Ignore`),
       }),
-      (0, k.jsx)(d, {
+      (0, k.jsx)(l, {
         className: O,
         onSelected: () => {
           window.location.href = `${y.STORE_BASE_URL}account/preferences/`;
         },
-        children: b(`#Menu_Popover_Preferences`),
+        children: p(`#Menu_Popover_Preferences`),
       }),
     ],
   });

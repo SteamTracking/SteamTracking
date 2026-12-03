@@ -3,48 +3,48 @@
 /* Third-party software licenses can be found at licenses.txt */
 import { o as e } from "./chunk~f025431ab0.js";
 import {
-  G as t,
-  Nt as n,
-  Pt as r,
+  A as t,
+  It as n,
+  K as r,
   T as i,
-  W as a,
-  at as o,
-  it as s,
+  ot as a,
+  q as o,
+  st as s,
 } from "./chunk~01cfc309bf.js";
 import { t as c } from "./chunk~eefd71512b.js";
 import { i as l, n as u, o as d, r as f, t as p } from "./chunk~4e18b7e430.js";
 import {
   Ai as m,
-  Df as h,
+  Bp as h,
+  Df as g,
   Gc as ee,
-  Jo as te,
-  Nu as g,
-  Pu as _,
-  Qd as v,
-  Rh as y,
-  Su as ne,
-  Wf as b,
-  Xm as x,
-  Xp as S,
-  _t as C,
-  as as re,
+  Ih as _,
+  Jo as v,
+  Nu as te,
+  Pu as y,
+  Qd as b,
+  Su as x,
+  Wf as ne,
+  Ym as S,
+  _h as C,
+  _t as re,
+  ah as ie,
+  as as ae,
   bu as w,
-  fh as ie,
-  mm as ae,
-  nf as oe,
-  om as se,
-  rm as ce,
-  th as T,
-  v as le,
+  kp as oe,
+  nf as se,
+  v as ce,
+  vp as le,
+  xp as T,
 } from "./main.js";
-var E = e(r(), 1);
+var E = e(n(), 1);
 function ue(e) {
-  let t = s();
-  return a({
+  let t = a();
+  return r({
     mutationFn: async (t) => {
-      if (!se.logged_in) throw 21;
+      if (!T.logged_in) throw 21;
       let { targetid: n, targetType: r, nReactionId: i } = t,
-        a = T.Init(p);
+        a = C.Init(p);
       (a.Body().set_target_type(r),
         a.Body().set_targetid(n),
         a.Body().set_reactionid(i));
@@ -56,50 +56,50 @@ function ue(e) {
     },
   });
 }
-function de(e, r) {
-  return t({
+function de(e, n) {
+  return o({
     queryKey: [`UserPointBalance`],
     queryFn: async () => {
-      if (!se.logged_in) throw 21;
-      let e = se.steamid,
-        t = T.Init(l);
-      t.Body().set_steamid(e);
-      let i = await d.GetSummary(r, t);
+      if (!T.logged_in) throw 21;
+      let e = T.steamid,
+        r = C.Init(l);
+      r.Body().set_steamid(e);
+      let i = await d.GetSummary(n, r);
       if (i.GetEResult() == 1)
-        return n.fromString(i.Body().toObject().summary?.points ?? `0`);
+        return t.fromString(i.Body().toObject().summary?.points ?? `0`);
       throw i.GetEResult();
     },
     enabled: e,
   });
 }
-function fe(e, n) {
-  return t({
+function fe(e, t) {
+  return o({
     queryKey: [`AwardsConfiguration`],
     queryFn: async () => {
-      let e = T.Init(u);
-      e.Body().set_elanguage(x(ce.LANGUAGE));
-      let t = await d.GetReactionConfig(n, e);
-      if (t.GetEResult() == 1) {
+      let e = C.Init(u);
+      e.Body().set_elanguage(h(le.LANGUAGE));
+      let n = await d.GetReactionConfig(t, e);
+      if (n.GetEResult() == 1) {
         let e = new Map(),
-          n = t.Body().toObject().reactions ?? [];
-        for (let t of n) t.reactionid && e.set(t.reactionid, t);
+          t = n.Body().toObject().reactions ?? [];
+        for (let n of t) n.reactionid && e.set(n.reactionid, n);
         return e;
       }
-      throw t.GetEResult();
+      throw n.GetEResult();
     },
     enabled: e,
   });
 }
-function pe(e, n, r, i) {
-  return t({
-    queryKey: [`UserReactions`, r, i],
+function pe(e, t, n, r) {
+  return o({
+    queryKey: [`UserReactions`, n, r],
     queryFn: async () => {
-      if (!se.logged_in) throw 21;
-      let e = T.Init(f);
-      (e.Body().set_target_type(i), e.Body().set_targetid(r));
-      let t = await d.GetReactions(n, e);
-      if (t.GetEResult() == 1) return new Set(t.Body().reactionids());
-      throw t.GetEResult();
+      if (!T.logged_in) throw 21;
+      let e = C.Init(f);
+      (e.Body().set_target_type(r), e.Body().set_targetid(n));
+      let i = await d.GetReactions(t, e);
+      if (i.GetEResult() == 1) return new Set(i.Body().reactionids());
+      throw i.GetEResult();
     },
     enabled: e,
   });
@@ -1563,10 +1563,10 @@ var Jn = class extends Error {
                 p = n == l ? s.v0 > 0 : n < l,
                 m,
                 h = !1,
-                ee = Math.ceil(e / 1);
+                g = Math.ceil(e / 1);
               for (
                 let e = 0;
-                e < ee &&
+                e < g &&
                 ((m = Math.abs(o) > t),
                 !(!m && ((u = Math.abs(l - d) <= f), u)));
                 ++e
@@ -1727,7 +1727,7 @@ var Jn = class extends Error {
       p && this._focus(u);
       let m = Nn(t.to),
         { config: h } = s,
-        { decay: ee, velocity: te } = h;
+        { decay: g, velocity: ee } = h;
       ((r || i) && (h.velocity = 0),
         t.config &&
           !m &&
@@ -1736,39 +1736,39 @@ var Jn = class extends Error {
             q(t.config, a),
             t.config === o.config ? void 0 : q(o.config, a),
           ));
-      let g = K(this);
-      if (!g || I.und(u)) return n(J(this, !0));
-      let _ = I.und(t.reset) ? i && !t.default : !I.und(d) && Sn(t.reset, a),
-        v = _ ? d : this.get(),
+      let _ = K(this);
+      if (!_ || I.und(u)) return n(J(this, !0));
+      let v = I.und(t.reset) ? i && !t.default : !I.und(d) && Sn(t.reset, a),
+        te = v ? d : this.get(),
         y = jn(u),
-        ne = I.num(y) || I.arr(y) || Yt(y),
-        b = !m && (!ne || Sn(o.immediate || t.immediate, a));
+        b = I.num(y) || I.arr(y) || Yt(y),
+        x = !m && (!b || Sn(o.immediate || t.immediate, a));
       if (p) {
         let e = mn(u);
-        if (e !== g.constructor) {
-          if (b) g = this._set(y);
+        if (e !== _.constructor) {
+          if (x) _ = this._set(y);
           else
             throw Error(
-              `Cannot animate between ${g.constructor.name} and ${e.name}, as the "to" prop suggests`,
+              `Cannot animate between ${_.constructor.name} and ${e.name}, as the "to" prop suggests`,
             );
         }
       }
-      let x = g.constructor,
+      let ne = _.constructor,
         S = W(u),
         C = !1;
       if (!S) {
-        let e = _ || (!nr(this) && f);
-        ((p || e) && ((C = L(jn(v), y)), (S = !C)),
-          ((L(s.immediate, b) || b) && L(h.decay, ee) && L(h.velocity, te)) ||
+        let e = v || (!nr(this) && f);
+        ((p || e) && ((C = L(jn(te), y)), (S = !C)),
+          ((L(s.immediate, x) || x) && L(h.decay, g) && L(h.velocity, ee)) ||
             (S = !0));
       }
       if (
-        (C && X(this) && (s.changed && !_ ? (S = !0) : S || this._stop(c)),
+        (C && X(this) && (s.changed && !v ? (S = !0) : S || this._stop(c)),
         !m &&
           ((S || W(c)) &&
-            ((s.values = g.getPayload()),
-            (s.toValues = W(u) ? null : x == ln ? [1] : B(y))),
-          s.immediate != b && ((s.immediate = b), !b && !_ && this._set(c)),
+            ((s.values = _.getPayload()),
+            (s.toValues = W(u) ? null : ne == ln ? [1] : B(y))),
+          s.immediate != x && ((s.immediate = x), !x && !v && this._set(c)),
           S))
       ) {
         let { onRest: e } = s;
@@ -1778,19 +1778,19 @@ var Jn = class extends Error {
           this._pendingCalls.add(n),
           s.changed &&
             D.batchedUpdates(() => {
-              ((s.changed = !_),
+              ((s.changed = !v),
                 e?.(r, this),
-                _ ? q(o.onRest, r) : s.onStart?.(r, this));
+                v ? q(o.onRest, r) : s.onStart?.(r, this));
             }));
       }
-      (_ && this._set(v),
+      (v && this._set(te),
         m
           ? n(Kn(t.to, t, this._state, this))
           : S
             ? this._start()
             : X(this) && !p
               ? this._pendingCalls.add(n)
-              : n(Wn(v)));
+              : n(Wn(te)));
     }
     _focus(e) {
       let t = this.animation;
@@ -2509,7 +2509,7 @@ var Z = bn(Jr, {
     createAnimatedStyle: (e) => new Kr(e),
     getComponentProps: ({ scrollTop: e, scrollLeft: t, ...n }) => n,
   }).animated,
-  Q = o(),
+  Q = s(),
   Yr = 8e3,
   Xr = 200,
   Zr = (function (e) {
@@ -2934,15 +2934,15 @@ var Si = `yP2dR7Z1W90-`,
   ra = `Gsm7q7AVb60-`,
   ia = `REhkSRza7YA-`;
 function aa(e, t) {
-  return `${ae.STORE_CDN_URL}public/images/loyalty/reactions/${t ? `animated` : `still`}/${e}.png`;
+  return `${oe.STORE_CDN_URL}public/images/loyalty/reactions/${t ? `animated` : `still`}/${e}.png`;
 }
 function oa() {
   let e = S();
-  return t({
+  return o({
     queryKey: [`useGetReactionConfiguration`],
     queryFn: async () => {
-      let t = T.Init(u);
-      t.Body().set_elanguage(x(ae.LANGUAGE));
+      let t = C.Init(u);
+      t.Body().set_elanguage(h(oe.LANGUAGE));
       let n = await d.GetReactionConfig(e, t);
       return n.GetEResult() == 1
         ? n.Body().toObject().reactions
@@ -2961,7 +2961,7 @@ function sa(e) {
 var ca = `Wo4YgGDqLZc-`,
   la = (e) => {
     let { className: t, ...n } = e;
-    return (0, Q.jsx)(_, { className: w(t, ca), ...n });
+    return (0, Q.jsx)(y, { className: w(t, ca), ...n });
   },
   ua = (e) =>
     (0, Q.jsx)(`svg`, {
@@ -3000,8 +3000,8 @@ var ca = `Wo4YgGDqLZc-`,
       });
     }
   };
-(h([y], da.prototype, `handleMouseOver`, null),
-  h([y], da.prototype, `handleMouseOut`, null));
+(g([_], da.prototype, `handleMouseOver`, null),
+  g([_], da.prototype, `handleMouseOut`, null));
 function fa(e, t, n) {
   let r = [];
   return (
@@ -3098,7 +3098,7 @@ function ma(e) {
 }
 function ha(e) {
   let {
-      active: t,
+      active: n,
       targetid: r,
       targetType: i,
       ugcType: a,
@@ -3109,19 +3109,19 @@ function ha(e) {
     [l, u] = E.useState(o || 0),
     [d, f] = E.useState(0),
     [p, h] = E.useState(!1),
-    [ee, _] = E.useState(2),
-    y = b(),
-    ne = S(),
-    x = pe(!!t, ne, r, i),
-    ie = fe(!!t, ne),
-    se = de(!!t, ne),
-    ce = ue(ne),
-    T = x.isPending || ie.isPending;
+    [g, ee] = E.useState(2),
+    _ = ne(),
+    y = S(),
+    x = pe(!!n, y, r, i),
+    C = fe(!!n, y),
+    ie = de(!!n, y),
+    le = ue(y),
+    T = x.isPending || C.isPending;
   async function me() {
     l !== null &&
       l != 0 &&
       (f(2),
-      await ce.mutate(
+      await le.mutate(
         { targetid: r, targetType: i, nReactionId: l },
         {
           onSuccess: () => {
@@ -3132,20 +3132,20 @@ function ha(e) {
               }, 2e3));
           },
           onError: (e) => {
-            (f(4), _(e));
+            (f(4), ee(e));
           },
         },
       ));
   }
   if (
     (E.useEffect(() => {
-      x.error && (_(x.error), f(5));
+      x.error && (ee(x.error), f(5));
     }, [x.error]),
-    !t)
+    !n)
   )
     return null;
-  let D = ie.data ?? new Map(),
-    O = se.data ?? new n(0),
+  let D = C.data ?? new Map(),
+    O = ie.data ?? new t(0),
     he = fa(D, i, a),
     k = l === 0 ? null : D.get(l),
     ge = k ? k.points_cost : 0,
@@ -3153,19 +3153,19 @@ function ha(e) {
     j = ``;
   switch (i) {
     case 1:
-      j = v(`#GrantAwardDescription_Review`);
+      j = b(`#GrantAwardDescription_Review`);
       break;
     case 2:
-      j = v(`#GrantAwardDescription_UGC`);
+      j = b(`#GrantAwardDescription_UGC`);
       break;
     case 3:
-      j = v(`#GrantAwardDescription_Profile`);
+      j = b(`#GrantAwardDescription_Profile`);
       break;
     case 4:
-      j = v(`#GrantAwardDescription_ForumTopic`);
+      j = b(`#GrantAwardDescription_ForumTopic`);
       break;
     case 5:
-      j = v(`#GrantAwardDescription_Comment`);
+      j = b(`#GrantAwardDescription_Comment`);
   }
   let M;
   switch (d) {
@@ -3173,14 +3173,14 @@ function ha(e) {
       {
         let e = l === 0 || x.data?.has(l),
           t = !O || O.greaterThanOrEqual(ge),
-          n = (0, Q.jsx)(re, {
+          n = (0, Q.jsx)(ae, {
             onClick: () => f(1),
             disabled: e,
             focusable: !e,
-            title: v(
+            title: b(
               e ? `#GrantAward_PromptTooltip` : `#GrantAward_SubmitTooltip`,
             ),
-            children: v(e ? `#GrantAward_SelectAward` : `#GrantAward_Next`),
+            children: b(e ? `#GrantAward_SelectAward` : `#GrantAward_Next`),
           });
         M = (0, Q.jsxs)(Q.Fragment, {
           children: [
@@ -3196,7 +3196,7 @@ function ha(e) {
               }),
             (0, Q.jsx)(m, {
               className: Ei,
-              scrollDirection: y ? `x` : `y`,
+              scrollDirection: _ ? `x` : `y`,
               "flow-children": `grid`,
               children:
                 !T &&
@@ -3231,20 +3231,20 @@ function ha(e) {
                         `div`,
                         {
                           className: ia,
-                          children: v(
+                          children: b(
                             `#GrantAward_CantAfford`,
-                            C(O.negate().add(ge).toNumber()),
+                            re(O.negate().add(ge).toNumber()),
                           ),
                         },
                         `msg`,
                       ),
                       (0, Q.jsx)(
-                        g,
+                        te,
                         {
-                          href: `${ae.STORE_BASE_URL}points/howitworks`,
+                          href: `${oe.STORE_BASE_URL}points/howitworks`,
                           children: (0, Q.jsx)(
-                            te,
-                            { children: v(`#GrantAward_HowToGetPoints`) },
+                            v,
+                            { children: b(`#GrantAward_HowToGetPoints`) },
                             `button`,
                           ),
                         },
@@ -3263,25 +3263,25 @@ function ha(e) {
         let e = (0, Q.jsxs)(_a, {
           pointBalance: O,
           children: [
-            (0, Q.jsx)(te, {
+            (0, Q.jsx)(v, {
               onClick: () => f(0),
               disabled: d !== 1,
-              children: v(`#GrantAward_Back`),
+              children: b(`#GrantAward_Back`),
             }),
-            (0, Q.jsx)(re, {
+            (0, Q.jsx)(ae, {
               onClick: me,
-              title: v(`#GrantAward_SubmitTooltip`),
+              title: b(`#GrantAward_SubmitTooltip`),
               disabled: d !== 1,
-              children: v(`#GrantAwardNowButton`),
+              children: b(`#GrantAwardNowButton`),
             }),
           ],
         });
         (d === 3 &&
           (e = (0, Q.jsx)(_a, {
             pointBalance: O,
-            children: (0, Q.jsx)(te, {
+            children: (0, Q.jsx)(v, {
               onClick: c,
-              children: v(`#Button_Close`),
+              children: b(`#Button_Close`),
             }),
           })),
           (M = (0, Q.jsxs)(Q.Fragment, {
@@ -3300,24 +3300,24 @@ function ha(e) {
                         children: [
                           (0, Q.jsx)(`div`, {
                             className: qi,
-                            children: oe(
+                            children: se(
                               `#GrantAward_Confirm`,
-                              (0, Q.jsx)(ba, { children: C(ge) }),
+                              (0, Q.jsx)(ba, { children: re(ge) }),
                               (0, Q.jsx)(`span`, {
                                 className: Ji,
-                                children: ie.data?.get(l)?.localized_title,
+                                children: C.data?.get(l)?.localized_title,
                               }),
                             ),
                           }),
                           A > 0 &&
                             (0, Q.jsx)(`div`, {
                               className: `whIz8VD05SY-`,
-                              children: oe(
+                              children: se(
                                 `#GrantAward_Confirm_Details`,
-                                (0, Q.jsx)(ba, { children: C(A) }),
+                                (0, Q.jsx)(ba, { children: re(A) }),
                                 (0, Q.jsx)(`span`, {
                                   className: `eRHxQQB7LoU-`,
-                                  children: v(
+                                  children: b(
                                     `#GrantAward_Confirm_DetailsTimePeriod`,
                                   ),
                                 }),
@@ -3341,7 +3341,7 @@ function ha(e) {
                       }),
                       (0, Q.jsx)(`div`, {
                         className: Qi,
-                        children: v(`#GrantAward_Success`),
+                        children: b(`#GrantAward_Success`),
                       }),
                     ],
                   }),
@@ -3356,33 +3356,33 @@ function ha(e) {
     case 4:
       {
         let e = ``;
-        switch (ee) {
+        switch (g) {
           case 10:
-            e = v(`#GrantAwardError_Busy`);
+            e = b(`#GrantAwardError_Busy`);
             break;
           case 32:
-            e = v(`#GrantAwardError_PersistFailed`);
+            e = b(`#GrantAwardError_PersistFailed`);
             break;
           case 8:
-            e = v(`#GrantAwardError_InvalidParam`);
+            e = b(`#GrantAwardError_InvalidParam`);
             break;
           case 42:
-            e = v(`#GrantAwardError_NoMatch`);
+            e = b(`#GrantAwardError_NoMatch`);
             break;
           case 107:
-            e = v(`#GrantAwardError_InsufficientFunds`);
+            e = b(`#GrantAwardError_InsufficientFunds`);
             break;
           case 15:
-            e = v(`#GrantAwardError_AccessDenied`);
+            e = b(`#GrantAwardError_AccessDenied`);
             break;
           case 21:
-            e = v(`#GrantAwardError_NotLoggedOn`);
+            e = b(`#GrantAwardError_NotLoggedOn`);
             break;
           case 29:
-            e = v(`#GrantAwardError_DuplicateRequest`);
+            e = b(`#GrantAwardError_DuplicateRequest`);
             break;
           default:
-            e = v(`#GrantAwardError_Fail`);
+            e = b(`#GrantAwardError_Fail`);
         }
         M = (0, Q.jsxs)(Q.Fragment, {
           children: [
@@ -3398,9 +3398,9 @@ function ha(e) {
             (0, Q.jsx)($, {}),
             (0, Q.jsx)(_a, {
               pointBalance: O,
-              children: (0, Q.jsx)(te, {
+              children: (0, Q.jsx)(v, {
                 onClick: () => f(0),
-                children: v(`#GrantAward_Back`),
+                children: b(`#GrantAward_Back`),
               }),
             }),
           ],
@@ -3409,15 +3409,15 @@ function ha(e) {
       break;
     case 5: {
       let e = ``;
-      switch (ee) {
+      switch (g) {
         case 10:
-          e = v(`#GrantAwardError_Busy`);
+          e = b(`#GrantAwardError_Busy`);
           break;
         case 21:
-          e = v(`#GrantAwardError_NotLoggedOn`);
+          e = b(`#GrantAwardError_NotLoggedOn`);
           break;
         default:
-          e = v(`#GrantAwardError_LoadExistingReactions`);
+          e = b(`#GrantAwardError_LoadExistingReactions`);
       }
       M = (0, Q.jsxs)(Q.Fragment, {
         children: [
@@ -3435,9 +3435,9 @@ function ha(e) {
       });
     }
   }
-  return (0, Q.jsxs)(le, {
+  return (0, Q.jsxs)(ce, {
     className: Si,
-    active: t,
+    active: n,
     onDismiss: c,
     children: [p && (0, Q.jsx)(oi, { eType: Zr.Default }), M],
   });
@@ -3446,13 +3446,13 @@ var ga = ({ description: e }) =>
   (0, Q.jsxs)(`div`, {
     className: Ci,
     children: [
-      (0, Q.jsx)(`div`, { className: wi, children: v(`#GrantAwardTitle`) }),
+      (0, Q.jsx)(`div`, { className: wi, children: b(`#GrantAwardTitle`) }),
       (0, Q.jsx)(`div`, { className: Ti, children: e }),
     ],
   });
 function _a(e) {
   let { pointBalance: t, children: n } = e,
-    r = t && C(t.toNumber());
+    r = t && re(t.toNumber());
   return (0, Q.jsxs)(`div`, {
     className: Mi,
     children: [
@@ -3468,7 +3468,7 @@ function _a(e) {
                 children: [
                   (0, Q.jsx)(`div`, {
                     className: Ri,
-                    children: v(`#YourBalance`),
+                    children: b(`#YourBalance`),
                   }),
                   (0, Q.jsx)(`div`, { className: zi, children: r }),
                 ],
@@ -3479,15 +3479,15 @@ function _a(e) {
             className: Pi,
             children: (0, Q.jsx)(`a`, {
               className: Ui,
-              href: `${ae.STORE_BASE_URL}points/howitworks`,
-              children: v(`#GrantAward_PointsLink`),
+              href: `${oe.STORE_BASE_URL}points/howitworks`,
+              children: b(`#GrantAward_PointsLink`),
             }),
           }),
         ],
       }),
       (0, Q.jsx)(`div`, {
         className: Bi,
-        children: (0, Q.jsx)(ne, {
+        children: (0, Q.jsx)(x, {
           className: Vi,
           "flow-children": `row`,
           children: E.Children.map(n, (e) =>
@@ -3542,7 +3542,7 @@ var $ = () => (0, Q.jsx)(`div`, { className: Wi }),
                 className: Ai,
                 children: a?.localized_title,
               }),
-              (0, Q.jsx)(ba, { className: ji, children: C(r ?? 0) }),
+              (0, Q.jsx)(ba, { className: ji, children: re(r ?? 0) }),
             ],
           }),
           n && (0, Q.jsx)(ua, { className: `boQtjulYiNo-` }),
@@ -3550,8 +3550,8 @@ var $ = () => (0, Q.jsx)(`div`, { className: Wi }),
       });
     }
   };
-(h([y], va.prototype, `handleMouseOver`, null),
-  h([y], va.prototype, `handleMouseOut`, null));
+(g([_], va.prototype, `handleMouseOver`, null),
+  g([_], va.prototype, `handleMouseOut`, null));
 var ya = () => (0, Q.jsx)(c, { size: `large`, className: $i }),
   ba = (e) => {
     let { children: t, className: n, ...r } = e;

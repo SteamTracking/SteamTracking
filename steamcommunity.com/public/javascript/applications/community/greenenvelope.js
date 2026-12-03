@@ -2,28 +2,28 @@
  ****/
 
 import { o as e } from "./chunk~f025431ab0.js";
-import { C as t, Pt as n, at as r } from "./chunk~01cfc309bf.js";
+import { C as t, It as n, st as r } from "./chunk~01cfc309bf.js";
 import { t as i } from "./chunk~395a1fb77b.js";
 import {
-  Hs as a,
-  Ml as o,
-  Ol as s,
-  Qd as c,
-  Wc as l,
-  Xm as u,
-  Xp as ee,
-  Xs as d,
-  _c as f,
-  bu as p,
-  ec as m,
-  em as h,
-  hm as g,
-  ja as _,
-  ka as v,
-  li as y,
-  mm as b,
-  ql as x,
-  si as te,
+  $h as a,
+  Ap as o,
+  Bp as s,
+  Hs as c,
+  Ml as l,
+  Ol as u,
+  Qd as d,
+  Wc as f,
+  Xs as p,
+  Ym as m,
+  _c as h,
+  bu as g,
+  ec as _,
+  ja as v,
+  ka as y,
+  kp as b,
+  li as ee,
+  ql as te,
+  si as x,
   tf as S,
   wu as C,
   zc as w,
@@ -46,9 +46,9 @@ var j = e(n()),
   R = `_251Yq-pwxUA-`,
   z = `L0aJl-TTCO0-`,
   B = `jw00MnpI46s-`,
-  V = `yV0P89CB4mg-`,
-  H = `d2UeLuiq6xY-`,
-  ne = `EJrQKVkzhjk-`,
+  ne = `yV0P89CB4mg-`,
+  V = `d2UeLuiq6xY-`,
+  H = `EJrQKVkzhjk-`,
   U = `M7XVUF5aHZw-`,
   W = `GDByqt7FPpw-`,
   G = `wDxGI9lKYwM-`,
@@ -60,7 +60,7 @@ var j = e(n()),
     j.useEffect(() => {
       n && !J.m_bLoaded && J.ProcessNewNotificationPayload(n);
     }, [n]);
-    let r = ee();
+    let r = m();
     (0, j.useEffect)(() => {
       (J.setTransport(r), (window.RefreshSteamNotifications = () => ue(r)));
     }, [r]);
@@ -81,9 +81,9 @@ function X() {
 }
 function Z() {
   let e = X(),
-    t = h(),
-    { data: n } = y(t),
-    r = te(),
+    t = a(),
+    { data: n } = ee(t),
+    r = x(),
     i = n?.settings;
   return e.notifications.filter((e) => !D(e.type, i, r) && !T(e.item));
 }
@@ -91,10 +91,10 @@ function re(e) {
   let { nTotalUnviewed: t } = e,
     n = j.useRef(null),
     r = Z(),
-    [o, s] = j.useState(U);
+    [a, o] = j.useState(U);
   j.useEffect(() => {
     n.current ||
-      ((n.current = a(
+      ((n.current = c(
         (0, q.jsx)(ie, { popupRef: n }),
         document.getElementById(`green_envelope_menu_root`),
         {
@@ -106,14 +106,14 @@ function re(e) {
       n.current.Hide());
     let e = document.getElementById(`header_notification_link`);
     (e && (e.style.cssText = `background-color: rgba(0,0,0,0)`),
-      window.setTimeout(() => s(null), 2e3));
+      window.setTimeout(() => o(null), 2e3));
   }, []);
-  let l = () => {
+  let s = () => {
       n.current?.visible ||
         (n.current?.Show(),
         r.findIndex((e) => !e.item.viewed) != -1 && J.MarkAllItemsViewed());
     },
-    u = j.useCallback(
+    l = j.useCallback(
       (e) => {
         !e && n.current?.visible && n.current.Hide();
       },
@@ -121,14 +121,14 @@ function re(e) {
     );
   return (0, q.jsx)(i, {
     trigger: `repeated`,
-    onVisibilityChange: u,
+    onVisibilityChange: l,
     children: (0, q.jsx)(`button`, {
-      onClick: l,
+      onClick: s,
       id: `green_envelope_menu_root`,
-      className: p(B, t ? ne : H, o),
-      children: (0, q.jsx)(_, {
-        className: V,
-        "aria-label": c(`#NotificationsMenu_Title`),
+      className: g(B, t ? H : V, a),
+      children: (0, q.jsx)(v, {
+        className: ne,
+        "aria-label": d(`#NotificationsMenu_Title`),
       }),
     }),
   });
@@ -147,7 +147,7 @@ var ie = (e) => {
       children: [
         (0, q.jsx)(ae, {}),
         (0, q.jsxs)(`div`, {
-          className: p(P, a),
+          className: g(P, a),
           ref: n,
           children: [(0, q.jsx)($, {}), (0, q.jsx)(Q, {}), (0, q.jsx)(le, {})],
         }),
@@ -155,33 +155,33 @@ var ie = (e) => {
     });
   },
   ae = () => {
-    let e = `${b.COMMUNITY_BASE_URL}profiles/${g.steamid}/notifications`;
+    let e = `${b.COMMUNITY_BASE_URL}profiles/${o.steamid}/notifications`;
     return (0, q.jsxs)(`div`, {
-      className: p(I),
+      className: g(I),
       children: [
         (0, q.jsx)(`div`, {
           className: R,
-          children: c(`#NotificationsMenu_Title`),
+          children: d(`#NotificationsMenu_Title`),
         }),
         (0, q.jsx)(`a`, {
           href: e,
           children: (0, q.jsx)(`div`, {
             className: z,
-            children: c(`#NotificationsMenu_ViewAll`),
+            children: d(`#NotificationsMenu_ViewAll`),
           }),
         }),
       ],
     });
   },
   oe = () => {
-    let e = `${b.COMMUNITY_BASE_URL}profiles/${g.steamid}/notifications`;
+    let e = `${b.COMMUNITY_BASE_URL}profiles/${o.steamid}/notifications`;
     return (0, q.jsx)(`div`, {
-      className: p(I, L),
+      className: g(I, L),
       children: (0, q.jsx)(`a`, {
         href: e,
         children: (0, q.jsx)(`div`, {
           className: z,
-          children: c(`#NotificationsMenu_ViewAll`),
+          children: d(`#NotificationsMenu_ViewAll`),
         }),
       }),
     });
@@ -211,67 +211,67 @@ function Q() {
 var ce = [
   {
     fnUrl: () =>
-      `${b.COMMUNITY_BASE_URL}profiles/${g.steamid}/inventory/#pending_gifts`,
+      `${b.COMMUNITY_BASE_URL}profiles/${o.steamid}/inventory/#pending_gifts`,
     countItem: `pending_gifts`,
     icon: w,
     fnLocalizeBody: (e) => S(`#Notification_NewGiftsPinned_Body`, e),
     feature: 1,
   },
   {
-    fnUrl: () => `${b.COMMUNITY_BASE_URL}profiles/${g.steamid}/home/invites`,
+    fnUrl: () => `${b.COMMUNITY_BASE_URL}profiles/${o.steamid}/home/invites`,
     countItem: `pending_invites`,
-    icon: d,
+    icon: p,
     fnLocalizeBody: (e) => S(`#Notification_FriendInvitePinned_Body`, e),
     feature: 4,
   },
   {
     fnUrl: () =>
-      `${b.COMMUNITY_BASE_URL}profiles/${g.steamid}/notifications#comments`,
+      `${b.COMMUNITY_BASE_URL}profiles/${o.steamid}/notifications#comments`,
     countItem: `comments`,
-    icon: f,
+    icon: h,
     fnLocalizeBody: (e) => S(`#Notification_NewCommentPinned_Body`, e),
     feature: 2,
   },
   {
-    fnUrl: () => `${b.COMMUNITY_BASE_URL}profiles/${g.steamid}/inventory`,
+    fnUrl: () => `${b.COMMUNITY_BASE_URL}profiles/${o.steamid}/inventory`,
     countItem: `inventory_items`,
-    icon: l,
+    icon: f,
     fnLocalizeBody: (e) => S(`#Notification_NewItemAnnouncementPinned_Body`, e),
     feature: 3,
   },
   {
-    fnUrl: () => `${b.COMMUNITY_BASE_URL}profiles/${g.steamid}/tradeoffers`,
+    fnUrl: () => `${b.COMMUNITY_BASE_URL}profiles/${o.steamid}/tradeoffers`,
     countItem: `trade_offers`,
-    icon: x,
+    icon: te,
     fnLocalizeBody: (e) => S(`#Notification_NewTradeOffersPinned_Body`, e),
     feature: 6,
   },
   {
     fnUrl: () =>
-      `${b.COMMUNITY_BASE_URL}profiles/${g.steamid}/gamenotifications`,
+      `${b.COMMUNITY_BASE_URL}profiles/${o.steamid}/gamenotifications`,
     countItem: `async_game_updates`,
-    icon: m,
+    icon: _,
     fnLocalizeBody: (e) => S(`#Notification_NewAsyncGamePinned_Body`, e),
   },
   {
     fnUrl: () => `${b.COMMUNITY_BASE_URL}my/moderatormessages`,
     countItem: `moderator_messages`,
-    icon: v,
+    icon: y,
     fnLocalizeBody: (e) => S(`#Notification_NewModeratorMessagePinned_Body`, e),
     feature: 2,
   },
   {
     fnUrl: () => `${b.HELP_BASE_URL}wizard/HelpRequests`,
     countItem: `help_request_replies`,
-    icon: o,
+    icon: l,
     fnLocalizeBody: (e) =>
       S(`#Notification_NewHelpRequestRepliesPinned_Body`, e),
   },
   {
     fnUrl: () =>
-      `${b.STORE_BASE_URL}account/familymanagement/join?ft=${g.steamid}`,
+      `${b.STORE_BASE_URL}account/familymanagement/join?ft=${o.steamid}`,
     countItem: `family_invites`,
-    icon: s,
+    icon: u,
     fnLocalizeBody: (e) => S(`#Notification_FamilyInvitePinned_Body`, e),
   },
 ];
@@ -299,11 +299,11 @@ function le() {
     children: [
       (0, q.jsx)(`div`, {
         className: G,
-        children: c(`#NotificationsList_EmptyTitle_New`),
+        children: d(`#NotificationsList_EmptyTitle_New`),
       }),
       (0, q.jsx)(`div`, {
         className: K,
-        children: c(`#NotificationsList_EmptyBody`),
+        children: d(`#NotificationsList_EmptyBody`),
       }),
     ],
   });
@@ -311,7 +311,7 @@ function le() {
 async function ue(e) {
   let t = null;
   try {
-    t = await E(e, g.steamid, u(b.LANGUAGE), void 0, !1, !1);
+    t = await E(e, o.steamid, s(b.LANGUAGE), void 0, !1, !1);
   } catch {}
   t && J.ProcessNewNotificationPayload(t);
 }

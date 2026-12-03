@@ -3,7 +3,7 @@
 
 import { o as e } from "./chunk~f025431ab0.js";
 import { It as t, M as n, dt as r } from "./chunk~01cfc309bf.js";
-import { Ib as i, lS as a, ny as o, uS as s } from "./main.js";
+import { fS as i, oy as a, pS as o, zb as s } from "./main.js";
 var c = e(t(), 1),
   l = e(n(), 1),
   u = `-a-3HG4gESE-`,
@@ -21,12 +21,12 @@ var c = e(t(), 1),
   S = `otywAXtYosA-`,
   C = r();
 function w(e) {
-  let { data: t } = o(e.id);
+  let { data: t } = a(e.id);
   return (0, C.jsx)(E, { platforms: t });
 }
 function T(e) {
   let { id: t, ...n } = e,
-    { data: r } = o(t);
+    { data: r } = a(t);
   return (0, C.jsx)(D, { ...n, platforms: r });
 }
 var E = c.memo(function (e) {
@@ -45,10 +45,10 @@ var E = c.memo(function (e) {
   }),
   D = c.memo(function (e) {
     let { platforms: t, eHWCompat: n, size: r = `small` } = e,
-      i;
+      a;
     if (n == 0)
       return (
-        a(!1, `SteamHWCompatIndicator called for k_ESteamHWCompatibility_None`),
+        i(!1, `SteamHWCompatIndicator called for k_ESteamHWCompatibility_None`),
         null
       );
     if (n == 2) {
@@ -56,16 +56,16 @@ var E = c.memo(function (e) {
       if (e === void 0) return null;
       switch (e) {
         case 2:
-          i = U;
+          a = U;
           break;
         case 1:
-          i = V;
+          a = V;
           break;
         case 0:
-          i = H;
+          a = H;
           break;
         default:
-          return (s(e, `Unhandled steam os category: ${e}`), null);
+          return (o(e, `Unhandled steam os category: ${e}`), null);
       }
     } else {
       let e;
@@ -81,19 +81,19 @@ var E = c.memo(function (e) {
         return null;
       switch (e) {
         case 3:
-          i = z;
+          a = z;
           break;
         case 2:
-          i = B;
+          a = B;
           break;
         case 1:
-          i = V;
+          a = V;
           break;
         case 0:
-          i = H;
+          a = H;
           break;
         default:
-          return (s(e, `Unhandled deck compat category: ${e}`), null);
+          return (o(e, `Unhandled deck compat category: ${e}`), null);
       }
     }
     return (0, C.jsxs)(`span`, {
@@ -106,35 +106,35 @@ var E = c.memo(function (e) {
         n == 1 && (0, C.jsx)(I, {}),
         n == 3 && (0, C.jsx)(L, {}),
         n == 4 && (0, C.jsx)(R, {}),
-        (0, C.jsx)(i, {}),
+        (0, C.jsx)(a, {}),
       ],
     });
   });
 function O() {
   return (0, C.jsx)(`span`, {
     className: (0, l.default)(d, f),
-    title: i.Localize(`#Platform_Windows`),
+    title: s.Localize(`#Platform_Windows`),
     children: (0, C.jsx)(M, {}),
   });
 }
 function k() {
   return (0, C.jsx)(`span`, {
     className: (0, l.default)(d, m),
-    title: i.Localize(`#Platform_Mac`),
+    title: s.Localize(`#Platform_Mac`),
     children: (0, C.jsx)(N, {}),
   });
 }
 function A() {
   return (0, C.jsx)(`span`, {
     className: (0, l.default)(d, p),
-    title: i.Localize(`#Platform_Linux`),
+    title: s.Localize(`#Platform_Linux`),
     children: (0, C.jsx)(P, {}),
   });
 }
 function j() {
   return (0, C.jsx)(`span`, {
     className: d,
-    title: i.Localize(`#Platform_VR`),
+    title: s.Localize(`#Platform_VR`),
     children: (0, C.jsx)(F, {}),
   });
 }
@@ -243,7 +243,7 @@ function F() {
 }
 function I() {
   return (0, C.jsx)(`span`, {
-    title: i.Localize(`#SteamDeckVerified_Store_CompatSectionHeader_Desktop`),
+    title: s.Localize(`#SteamDeckVerified_Store_CompatSectionHeader_Desktop`),
     className: (0, l.default)(g),
     children: (0, C.jsx)(`svg`, {
       viewBox: `0 0 20 20`,
@@ -261,7 +261,7 @@ function I() {
 }
 function L() {
   return (0, C.jsx)(`span`, {
-    title: i.Localize(
+    title: s.Localize(
       `#SteamMachineCompatibility_Store_CompatSectionHeader_GamepadUI`,
     ),
     className: (0, l.default)(g),
@@ -290,7 +290,7 @@ function L() {
 }
 function R() {
   return (0, C.jsx)(`span`, {
-    title: i.Localize(
+    title: s.Localize(
       `#SteamFrameCompatibility_Store_CompatSectionHeader_GamepadUI`,
     ),
     className: (0, l.default)(g),
@@ -317,7 +317,7 @@ function R() {
 }
 function z() {
   return (0, C.jsx)(`span`, {
-    title: i.Localize(`#SteamDeckVerified_Category_Verified`),
+    title: s.Localize(`#SteamDeckVerified_Category_Verified`),
     className: _,
     children: (0, C.jsx)(`svg`, {
       className: (0, l.default)(v),
@@ -335,7 +335,7 @@ function z() {
 }
 function B() {
   return (0, C.jsx)(`span`, {
-    title: i.Localize(`#SteamDeckVerified_Category_Playable`),
+    title: s.Localize(`#SteamDeckVerified_Category_Playable`),
     className: _,
     children: (0, C.jsx)(`svg`, {
       className: (0, l.default)(y),
@@ -353,7 +353,7 @@ function B() {
 }
 function V() {
   return (0, C.jsx)(`span`, {
-    title: i.Localize(`#SteamDeckVerified_Category_Unsupported`),
+    title: s.Localize(`#SteamDeckVerified_Category_Unsupported`),
     className: _,
     children: (0, C.jsx)(`svg`, {
       className: (0, l.default)(b),
@@ -371,7 +371,7 @@ function V() {
 }
 function H() {
   return (0, C.jsx)(`span`, {
-    title: i.Localize(`#SteamDeckVerified_Category_Unknown`),
+    title: s.Localize(`#SteamDeckVerified_Category_Unknown`),
     className: _,
     children: (0, C.jsx)(`svg`, {
       className: (0, l.default)(x),
@@ -389,7 +389,7 @@ function H() {
 }
 function U() {
   return (0, C.jsx)(`span`, {
-    title: i.Localize(`#SteamOSCompatibility_Category_Compatible`),
+    title: s.Localize(`#SteamOSCompatibility_Category_Compatible`),
     className: _,
     children: (0, C.jsx)(`svg`, {
       className: (0, l.default)(S),

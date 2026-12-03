@@ -8210,6 +8210,7 @@ var _ = class {
       }
   }
 };
+function _() {}
 function _(_, _) {
   return !!_ && (_.includes(`all`) || _.includes(_));
 }
@@ -9130,35 +9131,6 @@ var _ = class _ {
     Init() {
       _.logged_in &&
         (this.m_transport = _(new _(_.WEBAPI_BASE_URL)).GetServiceTransport());
-    }
-    async LoadWatchVideoOAuthToken() {
-      let _ = _.STORE_BASE_URL + `actions/ajaxgetwatchvodtoken`,
-        _ = {};
-      try {
-        let _ = await _.default.get(_, {
-          params: _,
-          withCredentials: !0,
-        });
-        if (
-          _ &&
-          _.status == 200 &&
-          _.data &&
-          _.data.success == 1 &&
-          _.data.webapi_token
-        ) {
-          this.m_transport = _(
-            new _(_.WEBAPI_BASE_URL, _.data.webapi_token),
-          ).GetServiceTransport();
-          return;
-        }
-      } catch (_) {
-        let _ = _(_);
-        console.error(
-          `CVideoBookmarkStore:LoadWatchVideoOAuthToken: Failed ` +
-            _.strErrorMsg,
-          _,
-        );
-      }
     }
   },
   _ = class {

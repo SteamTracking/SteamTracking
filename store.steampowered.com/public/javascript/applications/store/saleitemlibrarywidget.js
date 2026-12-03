@@ -4,35 +4,35 @@
 import { o as e } from "./chunk~f025431ab0.js";
 import { It as t, c as n, dt as r, r as i } from "./chunk~01cfc309bf.js";
 import {
-  Do as a,
-  La as o,
-  No as s,
-  Oo as c,
-  Qn as l,
-  Ra as u,
-  Ss as ee,
-  _s as d,
-  bs as f,
-  co as p,
-  cs as te,
-  es as m,
-  gs as h,
-  hs as g,
-  io as _,
-  ls as v,
-  ms as y,
-  n as b,
+  Ao as a,
+  Ba as o,
+  Cs as s,
+  Fo as c,
+  Ss as l,
+  Ya as ee,
+  _s as u,
+  bs as d,
+  co as f,
+  ds as te,
+  er as ne,
+  fo as p,
+  fr as m,
+  fs as h,
+  gs as g,
+  is as _,
+  ko as v,
+  lo as y,
+  lr as b,
+  n as re,
   ns as x,
   oo as S,
-  qa as ne,
-  so as C,
-  sr as re,
-  uo as w,
-  ur as T,
-  us as E,
-  vs as D,
-  xs as O,
-  yo as k,
+  uo as C,
+  us as w,
+  vs as T,
+  ws as E,
+  xo as D,
+  ys as O,
+  za as k,
 } from "./chunk~6b8ddcaac8.js";
 import { O as A, p as j } from "./chunk~4eed35ad1f.js";
 import { d as M, n as N, p as P, r as F } from "./chunk~cbbb6ae37c.js";
@@ -40,16 +40,16 @@ import { n as I, r as L, t as R } from "./chunk~f4c928a27a.js";
 import { r as z } from "./chunk~7dcf2f426f.js";
 import { t as ie } from "./chunk~4d16ce5d1a.js";
 import {
-  Ib as B,
-  Pc as V,
-  Rv as H,
-  Vv as U,
-  Yv as W,
-  Zv as G,
-  ly as K,
-  nd as q,
-  qc as J,
-  ry as Y,
+  $v as B,
+  Gv as V,
+  Hv as H,
+  Rc as U,
+  Zc as W,
+  od as G,
+  py as K,
+  sy as q,
+  ty as J,
+  zb as Y,
 } from "./main.js";
 var X = e(t(), 1),
   Z = r();
@@ -61,30 +61,30 @@ function ae(e) {
       bPreferAssetWithoutOverride: o,
     } = e,
     { data: s } = H(t),
-    l = (0, X.useRef)(null);
+    c = (0, X.useRef)(null);
   if (!s) return null;
-  let u = s.purchase_options;
-  return u
+  let l = s.purchase_options;
+  return l
     ? (0, Z.jsx)(i, {
-        nodeRef: l,
+        nodeRef: c,
         in: n,
         mountOnEnter: !0,
         unmountOnExit: !0,
         timeout: 2e3,
-        classNames: { enterActive: c, enterDone: a, exit: a, exitActive: k },
+        classNames: { enterActive: a, enterDone: v, exit: v, exitActive: D },
         children: (0, Z.jsxs)(`div`, {
-          ref: l,
-          className: C,
+          ref: c,
+          className: y,
           children: [
             (0, Z.jsx)(`div`, {
-              className: S,
-              children: u
+              className: f,
+              children: l
                 .filter((e) => !!e.packageid)
                 .map((e) =>
                   (0, Z.jsx)(
                     `div`,
                     {
-                      className: _,
+                      className: S,
                       children: (0, Z.jsx)(R, {
                         id: e.packageid || 0,
                         type: `sub`,
@@ -98,10 +98,10 @@ function ae(e) {
             }),
             (0, Z.jsx)(`div`, {
               onClick: r,
-              className: p,
+              className: C,
               children: (0, Z.jsx)(`button`, {
-                className: m,
-                children: B.Localize(`#Button_Close`),
+                className: x,
+                children: Y.Localize(`#Button_Close`),
               }),
             }),
           ],
@@ -111,48 +111,48 @@ function ae(e) {
 }
 var Q = n((e) => {
   let { id: t, type: n } = e,
-    r = T(t, n),
+    r = m(t, n),
     {
       bHidePrice: i,
       bShowDemoButton: a,
-      bPreferDemoStorePage: c,
-      bShowPurchaseOptionsButton: p,
-      bUseSubscriptionLayout: m,
-      bPreferAssetWithoutOverride: _,
+      bPreferDemoStorePage: f,
+      bShowPurchaseOptionsButton: v,
+      bUseSubscriptionLayout: y,
+      bPreferAssetWithoutOverride: x,
     } = e,
     [S, C] = X.useState(!1),
-    k = () => C(!S),
-    { data: R } = W(r),
-    { data: H } = U(r),
-    { data: K } = G(r),
-    { data: Q } = Y(r),
+    D = () => C(!S),
+    { data: R } = B(r),
+    { data: H } = V(r),
+    { data: K } = J(r),
+    { data: Q } = q(r),
     oe = A(r),
-    se = q();
+    se = G();
   if (!R || !H)
     return (0, Z.jsx)(L, { capsules_per_row: [1], is_expanded_display: !0 });
-  let ce = J(se),
+  let ce = W(se),
     $ = R.item_type == 0;
   return (0, Z.jsx)(`div`, {
-    className: V(h, s, `LibraryAssetExpandedDisplay`),
+    className: U(T, c, `LibraryAssetExpandedDisplay`),
     children: (0, Z.jsxs)(j, {
       appid: $ ? R.appid : void 0,
       children: [
         (0, Z.jsxs)(`div`, {
-          className: ee,
+          className: E,
           children: [
             (0, Z.jsx)(`div`, {
-              className: V(O),
+              className: U(s),
               children: (0, Z.jsx)(ie, {
                 id: r,
-                bPreferDemoStorePage: c,
+                bPreferDemoStorePage: f,
                 children: (0, Z.jsxs)(`div`, {
-                  className: f,
+                  className: l,
                   children: [
                     (0, Z.jsx)(F, { appids: oe }),
                     (0, Z.jsx)(P, {
                       id: r,
                       imageType: `library`,
-                      bPreferAssetWithoutOverride: _,
+                      bPreferAssetWithoutOverride: x,
                     }),
                     (0, Z.jsx)(M, { id: r }),
                   ],
@@ -160,30 +160,30 @@ var Q = n((e) => {
               }),
             }),
             (0, Z.jsxs)(`div`, {
-              className: D,
+              className: d,
               children: [
                 $ &&
-                  (0, Z.jsx)(o, {
+                  (0, Z.jsx)(k, {
                     id: r,
-                    classOverride: V(`x33TRfA9NLE-`, `WishlistButton`),
+                    classOverride: U(`x33TRfA9NLE-`, `WishlistButton`),
                     snr: ce,
                   }),
                 (0, Z.jsxs)(`div`, {
-                  className: d,
+                  className: O,
                   children: [
                     (0, Z.jsxs)(`div`, {
-                      className: g,
+                      className: u,
                       children: [
                         H.short_description &&
                           H.short_description.length > 0 &&
                           (0, Z.jsx)(`div`, {
-                            className: V(
+                            className: U(
                               `lsjYiHotCwA-`,
                               `StoreSaleWidgetShortDesc`,
                             ),
                             children: H.short_description,
                           }),
-                        (0, Z.jsx)(b, {
+                        (0, Z.jsx)(re, {
                           rgTagIDs: Q
                             ? Q.slice(0, 10).map((e) => e.tagid || 0)
                             : [],
@@ -191,13 +191,13 @@ var Q = n((e) => {
                           bNoStoreLinks: !1,
                         }),
                         (0, Z.jsxs)(`div`, {
-                          className: x,
+                          className: _,
                           children: [
                             (0, Z.jsx)(`div`, {
-                              className: te,
-                              children: B.LocalizeReact(
+                              className: w,
+                              children: Y.LocalizeReact(
                                 `#Sale_ReleaseDate`,
-                                (0, Z.jsx)(`span`, { children: ne(K) }),
+                                (0, Z.jsx)(`span`, { children: ee(K) }),
                               ),
                             }),
                             H.developers &&
@@ -205,7 +205,7 @@ var Q = n((e) => {
                               (0, Z.jsxs)(`div`, {
                                 className: `llT8dhJgnqw-`,
                                 children: [
-                                  B.Localize(`#CreatorHome_DevelopedBy`),
+                                  Y.Localize(`#CreatorHome_DevelopedBy`),
                                   (0, Z.jsx)(`span`, {
                                     children: H.developers[0].name,
                                   }),
@@ -216,7 +216,7 @@ var Q = n((e) => {
                               (0, Z.jsxs)(`div`, {
                                 className: `llT8dhJgnqw-`,
                                 children: [
-                                  B.Localize(`#CreatorHome_PublishedBy`),
+                                  Y.Localize(`#CreatorHome_PublishedBy`),
                                   (0, Z.jsx)(`span`, {
                                     children: H.publishers[0].name,
                                   }),
@@ -227,7 +227,7 @@ var Q = n((e) => {
                       ],
                     }),
                     (0, Z.jsx)(`div`, {
-                      className: E,
+                      className: h,
                       children: (0, Z.jsx)(z, {
                         id: r,
                         bPopOutTrailerPlayback: !0,
@@ -236,32 +236,32 @@ var Q = n((e) => {
                   ],
                 }),
                 (0, Z.jsx)(`div`, {
-                  className: v,
-                  children: (0, Z.jsx)(u, { id: r }),
+                  className: te,
+                  children: (0, Z.jsx)(o, { id: r }),
                 }),
                 (0, Z.jsx)(`div`, {
-                  className: w,
+                  className: p,
                   children:
-                    m && $
-                      ? (0, Z.jsx)(l, { appid: R.appid, bIsMuted: !1 })
+                    y && $
+                      ? (0, Z.jsx)(ne, { appid: R.appid, bIsMuted: !1 })
                       : (0, Z.jsxs)(Z.Fragment, {
                           children: [
-                            (0, Z.jsx)(re, { id: r }),
+                            (0, Z.jsx)(b, { id: r }),
                             (0, Z.jsx)(I, {
                               id: r,
                               bShowDemoButton: a,
                               bHidePrice: i,
-                              bShowPurchaseOptionsButton: p,
-                              fnOnPurchaseOptionsClick: k,
+                              bShowPurchaseOptionsButton: v,
+                              fnOnPurchaseOptionsClick: D,
                               bHideWishlistButton: R.is_coming_soon,
                             }),
                           ],
                         }),
                 }),
                 (0, Z.jsxs)(`div`, {
-                  className: y,
+                  className: g,
                   children: [
-                    (0, Z.jsx)(N, { id: r, bPreferAssetWithoutOverride: _ }),
+                    (0, Z.jsx)(N, { id: r, bPreferAssetWithoutOverride: x }),
                     (0, Z.jsx)(M, { id: r }),
                   ],
                 }),
@@ -272,8 +272,8 @@ var Q = n((e) => {
         (0, Z.jsx)(ae, {
           id: r,
           bPurchaseOptionsExpanded: S,
-          fnCollapseOptions: k,
-          bPreferAssetWithoutOverride: _,
+          fnCollapseOptions: D,
+          bPreferAssetWithoutOverride: x,
         }),
       ],
     }),

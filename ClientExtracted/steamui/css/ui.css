@@ -18828,6 +18828,33 @@ div:hover > .BBCodeCollapseControl {
   border-radius: 2px;
   height: 60px;
 }
+.GamepadMode .PendingGameInvite.PendingVoiceInvite {
+  box-sizing: border-box;
+  white-space: normal;
+  max-width: 100%;
+}
+.GamepadMode .PendingGameInvite.PendingVoiceInvite .PendingVoiceInviteIcon,
+.GamepadMode .PendingGameInvite.PendingVoiceInvite .ChatRoomGroupAvatar,
+.GamepadMode .PendingGameInvite.PendingVoiceInvite .PendingGameInviteButton {
+  flex: none;
+}
+.GamepadMode .PendingGameInvite.PendingVoiceInvite .PendingGameInviteInviter {
+  white-space: nowrap;
+}
+.GamepadMode .PendingGameInvite .PendingVoiceInviteIcon {
+  color: #8b929a;
+  background-color: #3d4450;
+  border-radius: 2px;
+  justify-content: center;
+  align-items: center;
+  width: 60px;
+  height: 60px;
+  display: flex;
+}
+.GamepadMode .PendingGameInvite .PendingVoiceInviteIcon svg {
+  width: 32px;
+  height: 32px;
+}
 .GamepadMode .PendingGameInvite .PendingGameInviteText {
   flex-direction: column;
   flex: auto;
@@ -88064,16 +88091,30 @@ svg.A9KSdbG38mc- .Outline {
 }
 .bJ4Imc3knvY- {
   z-index: 6000;
-  background: var(--background-color);
   flex-shrink: 0;
   justify-content: center;
   animation: 0.3s OZus81GB2h0-;
   display: flex;
   position: relative;
-  overflow: hidden;
+  overflow: clip;
+}
+.bJ4Imc3knvY-:before {
+  content: "";
+  z-index: -1;
+  background: var(--background-color);
+  position: absolute;
+  inset: 0;
+}
+.bJ4Imc3knvY-:before,
+.bJ4Imc3knvY- > * {
+  animation: 0.3s uwodHkVdpdA-;
 }
 .bJ4Imc3knvY-.QyGa9mmxGRQ- {
   animation: h80-d4Wu-14-;
+}
+.bJ4Imc3knvY-.QyGa9mmxGRQ-:before,
+.bJ4Imc3knvY-.QyGa9mmxGRQ- > * {
+  animation: none;
 }
 .bJ4Imc3knvY-.DRgZApm45FQ- {
   height: 100vh;
@@ -88092,14 +88133,20 @@ svg.A9KSdbG38mc- .Outline {
 @keyframes OZus81GB2h0- {
   0% {
     opacity: 0;
-    height: 40px;
   }
   75% {
     opacity: 1;
   }
   to {
     opacity: 1;
-    height: 240px;
+  }
+}
+@keyframes uwodHkVdpdA- {
+  0% {
+    transform: translateY(200px);
+  }
+  to {
+    transform: none;
   }
 }
 @keyframes h80-d4Wu-14- {
@@ -88148,7 +88195,22 @@ svg.A9KSdbG38mc- .Outline {
   margin-left: -1px;
 }
 .t8-IJ20rBvg- {
+  flex-direction: column;
+  justify-content: flex-end;
+  display: flex;
   position: relative;
+}
+.t8-IJ20rBvg-.oi6T8XVAxf4- {
+  animation: 0.3s step-end bSM9CN3MrI4-;
+}
+.t8-IJ20rBvg-.QyGa9mmxGRQ- {
+  animation: none;
+}
+@keyframes bSM9CN3MrI4- {
+  0% {
+    height: 0;
+    min-height: 0;
+  }
 }
 .OtEtdhy4nXM- {
   flex-direction: column;

@@ -2,33 +2,8 @@ import { _ } from "./chunk~f025431ab0.js";
 import { _, _, _ } from "./chunk~01cfc309bf.js";
 import { _, _, _ } from "./chunk~2cd73352d8.js";
 import { _ } from "./chunk~cfd048ddd7.js";
-import {
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-} from "./main.js";
-function _() {
-  return _(_) === `desktop`;
-}
-function _() {
-  (_() && _(_), `location` in window && location.reload());
-}
+import { _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _ } from "./main.js";
+import { _, _ } from "./chunk~d598a62c27.js";
 var _ = _(_(), 1),
   _ = _(_(), 1),
   _ = `K8SI0hUSiGE-`,

@@ -1,7 +1,7 @@
 /**** (c) Valve Corporation. Use is governed by the terms of the Steam Subscriber Agreement http://store.steampowered.com/subscriber_agreement/.
  ****/
 /* Third-party software licenses can be found at licenses.txt */
-import { G as e, Pt as t, k as n, nt as r } from "./chunk~de7f2df91c.js";
+import { At as e, cn as t, rt as n, yt as r } from "./chunk~de7f2df91c.js";
 import { N as i, j as a } from "./chunk~0a99e05c44.js";
 import { z as o } from "./chunk~44f252525d.js";
 import { t as s } from "./chunk~ede3e357a2.js";
@@ -10,7 +10,7 @@ import { t as l } from "./chunk~4406a7b793.js";
 import { r as u, t as d } from "./chunk~70c16cc80c.js";
 import { x as f } from "./chunk~a825a84845.js";
 import { E as p, t as m } from "./chunk~b00bc5ccc1.js";
-var h = t(r()),
+var h = t(e()),
   g = [`axis`],
   _ = (0, h.forwardRef)((e, t) =>
     h.createElement(m, {
@@ -61,13 +61,13 @@ function w(e, t, n) {
   };
 }
 var T;
-function E(t) {
+function E(e) {
   return (
     (T ||= new v.default(
-      async (n) => {
-        let r = e.Init(a);
-        r.Body().set_ids(n.map((e) => o.fromObject(e)));
-        let s = await i.GetCountryRestrictions(t, r);
+      async (t) => {
+        let n = r.Init(a);
+        n.Body().set_ids(t.map((e) => o.fromObject(e)));
+        let s = await i.GetCountryRestrictions(e, n);
         if (!s.BSuccess())
           throw `Failed to call store Item Country Restriction with details: ${s.GetErrorMessage()}`;
         let c = new Map();
@@ -79,7 +79,7 @@ function E(t) {
               let t = e.toObject();
               c.set(f(t.id), t);
             }),
-          n.map((e) => c.get(f(e)) ?? null)
+          t.map((e) => c.get(f(e)) ?? null)
         );
       },
       { maxBatchSize: 100, cache: !1 },

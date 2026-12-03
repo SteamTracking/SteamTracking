@@ -7748,6 +7748,7 @@ var kl = class e extends I.Message {
             generate_new_token: { n: 2, br: n.readBool, bw: C.writeBool },
             version: { n: 3, d: 1, br: n.readUint32, bw: C.writeUint32 },
             caller_version: { n: 4, br: n.readUint32, bw: C.writeUint32 },
+            device_identifier: { n: 5, br: n.readString, bw: C.writeString },
           },
         }),
         e.sm_m
@@ -8105,44 +8106,45 @@ async function Zl(e) {
     );
   }
 }
-async function Ql(e, t, n) {
-  let r, i;
+async function Ql(e, t, n, r) {
+  let i, a;
   try {
     let n = g.Init(Hl);
     (n.Body().set_sms_code(t),
       n.Body().set_generate_new_token(!0),
       n.Body().set_version(Yl),
-      n.Body().set_caller_version(Jl));
-    let a = await ql.RemoveAuthenticatorViaChallengeContinue(e, n);
-    r = a.GetEResult();
-    let o = a.Body().replacement_token();
-    r === 1 && a.Body().success() && o
-      ? (i = Sl(o.toObject()))
-      : (a.DEBUG_LogToConsole(),
+      n.Body().set_caller_version(Jl),
+      r && n.Body().set_device_identifier(r));
+    let o = await ql.RemoveAuthenticatorViaChallengeContinue(e, n);
+    i = o.GetEResult();
+    let s = o.Body().replacement_token();
+    i === 1 && o.Body().success() && s
+      ? (a = Sl(s.toObject()))
+      : (o.DEBUG_LogToConsole(),
         q(
-          `RemoveAuthenticatorViaChallengeContinue failed, eresult: ${r}, success: ${a.Body().success()}`,
+          `RemoveAuthenticatorViaChallengeContinue failed, eresult: ${i}, success: ${o.Body().success()}`,
         ),
-        r === 1 && (r = 2));
+        i === 1 && (i = 2));
   } catch (e) {
     return (
       q(`Unexpected error from RemoveAuthenticatorViaChallengeContinue`, e),
       { eNextStep: 2, eResult: 2 }
     );
   }
-  if (i) {
-    let e = n ? await $l(n, i) : void 0;
-    return { eNextStep: 1, eResult: r, guardData: i, eSaveResult: e };
+  if (a) {
+    let e = n ? await $l(n, a) : void 0;
+    return { eNextStep: 1, eResult: i, guardData: a, eSaveResult: e };
   }
-  switch (r) {
+  switch (i) {
     case 94:
     case 27:
     case 10:
     case 20:
     case 16:
     case 3:
-      return { eNextStep: 0, eResult: r };
+      return { eNextStep: 0, eResult: i };
     default:
-      return { eNextStep: 2, eResult: r };
+      return { eNextStep: 2, eResult: i };
   }
 }
 async function $l(e, t) {
@@ -8536,16 +8538,21 @@ var X = class extends Tl {
       (this.m_eMoveResult = void 0),
       (this.m_eStatus = 8));
   }
-  async FinishMoveAuthenticator(e, t) {
+  async FinishMoveAuthenticator(e, t, n) {
     u(
       !!this.m_weakAuthWebInterface,
       `Finishing authenticator move before StartMoveAuthenticator`,
     );
-    let n = await Ql(this.m_weakAuthWebInterface.GetServiceTransport(), e, t);
-    switch (((this.m_eMoveResult = n.eResult), n.eNextStep)) {
+    let r = await Ql(
+      this.m_weakAuthWebInterface.GetServiceTransport(),
+      e,
+      t,
+      n,
+    );
+    switch (((this.m_eMoveResult = r.eResult), r.eNextStep)) {
       case Xl.MoveComplete:
-        ((this.m_replacementAuthenticator = n.guardData),
-          (this.m_eMoveSaveResult = n.eSaveResult),
+        ((this.m_replacementAuthenticator = r.guardData),
+          (this.m_eMoveSaveResult = r.eSaveResult),
           (this.m_bUsingCodeOverride = !1),
           (this.m_eStatus = 9));
         break;
@@ -8554,9 +8561,9 @@ var X = class extends Tl {
         break;
       case Xl.Failed:
       default:
-        this.SetFailureStateWithEResult(Y.MoveAuthenticator, n.eResult);
+        this.SetFailureStateWithEResult(Y.MoveAuthenticator, r.eResult);
     }
-    return n.eResult;
+    return r.eResult;
   }
   FinishMoveRecovery() {
     this.m_eStatus = 5;

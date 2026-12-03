@@ -8,10 +8,8 @@ const __vite__mapDeps = (
       "./chunk~a8a12c686e.js",
       "./chunk~de7f2df91c.js",
       "./chunk~1fa4b8f2ff.js",
-      "./chunk~bd90a5fce7.js",
-      "./chunk~44f252525d.js",
-      "./chunk~96e60d7578.js",
       "./chunk~25a6634263.js",
+      "./chunk~44f252525d.js",
       "../../../css/applications/appmgmt/chunk~1fc66b8190.css",
       "./chunk~70c16cc80c.js",
       "./chunk~4571d27d07.js",
@@ -266,51 +264,52 @@ const __vite__mapDeps = (
 ) => i.map((i) => d[i]);
 
 import {
-  C as e,
-  Dt as t,
-  Pt as n,
-  S as r,
-  T as i,
-  W as a,
-  d as o,
-  g as s,
-  i as c,
-  jt as l,
-  k as u,
-  nt as d,
-  r as f,
-  tt as p,
-  w as m,
+  $ as e,
+  At as t,
+  M as n,
+  Q as r,
+  W as i,
+  X as a,
+  Z as o,
+  an as s,
+  cn as c,
+  j as l,
+  kt as u,
+  l as d,
+  rt as f,
+  tn as p,
+  vt as ee,
+  z as m,
 } from "./chunk~de7f2df91c.js";
 /* empty css                                     */ import {
   A as h,
-  Et as g,
-  Mt as ee,
-  N as _,
-  O as te,
-  d as v,
-  j as y,
-  k as b,
-  ot as x,
-  t as S,
-  x as C,
-} from "./chunk~bd90a5fce7.js";
+  C as g,
+  F as _,
+  M as te,
+  N as v,
+  Ot as y,
+  Pt as b,
+  ct as x,
+  j as S,
+  p as C,
+  r as w,
+} from "./chunk~25a6634263.js";
 import {
-  Aa as ne,
-  Bt as w,
-  Da as T,
-  E,
-  Ha as D,
+  Aa as T,
+  Bt as E,
+  Da as D,
+  E as O,
+  Ha as ne,
   Nt as re,
-  Ua as O,
+  Ua as k,
   Un as ie,
   Wa as ae,
-  Xa as k,
+  Xa as A,
   _ as oe,
   a as se,
   aa as ce,
   c as le,
-  da as A,
+  da as j,
   g as ue,
   h as de,
   nn as fe,
@@ -318,20 +317,19 @@ import {
   on as me,
   pn as he,
   t as ge,
-  ua as j,
+  ua as M,
   w as _e,
-  y as M,
+  y as ve,
 } from "./chunk~1fa4b8f2ff.js";
-import { t as ve } from "./chunk~0a99e05c44.js";
-import { O as ye, a as be, r as N, w as xe } from "./chunk~44f252525d.js";
-import { t as Se } from "./chunk~f8b6a4beb3.js";
-import { n as Ce } from "./chunk~9aa05d2c7d.js";
-import { t as we } from "./chunk~6257ebd2d4.js";
-import { n as Te, r as Ee, t as De } from "./chunk~70c16cc80c.js";
-import { i as P, r as Oe, t as ke } from "./chunk~9fc22a4638.js";
-import { t as Ae } from "./chunk~b0a84aab1b.js";
-import { i as je, t as Me } from "./chunk~43407e91ef.js";
-import { c as Ne } from "./chunk~96e60d7578.js";
+import { t as ye } from "./chunk~0a99e05c44.js";
+import { O as be, a as xe, r as N, w as Se } from "./chunk~44f252525d.js";
+import { t as Ce } from "./chunk~f8b6a4beb3.js";
+import { n as we } from "./chunk~9aa05d2c7d.js";
+import { t as Te } from "./chunk~6257ebd2d4.js";
+import { n as Ee, r as De, t as Oe } from "./chunk~70c16cc80c.js";
+import { i as P, r as ke, t as Ae } from "./chunk~9fc22a4638.js";
+import { t as je } from "./chunk~b0a84aab1b.js";
+import { i as Me, t as Ne } from "./chunk~43407e91ef.js";
 import { t as F } from "./chunk~726542bc75.js";
 import { i as Pe, r as Fe, t as Ie } from "./chunk~f7fdc3d084.js";
 import { n as Le, t as Re } from "./chunk~a292304e38.js";
@@ -375,11 +373,11 @@ var L = (e, t, n) => {
     ),
   Array.from(new Set([123]))[0] !== 123 &&
     console.error(`Should not include prototypejs.`));
-var R = n(ee(), 1),
+var R = c(b(), 1),
   Ze = `_7u8JcHTlx8M-`,
   Qe = `KWtRH19ERaI-`,
-  z = n(d(), 1),
-  B = a(),
+  z = c(t(), 1),
+  B = ee(),
   $e = (0, z.createContext)({}),
   et = (0, z.createContext)(() => {});
 function tt(e) {
@@ -409,10 +407,10 @@ function at(e) {
       breakpoints: d,
       variants: f,
       popoverPresentation: p,
-      spacing: m,
-      radius: h,
-      textSizes: g,
-      defaultTextSize: ee,
+      spacing: ee,
+      radius: m,
+      textSizes: h,
+      defaultTextSize: g,
       controlHeights: _,
       controlRadius: te,
       controlSize: v,
@@ -422,38 +420,38 @@ function at(e) {
     x = st(
       y,
       {
-        spacing: m,
-        radius: h,
-        textSizes: g,
-        defaultTextSize: ee,
+        spacing: ee,
+        radius: m,
+        textSizes: h,
+        defaultTextSize: g,
         controlHeights: _,
         controlRadius: te,
       },
       b,
     ),
     { defaultTextSize: S, controlRadius: C } = x,
-    ne = (0, z.useMemo)(
+    w = (0, z.useMemo)(
       () => ({ defaultTextSize: S, controlRadius: C }),
       [S, C],
     ),
-    w;
-  typeof t == `string` ? (w = t) : t && V(y, `accent`, t);
-  let T;
-  typeof n == `string` ? (T = n) : n && V(y, `dull`, n);
+    T;
+  typeof t == `string` ? (T = t) : t && V(y, `accent`, t);
   let E;
-  (typeof r == `string` ? (E = r) : r && H(y, `body`, r),
+  typeof n == `string` ? (E = n) : n && V(y, `dull`, n);
+  let D;
+  (typeof r == `string` ? (D = r) : r && H(y, `body`, r),
     i && V(y, `success`, i),
     a && V(y, `warning`, a),
     o && V(y, `error`, o),
     s && H(y, `success`, s),
     c && H(y, `warning`, c),
     l && H(y, `error`, l));
-  let D = (0, B.jsx)(Le, {
+  let O = (0, B.jsx)(Le, {
     variants: f,
     children: (0, B.jsx)(`div`, {
-      "data-accent-color": w,
-      "data-dull-color": T,
-      "data-body-text-color": E,
+      "data-accent-color": T,
+      "data-dull-color": E,
+      "data-body-text-color": D,
       style: y,
       children: (0, B.jsx)(`div`, {
         style: { display: `contents`, color: `var(--color-text-body-body)` },
@@ -462,10 +460,10 @@ function at(e) {
     }),
   });
   return (
-    x !== b && (D = (0, B.jsx)(ot, { value: ne, children: D })),
-    v && (D = (0, B.jsx)(Re, { size: v, children: D })),
-    p && (D = (0, B.jsx)(ze, { presentation: p, children: D })),
-    d ? (0, B.jsx)(Fe, { breakpoints: d, children: D }) : D
+    x !== b && (O = (0, B.jsx)(ot, { value: w, children: O })),
+    v && (O = (0, B.jsx)(Re, { size: v, children: O })),
+    p && (O = (0, B.jsx)(ze, { presentation: p, children: O })),
+    d ? (0, B.jsx)(Fe, { breakpoints: d, children: O }) : O
   );
 }
 var ot = (0, z.createContext)({ defaultTextSize: `3`, controlRadius: `sm` });
@@ -524,21 +522,21 @@ var ct = z.memo(function (e) {
       variants: d,
       popoverPresentation: f,
       children: p,
-      zoo: m,
-      ...h
+      zoo: ee,
+      ...m
     } = e,
-    g = z.useRef(null);
+    h = z.useRef(null);
   return (
-    lt(g, t, n, o),
+    lt(h, t, n, o),
     (0, B.jsx)(tt, {
       children: (0, B.jsx)(Fe, {
         breakpoints: u,
         children: (0, B.jsx)(ut, {
           children: (0, B.jsx)(`div`, {
-            ref: g,
+            ref: h,
             className: (0, R.default)(Qe, `noOpinionatedGlobalStyles`),
             children: (0, B.jsxs)(at, {
-              ...h,
+              ...m,
               accentColor: t,
               dullColor: n,
               successColor: r,
@@ -601,7 +599,7 @@ var dt = `zFLaTiNrHiA-`,
         (0, B.jsx)(wt, {}),
         (0, B.jsx)(`div`, {
           className: `agenda_title`,
-          children: A(`#SteamworksEvents_BuildingCommunity_Speakers`),
+          children: j(`#SteamworksEvents_BuildingCommunity_Speakers`),
         }),
         (0, B.jsx)(Tt, {}),
       ],
@@ -614,7 +612,7 @@ var dt = `zFLaTiNrHiA-`,
           className: pt,
           children: (0, B.jsx)(`img`, {
             className: mt,
-            src: u.COMMUNITY_CDN_ASSET_URL + e.screenshot,
+            src: f.COMMUNITY_CDN_ASSET_URL + e.screenshot,
           }),
         }),
         (0, B.jsxs)(`div`, {
@@ -639,22 +637,22 @@ var dt = `zFLaTiNrHiA-`,
   wt = (e) =>
     (0, B.jsx)(`div`, {
       className: void 0,
-      children: (0, B.jsxs)(je, {
+      children: (0, B.jsxs)(Me, {
         hideArrows: !1,
         visibleElements: 1,
         useTestScrollbar: !1,
         bLazyRenderChildren: !1,
         disableEdgeWrap: !1,
-        className: f(ft),
+        className: l(ft),
         children: [
           (0, B.jsx)(
             U,
             {
-              strDesc: A(`#SteamworksEvents_BuildingCommunity_Session1_Desc`),
+              strDesc: j(`#SteamworksEvents_BuildingCommunity_Session1_Desc`),
               screenshot: `steamworksevents/screenshot_gautam.png`,
-              strTime: A(`#SteamworksEvents_BuildingCommunity_Session1_Time`),
-              strTitle: A(`#SteamworksEvents_BuildingCommunity_Session1_Title`),
-              strSpeakers: A(
+              strTime: j(`#SteamworksEvents_BuildingCommunity_Session1_Time`),
+              strTitle: j(`#SteamworksEvents_BuildingCommunity_Session1_Title`),
+              strSpeakers: j(
                 `#SteamworksEvents_BuildingCommunity_Session1_Speakers`,
               ),
             },
@@ -663,11 +661,11 @@ var dt = `zFLaTiNrHiA-`,
           (0, B.jsx)(
             U,
             {
-              strDesc: A(`#SteamworksEvents_BuildingCommunity_Session2_Desc`),
+              strDesc: j(`#SteamworksEvents_BuildingCommunity_Session2_Desc`),
               screenshot: `steamworksevents/screenshot_alden_and_adil.png`,
-              strTime: A(`#SteamworksEvents_BuildingCommunity_Session2_Time`),
-              strTitle: A(`#SteamworksEvents_BuildingCommunity_Session2_Title`),
-              strSpeakers: A(
+              strTime: j(`#SteamworksEvents_BuildingCommunity_Session2_Time`),
+              strTitle: j(`#SteamworksEvents_BuildingCommunity_Session2_Title`),
+              strSpeakers: j(
                 `#SteamworksEvents_BuildingCommunity_Session2_Speakers`,
               ),
             },
@@ -676,11 +674,11 @@ var dt = `zFLaTiNrHiA-`,
           (0, B.jsx)(
             U,
             {
-              strDesc: A(`#SteamworksEvents_BuildingCommunity_Session3_Desc`),
+              strDesc: j(`#SteamworksEvents_BuildingCommunity_Session3_Desc`),
               screenshot: `steamworksevents/screenshot_jenny.png`,
-              strTime: A(`#SteamworksEvents_BuildingCommunity_Session3_Time`),
-              strTitle: A(`#SteamworksEvents_BuildingCommunity_Session3_Title`),
-              strSpeakers: A(
+              strTime: j(`#SteamworksEvents_BuildingCommunity_Session3_Time`),
+              strTitle: j(`#SteamworksEvents_BuildingCommunity_Session3_Title`),
+              strSpeakers: j(
                 `#SteamworksEvents_BuildingCommunity_Session3_Speakers`,
               ),
             },
@@ -689,11 +687,11 @@ var dt = `zFLaTiNrHiA-`,
           (0, B.jsx)(
             U,
             {
-              strDesc: A(`#SteamworksEvents_BuildingCommunity_Session4_Desc`),
+              strDesc: j(`#SteamworksEvents_BuildingCommunity_Session4_Desc`),
               screenshot: `steamworksevents/screenshot_joe.png`,
-              strTime: A(`#SteamworksEvents_BuildingCommunity_Session4_Time`),
-              strTitle: A(`#SteamworksEvents_BuildingCommunity_Session4_Title`),
-              strSpeakers: A(
+              strTime: j(`#SteamworksEvents_BuildingCommunity_Session4_Time`),
+              strTitle: j(`#SteamworksEvents_BuildingCommunity_Session4_Title`),
+              strSpeakers: j(
                 `#SteamworksEvents_BuildingCommunity_Session4_Speakers`,
               ),
             },
@@ -708,7 +706,7 @@ var dt = `zFLaTiNrHiA-`,
       children: [
         (0, B.jsx)(`img`, {
           title: e.strTitle,
-          src: u.COMMUNITY_CDN_ASSET_URL + e.imgHeadshot,
+          src: f.COMMUNITY_CDN_ASSET_URL + e.imgHeadshot,
         }),
         (0, B.jsxs)(`div`, {
           className: xt,
@@ -725,32 +723,32 @@ var dt = `zFLaTiNrHiA-`,
       children: [
         (0, B.jsx)(W, {
           imgHeadshot: `steamworksevents/gautam_headshot.png`,
-          strTitle: A(`#SteamworksEvents_BuildingCommunity_GautamTitle`),
-          strBio: A(`#SteamworksEvents_BuildingCommunity_Gautam`),
+          strTitle: j(`#SteamworksEvents_BuildingCommunity_GautamTitle`),
+          strBio: j(`#SteamworksEvents_BuildingCommunity_Gautam`),
         }),
         (0, B.jsx)(W, {
           imgHeadshot: `steamworksevents/alden_headshot.png`,
-          strTitle: A(`#SteamworksEvents_BuildingCommunity_AldenTitle`),
-          strBio: A(`#SteamworksEvents_BuildingCommunity_Alden`),
+          strTitle: j(`#SteamworksEvents_BuildingCommunity_AldenTitle`),
+          strBio: j(`#SteamworksEvents_BuildingCommunity_Alden`),
         }),
         (0, B.jsx)(W, {
           imgHeadshot: `steamworksevents/adil_headshot.png`,
-          strTitle: A(`#SteamworksEvents_BuildingCommunity_AdilTitle`),
-          strBio: A(`#SteamworksEvents_BuildingCommunity_Adil`),
+          strTitle: j(`#SteamworksEvents_BuildingCommunity_AdilTitle`),
+          strBio: j(`#SteamworksEvents_BuildingCommunity_Adil`),
         }),
         (0, B.jsx)(W, {
           imgHeadshot: `steamworksevents/jenny_headshot.png`,
-          strTitle: A(`#SteamworksEvents_BuildingCommunity_JennyTitle`),
-          strBio: A(`#SteamworksEvents_BuildingCommunity_Jenny`),
+          strTitle: j(`#SteamworksEvents_BuildingCommunity_JennyTitle`),
+          strBio: j(`#SteamworksEvents_BuildingCommunity_Jenny`),
         }),
         (0, B.jsx)(W, {
           imgHeadshot: `steamworksevents/joe_headshot.png`,
-          strTitle: A(`#SteamworksEvents_BuildingCommunity_JoeTitle`),
-          strBio: A(`#SteamworksEvents_BuildingCommunity_Joe`),
+          strTitle: j(`#SteamworksEvents_BuildingCommunity_JoeTitle`),
+          strBio: j(`#SteamworksEvents_BuildingCommunity_Joe`),
         }),
       ],
     }),
-  Et = l({
+  Et = s({
     Arrow: () => Kt,
     BasicContextMenuContainer: () => J,
     BasicContextMenuHeader: () => K,
@@ -831,9 +829,9 @@ function Jt(e) {
   let { managerOverride: t } = e,
     n = _e(),
     r = t ?? n,
-    i = y();
+    i = v();
   return (
-    h(r.OnMenusChanged, i),
+    te(r.OnMenusChanged, i),
     (0, B.jsx)(Be, {
       active: !!r.ActiveMenu,
       children: (0, B.jsx)(Yt, { ActiveMenu: r.ActiveMenu }),
@@ -848,7 +846,7 @@ function Yt(e) {
   z.useEffect(() => () => t?.Hide(), [t]);
   let r = [],
     i = null;
-  xe(() => {
+  Se(() => {
     for (let e = t; e && e.visible; e = e.submenu)
       (r.push((0, B.jsx)(Xt, { instance: e }, e.key)), (i = e.label));
   });
@@ -862,7 +860,7 @@ function Yt(e) {
     padding: `none`,
     children: (0, B.jsxs)(`div`, {
       onClick: a,
-      className: f(`BasicUIContextMenu`, G),
+      className: l(`BasicUIContextMenu`, G),
       children: [
         i &&
           (0, B.jsx)(B.Fragment, {
@@ -871,7 +869,7 @@ function Yt(e) {
               children: i,
             }),
           }),
-        (0, B.jsx)(O, {
+        (0, B.jsx)(k, {
           className: J,
           onCancelButton: n,
           onClick: a,
@@ -883,9 +881,9 @@ function Yt(e) {
 }
 function Xt(e) {
   let { instance: t } = e,
-    n = o(),
+    n = m(),
     r = z.useCallback(() => {
-      n && te.PlayNavSound(b.FailedNav);
+      n && h.PlayNavSound(S.FailedNav);
     }, [n]),
     i = z.useMemo(
       () => ({
@@ -896,7 +894,7 @@ function Xt(e) {
       }),
       [t, r],
     );
-  return (0, B.jsx)(S, {
+  return (0, B.jsx)(w, {
     children: (0, B.jsx)(ie.Provider, { value: i, children: t.ReactElement }),
   });
 }
@@ -913,9 +911,9 @@ function Qt() {
         modalKey: a,
       } = e,
       o = z.useRef(void 0);
-    v(o, r, !0);
-    let s = g(o, t);
-    return (0, B.jsx)(C, {
+    C(o, r, !0);
+    let s = y(o, t);
+    return (0, B.jsx)(g, {
       className: n,
       navTreeRef: s,
       modal: !0,
@@ -933,12 +931,12 @@ function $t(e) {
       bGamepadUIScrollWithin: i,
       children: a,
     } = e,
-    o = f(E, r == `standard` && `S9g96mcfmi4-`, i && `_3voolpCtr6w-`, t);
-  return (0, B.jsx)(O, {
+    o = l(O, r == `standard` && `S9g96mcfmi4-`, i && `_3voolpCtr6w-`, t);
+  return (0, B.jsx)(k, {
     className: o,
     onCancelButton: n,
     focusableIfEmpty: !0,
-    children: (0, B.jsx)(ae, { children: (0, B.jsx)(S, { children: a }) }),
+    children: (0, B.jsx)(ae, { children: (0, B.jsx)(w, { children: a }) }),
   });
 }
 function en(e) {
@@ -951,7 +949,7 @@ function tn(e) {
   return (0, B.jsx)(he.Provider, {
     value: n,
     children: (0, B.jsx)(en, {
-      children: (0, B.jsx)(M, {
+      children: (0, B.jsx)(ve, {
         ...e,
         bUseDialogElement: !1,
         DialogWrapper: t,
@@ -961,33 +959,33 @@ function tn(e) {
   });
 }
 function nn(e) {
-  let t = o(),
+  let t = m(),
     n = { bRenderOverlayAtRoot: !0, bUsePopups: !1, ...e };
-  return t ? (0, B.jsx)(tn, { ...n }) : (0, B.jsx)(M, { ...n });
+  return t ? (0, B.jsx)(tn, { ...n }) : (0, B.jsx)(ve, { ...n });
 }
-var rn = n(Ve()),
+var rn = c(Ve()),
   Y = `NRLdpp5SW8Q-`,
   an = `XWkt0fWtpXM-`,
   on = `_05insej4ZsY-`,
   sn = `BfhwqcpG0-8-`,
   cn = `YPvCjSHSM-k-`;
 function ln() {
-  let [e] = (0, z.useState)(
-    () => i(`rgPackageInfo`, `application_config`) ?? null,
+  let [t] = (0, z.useState)(
+    () => e(`rgPackageInfo`, `application_config`) ?? null,
   );
-  return e;
+  return t;
 }
 async function un(e, t) {
   let n = new FormData();
-  (n.append(`sessionid`, r()), n.append(`keys`, JSON.stringify(t)));
-  let i = `${u.PARTNER_BASE_URL}apps/requestkeys/${e}`,
-    a = await rn.default.post(i, n);
-  return a?.data?.message
-    ? a.data
-    : { success: !1, message: A(`#Error_Generic`) };
+  (n.append(`sessionid`, a()), n.append(`keys`, JSON.stringify(t)));
+  let r = `${f.PARTNER_BASE_URL}apps/requestkeys/${e}`,
+    i = await rn.default.post(r, n);
+  return i?.data?.message
+    ? i.data
+    : { success: !1, message: j(`#Error_Generic`) };
 }
 function dn(e, t, n, r, i) {
-  return we({
+  return Te({
     mutationFn: () =>
       un(e, [
         {
@@ -1000,27 +998,27 @@ function dn(e, t, n, r, i) {
         },
       ]),
     onSuccess: (e) => i(e.success, e.message),
-    onError: () => i(!1, A(`#Error_Generic`)),
+    onError: () => i(!1, j(`#Error_Generic`)),
   });
 }
-function fn(e) {
-  let t = (0, z.useMemo)(() => Number.parseInt(e.appId), [e.appId]),
-    n = ln(),
-    [r, a] = (0, z.useState)(1),
+function fn(t) {
+  let n = (0, z.useMemo)(() => Number.parseInt(t.appId), [t.appId]),
+    r = ln(),
+    [i, a] = (0, z.useState)(1),
     [o, s] = (0, z.useState)(``);
-  if (!n) {
-    let e = i(`strError`, `application_config`);
+  if (!r) {
+    let t = e(`strError`, `application_config`);
     return (0, B.jsxs)(`div`, {
       className: Y,
       children: [
         (0, B.jsx)(`div`, {
           className: `title2`,
-          children: A(`#KeyWizard_Title`),
+          children: j(`#KeyWizard_Title`),
         }),
         (0, B.jsx)(`br`, { style: { clear: `left` } }),
         (0, B.jsx)(`div`, {
           className: `instructions`,
-          children: (0, B.jsx)(`p`, { children: e || A(`#Error_Generic`) }),
+          children: (0, B.jsx)(`p`, { children: t || j(`#Error_Generic`) }),
         }),
       ],
     });
@@ -1030,40 +1028,40 @@ function fn(e) {
     children: [
       (0, B.jsx)(`div`, {
         className: `title2`,
-        children: A(`#KeyWizard_Title`),
+        children: j(`#KeyWizard_Title`),
       }),
       (0, B.jsx)(`div`, {
         className: `titleHelper`,
         children: (0, B.jsx)(`a`, {
-          href: `${u.PARTNER_BASE_URL}doc/features/playtest#4`,
+          href: `${f.PARTNER_BASE_URL}doc/features/playtest#4`,
           target: `_blank`,
-          children: A(`#ViewDocumentation`),
+          children: j(`#ViewDocumentation`),
         }),
       }),
       (0, B.jsx)(`br`, { style: { clear: `left` } }),
       (0, B.jsxs)(`div`, {
         className: `instructions`,
         children: [
-          (0, B.jsx)(`p`, { children: A(`#KeyWizard_Playtest_Desc`) }),
+          (0, B.jsx)(`p`, { children: j(`#KeyWizard_Playtest_Desc`) }),
           (0, B.jsx)(`p`, {
             className: cn,
-            children: A(`#KeyWizard_Playtest_FreeNotice`),
+            children: j(`#KeyWizard_Playtest_FreeNotice`),
           }),
-          (0, B.jsx)(`p`, { children: A(`#KeyWizard_Request_notes`) }),
+          (0, B.jsx)(`p`, { children: j(`#KeyWizard_Request_notes`) }),
           (0, B.jsx)(`div`, {
             className: on,
-            children: (0, B.jsx)(w, {
+            children: (0, B.jsx)(E, {
               type: `number`,
-              label: A(`#KeyWizard_NumKeys`, n.name),
+              label: j(`#KeyWizard_NumKeys`, r.name),
               min: 1,
               max: 1e8,
-              value: r,
+              value: i,
               onChange: (e) => a(Number.parseInt(e.currentTarget.value)),
             }),
           }),
-          (0, B.jsx)(fe, { children: A(`#KeyWizard_KeyUsage`) }),
+          (0, B.jsx)(fe, { children: j(`#KeyWizard_KeyUsage`) }),
           (0, B.jsx)(`textarea`, {
-            className: f(`DialogTextInputBase`, sn),
+            className: l(`DialogTextInputBase`, sn),
             value: o || ``,
             onChange: (e) => s(e?.currentTarget?.value || ``),
           }),
@@ -1073,15 +1071,15 @@ function fn(e) {
               onClick: (e) =>
                 de(
                   (0, B.jsx)(pn, {
-                    unAppID: t,
-                    oPackage: n,
-                    nKeys: r,
+                    unAppID: n,
+                    oPackage: r,
+                    nKeys: i,
                     strNotes: o,
                   }),
                   x(e),
                 ),
-              disabled: r <= 0,
-              children: A(`#Button_Submit`),
+              disabled: i <= 0,
+              children: j(`#Button_Submit`),
             }),
           }),
         ],
@@ -1103,14 +1101,14 @@ function pn(e) {
     }, []),
     (0, B.jsx)(We, {
       state: o,
-      strDialogTitle: A(`#KeyWizard_Dialog_Title`),
+      strDialogTitle: j(`#KeyWizard_Dialog_Title`),
       closeModal: a,
     })
   );
 }
 function mn() {
   let [e] = (0, z.useState)(() =>
-    m(`year_in_review_proress`, `application_config`),
+    r(`year_in_review_proress`, `application_config`),
   );
   return e;
 }
@@ -1119,7 +1117,7 @@ function hn(e) {
     [n] = He(`year`, new Date().getFullYear());
   return (
     new Date().getMonth() + 1,
-    (0, B.jsx)(S, {
+    (0, B.jsx)(w, {
       children: (0, B.jsxs)(`div`, {
         className: Ye,
         children: [
@@ -1150,7 +1148,7 @@ function hn(e) {
 function gn(e) {
   let { oMonth: t, nActiveQueue: n } = e;
   return (0, B.jsxs)(`div`, {
-    className: f(Xe, void 0),
+    className: l(Xe, void 0),
     children: [
       (0, B.jsxs)(`h3`, {
         children: [
@@ -1283,360 +1281,356 @@ function gn(e) {
 }
 function X(e) {
   let { rtTime: t } = e;
-  return (0, B.jsxs)(`span`, { children: [T(t), ` as `, ne(t)] });
+  return (0, B.jsxs)(`span`, { children: [D(t), ` as `, T(t)] });
 }
 var _n = z.lazy(() =>
-    k(
+    A(
       () => import(`./chunk~a8a12c686e.js`),
       __vite__mapDeps([
         0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19,
-        20, 21, 22, 23, 24, 25, 26, 27, 28,
+        20, 21, 22, 23, 24, 25, 26,
       ]),
       import.meta.url,
     ),
   ),
   vn = z.lazy(() =>
-    k(
+    A(
       () => import(`./chunk~cad0693c0c.js`),
-      __vite__mapDeps([29, 1, 4, 5, 30, 31, 32, 24, 33]),
+      __vite__mapDeps([27, 1, 4, 28, 29, 30, 22, 31]),
       import.meta.url,
     ),
   );
 z.lazy(() =>
-  k(
+  A(
     () => import(`./chunk~91e3af12c1.js`),
     __vite__mapDeps([
-      34, 35, 1, 3, 2, 4, 5, 6, 7, 36, 37, 38, 39, 40, 28, 24, 41, 42, 43, 44,
-      25, 26, 45, 46,
+      32, 33, 1, 3, 2, 4, 5, 34, 35, 36, 37, 38, 26, 22, 39, 40, 41, 42, 23, 24,
+      43, 44,
     ]),
     import.meta.url,
   ),
 );
 var Z = z.lazy(() =>
-    k(
+    A(
       () => import(`./chunk~a2cb8ea8dc.js`),
       __vite__mapDeps([
-        47, 1, 35, 3, 2, 4, 5, 6, 7, 36, 37, 38, 39, 40, 28, 24, 41, 42, 43, 44,
-        25, 26, 45, 46,
+        45, 1, 33, 3, 2, 4, 5, 34, 35, 36, 37, 38, 26, 22, 39, 40, 41, 42, 23,
+        24, 43, 44,
       ]),
       import.meta.url,
     ),
   ),
   yn = z.lazy(() =>
-    k(
+    A(
       () => import(`./chunk~9661a67253.js`),
       __vite__mapDeps([
-        48, 1, 3, 2, 4, 5, 6, 7, 49, 39, 38, 50, 51, 52, 30, 53, 12, 13, 14, 15,
-        16, 17, 18, 19, 20, 54, 55, 56, 24, 41, 45, 57, 28, 42, 25, 26, 58, 59,
-        60, 61, 62, 63, 37, 40, 64, 65, 66, 67, 68, 69, 70, 36, 71, 11, 21, 22,
-        23, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 8, 9, 82, 83, 84, 85, 86,
-        87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97,
+        46, 1, 3, 2, 4, 5, 47, 37, 36, 48, 49, 50, 28, 51, 10, 11, 12, 13, 14,
+        15, 16, 17, 18, 52, 53, 54, 22, 39, 43, 55, 26, 40, 23, 24, 56, 57, 58,
+        59, 60, 61, 35, 38, 62, 63, 64, 65, 66, 67, 68, 34, 69, 9, 19, 20, 21,
+        70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 6, 7, 80, 81, 82, 83, 84, 85,
+        86, 87, 88, 89, 90, 91, 92, 93, 94, 95,
       ]),
       import.meta.url,
     ),
   ),
   bn = z.lazy(() =>
-    k(
+    A(
       () => import(`./chunk~6151aaad06.js`),
       __vite__mapDeps([
-        98, 1, 3, 63, 38, 39, 2, 4, 5, 6, 7, 36, 37, 40, 99, 100, 69, 22, 50,
-        51, 71, 101, 8, 9, 83, 102, 24, 64, 61, 103, 104, 32, 28, 35, 41, 42,
-        43, 44, 25, 26, 45, 46, 59, 52, 105, 60, 106, 107, 65, 108, 109, 110,
-        111, 112, 113, 114, 115, 116, 68, 117, 118, 119, 120, 82, 121, 122, 123,
-        124, 125, 126, 127, 31, 128, 129, 15, 16, 13, 14, 17, 21, 54, 55, 130,
-        131, 132, 133, 134, 135, 66, 62, 67, 136, 137, 138, 139, 140, 141, 142,
-        58, 91, 73, 74, 72, 143, 144, 80, 145, 146, 77, 147, 148, 149, 150, 151,
-        152, 153, 154, 155, 156, 157,
+        96, 1, 3, 61, 36, 37, 2, 4, 5, 34, 35, 38, 97, 98, 67, 20, 48, 49, 69,
+        99, 6, 7, 81, 100, 22, 62, 59, 101, 102, 30, 26, 33, 39, 40, 41, 42, 23,
+        24, 43, 44, 57, 50, 103, 58, 104, 105, 63, 106, 107, 108, 109, 110, 111,
+        112, 113, 114, 66, 115, 116, 117, 118, 80, 119, 120, 121, 122, 123, 124,
+        125, 29, 126, 127, 13, 14, 11, 12, 15, 19, 52, 53, 128, 129, 130, 131,
+        132, 133, 64, 60, 65, 134, 135, 136, 137, 138, 139, 140, 56, 89, 71, 72,
+        70, 141, 142, 78, 143, 144, 75, 145, 146, 147, 148, 149, 150, 151, 152,
+        153, 154, 155,
       ]),
       import.meta.url,
     ),
   ),
   xn = z.lazy(() =>
-    k(
+    A(
       () => import(`./chunk~af3bd1e68d.js`),
       __vite__mapDeps([
-        158, 159, 1, 3, 63, 38, 39, 100, 69, 2, 4, 5, 6, 7, 36, 37, 40, 99, 22,
-        50, 51, 71, 101, 8, 9, 83, 102, 24, 64, 61, 103, 104, 32, 28, 35, 41,
-        42, 43, 44, 25, 26, 45, 46, 59, 52, 105, 60, 106, 107, 65, 108, 109,
-        110, 160, 112, 58, 73, 74, 120, 82, 154, 161, 124, 125, 126, 127, 30,
-        162, 111, 113, 114, 115, 68, 163, 10, 11, 12, 13, 14, 15, 16, 17, 18,
-        19, 20, 21, 23, 27, 116, 31, 128, 164, 54, 55, 165, 166, 167, 56, 168,
-        169, 170, 87, 171, 172, 173, 129, 130, 53, 49, 57, 174, 175, 176, 156,
-        138, 139, 140, 141, 84, 85, 177, 178, 179, 117, 118, 119, 121, 122, 123,
-        131, 132, 133, 134, 135, 66, 62, 67, 136, 137, 142, 91, 72, 143, 144,
-        80, 145, 146, 77, 78, 79, 180, 181, 182, 183, 81, 90, 184, 185, 186,
-        187, 86, 88, 155, 188, 189, 190, 191, 192, 193, 194, 89, 92, 195, 196,
-        197, 198, 199, 93, 94, 200, 201, 202, 203, 204, 205,
+        156, 157, 1, 3, 61, 36, 37, 98, 67, 2, 4, 5, 34, 35, 38, 97, 20, 48, 49,
+        69, 99, 6, 7, 81, 100, 22, 62, 59, 101, 102, 30, 26, 33, 39, 40, 41, 42,
+        23, 24, 43, 44, 57, 50, 103, 58, 104, 105, 63, 106, 107, 108, 158, 110,
+        56, 71, 72, 118, 80, 152, 159, 122, 123, 124, 125, 28, 160, 109, 111,
+        112, 113, 66, 161, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 21, 25,
+        114, 29, 126, 162, 52, 53, 163, 164, 165, 54, 166, 167, 168, 85, 169,
+        170, 171, 127, 128, 51, 47, 55, 172, 173, 174, 154, 136, 137, 138, 139,
+        82, 83, 175, 176, 177, 115, 116, 117, 119, 120, 121, 129, 130, 131, 132,
+        133, 64, 60, 65, 134, 135, 140, 89, 70, 141, 142, 78, 143, 144, 75, 76,
+        77, 178, 179, 180, 181, 79, 88, 182, 183, 184, 185, 84, 86, 153, 186,
+        187, 188, 189, 190, 191, 192, 87, 90, 193, 194, 195, 196, 197, 91, 92,
+        198, 199, 200, 201, 202, 203,
       ]),
       import.meta.url,
     ),
   ),
   Sn = z.lazy(() =>
-    k(
+    A(
       () => import(`./chunk~ac46798222.js`),
       __vite__mapDeps([
-        206, 1, 159, 3, 63, 38, 39, 100, 69, 2, 4, 5, 6, 7, 36, 37, 40, 99, 22,
-        50, 51, 71, 101, 8, 9, 83, 102, 24, 64, 61, 103, 104, 32, 28, 35, 41,
-        42, 43, 44, 25, 26, 45, 46, 59, 52, 105, 60, 106, 107, 65, 108, 109,
-        110, 160, 112, 58, 73, 74, 120, 82, 154, 161, 124, 125, 126, 127, 30,
-        162, 111, 113, 114, 115, 68, 163, 10, 11, 12, 13, 14, 15, 16, 17, 18,
-        19, 20, 21, 23, 27, 116, 31, 128, 164, 54, 55, 165, 166, 167, 56, 168,
-        169, 170, 87, 171, 172, 173, 129, 130, 53, 49, 57, 174, 175, 176, 156,
-        138, 139, 140, 141, 84, 85, 177, 178, 179, 117, 118, 119, 121, 122, 123,
-        131, 132, 133, 134, 135, 66, 62, 67, 136, 137, 142, 91, 72, 143, 144,
-        80, 145, 146, 77, 78, 79, 180, 181, 182, 183, 81, 90, 184, 185, 186,
-        187, 86, 88, 155, 188, 189, 190, 191, 192, 193, 194, 89, 92, 195, 196,
-        197, 198, 199, 93, 94, 200, 201, 202, 203, 204, 205,
+        204, 1, 157, 3, 61, 36, 37, 98, 67, 2, 4, 5, 34, 35, 38, 97, 20, 48, 49,
+        69, 99, 6, 7, 81, 100, 22, 62, 59, 101, 102, 30, 26, 33, 39, 40, 41, 42,
+        23, 24, 43, 44, 57, 50, 103, 58, 104, 105, 63, 106, 107, 108, 158, 110,
+        56, 71, 72, 118, 80, 152, 159, 122, 123, 124, 125, 28, 160, 109, 111,
+        112, 113, 66, 161, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 21, 25,
+        114, 29, 126, 162, 52, 53, 163, 164, 165, 54, 166, 167, 168, 85, 169,
+        170, 171, 127, 128, 51, 47, 55, 172, 173, 174, 154, 136, 137, 138, 139,
+        82, 83, 175, 176, 177, 115, 116, 117, 119, 120, 121, 129, 130, 131, 132,
+        133, 64, 60, 65, 134, 135, 140, 89, 70, 141, 142, 78, 143, 144, 75, 76,
+        77, 178, 179, 180, 181, 79, 88, 182, 183, 184, 185, 84, 86, 153, 186,
+        187, 188, 189, 190, 191, 192, 87, 90, 193, 194, 195, 196, 197, 91, 92,
+        198, 199, 200, 201, 202, 203,
       ]),
       import.meta.url,
     ),
   ),
   Cn = z.lazy(() =>
-    k(
+    A(
       () => import(`./chunk~f5466f3e0e.js`),
       __vite__mapDeps([
-        207, 159, 1, 3, 63, 38, 39, 100, 69, 2, 4, 5, 6, 7, 36, 37, 40, 99, 22,
-        50, 51, 71, 101, 8, 9, 83, 102, 24, 64, 61, 103, 104, 32, 28, 35, 41,
-        42, 43, 44, 25, 26, 45, 46, 59, 52, 105, 60, 106, 107, 65, 108, 109,
-        110, 160, 112, 58, 73, 74, 120, 82, 154, 161, 124, 125, 126, 127, 30,
-        162, 111, 113, 114, 115, 68, 163, 10, 11, 12, 13, 14, 15, 16, 17, 18,
-        19, 20, 21, 23, 27, 116, 31, 128, 164, 54, 55, 165, 166, 167, 56, 168,
-        169, 170, 87, 171, 172, 173, 129, 130, 53, 49, 57, 174, 175, 176, 156,
-        138, 139, 140, 141, 84, 85, 177, 178, 179, 117, 118, 119, 121, 122, 123,
-        131, 132, 133, 134, 135, 66, 62, 67, 136, 137, 142, 91, 72, 143, 144,
-        80, 145, 146, 77, 78, 79, 180, 181, 182, 183, 81, 90, 184, 185, 186,
-        187, 86, 88, 155, 188, 189, 190, 191, 192, 193, 194, 89, 92, 195, 196,
-        197, 198, 199, 93, 94, 200, 201, 202, 203, 204, 205,
+        205, 157, 1, 3, 61, 36, 37, 98, 67, 2, 4, 5, 34, 35, 38, 97, 20, 48, 49,
+        69, 99, 6, 7, 81, 100, 22, 62, 59, 101, 102, 30, 26, 33, 39, 40, 41, 42,
+        23, 24, 43, 44, 57, 50, 103, 58, 104, 105, 63, 106, 107, 108, 158, 110,
+        56, 71, 72, 118, 80, 152, 159, 122, 123, 124, 125, 28, 160, 109, 111,
+        112, 113, 66, 161, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 21, 25,
+        114, 29, 126, 162, 52, 53, 163, 164, 165, 54, 166, 167, 168, 85, 169,
+        170, 171, 127, 128, 51, 47, 55, 172, 173, 174, 154, 136, 137, 138, 139,
+        82, 83, 175, 176, 177, 115, 116, 117, 119, 120, 121, 129, 130, 131, 132,
+        133, 64, 60, 65, 134, 135, 140, 89, 70, 141, 142, 78, 143, 144, 75, 76,
+        77, 178, 179, 180, 181, 79, 88, 182, 183, 184, 185, 84, 86, 153, 186,
+        187, 188, 189, 190, 191, 192, 87, 90, 193, 194, 195, 196, 197, 91, 92,
+        198, 199, 200, 201, 202, 203,
       ]),
       import.meta.url,
     ),
   ),
   Q = z.lazy(() =>
-    k(
+    A(
       () => import(`./chunk~6bd490454e.js`),
       __vite__mapDeps([
-        208, 1, 3, 100, 69, 2, 4, 5, 6, 7, 36, 37, 38, 39, 40, 50, 51, 101, 103,
-        162, 31, 32, 174, 175, 16, 13, 14, 17, 56, 176, 28, 41, 24, 25, 26, 106,
-        107, 156, 138, 139, 140, 141, 84, 85, 177, 43, 44, 178, 8, 9, 83, 179,
-        120, 82, 61, 209, 210, 71, 90, 91, 58, 59, 60, 184, 185, 186, 187, 211,
-        81, 212,
+        206, 1, 3, 98, 67, 2, 4, 5, 34, 35, 36, 37, 38, 48, 49, 99, 101, 160,
+        29, 30, 172, 173, 14, 11, 12, 15, 54, 174, 26, 39, 22, 23, 24, 104, 105,
+        154, 136, 137, 138, 139, 82, 83, 175, 41, 42, 176, 6, 7, 81, 177, 118,
+        80, 59, 207, 208, 69, 88, 89, 56, 57, 58, 182, 183, 184, 185, 209, 79,
+        210,
       ]),
       import.meta.url,
     ),
   ),
   $ = z.lazy(() =>
-    k(
+    A(
       () => import(`./chunk~5e6874a411.js`),
       __vite__mapDeps([
-        213, 1, 3, 63, 38, 39, 2, 4, 5, 6, 7, 36, 37, 40, 99, 100, 69, 22, 50,
-        51, 71, 101, 8, 9, 83, 102, 24, 64, 61, 103, 104, 32, 28, 35, 41, 42,
-        43, 44, 25, 26, 45, 46, 59, 52, 105, 60, 106, 107, 65, 108, 109, 110,
-        160, 112, 58, 73, 74, 120, 82, 154, 161, 49, 125, 126, 12, 13, 14, 15,
-        16, 17, 18, 19, 20, 11, 21, 23, 54, 55, 165, 128, 166, 167, 56, 168,
-        172, 173, 169, 170, 214, 215, 53, 57, 156, 147, 72, 70, 62, 66, 67, 68,
-        75, 76, 77, 153, 209, 79, 182, 183, 210, 174, 175, 176, 138, 139, 140,
-        141, 84, 85, 177, 90, 91, 184, 185, 186, 187, 211, 81, 155, 190, 191,
-        136, 137, 194, 195, 196, 197, 198, 199, 216, 118, 119, 203, 204, 217,
-        218,
+        211, 1, 3, 61, 36, 37, 2, 4, 5, 34, 35, 38, 97, 98, 67, 20, 48, 49, 69,
+        99, 6, 7, 81, 100, 22, 62, 59, 101, 102, 30, 26, 33, 39, 40, 41, 42, 23,
+        24, 43, 44, 57, 50, 103, 58, 104, 105, 63, 106, 107, 108, 158, 110, 56,
+        71, 72, 118, 80, 152, 159, 47, 123, 124, 10, 11, 12, 13, 14, 15, 16, 17,
+        18, 9, 19, 21, 52, 53, 163, 126, 164, 165, 54, 166, 170, 171, 167, 168,
+        212, 213, 51, 55, 154, 145, 70, 151, 68, 60, 64, 65, 66, 73, 74, 75,
+        207, 77, 180, 181, 208, 172, 173, 174, 136, 137, 138, 139, 82, 83, 175,
+        88, 89, 182, 183, 184, 185, 209, 79, 153, 188, 189, 134, 135, 192, 193,
+        194, 195, 196, 197, 214, 116, 117, 201, 202, 215, 216,
       ]),
       import.meta.url,
     ),
   ),
   wn = z.lazy(() =>
-    k(
+    A(
       () => import(`./chunk~2dcd698413.js`),
       __vite__mapDeps([
-        219, 1, 3, 63, 38, 39, 2, 4, 5, 6, 7, 49, 50, 51, 52, 12, 13, 14, 15,
-        16, 17, 18, 19, 20, 11, 21, 22, 23, 54, 55, 172, 173, 129, 130, 53, 56,
-        24, 41, 45, 57, 28, 25, 26, 70, 36, 37, 40, 71, 72, 73, 74, 62, 64, 65,
-        66, 67, 68, 69, 75, 76, 77, 209, 79, 86, 87, 88, 89, 59, 58, 60, 61, 82,
-        8, 9, 83, 90, 91, 92, 95, 96, 200, 201, 220,
+        217, 1, 3, 61, 36, 37, 2, 4, 5, 47, 48, 49, 50, 10, 11, 12, 13, 14, 15,
+        16, 17, 18, 9, 19, 20, 21, 52, 53, 170, 171, 127, 128, 51, 54, 22, 39,
+        43, 55, 26, 23, 24, 68, 34, 35, 38, 69, 70, 71, 72, 60, 62, 63, 64, 65,
+        66, 67, 73, 74, 75, 207, 77, 84, 85, 86, 87, 57, 56, 58, 59, 80, 6, 7,
+        81, 88, 89, 90, 93, 94, 198, 199, 218,
       ]),
       import.meta.url,
     ),
   ),
   Tn = z.lazy(() =>
-    k(
+    A(
       () => import(`./chunk~a3c2cda769.js`),
-      __vite__mapDeps([221, 1, 3, 2, 4, 5, 6, 7, 32, 24, 41, 25, 26, 222]),
+      __vite__mapDeps([219, 1, 3, 2, 4, 5, 30, 22, 39, 23, 24, 220]),
       import.meta.url,
     ),
   ),
   En = z.lazy(() =>
-    k(
+    A(
       () => import(`./chunk~92973ecf63.js`),
       __vite__mapDeps([
-        223, 1, 3, 159, 63, 38, 39, 100, 69, 2, 4, 5, 6, 7, 36, 37, 40, 99, 22,
-        50, 51, 71, 101, 8, 9, 83, 102, 24, 64, 61, 103, 104, 32, 28, 35, 41,
-        42, 43, 44, 25, 26, 45, 46, 59, 52, 105, 60, 106, 107, 65, 108, 109,
-        110, 160, 112, 58, 73, 74, 120, 82, 154, 161, 124, 125, 126, 127, 30,
-        162, 111, 113, 114, 115, 68, 163, 10, 11, 12, 13, 14, 15, 16, 17, 18,
-        19, 20, 21, 23, 27, 116, 31, 128, 164, 54, 55, 165, 166, 167, 56, 168,
-        169, 170, 87, 171, 172, 173, 129, 130, 53, 49, 57, 174, 175, 176, 156,
-        138, 139, 140, 141, 84, 85, 177, 178, 179, 117, 118, 119, 121, 122, 123,
-        131, 132, 133, 134, 135, 66, 62, 67, 136, 137, 142, 91, 72, 143, 144,
-        80, 145, 146, 77, 78, 79, 180, 181, 182, 183, 81, 90, 184, 185, 186,
-        187, 86, 88, 155, 188, 189, 190, 191, 192, 193, 194, 89, 92, 195, 196,
-        197, 198, 199, 93, 94, 200, 201, 202, 203, 204, 205, 224, 225, 226, 227,
-        228,
+        221, 1, 3, 157, 61, 36, 37, 98, 67, 2, 4, 5, 34, 35, 38, 97, 20, 48, 49,
+        69, 99, 6, 7, 81, 100, 22, 62, 59, 101, 102, 30, 26, 33, 39, 40, 41, 42,
+        23, 24, 43, 44, 57, 50, 103, 58, 104, 105, 63, 106, 107, 108, 158, 110,
+        56, 71, 72, 118, 80, 152, 159, 122, 123, 124, 125, 28, 160, 109, 111,
+        112, 113, 66, 161, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 21, 25,
+        114, 29, 126, 162, 52, 53, 163, 164, 165, 54, 166, 167, 168, 85, 169,
+        170, 171, 127, 128, 51, 47, 55, 172, 173, 174, 154, 136, 137, 138, 139,
+        82, 83, 175, 176, 177, 115, 116, 117, 119, 120, 121, 129, 130, 131, 132,
+        133, 64, 60, 65, 134, 135, 140, 89, 70, 141, 142, 78, 143, 144, 75, 76,
+        77, 178, 179, 180, 181, 79, 88, 182, 183, 184, 185, 84, 86, 153, 186,
+        187, 188, 189, 190, 191, 192, 87, 90, 193, 194, 195, 196, 197, 91, 92,
+        198, 199, 200, 201, 202, 203, 222, 223, 224, 225, 226,
       ]),
       import.meta.url,
     ),
   ),
   Dn = z.lazy(() =>
-    k(
+    A(
       () => import(`./chunk~7a45b43a5d.js`),
       __vite__mapDeps([
-        229, 1, 3, 2, 4, 5, 6, 7, 230, 8, 9, 68, 65, 28, 24, 59, 41, 42, 106,
-        107, 73, 74, 133, 134, 135, 112, 32, 64, 72, 25, 26, 67, 69, 182, 183,
-        231, 44, 202, 232, 37, 233, 234,
+        227, 1, 3, 2, 4, 5, 228, 6, 7, 66, 63, 26, 22, 57, 39, 40, 104, 105, 71,
+        72, 131, 132, 133, 110, 30, 62, 70, 23, 24, 65, 67, 180, 181, 229, 42,
+        200, 230, 35, 231, 232,
       ]),
       import.meta.url,
     ),
   ),
   On = z.lazy(() =>
-    k(
+    A(
       () => import(`./chunk~be64a9384d.js`),
       __vite__mapDeps([
-        235, 1, 159, 3, 63, 38, 39, 100, 69, 2, 4, 5, 6, 7, 36, 37, 40, 99, 22,
-        50, 51, 71, 101, 8, 9, 83, 102, 24, 64, 61, 103, 104, 32, 28, 35, 41,
-        42, 43, 44, 25, 26, 45, 46, 59, 52, 105, 60, 106, 107, 65, 108, 109,
-        110, 160, 112, 58, 73, 74, 120, 82, 154, 161, 124, 125, 126, 127, 30,
-        162, 111, 113, 114, 115, 68, 163, 10, 11, 12, 13, 14, 15, 16, 17, 18,
-        19, 20, 21, 23, 27, 116, 31, 128, 164, 54, 55, 165, 166, 167, 56, 168,
-        169, 170, 87, 171, 172, 173, 129, 130, 53, 49, 57, 174, 175, 176, 156,
-        138, 139, 140, 141, 84, 85, 177, 178, 179, 117, 118, 119, 121, 122, 123,
-        131, 132, 133, 134, 135, 66, 62, 67, 136, 137, 142, 91, 72, 143, 144,
-        80, 145, 146, 77, 78, 79, 180, 181, 182, 183, 81, 90, 184, 185, 186,
-        187, 86, 88, 155, 188, 189, 190, 191, 192, 193, 194, 89, 92, 195, 196,
-        197, 198, 199, 93, 94, 200, 201, 202, 203, 204, 205, 236,
+        233, 1, 157, 3, 61, 36, 37, 98, 67, 2, 4, 5, 34, 35, 38, 97, 20, 48, 49,
+        69, 99, 6, 7, 81, 100, 22, 62, 59, 101, 102, 30, 26, 33, 39, 40, 41, 42,
+        23, 24, 43, 44, 57, 50, 103, 58, 104, 105, 63, 106, 107, 108, 158, 110,
+        56, 71, 72, 118, 80, 152, 159, 122, 123, 124, 125, 28, 160, 109, 111,
+        112, 113, 66, 161, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 21, 25,
+        114, 29, 126, 162, 52, 53, 163, 164, 165, 54, 166, 167, 168, 85, 169,
+        170, 171, 127, 128, 51, 47, 55, 172, 173, 174, 154, 136, 137, 138, 139,
+        82, 83, 175, 176, 177, 115, 116, 117, 119, 120, 121, 129, 130, 131, 132,
+        133, 64, 60, 65, 134, 135, 140, 89, 70, 141, 142, 78, 143, 144, 75, 76,
+        77, 178, 179, 180, 181, 79, 88, 182, 183, 184, 185, 84, 86, 153, 186,
+        187, 188, 189, 190, 191, 192, 87, 90, 193, 194, 195, 196, 197, 91, 92,
+        198, 199, 200, 201, 202, 203, 234,
       ]),
       import.meta.url,
     ),
   ),
   kn = z.lazy(() =>
-    k(
+    A(
       () => import(`./chunk~0242e5eb11.js`),
       __vite__mapDeps([
-        237, 1, 3, 2, 4, 5, 6, 7, 101, 8, 9, 31, 32, 28, 41, 24, 105, 22, 106,
-        107, 58, 59, 60, 61, 72, 25, 26, 73, 74, 182, 183, 184, 91, 185, 186,
-        187, 190, 195, 37, 38, 39, 50, 51, 40, 64, 66, 196, 197, 198, 238,
+        235, 1, 3, 2, 4, 5, 99, 6, 7, 29, 30, 26, 39, 22, 103, 20, 104, 105, 56,
+        57, 58, 59, 70, 23, 24, 71, 72, 180, 181, 182, 89, 183, 184, 185, 188,
+        193, 35, 36, 37, 48, 49, 38, 62, 64, 194, 195, 196, 236,
       ]),
       import.meta.url,
     ),
   ),
   An = z.lazy(() =>
-    k(
+    A(
       () => import(`./chunk~4d6a0703cb.js`),
       __vite__mapDeps([
-        239, 1, 3, 2, 4, 5, 6, 7, 30, 165, 128, 12, 13, 14, 15, 16, 17, 18, 19,
-        20, 54, 55, 166, 167, 56, 168, 28, 24, 42, 25, 26, 79, 182, 183, 80,
-        188, 36, 37, 38, 39, 40, 99, 63, 100, 69, 22, 50, 51, 71, 101, 8, 9, 83,
-        102, 64, 61, 103, 104, 32, 35, 41, 43, 44, 45, 46, 59, 52, 105, 60, 106,
-        107, 65, 108, 109, 110, 112, 113, 189, 190, 191, 136, 137, 185, 84, 85,
-        240,
+        237, 1, 3, 2, 4, 5, 28, 163, 126, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        52, 53, 164, 165, 54, 166, 26, 22, 40, 23, 24, 77, 180, 181, 78, 186,
+        34, 35, 36, 37, 38, 97, 61, 98, 67, 20, 48, 49, 69, 99, 6, 7, 81, 100,
+        62, 59, 101, 102, 30, 33, 39, 41, 42, 43, 44, 57, 50, 103, 58, 104, 105,
+        63, 106, 107, 108, 110, 111, 187, 188, 189, 134, 135, 183, 82, 83, 238,
       ]),
       import.meta.url,
     ),
   ),
   jn = z.lazy(() =>
-    k(
+    A(
       () => import(`./chunk~cf0982cd3a.js`),
       __vite__mapDeps([
-        241, 1, 159, 3, 63, 38, 39, 100, 69, 2, 4, 5, 6, 7, 36, 37, 40, 99, 22,
-        50, 51, 71, 101, 8, 9, 83, 102, 24, 64, 61, 103, 104, 32, 28, 35, 41,
-        42, 43, 44, 25, 26, 45, 46, 59, 52, 105, 60, 106, 107, 65, 108, 109,
-        110, 160, 112, 58, 73, 74, 120, 82, 154, 161, 124, 125, 126, 127, 30,
-        162, 111, 113, 114, 115, 68, 163, 10, 11, 12, 13, 14, 15, 16, 17, 18,
-        19, 20, 21, 23, 27, 116, 31, 128, 164, 54, 55, 165, 166, 167, 56, 168,
-        169, 170, 87, 171, 172, 173, 129, 130, 53, 49, 57, 174, 175, 176, 156,
-        138, 139, 140, 141, 84, 85, 177, 178, 179, 117, 118, 119, 121, 122, 123,
-        131, 132, 133, 134, 135, 66, 62, 67, 136, 137, 142, 91, 72, 143, 144,
-        80, 145, 146, 77, 78, 79, 180, 181, 182, 183, 81, 90, 184, 185, 186,
-        187, 86, 88, 155, 188, 189, 190, 191, 192, 193, 194, 89, 92, 195, 196,
-        197, 198, 199, 93, 94, 200, 201, 202, 203, 204, 205,
+        239, 1, 157, 3, 61, 36, 37, 98, 67, 2, 4, 5, 34, 35, 38, 97, 20, 48, 49,
+        69, 99, 6, 7, 81, 100, 22, 62, 59, 101, 102, 30, 26, 33, 39, 40, 41, 42,
+        23, 24, 43, 44, 57, 50, 103, 58, 104, 105, 63, 106, 107, 108, 158, 110,
+        56, 71, 72, 118, 80, 152, 159, 122, 123, 124, 125, 28, 160, 109, 111,
+        112, 113, 66, 161, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 21, 25,
+        114, 29, 126, 162, 52, 53, 163, 164, 165, 54, 166, 167, 168, 85, 169,
+        170, 171, 127, 128, 51, 47, 55, 172, 173, 174, 154, 136, 137, 138, 139,
+        82, 83, 175, 176, 177, 115, 116, 117, 119, 120, 121, 129, 130, 131, 132,
+        133, 64, 60, 65, 134, 135, 140, 89, 70, 141, 142, 78, 143, 144, 75, 76,
+        77, 178, 179, 180, 181, 79, 88, 182, 183, 184, 185, 84, 86, 153, 186,
+        187, 188, 189, 190, 191, 192, 87, 90, 193, 194, 195, 196, 197, 91, 92,
+        198, 199, 200, 201, 202, 203,
       ]),
       import.meta.url,
     ),
   ),
   Mn = z.lazy(() =>
-    k(
+    A(
       () => import(`./chunk~9ea24a5c24.js`),
       __vite__mapDeps([
-        242, 1, 3, 2, 4, 5, 6, 7, 39, 38, 24, 42, 106, 107, 108, 109, 82, 36,
-        37, 40, 8, 9, 83, 41, 61, 120, 226, 199, 227, 243,
+        240, 1, 3, 2, 4, 5, 37, 36, 22, 40, 104, 105, 106, 107, 80, 34, 35, 38,
+        6, 7, 81, 39, 59, 118, 224, 197, 225, 241,
       ]),
       import.meta.url,
     ),
   ),
   Nn = z.lazy(() =>
-    k(
+    A(
       () => import(`./chunk~8bbbc35117.js`),
-      __vite__mapDeps([
-        244, 1, 3, 2, 4, 5, 6, 7, 24, 41, 182, 183, 226, 245, 246,
-      ]),
+      __vite__mapDeps([242, 1, 3, 2, 4, 5, 22, 39, 180, 181, 224, 243, 244]),
       import.meta.url,
     ),
   ),
   Pn = z.lazy(() =>
-    k(
+    A(
       () => import(`./chunk~a7bc2e23e5.js`),
       __vite__mapDeps([
-        247, 1, 3, 63, 38, 39, 2, 4, 5, 6, 7, 36, 37, 40, 99, 100, 69, 22, 50,
-        51, 71, 101, 8, 9, 83, 102, 24, 64, 61, 103, 104, 32, 28, 35, 41, 42,
-        43, 44, 25, 26, 45, 46, 59, 52, 105, 60, 106, 107, 65, 108, 109, 110,
-        30, 116, 68, 31, 58, 73, 74, 132, 82, 62, 66, 67, 78, 79, 182, 183, 80,
-        81, 145, 91, 86, 14, 87, 88, 155, 156, 192, 193, 194, 195, 196, 199,
-        248,
+        245, 1, 3, 61, 36, 37, 2, 4, 5, 34, 35, 38, 97, 98, 67, 20, 48, 49, 69,
+        99, 6, 7, 81, 100, 22, 62, 59, 101, 102, 30, 26, 33, 39, 40, 41, 42, 23,
+        24, 43, 44, 57, 50, 103, 58, 104, 105, 63, 106, 107, 108, 28, 114, 66,
+        29, 56, 71, 72, 130, 80, 60, 64, 65, 76, 77, 180, 181, 78, 79, 143, 89,
+        84, 12, 85, 86, 153, 154, 190, 191, 192, 193, 194, 197, 246,
       ]),
       import.meta.url,
     ),
   ),
   Fn = z.lazy(() =>
-    k(
+    A(
       () => import(`./chunk~7ec67c8c4e.js`),
       __vite__mapDeps([
-        249, 1, 3, 2, 4, 5, 6, 7, 36, 37, 38, 39, 40, 71, 51, 32, 164, 128, 12,
-        13, 14, 15, 16, 17, 18, 19, 20, 54, 55, 165, 166, 167, 56, 168, 169,
-        170, 87, 171, 11, 21, 22, 23, 129, 130, 214, 215, 175, 176, 28, 24, 41,
-        9, 133, 134, 66, 182, 183, 80, 231, 44, 224, 225, 250,
+        247, 1, 3, 2, 4, 5, 34, 35, 36, 37, 38, 69, 49, 30, 162, 126, 10, 11,
+        12, 13, 14, 15, 16, 17, 18, 52, 53, 163, 164, 165, 54, 166, 167, 168,
+        85, 169, 9, 19, 20, 21, 127, 128, 212, 213, 173, 174, 26, 22, 39, 7,
+        131, 132, 64, 180, 181, 78, 229, 42, 222, 223, 248,
       ]),
       import.meta.url,
     ),
   ),
   In = z.lazy(() =>
-    k(
+    A(
       () => import(`./chunk~5173a490dd.js`),
       __vite__mapDeps([
-        251, 1, 3, 50, 38, 39, 51, 102, 8, 6, 9, 5, 24, 64, 61, 25, 26, 252,
+        249, 1, 3, 48, 36, 37, 49, 100, 6, 7, 22, 62, 59, 23, 24, 250,
       ]),
       import.meta.url,
     ),
   ),
   Ln = z.lazy(() =>
-    k(
+    A(
       () => import(`./chunk~8ac9be7132.js`),
-      __vite__mapDeps([253, 1, 3, 182, 183, 245, 246]),
+      __vite__mapDeps([
+        251, 1, 3, 2, 4, 5, 22, 39, 23, 24, 180, 181, 224, 243, 244,
+      ]),
       import.meta.url,
     ),
   );
 function Rn(e) {
-  let t = m(`publisherid`, `application_config`),
-    n = z.useMemo(() => ({ country: u.COUNTRY, language: u.LANGUAGE }), []);
-  return (0, B.jsx)(c, {
+  let t = r(`publisherid`, `application_config`),
+    i = z.useMemo(() => ({ country: f.COUNTRY, language: f.LANGUAGE }), []);
+  return (0, B.jsx)(n, {
     IN_DESKTOPUI: !1,
     IN_GAMEPADUI: !1,
     IN_VR: !1,
-    children: (0, B.jsx)(Ae.Provider, {
+    children: (0, B.jsx)(je.Provider, {
       value: parseInt(t),
       children: (0, B.jsx)(Ge, {
-        children: (0, B.jsx)(Ce, {
+        children: (0, B.jsx)(we, {
           children: (0, B.jsx)(Hn, {
-            children: (0, B.jsx)(ve, {
-              context: n,
+            children: (0, B.jsx)(ye, {
+              context: i,
               children: (0, B.jsx)(ct, {
                 children: (0, B.jsx)(nn, {
-                  children: (0, B.jsx)(Me, { children: e.children }),
+                  children: (0, B.jsx)(Ne, { children: e.children }),
                 }),
               }),
             }),
@@ -1661,17 +1655,17 @@ function Bn(e) {
       let e = pe();
       (e &&
         (document.documentElement.setAttribute(`lang`, e),
-        j.SetPreferredLocales([e])),
+        M.SetPreferredLocales([e])),
         n(!0));
     }, []),
     t
-      ? (0, B.jsx)(ke, {
-          basename: Oe(),
+      ? (0, B.jsx)(Ae, {
+          basename: ke(),
           children: (0, B.jsx)(Rn, {
             children: (0, B.jsx)(zn, {
               children: (0, B.jsx)(z.Suspense, {
                 fallback: null,
-                children: (0, B.jsxs)(be, {
+                children: (0, B.jsxs)(xe, {
                   children: [
                     (0, B.jsx)(N, { exact: !0, path: `/`, component: _n }),
                     (0, B.jsx)(N, {
@@ -1744,7 +1738,7 @@ function Bn(e) {
                             "deck-verified-results": (e) =>
                               (0, B.jsx)(Z, {
                                 dataprops: e,
-                                results: m(
+                                results: r(
                                   `deckcompatibility`,
                                   `application_config`,
                                 ),
@@ -1760,7 +1754,7 @@ function Bn(e) {
                             "deck-verified-results-inflight": (e) =>
                               (0, B.jsx)(Z, {
                                 dataprops: e,
-                                results: m(
+                                results: r(
                                   `deckcompatibility_inflight`,
                                   `application_config`,
                                 ),
@@ -1768,7 +1762,7 @@ function Bn(e) {
                             "deck-verified-results-submitted": (e) =>
                               (0, B.jsx)(Z, {
                                 dataprops: e,
-                                results: m(
+                                results: r(
                                   `deckcompatibility_submitted`,
                                   `application_config`,
                                 ),
@@ -1776,7 +1770,7 @@ function Bn(e) {
                             "deck-verified-results-published": (e) =>
                               (0, B.jsx)(Z, {
                                 dataprops: e,
-                                results: m(
+                                results: r(
                                   `deckcompatibility_published`,
                                   `application_config`,
                                 ),
@@ -1792,7 +1786,7 @@ function Bn(e) {
                             "deck-verified-results-reports": (e) =>
                               (0, B.jsx)(Z, {
                                 dataprops: e,
-                                results: m(
+                                results: r(
                                   `deckcompatibility_reports`,
                                   `application_config`,
                                 ),
@@ -1871,132 +1865,130 @@ function Bn(e) {
   );
 }
 function Vn() {
-  return De(new Ee(u.WEBAPI_BASE_URL));
+  return Oe(new De(f.WEBAPI_BASE_URL));
 }
 function Hn(e) {
   let t = _(Vn),
     n = _(z.useCallback(() => new Ke(), []));
-  return (0, B.jsx)(Se, {
+  return (0, B.jsx)(Ce, {
     useActiveSteamInterface: t,
     useStorage: n,
     children: e.children,
   });
 }
-var Un = n(re());
+var Un = c(re());
 function Wn() {
   let e = [];
   return (
-    s.IN_MOBILE_WEBVIEW && e.push(`in_mobile_app`),
-    s.IN_CLIENT && e.push(`in_client`),
+    i.IN_MOBILE_WEBVIEW && e.push(`in_mobile_app`),
+    i.IN_CLIENT && e.push(`in_client`),
     e
   );
 }
-Ne({ enforceActions: `never` });
+d({ enforceActions: `never` });
 function Gn() {
   let e = document.querySelectorAll(`.StoreAdminReactRoot`);
-  for (let n = 0; n < e.length; n++) {
-    let r = e[n],
-      i = r.getAttribute(`data-component`);
-    switch (i) {
+  for (let t = 0; t < e.length; t++) {
+    let n = e[t],
+      r = n.getAttribute(`data-component`);
+    switch (r) {
       case `LibraryLogoEditor`:
       case `LibraryLogoEditorPopup`:
-        k(
+        A(
           async () => {
             let { Init_LibraryLogoEditor: e } = await import(
               `./chunk~79627e9162.js`
             );
             return { Init_LibraryLogoEditor: e };
           },
-          __vite__mapDeps([
-            254, 1, 3, 2, 4, 5, 6, 7, 104, 24, 25, 26, 122, 255, 256,
-          ]),
+          __vite__mapDeps([252, 1, 3, 2, 4, 5, 102, 22, 23, 24, 120, 253, 254]),
           import.meta.url,
         ).then(({ Init_LibraryLogoEditor: e }) =>
-          e(i == `LibraryLogoEditorPopup`, r),
+          e(r == `LibraryLogoEditorPopup`, n),
         );
         break;
       default:
-        t(!1, `unknown component: "${i}"`);
+        p(!1, `unknown component: "${r}"`);
     }
   }
 }
 document.addEventListener(`DOMContentLoaded`, async function () {
-  let t = document.getElementById(`application_root`);
-  (e(t ? `application_config` : void 0),
-    p().Init(`Partner`, CLSTAMP, new Te().GetServiceTransport(), {
+  let e = document.getElementById(`application_root`);
+  (o(e ? `application_config` : void 0),
+    u().Init(`Partner`, CLSTAMP, new Ee().GetServiceTransport(), {
       fnGetReportTags: Wn,
     }),
-    await Kn(u.LANGUAGE),
-    t ? Un.createRoot(t).render(z.createElement(Bn, {})) : Gn());
+    await Kn(f.LANGUAGE),
+    e ? Un.createRoot(e).render(z.createElement(Bn, {})) : Gn());
 });
 async function Kn(e) {
   let [t, n, r] = await Promise.all([
       L(
         Object.assign({
           "../../../shared/localization/marketing/marketing_arabic.json": () =>
-            k(() => import(`./chunk~d06d52ad94.js`), [], import.meta.url),
+            A(() => import(`./chunk~d06d52ad94.js`), [], import.meta.url),
           "../../../shared/localization/marketing/marketing_brazilian.json":
-            () => k(() => import(`./chunk~c7efe4b325.js`), [], import.meta.url),
+            () => A(() => import(`./chunk~c7efe4b325.js`), [], import.meta.url),
           "../../../shared/localization/marketing/marketing_bulgarian.json":
-            () => k(() => import(`./chunk~f4c02deb1c.js`), [], import.meta.url),
+            () => A(() => import(`./chunk~f4c02deb1c.js`), [], import.meta.url),
           "../../../shared/localization/marketing/marketing_czech.json": () =>
-            k(() => import(`./chunk~1e1a737e57.js`), [], import.meta.url),
+            A(() => import(`./chunk~1e1a737e57.js`), [], import.meta.url),
           "../../../shared/localization/marketing/marketing_danish.json": () =>
-            k(() => import(`./chunk~8adbd8d2a7.js`), [], import.meta.url),
+            A(() => import(`./chunk~8adbd8d2a7.js`), [], import.meta.url),
           "../../../shared/localization/marketing/marketing_dutch.json": () =>
-            k(() => import(`./chunk~9432315ae6.js`), [], import.meta.url),
+            A(() => import(`./chunk~9432315ae6.js`), [], import.meta.url),
           "../../../shared/localization/marketing/marketing_english.json": () =>
-            k(() => import(`./chunk~672dff74b8.js`), [], import.meta.url),
+            A(() => import(`./chunk~672dff74b8.js`), [], import.meta.url),
           "../../../shared/localization/marketing/marketing_finnish.json": () =>
-            k(() => import(`./chunk~c71a2bb9d4.js`), [], import.meta.url),
+            A(() => import(`./chunk~c71a2bb9d4.js`), [], import.meta.url),
           "../../../shared/localization/marketing/marketing_french.json": () =>
-            k(() => import(`./chunk~b174530c55.js`), [], import.meta.url),
+            A(() => import(`./chunk~b174530c55.js`), [], import.meta.url),
           "../../../shared/localization/marketing/marketing_german.json": () =>
-            k(() => import(`./chunk~e5ec045f75.js`), [], import.meta.url),
+            A(() => import(`./chunk~e5ec045f75.js`), [], import.meta.url),
           "../../../shared/localization/marketing/marketing_greek.json": () =>
-            k(() => import(`./chunk~e9e4c994fc.js`), [], import.meta.url),
+            A(() => import(`./chunk~e9e4c994fc.js`), [], import.meta.url),
           "../../../shared/localization/marketing/marketing_hungarian.json":
-            () => k(() => import(`./chunk~0f8f5b66ea.js`), [], import.meta.url),
+            () => A(() => import(`./chunk~0f8f5b66ea.js`), [], import.meta.url),
           "../../../shared/localization/marketing/marketing_indonesian.json":
-            () => k(() => import(`./chunk~afa19427a6.js`), [], import.meta.url),
+            () => A(() => import(`./chunk~afa19427a6.js`), [], import.meta.url),
           "../../../shared/localization/marketing/marketing_italian.json": () =>
-            k(() => import(`./chunk~cc110d9310.js`), [], import.meta.url),
+            A(() => import(`./chunk~cc110d9310.js`), [], import.meta.url),
           "../../../shared/localization/marketing/marketing_japanese.json":
-            () => k(() => import(`./chunk~5cdf6e1887.js`), [], import.meta.url),
+            () => A(() => import(`./chunk~5cdf6e1887.js`), [], import.meta.url),
           "../../../shared/localization/marketing/marketing_koreana.json": () =>
-            k(() => import(`./chunk~f8d1c3eb39.js`), [], import.meta.url),
+            A(() => import(`./chunk~f8d1c3eb39.js`), [], import.meta.url),
           "../../../shared/localization/marketing/marketing_latam.json": () =>
-            k(() => import(`./chunk~dcb198cb70.js`), [], import.meta.url),
+            A(() => import(`./chunk~dcb198cb70.js`), [], import.meta.url),
           "../../../shared/localization/marketing/marketing_malay.json": () =>
-            k(() => import(`./chunk~7794cfc016.js`), [], import.meta.url),
+            A(() => import(`./chunk~7794cfc016.js`), [], import.meta.url),
           "../../../shared/localization/marketing/marketing_norwegian.json":
-            () => k(() => import(`./chunk~75ca050ede.js`), [], import.meta.url),
+            () => A(() => import(`./chunk~75ca050ede.js`), [], import.meta.url),
           "../../../shared/localization/marketing/marketing_polish.json": () =>
-            k(() => import(`./chunk~ab26257a4b.js`), [], import.meta.url),
+            A(() => import(`./chunk~ab26257a4b.js`), [], import.meta.url),
           "../../../shared/localization/marketing/marketing_portuguese.json":
-            () => k(() => import(`./chunk~7e6a0dfeac.js`), [], import.meta.url),
+            () => A(() => import(`./chunk~7e6a0dfeac.js`), [], import.meta.url),
           "../../../shared/localization/marketing/marketing_romanian.json":
-            () => k(() => import(`./chunk~c25ddcf2dd.js`), [], import.meta.url),
+            () => A(() => import(`./chunk~c25ddcf2dd.js`), [], import.meta.url),
           "../../../shared/localization/marketing/marketing_russian.json": () =>
-            k(() => import(`./chunk~e7e9152c82.js`), [], import.meta.url),
+            A(() => import(`./chunk~e7e9152c82.js`), [], import.meta.url),
           "../../../shared/localization/marketing/marketing_sc_schinese.json":
-            () => k(() => import(`./chunk~f03332406a.js`), [], import.meta.url),
+            () => A(() => import(`./chunk~f03332406a.js`), [], import.meta.url),
           "../../../shared/localization/marketing/marketing_schinese.json":
-            () => k(() => import(`./chunk~fe42bc9af6.js`), [], import.meta.url),
+            () => A(() => import(`./chunk~fe42bc9af6.js`), [], import.meta.url),
           "../../../shared/localization/marketing/marketing_spanish.json": () =>
-            k(() => import(`./chunk~84913aa7ea.js`), [], import.meta.url),
+            A(() => import(`./chunk~84913aa7ea.js`), [], import.meta.url),
           "../../../shared/localization/marketing/marketing_swedish.json": () =>
-            k(() => import(`./chunk~d51cfc3d8e.js`), [], import.meta.url),
+            A(() => import(`./chunk~d51cfc3d8e.js`), [], import.meta.url),
           "../../../shared/localization/marketing/marketing_tchinese.json":
-            () => k(() => import(`./chunk~c468013b32.js`), [], import.meta.url),
+            () => A(() => import(`./chunk~c468013b32.js`), [], import.meta.url),
           "../../../shared/localization/marketing/marketing_thai.json": () =>
-            k(() => import(`./chunk~e9a21f2d23.js`), [], import.meta.url),
+            A(() => import(`./chunk~e9a21f2d23.js`), [], import.meta.url),
           "../../../shared/localization/marketing/marketing_turkish.json": () =>
-            k(() => import(`./chunk~a65681121d.js`), [], import.meta.url),
+            A(() => import(`./chunk~a65681121d.js`), [], import.meta.url),
           "../../../shared/localization/marketing/marketing_ukrainian.json":
-            () => k(() => import(`./chunk~89a480c739.js`), [], import.meta.url),
+            () => A(() => import(`./chunk~89a480c739.js`), [], import.meta.url),
           "../../../shared/localization/marketing/marketing_vietnamese.json":
-            () => k(() => import(`./chunk~bd7a2449df.js`), [], import.meta.url),
+            () => A(() => import(`./chunk~bd7a2449df.js`), [], import.meta.url),
         }),
         `../../../shared/localization/marketing/marketing_${e}.json`,
         7,
@@ -2004,69 +1996,69 @@ async function Kn(e) {
       L(
         Object.assign({
           "../../../shared/localization/sales/sales_arabic.json": () =>
-            k(() => import(`./chunk~a2651acc01.js`), [], import.meta.url),
+            A(() => import(`./chunk~a2651acc01.js`), [], import.meta.url),
           "../../../shared/localization/sales/sales_brazilian.json": () =>
-            k(() => import(`./chunk~137fe161a3.js`), [], import.meta.url),
+            A(() => import(`./chunk~137fe161a3.js`), [], import.meta.url),
           "../../../shared/localization/sales/sales_bulgarian.json": () =>
-            k(() => import(`./chunk~3388f59a8c.js`), [], import.meta.url),
+            A(() => import(`./chunk~3388f59a8c.js`), [], import.meta.url),
           "../../../shared/localization/sales/sales_czech.json": () =>
-            k(() => import(`./chunk~684fc3a48f.js`), [], import.meta.url),
+            A(() => import(`./chunk~684fc3a48f.js`), [], import.meta.url),
           "../../../shared/localization/sales/sales_danish.json": () =>
-            k(() => import(`./chunk~478dcdfd50.js`), [], import.meta.url),
+            A(() => import(`./chunk~478dcdfd50.js`), [], import.meta.url),
           "../../../shared/localization/sales/sales_dutch.json": () =>
-            k(() => import(`./chunk~07af9aa5c9.js`), [], import.meta.url),
+            A(() => import(`./chunk~07af9aa5c9.js`), [], import.meta.url),
           "../../../shared/localization/sales/sales_english.json": () =>
-            k(() => import(`./chunk~467c065f96.js`), [], import.meta.url),
+            A(() => import(`./chunk~467c065f96.js`), [], import.meta.url),
           "../../../shared/localization/sales/sales_finnish.json": () =>
-            k(() => import(`./chunk~17f8e94605.js`), [], import.meta.url),
+            A(() => import(`./chunk~17f8e94605.js`), [], import.meta.url),
           "../../../shared/localization/sales/sales_french.json": () =>
-            k(() => import(`./chunk~0d8952bf3a.js`), [], import.meta.url),
+            A(() => import(`./chunk~0d8952bf3a.js`), [], import.meta.url),
           "../../../shared/localization/sales/sales_german.json": () =>
-            k(() => import(`./chunk~4cde817ea0.js`), [], import.meta.url),
+            A(() => import(`./chunk~4cde817ea0.js`), [], import.meta.url),
           "../../../shared/localization/sales/sales_greek.json": () =>
-            k(() => import(`./chunk~eadaa09f2d.js`), [], import.meta.url),
+            A(() => import(`./chunk~eadaa09f2d.js`), [], import.meta.url),
           "../../../shared/localization/sales/sales_hungarian.json": () =>
-            k(() => import(`./chunk~c3cd1630c5.js`), [], import.meta.url),
+            A(() => import(`./chunk~c3cd1630c5.js`), [], import.meta.url),
           "../../../shared/localization/sales/sales_indonesian.json": () =>
-            k(() => import(`./chunk~f01fd3cdae.js`), [], import.meta.url),
+            A(() => import(`./chunk~f01fd3cdae.js`), [], import.meta.url),
           "../../../shared/localization/sales/sales_italian.json": () =>
-            k(() => import(`./chunk~7530843e6f.js`), [], import.meta.url),
+            A(() => import(`./chunk~7530843e6f.js`), [], import.meta.url),
           "../../../shared/localization/sales/sales_japanese.json": () =>
-            k(() => import(`./chunk~8c1b5f00ab.js`), [], import.meta.url),
+            A(() => import(`./chunk~8c1b5f00ab.js`), [], import.meta.url),
           "../../../shared/localization/sales/sales_koreana.json": () =>
-            k(() => import(`./chunk~5dd04956c2.js`), [], import.meta.url),
+            A(() => import(`./chunk~5dd04956c2.js`), [], import.meta.url),
           "../../../shared/localization/sales/sales_latam.json": () =>
-            k(() => import(`./chunk~cd7cbec106.js`), [], import.meta.url),
+            A(() => import(`./chunk~cd7cbec106.js`), [], import.meta.url),
           "../../../shared/localization/sales/sales_malay.json": () =>
-            k(() => import(`./chunk~19e4851e4a.js`), [], import.meta.url),
+            A(() => import(`./chunk~19e4851e4a.js`), [], import.meta.url),
           "../../../shared/localization/sales/sales_norwegian.json": () =>
-            k(() => import(`./chunk~cead22bc95.js`), [], import.meta.url),
+            A(() => import(`./chunk~cead22bc95.js`), [], import.meta.url),
           "../../../shared/localization/sales/sales_polish.json": () =>
-            k(() => import(`./chunk~59fe5ba68d.js`), [], import.meta.url),
+            A(() => import(`./chunk~59fe5ba68d.js`), [], import.meta.url),
           "../../../shared/localization/sales/sales_portuguese.json": () =>
-            k(() => import(`./chunk~4ce4f00e1d.js`), [], import.meta.url),
+            A(() => import(`./chunk~4ce4f00e1d.js`), [], import.meta.url),
           "../../../shared/localization/sales/sales_romanian.json": () =>
-            k(() => import(`./chunk~396e8e03ab.js`), [], import.meta.url),
+            A(() => import(`./chunk~396e8e03ab.js`), [], import.meta.url),
           "../../../shared/localization/sales/sales_russian.json": () =>
-            k(() => import(`./chunk~b90af23307.js`), [], import.meta.url),
+            A(() => import(`./chunk~b90af23307.js`), [], import.meta.url),
           "../../../shared/localization/sales/sales_sc_schinese.json": () =>
-            k(() => import(`./chunk~62f4ec6297.js`), [], import.meta.url),
+            A(() => import(`./chunk~62f4ec6297.js`), [], import.meta.url),
           "../../../shared/localization/sales/sales_schinese.json": () =>
-            k(() => import(`./chunk~fd02ec7ab8.js`), [], import.meta.url),
+            A(() => import(`./chunk~fd02ec7ab8.js`), [], import.meta.url),
           "../../../shared/localization/sales/sales_spanish.json": () =>
-            k(() => import(`./chunk~5b296efd25.js`), [], import.meta.url),
+            A(() => import(`./chunk~5b296efd25.js`), [], import.meta.url),
           "../../../shared/localization/sales/sales_swedish.json": () =>
-            k(() => import(`./chunk~c2dd4b566b.js`), [], import.meta.url),
+            A(() => import(`./chunk~c2dd4b566b.js`), [], import.meta.url),
           "../../../shared/localization/sales/sales_tchinese.json": () =>
-            k(() => import(`./chunk~8eb6adf994.js`), [], import.meta.url),
+            A(() => import(`./chunk~8eb6adf994.js`), [], import.meta.url),
           "../../../shared/localization/sales/sales_thai.json": () =>
-            k(() => import(`./chunk~d1918a051e.js`), [], import.meta.url),
+            A(() => import(`./chunk~d1918a051e.js`), [], import.meta.url),
           "../../../shared/localization/sales/sales_turkish.json": () =>
-            k(() => import(`./chunk~151ab2fec5.js`), [], import.meta.url),
+            A(() => import(`./chunk~151ab2fec5.js`), [], import.meta.url),
           "../../../shared/localization/sales/sales_ukrainian.json": () =>
-            k(() => import(`./chunk~ec9b4ec76d.js`), [], import.meta.url),
+            A(() => import(`./chunk~ec9b4ec76d.js`), [], import.meta.url),
           "../../../shared/localization/sales/sales_vietnamese.json": () =>
-            k(() => import(`./chunk~bf026fe6b0.js`), [], import.meta.url),
+            A(() => import(`./chunk~bf026fe6b0.js`), [], import.meta.url),
         }),
         `../../../shared/localization/sales/sales_${e}.json`,
         7,
@@ -2074,72 +2066,72 @@ async function Kn(e) {
       L(
         Object.assign({
           "../localization/main_arabic.json": () =>
-            k(() => import(`./chunk~a1afcc6b49.js`), [], import.meta.url),
+            A(() => import(`./chunk~a1afcc6b49.js`), [], import.meta.url),
           "../localization/main_brazilian.json": () =>
-            k(() => import(`./chunk~efce32a0fd.js`), [], import.meta.url),
+            A(() => import(`./chunk~efce32a0fd.js`), [], import.meta.url),
           "../localization/main_bulgarian.json": () =>
-            k(() => import(`./chunk~a0c563b312.js`), [], import.meta.url),
+            A(() => import(`./chunk~a0c563b312.js`), [], import.meta.url),
           "../localization/main_czech.json": () =>
-            k(() => import(`./chunk~86e73de564.js`), [], import.meta.url),
+            A(() => import(`./chunk~86e73de564.js`), [], import.meta.url),
           "../localization/main_danish.json": () =>
-            k(() => import(`./chunk~8ed5a1f992.js`), [], import.meta.url),
+            A(() => import(`./chunk~8ed5a1f992.js`), [], import.meta.url),
           "../localization/main_dutch.json": () =>
-            k(() => import(`./chunk~c177c2c91d.js`), [], import.meta.url),
+            A(() => import(`./chunk~c177c2c91d.js`), [], import.meta.url),
           "../localization/main_english.json": () =>
-            k(() => import(`./chunk~fbc9faf024.js`), [], import.meta.url),
+            A(() => import(`./chunk~fbc9faf024.js`), [], import.meta.url),
           "../localization/main_finnish.json": () =>
-            k(() => import(`./chunk~2985c8f3da.js`), [], import.meta.url),
+            A(() => import(`./chunk~2985c8f3da.js`), [], import.meta.url),
           "../localization/main_french.json": () =>
-            k(() => import(`./chunk~3fa8b7849a.js`), [], import.meta.url),
+            A(() => import(`./chunk~3fa8b7849a.js`), [], import.meta.url),
           "../localization/main_german.json": () =>
-            k(() => import(`./chunk~897d980c88.js`), [], import.meta.url),
+            A(() => import(`./chunk~897d980c88.js`), [], import.meta.url),
           "../localization/main_greek.json": () =>
-            k(() => import(`./chunk~d4f65e6d28.js`), [], import.meta.url),
+            A(() => import(`./chunk~d4f65e6d28.js`), [], import.meta.url),
           "../localization/main_hungarian.json": () =>
-            k(() => import(`./chunk~2f837a1fa1.js`), [], import.meta.url),
+            A(() => import(`./chunk~2f837a1fa1.js`), [], import.meta.url),
           "../localization/main_indonesian.json": () =>
-            k(() => import(`./chunk~cd202e69b5.js`), [], import.meta.url),
+            A(() => import(`./chunk~cd202e69b5.js`), [], import.meta.url),
           "../localization/main_italian.json": () =>
-            k(() => import(`./chunk~34938c270d.js`), [], import.meta.url),
+            A(() => import(`./chunk~34938c270d.js`), [], import.meta.url),
           "../localization/main_japanese.json": () =>
-            k(() => import(`./chunk~359677a3c7.js`), [], import.meta.url),
+            A(() => import(`./chunk~359677a3c7.js`), [], import.meta.url),
           "../localization/main_koreana.json": () =>
-            k(() => import(`./chunk~15f48863a2.js`), [], import.meta.url),
+            A(() => import(`./chunk~15f48863a2.js`), [], import.meta.url),
           "../localization/main_latam.json": () =>
-            k(() => import(`./chunk~826d3b5250.js`), [], import.meta.url),
+            A(() => import(`./chunk~826d3b5250.js`), [], import.meta.url),
           "../localization/main_malay.json": () =>
-            k(() => import(`./chunk~1865eab4be.js`), [], import.meta.url),
+            A(() => import(`./chunk~1865eab4be.js`), [], import.meta.url),
           "../localization/main_norwegian.json": () =>
-            k(() => import(`./chunk~0f3103bc69.js`), [], import.meta.url),
+            A(() => import(`./chunk~0f3103bc69.js`), [], import.meta.url),
           "../localization/main_polish.json": () =>
-            k(() => import(`./chunk~d757c1664f.js`), [], import.meta.url),
+            A(() => import(`./chunk~d757c1664f.js`), [], import.meta.url),
           "../localization/main_portuguese.json": () =>
-            k(() => import(`./chunk~e45f96fdb3.js`), [], import.meta.url),
+            A(() => import(`./chunk~e45f96fdb3.js`), [], import.meta.url),
           "../localization/main_romanian.json": () =>
-            k(() => import(`./chunk~6bfef4da5d.js`), [], import.meta.url),
+            A(() => import(`./chunk~6bfef4da5d.js`), [], import.meta.url),
           "../localization/main_russian.json": () =>
-            k(() => import(`./chunk~f6efdfaf9b.js`), [], import.meta.url),
+            A(() => import(`./chunk~f6efdfaf9b.js`), [], import.meta.url),
           "../localization/main_schinese.json": () =>
-            k(() => import(`./chunk~e325844ad5.js`), [], import.meta.url),
+            A(() => import(`./chunk~e325844ad5.js`), [], import.meta.url),
           "../localization/main_spanish.json": () =>
-            k(() => import(`./chunk~2d97981d2c.js`), [], import.meta.url),
+            A(() => import(`./chunk~2d97981d2c.js`), [], import.meta.url),
           "../localization/main_swedish.json": () =>
-            k(() => import(`./chunk~a18566ab59.js`), [], import.meta.url),
+            A(() => import(`./chunk~a18566ab59.js`), [], import.meta.url),
           "../localization/main_tchinese.json": () =>
-            k(() => import(`./chunk~a7cc5d09d2.js`), [], import.meta.url),
+            A(() => import(`./chunk~a7cc5d09d2.js`), [], import.meta.url),
           "../localization/main_thai.json": () =>
-            k(() => import(`./chunk~378a998550.js`), [], import.meta.url),
+            A(() => import(`./chunk~378a998550.js`), [], import.meta.url),
           "../localization/main_turkish.json": () =>
-            k(() => import(`./chunk~454f02dbb5.js`), [], import.meta.url),
+            A(() => import(`./chunk~454f02dbb5.js`), [], import.meta.url),
           "../localization/main_ukrainian.json": () =>
-            k(() => import(`./chunk~1c557f5550.js`), [], import.meta.url),
+            A(() => import(`./chunk~1c557f5550.js`), [], import.meta.url),
           "../localization/main_vietnamese.json": () =>
-            k(() => import(`./chunk~312af0dfee.js`), [], import.meta.url),
+            A(() => import(`./chunk~312af0dfee.js`), [], import.meta.url),
         }),
         `../localization/main_${e}.json`,
         3,
       ),
-      ye(),
+      be(),
     ]),
     i = { ...r.default },
     a = ce.GetLanguageFallback(e);
@@ -2149,94 +2141,94 @@ async function Kn(e) {
           Object.assign({
             "../../../shared/localization/marketing/marketing_arabic.json":
               () =>
-                k(() => import(`./chunk~d06d52ad94.js`), [], import.meta.url),
+                A(() => import(`./chunk~d06d52ad94.js`), [], import.meta.url),
             "../../../shared/localization/marketing/marketing_brazilian.json":
               () =>
-                k(() => import(`./chunk~c7efe4b325.js`), [], import.meta.url),
+                A(() => import(`./chunk~c7efe4b325.js`), [], import.meta.url),
             "../../../shared/localization/marketing/marketing_bulgarian.json":
               () =>
-                k(() => import(`./chunk~f4c02deb1c.js`), [], import.meta.url),
+                A(() => import(`./chunk~f4c02deb1c.js`), [], import.meta.url),
             "../../../shared/localization/marketing/marketing_czech.json": () =>
-              k(() => import(`./chunk~1e1a737e57.js`), [], import.meta.url),
+              A(() => import(`./chunk~1e1a737e57.js`), [], import.meta.url),
             "../../../shared/localization/marketing/marketing_danish.json":
               () =>
-                k(() => import(`./chunk~8adbd8d2a7.js`), [], import.meta.url),
+                A(() => import(`./chunk~8adbd8d2a7.js`), [], import.meta.url),
             "../../../shared/localization/marketing/marketing_dutch.json": () =>
-              k(() => import(`./chunk~9432315ae6.js`), [], import.meta.url),
+              A(() => import(`./chunk~9432315ae6.js`), [], import.meta.url),
             "../../../shared/localization/marketing/marketing_english.json":
               () =>
-                k(() => import(`./chunk~672dff74b8.js`), [], import.meta.url),
+                A(() => import(`./chunk~672dff74b8.js`), [], import.meta.url),
             "../../../shared/localization/marketing/marketing_finnish.json":
               () =>
-                k(() => import(`./chunk~c71a2bb9d4.js`), [], import.meta.url),
+                A(() => import(`./chunk~c71a2bb9d4.js`), [], import.meta.url),
             "../../../shared/localization/marketing/marketing_french.json":
               () =>
-                k(() => import(`./chunk~b174530c55.js`), [], import.meta.url),
+                A(() => import(`./chunk~b174530c55.js`), [], import.meta.url),
             "../../../shared/localization/marketing/marketing_german.json":
               () =>
-                k(() => import(`./chunk~e5ec045f75.js`), [], import.meta.url),
+                A(() => import(`./chunk~e5ec045f75.js`), [], import.meta.url),
             "../../../shared/localization/marketing/marketing_greek.json": () =>
-              k(() => import(`./chunk~e9e4c994fc.js`), [], import.meta.url),
+              A(() => import(`./chunk~e9e4c994fc.js`), [], import.meta.url),
             "../../../shared/localization/marketing/marketing_hungarian.json":
               () =>
-                k(() => import(`./chunk~0f8f5b66ea.js`), [], import.meta.url),
+                A(() => import(`./chunk~0f8f5b66ea.js`), [], import.meta.url),
             "../../../shared/localization/marketing/marketing_indonesian.json":
               () =>
-                k(() => import(`./chunk~afa19427a6.js`), [], import.meta.url),
+                A(() => import(`./chunk~afa19427a6.js`), [], import.meta.url),
             "../../../shared/localization/marketing/marketing_italian.json":
               () =>
-                k(() => import(`./chunk~cc110d9310.js`), [], import.meta.url),
+                A(() => import(`./chunk~cc110d9310.js`), [], import.meta.url),
             "../../../shared/localization/marketing/marketing_japanese.json":
               () =>
-                k(() => import(`./chunk~5cdf6e1887.js`), [], import.meta.url),
+                A(() => import(`./chunk~5cdf6e1887.js`), [], import.meta.url),
             "../../../shared/localization/marketing/marketing_koreana.json":
               () =>
-                k(() => import(`./chunk~f8d1c3eb39.js`), [], import.meta.url),
+                A(() => import(`./chunk~f8d1c3eb39.js`), [], import.meta.url),
             "../../../shared/localization/marketing/marketing_latam.json": () =>
-              k(() => import(`./chunk~dcb198cb70.js`), [], import.meta.url),
+              A(() => import(`./chunk~dcb198cb70.js`), [], import.meta.url),
             "../../../shared/localization/marketing/marketing_malay.json": () =>
-              k(() => import(`./chunk~7794cfc016.js`), [], import.meta.url),
+              A(() => import(`./chunk~7794cfc016.js`), [], import.meta.url),
             "../../../shared/localization/marketing/marketing_norwegian.json":
               () =>
-                k(() => import(`./chunk~75ca050ede.js`), [], import.meta.url),
+                A(() => import(`./chunk~75ca050ede.js`), [], import.meta.url),
             "../../../shared/localization/marketing/marketing_polish.json":
               () =>
-                k(() => import(`./chunk~ab26257a4b.js`), [], import.meta.url),
+                A(() => import(`./chunk~ab26257a4b.js`), [], import.meta.url),
             "../../../shared/localization/marketing/marketing_portuguese.json":
               () =>
-                k(() => import(`./chunk~7e6a0dfeac.js`), [], import.meta.url),
+                A(() => import(`./chunk~7e6a0dfeac.js`), [], import.meta.url),
             "../../../shared/localization/marketing/marketing_romanian.json":
               () =>
-                k(() => import(`./chunk~c25ddcf2dd.js`), [], import.meta.url),
+                A(() => import(`./chunk~c25ddcf2dd.js`), [], import.meta.url),
             "../../../shared/localization/marketing/marketing_russian.json":
               () =>
-                k(() => import(`./chunk~e7e9152c82.js`), [], import.meta.url),
+                A(() => import(`./chunk~e7e9152c82.js`), [], import.meta.url),
             "../../../shared/localization/marketing/marketing_sc_schinese.json":
               () =>
-                k(() => import(`./chunk~f03332406a.js`), [], import.meta.url),
+                A(() => import(`./chunk~f03332406a.js`), [], import.meta.url),
             "../../../shared/localization/marketing/marketing_schinese.json":
               () =>
-                k(() => import(`./chunk~fe42bc9af6.js`), [], import.meta.url),
+                A(() => import(`./chunk~fe42bc9af6.js`), [], import.meta.url),
             "../../../shared/localization/marketing/marketing_spanish.json":
               () =>
-                k(() => import(`./chunk~84913aa7ea.js`), [], import.meta.url),
+                A(() => import(`./chunk~84913aa7ea.js`), [], import.meta.url),
             "../../../shared/localization/marketing/marketing_swedish.json":
               () =>
-                k(() => import(`./chunk~d51cfc3d8e.js`), [], import.meta.url),
+                A(() => import(`./chunk~d51cfc3d8e.js`), [], import.meta.url),
             "../../../shared/localization/marketing/marketing_tchinese.json":
               () =>
-                k(() => import(`./chunk~c468013b32.js`), [], import.meta.url),
+                A(() => import(`./chunk~c468013b32.js`), [], import.meta.url),
             "../../../shared/localization/marketing/marketing_thai.json": () =>
-              k(() => import(`./chunk~e9a21f2d23.js`), [], import.meta.url),
+              A(() => import(`./chunk~e9a21f2d23.js`), [], import.meta.url),
             "../../../shared/localization/marketing/marketing_turkish.json":
               () =>
-                k(() => import(`./chunk~a65681121d.js`), [], import.meta.url),
+                A(() => import(`./chunk~a65681121d.js`), [], import.meta.url),
             "../../../shared/localization/marketing/marketing_ukrainian.json":
               () =>
-                k(() => import(`./chunk~89a480c739.js`), [], import.meta.url),
+                A(() => import(`./chunk~89a480c739.js`), [], import.meta.url),
             "../../../shared/localization/marketing/marketing_vietnamese.json":
               () =>
-                k(() => import(`./chunk~bd7a2449df.js`), [], import.meta.url),
+                A(() => import(`./chunk~bd7a2449df.js`), [], import.meta.url),
           }),
           `../../../shared/localization/marketing/marketing_${a}.json`,
           7,
@@ -2244,69 +2236,69 @@ async function Kn(e) {
         L(
           Object.assign({
             "../../../shared/localization/sales/sales_arabic.json": () =>
-              k(() => import(`./chunk~a2651acc01.js`), [], import.meta.url),
+              A(() => import(`./chunk~a2651acc01.js`), [], import.meta.url),
             "../../../shared/localization/sales/sales_brazilian.json": () =>
-              k(() => import(`./chunk~137fe161a3.js`), [], import.meta.url),
+              A(() => import(`./chunk~137fe161a3.js`), [], import.meta.url),
             "../../../shared/localization/sales/sales_bulgarian.json": () =>
-              k(() => import(`./chunk~3388f59a8c.js`), [], import.meta.url),
+              A(() => import(`./chunk~3388f59a8c.js`), [], import.meta.url),
             "../../../shared/localization/sales/sales_czech.json": () =>
-              k(() => import(`./chunk~684fc3a48f.js`), [], import.meta.url),
+              A(() => import(`./chunk~684fc3a48f.js`), [], import.meta.url),
             "../../../shared/localization/sales/sales_danish.json": () =>
-              k(() => import(`./chunk~478dcdfd50.js`), [], import.meta.url),
+              A(() => import(`./chunk~478dcdfd50.js`), [], import.meta.url),
             "../../../shared/localization/sales/sales_dutch.json": () =>
-              k(() => import(`./chunk~07af9aa5c9.js`), [], import.meta.url),
+              A(() => import(`./chunk~07af9aa5c9.js`), [], import.meta.url),
             "../../../shared/localization/sales/sales_english.json": () =>
-              k(() => import(`./chunk~467c065f96.js`), [], import.meta.url),
+              A(() => import(`./chunk~467c065f96.js`), [], import.meta.url),
             "../../../shared/localization/sales/sales_finnish.json": () =>
-              k(() => import(`./chunk~17f8e94605.js`), [], import.meta.url),
+              A(() => import(`./chunk~17f8e94605.js`), [], import.meta.url),
             "../../../shared/localization/sales/sales_french.json": () =>
-              k(() => import(`./chunk~0d8952bf3a.js`), [], import.meta.url),
+              A(() => import(`./chunk~0d8952bf3a.js`), [], import.meta.url),
             "../../../shared/localization/sales/sales_german.json": () =>
-              k(() => import(`./chunk~4cde817ea0.js`), [], import.meta.url),
+              A(() => import(`./chunk~4cde817ea0.js`), [], import.meta.url),
             "../../../shared/localization/sales/sales_greek.json": () =>
-              k(() => import(`./chunk~eadaa09f2d.js`), [], import.meta.url),
+              A(() => import(`./chunk~eadaa09f2d.js`), [], import.meta.url),
             "../../../shared/localization/sales/sales_hungarian.json": () =>
-              k(() => import(`./chunk~c3cd1630c5.js`), [], import.meta.url),
+              A(() => import(`./chunk~c3cd1630c5.js`), [], import.meta.url),
             "../../../shared/localization/sales/sales_indonesian.json": () =>
-              k(() => import(`./chunk~f01fd3cdae.js`), [], import.meta.url),
+              A(() => import(`./chunk~f01fd3cdae.js`), [], import.meta.url),
             "../../../shared/localization/sales/sales_italian.json": () =>
-              k(() => import(`./chunk~7530843e6f.js`), [], import.meta.url),
+              A(() => import(`./chunk~7530843e6f.js`), [], import.meta.url),
             "../../../shared/localization/sales/sales_japanese.json": () =>
-              k(() => import(`./chunk~8c1b5f00ab.js`), [], import.meta.url),
+              A(() => import(`./chunk~8c1b5f00ab.js`), [], import.meta.url),
             "../../../shared/localization/sales/sales_koreana.json": () =>
-              k(() => import(`./chunk~5dd04956c2.js`), [], import.meta.url),
+              A(() => import(`./chunk~5dd04956c2.js`), [], import.meta.url),
             "../../../shared/localization/sales/sales_latam.json": () =>
-              k(() => import(`./chunk~cd7cbec106.js`), [], import.meta.url),
+              A(() => import(`./chunk~cd7cbec106.js`), [], import.meta.url),
             "../../../shared/localization/sales/sales_malay.json": () =>
-              k(() => import(`./chunk~19e4851e4a.js`), [], import.meta.url),
+              A(() => import(`./chunk~19e4851e4a.js`), [], import.meta.url),
             "../../../shared/localization/sales/sales_norwegian.json": () =>
-              k(() => import(`./chunk~cead22bc95.js`), [], import.meta.url),
+              A(() => import(`./chunk~cead22bc95.js`), [], import.meta.url),
             "../../../shared/localization/sales/sales_polish.json": () =>
-              k(() => import(`./chunk~59fe5ba68d.js`), [], import.meta.url),
+              A(() => import(`./chunk~59fe5ba68d.js`), [], import.meta.url),
             "../../../shared/localization/sales/sales_portuguese.json": () =>
-              k(() => import(`./chunk~4ce4f00e1d.js`), [], import.meta.url),
+              A(() => import(`./chunk~4ce4f00e1d.js`), [], import.meta.url),
             "../../../shared/localization/sales/sales_romanian.json": () =>
-              k(() => import(`./chunk~396e8e03ab.js`), [], import.meta.url),
+              A(() => import(`./chunk~396e8e03ab.js`), [], import.meta.url),
             "../../../shared/localization/sales/sales_russian.json": () =>
-              k(() => import(`./chunk~b90af23307.js`), [], import.meta.url),
+              A(() => import(`./chunk~b90af23307.js`), [], import.meta.url),
             "../../../shared/localization/sales/sales_sc_schinese.json": () =>
-              k(() => import(`./chunk~62f4ec6297.js`), [], import.meta.url),
+              A(() => import(`./chunk~62f4ec6297.js`), [], import.meta.url),
             "../../../shared/localization/sales/sales_schinese.json": () =>
-              k(() => import(`./chunk~fd02ec7ab8.js`), [], import.meta.url),
+              A(() => import(`./chunk~fd02ec7ab8.js`), [], import.meta.url),
             "../../../shared/localization/sales/sales_spanish.json": () =>
-              k(() => import(`./chunk~5b296efd25.js`), [], import.meta.url),
+              A(() => import(`./chunk~5b296efd25.js`), [], import.meta.url),
             "../../../shared/localization/sales/sales_swedish.json": () =>
-              k(() => import(`./chunk~c2dd4b566b.js`), [], import.meta.url),
+              A(() => import(`./chunk~c2dd4b566b.js`), [], import.meta.url),
             "../../../shared/localization/sales/sales_tchinese.json": () =>
-              k(() => import(`./chunk~8eb6adf994.js`), [], import.meta.url),
+              A(() => import(`./chunk~8eb6adf994.js`), [], import.meta.url),
             "../../../shared/localization/sales/sales_thai.json": () =>
-              k(() => import(`./chunk~d1918a051e.js`), [], import.meta.url),
+              A(() => import(`./chunk~d1918a051e.js`), [], import.meta.url),
             "../../../shared/localization/sales/sales_turkish.json": () =>
-              k(() => import(`./chunk~151ab2fec5.js`), [], import.meta.url),
+              A(() => import(`./chunk~151ab2fec5.js`), [], import.meta.url),
             "../../../shared/localization/sales/sales_ukrainian.json": () =>
-              k(() => import(`./chunk~ec9b4ec76d.js`), [], import.meta.url),
+              A(() => import(`./chunk~ec9b4ec76d.js`), [], import.meta.url),
             "../../../shared/localization/sales/sales_vietnamese.json": () =>
-              k(() => import(`./chunk~bf026fe6b0.js`), [], import.meta.url),
+              A(() => import(`./chunk~bf026fe6b0.js`), [], import.meta.url),
           }),
           `../../../shared/localization/sales/sales_${a}.json`,
           7,
@@ -2314,79 +2306,79 @@ async function Kn(e) {
         L(
           Object.assign({
             "../localization/main_arabic.json": () =>
-              k(() => import(`./chunk~a1afcc6b49.js`), [], import.meta.url),
+              A(() => import(`./chunk~a1afcc6b49.js`), [], import.meta.url),
             "../localization/main_brazilian.json": () =>
-              k(() => import(`./chunk~efce32a0fd.js`), [], import.meta.url),
+              A(() => import(`./chunk~efce32a0fd.js`), [], import.meta.url),
             "../localization/main_bulgarian.json": () =>
-              k(() => import(`./chunk~a0c563b312.js`), [], import.meta.url),
+              A(() => import(`./chunk~a0c563b312.js`), [], import.meta.url),
             "../localization/main_czech.json": () =>
-              k(() => import(`./chunk~86e73de564.js`), [], import.meta.url),
+              A(() => import(`./chunk~86e73de564.js`), [], import.meta.url),
             "../localization/main_danish.json": () =>
-              k(() => import(`./chunk~8ed5a1f992.js`), [], import.meta.url),
+              A(() => import(`./chunk~8ed5a1f992.js`), [], import.meta.url),
             "../localization/main_dutch.json": () =>
-              k(() => import(`./chunk~c177c2c91d.js`), [], import.meta.url),
+              A(() => import(`./chunk~c177c2c91d.js`), [], import.meta.url),
             "../localization/main_english.json": () =>
-              k(() => import(`./chunk~fbc9faf024.js`), [], import.meta.url),
+              A(() => import(`./chunk~fbc9faf024.js`), [], import.meta.url),
             "../localization/main_finnish.json": () =>
-              k(() => import(`./chunk~2985c8f3da.js`), [], import.meta.url),
+              A(() => import(`./chunk~2985c8f3da.js`), [], import.meta.url),
             "../localization/main_french.json": () =>
-              k(() => import(`./chunk~3fa8b7849a.js`), [], import.meta.url),
+              A(() => import(`./chunk~3fa8b7849a.js`), [], import.meta.url),
             "../localization/main_german.json": () =>
-              k(() => import(`./chunk~897d980c88.js`), [], import.meta.url),
+              A(() => import(`./chunk~897d980c88.js`), [], import.meta.url),
             "../localization/main_greek.json": () =>
-              k(() => import(`./chunk~d4f65e6d28.js`), [], import.meta.url),
+              A(() => import(`./chunk~d4f65e6d28.js`), [], import.meta.url),
             "../localization/main_hungarian.json": () =>
-              k(() => import(`./chunk~2f837a1fa1.js`), [], import.meta.url),
+              A(() => import(`./chunk~2f837a1fa1.js`), [], import.meta.url),
             "../localization/main_indonesian.json": () =>
-              k(() => import(`./chunk~cd202e69b5.js`), [], import.meta.url),
+              A(() => import(`./chunk~cd202e69b5.js`), [], import.meta.url),
             "../localization/main_italian.json": () =>
-              k(() => import(`./chunk~34938c270d.js`), [], import.meta.url),
+              A(() => import(`./chunk~34938c270d.js`), [], import.meta.url),
             "../localization/main_japanese.json": () =>
-              k(() => import(`./chunk~359677a3c7.js`), [], import.meta.url),
+              A(() => import(`./chunk~359677a3c7.js`), [], import.meta.url),
             "../localization/main_koreana.json": () =>
-              k(() => import(`./chunk~15f48863a2.js`), [], import.meta.url),
+              A(() => import(`./chunk~15f48863a2.js`), [], import.meta.url),
             "../localization/main_latam.json": () =>
-              k(() => import(`./chunk~826d3b5250.js`), [], import.meta.url),
+              A(() => import(`./chunk~826d3b5250.js`), [], import.meta.url),
             "../localization/main_malay.json": () =>
-              k(() => import(`./chunk~1865eab4be.js`), [], import.meta.url),
+              A(() => import(`./chunk~1865eab4be.js`), [], import.meta.url),
             "../localization/main_norwegian.json": () =>
-              k(() => import(`./chunk~0f3103bc69.js`), [], import.meta.url),
+              A(() => import(`./chunk~0f3103bc69.js`), [], import.meta.url),
             "../localization/main_polish.json": () =>
-              k(() => import(`./chunk~d757c1664f.js`), [], import.meta.url),
+              A(() => import(`./chunk~d757c1664f.js`), [], import.meta.url),
             "../localization/main_portuguese.json": () =>
-              k(() => import(`./chunk~e45f96fdb3.js`), [], import.meta.url),
+              A(() => import(`./chunk~e45f96fdb3.js`), [], import.meta.url),
             "../localization/main_romanian.json": () =>
-              k(() => import(`./chunk~6bfef4da5d.js`), [], import.meta.url),
+              A(() => import(`./chunk~6bfef4da5d.js`), [], import.meta.url),
             "../localization/main_russian.json": () =>
-              k(() => import(`./chunk~f6efdfaf9b.js`), [], import.meta.url),
+              A(() => import(`./chunk~f6efdfaf9b.js`), [], import.meta.url),
             "../localization/main_schinese.json": () =>
-              k(() => import(`./chunk~e325844ad5.js`), [], import.meta.url),
+              A(() => import(`./chunk~e325844ad5.js`), [], import.meta.url),
             "../localization/main_spanish.json": () =>
-              k(() => import(`./chunk~2d97981d2c.js`), [], import.meta.url),
+              A(() => import(`./chunk~2d97981d2c.js`), [], import.meta.url),
             "../localization/main_swedish.json": () =>
-              k(() => import(`./chunk~a18566ab59.js`), [], import.meta.url),
+              A(() => import(`./chunk~a18566ab59.js`), [], import.meta.url),
             "../localization/main_tchinese.json": () =>
-              k(() => import(`./chunk~a7cc5d09d2.js`), [], import.meta.url),
+              A(() => import(`./chunk~a7cc5d09d2.js`), [], import.meta.url),
             "../localization/main_thai.json": () =>
-              k(() => import(`./chunk~378a998550.js`), [], import.meta.url),
+              A(() => import(`./chunk~378a998550.js`), [], import.meta.url),
             "../localization/main_turkish.json": () =>
-              k(() => import(`./chunk~454f02dbb5.js`), [], import.meta.url),
+              A(() => import(`./chunk~454f02dbb5.js`), [], import.meta.url),
             "../localization/main_ukrainian.json": () =>
-              k(() => import(`./chunk~1c557f5550.js`), [], import.meta.url),
+              A(() => import(`./chunk~1c557f5550.js`), [], import.meta.url),
             "../localization/main_vietnamese.json": () =>
-              k(() => import(`./chunk~312af0dfee.js`), [], import.meta.url),
+              A(() => import(`./chunk~312af0dfee.js`), [], import.meta.url),
           }),
           `../localization/main_${a}.json`,
           3,
         ),
-        D.Ready(),
+        ne.Ready(),
       ]),
       s = { ...o.default };
-    (j.InitFromObjects(i, s), j.AddTokens(t, e), j.AddTokens(n, r));
+    (M.InitFromObjects(i, s), M.AddTokens(t, e), M.AddTokens(n, r));
   } else
-    (j.InitFromObjects(i, null), j.AddTokens(t, null), j.AddTokens(n, null));
+    (M.InitFromObjects(i, null), M.AddTokens(t, null), M.AddTokens(n, null));
 }
-function qn(e, n, r) {
-  (t(n === `manifest`, `Expected manifest not "${n}"`), j.InitDirect(r));
+function qn(e, t, n) {
+  (p(t === `manifest`, `Expected manifest not "${t}"`), M.InitDirect(n));
 }
 window.LocalizationManifestReady = qn;

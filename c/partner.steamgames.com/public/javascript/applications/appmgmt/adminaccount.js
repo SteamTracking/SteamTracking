@@ -1,4 +1,4 @@
-import { _, _, _ } from "./chunk~de7f2df91c.js";
+import { _, _ } from "./chunk~de7f2df91c.js";
 import { _ } from "./chunk~ede3e357a2.js";
 import { _, _ } from "./chunk~70c16cc80c.js";
 import { _ } from "./chunk~f4e4ed5c17.js";
@@ -12,8 +12,7 @@ var _ = class _ {
     return ((_.s_Singleton ||= new _()), _.s_Singleton);
   }
   constructor() {
-    let _ = _(`promotion_operation_token`, `application_config`);
-    this.m_steamInterface = _(new _(_.WEBAPI_BASE_URL, _));
+    this.m_steamInterface = _(new _(_.WEBAPI_BASE_URL));
   }
 };
 function _() {

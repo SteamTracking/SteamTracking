@@ -13,7 +13,7 @@ import { _ } from "./chunk~eefd71512b.js";
 import { _ } from "./chunk~e867464c75.js";
 import { _ } from "./chunk~521597d5f9.js";
 import { _ } from "./chunk~593a6b8ddc.js";
-import { _, _, _, _ } from "./chunk~2f8c67b4de.js";
+import { _, _, _ } from "./chunk~2f8c67b4de.js";
 import { _, _, _, _ } from "./chunk~7b4b9eb713.js";
 import { _ } from "./chunk~0278ae6236.js";
 import { _, _ } from "./chunk~90b9831ad2.js";
@@ -28085,8 +28085,7 @@ function _(_) {
         ? ((_ = _(`#Sale_SectionLink_BrowseAll`)),
           (_ = _(_, `SaleSectionLabelLinkButton`)))
         : _(_) === `deck_topplayed` &&
-          ((_ = _(`#EventBrowse_MoreEventsBtn`)),
-          (_ = _(_, `SaleSectionLabelLinkButton`))),
+          ((_ = _(`#EventBrowse_MoreEventsBtn`)), (_ = !0)),
     {
       strLinkButtonLabel: _,
       strLinkButtonClasses: _,

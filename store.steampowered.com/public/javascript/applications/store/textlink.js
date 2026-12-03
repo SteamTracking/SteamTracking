@@ -3,7 +3,7 @@
 
 import { r as e } from "./chunk~f025431ab0.js";
 import { It as t, dt as n } from "./chunk~01cfc309bf.js";
-import { Ca as r, Ma as i, Pa as a, ex as o, ya as s } from "./main.js";
+import { Fa as r, Na as i, ba as a, rx as o, wa as s } from "./main.js";
 t();
 var c = e({
     TextLink: () => l,
@@ -34,20 +34,20 @@ var c = e({
   _ = n();
 function v(e) {
   let { underline: t = `auto`, ...n } = e,
-    a = i({ ...n, underline: t, className: l }, y);
-  return (0, _.jsx)(r, { ...a });
+    r = i({ ...n, underline: t, className: l }, y);
+  return (0, _.jsx)(s, { ...r });
 }
-var y = [...s, { prop: `underline`, className: (e) => c[`Underline-${e}`] }];
+var y = [...a, { prop: `underline`, className: (e) => c[`Underline-${e}`] }];
 function b(e) {
-  let { underline: t = `auto`, focusable: n, navProps: r, ...s } = e,
+  let { underline: t = `auto`, focusable: n, navProps: a, ...s } = e,
     c = o(),
-    l = n ?? r?.focusable ?? !!s.onClick,
+    l = n ?? a?.focusable ?? !!s.onClick,
     d = (0, _.jsx)(`span`, {
       role: `button`,
       ...i({ ...s, underline: t, className: u }, y),
     });
-  return c && (l || r)
-    ? (0, _.jsx)(a, { ...(r || {}), focusable: l, children: d })
+  return c && (l || a)
+    ? (0, _.jsx)(r, { ...(a || {}), focusable: l, children: d })
     : d;
 }
 export { b as n, v as t };

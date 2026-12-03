@@ -26,67 +26,67 @@ import { r as oe } from "./chunk~a243b6a34b.js";
 import { a as se } from "./chunk~a7c5e71e12.js";
 import { n as ce, r as le, t as v } from "./chunk~379edc388d.js";
 import {
-  AS as ue,
+  Au as ue,
   Ax as de,
-  Cb as fe,
-  Dx as pe,
-  Eb as me,
-  Eu as he,
-  Jo as ge,
-  Jr as y,
-  Kn as _e,
-  Kr as ve,
-  Ks as ye,
-  Lr as be,
-  Nu as xe,
-  Pc as b,
-  Sy as Se,
-  Tu as Ce,
-  Tx as we,
-  Vc as x,
-  Vr as Te,
-  Wn as Ee,
-  Zu as S,
+  Br as fe,
+  Cx as pe,
+  Db as me,
+  Dx as he,
+  Eb as ge,
+  Ey as _e,
+  Gc as y,
+  Gn as ve,
+  Hr as ye,
+  Lu as be,
+  Mx as b,
+  NS as xe,
+  Nx as Se,
+  Ox as Ce,
+  Rc as x,
+  Rr as we,
+  S as Te,
+  Ty as Ee,
+  Xs as De,
+  Yr as S,
+  Zo as Oe,
   _S as C,
-  bx as De,
-  cS as w,
-  co as Oe,
-  dS as T,
-  db as ke,
-  ds as Ae,
-  fS as E,
+  _t as ke,
+  au as w,
+  bS as T,
+  bl as Ae,
+  dS as E,
+  do as je,
+  fS as Me,
   gS as D,
-  gl as je,
-  gt as Me,
   hS as O,
-  ib as k,
-  kx as Ne,
-  lS as Pe,
-  mS as A,
-  ol as j,
-  oo as Fe,
-  ox as Ie,
-  pS as M,
-  tu as N,
-  vS as P,
-  vx as F,
-  wb as Le,
-  wx as Re,
-  x as ze,
-  xy as Be,
-  zr as Ve,
+  kb as Ne,
+  ku as Pe,
+  lo as Fe,
+  lx as Ie,
+  mS as k,
+  mb as Le,
+  ms as Re,
+  qn as ze,
+  qr as Be,
+  sb as A,
+  td as j,
+  ul as M,
+  vS as N,
+  xS as P,
+  xx as F,
+  yS as I,
 } from "./main.js";
-import { t as He } from "./chunk~65d992238f.js";
-import { t as Ue } from "./chunk~0411c935a1.js";
-import { n as We, t as Ge } from "./chunk~a952f596c4.js";
-import { t as Ke } from "./chunk~c20130a1f0.js";
-var I = e(i(), 1),
-  qe = class e extends I.Message {
+import { t as Ve } from "./chunk~65d992238f.js";
+import { t as He } from "./chunk~0411c935a1.js";
+import { n as Ue, t as We } from "./chunk~a952f596c4.js";
+import { t as Ge } from "./chunk~c20130a1f0.js";
+var L = e(i(), 1),
+  Ke = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.country_code || T(e.M()),
-        I.Message.initialize(this, t, 0, -1, void 0, null));
+        e.prototype.country_code || k(e.M()),
+        L.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -95,58 +95,58 @@ var I = e(i(), 1),
         (e.sm_m ||= {
           proto: e,
           fields: {
-            country_code: { n: 1, br: A.readString, bw: P.writeString },
-            context: { n: 2, c: Re },
-            data_request: { n: 3, c: we },
-            start_date: { n: 4, br: A.readUint32, bw: P.writeUint32 },
-            page_start: { n: 5, br: A.readInt32, bw: P.writeInt32 },
-            page_count: { n: 6, d: 20, br: A.readInt32, bw: P.writeInt32 },
+            country_code: { n: 1, br: C.readString, bw: P.writeString },
+            context: { n: 2, c: he },
+            data_request: { n: 3, c: Ce },
+            start_date: { n: 4, br: C.readUint32, bw: P.writeUint32 },
+            page_start: { n: 5, br: C.readInt32, bw: P.writeInt32 },
+            page_count: { n: 6, d: 20, br: C.readInt32, bw: P.writeInt32 },
           },
         }),
         e.sm_m
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= O(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= N(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return C(e.M(), t, n);
+      return T(e.M(), t, n);
     }
     static fromObject(t) {
-      return M(e.M(), t);
+      return D(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return E(e.MBF(), t, n);
+      return O(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      D(e.M(), t, n);
+      I(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CStoreTopSellers_GetWeeklyTopSellers_Request`;
     }
   },
-  Je = class e extends I.Message {
+  qe = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.start_date || T(e.M()),
-        I.Message.initialize(this, t, 0, -1, [2], null));
+        e.prototype.start_date || k(e.M()),
+        L.Message.initialize(this, t, 0, -1, [2], null));
     }
     static sm_m;
     static sm_mbf;
@@ -155,55 +155,55 @@ var I = e(i(), 1),
         (e.sm_m ||= {
           proto: e,
           fields: {
-            start_date: { n: 1, br: A.readUint32, bw: P.writeUint32 },
-            ranks: { n: 2, c: Ye, r: !0, q: !0 },
-            next_page_start: { n: 3, br: A.readInt32, bw: P.writeInt32 },
+            start_date: { n: 1, br: C.readUint32, bw: P.writeUint32 },
+            ranks: { n: 2, c: Je, r: !0, q: !0 },
+            next_page_start: { n: 3, br: C.readInt32, bw: P.writeInt32 },
           },
         }),
         e.sm_m
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= O(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= N(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return C(e.M(), t, n);
+      return T(e.M(), t, n);
     }
     static fromObject(t) {
-      return M(e.M(), t);
+      return D(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return E(e.MBF(), t, n);
+      return O(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      D(e.M(), t, n);
+      I(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CStoreTopSellers_GetWeeklyTopSellers_Response`;
     }
   },
-  Ye = class e extends I.Message {
+  Je = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.rank || T(e.M()),
-        I.Message.initialize(this, t, 0, -1, void 0, null));
+        e.prototype.rank || k(e.M()),
+        L.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -212,58 +212,58 @@ var I = e(i(), 1),
         (e.sm_m ||= {
           proto: e,
           fields: {
-            rank: { n: 1, br: A.readInt32, bw: P.writeInt32 },
-            appid: { n: 2, br: A.readInt32, bw: P.writeInt32 },
-            item: { n: 3, c: pe },
-            last_week_rank: { n: 4, br: A.readInt32, bw: P.writeInt32 },
-            consecutive_weeks: { n: 5, br: A.readInt32, bw: P.writeInt32 },
-            first_top100: { n: 6, br: A.readBool, bw: P.writeBool },
+            rank: { n: 1, br: C.readInt32, bw: P.writeInt32 },
+            appid: { n: 2, br: C.readInt32, bw: P.writeInt32 },
+            item: { n: 3, c: de },
+            last_week_rank: { n: 4, br: C.readInt32, bw: P.writeInt32 },
+            consecutive_weeks: { n: 5, br: C.readInt32, bw: P.writeInt32 },
+            first_top100: { n: 6, br: C.readBool, bw: P.writeBool },
           },
         }),
         e.sm_m
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= O(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= N(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return C(e.M(), t, n);
+      return T(e.M(), t, n);
     }
     static fromObject(t) {
-      return M(e.M(), t);
+      return D(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return E(e.MBF(), t, n);
+      return O(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      D(e.M(), t, n);
+      I(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CStoreTopSellers_GetWeeklyTopSellers_Response_TopSellersRank`;
     }
   },
-  Xe = class e extends I.Message {
+  Ye = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.language || T(e.M()),
-        I.Message.initialize(this, t, 0, -1, void 0, null));
+        e.prototype.language || k(e.M()),
+        L.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -271,52 +271,52 @@ var I = e(i(), 1),
       return (
         (e.sm_m ||= {
           proto: e,
-          fields: { language: { n: 1, br: A.readString, bw: P.writeString } },
+          fields: { language: { n: 1, br: C.readString, bw: P.writeString } },
         }),
         e.sm_m
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= O(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= N(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return C(e.M(), t, n);
+      return T(e.M(), t, n);
     }
     static fromObject(t) {
-      return M(e.M(), t);
+      return D(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return E(e.MBF(), t, n);
+      return O(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      D(e.M(), t, n);
+      I(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CStoreTopSellers_GetCountryList_Request`;
     }
   },
-  Ze = class e extends I.Message {
+  Xe = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.countries || T(e.M()),
-        I.Message.initialize(this, t, 0, -1, [1], null));
+        e.prototype.countries || k(e.M()),
+        L.Message.initialize(this, t, 0, -1, [1], null));
     }
     static sm_m;
     static sm_mbf;
@@ -324,52 +324,52 @@ var I = e(i(), 1),
       return (
         (e.sm_m ||= {
           proto: e,
-          fields: { countries: { n: 1, c: Qe, r: !0, q: !0 } },
+          fields: { countries: { n: 1, c: Ze, r: !0, q: !0 } },
         }),
         e.sm_m
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= O(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= N(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return C(e.M(), t, n);
+      return T(e.M(), t, n);
     }
     static fromObject(t) {
-      return M(e.M(), t);
+      return D(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return E(e.MBF(), t, n);
+      return O(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      D(e.M(), t, n);
+      I(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CStoreTopSellers_GetCountryList_Response`;
     }
   },
-  Qe = class e extends I.Message {
+  Ze = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.country_code || T(e.M()),
-        I.Message.initialize(this, t, 0, -1, void 0, null));
+        e.prototype.country_code || k(e.M()),
+        L.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -378,55 +378,55 @@ var I = e(i(), 1),
         (e.sm_m ||= {
           proto: e,
           fields: {
-            country_code: { n: 1, br: A.readString, bw: P.writeString },
-            name: { n: 2, br: A.readString, bw: P.writeString },
+            country_code: { n: 1, br: C.readString, bw: P.writeString },
+            name: { n: 2, br: C.readString, bw: P.writeString },
           },
         }),
         e.sm_m
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= O(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= N(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return C(e.M(), t, n);
+      return T(e.M(), t, n);
     }
     static fromObject(t) {
-      return M(e.M(), t);
+      return D(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return E(e.MBF(), t, n);
+      return O(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      D(e.M(), t, n);
+      I(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CStoreTopSellers_GetCountryList_Response_Country`;
     }
   },
-  $e;
+  Qe;
 (function (e) {
   function t(e, t, n) {
     return e.SendMsg(
       `StoreTopSellers.GetWeeklyTopSellers#1`,
-      de(qe, t, n),
-      Je,
+      Se(Ke, t, n),
+      qe,
       {
         bConstMethod: !0,
         ePrivilege: 2,
@@ -437,7 +437,7 @@ var I = e(i(), 1),
   }
   e.GetWeeklyTopSellers = t;
   function n(e, t, n) {
-    return e.SendMsg(`StoreTopSellers.GetCountryList#1`, de(Xe, t, n), Ze, {
+    return e.SendMsg(`StoreTopSellers.GetCountryList#1`, Se(Ye, t, n), Xe, {
       bConstMethod: !0,
       ePrivilege: 0,
       eWebAPIKeyRequirement: 1,
@@ -445,9 +445,9 @@ var I = e(i(), 1),
     });
   }
   e.GetCountryList = n;
-})(($e ||= {}));
-var et = 20,
-  tt = class e {
+})((Qe ||= {}));
+var $e = 20,
+  et = class e {
     m_WebAPI;
     m_Storage;
     m_promiseInitialize;
@@ -482,9 +482,9 @@ var et = 20,
             this.m_rgCountryList.dtTimeStored + e.k_nCountryListMaxCacheTime <
               Date.now())
         ) {
-          let e = Ne.Init(Xe);
+          let e = b.Init(Ye);
           e.Body().set_language(F.LANGUAGE);
-          let n = await $e.GetCountryList(
+          let n = await Qe.GetCountryList(
             this.m_WebAPI.GetServiceTransport(),
             e,
           );
@@ -513,7 +513,7 @@ var et = 20,
     }
     ValidateCountryCode(e) {
       return (
-        Pe(this.m_rgCountryList, `Country list should already be loaded`),
+        Me(this.m_rgCountryList, `Country list should already be loaded`),
         this.m_rgCountryList.rgCountryCodes.find((t) => t.country_code == e)
           ? e
           : ``
@@ -524,13 +524,13 @@ var et = 20,
     }
     async LoadCurrentWeekStart(e, t) {
       let n = this.ValidateCountryCode(t),
-        r = Ne.Init(qe);
-      (Ce(r),
-        he(r, ft),
+        r = b.Init(Ke);
+      (Pe(r),
+        ue(r, dt),
         n && r.Body().set_country_code(n),
         e && r.Body().set_start_date(e),
-        r.Body().set_page_count(et));
-      let i = await $e.GetWeeklyTopSellers(
+        r.Body().set_page_count($e));
+      let i = await Qe.GetWeeklyTopSellers(
         this.m_WebAPI.GetAnonymousServiceTransport(),
         r,
       );
@@ -538,10 +538,10 @@ var et = 20,
       return i.Body().start_date();
     }
   },
-  nt = `TopSellers`;
-function rt(e, t) {
+  tt = `TopSellers`;
+function nt(e, t) {
   let { data: n } = c({
-    queryKey: [nt, `Initialization`],
+    queryKey: [tt, `Initialization`],
     queryFn: () =>
       e
         .Initialize(t)
@@ -553,21 +553,21 @@ function rt(e, t) {
   });
   return n || { rtCurrentWeek: void 0, bCountryListInitialized: !1 };
 }
-function it(e) {
+function rt(e) {
   let t = 50;
   return (e < 2009 ? (t = 5) : e < 2014 ? (t = 10) : e < 2018 && (t = 25), t);
 }
-var at = class {
+var it = class {
     m_WebAPI;
     constructor(e) {
       this.m_WebAPI = e;
     }
     async LoadTopMonthlyReleases(e, t) {
-      let n = Ne.Init(m),
+      let n = b.Init(m),
         r = new Date(e, t, 15);
       (n.Body().set_rtime_month(Math.floor(r.getTime() / 1e3)),
         n.Body().set_include_dlc(!0));
-      let i = it(e);
+      let i = rt(e);
       n.Body().set_top_results_limit(i);
       let a = await f.GetMonthTopAppReleases(
         this.m_WebAPI.GetAnonymousServiceTransport(),
@@ -581,21 +581,21 @@ var at = class {
       return a.Body().toObject();
     }
   },
-  ot = `useMonthlyTopRelease`;
-function st(e, t, n) {
+  at = `useMonthlyTopRelease`;
+function ot(e, t, n) {
   let { data: r } = c({
-    queryKey: [ot, t, n],
+    queryKey: [at, t, n],
     queryFn: () => e.LoadTopMonthlyReleases(t, n),
   });
   return r;
 }
-var ct = class {
+var st = class {
     m_WebAPI;
     constructor(e) {
       this.m_WebAPI = e;
     }
     async LoadTopYearlyReleases(e) {
-      let t = Ne.Init(p),
+      let t = b.Init(p),
         n = new Date(e, 1, 15);
       (t.Body().set_rtime_year(Math.floor(n.getTime() / 1e3)),
         t.Body().set_include_dlc(!0));
@@ -610,15 +610,15 @@ var ct = class {
       return (Ie.is_support && a.top_app_list.length, a);
     }
   },
-  lt = `useYearlyTopRelease`;
-function ut(e, t) {
+  ct = `useYearlyTopRelease`;
+function lt(e, t) {
   let { data: n } = c({
-    queryKey: [lt, t],
+    queryKey: [ct, t],
     queryFn: () => e.LoadTopYearlyReleases(t),
   });
   return n;
 }
-var dt = class {
+var ut = class {
     m_DynamicUserStore;
     m_TopSellersStore;
     m_TopMonthlyReleasesStore;
@@ -626,10 +626,10 @@ var dt = class {
     m_WebAPI;
     async Initialize(e, t) {
       ((this.m_WebAPI = e),
-        (this.m_TopSellersStore = new tt(this.m_WebAPI, t)),
-        (this.m_TopMonthlyReleasesStore = new at(this.m_WebAPI)),
-        (this.m_TopYearlyReleasesStore = new ct(this.m_WebAPI)),
-        (this.m_DynamicUserStore = await xe.Get().HintLoad()));
+        (this.m_TopSellersStore = new et(this.m_WebAPI, t)),
+        (this.m_TopMonthlyReleasesStore = new it(this.m_WebAPI)),
+        (this.m_TopYearlyReleasesStore = new st(this.m_WebAPI)),
+        (this.m_DynamicUserStore = await be.Get().HintLoad()));
     }
     get TopSellersStore() {
       return this.m_TopSellersStore;
@@ -644,7 +644,7 @@ var dt = class {
       return this.m_DynamicUserStore;
     }
   },
-  ft = {
+  dt = {
     include_basic_info: !0,
     include_assets: !0,
     include_trailers: !0,
@@ -654,25 +654,25 @@ var dt = class {
     include_screenshots: !0,
     include_tag_count: 20,
   },
-  L = `nWd1ELrYoe0-`,
-  pt = `_95V-lbT5PJ4-`,
-  mt = `PjNfTdZzbec-`,
-  ht = `z1BmGx-3eHc-`,
-  gt = `BI3ViiBatRs-`,
-  _t = `-WUQRSRopgQ-`,
-  vt = `K7jQn59eh0Q-`,
-  yt = `VORLVa89K8w-`,
-  bt = `WuFd3UO9Z8A-`,
-  xt = `-M2vGhTiIBQ-`,
-  St = `_6NF3vg0mDAs-`,
-  Ct = `Vp9bv89KEA4-`,
-  wt = `uI7wLN2bQiE-`,
-  Tt = `kGCpjDEp6bU-`,
-  R = `G32wdCdumF8-`,
-  Et = `QPPTxaWO3x0-`,
-  z = `_7dLEN2CpT-A-`,
-  Dt = `YXVaLgzPykw-`,
-  B = `kiJjoM-8Yio-`,
+  R = `nWd1ELrYoe0-`,
+  ft = `_95V-lbT5PJ4-`,
+  pt = `PjNfTdZzbec-`,
+  mt = `z1BmGx-3eHc-`,
+  ht = `BI3ViiBatRs-`,
+  gt = `-WUQRSRopgQ-`,
+  _t = `K7jQn59eh0Q-`,
+  vt = `VORLVa89K8w-`,
+  yt = `WuFd3UO9Z8A-`,
+  bt = `-M2vGhTiIBQ-`,
+  xt = `_6NF3vg0mDAs-`,
+  St = `Vp9bv89KEA4-`,
+  Ct = `uI7wLN2bQiE-`,
+  wt = `kGCpjDEp6bU-`,
+  z = `G32wdCdumF8-`,
+  Tt = `QPPTxaWO3x0-`,
+  B = `_7dLEN2CpT-A-`,
+  Et = `YXVaLgzPykw-`,
+  Dt = `kiJjoM-8Yio-`,
   V = `ncC-B6lB610-`,
   Ot = `YqWcdxOb1HQ-`,
   kt = `_9fTbvJQq5II-`,
@@ -683,17 +683,17 @@ var dt = class {
   K = `JFpy0tqsydo-`,
   q = e(r()),
   J = e(re()),
-  At = e(Ue()),
+  At = e(He()),
   jt = `_2eSm1Y7y2zQ-`,
   Mt = `jV834OQRLIM-`,
   Y = o();
 function Nt(e) {
   let { toolTipContent: t } = e,
     n = Pt({ ...e });
-  return (0, Y.jsx)(y, {
+  return (0, Y.jsx)(S, {
     toolTipContent: t,
     children: (0, Y.jsx)(`div`, {
-      className: b(jt),
+      className: x(jt),
       onClick: (e) => n(e, { bDisableMouseOverlay: !0, bAlwaysOnTop: !0 }),
       children: (0, Y.jsx)(Fe, { color: `#c6d4df` }),
     }),
@@ -703,7 +703,7 @@ function Pt(e) {
   return (0, q.useCallback)(
     (t, n) => {
       let r = (0, Y.jsx)(Ft, { ...e });
-      be(r, t, n);
+      we(r, t, n);
     },
     [e],
   );
@@ -728,8 +728,8 @@ function Ft(e) {
     ),
     l = (0, q.useMemo)(() => {
       if (!J.default.locales().includes(`YearMonthPickerContextMenu`)) {
-        let e = Array.from({ length: 12 }, (e, t) => ke(new Date(2020, t, 1))),
-          t = Array.from({ length: 12 }, (e, t) => me(new Date(2020, t, 1)));
+        let e = Array.from({ length: 12 }, (e, t) => Le(new Date(2020, t, 1))),
+          t = Array.from({ length: 12 }, (e, t) => Ne(new Date(2020, t, 1)));
         J.default.defineLocale(`YearMonthPickerContextMenu`, {
           months: e,
           monthsShort: t,
@@ -737,9 +737,9 @@ function Ft(e) {
       }
       return (0, J.default)().clone().locale(`YearMonthPickerContextMenu`);
     }, []);
-  return (0, Y.jsx)(Ve, {
+  return (0, Y.jsx)(fe, {
     refInstance: a,
-    children: (0, Y.jsx)(Te, {
+    children: (0, Y.jsx)(ye, {
       onSelected: () => {},
       className: Mt,
       children: (0, Y.jsx)(`div`, {
@@ -781,18 +781,18 @@ function Wt(e) {
       let e = 0,
         n = [...t];
       for (; n.length < 25;) (n.push(t[e % t.length]), e++);
-      return n.map((e) => N.Get().GetApp(e)).filter(Boolean);
+      return n.map((e) => w.Get().GetApp(e)).filter(Boolean);
     }, [t]);
   return (0, Y.jsxs)(Y.Fragment, {
     children: [
       (0, Y.jsx)(`div`, {
-        className: b({ [It]: !0, [Ht]: i, [Lt]: a, [zt]: !r }),
+        className: x({ [It]: !0, [Ht]: i, [Lt]: a, [zt]: !r }),
         children: (0, Y.jsx)(`div`, {
           className: Vt,
           children: (0, Y.jsx)(`div`, {
             className: Rt,
             children: (0, Y.jsx)(`div`, {
-              className: b({
+              className: x({
                 [Bt]: !0,
                 [`Month${r}`]: !0,
                 [Ut]: o.length <= 10,
@@ -934,8 +934,8 @@ function en(e, t, n, r, i, a, o, s) {
     });
 }
 function tn(e, t, n, r, i, a, o, s) {
-  if (De.logged_in) {
-    let c = xe.Get(),
+  if (pe.logged_in) {
+    let c = be.Get(),
       l = t.filter((e) => c.BIsGameWishlisted(e));
     l?.length > 0 &&
       e.jsondata.sale_sections.push({
@@ -974,7 +974,7 @@ function tn(e, t, n, r, i, a, o, s) {
     if (!s) {
       let t = n.filter((e) => {
         if (!c.BIsGameOwned(e)) {
-          let t = N.Get().GetApp(e);
+          let t = w.Get().GetApp(e);
           return c.BIsGameOwned(t.GetParentAppID());
         }
         return !1;
@@ -999,7 +999,7 @@ function tn(e, t, n, r, i, a, o, s) {
   }
 }
 function nn(e, t) {
-  let n = xe.Get(),
+  let n = be.Get(),
     r = [],
     i = [],
     a = [],
@@ -1017,7 +1017,7 @@ function nn(e, t) {
             : t[2]?.includes(c)
               ? o.push(c)
               : s.push(c);
-  return [...w(r), ...w(i), ...w(a), ...w(o), ...w(s)];
+  return [...E(r), ...E(i), ...E(a), ...E(o), ...E(s)];
 }
 function rn(e, t, n, r, i, a, o, s) {
   e.jsondata.sale_sections.push({
@@ -1103,7 +1103,7 @@ function sn(e) {
       facets: a,
     } = e,
     o = on(r, a, n, i, t),
-    s = ue(F.LANGUAGE);
+    s = xe(F.LANGUAGE);
   return o
     ? (0, Y.jsx)(ee, {
         eventModel: o,
@@ -1114,16 +1114,17 @@ function sn(e) {
     : o === null
       ? (0, Y.jsx)(`div`, {
           className: ae,
-          children: k(`#Error_ErrorCommunicatingWithNetwork`),
+          children: A(`#Error_ErrorCommunicatingWithNetwork`),
         })
-      : (0, Y.jsx)(ne, { string: k(`#Loading`), position: `center` });
+      : (0, Y.jsx)(ne, { string: A(`#Loading`), position: `center` });
 }
 function cn(e, t, n, r) {
   (0, q.useEffect)(() => {
     if (e == null && r != 1 && n) {
       let e = ln(n);
       e?.length > 0
-        ? N.Get()
+        ? w
+            .Get()
             .HintLoadStoreApps(e, oe)
             .then(() => t(e))
         : t([]);
@@ -1131,16 +1132,16 @@ function cn(e, t, n, r) {
   }, [r, n, e, t]);
 }
 function ln(e) {
-  let t = xe.Get(),
+  let t = be.Get(),
     n = e
       .filter((e) => {
         if (!t.BIsGameOwned(e)) {
-          let n = N.Get().GetApp(e);
+          let n = w.Get().GetApp(e);
           return n && n.BIsVisible() && t.BIsGameOwned(n.GetParentAppID());
         }
         return !1;
       })
-      .map((e) => N.Get().GetApp(e).GetParentAppID())
+      .map((e) => w.Get().GetApp(e).GetParentAppID())
       .filter(Boolean);
   return Array.from(new Set(n));
 }
@@ -1154,7 +1155,7 @@ function fn(e) {
 }
 function pn(e) {
   if (!e) return !1;
-  let t = S.SteamCharts(),
+  let t = j.SteamCharts(),
     n = dn(e);
   if (fn(n) == fn(t)) return !0;
   if (!n.startsWith(t)) return !1;
@@ -1192,13 +1193,13 @@ function X(e) {
     } = e,
     s = typeof t == `string` ? t : void 0;
   return pn(s)
-    ? (0, Y.jsx)(je, {
+    ? (0, Y.jsx)(Ae, {
         href: s,
-        className: b(i, hn(s, !!n) ? r : void 0),
+        className: x(i, hn(s, !!n) ? r : void 0),
         ...o,
         children: a,
       })
-    : (0, Y.jsx)(We, {
+    : (0, Y.jsx)(Ue, {
         to: t,
         exact: n,
         activeClassName: r,
@@ -1211,8 +1212,8 @@ function Z(e) {
   let { to: t, children: n, ...r } = e,
     i = typeof t == `string` ? t : void 0;
   return pn(i)
-    ? (0, Y.jsx)(je, { href: i, ...r, children: n })
-    : (0, Y.jsx)(Ge, { to: t, ...r, children: n });
+    ? (0, Y.jsx)(Ae, { href: i, ...r, children: n })
+    : (0, Y.jsx)(We, { to: t, ...r, children: n });
 }
 function gn(e) {
   let { salePageName: t, TopMonthlyReleasesStore: n } = e,
@@ -1223,7 +1224,7 @@ function gn(e) {
     i.getFullYear() < xn ||
     (i.getFullYear() == xn && i.getMonth() < Sn)
     ? (0, Y.jsx)(`div`, {
-        children: k(`#DateTimePicker_Fallback_Invalid_DateTime`),
+        children: A(`#DateTimePicker_Fallback_Invalid_DateTime`),
       })
     : (0, Y.jsx)(yn, {
         TopMonthlyReleasesStore: n,
@@ -1234,7 +1235,7 @@ function gn(e) {
 }
 var _n = { ...oe, apply_user_filters: !0 };
 function vn(e, t, n, r) {
-  let i = st(e, t, n),
+  let i = ot(e, t, n),
     a = (0, q.useMemo)(
       () =>
         i
@@ -1254,7 +1255,7 @@ function vn(e, t, n, r) {
         !i || o == 1
           ? []
           : i.top_dlc_releases
-              ?.filter((e) => !N.Get().BIsAppMissing(e.appid))
+              ?.filter((e) => !w.Get().BIsAppMissing(e.appid))
               .map((e) => e.appid),
       [i, o],
     ),
@@ -1266,7 +1267,7 @@ function vn(e, t, n, r) {
         t = [];
       return {
         rgFilteredCombinedAppsAndDLC: e
-          .filter((e) => !N.Get().BIsAppMissing(e.appid))
+          .filter((e) => !w.Get().BIsAppMissing(e.appid))
           .map((e) => {
             let n = e.app_release_rank;
             return (t[n] || (t[n] = []), t[n].push(e.appid), e.appid);
@@ -1301,21 +1302,21 @@ function yn(e) {
     }, [a]),
     cn(s, c, p, m),
     !u || m == 1 || !a || s == null || !l
-      ? (0, Y.jsxs)(x, {
-          className: L,
+      ? (0, Y.jsxs)(y, {
+          className: R,
           children: [
             (0, Y.jsx)(wn, { nMonth: r, nYear: n }),
-            (0, Y.jsx)(ne, { string: k(`#Loading`), position: `center` }),
+            (0, Y.jsx)(ne, { string: A(`#Loading`), position: `center` }),
           ],
         })
       : l.length == 0
-        ? (0, Y.jsxs)(x, {
-            className: L,
+        ? (0, Y.jsxs)(y, {
+            className: R,
             children: [
               (0, Y.jsx)(wn, { nMonth: r, nYear: n }),
               (0, Y.jsx)(`div`, {
-                className: pt,
-                children: k(
+                className: ft,
+                children: A(
                   u.bSQLError
                     ? `#Error_ErrorCommunicatingWithNetwork`
                     : `#SteamCharts_NewMonth_NoRelease`,
@@ -1323,8 +1324,8 @@ function yn(e) {
               }),
             ],
           })
-        : (0, Y.jsxs)(x, {
-            className: L,
+        : (0, Y.jsxs)(y, {
+            className: R,
             children: [
               (0, Y.jsx)(Wt, {
                 rgAppIDs: f,
@@ -1344,9 +1345,9 @@ function yn(e) {
   );
 }
 function bn(e, t) {
-  return k(
+  return A(
     `#SteamCharts_Monthly_Title_wMonthAndYear`,
-    k(`#Sale_Reservation_MonthNoun_` + (e + 1)),
+    A(`#Sale_Reservation_MonthNoun_` + (e + 1)),
     t,
   );
 }
@@ -1356,7 +1357,7 @@ var xn = 2003,
 function wn(e) {
   let { nMonth: t, nYear: n } = e,
     r = mn(),
-    i = _e() || Ee(window),
+    i = ze() || ve(window),
     a = _(),
     o = t > 0 ? n : n - 1,
     s = t > 0 ? t - 1 : 11,
@@ -1382,26 +1383,26 @@ function wn(e) {
     (0, Y.jsxs)(Y.Fragment, {
       children: [
         (0, Y.jsx)(`div`, {
-          className: b(yt, bt),
+          className: x(vt, yt),
           children: (0, Y.jsx)(`h1`, { children: bn(t, n) }),
         }),
         (0, Y.jsxs)(`div`, {
-          className: b(vt),
+          className: x(_t),
           children: [
-            k(`#SteamCharts_Monthly_SubTitle`, it(n)),
+            A(`#SteamCharts_Monthly_SubTitle`, rt(n)),
             (0, Y.jsx)(`br`, {}),
             (0, Y.jsx)(`span`, {
-              children: k(`#SteamCharts_Monthly_PublishSchedule`),
+              children: A(`#SteamCharts_Monthly_PublishSchedule`),
             }),
           ],
         }),
-        (0, Y.jsxs)(x, {
-          className: b(Ot),
+        (0, Y.jsxs)(y, {
+          className: x(Ot),
           children: [
-            (0, Y.jsx)(y, {
+            (0, Y.jsx)(S, {
               toolTipContent: bn(s, o),
               children: (0, Y.jsx)(`div`, {
-                className: b({ [H]: !0, [W]: !l }),
+                className: x({ [H]: !0, [W]: !l }),
                 children: l
                   ? (0, Y.jsx)(Z, {
                       to: l ? $.TopNewReleases(c) : void 0,
@@ -1420,10 +1421,10 @@ function wn(e) {
                     }),
               }),
             }),
-            (0, Y.jsx)(y, {
+            (0, Y.jsx)(S, {
               toolTipContent: bn(d, u),
               children: (0, Y.jsx)(`div`, {
-                className: b({ [H]: !0, [W]: !m }),
+                className: x({ [H]: !0, [W]: !m }),
                 children: m
                   ? (0, Y.jsx)(Z, {
                       to: $.TopNewReleases(f),
@@ -1443,7 +1444,7 @@ function wn(e) {
               }),
             }),
             (0, Y.jsx)(Nt, {
-              toolTipContent: k(`#SteamCharts_Monthly_Calendar`),
+              toolTipContent: A(`#SteamCharts_Monthly_Calendar`),
               minDate: Cn,
               maxDate: Gt(a),
               value: Math.floor(new Date(n, t, 15, 12, 0, 0).getTime() / 1e3),
@@ -1499,7 +1500,7 @@ function jn(e, t, n) {
   return (
     e >= kn &&
     e < i + 1 &&
-    (e != i || (n && De.is_support && An(t, On)) || An(t, Dn))
+    (e != i || (n && pe.is_support && An(t, On)) || An(t, Dn))
   );
 }
 function Mn(e, t) {
@@ -1516,7 +1517,7 @@ function Nn(e) {
     DynamicUserStore: r,
     children: i,
   } = e;
-  Ke(mt);
+  Ge(pt);
   let a = Pn(r),
     o = q.useMemo(() => ({ content_descriptors_excluded: a }), [a]),
     s = q.useRef(null);
@@ -1524,54 +1525,54 @@ function Nn(e) {
     q.useEffect(() => {
       s.current && s.current.NavTree()?.Activate(!0);
     }, []),
-    (0, Y.jsxs)(x, {
-      className: ht,
+    (0, Y.jsxs)(y, {
+      className: mt,
       navRef: s,
       children: [
         (0, Y.jsx)(`div`, {
-          className: Ct,
+          className: St,
           children: (0, Y.jsx)(`div`, {
-            className: wt,
-            children: (0, Y.jsxs)(x, {
-              className: Tt,
+            className: Ct,
+            children: (0, Y.jsxs)(y, {
+              className: wt,
               children: [
-                (0, Y.jsx)(x, {
-                  className: R,
+                (0, Y.jsx)(y, {
+                  className: z,
                   children: (0, Y.jsx)(`div`, {
-                    className: z,
+                    className: B,
                     children: (0, Y.jsxs)(X, {
                       to: $.Overview(),
                       exact: !0,
                       activeClassName: V,
                       children: [
                         (0, Y.jsx)(`span`, {
-                          className: b(void 0),
-                          children: (0, Y.jsx)(ge, {}),
+                          className: x(void 0),
+                          children: (0, Y.jsx)(Oe, {}),
                         }),
-                        k(`#SteamCharts_Menu_Overview`),
+                        A(`#SteamCharts_Menu_Overview`),
                       ],
                     }),
                   }),
                 }),
-                (0, Y.jsx)(j, { children: (0, Y.jsx)(Fn, {}) }),
-                (0, Y.jsx)(j, {
+                (0, Y.jsx)(M, { children: (0, Y.jsx)(Fn, {}) }),
+                (0, Y.jsx)(M, {
                   children: (0, Y.jsx)(In, { TopSellersStore: t }),
                 }),
-                (0, Y.jsx)(j, {
+                (0, Y.jsx)(M, {
                   children: (0, Y.jsx)(Ln, { TopMonthlyReleasesStore: n }),
                 }),
-                (0, Y.jsx)(j, { children: (0, Y.jsx)(Rn, {}) }),
+                (0, Y.jsx)(M, { children: (0, Y.jsx)(Rn, {}) }),
               ],
             }),
           }),
         }),
         (0, Y.jsx)(`div`, {
-          className: b(gt, `SteamChartsShell`),
+          className: x(ht, `SteamChartsShell`),
           children: (0, Y.jsx)(`div`, {
-            className: _t,
-            children: (0, Y.jsx)(He, {
+            className: gt,
+            children: (0, Y.jsx)(Ve, {
               defaultOptions: o,
-              children: (0, Y.jsx)(j, { children: i }),
+              children: (0, Y.jsx)(M, { children: i }),
             }),
           }),
         }),
@@ -1583,35 +1584,35 @@ function Pn(e) {
   return s(() => e.ExcludedContentDescriptor);
 }
 function Fn() {
-  return (0, Y.jsxs)(x, {
-    className: R,
+  return (0, Y.jsxs)(y, {
+    className: z,
     children: [
       (0, Y.jsx)(`div`, {
-        className: B,
-        children: k(`#SteamCharts_Menu_LiveCharts`),
+        className: Dt,
+        children: A(`#SteamCharts_Menu_LiveCharts`),
       }),
-      (0, Y.jsxs)(x, {
-        className: z,
+      (0, Y.jsxs)(y, {
+        className: B,
         children: [
           (0, Y.jsxs)(X, {
             className: void 0,
             to: $.TopSelling(F.COUNTRY),
             activeClassName: V,
-            children: [(0, Y.jsx)(Oe, {}), k(`#SteamCharts_Menu_TopSelling`)],
+            children: [(0, Y.jsx)(je, {}), A(`#SteamCharts_Menu_TopSelling`)],
           }),
           (0, Y.jsxs)(X, {
             className: void 0,
             to: $.MostPlayed(),
             activeClassName: V,
-            children: [(0, Y.jsx)(Ae, {}), k(`#SteamCharts_Menu_MostPlayed`)],
+            children: [(0, Y.jsx)(Re, {}), A(`#SteamCharts_Menu_MostPlayed`)],
           }),
           (0, Y.jsxs)(X, {
             className: void 0,
             to: $.MostPlayedOnSteamDeck(),
             activeClassName: V,
             children: [
-              (0, Y.jsx)(ye, {}),
-              k(`#SteamCharts_Menu_MostPlayedOnDeck`),
+              (0, Y.jsx)(De, {}),
+              A(`#SteamCharts_Menu_MostPlayedOnDeck`),
             ],
           }),
         ],
@@ -1621,7 +1622,7 @@ function Fn() {
 }
 function In(e) {
   let { TopSellersStore: t } = e,
-    { rtCurrentWeek: n, bCountryListInitialized: r } = rt(t, F.COUNTRY);
+    { rtCurrentWeek: n, bCountryListInitialized: r } = nt(t, F.COUNTRY);
   if (!n || !r) return null;
   let i = En(t.BIsValidTopSellersCountry(F.COUNTRY) ? F.COUNTRY : ``),
     a = [];
@@ -1633,42 +1634,42 @@ function In(e) {
         {
           to: $.TopSellers(i, Tn(t)),
           activeClassName: V,
-          fnCanTakeFocus: ve,
+          fnCanTakeFocus: Be,
           children: [
             (0, Y.jsx)(`span`, {
-              className: b(void 0),
+              className: x(void 0),
               children: (0, Y.jsx)(Fe, { color: `#C3D3D8` }),
             }),
-            Le(t, { timeZone: `UTC` }),
+            me(t, { timeZone: `UTC` }),
           ],
         },
         t,
       ),
     );
   }
-  return (0, Y.jsxs)(x, {
-    className: b(R, Et),
+  return (0, Y.jsxs)(y, {
+    className: x(z, Tt),
     children: [
       (0, Y.jsx)(`div`, {
-        className: B,
-        children: k(`#SteamCharts_Menu_WeeklyCharts`),
+        className: Dt,
+        children: A(`#SteamCharts_Menu_WeeklyCharts`),
       }),
-      (0, Y.jsx)(x, { className: z, children: a }),
+      (0, Y.jsx)(y, { className: B, children: a }),
     ],
   });
 }
 function Ln(e) {
   let t = Gt(_()),
     n = [t, t - 2592e3, t - 5184e3];
-  return (0, Y.jsxs)(x, {
-    className: b(R, Dt),
+  return (0, Y.jsxs)(y, {
+    className: x(z, Et),
     children: [
       (0, Y.jsx)(`div`, {
-        className: B,
-        children: k(`#SteamCharts_Menu_MonthlyCharts`),
+        className: Dt,
+        children: A(`#SteamCharts_Menu_MonthlyCharts`),
       }),
-      (0, Y.jsx)(x, {
-        className: z,
+      (0, Y.jsx)(y, {
+        className: B,
         children: n.map((e) => {
           let t = new Date(e * 1e3),
             n = qt(t.getFullYear(), t.getMonth()),
@@ -1679,13 +1680,13 @@ function Ln(e) {
             {
               className: i ? V : ``,
               to: r,
-              fnCanTakeFocus: ve,
+              fnCanTakeFocus: Be,
               children: [
                 (0, Y.jsx)(`span`, {
-                  className: b(void 0),
+                  className: x(void 0),
                   children: (0, Y.jsx)(Fe, { color: `#C3D3D8` }),
                 }),
-                fe(e),
+                ge(e),
               ],
             },
             `month_` + e,
@@ -1698,27 +1699,27 @@ function Ln(e) {
 function Rn(e) {
   let t = _(),
     n = (0, q.useMemo)(() => Mn(t, 3), [t]);
-  return (0, Y.jsxs)(x, {
-    className: b(R, Dt),
+  return (0, Y.jsxs)(y, {
+    className: x(z, Et),
     children: [
       (0, Y.jsx)(`div`, {
-        className: B,
-        children: k(`#SteamCharts_Menu_YearlyCharts`),
+        className: Dt,
+        children: A(`#SteamCharts_Menu_YearlyCharts`),
       }),
-      (0, Y.jsx)(x, {
-        className: z,
+      (0, Y.jsx)(y, {
+        className: B,
         children: n.map((e) => {
           let t = $.BestOfYear(`` + e),
             n = window.location.pathname === t;
           return (0, Y.jsxs)(
             Z,
             {
-              className: b(n ? V : ``),
+              className: x(n ? V : ``),
               to: t,
-              fnCanTakeFocus: ve,
+              fnCanTakeFocus: Be,
               children: [
                 (0, Y.jsx)(`span`, {
-                  className: b(void 0),
+                  className: x(void 0),
                   children: (0, Y.jsx)(Fe, { color: `#C3D3D8` }),
                 }),
                 e,
@@ -1754,7 +1755,7 @@ function zn(e, t, n) {
         u = [...c, ...o];
       r.jsondata.sale_sections.push({
         ...v(`text_section`, ``),
-        text_section_contents: [k(n.strTabSubTitleToken, e, e + 1)],
+        text_section_contents: [A(n.strTabSubTitleToken, e, e + 1)],
         show_on_tabs: [a + 1],
         show_deck_compability_details: !!n.bShowDeckCompat,
         prefer_assets_without_overrides: !0,
@@ -1812,9 +1813,9 @@ function zn(e, t, n) {
     r.jsondata.sale_sections.push({
       ...v(`text_section`, ``),
       text_section_contents: [
-        k(`#SteamCharts_Yearly_FAQ`) +
+        A(`#SteamCharts_Yearly_FAQ`) +
           `
-[url=${F.HELP_BASE_URL}faqs/view/6C17-2BC1-2A01-9B76]${k(`#SteamCharts_Yearly_FAQ_link`)}[/url]`,
+[url=${F.HELP_BASE_URL}faqs/view/6C17-2BC1-2A01-9B76]${A(`#SteamCharts_Yearly_FAQ_link`)}[/url]`,
       ],
     }),
     r.jsondata.sale_sections.push({
@@ -1840,7 +1841,7 @@ function Bn(e, t, n) {
 function Vn(e) {
   let { rgTabsData: t, nYear: n, facets: r } = e,
     i = Bn(n, r, t),
-    a = ue(F.LANGUAGE);
+    a = xe(F.LANGUAGE);
   return i
     ? (0, Y.jsx)(ee, {
         eventModel: i,
@@ -1851,9 +1852,9 @@ function Vn(e) {
     : i === null
       ? (0, Y.jsx)(`div`, {
           className: ae,
-          children: k(`#Error_ErrorCommunicatingWithNetwork`),
+          children: A(`#Error_ErrorCommunicatingWithNetwork`),
         })
-      : (0, Y.jsx)(ne, { string: k(`#Loading`), position: `center` });
+      : (0, Y.jsx)(ne, { string: A(`#Loading`), position: `center` });
 }
 function Hn(e) {
   let { salePageName: t, TopYearlyReleasesStore: n } = e,
@@ -1863,7 +1864,7 @@ function Hn(e) {
   return jn(i, r, !0)
     ? (0, Y.jsx)(Kn, { nYear: i, TopYearlyReleasesStore: n })
     : (a($.Overview(), { bReplace: !0 }),
-      (0, Y.jsx)(`div`, { children: k(`#SteamCharts_Yearly_Unavailable`) }));
+      (0, Y.jsx)(`div`, { children: A(`#SteamCharts_Yearly_Unavailable`) }));
 }
 var Un = {
   ...oe,
@@ -1878,14 +1879,14 @@ function Q(e, t, n, r) {
     strTabTitleToken: t,
     strTabSubTitleToken: n,
     rgFilteredCombinedAppsAndDLC: i
-      ?.filter((e) => !N.Get().BIsAppMissing(e.appid))
+      ?.filter((e) => !w.Get().BIsAppMissing(e.appid))
       .map((e) => {
         let t = e.app_release_rank;
         return (
           t == 4 && (t = 0),
           a[t] || (a[t] = []),
           a[t].push(e.appid),
-          N.Get().GetApp(e.appid)?.GetAppType() == 4 && o.push(e.appid),
+          w.Get().GetApp(e.appid)?.GetAppType() == 4 && o.push(e.appid),
           e.appid
         );
       }),
@@ -1921,7 +1922,7 @@ function Gn(e, t, n) {
   let r = _(),
     i = r < Wn(t, 1),
     a = r < Wn(t, 15),
-    o = ut(e, t),
+    o = lt(e, t),
     s = (0, q.useMemo)(
       () =>
         o
@@ -1945,7 +1946,7 @@ function Gn(e, t, n) {
       let e = o?.top_combined_app_and_dlc_releases || [],
         t = [],
         n = e
-          .filter((e) => !N.Get().BIsAppMissing(e.appid))
+          .filter((e) => !w.Get().BIsAppMissing(e.appid))
           .map((e) => {
             let n = e.app_release_rank;
             return (
@@ -1963,7 +1964,7 @@ function Gn(e, t, n) {
               : `#SteamCharts_Yearly_Tab_NewReleases_desc`,
             rgFilteredDLCsAppIDs:
               o.top_dlc_releases
-                ?.filter((e) => !N.Get().BIsAppMissing(e.appid))
+                ?.filter((e) => !w.Get().BIsAppMissing(e.appid))
                 .map((e) => e.appid) || [],
             rgFilteredCombinedAppsAndDLC: n,
             rgFilteredAppIDByTier: t,
@@ -2038,26 +2039,26 @@ function Kn(e) {
     }, [a]),
     cn(r, i, l?.[0]?.rgFilteredDLCsAppIDs, u),
     !c || u == 1 || !a || r == null || !s
-      ? (0, Y.jsxs)(x, {
-          className: L,
+      ? (0, Y.jsxs)(y, {
+          className: R,
           children: [
             (0, Y.jsx)(qn, { nYear: t }),
-            (0, Y.jsx)(ne, { string: k(`#Loading`), position: `center` }),
+            (0, Y.jsx)(ne, { string: A(`#Loading`), position: `center` }),
           ],
         })
       : s.length == 0
-        ? (0, Y.jsxs)(x, {
-            className: L,
+        ? (0, Y.jsxs)(y, {
+            className: R,
             children: [
               (0, Y.jsx)(qn, { nYear: t }),
               (0, Y.jsx)(`div`, {
-                className: pt,
-                children: k(`#Error_ErrorCommunicatingWithNetwork`),
+                className: ft,
+                children: A(`#Error_ErrorCommunicatingWithNetwork`),
               }),
             ],
           })
-        : (0, Y.jsxs)(x, {
-            className: L,
+        : (0, Y.jsxs)(y, {
+            className: R,
             children: [
               (0, Y.jsx)(Wt, {
                 rgAppIDs: l[0].rgFilteredCombinedAppsAndDLC,
@@ -2079,7 +2080,7 @@ function qn(e) {
     o = jn(a, r, !0),
     s = t - 1,
     c = jn(s, r, !0),
-    l = _e() || Ee(window),
+    l = ze() || ve(window),
     u = (0, q.useCallback)(
       (e) => {
         l.active_modal ||
@@ -2097,35 +2098,35 @@ function qn(e) {
   return (0, Y.jsxs)(Y.Fragment, {
     children: [
       (0, Y.jsxs)(`div`, {
-        className: xt,
+        className: bt,
         children: [
           (0, Y.jsx)(`svg`, {
             viewBox: `0 0 100 100`,
-            className: St,
+            className: xt,
             children: (0, Y.jsx)(`polygon`, { points: `50,35 100,100 0,100` }),
           }),
           (0, Y.jsx)(`div`, {
-            className: b(yt, bt),
+            className: x(vt, yt),
             children: (0, Y.jsx)(`h1`, {
-              children: k(`#SteamCharts_Yearly_Title`, t),
+              children: A(`#SteamCharts_Yearly_Title`, t),
             }),
           }),
           (0, Y.jsxs)(`div`, {
-            className: b(vt),
+            className: x(_t),
             children: [
-              k(`#SteamCharts_Yearly_SubTitle`, 100),
+              A(`#SteamCharts_Yearly_SubTitle`, 100),
               (0, Y.jsx)(`br`, {}),
             ],
           }),
         ],
       }),
-      (0, Y.jsxs)(x, {
-        className: b(Ot, kt),
+      (0, Y.jsxs)(y, {
+        className: x(Ot, kt),
         children: [
-          (0, Y.jsx)(y, {
-            toolTipContent: k(`#SteamCharts_Yearly_Title`, s),
+          (0, Y.jsx)(S, {
+            toolTipContent: A(`#SteamCharts_Yearly_Title`, s),
             children: (0, Y.jsx)(`div`, {
-              className: b({ [H]: !0, [W]: !c }),
+              className: x({ [H]: !0, [W]: !c }),
               children: c
                 ? (0, Y.jsx)(Z, {
                     to: $.BestOfYear(`` + s) + d,
@@ -2144,10 +2145,10 @@ function qn(e) {
                   }),
             }),
           }),
-          (0, Y.jsx)(y, {
-            toolTipContent: k(`#SteamCharts_Yearly_Title`, a),
+          (0, Y.jsx)(S, {
+            toolTipContent: A(`#SteamCharts_Yearly_Title`, a),
             children: (0, Y.jsx)(`div`, {
-              className: b({ [H]: !0, [W]: !o }),
+              className: x({ [H]: !0, [W]: !o }),
               children: o
                 ? (0, Y.jsx)(Z, {
                     to: $.BestOfYear(`` + a) + d,
@@ -2172,23 +2173,23 @@ function qn(e) {
   });
 }
 var $ = {
-  Overview: () => `${S.SteamCharts()}`,
-  MostPlayed: () => `${S.SteamCharts()}mostplayed`,
+  Overview: () => `${j.SteamCharts()}`,
+  MostPlayed: () => `${j.SteamCharts()}mostplayed`,
   MostPlayedOnSteamDeck: (e) =>
-    `${S.SteamCharts()}steamdecktopplayed${e ? `/` + e : ``}`,
-  TopSelling: (e) => `${S.SteamCharts()}topselling/${e}`,
-  TopSellers: (e, t) => `${S.SteamCharts()}topsellers/${e}${t ? `/` + t : ``}`,
-  TopNewReleases: (e) => `${S.SteamCharts()}topnewreleases/${e}`,
-  BestOfYear: (e) => `${S.SteamCharts()}bestofyear/${e}`,
+    `${j.SteamCharts()}steamdecktopplayed${e ? `/` + e : ``}`,
+  TopSelling: (e) => `${j.SteamCharts()}topselling/${e}`,
+  TopSellers: (e, t) => `${j.SteamCharts()}topsellers/${e}${t ? `/` + t : ``}`,
+  TopNewReleases: (e) => `${j.SteamCharts()}topnewreleases/${e}`,
+  BestOfYear: (e) => `${j.SteamCharts()}bestofyear/${e}`,
 };
 async function Jn(e, t) {
-  let n = new dt();
+  let n = new ut();
   return (await n.Initialize(e, t), n);
 }
 function Yn(e) {
   let [t, r] = (0, q.useState)(void 0),
-    i = Be(),
-    o = Se();
+    i = Ee(),
+    o = _e();
   if (
     ((0, q.useEffect)(() => {
       Jn(i, o).then((e) => r(e));
@@ -2209,7 +2210,7 @@ function Yn(e) {
     TopMonthlyReleasesStore: u,
     children: [
       (0, Y.jsx)(Xn, {}),
-      (0, Y.jsx)(Me, {
+      (0, Y.jsx)(ke, {
         domain: `store.steampowered.com`,
         controller: `steamcharts`,
         children: (0, Y.jsx)(q.Suspense, {
@@ -2224,9 +2225,9 @@ function Yn(e) {
                       params: { salePagename: t },
                     },
                   } = e;
-                  return (0, Y.jsx)(Me, {
+                  return (0, Y.jsx)(ke, {
                     method: `monthlytopreleases`,
-                    children: (0, Y.jsx)(j, {
+                    children: (0, Y.jsx)(M, {
                       children: (0, Y.jsx)(gn, {
                         salePageName: t,
                         TopMonthlyReleasesStore: u,
@@ -2243,9 +2244,9 @@ function Yn(e) {
                       params: { salePagename: t },
                     },
                   } = e;
-                  return (0, Y.jsx)(Me, {
+                  return (0, Y.jsx)(ke, {
                     method: `bestofyear`,
-                    children: (0, Y.jsx)(j, {
+                    children: (0, Y.jsx)(M, {
                       children: (0, Y.jsx)(Hn, {
                         salePageName: t,
                         TopYearlyReleasesStore: d,
@@ -2254,7 +2255,7 @@ function Yn(e) {
                   });
                 },
               }),
-              (0, Y.jsx)(a, { children: (0, Y.jsx)(ze, {}) }),
+              (0, Y.jsx)(a, { children: (0, Y.jsx)(Te, {}) }),
             ],
           }),
         }),

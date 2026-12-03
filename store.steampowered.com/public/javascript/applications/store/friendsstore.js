@@ -6,44 +6,44 @@ import "./chunk~d382bdf2cf.js";
 import { n as t, t as n } from "./chunk~73f829e6f9.js";
 import {
   Cy as r,
-  J as i,
-  X as a,
-  Zy as o,
-  kx as s,
-  ut as c,
-  yy as l,
+  Dy as i,
+  Mx as a,
+  Qy as o,
+  Y as s,
+  Z as c,
+  dt as l,
 } from "./main.js";
 function u() {
-  let t = l(),
-    n = r();
+  let t = r(),
+    n = i();
   return e(d(t, n));
 }
 function d(e, r) {
   return {
     queryKey: [`GetFriendsList`, r],
     queryFn: async () => {
-      let r = s.Init(n),
+      let r = a.Init(n),
         i = await t.GetFriendsList(e, r),
-        a = [];
+        s = [];
       for (let e of i.Body().friendslist()?.friends() ?? []) {
         let t = e.ulfriendid();
         t &&
           (e.efriendrelationship() == 3 || e.efriendrelationship() == 6) &&
           new o(t).BIsIndividualAccount() &&
-          a.push(t);
+          s.push(t);
       }
-      return a;
+      return s;
     },
   };
 }
 function f() {
-  let i = l(),
-    a = r();
+  let s = r(),
+    c = i();
   return e({
-    queryKey: [`GetIgnoredAccounts`, a],
+    queryKey: [`GetIgnoredAccounts`, c],
     queryFn: async () => {
-      let e = s.Init(n);
-      return (await t.GetFriendsList(i, e))
+      let e = a.Init(n);
+      return (await t.GetFriendsList(s, e))
         .Body()
         .friendslist()
         ?.friends()
@@ -62,15 +62,15 @@ function p(e, t) {
   return {
     queryKey: [`GetFriendNicknameList`, t],
     queryFn: async () => {
-      let t = s.Init(a);
-      return (await c.GetNicknameList(e, t)).Body().toObject();
+      let t = a.Init(c);
+      return (await l.GetNicknameList(e, t)).Body().toObject();
     },
   };
 }
 function m(t = {}) {
-  let n = l(),
-    i = r();
-  return e({ ...p(n, i), ...t, select: (e) => h(e.nicknames) });
+  let n = r(),
+    a = i();
+  return e({ ...p(n, a), ...t, select: (e) => h(e.nicknames) });
 }
 function h(e) {
   let t = new Map();
@@ -81,9 +81,9 @@ function h(e) {
   return t;
 }
 async function g(e, t) {
-  let n = s.Init(i);
+  let n = a.Init(s);
   n.Body().set_appid(t);
-  let r = await c.GetFriendsGameplayInfo(e, n);
+  let r = await l.GetFriendsGameplayInfo(e, n);
   return (
     r.BSuccess() ||
       console.warn(`Failed to get gameplay info: ${r.GetEResult()}`),
@@ -91,11 +91,11 @@ async function g(e, t) {
   );
 }
 function _(t, n = {}) {
-  let i = l(),
-    a = r();
+  let a = r(),
+    o = i();
   return e({
-    queryKey: [`GameplayInfo_${a}_${t}`],
-    queryFn: async () => await g(i, t),
+    queryKey: [`GameplayInfo_${o}_${t}`],
+    queryFn: async () => await g(a, t),
     ...n,
   });
 }

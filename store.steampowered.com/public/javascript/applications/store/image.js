@@ -7,13 +7,13 @@ import { t as r } from "./chunk~684e72ad45.js";
 import "./chunk~8681f5c764.js";
 import { i } from "./chunk~2f085f1384.js";
 import {
-  Ac as a,
-  Pc as o,
-  hs as s,
-  ib as c,
-  yn as l,
-  zn as u,
-  zo as d,
+  Bn as a,
+  Ho as o,
+  Pc as s,
+  Rc as c,
+  bn as l,
+  sb as u,
+  vs as d,
 } from "./main.js";
 var f = e(t(), 1),
   p = n(),
@@ -37,15 +37,15 @@ function b() {
 function x(e) {
   let { closeModal: t, rgImageURL: n } = e,
     [r, i] = f.useState(0),
-    a = n?.length ?? 0,
-    o = f.useCallback(() => {
-      i(r == 0 ? a - 1 : r - 1);
-    }, [r, a]),
+    o = n?.length ?? 0,
     s = f.useCallback(() => {
-      n && r + 1 >= a ? i(0) : i(r + 1);
-    }, [r, n, a]);
-  return (0, p.jsxs)(u, {
-    title: c(`#SaleTech_Screenshot_Viewer`),
+      i(r == 0 ? o - 1 : r - 1);
+    }, [r, o]),
+    c = f.useCallback(() => {
+      n && r + 1 >= o ? i(0) : i(r + 1);
+    }, [r, n, o]);
+  return (0, p.jsxs)(a, {
+    title: u(`#SaleTech_Screenshot_Viewer`),
     bAllowFullSize: !0,
     bOKDisabled: !0,
     closeModal: t,
@@ -55,8 +55,8 @@ function x(e) {
       (0, p.jsx)(S, {
         index: r,
         numElements: n?.length || 0,
-        fnForward: s,
-        fnBackwards: o,
+        fnForward: c,
+        fnBackwards: s,
         fnClose: t,
         bCircular: !0,
       }),
@@ -72,12 +72,12 @@ function S(e) {
     index: t,
     numElements: n,
     fnForward: i,
-    fnBackwards: s,
+    fnBackwards: a,
     fnClose: l,
-    bCircular: u,
+    bCircular: d,
   } = e;
-  (r(`ArrowLeft`, () => s?.(), !0, !0),
-    r(`Left`, () => s?.(), !0, !0),
+  (r(`ArrowLeft`, () => a?.(), !0, !0),
+    r(`Left`, () => a?.(), !0, !0),
     r(`ArrowRight`, () => i?.(), !0, !0),
     r(`Right`, () => i?.(), !0, !0),
     r(`Escape`, () => l && l(), !0, !0),
@@ -91,23 +91,23 @@ function S(e) {
           children: [
             (0, p.jsx)(`button`, {
               type: `button`,
-              className: o(
+              className: c(
                 `-WD8g17w7iA-`,
-                t === 0 && !u ? `apJ9YvEIT9k-` : null,
+                t === 0 && !d ? `apJ9YvEIT9k-` : null,
               ),
-              onClick: s,
-              "aria-label": c(`#Carousel_Prev`),
-              children: (0, p.jsx)(d, { angle: 270 }),
+              onClick: a,
+              "aria-label": u(`#Carousel_Prev`),
+              children: (0, p.jsx)(o, { angle: 270 }),
             }),
             (0, p.jsx)(`button`, {
               type: `button`,
-              className: o(
+              className: c(
                 `-WD8g17w7iA-`,
-                t === n - 1 && !u ? `apJ9YvEIT9k-` : null,
+                t === n - 1 && !d ? `apJ9YvEIT9k-` : null,
               ),
               onClick: i,
-              "aria-label": c(`#Carousel_Next`),
-              children: (0, p.jsx)(d, { angle: 90 }),
+              "aria-label": u(`#Carousel_Next`),
+              children: (0, p.jsx)(o, { angle: 90 }),
             }),
           ],
         }),
@@ -115,8 +115,8 @@ function S(e) {
         type: `button`,
         className: y,
         onClick: l,
-        "aria-label": c(`#Button_Close`),
-        children: (0, p.jsx)(a, {}),
+        "aria-label": u(`#Button_Close`),
+        children: (0, p.jsx)(s, {}),
       }),
     ],
   });
@@ -134,8 +134,8 @@ function O(e) {
       displayWidth: 0,
       displayHeight: 0,
     }),
-    c = (0, f.useRef)(null),
-    [l, u] = b();
+    o = (0, f.useRef)(null),
+    [s, l] = b();
   return (
     (0, f.useEffect)(() => {
       r.naturalWidth > r.displayWidth * T &&
@@ -148,20 +148,20 @@ function O(e) {
       ? (0, p.jsxs)(`span`, {
           className: C,
           children: [
-            u,
-            (0, p.jsx)(`span`, { className: w, children: (0, p.jsx)(s, {}) }),
+            l,
+            (0, p.jsx)(`span`, { className: w, children: (0, p.jsx)(d, {}) }),
             (0, p.jsx)(`img`, {
               ...e,
-              className: o({ ...(e.className && { [e.className]: !0 }) }),
+              className: c({ ...(e.className && { [e.className]: !0 }) }),
               onClick: (t) => {
-                e.src && l([e.src]);
+                e.src && s([e.src]);
               },
             }),
           ],
         })
       : (0, p.jsx)(`img`, {
           ...e,
-          ref: c,
+          ref: o,
           onLoad: (e) => {
             if (!e.currentTarget.closest(`a`) && !i()) {
               let {
@@ -221,29 +221,29 @@ function A(e) {
       lazyLoad: a,
       width: o,
       height: s,
-      alt: l,
-      crossOrigin: u,
+      alt: c,
+      crossOrigin: l,
     } = e;
   return t
     ? (0, p.jsxs)(`div`, {
         className: m,
         children: [
-          (0, p.jsx)(`p`, { children: c(`#Image_ErrorTitle`, i) }),
+          (0, p.jsx)(`p`, { children: u(`#Image_ErrorTitle`, i) }),
           (0, p.jsx)(`ul`, {
-            children: (0, p.jsx)(`li`, { children: c(`#Image_Error_msg1`) }),
+            children: (0, p.jsx)(`li`, { children: u(`#Image_Error_msg1`) }),
           }),
-          (0, p.jsx)(`p`, { children: c(`#Image_Error_suggestion`) }),
+          (0, p.jsx)(`p`, { children: u(`#Image_Error_suggestion`) }),
         ],
       })
     : (0, p.jsx)(O, {
         className: r,
         src: i,
         onError: () => n(!0),
-        crossOrigin: u,
+        crossOrigin: l,
         loading: a ? `lazy` : void 0,
         width: o,
         height: s,
-        alt: l,
+        alt: c,
       });
 }
 export { b as a, S as i, k as n, m as o, O as r, A as t };

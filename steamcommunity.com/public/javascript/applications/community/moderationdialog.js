@@ -2,7 +2,7 @@
  ****/
 
 import { o as e } from "./chunk~f025431ab0.js";
-import { Pt as t, at as n } from "./chunk~01cfc309bf.js";
+import { It as t, st as n } from "./chunk~01cfc309bf.js";
 import { n as r } from "./chunk~cfd048ddd7.js";
 import { m as i, o as a, p as o } from "./chunk~1e67c3e4e4.js";
 import { t as s } from "./chunk~eefd71512b.js";
@@ -11,28 +11,28 @@ import { n as f, t as p } from "./chunk~62cf132e0e.js";
 import { r as m, t as h } from "./chunk~75db1bf948.js";
 import { t as g } from "./chunk~37e5316e27.js";
 import {
-  $h as _,
-  B as v,
-  Cu as y,
-  Dc as b,
-  Gi as x,
-  K as S,
-  Ko as C,
-  Nt as w,
-  Pu as T,
-  Q as E,
-  Su as D,
-  Vh as O,
-  bu as k,
-  fa as A,
-  hc as j,
-  jt as M,
-  mm as N,
-  ms as P,
-  q as F,
-  qo as I,
-  uu as L,
-  y as R,
+  B as _,
+  Cu as v,
+  Dc as y,
+  Gi as b,
+  K as x,
+  Ko as S,
+  Nt as C,
+  Pu as w,
+  Q as T,
+  Su as E,
+  Zh as D,
+  bu as O,
+  fa as k,
+  hc as A,
+  jt as j,
+  kp as M,
+  ms as N,
+  q as P,
+  qo as F,
+  uu as I,
+  y as L,
+  zh as R,
   zt as z,
 } from "./main.js";
 var B = e(t(), 1),
@@ -44,37 +44,37 @@ function U(e) {
     [a, o] = (0, B.useState)(!1),
     [c, l] = (0, B.useState)(!1),
     [u, d] = (0, B.useState)(null),
-    [g, y] = (0, B.useState)(null),
-    [b, x] = (0, B.useState)(null),
-    [C, T] = (0, B.useState)(!1),
-    [O, j] = (0, B.useState)(!1),
+    [g, v] = (0, B.useState)(null),
+    [y, b] = (0, B.useState)(null),
+    [S, w] = (0, B.useState)(!1),
+    [A, j] = (0, B.useState)(!1),
     [M, N] = (0, B.useState)(0),
-    [P, I] = (0, B.useState)(``),
+    [F, I] = (0, B.useState)(``),
     L =
       !!e.rtContentCreatedAt &&
       Date.now() / 1e3 - e.rtContentCreatedAt > 2592e3,
     R = (e.subject.subject_type ? H[e.subject.subject_type] : void 0) ?? [],
-    z = a || c || u || g || b || C || O,
-    U = f(S(t), e.authorSteamID);
+    z = a || c || u || g || y || S || A,
+    U = f(x(t), e.authorSteamID);
   (0, B.useEffect)(() => {
     I(U ?? ``);
   }, [U]);
   let W = async () => {
-      _(t !== null, `eReason must be non-null to sanction`);
+      D(t !== null, `eReason must be non-null to sanction`);
       let n = [];
       (a && n.push({ sanction: 1 }),
         c && n.push({ sanction: 8 }),
         u && n.push({ sanction: 3, days: u }),
         g && n.push({ sanction: 2, days: g }),
-        b && n.push({ sanction: 5, days: b }),
-        C && n.push({ sanction: 4, days: -1 }),
-        O && n.push({ sanction: 7 }),
+        y && n.push({ sanction: 5, days: y }),
+        S && n.push({ sanction: 4, days: -1 }),
+        A && n.push({ sanction: 7 }),
         M === 1
           ? n.push({ sanction: 12, escalate_to: 1 })
           : M === 10 && n.push({ sanction: 12, escalate_to: 10 }),
         await e.sanctionMutation.mutateAsync({
           sanctions: n,
-          message: P.trim(),
+          message: F.trim(),
           reason: t,
         }),
         e.onSanction());
@@ -83,22 +83,22 @@ function U(e) {
       (n(e), i(`main`));
     },
     K = (e) => {
-      e ? (j(!0), x(7), n(16)) : (j(!1), x(-1));
+      e ? (j(!0), b(7), n(16)) : (j(!1), b(-1));
     };
   return (0, V.jsxs)(V.Fragment, {
     children: [
-      r === `reason` && (0, V.jsx)(p, { reasons: F, onSelect: G }),
+      r === `reason` && (0, V.jsx)(p, { reasons: P, onSelect: G }),
       r === `main` &&
-        (0, V.jsxs)(D, {
+        (0, V.jsxs)(E, {
           children: [
-            (0, V.jsxs)(D, {
+            (0, V.jsxs)(E, {
               className: `gDpRvQSyEhc-`,
               children: [
                 e.sanctionMutation.isError &&
                   (0, V.jsxs)(`div`, {
-                    className: k(`_0Aus5xkg4rs-`, `WfjrnpAtOos-`),
+                    className: O(`_0Aus5xkg4rs-`, `WfjrnpAtOos-`),
                     children: [
-                      (0, V.jsx)(A, {}),
+                      (0, V.jsx)(k, {}),
                       ` Error: `,
                       e.sanctionMutation.error.message,
                     ],
@@ -110,20 +110,20 @@ function U(e) {
                   onClick: () => i(`reason`),
                   children:
                     t === null
-                      ? E.Localize(`#commentsanctiondialog_selectreason`)
-                      : v(t),
+                      ? T.Localize(`#commentsanctiondialog_selectreason`)
+                      : _(t),
                 }),
                 R.length > 0 &&
                   (0, V.jsx)(`div`, {
                     className: `M5MEiztLFqg-`,
                     children: R.map((e) =>
                       (0, V.jsx)(
-                        w,
+                        C,
                         {
                           onClick: () => n(t === e ? null : e),
                           size: `1`,
                           variant: t === e ? `basic` : `dark`,
-                          children: v(e),
+                          children: _(e),
                         },
                         e,
                       ),
@@ -154,9 +154,9 @@ function U(e) {
                 L &&
                   !!u &&
                   (0, V.jsxs)(`div`, {
-                    className: k(`_0Aus5xkg4rs-`, `WfjrnpAtOos-`),
+                    className: O(`_0Aus5xkg4rs-`, `WfjrnpAtOos-`),
                     children: [
-                      (0, V.jsx)(A, {}),
+                      (0, V.jsx)(k, {}),
                       ` Content is older than 30 days. Are you sure you want to ban?`,
                     ],
                   }),
@@ -221,9 +221,9 @@ function U(e) {
                 L &&
                   !!g &&
                   (0, V.jsxs)(`div`, {
-                    className: k(`_0Aus5xkg4rs-`, `WfjrnpAtOos-`),
+                    className: O(`_0Aus5xkg4rs-`, `WfjrnpAtOos-`),
                     children: [
-                      (0, V.jsx)(A, {}),
+                      (0, V.jsx)(k, {}),
                       ` Content is older than 30 days. Are you sure you want to ban?`,
                     ],
                   }),
@@ -234,7 +234,7 @@ function U(e) {
                 (0, V.jsxs)(`select`, {
                   id: `communityban`,
                   onChange: (e) =>
-                    y(e.target.value === `0` ? null : parseInt(e.target.value)),
+                    v(e.target.value === `0` ? null : parseInt(e.target.value)),
                   value: g ?? 0,
                   children: [
                     (0, V.jsx)(`option`, {
@@ -261,12 +261,12 @@ function U(e) {
                 }),
                 (0, V.jsxs)(`select`, {
                   id: `deletecomments`,
-                  disabled: O,
+                  disabled: A,
                   onChange: (e) =>
-                    x(
+                    b(
                       e.target.value === `-1` ? null : parseInt(e.target.value),
                     ),
-                  value: b ?? -1,
+                  value: y ?? -1,
                   children: [
                     (0, V.jsx)(`option`, {
                       value: `-1`,
@@ -287,8 +287,8 @@ function U(e) {
                   children: [
                     (0, V.jsx)(`input`, {
                       type: `checkbox`,
-                      checked: C,
-                      onChange: (e) => T(e.target.checked),
+                      checked: S,
+                      onChange: (e) => w(e.target.checked),
                     }),
                     `\xA0Permanent trade ban`,
                   ],
@@ -299,7 +299,7 @@ function U(e) {
                   children: [
                     (0, V.jsx)(`input`, {
                       type: `checkbox`,
-                      checked: O,
+                      checked: A,
                       onChange: (e) => K(e.target.checked),
                     }),
                     `\xA0Mark as suspicious`,
@@ -323,14 +323,14 @@ function U(e) {
                   ],
                 }),
                 (0, V.jsx)(`textarea`, {
-                  className: k(`_0Aus5xkg4rs-`, `Obo5tCs0Dgo-`),
+                  className: O(`_0Aus5xkg4rs-`, `Obo5tCs0Dgo-`),
                   placeholder: `Message to send (required)`,
-                  value: P,
+                  value: F,
                   onChange: (e) => I(e.target.value),
                 }),
               ],
             }),
-            (0, V.jsxs)(D, {
+            (0, V.jsxs)(E, {
               className: `iummRPlc5UA-`,
               children: [
                 e.sanctionMutation.isPending &&
@@ -344,7 +344,7 @@ function U(e) {
                       }),
                       (0, V.jsx)(h, {
                         onClick: W,
-                        disabled: t === null || !z || P.trim().length === 0,
+                        disabled: t === null || !z || F.trim().length === 0,
                         children: `Sanction`,
                       }),
                     ],
@@ -374,9 +374,9 @@ function q(e) {
           a &&
             (0, V.jsx)(`img`, {
               className: `tPmeaVOVhvg-`,
-              src: `${N.COMMUNITY_BASE_URL}public/images/skin_1/notification_icon_flag.png`,
+              src: `${M.COMMUNITY_BASE_URL}public/images/skin_1/notification_icon_flag.png`,
             }),
-          E.Localize(`#commentsanctiondialog_moderate`),
+          T.Localize(`#commentsanctiondialog_moderate`),
           t &&
             t.required_moderator_level === 10 &&
             (0, V.jsx)(`span`, {
@@ -396,7 +396,7 @@ function q(e) {
     children: [
       n && (0, V.jsx)(Y, { onClose: () => i(!1), ...e }),
       t &&
-        (0, V.jsx)(P, {
+        (0, V.jsx)(N, {
           toolTipContent: (0, V.jsx)(J, { subject: t }),
           direction: `bottom`,
           nDelayShowMS: 0,
@@ -409,18 +409,18 @@ function q(e) {
 function J(e) {
   let { subject: t } = e,
     n = (0, B.useMemo)(() => {
-      let e = O(t?.reports ?? [], (e) => e.report_reason);
+      let e = R(t?.reports ?? [], (e) => e.report_reason);
       return (e.sort((e, t) => e[1] - t[1]), e);
     }, [t.reports]);
   return n.length === 0
     ? null
     : (0, V.jsxs)(V.Fragment, {
         children: [
-          (0, V.jsx)(`div`, { children: E.Localize(`#reasonlist_title`) }),
+          (0, V.jsx)(`div`, { children: T.Localize(`#reasonlist_title`) }),
           n.map(([e, t]) =>
             (0, V.jsx)(
               `div`,
-              { children: E.Localize(`#reasonlist_reasonwithcount`, v(e), t) },
+              { children: T.Localize(`#reasonlist_reasonwithcount`, _(e), t) },
               e,
             ),
           ),
@@ -444,50 +444,50 @@ function Y(e) {
       {
         name: `Reports`,
         key: `reports`,
-        contents: (0, V.jsx)(y, { children: (0, V.jsx)(c, { subject: r }) }),
+        contents: (0, V.jsx)(v, { children: (0, V.jsx)(c, { subject: r }) }),
       },
       {
         name: `History`,
         key: `history`,
-        contents: (0, V.jsx)(y, {
+        contents: (0, V.jsx)(v, {
           children: (0, V.jsx)(u, { reportedContentID: p }),
         }),
       },
       {
         name: `Details`,
         key: `details`,
-        contents: (0, V.jsx)(y, { children: e.children }),
+        contents: (0, V.jsx)(v, { children: e.children }),
       },
     ],
-    v = () => {
+    x = () => {
       (e.onClose(),
         window.location.href.split(`#`).length === 1 &&
           a !== `0` &&
           (window.location.href += `#c` + a),
         window.location.reload());
     },
-    S = 0,
-    w = 0;
+    C = 0,
+    E = 0;
   if (r)
     for (let e of r.reports)
-      (e.time_resolved && !e.time_disputed && S++,
-        e.time_dispute_resolved && w++);
+      (e.time_resolved && !e.time_disputed && C++,
+        e.time_dispute_resolved && E++);
   let D =
       !!r?.reported_content_id && !r.owner_dispute_time && r.resolved === 14,
     O = r !== void 0 && !!r.owner_dispute_time;
-  return (0, V.jsx)(R, {
+  return (0, V.jsx)(L, {
     onlyPopoutIfNeeded: !0,
     popupHeight: 340,
     popupWidth: 640,
     strTitle: `Moderate subject`,
-    children: (0, V.jsx)(x, {
+    children: (0, V.jsx)(b, {
       bAllowFullSize: !0,
       title: `Moderate`,
       "aria-describedby": `moderate`,
       onCancel: e.onClose,
       className: void 0,
-      children: (0, V.jsx)(C, {
-        children: (0, V.jsx)(I, {
+      children: (0, V.jsx)(S, {
+        children: (0, V.jsx)(F, {
           children: (0, V.jsxs)(`div`, {
             className: W,
             children: [
@@ -498,18 +498,18 @@ function Y(e) {
                     (0, V.jsxs)(`div`, {
                       className: void 0,
                       children: [
-                        (0, V.jsxs)(M, {
+                        (0, V.jsxs)(j, {
                           as: `div`,
                           size: `3`,
                           contrast: `description`,
                           children: [
                             r?.unresolved_report_count ?? 0,
                             ` unresolved / `,
-                            S,
+                            C,
                             ` resolved / `,
                             r?.unresolved_dispute_count ?? 0,
                             ` disputed / `,
-                            w,
+                            E,
                             ` disputes resolved`,
                           ],
                         }),
@@ -526,7 +526,7 @@ function Y(e) {
                             justify: `center`,
                             align: `center`,
                             children: [
-                              (0, V.jsx)(L, { className: `Pk8e-JCMLtM-` }),
+                              (0, V.jsx)(I, { className: `Pk8e-JCMLtM-` }),
                               ` Sanction`,
                             ],
                           }),
@@ -538,10 +538,10 @@ function Y(e) {
                         }),
                         (0, V.jsx)($, { subject: r, onClose: f }),
                         d(r) &&
-                          (0, V.jsx)(T, {
+                          (0, V.jsx)(w, {
                             disabled: !p,
                             onClick: () => h(`escalate`),
-                            children: E.Localize(
+                            children: T.Localize(
                               `#moderation_escalation_escalate`,
                             ),
                           }),
@@ -555,10 +555,10 @@ function Y(e) {
                           (0, V.jsxs)(`span`, {
                             children: [
                               (0, V.jsx)(`a`, {
-                                href: `${N.HELP_BASE_URL}ticketmaster/ticket/${r.owner_dispute_details}`,
-                                children: (0, V.jsx)(M, {
+                                href: `${M.HELP_BASE_URL}ticketmaster/ticket/${r.owner_dispute_details}`,
+                                children: (0, V.jsx)(j, {
                                   size: `2`,
-                                  children: E.Localize(
+                                  children: T.Localize(
                                     `#moderation_already_owner_disputed`,
                                   ),
                                 }),
@@ -567,7 +567,7 @@ function Y(e) {
                                 disabled: !p,
                                 onClick: () => h(`editownerdisputedetails`),
                                 className: `VDTUVdDNhUU-`,
-                                children: (0, V.jsx)(b, {}),
+                                children: (0, V.jsx)(y, {}),
                               }),
                             ],
                           }),
@@ -588,7 +588,7 @@ function Y(e) {
                   clanSteamID: o,
                   authorSteamID: s,
                   sanctionMutation: t,
-                  onSanction: v,
+                  onSanction: x,
                   onCancel: () => h(`main`),
                 }),
               m === `ownerdispute` &&
@@ -619,9 +619,9 @@ function X(e) {
     children: [
       (0, V.jsxs)(`label`, {
         children: [
-          (0, V.jsx)(M, {
+          (0, V.jsx)(j, {
             size: `2`,
-            children: E.Localize(`#moderation_editownerdisputedetails_label`),
+            children: T.Localize(`#moderation_editownerdisputedetails_label`),
           }),
           (0, V.jsx)(`input`, {
             type: `text`,
@@ -634,16 +634,16 @@ function X(e) {
         justify: `between`,
         direction: `row`,
         children: [
-          (0, V.jsx)(T, {
+          (0, V.jsx)(w, {
             onClick: async () => {
               (await s.mutateAsync(), n());
             },
-            children: E.Localize(`#moderation_editownerdisputedetails_save`),
+            children: T.Localize(`#moderation_editownerdisputedetails_save`),
           }),
-          (0, V.jsx)(w, {
+          (0, V.jsx)(C, {
             onClick: n,
             loading: s.isPending,
-            children: E.Localize(`#moderation_ownerdispute_cancel`),
+            children: T.Localize(`#moderation_ownerdispute_cancel`),
           }),
         ],
       }),
@@ -654,19 +654,19 @@ function Z(e) {
   let { reportedContentID: t, onClose: n } = e,
     [r, i] = (0, B.useState)(``),
     o = a(t, r);
-  return (0, V.jsxs)(D, {
+  return (0, V.jsxs)(E, {
     className: G,
     children: [
-      (0, V.jsx)(M, {
+      (0, V.jsx)(j, {
         as: `div`,
         size: `2`,
-        children: E.Localize(`#moderation_ownerdispute_description`),
+        children: T.Localize(`#moderation_ownerdispute_description`),
       }),
       (0, V.jsxs)(`label`, {
         children: [
-          (0, V.jsx)(M, {
+          (0, V.jsx)(j, {
             size: `2`,
-            children: E.Localize(`#moderation_ownerdispute_ticketmastercode`),
+            children: T.Localize(`#moderation_ownerdispute_ticketmastercode`),
           }),
           ` `,
           (0, V.jsx)(`input`, {
@@ -680,15 +680,15 @@ function Z(e) {
         justify: `between`,
         direction: `row`,
         children: [
-          (0, V.jsx)(T, {
+          (0, V.jsx)(w, {
             onClick: async () => {
               (await o.mutateAsync(), n());
             },
-            children: E.Localize(`#moderation_ownerdispute_dispute`),
+            children: T.Localize(`#moderation_ownerdispute_dispute`),
           }),
-          (0, V.jsx)(T, {
+          (0, V.jsx)(w, {
             onClick: n,
-            children: E.Localize(`#moderation_ownerdispute_cancel`),
+            children: T.Localize(`#moderation_ownerdispute_cancel`),
           }),
         ],
       }),
@@ -708,9 +708,9 @@ function Q(e) {
       justify: `center`,
       align: `center`,
       children: [
-        (0, V.jsx)(j, { className: K }),
+        (0, V.jsx)(A, { className: K }),
         ` `,
-        E.Localize(`#moderation_actions_acquit`),
+        T.Localize(`#moderation_actions_acquit`),
       ],
     }),
   });
@@ -729,7 +729,7 @@ function $(e) {
         n());
     },
     disabled: !r,
-    children: E.Localize(`#moderation_actions_sustain`),
+    children: T.Localize(`#moderation_actions_sustain`),
   });
 }
 export { q as t };

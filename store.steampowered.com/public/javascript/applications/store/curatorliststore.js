@@ -12,16 +12,16 @@ import {
 import { d as o, f as s } from "./chunk~961c06e93e.js";
 import { n as c } from "./chunk~fc8a9e4879.js";
 import {
-  Fl as l,
-  Nu as u,
-  Xu as d,
-  Zy as f,
-  bx as p,
-  lS as m,
-  lx as h,
-  qb as g,
-  sS as _,
-  vx as v,
+  Cx as l,
+  Lu as u,
+  Qy as d,
+  Xb as f,
+  ed as p,
+  fS as m,
+  fx as h,
+  uS as g,
+  xx as _,
+  zl as v,
 } from "./main.js";
 import { t as y } from "./chunk~437071091c.js";
 var b = e(i()),
@@ -37,24 +37,30 @@ function S(e) {
       (e.list_jsondata = {}));
 }
 function C(e, t) {
-  ((t.localized_flat_title = _([], 32, null)),
-    (t.localized_flat_blurb = _([], 32, null)),
-    (t.localized_flat_link = _([], 32, null)),
-    t.title !== `0` && (t.localized_flat_title[e] = t.title),
-    t.blurb !== `0` && (t.localized_flat_blurb[e] = t.blurb),
-    t.link !== `0` && (t.localized_flat_link[e] = t.link),
-    t.title_localization.forEach((e) => {
+  let n = {
+    ...t,
+    localized_flat_title: g([], 32, null),
+    localized_flat_blurb: g([], 32, null),
+    localized_flat_link: g([], 32, null),
+  };
+  return (
+    n.title !== `0` && (n.localized_flat_title[e] = n.title),
+    n.blurb !== `0` && (n.localized_flat_blurb[e] = n.blurb),
+    n.link !== `0` && (n.localized_flat_link[e] = n.link),
+    n.title_localization.forEach((e) => {
       e.localized_string?.length > 0 &&
-        (t.localized_flat_title[e.language] = e.localized_string);
+        (n.localized_flat_title[e.language] = e.localized_string);
     }),
-    t.blurb_localization.forEach((e) => {
+    n.blurb_localization.forEach((e) => {
       e.localized_string?.length > 0 &&
-        (t.localized_flat_blurb[e.language] = e.localized_string);
+        (n.localized_flat_blurb[e.language] = e.localized_string);
     }),
-    t.link_localization.forEach((e) => {
+    n.link_localization.forEach((e) => {
       e.localized_string?.length > 0 &&
-        (t.localized_flat_link[e.language] = e.localized_string);
-    }));
+        (n.localized_flat_link[e.language] = e.localized_string);
+    }),
+    n
+  );
 }
 var w = class e {
   m_mapList = new Map();
@@ -73,26 +79,25 @@ var w = class e {
     let r = this.m_mapList.get(t);
     if (r !== void 0) return r;
     let i =
-        v.STORE_BASE_URL +
+        _.STORE_BASE_URL +
         `curator/` +
         e.GetAccountID() +
         `/admin/ajaxgetlistdetails`,
       a = { listid: t };
     try {
       let r = await b.default.get(i, { params: a, cancelToken: n?.token });
-      if (r?.data?.success == 1) {
+      if (r?.data?.success == 1 && r.data.list_details) {
         let n = { ...r.data.list_details };
+        (m(t == n.listid, `Wanted` + t + `but got` + n.listid), S(n));
+        let i = C(r.data.curation_language, n);
         return (
-          m(t == n?.listid, `Wanted` + t + `but got` + n?.listid),
-          S(n),
-          C(r.data.curation_language, n),
-          this.m_mapList.set(t, n),
+          this.m_mapList.set(t, i),
           this.m_mapListIDToClanAccount.set(t, e.GetAccountID()),
-          n
+          i
         );
       }
     } catch (e) {
-      let t = d(e);
+      let t = p(e);
       console.error(
         `CCuratorListStore.LoadListDetails: error on load: ` + t.strErrorMsg,
         t,
@@ -102,11 +107,11 @@ var w = class e {
   }
   async LoadMyFollowedSaleCurationLists(e, t, n) {
     if (
-      !p.logged_in ||
+      !l.logged_in ||
       (u.Get().BIsLoaded() && u.Get().GetFollowedCuratorCount() == 0)
     )
       return [];
-    let r = v.STORE_BASE_URL + `curators/ajaxgetmycuratorsalelists`,
+    let r = _.STORE_BASE_URL + `curators/ajaxgetmycuratorsalelists`,
       i = {
         clan_account_id: e.GetAccountID(),
         clan_event_gid: t,
@@ -127,7 +132,7 @@ var w = class e {
   async LoadAllSaleCurationLists(e, t, n) {
     let r = this.m_mapEventGIDToLists.get(t);
     if (r !== void 0) return r;
-    let i = v.STORE_BASE_URL + `curators/ajaxfindcuratorlists`,
+    let i = _.STORE_BASE_URL + `curators/ajaxfindcuratorlists`,
       a = {
         clan_account_id: e.GetAccountID(),
         clan_event_gid: t,
@@ -156,10 +161,9 @@ var w = class e {
                     n.listid,
                     t.clan_account_id,
                   ),
-                    S(n),
-                    C(t.curation_language, n),
-                    this.m_mapList.set(n.listid, n),
-                    e.push(n));
+                    S(n));
+                  let r = C(t.curation_language, n);
+                  (this.m_mapList.set(r.listid, r), e.push(r));
                 });
               }),
               this.m_mapEventGIDToLists.set(a, e));
@@ -168,7 +172,7 @@ var w = class e {
         );
       }
     } catch (e) {
-      let t = d(e);
+      let t = p(e);
       console.error(r + `: error on load: ` + t.strErrorMsg, t);
     }
     return [];
@@ -184,7 +188,9 @@ var w = class e {
       t(() => {
         e.forEach((e) => {
           e.multi_detail_lists.forEach((t) => {
-            (S(t), C(e.curation_language, t), this.m_mapList.set(t.listid, t));
+            S(t);
+            let n = C(e.curation_language, t);
+            this.m_mapList.set(n.listid, n);
           });
         });
       });
@@ -201,9 +207,9 @@ var w = class e {
       : t && Array.isArray(t) && t.length == 0;
   }
 };
-g([a], w.prototype, `m_mapList`, void 0);
+f([a], w.prototype, `m_mapList`, void 0);
 function T(e, t) {
-  let n = l();
+  let n = v();
   return (
     (0, x.useEffect)(() => {
       if (w.Get().GetListDetails(t) || !e) return;
@@ -229,12 +235,13 @@ function T(e, t) {
   );
 }
 function E(e) {
-  let t = e && y.GetClanInfoByClanAccountID(e),
-    [n, r] = (0, x.useState)(!!t);
+  let t = null;
+  e && (t = y.GetClanInfoByClanAccountID(e) ?? null);
+  let [n, r] = (0, x.useState)(!!t);
   return (
     (0, x.useEffect)(() => {
       if (n && e) {
-        let t = f.InitFromClanID(e, v.EUNIVERSE);
+        let t = d.InitFromClanID(e, _.EUNIVERSE);
         y.LoadClanInfoForClanSteamID(t).finally(() => {
           r(!0);
         });
@@ -247,27 +254,28 @@ function D(e) {
   return !!e?.sale_clan_event_gid && !!e?.sale_clan_steamid;
 }
 function O(e) {
-  let t = l(),
-    n = D(e) ? e.sale_clan_event_gid : null,
-    r = n && c.GetClanEventModel(n);
+  let t = v(),
+    n = D(e) ? e?.sale_clan_event_gid : void 0,
+    r = e?.sale_clan_steamid,
+    i = c.GetClanEventModel(n);
   return (
     (0, x.useEffect)(() => {
-      if (r || !D(e)) return;
-      let i = b.default.CancelToken.source();
+      if (i || !n || !r) return;
+      let e = b.default.CancelToken.source();
       return (
         (async () => {
           (c.Init(),
             await c.LoadPartnerEventFromClanEventGIDAndClanSteamID(
-              new f(e.sale_clan_steamid),
+              new d(r),
               n,
               0,
             ),
-            !i.token.reason && t());
+            !e.token.reason && t());
         })(),
-        () => i.cancel(`unmounting CuratorList`)
+        () => e.cancel(`unmounting CuratorList`)
       );
-    }, [e, n, r, t]),
-    r
+    }, [e, n, r, i, t]),
+    i
   );
 }
 export { T as a, E as i, w as n, O as r, D as t };

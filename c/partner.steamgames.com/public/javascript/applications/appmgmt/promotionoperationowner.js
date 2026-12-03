@@ -37,6 +37,13 @@ import {
   _,
   _,
   _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
 } from "./chunk~de7f2df91c.js";
 import {
   _,
@@ -55,7 +62,8 @@ import {
   _,
   _,
   _,
-} from "./chunk~bd90a5fce7.js";
+  _,
+} from "./chunk~25a6634263.js";
 import { _ } from "./chunk~68b7e78d68.js";
 import { _, _, _, _, _, _, _ } from "./chunk~b4171a8747.js";
 import {
@@ -248,9 +256,7 @@ import { _ } from "./chunk~b390ee0f78.js";
 import { _, _, _, _ } from "./chunk~9fc22a4638.js";
 import { _, _ } from "./chunk~b0a84aab1b.js";
 import { _, _, _, _, _ } from "./chunk~43407e91ef.js";
-import { _, _, _, _, _, _, _ } from "./chunk~96e60d7578.js";
 import "./chunk~19394a4118.js";
-import { _ } from "./chunk~25a6634263.js";
 import { _ } from "./chunk~aae8417744.js";
 import { _, _ } from "./chunk~2e8feda0b1.js";
 import { _, _, _, _ } from "./chunk~fc8a9e4879.js";
@@ -43307,6 +43313,7 @@ var _ = class _ {
   m_activeOptInDef = [];
   m_draftOptInDef = [];
   m_archivedOptInDef = [];
+  m_cancelledOptInDef = [];
   m_game_tags = [];
   m_optin_stats = {};
   m_appReviewOptInDef = [];
@@ -43320,6 +43327,9 @@ var _ = class _ {
   }
   GetArchivedOptIn() {
     return this.m_archivedOptInDef;
+  }
+  GetCancelledOptIn() {
+    return this.m_cancelledOptInDef;
   }
   GetAppReviewOptIn() {
     return this.m_appReviewOptInDef;
@@ -43347,7 +43357,11 @@ var _ = class _ {
       (_ = this.m_archivedOptInDef.findIndex((_) => _.pageid == _.pageid)),
       _ != -1 &&
         (this.m_archivedOptInDef.splice(_, 1),
-        this.m_archivedOptInDef.unshift(_)));
+        this.m_archivedOptInDef.unshift(_)),
+      (_ = this.m_cancelledOptInDef.findIndex((_) => _.pageid == _.pageid)),
+      _ != -1 &&
+        (this.m_cancelledOptInDef.splice(_, 1),
+        this.m_cancelledOptInDef.unshift(_)));
   }
   RemoveOptinDefinition(_) {
     this.m_optInDef.delete(_);
@@ -43356,7 +43370,9 @@ var _ = class _ {
       (_ = this.m_draftOptInDef.findIndex((_) => _.pageid == _)),
       _ != -1 && this.m_draftOptInDef.splice(_, 1),
       (_ = this.m_archivedOptInDef.findIndex((_) => _.pageid == _)),
-      _ != -1 && this.m_archivedOptInDef.splice(_, 1));
+      _ != -1 && this.m_archivedOptInDef.splice(_, 1),
+      (_ = this.m_cancelledOptInDef.findIndex((_) => _.pageid == _)),
+      _ != -1 && this.m_cancelledOptInDef.splice(_, 1));
   }
   createdPageId;
   createPageErrMsg;
@@ -43458,11 +43474,13 @@ var _ = class _ {
     let _ = Math.floor(Date.now() / 1e3),
       _ = _.optin_type === _.k_EOptInType_PartnerAddressRequest,
       _ = _ ? _.optin_deadline_date : _.event_end_date;
-    (_ && _ < _
-      ? this.m_archivedOptInDef.push(_)
-      : _.sale_optin_enabled
-        ? this.m_activeOptInDef.push(_)
-        : this.m_draftOptInDef.push(_),
+    (_.rtime_optin_cancelled
+      ? this.m_cancelledOptInDef.push(_)
+      : _ && _ < _
+        ? this.m_archivedOptInDef.push(_)
+        : _.sale_optin_enabled
+          ? this.m_activeOptInDef.push(_)
+          : this.m_draftOptInDef.push(_),
       !_ &&
         (!_.sale_optin_enabled && _.event_start_date && _.event_start_date > _
           ? this.m_appReviewOptInDef.push(_)
@@ -46269,18 +46287,21 @@ var _ = class _ {
   }
   async FetchOptInEmailDefAndStats(_) {
     let _ = _.Init(_);
-    return (
-      _.Body().set_opt_in_name(_),
-      (
-        await _.GetPartnerAppOptInEmailDefAndStats(
-          this.m_steamInterface.GetServiceTransport(),
-          _,
-        )
-      )
-        .Body()
-        .defs()
-        .map((_) => _.toObject())
+    _.Body().set_opt_in_name(_);
+    let _ = await _.GetPartnerAppOptInEmailDefAndStats(
+      this.m_steamInterface.GetServiceTransport(),
+      _,
     );
+    return _.GetEResult() == 1
+      ? _.Body()
+          .defs()
+          .map((_) => _.toObject())
+      : (console.error(
+          `COptInEmailAdmin.FetchOptInEmailDefAndStats: request failed`,
+          _.GetEResult(),
+          _.GetErrorMessage(),
+        ),
+        null);
   }
   async LoadEstimateEmailReach(_) {
     let _ = _.Init(_);
@@ -47104,7 +47125,7 @@ var _ = (_) => {
     ),
     _ = [
       {
-        name: `Active Opt-In Events (${_.Get().GetActiveOptIn()?.length || 0})`,
+        name: `Active (${_.Get().GetActiveOptIn()?.length || 0})`,
         key: `active`,
         contents: (0, _.jsx)(_, {
           children: (0, _.jsx)(_, {
@@ -47116,7 +47137,7 @@ var _ = (_) => {
         onClick: _,
       },
       {
-        name: `Draft Opt-In Events (${_.Get().GetDraftOptIn()?.length || 0})`,
+        name: `Draft (${_.Get().GetDraftOptIn()?.length || 0})`,
         key: `draft`,
         contents: (0, _.jsx)(_, {
           children: (0, _.jsx)(_, {
@@ -47128,7 +47149,20 @@ var _ = (_) => {
         onClick: _,
       },
       {
-        name: `Archived Opt-In Events (${_.Get().GetArchivedOptIn()?.length || 0})`,
+        name: `Cancelled (${_.Get().GetCancelledOptIn()?.length || 0})`,
+        key: `cancelled`,
+        contents: (0, _.jsx)(_, {
+          children: (0, _.jsx)(_, {
+            list: _.Get().GetCancelledOptIn(),
+            stats: _.Get().GetOptInStats(),
+            bActiveOptIn: !0,
+            bReverseOrder: !0,
+          }),
+        }),
+        onClick: _,
+      },
+      {
+        name: `Archived (${_.Get().GetArchivedOptIn()?.length || 0})`,
         key: `archive`,
         contents: (0, _.jsx)(_, {
           children: (0, _.jsx)(_, {
@@ -47140,7 +47174,7 @@ var _ = (_) => {
         onClick: _,
       },
       {
-        name: `Active Opt-In Email`,
+        name: `Active Email`,
         key: `activeemail`,
         contents: (0, _.jsxs)(_, {
           children: [
@@ -66055,21 +66089,20 @@ var _ = _(
         });
       _
         ? (_.forEach((_) => _.set(_.email_def_id, _)),
-          _(_.GetOptInType()) &&
-            !_.BIsOptInEnabled() &&
-            (_ = (0, _.jsx)(`div`, {
-              className: _,
-              children: `This request is switched off. You can write, preview and test fire its emails now; switch it on before sending them.`,
-            })))
-        : (_ = _.BIsOptInEnabled()
-            ? (0, _.jsx)(`div`, {
-                className: _,
-                children: `Warning: We failed to load Email Definitions and Stats from the server. This means we cannot determine which emalis have already been sent and thus we cannot fire an email in this state. However emails can be created, edited and localized.`,
-              })
-            : (0, _.jsx)(`div`, {
-                className: _,
-                children: `Opt-in isn't enabled. You can create, edit and localized emalis. You canont stage or send emails on an inactive opt-in.`,
-              }));
+          _.BIsOptInEnabled() ||
+            (_ = _(_.GetOptInType())
+              ? (0, _.jsx)(`div`, {
+                  className: _,
+                  children: `This request is switched off. You can write, preview and test fire its emails now; switch it on before sending them.`,
+                })
+              : (0, _.jsx)(`div`, {
+                  className: _,
+                  children: `Opt-in isn't enabled. You can create, edit and localize emails. You cannot stage or send emails on an inactive opt-in.`,
+                })))
+        : (_ = (0, _.jsx)(`div`, {
+            className: _,
+            children: `Warning: We failed to load Email Definitions and Stats from the server. This means we cannot determine which emails have already been sent, so only draft emails are listed and no email can be fired. Emails can still be created, edited and localized.`,
+          }));
       let _ = [],
         _ = [],
         _ = [],
@@ -66096,42 +66129,43 @@ var _ = _(
           else {
             let _ = _.GetServerEmailDefID(),
               _ = _.get(_);
-            _
-              ? _(_.GetEmailTargeting()) ||
-                (_.stats && _.stats.completed
-                  ? _.push(
-                      (0, _.jsx)(
-                        _,
-                        {
-                          emailEditModel: _,
-                          bSelected: _,
-                          serverDef: _,
-                          history: _.history,
-                          children: (0, _.jsx)(_, {
+            _ &&
+              (_
+                ? _(_.GetEmailTargeting()) ||
+                  (_.stats && _.stats.completed
+                    ? _.push(
+                        (0, _.jsx)(
+                          _,
+                          {
                             emailEditModel: _,
+                            bSelected: _,
                             serverDef: _,
-                          }),
-                        },
-                        `sent` + _.GetUniqueID(),
-                      ),
-                    )
-                  : _.push(
-                      (0, _.jsx)(
-                        _,
-                        {
-                          emailEditModel: _,
-                          bSelected: _,
-                          serverDef: _,
-                          history: _.history,
-                          children: (0, _.jsx)(_, {
+                            history: _.history,
+                            children: (0, _.jsx)(_, {
+                              emailEditModel: _,
+                              serverDef: _,
+                            }),
+                          },
+                          `sent` + _.GetUniqueID(),
+                        ),
+                      )
+                    : _.push(
+                        (0, _.jsx)(
+                          _,
+                          {
                             emailEditModel: _,
+                            bSelected: _,
                             serverDef: _,
-                          }),
-                        },
-                        `staged` + _.GetUniqueID(),
-                      ),
-                    ))
-              : (_ || console.log(_), (_ = _));
+                            history: _.history,
+                            children: (0, _.jsx)(_, {
+                              emailEditModel: _,
+                              serverDef: _,
+                            }),
+                          },
+                          `staged` + _.GetUniqueID(),
+                        ),
+                      ))
+                : (_ || console.log(_), (_ = _)));
           }
         }),
         _
@@ -82406,8 +82440,7 @@ var _ = class _ {
         ));
   }
   constructor() {
-    let _ = _(`loyalty_webapi_token`, `application_config`),
-      _ = _(new _(_.WEBAPI_BASE_URL, _ || void 0));
+    let _ = _(new _(_.WEBAPI_BASE_URL));
     ((this.m_serviceTransport = _.GetServiceTransport()),
       (this.m_anonymousServiceTransport = _.GetAnonymousServiceTransport()));
   }

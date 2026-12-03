@@ -17,9 +17,13 @@ function _(_) {
       (_.list_jsondata = {}));
 }
 function _(_, _) {
-  ((_.localized_flat_title = _([], 32, null)),
-    (_.localized_flat_blurb = _([], 32, null)),
-    (_.localized_flat_link = _([], 32, null)),
+  let _ = {
+    ..._,
+    localized_flat_title: _([], 32, null),
+    localized_flat_blurb: _([], 32, null),
+    localized_flat_link: _([], 32, null),
+  };
+  return (
     _.title !== `0` && (_.localized_flat_title[_] = _.title),
     _.blurb !== `0` && (_.localized_flat_blurb[_] = _.blurb),
     _.link !== `0` && (_.localized_flat_link[_] = _.link),
@@ -34,7 +38,9 @@ function _(_, _) {
     _.link_localization.forEach((_) => {
       _.localized_string?.length > 0 &&
         (_.localized_flat_link[_.language] = _.localized_string);
-    }));
+    }),
+    _
+  );
 }
 var _ = class _ {
   m_mapList = new Map();
@@ -65,14 +71,13 @@ var _ = class _ {
         params: _,
         cancelToken: _?.token,
       });
-      if (_?.data?.success == 1) {
+      if (_?.data?.success == 1 && _.data.list_details) {
         let _ = {
           ..._.data.list_details,
         };
+        (_(_ == _.listid, `Wanted` + _ + `but got` + _.listid), _(_));
+        let _ = _(_.data.curation_language, _);
         return (
-          _(_ == _?.listid, `Wanted` + _ + `but got` + _?.listid),
-          _(_),
-          _(_.data.curation_language, _),
           this.m_mapList.set(_, _),
           this.m_mapListIDToClanAccount.set(_, _.GetAccountID()),
           _
@@ -146,10 +151,9 @@ var _ = class _ {
                     _.listid,
                     _.clan_account_id,
                   ),
-                    _(_),
-                    _(_.curation_language, _),
-                    this.m_mapList.set(_.listid, _),
-                    _.push(_));
+                    _(_));
+                  let _ = _(_.curation_language, _);
+                  (this.m_mapList.set(_.listid, _), _.push(_));
                 });
               }),
               this.m_mapEventGIDToLists.set(_, _));
@@ -174,7 +178,9 @@ var _ = class _ {
       _(() => {
         _.forEach((_) => {
           _.multi_detail_lists.forEach((_) => {
-            (_(_), _(_.curation_language, _), this.m_mapList.set(_.listid, _));
+            _(_);
+            let _ = _(_.curation_language, _);
+            this.m_mapList.set(_.listid, _);
           });
         });
       });
@@ -228,8 +234,9 @@ function _(_, _) {
   );
 }
 function _(_) {
-  let _ = _ && _.GetClanInfoByClanAccountID(_),
-    [_, _] = (0, _.useState)(!!_);
+  let _ = null;
+  _ && (_ = _.GetClanInfoByClanAccountID(_) ?? null);
+  let [_, _] = (0, _.useState)(!!_);
   return (
     (0, _.useEffect)(() => {
       if (_ && _) {
@@ -247,17 +254,18 @@ function _(_) {
 }
 function _(_) {
   let _ = _(),
-    _ = _(_) ? _.sale_clan_event_gid : null,
-    _ = _ && _.GetClanEventModel(_);
+    _ = _(_) ? _?.sale_clan_event_gid : void 0,
+    _ = _?.sale_clan_steamid,
+    _ = _.GetClanEventModel(_);
   return (
     (0, _.useEffect)(() => {
-      if (_ || !_(_)) return;
+      if (_ || !_ || !_) return;
       let _ = _.default.CancelToken.source();
       return (
         (async () => {
           (_.Init(),
             await _.LoadPartnerEventFromClanEventGIDAndClanSteamID(
-              new _(_.sale_clan_steamid),
+              new _(_),
               _,
               0,
             ),
@@ -265,7 +273,7 @@ function _(_) {
         })(),
         () => _.cancel(`unmounting CuratorList`)
       );
-    }, [_, _, _, _]),
+    }, [_, _, _, _, _]),
     _
   );
 }

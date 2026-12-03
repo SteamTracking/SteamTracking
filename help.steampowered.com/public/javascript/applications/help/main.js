@@ -22004,8 +22004,7 @@ var rd = class e {
       F.IN_STEAMUI || (this.ReadInitialPayload(), this.SetUpWebAPIInterface()));
   }
   SetUpWebAPIInterface() {
-    let e = j(`faqstore`, `application_config`)?.webapi_token;
-    this.m_steamInterface = Kr(new Ei(F.WEBAPI_BASE_URL, e));
+    this.m_steamInterface = Kr(new Ei(F.WEBAPI_BASE_URL));
   }
   ReadInitialPayload() {
     let e = j(`faqstore`, `application_config`);
@@ -71320,6 +71319,7 @@ var qJ = class e extends W.Message {
             generate_new_token: { n: 2, br: B.readBool, bw: M.writeBool },
             version: { n: 3, d: 1, br: B.readUint32, bw: M.writeUint32 },
             caller_version: { n: 4, br: B.readUint32, bw: M.writeUint32 },
+            device_identifier: { n: 5, br: B.readString, bw: M.writeString },
           },
         }),
         e.sm_m
@@ -71677,44 +71677,45 @@ async function hY(e) {
     );
   }
 }
-async function gY(e, t, n) {
-  let r, i;
+async function gY(e, t, n, r) {
+  let i, a;
   try {
     let n = pe.Init(oY);
     (n.Body().set_sms_code(t),
       n.Body().set_generate_new_token(!0),
       n.Body().set_version(pY),
-      n.Body().set_caller_version(fY));
-    let a = await dY.RemoveAuthenticatorViaChallengeContinue(e, n);
-    r = a.GetEResult();
-    let o = a.Body().replacement_token();
-    r === 1 && a.Body().success() && o
-      ? (i = BJ(o.toObject()))
-      : (a.DEBUG_LogToConsole(),
+      n.Body().set_caller_version(fY),
+      r && n.Body().set_device_identifier(r));
+    let o = await dY.RemoveAuthenticatorViaChallengeContinue(e, n);
+    i = o.GetEResult();
+    let s = o.Body().replacement_token();
+    i === 1 && o.Body().success() && s
+      ? (a = BJ(s.toObject()))
+      : (o.DEBUG_LogToConsole(),
         IJ(
-          `RemoveAuthenticatorViaChallengeContinue failed, eresult: ${r}, success: ${a.Body().success()}`,
+          `RemoveAuthenticatorViaChallengeContinue failed, eresult: ${i}, success: ${o.Body().success()}`,
         ),
-        r === 1 && (r = 2));
+        i === 1 && (i = 2));
   } catch (e) {
     return (
       IJ(`Unexpected error from RemoveAuthenticatorViaChallengeContinue`, e),
       { eNextStep: 2, eResult: 2 }
     );
   }
-  if (i) {
-    let e = n ? await _Y(n, i) : void 0;
-    return { eNextStep: 1, eResult: r, guardData: i, eSaveResult: e };
+  if (a) {
+    let e = n ? await _Y(n, a) : void 0;
+    return { eNextStep: 1, eResult: i, guardData: a, eSaveResult: e };
   }
-  switch (r) {
+  switch (i) {
     case 94:
     case 27:
     case 10:
     case 20:
     case 16:
     case 3:
-      return { eNextStep: 0, eResult: r };
+      return { eNextStep: 0, eResult: i };
     default:
-      return { eNextStep: 2, eResult: r };
+      return { eNextStep: 2, eResult: i };
   }
 }
 async function _Y(e, t) {
@@ -72110,16 +72111,21 @@ var vY = class extends UJ {
       (this.m_eMoveResult = void 0),
       (this.m_eStatus = 8));
   }
-  async FinishMoveAuthenticator(e, t) {
+  async FinishMoveAuthenticator(e, t, n) {
     H(
       !!this.m_weakAuthWebInterface,
       `Finishing authenticator move before StartMoveAuthenticator`,
     );
-    let n = await gY(this.m_weakAuthWebInterface.GetServiceTransport(), e, t);
-    switch (((this.m_eMoveResult = n.eResult), n.eNextStep)) {
+    let r = await gY(
+      this.m_weakAuthWebInterface.GetServiceTransport(),
+      e,
+      t,
+      n,
+    );
+    switch (((this.m_eMoveResult = r.eResult), r.eNextStep)) {
       case mY.MoveComplete:
-        ((this.m_replacementAuthenticator = n.guardData),
-          (this.m_eMoveSaveResult = n.eSaveResult),
+        ((this.m_replacementAuthenticator = r.guardData),
+          (this.m_eMoveSaveResult = r.eSaveResult),
           (this.m_bUsingCodeOverride = !1),
           (this.m_eStatus = 9));
         break;
@@ -72128,9 +72134,9 @@ var vY = class extends UJ {
         break;
       case mY.Failed:
       default:
-        this.SetFailureStateWithEResult(RJ.MoveAuthenticator, n.eResult);
+        this.SetFailureStateWithEResult(RJ.MoveAuthenticator, r.eResult);
     }
-    return n.eResult;
+    return r.eResult;
   }
   FinishMoveRecovery() {
     this.m_eStatus = 5;

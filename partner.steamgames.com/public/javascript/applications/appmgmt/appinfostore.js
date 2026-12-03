@@ -2,15 +2,17 @@
  ****/
 
 import {
-  Dt as e,
-  G as t,
-  g as n,
-  k as r,
-  n as i,
-  z as a,
+  A as e,
+  C as t,
+  S as n,
+  W as r,
+  a as i,
+  pt as a,
+  rt as o,
+  tn as s,
+  yt as c,
 } from "./chunk~de7f2df91c.js";
-import { Nt as o } from "./chunk~bd90a5fce7.js";
-import { S as s, i as c, x as l } from "./chunk~96e60d7578.js";
+import { Ft as l } from "./chunk~25a6634263.js";
 import { t as u } from "./chunk~19394a4118.js";
 import { a as d, n as f, t as p } from "./chunk~ca0c999570.js";
 function m(e, t) {
@@ -23,7 +25,7 @@ function m(e, t) {
   });
 }
 function h() {
-  return n.EUNIVERSE != 1;
+  return r.EUNIVERSE != 1;
 }
 function g(e, t, n, r) {
   let i = !1,
@@ -63,7 +65,7 @@ function y(e, t, n, r) {
 }
 var b = class {
     m_nLastUpdated = 0;
-    m_mapLanguages = s.map();
+    m_mapLanguages = t.map();
     m_appid;
     m_fetching = null;
     constructor(e) {
@@ -76,7 +78,7 @@ var b = class {
       return this.m_mapLanguages.has(e) ? this.m_mapLanguages.get(e) : null;
     }
     GetTokenLists() {
-      let e = r.LANGUAGE;
+      let e = o.LANGUAGE;
       return (e == `english` ? [e] : [e, `english`])
         .map((e) => this.GetTokenList(e))
         .filter((e) => !!e);
@@ -92,16 +94,16 @@ var b = class {
   x = 1209600,
   S = class {
     m_CMInterface;
-    m_mapAppInfo = s.map();
-    m_mapRichPresenceLoc = s.map();
+    m_mapAppInfo = t.map();
+    m_mapRichPresenceLoc = t.map();
     m_cAppInfoRequestsInFlight = 0;
     m_setPendingAppInfo = new Set();
     m_PendingAppInfoPromise;
     m_PendingAppInfoResolve;
     m_CacheStorage = null;
-    m_fnCallbackOnAppInfoLoaded = new o();
+    m_fnCallbackOnAppInfoLoaded = new l();
     constructor() {
-      l(this);
+      n(this);
     }
     Init(e) {
       this.m_CMInterface = e;
@@ -114,27 +116,27 @@ var b = class {
     get CMInterface() {
       return this.m_CMInterface;
     }
-    RegisterCallbackOnLoad(t) {
+    RegisterCallbackOnLoad(e) {
       this.BHavePendingAppInfoRequests()
-        ? this.m_fnCallbackOnAppInfoLoaded.Register(t)
-        : (e(
+        ? this.m_fnCallbackOnAppInfoLoaded.Register(e)
+        : (s(
             !1,
             `Registering for callback on appinfo load, but nothing queued`,
           ),
-          t());
+          e());
     }
     IsLoadingAppID(e) {
       return this.m_setPendingAppInfo.has(e);
     }
-    GetAppInfo(t) {
+    GetAppInfo(e) {
       if (
-        (e(this.m_CMInterface, `CAppInfoStore.GetAppInfo called before Init`),
-        !this.m_mapAppInfo.has(t))
+        (s(this.m_CMInterface, `CAppInfoStore.GetAppInfo called before Init`),
+        !this.m_mapAppInfo.has(e))
       ) {
-        let e = new u(t);
-        (this.m_mapAppInfo.set(t, e), this.QueueAppInfoRequest(t));
+        let t = new u(e);
+        (this.m_mapAppInfo.set(e, t), this.QueueAppInfoRequest(e));
       }
-      return this.m_mapAppInfo.get(t);
+      return this.m_mapAppInfo.get(e);
     }
     QueueAppInfoRequest(e) {
       return e
@@ -158,15 +160,15 @@ var b = class {
     }
     async LoadAppInfoBatch(e) {
       this.m_cAppInfoRequestsInFlight++;
-      let n = await this.LoadAppInfoBatchFromLocalCache(e);
-      if (n.length) {
-        (console.log(`Loading batch of App Info from Steam: `, n),
+      let t = await this.LoadAppInfoBatchFromLocalCache(e);
+      if (t.length) {
+        (console.log(`Loading batch of App Info from Steam: `, t),
           await this.m_CMInterface?.WaitUntilLoggedOn());
-        let e = t.Init(f);
-        for (e.Body().set_language(a(r.LANGUAGE)); n.length > 0;) {
-          let t = Math.min(50, n.length),
-            r = n.slice(0, t);
-          ((n = n.slice(t)), e.Body().set_appids(r));
+        let e = c.Init(f);
+        for (e.Body().set_language(a(o.LANGUAGE)); t.length > 0;) {
+          let n = Math.min(50, t.length),
+            r = t.slice(0, n);
+          ((t = t.slice(n)), e.Body().set_appids(r));
           let i = await d.GetApps(this.m_CMInterface.GetServiceTransport(), e);
           i.GetEResult() == 1
             ? this.OnGetAppsResponse(i)
@@ -181,18 +183,18 @@ var b = class {
         (this.m_fnCallbackOnAppInfoLoaded.Dispatch(),
         this.m_fnCallbackOnAppInfoLoaded.ClearAllCallbacks());
     }
-    OnGetAppsResponse(t) {
-      let n = [];
-      for (let r of t.Body().apps()) {
-        let t = this.m_mapAppInfo.get(r.appid());
-        (e(t, `Got AppInfo response for unrequested AppID: ${r.appid()}`),
-          t &&
-            ((t = new u(r.appid())),
-            t.DeserializeFromMessage(r),
-            this.m_mapAppInfo.set(r.appid(), t),
-            n.push(t)));
+    OnGetAppsResponse(e) {
+      let t = [];
+      for (let n of e.Body().apps()) {
+        let e = this.m_mapAppInfo.get(n.appid());
+        (s(e, `Got AppInfo response for unrequested AppID: ${n.appid()}`),
+          e &&
+            ((e = new u(n.appid())),
+            e.DeserializeFromMessage(n),
+            this.m_mapAppInfo.set(n.appid(), e),
+            t.push(e)));
       }
-      this.SaveAppInfoBatchToLocalCache(n);
+      this.SaveAppInfoBatchToLocalCache(t);
     }
     OnAppOverviewChange(e) {
       for (let t of e) {
@@ -224,38 +226,38 @@ var b = class {
     GetCacheKeyForAppID(e) {
       return `APPINFO_` + e;
     }
-    async LoadAppInfoBatchFromLocalCache(t) {
-      if (!this.m_CacheStorage) return t;
-      console.log(`Loading batch of App Info from Local Cache: `, t);
-      let n = new Date(new Date().getTime() - x * 1e3),
-        r = async (t) => {
-          let r = await this.m_CacheStorage?.GetObject(
-            this.GetCacheKeyForAppID(t),
+    async LoadAppInfoBatchFromLocalCache(e) {
+      if (!this.m_CacheStorage) return e;
+      console.log(`Loading batch of App Info from Local Cache: `, e);
+      let t = new Date(new Date().getTime() - x * 1e3),
+        n = async (e) => {
+          let n = await this.m_CacheStorage?.GetObject(
+            this.GetCacheKeyForAppID(e),
           );
-          if (!r) return t;
-          let i = this.m_mapAppInfo.get(t);
+          if (!n) return e;
+          let r = this.m_mapAppInfo.get(e);
           return (
-            e(
-              i,
+            s(
+              r,
               `Didn't find AppInfo in our map when loading from cache but it should've been there?`,
             ),
-            i
-              ? ((i = new u(t)),
-                i.DeserializeFromCacheObject(r),
-                i.is_initialized
-                  ? (this.m_mapAppInfo.set(t, i),
-                    i.time_updated_from_server < n ? t : null)
+            r
+              ? ((r = new u(e)),
+                r.DeserializeFromCacheObject(n),
+                r.is_initialized
+                  ? (this.m_mapAppInfo.set(e, r),
+                    r.time_updated_from_server < t ? e : null)
                   : (console.warn(
                       `Failed to deserialize cached App Info: `,
-                      t,
-                      r,
+                      e,
+                      n,
                     ),
-                    t))
-              : t
+                    e))
+              : e
           );
         },
-        i = t.map((e) => r(e));
-      return (await Promise.all(i)).filter((e) => e !== null);
+        r = e.map((e) => n(e));
+      return (await Promise.all(r)).filter((e) => e !== null);
     }
     async SaveAppInfoBatchToLocalCache(e) {
       if (this.m_CacheStorage) {
@@ -274,10 +276,10 @@ var b = class {
       }
     }
     Localize(e, t, n) {
-      let i = this.GetRichPresenceLoc(e);
-      return i
-        ? i.Localize(t, n)
-        : r.EUNIVERSE == 1
+      let r = this.GetRichPresenceLoc(e);
+      return r
+        ? r.Localize(t, n)
+        : o.EUNIVERSE == 1
           ? ``
           : (console.log(
               `Unable to find app localization information for app ${e} token ${t}, this may not have had a chance to load yet`,
@@ -321,13 +323,13 @@ var b = class {
           ((e.m_fetching = this.m_CMInterface
             .WaitUntilLoggedOn()
             .then(() => {
-              let n = t.Init(p);
+              let t = c.Init(p);
               return (
-                n.Body().set_appid(e.GetAppID()),
-                n.Body().set_language(r.LANGUAGE),
+                t.Body().set_appid(e.GetAppID()),
+                t.Body().set_language(o.LANGUAGE),
                 d.GetAppRichPresenceLocalization(
                   this.m_CMInterface.GetServiceTransport(),
-                  n,
+                  t,
                 )
               );
             })
@@ -347,7 +349,7 @@ var b = class {
       );
     }
   };
-(i([c], S.prototype, `OnGetAppsResponse`, null),
-  i([c], S.prototype, `OnRichPresenceLocUpdate`, null));
+(e([i], S.prototype, `OnGetAppsResponse`, null),
+  e([i], S.prototype, `OnRichPresenceLocUpdate`, null));
 var C = new S();
 export { C as t };

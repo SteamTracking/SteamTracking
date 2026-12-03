@@ -4,15 +4,15 @@
 import { o as e, r as t } from "./chunk~f025431ab0.js";
 import { It as n, c as r, dt as i } from "./chunk~01cfc309bf.js";
 import {
-  Vx as a,
-  Wb as o,
-  eS as s,
-  fr as c,
-  ib as l,
-  jc as u,
-  qb as d,
-  sr as f,
-  ss as p,
+  Fc as a,
+  Wx as o,
+  Xb as s,
+  cr as c,
+  pr as l,
+  qb as u,
+  rS as d,
+  sb as f,
+  us as p,
 } from "./main.js";
 var m = e(n()),
   h = t({
@@ -112,7 +112,7 @@ var m = e(n()),
     m_nLocalOffsetYPct;
     m_fnMouseUp = null;
     m_fnMouseMove = null;
-    m_listeners = new o();
+    m_listeners = new u();
     m_strDescription = ``;
     m_aspectRatio = 1;
     componentWillUnmount() {
@@ -219,13 +219,13 @@ var m = e(n()),
             });
             break;
           case `middle`: {
-            let t = a(
+            let t = o(
                 this.CalcLeftEdge(e.clientX),
                 0,
                 100 - this.state.curWidthPct,
               ),
               n = 100 - (t + this.state.curWidthPct),
-              r = a(
+              r = o(
                 this.CalcTopEdge(e.clientY),
                 0,
                 100 - this.state.curHeightPct,
@@ -261,21 +261,21 @@ var m = e(n()),
           e.curRightPosPct === void 0
             ? this.state.curRightPosPct
             : e.curRightPosPct,
-        o = a(
+        a = o(
           100 - i - r,
           this.props.widthMinPct || 0,
           this.props.widthMaxPct || 100,
         ),
-        s = a(
+        s = o(
           100 - n - t,
           this.props.heightMinPct || 0,
           this.props.heightMaxPct || 100,
         );
       (this.props.bLockAspectRatio &&
         (e.curLeftPosPct !== void 0 || e.curRightPosPct !== void 0
-          ? (s = o / this.m_aspectRatio)
-          : (o = s * this.m_aspectRatio)),
-        e.curLeftPosPct === void 0 ? (i = 100 - (r + o)) : (r = 100 - i - o),
+          ? (s = a / this.m_aspectRatio)
+          : (a = s * this.m_aspectRatio)),
+        e.curLeftPosPct === void 0 ? (i = 100 - (r + a)) : (r = 100 - i - a),
         e.curTopPosPct === void 0 ? (n = 100 - (t + s)) : (t = 100 - n - s));
       let c = 100 - i - r,
         l = 100 - n - t;
@@ -309,16 +309,16 @@ var m = e(n()),
         : 0;
     }
     CalcLeftEdge(e) {
-      return a(this.GetXPercent(e), 0, 100);
+      return o(this.GetXPercent(e), 0, 100);
     }
     CalcRightEdge(e) {
-      return a(100 - (this.GetXPercent(e) + this.state.curWidthPct), 0, 100);
+      return o(100 - (this.GetXPercent(e) + this.state.curWidthPct), 0, 100);
     }
     CalcTopEdge(e) {
-      return a(this.GetYPercent(e), 0, 100);
+      return o(this.GetYPercent(e), 0, 100);
     }
     CalcBottomEdge(e) {
-      return a(100 - (this.GetYPercent(e) + this.state.curHeightPct), 0, 100);
+      return o(100 - (this.GetYPercent(e) + this.state.curHeightPct), 0, 100);
     }
     OnMouseUp(e, t) {
       (this.setState({
@@ -431,7 +431,7 @@ var m = e(n()),
                       (0, G.jsx)(`div`, {
                         className: `o5BUe1m-4BM-`,
                         onClick: this.HandleDelete,
-                        children: (0, G.jsx)(u, {}),
+                        children: (0, G.jsx)(a, {}),
                       }),
                     !this.props.bDisableLink &&
                       (0, G.jsx)(`div`, {
@@ -479,36 +479,36 @@ var m = e(n()),
               (0, G.jsxs)(`div`, {
                 className: `_1Be3592R7Ao-`,
                 children: [
-                  (0, G.jsx)(f, {
+                  (0, G.jsx)(c, {
                     className: void 0,
                     type: `text`,
                     name: `link_url`,
                     value: this.state.text_link_url,
-                    label: l(`#SteamTV_LinkURL`),
+                    label: f(`#SteamTV_LinkURL`),
                     placeholder: `https://www.example.com`,
                     onChange: this.OnSetLinkURLChange,
                     mustBeURL: !0,
                   }),
-                  (0, G.jsx)(f, {
+                  (0, G.jsx)(c, {
                     className: void 0,
                     type: `text`,
                     name: `link_description`,
                     value: this.state.text_link_description,
-                    label: l(`#SteamTV_LinkDescription`),
-                    placeholder: l(`#SteamTV_LinkDescription_Placeholder`),
+                    label: f(`#SteamTV_LinkDescription`),
+                    placeholder: f(`#SteamTV_LinkDescription_Placeholder`),
                     onChange: this.OnSetLinkDescriptionChange,
                   }),
                   (0, G.jsxs)(`div`, {
                     className: `fzB9IY83oAQ-`,
                     children: [
-                      (0, G.jsxs)(c, {
+                      (0, G.jsxs)(l, {
                         disabled: !this.state.valid_link,
                         onClick: this.OnSaveLink,
-                        children: [` `, l(`#Button_OK`), ` `],
+                        children: [` `, f(`#Button_OK`), ` `],
                       }),
-                      (0, G.jsxs)(c, {
+                      (0, G.jsxs)(l, {
                         onClick: this.OnEditLink,
-                        children: [` `, l(`#Button_Cancel`)],
+                        children: [` `, f(`#Button_Cancel`)],
                       }),
                     ],
                   }),
@@ -519,14 +519,14 @@ var m = e(n()),
       );
     }
   };
-(d([s], K.prototype, `LinkRegionBoxRef`, null),
-  d([s], K.prototype, `OnMouseDown`, null),
-  d([s], K.prototype, `OnMouseMove`, null),
-  d([s], K.prototype, `OnMouseUp`, null),
-  d([s], K.prototype, `HandleDelete`, null),
-  d([s], K.prototype, `OnSetLinkURLChange`, null),
-  d([s], K.prototype, `OnSetLinkDescriptionChange`, null),
-  d([s], K.prototype, `OnSaveLink`, null),
-  d([s], K.prototype, `OnEditLink`, null),
-  (K = d([r], K)));
+(s([d], K.prototype, `LinkRegionBoxRef`, null),
+  s([d], K.prototype, `OnMouseDown`, null),
+  s([d], K.prototype, `OnMouseMove`, null),
+  s([d], K.prototype, `OnMouseUp`, null),
+  s([d], K.prototype, `HandleDelete`, null),
+  s([d], K.prototype, `OnSetLinkURLChange`, null),
+  s([d], K.prototype, `OnSetLinkDescriptionChange`, null),
+  s([d], K.prototype, `OnSaveLink`, null),
+  s([d], K.prototype, `OnEditLink`, null),
+  (K = s([r], K)));
 export { K as t };

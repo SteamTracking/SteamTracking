@@ -105,7 +105,7 @@ function Blotter_SelectScreenshot( galleryid, screenshotid, spoiler )
 	$(ssid ).up('a' ).href= ss.m_modalContentLink;
 
 	// caption
-	$('title_' + galleryid).innerHTML = ss.m_caption;
+	$('title_' + galleryid).textContent = ss.m_caption;
 
 	// switch in the new comments
 	$('ratingcontrols_ss_' + gallery.m_screenshotActive).show();
@@ -366,7 +366,7 @@ function Blotter_GameSelector_Update()
 								{
 									var elSuggestion = new Element( 'div', {'class': 'game_suggestion popup_menu_item' } );
 									var el = new Element('div', { id: 'blotter_appselect_app_option_' + json[i].appid, 'class': 'option ellipsis' }).update( json[i].name.escapeHTML() );
-									el.observe( 'click', Blotter_SelectGame.bind( null, json[i].appid, json[i].name ) );
+									el.observe( 'click', Blotter_SelectGame.bind( null, json[i].appid, json[i].name.escapeHTML() ) );
 									$('blotter_appselect_suggestions').appendChild( el );
 								}
 							}

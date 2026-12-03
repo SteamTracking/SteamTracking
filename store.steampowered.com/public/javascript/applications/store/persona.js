@@ -4,7 +4,7 @@
 import { Ot as e, kt as t, xt as n } from "./chunk~01cfc309bf.js";
 import { n as r, r as i } from "./chunk~0278ae6236.js";
 import { t as a } from "./chunk~c55d6473b2.js";
-import { Ob as o, ib as s, qb as c, vx as l } from "./main.js";
+import { Xb as o, jb as s, sb as c, xx as l } from "./main.js";
 function u(e) {
   let t = `offline`;
   return (
@@ -155,7 +155,7 @@ var d = class {
         return e.Localize(t, this.m_mapRichPresence);
       }
     } else if (this.HasStateFlag(8))
-      return s(`#PersonaStateRemotePlayTogether`);
+      return c(`#PersonaStateRemotePlayTogether`);
     return ``;
   }
   GetCurrentGameStatus() {
@@ -173,13 +173,13 @@ var d = class {
     return ((t *= n > 86400 ? e : n > 2 * e ? 60 : 15), t);
   }
   GetOfflineStatusTime() {
-    if (this.last_seen_online == 0) return s(`#PersonaStateOffline`);
+    if (this.last_seen_online == 0) return c(`#PersonaStateOffline`);
     let e = this.GetOfflineStatusUpdateRate();
     (!l.IN_MOBILE || e <= 60) && n(e);
     let t = a.CMInterface.GetServerRTime32() - this.last_seen_online;
     return t < 60
-      ? s(`#PersonaStateLastSeen_JustNow`)
-      : s(`#PersonaStateLastSeen`, o(t));
+      ? c(`#PersonaStateLastSeen_JustNow`)
+      : c(`#PersonaStateLastSeen`, s(t));
   }
   GetLocalizedOnlineStatus() {
     switch (this.m_ePersonaState) {
@@ -187,17 +187,17 @@ var d = class {
       case 7:
         return this.GetOfflineStatusTime();
       case 1:
-        return s(`#PersonaStateOnline`);
+        return c(`#PersonaStateOnline`);
       case 2:
-        return s(`#PersonaStateBusy`);
+        return c(`#PersonaStateBusy`);
       case 3:
-        return s(`#PersonaStateAway`);
+        return c(`#PersonaStateAway`);
       case 4:
-        return s(`#PersonaStateSnooze`);
+        return c(`#PersonaStateSnooze`);
       case 5:
-        return s(`#PersonaStateLookingToTrade`);
+        return c(`#PersonaStateLookingToTrade`);
       case 6:
-        return s(`#PersonaStateLookingToPlay`);
+        return c(`#PersonaStateLookingToPlay`);
       default:
         return ``;
     }
@@ -264,27 +264,27 @@ var d = class {
       : `${l.COMMUNITY_BASE_URL}profiles/${this.m_steamid.ConvertTo64BitString()}/`;
   }
 };
-(c([t], d.prototype, `m_bInitialized`, void 0),
-  c([t], d.prototype, `m_ePersonaState`, void 0),
-  c([t], d.prototype, `m_unGamePlayedAppID`, void 0),
-  c([t], d.prototype, `m_gameid`, void 0),
-  c([t], d.prototype, `m_unPersonaStateFlags`, void 0),
-  c([t], d.prototype, `m_strPlayerName`, void 0),
-  c([t], d.prototype, `m_strAvatarHash`, void 0),
-  c([t], d.prototype, `m_strAccountName`, void 0),
-  c([t], d.prototype, `m_rtLastSeenOnline`, void 0),
-  c([t], d.prototype, `m_strGameExtraInfo`, void 0),
-  c([t], d.prototype, `m_unGameServerIP`, void 0),
-  c([t], d.prototype, `m_unGameServerPort`, void 0),
-  c([t], d.prototype, `m_game_lobby_id`, void 0),
-  c([t], d.prototype, `m_bPlayerNamePending`, void 0),
-  c([t], d.prototype, `m_bAvatarPending`, void 0),
-  c([t], d.prototype, `m_broadcastId`, void 0),
-  c([t], d.prototype, `m_broadcastAccountId`, void 0),
-  c([t], d.prototype, `m_broadcastAppId`, void 0),
-  c([t], d.prototype, `m_broadcastViewerCount`, void 0),
-  c([t], d.prototype, `m_strBroadcastTitle`, void 0),
-  c([t], d.prototype, `m_bCommunityBanned`, void 0),
-  c([t], d.prototype, `m_eGamingDeviceType`, void 0),
-  c([t], d.prototype, `m_bNameInitialized`, void 0));
+(o([t], d.prototype, `m_bInitialized`, void 0),
+  o([t], d.prototype, `m_ePersonaState`, void 0),
+  o([t], d.prototype, `m_unGamePlayedAppID`, void 0),
+  o([t], d.prototype, `m_gameid`, void 0),
+  o([t], d.prototype, `m_unPersonaStateFlags`, void 0),
+  o([t], d.prototype, `m_strPlayerName`, void 0),
+  o([t], d.prototype, `m_strAvatarHash`, void 0),
+  o([t], d.prototype, `m_strAccountName`, void 0),
+  o([t], d.prototype, `m_rtLastSeenOnline`, void 0),
+  o([t], d.prototype, `m_strGameExtraInfo`, void 0),
+  o([t], d.prototype, `m_unGameServerIP`, void 0),
+  o([t], d.prototype, `m_unGameServerPort`, void 0),
+  o([t], d.prototype, `m_game_lobby_id`, void 0),
+  o([t], d.prototype, `m_bPlayerNamePending`, void 0),
+  o([t], d.prototype, `m_bAvatarPending`, void 0),
+  o([t], d.prototype, `m_broadcastId`, void 0),
+  o([t], d.prototype, `m_broadcastAccountId`, void 0),
+  o([t], d.prototype, `m_broadcastAppId`, void 0),
+  o([t], d.prototype, `m_broadcastViewerCount`, void 0),
+  o([t], d.prototype, `m_strBroadcastTitle`, void 0),
+  o([t], d.prototype, `m_bCommunityBanned`, void 0),
+  o([t], d.prototype, `m_eGamingDeviceType`, void 0),
+  o([t], d.prototype, `m_bNameInitialized`, void 0));
 export { u as n, d as t };

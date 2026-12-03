@@ -12433,8 +12433,7 @@ function _(_) {
   );
 }
 function _() {
-  let _ = _(`partnerbrowse_webapi_token`, `application_config`);
-  return _(new _(_.WEBAPI_BASE_URL, _));
+  return _(new _(_.WEBAPI_BASE_URL));
 }
 function _(_) {
   return _.Initialize(_.GetServiceTransport(), _.is_partner_member);

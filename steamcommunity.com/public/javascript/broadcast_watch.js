@@ -50,11 +50,8 @@ var CBroadcastWatch = function( strBaseURL, broadcastAccountID, steamIDBroadcast
 	this.m_timeoutUpdate = null;
 	this.m_timeoutHeartbeat = null;
 	this.m_elVideoPlayer = document.getElementById( 'videoplayer' );
-	this.m_xhrViewUsers = null;
 	this.m_DASHPlayerStats = null;
-	this.m_bChatEnabled = null;
 	this.m_bVideoEnabled = null;
-	this.m_bDisableChatTooltips = false;
 	this.m_IFrameHelper = IFrameHelper;
 	this.m_nVideoLimitFPS = nVideoLimitFPS ? nVideoLimitFPS : 0;
 	this.m_eWatchLocation = eWatchLocation;
@@ -83,11 +80,6 @@ CBroadcastWatch.prototype.ToggleStats = function()
 {
 	if ( this.m_DASHPlayerStats )
 		this.m_DASHPlayerStats.Toggle();
-};
-
-CBroadcastWatch.prototype.GetChat = function()
-{
-	return this.m_chat;
 };
 
 CBroadcastWatch.prototype.GetBroadcastID = function()
@@ -189,12 +181,11 @@ CBroadcastWatch.prototype.BCanPlayMedia = function() {
 	return this.BCanPlayDashMpeg() || this.BCanPlayPlayHLS();
 };
 
-CBroadcastWatch.prototype.Start = function( bEnableVideo, bEnableChat )
+CBroadcastWatch.prototype.Start = function( bEnableVideo )
 {
 	var _watch = this;
 
 	this.m_bVideoEnabled = bEnableVideo;
-	this.m_bChatEnabled = bEnableChat;
 
 	if ( bEnableVideo && !this.BCanPlayMedia() )
 	{
@@ -206,12 +197,6 @@ CBroadcastWatch.prototype.Start = function( bEnableVideo, bEnableChat )
 
 		this.ShowVideoError( 'Your web browser does not support the minimum set of features required to watch this broadcast.<br><br>You can watch this broadcast from <a href="steam://broadcast/watch/%steamid%">inside the Steam Client</a> or, for a list of supported browsers, please <a href="https://support.steampowered.com/kb_article.php?ref=6730-TOAK-6497">visit the Broadcast FAQ</a>.'.replace( '%steamid%', this.m_ulBroadcastSteamID ) );
 		return;
-	}
-
-	if ( bEnableChat )
-	{
-		this.m_chat = new CBroadcastChat( this.m_ulBroadcastSteamID, this.m_strBaseURL );
-		this.m_chat.SetIFrameHelper( this.m_IFrameHelper );
 	}
 
 	if ( bEnableVideo )
@@ -255,11 +240,6 @@ CBroadcastWatch.prototype.SetGameDataUpdateFrequency = function( flFreq )
 		return;
 
 	CDASHPlayer.GAMEDATA_TRIGGER_MS = 1000 / Math.max( 3, Math.min( 10, flFreq ) );
-};
-
-CBroadcastWatch.prototype.DisableChatTooltips = function()
-{
-	this.m_bDisableChatTooltips = true;
 };
 
 CBroadcastWatch.prototype.OnPlayerBufferingComplete = function()
@@ -377,13 +357,8 @@ CBroadcastWatch.prototype.GetBroadcastManifest = function(rtStartRequest )
 			// Add a random delay before we start heartbeating. This prevents the thundering herd problem when a broadcast starts up again after a failure
 			this.m_timeoutHeartbeat = setTimeout( function() { _watch.BroadcastHeartbeat() }, Math.random() * 10000 );
 
-			if ( _watch.m_chat && _watch.m_bChatEnabled )
-			{
-				_watch.m_chat.RequestChatInfo( data.broadcastid );
-			}
-			// If we're in an IFrame and are video-only, send a message over the fence to plumb the new broadcastid into the
-			// other chat iframe, so it can call RequestChatInfo.
-			else if ( _watch.m_IFrameHelper )
+			// If we're in an IFrame, tell the embedding page about the new broadcastid.
+			if ( _watch.m_IFrameHelper )
 			{
 				_watch.PostMessageToIFrameParent( 'OnBroadcastIDChanged', { broadcastid: data.broadcastid, broadcaststeamid: _watch.m_ulBroadcastSteamID } );
 			}
@@ -457,15 +432,6 @@ CBroadcastWatch.prototype.LoadBroadcastHLSMasterManifest = function( mpdURL, hls
 	// Now we call the regular DASH Player initialization. The override will prevent a double
 	// playback. We need the DASH player to check the Dash MPD every so often for updates.
 	this.m_player.PlayMPD( mpdURL );
-};
-
-CBroadcastWatch.prototype.OnVideoIFrameBroadcastIDChanged = function( ulBroadcastID )
-{
-	if ( !this.m_bChatEnabled )
-		return;
-
-	this.m_chat.RequestChatInfo( ulBroadcastID );
-	this.HideLoadingPanel();
 };
 
 CBroadcastWatch.prototype.HideLoadingPanel = function()
@@ -631,173 +597,6 @@ CBroadcastWatch.prototype.ScheduleBroadcastHeartbeat = function()
 	clearTimeout( this.m_timeoutHeartbeat );
 
 	this.m_timeoutHeartbeat = setTimeout( function() { _watch.BroadcastHeartbeat() }, _watch.m_nHeartbeatInterval * 1000 );
-};
-
-CBroadcastWatch.prototype.SubmitChat = function()
-{
-	if ( this.m_chat )
-	{
-		this.m_chat.ChatSubmit();
-	}
-};
-
-CBroadcastWatch.prototype.FocusChatTextArea = function()
-{
-	$J( chatmessage ).attr( 'placeholder', '' );
-};
-
-function CreateUnmuteFunc( chat, steamid, name, elMute )
-{
-	return function() { chat.UnmuteUserForSession( steamid, name ); elMute.hide(); };
-}
-
-CBroadcastWatch.prototype.ShowViewers = function()
-{
-	if ( this.m_xhrViewUsers )
-	{
-		this.m_xhrViewUsers.abort();
-		this.m_xhrViewUsers = null;
-	}
-
-	$J( '#ModalBackground' ).show();
-	$J( '#ChatViewerModalBackdrop' ).show();
-	$J( '#ViewerModal' ).show();
-	$J( '#LoadingViewerModal' ).show();
-	$J( '#LoadedViewerModal' ).hide();
-	$J( '#LoadedViewerModal' ).scrollTop( 0 );
-	$J( '#ViewerModalUsers' ).empty();
-	$J( '#ViewerModalViewers' ).hide();
-	$J( '#ViewerModalError' ).hide();
-	$J( '#ViewerNotReturned' ).hide();
-
-	if ( this.m_bChatEnabled && ( !this.m_chat || this.m_chat.GetChatID() == 0 ) )
-	{
-		$J( '#LoadingViewerModal' ).hide();
-		$J( '#LoadedViewerModal' ).show();
-		$J( '#ViewerModalError' ).text( 'Failed to load user list' );
-		$J( '#ViewerModalError' ).show();
-	}
-
-	// position modal
-	var rectBody = document.body.getBoundingClientRect();
-	var rectViewerBtn = $J( '#ChatViewersBtn' )[0].getBoundingClientRect();
-	var nTop = rectViewerBtn.bottom - rectBody.top + 6;
-	var nRight = rectBody.right - rectViewerBtn.right;
-	$J( '#ViewerModal' ).css( {top: nTop, right: nRight} );
-	$J( '#ChatViewersBtn' ).addClass( 'ViewersVisible' );
-
-	this.UpdateBroadcastViewerUI();
-};
-
-CBroadcastWatch.prototype.UpdateBroadcastViewerUI = function()
-{
-	if ( !this.m_chat )
-		return;
-
-	var _watch = this;
-
-	this.m_xhrViewers = $J.ajax(
-	{
-		url: this.m_strBaseURL + '/broadcast/getbroadcastviewers/',
-		data: {
-			chatid: _watch.m_chat.GetChatID(),
-			sessionid: g_sessionID
-		},
-		type: 'GET'
-	})
-	.done( function( data )
-	{
-		$J( '#LoadingViewerModal' ).hide();
-		$J( '#LoadedViewerModal' ).show();
-		$J( '#ViewerModalViewers' ).show();
-		$J( '#LoadedViewerModal' ).scrollTop( 0 );
-
-		$J( '#ViewerModalViewers' ).text( LocalizeCount( '1 viewer', '%s viewers', data.viewer_count ) );
-
-		// first locally muted users
-		for ( var id in _watch.m_chat.m_mapMutedUsers )
-		{
-			var name = _watch.m_chat.m_mapMutedUsers[id];
-
-			var elUser = $J( '<div class="UserRow"><a href="https://steamcommunity.com/profiles/' + id + '" target="_blank">' + name + '</a></div>' );
-			var elMute = $J( '<div class="Muted"></div>' );
-			elMute.addClass( 'CanUnmute' );
-			elMute.on( 'click', CreateUnmuteFunc( _watch.m_chat, id, name, elMute ) );
-			elUser.append( elMute );
-
-			$J( '#ViewerModalUsers' ).append( elUser );
-		}
-
-		// globally muted users
-		if ( data.viewers.length > 0 )
-		{
-			for ( var i = 0; i < data.viewers.length; i++ )
-			{
-				var viewer = data.viewers[i];
-
-				if ( _watch.m_chat.IsUserMutedLocally( viewer.id ) )
-					continue; // already added before
-
-				var elUser = $J( '<div class="UserRow"><a href="https://steamcommunity.com/profiles/' + viewer.id + '" target="_blank">' + viewer.name + '</a></div>' );
-				if ( viewer.muted  )
-				{
-					var elMute = $J( '<div class="Muted"></div>' );
-					if ( !viewer.muted || _watch.IsBroadcaster() )
-					{
-						elMute.addClass( 'CanUnmute' );
-						elMute.on( 'click', CreateUnmuteFunc( _watch.m_chat, viewer.id, viewer.name, elMute ) );
-					}
-
-					elUser.append( elMute );
-				}
-
-				if ( !_watch.m_bDisableChatTooltips )
-				{
-					elUser.children( 'a' ).attr( 'data-miniprofile', 's' + viewer.id );
-				}
-
-				$J( '#ViewerModalUsers' ).append( elUser );
-			}
-		}
-
-		var nMissing = data.viewer_count - data.viewers.length;
-		if ( nMissing > 0 )
-		{
-			$J( '#ViewerNotReturned' ).text( '... and %d more'.replace( /%d/, nMissing ) );
-			$J( '#ViewerNotReturned' ).show();
-		}
-	})
-	.fail( function()
-	{
-		$J( '#LoadingViewerModal' ).hide();
-		$J( '#LoadedViewerModal' ).show();
-		$J( '#ViewerModalError' ).text( 'Failed to load user list' );
-		$J( '#ViewerModalError' ).show();
-	});
-};
-
-CBroadcastWatch.prototype.CloseViewers = function()
-{
-	if ( this.m_xhrViewUsers )
-	{
-		this.m_xhrViewUsers.abort();
-		this.m_xhrViewUsers = null;
-	}
-
-	$J( '#ChatViewersBtn' ).removeClass( 'ViewersVisible' );
-	$J( '#ViewerModal' ).hide();
-	$J( '#ChatViewerModalBackdrop' ).hide();
-	$J( '#ModalBackground' ).hide();
-};
-
-CBroadcastWatch.prototype.MinimizeChat = function()
-{
-	$J( '#PageContents' ).addClass( 'MinimizedChat' );
-};
-
-CBroadcastWatch.prototype.MaximizeChat = function()
-{
-	$J( '#PageContents' ).removeClass( 'MinimizedChat' );
 };
 
 CBroadcastWatch.prototype.ReportBroadcast = function()

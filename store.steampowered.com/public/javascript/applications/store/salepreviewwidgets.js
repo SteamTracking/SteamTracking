@@ -5,97 +5,97 @@ import { o as e } from "./chunk~f025431ab0.js";
 import { It as t, dt as n, ut as r } from "./chunk~01cfc309bf.js";
 import {
   As as i,
-  Bo as a,
-  Cs as o,
+  Ba as a,
+  Bo as o,
   Ds as s,
   Es as c,
-  Go as l,
-  Hn as u,
-  Jo as d,
-  Ka as f,
-  Ko as p,
-  La as m,
-  Ms as ee,
-  Os as te,
-  Qa as h,
-  Qn as ne,
-  Qo as re,
-  Ra as ie,
-  Ro as g,
-  Ts as ae,
-  Vn as oe,
-  Ya as se,
-  Yn as ce,
-  ao as _,
-  bo as v,
-  bs as le,
-  ds as ue,
-  gs as de,
-  ms as fe,
-  pr as y,
-  qa as b,
-  qo as x,
-  ro as pe,
-  sr as me,
-  t as S,
-  tr as he,
-  ts as ge,
-  ur as _e,
-  vr as ve,
-  ws as C,
-  ys as ye,
+  Hn as l,
+  Ho as u,
+  Ja as d,
+  Jo as f,
+  Ms as p,
+  Os as m,
+  Ps as ee,
+  So as h,
+  Ss as te,
+  Ts as ne,
+  Vn as re,
+  Xo as ie,
+  Ya as g,
+  Yo as _,
+  Za as v,
+  Zn as ae,
+  ao as oe,
+  br as y,
+  eo as b,
+  er as se,
+  es as ce,
+  fr as le,
+  gs as ue,
+  hr as x,
+  ks as S,
+  lr as de,
+  ps as fe,
+  qo as C,
+  rr as pe,
+  rs as me,
+  so as he,
+  t as w,
+  vs as ge,
+  xs as _e,
+  za as ve,
 } from "./chunk~6b8ddcaac8.js";
-import { n as be } from "./chunk~751f63337e.js";
+import { n as ye } from "./chunk~751f63337e.js";
 import {
-  C as w,
-  O as xe,
-  S as T,
-  _ as Se,
-  m as Ce,
-  p as we,
-  v as Te,
+  C as T,
+  O as be,
+  S as E,
+  _ as xe,
+  m as Se,
+  p as Ce,
+  v as we,
 } from "./chunk~4eed35ad1f.js";
-import { i as Ee, r as De } from "./chunk~4c13037b22.js";
-import { d as Oe, p as ke, r as Ae } from "./chunk~cbbb6ae37c.js";
-import { n as je, t as Me } from "./chunk~56437c278a.js";
+import { i as Te, r as Ee } from "./chunk~4c13037b22.js";
+import { d as De, p as D, r as Oe } from "./chunk~cbbb6ae37c.js";
+import { n as ke, t as Ae } from "./chunk~56437c278a.js";
 import {
-  Dl as Ne,
-  Fv as E,
-  Hv as D,
-  Ib as O,
-  Ic as Pe,
-  Or as k,
-  Pc as A,
-  Vc as j,
-  Vv as M,
-  Wv as N,
-  Xv as P,
-  Yv as F,
-  Zv as I,
-  ab as L,
-  bb as R,
-  bv as z,
-  dn as Fe,
-  ex as Ie,
-  ib as B,
-  ly as Le,
-  nd as Re,
-  ry as ze,
-  vl as Be,
-  vx as Ve,
-  wb as He,
+  $v as O,
+  Bc as k,
+  Cb as je,
+  Db as Me,
+  Gc as A,
+  Gv as j,
+  Jv as M,
+  Kv as N,
+  Rc as P,
+  Sl as Ne,
+  cb as Pe,
+  ey as F,
+  fn as Fe,
+  jl as Ie,
+  kr as I,
+  od as Le,
+  py as Re,
+  rx as ze,
+  sb as L,
+  sy as Be,
+  ty as R,
+  wv as z,
+  xx as Ve,
+  zb as B,
+  zv as V,
 } from "./main.js";
-var V = e(t(), 1),
-  H = `x33TRfA9NLE-`,
-  Ue = `UWpi28gEMso-`,
-  U = n(),
-  We = 6;
-function Ge(e) {
+var H = e(t(), 1),
+  U = `x33TRfA9NLE-`,
+  He = `UWpi28gEMso-`,
+  W = n(),
+  Ue = 6;
+function We(e) {
   let { id: t, bHideInLibraryApps: n } = e,
-    { data: r } = N(t),
+    { data: r } = M(t),
     i = r?.item_type == 2,
-    { data: a } = w(),
-    o = V.useMemo(() => {
+    { data: a } = T(),
+    o = H.useMemo(() => {
       if (r)
         return r.item_type === 1 || r.item_type === 2
           ? (r.included_appids || [])
@@ -109,75 +109,75 @@ function Ge(e) {
     }, [r, n, i, a]);
   if (!o || o.length == 0) return null;
   let s = o.length,
-    c = O.LocalizePlural(`#Sale_ContentPreview`, s);
+    c = B.LocalizePlural(`#Sale_ContentPreview`, s);
   if (i && r) {
     let e = r.included_appids?.length || 0;
-    e != s && (c = O.Localize(`#Sale_Bundle_CompletePartialSet`, e - s, e));
+    e != s && (c = B.Localize(`#Sale_Bundle_CompletePartialSet`, e - s, e));
   }
-  return (0, U.jsxs)(`div`, {
-    className: _,
+  return (0, W.jsxs)(`div`, {
+    className: he,
     children: [
-      (0, U.jsxs)(`div`, {
-        className: v,
+      (0, W.jsxs)(`div`, {
+        className: h,
         children: [
           i &&
-            (0, U.jsx)(`span`, {
+            (0, W.jsx)(`span`, {
               className: `_8o-dkC5O1co-`,
-              children: O.Localize(`#AppType_bundle`),
+              children: B.Localize(`#AppType_bundle`),
             }),
           c,
         ],
       }),
-      (0, U.jsx)(`div`, {
-        className: l,
+      (0, W.jsx)(`div`, {
+        className: C,
         children: o
-          .slice(0, We)
-          .map((e) => (0, U.jsx)(W, { id: e }, `preview${Le(e)}`)),
+          .slice(0, Ue)
+          .map((e) => (0, W.jsx)(G, { id: e }, `preview${Re(e)}`)),
       }),
     ],
   });
 }
-function W(e) {
+function G(e) {
   let { id: t } = e,
-    { data: n } = P(t),
-    { data: r } = F(t);
+    { data: n } = F(t),
+    { data: r } = O(t);
   if (!n || !r) return null;
-  let i = Pe(n, `small_capsule`);
-  return (0, U.jsx)(y, {
+  let i = k(n, `small_capsule`);
+  return (0, W.jsx)(x, {
     id: t,
-    className: x,
+    className: _,
     hoverProps: { direction: `right`, style: { minWidth: `350px` } },
-    children: (0, U.jsx)(`img`, {
+    children: (0, W.jsx)(`img`, {
       src: i,
-      className: p,
+      className: f,
       loading: `lazy`,
       alt: r.name || ``,
     }),
   });
 }
-var G = `WYXlhoxwBlU-`,
-  K = `Ypf4QLCxqQU-`,
-  q = `rDvoly1XGQk-`,
-  Ke = `n2t7u-oXiwM-`,
-  qe = `a1UUU8zD1Lg-`,
-  Je = `jP-Qr-tpETg-`,
-  J = `triBTPpfZNQ-`,
-  Y = `Ep0wQ-6tJLw-`,
-  Ye = `-Rp0JgQXMoA-`,
-  Xe = `QWDBAVIUpho-`,
-  Ze = `JAphvRffM9M-`,
-  Qe = `FQQL32BdomI-`,
-  $e = `xNRz-0kPOeE-`,
-  X = `-F6L5ywkZiU-`,
-  et = `_4eS9H8fFOdo-`,
-  Z = `_7fjzkXY-Nhs-`,
-  tt = `qNcrltVSVzI-`,
-  nt = `A-4nfbw4-fY-`,
-  rt = `oe2Jr-slLMU-`,
-  it = `DGZ5Ptl37g4-`,
-  at = `zstB61TOiBA-`,
-  ot = `-ZEsfMgRePw-`,
-  Q = `P-N-CSZ-VX8-`,
+var K = `WYXlhoxwBlU-`,
+  q = `Ypf4QLCxqQU-`,
+  J = `rDvoly1XGQk-`,
+  Ge = `n2t7u-oXiwM-`,
+  Ke = `a1UUU8zD1Lg-`,
+  qe = `jP-Qr-tpETg-`,
+  Y = `triBTPpfZNQ-`,
+  X = `Ep0wQ-6tJLw-`,
+  Je = `-Rp0JgQXMoA-`,
+  Ye = `QWDBAVIUpho-`,
+  Xe = `JAphvRffM9M-`,
+  Ze = `FQQL32BdomI-`,
+  Qe = `xNRz-0kPOeE-`,
+  Z = `-F6L5ywkZiU-`,
+  $e = `_4eS9H8fFOdo-`,
+  Q = `_7fjzkXY-Nhs-`,
+  et = `qNcrltVSVzI-`,
+  tt = `A-4nfbw4-fY-`,
+  nt = `oe2Jr-slLMU-`,
+  rt = `DGZ5Ptl37g4-`,
+  it = `zstB61TOiBA-`,
+  at = `-ZEsfMgRePw-`,
+  ot = `P-N-CSZ-VX8-`,
   st = `aZng9sDwNZg-`,
   ct = `x80z1JoR9dc-`,
   lt = `X-2r-tUH1gQ-`,
@@ -207,15 +207,15 @@ function bt(e) {
     swipe_row: f,
   } = e;
   if (typeof f == `string`)
-    return (0, U.jsx)($, {
-      children: (0, U.jsx)(`div`, {
-        className: A(q, Ke),
+    return (0, W.jsx)($, {
+      children: (0, W.jsx)(`div`, {
+        className: P(J, Ge),
         children: [0, 1, 2, 3, 4].map((e) =>
-          (0, U.jsx)(
+          (0, W.jsx)(
             `div`,
             {
-              className: A(qe, f === `tall_capsule` && `RDPLi3Xo-Mk-`),
-              children: (0, U.jsx)(`div`, { className: K }),
+              className: P(Ke, f === `tall_capsule` && `RDPLi3Xo-Mk-`),
+              children: (0, W.jsx)(`div`, { className: q }),
             },
             e,
           ),
@@ -223,13 +223,13 @@ function bt(e) {
       }),
     });
   if (f)
-    return (0, U.jsx)($, {
-      children: (0, U.jsx)(`div`, {
-        className: q,
+    return (0, W.jsx)($, {
+      children: (0, W.jsx)(`div`, {
+        className: J,
         children: [0, 1].map((e) =>
-          (0, U.jsx)(
+          (0, W.jsx)(
             `div`,
-            { className: K, style: { width: f.width, height: f.height } },
+            { className: q, style: { width: f.width, height: f.height } },
             e,
           ),
         ),
@@ -237,102 +237,102 @@ function bt(e) {
     });
   if (!t) return null;
   if (n)
-    return (0, U.jsx)($, {
-      children: (0, U.jsx)(`div`, {
-        className: Je,
-        children: (0, U.jsx)(`div`, { className: J }),
+    return (0, W.jsx)($, {
+      children: (0, W.jsx)(`div`, {
+        className: qe,
+        children: (0, W.jsx)(`div`, { className: Y }),
       }),
     });
   if (r)
-    return (0, U.jsx)($, {
-      children: (0, U.jsx)(`div`, {
-        className: Y,
-        children: (0, U.jsx)(`div`, { className: J }),
+    return (0, W.jsx)($, {
+      children: (0, W.jsx)(`div`, {
+        className: X,
+        children: (0, W.jsx)(`div`, { className: Y }),
       }),
     });
   if (a)
-    return (0, U.jsxs)($, {
+    return (0, W.jsxs)($, {
       children: [
-        (0, U.jsxs)(`div`, {
+        (0, W.jsxs)(`div`, {
           className: ut,
           children: [
-            (0, U.jsx)(`div`, {
+            (0, W.jsx)(`div`, {
               className: dt,
-              children: (0, U.jsx)(`div`, { className: J }),
+              children: (0, W.jsx)(`div`, { className: Y }),
             }),
-            (0, U.jsx)(`div`, {
+            (0, W.jsx)(`div`, {
               className: ft,
-              children: (0, U.jsx)(`div`, { className: J }),
+              children: (0, W.jsx)(`div`, { className: Y }),
             }),
           ],
         }),
         d &&
-          (0, U.jsx)(`div`, {
+          (0, W.jsx)(`div`, {
             className: `lvoTx8-ZMMw-`,
-            children: (0, U.jsx)(`div`, { className: `triBTPpfZNQ-` }),
+            children: (0, W.jsx)(`div`, { className: `triBTPpfZNQ-` }),
           }),
       ],
     });
   if (i)
-    return (0, U.jsx)($, {
-      children: (0, U.jsxs)(`div`, {
-        className: at,
+    return (0, W.jsx)($, {
+      children: (0, W.jsxs)(`div`, {
+        className: it,
         children: [
-          (0, U.jsx)(`div`, { className: A(ot, K) }),
-          (0, U.jsxs)(`div`, {
-            className: A(Q),
+          (0, W.jsx)(`div`, { className: P(at, q) }),
+          (0, W.jsxs)(`div`, {
+            className: P(ot),
             children: [
-              (0, U.jsx)(`div`, { className: A(st, K) }),
-              (0, U.jsx)(`div`, { className: A(ct, K) }),
-              (0, U.jsx)(`div`, { className: A(lt, K) }),
+              (0, W.jsx)(`div`, { className: P(st, q) }),
+              (0, W.jsx)(`div`, { className: P(ct, q) }),
+              (0, W.jsx)(`div`, { className: P(lt, q) }),
             ],
           }),
         ],
       }),
     });
   if (o)
-    return (0, U.jsx)($, {
-      children: (0, U.jsxs)(`div`, {
-        className: rt,
+    return (0, W.jsx)($, {
+      children: (0, W.jsxs)(`div`, {
+        className: nt,
         children: [
-          (0, U.jsx)(`div`, { className: K }),
-          (0, U.jsx)(`div`, { className: K }),
-          (0, U.jsxs)(`div`, {
-            className: it,
+          (0, W.jsx)(`div`, { className: q }),
+          (0, W.jsx)(`div`, { className: q }),
+          (0, W.jsxs)(`div`, {
+            className: rt,
             children: [
-              (0, U.jsx)(`div`, { className: K }),
-              (0, U.jsx)(`div`, { className: K }),
+              (0, W.jsx)(`div`, { className: q }),
+              (0, W.jsx)(`div`, { className: q }),
             ],
           }),
         ],
       }),
     });
   if (c)
-    return (0, U.jsx)($, {
-      children: (0, U.jsxs)(`div`, {
-        className: A({ [gt]: !0, [void 0]: l }),
+    return (0, W.jsx)($, {
+      children: (0, W.jsxs)(`div`, {
+        className: P({ [gt]: !0, [void 0]: l }),
         children: [
-          (0, U.jsx)(`div`, { className: K }),
-          (0, U.jsxs)(`div`, {
-            className: A(Q),
+          (0, W.jsx)(`div`, { className: q }),
+          (0, W.jsxs)(`div`, {
+            className: P(ot),
             children: [
-              (0, U.jsx)(`div`, { className: A(st, K) }),
-              (0, U.jsx)(`div`, { className: A(ct, K) }),
-              (0, U.jsx)(`div`, { className: A(_t, K) }),
-              (0, U.jsx)(`div`, { className: A(vt, K) }),
-              (0, U.jsx)(`div`, { className: A(yt, K) }),
+              (0, W.jsx)(`div`, { className: P(st, q) }),
+              (0, W.jsx)(`div`, { className: P(ct, q) }),
+              (0, W.jsx)(`div`, { className: P(_t, q) }),
+              (0, W.jsx)(`div`, { className: P(vt, q) }),
+              (0, W.jsx)(`div`, { className: P(yt, q) }),
             ],
           }),
         ],
       }),
     });
   if (u)
-    return (0, U.jsx)($, {
-      children: (0, U.jsxs)(`div`, {
+    return (0, W.jsx)($, {
+      children: (0, W.jsxs)(`div`, {
         className: pt,
         children: [
-          (0, U.jsx)(`div`, { className: A(mt, K) }),
-          (0, U.jsx)(`div`, { className: A(ht, K) }),
+          (0, W.jsx)(`div`, { className: P(mt, q) }),
+          (0, W.jsx)(`div`, { className: P(ht, q) }),
         ],
       }),
     });
@@ -340,121 +340,121 @@ function bt(e) {
     let e = [];
     for (let n = 0; n < t[0]; n++)
       e.push(
-        (0, U.jsx)(
-          j,
+        (0, W.jsx)(
+          A,
           {
-            className: Qe,
+            className: Ze,
             focusable: !0,
-            children: (0, U.jsx)(`div`, { className: K }),
+            children: (0, W.jsx)(`div`, { className: q }),
           },
           `item_browse_ghost_` + n,
         ),
       );
-    return (0, U.jsx)($, { children: e });
+    return (0, W.jsx)($, { children: e });
   }
   return t?.length == 1
     ? t[0] == 1
-      ? (0, U.jsx)($, {
-          children: (0, U.jsx)(`div`, {
-            className: Ze,
-            children: (0, U.jsx)(`div`, { className: K }),
+      ? (0, W.jsx)($, {
+          children: (0, W.jsx)(`div`, {
+            className: Xe,
+            children: (0, W.jsx)(`div`, { className: q }),
           }),
         })
       : t[0] == 4
-        ? (0, U.jsx)($, {
-            children: (0, U.jsxs)(`div`, {
-              className: Xe,
+        ? (0, W.jsx)($, {
+            children: (0, W.jsxs)(`div`, {
+              className: Ye,
               children: [
-                (0, U.jsx)(`div`, { className: K }),
-                (0, U.jsx)(`div`, { className: K }),
-                (0, U.jsx)(`div`, { className: K }),
-                (0, U.jsx)(`div`, { className: K }),
+                (0, W.jsx)(`div`, { className: q }),
+                (0, W.jsx)(`div`, { className: q }),
+                (0, W.jsx)(`div`, { className: q }),
+                (0, W.jsx)(`div`, { className: q }),
               ],
             }),
           })
-        : (0, U.jsx)($, {
-            children: (0, U.jsxs)(`div`, {
-              className: Ye,
+        : (0, W.jsx)($, {
+            children: (0, W.jsxs)(`div`, {
+              className: Je,
               children: [
-                (0, U.jsx)(`div`, { className: K }),
-                (0, U.jsx)(`div`, { className: K }),
-                (0, U.jsx)(`div`, { className: K }),
+                (0, W.jsx)(`div`, { className: q }),
+                (0, W.jsx)(`div`, { className: q }),
+                (0, W.jsx)(`div`, { className: q }),
               ],
             }),
           })
     : t?.length == 2
       ? t[0] == 3 && t[1] == 3
-        ? (0, U.jsx)($, {
-            children: (0, U.jsxs)(`div`, {
-              className: $e,
+        ? (0, W.jsx)($, {
+            children: (0, W.jsxs)(`div`, {
+              className: Qe,
               children: [
-                (0, U.jsxs)(`div`, {
-                  className: A(X, Z),
+                (0, W.jsxs)(`div`, {
+                  className: P(Z, Q),
                   children: [
-                    (0, U.jsx)(`div`, { className: K }),
-                    (0, U.jsx)(`div`, { className: K }),
-                    (0, U.jsx)(`div`, { className: K }),
+                    (0, W.jsx)(`div`, { className: q }),
+                    (0, W.jsx)(`div`, { className: q }),
+                    (0, W.jsx)(`div`, { className: q }),
                   ],
                 }),
-                (0, U.jsxs)(`div`, {
-                  className: A(X, Z),
+                (0, W.jsxs)(`div`, {
+                  className: P(Z, Q),
                   children: [
-                    (0, U.jsx)(`div`, { className: K }),
-                    (0, U.jsx)(`div`, { className: K }),
-                    (0, U.jsx)(`div`, { className: K }),
+                    (0, W.jsx)(`div`, { className: q }),
+                    (0, W.jsx)(`div`, { className: q }),
+                    (0, W.jsx)(`div`, { className: q }),
                   ],
                 }),
               ],
             }),
           })
-        : (0, U.jsx)($, {
-            children: (0, U.jsxs)(`div`, {
-              className: $e,
+        : (0, W.jsx)($, {
+            children: (0, W.jsxs)(`div`, {
+              className: Qe,
               children: [
-                (0, U.jsxs)(`div`, {
-                  className: A(X, et),
+                (0, W.jsxs)(`div`, {
+                  className: P(Z, $e),
                   children: [
-                    (0, U.jsx)(`div`, { className: K }),
-                    (0, U.jsx)(`div`, { className: K }),
+                    (0, W.jsx)(`div`, { className: q }),
+                    (0, W.jsx)(`div`, { className: q }),
                   ],
                 }),
-                (0, U.jsxs)(`div`, {
-                  className: A(X, Z),
+                (0, W.jsxs)(`div`, {
+                  className: P(Z, Q),
                   children: [
-                    (0, U.jsx)(`div`, { className: K }),
-                    (0, U.jsx)(`div`, { className: K }),
-                    (0, U.jsx)(`div`, { className: K }),
+                    (0, W.jsx)(`div`, { className: q }),
+                    (0, W.jsx)(`div`, { className: q }),
+                    (0, W.jsx)(`div`, { className: q }),
                   ],
                 }),
               ],
             }),
           })
-      : (0, U.jsx)($, {
-          children: (0, U.jsxs)(`div`, {
-            className: tt,
+      : (0, W.jsx)($, {
+          children: (0, W.jsxs)(`div`, {
+            className: et,
             children: [
-              (0, U.jsxs)(`div`, {
-                className: A(X, et),
+              (0, W.jsxs)(`div`, {
+                className: P(Z, $e),
                 children: [
-                  (0, U.jsx)(`div`, { className: K }),
-                  (0, U.jsx)(`div`, { className: K }),
+                  (0, W.jsx)(`div`, { className: q }),
+                  (0, W.jsx)(`div`, { className: q }),
                 ],
               }),
-              (0, U.jsxs)(`div`, {
-                className: A(X, Z),
+              (0, W.jsxs)(`div`, {
+                className: P(Z, Q),
                 children: [
-                  (0, U.jsx)(`div`, { className: K }),
-                  (0, U.jsx)(`div`, { className: K }),
-                  (0, U.jsx)(`div`, { className: K }),
+                  (0, W.jsx)(`div`, { className: q }),
+                  (0, W.jsx)(`div`, { className: q }),
+                  (0, W.jsx)(`div`, { className: q }),
                 ],
               }),
-              (0, U.jsxs)(`div`, {
-                className: A(X, nt),
+              (0, W.jsxs)(`div`, {
+                className: P(Z, tt),
                 children: [
-                  (0, U.jsx)(`div`, { className: K }),
-                  (0, U.jsx)(`div`, { className: K }),
-                  (0, U.jsx)(`div`, { className: K }),
-                  (0, U.jsx)(`div`, { className: K }),
+                  (0, W.jsx)(`div`, { className: q }),
+                  (0, W.jsx)(`div`, { className: q }),
+                  (0, W.jsx)(`div`, { className: q }),
+                  (0, W.jsx)(`div`, { className: q }),
                 ],
               }),
             ],
@@ -462,26 +462,26 @@ function bt(e) {
         });
 }
 function $(e) {
-  return (0, U.jsx)(j, {
-    className: A(G, e.className),
+  return (0, W.jsx)(A, {
+    className: P(K, e.className),
     focusableIfEmpty: !0,
     children: e.children,
   });
 }
 function xt(e) {
-  let [t, n] = (0, V.useState)(void 0),
-    { data: i } = N(e),
-    { data: a } = ze(e),
+  let [t, n] = (0, H.useState)(void 0),
+    { data: i } = M(e),
+    { data: a } = Be(e),
     o = r(),
     s = z();
   return (
-    (0, V.useEffect)(() => {
+    (0, H.useEffect)(() => {
       if (i) {
         if (a && a.length > 0) n(a);
         else if (i.related_items?.parent_appid) {
           let e = { appid: i.related_items?.parent_appid };
           (async () => {
-            let t = await o.fetchQuery(E(s, e));
+            let t = await o.fetchQuery(V(s, e));
             t && t.length > 0 && n(t);
           })();
         }
@@ -492,18 +492,18 @@ function xt(e) {
 }
 function St(e) {
   let { id: t } = e;
-  return t ? (0, U.jsx)(Ct, { id: t }) : null;
+  return t ? (0, W.jsx)(Ct, { id: t }) : null;
 }
 function Ct(e) {
   let { id: t } = e,
     n = xt(t);
   return n
-    ? (0, U.jsx)(`div`, {
-        className: s,
+    ? (0, W.jsx)(`div`, {
+        className: S,
         children: n
           .slice(0, 10)
           .map((e) =>
-            (0, U.jsx)(S, { tagid: e.tagid, className: h }, `tag_` + e.tagid),
+            (0, W.jsx)(w, { tagid: e.tagid, className: b }, `tag_` + e.tagid),
           ),
       })
     : null;
@@ -518,67 +518,67 @@ function wt(e) {
       bShowDeckCompatibilityDialog: o,
       eHardwareCompatibilityDisplay: s,
       className: c,
-      bShowCartButton: l,
+      bShowCartButton: u,
     } = e,
-    { data: f } = N(t),
-    { data: p } = I(t),
-    { data: m } = D(t),
-    { bIsOwned: ee } = T(t),
-    [te, h] = Ce(o, s);
-  if (!f) return null;
-  let ne =
-      (f.type === 1 && !p?.is_coming_soon) ||
-      (f.related_items?.demo_appid && f.related_items?.demo_appid.length > 0),
-    re = be(f.type),
-    ie = n && re && ne,
-    g = null;
-  if (!ee && m?.is_free_to_keep && m?.free_to_keep_ends) {
-    let e = m.free_to_keep_ends,
-      t = B(
+    { data: d } = M(t),
+    { data: f } = R(t),
+    { data: p } = N(t),
+    { bIsOwned: m } = E(t),
+    [ee, h] = Se(o, s);
+  if (!d) return null;
+  let te =
+      (d.type === 1 && !f?.is_coming_soon) ||
+      (d.related_items?.demo_appid && d.related_items?.demo_appid.length > 0),
+    ne = ye(d.type),
+    g = n && ne && te,
+    _ = null;
+  if (!m && p?.is_free_to_keep && p?.free_to_keep_ends) {
+    let e = p.free_to_keep_ends,
+      t = L(
         `#Sale_default_label_Free_Promo_Description_Short`,
-        He(e) + ` @ ` + R(e, { bForce24HourClock: !1 }),
+        Me(e) + ` @ ` + je(e, { bForce24HourClock: !1 }),
       );
-    g = (0, U.jsxs)(`div`, {
-      className: d,
+    _ = (0, W.jsxs)(`div`, {
+      className: ie,
       children: [
         t,
-        (0, U.jsx)(k, {
-          tooltip: B(`#Sale_default_Tooltip_Free_Promo_Limitation`),
+        (0, W.jsx)(I, {
+          tooltip: L(`#Sale_default_Tooltip_Free_Promo_Limitation`),
         }),
       ],
     });
   }
-  return (0, U.jsxs)(`div`, {
-    className: A(ge, c),
+  return (0, W.jsxs)(`div`, {
+    className: P(me, c),
     children: [
-      g,
-      (0, U.jsxs)(`div`, {
-        className: ue,
+      _,
+      (0, W.jsxs)(`div`, {
+        className: fe,
         children: [
-          !!ie && (0, U.jsx)(oe, { id: t, className: `R0sGSaFdUWo-` }),
+          !!g && (0, W.jsx)(re, { id: t, className: `R0sGSaFdUWo-` }),
           !a &&
-            f.type !== 1 &&
-            (0, U.jsxs)(U.Fragment, {
+            d.type !== 1 &&
+            (0, W.jsxs)(W.Fragment, {
               children: [
-                !(!r || f.is_free) &&
-                  (0, U.jsx)(Tt, { fnOnPurchaseOptionsClick: i }),
-                !(!l || f.is_free) &&
-                  (0, U.jsx)(u, { id: t, className: `CartBtn` }),
+                !(!r || d.is_free) &&
+                  (0, W.jsx)(Tt, { fnOnPurchaseOptionsClick: i }),
+                !(!u || d.is_free) &&
+                  (0, W.jsx)(l, { id: t, className: `CartBtn` }),
               ],
             }),
-          !a && (0, U.jsx)(he, { id: t }),
-          te && (0, U.jsx)(ve, { id: t, compatibility: h }),
+          !a && (0, W.jsx)(pe, { id: t }),
+          ee && (0, W.jsx)(y, { id: t, compatibility: h }),
         ],
       }),
     ],
   });
 }
 function Tt(e) {
-  return (0, U.jsx)(`div`, {
-    className: se,
+  return (0, W.jsx)(`div`, {
+    className: v,
     onClick: e.fnOnPurchaseOptionsClick,
-    children: (0, U.jsx)(`span`, {
-      children: B(`#EventDisplay_CallToAction_ShowPurchaseOptions_Button`),
+    children: (0, W.jsx)(`span`, {
+      children: L(`#EventDisplay_CallToAction_ShowPurchaseOptions_Button`),
     }),
   });
 }
@@ -587,194 +587,194 @@ function Et(e) {
       id: t,
       type: n,
       bShowDemoButton: r,
-      bPreferDemoStorePage: s,
+      bPreferDemoStorePage: o,
       bHidePrice: c,
       bUseSubscriptionLayout: l,
-      bHidePlatforms: u,
-      bHideContainedApps: d,
-      bAllowTwoLinesForHeader: p,
-      bShowReviewSummary: h,
-      bShowDeckCompatibilityDialog: g,
-      eHardwareCompatibilityDisplay: oe,
-      bAutoFocus: se,
-      fnOnClickOverride: _,
-      bIsMarketingMessage: v,
-      bPreferAssetWithoutOverride: y,
+      bHidePlatforms: f,
+      bHideContainedApps: m,
+      bAllowTwoLinesForHeader: h,
+      bShowReviewSummary: re,
+      bShowDeckCompatibilityDialog: ie,
+      eHardwareCompatibilityDisplay: g,
+      bAutoFocus: _,
+      fnOnClickOverride: v,
+      bIsMarketingMessage: y,
+      bPreferAssetWithoutOverride: b,
     } = e,
-    b = _e(t, n),
-    [x, S] = (0, V.useState)(!1),
-    ve = Re(),
-    { data: C, isPending: be } = F(b),
-    { data: T } = D(b),
-    { data: E } = I(b),
-    { data: O } = w(),
-    Pe = xe(b),
-    k = (0, V.useRef)(null),
-    [M, N] = (0, V.useState)(!1),
-    P = Ie(),
-    [L, R] = (0, V.useState)(!1);
-  ((0, V.useEffect)(() => {
-    if (!L) {
-      S(!1);
+    x = le(t, n),
+    [S, C] = (0, H.useState)(!1),
+    he = Le(),
+    { data: w, isPending: ye } = O(x),
+    { data: E } = N(x),
+    { data: k } = R(x),
+    { data: je } = T(),
+    Me = be(x),
+    j = (0, H.useRef)(null),
+    [M, Pe] = (0, H.useState)(!1),
+    F = ze(),
+    [I, L] = (0, H.useState)(!1);
+  ((0, H.useEffect)(() => {
+    if (!I) {
+      C(!1);
       return;
     }
-    let e = window.setTimeout(() => S(!0), 500);
+    let e = window.setTimeout(() => C(!0), 500);
     return () => window.clearTimeout(e);
-  }, [L]),
-    (0, V.useEffect)(() => {
-      k.current && N(k.current.offsetWidth < 370);
-    }, [k]));
-  let z = (0, V.useMemo)(
-      () => (s && C && De(C) ? { appid: Ee(C)[0] } : b),
-      [s, b, C],
+  }, [I]),
+    (0, H.useEffect)(() => {
+      j.current && Pe(j.current.offsetWidth < 370);
+    }, [j]));
+  let Be = (0, H.useMemo)(
+      () => (o && w && Ee(w) ? { appid: Te(w)[0] } : x),
+      [o, x, w],
     ),
-    { strStoreURL: B, snr: ze } = ce(C, s),
-    He = je(v ? void 0 : b);
-  if (!C)
-    return be
-      ? (0, U.jsx)(bt, { capsules_per_row: [1], is_item_browser: !0 })
+    { strStoreURL: z, snr: B } = ae(w, o),
+    V = ke(y ? void 0 : x);
+  if (!w)
+    return ye
+      ? (0, W.jsx)(bt, { capsules_per_row: [1], is_item_browser: !0 })
       : null;
-  let H = C.included_appids?.length || 0,
-    Ue = C.included_appids?.filter((e) => O?.has(e))?.length || 0,
-    We = C.item_type == 2 && !!T?.must_purchase_as_set,
-    W = !d && H > 1,
-    G = C.item_type == 1 && H == 1,
-    K = C.item_type == 0 || G,
-    q = G && C.appid,
-    Ke = C.name || ``,
-    qe = f(E, T),
-    Je = P || !E?.is_coming_soon || qe,
-    [J, Y] = Ce(g, oe);
-  return (0, U.jsxs)(j, {
-    className: A({ [o]: !0, [void 0]: p, StoreSaleWidgetOuterContainer: !0 }),
+  let U = w.included_appids?.length || 0,
+    He = w.included_appids?.filter((e) => je?.has(e))?.length || 0,
+    Ue = w.item_type == 2 && !!E?.must_purchase_as_set,
+    G = !m && U > 1,
+    K = w.item_type == 1 && U == 1,
+    q = w.item_type == 0 || K,
+    J = K && w.appid,
+    Ge = w.name || ``,
+    Ke = d(k, E),
+    qe = F || !k?.is_coming_soon || Ke,
+    [Y, X] = Se(ie, g);
+  return (0, W.jsxs)(A, {
+    className: P({ [ne]: !0, [void 0]: h, StoreSaleWidgetOuterContainer: !0 }),
     "flow-children": `grid`,
-    navEntryPreferPosition: Ne.PREFERRED_CHILD,
-    autoFocus: se,
-    navKey: `preview_widget_` + Le(b),
-    ...He,
+    navEntryPreferPosition: Ie.PREFERRED_CHILD,
+    autoFocus: _,
+    navKey: `preview_widget_` + Re(x),
+    ...V,
     children: [
-      (0, U.jsx)(we, {
-        appid: K && `appid` in b ? b.appid : void 0,
-        children: (0, U.jsxs)(Be, {
-          onClick: v ? _ : void 0,
-          className: A({ [de]: !0, [re]: !0, [a]: v }),
-          ...Me(C, ve, P, !!s, void 0, _),
-          preferredFocus: W,
-          onFocusWithin: P ? R : void 0,
+      (0, W.jsx)(Ce, {
+        appid: q && `appid` in x ? x.appid : void 0,
+        children: (0, W.jsxs)(Ne, {
+          onClick: y ? v : void 0,
+          className: P({ [ge]: !0, [ce]: !0, [u]: y }),
+          ...Ae(w, he, F, !!o, void 0, v),
+          preferredFocus: G,
+          onFocusWithin: F ? L : void 0,
           children: [
-            (0, U.jsx)(`div`, {
-              className: A(ye),
-              children: (0, U.jsx)(Dt, {
-                id: z,
-                strURL: B,
-                children: (0, U.jsxs)(`div`, {
-                  className: le,
+            (0, W.jsx)(`div`, {
+              className: P(_e),
+              children: (0, W.jsx)(Dt, {
+                id: Be,
+                strURL: z,
+                children: (0, W.jsxs)(`div`, {
+                  className: te,
                   children: [
-                    (0, U.jsx)(Ae, { appids: Pe }),
-                    (0, U.jsx)(ke, {
-                      id: b,
+                    (0, W.jsx)(Oe, { appids: Me }),
+                    (0, W.jsx)(D, {
+                      id: x,
                       imageType: `header`,
-                      bPreferAssetWithoutOverride: y,
+                      bPreferAssetWithoutOverride: b,
                     }),
-                    (0, U.jsx)(Oe, { id: b }),
-                    (0, U.jsx)(Se, {
-                      id: b,
-                      active: b && x,
+                    (0, W.jsx)(De, { id: x }),
+                    (0, W.jsx)(xe, {
+                      id: x,
+                      active: x && S,
                       bIsHoverMode: !0,
-                      eGrowOnActivate: P
+                      eGrowOnActivate: F
                         ? void 0
-                        : Te.k_ETrailerGrowAmount_Medium,
+                        : we.k_ETrailerGrowAmount_Medium,
                     }),
                   ],
                 }),
               }),
             }),
-            (0, U.jsxs)(`div`, {
-              className: A({ [ae]: !0, [pe]: W }),
+            (0, W.jsxs)(`div`, {
+              className: P({ [s]: !0, [oe]: G }),
               children: [
-                !(!K || _) &&
-                  (0, U.jsx)(m, {
-                    id: b,
-                    classOverride: A(`x33TRfA9NLE-`, `WishlistButton`),
-                    snr: ze,
+                !(!q || v) &&
+                  (0, W.jsx)(ve, {
+                    id: x,
+                    classOverride: P(`x33TRfA9NLE-`, `WishlistButton`),
+                    snr: B,
                   }),
-                (0, U.jsx)(`div`, {
-                  className: i,
-                  children: (0, U.jsx)(`a`, {
-                    href: _ ? void 0 : B,
+                (0, W.jsx)(`div`, {
+                  className: p,
+                  children: (0, W.jsx)(`a`, {
+                    href: v ? void 0 : z,
                     target: Ve.IN_CLIENT ? void 0 : `_blank`,
-                    onClick: _,
-                    children: (0, U.jsx)(`div`, {
-                      className: A(te, `StoreSaleWidgetTitle`),
-                      children: Ke,
+                    onClick: v,
+                    children: (0, W.jsx)(`div`, {
+                      className: P(i, `StoreSaleWidgetTitle`),
+                      children: Ge,
                     }),
                   }),
                 }),
-                !W && (0, U.jsx)(St, { id: b }),
-                (0, U.jsxs)(`div`, {
+                !G && (0, W.jsx)(St, { id: x }),
+                (0, W.jsxs)(`div`, {
                   className: ee,
-                  ref: k,
+                  ref: j,
                   children: [
-                    K && (0, U.jsx)(Ot, { id: b }),
-                    !W &&
-                      !u &&
-                      b &&
-                      (0, U.jsxs)(U.Fragment, {
+                    q && (0, W.jsx)(Ot, { id: x }),
+                    !G &&
+                      !f &&
+                      x &&
+                      (0, W.jsxs)(W.Fragment, {
                         children: [
-                          (0, U.jsx)(me, {
-                            id: b,
+                          (0, W.jsx)(de, {
+                            id: x,
                             bMinimizePlatforms: M,
                             bHideWindows: M,
                           }),
-                          !!(J && C.item_type == 0) &&
-                            (0, U.jsx)(Fe, {
-                              eHWCompat: Y,
+                          !!(Y && w.item_type == 0) &&
+                            (0, W.jsx)(Fe, {
+                              eHWCompat: X,
                               className: `tUIs-i3NWoU-`,
-                              id: b,
+                              id: x,
                             }),
                         ],
                       }),
                   ],
                 }),
-                !W &&
-                  h &&
-                  b &&
-                  (0, U.jsx)(`div`, {
+                !G &&
+                  re &&
+                  x &&
+                  (0, W.jsx)(`div`, {
                     className: `BZ9dZKOmXqE-`,
-                    children: (0, U.jsx)(ie, { id: b }),
+                    children: (0, W.jsx)(a, { id: x }),
                   }),
-                W &&
-                  b &&
-                  (0, U.jsx)(Ge, {
-                    id: b,
-                    bHideInLibraryApps: !We && C.item_type == 2 && Ue < H,
+                G &&
+                  x &&
+                  (0, W.jsx)(We, {
+                    id: x,
+                    bHideInLibraryApps: !Ue && w.item_type == 2 && He < U,
                   }),
-                !!K && (0, U.jsx)(kt, { id: b }),
-                _
-                  ? (0, U.jsx)(`div`, {
-                      className: ge,
-                      children: (0, U.jsx)(`div`, {
-                        className: ue,
-                        children: (0, U.jsx)(he, { id: b }),
+                !!q && (0, W.jsx)(kt, { id: x }),
+                v
+                  ? (0, W.jsx)(`div`, {
+                      className: me,
+                      children: (0, W.jsx)(`div`, {
+                        className: fe,
+                        children: (0, W.jsx)(pe, { id: x }),
                       }),
                     })
-                  : (0, U.jsx)(U.Fragment, {
+                  : (0, W.jsx)(W.Fragment, {
                       children:
-                        l && K && q
-                          ? (0, U.jsx)(ne, { appid: q, bIsMuted: !!x })
-                          : (0, U.jsx)(wt, {
-                              id: b,
+                        l && q && J
+                          ? (0, W.jsx)(se, { appid: J, bIsMuted: !!S })
+                          : (0, W.jsx)(wt, {
+                              id: x,
                               bShowDemoButton: r,
                               bHidePrice: c,
-                              bHideWishlistButton: Je,
-                              eHardwareCompatibilityDisplay: Y,
+                              bHideWishlistButton: qe,
+                              eHardwareCompatibilityDisplay: X,
                             }),
                     }),
-                (0, U.jsx)(`div`, {
-                  className: fe,
-                  children: (0, U.jsx)(ke, {
-                    id: b,
-                    bPreferAssetWithoutOverride: y,
+                (0, W.jsx)(`div`, {
+                  className: ue,
+                  children: (0, W.jsx)(D, {
+                    id: x,
+                    bPreferAssetWithoutOverride: b,
                     imageType: `header`,
                   }),
                 }),
@@ -784,58 +784,58 @@ function Et(e) {
         }),
       }),
       !!(e.strReason && e.strReason.length > 0) &&
-        (0, U.jsx)(`div`, { className: `-cW4bgqyLAo-`, children: e.strReason }),
+        (0, W.jsx)(`div`, { className: `-cW4bgqyLAo-`, children: e.strReason }),
     ],
   });
 }
 function Dt(e) {
   let { id: t, strURL: n, children: r } = e;
   return `appid` in t
-    ? (0, U.jsxs)(y, { id: t, children: [r, ` `] })
-    : (0, U.jsx)(`a`, { href: n, children: r });
+    ? (0, W.jsxs)(x, { id: t, children: [r, ` `] })
+    : (0, W.jsx)(`a`, { href: n, children: r });
 }
 function Ot(e) {
   let { id: t } = e,
-    { data: n } = I(t);
-  return n ? (0, U.jsx)(`div`, { className: C, children: b(n) }) : null;
+    { data: n } = R(t);
+  return n ? (0, W.jsx)(`div`, { className: c, children: g(n) }) : null;
 }
 function kt(e) {
   let { id: t } = e,
-    { data: n } = F(t),
-    { data: r } = D(t),
-    { data: i } = M(t),
-    { data: a } = w();
+    { data: n } = O(t),
+    { data: r } = N(t),
+    { data: i } = j(t),
+    { data: a } = T();
   if (!n || !i || !i.short_description || !a) return null;
-  let o = r?.discount_pct || 0,
-    s = n.included_appids?.length || 0,
+  let s = r?.discount_pct || 0,
+    c = n.included_appids?.length || 0,
     l = n.included_appids?.filter((e) => a?.has(e))?.length || 0,
     u = i.short_description,
-    d = n.item_type == 1 && s == 1,
+    d = n.item_type == 1 && c == 1,
     f = n.item_type == 2 && !!r?.must_purchase_as_set;
   return (
     (n.item_type == 2 || (n.item_type == 1 && !d)) &&
       (u =
-        !f && l > 0 && l < s
-          ? B(`#Sale_Bundle_CompletePartialSet`, l, s)
-          : o > 0
-            ? B(`#Sale_BundleSave_WithDiscount`, o, s)
-            : B(`#Sale_BundleSave`, s)),
-    (0, U.jsx)(`div`, {
-      className: A(c, `StoreSaleWidgetShortDesc`),
+        !f && l > 0 && l < c
+          ? L(`#Sale_Bundle_CompletePartialSet`, l, c)
+          : s > 0
+            ? L(`#Sale_BundleSave_WithDiscount`, s, c)
+            : L(`#Sale_BundleSave`, c)),
+    (0, W.jsx)(`div`, {
+      className: P(m, `StoreSaleWidgetShortDesc`),
       children:
         u.startsWith(`#`) && u.indexOf(` `) == -1
-          ? (0, U.jsx)(`span`, {
-              className: g,
-              children: L(
+          ? (0, W.jsx)(`span`, {
+              className: o,
+              children: Pe(
                 u,
-                (0, U.jsx)(`i`, {}),
-                (0, U.jsx)(`i`, {}),
-                (0, U.jsx)(`i`, {}),
-                (0, U.jsx)(`i`, {}),
+                (0, W.jsx)(`i`, {}),
+                (0, W.jsx)(`i`, {}),
+                (0, W.jsx)(`i`, {}),
+                (0, W.jsx)(`i`, {}),
               ),
             })
           : u,
     })
   );
 }
-export { K as a, $ as i, wt as n, Ue as o, bt as r, H as s, Et as t };
+export { q as a, $ as i, wt as n, He as o, bt as r, U as s, Et as t };

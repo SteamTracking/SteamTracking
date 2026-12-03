@@ -263,6 +263,15 @@ var _ = (_, _, _) => {
     ),
   Array.from(new Set([123]))[0] !== 123 &&
     console.error(`Should not include prototypejs.`));
+var _ = _(_(), 1),
+  _ = (0, _.createContext)(void 0),
+  _ = _.Provider;
+function _() {
+  let _ = (0, _.useContext)(_);
+  if (!_)
+    throw Error(`called useActiveAccount outside of ActiveAccountProvider`);
+  return _.useActiveAccount();
+}
 function _(_, _, ..._) {
   console.assert
     ? _.length == 0
@@ -382,7 +391,6 @@ function _(_) {
 function _(_) {
   return new TextEncoder().encode(_).buffer;
 }
-var _ = _(_(), 1);
 function _(_, _, _) {
   return {
     get() {
@@ -428,6 +436,7 @@ var _ = class {
       });
     }
   },
+  _ = 9804,
   _ = _(_(), 1),
   _ = _.BinaryReader.prototype,
   _ = _.BinaryWriter.prototype;
@@ -575,418 +584,6 @@ function _(_, _) {
       };
 }
 var _ = class _ extends _.Message {
-    static ImplementsStaticInterface() {}
-    constructor(_ = null) {
-      (super(),
-        _.prototype.original_hostname || _(_._()),
-        _.Message.initialize(this, _, 0, -1, void 0, null));
-    }
-    static sm_m;
-    static sm_mbf;
-    static M() {
-      return (
-        (_.sm_m ||= {
-          proto: _,
-          fields: {
-            original_hostname: {
-              _: 1,
-              _: _.readString,
-              _: _.writeString,
-            },
-            actual_hostname: {
-              _: 2,
-              _: _.readString,
-              _: _.writeString,
-            },
-            path: {
-              _: 3,
-              _: _.readString,
-              _: _.writeString,
-            },
-            base_name: {
-              _: 4,
-              _: _.readString,
-              _: _.writeString,
-            },
-            success: {
-              _: 5,
-              _: _.readBool,
-              _: _.writeBool,
-            },
-            status_code: {
-              _: 6,
-              _: _.readUint32,
-              _: _.writeUint32,
-            },
-            address_of_request_url: {
-              _: 7,
-              _: _.readString,
-              _: _.writeString,
-            },
-            response_time_ms: {
-              _: 8,
-              _: _.readUint32,
-              _: _.writeUint32,
-            },
-            bytes_received: {
-              _: 9,
-              _: _.readUint64String,
-              _: _.writeUint64String,
-            },
-            num_retries: {
-              _: 10,
-              _: _.readUint32,
-              _: _.writeUint32,
-            },
-          },
-        }),
-        _.sm_m
-      );
-    }
-    static MBF() {
-      return ((_.sm_mbf ||= _(_._())), _.sm_mbf);
-    }
-    toObject(_ = !1) {
-      return _.toObject(_, this);
-    }
-    static toObject(_, _) {
-      return _(_._(), _, _);
-    }
-    static fromObject(_) {
-      return _(_._(), _);
-    }
-    static deserializeBinary(_) {
-      let _ = new _.BinaryReader(_),
-        _ = new _();
-      return _.deserializeBinaryFromReader(_, _);
-    }
-    static deserializeBinaryFromReader(_, _) {
-      return _(_.MBF(), _, _);
-    }
-    serializeBinary() {
-      var _ = new _.BinaryWriter();
-      return (_.serializeBinaryToWriter(this, _), _.getResultBuffer());
-    }
-    static serializeBinaryToWriter(_, _) {
-      _(_._(), _, _);
-    }
-    serializeBase64String() {
-      var _ = new _.BinaryWriter();
-      return (_.serializeBinaryToWriter(this, _), _.getResultBase64String());
-    }
-    getClassName() {
-      return `CClientMetrics_ClientBootstrap_RequestInfo`;
-    }
-  },
-  _ = class _ extends _.Message {
-    static ImplementsStaticInterface() {}
-    constructor(_ = null) {
-      (super(),
-        _.prototype.launcher_type || _(_._()),
-        _.Message.initialize(this, _, 0, -1, [7, 8], null));
-    }
-    static sm_m;
-    static sm_mbf;
-    static M() {
-      return (
-        (_.sm_m ||= {
-          proto: _,
-          fields: {
-            launcher_type: {
-              _: 1,
-              _: _.readUint32,
-              _: _.writeUint32,
-            },
-            steam_realm: {
-              _: 2,
-              _: _.readUint32,
-              _: _.writeUint32,
-            },
-            beta_name: {
-              _: 3,
-              _: _.readString,
-              _: _.writeString,
-            },
-            download_completed: {
-              _: 4,
-              _: _.readBool,
-              _: _.writeBool,
-            },
-            total_time_ms: {
-              _: 6,
-              _: _.readUint32,
-              _: _.writeUint32,
-            },
-            manifest_requests: {
-              _: 7,
-              _: _,
-              _: !0,
-              _: !0,
-            },
-            package_requests: {
-              _: 8,
-              _: _,
-              _: !0,
-              _: !0,
-            },
-          },
-        }),
-        _.sm_m
-      );
-    }
-    static MBF() {
-      return ((_.sm_mbf ||= _(_._())), _.sm_mbf);
-    }
-    toObject(_ = !1) {
-      return _.toObject(_, this);
-    }
-    static toObject(_, _) {
-      return _(_._(), _, _);
-    }
-    static fromObject(_) {
-      return _(_._(), _);
-    }
-    static deserializeBinary(_) {
-      let _ = new _.BinaryReader(_),
-        _ = new _();
-      return _.deserializeBinaryFromReader(_, _);
-    }
-    static deserializeBinaryFromReader(_, _) {
-      return _(_.MBF(), _, _);
-    }
-    serializeBinary() {
-      var _ = new _.BinaryWriter();
-      return (_.serializeBinaryToWriter(this, _), _.getResultBuffer());
-    }
-    static serializeBinaryToWriter(_, _) {
-      _(_._(), _, _);
-    }
-    serializeBase64String() {
-      var _ = new _.BinaryWriter();
-      return (_.serializeBinaryToWriter(this, _), _.getResultBase64String());
-    }
-    getClassName() {
-      return `CClientMetrics_ClientBootstrap_Summary`;
-    }
-  },
-  _ = class _ extends _.Message {
-    static ImplementsStaticInterface() {}
-    constructor(_ = null) {
-      (super(),
-        _.prototype.class_100 || _(_._()),
-        _.Message.initialize(this, _, 0, -1, void 0, null));
-    }
-    static sm_m;
-    static sm_mbf;
-    static M() {
-      return (
-        (_.sm_m ||= {
-          proto: _,
-          fields: {
-            class_100: {
-              _: 1,
-              _: _.readUint32,
-              _: _.writeUint32,
-            },
-            class_200: {
-              _: 2,
-              _: _.readUint32,
-              _: _.writeUint32,
-            },
-            class_300: {
-              _: 3,
-              _: _.readUint32,
-              _: _.writeUint32,
-            },
-            class_400: {
-              _: 4,
-              _: _.readUint32,
-              _: _.writeUint32,
-            },
-            class_500: {
-              _: 5,
-              _: _.readUint32,
-              _: _.writeUint32,
-            },
-            no_response: {
-              _: 6,
-              _: _.readUint32,
-              _: _.writeUint32,
-            },
-            class_unknown: {
-              _: 7,
-              _: _.readUint32,
-              _: _.writeUint32,
-            },
-          },
-        }),
-        _.sm_m
-      );
-    }
-    static MBF() {
-      return ((_.sm_mbf ||= _(_._())), _.sm_mbf);
-    }
-    toObject(_ = !1) {
-      return _.toObject(_, this);
-    }
-    static toObject(_, _) {
-      return _(_._(), _, _);
-    }
-    static fromObject(_) {
-      return _(_._(), _);
-    }
-    static deserializeBinary(_) {
-      let _ = new _.BinaryReader(_),
-        _ = new _();
-      return _.deserializeBinaryFromReader(_, _);
-    }
-    static deserializeBinaryFromReader(_, _) {
-      return _(_.MBF(), _, _);
-    }
-    serializeBinary() {
-      var _ = new _.BinaryWriter();
-      return (_.serializeBinaryToWriter(this, _), _.getResultBuffer());
-    }
-    static serializeBinaryToWriter(_, _) {
-      _(_._(), _, _);
-    }
-    serializeBase64String() {
-      var _ = new _.BinaryWriter();
-      return (_.serializeBinaryToWriter(this, _), _.getResultBase64String());
-    }
-    getClassName() {
-      return `CClientMetrics_ContentDownloadResponse_Counts`;
-    }
-  },
-  _ = class _ extends _.Message {
-    static ImplementsStaticInterface() {}
-    constructor(_ = null) {
-      (super(),
-        _.prototype.hostname || _(_._()),
-        _.Message.initialize(this, _, 0, -1, void 0, null));
-    }
-    static sm_m;
-    static sm_mbf;
-    static M() {
-      return (
-        (_.sm_m ||= {
-          proto: _,
-          fields: {
-            hostname: {
-              _: 1,
-              _: _.readString,
-              _: _.writeString,
-            },
-            source_type: {
-              _: 2,
-              _: _.readUint32,
-              _: _.writeUint32,
-            },
-            counts: {
-              _: 3,
-              _: _,
-            },
-          },
-        }),
-        _.sm_m
-      );
-    }
-    static MBF() {
-      return ((_.sm_mbf ||= _(_._())), _.sm_mbf);
-    }
-    toObject(_ = !1) {
-      return _.toObject(_, this);
-    }
-    static toObject(_, _) {
-      return _(_._(), _, _);
-    }
-    static fromObject(_) {
-      return _(_._(), _);
-    }
-    static deserializeBinary(_) {
-      let _ = new _.BinaryReader(_),
-        _ = new _();
-      return _.deserializeBinaryFromReader(_, _);
-    }
-    static deserializeBinaryFromReader(_, _) {
-      return _(_.MBF(), _, _);
-    }
-    serializeBinary() {
-      var _ = new _.BinaryWriter();
-      return (_.serializeBinaryToWriter(this, _), _.getResultBuffer());
-    }
-    static serializeBinaryToWriter(_, _) {
-      _(_._(), _, _);
-    }
-    serializeBase64String() {
-      var _ = new _.BinaryWriter();
-      return (_.serializeBinaryToWriter(this, _), _.getResultBase64String());
-    }
-    getClassName() {
-      return `CClientMetrics_ContentDownloadResponse_HostCounts`;
-    }
-  },
-  _ = class _ extends _.Message {
-    static ImplementsStaticInterface() {}
-    constructor(_ = null) {
-      (super(),
-        _.prototype.hosts || _(_._()),
-        _.Message.initialize(this, _, 0, -1, [1], null));
-    }
-    static sm_m;
-    static sm_mbf;
-    static M() {
-      return (
-        (_.sm_m ||= {
-          proto: _,
-          fields: {
-            hosts: {
-              _: 1,
-              _: _,
-              _: !0,
-              _: !0,
-            },
-          },
-        }),
-        _.sm_m
-      );
-    }
-    static MBF() {
-      return ((_.sm_mbf ||= _(_._())), _.sm_mbf);
-    }
-    toObject(_ = !1) {
-      return _.toObject(_, this);
-    }
-    static toObject(_, _) {
-      return _(_._(), _, _);
-    }
-    static fromObject(_) {
-      return _(_._(), _);
-    }
-    static deserializeBinary(_) {
-      let _ = new _.BinaryReader(_),
-        _ = new _();
-      return _.deserializeBinaryFromReader(_, _);
-    }
-    static deserializeBinaryFromReader(_, _) {
-      return _(_.MBF(), _, _);
-    }
-    serializeBinary() {
-      var _ = new _.BinaryWriter();
-      return (_.serializeBinaryToWriter(this, _), _.getResultBuffer());
-    }
-    static serializeBinaryToWriter(_, _) {
-      _(_._(), _, _);
-    }
-    serializeBase64String() {
-      var _ = new _.BinaryWriter();
-      return (_.serializeBinaryToWriter(this, _), _.getResultBase64String());
-    }
-    getClassName() {
-      return `CClientMetrics_ContentDownloadResponse_Hosts`;
-    }
-  },
-  _ = class _ extends _.Message {
     static ImplementsStaticInterface() {}
     constructor(_ = null) {
       (super(),
@@ -2626,6 +2223,683 @@ var _ = class _ extends _.Message {
     }
     getClassName() {
       return `GamePerformanceSettings`;
+    }
+  },
+  _ = class {
+    m_nOffset;
+    m_nLength;
+    m_viewPacket;
+    m_rgubPacket;
+    m_iGet;
+    m_iPut;
+    constructor(_, _ = 0, _) {
+      ((this.m_nOffset = _ || 0),
+        _ instanceof Uint8Array || _ instanceof DataView
+          ? ((this.m_nLength = _ || _.byteLength - this.m_nOffset),
+            (this.m_nOffset += _.byteOffset),
+            (this.m_viewPacket = new DataView(
+              _.buffer,
+              this.m_nOffset,
+              this.m_nLength,
+            )))
+          : ((this.m_nLength = _ || _.byteLength - this.m_nOffset),
+            (this.m_viewPacket = new DataView(
+              _,
+              this.m_nOffset,
+              this.m_nLength,
+            ))),
+        (this.m_rgubPacket = new Uint8Array(
+          this.m_viewPacket.buffer,
+          this.m_viewPacket.byteOffset,
+          this.m_viewPacket.byteLength,
+        )),
+        (this.m_iGet = 0),
+        (this.m_iPut = 0));
+    }
+    TellGet() {
+      return this.m_iGet + this.m_viewPacket.byteOffset;
+    }
+    GetPacket() {
+      return this.m_viewPacket.buffer;
+    }
+    GetUint8() {
+      return this.m_viewPacket.getUint8(this.m_iGet++);
+    }
+    GetUint32(_ = !0) {
+      let _ = this.m_viewPacket.getUint32(this.m_iGet, _);
+      return ((this.m_iGet += 4), _);
+    }
+    SeekGetHead(_ = 0) {
+      this.m_iGet = _ || 0;
+    }
+    SeekGetCurrent(_) {
+      this.m_iGet += _;
+    }
+    TellPut() {
+      return this.m_iPut + this.m_viewPacket.byteOffset;
+    }
+    TellMaxPut() {
+      return this.m_viewPacket.byteLength;
+    }
+    PutUint8(_) {
+      this.m_viewPacket.setUint8(this.m_iPut++, _);
+    }
+    PutUint32(_, _ = !0) {
+      (this.m_viewPacket.setUint32(this.m_iPut, _, _), (this.m_iPut += 4));
+    }
+    PutBytes(_) {
+      (this.m_rgubPacket.set(_, this.m_iPut), (this.m_iPut += _.length));
+    }
+    SeekPut(_) {
+      this.m_iPut += _;
+    }
+    GetCountBytesRemaining() {
+      return this.m_viewPacket.byteLength - this.m_iGet;
+    }
+  },
+  _ = [
+    `0`,
+    `1`,
+    `2`,
+    `3`,
+    `4`,
+    `5`,
+    `6`,
+    `7`,
+    `8`,
+    `9`,
+    `a`,
+    `b`,
+    `c`,
+    `d`,
+    `e`,
+    `f`,
+  ];
+function _(_) {
+  let _ = ``;
+  for (let _ = 0; _ < _.length; _++) {
+    let _ = _[_];
+    _ += _[_ >>> 4] + _[_ & 15];
+  }
+  return _;
+}
+var _ = class _ {
+    static InitHeaderFromPacket(_) {
+      return new _(void 0, _);
+    }
+    m_eMsg;
+    m_bValid;
+    m_netPacket;
+    m_cubHeader;
+    m_header;
+    m_body;
+    constructor(_, _, _, _, _, _) {
+      if (_)
+        ((this.m_eMsg = _.m_eMsg),
+          (this.m_bValid = _.m_bValid),
+          this.m_bValid &&
+            ((this.m_netPacket = _.m_netPacket),
+            (this.m_cubHeader = _.m_cubHeader),
+            (this.m_header = _.m_header),
+            this.InitForType(_)));
+      else {
+        if (((this.m_header = new _(null)), (this.m_bValid = !0), _)) {
+          if (
+            ((this.m_netPacket = _),
+            this.m_netPacket.SeekGetHead(),
+            (this.m_eMsg = this.m_netPacket.GetUint32()),
+            this.m_eMsg & 2147483648)
+          ) {
+            ((this.m_eMsg &= 2147483647),
+              (this.m_cubHeader = this.m_netPacket.GetUint32()));
+            try {
+              (_.deserializeBinaryFromReader(
+                this.m_header,
+                new _.BinaryReader(
+                  this.m_netPacket.GetPacket(),
+                  this.m_netPacket.TellGet(),
+                  this.m_cubHeader,
+                ),
+              ),
+                this.m_netPacket.SeekGetCurrent(this.m_cubHeader),
+                _ && this.InitForType(_));
+            } catch (_) {
+              (console.error(`Exception deserializing protobuf`, _),
+                (this.m_bValid = !1));
+            }
+          } else this.m_bValid = !1;
+        } else
+          (_ && (this.m_eMsg = _),
+            _ && _
+              ? (this.m_body = _.fromObject(_))
+              : _ && (this.m_body = new _()));
+        _ && this.m_header.set_jobid_target(_.Hdr().jobid_target());
+      }
+    }
+    InitForType(_) {
+      ((this.m_body = new _()),
+        this.m_netPacket &&
+          (this.m_netPacket.SeekGetHead(8 + this.m_cubHeader),
+          this.ReadBodyFromBuffer(_, this.m_netPacket)));
+    }
+    ReadBodyFromBuffer(_, _) {
+      try {
+        _.deserializeBinaryFromReader(
+          this.m_body,
+          new _.BinaryReader(
+            _.GetPacket(),
+            _.TellGet(),
+            _.GetCountBytesRemaining(),
+          ),
+        );
+      } catch (_) {
+        this.m_bValid = !1;
+        let _ = _(),
+          _ = `Exception parsing protobuf message body of type ${this.m_eMsg}.  Definitions may be out of sync with server version.`;
+        (_ &&
+          _.ReportError(Error(_), {
+            bIncludeMessageInIdentifier: !0,
+          }),
+          console.warn(_),
+          console.log((_ instanceof Error && _.stack) || _));
+      }
+    }
+    BIsValid() {
+      return this.m_bValid;
+    }
+    Body() {
+      return this.m_body;
+    }
+    SetBodyJSON(_) {
+      ((_.toObject = () => _), (this.m_body = _));
+    }
+    Hdr() {
+      return this.m_header;
+    }
+    GetEMsg() {
+      return this.m_eMsg;
+    }
+    SetEMsg(_) {
+      this.m_eMsg = _;
+    }
+    GetEResult() {
+      return this.Hdr().eresult();
+    }
+    BSuccess() {
+      return this.Hdr().eresult() == 1;
+    }
+    GetErrorMessage() {
+      return this.Hdr().error_message()
+        ? this.Hdr().error_message()
+        : `eresult ${this.Hdr().eresult()}`;
+    }
+    Serialize() {
+      let _ = this.m_header.serializeBinary(),
+        _ = this.m_body.serializeBinary(),
+        _ = this.m_eMsg | 2147483648,
+        _ = new Uint8Array(8 + _.length + _.length),
+        _ = new _(_);
+      return (
+        _.PutUint32(_), _.PutUint32(_.length), _.PutBytes(_), _.PutBytes(_), _
+      );
+    }
+    SerializeBody() {
+      let _ = this.m_body.serializeBinary(),
+        _ = new Uint8Array(_.length);
+      return (new _(_).PutBytes(_), _);
+    }
+    DEBUG_ToObject() {
+      return {};
+    }
+    DEBUG_LogToConsole() {}
+  },
+  _ = class _ extends _ {
+    constructor(_, _ = 0, _, _, _) {
+      super(_, _, _, _, void 0, _);
+    }
+    static InitFromPacket(_, _) {
+      return new _(_, 0, _);
+    }
+    static InitFromMsg(_, _) {
+      return new _(_, void 0, void 0, _);
+    }
+    static Init(_, _) {
+      return new _(_, _);
+    }
+    static InitFromObject(_, _) {
+      return new _(_, void 0, void 0, void 0, _);
+    }
+    Body() {
+      return super.Body();
+    }
+    SetBodyFields(_) {
+      for (let _ in _)
+        Array.isArray(_[_])
+          ? this.Body()[`add_${_}`] &&
+            _[_].forEach((_) => {
+              this.Body()[`add_${_}`](_);
+            })
+          : this.Body()[`set_${_}`] && this.Body()[`set_${_}`](_[_]);
+    }
+  };
+function _(_, _, _) {
+  let _;
+  return (
+    (_ = _ instanceof _ ? _ : _.InitFromObject(_, _)),
+    _?.strDebugSource !== void 0 && _.Hdr().set_debug_source(_.strDebugSource),
+    _
+  );
+}
+var _ = class _ extends _.Message {
+    static ImplementsStaticInterface() {}
+    constructor(_ = null) {
+      (super(),
+        _.prototype.original_hostname || _(_._()),
+        _.Message.initialize(this, _, 0, -1, void 0, null));
+    }
+    static sm_m;
+    static sm_mbf;
+    static M() {
+      return (
+        (_.sm_m ||= {
+          proto: _,
+          fields: {
+            original_hostname: {
+              _: 1,
+              _: _.readString,
+              _: _.writeString,
+            },
+            actual_hostname: {
+              _: 2,
+              _: _.readString,
+              _: _.writeString,
+            },
+            path: {
+              _: 3,
+              _: _.readString,
+              _: _.writeString,
+            },
+            base_name: {
+              _: 4,
+              _: _.readString,
+              _: _.writeString,
+            },
+            success: {
+              _: 5,
+              _: _.readBool,
+              _: _.writeBool,
+            },
+            status_code: {
+              _: 6,
+              _: _.readUint32,
+              _: _.writeUint32,
+            },
+            address_of_request_url: {
+              _: 7,
+              _: _.readString,
+              _: _.writeString,
+            },
+            response_time_ms: {
+              _: 8,
+              _: _.readUint32,
+              _: _.writeUint32,
+            },
+            bytes_received: {
+              _: 9,
+              _: _.readUint64String,
+              _: _.writeUint64String,
+            },
+            num_retries: {
+              _: 10,
+              _: _.readUint32,
+              _: _.writeUint32,
+            },
+          },
+        }),
+        _.sm_m
+      );
+    }
+    static MBF() {
+      return ((_.sm_mbf ||= _(_._())), _.sm_mbf);
+    }
+    toObject(_ = !1) {
+      return _.toObject(_, this);
+    }
+    static toObject(_, _) {
+      return _(_._(), _, _);
+    }
+    static fromObject(_) {
+      return _(_._(), _);
+    }
+    static deserializeBinary(_) {
+      let _ = new _.BinaryReader(_),
+        _ = new _();
+      return _.deserializeBinaryFromReader(_, _);
+    }
+    static deserializeBinaryFromReader(_, _) {
+      return _(_.MBF(), _, _);
+    }
+    serializeBinary() {
+      var _ = new _.BinaryWriter();
+      return (_.serializeBinaryToWriter(this, _), _.getResultBuffer());
+    }
+    static serializeBinaryToWriter(_, _) {
+      _(_._(), _, _);
+    }
+    serializeBase64String() {
+      var _ = new _.BinaryWriter();
+      return (_.serializeBinaryToWriter(this, _), _.getResultBase64String());
+    }
+    getClassName() {
+      return `CClientMetrics_ClientBootstrap_RequestInfo`;
+    }
+  },
+  _ = class _ extends _.Message {
+    static ImplementsStaticInterface() {}
+    constructor(_ = null) {
+      (super(),
+        _.prototype.launcher_type || _(_._()),
+        _.Message.initialize(this, _, 0, -1, [7, 8], null));
+    }
+    static sm_m;
+    static sm_mbf;
+    static M() {
+      return (
+        (_.sm_m ||= {
+          proto: _,
+          fields: {
+            launcher_type: {
+              _: 1,
+              _: _.readUint32,
+              _: _.writeUint32,
+            },
+            steam_realm: {
+              _: 2,
+              _: _.readUint32,
+              _: _.writeUint32,
+            },
+            beta_name: {
+              _: 3,
+              _: _.readString,
+              _: _.writeString,
+            },
+            download_completed: {
+              _: 4,
+              _: _.readBool,
+              _: _.writeBool,
+            },
+            total_time_ms: {
+              _: 6,
+              _: _.readUint32,
+              _: _.writeUint32,
+            },
+            manifest_requests: {
+              _: 7,
+              _: _,
+              _: !0,
+              _: !0,
+            },
+            package_requests: {
+              _: 8,
+              _: _,
+              _: !0,
+              _: !0,
+            },
+          },
+        }),
+        _.sm_m
+      );
+    }
+    static MBF() {
+      return ((_.sm_mbf ||= _(_._())), _.sm_mbf);
+    }
+    toObject(_ = !1) {
+      return _.toObject(_, this);
+    }
+    static toObject(_, _) {
+      return _(_._(), _, _);
+    }
+    static fromObject(_) {
+      return _(_._(), _);
+    }
+    static deserializeBinary(_) {
+      let _ = new _.BinaryReader(_),
+        _ = new _();
+      return _.deserializeBinaryFromReader(_, _);
+    }
+    static deserializeBinaryFromReader(_, _) {
+      return _(_.MBF(), _, _);
+    }
+    serializeBinary() {
+      var _ = new _.BinaryWriter();
+      return (_.serializeBinaryToWriter(this, _), _.getResultBuffer());
+    }
+    static serializeBinaryToWriter(_, _) {
+      _(_._(), _, _);
+    }
+    serializeBase64String() {
+      var _ = new _.BinaryWriter();
+      return (_.serializeBinaryToWriter(this, _), _.getResultBase64String());
+    }
+    getClassName() {
+      return `CClientMetrics_ClientBootstrap_Summary`;
+    }
+  },
+  _ = class _ extends _.Message {
+    static ImplementsStaticInterface() {}
+    constructor(_ = null) {
+      (super(),
+        _.prototype.class_100 || _(_._()),
+        _.Message.initialize(this, _, 0, -1, void 0, null));
+    }
+    static sm_m;
+    static sm_mbf;
+    static M() {
+      return (
+        (_.sm_m ||= {
+          proto: _,
+          fields: {
+            class_100: {
+              _: 1,
+              _: _.readUint32,
+              _: _.writeUint32,
+            },
+            class_200: {
+              _: 2,
+              _: _.readUint32,
+              _: _.writeUint32,
+            },
+            class_300: {
+              _: 3,
+              _: _.readUint32,
+              _: _.writeUint32,
+            },
+            class_400: {
+              _: 4,
+              _: _.readUint32,
+              _: _.writeUint32,
+            },
+            class_500: {
+              _: 5,
+              _: _.readUint32,
+              _: _.writeUint32,
+            },
+            no_response: {
+              _: 6,
+              _: _.readUint32,
+              _: _.writeUint32,
+            },
+            class_unknown: {
+              _: 7,
+              _: _.readUint32,
+              _: _.writeUint32,
+            },
+          },
+        }),
+        _.sm_m
+      );
+    }
+    static MBF() {
+      return ((_.sm_mbf ||= _(_._())), _.sm_mbf);
+    }
+    toObject(_ = !1) {
+      return _.toObject(_, this);
+    }
+    static toObject(_, _) {
+      return _(_._(), _, _);
+    }
+    static fromObject(_) {
+      return _(_._(), _);
+    }
+    static deserializeBinary(_) {
+      let _ = new _.BinaryReader(_),
+        _ = new _();
+      return _.deserializeBinaryFromReader(_, _);
+    }
+    static deserializeBinaryFromReader(_, _) {
+      return _(_.MBF(), _, _);
+    }
+    serializeBinary() {
+      var _ = new _.BinaryWriter();
+      return (_.serializeBinaryToWriter(this, _), _.getResultBuffer());
+    }
+    static serializeBinaryToWriter(_, _) {
+      _(_._(), _, _);
+    }
+    serializeBase64String() {
+      var _ = new _.BinaryWriter();
+      return (_.serializeBinaryToWriter(this, _), _.getResultBase64String());
+    }
+    getClassName() {
+      return `CClientMetrics_ContentDownloadResponse_Counts`;
+    }
+  },
+  _ = class _ extends _.Message {
+    static ImplementsStaticInterface() {}
+    constructor(_ = null) {
+      (super(),
+        _.prototype.hostname || _(_._()),
+        _.Message.initialize(this, _, 0, -1, void 0, null));
+    }
+    static sm_m;
+    static sm_mbf;
+    static M() {
+      return (
+        (_.sm_m ||= {
+          proto: _,
+          fields: {
+            hostname: {
+              _: 1,
+              _: _.readString,
+              _: _.writeString,
+            },
+            source_type: {
+              _: 2,
+              _: _.readUint32,
+              _: _.writeUint32,
+            },
+            counts: {
+              _: 3,
+              _: _,
+            },
+          },
+        }),
+        _.sm_m
+      );
+    }
+    static MBF() {
+      return ((_.sm_mbf ||= _(_._())), _.sm_mbf);
+    }
+    toObject(_ = !1) {
+      return _.toObject(_, this);
+    }
+    static toObject(_, _) {
+      return _(_._(), _, _);
+    }
+    static fromObject(_) {
+      return _(_._(), _);
+    }
+    static deserializeBinary(_) {
+      let _ = new _.BinaryReader(_),
+        _ = new _();
+      return _.deserializeBinaryFromReader(_, _);
+    }
+    static deserializeBinaryFromReader(_, _) {
+      return _(_.MBF(), _, _);
+    }
+    serializeBinary() {
+      var _ = new _.BinaryWriter();
+      return (_.serializeBinaryToWriter(this, _), _.getResultBuffer());
+    }
+    static serializeBinaryToWriter(_, _) {
+      _(_._(), _, _);
+    }
+    serializeBase64String() {
+      var _ = new _.BinaryWriter();
+      return (_.serializeBinaryToWriter(this, _), _.getResultBase64String());
+    }
+    getClassName() {
+      return `CClientMetrics_ContentDownloadResponse_HostCounts`;
+    }
+  },
+  _ = class _ extends _.Message {
+    static ImplementsStaticInterface() {}
+    constructor(_ = null) {
+      (super(),
+        _.prototype.hosts || _(_._()),
+        _.Message.initialize(this, _, 0, -1, [1], null));
+    }
+    static sm_m;
+    static sm_mbf;
+    static M() {
+      return (
+        (_.sm_m ||= {
+          proto: _,
+          fields: {
+            hosts: {
+              _: 1,
+              _: _,
+              _: !0,
+              _: !0,
+            },
+          },
+        }),
+        _.sm_m
+      );
+    }
+    static MBF() {
+      return ((_.sm_mbf ||= _(_._())), _.sm_mbf);
+    }
+    toObject(_ = !1) {
+      return _.toObject(_, this);
+    }
+    static toObject(_, _) {
+      return _(_._(), _, _);
+    }
+    static fromObject(_) {
+      return _(_._(), _);
+    }
+    static deserializeBinary(_) {
+      let _ = new _.BinaryReader(_),
+        _ = new _();
+      return _.deserializeBinaryFromReader(_, _);
+    }
+    static deserializeBinaryFromReader(_, _) {
+      return _(_.MBF(), _, _);
+    }
+    serializeBinary() {
+      var _ = new _.BinaryWriter();
+      return (_.serializeBinaryToWriter(this, _), _.getResultBuffer());
+    }
+    static serializeBinaryToWriter(_, _) {
+      _(_._(), _, _);
+    }
+    serializeBase64String() {
+      var _ = new _.BinaryWriter();
+      return (_.serializeBinaryToWriter(this, _), _.getResultBase64String());
+    }
+    getClassName() {
+      return `CClientMetrics_ContentDownloadResponse_Hosts`;
     }
   },
   _ = class _ extends _.Message {
@@ -5049,8 +5323,7 @@ var _ = class _ extends _.Message {
   }
   _.ReportGamePerformance = _;
 })((_ ||= {}));
-var _ = _(_(), 1),
-  _ =
+var _ =
     window.addEventListener ||
     (globalThis && globalThis.addEventListener) ||
     (() => {}),
@@ -5487,681 +5760,75 @@ var _ =
 function _(_) {
   return _.test(_) ? _ : `https://` + _;
 }
-var _ = 9804,
-  _ = class {
-    m_nOffset;
-    m_nLength;
-    m_viewPacket;
-    m_rgubPacket;
-    m_iGet;
-    m_iPut;
-    constructor(_, _ = 0, _) {
-      ((this.m_nOffset = _ || 0),
-        _ instanceof Uint8Array || _ instanceof DataView
-          ? ((this.m_nLength = _ || _.byteLength - this.m_nOffset),
-            (this.m_nOffset += _.byteOffset),
-            (this.m_viewPacket = new DataView(
-              _.buffer,
-              this.m_nOffset,
-              this.m_nLength,
-            )))
-          : ((this.m_nLength = _ || _.byteLength - this.m_nOffset),
-            (this.m_viewPacket = new DataView(
-              _,
-              this.m_nOffset,
-              this.m_nLength,
-            ))),
-        (this.m_rgubPacket = new Uint8Array(
-          this.m_viewPacket.buffer,
-          this.m_viewPacket.byteOffset,
-          this.m_viewPacket.byteLength,
-        )),
-        (this.m_iGet = 0),
-        (this.m_iPut = 0));
-    }
-    TellGet() {
-      return this.m_iGet + this.m_viewPacket.byteOffset;
-    }
-    GetPacket() {
-      return this.m_viewPacket.buffer;
-    }
-    GetUint8() {
-      return this.m_viewPacket.getUint8(this.m_iGet++);
-    }
-    GetUint32(_ = !0) {
-      let _ = this.m_viewPacket.getUint32(this.m_iGet, _);
-      return ((this.m_iGet += 4), _);
-    }
-    SeekGetHead(_ = 0) {
-      this.m_iGet = _ || 0;
-    }
-    SeekGetCurrent(_) {
-      this.m_iGet += _;
-    }
-    TellPut() {
-      return this.m_iPut + this.m_viewPacket.byteOffset;
-    }
-    TellMaxPut() {
-      return this.m_viewPacket.byteLength;
-    }
-    PutUint8(_) {
-      this.m_viewPacket.setUint8(this.m_iPut++, _);
-    }
-    PutUint32(_, _ = !0) {
-      (this.m_viewPacket.setUint32(this.m_iPut, _, _), (this.m_iPut += 4));
-    }
-    PutBytes(_) {
-      (this.m_rgubPacket.set(_, this.m_iPut), (this.m_iPut += _.length));
-    }
-    SeekPut(_) {
-      this.m_iPut += _;
-    }
-    GetCountBytesRemaining() {
-      return this.m_viewPacket.byteLength - this.m_iGet;
-    }
-  },
-  _ = [
-    `0`,
-    `1`,
-    `2`,
-    `3`,
-    `4`,
-    `5`,
-    `6`,
-    `7`,
-    `8`,
-    `9`,
-    `a`,
-    `b`,
-    `c`,
-    `d`,
-    `e`,
-    `f`,
-  ];
-function _(_) {
-  let _ = ``;
-  for (let _ = 0; _ < _.length; _++) {
-    let _ = _[_];
-    _ += _[_ >>> 4] + _[_ & 15];
-  }
-  return _;
-}
-var _ = class _ {
-    static InitHeaderFromPacket(_) {
-      return new _(void 0, _);
-    }
-    m_eMsg;
-    m_bValid;
-    m_netPacket;
-    m_cubHeader;
-    m_header;
-    m_body;
-    constructor(_, _, _, _, _, _) {
-      if (_)
-        ((this.m_eMsg = _.m_eMsg),
-          (this.m_bValid = _.m_bValid),
-          this.m_bValid &&
-            ((this.m_netPacket = _.m_netPacket),
-            (this.m_cubHeader = _.m_cubHeader),
-            (this.m_header = _.m_header),
-            this.InitForType(_)));
-      else {
-        if (((this.m_header = new _(null)), (this.m_bValid = !0), _)) {
-          if (
-            ((this.m_netPacket = _),
-            this.m_netPacket.SeekGetHead(),
-            (this.m_eMsg = this.m_netPacket.GetUint32()),
-            this.m_eMsg & 2147483648)
-          ) {
-            ((this.m_eMsg &= 2147483647),
-              (this.m_cubHeader = this.m_netPacket.GetUint32()));
-            try {
-              (_.deserializeBinaryFromReader(
-                this.m_header,
-                new _.BinaryReader(
-                  this.m_netPacket.GetPacket(),
-                  this.m_netPacket.TellGet(),
-                  this.m_cubHeader,
-                ),
-              ),
-                this.m_netPacket.SeekGetCurrent(this.m_cubHeader),
-                _ && this.InitForType(_));
-            } catch (_) {
-              (console.error(`Exception deserializing protobuf`, _),
-                (this.m_bValid = !1));
-            }
-          } else this.m_bValid = !1;
-        } else
-          (_ && (this.m_eMsg = _),
-            _ && _
-              ? (this.m_body = _.fromObject(_))
-              : _ && (this.m_body = new _()));
-        _ && this.m_header.set_jobid_target(_.Hdr().jobid_target());
-      }
-    }
-    InitForType(_) {
-      ((this.m_body = new _()),
-        this.m_netPacket &&
-          (this.m_netPacket.SeekGetHead(8 + this.m_cubHeader),
-          this.ReadBodyFromBuffer(_, this.m_netPacket)));
-    }
-    ReadBodyFromBuffer(_, _) {
-      try {
-        _.deserializeBinaryFromReader(
-          this.m_body,
-          new _.BinaryReader(
-            _.GetPacket(),
-            _.TellGet(),
-            _.GetCountBytesRemaining(),
-          ),
-        );
-      } catch (_) {
-        this.m_bValid = !1;
-        let _ = _(),
-          _ = `Exception parsing protobuf message body of type ${this.m_eMsg}.  Definitions may be out of sync with server version.`;
-        (_ &&
-          _.ReportError(Error(_), {
-            bIncludeMessageInIdentifier: !0,
-          }),
-          console.warn(_),
-          console.log((_ instanceof Error && _.stack) || _));
-      }
-    }
-    BIsValid() {
-      return this.m_bValid;
-    }
-    Body() {
-      return this.m_body;
-    }
-    SetBodyJSON(_) {
-      ((_.toObject = () => _), (this.m_body = _));
-    }
-    Hdr() {
-      return this.m_header;
-    }
-    GetEMsg() {
-      return this.m_eMsg;
-    }
-    SetEMsg(_) {
-      this.m_eMsg = _;
-    }
-    GetEResult() {
-      return this.Hdr().eresult();
-    }
-    BSuccess() {
-      return this.Hdr().eresult() == 1;
-    }
-    GetErrorMessage() {
-      return this.Hdr().error_message()
-        ? this.Hdr().error_message()
-        : `eresult ${this.Hdr().eresult()}`;
-    }
-    Serialize() {
-      let _ = this.m_header.serializeBinary(),
-        _ = this.m_body.serializeBinary(),
-        _ = this.m_eMsg | 2147483648,
-        _ = new Uint8Array(8 + _.length + _.length),
-        _ = new _(_);
-      return (
-        _.PutUint32(_), _.PutUint32(_.length), _.PutBytes(_), _.PutBytes(_), _
+var _ = _.createContext(void 0),
+  _ = _.Provider,
+  _ = () => {
+    let _ = _.useContext(_);
+    if (!_)
+      throw Error(
+        `called useActiveServiceTransportContext outside of ServiceTransportProvider`,
       );
-    }
-    SerializeBody() {
-      let _ = this.m_body.serializeBinary(),
-        _ = new Uint8Array(_.length);
-      return (new _(_).PutBytes(_), _);
-    }
-    DEBUG_ToObject() {
-      return {};
-    }
-    DEBUG_LogToConsole() {}
-  },
-  _ = class _ extends _ {
-    constructor(_, _ = 0, _, _, _) {
-      super(_, _, _, _, void 0, _);
-    }
-    static InitFromPacket(_, _) {
-      return new _(_, 0, _);
-    }
-    static InitFromMsg(_, _) {
-      return new _(_, void 0, void 0, _);
-    }
-    static Init(_, _) {
-      return new _(_, _);
-    }
-    static InitFromObject(_, _) {
-      return new _(_, void 0, void 0, void 0, _);
-    }
-    Body() {
-      return super.Body();
-    }
-    SetBodyFields(_) {
-      for (let _ in _)
-        Array.isArray(_[_])
-          ? this.Body()[`add_${_}`] &&
-            _[_].forEach((_) => {
-              this.Body()[`add_${_}`](_);
-            })
-          : this.Body()[`set_${_}`] && this.Body()[`set_${_}`](_[_]);
-    }
+    return _;
   };
-function _(_, _, _) {
-  let _;
-  return (
-    (_ = _ instanceof _ ? _ : _.InitFromObject(_, _)),
-    _?.strDebugSource !== void 0 && _.Hdr().set_debug_source(_.strDebugSource),
-    _
-  );
-}
 function _(_) {
-  return _ == 3 || _ == 6;
-}
-function _(_) {
-  return _ == 5 || _ == 6;
-}
-var _ = 2371090,
-  _ = 268440,
-  _ = `18446744073709551615`;
-[
-  [`None`, `none`, -1],
-  [`Afrikaans`, `afrikaans`, 0],
-  [`Albanian`, `albanian`, 1],
-  [`Amharic`, `amharic`, 2],
-  [`Armenian`, `armenian`, 3],
-  [`Assamese`, `assamese`, 4],
-  [`Azerbaijani`, `azerbaijani`, 5],
-  [`Bangla`, `bangla`, 6],
-  [`Basque`, `basque`, 7],
-  [`Belarusian`, `belarusian`, 8],
-  [`Bosnian`, `bosnian`, 9],
-  [`Catalan`, `catalan`, 10],
-  [`Cherokee`, `cherokee`, 11],
-  [`Croatian`, `croatian`, 12],
-  [`Dari`, `dari`, 13],
-  [`Estonian`, `estonian`, 14],
-  [`Filipino`, `filipino`, 15],
-  [`Galician`, `galician`, 16],
-  [`Georgian`, `georgian`, 17],
-  [`Gujarati`, `gujarati`, 18],
-  [`Punjabi (Gurmukhi)`, `gurmukhi`, 19],
-  [`Hausa`, `hausa`, 20],
-  [`Hebrew`, `hebrew`, 21],
-  [`Hindi`, `hindi`, 22],
-  [`Icelandic`, `icelandic`, 23],
-  [`Igbo`, `igbo`, 24],
-  [`Indonesian`, `indonesian`, 25],
-  [`Irish`, `irish`, 26],
-  [`Kannada`, `kannada`, 27],
-  [`Kazakh`, `kazakh`, 28],
-  [`Khmer`, `khmer`, 29],
-  [`K'iche'`, `kiche`, 30],
-  [`Kinyarwanda`, `kinyarwanda`, 31],
-  [`Konkani`, `konkani`, 32],
-  [`Kyrgyz`, `kyrgyz`, 33],
-  [`Latvian`, `latvian`, 34],
-  [`Lithuanian`, `lithuanian`, 35],
-  [`Luxembourgish`, `luxembourgish`, 36],
-  [`Macedonian`, `macedonian`, 37],
-  [`Malay`, `malay`, 38],
-  [`Malayalam`, `malayalam`, 39],
-  [`Maltese`, `maltese`, 40],
-  [`Maori`, `maori`, 41],
-  [`Marathi`, `marathi`, 42],
-  [`Mongolian`, `mongolian`, 43],
-  [`Nepali`, `nepali`, 44],
-  [`Odia`, `odia`, 45],
-  [`Persian`, `persian`, 46],
-  [`Quechua`, `quechua`, 47],
-  [`Scots`, `scots`, 48],
-  [`Serbian`, `serbian`, 49],
-  [`Punjabi (Shahmukhi)`, `shahmukhi`, 50],
-  [`Sindhi`, `sindhi`, 51],
-  [`Sinhala`, `sinhala`, 52],
-  [`Slovak`, `slovak`, 53],
-  [`Slovenian`, `slovenian`, 54],
-  [`Sorani`, `sorani`, 55],
-  [`Sotho`, `sotho`, 56],
-  [`Swahili`, `swahili`, 57],
-  [`Tajik`, `tajik`, 58],
-  [`Tamil`, `tamil`, 59],
-  [`Tatar`, `tatar`, 60],
-  [`Telugu`, `telugu`, 61],
-  [`Tigrinya`, `tigrinya`, 62],
-  [`Tswana`, `tswana`, 63],
-  [`Turkmen`, `turkmen`, 64],
-  [`Urdu`, `urdu`, 65],
-  [`Uyghur`, `uyghur`, 66],
-  [`Uzbek`, `uzbek`, 67],
-  [`Valencian`, `valencian`, 68],
-  [`Welsh`, `welsh`, 69],
-  [`Wolof`, `wolof`, 70],
-  [`Xhosa`, `xhosa`, 71],
-  [`Yoruba`, `yoruba`, 72],
-  [`Zulu`, `zulu`, 73],
-].map((_) => ({
-  name: _[0],
-  shortName: _[1],
-  eAdditionalLanguage: _[2],
-}));
-function _(_, _ = `en`) {
-  switch (_) {
-    case 0:
-      return `en`;
-    case 1:
-      return `de`;
-    case 2:
-      return `fr`;
-    case 3:
-      return `it`;
-    case 4:
-      return `ko`;
-    case 5:
-      return `es`;
-    case 6:
-      return `zh-cn`;
-    case 7:
-      return `zh-tw`;
-    case 8:
-      return `ru`;
-    case 9:
-      return `th`;
-    case 10:
-      return `ja`;
-    case 11:
-      return `pt`;
-    case 12:
-      return `pl`;
-    case 13:
-      return `da`;
-    case 14:
-      return `nl`;
-    case 15:
-      return `fi`;
-    case 16:
-      return `no`;
-    case 17:
-      return `sv`;
-    case 18:
-      return `hu`;
-    case 19:
-      return `cs`;
-    case 20:
-      return `ro`;
-    case 21:
-      return `tr`;
-    case 25:
-      return `ar`;
-    case 22:
-      return `pt-br`;
-    case 23:
-      return `bg`;
-    case 24:
-      return `el`;
-    case 26:
-      return `uk`;
-    case 27:
-      return `es-419`;
-    case 28:
-      return `vi`;
-    case 29:
-      return `sc-sc`;
-    case 30:
-      return `id`;
-    case 31:
-      return `ms`;
-    default:
-      return _;
-  }
-}
-var _ = (_) => (_ === `koreana` ? `korean` : _);
-function _(_, _ = ``) {
-  switch (_) {
-    case 0:
-      return `english`;
-    case 1:
-      return `german`;
-    case 2:
-      return `french`;
-    case 3:
-      return `italian`;
-    case 4:
-      return `koreana`;
-    case 5:
-      return `spanish`;
-    case 6:
-      return `schinese`;
-    case 7:
-      return `tchinese`;
-    case 8:
-      return `russian`;
-    case 9:
-      return `thai`;
-    case 10:
-      return `japanese`;
-    case 11:
-      return `portuguese`;
-    case 12:
-      return `polish`;
-    case 13:
-      return `danish`;
-    case 14:
-      return `dutch`;
-    case 15:
-      return `finnish`;
-    case 16:
-      return `norwegian`;
-    case 17:
-      return `swedish`;
-    case 18:
-      return `hungarian`;
-    case 19:
-      return `czech`;
-    case 20:
-      return `romanian`;
-    case 21:
-      return `turkish`;
-    case 25:
-      return `arabic`;
-    case 22:
-      return `brazilian`;
-    case 23:
-      return `bulgarian`;
-    case 24:
-      return `greek`;
-    case 26:
-      return `ukrainian`;
-    case 27:
-      return `latam`;
-    case 28:
-      return `vietnamese`;
-    case 29:
-      return `sc_schinese`;
-    case 30:
-      return `indonesian`;
-    case 31:
-      return `malay`;
-    default:
-      return _;
-  }
-}
-function _(_, _ = 0) {
-  switch (_) {
-    case `english`:
-      return 0;
-    case `german`:
-      return 1;
-    case `french`:
-      return 2;
-    case `italian`:
-      return 3;
-    case `korean`:
-    case `koreana`:
-      return 4;
-    case `spanish`:
-      return 5;
-    case `schinese`:
-      return 6;
-    case `tchinese`:
-      return 7;
-    case `russian`:
-      return 8;
-    case `thai`:
-      return 9;
-    case `japanese`:
-      return 10;
-    case `portuguese`:
-      return 11;
-    case `polish`:
-      return 12;
-    case `danish`:
-      return 13;
-    case `dutch`:
-      return 14;
-    case `finnish`:
-      return 15;
-    case `norwegian`:
-      return 16;
-    case `swedish`:
-      return 17;
-    case `hungarian`:
-      return 18;
-    case `czech`:
-      return 19;
-    case `romanian`:
-      return 20;
-    case `turkish`:
-      return 21;
-    case `arabic`:
-      return 25;
-    case `brazilian`:
-      return 22;
-    case `bulgarian`:
-      return 23;
-    case `greek`:
-      return 24;
-    case `ukrainian`:
-      return 26;
-    case `latam`:
-      return 27;
-    case `vietnamese`:
-      return 28;
-    case `sc_schinese`:
-      return 29;
-    case `indonesian`:
-      return 30;
-    case `malay`:
-      return 31;
-    default:
-      return _;
-  }
-}
-function _(_) {
-  switch (_) {
-    default:
-      break;
-    case 4:
-    case 1:
-    case 8:
-      return !0;
-  }
-  return !1;
-}
-function _(_) {
-  switch (_) {
-    case 0:
-      return `invalid`;
-    case 1:
-      return `gamepad`;
-    case 2:
-      return `desktop`;
-    case 3:
-      return `tray`;
-    case 4:
-      return `all`;
-    case 5:
-      return `push`;
-  }
-}
-function _(_) {
-  switch (_) {
-    case 0:
-      return `vgui`;
-    case 1:
-      return `tenfoot`;
-    case 2:
-      return `mobile`;
-    case 3:
-      return `web`;
-    case 4:
-      return `gamepad`;
-    case 5:
-      return `mobilechat`;
-    case 6:
-      return `embedded`;
-    case 7:
-      return `desktop`;
-    default:
-      return `unknown`;
-  }
-}
-var _ = 5001,
-  _ = (function (_) {
+  let { useStorage: _, children: _ } = _,
+    _,
+    _;
+  if (`useActiveCMInterface` in _) _ = _ = _.useActiveCMInterface;
+  else if (`useActiveSteamInterface` in _) _ = _.useActiveSteamInterface;
+  else
     return (
-      (_[(_.k_EGameIDTypeApp = 0)] = `k_EGameIDTypeApp`),
-      (_[(_.k_EGameIDTypeGameMod = 1)] = `k_EGameIDTypeGameMod`),
-      (_[(_.k_EGameIDTypeShortcut = 2)] = `k_EGameIDTypeShortcut`),
+      _(
+        _,
+        `neither useActiveCMInterface nor useActiveSteamInterface were provided`,
+      ),
       _
     );
-  })({}),
-  _ = (function (_) {
-    return (
-      (_[(_.k_EWindowBringToFrontInvalid = 0)] =
-        `k_EWindowBringToFrontInvalid`),
-      (_[(_.k_EWindowBringToFrontAndForceOS = 1)] =
-        `k_EWindowBringToFrontAndForceOS`),
-      (_[(_.k_EWindowBringToFrontWithoutForcingOS = 2)] =
-        `k_EWindowBringToFrontWithoutForcingOS`),
-      (_[(_.k_EWindowBringToFrontUsingExistingOSState = 3)] =
-        `k_EWindowBringToFrontUsingExistingOSState`),
-      _
-    );
-  })({}),
-  _ = (function (_) {
-    return (
-      (_[(_.k_ESteamRealmUnknown = 0)] = `k_ESteamRealmUnknown`),
-      (_[(_.k_ESteamRealmGlobal = 1)] = `k_ESteamRealmGlobal`),
-      (_[(_.k_ESteamRealmChina = 2)] = `k_ESteamRealmChina`),
-      _
-    );
-  })({});
-function _(_) {
-  return _ === _.k_ESteamRealmChina;
-}
-var _ = (function (_) {
-  return (
-    (_[(_.EBrowserType_OffScreen = 0)] = `EBrowserType_OffScreen`),
-    (_[(_.EBrowserType_OpenVROverlay = 1)] = `EBrowserType_OpenVROverlay`),
-    (_[(_.EBrowserType_OpenVROverlay_Dashboard = 2)] =
-      `EBrowserType_OpenVROverlay_Dashboard`),
-    (_[(_.EBrowserType_DirectHWND = 3)] = `EBrowserType_DirectHWND`),
-    (_[(_.EBrowserType_DirectHWND_Borderless = 4)] =
-      `EBrowserType_DirectHWND_Borderless`),
-    (_[(_.EBrowserType_ChildHWNDNative = 6)] = `EBrowserType_ChildHWNDNative`),
-    (_[(_.EBrowserType_Offscreen_SteamUI = 12)] =
-      `EBrowserType_Offscreen_SteamUI`),
-    (_[(_.EBrowserType_OpenVROverlay_Subview = 13)] =
-      `EBrowserType_OpenVROverlay_Subview`),
-    _
+  let _ = _.useMemo(
+    () => ({
+      useActiveSteamInterface: _,
+      useActiveCMInterface: _,
+      useStorage: _,
+    }),
+    [_, _, _],
   );
-})({});
-function _(_) {
-  return (
-    _ == _.EBrowserType_OpenVROverlay ||
-    _ == _.EBrowserType_OpenVROverlay_Dashboard ||
-    _ == _.EBrowserType_OpenVROverlay_Subview
+  return _.createElement(
+    _,
+    {
+      value: _,
+    },
+    _,
   );
 }
-var _ = class _ extends _.Message {
+var _ = () => _().useActiveSteamInterface()?.GetServiceTransport(),
+  _ = () => _().useActiveSteamInterface().GetAnonymousServiceTransport(),
+  _ = () => _().useStorage(),
+  _ = () => _().useActiveSteamInterface(),
+  _ = class {
+    async GetObject(_, _) {
+      try {
+        let _ = await this.GetString(_);
+        return _ ? JSON.parse(_, _) : null;
+      } catch {
+        return null;
+      }
+    }
+    async StoreObject(_, _) {
+      return this.StoreString(_, JSON.stringify(_));
+    }
+  },
+  _ = class extends _ {
+    GetString(_) {
+      return Promise.resolve(localStorage.getItem(_));
+    }
+    StoreString(_, _) {
+      return (localStorage.setItem(_, _), Promise.resolve());
+    }
+    RemoveObject(_) {
+      return (localStorage.removeItem(_), Promise.resolve());
+    }
+  },
+  _ = class _ extends _.Message {
     static ImplementsStaticInterface() {}
     constructor(_ = null) {
       (super(),
@@ -14176,1283 +13843,7 @@ var _ = class _ extends _.Message {
   }
   _.GetHardwareItems = _;
 })((_ ||= {}));
-var _ = (function (_) {
-    return (
-      (_[(_.None = 0)] = `None`),
-      (_[(_.ButtonEnter = 1)] = `ButtonEnter`),
-      (_[(_.ButtonLeave = 2)] = `ButtonLeave`),
-      (_[(_.Snap = 3)] = `Snap`),
-      (_[(_.Sliding = 4)] = `Sliding`),
-      (_[(_.SlidingEdge = 5)] = `SlidingEdge`),
-      _
-    );
-  })({}),
-  _ = class _ {
-    m_ulSteamID = _.UZERO;
-    constructor(_ = 0, _, _, _) {
-      _ instanceof _
-        ? (this.m_ulSteamID = _.m_ulSteamID)
-        : typeof _ == `string`
-          ? (this.m_ulSteamID = _.fromString(_, !0))
-          : _ && _ && _ !== void 0
-            ? this.SetFromComponents(_ ?? 0, _, _, _)
-            : (this.m_ulSteamID = _ ? _.fromNumber(_, !0) : _.UZERO);
-    }
-    static InitFromAccountID(_, _) {
-      return _ ? new _(Number(_), _, 1, 1) : new _();
-    }
-    static InitFromClanID(_, _) {
-      return new _(Number(_), _, 7, 0);
-    }
-    static ToAccountID(_) {
-      return _.ExtractAccountID(_.fromString(_, !0));
-    }
-    static ExtractAccountID(_) {
-      return _.getLowBitsUnsigned();
-    }
-    GetAccountID() {
-      return _.ExtractAccountID(this.m_ulSteamID);
-    }
-    GetInstance() {
-      return this.m_ulSteamID.getHighBitsUnsigned() & 1048575;
-    }
-    GetAccountType() {
-      return (this.m_ulSteamID.getHighBitsUnsigned() >> 20) & 15;
-    }
-    GetUniverse() {
-      return (this.m_ulSteamID.getHighBitsUnsigned() >> 24) & 255;
-    }
-    ConvertTo64BitString() {
-      return this.m_ulSteamID.toString();
-    }
-    Render() {
-      switch (this.GetAccountType()) {
-        case 0:
-          return `[I:` + this.GetUniverse() + `:` + this.GetAccountID() + `]`;
-        case 7:
-          return `[g:` + this.GetUniverse() + `:` + this.GetAccountID() + `]`;
-        case 4:
-          return (
-            `[A:` +
-            this.GetUniverse() +
-            `:` +
-            this.GetAccountID() +
-            `:` +
-            this.GetInstance() +
-            `]`
-          );
-        case 3:
-          return `[G:` + this.GetUniverse() + `:` + this.GetAccountID() + `]`;
-        case 2:
-          return (
-            `[M:` +
-            this.GetUniverse() +
-            `:` +
-            this.GetAccountID() +
-            `:` +
-            this.GetInstance() +
-            `]`
-          );
-        case 5:
-          return `[P:` + this.GetUniverse() + `:` + this.GetAccountID() + `]`;
-        case 6:
-          return `[C:` + this.GetUniverse() + `:` + this.GetAccountID() + `]`;
-        default:
-          return `[U:` + this.GetUniverse() + `:` + this.GetAccountID() + `]`;
-      }
-    }
-    static InitFromString(_) {
-      let _ = new _();
-      try {
-        let [_, _, _, _, _] =
-            _.match(/\[([I|g|A|G|M|P|C|U]):(\d+):(\d+):?(\d+)?\]/) || [],
-          _ = Number(_),
-          _ = Number(_),
-          _ = _ ? Number(_) : 1;
-        switch (_) {
-          case `I`:
-            _.SetFromComponents(_, _, 0, _);
-            break;
-          case `g`:
-            _.SetFromComponents(_, 0, 7, _);
-            break;
-          case `A`:
-            _.SetFromComponents(_, _, 4, _);
-            break;
-          case `G`:
-            _.SetFromComponents(_, _, 3, _);
-            break;
-          case `M`:
-            _.SetFromComponents(_, _, 2, _);
-            break;
-          case `P`:
-            _.SetFromComponents(_, _, 5, _);
-            break;
-          case `C`:
-            _.SetFromComponents(_, _, 6, _);
-            break;
-          case `U`:
-            _.SetFromComponents(_, _, 1, _);
-        }
-      } catch {}
-      return _;
-    }
-    BIsValid() {
-      let _ = this.GetAccountType();
-      if (_ <= 0 || _ >= 11) return !1;
-      let _ = this.GetUniverse();
-      if (_ <= 0 || _ >= 5) return !1;
-      if (_ == 1) {
-        if (this.GetAccountID() == 0 || this.GetInstance() > 4) return !1;
-      } else if (_ == 7) {
-        if (this.GetAccountID() == 0 || this.GetInstance() != 0) return !1;
-      } else if (_ == 3 && this.GetAccountID() == 0) return !1;
-      return !0;
-    }
-    BIsIndividualAccount() {
-      return this.GetAccountType() == 1;
-    }
-    BIsClanAccount() {
-      return this.GetAccountType() == 7;
-    }
-    SetAccountID(_) {
-      this.m_ulSteamID = new _(_, this.m_ulSteamID.getHighBitsUnsigned(), !0);
-    }
-    SetInstance(_) {
-      this.SetFromComponents(
-        this.GetAccountID(),
-        _,
-        this.GetAccountType(),
-        this.GetUniverse(),
-      );
-    }
-    SetAccountType(_) {
-      this.SetFromComponents(
-        this.GetAccountID(),
-        this.GetInstance(),
-        _,
-        this.GetUniverse(),
-      );
-    }
-    SetUniverse(_) {
-      this.SetFromComponents(
-        this.GetAccountID(),
-        this.GetInstance(),
-        this.GetAccountType(),
-        _,
-      );
-    }
-    SetFromComponents(_, _, _, _) {
-      let _ = ((_ & 255) << 24) + ((_ & 15) << 20) + (_ & 1048575),
-        _ = _ | 0;
-      this.m_ulSteamID = new _(_, _, !0);
-    }
-  };
-function _(_) {
-  try {
-    if (!_ || typeof _ != `string`) return null;
-    let _ = _.split(`.`);
-    if (_.length !== 3) return null;
-    let [_, _] = _,
-      _ = _(_),
-      _ = _(_);
-    return !_ || !_
-      ? null
-      : {
-          header: JSON.parse(_),
-          body: JSON.parse(_),
-        };
-  } catch (_) {
-    return (
-      console.error(`Exception while attempting to decode token: "${_}"`), null
-    );
-  }
-}
-function _(_) {
-  return _ ? _.body.exp : 0;
-}
-function _(_) {
-  return _ ? _.body.nbf || _.body.iat : 0;
-}
-function _(_) {
-  let _ = _(_),
-    _ = _(_),
-    _ = 900,
-    _ = _ - _;
-  return (_ < 1350 && (_ = _ <= 60 ? 0 : 60), _(_) - _ < Date.now() / 1e3);
-}
-function _(_) {
-  return atob(_.replace(/-/g, `+`).replace(/_/g, `/`));
-}
 var _ = class _ extends _.Message {
-    static ImplementsStaticInterface() {}
-    constructor(_ = null) {
-      (super(),
-        _.prototype.version || _(_._()),
-        _.Message.initialize(this, _, 0, -1, void 0, null));
-    }
-    static sm_m;
-    static sm_mbf;
-    static M() {
-      return (
-        (_.sm_m ||= {
-          proto: _,
-          fields: {
-            version: {
-              _: 1,
-              _: _.readEnum,
-              _: _.writeEnum,
-            },
-            preference_state: {
-              _: 2,
-              _: _.readEnum,
-              _: _.writeEnum,
-            },
-            content_customization: {
-              _: 3,
-              _: _,
-            },
-            valve_analytics: {
-              _: 4,
-              _: _,
-            },
-            third_party_analytics: {
-              _: 5,
-              _: _,
-            },
-            third_party_content: {
-              _: 6,
-              _: _,
-            },
-            utm_enabled: {
-              _: 7,
-              _: !0,
-              _: _.readBool,
-              _: _.writeBool,
-            },
-          },
-        }),
-        _.sm_m
-      );
-    }
-    static MBF() {
-      return ((_.sm_mbf ||= _(_._())), _.sm_mbf);
-    }
-    toObject(_ = !1) {
-      return _.toObject(_, this);
-    }
-    static toObject(_, _) {
-      return _(_._(), _, _);
-    }
-    static fromObject(_) {
-      return _(_._(), _);
-    }
-    static deserializeBinary(_) {
-      let _ = new _.BinaryReader(_),
-        _ = new _();
-      return _.deserializeBinaryFromReader(_, _);
-    }
-    static deserializeBinaryFromReader(_, _) {
-      return _(_.MBF(), _, _);
-    }
-    serializeBinary() {
-      var _ = new _.BinaryWriter();
-      return (_.serializeBinaryToWriter(this, _), _.getResultBuffer());
-    }
-    static serializeBinaryToWriter(_, _) {
-      _(_._(), _, _);
-    }
-    serializeBase64String() {
-      var _ = new _.BinaryWriter();
-      return (_.serializeBinaryToWriter(this, _), _.getResultBase64String());
-    }
-    getClassName() {
-      return `CAccountPrivacyCookiePreferences`;
-    }
-  },
-  _ = class _ extends _.Message {
-    static ImplementsStaticInterface() {}
-    constructor(_ = null) {
-      (super(),
-        _.prototype.recentapps || _(_._()),
-        _.Message.initialize(this, _, 0, -1, void 0, null));
-    }
-    static sm_m;
-    static sm_mbf;
-    static M() {
-      return (
-        (_.sm_m ||= {
-          proto: _,
-          fields: {
-            recentapps: {
-              _: 1,
-              _: _.readBool,
-              _: _.writeBool,
-            },
-          },
-        }),
-        _.sm_m
-      );
-    }
-    static MBF() {
-      return ((_.sm_mbf ||= _(_._())), _.sm_mbf);
-    }
-    toObject(_ = !1) {
-      return _.toObject(_, this);
-    }
-    static toObject(_, _) {
-      return _(_._(), _, _);
-    }
-    static fromObject(_) {
-      return _(_._(), _);
-    }
-    static deserializeBinary(_) {
-      let _ = new _.BinaryReader(_),
-        _ = new _();
-      return _.deserializeBinaryFromReader(_, _);
-    }
-    static deserializeBinaryFromReader(_, _) {
-      return _(_.MBF(), _, _);
-    }
-    serializeBinary() {
-      var _ = new _.BinaryWriter();
-      return (_.serializeBinaryToWriter(this, _), _.getResultBuffer());
-    }
-    static serializeBinaryToWriter(_, _) {
-      _(_._(), _, _);
-    }
-    serializeBase64String() {
-      var _ = new _.BinaryWriter();
-      return (_.serializeBinaryToWriter(this, _), _.getResultBase64String());
-    }
-    getClassName() {
-      return `CAccountPrivacyCookiePreferences_ContentCustomization`;
-    }
-  },
-  _ = class _ extends _.Message {
-    static ImplementsStaticInterface() {}
-    constructor(_ = null) {
-      (super(),
-        _.prototype.product_impressions_tracking || _(_._()),
-        _.Message.initialize(this, _, 0, -1, void 0, null));
-    }
-    static sm_m;
-    static sm_mbf;
-    static M() {
-      return (
-        (_.sm_m ||= {
-          proto: _,
-          fields: {
-            product_impressions_tracking: {
-              _: 1,
-              _: _.readBool,
-              _: _.writeBool,
-            },
-          },
-        }),
-        _.sm_m
-      );
-    }
-    static MBF() {
-      return ((_.sm_mbf ||= _(_._())), _.sm_mbf);
-    }
-    toObject(_ = !1) {
-      return _.toObject(_, this);
-    }
-    static toObject(_, _) {
-      return _(_._(), _, _);
-    }
-    static fromObject(_) {
-      return _(_._(), _);
-    }
-    static deserializeBinary(_) {
-      let _ = new _.BinaryReader(_),
-        _ = new _();
-      return _.deserializeBinaryFromReader(_, _);
-    }
-    static deserializeBinaryFromReader(_, _) {
-      return _(_.MBF(), _, _);
-    }
-    serializeBinary() {
-      var _ = new _.BinaryWriter();
-      return (_.serializeBinaryToWriter(this, _), _.getResultBuffer());
-    }
-    static serializeBinaryToWriter(_, _) {
-      _(_._(), _, _);
-    }
-    serializeBase64String() {
-      var _ = new _.BinaryWriter();
-      return (_.serializeBinaryToWriter(this, _), _.getResultBase64String());
-    }
-    getClassName() {
-      return `CAccountPrivacyCookiePreferences_ValveAnalytics`;
-    }
-  },
-  _ = class _ extends _.Message {
-    static ImplementsStaticInterface() {}
-    constructor(_ = null) {
-      (super(),
-        _.prototype.google_analytics || _(_._()),
-        _.Message.initialize(this, _, 0, -1, void 0, null));
-    }
-    static sm_m;
-    static sm_mbf;
-    static M() {
-      return (
-        (_.sm_m ||= {
-          proto: _,
-          fields: {
-            google_analytics: {
-              _: 1,
-              _: _.readBool,
-              _: _.writeBool,
-            },
-          },
-        }),
-        _.sm_m
-      );
-    }
-    static MBF() {
-      return ((_.sm_mbf ||= _(_._())), _.sm_mbf);
-    }
-    toObject(_ = !1) {
-      return _.toObject(_, this);
-    }
-    static toObject(_, _) {
-      return _(_._(), _, _);
-    }
-    static fromObject(_) {
-      return _(_._(), _);
-    }
-    static deserializeBinary(_) {
-      let _ = new _.BinaryReader(_),
-        _ = new _();
-      return _.deserializeBinaryFromReader(_, _);
-    }
-    static deserializeBinaryFromReader(_, _) {
-      return _(_.MBF(), _, _);
-    }
-    serializeBinary() {
-      var _ = new _.BinaryWriter();
-      return (_.serializeBinaryToWriter(this, _), _.getResultBuffer());
-    }
-    static serializeBinaryToWriter(_, _) {
-      _(_._(), _, _);
-    }
-    serializeBase64String() {
-      var _ = new _.BinaryWriter();
-      return (_.serializeBinaryToWriter(this, _), _.getResultBase64String());
-    }
-    getClassName() {
-      return `CAccountPrivacyCookiePreferences_ThirdPartyAnalytics`;
-    }
-  },
-  _ = class _ extends _.Message {
-    static ImplementsStaticInterface() {}
-    constructor(_ = null) {
-      (super(),
-        _.prototype.youtube || _(_._()),
-        _.Message.initialize(this, _, 0, -1, void 0, null));
-    }
-    static sm_m;
-    static sm_mbf;
-    static M() {
-      return (
-        (_.sm_m ||= {
-          proto: _,
-          fields: {
-            youtube: {
-              _: 1,
-              _: _.readBool,
-              _: _.writeBool,
-            },
-            vimeo: {
-              _: 2,
-              _: _.readBool,
-              _: _.writeBool,
-            },
-            sketchfab: {
-              _: 3,
-              _: _.readBool,
-              _: _.writeBool,
-            },
-            twitter: {
-              _: 4,
-              _: _.readBool,
-              _: _.writeBool,
-            },
-          },
-        }),
-        _.sm_m
-      );
-    }
-    static MBF() {
-      return ((_.sm_mbf ||= _(_._())), _.sm_mbf);
-    }
-    toObject(_ = !1) {
-      return _.toObject(_, this);
-    }
-    static toObject(_, _) {
-      return _(_._(), _, _);
-    }
-    static fromObject(_) {
-      return _(_._(), _);
-    }
-    static deserializeBinary(_) {
-      let _ = new _.BinaryReader(_),
-        _ = new _();
-      return _.deserializeBinaryFromReader(_, _);
-    }
-    static deserializeBinaryFromReader(_, _) {
-      return _(_.MBF(), _, _);
-    }
-    serializeBinary() {
-      var _ = new _.BinaryWriter();
-      return (_.serializeBinaryToWriter(this, _), _.getResultBuffer());
-    }
-    static serializeBinaryToWriter(_, _) {
-      _(_._(), _, _);
-    }
-    serializeBase64String() {
-      var _ = new _.BinaryWriter();
-      return (_.serializeBinaryToWriter(this, _), _.getResultBase64String());
-    }
-    getClassName() {
-      return `CAccountPrivacyCookiePreferences_ThirdPartyContent`;
-    }
-  },
-  _ = class _ extends _.Message {
-    static ImplementsStaticInterface() {}
-    constructor(_ = null) {
-      (super(), _.Message.initialize(this, _, 0, -1, void 0, null));
-    }
-    toObject(_ = !1) {
-      return _.toObject(_, this);
-    }
-    static toObject(_, _) {
-      return _
-        ? {
-            $jspbMessageInstance: _,
-          }
-        : {};
-    }
-    static fromObject(_) {
-      return new _();
-    }
-    static deserializeBinary(_) {
-      let _ = new _.BinaryReader(_),
-        _ = new _();
-      return _.deserializeBinaryFromReader(_, _);
-    }
-    static deserializeBinaryFromReader(_, _) {
-      return _;
-    }
-    serializeBinary() {
-      var _ = new _.BinaryWriter();
-      return (_.serializeBinaryToWriter(this, _), _.getResultBuffer());
-    }
-    static serializeBinaryToWriter(_, _) {}
-    serializeBase64String() {
-      var _ = new _.BinaryWriter();
-      return (_.serializeBinaryToWriter(this, _), _.getResultBase64String());
-    }
-    getClassName() {
-      return `CAccountPrivacy_GetCookiePreferences_Request`;
-    }
-  },
-  _ = class _ extends _.Message {
-    static ImplementsStaticInterface() {}
-    constructor(_ = null) {
-      (super(),
-        _.prototype.preferences || _(_._()),
-        _.Message.initialize(this, _, 0, -1, void 0, null));
-    }
-    static sm_m;
-    static sm_mbf;
-    static M() {
-      return (
-        (_.sm_m ||= {
-          proto: _,
-          fields: {
-            preferences: {
-              _: 1,
-              _: _,
-            },
-          },
-        }),
-        _.sm_m
-      );
-    }
-    static MBF() {
-      return ((_.sm_mbf ||= _(_._())), _.sm_mbf);
-    }
-    toObject(_ = !1) {
-      return _.toObject(_, this);
-    }
-    static toObject(_, _) {
-      return _(_._(), _, _);
-    }
-    static fromObject(_) {
-      return _(_._(), _);
-    }
-    static deserializeBinary(_) {
-      let _ = new _.BinaryReader(_),
-        _ = new _();
-      return _.deserializeBinaryFromReader(_, _);
-    }
-    static deserializeBinaryFromReader(_, _) {
-      return _(_.MBF(), _, _);
-    }
-    serializeBinary() {
-      var _ = new _.BinaryWriter();
-      return (_.serializeBinaryToWriter(this, _), _.getResultBuffer());
-    }
-    static serializeBinaryToWriter(_, _) {
-      _(_._(), _, _);
-    }
-    serializeBase64String() {
-      var _ = new _.BinaryWriter();
-      return (_.serializeBinaryToWriter(this, _), _.getResultBase64String());
-    }
-    getClassName() {
-      return `CAccountPrivacy_GetCookiePreferences_Response`;
-    }
-  },
-  _;
-(function (_) {
-  function _(_, _, _) {
-    return _.SendMsg(`AccountPrivacy.GetCookiePreferences#1`, _(_, _, _), _, {
-      bConstMethod: !0,
-      ePrivilege: 1,
-      rgBrowserAPISites: [`all`],
-    });
-  }
-  _.GetCookiePreferences = _;
-})((_ ||= {}));
-function _(_) {
-  if (_.preferenceControls.isTechnicallyNecessary) return !0;
-  let _ = _();
-  if (!_) return !1;
-  switch (_.preference_state) {
-    case 1:
-    case 0:
-      return !0;
-    case 2:
-    case 4:
-      return !1;
-  }
-  return (
-    `IsAllowed` in _.preferenceControls && _.preferenceControls.IsAllowed(_)
-  );
-}
-var _ = {
-    name: `cookieSettings`,
-    options: {
-      secure: !0,
-      httpOnly: !1,
-      path: `/`,
-      sameSite: `none`,
-      maxAge: 31536e6,
-    },
-    preferenceControls: {
-      isTechnicallyNecessary: !0,
-    },
-  },
-  _ = {
-    name: `sessionid`,
-    options: {
-      secure: !0,
-      path: `/`,
-      sameSite: `none`,
-    },
-    preferenceControls: {
-      isTechnicallyNecessary: !0,
-    },
-  },
-  _ = {
-    name: `strResponsiveViewPrefs`,
-    options: {
-      maxAge: 31536e6,
-    },
-    preferenceControls: {
-      isTechnicallyNecessary: !0,
-    },
-  },
-  _ = {
-    name: `shoppingCartGID`,
-    options: {
-      path: `/`,
-      secure: !0,
-      maxAge: 6048e5,
-    },
-    preferenceControls: {
-      isTechnicallyNecessary: !0,
-    },
-  },
-  _ = {
-    name: `steamLoginSpoofSteamID`,
-    options: {
-      path: `/`,
-      secure: !0,
-    },
-    preferenceControls: {
-      isTechnicallyNecessary: !0,
-    },
-  };
-function _(_) {
-  if (!(`document` in globalThis) || !document.cookie) return;
-  let _ = document.cookie.match(`(^|; )` + _.name + `=([^;]*)`);
-  if (_ && _[2]) return decodeURIComponent(_[2]);
-}
-function _(_, _) {
-  if (!(`document` in globalThis) || !_(_)) return;
-  let _ = _.options?.path ?? `/`,
-    _ = ``;
-  (_.options?.expires
-    ? (_ += `;expires=` + _.options.expires.toUTCString())
-    : _.options?.maxAge &&
-      (_ += `;max-age=` + Math.floor(_.options.maxAge / 1e3)),
-    _.options?.secure && (_ += `;secure`),
-    (document.cookie =
-      encodeURIComponent(_.name) +
-      `=` +
-      encodeURIComponent(_) +
-      _ +
-      `;path=` +
-      _));
-}
-function _(_) {
-  return _(
-    {
-      ..._,
-      options: {
-        ..._.options,
-        expires: new Date(0),
-      },
-    },
-    ``,
-  );
-}
-function _() {
-  return window.SSR?.renderContext?.cookiePrefs;
-}
-var _ = class {
-    m_ServiceTransport;
-    m_AnonymousServiceTransport;
-    m_strWebAPIBaseURL;
-    m_webApiAccessToken = ``;
-    m_bJsonMode = !1;
-    m_bJWTToken = !1;
-    m_fnRequestNewAccessToken;
-    m_refreshAccessTokenPromise;
-    m_dtLastExpireCheck = 0;
-    m_strSpoofedSteamID = ``;
-    constructor(_, _ = ``, _ = !1, _) {
-      ((this.m_strWebAPIBaseURL = _),
-        (this.m_webApiAccessToken = _),
-        (this.m_bJsonMode = _),
-        (this.m_fnRequestNewAccessToken = _),
-        (this.m_bJWTToken = _(_) != null),
-        (this.m_ServiceTransport = {
-          SendMsg: this.SendMsgAndAwaitResponse.bind(this, {
-            bSendAuth: !0,
-          }),
-          SendNotification: this.SendNotification.bind(this, {
-            bSendAuth: !0,
-          }),
-          MakeReady: this.MakeReady.bind(this),
-        }),
-        (this.m_AnonymousServiceTransport = {
-          SendMsg: this.SendMsgAndAwaitResponse.bind(this, {
-            bSendAuth: !1,
-          }),
-          SendNotification: this.SendNotification.bind(this, {
-            bSendAuth: !1,
-          }),
-          MakeReady: this.MakeReady.bind(this),
-        }));
-      let _ = _(_);
-      _ && /[0-9]+/g.test(_) && (this.m_strSpoofedSteamID = _);
-    }
-    WaitUntilLoggedOn() {
-      return Promise.resolve();
-    }
-    GetServerRTime32() {
-      return Number(new Date());
-    }
-    get steamid() {
-      return new _();
-    }
-    RTime32ToDate(_) {
-      return new Date(_ * 1e3);
-    }
-    MakeReady() {
-      return Promise.resolve({
-        result: 1,
-        message: `ready`,
-      });
-    }
-    GetServiceTransport() {
-      return this.m_ServiceTransport;
-    }
-    GetWebAPIAccessToken() {
-      return this.m_webApiAccessToken;
-    }
-    GetAnonymousServiceTransport() {
-      return this.m_AnonymousServiceTransport;
-    }
-    async SendMsgAndAwaitResponse(_, _, _, _, _) {
-      let _,
-        _ = 0;
-      try {
-        if (this.m_bJWTToken && _.bSendAuth && this.m_webApiAccessToken) {
-          let _ = Date.now() / 1e3;
-          this.m_refreshAccessTokenPromise
-            ? await this.m_refreshAccessTokenPromise
-            : (window.bForceTokenRefresh ||
-                (this.m_fnRequestNewAccessToken &&
-                  _ - this.m_dtLastExpireCheck > 60)) &&
-              ((this.m_dtLastExpireCheck = _),
-              _(_(this.m_webApiAccessToken)) &&
-                (await this.AttemptTokenRefresh()));
-        }
-        let _ = await this.Send(_, _, _, _);
-        if (((_ = _.status), _ == 200)) {
-          if (
-            ((_ = _.Init(_, 147)),
-            _.headers &&
-              (_.headers.get(`x-eresult`) &&
-                _.Hdr().set_eresult(parseInt(_.headers.get(`x-eresult`))),
-              _.headers.get(`x-error_message`) &&
-                _.Hdr().set_error_message(_.headers.get(`x-error_message`))),
-            this.m_bJsonMode)
-          )
-            _.SetBodyJSON(await _.json());
-          else {
-            let _ = new _(await _.arrayBuffer());
-            _.ReadBodyFromBuffer(_, _);
-          }
-        }
-      } catch {}
-      let _ = _ === 401;
-      if (!_) {
-        let _ = _ ? `Unauthorized` : void 0,
-          _ = _ === 429 ? 84 : 2;
-        _ = this.CreateFailedMsgProtobuf(_, 3, _, _);
-      }
-      return (
-        _ &&
-          !this.m_refreshAccessTokenPromise &&
-          this.m_bJWTToken &&
-          _.bSendAuth &&
-          this.m_fnRequestNewAccessToken &&
-          this.m_webApiAccessToken &&
-          (await this.AttemptTokenRefresh()),
-        _
-      );
-    }
-    SendNotification(_, _, _, _) {
-      return (this.Send(_, _, _, _), !0);
-    }
-    Send(_, _, _, _) {
-      let _ = this.CreateWebAPIURL(_),
-        _ = _.SerializeBody(),
-        _ = _.fromByteArray(_),
-        _ = _.eWebAPIKeyRequirement,
-        _ = _.ePrivilege == 0 && _ == 1,
-        _ = {},
-        _ = new URLSearchParams();
-      if (
-        (!_.bSendAuth &&
-          _ != 1 &&
-          console.error(
-            `Attempting to invoke service ${_} without auth, but auth is required.`,
-          ),
-        _.bSendAuth,
-        this.m_webApiAccessToken &&
-          _.bSendAuth &&
-          !_ &&
-          (_.append(`access_token`, this.m_webApiAccessToken),
-          this.m_strSpoofedSteamID &&
-            _.append(`spoof_steamid`, this.m_strSpoofedSteamID)),
-        _.bConstMethod)
-      )
-        return (
-          typeof self < `u` && self.origin && _.append(`origin`, self.origin),
-          this.m_bJsonMode
-            ? _.append(`input_json`, JSON.stringify(_.Body().toObject()))
-            : _.append(`input_protobuf_encoded`, _),
-          fetch(`${_}?${_.toString()}`, _)
-        );
-      {
-        let _ = new FormData();
-        return (
-          this.m_bJsonMode
-            ? _.append(`input_json`, JSON.stringify(_.Body().toObject()))
-            : _.append(`input_protobuf_encoded`, _),
-          fetch(`${_}?${_.toString()}`, {
-            ..._,
-            method: `POST`,
-            body: _,
-          })
-        );
-      }
-    }
-    CreateWebAPIURL(_) {
-      let _ = _.match(/([^.]+)\.(.+)#(\d+)/);
-      if (!_ || _.length != 4) throw `Invalid service name: ${_}`;
-      return `${this.m_strWebAPIBaseURL}I${_[1]}Service/${_[2]}/v${_[3]}`;
-    }
-    CreateFailedMsgProtobuf(_, _, _, _) {
-      let _ = _.Init(_);
-      return (
-        _.Hdr().set_eresult(_),
-        _.Hdr().set_transport_error(_),
-        _ && _.Hdr().set_error_message(_),
-        _
-      );
-    }
-    async AttemptTokenRefresh() {
-      if (this.m_fnRequestNewAccessToken)
-        try {
-          this.m_refreshAccessTokenPromise = this.m_fnRequestNewAccessToken(
-            this.m_webApiAccessToken,
-          ).catch(
-            (_) => (console.error(`Failed to refresh access token: ${_}`), ``),
-          );
-          let _ = await this.m_refreshAccessTokenPromise;
-          _ && (this.m_webApiAccessToken = _);
-        } catch (_) {
-          console.error(`Failed to refresh access token: ${_}`);
-        } finally {
-          this.m_refreshAccessTokenPromise = void 0;
-        }
-    }
-  },
-  _ = {
-    EUNIVERSE: 0,
-    LANGUAGE: `english`,
-    SUPPORTED_LANGUAGES: [],
-    COUNTRY: ``,
-    AVATAR_BASE_URL: ``,
-    MEDIA_CDN_COMMUNITY_URL: ``,
-    MEDIA_CDN_URL: ``,
-    CLAN_CDN_ASSET_URL: ``,
-    VIDEO_CDN_URL: ``,
-    COMMUNITY_CDN_URL: ``,
-    COMMUNITY_CDN_ASSET_URL: ``,
-    BASE_URL_SHARED_CDN: ``,
-    STORE_CDN_URL: ``,
-    PUBLIC_SHARED_URL: ``,
-    COMMUNITY_BASE_URL: ``,
-    CHAT_BASE_URL: ``,
-    STORE_BASE_URL: ``,
-    STORE_CHECKOUT_BASE_URL: ``,
-    LOGIN_BASE_URL: ``,
-    SUPPORT_BASE_URL: ``,
-    STORE_ITEM_BASE_URL: ``,
-    IMG_URL: ``,
-    STEAMTV_BASE_URL: ``,
-    HELP_BASE_URL: ``,
-    PARTNER_BASE_URL: ``,
-    STATS_BASE_URL: ``,
-    INTERNAL_STATS_BASE_URL: ``,
-    IN_CLIENT: !1,
-    IN_MOBILE: !1,
-    IN_MOBILE_WEBVIEW: !1,
-    PLATFORM: ``,
-    SNR: ``,
-    EREALM: 0,
-    WEBAPI_BASE_URL: ``,
-    TOKEN_URL: ``,
-    BUILD_TIMESTAMP: 0,
-    PAGE_TIMESTAMP: 0,
-    FROM_WEB: !1,
-    WEBSITE_ID: `Unknown`,
-    IN_STEAMUI: !1,
-    NOW: 0,
-  },
-  _ = {
-    logged_in: !1,
-    steamid: ``,
-    accountid: 0,
-    account_name: ``,
-    token: void 0,
-    token_use_id: void 0,
-    webapi_token: ``,
-    authwgtoken: ``,
-    is_support: !1,
-    is_limited: !1,
-    is_partner_member: !1,
-    is_valve_email: !1,
-    short_url: ``,
-    country_code: ``,
-    excluded_content_descriptors: [3, 4, 1],
-  },
-  _ = {
-    steamid: ``,
-    clanid: 0,
-    listid: 0,
-  },
-  _ = {
-    CLANSTEAMID: ``,
-    CLANACCOUNTID: 0,
-    APPID: 0,
-    VANITY_ID: ``,
-    IS_CREATOR_HOME: !1,
-    IS_CURATOR: !1,
-    IS_OGG: !1,
-    CAN_UPLOAD_IMAGES: !1,
-    IS_VALVE_GROUP: !1,
-    IS_ALLOWED_SC: !1,
-  },
-  _ = {
-    ANNOUNCEMENT_GID: ``,
-    TAKEOVER_ANNOUNCEMENT_GID: ``,
-  };
-function _(_) {
-  if (!_() || !window.document.cookie) return null;
-  let _ = document.cookie.match(`(^|; )` + _ + `=([^;]*)`);
-  return _ && _[2] ? decodeURIComponent(_[2]) : null;
-}
-function _(_, _, _, _) {
-  if (!_()) return;
-  _ ||= `/`;
-  let _ = ``;
-  if (_ !== void 0 && _) {
-    let _ = new Date();
-    (_.setTime(_.getTime() + 864e5 * _), (_ = `; expires=` + _.toUTCString()));
-  }
-  document.cookie =
-    encodeURIComponent(_) + `=` + encodeURIComponent(_) + _ + `;path=` + _;
-}
-function _() {
-  return !!window.document;
-}
-var _ = `webui_config`;
-function _(_, _ = _) {
-  return _(_, _, !0);
-}
-function _(_, _ = _) {
-  return _(_, _, !1);
-}
-function _(_, _ = _, _) {
-  let _;
-  if (((_ = typeof _ == `string` ? document.getElementById(_) : _), _))
-    try {
-      return _.hasAttribute(`data-` + _)
-        ? JSON.parse(_.getAttribute(`data-` + _))
-        : null;
-    } catch (_) {
-      console.error(
-        `Failed to parse config for ` +
-          _.steamid +
-          ` (` +
-          window.location.href +
-          `)`,
-        _,
-      );
-    }
-  else _ && console.error(`Missing config element #`, _);
-}
-var _;
-function _() {
-  if (!_()) return ((_ ||= _()), _);
-  let _ = _(`sessionid`);
-  return ((_ ||= _()), _);
-}
-function _() {
-  let _ = ``;
-  for (let _ = 0; _ < 24; _++) _ += _(0, 35).toString(36);
-  return _;
-}
-function _() {
-  let _ = _();
-  return (_(`sessionid`, _, 0), _);
-}
-function _(_ = _) {
-  let _ = {},
-    _ = _(`config`, _);
-  _ && (Object.assign(_, _), (_.config = !0));
-  let _ = _(`userinfo`, _);
-  _ &&
-    (Object.assign(_, _),
-    (_.userConfig = !0),
-    _.is_support && _() && (_.is_support = !1));
-  let _ = _(`broadcast`, _);
-  _ && (Object.assign(_, _), (_.broadcastConfig = !0));
-  let _ = _(`community`, _);
-  _ && (Object.assign(_, _), (_.communityConfig = !0));
-  let _ = _(`event`, _);
-  return (
-    _ && (Object.assign(_, _), (_.eventConfig = !0)),
-    (_ = !0),
-    _.forEach((_) => _()),
-    _
-  );
-}
-var _ = new Set(),
-  _ = !1;
-function _() {
-  return _
-    ? Promise.resolve()
-    : new Promise((_) => {
-        _.add(_);
-      });
-}
-var _ = `presentation_mode`;
-function _() {
-  let _ = null;
-  return (_() && (_ = _(_)), !!(_ && Number.parseInt(_) === 1));
-}
-function _(_) {
-  return _;
-}
-var _ = window.Config ?? _,
-  _ = window.UserConfig ?? _,
-  _ = window.Config ? () => Promise.resolve() : _;
-(window.Config && Object.assign(_, window.Config),
-  window.UserConfig && Object.assign(_, window.UserConfig),
-  window.WebConfig && Object.assign(_, window.WebConfig));
-var _ = {
-  LAUNCHER_TYPE: 0,
-  ON_FRAME: !1,
-  IS_STEAMOS: !1,
-  IN_GAMESCOPE: !1,
-  ON_STEAMOS_CLIENT_BRANCH: !1,
-  FORCED_DISPLAY_MODE: void 0,
-  ARCH: ``,
-  IN_CHROMEOS: !1,
-  USE_LONGEST_LOC_STRING: !1,
-  SILENT_STARTUP: !1,
-  DEV_MODE: !1,
-  LOCAL_HOSTNAME: ``,
-  PACKAGE_CL: ``,
-  CLIENT_SESSION: 0,
-};
-function _(_) {
-  return (
-    console.assert(
-      !_ || _.IN_STEAMUI,
-      `SteamUIConfig expected but does not exist in the current context!`,
-    ),
-    _.IN_STEAMUI ? _ : void 0
-  );
-}
-var _ = _();
-function _() {
-  return window.WebConfig
-    ? window.WebConfig
-    : {
-        get WEBSITE_ID() {
-          return _.WEBSITE_ID;
-        },
-      };
-}
-function _(_) {
-  return (
-    console.assert(
-      !_ || !_.IN_STEAMUI,
-      `WebConfig expected but does not exist in the current context!`,
-    ),
-    _.IN_STEAMUI ? void 0 : _
-  );
-}
-function _() {
-  let _ = window;
-  _.g_wapitRefreshEnabled = !1;
-  let _ = typeof _.g_wapitRefresh == `function`,
-    _;
-  return (
-    !_.IN_CLIENT &&
-      _ &&
-      (_ = () =>
-        new Promise((_, _) => {
-          (_.g_wapitRefresh((_) => {
-            _(_);
-          }),
-            window.setTimeout(() => _(`Refresh Timeout`), 1e4));
-        })),
-    new _(_.WEBAPI_BASE_URL, _.g_wapit, !1, _)
-  );
-}
-var _ = (0, _.createContext)(void 0),
-  _ = _.Provider;
-function _() {
-  let _ = (0, _.useContext)(_);
-  if (!_)
-    throw Error(`called useActiveAccount outside of ActiveAccountProvider`);
-  return _.useActiveAccount();
-}
-var _ = _.createContext(void 0),
-  _ = _.Provider,
-  _ = () => {
-    let _ = _.useContext(_);
-    if (!_)
-      throw Error(
-        `called useActiveServiceTransportContext outside of ServiceTransportProvider`,
-      );
-    return _;
-  };
-function _(_) {
-  let { useStorage: _, children: _ } = _,
-    _,
-    _;
-  if (`useActiveCMInterface` in _) _ = _ = _.useActiveCMInterface;
-  else if (`useActiveSteamInterface` in _) _ = _.useActiveSteamInterface;
-  else
-    return (
-      _(
-        _,
-        `neither useActiveCMInterface nor useActiveSteamInterface were provided`,
-      ),
-      _
-    );
-  let _ = _.useMemo(
-    () => ({
-      useActiveSteamInterface: _,
-      useActiveCMInterface: _,
-      useStorage: _,
-    }),
-    [_, _, _],
-  );
-  return _.createElement(
-    _,
-    {
-      value: _,
-    },
-    _,
-  );
-}
-var _ = () => _().useActiveSteamInterface()?.GetServiceTransport(),
-  _ = () => _().useActiveSteamInterface().GetAnonymousServiceTransport(),
-  _ = () => _().useStorage(),
-  _ = () => _().useActiveSteamInterface(),
-  _ = class {
-    async GetObject(_, _) {
-      try {
-        let _ = await this.GetString(_);
-        return _ ? JSON.parse(_, _) : null;
-      } catch {
-        return null;
-      }
-    }
-    async StoreObject(_, _) {
-      return this.StoreString(_, JSON.stringify(_));
-    }
-  },
-  _ = class extends _ {
-    GetString(_) {
-      return Promise.resolve(localStorage.getItem(_));
-    }
-    StoreString(_, _) {
-      return (localStorage.setItem(_, _), Promise.resolve());
-    }
-    RemoveObject(_) {
-      return (localStorage.removeItem(_), Promise.resolve());
-    }
-  },
-  _ = class _ extends _.Message {
     static ImplementsStaticInterface() {}
     constructor(_ = null) {
       (super(),
@@ -19010,6 +17401,1206 @@ function _(_) {
       }, _));
   };
 }
+var _ = (function (_) {
+  return (
+    (_[(_.k_ESteamRealmUnknown = 0)] = `k_ESteamRealmUnknown`),
+    (_[(_.k_ESteamRealmGlobal = 1)] = `k_ESteamRealmGlobal`),
+    (_[(_.k_ESteamRealmChina = 2)] = `k_ESteamRealmChina`),
+    _
+  );
+})({});
+function _(_) {
+  return _ === _.k_ESteamRealmChina;
+}
+function _(_) {
+  return _ == 3 || _ == 6;
+}
+function _(_) {
+  return _ == 5 || _ == 6;
+}
+var _ = 2371090,
+  _ = 268440,
+  _ = `18446744073709551615`;
+[
+  [`None`, `none`, -1],
+  [`Afrikaans`, `afrikaans`, 0],
+  [`Albanian`, `albanian`, 1],
+  [`Amharic`, `amharic`, 2],
+  [`Armenian`, `armenian`, 3],
+  [`Assamese`, `assamese`, 4],
+  [`Azerbaijani`, `azerbaijani`, 5],
+  [`Bangla`, `bangla`, 6],
+  [`Basque`, `basque`, 7],
+  [`Belarusian`, `belarusian`, 8],
+  [`Bosnian`, `bosnian`, 9],
+  [`Catalan`, `catalan`, 10],
+  [`Cherokee`, `cherokee`, 11],
+  [`Croatian`, `croatian`, 12],
+  [`Dari`, `dari`, 13],
+  [`Estonian`, `estonian`, 14],
+  [`Filipino`, `filipino`, 15],
+  [`Galician`, `galician`, 16],
+  [`Georgian`, `georgian`, 17],
+  [`Gujarati`, `gujarati`, 18],
+  [`Punjabi (Gurmukhi)`, `gurmukhi`, 19],
+  [`Hausa`, `hausa`, 20],
+  [`Hebrew`, `hebrew`, 21],
+  [`Hindi`, `hindi`, 22],
+  [`Icelandic`, `icelandic`, 23],
+  [`Igbo`, `igbo`, 24],
+  [`Indonesian`, `indonesian`, 25],
+  [`Irish`, `irish`, 26],
+  [`Kannada`, `kannada`, 27],
+  [`Kazakh`, `kazakh`, 28],
+  [`Khmer`, `khmer`, 29],
+  [`K'iche'`, `kiche`, 30],
+  [`Kinyarwanda`, `kinyarwanda`, 31],
+  [`Konkani`, `konkani`, 32],
+  [`Kyrgyz`, `kyrgyz`, 33],
+  [`Latvian`, `latvian`, 34],
+  [`Lithuanian`, `lithuanian`, 35],
+  [`Luxembourgish`, `luxembourgish`, 36],
+  [`Macedonian`, `macedonian`, 37],
+  [`Malay`, `malay`, 38],
+  [`Malayalam`, `malayalam`, 39],
+  [`Maltese`, `maltese`, 40],
+  [`Maori`, `maori`, 41],
+  [`Marathi`, `marathi`, 42],
+  [`Mongolian`, `mongolian`, 43],
+  [`Nepali`, `nepali`, 44],
+  [`Odia`, `odia`, 45],
+  [`Persian`, `persian`, 46],
+  [`Quechua`, `quechua`, 47],
+  [`Scots`, `scots`, 48],
+  [`Serbian`, `serbian`, 49],
+  [`Punjabi (Shahmukhi)`, `shahmukhi`, 50],
+  [`Sindhi`, `sindhi`, 51],
+  [`Sinhala`, `sinhala`, 52],
+  [`Slovak`, `slovak`, 53],
+  [`Slovenian`, `slovenian`, 54],
+  [`Sorani`, `sorani`, 55],
+  [`Sotho`, `sotho`, 56],
+  [`Swahili`, `swahili`, 57],
+  [`Tajik`, `tajik`, 58],
+  [`Tamil`, `tamil`, 59],
+  [`Tatar`, `tatar`, 60],
+  [`Telugu`, `telugu`, 61],
+  [`Tigrinya`, `tigrinya`, 62],
+  [`Tswana`, `tswana`, 63],
+  [`Turkmen`, `turkmen`, 64],
+  [`Urdu`, `urdu`, 65],
+  [`Uyghur`, `uyghur`, 66],
+  [`Uzbek`, `uzbek`, 67],
+  [`Valencian`, `valencian`, 68],
+  [`Welsh`, `welsh`, 69],
+  [`Wolof`, `wolof`, 70],
+  [`Xhosa`, `xhosa`, 71],
+  [`Yoruba`, `yoruba`, 72],
+  [`Zulu`, `zulu`, 73],
+].map((_) => ({
+  name: _[0],
+  shortName: _[1],
+  eAdditionalLanguage: _[2],
+}));
+function _(_, _ = `en`) {
+  switch (_) {
+    case 0:
+      return `en`;
+    case 1:
+      return `de`;
+    case 2:
+      return `fr`;
+    case 3:
+      return `it`;
+    case 4:
+      return `ko`;
+    case 5:
+      return `es`;
+    case 6:
+      return `zh-cn`;
+    case 7:
+      return `zh-tw`;
+    case 8:
+      return `ru`;
+    case 9:
+      return `th`;
+    case 10:
+      return `ja`;
+    case 11:
+      return `pt`;
+    case 12:
+      return `pl`;
+    case 13:
+      return `da`;
+    case 14:
+      return `nl`;
+    case 15:
+      return `fi`;
+    case 16:
+      return `no`;
+    case 17:
+      return `sv`;
+    case 18:
+      return `hu`;
+    case 19:
+      return `cs`;
+    case 20:
+      return `ro`;
+    case 21:
+      return `tr`;
+    case 25:
+      return `ar`;
+    case 22:
+      return `pt-br`;
+    case 23:
+      return `bg`;
+    case 24:
+      return `el`;
+    case 26:
+      return `uk`;
+    case 27:
+      return `es-419`;
+    case 28:
+      return `vi`;
+    case 29:
+      return `sc-sc`;
+    case 30:
+      return `id`;
+    case 31:
+      return `ms`;
+    default:
+      return _;
+  }
+}
+var _ = (_) => (_ === `koreana` ? `korean` : _);
+function _(_, _ = ``) {
+  switch (_) {
+    case 0:
+      return `english`;
+    case 1:
+      return `german`;
+    case 2:
+      return `french`;
+    case 3:
+      return `italian`;
+    case 4:
+      return `koreana`;
+    case 5:
+      return `spanish`;
+    case 6:
+      return `schinese`;
+    case 7:
+      return `tchinese`;
+    case 8:
+      return `russian`;
+    case 9:
+      return `thai`;
+    case 10:
+      return `japanese`;
+    case 11:
+      return `portuguese`;
+    case 12:
+      return `polish`;
+    case 13:
+      return `danish`;
+    case 14:
+      return `dutch`;
+    case 15:
+      return `finnish`;
+    case 16:
+      return `norwegian`;
+    case 17:
+      return `swedish`;
+    case 18:
+      return `hungarian`;
+    case 19:
+      return `czech`;
+    case 20:
+      return `romanian`;
+    case 21:
+      return `turkish`;
+    case 25:
+      return `arabic`;
+    case 22:
+      return `brazilian`;
+    case 23:
+      return `bulgarian`;
+    case 24:
+      return `greek`;
+    case 26:
+      return `ukrainian`;
+    case 27:
+      return `latam`;
+    case 28:
+      return `vietnamese`;
+    case 29:
+      return `sc_schinese`;
+    case 30:
+      return `indonesian`;
+    case 31:
+      return `malay`;
+    default:
+      return _;
+  }
+}
+function _(_, _ = 0) {
+  switch (_) {
+    case `english`:
+      return 0;
+    case `german`:
+      return 1;
+    case `french`:
+      return 2;
+    case `italian`:
+      return 3;
+    case `korean`:
+    case `koreana`:
+      return 4;
+    case `spanish`:
+      return 5;
+    case `schinese`:
+      return 6;
+    case `tchinese`:
+      return 7;
+    case `russian`:
+      return 8;
+    case `thai`:
+      return 9;
+    case `japanese`:
+      return 10;
+    case `portuguese`:
+      return 11;
+    case `polish`:
+      return 12;
+    case `danish`:
+      return 13;
+    case `dutch`:
+      return 14;
+    case `finnish`:
+      return 15;
+    case `norwegian`:
+      return 16;
+    case `swedish`:
+      return 17;
+    case `hungarian`:
+      return 18;
+    case `czech`:
+      return 19;
+    case `romanian`:
+      return 20;
+    case `turkish`:
+      return 21;
+    case `arabic`:
+      return 25;
+    case `brazilian`:
+      return 22;
+    case `bulgarian`:
+      return 23;
+    case `greek`:
+      return 24;
+    case `ukrainian`:
+      return 26;
+    case `latam`:
+      return 27;
+    case `vietnamese`:
+      return 28;
+    case `sc_schinese`:
+      return 29;
+    case `indonesian`:
+      return 30;
+    case `malay`:
+      return 31;
+    default:
+      return _;
+  }
+}
+function _(_) {
+  switch (_) {
+    default:
+      break;
+    case 4:
+    case 1:
+    case 8:
+      return !0;
+  }
+  return !1;
+}
+function _(_) {
+  switch (_) {
+    case 0:
+      return `invalid`;
+    case 1:
+      return `gamepad`;
+    case 2:
+      return `desktop`;
+    case 3:
+      return `tray`;
+    case 4:
+      return `all`;
+    case 5:
+      return `push`;
+  }
+}
+function _(_) {
+  switch (_) {
+    case 0:
+      return `vgui`;
+    case 1:
+      return `tenfoot`;
+    case 2:
+      return `mobile`;
+    case 3:
+      return `web`;
+    case 4:
+      return `gamepad`;
+    case 5:
+      return `mobilechat`;
+    case 6:
+      return `embedded`;
+    case 7:
+      return `desktop`;
+    default:
+      return `unknown`;
+  }
+}
+var _ = 5001,
+  _ = (function (_) {
+    return (
+      (_[(_.k_EGameIDTypeApp = 0)] = `k_EGameIDTypeApp`),
+      (_[(_.k_EGameIDTypeGameMod = 1)] = `k_EGameIDTypeGameMod`),
+      (_[(_.k_EGameIDTypeShortcut = 2)] = `k_EGameIDTypeShortcut`),
+      _
+    );
+  })({}),
+  _ = (function (_) {
+    return (
+      (_[(_.k_EWindowBringToFrontInvalid = 0)] =
+        `k_EWindowBringToFrontInvalid`),
+      (_[(_.k_EWindowBringToFrontAndForceOS = 1)] =
+        `k_EWindowBringToFrontAndForceOS`),
+      (_[(_.k_EWindowBringToFrontWithoutForcingOS = 2)] =
+        `k_EWindowBringToFrontWithoutForcingOS`),
+      (_[(_.k_EWindowBringToFrontUsingExistingOSState = 3)] =
+        `k_EWindowBringToFrontUsingExistingOSState`),
+      _
+    );
+  })({}),
+  _ = (function (_) {
+    return (
+      (_[(_.EBrowserType_OffScreen = 0)] = `EBrowserType_OffScreen`),
+      (_[(_.EBrowserType_OpenVROverlay = 1)] = `EBrowserType_OpenVROverlay`),
+      (_[(_.EBrowserType_OpenVROverlay_Dashboard = 2)] =
+        `EBrowserType_OpenVROverlay_Dashboard`),
+      (_[(_.EBrowserType_DirectHWND = 3)] = `EBrowserType_DirectHWND`),
+      (_[(_.EBrowserType_DirectHWND_Borderless = 4)] =
+        `EBrowserType_DirectHWND_Borderless`),
+      (_[(_.EBrowserType_ChildHWNDNative = 6)] =
+        `EBrowserType_ChildHWNDNative`),
+      (_[(_.EBrowserType_Offscreen_SteamUI = 12)] =
+        `EBrowserType_Offscreen_SteamUI`),
+      (_[(_.EBrowserType_OpenVROverlay_Subview = 13)] =
+        `EBrowserType_OpenVROverlay_Subview`),
+      _
+    );
+  })({});
+function _(_) {
+  return (
+    _ == _.EBrowserType_OpenVROverlay ||
+    _ == _.EBrowserType_OpenVROverlay_Dashboard ||
+    _ == _.EBrowserType_OpenVROverlay_Subview
+  );
+}
+var _ = (function (_) {
+    return (
+      (_[(_.None = 0)] = `None`),
+      (_[(_.ButtonEnter = 1)] = `ButtonEnter`),
+      (_[(_.ButtonLeave = 2)] = `ButtonLeave`),
+      (_[(_.Snap = 3)] = `Snap`),
+      (_[(_.Sliding = 4)] = `Sliding`),
+      (_[(_.SlidingEdge = 5)] = `SlidingEdge`),
+      _
+    );
+  })({}),
+  _ = {
+    EUNIVERSE: 0,
+    LANGUAGE: `english`,
+    SUPPORTED_LANGUAGES: [],
+    COUNTRY: ``,
+    AVATAR_BASE_URL: ``,
+    MEDIA_CDN_COMMUNITY_URL: ``,
+    MEDIA_CDN_URL: ``,
+    CLAN_CDN_ASSET_URL: ``,
+    VIDEO_CDN_URL: ``,
+    COMMUNITY_CDN_URL: ``,
+    COMMUNITY_CDN_ASSET_URL: ``,
+    BASE_URL_SHARED_CDN: ``,
+    STORE_CDN_URL: ``,
+    PUBLIC_SHARED_URL: ``,
+    COMMUNITY_BASE_URL: ``,
+    CHAT_BASE_URL: ``,
+    STORE_BASE_URL: ``,
+    STORE_CHECKOUT_BASE_URL: ``,
+    LOGIN_BASE_URL: ``,
+    SUPPORT_BASE_URL: ``,
+    STORE_ITEM_BASE_URL: ``,
+    IMG_URL: ``,
+    STEAMTV_BASE_URL: ``,
+    HELP_BASE_URL: ``,
+    PARTNER_BASE_URL: ``,
+    STATS_BASE_URL: ``,
+    INTERNAL_STATS_BASE_URL: ``,
+    IN_CLIENT: !1,
+    IN_MOBILE: !1,
+    IN_MOBILE_WEBVIEW: !1,
+    PLATFORM: ``,
+    SNR: ``,
+    EREALM: 0,
+    WEBAPI_BASE_URL: ``,
+    TOKEN_URL: ``,
+    BUILD_TIMESTAMP: 0,
+    PAGE_TIMESTAMP: 0,
+    FROM_WEB: !1,
+    WEBSITE_ID: `Unknown`,
+    IN_STEAMUI: !1,
+    NOW: 0,
+  },
+  _ = {
+    logged_in: !1,
+    steamid: ``,
+    accountid: 0,
+    account_name: ``,
+    token: void 0,
+    token_use_id: void 0,
+    authwgtoken: ``,
+    is_support: !1,
+    is_limited: !1,
+    is_partner_member: !1,
+    is_valve_email: !1,
+    short_url: ``,
+    country_code: ``,
+    excluded_content_descriptors: [3, 4, 1],
+  },
+  _ = {
+    steamid: ``,
+    clanid: 0,
+    listid: 0,
+  },
+  _ = {
+    CLANSTEAMID: ``,
+    CLANACCOUNTID: 0,
+    APPID: 0,
+    VANITY_ID: ``,
+    IS_CREATOR_HOME: !1,
+    IS_CURATOR: !1,
+    IS_OGG: !1,
+    CAN_UPLOAD_IMAGES: !1,
+    IS_VALVE_GROUP: !1,
+    IS_ALLOWED_SC: !1,
+  },
+  _ = {
+    ANNOUNCEMENT_GID: ``,
+    TAKEOVER_ANNOUNCEMENT_GID: ``,
+  };
+function _(_) {
+  if (!_() || !window.document.cookie) return null;
+  let _ = document.cookie.match(`(^|; )` + _ + `=([^;]*)`);
+  return _ && _[2] ? decodeURIComponent(_[2]) : null;
+}
+function _(_, _, _, _) {
+  if (!_()) return;
+  _ ||= `/`;
+  let _ = ``;
+  if (_ !== void 0 && _) {
+    let _ = new Date();
+    (_.setTime(_.getTime() + 864e5 * _), (_ = `; expires=` + _.toUTCString()));
+  }
+  document.cookie =
+    encodeURIComponent(_) + `=` + encodeURIComponent(_) + _ + `;path=` + _;
+}
+function _() {
+  return !!window.document;
+}
+var _ = `webui_config`;
+function _(_, _ = _) {
+  return _(_, _, !0);
+}
+function _(_, _ = _) {
+  return _(_, _, !1);
+}
+function _(_, _ = _, _) {
+  let _;
+  if (((_ = typeof _ == `string` ? document.getElementById(_) : _), _))
+    try {
+      return _.hasAttribute(`data-` + _)
+        ? JSON.parse(_.getAttribute(`data-` + _))
+        : null;
+    } catch (_) {
+      console.error(
+        `Failed to parse config for ` +
+          _.steamid +
+          ` (` +
+          window.location.href +
+          `)`,
+        _,
+      );
+    }
+  else _ && console.error(`Missing config element #`, _);
+}
+var _;
+function _() {
+  if (!_()) return ((_ ||= _()), _);
+  let _ = _(`sessionid`);
+  return ((_ ||= _()), _);
+}
+function _() {
+  let _ = ``;
+  for (let _ = 0; _ < 24; _++) _ += _(0, 35).toString(36);
+  return _;
+}
+function _() {
+  let _ = _();
+  return (_(`sessionid`, _, 0), _);
+}
+function _(_ = _) {
+  let _ = {},
+    _ = _(`config`, _);
+  _ && (Object.assign(_, _), (_.config = !0));
+  let _ = _(`userinfo`, _);
+  _ &&
+    (Object.assign(_, _),
+    (_.userConfig = !0),
+    _.is_support && _() && (_.is_support = !1));
+  let _ = _(`broadcast`, _);
+  _ && (Object.assign(_, _), (_.broadcastConfig = !0));
+  let _ = _(`community`, _);
+  _ && (Object.assign(_, _), (_.communityConfig = !0));
+  let _ = _(`event`, _);
+  return (
+    _ && (Object.assign(_, _), (_.eventConfig = !0)),
+    (_ = !0),
+    _.forEach((_) => _()),
+    _
+  );
+}
+var _ = new Set(),
+  _ = !1;
+function _() {
+  return _
+    ? Promise.resolve()
+    : new Promise((_) => {
+        _.add(_);
+      });
+}
+var _ = `presentation_mode`;
+function _() {
+  let _ = null;
+  return (_() && (_ = _(_)), !!(_ && Number.parseInt(_) === 1));
+}
+function _(_) {
+  return _;
+}
+var _ = window.Config ?? _,
+  _ = window.UserConfig ?? _,
+  _ = window.Config ? () => Promise.resolve() : _;
+(window.Config && Object.assign(_, window.Config),
+  window.UserConfig && Object.assign(_, window.UserConfig),
+  window.WebConfig && Object.assign(_, window.WebConfig));
+var _ = {
+  LAUNCHER_TYPE: 0,
+  ON_FRAME: !1,
+  IS_STEAMOS: !1,
+  IN_GAMESCOPE: !1,
+  ON_STEAMOS_CLIENT_BRANCH: !1,
+  FORCED_DISPLAY_MODE: void 0,
+  ARCH: ``,
+  IN_CHROMEOS: !1,
+  USE_LONGEST_LOC_STRING: !1,
+  SILENT_STARTUP: !1,
+  DEV_MODE: !1,
+  LOCAL_HOSTNAME: ``,
+  PACKAGE_CL: ``,
+  CLIENT_SESSION: 0,
+};
+function _(_) {
+  return (
+    console.assert(
+      !_ || _.IN_STEAMUI,
+      `SteamUIConfig expected but does not exist in the current context!`,
+    ),
+    _.IN_STEAMUI ? _ : void 0
+  );
+}
+var _ = _();
+function _() {
+  return window.WebConfig
+    ? window.WebConfig
+    : {
+        get WEBSITE_ID() {
+          return _.WEBSITE_ID;
+        },
+      };
+}
+function _(_) {
+  return (
+    console.assert(
+      !_ || !_.IN_STEAMUI,
+      `WebConfig expected but does not exist in the current context!`,
+    ),
+    _.IN_STEAMUI ? void 0 : _
+  );
+}
+var _ = class _ extends _.Message {
+    static ImplementsStaticInterface() {}
+    constructor(_ = null) {
+      (super(),
+        _.prototype.version || _(_._()),
+        _.Message.initialize(this, _, 0, -1, void 0, null));
+    }
+    static sm_m;
+    static sm_mbf;
+    static M() {
+      return (
+        (_.sm_m ||= {
+          proto: _,
+          fields: {
+            version: {
+              _: 1,
+              _: _.readEnum,
+              _: _.writeEnum,
+            },
+            preference_state: {
+              _: 2,
+              _: _.readEnum,
+              _: _.writeEnum,
+            },
+            content_customization: {
+              _: 3,
+              _: _,
+            },
+            valve_analytics: {
+              _: 4,
+              _: _,
+            },
+            third_party_analytics: {
+              _: 5,
+              _: _,
+            },
+            third_party_content: {
+              _: 6,
+              _: _,
+            },
+            utm_enabled: {
+              _: 7,
+              _: !0,
+              _: _.readBool,
+              _: _.writeBool,
+            },
+          },
+        }),
+        _.sm_m
+      );
+    }
+    static MBF() {
+      return ((_.sm_mbf ||= _(_._())), _.sm_mbf);
+    }
+    toObject(_ = !1) {
+      return _.toObject(_, this);
+    }
+    static toObject(_, _) {
+      return _(_._(), _, _);
+    }
+    static fromObject(_) {
+      return _(_._(), _);
+    }
+    static deserializeBinary(_) {
+      let _ = new _.BinaryReader(_),
+        _ = new _();
+      return _.deserializeBinaryFromReader(_, _);
+    }
+    static deserializeBinaryFromReader(_, _) {
+      return _(_.MBF(), _, _);
+    }
+    serializeBinary() {
+      var _ = new _.BinaryWriter();
+      return (_.serializeBinaryToWriter(this, _), _.getResultBuffer());
+    }
+    static serializeBinaryToWriter(_, _) {
+      _(_._(), _, _);
+    }
+    serializeBase64String() {
+      var _ = new _.BinaryWriter();
+      return (_.serializeBinaryToWriter(this, _), _.getResultBase64String());
+    }
+    getClassName() {
+      return `CAccountPrivacyCookiePreferences`;
+    }
+  },
+  _ = class _ extends _.Message {
+    static ImplementsStaticInterface() {}
+    constructor(_ = null) {
+      (super(),
+        _.prototype.recentapps || _(_._()),
+        _.Message.initialize(this, _, 0, -1, void 0, null));
+    }
+    static sm_m;
+    static sm_mbf;
+    static M() {
+      return (
+        (_.sm_m ||= {
+          proto: _,
+          fields: {
+            recentapps: {
+              _: 1,
+              _: _.readBool,
+              _: _.writeBool,
+            },
+          },
+        }),
+        _.sm_m
+      );
+    }
+    static MBF() {
+      return ((_.sm_mbf ||= _(_._())), _.sm_mbf);
+    }
+    toObject(_ = !1) {
+      return _.toObject(_, this);
+    }
+    static toObject(_, _) {
+      return _(_._(), _, _);
+    }
+    static fromObject(_) {
+      return _(_._(), _);
+    }
+    static deserializeBinary(_) {
+      let _ = new _.BinaryReader(_),
+        _ = new _();
+      return _.deserializeBinaryFromReader(_, _);
+    }
+    static deserializeBinaryFromReader(_, _) {
+      return _(_.MBF(), _, _);
+    }
+    serializeBinary() {
+      var _ = new _.BinaryWriter();
+      return (_.serializeBinaryToWriter(this, _), _.getResultBuffer());
+    }
+    static serializeBinaryToWriter(_, _) {
+      _(_._(), _, _);
+    }
+    serializeBase64String() {
+      var _ = new _.BinaryWriter();
+      return (_.serializeBinaryToWriter(this, _), _.getResultBase64String());
+    }
+    getClassName() {
+      return `CAccountPrivacyCookiePreferences_ContentCustomization`;
+    }
+  },
+  _ = class _ extends _.Message {
+    static ImplementsStaticInterface() {}
+    constructor(_ = null) {
+      (super(),
+        _.prototype.product_impressions_tracking || _(_._()),
+        _.Message.initialize(this, _, 0, -1, void 0, null));
+    }
+    static sm_m;
+    static sm_mbf;
+    static M() {
+      return (
+        (_.sm_m ||= {
+          proto: _,
+          fields: {
+            product_impressions_tracking: {
+              _: 1,
+              _: _.readBool,
+              _: _.writeBool,
+            },
+          },
+        }),
+        _.sm_m
+      );
+    }
+    static MBF() {
+      return ((_.sm_mbf ||= _(_._())), _.sm_mbf);
+    }
+    toObject(_ = !1) {
+      return _.toObject(_, this);
+    }
+    static toObject(_, _) {
+      return _(_._(), _, _);
+    }
+    static fromObject(_) {
+      return _(_._(), _);
+    }
+    static deserializeBinary(_) {
+      let _ = new _.BinaryReader(_),
+        _ = new _();
+      return _.deserializeBinaryFromReader(_, _);
+    }
+    static deserializeBinaryFromReader(_, _) {
+      return _(_.MBF(), _, _);
+    }
+    serializeBinary() {
+      var _ = new _.BinaryWriter();
+      return (_.serializeBinaryToWriter(this, _), _.getResultBuffer());
+    }
+    static serializeBinaryToWriter(_, _) {
+      _(_._(), _, _);
+    }
+    serializeBase64String() {
+      var _ = new _.BinaryWriter();
+      return (_.serializeBinaryToWriter(this, _), _.getResultBase64String());
+    }
+    getClassName() {
+      return `CAccountPrivacyCookiePreferences_ValveAnalytics`;
+    }
+  },
+  _ = class _ extends _.Message {
+    static ImplementsStaticInterface() {}
+    constructor(_ = null) {
+      (super(),
+        _.prototype.google_analytics || _(_._()),
+        _.Message.initialize(this, _, 0, -1, void 0, null));
+    }
+    static sm_m;
+    static sm_mbf;
+    static M() {
+      return (
+        (_.sm_m ||= {
+          proto: _,
+          fields: {
+            google_analytics: {
+              _: 1,
+              _: _.readBool,
+              _: _.writeBool,
+            },
+          },
+        }),
+        _.sm_m
+      );
+    }
+    static MBF() {
+      return ((_.sm_mbf ||= _(_._())), _.sm_mbf);
+    }
+    toObject(_ = !1) {
+      return _.toObject(_, this);
+    }
+    static toObject(_, _) {
+      return _(_._(), _, _);
+    }
+    static fromObject(_) {
+      return _(_._(), _);
+    }
+    static deserializeBinary(_) {
+      let _ = new _.BinaryReader(_),
+        _ = new _();
+      return _.deserializeBinaryFromReader(_, _);
+    }
+    static deserializeBinaryFromReader(_, _) {
+      return _(_.MBF(), _, _);
+    }
+    serializeBinary() {
+      var _ = new _.BinaryWriter();
+      return (_.serializeBinaryToWriter(this, _), _.getResultBuffer());
+    }
+    static serializeBinaryToWriter(_, _) {
+      _(_._(), _, _);
+    }
+    serializeBase64String() {
+      var _ = new _.BinaryWriter();
+      return (_.serializeBinaryToWriter(this, _), _.getResultBase64String());
+    }
+    getClassName() {
+      return `CAccountPrivacyCookiePreferences_ThirdPartyAnalytics`;
+    }
+  },
+  _ = class _ extends _.Message {
+    static ImplementsStaticInterface() {}
+    constructor(_ = null) {
+      (super(),
+        _.prototype.youtube || _(_._()),
+        _.Message.initialize(this, _, 0, -1, void 0, null));
+    }
+    static sm_m;
+    static sm_mbf;
+    static M() {
+      return (
+        (_.sm_m ||= {
+          proto: _,
+          fields: {
+            youtube: {
+              _: 1,
+              _: _.readBool,
+              _: _.writeBool,
+            },
+            vimeo: {
+              _: 2,
+              _: _.readBool,
+              _: _.writeBool,
+            },
+            sketchfab: {
+              _: 3,
+              _: _.readBool,
+              _: _.writeBool,
+            },
+            twitter: {
+              _: 4,
+              _: _.readBool,
+              _: _.writeBool,
+            },
+          },
+        }),
+        _.sm_m
+      );
+    }
+    static MBF() {
+      return ((_.sm_mbf ||= _(_._())), _.sm_mbf);
+    }
+    toObject(_ = !1) {
+      return _.toObject(_, this);
+    }
+    static toObject(_, _) {
+      return _(_._(), _, _);
+    }
+    static fromObject(_) {
+      return _(_._(), _);
+    }
+    static deserializeBinary(_) {
+      let _ = new _.BinaryReader(_),
+        _ = new _();
+      return _.deserializeBinaryFromReader(_, _);
+    }
+    static deserializeBinaryFromReader(_, _) {
+      return _(_.MBF(), _, _);
+    }
+    serializeBinary() {
+      var _ = new _.BinaryWriter();
+      return (_.serializeBinaryToWriter(this, _), _.getResultBuffer());
+    }
+    static serializeBinaryToWriter(_, _) {
+      _(_._(), _, _);
+    }
+    serializeBase64String() {
+      var _ = new _.BinaryWriter();
+      return (_.serializeBinaryToWriter(this, _), _.getResultBase64String());
+    }
+    getClassName() {
+      return `CAccountPrivacyCookiePreferences_ThirdPartyContent`;
+    }
+  },
+  _ = class _ extends _.Message {
+    static ImplementsStaticInterface() {}
+    constructor(_ = null) {
+      (super(), _.Message.initialize(this, _, 0, -1, void 0, null));
+    }
+    toObject(_ = !1) {
+      return _.toObject(_, this);
+    }
+    static toObject(_, _) {
+      return _
+        ? {
+            $jspbMessageInstance: _,
+          }
+        : {};
+    }
+    static fromObject(_) {
+      return new _();
+    }
+    static deserializeBinary(_) {
+      let _ = new _.BinaryReader(_),
+        _ = new _();
+      return _.deserializeBinaryFromReader(_, _);
+    }
+    static deserializeBinaryFromReader(_, _) {
+      return _;
+    }
+    serializeBinary() {
+      var _ = new _.BinaryWriter();
+      return (_.serializeBinaryToWriter(this, _), _.getResultBuffer());
+    }
+    static serializeBinaryToWriter(_, _) {}
+    serializeBase64String() {
+      var _ = new _.BinaryWriter();
+      return (_.serializeBinaryToWriter(this, _), _.getResultBase64String());
+    }
+    getClassName() {
+      return `CAccountPrivacy_GetCookiePreferences_Request`;
+    }
+  },
+  _ = class _ extends _.Message {
+    static ImplementsStaticInterface() {}
+    constructor(_ = null) {
+      (super(),
+        _.prototype.preferences || _(_._()),
+        _.Message.initialize(this, _, 0, -1, void 0, null));
+    }
+    static sm_m;
+    static sm_mbf;
+    static M() {
+      return (
+        (_.sm_m ||= {
+          proto: _,
+          fields: {
+            preferences: {
+              _: 1,
+              _: _,
+            },
+          },
+        }),
+        _.sm_m
+      );
+    }
+    static MBF() {
+      return ((_.sm_mbf ||= _(_._())), _.sm_mbf);
+    }
+    toObject(_ = !1) {
+      return _.toObject(_, this);
+    }
+    static toObject(_, _) {
+      return _(_._(), _, _);
+    }
+    static fromObject(_) {
+      return _(_._(), _);
+    }
+    static deserializeBinary(_) {
+      let _ = new _.BinaryReader(_),
+        _ = new _();
+      return _.deserializeBinaryFromReader(_, _);
+    }
+    static deserializeBinaryFromReader(_, _) {
+      return _(_.MBF(), _, _);
+    }
+    serializeBinary() {
+      var _ = new _.BinaryWriter();
+      return (_.serializeBinaryToWriter(this, _), _.getResultBuffer());
+    }
+    static serializeBinaryToWriter(_, _) {
+      _(_._(), _, _);
+    }
+    serializeBase64String() {
+      var _ = new _.BinaryWriter();
+      return (_.serializeBinaryToWriter(this, _), _.getResultBase64String());
+    }
+    getClassName() {
+      return `CAccountPrivacy_GetCookiePreferences_Response`;
+    }
+  },
+  _;
+(function (_) {
+  function _(_, _, _) {
+    return _.SendMsg(`AccountPrivacy.GetCookiePreferences#1`, _(_, _, _), _, {
+      bConstMethod: !0,
+      ePrivilege: 1,
+      rgBrowserAPISites: [`all`],
+    });
+  }
+  _.GetCookiePreferences = _;
+})((_ ||= {}));
+function _(_) {
+  if (_.preferenceControls.isTechnicallyNecessary) return !0;
+  let _ = _();
+  if (!_) return !1;
+  switch (_.preference_state) {
+    case 1:
+    case 0:
+      return !0;
+    case 2:
+    case 4:
+      return !1;
+  }
+  return (
+    `IsAllowed` in _.preferenceControls && _.preferenceControls.IsAllowed(_)
+  );
+}
+var _ = {
+    name: `cookieSettings`,
+    options: {
+      secure: !0,
+      httpOnly: !1,
+      path: `/`,
+      sameSite: `none`,
+      maxAge: 31536e6,
+    },
+    preferenceControls: {
+      isTechnicallyNecessary: !0,
+    },
+  },
+  _ = {
+    name: `sessionid`,
+    options: {
+      secure: !0,
+      path: `/`,
+      sameSite: `none`,
+    },
+    preferenceControls: {
+      isTechnicallyNecessary: !0,
+    },
+  },
+  _ = {
+    name: `strResponsiveViewPrefs`,
+    options: {
+      maxAge: 31536e6,
+    },
+    preferenceControls: {
+      isTechnicallyNecessary: !0,
+    },
+  },
+  _ = {
+    name: `shoppingCartGID`,
+    options: {
+      path: `/`,
+      secure: !0,
+      maxAge: 6048e5,
+    },
+    preferenceControls: {
+      isTechnicallyNecessary: !0,
+    },
+  },
+  _ = {
+    name: `steamLoginSpoofSteamID`,
+    options: {
+      path: `/`,
+      secure: !0,
+    },
+    preferenceControls: {
+      isTechnicallyNecessary: !0,
+    },
+  };
+function _(_) {
+  if (!(`document` in globalThis) || !document.cookie) return;
+  let _ = document.cookie.match(`(^|; )` + _.name + `=([^;]*)`);
+  if (_ && _[2]) return decodeURIComponent(_[2]);
+}
+function _(_, _) {
+  if (!(`document` in globalThis) || !_(_)) return;
+  let _ = _.options?.path ?? `/`,
+    _ = ``;
+  (_.options?.expires
+    ? (_ += `;expires=` + _.options.expires.toUTCString())
+    : _.options?.maxAge &&
+      (_ += `;max-age=` + Math.floor(_.options.maxAge / 1e3)),
+    _.options?.secure && (_ += `;secure`),
+    (document.cookie =
+      encodeURIComponent(_.name) +
+      `=` +
+      encodeURIComponent(_) +
+      _ +
+      `;path=` +
+      _));
+}
+function _(_) {
+  return _(
+    {
+      ..._,
+      options: {
+        ..._.options,
+        expires: new Date(0),
+      },
+    },
+    ``,
+  );
+}
+function _() {
+  return window.SSR?.renderContext?.cookiePrefs;
+}
 var _ = {
   PerYear: 31536e3,
   PerMonth: 2628e3,
@@ -19292,7 +18883,398 @@ var _ = {
   },
   _ = new _({
     defaultOptions: _,
-  });
+  }),
+  _ = _(_(), 1),
+  _ = class _ {
+    m_ulSteamID = _.UZERO;
+    constructor(_ = 0, _, _, _) {
+      _ instanceof _
+        ? (this.m_ulSteamID = _.m_ulSteamID)
+        : typeof _ == `string`
+          ? (this.m_ulSteamID = _.fromString(_, !0))
+          : _ && _ && _ !== void 0
+            ? this.SetFromComponents(_ ?? 0, _, _, _)
+            : (this.m_ulSteamID = _ ? _.fromNumber(_, !0) : _.UZERO);
+    }
+    static InitFromAccountID(_, _) {
+      return _ ? new _(Number(_), _, 1, 1) : new _();
+    }
+    static InitFromClanID(_, _) {
+      return new _(Number(_), _, 7, 0);
+    }
+    static ToAccountID(_) {
+      return _.ExtractAccountID(_.fromString(_, !0));
+    }
+    static ExtractAccountID(_) {
+      return _.getLowBitsUnsigned();
+    }
+    GetAccountID() {
+      return _.ExtractAccountID(this.m_ulSteamID);
+    }
+    GetInstance() {
+      return this.m_ulSteamID.getHighBitsUnsigned() & 1048575;
+    }
+    GetAccountType() {
+      return (this.m_ulSteamID.getHighBitsUnsigned() >> 20) & 15;
+    }
+    GetUniverse() {
+      return (this.m_ulSteamID.getHighBitsUnsigned() >> 24) & 255;
+    }
+    ConvertTo64BitString() {
+      return this.m_ulSteamID.toString();
+    }
+    Render() {
+      switch (this.GetAccountType()) {
+        case 0:
+          return `[I:` + this.GetUniverse() + `:` + this.GetAccountID() + `]`;
+        case 7:
+          return `[g:` + this.GetUniverse() + `:` + this.GetAccountID() + `]`;
+        case 4:
+          return (
+            `[A:` +
+            this.GetUniverse() +
+            `:` +
+            this.GetAccountID() +
+            `:` +
+            this.GetInstance() +
+            `]`
+          );
+        case 3:
+          return `[G:` + this.GetUniverse() + `:` + this.GetAccountID() + `]`;
+        case 2:
+          return (
+            `[M:` +
+            this.GetUniverse() +
+            `:` +
+            this.GetAccountID() +
+            `:` +
+            this.GetInstance() +
+            `]`
+          );
+        case 5:
+          return `[P:` + this.GetUniverse() + `:` + this.GetAccountID() + `]`;
+        case 6:
+          return `[C:` + this.GetUniverse() + `:` + this.GetAccountID() + `]`;
+        default:
+          return `[U:` + this.GetUniverse() + `:` + this.GetAccountID() + `]`;
+      }
+    }
+    static InitFromString(_) {
+      let _ = new _();
+      try {
+        let [_, _, _, _, _] =
+            _.match(/\[([I|g|A|G|M|P|C|U]):(\d+):(\d+):?(\d+)?\]/) || [],
+          _ = Number(_),
+          _ = Number(_),
+          _ = _ ? Number(_) : 1;
+        switch (_) {
+          case `I`:
+            _.SetFromComponents(_, _, 0, _);
+            break;
+          case `g`:
+            _.SetFromComponents(_, 0, 7, _);
+            break;
+          case `A`:
+            _.SetFromComponents(_, _, 4, _);
+            break;
+          case `G`:
+            _.SetFromComponents(_, _, 3, _);
+            break;
+          case `M`:
+            _.SetFromComponents(_, _, 2, _);
+            break;
+          case `P`:
+            _.SetFromComponents(_, _, 5, _);
+            break;
+          case `C`:
+            _.SetFromComponents(_, _, 6, _);
+            break;
+          case `U`:
+            _.SetFromComponents(_, _, 1, _);
+        }
+      } catch {}
+      return _;
+    }
+    BIsValid() {
+      let _ = this.GetAccountType();
+      if (_ <= 0 || _ >= 11) return !1;
+      let _ = this.GetUniverse();
+      if (_ <= 0 || _ >= 5) return !1;
+      if (_ == 1) {
+        if (this.GetAccountID() == 0 || this.GetInstance() > 4) return !1;
+      } else if (_ == 7) {
+        if (this.GetAccountID() == 0 || this.GetInstance() != 0) return !1;
+      } else if (_ == 3 && this.GetAccountID() == 0) return !1;
+      return !0;
+    }
+    BIsIndividualAccount() {
+      return this.GetAccountType() == 1;
+    }
+    BIsClanAccount() {
+      return this.GetAccountType() == 7;
+    }
+    SetAccountID(_) {
+      this.m_ulSteamID = new _(_, this.m_ulSteamID.getHighBitsUnsigned(), !0);
+    }
+    SetInstance(_) {
+      this.SetFromComponents(
+        this.GetAccountID(),
+        _,
+        this.GetAccountType(),
+        this.GetUniverse(),
+      );
+    }
+    SetAccountType(_) {
+      this.SetFromComponents(
+        this.GetAccountID(),
+        this.GetInstance(),
+        _,
+        this.GetUniverse(),
+      );
+    }
+    SetUniverse(_) {
+      this.SetFromComponents(
+        this.GetAccountID(),
+        this.GetInstance(),
+        this.GetAccountType(),
+        _,
+      );
+    }
+    SetFromComponents(_, _, _, _) {
+      let _ = ((_ & 255) << 24) + ((_ & 15) << 20) + (_ & 1048575),
+        _ = _ | 0;
+      this.m_ulSteamID = new _(_, _, !0);
+    }
+  };
+function _(_) {
+  try {
+    if (!_ || typeof _ != `string`) return null;
+    let _ = _.split(`.`);
+    if (_.length !== 3) return null;
+    let [_, _] = _,
+      _ = _(_),
+      _ = _(_);
+    return !_ || !_
+      ? null
+      : {
+          header: JSON.parse(_),
+          body: JSON.parse(_),
+        };
+  } catch (_) {
+    return (
+      console.error(`Exception while attempting to decode token: "${_}"`), null
+    );
+  }
+}
+function _(_) {
+  return _ ? _.body.exp : 0;
+}
+function _(_) {
+  return _ ? _.body.nbf || _.body.iat : 0;
+}
+function _(_) {
+  let _ = _(_),
+    _ = _(_),
+    _ = 900,
+    _ = _ - _;
+  return (_ < 1350 && (_ = _ <= 60 ? 0 : 60), _(_) - _ < Date.now() / 1e3);
+}
+function _(_) {
+  return atob(_.replace(/-/g, `+`).replace(/_/g, `/`));
+}
+var _ = class {
+  m_ServiceTransport;
+  m_AnonymousServiceTransport;
+  m_strWebAPIBaseURL;
+  m_webApiAccessToken = ``;
+  m_bJsonMode = !1;
+  m_bJWTToken = !1;
+  m_fnRequestNewAccessToken;
+  m_refreshAccessTokenPromise;
+  m_dtLastExpireCheck = 0;
+  m_strSpoofedSteamID = ``;
+  constructor(_, _ = ``, _ = !1, _) {
+    ((this.m_strWebAPIBaseURL = _),
+      (this.m_webApiAccessToken = _),
+      (this.m_bJsonMode = _),
+      (this.m_fnRequestNewAccessToken = _),
+      (this.m_bJWTToken = _(_) != null),
+      (this.m_ServiceTransport = {
+        SendMsg: this.SendMsgAndAwaitResponse.bind(this, {
+          bSendAuth: !0,
+        }),
+        SendNotification: this.SendNotification.bind(this, {
+          bSendAuth: !0,
+        }),
+        MakeReady: this.MakeReady.bind(this),
+      }),
+      (this.m_AnonymousServiceTransport = {
+        SendMsg: this.SendMsgAndAwaitResponse.bind(this, {
+          bSendAuth: !1,
+        }),
+        SendNotification: this.SendNotification.bind(this, {
+          bSendAuth: !1,
+        }),
+        MakeReady: this.MakeReady.bind(this),
+      }));
+    let _ = _(_);
+    _ && /[0-9]+/g.test(_) && (this.m_strSpoofedSteamID = _);
+  }
+  WaitUntilLoggedOn() {
+    return Promise.resolve();
+  }
+  GetServerRTime32() {
+    return Number(new Date());
+  }
+  get steamid() {
+    return new _();
+  }
+  RTime32ToDate(_) {
+    return new Date(_ * 1e3);
+  }
+  MakeReady() {
+    return Promise.resolve({
+      result: 1,
+      message: `ready`,
+    });
+  }
+  GetServiceTransport() {
+    return this.m_ServiceTransport;
+  }
+  GetWebAPIAccessToken() {
+    return this.m_webApiAccessToken;
+  }
+  GetAnonymousServiceTransport() {
+    return this.m_AnonymousServiceTransport;
+  }
+  async SendMsgAndAwaitResponse(_, _, _, _, _) {
+    let _,
+      _ = 0;
+    try {
+      if (this.m_bJWTToken && _.bSendAuth && this.m_webApiAccessToken) {
+        let _ = Date.now() / 1e3;
+        this.m_refreshAccessTokenPromise
+          ? await this.m_refreshAccessTokenPromise
+          : (window.bForceTokenRefresh ||
+              (this.m_fnRequestNewAccessToken &&
+                _ - this.m_dtLastExpireCheck > 60)) &&
+            ((this.m_dtLastExpireCheck = _),
+            _(_(this.m_webApiAccessToken)) &&
+              (await this.AttemptTokenRefresh()));
+      }
+      let _ = await this.Send(_, _, _, _);
+      if (((_ = _.status), _ == 200)) {
+        if (
+          ((_ = _.Init(_, 147)),
+          _.headers &&
+            (_.headers.get(`x-eresult`) &&
+              _.Hdr().set_eresult(parseInt(_.headers.get(`x-eresult`))),
+            _.headers.get(`x-error_message`) &&
+              _.Hdr().set_error_message(_.headers.get(`x-error_message`))),
+          this.m_bJsonMode)
+        )
+          _.SetBodyJSON(await _.json());
+        else {
+          let _ = new _(await _.arrayBuffer());
+          _.ReadBodyFromBuffer(_, _);
+        }
+      }
+    } catch {}
+    let _ = _ === 401;
+    if (!_) {
+      let _ = _ ? `Unauthorized` : void 0,
+        _ = _ === 429 ? 84 : 2;
+      _ = this.CreateFailedMsgProtobuf(_, 3, _, _);
+    }
+    return (
+      _ &&
+        !this.m_refreshAccessTokenPromise &&
+        this.m_bJWTToken &&
+        _.bSendAuth &&
+        this.m_fnRequestNewAccessToken &&
+        this.m_webApiAccessToken &&
+        (await this.AttemptTokenRefresh()),
+      _
+    );
+  }
+  SendNotification(_, _, _, _) {
+    return (this.Send(_, _, _, _), !0);
+  }
+  Send(_, _, _, _) {
+    let _ = this.CreateWebAPIURL(_),
+      _ = _.SerializeBody(),
+      _ = _.fromByteArray(_),
+      _ = _.eWebAPIKeyRequirement,
+      _ = _.ePrivilege == 0 && _ == 1,
+      _ = {},
+      _ = new URLSearchParams();
+    if (
+      (!_.bSendAuth &&
+        _ != 1 &&
+        console.error(
+          `Attempting to invoke service ${_} without auth, but auth is required.`,
+        ),
+      _.bSendAuth,
+      this.m_webApiAccessToken &&
+        _.bSendAuth &&
+        !_ &&
+        (_.append(`access_token`, this.m_webApiAccessToken),
+        this.m_strSpoofedSteamID &&
+          _.append(`spoof_steamid`, this.m_strSpoofedSteamID)),
+      _.bConstMethod)
+    )
+      return (
+        typeof self < `u` && self.origin && _.append(`origin`, self.origin),
+        this.m_bJsonMode
+          ? _.append(`input_json`, JSON.stringify(_.Body().toObject()))
+          : _.append(`input_protobuf_encoded`, _),
+        fetch(`${_}?${_.toString()}`, _)
+      );
+    {
+      let _ = new FormData();
+      return (
+        this.m_bJsonMode
+          ? _.append(`input_json`, JSON.stringify(_.Body().toObject()))
+          : _.append(`input_protobuf_encoded`, _),
+        fetch(`${_}?${_.toString()}`, {
+          ..._,
+          method: `POST`,
+          body: _,
+        })
+      );
+    }
+  }
+  CreateWebAPIURL(_) {
+    let _ = _.match(/([^.]+)\.(.+)#(\d+)/);
+    if (!_ || _.length != 4) throw `Invalid service name: ${_}`;
+    return `${this.m_strWebAPIBaseURL}I${_[1]}Service/${_[2]}/v${_[3]}`;
+  }
+  CreateFailedMsgProtobuf(_, _, _, _) {
+    let _ = _.Init(_);
+    return (
+      _.Hdr().set_eresult(_),
+      _.Hdr().set_transport_error(_),
+      _ && _.Hdr().set_error_message(_),
+      _
+    );
+  }
+  async AttemptTokenRefresh() {
+    if (this.m_fnRequestNewAccessToken)
+      try {
+        this.m_refreshAccessTokenPromise = this.m_fnRequestNewAccessToken(
+          this.m_webApiAccessToken,
+        ).catch(
+          (_) => (console.error(`Failed to refresh access token: ${_}`), ``),
+        );
+        let _ = await this.m_refreshAccessTokenPromise;
+        _ && (this.m_webApiAccessToken = _);
+      } catch (_) {
+        console.error(`Failed to refresh access token: ${_}`);
+      } finally {
+        this.m_refreshAccessTokenPromise = void 0;
+      }
+  }
+};
 function _(_, _) {
   return !!_ && (_.includes(`all`) || _.includes(_));
 }
@@ -63954,6 +63936,7 @@ function _() {
           (await _.ValidateToken(_, _)).GetEResult()
         );
       },
+      enabled: !!_,
     });
   return !_.isSuccess || _.data !== 1;
 }
@@ -65088,6 +65071,20 @@ var _ = {
   "salesmartdiscountreason-deepdiscount": 100815,
   "salesmartdiscountreason-popularinregion": 100816,
   "salesmartdiscountreason-justupdated": 100817,
+  "discounts-wishlist": 100818,
+  "discounts-firsttimeonsale": 100819,
+  "discounts-largestdiscount": 100820,
+  "discounts-endingsoon": 100821,
+  "discounts-newlyonsale": 100822,
+  "discounts-wellreviewed": 100823,
+  "discounts-topseller": 100824,
+  "discounts-hotdeal": 100825,
+  "discounts-deepdiscount": 100826,
+  "discounts-popularinregion": 100827,
+  "discounts-justupdated": 100828,
+  "discounts-none": 100829,
+  "home-sale-crosspromo": 100830,
+  "sale-crosspromo": 100831,
 };
 function _(_) {
   return _ in _;
@@ -92921,7 +92918,7 @@ function _() {
   });
 }
 function _(_) {
-  let _ = _(_.useCallback(() => new _(_()), [])),
+  let _ = _(_.useCallback(() => new _(new _(_.WEBAPI_BASE_URL)), [])),
     _ = _(_.useCallback(() => new _(), [])),
     _ = (0, _.useMemo)(
       () => ({

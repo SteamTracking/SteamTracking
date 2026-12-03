@@ -84,7 +84,7 @@ import {
   _,
 } from "./chunk~e464778a03.js";
 import { _, _, _ } from "./chunk~0ef0cd2c00.js";
-import { _, _, _, _, _ } from "./chunk~10c934b72c.js";
+import { _, _, _, _, _, _ } from "./chunk~10c934b72c.js";
 var _ = _(_(), 1),
   _ = _(_(), 1);
 function _() {
@@ -6671,7 +6671,7 @@ var _ = class _ extends _.Message {
     return _.SendMsg(`Store.GetRecommendedTagsForUser#1`, _(_, _, _), _, {
       bConstMethod: !0,
       ePrivilege: 1,
-      rgBrowserAPISites: [`store`],
+      rgBrowserAPISites: [`store`, `checkout`],
     });
   }
   _.GetRecommendedTagsForUser = _;
@@ -7236,7 +7236,6 @@ function _(_, _ = null, _ = ``) {
   let _ = `\\[\\/?(?:` + _(_) + `){1,}.*?]`;
   return _.replace(new RegExp(_, `gi`), _);
 }
-function _() {}
 var _ = class _ extends _.Message {
     static ImplementsStaticInterface() {}
     constructor(_ = null) {
@@ -15868,12 +15867,15 @@ var _ = class _ {
     );
   }
   GetServiceTransport() {
-    return (
-      (this.m_serviceTransport ||=
-        (console.warn(`Service transport not initialized for StoreItemCache`),
-        _(new _(_.WEBAPI_BASE_URL)).GetAnonymousServiceTransport())),
-      this.m_serviceTransport
-    );
+    if (!this.m_serviceTransport) {
+      let _ = _();
+      if (_) return _.GetServiceTransport();
+      (console.warn(`Service transport not initialized for StoreItemCache`),
+        (this.m_serviceTransport = _(
+          new _(_.WEBAPI_BASE_URL),
+        ).GetAnonymousServiceTransport()));
+    }
+    return this.m_serviceTransport;
   }
   async InternalHandleLoadStoreItems(_, _) {
     let _ = 1;
@@ -16902,6 +16904,20 @@ var _ = {
   "salesmartdiscountreason-deepdiscount": 100815,
   "salesmartdiscountreason-popularinregion": 100816,
   "salesmartdiscountreason-justupdated": 100817,
+  "discounts-wishlist": 100818,
+  "discounts-firsttimeonsale": 100819,
+  "discounts-largestdiscount": 100820,
+  "discounts-endingsoon": 100821,
+  "discounts-newlyonsale": 100822,
+  "discounts-wellreviewed": 100823,
+  "discounts-topseller": 100824,
+  "discounts-hotdeal": 100825,
+  "discounts-deepdiscount": 100826,
+  "discounts-popularinregion": 100827,
+  "discounts-justupdated": 100828,
+  "discounts-none": 100829,
+  "home-sale-crosspromo": 100830,
+  "sale-crosspromo": 100831,
 };
 function _(_) {
   return _ in _;
@@ -19146,6 +19162,11 @@ function _(_) {
     delete _.sale_page_cross_promo_clan_account_id,
     delete _.sale_page_cross_promo_featured_app_tagid);
 }
+var _ = {
+  enable_search: !0,
+  tabs: [`all_released`, `popularpurchased`, `all_upcoming`, `discounted`],
+  prefer_assets_without_overrides: !1,
+};
 function _(_) {
   switch (_) {
     case `items`:
@@ -19897,6 +19918,9 @@ var _ = [
     BHasSaleEnabled() {
       return !!this.jsondata.bSaleEnabled;
     }
+    BIsCreatorHomeSaleLanding() {
+      return !!this.jsondata.creator_home_sale_landing;
+    }
     BHasSaleVanity() {
       return !!this.jsondata.bSaleEnabled && !!this.jsondata.sale_vanity_id;
     }
@@ -19914,6 +19938,10 @@ var _ = [
     }
     GetSaleURL(_) {
       if (!this.jsondata.bSaleEnabled) return null;
+      if (this.jsondata.creator_home_sale_landing)
+        return (
+          _ ?? `${_.STORE_BASE_URL}curator/${this.clanSteamID.GetAccountID()}/`
+        );
       if (this.jsondata.sale_update_landing_page_vanity_id)
         return (
           _.STORE_BASE_URL +
@@ -20276,14 +20304,7 @@ var _ = [
         section_type: `sale_item_browser`,
         unique_id: _,
         item_browse_section_data: {
-          enable_search: !0,
-          tabs: [
-            `all_released`,
-            `popularpurchased`,
-            `all_upcoming`,
-            `discounted`,
-          ],
-          prefer_assets_without_overrides: !1,
+          ..._,
         },
         prefer_assets_without_overrides: !1,
         enable_faceted_browsing: _,

@@ -2120,6 +2120,7 @@
     "Sale_RequiredPackages_ttip": "Tweak capsule layout to offer 'Add to Library/Play Now' button instead of prices and 'Add To Cart' button.",
     "Sale_SaleFont": "Sale Page Font",
     "Sale_SaleFont_ttip": "The font face that will be used for the title and text sections within this sale page",
+    "Sale_SaleItemBrowser_CreatorHome_ttip": "Lets customers browse all of your Creator Home's games, with tabs for released, popular, upcoming and discounted games, plus search. A page can have only one, and you can place it anywhere.",
     "Sale_SaveFirst": "You are required to save this event at least once before first before you can enable the sale feature.",
     "Sale_SaveFirst_CreatorHome": "Save this page to continue.",
     "Sale_SearchCurator": "Search Curator/Creator Home by name or account id",

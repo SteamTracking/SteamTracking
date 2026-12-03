@@ -3,49 +3,49 @@
 
 import { o as e } from "./chunk~f025431ab0.js";
 import { It as t, c as n, dt as r, et as i } from "./chunk~01cfc309bf.js";
-import { dr as a, pr as o } from "./chunk~6b8ddcaac8.js";
+import { hr as a, pr as o } from "./chunk~6b8ddcaac8.js";
 import { f as s, s as c } from "./chunk~961c06e93e.js";
 import { i as l } from "./chunk~2f085f1384.js";
 import { t as u } from "./chunk~92931c6310.js";
 import { t as d } from "./chunk~eefd71512b.js";
 import { c as f } from "./chunk~7b4b9eb713.js";
 import { c as p, s as m } from "./chunk~6cf3fe3e07.js";
-import { n as h, t as g } from "./chunk~3ea79bd96d.js";
-import { n as ee } from "./chunk~a7c5e71e12.js";
-import { a as _ } from "./chunk~fc8a9e4879.js";
+import { n as ee, t as h } from "./chunk~3ea79bd96d.js";
+import { n as te } from "./chunk~a7c5e71e12.js";
+import { a as g } from "./chunk~fc8a9e4879.js";
 import {
-  $y as v,
-  AS as y,
-  Cc as b,
-  Ic as x,
-  Jb as S,
-  Jc as C,
-  Nd as w,
-  Nu as T,
-  Pc as E,
-  Pr as D,
-  Vc as O,
-  Xu as k,
-  Zc as te,
-  Zy as ne,
-  cb as re,
-  gl as A,
-  gt as j,
-  ib as M,
-  lb as ie,
-  lx as N,
-  mu as ae,
-  tu as P,
-  vx as F,
-  wb as oe,
-  zv as se,
+  Bc as _,
+  Db as v,
+  Dc as y,
+  Fr as b,
+  Gc as x,
+  Ld as S,
+  Lu as C,
+  NS as w,
+  Qc as T,
+  Qy as E,
+  Rc as D,
+  Uv as ne,
+  Zb as re,
+  _t as ie,
+  au as O,
+  bl as k,
+  db as A,
+  ed as j,
+  fb as M,
+  fx as N,
+  nb as P,
+  sb as F,
+  tl as ae,
+  vu as oe,
+  xx as I,
 } from "./main.js";
-import { a as ce, i as I, r as L, t as R } from "./chunk~86e787bf6a.js";
+import { a as se, i as L, r as ce, t as R } from "./chunk~86e787bf6a.js";
 import { i as z, r as B, t as V } from "./chunk~7b1a6a633b.js";
 var H = e(t()),
   U = e(i());
 async function W(e, t) {
-  let n = F.STORE_BASE_URL + `contenthub/ajaxfilterappsbycontenthub`,
+  let n = I.STORE_BASE_URL + `contenthub/ajaxfilterappsbycontenthub`,
     r = {
       hubtype: e.GetContentHubType(),
       category: e.GetContentHubCategory(),
@@ -62,9 +62,9 @@ async function W(e, t) {
     let e = await U.default.get(n, { params: r });
     if (e?.data?.success == 1)
       return (e.data.appids.forEach((e) => a.add(e)), a);
-    i = k(e);
+    i = j(e);
   } catch (e) {
-    i = k(e);
+    i = j(e);
   }
   return (
     console.error(`LoadContentHubFilteredApps failed: ` + i?.strErrorMsg, i), a
@@ -108,23 +108,23 @@ function J(e) {
     d = i == null || i == null ? !1 : i;
   if (l)
     return (0, K.jsxs)(`div`, {
-      className: E(`YoutubePreviewContainer`, z, e.imageClassnames),
+      className: D(`YoutubePreviewContainer`, z, e.imageClassnames),
       onClick: () => u(!1),
       children: [
         (0, K.jsx)(`img`, {
-          className: E(`YoutubePreviewImage`, z),
+          className: D(`YoutubePreviewImage`, z),
           src:
             t ||
-            F.COMMUNITY_CDN_URL +
+            I.COMMUNITY_CDN_URL +
               `public/shared/images/responsive/youtube_16x9_placeholder.gif`,
         }),
         (0, K.jsx)(`div`, {
           className: `YoutubePreviewPlay`,
-          children: (0, K.jsx)(b, {}),
+          children: (0, K.jsx)(y, {}),
         }),
       ],
     });
-  let f = S().replace(`https://`, ``),
+  let f = re().replace(`https://`, ``),
     p = f.indexOf(`/`);
   p >= 0 && (f = f.substring(0, p));
   let m = a
@@ -134,12 +134,12 @@ function J(e) {
     (m += `&parent=${f}&autoplay=${d}&muted=${!!r}`),
     o && (m += `&time=${de(o)}`),
     (0, K.jsxs)(`div`, {
-      className: E(`YoutubePlayer`, le),
+      className: D(`YoutubePlayer`, le),
       children: [
         (0, K.jsx)(`img`, {
-          className: E(`YoutubePreviewContainer`, z, e.imageClassnames),
+          className: D(`YoutubePreviewContainer`, z, e.imageClassnames),
           src:
-            F.COMMUNITY_CDN_URL +
+            I.COMMUNITY_CDN_URL +
             `public/shared/images/responsive/youtube_16x9_placeholder.gif`,
         }),
         (0, K.jsx)(`iframe`, {
@@ -190,7 +190,7 @@ function Ie(e) {
       `curator_header`,
       `application_config`,
     );
-  return (0, K.jsx)(O, {
+  return (0, K.jsx)(x, {
     className: `page_content_ctn`,
     "flow-children": `column`,
     autoFocus: !0,
@@ -201,13 +201,13 @@ function Ie(e) {
           className: Pe,
           crumbs: N(`breadcrumbs`, `application_config`),
         }),
-        (0, K.jsxs)(O, {
+        (0, K.jsxs)(x, {
           className: `list_header_area`,
           "flow-children": `row`,
           children: [
             (0, K.jsx)(`div`, {
               className: `curator_avatar_image`,
-              children: (0, K.jsx)(A, {
+              children: (0, K.jsx)(k, {
                 href: n,
                 children: (0, K.jsx)(`img`, {
                   className: `curator_avatar`,
@@ -217,10 +217,10 @@ function Ie(e) {
             }),
             (0, K.jsx)(`div`, {
               className: `curator_details`,
-              children: (0, K.jsx)(A, {
+              children: (0, K.jsx)(k, {
                 className: `pageheader curator_name`,
                 href: n,
-                children: M(`#SteamCurator_List_Header_List`, t.group_name),
+                children: F(`#SteamCurator_List_Header_List`, t.group_name),
               }),
             }),
           ],
@@ -234,9 +234,9 @@ function Le(e) {
 }
 function X(e) {
   let t = parseInt(N(`curator_account_id`, `application_config`)),
-    n = I(t),
-    r = ce(n?.clanSteamID, e.listid);
-  if ((w(F.LANGUAGE), !r)) return null;
+    n = L(t),
+    r = se(n?.clanSteamID, e.listid);
+  if ((S(I.LANGUAGE), !r)) return null;
   let i = n.is_ogg,
     a = n.is_creator_home && !n.is_ogg,
     o = i
@@ -244,7 +244,7 @@ function X(e) {
       : a
         ? `#SteamCurator_MoreProducts`
         : `#SteamCurator_MoreReviews`;
-  return (0, K.jsxs)(j, {
+  return (0, K.jsxs)(ie, {
     feature: `curatorlistcapsule`,
     children: [
       (0, K.jsx)(Ie, { clanInfo: n }),
@@ -263,11 +263,11 @@ function X(e) {
                 className: pe,
                 children: [
                   (0, K.jsx)(`h2`, {
-                    children: M(`#SteamCurator_ExploreMoreTitle`),
+                    children: F(`#SteamCurator_ExploreMoreTitle`),
                   }),
-                  (0, K.jsx)(A, {
+                  (0, K.jsx)(k, {
                     href: n.vanity_url,
-                    children: ie(o, n.group_name),
+                    children: M(o, n.group_name),
                   }),
                 ],
               }),
@@ -281,8 +281,8 @@ function X(e) {
 function Re(e) {
   let { listDetails: t } = e,
     [n, r] = (0, H.useState)(null),
-    i = new ne(t.sale_clan_steamid),
-    { eventModel: a } = _(i.GetAccountID(), t.sale_clan_event_gid),
+    i = new E(t.sale_clan_steamid),
+    { eventModel: a } = g(i.GetAccountID(), t.sale_clan_event_gid),
     o = G(
       a,
       (0, H.useMemo)(
@@ -313,17 +313,17 @@ function Z(e) {
     (H.useEffect(() => {
       n &&
         (i(n?.length || 0),
-        T.Get()
+        C.Get()
           .HintLoad()
           .then(() => {
             let e = n.map((e) => e.recommended_app.appid);
-            P.Get()
+            O.Get()
               .QueueMultipleAppRequests(e, s)
               .then(() => {
                 l.token.reason ||
                   o(
                     n.filter(
-                      (e) => !c(P.Get().GetApp(e.recommended_app.appid)),
+                      (e) => !c(O.Get().GetApp(e.recommended_app.appid)),
                     ),
                   );
               })
@@ -335,15 +335,15 @@ function Z(e) {
     a == null)
   )
     return (0, K.jsx)(d, {
-      string: M(`#Loading`),
+      string: F(`#Loading`),
       position: `center`,
       size: `medium`,
     });
   let f = t.list_type == 1;
   return (0, K.jsxs)(K.Fragment, {
     children: [
-      (0, K.jsx)(O, {
-        className: E(he, f && `qSW80bsfZvg-`),
+      (0, K.jsx)(x, {
+        className: D(he, f && `qSW80bsfZvg-`),
         "flow-children": `grid`,
         children: a.map((e, n) =>
           (0, K.jsx)(
@@ -357,11 +357,11 @@ function Z(e) {
         (0, K.jsxs)(`div`, {
           children: [
             (0, K.jsxs)(`span`, {
-              children: [re(`#SteamCurator_Hidden`, r - a.length), ` `],
+              children: [A(`#SteamCurator_Hidden`, r - a.length), ` `],
             }),
-            (0, K.jsx)(A, {
-              href: F.STORE_BASE_URL + `account/preferences/`,
-              children: M(`#SteamCurator_Setting`),
+            (0, K.jsx)(k, {
+              href: I.STORE_BASE_URL + `account/preferences/`,
+              children: F(`#SteamCurator_Setting`),
             }),
           ],
         }),
@@ -370,21 +370,21 @@ function Z(e) {
 }
 function Q(e) {
   let { listDetails: t } = e,
-    n = L(t),
+    n = ce(t),
     r = N(`showlisttitle`, `application_config`),
     i = N(`titleareaheight`, `application_config`),
     a = t.list_jsondata.youtube_link && p(t.list_jsondata.youtube_link),
     o = t.list_jsondata.youtube_link && q(t.list_jsondata.youtube_link),
-    s = y(F.LANGUAGE),
-    c = v.GetWithFallback(t.localized_flat_title, s),
-    u = v.GetWithFallback(t.localized_flat_blurb, s),
-    d = v.GetWithFallback(t.localized_flat_link, s),
+    s = w(I.LANGUAGE),
+    c = P.GetWithFallback(t.localized_flat_title, s),
+    u = P.GetWithFallback(t.localized_flat_blurb, s),
+    d = P.GetWithFallback(t.localized_flat_link, s),
     m = n && n.GetImageURL(l() ? `product_mobile_banner` : `product_banner`, s);
   return (0, K.jsxs)(`div`, {
     className: me,
     children: [
       !!m &&
-        (0, K.jsx)(A, {
+        (0, K.jsx)(k, {
           href: f(n),
           children: (0, K.jsx)(`img`, { className: `axGkuQwOueg-`, src: m }),
         }),
@@ -422,37 +422,37 @@ function Q(e) {
 var ze = n((e) => {
   let { item: t, listDetails: n, bAutoFocus: r } = e,
     i = parseInt(N(`curator_account_id`, `application_config`)),
-    o = I(i),
-    [s] = ee(t?.recommended_app?.appid, {
+    a = L(i),
+    [s] = te(t?.recommended_app?.appid, {
       include_assets: !0,
       include_release: !0,
     }),
     c = (0, H.useMemo)(
       () => ({
         id: s?.GetID(),
-        type: ae(s?.GetStoreItemType(), s?.GetAppType()),
+        type: oe(s?.GetStoreItemType(), s?.GetAppType()),
       }),
       [s],
     ),
-    l = a(c);
-  if (!o || !s) return null;
+    l = o(c);
+  if (!a || !s) return null;
   let {
       appid: u,
       link_url: d,
       blurb: f,
       time_recommended: m,
-      recommendation_state: g,
+      recommendation_state: h,
     } = t.recommended_app,
-    _ = o.is_creator_home && !o.is_ogg,
-    v = n.list_jsondata.app_data?.[u],
+    g = a.is_creator_home && !a.is_ogg,
+    _ = n.list_jsondata.app_data?.[u],
     y = d && p(d),
     b = d && q(d),
-    x = f != `0` && f,
-    S = s.BHasDemo(),
-    C = v?.img_url,
-    w = `curator_clanid=${o.clanAccountID}&curator_listid=${n.listid}`,
-    T = s.GetStorePageURL() + `/?curator_clanid=` + o.clanAccountID;
-  return (0, K.jsxs)(O, {
+    S = f != `0` && f,
+    C = s.BHasDemo(),
+    w = _?.img_url,
+    T = `curator_clanid=${a.clanAccountID}&curator_listid=${n.listid}`,
+    E = s.GetStorePageURL() + `/?curator_clanid=` + a.clanAccountID;
+  return (0, K.jsxs)(x, {
     className: ge,
     autoFocus: r,
     children: [
@@ -464,43 +464,43 @@ var ze = n((e) => {
                 strVideoID: y?.strVideoID || b,
                 nStartSeconds: y?.nStartSeconds,
                 id: l,
-                strImgOverrideUrl: C,
-                bShowDemoButton: S,
-                strExtraParams: w,
+                strImgOverrideUrl: w,
+                bShowDemoButton: C,
+                strExtraParams: T,
                 bTwitchVideo: !!b,
               })
-            : (0, K.jsx)(h, {
+            : (0, K.jsx)(ee, {
                 imageType: `header`,
                 capsule: c,
-                bShowDemoButton: S,
-                strExtraParams: w,
+                bShowDemoButton: C,
+                strExtraParams: T,
                 bPreferAssetWithoutOverride: !1,
               }),
       }),
       (0, K.jsxs)(`div`, {
         className: we,
         children: [
-          (0, K.jsx)(`a`, { className: Te, href: T, children: s.GetName() }),
+          (0, K.jsx)(`a`, { className: Te, href: E, children: s.GetName() }),
           (0, K.jsxs)(`div`, {
             className: Ee,
             children: [
-              (0, K.jsx)(Ve, { type: g }),
+              (0, K.jsx)(Ve, { type: h }),
               (0, K.jsx)(`div`, {
                 className: Ae,
                 children:
-                  _ || !m
-                    ? M(
+                  g || !m
+                    ? F(
                         `#EventModTile_ReleaseDate`,
                         s.GetFormattedSteamReleaseDate(),
                       )
-                    : oe(m),
+                    : v(m),
               }),
             ],
           }),
-          !!x &&
+          !!S &&
             (0, K.jsx)(`div`, {
               className: `ovSTFS3FlJQ-`,
-              children: M(`#SteamCurator_ReviewTextQuoted`, x),
+              children: F(`#SteamCurator_ReviewTextQuoted`, S),
             }),
           !!d && (0, K.jsx)($, { url: d }),
         ],
@@ -514,11 +514,11 @@ function Be(e) {
       nStartSeconds: n,
       id: r,
       strImgOverrideUrl: i,
-      bShowDemoButton: a,
+      bShowDemoButton: o,
       strExtraParams: s,
       bTwitchVideo: c,
     } = e,
-    { data: l } = se(r);
+    { data: l } = ne(r);
   return (0, K.jsxs)(`div`, {
     className: ve,
     children: [
@@ -527,7 +527,7 @@ function Be(e) {
         children: c
           ? (0, K.jsx)(J, {
               videoid: t,
-              posterURL: l ? x(l, `header`) : void 0,
+              posterURL: l ? _(l, `header`) : void 0,
               imageClassnames: Y,
               autoplay: !0,
             })
@@ -549,9 +549,9 @@ function Be(e) {
         children: [
           (0, K.jsx)(`div`, {
             className: xe,
-            children: (0, K.jsx)(o, {
+            children: (0, K.jsx)(a, {
               id: r,
-              bShowDemoButton: a,
+              bShowDemoButton: o,
               nDelayShowMs: 300,
               strExtraParams: s,
               hoverProps: {
@@ -560,11 +560,11 @@ function Be(e) {
               },
               children: (0, K.jsx)(`img`, {
                 className: Se,
-                src: l ? x(l, `library_capsule`) : void 0,
+                src: l ? _(l, `library_capsule`) : void 0,
               }),
             }),
           }),
-          (0, K.jsx)(g, { id: r, strClassName: Ce }),
+          (0, K.jsx)(h, { id: r, strClassName: Ce }),
         ],
       }),
     ],
@@ -575,48 +575,48 @@ function Ve(e) {
     case 0:
       return (0, K.jsx)(`div`, {
         className: De,
-        children: M(`#SteamCurator_Recommended`),
+        children: F(`#SteamCurator_Recommended`),
       });
     case 1:
       return (0, K.jsx)(`div`, {
         className: Oe,
-        children: M(`#SteamCurator_NotRecommended`),
+        children: F(`#SteamCurator_NotRecommended`),
       });
     case 2:
       return (0, K.jsx)(`div`, {
         className: ke,
-        children: M(`#SteamCurator_Informational`),
+        children: F(`#SteamCurator_Informational`),
       });
     default:
       return null;
   }
 }
 function $(e) {
-  let t = C(e.url);
-  D(t) &&
+  let t = T(e.url);
+  b(t) &&
     (t =
-      (F.IN_CLIENT ? `steam://openurl_external/` : ``) +
-      F.COMMUNITY_BASE_URL +
+      (I.IN_CLIENT ? `steam://openurl_external/` : ``) +
+      I.COMMUNITY_BASE_URL +
       `linkfilter/?url=` +
       t);
-  let n = te(e.url),
+  let n = ae(e.url),
     r = m(e.url);
   return (0, K.jsxs)(`div`, {
     className: je,
     children: [
-      (0, K.jsx)(A, {
+      (0, K.jsx)(k, {
         className: Me,
         href: t,
         rel: `noopener nofollow`,
         preferredFocus: !1,
         autoFocus: !1,
-        children: M(
+        children: F(
           r ? `#SteamCurator_WatchFullReview` : `#SteamCurator_ReadFullReview`,
         ),
       }),
       (0, K.jsx)(`div`, {
         className: Ne,
-        children: M(`#SteamCurator_ReviewLinkHostnameBracketed`, n),
+        children: F(`#SteamCurator_ReviewLinkHostnameBracketed`, n),
       }),
     ],
   });

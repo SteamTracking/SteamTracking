@@ -2,7 +2,7 @@ import { _ } from "./chunk~f025431ab0.js";
 import { _, _, _, _ } from "./chunk~01cfc309bf.js";
 import { _ } from "./chunk~5214caf193.js";
 import { _ } from "./chunk~9e9562d60b.js";
-import { _, _, _, _, _, _, _ } from "./main.js";
+import { _, _, _, _, _ } from "./main.js";
 var _ = _(_(), 1),
   _ = {
     bCanClaimNewItem: !1,
@@ -80,12 +80,9 @@ async function _(_, _, _, _) {
 var _;
 function _() {
   let _ = _();
-  if (_) return _.GetServiceTransport();
-  if (!_) {
-    let _ = _(`loyalty_webapi_token`, `application_config`);
-    _ = _(_ ? new _(_.WEBAPI_BASE_URL, _) : _());
-  }
-  return _.GetServiceTransport();
+  return _
+    ? _.GetServiceTransport()
+    : ((_ ||= _(new _(_.WEBAPI_BASE_URL))), _.GetServiceTransport());
 }
 async function _(_) {
   return _(_(), _);

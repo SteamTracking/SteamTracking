@@ -1,4 +1,4 @@
-import { _, _, _, _, _ } from "./chunk~de7f2df91c.js";
+import { _, _, _, _ } from "./chunk~de7f2df91c.js";
 import { _ } from "./chunk~0a99e05c44.js";
 import { _, _ } from "./chunk~70c16cc80c.js";
 import { _ } from "./chunk~3ee5188744.js";
@@ -43,8 +43,7 @@ function _(_) {
   });
 }
 function _() {
-  let _ = _(`partnerbrowse_webapi_token`, `application_config`);
-  return _(new _(_.WEBAPI_BASE_URL, _));
+  return _(new _(_.WEBAPI_BASE_URL));
 }
 function _(_) {
   return _.Initialize(_.GetServiceTransport(), _.is_partner_member);

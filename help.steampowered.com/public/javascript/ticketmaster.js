@@ -2848,6 +2848,54 @@ function ShowCompletedProcesses( strReferenceCode )
 	});
 }
 
+// picks one of the computers the agent is signed into Steam on, and has it install the app
+function ShowInstallOnClientDialog( unAppID )
+{
+	var strTitle = 'Install on a Steam Client';
+	var $DialogContents = $J( '<div></div>' );
+	var $Throbber = $J( "<div class=\"throbber\">\n\t\t\t\t\t<div><\/div>\n\t\t\t\t\t<div><\/div>\n\t\t\t\t\t<div><\/div>\n\t\t\t\t<\/div>" );
+	$DialogContents.html( $Throbber );
+	$Throbber.addClass( 'loading' );
+
+	var $Select = $J( '<select name="client_instanceid"></select>' );
+	var $Form = $J( '<form method="POST" action="https://help.steampowered.com/ticketmaster/AjaxInstallClientApp/"></form>' )
+		.append( $J( '<input type="hidden" name="appid">' ).val( unAppID ), $Select );
+	var $Dialog = ShowConfirmDialog( strTitle, $DialogContents, 'Install', 'Cancel' )
+	.done( function()
+	{
+		var strMachine = $Select.find( 'option:selected' ).text();
+		SubmitFormAndCallFunction_WaitDialog( $Form, strTitle, '', 'Couldn\'t start the install.', function() {
+			ShowAlertDialog( strTitle, 'The install has started on %s.'.replace( '%s', strMachine ) );
+		});
+	});
+
+	// hide the install button until there's a computer to pick
+	var $InstallButton = $Dialog.GetContent().find( '.btn_green_white_innerfade.btn_medium' ).hide();
+
+	$J.ajax({
+		type: "GET",
+		url: "https://help.steampowered.com/ticketmaster/AjaxGetClientSessions/"
+	})
+	.done( function( data )
+	{
+		if ( !data.sessions.length )
+		{
+			$DialogContents.text( 'You aren\'t signed into Steam on any computer. Sign in on the one you want to install on, then try again.' );
+			return;
+		}
+
+		data.sessions.forEach( function( session ) {
+			$Select.append( $J( '<option></option>' ).val( session.client_instanceid ).text( session.machine_name + ( session.os_name ? ' (' + session.os_name + ')' : '' ) ) );
+		});
+		$DialogContents.empty().append( $J( '<div></div>' ).text( 'Install this app on:' ), $Form );
+		$InstallButton.show();
+	})
+	.fail( function()
+	{
+		$DialogContents.text( 'Couldn\'t get the computers you\'re signed into Steam on.' );
+	});
+}
+
 // support report side panel on a ticket
 // for the tabbed assistants (store page and build review); framed pages load the first time their tab is opened, not with the ticket
 function ShowAssistantTab( element, index )
@@ -2864,6 +2912,91 @@ function ShowAssistantTab( element, index )
 		this.removeAttribute( 'data-src' );
 	});
 	return false;
+}
+
+// image tiles open full size in a dialog that steps through the other images on the same tab; modified clicks still open a new tab
+$J( document ).off( 'click.storepagereviewimages' ).on( 'click.storepagereviewimages', '.storepagereview_asset > a', function( event ) {
+	if ( event.ctrlKey || event.shiftKey || event.metaKey || event.altKey )
+		return;
+
+	event.preventDefault();
+	StorePageReview_ShowImages( this );
+});
+
+function StorePageReview_ShowImages( elLink )
+{
+	var $Links = $J( elLink ).closest( '.storepagereview_tab_data' ).find( '.storepagereview_asset > a' );
+	var iShown = $Links.index( elLink );
+	var $Bar = $J( '<div class="storepagereview_viewerbar">' );
+	var $Image = $J( '<img class="storepagereview_viewerimage">' );
+	// holds a Video.js player while a trailer is shown; disposing the player removes its video element
+	var $VideoBox = $J( '<div class="storepagereview_viewervideo">' ).hide();
+	var $Stage = $J( '<div class="storepagereview_viewerstage">' ).append( $Image, $VideoBox );
+	var Modal = ShowDialog( ' ', $J( '<div>' ).append( $Bar, $Stage ) );
+	Modal.GetContent().addClass( 'storepagereview_viewer' );
+	Modal.OnResize( function( nWidth, nHeight ) {
+		var $Arrows = $Stage.children( 'button' );
+		var nMaxWidth = nWidth - ( $Arrows.outerWidth( true ) + parseInt( $Stage.css( 'column-gap' ) ) ) * $Arrows.length;
+		$Image.css( { 'max-width': nMaxWidth, 'max-height': nHeight - 60 } );
+
+		// trailers are 16:9, so the largest 16:9 box that fits
+		$VideoBox.css( { 'width': Math.min( nMaxWidth, ( nHeight - 60 ) * 16 / 9 ), 'height': Math.min( nHeight - 60, nMaxWidth * 9 / 16 ) } );
+	});
+	$Image.on( 'load', function() { Modal.AdjustSizing(); } );
+
+	var player = null;
+	var fnStopVideo = function() {
+		if ( !player )
+			return;
+
+		player.dispose();
+		player = null;
+	};
+
+	var fnShow = function( iImage ) {
+		iShown = ( iImage + $Links.length ) % $Links.length;
+		var $Tile = $Links.eq( iShown ).closest( '.storepagereview_asset' );
+		Modal.GetContent().find( '.title_text' ).text( "%1$s (%2$s of %3$s)"			.replace( '%1$s', $Tile.attr( 'data-report-label' ) || $Tile.children( '.storepagereview_label' ).text() ).replace( '%2$s', iShown + 1 ).replace( '%3$s', $Links.length ) );
+		var strManifest = $Links.eq( iShown ).attr( 'data-trailer-manifest' );
+		fnStopVideo();
+		$Image.toggle( !strManifest );
+		$VideoBox.toggle( !!strManifest );
+		if ( strManifest )
+		{
+			player = videojs( $J( '<video class="video-js" controls>' ).appendTo( $VideoBox )[0], { autoplay: true } );
+			player.src( { src: strManifest, type: 'application/dash+xml' } );
+		}
+		else
+		{
+			$Image.attr( 'src', $Links.eq( iShown ).attr( 'href' ) );
+		}
+
+		// a copy of the tile's report button, click handler included, so outcomes can be recorded against the image from here
+		$Bar.children( '.reportAnchorTrigger' ).remove();
+		$Bar.append( $Tile.children( '.reportAnchorTrigger' ).clone( true ) );
+	};
+
+	if ( $Links.length > 1 )
+	{
+		$Stage.prepend( $J( '<button type="button" class="storepagereview_viewerarrow">&lsaquo;</button>' ).on( 'click', function() { fnShow( iShown - 1 ); } ) );
+		$Stage.append( $J( '<button type="button" class="storepagereview_viewerarrow">&rsaquo;</button>' ).on( 'click', function() { fnShow( iShown + 1 ); } ) );
+		Modal.GetContent().on( 'keydown', function( event ) {
+			if ( $J( event.target ).is( 'input, textarea, select' ) )
+				return;
+			if ( event.which == 37 )
+				fnShow( iShown - 1 );
+			else if ( event.which == 39 )
+				fnShow( iShown + 1 );
+		});
+	}
+
+	// the step popover moves into this dialog while it's open, so get it out before the dialog is removed
+	Modal.always( function() {
+		fnStopVideo();
+		ReportPanel.CloseAnchorPopover();
+	});
+	fnShow( iShown );
+	Modal.AdjustSizing();
 }
 
 // a localized store page text's language links swap in that language's version
@@ -2907,6 +3040,48 @@ function InitReportPanel( strReferenceCode, strAssetBaseURL )
 	$J( '#openReportBtn' ).on( 'click', function() { ReportPanel.SetOpen( true ); } );
 	$J( '#closeReportBtn' ).on( 'click', function() { ReportPanel.SetOpen( false ); } );
 	$J( '#reportSelector' ).on( 'change', ReportPanel.ShowSelectedTemplate );
+
+	var SetPanelWidth = function( nWidth ) {
+		// reportPanelWidth is a CSS variable which the ticketmaster page body, report panel, and resize handle all follow
+		// leave at least 550px width for the page body
+		document.documentElement.style.setProperty( '--reportPanelWidth', Math.max( 320, Math.min( nWidth, window.innerWidth - 550 ) ) + 'px' );
+	};
+
+	try {
+		// load previous panel width from local storage if it exists
+		var nSavedWidth = parseInt( localStorage.getItem( 'ticketmaster_reportPanelWidth' ), 10 );
+		if ( nSavedWidth )
+			SetPanelWidth( nSavedWidth );
+	}
+	catch ( e ) {
+	}
+
+	// listen to resizer events
+	var elResizer = document.getElementById( 'reportPanelResizer' );
+	var nStartingPanelWidth = 0;
+	var nStartX = 0; // drag starting position
+	elResizer.addEventListener( 'pointerdown', function( event ) {
+		if ( event.button !== 0 )
+			return;
+		event.preventDefault();
+		nStartingPanelWidth = parseInt( getComputedStyle( document.documentElement ).getPropertyValue( '--reportPanelWidth' ), 10 ) || 420;
+		nStartX = event.clientX;
+		elResizer.setPointerCapture( event.pointerId );
+		document.body.classList.add( 'reportPanelResizing' );
+	});
+	elResizer.addEventListener( 'pointermove', function( event ) {
+		if ( elResizer.hasPointerCapture( event.pointerId ) )
+			SetPanelWidth( nStartingPanelWidth + nStartX - event.clientX );
+	});
+	elResizer.addEventListener( 'lostpointercapture', function() {
+		document.body.classList.remove( 'reportPanelResizing' );
+		// save the panel width to local storage
+		try {
+			localStorage.setItem( 'ticketmaster_reportPanelWidth', parseInt( document.documentElement.style.getPropertyValue( '--reportPanelWidth' ), 10 ) );
+		}
+		catch ( e ) {
+		}
+	});
 
 	// NextPrev swaps tickets in without a page load, so replace the document handler rather than adding another
 	$J( document ).off( 'input.reportPanel' ).on( 'input.reportPanel', '.reportOutcomeCustom', function() {
@@ -3502,7 +3677,7 @@ var ReportPanel = {
 	GetResponseHTML: function( $Form )
 	{
 		ReportPanel.CloseAnchorPopover();
-		var regexHashtag = /(?:^| )#[\w\-]+(?: |$)/gi;
+		var regexHashtag = new RegExp( "(?:^| )#[\\w\\-]+(?= |$)", 'g' );
 		var mapTargetsByTag = new Map();
 		$Form.find( 'input:checked, textarea' ).each( function() {
 			var strValue = $J( this ).val();
@@ -3537,7 +3712,7 @@ var ReportPanel = {
 		// highlight >>>optional text<<< (escaped in the quick texts' HTML), with controls to keep or remove it. The markers
 		// stay until the agent picks, so a reply can't go out undecided. The controls are drawn by CSS, so no text of
 		// theirs gets sent.
-		return rgResponses.join( '<br><br>' ).replace( /&gt;&gt;&gt;[\s\S]*?&lt;&lt;&lt;/g, function( strOptional ) {
+		return rgResponses.join( '<br><br><hr><br>' ).replace( /&gt;&gt;&gt;[\s\S]*?&lt;&lt;&lt;/g, function( strOptional ) {
 			return '<span class="reportOptionalText">' + strOptional +
 				'<span class="reportOptionalControls" contenteditable="false">' +
 					'<span class="reportOptionalKeep" title="Keep this text"></span>' +

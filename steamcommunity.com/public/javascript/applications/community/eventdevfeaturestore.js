@@ -2,7 +2,7 @@
  ****/
 /* Third-party software licenses can be found at licenses.txt */
 import { i as e, o as t, t as n } from "./chunk~f025431ab0.js";
-import { L as r, Pt as i, z as a } from "./chunk~01cfc309bf.js";
+import { It as r, V as i, z as a } from "./chunk~01cfc309bf.js";
 import { t as o } from "./chunk~92931c6310.js";
 import { Fd as s } from "./main.js";
 function c(e, t) {
@@ -58,12 +58,12 @@ function ee(e) {
     ((r = e.charCodeAt(n)), (t = (t << 5) - t + r), (t |= 0));
   return t;
 }
-var h = r.box(void 0);
+var h = a.box(void 0);
 function te() {
   return h.get();
 }
 function ne(e) {
-  a(() => h.set(e));
+  i(() => h.set(e));
 }
 function g() {
   return h.get() || Math.floor(Date.now() / 1e3);
@@ -3742,7 +3742,7 @@ Arguments: ` +
   });
 });
 ie();
-var _ = t(i()),
+var _ = t(r()),
   v = new (class {
     bIncludeFeaturedAsGameSource = !0;
     get nOverrideDateNow() {

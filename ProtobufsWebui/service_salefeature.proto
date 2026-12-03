@@ -44,6 +44,7 @@ message CGameRankings {
 	optional .CRankingCategory linux_ranking = 5;
 	optional .CRankingCategory mac_ranking = 6;
 	optional .CRankingCategory windows_ranking = 7;
+	optional .CRankingCategory steam_machine_ranking = 8;
 }
 
 message CGameSummary {
@@ -63,6 +64,7 @@ message CGameSummary {
 	optional uint32 total_sessions = 14;
 	optional uint32 rtime_release_date = 15;
 	optional uint32 parent_appid = 16;
+	optional bool played_steam_machine = 17;
 }
 
 message CGlobalPercentiles {
@@ -115,6 +117,7 @@ message CPlaytimeRanks {
 	optional uint32 linux_rank = 5;
 	optional uint32 mac_rank = 6;
 	optional uint32 windows_rank = 7;
+	optional uint32 steam_machine_rank = 8;
 }
 
 message CPlaytimeStats {
@@ -133,6 +136,8 @@ message CPlaytimeStats {
 	optional uint32 linux_playtime_percentagex100 = 31;
 	optional uint32 macos_playtime_percentagex100 = 32;
 	optional uint32 windows_playtime_percentagex100 = 33;
+	optional uint32 steam_machine_sessions = 34;
+	optional uint32 steam_machine_playtime_percentagex100 = 35;
 }
 
 message CPlaytimeStreak {

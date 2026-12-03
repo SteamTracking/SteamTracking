@@ -2,11 +2,11 @@
  ****/
 
 import { o as e } from "./chunk~f025431ab0.js";
-import { C as t, G as n, Pt as r, at as i } from "./chunk~01cfc309bf.js";
+import { C as t, It as n, q as r, st as i } from "./chunk~01cfc309bf.js";
 import { t as a } from "./chunk~eefd71512b.js";
 import { u as o } from "./chunk~739842ca30.js";
-import { Ad as s, Au as c, Qd as l, rm as u, ti as d } from "./main.js";
-var f = e(r(), 1),
+import { Ad as s, Au as c, Qd as l, ti as u, vp as d } from "./main.js";
+var f = e(n(), 1),
   p = i(),
   m = f.createContext({
     AddImpression: () => {
@@ -19,13 +19,13 @@ function h() {
 }
 function g(e) {
   let { appID: t, feature: n, depth: r, children: i } = e,
-    a = d(n, r),
+    a = u(n, r),
     o = h(),
-    [l, u] = f.useState(void 0),
+    [l, d] = f.useState(void 0),
     p = f.useCallback(
       (e) => {
         e.isIntersecting &&
-          u((e) => (e?.appID == t && e?.snr == a ? e : { appID: t, snr: a }));
+          d((e) => (e?.appID == t && e?.snr == a ? e : { appID: t, snr: a }));
       },
       [t, a],
     );
@@ -41,13 +41,13 @@ var _ = `minigamev2/itemdefs`,
   v = `appid`,
   y = `editor`;
 function b() {
-  return (typeof self < `u` ? self.origin + `/` : ``) === u.STORE_BASE_URL
-    ? u.STORE_BASE_URL
-    : u.COMMUNITY_BASE_URL;
+  return (typeof self < `u` ? self.origin + `/` : ``) === d.STORE_BASE_URL
+    ? d.STORE_BASE_URL
+    : d.COMMUNITY_BASE_URL;
 }
 async function x(e, t) {
   if (!e) return [];
-  let n = new URLSearchParams({ [v]: String(e), l: u.LANGUAGE });
+  let n = new URLSearchParams({ [v]: String(e), l: d.LANGUAGE });
   t && n.set(y, `1`);
   let r = `${b()}${_}?${n}`,
     i = await fetch(r, { credentials: t ? `include` : `same-origin` });
@@ -65,8 +65,8 @@ function C(e, t) {
   return { queryKey: S(e, t), queryFn: () => x(e, t), enabled: !!e, retry: !1 };
 }
 function w(e, t) {
-  let { data: r } = n(C(e, t));
-  return r;
+  let { data: n } = r(C(e, t));
+  return n;
 }
 function T(e, t, n) {
   let r = w(e, n);
@@ -85,9 +85,9 @@ function E(e) {
     item_title: o,
   } = e;
   if (i && a) {
-    let r = `${u.MEDIA_CDN_COMMUNITY_URL}images/items/${t}/${n}`,
-      o = `${u.MEDIA_CDN_COMMUNITY_URL}images/items/${t}/${a}`,
-      s = `${u.MEDIA_CDN_COMMUNITY_URL}images/items/${t}/${i}`;
+    let r = `${d.MEDIA_CDN_COMMUNITY_URL}images/items/${t}/${n}`,
+      o = `${d.MEDIA_CDN_COMMUNITY_URL}images/items/${t}/${a}`,
+      s = `${d.MEDIA_CDN_COMMUNITY_URL}images/items/${t}/${i}`;
     return (0, p.jsx)(p.Fragment, {
       children: (0, p.jsxs)(`video`, {
         muted: !0,
@@ -99,13 +99,13 @@ function E(e) {
         className: e.videoClassName,
         children: [
           (0, p.jsx)(`source`, { src: o, type: `video/webm` }),
-          !u.IN_CLIENT && (0, p.jsx)(`source`, { src: s, type: `video/mp4` }),
+          !d.IN_CLIENT && (0, p.jsx)(`source`, { src: s, type: `video/mp4` }),
         ],
       }),
     });
   }
   {
-    let i = `${u.MEDIA_CDN_COMMUNITY_URL}images/items/${t}/${n || r}`;
+    let i = `${d.MEDIA_CDN_COMMUNITY_URL}images/items/${t}/${n || r}`;
     return (0, p.jsx)(`img`, { className: e.className, src: i, alt: o });
   }
 }
@@ -131,20 +131,20 @@ function O(e) {
   switch (r.community_class) {
     case 14:
     case 15:
-      s = `${u.COMMUNITY_BASE_URL}my/edit/avatar`;
+      s = `${d.COMMUNITY_BASE_URL}my/edit/avatar`;
       break;
     case 1:
-      s = `${u.COMMUNITY_BASE_URL}my/edit/favoritebadge`;
+      s = `${d.COMMUNITY_BASE_URL}my/edit/favoritebadge`;
       break;
     case 3:
     case 8:
-      s = `${u.COMMUNITY_BASE_URL}my/edit/background`;
+      s = `${d.COMMUNITY_BASE_URL}my/edit/background`;
       break;
     case 13:
-      s = `${u.COMMUNITY_BASE_URL}my/edit/miniprofile`;
+      s = `${d.COMMUNITY_BASE_URL}my/edit/miniprofile`;
       break;
     case 11:
-      s = `${u.COMMUNITY_BASE_URL}chat`;
+      s = `${d.COMMUNITY_BASE_URL}chat`;
   }
   return (0, p.jsxs)(`a`, {
     href: s,

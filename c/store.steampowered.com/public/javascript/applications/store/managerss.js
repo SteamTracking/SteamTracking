@@ -1394,18 +1394,11 @@ var _ = class _ {
     (this.ValidateStoreDefault(_) &&
       ((this.m_defaultAdmin = new _(_)),
       this.m_mapClanAccountToAdmin.set(_.clanid, this.m_defaultAdmin)),
-      this.ValidateWebAPI(_) &&
-        (this.m_transport = _(
-          new _(_.WEBAPI_BASE_URL, _.webapi_token),
-        ).GetServiceTransport()));
+      (this.m_transport = _(new _(_.WEBAPI_BASE_URL)).GetServiceTransport()));
   }
   ValidateStoreDefault(_) {
     let _ = _;
     return _ && typeof _ == `object` && typeof _.clanid == `number`;
-  }
-  ValidateWebAPI(_) {
-    let _ = _;
-    return _ && typeof _.webapi_token == `string`;
   }
   BIsLoggedIn() {
     return _.logged_in;

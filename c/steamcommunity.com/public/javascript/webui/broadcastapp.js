@@ -1,20 +1,5 @@
 import { _ } from "./chunk~f025431ab0.js";
-import {
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-} from "./chunk~d3515eca4e.js";
+import { _, _, _, _, _, _, _, _, _, _, _, _, _ } from "./chunk~d3515eca4e.js";
 import {
   _,
   _,
@@ -373,8 +358,7 @@ var _ = class extends _.Component {
   _([_], _.prototype, `ToggleTheaterMode`, null),
   (_ = _([_], _)));
 function _() {
-  let _ = _(`loyalty_webapi_token`, `application_config`);
-  return _(new _(_.WEBAPI_BASE_URL, _));
+  return _(new _(_.WEBAPI_BASE_URL));
 }
 function _(_) {
   let { children: _ } = _,

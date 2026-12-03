@@ -257,7 +257,7 @@ function OnUnpackGiftResults( gidGift, packageid, packagename, transport )
 		}
 
 		if ( $('gift_unpack_install_packagename') )
-			$('gift_unpack_install_packagename').update( packagename );
+			$('gift_unpack_install_packagename').textContent = packagename;
 
 		showContentAsModal( 'gift_modal', $('gift_unpack_install_modal') );
 		RefreshNotificationArea();

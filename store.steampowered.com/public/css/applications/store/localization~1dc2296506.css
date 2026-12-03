@@ -1049,25 +1049,26 @@
   color: #fff;
 }
 .KI5YLGnRg58- {
-  background: radial-gradient(70% 100vh, #051d00 30%, #0d4e00 77%) 0 0/100%;
+  background: radial-gradient(70% 50% at 100% 100vh, #071005 30%, #193b12 77%) 0
+    0/100%;
   animation: 2s cubic-bezier(0.075, 0.82, 0.165, 1) forwards _4cgyZKApV2I-;
 }
 .CqM-LEC78bM- {
   background: radial-gradient(
     108.31% 162.89% at 18.99% -21.75%,
-    #56a628 0%,
+    #589c30 0%,
     #8fb100 52.6%
   );
 }
 .CqM-LEC78bM- .HCDmtyrnNyk- {
-  background: linear-gradient(135deg, #56a628 0%, #8fb100 100%);
+  background: linear-gradient(135deg, #589c30 0%, #8fb100 100%);
 }
 .ainB07v6xYw- {
   background: radial-gradient(
     94.31% 143.89% at 2.99% -1.75%,
-    #56a628 0%,
-    #051d00 52.6%,
-    #887176
+    #589c30 0%,
+    #071005 52.6%,
+    #7a8872
   );
 }
 .ainB07v6xYw- .UIZG1JdeJWA- {
@@ -1087,20 +1088,20 @@
   color: #ceff00;
 }
 .fpfE8UBNBx4-:first-child ._5xjqGvQD4NI- {
-  background: radial-gradient(140% 150% at 70% 100%, #051d00 10%, #0d4e00 70%);
+  background: radial-gradient(140% 150% at 70% 100%, #071005 10%, #193b12 70%);
 }
 .fpfE8UBNBx4-:nth-child(2) ._5xjqGvQD4NI-,
 .fpfE8UBNBx4-:nth-child(3) ._5xjqGvQD4NI- {
-  background: radial-gradient(140% 150% at 70% 100%, #2b511f 10%, #051d00 70%);
+  background: radial-gradient(140% 150% at 70% 100%, #2b511f 10%, #071005 70%);
 }
 .fpfE8UBNBx4-:nth-child(4) ._5xjqGvQD4NI-,
 .fpfE8UBNBx4-:nth-child(5) ._5xjqGvQD4NI-,
 .fpfE8UBNBx4-:nth-child(6) ._5xjqGvQD4NI- {
   background: radial-gradient(
     182.31% 199.89% at 90.99% 107.25%,
-    #56a628 10%,
-    #887176 70%,
-    #051d00 120%
+    #589c30 10%,
+    #7a8872 70%,
+    #071005 120%
   );
 }
 .fpfE8UBNBx4-:nth-child(4) ._5xjqGvQD4NI- .CmVvgSbEapY-,
@@ -1111,7 +1112,7 @@
   mask: radial-gradient(100% 100% at 50% 55%, #000 30%, #0000 75%);
 }
 .CnfvMPlmmpM- {
-  background: #56a628;
+  background: #589c30;
 }
 ._7C9LYP7JHOQ- .QQCYDEXSM-4- {
   filter: blur(160px);
@@ -1131,7 +1132,7 @@
   background: radial-gradient(
     128.31% 109.89% at 83.99% 104.25%,
     #000 10%,
-    #051d00 120%
+    #071005 120%
   );
 }
 .iXgPqzzFsyU- {
@@ -1149,15 +1150,15 @@
   }
 }
 .JR2K1LUZovU- {
-  background: radial-gradient(#56a628 0%, #051d00 40%) 0 0/300% 200%;
+  background: radial-gradient(#589c30 0%, #071005 40%) 0 0/300% 200%;
   animation: 15s infinite AMDZ7B5c7GE-;
 }
 .TKe0kUd-IAQ- {
   background: radial-gradient(
     125% 125% at -8%,
-    #56a628 10%,
+    #589c30 10%,
     #051d00 50%,
-    #0d4e00 100%
+    #193b12 100%
   );
 }
 .TKe0kUd-IAQ- .VKG9VOOWjeE- span {
@@ -1166,10 +1167,10 @@
 .cRMNls0uiJg- path,
 .JXhk-9mvYU4- path,
 .gVQaeaw9R2A- path {
-  fill: #56a628;
+  fill: #589c30;
 }
 .wV1aU4hk-TM- .ybIeGzi64iY-.tt-8Qu2wjFA- {
-  background: linear-gradient(90deg, #8fb100 0%, #56a628 90%);
+  background: linear-gradient(90deg, #8fb100 0%, #589c30 90%);
 }
 .wV1aU4hk-TM- .hlUUci1RLzo- div:first-of-type {
   background-color: #34f3fe;
@@ -1243,7 +1244,7 @@
     url(../../../images/applications/store/steam_logo_offset.png?v=valveisgoodatcaching);
 }
 .ZXpDLqvCiwg- {
-  background: #56a628;
+  background: #589c30;
   border-radius: 2px;
   margin: 0 auto;
   padding: 8px;
@@ -1254,7 +1255,7 @@
   color: #fff;
 }
 .TE0FDkdJ0U8-.-uHMJlzrDZU- {
-  background: linear-gradient(-23deg, #000 0%, #0d4e00 70%, #177100 98%);
+  background: linear-gradient(-23deg, #000 0%, #193b12 70%, #26561a 98%);
 }
 .TE0FDkdJ0U8-.-uHMJlzrDZU- .IaRit5laRpE- {
   color: #65e234;
@@ -1282,11 +1283,11 @@
 .TE0FDkdJ0U8-.-uHMJlzrDZU- .MZFmIrZHoP8- {
   color: #f1f1f1;
   letter-spacing: 1px;
-  background: linear-gradient(135deg, #2b511f 0%, #56a628 100%);
+  background: linear-gradient(135deg, #2b511f 0%, #589c30 100%);
   font-weight: 600;
 }
 .TE0FDkdJ0U8-.-uHMJlzrDZU- .MZFmIrZHoP8-:hover {
-  background: linear-gradient(135deg, #2b511f 0%, #56a628 100%);
+  background: linear-gradient(135deg, #2b511f 0%, #589c30 100%);
   box-shadow: 2px 2px 10px #0000004d;
 }
 .TE0FDkdJ0U8-.-uHMJlzrDZU- ._--D14AFdMzA- {
@@ -1300,7 +1301,7 @@
   font-size: 20px;
 }
 .gOiP2VKefck- {
-  background: #56a628;
+  background: #589c30;
   border-radius: 2px;
   padding: 8px;
   font-size: 14px;

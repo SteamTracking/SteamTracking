@@ -23044,8 +23044,7 @@ var _ = class _ {
       _.IN_STEAMUI || (this.ReadInitialPayload(), this.SetUpWebAPIInterface()));
   }
   SetUpWebAPIInterface() {
-    let _ = _(`faqstore`, `application_config`)?.webapi_token;
-    this.m_steamInterface = _(new _(_.WEBAPI_BASE_URL, _));
+    this.m_steamInterface = _(new _(_.WEBAPI_BASE_URL));
   }
   ReadInitialPayload() {
     let _ = _(`faqstore`, `application_config`);
@@ -79365,6 +79364,11 @@ var _ = class _ extends _.Message {
               _: _.readUint32,
               _: _.writeUint32,
             },
+            device_identifier: {
+              _: 5,
+              _: _.readString,
+              _: _.writeString,
+            },
           },
         }),
         _.sm_m
@@ -79781,14 +79785,15 @@ async function _(_) {
     );
   }
 }
-async function _(_, _, _) {
+async function _(_, _, _, _) {
   let _, _;
   try {
     let _ = _.Init(_);
     (_.Body().set_sms_code(_),
       _.Body().set_generate_new_token(!0),
       _.Body().set_version(_),
-      _.Body().set_caller_version(_));
+      _.Body().set_caller_version(_),
+      _ && _.Body().set_device_identifier(_));
     let _ = await _.RemoveAuthenticatorViaChallengeContinue(_, _);
     _ = _.GetEResult();
     let _ = _.Body().replacement_token();
@@ -80244,12 +80249,12 @@ var _ = class extends _ {
       (this.m_eMoveResult = void 0),
       (this.m_eStatus = 8));
   }
-  async FinishMoveAuthenticator(_, _) {
+  async FinishMoveAuthenticator(_, _, _) {
     _(
       !!this.m_weakAuthWebInterface,
       `Finishing authenticator move before StartMoveAuthenticator`,
     );
-    let _ = await _(this.m_weakAuthWebInterface.GetServiceTransport(), _, _);
+    let _ = await _(this.m_weakAuthWebInterface.GetServiceTransport(), _, _, _);
     switch (((this.m_eMoveResult = _.eResult), _.eNextStep)) {
       case _.MoveComplete:
         ((this.m_replacementAuthenticator = _.guardData),

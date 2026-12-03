@@ -1,24 +1,24 @@
 /**** (c) Valve Corporation. Use is governed by the terms of the Steam Subscriber Agreement http://store.steampowered.com/subscriber_agreement/.
  ****/
 /* Third-party software licenses can be found at licenses.txt */
-import { Mt as e, Pt as t, kt as n, nt as r } from "./chunk~de7f2df91c.js";
+import { At as e, cn as t, on as n, rn as r } from "./chunk~de7f2df91c.js";
 import { t as i } from "./chunk~92931c6310.js";
 import { i as a, n as o, r as s, t as c } from "./chunk~521597d5f9.js";
 import { t as l } from "./chunk~f3a565e188.js";
-var u = n((t, n, r) => {
-  (function (e, r) {
-    typeof t == `object` && n !== void 0
-      ? (n.exports = r())
+var u = r((e, t, r) => {
+  (function (n, r) {
+    typeof e == `object` && t !== void 0
+      ? (t.exports = r())
       : typeof define == `function` && define.amd
         ? define(r)
-        : (e.moment = r());
+        : (n.moment = r());
   })(r, function () {
-    var t;
+    var e;
     function r() {
-      return t.apply(null, arguments);
+      return e.apply(null, arguments);
     }
-    function i(e) {
-      t = e;
+    function i(t) {
+      e = t;
     }
     function a(e) {
       return (
@@ -1420,15 +1420,15 @@ Arguments: ` +
     function Fn(e) {
       return typeof e == `string` && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(e);
     }
-    function In(t) {
+    function In(e) {
       var r = null,
         i,
         a;
-      if (s(B, t)) return B[t];
-      if (((a = Nn(t)), s(B, a))) return B[a];
-      if (n !== void 0 && n && n.exports && Fn(a))
+      if (s(B, e)) return B[e];
+      if (((a = Nn(e)), s(B, a))) return B[a];
+      if (t !== void 0 && t && t.exports && Fn(a))
         try {
-          ((r = jn._abbr), (i = e), i(`./locale/` + a), V(r));
+          ((r = jn._abbr), (i = n), i(`./locale/` + a), V(r));
         } catch {
           B[a] = null;
         }
@@ -3675,7 +3675,7 @@ Arguments: ` +
   });
 });
 u();
-var d = t(r()),
+var d = t(e()),
   f = new (class {
     bIncludeFeaturedAsGameSource = !0;
     get nOverrideDateNow() {

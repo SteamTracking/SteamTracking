@@ -2,16 +2,16 @@
  ****/
 
 import {
-  Pt as e,
-  S as t,
+  At as e,
+  Q as t,
   W as n,
-  g as r,
-  k as i,
-  nt as a,
-  r as o,
-  w as s,
+  X as r,
+  cn as i,
+  j as a,
+  rt as o,
+  vt as s,
 } from "./chunk~de7f2df91c.js";
-import { Et as c, Mt as l, P as u, it as d } from "./chunk~bd90a5fce7.js";
+import { I as c, Ot as l, Pt as u, ot as d } from "./chunk~25a6634263.js";
 import { n as f } from "./chunk~68b7e78d68.js";
 import {
   Bt as p,
@@ -49,8 +49,8 @@ import { r as ae } from "./chunk~8681f5c764.js";
 import { n as oe, t as se } from "./chunk~95ecbf576c.js";
 /* empty css                                     */ import { r as ce } from "./chunk~d382bdf2cf.js";
 import { t as L } from "./chunk~74d773532d.js";
-var R = e(a(), 1),
-  le = e(l(), 1),
+var R = i(e(), 1),
+  le = i(u(), 1),
   ue = `hYGYOUjTOx4-`;
 function de() {
   return !(
@@ -65,7 +65,7 @@ async function fe() {
       await v(() => import(`./chunk~952edc70be.js`), [], import.meta.url)
     ).apply();
 }
-var z = n();
+var z = s();
 fe();
 function pe(e) {
   let [t, n] = D(e, `-`);
@@ -294,13 +294,13 @@ function H(e) {
       dismissOnClick: a,
       menuTarget: o,
       className: s,
-      children: l,
+      children: c,
       renderWhenClosed: u = !0,
       ...d
     } = e,
     { isShowingMenu: f, triggerProps: p, menuProps: m, closeMenu: h } = B(e),
     v = R.useRef(null),
-    y = c(v, o.props.navRef),
+    y = l(v, o.props.navRef),
     b = R.useRef(null);
   return (
     R.useEffect(() => {
@@ -324,7 +324,7 @@ function H(e) {
           onCancel: h,
           onFocusWithin: (e) => !e && h(),
           childFocusDisabled: !f,
-          children: (0, z.jsx)(_, { children: (u || f) && l }),
+          children: (0, z.jsx)(_, { children: (u || f) && c }),
         }),
       ],
     })
@@ -333,28 +333,28 @@ function H(e) {
 var U = (function (e) {
   return ((e.k_FreeToPlay = `freetoplay`), (e.k_Free = `free`), e);
 })({});
-function me(e, n) {
+function me(e, t) {
   return O({
-    mutationKey: [`settofree`, n],
+    mutationKey: [`settofree`, t],
     mutationFn: async (i) => {
       let { displayOption: a, fnOnStoreSaveSucceed: o } = i;
-      if (!e || !n) throw Error(`Invalid parameters provided`);
+      if (!e || !t) throw Error(`Invalid parameters provided`);
       {
-        let n = new FormData();
+        let t = new FormData();
         if (
-          (n.set(`sessionid`, t()),
-          n.set(`appid`, `` + e),
-          n.set(
+          (t.set(`sessionid`, r()),
+          t.set(`appid`, `` + e),
+          t.set(
             `displaytext`,
             a == U.k_Free
               ? `#PurchaseButton_Free`
               : `#PurchaseButton_FreeToPlay`,
           ),
           !(
-            await fetch(`${r.PARTNER_BASE_URL}store/ajaxupdatef2pstore`, {
+            await fetch(`${n.PARTNER_BASE_URL}store/ajaxupdatef2pstore`, {
               method: `POST`,
               credentials: `include`,
-              body: n,
+              body: t,
             })
           ).ok)
         )
@@ -364,18 +364,18 @@ function me(e, n) {
       {
         let e = new FormData();
         if (
-          (e.set(`sessionid`, t()),
+          (e.set(`sessionid`, r()),
           e.set(`action`, `save`),
           e.set(`billing_type`, `12`),
           !(
-            await fetch(`${r.PARTNER_BASE_URL}store/ajaxpackagesave/${n}`, {
+            await fetch(`${n.PARTNER_BASE_URL}store/ajaxpackagesave/${t}`, {
               method: `POST`,
               credentials: `include`,
               body: e,
             })
           ).ok)
         )
-          throw Error(L.Localize(`#FreeOnDemand_Package_Error`, n));
+          throw Error(L.Localize(`#FreeOnDemand_Package_Error`, t));
       }
     },
   });
@@ -383,7 +383,7 @@ function me(e, n) {
 function he(e) {
   let { strButtonOverride: t, appids: n, nPackageID: r, onClick: i } = e,
     a = W(),
-    [o, s, c] = u();
+    [o, s, l] = c();
   return (0, z.jsxs)(z.Fragment, {
     children: [
       (0, z.jsx)(x, {
@@ -402,15 +402,15 @@ function he(e) {
         active: o,
         children:
           a && n && n.length == 1
-            ? (0, z.jsx)(ge, { closeModal: c, nPackageID: r, nAppID: n[0] })
-            : (0, z.jsx)(_e, { closeModal: c }),
+            ? (0, z.jsx)(ge, { closeModal: l, nPackageID: r, nAppID: n[0] })
+            : (0, z.jsx)(_e, { closeModal: l }),
       }),
     ],
   });
 }
 function ge(e) {
   let { closeModal: t, nAppID: n, nPackageID: r } = e,
-    [a, o] = (0, R.useState)(U.k_FreeToPlay),
+    [i, a] = (0, R.useState)(U.k_FreeToPlay),
     s = me(n, r),
     c = oe();
   return c.bLoading
@@ -419,7 +419,7 @@ function ge(e) {
         strDialogTitle: L.Localize(`#FreeOnDemand_Title`),
         closeModal: () => {
           (window.location.replace(
-            `${i.PARTNER_BASE_URL}store/packagelanding/${r}`,
+            `${o.PARTNER_BASE_URL}store/packagelanding/${r}`,
           ),
             t());
         },
@@ -434,7 +434,7 @@ function ge(e) {
             (c.fnSetLoading(!0),
               c.fnSetThrobber(L.Localize(`#FreeOnDemand_Convert_Store`)),
               await s.mutateAsync({
-                displayOption: a,
+                displayOption: i,
                 fnOnStoreSaveSucceed: () => {
                   c.fnSetThrobber(L.Localize(`#FreeOnDemand_Convert_Package`));
                 },
@@ -464,13 +464,13 @@ function ge(e) {
                 background: `greyneutral-6`,
                 radius: `sm`,
                 children: (0, z.jsx)(ne, {
-                  value: a,
+                  value: i,
                   options: [U.k_FreeToPlay, U.k_Free],
                   getOptionLabel: (e) =>
                     e == U.k_Free
                       ? L.Localize(`#FreeOnDemand_Radio_Free`)
                       : L.Localize(`#FreeOnDemand_Radio_FreeToPlay`),
-                  onValueChange: o,
+                  onValueChange: a,
                 }),
               }),
             ],
@@ -480,7 +480,7 @@ function ge(e) {
 }
 function _e(e) {
   let { closeModal: t } = e,
-    n = `${i.SUPPORT_BASE_URL}wizard/HelpWithPublishing?issueid=915`;
+    n = `${o.SUPPORT_BASE_URL}wizard/HelpWithPublishing?issueid=915`;
   return (0, z.jsxs)(T, {
     strTitle: L.Localize(`#FreeOnDemand_Title`),
     strDescription: L.Localize(`#FreeOnDemand_Desc_NotPermitted`),
@@ -498,7 +498,7 @@ function _e(e) {
   });
 }
 function W() {
-  let [e] = (0, R.useState)(s(`bCanSetFree`, `application_config`));
+  let [e] = (0, R.useState)(t(`bCanSetFree`, `application_config`));
   return e;
 }
 var ve = `_3K6UndZwcp4-`,
@@ -522,7 +522,7 @@ function Te(e) {
           children: (0, z.jsx)(`span`, { children: t }),
         }),
         (0, z.jsx)(`div`, {
-          className: o(G, `DialogDropDown_Arrow`),
+          className: a(G, `DialogDropDown_Arrow`),
           children: (0, z.jsx)(h, {}),
         }),
       ],
@@ -546,7 +546,7 @@ function Ee(e) {
       fnOnUpdate: n,
       strDescription: r,
       bCanSetToFree: i,
-      nPackageID: a,
+      nPackageID: o,
       onSelect: s,
       appids: c,
     } = e,
@@ -570,7 +570,7 @@ function Ee(e) {
               {
                 className: `X6JiGhh9z-Y-`,
                 children: (0, z.jsx)(he, {
-                  nPackageID: a,
+                  nPackageID: o,
                   strButtonOverride: L.Localize(`#FreeOnDemand_InlineOption`),
                   appids: c,
                 }),
@@ -584,7 +584,7 @@ function Ee(e) {
                 onClick: () => {
                   (s(), n(e));
                 },
-                className: o({ [Se]: !0, [Ce]: u == e }),
+                className: a({ [Se]: !0, [Ce]: u == e }),
                 children: f(e, 1),
               },
               e,
@@ -618,12 +618,12 @@ function Be(e) {
     {
       nPriceInCents: r,
       nPublishedPriceInCents: i,
-      nProposedPriceInCents: a,
+      nProposedPriceInCents: o,
       nSuggestedPriceInCents: s,
       fnSetPrice: c,
     } = P(t, n),
     { nPriceInCents: l } = P(t, `USD`),
-    u = !!a && (!i || a != i),
+    u = !!o && (!i || o != i),
     d = F(t),
     f = d && $(d.rtSubmitted),
     { data: p } = ce(d?.submitterID),
@@ -649,7 +649,7 @@ function Be(e) {
                   children: I(i, n).join(``),
                 }),
                 (0, z.jsx)(y, {
-                  className: o(`-SR0r-VcbgY-`, i == r && `_0TfgESjlOKw-`),
+                  className: a(`-SR0r-VcbgY-`, i == r && `_0TfgESjlOKw-`),
                   onClick: () => c(i),
                   bDisabled: i == r,
                   toolTipContent: b(`#PricingDashboard_UseThisOldPrice_ttip`),
@@ -675,12 +675,12 @@ function Be(e) {
                 }),
                 (0, z.jsx)(`div`, {
                   className: `COSWR-duOjY-`,
-                  children: I(a, n).join(``),
+                  children: I(o, n).join(``),
                 }),
                 (0, z.jsx)(y, {
-                  className: o(`-SR0r-VcbgY-`, a == r && `_0TfgESjlOKw-`),
-                  onClick: () => c(a),
-                  bDisabled: a == r,
+                  className: a(`-SR0r-VcbgY-`, o == r && `_0TfgESjlOKw-`),
+                  onClick: () => c(o),
+                  bDisabled: o == r,
                   toolTipContent: b(`#PricingDashboard_UseThisNewPrice_ttip`),
                   children: b(`#PricingDashboard_UseThisPrice_Button`),
                 }),
@@ -706,7 +706,7 @@ function Be(e) {
                   children: I(s, n).join(``),
                 }),
                 (0, z.jsx)(y, {
-                  className: o(`-SR0r-VcbgY-`, s == r && `_0TfgESjlOKw-`),
+                  className: a(`-SR0r-VcbgY-`, s == r && `_0TfgESjlOKw-`),
                   onClick: () => c(s),
                   bDisabled: s == r,
                   toolTipContent: b(`#PricingDashboard_UseThisNewPrice_ttip`),
@@ -809,7 +809,7 @@ function Z(e, t) {
       nPriceInCents: n,
       nPublishedPriceInCents: r,
       nProposedPriceInCents: i,
-      nMinPriceInCents: a,
+      nMinPriceInCents: o,
       nMaxPriceInCents: s,
       nMaxDiscountPercentage: c,
       nSuggestedPriceInCents: l,
@@ -817,7 +817,7 @@ function Z(e, t) {
     u = F(e),
     d = t == `USD`,
     f = n != (i ?? r),
-    p = n < a,
+    p = n < o,
     m = !!s && n > s,
     h = !!l && n > l * 2.25,
     g = !!l && n < l * 0.5,
@@ -829,7 +829,7 @@ function Z(e, t) {
     : p && !f
       ? (y = b(`#PricingDashboard_PriceTooLow_Grandfathered`))
       : p
-        ? (y = b(`#PricingDashboard_PriceTooLow`, I(a, t).join(``)))
+        ? (y = b(`#PricingDashboard_PriceTooLow`, I(o, t).join(``)))
         : h
           ? (y = b(
               `#PricingDashboard_PriceMuchHigherThanMethod`,
@@ -857,7 +857,7 @@ function Z(e, t) {
     C = x || S || _,
     w = !f && !!i && (!r || i != r),
     T = u?.eState == 4,
-    E = o(
+    E = a(
       De,
       d && `_2jxaWr3nXmY-`,
       f && `_-58NL0goqOE-`,
@@ -882,19 +882,19 @@ function Q(e) {
   let { nPriceInCents: t, nSavedPriceInCents: n } = e,
     r = null,
     i = null,
-    a = null,
+    o = null,
     s = null;
-  if (!n) ((r = b(`#PricingDashboard_PriceIsNew_Short`)), (s = o(Pe)));
+  if (!n) ((r = b(`#PricingDashboard_PriceIsNew_Short`)), (s = a(Pe)));
   else {
     let e = Math.ceil((100 * (t - n)) / n),
       c = t > n;
-    ((a = b(
+    ((o = b(
       c
         ? `#PricingDashboard_PriceIncreaseBy`
         : `#PricingDashboard_PriceLowerBy`,
       e + `%`,
     )),
-      (s = o(Ne, c && `JsrDuEwdS04-`)),
+      (s = a(Ne, c && `JsrDuEwdS04-`)),
       (i = (0, z.jsx)(`div`, {
         className: Ie,
         children: (0, z.jsx)(w, { angle: c ? 0 : 180 }),
@@ -904,7 +904,7 @@ function Q(e) {
   return (0, z.jsxs)(y, {
     className: s,
     strTooltipClassname: J,
-    toolTipContent: a,
+    toolTipContent: o,
     direction: `top`,
     children: [i, r],
   });

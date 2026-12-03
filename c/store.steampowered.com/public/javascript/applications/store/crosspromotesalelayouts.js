@@ -8,7 +8,7 @@ import { _ } from "./chunk~7b4b9eb713.js";
 import { _ } from "./chunk~618fb52a90.js";
 import { _ } from "./chunk~e70aabe4d7.js";
 import { _ } from "./chunk~710e3cfd2f.js";
-import { _, _, _, _, _, _, _, _, _, _, _, _, _, _, _ } from "./main.js";
+import { _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _ } from "./main.js";
 var _ = _(_(), 1);
 function _(_, _) {
   return !_ || _.startsWith(`https://`) || _.startsWith(`http://`)
@@ -319,6 +319,7 @@ function _(_) {
     children: (0, _.jsx)(_, {
       saleEvent: _,
       bShowExploreHint: _,
+      strCreatorSubtitle: _.default_subtitle ? _(_.default_subtitle) : void 0,
       bExploreHintInHeading: _,
       strExploreLabel: _(_),
       children: (0, _.jsx)(_, {
@@ -407,7 +408,7 @@ function _(_) {
         ],
       }),
       (0, _.jsxs)(`div`, {
-        className: _(_, _ && `-NAWu4CYrl8-`),
+        className: _,
         children: [
           _ &&
             _ &&
@@ -419,6 +420,22 @@ function _(_) {
                 src: _,
                 alt: ``,
               }),
+            }),
+          _ &&
+            _ &&
+            (0, _.jsxs)(`div`, {
+              className: `_6jMisrq5Zfo-`,
+              children: [
+                (0, _.jsx)(`div`, {
+                  className: `XBv92QzB8Xc-`,
+                  children: _(_),
+                }),
+                _.strCreatorSubtitle &&
+                  (0, _.jsx)(`div`, {
+                    className: `_6iUHDist0Jc-`,
+                    children: _.strCreatorSubtitle,
+                  }),
+              ],
             }),
           !_ &&
             (0, _.jsxs)(`div`, {
@@ -447,7 +464,6 @@ function _(_) {
               ],
             }),
           _ &&
-            !_ &&
             !_ &&
             !_ &&
             (0, _.jsx)(_, {
@@ -493,7 +509,6 @@ function _(_) {
         ],
       }),
       _ &&
-        !_ &&
         !_ &&
         (0, _.jsx)(`div`, {
           className: _(`T1fHkhyvNkM-`, _ && `SAqjQ-F71kA-`),
@@ -606,6 +621,29 @@ var _ = {
   strSignedIn: `#Sale_CrossPromoSale_RecommendedFromEvent`,
   strSignedOut: `#Sale_CrossPromoSale_RecommendedFromEvent_notloggedin`,
 };
+function _(_) {
+  let _ = _[0];
+  if (_?.eCreatorRole && _.every((_) => !!_?.eCreatorRole))
+    return _.length > 1
+      ? _(
+          `#Sale_CrossPromoCreator_Heading_${_.logged_in ? `Recommended_` : ``}Several`,
+        )
+      : (0, _.jsx)(`div`, {
+          children: _(_),
+        });
+}
+function _(_) {
+  let _ = _.logged_in ? `Recommended_` : ``,
+    _ = _.strSaleURL
+      ? (0, _.jsx)(_, {
+          url: _.strSaleURL,
+          className: _,
+          bFocusable: !1,
+          children: _.strName,
+        })
+      : _.strName;
+  return _(`#Sale_CrossPromoCreator_Heading_${_}${_.eCreatorRole}`, _);
+}
 function _(_) {
   return _(
     _

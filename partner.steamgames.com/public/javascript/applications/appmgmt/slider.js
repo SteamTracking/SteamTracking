@@ -2,21 +2,21 @@
  ****/
 
 import {
-  Dt as e,
-  Pt as t,
-  W as n,
-  X as r,
-  nt as i,
+  At as e,
+  cn as t,
+  tn as n,
+  vt as r,
+  wt as i,
 } from "./chunk~de7f2df91c.js";
 import { n as a, o } from "./chunk~5f339e9a5f.js";
 import { t as s } from "./chunk~0c46413ed4.js";
-var c = t(i(), 1),
+var c = t(e(), 1),
   l = `_0hkFFtEKd8o-`,
   u = `_7oKujRBWBjo-`,
   d = `SfXKOOd0Sto-`,
   f = `KqhOexCat44-`,
   p = `GQmysqJfjG0-`,
-  m = n(),
+  m = r(),
   h = Object.assign(g, { Root: y, Track: C, Range: w, Handle: T });
 function g(e) {
   let { value: t, onValueChange: n, onValueSettled: r, min: i, ...a } = e,
@@ -146,12 +146,12 @@ function C(e) {
   let { render: t, ...n } = e;
   return s(t, (0, m.jsx)(`div`, { className: d }), n, void 0);
 }
-function w(t) {
-  let { start: n, end: r, render: i } = t,
+function w(e) {
+  let { start: t, end: r, render: i } = e,
     a = (0, c.useContext)(v);
-  e(a, `SliderRange must be used within a SliderRoot!`);
+  n(a, `SliderRange must be used within a SliderRoot!`);
   let { min: o, max: l } = a,
-    u = O(n, o, l),
+    u = O(t, o, l),
     d = 100 - O(r, o, l);
   return s(
     i,
@@ -163,10 +163,10 @@ function w(t) {
     void 0,
   );
 }
-function T(t) {
-  let { render: n } = t,
+function T(e) {
+  let { render: t } = e,
     r = (0, c.useContext)(v);
-  e(r, `SliderHandle must be used within a SliderRoot!`);
+  n(r, `SliderHandle must be used within a SliderRoot!`);
   let {
       min: i,
       max: a,
@@ -228,20 +228,20 @@ function T(t) {
     tabIndex: 0,
     onKeyDown: C,
   };
-  return s(n, (0, m.jsx)(`span`, { className: p, style: S }), w, {
+  return s(t, (0, m.jsx)(`span`, { className: p, style: S }), w, {
     value: l[_],
     bDragActive: r.bDragActive,
   });
 }
 function E(e, t, n) {
   if (t[0] === t[1] || n[0] === n[1]) return n[0];
-  let i = ((n[1] - n[0]) / (t[1] - t[0])) * (e - t[0]) + n[0];
-  return r(i, n[0], n[1]);
+  let r = ((n[1] - n[0]) / (t[1] - t[0])) * (e - t[0]) + n[0];
+  return i(r, n[0], n[1]);
 }
 function D(e) {
-  let { value: t, min: n, max: i, step: a } = e,
+  let { value: t, min: n, max: r, step: a } = e,
     o = Math.round((t - n) / a) / (1 / a);
-  return r(o + n, n, i);
+  return i(o + n, n, r);
 }
 function O(e, t, n) {
   return ((e - t) / (n - t)) * 100;

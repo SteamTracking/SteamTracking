@@ -8,10 +8,8 @@ const __vite__mapDeps = (
       "./chunk~9e91add775.js",
       "./chunk~de7f2df91c.js",
       "./chunk~1fa4b8f2ff.js",
-      "./chunk~bd90a5fce7.js",
-      "./chunk~44f252525d.js",
-      "./chunk~96e60d7578.js",
       "./chunk~25a6634263.js",
+      "./chunk~44f252525d.js",
       "../../../css/applications/appmgmt/chunk~1fc66b8190.css",
       "./chunk~fa5480ab25.js",
       "./chunk~ede3e357a2.js",
@@ -29,13 +27,13 @@ const __vite__mapDeps = (
 ) => i.map((i) => d[i]);
 
 import {
-  Pt as e,
-  W as t,
-  k as n,
-  nt as r,
-  r as i,
+  At as e,
+  cn as t,
+  j as n,
+  rt as r,
+  vt as i,
 } from "./chunk~de7f2df91c.js";
-import { P as a, ot as o } from "./chunk~bd90a5fce7.js";
+import { I as a, ct as o } from "./chunk~25a6634263.js";
 import {
   Gt as s,
   Ht as c,
@@ -94,13 +92,13 @@ import {
 } from "./chunk~55bac8fc8b.js";
 import { dt as ge, h as _e, n as ve, pt as ye } from "./chunk~cb393b4e7b.js";
 import { t as be } from "./chunk~74d773532d.js";
-var V = e(r(), 1),
-  H = t(),
+var V = t(e(), 1),
+  H = i(),
   U = V.lazy(() =>
     p(
       () => import(`./chunk~9e91add775.js`),
       __vite__mapDeps([
-        0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19,
+        0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17,
       ]),
       import.meta.url,
     ),
@@ -120,14 +118,14 @@ var V = e(r(), 1),
   Te = `HWOMrzWN1Tc-`,
   G = `Bj-cDAje8jA-`;
 function Ee(e) {
-  let { closeModal: t, fnOnApply: r, singlePackage: i } = e,
+  let { closeModal: t, fnOnApply: n, singlePackage: i } = e,
     a = ne();
   return (0, H.jsxs)(S, {
     closeModal: t,
     bAlertDialog: !0,
     strTitle: be.Localize(`#PricingDashboard_ApplyConversion_Method`),
     onOK: () => {
-      (a(), r && r());
+      (a(), n && n());
     },
     strOKButtonText: g(
       i
@@ -143,7 +141,7 @@ function Ee(e) {
       }),
       (0, H.jsx)(`br`, {}),
       (0, H.jsx)(`a`, {
-        href: n.PARTNER_BASE_URL + `doc/store/pricing#5`,
+        href: r.PARTNER_BASE_URL + `doc/store/pricing#5`,
         target: `_blank`,
         children: g(`#PricingDashboard_ApplyGuidelines_Link`),
       }),
@@ -166,8 +164,8 @@ function Ee(e) {
 var De = `CTciUzDmA1I-`,
   K = new u(`price-grid-cell-popout-elements`);
 function q(e) {
-  let { hoverKey: t, className: n, renderHover: r } = e,
-    a = i(De, n),
+  let { hoverKey: t, className: r, renderHover: i } = e,
+    a = n(De, r),
     o = V.useRef(void 0),
     s = V.useCallback(() => {
       K.HideElement(o.current.ownerDocument, t);
@@ -184,7 +182,7 @@ function q(e) {
         bEnablePointerEvents: !0,
         nBodyDistance: 0,
         onClick: s,
-        children: r(),
+        children: i(),
       });
       K.ShowElement(o.current.ownerDocument, n, t);
     },
@@ -256,32 +254,32 @@ function Z(e) {
 }
 function ft(e) {
   let { override: t } = e,
-    { packageID: n, strPriceKey: r, nPriceInCents: a, nOldPriceInCents: o } = t,
-    s = j(n),
-    [c, l, u] = R(o, r),
-    [d, f, p] = R(a, r),
-    h = z(r),
-    { nMinPriceInCents: g, nMaxPriceInCents: _ } = I(n, r),
+    { packageID: r, strPriceKey: i, nPriceInCents: a, nOldPriceInCents: o } = t,
+    s = j(r),
+    [c, l, u] = R(o, i),
+    [d, f, p] = R(a, i),
+    h = z(i),
+    { nMinPriceInCents: g, nMaxPriceInCents: _ } = I(r, i),
     v = a < g || (!!_ && a > _);
   return (0, H.jsxs)(`div`, {
-    className: i(qe),
+    className: n(qe),
     children: [
       (0, H.jsx)(m, {
         toolTipContent: h,
         direction: `top`,
         className: Ze,
         strTooltipClassname: ot,
-        children: r,
+        children: i,
       }),
       (0, H.jsx)(m, {
-        toolTipContent: `${n}: ${s}`,
+        toolTipContent: `${r}: ${s}`,
         direction: `overlay`,
         className: Je,
         strTooltipClassname: ot,
         children: s,
       }),
       v
-        ? (0, H.jsx)(fe, { packageID: n, strPriceKey: r })
+        ? (0, H.jsx)(fe, { packageID: r, strPriceKey: i })
         : (0, H.jsx)(pe, { nPriceInCents: a, nSavedPriceInCents: o }),
       (0, H.jsxs)(`div`, {
         className: Ge,
@@ -485,8 +483,8 @@ function ht(e, t) {
   );
 }
 function gt(e) {
-  let { packageID: t, bShowCancel: n } = e,
-    r = A(t),
+  let { packageID: t, bShowCancel: r } = e,
+    i = A(t),
     a = N(t),
     o = a && me(a.rtSubmitted),
     [s, c] = ve(a?.submitterID),
@@ -495,7 +493,7 @@ function gt(e) {
     d = null,
     f = null,
     p = null;
-  r
+  i
     ? ((d = Me),
       (p = g(`#PricingDashboard_PriceProposal_NeedsReview_ttip`)),
       (f = g(`#PricingDashboard_PriceProposal_NeedsReview`)))
@@ -539,9 +537,9 @@ function gt(e) {
             (p = g(`#PricingDashboard_PriceProposal_NoneInFlight_ttip`)),
             (f = g(`#PricingDashboard_PriceProposal_NoneInFlight`)));
   let h = () => (0, H.jsx)(xt, { packageID: t }),
-    _ = n && (r || !!a);
+    _ = r && (i || !!a);
   return (0, H.jsxs)(`div`, {
-    className: i(Oe, d),
+    className: n(Oe, d),
     children: [
       (0, H.jsxs)(m, {
         toolTipContent: p,
@@ -675,24 +673,24 @@ var Q = 30,
   Ct = 40;
 function wt(e) {
   let { bReloadPageOnSave: t } = e,
-    n = F()?.length ?? 0,
-    r = n > 0,
+    r = F()?.length ?? 0,
+    i = r > 0,
     [o, c, l] = a(),
     [u, d, f] = a();
   return (0, H.jsxs)(`div`, {
-    className: i(J, r && `wfA7TOLqp5Y-`),
+    className: n(J, i && `wfA7TOLqp5Y-`),
     children: [
       (0, H.jsx)(`div`, {
         className: Le,
-        children: b(`#PackageGrid_PendingChangeCount`, n),
+        children: b(`#PackageGrid_PendingChangeCount`, r),
       }),
       (0, H.jsxs)(`div`, {
         className: Y,
         children: [
           (0, H.jsx)(s, {
             onClick: c,
-            disabled: n == 0,
-            className: i(X, ze),
+            disabled: r == 0,
+            className: n(X, ze),
             children: g(`#PackageGrid_SaveChangesDialogButton`),
           }),
           (0, H.jsx)(B, {
@@ -999,13 +997,13 @@ var Mt = {
   USD_SASIA: `#PricingDashboard_UnappliedProposal_PriceKeyName_USD_SASIA`,
 };
 function Nt(e) {
-  let { response: t, fnResolve: n } = e,
-    { unappliedProposal: r, newProposal: a } = t,
-    o = d(r.rtSubmitted),
+  let { response: t, fnResolve: r } = e,
+    { unappliedProposal: i, newProposal: a } = t,
+    o = d(i.rtSubmitted),
     s = Array.from(
       new Set([
         ...Object.keys(a?.prices ?? {}),
-        ...Object.keys(r.prices ?? {}),
+        ...Object.keys(i.prices ?? {}),
       ]),
     );
   return (0, H.jsx)(S, {
@@ -1016,7 +1014,7 @@ function Nt(e) {
         (0, H.jsx)(`p`, {
           children: g(
             `#PricingDashboard_UnappliedProposal_Description`,
-            j(r.packageID),
+            j(i.packageID),
             o,
           ),
         }),
@@ -1027,8 +1025,8 @@ function Nt(e) {
     }),
     strOKButtonText: g(`#PricingDashboard_UnappliedProposal_Proceed`),
     strCancelButtonText: g(`#Button_Cancel`),
-    onOK: () => n(!0),
-    onCancel: () => n(!1),
+    onOK: () => r(!0),
+    onCancel: () => r(!1),
     bDestructiveWarning: !0,
     children:
       s.length > 0 &&
@@ -1062,8 +1060,8 @@ function Nt(e) {
           }),
           (0, H.jsx)(`tbody`, {
             children: s.map((e) => {
-              let t = Number(r.prices?.[e] ?? 0),
-                n = Number(a?.prices?.[e] ?? 0);
+              let t = Number(i.prices?.[e] ?? 0),
+                r = Number(a?.prices?.[e] ?? 0);
               return (0, H.jsxs)(
                 `tr`,
                 {
@@ -1072,8 +1070,8 @@ function Nt(e) {
                     (0, H.jsx)(`td`, { children: Mt[e] ? g(Mt[e]) : z(e) }),
                     (0, H.jsx)(`td`, { children: R(t, e).join(``) }),
                     (0, H.jsx)(`td`, {
-                      className: i(t != n && `SDOQ9-PH82Y-`),
-                      children: R(n, e).join(``),
+                      className: n(t != r && `SDOQ9-PH82Y-`),
+                      children: R(r, e).join(``),
                     }),
                   ],
                 },

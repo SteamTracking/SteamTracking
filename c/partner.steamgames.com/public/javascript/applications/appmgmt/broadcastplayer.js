@@ -23,8 +23,13 @@ import {
   _,
   _,
   _,
+  _,
+  _,
+  _,
+  _,
+  _,
 } from "./chunk~de7f2df91c.js";
-import { _, _, _, _, _, _, _, _, _ } from "./chunk~bd90a5fce7.js";
+import { _, _, _, _, _, _, _, _, _ } from "./chunk~25a6634263.js";
 import {
   _,
   _,
@@ -53,7 +58,6 @@ import { _, _, _, _ } from "./chunk~44f252525d.js";
 import { _ } from "./chunk~9aa05d2c7d.js";
 import { _ } from "./chunk~e70aabe4d7.js";
 import { _, _ } from "./chunk~70c16cc80c.js";
-import { _, _, _, _, _ } from "./chunk~96e60d7578.js";
 import { _, _ } from "./chunk~90b9831ad2.js";
 import { _ } from "./chunk~aae8417744.js";
 import { _ } from "./chunk~fc8a9e4879.js";
@@ -63,7 +67,7 @@ import { _ } from "./chunk~c55709d290.js";
 import { _ } from "./chunk~eefd71512b.js";
 import { _ } from "./chunk~8ceeb46076.js";
 import { _, _, _, _, _, _, _ } from "./chunk~b980797e15.js";
-import { _ } from "./chunk~3ee5188744.js";
+import { _, _ } from "./chunk~3ee5188744.js";
 import { _ } from "./chunk~874b4cd3a1.js";
 import { _ } from "./chunk~3f4314f3b4.js";
 import { _ } from "./chunk~3720b337f3.js";
@@ -1501,37 +1505,11 @@ var _ = class _ {
       );
     }
     Init() {
-      _.logged_in &&
-        (this.m_transport = _(new _(_.WEBAPI_BASE_URL)).GetServiceTransport());
-    }
-    async LoadWatchVideoOAuthToken() {
-      let _ = _.STORE_BASE_URL + `actions/ajaxgetwatchvodtoken`,
-        _ = {};
-      try {
-        let _ = await _.default.get(_, {
-          params: _,
-          withCredentials: !0,
-        });
-        if (
-          _ &&
-          _.status == 200 &&
-          _.data &&
-          _.data.success == 1 &&
-          _.data.webapi_token
-        ) {
-          this.m_transport = _(
-            new _(_.WEBAPI_BASE_URL, _.data.webapi_token),
-          ).GetServiceTransport();
-          return;
-        }
-      } catch (_) {
-        let _ = _(_);
-        console.error(
-          `CVideoBookmarkStore:LoadWatchVideoOAuthToken: Failed ` +
-            _.strErrorMsg,
-          _,
-        );
-      }
+      if (!_.logged_in) return;
+      let _ = _();
+      this.m_transport = _
+        ? _.GetServiceTransport()
+        : _(new _(_.WEBAPI_BASE_URL)).GetServiceTransport();
     }
   },
   _ = class {

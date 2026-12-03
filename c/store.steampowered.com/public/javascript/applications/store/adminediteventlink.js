@@ -24,6 +24,7 @@ import {
   _,
   _,
   _,
+  _,
 } from "./main.js";
 var _ = _(_()),
   _ = _(_()),
@@ -36,11 +37,12 @@ var _ = _(_()),
   _ = `s4rSfzcETAg-`,
   _ = _();
 function _(_) {
-  let { clanAccountID: _ } = _,
+  let { clanAccountID: _, bCanCreateSale: _ } = _,
     _ = _(() => new _(_, _.EUNIVERSE, 7, 0)),
     { bIsFetching: _, rgEventModels: _, fnRefetch: _ } = _(_),
     _ = `${_.COMMUNITY_BASE_URL}gid/${_.ConvertTo64BitString()}/partnerevents/create?type=creatorhome`,
     _ = () => window.location.assign(_),
+    _ = () => window.location.assign(_ + `sale`),
     { creatorHome: _, isFetching: _, refetch: _ } = _(_),
     _ = _?.GetLinkedEventGID(),
     _ = _ && _?.some((_) => _ == _.GID),
@@ -66,6 +68,18 @@ function _(_) {
           children: _(`#CreatorHome_EventLink_Create`),
         }),
       }),
+      _ &&
+        _ &&
+        (0, _.jsx)(_, {
+          toolTipContent: _(`#CreatorHome_EventLink_CreateSale_ttip`),
+          style: {
+            width: `25%`,
+          },
+          children: (0, _.jsx)(_, {
+            onClick: _,
+            children: `(VO) ` + _(`#CreatorHome_EventLink_CreateSale`),
+          }),
+        }),
       (0, _.jsx)(`h4`, {
         children: _(`#CreatorHome_EventLink_Title`),
       }),

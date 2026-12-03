@@ -3,76 +3,74 @@
 /* Third-party software licenses can be found at licenses.txt */
 import {
   A as e,
-  Ct as t,
-  Dt as n,
-  G as r,
-  K as i,
-  Pt as a,
-  Q as o,
-  S as s,
-  St as c,
-  W as l,
-  X as u,
-  _t as d,
-  bt as f,
-  g as p,
-  gt as m,
-  k as h,
-  n as g,
-  nt as ee,
-  r as _,
-  vt as v,
-  wt as te,
-  xt as y,
-  yt as b,
-  z as ne,
+  At as t,
+  C as n,
+  E as r,
+  Et as i,
+  Gt as a,
+  Jt as o,
+  Kt as s,
+  Qt as c,
+  S as l,
+  W as u,
+  Wt as d,
+  X as f,
+  Xt as p,
+  Yt as m,
+  Zt as h,
+  a as g,
+  bt as _,
+  c as ee,
+  cn as v,
+  it as y,
+  j as te,
+  pt as ne,
+  qt as b,
+  rt as x,
+  tn as re,
+  vt as ie,
+  wt as S,
+  yt as ae,
 } from "./chunk~de7f2df91c.js";
 import {
-  It as re,
-  Pt as x,
-  Y as ie,
-  Z as ae,
-  dt as oe,
-  mt as se,
-  pt as S,
-  q as ce,
-  ut as le,
-} from "./chunk~bd90a5fce7.js";
+  $ as oe,
+  It as C,
+  Rt as se,
+  Y as ce,
+  Z as le,
+  ft as ue,
+  gt as de,
+  ht as w,
+  pt as T,
+} from "./chunk~25a6634263.js";
 import {
-  $i as ue,
-  Bn as de,
-  Gr as C,
-  Hn as fe,
-  Ji as pe,
-  On as me,
-  Qn as he,
-  Tr as ge,
-  Vn as _e,
-  Wn as ve,
-  Xr as ye,
-  Zn as be,
-  Zr as xe,
-  da as w,
-  ga as Se,
-  la as Ce,
-  ni as we,
-  qi as Te,
-  ri as Ee,
-  ti as De,
-  vr as Oe,
-  wn as ke,
+  $i as fe,
+  Bn as pe,
+  Gr as E,
+  Hn as me,
+  Ji as he,
+  On as ge,
+  Qn as _e,
+  Tr as ve,
+  Vn as ye,
+  Wn as be,
+  Xr as xe,
+  Zn as Se,
+  Zr as Ce,
+  da as D,
+  ga as we,
+  la as Te,
+  ni as Ee,
+  qi as De,
+  ri as Oe,
+  ti as ke,
+  vr as Ae,
+  wn as je,
 } from "./chunk~1fa4b8f2ff.js";
-import { C as T, S as Ae, x as je, y as Me } from "./chunk~44f252525d.js";
-import { t as Ne } from "./chunk~9aa05d2c7d.js";
-import { _ as Pe } from "./chunk~e70aabe4d7.js";
-import { r as Fe, t as Ie } from "./chunk~70c16cc80c.js";
-import {
-  S as E,
-  T as Le,
-  i as D,
-  s as Re,
-  x as O,
-} from "./chunk~96e60d7578.js";
+import { C as O, S as Me, x as Ne, y as Pe } from "./chunk~44f252525d.js";
+import { t as Fe } from "./chunk~9aa05d2c7d.js";
+import { _ as Ie } from "./chunk~e70aabe4d7.js";
+import { r as Le, t as Re } from "./chunk~70c16cc80c.js";
 import { n as ze, r as Be } from "./chunk~90b9831ad2.js";
 import { t as Ve } from "./chunk~aae8417744.js";
 import { o as He } from "./chunk~fc8a9e4879.js";
@@ -87,23 +85,23 @@ import {
   l as Xe,
   n as Ze,
   o as Qe,
-  s as $e,
-  t as et,
+  s as k,
+  t as $e,
 } from "./chunk~b980797e15.js";
-import { t as tt } from "./chunk~3ee5188744.js";
+import { n as et, t as tt } from "./chunk~3ee5188744.js";
 import { t as nt } from "./chunk~874b4cd3a1.js";
 import { t as rt } from "./chunk~3f4314f3b4.js";
 import { t as it } from "./chunk~3720b337f3.js";
 import { t as at } from "./chunk~9a3ef4764b.js";
-var k = a(ee());
+var A = v(t());
 function ot(e, t) {
   var n = function (e) {
-      return t && (0, k.isValidElement)(e) ? t(e) : e;
+      return t && (0, A.isValidElement)(e) ? t(e) : e;
     },
     r = Object.create(null);
   return (
     e &&
-      k.Children.map(e, function (e) {
+      A.Children.map(e, function (e) {
         return e;
       }).forEach(function (e) {
         r[e.key] = n(e);
@@ -132,17 +130,17 @@ function st(e, t) {
   for (o = 0; o < i.length; o++) s[i[o]] = n(i[o]);
   return s;
 }
-function A(e, t, n) {
+function j(e, t, n) {
   return n[t] == null ? e.props[t] : n[t];
 }
 function ct(e, t) {
   return ot(e.children, function (n) {
-    return (0, k.cloneElement)(n, {
+    return (0, A.cloneElement)(n, {
       onExited: t.bind(null, n),
       in: !0,
-      appear: A(n, `appear`, e),
-      enter: A(n, `enter`, e),
-      exit: A(n, `exit`, e),
+      appear: j(n, `appear`, e),
+      enter: j(n, `enter`, e),
+      exit: j(n, `exit`, e),
     });
   });
 }
@@ -152,28 +150,28 @@ function lt(e, t, n) {
   return (
     Object.keys(i).forEach(function (a) {
       var o = i[a];
-      if ((0, k.isValidElement)(o)) {
+      if ((0, A.isValidElement)(o)) {
         var s = a in t,
           c = a in r,
           l = t[a],
-          u = (0, k.isValidElement)(l) && !l.props.in;
+          u = (0, A.isValidElement)(l) && !l.props.in;
         c && (!s || u)
-          ? (i[a] = (0, k.cloneElement)(o, {
+          ? (i[a] = (0, A.cloneElement)(o, {
               onExited: n.bind(null, o),
               in: !0,
-              exit: A(o, `exit`, e),
-              enter: A(o, `enter`, e),
+              exit: j(o, `exit`, e),
+              enter: j(o, `enter`, e),
             }))
           : !c && s && !u
-            ? (i[a] = (0, k.cloneElement)(o, { in: !1 }))
+            ? (i[a] = (0, A.cloneElement)(o, { in: !1 }))
             : c &&
               s &&
-              (0, k.isValidElement)(l) &&
-              (i[a] = (0, k.cloneElement)(o, {
+              (0, A.isValidElement)(l) &&
+              (i[a] = (0, A.cloneElement)(o, {
                 onExited: n.bind(null, o),
                 in: l.props.in,
-                exit: A(o, `exit`, e),
-                enter: A(o, `enter`, e),
+                exit: j(o, `exit`, e),
+                enter: j(o, `enter`, e),
               }));
       }
     }),
@@ -194,7 +192,7 @@ var ut =
     },
   },
   ft = (function (e) {
-    Me(t, e);
+    Pe(t, e);
     function t(t, n) {
       var r = e.call(this, t, n) || this;
       return (
@@ -229,7 +227,7 @@ var ut =
           (e.props.onExited && e.props.onExited(t),
           this.mounted &&
             this.setState(function (t) {
-              var n = Ae({}, t.children);
+              var n = Me({}, t.children);
               return (delete n[e.key], { children: n });
             }));
       }),
@@ -237,7 +235,7 @@ var ut =
         var e = this.props,
           t = e.component,
           n = e.childFactory,
-          r = je(e, [`component`, `childFactory`]),
+          r = Ne(e, [`component`, `childFactory`]),
           i = this.state.contextValue,
           a = ut(this.state.children).map(n);
         return (
@@ -245,19 +243,19 @@ var ut =
           delete r.enter,
           delete r.exit,
           t === null
-            ? k.createElement(Be.Provider, { value: i }, a)
-            : k.createElement(
+            ? A.createElement(Be.Provider, { value: i }, a)
+            : A.createElement(
                 Be.Provider,
                 { value: i },
-                k.createElement(t, r, a),
+                A.createElement(t, r, a),
               )
         );
       }),
       t
     );
-  })(k.Component);
+  })(A.Component);
 ((ft.propTypes = {}), (ft.defaultProps = dt));
-var j = a(We()),
+var M = v(We()),
   pt = (function (e) {
     return (
       (e[(e.Chat = 0)] = `Chat`),
@@ -267,8 +265,8 @@ var j = a(We()),
     );
   })({}),
   mt = class {};
-(h.CHAT_BASE_URL + ``, h.CHAT_BASE_URL + ``);
-var M = class {
+(x.CHAT_BASE_URL + ``, x.CHAT_BASE_URL + ``);
+var N = class {
   bValid = !1;
   stream = { 0: `#Broadcast_EnglishMain` };
   name = ``;
@@ -280,7 +278,7 @@ var M = class {
   offlineImage = ``;
   gidEvent = ``;
   constructor(e) {
-    (O(this), this.init(e));
+    (l(this), this.init(e));
   }
   init(e) {
     ((this.bValid = e.bValid),
@@ -295,17 +293,17 @@ var M = class {
       (this.gidEvent = e.gidEvent ?? ``));
   }
 };
-(g([E], M.prototype, `bValid`, void 0),
-  g([E], M.prototype, `stream`, void 0),
-  g([E], M.prototype, `name`, void 0),
-  g([E], M.prototype, `appName`, void 0),
-  g([E], M.prototype, `appID`, void 0),
-  g([E], M.prototype, `link`, void 0),
-  g([E], M.prototype, `linkName`, void 0),
-  g([E], M.prototype, `tabIcon`, void 0),
-  g([E], M.prototype, `offlineImage`, void 0),
-  g([E], M.prototype, `gidEvent`, void 0));
-var N = new M({
+(e([n], N.prototype, `bValid`, void 0),
+  e([n], N.prototype, `stream`, void 0),
+  e([n], N.prototype, `name`, void 0),
+  e([n], N.prototype, `appName`, void 0),
+  e([n], N.prototype, `appID`, void 0),
+  e([n], N.prototype, `link`, void 0),
+  e([n], N.prototype, `linkName`, void 0),
+  e([n], N.prototype, `tabIcon`, void 0),
+  e([n], N.prototype, `offlineImage`, void 0),
+  e([n], N.prototype, `gidEvent`, void 0));
+var P = new N({
   bValid: !1,
   stream: { 0: `#Broadcast_EnglishMain` },
   name: ``,
@@ -319,7 +317,7 @@ var N = new M({
 function ht(e, t, n) {
   return [e, t, n];
 }
-var P = class extends Error {},
+var F = class extends Error {},
   gt = class extends mt {
     m_appid;
     constructor(e) {
@@ -330,7 +328,7 @@ var P = class extends Error {},
     }
     parseColor(e) {
       if (typeof e != `string` || !e.match(/^#[0-9a-fA-F]{6}$/))
-        throw new P(`expected color string`);
+        throw new F(`expected color string`);
       return [
         parseInt(e.substring(1, 3), 16),
         parseInt(e.substring(3, 5), 16),
@@ -339,20 +337,20 @@ var P = class extends Error {},
     }
     parseString(e) {
       if (typeof e == `string`) return e;
-      throw new P(`expected string`);
+      throw new F(`expected string`);
     }
     parseNumber(e) {
       if (typeof e == `number`) return e;
-      throw new P(`expected number`);
+      throw new F(`expected number`);
     }
     parseDate(e) {
       if (typeof e == `number`) return new Date(e);
-      throw new P(`expected timestamp`);
+      throw new F(`expected timestamp`);
     }
     parseArray(e, t) {
       let n = [];
       if (typeof e != `object` || !Array.isArray(e))
-        throw new P(`expected array`);
+        throw new F(`expected array`);
       let r = e.length;
       for (let i = 0; i < r; ++i)
         try {
@@ -371,7 +369,7 @@ var P = class extends Error {},
     parseDict(e, t) {
       let n = new Map();
       if (typeof e != `object` || Array.isArray(e))
-        throw new P(`expected object`);
+        throw new F(`expected object`);
       for (let r in e)
         try {
           n.set(r, t(e[r]));
@@ -474,21 +472,21 @@ var P = class extends Error {},
   },
   _t = 250,
   vt = 250,
-  F = class {
+  I = class {
     m_elVideo;
     m_peerConnection = null;
     m_strBroadcastSteamID = ``;
     m_ulWebRTCSessionID = ``;
-    m_schCandidateTimer = new S();
+    m_schCandidateTimer = new w();
     m_nHostCandidateGeneration = 0;
     m_nCandidateUpdateIntervalMS = 0;
-    m_listeners = new se();
+    m_listeners = new de();
     m_bFirstPlay = !0;
     m_bStatsViewVisible = !1;
-    m_schCaptureDisplayStatsTrigger = new S();
+    m_schCaptureDisplayStatsTrigger = new w();
     m_stats = new Qe();
     constructor(e) {
-      (O(this), (this.m_elVideo = e));
+      (l(this), (this.m_elVideo = e));
     }
     async PlayMPD(e, t, n) {}
     async PlayWebRTC(e, t, n, r, i) {
@@ -533,9 +531,9 @@ var P = class extends Error {},
               t.append(`sdp_mid`, String(e.candidate.sdpMid)),
               t.append(`sdp_mline_index`, String(e.candidate.sdpMLineIndex)),
               t.append(`candidate`, e.candidate.candidate),
-              j.default
+              M.default
                 .post(
-                  `${h.CHAT_BASE_URL}broadcast/addbroadcastwebrtccandidate`,
+                  `${x.CHAT_BASE_URL}broadcast/addbroadcastwebrtccandidate`,
                   t,
                 )
                 .then((e) => {
@@ -566,8 +564,8 @@ var P = class extends Error {},
             e.append(`webrtc_session_id`, this.m_ulWebRTCSessionID),
             e.append(`answer`, o.localDescription?.sdp ?? ``));
           try {
-            await j.default
-              .post(`${h.CHAT_BASE_URL}broadcast/setbroadcastwebrtcanswer`, e)
+            await M.default
+              .post(`${x.CHAT_BASE_URL}broadcast/setbroadcastwebrtcanswer`, e)
               .then((e) => {
                 let t = e.data;
                 if (!(t.success && t.success == 1))
@@ -594,8 +592,8 @@ var P = class extends Error {},
           String(this.m_nHostCandidateGeneration),
         ));
       try {
-        await j.default
-          .post(`${h.CHAT_BASE_URL}broadcast/getbroadcastwebrtccandidates`, e)
+        await M.default
+          .post(`${x.CHAT_BASE_URL}broadcast/getbroadcastwebrtccandidates`, e)
           .then((e) => {
             let t = e.data,
               n = t.data,
@@ -703,7 +701,7 @@ var P = class extends Error {},
       this.m_elVideo.muted = e;
     }
     SetVolume(e) {
-      ((e = u(e, 0, 1)), (this.m_elVideo.volume = e));
+      ((e = S(e, 0, 1)), (this.m_elVideo.volume = e));
     }
     GetVolume() {
       return this.m_elVideo.volume;
@@ -753,17 +751,17 @@ var P = class extends Error {},
       return !1;
     }
   };
-(g([x], F.prototype, `PlayWebRTC`, null),
-  g([D.bound], F.prototype, `CaptureStatsForDisplay`, null),
-  g([x], F.prototype, `OnVideoPause`, null),
-  g([x], F.prototype, `OnVideoResize`, null));
-var I = a(te(), 1),
-  yt = class e extends I.Message {
+(e([C], I.prototype, `PlayWebRTC`, null),
+  e([g.bound], I.prototype, `CaptureStatsForDisplay`, null),
+  e([C], I.prototype, `OnVideoPause`, null),
+  e([C], I.prototype, `OnVideoResize`, null));
+var L = v(c(), 1),
+  yt = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.video_id || m(e.M()),
-        I.Message.initialize(this, t, 0, -1, void 0, null));
+        e.prototype.video_id || d(e.M()),
+        L.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -772,54 +770,54 @@ var I = a(te(), 1),
         (e.sm_m ||= {
           proto: e,
           fields: {
-            video_id: { n: 1, br: b.readUint64String, bw: t.writeUint64String },
-            client_cellid: { n: 2, br: b.readUint32, bw: t.writeUint32 },
+            video_id: { n: 1, br: b.readUint64String, bw: h.writeUint64String },
+            client_cellid: { n: 2, br: b.readUint32, bw: h.writeUint32 },
           },
         }),
         e.sm_m
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= f(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= o(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return c(e.M(), t, n);
+      return p(e.M(), t, n);
     }
     static fromObject(t) {
-      return v(e.M(), t);
+      return s(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return d(e.MBF(), t, n);
+      return a(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      y(e.M(), t, n);
+      m(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CVideo_ClientGetVideoURL_Request`;
     }
   },
-  bt = class e extends I.Message {
+  bt = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.video_id || m(e.M()),
-        I.Message.initialize(this, t, 0, -1, void 0, null));
+        e.prototype.video_id || d(e.M()),
+        L.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -828,54 +826,54 @@ var I = a(te(), 1),
         (e.sm_m ||= {
           proto: e,
           fields: {
-            video_id: { n: 1, br: b.readUint64String, bw: t.writeUint64String },
-            video_url: { n: 2, br: b.readString, bw: t.writeString },
+            video_id: { n: 1, br: b.readUint64String, bw: h.writeUint64String },
+            video_url: { n: 2, br: b.readString, bw: h.writeString },
           },
         }),
         e.sm_m
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= f(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= o(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return c(e.M(), t, n);
+      return p(e.M(), t, n);
     }
     static fromObject(t) {
-      return v(e.M(), t);
+      return s(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return d(e.MBF(), t, n);
+      return a(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      y(e.M(), t, n);
+      m(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CVideo_ClientGetVideoURL_Response`;
     }
   },
-  xt = class e extends I.Message {
+  xt = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.encryption_key || m(e.M()),
-        I.Message.initialize(this, t, 0, -1, void 0, null));
+        e.prototype.encryption_key || d(e.M()),
+        L.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -884,53 +882,53 @@ var I = a(te(), 1),
         (e.sm_m ||= {
           proto: e,
           fields: {
-            encryption_key: { n: 1, br: b.readBytes, bw: t.writeBytes },
+            encryption_key: { n: 1, br: b.readBytes, bw: h.writeBytes },
           },
         }),
         e.sm_m
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= f(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= o(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return c(e.M(), t, n);
+      return p(e.M(), t, n);
     }
     static fromObject(t) {
-      return v(e.M(), t);
+      return s(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return d(e.MBF(), t, n);
+      return a(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      y(e.M(), t, n);
+      m(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CVideo_UnlockedH264_Notification`;
     }
   },
-  St = class e extends I.Message {
+  St = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.app_id || m(e.M()),
-        I.Message.initialize(this, t, 0, -1, void 0, null));
+        e.prototype.app_id || d(e.M()),
+        L.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -939,54 +937,54 @@ var I = a(te(), 1),
         (e.sm_m ||= {
           proto: e,
           fields: {
-            app_id: { n: 1, br: b.readUint32, bw: t.writeUint32 },
-            client_cellid: { n: 2, br: b.readUint32, bw: t.writeUint32 },
+            app_id: { n: 1, br: b.readUint32, bw: h.writeUint32 },
+            client_cellid: { n: 2, br: b.readUint32, bw: h.writeUint32 },
           },
         }),
         e.sm_m
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= f(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= o(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return c(e.M(), t, n);
+      return p(e.M(), t, n);
     }
     static fromObject(t) {
-      return v(e.M(), t);
+      return s(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return d(e.MBF(), t, n);
+      return a(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      y(e.M(), t, n);
+      m(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CFovasVideo_ClientGetOPFSettings_Request`;
     }
   },
-  Ct = class e extends I.Message {
+  Ct = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.app_id || m(e.M()),
-        I.Message.initialize(this, t, 0, -1, void 0, null));
+        e.prototype.app_id || d(e.M()),
+        L.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -995,54 +993,54 @@ var I = a(te(), 1),
         (e.sm_m ||= {
           proto: e,
           fields: {
-            app_id: { n: 1, br: b.readUint32, bw: t.writeUint32 },
-            opf_settings: { n: 2, br: b.readString, bw: t.writeString },
+            app_id: { n: 1, br: b.readUint32, bw: h.writeUint32 },
+            opf_settings: { n: 2, br: b.readString, bw: h.writeString },
           },
         }),
         e.sm_m
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= f(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= o(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return c(e.M(), t, n);
+      return p(e.M(), t, n);
     }
     static fromObject(t) {
-      return v(e.M(), t);
+      return s(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return d(e.MBF(), t, n);
+      return a(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      y(e.M(), t, n);
+      m(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CFovasVideo_ClientGetOPFSettings_Response`;
     }
   },
-  wt = class e extends I.Message {
+  wt = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.app_id || m(e.M()),
-        I.Message.initialize(this, t, 0, -1, void 0, null));
+        e.prototype.app_id || d(e.M()),
+        L.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -1051,81 +1049,81 @@ var I = a(te(), 1),
         (e.sm_m ||= {
           proto: e,
           fields: {
-            app_id: { n: 1, br: b.readUint32, bw: t.writeUint32 },
+            app_id: { n: 1, br: b.readUint32, bw: h.writeUint32 },
             playback_position_in_seconds: {
               n: 2,
               br: b.readUint32,
-              bw: t.writeUint32,
+              bw: h.writeUint32,
             },
             video_track_id: {
               n: 3,
               br: b.readUint64String,
-              bw: t.writeUint64String,
+              bw: h.writeUint64String,
             },
             audio_track_id: {
               n: 4,
               br: b.readUint64String,
-              bw: t.writeUint64String,
+              bw: h.writeUint64String,
             },
             timedtext_track_id: {
               n: 5,
               br: b.readUint64String,
-              bw: t.writeUint64String,
+              bw: h.writeUint64String,
             },
-            last_modified: { n: 6, br: b.readUint32, bw: t.writeUint32 },
+            last_modified: { n: 6, br: b.readUint32, bw: h.writeUint32 },
             hide_from_watch_history: {
               n: 7,
               d: !1,
               br: b.readBool,
-              bw: t.writeBool,
+              bw: h.writeBool,
             },
-            hide_from_library: { n: 8, d: !1, br: b.readBool, bw: t.writeBool },
+            hide_from_library: { n: 8, d: !1, br: b.readBool, bw: h.writeBool },
           },
         }),
         e.sm_m
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= f(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= o(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return c(e.M(), t, n);
+      return p(e.M(), t, n);
     }
     static fromObject(t) {
-      return v(e.M(), t);
+      return s(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return d(e.MBF(), t, n);
+      return a(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      y(e.M(), t, n);
+      m(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `VideoBookmark`;
     }
   },
-  Tt = class e extends I.Message {
+  Tt = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.bookmarks || m(e.M()),
-        I.Message.initialize(this, t, 0, -1, [1], null));
+        e.prototype.bookmarks || d(e.M()),
+        L.Message.initialize(this, t, 0, -1, [1], null));
     }
     static sm_m;
     static sm_mbf;
@@ -1139,46 +1137,46 @@ var I = a(te(), 1),
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= f(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= o(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return c(e.M(), t, n);
+      return p(e.M(), t, n);
     }
     static fromObject(t) {
-      return v(e.M(), t);
+      return s(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return d(e.MBF(), t, n);
+      return a(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      y(e.M(), t, n);
+      m(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CVideo_SetVideoBookmark_Notification`;
     }
   },
-  Et = class e extends I.Message {
+  Et = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.appids || m(e.M()),
-        I.Message.initialize(this, t, 0, -1, [1], null));
+        e.prototype.appids || d(e.M()),
+        L.Message.initialize(this, t, 0, -1, [1], null));
     }
     static sm_m;
     static sm_mbf;
@@ -1193,55 +1191,55 @@ var I = a(te(), 1),
               q: !0,
               br: b.readUint32,
               pbr: b.readPackedUint32,
-              bw: t.writeRepeatedUint32,
+              bw: h.writeRepeatedUint32,
             },
-            updated_since: { n: 2, br: b.readUint32, bw: t.writeUint32 },
+            updated_since: { n: 2, br: b.readUint32, bw: h.writeUint32 },
           },
         }),
         e.sm_m
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= f(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= o(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return c(e.M(), t, n);
+      return p(e.M(), t, n);
     }
     static fromObject(t) {
-      return v(e.M(), t);
+      return s(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return d(e.MBF(), t, n);
+      return a(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      y(e.M(), t, n);
+      m(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CVideo_GetVideoBookmarks_Request`;
     }
   },
-  Dt = class e extends I.Message {
+  Dt = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.bookmarks || m(e.M()),
-        I.Message.initialize(this, t, 0, -1, [1], null));
+        e.prototype.bookmarks || d(e.M()),
+        L.Message.initialize(this, t, 0, -1, [1], null));
     }
     static sm_m;
     static sm_mbf;
@@ -1255,34 +1253,34 @@ var I = a(te(), 1),
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= f(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= o(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return c(e.M(), t, n);
+      return p(e.M(), t, n);
     }
     static fromObject(t) {
-      return v(e.M(), t);
+      return s(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return d(e.MBF(), t, n);
+      return a(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      y(e.M(), t, n);
+      m(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
@@ -1292,20 +1290,20 @@ var I = a(te(), 1),
   Ot;
 (function (e) {
   function t(e, t, n) {
-    return e.SendMsg(`Video.ClientGetVideoURL#1`, i(yt, t, n), bt, {
+    return e.SendMsg(`Video.ClientGetVideoURL#1`, _(yt, t, n), bt, {
       ePrivilege: 1,
     });
   }
   e.ClientGetVideoURL = t;
   function n(e, t) {
-    return e.SendNotification(`Video.SetVideoBookmark#1`, i(Tt, t), {
+    return e.SendNotification(`Video.SetVideoBookmark#1`, _(Tt, t), {
       ePrivilege: 1,
       rgBrowserAPISites: [`all`],
     });
   }
   e.SetVideoBookmark = n;
   function r(e, t, n) {
-    return e.SendMsg(`Video.GetVideoBookmarks#1`, i(Et, t, n), Dt, {
+    return e.SendMsg(`Video.GetVideoBookmarks#1`, _(Et, t, n), Dt, {
       ePrivilege: 1,
     });
   }
@@ -1321,13 +1319,13 @@ var kt;
 var At;
 (function (e) {
   function t(e, t, n) {
-    return e.SendMsg(`FovasVideo.ClientGetOPFSettings#1`, i(St, t, n), Ct, {
+    return e.SendMsg(`FovasVideo.ClientGetOPFSettings#1`, _(St, t, n), Ct, {
       ePrivilege: 1,
     });
   }
   e.ClientGetOPFSettings = t;
 })((At ||= {}));
-var jt = class t {
+var jt = class e {
     static s_VODStore;
     m_transport = null;
     m_mapBookmarks = new Map();
@@ -1366,70 +1364,45 @@ var jt = class t {
       }
       return 0;
     }
-    async SendBookMarkedTimeToServer(t, n, i, a, o) {
-      if (!e.logged_in) return;
+    async SendBookMarkedTimeToServer(e, t, n, r, i) {
+      if (!y.logged_in) return;
       if (!this.m_transport) {
         console.warn(
           `CVideoBookmarkStore:SetBookMark no auth token / transport`,
         );
         return;
       }
-      let s = r.Init(Tt),
-        c = this.m_mapBookmarks.get(t);
-      if (c) {
-        let e = !1;
-        (c.app_id() != t && ((e = !0), c.set_app_id(t)),
-          c.playback_position_in_seconds() != n &&
-            ((e = !0), c.set_playback_position_in_seconds(n)),
+      let a = ae.Init(Tt),
+        o = this.m_mapBookmarks.get(e);
+      if (o) {
+        let s = !1;
+        (o.app_id() != e && ((s = !0), o.set_app_id(e)),
+          o.playback_position_in_seconds() != t &&
+            ((s = !0), o.set_playback_position_in_seconds(t)),
+          (n ||= `0`),
+          o.video_track_id() != n && (o.set_video_track_id(n), (s = !0)),
+          (r ||= `0`),
+          o.audio_track_id() != r && (o.set_audio_track_id(r), (s = !0)),
           (i ||= `0`),
-          c.video_track_id() != i && (c.set_video_track_id(i), (e = !0)),
-          (a ||= `0`),
-          c.audio_track_id() != a && (c.set_audio_track_id(a), (e = !0)),
-          (o ||= `0`),
-          o != c.timedtext_track_id() &&
-            (c.set_timedtext_track_id(o), (e = !0)),
-          e &&
-            (s.Body().add_bookmarks(c),
-            Ot.SetVideoBookmark(this.m_transport, s)));
+          i != o.timedtext_track_id() &&
+            (o.set_timedtext_track_id(i), (s = !0)),
+          s &&
+            (a.Body().add_bookmarks(o),
+            Ot.SetVideoBookmark(this.m_transport, a)));
       }
     }
     static Get() {
       return (
-        t.s_VODStore || ((t.s_VODStore = new t()), t.s_VODStore.Init()),
-        t.s_VODStore
+        e.s_VODStore || ((e.s_VODStore = new e()), e.s_VODStore.Init()),
+        e.s_VODStore
       );
     }
     Init() {
-      e.logged_in &&
-        (this.m_transport = Ie(
-          new Fe(h.WEBAPI_BASE_URL),
-        ).GetServiceTransport());
-    }
-    async LoadWatchVideoOAuthToken() {
-      let e = h.STORE_BASE_URL + `actions/ajaxgetwatchvodtoken`,
-        t = {};
-      try {
-        let n = await j.default.get(e, { params: t, withCredentials: !0 });
-        if (
-          n &&
-          n.status == 200 &&
-          n.data &&
-          n.data.success == 1 &&
-          n.data.webapi_token
-        ) {
-          this.m_transport = Ie(
-            new Fe(h.WEBAPI_BASE_URL, n.data.webapi_token),
-          ).GetServiceTransport();
-          return;
-        }
-      } catch (e) {
-        let t = Ge(e);
-        console.error(
-          `CVideoBookmarkStore:LoadWatchVideoOAuthToken: Failed ` +
-            t.strErrorMsg,
-          t,
-        );
-      }
+      if (!y.logged_in) return;
+      let e = et();
+      this.m_transport = e
+        ? e.GetServiceTransport()
+        : Re(new Le(x.WEBAPI_BASE_URL)).GetServiceTransport();
     }
   },
   Mt = class {
@@ -1437,14 +1410,14 @@ var jt = class t {
     constructor(e) {
       this.m_appid = e;
     }
-    async SetBookmark(t, n, r, i) {
-      e.logged_in &&
+    async SetBookmark(e, t, n, r) {
+      y.logged_in &&
         jt
           .Get()
-          .SendBookMarkedTimeToServer(this.m_appid, Math.floor(t), n, r, i);
+          .SendBookMarkedTimeToServer(this.m_appid, Math.floor(e), t, n, r);
     }
     GetBeginPlaytime() {
-      return e.logged_in
+      return y.logged_in
         ? jt.Get().GetBookmarkPlayTimeInSeconds(this.m_appid)
         : 0;
     }
@@ -1452,7 +1425,7 @@ var jt = class t {
   Nt = 1800,
   Pt = 1e3,
   Ft = 5e3,
-  L = (function (e) {
+  R = (function (e) {
     return (
       (e[(e.None = 0)] = `None`),
       (e[(e.Unlocking = 1)] = `Unlocking`),
@@ -1469,12 +1442,12 @@ async function It(e, t, n) {
     r.append(`broadcastid`, t),
     r.append(`viewertoken`, n));
   try {
-    await j.default.post(h.CHAT_BASE_URL + `broadcast/stopwatching`, r);
+    await M.default.post(x.CHAT_BASE_URL + `broadcast/stopwatching`, r);
   } catch {}
 }
 var Lt = class {
     m_rtUnlockTime = 0;
-    m_schUnlockTimeout = new S();
+    m_schUnlockTimeout = new w();
     m_broadcast;
     m_video;
     UnlockH264(e, t) {
@@ -1486,20 +1459,20 @@ var Lt = class {
           (this.m_video = t),
           (this.m_rtUnlockTime = Date.now()),
           this.m_schUnlockTimeout.Schedule(100, () => this.CheckUnlockState()))
-        : e.SetState(4, w(`#BroadcastWatch_MinBrowser`));
+        : e.SetState(4, D(`#BroadcastWatch_MinBrowser`));
     }
     BCanUnlockH264() {
-      return oe(`RemotePlay.UnlockH264`)
+      return T(`RemotePlay.UnlockH264`)
         ? (console.log(`Client supports direct H.264 unlock`), !0)
-        : oe(`BrowserView.PostMessageToParent`)
+        : T(`BrowserView.PostMessageToParent`)
           ? (console.log(`Client supports browserview H.264 unlock`), !0)
           : (console.log(`Client does not support H.264 unlock`), !1);
     }
     RequestUnlockH264() {
-      oe(`RemotePlay.UnlockH264`)
+      T(`RemotePlay.UnlockH264`)
         ? (console.log(`Requesting direct H.264 unlock`),
           SteamClient.RemotePlay.UnlockH264())
-        : oe(`BrowserView.PostMessageToParent`)
+        : T(`BrowserView.PostMessageToParent`)
           ? (console.log(`Requesting browserview unlock`),
             SteamClient.BrowserView.PostMessageToParent(
               `UnlockH264Request`,
@@ -1509,7 +1482,7 @@ var Lt = class {
     }
     CheckUnlockState() {
       this.m_broadcast.m_eWatchState == 1 &&
-        ($e() || Ye()
+        (k() || Ye()
           ? (console.log(`Unlocking H.264 successful`),
             this.m_broadcast.SetState(0, ``),
             this.m_video.Restart())
@@ -1517,15 +1490,15 @@ var Lt = class {
             ? (console.log(
                 `Unlocking H.264 timed out (Steam client or servers offline?)`,
               ),
-              this.m_broadcast.SetState(4, w(`#BroadcastWatch_MinBrowser`)))
+              this.m_broadcast.SetState(4, D(`#BroadcastWatch_MinBrowser`)))
             : this.m_schUnlockTimeout.Schedule(100, () =>
                 this.CheckUnlockState(),
               ));
     }
   },
-  R = class {
+  z = class {
     constructor() {
-      O(this);
+      l(this);
     }
     m_steamIDBroadcast = ``;
     m_ulBroadcastID = ``;
@@ -1536,19 +1509,19 @@ var Lt = class {
     m_eWatchState = 0;
     m_strStateDescription = ``;
     m_rgVideos = [];
-    m_schManifestTimeout = new S();
-    m_schHeartbeatTimeout = new S();
+    m_schManifestTimeout = new w();
+    m_schHeartbeatTimeout = new w();
     SetState(e, t = ``) {
       ((this.m_eWatchState = e),
         (this.m_strStateDescription = t),
         e == 4 && console.log(this.m_strStateDescription));
     }
   };
-(g([E], R.prototype, `m_ulBroadcastID`, void 0),
-  g([E], R.prototype, `m_eWatchState`, void 0),
-  g([E], R.prototype, `m_strStateDescription`, void 0),
-  g([D], R.prototype, `SetState`, null));
-var z = class {
+(e([n], z.prototype, `m_ulBroadcastID`, void 0),
+  e([n], z.prototype, `m_eWatchState`, void 0),
+  e([n], z.prototype, `m_strStateDescription`, void 0),
+  e([g], z.prototype, `SetState`, null));
+var B = class {
   m_steamIDBroadcast = ``;
   m_bInitialized = !1;
   m_strTitle = ``;
@@ -1558,23 +1531,23 @@ var z = class {
   m_strThumbnailUrl = ``;
   m_nViewerCount = 0;
   m_bIsOnline = !1;
-  m_schUpdateTimeout = new S();
+  m_schUpdateTimeout = new w();
   m_nRefCount = 0;
   constructor(e) {
-    (O(this), (this.m_steamIDBroadcast = e));
+    (l(this), (this.m_steamIDBroadcast = e));
   }
 };
-(g([E], z.prototype, `m_bInitialized`, void 0),
-  g([E], z.prototype, `m_strTitle`, void 0),
-  g([E], z.prototype, `m_strAppId`, void 0),
-  g([E], z.prototype, `m_nAppID`, void 0),
-  g([E], z.prototype, `m_strAppTitle`, void 0),
-  g([E], z.prototype, `m_strThumbnailUrl`, void 0),
-  g([E], z.prototype, `m_nViewerCount`, void 0),
-  g([E], z.prototype, `m_bIsOnline`, void 0));
-var B = class {
+(e([n], B.prototype, `m_bInitialized`, void 0),
+  e([n], B.prototype, `m_strTitle`, void 0),
+  e([n], B.prototype, `m_strAppId`, void 0),
+  e([n], B.prototype, `m_nAppID`, void 0),
+  e([n], B.prototype, `m_strAppTitle`, void 0),
+  e([n], B.prototype, `m_strThumbnailUrl`, void 0),
+  e([n], B.prototype, `m_nViewerCount`, void 0),
+  e([n], B.prototype, `m_bIsOnline`, void 0));
+var V = class {
   constructor() {
-    O(this);
+    l(this);
   }
   m_eWatchState = 0;
   m_strStateDescription = ``;
@@ -1585,14 +1558,14 @@ var B = class {
       e == 4 && console.log(this.m_strStateDescription));
   }
 };
-(g([E], B.prototype, `m_eWatchState`, void 0),
-  g([E], B.prototype, `m_strStateDescription`, void 0),
-  g([D], B.prototype, `SetState`, null));
-var Rt = class extends B {
+(e([n], V.prototype, `m_eWatchState`, void 0),
+  e([n], V.prototype, `m_strStateDescription`, void 0),
+  e([g], V.prototype, `SetState`, null));
+var Rt = class extends V {
     m_clipID;
     m_data;
   },
-  zt = class extends B {
+  zt = class extends V {
     m_nAppIDVOD;
     m_manifestURL;
   },
@@ -1602,10 +1575,10 @@ var Rt = class extends B {
     m_mapVODs = new Map();
     m_activeVideo = null;
     m_broadcastSettings = { nVolume: 1, bMuted: !1, ulViewerToken: `0` };
-    m_schSaveSettings = new S();
+    m_schSaveSettings = new w();
     m_broadcastInfos = {};
     constructor() {
-      (O(this), this.LoadBroadcastSettings());
+      (l(this), this.LoadBroadcastSettings());
     }
     GetBroadcastState(e) {
       if (e.IsBroadcastClip()) {
@@ -1638,34 +1611,34 @@ var Rt = class extends B {
     CreateBroadcastVideo(e, t, n, r) {
       let i = this.GetOrCreateBroadcast(t),
         { nVolume: a, bMuted: o } = this.m_broadcastSettings,
-        s = new H(e, a, o, n);
+        s = new U(e, a, o, n);
       return (
         s.SetBroadcastSteamID(t),
         i.m_rgVideos.push(s),
         (i.m_bWebRTC = r),
-        !$e() && !Ye() && new Lt().UnlockH264(i, s),
+        !k() && !Ye() && new Lt().UnlockH264(i, s),
         s
       );
     }
     CreateClipVideo(e, t, n) {
       let r = this.GetOrCreateClip(t),
         { nVolume: i, bMuted: a } = this.m_broadcastSettings,
-        o = new H(e, i, a, n);
+        o = new U(e, i, a, n);
       return (
         o.SetBroadcastClipID(t),
         r.m_rgVideos.push(o),
-        !$e() && !Ye() && new Lt().UnlockH264(r, o),
+        !k() && !Ye() && new Lt().UnlockH264(r, o),
         o
       );
     }
     CreateVODVideo(e, t, n) {
       let r = this.GetOrCreateVOD(t),
         { nVolume: i, bMuted: a } = this.m_broadcastSettings,
-        o = new H(e, i, a, n);
+        o = new U(e, i, a, n);
       return (
         o.SetBroadcastAppIDVOD(t),
         r.m_rgVideos.push(o),
-        !$e() && !Ye() && new Lt().UnlockH264(r, o),
+        !k() && !Ye() && new Lt().UnlockH264(r, o),
         o
       );
     }
@@ -1716,7 +1689,7 @@ var Rt = class extends B {
         n &&
           (n.m_ulBroadcastID &&
             It(t, n.m_ulBroadcastID, this.m_broadcastSettings.ulViewerToken),
-          re(n.m_rgVideos, (t) => t == e),
+          se(n.m_rgVideos, (t) => t == e),
           this.RemoveBroadcastIfUnused(n)));
     }
     StartInfo(e) {
@@ -1732,9 +1705,9 @@ var Rt = class extends B {
       e.m_nRefCount--;
     }
     GetOrCreateBroadcastInfo(e) {
-      if (!e) return new z(``);
+      if (!e) return new B(``);
       if (!this.m_broadcastInfos[e]) {
-        let t = E(new z(e));
+        let t = n(new B(e));
         this.m_broadcastInfos[e] = t;
       }
       return this.m_broadcastInfos[e];
@@ -1743,7 +1716,7 @@ var Rt = class extends B {
       let t = this.m_mapBroadcasts.get(e);
       return (
         t ||
-        ((t = new R()),
+        ((t = new z()),
         (t.m_steamIDBroadcast = e),
         (t.m_eWatchState = 0),
         this.m_mapBroadcasts.set(e, t),
@@ -1791,7 +1764,7 @@ var Rt = class extends B {
       let t = `0`,
         n = this.m_mapBroadcasts.get(e.m_steamIDBroadcast);
       if ((n && (t = n.m_ulBroadcastID), e.m_nRefCount == 0)) return;
-      let r = {
+      let i = {
         steamid: e.m_steamIDBroadcast,
         broadcastid: t,
         location:
@@ -1801,16 +1774,16 @@ var Rt = class extends B {
           n.m_rgVideos[0].GetWatchLocation(),
       };
       try {
-        let t = await j.default.get(
-          `${h.CHAT_BASE_URL}broadcast/getbroadcastinfo/`,
-          { params: r },
+        let t = await M.default.get(
+          `${x.CHAT_BASE_URL}broadcast/getbroadcastinfo/`,
+          { params: i },
         );
         if (!t || !t.data || !t.data.success || t.data.success != 1) {
           e.m_bInitialized = !0;
           return;
         }
         let n = t.data;
-        Le(() => {
+        r(() => {
           ((e.m_bInitialized = !0),
             (e.m_strTitle = n.title),
             (e.m_strAppId = n.appid),
@@ -1820,9 +1793,9 @@ var Rt = class extends B {
             (e.m_nViewerCount = n.viewer_count),
             (e.m_bIsOnline = n.is_online),
             !e.m_strTitle &&
-              N &&
-              ((e.m_strTitle = N.name),
-              (e.m_strAppTitle = N.appName || N.name)));
+              P &&
+              ((e.m_strTitle = P.name),
+              (e.m_strAppTitle = P.appName || P.name)));
           let t = n.update_interval;
           t &&
             typeof t == `number` &&
@@ -1846,13 +1819,13 @@ var Rt = class extends B {
           broadcastid: 0,
           viewertoken: this.m_broadcastSettings.ulViewerToken,
           watchlocation: t,
-          sessionid: s(),
+          sessionid: f(),
           is_webrtc: e.m_bWebRTC,
         },
         i = null;
       try {
-        i = await j.default.get(
-          h.CHAT_BASE_URL + `broadcast/getbroadcastmpd/`,
+        i = await M.default.get(
+          x.CHAT_BASE_URL + `broadcast/getbroadcastmpd/`,
           { params: r, withCredentials: !0 },
         );
       } catch (e) {
@@ -1860,7 +1833,7 @@ var Rt = class extends B {
         console.error(`Failed to get broadcast manifest!` + t.strErrorMsg, t);
       }
       if (!i || i.status != 200) {
-        e.SetState(4, w(`#BroadcastWatch_RequestFailed`));
+        e.SetState(4, D(`#BroadcastWatch_RequestFailed`));
         return;
       }
       let a = i.data;
@@ -1881,10 +1854,10 @@ var Rt = class extends B {
             );
           }, Math.random() * 3e4));
       else if (o == `waiting`) {
-        e.SetState(2, w(`#BroadcastWatch_WaitingForResponse`));
+        e.SetState(2, D(`#BroadcastWatch_WaitingForResponse`));
         let r = Date.now() - n;
         if (r > 6e4) {
-          e.SetState(4, w(`#BroadcastWatch_NotAvailable`));
+          e.SetState(4, D(`#BroadcastWatch_NotAvailable`));
           return;
         }
         let i = r > 3e4 ? a.retry : 5e3;
@@ -1893,37 +1866,37 @@ var Rt = class extends B {
         );
       } else
         o == `waiting_for_start`
-          ? (e.SetState(2, w(`#BroadcastWatch_WaitingForStart`)),
+          ? (e.SetState(2, D(`#BroadcastWatch_WaitingForStart`)),
             e.m_schManifestTimeout.Schedule(a.retry, () =>
               this.GetBroadcastManifest(e, t, n),
             ))
           : o == `waiting_for_reconnect`
-            ? (e.SetState(2, w(`#BroadcastWatch_WaitingForReconnect`)),
+            ? (e.SetState(2, D(`#BroadcastWatch_WaitingForReconnect`)),
               e.m_schManifestTimeout.Schedule(a.retry, () =>
                 this.GetBroadcastManifest(e, t, n),
               ))
             : o == `end`
-              ? e.SetState(4, w(`#BroadcastWatch_NotAvailable`))
+              ? e.SetState(4, D(`#BroadcastWatch_NotAvailable`))
               : o == `too_many_broadcasts`
-                ? e.SetState(4, w(`#BroadcastWatch_TooManyBroadcasts`))
+                ? e.SetState(4, D(`#BroadcastWatch_TooManyBroadcasts`))
                 : o == `system_not_supported`
-                  ? e.SetState(4, w(`#BroadcastWatch_SystemNotSupported`))
+                  ? e.SetState(4, D(`#BroadcastWatch_SystemNotSupported`))
                   : o == `user_restricted`
-                    ? e.SetState(4, w(`#BroadcastWatch_UserRestricted`))
+                    ? e.SetState(4, D(`#BroadcastWatch_UserRestricted`))
                     : o == `poor_upload_quality`
-                      ? e.SetState(4, w(`#BroadcastWatch_PoorUploadQuality`))
+                      ? e.SetState(4, D(`#BroadcastWatch_PoorUploadQuality`))
                       : o == `request_failed`
-                        ? e.SetState(4, w(`#BroadcastWatch_RequestFailed`))
+                        ? e.SetState(4, D(`#BroadcastWatch_RequestFailed`))
                         : o == `too_many_viewers`
-                          ? e.SetState(4, w(`#BroadcastWatch_TooManyViewers`))
-                          : e.SetState(4, w(`#BroadcastWatch_NotAvailable`));
+                          ? e.SetState(4, D(`#BroadcastWatch_TooManyViewers`))
+                          : e.SetState(4, D(`#BroadcastWatch_NotAvailable`));
     }
     async GetClipManifest(e, t) {
       e.SetState(2, ``);
-      let n = { clipid: e.m_clipID, watchlocation: t, sessionid: s() },
+      let n = { clipid: e.m_clipID, watchlocation: t, sessionid: f() },
         r = null;
       try {
-        r = await j.default.get(h.CHAT_BASE_URL + `broadcast/getclipdetails`, {
+        r = await M.default.get(x.CHAT_BASE_URL + `broadcast/getclipdetails`, {
           params: n,
           withCredentials: !0,
         });
@@ -1931,17 +1904,17 @@ var Rt = class extends B {
         (console.error(e), console.log(`Failed to get clip manifest!`));
       }
       if (!r || r.status != 200) {
-        e.SetState(4, w(`#BroadcastWatch_RequestFailed`));
+        e.SetState(4, D(`#BroadcastWatch_RequestFailed`));
         return;
       }
       let i = r.data;
       i.success == 1
         ? (e.SetState(3), (e.m_data = i), this.LoadClip(e))
-        : e.SetState(4, w(`#BroadcastWatch_RequestFailed`));
+        : e.SetState(4, D(`#BroadcastWatch_RequestFailed`));
     }
     async GetVODManifest(e, t) {
       e.SetState(2, ``);
-      let n = await Ne.fetchQuery(rt(e.m_nAppIDVOD)).catch((t) => {
+      let n = await Fe.fetchQuery(rt(e.m_nAppIDVOD)).catch((t) => {
         console.error(
           `BroadcastWatchStore:GetVODManifest: Failed to load VOD ` +
             e.m_nAppIDVOD,
@@ -1955,14 +1928,14 @@ var Rt = class extends B {
           e.SetState(3),
           (e.m_manifestURL = n.video_url),
           this.LoadVOD(e))
-        : e.SetState(4, w(`#BroadcastWatch_RequestFailed`));
+        : e.SetState(4, D(`#BroadcastWatch_RequestFailed`));
     }
     async HeartbeatBroadcast(e) {
       let t = new FormData();
       (t.append(`steamid`, e.m_steamIDBroadcast),
         t.append(`broadcastid`, e.m_ulBroadcastID),
         t.append(`viewertoken`, this.m_broadcastSettings.ulViewerToken),
-        j.default.post(h.CHAT_BASE_URL + `broadcast/heartbeat/`, t),
+        M.default.post(x.CHAT_BASE_URL + `broadcast/heartbeat/`, t),
         e.m_schHeartbeatTimeout.Schedule(
           e.m_data.heartbeat_interval * 1e3,
           () => this.HeartbeatBroadcast(e),
@@ -2011,7 +1984,7 @@ var Rt = class extends B {
       Object.assign(this.m_broadcastSettings, t);
       let n = this.m_broadcastSettings;
       ((n.bMuted = !!n.bMuted),
-        (n.nVolume = u(n.nVolume, 0, 1)),
+        (n.nVolume = S(n.nVolume, 0, 1)),
         typeof n.ulViewerToken != `string` && (n.ulViewerToken = `0`));
     }
     SaveBroadcastSettings() {
@@ -2041,16 +2014,16 @@ var Rt = class extends B {
         this.SaveBroadcastSettings());
     }
   };
-g([E], Bt.prototype, `m_mapBroadcasts`, void 0);
-var V = (function (e) {
+e([n], Bt.prototype, `m_mapBroadcasts`, void 0);
+var H = (function (e) {
     return (
       (e[(e.Timeline = 1)] = `Timeline`), (e[(e.Minimap = 2)] = `Minimap`), e
     );
   })({}),
-  H = class {
+  U = class {
     m_elVideo;
     m_player = null;
-    m_listeners = new se();
+    m_listeners = new de();
     m_gameDataParser = null;
     m_eWatchLocation = 0;
     m_bStartWithSubtitles = !1;
@@ -2071,13 +2044,13 @@ var V = (function (e) {
     m_nVideoEndPos = 0;
     m_editorStartTime = 0;
     m_editorEndTime = 0;
-    m_rgMarkers = E.array();
-    m_rgSegments = E.array();
-    m_rgRegions = E.array();
+    m_rgMarkers = n.array();
+    m_rgSegments = n.array();
+    m_rgRegions = n.array();
     m_fnOnVideoEnd;
     m_videoEndingTimer;
     constructor(e, t, n, r) {
-      (O(this),
+      (l(this),
         (this.m_elVideo = e),
         (this.m_nVolume = t),
         (this.m_bMuted = n),
@@ -2175,23 +2148,23 @@ var V = (function (e) {
       return null;
     }
     SetSubtitles(e) {
-      let t = e ? Ce[e] : -1;
+      let t = e ? Te[e] : -1;
       this.m_player.SetSubtitles(t);
     }
     SetStartWithSubtitles(e) {
       this.m_bStartWithSubtitles = e;
     }
     GetBroadcastState() {
-      return U.GetBroadcastState(this);
+      return W.GetBroadcastState(this);
     }
     GetBroadcastStateDescription() {
-      return U.GetBroadcastStateDescription(this);
+      return W.GetBroadcastStateDescription(this);
     }
     SetOnVideoCallback(e) {
       this.m_fnOnVideoEnd = e;
     }
     InitPlayer() {
-      (n(!this.m_player, `Initialized twice?`),
+      (re(!this.m_player, `Initialized twice?`),
         this.m_listeners.AddEventListener(
           this.m_elVideo,
           `playing`,
@@ -2259,63 +2232,63 @@ var V = (function (e) {
         this.GetUserInputNeeded() ||
         this.Play();
     }
-    StartBroadcast(t) {
-      if ((this.InitPlayer(), t.m_data.url)) {
-        let e = new et(this.m_elVideo);
-        (e.SetAlwaysStartWithSubtitles(this.m_bStartWithSubtitles),
-          (this.m_player = e),
-          e.PlayMPD(
-            t.m_data.url,
-            t.m_data.hls_url,
+    StartBroadcast(e) {
+      if ((this.InitPlayer(), e.m_data.url)) {
+        let t = new $e(this.m_elVideo);
+        (t.SetAlwaysStartWithSubtitles(this.m_bStartWithSubtitles),
+          (this.m_player = t),
+          t.PlayMPD(
+            e.m_data.url,
+            e.m_data.hls_url,
             void 0,
-            t.m_strCDNAuthUrlParameters,
+            e.m_strCDNAuthUrlParameters,
           ));
       } else {
-        let e = new F(this.m_elVideo);
-        ((this.m_player = e),
-          e.PlayWebRTC(
+        let t = new I(this.m_elVideo);
+        ((this.m_player = t),
+          t.PlayWebRTC(
             this.m_steamIDBroadcast,
-            t.m_ulViewerToken,
-            t.m_data.webrtc_session_id,
-            t.m_data.webrtc_turn_server,
-            t.m_data.webrtc_offer_sdp,
+            e.m_ulViewerToken,
+            e.m_data.webrtc_session_id,
+            e.m_data.webrtc_turn_server,
+            e.m_data.webrtc_offer_sdp,
           ));
       }
       (this.SetVolume(this.m_nVolume), this.m_player?.SetMuted(this.m_bMuted));
-      let n = this.m_player?.GetDASHPlayerStats();
-      (n &&
-        n.SetBroadcasterAndViewerInfo(
+      let t = this.m_player?.GetDASHPlayerStats();
+      (t &&
+        t.SetBroadcasterAndViewerInfo(
           this.m_steamIDBroadcast,
-          e.steamid,
-          t.m_ulBroadcastID,
-          t.m_ulViewerToken,
+          y.steamid,
+          e.m_ulBroadcastID,
+          e.m_ulViewerToken,
         ),
-        (this.m_BroadcastInfo = U.StartInfo(this.m_steamIDBroadcast)));
+        (this.m_BroadcastInfo = W.StartInfo(this.m_steamIDBroadcast)));
     }
     StartClip(e) {
       this.InitPlayer();
-      let t = new et(this.m_elVideo);
+      let t = new $e(this.m_elVideo);
       (t.SetAlwaysStartWithSubtitles(this.m_bStartWithSubtitles),
         (this.m_player = t),
         t.PlayMPD(e.m_data.clip_url),
         this.SetVolume(this.m_nVolume),
         this.m_player?.SetMuted(this.m_bMuted));
     }
-    StartVOD(t) {
+    StartVOD(e) {
       this.InitPlayer();
-      let n = new et(this.m_elVideo);
-      (n.SetAlwaysStartWithSubtitles(this.m_bStartWithSubtitles),
-        (this.m_player = n),
-        e.logged_in &&
-          t.m_nAppIDVOD &&
-          n.SetBookmarkAdapter(new Mt(t.m_nAppIDVOD)),
-        t.m_manifestURL && n.PlayMPD(t.m_manifestURL),
+      let t = new $e(this.m_elVideo);
+      (t.SetAlwaysStartWithSubtitles(this.m_bStartWithSubtitles),
+        (this.m_player = t),
+        y.logged_in &&
+          e.m_nAppIDVOD &&
+          t.SetBookmarkAdapter(new Mt(e.m_nAppIDVOD)),
+        e.m_manifestURL && t.PlayMPD(e.m_manifestURL),
         this.SetVolume(this.m_nVolume),
         this.m_player?.SetMuted(this.m_bMuted));
     }
     Stop() {
       (this.m_listeners.Unregister(),
-        (this.m_BroadcastInfo &&= (U.StopInfo(this.m_BroadcastInfo), null)),
+        (this.m_BroadcastInfo &&= (W.StopInfo(this.m_BroadcastInfo), null)),
         (this.m_gameDataParser = null),
         (this.m_player &&= (this.m_player.Close(), null)));
     }
@@ -2324,14 +2297,14 @@ var V = (function (e) {
     }
     Play() {
       let e = this.GetBroadcastState();
-      if (e == 0 || this.IsBroadcastClip()) U.StartVideo(this);
+      if (e == 0 || this.IsBroadcastClip()) W.StartVideo(this);
       else if (e == 3) {
-        if ((U.SetActiveVideo(this), this.m_player)) this.m_player.Play();
+        if ((W.SetActiveVideo(this), this.m_player)) this.m_player.Play();
         else if (this.IsBroadcastVOD()) {
-          let e = U.GetBroadcastVOD(this.m_nBroadcastAppIDVOD);
+          let e = W.GetBroadcastVOD(this.m_nBroadcastAppIDVOD);
           e && this.StartVOD(e);
         } else {
-          let e = U.GetBroadcast(this.m_steamIDBroadcast);
+          let e = W.GetBroadcast(this.m_steamIDBroadcast);
           e && this.StartBroadcast(e);
         }
       }
@@ -2365,12 +2338,12 @@ var V = (function (e) {
       (this.m_player &&
         (this.m_player.SetVolume(e),
         (this.m_nVolume = this.m_player.GetVolume())),
-        U.SaveVolumeChange(e, this.m_bMuted));
+        W.SaveVolumeChange(e, this.m_bMuted));
     }
     SetMute(e) {
       (this.m_player && this.m_player.SetMuted(e),
         (this.m_bMuted = e),
-        U.SaveVolumeChange(this.m_nVolume, e));
+        W.SaveVolumeChange(this.m_nVolume, e));
     }
     IsMuted() {
       return this.m_bMuted;
@@ -2453,13 +2426,13 @@ var V = (function (e) {
     }
     OnDownloadFailed(e) {
       let t = e.detail || Ze.Invalid;
-      U.BroadcastDownloadFailed(this, !0, t);
+      W.BroadcastDownloadFailed(this, !0, t);
     }
     OnWebRTCRetry() {
-      U.BroadcastDownloadFailed(this, !1);
+      W.BroadcastDownloadFailed(this, !1);
     }
     OnWebRTCFailed() {
-      U.BroadcastDownloadFailed(this, !0);
+      W.BroadcastDownloadFailed(this, !0);
     }
     OnUserInputNeeded() {
       this.m_bUserInputNeeded = !0;
@@ -2478,8 +2451,8 @@ var V = (function (e) {
       return this.m_nTimelineDuration;
     }
     GetTimeAtMousePosition(e, t, n, r) {
-      let i = o(e, t.left, t.right, n, r);
-      return Math.floor(i + 0.5);
+      let a = i(e, t.left, t.right, n, r);
+      return Math.floor(a + 0.5);
     }
     GetPercentOffsetFromTime(e, t) {
       let n = 0,
@@ -2488,7 +2461,7 @@ var V = (function (e) {
         t == 1
           ? ((r = this.m_nVideoEndPos), (n = r - this.m_nTimelineDuration))
           : ((n = 0), (r = 0)),
-        o(e, n, r, 0, 100)
+        i(e, n, r, 0, 100)
       );
     }
     GetTimelineMarkers() {
@@ -2510,37 +2483,37 @@ var V = (function (e) {
       return this.m_rgSegments.length > 0;
     }
   };
-(g([E], H.prototype, `m_player`, void 0),
-  g([E], H.prototype, `m_bPaused`, void 0),
-  g([E], H.prototype, `m_nPlaybackTime`, void 0),
-  g([E], H.prototype, `m_bBuffering`, void 0),
-  g([E], H.prototype, `m_bOnLiveEdge`, void 0),
-  g([E], H.prototype, `m_nVolume`, void 0),
-  g([E], H.prototype, `m_bMuted`, void 0),
-  g([E], H.prototype, `m_bUserInputNeeded`, void 0),
-  g([E], H.prototype, `m_bIsReplay`, void 0),
-  g([E], H.prototype, `m_nTimelineDuration`, void 0),
-  g([E], H.prototype, `m_nVideoStartPos`, void 0),
-  g([E], H.prototype, `m_nVideoEndPos`, void 0),
-  g([E], H.prototype, `m_editorStartTime`, void 0),
-  g([E], H.prototype, `m_editorEndTime`, void 0),
-  g([D.bound], H.prototype, `StartBroadcast`, null),
-  g([D.bound], H.prototype, `StartClip`, null),
-  g([D.bound], H.prototype, `StartVOD`, null),
-  g([x], H.prototype, `OnVideoPlaying`, null),
-  g([x], H.prototype, `OnVideoPause`, null),
-  g([D.bound], H.prototype, `OnVideoTimeUpdate`, null),
-  g([x], H.prototype, `OnVolumeUpdated`, null),
-  g([D.bound], H.prototype, `OnGameDataUpdate`, null),
-  g([x], H.prototype, `OnDownloadFailed`, null),
-  g([x], H.prototype, `OnWebRTCRetry`, null),
-  g([x], H.prototype, `OnWebRTCFailed`, null),
-  g([x], H.prototype, `OnUserInputNeeded`, null));
-var U = new Bt();
-window.uiBroadcastWatchStore = U;
-var W = l(),
+(e([n], U.prototype, `m_player`, void 0),
+  e([n], U.prototype, `m_bPaused`, void 0),
+  e([n], U.prototype, `m_nPlaybackTime`, void 0),
+  e([n], U.prototype, `m_bBuffering`, void 0),
+  e([n], U.prototype, `m_bOnLiveEdge`, void 0),
+  e([n], U.prototype, `m_nVolume`, void 0),
+  e([n], U.prototype, `m_bMuted`, void 0),
+  e([n], U.prototype, `m_bUserInputNeeded`, void 0),
+  e([n], U.prototype, `m_bIsReplay`, void 0),
+  e([n], U.prototype, `m_nTimelineDuration`, void 0),
+  e([n], U.prototype, `m_nVideoStartPos`, void 0),
+  e([n], U.prototype, `m_nVideoEndPos`, void 0),
+  e([n], U.prototype, `m_editorStartTime`, void 0),
+  e([n], U.prototype, `m_editorEndTime`, void 0),
+  e([g.bound], U.prototype, `StartBroadcast`, null),
+  e([g.bound], U.prototype, `StartClip`, null),
+  e([g.bound], U.prototype, `StartVOD`, null),
+  e([C], U.prototype, `OnVideoPlaying`, null),
+  e([C], U.prototype, `OnVideoPause`, null),
+  e([g.bound], U.prototype, `OnVideoTimeUpdate`, null),
+  e([C], U.prototype, `OnVolumeUpdated`, null),
+  e([g.bound], U.prototype, `OnGameDataUpdate`, null),
+  e([C], U.prototype, `OnDownloadFailed`, null),
+  e([C], U.prototype, `OnWebRTCRetry`, null),
+  e([C], U.prototype, `OnWebRTCFailed`, null),
+  e([C], U.prototype, `OnUserInputNeeded`, null));
+var W = new Bt();
+window.uiBroadcastWatchStore = W;
+var G = ie(),
   Vt = 500,
-  Ht = class extends k.Component {
+  Ht = class extends A.Component {
     render() {
       let {
           keyExtractor: e,
@@ -2552,10 +2525,10 @@ var W = l(),
           ...o
         } = this.props,
         s = { ...(t || {}), transitionDuration: `${n / 1e3}s` };
-      return (0, W.jsx)(ft, {
+      return (0, G.jsx)(ft, {
         ...o,
-        className: _(`crossfade`, r),
-        children: (0, W.jsx)(
+        className: te(`crossfade`, r),
+        children: (0, G.jsx)(
           ze,
           {
             nodeRef: a,
@@ -2572,72 +2545,72 @@ var W = l(),
 function Ut(e) {
   let { src: t, ...n } = e,
     r = { backgroundImage: `url(${t})` },
-    i = k.useRef(null);
-  return (0, W.jsx)(Ht, {
+    i = A.useRef(null);
+  return (0, G.jsx)(Ht, {
     style: r,
     keyExtractor: () => t,
     childRef: i,
     ...n,
-    children: (0, W.jsx)(`div`, { ref: i, className: `crossfade-img` }),
+    children: (0, G.jsx)(`div`, { ref: i, className: `crossfade-img` }),
   });
 }
 function Wt(e) {
   let { gidEvent: t } = e,
     n = He(t);
-  return n ? (0, W.jsx)(it, { event: n, language: ne(p.LANGUAGE) }) : null;
+  return n ? (0, G.jsx)(it, { event: n, language: ne(u.LANGUAGE) }) : null;
 }
 function Gt() {
-  return (0, W.jsx)(`div`, {
+  return (0, G.jsx)(`div`, {
     className: `STV_ReplayBanner`,
-    children: w(`#DASHPlayerControls_IsReplay`),
+    children: D(`#DASHPlayerControls_IsReplay`),
   });
 }
-var Kt = T((e) => {
+var Kt = O((e) => {
     let t = e.video;
     if (t && (t.IsBroadcastClip() || t.IsBroadcastVOD())) return null;
-    let n = L.Loading,
+    let n = R.Loading,
       r = ``;
     if (t) {
       ((n = t.GetBroadcastState()), (r = t.GetBroadcastStateDescription()));
       let e = t.IsBuffering();
-      (n == L.Unlocking && ((n = L.Loading), (r = ``)),
-        n == L.Ready && e && ((n = L.Loading), (r = ``)));
+      (n == R.Unlocking && ((n = R.Loading), (r = ``)),
+        n == R.Ready && e && ((n = R.Loading), (r = ``)));
     }
-    if ((t && n != L.Error && t.GetUserInputNeeded()) || n == L.Ready)
+    if ((t && n != R.Error && t.GetUserInputNeeded()) || n == R.Ready)
       return null;
-    let i = n == L.Loading;
-    return (0, W.jsxs)(`div`, {
+    let i = n == R.Loading;
+    return (0, G.jsxs)(`div`, {
       className: `BroadcastVideoWatchState`,
       style: { filter: `hue-rotate(40deg)` },
       children: [
-        i && (0, W.jsx)(Ke, {}),
+        i && (0, G.jsx)(Ke, {}),
         !i &&
-          (0, W.jsx)(`div`, {
+          (0, G.jsx)(`div`, {
             className: `BroadcastVideoWatchState_Text`,
             children: r,
           }),
       ],
     });
   }),
-  qt = class extends k.Component {
+  qt = class extends A.Component {
     OnClick() {
-      U.UserInputClickVideo(this.props.video);
+      W.UserInputClickVideo(this.props.video);
     }
     render() {
-      return (0, W.jsxs)(`div`, {
+      return (0, G.jsxs)(`div`, {
         className: `BroadcastVideoUserInputNeeded`,
         onClick: this.OnClick,
         children: [
-          (0, W.jsx)(xe, {}),
-          (0, W.jsx)(`span`, {
-            children: w(`#DASHPlayerControls_ClickToPlay`),
+          (0, G.jsx)(Ce, {}),
+          (0, G.jsx)(`span`, {
+            children: D(`#DASHPlayerControls_ClickToPlay`),
           }),
         ],
       });
     }
   };
-g([x], qt.prototype, `OnClick`, null);
-var Jt = class extends k.Component {
+e([C], qt.prototype, `OnClick`, null);
+var Jt = class extends A.Component {
   constructor(e) {
     super(e);
   }
@@ -2646,101 +2619,101 @@ var Jt = class extends k.Component {
   }
   render() {
     let e = this.props.stats;
-    return (0, W.jsxs)(`div`, {
+    return (0, G.jsxs)(`div`, {
       className: `dash_video_stats`,
       children: [
-        (0, W.jsx)(`button`, {
+        (0, G.jsx)(`button`, {
           className: `dash_stat_close_button`,
           onClick: this.HideStats,
-          children: (0, W.jsx)(ue, {}),
+          children: (0, G.jsx)(fe, {}),
         }),
-        (0, W.jsxs)(`div`, {
+        (0, G.jsxs)(`div`, {
           children: [
-            w(`#DASHPlayerStats_BufferingResolution`),
+            D(`#DASHPlayerStats_BufferingResolution`),
             ` `,
-            (0, W.jsx)(`span`, {
+            (0, G.jsx)(`span`, {
               className: `videoStatsValue`,
               children: e.GetBufferingResolutionToDisplay(),
             }),
           ],
         }),
-        (0, W.jsxs)(`div`, {
+        (0, G.jsxs)(`div`, {
           children: [
-            w(`#DASHPlayerStats_PlaybackResolution`),
+            D(`#DASHPlayerStats_PlaybackResolution`),
             ` `,
-            (0, W.jsx)(`span`, {
+            (0, G.jsx)(`span`, {
               className: `videoStatsValue`,
               children: e.GetPlaybackResolutionToDisplay(),
             }),
           ],
         }),
-        (0, W.jsxs)(`div`, {
+        (0, G.jsxs)(`div`, {
           children: [
-            w(`#DASHPlayerStats_HtmlResolution`),
+            D(`#DASHPlayerStats_HtmlResolution`),
             ` `,
-            (0, W.jsx)(`span`, {
+            (0, G.jsx)(`span`, {
               className: `videoStatsValue`,
               children: e.GetHTMLVideoResolutionToDisplay(),
             }),
           ],
         }),
-        (0, W.jsxs)(`div`, {
+        (0, G.jsxs)(`div`, {
           children: [
-            w(`#DASHPlayerStats_ContentServer`),
+            D(`#DASHPlayerStats_ContentServer`),
             ` `,
-            (0, W.jsx)(`span`, {
+            (0, G.jsx)(`span`, {
               className: `videoStatsValue`,
               children: e.GetContentServerToDisplay(),
             }),
           ],
         }),
-        (0, W.jsxs)(`div`, {
+        (0, G.jsxs)(`div`, {
           children: [
-            w(`#DASHPlayerStats_StallEvents`),
+            D(`#DASHPlayerStats_StallEvents`),
             ` `,
-            (0, W.jsx)(`span`, {
+            (0, G.jsx)(`span`, {
               className: `videoStatsValue`,
               children: e.GetStalledEventsToDisplay(),
             }),
           ],
         }),
-        (0, W.jsxs)(`div`, {
+        (0, G.jsxs)(`div`, {
           children: [
-            w(`#DASHPlayerStats_FailedDownloads`),
+            D(`#DASHPlayerStats_FailedDownloads`),
             ` `,
-            (0, W.jsx)(`span`, {
+            (0, G.jsx)(`span`, {
               className: `videoStatsValue`,
               children: e.GetFailedDownloadsToDisplay(),
             }),
           ],
         }),
-        (0, W.jsxs)(`div`, {
+        (0, G.jsxs)(`div`, {
           children: [
-            w(`#DASHPlayerStats_TimeToFirstFrame`),
+            D(`#DASHPlayerStats_TimeToFirstFrame`),
             ` `,
-            (0, W.jsx)(`span`, {
+            (0, G.jsx)(`span`, {
               className: `videoStatsValue`,
               children: e.GetTimeToFirstFrameToDisplay(),
             }),
           ],
         }),
-        (0, W.jsxs)(`div`, {
+        (0, G.jsxs)(`div`, {
           children: [
-            w(`#DASHPlayerStats_PlaybackRate`),
+            D(`#DASHPlayerStats_PlaybackRate`),
             ` `,
-            (0, W.jsx)(`span`, {
+            (0, G.jsx)(`span`, {
               className: `videoStatsValue`,
               children: e.GetPlaybackRateForDisplay(),
             }),
           ],
         }),
-        (0, W.jsx)(Yt, { stats: e }),
+        (0, G.jsx)(Yt, { stats: e }),
       ],
     });
   }
 };
-(g([x], Jt.prototype, `HideStats`, null), (Jt = g([T], Jt)));
-var Yt = class extends k.Component {
+(e([C], Jt.prototype, `HideStats`, null), (Jt = e([O], Jt)));
+var Yt = class extends A.Component {
   constructor(e) {
     super(e);
   }
@@ -2751,7 +2724,7 @@ var Yt = class extends k.Component {
       i = e ? t.GetNumBufferedVideoRanges() : t.GetNumBufferedAudioRanges();
     if (i > 0)
       for (let a = 0; a < i; ++a) {
-        let i = w(
+        let i = D(
             e
               ? `#DASHPlayerStats_VideoBufferRange`
               : `#DASHPlayerStats_AudioBufferRange`,
@@ -2761,13 +2734,13 @@ var Yt = class extends k.Component {
             ? t.GetBufferedVideoSegmentForDisplay(a)
             : t.GetBufferedAudioSegmentForDisplay(a);
         n.push(
-          (0, W.jsxs)(
+          (0, G.jsxs)(
             `div`,
             {
               children: [
                 i,
                 ` `,
-                (0, W.jsx)(`span`, {
+                (0, G.jsx)(`span`, {
                   className: `videoStatsValue`,
                   children: o,
                 }),
@@ -2778,56 +2751,56 @@ var Yt = class extends k.Component {
         );
       }
     else {
-      let t = w(
+      let t = D(
         e
           ? `#DASHPlayerStats_VideoNoRangeInformation`
           : `#DASHPlayerStats_AudioNoRangeInformation`,
       );
-      n.push((0, W.jsx)(`div`, { children: t }, r + `none`));
+      n.push((0, G.jsx)(`div`, { children: t }, r + `none`));
     }
     return n;
   }
   render() {
     let e = this.props.stats;
-    return (0, W.jsxs)(`div`, {
+    return (0, G.jsxs)(`div`, {
       className: `dash_video_quick_stats`,
       children: [
-        (0, W.jsxs)(`div`, {
+        (0, G.jsxs)(`div`, {
           children: [
-            w(`#DASHPlayerStats_BytesReceived`),
+            D(`#DASHPlayerStats_BytesReceived`),
             ` `,
-            (0, W.jsx)(`span`, {
+            (0, G.jsx)(`span`, {
               className: `videoStatsValue`,
               children: e.GetBytesReceivedToDisplay(),
             }),
           ],
         }),
         this.props.stats.BHasFrameInformation() &&
-          (0, W.jsxs)(`div`, {
+          (0, G.jsxs)(`div`, {
             children: [
-              w(`#DASHPlayerStats_DroppedFrames`),
+              D(`#DASHPlayerStats_DroppedFrames`),
               ` `,
-              (0, W.jsx)(`span`, {
+              (0, G.jsx)(`span`, {
                 className: `videoStatsValue`,
                 children: e.GetDroppedFramesToDisplay(),
               }),
             ],
           }),
-        (0, W.jsxs)(`div`, {
+        (0, G.jsxs)(`div`, {
           children: [
-            w(`#DASHPlayerStats_VideoBuffered`),
+            D(`#DASHPlayerStats_VideoBuffered`),
             ` `,
-            (0, W.jsxs)(`span`, {
+            (0, G.jsxs)(`span`, {
               className: `videoStatsValue`,
               children: [e.GetVideoBufferedToDisplay(), ` `],
             }),
           ],
         }),
-        (0, W.jsxs)(`div`, {
+        (0, G.jsxs)(`div`, {
           children: [
-            w(`#DASHPlayerStats_AudioBuffered`),
+            D(`#DASHPlayerStats_AudioBuffered`),
             ` `,
-            (0, W.jsxs)(`span`, {
+            (0, G.jsxs)(`span`, {
               className: `videoStatsValue`,
               children: [e.GetAudioBufferedToDisplay(), ` `],
             }),
@@ -2835,81 +2808,81 @@ var Yt = class extends k.Component {
         }),
         this.createBufferedRange(!0),
         this.createBufferedRange(!1),
-        (0, W.jsxs)(`div`, {
+        (0, G.jsxs)(`div`, {
           children: [
-            w(`#DASHPlayerStats_BandwidthRequired`),
+            D(`#DASHPlayerStats_BandwidthRequired`),
             ` `,
-            (0, W.jsx)(`span`, {
+            (0, G.jsx)(`span`, {
               className: `videoStatsValue`,
               children: e.GetBandwidthRequiredToDisplay(),
             }),
           ],
         }),
-        (0, W.jsxs)(`div`, {
+        (0, G.jsxs)(`div`, {
           children: [
-            w(`#DASHPlayerStats_BandwidthVideo`),
+            D(`#DASHPlayerStats_BandwidthVideo`),
             ` `,
-            (0, W.jsx)(`span`, {
+            (0, G.jsx)(`span`, {
               className: `videoStatsValue`,
               children: e.GetBandwithVideoToDisplay(),
             }),
           ],
         }),
-        (0, W.jsxs)(`div`, {
+        (0, G.jsxs)(`div`, {
           children: [
-            w(`#DASHPlayerStats_BandwidthNums`),
+            D(`#DASHPlayerStats_BandwidthNums`),
             ` `,
-            (0, W.jsx)(`span`, {
+            (0, G.jsx)(`span`, {
               className: `videoStatsValue`,
               children: e.GetBandwidthStatsToDisplay(),
             }),
           ],
         }),
-        (0, W.jsxs)(`div`, {
+        (0, G.jsxs)(`div`, {
           children: [
-            w(`#DASHPlayerStats_DownloadNums`),
+            D(`#DASHPlayerStats_DownloadNums`),
             ` `,
-            (0, W.jsx)(`span`, {
+            (0, G.jsx)(`span`, {
               className: `videoStatsValue`,
               children: e.GetDownloadTimeStatsToDisplay(),
             }),
           ],
         }),
-        (0, W.jsxs)(`div`, {
+        (0, G.jsxs)(`div`, {
           children: [
-            w(`#DASHPlayerStats_ActiveDownloads`),
+            D(`#DASHPlayerStats_ActiveDownloads`),
             ` `,
-            (0, W.jsx)(`span`, {
+            (0, G.jsx)(`span`, {
               className: `videoStatsValue`,
               children: e.GetActiveDownloadsToDisplay(),
             }),
           ],
         }),
-        (0, W.jsxs)(`div`, {
+        (0, G.jsxs)(`div`, {
           children: [
-            w(`#DASHPlayerStats_VideoDownloadProgress`),
+            D(`#DASHPlayerStats_VideoDownloadProgress`),
             ` `,
-            (0, W.jsx)(`span`, {
+            (0, G.jsx)(`span`, {
               className: `videoStatsValue`,
               children: e.GetVideoDownloadProgressToDisplay(),
             }),
           ],
         }),
-        (0, W.jsxs)(`div`, {
+        (0, G.jsxs)(`div`, {
           children: [
-            w(`#DASHPlayerStats_DroppingFrames`),
+            D(`#DASHPlayerStats_DroppingFrames`),
             ` `,
-            (0, W.jsx)(`span`, {
+            (0, G.jsx)(`span`, {
               className: `videoStatsValue`,
               children: e.GetPersistentFrameDropsForDisplay(),
             }),
           ],
         }),
-        (0, W.jsxs)(`div`, {
+        (0, G.jsxs)(`div`, {
           children: [
-            w(`#DASHPlayerStats_CurrentFPS`),
+            D(`#DASHPlayerStats_CurrentFPS`),
             ` `,
-            (0, W.jsx)(`span`, {
+            (0, G.jsx)(`span`, {
               className: `videoStatsValue`,
               children: e.GetCurrentFPSForDisplay(),
             }),
@@ -2919,14 +2892,14 @@ var Yt = class extends k.Component {
     });
   }
 };
-Yt = g([T], Yt);
-var G = class extends k.Component {
+Yt = e([O], Yt);
+var K = class extends A.Component {
   m_elSettingsButton;
   m_SettingsButtonPos;
   m_elClickListener = null;
   m_elSettingsPanel = null;
-  m_elSubtitlesButton = k.createRef();
-  m_elSubtitlesPanel = k.createRef();
+  m_elSubtitlesButton = A.createRef();
+  m_elSubtitlesPanel = A.createRef();
   m_SubtitlesButtonPos;
   constructor(e) {
     (super(e), (this.state = { bSettingsOpen: !1, bSubtitlesOpen: !1 }));
@@ -2951,9 +2924,9 @@ var G = class extends k.Component {
   }
   OnMouseUp(e) {
     (this.m_elClickListener?.removeEventListener(`mouseup`, this.OnMouseUp, !0),
-      ie(this.m_elSettingsPanel, e.target) ||
+      le(this.m_elSettingsPanel, e.target) ||
         this.setState({ bSettingsOpen: !1 }),
-      ie(this.m_elSubtitlesPanel.current, e.target) ||
+      le(this.m_elSubtitlesPanel.current, e.target) ||
         this.setState({ bSubtitlesOpen: !1 }));
   }
   bindSettingsButton(e) {
@@ -2973,7 +2946,7 @@ var G = class extends k.Component {
       i,
       a = [],
       o = 0,
-      s = (0, W.jsx)(
+      s = (0, G.jsx)(
         `div`,
         { className: `settingsMenuSeparator` },
         `separator`,
@@ -2983,8 +2956,8 @@ var G = class extends k.Component {
         ((e = !0),
         (i = this.props.video.GetVideoRepresentations()),
         (a = i.map((e) =>
-          (0, W.jsx)(
-            be,
+          (0, G.jsx)(
+            Se,
             {
               onClick: () => {
                 (this.props.video.SetVideoRepresentation(e),
@@ -2998,11 +2971,11 @@ var G = class extends k.Component {
         )),
         a.push(s),
         a.push(
-          (0, W.jsxs)(
-            he,
+          (0, G.jsxs)(
+            _e,
             {
               onClick: this.OnShowStats,
-              children: [w(`#Broadcast_VideoContext_ToggleStats`), `	`],
+              children: [D(`#Broadcast_VideoContext_ToggleStats`), `	`],
             },
             `statsToggle`,
           ),
@@ -3013,8 +2986,8 @@ var G = class extends k.Component {
       ((t = !0),
         (a = []),
         a.push(
-          (0, W.jsx)(
-            be,
+          (0, G.jsx)(
+            Se,
             {
               onClick: () => {
                 (this.props.video.SetSubtitles(null),
@@ -3024,7 +2997,7 @@ var G = class extends k.Component {
               },
               className: `NoSubtitles`,
               bChecked: !1,
-              children: w(`#Broadcast_None`),
+              children: D(`#Broadcast_None`),
             },
             `none`,
           ),
@@ -3032,8 +3005,8 @@ var G = class extends k.Component {
       for (let e = 0; e < this.props.video.ListSubtitles().length; e++) {
         let t = this.props.video.ListSubtitles()[e];
         a.push(
-          (0, W.jsx)(
-            be,
+          (0, G.jsx)(
+            Se,
             {
               onClick: () => {
                 (this.props.video.SetSubtitles(t.language),
@@ -3051,29 +3024,29 @@ var G = class extends k.Component {
       o = -292;
     }
     let c = this.props.video.BHasPlayer() && this.props.video.BHasTimedText();
-    return (0, W.jsxs)(`div`, {
+    return (0, G.jsxs)(`div`, {
       className: `STV_BroadcastSettings`,
       children: [
         c &&
-          (0, W.jsx)(`div`, {
+          (0, G.jsx)(`div`, {
             className:
               `videoControlButton` + (c ? ` ClosedCaptionsActive` : ``),
             onClick: this.OnSubtitlesClick,
             ref: this.m_elSubtitlesButton,
-            children: (0, W.jsx)(Oe, {}),
+            children: (0, G.jsx)(Ae, {}),
           }),
-        (0, W.jsx)(`div`, {
+        (0, G.jsx)(`div`, {
           className:
             `videoControlButton VideoSettings ` +
             (e ? ` VideoSettingsOpen` : ``),
           onClick: this.OnVideoControlClick,
           ref: this.bindSettingsButton,
-          children: (0, W.jsx)(Ee, {}),
+          children: (0, G.jsx)(Oe, {}),
         }),
-        (0, W.jsx)(K, { video: n }),
+        (0, G.jsx)(q, { video: n }),
         r &&
           r.map((e) =>
-            (0, W.jsx)(
+            (0, G.jsx)(
               `div`,
               {
                 className: `videoControlButton videoControlFitWidth`,
@@ -3083,7 +3056,7 @@ var G = class extends k.Component {
             ),
           ),
         e &&
-          (0, W.jsx)(`div`, {
+          (0, G.jsx)(`div`, {
             ref: this.BindSettingsPanel,
             className: `STV_BroadcastSettingsPanel`,
             style: {
@@ -3091,13 +3064,13 @@ var G = class extends k.Component {
               top: this.m_SettingsButtonPos[1],
               marginTop: o,
             },
-            children: (0, W.jsx)(`div`, {
+            children: (0, G.jsx)(`div`, {
               className: `STV_BroadcastSettingsMenuItems`,
               children: a,
             }),
           }),
         t &&
-          (0, W.jsx)(`div`, {
+          (0, G.jsx)(`div`, {
             ref: this.m_elSubtitlesPanel,
             className: `STV_BroadcastSettingsPanel SubtitlesMenu`,
             style: {
@@ -3106,7 +3079,7 @@ var G = class extends k.Component {
               top: this.m_SubtitlesButtonPos[1],
               marginTop: o,
             },
-            children: (0, W.jsx)(`div`, {
+            children: (0, G.jsx)(`div`, {
               className: `STV_BroadcastSettingsMenuItems`,
               children: a,
             }),
@@ -3115,20 +3088,20 @@ var G = class extends k.Component {
     });
   }
 };
-(g([x], G.prototype, `OnVideoControlClick`, null),
-  g([x], G.prototype, `OnSubtitlesClick`, null),
-  g([x], G.prototype, `OnMouseUp`, null),
-  g([x], G.prototype, `bindSettingsButton`, null),
-  g([x], G.prototype, `BindSettingsPanel`, null),
-  g([x], G.prototype, `OnShowStats`, null));
+(e([C], K.prototype, `OnVideoControlClick`, null),
+  e([C], K.prototype, `OnSubtitlesClick`, null),
+  e([C], K.prototype, `OnMouseUp`, null),
+  e([C], K.prototype, `bindSettingsButton`, null),
+  e([C], K.prototype, `BindSettingsPanel`, null),
+  e([C], K.prototype, `OnShowStats`, null));
 var Xt = !0,
-  K = class extends k.Component {
+  q = class extends A.Component {
     constructor(e) {
-      (super(e), O(this));
+      (super(e), l(this));
     }
     k_nHideSliderTimeout = 1500;
     m_bShowSlider = Xt;
-    m_schHideSlider = new S();
+    m_schHideSlider = new w();
     m_bChildDragging = !1;
     m_bMouseOver = !1;
     componentWillUnmount() {
@@ -3174,34 +3147,34 @@ var Xt = !0,
       return (
         this.m_bShowSlider && (i += ` ShowVolumeSlider`),
         t && (i += ` muted`),
-        (0, W.jsx)(`div`, {
+        (0, G.jsx)(`div`, {
           className: i,
           onMouseEnter: this.OnMouseEnter,
           onMouseLeave: this.OnMouseLeave,
-          children: (0, W.jsxs)(`div`, {
+          children: (0, G.jsxs)(`div`, {
             className: `BroadcastVolumeControl_FixedLayout`,
             children: [
-              (0, W.jsx)(`div`, {
+              (0, G.jsx)(`div`, {
                 className: r,
                 onClick: this.ToggleMute,
-                children: (0, W.jsx)(pe, {}),
+                children: (0, G.jsx)(he, {}),
               }),
-              (0, W.jsx)(q, { video: e, onDrag: this.OnChildDrag }),
+              (0, G.jsx)(J, { video: e, onDrag: this.OnChildDrag }),
             ],
           }),
         })
       );
     }
   };
-(g([E], K.prototype, `m_bShowSlider`, void 0),
-  g([x], K.prototype, `ToggleMute`, null),
-  g([x], K.prototype, `OnMouseEnter`, null),
-  g([x], K.prototype, `OnMouseLeave`, null),
-  g([x], K.prototype, `OnChildDrag`, null),
-  (K = g([T], K)));
-var q = class extends k.Component {
+(e([n], q.prototype, `m_bShowSlider`, void 0),
+  e([C], q.prototype, `ToggleMute`, null),
+  e([C], q.prototype, `OnMouseEnter`, null),
+  e([C], q.prototype, `OnMouseLeave`, null),
+  e([C], q.prototype, `OnChildDrag`, null),
+  (q = e([O], q)));
+var J = class extends A.Component {
   constructor(e) {
-    (super(e), O(this));
+    (super(e), l(this));
   }
   m_elSlider = null;
   m_nVolumeStartOfDrag = 0;
@@ -3239,10 +3212,10 @@ var q = class extends k.Component {
   }
   SetVolumeWithCoord(e, t) {
     let n = e.getBoundingClientRect(),
-      r = o(t, n.left, n.right, 0, 1),
-      i = u(r, 0, 1),
-      a = this.props.video;
-    (a.SetMute(r < 0.01), a.SetVolume(i));
+      r = i(t, n.left, n.right, 0, 1),
+      a = S(r, 0, 1),
+      o = this.props.video;
+    (o.SetMute(r < 0.01), o.SetVolume(a));
   }
   render() {
     let e = this.props.video,
@@ -3250,16 +3223,16 @@ var q = class extends k.Component {
     e.IsMuted() && (t = 0);
     let n = { left: `${t}%` },
       r = { width: `${t}%` };
-    return (0, W.jsxs)(`div`, {
+    return (0, G.jsxs)(`div`, {
       className: `BroadcastVolumeSlider`,
       onMouseDown: this.OnMouseDown,
       children: [
-        (0, W.jsx)(`div`, { className: `BroadcastVolumeSlider_Track` }),
-        (0, W.jsx)(`div`, {
+        (0, G.jsx)(`div`, { className: `BroadcastVolumeSlider_Track` }),
+        (0, G.jsx)(`div`, {
           className: `BroadcastVolumeSlider_Fill`,
           style: r,
         }),
-        (0, W.jsx)(`div`, {
+        (0, G.jsx)(`div`, {
           className: `BroadcastVolumeSlider_Thumb`,
           style: n,
         }),
@@ -3267,21 +3240,21 @@ var q = class extends k.Component {
     });
   }
 };
-(g([x], q.prototype, `OnMouseDown`, null),
-  g([x], q.prototype, `OnMouseMove`, null),
-  g([x], q.prototype, `OnMouseUp`, null),
-  g([D], q.prototype, `SetVolumeWithCoord`, null),
-  (q = g([T], q)));
+(e([C], J.prototype, `OnMouseDown`, null),
+  e([C], J.prototype, `OnMouseMove`, null),
+  e([C], J.prototype, `OnMouseUp`, null),
+  e([g], J.prototype, `SetVolumeWithCoord`, null),
+  (J = e([O], J)));
 var Zt = 3200,
   Qt = 15,
-  J = class extends k.Component {
-    m_schHideControls = new S();
-    m_schUnmountControls = new S();
+  Y = class extends A.Component {
+    m_schHideControls = new w();
+    m_schUnmountControls = new w();
     m_elVideo = null;
     m_elBroadcastPlayer = null;
     m_bMouseDown = !1;
     m_elMouseDown = null;
-    m_listeners = new se();
+    m_listeners = new de();
     constructor(e) {
       (super(e),
         (this.state = {
@@ -3296,7 +3269,7 @@ var Zt = 3200,
     StopVideo() {
       let e = this.state.video;
       e &&
-        (U.StopVideo(e),
+        (W.StopVideo(e),
         this.setState({ video: null }),
         this.props.fnSetBroadcastVideo?.(null));
     }
@@ -3367,7 +3340,7 @@ var Zt = 3200,
       (this.StopVideo(),
         this.props.steamIDBroadcast
           ? e &&
-            (t = U.CreateBroadcastVideo(
+            (t = W.CreateBroadcastVideo(
               e,
               this.props.steamIDBroadcast,
               this.props.watchLocation,
@@ -3375,14 +3348,14 @@ var Zt = 3200,
             ))
           : this.props.broadcastClipID
             ? e &&
-              (t = U.CreateClipVideo(
+              (t = W.CreateClipVideo(
                 e,
                 this.props.broadcastClipID,
                 this.props.watchLocation,
               ))
             : this.props.nAppIDVOD &&
               e &&
-              ((t = U.CreateVODVideo(
+              ((t = W.CreateVODVideo(
                 e,
                 this.props.nAppIDVOD,
                 this.props.watchLocation,
@@ -3443,7 +3416,7 @@ var Zt = 3200,
     }
     OnContextMenu(e) {
       this.state.bFullscreen ||
-        (de((0, W.jsx)(fe, { children: this.GetContextMenuItems() }), e),
+        (pe((0, G.jsx)(me, { children: this.GetContextMenuItems() }), e),
         e.preventDefault());
     }
     ToggleStatsView(e) {
@@ -3457,7 +3430,7 @@ var Zt = 3200,
       if (!t || !this.props.onOpenLinkInNewWindow) return;
       let n = t.GetBroadcastInfo();
       if (!n) return;
-      let r = qe(`${h.STORE_BASE_URL}app/${n.m_strAppId}`);
+      let r = qe(`${x.STORE_BASE_URL}app/${n.m_strAppId}`);
       (this.props.onOpenLinkInNewWindow(e, r), e.stopPropagation());
     }
     GetContextMenuItems() {
@@ -3467,14 +3440,14 @@ var Zt = 3200,
       let n = t.GetBroadcastInfo();
       return (
         e.push(
-          (0, W.jsx)(
-            _e,
+          (0, G.jsx)(
+            ye,
             {
               bChecked: this.state.bShowStats,
               onSelected: (e) => {
                 this.ToggleStatsView(e);
               },
-              children: w(`#Broadcast_VideoContext_ToggleStats`),
+              children: D(`#Broadcast_VideoContext_ToggleStats`),
             },
             `togglestats`,
           ),
@@ -3483,13 +3456,13 @@ var Zt = 3200,
           n.m_strAppId != `0` &&
           Number.parseInt(n.m_strAppId) != 7 &&
           e.push(
-            (0, W.jsx)(
-              ve,
+            (0, G.jsx)(
+              be,
               {
                 onSelected: (e) => {
                   this.ShowStorePage(e);
                 },
-                children: w(`#Broadcast_VideoContext_OpenStore`),
+                children: D(`#Broadcast_VideoContext_OpenStore`),
               },
               `visitstore`,
             ),
@@ -3506,8 +3479,8 @@ var Zt = 3200,
     OnToggleFullscreen() {
       this.m_elBroadcastPlayer &&
         (ce(this.m_elBroadcastPlayer)
-          ? ae(this.m_elBroadcastPlayer)
-          : le(this.m_elBroadcastPlayer, this.m_elVideo ?? void 0));
+          ? oe(this.m_elBroadcastPlayer)
+          : ue(this.m_elBroadcastPlayer, this.m_elVideo ?? void 0));
     }
     OnFullscreenChange(e) {
       if (!this.m_elBroadcastPlayer) return;
@@ -3518,7 +3491,7 @@ var Zt = 3200,
       let e = this.state.video;
       return !e || e.GetUserInputNeeded()
         ? !0
-        : U.GetBroadcastState(e) == L.Error;
+        : W.GetBroadcastState(e) == R.Error;
     }
     render() {
       let e = this.state.video,
@@ -3542,21 +3515,21 @@ var Zt = 3200,
         !this.state.bFullscreen &&
           this.props.onTheaterMode &&
           u.push(
-            (0, W.jsx)(
+            (0, G.jsx)(
               `div`,
               {
                 onClick: this.props.onTheaterMode,
-                title: w(`#Broadcast_View_Theater`),
+                title: D(`#Broadcast_View_Theater`),
                 className: `BroadcastTheaterToggle`,
               },
               `ChatPosToggle ChatTheaterToggle`,
             ),
           ),
         u.push(
-          (0, W.jsx)(
+          (0, G.jsx)(
             `div`,
             {
-              title: w(`#Broadcast_View_Fullscreen`),
+              title: D(`#Broadcast_View_Fullscreen`),
               onClick: this.OnToggleFullscreen,
               className: `BroadcastFullscreenToggle`,
             },
@@ -3568,7 +3541,7 @@ var Zt = 3200,
         p =
           this.props.fnRenderBroadcastContext &&
           this.props.fnRenderBroadcastContext();
-      return (0, W.jsxs)(`div`, {
+      return (0, G.jsxs)(`div`, {
         ref: this.BindBroadcastPlayerRef,
         className: l,
         onMouseMove: this.OnMouseMove,
@@ -3577,11 +3550,11 @@ var Zt = 3200,
         onContextMenu: this.OnContextMenu,
         onMouseDown: this.OnMouseDown,
         children: [
-          p && (0, W.jsx)(`div`, { className: `-E3lTjmAU0M-`, children: p }),
-          r && (0, W.jsx)(Gt, {}),
+          p && (0, G.jsx)(`div`, { className: `-E3lTjmAU0M-`, children: p }),
+          r && (0, G.jsx)(Gt, {}),
           this.props.showVideoBackgroundBlur &&
             this.m_elVideo &&
-            (0, W.jsx)(at, {
+            (0, G.jsx)(at, {
               className: `videoBlur`,
               elementRef: this.m_elVideo,
               updateRate: 33,
@@ -3590,7 +3563,7 @@ var Zt = 3200,
               reductionFactor: 10,
               blurAmount: 5,
             }),
-          (0, W.jsx)(`video`, {
+          (0, G.jsx)(`video`, {
             className: `videoSrc`,
             ref: this.BindVideoRef,
             muted: this.props.bMuted ?? !0,
@@ -3601,7 +3574,7 @@ var Zt = 3200,
             onClick: this.props.fnVideoClick,
           }),
           this.props.linkRegions
-            ? (0, W.jsx)($, {
+            ? (0, G.jsx)($, {
                 linkRegions: this.props.linkRegions,
                 editMode: !!this.props.editMode,
                 onSaveLinkRegions: this.props.onSaveLinkRegions,
@@ -3609,75 +3582,75 @@ var Zt = 3200,
             : null,
           this.props.linkElement,
           c &&
-            (0, W.jsx)(`img`, {
+            (0, G.jsx)(`img`, {
               loading: `lazy`,
-              className: _(`eyYzaS8MDnA-`, `BroadcastPlaceholderImg`),
+              className: te(`eyYzaS8MDnA-`, `BroadcastPlaceholderImg`),
               src: this.state.strInitialCapsuleImageUrl,
             }),
           d &&
             e &&
-            (0, W.jsx)(en, {
+            (0, G.jsx)(en, {
               video: e,
               actions: u,
               onOpenLinkInNewWindow: this.props.onOpenLinkInNewWindow,
               onShowStats: this.ToggleStatsView,
               bIncludeClipEditor: !!this.props.bIncludeClipEditor,
             }),
-          f && (0, W.jsx)(tn, { onClick: this.props.onRequestClose }),
-          n && s && (0, W.jsx)(Jt, { stats: s, closeStats: this.CloseStats }),
-          (0, W.jsx)(Kt, { video: e }),
-          o && e && (0, W.jsx)(qt, { video: e }),
+          f && (0, G.jsx)(tn, { onClick: this.props.onRequestClose }),
+          n && s && (0, G.jsx)(Jt, { stats: s, closeStats: this.CloseStats }),
+          (0, G.jsx)(Kt, { video: e }),
+          o && e && (0, G.jsx)(qt, { video: e }),
         ],
       });
     }
   };
-(g([x], J.prototype, `BindBroadcastPlayerRef`, null),
-  g([x], J.prototype, `BindVideoRef`, null),
-  g([x], J.prototype, `OnMouseDown`, null),
-  g([x], J.prototype, `OnMouseUp`, null),
-  g([x], J.prototype, `OnMouseMove`, null),
-  g([x], J.prototype, `OnMouseLeave`, null),
-  g([x], J.prototype, `HideControls`, null),
-  g([x], J.prototype, `UmountControls`, null),
-  g([x], J.prototype, `ShowStatsView`, null),
-  g([x], J.prototype, `OnContextMenu`, null),
-  g([x], J.prototype, `ToggleStatsView`, null),
-  g([x], J.prototype, `ShowStorePage`, null),
-  g([x], J.prototype, `CloseStats`, null),
-  g([x], J.prototype, `OnToggleFullscreen`, null),
-  g([x], J.prototype, `OnFullscreenChange`, null),
-  (J = g([T], J)));
-var $t = J,
-  en = class extends k.Component {
+(e([C], Y.prototype, `BindBroadcastPlayerRef`, null),
+  e([C], Y.prototype, `BindVideoRef`, null),
+  e([C], Y.prototype, `OnMouseDown`, null),
+  e([C], Y.prototype, `OnMouseUp`, null),
+  e([C], Y.prototype, `OnMouseMove`, null),
+  e([C], Y.prototype, `OnMouseLeave`, null),
+  e([C], Y.prototype, `HideControls`, null),
+  e([C], Y.prototype, `UmountControls`, null),
+  e([C], Y.prototype, `ShowStatsView`, null),
+  e([C], Y.prototype, `OnContextMenu`, null),
+  e([C], Y.prototype, `ToggleStatsView`, null),
+  e([C], Y.prototype, `ShowStorePage`, null),
+  e([C], Y.prototype, `CloseStats`, null),
+  e([C], Y.prototype, `OnToggleFullscreen`, null),
+  e([C], Y.prototype, `OnFullscreenChange`, null),
+  (Y = e([O], Y)));
+var $t = Y,
+  en = class extends A.Component {
     render() {
       let { video: e } = this.props;
       if (!e) return null;
       let t = e.has_segments;
-      return (0, W.jsxs)(`div`, {
+      return (0, G.jsxs)(`div`, {
         className: `videoControls`,
         children: [
-          (0, W.jsx)(Q, {
+          (0, G.jsx)(cn, {
             steamID: this.props.video.GetBroadcastSteamID(),
             bHideThumbnail: !0,
             bVerticalBroadcastChat: !0,
             onOpenLinkInNewWindow: this.props.onOpenLinkInNewWindow,
           }),
-          (0, W.jsxs)(`div`, {
+          (0, G.jsxs)(`div`, {
             className: `videoControlsBottom` + (t ? `` : ` noSegments`),
             children: [
-              (0, W.jsx)(Z, {
+              (0, G.jsx)(Q, {
                 video: e,
                 bIncludeClipEditor: this.props.bIncludeClipEditor,
               }),
-              (0, W.jsxs)(`div`, {
+              (0, G.jsxs)(`div`, {
                 className: `STV_BroadcastController`,
                 children: [
-                  (0, W.jsx)(`div`, {
+                  (0, G.jsx)(`div`, {
                     className: `videoControlsButtons LeftSpacer`,
                   }),
-                  (0, W.jsx)(nn, { video: e }),
-                  (0, W.jsx)(rn, { video: e }),
-                  (0, W.jsx)(G, {
+                  (0, G.jsx)(nn, { video: e }),
+                  (0, G.jsx)(rn, { video: e }),
+                  (0, G.jsx)(K, {
                     video: e,
                     actions: this.props.actions,
                     onShowStats: this.props.onShowStats,
@@ -3690,19 +3663,19 @@ var $t = J,
       });
     }
   };
-en = g([T], en);
-var tn = class extends k.PureComponent {
+en = e([O], en);
+var tn = class extends A.PureComponent {
     render() {
       return this.props.onClick
-        ? (0, W.jsx)(`div`, {
+        ? (0, G.jsx)(`div`, {
             className: `STV_BroadcastClose`,
             onClick: this.props.onClick,
-            children: (0, W.jsx)(ue, {}),
+            children: (0, G.jsx)(fe, {}),
           })
         : null;
     }
   },
-  nn = class extends k.Component {
+  nn = class extends A.Component {
     OnJumpBackward() {
       this.props.video.JumpTime(-15);
     }
@@ -3712,73 +3685,73 @@ var tn = class extends k.PureComponent {
     render() {
       let e = this.props.video,
         t = e.CanSeek();
-      return (0, W.jsxs)(`div`, {
+      return (0, G.jsxs)(`div`, {
         className: `videoControlsButtons PlayControls`,
         children: [
-          (0, W.jsx)(Y, { video: e }),
+          (0, G.jsx)(X, { video: e }),
           t &&
-            (0, W.jsxs)(`div`, {
+            (0, G.jsxs)(`div`, {
               className: `videoControlButton videoControlJump controlFlip`,
               onClick: this.OnJumpBackward,
               children: [
-                (0, W.jsx)(C, {
+                (0, G.jsx)(E, {
                   bHidePostArrow: !0,
                   bHidePreArrow: !0,
                   bShowJumpAheadBox: !0,
                   bFlipHorizontal: !0,
                 }),
-                (0, W.jsx)(`div`, {
+                (0, G.jsx)(`div`, {
                   className: `jumpAheadValue`,
                   children: Qt,
                 }),
               ],
             }),
-          (0, W.jsx)(an, { video: e }),
+          (0, G.jsx)(an, { video: e }),
           t &&
-            (0, W.jsxs)(`div`, {
+            (0, G.jsxs)(`div`, {
               className: `videoControlButton videoControlJump`,
               onClick: this.OnJumpForward,
               children: [
-                (0, W.jsx)(C, {
+                (0, G.jsx)(E, {
                   bHidePostArrow: !0,
                   bHidePreArrow: !0,
                   bShowJumpAheadBox: !0,
                   bFlipHorizontal: !1,
                 }),
-                (0, W.jsx)(`div`, {
+                (0, G.jsx)(`div`, {
                   className: `jumpAheadValue`,
                   children: Qt,
                 }),
               ],
             }),
-          t && (0, W.jsx)(X, { video: e }),
+          t && (0, G.jsx)(Z, { video: e }),
         ],
       });
     }
   };
-(g([x], nn.prototype, `OnJumpBackward`, null),
-  g([x], nn.prototype, `OnJumpForward`, null));
-var rn = T((e) => {
+(e([C], nn.prototype, `OnJumpBackward`, null),
+  e([C], nn.prototype, `OnJumpForward`, null));
+var rn = O((e) => {
     if (e.video.IsBroadcastClip() || e.video.IsBroadcastVOD()) return null;
     let t = (t) => {
         e.video.JumpToLiveEdge();
       },
       n = e.video.IsOnLiveEdge();
-    return (0, W.jsx)(`div`, {
+    return (0, G.jsx)(`div`, {
       className: `videoControlsButtons GoLive`,
-      children: (0, W.jsxs)(`div`, {
+      children: (0, G.jsxs)(`div`, {
         className:
           `videoControlButton videoControlGoLive` + (n ? ` isLiveEdge` : ``),
         onClick: n ? void 0 : t,
         children: [
-          (0, W.jsx)(C, {
+          (0, G.jsx)(E, {
             bHidePreArrow: !0,
             bHidePostArrow: !0,
             bFlipHorizontal: !1,
           }),
-          (0, W.jsx)(`div`, {
+          (0, G.jsx)(`div`, {
             className: `jumpGoLive`,
-            children: w(
+            children: D(
               n ? `#DASHPlayerControls_IsLive` : `#DASHPlayerControls_GoLive`,
             ),
           }),
@@ -3786,23 +3759,23 @@ var rn = T((e) => {
       }),
     });
   }),
-  an = class extends k.Component {
+  an = class extends A.Component {
     OnTogglePlayPause() {
       this.props.video.TogglePlayPause();
     }
     render() {
       let e = this.props.video.IsPaused();
-      return (0, W.jsx)(`div`, {
+      return (0, G.jsx)(`div`, {
         className: `videoControlButton buttonPlayPause`,
         onClick: this.OnTogglePlayPause,
-        children: e ? (0, W.jsx)(xe, {}) : (0, W.jsx)(ye, {}),
+        children: e ? (0, G.jsx)(Ce, {}) : (0, G.jsx)(xe, {}),
       });
     }
   };
-(g([x], an.prototype, `OnTogglePlayPause`, null), (an = g([T], an)));
-var Y = class extends k.Component {
+(e([C], an.prototype, `OnTogglePlayPause`, null), (an = e([O], an)));
+var X = class extends A.Component {
   constructor(e) {
-    (super(e), O(this), (this.video = e.video));
+    (super(e), l(this), (this.video = e.video));
   }
   componentDidUpdate() {
     this.video = this.props.video;
@@ -3825,23 +3798,23 @@ var Y = class extends k.Component {
   }
   render() {
     let e = this.props.video.BHasMarkersOrSegments();
-    return (0, W.jsx)(`div`, {
+    return (0, G.jsx)(`div`, {
       className:
         `videoControlButton jumpToMarker controlFlip` +
         (e ? `` : ` noMarkersOrSegments`) +
         (this.has_previous_marker ? `` : ` noMarkersInDirection`),
       onClick: this.OnJumpToPreviousMarkerClicked,
-      children: (0, W.jsx)(C, { bHidePostArrow: !0, bFlipHorizontal: !0 }),
+      children: (0, G.jsx)(E, { bHidePostArrow: !0, bFlipHorizontal: !0 }),
     });
   }
 };
-(g([E], Y.prototype, `video`, void 0),
-  g([Re], Y.prototype, `has_previous_marker`, null),
-  g([x], Y.prototype, `OnJumpToPreviousMarkerClicked`, null),
-  (Y = g([T], Y)));
-var X = class extends k.Component {
+(e([n], X.prototype, `video`, void 0),
+  e([ee], X.prototype, `has_previous_marker`, null),
+  e([C], X.prototype, `OnJumpToPreviousMarkerClicked`, null),
+  (X = e([O], X)));
+var Z = class extends A.Component {
   constructor(e) {
-    (super(e), O(this), (this.video = e.video));
+    (super(e), l(this), (this.video = e.video));
   }
   componentDidUpdate() {
     this.video = this.props.video;
@@ -3864,31 +3837,31 @@ var X = class extends k.Component {
   }
   render() {
     let e = this.props.video.BHasMarkersOrSegments();
-    return (0, W.jsx)(`div`, {
+    return (0, G.jsx)(`div`, {
       className:
         `videoControlButton jumpToMarker` +
         (e ? `` : ` noMarkersOrSegments`) +
         (this.has_next_marker ? `` : ` noMarkersInDirection`),
       onClick: this.OnJumpToNextMarkerClicked,
-      children: (0, W.jsx)(C, { bHidePostArrow: !0, bFlipHorizontal: !1 }),
+      children: (0, G.jsx)(E, { bHidePostArrow: !0, bFlipHorizontal: !1 }),
     });
   }
 };
-(g([E], X.prototype, `video`, void 0),
-  g([Re], X.prototype, `has_next_marker`, null),
-  g([x], X.prototype, `OnJumpToNextMarkerClicked`, null),
-  (X = g([T], X)));
+(e([n], Z.prototype, `video`, void 0),
+  e([ee], Z.prototype, `has_next_marker`, null),
+  e([C], Z.prototype, `OnJumpToNextMarkerClicked`, null),
+  (Z = e([O], Z)));
 var on = (e) =>
-  (0, W.jsx)(`div`, {
+  (0, G.jsx)(`div`, {
     className: `timelineMarker`,
     title: e.label,
     style: { left: e.pos + `%` },
     onMouseEnter: () => e.onMouseEnter(e.pos),
     onMouseLeave: e.onMouseLeave,
     onMouseDown: e.onMouseDown ? e.onMouseDown : void 0,
-    children: (0, W.jsx)(`div`, {
+    children: (0, G.jsx)(`div`, {
       className: `timelineMarkerIcon`,
-      children: (0, W.jsx)(we, {}),
+      children: (0, G.jsx)(Ee, {}),
     }),
   });
 function sn(e) {
@@ -3898,21 +3871,21 @@ function sn(e) {
     i = 1;
   return (
     t < 0 && ((i = (n - t) / 10), (t = 0), (r = ` hideFront`)),
-    (0, W.jsxs)(`div`, {
+    (0, G.jsxs)(`div`, {
       className: `STV_timelineSegment` + r,
       style: { left: t + `%`, width: n - t + `%`, opacity: i },
       onClick: e.onClick,
       children: [
-        (0, W.jsx)(`div`, {
+        (0, G.jsx)(`div`, {
           className: `STV_timelineSegmentFrontFill`,
           style: { borderColor: `rgb(` + e.color + `)` },
         }),
-        (0, W.jsx)(`div`, {
+        (0, G.jsx)(`div`, {
           className: `STV_timelineSegmentLabel`,
           style: { color: `rgb(` + e.color + `)` },
           children: e.label,
         }),
-        (0, W.jsx)(`div`, {
+        (0, G.jsx)(`div`, {
           className: `STV_timelineSegmentBackFill`,
           style: { borderColor: `rgb(` + e.color + `)` },
         }),
@@ -3920,8 +3893,8 @@ function sn(e) {
     })
   );
 }
-var Z = class extends k.Component {
-  m_elSlider = k.createRef();
+var Q = class extends A.Component {
+  m_elSlider = A.createRef();
   m_rectSlider = void 0;
   constructor(e) {
     (super(e),
@@ -3989,9 +3962,9 @@ var Z = class extends k.Component {
       i = n.GetTimelineStartPos() + n.GetTimelineDuration(),
       a = n.GetTimeAtMousePosition(e, t, r, i);
     this.state.bStartMouseDown
-      ? (n.m_editorStartTime = u(a, r, n.m_editorEndTime - 5))
+      ? (n.m_editorStartTime = S(a, r, n.m_editorEndTime - 5))
       : this.state.bEndMouseDown
-        ? (n.m_editorEndTime = u(a, n.m_editorStartTime + 5, i))
+        ? (n.m_editorEndTime = S(a, n.m_editorStartTime + 5, i))
         : a != this.state.nGrabberMouseDownTime &&
           this.setState({ nGrabberMouseDownTime: a });
   }
@@ -4023,41 +3996,41 @@ var Z = class extends k.Component {
       t = this.state.bGrabberMouseDown,
       n = e.GetPercentOffsetFromTime(
         this.state.nGrabberMouseDownTime,
-        V.Timeline,
+        H.Timeline,
       ),
-      r = e.GetPercentOffsetFromTime(e.GetPlaybackTime(), V.Timeline),
+      r = e.GetPercentOffsetFromTime(e.GetPlaybackTime(), H.Timeline),
       i = e.GetPercentOffsetFromTime(
         e.GetVideoAvailableStartTime(),
-        V.Timeline,
+        H.Timeline,
       );
     i < 0.05 && (i = 0);
-    let a = u(n, 0, 100).toFixed(1) + `%`,
-      o = u(r, 0, 100).toFixed(1) + `%`,
-      s = u(i, 0, 100).toFixed(1) + `%`,
+    let a = S(n, 0, 100).toFixed(1) + `%`,
+      o = S(r, 0, 100).toFixed(1) + `%`,
+      s = S(i, 0, 100).toFixed(1) + `%`,
       c = {},
       l = {},
-      d = {},
-      f = {};
+      u = {},
+      d = {};
     t
-      ? ((f.left = a), (c.width = a), (l.width = o), (d.width = s))
-      : ((f.left = o), (l.width = o), (d.width = s));
-    let p = Xe(e.GetPlaybackTime()),
-      m = Xe(this.state.nHoverValue ?? 0),
-      h = `STV_timelineContainer`;
-    (this.state.bGrabberMouseDown && (h += ` grabberDown`),
-      e.IsTimelineMapActive() && (h += ` minimapActive`));
-    let g = ``;
+      ? ((d.left = a), (c.width = a), (l.width = o), (u.width = s))
+      : ((d.left = o), (l.width = o), (u.width = s));
+    let f = Xe(e.GetPlaybackTime()),
+      p = Xe(this.state.nHoverValue ?? 0),
+      m = `STV_timelineContainer`;
+    (this.state.bGrabberMouseDown && (m += ` grabberDown`),
+      e.IsTimelineMapActive() && (m += ` minimapActive`));
+    let h = ``;
     ((n = t ? n : r),
       n > 100
-        ? (g = ` grabberOffScreenRight grabberOffscreen`)
-        : n < 0 && (g = ` grabberOffScreenLeft grabberOffscreen`));
-    let ee = [];
+        ? (h = ` grabberOffScreenRight grabberOffscreen`)
+        : n < 0 && (h = ` grabberOffScreenLeft grabberOffscreen`));
+    let g = [];
     e.GetTimelineMarkers().forEach((t, n) => {
-      let r = e.GetPercentOffsetFromTime(t.nTime, V.Timeline);
+      let r = e.GetPercentOffsetFromTime(t.nTime, H.Timeline);
       r < 0 ||
         r > 100 ||
-        ee.push(
-          (0, W.jsx)(
+        g.push(
+          (0, G.jsx)(
             on,
             {
               pos: r,
@@ -4071,12 +4044,12 @@ var Z = class extends k.Component {
     });
     let _ = [];
     e.GetTimelineSegments().forEach((t, n) => {
-      let r = e.GetPercentOffsetFromTime(t.nTimeStart, V.Timeline);
+      let r = e.GetPercentOffsetFromTime(t.nTimeStart, H.Timeline);
       if (r > 100) return;
-      let i = e.GetPercentOffsetFromTime(t.nTimeEnd, V.Timeline);
+      let i = e.GetPercentOffsetFromTime(t.nTimeEnd, H.Timeline);
       i < 0 ||
         _.push(
-          (0, W.jsx)(
+          (0, G.jsx)(
             sn,
             {
               startPos: r,
@@ -4089,26 +4062,26 @@ var Z = class extends k.Component {
           ),
         );
     });
-    let v = e.GetPercentOffsetFromTime(e.m_editorStartTime, V.Timeline),
-      te = e.GetPercentOffsetFromTime(e.m_editorEndTime, V.Timeline),
+    let ee = e.GetPercentOffsetFromTime(e.m_editorStartTime, H.Timeline),
+      v = e.GetPercentOffsetFromTime(e.m_editorEndTime, H.Timeline),
       y = this.props.bIncludeClipEditor
         ? [
-            (0, W.jsx)(
+            (0, G.jsx)(
               on,
               {
-                pos: v,
-                label: w(`#DASHPlayerControls_Start`),
+                pos: ee,
+                label: D(`#DASHPlayerControls_Start`),
                 onMouseEnter: this.OnMarkerMouseEnter,
                 onMouseLeave: this.OnMarkerMouseLeave,
                 onMouseDown: (e) => this.OnMouseDown(e, `start`),
               },
               `start`,
             ),
-            (0, W.jsx)(
+            (0, G.jsx)(
               on,
               {
-                pos: te,
-                label: w(`#DASHPlayerControls_End`),
+                pos: v,
+                label: D(`#DASHPlayerControls_End`),
                 onMouseEnter: this.OnMarkerMouseEnter,
                 onMouseLeave: this.OnMarkerMouseLeave,
                 onMouseDown: (e) => this.OnMouseDown(e, `end`),
@@ -4117,39 +4090,39 @@ var Z = class extends k.Component {
             ),
           ]
         : [];
-    return (0, W.jsx)(`div`, {
+    return (0, G.jsx)(`div`, {
       className: `videoTimelineMain`,
       tabIndex: 0,
       onKeyDown: this.OnKeyDown,
-      children: (0, W.jsxs)(`div`, {
-        className: h,
+      children: (0, G.jsxs)(`div`, {
+        className: m,
         children: [
-          (0, W.jsx)(`div`, { className: `DialogLabel`, children: p }),
-          (0, W.jsx)(`div`, {
+          (0, G.jsx)(`div`, { className: `DialogLabel`, children: f }),
+          (0, G.jsx)(`div`, {
             className: `STV_timelineSegmentsContainer`,
             children: _,
           }),
-          (0, W.jsx)(`div`, {
+          (0, G.jsx)(`div`, {
             onMouseDown: this.OnMouseDown,
             onMouseMove: this.OnMouseHoverMove,
             onMouseLeave: this.OnMouseHoverLeave,
             ref: this.m_elSlider,
-            children: (0, W.jsxs)(`div`, {
+            children: (0, G.jsxs)(`div`, {
               className: `VideoTimelineSlider`,
               children: [
-                (0, W.jsx)(`div`, { className: `STV_timelineValue`, style: c }),
-                (0, W.jsx)(`div`, {
+                (0, G.jsx)(`div`, { className: `STV_timelineValue`, style: c }),
+                (0, G.jsx)(`div`, {
                   className: `STV_timelineGhostValue`,
                   style: l,
                 }),
-                (0, W.jsx)(`div`, {
+                (0, G.jsx)(`div`, {
                   className: `STV_timelineNoVideo`,
-                  style: d,
+                  style: u,
                 }),
-                ee,
+                g,
                 y,
                 !!this.state.hoverX &&
-                  (0, W.jsx)(
+                  (0, G.jsx)(
                     `div`,
                     {
                       style: {
@@ -4157,7 +4130,7 @@ var Z = class extends k.Component {
                         left: this.state.hoverX - 75,
                         bottom: `30px`,
                       },
-                      children: (0, W.jsxs)(`div`, {
+                      children: (0, G.jsxs)(`div`, {
                         style: {
                           position: `relative`,
                           display: `flex`,
@@ -4165,28 +4138,28 @@ var Z = class extends k.Component {
                         },
                         children: [
                           this.state.thumbnailURL &&
-                            (0, W.jsx)(`img`, {
+                            (0, G.jsx)(`img`, {
                               style: { width: `150px` },
                               src: this.state.thumbnailURL,
                             }),
-                          (0, W.jsx)(`span`, {
+                          (0, G.jsx)(`span`, {
                             className: `STV_timelineGrabberValue`,
                             style: { position: `absolute`, bottom: `4px` },
-                            children: m,
+                            children: p,
                           }),
                         ],
                       }),
                     },
                     `grabbertime`,
                   ),
-                (0, W.jsx)(`div`, {
+                (0, G.jsx)(`div`, {
                   className: `STV_timelineGrabber_Wrapper`,
-                  style: f,
-                  children: (0, W.jsx)(`div`, {
-                    className: `STV_timelineGrabber` + g,
-                    children: (0, W.jsx)(`div`, {
+                  style: d,
+                  children: (0, G.jsx)(`div`, {
+                    className: `STV_timelineGrabber` + h,
+                    children: (0, G.jsx)(`div`, {
                       className: `STV_timelineGrabberArrow`,
-                      children: (0, W.jsx)(De, {}),
+                      children: (0, G.jsx)(ke, {}),
                     }),
                   }),
                 }),
@@ -4198,33 +4171,33 @@ var Z = class extends k.Component {
     });
   }
 };
-(g([x], Z.prototype, `OnMouseDown`, null),
-  g([x], Z.prototype, `OnMouseMove`, null),
-  g([x], Z.prototype, `OnMouseUp`, null),
-  g([x], Z.prototype, `OnKeyDown`, null),
-  g([x], Z.prototype, `OnMouseHoverMove`, null),
-  g([x], Z.prototype, `OnMouseHoverLeave`, null),
-  g([x], Z.prototype, `AdjustHoverForClientX`, null),
-  g([x], Z.prototype, `OnSegmentClick`, null),
-  g([x], Z.prototype, `OnMarkerMouseEnter`, null),
-  g([x], Z.prototype, `OnMarkerMouseLeave`, null),
-  (Z = g([T], Z)));
-var Q = class extends k.Component {
+(e([C], Q.prototype, `OnMouseDown`, null),
+  e([C], Q.prototype, `OnMouseMove`, null),
+  e([C], Q.prototype, `OnMouseUp`, null),
+  e([C], Q.prototype, `OnKeyDown`, null),
+  e([C], Q.prototype, `OnMouseHoverMove`, null),
+  e([C], Q.prototype, `OnMouseHoverLeave`, null),
+  e([C], Q.prototype, `AdjustHoverForClientX`, null),
+  e([C], Q.prototype, `OnSegmentClick`, null),
+  e([C], Q.prototype, `OnMarkerMouseEnter`, null),
+  e([C], Q.prototype, `OnMarkerMouseLeave`, null),
+  (Q = e([O], Q)));
+var cn = class extends A.Component {
   state = { info: null };
   static getDerivedStateFromProps(e, t) {
     return (!t.info || t.info.m_steamIDBroadcast !== e.steamID) &&
-      ((t.info &&= (U.StopInfo(t.info), null)), e.steamID)
-      ? { info: U.StartInfo(e.steamID) }
+      ((t.info &&= (W.StopInfo(t.info), null)), e.steamID)
+      ? { info: W.StartInfo(e.steamID) }
       : null;
   }
   componentWillUnmount() {
-    this.state.info && U.StopInfo(this.state.info);
+    this.state.info && W.StopInfo(this.state.info);
   }
   RenderStreamSwitcher() {
     let e = this.props.steamID,
       t = this.props.onLocalStreamChange;
-    return t && N.stream[e]
-      ? (0, W.jsx)(cn, { value: e, options: N.stream, onChange: t })
+    return t && P.stream[e]
+      ? (0, G.jsx)(ln, { value: e, options: P.stream, onChange: t })
       : null;
   }
   render() {
@@ -4232,7 +4205,7 @@ var Q = class extends k.Component {
     if (!e) return null;
     let t = ``;
     e.m_nViewerCount && (t = Ue(e.m_nViewerCount));
-    let n = N.bValid && N.stream && N.stream[e.m_steamIDBroadcast],
+    let n = P.bValid && P.stream && P.stream[e.m_steamIDBroadcast],
       r =
         !this.props.bHideThumbnail &&
         this.props.bVerticalBroadcastChat &&
@@ -4241,34 +4214,34 @@ var Q = class extends k.Component {
         !this.props.bHideThumbnail &&
         this.props.bVerticalBroadcastChat &&
         n &&
-        N.gidEvent;
-    return (0, W.jsxs)(`div`, {
+        P.gidEvent;
+    return (0, G.jsxs)(`div`, {
       className: `BroadcastDetails`,
       children: [
         !this.props.bHideThumbnail &&
-          (0, W.jsx)(Ut, {
+          (0, G.jsx)(Ut, {
             className: `broadcastDetailsThumbBlur`,
             src: e.m_strThumbnailUrl,
             draggable: !1,
             duration: 2500,
           }),
-        (0, W.jsxs)(`div`, {
+        (0, G.jsxs)(`div`, {
           className: `BroadcastDetailsHeader`,
           children: [
             e &&
               e.m_strAppTitle &&
-              (0, W.jsxs)(`div`, {
+              (0, G.jsxs)(`div`, {
                 className: `displayColumn`,
                 children: [
-                  (0, W.jsxs)(`div`, {
+                  (0, G.jsxs)(`div`, {
                     className: `Info`,
                     children: [
-                      (0, W.jsx)(`span`, {
+                      (0, G.jsx)(`span`, {
                         className: `AppTitle`,
                         children: e.m_strAppTitle,
                       }),
                       e.m_strTitle &&
-                        (0, W.jsxs)(`span`, {
+                        (0, G.jsxs)(`span`, {
                           className: `BroadcastTitle`,
                           children: [`\xA0- `, e.m_strTitle],
                         }),
@@ -4277,33 +4250,33 @@ var Q = class extends k.Component {
                     ],
                   }),
                   t &&
-                    (0, W.jsxs)(`div`, {
+                    (0, G.jsxs)(`div`, {
                       className: `BroadcastDetailsHeader_ViewerCount`,
                       children: [
-                        (0, W.jsx)(Te, {}),
-                        Se(`#Broadcast_ViewerCount`, t),
+                        (0, G.jsx)(De, {}),
+                        we(`#Broadcast_ViewerCount`, t),
                       ],
                     }),
                 ],
               }),
             n &&
               this.props.onOpenLinkInNewWindow &&
-              (0, W.jsx)(`div`, {
+              (0, G.jsx)(`div`, {
                 className: `Actions`,
-                children: (0, W.jsx)(`div`, {
-                  onClick: (e) => this.props.onOpenLinkInNewWindow?.(e, N.link),
+                children: (0, G.jsx)(`div`, {
+                  onClick: (e) => this.props.onOpenLinkInNewWindow?.(e, P.link),
                   className: `BroadcastLink`,
-                  children: N.linkName,
+                  children: P.linkName,
                 }),
               }),
           ],
         }),
-        i && (0, W.jsx)(Wt, { gidEvent: N.gidEvent }),
+        i && (0, G.jsx)(Wt, { gidEvent: P.gidEvent }),
         r &&
-          (0, W.jsx)(Pe, {
+          (0, G.jsx)(Ie, {
             id:
-              N.bValid && N.stream && N.stream[e.m_steamIDBroadcast]
-                ? N.appID
+              P.bValid && P.stream && P.stream[e.m_steamIDBroadcast]
+                ? P.appID
                 : parseInt(e.m_strAppId),
             type: `game`,
             bPreferAssetWithoutOverride: !1,
@@ -4312,37 +4285,37 @@ var Q = class extends k.Component {
     });
   }
 };
-Q = g([T], Q);
-var cn = class extends k.Component {
+cn = e([O], cn);
+var ln = class extends A.Component {
   showContextMenu(e) {
     let { options: t, value: n, onChange: r } = this.props,
       i = Object.keys(t).map((e) =>
-        (0, W.jsx)(
-          _e,
-          { onSelected: () => r(e), bChecked: e === n, children: w(t[e]) },
+        (0, G.jsx)(
+          ye,
+          { onSelected: () => r(e), bChecked: e === n, children: D(t[e]) },
           e,
         ),
       );
-    de((0, W.jsx)(fe, { children: i }), e);
+    pe((0, G.jsx)(me, { children: i }), e);
   }
   render() {
     let { value: e, options: t } = this.props,
       n = t[e];
-    return (0, W.jsxs)(`div`, {
+    return (0, G.jsxs)(`div`, {
       className: `BroadcastLanguage`,
       onClick: this.showContextMenu,
       children: [
-        (0, W.jsxs)(`span`, { children: [`\xA0- `, w(n)] }),
-        (0, W.jsx)(`div`, {
+        (0, G.jsxs)(`span`, { children: [`\xA0- `, D(n)] }),
+        (0, G.jsx)(`div`, {
           className: `ContextMenuButton`,
-          children: (0, W.jsx)(ge, {}),
+          children: (0, G.jsx)(ve, {}),
         }),
       ],
     });
   }
 };
-g([x], cn.prototype, `showContextMenu`, null);
-var $ = class extends k.Component {
+e([C], ln.prototype, `showContextMenu`, null);
+var $ = class extends A.Component {
   constructor(e) {
     (super(e), (this.state = { sizableRegion: [] }));
   }
@@ -4407,22 +4380,22 @@ var $ = class extends k.Component {
       this.setState({ sizableRegion: n }, () => this.OnSaveRegions()));
   }
   render() {
-    return (0, W.jsxs)(`div`, {
+    return (0, G.jsxs)(`div`, {
       className: `LinkOverlayContainer`,
       children: [
-        (0, W.jsxs)(`div`, {
+        (0, G.jsxs)(`div`, {
           className: `LinkOverlayValidRegion`,
           children: [
             !this.props.editMode && this.props.linkRegions
               ? this.props.linkRegions.map((e) => {
-                  let t = me(e.url);
-                  return (0, W.jsx)(
-                    ke,
+                  let t = ge(e.url);
+                  return (0, G.jsx)(
+                    je,
                     {
                       href: e.url,
                       bForceExternal: t,
                       bUseLinkFilter: t,
-                      children: (0, W.jsx)(`div`, {
+                      children: (0, G.jsx)(`div`, {
                         className: `LinkRegion`,
                         style: {
                           left: e.left + `%`,
@@ -4430,7 +4403,7 @@ var $ = class extends k.Component {
                           width: e.width + `%`,
                           height: e.height + `%`,
                         },
-                        children: (0, W.jsxs)(`div`, {
+                        children: (0, G.jsxs)(`div`, {
                           className: `LinkRegionText`,
                           children: [e.link_description, ` `],
                         }),
@@ -4442,7 +4415,7 @@ var $ = class extends k.Component {
               : null,
             this.props.editMode &&
               this.state.sizableRegion.map((e, t) =>
-                (0, W.jsx)(
+                (0, G.jsx)(
                   nt,
                   {
                     index: t,
@@ -4459,27 +4432,27 @@ var $ = class extends k.Component {
                 ),
               ),
             this.props.editMode &&
-              (0, W.jsx)(`div`, {
+              (0, G.jsx)(`div`, {
                 className: `AddLinkRegion`,
                 onClick: this.AddLinkRegion,
-                children: w(`#SteamTV_AddLinkRegion`),
+                children: D(`#SteamTV_AddLinkRegion`),
               }),
           ],
         }),
-        (0, W.jsx)(`div`, {
+        (0, G.jsx)(`div`, {
           className: `LinkOverlayInvalidRegion`,
-          children: (0, W.jsx)(`div`, {
-            children: w(`#SteamTV_LinkRegionReserved`),
+          children: (0, G.jsx)(`div`, {
+            children: D(`#SteamTV_LinkRegionReserved`),
           }),
         }),
       ],
     });
   }
 };
-(g([x], $.prototype, `AddLinkRegion`, null),
-  g([x], $.prototype, `LoadLinkRegion`, null),
-  g([x], $.prototype, `OnSaveRegions`, null),
-  g([x], $.prototype, `DeleteRegion`, null),
-  g([x], $.prototype, `UpdatePanel`, null),
-  ($ = g([T], $)));
-export { pt as a, U as i, $ as n, $t as r, Q as t };
+(e([C], $.prototype, `AddLinkRegion`, null),
+  e([C], $.prototype, `LoadLinkRegion`, null),
+  e([C], $.prototype, `OnSaveRegions`, null),
+  e([C], $.prototype, `DeleteRegion`, null),
+  e([C], $.prototype, `UpdatePanel`, null),
+  ($ = e([O], $)));
+export { pt as a, W as i, $ as n, $t as r, cn as t };

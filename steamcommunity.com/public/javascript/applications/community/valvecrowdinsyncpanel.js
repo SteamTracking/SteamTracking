@@ -2,32 +2,32 @@
  ****/
 
 import { o as e } from "./chunk~f025431ab0.js";
-import { Pt as t, at as n } from "./chunk~01cfc309bf.js";
+import { It as t, st as n } from "./chunk~01cfc309bf.js";
 import { t as r } from "./chunk~eefd71512b.js";
 import { c as i } from "./chunk~91ae5e1167.js";
 import { D as a, E as o, M as s } from "./chunk~2bb3c0c267.js";
 import {
-  Bm as c,
+  Bp as c,
   Di as l,
-  Gm as u,
-  Hi as d,
-  Ji as f,
-  Kd as p,
-  Lf as m,
-  Qd as h,
-  Rr as g,
-  Vi as _,
-  Xm as v,
-  Yd as y,
-  Ym as b,
+  Fp as u,
+  Gh as d,
+  Hi as f,
+  Ji as p,
+  Kd as m,
+  Kp as h,
+  Lf as g,
+  Qd as _,
+  Rr as v,
+  Vi as y,
+  Yd as b,
   as as x,
   bn as S,
   bu as C,
   hs as w,
   ps as T,
-  qh as E,
-  uu as D,
-  v as O,
+  uu as E,
+  v as D,
+  zp as O,
 } from "./main.js";
 import { f as k, p as A } from "./chunk~bf4b546728.js";
 var j = e(t()),
@@ -40,7 +40,7 @@ var j = e(t()),
     }
     SetLocalization(e, t, n) {
       let r = this.m_mapTokens.get(e);
-      (r || ((r = E([], 32, null)), this.m_mapTokens.set(e, r)), (r[t] = n));
+      (r || ((r = d([], 32, null)), this.m_mapTokens.set(e, r)), (r[t] = n));
     }
     GetSortedTokenList() {
       let e = [];
@@ -95,7 +95,7 @@ var j = e(t()),
           ? (t = this.ReadLocalizationData_CSV_TokenLanguageList(e))
           : e?.meta?.fields?.length >= 2 &&
               e.meta.fields[0] === `field` &&
-              v(e.meta.fields[1], -1) != -1
+              c(e.meta.fields[1], -1) != -1
             ? (t = this.ReadLocalizationData_CSV_LanguageColumns(e))
             : e?.meta?.fields?.length >= 2 &&
               e.meta.fields[0] === `language` &&
@@ -123,7 +123,7 @@ var j = e(t()),
       return (
         e.data.forEach((e) => {
           let n = e.field,
-            r = v(e.language);
+            r = c(e.language);
           t.SetLocalization(n, r, e.value);
         }),
         t
@@ -135,7 +135,7 @@ var j = e(t()),
         e.data.forEach((e) => {
           let n = e.field;
           for (let r = 0; r < 32; ++r) {
-            let i = b(u(r));
+            let i = O(u(r));
             t.SetLocalization(n, r, e[i]);
           }
         }),
@@ -146,7 +146,7 @@ var j = e(t()),
       let t = new N();
       return (
         e.data.forEach((e) => {
-          let n = v(e.language, 32);
+          let n = c(e.language, 32);
           if (n !== 32)
             for (let [r, i] of Object.entries(e))
               r !== `language` &&
@@ -157,14 +157,14 @@ var j = e(t()),
       );
     }
     GetExportLanguages() {
-      return p.GetLanguageListForRealms([c.k_ESteamRealmGlobal]);
+      return m.GetLanguageListForRealms([h.k_ESteamRealmGlobal]);
     }
     WriteLocalizationData_CSV_TokenAndLanguageColumns(e, t) {
       let n = [];
       (e.GetSortedTokenList().forEach((t) => {
         for (let r of this.GetExportLanguages()) {
           let i = { field: t };
-          ((i.language = b(u(r))),
+          ((i.language = O(u(r))),
             (i.value = e.GetLocalization(t, r)),
             n.push(i));
         }
@@ -176,7 +176,7 @@ var j = e(t()),
       (e.GetSortedTokenList().forEach((t) => {
         let r = { field: t };
         for (let n of this.GetExportLanguages())
-          r[b(u(n))] = e.GetLocalization(t, n);
+          r[O(u(n))] = e.GetLocalization(t, n);
         n.push(r);
       }),
         o.WriteCSVToFile(n, t));
@@ -185,7 +185,7 @@ var j = e(t()),
       let n = [];
       for (let e of this.GetExportLanguages())
         (n.length <= e - 1 && n.push({ language: `` }),
-          n.push({ language: b(u(e)) }));
+          n.push({ language: O(u(e)) }));
       (e.GetSortedTokenList().forEach((t) => {
         for (let r of this.GetExportLanguages()) {
           let i = e.GetLocalization(t, r);
@@ -229,7 +229,7 @@ var j = e(t()),
           c.WriteLocalizationData_XML_SingleLanguage(
             s,
             o,
-            l + `_` + b(u(o)) + `.xml`,
+            l + `_` + O(u(o)) + `.xml`,
           );
       }
       i && i();
@@ -241,22 +241,22 @@ var j = e(t()),
             children: [
               (0, L.jsx)(x, {
                 onClick: (e) => t(e, `csv_row`),
-                children: h(`#Localization_Export_Btn_RowLanguages`),
+                children: _(`#Localization_Export_Btn_RowLanguages`),
               }),
               (0, L.jsx)(x, {
                 onClick: (e) => t(e, `csv_column`),
-                children: h(`#Localization_Export_Btn_ColumnLanguages`),
+                children: _(`#Localization_Export_Btn_ColumnLanguages`),
               }),
               (0, L.jsx)(x, {
                 onClick: (e) => t(e, `csv_token`),
-                children: h(`#Localization_Export_Btn_TokenLanguages`),
+                children: _(`#Localization_Export_Btn_TokenLanguages`),
               }),
             ],
           }),
         !!e.bShowXML &&
           (0, L.jsx)(x, {
             onClick: (e) => t(e, `xml`),
-            children: h(`#Localization_Export_Btn_XML`),
+            children: _(`#Localization_Export_Btn_XML`),
           }),
       ],
     });
@@ -269,11 +269,11 @@ var j = e(t()),
             `ImportLocalizationAction: On Handle Parse error: ` + e.message,
             e,
           ),
-          f(
-            (0, L.jsx)(d, {
+          p(
+            (0, L.jsx)(f, {
               children: (0, L.jsxs)(`div`, {
                 children: [
-                  (0, L.jsx)(`p`, { children: h(`#Localization_Error_Input`) }),
+                  (0, L.jsx)(`p`, { children: _(`#Localization_Error_Input`) }),
                   (0, L.jsx)(`p`, { children: e.message }),
                 ],
               }),
@@ -285,17 +285,17 @@ var j = e(t()),
         n(!1);
         let t = ``;
         (e.forEach((e) => {
-          (t.length > 0 && (t += `, `), (t += h(`#Language_` + u(e))));
+          (t.length > 0 && (t += `, `), (t += _(`#Language_` + u(e))));
         }),
-          f(
-            (0, L.jsx)(_, {
-              strTitle: h(`#EventDisplay_Share_Success`),
+          p(
+            (0, L.jsx)(y, {
+              strTitle: _(`#EventDisplay_Share_Success`),
               bAlertDialog: !0,
               children: (0, L.jsx)(`div`, {
                 children:
                   t.length == 0
-                    ? h(`#Localization_Success_ImportComplete_NoChange`)
-                    : h(`#Localization_Success_ImportComplete`, t),
+                    ? _(`#Localization_Success_ImportComplete_NoChange`)
+                    : _(`#Localization_Success_ImportComplete`, t),
               }),
             }),
             window,
@@ -323,7 +323,7 @@ var j = e(t()),
                       });
                       return;
                     }
-                    let r = p.GetLanguageListForRealms([c.k_ESteamRealmGlobal]),
+                    let r = m.GetLanguageListForRealms([h.k_ESteamRealmGlobal]),
                       i = e.fnOnImportLocData(n, r);
                     o(i);
                   },
@@ -336,7 +336,7 @@ var j = e(t()),
                 if (o == null || o == -1) {
                   a({
                     code: ``,
-                    message: h(`#Localization_Error_FileLangauage`, r[n].name),
+                    message: _(`#Localization_Error_FileLangauage`, r[n].name),
                     row: 0,
                     type: `filenameerror`,
                   });
@@ -351,10 +351,10 @@ var j = e(t()),
                     t.indexOf(e) == -1 && t.push(e);
                   });
                 } catch (e) {
-                  let t = m(e);
+                  let t = g(e);
                   a({
                     code: ``,
-                    message: h(
+                    message: _(
                       `#Localization_Error_XMLParseError`,
                       t.strErrorMsg,
                     ),
@@ -366,7 +366,7 @@ var j = e(t()),
               } else
                 a({
                   code: ``,
-                  message: h(`#Localization_Error_FileExtention`, r[n].name),
+                  message: _(`#Localization_Error_FileExtention`, r[n].name),
                   row: 0,
                   type: `filenameerror`,
                 });
@@ -384,7 +384,7 @@ var j = e(t()),
           t && (0, L.jsx)(r, { size: `small` }),
           (0, L.jsx)(`div`, {
             className: F,
-            children: h(e.strLabel ? e.strLabel : `#Localization_Import_Btn`),
+            children: _(e.strLabel ? e.strLabel : `#Localization_Import_Btn`),
           }),
           (0, L.jsx)(`input`, {
             id: `importlocalization`,
@@ -412,33 +412,33 @@ function Y(e) {
   let { editModel: t } = e,
     [n, i] = j.useState(-1),
     [a, o] = j.useState(!1),
-    [c, u] = j.useState(null),
-    d = (e) => {
+    [u, d] = j.useState(null),
+    f = (e) => {
       let t = e.target.value;
       if (t === `all`) i(-1);
       else {
-        let e = v(t);
+        let e = c(t);
         i(e);
       }
     },
-    f = t.GetClanSteamID(),
-    p = t.GetGID(),
-    m = k(f, p),
-    [, _] = j.useReducer((e) => e + 1, 0),
+    p = t.GetClanSteamID(),
+    m = t.GetGID(),
+    h = k(p, m),
+    [, g] = j.useReducer((e) => e + 1, 0),
     y =
-      m.isSuccess && m.data?.crowdin_project_id && m.data?.crowdin_file_id
-        ? `https://valve.crowdin.com/editor/${m.data.crowdin_project_id}/${m.data.crowdin_file_id}`
+      h.isSuccess && h.data?.crowdin_project_id && h.data?.crowdin_file_id
+        ? `https://valve.crowdin.com/editor/${h.data.crowdin_project_id}/${h.data.crowdin_file_id}`
         : null,
     b = (e) => {
-      (t.SetPushSourceToCrowdInAutomatically(e), _());
+      (t.SetPushSourceToCrowdInAutomatically(e), g());
     },
-    x = A(f.ConvertTo64BitString(), p, n);
-  return m.isLoading
+    x = A(p.ConvertTo64BitString(), m, n);
+  return h.isLoading
     ? null
     : (0, L.jsxs)(s, {
         clanSteamID: e.editModel.GetClanSteamID(),
         children: [
-          (0, L.jsx)(O, { active: a, children: (0, L.jsx)(r, {}) }),
+          (0, L.jsx)(D, { active: a, children: (0, L.jsx)(r, {}) }),
           (0, L.jsxs)(`div`, {
             className: q,
             children: [
@@ -449,25 +449,25 @@ function Y(e) {
               (0, L.jsxs)(`div`, {
                 className: J,
                 children: [
-                  h(
+                  _(
                     `#EventEditor_Localization_AutomaticallyPushChangesToCrowdIn`,
                   ),
                   `\xA0(`,
                   y
                     ? (0, L.jsx)(`a`, { href: y, children: y })
-                    : h(`#EventEditor_Localization_NotMappedToCrowdIn`),
+                    : _(`#EventEditor_Localization_NotMappedToCrowdIn`),
                   `)`,
                   (0, L.jsx)(T, {
-                    tooltip: h(`#EventEditor_Localization_Tooltip`),
-                    className: g,
+                    tooltip: _(`#EventEditor_Localization_Tooltip`),
+                    className: v,
                   }),
                   (0, L.jsx)(`br`, {}),
                   (0, L.jsx)(`span`, {
-                    children: h(`#EventEditor_Localization_RememberToSave`),
+                    children: _(`#EventEditor_Localization_RememberToSave`),
                   }),
                 ],
               }),
-              (0, L.jsx)(X, { onChange: d }),
+              (0, L.jsx)(X, { onChange: f }),
               (0, L.jsx)(`div`, {
                 className: S,
                 onClick: () => {
@@ -476,28 +476,28 @@ function Y(e) {
                       .mutateAsync()
                       .then(() => window.location.reload())
                       .catch((e) => {
-                        (u(e.toString()), o(!1));
+                        (d(e.toString()), o(!1));
                       })
                       .then(() => {
-                        u(null);
+                        d(null);
                       }));
                 },
-                children: h(`#EventEditor_Localization_FetchLocalization`),
+                children: _(`#EventEditor_Localization_FetchLocalization`),
               }),
             ],
           }),
-          c &&
+          u &&
             (0, L.jsx)(L.Fragment, {
               children: (0, L.jsxs)(`div`, {
                 className: `_0YbsAe4FGV0-`,
-                children: [(0, L.jsx)(D, {}), ` `, c],
+                children: [(0, L.jsx)(E, {}), ` `, u],
               }),
             }),
         ],
       });
 }
 function X(e) {
-  let t = y(!1),
+  let t = b(!1),
     n = Array.from(t.entries());
   n.sort((e, t) => e[1].localeCompare(t[1]));
   let r = n.map(([e, t]) =>
@@ -508,7 +508,7 @@ function X(e) {
     children: [
       (0, L.jsx)(`option`, {
         value: `all`,
-        children: h(`#EventEditor_Localization_AllLanguages`),
+        children: _(`#EventEditor_Localization_AllLanguages`),
       }),
       r,
     ],

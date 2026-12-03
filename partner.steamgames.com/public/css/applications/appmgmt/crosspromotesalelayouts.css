@@ -710,18 +710,6 @@ html:not(.GamepadMode) .gxh8RxFKhr8-.ZONqp3dzTMI- {
     box-shadow: var(--sale-capsule-hover-shadow, none);
   }
 }
-.yT92BfNEvpw-.-NAWu4CYrl8- {
-  justify-content: flex-end;
-}
-.yT92BfNEvpw-.-NAWu4CYrl8-:not(:has(> :not(.X4LW9zxgdTo-))) {
-  display: none;
-}
-@media screen and (width <= 939px) {
-  html:not(.GamepadMode) .yT92BfNEvpw-.-NAWu4CYrl8- {
-    justify-content: center;
-    display: flex;
-  }
-}
 .xKMeNFV4-6I- {
   color: #67c1f5;
 }

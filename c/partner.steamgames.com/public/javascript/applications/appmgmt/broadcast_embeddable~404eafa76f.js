@@ -29,8 +29,12 @@ import {
   _,
   _,
   _,
+  _,
+  _,
+  _,
+  _,
 } from "./chunk~de7f2df91c.js";
-import { _, _, _, _, _, _ } from "./chunk~bd90a5fce7.js";
+import { _, _, _, _, _, _, _ } from "./chunk~25a6634263.js";
 import {
   _,
   _,
@@ -67,8 +71,6 @@ import "./chunk~428594b857.js";
 import { _, _, _ } from "./chunk~70c16cc80c.js";
 import { _ } from "./chunk~7b4b9eb713.js";
 import { _ } from "./chunk~b390ee0f78.js";
-import { _, _, _, _ } from "./chunk~96e60d7578.js";
-import { _ } from "./chunk~25a6634263.js";
 import { _, _, _ } from "./chunk~eee3bbd4cd.js";
 import { _, _, _, _ } from "./chunk~2e8feda0b1.js";
 import { _ } from "./chunk~fc8a9e4879.js";
@@ -8150,10 +8152,7 @@ var _ = class {
     return this.m_strUserSteamID;
   }
   CreateSteamInterface() {
-    return (
-      (_() ?? _.Get().GetCMInterface()) ||
-      _(new _(_.WEBAPI_BASE_URL, _.webapi_token))
-    );
+    return (_() ?? _.Get().GetCMInterface()) || _(new _(_.WEBAPI_BASE_URL));
   }
   StartForSteamID(_, _) {
     ((this.m_steamInterface = this.CreateSteamInterface()),

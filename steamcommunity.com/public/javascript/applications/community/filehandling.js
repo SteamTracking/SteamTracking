@@ -2,20 +2,20 @@
  ****/
 
 import { o as e } from "./chunk~f025431ab0.js";
-import { Pt as t, T as n, at as r } from "./chunk~01cfc309bf.js";
+import { It as t, T as n, st as r } from "./chunk~01cfc309bf.js";
 import {
-  $h as i,
+  Fh as i,
   Hs as a,
   Ju as o,
   Kt as s,
-  Lh as c,
-  Ot as l,
-  Wt as u,
+  Ot as c,
+  Wt as l,
+  Zh as u,
   bu as d,
   cd as f,
   ma as p,
   ms as m,
-  uh as h,
+  rh as h,
   vf as g,
 } from "./main.js";
 var _ = e(t(), 1),
@@ -62,19 +62,19 @@ function E(e) {
       max: a,
       onValueChange: o,
       value: c,
-      step: l = 1,
+      step: u = 1,
       onValueSettled: d,
       ...f
     } = r,
     p = {
       min: i,
       max: a,
-      step: l,
+      step: u,
       value: c,
       onValueChange: o,
       onValueSettled: d,
     },
-    m = s({ ...f, className: v }, u),
+    m = s({ ...f, className: v }, l),
     h = (0, _.useRef)(null),
     g = (0, _.useRef)(null),
     [b] = (0, _.useState)(() => new Set()),
@@ -109,7 +109,7 @@ function E(e) {
               value: N(D(h.current, t, e.clientX), [0, t.width], [i, a]),
               min: i,
               max: a,
-              step: l,
+              step: u,
             }),
             r = [...c];
           ((r[g.current.activeValueIndex] = n),
@@ -123,10 +123,10 @@ function E(e) {
         if (!h.current || g.current?.bMoved) return;
         let t = h.current.getBoundingClientRect(),
           n = N(D(h.current, t, e.clientX), [0, t.width], [i, a]),
-          r = P({ value: n, min: i, max: a, step: l }),
+          r = P({ value: n, min: i, max: a, step: u }),
           s = k(c, n),
-          u = [...c];
-        ((u[s] = r), o(u), d && d(u));
+          l = [...c];
+        ((l[s] = r), o(l), d && d(l));
       },
       children: (0, C.jsx)(`div`, { className: y, children: t }),
     }),
@@ -152,20 +152,20 @@ function k(e, t) {
 }
 function A(e) {
   let { render: t, ...n } = e;
-  return l(t, (0, C.jsx)(`div`, { className: b }), n, void 0);
+  return c(t, (0, C.jsx)(`div`, { className: b }), n, void 0);
 }
 function j(e) {
   let { start: t, end: n, render: r } = e,
-    a = (0, _.useContext)(T);
-  i(a, `SliderRange must be used within a SliderRoot!`);
-  let { min: o, max: s } = a,
-    c = F(t, o, s),
-    u = 100 - F(n, o, s);
-  return l(
+    i = (0, _.useContext)(T);
+  u(i, `SliderRange must be used within a SliderRoot!`);
+  let { min: a, max: o } = i,
+    s = F(t, a, o),
+    l = 100 - F(n, a, o);
+  return c(
     r,
     (0, C.jsx)(`div`, {
       className: x,
-      style: { "--pct-left": `${c}%`, "--pct-right": `${u}%` },
+      style: { "--pct-left": `${s}%`, "--pct-right": `${l}%` },
     }),
     {},
     void 0,
@@ -174,24 +174,24 @@ function j(e) {
 function M(e) {
   let { render: t } = e,
     n = (0, _.useContext)(T);
-  i(n, `SliderHandle must be used within a SliderRoot!`);
+  u(n, `SliderHandle must be used within a SliderRoot!`);
   let {
       min: r,
-      max: a,
-      handles: o,
-      value: s,
-      step: c = 1,
-      onValueChange: u,
+      max: i,
+      handles: a,
+      value: o,
+      step: s = 1,
+      onValueChange: l,
       onValueSettled: d,
     } = n,
     [f, p] = (0, _.useState)(null),
     [m, h] = (0, _.useState)(-1);
   (0, _.useEffect)(
-    () => (f ? (o.add(f), h(o.size - 1), () => o.delete(f)) : () => {}),
-    [f, o],
+    () => (f ? (a.add(f), h(a.size - 1), () => a.delete(f)) : () => {}),
+    [f, a],
   );
   let g = m > -1,
-    v = { "--handle-pct": `${F(g ? s[m] : r, r, a)}%` },
+    v = { "--handle-pct": `${F(g ? o[m] : r, r, i)}%` },
     y = (e) => {
       switch (e.key) {
         case `ArrowRight`:
@@ -201,12 +201,12 @@ function M(e) {
           let t = `ArrowRight`;
           e.currentTarget.matches(`:dir(rtl)`) && (t = `ArrowLeft`);
           let n = e.key === t || e.key === `ArrowUp`,
-            i = c * (n ? 1 : -1),
-            o = P({ value: s[m] + i, min: r, max: a, step: c }),
-            l = [...s];
-          ((l[m] = O(s, m, o)),
-            u(l),
-            d && d(l),
+            a = s * (n ? 1 : -1),
+            c = P({ value: o[m] + a, min: r, max: i, step: s }),
+            u = [...o];
+          ((u[m] = O(o, m, c)),
+            l(u),
+            d && d(u),
             e.preventDefault(),
             e.stopPropagation());
           break;
@@ -214,12 +214,12 @@ function M(e) {
         case `PageUp`:
         case `PageDown`: {
           let t = e.key === `PageUp`,
-            n = Math.round((a - r) / 10) * (t ? 1 : -1),
-            i = P({ value: s[m] + n, min: r, max: a, step: c }),
-            o = [...s];
-          ((o[m] = O(s, m, i)),
-            u(o),
-            d && d(o),
+            n = Math.round((i - r) / 10) * (t ? 1 : -1),
+            a = P({ value: o[m] + n, min: r, max: i, step: s }),
+            c = [...o];
+          ((c[m] = O(o, m, a)),
+            l(c),
+            d && d(c),
             e.preventDefault(),
             e.stopPropagation());
           break;
@@ -230,14 +230,14 @@ function M(e) {
   let b = {
     ref: p,
     role: `slider`,
-    "aria-valuenow": s[m],
+    "aria-valuenow": o[m],
     "aria-valuemin": r,
-    "aria-valuemax": a,
+    "aria-valuemax": i,
     tabIndex: 0,
     onKeyDown: y,
   };
-  return l(t, (0, C.jsx)(`span`, { className: S, style: v }), b, {
-    value: s[m],
+  return c(t, (0, C.jsx)(`span`, { className: S, style: v }), b, {
+    value: o[m],
     bDragActive: n.bDragActive,
   });
 }
@@ -291,7 +291,7 @@ var R = class e {
   GetLocalStoreChangeCallback(e) {
     return (
       this.m_mapChangeCallback.has(e) ||
-        this.m_mapChangeCallback.set(e, new c()),
+        this.m_mapChangeCallback.set(e, new i()),
       this.m_mapChangeCallback.get(e)
     );
   }

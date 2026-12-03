@@ -4620,6 +4620,11 @@ var _ = class _ extends _.Message {
               _: _.readUint32,
               _: _.writeUint32,
             },
+            device_identifier: {
+              _: 5,
+              _: _.readString,
+              _: _.writeString,
+            },
           },
         }),
         _.sm_m

@@ -2,11 +2,11 @@
  ****/
 
 import {
-  A as e,
-  Pt as t,
-  W as n,
-  nt as r,
-  r as i,
+  At as e,
+  cn as t,
+  it as n,
+  j as r,
+  vt as i,
 } from "./chunk~de7f2df91c.js";
 import { Xi as a, Zi as o, _n as s, da as c } from "./chunk~1fa4b8f2ff.js";
 import { _ as l, x as u } from "./chunk~0a99e05c44.js";
@@ -22,8 +22,8 @@ import "./chunk~44f252525d.js";
 import { r as _ } from "./chunk~b390ee0f78.js";
 import { l as v } from "./chunk~8ceeb46076.js";
 import { t as y } from "./chunk~ada233e34d.js";
-var b = t(r(), 1),
-  x = n();
+var b = t(e(), 1),
+  x = i();
 function S(e) {
   let { appid: t, className: n, bTextMode: r } = e,
     i = _(t),
@@ -37,22 +37,22 @@ function S(e) {
     className: n,
   });
 }
-function C(t) {
-  let [n, r] = b.useState(!1),
+function C(e) {
+  let [t, i] = b.useState(!1),
     l = g(),
-    { appid: u, bIsFree: S, bIsComingSoon: C, className: T, bTextMode: E } = t,
+    { appid: u, bIsFree: S, bIsComingSoon: C, className: T, bTextMode: E } = e,
     D = _(u),
     { bIsOwned: O } = m(D),
     k = h(u),
     { mutateAsync: A } = p(u, !k, v(l)),
     { elDialogElement: j, fnShowLogonDialog: M } = d(),
     N = async () => {
-      e.logged_in ? n || (r(!0), await A(), r(!1)) : M();
+      n.logged_in ? t || (i(!0), await A(), i(!1)) : M();
     };
   if (O || (!C && S)) return S ? (0, x.jsx)(w, { possibleDemoAppID: u }) : null;
   let P = null;
   return (
-    n && !E
+    t && !E
       ? (P = (0, x.jsx)(y, { size: 18 }))
       : k
         ? k && (P = E ? c(`#OnWishlist`) : (0, x.jsx)(a, {}))
@@ -62,7 +62,7 @@ function C(t) {
         (0, x.jsx)(s, {
           toolTipContent: c(`#AddToWishlist_ttip`),
           children: (0, x.jsx)(`div`, {
-            className: i(f, T),
+            className: r(f, T),
             onClick: N,
             children: P,
           }),

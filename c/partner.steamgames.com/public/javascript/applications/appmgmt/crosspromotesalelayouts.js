@@ -1,5 +1,5 @@
-import { _, _, _, _, _ } from "./chunk~de7f2df91c.js";
-import { _, _, _ } from "./chunk~1fa4b8f2ff.js";
+import { _, _, _, _, _, _ } from "./chunk~de7f2df91c.js";
+import { _, _, _, _ } from "./chunk~1fa4b8f2ff.js";
 import { _, _, _, _, _, _ } from "./chunk~6b8ddcaac8.js";
 import { _ } from "./chunk~e70aabe4d7.js";
 import { _ } from "./chunk~7b4b9eb713.js";
@@ -41,6 +41,7 @@ var _ = `Es-UANTRhdg-`,
   _ = `cSFkUHyVW24-`,
   _ = `yT92BfNEvpw-`,
   _ = `gxh8RxFKhr8-`,
+  _ = `xKMeNFV4-6I-`,
   _ = `AZSEWyNPfhc-`,
   _ = `gZNFN-cKUHw-`,
   _ = _();
@@ -122,7 +123,7 @@ function _(_) {
         ],
       }),
       (0, _.jsxs)(`div`, {
-        className: _(_, _ && `-NAWu4CYrl8-`),
+        className: _,
         children: [
           _ &&
             _ &&
@@ -134,6 +135,22 @@ function _(_) {
                 src: _,
                 alt: ``,
               }),
+            }),
+          _ &&
+            _ &&
+            (0, _.jsxs)(`div`, {
+              className: `_6jMisrq5Zfo-`,
+              children: [
+                (0, _.jsx)(`div`, {
+                  className: `XBv92QzB8Xc-`,
+                  children: _(_),
+                }),
+                _.strCreatorSubtitle &&
+                  (0, _.jsx)(`div`, {
+                    className: `_6iUHDist0Jc-`,
+                    children: _.strCreatorSubtitle,
+                  }),
+              ],
             }),
           !_ &&
             (0, _.jsxs)(`div`, {
@@ -162,7 +179,6 @@ function _(_) {
               ],
             }),
           _ &&
-            !_ &&
             !_ &&
             !_ &&
             (0, _.jsx)(_, {
@@ -208,7 +224,6 @@ function _(_) {
         ],
       }),
       _ &&
-        !_ &&
         !_ &&
         (0, _.jsx)(`div`, {
           className: _(`T1fHkhyvNkM-`, _ && `SAqjQ-F71kA-`),
@@ -276,6 +291,18 @@ function _(_) {
         loading: `lazy`,
       })
     : (0, _.jsx)(`div`, {});
+}
+function _(_) {
+  let _ = _.logged_in ? `Recommended_` : ``,
+    _ = _.strSaleURL
+      ? (0, _.jsx)(_, {
+          url: _.strSaleURL,
+          className: _,
+          bFocusable: !1,
+          children: _.strName,
+        })
+      : _.strName;
+  return _(`#Sale_CrossPromoCreator_Heading_${_}${_.eCreatorRole}`, _);
 }
 function _(_) {
   return _(

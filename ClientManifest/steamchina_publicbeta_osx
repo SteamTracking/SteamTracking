@@ -1,14 +1,14 @@
 "osx"
 {
-	"version"		"1795570041"
+	"version"		"1796258024"
 	"ostype"		"macos1015"
 	"steamchina_steamui_websrc_all"
 	{
-		"file"		"steamchina_steamui_websrc_all.zip.75a8d947297fdea8096191059d955cdbb6a8f4fd"
-		"size"		"43409381"
-		"sha2"		"410f29f36380d83ca20b8ec454f477bd727d584c02ea6e8077e8002dac664be9"
-		"zipvz"		"steamchina_steamui_websrc_all.zip.vz.3c509c15d7f52e9b2fd72bc45b2d3d5a282ef66f_29481543"
-		"sha2vz"		"2a43aca72d4f90b510929185688ffc962c344057511bdac8bac4fafe348b9802"
+		"file"		"steamchina_steamui_websrc_all.zip.a42d7e8445b88d51473a74d95d75fa52a02a16a5"
+		"size"		"43412688"
+		"sha2"		"99c4f6df9c0f4765909341a7022a2b5ded2069f9313aac710ac4fd2acf2d7b07"
+		"zipvz"		"steamchina_steamui_websrc_all.zip.vz.df31c95f9c26b00d6aaae018da24fe2a751e33d7_29484049"
+		"sha2vz"		"9fbdfa3433ad4da3d25d27efdafac09c2cafad628b971b2bc3eff6f150c40b35"
 	}
 	"steamchina_resources_misc_all"
 	{
@@ -86,43 +86,43 @@
 	}
 	"steamchina_bins_osx"
 	{
-		"file"		"steamchina_bins_osx.zip.95b107494db7de2f5b9752ac2a5e06a4b27335f6"
-		"size"		"40304276"
-		"sha2"		"6ad28e687b0d0652a63000faa614489d96ff51a88b732476a99d249da475a211"
-		"zipvz"		"steamchina_bins_osx.zip.vz.7cf0557a9dec75d749ce1ccda4088b602e27e701_19799714"
-		"sha2vz"		"3280e98b3c76456f0141799e1bf3df889c8507fd2e654c2fde41f4ce5ef758b6"
+		"file"		"steamchina_bins_osx.zip.ed74d2bfd8fa6946947c88cd262e8b6e521fd9c0"
+		"size"		"40308184"
+		"sha2"		"fd00ea5338abc6eaa80fded3a0ad3ef75ebe7ed70b4b923dec7c8f862dcb8fea"
+		"zipvz"		"steamchina_bins_osx.zip.vz.66cfc7dad943a15f981029c47fe470d67f881c14_19792802"
+		"sha2vz"		"8c1898e6be21f13dab0742e8337e7866b32878774431126a1c5c664d1161ee33"
 	}
 	"steamchina_steam_osx"
 	{
 		"steamchina"
 		{
-			"file"		"steamchina_steam_osx_steamchina.zip.eebeda1c2da3fec23a16e7e571e107e0739b6a3f"
-			"size"		"4232501"
-			"sha2"		"eb9dcec67e81ca9d66c57ea813aa0482ed0b1523fe4a05a83ff26bcb4c7b6c5c"
-			"zipvz"		"steamchina_steam_osx_steamchina.zip.vz.50db15780a562830522e90e586011bad8440223e_3108874"
-			"sha2vz"		"e52ea2f6e5d7c4d2286b1352a8fa846e3dd0472b9de46aa02c4c648987def5cf"
+			"file"		"steamchina_steam_osx_steamchina.zip.8e5c77f68e2e6323636e32a84953f91a79227c08"
+			"size"		"4232492"
+			"sha2"		"1644c9a665d21477236920c802814587c6d2210aa325277c119963d2b6efcfe0"
+			"zipvz"		"steamchina_steam_osx_steamchina.zip.vz.262d7f82eec914933d2f6e89f8181b8f5a1ddee6_3108968"
+			"sha2vz"		"e4fd85d4fdb835db058de944258478f45eee307287590242d0d3e6266e5555f3"
 		}
 		"macos-signed-2"
 		{
-			"file"		"steamchina_steam_osx_macos-signed-2.zip.d226f2039f9fa5706507ccb18484da3f687c6d4f"
-			"size"		"4232116"
-			"sha2"		"ccd8221a37761deddb098096537050745986b49444e20c28d25cf10ad7b6dcf3"
-			"zipvz"		"steamchina_steam_osx_macos-signed-2.zip.vz.7128ba29387fe761818af8012084498f13a3e860_3107731"
-			"sha2vz"		"89ac5978e411aa7205122a526d055b5b191bf9e4c2d33bacb5806a923976f311"
+			"file"		"steamchina_steam_osx_macos-signed-2.zip.be709902f6108db59ba215562e46141fc16dbe18"
+			"size"		"4232115"
+			"sha2"		"e1af4636b2059a7f8419bf394d78571edb133b65b939a9a9adf272a55fe3c8e6"
+			"zipvz"		"steamchina_steam_osx_macos-signed-2.zip.vz.709b2f955a06e4cb0ed8e25bb19b30635fd86e4b_3108717"
+			"sha2vz"		"20884976a0aed1a259a700fcfa12a5ffffac1aad51941a2f11d3f2e6a15f23d5"
 		}
-		"file"		"steamchina_steam_osx.zip.e8cf324a83b41132901b366d46652350634f7f3f"
-		"size"		"4232566"
-		"sha2"		"2270367a5014fd2967730d368cded27f826efa27edbaf9c8c686e2fd88b29131"
-		"zipvz"		"steamchina_steam_osx.zip.vz.85a86f0505360f82cc3a8088631a5cb72d5f45a8_3109717"
-		"sha2vz"		"ce032659936e7c9c1482f5165a5d95c288fc9cd6e88ee8bb7f8cb71b5d9e34ff"
+		"file"		"steamchina_steam_osx.zip.7f877274ced05846dafd116b30a85ee422f9df7b"
+		"size"		"4232561"
+		"sha2"		"2b3d970a48ba217d73dd5babc96f510d1f01b3cb22772da0bfadafc97a41c72e"
+		"zipvz"		"steamchina_steam_osx.zip.vz.aa4939825d6c658e734a428cb65defe08ea48f87_3108246"
+		"sha2vz"		"ced707a71ac58c74f74473f73829d5cfeb133329606a155651cdeb09e138278a"
 	}
 	"steamchina_bins_client_osx"
 	{
-		"file"		"steamchina_bins_client_osx.zip.aca22c9741951848e5b7eaf750252981b47d05d1"
-		"size"		"19091390"
-		"sha2"		"2a1423b598a544f7f3383df45ae92c5d4719a3ef51ca45a6e10b5bc1abe7d770"
-		"zipvz"		"steamchina_bins_client_osx.zip.vz.6a85e8cfd3aca450341fa60e74bbab4d44839632_12534411"
-		"sha2vz"		"e78c163de1e4396c5e5da8c242cd414da6cd55a2aae88677ba4a33f421bda009"
+		"file"		"steamchina_bins_client_osx.zip.15f089ecc709947fe3eebc91a56c480b79f9d945"
+		"size"		"19093048"
+		"sha2"		"f02fe20fad14877e58f58e1c9b144fb28616f0541bf663ab6ec226da61a5dea2"
+		"zipvz"		"steamchina_bins_client_osx.zip.vz.8e49c6f1107fe5298037b593492e7cc92a49736d_12535623"
+		"sha2vz"		"862ee2e3bd84db8921e09d53c95b3e42534d3b5e51c0855a95f037295453c7e4"
 	}
 	"steamchina_bins_codecs_osx"
 	{
@@ -158,11 +158,11 @@
 	}
 	"steamchina_webhelpers_osx"
 	{
-		"file"		"steamchina_webhelpers_osx.zip.8750ebfde99fafc9d232e000fe6ac6d04338e1f9"
-		"size"		"3310106"
-		"sha2"		"f4f2a0b9f856b4246d75314ba2ca7f9b09c883807bcff99bd8d6cbdcf288965f"
-		"zipvz"		"steamchina_webhelpers_osx.zip.vz.8052871d163afb9bd7e12446179f9e320bc45730_2401472"
-		"sha2vz"		"1655a5edbcc4078ac16409809147198eadf9142cfb6e34617b36b4221375005f"
+		"file"		"steamchina_webhelpers_osx.zip.3087a89a9108d08fbeb428c24bdbc2aac0b0dd10"
+		"size"		"3310676"
+		"sha2"		"3803cb1e58516e42a56e71f1eaeadb2a6ffab4a3b3e3a0c948cb805e79115194"
+		"zipvz"		"steamchina_webhelpers_osx.zip.vz.36c3baab7688e021c719a4c52f2881b18b20ac08_2402233"
+		"sha2vz"		"b026d4c6b7fec632243c9740faf16824261a6ff04f4cfe83ddc8e9b2a6f5c148"
 	}
 	"steamchina_webkit_osx"
 	{
@@ -203,9 +203,9 @@
 }
 "kvsign2"
 {
-	"osx"		"fd7cff71749806002132ff36b5b8bbafe8d60774a3b0b0438a9fdb0be09e06375de8a85f224e29af0f4c39ebd0855ac8b51bb0d0a84561d9655ccb12afdbb707"
+	"osx"		"a44e9b7cc8aa71dbed9f1a7eaf5920bc6cab502416988fbc2a27aa5c3f9e963513862e9e1540fef646feebb1636ac464174b58eb15d222a2661c51cd60b78203"
 }
 "kvsignatures"
 {
-	"osx"		"1fdd31356b531a3ef606195e432505e1e7bcd2c0b123cb2c9096930d44db3639666cd376c2e580506bec96f28e02c43a63ef8a2823cdedc7b4826d1c0d5de833a3d5c8be4a2272a7e508c821d5e39c0d73bc45d5b825e5dcbc785b8f005a56347b36bd2bf675a6b4b17fa91c72ecc906efc0f5918e03407fa809b78b08e8ede7"
+	"osx"		"6ed615dfb52abcb7233f5222b67b239a2ea86c981e1b5d566b3938e4b9ea494d4a3ae036cb7d354f687b5bff15a37ef15537e8e91db17620911a7dd714f26108dfb5ed9fc0dc4d0dac5534ee257a3ab51f7ece422e3f16ece6fad6b3e6b7da8e5554aca139ec7a1b067f345f83c89bb1aa20d0e65daec1657284e308a5546f07"
 }

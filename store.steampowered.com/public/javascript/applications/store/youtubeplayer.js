@@ -5,20 +5,20 @@ import { o as e } from "./chunk~f025431ab0.js";
 import { It as t, dt as n, ot as r } from "./chunk~01cfc309bf.js";
 import { t as i } from "./chunk~eefd71512b.js";
 import {
-  $l as a,
-  FS as o,
-  Gy as s,
-  Pc as c,
-  Xy as l,
-  eS as u,
-  fl as d,
-  iS as f,
-  ib as p,
+  Cy as a,
+  Jy as o,
+  Ky as s,
+  RS as c,
+  Rc as l,
+  Xb as u,
+  Zy as d,
+  gl as f,
+  lx as p,
   ox as m,
-  qb as h,
-  qy as g,
-  rx as _,
-  yy as v,
+  rS as h,
+  ru as g,
+  sS as _,
+  sb as v,
 } from "./main.js";
 var y = {
   countrycodes: {
@@ -393,13 +393,13 @@ function x(e) {
   }
 }
 async function S(e, t, n, r) {
-  if (o(r)) return { version: 1, preference_state: 0 };
+  if (c(r)) return { version: 1, preference_state: 0 };
   if (t) {
-    let t = (await l.GetCookiePreferences(e, {})).Body().toObject().preferences;
+    let t = (await d.GetCookiePreferences(e, {})).Body().toObject().preferences;
     if (t && t.version !== void 0 && t.version != 0) return t;
   }
   try {
-    let e = s(g);
+    let e = s(o);
     if (e) {
       let t = JSON.parse(e);
       if (t && t.version !== void 0 && t.version != 0) return t;
@@ -412,11 +412,11 @@ async function S(e, t, n, r) {
 function C(e) {
   return {
     queryKey: [`CookiePreferences`],
-    queryFn: () => S(e, m.logged_in, _.COUNTRY, _.EREALM),
+    queryFn: () => S(e, p.logged_in, m.COUNTRY, m.EREALM),
   };
 }
 function w() {
-  let e = v();
+  let e = a();
   return r(C(e));
 }
 function T(e) {
@@ -463,14 +463,14 @@ function L(e) {
 var R = e(t(), 1),
   z = n();
 function B(e) {
-  let t = d(e, e.options);
+  let t = f(e, e.options);
   return (0, z.jsx)(`span`, { ref: t, style: { fontSize: 0 } });
 }
 var V = R.forwardRef(function (e, t) {
-    let { onLeave: n, onEnter: r, options: i, ...o } = e,
-      s = d(e, e.options),
-      c = a(s, t);
-    return (0, z.jsx)(`div`, { ref: c, ...o });
+    let { onLeave: n, onEnter: r, options: i, ...a } = e,
+      o = f(e, e.options),
+      s = g(o, t);
+    return (0, z.jsx)(`div`, { ref: s, ...a });
   }),
   H = 0,
   U = [];
@@ -493,7 +493,7 @@ function G(e = !0) {
   }, [t, e]);
 }
 function K(e) {
-  f(U, e);
+  _(U, e);
 }
 function q() {
   H = 2;
@@ -654,7 +654,7 @@ var J = class e extends R.Component {
         {
           onLeave: this.props.autopause ? this.OnPlayerLeftView : void 0,
           ref: this.BindPlayerContainer,
-          className: c(`YoutubePlayer`, this.props.classnames),
+          className: l(`YoutubePlayer`, this.props.classnames),
           children: (0, z.jsx)(i, { className: `YoutubePlayerThrobber` }),
         },
         this.m_strPlayerID,
@@ -662,21 +662,21 @@ var J = class e extends R.Component {
     });
   }
 };
-(h([u], J.prototype, `BindPlayerContainer`, null),
-  h([u], J.prototype, `OnYoutubeScriptsReady`, null),
-  h([u], J.prototype, `CreatePlayer`, null),
-  h([u], J.prototype, `OnPlayerReady`, null),
-  h([u], J.prototype, `OnPlayerStateChange`, null),
-  h([u], J.prototype, `OnError`, null),
-  h([u], J.prototype, `OnPlayerLeftView`, null),
-  h([u], J.prototype, `PlayVideo`, null));
+(u([h], J.prototype, `BindPlayerContainer`, null),
+  u([h], J.prototype, `OnYoutubeScriptsReady`, null),
+  u([h], J.prototype, `CreatePlayer`, null),
+  u([h], J.prototype, `OnPlayerReady`, null),
+  u([h], J.prototype, `OnPlayerStateChange`, null),
+  u([h], J.prototype, `OnError`, null),
+  u([h], J.prototype, `OnPlayerLeftView`, null),
+  u([h], J.prototype, `PlayVideo`, null));
 function Y(e) {
   let { video: t, children: n } = e;
   return T(`youtube`)
     ? n
     : (0, z.jsx)(`a`, {
         href: `https://www.youtube.com/watch?v=${t}`,
-        children: p(`#EventCalendar_WatchYouTubeVideo`),
+        children: v(`#EventCalendar_WatchYouTubeVideo`),
       });
 }
 function X(e) {
@@ -698,24 +698,24 @@ function X(e) {
 function Z(e) {
   let { video: t, autopause: n, className: r } = e,
     i = R.useRef(null),
-    o = R.useRef(null),
-    s = R.useRef(void 0),
-    c = R.useCallback(() => {
+    a = R.useRef(null),
+    o = R.useRef(void 0),
+    s = R.useCallback(() => {
       typeof i.current?.pauseVideo == `function` && i.current.pauseVideo();
     }, []),
-    l = R.useCallback((e) => {
-      s.current = e.isIntersecting;
+    c = R.useCallback((e) => {
+      o.current = e.isIntersecting;
     }, []),
-    u = d({ onLeave: n ? c : void 0, onIntersectionChange: l }),
-    f = a(o, u);
+    l = f({ onLeave: n ? s : void 0, onIntersectionChange: c }),
+    u = g(a, l);
   return (
     R.useEffect(() => {
       let e = () => {
-          s.current === !1 && c();
+          o.current === !1 && s();
         },
         t = () => {
-          o.current &&
-            (i.current = new YT.Player(o.current, { events: { onReady: e } }));
+          a.current &&
+            (i.current = new YT.Player(a.current, { events: { onReady: e } }));
         };
       return (
         n && W(t),
@@ -723,9 +723,9 @@ function Z(e) {
           (K(t), (i.current = null));
         }
       );
-    }, [n, c]),
+    }, [n, s]),
     (0, z.jsx)(`iframe`, {
-      ref: f,
+      ref: u,
       className: r,
       src: X(e),
       title: t,

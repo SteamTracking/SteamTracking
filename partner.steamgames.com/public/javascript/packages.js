@@ -302,8 +302,22 @@ function CreateCountryOverride( target, id, initCountry, initValue, initCurrency
 // initValue = int or null
 function CreateRequiredPackage( target, id, initValue )
 {
+	CreateRequiredItem( target, id, initValue, "_requiredPackageDiv" );
+}
+
+// target = target html element to append to
+// id =
+// initValue = int or null
+function CreateRequiredApp( target, id, initValue )
+{
+	CreateRequiredItem( target, id, initValue, "_requiredAppDiv" );
+}
+
+// shared by required packages and required apps: an id input box plus a delete button
+function CreateRequiredItem( target, id, initValue, containerSuffix )
+{
 	// div which is removed when delete is pressed (contains all controls for this item)
-	var containerid = id + "_requiredPackageDiv";
+	var containerid = id + containerSuffix;
 	var container = document.createElement( "div" );
 	container.className = 'tightformrow';
 	container.id = containerid;
@@ -484,6 +498,15 @@ var templ_DiscountDiv = new Template( ''
 		+ '					<div id="#{DiscountId}_RequiredPackages" style="float:left">'
 		+ '					</div>'
 		+ '					<input class="tightformrow" value="Add Package" type="submit" onclick="AddRequiredPackage( $(\'#{DiscountId}_RequiredPackages\'), \'#{DiscountId}[requiredPackages]\', null ); return false;">'
+		+ '				</div>'
+		+ '				<div style="clear: both;"></div>'
+		+ '			</div>'
+		+ '			<div class="formrow">'
+		+ '				<div class="formlabel">Required Apps:</div>'
+		+ '				<div class="formdata">'
+		+ '					<div id="#{DiscountId}_RequiredApps" style="float:left">'
+		+ '					</div>'
+		+ '					<input class="tightformrow" value="Add App" type="submit" onclick="AddRequiredApp( $(\'#{DiscountId}_RequiredApps\'), \'#{DiscountId}[requiredApps]\', null ); return false;"> *Not saved, expands into required packages'
 		+ '				</div>'
 		+ '				<div style="clear: both;"></div>'
 		+ '			</div>'
@@ -683,6 +706,20 @@ function CreateDiscount( target, id, discount, packageid )
 	else
 	{
 		AddRequiredPackage( packageDiv, id + '[requiredPackages]', null );
+	}
+
+	// add required apps
+	var appDiv = $( id + '_RequiredApps');
+	var apps = discount['required_apps'];
+	if ( apps != null && apps.length > 0 )
+	{
+		var count = apps.length;
+		for ( var i = 0; i < count; i++ )
+			AddRequiredApp( appDiv, id + '[requiredApps]', apps[i] );
+	}
+	else
+	{
+		AddRequiredApp( appDiv, id + '[requiredApps]', null );
 	}
 
 	// add region override
@@ -919,6 +956,11 @@ function AddDiscount( target, discount, packageid, updateSummary )
 function AddRequiredPackage( target, id, initValue )
 {
 	CreateRequiredPackage( target, id + '[' + (++g_nextElementID) + ']', initValue );
+}
+
+function AddRequiredApp( target, id, initValue )
+{
+	CreateRequiredApp( target, id + '[' + (++g_nextElementID) + ']', initValue );
 }
 
 function UpdateSummaryDiscounts()

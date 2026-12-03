@@ -17,22 +17,22 @@ import { t as l } from "./chunk~92931c6310.js";
 import { l as u } from "./chunk~e867464c75.js";
 import { n as d, t as f } from "./chunk~593a6b8ddc.js";
 import {
-  $x as p,
-  AS as m,
-  Fu as h,
-  Pl as g,
-  Ub as _,
-  Xu as v,
-  Yb as y,
-  Zy as b,
-  cx as x,
-  eS as S,
-  eb as C,
-  lS as w,
-  qb as T,
-  sS as E,
-  ux as D,
-  vx as O,
+  Kb as p,
+  NS as m,
+  Qb as h,
+  Qy as g,
+  Rl as _,
+  Xb as v,
+  dx as y,
+  ed as b,
+  fS as x,
+  nS as S,
+  px as C,
+  rS as w,
+  rb as T,
+  uS as E,
+  xx as D,
+  zu as O,
 } from "./main.js";
 function k(e) {
   return window.StoreDefaults ? window.StoreDefaults[e] : void 0;
@@ -68,7 +68,7 @@ function N(e, t, n) {
         try {
           if (r?.GID != t && t && e) {
             L.Init();
-            let r = b.InitFromClanID(e, O.EUNIVERSE),
+            let r = g.InitFromClanID(e, D.EUNIVERSE),
               a;
             try {
               a = await L.LoadPartnerEventFromClanEventGIDAndClanSteamID(
@@ -93,7 +93,7 @@ function N(e, t, n) {
 }
 function P(e) {
   let t = `` + e,
-    n = C.GetELanguageFallback(e);
+    n = T.GetELanguageFallback(e);
   return (e != n && (t += `_` + n), t);
 }
 var F = class {
@@ -103,7 +103,7 @@ var F = class {
     playtime;
     announcementid;
     constructor(e) {
-      (w(
+      (x(
         typeof e.appid == `number`,
         `AJAX updated app returned a non-numeric AppID! Did the PHP change?`,
       ),
@@ -130,7 +130,7 @@ var F = class {
     m_rgQueuedEventsClanIDs = [];
     m_rgQueuedEventsUniqueIDs = [];
     m_rgQueuedEventsForEditFlags = [];
-    m_QueuedEventTimeout = new _();
+    m_QueuedEventTimeout = new p();
     m_PendingInfoPromise;
     m_PendingInfoResolve;
     m_bLoadedFromConfig = !1;
@@ -140,17 +140,17 @@ var F = class {
         this.ValidateStoreDefault(e) &&
           e.forEach((e) => {
             if (e) {
-              let t = new b(e.clan_steamid),
+              let t = new g(e.clan_steamid),
                 n = this.InsertEventModelFromClanEventData(t, e);
               e.announcement_body &&
                 this.m_mapExistingEvents.set(c + e.announcement_body.gid, n);
             }
           });
-        let t = D(`partnereventstore`, `application_config`);
+        let t = C(`partnereventstore`, `application_config`);
         this.ValidateStoreDefault(t) &&
           t.forEach((e) => {
             if (e) {
-              let t = new b(e.clan_steamid),
+              let t = new g(e.clan_steamid),
                 n = this.InsertEventModelFromClanEventData(t, e);
               e.announcement_body &&
                 !this.m_mapExistingEvents.has(
@@ -159,7 +159,7 @@ var F = class {
                 this.m_mapExistingEvents.set(c + e.announcement_body.gid, n);
             }
           });
-        let n = D(`partnereventadjacents`, `application_config`);
+        let n = C(`partnereventadjacents`, `application_config`);
         (this.ValidateAdjacentEvent(n) &&
           n.forEach((e) => {
             e &&
@@ -195,7 +195,7 @@ var F = class {
       let t = this.m_mapEventUpdateCallback.get(e);
       return (
         (t ||=
-          (this.m_mapEventUpdateCallback.set(e, new p()),
+          (this.m_mapEventUpdateCallback.set(e, new S()),
           this.m_mapEventUpdateCallback.get(e))),
         t
       );
@@ -235,7 +235,7 @@ var F = class {
         for (let t of e) {
           let e = f(t);
           if (!this.m_mapExistingEvents.has(e)) {
-            let e = new b(t.clan_steamid);
+            let e = new g(t.clan_steamid);
             this.InsertEventModelFromClanEventData(e, t);
           }
         }
@@ -315,11 +315,11 @@ var F = class {
     async InternalLoadPartnerEventList(e, t, n) {
       let r = n.some((e) => e),
         i =
-          O.STORE_BASE_URL +
+          D.STORE_BASE_URL +
           (r
             ? `events/ajaxgeteventdetailsforedit/`
             : `events/ajaxgeteventdetails/`),
-        a = P(m(O.LANGUAGE)),
+        a = P(m(D.LANGUAGE)),
         o = {
           clanid_list: e.join(`,`),
           uniqueid_list: t.join(`,`),
@@ -330,7 +330,7 @@ var F = class {
         let e = await j.default.get(i, { params: o, withCredentials: r });
         this.RegisterClanEvents(e.data.events);
       } catch (e) {
-        let t = v(e);
+        let t = b(e);
         console.error(`GetEventDetails hit error ` + t.strErrorMsg, t);
       }
     }
@@ -385,11 +385,11 @@ var F = class {
     async InternalLoadAdjacentPartnerEvents(e, n, r, i, a, o, s, c) {
       let l = [];
       if (!n || !this.m_mapAdjacentAnnouncementGIDs.has(n)) {
-        let u = O.STORE_BASE_URL + `events/ajaxgetadjacentpartnerevents/`,
-          d = P(m(O.LANGUAGE));
+        let u = D.STORE_BASE_URL + `events/ajaxgetadjacentpartnerevents/`,
+          d = P(m(D.LANGUAGE));
         s?.only_summaries &&
           !this.m_bOnlySummary &&
-          (w(
+          (x(
             this.m_bOnlySummary,
             `Only Summary: Incorrect parameter passed in, unsetting`,
           ),
@@ -422,7 +422,7 @@ var F = class {
               for (let e of a.data.events) {
                 let t = f(e);
                 if (!this.m_mapExistingEvents.has(t)) {
-                  let t = new b(e.clan_steamid);
+                  let t = new g(e.clan_steamid);
                   this.InsertEventModelFromClanEventData(r || t, e);
                 }
                 l.push(this.m_mapExistingEvents.get(t));
@@ -438,7 +438,7 @@ var F = class {
               }
             });
           else {
-            let e = v(a?.data);
+            let e = b(a?.data);
             console.error(
               `LoadAdjacentPartnerEvents Success but empty response:` +
                 i +
@@ -450,7 +450,7 @@ var F = class {
             );
           }
         } catch (e) {
-          let t = v(e);
+          let t = b(e);
           t.errorCode != 52 &&
             console.error(
               `LoadAdjacentPartnerEvents hit error on appid:` +
@@ -486,13 +486,13 @@ var F = class {
     }
     async LoadPartnerEventsPageable(e, n, r = 0, i = 0, a) {
       let o = [],
-        s = O.STORE_BASE_URL + `events/ajaxgetpartnereventspageable/`,
+        s = D.STORE_BASE_URL + `events/ajaxgetpartnereventspageable/`,
         c = {
           clan_accountid: e ? e.GetAccountID() : void 0,
           appid: n,
           offset: r,
           count: i,
-          l: O.LANGUAGE,
+          l: D.LANGUAGE,
           origin: self.origin,
           exclude_tags: a && a.length > 0 ? a?.join(`,`) : void 0,
         };
@@ -502,26 +502,26 @@ var F = class {
           for (let t of e.data.events) {
             let e = f(t);
             if (!this.m_mapExistingEvents.has(e)) {
-              let e = new b(t.clan_steamid);
+              let e = new g(t.clan_steamid);
               this.InsertEventModelFromClanEventData(e, t);
             }
             o.push(this.m_mapExistingEvents.get(e));
           }
         });
       } catch (e) {
-        console.error(`LoadClanEventInDateRange hit error ` + v(e).strErrorMsg);
+        console.error(`LoadClanEventInDateRange hit error ` + b(e).strErrorMsg);
       }
       return o;
     }
     async GetBestEventsForCurrentUser(e, n, r) {
       let i = [],
         a = {
-          l: O.LANGUAGE,
+          l: D.LANGUAGE,
           include_steam_blog: !0,
           filter_to_played_within_days: e,
           include_only_game_updates: n,
         },
-        o = O.STORE_BASE_URL + `events/ajaxgetbesteventsforuser`,
+        o = D.STORE_BASE_URL + `events/ajaxgetbesteventsforuser`,
         s = await j.default.get(o, {
           params: a,
           withCredentials: !0,
@@ -536,7 +536,7 @@ var F = class {
           for (let e of s.data.events) {
             let t = f(e);
             if (!this.m_mapExistingEvents.has(t)) {
-              let t = new b(e.clan_steamid);
+              let t = new g(e.clan_steamid);
               this.InsertEventModelFromClanEventData(t, e);
             }
             let n = {
@@ -560,9 +560,9 @@ var F = class {
           count: e,
           strAppIDPriority: JSON.stringify({ prioritized_apps: c }),
           filterToEventTypes: o ? o.toString() : ``,
-          l: O.LANGUAGE,
+          l: D.LANGUAGE,
         },
-        u = O.STORE_BASE_URL + `events/ajaxgettodayboundedevents`,
+        u = D.STORE_BASE_URL + `events/ajaxgettodayboundedevents`,
         d = await j.default.get(u, {
           params: l,
           withCredentials: !0,
@@ -573,7 +573,7 @@ var F = class {
           for (let e of d.data.events) {
             let t = f(e);
             if (!this.m_mapExistingEvents.has(t)) {
-              let t = new b(e.clan_steamid);
+              let t = new g(e.clan_steamid);
               this.InsertEventModelFromClanEventData(t, e);
             }
             s.push(this.m_mapExistingEvents.get(t));
@@ -594,11 +594,11 @@ var F = class {
       this.m_mapExistingEvents.has(t) &&
         (this.m_mapExistingEvents.get(t).deleteInProgress = !0);
       let n = new URLSearchParams();
-      (n.append(`sessionid`, x()),
+      (n.append(`sessionid`, y()),
         n.append(`bDelete`, `1`),
         n.append(`gid`, t));
       let r = await j.default.post(
-        O.COMMUNITY_BASE_URL +
+        D.COMMUNITY_BASE_URL +
           `/gid/` +
           e.ConvertTo64BitString() +
           `/ajaxcreateupdatedeletepartnerevents/`,
@@ -642,7 +642,7 @@ var F = class {
       i,
       a = !1,
     ) {
-      let o = P(a ? 0 : m(O.LANGUAGE)),
+      let o = P(a ? 0 : m(D.LANGUAGE)),
         s = {
           appid: t,
           clan_accountid: e ? e.GetAccountID() : void 0,
@@ -657,19 +657,19 @@ var F = class {
         c = null,
         l = null;
       if (a) {
-        let n = y();
+        let n = h();
         (n === `community`
-          ? ((l = O.COMMUNITY_BASE_URL),
+          ? ((l = D.COMMUNITY_BASE_URL),
             (l += e ? `gid/` + e.ConvertTo64BitString() : `ogg/` + t),
             (l += `/`))
           : (l =
               n === `partner`
-                ? O.PARTNER_BASE_URL + `sales/`
-                : O.STORE_BASE_URL + `events/`),
+                ? D.PARTNER_BASE_URL + `sales/`
+                : D.STORE_BASE_URL + `events/`),
           (l += `ajaxgetpartnereventforedit`),
           (c = { params: s, withCredentials: !0 }));
       } else
-        ((l = O.STORE_BASE_URL + `events/ajaxgetpartnerevent`),
+        ((l = D.STORE_BASE_URL + `events/ajaxgetpartnerevent`),
           (c = { params: s, withCredentials: !1 }));
       try {
         let e = await j.default.get(l, c);
@@ -683,8 +683,8 @@ var F = class {
           (this.m_mapExistingEvents.get(n).rtime32_moderator_reviewed ?? 0) <
             (t.rtime_mod_reviewed ?? 0)
         ) {
-          w(t.clan_steamid, `ClanSteamID is missing from data we received`);
-          let e = new b(t.clan_steamid);
+          x(t.clan_steamid, `ClanSteamID is missing from data we received`);
+          let e = new g(t.clan_steamid);
           this.InsertEventModelFromClanEventData(e, t);
         }
         return this.m_mapExistingEvents.get(n);
@@ -794,7 +794,7 @@ var F = class {
       if (e != this.m_tsUpdatedAppsQueryTime) {
         this.m_tsUpdatedAppsQueryTime = e;
         let n = { page: 1, numPerPage: 500, includeAnnouncements: !1 },
-          r = O.STORE_BASE_URL + `updated/ajaxgetmyappsraw`,
+          r = D.STORE_BASE_URL + `updated/ajaxgetmyappsraw`,
           i = await j.default.get(r, { params: n, withCredentials: !0 });
         i.data.apps &&
           i.data.apps.length > 0 &&
@@ -815,7 +815,7 @@ var F = class {
     }
     async LoadClanEventLocalizationFromAnnouncementGID(e, t) {
       let n =
-        O.COMMUNITY_BASE_URL +
+        D.COMMUNITY_BASE_URL +
         `gid/` +
         e.ConvertTo64BitString() +
         `/announcements/ajaxgetlocalization/` +
@@ -824,8 +824,8 @@ var F = class {
     }
     async LoadBatchPartnerEventsByEventGIDsOrAnnouncementGIDs(e, n, r) {
       let i = [],
-        a = O.STORE_BASE_URL + `events/ajaxgetbatchedpartnerevent/`,
-        o = P(m(O.LANGUAGE)),
+        a = D.STORE_BASE_URL + `events/ajaxgetbatchedpartnerevent/`,
+        o = P(m(D.LANGUAGE)),
         s = null,
         c = null;
       if (e) {
@@ -882,13 +882,13 @@ var F = class {
               for (let t of e.data.events) {
                 let e = f(t);
                 if (!this.m_mapExistingEvents.has(e)) {
-                  let e = new b(t.clan_steamid);
+                  let e = new g(t.clan_steamid);
                   this.InsertEventModelFromClanEventData(e, t);
                 }
                 i.push(this.m_mapExistingEvents.get(e));
               }
             else {
-              let t = v(e);
+              let t = b(e);
               console.error(
                 `LoadBatchPartnerEventsByEventGIDsOrAnnouncementGIDs partial processing hit error ` +
                   t.strErrorMsg,
@@ -899,7 +899,7 @@ var F = class {
           }),
         );
       } catch (e) {
-        let t = v(e);
+        let t = b(e);
         console.error(
           `LoadBatchPartnerEventsByEventGIDsOrAnnouncementGIDs hit error ` +
             t.strErrorMsg,
@@ -912,9 +912,9 @@ var F = class {
       let i = null;
       if (!this.m_mapExistingEvents.has(t)) return !1;
       try {
-        let a = `${O.PARTNER_BASE_URL}promotion/sales/ajaxsaveasset/${e}`,
+        let a = `${D.PARTNER_BASE_URL}promotion/sales/ajaxsaveasset/${e}`,
           o = new FormData();
-        (o.append(`sessionid`, x()),
+        (o.append(`sessionid`, y()),
           o.append(`gidclanevent`, t),
           o.append(`json`, JSON.stringify(n)),
           o.append(`pageStyles`, JSON.stringify(r)));
@@ -931,9 +931,9 @@ var F = class {
           }
           return (this.GetPartnerEventChangeCallback(t).Dispatch(e), !0);
         }
-        i = v(s);
+        i = b(s);
       } catch (e) {
-        i = v(e);
+        i = b(e);
       }
       return (
         console.error(
@@ -948,27 +948,27 @@ var F = class {
       return this.m_bOnlySummary;
     }
   };
-(T([o], I.prototype, `m_mapExistingEvents`, void 0),
-  T([o], I.prototype, `m_mapAnnouncementBodyToEvent`, void 0),
-  T([o], I.prototype, `m_mapClanToGIDs`, void 0),
-  T([o], I.prototype, `m_mapAppIDToGIDs`, void 0),
-  T([o], I.prototype, `m_mapUpdatedApps`, void 0),
-  T([i], I.prototype, `Init`, null),
-  T([S], I.prototype, `GetPartnerEventChangeCallback`, null),
-  T([i], I.prototype, `RegisterClanEvents`, null),
-  T([i], I.prototype, `InsertEventModelFromClanEventData`, null),
-  T([i], I.prototype, `DeleteClanEvent`, null),
-  T([i], I.prototype, `RemoveGIDFromList`, null),
-  T([i], I.prototype, `FlushEventFromCache`, null),
-  T([S], I.prototype, `SavePartnerEventSaleAssets`, null));
+(v([o], I.prototype, `m_mapExistingEvents`, void 0),
+  v([o], I.prototype, `m_mapAnnouncementBodyToEvent`, void 0),
+  v([o], I.prototype, `m_mapClanToGIDs`, void 0),
+  v([o], I.prototype, `m_mapAppIDToGIDs`, void 0),
+  v([o], I.prototype, `m_mapUpdatedApps`, void 0),
+  v([i], I.prototype, `Init`, null),
+  v([w], I.prototype, `GetPartnerEventChangeCallback`, null),
+  v([i], I.prototype, `RegisterClanEvents`, null),
+  v([i], I.prototype, `InsertEventModelFromClanEventData`, null),
+  v([i], I.prototype, `DeleteClanEvent`, null),
+  v([i], I.prototype, `RemoveGIDFromList`, null),
+  v([i], I.prototype, `FlushEventFromCache`, null),
+  v([w], I.prototype, `SavePartnerEventSaleAssets`, null));
 var L = new I();
-h(`g_PartnerEventStore`, L);
+O(`g_PartnerEventStore`, L);
 var R = new I(!0);
-h(`g_PartnerEventSummaryStore`, R);
+O(`g_PartnerEventSummaryStore`, R);
 function z(e, t, n = !1) {
   let [r, i] = (0, A.useState)(() => L.GetClanEventModel(t)),
     [a, o] = (0, A.useState)(!0),
-    s = (0, A.useMemo)(() => b.InitFromClanID(e, O.EUNIVERSE), [e]);
+    s = (0, A.useMemo)(() => g.InitFromClanID(e, D.EUNIVERSE), [e]);
   return (
     (0, A.useEffect)(() => {
       !r &&
@@ -978,7 +978,7 @@ function z(e, t, n = !1) {
           .then(i)
           .finally(() => o(!1)));
     }, [s, t, r, e, n]),
-    g(n ? L.GetPartnerEventChangeCallback(t) : void 0, i),
+    _(n ? L.GetPartnerEventChangeCallback(t) : void 0, i),
     { eventModel: r, bLoading: a }
   );
 }

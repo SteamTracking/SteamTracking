@@ -214,8 +214,12 @@ import {
   _,
   _,
   _,
+  _,
+  _,
 } from "./chunk~35b0bf48ef.js";
 import {
+  _,
+  _,
   _,
   _,
   _,
@@ -989,6 +993,10 @@ function _(_, _) {
   ];
 }
 function _(_) {
+  return _;
+}
+var _ = _();
+function _(_) {
   switch (_) {
     case 0:
       return `game`;
@@ -1011,11 +1019,7 @@ function _(_) {
   }
   return `invalid`;
 }
-function _(_) {
-  return _;
-}
-var _ = `RTyw40qgE3M-`,
-  _ = _();
+var _ = `RTyw40qgE3M-`;
 function _(_) {
   return (0, _.jsx)(_, {
     ..._,
@@ -3534,6 +3538,19 @@ function _(_) {
       });
 }
 function _(_) {
+  let { data: _ } = _(_?.reservation_package),
+    { data: _ } = _(_?.psu_less_package),
+    _ = _(_?.reservation_package),
+    { data: _ } = _(_),
+    { eHardwareLoadingState: _ } = _(
+      (_?.purchase_requires_purchasable_packages ?? []).filter(Boolean),
+    );
+  return (
+    !_ ||
+    (!!_ && (!_.psu_less_package || !!_) && _ !== void 0 && _ != _.k_Loading)
+  );
+}
+function _(_) {
   let { reservationDef: _, section: _, reservedHardwareDetail: _ } = _,
     { data: _ } = _(_.reservation_package),
     { data: _ } = _(_.psu_less_package),
@@ -4039,71 +4056,79 @@ function _(_) {
       !!_.internal_section_data?.reservation_advanced
         ?.collection_time_allow_multiple_models,
   );
-  if ((_(_), !_ || !_ || !_)) return null;
-  let _ = _?.find((_) => _.reservation_package == _.package_id);
-  return (0, _.jsx)(_, {
-    reservationLayout: _,
-    children: (0, _.jsxs)(`div`, {
-      className: _,
-      children: [
-        (0, _.jsxs)(`div`, {
+  _(_);
+  let _ = _ && _?.find((_) => _.reservation_package == _.package_id),
+    _ = _(_),
+    [_, _] = (0, _.useState)(_?.reservation_package);
+  _ && _ != _?.reservation_package && _(_?.reservation_package);
+  let _ = _?.find((_) => _.reservation_package == _) ?? _,
+    _ = _ != _;
+  return !_ || !_ || !_
+    ? null
+    : (0, _.jsx)(_, {
+        reservationLayout: _,
+        children: (0, _.jsxs)(`div`, {
           className: _,
           children: [
-            (0, _.jsx)(`div`, {
+            (0, _.jsxs)(`div`, {
               className: _,
+              children: [
+                (0, _.jsx)(`div`, {
+                  className: _,
+                  children:
+                    _ &&
+                    (0, _.jsx)(_, {
+                      reservationDef: _,
+                    }),
+                }),
+                (0, _.jsx)(`div`, {
+                  className: _,
+                  children:
+                    _ &&
+                    (0, _.jsxs)(_.Fragment, {
+                      children: [
+                        (0, _.jsx)(_, {
+                          reservationDef: _,
+                        }),
+                        (0, _.jsx)(_, {
+                          reservationDef: _,
+                        }),
+                      ],
+                    }),
+                }),
+              ],
+            }),
+            (0, _.jsxs)(`div`, {
+              className: _,
+              children: [
+                (0, _.jsx)(_, {
+                  rgPackageTuples: _,
+                  rgHardwareDetails: _,
+                  bAllowMultipleModels: _,
+                  selectedProduct: _,
+                }),
+                (0, _.jsx)(_, {
+                  rgPackageTuples: _,
+                  rgProductConfigs: _,
+                  language: _,
+                  selected: _,
+                  setSelected: _,
+                }),
+              ],
+            }),
+            (0, _.jsx)(`div`, {
+              className: _(_, _ && `qdhpclZ0IzA-`),
+              inert: _,
               children:
                 _ &&
                 (0, _.jsx)(_, {
+                  ..._,
                   reservationDef: _,
                 }),
             }),
-            (0, _.jsx)(`div`, {
-              className: _,
-              children:
-                _ &&
-                (0, _.jsxs)(_.Fragment, {
-                  children: [
-                    (0, _.jsx)(_, {
-                      reservationDef: _,
-                    }),
-                    (0, _.jsx)(_, {
-                      reservationDef: _,
-                    }),
-                  ],
-                }),
-            }),
           ],
         }),
-        (0, _.jsxs)(`div`, {
-          className: _,
-          children: [
-            (0, _.jsx)(_, {
-              rgPackageTuples: _,
-              rgHardwareDetails: _,
-              bAllowMultipleModels: _,
-              selectedProduct: _,
-            }),
-            (0, _.jsx)(_, {
-              rgPackageTuples: _,
-              rgProductConfigs: _,
-              language: _,
-              selected: _,
-              setSelected: _,
-            }),
-          ],
-        }),
-        (0, _.jsx)(`div`, {
-          className: _,
-          children:
-            _ &&
-            (0, _.jsx)(_, {
-              ..._,
-              reservationDef: _,
-            }),
-        }),
-      ],
-    }),
-  });
+      });
 }
 function _(_, _, _) {
   if (_ && _.length != 0) {
@@ -4404,9 +4429,16 @@ function _(_) {
 }
 function _(_) {
   let _ = _(),
-    _ = _();
+    _ = _(),
+    _ = _(_());
   (0, _.useEffect)(() => {
     if (_ && _.length > 0) {
+      new Set(
+        _.flatMap((_) => [
+          _.psu_less_package,
+          ...(_.purchase_requires_purchasable_packages ?? []),
+        ]).filter((_) => !!_),
+      ).forEach((_) => _.prefetchQuery(_(_, _)));
       let _ = new Set(_.map((_) => _.reservation_package).filter((_) => !!_));
       _.size > 0 &&
         Array.from(_).forEach((_) => {
@@ -4420,7 +4452,7 @@ function _(_) {
           }
         });
     }
-  }, [_, _, _]);
+  }, [_, _, _, _]);
 }
 var _ = `CxHAWKdNnYI-`,
   _ = `aX8eDU3ZLpM-`,
@@ -5281,6 +5313,9 @@ function _(_, _, _) {
 }
 var _ = 4;
 function _(_) {
+  return _.smart_section_personalized_carousel_min_items ?? _;
+}
+function _(_) {
   return _.GetSaleSections().filter(
     (_) => _(_.section_type) && _(_) === `personalized_carousel`,
   );
@@ -5310,7 +5345,7 @@ function _(_, _, _, _, _, _, _) {
     _ = {
       rgSections: _.map((_) => ({
         eSort: _.smart_section_personalized_carousel_sort ?? 13,
-        nMinItems: _.smart_section_personalized_carousel_min_items ?? _,
+        nMinItems: _(_),
         bRandomize: !!_.smart_section_personalized_carousel_randomize,
         bIncludePackages: _.smart_section_include_packages,
         bIncludeBundles: _.smart_section_include_bundles,
@@ -5810,7 +5845,10 @@ function _(_, _, _, _, _, _) {
           rgSubexpressions: [],
         };
         (_.facetValues.forEach((_) => {
-          let _ = _.facetValue.rgStoreTagFilter;
+          let _ =
+            _.facetValue.type === _.k_EAppType
+              ? _(_.facetValue, new Map(), null)
+              : _.facetValue.rgStoreTagFilter;
           if (_.bEnabled && _) {
             if (_.facetValue.type === _.k_EUserPreference) return;
             let _ = {
@@ -5886,22 +5924,29 @@ function _(_, _, _, _, _, _) {
     PruneFacetsForCurrentUser() {
       let _ = this.m_viewer;
       (this.m_prunedFacets.forEach((_) => {
-        _.facetValues = _.facetValues.filter((_) =>
-          _.facetValue.type === _.k_EContentDescriptor
-            ? !_ ||
+        _.facetValues = _.facetValues.filter((_) => {
+          if (_.facetValue.type === _.k_EContentDescriptor)
+            return (
+              !_ ||
               !_.setExcludedContentDescriptors.has(
                 _.facetValue.contentDescriptor,
               )
-            : _.facetValue.type === _.k_ELanguage
-              ? !_ || _.facetValue.language === 0
-                ? !0
-                : _.setSecondaryLanguages.size === 0 && _.ePrimaryLanguage === 0
-                  ? !1
-                  : _.ePrimaryLanguage === _.facetValue.language ||
-                    (_.facetValue.language != null &&
-                      _.setSecondaryLanguages.has(_.facetValue.language))
-              : _.facetValue.type !== _.k_EUserPreference || !!_?.bSignedIn,
-        );
+            );
+          if (_.facetValue.type === _.k_ELanguage)
+            return !_ || _.facetValue.language === 0
+              ? !0
+              : _.setSecondaryLanguages.size === 0 && _.ePrimaryLanguage === 0
+                ? !1
+                : _.ePrimaryLanguage === _.facetValue.language ||
+                  (_.facetValue.language != null &&
+                    _.setSecondaryLanguages.has(_.facetValue.language));
+          if (_.facetValue.type === _.k_EUserPreference) return !!_?.bSignedIn;
+          if (_.facetValue.type === _.k_EAppType) {
+            let _ = _(_.facetValue);
+            return _ !== `video` && _ !== `hardware`;
+          }
+          return !0;
+        });
       }),
         (this.m_prunedFacets = this.m_prunedFacets.filter(
           (_) => _.facetValues.length > 0,
@@ -5967,15 +6012,8 @@ function _(_, _, _, _, _, _) {
               }
             break;
           case _.k_EAppType: {
-            let _ = _.facetValue.appType;
-            return (
-              !_ &&
-                _?.type == _.k_EStoreFilterClauseTypeAppType &&
-                typeof _.value == `string` &&
-                _.value.length &&
-                (_ = _.value),
-              _ == null ? void 0 : _.get(`type`)?.get(_)
-            );
+            let _ = _(_.facetValue);
+            return _ ? _.get(`type`)?.get(_) : void 0;
           }
           case _.k_ELanguage: {
             let _ = _(_.facetValue.language);
@@ -6367,7 +6405,7 @@ function _(_, _, _ = ``, _ = 0) {
         case `discount_reason`: {
           let _ = _.smart_section_discount_reason;
           return {
-            feature: ((_ !== void 0 && _[_]) || `salesmartdiscountreason`) + _,
+            feature: (_ !== void 0 && _[_]) || `salesmartdiscountreason`,
           };
         }
         case `tag`:
@@ -6442,7 +6480,7 @@ function _(_, _, _ = ``, _ = 0) {
     case `vo_internal`:
       if (_.internal_section_data?.internal_type === `just_updated`)
         return {
-          feature: _[11] + _,
+          feature: _[11] ?? `salesmartdiscountreason`,
         };
   }
   return {
@@ -25931,6 +25969,10 @@ function _(_) {
         ..._.GetEventModel().jsondata,
         ..._.initialSaleJSON,
       }),
+    _.initialSaleJSON?.creator_home_sale_landing &&
+      (_.SetEndTimeEditChoice(_.k_EDuration),
+      _.SetEndEditDurationType(_.k_EWeek),
+      _.SetEndEditDurationValue(1)),
     _.SetSteamAwardNomineeVoteIDs(_.steam_award_category_voteids),
     _.SetLatestAllowedEndTime(_.latestAllowedEndTime),
     _.SetActionEndTime(_.actionEndTime));
@@ -27192,14 +27234,14 @@ var _ = _((_) => {
 });
 function _(_, _) {
   let [_] = _(`type`),
-    _ = _ == `creatorhome`,
+    _ = _ == `creatorhome` || _ == `creatorhomesale`,
     _ = _,
     [_, _] = _.useState(_);
   return (
     _.useEffect(() => {
       if (_) {
         if (_.is_creator_home && !_.is_ogg) {
-          _(_(_.creatorhome));
+          _(_(_[_]));
           return;
         }
         _.fetchQuery(_(_.clanAccountID)).then((_) => {
@@ -27209,7 +27251,7 @@ function _(_, _) {
           window.location.replace(_);
         });
       } else _(!1);
-    }, [_, _.clanAccountID, _.is_creator_home, _.is_ogg, _]),
+    }, [_, _, _.clanAccountID, _.is_creator_home, _.is_ogg, _]),
     _
   );
 }
@@ -27850,6 +27892,7 @@ function _(_) {
   let _ = [];
   return (
     _.BHasSaleEnabled() &&
+      !_.BIsCreatorHomeSaleLanding() &&
       _.push({
         bCompleted: _.GetEventModel().BHasSaleVanity(),
         strMessage: _(`#EventEditor_SaleNotReady_SaleVanity_ttip`),
@@ -28786,6 +28829,7 @@ function _(_, _, _) {
       ),
     _.BHasSaleEnabled() &&
       _.GetEventType() != 36 &&
+      !_.BIsCreatorHomeSaleLanding() &&
       (!_.GetEventModel().BIsOGGEvent() && !_.GetEventModel().BHasSaleVanity()
         ? _.push(
             (0, _.jsx)(
@@ -36398,18 +36442,13 @@ var _;
   _.GetOptInDemoStats = _;
 })((_ ||= {}));
 function _() {
-  let _ = _(`promotion_operation_token`, `application_config`);
-  return _
-    ? _(new _(_.WEBAPI_BASE_URL, _)).GetServiceTransport()
-    : (_(!1, `GetPromotionWriteAccess: promotion operation token is missing`),
-      null);
+  return _(new _(_.WEBAPI_BASE_URL)).GetServiceTransport();
 }
 function _(_, _) {
-  let [_] = (0, _.useState)(() => _());
+  let [_] = (0, _.useState)(_);
   return _({
     queryKey: [`usePromotionPlanBySalePage`, _],
     queryFn: async () => {
-      if (!_) return null;
       let _ = _.Init(_),
         _ = new _();
       (_.set_clan_account_id(_),
@@ -36423,7 +36462,6 @@ function _(_, _) {
         .map((_) => _.promotion_id());
     },
     placeholderData: null,
-    enabled: !!_,
   }).data;
 }
 function _(_) {
@@ -40772,8 +40810,7 @@ var _ = class _ {
         this.m_serviceTransport = _.GetServiceTransport();
         return;
       }
-      let _ = _(`loyalty_webapi_token`, `application_config`),
-        _ = _(new _(_.WEBAPI_BASE_URL, _ || void 0));
+      let _ = _(new _(_.WEBAPI_BASE_URL));
       this.m_serviceTransport = _.GetServiceTransport();
     }
     async GetDiscounts(_) {
@@ -46255,11 +46292,7 @@ var _ = class _ {
 _([_], _.prototype, `m_mapMasterAppToBenefitApps`, void 0);
 var _;
 function _() {
-  if (!_) {
-    let _ = _(`loyalty_webapi_token`, `application_config`);
-    _ = _(new _(_.WEBAPI_BASE_URL, _ || void 0)).GetServiceTransport();
-  }
-  return _;
+  return ((_ ||= _(new _(_.WEBAPI_BASE_URL)).GetServiceTransport()), _);
 }
 async function _(_) {
   try {
@@ -52257,8 +52290,7 @@ var _ = class _ {
         ));
   }
   constructor() {
-    let _ = _(`loyalty_webapi_token`, `application_config`),
-      _ = _(new _(_.WEBAPI_BASE_URL, _ || void 0));
+    let _ = _(new _(_.WEBAPI_BASE_URL));
     ((this.m_serviceTransport = _.GetServiceTransport()),
       (this.m_anonymousServiceTransport = _.GetAnonymousServiceTransport()));
   }

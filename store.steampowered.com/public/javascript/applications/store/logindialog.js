@@ -11,45 +11,45 @@ import {
 } from "./chunk~01cfc309bf.js";
 import { n as s, t as c } from "./chunk~eefd71512b.js";
 import {
-  AS as l,
-  Ba as u,
-  Gy as d,
-  IS as f,
-  Ib as p,
-  Kl as m,
-  Ml as h,
-  Px as g,
-  Uy as _,
-  Vc as v,
-  Yy as y,
-  ax as b,
-  ba as x,
-  eS as S,
-  ix as ee,
-  kx as C,
-  lS as w,
-  nx as T,
-  ol as E,
-  qb as D,
-  rx as O,
-  ua as te,
-  yl as ne,
+  Cl as l,
+  Gc as u,
+  Il as d,
+  Ky as f,
+  Lx as p,
+  Mx as m,
+  NS as h,
+  Va as g,
+  Wy as _,
+  Xb as v,
+  Xl as y,
+  Xy as b,
+  ax as x,
+  cx as S,
+  da as C,
+  fS as w,
+  ox as T,
+  rS as E,
+  sx as ee,
+  ul as te,
+  xa as ne,
+  zS as re,
+  zb as D,
 } from "./main.js";
 import {
-  a as re,
-  c as ie,
-  i as k,
-  l as ae,
-  n as oe,
-  o as se,
-  r as ce,
-  s as le,
-  t as ue,
-  u as de,
+  a as ie,
+  c as ae,
+  i as O,
+  l as oe,
+  n as se,
+  o as ce,
+  r as le,
+  s as ue,
+  t as de,
+  u as fe,
 } from "./chunk~7cbe6011f7.js";
-var A,
-  fe = !0;
-function j(e, t, n) {
+var k,
+  pe = !0;
+function A(e, t, n) {
   e != null &&
     (typeof e == `number`
       ? this.fromNumber(e, t, n)
@@ -57,17 +57,17 @@ function j(e, t, n) {
         ? this.fromString(e, 256)
         : this.fromString(e, t));
 }
-function M() {
-  return new j(null);
+function j() {
+  return new A(null);
 }
-function pe(e, t, n, r, i, a) {
+function me(e, t, n, r, i, a) {
   for (; --a >= 0;) {
     var o = t * this[e++] + n[r] + i;
     ((i = Math.floor(o / 67108864)), (n[r++] = o & 67108863));
   }
   return i;
 }
-function me(e, t, n, r, i, a) {
+function he(e, t, n, r, i, a) {
   for (var o = t & 32767, s = t >> 15; --a >= 0;) {
     var c = this[e] & 32767,
       l = this[e++] >> 15,
@@ -78,7 +78,7 @@ function me(e, t, n, r, i, a) {
   }
   return i;
 }
-function he(e, t, n, r, i, a) {
+function ge(e, t, n, r, i, a) {
   for (var o = t & 16383, s = t >> 14; --a >= 0;) {
     var c = this[e] & 16383,
       l = this[e++] >> 14,
@@ -89,46 +89,46 @@ function he(e, t, n, r, i, a) {
   }
   return i;
 }
-(fe && navigator.appName == `Microsoft Internet Explorer`
-  ? ((j.prototype.am = me), (A = 30))
-  : fe && navigator.appName != `Netscape`
-    ? ((j.prototype.am = pe), (A = 26))
-    : ((j.prototype.am = he), (A = 28)),
-  (j.prototype.DB = A),
-  (j.prototype.DM = (1 << A) - 1),
-  (j.prototype.DV = 1 << A));
-var ge = 52;
-((j.prototype.FV = 2 ** ge),
-  (j.prototype.F1 = ge - A),
-  (j.prototype.F2 = 2 * A - ge));
+(pe && navigator.appName == `Microsoft Internet Explorer`
+  ? ((A.prototype.am = he), (k = 30))
+  : pe && navigator.appName != `Netscape`
+    ? ((A.prototype.am = me), (k = 26))
+    : ((A.prototype.am = ge), (k = 28)),
+  (A.prototype.DB = k),
+  (A.prototype.DM = (1 << k) - 1),
+  (A.prototype.DV = 1 << k));
+var _e = 52;
+((A.prototype.FV = 2 ** _e),
+  (A.prototype.F1 = _e - k),
+  (A.prototype.F2 = 2 * k - _e));
 for (
-  var _e = `0123456789abcdefghijklmnopqrstuvwxyz`, ve = [], N = 48, P = 0;
-  P <= 9;
-  ++P
+  var ve = `0123456789abcdefghijklmnopqrstuvwxyz`, ye = [], M = 48, N = 0;
+  N <= 9;
+  ++N
 )
-  ve[N++] = P;
-for (N = 97, P = 10; P < 36; ++P) ve[N++] = P;
-for (N = 65, P = 10; P < 36; ++P) ve[N++] = P;
-function ye(e) {
-  return _e.charAt(e);
+  ye[M++] = N;
+for (M = 97, N = 10; N < 36; ++N) ye[M++] = N;
+for (M = 65, N = 10; N < 36; ++N) ye[M++] = N;
+function be(e) {
+  return ve.charAt(e);
 }
-function be(e, t) {
-  return ve[e.charCodeAt(t)] ?? -1;
+function xe(e, t) {
+  return ye[e.charCodeAt(t)] ?? -1;
 }
-function xe(e) {
+function Se(e) {
   for (var t = this.t - 1; t >= 0; --t) e[t] = this[t];
   ((e.t = this.t), (e.s = this.s));
 }
-function Se(e) {
+function Ce(e) {
   ((this.t = 1),
     (this.s = e < 0 ? -1 : 0),
     e > 0 ? (this[0] = e) : e < -1 ? (this[0] = e + DV) : (this.t = 0));
 }
-function F(e) {
-  var t = M();
+function P(e) {
+  var t = j();
   return (t.fromInt(e), t);
 }
-function Ce(e, t) {
+function we(e, t) {
   var n;
   if (t == 16) n = 4;
   else if (t == 8) n = 3;
@@ -142,7 +142,7 @@ function Ce(e, t) {
   }
   ((this.t = 0), (this.s = 0));
   for (var r = e.length, i = !1, a = 0; --r >= 0;) {
-    var o = n == 8 ? e[r] & 255 : be(e, r);
+    var o = n == 8 ? e[r] & 255 : xe(e, r);
     o < 0
       ? e.charAt(r) == `-` && (i = !0)
       : ((i = !1),
@@ -160,12 +160,12 @@ function Ce(e, t) {
     ((this.s = -1),
     a > 0 && (this[this.t - 1] |= ((1 << (this.DB - a)) - 1) << a)),
     this.clamp(),
-    i && j.ZERO.subTo(this, this));
+    i && A.ZERO.subTo(this, this));
 }
-function we() {
+function Te() {
   for (var e = this.s & this.DM; this.t > 0 && this[this.t - 1] == e;) --this.t;
 }
-function Te(e) {
+function Ee(e) {
   if (this.s < 0) return `-` + this.negate().toString(e);
   var t;
   if (e == 16) t = 4;
@@ -182,7 +182,7 @@ function Te(e) {
     s = this.DB - ((o * this.DB) % t);
   if (o-- > 0)
     for (
-      s < this.DB && (r = this[o] >> s) > 0 && ((i = !0), (a = ye(r)));
+      s < this.DB && (r = this[o] >> s) > 0 && ((i = !0), (a = be(r)));
       o >= 0;
     )
       (s < t
@@ -190,17 +190,17 @@ function Te(e) {
           (r |= this[--o] >> (s += this.DB - t)))
         : ((r = (this[o] >> (s -= t)) & n), s <= 0 && ((s += this.DB), --o)),
         r > 0 && (i = !0),
-        i && (a += ye(r)));
+        i && (a += be(r)));
   return i ? a : `0`;
 }
-function Ee() {
-  var e = M();
-  return (j.ZERO.subTo(this, e), e);
-}
 function De() {
+  var e = j();
+  return (A.ZERO.subTo(this, e), e);
+}
+function Oe() {
   return this.s < 0 ? this.negate() : this;
 }
-function Oe(e) {
+function ke(e) {
   var t = this.s - e.s;
   if (t != 0) return t;
   var n = this.t;
@@ -208,7 +208,7 @@ function Oe(e) {
   for (; --n >= 0;) if ((t = this[n] - e[n]) != 0) return t;
   return 0;
 }
-function ke(e) {
+function Ae(e) {
   var t = 1,
     n;
   return (
@@ -220,21 +220,21 @@ function ke(e) {
     t
   );
 }
-function Ae() {
+function je() {
   return this.t <= 0
     ? 0
-    : this.DB * (this.t - 1) + ke(this[this.t - 1] ^ (this.s & this.DM));
+    : this.DB * (this.t - 1) + Ae(this[this.t - 1] ^ (this.s & this.DM));
 }
-function je(e, t) {
+function Me(e, t) {
   for (var n = this.t - 1; n >= 0; --n) t[n + e] = this[n];
   for (n = e - 1; n >= 0; --n) t[n] = 0;
   ((t.t = this.t + e), (t.s = this.s));
 }
-function Me(e, t) {
+function Ne(e, t) {
   for (var n = e; n < this.t; ++n) t[n - e] = this[n];
   ((t.t = Math.max(this.t - e, 0)), (t.s = this.s));
 }
-function Ne(e, t) {
+function Pe(e, t) {
   for (
     var n = e % this.DB,
       r = this.DB - n,
@@ -249,7 +249,7 @@ function Ne(e, t) {
   for (s = a - 1; s >= 0; --s) t[s] = 0;
   ((t[a] = o), (t.t = this.t + a + 1), (t.s = this.s), t.clamp());
 }
-function Pe(e, t) {
+function Fe(e, t) {
   t.s = this.s;
   var n = Math.floor(e / this.DB);
   if (n >= this.t) t.t = 0;
@@ -265,7 +265,7 @@ function Pe(e, t) {
       t.clamp());
   }
 }
-function Fe(e, t) {
+function Ie(e, t) {
   for (var n = 0, r = 0, i = Math.min(e.t, this.t); n < i;)
     ((r += this[n] - e[n]), (t[n++] = r & this.DM), (r >>= this.DB));
   if (e.t < this.t) {
@@ -282,15 +282,15 @@ function Fe(e, t) {
     (t.t = n),
     t.clamp());
 }
-function Ie(e, t) {
+function Le(e, t) {
   var n = this.abs(),
     r = e.abs(),
     i = n.t;
   for (t.t = i + r.t; --i >= 0;) t[i] = 0;
   for (i = 0; i < r.t; ++i) t[i + n.t] = n.am(0, r[i], t, i, 0, n.t);
-  ((t.s = 0), t.clamp(), this.s != e.s && j.ZERO.subTo(t, t));
+  ((t.s = 0), t.clamp(), this.s != e.s && A.ZERO.subTo(t, t));
 }
-function Le(e) {
+function Re(e) {
   for (var t = this.abs(), n = (e.t = 2 * t.t); --n >= 0;) e[n] = 0;
   for (n = 0; n < t.t - 1; ++n) {
     var r = t.am(n, t[n], e, 2 * n, 0, 1);
@@ -301,17 +301,17 @@ function Le(e) {
     (e.s = 0),
     e.clamp());
 }
-function Re(e, t, n) {
+function ze(e, t, n) {
   var r = e.abs();
   if (!(r.t <= 0)) {
     var i = this.abs();
     if (i.t < r.t) (t?.fromInt(0), n != null && this.copyTo(n));
     else {
-      n ??= M();
-      var a = M(),
+      n ??= j();
+      var a = j(),
         o = this.s,
         s = e.s,
-        c = this.DB - ke(r[r.t - 1]);
+        c = this.DB - Ae(r[r.t - 1]);
       c > 0 ? (r.lShiftTo(c, a), i.lShiftTo(c, n)) : (r.copyTo(a), i.copyTo(n));
       var l = a.t,
         u = a[l - 1];
@@ -322,11 +322,11 @@ function Re(e, t, n) {
           m = 1 << this.F2,
           h = n.t,
           g = h - l,
-          _ = t ?? M();
+          _ = t ?? j();
         for (
           a.dlShiftTo(g, _),
             n.compareTo(_) >= 0 && ((n[n.t++] = 1), n.subTo(_, n)),
-            j.ONE.dlShiftTo(l, _),
+            A.ONE.dlShiftTo(l, _),
             _.subTo(a, a);
           a.t < l;
         )
@@ -337,47 +337,47 @@ function Re(e, t, n) {
           if ((n[h] += a.am(0, v, n, g, 0, l)) < v)
             for (a.dlShiftTo(g, _), n.subTo(_, n); n[h] < --v;) n.subTo(_, n);
         }
-        (t != null && (n.drShiftTo(l, t), o != s && j.ZERO.subTo(t, t)),
+        (t != null && (n.drShiftTo(l, t), o != s && A.ZERO.subTo(t, t)),
           (n.t = l),
           n.clamp(),
           c > 0 && n.rShiftTo(c, n),
-          o < 0 && j.ZERO.subTo(n, n));
+          o < 0 && A.ZERO.subTo(n, n));
       }
     }
   }
 }
-function ze(e) {
-  var t = M();
+function Be(e) {
+  var t = j();
   return (
     this.abs().divRemTo(e, null, t),
-    this.s < 0 && t.compareTo(j.ZERO) > 0 && e.subTo(t, t),
+    this.s < 0 && t.compareTo(A.ZERO) > 0 && e.subTo(t, t),
     t
   );
 }
-function I(e) {
+function F(e) {
   this.m = e;
 }
-function Be(e) {
+function Ve(e) {
   return e.s < 0 || e.compareTo(this.m) >= 0 ? e.mod(this.m) : e;
 }
-function Ve(e) {
+function He(e) {
   return e;
 }
-function He(e) {
+function Ue(e) {
   e.divRemTo(this.m, null, e);
 }
-function Ue(e, t, n) {
+function We(e, t, n) {
   (e.multiplyTo(t, n), this.reduce(n));
 }
-function We(e, t) {
+function Ge(e, t) {
   (e.squareTo(t), this.reduce(t));
 }
-((I.prototype.convert = Be),
-  (I.prototype.revert = Ve),
-  (I.prototype.reduce = He),
-  (I.prototype.mulTo = Ue),
-  (I.prototype.sqrTo = We));
-function Ge() {
+((F.prototype.convert = Ve),
+  (F.prototype.revert = He),
+  (F.prototype.reduce = Ue),
+  (F.prototype.mulTo = We),
+  (F.prototype.sqrTo = Ge));
+function Ke() {
   if (this.t < 1) return 0;
   var e = this[0];
   if (!(e & 1)) return 0;
@@ -390,7 +390,7 @@ function Ge() {
     t > 0 ? this.DV - t : -t
   );
 }
-function L(e) {
+function I(e) {
   ((this.m = e),
     (this.mp = e.invDigit()),
     (this.mpl = this.mp & 32767),
@@ -398,20 +398,20 @@ function L(e) {
     (this.um = (1 << (e.DB - 15)) - 1),
     (this.mt2 = 2 * e.t));
 }
-function Ke(e) {
-  var t = M();
+function qe(e) {
+  var t = j();
   return (
     e.abs().dlShiftTo(this.m.t, t),
     t.divRemTo(this.m, null, t),
-    e.s < 0 && t.compareTo(j.ZERO) > 0 && this.m.subTo(t, t),
+    e.s < 0 && t.compareTo(A.ZERO) > 0 && this.m.subTo(t, t),
     t
   );
 }
-function qe(e) {
-  var t = M();
+function Je(e) {
+  var t = j();
   return (e.copyTo(t), this.reduce(t), t);
 }
-function Je(e) {
+function Ye(e) {
   for (; e.t <= this.mt2;) e[e.t++] = 0;
   for (var t = 0; t < this.m.t; ++t) {
     var n = e[t] & 32767,
@@ -429,26 +429,26 @@ function Je(e) {
     e.drShiftTo(this.m.t, e),
     e.compareTo(this.m) >= 0 && e.subTo(this.m, e));
 }
-function Ye(e, t) {
+function Xe(e, t) {
   (e.squareTo(t), this.reduce(t));
 }
-function Xe(e, t, n) {
+function Ze(e, t, n) {
   (e.multiplyTo(t, n), this.reduce(n));
 }
-((L.prototype.convert = Ke),
-  (L.prototype.revert = qe),
-  (L.prototype.reduce = Je),
-  (L.prototype.mulTo = Xe),
-  (L.prototype.sqrTo = Ye));
-function Ze() {
+((I.prototype.convert = qe),
+  (I.prototype.revert = Je),
+  (I.prototype.reduce = Ye),
+  (I.prototype.mulTo = Ze),
+  (I.prototype.sqrTo = Xe));
+function Qe() {
   return (this.t > 0 ? this[0] & 1 : this.s) == 0;
 }
-function Qe(e, t) {
-  if (e > 4294967295 || e < 1) return j.ONE;
-  var n = M(),
-    r = M(),
+function $e(e, t) {
+  if (e > 4294967295 || e < 1) return A.ONE;
+  var n = j(),
+    r = j(),
     i = t.convert(this),
-    a = ke(e) - 1;
+    a = Ae(e) - 1;
   for (i.copyTo(n); --a >= 0;)
     if ((t.sqrTo(n, r), (e & (1 << a)) > 0)) t.mulTo(r, i, n);
     else {
@@ -457,39 +457,39 @@ function Qe(e, t) {
     }
   return t.revert(n);
 }
-function $e(e, t) {
-  var n = e < 256 || t.isEven() ? new I(t) : new L(t);
+function et(e, t) {
+  var n = e < 256 || t.isEven() ? new F(t) : new I(t);
   return this.exp(e, n);
 }
-((j.prototype.copyTo = xe),
-  (j.prototype.fromInt = Se),
-  (j.prototype.fromString = Ce),
-  (j.prototype.clamp = we),
-  (j.prototype.dlShiftTo = je),
-  (j.prototype.drShiftTo = Me),
-  (j.prototype.lShiftTo = Ne),
-  (j.prototype.rShiftTo = Pe),
-  (j.prototype.subTo = Fe),
-  (j.prototype.multiplyTo = Ie),
-  (j.prototype.squareTo = Le),
-  (j.prototype.divRemTo = Re),
-  (j.prototype.invDigit = Ge),
-  (j.prototype.isEven = Ze),
-  (j.prototype.exp = Qe),
-  (j.prototype.toString = Te),
-  (j.prototype.negate = Ee),
-  (j.prototype.abs = De),
-  (j.prototype.compareTo = Oe),
-  (j.prototype.bitLength = Ae),
-  (j.prototype.mod = ze),
-  (j.prototype.modPowInt = $e),
-  (j.ZERO = F(0)),
-  (j.ONE = F(1)));
-function et() {
-  var e = M();
+((A.prototype.copyTo = Se),
+  (A.prototype.fromInt = Ce),
+  (A.prototype.fromString = we),
+  (A.prototype.clamp = Te),
+  (A.prototype.dlShiftTo = Me),
+  (A.prototype.drShiftTo = Ne),
+  (A.prototype.lShiftTo = Pe),
+  (A.prototype.rShiftTo = Fe),
+  (A.prototype.subTo = Ie),
+  (A.prototype.multiplyTo = Le),
+  (A.prototype.squareTo = Re),
+  (A.prototype.divRemTo = ze),
+  (A.prototype.invDigit = Ke),
+  (A.prototype.isEven = Qe),
+  (A.prototype.exp = $e),
+  (A.prototype.toString = Ee),
+  (A.prototype.negate = De),
+  (A.prototype.abs = Oe),
+  (A.prototype.compareTo = ke),
+  (A.prototype.bitLength = je),
+  (A.prototype.mod = Be),
+  (A.prototype.modPowInt = et),
+  (A.ZERO = P(0)),
+  (A.ONE = P(1)));
+function tt() {
+  var e = j();
   return (this.copyTo(e), e);
 }
-function tt() {
+function nt() {
   if (this.s < 0) {
     if (this.t == 1) return this[0] - this.DV;
     if (this.t == 0) return -1;
@@ -497,38 +497,38 @@ function tt() {
   else if (this.t == 0) return 0;
   return ((this[1] & ((1 << (32 - this.DB)) - 1)) << this.DB) | this[0];
 }
-function nt() {
+function rt() {
   return this.t == 0 ? this.s : (this[0] << 24) >> 24;
 }
-function rt() {
+function it() {
   return this.t == 0 ? this.s : (this[0] << 16) >> 16;
 }
-function it(e) {
+function at(e) {
   return Math.floor((Math.LN2 * this.DB) / Math.log(e));
 }
-function at() {
+function ot() {
   return this.s < 0 ? -1 : this.t <= 0 || (this.t == 1 && this[0] <= 0) ? 0 : 1;
 }
-function ot(e) {
+function st(e) {
   if (((e ??= 10), this.signum() == 0 || e < 2 || e > 36)) return `0`;
   var t = this.chunkSize(e),
     n = e ** +t,
-    r = F(n),
-    i = M(),
-    a = M(),
+    r = P(n),
+    i = j(),
+    a = j(),
     o = ``;
   for (this.divRemTo(r, i, a); i.signum() > 0;)
     ((o = (n + a.intValue()).toString(e).substr(1) + o), i.divRemTo(r, i, a));
   return a.intValue().toString(e) + o;
 }
-function st(e, t) {
+function ct(e, t) {
   (this.fromInt(0), (t ??= 10));
   for (
     var n = this.chunkSize(t), r = t ** +n, i = !1, a = 0, o = 0, s = 0;
     s < e.length;
     ++s
   ) {
-    var c = be(e, s);
+    var c = xe(e, s);
     c < 0
       ? e.charAt(s) == `-` && this.signum() == 0 && (i = !0)
       : ((o = t * o + c),
@@ -536,21 +536,21 @@ function st(e, t) {
           (this.dMultiply(r), this.dAddOffset(o, 0), (a = 0), (o = 0)));
   }
   (a > 0 && (this.dMultiply(t ** +a), this.dAddOffset(o, 0)),
-    i && j.ZERO.subTo(this, this));
+    i && A.ZERO.subTo(this, this));
 }
-function ct(e, t, n) {
+function lt(e, t, n) {
   if (typeof t == `number`) {
     if (e < 2) this.fromInt(1);
     else
       for (
         this.fromNumber(e, n),
           this.testBit(e - 1) ||
-            this.bitwiseTo(j.ONE.shiftLeft(e - 1), gt, this),
+            this.bitwiseTo(A.ONE.shiftLeft(e - 1), _t, this),
           this.isEven() && this.dAddOffset(1, 0);
         !this.isProbablePrime(t);
       )
         (this.dAddOffset(2, 0),
-          this.bitLength() > e && this.subTo(j.ONE.shiftLeft(e - 1), this));
+          this.bitLength() > e && this.subTo(A.ONE.shiftLeft(e - 1), this));
   } else {
     var r = [],
       i = e & 7;
@@ -560,7 +560,7 @@ function ct(e, t, n) {
       this.fromString(r, 256));
   }
 }
-function lt() {
+function ut() {
   var e = this.t,
     t = [];
   t[0] = this.s;
@@ -583,16 +583,16 @@ function lt() {
         (i > 0 || r != this.s) && (t[i++] = r));
   return t;
 }
-function ut(e) {
+function dt(e) {
   return this.compareTo(e) == 0;
 }
-function dt(e) {
+function ft(e) {
   return this.compareTo(e) < 0 ? this : e;
 }
-function ft(e) {
+function pt(e) {
   return this.compareTo(e) > 0 ? this : e;
 }
-function pt(e, t, n) {
+function mt(e, t, n) {
   var r,
     i,
     a = Math.min(e.t, this.t);
@@ -606,47 +606,47 @@ function pt(e, t, n) {
   }
   ((n.s = t(this.s, e.s)), n.clamp());
 }
-function mt(e, t) {
+function ht(e, t) {
   return e & t;
 }
-function ht(e) {
-  var t = M();
-  return (this.bitwiseTo(e, mt, t), t);
+function gt(e) {
+  var t = j();
+  return (this.bitwiseTo(e, ht, t), t);
 }
-function gt(e, t) {
+function _t(e, t) {
   return e | t;
 }
-function _t(e) {
-  var t = M();
-  return (this.bitwiseTo(e, gt, t), t);
+function vt(e) {
+  var t = j();
+  return (this.bitwiseTo(e, _t, t), t);
 }
-function vt(e, t) {
+function yt(e, t) {
   return e ^ t;
 }
-function yt(e) {
-  var t = M();
-  return (this.bitwiseTo(e, vt, t), t);
+function bt(e) {
+  var t = j();
+  return (this.bitwiseTo(e, yt, t), t);
 }
-function bt(e, t) {
+function xt(e, t) {
   return e & ~t;
 }
-function xt(e) {
-  var t = M();
-  return (this.bitwiseTo(e, bt, t), t);
+function St(e) {
+  var t = j();
+  return (this.bitwiseTo(e, xt, t), t);
 }
-function St() {
-  for (var e = M(), t = 0; t < this.t; ++t) e[t] = this.DM & ~this[t];
+function Ct() {
+  for (var e = j(), t = 0; t < this.t; ++t) e[t] = this.DM & ~this[t];
   return ((e.t = this.t), (e.s = ~this.s), e);
 }
-function Ct(e) {
-  var t = M();
+function wt(e) {
+  var t = j();
   return (e < 0 ? this.rShiftTo(-e, t) : this.lShiftTo(e, t), t);
 }
-function wt(e) {
-  var t = M();
+function Tt(e) {
+  var t = j();
   return (e < 0 ? this.lShiftTo(-e, t) : this.rShiftTo(e, t), t);
 }
-function Tt(e) {
+function Et(e) {
   if (e == 0) return -1;
   var t = 0;
   return (
@@ -658,38 +658,38 @@ function Tt(e) {
     t
   );
 }
-function Et() {
+function Dt() {
   for (var e = 0; e < this.t; ++e)
-    if (this[e] != 0) return e * this.DB + Tt(this[e]);
+    if (this[e] != 0) return e * this.DB + Et(this[e]);
   return this.s < 0 ? this.t * this.DB : -1;
 }
-function Dt(e) {
+function Ot(e) {
   for (var t = 0; e != 0;) ((e &= e - 1), ++t);
   return t;
 }
-function Ot() {
+function kt() {
   for (var e = 0, t = this.s & this.DM, n = 0; n < this.t; ++n)
-    e += Dt(this[n] ^ t);
+    e += Ot(this[n] ^ t);
   return e;
 }
-function kt(e) {
+function At(e) {
   var t = Math.floor(e / this.DB);
   return t >= this.t ? this.s != 0 : !!(this[t] & (1 << (e % this.DB)));
 }
-function At(e, t) {
-  var n = j.ONE.shiftLeft(e);
+function jt(e, t) {
+  var n = A.ONE.shiftLeft(e);
   return (this.bitwiseTo(n, t, n), n);
 }
-function jt(e) {
-  return this.changeBit(e, gt);
-}
 function Mt(e) {
-  return this.changeBit(e, bt);
+  return this.changeBit(e, _t);
 }
 function Nt(e) {
-  return this.changeBit(e, vt);
+  return this.changeBit(e, xt);
 }
-function Pt(e, t) {
+function Pt(e) {
+  return this.changeBit(e, yt);
+}
+function Ft(e, t) {
   for (var n = 0, r = 0, i = Math.min(e.t, this.t); n < i;)
     ((r += this[n] + e[n]), (t[n++] = r & this.DM), (r >>= this.DB));
   if (e.t < this.t) {
@@ -706,42 +706,42 @@ function Pt(e, t) {
     (t.t = n),
     t.clamp());
 }
-function Ft(e) {
-  var t = M();
+function It(e) {
+  var t = j();
   return (this.addTo(e, t), t);
 }
-function It(e) {
-  var t = M();
+function Lt(e) {
+  var t = j();
   return (this.subTo(e, t), t);
 }
-function Lt(e) {
-  var t = M();
+function Rt(e) {
+  var t = j();
   return (this.multiplyTo(e, t), t);
 }
-function Rt(e) {
-  var t = M();
+function zt(e) {
+  var t = j();
   return (this.divRemTo(e, t, null), t);
 }
-function zt(e) {
-  var t = M();
+function Bt(e) {
+  var t = j();
   return (this.divRemTo(e, null, t), t);
 }
-function Bt(e) {
-  var t = M(),
-    n = M();
+function Vt(e) {
+  var t = j(),
+    n = j();
   return (this.divRemTo(e, t, n), [t, n]);
 }
-function Vt(e) {
+function Ht(e) {
   ((this[this.t] = this.am(0, e - 1, this, 0, 0, this.t)),
     ++this.t,
     this.clamp());
 }
-function Ht(e, t) {
+function Ut(e, t) {
   for (; this.t <= t;) this[this.t++] = 0;
   for (this[t] += e; this[t] >= this.DV;)
     ((this[t] -= this.DV), ++t >= this.t && (this[this.t++] = 0), ++this[t]);
 }
-function Ut() {}
+function L() {}
 function Wt(e) {
   return e;
 }
@@ -751,12 +751,12 @@ function Gt(e, t, n) {
 function Kt(e, t) {
   e.squareTo(t);
 }
-((Ut.prototype.convert = Wt),
-  (Ut.prototype.revert = Wt),
-  (Ut.prototype.mulTo = Gt),
-  (Ut.prototype.sqrTo = Kt));
+((L.prototype.convert = Wt),
+  (L.prototype.revert = Wt),
+  (L.prototype.mulTo = Gt),
+  (L.prototype.sqrTo = Kt));
 function qt(e) {
-  return this.exp(e, new Ut());
+  return this.exp(e, new L());
 }
 function Jt(e, t, n) {
   var r = Math.min(this.t + e.t, t);
@@ -775,16 +775,16 @@ function Yt(e, t, n) {
   (n.clamp(), n.drShiftTo(1, n));
 }
 function R(e) {
-  ((this.r2 = M()),
-    (this.q3 = M()),
-    j.ONE.dlShiftTo(2 * e.t, this.r2),
+  ((this.r2 = j()),
+    (this.q3 = j()),
+    A.ONE.dlShiftTo(2 * e.t, this.r2),
     (this.mu = this.r2.divide(e)),
     (this.m = e));
 }
 function Xt(e) {
   if (e.s < 0 || e.t > 2 * this.m.t) return e.mod(this.m);
   if (e.compareTo(this.m) < 0) return e;
-  var t = M();
+  var t = j();
   return (e.copyTo(t), this.reduce(t), t);
 }
 function Zt(e) {
@@ -815,26 +815,26 @@ function en(e, t, n) {
 function tn(e, t) {
   var n = e.bitLength(),
     r,
-    i = F(1),
+    i = P(1),
     a;
   if (n <= 0) return i;
   ((r = n < 18 ? 1 : n < 48 ? 3 : n < 144 ? 4 : n < 768 ? 5 : 6),
-    (a = n < 8 ? new I(t) : t.isEven() ? new R(t) : new L(t)));
+    (a = n < 8 ? new F(t) : t.isEven() ? new R(t) : new I(t)));
   var o = [],
     s = 3,
     c = r - 1,
     l = (1 << r) - 1;
   if (((o[1] = a.convert(this)), r > 1)) {
-    var u = M();
+    var u = j();
     for (a.sqrTo(o[1], u); s <= l;)
-      ((o[s] = M()), a.mulTo(u, o[s - 2], o[s]), (s += 2));
+      ((o[s] = j()), a.mulTo(u, o[s - 2], o[s]), (s += 2));
   }
   var d = e.t - 1,
     f,
     p = !0,
-    m = M(),
+    m = j(),
     h;
-  for (n = ke(e[d]) - 1; d >= 0;) {
+  for (n = Ae(e[d]) - 1; d >= 0;) {
     for (
       n >= c
         ? (f = (e[d] >> (n - c)) & l)
@@ -892,9 +892,9 @@ function rn(e) {
 }
 function an(e) {
   var t = e.isEven();
-  if ((this.isEven() && t) || e.signum() == 0) return j.ZERO;
+  if ((this.isEven() && t) || e.signum() == 0) return A.ZERO;
   for (
-    var n = e.clone(), r = this.clone(), i = F(1), a = F(0), o = F(0), s = F(1);
+    var n = e.clone(), r = this.clone(), i = P(1), a = P(0), o = P(0), s = P(1);
     n.signum() != 0;
   ) {
     for (; n.isEven();)
@@ -915,7 +915,7 @@ function an(e) {
       ? (n.subTo(r, n), t && i.subTo(o, i), a.subTo(s, a))
       : (r.subTo(n, r), t && o.subTo(i, o), s.subTo(a, s));
   }
-  if (r.compareTo(j.ONE) != 0) return j.ZERO;
+  if (r.compareTo(A.ONE) != 0) return A.ZERO;
   if (s.compareTo(e) >= 0) return s.subtract(e);
   if (s.signum() < 0) s.addTo(e, s);
   else return s;
@@ -946,70 +946,70 @@ function sn(e) {
   return n.millerRabin(e);
 }
 function cn(e) {
-  var t = this.subtract(j.ONE),
+  var t = this.subtract(A.ONE),
     n = t.getLowestSetBit();
   if (n <= 0) return !1;
   var r = t.shiftRight(n);
   ((e = (e + 1) >> 1), e > z.length && (e = z.length));
-  for (var i = M(), a = 0; a < e; ++a) {
+  for (var i = j(), a = 0; a < e; ++a) {
     i.fromInt(z[a]);
     var o = i.modPow(r, this);
-    if (o.compareTo(j.ONE) != 0 && o.compareTo(t) != 0) {
+    if (o.compareTo(A.ONE) != 0 && o.compareTo(t) != 0) {
       for (var s = 1; s++ < n && o.compareTo(t) != 0;)
-        if (((o = o.modPowInt(2, this)), o.compareTo(j.ONE) == 0)) return !1;
+        if (((o = o.modPowInt(2, this)), o.compareTo(A.ONE) == 0)) return !1;
       if (o.compareTo(t) != 0) return !1;
     }
   }
   return !0;
 }
-((j.prototype.chunkSize = it),
-  (j.prototype.toRadix = ot),
-  (j.prototype.fromRadix = st),
-  (j.prototype.fromNumber = ct),
-  (j.prototype.bitwiseTo = pt),
-  (j.prototype.changeBit = At),
-  (j.prototype.addTo = Pt),
-  (j.prototype.dMultiply = Vt),
-  (j.prototype.dAddOffset = Ht),
-  (j.prototype.multiplyLowerTo = Jt),
-  (j.prototype.multiplyUpperTo = Yt),
-  (j.prototype.modInt = rn),
-  (j.prototype.millerRabin = cn),
-  (j.prototype.clone = et),
-  (j.prototype.intValue = tt),
-  (j.prototype.byteValue = nt),
-  (j.prototype.shortValue = rt),
-  (j.prototype.signum = at),
-  (j.prototype.toByteArray = lt),
-  (j.prototype.equals = ut),
-  (j.prototype.min = dt),
-  (j.prototype.max = ft),
-  (j.prototype.and = ht),
-  (j.prototype.or = _t),
-  (j.prototype.xor = yt),
-  (j.prototype.andNot = xt),
-  (j.prototype.not = St),
-  (j.prototype.shiftLeft = Ct),
-  (j.prototype.shiftRight = wt),
-  (j.prototype.getLowestSetBit = Et),
-  (j.prototype.bitCount = Ot),
-  (j.prototype.testBit = kt),
-  (j.prototype.setBit = jt),
-  (j.prototype.clearBit = Mt),
-  (j.prototype.flipBit = Nt),
-  (j.prototype.add = Ft),
-  (j.prototype.subtract = It),
-  (j.prototype.multiply = Lt),
-  (j.prototype.divide = Rt),
-  (j.prototype.remainder = zt),
-  (j.prototype.divideAndRemainder = Bt),
-  (j.prototype.modPow = tn),
-  (j.prototype.modInverse = an),
-  (j.prototype.pow = qt),
-  (j.prototype.gcd = nn),
-  (j.prototype.isProbablePrime = sn));
+((A.prototype.chunkSize = at),
+  (A.prototype.toRadix = st),
+  (A.prototype.fromRadix = ct),
+  (A.prototype.fromNumber = lt),
+  (A.prototype.bitwiseTo = mt),
+  (A.prototype.changeBit = jt),
+  (A.prototype.addTo = Ft),
+  (A.prototype.dMultiply = Ht),
+  (A.prototype.dAddOffset = Ut),
+  (A.prototype.multiplyLowerTo = Jt),
+  (A.prototype.multiplyUpperTo = Yt),
+  (A.prototype.modInt = rn),
+  (A.prototype.millerRabin = cn),
+  (A.prototype.clone = tt),
+  (A.prototype.intValue = nt),
+  (A.prototype.byteValue = rt),
+  (A.prototype.shortValue = it),
+  (A.prototype.signum = ot),
+  (A.prototype.toByteArray = ut),
+  (A.prototype.equals = dt),
+  (A.prototype.min = ft),
+  (A.prototype.max = pt),
+  (A.prototype.and = gt),
+  (A.prototype.or = vt),
+  (A.prototype.xor = bt),
+  (A.prototype.andNot = St),
+  (A.prototype.not = Ct),
+  (A.prototype.shiftLeft = wt),
+  (A.prototype.shiftRight = Tt),
+  (A.prototype.getLowestSetBit = Dt),
+  (A.prototype.bitCount = kt),
+  (A.prototype.testBit = At),
+  (A.prototype.setBit = Mt),
+  (A.prototype.clearBit = Nt),
+  (A.prototype.flipBit = Pt),
+  (A.prototype.add = It),
+  (A.prototype.subtract = Lt),
+  (A.prototype.multiply = Rt),
+  (A.prototype.divide = zt),
+  (A.prototype.remainder = Bt),
+  (A.prototype.divideAndRemainder = Vt),
+  (A.prototype.modPow = tn),
+  (A.prototype.modInverse = an),
+  (A.prototype.pow = qt),
+  (A.prototype.gcd = nn),
+  (A.prototype.isProbablePrime = sn));
 var ln = function (e, t) {
-    ((this.modulus = new j(e, 16)), (this.encryptionExponent = new j(t, 16)));
+    ((this.modulus = new A(e, 16)), (this.encryptionExponent = new A(t, 16)));
   },
   un = {
     base64: `ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/=`,
@@ -1107,10 +1107,10 @@ var ln = function (e, t) {
       for (var n = [], r = e.length - 1; r >= 0 && t > 0;)
         n[--t] = e.charCodeAt(r--);
       for (n[--t] = 0; t > 2;) n[--t] = Math.floor(Math.random() * 254) + 1;
-      return ((n[--t] = 2), (n[--t] = 0), new j(n));
+      return ((n[--t] = 2), (n[--t] = 0), new A(n));
     },
   },
-  pn = new h(`Login`),
+  pn = new d(`Login`),
   mn = pn.Info;
 pn.Debug;
 var hn = pn.Warning,
@@ -1263,13 +1263,13 @@ var U = class {
   }
   async PollForUpdate() {
     try {
-      let e = C.Init(ae);
-      (e.SetEMsg(g),
+      let e = m.Init(oe);
+      (e.SetEMsg(p),
         e.Body().set_client_id(this.m_strClientID),
         e.Body().set_request_id(this.m_rgRequestID),
         this.m_strTokenToRevoke &&
           e.Body().set_token_to_revoke(this.m_strTokenToRevoke));
-      let t = await k.PollAuthSessionStatus(this.m_transport, e),
+      let t = await O.PollAuthSessionStatus(this.m_transport, e),
         n = t.GetEResult();
       if (n !== 1) {
         if (n === 2) {
@@ -1353,22 +1353,22 @@ var U = class {
   }
   async GetDeviceDetails() {
     let e = await this.m_onDeviceDetailsCallback();
-    return le.fromObject(e);
+    return ue.fromObject(e);
   }
 };
-(D([S], U.prototype, `Subscribe`, null),
-  D([S], U.prototype, `GetSnapshot`, null),
-  D([S], U.prototype, `PollForUpdate`, null),
-  D([S], U.prototype, `SetTokenToRevoke`, null));
+(v([E], U.prototype, `Subscribe`, null),
+  v([E], U.prototype, `GetSnapshot`, null),
+  v([E], U.prototype, `PollForUpdate`, null),
+  v([E], U.prototype, `SetTokenToRevoke`, null));
 function Sn(e) {
   let t = new FormData();
-  (t.append(`nonce`, e), t.append(`sessionid`, d(y) ?? ``));
+  (t.append(`nonce`, e), t.append(`sessionid`, f(b) ?? ``));
   let n = new URL(location.href),
     r = new URLSearchParams(n.search);
   (r.has(`need_password`) &&
     (r.delete(`need_password`), (n.search = r.toString())),
     t.append(`redir`, n.toString()));
-  let i = `${O.LOGIN_BASE_URL}jwt/finalizelogin`;
+  let i = `${T.LOGIN_BASE_URL}jwt/finalizelogin`;
   return V.default.post(i, t, { withCredentials: !0 }).then(
     (e) => {
       let { data: t } = e;
@@ -1432,8 +1432,8 @@ var Tn = 1,
   })({});
 async function On(e) {
   try {
-    let t = C.Init(oe),
-      n = await ce.RemoveAuthenticatorViaChallengeStart(e, t),
+    let t = m.Init(se),
+      n = await le.RemoveAuthenticatorViaChallengeStart(e, t),
       r = n.GetEResult();
     return (
       r !== 1 &&
@@ -1447,44 +1447,45 @@ async function On(e) {
     );
   }
 }
-async function kn(e, t, n) {
-  let r, i;
+async function kn(e, t, n, r) {
+  let i, a;
   try {
-    let n = C.Init(ue);
+    let n = m.Init(de);
     (n.Body().set_sms_code(t),
       n.Body().set_generate_new_token(!0),
       n.Body().set_version(En),
-      n.Body().set_caller_version(Tn));
-    let a = await ce.RemoveAuthenticatorViaChallengeContinue(e, n);
-    r = a.GetEResult();
-    let o = a.Body().replacement_token();
-    r === 1 && a.Body().success() && o
-      ? (i = yn(o.toObject()))
-      : (a.DEBUG_LogToConsole(),
+      n.Body().set_caller_version(Tn),
+      r && n.Body().set_device_identifier(r));
+    let o = await le.RemoveAuthenticatorViaChallengeContinue(e, n);
+    i = o.GetEResult();
+    let s = o.Body().replacement_token();
+    i === 1 && o.Body().success() && s
+      ? (a = yn(s.toObject()))
+      : (o.DEBUG_LogToConsole(),
         B(
-          `RemoveAuthenticatorViaChallengeContinue failed, eresult: ${r}, success: ${a.Body().success()}`,
+          `RemoveAuthenticatorViaChallengeContinue failed, eresult: ${i}, success: ${o.Body().success()}`,
         ),
-        r === 1 && (r = 2));
+        i === 1 && (i = 2));
   } catch (e) {
     return (
       B(`Unexpected error from RemoveAuthenticatorViaChallengeContinue`, e),
       { eNextStep: 2, eResult: 2 }
     );
   }
-  if (i) {
-    let e = n ? await An(n, i) : void 0;
-    return { eNextStep: 1, eResult: r, guardData: i, eSaveResult: e };
+  if (a) {
+    let e = n ? await An(n, a) : void 0;
+    return { eNextStep: 1, eResult: i, guardData: a, eSaveResult: e };
   }
-  switch (r) {
+  switch (i) {
     case 94:
     case 27:
     case 10:
     case 20:
     case 16:
     case 3:
-      return { eNextStep: 0, eResult: r };
+      return { eNextStep: 0, eResult: i };
     default:
-      return { eNextStep: 2, eResult: r };
+      return { eNextStep: 2, eResult: i };
   }
 }
 async function An(e, t) {
@@ -1574,14 +1575,14 @@ var W = e(n(), 1),
             20
           );
         let a = gn(i, t),
-          o = C.Init(re);
-        (o.SetEMsg(g),
+          o = m.Init(ie);
+        (o.SetEMsg(p),
           o.Body().set_account_name(r),
           o.Body().set_encrypted_password(a ?? void 0),
           o.Body().set_encryption_timestamp(t.timestamp),
           o.Body().set_remember_login(!!n),
           o.Body().set_persistence(+!!n));
-        let s = b();
+        let s = S();
         s && o.Body().set_website_id(s.WEBSITE_ID);
         try {
           o.Body().set_device_details(await this.GetDeviceDetails());
@@ -1589,32 +1590,32 @@ var W = e(n(), 1),
           (B(`Failed to GetDeviceDetails`), B(e));
         }
         if (
-          (o.Body().set_language(l(O.LANGUAGE)),
+          (o.Body().set_language(h(T.LANGUAGE)),
           this.m_onGetMachineAuth != null)
         ) {
           let e = await this.m_onGetMachineAuth(r);
           e.eresult == 1 && o.Body().set_guard_data(e.data);
         }
         await this.m_transport.MakeReady();
-        let c = await k.BeginAuthSessionViaCredentials(this.m_transport, o);
+        let c = await O.BeginAuthSessionViaCredentials(this.m_transport, o);
         c.DEBUG_LogToConsole();
-        let u = c.GetEResult(),
-          d = c.Hdr().transport_error();
-        if (u !== 1)
-          switch (u) {
+        let l = c.GetEResult(),
+          u = c.Hdr().transport_error();
+        if (l !== 1)
+          switch (l) {
             case 5:
-              return ((this.m_eStatus = 2), u);
+              return ((this.m_eStatus = 2), l);
             case 20:
             case 3:
-              return (this.SetFailureState(H.Network, K.EResult(20)), u);
+              return (this.SetFailureState(H.Network, K.EResult(20)), l);
             case 84:
               return (
-                this.SetFailureStateWithEResult(H.RateLimitExceeded, u), u
+                this.SetFailureStateWithEResult(H.RateLimitExceeded, l), l
               );
             case 118: {
               let e = c.Body().agreement_session_url();
               if (
-                (w(!!e, `Missing agreement session URL for result`, u),
+                (w(!!e, `Missing agreement session URL for result`, l),
                 this.m_onShowAgreement)
               )
                 this.m_onShowAgreement(e);
@@ -1625,46 +1626,46 @@ var W = e(n(), 1),
               return (
                 this.m_onCompleteCallback({ bSuccess: !1 }),
                 (this.m_eStatus = 0),
-                u
+                l
               );
             }
             default:
               return (
-                B(`Failed to start auth session. Result: ${u} Transport: ${d}`),
+                B(`Failed to start auth session. Result: ${l} Transport: ${u}`),
                 this.SetFailureStateWithEResult(
                   H.Generic,
-                  u,
+                  l,
                   c.Body().extended_error_message(),
                 ),
                 this.m_onCompleteCallback({ bSuccess: !1 }),
-                u
+                l
               );
           }
         this.m_strAccountName = e;
         let {
-          client_id: f,
-          request_id: p,
-          interval: m,
-          allowed_confirmations: h = [],
-          steamid: _,
-          weak_token: v,
+          client_id: d,
+          request_id: f,
+          interval: g,
+          allowed_confirmations: _ = [],
+          steamid: v,
+          weak_token: y,
         } = c.Body().toObject();
         if (
           (w(
-            m !== void 0 && !!f && !!_,
+            g !== void 0 && !!d && !!v,
             `Missing poll interval, client ID, or steamid for result`,
-            u,
+            l,
           ),
-          (this.m_msPollInterval = m * 1e3),
-          (this.m_strClientID = f),
-          (this.m_rgRequestID = p),
-          (this.m_steamid = _),
-          (this.m_strWeakAuthToken = v ?? ``),
-          h.find(({ confirmation_type: e }) => e === 6))
+          (this.m_msPollInterval = g * 1e3),
+          (this.m_strClientID = d),
+          (this.m_rgRequestID = f),
+          (this.m_steamid = v),
+          (this.m_strWeakAuthToken = y ?? ``),
+          _.find(({ confirmation_type: e }) => e === 6))
         ) {
           let e = new FormData();
-          (e.append(`clientid`, f), e.append(`steamid`, _));
-          let t = `${O.LOGIN_BASE_URL}jwt/checkdevice/${this.m_steamid}`;
+          (e.append(`clientid`, d), e.append(`steamid`, v));
+          let t = `${T.LOGIN_BASE_URL}jwt/checkdevice/${this.m_steamid}`;
           try {
             if (
               (
@@ -1692,8 +1693,8 @@ var W = e(n(), 1),
             return (this.SetFailureState(H.Network, K.EResult(79)), 79);
           }
         }
-        let y = Nn(
-            h.map(
+        let b = Nn(
+            _.map(
               ({ confirmation_type: e }) => (
                 w(
                   e !== void 0,
@@ -1703,15 +1704,15 @@ var W = e(n(), 1),
               ),
             ),
           ),
-          x = h.find(({ confirmation_type: e }) => e === y);
+          x = _.find(({ confirmation_type: e }) => e === b);
         switch (
           (x &&
             x.associated_message &&
             (this.m_strConfirmationAssociatedMessage = x.associated_message),
-          y)
+          b)
         ) {
           case 1:
-            return ((this.m_eStatus = 13), this.StartPolling(), u);
+            return ((this.m_eStatus = 13), this.StartPolling(), l);
           case 2:
             this.m_eStatus = 3;
             break;
@@ -1724,7 +1725,7 @@ var W = e(n(), 1),
           case 4:
             ((this.m_eStatus = 6), this.StartPolling(!1));
         }
-        return u;
+        return l;
       } catch (e) {
         return (
           B(`Failed to start auth session. Exception: ${JSON.stringify(e)}`),
@@ -1776,13 +1777,13 @@ var W = e(n(), 1),
       try {
         await this.m_transport.MakeReady();
         let n = this.m_eStatus === 3 || this.m_eStatus === 10,
-          r = C.Init(de);
-        (r.SetEMsg(g),
+          r = m.Init(fe);
+        (r.SetEMsg(p),
           r.Body().set_client_id(this.m_strClientID),
           r.Body().set_steamid(this.m_steamid),
           r.Body().set_code(e),
           r.Body().set_code_type(n ? 2 : 3));
-        let i = await k.UpdateAuthSessionWithSteamGuardCode(
+        let i = await O.UpdateAuthSessionWithSteamGuardCode(
             this.m_transport,
             r,
           ),
@@ -1867,7 +1868,7 @@ var W = e(n(), 1),
     }
     async StartMoveAuthenticator() {
       this.m_weakAuthWebInterface = new _(
-        O.WEBAPI_BASE_URL,
+        T.WEBAPI_BASE_URL,
         this.m_strWeakAuthToken,
       );
       let e = await On(this.m_weakAuthWebInterface.GetServiceTransport());
@@ -1888,16 +1889,21 @@ var W = e(n(), 1),
         (this.m_eMoveResult = void 0),
         (this.m_eStatus = 8));
     }
-    async FinishMoveAuthenticator(e, t) {
+    async FinishMoveAuthenticator(e, t, n) {
       w(
         !!this.m_weakAuthWebInterface,
         `Finishing authenticator move before StartMoveAuthenticator`,
       );
-      let n = await kn(this.m_weakAuthWebInterface.GetServiceTransport(), e, t);
-      switch (((this.m_eMoveResult = n.eResult), n.eNextStep)) {
+      let r = await kn(
+        this.m_weakAuthWebInterface.GetServiceTransport(),
+        e,
+        t,
+        n,
+      );
+      switch (((this.m_eMoveResult = r.eResult), r.eNextStep)) {
         case Dn.MoveComplete:
-          ((this.m_replacementAuthenticator = n.guardData),
-            (this.m_eMoveSaveResult = n.eSaveResult),
+          ((this.m_replacementAuthenticator = r.guardData),
+            (this.m_eMoveSaveResult = r.eSaveResult),
             (this.m_bUsingCodeOverride = !1),
             (this.m_eStatus = 9));
           break;
@@ -1906,9 +1912,9 @@ var W = e(n(), 1),
           break;
         case Dn.Failed:
         default:
-          this.SetFailureStateWithEResult(H.MoveAuthenticator, n.eResult);
+          this.SetFailureStateWithEResult(H.MoveAuthenticator, r.eResult);
       }
-      return n.eResult;
+      return r.eResult;
     }
     FinishMoveRecovery() {
       this.m_eStatus = 5;
@@ -1984,22 +1990,22 @@ var W = e(n(), 1),
       this.m_onLoginComplete = e;
     }
   };
-(D([S], G.prototype, `Start`, null),
-  D([S], G.prototype, `SendSteamGuardCode`, null),
-  D([S], G.prototype, `UseCodeOverride`, null),
-  D([S], G.prototype, `CantAccessCode`, null),
-  D([S], G.prototype, `StartMoveAuthenticator`, null),
-  D([S], G.prototype, `ResendMoveCode`, null),
-  D([S], G.prototype, `FinishMoveAuthenticator`, null),
-  D([S], G.prototype, `FinishMoveRecovery`, null),
-  D([S], G.prototype, `GoBack`, null),
-  D([S], G.prototype, `SetOnLoginComplete`, null));
+(v([E], G.prototype, `Start`, null),
+  v([E], G.prototype, `SendSteamGuardCode`, null),
+  v([E], G.prototype, `UseCodeOverride`, null),
+  v([E], G.prototype, `CantAccessCode`, null),
+  v([E], G.prototype, `StartMoveAuthenticator`, null),
+  v([E], G.prototype, `ResendMoveCode`, null),
+  v([E], G.prototype, `FinishMoveAuthenticator`, null),
+  v([E], G.prototype, `FinishMoveRecovery`, null),
+  v([E], G.prototype, `GoBack`, null),
+  v([E], G.prototype, `SetOnLoginComplete`, null));
 async function jn(e, t) {
-  let n = C.Init(ie);
-  (n.Body().set_account_name(t), n.SetEMsg(g));
+  let n = m.Init(ae);
+  (n.Body().set_account_name(t), n.SetEMsg(p));
   try {
     await e.MakeReady();
-    let t = await k.GetPasswordRSAPublicKey(e, n);
+    let t = await O.GetPasswordRSAPublicKey(e, n);
     if ((t.DEBUG_LogToConsole(), t.GetEResult() !== 1))
       return (B(`Failed to get RSA key with EResult: ${t.GetEResult()}`), null);
     let {
@@ -2112,16 +2118,16 @@ var K = {
       this.m_eStatus = 1;
       try {
         await this.m_transport.MakeReady();
-        let e = C.Init(se);
-        e.SetEMsg(g);
+        let e = m.Init(ce);
+        e.SetEMsg(p);
         try {
           e.Body().set_device_details(await this.GetDeviceDetails());
         } catch (e) {
           (console.error(`Failed to GetDeviceDetails`), console.log(e));
         }
-        let t = b();
+        let t = S();
         t && e.Body().set_website_id(t.WEBSITE_ID);
-        let n = await k.BeginAuthSessionViaQR(this.m_transport, e),
+        let n = await O.BeginAuthSessionViaQR(this.m_transport, e),
           r = n.GetEResult(),
           i = n.Hdr().transport_error();
         if (r !== 1)
@@ -2283,39 +2289,39 @@ function Wn(e, t = ``) {
       return { title: ``, description: `` };
     case H.Expired:
       n = {
-        title: p.Localize(`#Login_Error_Expired_Title`),
-        description: p.Localize(`#Login_Error_Expired_Description`),
+        title: D.Localize(`#Login_Error_Expired_Title`),
+        description: D.Localize(`#Login_Error_Expired_Description`),
       };
       break;
     case H.Network:
       n = {
-        title: p.Localize(`#Login_Error_Network_Title`),
-        description: p.Localize(`#Login_Error_Network_Description`),
+        title: D.Localize(`#Login_Error_Network_Title`),
+        description: D.Localize(`#Login_Error_Network_Description`),
       };
       break;
     case H.MoveAuthenticator:
       n = {
-        title: p.Localize(`#Error_Generic`),
-        description: p.Localize(`#Login_Error_MoveAuthenticator_Description`),
+        title: D.Localize(`#Error_Generic`),
+        description: D.Localize(`#Login_Error_MoveAuthenticator_Description`),
       };
       break;
     case H.RateLimitExceeded:
       n = {
-        title: p.Localize(`#Login_Error_RateLimit_Title`),
-        description: p.Localize(`#Login_Error_RateLimit_Description`),
+        title: D.Localize(`#Login_Error_RateLimit_Title`),
+        description: D.Localize(`#Login_Error_RateLimit_Description`),
       };
       break;
     case H.AnonymousLogin:
       n = {
-        title: p.Localize(`#Login_Error_Anonymous_Title`),
-        description: p.Localize(`#Login_Error_Anonymous_Description`),
+        title: D.Localize(`#Login_Error_Anonymous_Title`),
+        description: D.Localize(`#Login_Error_Anonymous_Description`),
       };
       break;
     case H.Generic:
     default:
       n = {
-        title: p.Localize(`#Error_Generic`),
-        description: p.Localize(`#Login_Error_Default_Description`),
+        title: D.Localize(`#Error_Generic`),
+        description: D.Localize(`#Login_Error_Default_Description`),
       };
   }
   return (t && (n.description = t), n);
@@ -2405,30 +2411,30 @@ function ui(e) {
     autoFocus: o,
     disabled: s,
     loading: c,
-    backupCode: l,
-    allowCharacter: u,
+    backupCode: d,
+    allowCharacter: f,
   } = e;
   (0, W.useEffect)(() => {
-    o && h();
+    o && _();
   }, []);
-  let d = (0, W.useRef)([]),
-    f = () => r(d.current.map((e) => e.value)),
-    p = (e) => {
+  let p = (0, W.useRef)([]),
+    m = () => r(p.current.map((e) => e.value)),
+    h = (e) => {
       let t = e.target.value;
-      if (t && u && !u(t)) return;
+      if (t && f && !f(t)) return;
       let n = e.target.nextElementSibling;
-      (e.target.value && n && n.focus(), f());
-    },
-    m = (e) => {
-      d.current.findIndex((e) => !!e.value) === -1
-        ? d.current[0]?.select()
-        : e.target.select();
-    },
-    h = () => {
-      let e = d.current.find((e) => !e.value);
-      e ? e.focus() : d.current[d.current.length - 1].focus();
+      (e.target.value && n && n.focus(), m());
     },
     g = (e) => {
+      p.current.findIndex((e) => !!e.value) === -1
+        ? p.current[0]?.select()
+        : e.target.select();
+    },
+    _ = () => {
+      let e = p.current.find((e) => !e.value);
+      e ? e.focus() : p.current[p.current.length - 1].focus();
+    },
+    v = (e) => {
       let t = e.target;
       if (e.key === `Backspace` || e.key === `Delete`) {
         let n =
@@ -2437,7 +2443,7 @@ function ui(e) {
             : t.nextElementSibling;
         t.value === `` &&
           n &&
-          ((n.value = ``), n.focus(), e.preventDefault(), f());
+          ((n.value = ``), n.focus(), e.preventDefault(), m());
       } else if (
         e.key === `ArrowLeft` ||
         e.key === `ArrowRight` ||
@@ -2451,31 +2457,31 @@ function ui(e) {
         n && (n.focus(), e.preventDefault());
       }
     },
-    _ = (e) => {
+    y = (e) => {
       let t = e.clipboardData.getData(`Text`),
         n = e.target,
         r = 0;
       for (; n && r < t.length;)
         (n.focus(), (n.value = t.charAt(r)), (n = n.nextElementSibling), r++);
-      (f(), e.preventDefault(), i && i());
+      (m(), e.preventDefault(), i && i());
     },
-    y = [];
+    b = [];
   for (let e = 0; e < t; e++)
-    y.push(
+    b.push(
       (0, J.jsx)(
-        ne,
+        l,
         {
           noFocusRing: !0,
           type: `text`,
           maxLength: 1,
           ref: (t) => {
-            t && (d.current[e] = t);
+            t && (p.current[e] = t);
           },
-          onChange: p,
-          onFocus: m,
+          onChange: h,
+          onFocus: g,
           onClick: (e) => e.stopPropagation(),
-          onKeyDown: g,
-          onPaste: _,
+          onKeyDown: v,
+          onPaste: y,
           value: n[e] ? n[e][0] : ``,
           autoComplete: `none`,
           autoFocus: e === 0 && o,
@@ -2485,21 +2491,21 @@ function ui(e) {
         e,
       ),
     );
-  return (0, J.jsxs)(v, {
+  return (0, J.jsxs)(u, {
     className: (0, q.default)(
       ci,
       a === `danger` && `faQ-XEuPsJg-`,
       s && `mIAxC7mq9-I-`,
-      l && `eQsO7wBQCBc-`,
+      d && `eQsO7wBQCBc-`,
     ),
-    onClick: h,
+    onClick: _,
     children: [
       c &&
         (0, J.jsx)(`div`, {
           className: `_4vkP-m3oW-0-`,
           children: (0, J.jsx)(ba, { size: `small` }),
         }),
-      y,
+      b,
     ],
   });
 }
@@ -3514,11 +3520,11 @@ function Ii(e) {
     } = zn({
       transport: t,
       onComplete: n,
-      onDeviceDetails: O.IN_STEAMUI ? Bn : Vn,
+      onDeviceDetails: T.IN_STEAMUI ? Bn : Vn,
       preloaded: s,
     });
   (0, W.useEffect)(() => r && r(c), [r, c]);
-  let m = c === 2 && l ? l : O.STORE_BASE_URL,
+  let m = c === 2 && l ? l : T.STORE_BASE_URL,
     h = c === 0 || c === 1 || d,
     g = c === 4,
     _ = c === 3,
@@ -3533,7 +3539,7 @@ function Ii(e) {
   (0, W.useEffect)(() => {
     e.refreshInfo?.login_token_id && p(e.refreshInfo.login_token_id);
   }, [e.refreshInfo, p]);
-  let b = O.EUNIVERSE !== 1,
+  let b = T.EUNIVERSE !== 1,
     x = `rgb(${o}, ${o}, ${o})`;
   return (0, J.jsx)(`div`, {
     className: Pi,
@@ -3582,7 +3588,7 @@ function Ri(e) {
   });
 }
 function zi(e) {
-  return (0, J.jsx)(x, {
+  return (0, J.jsx)(ne, {
     color: `dull`,
     variant: `ghost`,
     onClick: e.reset,
@@ -3667,7 +3673,7 @@ function Wi(e) {
 }
 function Gi(e) {
   let { embedded: t, children: n, ...r } = e;
-  return (0, J.jsx)(E, {
+  return (0, J.jsx)(te, {
     children: (0, J.jsx)(Hi.Provider, {
       value: t ?? !1,
       children: (0, J.jsxs)(`div`, {
@@ -3681,10 +3687,10 @@ function Ki(e) {
   if (s()) return null;
   let { variant: t } = e;
   return typeof t == `function`
-    ? (0, J.jsx)(Z, { onClick: t, children: p.Localize(`#Login_Help_SignIn`) })
+    ? (0, J.jsx)(Z, { onClick: t, children: D.Localize(`#Login_Help_SignIn`) })
     : (0, J.jsx)(Z, {
-        href: `${O.HELP_BASE_URL}wizard/HelpWithLogin?redir=${encodeURIComponent(location.href)}`,
-        children: p.Localize(`#Login_Help_SignIn`),
+        href: `${T.HELP_BASE_URL}wizard/HelpWithLogin?redir=${encodeURIComponent(location.href)}`,
+        children: D.Localize(`#Login_Help_SignIn`),
       });
 }
 function qi(e) {
@@ -3693,7 +3699,7 @@ function qi(e) {
     return (0, J.jsx)(Z, {
       inline: !0,
       onClick: t,
-      children: p.Localize(`#Login_CreateAccount`),
+      children: D.Localize(`#Login_CreateAccount`),
     });
   {
     let e = n ? `?redir=${encodeURIComponent(n)}` : ``;
@@ -3702,14 +3708,14 @@ function qi(e) {
       case `normal`:
         return (0, J.jsx)(Z, {
           inline: !0,
-          href: `${O.STORE_BASE_URL}join/${e}`,
-          children: p.Localize(`#Login_CreateAccount`),
+          href: `${T.STORE_BASE_URL}join/${e}`,
+          children: D.Localize(`#Login_CreateAccount`),
         });
       case `partner`:
         return (0, J.jsx)(Z, {
           inline: !0,
-          href: `${O.PARTNER_BASE_URL}${e}`,
-          children: p.Localize(`#Login_CreateSteamworksAccount`),
+          href: `${T.PARTNER_BASE_URL}${e}`,
+          children: D.Localize(`#Login_CreateSteamworksAccount`),
         });
       case `none`:
         return null;
@@ -3732,7 +3738,7 @@ function Ji(e) {
   return (0, J.jsxs)(`div`, {
     className: (0, q.default)(ei, i && `Kv7QdVcb2UI-`),
     children: [
-      (0, J.jsx)(`span`, { className: ti, children: p.Localize(a) }),
+      (0, J.jsx)(`span`, { className: ti, children: D.Localize(a) }),
       (0, J.jsx)(qi, { variant: n, redirectUrl: r }),
     ],
   });
@@ -3756,27 +3762,27 @@ function Xi(e) {
       defaultAccountName: l,
       secureComputer: u = !0,
       isProbablySharedPC: d = !1,
-      onShowAgreement: m,
-      creationRedirectUrl: h,
-      preloadedQRSession: g,
+      onShowAgreement: f,
+      creationRedirectUrl: p,
+      preloadedQRSession: m,
     } = e,
-    _ = O.IN_STEAMUI ? Bn : Vn,
-    v = O.IN_STEAMUI ? (e) => SteamClient.Auth.GetSteamGuardData(e) : null,
-    y = Yi(),
-    b = Un({
+    h = T.IN_STEAMUI ? Bn : Vn,
+    g = T.IN_STEAMUI ? (e) => SteamClient.Auth.GetSteamGuardData(e) : null,
+    _ = Yi(),
+    v = Un({
       transport: t,
       platform: r,
       onSuccess: n,
       refreshInfo: a,
-      onDeviceDetails: _,
-      onGetMachineAuth: v,
+      onDeviceDetails: h,
+      onGetMachineAuth: g,
       defaultAccountName: l,
       secureComputer: u,
       isProbablySharedPC: d,
-      onShowAgreement: m,
+      onShowAgreement: f,
     }),
-    x = Y(),
-    S = (0, W.useId)();
+    y = Y(),
+    b = (0, W.useId)();
   if (s != null && s != 1)
     return (0, J.jsx)(`div`, {
       className: Gn,
@@ -3784,40 +3790,40 @@ function Xi(e) {
         reset: () => window.location.reload(),
         failure: H.Generic,
         errorReference: s.toString(),
-        extendedErrorMessage: b.password.strExtendedErrorMessage,
+        extendedErrorMessage: v.password.strExtendedErrorMessage,
       }),
     });
-  let C = O.EREALM !== f.k_ESteamRealmChina;
-  if (!b.bInPasswordFlow) {
+  let x = T.EREALM !== re.k_ESteamRealmChina;
+  if (!v.bInPasswordFlow) {
     let n = (0, J.jsxs)(`div`, {
-      className: (0, q.default)(Kn, x && `rvRWTXNBcK4-`),
+      className: (0, q.default)(Kn, y && `rvRWTXNBcK4-`),
       children: [
         (0, J.jsx)($i, {
-          strAccountName: b.strAccountName,
-          onAccountNameChange: b.onAccountNameChange,
-          strPassword: b.strPassword,
-          onPasswordChange: b.onPasswordChange,
-          bRememberMe: b.bRememberMe,
-          onRememberMeChange: b.onRememberMeChange,
-          onSubmit: b.onPasswordSubmit,
-          status: b.password.eStatus,
+          strAccountName: v.strAccountName,
+          onAccountNameChange: v.onAccountNameChange,
+          strPassword: v.strPassword,
+          onPasswordChange: v.onPasswordChange,
+          bRememberMe: v.bRememberMe,
+          onRememberMeChange: v.onRememberMeChange,
+          onSubmit: v.onPasswordSubmit,
+          status: v.password.eStatus,
           autoFocus: i,
           secureComputer: u,
           refreshInfo: e.refreshInfo,
         }),
-        C &&
+        x &&
           (0, J.jsx)(ta, {
             transport: t,
-            onQRStatusChange: b.onQRStatusChange,
-            onComplete: b.onComplete,
+            onQRStatusChange: v.onQRStatusChange,
+            onComplete: v.onComplete,
             platform: r,
             refreshInfo: a,
-            preloadedQRSession: g,
+            preloadedQRSession: m,
           }),
       ],
     });
-    if (x) {
-      let t = O.IN_STEAMUI,
+    if (y) {
+      let t = T.IN_STEAMUI,
         r = ee()?.LAUNCHER_TYPE;
       return (0, J.jsxs)(Q, {
         className: (0, q.default)(Zr, t && `Kv7QdVcb2UI-`),
@@ -3825,7 +3831,7 @@ function Xi(e) {
           !t && !1,
           !e.refreshInfo &&
             (0, J.jsx)(La, {
-              realm: O.EREALM,
+              realm: T.EREALM,
               launcherType: r,
               className: `_19NDBszdpt8-`,
               onBack: e.onBack,
@@ -3836,7 +3842,7 @@ function Xi(e) {
             className: (0, q.default)($r, t && `Kv7QdVcb2UI-`),
             children: [
               (0, J.jsx)(Ki, { variant: e.helpLinkVariant }),
-              (0, J.jsx)(Ji, { launcherType: r, variant: c, redirectUrl: h }),
+              (0, J.jsx)(Ji, { launcherType: r, variant: c, redirectUrl: p }),
             ],
           }),
         ],
@@ -3853,22 +3859,22 @@ function Xi(e) {
         !1,
         (0, J.jsx)(`h2`, {
           className: Gr,
-          id: S,
+          id: b,
           children: e.refreshInfo
-            ? p.Localize(`#Login_RefreshSignIn`)
-            : p.Localize(`#Login_SignInTitle`),
+            ? D.Localize(`#Login_RefreshSignIn`)
+            : D.Localize(`#Login_SignInTitle`),
         }),
         (0, J.jsx)(Zi, { refreshInfo: e.refreshInfo }),
       ],
     });
     return (0, J.jsxs)($, {
       title: o,
-      titleId: S,
-      children: [y && (0, J.jsx)(Qi, {}), n],
+      titleId: b,
+      children: [_ && (0, J.jsx)(Qi, {}), n],
     });
   }
-  let T = b.password.eStatus;
-  switch (T) {
+  let S = v.password.eStatus;
+  switch (S) {
     case 13:
       return e.renderLoading
         ? (0, J.jsx)(J.Fragment, { children: e.renderLoading() })
@@ -3879,17 +3885,17 @@ function Xi(e) {
     case 10:
       return (
         w(
-          !!b.password.strAccountName,
+          !!v.password.strAccountName,
           `Missing account name in login session for status`,
-          T,
+          S,
         ),
         (0, J.jsx)(Ca, {
-          type: T === 5 || T === 11 ? `mobile` : `email`,
-          onSubmitCode: b.password.addCode,
-          status: T,
-          associatedLabel: b.password.strConfirmationAssociatedMessage,
-          accountName: b.password.strAccountName,
-          onBack: b.password.goBack,
+          type: S === 5 || S === 11 ? `mobile` : `email`,
+          onSubmitCode: v.password.addCode,
+          status: S,
+          associatedLabel: v.password.strConfirmationAssociatedMessage,
+          accountName: v.password.strAccountName,
+          onBack: v.password.goBack,
           onCodeHelp: e.onCodeHelp,
         })
       );
@@ -3897,38 +3903,38 @@ function Xi(e) {
     case 4:
       return (
         w(
-          !!b.password.strAccountName,
+          !!v.password.strAccountName,
           `Missing account name in login session for status`,
-          T,
+          S,
         ),
         (0, J.jsx)(Ma, {
-          type: T === 6 ? `mobile` : `email`,
-          accountName: b.password.strAccountName,
-          onUseCodeOverride: b.password.useCodeOverride,
+          type: S === 6 ? `mobile` : `email`,
+          accountName: v.password.strAccountName,
+          onUseCodeOverride: v.password.useCodeOverride,
           onCodeHelp: e.onCodeHelp,
         })
       );
     case 16:
-      return (0, J.jsx)(Sa, { reset: b.password.reset });
+      return (0, J.jsx)(Sa, { reset: v.password.reset });
     case 15:
       return (0, J.jsx)(X, {
-        reset: b.password.reset,
-        failure: b.password.eFailureState,
-        onRequestOffline: b.onTryOffline,
-        errorReference: b.password.strErrorReference,
-        extendedErrorMessage: b.password.strExtendedErrorMessage,
+        reset: v.password.reset,
+        failure: v.password.eFailureState,
+        onRequestOffline: v.onTryOffline,
+        errorReference: v.password.strErrorReference,
+        extendedErrorMessage: v.password.strExtendedErrorMessage,
       });
     case 14:
       return (0, J.jsx)($, { compact: !0, children: o() });
     default:
       return (
-        B(`Unknown Phase: ${T}`),
+        B(`Unknown Phase: ${S}`),
         (0, J.jsx)(X, {
-          reset: b.password.reset,
+          reset: v.password.reset,
           failure: H.Generic,
-          onRequestOffline: b.onTryOffline,
-          errorReference: b.password.strErrorReference,
-          extendedErrorMessage: b.password.strExtendedErrorMessage,
+          onRequestOffline: v.onTryOffline,
+          errorReference: v.password.strErrorReference,
+          extendedErrorMessage: v.password.strExtendedErrorMessage,
         })
       );
   }
@@ -3974,16 +3980,16 @@ function Zi(e) {
     children: [
       (0, J.jsx)(`div`, {
         className: Hr,
-        children: p.Localize(`#Login_RefreshSignIn`),
+        children: D.Localize(`#Login_RefreshSignIn`),
       }),
-      (0, J.jsx)(`div`, { className: Ur, children: p.Localize(t) }),
+      (0, J.jsx)(`div`, { className: Ur, children: D.Localize(t) }),
     ],
   });
 }
 function Qi() {
   return (0, J.jsx)(`div`, {
     className: Qn,
-    children: p.Localize(`#Login_ConfirmCredentials`),
+    children: D.Localize(`#Login_ConfirmCredentials`),
   });
 }
 function $i(e) {
@@ -4000,88 +4006,88 @@ function $i(e) {
       onRememberMeChange: u,
       secureComputer: d = !0,
     } = e,
-    [f, m] = (0, W.useState)(!1),
-    h = Y(),
-    g = Wa(),
-    _ = () => {
+    [f, p] = (0, W.useState)(!1),
+    m = Y(),
+    h = Wa(),
+    g = () => {
       t().then(() => {
-        g() && m(!1);
+        h() && p(!1);
       });
     },
-    v = n === 1 || n === 13,
-    y = n === 2 && !f,
-    b = y
-      ? (0, J.jsx)(va, { children: p.Localize(`#Login_CheckCredentials`) })
+    _ = n === 1 || n === 13,
+    v = n === 2 && !f,
+    y = v
+      ? (0, J.jsx)(va, { children: D.Localize(`#Login_CheckCredentials`) })
       : (0, J.jsx)(va, { children: `\xA0` }),
-    x = r && !a,
-    S = r && !!a,
-    ee = !!e.refreshInfo,
+    b = r && !a,
+    x = r && !!a,
+    S = !!e.refreshInfo,
     C = (0, W.useId)(),
     w = (0, W.useId)();
   return (0, J.jsxs)(Na, {
-    onSubmit: _,
+    onSubmit: g,
     className: ur,
     children: [
       (0, J.jsx)(sa, {
-        tone: y ? `danger` : void 0,
+        tone: v ? `danger` : void 0,
         label: (0, J.jsx)(ca, {
           highlight: !0,
           inputId: C,
-          children: p.Localize(`#Login_SignIn_WithAccountName`),
+          children: D.Localize(`#Login_SignIn_WithAccountName`),
         }),
         value: a,
         onChange: (e) => {
-          (m(!0), o(e));
+          (p(!0), o(e));
         },
-        autoFocus: x,
-        disabled: ee,
+        autoFocus: b,
+        disabled: S,
         id: C,
       }),
       (0, J.jsx)(sa, {
-        tone: y ? `danger` : void 0,
+        tone: v ? `danger` : void 0,
         label: (0, J.jsx)(ca, {
           inputId: w,
-          children: p.Localize(`#Login_Password`),
+          children: D.Localize(`#Login_Password`),
         }),
         value: s,
         onChange: (e) => {
-          (m(!0), c(e));
+          (p(!0), c(e));
         },
         type: `password`,
-        autoFocus: S,
+        autoFocus: x,
         id: w,
       }),
       d
         ? (0, J.jsx)(da, {
-            label: p.Localize(`#Login_RememberMe_Short`),
-            title: p.Localize(`#Login_RememberMe_Tooltip`),
+            label: D.Localize(`#Login_RememberMe_Short`),
+            title: D.Localize(`#Login_RememberMe_Tooltip`),
             value: l,
             onChange: u,
           })
         : (0, J.jsx)(`div`, {
             className: Wr,
-            children: p.Localize(`#Login_InsecureComputer`),
+            children: D.Localize(`#Login_InsecureComputer`),
           }),
-      (0, J.jsx)(pa, { loading: v, refreshLogin: ee }),
-      b,
-      !h &&
+      (0, J.jsx)(pa, { loading: _, refreshLogin: S }),
+      y,
+      !m &&
         (0, J.jsx)(Z, {
-          href: `${O.HELP_BASE_URL}wizard/HelpWithLogin?redir=${encodeURIComponent(location.href)}`,
+          href: `${T.HELP_BASE_URL}wizard/HelpWithLogin?redir=${encodeURIComponent(location.href)}`,
           align: `center`,
-          children: p.Localize(`#Login_Help_SignIn`),
+          children: D.Localize(`#Login_Help_SignIn`),
         }),
     ],
   });
 }
 var ea = 700;
 function ta(e) {
-  let t = u(),
+  let t = g(),
     [n, r] = (0, W.useState)(!1);
   return (
     (0, W.useLayoutEffect)(() => {
       r(t.ownerWindow.screen.width < ea);
     }, [t.ownerWindow]),
-    m(t.ownerWindow, `resize`, () => {
+    y(t.ownerWindow, `resize`, () => {
       r(t.ownerWindow.screen.width < ea);
     }),
     (0, J.jsx)(`div`, {
@@ -4092,7 +4098,7 @@ function ta(e) {
 }
 function na(e) {
   let t =
-    O.STORE_BASE_URL +
+    T.STORE_BASE_URL +
     `join/?guest=1&purchaseType=gift&checkout=1&redir=` +
     encodeURIComponent(e.redirectURL);
   return (0, J.jsx)(`div`, {
@@ -4104,8 +4110,8 @@ function na(e) {
         children: [
           (0, J.jsx)(`div`, {
             className: Xn,
-            children: te(
-              p.Localize(`#Login_Guest`),
+            children: C(
+              D.Localize(`#Login_Guest`),
               (0, J.jsx)(`a`, {
                 href: `${t}`,
                 style: { textDecoration: `underline` },
@@ -4117,7 +4123,7 @@ function na(e) {
             href: `${t}`,
             children: (0, J.jsx)(`button`, {
               className: br,
-              children: p.Localize(`#Login_GuestContinue`),
+              children: D.Localize(`#Login_GuestContinue`),
             }),
           }),
         ],
@@ -4140,25 +4146,25 @@ function aa(e) {
     children: [
       (0, J.jsx)(`div`, {
         className: tr,
-        children: p.Localize(`#Login_MobileFlow_New`),
+        children: D.Localize(`#Login_MobileFlow_New`),
       }),
       (0, J.jsx)(`div`, {
         className: nr,
         children: (0, J.jsx)(`div`, {
           className: nr,
-          children: p.Localize(`#Login_MobileFlow_SignIn_ScanQR`),
+          children: D.Localize(`#Login_MobileFlow_SignIn_ScanQR`),
         }),
       }),
       (0, J.jsx)(`button`, {
         type: `button`,
         className: rr,
         onClick: () => e.setShowQR(!0),
-        children: p.Localize(`#Login_MobileFlow_ShowMeQR_Button`),
+        children: D.Localize(`#Login_MobileFlow_ShowMeQR_Button`),
       }),
       (0, J.jsx)(`a`, {
-        href: `${O.STORE_BASE_URL}mobile`,
+        href: `${T.STORE_BASE_URL}mobile`,
         className: ir,
-        children: p.Localize(`#Login_JoinBeta_Button`),
+        children: D.Localize(`#Login_JoinBeta_Button`),
       }),
     ],
   });
@@ -4179,7 +4185,7 @@ function oa(e) {
     children: [
       (0, J.jsx)(ca, {
         highlight: !0,
-        children: p.Localize(`#Login_SignIn_OrWithQRCode`),
+        children: D.Localize(`#Login_SignIn_OrWithQRCode`),
       }),
       (0, J.jsx)(`div`, {
         className: or,
@@ -4198,13 +4204,13 @@ function oa(e) {
           type: `button`,
           className: `X1WW6U5nVKQ-`,
           onClick: () => c(!1),
-          children: p.Localize(`#Button_Hide`),
+          children: D.Localize(`#Button_Hide`),
         }),
       (0, J.jsx)(`div`, {
         className: sr,
-        children: te(
-          p.Localize(`#Login_UseMobileAppForQR_Inline`),
-          (0, J.jsx)(Z, { href: `${O.STORE_BASE_URL}mobile`, align: `center` }),
+        children: C(
+          D.Localize(`#Login_UseMobileAppForQR_Inline`),
+          (0, J.jsx)(Z, { href: `${T.STORE_BASE_URL}mobile`, align: `center` }),
         ),
       }),
     ],
@@ -4306,7 +4312,7 @@ function pa(e) {
 function ma(e) {
   return (0, J.jsx)(`div`, {
     className: gr,
-    children: (0, J.jsx)(ga, { ...e, children: p.Localize(`#Login_SignIn`) }),
+    children: (0, J.jsx)(ga, { ...e, children: D.Localize(`#Login_SignIn`) }),
   });
 }
 function ha() {
@@ -4316,12 +4322,12 @@ function ha() {
       (0, J.jsx)(`button`, {
         className: xr,
         type: `submit`,
-        children: p.Localize(`#Login_SignIn`),
+        children: D.Localize(`#Login_SignIn`),
       }),
       (0, J.jsx)(`button`, {
         className: _r,
         onClick: () => SteamClient.User.StartShutdown(!0),
-        children: p.Localize(`#Login_ExitSteam`),
+        children: D.Localize(`#Login_ExitSteam`),
       }),
     ],
   });
@@ -4355,13 +4361,13 @@ function ya() {
     compact: !0,
     children: (0, J.jsxs)(Q, {
       alignItems: `center`,
-      className: (0, q.default)(si, O.IN_STEAMUI && `ZV64fnc7PdA-`),
+      className: (0, q.default)(si, T.IN_STEAMUI && `ZV64fnc7PdA-`),
       children: [
         (0, J.jsx)(c, { size: `xlarge` }),
         (0, J.jsx)(`div`, {
           className: (0, q.default)(Or),
-          children: p.Localize(
-            O.IN_STEAMUI
+          children: D.Localize(
+            T.IN_STEAMUI
               ? `#Login_ConnectingToSteam`
               : `#Login_LoadingAccountInfo`,
           ),
@@ -4387,7 +4393,7 @@ function xa(e) {
     children: (0, J.jsx)(`button`, {
       className: vr,
       onClick: e.onRequestOffline,
-      children: p.Localize(`#Login_GoOffline_Button`),
+      children: D.Localize(`#Login_GoOffline_Button`),
     }),
   });
 }
@@ -4400,7 +4406,7 @@ function X(e) {
       extendedErrorMessage: a,
     } = e,
     { title: o, description: s } = Wn(n, a),
-    c = O.IN_STEAMUI && n == H.Network;
+    c = T.IN_STEAMUI && n == H.Network;
   return (0, J.jsxs)($, {
     compact: !0,
     children: [
@@ -4413,7 +4419,7 @@ function X(e) {
           c &&
             (0, J.jsx)(`div`, {
               className: `sH-b0kW7QCY-`,
-              children: p.Localize(`#Login_GoOffline_Description`),
+              children: D.Localize(`#Login_GoOffline_Description`),
             }),
           (0, J.jsxs)(Pa, {
             className: ii,
@@ -4421,7 +4427,7 @@ function X(e) {
               (0, J.jsx)(_a, {
                 className: yr,
                 onClick: t,
-                children: p.Localize(`#Button_Retry`),
+                children: D.Localize(`#Button_Retry`),
               }),
               c && r && (0, J.jsx)(xa, { onRequestOffline: r }),
             ],
@@ -4431,7 +4437,7 @@ function X(e) {
       i &&
         (0, J.jsx)(`div`, {
           className: `La0SBF0lXr0-`,
-          children: p.Localize(`#Login_Error_Reference`, i),
+          children: D.Localize(`#Login_Error_Reference`, i),
         }),
     ],
   });
@@ -4452,33 +4458,33 @@ function Ca(e) {
     [s, c] = (0, W.useState)([]),
     [l, u] = (0, W.useState)(!1),
     [d, f] = (0, W.useState)(!1),
-    [m, h] = (0, W.useState)(!1),
-    [g, _] = (0, W.useState)(0),
-    v = t === `mobile`,
-    y = s.join(``),
-    b = Ln(y, m),
-    x = (e) => {
+    [p, m] = (0, W.useState)(!1),
+    [h, g] = (0, W.useState)(0),
+    _ = t === `mobile`,
+    v = s.join(``),
+    y = Ln(v, p),
+    b = (e) => {
       (f(!0),
         n(e).then(() => {
           (u(!1), f(!1));
         }));
     },
-    S = (e) => {
+    x = (e) => {
       (l || u(!0), c(e));
       let t = e.join(``);
-      Ln(t, m) && x(t);
+      Ln(t, p) && b(t);
     },
-    ee = () => {
-      b && x(y);
+    S = () => {
+      y && b(v);
     },
     C = () => {
-      (h(!m), c([]), n(``), _(g + 1));
+      (m(!p), c([]), n(``), g(h + 1));
     },
     w = !l && (r === 11 || r === 10),
     T,
     E;
   return (
-    m
+    p
       ? t === `mobile`
         ? ((E = (0, J.jsx)(Ta, {})), (T = `#Login_UseMobileCode`))
         : ((E = (0, J.jsx)(Ta, {})), (T = `#Login_UseEmailCode`))
@@ -4491,7 +4497,7 @@ function Ca(e) {
       title: (0, J.jsx)(La, {}),
       compact: !0,
       children: (0, J.jsx)(Na, {
-        onSubmit: ee,
+        onSubmit: S,
         children: (0, J.jsxs)(Q, {
           alignItems: `center`,
           gap: 14,
@@ -4506,29 +4512,29 @@ function Ca(e) {
                   children: [
                     w &&
                       (0, J.jsx)(va, {
-                        children: p.Localize(`#Login_IncorrectSteamGuard`),
+                        children: D.Localize(`#Login_IncorrectSteamGuard`),
                       }),
                     (0, J.jsx)(
                       Fa,
                       {
                         value: s,
-                        onChange: S,
+                        onChange: x,
                         tone: w ? `danger` : void 0,
                         loading: d,
-                        backupCode: m,
+                        backupCode: p,
                       },
-                      g,
+                      h,
                     ),
                   ],
                 }),
                 E,
               ],
             }),
-            v &&
+            _ &&
               (0, J.jsx)(Z, {
                 onClick: C,
                 align: `center`,
-                children: p.Localize(T),
+                children: D.Localize(T),
               }),
             (0, J.jsx)(wa, { type: t, onCodeHelp: e.onCodeHelp }),
           ],
@@ -4542,10 +4548,10 @@ function wa(e) {
   let t, n;
   return (
     e.type === `mobile`
-      ? ((t = `${O.HELP_BASE_URL}wizard/HelpWithLoginInfo?lost=8&issueid=402`),
-        (n = p.Localize(`#Login_Help_AccessMobileApp`)))
-      : ((t = `${O.HELP_BASE_URL}wizard/HelpWithSteamGuardCode`),
-        (n = p.Localize(`#Login_Help_AccessEmail`))),
+      ? ((t = `${T.HELP_BASE_URL}wizard/HelpWithLoginInfo?lost=8&issueid=402`),
+        (n = D.Localize(`#Login_Help_AccessMobileApp`)))
+      : ((t = `${T.HELP_BASE_URL}wizard/HelpWithSteamGuardCode`),
+        (n = D.Localize(`#Login_Help_AccessEmail`))),
     e.onCodeHelp
       ? (0, J.jsx)(Z, {
           onClick: () => e.onCodeHelp(t),
@@ -4564,11 +4570,11 @@ function Ta() {
       children: [
         (0, J.jsx)(`div`, {
           className: zr,
-          children: p.Localize(`#Login_EnterBackupCode`),
+          children: D.Localize(`#Login_EnterBackupCode`),
         }),
         (0, J.jsx)(`div`, {
           className: Er,
-          children: p.Localize(`#Login_EnterBackupCodeDescription`),
+          children: D.Localize(`#Login_EnterBackupCodeDescription`),
         }),
       ],
     }),
@@ -4582,7 +4588,7 @@ function Ea() {
     children: [
       (0, J.jsx)(`div`, {
         className: zr,
-        children: p.Localize(`#Login_EnterMobileCode`),
+        children: D.Localize(`#Login_EnterMobileCode`),
       }),
       (0, J.jsx)(Aa, { className: Mr }),
     ],
@@ -4599,7 +4605,7 @@ function Da(e) {
         spacing: 6,
         children: (0, J.jsx)(`div`, {
           className: Br,
-          children: p.LocalizeReact(
+          children: D.LocalizeReact(
             `#Login_EnterEmailCode`,
             (0, J.jsx)(`span`, { className: Vr, children: e.emailAddress }),
           ),
@@ -4613,15 +4619,15 @@ function Oa(e) {
   let { accountName: t, type: n } = e,
     r =
       n === `mobile`
-        ? p.Localize(`#Login_MobileProtectingAccount`)
-        : p.Localize(`#Login_EmailProtectingAccount`),
+        ? D.Localize(`#Login_MobileProtectingAccount`)
+        : D.Localize(`#Login_EmailProtectingAccount`),
     i = Y();
   return (0, J.jsxs)(`div`, {
     className: Tr,
     children: [
       (0, J.jsx)(`div`, {
         className: Er,
-        children: p.LocalizeReact(
+        children: D.LocalizeReact(
           `#Login_ActiveAccountName`,
           (0, J.jsx)(`span`, { className: Dr, children: t }),
         ),
@@ -4636,10 +4642,10 @@ function ka() {
     children: (0, J.jsxs)(`div`, {
       className: kr,
       children: [
-        (0, J.jsx)(`img`, { src: T(mi), alt: `` }),
+        (0, J.jsx)(`img`, { src: x(mi), alt: `` }),
         (0, J.jsx)(`div`, {
           className: Ar,
-          children: te(p.Localize(`#Login_AwaitingMobileConfirmation`)),
+          children: C(D.Localize(`#Login_AwaitingMobileConfirmation`)),
         }),
       ],
     }),
@@ -4701,7 +4707,7 @@ function Ma(e) {
           children: (0, J.jsx)(Z, {
             align: `center`,
             onClick: r,
-            children: p.Localize(`#Login_EnterCodeInstead`),
+            children: D.Localize(`#Login_EnterCodeInstead`),
           }),
         })
       : (0, J.jsx)(`div`, {
@@ -4709,14 +4715,14 @@ function Ma(e) {
           children: (0, J.jsx)(Z, {
             align: `center`,
             onClick: r,
-            children: p.Localize(`#Login_EnterCodeInstead`),
+            children: D.Localize(`#Login_EnterCodeInstead`),
           }),
         });
   return (0, J.jsx)($, {
     title: (0, J.jsx)(La, {}),
     compact: !0,
     children: (0, J.jsxs)(Q, {
-      gap: O.IN_STEAMUI ? 24 : 40,
+      gap: T.IN_STEAMUI ? 24 : 40,
       children: [
         (0, J.jsx)(Oa, { type: t, accountName: n }),
         (0, J.jsx)(ka, {}),
@@ -4729,7 +4735,7 @@ function Z(e) {
   let { children: t, align: n, inline: r } = e,
     i = (0, q.default)(Sr, n === `center` && `p1pxbjr1kTM-`);
   if (`href` in e) {
-    let n = O.IN_STEAMUI ? `steam://openurl_external/${e.href}` : e.href;
+    let n = T.IN_STEAMUI ? `steam://openurl_external/${e.href}` : e.href;
     return (0, J.jsx)(`a`, { className: i, href: n, children: t });
   }
   return (0, J.jsx)(r ? `span` : `div`, {
@@ -4814,12 +4820,12 @@ function $(e) {
     a = Y(),
     o = (0, W.useId)();
   return (0, J.jsxs)(Q, {
-    gap: O.IN_STEAMUI ? 0 : 32,
+    gap: T.IN_STEAMUI ? 0 : 32,
     className: (0, q.default)(
       Yn,
       a && `rvRWTXNBcK4-`,
       i && `L35Fcv9fbYo-`,
-      O.IN_STEAMUI && `IN_CLIENT`,
+      T.IN_STEAMUI && `IN_CLIENT`,
     ),
     ariaLabelledBy: n ?? o,
     children: [
@@ -4832,7 +4838,7 @@ function $(e) {
 }
 function La(e) {
   let {
-    realm: t = O.EREALM,
+    realm: t = T.EREALM,
     launcherType: n = ee()?.LAUNCHER_TYPE,
     className: r = qr,
   } = e;
@@ -4842,7 +4848,7 @@ function La(e) {
         className: Jr,
         children: [
           (0, J.jsx)(Ra, { onBack: e.onBack }),
-          t === f.k_ESteamRealmChina
+          t === re.k_ESteamRealmChina
             ? (0, J.jsx)(Ba, { className: r })
             : (0, J.jsx)(za, { className: r }),
           ` `,
@@ -4855,7 +4861,7 @@ function Ra(e) {
         type: `button`,
         className: Yr,
         onClick: e.onBack,
-        "aria-label": p.Localize(`#Button_Back`),
+        "aria-label": D.Localize(`#Button_Back`),
         children: (0, J.jsx)(fi, { className: Xr }),
       })
     : null;
@@ -4997,7 +5003,7 @@ function Ha(e) {
 async function Ua(e) {
   let t = new FormData();
   t.append(`redir`, e);
-  let n = `${O.LOGIN_BASE_URL}jwt/ajaxrefresh`,
+  let n = `${T.LOGIN_BASE_URL}jwt/ajaxrefresh`,
     r = await V.default.post(n, t, { timeout: 1e4, withCredentials: !0 });
   if (r.status !== 200 || !r?.data?.success) return !1;
   let { success: i, login_url: a, error: o, ...s } = r.data,

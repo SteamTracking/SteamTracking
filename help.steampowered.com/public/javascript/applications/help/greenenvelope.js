@@ -3204,6 +3204,7 @@ function qn() {
           (await Rn.ValidateToken(e, t)).GetEResult()
         );
       },
+      enabled: !!t,
     });
   return !s.isSuccess || s.data !== 1;
 }
@@ -18188,7 +18189,13 @@ var tl = `wtEvuR05t3A-`,
       ml,
       {
         ePrivilege: 1,
-        rgBrowserAPISites: [`partner`, `community`, `store`, `help`],
+        rgBrowserAPISites: [
+          `partner`,
+          `community`,
+          `store`,
+          `help`,
+          `checkout`,
+        ],
       },
     );
   }
@@ -19511,9 +19518,8 @@ var Vl = class e {
   }
   GetServiceTransport() {
     if (!this.m_serviceTransport) {
-      let e = f(`loyalty_webapi_token`, `application_config`),
-        t = ye(new Ee(b.WEBAPI_BASE_URL, e || void 0));
-      this.m_serviceTransport = t.GetServiceTransport();
+      let e = ye(new Ee(b.WEBAPI_BASE_URL));
+      this.m_serviceTransport = e.GetServiceTransport();
     }
     return this.m_serviceTransport;
   }

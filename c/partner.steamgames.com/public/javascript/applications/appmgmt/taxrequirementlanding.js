@@ -1,5 +1,5 @@
 import { _, _, _, _, _, _, _ } from "./chunk~de7f2df91c.js";
-import { _ } from "./chunk~bd90a5fce7.js";
+import { _ } from "./chunk~25a6634263.js";
 import { _, _, _, _, _ } from "./chunk~1fa4b8f2ff.js";
 import { _ } from "./chunk~f4e4ed5c17.js";
 import { _ } from "./chunk~c55709d290.js";
@@ -147,7 +147,7 @@ function _(_) {
             children: `Required Documents`,
           }),
           (0, _.jsx)(`p`, {
-            children: `We need the following documents as described below, as well as a selfie of you holding the official document`,
+            children: `We need the following identification documents, as well as a selfie of you holding the official document, and proof of address document as described below.`,
           }),
           (0, _.jsxs)(`ol`, {
             children: [
@@ -236,15 +236,10 @@ function _(_) {
                           (0, _.jsx)(`b`, {
                             children: `Accepted file types`,
                           }),
-                          (0, _.jsxs)(`ul`, {
-                            children: [
-                              (0, _.jsx)(`li`, {
-                                children: `PDF`,
-                              }),
-                              (0, _.jsx)(`li`, {
-                                children: `JPEG / Image files`,
-                              }),
-                            ],
+                          (0, _.jsx)(`ul`, {
+                            children: (0, _.jsx)(`li`, {
+                              children: `JPEG only`,
+                            }),
                           }),
                         ],
                       }),
@@ -296,6 +291,18 @@ function _(_) {
                         ],
                       }),
                     ],
+                  }),
+                ],
+              }),
+              (0, _.jsxs)(`li`, {
+                children: [
+                  (0, _.jsx)(`div`, {
+                    className: _,
+                    children: `Proof of Address`,
+                  }),
+                  (0, _.jsx)(`div`, {
+                    className: _,
+                    children: `Please provide a document that shows both your name and the address you provided in the tax interview. Note the address must be an exact match. Example documents could be a bank statement, a utility bill, a cell phone bill, etc.`,
                   }),
                 ],
               }),

@@ -4,72 +4,72 @@
 import { o as e } from "./chunk~f025431ab0.js";
 import {
   C as t,
-  I as n,
-  L as r,
-  Pt as i,
+  Ct as n,
+  It as r,
+  R as i,
   S as a,
-  at as o,
-  bt as s,
-  k as c,
-  xt as l,
+  V as o,
+  k as s,
+  st as c,
+  wt as l,
   z as u,
 } from "./chunk~01cfc309bf.js";
 import { l as d, t as f } from "./chunk~35b0bf48ef.js";
-import { Gi as p } from "./chunk~3f4314f3b4.js";
+import { qi as p } from "./chunk~3f4314f3b4.js";
 import { i as ee } from "./chunk~437071091c.js";
 import { t as m } from "./chunk~10c934b72c.js";
-import { t as te } from "./chunk~eee3bbd4cd.js";
-import { t as h } from "./chunk~eefd71512b.js";
-import { o as g } from "./chunk~af36c62e9f.js";
-import { i as _ } from "./chunk~ec644f97c6.js";
-import { n as v } from "./chunk~9d71b14b50.js";
-import { n as ne } from "./chunk~d382bdf2cf.js";
+import { t as h } from "./chunk~eee3bbd4cd.js";
+import { t as g } from "./chunk~eefd71512b.js";
+import { o as te } from "./chunk~af36c62e9f.js";
+import { i as ne } from "./chunk~ec644f97c6.js";
+import { n as _ } from "./chunk~9d71b14b50.js";
+import { n as v } from "./chunk~d382bdf2cf.js";
 import { n as y } from "./chunk~a7c5e71e12.js";
 import {
-  Cs as b,
-  Cu as x,
+  Ap as b,
+  Cp as x,
+  Cs as S,
+  Cu as C,
   Df as re,
-  Go as S,
-  Ji as C,
-  Jo as w,
-  Lf as T,
-  Ls as E,
+  Go as w,
+  Ji as T,
+  Jo as E,
+  Lf as D,
+  Ls as O,
   Mr as ie,
   Nc as ae,
-  Nd as D,
-  Ps as O,
-  Qd as k,
-  Qo as A,
+  Nd as k,
+  Ps as A,
+  Qd as j,
+  Qo as M,
   Ro as oe,
-  Tm as se,
-  Uc as ce,
-  Uo as j,
-  Vi as M,
-  Xo as N,
+  Uc as se,
+  Uo as N,
+  Vi as P,
+  Xo as F,
+  Yf as ce,
   _t as le,
-  as as P,
-  bu as F,
-  cm as I,
-  ds as L,
-  es as R,
-  hm as z,
+  as as I,
+  bu as L,
+  ds as R,
+  es as z,
   hs as B,
-  lm as V,
-  mm as H,
-  nd as U,
-  ps as W,
-  qo as G,
+  kp as V,
+  nd as H,
+  ps as U,
+  qo as W,
   tf as ue,
+  wp as G,
   zr as de,
 } from "./main.js";
 import { Q as fe, t as pe } from "./chunk~750c562b0a.js";
 import { s as me } from "./chunk~cadb22900a.js";
 import { t as he } from "./chunk~85f65a382b.js";
 import { n as ge } from "./chunk~65da1d3223.js";
-var K = e(c()),
+var K = e(s()),
   q = class e {
     constructor() {
-      n(this);
+      i(this);
     }
     static s_Singleton;
     m_steamid;
@@ -96,7 +96,7 @@ var K = e(c()),
       return this.m_strIFrameParentOrigin;
     }
     async LoadBroadcastDebugInfo(e) {
-      let t = H.COMMUNITY_BASE_URL + `broadcast/broadcastdebuginfo`,
+      let t = V.COMMUNITY_BASE_URL + `broadcast/broadcastdebuginfo`,
         n = {
           steamid: this.m_steamid.ConvertTo64BitString(),
           origin: self.origin,
@@ -111,18 +111,18 @@ var K = e(c()),
         if (r && r.status == 200 && r.data && r.data.success == 1)
           return ((this.m_curDebugInfo = r.data), this.m_curDebugInfo);
       } catch (e) {
-        let t = T(e);
+        let t = D(e);
         console.error(`LoadBroadcastDebugInfo: Failed ` + t.strErrorMsg, t);
       }
       return null;
     }
     async UpdateBroadcastSettings(e, t, n) {
-      let r = H.COMMUNITY_BASE_URL + `broadcast/updatebroadcastsettings`,
+      let r = V.COMMUNITY_BASE_URL + `broadcast/updatebroadcastsettings`,
         i = {
           steamid: this.m_steamid.ConvertTo64BitString(),
           matchid: e,
           title: t,
-          sessionid: I(),
+          sessionid: x(),
         };
       try {
         let e = await K.default.get(r, {
@@ -137,14 +137,14 @@ var K = e(c()),
           );
           return (
             e &&
-              u(() => {
+              o(() => {
                 e.m_strTitle = t;
               }),
             !0
           );
         }
       } catch (e) {
-        let t = T(e);
+        let t = D(e);
         console.error(`UpdateBroadcastSettings: Failed ` + t.strErrorMsg, t);
       }
       return !1;
@@ -152,24 +152,24 @@ var K = e(c()),
     async StopBroadcast(e) {
       let t = this.m_steamid.ConvertTo64BitString(),
         n = m.GetBroadcast(t),
-        r = H.COMMUNITY_BASE_URL + `broadcast/stopbroadcast`,
+        r = V.COMMUNITY_BASE_URL + `broadcast/stopbroadcast`,
         i = {
           steamid: t,
           broadcastid: n ? n.m_ulBroadcastID : null,
-          sessionid: I(),
+          sessionid: x(),
         };
       return await this.InternalSendSimpleGetRequest(`StopBroadcast`, r, i, e);
     }
     async SetBroadcasterRestrictions(e, t, n) {
       let r = this.m_steamid.ConvertTo64BitString(),
         i = m.GetBroadcast(r),
-        a = H.COMMUNITY_BASE_URL + `broadcast/setbroadcastrestriction`,
+        a = V.COMMUNITY_BASE_URL + `broadcast/setbroadcastrestriction`,
         o = {
           steamid: r,
           broadcastid: i ? i.m_ulBroadcastID : null,
           type: e,
           days: t,
-          sessionid: I(),
+          sessionid: x(),
         };
       return await this.InternalSendSimpleGetRequest(
         `SetBroadcasterRestrictions`,
@@ -181,23 +181,23 @@ var K = e(c()),
     async SetUnBannable(e) {
       let t = this.m_steamid.ConvertTo64BitString(),
         n = m.GetBroadcast(t),
-        r = H.COMMUNITY_BASE_URL + `broadcast/unban`,
+        r = V.COMMUNITY_BASE_URL + `broadcast/unban`,
         i = {
           steamid: t,
           broadcastid: n ? n.m_ulBroadcastID : null,
-          sessionid: I(),
+          sessionid: x(),
         };
       return await this.InternalSendSimpleGetRequest(`SetUnBannable`, r, i, e);
     }
     async SendUserReportOnBroadcast(e) {
       let t = this.m_steamid.ConvertTo64BitString(),
         n = m.GetBroadcast(t),
-        r = H.COMMUNITY_BASE_URL + `broadcast/report`,
+        r = V.COMMUNITY_BASE_URL + `broadcast/report`,
         i = {
           steamid: t,
           broadcastid: n ? n.m_ulBroadcastID : null,
           description: e,
-          sessionid: I(),
+          sessionid: x(),
         };
       return await this.InternalSendSimpleGetRequest(
         `SendUserReportOnBroadcast`,
@@ -216,7 +216,7 @@ var K = e(c()),
         if (r && r.token.reason) return !1;
         if (e && e.status == 200 && e.data && e.data.success == 1) return !0;
       } catch (t) {
-        let n = T(t);
+        let n = D(t);
         console.error(
           `CCommunityBroadcastStore:${e}: Failed ` + n.strErrorMsg,
           n,
@@ -231,9 +231,9 @@ var K = e(c()),
       );
     }
     Init() {
-      let e = V(`broadcastsinfo`, `application_config`);
+      let e = G(`broadcastsinfo`, `application_config`);
       this.ValidateStoreDefault(e) &&
-        ((this.m_steamid = new se(e.steamid)),
+        ((this.m_steamid = new ce(e.steamid)),
         (this.m_bShowOnlyChat = !!e.show_only_chat),
         (this.m_bShowOnlyVideo = !!e.show_only_video),
         (this.m_strIFrameParentOrigin = e.iframe_parent_origin || void 0));
@@ -243,11 +243,11 @@ var K = e(c()),
       return t && typeof t == `object` ? typeof t.steamid == `string` : !1;
     }
   };
-re([r], q.prototype, `m_curDebugInfo`, void 0);
-var J = e(i()),
+re([u], q.prototype, `m_curDebugInfo`, void 0);
+var J = e(r()),
   Y = `weRyAFSdhQU-`,
   X = `SmOFdA0bRKo-`,
-  Z = o(),
+  Z = c(),
   _e = (e) => {
     let t = (0, J.useRef)(null),
       [n, r] = (0, J.useState)(null);
@@ -258,13 +258,13 @@ var J = e(i()),
         },
         [],
       ),
-      (0, Z.jsx)(x, {
+      (0, Z.jsx)(C, {
         children: (0, Z.jsxs)(`div`, {
-          className: F(void 0),
+          className: L(void 0),
           children: [
             (0, Z.jsx)(`div`, {
               className: void 0,
-              children: (0, Z.jsx)(w, {
+              children: (0, Z.jsx)(E, {
                 onClick: async () => {
                   t.current && t.current();
                   let e = K.default.CancelToken.source();
@@ -274,7 +274,7 @@ var J = e(i()),
                 children: `(VO) Load Debug Info`,
               }),
             }),
-            (0, Z.jsx)(x, { children: (0, Z.jsx)(ve, { info: n }) }),
+            (0, Z.jsx)(C, { children: (0, Z.jsx)(ve, { info: n }) }),
           ],
         }),
       })
@@ -304,7 +304,7 @@ var J = e(i()),
                   `, occurred `,
                   t.last_error_time,
                   ` - `,
-                  (0, Z.jsx)(_, {
+                  (0, Z.jsx)(ne, {
                     dateAndTime: t.last_error_time,
                     bSingleLine: !0,
                   }),
@@ -408,7 +408,7 @@ var J = e(i()),
                     t.upload_video_timescale,
                 ),
                 ` seconds ( `,
-                v(t.upload_total_bytes_uploaded || 0, 1),
+                _(t.upload_total_bytes_uploaded || 0, 1),
                 ` ) `,
               ],
             }),
@@ -492,7 +492,7 @@ var J = e(i()),
                     ` segments received, \xA0`,
                     e.num_segments_cached * 2,
                     ` seconds cached ( `,
-                    v(e.memory_used, 2),
+                    _(e.memory_used, 2),
                     ` )`,
                   ],
                 },
@@ -514,7 +514,7 @@ var J = e(i()),
             ` segments received, \xA0`,
             t.origin_audio_stream.num_segments_cached * 2,
             ` seconds cached ( `,
-            v(t.origin_audio_stream.memory_used, 2),
+            _(t.origin_audio_stream.memory_used, 2),
             ` )`,
           ],
         }),
@@ -611,17 +611,17 @@ var J = e(i()),
             (0, Z.jsxs)(`div`, { children: [`HLS Url: `, a.m_data.hls_url] }),
           ],
         }),
-        (0, Z.jsx)(w, { onClick: () => r(!n), children: `Toggle Raw Data` }),
+        (0, Z.jsx)(E, { onClick: () => r(!n), children: `Toggle Raw Data` }),
         !!n &&
           (0, Z.jsxs)(Z.Fragment, {
             children: [
               (0, Z.jsx)(`div`, {
                 className: `weRyAFSdhQU-`,
-                children: (0, Z.jsx)(D, { data: t }),
+                children: (0, Z.jsx)(k, { data: t }),
               }),
               (0, Z.jsx)(`div`, {
                 className: `weRyAFSdhQU-`,
-                children: (0, Z.jsx)(D, { data: a?.m_data || `` }),
+                children: (0, Z.jsx)(k, { data: a?.m_data || `` }),
               }),
             ],
           }),
@@ -638,7 +638,7 @@ var J = e(i()),
   Ee = `_2Qqqqokoe50-`,
   De = (e) => {
     let t = e.steamid.GetAccountID(),
-      { data: n } = ne(t);
+      { data: n } = v(t);
     return (0, Z.jsxs)(`div`, {
       className: Te,
       children: [
@@ -684,14 +684,14 @@ function Fe(e) {
     [o] = y(a, { include_assets: !0 }),
     s = o?.GetAssets().GetMainCapsuleURL(),
     c = s && s.length > 0;
-  return (0, Z.jsx)(x, {
+  return (0, Z.jsx)(C, {
     children: (0, Z.jsxs)(`div`, {
       className: Oe,
       children: [
         c &&
           (0, Z.jsx)(`a`, {
             className: `A8QAZQrKuJo-`,
-            href: O(o?.GetStorePageURL() || H.STORE_BASE_URL + `app/` + a),
+            href: A(o?.GetStorePageURL() || V.STORE_BASE_URL + `app/` + a),
             children: (0, Z.jsx)(`img`, { src: s }),
           }),
         (0, Z.jsxs)(`div`, {
@@ -732,9 +732,9 @@ var Ie = a((e) => {
     return (0, Z.jsxs)(`div`, {
       className: je,
       children: [
-        k(`#Broadcast_Playing`),
+        j(`#Broadcast_Playing`),
         (0, Z.jsx)(`a`, {
-          href: O(o?.GetStorePageURL() || H.STORE_BASE_URL + `app/` + a),
+          href: A(o?.GetStorePageURL() || V.STORE_BASE_URL + `app/` + a),
           children: i || o?.GetName(),
         }),
         i?.length > 0 && (0, Z.jsxs)(`span`, { children: [` - `, i] }),
@@ -748,37 +748,37 @@ var Ie = a((e) => {
       (0, Z.jsxs)(`div`, {
         className: Pe,
         children: [
-          z.steamid != e.broadcasterSteamID.ConvertTo64BitString() &&
-            (0, Z.jsx)(w, {
+          b.steamid != e.broadcasterSteamID.ConvertTo64BitString() &&
+            (0, Z.jsx)(E, {
               onClick: (e) => {
-                z.logged_in
-                  ? C((0, Z.jsx)(Re, { broadcasterSteamID: t }), U(e))
-                  : C(
-                      (0, Z.jsx)(M, {
-                        strTitle: k(`#EventDisplay_Share_NotLoggedIn`),
-                        strDescription: k(
+                b.logged_in
+                  ? T((0, Z.jsx)(Re, { broadcasterSteamID: t }), H(e))
+                  : T(
+                      (0, Z.jsx)(P, {
+                        strTitle: j(`#EventDisplay_Share_NotLoggedIn`),
+                        strDescription: j(
                           `#EventDisplay_Share_NotLoggedIn_Description`,
                         ),
-                        strOKButtonText: k(`#MobileLogin_SignIn`),
+                        strOKButtonText: j(`#MobileLogin_SignIn`),
                         onOK: () => he(),
                       }),
-                      U(e),
+                      H(e),
                     );
               },
               children: (0, Z.jsx)(B, {
-                toolTipContent: k(`#Broadcast_User_Report_ttip`),
+                toolTipContent: j(`#Broadcast_User_Report_ttip`),
                 children: (0, Z.jsx)(ae, {}),
               }),
             }),
-          (0, Z.jsx)(w, {
+          (0, Z.jsx)(E, {
             onClick: (e) =>
-              b(
+              S(
                 e,
                 `https://help.steampowered.com/faqs/view/548F-BC55-89EB-1BC8`,
               ),
             children: (0, Z.jsx)(B, {
-              toolTipContent: k(`#Broadcast_User_FAQ_ttip`),
-              children: (0, Z.jsx)(ce, {}),
+              toolTipContent: j(`#Broadcast_User_FAQ_ttip`),
+              children: (0, Z.jsx)(se, {}),
             }),
           }),
         ],
@@ -787,9 +787,9 @@ var Ie = a((e) => {
   }),
   Re = (e) => {
     let [t, n] = (0, J.useState)(``);
-    return (0, Z.jsx)(M, {
-      strTitle: k(`#Broadcast_ReportItem_Title`),
-      strDescription: k(`#Broadcast_ReportItem_Description`),
+    return (0, Z.jsx)(P, {
+      strTitle: j(`#Broadcast_ReportItem_Title`),
+      strDescription: j(`#Broadcast_ReportItem_Description`),
       onCancel: e.closeModal,
       bOKDisabled: t.trim().length == 0,
       onOK: async () => {
@@ -806,37 +806,37 @@ var Ie = a((e) => {
   },
   ze = `_6XtxP-iuz1Y-`,
   Be = (e) => {
-    if (!z.is_support) return null;
+    if (!b.is_support) return null;
     let t = (t, n) => {
-        C(
+        T(
           (0, Z.jsx)(Ve, {
             broadcastSteamID: e.broadcastSteamID,
             strAction: n,
           }),
-          U(t),
+          H(t),
         );
       },
       n = (t) => {
-        C((0, Z.jsx)(He, { steamid: e.broadcastSteamID }), U(t));
+        T((0, Z.jsx)(Q, { steamid: e.broadcastSteamID }), H(t));
       },
       r =
         `https://steamsupport.valvesoftware.com/account/overview/` +
         e.broadcastSteamID.ConvertTo64BitString();
     return (0, Z.jsxs)(`div`, {
-      className: F(ze, ie),
+      className: L(ze, ie),
       children: [
         (0, Z.jsx)(`div`, { children: `(VO) Support Tools` }),
-        (0, Z.jsx)(w, {
+        (0, Z.jsx)(E, {
           onClick: (e) => t(e, `frontpage`),
           children: `Remove from Front Page`,
         }),
-        (0, Z.jsx)(w, {
+        (0, Z.jsx)(E, {
           onClick: (e) => t(e, `ban`),
           children: `Ban from Broadcasting`,
         }),
-        (0, Z.jsx)(w, { onClick: n, children: `Make Unbannable` }),
-        (0, Z.jsx)(w, {
-          onClick: (e) => b(e, r),
+        (0, Z.jsx)(E, { onClick: n, children: `Make Unbannable` }),
+        (0, Z.jsx)(E, {
+          onClick: (e) => S(e, r),
           children: `Go to Support Page`,
         }),
       ],
@@ -863,19 +863,19 @@ var Ie = a((e) => {
         { label: `1 Year`, data: 365 },
       ],
       p = () => e.closeModal && e.closeModal();
-    return (0, Z.jsx)(x, {
-      children: (0, Z.jsx)(E, {
+    return (0, Z.jsx)(C, {
+      children: (0, Z.jsx)(O, {
         onEscKeypress: p,
-        children: (0, Z.jsxs)(N, {
+        children: (0, Z.jsxs)(F, {
           children: [
-            (0, Z.jsx)(R, {
+            (0, Z.jsx)(z, {
               children:
                 n == `frontpage`
                   ? `Remove Broadcast From Front Page`
                   : `Ban from Broadcasting`,
             }),
-            (0, Z.jsx)(S, {
-              children: (0, Z.jsxs)(G, {
+            (0, Z.jsx)(w, {
+              children: (0, Z.jsxs)(W, {
                 children: [
                   (0, Z.jsx)(`p`, {
                     children:
@@ -890,7 +890,7 @@ var Ie = a((e) => {
                         selectedOption: r,
                         onChange: (e) => i(e.data),
                       }),
-                      !!a && (0, Z.jsx)(h, {}),
+                      !!a && (0, Z.jsx)(g, {}),
                       !!s &&
                         (0, Z.jsx)(`div`, {
                           children: l
@@ -902,16 +902,16 @@ var Ie = a((e) => {
                 ],
               }),
             }),
-            (0, Z.jsx)(A, {
+            (0, Z.jsx)(M, {
               children: s
-                ? (0, Z.jsx)(P, { onClick: p, children: k(`#Button_Dismiss`) })
-                : (0, Z.jsxs)(L, {
+                ? (0, Z.jsx)(I, { onClick: p, children: j(`#Button_Dismiss`) })
+                : (0, Z.jsxs)(R, {
                     children: [
-                      (0, Z.jsx)(w, {
+                      (0, Z.jsx)(E, {
                         onClick: p,
-                        children: k(`#Button_Cancel`),
+                        children: j(`#Button_Cancel`),
                       }),
-                      (0, Z.jsx)(P, {
+                      (0, Z.jsx)(I, {
                         onClick: async () => {
                           o(!0);
                           try {
@@ -924,7 +924,7 @@ var Ie = a((e) => {
                             (o(!1), c(!0), u(!1));
                           }
                         },
-                        children: k(`#Button_Confirm`),
+                        children: j(`#Button_Confirm`),
                       }),
                     ],
                   }),
@@ -934,7 +934,7 @@ var Ie = a((e) => {
       }),
     });
   }),
-  He = (e) => {
+  Q = (e) => {
     let [t, n] = (0, J.useState)(!1),
       [r, i] = (0, J.useState)(!1),
       [a, o] = (0, J.useState)(!1),
@@ -946,21 +946,21 @@ var Ie = a((e) => {
       [],
     );
     let c = () => e.closeModal && e.closeModal();
-    return (0, Z.jsx)(x, {
-      children: (0, Z.jsx)(E, {
+    return (0, Z.jsx)(C, {
+      children: (0, Z.jsx)(O, {
         onEscKeypress: c,
-        children: (0, Z.jsxs)(N, {
+        children: (0, Z.jsxs)(F, {
           children: [
-            (0, Z.jsx)(R, { children: `Make Broadcast Unbannable` }),
-            (0, Z.jsx)(S, {
-              children: (0, Z.jsxs)(G, {
+            (0, Z.jsx)(z, { children: `Make Broadcast Unbannable` }),
+            (0, Z.jsx)(w, {
+              children: (0, Z.jsxs)(W, {
                 children: [
                   (0, Z.jsx)(`p`, {
                     children: `Prevent automatic, report based banning changes to this strema visibility the stream for 1 week?`,
                   }),
                   (0, Z.jsxs)(`div`, {
                     children: [
-                      !!t && (0, Z.jsx)(h, {}),
+                      !!t && (0, Z.jsx)(g, {}),
                       !!r &&
                         (0, Z.jsx)(`div`, {
                           children: a
@@ -972,16 +972,16 @@ var Ie = a((e) => {
                 ],
               }),
             }),
-            (0, Z.jsx)(A, {
+            (0, Z.jsx)(M, {
               children: r
-                ? (0, Z.jsx)(P, { onClick: c, children: k(`#Button_Dismiss`) })
-                : (0, Z.jsxs)(L, {
+                ? (0, Z.jsx)(I, { onClick: c, children: j(`#Button_Dismiss`) })
+                : (0, Z.jsxs)(R, {
                     children: [
-                      (0, Z.jsx)(w, {
+                      (0, Z.jsx)(E, {
                         onClick: c,
-                        children: k(`#Button_Cancel`),
+                        children: j(`#Button_Cancel`),
                       }),
-                      (0, Z.jsx)(P, {
+                      (0, Z.jsx)(I, {
                         onClick: async () => {
                           n(!0);
                           let e = !1;
@@ -994,7 +994,7 @@ var Ie = a((e) => {
                             (n(!1), i(!0), o(e));
                           }
                         },
-                        children: k(`#Button_Confirm`),
+                        children: j(`#Button_Confirm`),
                       }),
                     ],
                   }),
@@ -1004,9 +1004,9 @@ var Ie = a((e) => {
       }),
     });
   };
-function Q() {
+function He() {
   let [e] = (0, J.useState)(
-    () => V(`ewatchlocation`, `application_config`) || 5,
+    () => G(`ewatchlocation`, `application_config`) || 5,
   );
   return e;
 }
@@ -1040,8 +1040,8 @@ function We() {
 var Ge = a((e) => {
   let t = q.Get().GetBroadcasterSteamID(),
     n = t?.ConvertTo64BitString(),
-    r = Q(),
-    [i, a] = g(`muted`, !0),
+    r = He(),
+    [i, a] = te(`muted`, !0),
     o = m.GetBroadcast(n),
     s = m.GetOrCreateBroadcastInfo(n),
     c = We();
@@ -1053,25 +1053,25 @@ var Ge = a((e) => {
     q.Get().GetIFrameParentOrigin() && (u = () => Ue(`OnLoginButtonClicked`)),
     (0, Z.jsx)(Z.Fragment, {
       children: (0, Z.jsxs)(`div`, {
-        className: F(ye),
+        className: L(ye),
         children: [
           (0, Z.jsxs)(`div`, {
-            className: F(pe),
+            className: L(pe),
             children: [
               !q.Get().BShowOnlyChat() &&
-                (0, Z.jsx)(x, {
+                (0, Z.jsx)(C, {
                   children: (0, Z.jsx)(`div`, {
-                    className: F(`SObNBjtfgbU-`),
+                    className: L(`SObNBjtfgbU-`),
                     children: (0, Z.jsx)(`div`, {
-                      className: F({
+                      className: L({
                         "-d8EQqzPfNs-": !0,
                         video_placeholder_trgt: !0,
                         "_27mwemkqVww-": q.Get().BShowOnlyVideo(),
                       }),
                       children: (0, Z.jsx)(`div`, {
                         className: `_6NUM7GMUXrI-`,
-                        children: (0, Z.jsx)(x, {
-                          children: (0, Z.jsx)(te, {
+                        children: (0, Z.jsx)(C, {
+                          children: (0, Z.jsx)(h, {
                             steamIDBroadcast: n,
                             watchLocation: r,
                             bStartMuted: i,
@@ -1086,7 +1086,7 @@ var Ge = a((e) => {
                   className: `VEghDDjerCc-`,
                   children: (0, Z.jsx)(`div`, {
                     className: `eWHilAZFWEA-`,
-                    children: (0, Z.jsx)(x, {
+                    children: (0, Z.jsx)(C, {
                       children: (0, Z.jsx)(fe, {
                         emoticonStore: me,
                         watchLocation: 6,
@@ -1125,12 +1125,12 @@ var Ke = a((e) => {
         children: [
           (0, Z.jsx)(Fe, { broadcasterSteamID: t }),
           (0, Z.jsx)(qe, { steamid: t }),
-          !!z.is_support &&
+          !!b.is_support &&
             (0, Z.jsxs)(`div`, {
               children: [
                 (0, Z.jsx)(Be, { broadcastSteamID: t }),
                 (0, Z.jsx)(`div`, {
-                  className: F(`u6DPgTclyv4-`, `JCVGLJqumRQ-`),
+                  className: L(`u6DPgTclyv4-`, `JCVGLJqumRQ-`),
                   children: (0, Z.jsx)(_e, {}),
                 }),
               ],
@@ -1144,7 +1144,7 @@ var Ke = a((e) => {
                   children: [
                     (0, Z.jsxs)(`div`, {
                       className: `uhFcNuyHw60-`,
-                      children: [` `, k(`#Broadcast_About_Game`), ` `],
+                      children: [` `, j(`#Broadcast_About_Game`), ` `],
                     }),
                     (0, Z.jsx)(`div`, {
                       className: `XqoXynpd0bw-`,
@@ -1192,13 +1192,13 @@ var Ke = a((e) => {
         ),
         [n.m_strTitle],
       ),
-      z.accountid == e.steamid.GetAccountID()
+      b.accountid == e.steamid.GetAccountID()
         ? (0, Z.jsxs)(`div`, {
             className: be,
             children: [
               (0, Z.jsx)(`div`, {
                 className: xe,
-                children: k(`#Broadcaster_Control_title`),
+                children: j(`#Broadcaster_Control_title`),
               }),
               (0, Z.jsxs)(`div`, {
                 className: Se,
@@ -1206,20 +1206,20 @@ var Ke = a((e) => {
                   (0, Z.jsxs)(`div`, {
                     className: Ce,
                     children: [
-                      (0, Z.jsx)(j, {
+                      (0, Z.jsx)(N, {
                         type: `text`,
-                        label: k(`#Broadcast_title_title`),
+                        label: j(`#Broadcast_title_title`),
                         onChange: (e) => i(e.currentTarget.value || ``),
-                        placeholder: k(`#Broadcast_title_placeholder`),
+                        placeholder: j(`#Broadcast_title_placeholder`),
                         value: r,
                       }),
-                      (0, Z.jsx)(j, {
+                      (0, Z.jsx)(N, {
                         type: `text`,
-                        label: k(`#Broadcast_Control_matchid`),
+                        label: j(`#Broadcast_Control_matchid`),
                         onChange: (e) => o(e.currentTarget.value || ``),
                         value: a,
                       }),
-                      (0, Z.jsxs)(w, {
+                      (0, Z.jsxs)(E, {
                         onClick: async () => {
                           t.current && t.current();
                           let e = K.default.CancelToken.source();
@@ -1229,7 +1229,7 @@ var Ke = a((e) => {
                             .UpdateBroadcastSettings(a, r, e);
                           e.token.reason ||
                             c(
-                              k(
+                              j(
                                 n
                                   ? `#Broadcast_Control_Success`
                                   : `#Broadcast_Control_Failure`,
@@ -1237,9 +1237,9 @@ var Ke = a((e) => {
                             );
                         },
                         children: [
-                          k(`#Broadcast_save_changes`),
-                          (0, Z.jsx)(W, {
-                            tooltip: k(`#Broadcast_save_title_ttip`),
+                          j(`#Broadcast_save_changes`),
+                          (0, Z.jsx)(U, {
+                            tooltip: j(`#Broadcast_save_title_ttip`),
                           }),
                         ],
                       }),
@@ -1248,12 +1248,12 @@ var Ke = a((e) => {
                   (0, Z.jsxs)(`div`, {
                     className: we,
                     children: [
-                      (0, Z.jsx)(w, {
+                      (0, Z.jsx)(E, {
                         onClick: (e) => {
-                          C(
-                            (0, Z.jsx)(M, {
-                              strTitle: k(`#Broadcast_Control_StopBroadcast`),
-                              strDescription: k(
+                          T(
+                            (0, Z.jsx)(P, {
+                              strTitle: j(`#Broadcast_Control_StopBroadcast`),
+                              strDescription: j(
                                 `#EventEditor_GenericAreYouSure`,
                               ),
                               onOK: async () => {
@@ -1263,7 +1263,7 @@ var Ke = a((e) => {
                                 let n = await q.Get().StopBroadcast(e);
                                 e.token.reason ||
                                   c(
-                                    k(
+                                    j(
                                       n
                                         ? `#Broadcast_Control_StopSuccess`
                                         : `#Broadcast_Control_StopFailure`,
@@ -1271,10 +1271,10 @@ var Ke = a((e) => {
                                   );
                               },
                             }),
-                            U(e),
+                            H(e),
                           );
                         },
-                        children: k(`#Broadcast_Control_StopBroadcast`),
+                        children: j(`#Broadcast_Control_StopBroadcast`),
                       }),
                       !!s && (0, Z.jsx)(`div`, { children: s }),
                     ],
@@ -1291,14 +1291,14 @@ function Ye(e) {
   return (0, Z.jsx)(Z.Fragment, {
     children: (0, Z.jsxs)(l, {
       children: [
-        (0, Z.jsx)(s, {
+        (0, Z.jsx)(n, {
           path: Je.BroadcastWatch(`:steamid_or_user_vanity`),
           render: (e) =>
             (0, Z.jsx)(Ge, {
               strSteamID: e.match.params.steamid_or_user_vanity,
             }),
         }),
-        (0, Z.jsx)(s, { component: de }),
+        (0, Z.jsx)(n, { component: de }),
       ],
     }),
   });

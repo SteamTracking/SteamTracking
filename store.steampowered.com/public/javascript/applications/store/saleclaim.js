@@ -5,18 +5,10 @@ import { o as e } from "./chunk~f025431ab0.js";
 import { It as t, at as n, ot as r, ut as i } from "./chunk~01cfc309bf.js";
 import { r as a } from "./chunk~5214caf193.js";
 import { r as o } from "./chunk~9e9562d60b.js";
-import {
-  By as s,
-  Hy as c,
-  Ou as l,
-  Uy as u,
-  rx as d,
-  ux as f,
-  yy as p,
-} from "./main.js";
-var m = e(t(), 1),
-  h = { bCanClaimNewItem: !1, bAlreadyClaimedCurrentItem: !1 };
-async function g(e, t) {
+import { $y as s, Cy as c, Mu as l, Wy as u, ox as d } from "./main.js";
+var f = e(t(), 1),
+  p = { bCanClaimNewItem: !1, bAlreadyClaimedCurrentItem: !1 };
+async function m(e, t) {
   let n = await o.CanClaimItem(e, { language: t });
   if (n.GetEResult() != 1)
     throw Error(`SaleItemRewards.CanClaimItem answered ` + n.GetEResult());
@@ -31,9 +23,9 @@ async function g(e, t) {
     rtNextClaimTime: (r.next_claim_time ?? 0) > 0 ? r.next_claim_time : void 0,
   };
 }
-async function _(e, t) {
+async function h(e, t) {
   let n = await o.ClaimItem(e, { language: t });
-  if (n.GetEResult() == 29) return g(e, t);
+  if (n.GetEResult() == 29) return m(e, t);
   if (n.GetEResult() != 1)
     throw Error(`SaleItemRewards.ClaimItem answered ` + n.GetEResult());
   let r = n.Body().toObject().reward_item;
@@ -49,7 +41,7 @@ async function _(e, t) {
         : void 0,
   };
 }
-async function v(e, t) {
+async function g(e, t) {
   let n = await a.ActivateProfileModifierItem(e, {
     communityitemid: t.communityitemid,
     appid: t.appid,
@@ -59,7 +51,7 @@ async function v(e, t) {
     throw Error(`Quest.ActivateProfileModifierItem answered ` + n.GetEResult());
   return n.GetEResult();
 }
-async function y(e, t, n, r) {
+async function _(e, t, n, r) {
   return (
     await o.GetCurrentDefinition(e, {
       sale_def_type: t,
@@ -70,7 +62,7 @@ async function y(e, t, n, r) {
     .Body()
     .toObject();
 }
-async function b(e, t, n, r) {
+async function v(e, t, n, r) {
   return (
     await o.GetClaimedSaleRewards(e, {
       sale_def_type: t,
@@ -81,128 +73,125 @@ async function b(e, t, n, r) {
     .Body()
     .toObject();
 }
-var x;
-function S() {
+var y;
+function b() {
   let e = l();
-  if (e) return e.GetServiceTransport();
-  if (!x) {
-    let e = f(`loyalty_webapi_token`, `application_config`);
-    x = s(e ? new u(d.WEBAPI_BASE_URL, e) : c());
-  }
-  return x.GetServiceTransport();
+  return e
+    ? e.GetServiceTransport()
+    : ((y ||= s(new u(d.WEBAPI_BASE_URL))), y.GetServiceTransport());
+}
+async function x(e) {
+  return m(b(), e);
+}
+async function S(e) {
+  return h(b(), e);
 }
 async function C(e) {
-  return g(S(), e);
+  return g(b(), e);
 }
-async function w(e) {
-  return _(S(), e);
-}
-async function T(e) {
-  return v(S(), e);
-}
-var E = 3e5,
-  D = !1,
-  O = null,
-  k = { appid: 2243810, community_item_type: 2, community_item_class: 11 };
-function A(e) {
+var w = 3e5,
+  T = !1,
+  E = null,
+  D = { appid: 2243810, community_item_type: 2, community_item_class: 11 };
+function O(e) {
   return [`SaleItemCanClaim`, e];
 }
-function j(e) {
+function k(e) {
   return {
-    queryKey: A(e),
-    queryFn: () => C(e),
-    enabled: !D,
+    queryKey: O(e),
+    queryFn: () => x(e),
+    enabled: !T,
     staleTime: 1 / 0,
     retry: !1,
   };
 }
-function M() {
+function A() {
   let e = d.LANGUAGE,
     t = i(),
-    { data: n, isLoading: a } = r(j(e)),
+    { data: n, isLoading: a } = r(k(e)),
     o = n?.rtNextClaimTime;
   return (
-    (0, m.useEffect)(() => {
+    (0, f.useEffect)(() => {
       let n = 0;
       if (o) {
         let r = () => {
           let i = o * 1e3 - Date.now();
           i <= 0
-            ? t.invalidateQueries({ queryKey: A(e) })
-            : (n = window.setTimeout(r, i > E ? i / 2 : i));
+            ? t.invalidateQueries({ queryKey: O(e) })
+            : (n = window.setTimeout(r, i > w ? i / 2 : i));
         };
         r();
       }
       return () => window.clearTimeout(n);
     }, [o, e, t]),
-    { ...(n ?? h), bLoading: a }
+    { ...(n ?? p), bLoading: a }
   );
 }
-function N() {
+function j() {
   let e = i(),
     { mutateAsync: t } = n({
       mutationFn: () => {
-        if (O) {
-          let e = O;
-          return ((O = null), Promise.resolve(e));
+        if (E) {
+          let e = E;
+          return ((E = null), Promise.resolve(e));
         }
-        return D
-          ? Promise.resolve(e.getQueryData(A(d.LANGUAGE)) ?? h)
-          : w(d.LANGUAGE);
+        return T
+          ? Promise.resolve(e.getQueryData(O(d.LANGUAGE)) ?? p)
+          : S(d.LANGUAGE);
       },
-      onSuccess: (t) => e.setQueryData(A(d.LANGUAGE), t),
+      onSuccess: (t) => e.setQueryData(O(d.LANGUAGE), t),
     });
-  return { fnClaimItem: (0, m.useCallback)(() => t(), [t]) };
+  return { fnClaimItem: (0, f.useCallback)(() => t(), [t]) };
 }
-function P() {
-  return n({ mutationFn: (e) => T(e) });
+function M() {
+  return n({ mutationFn: (e) => C(e) });
 }
-function F() {
+function N() {
   let e = i();
   return {
-    fnSetClaimState: (0, m.useCallback)(
+    fnSetClaimState: (0, f.useCallback)(
       (t) => {
-        ((D = !0),
-          (O = t.bCanClaimNewItem
+        ((T = !0),
+          (E = t.bCanClaimNewItem
             ? {
                 bAlreadyClaimedCurrentItem: !0,
                 bCanClaimNewItem: !1,
                 rtNextClaimTime: Math.floor(Date.now() / 1e3) + 3600,
-                ...k,
+                ...D,
               }
             : null),
-          e.setQueryData(A(d.LANGUAGE), t));
+          e.setQueryData(O(d.LANGUAGE), t));
       },
       [e],
     ),
   };
 }
-function I(e, t, n) {
+function P(e, t, n) {
   return [`SaleRewardsGetDefinition`, e, t, n];
 }
-function L(e, t, n, r) {
+function F(e, t, n, r) {
   return {
-    queryKey: I(t, n, r),
-    queryFn: () => y(e, t, n, r),
+    queryKey: P(t, n, r),
+    queryFn: () => _(e, t, n, r),
     staleTime: 1 / 0,
   };
 }
-function R(e, t, n) {
-  let i = p();
-  return r(L(i, e, t, n));
+function I(e, t, n) {
+  let i = c();
+  return r(F(i, e, t, n));
 }
-function z(e, t, n, r) {
+function L(e, t, n, r) {
   return [`GetClaimedSaleRewards`, e, t, !!n, r];
 }
-function B(e, t, n, r, i) {
+function R(e, t, n, r, i) {
   return {
-    queryKey: z(t, n, r, i),
-    queryFn: () => b(e, t, n, r),
+    queryKey: L(t, n, r, i),
+    queryFn: () => v(e, t, n, r),
     staleTime: 1 / 0,
   };
 }
-function V(e, t, n, i) {
-  let a = p();
-  return r(B(a, e, t, n, i));
+function z(e, t, n, i) {
+  let a = c();
+  return r(R(a, e, t, n, i));
 }
-export { M as a, N as i, V as n, F as o, R as r, P as t };
+export { A as a, j as i, z as n, N as o, I as r, M as t };
