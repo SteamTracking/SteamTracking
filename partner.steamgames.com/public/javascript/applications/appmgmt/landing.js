@@ -3545,21 +3545,28 @@ function vi(e, t, n, r, i, a) {
   let o = t?.description?.definition;
   if (!o || o.optin_kind !== ne.DeepestDiscount) return;
   let s = o.optin_deadline_date || 0,
-    c = o.deepest_discount?.rtime_discount_deadline || 0;
-  if (!s || !c || a > Math.max(s, c)) return;
-  let l = new Set((t.rgRegisteredApps ?? []).map((e) => e.appid)),
-    u = Array.from(new Set([...(t.rgInvitedAppIDs ?? []), ...l])).filter(
+    c = o.deepest_discount?.rtime_discount_deadline || 0,
+    l = Math.max(o.event_start_date || 0, s, c),
+    u = Math.max(o.event_end_date || 0, l);
+  if (!s || !c || a > u) return;
+  let d = a >= l && u > l,
+    f = new Set((t.rgRegisteredApps ?? []).map((e) => e.appid)),
+    p = Array.from(new Set([...(t.rgInvitedAppIDs ?? []), ...f])).filter(
       (e) => n || r.has(e),
     );
-  if (u.length != 0)
+  if (p.length != 0)
     return {
       strOptInName: e,
       optIn: t,
       rtDecisionDeadline: s,
       rtDiscountDeadline: c,
-      rgGames: u.map((e) => ({
+      rtSaleStart: l,
+      rtSaleEnd: u,
+      bSaleStarted: d,
+      rtNow: a,
+      rgGames: p.map((e) => ({
         appid: e,
-        bAnswered: l.has(e),
+        bAnswered: f.has(e),
         eDiscount: yi(t.mapDiscountStatus?.get(e)),
       })),
       setOptInAppIDs: r,
@@ -3584,25 +3591,29 @@ function bi(e, t) {
       optIn: r,
       rtDecisionDeadline: i,
       rtDiscountDeadline: a,
-      rgGames: o,
+      rtSaleStart: o,
+      rtSaleEnd: s,
+      bSaleStarted: c,
+      rgGames: l,
     } = e,
-    s = t <= i ? i : a,
-    c = new Date(s * 1e3),
-    l = !o.every((e) => e.bAnswered && e.eDiscount != 0) && s - t < gi,
-    u = A(C(r.description.definition).sale),
-    d = z(`#Dashboard_DeepestDiscount_Title`, u),
-    f = !r.description.active;
+    u = o;
+  t <= i ? (u = i) : t <= a && (u = a);
+  let d = new Date(u * 1e3),
+    f = !l.every((e) => e.bAnswered && e.eDiscount != 0) && !c && u - t < gi,
+    p = A(C(r.description.definition).sale),
+    m = z(`#Dashboard_DeepestDiscount_Title`, p),
+    h = !r.description.active;
   return {
     id: `deepestdiscount_${n}`,
-    title: d,
-    startDate: c,
-    endDate: c,
-    dismissUntil: new Date(Math.max(i, a) * 1e3),
-    eventType: l ? `deadline-urgent` : `deadline`,
+    title: m,
+    startDate: d,
+    endDate: d,
+    dismissUntil: new Date(s * 1e3),
+    eventType: f ? `deadline-urgent` : `deadline`,
     eventTypeName: z(`#Dashboard_DeepestDiscount_Header`),
-    valveOnly: f,
+    valveOnly: h,
     getElement: () =>
-      (0, J.jsx)(xi, { rowData: e, strTitle: d, bUrgent: l, bHidden: f }),
+      (0, J.jsx)(xi, { rowData: e, strTitle: m, bUrgent: f, bHidden: h }),
     passesFilter: (e) => e == 1,
   };
 }
@@ -3664,8 +3675,11 @@ function Si(e) {
     h = m
       ? `${s.PARTNER_BASE_URL}promotion/discounts/dashboard/?de=${m}`
       : `${s.PARTNER_BASE_URL}promotion/discounts/dashboard/`,
-    g = !t.bAnswered && n.setOptInAppIDs.has(t.appid),
-    _ = t.eDiscount == 0 && n.setManageDiscountsAppIDs.has(t.appid);
+    g = !n.bSaleStarted && !t.bAnswered && n.setOptInAppIDs.has(t.appid),
+    _ =
+      !n.bSaleStarted &&
+      t.eDiscount == 0 &&
+      n.setManageDiscountsAppIDs.has(t.appid);
   return (0, J.jsxs)(`div`, {
     className: fi,
     children: [
@@ -3683,6 +3697,7 @@ function Si(e) {
           (0, J.jsx)(T, {
             complete: t.bAnswered,
             urgent: i,
+            overdue: n.rtNow > n.rtDecisionDeadline,
             label: z(
               t.bAnswered
                 ? `#Dashboard_DeepestDiscount_Answer_Done`
@@ -3697,6 +3712,7 @@ function Si(e) {
           (0, J.jsx)(T, {
             complete: t.eDiscount,
             urgent: i,
+            overdue: n.rtNow > n.rtDiscountDeadline,
             label: z(
               t.eDiscount == 1
                 ? `#Dashboard_DeepestDiscount_Discount_Done`

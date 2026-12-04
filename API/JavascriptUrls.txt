@@ -1961,6 +1961,7 @@ https://help.steampowered.com/ticketmaster/AjaxFindSimilarTickets/${strReference
 https://help.steampowered.com/ticketmaster/AjaxFindUser
 https://help.steampowered.com/ticketmaster/AjaxFormatBBCode/
 https://help.steampowered.com/ticketmaster/AjaxGetClientSessions/
+https://help.steampowered.com/ticketmaster/AjaxGetDepotManifest/
 https://help.steampowered.com/ticketmaster/AjaxGetLanguageRuleChanges/
 https://help.steampowered.com/ticketmaster/AjaxGetQuickText/
 https://help.steampowered.com/ticketmaster/AjaxGetQuickTextRevisionHistory/

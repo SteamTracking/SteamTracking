@@ -78,7 +78,12 @@ function _(_) {
       (_.bDimIgnoredCreator && _),
     _ = _();
   return (0, _.jsxs)(_, {
-    className: (0, _.default)(_, _ && `hQAQZRtPRUc-`, _ && `_4689JT-he2o-`),
+    className: (0, _.default)(
+      _,
+      _ && `hQAQZRtPRUc-`,
+      _ && `_4689JT-he2o-`,
+      _.banned && `_6d7bTHcOuos-`,
+    ),
     children: [
       (0, _.jsx)(_, {
         hoverContent: _,

@@ -4006,6 +4006,10 @@ html.responsive.touch:not(.GamepadMode) ._5uN-ZG0AdmQ- {
     margin-top: 40px;
   }
 }
+.ContentHubSalePage .G-t-vlNhbRM-.RG63SnOtLk0-,
+.G-t-vlNhbRM-.RG63SnOtLk0- .ContentHubTitleCtn {
+  margin-top: 0;
+}
 .BasicUI .G-t-vlNhbRM- {
   padding: 0px 0px var(--gpSpace-Gutter) 0px;
   margin-top: 20px;

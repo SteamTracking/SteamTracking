@@ -3899,9 +3899,12 @@ function _(_, _, _, _, _, _) {
   let _ = _?.description?.definition;
   if (!_ || _.optin_kind !== _.DeepestDiscount) return;
   let _ = _.optin_deadline_date || 0,
-    _ = _.deepest_discount?.rtime_discount_deadline || 0;
-  if (!_ || !_ || _ > Math.max(_, _)) return;
-  let _ = new Set((_.rgRegisteredApps ?? []).map((_) => _.appid)),
+    _ = _.deepest_discount?.rtime_discount_deadline || 0,
+    _ = Math.max(_.event_start_date || 0, _, _),
+    _ = Math.max(_.event_end_date || 0, _);
+  if (!_ || !_ || _ > _) return;
+  let _ = _ >= _ && _ > _,
+    _ = new Set((_.rgRegisteredApps ?? []).map((_) => _.appid)),
     _ = Array.from(new Set([...(_.rgInvitedAppIDs ?? []), ..._])).filter(
       (_) => _ || _.has(_),
     );
@@ -3911,6 +3914,10 @@ function _(_, _, _, _, _, _) {
       optIn: _,
       rtDecisionDeadline: _,
       rtDiscountDeadline: _,
+      rtSaleStart: _,
+      rtSaleEnd: _,
+      bSaleStarted: _,
+      rtNow: _,
       rgGames: _.map((_) => ({
         appid: _,
         bAnswered: _.has(_),
@@ -3938,11 +3945,15 @@ function _(_, _) {
       optIn: _,
       rtDecisionDeadline: _,
       rtDiscountDeadline: _,
+      rtSaleStart: _,
+      rtSaleEnd: _,
+      bSaleStarted: _,
       rgGames: _,
     } = _,
-    _ = _ <= _ ? _ : _,
-    _ = new Date(_ * 1e3),
-    _ = !_.every((_) => _.bAnswered && _.eDiscount != 0) && _ - _ < _,
+    _ = _;
+  _ <= _ ? (_ = _) : _ <= _ && (_ = _);
+  let _ = new Date(_ * 1e3),
+    _ = !_.every((_) => _.bAnswered && _.eDiscount != 0) && !_ && _ - _ < _,
     _ = _(_(_.description.definition).sale),
     _ = _(`#Dashboard_DeepestDiscount_Title`, _),
     _ = !_.description.active;
@@ -3951,7 +3962,7 @@ function _(_, _) {
     title: _,
     startDate: _,
     endDate: _,
-    dismissUntil: new Date(Math.max(_, _) * 1e3),
+    dismissUntil: new Date(_ * 1e3),
     eventType: _ ? `deadline-urgent` : `deadline`,
     eventTypeName: _(`#Dashboard_DeepestDiscount_Header`),
     valveOnly: _,
@@ -4032,8 +4043,11 @@ function _(_) {
     _ = _
       ? `${_.PARTNER_BASE_URL}promotion/discounts/dashboard/?de=${_}`
       : `${_.PARTNER_BASE_URL}promotion/discounts/dashboard/`,
-    _ = !_.bAnswered && _.setOptInAppIDs.has(_.appid),
-    _ = _.eDiscount == 0 && _.setManageDiscountsAppIDs.has(_.appid);
+    _ = !_.bSaleStarted && !_.bAnswered && _.setOptInAppIDs.has(_.appid),
+    _ =
+      !_.bSaleStarted &&
+      _.eDiscount == 0 &&
+      _.setManageDiscountsAppIDs.has(_.appid);
   return (0, _.jsxs)(`div`, {
     className: _,
     children: [
@@ -4056,6 +4070,7 @@ function _(_) {
           (0, _.jsx)(_, {
             complete: _.bAnswered,
             urgent: _,
+            overdue: _.rtNow > _.rtDecisionDeadline,
             label: _(
               _.bAnswered
                 ? `#Dashboard_DeepestDiscount_Answer_Done`
@@ -4070,6 +4085,7 @@ function _(_) {
           (0, _.jsx)(_, {
             complete: _.eDiscount,
             urgent: _,
+            overdue: _.rtNow > _.rtDiscountDeadline,
             label: _(
               _.eDiscount == 1
                 ? `#Dashboard_DeepestDiscount_Discount_Done`

@@ -3405,6 +3405,7 @@ function _(_) {
   let {
       complete: _,
       urgent: _,
+      overdue: _,
       label: _,
       status: _,
       tooltip: _,
@@ -3413,7 +3414,8 @@ function _(_) {
     } = _,
     _ = (typeof _ == `boolean` && _) || _ == 1,
     _ = (typeof _ == `boolean` && !_) || _ == 0,
-    _ = typeof _ != `boolean` && _ == 2;
+    _ = typeof _ != `boolean` && _ == 2,
+    _ = _ && !!_;
   return (0, _.jsxs)(`div`, {
     className: _,
     children: [
@@ -3432,8 +3434,7 @@ function _(_) {
                 (0, _.jsx)(`span`, {
                   className: _(
                     `GpljAh4Mm6U-`,
-                    _ && `Wa9OGPeXdmY-`,
-                    !_ && `b3SH11S8x74-`,
+                    _ ? `x8Sc4IKmDPY-` : _ ? `Wa9OGPeXdmY-` : `b3SH11S8x74-`,
                   ),
                   children: _(`#Dashboard_UpcomingEvents_Unchecked`),
                 }),
@@ -3449,7 +3450,7 @@ function _(_) {
             ],
           }),
           (0, _.jsxs)(`div`, {
-            className: _,
+            className: _(_, _ && `GNQKiWP3Bpo-`),
             children: [
               _,
               _ &&
@@ -48126,6 +48127,10 @@ var _ = `siDKpJnIDEc-`,
           (0, _.jsx)(`h1`, {
             children: `Data:`,
           }),
+          (0, _.jsx)(_, {
+            onClick: () => _(_),
+            children: `Download JSON`,
+          }),
           (0, _.jsxs)(`div`, {
             children: [`PageID: `, _.GetName()],
           }),
@@ -48181,6 +48186,19 @@ var _ = `siDKpJnIDEc-`,
       })
     );
   };
+function _(_) {
+  let _ = JSON.stringify(_.GetModel() ?? {}, null, `	`),
+    _ = URL.createObjectURL(
+      new Blob([_], {
+        type: `application/json`,
+      }),
+    ),
+    _ = document.createElement(`a`);
+  ((_.href = _),
+    (_.download = `${_.GetName() || `optin`}.json`),
+    _.click(),
+    URL.revokeObjectURL(_));
+}
 function _(_) {
   let _ = _.Get(),
     _ = (0, _.useMemo)(() => [`localized_optin_banner`], []),

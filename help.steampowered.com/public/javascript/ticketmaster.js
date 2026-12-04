@@ -2896,6 +2896,61 @@ function ShowInstallOnClientDialog( unAppID )
 	});
 }
 
+// a depot manifest's files in a dialog, from the build review's depots table, with Windows executables highlighted
+function ShowDepotManifestDialog( elButton )
+{
+	var data = elButton.dataset;
+	var $DialogContents = $J( '<div class="buildreview_manifest"></div>' ).html( "<div class=\"throbber\">\n\t\t\t\t\t<div><\/div>\n\t\t\t\t\t<div><\/div>\n\t\t\t\t\t<div><\/div>\n\t\t\t\t<\/div>" );
+	var Modal = ShowDialog( '%1$s files (manifest %2$s)'.replace( '%1$s', data.label ).replace( '%2$s', data.manifestgid ), $DialogContents );
+
+	$J.ajax({
+		type: "GET",
+		url: "https://help.steampowered.com/ticketmaster/AjaxGetDepotManifest/",
+		data: { appid: data.appid, depotid: data.depotid, manifestgid: data.manifestgid }
+	})
+	.done( function( response )
+	{
+		$DialogContents.empty();
+		if ( !response.files.length )
+		{
+			$DialogContents.text( 'This manifest has no files.' );
+			return;
+		}
+
+		// the rest are on the manifest's Steamworks page, which the manifest link beside the button opens
+		var bTruncated = response.numfiles > response.files.length;
+		var strSummary = '%s files.'.replace( '%s', response.numfiles.toLocaleString() );
+		if ( bTruncated )
+			strSummary += ' ' + 'Showing the first %s.'.replace( '%s', response.files.length.toLocaleString() );
+		var $Summary = $J( '<div></div>' ).text( strSummary );
+		if ( bTruncated )
+			$Summary.append( ' ', $J( '<a target="_blank" rel="noreferrer"></a>' ).attr( 'href', $J( elButton ).prev( 'a' ).attr( 'href' ) ).text( 'See them all in Steamworks' ) );
+
+		var $Body = $J( '<tbody></tbody>' );
+		response.files.forEach( function( file ) {
+			$Body.append( $J( '<tr></tr>' ).toggleClass( 'buildreview_manifest_exe', file.exe ).append(
+				$J( '<td></td>' ).text( file.name ),
+				$J( '<td class="buildreview_nowrap"></td>' ).text( file.size )
+			) );
+		});
+
+		var $Table = $J( '<table class="buildreview_table"></table>' ).append(
+			$J( '<thead></thead>' ).append( $J( '<tr></tr>' ).append(
+				$J( '<th></th>' ).text( 'File' ),
+				$J( '<th></th>' ).text( 'Size' )
+			) ),
+			$Body
+		);
+		$DialogContents.append( $Summary, $J( '<div class="buildreview_manifest_files"></div>' ).append( $Table ) );
+		Modal.AdjustSizing();
+	})
+	.fail( function( jqXHR )
+	{
+		var eResult = jqXHR.responseJSON && jqXHR.responseJSON.eresult;
+		$DialogContents.empty().append( $J( '<div class="blocking_error"></div>' ).text( 'Couldn\'t load the manifest\'s files (error %s).'.replace( '%s', eResult || jqXHR.status ) ) );
+	});
+}
+
 // support report side panel on a ticket
 // for the tabbed assistants (store page and build review); framed pages load the first time their tab is opened, not with the ticket
 function ShowAssistantTab( element, index )

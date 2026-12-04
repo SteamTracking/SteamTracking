@@ -419,6 +419,10 @@ html.responsive.touch:not(.GamepadMode) .-Zy1ltcQDkE- {
     margin-top: 40px;
   }
 }
+.ContentHubSalePage .eQlp4xOz-ds-.y0spD3kNo3Y-,
+.eQlp4xOz-ds-.y0spD3kNo3Y- .ContentHubTitleCtn {
+  margin-top: 0;
+}
 .BasicUI .eQlp4xOz-ds- {
   padding: 0px 0px var(--gpSpace-Gutter) 0px;
   margin-top: 20px;

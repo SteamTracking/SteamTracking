@@ -33,18 +33,18 @@
 /* Color variable overrides for use during a seasonal sale */
 :root .seasonal_sale, html.GamepadMode .seasonal_sale {
 	/* These are the actual colors to change */
-	--seasonal-dark: rgba(90, 31, 19, 0.65);
-	--seasonal-light: rgba(108, 43, 24, 0.8);
-	--seasonal-bright: rgb(243, 143, 77);
-	--seasonal-translucent: rgba(255, 97, 26, 0.125);
-	--seasonal-gradient-1: radial-gradient(ellipse 160% 1235% at -45% 130%, rgb(43 24 17) 0%, rgb(94 42 36) 60%, rgb(123 65 37) 100%);
-	--seasonal-gradient-2: linear-gradient(0deg, rgba(111, 77, 35, 0) 10%, rgba(109, 87, 46, 0.336) 65%, rgba(89, 63, 22, 0.404) 95%, rgba(98, 80, 40, 0.425) 100%);
-	--seasonal-gradient-3: linear-gradient(180deg, rgba(78, 36, 32, .7) 0%, rgba(0, 0, 0, 0) 100%);
-	--seasonal-gradient-4: linear-gradient(285deg, rgba(190, 133, 9, 0.5) 5%, rgba(113, 76, 2, .65) 95%);
+	--seasonal-dark: rgba(43, 64, 101, 0.803);
+	--seasonal-light: rgba(75, 104, 162, 0.8);
+	--seasonal-bright: rgb(98, 173, 207);
+	--seasonal-translucent: rgba(91, 26, 255, 0.125);
+	--seasonal-gradient-1: radial-gradient(ellipse 160% 1235% at -45% 130%, rgb(22, 31, 47) 0%, rgb(43, 64, 95) 60%, rgb(37, 71, 123) 100%);
+	--seasonal-gradient-2: linear-gradient(0deg, rgba(35, 65, 111, 0) 10%, rgba(67, 46, 109, 0.336) 65%, rgba(22, 24, 89, 0.404) 95%, rgba(61, 40, 98, 0.425) 100%);
+	--seasonal-gradient-3: linear-gradient(180deg, rgba(21, 52, 79, 0.7) 0%, rgba(0, 0, 0, 0) 100%);
+	--seasonal-gradient-4: linear-gradient(285deg, rgba(40, 77, 131, 0.5) 5%, rgba(28, 76, 101, 0.65) 95%);
 
 	/* These two are just provding a little more contrast than we normally need */
-	--dark-ctn-bg: rgba(0, 0, 0, 0.4);
-	--price-dark-bg: rgba(30, 37, 41, .8);
+	--dark-ctn-bg: rgba(10, 50, 81, 0.85);
+	--price-dark-bg: rgb(0, 0, 0);
 
 	/* This is where the above colors override defaults */
 	--blue: var(--seasonal-bright);

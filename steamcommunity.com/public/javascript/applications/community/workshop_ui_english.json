@@ -355,6 +355,7 @@
     "Workshop_ItemAdmin_EditLinks": "Edit Links",
     "Workshop_ItemAdmin_EditTags": "Update Tags",
     "Workshop_ItemAdmin_FixStats": "Fix Stats",
+    "Workshop_ItemAdmin_GotoDepotManifest": "View Depot Manifest",
     "Workshop_ItemAdmin_Incompatible_Set": "Hide as Incompatible",
     "Workshop_ItemAdmin_Incompatible_SetConfirm": "Are you sure you want to set this item as incompatible? It will no longer show up in normal searches and the owner will receive an email notifying them of this action.",
     "Workshop_ItemAdmin_Incompatible_Unset": "Remove Incompatible Flag",
