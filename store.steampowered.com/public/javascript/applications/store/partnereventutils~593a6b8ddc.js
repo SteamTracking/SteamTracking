@@ -2,7 +2,7 @@
  ****/
 
 import { B as e, C as t, P as n, m as r, p as i } from "./chunk~f57d770d64.js";
-import { Qy as a, ed as o, fS as s, uS as c, xx as l } from "./main.js";
+import { $y as a, Sx as o, dS as s, ed as c, pS as l } from "./main.js";
 function u(e) {
   return (
     (e.gid == null || e.gid == null || e.gid == `0`) &&
@@ -17,12 +17,12 @@ function f(e, f) {
   let p = new t();
   if (
     ((p.clanSteamID = e),
-    s(
+    l(
       p.clanSteamID && p.clanSteamID.BIsValid(),
       `Invalid Clan SteamID: ` +
         p.clanSteamID.ConvertTo64BitString() +
         ` ` +
-        l.EUNIVERSE,
+        o.EUNIVERSE,
     ),
     (p.GID = d(f)),
     (p.bOldAnnouncement = u(f)),
@@ -83,7 +83,7 @@ function f(e, f) {
   try {
     p.jsondata = { ...m, ...(f.jsondata ? JSON.parse(f.jsondata) : void 0) };
   } catch (e) {
-    let t = o(e);
+    let t = c(e);
     throw (
       console.error(
         `PartnerEventStore::InsertEventModelFromClanEventData: failed to parse embedded json model` +
@@ -94,62 +94,62 @@ function f(e, f) {
     );
   }
   if (
-    ((p.jsondata.localized_capsule_image = c(
+    ((p.jsondata.localized_capsule_image = s(
       p.jsondata.localized_capsule_image || [],
       32,
       null,
     )),
-    (p.jsondata.localized_title_image = c(
+    (p.jsondata.localized_title_image = s(
       p.jsondata.localized_title_image || [],
       32,
       null,
     )),
-    (p.jsondata.localized_subtitle = c(
+    (p.jsondata.localized_subtitle = s(
       p.jsondata.localized_subtitle || [],
       32,
       null,
     )),
-    (p.jsondata.localized_summary = c(
+    (p.jsondata.localized_summary = s(
       p.jsondata.localized_summary || [],
       32,
       null,
     )),
-    (p.jsondata.localized_broadcast_title = c(
+    (p.jsondata.localized_broadcast_title = s(
       p.jsondata.localized_broadcast_title || [],
       32,
       null,
     )),
-    (p.jsondata.localized_broadcast_left_image = c(
+    (p.jsondata.localized_broadcast_left_image = s(
       p.jsondata.localized_broadcast_left_image || [],
       32,
       null,
     )),
-    (p.jsondata.localized_broadcast_right_image = c(
+    (p.jsondata.localized_broadcast_right_image = s(
       p.jsondata.localized_broadcast_right_image || [],
       32,
       null,
     )),
-    (p.jsondata.localized_sale_header = c(
+    (p.jsondata.localized_sale_header = s(
       p.jsondata.localized_sale_header || [],
       32,
       null,
     )),
-    (p.jsondata.localized_sale_overlay = c(
+    (p.jsondata.localized_sale_overlay = s(
       p.jsondata.localized_sale_overlay || [],
       32,
       null,
     )),
-    (p.jsondata.localized_sale_product_banner = c(
+    (p.jsondata.localized_sale_product_banner = s(
       p.jsondata.localized_sale_product_banner || [],
       32,
       null,
     )),
-    (p.jsondata.localized_sale_product_mobile_banner = c(
+    (p.jsondata.localized_sale_product_mobile_banner = s(
       p.jsondata.localized_sale_product_mobile_banner || [],
       32,
       null,
     )),
-    (p.jsondata.localized_sale_logo = c(
+    (p.jsondata.localized_sale_logo = s(
       p.jsondata.localized_sale_logo || [],
       32,
       null,
@@ -158,7 +158,7 @@ function f(e, f) {
       p.jsondata.localized_per_day_sales_header)
   )
     for (let e = 0; e < p.jsondata.sale_num_headers; ++e)
-      p.jsondata.localized_per_day_sales_header[e] = c(
+      p.jsondata.localized_per_day_sales_header[e] = s(
         p.jsondata.localized_per_day_sales_header[e],
         32,
         null,
@@ -170,13 +170,13 @@ function f(e, f) {
       p.jsondata.email_setting.sections.forEach((e) => {
         (e.localized_headline !== void 0 &&
           e.localized_headline !== null &&
-          (e.localized_headline = c(e.localized_headline, 32, null)),
+          (e.localized_headline = s(e.localized_headline, 32, null)),
           e.localized_body !== void 0 &&
             e.localized_body !== null &&
-            (e.localized_body = c(e.localized_body, 32, null)),
+            (e.localized_body = s(e.localized_body, 32, null)),
           e.localized_image !== void 0 &&
             e.localized_image !== null &&
-            (e.localized_image = c(e.localized_image, 32, null)));
+            (e.localized_image = s(e.localized_image, 32, null)));
       }),
     p.jsondata.localized_title_image.forEach((e, t) => {
       if (e != null && e.substr(0, 4) == `http`) {

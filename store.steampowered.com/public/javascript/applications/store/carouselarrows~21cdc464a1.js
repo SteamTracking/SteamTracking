@@ -16,21 +16,21 @@ import {
   To as p,
   Xa as m,
   _l as h,
-  db as g,
-  fc as _,
-  hx as v,
-  io as y,
-  mr as b,
-  mx as x,
-  no as S,
-  ro as C,
-  rx as w,
-  sb as T,
-  vx as ee,
-  yt as te,
+  cb as g,
+  fb as _,
+  fc as v,
+  gx as y,
+  hx as b,
+  io as x,
+  ix as S,
+  mr as C,
+  no as w,
+  ro as T,
+  yt as E,
+  yx as ee,
 } from "./main.js";
-var E = e(t());
-function ne(e, t) {
+var D = e(t());
+function te(e, t) {
   var n = Object.keys(e);
   if (Object.getOwnPropertySymbols) {
     var r = Object.getOwnPropertySymbols(e);
@@ -42,25 +42,25 @@ function ne(e, t) {
   }
   return n;
 }
-function D(e) {
+function O(e) {
   for (var t = 1; t < arguments.length; t++) {
     var n = arguments[t] == null ? {} : arguments[t];
     t % 2
-      ? ne(Object(n), !0).forEach(function (t) {
-          A(e, t, n[t]);
+      ? te(Object(n), !0).forEach(function (t) {
+          j(e, t, n[t]);
         })
       : Object.getOwnPropertyDescriptors
         ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(n))
-        : ne(Object(n)).forEach(function (t) {
+        : te(Object(n)).forEach(function (t) {
             Object.defineProperty(e, t, Object.getOwnPropertyDescriptor(n, t));
           });
   }
   return e;
 }
-function O(e, t) {
+function k(e, t) {
   if (!(e instanceof t)) throw TypeError(`Cannot call a class as a function`);
 }
-function re(e, t) {
+function ne(e, t) {
   for (var n = 0; n < t.length; n++) {
     var r = t[n];
     ((r.enumerable = r.enumerable || !1),
@@ -69,15 +69,15 @@ function re(e, t) {
       Object.defineProperty(e, r.key, r));
   }
 }
-function k(e, t, n) {
+function A(e, t, n) {
   return (
-    t && re(e.prototype, t),
-    n && re(e, n),
+    t && ne(e.prototype, t),
+    n && ne(e, n),
     Object.defineProperty(e, "prototype", { writable: !1 }),
     e
   );
 }
-function A(e, t, n) {
+function j(e, t, n) {
   return (
     t in e
       ? Object.defineProperty(e, t, {
@@ -90,8 +90,8 @@ function A(e, t, n) {
     e
   );
 }
-function j() {
-  return (j = Object.assign
+function M() {
+  return (M = Object.assign
     ? Object.assign.bind()
     : function (e) {
         for (var t = 1; t < arguments.length; t++) {
@@ -102,30 +102,30 @@ function j() {
         return e;
       }).apply(this, arguments);
 }
-function M(e, t) {
+function N(e, t) {
   if (typeof t != `function` && t !== null)
     throw TypeError(`Super expression must either be null or a function`);
   ((e.prototype = Object.create(t && t.prototype, {
     constructor: { value: e, writable: !0, configurable: !0 },
   })),
     Object.defineProperty(e, "prototype", { writable: !1 }),
-    t && ae(e, t));
+    t && ie(e, t));
 }
-function ie(e) {
-  return (ie = Object.setPrototypeOf
+function re(e) {
+  return (re = Object.setPrototypeOf
     ? Object.getPrototypeOf.bind()
     : function (e) {
         return e.__proto__ || Object.getPrototypeOf(e);
       })(e);
 }
-function ae(e, t) {
-  return (ae = Object.setPrototypeOf
+function ie(e, t) {
+  return (ie = Object.setPrototypeOf
     ? Object.setPrototypeOf.bind()
     : function (e, t) {
         return ((e.__proto__ = t), e);
       })(e, t);
 }
-function oe() {
+function ae() {
   if (typeof Reflect > `u` || !Reflect.construct || Reflect.construct.sham)
     return !1;
   if (typeof Proxy == `function`) return !0;
@@ -140,7 +140,7 @@ function oe() {
     return !1;
   }
 }
-function se(e, t) {
+function oe(e, t) {
   if (e == null) return {};
   var n,
     r,
@@ -150,11 +150,11 @@ function se(e, t) {
     ((n = a[r]), t.indexOf(n) >= 0 || (i[n] = e[n]));
   return i;
 }
-function N(e, t) {
+function P(e, t) {
   if (e == null) return {};
   var n,
     r,
-    i = se(e, t);
+    i = oe(e, t);
   if (Object.getOwnPropertySymbols) {
     var a = Object.getOwnPropertySymbols(e);
     for (r = 0; r < a.length; r++)
@@ -164,47 +164,47 @@ function N(e, t) {
   }
   return i;
 }
-function P(e) {
+function F(e) {
   if (e === void 0)
     throw ReferenceError(
       `this hasn't been initialised - super() hasn't been called`,
     );
   return e;
 }
-function ce(e, t) {
+function se(e, t) {
   if (t && (typeof t == `object` || typeof t == `function`)) return t;
   if (t !== void 0)
     throw TypeError(`Derived constructors may only return object or undefined`);
-  return P(e);
+  return F(e);
 }
-function F(e) {
-  var t = oe();
+function I(e) {
+  var t = ae();
   return function () {
     var n,
-      r = ie(e);
+      r = re(e);
     if (t) {
-      var i = ie(this).constructor;
+      var i = re(this).constructor;
       n = Reflect.construct(r, arguments, i);
     } else n = r.apply(this, arguments);
-    return ce(this, n);
+    return se(this, n);
   };
 }
+function ce(e) {
+  return le(e) || ue(e) || de(e) || pe();
+}
 function le(e) {
-  return ue(e) || de(e) || fe(e) || me();
+  if (Array.isArray(e)) return fe(e);
 }
 function ue(e) {
-  if (Array.isArray(e)) return pe(e);
-}
-function de(e) {
   if (
     (typeof Symbol < `u` && e[Symbol.iterator] != null) ||
     e[`@@iterator`] != null
   )
     return Array.from(e);
 }
-function fe(e, t) {
+function de(e, t) {
   if (e) {
-    if (typeof e == `string`) return pe(e, t);
+    if (typeof e == `string`) return fe(e, t);
     var n = Object.prototype.toString.call(e).slice(8, -1);
     return (
       n === `Object` && e.constructor && (n = e.constructor.name),
@@ -212,26 +212,26 @@ function fe(e, t) {
         ? Array.from(e)
         : n === `Arguments` ||
             /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)
-          ? pe(e, t)
+          ? fe(e, t)
           : void 0
     );
   }
 }
-function pe(e, t) {
+function fe(e, t) {
   (t == null || t > e.length) && (t = e.length);
   for (var n = 0, r = Array(t); n < t; n++) r[n] = e[n];
   return r;
 }
-function me() {
+function pe() {
   throw TypeError(`Invalid attempt to spread non-iterable instance.
 In order to be iterable, non-array objects must have a [Symbol.iterator]() method.`);
 }
-function he(e, t) {
+function me(e, t) {
   return ((t = { exports: {} }), e(t, t.exports), t.exports);
 }
+function he() {}
 function ge() {}
-function _e() {}
-function I(e) {
+function L(e) {
   return e
     .map(function (e) {
       return !1 === e ? null : e;
@@ -240,22 +240,22 @@ function I(e) {
     .replace(/\s+/g, ` `)
     .trim();
 }
-function ve(e, t) {
+function _e(e, t) {
   return ((100 / e) * t) / t;
 }
-function ye(e, t) {
+function ve(e, t) {
   return (100 * e) / t;
 }
-function L(e) {
+function R(e) {
   return `${e}%`;
 }
-function be(e, t, n) {
+function ye(e, t, n) {
   if (e === t) return !0;
   var r = W[Ge(e)],
     i = W[Ge(t)];
   return !(!r || r !== i) && r(e, t, n);
 }
-function xe(e) {
+function be(e) {
   return function (t, n, r) {
     if (!r) return e(t, n, []);
     for (var i, a = r.length; (i = r[--a]);)
@@ -263,110 +263,110 @@ function xe(e) {
     return e(t, n, r);
   };
 }
-function Se(e, t, n) {
+function xe(e, t, n) {
   var r = e.length;
   if (r !== t.length) return !1;
-  for (n.push([e, t]); r--;) if (!be(e[r], t[r], n)) return !1;
+  for (n.push([e, t]); r--;) if (!ye(e[r], t[r], n)) return !1;
   return !0;
 }
-function Ce(e, t, n) {
+function Se(e, t, n) {
   if (typeof e.equal == `function`) return (n.push([e, t]), e.equal(t, n));
-  var r = we(e),
-    i = we(t),
+  var r = Ce(e),
+    i = Ce(t),
     a = r.length;
   if (a !== i.length) return !1;
   for (r.sort(), i.sort(); a--;) if (r[a] !== i[a]) return !1;
   for (n.push([e, t]), a = r.length; a--;) {
     var o = r[a];
-    if (!be(e[o], t[o], n)) return !1;
+    if (!ye(e[o], t[o], n)) return !1;
   }
   return !0;
 }
-function we(e) {
+function Ce(e) {
   var t = [];
   for (var n in e) n !== `constructor` && t.push(n);
   return t;
 }
-function Te(e) {
+function we(e) {
   return !!e && typeof e == `object`;
 }
-function Ee(e) {
+function Te(e) {
   var t = Object.prototype.toString.call(e);
-  return t === `[object RegExp]` || t === `[object Date]` || De(e);
+  return t === `[object RegExp]` || t === `[object Date]` || Ee(e);
 }
-function De(e) {
+function Ee(e) {
   return e.$$typeof === Je;
 }
-function Oe(e) {
+function De(e) {
   return Array.isArray(e) ? [] : {};
 }
-function R(e, t) {
-  return !1 !== t.clone && t.isMergeableObject(e) ? z(Oe(e), e, t) : e;
+function z(e, t) {
+  return !1 !== t.clone && t.isMergeableObject(e) ? B(De(e), e, t) : e;
 }
-function ke(e, t, n) {
+function Oe(e, t, n) {
   return e.concat(t).map(function (e) {
-    return R(e, n);
+    return z(e, n);
   });
 }
-function Ae(e, t) {
-  if (!t.customMerge) return z;
+function ke(e, t) {
+  if (!t.customMerge) return B;
   var n = t.customMerge(e);
-  return typeof n == `function` ? n : z;
+  return typeof n == `function` ? n : B;
 }
-function je(e) {
+function Ae(e) {
   return Object.getOwnPropertySymbols
     ? Object.getOwnPropertySymbols(e).filter(function (t) {
         return Object.propertyIsEnumerable.call(e, t);
       })
     : [];
 }
-function Me(e) {
-  return Object.keys(e).concat(je(e));
+function je(e) {
+  return Object.keys(e).concat(Ae(e));
 }
-function Ne(e, t) {
+function Me(e, t) {
   try {
     return t in e;
   } catch {
     return !1;
   }
 }
-function Pe(e, t) {
+function Ne(e, t) {
   return (
-    Ne(e, t) &&
+    Me(e, t) &&
     !(
       Object.hasOwnProperty.call(e, t) && Object.propertyIsEnumerable.call(e, t)
     )
   );
 }
-function Fe(e, t, n) {
+function Pe(e, t, n) {
   var r = {};
   return (
     n.isMergeableObject(e) &&
-      Me(e).forEach(function (t) {
-        r[t] = R(e[t], n);
+      je(e).forEach(function (t) {
+        r[t] = z(e[t], n);
       }),
-    Me(t).forEach(function (i) {
-      Pe(e, i) ||
+    je(t).forEach(function (i) {
+      Ne(e, i) ||
         (r[i] =
-          Ne(e, i) && n.isMergeableObject(t[i])
-            ? Ae(i, n)(e[i], t[i], n)
-            : R(t[i], n));
+          Me(e, i) && n.isMergeableObject(t[i])
+            ? ke(i, n)(e[i], t[i], n)
+            : z(t[i], n));
     }),
     r
   );
 }
-function z(e, t, n) {
-  (((n ||= {}).arrayMerge = n.arrayMerge || ke),
+function B(e, t, n) {
+  (((n ||= {}).arrayMerge = n.arrayMerge || Oe),
     (n.isMergeableObject = n.isMergeableObject || qe),
-    (n.cloneUnlessOtherwiseSpecified = R));
+    (n.cloneUnlessOtherwiseSpecified = z));
   var r = Array.isArray(t);
   return r === Array.isArray(e)
     ? r
       ? n.arrayMerge(e, t, n)
-      : Fe(e, t, n)
-    : R(t, n);
+      : Pe(e, t, n)
+    : z(t, n);
 }
-function B(e) {
+function V(e) {
   var t =
       arguments.length > 1 && arguments[1] !== void 0
         ? arguments[1]
@@ -377,17 +377,17 @@ function B(e) {
       function r(e, n) {
         var a;
         return (
-          O(this, r),
+          k(this, r),
           (a = i.call(this, e, n)),
-          (a.state = t(D({}, n.state))),
-          (a.updateStateProps = a.updateStateProps.bind(P(a))),
+          (a.state = t(O({}, n.state))),
+          (a.updateStateProps = a.updateStateProps.bind(F(a))),
           a
         );
       }
-      M(r, n);
-      var i = F(r);
+      N(r, n);
+      var i = I(r);
       return (
-        k(r, [
+        A(r, [
           {
             key: `componentDidMount`,
             value: function () {
@@ -409,7 +409,7 @@ function B(e) {
           {
             key: `updateStateProps`,
             value: function () {
-              this.setState(t(D({}, this.context.state)));
+              this.setState(t(O({}, this.context.state)));
             },
           },
           {
@@ -418,11 +418,11 @@ function B(e) {
               var t = this,
                 n = this.props,
                 r = n.children,
-                i = N(n, nt),
+                i = P(n, nt),
                 a = Ye(this.state, i, Ve);
-              return E.createElement(
+              return D.createElement(
                 e,
-                j(
+                M(
                   {
                     ref: function (e) {
                       t.instance = e;
@@ -451,19 +451,19 @@ function B(e) {
         ]),
         r
       );
-    })(E.Component);
+    })(D.Component);
   return (
-    A(n, `contextType`, G),
-    A(n, `propTypes`, { children: H.children }),
-    A(n, `defaultProps`, { children: null }),
+    j(n, `contextType`, G),
+    j(n, `propTypes`, { children: U.children }),
+    j(n, `defaultProps`, { children: null }),
     n
   );
 }
-var Ie = `SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED`;
-_e.resetWarningCache = ge;
-var Le = function () {
+var Fe = `SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED`;
+ge.resetWarningCache = he;
+var Ie = function () {
     function e(e, t, n, r, i, a) {
-      if (a !== Ie) {
+      if (a !== Fe) {
         var o = Error(
           "Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types",
         );
@@ -494,20 +494,20 @@ var Le = function () {
       oneOfType: t,
       shape: t,
       exact: t,
-      checkPropTypes: _e,
-      resetWarningCache: ge,
+      checkPropTypes: ge,
+      resetWarningCache: he,
     };
     return ((n.PropTypes = n), n);
   },
-  V = he(function (e) {
-    e.exports = Le();
+  H = me(function (e) {
+    e.exports = Ie();
   }),
-  Re = `loading`,
-  ze = `success`,
-  Be = `error`,
-  H = {
-    children: V.oneOfType([V.arrayOf(V.node), V.node]),
-    direction: V.oneOf([`forward`, `backward`]),
+  Le = `loading`,
+  Re = `success`,
+  ze = `error`,
+  U = {
+    children: H.oneOfType([H.arrayOf(H.node), H.node]),
+    direction: H.oneOf([`forward`, `backward`]),
     height: function (e, t) {
       var n = e[t];
       return e.orientation !== `vertical` ||
@@ -517,7 +517,7 @@ var Le = function () {
             `Missing required property '${t}' when orientation is vertical.  You must supply a number representing the height in pixels`,
           );
     },
-    orientation: V.oneOf([`horizontal`, `vertical`]),
+    orientation: H.oneOf([`horizontal`, `vertical`]),
     isBgImage: function (e, t) {
       return !0 === e[t] && e.tag === `img`
         ? Error(
@@ -526,7 +526,7 @@ var Le = function () {
         : null;
     },
   },
-  U = function (e) {
+  Be = function (e) {
     var t = e.min,
       n = e.max,
       r = e.x;
@@ -566,16 +566,16 @@ var Le = function () {
     function t(e) {
       var r;
       return (
-        O(this, t),
+        k(this, t),
         (r = n.call(this, e)),
-        (r.handleOnClick = r.handleOnClick.bind(P(r))),
+        (r.handleOnClick = r.handleOnClick.bind(F(r))),
         r
       );
     }
-    M(t, e);
-    var n = F(t);
+    N(t, e);
+    var n = I(t);
     return (
-      k(
+      A(
         t,
         [
           {
@@ -610,16 +610,16 @@ var Le = function () {
                   e.totalSlides,
                   e.visibleSlides,
                   e.infinite),
-                i = N(e, Ue),
-                a = I([He.buttonBack, `carousel__back-button`, n]),
+                i = P(e, Ue),
+                a = L([He.buttonBack, `carousel__back-button`, n]),
                 o = t.setDisabled(
                   this.props.disabled,
                   this.props.currentSlide,
                   r,
                 );
-              return E.createElement(
+              return D.createElement(
                 `button`,
-                j(
+                M(
                   {
                     type: `button`,
                     "aria-label": `previous`,
@@ -645,26 +645,26 @@ var Le = function () {
       ),
       t
     );
-  })(E.Component);
-(A(We, `propTypes`, {
-  carouselStore: V.object.isRequired,
-  children: H.children.isRequired,
-  className: V.string,
-  currentSlide: V.number.isRequired,
-  disabled: V.bool,
-  onClick: V.func,
-  step: V.number.isRequired,
-  totalSlides: V.number.isRequired,
-  visibleSlides: V.number.isRequired,
-  infinite: V.bool,
+  })(D.Component);
+(j(We, `propTypes`, {
+  carouselStore: H.object.isRequired,
+  children: U.children.isRequired,
+  className: H.string,
+  currentSlide: H.number.isRequired,
+  disabled: H.bool,
+  onClick: H.func,
+  step: H.number.isRequired,
+  totalSlides: H.number.isRequired,
+  visibleSlides: H.number.isRequired,
+  infinite: H.bool,
 }),
-  A(We, `defaultProps`, {
+  j(We, `defaultProps`, {
     className: null,
     disabled: null,
     onClick: null,
     infinite: !1,
   }));
-var Ge = he(function (e, t) {
+var Ge = me(function (e, t) {
   var n = {}.toString,
     r = typeof window < `u` ? window.Node : Function;
   e.exports = t = function (e) {
@@ -721,7 +721,7 @@ var W = {};
     return (
       e.toString() === t.toString() &&
       W.object(e, t, n) &&
-      be(e.prototype, t.prototype)
+      ye(e.prototype, t.prototype)
     );
   }),
   (W.date = function (e, t) {
@@ -736,24 +736,24 @@ var W = {};
   (W.textnode = function (e, t) {
     return e.textContent === t.textContent;
   }),
-  (W.arguments = W[`bit-array`] = W.array = xe(Se)),
-  (W.object = xe(Ce)));
-var Ke = be,
+  (W.arguments = W[`bit-array`] = W.array = be(xe)),
+  (W.object = be(Se)));
+var Ke = ye,
   qe = function (e) {
-    return Te(e) && !Ee(e);
+    return we(e) && !Te(e);
   },
   Je =
     typeof Symbol == `function` && Symbol.for
       ? Symbol.for(`react.element`)
       : 60103;
-z.all = function (e, t) {
+B.all = function (e, t) {
   if (!Array.isArray(e)) throw Error(`first argument should be an array`);
   return e.reduce(function (e, n) {
-    return z(e, n, t);
+    return B(e, n, t);
   }, {});
 };
-var Ye = z,
-  G = E.createContext(),
+var Ye = B,
+  G = D.createContext(),
   Xe = function e(t) {
     return (
       Object.freeze(t),
@@ -770,7 +770,7 @@ var Ye = z,
   Ze = { masterSpinnerFinished: !1 },
   Qe = (function () {
     function e(t) {
-      (O(this, e),
+      (k(this, e),
         (this.state = Xe(Ye(Ze, t, Ve))),
         (this.subscriptions = []),
         (this.masterSpinnerSubscriptions = {}),
@@ -788,7 +788,7 @@ var Ye = z,
         (this.masterSpinnerError = this.masterSpinnerError.bind(this)));
     }
     return (
-      k(e, [
+      A(e, [
         {
           key: `setStoreState`,
           value: function (e, t) {
@@ -920,7 +920,7 @@ var Ye = z,
     function t(e) {
       var r;
       if (
-        (O(this, t),
+        (k(this, t),
         (r = n.call(this, e)),
         e.isIntrinsicHeight && e.orientation !== `horizontal`)
       )
@@ -944,8 +944,8 @@ var Ye = z,
         orientation: e.orientation,
         playDirection: e.playDirection,
         privateUnDisableAnimation: !1,
-        slideSize: ve(e.totalSlides, e.visibleSlides),
-        slideTraySize: ye(e.totalSlides, e.visibleSlides),
+        slideSize: _e(e.totalSlides, e.visibleSlides),
+        slideTraySize: ve(e.totalSlides, e.visibleSlides),
         step: e.step,
         dragStep: e.dragStep,
         totalSlides: e.totalSlides,
@@ -957,10 +957,10 @@ var Ye = z,
       };
       return ((r.carouselStore = new Qe(i)), r);
     }
-    M(t, e);
-    var n = F(t);
+    N(t, e);
+    var n = I(t);
     return (
-      k(t, [
+      A(t, [
         {
           key: `componentDidUpdate`,
           value: function (e) {
@@ -992,11 +992,11 @@ var Ye = z,
                 ((n.disableAnimation = !0), (n.privateUnDisableAnimation = !0)),
               (this.props.totalSlides === e.totalSlides &&
                 this.props.visibleSlides === e.visibleSlides) ||
-                ((n.slideSize = ve(
+                ((n.slideSize = _e(
                   this.props.totalSlides,
                   this.props.visibleSlides,
                 )),
-                (n.slideTraySize = ye(
+                (n.slideTraySize = ve(
                   this.props.totalSlides,
                   this.props.visibleSlides,
                 ))),
@@ -1046,12 +1046,12 @@ var Ye = z,
                 e.visibleSlides,
                 e.infinite,
                 e.isIntrinsicHeight,
-                N(e, $e)),
-              r = I([`carousel`, this.props.className]);
-            return E.createElement(
+                P(e, $e)),
+              r = L([`carousel`, this.props.className]);
+            return D.createElement(
               t,
-              j({ className: r }, n),
-              E.createElement(
+              M({ className: r }, n),
+              D.createElement(
                 G.Provider,
                 { value: this.carouselStore },
                 this.props.children,
@@ -1062,34 +1062,34 @@ var Ye = z,
       ]),
       t
     );
-  })(E.Component),
+  })(D.Component),
   tt =
-    (A(et, `propTypes`, {
-      children: H.children.isRequired,
-      className: V.string,
-      currentSlide: V.number,
-      disableAnimation: V.bool,
-      disableKeyboard: V.bool,
-      hasMasterSpinner: V.bool,
-      interval: V.number,
-      isPageScrollLocked: V.bool,
-      isPlaying: V.bool,
-      lockOnWindowScroll: V.bool,
-      naturalSlideHeight: V.number.isRequired,
-      naturalSlideWidth: V.number.isRequired,
-      orientation: H.orientation,
-      playDirection: H.direction,
-      step: V.number,
-      dragStep: V.number,
-      tag: V.string,
-      totalSlides: V.number.isRequired,
-      touchEnabled: V.bool,
-      dragEnabled: V.bool,
-      visibleSlides: V.number,
-      infinite: V.bool,
-      isIntrinsicHeight: V.bool,
+    (j(et, `propTypes`, {
+      children: U.children.isRequired,
+      className: H.string,
+      currentSlide: H.number,
+      disableAnimation: H.bool,
+      disableKeyboard: H.bool,
+      hasMasterSpinner: H.bool,
+      interval: H.number,
+      isPageScrollLocked: H.bool,
+      isPlaying: H.bool,
+      lockOnWindowScroll: H.bool,
+      naturalSlideHeight: H.number.isRequired,
+      naturalSlideWidth: H.number.isRequired,
+      orientation: U.orientation,
+      playDirection: U.direction,
+      step: H.number,
+      dragStep: H.number,
+      tag: H.string,
+      totalSlides: H.number.isRequired,
+      touchEnabled: H.bool,
+      dragEnabled: H.bool,
+      visibleSlides: H.number,
+      infinite: H.bool,
+      isIntrinsicHeight: H.bool,
     }),
-    A(et, `defaultProps`, {
+    j(et, `defaultProps`, {
       className: null,
       currentSlide: 0,
       disableAnimation: !1,
@@ -1113,7 +1113,7 @@ var Ye = z,
     et);
 G.Consumer;
 var nt = [`children`],
-  rt = B(We, function (e) {
+  rt = V(We, function (e) {
     return {
       currentSlide: e.currentSlide,
       step: e.step,
@@ -1135,16 +1135,16 @@ var nt = [`children`],
     function t() {
       var e;
       return (
-        O(this, t),
+        k(this, t),
         (e = n.call(this)),
-        (e.handleOnClick = e.handleOnClick.bind(P(e))),
+        (e.handleOnClick = e.handleOnClick.bind(F(e))),
         e
       );
     }
-    M(t, e);
-    var n = F(t);
+    N(t, e);
+    var n = I(t);
     return (
-      k(t, [
+      A(t, [
         {
           key: `handleOnClick`,
           value: function (e) {
@@ -1164,12 +1164,12 @@ var nt = [`children`],
               t = (e.carouselStore, e.className),
               n = e.currentSlide,
               r = e.disabled,
-              i = (e.onClick, e.totalSlides, N(e, at)),
-              a = I([it.buttonFirst, `carousel__first-button`, t]),
+              i = (e.onClick, e.totalSlides, P(e, at)),
+              a = L([it.buttonFirst, `carousel__first-button`, t]),
               o = r === null ? n === 0 : r;
-            return E.createElement(
+            return D.createElement(
               `button`,
-              j(
+              M(
                 {
                   type: `button`,
                   "aria-label": `first`,
@@ -1186,18 +1186,18 @@ var nt = [`children`],
       ]),
       t
     );
-  })(E.Component);
-B(
-  (A(ot, `propTypes`, {
-    carouselStore: V.object.isRequired,
-    children: H.children.isRequired,
-    className: V.string,
-    currentSlide: V.number.isRequired,
-    disabled: V.bool,
-    onClick: V.func,
-    totalSlides: V.number.isRequired,
+  })(D.Component);
+V(
+  (j(ot, `propTypes`, {
+    carouselStore: H.object.isRequired,
+    children: U.children.isRequired,
+    className: H.string,
+    currentSlide: H.number.isRequired,
+    disabled: H.bool,
+    onClick: H.func,
+    totalSlides: H.number.isRequired,
   }),
-  A(ot, `defaultProps`, { className: null, disabled: null, onClick: null }),
+  j(ot, `defaultProps`, { className: null, disabled: null, onClick: null }),
   ot),
   function (e) {
     return { currentSlide: e.currentSlide, totalSlides: e.totalSlides };
@@ -1217,16 +1217,16 @@ var st = { buttonLast: `buttonLast___2yuh0` },
     function t() {
       var e;
       return (
-        O(this, t),
+        k(this, t),
         (e = n.call(this)),
-        (e.handleOnClick = e.handleOnClick.bind(P(e))),
+        (e.handleOnClick = e.handleOnClick.bind(F(e))),
         e
       );
     }
-    M(t, e);
-    var n = F(t);
+    N(t, e);
+    var n = I(t);
     return (
-      k(t, [
+      A(t, [
         {
           key: `handleOnClick`,
           value: function (e) {
@@ -1250,12 +1250,12 @@ var st = { buttonLast: `buttonLast___2yuh0` },
               r = e.disabled,
               i = (e.onClick, e.totalSlides),
               a = e.visibleSlides,
-              o = N(e, ct),
-              s = I([st.buttonLast, `carousel__last-button`, t]),
+              o = P(e, ct),
+              s = L([st.buttonLast, `carousel__last-button`, t]),
               c = r === null ? n >= i - a : r;
-            return E.createElement(
+            return D.createElement(
               `button`,
-              j(
+              M(
                 {
                   type: `button`,
                   "aria-label": `last`,
@@ -1272,19 +1272,19 @@ var st = { buttonLast: `buttonLast___2yuh0` },
       ]),
       t
     );
-  })(E.Component);
-B(
-  (A(lt, `propTypes`, {
-    carouselStore: V.object.isRequired,
-    children: H.children.isRequired,
-    className: V.string,
-    currentSlide: V.number.isRequired,
-    disabled: V.bool,
-    onClick: V.func,
-    totalSlides: V.number.isRequired,
-    visibleSlides: V.number.isRequired,
+  })(D.Component);
+V(
+  (j(lt, `propTypes`, {
+    carouselStore: H.object.isRequired,
+    children: U.children.isRequired,
+    className: H.string,
+    currentSlide: H.number.isRequired,
+    disabled: H.bool,
+    onClick: H.func,
+    totalSlides: H.number.isRequired,
+    visibleSlides: H.number.isRequired,
   }),
-  A(lt, `defaultProps`, { className: null, disabled: null, onClick: null }),
+  j(lt, `defaultProps`, { className: null, disabled: null, onClick: null }),
   lt),
   function (e) {
     return {
@@ -1310,16 +1310,16 @@ var ut = { buttonNext: `buttonNext___2mOCa` },
     function t(e) {
       var r;
       return (
-        O(this, t),
+        k(this, t),
         (r = n.call(this, e)),
-        (r.handleOnClick = r.handleOnClick.bind(P(r))),
+        (r.handleOnClick = r.handleOnClick.bind(F(r))),
         r
       );
     }
-    M(t, e);
-    var n = F(t);
+    N(t, e);
+    var n = I(t);
     return (
-      k(
+      A(
         t,
         [
           {
@@ -1351,12 +1351,12 @@ var ut = { buttonNext: `buttonNext___2mOCa` },
                 a = (e.onClick, e.step, e.totalSlides),
                 o = e.visibleSlides,
                 s = e.infinite,
-                c = N(e, dt),
-                l = I([ut.buttonNext, `carousel__next-button`, n]),
+                c = P(e, dt),
+                l = L([ut.buttonNext, `carousel__next-button`, n]),
                 u = t.setDisabled(i, r, o, a, s);
-              return E.createElement(
+              return D.createElement(
                 `button`,
-                j(
+                M(
                   {
                     type: `button`,
                     "aria-label": `next`,
@@ -1382,21 +1382,21 @@ var ut = { buttonNext: `buttonNext___2mOCa` },
       ),
       t
     );
-  })(E.PureComponent),
-  pt = B(
-    (A(ft, `propTypes`, {
-      carouselStore: V.object.isRequired,
-      children: H.children.isRequired,
-      className: V.string,
-      currentSlide: V.number.isRequired,
-      disabled: V.bool,
-      onClick: V.func,
-      step: V.number.isRequired,
-      totalSlides: V.number.isRequired,
-      visibleSlides: V.number.isRequired,
-      infinite: V.bool,
+  })(D.PureComponent),
+  pt = V(
+    (j(ft, `propTypes`, {
+      carouselStore: H.object.isRequired,
+      children: U.children.isRequired,
+      className: H.string,
+      currentSlide: H.number.isRequired,
+      disabled: H.bool,
+      onClick: H.func,
+      step: H.number.isRequired,
+      totalSlides: H.number.isRequired,
+      visibleSlides: H.number.isRequired,
+      infinite: H.bool,
     }),
-    A(ft, `defaultProps`, {
+    j(ft, `defaultProps`, {
       className: null,
       disabled: null,
       onClick: null,
@@ -1427,16 +1427,16 @@ var ut = { buttonNext: `buttonNext___2mOCa` },
     function t(e) {
       var r;
       return (
-        O(this, t),
+        k(this, t),
         (r = n.call(this, e)),
-        (r.handleOnClick = r.handleOnClick.bind(P(r))),
+        (r.handleOnClick = r.handleOnClick.bind(F(r))),
         r
       );
     }
-    M(t, e);
-    var n = F(t);
+    N(t, e);
+    var n = I(t);
     return (
-      k(t, [
+      A(t, [
         {
           key: `handleOnClick`,
           value: function (e) {
@@ -1455,11 +1455,11 @@ var ut = { buttonNext: `buttonNext___2mOCa` },
               n = e.childrenPlaying,
               r = e.className,
               i = e.isPlaying,
-              a = (e.onClick, N(e, ht)),
-              o = I([mt.buttonNext, `carousel__play-button`, r]);
-            return E.createElement(
+              a = (e.onClick, P(e, ht)),
+              o = L([mt.buttonNext, `carousel__play-button`, r]);
+            return D.createElement(
               `button`,
-              j(
+              M(
                 {
                   type: `button`,
                   "aria-label": `play`,
@@ -1477,18 +1477,18 @@ var ut = { buttonNext: `buttonNext___2mOCa` },
       ]),
       t
     );
-  })(E.PureComponent);
-B(
-  (A(gt, `propTypes`, {
-    carouselStore: V.object.isRequired,
-    children: V.node,
-    childrenPaused: V.node,
-    childrenPlaying: V.node,
-    className: V.string,
-    isPlaying: V.bool.isRequired,
-    onClick: V.func,
+  })(D.PureComponent);
+V(
+  (j(gt, `propTypes`, {
+    carouselStore: H.object.isRequired,
+    children: H.node,
+    childrenPaused: H.node,
+    childrenPlaying: H.node,
+    className: H.string,
+    isPlaying: H.bool.isRequired,
+    onClick: H.func,
   }),
-  A(gt, `defaultProps`, {
+  j(gt, `defaultProps`, {
     children: null,
     childrenPaused: null,
     childrenPlaying: null,
@@ -1517,16 +1517,16 @@ var _t = { dot: `dot___3c3SI` },
     function t(e) {
       var r;
       return (
-        O(this, t),
+        k(this, t),
         (r = n.call(this, e)),
-        (r.handleOnClick = r.handleOnClick.bind(P(r))),
+        (r.handleOnClick = r.handleOnClick.bind(F(r))),
         r
       );
     }
-    M(t, e);
-    var n = F(t);
+    N(t, e);
+    var n = I(t);
     return (
-      k(t, [
+      A(t, [
         {
           key: `handleOnClick`,
           value: function (e) {
@@ -1553,11 +1553,11 @@ var _t = { dot: `dot___3c3SI` },
               i = (e.onClick, e.selected),
               a = e.slide,
               o = (e.totalSlides, e.visibleSlides),
-              s = N(e, vt),
+              s = P(e, vt),
               c = a >= n && a < n + o,
               l = typeof i == `boolean` ? i : c,
               u = typeof r == `boolean` ? r : !0 === c,
-              d = I([
+              d = L([
                 _t.dot,
                 l && _t.dotSelected,
                 `carousel__dot`,
@@ -1565,9 +1565,9 @@ var _t = { dot: `dot___3c3SI` },
                 l && `carousel__dot--selected`,
                 t,
               ]);
-            return E.createElement(
+            return D.createElement(
               `button`,
-              j(
+              M(
                 {
                   "aria-label": `slide dot`,
                   type: `button`,
@@ -1584,21 +1584,21 @@ var _t = { dot: `dot___3c3SI` },
       ]),
       t
     );
-  })(E.Component),
-  bt = B(
-    (A(yt, `propTypes`, {
-      carouselStore: V.object.isRequired,
-      children: H.children,
-      className: V.string,
-      currentSlide: V.number.isRequired,
-      disabled: V.bool,
-      onClick: V.func,
-      selected: V.bool,
-      slide: V.number.isRequired,
-      totalSlides: V.number.isRequired,
-      visibleSlides: V.number.isRequired,
+  })(D.Component),
+  bt = V(
+    (j(yt, `propTypes`, {
+      carouselStore: H.object.isRequired,
+      children: U.children,
+      className: H.string,
+      currentSlide: H.number.isRequired,
+      disabled: H.bool,
+      onClick: H.func,
+      selected: H.bool,
+      slide: H.number.isRequired,
+      totalSlides: H.number.isRequired,
+      visibleSlides: H.number.isRequired,
     }),
-    A(yt, `defaultProps`, {
+    j(yt, `defaultProps`, {
       children: null,
       className: null,
       disabled: null,
@@ -1630,12 +1630,12 @@ var _t = { dot: `dot___3c3SI` },
   ],
   wt = (function (e) {
     function t() {
-      return (O(this, t), n.apply(this, arguments));
+      return (k(this, t), n.apply(this, arguments));
     }
-    M(t, e);
-    var n = F(t);
+    N(t, e);
+    var n = I(t);
     return (
-      k(t, [
+      A(t, [
         {
           key: `renderDots`,
           value: function () {
@@ -1648,19 +1648,19 @@ var _t = { dot: `dot___3c3SI` },
               o = e.renderDots;
             if (o) {
               var s = this.props;
-              return (s.renderDots, o(N(s, St)));
+              return (s.renderDots, o(P(s, St)));
             }
             for (var c = [], l = 0; l < n; l += 1) {
               var u = l >= t && l < t + r,
                 d = a ? l === t : u,
                 f = l >= n - r ? n - r : l;
               c.push(
-                E.createElement(
+                D.createElement(
                   bt,
                   { key: l, slide: f, selected: d, disabled: !!i && d },
-                  E.createElement(
+                  D.createElement(
                     `span`,
-                    { className: I[`carousel__dot-group-dot`] },
+                    { className: L[`carousel__dot-group-dot`] },
                     this.props.dotNumbers && l + 1,
                   ),
                 ),
@@ -1683,11 +1683,11 @@ var _t = { dot: `dot___3c3SI` },
                 e.disableActiveDots,
                 e.showAsSelectedForCurrentSlideOnly,
                 e.renderDots,
-                N(e, Ct)),
-              i = I([xt.DotGroup, `carousel__dot-group`, n]);
-            return E.createElement(
+                P(e, Ct)),
+              i = L([xt.DotGroup, `carousel__dot-group`, n]);
+            return D.createElement(
               `div`,
-              j({ className: i }, r),
+              M({ className: i }, r),
               this.renderDots(),
               t,
             );
@@ -1696,21 +1696,21 @@ var _t = { dot: `dot___3c3SI` },
       ]),
       t
     );
-  })(E.Component);
-B(
-  (A(wt, `propTypes`, {
-    children: H.children,
-    className: V.string,
-    currentSlide: V.number.isRequired,
-    carouselStore: V.object.isRequired,
-    totalSlides: V.number.isRequired,
-    visibleSlides: V.number.isRequired,
-    dotNumbers: V.bool,
-    disableActiveDots: V.bool,
-    showAsSelectedForCurrentSlideOnly: V.bool,
-    renderDots: V.func,
+  })(D.Component);
+V(
+  (j(wt, `propTypes`, {
+    children: U.children,
+    className: H.string,
+    currentSlide: H.number.isRequired,
+    carouselStore: H.object.isRequired,
+    totalSlides: H.number.isRequired,
+    visibleSlides: H.number.isRequired,
+    dotNumbers: H.bool,
+    disableActiveDots: H.bool,
+    showAsSelectedForCurrentSlideOnly: H.bool,
+    renderDots: H.func,
   }),
-  A(wt, `defaultProps`, {
+  j(wt, `defaultProps`, {
     children: null,
     className: null,
     dotNumbers: !1,
@@ -1746,19 +1746,19 @@ var K = { image: `image___xtQGH` },
     function t(e) {
       var r;
       return (
-        O(this, t),
+        k(this, t),
         (r = n.call(this, e)),
-        (r.state = { imageStatus: Re }),
-        (r.handleImageLoad = r.handleImageLoad.bind(P(r))),
-        (r.handleImageError = r.handleImageError.bind(P(r))),
+        (r.state = { imageStatus: Le }),
+        (r.handleImageLoad = r.handleImageLoad.bind(F(r))),
+        (r.handleImageError = r.handleImageError.bind(F(r))),
         (r.image = null),
         r
       );
     }
-    M(t, e);
-    var n = F(t);
+    N(t, e);
+    var n = I(t);
     return (
-      k(
+      A(
         t,
         [
           {
@@ -1789,7 +1789,7 @@ var K = { image: `image___xtQGH` },
             key: `initImage`,
             value: function () {
               if (
-                (this.setState({ imageStatus: Re }),
+                (this.setState({ imageStatus: Le }),
                 (this.image = document.createElement(`img`)),
                 this.image.addEventListener(`load`, this.handleImageLoad, !1),
                 this.image.addEventListener(`error`, this.handleImageError, !1),
@@ -1805,7 +1805,7 @@ var K = { image: `image___xtQGH` },
           {
             key: `handleImageLoad`,
             value: function (e) {
-              (this.setState({ imageStatus: ze }),
+              (this.setState({ imageStatus: Re }),
                 this.props.hasMasterSpinner &&
                   this.props.carouselStore.masterSpinnerSuccess(this.props.src),
                 this.props.onLoad && this.props.onLoad(e));
@@ -1814,7 +1814,7 @@ var K = { image: `image___xtQGH` },
           {
             key: `handleImageError`,
             value: function (e) {
-              (this.setState({ imageStatus: Be }),
+              (this.setState({ imageStatus: ze }),
                 this.props.hasMasterSpinner &&
                   this.props.carouselStore.masterSpinnerError(this.props.src),
                 this.props.onError && this.props.onError(e));
@@ -1838,7 +1838,7 @@ var K = { image: `image___xtQGH` },
             key: `renderLoading`,
             value: function (e) {
               var t = this.tempTag(),
-                n = I([
+                n = L([
                   K.image,
                   K.imageLoading,
                   `carousel__image`,
@@ -1846,9 +1846,9 @@ var K = { image: `image___xtQGH` },
                   `carousel__image--loading`,
                   this.props.className,
                 ]);
-              return E.createElement(
+              return D.createElement(
                 t,
-                j({ className: n }, e),
+                M({ className: n }, e),
                 this.customRender(`renderLoading`),
               );
             },
@@ -1857,7 +1857,7 @@ var K = { image: `image___xtQGH` },
             key: `renderError`,
             value: function (e) {
               var t = this.tempTag(),
-                n = I([
+                n = L([
                   K.image,
                   K.imageError,
                   `carousel__image`,
@@ -1865,9 +1865,9 @@ var K = { image: `image___xtQGH` },
                   `carousel__image--error`,
                   this.props.className,
                 ]);
-              return E.createElement(
+              return D.createElement(
                 t,
-                j({ className: n }, e),
+                M({ className: n }, e),
                 this.customRender(`renderError`),
               );
             },
@@ -1878,27 +1878,27 @@ var K = { image: `image___xtQGH` },
               var t = this.props,
                 n = t.style,
                 r = t.tag,
-                i = I([
+                i = L([
                   K.image,
                   `carousel__image`,
                   this.props.isBgImage && `carousel__image--with-background`,
                   `carousel__image--success`,
                   this.props.className,
                 ]),
-                a = j({}, n),
+                a = M({}, n),
                 o = e;
               if (r !== `img`) {
                 var s = e.src;
                 (e.alt,
-                  (o = N(e, Tt)),
-                  (a = j({}, n, {
+                  (o = P(e, Tt)),
+                  (a = M({}, n, {
                     backgroundImage: `url("${s}")`,
                     backgroundSize: `cover`,
                   })));
               }
-              return E.createElement(
+              return D.createElement(
                 r,
-                j({ className: i, style: a }, o),
+                M({ className: i, style: a }, o),
                 this.props.children,
               );
             },
@@ -1919,13 +1919,13 @@ var K = { image: `image___xtQGH` },
                   e.renderLoading,
                   e.style,
                   e.tag,
-                  N(e, Et));
+                  P(e, Et));
               switch (this.state.imageStatus) {
-                case Re:
+                case Le:
                   return this.renderLoading(t);
-                case ze:
+                case Re:
                   return this.renderSuccess(t);
-                case Be:
+                case ze:
                   return this.renderError(t);
                 default:
                   throw Error(`unknown value for this.state.imageStatus`);
@@ -1952,23 +1952,23 @@ var K = { image: `image___xtQGH` },
       ),
       t
     );
-  })(E.Component);
-(A(Dt, `propTypes`, {
-  alt: V.string,
-  carouselStore: V.object.isRequired,
-  children: H.children,
-  className: V.string,
-  hasMasterSpinner: V.bool.isRequired,
-  isBgImage: H.isBgImage,
-  onError: V.func,
-  onLoad: V.func,
-  renderError: V.func,
-  renderLoading: V.func,
-  src: V.string.isRequired,
-  style: V.object,
-  tag: V.string,
+  })(D.Component);
+(j(Dt, `propTypes`, {
+  alt: H.string,
+  carouselStore: H.object.isRequired,
+  children: U.children,
+  className: H.string,
+  hasMasterSpinner: H.bool.isRequired,
+  isBgImage: U.isBgImage,
+  onError: H.func,
+  onLoad: H.func,
+  renderError: H.func,
+  renderLoading: H.func,
+  src: H.string.isRequired,
+  style: H.object,
+  tag: H.string,
 }),
-  A(Dt, `defaultProps`, {
+  j(Dt, `defaultProps`, {
     alt: ``,
     children: null,
     className: null,
@@ -1980,36 +1980,36 @@ var K = { image: `image___xtQGH` },
     style: null,
     tag: `img`,
   }));
-var Ot = B(Dt, function (e) {
+var Ot = V(Dt, function (e) {
     return { hasMasterSpinner: e.hasMasterSpinner, orientation: e.orientation };
   }),
   kt = { spinner: `spinner___27VUp`, spin: `spin___S3UuE` },
   At = [`className`],
   jt = (function (e) {
     function t() {
-      return (O(this, t), n.apply(this, arguments));
+      return (k(this, t), n.apply(this, arguments));
     }
-    M(t, e);
-    var n = F(t);
+    N(t, e);
+    var n = I(t);
     return (
-      k(t, [
+      A(t, [
         {
           key: `render`,
           value: function () {
             var e = this.props,
               t = e.className,
-              n = N(e, At),
-              r = I([kt.spinner, `carousel__spinner`, t]);
-            return E.createElement(`div`, j({ className: r }, n));
+              n = P(e, At),
+              r = L([kt.spinner, `carousel__spinner`, t]);
+            return D.createElement(`div`, M({ className: r }, n));
           },
         },
       ]),
       t
     );
-  })(E.PureComponent),
+  })(D.PureComponent),
   Mt =
-    (A(jt, `propTypes`, { className: V.string }),
-    A(jt, `defaultProps`, { className: null }),
+    (j(jt, `propTypes`, { className: H.string }),
+    j(jt, `defaultProps`, { className: null }),
     jt),
   q = {
     container: `container___2O72F`,
@@ -2036,12 +2036,12 @@ var Ot = B(Dt, function (e) {
   Pt,
   Ft = 2,
   It = 3;
-B(
+V(
   ((Pt = (function (e) {
     function t(e) {
       var r;
       return (
-        O(this, t),
+        k(this, t),
         (r = n.call(this, e)),
         (r.state = {
           isImageLoading: !0,
@@ -2053,21 +2053,21 @@ B(
           scale: 1,
         }),
         (r.tpCache = {}),
-        (r.handleImageComplete = r.handleImageComplete.bind(P(r))),
-        (r.handleImageLoadError = r.handleImageLoadError.bind(P(r))),
-        (r.handleOnMouseMove = r.handleOnMouseMove.bind(P(r))),
-        (r.handleOnMouseOut = r.handleOnMouseOut.bind(P(r))),
-        (r.handleOnMouseOver = r.handleOnMouseOver.bind(P(r))),
-        (r.handleOnTouchEnd = r.handleOnTouchEnd.bind(P(r))),
-        (r.handleOnTouchMove = r.handleOnTouchMove.bind(P(r))),
-        (r.handleOnTouchStart = r.handleOnTouchStart.bind(P(r))),
+        (r.handleImageComplete = r.handleImageComplete.bind(F(r))),
+        (r.handleImageLoadError = r.handleImageLoadError.bind(F(r))),
+        (r.handleOnMouseMove = r.handleOnMouseMove.bind(F(r))),
+        (r.handleOnMouseOut = r.handleOnMouseOut.bind(F(r))),
+        (r.handleOnMouseOver = r.handleOnMouseOver.bind(F(r))),
+        (r.handleOnTouchEnd = r.handleOnTouchEnd.bind(F(r))),
+        (r.handleOnTouchMove = r.handleOnTouchMove.bind(F(r))),
+        (r.handleOnTouchStart = r.handleOnTouchStart.bind(F(r))),
         r
       );
     }
-    M(t, e);
-    var n = F(t);
+    N(t, e);
+    var n = I(t);
     return (
-      k(
+      A(
         t,
         [
           {
@@ -2117,8 +2117,8 @@ B(
             key: `handleOnMouseMove`,
             value: function (e) {
               if (!this.state.isZooming) {
-                var t = L((e.nativeEvent.offsetX / e.target.offsetWidth) * 100),
-                  n = L((e.nativeEvent.offsetY / e.target.offsetHeight) * 100);
+                var t = R((e.nativeEvent.offsetX / e.target.offsetWidth) * 100),
+                  n = R((e.nativeEvent.offsetY / e.target.offsetHeight) * 100);
                 this.setState({ x: t, y: n });
               }
             },
@@ -2128,7 +2128,7 @@ B(
             value: function (e) {
               var t = this;
               this.props.isPinchZoomEnabled &&
-                (le(e.targetTouches).forEach(function (e) {
+                (ce(e.targetTouches).forEach(function (e) {
                   t.tpCache[e.identifier] = {
                     clientX: e.clientX,
                     clientY: e.clientY,
@@ -2147,7 +2147,7 @@ B(
               var n = this;
               if (this.state.isZooming) {
                 e.persist();
-                var r = le(e.targetTouches)
+                var r = ce(e.targetTouches)
                   .filter(function (e) {
                     return n.tpCache[e.identifier];
                   })
@@ -2163,8 +2163,8 @@ B(
                       x2: this.tpCache[o].clientX,
                       y2: this.tpCache[o].clientY,
                     };
-                  s.distance = t.distanceBetweenTwoTouches(D({}, s));
-                  var c = t.midpointBetweenTwoTouches(D({}, s));
+                  s.distance = t.distanceBetweenTwoTouches(O({}, s));
+                  var c = t.midpointBetweenTwoTouches(O({}, s));
                   ((s.cx = c.x), (s.cy = c.y));
                   var l = {
                     x1: r[0].clientX,
@@ -2172,25 +2172,25 @@ B(
                     x2: r[1].clientX,
                     y2: r[1].clientY,
                   };
-                  l.distance = t.distanceBetweenTwoTouches(D({}, l));
-                  var u = t.midpointBetweenTwoTouches(D({}, l));
+                  l.distance = t.distanceBetweenTwoTouches(O({}, l));
+                  var u = t.midpointBetweenTwoTouches(O({}, l));
                   ((l.cx = u.x), (l.cy = u.y));
-                  var d = L(
-                      U({
+                  var d = R(
+                      Be({
                         min: 0,
                         max: 100,
                         x: ((l.cx - i.left) / i.width) * 100,
                       }),
                     ),
-                    f = L(
-                      U({
+                    f = R(
+                      Be({
                         min: 0,
                         max: 100,
                         x: ((l.cy - i.top) / i.height) * 100,
                       }),
                     ),
                     p = function (e) {
-                      return U({
+                      return Be({
                         min: 1,
                         max: It,
                         x: e.scale + (l.distance - s.distance) / 100,
@@ -2208,7 +2208,7 @@ B(
             value: function (e) {
               var t = this;
               this.props.isPinchZoomEnabled &&
-                (le(e.changedTouches).forEach(function (e) {
+                (ce(e.changedTouches).forEach(function (e) {
                   delete t.tpCache[e.identifier];
                 }),
                 Object.keys(this.tpCache).length === 0 &&
@@ -2220,16 +2220,16 @@ B(
             value: function () {
               if (this.state.isImageLoading) {
                 var e = this.props.spinner;
-                return E.createElement(
+                return D.createElement(
                   `div`,
                   {
-                    className: I([
+                    className: L([
                       q.imageLoadingSpinnerContainer,
                       `carousel__image-loading-spinner-container`,
                     ]),
                   },
                   e && e(),
-                  !e && E.createElement(Mt, null),
+                  !e && D.createElement(Mt, null),
                 );
               }
               return null;
@@ -2248,10 +2248,10 @@ B(
                 s = (e.isPinchZoomEnabled, e.spinner, e.src),
                 c = e.srcZoomed,
                 l = e.tag,
-                u = N(e, Nt),
-                d = I([q.container, i]),
-                f = I([q.image, `carousel__zoom-image`, a]),
-                p = I([
+                u = P(e, Nt),
+                d = L([q.container, i]),
+                f = L([q.image, `carousel__zoom-image`, a]),
+                p = L([
                   q.overlay,
                   `carousel__zoom-image-overlay`,
                   this.state.isHovering && q.hover,
@@ -2267,12 +2267,12 @@ B(
                 (this.state.isHovering || this.state.isZooming) &&
                   ((m.transformOrigin = `${this.state.x} ${this.state.y}`),
                   (m.transform = `scale(${this.state.scale})`)),
-                E.createElement(
+                D.createElement(
                   l,
-                  j({ className: d }, u),
-                  E.createElement(
+                  M({ className: d }, u),
+                  D.createElement(
                     Ot,
-                    j(
+                    M(
                       {
                         alt: t,
                         className: f,
@@ -2284,7 +2284,7 @@ B(
                       n,
                     ),
                   ),
-                  E.createElement(Ot, {
+                  D.createElement(Ot, {
                     className: p,
                     tag: `div`,
                     src: c || s,
@@ -2328,24 +2328,24 @@ B(
       ),
       t
     );
-  })(E.Component)),
-  A(Pt, `propTypes`, {
-    alt: V.string,
-    bgImageProps: V.object,
-    bgImageTag: V.string,
-    carouselStore: V.object.isRequired,
-    className: V.string,
-    imageClassName: V.string,
-    overlayClassName: V.string,
-    spinner: V.func,
-    onLoad: V.func,
-    onError: V.func,
-    src: V.string.isRequired,
-    srcZoomed: V.string,
-    tag: V.string,
-    isPinchZoomEnabled: V.bool,
+  })(D.Component)),
+  j(Pt, `propTypes`, {
+    alt: H.string,
+    bgImageProps: H.object,
+    bgImageTag: H.string,
+    carouselStore: H.object.isRequired,
+    className: H.string,
+    imageClassName: H.string,
+    overlayClassName: H.string,
+    spinner: H.func,
+    onLoad: H.func,
+    onError: H.func,
+    src: H.string.isRequired,
+    srcZoomed: H.string,
+    tag: H.string,
+    isPinchZoomEnabled: H.bool,
   }),
-  A(Pt, `defaultProps`, {
+  j(Pt, `defaultProps`, {
     alt: void 0,
     bgImageProps: {},
     bgImageTag: `div`,
@@ -2397,18 +2397,18 @@ var Lt = {
     function t(e) {
       var r;
       return (
-        O(this, t),
+        k(this, t),
         (r = n.call(this, e)),
-        (r.handleOnFocus = r.handleOnFocus.bind(P(r))),
-        (r.handleOnBlur = r.handleOnBlur.bind(P(r))),
+        (r.handleOnFocus = r.handleOnFocus.bind(F(r))),
+        (r.handleOnBlur = r.handleOnBlur.bind(F(r))),
         (r.state = { focused: !1 }),
         r
       );
     }
-    M(t, e);
-    var n = F(t);
+    N(t, e);
+    var n = I(t);
     return (
-      k(t, [
+      A(t, [
         {
           key: `isVisible`,
           value: function () {
@@ -2443,7 +2443,7 @@ var Lt = {
           key: `renderFocusRing`,
           value: function () {
             return this.state.focused
-              ? E.createElement(`div`, {
+              ? D.createElement(`div`, {
                   className: [Lt.focusRing, `carousel__slide-focus-ring`].join(
                     ` `,
                   ),
@@ -2470,19 +2470,19 @@ var Lt = {
               p = t.tag,
               m = t.totalSlides,
               h = (t.visibleSlides, t.isIntrinsicHeight),
-              g = N(t, Rt),
+              g = P(t, Rt),
               _ = {};
             u === `horizontal`
-              ? ((_.width = L(d)), (_.paddingBottom = L((100 * c) / (l * m))))
-              : ((_.width = L(100)), (_.paddingBottom = L((100 * c) / l)));
+              ? ((_.width = R(d)), (_.paddingBottom = R((100 * c) / (l * m))))
+              : ((_.width = R(100)), (_.paddingBottom = R((100 * c) / l)));
             var v = {};
             h &&
               (u === `horizontal` ? (_.height = `unset`) : (_.width = `unset`),
               (_.paddingBottom = `unset`),
               (v.position = `unset`));
-            var y = j({}, _, f),
+            var y = M({}, _, f),
               b = this.isVisible(),
-              x = I([
+              x = L([
                 Lt.slide,
                 u === `horizontal` && Lt.slideHorizontal,
                 `carousel__slide`,
@@ -2493,10 +2493,10 @@ var Lt = {
                 !b && `carousel__slide--hidden`,
                 r,
               ]),
-              S = I([Lt.slideInner, `carousel__inner-slide`, o]);
-            return E.createElement(
+              S = L([Lt.slideInner, `carousel__inner-slide`, o]);
+            return D.createElement(
               p,
-              j(
+              M(
                 {
                   ref: function (t) {
                     e.tagRef = t;
@@ -2511,7 +2511,7 @@ var Lt = {
                 },
                 g,
               ),
-              E.createElement(
+              D.createElement(
                 s,
                 {
                   ref: function (t) {
@@ -2529,33 +2529,33 @@ var Lt = {
       ]),
       t
     );
-  })(E.PureComponent),
-  Bt = B(
-    (A(zt, `propTypes`, {
-      ariaLabel: V.string,
-      carouselStore: V.object,
-      children: H.children,
-      className: V.string,
-      classNameHidden: V.string,
-      classNameVisible: V.string,
-      currentSlide: V.number.isRequired,
-      index: V.number.isRequired,
-      innerClassName: V.string,
-      innerTag: V.string,
-      naturalSlideHeight: V.number.isRequired,
-      naturalSlideWidth: V.number.isRequired,
-      onBlur: V.func,
-      onFocus: V.func,
-      orientation: H.orientation.isRequired,
-      slideSize: V.number.isRequired,
-      role: V.string,
-      style: V.object,
-      tag: V.string,
-      totalSlides: V.number.isRequired,
-      visibleSlides: V.number.isRequired,
-      isIntrinsicHeight: V.bool,
+  })(D.PureComponent),
+  Bt = V(
+    (j(zt, `propTypes`, {
+      ariaLabel: H.string,
+      carouselStore: H.object,
+      children: U.children,
+      className: H.string,
+      classNameHidden: H.string,
+      classNameVisible: H.string,
+      currentSlide: H.number.isRequired,
+      index: H.number.isRequired,
+      innerClassName: H.string,
+      innerTag: H.string,
+      naturalSlideHeight: H.number.isRequired,
+      naturalSlideWidth: H.number.isRequired,
+      onBlur: H.func,
+      onFocus: H.func,
+      orientation: U.orientation.isRequired,
+      slideSize: H.number.isRequired,
+      role: H.string,
+      style: H.object,
+      tag: H.string,
+      totalSlides: H.number.isRequired,
+      visibleSlides: H.number.isRequired,
+      isIntrinsicHeight: H.bool,
     }),
-    A(zt, `defaultProps`, {
+    j(zt, `defaultProps`, {
       ariaLabel: `slide`,
       carouselStore: null,
       children: null,
@@ -2587,10 +2587,10 @@ var Lt = {
   ),
   Vt = (function () {
     function e() {
-      O(this, e);
+      k(this, e);
     }
     return (
-      k(
+      A(
         e,
         [
           {
@@ -2694,23 +2694,23 @@ var Lt = {
     function t(e) {
       var r;
       return (
-        O(this, t),
+        k(this, t),
         (r = n.call(this, e)),
-        (r.getSliderRef = r.getSliderRef.bind(P(r))),
-        (r.handleDocumentScroll = r.handleDocumentScroll.bind(P(r))),
-        (r.handleOnClickCapture = r.handleOnClickCapture.bind(P(r))),
-        (r.handleOnKeyDown = r.handleOnKeyDown.bind(P(r))),
-        (r.handleOnMouseDown = r.handleOnMouseDown.bind(P(r))),
-        (r.handleOnMouseMove = r.handleOnMouseMove.bind(P(r))),
-        (r.handleOnMouseUp = r.handleOnMouseUp.bind(P(r))),
-        (r.handleOnTouchCancel = r.handleOnTouchCancel.bind(P(r))),
-        (r.handleOnTouchEnd = r.handleOnTouchEnd.bind(P(r))),
-        (r.handleOnTouchMove = r.handleOnTouchMove.bind(P(r))),
-        (r.handleOnTouchStart = r.handleOnTouchStart.bind(P(r))),
-        (r.playBackward = r.playBackward.bind(P(r))),
-        (r.playForward = r.playForward.bind(P(r))),
-        (r.callCallback = r.callCallback.bind(P(r))),
-        (r.blockWindowScroll = r.blockWindowScroll.bind(P(r))),
+        (r.getSliderRef = r.getSliderRef.bind(F(r))),
+        (r.handleDocumentScroll = r.handleDocumentScroll.bind(F(r))),
+        (r.handleOnClickCapture = r.handleOnClickCapture.bind(F(r))),
+        (r.handleOnKeyDown = r.handleOnKeyDown.bind(F(r))),
+        (r.handleOnMouseDown = r.handleOnMouseDown.bind(F(r))),
+        (r.handleOnMouseMove = r.handleOnMouseMove.bind(F(r))),
+        (r.handleOnMouseUp = r.handleOnMouseUp.bind(F(r))),
+        (r.handleOnTouchCancel = r.handleOnTouchCancel.bind(F(r))),
+        (r.handleOnTouchEnd = r.handleOnTouchEnd.bind(F(r))),
+        (r.handleOnTouchMove = r.handleOnTouchMove.bind(F(r))),
+        (r.handleOnTouchStart = r.handleOnTouchStart.bind(F(r))),
+        (r.playBackward = r.playBackward.bind(F(r))),
+        (r.playForward = r.playForward.bind(F(r))),
+        (r.callCallback = r.callCallback.bind(F(r))),
+        (r.blockWindowScroll = r.blockWindowScroll.bind(F(r))),
         (r.state = {
           cancelNextClick: !1,
           deltaX: 0,
@@ -2730,10 +2730,10 @@ var Lt = {
         r
       );
     }
-    M(t, e);
-    var n = F(t);
+    N(t, e);
+    var n = I(t);
     return (
-      k(
+      A(
         t,
         [
           {
@@ -3124,7 +3124,7 @@ var Lt = {
                 r =
                   this.props.totalSlides -
                   Math.min(this.props.totalSlides, this.props.visibleSlides),
-                i = U({ min: 0, max: r, x: this.props.currentSlide + n });
+                i = Be({ min: 0, max: r, x: this.props.currentSlide + n });
               (this.props.infinite &&
                 (this.props.currentSlide >= r && n > 0 && (i = 0),
                 this.props.currentSlide === 0 && n < 0 && (i = r)),
@@ -3165,16 +3165,16 @@ var Lt = {
               return t && !n
                 ? (typeof this.props.onMasterSpinner == `function` &&
                     this.props.onMasterSpinner(),
-                  E.createElement(
+                  D.createElement(
                     `div`,
                     {
-                      className: I([
+                      className: L([
                         J.masterSpinnerContainer,
                         `carousel__master-spinner-container`,
                       ]),
                     },
                     r && r(),
-                    !r && E.createElement(Mt, null),
+                    !r && D.createElement(Mt, null),
                   ))
                 : null;
             },
@@ -3213,15 +3213,15 @@ var Lt = {
                 v = t.trayTag,
                 y = t.visibleSlides,
                 b = t.isIntrinsicHeight,
-                x = N(t, Ht),
-                S = j({}, h),
+                x = P(t, Ht),
+                S = M({}, h),
                 C = {};
               f === `vertical` &&
                 ((C.height = 0),
-                (C.paddingBottom = L((100 * u * y) / d)),
-                (C.width = L(100)));
+                (C.paddingBottom = R((100 * u * y) / d)),
+                (C.width = R(100)));
               var w = {},
-                T = L(p * c * -1);
+                T = R(p * c * -1);
               ((this.state.isBeingTouchDragged ||
                 this.state.isBeingMouseDragged ||
                 l) &&
@@ -3229,12 +3229,12 @@ var Lt = {
                 b && ((w.display = `flex`), (w.alignItems = `stretch`)),
                 f === `vertical`
                   ? ((w.transform = `translateY(${T}) translateY(${this.state.deltaY}px)`),
-                    (w.width = L(100)),
+                    (w.width = R(100)),
                     (w.flexDirection = `column`))
-                  : ((w.width = L(m)),
+                  : ((w.width = R(m)),
                     (w.transform = `translateX(${T}) translateX(${this.state.deltaX}px)`),
                     (w.flexDirection = `row`)));
-              var ee = I([
+              var E = L([
                   f === `vertical` ? J.verticalSlider : J.horizontalSlider,
                   !g && J.touchDisabled,
                   `carousel__slider`,
@@ -3243,7 +3243,7 @@ var Lt = {
                     : `carousel__slider--horizontal`,
                   i,
                 ]),
-                te = I([
+                ee = L([
                   J.sliderTrayWrap,
                   `carousel__slider-tray-wrapper`,
                   f === `vertical`
@@ -3254,7 +3254,7 @@ var Lt = {
                     : `carousel__slider-tray-wrap--horizontal`,
                   s,
                 ]),
-                ne = I([
+                te = L([
                   J.sliderTray,
                   a || J.sliderAnimation,
                   `carousel__slider-tray`,
@@ -3264,7 +3264,7 @@ var Lt = {
                     : `carousel__slider-tray--horizontal`,
                   o,
                 ]),
-                D =
+                O =
                   (x.dragStep,
                   x.step,
                   x.infinite,
@@ -3272,8 +3272,8 @@ var Lt = {
                   x.preventingVerticalScroll,
                   x.horizontalPixelThreshold,
                   x.verticalPixelThreshold,
-                  N(x, Ut)),
-                O =
+                  P(x, Ut)),
+                k =
                   (_.className,
                   _.onClickCapture,
                   _.onMouseDown,
@@ -3283,32 +3283,32 @@ var Lt = {
                   _.onTouchStart,
                   _.ref,
                   _.style,
-                  N(_, Wt));
-              return E.createElement(
+                  P(_, Wt));
+              return D.createElement(
                 `div`,
-                j(
+                M(
                   {
                     ref: function (t) {
                       e.sliderElement = t;
                     },
-                    className: ee,
+                    className: E,
                     "aria-live": `polite`,
                     "aria-label": n,
                     role: this.props.role,
                     style: S,
                     onKeyDown: this.handleOnKeyDown,
                   },
-                  D,
+                  O,
                 ),
-                E.createElement(
+                D.createElement(
                   `div`,
-                  { className: te, style: C },
-                  E.createElement(
+                  { className: ee, style: C },
+                  D.createElement(
                     v,
-                    j(
+                    M(
                       {
                         ref: this.getSliderRef,
-                        className: ne,
+                        className: te,
                         style: w,
                         onTouchStart: this.handleOnTouchStart,
                         onTouchMove: this.handleOnTouchMove,
@@ -3317,7 +3317,7 @@ var Lt = {
                         onMouseDown: this.handleOnMouseDown,
                         onClickCapture: this.handleOnClickCapture,
                       },
-                      O,
+                      k,
                     ),
                     r,
                   ),
@@ -3350,62 +3350,62 @@ var Lt = {
       ),
       t
     );
-  })(E.Component),
-  Kt = B(
-    (A(Gt, `propTypes`, {
-      ariaLabel: V.string,
-      carouselStore: V.object.isRequired,
-      children: V.node.isRequired,
-      className: V.string,
-      classNameAnimation: V.string,
-      classNameTray: V.string,
-      classNameTrayWrap: V.string,
-      currentSlide: V.number.isRequired,
-      disableAnimation: V.bool,
-      disableKeyboard: V.bool,
-      dragEnabled: V.bool.isRequired,
-      dragStep: V.number,
-      hasMasterSpinner: V.bool.isRequired,
-      infinite: V.bool,
-      interval: V.number.isRequired,
-      isPageScrollLocked: V.bool.isRequired,
-      isPlaying: V.bool.isRequired,
-      lockOnWindowScroll: V.bool.isRequired,
-      preventVerticalScrollOnTouch: V.bool,
-      horizontalPixelThreshold: V.number,
-      verticalPixelThreshold: V.number,
-      masterSpinnerFinished: V.bool.isRequired,
-      moveThreshold: V.number,
-      naturalSlideHeight: V.number.isRequired,
-      naturalSlideWidth: V.number.isRequired,
-      onMasterSpinner: V.func,
-      orientation: H.orientation.isRequired,
-      playDirection: H.direction.isRequired,
-      privateUnDisableAnimation: V.bool,
-      role: V.string,
-      slideSize: V.number.isRequired,
-      slideTraySize: V.number.isRequired,
-      spinner: V.func,
-      step: V.number.isRequired,
-      style: V.object,
-      totalSlides: V.number.isRequired,
-      touchEnabled: V.bool.isRequired,
-      trayProps: V.shape({
-        className: V.string,
-        onClickCapture: V.func,
-        onMouseDown: V.func,
-        onTouchCancel: V.func,
-        onTouchEnd: V.func,
-        onTouchMove: V.func,
-        onTouchStart: V.func,
-        ref: V.shape({}),
-        style: V.string,
+  })(D.Component),
+  Kt = V(
+    (j(Gt, `propTypes`, {
+      ariaLabel: H.string,
+      carouselStore: H.object.isRequired,
+      children: H.node.isRequired,
+      className: H.string,
+      classNameAnimation: H.string,
+      classNameTray: H.string,
+      classNameTrayWrap: H.string,
+      currentSlide: H.number.isRequired,
+      disableAnimation: H.bool,
+      disableKeyboard: H.bool,
+      dragEnabled: H.bool.isRequired,
+      dragStep: H.number,
+      hasMasterSpinner: H.bool.isRequired,
+      infinite: H.bool,
+      interval: H.number.isRequired,
+      isPageScrollLocked: H.bool.isRequired,
+      isPlaying: H.bool.isRequired,
+      lockOnWindowScroll: H.bool.isRequired,
+      preventVerticalScrollOnTouch: H.bool,
+      horizontalPixelThreshold: H.number,
+      verticalPixelThreshold: H.number,
+      masterSpinnerFinished: H.bool.isRequired,
+      moveThreshold: H.number,
+      naturalSlideHeight: H.number.isRequired,
+      naturalSlideWidth: H.number.isRequired,
+      onMasterSpinner: H.func,
+      orientation: U.orientation.isRequired,
+      playDirection: U.direction.isRequired,
+      privateUnDisableAnimation: H.bool,
+      role: H.string,
+      slideSize: H.number.isRequired,
+      slideTraySize: H.number.isRequired,
+      spinner: H.func,
+      step: H.number.isRequired,
+      style: H.object,
+      totalSlides: H.number.isRequired,
+      touchEnabled: H.bool.isRequired,
+      trayProps: H.shape({
+        className: H.string,
+        onClickCapture: H.func,
+        onMouseDown: H.func,
+        onTouchCancel: H.func,
+        onTouchEnd: H.func,
+        onTouchMove: H.func,
+        onTouchStart: H.func,
+        ref: H.shape({}),
+        style: H.string,
       }),
-      trayTag: V.string,
-      visibleSlides: V.number,
-      isIntrinsicHeight: V.bool,
+      trayTag: H.string,
+      visibleSlides: H.number,
+      isIntrinsicHeight: H.bool,
     }),
-    A(Gt, `defaultProps`, {
+    j(Gt, `defaultProps`, {
       ariaLabel: `slider`,
       className: null,
       classNameAnimation: null,
@@ -3471,29 +3471,29 @@ var Lt = {
   en = new Set();
 function tn() {
   if ($t === void 0) {
-    let e = x(Qt);
+    let e = b(Qt);
     $t = !e || e.toLowerCase() === `true`;
   }
   return $t;
 }
 function nn(e) {
-  (v(Qt, String(e), 3650), ($t = e), en.forEach((e) => e()));
+  (y(Qt, String(e), 3650), ($t = e), en.forEach((e) => e()));
 }
 function rn(e) {
   return (en.add(e), () => en.delete(e));
 }
 function an() {
-  return [E.useSyncExternalStore(rn, tn, () => !0), nn];
+  return [D.useSyncExternalStore(rn, tn, () => !0), nn];
 }
 function on(e) {
   let [t, n] = an();
   return (0, Y.jsx)(`div`, {
     className: d(Zt, e.bPhoneOnly && `fvIP8xIxKbo-`),
-    children: (0, Y.jsx)(b, {
+    children: (0, Y.jsx)(C, {
       className: Xt,
       controlled: !0,
       checked: t,
-      label: T(`#SaleTrailerCarousel_AutoAdvanceEnabled`),
+      label: g(`#SaleTrailerCarousel_AutoAdvanceEnabled`),
       onChange: n,
     }),
   });
@@ -3512,9 +3512,9 @@ function cn(e) {
     } = e,
     [u] = an(),
     f = r === void 0 ? sn : r,
-    [p, m] = E.useState(f),
+    [p, m] = D.useState(f),
     h = s !== void 0,
-    _ = ln(s);
+    g = ln(s);
   (o(
     () => {
       let e = p - 30;
@@ -3524,13 +3524,13 @@ function cn(e) {
     [f],
     a && u && !h && f > 0 && p > 0,
   ),
-    E.useEffect(() => {
+    D.useEffect(() => {
       m(f);
     }, [n, f, u]));
   let v = `${100 - (p / f) * 100}%`,
     y = !a || !u ? `off` : h ? `paused` : `running`;
   return (
-    E.useEffect(() => {
+    D.useEffect(() => {
       let e = l?.current;
       e &&
         (e.style.setProperty(`--auto-advance-ratio`, v),
@@ -3544,7 +3544,7 @@ function cn(e) {
           children: [
             (0, Y.jsx)(`div`, {
               className: Jt,
-              children: !h || !_ ? g(c, Math.ceil(p / 1e3)) : _,
+              children: !h || !g ? _(c, Math.ceil(p / 1e3)) : g,
             }),
             (0, Y.jsx)(`div`, {
               className: Yt,
@@ -3560,23 +3560,23 @@ function cn(e) {
 function ln(e) {
   switch (e) {
     case 4:
-      return T(`#SaleTrailerCarousel_AutoAdvanceVideoPaused`);
+      return g(`#SaleTrailerCarousel_AutoAdvanceVideoPaused`);
     case 3:
     case 5:
-      return T(`#SaleTrailerCarousel_AutoAdvanceHover`);
+      return g(`#SaleTrailerCarousel_AutoAdvanceHover`);
   }
 }
 function un() {
-  let [e, t] = E.useState(!1),
-    [n, r] = E.useState(!1);
-  E.useEffect(() => {
+  let [e, t] = D.useState(!1),
+    [n, r] = D.useState(!1);
+  D.useEffect(() => {
     let e = () => t(document.hidden);
     return (
       document.addEventListener(`visibilitychange`, e),
       () => document.removeEventListener(`visibilitychange`, e)
     );
   }, []);
-  let i = E.useCallback((e) => r(!e.isIntersecting), []);
+  let i = D.useCallback((e) => r(!e.isIntersecting), []);
   return {
     bTabHidden: e,
     bOffscreen: n,
@@ -3605,7 +3605,7 @@ var dn = `_--jO3lLROzo-`,
   An = `eqYBsdUkt5U-`,
   X = 9;
 function jn(e, t) {
-  let n = E.useRef(0);
+  let n = D.useRef(0);
   if (e <= X)
     return {
       rgPills: Array.from({ length: e }, (e, t) => ({ nPage: t })),
@@ -3637,7 +3637,7 @@ function Mn(e) {
       t.bWindowed &&
         (0, Y.jsx)(`span`, {
           className: `xAhUZDLR-Fs-`,
-          children: T(
+          children: g(
             `#Sale_Carousel_PageOfPages`,
             f(t.nSelectedPage + 1),
             f(t.nPages),
@@ -3686,10 +3686,10 @@ var In = `_1MsO62M-piw-`,
   Ln = `QZKBcFqGSTo-`,
   Rn = 0.6;
 function zn(e, t, n) {
-  let r = E.useRef(t);
+  let r = D.useRef(t);
   r.current = t;
   let i = !!t;
-  E.useEffect(() => {
+  D.useEffect(() => {
     if (!i || !e || typeof IntersectionObserver > `u`) return;
     let t = Array.from(e.children);
     if (!t.length) return;
@@ -3718,10 +3718,10 @@ function Vn(e) {
 }
 var Hn = 10;
 function Un(e, t, n) {
-  let [r, i] = E.useState(0),
-    [a, o] = E.useState(t);
+  let [r, i] = D.useState(0),
+    [a, o] = D.useState(t);
   return (
-    E.useEffect(() => {
+    D.useEffect(() => {
       if (!n || !e) return;
       let t = 0,
         r = () => {
@@ -3775,7 +3775,7 @@ function Un(e, t, n) {
     }, [e, t, n]),
     [
       r,
-      E.useCallback(
+      D.useCallback(
         (t) => {
           let n = e ? Vn(e)[t] : void 0;
           if (!e || !n) return;
@@ -3807,25 +3807,25 @@ function Gn(e) {
       startingSlide: u,
       onSlide: f,
     } = e,
-    p = E.useRef(null),
-    m = E.useRef(null),
-    h = w(),
-    g = E.Children.count(r),
-    [_, v] = E.useState(null),
-    y = E.useCallback((e) => {
+    p = D.useRef(null),
+    m = D.useRef(null),
+    h = S(),
+    g = D.Children.count(r),
+    [_, v] = D.useState(null),
+    y = D.useCallback((e) => {
       ((p.current = e), v(e));
     }, []);
   zn(_, f, g);
-  let b = E.useContext(i) && !h && g > 1,
-    [x, S, C] = Un(_, g, b);
-  E.useLayoutEffect(() => {
+  let b = D.useContext(i) && !h && g > 1,
+    [x, C, w] = Un(_, g, b);
+  D.useLayoutEffect(() => {
     p.current &&
       m.current &&
       (p.current.scrollLeft +=
         m.current.getBoundingClientRect().left -
         p.current.getBoundingClientRect().left);
   }, [u]);
-  let T = E.Children.map(r, (e, t) =>
+  let T = D.Children.map(r, (e, t) =>
       o
         ? (0, Y.jsx)(a, {
             rootMargin: `0px 50% 0px 50%`,
@@ -3847,7 +3847,7 @@ function Gn(e) {
             children: e,
           }),
     ),
-    ee = (0, Y.jsx)(s, {
+    E = (0, Y.jsx)(s, {
       "flow-children": `row`,
       style: { gap: n ? n + `px` : void 0 },
       className: d(
@@ -3861,24 +3861,24 @@ function Gn(e) {
       ref: y,
       children: T,
     }),
-    te = b
+    ee = b
       ? (0, Y.jsxs)(`div`, {
           className: d(Ln, `PillScrollRowCtn`),
           children: [
-            ee,
-            (0, Y.jsx)(Fn, { count: C, selectedIndex: x, fnNavigate: S }),
+            E,
+            (0, Y.jsx)(Fn, { count: w, selectedIndex: x, fnNavigate: C }),
           ],
         })
-      : ee;
+      : E;
   return o
     ? (0, Y.jsx)(a, {
         rootMargin: `50% 0px 50% 0px`,
         horizontal: !1,
         placeholderWidth: 1,
         placeholderHeight: l ?? 1,
-        children: te,
+        children: ee,
       })
-    : te;
+    : ee;
 }
 var Kn = e(n());
 function qn(e, t) {
@@ -3911,17 +3911,17 @@ function Z(e) {
       style: i,
       children: a,
     } = e,
-    o = E.useContext(G),
-    s = E.useRef(n);
+    o = D.useContext(G),
+    s = D.useRef(n);
   s.current = n;
-  let c = E.useRef(!1),
-    l = E.useRef(!1),
-    u = E.useCallback(() => {
+  let c = D.useRef(!1),
+    l = D.useRef(!1),
+    u = D.useCallback(() => {
       let e = qn(o.state, t);
       e !== void 0 && s.current?.(e, t);
     }, [o, t]),
     d = !!n;
-  E.useEffect(() => {
+  D.useEffect(() => {
     if (!d) return;
     let e = o.state.currentSlide,
       t = () => {
@@ -3957,8 +3957,8 @@ function Z(e) {
         children: a,
       });
 }
-var Jn = B(
-  class extends E.Component {
+var Jn = V(
+  class extends D.Component {
     render() {
       let {
           showArrows: e,
@@ -4042,20 +4042,20 @@ var Jn = B(
 );
 function Yn(e) {
   let { bForceSimpleCarousel: t, screenIsWide: n, children: r } = e,
-    i = w();
+    i = S();
   return (n || i) && !t
     ? (0, Y.jsx)(Xn, { ...e, children: r })
     : (0, Y.jsx)(Gn, { ...e, children: r });
 }
 function Xn(e) {
-  let t = w(),
-    n = E.useContext(i),
-    [r, o] = E.useState(!1),
+  let t = S(),
+    n = D.useContext(i),
+    [r, o] = D.useState(!1),
     { bTabHidden: c, bOffscreen: l, refIntersection: u } = un(),
-    f = () => E.Children.count(e.children),
+    f = () => D.Children.count(e.children),
     p = () => Math.min(f(), e.visibleElements),
     m = () =>
-      E.Children.map(e.children, (n, r) => {
+      D.Children.map(e.children, (n, r) => {
         let i =
           e.bLazyRenderChildren && !t
             ? (0, Y.jsx)(a, {
@@ -4087,9 +4087,9 @@ function Xn(e) {
     b = !!e.bAutoAdvance && _ && !t,
     x;
   r && !ee() ? (x = 5) : c ? (x = 1) : l && (x = 2);
-  let S = 4 / 3,
-    C = !0;
-  e.slideAspectRatio && ((S = e.slideAspectRatio), (C = !1));
+  let C = 4 / 3,
+    w = !0;
+  e.slideAspectRatio && ((C = e.slideAspectRatio), (w = !1));
   let T = `items_in_row_${e.visibleElements}`;
   return (0, Y.jsx)(s, {
     "flow-children": `row`,
@@ -4101,11 +4101,11 @@ function Xn(e) {
     children: (0, Y.jsxs)(tt, {
       visibleSlides: e.visibleElements,
       totalSlides: f(),
-      naturalSlideWidth: 100 * S,
+      naturalSlideWidth: 100 * C,
       naturalSlideHeight: 100,
       step: e.visibleElements,
       infinite: !e.disableEdgeWrap,
-      isIntrinsicHeight: C,
+      isIntrinsicHeight: w,
       dragEnabled: !1,
       touchEnabled: !1,
       lockOnWindowScroll: !0,
@@ -4147,10 +4147,10 @@ function Xn(e) {
 }
 function Zn(e) {
   let { nPageSize: t } = e,
-    n = E.useContext(G),
-    r = E.useContext(i),
-    [a, o] = E.useState(n.state.currentSlide);
-  E.useEffect(
+    n = D.useContext(G),
+    r = D.useContext(i),
+    [a, o] = D.useState(n.state.currentSlide);
+  D.useEffect(
     () =>
       n.subscribe(() => {
         o(n.state.currentSlide);
@@ -4158,7 +4158,7 @@ function Zn(e) {
     [n],
   );
   let s = Math.ceil(a / t),
-    c = jn(Math.ceil(E.Children.count(e.children) / t), s);
+    c = jn(Math.ceil(D.Children.count(e.children) / t), s);
   return r
     ? (0, Y.jsx)(Mn, {
         pillWindow: c,
@@ -4175,7 +4175,7 @@ function Zn(e) {
         ),
       })
     : (0, Y.jsx)(Y.Fragment, {
-        children: E.Children.map(e.children, (n, r) => {
+        children: D.Children.map(e.children, (n, r) => {
           if (r % t !== 0) return null;
           let i = s * t === r;
           return (0, Y.jsx)(
@@ -4195,12 +4195,12 @@ function Qn(e) {
 }
 function $n(e) {
   let { pauseReason: t } = e,
-    n = E.useContext(G),
-    [r, i] = E.useState(n.state.currentSlide),
-    [a, o] = E.useState(!0),
-    s = E.useRef(null),
-    c = E.useRef(n.state.currentSlide);
-  E.useEffect(() => {
+    n = D.useContext(G),
+    [r, i] = D.useState(n.state.currentSlide),
+    [a, o] = D.useState(!0),
+    s = D.useRef(null),
+    c = D.useRef(n.state.currentSlide);
+  D.useEffect(() => {
     let e = () => {
       let e = n.state.currentSlide;
       e !== c.current &&
@@ -4210,7 +4210,7 @@ function $n(e) {
     };
     return (n.subscribe(e), () => n.unsubscribe(e));
   }, [n]);
-  let l = E.useCallback(() => {
+  let l = D.useCallback(() => {
     let { currentSlide: e, visibleSlides: t, totalSlides: r } = n.state,
       i = 0;
     (e + t < r && (i = Math.min(e + t, r - t)),
@@ -4235,11 +4235,11 @@ function er(e) {
       arrowFill: a,
       arrowStyle: o,
     } = e,
-    s = E.useContext(G),
-    l = E.useRef(s.state.currentSlide),
-    [u, f] = E.useState(null),
-    p = E.useRef(null);
-  E.useEffect(() => {
+    s = D.useContext(G),
+    l = D.useRef(s.state.currentSlide),
+    [u, f] = D.useState(null),
+    p = D.useRef(null);
+  D.useEffect(() => {
     let e = () => {
       let e = l.current,
         t = s.state.currentSlide;
@@ -4272,7 +4272,7 @@ function er(e) {
             `_--jO3lLROzo-`,
             `CarouselBtnLeft`,
           ),
-          "aria-label": T(`#Carousel_Prev`),
+          "aria-label": g(`#Carousel_Prev`),
           children: (0, Y.jsx)($, {
             arrowFill: a,
             arrowStyle: o,
@@ -4280,7 +4280,7 @@ function er(e) {
           }),
         }),
       (0, Y.jsx)(Kt, {
-        className: te.GetScrollableClassname(),
+        className: E.GetScrollableClassname(),
         classNameTray: mn,
         classNameAnimation: wn,
         role: `list`,
@@ -4296,7 +4296,7 @@ function er(e) {
             `_--jO3lLROzo-`,
             `CarouselBtnRight`,
           ),
-          "aria-label": T(`#Carousel_Next`),
+          "aria-label": g(`#Carousel_Next`),
           children: (0, Y.jsx)($, {
             arrowFill: a,
             arrowStyle: o,
@@ -4346,7 +4346,7 @@ function $(e) {
     }
     case Q.k_EThickChevron: {
       let e = r == `right` ? 0 : 180;
-      return (0, Y.jsx)(_, {
+      return (0, Y.jsx)(v, {
         fill: t || `white`,
         role: `presentation`,
         angle: e,
@@ -4379,11 +4379,11 @@ function nr(e) {
   switch (i) {
     default:
     case tr.k_EPillCrumb:
-      return (0, Y.jsx)(C, { fill: a, role: `presentation` });
+      return (0, Y.jsx)(T, { fill: a, role: `presentation` });
     case tr.k_ECircularCrumb:
-      return (0, Y.jsx)(S, { fill: a, role: `presentation` });
+      return (0, Y.jsx)(w, { fill: a, role: `presentation` });
     case tr.k_ESquareCrumb:
-      return (0, Y.jsx)(y, { fill: a, role: `presentation` });
+      return (0, Y.jsx)(x, { fill: a, role: `presentation` });
   }
 }
 export { un as a, cn as i, nr as n, Yn as r, $ as t };

@@ -4,11 +4,11 @@
 import { o as e, r as t } from "./chunk~f025431ab0.js";
 import { It as n, dt as r } from "./chunk~01cfc309bf.js";
 import {
-  $b as i,
-  Da as a,
-  Oa as o,
-  lx as s,
-  mx as c,
+  Da as i,
+  Oa as a,
+  ex as o,
+  hx as s,
+  ux as c,
   x as l,
   xa as u,
   ya as d,
@@ -19,7 +19,7 @@ var f = e(n(), 1),
   h = r();
 function g(e) {
   let { children: t, ...n } = e;
-  return (0, h.jsx)(o, {
+  return (0, h.jsx)(a, {
     className: p,
     ...n,
     children: (0, h.jsx)(`div`, { className: m, children: e.children }),
@@ -53,20 +53,20 @@ var b = `oQvwi1Y4MaQ-`,
     useShowOpenInSteamBanner: () => T,
   });
 function T() {
-  return !s.logged_in && !v() && !y();
+  return !c.logged_in && !v() && !y();
 }
 function E() {
   let { fnOpenInSteamClient: e } = D();
   return T()
-    ? (0, h.jsx)(o, {
+    ? (0, h.jsx)(a, {
         className: b,
         children: (0, h.jsx)(g, {
-          children: (0, h.jsxs)(a, {
+          children: (0, h.jsxs)(i, {
             align: `center`,
             gap: `5`,
             padding: `3`,
             children: [
-              (0, h.jsx)(o, {
+              (0, h.jsx)(a, {
                 className: C,
                 children: (0, h.jsx)(u, {
                   onClick: e,
@@ -96,8 +96,8 @@ function E() {
 function D() {
   return {
     fnOpenInSteamClient: f.useCallback(() => {
-      let e = `${i()}//openurl/`,
-        t = c(`browserid`);
+      let e = `${o()}//openurl/`,
+        t = s(`browserid`);
       if (t) {
         let n = new URL(window.location.href),
           r = new URLSearchParams(n.search);

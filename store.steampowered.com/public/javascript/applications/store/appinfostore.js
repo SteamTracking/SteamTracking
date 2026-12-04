@@ -4,16 +4,16 @@
 import { Ot as e, St as t, kt as n } from "./chunk~01cfc309bf.js";
 import { t as r } from "./chunk~19394a4118.js";
 import {
-  Mx as i,
-  NS as a,
-  Xb as o,
-  cl as s,
-  fS as c,
+  Nx as i,
+  PS as a,
+  Sx as o,
+  Zb as s,
+  cl as c,
   ll as l,
-  nS as u,
-  ox as d,
+  pS as u,
+  rS as d,
   sl as f,
-  xx as p,
+  sx as p,
 } from "./main.js";
 function m(e, t) {
   return e.replace(/%[A-Za-z0-9_:]+%/g, (e) => {
@@ -25,7 +25,7 @@ function m(e, t) {
   });
 }
 function h() {
-  return d.EUNIVERSE != 1;
+  return p.EUNIVERSE != 1;
 }
 function g(e, t, n, r) {
   let i = !1,
@@ -78,7 +78,7 @@ var b = class {
       return this.m_mapLanguages.has(e) ? this.m_mapLanguages.get(e) : null;
     }
     GetTokenLists() {
-      let e = p.LANGUAGE;
+      let e = o.LANGUAGE;
       return (e == `english` ? [e] : [e, `english`])
         .map((e) => this.GetTokenList(e))
         .filter((e) => !!e);
@@ -101,7 +101,7 @@ var b = class {
     m_PendingAppInfoPromise;
     m_PendingAppInfoResolve;
     m_CacheStorage = null;
-    m_fnCallbackOnAppInfoLoaded = new u();
+    m_fnCallbackOnAppInfoLoaded = new d();
     constructor() {
       e(this);
     }
@@ -119,7 +119,7 @@ var b = class {
     RegisterCallbackOnLoad(e) {
       this.BHavePendingAppInfoRequests()
         ? this.m_fnCallbackOnAppInfoLoaded.Register(e)
-        : (c(
+        : (u(
             !1,
             `Registering for callback on appinfo load, but nothing queued`,
           ),
@@ -130,7 +130,7 @@ var b = class {
     }
     GetAppInfo(e) {
       if (
-        (c(this.m_CMInterface, `CAppInfoStore.GetAppInfo called before Init`),
+        (u(this.m_CMInterface, `CAppInfoStore.GetAppInfo called before Init`),
         !this.m_mapAppInfo.has(e))
       ) {
         let t = new r(e);
@@ -164,8 +164,8 @@ var b = class {
       if (t.length) {
         (console.log(`Loading batch of App Info from Steam: `, t),
           await this.m_CMInterface?.WaitUntilLoggedOn());
-        let e = i.Init(s);
-        for (e.Body().set_language(a(p.LANGUAGE)); t.length > 0;) {
+        let e = i.Init(c);
+        for (e.Body().set_language(a(o.LANGUAGE)); t.length > 0;) {
           let n = Math.min(50, t.length),
             r = t.slice(0, n);
           ((t = t.slice(n)), e.Body().set_appids(r));
@@ -187,7 +187,7 @@ var b = class {
       let t = [];
       for (let n of e.Body().apps()) {
         let e = this.m_mapAppInfo.get(n.appid());
-        (c(e, `Got AppInfo response for unrequested AppID: ${n.appid()}`),
+        (u(e, `Got AppInfo response for unrequested AppID: ${n.appid()}`),
           e &&
             ((e = new r(n.appid())),
             e.DeserializeFromMessage(n),
@@ -237,7 +237,7 @@ var b = class {
           if (!n) return e;
           let i = this.m_mapAppInfo.get(e);
           return (
-            c(
+            u(
               i,
               `Didn't find AppInfo in our map when loading from cache but it should've been there?`,
             ),
@@ -279,7 +279,7 @@ var b = class {
       let r = this.GetRichPresenceLoc(e);
       return r
         ? r.Localize(t, n)
-        : p.EUNIVERSE == 1
+        : o.EUNIVERSE == 1
           ? ``
           : (console.log(
               `Unable to find app localization information for app ${e} token ${t}, this may not have had a chance to load yet`,
@@ -326,7 +326,7 @@ var b = class {
               let t = i.Init(f);
               return (
                 t.Body().set_appid(e.GetAppID()),
-                t.Body().set_language(p.LANGUAGE),
+                t.Body().set_language(o.LANGUAGE),
                 l.GetAppRichPresenceLocalization(
                   this.m_CMInterface.GetServiceTransport(),
                   t,
@@ -349,7 +349,7 @@ var b = class {
       );
     }
   };
-(o([t], S.prototype, `OnGetAppsResponse`, null),
-  o([t], S.prototype, `OnRichPresenceLocUpdate`, null));
+(s([t], S.prototype, `OnGetAppsResponse`, null),
+  s([t], S.prototype, `OnRichPresenceLocUpdate`, null));
 var C = new S();
 export { C as t };

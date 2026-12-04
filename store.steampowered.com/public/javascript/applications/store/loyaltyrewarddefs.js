@@ -78,39 +78,39 @@ import { m as Xe, n as Ze } from "./chunk~7dcf2f426f.js";
 import { r as Qe } from "./chunk~21cdc464a1.js";
 import { h as $e } from "./chunk~4e18b7e430.js";
 import {
-  $y as et,
-  Jv as D,
-  Mu as tt,
-  NS as O,
-  Qy as k,
+  $y as D,
+  BS as et,
+  Jv as O,
+  Jx as tt,
+  Mu as nt,
+  PS as k,
   Rc as A,
-  Rx as nt,
   Wy as rt,
   Zr as it,
   _u as at,
-  bb as ot,
   bc as j,
-  bl as st,
+  bl as ot,
   cb as M,
-  cu as ct,
-  du as lt,
+  cu as st,
+  du as ct,
+  eb as lt,
   el as N,
-  fb as ut,
+  ix as ut,
   jr as dt,
+  lb as P,
   lu as ft,
   ly as pt,
   mu as mt,
-  ol as P,
-  ox as F,
-  ps as ht,
-  qx as gt,
+  ol as F,
+  pb as ht,
+  ps as gt,
   rc as _t,
-  rx as vt,
-  sb as I,
+  sx as I,
   tl as L,
-  wv as yt,
+  wv as vt,
+  xb as yt,
   yc as bt,
-  zS as xt,
+  zx as xt,
 } from "./main.js";
 var R = e(t(), 1),
   z = n();
@@ -140,7 +140,7 @@ function St(e) {
   });
 }
 var Ct = class extends S {
-    m_LinkFilter = nt;
+    m_LinkFilter = xt;
     m_parentNode = void 0;
     m_mapHostToComponent;
     m_globalStoreLink;
@@ -216,7 +216,7 @@ var Ct = class extends S {
       (this.m_parentNode &&
         this.m_parentNode.tag == `img` &&
         !Dt(n) &&
-        (n = P(n)),
+        (n = F(n)),
         super.AppendText(n, t));
     }
   };
@@ -239,7 +239,7 @@ function jt(e) {
   let { inputType: t, id: n, bApplyUserContentPref: r } = e,
     i = t == `bundle` ? `bundle` : t == `sub` ? `sub` : `game`,
     a = l(n, i),
-    { data: o } = D(a),
+    { data: o } = O(a),
     { data: s, isPending: c } = pt(r ? a : void 0);
   if (!o) return null;
   if (r) {
@@ -255,9 +255,9 @@ function jt(e) {
       }
       return (0, z.jsx)(`div`, {
         className: A(At, `AppSummaryWidgetCtn`),
-        children: M(
+        children: P(
           e,
-          (0, z.jsx)(`a`, { href: F.STORE_BASE_URL + `account/preferences/` }),
+          (0, z.jsx)(`a`, { href: I.STORE_BASE_URL + `account/preferences/` }),
         ),
       });
     }
@@ -299,7 +299,7 @@ function Mt(e, t) {
 }
 function Nt(e, t, n, a, o) {
   let s = i(),
-    c = yt();
+    c = vt();
   return r(Ft(s, c, e, t, n, a, o)).data ?? void 0;
 }
 function Pt(e, t, n, r, i) {
@@ -355,14 +355,14 @@ function Lt(e) {
           },
     ),
     f = m(t || c?.appid || void 0),
-    { data: p } = D(f);
+    { data: p } = O(f);
   if (o || d || c === null) return s(i);
   if (l || !c) return (0, z.jsx)(oe, {});
-  let h = O(F.LANGUAGE),
+  let h = k(I.LANGUAGE),
     g = c.GetNameWithFallback(h),
     _ = c.GetSubTitleWithSummaryFallback(h),
     v = p?.name,
-    ne = ot(c.GetStartTimeAndDateUnixSeconds());
+    ne = yt(c.GetStartTimeAndDateUnixSeconds());
   return (0, z.jsxs)(te, {
     eventModel: c,
     route: ee.k_eView,
@@ -375,7 +375,7 @@ function Lt(e) {
         children: [
           (0, z.jsxs)(ge, {
             children: [
-              I(
+              M(
                 c.type == 28
                   ? `#EventDisplay_Share_Announcement`
                   : `#EventDisplay_Share_Event`,
@@ -399,7 +399,7 @@ function Rt(e) {
       fnFilterImageURLsForKnownFailures: n,
       fnImageFailureCallback: r,
     } = e,
-    i = Nt(t, `capsule`, O(F.LANGUAGE), f.capsule_main) ?? [];
+    i = Nt(t, `capsule`, k(I.LANGUAGE), f.capsule_main) ?? [];
   return (
     i && n && (i = n(i)),
     (0, z.jsx)(v, {
@@ -420,8 +420,8 @@ function K(e, t) {
 }
 function q(e) {
   let t = L(e).toLocaleLowerCase(),
-    n = L(F.STORE_BASE_URL).toLocaleLowerCase(),
-    r = L(F.COMMUNITY_BASE_URL).toLocaleLowerCase();
+    n = L(I.STORE_BASE_URL).toLocaleLowerCase(),
+    r = L(I.COMMUNITY_BASE_URL).toLocaleLowerCase();
   return t == n || t == r
     ? !0
     : zt.includes(n)
@@ -476,8 +476,8 @@ function Jt({ link: e, strURL: t, eventModel: n, bAnnouncement: r }) {
     e.strClanSteamID64 === void 0
       ? e.clanAccountID === void 0
         ? void 0
-        : k.InitFromClanID(e.clanAccountID, F.EUNIVERSE)
-      : new k(e.strClanSteamID64);
+        : D.InitFromClanID(e.clanAccountID, I.EUNIVERSE)
+      : new D(e.strClanSteamID64);
   return (0, z.jsx)(Lt, {
     appid: e.appid,
     clanSteamID: a,
@@ -519,17 +519,17 @@ function Qt(e) {
 function $t(e) {
   let { sharedFileID: t } = e,
     { data: n } = he(t),
-    r = F.COMMUNITY_BASE_URL + `sharedfiles/filedetails/?id=`,
+    r = I.COMMUNITY_BASE_URL + `sharedfiles/filedetails/?id=`,
     i = n ?? {
       sharedfileid: t,
-      title: I(`#Loading`),
+      title: M(`#Loading`),
       description: ``,
       type: ``,
       previewurl: ``,
       appid: 0,
       url: r + t,
     },
-    a = gt(i.url) ? r + i.url : i.url,
+    a = tt(i.url) ? r + i.url : i.url,
     o = i.personnaname !== void 0 && i.personnaname.length > 0;
   return (0, z.jsx)(St, {
     strURL: a,
@@ -539,7 +539,7 @@ function $t(e) {
     strDescription: i.description,
     author:
       o &&
-      ut(`#EventEditor_Author`, (0, z.jsx)(ve, { children: i.personnaname })),
+      ht(`#EventEditor_Author`, (0, z.jsx)(ve, { children: i.personnaname })),
     publishedfileid: t,
     appid: i.appid,
     bSizeToFit: i.bSizeToFit,
@@ -605,7 +605,7 @@ function fn(e) {
               children: [
                 (0, z.jsx)(`span`, {
                   className: on,
-                  children: I(`#EventDisplay_Sketchfab`),
+                  children: M(`#EventDisplay_Sketchfab`),
                 }),
                 i?.title && (0, z.jsxs)(`div`, { children: [i.title, `\xA0`] }),
               ],
@@ -648,7 +648,7 @@ function _n(e) {
   if (!n || !n.community_item_data) return null;
   let r = n.appid,
     i = n.community_item_data.item_image_large,
-    a = `${F.MEDIA_CDN_COMMUNITY_URL}images/items/${r}/${i}`;
+    a = `${I.MEDIA_CDN_COMMUNITY_URL}images/items/${r}/${i}`;
   return (0, z.jsx)(`div`, {
     className: gn,
     children: (0, z.jsx)(it, {
@@ -667,11 +667,11 @@ var vn = /:\/\/medal.tv\/(?:clip|clips)\/([a-z0-9]+)/i,
   Sn =
     /(?:steamcommunity\.com|valve\.org\/community|steam\.dev\/community|community\.\S+\.steam\.dev|my\.steamchina\.com)\/id\/(\w+)(\/?)$/i;
 function X() {
-  return F.EREALM === xt.k_ESteamRealmChina;
+  return I.EREALM === et.k_ESteamRealmChina;
 }
 var Cn = new Map();
 function wn() {
-  let e = F.EREALM,
+  let e = I.EREALM,
     t = Cn.get(e);
   return (
     t ||
@@ -759,7 +759,7 @@ function An(e, t) {
 function jn(e) {
   let { inputID: t, inputType: n, eventModel: r, fallbackUrl: i } = e,
     a = d(t, n),
-    { data: o } = D(a),
+    { data: o } = O(a),
     c = Gt(r),
     l;
   return (
@@ -849,7 +849,7 @@ function Bn(e) {
   t = typeof l == `string` ? l : l[1];
   let d = Rn(n, i, o);
   return typeof t == `string` && t.length > 0 && t[0] == `#`
-    ? (0, z.jsx)(st, { className: s, href: t, style: d, children: e.children })
+    ? (0, z.jsx)(ot, { className: s, href: t, style: d, children: e.children })
     : t == `steam://settings/account`
       ? (0, z.jsx)(dt, {
           className: s,
@@ -906,7 +906,7 @@ function Wn(e) {
             className: A({ [Hn]: t == `pill`, [Un]: t == `button` }),
             onClick: () => l(!0),
             style: { color: r, backgroundColor: i },
-            children: [(0, z.jsx)(ht, {}), a || I(`#EventEmail_WatchNow`)],
+            children: [(0, z.jsx)(gt, {}), a || M(`#EventEmail_WatchNow`)],
           }),
           (0, z.jsx)(Ze, {
             id: u,
@@ -924,9 +924,9 @@ function Wn(e) {
 function Gn(e) {
   let { appid: t, trailerBaseID: n } = e,
     r = m(t),
-    { data: i } = D(r),
+    { data: i } = O(r),
     [a, o] = (0, R.useState)(() =>
-      !t || !n ? I(`#TrailerPlayer_ID_NotProvided`) : null,
+      !t || !n ? M(`#TrailerPlayer_ID_NotProvided`) : null,
     ),
     s = mt(r),
     c = (0, R.useMemo)(
@@ -936,10 +936,10 @@ function Gn(e) {
   return (
     (0, R.useEffect)(() => {
       (i?.unvailable_for_country_restriction &&
-        o(I(`#TrailerPlayer_CouldNotLoad`, t, n)),
+        o(M(`#TrailerPlayer_CouldNotLoad`, t, n)),
         s &&
           !c &&
-          o(I(`#TrailerPlayer_CouldNotLoad`, e.appid, e.trailerBaseID)));
+          o(M(`#TrailerPlayer_CouldNotLoad`, e.appid, e.trailerBaseID)));
     }, [
       t,
       e.appid,
@@ -955,7 +955,7 @@ function Gn(e) {
         : null
       : c
         ? (0, z.jsx)(Kn, { trailerToPlay: c })
-        : (0, z.jsx)(oe, { string: I(`#Loading`), size: `small` })
+        : (0, z.jsx)(oe, { string: M(`#Loading`), size: `small` })
   );
 }
 function Kn(e) {
@@ -965,8 +965,8 @@ function Kn(e) {
       rgHlsTrailers: r,
       strCaptionManufest: i,
     } = (0, R.useMemo)(() => {
-      let { rgDashTrailers: e, rgHlsTrailers: n } = lt(t);
-      return { rgDashTrailers: e, rgHlsTrailers: n, strCaptionManufest: ct(t) };
+      let { rgDashTrailers: e, rgHlsTrailers: n } = ct(t);
+      return { rgDashTrailers: e, rgHlsTrailers: n, strCaptionManufest: st(t) };
     }, [t]);
   return n?.length == 0
     ? null
@@ -983,7 +983,7 @@ function Kn(e) {
       });
 }
 function qn(e) {
-  let t = vt(),
+  let t = ut(),
     n = h(940),
     r = String(w(e.args, `autoadvance`)).toLowerCase() === `true`;
   return (0, z.jsx)(Qe, {
@@ -1011,10 +1011,10 @@ function Xn(e) {
     ? (0, z.jsx)(z.Fragment, { children: t })
     : (0, z.jsx)(`div`, {
         className: Jn,
-        children: M(
+        children: P(
           `#Image_Externally_Hosted_Hidden`,
           (0, z.jsx)(`a`, {
-            href: F.STORE_BASE_URL + `account/cookiepreferences`,
+            href: I.STORE_BASE_URL + `account/cookiepreferences`,
           }),
         ),
       });
@@ -1082,7 +1082,7 @@ function $n(e) {
             src: r,
             crossOrigin: e ? `anonymous` : void 0,
           })
-        : ((r = P(r)),
+        : ((r = F(r)),
           (0, z.jsx)(Yn, {
             strURL: r,
             children: (0, z.jsx)(re, {
@@ -1105,10 +1105,10 @@ function er(e) {
     r = [];
   return (
     r.push(
-      `${F.MEDIA_CDN_COMMUNITY_URL}images/steamworks_docs/${F.LANGUAGE}/${t}`,
+      `${I.MEDIA_CDN_COMMUNITY_URL}images/steamworks_docs/${I.LANGUAGE}/${t}`,
     ),
-    F.LANGUAGE != `english` &&
-      r.push(`${F.MEDIA_CDN_COMMUNITY_URL}images/steamworks_docs/english/${t}`),
+    I.LANGUAGE != `english` &&
+      r.push(`${I.MEDIA_CDN_COMMUNITY_URL}images/steamworks_docs/english/${t}`),
     (0, z.jsx)(v, { rgSources: r, alt: n })
   );
 }
@@ -1196,7 +1196,7 @@ function cr(e) {
       [r, o],
     ),
     c = or();
-  return R.useMemo(() => new se(c, s, n || F.LANGUAGE), [c, s, n]).ParseBBCode(
+  return R.useMemo(() => new se(c, s, n || I.LANGUAGE), [c, s, n]).ParseBBCode(
     t,
     { showErrorInfo: i, event: r, bShowShortSpeakerInfo: a, bbcode: t },
   );
@@ -1214,10 +1214,10 @@ async function lr(e, t) {
 }
 var ur;
 function dr() {
-  let e = tt();
+  let e = nt();
   return e
     ? e.GetAnonymousServiceTransport()
-    : ((ur ||= et(new rt(F.WEBAPI_BASE_URL))),
+    : ((ur ||= lt(new rt(I.WEBAPI_BASE_URL))),
       ur.GetAnonymousServiceTransport());
 }
 async function fr(e) {

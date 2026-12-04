@@ -16,27 +16,27 @@ import { i as l, r as u } from "./chunk~0111fcd096.js";
 import { n as d, t as f } from "./chunk~95ecbf576c.js";
 import { o as p } from "./chunk~fc8a9e4879.js";
 import {
-  Db as m,
-  Ln as h,
-  NS as g,
-  Pb as _,
-  Qy as v,
+  $y as m,
+  Fb as h,
+  Ln as g,
+  Ob as _,
+  PS as v,
   Rc as y,
   S as b,
   Sr as ee,
-  To as x,
-  Vl as S,
-  _b as te,
-  bn as C,
-  cr as w,
-  dx as T,
-  fx as E,
-  mr as D,
-  pr as O,
-  sb as k,
-  td as A,
-  ul as j,
-  xx as M,
+  Sx as x,
+  To as S,
+  Vl as C,
+  bn as w,
+  cb as T,
+  cr as E,
+  fx as D,
+  mr as O,
+  pr as k,
+  px as A,
+  td as j,
+  ul as M,
+  vb as te,
 } from "./main.js";
 import {
   a as N,
@@ -55,14 +55,14 @@ function oe(e, t, n, r) {
   return i({
     mutationFn: async ({ bIncludeSelf: i, rgGuests: a }) => {
       let o = new FormData();
-      (o.append(`sessionid`, T()),
+      (o.append(`sessionid`, D()),
         o.append(`gid`, e),
         o.append(`accountid`, `` + t),
         o.append(`meetsteam_group_id`, `` + n),
         o.append(`meetsteam_session_id`, `` + r),
         o.append(`include_self`, `` + +!!i),
         a?.length && o.append(`guests`, a.join(`|`)));
-      let s = `${M.STORE_BASE_URL}meetsteam/ajaxupdateattendance`;
+      let s = `${x.STORE_BASE_URL}meetsteam/ajaxupdateattendance`;
       return (
         (await R.default.post(s, o, { withCredentials: !0 }))?.data?.success ==
         1
@@ -74,12 +74,12 @@ function se(e, t, n) {
   return i({
     mutationFn: async ({ nCapacity: r }) => {
       let i = new FormData();
-      (i.append(`sessionid`, T()),
+      (i.append(`sessionid`, D()),
         i.append(`gid`, e),
         i.append(`meetsteam_group_id`, `` + t),
         i.append(`meetsteam_session_id`, `` + n),
         i.append(`capacity`, `` + r));
-      let a = `${M.STORE_BASE_URL}meetsteam/ajaxupdatecapacity`;
+      let a = `${x.STORE_BASE_URL}meetsteam/ajaxupdatecapacity`;
       return (
         (await R.default.post(a, i, { withCredentials: !0 }))?.data?.success ==
         1
@@ -108,7 +108,7 @@ function B(e, t, n) {
 function V(e, t) {
   let n = l(),
     [r] = (0, z.useState)(() =>
-      E(`registrations`, `application_config`)
+      A(`registrations`, `application_config`)
         .map((e) => ((e.userReg = JSON.parse(e.jsondata)), e))
         .sort((t, n) => {
           let r = B(e.jsondata.meet_steam_groups, t.group_id, t.session_id);
@@ -168,11 +168,11 @@ var W = `qp3ftpND5iU-`,
 function _e(e) {
   let [t] = s(`gid`),
     n = p(t),
-    r = g(M.LANGUAGE),
+    r = v(x.LANGUAGE),
     i = (0, z.useCallback)(
       () =>
         window.location.assign(
-          `${M.STORE_BASE_URL}meetsteam/attendeelist?gid=${t}`,
+          `${x.STORE_BASE_URL}meetsteam/attendeelist?gid=${t}`,
         ),
       [t],
     );
@@ -185,7 +185,7 @@ function _e(e) {
             children: [
               (0, J.jsx)(`h2`, { children: n.GetNameWithFallback(r) }),
               (0, J.jsx)(`a`, {
-                href: `${M.STORE_BASE_URL}meetsteam/${t}`,
+                href: `${x.STORE_BASE_URL}meetsteam/${t}`,
                 target: `_blank`,
                 children: `See Event Details`,
               }),
@@ -193,10 +193,10 @@ function _e(e) {
           }),
           (0, J.jsx)(`div`, {
             className: K,
-            children: (0, J.jsxs)(O, {
+            children: (0, J.jsxs)(k, {
               onClick: i,
               children: [
-                (0, J.jsx)(x, { angle: 180, className: q }),
+                (0, J.jsx)(S, { angle: 180, className: q }),
                 `Back to full list`,
               ],
             }),
@@ -204,7 +204,7 @@ function _e(e) {
           (0, J.jsx)(ve, { eventModel: n }),
         ],
       })
-    : (0, J.jsx)(c, { string: k(`#Loading`) });
+    : (0, J.jsx)(c, { string: T(`#Loading`) });
 }
 function ve(e) {
   let { eventModel: t } = e,
@@ -220,7 +220,7 @@ function ve(e) {
       (0, J.jsx)(Y, {
         eventModel: t,
         rgUserRegs: n.today,
-        strTitle: `Today ` + m(i),
+        strTitle: `Today ` + _(i),
       }),
       (0, J.jsx)(Y, {
         eventModel: t,
@@ -274,7 +274,7 @@ function ye(e) {
 }
 function be(e) {
   let { reg: t, eventModel: n } = e,
-    r = new v(t.steamid).GetAccountID(),
+    r = new m(t.steamid).GetAccountID(),
     [i] = ie(t.userReg.accountid),
     [a, o] = (0, z.useState)(!0),
     [s, c] = (0, z.useState)([]),
@@ -285,8 +285,8 @@ function be(e) {
       t.group_id,
       t.session_id,
     ),
-    [m, h, g] = S(),
-    _ = oe(n.GID, r, t.group_id, t.session_id),
+    [h, g, _] = C(),
+    v = oe(n.GID, r, t.group_id, t.session_id),
     y = new Set(
       t.guests_attendance?.length > 0 ? t.guests_attendance.split(`|`) : [],
     ),
@@ -328,7 +328,7 @@ function be(e) {
         : (0, J.jsxs)(`div`, {
             className: pe,
             children: [
-              (0, J.jsx)(D, {
+              (0, J.jsx)(O, {
                 label: (0, J.jsx)(J.Fragment, {
                   children: x(
                     `Attendee`,
@@ -344,7 +344,7 @@ function be(e) {
                 (0, J.jsx)(J.Fragment, {
                   children: d.guest_names.map((e) =>
                     (0, J.jsx)(
-                      D,
+                      O,
                       {
                         label: (0, J.jsx)(J.Fragment, {
                           children: x(`Guest`, e, void 0, y.has(e)),
@@ -365,19 +365,19 @@ function be(e) {
                   ),
                 }),
               (0, J.jsx)(ee, {
-                onClick: h,
+                onClick: g,
                 children: `Check in selected people`,
               }),
             ],
           }),
-      (0, J.jsx)(C, {
-        active: m,
-        children: (0, J.jsx)(j, {
+      (0, J.jsx)(w, {
+        active: h,
+        children: (0, J.jsx)(M, {
           children: (0, J.jsx)(xe, {
-            closeModal: g,
+            closeModal: _,
             bIncludeSelf: a,
             rgGuestsAttending: s,
-            fnMarkAttendance: _,
+            fnMarkAttendance: v,
             fnOnSuccess: () => u(!0),
           }),
         }),
@@ -395,10 +395,10 @@ function xe(e) {
     } = e,
     o = d();
   return o.bLoading
-    ? (0, J.jsx)(f, { state: o, strDialogTitle: k(`#Saving`), closeModal: t })
-    : (0, J.jsx)(h, {
+    ? (0, J.jsx)(f, { state: o, strDialogTitle: T(`#Saving`), closeModal: t })
+    : (0, J.jsx)(g, {
         onCancel: t,
-        strTitle: k(`#Button_Submit`),
+        strTitle: T(`#Button_Submit`),
         bAllowFullSize: !0,
         onOK: async () => {
           (o.fnSetLoading(!0),
@@ -410,10 +410,10 @@ function xe(e) {
                     o.fnSetStrSuccess(
                       `Success! This person has been checked in.`,
                     ))
-                  : o.fnSetStrError(k(`#Login_Error_Network_Description`));
+                  : o.fnSetStrError(T(`#Login_Error_Network_Description`));
               })
               .catch(() =>
-                o.fnSetStrError(k(`#Login_Error_Network_Description`)),
+                o.fnSetStrError(T(`#Login_Error_Network_Description`)),
               ));
         },
         children: `Mark as checked in?`,
@@ -479,7 +479,7 @@ function Be(e, t) {
 function Ve(e) {
   let [t] = s(`gid`),
     n = p(t),
-    r = g(M.LANGUAGE),
+    r = v(x.LANGUAGE),
     [i, a] = (0, z.useState)(``);
   return n
     ? (0, J.jsxs)(`div`, {
@@ -490,7 +490,7 @@ function Ve(e) {
             children: [
               (0, J.jsx)(`h1`, { children: n.GetNameWithFallback(r) }),
               (0, J.jsx)(`a`, {
-                href: `${M.STORE_BASE_URL}meetsteam/${t}`,
+                href: `${x.STORE_BASE_URL}meetsteam/${t}`,
                 target: `_blank`,
                 children: `See Event Details`,
               }),
@@ -499,7 +499,7 @@ function Ve(e) {
           (0, J.jsx)(We, { eventModel: n }),
           (0, J.jsx)(`div`, {
             className: Te,
-            children: (0, J.jsx)(w, {
+            children: (0, J.jsx)(E, {
               type: `text`,
               label: `Search for an attendee`,
               value: i,
@@ -511,7 +511,7 @@ function Ve(e) {
           (0, J.jsx)(He, { eventModel: n, strSearch: i.toLowerCase() }),
         ],
       })
-    : (0, J.jsx)(c, { string: k(`#Loading`) });
+    : (0, J.jsx)(c, { string: T(`#Loading`) });
 }
 function He(e) {
   let { eventModel: t, strSearch: n } = e,
@@ -551,7 +551,7 @@ function He(e) {
                     `div`,
                     {
                       className: Ee,
-                      children: (0, J.jsx)(O, {
+                      children: (0, J.jsx)(k, {
                         onClick: () => a(o.get(e.toLowerCase())),
                         children: e,
                       }),
@@ -572,10 +572,10 @@ function Ue(e) {
     children: [
       (0, J.jsx)(`div`, {
         className: K,
-        children: (0, J.jsxs)(O, {
+        children: (0, J.jsxs)(k, {
           onClick: i,
           children: [
-            (0, J.jsx)(x, { angle: 180, className: q }),
+            (0, J.jsx)(S, { angle: 180, className: q }),
             `Back to full list`,
           ],
         }),
@@ -583,7 +583,7 @@ function Ue(e) {
       (0, J.jsx)(Y, {
         eventModel: t,
         rgUserRegs: o.today,
-        strTitle: `Today ` + m(a),
+        strTitle: `Today ` + _(a),
       }),
       (0, J.jsx)(Y, {
         eventModel: t,
@@ -619,7 +619,7 @@ function We(e) {
       };
     }, [t?.jsondata?.meet_steam_groups, n, r]),
     s = z.useMemo(() => {
-      let e = E(`registrations`, `application_config`);
+      let e = A(`registrations`, `application_config`);
       if (e && typeof e == `object`)
         return e.reduce((e, t) => {
           let n = `${t.group_id}_${t.session_id}`,
@@ -633,12 +633,12 @@ function We(e) {
         (e, t) => (e == null || (t * 1e3 > n.getTime() && t < e) ? t : e),
         void 0,
       ) ?? 0,
-    l = Array.from(a.keys()).some((e) => _(n, new Date(e * 1e3)));
+    l = Array.from(a.keys()).some((e) => h(n, new Date(e * 1e3)));
   return (0, J.jsxs)(`div`, {
     className: De,
     children: [
       o &&
-        (0, J.jsx)(D, { label: `Show past events`, checked: r, onChange: i }),
+        (0, J.jsx)(O, { label: `Show past events`, checked: r, onChange: i }),
       (0, J.jsx)(`div`, {
         className: Oe,
         children: Array.from(a.keys()).map((e) =>
@@ -649,7 +649,7 @@ function We(e) {
               date: new Date(e * 1e3),
               sessionsAndGroups: a.get(e),
               rgRegistrationInfo: s,
-              isToday: _(l ? n : new Date(c * 1e3), new Date(e * 1e3)),
+              isToday: h(l ? n : new Date(c * 1e3), new Date(e * 1e3)),
             },
             e,
           ),
@@ -691,7 +691,7 @@ function Ge(e) {
 }
 function Ke(e) {
   let { eventModel: t, date: n, group: r, session: i, registrations: a } = e,
-    o = g(M.LANGUAGE),
+    o = v(x.LANGUAGE),
     s = u(),
     { sDisplayTimeZone: c, rtime_start: l } = P(i),
     d = N(l, c),
@@ -704,8 +704,8 @@ function Ke(e) {
           : 0),
       0,
     ),
-    [m, h, _] = S(),
-    v = se(t.GID, r.group_id, i.id),
+    [m, h, g] = C(),
+    _ = se(t.GID, r.group_id, i.id),
     b = () => window.location.reload();
   return (0, J.jsxs)(`div`, {
     className: Me,
@@ -734,18 +734,18 @@ function Ke(e) {
       Z(n) >= Z(s) &&
         (0, J.jsxs)(J.Fragment, {
           children: [
-            (0, J.jsx)(O, {
+            (0, J.jsx)(k, {
               className: y(`-nD2J-ewBfk-`),
               onClick: h,
               children: `Update capacity...`,
             }),
-            (0, J.jsx)(C, {
+            (0, J.jsx)(w, {
               active: m,
-              children: (0, J.jsx)(j, {
+              children: (0, J.jsx)(M, {
                 children: (0, J.jsx)(qe, {
-                  closeModal: _,
+                  closeModal: g,
                   nCapacity: i.max_capacity ?? 0,
-                  fnUpdateCapacity: v,
+                  fnUpdateCapacity: _,
                   fnOnSuccess: () => b(),
                 }),
               }),
@@ -760,10 +760,10 @@ function qe(e) {
     [a, o] = z.useState(n.toString()),
     s = d();
   return s.bLoading
-    ? (0, J.jsx)(f, { state: s, strDialogTitle: k(`#Saving`), closeModal: t })
-    : (0, J.jsx)(h, {
+    ? (0, J.jsx)(f, { state: s, strDialogTitle: T(`#Saving`), closeModal: t })
+    : (0, J.jsx)(g, {
         onCancel: t,
-        strTitle: k(`Update Capacity`),
+        strTitle: T(`Update Capacity`),
         bAllowFullSize: !0,
         onOK: async () => {
           s.fnSetLoading(!0);
@@ -774,13 +774,13 @@ function qe(e) {
             .then((e) => {
               e
                 ? (i(), s.fnSetStrSuccess(`Max capacity updated.`))
-                : s.fnSetStrError(k(`#Login_Error_Network_Description`));
+                : s.fnSetStrError(T(`#Login_Error_Network_Description`));
             })
             .catch(() =>
-              s.fnSetStrError(k(`#Login_Error_Network_Description`)),
+              s.fnSetStrError(T(`#Login_Error_Network_Description`)),
             );
         },
-        children: (0, J.jsx)(w, {
+        children: (0, J.jsx)(E, {
           className: ze,
           label: `New capacity`,
           type: `text`,
@@ -810,8 +810,8 @@ function Q(e) {
   });
 }
 var $ = {
-  MeetSteamAttendance: () => `${A.MeetSteamRoute()}attendance`,
-  MeetSteamAttendeeList: () => `${A.MeetSteamRoute()}attendeelist`,
+  MeetSteamAttendance: () => `${j.MeetSteamRoute()}attendance`,
+  MeetSteamAttendeeList: () => `${j.MeetSteamRoute()}attendeelist`,
 };
 function Je(e) {
   return (0, J.jsxs)(t, {

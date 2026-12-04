@@ -10,14 +10,14 @@ import { n as s, t as c } from "./chunk~3135e25ddf.js";
 import { t as l } from "./chunk~eefd71512b.js";
 import { n as u } from "./chunk~fc8a9e4879.js";
 import {
-  Qy as d,
-  Sx as f,
+  $y as d,
+  Cx as f,
   _t as p,
-  bx as m,
+  cb as m,
   jd as h,
-  sb as g,
-  t as _,
-  vt as v,
+  t as g,
+  vt as _,
+  xx as v,
 } from "./main.js";
 var y = e(t()),
   b = n();
@@ -35,7 +35,7 @@ function S(e) {
     );
   y.useEffect(() => {
     if (!c && h?.AnnouncementGID != f.ANNOUNCEMENT_GID) {
-      let e = new d(m.CLANSTEAMID);
+      let e = new d(v.CLANSTEAMID);
       u.LoadPartnerEventFromAnnoucementGIDAndClanSteamID(
         e,
         f.ANNOUNCEMENT_GID,
@@ -47,9 +47,9 @@ function S(e) {
     w = i();
   if ((s(1500), !S))
     return (0, b.jsx)(`div`, {
-      className: _,
+      className: g,
       style: { height: `500px` },
-      children: (0, b.jsx)(l, { size: `medium`, string: g(`#Loading`) }),
+      children: (0, b.jsx)(l, { size: `medium`, string: m(`#Loading`) }),
     });
   let T =
     (S.visibility_state !== r.k_EEventStateVisible &&
@@ -57,7 +57,7 @@ function S(e) {
     w;
   return (0, b.jsx)(C, {
     eventModel: S,
-    children: (0, b.jsx)(v, {
+    children: (0, b.jsx)(_, {
       children: (0, b.jsx)(p, {
         curator_clanid: S?.clanSteamID?.GetAccountID(),
         children: (0, b.jsx)(o, {

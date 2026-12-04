@@ -4,7 +4,7 @@
 import { o as e } from "./chunk~f025431ab0.js";
 import { It as t, et as n, ot as r, ut as i } from "./chunk~01cfc309bf.js";
 import { Et as a, Tt as o } from "./chunk~d8bbc3d946.js";
-import { Cy as s, Mx as c, lx as l, ox as u } from "./main.js";
+import { Cy as s, Nx as c, sx as l, ux as u } from "./main.js";
 import { n as d } from "./chunk~65d992238f.js";
 var f = e(n()),
   p = e(t());
@@ -13,7 +13,7 @@ function m(e) {
 }
 function h(e) {
   let t = s();
-  return r({ ...g(t, e), enabled: l.logged_in });
+  return r({ ...g(t, e), enabled: u.logged_in });
 }
 function g(e, t) {
   return { queryKey: m(t), queryFn: () => x(e, t) };
@@ -31,7 +31,7 @@ function v(e) {
   return r({
     queryKey: [`AppRelevanceStore`, `StoreRelevance`, e],
     queryFn: () => S(e),
-    enabled: l.logged_in,
+    enabled: u.logged_in,
   });
 }
 function y() {
@@ -58,7 +58,7 @@ async function S(e) {
     n = { arrSimilarPlayedApps: [], bRecommendedByIR: !1 },
     r = (
       await f.default.get(
-        `${u.STORE_BASE_URL}explore/ajaxgetstorerelevancedata`,
+        `${l.STORE_BASE_URL}explore/ajaxgetstorerelevancedata`,
         { params: t, withCredentials: !0, timeout: 1e4 },
       )
     ).data;

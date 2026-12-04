@@ -16,15 +16,15 @@ import {
   Uc as p,
   Vc as m,
   bn as h,
-  cu as g,
-  cy as _,
-  du as v,
-  lu as y,
-  mu as b,
-  ox as x,
+  cb as g,
+  cu as _,
+  cy as v,
+  du as y,
+  lu as b,
+  mu as x,
   ps as S,
   py as C,
-  sb as w,
+  sx as w,
   uu as T,
 } from "./main.js";
 var E = e(t(), 1),
@@ -49,33 +49,33 @@ var E = e(t(), 1),
   G = n();
 function K(e) {
   let { id: t, bPopOutTrailerPlayback: n } = e,
-    { data: r } = _(t),
+    { data: r } = v(t),
     a = p(t),
     { data: o } = d(t),
     [s, c] = (0, E.useState)(!1),
     [l, m] = (0, E.useState)(!1),
     h = u(),
     g = r?.highlights?.filter((e) => !h || e.all_ages),
-    v = g && g?.length > 0 ? g[0] : void 0,
+    _ = g && g?.length > 0 ? g[0] : void 0,
     y = E.useCallback(() => {
-      v && (n ? m(!0) : c((e) => !e));
-    }, [v, n]);
+      _ && (n ? m(!0) : c((e) => !e));
+    }, [_, n]);
   if (!o)
     return (0, G.jsx)(`div`, {
       className: f(k, D),
       children: (0, G.jsx)(i, { size: `medium` }),
     });
-  let b = v
-    ? (0, G.jsx)(Q, { trailer: v, bPlayVideo: s, fnTogglePlayTrailer: y })
+  let b = _
+    ? (0, G.jsx)(Q, { trailer: _, bPlayVideo: s, fnTogglePlayTrailer: y })
     : null;
-  return !v && !a?.length
+  return !_ && !a?.length
     ? null
     : (0, G.jsxs)(`div`, {
         className: f(k, D),
         children: [
           (0, G.jsx)(q, {
             elFeaturedInCenter: b,
-            trailer: v,
+            trailer: _,
             id: t,
             name: o.name || ``,
           }),
@@ -83,7 +83,7 @@ function K(e) {
             ? (0, G.jsx)(Y, { id: t, bShowModal: l, hideModal: () => m(!1) })
             : (0, G.jsx)(J, {
                 name: o.name || ``,
-                trailer: v,
+                trailer: _,
                 bPlayVideo: s,
                 fnTogglePlayTrailer: y,
                 bControls: !0,
@@ -268,7 +268,7 @@ function J(e) {
           muted: !0,
           poster: c != null && c > 0 ? void 0 : r.screenshot_full,
           children: r.microtrailer?.map((e) =>
-            x.IN_CLIENT && e.type == `video/mp4`
+            w.IN_CLIENT && e.type == `video/mp4`
               ? null
               : (0, G.jsx)(
                   `source`,
@@ -281,7 +281,7 @@ function J(e) {
         (0, G.jsx)(`button`, {
           type: `button`,
           className: `wrm1TrwYv0M-`,
-          "aria-label": w(`#Button_Close`),
+          "aria-label": g(`#Button_Close`),
           children: (0, G.jsx)(l, {}),
         }),
     ],
@@ -293,7 +293,7 @@ function Y(e) {
 function X(e) {
   let { id: t, bShowModal: n, trailerBaseID: r, hideModal: i } = e,
     { data: s } = d(t),
-    l = b(t),
+    l = x(t),
     u = (0, E.useMemo)(() => {
       if (l && l.length != 0) {
         if (r) {
@@ -307,8 +307,8 @@ function X(e) {
     p = E.useId(),
     {
       rgDashTrailers: m,
-      rgHlsTrailers: _,
-      strCaptionManufest: x,
+      rgHlsTrailers: g,
+      strCaptionManufest: v,
       strScreenshot: S,
     } = (0, E.useMemo)(() => {
       if (!u)
@@ -318,12 +318,12 @@ function X(e) {
           strCaptionManufest: ``,
           strScreenshot: ``,
         };
-      let { rgDashTrailers: e, rgHlsTrailers: t } = v(u);
+      let { rgDashTrailers: e, rgHlsTrailers: t } = y(u);
       return {
         rgDashTrailers: e,
         rgHlsTrailers: t,
-        strCaptionManufest: g(u),
-        strScreenshot: y(u),
+        strCaptionManufest: _(u),
+        strScreenshot: b(u),
       };
     }, [u]);
   return !u || !u.adaptive_trailers || m.length == 0
@@ -340,11 +340,11 @@ function X(e) {
               className: W,
               children: (0, G.jsx)(o, {
                 dashManifests: m,
-                hlsManifest: _[0] || ``,
+                hlsManifest: g[0] || ``,
                 screenshot: S,
                 altText: u.trailer_name,
                 muteWhenAutoplayBlocked: !0,
-                captionManifest: x,
+                captionManifest: v,
               }),
             }),
             (0, G.jsx)(`div`, {
@@ -386,11 +386,11 @@ function Q(e) {
     onMouseLeave: a,
     role: `presentation`,
     children: [
-      (0, G.jsx)(`img`, { src: y(t), alt: t.trailer_name }),
+      (0, G.jsx)(`img`, { src: b(t), alt: t.trailer_name }),
       (0, G.jsx)(`button`, {
         type: `button`,
         className: H,
-        "aria-label": w(`#Playback_Play_Tooltip`),
+        "aria-label": g(`#Playback_Play_Tooltip`),
         children: (0, G.jsx)(S, {}),
       }),
     ],

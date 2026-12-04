@@ -3,15 +3,15 @@
 
 import { o as e } from "./chunk~f025431ab0.js";
 import { It as t, dt as n } from "./chunk~01cfc309bf.js";
-import { Sy as r, xx as i } from "./main.js";
+import { Sx as r, Sy as i } from "./main.js";
 import "./chunk~7cbe6011f7.js";
 import { i as a, n as o, r as s, t as c } from "./chunk~2e8feda0b1.js";
 var l = `PvNen1Rhhrk-`,
   u = e(t()),
   d = n();
 function f(e) {
-  let { redirectUrl: t = i.STORE_BASE_URL } = e,
-    n = r(),
+  let { redirectUrl: t = r.STORE_BASE_URL } = e,
+    n = i(),
     [f, p] = (0, u.useState)(!1),
     m = e.guest;
   return (0, d.jsx)(`div`, {

@@ -7,16 +7,16 @@ import { Q as a } from "./chunk~f57d770d64.js";
 import { t as o } from "./chunk~93fc7377c2.js";
 import { t as s } from "./chunk~4c13037b22.js";
 import {
-  Jv as c,
-  Kc as l,
-  Yc as u,
-  bl as d,
-  bx as f,
-  fS as p,
-  od as m,
-  ox as h,
-  rl as g,
-  zb as _,
+  Bb as c,
+  Jv as l,
+  Kc as u,
+  Yc as d,
+  bl as f,
+  od as p,
+  pS as m,
+  rl as h,
+  sx as g,
+  xx as _,
 } from "./main.js";
 var v = e(t(), 1),
   y = r(),
@@ -77,12 +77,12 @@ function C(e, t) {
     case `hardwarepreview`:
       return !1;
     default:
-      return (p(!1, `Unknown route specified for link: ` + e), !1);
+      return (m(!1, `Unknown route specified for link: ` + e), !1);
   }
 }
 function w(e) {
   let t =
-    h.COMMUNITY_BASE_URL +
+    g.COMMUNITY_BASE_URL +
     `gid/` +
     e.clanSteamID.ConvertTo64BitString() +
     `/announcements/share/` +
@@ -100,9 +100,9 @@ function E(e) {
   return j(e, `storeview`, `absolute`);
 }
 function D(e, t, n) {
-  if (n) return (e ? `/games/` + f.VANITY_ID : `/groups/` + f.VANITY_ID) + `/`;
+  if (n) return (e ? `/games/` + _.VANITY_ID : `/groups/` + _.VANITY_ID) + `/`;
   let r = e ? `ogg/` + e : `gid/` + t.ConvertTo64BitString();
-  return h.COMMUNITY_BASE_URL + r + `/`;
+  return g.COMMUNITY_BASE_URL + r + `/`;
 }
 function O() {
   return `news`;
@@ -114,18 +114,18 @@ function A(e) {
   return e.clanSteamID.GetAccountID() === 45479024 && !1;
 }
 function j(e, t, n) {
-  let { data: r } = c(e?.appid ? { appid: e.appid } : void 0);
+  let { data: r } = l(e?.appid ? { appid: e.appid } : void 0);
   if (e) return M(e, r, t, n);
 }
 function M(e, t, n, r) {
   let i = r === `relative`,
-    c = i ? `/` : h.STORE_BASE_URL,
+    c = i ? `/` : g.STORE_BASE_URL,
     l = D(e.appid, e.clanSteamID, i);
   n === `view` ? (n = `storeview`) : n === `websitehub` && (n = `newshub`);
   let u = e.GID ? e.GID : ``,
     d = e.AnnouncementGID ? e.AnnouncementGID : ``,
     f = e.BIsOGGEvent() && e.appid && t && e.BHasSaleUpdateLandingPageVanity(),
-    m = e.GetEventType() == 36 || e.BIsCreatorHomeSaleLanding();
+    p = e.GetEventType() == 36 || e.BIsCreatorHomeSaleLanding();
   switch (n) {
     case `publish`:
       return (
@@ -152,7 +152,7 @@ function M(e, t, n, r) {
     case `migrate`:
       return l + `partnerevents/migrate_announcement/` + d;
     case `preview`:
-      return m
+      return p
         ? l + `partnerevents/previewsale/` + u
         : l +
             (e.bOldAnnouncement
@@ -161,7 +161,7 @@ function M(e, t, n, r) {
     case `previewsale`:
       return l + `partnerevents/previewsale/` + u;
     case `admin`:
-      return m
+      return p
         ? `${c}curator/${e.clanSteamID.GetAccountID()}/admin/creatorhome_link`
         : l + `partnerevents`;
     case `community_announcehub`:
@@ -181,7 +181,7 @@ function M(e, t, n, r) {
       return e.jsondata.bSaleEnabled
         ? f
           ? `${s(t)}/${e.GetSaleUpdateLandingPageVanity()}`
-          : m
+          : p
             ? `${c}curator/${e.clanSteamID.GetAccountID()}`
             : c +
               a(
@@ -196,9 +196,9 @@ function M(e, t, n, r) {
       return l + `announcements/detail/` + d;
     case `storeview`:
       if (e.clanSteamID.GetAccountID() == o())
-        return `${h.STORE_BASE_URL}meetsteam/${u}`;
+        return `${g.STORE_BASE_URL}meetsteam/${u}`;
       if (f) return `${s(t)}/${e.GetSaleUpdateLandingPageVanity()}`;
-      if (m) return `${c}curator/${e.clanSteamID.GetAccountID()}`;
+      if (p) return `${c}curator/${e.clanSteamID.GetAccountID()}`;
       {
         let t = e.appid
             ? `app/${e.appid}`
@@ -210,7 +210,7 @@ function M(e, t, n, r) {
     case `usernewshub`:
       return `${c}${O()}/`;
     default:
-      return (p(!1, `Unknown route specified for link`), ``);
+      return (m(!1, `Unknown route specified for link`), ``);
   }
 }
 function N(e, t, n) {
@@ -238,34 +238,34 @@ function F(e, t, n) {
 }
 function I(e) {
   let { eventModel: t, preferredFocus: n } = e,
-    { bCanUseLink: r } = v.useContext(l),
-    a = m(),
+    { bCanUseLink: r } = v.useContext(u),
+    a = p(),
     o = i(),
     s = r && C(e.route, t),
-    c = j(t, e.route, s ? `relative` : `absolute`),
-    f = !s && c ? g(c) : c,
-    p = s || !f ? f : u(f, a),
-    h = j(t, `websitehub`, `absolute`),
-    b = e.route == `websitehub` ? `` : _.Localize(`#EventBrowse_MoreEventsBtn`),
+    l = j(t, e.route, s ? `relative` : `absolute`),
+    m = !s && l ? h(l) : l,
+    g = s || !m ? m : d(m, a),
+    _ = j(t, `websitehub`, `absolute`),
+    b = e.route == `websitehub` ? `` : c.Localize(`#EventBrowse_MoreEventsBtn`),
     x = v.useCallback(() => {
-      h && window.location.assign(h);
-    }, [h]);
+      _ && window.location.assign(_);
+    }, [_]);
   return t
     ? s
-      ? (0, y.jsx)(d, {
+      ? (0, y.jsx)(f, {
           style: e.style,
           className: e.className,
-          href: o.createHref({ pathname: p }),
+          href: o.createHref({ pathname: g }),
           onClick: (t) => {
-            p && (e.onClick?.(t), o.push(p), t.preventDefault());
+            g && (e.onClick?.(t), o.push(g), t.preventDefault());
           },
           onOptionsActionDescription: b,
           onOptionsButton: b ? x : void 0,
           preferredFocus: n,
           children: e.children,
         })
-      : (0, y.jsx)(d, {
-          href: p,
+      : (0, y.jsx)(f, {
+          href: g,
           style: e.style,
           className: e.className,
           onClick: e.onClick,

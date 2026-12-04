@@ -17,55 +17,55 @@ import { t as u } from "./chunk~eefd71512b.js";
 import { t as d } from "./chunk~c55d6473b2.js";
 import { n as f } from "./chunk~a7c5e71e12.js";
 import {
+  $y as ee,
   Au as p,
-  Ax as m,
-  Cx as h,
-  Db as g,
-  Dx as ee,
-  Fu as _,
-  Mx as te,
-  Nx as ne,
-  Ox as re,
-  Qy as ie,
-  Rc as ae,
-  Sy as oe,
-  Ty as se,
-  Xb as v,
-  _S as y,
-  au as ce,
-  bS as b,
-  cr as x,
-  gS as S,
-  gl as le,
-  hS as C,
-  ir as w,
-  jx as ue,
-  ku as de,
-  mS as T,
-  nS as fe,
-  pr as pe,
-  rS as E,
-  td as D,
-  ul as O,
+  BS as m,
+  Fu as h,
+  Mx as g,
+  Nx as _,
+  Ob as te,
+  Ox as ne,
+  Px as re,
+  Rc as ie,
+  SS as v,
+  Sx as y,
+  Sy as ae,
+  Ty as oe,
+  Zb as b,
+  _S as x,
+  au as se,
+  bS as S,
+  cr as C,
+  gS as w,
+  gl as ce,
+  hS as T,
+  iS as E,
+  ir as D,
+  jx as le,
+  ku as ue,
+  kx as de,
+  pr as fe,
+  rS as pe,
+  td as O,
+  ul as k,
   ur as me,
-  vS as k,
-  xS as A,
-  xx as j,
-  yS as M,
-  zS as he,
+  vS as A,
+  wx as j,
+  xS as M,
+  yS as N,
 } from "./main.js";
 import "./chunk~7cbe6011f7.js";
-import { t as ge } from "./chunk~2e8feda0b1.js";
-var N = e(c()),
-  P = class {
+import { t as he } from "./chunk~2e8feda0b1.js";
+var P = e(c()),
+  F = class {
     rgModelNames = [];
     constructor() {
       i(this);
     }
     Init(e) {
       d.Init(e);
-      let t = `${j.STORE_BASE_URL}labs/ajaxgetsimilaritymodelnames`;
-      N.default.get(t).then((e) => {
+      let t = `${y.STORE_BASE_URL}labs/ajaxgetsimilaritymodelnames`;
+      P.default.get(t).then((e) => {
         if (e.data) {
           let t = [];
           for (let n of e.data) n != "default" && t.push(n);
@@ -75,7 +75,7 @@ var N = e(c()),
     }
     async ComputePathBetweenApps(e, t, n, r, i, a, o) {
       let s = Math.acos(n),
-        c = await new ve(
+        c = await new _e(
           async (e) => {
             let t = await this.GetNeighbors(e),
               n = [];
@@ -104,8 +104,8 @@ var N = e(c()),
       throw Error(`Unable to compute path.`);
     }
     async GetNeighbors(e) {
-      let t = `${j.STORE_BASE_URL}labs/ajaxgetsimilarapps?appid=${e}`,
-        n = await N.default.get(t),
+      let t = `${y.STORE_BASE_URL}labs/ajaxgetsimilarapps?appid=${e}`,
+        n = await P.default.get(t),
         r = [];
       if (n.data && n.data.appid == e)
         for (let e = 0; e < n.data.similar_appids.length; e++)
@@ -116,17 +116,17 @@ var N = e(c()),
       return r;
     }
     async EstimateCosts(e, t) {
-      let n = `${j.STORE_BASE_URL}labs/ajaxgetappsimilarities?appidtarget=${t}&${e.map((e) => `appid[]=` + e.toString()).join(`&`)}`,
-        r = await N.default.get(n);
+      let n = `${y.STORE_BASE_URL}labs/ajaxgetappsimilarities?appidtarget=${t}&${e.map((e) => `appid[]=` + e.toString()).join(`&`)}`,
+        r = await P.default.get(n);
       if (r.data && r.data.similarity_scores)
         return r.data.similarity_scores.map((e) => Math.acos(parseFloat(e)));
       throw Error(`Unable to fetch cost estimates`);
     }
   };
-(v([l], P.prototype, `rgModelNames`, void 0),
-  v([E], P.prototype, `GetNeighbors`, null),
-  v([E], P.prototype, `EstimateCosts`, null));
-var _e = class {
+(b([l], F.prototype, `rgModelNames`, void 0),
+  b([E], F.prototype, `GetNeighbors`, null),
+  b([E], F.prototype, `EstimateCosts`, null));
+var ge = class {
     m_fnCompare;
     m_Heap = [];
     m_Length = 0;
@@ -198,7 +198,7 @@ var _e = class {
       }
     }
   },
-  ve = class {
+  _e = class {
     m_fnGetNeighbors;
     m_fnEstimateCosts;
     m_fnEquality;
@@ -210,7 +210,7 @@ var _e = class {
         (this.m_fnIterationCallback = r));
     }
     async FindPath(e, t, n) {
-      let r = new _e((e, t) => e.cost - t.cost),
+      let r = new ge((e, t) => e.cost - t.cost),
         i = new Set();
       r.Push({ node: e, cost: 0 });
       let a = new Map(),
@@ -269,17 +269,17 @@ var _e = class {
       throw Error(`No path found.`);
     }
   },
-  F = new P();
-window.g_LabsSandbox = F;
-var I = e(n()),
-  ye = `WVhYXTPPa5Q-`,
-  be = `x3LMY1wB7Z8-`,
-  L = `n0-NbgKnVgg-`,
-  xe = `_72I-MQtMZj8-`,
-  Se = `MtuwGZaUAng-`,
-  R = `CvXL-Wwt9TQ-`,
-  z = `rCcaMabbZx4-`,
-  B = `ddPMSRBRHGw-`,
+  I = new F();
+window.g_LabsSandbox = I;
+var L = e(n()),
+  ve = `WVhYXTPPa5Q-`,
+  ye = `x3LMY1wB7Z8-`,
+  R = `n0-NbgKnVgg-`,
+  be = `_72I-MQtMZj8-`,
+  xe = `MtuwGZaUAng-`,
+  z = `CvXL-Wwt9TQ-`,
+  B = `rCcaMabbZx4-`,
+  Se = `ddPMSRBRHGw-`,
   V = `_8cUEY8q0nYU-`,
   Ce = `NgWhKdDUzuY-`,
   we = `lgXtUsuljdc-`,
@@ -303,7 +303,7 @@ var I = e(n()),
   Re = `_8NYUdIS8vVE-`,
   ze = `c7rqBghcJoQ-`,
   K = s(),
-  q = class extends I.Component {
+  q = class extends L.Component {
     state = {
       appid: 0,
       appinfo: null,
@@ -333,9 +333,9 @@ var I = e(n()),
         ? (window.clearTimeout(this.m_currentRequest),
           (this.m_currentRequest = window.setTimeout(async () => {
             let e = {
-                cc: j.COUNTRY,
-                l: j.LANGUAGE,
-                realm: he.k_ESteamRealmGlobal,
+                cc: y.COUNTRY,
+                l: y.LANGUAGE,
+                realm: m.k_ESteamRealmGlobal,
                 origin: self.origin,
                 f: `jsonfull`,
                 term: t.replace(` `, `+`),
@@ -343,20 +343,20 @@ var I = e(n()),
                 excluded_tags: [],
                 excluded_content_descriptors: [],
               },
-              n = `${j.STORE_BASE_URL}search/suggest`,
-              r = await N.default.get(n, { params: e, withCredentials: !0 }),
+              n = `${y.STORE_BASE_URL}search/suggest`,
+              r = await P.default.get(n, { params: e, withCredentials: !0 }),
               i;
             ((i = r?.data?.length
               ? r.data.map((e) =>
                   (0, K.jsxs)(
                     `div`,
                     {
-                      className: Se,
+                      className: xe,
                       onClickCapture: () => this.SetSelectedApp(parseInt(e.id)),
                       children: [
-                        (0, K.jsx)(`img`, { src: e.img, className: be }),
+                        (0, K.jsx)(`img`, { src: e.img, className: ye }),
                         (0, K.jsx)(`div`, {
-                          className: L,
+                          className: R,
                           children:
                             e.name +
                             (this.props.showAppIds ? ` (${e.id})` : ``),
@@ -390,7 +390,7 @@ var I = e(n()),
     render() {
       let e = this.props.classOverride ?? `gekZDtV16Ho-`,
         t = null,
-        n = (0, K.jsx)(x, {
+        n = (0, K.jsx)(C, {
           type: `text`,
           onChange: this.UpdateAppSuggestions,
         });
@@ -400,13 +400,13 @@ var I = e(n()),
             (this.props.showAppIds ? ` (${this.state.appid})` : ``)
           : (this.props.strPrompt ?? `Select game`);
         t = (0, K.jsx)(`div`, {
-          className: ye,
-          children: (0, K.jsx)(`div`, { className: L, children: e }),
+          className: ve,
+          children: (0, K.jsx)(`div`, { className: R, children: e }),
         });
       } else if (this.state.mode == `select`) {
         let e = this.state.strSearch.length > 0;
         t = (0, K.jsxs)(`div`, {
-          className: xe,
+          className: be,
           children: [
             n,
             e &&
@@ -425,37 +425,37 @@ var I = e(n()),
       });
     }
   };
-(v([E], q.prototype, `OnDisplayClicked`, null),
-  v([E], q.prototype, `UpdateAppSuggestions`, null),
-  v([E], q.prototype, `OnKeyUp`, null));
-var J = class extends I.Component {
+(b([E], q.prototype, `OnDisplayClicked`, null),
+  b([E], q.prototype, `UpdateAppSuggestions`, null),
+  b([E], q.prototype, `OnKeyUp`, null));
+var J = class extends L.Component {
     render() {
-      if (this.props.appid == 0) return (0, K.jsx)(`div`, { className: R });
+      if (this.props.appid == 0) return (0, K.jsx)(`div`, { className: z });
       {
         let e = d.GetAppInfo(this.props.appid);
-        if (!e || !e.is_valid) return (0, K.jsx)(`div`, { className: R });
+        if (!e || !e.is_valid) return (0, K.jsx)(`div`, { className: z });
         let t = [];
         if (this.props.score) {
-          t.push((0, K.jsx)(`div`, { className: z }, `score-spacer`));
+          t.push((0, K.jsx)(`div`, { className: B }, `score-spacer`));
           let e = Math.round(this.props.score * 100).toString() + `%`;
           t.push(
-            (0, K.jsx)(`div`, { className: B, children: e }, `score-value`),
+            (0, K.jsx)(`div`, { className: Se, children: e }, `score-value`),
           );
         }
         let n = e.name + ` (` + this.props.appid.toString() + `)`,
           r = this.props.fnOnSelected ? this.props.fnOnSelected : (e) => {};
         return (0, K.jsxs)(`div`, {
-          className: R,
+          className: z,
           onClick: () => r(this.props.appid),
-          children: [(0, K.jsx)(`div`, { className: L, children: n }), t],
+          children: [(0, K.jsx)(`div`, { className: R, children: n }), t],
         });
       }
     }
   },
-  Be = class extends I.Component {
+  Be = class extends L.Component {
     state = {};
-    ref_app_a = I.createRef();
-    ref_app_b = I.createRef();
+    ref_app_a = L.createRef();
+    ref_app_b = L.createRef();
     componentDidMount() {
       this.OnAppSelected();
     }
@@ -468,8 +468,8 @@ var J = class extends I.Component {
       ) {
         let e = this.ref_app_a.current.state.appid,
           t = this.ref_app_b.current.state.appid,
-          n = `${j.STORE_BASE_URL}labs/ajaxgetappsimilarities?appidtarget=${e}&appid[]=${t}`;
-        N.default.get(n).then((e) => {
+          n = `${y.STORE_BASE_URL}labs/ajaxgetappsimilarities?appidtarget=${e}&appid[]=${t}`;
+        P.default.get(n).then((e) => {
           e.data && e.data.similarity_scores
             ? this.setState({ score: e.data.similarity_scores[0] })
             : this.setState({ score: null });
@@ -492,7 +492,7 @@ var J = class extends I.Component {
             `similar_app_a`,
           ),
           (0, K.jsx)(`div`, { className: U }),
-          (0, K.jsx)(`div`, { className: B, children: e }),
+          (0, K.jsx)(`div`, { className: Se, children: e }),
           (0, K.jsx)(`div`, { className: U }),
           (0, K.jsx)(
             q,
@@ -508,13 +508,13 @@ var J = class extends I.Component {
       });
     }
   };
-v([E], Be.prototype, `OnAppSelected`, null);
-var Y = class extends I.Component {
+b([E], Be.prototype, `OnAppSelected`, null);
+var Y = class extends L.Component {
   selected_app = 0;
   similar_apps = [];
   similarity_scores = [];
   similarity_model = `default`;
-  app_selector_ref = I.createRef();
+  app_selector_ref = L.createRef();
   constructor(e) {
     (super(e), i(this), e.default_app && this.SetSelectedApp(e.default_app));
   }
@@ -531,8 +531,8 @@ var Y = class extends I.Component {
         (this.selected_app = e),
         this.app_selector_ref.current &&
           this.app_selector_ref.current.SetSelectedApp(e));
-      let t = `${j.STORE_BASE_URL}labs/ajaxgetsimilarapps?appid=${e}&model=${this.similarity_model}`;
-      N.default.get(t).then((e) => {
+      let t = `${y.STORE_BASE_URL}labs/ajaxgetsimilarapps?appid=${e}&model=${this.similarity_model}`;
+      P.default.get(t).then((e) => {
         if (e.data && e.data.appid == this.selected_app) {
           let t = new Set(
             e.data.similar_appids.slice(0, this.props.max_similar),
@@ -570,14 +570,14 @@ var Y = class extends I.Component {
       );
     }
     let r = [];
-    for (let e of F.rgModelNames) {
+    for (let e of I.rgModelNames) {
       let t = { label: (0, K.jsx)(`div`, { children: e }, e), data: e };
       r.push(t);
     }
     return (0, K.jsxs)(`div`, {
       className: Oe,
       children: [
-        (0, K.jsx)(w, {
+        (0, K.jsx)(D, {
           rgOptions: r,
           onChange: this.OnModelChanged,
           selectedOption: `default`,
@@ -594,15 +594,15 @@ var Y = class extends I.Component {
     });
   }
 };
-(v([l], Y.prototype, `selected_app`, void 0),
-  v([l], Y.prototype, `similar_apps`, void 0),
-  v([l], Y.prototype, `similarity_scores`, void 0),
-  v([l], Y.prototype, `similarity_model`, void 0),
-  v([E], Y.prototype, `OnSelectedApp`, null),
-  v([E], Y.prototype, `SetSelectedApp`, null),
-  v([E], Y.prototype, `OnModelChanged`, null),
-  (Y = v([o], Y)));
-var X = class extends I.Component {
+(b([l], Y.prototype, `selected_app`, void 0),
+  b([l], Y.prototype, `similar_apps`, void 0),
+  b([l], Y.prototype, `similarity_scores`, void 0),
+  b([l], Y.prototype, `similarity_model`, void 0),
+  b([E], Y.prototype, `OnSelectedApp`, null),
+  b([E], Y.prototype, `SetSelectedApp`, null),
+  b([E], Y.prototype, `OnModelChanged`, null),
+  (Y = b([o], Y)));
+var X = class extends L.Component {
   selected_app = void 0;
   selected_operator = void 0;
   constructor(e) {
@@ -634,7 +634,7 @@ var X = class extends I.Component {
       children: [
         (0, K.jsx)(`div`, {
           className: Fe,
-          children: (0, K.jsx)(w, {
+          children: (0, K.jsx)(D, {
             rgOptions: e,
             onChange: this.OnSelectedOperator,
             selectedOption: `Plus`,
@@ -645,12 +645,12 @@ var X = class extends I.Component {
     });
   }
 };
-(v([l], X.prototype, `selected_app`, void 0),
-  v([l], X.prototype, `selected_operator`, void 0),
-  v([E], X.prototype, `OnSelectedApp`, null),
-  v([E], X.prototype, `OnSelectedOperator`, null),
-  (X = v([o], X)));
-var Z = class extends I.Component {
+(b([l], X.prototype, `selected_app`, void 0),
+  b([l], X.prototype, `selected_operator`, void 0),
+  b([E], X.prototype, `OnSelectedApp`, null),
+  b([E], X.prototype, `OnSelectedOperator`, null),
+  (X = b([o], X)));
+var Z = class extends L.Component {
   operands = [];
   similarity_model = `default`;
   similar_apps = [];
@@ -659,7 +659,7 @@ var Z = class extends I.Component {
   constructor(e) {
     (super(e), i(this), (this.operand_refs = []));
     for (let t = 0; t < e.max_operands; t++)
-      this.operand_refs.push(I.createRef());
+      this.operand_refs.push(L.createRef());
   }
   OnModelChanged(e, t) {
     ((this.similarity_model = e.data), this.RecomputeExpression());
@@ -682,8 +682,8 @@ var Z = class extends I.Component {
   RecomputeExpression() {
     if (this.operands.length == 0) return;
     let e = this.operands.map((e) => `appid[]=` + e.app.toString()),
-      t = `${j.STORE_BASE_URL}labs/ajaxgetappvectors?${e.join(`&`)}&model=${this.similarity_model}`;
-    N.default.get(t).then((e) => {
+      t = `${y.STORE_BASE_URL}labs/ajaxgetappvectors?${e.join(`&`)}&model=${this.similarity_model}`;
+    P.default.get(t).then((e) => {
       if (
         ((this.similar_apps = []),
         (this.similarity_scores = []),
@@ -705,8 +705,8 @@ var Z = class extends I.Component {
               .map((e) => e / r)
               .map((e) => `x[]=` + e)
               .join(`&`),
-            n = `${j.STORE_BASE_URL}labs/ajaxgetmostsimilarappstovector?${e}&model=${this.similarity_model}`;
-          N.default.get(n).then((e) => {
+            n = `${y.STORE_BASE_URL}labs/ajaxgetmostsimilarappstovector?${e}&model=${this.similarity_model}`;
+          P.default.get(n).then((e) => {
             let t = new Set(
               e.data.similar_appids.slice(0, this.props.max_similar),
             );
@@ -721,7 +721,7 @@ var Z = class extends I.Component {
   }
   render() {
     let e = [];
-    for (let t of F.rgModelNames) {
+    for (let t of I.rgModelNames) {
       let n = { label: (0, K.jsx)(`div`, { children: t }, t), data: t };
       e.push(n);
     }
@@ -762,7 +762,7 @@ var Z = class extends I.Component {
     return (0, K.jsxs)(`div`, {
       className: Ne,
       children: [
-        (0, K.jsx)(w, {
+        (0, K.jsx)(D, {
           rgOptions: e,
           onChange: this.OnModelChanged,
           selectedOption: `default`,
@@ -776,15 +776,15 @@ var Z = class extends I.Component {
     });
   }
 };
-(v([l], Z.prototype, `operands`, void 0),
-  v([l], Z.prototype, `similarity_model`, void 0),
-  v([l], Z.prototype, `similar_apps`, void 0),
-  v([l], Z.prototype, `similarity_scores`, void 0),
-  v([E], Z.prototype, `OnModelChanged`, null),
-  v([E], Z.prototype, `OnAddOperand`, null),
-  v([E], Z.prototype, `OnOperandChanged`, null),
-  (Z = v([o], Z)));
-var Q = class extends I.Component {
+(b([l], Z.prototype, `operands`, void 0),
+  b([l], Z.prototype, `similarity_model`, void 0),
+  b([l], Z.prototype, `similar_apps`, void 0),
+  b([l], Z.prototype, `similarity_scores`, void 0),
+  b([E], Z.prototype, `OnModelChanged`, null),
+  b([E], Z.prototype, `OnAddOperand`, null),
+  b([E], Z.prototype, `OnOperandChanged`, null),
+  (Z = b([o], Z)));
+var Q = class extends L.Component {
   constructor(e) {
     (super(e), i(this));
   }
@@ -801,7 +801,7 @@ var Q = class extends I.Component {
       ((this.in_progress = !0),
       (this.progress_iteration = 0),
       (this.found_path = void 0),
-      F.ComputePathBetweenApps(
+      I.ComputePathBetweenApps(
         this.app_start,
         this.app_end,
         0.75,
@@ -838,7 +838,7 @@ var Q = class extends I.Component {
         this.app_end != 0 &&
         !this.in_progress &&
         this.app_start != this.app_end,
-      t = e ? W : ae(W, void 0),
+      t = e ? W : ie(W, void 0),
       n = null;
     n = this.in_progress
       ? (0, K.jsx)(`div`, {
@@ -887,28 +887,28 @@ var Q = class extends I.Component {
     });
   }
 };
-(v([l], Q.prototype, `app_start`, void 0),
-  v([l], Q.prototype, `app_end`, void 0),
-  v([l], Q.prototype, `in_progress`, void 0),
-  v([l], Q.prototype, `progress_iteration`, void 0),
-  v([l], Q.prototype, `found_path`, void 0),
-  v([E], Q.prototype, `IterationCallback`, null),
-  v([E], Q.prototype, `Pathfind`, null),
-  v([E], Q.prototype, `OnSelectedStartApp`, null),
-  v([E], Q.prototype, `OnSelectedEndApp`, null),
-  (Q = v([o], Q)));
+(b([l], Q.prototype, `app_start`, void 0),
+  b([l], Q.prototype, `app_end`, void 0),
+  b([l], Q.prototype, `in_progress`, void 0),
+  b([l], Q.prototype, `progress_iteration`, void 0),
+  b([l], Q.prototype, `found_path`, void 0),
+  b([E], Q.prototype, `IterationCallback`, null),
+  b([E], Q.prototype, `Pathfind`, null),
+  b([E], Q.prototype, `OnSelectedStartApp`, null),
+  b([E], Q.prototype, `OnSelectedEndApp`, null),
+  (Q = b([o], Q)));
 function Ve() {
   return (0, K.jsxs)(K.Fragment, {
     children: [
       (0, K.jsx)(`h1`, { children: `Similar Games` }),
       (0, K.jsx)(Y, { max_similar: 10 }),
-      (0, K.jsx)(`div`, { className: z }),
+      (0, K.jsx)(`div`, { className: B }),
       (0, K.jsx)(`h1`, { children: `Similarity` }),
       (0, K.jsx)(Be, {}),
-      (0, K.jsx)(`div`, { className: z }),
+      (0, K.jsx)(`div`, { className: B }),
       (0, K.jsx)(`h1`, { children: `Mixer` }),
       (0, K.jsx)(Z, { max_similar: 10, max_operands: 6 }),
-      (0, K.jsx)(`div`, { className: z }),
+      (0, K.jsx)(`div`, { className: B }),
       (0, K.jsx)(`h1`, { children: `Pathfinder` }),
       (0, K.jsx)(Q, {}),
     ],
@@ -932,57 +932,57 @@ var $ = e(r(), 1),
             tag_score_factor: {
               n: 1,
               d: 1,
-              br: y.readDouble,
-              bw: A.writeDouble,
+              br: A.readDouble,
+              bw: v.writeDouble,
             },
             playtime_max_seconds: {
               n: 10,
               d: 36e4,
-              br: y.readInt32,
-              bw: A.writeInt32,
+              br: A.readInt32,
+              bw: v.writeInt32,
             },
             playtime_max_games: {
               n: 11,
               d: 3,
-              br: y.readInt32,
-              bw: A.writeInt32,
+              br: A.readInt32,
+              bw: v.writeInt32,
             },
             playtime_score_factor: {
               n: 12,
               d: 0.9,
-              br: y.readDouble,
-              bw: A.writeDouble,
+              br: A.readDouble,
+              bw: v.writeDouble,
             },
-            popularity_factor: { n: 20, d: 5, br: y.readEnum, bw: A.writeEnum },
+            popularity_factor: { n: 20, d: 5, br: A.readEnum, bw: v.writeEnum },
             popularity_reciprocal: {
               n: 21,
               d: 1e4,
-              br: y.readInt32,
-              bw: A.writeInt32,
+              br: A.readInt32,
+              bw: v.writeInt32,
             },
             popularity_base_score: {
               n: 22,
               d: `5000000`,
-              br: y.readInt64String,
-              bw: A.writeInt64String,
+              br: A.readInt64String,
+              bw: v.writeInt64String,
             },
-            played_since: { n: 23, br: y.readUint32, bw: A.writeUint32 },
+            played_since: { n: 23, br: A.readUint32, bw: v.writeUint32 },
           },
         }),
         e.sm_m
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= k(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= N(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return b(e.M(), t, n);
+      return M(e.M(), t, n);
     }
     static fromObject(t) {
-      return S(e.M(), t);
+      return x(e.M(), t);
     }
     static deserializeBinary(t) {
       let n = new $.BinaryReader(t),
@@ -990,14 +990,14 @@ var $ = e(r(), 1),
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return C(e.MBF(), t, n);
+      return w(e.MBF(), t, n);
     }
     serializeBinary() {
       var t = new $.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      M(e.M(), t, n);
+      S(e.M(), t, n);
     }
     serializeBase64String() {
       var t = new $.BinaryWriter();
@@ -1023,30 +1023,30 @@ var $ = e(r(), 1),
           fields: {
             steamid: {
               n: 1,
-              br: y.readFixed64String,
-              bw: A.writeFixed64String,
+              br: A.readFixed64String,
+              bw: v.writeFixed64String,
             },
-            country_code: { n: 2, br: y.readString, bw: A.writeString },
-            ids: { n: 3, c: ue, r: !0, q: !0 },
+            country_code: { n: 2, br: A.readString, bw: v.writeString },
+            ids: { n: 3, c: g, r: !0, q: !0 },
             options: { n: 4, c: He },
-            debug: { n: 5, br: y.readBool, bw: A.writeBool },
-            include_owned_games: { n: 6, br: y.readBool, bw: A.writeBool },
+            debug: { n: 5, br: A.readBool, bw: v.writeBool },
+            include_owned_games: { n: 6, br: A.readBool, bw: v.writeBool },
           },
         }),
         e.sm_m
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= k(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= N(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return b(e.M(), t, n);
+      return M(e.M(), t, n);
     }
     static fromObject(t) {
-      return S(e.M(), t);
+      return x(e.M(), t);
     }
     static deserializeBinary(t) {
       let n = new $.BinaryReader(t),
@@ -1054,14 +1054,14 @@ var $ = e(r(), 1),
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return C(e.MBF(), t, n);
+      return w(e.MBF(), t, n);
     }
     serializeBinary() {
       var t = new $.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      M(e.M(), t, n);
+      S(e.M(), t, n);
     }
     serializeBase64String() {
       var t = new $.BinaryWriter();
@@ -1090,16 +1090,16 @@ var $ = e(r(), 1),
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= k(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= N(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return b(e.M(), t, n);
+      return M(e.M(), t, n);
     }
     static fromObject(t) {
-      return S(e.M(), t);
+      return x(e.M(), t);
     }
     static deserializeBinary(t) {
       let n = new $.BinaryReader(t),
@@ -1107,14 +1107,14 @@ var $ = e(r(), 1),
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return C(e.MBF(), t, n);
+      return w(e.MBF(), t, n);
     }
     serializeBinary() {
       var t = new $.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      M(e.M(), t, n);
+      S(e.M(), t, n);
     }
     serializeBase64String() {
       var t = new $.BinaryWriter();
@@ -1138,10 +1138,10 @@ var $ = e(r(), 1),
         (e.sm_m ||= {
           proto: e,
           fields: {
-            id: { n: 1, c: ue },
-            already_owned: { n: 2, br: y.readBool, bw: A.writeBool },
-            weight: { n: 3, br: y.readDouble, bw: A.writeDouble },
-            weight_before_dedupe: { n: 4, br: y.readDouble, bw: A.writeDouble },
+            id: { n: 1, c: g },
+            already_owned: { n: 2, br: A.readBool, bw: v.writeBool },
+            weight: { n: 3, br: A.readDouble, bw: v.writeDouble },
+            weight_before_dedupe: { n: 4, br: A.readDouble, bw: v.writeDouble },
             debug_matches: { n: 50, c: Ke, r: !0, q: !0 },
             debug_popularity: { n: 51, c: qe },
           },
@@ -1150,16 +1150,16 @@ var $ = e(r(), 1),
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= k(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= N(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return b(e.M(), t, n);
+      return M(e.M(), t, n);
     }
     static fromObject(t) {
-      return S(e.M(), t);
+      return x(e.M(), t);
     }
     static deserializeBinary(t) {
       let n = new $.BinaryReader(t),
@@ -1167,14 +1167,14 @@ var $ = e(r(), 1),
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return C(e.MBF(), t, n);
+      return w(e.MBF(), t, n);
     }
     serializeBinary() {
       var t = new $.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      M(e.M(), t, n);
+      S(e.M(), t, n);
     }
     serializeBase64String() {
       var t = new $.BinaryWriter();
@@ -1198,25 +1198,25 @@ var $ = e(r(), 1),
         (e.sm_m ||= {
           proto: e,
           fields: {
-            source_app: { n: 1, br: y.readInt32, bw: A.writeInt32 },
-            weight: { n: 2, br: y.readDouble, bw: A.writeDouble },
-            similarity: { n: 3, br: y.readDouble, bw: A.writeDouble },
+            source_app: { n: 1, br: A.readInt32, bw: v.writeInt32 },
+            weight: { n: 2, br: A.readDouble, bw: v.writeDouble },
+            similarity: { n: 3, br: A.readDouble, bw: v.writeDouble },
           },
         }),
         e.sm_m
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= k(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= N(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return b(e.M(), t, n);
+      return M(e.M(), t, n);
     }
     static fromObject(t) {
-      return S(e.M(), t);
+      return x(e.M(), t);
     }
     static deserializeBinary(t) {
       let n = new $.BinaryReader(t),
@@ -1224,14 +1224,14 @@ var $ = e(r(), 1),
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return C(e.MBF(), t, n);
+      return w(e.MBF(), t, n);
     }
     serializeBinary() {
       var t = new $.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      M(e.M(), t, n);
+      S(e.M(), t, n);
     }
     serializeBase64String() {
       var t = new $.BinaryWriter();
@@ -1255,12 +1255,12 @@ var $ = e(r(), 1),
         (e.sm_m ||= {
           proto: e,
           fields: {
-            rank: { n: 1, br: y.readUint32, bw: A.writeUint32 },
-            popularity_factor: { n: 2, br: y.readDouble, bw: A.writeDouble },
+            rank: { n: 1, br: A.readUint32, bw: v.writeUint32 },
+            popularity_factor: { n: 2, br: A.readDouble, bw: v.writeDouble },
             weight_before_popularity: {
               n: 3,
-              br: y.readDouble,
-              bw: A.writeDouble,
+              br: A.readDouble,
+              bw: v.writeDouble,
             },
           },
         }),
@@ -1268,16 +1268,16 @@ var $ = e(r(), 1),
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= k(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= N(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return b(e.M(), t, n);
+      return M(e.M(), t, n);
     }
     static fromObject(t) {
-      return S(e.M(), t);
+      return x(e.M(), t);
     }
     static deserializeBinary(t) {
       let n = new $.BinaryReader(t),
@@ -1285,14 +1285,14 @@ var $ = e(r(), 1),
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return C(e.MBF(), t, n);
+      return w(e.MBF(), t, n);
     }
     serializeBinary() {
       var t = new $.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      M(e.M(), t, n);
+      S(e.M(), t, n);
     }
     serializeBase64String() {
       var t = new $.BinaryWriter();
@@ -1318,30 +1318,30 @@ var $ = e(r(), 1),
           fields: {
             steamid: {
               n: 1,
-              br: y.readFixed64String,
-              bw: A.writeFixed64String,
+              br: A.readFixed64String,
+              bw: v.writeFixed64String,
             },
-            sort: { n: 2, d: 1, br: y.readEnum, bw: A.writeEnum },
-            clusters_to_return: { n: 3, br: y.readInt32, bw: A.writeInt32 },
-            cluster_index: { n: 4, br: y.readInt32, bw: A.writeInt32 },
-            context: { n: 10, c: ee },
-            data_request: { n: 11, c: re },
+            sort: { n: 2, d: 1, br: A.readEnum, bw: v.writeEnum },
+            clusters_to_return: { n: 3, br: A.readInt32, bw: v.writeInt32 },
+            cluster_index: { n: 4, br: A.readInt32, bw: v.writeInt32 },
+            context: { n: 10, c: ne },
+            data_request: { n: 11, c: de },
           },
         }),
         e.sm_m
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= k(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= N(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return b(e.M(), t, n);
+      return M(e.M(), t, n);
     }
     static fromObject(t) {
-      return S(e.M(), t);
+      return x(e.M(), t);
     }
     static deserializeBinary(t) {
       let n = new $.BinaryReader(t),
@@ -1349,14 +1349,14 @@ var $ = e(r(), 1),
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return C(e.MBF(), t, n);
+      return w(e.MBF(), t, n);
     }
     serializeBinary() {
       var t = new $.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      M(e.M(), t, n);
+      S(e.M(), t, n);
     }
     serializeBase64String() {
       var t = new $.BinaryWriter();
@@ -1385,16 +1385,16 @@ var $ = e(r(), 1),
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= k(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= N(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return b(e.M(), t, n);
+      return M(e.M(), t, n);
     }
     static fromObject(t) {
-      return S(e.M(), t);
+      return x(e.M(), t);
     }
     static deserializeBinary(t) {
       let n = new $.BinaryReader(t),
@@ -1402,14 +1402,14 @@ var $ = e(r(), 1),
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return C(e.MBF(), t, n);
+      return w(e.MBF(), t, n);
     }
     serializeBinary() {
       var t = new $.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      M(e.M(), t, n);
+      S(e.M(), t, n);
     }
     serializeBase64String() {
       var t = new $.BinaryWriter();
@@ -1433,31 +1433,31 @@ var $ = e(r(), 1),
         (e.sm_m ||= {
           proto: e,
           fields: {
-            cluster_id: { n: 1, br: y.readInt32, bw: A.writeInt32 },
-            playtime_forever: { n: 2, br: y.readInt32, bw: A.writeInt32 },
-            playtime_2weeks: { n: 3, br: y.readInt32, bw: A.writeInt32 },
-            last_played: { n: 4, br: y.readUint32, bw: A.writeUint32 },
+            cluster_id: { n: 1, br: A.readInt32, bw: v.writeInt32 },
+            playtime_forever: { n: 2, br: A.readInt32, bw: v.writeInt32 },
+            playtime_2weeks: { n: 3, br: A.readInt32, bw: v.writeInt32 },
+            last_played: { n: 4, br: A.readUint32, bw: v.writeUint32 },
             played_appids: {
               n: 5,
               r: !0,
               q: !0,
-              br: y.readInt32,
-              pbr: y.readPackedInt32,
-              bw: A.writeRepeatedInt32,
+              br: A.readInt32,
+              pbr: A.readPackedInt32,
+              bw: v.writeRepeatedInt32,
             },
             similar_items_appids: {
               n: 6,
               r: !0,
               q: !0,
-              br: y.readInt32,
-              pbr: y.readPackedInt32,
-              bw: A.writeRepeatedInt32,
+              br: A.readInt32,
+              pbr: A.readPackedInt32,
+              bw: v.writeRepeatedInt32,
             },
-            similar_items: { n: 7, c: m, r: !0, q: !0 },
+            similar_items: { n: 7, c: le, r: !0, q: !0 },
             similar_item_popularity_score: {
               n: 8,
-              br: y.readDouble,
-              bw: A.writeDouble,
+              br: A.readDouble,
+              bw: v.writeDouble,
             },
           },
         }),
@@ -1465,16 +1465,16 @@ var $ = e(r(), 1),
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= k(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= N(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return b(e.M(), t, n);
+      return M(e.M(), t, n);
     }
     static fromObject(t) {
-      return S(e.M(), t);
+      return x(e.M(), t);
     }
     static deserializeBinary(t) {
       let n = new $.BinaryReader(t),
@@ -1482,14 +1482,14 @@ var $ = e(r(), 1),
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return C(e.MBF(), t, n);
+      return w(e.MBF(), t, n);
     }
     serializeBinary() {
       var t = new $.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      M(e.M(), t, n);
+      S(e.M(), t, n);
     }
     serializeBase64String() {
       var t = new $.BinaryWriter();
@@ -1504,7 +1504,7 @@ var $ = e(r(), 1),
   function t(e, t, n) {
     return e.SendMsg(
       `StoreAppSimilarity.PrioritizeAppsForUser#1`,
-      ne(Ue, t, n),
+      re(Ue, t, n),
       We,
       { bConstMethod: !0, ePrivilege: 2, eWebAPIKeyRequirement: 2 },
     );
@@ -1513,7 +1513,7 @@ var $ = e(r(), 1),
   function n(e, t, n) {
     return e.SendMsg(
       `StoreAppSimilarity.IdentifyClustersFromPlaytime#1`,
-      ne(Je, t, n),
+      re(Je, t, n),
       Ye,
       { ePrivilege: 2, eWebAPIKeyRequirement: 2, rgBrowserAPISites: [`store`] },
     );
@@ -1530,13 +1530,13 @@ var Qe = class {
     }
   },
   $e = class {
-    m_callbacksLoaded = new fe();
+    m_callbacksLoaded = new pe();
     m_rgClusters;
     constructor(e, t, n, r, i) {
-      let a = te.Init(Je);
-      (de(a),
+      let a = _.Init(Je);
+      (ue(a),
         i && p(a, i),
-        a.Body().set_steamid(t || h.steamid),
+        a.Body().set_steamid(t || j.steamid),
         r && a.Body().set_clusters_to_return(r),
         a.Body().set_sort(n),
         Ze.IdentifyClustersFromPlaytime(e.GetServiceTransport(), a).then(
@@ -1552,7 +1552,7 @@ var Qe = class {
     ReadCluster(e, t) {
       let n = [];
       return (
-        t && (n = e.similar_items().map((e) => ce.Get().ReadItem(e, t))),
+        t && (n = e.similar_items().map((e) => se.Get().ReadItem(e, t))),
         {
           nClusterID: e.cluster_id(),
           nPlaytimeMinutes: e.playtime_forever(),
@@ -1575,9 +1575,9 @@ var Qe = class {
     }
   };
 function et(e, t, n, r = 1, i = null, a = []) {
-  let [o, s] = I.useState(null);
+  let [o, s] = L.useState(null);
   return (
-    I.useEffect(() => {
+    L.useEffect(() => {
       if ((s(null), n))
         return e.LoadPlaytimeClusters(n, r, i, t).RegisterOnReadyCallback(s)
           .Unregister;
@@ -1592,7 +1592,7 @@ var tt = `U1eVOPgq7Qs-`,
   at = `sxMHArvxX2E-`;
 function ot(e) {
   let { SteamInterface: t } = e,
-    n = I.useRef(void 0);
+    n = L.useRef(void 0);
   return (
     (n.current ||= new Qe(t)),
     (0, K.jsxs)(K.Fragment, {
@@ -1627,48 +1627,48 @@ var st = {
 };
 function ct(e) {
   let { SimilarityStore: t } = e,
-    [n, r] = I.useState(h.steamid),
-    [i, a] = I.useState(`10`),
-    [o, s] = I.useState(1),
-    c = I.useCallback((e) => r(e.currentTarget.value), [r]),
-    l = I.useCallback((e) => a(e.currentTarget.value), [a]),
-    d = I.useCallback((e) => s(e.data), [s]),
+    [n, r] = L.useState(j.steamid),
+    [i, a] = L.useState(`10`),
+    [o, s] = L.useState(1),
+    c = L.useCallback((e) => r(e.currentTarget.value), [r]),
+    l = L.useCallback((e) => a(e.currentTarget.value), [a]),
+    d = L.useCallback((e) => s(e.data), [s]),
     f = !1,
-    p = I.useRef(h.steamid),
-    m = n && new ie(n);
+    p = L.useRef(j.steamid),
+    m = n && new ee(n);
   m &&
     m.BIsValid() &&
     m.BIsIndividualAccount() &&
     ((p.current = m.ConvertTo64BitString()), (f = !0));
-  let g;
-  i && !isNaN(parseInt(i)) && (g = parseInt(i));
-  let ee = I.useMemo(() => {
+  let h;
+  i && !isNaN(parseInt(i)) && (h = parseInt(i));
+  let g = L.useMemo(() => {
       let e = [];
       for (let t in st) e.push({ data: Number(t), label: st[t] });
       return e;
     }, []),
-    _ = et(t, { include_assets: !0, include_basic_info: !0 }, p.current, o, g);
+    _ = et(t, { include_assets: !0, include_basic_info: !0 }, p.current, o, h);
   return (0, K.jsxs)(`div`, {
     children: [
       (0, K.jsxs)(me, {
         className: tt,
         children: [
-          (0, K.jsx)(x, {
+          (0, K.jsx)(C, {
             label: `SteamID`,
             type: `text`,
             value: n,
             onChange: c,
             description: !f && `Invalid SteamID`,
           }),
-          (0, K.jsx)(x, {
+          (0, K.jsx)(C, {
             label: `Clusters to return (Set to blank for all clusters)`,
             type: `text`,
             value: i,
             onChange: l,
           }),
-          (0, K.jsx)(w, {
+          (0, K.jsx)(D, {
             label: `Sort clusters by`,
-            rgOptions: ee,
+            rgOptions: g,
             selectedOption: o,
             onChange: d,
           }),
@@ -1683,17 +1683,17 @@ function lt(e) {
   let { rgPlaytimeClusters: t } = e;
   return (0, K.jsx)(`div`, {
     children: t.map((e) =>
-      (0, K.jsx)(O, { children: (0, K.jsx)(ut, { cluster: e }) }, e.nClusterID),
+      (0, K.jsx)(k, { children: (0, K.jsx)(ut, { cluster: e }) }, e.nClusterID),
     ),
   });
 }
 function ut(e) {
   let { cluster: t } = e,
-    [n, r] = I.useState(!1),
-    i = I.useCallback(() => r(!0), [r]),
-    [a, o] = I.useState(!1),
-    s = I.useCallback(() => o(!0), [o]),
-    c = le({ onEnter: s });
+    [n, r] = L.useState(!1),
+    i = L.useCallback(() => r(!0), [r]),
+    [a, o] = L.useState(!1),
+    s = L.useCallback(() => o(!0), [o]),
+    c = ce({ onEnter: s });
   return (0, K.jsxs)(`div`, {
     ref: c,
     className: nt,
@@ -1702,7 +1702,7 @@ function ut(e) {
         className: rt,
         children: [
           (0, K.jsxs)(`h1`, { children: [`Cluster `, t.nClusterID] }),
-          (0, K.jsx)(O, {
+          (0, K.jsx)(k, {
             children: (0, K.jsxs)(`div`, {
               className: void 0,
               children: [
@@ -1718,7 +1718,7 @@ function ut(e) {
                   children: [
                     (0, K.jsx)(`b`, { children: `Last Played:` }),
                     ` `,
-                    g(t.rtLastPlayed),
+                    te(t.rtLastPlayed),
                     ` `,
                   ],
                 }),
@@ -1729,7 +1729,7 @@ function ut(e) {
                     a &&
                       t.rgAppIDsPlayed.map((e) =>
                         (0, K.jsxs)(
-                          I.Fragment,
+                          L.Fragment,
                           { children: [(0, K.jsx)(ft, { appid: e }), `, `] },
                           e,
                         ),
@@ -1758,7 +1758,7 @@ function ut(e) {
         className: it,
         children: [
           (0, K.jsx)(`h3`, { children: `Similar titles:` }),
-          (0, K.jsx)(O, {
+          (0, K.jsx)(k, {
             children: (0, K.jsx)(`ul`, {
               children: t.rgSimilarItems.map((e, t) =>
                 n || t < 4
@@ -1772,7 +1772,7 @@ function ut(e) {
             }),
           }),
           !n &&
-            (0, K.jsxs)(pe, {
+            (0, K.jsxs)(fe, {
               onClick: i,
               children: [`Show all `, t.rgSimilarItems.length],
             }),
@@ -1821,12 +1821,12 @@ var mt = [
   },
 ];
 function ht(e) {
-  let [n, r] = I.useState(!1),
-    i = h.logged_in,
-    o = se();
+  let [n, r] = L.useState(!1),
+    i = j.logged_in,
+    o = oe();
   if (
-    ((0, I.useEffect)(() => {
-      (F.Init(o), r(!0));
+    ((0, L.useEffect)(() => {
+      (I.Init(o), r(!0));
     }, [o]),
     !n)
   )
@@ -1851,9 +1851,9 @@ function ht(e) {
           className: Le,
           children: mt.map((e) =>
             (0, K.jsx)(
-              _,
+              h,
               {
-                to: `${D.LabsSandbox()}/${e.path}`,
+                to: `${O.LabsSandbox()}/${e.path}`,
                 className: Re,
                 activeClassName: ze,
                 children: e.name,
@@ -1864,13 +1864,13 @@ function ht(e) {
         }),
         (0, K.jsx)(`div`, {
           className: De,
-          children: (0, K.jsx)(O, {
+          children: (0, K.jsx)(k, {
             children: (0, K.jsx)(t, {
               children: mt.map((e, t) =>
                 (0, K.jsx)(
                   a,
                   {
-                    path: `${D.LabsSandbox()}/${e.path}`,
+                    path: `${O.LabsSandbox()}/${e.path}`,
                     render: (t) =>
                       !e.requires_login || i
                         ? e.render({ ...t, ...s })
@@ -1887,11 +1887,11 @@ function ht(e) {
   });
 }
 function gt() {
-  let e = oe();
+  let e = ae();
   return (0, K.jsxs)(`div`, {
     children: [
       (0, K.jsx)(`h3`, { children: `Please login to view this page.` }),
-      (0, K.jsx)(ge, {
+      (0, K.jsx)(he, {
         transport: e,
         platform: 2,
         onComplete: () => window.location.reload(),

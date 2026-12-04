@@ -46,11 +46,11 @@ import {
   Uv as z,
   Xc as ne,
   bl as re,
-  jl as ie,
-  od as B,
-  rl as ae,
-  rx as V,
-  sb as H,
+  cb as ie,
+  ix as B,
+  jl as ae,
+  od as V,
+  rl as H,
   sy as U,
   ty as W,
 } from "./main.js";
@@ -104,7 +104,7 @@ function Pe(e) {
       bPreferDemoStorePage: l,
       bShowEarlyAccessBanner: u,
     } = e,
-    f = V(),
+    f = B(),
     [p, m] = K.useState(!1),
     [_, v] = K.useState(!1),
     [y, b] = K.useState(!1),
@@ -139,7 +139,7 @@ function Pe(e) {
     });
   return (0, Z.jsxs)(F, {
     className: L({ [i]: !0, [Q + a]: a == 0 }),
-    navEntryPreferPosition: ie.PREFERRED_CHILD,
+    navEntryPreferPosition: ae.PREFERRED_CHILD,
     navKey: o,
     onFocusWithin: v,
     ...j,
@@ -192,8 +192,8 @@ function Fe(e) {
       childAppType: i,
       bPreferDemoStorePage: a,
     } = e,
-    s = B(),
-    l = V(),
+    s = V(),
+    l = B(),
     { data: u } = z(n),
     d = k(n);
   return u
@@ -206,7 +206,7 @@ function Fe(e) {
           children: [
             (0, Z.jsx)(`div`, {
               className: o,
-              children: H(
+              children: ie(
                 i == 11
                   ? `#SalePage_ParentApp_SoundTrack`
                   : `#SalePage_ParentApp_DLC`,
@@ -243,13 +243,13 @@ function Ie(e) {
       bShowEarlyAccessBanner: d,
       bPreferAssetWithoutOverride: f,
     } = e,
-    p = B(),
+    p = V(),
     m = te(),
-    h = V(),
+    h = B(),
     g = y(t),
     { data: _ } = I(t);
   if (!_) return null;
-  let v = r ? void 0 : ae(ne(`${T(_, u)}${i ? `?${i}` : ``}`, p, m)),
+  let v = r ? void 0 : H(ne(`${T(_, u)}${i ? `?${i}` : ``}`, p, m)),
     b = r ? F : re,
     S = c && h,
     C = S && o == `library`,

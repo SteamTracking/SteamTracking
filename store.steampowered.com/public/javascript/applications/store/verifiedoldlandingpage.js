@@ -14,7 +14,7 @@ import { t as d } from "./chunk~4dd1695ad6.js";
 import {
   Bc as f,
   Jv as p,
-  NS as m,
+  PS as m,
   Rc as h,
   Uv as g,
   _t as _,
@@ -22,13 +22,13 @@ import {
   cd as y,
   du as b,
   fu as x,
-  ox as S,
-  rx as C,
+  ix as S,
+  sx as C,
   ul as w,
 } from "./main.js";
 var T = n();
 function E(e) {
-  return C()
+  return S()
     ? (0, T.jsx)(c, { ...e })
     : s()
       ? (0, T.jsx)(c, { ...e, bShowReviewSummary: !0 })
@@ -55,7 +55,7 @@ function V(e) {
   return (
     (0, B.useEffect)(() => {
       if (a) {
-        let e = `${S.STORE_BASE_URL}${a.store_url_path}`.replace(
+        let e = `${C.STORE_BASE_URL}${a.store_url_path}`.replace(
           `/app/`,
           n ?? `/verified/`,
         );
@@ -73,7 +73,7 @@ function V(e) {
 function H(e) {
   let { id: t } = e,
     { data: n } = p(t),
-    i = `${S.CLAN_CDN_ASSET_URL}images/41316928/846f603df6057b070667f2741730c2038648955d.png`;
+    i = `${C.CLAN_CDN_ASSET_URL}images/41316928/846f603df6057b070667f2741730c2038648955d.png`;
   return (0, T.jsxs)(T.Fragment, {
     children: [
       (0, T.jsx)(`div`, {
@@ -99,7 +99,7 @@ function H(e) {
           `#VerifiedProgram_DeckSubTitle`,
           (0, T.jsx)(v, {
             className: O,
-            href: `${S.STORE_BASE_URL}greatondeck`,
+            href: `${C.STORE_BASE_URL}greatondeck`,
             children: r.Localize(`#VerifiedProgram_GreatOnDeck`),
           }),
         ),
@@ -158,7 +158,7 @@ function G(e) {
   });
 }
 function K(e) {
-  let t = y(`${S.STORE_BASE_URL}steamdeck?utm_source=verifiedpage`, `banner`);
+  let t = y(`${C.STORE_BASE_URL}steamdeck?utm_source=verifiedpage`, `banner`);
   return (0, T.jsx)(v, {
     href: t,
     className: h(R),
@@ -170,7 +170,7 @@ function q(e) {
     { data: n } = p(t),
     i = x(t);
   if (!i) return null;
-  let a = `${S.CLAN_CDN_ASSET_URL}images/39049601/8f21143ba4f6331e117568740aa286e975a5afb1.png`,
+  let a = `${C.CLAN_CDN_ASSET_URL}images/39049601/8f21143ba4f6331e117568740aa286e975a5afb1.png`,
     { rgDashTrailers: o, rgHlsTrailers: s } = b(i);
   return (0, T.jsxs)(`div`, {
     className: P,
@@ -205,7 +205,7 @@ function q(e) {
 }
 function J(e) {
   let t = o(),
-    n = m(S.LANGUAGE);
+    n = m(C.LANGUAGE);
   return (0, T.jsx)(a, {
     language: n,
     strAltText: r.Localize(`#VerifiedProgram_DeckShopBannerAlt`),

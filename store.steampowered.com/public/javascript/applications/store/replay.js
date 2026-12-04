@@ -3,7 +3,7 @@
 
 import "./chunk~f025431ab0.js";
 import { It as e, dt as t } from "./chunk~01cfc309bf.js";
-import { Cx as n, Gc as r, Rc as i, sb as a } from "./main.js";
+import { Gc as n, Rc as r, cb as i, wx as a } from "./main.js";
 import { t as o } from "./chunk~f6ebb80c8b.js";
 import { n as s, r as c } from "./chunk~c0f9f0eb46.js";
 import { n as l, r as u } from "./chunk~1c004abcf4.js";
@@ -27,27 +27,27 @@ function E(e) {
   let t = c(e.year),
     n = N();
   return (0, T.jsxs)(`div`, {
-    className: i(d, t.MMFrame, t.MMOverride),
+    className: r(d, t.MMFrame, t.MMOverride),
     onClick: n,
     children: [
       (0, T.jsxs)(`div`, {
         className: f,
         children: [
           (0, T.jsx)(A, {
-            baseClass: i(g, t.ReplayLogo),
-            accentClass: i(_, t.ReplayLogoAccent),
+            baseClass: r(g, t.ReplayLogo),
+            accentClass: r(_, t.ReplayLogoAccent),
           }),
           (0, T.jsx)(j, { year: e.year, theme: t }),
         ],
       }),
-      (0, T.jsx)(k, { className: i(h, t.SteamLogo) }),
+      (0, T.jsx)(k, { className: r(h, t.SteamLogo) }),
       (0, T.jsx)(M, { theme: t }),
       (0, T.jsxs)(`div`, {
-        className: i(y, t.Content),
+        className: r(y, t.Content),
         children: [
           (0, T.jsx)(D, { theme: t }),
           (0, T.jsx)(`div`, {
-            className: i(w, t.Description),
+            className: r(w, t.Description),
             children: s.Localize(`#YIR_MM_Generic_Desc`),
           }),
           (0, T.jsx)(O, { theme: t }),
@@ -58,24 +58,24 @@ function E(e) {
 }
 function D(e) {
   let { theme: t } = e,
-    [r] = o(n.accountid);
-  return r
+    [n] = o(a.accountid);
+  return n
     ? (0, T.jsxs)(T.Fragment, {
         children: [
           (0, T.jsx)(`div`, {
-            className: i(b, t.Avatar),
+            className: r(b, t.Avatar),
             children:
-              r &&
-              r.avatar_url &&
+              n &&
+              n.avatar_url &&
               (0, T.jsx)(`img`, {
-                src: r.avatar_url.replace(/\.jpg$/, `_full.jpg`),
+                src: n.avatar_url.replace(/\.jpg$/, `_full.jpg`),
               }),
           }),
           (0, T.jsx)(`div`, {
-            className: i(x, t.DataBlock),
+            className: r(x, t.DataBlock),
             children: (0, T.jsx)(`div`, {
-              className: i(S, t.PersonaName),
-              children: r ? r.persona_name : ``,
+              className: r(S, t.PersonaName),
+              children: n ? n.persona_name : ``,
             }),
           }),
         ],
@@ -84,10 +84,10 @@ function D(e) {
 }
 function O(e) {
   let { theme: t } = e,
-    n = N();
-  return (0, T.jsx)(r, {
-    className: i(C, t.ViewPageButton),
-    onActivate: n,
+    i = N();
+  return (0, T.jsx)(n, {
+    className: r(C, t.ViewPageButton),
+    onActivate: i,
     children: s.Localize(`#YIR_MM_Generic_Action`),
   });
 }
@@ -146,20 +146,20 @@ function A(e) {
 function j(e) {
   let { year: t, theme: n } = e;
   return (0, T.jsx)(`div`, {
-    className: i(p, n.Header),
+    className: r(p, n.Header),
     children: s.LocalizeReact(
       `#YIR_MM_Header`,
       (0, T.jsx)(`br`, {}),
       (0, T.jsx)(`div`, {
-        className: i(m, n.YearSubtitle),
-        children: a(`#date_year`, t),
+        className: r(m, n.YearSubtitle),
+        children: i(`#date_year`, t),
       }),
     ),
   });
 }
 function M(e) {
   return (0, T.jsx)(`div`, {
-    className: i(v, e.theme.Hashtag),
+    className: r(v, e.theme.Hashtag),
     children: s.Localize(`#YIR_MM_HashTag`),
   });
 }

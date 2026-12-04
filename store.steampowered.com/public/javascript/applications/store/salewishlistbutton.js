@@ -7,25 +7,25 @@ import { Fs as r, Gt as i } from "./chunk~6b8ddcaac8.js";
 import { S as a, g as o, k as s } from "./chunk~4eed35ad1f.js";
 import { n as c } from "./chunk~90b9831ad2.js";
 import {
-  Cx as l,
-  Jv as u,
-  Mc as d,
-  Nc as f,
-  Rc as p,
-  Zc as m,
-  Zr as h,
+  Jv as l,
+  Mc as u,
+  Nc as d,
+  Rc as f,
+  Zc as p,
+  Zr as m,
+  cb as h,
   in as g,
   od as _,
-  sb as v,
-  ty as y,
+  ty as v,
+  wx as y,
 } from "./main.js";
 var b = e(t(), 1),
   x = n();
 function S(e) {
   let { appid: t, className: n, bTextMode: r } = e,
     i = s(t),
-    { data: a } = u(i),
-    { data: o } = y(i);
+    { data: a } = l(i),
+    { data: o } = v(i);
   return (0, x.jsx)(C, {
     appid: t,
     bIsFree: !!a?.is_free,
@@ -36,30 +36,30 @@ function S(e) {
 }
 function C(e) {
   let [t, n] = b.useState(!1),
-    u = _(),
-    { appid: y, bIsFree: S, bIsComingSoon: C, className: T, bTextMode: E } = e,
-    D = s(y),
+    l = _(),
+    { appid: v, bIsFree: S, bIsComingSoon: C, className: T, bTextMode: E } = e,
+    D = s(v),
     { bIsOwned: O } = a(D),
-    k = g(y),
-    { mutateAsync: A } = o(y, !k, m(u)),
+    k = g(v),
+    { mutateAsync: A } = o(v, !k, p(l)),
     { elDialogElement: j, fnShowLogonDialog: M } = i(),
     N = async () => {
-      l.logged_in ? t || (n(!0), await A(), n(!1)) : M();
+      y.logged_in ? t || (n(!0), await A(), n(!1)) : M();
     };
-  if (O || (!C && S)) return S ? (0, x.jsx)(w, { possibleDemoAppID: y }) : null;
+  if (O || (!C && S)) return S ? (0, x.jsx)(w, { possibleDemoAppID: v }) : null;
   let P = null;
   return (
     t && !E
       ? (P = (0, x.jsx)(c, { size: 18 }))
       : k
-        ? k && (P = E ? v(`#OnWishlist`) : (0, x.jsx)(d, {}))
-        : (P = E ? v(`#wishlist_add_to_wishlist`) : (0, x.jsx)(f, {})),
+        ? k && (P = E ? h(`#OnWishlist`) : (0, x.jsx)(u, {}))
+        : (P = E ? h(`#wishlist_add_to_wishlist`) : (0, x.jsx)(d, {})),
     (0, x.jsxs)(x.Fragment, {
       children: [
-        (0, x.jsx)(h, {
-          toolTipContent: v(`#AddToWishlist_ttip`),
+        (0, x.jsx)(m, {
+          toolTipContent: h(`#AddToWishlist_ttip`),
           children: (0, x.jsx)(`div`, {
-            className: p(r, T),
+            className: f(r, T),
             onClick: N,
             children: P,
           }),
@@ -72,7 +72,7 @@ function C(e) {
 function w(e) {
   let { possibleDemoAppID: t, className: n } = e,
     r = s(t),
-    { data: i } = u(r);
+    { data: i } = l(r);
   return i && (i.type == 1 || i.type == 12) && i.related_items?.parent_appid
     ? (0, x.jsx)(T, {
         parentAppID: i.related_items?.parent_appid,
@@ -83,8 +83,8 @@ function w(e) {
 function T(e) {
   let { parentAppID: t, className: n } = e,
     r = s(t),
-    { data: i } = u(r),
-    { data: a } = y(r);
+    { data: i } = l(r),
+    { data: a } = v(r);
   return !i || !a
     ? null
     : (0, x.jsx)(C, {

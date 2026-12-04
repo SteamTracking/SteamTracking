@@ -375,7 +375,8 @@ div.rightcol {
 
 /* Styles for required release elements on various pages */
 .section h2,
-.section .title2 {
+.section .title2,
+.instructions .title2 {
 	position: relative;
 }
 
@@ -388,7 +389,8 @@ div.rightcol {
 }
 
 .section h2 span.required::after,
-.section .title2 span.required::after {
+.section .title2 span.required::after,
+.instructions .title2 span.required::after {
 	content: '';
 	position: absolute;
 	left: -16px;
@@ -398,7 +400,8 @@ div.rightcol {
 }
 
 .section h2 span.required_check::after,
-.section .title2 span.required_check::after {
+.section .title2 span.required_check::after,
+.instructions .title2 span.required_check::after {
 	content: '';
 	position: absolute;
 	left: -16px;

@@ -3,7 +3,7 @@
 
 import { o as e } from "./chunk~f025431ab0.js";
 import { et as t, ot as n } from "./chunk~01cfc309bf.js";
-import { tb as r, xx as i } from "./main.js";
+import { Sx as r, nb as i } from "./main.js";
 var a = e(t()),
   o = class e {
     static s_PersonalCalendarStore;
@@ -17,16 +17,16 @@ var a = e(t()),
       );
     }
     async GetCalendarRecommendations(e, t, n) {
-      let i = new Date();
-      (i.setDate(i.getDate() + n), i.setHours(0, 0, 0, 0));
+      let r = new Date();
+      (r.setDate(r.getDate() + n), r.setHours(0, 0, 0, 0));
       let a = new Date();
       (a.setDate(a.getDate() - t), a.setHours(0, 0, 0, 0));
-      let o = await r.fetchQuery(c(e, t, n));
+      let o = await i.fetchQuery(c(e, t, n));
       return (
         (o.arrAppInfos = o.arrAppInfos.filter(
           (e) =>
             e.nReleaseDate >= a.getTime() / 1e3 &&
-            e.nReleaseDate < i.getTime() / 1e3,
+            e.nReleaseDate < r.getTime() / 1e3,
         )),
         o
       );
@@ -40,9 +40,9 @@ function c(e, t, n) {
   return {
     queryKey: [`personalcalendar`, e, t, n],
     queryFn: async () => {
-      let r = { tag: e, days_backward: t, days_forward: n },
-        o = await a.default.get(`${i.STORE_BASE_URL}personalcalendardata`, {
-          params: r,
+      let i = { tag: e, days_backward: t, days_forward: n },
+        o = await a.default.get(`${r.STORE_BASE_URL}personalcalendardata`, {
+          params: i,
           timeout: 2e4,
           withCredentials: !0,
         });

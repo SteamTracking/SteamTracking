@@ -80,18 +80,18 @@ import {
   Av as I,
   Dv as L,
   Fv as Re,
-  NS as ze,
   Ov as R,
+  PS as ze,
   Pv as Be,
   Rc as z,
   Rv as Ve,
   Vv as B,
   _t as He,
+  cb as V,
+  ix as H,
   kv as Ue,
-  lx as We,
-  ox as Ge,
-  rx as V,
-  sb as H,
+  sx as We,
+  ux as Ge,
   wv as U,
   zv as Ke,
 } from "./main.js";
@@ -234,7 +234,7 @@ function X(e) {
       Frame: a = ve,
       nMaxCapsules: o,
     } = e,
-    s = V(),
+    s = H(),
     l = se(),
     { nMaxCapsulesPerRow: u, bScreenIsWide: d } = de(n.section_type),
     f = G.useContext(ue),
@@ -349,7 +349,7 @@ function rt(e, t, n) {
 function it(e) {
   let { bLoadNow: t = !1, ...r } = e,
     { event: i, section: a } = r,
-    o = ze(Ge.LANGUAGE),
+    o = ze(We.LANGUAGE),
     c = G.useMemo(() => w(a), [a]),
     [l] = ae(x),
     u = n({ queries: c.map((e) => ({ ...Q(e, o), enabled: !1 })) }),
@@ -501,8 +501,8 @@ function st(e) {
     c
       ? (u = c)
       : u == null &&
-        We.logged_in &&
-        (u = H(`#Sale_CrossPromoSale_EventCapsuleHeading_Recommended`)),
+        Ge.logged_in &&
+        (u = V(`#Sale_CrossPromoSale_EventCapsuleHeading_Recommended`)),
     (0, J.jsx)(lt, {
       ...e,
       strHeading: u,
@@ -523,7 +523,7 @@ function lt(e) {
       bOneSlide: o,
       children: c,
     } = e,
-    l = V(),
+    l = H(),
     [d, f] = G.useState(null);
   return (0, J.jsxs)(`div`, {
     className: z(s, Ae),
@@ -536,7 +536,7 @@ function lt(e) {
             event: t,
             language: r,
             promotedSale: null,
-            title: i || H(`#Sale_CrossPromoSale_EventCapsuleHeading`),
+            title: i || V(`#Sale_CrossPromoSale_EventCapsuleHeading`),
           }),
           l &&
             d &&
@@ -558,7 +558,7 @@ function $(e) {
       bPageItems: s = !1,
       ...c
     } = e,
-    l = V(),
+    l = H(),
     u = h(t, r, a),
     p = d(u),
     m = l ? 2 : p,

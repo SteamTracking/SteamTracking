@@ -4,13 +4,13 @@
 import { o as e } from "./chunk~f025431ab0.js";
 import { It as t, ct as n, dt as r, ot as i } from "./chunk~01cfc309bf.js";
 import {
-  Bb as a,
-  Cy as o,
+  Cy as a,
+  Hb as o,
   Rc as s,
   Vb as c,
   dt as l,
   la as u,
-  ox as d,
+  sx as d,
 } from "./main.js";
 function f(e) {
   let { appid: t, profileUrl: n, dlc: r } = e,
@@ -28,73 +28,73 @@ var m = e(t(), 1),
   _ = `gKxbRyrbiIU-`,
   v = {};
 ((v.arabic = () =>
-  a(() => import(`./chunk~9465be5be3.js`), [], import.meta.url)),
+  c(() => import(`./chunk~9465be5be3.js`), [], import.meta.url)),
   (v.brazilian = () =>
-    a(() => import(`./chunk~2027cf6ba7.js`), [], import.meta.url)),
+    c(() => import(`./chunk~2027cf6ba7.js`), [], import.meta.url)),
   (v.bulgarian = () =>
-    a(() => import(`./chunk~68086bdbd2.js`), [], import.meta.url)),
+    c(() => import(`./chunk~68086bdbd2.js`), [], import.meta.url)),
   (v.czech = () =>
-    a(() => import(`./chunk~395548bcfb.js`), [], import.meta.url)),
+    c(() => import(`./chunk~395548bcfb.js`), [], import.meta.url)),
   (v.danish = () =>
-    a(() => import(`./chunk~f5cd104b90.js`), [], import.meta.url)),
+    c(() => import(`./chunk~f5cd104b90.js`), [], import.meta.url)),
   (v.dutch = () =>
-    a(() => import(`./chunk~b9b23c4881.js`), [], import.meta.url)),
+    c(() => import(`./chunk~b9b23c4881.js`), [], import.meta.url)),
   (v.english = () =>
-    a(() => import(`./chunk~30012300b3.js`), [], import.meta.url)),
+    c(() => import(`./chunk~30012300b3.js`), [], import.meta.url)),
   (v.finnish = () =>
-    a(() => import(`./chunk~85dbf37835.js`), [], import.meta.url)),
+    c(() => import(`./chunk~85dbf37835.js`), [], import.meta.url)),
   (v.french = () =>
-    a(() => import(`./chunk~7310bd1e9f.js`), [], import.meta.url)),
+    c(() => import(`./chunk~7310bd1e9f.js`), [], import.meta.url)),
   (v.german = () =>
-    a(() => import(`./chunk~faafba15c1.js`), [], import.meta.url)),
+    c(() => import(`./chunk~faafba15c1.js`), [], import.meta.url)),
   (v.greek = () =>
-    a(() => import(`./chunk~3344aa5ba1.js`), [], import.meta.url)),
+    c(() => import(`./chunk~3344aa5ba1.js`), [], import.meta.url)),
   (v.hungarian = () =>
-    a(() => import(`./chunk~e4e799e129.js`), [], import.meta.url)),
+    c(() => import(`./chunk~e4e799e129.js`), [], import.meta.url)),
   (v.indonesian = () =>
-    a(() => import(`./chunk~2c42a49fc3.js`), [], import.meta.url)),
+    c(() => import(`./chunk~2c42a49fc3.js`), [], import.meta.url)),
   (v.italian = () =>
-    a(() => import(`./chunk~c4e900cbd8.js`), [], import.meta.url)),
+    c(() => import(`./chunk~c4e900cbd8.js`), [], import.meta.url)),
   (v.japanese = () =>
-    a(() => import(`./chunk~4d9917879e.js`), [], import.meta.url)),
+    c(() => import(`./chunk~4d9917879e.js`), [], import.meta.url)),
   (v.koreana = () =>
-    a(() => import(`./chunk~87dcf8f3e0.js`), [], import.meta.url)),
+    c(() => import(`./chunk~87dcf8f3e0.js`), [], import.meta.url)),
   (v.latam = () =>
-    a(() => import(`./chunk~b2f33036b0.js`), [], import.meta.url)),
+    c(() => import(`./chunk~b2f33036b0.js`), [], import.meta.url)),
   (v.malay = () =>
-    a(() => import(`./chunk~1af5cd205c.js`), [], import.meta.url)),
+    c(() => import(`./chunk~1af5cd205c.js`), [], import.meta.url)),
   (v.norwegian = () =>
-    a(() => import(`./chunk~621e94d76e.js`), [], import.meta.url)),
+    c(() => import(`./chunk~621e94d76e.js`), [], import.meta.url)),
   (v.polish = () =>
-    a(() => import(`./chunk~538bc539b9.js`), [], import.meta.url)),
+    c(() => import(`./chunk~538bc539b9.js`), [], import.meta.url)),
   (v.portuguese = () =>
-    a(() => import(`./chunk~c422b65626.js`), [], import.meta.url)),
+    c(() => import(`./chunk~c422b65626.js`), [], import.meta.url)),
   (v.romanian = () =>
-    a(() => import(`./chunk~db8db31702.js`), [], import.meta.url)),
+    c(() => import(`./chunk~db8db31702.js`), [], import.meta.url)),
   (v.russian = () =>
-    a(() => import(`./chunk~ced2be1757.js`), [], import.meta.url)),
+    c(() => import(`./chunk~ced2be1757.js`), [], import.meta.url)),
   (v.sc_schinese = () =>
-    a(() => import(`./chunk~c6041e7242.js`), [], import.meta.url)),
+    c(() => import(`./chunk~c6041e7242.js`), [], import.meta.url)),
   (v.schinese = () =>
-    a(() => import(`./chunk~78dc5c618e.js`), [], import.meta.url)),
+    c(() => import(`./chunk~78dc5c618e.js`), [], import.meta.url)),
   (v.spanish = () =>
-    a(() => import(`./chunk~219e0af30d.js`), [], import.meta.url)),
+    c(() => import(`./chunk~219e0af30d.js`), [], import.meta.url)),
   (v.swedish = () =>
-    a(() => import(`./chunk~c0138fb192.js`), [], import.meta.url)),
+    c(() => import(`./chunk~c0138fb192.js`), [], import.meta.url)),
   (v.tchinese = () =>
-    a(() => import(`./chunk~5bf062d8db.js`), [], import.meta.url)),
+    c(() => import(`./chunk~5bf062d8db.js`), [], import.meta.url)),
   (v.thai = () =>
-    a(() => import(`./chunk~b394970be5.js`), [], import.meta.url)),
+    c(() => import(`./chunk~b394970be5.js`), [], import.meta.url)),
   (v.turkish = () =>
-    a(() => import(`./chunk~9f9803f307.js`), [], import.meta.url)),
+    c(() => import(`./chunk~9f9803f307.js`), [], import.meta.url)),
   (v.ukrainian = () =>
-    a(() => import(`./chunk~068f0b42dc.js`), [], import.meta.url)),
+    c(() => import(`./chunk~068f0b42dc.js`), [], import.meta.url)),
   (v.vietnamese = () =>
-    a(() => import(`./chunk~56c8ff51ea.js`), [], import.meta.url)));
+    c(() => import(`./chunk~56c8ff51ea.js`), [], import.meta.url)));
 async function y(e) {
   if (v[e]) return await v[e]();
 }
-var b = c(y);
+var b = o(y);
 function x(e) {
   return e !== void 0 && e < 10;
 }
@@ -380,16 +380,16 @@ function Y(e, t, n) {
   };
 }
 function ie(e, t) {
-  let n = o(),
+  let n = a(),
     { fnGetAchievementIconURL: r = K, fnFetchLocalGameAchievements: i } = U(),
-    a = (0, m.useCallback)((e) => J(e, r), [r]);
-  return k({ ...Y(n, e, i), select: a, ...W(t) });
+    o = (0, m.useCallback)((e) => J(e, r), [r]);
+  return k({ ...Y(n, e, i), select: o, ...W(t) });
 }
 function ae(e) {
   return e.map((e) => e.data);
 }
 function oe(e) {
-  let t = o(),
+  let t = a(),
     { fnGetAchievementIconURL: n = K, fnFetchLocalGameAchievements: r } = U();
   return A({
     queries: (0, m.useMemo)(
@@ -409,7 +409,7 @@ function se(e, t) {
   };
 }
 function X(e, t) {
-  return k({ ...se(o(), e), ...W(t) });
+  return k({ ...se(a(), e), ...W(t) });
 }
 function ce(e, t) {
   let { data: n } = X(e);
@@ -464,7 +464,7 @@ function le(e, t, n) {
   );
 }
 function ue(e, t) {
-  return le(e, t, k(Z(o(), e, t)));
+  return le(e, t, k(Z(a(), e, t)));
 }
 function Q(e) {
   if (e !== void 0) return { "--icon-size": e == `fill` ? `100%` : `${e}px` };

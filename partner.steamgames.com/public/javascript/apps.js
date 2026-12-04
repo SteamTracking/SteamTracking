@@ -1311,49 +1311,10 @@ function ImageUploadCallback(jsonResponse)
 	// poke in results
 	StandardCallback( results, 'upload_response' );
 
-	// look for any new images we can replace in the DOM. because we
-	// get these data out of the DOM (our image uploader stashes them
-	// in an iframe) we need to decode them. first, we figure out
-	// where in the DOM the results need to go.
-	if ( 'images' in results )
-	{
-		var imageType;
-		for ( imageType in results[ 'images' ] )
-		{
-			var id = false;
-			switch ( imageType )
-			{
-			case "logo":
-				id = "appLogo";
-				break;
-			case "logo_small":
-				id = "appLogoSmall";
-				break;
-			case "icon":
-				id = "appIconFull";
-				break;
-			case "icon_medium":
-				id = "appIconMedium";
-				break;
-			case "icon_small":
-				id = "appIcon";
-				break;
-			case "clienticon":
-				id = "appIco";
-				break;
-			case "workshop_header":
-				id = "workshop_header";
-				break;
-			}
-			if ( id )
-			{
-				var url = unescape( results[ 'images' ][ imageType ] );
-				var elt = document.getElementById( id );
-				if ( elt )
-					elt.src = url;
-			}
-		}
-	}
+	// reload after a successful upload so the page shows the new images and up-to-date required markers;
+	// failures stay on the page with their error
+	if ( results[ 'success' ] )
+		RefreshCallback( results );
 }
 
 function AsyncNotificationsLocCallbackClosure( appid )

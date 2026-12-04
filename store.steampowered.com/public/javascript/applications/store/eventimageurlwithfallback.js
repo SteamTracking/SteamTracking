@@ -9,8 +9,8 @@ import {
   Dv as a,
   Iv as o,
   el as s,
-  ox as c,
-  rb as l,
+  ib as c,
+  sx as l,
   wv as u,
 } from "./main.js";
 function d(n) {
@@ -40,7 +40,7 @@ function f(e, t, n) {
             );
             return (
               (e %= i.all_ages_screenshots.length),
-              `${c.STORE_ITEM_BASE_URL}${i.all_ages_screenshots[e].filename}`
+              `${l.STORE_ITEM_BASE_URL}${i.all_ages_screenshots[e].filename}`
             );
           }
         } else return ``;
@@ -64,14 +64,14 @@ function m(r, i, a, o = n.full, s = !0) {
 function h(e, t, r, i = n.full, a = !0) {
   return [`useEventImageURLWithFallback`, e?.GID, t, r, i, a];
 }
-function g(e, t, o, s, l, u = n.full, d = !0) {
+function g(e, t, o, s, c, u = n.full, d = !0) {
   return {
-    queryKey: h(o, s, l, u, d),
+    queryKey: h(o, s, c, u, d),
     enabled: !!o?.GID,
-    initialData: () => _(o, s, l, u, d),
+    initialData: () => _(o, s, c, u, d),
     queryFn: async () => {
       if (!o) return null;
-      let n = _(o, s, l, u, d);
+      let n = _(o, s, c, u, d);
       if (n) return n;
       let p = await e.ensureQueryData(r(o.clanSteamID.GetAccountID(), e));
       if (s == `capsule`) {
@@ -86,7 +86,7 @@ function g(e, t, o, s, l, u = n.full, d = !0) {
           ? (i(r, `main_capsule`) ?? null)
           : p?.avatar_full_url
             ? p.avatar_full_url
-            : `${c.STORE_ITEM_BASE_URL}steam/apps/${n}/header.jpg`;
+            : `${l.STORE_ITEM_BASE_URL}steam/apps/${n}/header.jpg`;
       }
       return s == `background` &&
         p &&
@@ -100,9 +100,9 @@ function _(e, t, r, i = n.full, a = !0) {
   if (!e) return;
   let o = e.GetImageURL(t, r, i);
   if (o && o.trim().length > 0) return o;
-  let c = l.GetELanguageFallback(r);
-  if (r != c) {
-    let n = e.GetImageURL(t, c, i);
+  let l = c.GetELanguageFallback(r);
+  if (r != l) {
+    let n = e.GetImageURL(t, l, i);
     if (n && n.trim().length > 0) return n;
   }
   if (t == `capsule`) {

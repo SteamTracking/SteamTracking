@@ -8,8 +8,8 @@ import {
   Ha as a,
   Ic as o,
   Ol as s,
-  kl as c,
-  rx as l,
+  ix as c,
+  kl as l,
 } from "./main.js";
 var u = e(t(), 1),
   d = e(n(), 1),
@@ -85,8 +85,8 @@ function v(e) {
     a = u.useRef(void 0);
   return (
     s(a, !0, !0),
-    l()
-      ? (0, m.jsx)(c, {
+    c()
+      ? (0, m.jsx)(l, {
           navID: t ?? `ModalDialog`,
           onCancelButton: i,
           modal: !0,

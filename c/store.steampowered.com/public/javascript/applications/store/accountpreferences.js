@@ -127,6 +127,8 @@ import {
   _,
   _,
   _,
+  _,
+  _,
 } from "./main.js";
 import "./chunk~7cbe6011f7.js";
 import { _ } from "./chunk~65da1d3223.js";
@@ -2959,6 +2961,14 @@ var _ = `jUbJDWS4KbM-`,
   _ = `_8k8bd7Cwz7o-`,
   _ = `_7-ZGCcZvb7s-`,
   _ = `S--CyhEr6Jk-`;
+function _() {
+  if (!_.IN_MOBILE_WEBVIEW) return !1;
+  let _ = /(\d+)\.(\d+)/.exec(_(_) ?? ``);
+  if (!_) return !0;
+  let _ = Number(_[1]),
+    _ = Number(_[2]);
+  return _ < 3 || (_ == 3 && _ < 11);
+}
 function _(_) {
   return (0, _.jsxs)(`div`, {
     children: [(0, _.jsx)(_, {}), (0, _.jsx)(_, {})],
@@ -3223,7 +3233,7 @@ function _(_, _) {
 }
 function _(_) {
   let _ = _.Get(),
-    _ = _.IN_MOBILE_WEBVIEW;
+    _ = _();
   return (0, _.jsxs)(`div`, {
     className: _,
     children: [
@@ -3245,7 +3255,7 @@ function _(_) {
     _ = _.Get(),
     _ = _.email_validated,
     _ = _.steamguard_scheme == 1,
-    _ = _.IN_MOBILE_WEBVIEW;
+    _ = _();
   return (0, _.jsxs)(`div`, {
     className: _,
     children: [

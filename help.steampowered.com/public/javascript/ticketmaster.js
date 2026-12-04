@@ -3054,12 +3054,14 @@ function StorePageReview_ShowImages( elLink )
 	Modal.AdjustSizing();
 }
 
-// a localized store page text's language links swap in that language's version
+// a localized store page text or image's language links swap in that language's version. An image's report button goes
+// with the version it was on, so the swapped in one needs its own.
 function StorePageReview_ShowLanguage( element )
 {
-	var container = $J( element ).closest( '.storepagereview_localizedtext' );
+	var container = $J( element ).closest( '.storepagereview_localized' );
 	var version = container.children( 'template' ).filter( function() { return this.dataset.language === element.dataset.language; } );
 	container.children( '.storepagereview_localizedshown' ).html( version.html() );
+	ReportPanel.UpdateAnchorTriggers();
 	ReportPanel.ShowSavedFlags();
 	return false;
 }
@@ -3330,7 +3332,14 @@ var ReportPanel = {
 				var rgOutcome = [ fnOutcomeName( target.outcome ) ];
 				if ( !target.quote )
 				{
-					fnFlag( $J( '[data-report-item]' ).filter( function() { return this.dataset.reportItem === target.item; } ), rgOutcome );
+					// an image in a language that isn't shown flags that language's link
+					var $Item = $J( '[data-report-item]' ).filter( function() { return this.dataset.reportItem === target.item; } );
+					if ( !$Item.length )
+					{
+						$Item = $J( '[data-report-anchor]' ).filter( function() { return this.dataset.reportAnchor === target.anchor; } )
+							.find( 'a[data-language]:not(.storepagereview_activelanguage)' ).filter( function() { return this.dataset.language === target.lang; } );
+					}
+					fnFlag( $Item, rgOutcome );
 					return;
 				}
 
@@ -3815,12 +3824,13 @@ var ReportPanel = {
 		if ( target.quote )
 		{
 			var $Text = $J( '[data-report-text]' ).filter( function() { return this.dataset.reportText === target.item; } ).first();
-			var $Block = $Text.closest( '.storepagereview_localizedtext' );
+			var $Block = $Text.closest( '.storepagereview_localized' );
 			strLabel = ( $Block.length ? $Block : $Text ).prevAll( '.storepagereview_subheader' ).first().text();
 			return '"' + fnEscape( target.quote ) + '"' + ( strLabel ? ' (' + fnEscape( strLabel ) + ')' : '' );
 		}
 
-		strLabel = $J( '[data-report-item]' ).filter( function() { return this.dataset.reportItem === target.item; } ).attr( 'data-report-label' );
+		// an image whose language isn't shown takes the label from the version that is
+		strLabel = $J( '[data-report-item]' ).filter( function() { return this.dataset.reportItem === target.item || this.dataset.reportAnchor === target.anchor; } ).attr( 'data-report-label' );
 		return ( strLabel ? fnEscape( strLabel ) + ': ' : '' ) + fnEscape( ReportPanel.strAssetBaseURL + target.item );
 	}
 };

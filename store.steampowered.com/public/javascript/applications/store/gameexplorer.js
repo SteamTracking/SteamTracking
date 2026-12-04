@@ -16,16 +16,16 @@ import { r as u } from "./chunk~a243b6a34b.js";
 import { n as d, t as f } from "./chunk~a7c5e71e12.js";
 import {
   Bd as p,
-  Cx as m,
-  Gc as h,
-  Hi as g,
-  Rc as _,
-  Wi as ee,
-  _t as v,
-  dx as y,
-  sb as b,
-  xa as x,
-  xx as S,
+  Gc as m,
+  Hi as h,
+  Rc as g,
+  Sx as _,
+  Wi as v,
+  _t as ee,
+  cb as y,
+  fx as b,
+  wx as x,
+  xa as S,
 } from "./main.js";
 import { t as C } from "./chunk~85f65a382b.js";
 var w = e(i());
@@ -39,7 +39,7 @@ function ne(e, t, n, r, i) {
       let a = {
           appids: e.join(`,`),
           appweights: t.join(`,`),
-          sessionid: y(),
+          sessionid: b(),
           selffactor: n,
           popularity: i ? 0 : r,
           scoperange: i ? 100 : 0,
@@ -47,7 +47,7 @@ function ne(e, t, n, r, i) {
           scopedecaystrength: i ? 20 : 0,
         },
         o = await w.default.get(
-          `${S.STORE_BASE_URL}gameexplorer/exploreapplist`,
+          `${_.STORE_BASE_URL}gameexplorer/exploreapplist`,
           { params: a, withCredentials: !0, timeout: 1e4 },
         );
       if (o.data)
@@ -67,9 +67,9 @@ function T() {
   return {
     queryKey: [`gamemixerplayed`],
     queryFn: async () => {
-      let e = { sessionid: y() },
+      let e = { sessionid: b() },
         t = await w.default.get(
-          `${S.STORE_BASE_URL}gameexplorer/exploreplayedlist`,
+          `${_.STORE_BASE_URL}gameexplorer/exploreplayedlist`,
           { params: e, withCredentials: !0, timeout: 1e4 },
         );
       if (t.data) return t.data;
@@ -133,18 +133,18 @@ function se() {
       i.nPopularity,
       i.bSimilar,
     );
-  return (0, Z.jsx)(v, {
+  return (0, Z.jsx)(ee, {
     controller: `gameexplorer`,
     method: `default`,
     feature: `capsule`,
-    children: (0, Z.jsx)(g, {
-      children: (0, Z.jsx)(h, {
-        className: _(D, c.isFetching && void 0),
-        children: (0, Z.jsxs)(h, {
+    children: (0, Z.jsx)(h, {
+      children: (0, Z.jsx)(m, {
+        className: g(D, c.isFetching && void 0),
+        children: (0, Z.jsxs)(m, {
           className: O,
           children: [
             (0, Z.jsx)(ce, {}),
-            !m.steamid && (0, Z.jsx)(me, {}),
+            !x.steamid && (0, Z.jsx)(me, {}),
             (0, Z.jsx)(fe, {
               state: t,
               onChange: (e, t) => {
@@ -170,11 +170,11 @@ function se() {
   });
 }
 function ce() {
-  return (0, Z.jsxs)(h, {
+  return (0, Z.jsxs)(m, {
     className: k,
     children: [
-      (0, Z.jsx)(h, { className: A, children: `Game Explorer` }),
-      (0, Z.jsx)(h, { className: j, children: `Explore and Mix Games` }),
+      (0, Z.jsx)(m, { className: A, children: `Game Explorer` }),
+      (0, Z.jsx)(m, { className: j, children: `Explore and Mix Games` }),
     ],
   });
 }
@@ -190,7 +190,7 @@ function le(e) {
     children: [
       (0, Z.jsx)(`div`, {
         className: J,
-        children: (0, Z.jsx)(x, {
+        children: (0, Z.jsx)(S, {
           size: `1`,
           color: `red`,
           onClick: () => e.onRemove(e.selectedAppInfo.nAppID),
@@ -423,7 +423,7 @@ function pe(e) {
               `${(e.fDistance * 100).toFixed(2)}%`,
               (0, Z.jsx)(`div`, {
                 className: ae,
-                children: (0, Z.jsx)(x, {
+                children: (0, Z.jsx)(S, {
                   size: `1`,
                   color: `green`,
                   onClick: () => e.fnSetApp(e.nAppID),
@@ -440,7 +440,7 @@ function $(e) {
   return e.arrNearApps.length == 0
     ? null
     : (0, Z.jsx)(`div`, {
-        className: _(Y, e.bIsPending && `r9iZqJcYbak-`),
+        className: g(Y, e.bIsPending && `r9iZqJcYbak-`),
         children: e.arrNearApps?.map((t) =>
           (0, Z.jsx)(
             pe,
@@ -451,14 +451,14 @@ function $(e) {
       });
 }
 function me() {
-  return (0, Z.jsxs)(h, {
+  return (0, Z.jsxs)(m, {
     className: void 0,
     children: [
-      b(`#PersonalCalendar_LoginPrompt`),
+      y(`#PersonalCalendar_LoginPrompt`),
       (0, Z.jsx)(`button`, {
         onClick: C,
         className: void 0,
-        children: b(`#Login_SignIn`),
+        children: y(`#Login_SignIn`),
       }),
     ],
   });
@@ -487,7 +487,7 @@ var ge = E.forwardRef(function (e, t) {
         r(n.data?.rgItemIDs.map((e) => e.appid));
       }, [r, n.data]),
       (0, Z.jsx)(`div`, {
-        className: _(F, n.data?.rgItemIDs.length > 0 && `g6SP7v41-Kc-`),
+        className: g(F, n.data?.rgItemIDs.length > 0 && `g6SP7v41-Kc-`),
         ref: t,
         children: n.data?.rgItemIDs
           .filter((t) => !e.arrIgnoreAppIDs.includes(t.appid))
@@ -531,7 +531,7 @@ var ge = E.forwardRef(function (e, t) {
       children: [
         (0, Z.jsx)(`input`, {
           type: `text`,
-          className: _(P, h && `TAlX1lcqH8Y-`),
+          className: g(P, h && `TAlX1lcqH8Y-`),
           value: t,
           onChange: (e) => f(e.target.value),
           onKeyDown: (e) => m(e.key),
@@ -555,7 +555,7 @@ var ge = E.forwardRef(function (e, t) {
       n = t?.appids ?? [];
     return (0, Z.jsx)(`div`, {
       className: void 0,
-      children: (0, Z.jsx)(ee, {
+      children: (0, Z.jsx)(v, {
         options: n,
         size: `1`,
         selectedValue: 0,

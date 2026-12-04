@@ -11,19 +11,19 @@ import {
 } from "./chunk~01cfc309bf.js";
 import { u as o } from "./chunk~e867464c75.js";
 import {
+  $y as ee,
   Cy as s,
   Dy as c,
   F as l,
   M as u,
-  Mx as d,
-  Qy as ee,
-  bb as f,
-  dt as p,
-  mx as m,
-  sb as h,
+  Nx as d,
+  Sx as f,
+  cb as p,
+  dt as m,
+  hx as h,
   tt as g,
   w as te,
-  xx as _,
+  xb as _,
 } from "./main.js";
 import {
   _ as v,
@@ -233,7 +233,7 @@ function de(e) {
   return r({
     queryKey: F(e),
     queryFn: async () => {
-      let n = m(`clientsessionid`),
+      let n = h(`clientsessionid`),
         r = n && BigInt(`0x` + n).toString(),
         i = d.Init(x);
       (i.Body().set_family_groupid(e),
@@ -354,13 +354,13 @@ function _e(e, t, n, r) {
   let i = ``;
   if (e in Y) {
     let t = Y[e];
-    if (typeof t == `string`) i = h(t, ...r);
+    if (typeof t == `string`) i = p(t, ...r);
     else {
       let e = t;
-      n in e && (i = h(e[n], ...r));
+      n in e && (i = p(e[n], ...r));
     }
   }
-  return he(h(t, i), e);
+  return he(p(t, i), e);
 }
 function X() {
   let { setErrorMessage: e } = (0, j.useContext)(J);
@@ -385,18 +385,18 @@ function ve(e, t, n) {
 }
 function ye(e) {
   return e
-    ? f(Date.now() / 1e3 + e, {
+    ? _(Date.now() / 1e3 + e, {
         month: `long`,
         day: `numeric`,
         year: `numeric`,
         weekday: void 0,
       })
-    : h(`#FamilyManagement_LoadingPlaceholder`);
+    : p(`#FamilyManagement_LoadingPlaceholder`);
 }
 function be(e, t) {
   let { setErrorMessage: n } = X();
   (0, j.useEffect)(() => {
-    e.isError && n(h(t));
+    e.isError && n(p(t));
   }, [n, e.isError, t]);
 }
 function xe(e) {
@@ -413,7 +413,7 @@ function xe(e) {
   });
 }
 function Se(e, t) {
-  return `${_.STORE_BASE_URL}cart/purchaserequest/${e}/${t}`;
+  return `${f.STORE_BASE_URL}cart/purchaserequest/${e}/${t}`;
 }
 function Z(e, t, n, r) {
   return [
@@ -430,33 +430,33 @@ function Z(e, t, n, r) {
 function Ce(e, t) {
   let n = c(),
     { settings: i, mapAppsAllowed: o } = l(n).data,
-    f = u(),
-    p = s(),
+    p = u(),
+    m = s(),
     {
-      bIncludeOwn: m,
-      bIncludeExcluded: h,
-      bIncludeNonGames: g,
+      bIncludeOwn: h,
+      bIncludeExcluded: g,
+      bIncludeNonGames: _,
       for_account_id: v,
     } = t ?? {},
     y = t?.enabled === void 0 || t.enabled,
-    b = Z(e, t, i, f),
-    x = (e) => !te(e.appid(), f, i, o);
+    b = Z(e, t, i, p),
+    x = (e) => !te(e.appid(), p, i, o);
   return r({
     queryKey: b,
     queryFn: async () => {
       let t = d.Init(ne);
       if (
         (t.Body().set_family_groupid(e),
-        t.Body().set_include_own(m),
-        t.Body().set_include_excluded(h),
-        t.Body().set_language(_.LANGUAGE),
-        t.Body().set_include_non_games(g),
+        t.Body().set_include_own(h),
+        t.Body().set_include_excluded(g),
+        t.Body().set_language(f.LANGUAGE),
+        t.Body().set_include_non_games(_),
         v)
       ) {
-        let e = ee.InitFromAccountID(v, _.EUNIVERSE);
+        let e = ee.InitFromAccountID(v, f.EUNIVERSE);
         t.Body().set_steamid(e.ConvertTo64BitString());
       }
-      let n = await A.GetSharedLibraryApps(p, t);
+      let n = await A.GetSharedLibraryApps(m, t);
       return (
         R(n.GetEResult(), `GetSharedLibraryApps`),
         n
@@ -587,7 +587,7 @@ function Ae(e) {
     queryFn: async () => {
       let n = d.Init(g);
       n.Body().set_steamid(e);
-      let r = await p.GetRecentPlaytimeSessionsForChild(t, n);
+      let r = await m.GetRecentPlaytimeSessionsForChild(t, n);
       return (
         R(r.GetEResult(), `GetRecentPlaytimeSessionsForChild`),
         ke(r.Body().toObject().sessions || [])

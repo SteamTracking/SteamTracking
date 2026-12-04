@@ -21,9 +21,9 @@ import {
   fl as _,
   gr as v,
   hr as y,
-  nu as b,
-  qn as x,
-  rx as S,
+  ix as b,
+  nu as x,
+  qn as S,
   vl as C,
 } from "./main.js";
 var w = e(t()),
@@ -64,7 +64,7 @@ function E(e) {
 var D = (e) => O({ modal: !0, ...e });
 function O(e) {
   let t = d().ownerWindow,
-    n = S(),
+    n = b(),
     [r, i] = w.useState(() =>
       n ||
       (e.onlyPopoutIfNeeded === !0 &&
@@ -109,11 +109,11 @@ function A(e) {
       bFitToContent: h,
       refPopup: v,
       children: y,
-      titleBarClassName: S,
+      titleBarClassName: b,
       saveDimensionsKey: C,
     } = e,
     D = d()?.ownerWindow,
-    O = x(),
+    O = S(),
     A = { ...g(C), onClose: m },
     M = 0;
   (e.resizable && (M |= c.Resizable),
@@ -139,7 +139,7 @@ function A(e) {
       A,
     );
   if (
-    (w.useEffect(() => (b(v, P), () => b(v, void 0)), [v, P]),
+    (w.useEffect(() => (x(v, P), () => x(v, void 0)), [v, P]),
     w.useEffect(() => {
       P && (P.document.title = n ?? t);
     }, [P, n, t]),
@@ -162,7 +162,7 @@ function A(e) {
                 onContextMenu: u,
                 children: [
                   (0, T.jsx)(p, {
-                    className: S,
+                    className: b,
                     hideMin: L,
                     hideMax: L,
                     popup: P,

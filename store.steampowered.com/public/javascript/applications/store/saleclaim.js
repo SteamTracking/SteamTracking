@@ -5,7 +5,7 @@ import { o as e } from "./chunk~f025431ab0.js";
 import { It as t, at as n, ot as r, ut as i } from "./chunk~01cfc309bf.js";
 import { r as a } from "./chunk~5214caf193.js";
 import { r as o } from "./chunk~9e9562d60b.js";
-import { $y as s, Cy as c, Mu as l, Wy as u, ox as d } from "./main.js";
+import { Cy as s, Mu as c, Wy as l, eb as u, sx as d } from "./main.js";
 var f = e(t(), 1),
   p = { bCanClaimNewItem: !1, bAlreadyClaimedCurrentItem: !1 };
 async function m(e, t) {
@@ -75,10 +75,10 @@ async function v(e, t, n, r) {
 }
 var y;
 function b() {
-  let e = l();
+  let e = c();
   return e
     ? e.GetServiceTransport()
-    : ((y ||= s(new u(d.WEBAPI_BASE_URL))), y.GetServiceTransport());
+    : ((y ||= u(new l(d.WEBAPI_BASE_URL))), y.GetServiceTransport());
 }
 async function x(e) {
   return m(b(), e);
@@ -177,7 +177,7 @@ function F(e, t, n, r) {
   };
 }
 function I(e, t, n) {
-  let i = c();
+  let i = s();
   return r(F(i, e, t, n));
 }
 function L(e, t, n, r) {
@@ -191,7 +191,7 @@ function R(e, t, n, r, i) {
   };
 }
 function z(e, t, n, i) {
-  let a = c();
+  let a = s();
   return r(R(a, e, t, n, i));
 }
 export { A as a, j as i, z as n, N as o, I as r, M as t };

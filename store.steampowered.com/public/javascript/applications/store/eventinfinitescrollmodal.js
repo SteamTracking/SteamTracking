@@ -10,13 +10,13 @@ import {
   Lu as s,
   Nr as c,
   R as l,
-  Xb as u,
-  Yn as d,
+  Yn as u,
+  Zb as d,
   bn as f,
   ed as p,
   i as m,
-  ox as h,
-  rx as g,
+  ix as h,
+  sx as g,
   t as _,
   ul as v,
 } from "./main.js";
@@ -25,7 +25,7 @@ var y = e(i()),
   x = r(),
   S = (e) => {
     let { bShowOnlyInitialEvent: t } = e,
-      n = g(),
+      n = h(),
       r = l();
     return (0, x.jsx)(v, {
       children: (0, x.jsx)(C, {
@@ -42,12 +42,12 @@ var y = e(i()),
     componentDidMount() {
       this.state.eventModel || this.setState({ bLoading: !0 }, this.LoadEvent);
       let e = this.GetBodyElement();
-      e && this.props.bPrimaryPageFeature && e.classList.add(d);
+      e && this.props.bPrimaryPageFeature && e.classList.add(u);
     }
     componentWillUnmount() {
       this.m_cancelSignal.cancel(`EventInfiniteScrollModal unmounting`);
       let e = this.GetBodyElement();
-      e && this.props.bPrimaryPageFeature && e.classList.remove(d);
+      e && this.props.bPrimaryPageFeature && e.classList.remove(u);
     }
     GetBodyElement() {
       return this.m_refParent.current
@@ -110,12 +110,12 @@ var y = e(i()),
           className: u,
           partnerEventStore: d,
           showAppHeader: p,
-          bPrimaryPageFeature: g,
+          bPrimaryPageFeature: h,
           additionalParams: v,
           eventClassName: y,
         } = this.props,
         b;
-      h.IN_CLIENT &&
+      g.IN_CLIENT &&
         n?.appid &&
         (s.Get().HintLoad(),
         s.Get().BOwnsApp(n.appid) &&
@@ -128,7 +128,7 @@ var y = e(i()),
             clanSteamID: l,
             partnerEventStore: d,
             emoticonStore: t,
-            closeModal: g ? void 0 : r,
+            closeModal: h ? void 0 : r,
             showAppHeader: p,
             bShowOnlyInitialEvent: e,
             additionalParams: v,
@@ -136,7 +136,7 @@ var y = e(i()),
             onAppIconClick: b,
           }),
       });
-      return g
+      return h
         ? S
         : (0, x.jsx)(f, {
             active: !0,
@@ -144,5 +144,5 @@ var y = e(i()),
           });
     }
   };
-C = u([n], C);
+C = d([n], C);
 export { S as t };

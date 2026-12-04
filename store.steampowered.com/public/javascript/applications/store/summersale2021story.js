@@ -4,7 +4,7 @@
 import "./chunk~f025431ab0.js";
 import { It as e, dt as t } from "./chunk~01cfc309bf.js";
 import "./chunk~5214caf193.js";
-import { Rc as n, fb as r, sb as i, xx as a } from "./main.js";
+import { Rc as n, Sx as r, cb as i, pb as a } from "./main.js";
 import {
   a as o,
   c as s,
@@ -59,8 +59,8 @@ var p = `lzdS-shJ99Q-`,
       T = [];
     t.forEach((t) => {
       let n = t.eGenre,
-        o = a.STORE_BASE_URL + `sale/` + t.strSalePage,
-        s = r(
+        o = r.STORE_BASE_URL + `sale/` + t.strSalePage,
+        s = a(
           `#Summer_21_Story_Enter`,
           (0, K.jsx)(`span`, { children: i(t.strGenreName) }),
         );
@@ -107,12 +107,12 @@ var p = `lzdS-shJ99Q-`,
     });
     let E = y.concat(T);
     return (0, K.jsx)(`div`, {
-      className: n(p, a.LANGUAGE),
+      className: n(p, r.LANGUAGE),
       children: (0, K.jsxs)(`div`, {
         className: void 0,
         children: [
           (0, K.jsxs)(`a`, {
-            href: a.STORE_BASE_URL,
+            href: r.STORE_BASE_URL,
             children: [
               c && (0, K.jsx)(`img`, { className: `BsHO-XUsE9Y-`, src: c }),
               u && (0, K.jsx)(`img`, { className: `RonG1NGMvmU-`, src: u }),
@@ -149,7 +149,7 @@ var p = `lzdS-shJ99Q-`,
                   (0, K.jsxs)(`a`, {
                     id: `wallpapers`,
                     href:
-                      a.MEDIA_CDN_URL +
+                      r.MEDIA_CDN_URL +
                       `store/promo/summer2021/Steam_Summer_Sale_2021_Wallpapers.zip`,
                     className: n(S, w, C),
                     children: [`*`, i(`#Summer21_Story_DownloadWallpaper`)],
@@ -178,33 +178,33 @@ var p = `lzdS-shJ99Q-`,
   },
   J = (e) => {
     let t = u(),
-      r;
+      a;
     if (t == 51)
-      r = {
+      a = {
         badge_name: `#Summer21_Badge_Outcome1_Title`,
         badge_desc: `#Summer21_Badge_Outcome1_Description`,
         badge_class: B,
       };
     else if (t == 52)
-      r = {
+      a = {
         badge_name: `#Summer21_Badge_Outcome2_Title`,
         badge_desc: `#Summer21_Badge_Outcome2_Description`,
         badge_class: V,
       };
     else if (t == 53)
-      r = {
+      a = {
         badge_name: `#Summer21_Badge_Outcome3_Title`,
         badge_desc: `#Summer21_Badge_Outcome3_Description`,
         badge_class: H,
       };
     else if (t == 54)
-      r = {
+      a = {
         badge_name: `#Summer21_Badge_Outcome4_Title`,
         badge_desc: `#Summer21_Badge_Outcome4_Description`,
         badge_class: U,
       };
     else if (t == 55)
-      r = {
+      a = {
         badge_name: `#Summer21_Badge_Outcome5_Title`,
         badge_desc: `#Summer21_Badge_Outcome5_Description`,
         badge_class: W,
@@ -227,16 +227,16 @@ var p = `lzdS-shJ99Q-`,
                   className: P,
                   children: i(`#Summer21_Badge_Prelude`),
                 }),
-                (0, K.jsx)(`div`, { className: N, children: i(r.badge_name) }),
-                (0, K.jsx)(`div`, { className: I, children: i(r.badge_desc) }),
+                (0, K.jsx)(`div`, { className: N, children: i(a.badge_name) }),
+                (0, K.jsx)(`div`, { className: I, children: i(a.badge_desc) }),
               ],
             }),
             (0, K.jsxs)(`div`, {
               className: G,
               children: [
                 (0, K.jsx)(`a`, {
-                  className: n(L, r.badge_class),
-                  href: a.COMMUNITY_BASE_URL + `my/badges/` + t,
+                  className: n(L, a.badge_class),
+                  href: r.COMMUNITY_BASE_URL + `my/badges/` + t,
                 }),
                 (0, K.jsx)(`div`, {
                   className: F,
@@ -248,12 +248,12 @@ var p = `lzdS-shJ99Q-`,
                 }),
                 (0, K.jsx)(`a`, {
                   className: R,
-                  href: a.COMMUNITY_BASE_URL + `my/edit/avatar/` + t,
+                  href: r.COMMUNITY_BASE_URL + `my/edit/avatar/` + t,
                   children: i(`#Summer21_Badge_View`),
                 }),
                 (0, K.jsx)(`a`, {
                   className: z,
-                  href: a.COMMUNITY_BASE_URL + `my/edit/avatar/` + t,
+                  href: r.COMMUNITY_BASE_URL + `my/edit/avatar/` + t,
                 }),
               ],
             }),

@@ -6,7 +6,8 @@ import { It as t, dt as n } from "./chunk~01cfc309bf.js";
 import { d as r } from "./chunk~2f8c67b4de.js";
 import {
   As as i,
-  Bs as a,
+  BS as a,
+  Bs as ee,
   Ds as o,
   Es as s,
   Fs as c,
@@ -19,20 +20,19 @@ import {
   Ns as h,
   Os as g,
   Ps as _,
-  Qv as ee,
-  Rc as v,
-  Rs as y,
-  Us as b,
-  Vs as x,
-  Ws as S,
-  Zr as C,
-  js as w,
-  ks as T,
-  ox as E,
-  qs as D,
-  rl as O,
-  sb as k,
-  zS as A,
+  Qv as v,
+  Rc as y,
+  Rs as b,
+  Us as x,
+  Vs as S,
+  Ws as C,
+  Zr as w,
+  cb as T,
+  js as E,
+  ks as D,
+  qs as O,
+  rl as k,
+  sx as A,
   zs as j,
 } from "./main.js";
 var M = e(t(), 1),
@@ -84,11 +84,11 @@ function H(e) {
 }
 function U(e) {
   let { appid: t } = e,
-    { data: n } = ee({ appid: t });
+    { data: n } = v({ appid: t });
   return !n || n.length == 0
     ? null
     : (0, V.jsx)(K, {
-        strTitle: k(`#EventDisplay_SocialTitle`),
+        strTitle: T(`#EventDisplay_SocialTitle`),
         id: `` + t,
         rgSocialMedia: n,
       });
@@ -111,7 +111,7 @@ function G(e) {
   let { gidClanEvent: t, rgSocial: n, bIsCreatorHomeEvent: r } = e,
     i = W(n);
   if (i.length == 0) return null;
-  let a = k(
+  let a = T(
     r ? `#EventDisplay_Sale_SocialTitle_Dev` : `#EventDisplay_Sale_SocialTitle`,
   );
   return (0, V.jsx)(K, { strTitle: a, id: t, rgSocialMedia: i });
@@ -121,7 +121,7 @@ function K(e) {
   return (0, V.jsxs)(V.Fragment, {
     children: [
       (0, V.jsx)(`div`, {
-        className: v(r, `EventEditorTextTitle`),
+        className: y(r, `EventEditorTextTitle`),
         children: t,
       }),
       (0, V.jsx)(J, { id: n, rgSocialMedia: i }),
@@ -131,9 +131,9 @@ function K(e) {
 var q = [6, 23, 18, 8, 9, 19, 24];
 function J(e) {
   let { id: t, rgSocialMedia: n, className: r } = e,
-    i = E.EREALM === A.k_ESteamRealmChina;
+    i = A.EREALM === a.k_ESteamRealmChina;
   return (0, V.jsx)(`div`, {
-    className: v(te, r),
+    className: y(te, r),
     children: n
       .filter((e) => !i || q.includes(e.link_type || 0))
       .map((e) =>
@@ -155,10 +155,10 @@ function Y(e) {
   let { social: t } = e;
   return t.url
     ? (0, V.jsx)(`a`, {
-        href: O(t.url, !0),
-        target: E.IN_CLIENT ? void 0 : `_blank`,
+        href: k(t.url, !0),
+        target: A.IN_CLIENT ? void 0 : `_blank`,
         rel: `noopener noreferrer`,
-        children: (0, V.jsx)(C, {
+        children: (0, V.jsx)(w, {
           toolTipContent: t.url,
           children: (0, V.jsx)(Z, { social: t }),
         }),
@@ -170,7 +170,7 @@ function X(e) {
   return (0, V.jsxs)(`div`, {
     className: F,
     children: [
-      (0, V.jsx)(C, {
+      (0, V.jsx)(w, {
         toolTipContent: t.text,
         children: (0, V.jsx)(Z, { social: t }),
       }),
@@ -183,29 +183,29 @@ function Z(e) {
   return (0, V.jsx)($, { linkType: t.link_type || 0, className: P });
 }
 var Q = {
-  1: D,
+  1: O,
   2: i,
-  3: b,
+  3: x,
   4: u,
   5: g,
   6: _,
   18: _,
   23: _,
-  7: S,
+  7: C,
   8: s,
   9: f,
   10: d,
-  11: w,
-  12: x,
+  11: E,
+  12: S,
   13: j,
-  14: a,
+  14: ee,
   15: p,
   16: m,
   17: l,
-  19: T,
+  19: D,
   20: o,
   21: h,
-  22: y,
+  22: b,
   24: c,
 };
 function $(e) {

@@ -11,7 +11,7 @@ import {
   Pu as l,
   Rc as u,
   bl as d,
-  sb as f,
+  cb as f,
 } from "./main.js";
 var p = e(t()),
   m = `slvPA8f0gLM-`,

@@ -9,9 +9,9 @@ import {
   Na as s,
   Oa as c,
   ga as l,
-  ja as u,
-  ka as d,
-  rx as f,
+  ix as u,
+  ja as d,
+  ka as f,
   va as p,
 } from "./main.js";
 var m = e(n(), 1),
@@ -60,12 +60,12 @@ function j(e) {
   let { level: t = `auto`, className: n, color: r } = e,
     i = N(t, k());
   return (0, D.jsx)(i, {
-    ...s({ ...e, className: (0, A.default)(d(), g, n) }, M),
+    ...s({ ...e, className: (0, A.default)(f(), g, n) }, M),
   });
 }
 var M = [
   ...p,
-  ...u,
+  ...d,
   { prop: `size`, responsive: !0, className: (e) => h[`HeadingSize-${e}`] },
 ];
 function N(e, t) {
@@ -95,18 +95,18 @@ var P = `DpD67dmxucQ-`,
   q = `Ptd-YqbMTf8-`;
 function J(e) {
   let { as: t = `div`, ref: n, focusable: r, navProps: i, ...a } = e,
-    c = f(),
+    c = u(),
     l = s({ ...a, className: (0, A.default)(P, e.className) }, Y),
-    u = r ?? i?.focusable ?? !!a.onClick,
-    d = (0, D.jsx)(t, { ref: n, ...l });
+    d = r ?? i?.focusable ?? !!a.onClick,
+    f = (0, D.jsx)(t, { ref: n, ...l });
   return c
     ? (0, D.jsx)(o, {
         "flow-children": `grid`,
         ...(i || {}),
-        focusable: u,
-        children: d,
+        focusable: d,
+        children: f,
       })
-    : d;
+    : f;
 }
 var Y = [
   ...a,

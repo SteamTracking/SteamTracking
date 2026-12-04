@@ -17060,6 +17060,12 @@ var _ = {
     },
   },
   _ = {
+    name: `mobileClientVersion`,
+    preferenceControls: {
+      isTechnicallyNecessary: !0,
+    },
+  },
+  _ = {
     name: `shoppingCartGID`,
     options: {
       path: `/`,

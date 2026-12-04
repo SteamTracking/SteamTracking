@@ -6,22 +6,22 @@ import { It as t, M as n, dt as r } from "./chunk~01cfc309bf.js";
 import { n as i, r as a, t as o } from "./chunk~2cd73352d8.js";
 import { t as s } from "./chunk~cfd048ddd7.js";
 import {
-  Bb as c,
-  Da as l,
+  Da as c,
+  Hb as l,
   Ia as u,
   Oa as d,
-  RS as f,
-  Sa as p,
-  Ui as m,
-  Vb as h,
-  fa as g,
+  Sa as f,
+  Ui as p,
+  Vb as m,
+  fa as h,
+  ix as g,
   nd as _,
   od as v,
-  ox as y,
-  rd as b,
-  rx as x,
-  xa as S,
-  ya as C,
+  rd as y,
+  sx as b,
+  xa as x,
+  ya as S,
+  zS as C,
 } from "./main.js";
 import { n as w, t as T } from "./chunk~d598a62c27.js";
 var E = e(t(), 1),
@@ -124,7 +124,7 @@ function z(e) {
   let { href: t, ...n } = e,
     r = v();
   return (
-    t?.startsWith(y.STORE_BASE_URL) && (t = _(r, t)),
+    t?.startsWith(b.STORE_BASE_URL) && (t = _(r, t)),
     (0, F.jsx)(s, {
       href: t,
       color: `dull-11`,
@@ -143,12 +143,12 @@ function B(e) {
         children: (0, F.jsxs)(d, {
           className: N,
           children: [
-            (0, F.jsxs)(l, {
+            (0, F.jsxs)(c, {
               align: `center`,
               justify: `between`,
               children: [
                 (0, F.jsx)(z, {
-                  href: y.STORE_BASE_URL,
+                  href: b.STORE_BASE_URL,
                   children: (0, F.jsx)(I, {}),
                 }),
                 (0, F.jsxs)(d, {
@@ -160,27 +160,27 @@ function B(e) {
                     }),
                     `\xA0 | \xA0`,
                     (0, F.jsx)(z, {
-                      href: y.STORE_BASE_URL + `about`,
+                      href: b.STORE_BASE_URL + `about`,
                       children: `关于蒸汽平台`,
                     }),
                     `\xA0 | \xA0`,
                     (0, F.jsx)(z, {
-                      href: y.STORE_BASE_URL + `steam_refunds`,
+                      href: b.STORE_BASE_URL + `steam_refunds`,
                       children: `退款政策`,
                     }),
                     `\xA0 | \xA0`,
                     (0, F.jsx)(z, {
-                      href: y.STORE_BASE_URL + `subscriber_agreement`,
+                      href: b.STORE_BASE_URL + `subscriber_agreement`,
                       children: `软件许可服务协议`,
                     }),
                     `\xA0 | \xA0`,
                     (0, F.jsx)(z, {
-                      href: y.STORE_BASE_URL + `privacy_agreement`,
+                      href: b.STORE_BASE_URL + `privacy_agreement`,
                       children: `个人信息保护政策`,
                     }),
                     `\xA0 | \xA0`,
                     (0, F.jsx)(z, {
-                      href: y.STORE_BASE_URL + `data_outbound`,
+                      href: b.STORE_BASE_URL + `data_outbound`,
                       children: `个人信息出境告知书`,
                     }),
                     `\xA0 | \xA0`,
@@ -204,11 +204,11 @@ function B(e) {
               ],
             }),
             (0, F.jsx)(`hr`, {}),
-            (0, F.jsxs)(l, {
+            (0, F.jsxs)(c, {
               align: `center`,
               justify: `between`,
               children: [
-                (0, F.jsxs)(l, {
+                (0, F.jsxs)(c, {
                   gap: `2`,
                   children: [
                     (0, F.jsx)(z, {
@@ -221,26 +221,26 @@ function B(e) {
                     }),
                   ],
                 }),
-                (0, F.jsxs)(l, {
+                (0, F.jsxs)(c, {
                   gap: `5`,
                   children: [
                     (0, F.jsx)(o, {
                       hoverContent: (0, F.jsx)(`img`, {
                         alt: ``,
                         src:
-                          y.STORE_CDN_URL +
+                          b.STORE_CDN_URL +
                           `public/shared/images/footer/Weibo-QR.png?v=2`,
                       }),
-                      children: (0, F.jsxs)(l, {
+                      children: (0, F.jsxs)(c, {
                         align: `center`,
                         children: [
                           (0, F.jsx)(`img`, {
                             alt: `微博`,
                             src:
-                              y.STORE_CDN_URL +
+                              b.STORE_CDN_URL +
                               `public/shared/images/footer/weibo_logo.svg?v=1`,
                           }),
-                          (0, F.jsx)(C, { children: `微博` }),
+                          (0, F.jsx)(S, { children: `微博` }),
                         ],
                       }),
                     }),
@@ -248,19 +248,19 @@ function B(e) {
                       hoverContent: (0, F.jsx)(`img`, {
                         alt: ``,
                         src:
-                          y.STORE_CDN_URL +
+                          b.STORE_CDN_URL +
                           `public/shared/images/footer/WeChat-QR.png?v=2`,
                       }),
-                      children: (0, F.jsxs)(l, {
+                      children: (0, F.jsxs)(c, {
                         align: `center`,
                         children: [
                           (0, F.jsx)(`img`, {
                             alt: `微信`,
                             src:
-                              y.STORE_CDN_URL +
+                              b.STORE_CDN_URL +
                               `public/shared/images/footer/wechat_logo.svg?v=1`,
                           }),
-                          (0, F.jsx)(C, { children: `微信` }),
+                          (0, F.jsx)(S, { children: `微信` }),
                         ],
                       }),
                     }),
@@ -268,7 +268,7 @@ function B(e) {
                 }),
               ],
             }),
-            (0, F.jsxs)(l, {
+            (0, F.jsxs)(c, {
               align: `center`,
               justify: `between`,
               marginTop: `5`,
@@ -308,73 +308,73 @@ function B(e) {
 }
 var V = {};
 ((V.arabic = () =>
-  c(() => import(`./chunk~f2f6d936ec.js`), [], import.meta.url)),
+  m(() => import(`./chunk~f2f6d936ec.js`), [], import.meta.url)),
   (V.brazilian = () =>
-    c(() => import(`./chunk~54779765f7.js`), [], import.meta.url)),
+    m(() => import(`./chunk~54779765f7.js`), [], import.meta.url)),
   (V.bulgarian = () =>
-    c(() => import(`./chunk~29ec33c827.js`), [], import.meta.url)),
+    m(() => import(`./chunk~29ec33c827.js`), [], import.meta.url)),
   (V.czech = () =>
-    c(() => import(`./chunk~6088e010d8.js`), [], import.meta.url)),
+    m(() => import(`./chunk~6088e010d8.js`), [], import.meta.url)),
   (V.danish = () =>
-    c(() => import(`./chunk~5b579c807c.js`), [], import.meta.url)),
+    m(() => import(`./chunk~5b579c807c.js`), [], import.meta.url)),
   (V.dutch = () =>
-    c(() => import(`./chunk~37cc7674c2.js`), [], import.meta.url)),
+    m(() => import(`./chunk~37cc7674c2.js`), [], import.meta.url)),
   (V.english = () =>
-    c(() => import(`./chunk~af09d38f94.js`), [], import.meta.url)),
+    m(() => import(`./chunk~af09d38f94.js`), [], import.meta.url)),
   (V.finnish = () =>
-    c(() => import(`./chunk~d44641df95.js`), [], import.meta.url)),
+    m(() => import(`./chunk~d44641df95.js`), [], import.meta.url)),
   (V.french = () =>
-    c(() => import(`./chunk~526ebc05ad.js`), [], import.meta.url)),
+    m(() => import(`./chunk~526ebc05ad.js`), [], import.meta.url)),
   (V.german = () =>
-    c(() => import(`./chunk~475646af8c.js`), [], import.meta.url)),
+    m(() => import(`./chunk~475646af8c.js`), [], import.meta.url)),
   (V.greek = () =>
-    c(() => import(`./chunk~eb7f16e98f.js`), [], import.meta.url)),
+    m(() => import(`./chunk~eb7f16e98f.js`), [], import.meta.url)),
   (V.hungarian = () =>
-    c(() => import(`./chunk~4f3b70792a.js`), [], import.meta.url)),
+    m(() => import(`./chunk~4f3b70792a.js`), [], import.meta.url)),
   (V.indonesian = () =>
-    c(() => import(`./chunk~0ae890f363.js`), [], import.meta.url)),
+    m(() => import(`./chunk~0ae890f363.js`), [], import.meta.url)),
   (V.italian = () =>
-    c(() => import(`./chunk~dde7a28b21.js`), [], import.meta.url)),
+    m(() => import(`./chunk~dde7a28b21.js`), [], import.meta.url)),
   (V.japanese = () =>
-    c(() => import(`./chunk~eb25c20816.js`), [], import.meta.url)),
+    m(() => import(`./chunk~eb25c20816.js`), [], import.meta.url)),
   (V.koreana = () =>
-    c(() => import(`./chunk~87a178d790.js`), [], import.meta.url)),
+    m(() => import(`./chunk~87a178d790.js`), [], import.meta.url)),
   (V.latam = () =>
-    c(() => import(`./chunk~07a4111442.js`), [], import.meta.url)),
+    m(() => import(`./chunk~07a4111442.js`), [], import.meta.url)),
   (V.malay = () =>
-    c(() => import(`./chunk~80159ad62f.js`), [], import.meta.url)),
+    m(() => import(`./chunk~80159ad62f.js`), [], import.meta.url)),
   (V.norwegian = () =>
-    c(() => import(`./chunk~baab7cb0b5.js`), [], import.meta.url)),
+    m(() => import(`./chunk~baab7cb0b5.js`), [], import.meta.url)),
   (V.polish = () =>
-    c(() => import(`./chunk~fd0cb9e207.js`), [], import.meta.url)),
+    m(() => import(`./chunk~fd0cb9e207.js`), [], import.meta.url)),
   (V.portuguese = () =>
-    c(() => import(`./chunk~46ae1a0ddf.js`), [], import.meta.url)),
+    m(() => import(`./chunk~46ae1a0ddf.js`), [], import.meta.url)),
   (V.romanian = () =>
-    c(() => import(`./chunk~54d6580800.js`), [], import.meta.url)),
+    m(() => import(`./chunk~54d6580800.js`), [], import.meta.url)),
   (V.russian = () =>
-    c(() => import(`./chunk~410059aa66.js`), [], import.meta.url)),
+    m(() => import(`./chunk~410059aa66.js`), [], import.meta.url)),
   (V.sc_schinese = () =>
-    c(() => import(`./chunk~b75733002e.js`), [], import.meta.url)),
+    m(() => import(`./chunk~b75733002e.js`), [], import.meta.url)),
   (V.schinese = () =>
-    c(() => import(`./chunk~5daf3c4742.js`), [], import.meta.url)),
+    m(() => import(`./chunk~5daf3c4742.js`), [], import.meta.url)),
   (V.spanish = () =>
-    c(() => import(`./chunk~49d060b799.js`), [], import.meta.url)),
+    m(() => import(`./chunk~49d060b799.js`), [], import.meta.url)),
   (V.swedish = () =>
-    c(() => import(`./chunk~0a541f04f7.js`), [], import.meta.url)),
+    m(() => import(`./chunk~0a541f04f7.js`), [], import.meta.url)),
   (V.tchinese = () =>
-    c(() => import(`./chunk~05e0264473.js`), [], import.meta.url)),
+    m(() => import(`./chunk~05e0264473.js`), [], import.meta.url)),
   (V.thai = () =>
-    c(() => import(`./chunk~b37e4c7d0f.js`), [], import.meta.url)),
+    m(() => import(`./chunk~b37e4c7d0f.js`), [], import.meta.url)),
   (V.turkish = () =>
-    c(() => import(`./chunk~29713ab7f5.js`), [], import.meta.url)),
+    m(() => import(`./chunk~29713ab7f5.js`), [], import.meta.url)),
   (V.ukrainian = () =>
-    c(() => import(`./chunk~34516b2e08.js`), [], import.meta.url)),
+    m(() => import(`./chunk~34516b2e08.js`), [], import.meta.url)),
   (V.vietnamese = () =>
-    c(() => import(`./chunk~00cfea4007.js`), [], import.meta.url)));
+    m(() => import(`./chunk~00cfea4007.js`), [], import.meta.url)));
 async function H(e) {
   if (V[e]) return await V[e]();
 }
-var U = h(H);
+var U = l(H);
 function W() {
   return (0, F.jsxs)(`svg`, {
     xmlns: `http://www.w3.org/2000/svg`,
@@ -498,7 +498,7 @@ function Y() {
   });
 }
 function X(e) {
-  return (0, F.jsx)(l, { direction: `column`, gap: `4`, ...e });
+  return (0, F.jsx)(c, { direction: `column`, gap: `4`, ...e });
 }
 function Z(e) {
   return (0, F.jsx)(a, {
@@ -513,7 +513,7 @@ function Q(e) {
   let { href: t, ...n } = e,
     r = v();
   return (
-    t?.startsWith(y.STORE_BASE_URL) && (t = _(r, t)),
+    t?.startsWith(b.STORE_BASE_URL) && (t = _(r, t)),
     (0, F.jsx)(s, {
       href: t,
       color: `dull-11`,
@@ -525,18 +525,18 @@ function Q(e) {
 }
 function $() {
   let e = u();
-  return (0, F.jsxs)(l, {
+  return (0, F.jsxs)(c, {
     gridArea: `main`,
     direction: `column`,
     gap: `5`,
     align: `start`,
     children: [
-      (0, F.jsxs)(l, {
+      (0, F.jsxs)(c, {
         gap: `6`,
         align: `center`,
         children: [
           (0, F.jsx)(Q, {
-            href: y.STORE_BASE_URL,
+            href: b.STORE_BASE_URL,
             children: (0, F.jsx)(W, {}),
           }),
           (0, F.jsx)(Q, {
@@ -545,15 +545,15 @@ function $() {
           }),
         ],
       }),
-      (0, F.jsx)(C, {
+      (0, F.jsx)(S, {
         as: `p`,
         size: `1`,
         className: k,
-        children: g(
+        children: h(
           U.Localize(`#footer_legal_notice`, new Date().getFullYear()),
         ),
       }),
-      (0, F.jsxs)(l, {
+      (0, F.jsxs)(c, {
         gap: `6`,
         align: `center`,
         className: A,
@@ -576,17 +576,17 @@ function $() {
           }),
         ],
       }),
-      (0, F.jsxs)(l, {
+      (0, F.jsxs)(c, {
         gap: `5`,
         children: [
           e === `initial` &&
-            !y.IN_MOBILE_WEBVIEW &&
-            (0, F.jsx)(p, {
-              href: y.STORE_BASE_URL + `mobile/`,
+            !b.IN_MOBILE_WEBVIEW &&
+            (0, F.jsx)(f, {
+              href: b.STORE_BASE_URL + `mobile/`,
               children: U.Localize(`#footer_link_get_mobile_apps`),
             }),
           T() &&
-            (0, F.jsx)(S, {
+            (0, F.jsx)(x, {
               color: `dull`,
               onClick: w,
               children: U.Localize(`#footer_view_mobile_website`),
@@ -599,7 +599,7 @@ function $() {
 function ee(e) {
   return (
     (0, E.use)(U.Ready()),
-    (0, F.jsx)(m, {
+    (0, F.jsx)(p, {
       breakpoints: { sm: 700 },
       children: (0, F.jsxs)(i, {
         as: `footer`,
@@ -629,23 +629,23 @@ function ee(e) {
                 children: U.Localize(`#footer_link_header_steam`),
               }),
               (0, F.jsx)(Q, {
-                href: y.STORE_BASE_URL + `about/`,
+                href: b.STORE_BASE_URL + `about/`,
                 children: U.Localize(`#footer_link_about_steam`),
               }),
               (0, F.jsx)(Q, {
-                href: y.STORE_BASE_URL + `subscriber_agreement/`,
+                href: b.STORE_BASE_URL + `subscriber_agreement/`,
                 children: U.Localize(`#footer_link_steam_ssa`),
               }),
               (0, F.jsx)(Q, {
-                href: y.PARTNER_BASE_URL,
+                href: b.PARTNER_BASE_URL,
                 children: U.Localize(`#footer_link_steamworks`),
               }),
               (0, F.jsx)(Q, {
-                href: y.PARTNER_BASE_URL + `steamdirect`,
+                href: b.PARTNER_BASE_URL + `steamdirect`,
                 children: U.Localize(`#footer_link_steam_distribution`),
               }),
               (0, F.jsx)(Q, {
-                href: y.STORE_BASE_URL + `digitalgiftcards/`,
+                href: b.STORE_BASE_URL + `digitalgiftcards/`,
                 children: U.Localize(`#footer_link_gift_cards`),
               }),
             ],
@@ -665,11 +665,11 @@ function ee(e) {
                 children: U.Localize(`#footer_link_jobs`),
               }),
               (0, F.jsx)(Q, {
-                href: y.STORE_BASE_URL + `hardware/`,
+                href: b.STORE_BASE_URL + `hardware/`,
                 children: U.Localize(`#footer_link_hardware`),
               }),
               (0, F.jsx)(Q, {
-                href: y.STORE_BASE_URL + `hardware_recycling/`,
+                href: b.STORE_BASE_URL + `hardware_recycling/`,
                 children: U.Localize(`#footer_link_recycling`),
               }),
             ],
@@ -681,7 +681,7 @@ function ee(e) {
                 children: U.Localize(`#footer_link_header_legal`),
               }),
               (0, F.jsx)(Q, {
-                href: y.STORE_BASE_URL + `privacy_agreement/`,
+                href: b.STORE_BASE_URL + `privacy_agreement/`,
                 children: U.Localize(`#footer_link_privacy`),
               }),
               (0, F.jsx)(Q, {
@@ -689,15 +689,15 @@ function ee(e) {
                 children: U.Localize(`#footer_link_accessibility`),
               }),
               (0, F.jsx)(Q, {
-                href: y.STORE_BASE_URL + `legal/`,
+                href: b.STORE_BASE_URL + `legal/`,
                 children: U.Localize(`#footer_link_notices_and_policies`),
               }),
               (0, F.jsx)(Q, {
-                href: y.STORE_BASE_URL + `account/cookiepreferences/`,
+                href: b.STORE_BASE_URL + `account/cookiepreferences/`,
                 children: U.Localize(`#footer_link_cookies`),
               }),
               (0, F.jsx)(Q, {
-                href: y.STORE_BASE_URL + `steam_refunds/`,
+                href: b.STORE_BASE_URL + `steam_refunds/`,
                 children: U.Localize(`#footer_link_refunds`),
               }),
             ],
@@ -709,19 +709,19 @@ function ee(e) {
                 children: U.Localize(`#footer_link_header_more`),
               }),
               (0, F.jsx)(Q, {
-                href: y.STORE_BASE_URL + `about/`,
+                href: b.STORE_BASE_URL + `about/`,
                 children: U.Localize(`#footer_link_get_steam`),
               }),
               (0, F.jsx)(Q, {
-                href: y.STORE_BASE_URL + `mobile/`,
+                href: b.STORE_BASE_URL + `mobile/`,
                 children: U.Localize(`#footer_link_get_mobile_apps`),
               }),
               (0, F.jsx)(Q, {
-                href: y.HELP_BASE_URL,
+                href: b.HELP_BASE_URL,
                 children: U.Localize(`#footer_link_get_support`),
               }),
               (0, F.jsx)(Q, {
-                href: y.STORE_BASE_URL + `account/`,
+                href: b.STORE_BASE_URL + `account/`,
                 children: U.Localize(`#footer_link_my_account`),
               }),
             ],
@@ -732,8 +732,8 @@ function ee(e) {
   );
 }
 function te(e) {
-  if (x()) return null;
-  let t = f(y.EREALM) ? (0, F.jsx)(B, { ...e }) : (0, F.jsx)(ee, { ...e });
-  return (0, F.jsx)(b, { controller: `footer`, method: `footer`, children: t });
+  if (g()) return null;
+  let t = C(b.EREALM) ? (0, F.jsx)(B, { ...e }) : (0, F.jsx)(ee, { ...e });
+  return (0, F.jsx)(y, { controller: `footer`, method: `footer`, children: t });
 }
 export { te as GlobalFooter };

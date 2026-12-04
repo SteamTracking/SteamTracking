@@ -5,22 +5,22 @@ import { o as e } from "./chunk~f025431ab0.js";
 import { It as t, M as n, dt as r, ut as i } from "./chunk~01cfc309bf.js";
 import { g as a, t as o } from "./chunk~4eed35ad1f.js";
 import {
-  Br as s,
-  Cy as c,
-  Hr as l,
-  Kr as u,
-  Rr as d,
-  Vr as f,
-  b as p,
-  ht as m,
-  in as h,
-  lx as g,
-  mi as _,
-  mt as v,
-  ox as y,
+  Bb as s,
+  Br as c,
+  Cy as l,
+  Hr as u,
+  Kr as d,
+  Rr as f,
+  Vr as p,
+  b as m,
+  ht as h,
+  in as g,
+  ix as _,
+  mi as v,
+  mt as y,
   rn as b,
-  rx as x,
-  zb as S,
+  sx as x,
+  ux as S,
 } from "./main.js";
 var C = e(t(), 1),
   w = e(n(), 1),
@@ -32,75 +32,75 @@ var C = e(t(), 1),
   A = 150;
 function j(e) {
   let { appid: t, snr: n, onActiveChange: r } = e,
-    a = x(),
+    a = _(),
     o = i(),
-    s = c(),
-    [l, f] = C.useState(!1),
-    [m, h] = C.useState(!1),
-    y = l || m;
+    s = l(),
+    [c, u] = C.useState(!1),
+    [p, h] = C.useState(!1),
+    g = c || p;
   return (
-    C.useEffect(() => r?.(y), [y, r]),
-    !g.logged_in || a
+    C.useEffect(() => r?.(g), [g, r]),
+    !S.logged_in || a
       ? null
       : (0, k.jsx)(`div`, {
-          className: (0, w.default)(T, m && `-IgNR6MyqQY-`),
+          className: (0, w.default)(T, p && `-IgNR6MyqQY-`),
           onPointerEnter: () => {
-            (f(!0),
-              o.prefetchQuery(b(s, g.accountid)),
-              o.prefetchQuery(v(s, g.accountid)));
+            (u(!0),
+              o.prefetchQuery(b(s, S.accountid)),
+              o.prefetchQuery(y(s, S.accountid)));
           },
-          onPointerLeave: () => f(!1),
+          onPointerLeave: () => u(!1),
           children: (0, k.jsx)(`button`, {
             type: `button`,
             className: E,
-            "aria-label": p(`#CapsuleOptions_Label`),
-            "aria-expanded": m,
+            "aria-label": m(`#CapsuleOptions_Label`),
+            "aria-expanded": p,
             onClick: (e) => {
-              (d((0, k.jsx)(M, { appid: t, snr: n }), e.currentTarget, {
+              (f((0, k.jsx)(M, { appid: t, snr: n }), e.currentTarget, {
                 bOverlapHorizontal: !0,
                 bOverlapVertical: !0,
                 bPreferPopLeft: !0,
                 bDisableMouseOverlay: !0,
-                strClassName: (0, w.default)(u, D),
+                strClassName: (0, w.default)(d, D),
               }).SetOnHideCallback(() => h(!1)),
                 h(!0));
             },
-            children: (0, k.jsx)(_, { width: 16, height: 16 }),
+            children: (0, k.jsx)(v, { width: 16, height: 16 }),
           }),
         })
   );
 }
 function M(e) {
   let { appid: t, snr: n } = e,
-    { instance: r } = C.useContext(f),
-    i = h(t),
-    c = m(t),
-    { mutate: u } = a(t, !i, n),
-    { mutate: d } = o(t, !c, n);
-  return (0, k.jsxs)(s, {
+    { instance: r } = C.useContext(p),
+    i = g(t),
+    l = h(t),
+    { mutate: d } = a(t, !i, n),
+    { mutate: f } = o(t, !l, n);
+  return (0, k.jsxs)(c, {
     onMouseEnter: () => r.CancelHideMenuTimer(),
     onMouseLeave: () => r.Hide(A),
     children: [
-      (0, k.jsx)(l, {
+      (0, k.jsx)(u, {
         className: (0, w.default)(O, i === void 0 && `UAGSKkYCRlo-`),
         disabled: i === void 0,
-        onSelected: () => u(),
-        children: S.Localize(
+        onSelected: () => d(),
+        children: s.Localize(
           i ? `#Sale_RemoveFromWishlist` : `#Sale_AddToWishlist`,
         ),
       }),
-      (0, k.jsx)(l, {
-        className: (0, w.default)(O, c === void 0 && `UAGSKkYCRlo-`),
-        disabled: c === void 0,
-        onSelected: () => d(),
-        children: S.Localize(c ? `#Sale_RemoveFromIgnored` : `#Sale_Ignore`),
+      (0, k.jsx)(u, {
+        className: (0, w.default)(O, l === void 0 && `UAGSKkYCRlo-`),
+        disabled: l === void 0,
+        onSelected: () => f(),
+        children: s.Localize(l ? `#Sale_RemoveFromIgnored` : `#Sale_Ignore`),
       }),
-      (0, k.jsx)(l, {
+      (0, k.jsx)(u, {
         className: O,
         onSelected: () => {
-          window.location.href = `${y.STORE_BASE_URL}account/preferences/`;
+          window.location.href = `${x.STORE_BASE_URL}account/preferences/`;
         },
-        children: p(`#Menu_Popover_Preferences`),
+        children: m(`#Menu_Popover_Preferences`),
       }),
     ],
   });

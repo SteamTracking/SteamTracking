@@ -8,10 +8,10 @@ import {
   Rc as a,
   Yr as o,
   as as s,
-  cs as c,
-  kr as l,
-  pr as u,
-  sb as d,
+  cb as c,
+  cs as l,
+  kr as u,
+  pr as d,
   ul as f,
 } from "./main.js";
 var p = e(t()),
@@ -27,7 +27,7 @@ function y(e) {
       getMinimized: o,
       toggleMinimized: s,
       className: c,
-      children: u,
+      children: l,
       elAdditionalButtons: d,
     } = e,
     p = r(() => o());
@@ -38,7 +38,7 @@ function y(e) {
         children: [
           (0, v.jsxs)(`div`, {
             className: a(i, `EventEditorTextTitle`),
-            children: [t, !!n && (0, v.jsx)(l, { tooltip: n })],
+            children: [t, !!n && (0, v.jsx)(u, { tooltip: n })],
           }),
           (0, v.jsxs)(`div`, {
             className: h,
@@ -49,7 +49,7 @@ function y(e) {
           }),
         ],
       }),
-      !p && (0, v.jsx)(f, { children: u }),
+      !p && (0, v.jsx)(f, { children: l }),
     ],
   });
 }
@@ -65,13 +65,13 @@ function b(e) {
 function x(e) {
   let { bIsMinimized: t, fnToggleMinimize: n } = e;
   return (0, v.jsx)(o, {
-    toolTipContent: d(
+    toolTipContent: c(
       t ? `#Section_Maximize_Tooltip` : `#Section_Minimize_Tooltip`,
     ),
-    children: (0, v.jsx)(u, {
+    children: (0, v.jsx)(d, {
       className: _,
       onClick: n,
-      children: e.bIsMinimized ? (0, v.jsx)(s, {}) : (0, v.jsx)(c, {}),
+      children: e.bIsMinimized ? (0, v.jsx)(s, {}) : (0, v.jsx)(l, {}),
     }),
   });
 }

@@ -9,8 +9,8 @@ import {
   bl as a,
   dy as o,
   od as s,
-  ox as c,
-  rl as l,
+  rl as c,
+  sx as l,
 } from "./main.js";
 var u = e(t(), 1),
   d = n();
@@ -71,12 +71,12 @@ function m(e) {
   let { id: t, strExtraParams: n, fnOnClickOverride: u, strOverrideURL: m } = e,
     h = s(),
     g = r(),
-    _ = l(
+    _ = c(
       m ||
         (t && `creatorid` in t
-          ? i(`${c.STORE_BASE_URL}curator/${o(t).id}${n ? `?${n}` : ``}`, h, g)
+          ? i(`${l.STORE_BASE_URL}curator/${o(t).id}${n ? `?${n}` : ``}`, h, g)
           : i(
-              `${c.STORE_BASE_URL}${f(t)}/${o(t).id}${n ? `?${n}` : ``}`,
+              `${l.STORE_BASE_URL}${f(t)}/${o(t).id}${n ? `?${n}` : ``}`,
               h,
               g,
             )),
@@ -86,7 +86,7 @@ function m(e) {
     children: (0, d.jsx)(a, {
       className: e.className,
       href: u ? void 0 : _,
-      target: c.IN_CLIENT || u ? void 0 : `_blank`,
+      target: l.IN_CLIENT || u ? void 0 : `_blank`,
       rel: `noopener noreferrer`,
       onClick: u,
       children: e.children,

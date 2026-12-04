@@ -17,11 +17,11 @@ import {
 import { l as m } from "./chunk~7b4b9eb713.js";
 import "./chunk~b7c2818157.js";
 import {
-  Qy as h,
-  fS as g,
-  px as _,
-  tb as v,
-  xx as y,
+  $y as h,
+  Sx as g,
+  mx as _,
+  nb as v,
+  pS as y,
   zu as b,
 } from "./main.js";
 var x = e(n()),
@@ -83,8 +83,8 @@ var D = new (class {
   }
   BHasClanInfoLoaded(e) {
     return (
-      g(e.BIsValid(), `Clan SteamID is not valid when ClanInfo`),
-      g(
+      y(e.BIsValid(), `Clan SteamID is not valid when ClanInfo`),
+      y(
         e.BIsClanAccount(),
         `Clan SteamID is not a clan account id when requesting clan info `,
       ),
@@ -101,7 +101,7 @@ var D = new (class {
     return (
       this.LazyInit(),
       (e = T(e)),
-      g(e != 0, `LoadOGGClanInfoForAppID called with appid of zero`),
+      y(e != 0, `LoadOGGClanInfoForAppID called with appid of zero`),
       e == 0 ? null : u(e, this.m_queryClient).catch(() => null)
     );
   }
@@ -123,7 +123,7 @@ var D = new (class {
   }
   GetClanSteamIDForAppID(e) {
     let t = l(T(e), this.ReadCache());
-    return t ? h.InitFromClanID(t.clanAccountID, y.EUNIVERSE) : void 0;
+    return t ? h.InitFromClanID(t.clanAccountID, g.EUNIVERSE) : void 0;
   }
   GetClanVanityForAppID(e) {
     return l(T(e), this.ReadCache())?.vanity_url;
@@ -139,7 +139,7 @@ var D = new (class {
   }
   GetClanInfoByClanAccountID(e) {
     return (
-      g(
+      y(
         !!e,
         `Unepxected clanid when requesting information. GetClanInfoByClanAccountID `,
       ),
@@ -151,7 +151,7 @@ var D = new (class {
     if (t) return t.GetCreatorHomeURL(`developer`);
     let n = this.GetClanInfoByClanAccountID(e.GetAccountID());
     return (
-      y.COMMUNITY_BASE_URL +
+      g.COMMUNITY_BASE_URL +
       (n.vanity_url
         ? `groups/` + n.vanity_url
         : `gid/` + e.ConvertTo64BitString())

@@ -12,11 +12,11 @@ import {
   l as s,
 } from "./chunk~01cfc309bf.js";
 import {
-  Xb as c,
-  fx as l,
-  nS as u,
-  rS as d,
-  xx as f,
+  Sx as c,
+  Zb as l,
+  iS as u,
+  px as d,
+  rS as f,
   zl as p,
 } from "./main.js";
 var m = e(a()),
@@ -54,12 +54,12 @@ var m = e(a()),
       );
     }
   };
-(c([o], g.prototype, `giveaway_id`, void 0),
-  c([o], g.prototype, `seconds_until_drawing`, void 0),
-  c([o], g.prototype, `rtime_start`, void 0),
-  c([o], g.prototype, `rtime_end`, void 0),
-  c([o], g.prototype, `closed`, void 0),
-  c([o], g.prototype, `winner_count`, void 0));
+(l([o], g.prototype, `giveaway_id`, void 0),
+  l([o], g.prototype, `seconds_until_drawing`, void 0),
+  l([o], g.prototype, `rtime_start`, void 0),
+  l([o], g.prototype, `rtime_end`, void 0),
+  l([o], g.prototype, `closed`, void 0),
+  l([o], g.prototype, `winner_count`, void 0));
 var _ = class e {
   constructor() {
     r(this);
@@ -77,7 +77,7 @@ var _ = class e {
   GetNextDrawChangeCallback(e) {
     let t = this.m_mapNextDrawChangeCallback.get(e);
     return (
-      t || ((t = new u()), this.m_mapNextDrawChangeCallback.set(e, t)), t
+      t || ((t = new f()), this.m_mapNextDrawChangeCallback.set(e, t)), t
     );
   }
   CopyToGiveaway(e, t) {
@@ -91,7 +91,7 @@ var _ = class e {
   }
   async ReloadGiveaway(e, n) {
     if (!e) return null;
-    let r = f.STORE_BASE_URL + `prizes/nextdraw/` + e,
+    let r = c.STORE_BASE_URL + `prizes/nextdraw/` + e,
       i = { origin: self.origin },
       a = await m.default.get(r, { params: i }),
       o = t(() => {
@@ -121,7 +121,7 @@ var _ = class e {
   }
   Init() {
     if (!this.m_bLoadedFromConfig) {
-      let e = l(`giveawaynextdraw`, `application_config`);
+      let e = d(`giveawaynextdraw`, `application_config`);
       if (e && e.giveaway_id) {
         let t = new g();
         (this.CopyToGiveaway(e, t),
@@ -131,8 +131,8 @@ var _ = class e {
     }
   }
 };
-(c([o], _.prototype, `m_mapGiveawayIDToNextDrawInfo`, void 0),
-  c([i], _.prototype, `CopyToGiveaway`, null));
+(l([o], _.prototype, `m_mapGiveawayIDToNextDrawInfo`, void 0),
+  l([i], _.prototype, `CopyToGiveaway`, null));
 var v = class e {
   m_intervalID;
   m_intervalCountDownID;
@@ -165,10 +165,10 @@ var v = class e {
       (this.m_intervalCountDownID = window.setInterval(t, 1e3));
   }
 };
-(c([d], v.prototype, `ClearRefreshInterval`, null),
-  c([d], v.prototype, `ClearCountDown`, null),
-  c([d], v.prototype, `SetupRefreshDataInterval`, null),
-  c([d], v.prototype, `SetupCountDown`, null));
+(l([u], v.prototype, `ClearRefreshInterval`, null),
+  l([u], v.prototype, `ClearCountDown`, null),
+  l([u], v.prototype, `SetupRefreshDataInterval`, null),
+  l([u], v.prototype, `SetupCountDown`, null));
 function y(e, t) {
   let n = _.Get().GetInfoByInstance(e, t.m_myInstanceNumber);
   n &&

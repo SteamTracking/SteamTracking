@@ -12,17 +12,17 @@ import {
 import { t as o } from "./chunk~eefd71512b.js";
 import { r as s, t as c } from "./chunk~f162f235ea.js";
 import {
-  Cx as l,
-  Cy as u,
-  Ey as d,
-  Mx as f,
-  NS as p,
-  cl as m,
-  fx as h,
+  Cy as l,
+  Ey as u,
+  Nx as d,
+  PS as f,
+  Sx as p,
+  cb as m,
+  cl as h,
   ll as g,
   pr as _,
-  sb as v,
-  xx as y,
+  px as v,
+  wx as y,
   yr as b,
 } from "./main.js";
 import { t as x } from "./chunk~85f65a382b.js";
@@ -60,7 +60,7 @@ var w = `HQgdwH5tXUk-`,
   I,
   L = 864e5;
 function R(e) {
-  return `appinfo_${e}_${y.LANGUAGE}`;
+  return `appinfo_${e}_${p.LANGUAGE}`;
 }
 function z(e) {
   return !!(e && Date.now() - e.timeCached < L);
@@ -75,8 +75,8 @@ function B(e, t) {
           .forEach(({ value: e }) => r.set(e.appid, e));
         let i = n.slice().filter((e) => !r.has(e));
         if (i.length) {
-          let n = f.Init(m);
-          (n.Body().set_language(p(y.LANGUAGE)), n.Body().set_appids(i));
+          let n = d.Init(h);
+          (n.Body().set_language(f(p.LANGUAGE)), n.Body().set_appids(i));
           let a = await g.GetApps(e, n);
           if (a.GetEResult() != 1) throw a.GetErrorMessage();
           a.Body()
@@ -94,8 +94,8 @@ function B(e, t) {
   );
 }
 function V(e) {
-  let t = u(),
-    n = d();
+  let t = l(),
+    n = u();
   return i({
     queryKey: [`appinfo`, e],
     queryFn: async () => B(t, n).load(e),
@@ -118,7 +118,7 @@ function W(e) {
 }
 function G(e) {
   let t = s(),
-    n = u();
+    n = l();
   return t.isSuccess
     ? t.data?.sessions?.length > 0
       ? (0, H.jsxs)(H.Fragment, {
@@ -188,7 +188,7 @@ function K(e) {
             className: T,
             children: (0, H.jsx)(`iframe`, { src: e.sessionLiveDataUrl }),
           }),
-          y.IN_CLIENT
+          p.IN_CLIENT
             ? (0, H.jsx)(`div`, {
                 className: E,
                 children: (0, H.jsx)(W, { ...e, children: `Launch Game` }),
@@ -197,7 +197,7 @@ function K(e) {
                 children: [
                   (0, H.jsx)(`div`, {
                     className: E,
-                    children: l.logged_in
+                    children: y.logged_in
                       ? (0, H.jsx)(G, { ...e })
                       : (0, H.jsxs)(H.Fragment, {
                           children: [
@@ -206,12 +206,12 @@ function K(e) {
                             }),
                             (0, H.jsx)(_, {
                               onClick: x,
-                              children: v(`#Login_SignIn`),
+                              children: m(`#Login_SignIn`),
                             }),
                           ],
                         }),
                   }),
-                  !y.IN_MOBILE_WEBVIEW &&
+                  !p.IN_MOBILE_WEBVIEW &&
                     (0, H.jsxs)(`div`, {
                       className: `SqHuEyf-R0c-`,
                       children: [
@@ -226,7 +226,7 @@ function K(e) {
     : (0, H.jsx)(o, {});
 }
 function q() {
-  let e = h(`multiplayersession_join`, `application_config`),
+  let e = v(`multiplayersession_join`, `application_config`),
     { header: n, body: r } = S(new URLSearchParams(t().search).get(`jws`)) || {
       header: {},
       body: {},

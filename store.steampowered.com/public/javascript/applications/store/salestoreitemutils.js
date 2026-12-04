@@ -29,26 +29,26 @@ import { n as b } from "./chunk~5adf866415.js";
 import { t as x } from "./chunk~034b02d99f.js";
 import {
   Av as S,
-  Bc as C,
-  Jv as w,
-  Mc as T,
-  Rc as E,
-  Uv as D,
-  Xb as O,
-  ax as k,
-  hn as ee,
-  on as te,
-  ox as ne,
-  pS as re,
-  px as A,
-  rx as ie,
-  sb as ae,
+  Bb as C,
+  Bc as w,
+  Jv as T,
+  Mc as E,
+  Rc as D,
+  Uv as O,
+  Zb as k,
+  cb as ee,
+  hn as te,
+  ix as ne,
+  mS as A,
+  mx as re,
+  on as ie,
+  ox as ae,
+  sx as oe,
   wv as j,
-  zb as M,
 } from "./main.js";
-var N = e(t(), 1),
-  P = r();
-function oe(e) {
+var M = e(t(), 1),
+  N = r();
+function P(e) {
   let {
       id: t,
       imageType: n,
@@ -58,7 +58,7 @@ function oe(e) {
     } = e,
     { storeItemAsset: o, storeItemDefaultInfo: s } = Q(t, n, r);
   if (n === `library` || n == `vertical`)
-    return (0, P.jsx)(Z, {
+    return (0, N.jsx)(Z, {
       id: t,
       bPreferAssetWithoutOverride: r,
       bNoShadow: a,
@@ -72,15 +72,15 @@ function oe(e) {
       c = l;
   }
   if (o === void 0 || !s)
-    return (0, P.jsx)(`div`, { className: E(c, `CapsuleImageCtn`, i) });
+    return (0, N.jsx)(`div`, { className: D(c, `CapsuleImageCtn`, i) });
   if (o == null) return null;
   let u = F(o, n === `header`);
-  return (0, P.jsx)(`div`, {
-    className: E(c, `CapsuleImageCtn`, i),
-    children: (0, P.jsx)(b, {
+  return (0, N.jsx)(`div`, {
+    className: D(c, `CapsuleImageCtn`, i),
+    children: (0, N.jsx)(b, {
       lazyLoad: !0,
       srcs: u,
-      className: E(h),
+      className: D(h),
       alt: s.name,
     }),
   });
@@ -91,37 +91,37 @@ function F(e, t) {
 }
 function I(e, t) {
   return {
-    strStoreVerticalURL: C(e, `hero_capsule`),
-    strLibraryVerticalURL: C(e, `library_capsule`),
+    strStoreVerticalURL: w(e, `hero_capsule`),
+    strLibraryVerticalURL: w(e, `library_capsule`),
   };
 }
 function L(e, t, n) {
-  let r = C(t, `header_2x`) ?? C(t, `header`),
-    i = C(t, `main_capsule_2x`) ?? C(t, `main_capsule`);
+  let r = w(t, `header_2x`) ?? w(t, `header`),
+    i = w(t, `main_capsule_2x`) ?? w(t, `main_capsule`);
   n ? e.push(r, i) : e.push(i, r);
 }
 var R = `K2BGbCx37Cg-`,
   z = `wnVw5QEjvtw-`;
 function B(e) {
   let { bAllowOutsideOfDeck: t } = e;
-  return !ie() && !t ? null : (0, P.jsx)(V, { ...e });
+  return !ne() && !t ? null : (0, N.jsx)(V, { ...e });
 }
 function V(e) {
   let { className: t, id: n } = e,
-    [r, i] = ee(),
+    [r, i] = te(),
     a = i;
   if ((i == 0 && (a = 1), !n)) return null;
   let o;
   return (
     i == 4 && (o = z),
-    (0, P.jsx)(`div`, {
-      className: E(R, o, t),
-      children: (0, P.jsx)(x, { id: n, eHWCompat: a }),
+    (0, N.jsx)(`div`, {
+      className: D(R, o, t),
+      children: (0, N.jsx)(x, { id: n, eHWCompat: a }),
     })
   );
 }
 async function H() {
-  let e = A(`broadcast_available_for_page`, `application_config`);
+  let e = re(`broadcast_available_for_page`, `application_config`);
   if (q(e)) {
     let t = new Set();
     return (
@@ -158,10 +158,10 @@ var U = class {
   default_selection_priority = 0;
   current_selection_priority = 0;
 };
-(O([i], U.prototype, `title`, void 0),
-  O([i], U.prototype, `viewer_count`, void 0),
-  O([i], U.prototype, `gamedata_subtitle`, void 0),
-  O([i], U.prototype, `current_selection_priority`, void 0));
+(k([i], U.prototype, `title`, void 0),
+  k([i], U.prototype, `viewer_count`, void 0),
+  k([i], U.prototype, `gamedata_subtitle`, void 0),
+  k([i], U.prototype, `current_selection_priority`, void 0));
 var W = `primary`,
   G = `featured`,
   K = `default_featured`,
@@ -203,11 +203,11 @@ function ue() {
 }
 function de(e) {
   let { data: t } = ue(),
-    [n, r] = (0, N.useState)(!1),
+    [n, r] = (0, M.useState)(!1),
     i = o(),
     a = j();
   return (
-    (0, N.useEffect)(() => {
+    (0, M.useEffect)(() => {
       if (!e || e.length == 0 || !t) return r(!1);
       (async () => {
         let n = await Promise.all(
@@ -240,76 +240,76 @@ function fe() {
 }
 var pe = `hRwhHwwKlgI-`;
 function Y() {
-  return (0, P.jsx)(`div`, {
+  return (0, N.jsx)(`div`, {
     className: pe,
-    children: ae(`#home_page_live_broadcast`),
+    children: ee(`#home_page_live_broadcast`),
   });
 }
-var me = N.createContext(void 0),
-  X = N.createContext(void 0);
+var me = M.createContext(void 0),
+  X = M.createContext(void 0);
 function he(e) {
   let { appids: t, hide_status_banners: n, show_early_access: r } = e,
     { data: i } = y(),
-    { data: a } = te(),
+    { data: a } = ie(),
     o = t.length > 0 && t.every((e) => i && i.has(e)),
     s = t.length > 0 && t.every((e) => a && a.has(e)),
     c = de(t),
-    l = N.useContext(me),
-    u = N.useContext(X),
+    l = M.useContext(me),
+    u = M.useContext(X),
     d = l && u ? l(u, t) : void 0,
     f = o && !n,
     p = s && !n && !d?.bReplacesWishlistBanner,
     m = !n && r;
-  return (0, P.jsxs)(`div`, {
-    className: E(_, `CapsuleDecorators`, d && `HasReasonBanner`),
+  return (0, N.jsxs)(`div`, {
+    className: D(_, `CapsuleDecorators`, d && `HasReasonBanner`),
     children: [
       d &&
-        (0, P.jsx)(`span`, {
-          className: E(`LCYi5cxHqgI-`, d.strClassName),
+        (0, N.jsx)(`span`, {
+          className: D(`LCYi5cxHqgI-`, d.strClassName),
           children: d.strLabel,
         }),
       f &&
-        (0, P.jsxs)(`span`, {
-          className: E(`LCYi5cxHqgI-`, `ZuMhm9DQqbw-`),
+        (0, N.jsxs)(`span`, {
+          className: D(`LCYi5cxHqgI-`, `ZuMhm9DQqbw-`),
           children: [
-            (0, P.jsx)(`img`, {
-              src: k(
+            (0, N.jsx)(`img`, {
+              src: ae(
                 `data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAsAAAAKCAYAAABi8KSDAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyJpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMy1jMDExIDY2LjE0NTY2MSwgMjAxMi8wMi8wNi0xNDo1NjoyNyAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvIiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RSZWY9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZVJlZiMiIHhtcDpDcmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIENTNiAoV2luZG93cykiIHhtcE1NOkluc3RhbmNlSUQ9InhtcC5paWQ6OUNDNzBFNTUyMUM0MTFFNDk1REVFODRBNUU5RjA2MUYiIHhtcE1NOkRvY3VtZW50SUQ9InhtcC5kaWQ6OUNDNzBFNTYyMUM0MTFFNDk1REVFODRBNUU5RjA2MUYiPiA8eG1wTU06RGVyaXZlZEZyb20gc3RSZWY6aW5zdGFuY2VJRD0ieG1wLmlpZDo5Q0M3MEU1MzIxQzQxMUU0OTVERUU4NEE1RTlGMDYxRiIgc3RSZWY6ZG9jdW1lbnRJRD0ieG1wLmRpZDo5Q0M3MEU1NDIxQzQxMUU0OTVERUU4NEE1RTlGMDYxRiIvPiA8L3JkZjpEZXNjcmlwdGlvbj4gPC9yZGY6UkRGPiA8L3g6eG1wbWV0YT4gPD94cGFja2V0IGVuZD0iciI/Pv3vUKAAAAAlSURBVHjaYvz//z8DsYARpFhISAivjnfv3jGSp3jUGeQ4AyDAADZHNe2nyOBrAAAAAElFTkSuQmCC`,
               ),
               className: `ppO76q5Y-Zg-`,
-              alt: M.Localize(`#Sale_InLibrary`),
+              alt: C.Localize(`#Sale_InLibrary`),
             }),
-            M.Localize(`#Sale_InLibrary`),
+            C.Localize(`#Sale_InLibrary`),
           ],
         }),
       p &&
-        (0, P.jsxs)(`span`, {
+        (0, N.jsxs)(`span`, {
           className: `LCYi5cxHqgI-`,
           children: [
-            (0, P.jsx)(T, { className: `ppO76q5Y-Zg-` }),
-            M.Localize(`#Sale_OnWishlist`),
+            (0, N.jsx)(E, { className: `ppO76q5Y-Zg-` }),
+            C.Localize(`#Sale_OnWishlist`),
           ],
         }),
-      m && !f && !s && (0, P.jsx)(ge, { appids: t }),
-      c && (0, P.jsx)(Y, {}),
+      m && !f && !s && (0, N.jsx)(ge, { appids: t }),
+      c && (0, N.jsx)(Y, {}),
     ],
   });
 }
 function ge(e) {
   let { appids: t } = e;
   return _e(t)
-    ? (0, P.jsx)(`span`, {
-        className: E(v, d),
-        children: M.Localize(`#Sale_EarlyAccess`),
+    ? (0, N.jsx)(`span`, {
+        className: D(v, d),
+        children: C.Localize(`#Sale_EarlyAccess`),
       })
     : null;
 }
 function _e(e) {
-  let [t, n] = (0, N.useState)(!1),
+  let [t, n] = (0, M.useState)(!1),
     r = o(),
     i = j();
   return (
-    (0, N.useEffect)(() => {
+    (0, M.useEffect)(() => {
       if (!e || e.length == 0) return n(!1);
       (async () => {
         let t = await Promise.all(
@@ -330,31 +330,31 @@ function Z(e) {
     } = e,
     a = i ? m : ``,
     { storeItemDefaultInfo: o, storeItemAsset: l } = Q(t, `vertical`, r),
-    [d, p] = N.useState(0);
-  if (!o || !l) return (0, P.jsx)(`div`, { className: f });
+    [d, p] = M.useState(0);
+  if (!o || !l) return (0, N.jsx)(`div`, { className: f });
   let { strStoreVerticalURL: _, strLibraryVerticalURL: v } = I(l, o);
   if (_ && (!n || !v))
-    return (0, P.jsxs)(`div`, {
-      className: E(f, `HeroCapsuleImageContainer`),
+    return (0, N.jsxs)(`div`, {
+      className: D(f, `HeroCapsuleImageContainer`),
       children: [
-        (0, P.jsx)(`img`, { src: _, className: h, alt: o.name }),
+        (0, N.jsx)(`img`, { src: _, className: h, alt: o.name }),
         o.type == 4 &&
-          (0, P.jsx)(`img`, {
+          (0, N.jsx)(`img`, {
             className: `eEjnmAoA07c-`,
-            src: `${ne.MEDIA_CDN_URL}appmgmt/artassets/capsule_dlc.png`,
+            src: `${oe.MEDIA_CDN_URL}appmgmt/artassets/capsule_dlc.png`,
             alt: `DLC`,
           }),
       ],
     });
   if (v)
-    return (0, P.jsxs)(`div`, {
-      className: E(s, u, n ? c : ``, a),
+    return (0, N.jsxs)(`div`, {
+      className: D(s, u, n ? c : ``, a),
       children: [
-        (0, P.jsx)(`div`, {
+        (0, N.jsx)(`div`, {
           className: g,
           style: { backgroundImage: `url(${v})` },
         }),
-        (0, P.jsx)(`img`, { src: v, className: h, alt: o.name }),
+        (0, N.jsx)(`img`, { src: v, className: h, alt: o.name }),
       ],
     });
   let y = F(l, !0),
@@ -365,14 +365,14 @@ function Z(e) {
     };
   if (d < y.length) {
     let e = y[d];
-    return (0, P.jsxs)(`div`, {
-      className: E(s, a),
+    return (0, N.jsxs)(`div`, {
+      className: D(s, a),
       children: [
-        (0, P.jsx)(`div`, {
+        (0, N.jsx)(`div`, {
           className: g,
           style: { backgroundImage: `url(${e})` },
         }),
-        (0, P.jsx)(b, {
+        (0, N.jsx)(b, {
           lazyLoad: !0,
           srcs: y,
           className: h,
@@ -382,14 +382,14 @@ function Z(e) {
       ],
     });
   }
-  return (0, P.jsx)(`div`, { className: f });
+  return (0, N.jsx)(`div`, { className: f });
 }
 function Q(e, t, n = !1) {
-  let { data: r } = w(e),
-    { data: i } = D(e, n),
+  let { data: r } = T(e),
+    { data: i } = O(e, n),
     a = $(r, i, t),
-    { data: o } = w(a),
-    { data: s } = D(a, n),
+    { data: o } = T(a),
+    { data: s } = O(a, n),
     c = o?.visible ? o : r;
   return { storeItemAsset: o?.visible ? s : i, storeItemDefaultInfo: c };
 }
@@ -414,7 +414,7 @@ function ve(e, t) {
     case `library`:
       return !!e.hero_capsule || !!e.library_capsule;
     default:
-      return (re(t, `Unhandled imageType: ${t}`), !1);
+      return (A(t, `Unhandled imageType: ${t}`), !1);
   }
 }
 export {
@@ -426,7 +426,7 @@ export {
   U as l,
   Z as n,
   J as o,
-  oe as p,
+  P as p,
   he as r,
   le as s,
   $ as t,
