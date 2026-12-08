@@ -1,6 +1,7 @@
 var _ = _(_(), 1),
   _ = _(),
   _ = `TfblJ5tKSxE-`,
+  _ = `tzAVSADpQ9g-`,
   _ = `WKTlRhRMaac-`,
   _ = `yLiBlmqdKqY-`,
   _ = `_87DKe4yICYk-`,
@@ -27,7 +28,10 @@ function _(_) {
     children: (0, _.jsx)(_, {
       size: `4`,
       weight: `heavy`,
-      lineClamp: 2,
+      lineClamp: {
+        initial: 1,
+        _: 2,
+      },
       contrast: `title`,
       children: _,
     }),
@@ -53,10 +57,10 @@ function _(_) {
 function _(_) {
   let { src: _, dim: _, size: _ } = _;
   return (0, _.jsx)(_, {
-    minHeight: `160px`,
     width: `100%`,
     justify: `center`,
     align: `center`,
+    className: _,
     children: (0, _.jsx)(`div`, {
       className: (0, _.default)(_, _ && `fzZbv9LVpWo-`),
       style: {
@@ -2819,9 +2823,7 @@ var _ = [`market`, `watchlist`],
 function _(_ = {}) {
   return {
     queryKey: _,
-    queryFn: () => {
-      throw Error(`No Client Loader`);
-    },
+    queryFn: () => _(`/market/actions`, `QueryMyWatchlist`),
     ..._,
   };
 }
@@ -2851,9 +2853,14 @@ function _(_, _) {
 function _() {
   let _ = _();
   return () =>
-    _.invalidateQueries({
-      queryKey: _,
-    });
+    Promise.all([
+      _.invalidateQueries({
+        queryKey: _,
+      }),
+      _.invalidateQueries({
+        queryKey: _,
+      }),
+    ]);
 }
 function _() {
   let _ = _();
@@ -2952,9 +2959,15 @@ function _() {
         _.setQueryData(_, _?.previousLookup));
     },
     onSettled: () =>
-      _.invalidateQueries({
-        queryKey: _,
-      }),
+      Promise.all([
+        _.invalidateQueries({
+          queryKey: _,
+        }),
+        _.invalidateQueries({
+          queryKey: _,
+          refetchType: `none`,
+        }),
+      ]),
   });
 }
 function _() {
@@ -2962,9 +2975,11 @@ function _() {
 }
 function _(_) {
   let { query: _, onClose: _ } = _,
+    _ = _(),
     _ = _({
       mutationFn: (_) =>
         _(`/market/actions`, `AddSearchQueryToMarketWatchlist`, _, _),
+      onSuccess: _,
     });
   return (0, _.jsx)(_, {
     type: `search`,
@@ -3047,9 +3062,15 @@ function _(_) {
         src: _(_),
         alt: _.name,
         objectFit: `contain`,
-        maxWidth: `120px`,
+        maxWidth: {
+          initial: `72px`,
+          _: `120px`,
+        },
+        flexShrink: `0`,
       }),
       (0, _.jsxs)(_, {
+        flexGrow: `1`,
+        minWidth: `0`,
         children: [
           (0, _.jsx)(_, {
             size: `4`,
@@ -3080,7 +3101,11 @@ function _(_) {
         src: _(_),
         alt: _.market_name ?? ``,
         objectFit: `contain`,
-        maxWidth: `120px`,
+        maxWidth: {
+          initial: `72px`,
+          _: `120px`,
+        },
+        flexShrink: `0`,
       }),
       (0, _.jsxs)(_, {
         flexGrow: `1`,
@@ -3623,10 +3648,7 @@ function _(_) {
       (_.preventDefault(), _.stopPropagation(), _.isPending || _.mutate(_));
     },
     _ = _ || _.market_bucket_group_name || _.market_name || ``,
-    _ =
-      !_(_.filters) &&
-      !_(_.price, _) &&
-      Object.keys(_.propertyFilters ?? {}).length === 0,
+    _ = _(_, _),
     _ = _ && (_.unMinPrice ? _(_.unMinPrice, _.eCurrency) : null);
   return (0, _.jsx)(_, {
     href: _,
@@ -3665,13 +3687,16 @@ function _(_) {
 function _(_) {
   let { query: _, ..._ } = _,
     _ = _(_.appid),
-    _ = !_(`sm`);
+    _ = _(),
+    _ = !_(`sm`),
+    _ = _(_, _);
   return (0, _.jsxs)(_, {
     ..._,
     children: [
-      !_ &&
+      (_ || !_) &&
         (0, _.jsx)(_, {
           appid: _.appid,
+          showName: _,
         }),
       _.filters &&
         (0, _.jsx)(_, {
@@ -3750,6 +3775,13 @@ function _(_) {
 }
 function _(_, _) {
   return !!_ && _([_.unMin ?? 0, _.unMax ?? _.maxPrice], _);
+}
+function _(_, _) {
+  return (
+    !_(_.filters) &&
+    !_(_.price, _) &&
+    Object.keys(_.propertyFilters ?? {}).length === 0
+  );
 }
 function _(_) {
   let { price: _ } = _,
@@ -4082,8 +4114,11 @@ function _(_) {
 }
 function _(_) {
   return (0, _.jsx)(_, {
+    title: _.Localize(`#Watchlist_RemoveItem`),
     onClick: _.onClick,
-    color: `text-body`,
-    children: _.Localize(`#Watchlist_RemoveItem`),
+    children: (0, _.jsx)(_, {
+      width: `14`,
+      height: `14`,
+    }),
   });
 }

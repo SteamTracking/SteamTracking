@@ -6,8 +6,11 @@
 ._37rzH4CvbMw- {
   font-size: var(--text-size-3);
 }
-._37rzH4CvbMw- > * > :first-child:not(input) {
+._37rzH4CvbMw- > * > :first-child:not(:has(input)) {
   padding-inline-end: 2px;
+}
+._37rzH4CvbMw- > * > :last-child:not(:has(input)) {
+  padding-inline-start: 2px;
 }
 ._37rzH4CvbMw- > * {
   --padding: 0 var(--spacing-2);

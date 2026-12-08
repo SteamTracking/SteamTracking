@@ -1142,7 +1142,7 @@ function _(_, _, _, _ = _.GetAssetClassInfo) {
   });
 }
 function _(_) {
-  let { children: _, ..._ } = _,
+  let { children: _, bMouseOnly: _, ..._ } = _,
     _ = _.useRef(null),
     _ = _.useCallback(() => `${_}px`, []),
     _ = _.useCallback((_) => {
@@ -1169,6 +1169,7 @@ function _(_) {
       hover: (_) => ({
         ..._,
         delay: 250,
+        mouseOnly: _,
       }),
     },
     children: [
@@ -1426,3 +1427,168 @@ var _ = `WGW3ptfm0H4-`,
   _ = `no6nkCrDYgo-`,
   _ = `BrckAnoiLKE-`,
   _ = `QkxNxYb5zT0-`;
+function _(_) {
+  return _.length == 6
+    ? [_.slice(0, 2), _.slice(2, 4), _.slice(4, 6)]
+        .map((_) => parseInt(_, 16))
+        .join(`, `)
+    : `80, 80, 80`;
+}
+function _(_) {
+  let { itemDescription: _ } = _,
+    _ = _(_),
+    _ = _.Item(_.appid, _.market_bucket_group_id || _.market_hash_name);
+  return (0, _.jsx)(_, {
+    description: _,
+    bMouseOnly: !0,
+    children: (0, _.jsx)(_, {
+      aspectRatio: `1/1`,
+      justify: `center`,
+      align: `center`,
+      maxHeight: `48px`,
+      children: (0, _.jsx)(_, {
+        href: _,
+        className: _,
+        children: (0, _.jsx)(_, {
+          display: `block`,
+          height: `44px`,
+          width: `44px`,
+          objectFit: `contain`,
+          src: _,
+          alt: ``,
+        }),
+      }),
+    }),
+  });
+}
+function _(_) {
+  let { itemDescription: _ } = _,
+    _ = _.Item(_.appid, _.market_bucket_group_id || _.market_hash_name);
+  return (0, _.jsx)(`a`, {
+    href: _,
+    rel: `noreferrer noopener`,
+    tabIndex: -1,
+    "aria-hidden": !0,
+    className: _,
+  });
+}
+function _(_) {
+  let _ = _(_.itemDescription.background_color);
+  return (0, _.jsx)(_, {
+    className: _,
+    style: {
+      "--item-color": `rgb(${_})`,
+    },
+  });
+}
+function _(_) {
+  let { time_event: _ } = _;
+  if (!_) return (0, _.jsx)(_, {});
+  let _ = Date.now() - _,
+    _ = new Date(_),
+    _ =
+      _ < 6048e5
+        ? _.toLocaleString(_.GetPreferredLocales(), {
+            dateStyle: `medium`,
+            timeStyle: `medium`,
+          })
+        : _.toLocaleDateString(_.GetPreferredLocales(), {
+            dateStyle: `medium`,
+          });
+  return (0, _.jsx)(_, {
+    children: _,
+  });
+}
+var _ = {
+  visibility: `hidden`,
+};
+function _(_) {
+  let {
+    gridColumn: _,
+    strLabel: _,
+    hideLabel: _,
+    className: _,
+    children: _,
+  } = _;
+  return (0, _.jsxs)(_, {
+    gridColumn: _,
+    direction: {
+      initial: `row`,
+      _: `column`,
+    },
+    align: {
+      initial: `baseline`,
+      _: `stretch`,
+    },
+    gapX: `2`,
+    className: _,
+    children: [
+      _ &&
+        (0, _.jsx)(_, {
+          contrast: `note`,
+          style: _ ? _ : void 0,
+          children: _,
+        }),
+      _,
+    ],
+  });
+}
+function _(_) {
+  return (0, _.jsx)(_, {
+    gridColumn: _.gridColumn,
+    wrap: `wrap`,
+    justify: `between`,
+    align: `baseline`,
+    gapX: `3`,
+    gapY: `2`,
+    children: _.children,
+  });
+}
+function _(_) {
+  return (0, _.jsx)(_, {
+    className: _,
+    style: {
+      "--control-height-2": `30px`,
+    },
+    children: (0, _.jsx)(_, {
+      size: `2`,
+      color: `dull`,
+      ..._,
+    }),
+  });
+}
+var _ = {
+  overflow: `hidden`,
+  whiteSpace: `nowrap`,
+  textOverflow: `ellipsis`,
+};
+function _(_) {
+  let { itemDescription: _, truncate: _ } = _,
+    _ = _.Item(_.appid, _.market_bucket_group_id || _.market_hash_name);
+  return (0, _.jsxs)(_, {
+    direction: `column`,
+    align: `start`,
+    minWidth: _ ? `0` : void 0,
+    className: _,
+    children: [
+      (0, _.jsx)(_, {
+        description: _,
+        bMouseOnly: !0,
+        children: (0, _.jsx)(_, {
+          description: _,
+          href: _,
+          size: `4`,
+          weight: `heavy`,
+          truncate: _,
+        }),
+      }),
+      _
+        ? (0, _.jsx)(_, {
+            maxWidth: `100%`,
+            style: _,
+            children: (0, _.jsx)(_.GameName, {}),
+          })
+        : (0, _.jsx)(_.GameName, {}),
+    ],
+  });
+}

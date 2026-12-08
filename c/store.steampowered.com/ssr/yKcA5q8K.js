@@ -9967,7 +9967,7 @@ function _(_, _, _) {
       enabled: _ && _ === `interactive_recommender`,
     }),
     { data: _ } = _({
-      ..._(_, _, _.accountid, _),
+      ..._(_, _, _.accountid, _, _.smart_section_wishlist_onsale_sort),
       enabled: _ && _ === `wishlist_onsale`,
     }),
     { data: _ } = _({

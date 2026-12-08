@@ -620,7 +620,7 @@ function _(_) {
     _ = _.bWholeUnitsOnly
       ? Math.round(_ / 100).toString()
       : (_ / 100).toFixed(2),
-    _ = Math.max(_.length, _ ? 9 : 4) + _.strSymbol.length + 0.5,
+    _ = Math.max(_.length, _ ? 9 : 4) + _.strSymbol.length + 1,
     _ = _ || _,
     _ = _ ? `calc( ${_}ch + 2 * var(--spacing-2) )` : `${_}ch`;
   return (0, _.jsx)(_, {

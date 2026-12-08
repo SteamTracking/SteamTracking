@@ -454,7 +454,10 @@ function _() {
               _: `center`,
             },
             justify: `between`,
-            gap: `3`,
+            gap: {
+              initial: `0`,
+              _: `3`,
+            },
             className: _,
             children: [
               (0, _.jsxs)(_, {

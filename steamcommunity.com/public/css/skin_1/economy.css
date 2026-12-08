@@ -892,7 +892,7 @@ input.market_dialog_input:focus {
 
 #market_sell_currency_input, #market_sell_buyercurrency_input {
 	margin-bottom: 4px;	padding: 0 0.5em;
-	width: 7em;
+	width: 9em;
 }
 
 #market_price_includesfees {

@@ -30060,12 +30060,12 @@ async function _(_, _, _) {
     total_items_on_sale: _.length,
   };
 }
-function _(_, _, _, _ = 1) {
+function _(_, _, _, _ = 1, _ = 0) {
   return {
-    queryKey: [`AccountWishlistAppsOnSale`, _ ?? 0, _.country, _],
+    queryKey: [`AccountWishlistAppsOnSale`, _ ?? 0, _.country, _, _],
     queryFn: async () =>
       _
-        ? (await _(_, _, _, 0))
+        ? (await _(_, _, _, _))
             .map((_) => _.appid())
             .filter((_) => _ !== void 0)
         : [],

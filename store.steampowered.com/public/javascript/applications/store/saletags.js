@@ -28687,7 +28687,7 @@ function tY(e, t, n) {
       enabled: r && o === `interactive_recommender`,
     }),
     { data: b } = p({
-      ...sa(s, l, aa.accountid, f),
+      ...sa(s, l, aa.accountid, f, t.smart_section_wishlist_onsale_sort),
       enabled: r && o === `wishlist_onsale`,
     }),
     { data: x } = p({

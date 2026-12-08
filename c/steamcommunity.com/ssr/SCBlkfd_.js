@@ -510,81 +510,90 @@ function _() {
             ],
           })
         : (0, _.jsx)(_.Fragment, {}),
-    [_, _] = _(_, _);
+    [_, _] = _(_, _),
+    [_] = _(`resultsView`),
+    _ = _ === `list` && !_(_),
+    _ = (0, _.jsxs)(_, {
+      gap: `5`,
+      align: `start`,
+      position: `relative`,
+      children: [
+        (0, _.jsx)(_, {
+          filter: _,
+          query: _,
+          onFilterChange: _,
+          availableApps: _,
+          facetCounts: _ || void 0,
+          drawerOpen: _,
+          setDrawerOpen: _,
+        }),
+        (0, _.jsxs)(_, {
+          flexGrow: `1`,
+          navProps: {
+            autoFocus: !0,
+          },
+          children: [
+            !_(_) &&
+              _.isSuccess &&
+              (0, _.jsx)(_, {
+                results: _.data.pages.flatMap((_) => _?.results || []),
+                marketQuery: _,
+                onLoadMore: _,
+                loadingMore: _,
+                loadingNew: _.isFetching && _.isPlaceholderData,
+                loadingError: _,
+                activeSort: _.sort ? [_.sort, _.direction] : null,
+                onActiveSortChanged: _,
+                grouping: _.data.pages[0]?.grouping ?? 1,
+                breadcrumbs: _,
+                resetScrollIdentity: _.data.pages[0],
+              }),
+            _(_) &&
+              _.isSuccess &&
+              !!_.appid &&
+              (0, _.jsx)(_, {
+                appid: _.appid,
+                query: _,
+                activeSort: _.searchDescriptionSort,
+                onActiveSortChanged: (_) => {
+                  _({
+                    ..._,
+                    searchDescriptionSort: _,
+                  });
+                },
+                initialSelectedListing: _,
+                onShowFilters: _,
+                filter: _,
+                onFilterChange: (_) => _(_, !0),
+                textFilter: _.strSearch,
+                onTextFilterChange: (_) =>
+                  _(
+                    {
+                      ..._,
+                      strSearch: _,
+                    },
+                    !0,
+                  ),
+              }),
+          ],
+        }),
+      ],
+    });
   return (0, _.jsxs)(_.Fragment, {
     children: [
       (0, _.jsx)(_, {
         children: _.isError && (0, _.jsx)(_, {}),
       }),
-      (0, _.jsxs)(_, {
-        gap: `5`,
+      (0, _.jsx)(_, {
         padding: {
           initial: `2`,
           _: `7`,
         },
-        align: `start`,
-        position: `relative`,
-        children: [
-          (0, _.jsx)(_, {
-            filter: _,
-            query: _,
-            onFilterChange: _,
-            availableApps: _,
-            facetCounts: _ || void 0,
-            drawerOpen: _,
-            setDrawerOpen: _,
-          }),
-          (0, _.jsxs)(_, {
-            flexGrow: `1`,
-            navProps: {
-              autoFocus: !0,
-            },
-            children: [
-              !_(_) &&
-                _.isSuccess &&
-                (0, _.jsx)(_, {
-                  results: _.data.pages.flatMap((_) => _?.results || []),
-                  marketQuery: _,
-                  onLoadMore: _,
-                  loadingMore: _,
-                  loadingNew: _.isFetching && _.isPlaceholderData,
-                  loadingError: _,
-                  activeSort: _.sort ? [_.sort, _.direction] : null,
-                  onActiveSortChanged: _,
-                  grouping: _.data.pages[0]?.grouping ?? 1,
-                  breadcrumbs: _,
-                  resetScrollIdentity: _.data.pages[0],
-                }),
-              _(_) &&
-                _.isSuccess &&
-                !!_.appid &&
-                (0, _.jsx)(_, {
-                  appid: _.appid,
-                  query: _,
-                  activeSort: _.searchDescriptionSort,
-                  onActiveSortChanged: (_) => {
-                    _({
-                      ..._,
-                      searchDescriptionSort: _,
-                    });
-                  },
-                  initialSelectedListing: _,
-                  onShowFilters: _,
-                  filter: _,
-                  onFilterChange: (_) => _(_, !0),
-                  textFilter: _.strSearch,
-                  onTextFilterChange: (_) =>
-                    _(
-                      {
-                        ..._,
-                        strSearch: _,
-                      },
-                      !0,
-                    ),
-                }),
-            ],
-          }),
-        ],
+        children: _
+          ? (0, _.jsx)(_, {
+              children: _,
+            })
+          : _,
       }),
     ],
   });

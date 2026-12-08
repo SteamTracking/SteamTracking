@@ -18,6 +18,15 @@
     box-shadow 0.3s ease-in-out;
   position: relative;
 }
+.TfblJ5tKSxE- .tzAVSADpQ9g- {
+  min-height: 160px;
+}
+@media screen and (width <= 500px) {
+  .TfblJ5tKSxE- .tzAVSADpQ9g- {
+    min-height: 116px;
+    margin-block: var(--spacing-2);
+  }
+}
 .TfblJ5tKSxE- .WKTlRhRMaac- {
   background-image: var(--bg-image);
   min-height: var(--image-size-override, 160px);

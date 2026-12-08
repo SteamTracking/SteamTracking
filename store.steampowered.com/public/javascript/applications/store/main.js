@@ -24988,12 +24988,12 @@ async function yb(e, t, n) {
     total_items_on_sale: r.length,
   };
 }
-function bb(e, t, n, r = 1) {
+function bb(e, t, n, r = 1, i = 0) {
   return {
-    queryKey: [`AccountWishlistAppsOnSale`, n ?? 0, t.country, r],
+    queryKey: [`AccountWishlistAppsOnSale`, n ?? 0, t.country, r, i],
     queryFn: async () =>
       n
-        ? (await vb(e, t, r, 0))
+        ? (await vb(e, t, r, i))
             .map((e) => e.appid())
             .filter((e) => e !== void 0)
         : [],

@@ -19,10 +19,3 @@ function _(_) {
     ref: _,
   });
 }
-function _(_) {
-  let { onTrigger: _ } = _;
-  return (0, _.jsx)(_, {
-    onClick: _.onTrigger,
-    children: _.Localize(`#MySellListings_LoadMoreButton`),
-  });
-}

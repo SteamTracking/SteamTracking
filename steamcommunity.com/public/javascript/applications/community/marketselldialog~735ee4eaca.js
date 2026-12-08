@@ -2188,7 +2188,14 @@ var X = e(r(), 1),
   }
   e.IsMarketplaceAllowed = t;
 })((Tr ||= {}));
-var Er = { resultsView: `grid`, priceTimeScale: `month`, searchSort: 0 },
+var Er = {
+    resultsView: `grid`,
+    priceTimeScale: `month`,
+    searchSort: 0,
+    homeMyOrders: !1,
+    homeMyListingsCount: `15`,
+    homeMyBuyOrdersCount: `15`,
+  },
   Dr = (0, G.createContext)({
     prefs: Er,
     onChange: () =>
@@ -2888,7 +2895,7 @@ function fi(e) {
     d = r.bWholeUnitsOnly
       ? Math.round(u / 100).toString()
       : (u / 100).toFixed(2),
-    f = Math.max(d.length, l ? 9 : 4) + r.strSymbol.length + 0.5,
+    f = Math.max(d.length, l ? 9 : 4) + r.strSymbol.length + 1,
     p = i || l,
     m = p ? `calc( ${f}ch + 2 * var(--spacing-2) )` : `${f}ch`;
   return (0, K.jsx)(N, {

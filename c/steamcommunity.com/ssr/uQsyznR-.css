@@ -34,8 +34,11 @@
 ._7PTo8IDHeqc- {
   font-size: var(--text-size-3);
 }
-._7PTo8IDHeqc- > * > :first-child:not(input) {
+._7PTo8IDHeqc- > * > :first-child:not(:has(input)) {
   padding-inline-end: 2px;
+}
+._7PTo8IDHeqc- > * > :last-child:not(:has(input)) {
+  padding-inline-start: 2px;
 }
 ._7PTo8IDHeqc- > * {
   --padding: 0 var(--spacing-2);

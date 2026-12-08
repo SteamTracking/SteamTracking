@@ -1494,7 +1494,7 @@ function _(_, _, _, _ = _.GetAssetClassInfo) {
   });
 }
 function _(_) {
-  let { children: _, ..._ } = _,
+  let { children: _, bMouseOnly: _, ..._ } = _,
     _ = _.useRef(null),
     _ = _.useCallback(() => `${_}px`, []),
     _ = _.useCallback((_) => {
@@ -1521,6 +1521,7 @@ function _(_) {
       hover: (_) => ({
         ..._,
         delay: 250,
+        mouseOnly: _,
       }),
     },
     children: [

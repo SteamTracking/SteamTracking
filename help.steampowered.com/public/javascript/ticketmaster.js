@@ -2969,6 +2969,54 @@ function ShowAssistantTab( element, index )
 	return false;
 }
 
+// Steam's trailer manifests can list sheets of thumbnails in a grid (DASH-IF's thumbnail_tile scheme, which Video.js doesn't
+// read). Hovering the progress bar shows the one for that time, as Steam's own trailer player does (mpdparser.ts GetThumbnail).
+function StorePageReview_AddTrailerThumbnails( player, strManifest )
+{
+	$J.ajax( { url: strManifest, dataType: 'xml' } ).done( function( xml ) {
+		var $Adaptation = $J( xml ).find( 'AdaptationSet' ).filter( function() {
+			return this.getAttribute( 'contentType' ) === 'image' || $J( this ).children( 'ContentComponent[contentType="image"]' ).length > 0;
+		}).first();
+		var $Representation = $Adaptation.children( 'Representation' ).first();
+		var $Template = $Representation.children( 'SegmentTemplate' );
+		if ( !$Template.length )
+			$Template = $Adaptation.children( 'SegmentTemplate' );
+
+		var rgGrid = ( $Representation.children( 'EssentialProperty[schemeIdUri="http://dashif.org/guidelines/thumbnail_tile"]' ).attr( 'value' ) || '' ).split( 'x' ).map( Number );
+		var nColumns = rgGrid[0];
+		var nRows = rgGrid[1];
+		var flSheetSeconds = Number( $Template.attr( 'duration' ) ) / ( Number( $Template.attr( 'timescale' ) ) || 1 );
+		var strMedia = $Template.attr( 'media' );
+		var nWidth = 160;
+		var nHeight = Math.round( nWidth * ( $Representation.attr( 'height' ) / nRows ) / ( $Representation.attr( 'width' ) / nColumns ) );
+		if ( !nColumns || !nRows || !flSheetSeconds || !strMedia || !nHeight || player.isDisposed() )
+			return;
+
+		var seekBar = player.controlBar.progressControl.seekBar;
+		var $Thumbnail = $J( '<div class="storepagereview_trailerthumb">' )
+			.css( { width: nWidth, height: nHeight, 'background-size': ( nWidth * nColumns ) + 'px ' + ( nHeight * nRows ) + 'px' } )
+			.appendTo( seekBar.el() );
+		// the thumbnail shows over the whole progress control, not just the thin seek bar in its middle
+		player.controlBar.progressControl.on( 'mousemove', function( event ) {
+			var flSeconds = Math.min( seekBar.calculateDistance( event ) * player.duration(), player.duration() - 0.001 );
+			var iSheet = Math.floor( flSeconds / flSheetSeconds );
+			var iImage = Math.min( Math.floor( ( flSeconds / flSheetSeconds - iSheet ) * nColumns * nRows ), nColumns * nRows - 1 );
+			var nNumber = Number( $Template.attr( 'startNumber' ) || 1 ) + iSheet;
+			var strURL = strMedia.replace( '$RepresentationID$', $Representation.attr( 'id' ) )
+				.replace( /\$Number(?:%0?(\d+)d)?\$/g, function( strMatch, strWidth ) { return String( nNumber ).padStart( Number( strWidth ) || 0, '0' ); } );
+
+			// centred on the pointer, but kept within the progress bar
+			var nBarWidth = seekBar.el().getBoundingClientRect().width;
+			var nLeft = Math.max( 0, Math.min( nBarWidth - nWidth, seekBar.calculateDistance( event ) * nBarWidth - nWidth / 2 ) );
+			$Thumbnail.css( {
+				'background-image': 'url("' + new URL( strURL, strManifest ).href + '")',
+				'background-position': ( -( iImage % nColumns ) * nWidth ) + 'px ' + ( -Math.floor( iImage / nColumns ) * nHeight ) + 'px',
+				left: nLeft,
+			});
+		});
+	});
+}
+
 // image tiles open full size in a dialog that steps through the other images on the same tab; modified clicks still open a new tab
 $J( document ).off( 'click.storepagereviewimages' ).on( 'click.storepagereviewimages', '.storepagereview_asset > a', function( event ) {
 	if ( event.ctrlKey || event.shiftKey || event.metaKey || event.altKey )
@@ -3020,6 +3068,7 @@ function StorePageReview_ShowImages( elLink )
 		{
 			player = videojs( $J( '<video class="video-js" controls>' ).appendTo( $VideoBox )[0], { autoplay: true } );
 			player.src( { src: strManifest, type: 'application/dash+xml' } );
+			StorePageReview_AddTrailerThumbnails( player, strManifest );
 		}
 		else
 		{

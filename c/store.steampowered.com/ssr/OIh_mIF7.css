@@ -671,13 +671,15 @@ html:not(.GamepadMode) .uclcreR53eo-.msXvMv46vqg- {
 @media screen and (width >= 940px) {
   html:not(.GamepadMode) .uclcreR53eo- .e0cguMiMb2k-._8sI4SnaiFhI- {
     align-self: stretch;
+    container-type: size;
   }
   html:not(.GamepadMode) .uclcreR53eo- .e0cguMiMb2k-._8sI4SnaiFhI- img {
-    aspect-ratio: auto;
-    object-fit: cover;
-    height: 100%;
+    width: min(100cqw, 100cqh);
+    height: min(100cqw, 100cqh);
+    margin-inline: auto;
     position: absolute;
-    inset: 0;
+    inset-block-start: 0;
+    inset-inline: 0;
   }
 }
 .venmVbunedo- {

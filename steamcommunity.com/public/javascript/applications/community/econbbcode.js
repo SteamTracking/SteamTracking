@@ -1274,31 +1274,31 @@ function Kt(e, t, n, r = w.GetAssetClassInfo) {
   });
 }
 function qt(e) {
-  let { children: t, ...n } = e,
-    r = T.useRef(null),
-    i = T.useCallback(() => `${Jt}px`, []),
-    a = T.useCallback((e) => {
-      let t = r.current;
+  let { children: t, bMouseOnly: n, ...r } = e,
+    i = T.useRef(null),
+    a = T.useCallback(() => `${Jt}px`, []),
+    o = T.useCallback((e) => {
+      let t = i.current;
       if (t && e.deltaY != 0) {
         let n = t.scrollTop;
         (t.scrollBy({ top: e.deltaY }), t.scrollTop != n && e.preventDefault());
       }
     }, []),
-    o = ce(`wheel`, a, { passive: !1 }),
-    [s, c] = T.useState(!1);
+    s = ce(`wheel`, o, { passive: !1 }),
+    [c, l] = T.useState(!1);
   return (0, D.jsxs)(m.Root, {
-    open: s,
-    onOpenChange: c,
-    width: i,
+    open: c,
+    onOpenChange: l,
+    width: a,
     placement: `right`,
     presentation: `anchor`,
-    interactions: { hover: (e) => ({ ...e, delay: 250 }) },
+    interactions: { hover: (e) => ({ ...e, delay: 250, mouseOnly: n }) },
     children: [
-      (0, D.jsx)(m.Anchor, { children: T.cloneElement(t, { ref: o }) }),
+      (0, D.jsx)(m.Anchor, { children: T.cloneElement(t, { ref: s }) }),
       (0, D.jsx)(m.Positioner, {
         children: (0, D.jsx)(p, {
           marginX: `2`,
-          children: (0, D.jsx)(Yt, { ...n, refHover: r }),
+          children: (0, D.jsx)(Yt, { ...r, refHover: i }),
         }),
       }),
     ],

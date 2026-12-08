@@ -723,7 +723,6 @@ select.hourselect,  select.minuteselect {
 }
 
 .newformrow.widelabel.EarlyAccess .formdata .dateentry {
-	margin-top: 42px;
 	display: inline-block;
 }
 
