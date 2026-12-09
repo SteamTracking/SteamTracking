@@ -2,7 +2,8 @@
 
 var g_strRawQuicktextInput = "";
 
-function ClaimTickerCategoryHelper( elButton, ulCategoryID, strUrl, strCategoryName, bRequestElevated, strError, strEmpty )
+// rgClaimFilters: optional extra AjaxClaimTicketCategory params (app review claim filters, see ClaimAppReviewTickerCategoryRequests)
+function ClaimTickerCategoryHelper( elButton, ulCategoryID, strUrl, strCategoryName, bRequestElevated, strError, strEmpty, rgClaimFilters )
 {
 	// replace with throbber, save old html
 	var $Button = $J( elButton );
@@ -17,10 +18,10 @@ function ClaimTickerCategoryHelper( elButton, ulCategoryID, strUrl, strCategoryN
 	$J.ajax({
 		type: "POST",
 		url: strUrl,
-		data: {
+		data: $J.extend( {
 			category: ulCategoryID,
 			request_elevated: bRequestElevated ? 1 : 0
-		}
+		}, rgClaimFilters || {} )
 	})
 	.fail( function( xhr )
 	{
@@ -38,7 +39,7 @@ function ClaimTickerCategoryHelper( elButton, ulCategoryID, strUrl, strCategoryN
 			var $Dialog = ShowConfirmDialog( 'Ticketmaster', strBody, 'Claim Tickets', 'Cancel' )
 			.done( function()
 			{
-				ClaimTickerCategoryRequests( elButton, ulCategoryID, strCategoryName, false );
+				ClaimTickerCategoryHelper( elButton, ulCategoryID, strUrl, strCategoryName, false, strError, strEmpty, rgClaimFilters );
 			});
 		}
 		else
@@ -58,6 +59,190 @@ function ClaimTickerCategoryHelper( elButton, ulCategoryID, strUrl, strCategoryN
 function ClaimTickerCategoryRequests( elButton, ulCategoryID, strCategoryName, bRequestElevated )
 {
 	return ClaimTickerCategoryHelper( elButton, ulCategoryID, 'https://help.steampowered.com/ticketmaster/AjaxClaimTicketCategory/', strCategoryName, bRequestElevated, 'An error occurred while retrieving %s tickets. Please try again.', 'There are no more pending %s tickets. Please select another category.' )
+}
+
+// App review (StoreReview/BuildReview) buckets: opens a dialog to pick review level / submission status / app details flag
+// filters, showing how many waiting tickets match each option for the current selection, then claims with those filters
+function ClaimAppReviewTickerCategoryRequests( elButton, ulCategoryID, strCategoryName, bRequestElevated )
+{
+	var rgFilters = {
+		app_testing_review_level: 0,
+		app_testing_submission_status: 0,
+		app_details_flags: 0
+	};
+
+	var $Content = $J( '<div/>', { 'class': 'appreview_claim_dialog' } );
+
+	// label with a count placeholder filled in by RefreshCounts; strCountKey is a key in the AjaxGetAppReviewDataForCategory response.
+	// bFixed counts don't depend on the selected filters so they're only filled in once and skip the loading state
+	function CreateLabelWithCount( strLabel, strCountKey, nFlag, bFixed )
+	{
+		var $Count = $J( '<span/>', { 'class': bFixed ? 'appreview_claim_count_fixed' : 'appreview_claim_count', text: '…' } );
+		if ( strCountKey )
+			$Count.attr( 'data-count-key', strCountKey );
+		else
+			$Count.attr( 'data-flag', nFlag );
+
+		return $J( '<span/>' ).append( $J( '<span/>', { text: ' ' + strLabel + ' (' } ), $Count, ')' );
+	}
+
+	function AddButtonRow( strTitle, strFilterKey, rgOptions, bFixedCounts )
+	{
+		var $Buttons = $J( '<div/>', { 'class': 'appreview_claim_row_buttons' } );
+		rgOptions.forEach( function( option )
+		{
+			var $Button = $J( '<div/>', { 'class': 'btn_medium btnv6_blue_hoverfade appreview_claim_option' } )
+				.toggleClass( 'appreview_claim_option_selected', option.value == rgFilters[ strFilterKey ] )
+				.append( CreateLabelWithCount( option.label, option.countKey, null, bFixedCounts ) );
+
+			$Button.on( 'click', function()
+			{
+				if ( rgFilters[ strFilterKey ] == option.value )
+					return;
+
+				rgFilters[ strFilterKey ] = option.value;
+				$Buttons.children().removeClass( 'appreview_claim_option_selected' );
+				$Button.addClass( 'appreview_claim_option_selected' );
+				RefreshCounts();
+			});
+
+			$Buttons.append( $Button );
+		});
+
+		$Content.append( $J( '<div/>', { 'class': 'appreview_claim_row' } ).append( $J( '<div/>', { 'class': 'appreview_claim_row_title', text: strTitle } ), $Buttons ) );
+	}
+
+	// review level counts are unfiltered (see CSupportAgents_GetAgentAppReviewDataForCategory_Response) so they never change
+	AddButtonRow( 'Choose scope of testing', 'app_testing_review_level', [
+		{ value: 0, label: 'All', countKey: 'total' },
+		{ value: 1, label: 'Full', countKey: 'review_level_full' },
+		{ value: 2, label: 'Conditional', countKey: 'review_level_conditional' }
+	], true );
+
+	AddButtonRow( 'Choose status of submission', 'app_testing_submission_status', [
+		{ value: 0, label: 'All', countKey: 'submission_status_any' },
+		{ value: 1, label: 'New', countKey: 'submission_status_new' },
+		{ value: 2, label: 'Resubmissions', countKey: 'submission_status_resubmission' }
+	] );
+
+	// app details flags enabled in the agent's settings (g_rgAgentAppDetailsFlags from home.php), none selected by default
+	var rgAgentFlags = ( typeof g_rgAgentAppDetailsFlags !== 'undefined' ) ? g_rgAgentAppDetailsFlags : [];
+	var $FlagsRow = $J( '<div/>', { 'class': 'appreview_claim_row' } ).append( $J( '<div/>', { 'class': 'appreview_claim_row_title', text: 'Only claim apps with...' } ) );
+	if ( rgAgentFlags.length == 0 )
+	{
+		$FlagsRow.append( $J( '<div/>', { 'class': 'appreview_claim_noflags', text: 'No app review flags are enabled in your settings.' } ) );
+	}
+	rgAgentFlags.forEach( function( agentFlag )
+	{
+		var strID = 'appreview_claim_flag' + agentFlag.flag;
+		var $Checkbox = $J( '<input/>', { type: 'checkbox', id: strID, value: agentFlag.flag } );
+		$Checkbox.on( 'change', function()
+		{
+			var nFlags = 0;
+			$FlagsRow.find( 'input:checked' ).each( function() { nFlags |= parseInt( this.value, 10 ); } );
+			rgFilters.app_details_flags = nFlags;
+			RefreshCounts();
+		});
+
+		$FlagsRow.append( $J( '<div/>', { 'class': 'checkbox_container' } ).append( $Checkbox, $J( '<label/>', { 'for': strID } ).append( CreateLabelWithCount( agentFlag.label, null, agentFlag.flag ) ) ) );
+	});
+	$Content.append( $FlagsRow );
+
+	// tickets left after every filter, i.e. what Claim Tickets picks from, and how long the oldest of them has waited
+	// show "..." until we know the actual numbers
+	var $Available = $J( '<span/>', { 'class': 'appreview_claim_count', text: '\u2026' } );
+	var $OldestWait = $J( '<span/>', { 'class': 'appreview_claim_count', text: '\u2026' } );
+	var $OldestLastSubmission = $J( '<span/>', { 'class': 'appreview_claim_count', text: '\u2026' } );
+	$Content.append( $J( '<div/>', { 'class': 'appreview_claim_summary' } ).append(
+		$J( '<div/>' ).append( $J( '<span/>', { text: 'Available to claim: ' } ), $Available ),
+		$J( '<div/>' ).append( $J( '<span/>', { text: 'Longest waiting: ' } ), $OldestWait ),
+		$J( '<div/>' ).append( $J( '<span/>', { text: 'Oldest submission: ' } ), $OldestLastSubmission )
+	) );
+
+	// Claim Tickets is disabled until the counts say there's something to claim with the selected filters
+	var $ClaimButton = $J();
+	var bCanClaim = false;
+	function SetCanClaim( bEnabled )
+	{
+		bCanClaim = bEnabled;
+		$ClaimButton.toggleClass( 'btn_disabled', !bEnabled ).css( 'pointer-events', bEnabled ? '' : 'none' );
+	}
+
+	// re-query counts for the current selection; only the latest request updates the dialog
+	var nLatestRequest = 0;
+	var bFixedCountsLoaded = false;
+	function RefreshCounts()
+	{
+		var nRequest = ++nLatestRequest;
+		$Content.addClass( 'loading' );
+
+		$J.ajax({
+			type: 'GET',
+			url: 'https://help.steampowered.com/ticketmaster/AjaxGetAppReviewDataForCategory/',
+			data: $J.extend( { category: ulCategoryID }, rgFilters )
+		})
+		.fail( function()
+		{
+			if ( nRequest != nLatestRequest )
+				return;
+
+			$Content.find( bFixedCountsLoaded ? '.appreview_claim_count' : '.appreview_claim_count, .appreview_claim_count_fixed' ).text( '?' );
+
+			// counts unknown, let the claim try (it reports if nothing matched)
+			SetCanClaim( true );
+		})
+		.done( function( data )
+		{
+			if ( nRequest != nLatestRequest )
+				return;
+
+			$Content.find( bFixedCountsLoaded ? '.appreview_claim_count[data-count-key]' : '[data-count-key]' ).each( function()
+			{
+				$J( this ).text( data[ $J( this ).attr( 'data-count-key' ) ] || 0 );
+			});
+			bFixedCountsLoaded = true;
+
+			var mapFlagCounts = {};
+			( data.per_app_details_flag || [] ).forEach( function( perFlag ) { mapFlagCounts[ perFlag.flag ] = perFlag.tickets_waiting; } );
+			$Content.find( '.appreview_claim_count[data-flag]' ).each( function()
+			{
+				$J( this ).text( mapFlagCounts[ $J( this ).attr( 'data-flag' ) ] || 0 );
+			});
+
+			$Available.text( data.total_matching_filters || 0 );
+			SetCanClaim( data.total_matching_filters > 0 );
+			$OldestWait.text( data.total_matching_filters ? '%s days'.replace( /%s/, ( ( data.oldest_wait_seconds || 0 ) / 86400 ).toFixed( 0 ) ) : '-' );
+			$OldestLastSubmission.text( data.oldest_last_submission_seconds ? '%s days'.replace( /%s/, ( data.oldest_last_submission_seconds / 86400 ).toFixed( 0 ) ) : '-' );
+		})
+		.always( function()
+		{
+			if ( nRequest == nLatestRequest )
+				$Content.removeClass( 'loading' );
+		});
+	}
+
+	var strTitle = 'Select %s to claim'.replace( /%s/, strCategoryName );
+	var Modal = ShowConfirmDialog( strTitle, $Content, 'Claim Tickets', 'Cancel' );
+
+	// first newmodal button is the OK (Claim Tickets) button, see ShowConfirmDialog
+	$ClaimButton = Modal.GetContent().find( '.newmodal_buttons' ).children().first();
+	SetCanClaim( false );
+
+	Modal.done( function()
+	{
+		// Enter still resolves the dialog when the button is disabled
+		if ( !bCanClaim )
+			return;
+
+		ClaimTickerCategoryHelper( elButton, ulCategoryID, 'https://help.steampowered.com/ticketmaster/AjaxClaimTicketCategory/', strCategoryName, bRequestElevated, 'An error occurred while retrieving %s tickets. Please try again.', 'There are no pending %s tickets matching the selected filters. Please change the filters or select another category.', {
+			app_testing_review_level: rgFilters.app_testing_review_level,
+			app_testing_submission_status: rgFilters.app_testing_submission_status,
+			required_app_details_flags: rgFilters.app_details_flags
+		} );
+	});
+
+	RefreshCounts();
+	return false;
 }
 
 function ClaimTickerCategoryForReview( elButton, ulCategoryID, strCategoryName, bRequestElevated )
@@ -3613,8 +3798,16 @@ var ReportPanel = {
 			if ( !strStep || !strValue )
 				return;
 			if ( !mapSelectionsByStep[ strStep ] )
-				mapSelectionsByStep[ strStep ] = [];
-			mapSelectionsByStep[ strStep ].push( strValue );
+				mapSelectionsByStep[ strStep ] = { outcomes: [] };
+			mapSelectionsByStep[ strStep ].outcomes.push( strValue );
+		});
+
+		// each step with an outcome selected also records its description's %description_token if provided
+		$Steps.each( function() {
+			var step = mapSelectionsByStep[ String( this.value ) ];
+			var strToken = $J( this ).attr( 'data-description-token' ) || '';
+			if ( step && strToken )
+				step.description_token = strToken;
 		});
 
 		// custom fields can be an input or select
@@ -3685,7 +3878,11 @@ var ReportPanel = {
 			return;
 
 		$Form.find( 'li.reportStep' ).each( function() {
-			var rgValues = ( state.outcomes[ this.value ] || [] ).slice();
+			var rgValues = state.outcomes[ this.value ];
+			if ( rgValues && !Array.isArray( rgValues ) )
+				rgValues = rgValues.outcomes; // in the new outcome format the outcome array is in an outcomes object
+
+			rgValues = Array.isArray( rgValues ) ? rgValues.slice() : [];
 			$J( this ).find( '.reportOutcome' ).each( function() {
 				var iValue = rgValues.indexOf( this.value );
 				this.checked = iValue >= 0;

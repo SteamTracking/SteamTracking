@@ -19,8 +19,8 @@ import {
   r as h,
 } from "./chunk~6b8ddcaac8.js";
 import { n as g } from "./chunk~e70aabe4d7.js";
-import { i as _ } from "./chunk~7b4b9eb713.js";
-import { c as v } from "./chunk~fc8a9e4879.js";
+import { c as _ } from "./chunk~fc8a9e4879.js";
+import { i as v } from "./chunk~7b4b9eb713.js";
 import { c as y } from "./chunk~3f4314f3b4.js";
 var b = t(e(), 1);
 function x(e, t) {
@@ -34,7 +34,7 @@ function x(e, t) {
     rtEndTime: e.endTime || void 0,
     strSummary: e.GetSummaryWithFallback(t) || void 0,
     strCapsuleURL: n,
-    strSaleURL: _(e) ?? void 0,
+    strSaleURL: v(e) ?? void 0,
     strBackgroundURL: y(
       r,
       e.jsondata.sale_cross_promo_carousel_background?.image,
@@ -88,8 +88,8 @@ function F(e) {
     p = t?.eCreatorRole,
     m = p || !e.strExploreLabel ? V(p) : e.strExploreLabel,
     g = t?.strCapsuleURL,
-    _ = t?.strSummary,
-    y = v(),
+    v = t?.strSummary,
+    y = _(),
     x = a(),
     S = x && i !== void 0,
     C = b.useContext(N),
@@ -196,12 +196,12 @@ function F(e) {
               bFocusable: !!x,
               children: [
                 (0, M.jsx)(`img`, { src: g, alt: `` }),
-                _ &&
+                v &&
                   (0, M.jsx)(`div`, {
                     className: `_7CUHH8Trg28-`,
                     children: (0, M.jsx)(`div`, {
                       className: `ZMGnYjKDOEI-`,
-                      children: _,
+                      children: v,
                     }),
                   }),
               ],

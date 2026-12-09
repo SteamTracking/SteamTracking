@@ -111,8 +111,10 @@ function _(_) {
 }
 var _ = {
   ADDITIONAL_DOCUMENT_REQUIRED: `Additional documents are required`,
-  COMPANY_INCORRECT_DATA: `Company data is incorrect`,
-  UNFILLED_ID: `An ID is missing`,
+  ADDITIONAL_DATA_REQUIRED: `Additional data is required to complete identity verification`,
+  COMPANY_INCORRECT_DATA: `Data about the company is incorrect`,
+  UNSATISFACTORY_PHOTOS: `There are issues with the uploaded photos`,
+  WRONG_ADDRESS: `The address in the documents does not match the address provided`,
 };
 function _(_) {
   let { requirement: _ } = _,

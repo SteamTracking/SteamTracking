@@ -12,14 +12,14 @@ import {
   ut as s,
 } from "./chunk~01cfc309bf.js";
 import {
-  Kn as c,
-  Ls as l,
-  Rs as u,
-  Xa as d,
-  Xn as f,
-  hr as p,
+  Hs as c,
+  Vs as l,
+  Xn as u,
+  eo as d,
+  er as f,
+  yr as p,
 } from "./chunk~6b8ddcaac8.js";
-import { O as m } from "./chunk~4eed35ad1f.js";
+import { k as m } from "./chunk~4eed35ad1f.js";
 import { t as h } from "./chunk~b7e6359825.js";
 import { n as g } from "./chunk~034b02d99f.js";
 import { t as _ } from "./chunk~eefd71512b.js";
@@ -29,73 +29,73 @@ import { n as ie, t as ae } from "./chunk~73f829e6f9.js";
 import { t as oe } from "./chunk~5e5f1b9ccf.js";
 import {
   $t as se,
-  $v as ce,
-  $y as b,
-  Bb as x,
-  Bt as le,
-  Cn as ue,
-  Cy as S,
-  Da as de,
-  Dy as fe,
-  Ed as pe,
-  Ev as me,
-  Ey as he,
-  Ft as ge,
-  Gc as C,
-  Gt as _e,
-  Hb as ve,
-  Ht as ye,
-  It as be,
-  Jt as xe,
-  Jv as w,
-  Kt as Se,
-  Lt as Ce,
-  Ly as we,
-  Mt as Te,
-  Nt as Ee,
-  Nx as T,
-  Pt as De,
-  Rt as Oe,
-  Ry as ke,
-  Sv as Ae,
-  Tt as je,
+  Bt as b,
+  Cn as ce,
+  Ea as le,
+  Ey as ue,
+  Ft as de,
+  Gt as fe,
+  Hc as x,
+  Ht as pe,
+  Ib as S,
+  It as me,
+  Iy as he,
+  Jr as ge,
+  Jt as _e,
+  Kt as ve,
+  Lb as C,
+  Lt as ye,
+  Ly as be,
+  Mt as xe,
+  Nt as Se,
+  Pt as Ce,
+  Qy as w,
+  Rb as we,
+  Rt as Te,
+  Ry as Ee,
+  Sv as De,
+  Sy as T,
+  Tt as Oe,
+  Ty as ke,
+  Ui as Ae,
   Ut as E,
-  Uv as Me,
-  Vb as D,
-  Vt as Ne,
-  Wi as Pe,
-  Wt as Fe,
+  Uv as je,
+  Vt as Me,
+  Wt as Ne,
+  Wv as D,
   Xt as O,
-  Yr as Ie,
-  Yt as k,
-  Zt as A,
+  Yt as Pe,
+  Yv as Fe,
+  Zt as k,
+  Zv as Ie,
   _n as Le,
-  cd as Re,
-  fy as j,
-  gy as ze,
-  hy as Be,
-  iy as Ve,
-  jt as He,
-  mS as Ue,
-  oy as We,
-  p as Ge,
-  qt as Ke,
-  qv as qe,
-  s as M,
-  sx as N,
-  ty as Je,
-  ul as Ye,
-  ux as P,
-  uy as Xe,
-  vn as Ze,
-  wn as Qe,
-  wt as $e,
-  wv as et,
-  xa as tt,
-  ya as nt,
+  ad as Re,
+  ba as ze,
+  bv as Be,
+  cy as Ve,
+  ey as He,
+  jt as Ue,
+  kx as A,
+  my as We,
+  ny as Ge,
+  ox as j,
+  p as Ke,
+  py as qe,
+  qt as Je,
+  rx as M,
+  s as N,
+  sl as Ye,
+  uS as Xe,
+  uy as P,
+  va as Ze,
+  vn as Qe,
+  vv as $e,
+  wn as et,
+  wt as tt,
+  xd as nt,
   yn as F,
   zt as rt,
-  zy as it,
+  zv as it,
 } from "./main.js";
 var I = `giftee-hint-2`,
   at = 600;
@@ -110,8 +110,8 @@ function ot() {
           gifteeHint: e,
           gifteePlayerDetails: {
             public_data: {
-              steamid: b
-                .InitFromAccountID(e.nGifteeAccountID, N.EUNIVERSE)
+              steamid: w
+                .InitFromAccountID(e.nGifteeAccountID, M.EUNIVERSE)
                 .ConvertTo64BitString(),
               persona_name: e.strPersonaName,
               sha_digest_avatar: e.rgAvatarDigest
@@ -122,7 +122,7 @@ function ot() {
         };
 }
 function st() {
-  let e = he();
+  let e = ke();
   return o({
     queryKey: [I],
     queryFn: async () => {
@@ -137,7 +137,7 @@ function st() {
 }
 function ct() {
   let e = s(),
-    t = he();
+    t = ke();
   return r({
     mutationFn: async (e) => {
       e
@@ -154,13 +154,13 @@ function ct() {
 var L = e(t(), 1);
 async function lt(e, t, n, r, i, a) {
   if (E(t)) {
-    let t = T.Init(Ne);
+    let t = A.Init(Me);
     (t.Body().set_line_item_id(n),
-      t.Body().set_user_country(P.country_code),
+      t.Body().set_user_country(j.country_code),
       i && t.Body().set_gift_info(F.fromObject(i)),
       r && t.Body().set_flags(rt.fromObject(r)),
       a && t.Body().set_apply_gidcoupon(a));
-    let o = await le.ModifyLineItem(e, t);
+    let o = await b.ModifyLineItem(e, t);
     return (
       o.BSuccess() ||
         console.warn(`Failed to update gift info: ${o.GetEResult()}`),
@@ -168,7 +168,7 @@ async function lt(e, t, n, r, i, a) {
     );
   }
   {
-    let a = T.Init(be);
+    let a = A.Init(me);
     (a.Body().set_gidlineitem(n),
       a.Body().set_gidshoppingcart(t.gid),
       i
@@ -179,7 +179,7 @@ async function lt(e, t, n, r, i, a) {
             .set_gift_info(
               F.fromObject({ accountid_giftee: 0, email_giftee: `` }),
             ));
-    let o = await Oe.ModifyLineItem(e, a);
+    let o = await Te.ModifyLineItem(e, a);
     return (
       o.BSuccess() ||
         console.warn(
@@ -190,10 +190,10 @@ async function lt(e, t, n, r, i, a) {
   }
 }
 function ut() {
-  let e = A(),
-    t = S(),
+  let e = k(),
+    t = T(),
     n = s(),
-    i = Ee(e);
+    i = Se(e);
   return r({
     mutationFn: (n) =>
       lt(t, e, n.lineItemID, n.lineItemFlags, n.giftInfo, n.gidCoupon),
@@ -218,7 +218,7 @@ function ut() {
       );
     },
     onSuccess: (t) => {
-      `cart` in t ? ge(n, e, t.cart) : De(n, e);
+      `cart` in t ? de(n, e, t.cart) : Ce(n, e);
     },
     onError: (e, t, r) => {
       r?.previousCart && n.setQueryData(i, r.previousCart);
@@ -227,122 +227,122 @@ function ut() {
 }
 var R = {};
 ((R.arabic = () =>
-  D(() => import(`./chunk~7cee05f3ac.js`), [], import.meta.url)),
+  C(() => import(`./chunk~7cee05f3ac.js`), [], import.meta.url)),
   (R.brazilian = () =>
-    D(() => import(`./chunk~f179f0051c.js`), [], import.meta.url)),
+    C(() => import(`./chunk~f179f0051c.js`), [], import.meta.url)),
   (R.bulgarian = () =>
-    D(() => import(`./chunk~e0a362cb2d.js`), [], import.meta.url)),
+    C(() => import(`./chunk~e0a362cb2d.js`), [], import.meta.url)),
   (R.czech = () =>
-    D(() => import(`./chunk~ee2f196785.js`), [], import.meta.url)),
+    C(() => import(`./chunk~ee2f196785.js`), [], import.meta.url)),
   (R.danish = () =>
-    D(() => import(`./chunk~62de726fa8.js`), [], import.meta.url)),
+    C(() => import(`./chunk~62de726fa8.js`), [], import.meta.url)),
   (R.dutch = () =>
-    D(() => import(`./chunk~6ae9700ce5.js`), [], import.meta.url)),
+    C(() => import(`./chunk~6ae9700ce5.js`), [], import.meta.url)),
   (R.english = () =>
-    D(() => import(`./chunk~9334e87f1a.js`), [], import.meta.url)),
+    C(() => import(`./chunk~9334e87f1a.js`), [], import.meta.url)),
   (R.finnish = () =>
-    D(() => import(`./chunk~d8f81c5046.js`), [], import.meta.url)),
+    C(() => import(`./chunk~d8f81c5046.js`), [], import.meta.url)),
   (R.french = () =>
-    D(() => import(`./chunk~a97f705623.js`), [], import.meta.url)),
+    C(() => import(`./chunk~a97f705623.js`), [], import.meta.url)),
   (R.german = () =>
-    D(() => import(`./chunk~407f64ce1f.js`), [], import.meta.url)),
+    C(() => import(`./chunk~407f64ce1f.js`), [], import.meta.url)),
   (R.greek = () =>
-    D(() => import(`./chunk~e78b4d303b.js`), [], import.meta.url)),
+    C(() => import(`./chunk~e78b4d303b.js`), [], import.meta.url)),
   (R.hungarian = () =>
-    D(() => import(`./chunk~551560e0c8.js`), [], import.meta.url)),
+    C(() => import(`./chunk~551560e0c8.js`), [], import.meta.url)),
   (R.indonesian = () =>
-    D(() => import(`./chunk~ec6a478aac.js`), [], import.meta.url)),
+    C(() => import(`./chunk~ec6a478aac.js`), [], import.meta.url)),
   (R.italian = () =>
-    D(() => import(`./chunk~ecbefccb6f.js`), [], import.meta.url)),
+    C(() => import(`./chunk~ecbefccb6f.js`), [], import.meta.url)),
   (R.japanese = () =>
-    D(() => import(`./chunk~1ea9d974d0.js`), [], import.meta.url)),
+    C(() => import(`./chunk~1ea9d974d0.js`), [], import.meta.url)),
   (R.koreana = () =>
-    D(() => import(`./chunk~dd01be5679.js`), [], import.meta.url)),
+    C(() => import(`./chunk~dd01be5679.js`), [], import.meta.url)),
   (R.latam = () =>
-    D(() => import(`./chunk~3cf6a976c0.js`), [], import.meta.url)),
+    C(() => import(`./chunk~3cf6a976c0.js`), [], import.meta.url)),
   (R.malay = () =>
-    D(() => import(`./chunk~ff05d37668.js`), [], import.meta.url)),
+    C(() => import(`./chunk~ff05d37668.js`), [], import.meta.url)),
   (R.norwegian = () =>
-    D(() => import(`./chunk~f4ddb387ab.js`), [], import.meta.url)),
+    C(() => import(`./chunk~f4ddb387ab.js`), [], import.meta.url)),
   (R.polish = () =>
-    D(() => import(`./chunk~9df483d4cc.js`), [], import.meta.url)),
+    C(() => import(`./chunk~9df483d4cc.js`), [], import.meta.url)),
   (R.portuguese = () =>
-    D(() => import(`./chunk~12b9ca17e3.js`), [], import.meta.url)),
+    C(() => import(`./chunk~12b9ca17e3.js`), [], import.meta.url)),
   (R.romanian = () =>
-    D(() => import(`./chunk~ee6cbe56a9.js`), [], import.meta.url)),
+    C(() => import(`./chunk~ee6cbe56a9.js`), [], import.meta.url)),
   (R.russian = () =>
-    D(() => import(`./chunk~f65c477f24.js`), [], import.meta.url)),
+    C(() => import(`./chunk~f65c477f24.js`), [], import.meta.url)),
   (R.sc_schinese = () =>
-    D(() => import(`./chunk~4fbc663433.js`), [], import.meta.url)),
+    C(() => import(`./chunk~4fbc663433.js`), [], import.meta.url)),
   (R.schinese = () =>
-    D(() => import(`./chunk~9e2989419c.js`), [], import.meta.url)),
+    C(() => import(`./chunk~9e2989419c.js`), [], import.meta.url)),
   (R.spanish = () =>
-    D(() => import(`./chunk~e4bf3c4156.js`), [], import.meta.url)),
+    C(() => import(`./chunk~e4bf3c4156.js`), [], import.meta.url)),
   (R.swedish = () =>
-    D(() => import(`./chunk~2b20edaf88.js`), [], import.meta.url)),
+    C(() => import(`./chunk~2b20edaf88.js`), [], import.meta.url)),
   (R.tchinese = () =>
-    D(() => import(`./chunk~34d3edc4aa.js`), [], import.meta.url)),
+    C(() => import(`./chunk~34d3edc4aa.js`), [], import.meta.url)),
   (R.thai = () =>
-    D(() => import(`./chunk~a73053e7a4.js`), [], import.meta.url)),
+    C(() => import(`./chunk~a73053e7a4.js`), [], import.meta.url)),
   (R.turkish = () =>
-    D(() => import(`./chunk~2674defa38.js`), [], import.meta.url)),
+    C(() => import(`./chunk~2674defa38.js`), [], import.meta.url)),
   (R.ukrainian = () =>
-    D(() => import(`./chunk~d90a03c418.js`), [], import.meta.url)),
+    C(() => import(`./chunk~d90a03c418.js`), [], import.meta.url)),
   (R.vietnamese = () =>
-    D(() => import(`./chunk~3d7a718a85.js`), [], import.meta.url)));
+    C(() => import(`./chunk~3d7a718a85.js`), [], import.meta.url)));
 async function dt(e) {
   if (R[e]) return await R[e]();
 }
-var z = ve(dt);
+var z = we(dt);
 function ft() {
-  return $e(z);
+  return tt(z);
 }
 var B = a(),
   pt = L.createContext({ step: `initial`, setStep: () => {} });
 function mt() {
   return (0, L.useContext)(pt);
 }
-function ht() {
+function V() {
   let e = mt();
   return [e.cartWideGiftInfo, e.onCartWideGiftInfoChange];
 }
-var gt = {
+var ht = {
     include_basic_info: !0,
     include_assets: !0,
     include_platforms: !0,
     include_release: !0,
     include_included_items: !0,
   },
-  _t = {
-    ...gt,
+  gt = {
+    ...ht,
     include_included_items: !0,
     include_all_purchase_options: !0,
-    included_item_data_request: gt,
+    included_item_data_request: ht,
   };
-function vt() {
-  let e = S(),
-    t = A(),
-    [n] = ht(),
-    { storeBrowseContext: r, cacheStoreItemData: i } = Ae();
-  return o(yt(e, t, r, n, i));
+function _t() {
+  let e = T(),
+    t = k(),
+    [n] = V(),
+    { storeBrowseContext: r, cacheStoreItemData: i } = $e();
+  return o(vt(e, t, r, n, i));
 }
-function yt(e, t, n, r, i) {
+function vt(e, t, n, r, i) {
   return {
-    queryKey: Te(t, r),
-    queryFn: async () => bt(e, t, n, r, _t, i),
+    queryKey: xe(t, r),
+    queryFn: async () => yt(e, t, n, r, gt, i),
     staleTime: 1 / 0,
-    enabled: P.logged_in || !E(t),
+    enabled: j.logged_in || !E(t),
   };
 }
-async function bt(e, t, n, r, i, a) {
-  let o = T.Init(Le);
-  (Fe(t) || Ke(t) || _e(t)
+async function yt(e, t, n, r, i, a) {
+  let o = A.Init(Le);
+  (Ne(t) || Je(t) || fe(t)
     ? (o.Body().set_gidshoppingcart(t.gid),
       r && o.Body().set_gift_info(F.fromObject(r)))
-    : Se(t) && o.Body().set_gidreplayoftransid(t.gid),
-    Be(n, o),
-    i && ze(o, i));
-  let s = await Ze.ValidateCart(e, o);
+    : ve(t) && o.Body().set_gidreplayoftransid(t.gid),
+    qe(n, o),
+    i && We(o, i));
+  let s = await Qe.ValidateCart(e, o);
   if (
     (s.BSuccess() ||
       console.warn(`Failed to validate shopping cart: ${s.GetEResult()}`),
@@ -351,23 +351,23 @@ async function bt(e, t, n, r, i, a) {
     for (let e of s.Body().cart_items()) a(e.store_item(), i);
   return s.Body().toObject();
 }
-function xt() {
-  let e = S(),
-    t = fe();
-  return o(St(e, t));
+function bt() {
+  let e = T(),
+    t = ue();
+  return o(xt(e, t));
 }
-function St(e, t) {
+function xt(e, t) {
   return {
     queryKey: [`GetFriendsList`, t],
     queryFn: async () => {
-      let t = T.Init(ae);
+      let t = A.Init(ae);
       return (await ie.GetFriendsList(e, t))
         .Body()
         .friendslist()
         ?.friends()
         ?.filter((e) => {
           if (!e.ulfriendid()) return !1;
-          let t = new b(e.ulfriendid());
+          let t = new w(e.ulfriendid());
           return (
             (e.efriendrelationship() == 3 || e.efriendrelationship() == 6) &&
             t.BIsIndividualAccount()
@@ -378,75 +378,75 @@ function St(e, t) {
     enabled: !!t,
   };
 }
-var V = e(n(), 1),
-  Ct = `uOP1ZkYNoFQ-`,
-  wt = {
+var H = e(n(), 1),
+  St = `uOP1ZkYNoFQ-`,
+  Ct = {
     direction: `right`,
     style: { width: `320px`, height: `${(125 / 184) * 320}px` },
   };
-function H(e) {
+function U(e) {
   let { name_override: t, ...n } = e,
-    { data: r } = w(t ? void 0 : n),
+    { data: r } = D(t ? void 0 : n),
     i = t ?? r?.name;
   return (0, B.jsx)(p, {
     id: n,
-    hoverProps: wt,
+    hoverProps: Ct,
     name: i,
-    className: Ct,
+    className: St,
     bShowWishlistButton: !1,
     children: i,
   });
 }
-var Tt = `_9S-gQP3e12M-`,
-  Et = `NJNFsZf9YrI-`,
-  Dt = `yFHYAHoPEy8-`,
-  Ot = `aQXIxE2O-bw-`,
-  kt = `zE-2vFloBXg-`,
-  At = `J5uOz7I-g34-`,
-  jt = `a-PBsBWN7Ew-`,
-  Mt = `NLDpkX2-k0Y-`,
-  Nt = `_6R2xLnrhkc4-`,
-  Pt = `z66txPTkjOk-`,
-  Ft = `haDNiI9PDxc-`,
-  It = `-CYOytt4xeQ-`,
-  Lt = `hL9xW9hmCcM-`,
-  Rt = `NJvD2dQAdEE-`,
-  U = `Q-SR0Ngi7UY-`,
-  W = `g0ewCCmscXQ-`,
-  zt = `PcWMqwHyN0w-`,
-  Bt = `YZ2FSdnFGNg-`,
-  Vt = `-gvj4rjzEMk-`,
-  Ht = `-Lo4RVrld3g-`,
-  Ut = `sqWiZ3b7qNM-`,
-  Wt = `_2nsTn7Qpi44-`,
-  Gt = `vvbx2mm1tEg-`,
-  Kt = `XnArREOl6S0-`,
-  qt = `mnKMNo5wbDI-`,
-  Jt = `mkK-nN-gPGA-`,
-  Yt = `-RJKTpjhcpU-`;
-function Xt(e) {
+var wt = `_9S-gQP3e12M-`,
+  Tt = `NJNFsZf9YrI-`,
+  Et = `yFHYAHoPEy8-`,
+  Dt = `aQXIxE2O-bw-`,
+  Ot = `zE-2vFloBXg-`,
+  kt = `J5uOz7I-g34-`,
+  At = `a-PBsBWN7Ew-`,
+  jt = `NLDpkX2-k0Y-`,
+  Mt = `_6R2xLnrhkc4-`,
+  Nt = `z66txPTkjOk-`,
+  Pt = `haDNiI9PDxc-`,
+  Ft = `-CYOytt4xeQ-`,
+  It = `hL9xW9hmCcM-`,
+  Lt = `NJvD2dQAdEE-`,
+  W = `Q-SR0Ngi7UY-`,
+  G = `g0ewCCmscXQ-`,
+  Rt = `PcWMqwHyN0w-`,
+  zt = `YZ2FSdnFGNg-`,
+  Bt = `-gvj4rjzEMk-`,
+  Vt = `-Lo4RVrld3g-`,
+  Ht = `sqWiZ3b7qNM-`,
+  Ut = `_2nsTn7Qpi44-`,
+  Wt = `vvbx2mm1tEg-`,
+  Gt = `XnArREOl6S0-`,
+  Kt = `mnKMNo5wbDI-`,
+  qt = `mkK-nN-gPGA-`,
+  Jt = `-RJKTpjhcpU-`;
+function Yt(e) {
   let { scrollable: t = !1, children: n } = e;
-  return (0, B.jsx)(t ? Qe : C, {
-    className: (0, V.default)(Tt, t && `B6f9D7PKzn0-`),
+  return (0, B.jsx)(t ? et : x, {
+    className: (0, H.default)(wt, t && `B6f9D7PKzn0-`),
     focusableIfEmpty: !0,
     children: n,
   });
 }
-function G(e) {
+function K(e) {
   let { text: t, children: n, className: r, noWrap: i } = e;
-  return (0, B.jsx)(C, {
+  return (0, B.jsx)(x, {
     "flow-children": `row`,
-    className: (0, V.default)(It, t && `mvfriedG5SI-`, i && `JZyr8vKCuBY-`, r),
+    className: (0, H.default)(Ft, t && `mvfriedG5SI-`, i && `JZyr8vKCuBY-`, r),
     children: n,
   });
 }
-var Zt = L.createContext(!1);
-function K(e) {
+var Xt = L.createContext(!1);
+function q(e) {
   let { placeholder: t, className: n, children: r } = e,
-    i = L.useContext(Zt);
-  return (0, B.jsx)(ue, {
-    className: (0, V.default)(
-      Et,
+    i = L.useContext(Xt);
+  return (0, B.jsx)(ce, {
+    className: (0, H.default)(
+      Tt,
       t && `_2oROE-3IZEQ-`,
       i && !t && `rgdhFhG-mQI-`,
       n,
@@ -454,12 +454,12 @@ function K(e) {
     children: r,
   });
 }
-function q() {
-  return (0, B.jsx)(K, { placeholder: !0, children: (0, B.jsx)(J, {}) });
-}
 function J() {
+  return (0, B.jsx)(q, { placeholder: !0, children: (0, B.jsx)(Y, {}) });
+}
+function Y() {
   return (0, B.jsx)(`div`, {
-    className: Ut,
+    className: Ht,
     children: (0, B.jsx)(_, {
       size: `medium`,
       position: `center`,
@@ -467,20 +467,20 @@ function J() {
     }),
   });
 }
-function Y(e) {
+function X(e) {
   let { children: t } = e;
-  return (0, B.jsx)(G, {
+  return (0, B.jsx)(K, {
     text: !0,
-    children: (0, B.jsx)(`div`, { className: Ht, children: t }),
+    children: (0, B.jsx)(`div`, { className: Vt, children: t }),
   });
 }
-function Qt(e) {
+function Zt(e) {
   if (e.coupon_applied) return e.coupon_applied.discount_pct;
   let t = parseInt(e.original_price.amount_in_cents),
     n = parseInt(e.subtotal.amount_in_cents);
   return Math.min(99, Math.floor(((t - n) / t) * 100 + 0.5));
 }
-var $t = (function (e) {
+var Qt = (function (e) {
     return (
       (e[(e.k_ECartDisplayType_Unknown = 0)] = `k_ECartDisplayType_Unknown`),
       (e[(e.k_ECartDisplayType_Modal = 1)] = `k_ECartDisplayType_Modal`),
@@ -488,26 +488,26 @@ var $t = (function (e) {
       e
     );
   })({}),
-  X = L.createContext({
+  Z = L.createContext({
     rgCartLevelNotices: [],
     mapValidateNoticesToFootnote: new Map(),
     eDisplayType: 0,
   });
-function en(e) {
+function $t(e) {
   let { validateCart: t, eDisplayType: n, children: r } = e,
     i = un(t, n);
-  return (0, B.jsx)(X.Provider, { value: i, children: r });
+  return (0, B.jsx)(Z.Provider, { value: i, children: r });
 }
-function tn(e) {
-  return L.useContext(X)?.mapValidateNoticesToFootnote.get(e)?.index;
+function en(e) {
+  return L.useContext(Z)?.mapValidateNoticesToFootnote.get(e)?.index;
 }
-function Z() {
-  return L.useContext(X)?.eDisplayType ?? 0;
+function tn() {
+  return L.useContext(Z)?.eDisplayType ?? 0;
 }
 function nn(e) {
   let { lineItem: t } = e,
-    n = Z(),
-    { bShowValidationNotices: r } = k();
+    n = tn(),
+    { bShowValidationNotices: r } = Pe();
   if (!r) return null;
   let i = [],
     a = !!t.gift_info?.accountid_giftee;
@@ -685,9 +685,9 @@ function nn(e) {
 }
 function Q(e) {
   let { purchase_state: t, notice_text: n, appids: r } = e,
-    i = tn(t),
-    a = Z() === 2 && !!i;
-  return (0, B.jsxs)(Y, {
+    i = en(t),
+    a = tn() === 2 && !!i;
+  return (0, B.jsxs)(X, {
     children: [
       n,
       a && (0, B.jsx)(`sup`, { children: i }),
@@ -706,11 +706,11 @@ function rn(e) {
 }
 function an(e) {
   let { appid: t, last: n } = e,
-    { data: r } = w({ appid: t });
+    { data: r } = D({ appid: t });
   return r
     ? (0, B.jsxs)(B.Fragment, {
         children: [
-          (0, B.jsx)(H, { appid: t, name_override: r.name }),
+          (0, B.jsx)(U, { appid: t, name_override: r.name }),
           !n && (0, B.jsx)(B.Fragment, { children: `, ` }),
         ],
       })
@@ -718,24 +718,24 @@ function an(e) {
 }
 function on(e) {
   let { lineItem: t } = e,
-    { data: n } = Ve(t.item_id),
-    { data: r } = qe(t.item_id);
-  if (t.gift_info?.accountid_giftee || !n || !r || Xe(n, r)) return null;
+    { data: n } = He(t.item_id),
+    { data: r } = je(t.item_id);
+  if (t.gift_info?.accountid_giftee || !n || !r || Ve(n, r)) return null;
   let i = r.packageid ? { packageid: r.packageid } : { bundleid: r.bundleid };
-  return (0, B.jsx)(Y, {
+  return (0, B.jsx)(X, {
     children: z.LocalizeReact(
       `#Cart_Warning_AvailableAtALowerPrice`,
-      (0, B.jsx)(H, { ...i, name_override: r.purchase_option_name }),
+      (0, B.jsx)(U, { ...i, name_override: r.purchase_option_name }),
     ),
   });
 }
 function sn(e) {
   let { nGifteeAccountID: t } = e,
-    n = b.InitFromAccountID(t, N.EUNIVERSE).ConvertTo64BitString(),
-    { data: r } = xt();
-  return L.useMemo(() => !r || r.includes(n), [r, n]) || !P.logged_in
+    n = w.InitFromAccountID(t, M.EUNIVERSE).ConvertTo64BitString(),
+    { data: r } = bt();
+  return L.useMemo(() => !r || r.includes(n), [r, n]) || !j.logged_in
     ? null
-    : (0, B.jsx)(Y, { children: z.Localize(`#Cart_Warning_GiftToNonFriend`) });
+    : (0, B.jsx)(X, { children: z.Localize(`#Cart_Warning_GiftToNonFriend`) });
 }
 function cn(e) {
   let { lineItem: t } = e;
@@ -855,26 +855,26 @@ var dn = `Ph5BwsFNGeI-`,
   yn = `rD7WvZ-sx5A-`;
 async function bn(e, t, n) {
   if (E(t)) {
-    let t = T.Init(ye);
+    let t = A.Init(pe);
     t.Body().set_line_item_id(n);
-    let r = await le.RemoveItemFromCart(e, t);
-    return (pe(), r.Body().toObject());
+    let r = await b.RemoveItemFromCart(e, t);
+    return (nt(), r.Body().toObject());
   }
   {
-    let r = T.Init(Ce);
+    let r = A.Init(ye);
     (r.Body().set_gidlineitems([n]), r.Body().set_gidshoppingcart(t.gid));
-    let i = await Oe.RemoveLineItems(e, r);
-    return (pe(), i.Body().toObject());
+    let i = await Te.RemoveLineItems(e, r);
+    return (nt(), i.Body().toObject());
   }
 }
 function $(e) {
-  let t = S(),
+  let t = T(),
     n = s(),
-    i = A();
+    i = k();
   return r({
     mutationFn: async () => await bn(t, i, e),
     onSuccess: (e) => {
-      `cart` in e ? ge(n, i, e.cart) : De(n, i);
+      `cart` in e ? de(n, i, e.cart) : Ce(n, i);
     },
   });
 }
@@ -891,12 +891,12 @@ function xn(e) {
   let s = n?.cart_items
     ? n.cart_items.reduce((e, t) => ((e[t.line_item_id] = t), e), {})
     : {};
-  return (0, B.jsx)(Xt, {
+  return (0, B.jsx)(Yt, {
     scrollable: a,
     children: t.map((e, t) =>
       e
         ? (0, B.jsx)(
-            Zt.Provider,
+            Xt.Provider,
             {
               value: !o.has(e.line_item_id),
               children: (0, B.jsx)(Ye, {
@@ -911,7 +911,7 @@ function xn(e) {
             },
             e.line_item_id || t,
           )
-        : (0, B.jsx)(q, {}, t),
+        : (0, B.jsx)(J, {}, t),
     ),
   });
 }
@@ -919,13 +919,13 @@ function Sn(e) {
   let { item: t, validatedItem: n, bCartValidated: r, renderLineItem: i } = e,
     a = Tn(t);
   if (!a) throw `Unknown line item type (${t.type})`;
-  let { data: o } = w(a),
-    { data: s } = ce(a),
-    { data: c } = Ve(a),
-    l = s ? j(s) : a;
+  let { data: o } = D(a),
+    { data: s } = Fe(a),
+    { data: c } = He(a),
+    l = s ? P(s) : a;
   return (
-    Me(l),
-    We(l),
+    it(l),
+    Ge(l),
     o && (!o.visible || c === null || (r && !n))
       ? (0, B.jsx)(Dn, {
           lineItemID: t.line_item_id,
@@ -933,7 +933,7 @@ function Sn(e) {
           storeItem: o,
         })
       : !o || !s || !c || !n
-        ? (0, B.jsx)(q, {})
+        ? (0, B.jsx)(J, {})
         : (0, B.jsx)(En, {
             lineItem: t,
             validatedItem: n,
@@ -948,21 +948,21 @@ function Cn(e) {
   let { item: t, error: n } = e,
     r = $(t.line_item_id),
     i = O();
-  return (0, B.jsxs)(K, {
-    className: Wt,
+  return (0, B.jsxs)(q, {
+    className: Ut,
     children: [
       (0, B.jsxs)(`div`, {
-        className: Gt,
+        className: Wt,
         children: [
           (0, B.jsx)(`div`, {
-            className: Kt,
+            className: Gt,
             children: z.Localize(`#Cart_LineItem_ErrorBoundary`),
           }),
-          (0, B.jsx)(`div`, { className: qt, children: n.message }),
+          (0, B.jsx)(`div`, { className: Kt, children: n.message }),
         ],
       }),
       !i &&
-        (0, B.jsx)(C, {
+        (0, B.jsx)(x, {
           onActivate: () => r.mutate(),
           className: `-j4iOb4uWn8-`,
           children: z.Localize(`#Cart_Remove`),
@@ -971,12 +971,12 @@ function Cn(e) {
   });
 }
 function wn() {
-  return (0, B.jsx)(K, {
-    className: Wt,
+  return (0, B.jsx)(q, {
+    className: Ut,
     children: (0, B.jsx)(`div`, {
-      className: Gt,
+      className: Wt,
       children: (0, B.jsx)(`div`, {
-        className: W,
+        className: G,
         children: z.Localize(`#Cart_Empty`),
       }),
     }),
@@ -992,7 +992,7 @@ function Tn(e) {
     case 0:
       return;
     default:
-      Ue(t, `Unhandled type: ${t}`);
+      Xe(t, `Unhandled type: ${t}`);
   }
 }
 function En(e) {
@@ -1005,15 +1005,15 @@ function En(e) {
       renderLineItem: o,
     } = e,
     s = r.line_item_id,
-    c = j(t),
+    c = P(t),
     l = $(s),
     u = l.isPending || l.isSuccess,
-    { data: d } = Je(c),
+    { data: d } = Ie(c),
     f = m(c),
     { data: p, isLoading: h } = ne(),
     _ = L.useMemo(() => f.filter((e) => p?.has(e)), [f, p]),
     v = L.useId();
-  if (h) return (0, B.jsx)(q, {});
+  if (h) return (0, B.jsx)(J, {});
   let ee = r.flags?.is_gift,
     y = f.length > 0 && _.length === f.length,
     te = !ee && _.length > 0 && !y;
@@ -1023,18 +1023,18 @@ function En(e) {
     validatedItem: a,
     children: (0, B.jsxs)(B.Fragment, {
       children: [
-        u && (0, B.jsx)(J, {}),
-        (0, B.jsxs)(C, {
-          className: (0, V.default)(Nt, u && `YLk5YkN8SWA-`),
+        u && (0, B.jsx)(Y, {}),
+        (0, B.jsxs)(x, {
+          className: (0, H.default)(Mt, u && `YLk5YkN8SWA-`),
           "flow-children": `row`,
           children: [
             (0, B.jsx)(`div`, {
-              className: (0, V.default)(void 0, Ot),
-              children: (0, B.jsx)(je, {
+              className: (0, H.default)(void 0, Dt),
+              children: (0, B.jsx)(Oe, {
                 storeItem: n,
                 feature: `cart-items`,
                 noImpressionTracking: !0,
-                className: Dt,
+                className: Et,
                 children: (0, B.jsx)(On, {
                   storeItem: n,
                   alt: t.name,
@@ -1043,12 +1043,12 @@ function En(e) {
               }),
             }),
             (0, B.jsxs)(`div`, {
-              className: Pt,
+              className: Nt,
               children: [
-                (0, B.jsx)(G, {
-                  className: Rt,
+                (0, B.jsx)(K, {
+                  className: Lt,
                   children: (0, B.jsx)(`div`, {
-                    className: W,
+                    className: G,
                     id: v,
                     children: t.name,
                   }),
@@ -1064,12 +1064,12 @@ function En(e) {
                 }),
                 (0, B.jsx)(Hn, { validatedItem: a }),
                 te && (0, B.jsx)(Un, { appids: _ }),
-                (0, B.jsxs)(G, {
-                  className: U,
+                (0, B.jsxs)(K, {
+                  className: W,
                   children: [
                     (0, B.jsx)(`div`, {
-                      className: (0, V.default)(Ft, zt),
-                      children: (0, B.jsx)(g, { id: j(n) }),
+                      className: (0, H.default)(Pt, Rt),
+                      children: (0, B.jsx)(g, { id: P(n) }),
                     }),
                     (0, B.jsx)(Mn, { purchaseOption: i, validatedItem: a }),
                   ],
@@ -1096,37 +1096,37 @@ function Dn(e) {
     i = $(t),
     a = O(),
     o = i.isPending;
-  return (0, B.jsxs)(K, {
+  return (0, B.jsxs)(q, {
     placeholder: !0,
     children: [
-      o && (0, B.jsx)(J, {}),
-      (0, B.jsxs)(C, {
-        className: (0, V.default)(Nt, o && `YLk5YkN8SWA-`),
+      o && (0, B.jsx)(Y, {}),
+      (0, B.jsxs)(x, {
+        className: (0, H.default)(Mt, o && `YLk5YkN8SWA-`),
         "flow-children": `row`,
         children: [
           (0, B.jsx)(`div`, {
-            className: (0, V.default)(void 0, Ot),
-            children: (0, B.jsx)(je, {
+            className: (0, H.default)(void 0, Dt),
+            children: (0, B.jsx)(Oe, {
               storeItem: r,
               noImpressionTracking: !0,
               children: (0, B.jsx)(On, { storeItem: r }),
             }),
           }),
           (0, B.jsxs)(`div`, {
-            className: Pt,
+            className: Nt,
             children: [
-              (0, B.jsx)(G, {
-                className: Rt,
+              (0, B.jsx)(K, {
+                className: Lt,
                 children: (0, B.jsx)(`div`, {
-                  className: W,
+                  className: G,
                   children: r?.name,
                 }),
               }),
               !!n && (0, B.jsx)(An, { validatedItem: n }),
               !a &&
-                (0, B.jsx)(G, {
+                (0, B.jsx)(K, {
                   className: `Q-SR0Ngi7UY-`,
-                  children: (0, B.jsx)(C, {
+                  children: (0, B.jsx)(x, {
                     focusable: !0,
                     onActivate: () => i.mutate(),
                     className: `JyfzQzsaL08-`,
@@ -1142,39 +1142,39 @@ function Dn(e) {
 }
 function On(e) {
   let { storeItem: t, alt: n, blurred: r } = e,
-    { data: i } = Me(j(t)),
-    a = `${N.STORE_BASE_URL}public/images/checkout/Cart_generic_header_logo.png`;
+    { data: i } = it(P(t)),
+    a = `${M.STORE_BASE_URL}public/images/checkout/Cart_generic_header_logo.png`;
   return (
     i?.header
       ? (a =
-          N.STORE_ITEM_BASE_URL +
+          M.STORE_ITEM_BASE_URL +
           i.asset_url_format.replace("${FILENAME}", i.header))
       : i?.small_capsule &&
         (a =
-          N.STORE_ITEM_BASE_URL +
+          M.STORE_ITEM_BASE_URL +
           i.asset_url_format.replace("${FILENAME}", i.small_capsule)),
-    (0, B.jsx)(`img`, { alt: n ?? t.name, className: r ? At : kt, src: a })
+    (0, B.jsx)(`img`, { alt: n ?? t.name, className: r ? kt : Ot, src: a })
   );
 }
 function kn(e) {
-  return (0, B.jsx)(C, { children: (0, B.jsx)(K, { children: e.children }) });
+  return (0, B.jsx)(x, { children: (0, B.jsx)(q, { children: e.children }) });
 }
 function An(e) {
   let { validatedItem: t, children: n } = e;
   return (0, B.jsxs)(`div`, {
-    className: U,
+    className: W,
     children: [(0, B.jsx)(nn, { lineItem: t }), n],
   });
 }
 function jn(e) {
   let { storeItem: t } = e,
-    { data: n } = Je(j(t)),
+    { data: n } = Ie(P(t)),
     r = d(n);
   if (!n) return null;
   let i = z.Localize(`#Cart_ComingSoon`, r);
   return (
     [`text_tba`, `text_comingsoon`].includes(n.coming_soon_display) && (i = r),
-    (0, B.jsx)(Y, { children: i })
+    (0, B.jsx)(X, { children: i })
   );
 }
 function Mn(e) {
@@ -1190,11 +1190,11 @@ function Mn(e) {
       s &&
       ((i = n.original_price.formatted_amount),
       (a = n.subtotal.formatted_amount),
-      (o = Qt(n))),
+      (o = Zt(n))),
     (0, B.jsx)(`div`, {
-      className: Mt,
+      className: jt,
       children: (0, B.jsx)(y, {
-        className: Vt,
+        className: Bt,
         formatted_orig_price: i,
         formatted_final_price: a,
         discount_percent: o,
@@ -1216,19 +1216,19 @@ function Nn(e) {
       accessibilityId: s,
     } = e,
     c = O(),
-    [l] = ht(),
+    [l] = V(),
     u = l?.accountid_giftee || (c ? t.gift_info?.accountid_giftee : void 0),
-    d = A(),
-    p = xe() && !r?.restrict_add_additional_to_cart && !Fe(d),
+    d = k(),
+    p = _e() && !r?.restrict_add_additional_to_cart && !Ne(d),
     m = r.errors?.adult_content_restricted,
     h = f(t.packageid, t.bundleid, zn(n), void 0, `cart-add-additional`),
     g = L.useId(),
     _ = L.useId();
-  return (0, B.jsxs)(G, {
-    className: U,
+  return (0, B.jsxs)(K, {
+    className: W,
     children: [
       (0, B.jsx)(`div`, {
-        className: (0, V.default)(Ft, Bt),
+        className: (0, H.default)(Pt, zt),
         children: u
           ? (0, B.jsx)(Pn, { recipient: u })
           : (0, B.jsx)(Vn, {
@@ -1239,15 +1239,15 @@ function Nn(e) {
             }),
       }),
       (0, B.jsxs)(`div`, {
-        className: (0, V.default)(Mt, jt),
+        className: (0, H.default)(jt, At),
         children: [
           p &&
             (0, B.jsxs)(B.Fragment, {
               children: [
-                (0, B.jsx)(Ie, {
+                (0, B.jsx)(ge, {
                   toolTipContent: z.Localize(`#Cart_LineItem_Add_Tooltip`),
                   usePointerEvents: !0,
-                  children: (0, B.jsx)(C, {
+                  children: (0, B.jsx)(x, {
                     onActivate: () => !h.isPending && h.mutate(),
                     className: `TIoqnPCGd54-`,
                     id: g,
@@ -1259,7 +1259,7 @@ function Nn(e) {
               ],
             }),
           !c &&
-            (0, B.jsx)(C, {
+            (0, B.jsx)(x, {
               onActivate: () => o(),
               className: `JyfzQzsaL08-`,
               id: _,
@@ -1271,7 +1271,7 @@ function Nn(e) {
               children: [
                 `| `,
                 (0, B.jsx)(`a`, {
-                  href: `${N.STORE_CHECKOUT_BASE_URL}checkout/?purchasetype=updatebillinginfo&r=cart`,
+                  href: `${M.STORE_CHECKOUT_BASE_URL}checkout/?purchasetype=updatebillinginfo&r=cart`,
                   className: `SWPhz00mDeg-`,
                   children: z.Localize(`#Cart_Verify`),
                 }),
@@ -1287,19 +1287,19 @@ function Pn(e) {
   let { data: t } = v(e.recipient),
     n = t?.public_data?.persona_name;
   return (0, B.jsx)(`div`, {
-    className: Jt,
+    className: qt,
     children: z.LocalizeReact(
       `#Cart_GiftForNotice`,
-      n ? (0, B.jsx)(`span`, { className: Yt, children: n }) : ``,
+      n ? (0, B.jsx)(`span`, { className: Jt, children: n }) : ``,
     ),
   });
 }
 function Fn(e) {
   let { storeItem: t, purchaseOption: n } = e,
     r = !!n.requires_shipping && t.item_type === 1,
-    { data: i } = c(r ? t.id : void 0);
+    { data: i } = u(r ? t.id : void 0);
   return i
-    ? (0, B.jsx)(Y, {
+    ? (0, B.jsx)(X, {
         children: z.Localize(`#Cart_ShippingEstimate_DeliveryDate`, te(i)),
       })
     : null;
@@ -1307,12 +1307,12 @@ function Fn(e) {
 function In(e) {
   let { purchaseOption: t } = e;
   if (!t.requires_shipping) return null;
-  let n = P.country_code;
+  let n = j.country_code;
   return [`GB`].includes(n)
-    ? (0, B.jsx)(Y, {
-        children: (0, B.jsx)(C, {
+    ? (0, B.jsx)(X, {
+        children: (0, B.jsx)(x, {
           children: (0, B.jsx)(`a`, {
-            className: Lt,
+            className: It,
             target: `_blank`,
             href: `https://www.valvesoftware.com/legal/statement-of-compliance`,
             rel: `noreferrer`,
@@ -1341,7 +1341,7 @@ function Rn(e) {
     n.formatted_final_price && n.discount_pct && (i += `WithDiscount`));
   let a = Ln[r.renewal_time_unit],
     o = i + `CostIncludesSubscriptionBy` + a;
-  return (0, B.jsx)(Y, {
+  return (0, B.jsx)(X, {
     children: z.Localize(
       o,
       n.formatted_final_price,
@@ -1362,7 +1362,7 @@ function Vn(e) {
     a = ut(),
     o = re(),
     s = O(),
-    { bShowPurchaseOptionPicker: c } = k(),
+    { bShowPurchaseOptionPicker: c } = Pe(),
     { data: l } = v(
       t.gift_info?.accountid_giftee ? t.gift_info.accountid_giftee : null,
     );
@@ -1395,7 +1395,7 @@ function Vn(e) {
     p === `myself` && r && (p = `private`),
     f.length === 1
       ? null
-      : (0, B.jsx)(Pe, {
+      : (0, B.jsx)(Ae, {
           onSelectionChange: (e) => {
             if (p === e.data) return;
             let r = (e) => o.mutate({ rgAppIDs: n, bPrivate: e }),
@@ -1412,7 +1412,7 @@ function Vn(e) {
           options: f,
           getOptionLabel: (e) =>
             e.tooltip
-              ? (0, B.jsx)(Ie, {
+              ? (0, B.jsx)(ge, {
                   toolTipContent: e.tooltip,
                   usePointerEvents: !0,
                   children: (0, B.jsx)(`span`, { children: e.label }),
@@ -1426,8 +1426,8 @@ function Vn(e) {
 var Hn = L.memo(function (e) {
   let { validatedItem: t } = e,
     n = t.included_packageids ?? [],
-    r = et(),
-    a = i({ queries: n.map((e) => me(r, { packageid: e })) }),
+    r = Be(),
+    a = i({ queries: n.map((e) => De(r, { packageid: e })) }),
     o = [
       ...new Set(
         a
@@ -1438,7 +1438,7 @@ var Hn = L.memo(function (e) {
     ];
   return !o.length || (o.length == 1 && !t.item_id?.bundleid)
     ? null
-    : (0, B.jsxs)(G, {
+    : (0, B.jsxs)(K, {
         text: !0,
         children: [
           (0, B.jsxs)(`span`, {
@@ -1451,7 +1451,7 @@ var Hn = L.memo(function (e) {
           o.map((e, t) =>
             (0, B.jsxs)(
               L.Fragment,
-              { children: [t > 0 && `, `, (0, B.jsx)(H, { appid: e })] },
+              { children: [t > 0 && `, `, (0, B.jsx)(U, { appid: e })] },
               e,
             ),
           ),
@@ -1463,11 +1463,11 @@ function Un(e) {
     n = t.map((e, t) =>
       (0, B.jsxs)(
         L.Fragment,
-        { children: [t > 0 && `, `, (0, B.jsx)(H, { appid: e })] },
+        { children: [t > 0 && `, `, (0, B.jsx)(U, { appid: e })] },
         e,
       ),
     );
-  return (0, B.jsxs)(G, {
+  return (0, B.jsxs)(K, {
     children: [
       (0, B.jsxs)(`span`, {
         children: [z.Localize(`#Cart_Notice_SomeAppsPrivate`), `\xA0`],
@@ -1479,40 +1479,40 @@ function Un(e) {
 function Wn(e) {
   let { closeCart: t, lineItemIDs: n, bPackagesReplaced: r } = e,
     i = ft(),
-    { data: a } = He(),
-    { data: o, isFetching: s } = vt(),
-    c = Ge(n),
-    d = Re(`${N.STORE_BASE_URL}cart/`);
+    { data: a } = Ue(),
+    { data: o, isFetching: s } = _t(),
+    u = Ke(n),
+    d = Re(`${M.STORE_BASE_URL}cart/`);
   if (
     (L.useEffect(() => {
-      c && c?.length == 0 && t();
-    }, [c, t]),
-    !c || !i)
+      u && u?.length == 0 && t();
+    }, [u, t]),
+    !u || !i)
   )
     return null;
   let f = z.Localize(r ? `#Cart_UpdatedYourCart` : `#Cart_AddedToYourCart`);
-  return (0, B.jsx)(en, {
+  return (0, B.jsx)($t, {
     validateCart: o,
-    eDisplayType: $t.k_ECartDisplayType_Modal,
+    eDisplayType: Qt.k_ECartDisplayType_Modal,
     children: (0, B.jsx)(h, {
       onClose: t,
       navID: `CartModal`,
       strTitle: f,
-      children: (0, B.jsxs)(C, {
+      children: (0, B.jsxs)(x, {
         className: dn,
         "flow-children": `column`,
         children: [
           (0, B.jsx)(xn, {
-            lineItems: c,
+            lineItems: u,
             cartValidation: o,
             bValidating: s,
             scrollable: !0,
           }),
-          (0, B.jsx)(Kn, { lineItems: c, cartValidation: o }),
-          (0, B.jsxs)(C, {
+          (0, B.jsx)(Kn, { lineItems: u, cartValidation: o }),
+          (0, B.jsxs)(x, {
             className: fn,
             children: [
-              (0, B.jsx)(u, {
+              (0, B.jsx)(c, {
                 onClick: t,
                 children: z.Localize(`#Cart_ContinueShopping`),
               }),
@@ -1521,7 +1521,7 @@ function Wn(e) {
                 href: d,
                 children: z.Localize(
                   `#Cart_ViewMyCart`,
-                  a?.line_items?.length ?? c.length,
+                  a?.line_items?.length ?? u.length,
                 ),
               }),
             ],
@@ -1537,7 +1537,7 @@ function Gn(e) {
     ? (0, B.jsx)(h, {
         onClose: n,
         navID: `CartErrorModal`,
-        strTitle: x.Localize(`#Error_Generic`),
+        strTitle: S.Localize(`#Error_Generic`),
         children: (0, B.jsxs)(`div`, {
           className: gn,
           children: [
@@ -1551,10 +1551,10 @@ function Gn(e) {
             }),
             (0, B.jsx)(`div`, {
               className: vn,
-              children: (0, B.jsx)(u, {
+              children: (0, B.jsx)(c, {
                 autoFocus: !0,
                 onClick: n,
-                children: x.Localize(`#Button_Close`),
+                children: S.Localize(`#Button_Close`),
               }),
             }),
           ],
@@ -1583,13 +1583,13 @@ function Kn(e) {
   }
   if (
     (L.useEffect(() => {
-      p && !r.current && (M()?.AddEvent(it), (r.current = !0));
+      p && !r.current && (N()?.AddEvent(Ee), (r.current = !0));
     }, [p]),
     !p)
   )
     return null;
   let m = () => {
-      (M()?.AddEvent(ke), l.mutate(null));
+      (N()?.AddEvent(be), l.mutate(null));
     },
     h = () => {
       for (let e of n)
@@ -1599,7 +1599,7 @@ function Kn(e) {
           giftInfo: { ...e.gift_info, accountid_giftee: o.nGifteeAccountID },
           gidCoupon: e.gidcoupon_applied,
         });
-      (l.mutate(o), a(!0), M()?.AddEvent(we));
+      (l.mutate(o), a(!0), N()?.AddEvent(he));
     },
     g = (0, B.jsxs)(`a`, {
       href: oe(s),
@@ -1615,34 +1615,34 @@ function Kn(e) {
         (0, B.jsx)(`div`, { className: hn, children: d.persona_name }),
       ],
     });
-  return (0, B.jsxs)(de, {
+  return (0, B.jsxs)(le, {
     className: pn,
     align: `center`,
     gap: `3`,
     direction: `row`,
     justify: `center`,
     children: [
-      (0, B.jsx)(nt, {
+      (0, B.jsx)(Ze, {
         as: `div`,
         align: `center`,
         className: mn,
         children: z.LocalizeReact(`#Cart_GifteeHint_Wishlist`, g),
       }),
-      (0, B.jsxs)(de, {
+      (0, B.jsxs)(le, {
         gap: `2`,
         direction: `row`,
         align: `center`,
         children: [
-          (0, B.jsx)(tt, {
+          (0, B.jsx)(ze, {
             size: `1`,
             color: `dull`,
             onClick: m,
-            children: x.Localize(`#Button_No`),
+            children: S.Localize(`#Button_No`),
           }),
-          (0, B.jsx)(tt, {
+          (0, B.jsx)(ze, {
             size: `1`,
             onClick: h,
-            children: x.Localize(`#Button_Yes`),
+            children: S.Localize(`#Button_Yes`),
           }),
         ],
       }),

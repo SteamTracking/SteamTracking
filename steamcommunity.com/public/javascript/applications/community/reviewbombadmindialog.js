@@ -3,13 +3,13 @@
 /* Third-party software licenses can be found at licenses.txt */
 import { o as e } from "./chunk~f025431ab0.js";
 import {
-  It as t,
-  K as n,
-  ot as r,
-  q as i,
-  st as a,
+  J as t,
+  Rt as n,
+  Y as r,
+  ct as i,
+  lt as a,
 } from "./chunk~01cfc309bf.js";
-import { G as o } from "./chunk~b986e50637.js";
+import { H as o } from "./chunk~b986e50637.js";
 import { t as s } from "./chunk~eefd71512b.js";
 import { _ as c } from "./chunk~05a38bc848.js";
 import { t as l } from "./chunk~9d71b14b50.js";
@@ -3700,7 +3700,7 @@ var wd = new WeakMap(),
   ff = bd(),
   pf = new WeakMap();
 (Object.create(Intl), se({ DateTimeFormat: ff }));
-var Q = e(t(), 1),
+var Q = e(n(), 1),
   mf = [
     { eType: 0, strLabel: `Off-topic` },
     { eType: 1, strLabel: `Pending Internal Valve Review` },
@@ -3720,7 +3720,7 @@ function _f(e) {
   return [`reviewbombperiods`, e];
 }
 function vf(e) {
-  return i({
+  return r({
     queryKey: _f(e),
     queryFn: () =>
       o(
@@ -3732,8 +3732,8 @@ function vf(e) {
   });
 }
 function yf(e) {
-  let t = r();
-  return n({
+  let n = i();
+  return t({
     mutationFn: async (t) => {
       let n = { sessionid: d(), action: t.action };
       (t.action != `add` && (n.id = t.strID),
@@ -3749,7 +3749,7 @@ function yf(e) {
         ));
     },
     onSuccess: () => {
-      t.invalidateQueries({ queryKey: _f(e) });
+      n.invalidateQueries({ queryKey: _f(e) });
     },
   });
 }

@@ -250,6 +250,17 @@
   color: #222;
   background: #fff;
 }
+.qtGrxP3K5cA- {
+  mix-blend-mode: color;
+  background: radial-gradient(
+    136.99% 78.49% at 53.43% 10.55%,
+    #642452 0%,
+    #06123d 100%
+  );
+}
+.yoHag856mOk- {
+  color: #1a9ffe;
+}
 @keyframes QTRKq1-0bnQ- {
   to {
     background-size: 120%;
@@ -527,6 +538,18 @@
   filter: brightness(110%);
   color: #fff;
 }
+.IIUSW-ArqDE- {
+  mix-blend-mode: color;
+  background: radial-gradient(
+    98.31% 133.89% at 12.99% 12.25%,
+    #693f00 10%,
+    #33005c 62.6%,
+    #022216 90%
+  );
+}
+.jAy6PQ64t90- {
+  color: #c48100;
+}
 @keyframes QFAUYXEDOc8- {
   to {
     background-size: 120%;
@@ -786,6 +809,18 @@
 .PFs0ESBP7wI-:hover {
   filter: brightness(110%);
   color: #fff;
+}
+.QwpiWOGToYk- {
+  mix-blend-mode: color;
+  background: radial-gradient(
+    98.31% 133.89% at 12.99% 12.25%,
+    #026c72 10%,
+    #01555a 62.6%,
+    #001b1c 90%
+  );
+}
+.GhpD0IsO0zY- {
+  color: #cc6670;
 }
 .YQQ-YfqYp30- {
   background: radial-gradient(70% 100vh, #0f1924 30%, #4e0020 77%) 0 0/100%;
@@ -1048,6 +1083,18 @@
   filter: brightness(110%);
   color: #fff;
 }
+._17zwY9JfbDQ- {
+  mix-blend-mode: color;
+  background: radial-gradient(
+    98.31% 133.89% at 12.99% 12.25%,
+    #4e0020 10%,
+    #0f1924 62.6%,
+    #4e0020 90%
+  );
+}
+.-QglhrzGp4s- {
+  color: #e23477;
+}
 .KI5YLGnRg58- {
   background: radial-gradient(70% 50% at 100% 100vh, #071005 30%, #193b12 77%) 0
     0/100%;
@@ -1309,5 +1356,12 @@
 .gOiP2VKefck-:hover {
   filter: brightness(110%);
   color: #fff;
+}
+.SPdSZxlGWMY- {
+  mix-blend-mode: color;
+  background: linear-gradient(-23deg, #000 0%, #193b12 70%, #26561a 98%);
+}
+.IOClD7QjUlo- {
+  color: #65e234;
 }
 /*$vite$:1*/

@@ -1,5 +1,3 @@
-
-[url=${HELP_BASE_URL}faqs/view/6C17-2BC1-2A01-9B76]${}[/url]
 ${BASE_URL_SHARED_CDN}/store_item_assets/${filename}
 ${BASE_URL_SHARED_CDN}/store_item_assets/${}
 ${BASE_URL_SHARED_CDN}app_config/timeline/${}/${}
@@ -198,10 +196,11 @@ ${COMMUNITY_BASE_URL}gid/${}/fetchyoutubeimage?videoid=${}
 ${COMMUNITY_BASE_URL}gid/${}/hasclanimagefile
 ${COMMUNITY_BASE_URL}gid/${}/members/
 ${COMMUNITY_BASE_URL}gid/${}/membersManage
+${COMMUNITY_BASE_URL}gid/${}/partnerevents
 ${COMMUNITY_BASE_URL}gid/${}/partnerevents/
 ${COMMUNITY_BASE_URL}gid/${}/partnerevents/${}/edit
 ${COMMUNITY_BASE_URL}gid/${}/partnerevents/clone/${GID}?redir=${href}
-${COMMUNITY_BASE_URL}gid/${}/partnerevents/create?type=creatorhome
+${COMMUNITY_BASE_URL}gid/${}/partnerevents/create?type=${}
 ${COMMUNITY_BASE_URL}gid/${}/partnerevents/edit/${GID}?tab=sale
 ${COMMUNITY_BASE_URL}gid/${}/partnerevents/edit/${clanEventGID}
 ${COMMUNITY_BASE_URL}gid/${}/partnerevents/edit/${clan_event_gid}
@@ -349,7 +348,7 @@ ${COMMUNITY_BASE_URL}sale/ajaxgetsocialmediaeditsettings
 ${COMMUNITY_BASE_URL}sale/ajaxoptineventdetail
 ${COMMUNITY_BASE_URL}sale/ajaxoptinsummary
 ${COMMUNITY_BASE_URL}saleoptin/ajaxgetactiveoptins
-${COMMUNITY_BASE_URL}saleoptin/ajaxgetoptinanswers
+${COMMUNITY_BASE_URL}saleoptin/ajaxgetoptinanswers?${}
 ${COMMUNITY_BASE_URL}saleoptin/ajaxgetoptintagids
 ${COMMUNITY_BASE_URL}search/users
 ${COMMUNITY_BASE_URL}search/users/
@@ -439,7 +438,7 @@ ${HELP_BASE_URL}/faqs/view/4F8E-AE41-B6B1-F836
 ${HELP_BASE_URL}/wizard/HelpChangePassword
 ${HELP_BASE_URL}en/ticketmaster/ticket/${}
 ${HELP_BASE_URL}en/wizard/HelpRequest/${}
-${HELP_BASE_URL}faqs/view/${qVe}
+${HELP_BASE_URL}faqs/view/${YVe}
 ${HELP_BASE_URL}faqs/view/${url_code}
 ${HELP_BASE_URL}faqs/view/${}
 ${HELP_BASE_URL}faqs/view/02F5-ACB2-6038-0F36
@@ -847,7 +846,7 @@ ${PARTNER_BASE_URL}optin/sale/${}/${appid}
 ${PARTNER_BASE_URL}optin/sale/${}/${nBaseAppID}
 ${PARTNER_BASE_URL}optin/sale/${}/${}
 ${PARTNER_BASE_URL}optin/sale/${}/220
-${PARTNER_BASE_URL}optin/salepreview/${}/${}
+${PARTNER_BASE_URL}optin/salepreview/${}/${}?l=${}
 ${PARTNER_BASE_URL}optin/survey/${opt_in_id}/${}
 ${PARTNER_BASE_URL}optin/survey/${}/${}
 ${PARTNER_BASE_URL}optin/survey/${}/220
@@ -1009,14 +1008,15 @@ ${STATS_BASE_URL}sales/details/?gid=${}&clanid=${}
 ${STATS_BASE_URL}steamdeck/reservations/
 ${STEAMTV_BASE_URL}parental/ajaxunlock
 ${STORE_BASE_URL}
-${STORE_BASE_URL}${D8e}?gid=${}
-${STORE_BASE_URL}${Nyi}
-${STORE_BASE_URL}${O8e}
+${STORE_BASE_URL}${A8e}
+${STORE_BASE_URL}${Pyi}
+${STORE_BASE_URL}${V8e}
 ${STORE_BASE_URL}${_ ? "events/ajaxgeteventdetailsforedit/" : "events/ajaxgeteventdetails/"}
 ${STORE_BASE_URL}${_ ? `events/ajaxgeteventdetailsforedit/` : `events/ajaxgeteventdetails/`}
 ${STORE_BASE_URL}${_ ? `saleaction/ajaxpreviewgetsaledynamicappqueryforuser` : `saleaction/ajaxgetsaledynamicappqueryforuser`}
 ${STORE_BASE_URL}${_ ? `saleaction/ajaxpreviewsaledynamicappquery` : `saleaction/ajaxgetsaledynamicappquery`}
 ${STORE_BASE_URL}${image_url}
+${STORE_BASE_URL}${k8e}?gid=${}
 ${STORE_BASE_URL}${m_strStoreURLPath}
 ${STORE_BASE_URL}${newshubUrl}
 ${STORE_BASE_URL}${store_path}
@@ -1027,7 +1027,6 @@ ${STORE_BASE_URL}${strURLPath}
 ${STORE_BASE_URL}${type}
 ${STORE_BASE_URL}${url_path}
 ${STORE_BASE_URL}${url}
-${STORE_BASE_URL}${z8e}
 ${STORE_BASE_URL}${}
 ${STORE_BASE_URL}${}${_ ? `?${}` : ``}
 ${STORE_BASE_URL}${}/${id}${_ ? `?${}` : ``}
@@ -1129,7 +1128,7 @@ ${STORE_BASE_URL}category/${handle}
 ${STORE_BASE_URL}category/${}
 ${STORE_BASE_URL}charts
 ${STORE_BASE_URL}charts/
-${STORE_BASE_URL}charts/bestofyear/${nYear}
+${STORE_BASE_URL}charts/bestofyear/${nYear}${}
 ${STORE_BASE_URL}charts/mostplayed
 ${STORE_BASE_URL}charts/steamdecktopplayed
 ${STORE_BASE_URL}charts/support
@@ -1159,6 +1158,7 @@ ${STORE_BASE_URL}curator/${m_clanAccountID}/admin/ajaxcheckfornews
 ${STORE_BASE_URL}curator/${m_clanAccountID}/admin/ajaxmanagerssfeed
 ${STORE_BASE_URL}curator/${}
 ${STORE_BASE_URL}curator/${}/
+${STORE_BASE_URL}curator/${}/?previewsale=${GID}
 ${STORE_BASE_URL}curator/${}/admin/ajaxgetlistdetails
 ${STORE_BASE_URL}curator/${}/admin/ajaxgetrecbyapps
 ${STORE_BASE_URL}curator/${}/admin/manage_rss/
@@ -1334,9 +1334,9 @@ ${STORE_BASE_URL}recommended/ignorerecommendation
 ${STORE_BASE_URL}recommended/ignorerecommendation/
 ${STORE_BASE_URL}recommender/
 ${STORE_BASE_URL}recommenderdemos/getcreatorsales
-${STORE_BASE_URL}recommenderdemos/getdiscountreasons
 ${STORE_BASE_URL}recommenderdemos/getfests
 ${STORE_BASE_URL}recommenderdemos/getlist
+${STORE_BASE_URL}recommenderdemos/getrecommendeddiscounts
 ${STORE_BASE_URL}remoteplay#anywhere
 ${STORE_BASE_URL}replay/${steamid}/${}?src=9
 ${STORE_BASE_URL}replay/${}/${}
@@ -1960,6 +1960,7 @@ https://help.steampowered.com/ticketmaster/AjaxDeleteQuickTextExport/
 https://help.steampowered.com/ticketmaster/AjaxFindSimilarTickets/${strReferenceCode}
 https://help.steampowered.com/ticketmaster/AjaxFindUser
 https://help.steampowered.com/ticketmaster/AjaxFormatBBCode/
+https://help.steampowered.com/ticketmaster/AjaxGetAppReviewDataForCategory/
 https://help.steampowered.com/ticketmaster/AjaxGetClientSessions/
 https://help.steampowered.com/ticketmaster/AjaxGetDepotManifest/
 https://help.steampowered.com/ticketmaster/AjaxGetLanguageRuleChanges/
@@ -2118,6 +2119,7 @@ https://partner.steamgames.com/giveaways/remove/${giveawayid}
 https://partner.steamgames.com/images/upload/
 https://partner.steamgames.com/login/logout/
 https://partner.steamgames.com/newpartner/
+https://partner.steamgames.com/newpartner/${method}/
 https://partner.steamgames.com/newpartner/ajaxabandon/
 https://partner.steamgames.com/newpartner/ajaxfinish/
 https://partner.steamgames.com/newpartner/ajaxrefreshcaptcha/
@@ -2131,8 +2133,6 @@ https://partner.steamgames.com/newpartner/ajaxsignlatestsda/?agreement_type=15
 https://partner.steamgames.com/newpartner/ajaxsignlatestsda/?agreement_type=2
 https://partner.steamgames.com/newpartner/ajaxsignlatestsda/?agreement_type=5
 https://partner.steamgames.com/newpartner/ajaxsignlatestsda/?agreement_type=8
-https://partner.steamgames.com/newpartner/ajaxstartkycworkflow/
-https://partner.steamgames.com/newpartner/ajaxstarttaxidentityworkflow/
 https://partner.steamgames.com/packages/proposemultipleprices/
 https://partner.steamgames.com/pub/ajaxaddvalvecontacttopublishers/
 https://partner.steamgames.com/pub/ajaxselectvalvecontactsdialog

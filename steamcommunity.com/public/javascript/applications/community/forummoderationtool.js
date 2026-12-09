@@ -1,10 +1,10 @@
 /**** (c) Valve Corporation. Use is governed by the terms of the Steam Subscriber Agreement http://store.steampowered.com/subscriber_agreement/.
  ****/
 
-import { K as e, ot as t, st as n } from "./chunk~01cfc309bf.js";
+import { J as e, ct as t, lt as n } from "./chunk~01cfc309bf.js";
 import { l as r, r as i } from "./chunk~1e67c3e4e4.js";
 import { t as a } from "./chunk~3a8474f307.js";
-import { J as o, X as s, Y as c, Ym as l, Z as u, _h as d } from "./main.js";
+import { J as o, X as s, Y as c, Z as l, Zm as u, yh as d } from "./main.js";
 import { t as f } from "./chunk~f0745bb5e2.js";
 var p = n();
 function m(e) {
@@ -94,7 +94,7 @@ function h(e) {
   });
 }
 function g(n, r, a, s, c) {
-  let f = l(),
+  let f = u(),
     p = t();
   return e({
     mutationFn: async () => {
@@ -103,7 +103,7 @@ function g(n, r, a, s, c) {
         e.Body().set_gidforum(r),
         e.Body().set_gidtopic(a),
         e.Body().set_gidpost(s));
-      let t = await u.ResolveReportedPost(f, e);
+      let t = await l.ResolveReportedPost(f, e);
       if (!t.BSuccess())
         throw Error(`Failed to acquit forum comment: ` + t.GetEMsg());
     },
@@ -113,7 +113,7 @@ function g(n, r, a, s, c) {
   });
 }
 function _(n, r, a, o, f) {
-  let p = l(),
+  let p = u(),
     m = t();
   return e({
     mutationFn: async (e) => {
@@ -130,7 +130,7 @@ function _(n, r, a, o, f) {
           n.days !== void 0 && e.set_days(n.days),
           t.Body().add_sanctions(e));
       }
-      let i = await u.SanctionReportedPost(p, t);
+      let i = await l.SanctionReportedPost(p, t);
       if (!i.BSuccess())
         throw Error(
           `Failed to sanction forum comment: (` +

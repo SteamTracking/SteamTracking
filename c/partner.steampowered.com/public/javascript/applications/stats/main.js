@@ -20783,7 +20783,8 @@ var Logger = new CLog(`FocusNavigationMovement`),
         this.m_bMounted &&
           _.BFocusWithin() &&
           (AssertMsg(
-            !this.m_ActiveChild && this.BFocusWithin(),
+            (!this.m_ActiveChild || this.m_ActiveChild == _) &&
+              this.BFocusWithin(),
             `Invalid focus state in AddChild`,
           ),
           this.SetActiveChild(this.m_rgChildren.length - 1)));
@@ -24076,7 +24077,7 @@ var SteamAward_Localization = class _ extends import_google_protobuf.Message {
           _,
           0,
           -1,
-          [2, 3, 4, 6],
+          [2, 3, 4, 6, 8],
           null,
         ));
     }
@@ -24127,6 +24128,22 @@ var SteamAward_Localization = class _ extends import_google_protobuf.Message {
               _: 7,
               _: ReaderProto.readUint32,
               _: WriterProto.writeUint32,
+            },
+            featured_creator_home_apps: {
+              _: 8,
+              _: StoreItem_BasicInfo_FeaturedCreatorHomeApp,
+              _: !0,
+              _: !0,
+            },
+            featured_creator_home_sort: {
+              _: 9,
+              _: ReaderProto.readEnum,
+              _: WriterProto.writeEnum,
+            },
+            featured_creator_home_first_app_reason: {
+              _: 10,
+              _: ReaderProto.readEnum,
+              _: WriterProto.writeEnum,
             },
           },
         }),
@@ -24239,6 +24256,79 @@ var SteamAward_Localization = class _ extends import_google_protobuf.Message {
     }
     getClassName() {
       return `StoreItem_BasicInfo_CreatorHomeLink`;
+    }
+  },
+  StoreItem_BasicInfo_FeaturedCreatorHomeApp = class _
+    extends import_google_protobuf.Message
+  {
+    static ImplementsStaticInterface() {}
+    constructor(_ = null) {
+      (super(),
+        _.prototype.appid || AddAccessors(_._()),
+        import_google_protobuf.Message.initialize(
+          this,
+          _,
+          0,
+          -1,
+          void 0,
+          null,
+        ));
+    }
+    static sm_m;
+    static sm_mbf;
+    static M() {
+      return (
+        (_.sm_m ||= {
+          proto: _,
+          fields: {
+            appid: {
+              _: 1,
+              _: ReaderProto.readUint32,
+              _: WriterProto.writeUint32,
+            },
+            creator_clan_account_id: {
+              _: 2,
+              _: ReaderProto.readUint32,
+              _: WriterProto.writeUint32,
+            },
+          },
+        }),
+        _.sm_m
+      );
+    }
+    static MBF() {
+      return ((_.sm_mbf ||= RemapMetadataByField(_._())), _.sm_mbf);
+    }
+    toObject(_ = !1) {
+      return _.toObject(_, this);
+    }
+    static toObject(_, _) {
+      return ToObject(_._(), _, _);
+    }
+    static fromObject(_) {
+      return FromObject(_._(), _);
+    }
+    static deserializeBinary(_) {
+      let _ = new import_google_protobuf.BinaryReader(_),
+        _ = new _();
+      return _.deserializeBinaryFromReader(_, _);
+    }
+    static deserializeBinaryFromReader(_, _) {
+      return DeserializeBinary(_.MBF(), _, _);
+    }
+    serializeBinary() {
+      var _ = new import_google_protobuf.BinaryWriter();
+      return (_.serializeBinaryToWriter(this, _), _.getResultBuffer());
+    }
+    static serializeBinaryToWriter(_, _) {
+      SerializeBinary(_._(), _, _);
+    }
+    serializeBase64String() {
+      var _ = new import_google_protobuf.BinaryWriter();
+      return (_.serializeBinaryToWriter(this, _), _.getResultBase64String());
+    }
+    getClassName() {
+      return `StoreItem_BasicInfo_FeaturedCreatorHomeApp`;
     }
   },
   StoreItem_Tag = class _ extends import_google_protobuf.Message {
@@ -26242,6 +26332,15 @@ var SteamAward_Localization = class _ extends import_google_protobuf.Message {
             dlc_for_purchase: {
               _: 39,
               _: StoreItem_ExtraDetails_DLCForPurchase,
+            },
+            public_branch_time_updated: {
+              _: 40,
+              _: ReaderProto.readUint32,
+              _: WriterProto.writeUint32,
+            },
+            master_sub: {
+              _: 41,
+              _: StoreItem_ExtraDetails_MasterSub,
             },
           },
         }),
@@ -28383,6 +28482,84 @@ var SteamAward_Localization = class _ extends import_google_protobuf.Message {
     }
     getClassName() {
       return `StoreItem_ExtraDetails_DLCForPurchase_Dependency`;
+    }
+  },
+  StoreItem_ExtraDetails_MasterSub = class _
+    extends import_google_protobuf.Message
+  {
+    static ImplementsStaticInterface() {}
+    constructor(_ = null) {
+      (super(),
+        _.prototype.has_purchase_option || AddAccessors(_._()),
+        import_google_protobuf.Message.initialize(
+          this,
+          _,
+          0,
+          -1,
+          void 0,
+          null,
+        ));
+    }
+    static sm_m;
+    static sm_mbf;
+    static M() {
+      return (
+        (_.sm_m ||= {
+          proto: _,
+          fields: {
+            has_purchase_option: {
+              _: 1,
+              _: ReaderProto.readBool,
+              _: WriterProto.writeBool,
+            },
+            more_info_page: {
+              _: 2,
+              _: ReaderProto.readString,
+              _: WriterProto.writeString,
+            },
+            badge_image: {
+              _: 3,
+              _: ReaderProto.readString,
+              _: WriterProto.writeString,
+            },
+          },
+        }),
+        _.sm_m
+      );
+    }
+    static MBF() {
+      return ((_.sm_mbf ||= RemapMetadataByField(_._())), _.sm_mbf);
+    }
+    toObject(_ = !1) {
+      return _.toObject(_, this);
+    }
+    static toObject(_, _) {
+      return ToObject(_._(), _, _);
+    }
+    static fromObject(_) {
+      return FromObject(_._(), _);
+    }
+    static deserializeBinary(_) {
+      let _ = new import_google_protobuf.BinaryReader(_),
+        _ = new _();
+      return _.deserializeBinaryFromReader(_, _);
+    }
+    static deserializeBinaryFromReader(_, _) {
+      return DeserializeBinary(_.MBF(), _, _);
+    }
+    serializeBinary() {
+      var _ = new import_google_protobuf.BinaryWriter();
+      return (_.serializeBinaryToWriter(this, _), _.getResultBuffer());
+    }
+    static serializeBinaryToWriter(_, _) {
+      SerializeBinary(_._(), _, _);
+    }
+    serializeBase64String() {
+      var _ = new import_google_protobuf.BinaryWriter();
+      return (_.serializeBinaryToWriter(this, _), _.getResultBase64String());
+    }
+    getClassName() {
+      return `StoreItem_ExtraDetails_MasterSub`;
     }
   },
   StoreItem_OptInRegistrationTags = class _
@@ -31924,6 +32101,27 @@ function Restore() {
     ],
   });
 }
+function GetShapeMaskURL(_, _, _, _ = ``, _) {
+  let _ = _.map(
+      (_) => `<path ${_.evenOdd ? `fill-rule="evenodd" ` : ``}d="${_._}"/>`,
+    ).join(``),
+    _ = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${_} ${_}">${_}<g fill="white"${_ ? ` mask="url(#${_})"` : ``}>${_}</g></svg>`;
+  return `url("data:image/svg+xml,${encodeURIComponent(_)}")`;
+}
+var k_rgAchievementGroupPaths = [
+    {
+      _: `M25.4278 43.2456V44.1845H4.21729V43.2456H25.4278ZM23.8378 40.4288H5.8073V42.3066H23.8378V40.4288ZM17.4343 38.3771H20.7699L24.612 29.7202H21.3489L17.4343 31.9455L17.4363 38.377L17.4343 38.3771Z`,
+      evenOdd: !0,
+    },
+    {
+      _: `M12.2118 38.3771H8.87618L5.03307 29.7202H9.07046L12.2118 31.9455V38.3771Z`,
+    },
+    {
+      _: `M19.0231 4.20573H25.1627V10.3453L29.3684 14.6842L25.1627 19.0231V25.1627H19.0231L14.6842 29.3684L10.3453 25.1627H4.20573V19.0231L0 14.6842L4.20573 10.3453V4.20573H10.3453L14.6842 0L19.0231 4.20573ZM17.0933 8.87034C15.9436 8.39411 14.6777 8.26919 13.4571 8.51184C12.2363 8.75467 11.1148 9.35458 10.2347 10.2347C9.35458 11.1148 8.75467 12.2363 8.51184 13.4571C8.26919 14.6777 8.39411 15.9436 8.87034 17.0933C9.34661 18.2427 10.1529 19.225 11.1873 19.9163C12.2222 20.6078 13.4395 20.9774 14.6842 20.9774C15.5112 20.9793 16.331 20.8178 17.0954 20.5022C17.8595 20.1866 18.5532 19.7224 19.1378 19.1378C19.7224 18.5532 20.1866 17.8595 20.5022 17.0954C20.8178 16.331 20.9793 15.5112 20.9774 14.6842C20.9774 13.4395 20.6078 12.2222 19.9163 11.1873C19.225 10.1529 18.2427 9.34661 17.0933 8.87034Z`,
+      evenOdd: !0,
+    },
+  ],
+  AchievementGroupMaskURL = GetShapeMaskURL(k_rgAchievementGroupPaths, 30, 45);
 function Help(_) {
   return (0, import_jsx_runtime.jsxs)(`svg`, {
     xmlns: `http://www.w3.org/2000/svg`,
@@ -58029,13 +58227,17 @@ function useHistoryStateValueWithDebounce(_, _, _) {
         if (_.current && ((_.current = _), !_.current)) {
           let _ = _.location.pathname;
           _.current = window.setTimeout(() => {
-            (_.location.pathname != _ ||
-              (_.location.state && _.location.state[_] == _.current) ||
-              _.replace(_.location.pathname, {
+            if (
+              _.location.pathname == _ &&
+              (!_.location.state || _.location.state[_] != _.current)
+            ) {
+              let { search: _, hash: _ } = _.location;
+              _.replace(_ + _ + _, {
                 ...(_.location.state || {}),
                 [_]: _.current,
-              }),
-              (_.current = void 0));
+              });
+            }
+            _.current = void 0;
           }, _);
         }
       },

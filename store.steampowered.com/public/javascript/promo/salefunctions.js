@@ -38,7 +38,7 @@ function fnRenderHeroCapsule( oItem )
 
 	var $Cap = $J( '<div/>', {'class': 'hero_capsule', 'data-ds-appid': appids, 'data-panel': '{"clickOnActivate":"firstChild","onOptionsActionDescription":"Add to Cart","onOptionsButton":"%onOptionsButton%","flow-children":"column"}'.replace( '%onOptionsButton%', purchaseAction ) } );
 	$Cap.append( $J('<a/>', {'class': 'hero_click_overlay', 'href': url, 'aria-label': rgItemData.name } ) );
-	$Cap.append( $J('<img/>', {'class': 'hero_capsule_img', 'alt': rgItemData.name, 'style': 'max-height: 450px', src: 'https://store.fastly.steamstatic.com/public/images/v6/home/hero_placeholder_374x448.gif', 'data-image-url': rgItemData[ 'hero_capsule' ] ?? rgItemData[ 'main_capsule' ], 'data-image2x-url': rgItemData[ 'hero_capsule_2x' ] ?? '' } ) );
+	$Cap.append( $J('<img/>', {'class': 'hero_capsule_img', 'alt': rgItemData.name, src: 'https://store.fastly.steamstatic.com/public/images/v6/home/hero_placeholder_374x448.gif', 'data-image-url': rgItemData[ 'hero_capsule' ] ?? rgItemData[ 'main_capsule' ], 'data-image2x-url': rgItemData[ 'hero_capsule_2x' ] ?? '' } ) );
 
 	if ( rgItemData.has_live_broadcast )
 	{
@@ -163,30 +163,15 @@ function HomeSaleFilterHeroes( $Parent, rgHeroItems )
 
 function HomeSaleSteamAwardWinners( $Parent, rgSteamAwardWinners, rgSteamAwardDefs )
 {
-	const rgSteamAwardWinnerFiltered = GHomepage.FilterItemsForDisplay( rgSteamAwardWinners, 'home', 0, 11, { localized: false, displayed_elsewhere: false, only_current_platform: false, virtual_reality: true } );
+	const rgSteamAwardWinnerFiltered = GHomepage.FilterItemsForDisplay( rgSteamAwardWinners, 'home', 0, 14, { localized: false, displayed_elsewhere: false, only_current_platform: false, virtual_reality: true } );
 	GDynamicStore.MarkAppDisplayed( rgSteamAwardWinnerFiltered );
 
-	if ( !rgSteamAwardWinnerFiltered.length )
-	{
-		$Parent.hide();
-		return;
-	}
-
 	
-	const mapFilteredAppIDs = new Map();
-	for( let i = 0; i < rgSteamAwardWinnerFiltered.length; i++ )
-	{
-		const item = rgSteamAwardWinnerFiltered[i];
-		mapFilteredAppIDs.set( item.appid, true );
-	}
+	const setFilteredAppIDs = new Set( rgSteamAwardWinnerFiltered.map( function ( item ) { return item.appid; } ) );
 
-	let $WinnerCapsules = $Parent.find('.winner_grid' );
-
-	rgSteamAwardDefs.forEach( function ( def, i )  {
-		if ( !def.winner_appid )
-			return;
-
-		if ( !mapFilteredAppIDs.has( def.winner_appid ) )
+	const rgWinners = [];
+	rgSteamAwardDefs.forEach( function ( def ) {
+		if ( !def.winner_appid || !setFilteredAppIDs.has( def.winner_appid ) )
 			return;
 
 		let params = { 'class': 'winner_ctn' };
@@ -194,24 +179,218 @@ function HomeSaleSteamAwardWinners( $Parent, rgSteamAwardWinners, rgSteamAwardDe
 		if ( !rgItemData )
 			return;
 
-		let purchaseAction = 'addToCart( %subid% )'.replace( '%subid%', rgItemData.pricing_subid );
-		let $Cap = $J( '<div/>', {'class': 'winner_ctn', 'data-panel': '{"clickOnActivate":"firstChild","onOptionsActionDescription":"Add to Cart","onOptionsButton":"%onOptionsButton%","flow-children":"column"}'.replace( '%onOptionsButton%', purchaseAction ) } );
-		$Cap.append( $J('<a/>', {'class': 'hero_click_overlay', 'href': params['href'], 'aria-label': rgItemData.name } ) );
-		$Cap.append( $J('<div/>', {'class': 'category_background', 'style': 'background-image: url( \'https://cdn.fastly.steamstatic.com/store/promo/steamawards2024/backgrounds/' + def.internal_name +'.jpg\');' } ) );
-
-		let $Content = $J('<div/>', {'class': 'category_content' } );
-		$Content.append( $J('<div/>', {'class': 'category_title' } ).append( def.localization.title_linebreak.replace( '<1></1>', '<br/>' ).replace( '<2></2>', '<br/>' ) ) );
-
-		let $Images = $J('<div/>', {'class': 'game_capsule' } );
-		$Images.append( $J('<img/>', {'src': rgItemData.hero_capsule } ) );
-		$Images.append( $J('<img/>', {'src': rgItemData.main_capsule } ) );
-
-		$Content.append( $Images );
-		$Cap.append( $Content );
-
-		$Cap.append( $J( rgItemData.discount_block ).addClass( 'discount_block_inline' ) );
-
-		$WinnerCapsules.append( $Cap );
+		rgWinners.push( { def: def, rgItemData: rgItemData, strHref: params['href'] } );
 	} );
+
+	if ( !rgWinners.length )
+	{
+		$Parent.hide();
+		return;
+	}
+
+	const iGOTY = rgWinners.findIndex( function ( winner ) { return winner.def.internal_name === 'GOTY'; } );
+	if ( iGOTY > 0 )
+		rgWinners.unshift( rgWinners.splice( iGOTY, 1 )[0] );
+
+	const $Carousel = $Parent.find( '.home_steamawards_carousel' );
+	const $Row = $Carousel.find( '.home_steamawards_row' );
+	// Slots snap, so the hover rise can't re-snap the row
+	rgWinners.forEach( function ( winner ) { $Row.append( $J( '<div/>', { 'class': 'winner_slot' } ).append( HomeSaleSteamAwardWinnerCard( winner ) ) ); } );
+
+	HomeSaleSteamAwardPaging( $Carousel );
+}
+
+function HomeSaleSteamAwardWinnerCard( winner )
+{
+	const def = winner.def;
+	const rgItemData = winner.rgItemData;
+
+	let purchaseAction = 'addToCart( %subid% )'.replace( '%subid%', rgItemData.pricing_subid );
+	let $Cap = $J( '<div/>', {
+		'class': 'winner_ctn',
+		'data-category': def.internal_name,
+		'style': '--winner-tile: url( \'https://cdn.fastly.steamstatic.com/store/promo/steamawards2026/tiles/' + def.internal_name + '.webp?v=1\' );',
+		'data-panel': '{"clickOnActivate":"firstChild","onOptionsActionDescription":"Add to Cart","onOptionsButton":"%onOptionsButton%","flow-children":"column"}'.replace( '%onOptionsButton%', purchaseAction )
+	} );
+	$Cap.append( $J( '<a/>', { 'class': 'hero_click_overlay', 'href': winner.strHref, 'aria-label': def.localization.title + ': ' + rgItemData.name } ) );
+
+	let $Category = $J( '<div/>', { 'class': 'winner_category' } );
+	$Category.append( $J( '<div/>', { 'class': 'winner_category_art' } ) );
+	$Category.append( $J( '<div/>', { 'class': 'winner_category_title' } ).text( def.localization.title ) );
+	$Cap.append( $Category );
+
+	$Cap.append( $J( '<img/>', { 'class': 'winner_capsule', 'src': rgItemData.main_capsule, 'alt': '' } ) );
+
+	let $Footer = $J( '<div/>', { 'class': 'winner_footer' } );
+	$Footer.append( $J( rgItemData.discount_block ).addClass( 'discount_block_inline' ) );
+	$Cap.append( $Footer );
+
+	return $Cap;
+}
+
+// Scroll-snap paging, so the last page is never half full
+function HomeSaleSteamAwardPaging( $Carousel )
+{
+	const elRow = $Carousel.find( '.home_steamawards_row' )[0];
+	const $Pills = $Carousel.find( '.carousel_thumbs' );
+	const $Prev = $Carousel.find( '.arrow.left' );
+	const $Next = $Carousel.find( '.arrow.right' );
+
+	let nPages = 0;
+	let iTimedPage = -1;
+
+	const fnPageCount = function () {
+		if ( !elRow.clientWidth )
+			return 1;
+		return Math.max( 1, Math.ceil( ( elRow.scrollWidth - 2 ) / elRow.clientWidth ) );
+	};
+
+	const fnCurrentPage = function () {
+		const nScroll = Math.abs( elRow.scrollLeft );
+		if ( nScroll >= elRow.scrollWidth - elRow.clientWidth - 2 )
+			return nPages - 1;
+		return Math.min( nPages - 1, Math.round( nScroll / elRow.clientWidth ) );
+	};
+
+	const fnGoToPage = function ( iPage ) {
+		const nMax = elRow.scrollWidth - elRow.clientWidth;
+		const nScroll = iPage >= nPages - 1 ? nMax : Math.min( nMax, iPage * elRow.clientWidth );
+		const nDirection = window.getComputedStyle( elRow ).direction === 'rtl' ? -1 : 1;
+		const bReduceMotion = window.matchMedia( '(prefers-reduced-motion: reduce)' ).matches;
+		elRow.scrollTo( { left: nDirection * nScroll, behavior: bReduceMotion ? 'auto' : 'smooth' } );
+	};
+
+	const fnUpdate = function () {
+		const nNewPages = fnPageCount();
+		if ( nNewPages !== nPages )
+		{
+			nPages = nNewPages;
+			$Pills.empty();
+			for ( let i = 0; i < nPages; i++ )
+				$Pills.append( $J( '<div/>' ).on( 'click', function () { fnGoToPage( i ); } ) );
+		}
+
+		const iPage = fnCurrentPage();
+		$Pills.children().each( function ( i, el ) { $J( el ).toggleClass( 'focus', i === iPage ); } );
+		$Carousel.toggleClass( 'single_page', nPages <= 1 );
+
+		if ( iPage !== iTimedPage )
+		{
+			iTimedPage = iPage;
+			autoAdvance.Restart();
+		}
+		autoAdvance.Sync();
+	};
+
+	const autoAdvance = HomeSaleSteamAwardAutoAdvance( $Carousel, function () { return nPages; }, function () { fnGoToPage( ( fnCurrentPage() + 1 ) % nPages ); } );
+
+	$Prev.on( 'click', function () { fnGoToPage( ( fnCurrentPage() + nPages - 1 ) % nPages ); } );
+	$Next.on( 'click', function () { fnGoToPage( ( fnCurrentPage() + 1 ) % nPages ); } );
+
+	let bUpdateQueued = false;
+	elRow.addEventListener( 'scroll', function () {
+		if ( bUpdateQueued )
+			return;
+		bUpdateQueued = true;
+		window.requestAnimationFrame( function () { bUpdateQueued = false; fnUpdate(); } );
+	}, { passive: true } );
+	$J( window ).on( 'resize', fnUpdate );
+
+	fnUpdate();
+}
+
+// Mirrors autoadvanceprogressbar.tsx
+function HomeSaleSteamAwardAutoAdvance( $Carousel, fnPageCount, fnAdvance )
+{
+	const k_nAutoAdvanceMsec = 10000;
+	const k_strAutoAdvanceCookie = 'bTrailerCarouselAutoAdvance';
+
+	const elCarousel = $Carousel[0];
+	const $Checkbox = $Carousel.find( '.home_steamawards_autoadvance input' );
+
+	const strCookie = V_GetCookie( k_strAutoAdvanceCookie );
+	let bEnabled = !strCookie || strCookie.toLowerCase() === 'true';
+	let bHovered = false;
+	let bFocusWithin = false;
+	let bOffscreen = false;
+
+	let nElapsedMsec = 0;
+	let rtLastFrame = 0;
+	let bFrameQueued = false;
+
+	const fnState = function () {
+		const bAvailable = fnPageCount() > 1 && !$J( 'html' ).hasClass( 'GamepadMode' ) && window.matchMedia( '(min-width: 911px)' ).matches;
+		if ( !bAvailable || !bEnabled )
+			return 'off';
+		if ( bHovered || bFocusWithin || bOffscreen || document.hidden )
+			return 'paused';
+		return 'running';
+	};
+
+	const fnSetRatio = function () {
+		elCarousel.style.setProperty( '--auto-advance-ratio', Math.min( 100, nElapsedMsec / k_nAutoAdvanceMsec * 100 ) + '%' );
+	};
+
+	const fnFrame = function ( rtNow ) {
+		bFrameQueued = false;
+		if ( fnState() !== 'running' )
+		{
+			rtLastFrame = 0;
+			return;
+		}
+
+		if ( rtLastFrame )
+			nElapsedMsec += rtNow - rtLastFrame;
+		rtLastFrame = rtNow;
+
+		if ( nElapsedMsec >= k_nAutoAdvanceMsec )
+		{
+			nElapsedMsec = 0;
+			fnAdvance();
+		}
+		fnSetRatio();
+
+		bFrameQueued = true;
+		window.requestAnimationFrame( fnFrame );
+	};
+
+	const Sync = function () {
+		const strState = fnState();
+		elCarousel.setAttribute( 'data-auto-advance', strState );
+		if ( strState === 'running' && !bFrameQueued )
+		{
+			rtLastFrame = 0;
+			bFrameQueued = true;
+			window.requestAnimationFrame( fnFrame );
+		}
+	};
+
+	const Restart = function () {
+		nElapsedMsec = 0;
+		fnSetRatio();
+	};
+
+	$Checkbox.prop( 'checked', bEnabled ).on( 'change', function () {
+		bEnabled = this.checked;
+		V_SetCookie( k_strAutoAdvanceCookie, String( bEnabled ), 365 * 10 );
+		Restart();
+		Sync();
+	} );
+
+	$Carousel.on( 'mouseenter', function () { bHovered = true; Sync(); } );
+	$Carousel.on( 'mouseleave', function () { bHovered = false; Sync(); } );
+	$Carousel.on( 'focusin', function () { bFocusWithin = true; Sync(); } );
+	$Carousel.on( 'focusout', function ( e ) { bFocusWithin = elCarousel.contains( e.relatedTarget ); Sync(); } );
+	document.addEventListener( 'visibilitychange', Sync );
+
+	if ( window.IntersectionObserver )
+	{
+		new IntersectionObserver( function ( rgEntries ) {
+			bOffscreen = !rgEntries[0].isIntersecting;
+			Sync();
+		}, { threshold: 0.5 } ).observe( elCarousel );
+	}
+
+	return { Sync: Sync, Restart: Restart };
 }
 

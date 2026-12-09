@@ -12,28 +12,28 @@ import {
 import {
   a as o,
   c as s,
-  n as c,
-  o as l,
+  l as c,
+  n as l,
   s as u,
   t as d,
 } from "./chunk~f3699411bf.js";
-import { Q as f, dr as p, tt as m } from "./chunk~6b8ddcaac8.js";
+import { J as f, Z as p, hr as m } from "./chunk~6b8ddcaac8.js";
 import { r as h } from "./chunk~f4c928a27a.js";
 import { t as g } from "./chunk~710e3cfd2f.js";
 import { r as _, t as v } from "./chunk~b8ca037aae.js";
 import { g as y, i as b, o as x } from "./chunk~3720b337f3.js";
 import { n as S } from "./chunk~379edc388d.js";
 import {
-  Jv as C,
-  PS as w,
-  R as T,
+  AS as C,
+  R as w,
+  Wv as T,
   _t as E,
-  cb as D,
-  gl as O,
-  ix as k,
-  py as A,
-  sx as j,
-  wv as M,
+  bv as D,
+  dy as O,
+  ex as k,
+  pl as A,
+  rx as j,
+  sb as M,
 } from "./main.js";
 var N = `saleaction/storeitemsalecrosspromoitems`;
 function P(e) {
@@ -61,10 +61,10 @@ async function F(e) {
 }
 var I = e(t(), 1);
 function L(e) {
-  return [`StoreItemSaleCrossPromo`, A(e)];
+  return [`StoreItemSaleCrossPromo`, O(e)];
 }
 function R(e, t) {
-  return [`StoreItemSaleCrossPromoItems`, A(e), t.strEventGID];
+  return [`StoreItemSaleCrossPromoItems`, O(e), t.strEventGID];
 }
 function z(e) {
   let { data: t } = r({ queryKey: L(e), queryFn: a, staleTime: 1 / 0 });
@@ -103,15 +103,15 @@ function K(e, t, n, r) {
 function q(e) {
   let { item: t } = e,
     n = z(t),
-    { data: r } = C(t),
+    { data: r } = T(t),
     i = n?.rgSales.length ?? 0,
     [a, o] = I.useState(!1),
-    s = O({
+    s = A({
       onEnter: () => {
         o(!0);
       },
     }),
-    [l, u] = I.useState(() => new Set([0])),
+    [c, u] = I.useState(() => new Set([0])),
     d = I.useRef(n);
   d.current = n;
   let f = I.useRef(a);
@@ -123,8 +123,8 @@ function q(e) {
         u((t) => (t.has(e) ? t : new Set([...t, e]))));
     }, []),
     [m, h] = I.useState(() => new Set()),
-    _ = I.useRef(l);
-  _.current = l;
+    _ = I.useRef(c);
+  _.current = c;
   let y = I.useRef(m);
   y.current = m;
   let b = I.useCallback((e, t) => {
@@ -146,26 +146,26 @@ function q(e) {
           item: t,
           crossPromo: n,
           sale: e,
-          bShown: l.has(r),
-          bLoad: K(r, i, l, m),
+          bShown: c.has(r),
+          bLoad: K(r, i, c, m),
           bPreloadImages: a,
           bRecordImpression: a,
         },
         e.strEventGID,
       ),
     ),
-    T = r?.name
-      ? D(`#Sale_CrossPromoSale_EventCapsuleHeading_StoreItem`, r.name)
+    w = r?.name
+      ? M(`#Sale_CrossPromoSale_EventCapsuleHeading_StoreItem`, r.name)
       : void 0;
   return (0, U.jsx)(`div`, {
     ref: s,
     children: (0, U.jsx)(g, {
       enabled: !a,
-      children: (0, U.jsx)(c, {
+      children: (0, U.jsx)(l, {
         event: x.event,
         section: x.section,
-        language: w(j.LANGUAGE),
-        strHeading: T,
+        language: C(j.LANGUAGE),
+        strHeading: w,
         children:
           i === 1
             ? S[0]
@@ -185,12 +185,12 @@ function J(e) {
       item: t,
       crossPromo: n,
       sale: a,
-      bShown: c,
+      bShown: l,
       bLoad: d,
       bPreloadImages: f,
       bRecordImpression: p,
     } = e,
-    m = w(j.LANGUAGE),
+    m = C(j.LANGUAGE),
     h = r({
       ..._(
         {
@@ -205,37 +205,37 @@ function J(e) {
     g = B(t, n, a, d),
     v = h.data,
     x = g.data,
-    S = T();
+    S = w();
   I.useEffect(() => {
     p &&
-      c &&
+      l &&
       v &&
       (`${a.strEventGID}`, S.MarkEventShown(v.strEventGID, v.clanAccountID, 3));
-  }, [p, c, v, a, S]);
-  let { event: C, section: E } = I.useMemo(() => Z(a, x ?? []), [a, x]),
-    D = i(),
-    O = M();
+  }, [p, l, v, a, S]);
+  let { event: T, section: E } = I.useMemo(() => Z(a, x ?? []), [a, x]),
+    O = i(),
+    k = D();
   I.useEffect(() => {
-    d && x?.length && l({ queryClient: D, storeItemLoader: O }, E, Q(x));
-  }, [d, x, E, D, O]);
-  let k = I.useRef(!1);
+    d && x?.length && u({ queryClient: O, storeItemLoader: k }, E, Q(x));
+  }, [d, x, E, O, k]);
+  let A = I.useRef(!1);
   return (
     I.useEffect(() => {
       f &&
         d &&
-        !c &&
+        !l &&
         v &&
         x?.length &&
-        !k.current &&
-        ((k.current = !0),
+        !A.current &&
+        ((A.current = !0),
         `${a.strEventGID}`,
-        v.strCapsuleURL && s(v.strCapsuleURL, 0),
-        u({ queryClient: D, storeItemLoader: O }, C, E, Q(x), W));
-    }, [f, d, c, v, x, a, C, E, D, O]),
-    !c || !v || !x?.length
-      ? (0, U.jsx)(Y, { event: C, section: E })
+        v.strCapsuleURL && c(v.strCapsuleURL, 0),
+        s({ queryClient: O, storeItemLoader: k }, T, E, Q(x), W));
+    }, [f, d, l, v, x, a, T, E, O, k]),
+    !l || !v || !x?.length
+      ? (0, U.jsx)(Y, { event: T, section: E })
       : (0, U.jsx)(o, {
-          event: C,
+          event: T,
           section: E,
           language: m,
           promotedSaleEvent: v,
@@ -250,7 +250,7 @@ function Y(e) {
   return (0, U.jsx)(x, {
     event: t,
     section: n,
-    language: w(j.LANGUAGE),
+    language: C(j.LANGUAGE),
     bInGamepadUI: r,
     placeholderHeight: G,
     children: (0, U.jsx)(X, {}),
@@ -273,7 +273,7 @@ function Z(e, t) {
       `event_capsule`,
     ),
     a = {
-      ...m(i)[0],
+      ...p(i)[0],
       capsules_per_row_array: [W],
       show_as_carousel: !0,
       carousel_rows: 1,
@@ -282,7 +282,7 @@ function Z(e, t) {
 }
 function Q(e) {
   return e.flatMap((e) => {
-    let t = p(e);
+    let t = m(e);
     return t ? [t] : [];
   });
 }

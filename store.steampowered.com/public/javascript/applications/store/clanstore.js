@@ -14,21 +14,21 @@ import {
   t as f,
   u as p,
 } from "./chunk~8c66e1c7a5.js";
-import { l as m } from "./chunk~7b4b9eb713.js";
+import { o as m } from "./chunk~7b4b9eb713.js";
 import "./chunk~b7c2818157.js";
 import {
-  $y as h,
-  Sx as g,
-  mx as _,
-  nb as v,
-  pS as y,
-  zu as b,
+  Iu as h,
+  Qy as g,
+  lS as _,
+  tb as v,
+  ux as y,
+  vx as b,
 } from "./main.js";
 var x = e(n()),
   S = new WeakSet();
 function C(e = v) {
   if (typeof window > `u` || typeof document > `u` || S.has(e)) return;
-  let t = _(`groupvanityinfo`, `application_config`);
+  let t = y(`groupvanityinfo`, `application_config`);
   (t !== void 0 || document.readyState == `complete`) &&
     (S.add(e), w(t) && s(e, t));
 }
@@ -83,8 +83,8 @@ var D = new (class {
   }
   BHasClanInfoLoaded(e) {
     return (
-      y(e.BIsValid(), `Clan SteamID is not valid when ClanInfo`),
-      y(
+      _(e.BIsValid(), `Clan SteamID is not valid when ClanInfo`),
+      _(
         e.BIsClanAccount(),
         `Clan SteamID is not a clan account id when requesting clan info `,
       ),
@@ -101,7 +101,7 @@ var D = new (class {
     return (
       this.LazyInit(),
       (e = T(e)),
-      y(e != 0, `LoadOGGClanInfoForAppID called with appid of zero`),
+      _(e != 0, `LoadOGGClanInfoForAppID called with appid of zero`),
       e == 0 ? null : u(e, this.m_queryClient).catch(() => null)
     );
   }
@@ -123,7 +123,7 @@ var D = new (class {
   }
   GetClanSteamIDForAppID(e) {
     let t = l(T(e), this.ReadCache());
-    return t ? h.InitFromClanID(t.clanAccountID, g.EUNIVERSE) : void 0;
+    return t ? g.InitFromClanID(t.clanAccountID, b.EUNIVERSE) : void 0;
   }
   GetClanVanityForAppID(e) {
     return l(T(e), this.ReadCache())?.vanity_url;
@@ -139,7 +139,7 @@ var D = new (class {
   }
   GetClanInfoByClanAccountID(e) {
     return (
-      y(
+      _(
         !!e,
         `Unepxected clanid when requesting information. GetClanInfoByClanAccountID `,
       ),
@@ -151,14 +151,14 @@ var D = new (class {
     if (t) return t.GetCreatorHomeURL(`developer`);
     let n = this.GetClanInfoByClanAccountID(e.GetAccountID());
     return (
-      g.COMMUNITY_BASE_URL +
+      b.COMMUNITY_BASE_URL +
       (n.vanity_url
         ? `groups/` + n.vanity_url
         : `gid/` + e.ConvertTo64BitString())
     );
   }
 })();
-b(`g_ClanStore`, D);
+h(`g_ClanStore`, D);
 function O() {
   let e = i();
   return (C(e), e);

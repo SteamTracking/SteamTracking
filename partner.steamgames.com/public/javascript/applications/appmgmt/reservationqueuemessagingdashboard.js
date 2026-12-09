@@ -24,12 +24,12 @@ import {
   l as b,
   nn as x,
 } from "./chunk~1fa4b8f2ff.js";
-import { c as S, l as C, s as w, t as T } from "./chunk~428594b857.js";
-import { r as ee, t as te } from "./chunk~70c16cc80c.js";
-import { t as E } from "./chunk~726542bc75.js";
+import { c as ee, l as S, s as te, t as C } from "./chunk~428594b857.js";
+import { t as w } from "./chunk~726542bc75.js";
 import "./chunk~8681f5c764.js";
-import { t as D } from "./chunk~c55709d290.js";
-import { r as O, t as k } from "./chunk~8ceeb46076.js";
+import { t as T } from "./chunk~c55709d290.js";
+import { r as E, t as D } from "./chunk~8ceeb46076.js";
+import { r as O, t as k } from "./chunk~70c16cc80c.js";
 import { o as A } from "./chunk~2f8c67b4de.js";
 import { n as j } from "./chunk~0111fcd096.js";
 import { n as M, t as N } from "./chunk~95ecbf576c.js";
@@ -69,7 +69,7 @@ function W(e) {
       : a &&
         o &&
         !o.position_is_waitlist &&
-        ((c = k.Localize(`#Reservation_Join_Waitlist_Cancel_Reservation`)),
+        ((c = D.Localize(`#Reservation_Join_Waitlist_Cancel_Reservation`)),
         (l = !0)),
     !t || !n || l)
   )
@@ -175,7 +175,7 @@ function K(e) {
     ? (0, V.jsxs)(V.Fragment, {
         children: [
           t,
-          (0, V.jsx)(O, {
+          (0, V.jsx)(E, {
             url: n,
             className: G,
             children: _.Localize(`#Button_Learn`),
@@ -238,7 +238,7 @@ var Y = class e {
       this.GetProductListChangeCallback().Dispatch(this.GetAllProducts()));
   }
   async SetPositionMessages(e) {
-    let t = c.Init(S);
+    let t = c.Init(ee);
     if (e.length == 0)
       return (
         console.log(
@@ -256,7 +256,7 @@ var Y = class e {
     });
     let n = null;
     try {
-      let r = await C.SetReservationPositionMessage(
+      let r = await S.SetReservationPositionMessage(
         this.m_steamInterface.GetServiceTransport(),
         t,
       );
@@ -284,9 +284,9 @@ var Y = class e {
           !0
         );
       }
-      n = D(r);
+      n = T(r);
     } catch (e) {
-      n = D(e);
+      n = T(e);
     }
     return (
       console.error(
@@ -298,13 +298,13 @@ var Y = class e {
     );
   }
   async DeletePositionMessage(e) {
-    let t = c.Init(T);
+    let t = c.Init(C);
     (t.Body().set_edistributor(e.edistributor),
       t.Body().set_product_identifier(e.product_identifier),
       t.Body().set_start_queue_position(e.start_queue_position));
     let n = null;
     try {
-      let r = await C.DeleteReservationPositionMessage(
+      let r = await S.DeleteReservationPositionMessage(
         this.m_steamInterface.GetServiceTransport(),
         t,
       );
@@ -322,9 +322,9 @@ var Y = class e {
           !0
         );
       }
-      n = D(r);
+      n = T(r);
     } catch (e) {
-      n = D(e);
+      n = T(e);
     }
     return (
       console.error(
@@ -336,8 +336,8 @@ var Y = class e {
     );
   }
   async ReloadReservationPositionMessages() {
-    let e = c.Init(w);
-    return await C.ReloadAllReservationPositionMessages(
+    let e = c.Init(te);
+    return await S.ReloadAllReservationPositionMessages(
       this.m_steamInterface.GetServiceTransport(),
       e,
     );
@@ -351,7 +351,7 @@ var Y = class e {
   }
   constructor() {}
   Init() {
-    this.m_steamInterface = te(new ee(o.WEBAPI_BASE_URL));
+    this.m_steamInterface = k(new O(o.WEBAPI_BASE_URL));
     let e = n(`reservation_queue_position_messages`, `application_config`);
     this.ValidateInputDefault(e) &&
       (e.map((e) => {
@@ -583,7 +583,7 @@ function _e(e) {
   let { positionMsg: t } = e;
   return (0, V.jsxs)(`tr`, {
     children: [
-      (0, V.jsx)(`td`, { children: E(t.start_queue_position) }),
+      (0, V.jsx)(`td`, { children: w(t.start_queue_position) }),
       (0, V.jsx)(`td`, { children: m(t.rtime_estimated_notification) }),
       (0, V.jsx)(`td`, {
         children: (0, V.jsx)(W, {
@@ -690,7 +690,7 @@ function $(e) {
 function ve(e) {
   let { positionMsg: t, closeModal: n } = e,
     { fnDeletePositionMessage: r } = Z(),
-    i = `Delete Queue Position ${E(t.start_queue_position)}`,
+    i = `Delete Queue Position ${w(t.start_queue_position)}`,
     a = M();
   return a.bLoading
     ? (0, V.jsx)(N, { state: a, strDialogTitle: i, closeModal: n })

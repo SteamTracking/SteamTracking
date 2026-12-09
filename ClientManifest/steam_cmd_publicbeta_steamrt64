@@ -1,6 +1,6 @@
 "steamrt64"
 {
-	"version"		"1796258016"
+	"version"		"1796774824"
 	"steamcmd_public_all"
 	{
 		"file"		"steamcmd_public_all.zip.ccb216420028dee689e89677c4064ffda6b75439"
@@ -9,35 +9,35 @@
 	}
 	"steamcmd_bins_steamrt64"
 	{
-		"file"		"steamcmd_bins_steamrt64.zip.6a15741102aa2aba86f17a6902ac27147f72b4fa"
-		"size"		"44827022"
-		"sha2"		"14fea3dd5a717005642e0c532f8b72f5d280b50b9b8f457c7c17f4c8f0af67fc"
-		"zipvz"		"steamcmd_bins_steamrt64.zip.vz.c3fc5f1b2aacb1ebf784b37467e636c208c55a4e_27833221"
-		"sha2vz"		"f5e9865bb12b9a1af824510aa01f6d617135b95bc607a1ee53f9a7ac53ef251e"
+		"file"		"steamcmd_bins_steamrt64.zip.3b888509972e12942ce9666c98e434b228659608"
+		"size"		"48204058"
+		"sha2"		"77a0cebaa572d41b722a035f66c027cdab3a82273ccab0238f96edaadf47cfea"
+		"zipvz"		"steamcmd_bins_steamrt64.zip.vz.4bf040fcb4f08ee7c160483900aaac83c22c2c67_29639301"
+		"sha2vz"		"95512dbed6bab1aca9b8f99de805bf6878442e4bc1f08b83cbbf5d58bb670387"
 	}
 	"steamcmd_siteserverui_steamrt64"
 	{
-		"file"		"steamcmd_siteserverui_steamrt64.zip.588f6225107b92e3d31a3a5bcc1a7c9622523a33"
-		"size"		"16235423"
-		"sha2"		"a2a3b42bee2d5bdca49c3a914f2c6c1394780885238aa4a67120cb6640c2c233"
-		"zipvz"		"steamcmd_siteserverui_steamrt64.zip.vz.280c2d4772c9e02655d3351a16b03ad7fa867d25_11237667"
-		"sha2vz"		"fff3344955687b82ac6a08497201f7acf4b2f8f09845b8e1e9fde134cc370edf"
+		"file"		"steamcmd_siteserverui_steamrt64.zip.4ddbef690d2f677ca2ef85e9484831fbe5a6f8bb"
+		"size"		"16235428"
+		"sha2"		"da730f8c9736d772d823049324110f61cdc8d85b548c1c9dbd65ac78213d55bd"
+		"zipvz"		"steamcmd_siteserverui_steamrt64.zip.vz.b4344d459aaf8ca0f41a089d99379f0ae285f32c_11235855"
+		"sha2vz"		"9d5cd3e32aa0c7a520a19756380757f932a9b423515c6cd9fbebe8e7068c1e2c"
 	}
 	"steamcmd_steamrt64"
 	{
-		"file"		"steamcmd_steamrt64.zip.47f86e290de8fb37ce408dbb2aeccc74e3eb313b"
-		"size"		"8661259"
-		"sha2"		"a4264e882638bf6db45984f0f3484c8051e36317fd9e6628a2714a3b384d155c"
-		"zipvz"		"steamcmd_steamrt64.zip.vz.a3fde55afed768d60d1906430450d298e63db199_6359583"
-		"sha2vz"		"86aac4e9c9de4bdc1adf44c1d098bd07fc3e7cd1b6d9890e7b1474a137383c16"
+		"file"		"steamcmd_steamrt64.zip.3f98a577bad75598de1e707a6924f41996356746"
+		"size"		"10356009"
+		"sha2"		"c9014218fad6aaafbb792d46f4c768dcbc211850c56988178c8906c63fba532e"
+		"zipvz"		"steamcmd_steamrt64.zip.vz.ce74b2f8d6f24ab479d862e265de9dfc34696438_7569933"
+		"sha2vz"		"51e47e01acdcd8dc619a4692e9d7007e16d86336ef584e8c7fab35a35b63741d"
 		"IsBootstrapperPackage"		"1"
 	}
 }
 "kvsign2"
 {
-	"steamrt64"		"846a91a800830667c58446d01f7840f6d5893112e425d5be3538497cad25163006b20832d72b84484d531161d7aed81700dd0afdede3898d23fb433fc6d0cd01"
+	"steamrt64"		"1f778a9686bc96c814bd0de24c750ac286d5e700b1378fa7ca21656db7404aa88d9103bf59fb1ed910f637e283e0ce933986084479951b8de933858fb9477106"
 }
 "kvsignatures"
 {
-	"steamrt64"		"5badcb5302fd24cf12e381c3391c691dc644d036c56add0e8467b5493565920c1c380055e630665ac83379c2665b1fb84f701e9a668bd1f3fa56123760c00ceb0e4794fdd3f1e449392e51a22579258643d414cfbdbd6a1184b6bd10141e0c1541a7e77fe18c641ce3b732a6a6325ca2d00cbc7b65873a1106e20094f72ed25d"
+	"steamrt64"		"1a9bca132a67ca1ac33367852b76fc7ff04270584993d4de2b9dfaab6fc5715d4de98d8683337d2e2168f8080a2ae4b99336aba136c0b988e836e9221933743139d613beff4ae765d4656ea838202bcebd62b20659740a05b750282d4986d4254cb85f0f21c16137f3eae0211b2191433b179e34a779424194741c05535df7a5"
 }

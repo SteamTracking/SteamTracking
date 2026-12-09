@@ -177,6 +177,9 @@ var _ = {
     GetBaseURL() {
       return `${_.CLAN_CDN_ASSET_URL}images/`;
     },
+    GetPageImageURL(_, _) {
+      return `${this.GetBaseURL()}${_}/${encodeURIComponent(_)}`;
+    },
     GetBaseURLV2() {
       return `${_.CLAN_CDN_ASSET_URL}locimages/`;
     },
@@ -342,9 +345,7 @@ var _ = {
   _ = 39049601,
   _ = 45479024,
   _ = 41316928,
-  _ = 4397053,
-  _ = 45559995,
-  _ = 45902273;
+  _ = 4397053;
 function _(_, _, _) {
   return _ == 45559995
     ? `charts/topnewreleases/${_}`
@@ -2292,11 +2293,6 @@ var _ = (function (_) {
       _
     );
   })({}),
-  _ = (function (_) {
-    return (
-      (_.Summary = `summary`), (_.SummaryLargeImage = `summary_large_image`), _
-    );
-  })({}),
   _ = {
     enable_search: !0,
     tabs: [`all_released`, `popularpurchased`, `all_upcoming`, `discounted`],
@@ -2541,7 +2537,7 @@ var _ = [
     postTime = void 0;
     visibility_state = 0;
     broadcaster = void 0;
-    jsondata = _;
+    jsondata = structuredClone(_);
     nCommentCount = 0;
     nVotesUp = 0;
     nVotesDown = 0;
@@ -3150,6 +3146,13 @@ var _ = [
     BIsCreatorHomeSaleLanding() {
       return !!this.jsondata.creator_home_sale_landing;
     }
+    GetCreatorHomeFilterListIDs() {
+      return this.jsondata.sale_creator_home_filter_listids
+        ? this.jsondata.sale_creator_home_filter_listids
+        : this.jsondata.sale_creator_home_filter_listid
+          ? [this.jsondata.sale_creator_home_filter_listid]
+          : [];
+    }
     BHasSaleVanity() {
       return !!this.jsondata.bSaleEnabled && !!this.jsondata.sale_vanity_id;
     }
@@ -3592,7 +3595,7 @@ var _ = [
   _([_], _.prototype, `postTime`, void 0),
   _([_], _.prototype, `visibility_state`, void 0),
   _([_], _.prototype, `broadcaster`, void 0),
-  _([_], _.prototype, `jsondata`, void 0),
+  _([_.ref], _.prototype, `jsondata`, void 0),
   _([_], _.prototype, `nCommentCount`, void 0),
   _([_], _.prototype, `nVotesUp`, void 0),
   _([_], _.prototype, `nVotesDown`, void 0),

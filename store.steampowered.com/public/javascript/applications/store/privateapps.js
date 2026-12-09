@@ -4,28 +4,28 @@
 import { o as e } from "./chunk~f025431ab0.js";
 import { Nt as t, at as n, ot as r, ut as i } from "./chunk~01cfc309bf.js";
 import {
-  $x as a,
-  Cy as o,
-  Ey as s,
-  Nx as c,
-  Px as l,
-  SS as u,
-  _S as d,
-  bS as f,
-  gS as p,
-  hS as m,
-  sx as h,
-  ux as g,
-  vS as _,
-  xS as v,
-  yS as y,
+  Ax as a,
+  Sy as o,
+  Ty as s,
+  Yx as c,
+  _S as l,
+  dS as u,
+  fS as d,
+  gS as f,
+  hS as p,
+  kx as m,
+  mS as h,
+  ox as g,
+  pS as _,
+  rx as v,
+  vS as y,
 } from "./main.js";
 var b = e(t(), 1),
   x = class e extends b.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.appids || m(e.M()),
+        e.prototype.appids || u(e.M()),
         b.Message.initialize(this, t, 0, -1, [1], null));
     }
     static sm_m;
@@ -39,9 +39,9 @@ var b = e(t(), 1),
               n: 1,
               r: !0,
               q: !0,
-              br: _.readInt32,
-              pbr: _.readPackedInt32,
-              bw: u.writeRepeatedInt32,
+              br: h.readInt32,
+              pbr: h.readPackedInt32,
+              bw: y.writeRepeatedInt32,
             },
           },
         }),
@@ -49,16 +49,16 @@ var b = e(t(), 1),
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= y(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= p(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return v(e.M(), t, n);
+      return l(e.M(), t, n);
     }
     static fromObject(t) {
-      return d(e.M(), t);
+      return _(e.M(), t);
     }
     static deserializeBinary(t) {
       let n = new b.BinaryReader(t),
@@ -66,7 +66,7 @@ var b = e(t(), 1),
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return p(e.MBF(), t, n);
+      return d(e.MBF(), t, n);
     }
     serializeBinary() {
       var t = new b.BinaryWriter();
@@ -87,7 +87,7 @@ var b = e(t(), 1),
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.appids || m(e.M()),
+        e.prototype.appids || u(e.M()),
         b.Message.initialize(this, t, 0, -1, [1], null));
     }
     static sm_m;
@@ -101,27 +101,27 @@ var b = e(t(), 1),
               n: 1,
               r: !0,
               q: !0,
-              br: _.readInt32,
-              pbr: _.readPackedInt32,
-              bw: u.writeRepeatedInt32,
+              br: h.readInt32,
+              pbr: h.readPackedInt32,
+              bw: y.writeRepeatedInt32,
             },
-            private: { n: 2, br: _.readBool, bw: u.writeBool },
+            private: { n: 2, br: h.readBool, bw: y.writeBool },
           },
         }),
         e.sm_m
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= y(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= p(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return v(e.M(), t, n);
+      return l(e.M(), t, n);
     }
     static fromObject(t) {
-      return d(e.M(), t);
+      return _(e.M(), t);
     }
     static deserializeBinary(t) {
       let n = new b.BinaryReader(t),
@@ -129,7 +129,7 @@ var b = e(t(), 1),
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return p(e.MBF(), t, n);
+      return d(e.MBF(), t, n);
     }
     serializeBinary() {
       var t = new b.BinaryWriter();
@@ -220,7 +220,7 @@ var b = e(t(), 1),
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.private_apps || m(e.M()),
+        e.prototype.private_apps || u(e.M()),
         b.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
@@ -232,16 +232,16 @@ var b = e(t(), 1),
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= y(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= p(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return v(e.M(), t, n);
+      return l(e.M(), t, n);
     }
     static fromObject(t) {
-      return d(e.M(), t);
+      return _(e.M(), t);
     }
     static deserializeBinary(t) {
       let n = new b.BinaryReader(t),
@@ -249,7 +249,7 @@ var b = e(t(), 1),
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return p(e.MBF(), t, n);
+      return d(e.MBF(), t, n);
     }
     serializeBinary() {
       var t = new b.BinaryWriter();
@@ -270,7 +270,7 @@ var b = e(t(), 1),
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.private_apps || m(e.M()),
+        e.prototype.private_apps || u(e.M()),
         b.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
@@ -282,16 +282,16 @@ var b = e(t(), 1),
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= y(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= p(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return v(e.M(), t, n);
+      return l(e.M(), t, n);
     }
     static fromObject(t) {
-      return d(e.M(), t);
+      return _(e.M(), t);
     }
     static deserializeBinary(t) {
       let n = new b.BinaryReader(t),
@@ -299,7 +299,7 @@ var b = e(t(), 1),
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return p(e.MBF(), t, n);
+      return d(e.MBF(), t, n);
     }
     serializeBinary() {
       var t = new b.BinaryWriter();
@@ -319,14 +319,14 @@ var b = e(t(), 1),
   D;
 (function (e) {
   function t(e, t, n) {
-    return e.SendMsg(`AccountPrivateApps.ToggleAppPrivacy#1`, l(S, t, n), C, {
+    return e.SendMsg(`AccountPrivateApps.ToggleAppPrivacy#1`, a(S, t, n), C, {
       ePrivilege: 1,
       rgBrowserAPISites: [`all`],
     });
   }
   e.ToggleAppPrivacy = t;
   function n(e, t, n) {
-    return e.SendMsg(`AccountPrivateApps.GetPrivateAppList#1`, l(w, t, n), T, {
+    return e.SendMsg(`AccountPrivateApps.GetPrivateAppList#1`, a(w, t, n), T, {
       bConstMethod: !0,
       ePrivilege: 1,
       rgBrowserAPISites: [`all`],
@@ -345,7 +345,7 @@ function k() {
   return `PrivateApps_` + g.accountid;
 }
 function A() {
-  return h.IN_STEAMUI;
+  return v.IN_STEAMUI;
 }
 async function j(e) {
   let t = k();
@@ -359,7 +359,7 @@ async function M(e, t) {
     let t = Error(
       `WritePrivateAppsToLocalCache failed with result ${e?.result}, ${e?.message}`,
     );
-    (a().ReportError(t, { bIncludeMessageInIdentifier: !0 }), console.warn(t));
+    (c().ReportError(t, { bIncludeMessageInIdentifier: !0 }), console.warn(t));
   }
 }
 var N = [`AccountPrivateApps`];
@@ -370,7 +370,7 @@ function P(e) {
     queryFn: async () => {
       let e;
       r && (e = await j(n));
-      let i = c.Init(w),
+      let i = m.Init(w),
         a = await D.GetPrivateAppList(t, i);
       if (!a.BSuccess()) {
         if (e) return new Set(e);
@@ -423,7 +423,7 @@ function R() {
   });
 }
 async function z(e, t, n) {
-  let r = c.Init(S);
+  let r = m.Init(S);
   (r.Body().set_appids(t.slice()), r.Body().set_private(n));
   let i = await D.ToggleAppPrivacy(e, r);
   if (!i.BSuccess()) throw i.GetErrorMessage();

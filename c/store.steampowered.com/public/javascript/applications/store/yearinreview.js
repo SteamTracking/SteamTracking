@@ -113,6 +113,7 @@ import {
   _,
 } from "./chunk~6b8ddcaac8.js";
 import { _, _, _, _ } from "./chunk~4eed35ad1f.js";
+import { _ } from "./chunk~f0141d9521.js";
 import { _ } from "./chunk~4c13037b22.js";
 import { _, _ } from "./chunk~5adf866415.js";
 import { _ } from "./chunk~684e72ad45.js";
@@ -555,11 +556,15 @@ import {
   _,
   _,
   _,
+  _,
+  _,
+  _,
 } from "./main.js";
 import { _ } from "./chunk~ec93a260ba.js";
 import { _ } from "./chunk~65da1d3223.js";
 import { _ } from "./chunk~d7992cfd18.js";
 import {
+  _,
   _,
   _,
   _,
@@ -8043,11 +8048,52 @@ function _(_) {
     ..._,
   });
 }
-var _ = `ljyoG-DmAzQ-`,
+var _ = `dA0EMQ-8t3w-`,
+  _ = `ljyoG-DmAzQ-`,
   _ = `lZEi3h4e520-`,
   _ = `DCmcOlBUfIY-`,
   _ = `JOlv77xMG8U-`,
   _ = `wupAQDRU0Oc-`;
+function _(_) {
+  let [_, _] = _.useState(),
+    _ = _.useRef(null),
+    _ = _({
+      onIntersectionChange: (_) => {
+        ((_.current = _.target), _(_.isIntersecting));
+      },
+    });
+  return (
+    _.useEffect(() => {
+      _ && _.current && _?.(_.current);
+    }, [_, _]),
+    [_, _ === !1]
+  );
+}
+var _ = 1,
+  _ = 0.5;
+function _(_) {
+  let _ = _.ownerDocument.defaultView,
+    _ = _.getBoundingClientRect(),
+    _ = (_.left + (_?.scrollX ?? 0)) * _ + (_.top + (_?.scrollY ?? 0)) * _;
+  for (let _ of _.getAnimations({
+    subtree: !0,
+  }))
+    _.startTime = _;
+}
+function _(_) {
+  let { maskURL: _ } = _;
+  return (0, _.jsx)(`span`, {
+    className: _,
+    style: {
+      maskImage: _,
+      WebkitMaskImage: _,
+    },
+    "aria-hidden": `true`,
+    children: (0, _.jsx)(`span`, {
+      className: _,
+    }),
+  });
+}
 function _(_) {
   let {
       complete: _,
@@ -8062,7 +8108,8 @@ function _(_) {
       className: _,
     } = _,
     _ = _ == `36` ? `${_}px` : _,
-    _ = Math.min(_, _, 3);
+    _ = Math.min(_, _, 3),
+    [_, _] = _(_);
   return (0, _.jsxs)(_, {
     direction: `row`,
     gap: `0`,
@@ -8078,24 +8125,30 @@ function _(_) {
           children: _,
         }),
       (0, _.jsxs)(`span`, {
-        className: _(_, _ && `TXcYUD1Db2M-`),
+        ref: _ || _ ? _ : void 0,
+        className: _(_, _ && `TXcYUD1Db2M-`, _ && `EO76OCxtjTs-`),
         style: {
           "--award-base": _,
         },
         children: [
           Array.from(Array(_).keys()).map((_) =>
-            (0, _.jsx)(
+            (0, _.jsxs)(
               `span`,
               {
                 className: _(_, _ > 0 && `TktgU7I-jzo-`, _),
                 style: {
                   "--shine-index": _,
                 },
-                children: (0, _.jsx)(_, {
-                  dlc: _,
-                  cutout: _[_],
-                  shineClassName: _ ? _ : void 0,
-                }),
+                children: [
+                  (0, _.jsx)(_, {
+                    dlc: _,
+                    cutout: _[_],
+                  }),
+                  _ &&
+                    (0, _.jsx)(_, {
+                      maskURL: _[_],
+                    }),
+                ],
               },
               _,
             ),
@@ -8123,10 +8176,11 @@ function _() {
         "--sparkle-size": `${_}px`,
       };
       return (0, _.jsx)(
-        _,
+        `span`,
         {
           style: _,
           className: _,
+          children: (0, _.jsx)(_, {}),
         },
         _,
       );
@@ -8144,12 +8198,18 @@ var _ = [
       overlap: 0.3,
     },
   ],
+  _ = _.map((_) => _(_)),
   _ = `JEcKIoiDF1c-`,
   _ = `cHkd0vy4qdI-`,
   _ = `aQmSpTkc5b0-`,
   _ = `ZvuxYwpaHpc-`,
+  _ = `ChP9iONK1h8-`,
+  _ = `MJcZbNRa6Zg-`,
   _ = `-NULgSsRwxc-`,
   _ = `hIS1tSDMJJc-`,
+  _ = `hfTc0l8oIC8-`,
+  _ = `ohiD2hb79hE-`,
+  _ = `BQDOCbGTL-s-`,
   _ = `blue-8`,
   _ = `plum-10`,
   _ = _;
@@ -8159,65 +8219,77 @@ function _(_) {
   if (_.length == 0) return null;
   let _ = _ * _,
     _ = _ * _,
-    _ = Array.from(
-      {
-        length: _ * _,
-      },
-      (_, _) => _[_ % _.length],
-    );
+    _ = [];
+  for (let _ = -1; _ <= _; _++)
+    for (let _ = -1; _ <= _; _++) {
+      let _ = ((_ + _) % _) * _ + ((_ + _) % _);
+      _.push({
+        icon: _[_ % _.length],
+        column: _,
+        row: _,
+      });
+    }
   return (0, _.jsx)(`div`, {
     className: _,
     style: {
       "--tile-width": `${_}px`,
     },
-    children: (0, _.jsxs)(`svg`, {
+    children: (0, _.jsx)(`div`, {
       className: _,
-      "aria-hidden": `true`,
-      children: [
-        (0, _.jsx)(`defs`, {
-          children: (0, _.jsx)(`pattern`, {
-            _: _,
-            patternUnits: `userSpaceOnUse`,
-            width: _,
-            height: _,
-            children: _.map((_, _) =>
-              (0, _.jsx)(
-                `image`,
-                {
-                  href: _,
-                  _: (_ % _) * _,
-                  _: Math.floor(_ / _) * _,
-                  width: _,
-                  height: _,
-                },
-                _,
-              ),
-            ),
+      children: (0, _.jsxs)(`svg`, {
+        className: _,
+        "aria-hidden": `true`,
+        children: [
+          (0, _.jsx)(`defs`, {
+            children: (0, _.jsx)(`pattern`, {
+              _: _,
+              patternUnits: `userSpaceOnUse`,
+              width: _,
+              height: _,
+              children: (0, _.jsx)(`g`, {
+                className: _,
+                children: _.map(({ icon: _, column: _, row: _ }, _) =>
+                  (0, _.jsx)(
+                    `image`,
+                    {
+                      href: _,
+                      _: _ * _,
+                      _: _ * _,
+                      width: _,
+                      height: _,
+                    },
+                    _,
+                  ),
+                ),
+              }),
+            }),
           }),
-        }),
-        (0, _.jsx)(`rect`, {
-          width: `100%`,
-          height: `100%`,
-          fill: `url("#${_}")`,
-        }),
-      ],
+          (0, _.jsx)(`rect`, {
+            width: `100%`,
+            height: `100%`,
+            fill: `url("#${_}")`,
+          }),
+        ],
+      }),
     }),
   });
 }
 function _(_) {
   let {
-    icons: _,
-    noStars: _ = !1,
-    className: _,
-    background: _,
-    dlcRatio: _,
-    rows: _ = 7,
-    columns: _ = 10,
-    iconSize: _ = 64,
-    starCount: _ = 20,
-  } = _;
+      icons: _,
+      noStars: _ = !1,
+      className: _,
+      background: _,
+      dlcRatio: _,
+      rows: _ = 7,
+      columns: _ = 10,
+      iconSize: _ = 64,
+      starCount: _ = 20,
+    } = _,
+    [_, _] = _();
   return (0, _.jsxs)(_, {
-    className: _(_, _),
+    ref: _,
+    className: _(_, _ && `lzG-KPkGGwc-`, _),
     background: _,
     children: [
       (0, _.jsx)(_, {
@@ -8269,12 +8341,19 @@ function _(_) {
       "--scale": `${_}`,
       "--jitter": `${_}`,
     };
-  return (0, _.jsx)(_, {
+  return (0, _.jsx)(`div`, {
     style: _,
     className: _,
-    width: `16`,
-    height: `16`,
-    fill: `var(--color-${_})`,
+    children: (0, _.jsx)(`div`, {
+      className: _,
+      children: (0, _.jsx)(`div`, {
+        className: _,
+        children: (0, _.jsx)(_, {
+          className: _,
+          fill: `var(--color-${_})`,
+        }),
+      }),
+    }),
   });
 }
 var _ = {
@@ -8782,6 +8861,9 @@ function _(_, _) {
       break;
     case `windows`:
       _ = (_) => !_.demo && !_.playtest && _.played_windows;
+      break;
+    case `steam_machine`:
+      _ = (_) => !_.demo && !_.playtest && _.played_steam_machine;
       break;
     case `demo`:
       _ = (_) => !!_.demo;
@@ -9326,10 +9408,6 @@ function _(_) {
     return _;
   }, [_]);
 }
-function _(_) {
-  let { data: _ } = _(_);
-  return _?.groups.reduce((_, _) => _ + _.achievements.length, 0) ?? 0;
-}
 async function _(_, _, _, _) {
   let _ = await _.GetUserYearScreenshots(_, {
     steamid: _,
@@ -9424,6 +9502,27 @@ function _(_, _, _, _) {
 function _(_, _, _) {
   return _(_(_(), _, _, _));
 }
+function _(_) {
+  let _ = _();
+  return _({
+    queryKey: [`YIR`, `communityappname`, _, _.LANGUAGE],
+    queryFn: async () => {
+      let _ = await _.GetApps(_, {
+        appids: [_],
+        language: _(_.LANGUAGE),
+      });
+      if (_.GetEResult() != 1)
+        throw `Load app name failed: ${_.GetErrorMessage()}`;
+      return (
+        _.Body()
+          .toObject()
+          .apps?.find((_) => _.appid === _)?.name || null
+      );
+    },
+    staleTime: 1 / 0,
+    enabled: !!_,
+  });
+}
 var _ = _.createContext(void 0);
 function _() {
   let _ = _.useContext(_);
@@ -9439,19 +9538,29 @@ function _(_) {
         }
       : void 0,
     { data: _, isLoading: _ } = _(_),
-    { data: _, isLoading: _ } = _(_);
+    { data: _, isLoading: _ } = _(_),
+    _ = !!_ && !_.name,
+    { data: _, isLoading: _ } = _(_ ? _ : void 0);
   return {
     item: _.useMemo(
       () =>
-        _(_)
+        _ && _ && _
           ? {
-              info: _,
+              info: {
+                ..._,
+                name: _,
+              },
               assets: _ ?? null,
             }
-          : void 0,
-      [_, _],
+          : _(_)
+            ? {
+                info: _,
+                assets: _ ?? null,
+              }
+            : void 0,
+      [_, _, _, _],
     ),
-    bLoading: _ || _,
+    bLoading: _ || _ || _,
   };
 }
 function _(_, _ = !1) {
@@ -9778,11 +9887,81 @@ async function _(_) {
   if (_[_]) return await _[_]();
 }
 var _ = _(_),
+  _ = {};
+((_.arabic = () =>
+  _(() => import(`./chunk~d804f6dcda.js`), [], import.meta.url)),
+  (_.brazilian = () =>
+    _(() => import(`./chunk~4191d5af62.js`), [], import.meta.url)),
+  (_.bulgarian = () =>
+    _(() => import(`./chunk~2f04021a68.js`), [], import.meta.url)),
+  (_.czech = () =>
+    _(() => import(`./chunk~f5f12ca446.js`), [], import.meta.url)),
+  (_.danish = () =>
+    _(() => import(`./chunk~fb54908928.js`), [], import.meta.url)),
+  (_.dutch = () =>
+    _(() => import(`./chunk~9bb7ccbc76.js`), [], import.meta.url)),
+  (_.english = () =>
+    _(() => import(`./chunk~b9d62fbd7e.js`), [], import.meta.url)),
+  (_.finnish = () =>
+    _(() => import(`./chunk~3fbbf629ec.js`), [], import.meta.url)),
+  (_.french = () =>
+    _(() => import(`./chunk~b43160e2ca.js`), [], import.meta.url)),
+  (_.german = () =>
+    _(() => import(`./chunk~dbedd3f76b.js`), [], import.meta.url)),
+  (_.greek = () =>
+    _(() => import(`./chunk~7605dc34ec.js`), [], import.meta.url)),
+  (_.hungarian = () =>
+    _(() => import(`./chunk~c3780ed3cf.js`), [], import.meta.url)),
+  (_.indonesian = () =>
+    _(() => import(`./chunk~d3ef075754.js`), [], import.meta.url)),
+  (_.italian = () =>
+    _(() => import(`./chunk~171f769ac5.js`), [], import.meta.url)),
+  (_.japanese = () =>
+    _(() => import(`./chunk~75fb08c344.js`), [], import.meta.url)),
+  (_.koreana = () =>
+    _(() => import(`./chunk~e3bd2e0604.js`), [], import.meta.url)),
+  (_.latam = () =>
+    _(() => import(`./chunk~8a2a6de143.js`), [], import.meta.url)),
+  (_.malay = () =>
+    _(() => import(`./chunk~a2b83447c5.js`), [], import.meta.url)),
+  (_.norwegian = () =>
+    _(() => import(`./chunk~cb0302e1b8.js`), [], import.meta.url)),
+  (_.polish = () =>
+    _(() => import(`./chunk~26cf88962b.js`), [], import.meta.url)),
+  (_.portuguese = () =>
+    _(() => import(`./chunk~e3d5737899.js`), [], import.meta.url)),
+  (_.romanian = () =>
+    _(() => import(`./chunk~c5f1215a51.js`), [], import.meta.url)),
+  (_.russian = () =>
+    _(() => import(`./chunk~6851e38546.js`), [], import.meta.url)),
+  (_.sc_schinese = () =>
+    _(() => import(`./chunk~e4392f2d2a.js`), [], import.meta.url)),
+  (_.schinese = () =>
+    _(() => import(`./chunk~ac186eda3b.js`), [], import.meta.url)),
+  (_.spanish = () =>
+    _(() => import(`./chunk~882a4a42f7.js`), [], import.meta.url)),
+  (_.swedish = () =>
+    _(() => import(`./chunk~4e3aa8bd5d.js`), [], import.meta.url)),
+  (_.tchinese = () =>
+    _(() => import(`./chunk~985042a538.js`), [], import.meta.url)),
+  (_.thai = () =>
+    _(() => import(`./chunk~ee990a53ec.js`), [], import.meta.url)),
+  (_.turkish = () =>
+    _(() => import(`./chunk~1d68991529.js`), [], import.meta.url)),
+  (_.ukrainian = () =>
+    _(() => import(`./chunk~d26c6d9aed.js`), [], import.meta.url)),
+  (_.vietnamese = () =>
+    _(() => import(`./chunk~7f437f8f3d.js`), [], import.meta.url)));
+async function _(_) {
+  if (_[_]) return await _[_]();
+}
+var _ = _(_),
   _ = new Map([
     [2022, _],
     [2023, _],
     [2024, _],
     [2025, _],
+    [2026, _],
   ]);
 function _(_) {
   return _.get(_);
@@ -9792,8 +9971,9 @@ function _() {
     _ = _(_),
     _ = _(_),
     _ = _(_),
+    _ = _(_),
     _ = _(_);
-  return _ && _ && _ && _ && _;
+  return _ && _ && _ && _ && _ && _;
 }
 var _ = new URL(
     `../../../images/applications/store/defaultappimage.png?v=valveisgoodatcaching`,
@@ -9858,6 +10038,7 @@ var _ = new URL(
     StatContainer: () => _,
     StatsGroup: () => _,
     SteamDeckGameCapRow: () => _,
+    SteamMachineGameCapRow: () => _,
     StreakCtn: () => _,
     TimePlayed: () => _,
     Title: () => _,
@@ -9913,6 +10094,7 @@ var _ = new URL(
   _ = `v6qwr186rUA-`,
   _ = `AdwjekHqa-w-`,
   _ = `I9igJfhUSos-`,
+  _ = `iiRocSmBlQM-`,
   _ = `_4mSZbBPxm6s-`,
   _ = `SjRQa1Q12OA-`,
   _ = `onO-DMSltE0-`,
@@ -9985,6 +10167,7 @@ var _ = new URL(
     GamePlayDetails: _,
     SteamDeckGameCapRow: _,
     CapsuleCtn: _,
+    SteamMachineGameCapRow: _,
     Appear: _,
     FirstPlayCtn: _,
     SpecialFlags: _,
@@ -10420,6 +10603,7 @@ var _ = _({
   _ = `_4hgWT24Sdeo-`,
   _ = `_7yIZmyI8qQk-`,
   _ = `omJUDnVgRY4-`,
+  _ = `bAEra0XJfE4-`,
   _ = `wqTsvDkdQRg-`,
   _ = `HJLVd81kwnI-`,
   _ = `TwAc8u5RE4g-`,
@@ -10443,6 +10627,7 @@ var _ = _({
     Deck: _,
     CapRow: _,
     PlatformContentsCtn: _,
+    SteamMachine: _,
     _: _,
     SectionTitle: _,
     BackgroundImage: _,
@@ -11499,14 +11684,21 @@ function _(_) {
     _ = _(),
     _ = _(_.indexOf(_.appid), _),
     { item: _, bLoading: _ } = _(_.appid),
+    _ = _?.info.name || void 0,
     { item: _, bLoading: _ } = _(_.group?.dlcappid || void 0),
     _ = _ || _,
-    _ = _(_?.assets, `header`, `small_capsule`),
-    _ = _(_?.assets, `header`, `small_capsule`),
+    _ = _.useMemo(
+      () =>
+        [_?.assets, _?.assets]
+          .flatMap((_) => [_(_, `header`), _(_, `small_capsule`)])
+          .filter((_) => !!_),
+      [_, _],
+    ),
+    _ = _.join(`|`),
     [_, _] = _.useState(),
-    _ = [_, _].find((_) => _ && _ !== _),
-    _ = (_ && _ === _ ? void 0 : _?.info.name) ?? _?.info.name,
-    _ = _.groupid === 0 && (_ || _?.info.name) ? _?.info.name : _.group?.name;
+    _ = _.length > 0 && _ !== _,
+    _ = _?.info.name ?? _,
+    _ = _.groupid === 0 && (_ || _) ? _ : _.group?.name;
   return (0, _.jsxs)(_, {
     className: _,
     onActivate: _,
@@ -11515,10 +11707,10 @@ function _(_) {
         className: _,
         children: [
           _ &&
-            (0, _.jsx)(`img`, {
+            (0, _.jsx)(_, {
               loading: `lazy`,
-              src: _,
-              alt: _ ?? ``,
+              rgSources: _,
+              strAltText: _ ?? ``,
               onError: () => _(_),
             }),
           !_ &&
@@ -12749,8 +12941,10 @@ function _(_) {
   return `${_.STORE_CDN_URL}public/images/yearinreview/${_}`;
 }
 var _ = `cQe-oob-ixY-`,
+  _ = `-HSFNuNAxB0-`,
   _ = `tv7SmCaHL8c-`,
   _ = `QEvd6eyhjtk-`,
+  _ = `D9ns95UQol0-`,
   _ = `VKJxuXZg9J4-`,
   _ = `_8fQsxmA8PSo-`,
   _ = `UNBAK8TydWc-`,
@@ -12771,36 +12965,43 @@ function _(_) {
           _.windows_playtime_percentagex100 > _ &&
           _.push({
             _: `windows`,
-            name: _.Localize(`#YIR_Platfrom_windows`),
+            name: _.Localize(`#YIR_Platform_windows`),
             value: _.windows_playtime_percentagex100,
           }),
         typeof _.linux_playtime_percentagex100 == `number` &&
           _.linux_playtime_percentagex100 > _ &&
           _.push({
             _: `linux`,
-            name: _.Localize(`#YIR_Platfrom_linux`),
+            name: _.Localize(`#YIR_Platform_linux`),
             value: _.linux_playtime_percentagex100,
           }),
         typeof _.macos_playtime_percentagex100 == `number` &&
           _.macos_playtime_percentagex100 > _ &&
           _.push({
             _: `mac`,
-            name: _.Localize(`#YIR_Platfrom_macos`),
+            name: _.Localize(`#YIR_Platform_macos`),
             value: _.macos_playtime_percentagex100,
           }),
         typeof _.vr_playtime_percentagex100 == `number` &&
           _.vr_playtime_percentagex100 > _ &&
           _.push({
             _: `vr`,
-            name: _.Localize(`#YIR_Platfrom_vr`),
+            name: _.Localize(`#YIR_Platform_vr`),
             value: _.vr_playtime_percentagex100,
           }),
         typeof _.deck_playtime_percentagex100 == `number` &&
           _.deck_playtime_percentagex100 > _ &&
           _.push({
             _: `deck`,
-            name: _.Localize(`#YIR_Platfrom_deck`),
+            name: _.Localize(`#YIR_Platform_deck`),
             value: _.deck_playtime_percentagex100,
+          }),
+        typeof _.steam_machine_playtime_percentagex100 == `number` &&
+          _.steam_machine_playtime_percentagex100 > _ &&
+          _.push({
+            _: `steam_machine`,
+            name: _.Localize(`#YIR_Platform_steam_machine`),
+            value: _.steam_machine_playtime_percentagex100,
           }),
         _
       );
@@ -12812,36 +13013,43 @@ function _(_) {
           _.windows_playtime_percentagex100 > _ &&
           _.push({
             _: `windows`,
-            name: _.Localize(`#YIR_Platfrom_windows`),
+            name: _.Localize(`#YIR_Platform_windows`),
             value: _.filter((_) => _.played_windows).length,
           }),
         typeof _.linux_playtime_percentagex100 == `number` &&
           _.linux_playtime_percentagex100 > _ &&
           _.push({
             _: `linux`,
-            name: _.Localize(`#YIR_Platfrom_linux`),
+            name: _.Localize(`#YIR_Platform_linux`),
             value: _.filter((_) => _.played_linux).length,
           }),
         typeof _.macos_playtime_percentagex100 == `number` &&
           _.macos_playtime_percentagex100 > _ &&
           _.push({
             _: `mac`,
-            name: _.Localize(`#YIR_Platfrom_macos`),
+            name: _.Localize(`#YIR_Platform_macos`),
             value: _.filter((_) => _.played_mac).length,
           }),
         typeof _.vr_playtime_percentagex100 == `number` &&
           _.vr_playtime_percentagex100 > _ &&
           _.push({
             _: `vr`,
-            name: _.Localize(`#YIR_Platfrom_vr`),
+            name: _.Localize(`#YIR_Platform_vr`),
             value: _.filter((_) => _.played_vr).length,
           }),
         typeof _.deck_playtime_percentagex100 == `number` &&
           _.deck_playtime_percentagex100 > _ &&
           _.push({
             _: `deck`,
-            name: _.Localize(`#YIR_Platfrom_deck`),
+            name: _.Localize(`#YIR_Platform_deck`),
             value: _.filter((_) => _.played_deck).length,
+          }),
+        typeof _.steam_machine_playtime_percentagex100 == `number` &&
+          _.steam_machine_playtime_percentagex100 > _ &&
+          _.push({
+            _: `steam_machine`,
+            name: _.Localize(`#YIR_Platform_steam_machine`),
+            value: _.filter((_) => _.played_steam_machine).length,
           }),
         _
       );
@@ -12865,7 +13073,7 @@ function _(_) {
               children: [
                 (0, _.jsx)(`div`, {
                   className: _,
-                  children: _.Localize(`#YIR_Platfrom_playtime`),
+                  children: _.Localize(`#YIR_Platform_playtime`),
                 }),
                 (0, _.jsxs)(_, {
                   responsive: !0,
@@ -12911,7 +13119,7 @@ function _(_) {
               children: [
                 (0, _.jsx)(`div`, {
                   className: _,
-                  children: _.Localize(`#YIR_Platfrom_games`),
+                  children: _.Localize(`#YIR_Platform_games`),
                 }),
                 (0, _.jsxs)(_, {
                   responsive: !0,
@@ -12954,7 +13162,7 @@ function _(_) {
             }),
           ],
         }),
-        (_.bDeck || _.bVR) &&
+        (_.bDeck || _.bSteamMachine || _.bVR) &&
           (0, _.jsx)(`div`, {
             className: (0, _.default)(`jKX9urC1MxY-`, `_2fuIOljIHpg-`),
             children: _(`#YIR_Platform_DiveIn`),
@@ -12981,8 +13189,8 @@ function _(_) {
     return (0, _.jsx)(_, {
       children: _.Localize(
         _ === 1
-          ? `#YIR_Platfrom_gamesplays_tooltip`
-          : `#YIR_Platfrom_gamesplays_tooltip_Plural`,
+          ? `#YIR_Platform_gamesplays_tooltip`
+          : `#YIR_Platform_gamesplays_tooltip_Plural`,
         _(_),
         _,
       ),
@@ -13134,10 +13342,120 @@ function _(_) {
   );
 }
 function _(_) {
+  let { userYearInReview: _ } = _,
+    _ = _.GetRawStats(),
+    _ = _(),
+    {
+      nTotalGames: _,
+      nTotalSessions: _,
+      nTotalPercentage: _,
+    } = (0, _.useMemo)(() => _(_, `steam_machine`), [_]),
+    { rgResults: _ } = (0, _.useMemo)(
+      () => _(_, `steam_machine`, 5, _),
+      [_, _],
+    ),
+    _ = Number(Math.round(_ / 100).toFixed(0)),
+    _ = _(`#YIR_TopGames_steam_machine_new`);
+  _ > 50 && (_ = _(`#YIR_TopGames_steam_machine_mostly`));
+  let _ = (0, _.useRef)(null),
+    _ = _((_) => {
+      _.current &&
+        _.current.style.setProperty(
+          `--contentSize`,
+          `${_.contentRect.width}px`,
+        );
+    }),
+    [_, _] = _.useState(!1),
+    _ = _.useCallback((_) => {
+      _ && _(!0);
+    }, []),
+    _ = (0, _.jsx)(_, {
+      endValue: _,
+      duration: 2e3,
+      startAnimation: _,
+    }),
+    _ = (0, _.jsx)(_, {
+      endValue: _,
+      duration: 2e3,
+      startAnimation: _,
+    });
+  return (0, _.jsxs)(`div`, {
+    className: (0, _.default)(_.PlatformContentsCtn, _),
+    children: [
+      (0, _.jsx)(`div`, {
+        className: (0, _.default)(_.SectionTitle, _),
+        children: _,
+      }),
+      (0, _.jsxs)(`div`, {
+        className: _,
+        ref: _,
+        children: [
+          (0, _.jsxs)(_, {
+            onVisibilityChange: _,
+            className: (0, _.default)(_, _.StatsRow),
+            children: [
+              (0, _.jsxs)(`div`, {
+                className: _.StatBlock,
+                children: [
+                  (0, _.jsx)(`div`, {
+                    className: _.BigNum,
+                    children: _,
+                  }),
+                  (0, _.jsx)(`div`, {
+                    className: _.StatDescription,
+                    children: _.LocalizePlural(`#YIR_NewLine_Games`, _),
+                  }),
+                ],
+              }),
+              (0, _.jsxs)(`div`, {
+                className: _.StatBlock,
+                children: [
+                  (0, _.jsx)(`div`, {
+                    className: _.BigNum,
+                    children: _,
+                  }),
+                  (0, _.jsx)(`div`, {
+                    className: _.StatDescription,
+                    children: _.LocalizePlural(`#YIR_NewLine_Session`, _),
+                  }),
+                ],
+              }),
+              (0, _.jsx)(_, {
+                percentVal: _,
+                subToken: `#YIR_NewLine`,
+              }),
+            ],
+          }),
+          (0, _.jsx)(_, {
+            className: _,
+            children: (0, _.jsx)(_, {
+              rgGamePercentages: _,
+              category: `steam_machine`,
+            }),
+          }),
+        ],
+      }),
+      (0, _.jsx)(`img`, {
+        className: _,
+        src: `https://store.local.steam.dev/public/images/yearinreview/SteamMachineDevice.png?v=2`,
+        alt: ``,
+      }),
+      (0, _.jsx)(`img`, {
+        className: _,
+        src: `https://store.local.steam.dev/public/images/yearinreview/SteamMachineBackground.png?v=2`,
+        alt: ``,
+      }),
+    ],
+  });
+}
+function _(_) {
   return {
     bDeck:
       typeof _.deck_playtime_percentagex100 == `number` &&
       _.deck_playtime_percentagex100 > 100,
+    bSteamMachine:
+      typeof _.steam_machine_playtime_percentagex100 == `number` &&
+      _.steam_machine_playtime_percentagex100 > 100,
     bVR:
       typeof _.vr_playtime_percentagex100 == `number` &&
       _.vr_playtime_percentagex100 > 100,
@@ -13163,6 +13481,13 @@ function _(_) {
             nYear: _,
           }),
         }),
+      !!_.bSteamMachine &&
+        (0, _.jsx)(_, {
+          className: (0, _.default)(_.Section, _.SteamMachine),
+          children: (0, _.jsx)(_, {
+            userYearInReview: _,
+          }),
+        }),
       !!_.bVR &&
         (0, _.jsx)(_, {
           className: (0, _.default)(_.Section, _._),
@@ -13186,7 +13511,7 @@ function _(_) {
             ),
             subTitle: _(
               `#YIR_Platform_subtitle_controller`,
-              _.Localize(`#YIR_Platfrom_controller_forsubtitle`),
+              _.Localize(`#YIR_Platform_controller_forsubtitle`),
             ),
           }),
         }),
@@ -15463,20 +15788,22 @@ function _(_) {
 var _ = 2022,
   _ = `_2fXTkYFuLL0-`,
   _ = `_5hU6-LHkC9I-`,
-  _ = `zDLaFJWW2Nk-`,
   _ = `N5WJoNh0dWc-`,
-  _ = `JIuGrMQYevI-`,
-  _ = `WzRwXnpcz6g-`,
-  _ = `_4AJ91mlqTEg-`,
-  _ = `OetAU-ImB-A-`,
-  _ = `qRqoeOi-LW0-`,
+  _ = `_9UHKsa6Ajc8-`,
+  _ = `_5kwDCySxduE-`,
+  _ = `HRIqXmdeQQU-`,
+  _ = `r3aEyt5Llxk-`,
+  _ = `_2-5fHHIDWj8-`,
+  _ = `tgiOsWWv8nw-`,
+  _ = `_3kqxw0wLJ-Q-`,
   _ = `wlHDLgvcDaY-`,
   _ = `_7HxW8ABT2Qw-`,
   _ = `_1XiF5sig4jA-`;
 function _(_) {
   let { appid: _, userYearInReview: _ } = _,
-    _ = _(_);
-  return !_ || !((_?.achievements?.length ?? 0) > 0)
+    _ = _(_),
+    _ = !!_.GetAchievementSetsForApp(_)?.completed_sets.length;
+  return !_ || (!_.achievements?.length && !_)
     ? null
     : (0, _.jsx)(_, {
         children: (0, _.createElement)(_, {
@@ -15495,11 +15822,9 @@ function _(_) {
     } = _,
     [_, _] = (0, _.useState)(_),
     _ = _(),
-    _ = _(_),
     _ = () => _(!1),
     _ = _.achievements?.length ?? 0,
-    _ = _.all_time_unlocked_achievements,
-    _ = _ == _ && _ > 0 && _ > 0 && _ > 0 && !_.unlocked_more_in_future,
+    _ = _.GetAchievementSetsForApp(_)?.completed_sets ?? [],
     _ = _({
       appid: _,
       profileUrl: _(_.GetSteamID()),
@@ -15514,62 +15839,173 @@ function _(_) {
           className: `_2i6-GdwcqFw-`,
           children: _.Localize(`#YIR_TopGames_ContentRestrictionAchievements`),
         }),
-      (0, _.jsxs)(`div`, {
-        className: _,
+      _.length > 0 &&
+        (0, _.jsx)(_, {
+          appid: _,
+          completedSets: _,
+        }),
+      _ > 0 &&
+        (0, _.jsxs)(_.Fragment, {
+          children: [
+            (0, _.jsxs)(`div`, {
+              className: `_5hU6-LHkC9I-`,
+              children: [
+                (0, _.jsx)(`div`, {
+                  className: `N5WJoNh0dWc-`,
+                  children: _(`#YIR_TopGames_Achievements`),
+                }),
+                (0, _.jsxs)(`div`, {
+                  className: `zDLaFJWW2Nk-`,
+                  children: [
+                    _ &&
+                      (0, _.jsx)(`a`, {
+                        href: _,
+                        className: `cOnRdqZh5ak-`,
+                        children: _.Localize(`#YIR_SeeAllAchievements`),
+                      }),
+                    !_ &&
+                      (0, _.jsx)(_, {
+                        href: _,
+                        target: `_blank`,
+                        className: `cOnRdqZh5ak-`,
+                        children: _.Localize(`#YIR_SeeAllAchievements`),
+                      }),
+                  ],
+                }),
+              ],
+            }),
+            (0, _.jsx)(`div`, {
+              className: `JIuGrMQYevI-`,
+              children: (0, _.jsxs)(`div`, {
+                className: `WzRwXnpcz6g-`,
+                children: [
+                  (0, _.jsxs)(`div`, {
+                    className: `_4AJ91mlqTEg-`,
+                    children: [
+                      (0, _.jsx)(`div`, {
+                        className: `OetAU-ImB-A-`,
+                        children: _(_),
+                      }),
+                      (0, _.jsx)(`div`, {
+                        className: `qRqoeOi-LW0-`,
+                        children: _.LocalizeReact(
+                          `#YIR_UnlockedThisYear_Short`,
+                          (0, _.jsx)(`br`, {}),
+                        ),
+                      }),
+                    ],
+                  }),
+                  (0, _.jsx)(_, {
+                    userUnlockedAchievements: _,
+                  }),
+                ],
+              }),
+            }),
+          ],
+        }),
+    ],
+  });
+}
+function _(_) {
+  let { appid: _, completedSets: _ } = _,
+    { data: _ } = _(_),
+    _ = (0, _.useMemo)(
+      () =>
+        _.map((_) => ({
+          completed: _,
+          group: _?.groups.find((_) => _._ === _.groupid),
+        }))
+          .filter((_) => !!_.group)
+          .sort(
+            (_, _) => _.completed.rtime_completed - _.completed.rtime_completed,
+          ),
+      [_, _],
+    );
+  return !_ || _.length == 0
+    ? null
+    : (0, _.jsxs)(_.Fragment, {
         children: [
           (0, _.jsx)(`div`, {
             className: _,
-            children: _(`#YIR_TopGames_Achievements`),
+            children: (0, _.jsx)(`div`, {
+              className: _,
+              children: _.Localize(`#YIR_TopGames_CompletedSets`),
+            }),
           }),
+          (0, _.jsx)(`div`, {
+            className: _,
+            children: _.map(({ group: _, completed: _ }) =>
+              (0, _.jsx)(
+                _,
+                {
+                  appid: _,
+                  group: _,
+                  completed: _,
+                },
+                _._,
+              ),
+            ),
+          }),
+        ],
+      });
+}
+function _(_) {
+  let { appid: _, group: _, completed: _ } = _,
+    _ = _(),
+    _ = !!_.dlcappid,
+    { item: _ } = _(_.dlcappid || void 0),
+    _ = _(_?.assets, `header`, `small_capsule`),
+    { item: _ } = _(_),
+    _ = (_._ === 0 && _?.info.name) || _.name,
+    _ = (0, _.useMemo)(
+      () => _.achievements.map((_) => _.icon_achieved).filter((_) => !!_),
+      [_],
+    );
+  return (0, _.jsxs)(`div`, {
+    className: (0, _.default)(_, _ && `CRaWwQF201Q-`),
+    children: [
+      (0, _.jsx)(_, {
+        className: _,
+        icons: _,
+        noStars: !0,
+      }),
+      (0, _.jsx)(_, {
+        containerClassName: _,
+        complete: 1,
+        isDlc: _,
+        showCount: !1,
+        shine: !0,
+        sparkles: !0,
+      }),
+      _ &&
+        (0, _.jsx)(`img`, {
+          className: `fdCuofBU4Ds-`,
+          loading: `lazy`,
+          src: _,
+          alt: _?.info.name ?? ``,
+        }),
+      (0, _.jsxs)(`div`, {
+        className: _,
+        children: [
           (0, _.jsxs)(`div`, {
             className: _,
             children: [
               _ &&
-                (0, _.jsx)(`a`, {
-                  href: _,
-                  className: `cOnRdqZh5ak-`,
-                  children: _.Localize(`#YIR_SeeAllAchievements`),
+                (0, _.jsxs)(`span`, {
+                  className: `g-u3U-vX7yQ-`,
+                  children: [_(), ` `],
                 }),
-              !_ &&
-                (0, _.jsx)(_, {
-                  href: _,
-                  target: `_blank`,
-                  className: `cOnRdqZh5ak-`,
-                  children: _.Localize(`#YIR_SeeAllAchievements`),
-                }),
+              _,
             ],
           }),
+          (0, _.jsx)(`div`, {
+            className: _,
+            children: _.Localize(
+              `#YIR_CompletedSets_CompletedOn`,
+              _(_.rtime_completed),
+            ),
+          }),
         ],
-      }),
-      (0, _.jsx)(`div`, {
-        className: (0, _.default)({
-          [void 0]: _,
-          [_]: !0,
-        }),
-        children: (0, _.jsxs)(`div`, {
-          className: _,
-          children: [
-            (0, _.jsxs)(`div`, {
-              className: _,
-              children: [
-                (0, _.jsx)(`div`, {
-                  className: _,
-                  children: _(_),
-                }),
-                (0, _.jsx)(`div`, {
-                  className: _,
-                  children: _.LocalizeReact(
-                    `#YIR_UnlockedThisYear_Short`,
-                    (0, _.jsx)(`br`, {}),
-                  ),
-                }),
-              ],
-            }),
-            (0, _.jsx)(_, {
-              userUnlockedAchievements: _,
-            }),
-          ],
-        }),
       }),
     ],
   });

@@ -3,13 +3,13 @@
 
 import { o as e } from "./chunk~f025431ab0.js";
 import { It as t } from "./chunk~01cfc309bf.js";
-import { Cy as n, Ru as r, wx as i } from "./main.js";
+import { Fu as n, Sy as r, bx as i } from "./main.js";
 import { n as a } from "./chunk~7401689b78.js";
 var o = e(t());
 function s() {
   let [e, t] = (0, o.useState)(!i.logged_in),
-    [s] = r(),
-    c = n();
+    [s] = n(),
+    c = r();
   return (
     (0, o.useEffect)(() => {
       e || (a.Init(c), t(!0));

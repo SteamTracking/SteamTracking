@@ -469,6 +469,7 @@ message CCommunity_VerifyClanMembership_Request {
 
 message CCommunity_VerifyClanMembership_Response {
 	repeated uint64 steamids_nonmembers = 1;
+	repeated uint64 steamids_officers = 2;
 }
 
 service Community {

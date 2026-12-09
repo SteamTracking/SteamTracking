@@ -3,27 +3,27 @@
 
 import { o as e } from "./chunk~f025431ab0.js";
 import {
-  C as t,
-  Ct as n,
-  It as r,
-  R as i,
+  B as t,
+  C as n,
+  Et as r,
+  Rt as i,
   S as a,
-  V as o,
-  k as s,
-  st as c,
-  wt as l,
-  z as u,
+  Tt as o,
+  U as s,
+  V as c,
+  k as l,
+  lt as u,
 } from "./chunk~01cfc309bf.js";
 import { l as d, t as f } from "./chunk~35b0bf48ef.js";
-import { qi as p } from "./chunk~3f4314f3b4.js";
-import { i as ee } from "./chunk~437071091c.js";
+import { Ji as p } from "./chunk~3f4314f3b4.js";
 import { t as m } from "./chunk~10c934b72c.js";
 import { t as h } from "./chunk~eee3bbd4cd.js";
 import { t as g } from "./chunk~eefd71512b.js";
-import { o as te } from "./chunk~af36c62e9f.js";
-import { i as ne } from "./chunk~ec644f97c6.js";
-import { n as _ } from "./chunk~9d71b14b50.js";
-import { n as v } from "./chunk~d382bdf2cf.js";
+import { i as _ } from "./chunk~437071091c.js";
+import { o as ee } from "./chunk~af36c62e9f.js";
+import { i as te } from "./chunk~ec644f97c6.js";
+import { n as v } from "./chunk~9d71b14b50.js";
+import { n as ne } from "./chunk~d382bdf2cf.js";
 import { n as y } from "./chunk~a7c5e71e12.js";
 import {
   Ap as b,
@@ -66,10 +66,10 @@ import { Q as fe, t as pe } from "./chunk~750c562b0a.js";
 import { s as me } from "./chunk~cadb22900a.js";
 import { t as he } from "./chunk~85f65a382b.js";
 import { n as ge } from "./chunk~65da1d3223.js";
-var K = e(s()),
+var K = e(l()),
   q = class e {
     constructor() {
-      i(this);
+      t(this);
     }
     static s_Singleton;
     m_steamid;
@@ -137,7 +137,7 @@ var K = e(s()),
           );
           return (
             e &&
-              o(() => {
+              s(() => {
                 e.m_strTitle = t;
               }),
             !0
@@ -243,11 +243,11 @@ var K = e(s()),
       return t && typeof t == `object` ? typeof t.steamid == `string` : !1;
     }
   };
-re([u], q.prototype, `m_curDebugInfo`, void 0);
-var J = e(r()),
+re([c], q.prototype, `m_curDebugInfo`, void 0);
+var J = e(i()),
   Y = `weRyAFSdhQU-`,
   X = `SmOFdA0bRKo-`,
-  Z = c(),
+  Z = u(),
   _e = (e) => {
     let t = (0, J.useRef)(null),
       [n, r] = (0, J.useState)(null);
@@ -304,7 +304,7 @@ var J = e(r()),
                   `, occurred `,
                   t.last_error_time,
                   ` - `,
-                  (0, Z.jsx)(ne, {
+                  (0, Z.jsx)(te, {
                     dateAndTime: t.last_error_time,
                     bSingleLine: !0,
                   }),
@@ -408,7 +408,7 @@ var J = e(r()),
                     t.upload_video_timescale,
                 ),
                 ` seconds ( `,
-                _(t.upload_total_bytes_uploaded || 0, 1),
+                v(t.upload_total_bytes_uploaded || 0, 1),
                 ` ) `,
               ],
             }),
@@ -492,7 +492,7 @@ var J = e(r()),
                     ` segments received, \xA0`,
                     e.num_segments_cached * 2,
                     ` seconds cached ( `,
-                    _(e.memory_used, 2),
+                    v(e.memory_used, 2),
                     ` )`,
                   ],
                 },
@@ -514,7 +514,7 @@ var J = e(r()),
             ` segments received, \xA0`,
             t.origin_audio_stream.num_segments_cached * 2,
             ` seconds cached ( `,
-            _(t.origin_audio_stream.memory_used, 2),
+            v(t.origin_audio_stream.memory_used, 2),
             ` )`,
           ],
         }),
@@ -604,11 +604,26 @@ var J = e(r()),
               className: X,
               children: `Manifest Information`,
             }),
-            (0, Z.jsxs)(`div`, {
-              children: [`Heartbeat Interval: `, a.m_data.heartbeat_interval],
-            }),
-            (0, Z.jsxs)(`div`, { children: [`DASH MPEG Url: `, a.m_data.url] }),
-            (0, Z.jsxs)(`div`, { children: [`HLS Url: `, a.m_data.hls_url] }),
+            a?.m_data
+              ? (0, Z.jsxs)(Z.Fragment, {
+                  children: [
+                    (0, Z.jsxs)(`div`, {
+                      children: [
+                        `Heartbeat Interval: `,
+                        a.m_data.heartbeat_interval,
+                      ],
+                    }),
+                    (0, Z.jsxs)(`div`, {
+                      children: [`DASH MPEG Url: `, a.m_data.url],
+                    }),
+                    (0, Z.jsxs)(`div`, {
+                      children: [`HLS Url: `, a.m_data.hls_url],
+                    }),
+                  ],
+                })
+              : (0, Z.jsx)(`div`, {
+                  children: `Manifest not loaded (the stream is not ready on this page yet, or the request failed).`,
+                }),
           ],
         }),
         (0, Z.jsx)(E, { onClick: () => r(!n), children: `Toggle Raw Data` }),
@@ -638,7 +653,7 @@ var J = e(r()),
   Ee = `_2Qqqqokoe50-`,
   De = (e) => {
     let t = e.steamid.GetAccountID(),
-      { data: n } = v(t);
+      { data: n } = ne(t);
     return (0, Z.jsxs)(`div`, {
       className: Te,
       children: [
@@ -674,9 +689,9 @@ var J = e(r()),
   Ne = `HQCPHTJAjtw-`,
   Pe = `P6rJQE6tQ5Q-`;
 function Fe(e) {
-  let { broadcasterSteamID: n } = e,
-    r = n.ConvertTo64BitString(),
-    [i, a] = t(() => {
+  let { broadcasterSteamID: t } = e,
+    r = t.ConvertTo64BitString(),
+    [i, a] = n(() => {
       let e = m.GetOrCreateBroadcastInfo(r),
         t = e.m_nAppID == 7 ? 0 : e.m_nAppID;
       return [e.m_nViewerCount, t];
@@ -703,17 +718,17 @@ function Fe(e) {
                 (0, Z.jsxs)(`div`, {
                   className: Ae,
                   children: [
-                    (0, Z.jsx)(Ie, { broadcasterSteamID: n }),
+                    (0, Z.jsx)(Ie, { broadcasterSteamID: t }),
                     (0, Z.jsx)(`div`, {
                       className: Ne,
                       children: ue(`#Broadcast_ViewerCount`, le(i)),
                     }),
                   ],
                 }),
-                (0, Z.jsx)(Le, { broadcasterSteamID: n }),
+                (0, Z.jsx)(Le, { broadcasterSteamID: t }),
               ],
             }),
-            (0, Z.jsx)(De, { steamid: n, size: `Medium`, bShowName: !0 }),
+            (0, Z.jsx)(De, { steamid: t, size: `Medium`, bShowName: !0 }),
           ],
         }),
       ],
@@ -721,9 +736,9 @@ function Fe(e) {
   });
 }
 var Ie = a((e) => {
-    let { broadcasterSteamID: n } = e,
-      r = n.ConvertTo64BitString(),
-      [i, a] = t(() => {
+    let { broadcasterSteamID: t } = e,
+      r = t.ConvertTo64BitString(),
+      [i, a] = n(() => {
         let e = m.GetOrCreateBroadcastInfo(r),
           t = e.m_nAppID == 7 ? 0 : e.m_nAppID;
         return [e.m_strAppTitle, t];
@@ -1041,7 +1056,7 @@ var Ge = a((e) => {
   let t = q.Get().GetBroadcasterSteamID(),
     n = t?.ConvertTo64BitString(),
     r = He(),
-    [i, a] = te(`muted`, !0),
+    [i, a] = ee(`muted`, !0),
     o = m.GetBroadcast(n),
     s = m.GetOrCreateBroadcastInfo(n),
     c = We();
@@ -1117,7 +1132,7 @@ var Ke = a((e) => {
       (0, J.useEffect)(() => {
         $(a) &&
           (async () => {
-            let e = await ee.LoadOGGClanInfoForAppID(a);
+            let e = await _.LoadOGGClanInfoForAppID(a);
             i(e);
           })();
       }, [a]),
@@ -1289,16 +1304,16 @@ var Ke = a((e) => {
   Je = { BroadcastWatch: (e) => `/broadcast/(watch|watchnew)/${e}` };
 function Ye(e) {
   return (0, Z.jsx)(Z.Fragment, {
-    children: (0, Z.jsxs)(l, {
+    children: (0, Z.jsxs)(r, {
       children: [
-        (0, Z.jsx)(n, {
+        (0, Z.jsx)(o, {
           path: Je.BroadcastWatch(`:steamid_or_user_vanity`),
           render: (e) =>
             (0, Z.jsx)(Ge, {
               strSteamID: e.match.params.steamid_or_user_vanity,
             }),
         }),
-        (0, Z.jsx)(n, { component: de }),
+        (0, Z.jsx)(o, { component: de }),
       ],
     }),
   });

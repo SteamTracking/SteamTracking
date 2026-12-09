@@ -6,20 +6,20 @@ import { It as t, dt as n, l as r, ot as i } from "./chunk~01cfc309bf.js";
 import "./chunk~9e9562d60b.js";
 import { r as a } from "./chunk~cb3200f06e.js";
 import {
-  Ad as o,
-  Rc as s,
-  Ru as c,
-  Sx as l,
-  au as u,
-  cb as d,
-  fS as f,
+  Eb as o,
+  Ed as s,
+  Fc as c,
+  Fu as l,
+  bx as u,
+  cS as d,
+  ex as f,
   g as p,
   h as m,
-  ix as h,
-  kb as g,
-  m as _,
-  sS as v,
-  wx as y,
+  m as h,
+  nu as g,
+  rS as _,
+  sb as v,
+  vx as y,
 } from "./main.js";
 import { n as b } from "./chunk~7401689b78.js";
 import { t as x } from "./chunk~237be05bcf.js";
@@ -41,13 +41,13 @@ function I(e) {
     ? (0, F.jsxs)(L, {
         children: [
           (0, F.jsx)(U, {}),
-          y.logged_in ? (0, F.jsx)(z, { ...e }) : (0, F.jsx)(V, { ...e }),
+          u.logged_in ? (0, F.jsx)(z, { ...e }) : (0, F.jsx)(V, { ...e }),
         ],
       })
     : null;
 }
 function L(e) {
-  let [t, n] = c(),
+  let [t, n] = l(),
     i = r(() => n.ExcludedContentDescriptor),
     a = w.useMemo(() => ({ content_descriptors_excluded: i }), [i]);
   return t ? null : (0, F.jsx)(C, { defaultOptions: a, children: e.children });
@@ -61,26 +61,26 @@ function R(e, t) {
           .GetDiscoveryQueueAppsOfType(e, !1, t),
         i = { ...m, include_screenshots: !0 };
       return (
-        await u.Get().QueueMultipleAppRequests(n ?? [], i),
+        await g.Get().QueueMultipleAppRequests(n ?? [], i),
         { rgDiscoveryApps: n, exhausted: r }
       );
     },
-    enabled: y.logged_in,
+    enabled: u.logged_in,
   });
   return [n?.rgDiscoveryApps, n?.exhausted];
 }
 function z(e) {
   let { eStoreDiscoveryQueueType: t, strQueueDescriptionOverride: n, ...r } = e,
     { showDiscoveryQueue: i, bQueueVisible: a } = p(t, r),
-    s = o(),
+    o = s(),
     [c, l] = R(t, r.storePageFilter),
-    u = a || !!s.data?.preferences?.disable_animated_marketing,
+    u = a || !!o.data?.preferences?.disable_animated_marketing,
     d = w.useCallback(() => {
       !l && i();
     }, [l, i]),
     f = w.useId();
   return (0, F.jsx)(F.Fragment, {
-    children: (0, F.jsx)(_, {
+    children: (0, F.jsx)(h, {
       "aria-labelledby": f,
       onClick: d,
       arrDiscoveryApps: c,
@@ -92,14 +92,14 @@ function z(e) {
 }
 function B(e) {
   let { strQueueDescriptionOverride: t, id: n } = e,
-    r = t ?? d(`#DiscoveryQueue_WidgetHeader`);
+    r = t ?? v(`#DiscoveryQueue_WidgetHeader`);
   return (0, F.jsxs)(`div`, {
     id: n,
-    className: s(T, `WidgetHeaderCtn`),
+    className: c(T, `WidgetHeaderCtn`),
     children: [
       (0, F.jsx)(`div`, {
         className: D,
-        children: d(`#DiscoveryQueue_WidgetHeader_Yours`),
+        children: v(`#DiscoveryQueue_WidgetHeader_Yours`),
       }),
       (0, F.jsx)(`div`, { className: O, children: r }),
     ],
@@ -108,25 +108,25 @@ function B(e) {
 function V(e) {
   let t = H(!0),
     n = w.useCallback(() => {
-      window.location.href = `${l.STORE_BASE_URL}login?redir=${encodeURIComponent(document.location.href)}`;
+      window.location.href = `${y.STORE_BASE_URL}login?redir=${encodeURIComponent(document.location.href)}`;
     }, []);
-  return (0, F.jsx)(_, {
+  return (0, F.jsx)(h, {
     onClick: n,
-    arrDiscoveryApps: t ? v(t) : void 0,
+    arrDiscoveryApps: t ? _(t) : void 0,
     children: (0, F.jsxs)(`div`, {
-      className: s(T, `WidgetHeaderCtn`),
+      className: c(T, `WidgetHeaderCtn`),
       children: [
         (0, F.jsx)(`div`, {
           className: D,
-          children: d(`#DiscoveryQueue_WidgetHeader_Yours`),
+          children: v(`#DiscoveryQueue_WidgetHeader_Yours`),
         }),
         (0, F.jsx)(`div`, {
           className: O,
-          children: d(`#DiscoveryQueue_WidgetHeader_LoggedOut`),
+          children: v(`#DiscoveryQueue_WidgetHeader_LoggedOut`),
         }),
         (0, F.jsx)(`div`, {
           className: k,
-          children: d(`#DiscoveryQueue_Error_Login_Title`),
+          children: v(`#DiscoveryQueue_Error_Login_Title`),
         }),
       ],
     }),
@@ -147,23 +147,23 @@ function H(e) {
   return (0, w.useMemo)(() => t && t.GetItemIDs().map((e) => e.appid), [t]);
 }
 function U() {
-  let e = a(2, l.LANGUAGE, !0),
-    t = h();
+  let e = a(2, y.LANGUAGE, !0),
+    t = f();
   if (!e.data?.definition || (e.data?.reward_items?.length ?? 0) == 0)
     return null;
   let n = e?.data.reward_items ?? [];
-  f(n);
+  d(n);
   let r = n.slice(0, 3),
     i = null;
   return (
-    y.logged_in &&
+    u.logged_in &&
       !t &&
       (i = (0, F.jsxs)(F.Fragment, {
         children: [
           ` - `,
           (0, F.jsx)(`a`, {
-            href: l.COMMUNITY_BASE_URL + `my/itemcollection`,
-            children: d(`#DiscoveryQueue_SaleStatus_Link`),
+            href: y.COMMUNITY_BASE_URL + `my/itemcollection`,
+            children: v(`#DiscoveryQueue_SaleStatus_Link`),
           }),
         ],
       })),
@@ -176,13 +176,13 @@ function U() {
           children: [
             (0, F.jsx)(`div`, {
               className: P,
-              children: d(`#DiscoveryQueue_Widget_SaleDesc`),
+              children: v(`#DiscoveryQueue_Widget_SaleDesc`),
             }),
             (0, F.jsxs)(`div`, {
               children: [
-                d(
+                v(
                   `#DiscoveryQueue_Widget_SaleTitle`,
-                  g(e.data.definition.rtime_end_time ?? 0, !1, !1, !1, !1),
+                  o(e.data.definition.rtime_end_time ?? 0, !1, !1, !1, !1),
                 ),
                 i,
               ],
@@ -198,13 +198,13 @@ function W(e) {
     n = t.map((e) => {
       if (!e.community_definition || !e.community_definition.item_name)
         return null;
-      let t = `${l.MEDIA_CDN_COMMUNITY_URL}images/items/${e.appid}/${e.community_definition.item_image_small}`;
+      let t = `${y.MEDIA_CDN_COMMUNITY_URL}images/items/${e.appid}/${e.community_definition.item_image_small}`;
       return (0, F.jsx)(
         `div`,
         { className: M, children: (0, F.jsx)(`img`, { src: t }) },
         e.community_definition.item_name.toString(),
       );
     });
-  return (0, F.jsx)(`div`, { className: j, children: v(n) });
+  return (0, F.jsx)(`div`, { className: j, children: _(n) });
 }
 export { I as t };

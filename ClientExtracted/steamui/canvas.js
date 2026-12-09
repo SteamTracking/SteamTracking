@@ -22,11 +22,11 @@ import {
   vn as te,
   ya as y,
 } from "./chunk~3126832f23.js?contenthash=B40GC_DU";
-import { D as b, M as ne } from "./chunk~6780060d19.js?contenthash=DY1KwpyA";
+import { D as b, M as ne } from "./chunk~6780060d19.js?contenthash=BYNUKqnG";
 import { t as x } from "./chunk~7f38fefeac.js?contenthash=B2NENpWg";
-import { $r as re, ti as ie } from "./chunk~1fa4b8f2ff.js?contenthash=CZbZFeUg";
+import { $r as re, ti as ie } from "./chunk~1fa4b8f2ff.js?contenthash=DfKJIvF2";
 import { r as S } from "./chunk~68b7e78d68.js?contenthash=CsFhGy-4";
-import { Ct as C } from "./chunk~fac4c69429.js?contenthash=6PIMSVfL";
+import { Ct as C } from "./chunk~fac4c69429.js?contenthash=Cwp7tNin";
 import {
   Ai as w,
   Cn as T,
@@ -35,23 +35,23 @@ import {
   hr as O,
   ir as ae,
   r as k,
-} from "./chunk~6b8ddcaac8.js?contenthash=ghTqZieM";
+} from "./chunk~6b8ddcaac8.js?contenthash=BIUhPHmC";
 import {
   H as A,
   N as j,
   P as oe,
   r as se,
-} from "./chunk~cbbb6ae37c.js?contenthash=ehHkdWfI";
+} from "./chunk~cbbb6ae37c.js?contenthash=CnIQAUjq";
 import { t as ce } from "./chunk~9302435e81.js?contenthash=DpC9ZrAj";
 import "./chunk~19394a4118.js?contenthash=Bcss-IZs";
 import "./chunk~6efc40bd45.js?contenthash=BD8MmAIt";
 import { t as M } from "./chunk~25a6634263.js?contenthash=DFHxRlLQ";
 import { h as le } from "./chunk~ede3e357a2.js?contenthash=Cc5o6zVM";
-import { C as ue } from "./library.js?contenthash=BB-VKQKg";
-import { d as N } from "./chunk~70c16cc80c.js?contenthash=CzPLM41J";
+import { C as ue } from "./library.js?contenthash=D-hiFXAo";
+import { d as N } from "./chunk~70c16cc80c.js?contenthash=BWJ-HHuK";
 import "./chunk~31ad425656.js?contenthash=_TsKeIxN";
-import { t as P } from "./chunk~92931c6310.js?contenthash=0gzPAWIg";
-import { t as F } from "./chunk~7b4b9eb713.js?contenthash=C26Rj8fj";
+import { t as P } from "./chunk~92931c6310.js?contenthash=BhyUsNAh";
+import { t as F } from "./chunk~7b4b9eb713.js?contenthash=BJxUjs12";
 var I = e(p(), 1),
   L = ce();
 (0, I.createContext)(!1);
@@ -592,16 +592,25 @@ var be = class {
           }
         } catch (e) {
           let t = N(e);
-          t.errorCode != 52 &&
-            console.error(
-              `LoadAdjacentPartnerEvents hit error on appid:` +
-                r +
-                ` clanAccount:` +
-                (n ? n.GetAccountID() : 0) +
-                ` ` +
-                t.strErrorMsg,
-              t,
-            );
+          t.errorCode == 42
+            ? console.warn(
+                `LoadAdjacentPartnerEvents found no group for appid:` +
+                  r +
+                  ` clanAccount:` +
+                  (n ? n.GetAccountID() : 0) +
+                  ` ` +
+                  t.strErrorMsg,
+              )
+            : t.errorCode != 52 &&
+              console.error(
+                `LoadAdjacentPartnerEvents hit error on appid:` +
+                  r +
+                  ` clanAccount:` +
+                  (n ? n.GetAccountID() : 0) +
+                  ` ` +
+                  t.strErrorMsg,
+                t,
+              );
         }
       } else {
         let e = this.m_mapAdjacentAnnouncementGIDs.get(t),

@@ -4,22 +4,22 @@
 import { o as e } from "./chunk~f025431ab0.js";
 import { It as t, at as n, ot as r, ut as i } from "./chunk~01cfc309bf.js";
 import {
-  Ay as a,
-  Cy as o,
-  Fy as s,
-  Nx as c,
-  Oy as l,
+  Dy as a,
+  Oy as o,
+  Py as s,
+  Sy as c,
+  kx as l,
   ky as u,
-  ux as d,
+  ox as d,
 } from "./main.js";
 var f = e(t()),
   p = `PlaytestInvites`;
 function m() {
-  let e = o();
+  let e = c();
   return r({
     queryKey: [p],
     queryFn: async () => {
-      let t = c.Init(l),
+      let t = l.Init(a),
         n = await s.GetInvites(e, t);
       if (n.GetEResult() != 1)
         throw Error(
@@ -30,11 +30,11 @@ function m() {
   });
 }
 function h(e) {
-  let t = o(),
+  let t = c(),
     r = i();
   return n({
     mutationFn: async (n) => {
-      let r = c.Init(a);
+      let r = l.Init(u);
       (r.Body().add_invite_ids(e), r.Body().set_status(n.bAccept ? 3 : 2));
       let i = await s.UpdateInvites(t, r);
       if (i.GetEResult() != 1)
@@ -59,12 +59,12 @@ function g(e) {
   return [`PlaytestUserStatus`, e];
 }
 function _(e) {
-  let t = o();
+  let t = c();
   return r({
     queryKey: g(e),
     queryFn: async () => {
       if (d.logged_in) {
-        let n = c.Init(u);
+        let n = l.Init(o);
         e && n.Body().set_appid(e);
         let r = await s.GetUserStatus(t, n);
         if (r.GetEResult() != 1)

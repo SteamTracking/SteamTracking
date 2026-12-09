@@ -1,29 +1,7 @@
 import { _ } from "./chunk~f025431ab0.js";
 import { _, _, _, _, _, _, _ } from "./chunk~01cfc309bf.js";
 import "./chunk~b7c2818157.js";
-import {
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-} from "./main.js";
+import { _, _, _, _, _, _, _, _, _, _, _, _, _, _, _ } from "./main.js";
 var _ = _(_(), 1),
   _ = class _ extends _.Message {
     static ImplementsStaticInterface() {}
@@ -1117,7 +1095,6 @@ var _ = class _ {
   m_mapClanToCreatorHome = new Map();
   m_mapAppToCreatorIDList = new Map();
   m_bLoadedFromConfig = !1;
-  m_serviceTransport = void 0;
   LazyInit() {
     if (!this.m_bLoadedFromConfig) {
       let _ = _(`creatorhome`, `application_config`);
@@ -1139,13 +1116,6 @@ var _ = class _ {
         }),
         (this.m_bLoadedFromConfig = !0));
     }
-  }
-  GetServiceTransport() {
-    if (!this.m_serviceTransport) {
-      let _ = _(new _(_.WEBAPI_BASE_URL));
-      this.m_serviceTransport = _.GetServiceTransport();
-    }
-    return this.m_serviceTransport;
   }
   static async GetAsPromise(_) {
     return _;
@@ -1306,61 +1276,5 @@ function _(_) {
     creatorHome: _,
     isFetching: _,
     refetch: _,
-  };
-}
-function _(_, _, _) {
-  return {
-    queryKey: [`GetCreatorHomeListAppsQuery`, _, _, _],
-    queryFn: async () => {
-      let _ = _.GetServiceTransport(),
-        _ = _.Init(_);
-      (_.Body().set_clan_account_id(_),
-        _.Body().set_listid(_),
-        _ && _.Body().set_ignore_dlc(!0));
-      let _ = await _.GetDevPageListApps(_, _);
-      if (_.GetEResult() != 1)
-        throw Error(
-          `Error from GetCreatorHomeListAppsQuery: ${_.GetEResult()}`,
-        );
-      return _.Body()
-        .apps()
-        .slice()
-        .sort((_, _) => (_.sort_order() ?? 0) - (_.sort_order() ?? 0))
-        .map((_) => _.appid() ?? 0)
-        .filter((_) => _ > 0);
-    },
-    enabled: !!(_ > 0 && _),
-  };
-}
-function _(_, _) {
-  return {
-    queryKey: [`GetCreatorHomeGetAllListsQuery`, _, _],
-    queryFn: async () => {
-      let _ = _.GetServiceTransport(),
-        _ = _.Init(_);
-      (_.Body().set_steamid(new _(_, _.EUNIVERSE, 7, 0).ConvertTo64BitString()),
-        _.Body().set_count(100));
-      let _ = await _.GetLists(_, _);
-      return _.BSuccess()
-        ? _.Body()
-            .list_details()
-            .filter((_) => _ || _.list_state() != 0)
-        : null;
-    },
-    enabled: _ > 0,
-  };
-}
-function _(_, _) {
-  return {
-    queryKey: [`GetCreatorHomeGetListsDetailsQuery`, _, _],
-    queryFn: async () => {
-      let _ = _.GetServiceTransport(),
-        _ = _.Init(_);
-      (_.Body().set_steamid(new _(_, _.EUNIVERSE, 7, 0).ConvertTo64BitString()),
-        _.Body().set_listid(_));
-      let _ = await _.GetListDetails(_, _);
-      return _.BSuccess() ? (_.Body().list_details() ?? null) : null;
-    },
-    enabled: _ > 0,
   };
 }

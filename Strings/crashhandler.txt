@@ -76,6 +76,7 @@ $ORIGIN
 %s Calling pre minidump callback\n
 %s Done.\n
 %s Ignoring t_id != getpid()\n
+%s Ignoring, minidumps disabled\n
 %s Initializing.\n
 %s No pre-minidump callback registered\n
 %s Returning as already initialized.\n
@@ -102,6 +103,7 @@ $ORIGIN
 %s: Installing breakpad exception handler for appid(%s)/version(%s)/tid(%d)\n
 %s: Sending crash report.\n
 %s: Sending.\n
+%s: Skipping, minidumps disabled.\n
 %s: Skipping, no context!\n
 %s: Starting.\n
 %s: Writing.\n
@@ -233,6 +235,7 @@ $ORIGIN
 ++CCUNG%s: __pos (which is %zu) > __size (which is %zu)
 ++CCUNGpure virtual method called\n
 ++CCUNGstd::exception
+++CCUNGu
 -- Hierarchical Call Graph --\n
 -- Profile scopes sorted by average time (including children) --
 -- Profile scopes sorted by average time (without children) --
@@ -333,7 +336,6 @@ $ORIGIN
 /tmp/dumps
 /usr
 /usr/bin/crosdisk %s
-00:14:49
 0123456789
 0123456789ABCDEF
 0123456789ABCDEFN15google_breakpad11LinuxDumperE
@@ -365,6 +367,7 @@ $ORIGIN
 20CUniformRandomStream
 20IUniformRandomStream
 21CUtlCStringConversion
+22:09:14
 24CDirWatcherPollingThread
 31CAdHocValidation_SimpleCallback
 64 >= identifier_length
@@ -480,7 +483,7 @@ DF32x
 DF64_
 DF64x
 DONT_BREAK_ON_ASSERT
-Dec  3 2026
+Dec  8 2026
 Deleting thread object from the thread, this is bad
 Don't know how to check filesystem type on POSIX!
 DumpMemTrackingStats %d %d \n
@@ -929,6 +932,7 @@ crashhandler001
 crashhandler002
 crashhandler003
 crashhandler004
+crashhandler005
 ctime_r
 cubBytesToRead < INT32_MAX
 cubData < FIO_MAX_IO_BYTES

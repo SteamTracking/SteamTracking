@@ -1,6 +1,6 @@
 import { _ } from "./chunk~f025431ab0.js";
 import { _, _, _, _, _ } from "./chunk~01cfc309bf.js";
-import { _, _, _ } from "./chunk~f3699411bf.js";
+import { _, _, _, _ } from "./chunk~f3699411bf.js";
 import { _, _ } from "./chunk~6b8ddcaac8.js";
 import { _, _, _, _, _ } from "./chunk~4eed35ad1f.js";
 import { _ } from "./chunk~56437c278a.js";
@@ -283,12 +283,16 @@ function _(_) {
     return (0, _.jsx)(`div`, {
       className: (0, _.default)(_, _, _),
     });
-  let _ = _[0]
-    ? (0, _.jsx)(`div`, {
+  let _ = _ ? 7 : 10,
+    _ = (_) =>
+      (0, _.jsx)(`div`, {
         className: _,
-        children: _[0],
-      })
-    : null;
+        children: (0, _.jsx)(_, {
+          value: _,
+          children: _,
+        }),
+      }),
+    _ = _[0] ? _(_[0]) : null;
   if (!_.length) return _;
   let _ = (0, _.jsx)(_, {
     visibleElements: 1,
@@ -325,11 +329,7 @@ function _(_) {
                     ),
                   ),
                 }),
-                _.length > 0 &&
-                  (0, _.jsx)(`div`, {
-                    className: `_3eoksPgeP-E-`,
-                    children: _[_ % _.length],
-                  }),
+                _.length > 0 && _(_[_ % _.length]),
               ],
             },
             _[0].key,

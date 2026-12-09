@@ -1,4 +1,4 @@
-import { _ } from "./chunk~f025431ab0.js";
+import { _, _ } from "./chunk~f025431ab0.js";
 import { _, _ } from "./chunk~01cfc309bf.js";
 import { _ } from "./chunk~4eed35ad1f.js";
 import { _ } from "./chunk~4c13037b22.js";
@@ -6,14 +6,83 @@ import { _ } from "./chunk~2cd73352d8.js";
 import { _, _ } from "./chunk~cfd048ddd7.js";
 import { _ } from "./chunk~a7c5e71e12.js";
 import { _, _ } from "./chunk~fc8a9e4879.js";
-import { _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _ } from "./main.js";
+import {
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+} from "./main.js";
 import { _ } from "./chunk~6eb508043a.js";
-import { _, _ } from "./chunk~4d7555c417.js";
-var _ = _(_()),
+import { _ } from "./chunk~4d7555c417.js";
+var _ = _({
+    Separator: () => _,
+    "Size-1": () => _,
+    "Size-2": () => _,
+    "Size-3": () => _,
+    "Size-4": () => _,
+    default: () => _,
+  }),
+  _ = `vNNhEahPBA0-`,
+  _ = `cG3Bl0aMLsI-`,
+  _ = `sTGfTmWlAtM-`,
+  _ = `SaUen44WwpY-`,
+  _ = `KZc7C2EnUyw-`,
+  _ = {
+    Separator: _,
+    "Size-1": `cG3Bl0aMLsI-`,
+    "Size-2": `sTGfTmWlAtM-`,
+    "Size-3": `SaUen44WwpY-`,
+    "Size-4": `KZc7C2EnUyw-`,
+  },
+  _ = _(_(), 1),
+  _ = _();
+function _(_) {
+  let { orientation: _ = `horizontal`, size: _ = `1`, ..._ } = _;
+  return (0, _.jsx)(`div`, {
+    role: `separator`,
+    "aria-orientation": _,
+    ..._(
+      {
+        ..._,
+        size: _,
+        className: _,
+      },
+      _,
+    ),
+  });
+}
+var _ = [
+    ..._,
+    {
+      prop: `size`,
+      className: (_) => _[`Size-${_}`],
+      responsive: !0,
+    },
+    {
+      prop: `color`,
+      cssProperty: (_) => [`--separator-color`, _(_)],
+    },
+  ],
   _ = `vZHzprwxhsg-`,
   _ = `CptO57fOS6U-`,
   _ = `PBHL2qey-s8-`,
-  _ = _(),
   _ = {
     include_assets: !0,
     include_basic_info: !0,
@@ -58,9 +127,19 @@ function _(_) {
     : null;
 }
 function _(_) {
-  let { season_pass: _ } = _;
-  if (!_ || !_.milestones || _.milestones.length == 0) return null;
-  let _ = _.milestones.every((_) => !!_.shipped);
+  let { season_pass: _ } = _,
+    _ = _?.milestones ?? [],
+    _ = _(
+      _.map((_) =>
+        _.shipped && _.appid
+          ? {
+              appid: _.appid,
+            }
+          : void 0,
+      ),
+    );
+  if (_.length == 0) return null;
+  let _ = _.every((_) => !!_.shipped);
   return (0, _.jsx)(_, {
     feature: `seasonpassproductpage`,
     children: (0, _.jsxs)(_, {
@@ -99,17 +178,20 @@ function _(_) {
               }),
             ],
           }),
-        _.milestones
+        _.map((_, _) => ({
+          _: _,
+          rtShipped: _(_, _[_]),
+        }))
           .sort((_, _) =>
-            _.shipped && _.shipped
-              ? (_.rtime_complete ?? 0) - (_.rtime_complete ?? 0)
-              : _.shipped
+            _._.shipped && _._.shipped
+              ? _.rtShipped - _.rtShipped
+              : _._.shipped
                 ? -1
-                : _.shipped
+                : _._.shipped
                   ? 1
-                  : _(_) - _(_),
+                  : _(_._) - _(_._),
           )
-          .map((_) =>
+          .map(({ _: _ }) =>
             (0, _.jsx)(
               _,
               {
@@ -126,6 +208,9 @@ function _(_) {
 function _(_) {
   let _ = _.dates ?? [];
   return _[_.length - 1]?.rtime ?? 0;
+}
+function _(_, _) {
+  return _?.steam_release_date || _.rtime_complete || 0;
 }
 function _(_) {
   let { milestone: _, baseGameAppID: _ } = _,
@@ -232,7 +317,7 @@ function _(_) {
   let { milestone: _ } = _,
     _ = _(_.appid),
     { data: _ } = _(_),
-    _ = _?.steam_release_date || _.rtime_complete || 0;
+    _ = _(_, _);
   return (0, _.jsx)(_, {
     _: `div`,
     size: `2`,

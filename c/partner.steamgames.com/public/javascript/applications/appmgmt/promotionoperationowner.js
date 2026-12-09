@@ -217,7 +217,6 @@ import { _, _, _, _, _, _, _, _, _, _, _, _, _ } from "./chunk~03224452d3.js";
 import { _ } from "./chunk~4406a7b793.js";
 import { _ } from "./chunk~e70aabe4d7.js";
 import { _, _ } from "./chunk~428594b857.js";
-import { _, _ } from "./chunk~70c16cc80c.js";
 import {
   _,
   _,
@@ -251,7 +250,6 @@ import {
   _,
   _,
 } from "./chunk~a825a84845.js";
-import { _, _, _ } from "./chunk~7b4b9eb713.js";
 import { _ } from "./chunk~b390ee0f78.js";
 import { _, _, _, _ } from "./chunk~9fc22a4638.js";
 import { _, _ } from "./chunk~b0a84aab1b.js";
@@ -380,6 +378,8 @@ import { _ } from "./chunk~eefd71512b.js";
 import { _, _ } from "./chunk~e867464c75.js";
 import { _ } from "./chunk~05a38bc848.js";
 import "./chunk~a6b9ae1345.js";
+import { _, _, _ } from "./chunk~7b4b9eb713.js";
+import { _, _ } from "./chunk~70c16cc80c.js";
 import "./chunk~ca0c999570.js";
 import { _ } from "./chunk~f0141d9521.js";
 import {
@@ -16837,8 +16837,7 @@ var _ = `new_event_gid`,
     m_mapPrivateData = new Map();
     m_mapPrivateDataCallback = new Map();
     m_inflightRequests = new Map();
-    m_gidDirty = null;
-    m_clanAccountIDDirty = null;
+    m_dirty = null;
     GetPrivateData(_, _) {
       let _ = this.HandleNewEventGID(_);
       return (
@@ -16860,19 +16859,24 @@ var _ = `new_event_gid`,
       let _ = this.HandleNewEventGID(_),
         _ = this.GetPrivateData(_, _);
       if (!this.BIsEqual(_.jsonData, _)) {
-        if (this.m_gidDirty != null && _ != this.m_gidDirty) {
-          let _ = this.m_mapPrivateData.get(this.m_gidDirty),
-            _ = this.m_mapOriginalJSON.get(this.m_gidDirty),
-            _ = {
+        let _ = this.m_dirty;
+        if (_ && _ != _.gidClanEvent) {
+          let _ = this.m_mapPrivateData.get(_.gidClanEvent),
+            _ = this.m_mapOriginalJSON.get(_.gidClanEvent);
+          (_ &&
+            this.m_mapPrivateData.set(_.gidClanEvent, {
               ..._,
-              jsonData: _,
-            };
-          (this.m_mapPrivateData.set(this.m_gidDirty, _),
-            this.DispatchUpdate(this.m_clanAccountIDDirty, this.m_gidDirty));
+              jsonData: _ ?? {},
+            }),
+            this.DispatchUpdate(_.clanAccountID, _.gidClanEvent));
         }
         return (
           (_.jsonData = _),
-          _ && ((this.m_gidDirty = _), (this.m_clanAccountIDDirty = _)),
+          _ &&
+            (this.m_dirty = {
+              gidClanEvent: _,
+              clanAccountID: _,
+            }),
           this.DispatchUpdate(_, _),
           !0
         );
@@ -16887,23 +16891,25 @@ var _ = `new_event_gid`,
       return this.m_mapPrivateData.has(_);
     }
     BIsDirty() {
-      return !!this.m_gidDirty;
+      return !!this.m_dirty?.gidClanEvent;
     }
     BIsEventDirty(_) {
       let _ = this.HandleNewEventGID(_);
-      return this.m_gidDirty == _;
+      return this.m_dirty?.gidClanEvent == _;
     }
     DiscardChanges() {
-      if (this.m_gidDirty) {
-        let _ = this.m_clanAccountIDDirty,
-          _ = this.m_gidDirty;
-        ((this.m_clanAccountIDDirty = null), (this.m_gidDirty = null));
+      let _ = this.m_dirty;
+      if (_?.gidClanEvent) {
+        let _ = _.clanAccountID,
+          _ = _.gidClanEvent;
+        this.m_dirty = null;
         let _ = this.m_mapPrivateData.get(_),
           _ = this.m_mapOriginalJSON.get(_);
-        (this.m_mapPrivateData.set(_, {
-          ..._,
-          jsonData: _,
-        }),
+        (_ &&
+          this.m_mapPrivateData.set(_, {
+            ..._,
+            jsonData: _ ?? {},
+          }),
           this.DispatchUpdate(_, _));
       }
     }
@@ -16916,11 +16922,13 @@ var _ = `new_event_gid`,
       return _ == null || _ == null || _ == `` ? _ : _;
     }
     async LoadPrivateData(_, _) {
-      let _ = this.HandleNewEventGID(_);
+      let _ = this.HandleNewEventGID(_),
+        _ = this.m_inflightRequests.get(_);
       return (
-        this.m_inflightRequests.has(_) ||
-          this.m_inflightRequests.set(_, this.InternalLoadPrivateData(_, _)),
-        await this.m_inflightRequests.get(_)
+        _ ||
+          ((_ = this.InternalLoadPrivateData(_, _)),
+          this.m_inflightRequests.set(_, _)),
+        await _
       );
     }
     async InternalLoadPrivateData(_, _) {
@@ -16989,35 +16997,35 @@ var _ = `new_event_gid`,
       return null;
     }
     async SaveDirtyChanges(_) {
-      if (
-        (_(
-          _ != null && _ != null && _ != ``,
-          `CPartnerEventPrivateDataStore: GID not supplied.`,
-        ),
-        this.BIsDirty())
-      ) {
-        let _ = _.InitFromClanID(this.m_clanAccountIDDirty, _.EUNIVERSE),
-          _ = this.m_mapPrivateData.get(this.m_gidDirty).jsonData;
-        if (this.m_gidDirty == _ || this.m_gidDirty == _)
-          return (
-            this.m_gidDirty == _ &&
-              (this.m_mapOriginalJSON.set(_, {}),
-              this.m_mapPrivateData.set(_, this.m_mapPrivateData.get(_)),
-              this.m_mapPrivateData.delete(_)),
-            this.SavePrivateData(_, _, _)
-          );
+      _(
+        _ != null && _ != null && _ != ``,
+        `CPartnerEventPrivateDataStore: GID not supplied.`,
+      );
+      let _ = this.m_dirty;
+      if (_?.gidClanEvent) {
+        let _ = _.InitFromClanID(_.clanAccountID, _.EUNIVERSE),
+          _ = this.m_mapPrivateData.get(_.gidClanEvent)?.jsonData ?? {};
+        if (_.gidClanEvent == _ || _.gidClanEvent == _) {
+          if (_.gidClanEvent == _) {
+            this.m_mapOriginalJSON.set(_, {});
+            let _ = this.m_mapPrivateData.get(_);
+            (_ && this.m_mapPrivateData.set(_, _),
+              this.m_mapPrivateData.delete(_));
+          }
+          return this.SavePrivateData(_, _, _);
+        }
         console.warn(
           `CPartnerEventPrivateDataStore: Dirty not matching input GID:` +
             _ +
             ` ` +
-            this.m_gidDirty,
+            _.gidClanEvent,
         );
       } else
         console.warn(
           `CPartnerEventPrivateDataStore: Attempting to save private when not dirty: ` +
             _ +
             ` ` +
-            this.m_gidDirty,
+            _?.gidClanEvent,
         );
       return 1;
     }
@@ -17053,8 +17061,7 @@ var _ = `new_event_gid`,
           return (
             this.m_mapPrivateData.set(_, _),
             this.m_mapOriginalJSON.set(_, _),
-            (this.m_clanAccountIDDirty = null),
-            (this.m_gidDirty = null),
+            (this.m_dirty = null),
             this.DispatchUpdate(_.GetAccountID(), _),
             _.data.success
           );
@@ -17119,7 +17126,7 @@ function _(_, _) {
       if (!_.BLoaded(_, _)) {
         let _ = _.InitFromClanID(_, _.EUNIVERSE);
         _.LoadPrivateData(_, _).then((_) => {
-          (_(_), _(!1));
+          (_ && _(_), _(!1));
         });
       }
     }, [_, _, _]),
@@ -17323,7 +17330,12 @@ function _(_) {
       });
 }
 function _(_) {
-  let { clanSteamID: _, gidClanEvent: _, fnOkCallbackList: _ } = _,
+  let {
+      clanSteamID: _,
+      gidClanEvent: _,
+      fnOkCallbackList: _,
+      bDefaultRequiresApproval: _ = !0,
+    } = _,
     {
       bPublishRequiresValveApproval: _,
       fnSetStorePublishingRequiresValveApproval: _,
@@ -17333,7 +17345,7 @@ function _(_) {
       strExternalSaleEventType: _,
       fnSetExternalSaleEventType: _,
     } = _(_.GetAccountID(), _),
-    [_, _] = (0, _.useState)(!_ || _),
+    [_, _] = (0, _.useState)(_ ? _ : _),
     [_, _] = (0, _.useState)(_);
   return (
     _(_, () => {
@@ -17342,7 +17354,7 @@ function _(_) {
     (0, _.jsxs)(_.Fragment, {
       children: [
         (0, _.jsx)(_, {
-          checked: _ ? _ : !_ || _,
+          checked: _ ? _ : _ ? _ : _,
           onChange: (_) => {
             (_(_), _ || _(_));
           },
@@ -18513,6 +18525,7 @@ var _ = class {
         news_hub_shown: 0,
         news_hub_read: 0,
         event_scroller_read: 0,
+        store_hub_shown: 0,
         ..._,
       }),
       (this.m_stats.total_showm =
@@ -18522,7 +18535,8 @@ var _ = class {
         this.m_stats.store_app_page_shown +
         this.m_stats.store_front_page_shown +
         this.m_stats.community_hub_shown +
-        this.m_stats.news_hub_shown),
+        this.m_stats.news_hub_shown +
+        (this.m_stats.store_hub_shown ?? 0)),
       (this.m_stats.total_read =
         this.m_stats.library_overview_read +
         this.m_stats.app_details_activity_read +
@@ -18551,6 +18565,7 @@ var _ = class {
       (this.m_stats.news_hub_shown = _.news_hub_shown),
       (this.m_stats.news_hub_read = _.news_hub_read),
       (this.m_stats.event_scroller_read = _.event_scroller_read),
+      (this.m_stats.store_hub_shown = _.store_hub_shown ?? 0),
       (this.m_stats.total_showm =
         _.library_overview_shown +
         _.app_details_activity_shown +
@@ -18558,7 +18573,8 @@ var _ = class {
         _.store_app_page_shown +
         _.store_front_page_shown +
         _.community_hub_shown +
-        _.news_hub_shown),
+        _.news_hub_shown +
+        (_.store_hub_shown ?? 0)),
       (this.m_stats.total_read =
         _.library_overview_read +
         _.app_details_activity_read +
@@ -43306,6 +43322,348 @@ var _ = class {
   _([_.bound], _.prototype, `SetTitle`, null),
   _([_.bound], _.prototype, `SetDescription`, null));
 var _ = class _ {
+  m_steamInterface = null;
+  m_mapOptInToEmailDef = new Map();
+  m_mapOptInToEmailDefLoadFailure = new Map();
+  BHasEmailDefLoadFailure(_) {
+    return this.m_mapOptInToEmailDefLoadFailure.get(_);
+  }
+  async FetchPartnerOptInEmailDetails(_) {
+    let _ = _.Init(_);
+    return (
+      _.Body().set_email_def_id(_),
+      (
+        await _.GetOptInEmailTracking(
+          this.m_steamInterface.GetServiceTransport(),
+          _,
+        )
+      )
+        .Body()
+        ?.results()
+        ?.map((_) => _.toObject())
+    );
+  }
+  async FetchOptInEmailDefAndStats(_) {
+    let _ = _.Init(_);
+    _.Body().set_opt_in_name(_);
+    let _ = await _.GetPartnerAppOptInEmailDefAndStats(
+      this.m_steamInterface.GetServiceTransport(),
+      _,
+    );
+    return _.GetEResult() == 1
+      ? _.Body()
+          .defs()
+          .map((_) => _.toObject())
+      : (console.error(
+          `COptInEmailAdmin.FetchOptInEmailDefAndStats: request failed`,
+          _.GetEResult(),
+          _.GetErrorMessage(),
+        ),
+        null);
+  }
+  async FetchEstimateEmailReach(_) {
+    let _ = _.Init(_);
+    _.Body().set_email_def_id(_);
+    let _ = await _.GetEstimatePartnerAppOptInEmail(
+        this.m_steamInterface.GetServiceTransport(),
+        _,
+      ),
+      _ = _.GetEResult();
+    if (_ != 1)
+      throw (
+        console.error(
+          `COptInEmailAdmin.FetchEstimateEmailReach: request failed:`,
+          _,
+          _,
+          _,
+        ),
+        Error(`GetEstimatePartnerAppOptInEmail failed: ${_}`)
+      );
+    return _.Body().stats()?.toObject() || {};
+  }
+  ComputeSettingFlags(_) {
+    let _ = 0;
+    return (
+      _.BHasSectionType(_.k_AssetKit) && (_ |= 1),
+      _.BHasSectionType(_.k_DemoPressPreview) && (_ |= 2),
+      _.BHasSectionType(_.k_ScheduleLiveStream) && (_ |= 4),
+      _.BHasSectionType(_.k_CancelSection) && (_ |= 8),
+      _.BHasSectionType(_.k_DemoNotReady) && (_ |= 16),
+      _.BHasSectionType(_.k_ReviewCategorization) && (_ |= 128),
+      _.BHasSectionType(_.k_DemoReview) && (_ |= 256),
+      _.BHasSectionType(_.k_PressPreviewDetails) && (_ |= 512),
+      _.BHasSectionType(_.k_StatsSummary) && (_ |= _),
+      _.BHasSectionType(_.k_SurveyButton) && (_ |= _),
+      _.BHasSectionType(_.k_DemoLaunch) && (_ |= _),
+      _.BHasSectionType(_.k_CallForRegistration) && (_ |= _),
+      _.BHasSectionType(_.k_SteamAwardsCategories) && (_ |= _),
+      _.BHasSectionType(_.k_SeasonalFeatureRequest) && (_ |= _),
+      _
+    );
+  }
+  async CreateOptInEmail(_) {
+    let _ = _.Init(_);
+    (_.Body().set_opt_in_name(_.Get().GetFullName()),
+      _.Body().set_targeting_flag(`` + (_.GetEmailTargeting() || 1)),
+      _.Body().set_settings_flag(`` + this.ComputeSettingFlags(_)),
+      _.Body().set_email_templates(_.GetUniqueID()),
+      _.Body().set_start_rtime(0),
+      _.Body().set_end_rtime(0));
+    let _ = 2;
+    try {
+      let _ = await _.CreatePartnerAppOptInEmails(
+        this.m_steamInterface.GetServiceTransport(),
+        _,
+      );
+      if (((_ = _.GetEResult()), _ == 1)) {
+        let _ = _.Body().email_def_id();
+        _.SetServerEmailDefID(_);
+      } else
+        console.error(
+          `COptInEmailAdmin.CreateOptInEmail: Create request failed:`,
+          _,
+          _,
+          _,
+        );
+    } catch (_) {
+      let _ = _(_);
+      console.error(
+        `COptInEmailAdmin.CreateOptInEmail: caught error ` + _.strErrorMsg,
+        _,
+      );
+    }
+    return (_(_.GetOwningOptInName()), _);
+  }
+  async UpdateOptInEmailMetaData(_, _) {
+    let _ = _.Init(_);
+    (_.Body().set_email_def_id(_.GetServerEmailDefID()),
+      _.Body().set_targeting_flag(`` + (_.GetEmailTargeting() || 1)),
+      _.Body().set_settings_flag(`` + this.ComputeSettingFlags(_)),
+      _.Body().set_email_templates(_.GetUniqueID()),
+      _.Body().set_start_rtime(_?.rtStartAutomaticEmailType || 0),
+      _.Body().set_end_rtime(_?.rtEndAutomaticEmail || 0),
+      _.Body().set_reviewed(_?.bReviewed || !1));
+    let _ = 2;
+    try {
+      let _ = await _.UpdatePartnerAppOptInEmails(
+        this.m_steamInterface.GetServiceTransport(),
+        _,
+      );
+      ((_ = _.GetEResult()),
+        _ != 1 &&
+          console.error(
+            `COptInEmailAdmin.UpdateOptInEmailMetaData: Update request failed:`,
+            _,
+            _,
+            _,
+          ));
+    } catch (_) {
+      let _ = _(_);
+      console.error(
+        `COptInEmailAdmin.UpdateOptInEmailMetaData: caught error ` +
+          _.strErrorMsg,
+        _,
+      );
+    }
+    return (_(_.GetOwningOptInName()), _);
+  }
+  async SetOptInEmailActive(_, _) {
+    let _ = 2;
+    try {
+      let _ = await fetch(
+          _.PARTNER_BASE_URL + `optin/admin/setoptinemailactive`,
+          {
+            method: `POST`,
+            headers: {
+              "Content-Type": `application/json`,
+            },
+            body: JSON.stringify({
+              email_def_id: _.GetServerEmailDefID(),
+              active: _,
+            }),
+            credentials: `include`,
+          },
+        ),
+        _ = null;
+      try {
+        _ = await _.json();
+      } catch {}
+      !_._ || _?.success != 1
+        ? ((_ = _?.success ?? 2),
+          console.error(
+            `COptInEmailAdmin.SetOptInEmailActive: request failed:`,
+            _,
+            _,
+            _?.msg || `HTTP ${_.status}`,
+          ))
+        : (_ = 1);
+    } catch (_) {
+      console.error(`COptInEmailAdmin.SetOptInEmailActive: caught error`, _);
+    }
+    return (_(_.GetOwningOptInName()), _);
+  }
+  async SendManualEmail(_, _ = !1) {
+    let _ = _.Init(_);
+    (_.Body().set_email_def_id(_.GetServerEmailDefID()),
+      _ && _.Body().set_force_resend(!0));
+    let _ = 2,
+      _ = null;
+    try {
+      let _ = await _.SendPartnerOptInEmailAndWait(
+        this.m_steamInterface.GetServiceTransport(),
+        _,
+      );
+      ((_ = _.GetEResult()),
+        _ == 1
+          ? (_ = _.Body().results().toObject())
+          : console.error(
+              `COptInEmailAdmin.SendManualEmail: Create request failed:`,
+              _,
+              _,
+              _,
+            ));
+    } catch (_) {
+      let _ = _(_);
+      console.error(
+        `COptInEmailAdmin.SendManualEmail: caught error ` + _.strErrorMsg,
+        _,
+      );
+    }
+    return (
+      _(_.GetOwningOptInName()),
+      _.invalidateQueries({
+        queryKey: [
+          `COptInEmailAdmin`,
+          `GetEmailDetails`,
+          _.GetServerEmailDefID(),
+        ],
+      }),
+      {
+        eResult: _,
+        stats: _,
+      }
+    );
+  }
+  async TestFireEmailToSelf(_, _ = 220, _) {
+    let _ = _.Init(_);
+    (_.Body().set_email_def_id(_.GetServerEmailDefID()),
+      _.Body().set_appid(_),
+      _.GetEmailTargeting() == 8192 && _.Body().set_partnerid(_()));
+    let _ = 2;
+    try {
+      let _ = await _.TestFirePartnerAppOptInEmail(
+        this.m_steamInterface.GetServiceTransport(),
+        _,
+      );
+      ((_ = _.GetEResult()),
+        _ !== 1 &&
+          console.error(
+            `COptInEmailAdmin.TestFireEmailToSelf: Create request failed:`,
+            _,
+            _,
+            _,
+          ));
+    } catch (_) {
+      let _ = _(_);
+      console.error(
+        `COptInEmailAdmin.TestFireEmailToSelf: caught error ` + _.strErrorMsg,
+        _,
+      );
+    }
+    return _;
+  }
+  static s_Singleton;
+  static Get() {
+    return (
+      _.s_Singleton || ((_.s_Singleton = new _()), _.s_Singleton.Init()),
+      _.s_Singleton
+    );
+  }
+  constructor() {
+    _(this);
+  }
+  Init() {
+    this.m_steamInterface = _(new _(_.WEBAPI_BASE_URL));
+  }
+};
+(_([_], _.prototype, `m_mapOptInToEmailDef`, void 0),
+  _([_], _.prototype, `CreateOptInEmail`, null),
+  _([_], _.prototype, `UpdateOptInEmailMetaData`, null),
+  _([_], _.prototype, `SetOptInEmailActive`, null),
+  _([_], _.prototype, `SendManualEmail`, null),
+  _([_], _.prototype, `TestFireEmailToSelf`, null),
+  _([_], _.prototype, `Init`, null));
+function _(_) {
+  let _ = _({
+    queryKey: [`OptInEamilDefAndStats`, _],
+    queryFn: () => _.Get().FetchOptInEmailDefAndStats(_),
+    staleTime: 3e5,
+  });
+  return {
+    bLoading: _.isLoading,
+    rgEmailDefAndStats: _.data,
+  };
+}
+var _ = `OptInEmailReachEstimate`;
+function _(_) {
+  (_.invalidateQueries({
+    queryKey: [`OptInEamilDefAndStats`, _],
+  }),
+    _());
+}
+function _() {
+  _.invalidateQueries({
+    queryKey: [_],
+  });
+}
+function _(_) {
+  let _ = _.map((_) => _(_));
+  if (_.some((_) => _.bLoading)) return null;
+  let _ = new Map();
+  return (_.forEach((_, _) => _.set(_, _[_].rgEmailDefAndStats)), _);
+}
+function _(_) {
+  let { isPending: _, data: _ } = _({
+    queryKey: [_, _],
+    queryFn: () => _.Get().FetchEstimateEmailReach(_),
+    staleTime: 3e5,
+    retry: !1,
+  });
+  return [_, _];
+}
+function _(_) {
+  let _ = _({
+      queryKey: [`COptInEmailAdmin`, `GetEmailDetails`, _],
+      queryFn: () => _.Get().FetchPartnerOptInEmailDetails(_),
+    }),
+    _ = (0, _.useMemo)(() => {
+      let _ = new Set(),
+        _ = new Set(),
+        _ = new Set(),
+        _ = new Set();
+      _?.data?.forEach((_) => {
+        (_.add(_.appid),
+          _.status == 1 && _.add(_.appid),
+          _.partnerid &&
+            (_.add(_.partnerid), _.status == 1 && _.add(_.partnerid)));
+      });
+      let _ = Array.from(_).filter((_) => !_.has(_)),
+        _ = Array.from(_).filter((_) => !_.has(_));
+      return {
+        unique_appid_count: _.size,
+        appid_emailed: _.size,
+        rg_appid_not_emailed: _,
+        unique_partner_count: _.size,
+        partner_eailed: _.size,
+        rg_partner_not_emailed: _,
+      };
+    }, [_]);
+  return {
+    rgEmailSentList: _.data,
+    oEmailSummary: _,
+  };
+}
+var _ = class _ {
   constructor() {
     _(this);
   }
@@ -44702,7 +45060,7 @@ var _ = `section_`,
             _
           );
         }
-        (_.Get().SetOptInDefinition(this.m_model), this.SetDirty(!1));
+        (_.Get().SetOptInDefinition(this.m_model), this.SetDirty(!1), _());
       } catch (_) {
         let _ = _(_);
         return (
@@ -46255,360 +46613,6 @@ function _(_) {
   return {
     rgPartnerIDs: [..._],
     rgInvalid: _,
-  };
-}
-var _ = class _ {
-  m_steamInterface = null;
-  m_mapOptInToEmailDef = new Map();
-  m_mapEmailToReach = new Map();
-  m_mapOptInToEmailDefLoadFailure = new Map();
-  BHasReachEstimateLoaded(_) {
-    return this.m_mapEmailToReach.has(_);
-  }
-  GetReachEstimate(_) {
-    return this.m_mapEmailToReach.get(_);
-  }
-  BHasEmailDefLoadFailure(_) {
-    return this.m_mapOptInToEmailDefLoadFailure.get(_);
-  }
-  async FetchPartnerOptInEmailDetails(_) {
-    let _ = _.Init(_);
-    return (
-      _.Body().set_email_def_id(_),
-      (
-        await _.GetOptInEmailTracking(
-          this.m_steamInterface.GetServiceTransport(),
-          _,
-        )
-      )
-        .Body()
-        ?.results()
-        ?.map((_) => _.toObject())
-    );
-  }
-  async FetchOptInEmailDefAndStats(_) {
-    let _ = _.Init(_);
-    _.Body().set_opt_in_name(_);
-    let _ = await _.GetPartnerAppOptInEmailDefAndStats(
-      this.m_steamInterface.GetServiceTransport(),
-      _,
-    );
-    return _.GetEResult() == 1
-      ? _.Body()
-          .defs()
-          .map((_) => _.toObject())
-      : (console.error(
-          `COptInEmailAdmin.FetchOptInEmailDefAndStats: request failed`,
-          _.GetEResult(),
-          _.GetErrorMessage(),
-        ),
-        null);
-  }
-  async LoadEstimateEmailReach(_) {
-    let _ = _.Init(_);
-    _.Body().set_email_def_id(_);
-    let _ = 2;
-    try {
-      let _ = await _.GetEstimatePartnerAppOptInEmail(
-        this.m_steamInterface.GetServiceTransport(),
-        _,
-      );
-      ((_ = _.GetEResult()),
-        _ == 1
-          ? this.m_mapEmailToReach.set(_, _.Body().stats()?.toObject() || {})
-          : console.error(
-              `COptInEmailAdmin.EstimateEmailReach: Create request failed:`,
-              _,
-              _,
-              _,
-            ));
-    } catch (_) {
-      let _ = _(_);
-      console.error(
-        `COptInEmailAdmin.EstimateEmailReach: caught error ` + _.strErrorMsg,
-        _,
-      );
-    }
-    return _;
-  }
-  ComputeSettingFlags(_) {
-    let _ = 0;
-    return (
-      _.BHasSectionType(_.k_AssetKit) && (_ |= 1),
-      _.BHasSectionType(_.k_DemoPressPreview) && (_ |= 2),
-      _.BHasSectionType(_.k_ScheduleLiveStream) && (_ |= 4),
-      _.BHasSectionType(_.k_CancelSection) && (_ |= 8),
-      _.BHasSectionType(_.k_DemoNotReady) && (_ |= 16),
-      _.BHasSectionType(_.k_ReviewCategorization) && (_ |= 128),
-      _.BHasSectionType(_.k_DemoReview) && (_ |= 256),
-      _.BHasSectionType(_.k_PressPreviewDetails) && (_ |= 512),
-      _.BHasSectionType(_.k_StatsSummary) && (_ |= _),
-      _.BHasSectionType(_.k_SurveyButton) && (_ |= _),
-      _.BHasSectionType(_.k_DemoLaunch) && (_ |= _),
-      _.BHasSectionType(_.k_CallForRegistration) && (_ |= _),
-      _.BHasSectionType(_.k_SteamAwardsCategories) && (_ |= _),
-      _.BHasSectionType(_.k_SeasonalFeatureRequest) && (_ |= _),
-      _
-    );
-  }
-  async CreateOptInEmail(_) {
-    let _ = _.Init(_);
-    (_.Body().set_opt_in_name(_.Get().GetFullName()),
-      _.Body().set_targeting_flag(`` + (_.GetEmailTargeting() || 1)),
-      _.Body().set_settings_flag(`` + this.ComputeSettingFlags(_)),
-      _.Body().set_email_templates(_.GetUniqueID()),
-      _.Body().set_start_rtime(0),
-      _.Body().set_end_rtime(0));
-    let _ = 2;
-    try {
-      let _ = await _.CreatePartnerAppOptInEmails(
-        this.m_steamInterface.GetServiceTransport(),
-        _,
-      );
-      if (((_ = _.GetEResult()), _ == 1)) {
-        let _ = _.Body().email_def_id();
-        _.SetServerEmailDefID(_);
-      } else
-        console.error(
-          `COptInEmailAdmin.CreateOptInEmail: Create request failed:`,
-          _,
-          _,
-          _,
-        );
-    } catch (_) {
-      let _ = _(_);
-      console.error(
-        `COptInEmailAdmin.CreateOptInEmail: caught error ` + _.strErrorMsg,
-        _,
-      );
-    }
-    return (_(_.GetOwningOptInName()), _);
-  }
-  async UpdateOptInEmailMetaData(_, _) {
-    let _ = _.Init(_);
-    (_.Body().set_email_def_id(_.GetServerEmailDefID()),
-      _.Body().set_targeting_flag(`` + (_.GetEmailTargeting() || 1)),
-      _.Body().set_settings_flag(`` + this.ComputeSettingFlags(_)),
-      _.Body().set_email_templates(_.GetUniqueID()),
-      _.Body().set_start_rtime(_?.rtStartAutomaticEmailType || 0),
-      _.Body().set_end_rtime(_?.rtEndAutomaticEmail || 0),
-      _.Body().set_reviewed(_?.bReviewed || !1));
-    let _ = 2;
-    try {
-      let _ = await _.UpdatePartnerAppOptInEmails(
-        this.m_steamInterface.GetServiceTransport(),
-        _,
-      );
-      ((_ = _.GetEResult()),
-        _ != 1 &&
-          console.error(
-            `COptInEmailAdmin.UpdateOptInEmailMetaData: Update request failed:`,
-            _,
-            _,
-            _,
-          ));
-    } catch (_) {
-      let _ = _(_);
-      console.error(
-        `COptInEmailAdmin.UpdateOptInEmailMetaData: caught error ` +
-          _.strErrorMsg,
-        _,
-      );
-    }
-    return (_(_.GetOwningOptInName()), _);
-  }
-  async SetOptInEmailActive(_, _) {
-    let _ = 2;
-    try {
-      let _ = await fetch(
-          _.PARTNER_BASE_URL + `optin/admin/setoptinemailactive`,
-          {
-            method: `POST`,
-            headers: {
-              "Content-Type": `application/json`,
-            },
-            body: JSON.stringify({
-              email_def_id: _.GetServerEmailDefID(),
-              active: _,
-            }),
-            credentials: `include`,
-          },
-        ),
-        _ = null;
-      try {
-        _ = await _.json();
-      } catch {}
-      !_._ || _?.success != 1
-        ? ((_ = _?.success ?? 2),
-          console.error(
-            `COptInEmailAdmin.SetOptInEmailActive: request failed:`,
-            _,
-            _,
-            _?.msg || `HTTP ${_.status}`,
-          ))
-        : (_ = 1);
-    } catch (_) {
-      console.error(`COptInEmailAdmin.SetOptInEmailActive: caught error`, _);
-    }
-    return (_(_.GetOwningOptInName()), _);
-  }
-  async SendManualEmail(_, _ = !1) {
-    let _ = _.Init(_);
-    (_.Body().set_email_def_id(_.GetServerEmailDefID()),
-      _ && _.Body().set_force_resend(!0));
-    let _ = 2,
-      _ = null;
-    try {
-      let _ = await _.SendPartnerOptInEmailAndWait(
-        this.m_steamInterface.GetServiceTransport(),
-        _,
-      );
-      ((_ = _.GetEResult()),
-        _ == 1
-          ? (_ = _.Body().results().toObject())
-          : console.error(
-              `COptInEmailAdmin.SendManualEmail: Create request failed:`,
-              _,
-              _,
-              _,
-            ));
-    } catch (_) {
-      let _ = _(_);
-      console.error(
-        `COptInEmailAdmin.SendManualEmail: caught error ` + _.strErrorMsg,
-        _,
-      );
-    }
-    return (
-      _(_.GetOwningOptInName()),
-      _.invalidateQueries({
-        queryKey: [
-          `COptInEmailAdmin`,
-          `GetEmailDetails`,
-          _.GetServerEmailDefID(),
-        ],
-      }),
-      {
-        eResult: _,
-        stats: _,
-      }
-    );
-  }
-  async TestFireEmailToSelf(_, _ = 220, _) {
-    let _ = _.Init(_);
-    (_.Body().set_email_def_id(_.GetServerEmailDefID()),
-      _.Body().set_appid(_),
-      _.GetEmailTargeting() == 8192 && _.Body().set_partnerid(_()));
-    let _ = 2;
-    try {
-      let _ = await _.TestFirePartnerAppOptInEmail(
-        this.m_steamInterface.GetServiceTransport(),
-        _,
-      );
-      ((_ = _.GetEResult()),
-        _ !== 1 &&
-          console.error(
-            `COptInEmailAdmin.TestFireEmailToSelf: Create request failed:`,
-            _,
-            _,
-            _,
-          ));
-    } catch (_) {
-      let _ = _(_);
-      console.error(
-        `COptInEmailAdmin.TestFireEmailToSelf: caught error ` + _.strErrorMsg,
-        _,
-      );
-    }
-    return _;
-  }
-  static s_Singleton;
-  static Get() {
-    return (
-      _.s_Singleton || ((_.s_Singleton = new _()), _.s_Singleton.Init()),
-      _.s_Singleton
-    );
-  }
-  constructor() {
-    _(this);
-  }
-  Init() {
-    this.m_steamInterface = _(new _(_.WEBAPI_BASE_URL));
-  }
-};
-(_([_], _.prototype, `m_mapOptInToEmailDef`, void 0),
-  _([_], _.prototype, `LoadEstimateEmailReach`, null),
-  _([_], _.prototype, `CreateOptInEmail`, null),
-  _([_], _.prototype, `UpdateOptInEmailMetaData`, null),
-  _([_], _.prototype, `SetOptInEmailActive`, null),
-  _([_], _.prototype, `SendManualEmail`, null),
-  _([_], _.prototype, `TestFireEmailToSelf`, null),
-  _([_], _.prototype, `Init`, null));
-function _(_) {
-  let _ = _({
-    queryKey: [`OptInEamilDefAndStats`, _],
-    queryFn: () => _.Get().FetchOptInEmailDefAndStats(_),
-    staleTime: 3e5,
-  });
-  return {
-    bLoading: _.isLoading,
-    rgEmailDefAndStats: _.data,
-  };
-}
-function _(_) {
-  _.invalidateQueries({
-    queryKey: [`OptInEamilDefAndStats`, _],
-  });
-}
-function _(_) {
-  let _ = _.map((_) => _(_));
-  if (_.some((_) => _.bLoading)) return null;
-  let _ = new Map();
-  return (_.forEach((_, _) => _.set(_, _[_].rgEmailDefAndStats)), _);
-}
-function _(_) {
-  let [_, _] = _.useState(!_.Get().BHasReachEstimateLoaded(_));
-  return (
-    (0, _.useEffect)(() => {
-      _.Get().BHasReachEstimateLoaded(_)
-        ? _(!1)
-        : _.Get()
-            .LoadEstimateEmailReach(_)
-            .finally(() => _(!1));
-    }, [_]),
-    [_, _.Get().GetReachEstimate(_)]
-  );
-}
-function _(_) {
-  let _ = _({
-      queryKey: [`COptInEmailAdmin`, `GetEmailDetails`, _],
-      queryFn: () => _.Get().FetchPartnerOptInEmailDetails(_),
-    }),
-    _ = (0, _.useMemo)(() => {
-      let _ = new Set(),
-        _ = new Set(),
-        _ = new Set(),
-        _ = new Set();
-      _?.data?.forEach((_) => {
-        (_.add(_.appid),
-          _.status == 1 && _.add(_.appid),
-          _.partnerid &&
-            (_.add(_.partnerid), _.status == 1 && _.add(_.partnerid)));
-      });
-      let _ = Array.from(_).filter((_) => !_.has(_)),
-        _ = Array.from(_).filter((_) => !_.has(_));
-      return {
-        unique_appid_count: _.size,
-        appid_emailed: _.size,
-        rg_appid_not_emailed: _,
-        unique_partner_count: _.size,
-        partner_eailed: _.size,
-        rg_partner_not_emailed: _,
-      };
-    }, [_]);
-  return {
-    rgEmailSentList: _.data,
-    oEmailSummary: _,
   };
 }
 function _(_) {
@@ -50463,6 +50467,16 @@ function _(_) {
     ],
   });
 }
+var _ = _.createContext(void 0);
+function _(_) {
+  return (0, _.jsx)(_.Provider, {
+    value: _.strLanguage,
+    children: _.children,
+  });
+}
+function _() {
+  return _.useContext(_) ?? _().strLanguage;
+}
 var _ = `ceLp-YB2cQs-`,
   _ = `htWwwuaqHCA-`,
   _ = `VvVV3TnvaKU-`,
@@ -50578,7 +50592,8 @@ function _(_) {
     }),
     { data: _, isPending: _ } = _({
       appid: _,
-    });
+    }),
+    _ = _();
   if (!_.do_anytime?.enter_discounts || _.optin_kind === _.DeepestDiscount)
     return null;
   if (_ || _)
@@ -50586,7 +50601,7 @@ function _(_) {
       size: `1`,
     });
   if (!_ || _.is_coming_soon || _?.is_coming_soon || _.is_free) return null;
-  let _ = _(_.event_title, _().strLanguage),
+  let _ = _(_.event_title, _),
     _ = _.name ?? ``;
   return (0, _.jsxs)(`div`, {
     children: [
@@ -50704,7 +50719,7 @@ function _(_) {
 }
 function _(_) {
   let { section: _, sectionIndex: _ } = _,
-    _ = _().strLanguage,
+    _ = _(),
     _ = _(_.name, _, _.Localize(`#PartnerOptIn_DynamicSection_Title`, _)),
     _ = _(_.description, _),
     _ = _.lists ?? [],
@@ -50774,7 +50789,7 @@ function _(_) {
 function _(_) {
   let { section: _, list: _, onChange: _ } = _,
     _ = _(_),
-    _ = _().strLanguage,
+    _ = _(),
     _ = _(_.option_title, _),
     _ = _.useId(),
     _ = _.input_style == `radio`,
@@ -50846,7 +50861,7 @@ function _(_) {
 function _(_) {
   let { section: _, list: _, onChange: _ } = _,
     _ = _(_),
-    _ = _().strLanguage,
+    _ = _(),
     _ = _(_.option_title, _),
     _ = _.useMemo(() => (_.options ?? []).map((_) => _.unique_id), [_.options]),
     _ = _.useCallback(
@@ -51572,7 +51587,7 @@ function _(_) {
 }
 function _(_) {
   let { definition: _ } = _,
-    _ = _(_.event_title, _().strLanguage);
+    _ = _(_.event_title, _());
   return (0, _.jsxs)(_.Fragment, {
     children: [
       !!_.collect_trailer_permissions &&
@@ -52279,6 +52294,7 @@ function _(_) {
     _ = _(),
     { bIsSupport: _ } = _(),
     [_, _] = _.useState(!1),
+    _ = _(),
     [_, _] = _.useState(void 0);
   if (_ && !_) return null;
   let _ = !!_.opt_in_registration_only_show_save,
@@ -52332,7 +52348,7 @@ function _(_) {
         children: [
           (0, _.jsx)(_, {
             strTitle:
-              _(_.opt_in_registration_title, _().strLanguage) ||
+              _(_.opt_in_registration_title, _) ||
               _.Localize(`#PartnerOptIn_Choice_Title`),
             eRequired: _.k_Required,
             definition: _,
@@ -52360,7 +52376,7 @@ function _(_) {
       appid: _,
     }),
     _ = _.useId(),
-    _ = _().strLanguage,
+    _ = _(),
     _ = _(_.event_title, _),
     _ = _?.name || _ || ``,
     _ = _(() => _.GetOptInChoice()),
@@ -52438,12 +52454,13 @@ function _(_) {
   let { appid: _, strAppName: _, definition: _ } = _,
     { data: _ } = _({
       appid: _,
-    });
+    }),
+    _ = _();
   return (0, _.jsxs)(`div`, {
     children: [
       (0, _.jsx)(_, {
         strTitle:
-          _(_.opt_in_registration_title, _().strLanguage) ||
+          _(_.opt_in_registration_title, _) ||
           _.Localize(`#PartnerOptIn_Choice_Title`),
         eRequired: _.k_Required,
         definition: _,
@@ -52776,9 +52793,10 @@ var _ = `q-oTYpupvLE-`,
   _ = `ew6x-Sllm-M-`;
 function _(_) {
   let { appid: _, strAppName: _, definition: _ } = _,
-    { bIsPreview: _ } = _();
+    { bIsPreview: _ } = _(),
+    _ = _();
   if (_) return null;
-  let _ = _(_.event_title, _().strLanguage);
+  let _ = _(_.event_title, _);
   return (0, _.jsx)(_, {
     nAppID: _,
     strAppName: _,
@@ -52872,7 +52890,7 @@ function _(_) {
       strAppName: _,
     } = _,
     _ = _(_, _),
-    _ = _().strLanguage,
+    _ = _(),
     _ = _(_, _.localized_optin_banner, _),
     _ = _(_.description, _),
     _ = _(_.eligibility_text, _);
@@ -53096,7 +53114,7 @@ function _(_) {
       bShowEventTitle: _,
     } = _,
     { bIsPreview: _ } = _(),
-    _ = _().strLanguage,
+    _ = _(),
     _ = _(_, _.localized_optin_banner, _),
     _ = _(_.help_text, _),
     { event_start_date: _, event_end_date: _ } = _;
@@ -53251,7 +53269,8 @@ function _(_) {
 }
 function _(_) {
   let { appid: _, definition: _, bEventStarted: _ } = _,
-    { bIsSupport: _ } = _();
+    { bIsSupport: _ } = _(),
+    _ = _();
   if (_)
     return _
       ? (0, _.jsx)(`div`, {
@@ -53260,7 +53279,7 @@ function _(_) {
         })
       : null;
   if (!_.before_you_opt_in) return null;
-  let _ = _(_.build_store_page?.description, _().strLanguage);
+  let _ = _(_.build_store_page?.description, _);
   return (0, _.jsxs)(`div`, {
     className: _,
     children: [
@@ -56972,6 +56991,7 @@ function _(_) {
 var _ = 20;
 function _() {
   let _ = _.Get(),
+    _ = _(),
     [_] = _.useState(() => _(_.GetDefinition())),
     [_] = _.useState(() => Math.floor(Date.now() / 1e3)),
     _ = _.useMemo(
@@ -56982,7 +57002,8 @@ function _() {
       }),
       [],
     ),
-    _ = `${_.PARTNER_BASE_URL}optin/salepreview/${_.GetName()}/${_}`;
+    _ = _(_),
+    _ = `${_.PARTNER_BASE_URL}optin/salepreview/${_.GetName()}/${_}?l=${_}`;
   return (0, _.jsxs)(`div`, {
     children: [
       (0, _.jsxs)(`p`, {
@@ -56998,13 +57019,19 @@ function _() {
         ],
       }),
       (0, _.jsx)(_, {
+        fnLangHasData: _.BHasLanguageData,
+      }),
+      (0, _.jsx)(_, {
         children: (0, _.jsx)(_, {
-          pageid: _.pageid,
-          appid: _,
-          definition: _,
-          registration: void 0,
-          user: _,
-          rtNow: _,
+          strLanguage: _,
+          children: (0, _.jsx)(_, {
+            pageid: _.pageid,
+            appid: _,
+            definition: _,
+            registration: void 0,
+            user: _,
+            rtNow: _,
+          }),
         }),
       }),
     ],
@@ -64254,9 +64281,10 @@ var _ = (_) => {
 };
 function _(_) {
   let { emailDef: _ } = _,
-    [_, _] = _(() => [
+    [_, _, _] = _(() => [
       _.GetEmailTargeting() == 512,
       _.GetCustomAppTargetList()?.length || 0,
+      !!_.GetServerEmailDefID() && _.Get().BIsDirty(),
     ]);
   return _
     ? (0, _.jsxs)(`div`, {
@@ -64273,6 +64301,11 @@ function _(_) {
           (0, _.jsxs)(`div`, {
             children: [`Apps List Size: `, _],
           }),
+          _ &&
+            (0, _.jsx)(`div`, {
+              className: _(`n7RXDTH-Wf8-`),
+              children: `This email is already staged and uses the app list from the saved opt-in. Save the opt-in for list changes to take effect.`,
+            }),
           (0, _.jsx)(_, {
             onClick: (_) => {
               _(
@@ -64725,6 +64758,533 @@ function _(_) {
       : null
   );
 }
+var _ = class _ {
+  m_mapPartnerCommList = new Map();
+  m_mapPartnerCallbackList = new Map();
+  m_promiseLoadPartnerContacts = new Map();
+  GetAllPromotionContacts(_) {
+    return this.m_mapPartnerCommList.get(_);
+  }
+  GetListChangeCallback(_) {
+    return (
+      this.m_mapPartnerCallbackList.has(_) ||
+        this.m_mapPartnerCallbackList.set(_, new _()),
+      this.m_mapPartnerCallbackList.get(_)
+    );
+  }
+  BHasPromotionContact(_) {
+    return this.m_mapPartnerCommList.has(_);
+  }
+  async LoadPartnerContactList(_) {
+    return (
+      _ == 0 ||
+      _ == null ||
+      _ == null ||
+      (this.m_promiseLoadPartnerContacts.has(_) ||
+        this.m_promiseLoadPartnerContacts.set(
+          _,
+          this.InternalLoadPartnerContactList(_),
+        ),
+      this.m_promiseLoadPartnerContacts.get(_))
+    );
+  }
+  async InternalLoadPartnerContactList(_) {
+    let _ = null;
+    try {
+      let _ = {
+          partnerid: _,
+          sessionid: _(),
+          bIncludeManagePricingRights: !0,
+        },
+        _ =
+          _.PARTNER_BASE_URL +
+          `promotion/planning/ajaxuserwithreceivecommunications`,
+        _ = await _.default.get(_, {
+          params: _,
+          withCredentials: !0,
+        });
+      if (_?.status == 200 && _?.data?.success == 1) {
+        let _ = new Map();
+        for (let [_, _] of Object.entries(_.data.managepricing))
+          _.set(parseInt(_), _);
+        return (
+          this.m_mapPartnerCommList.set(_, _),
+          this.GetListChangeCallback(_).Dispatch(_),
+          !0
+        );
+      }
+      _ = _(_?.data);
+    } catch (_) {
+      _ = _(_);
+    }
+    return (
+      console.error(
+        `CPartnerContactStore.InternalLoadPartnerContactList: ajax request failed with error: ` +
+          _.strErrorMsg,
+        _,
+      ),
+      !1
+    );
+  }
+  static s_Singleton;
+  static Get() {
+    return ((_.s_Singleton ||= new _()), _.s_Singleton);
+  }
+  constructor() {}
+};
+function _(_) {
+  let [_, _] = (0, _.useState)(_.Get().GetAllPromotionContacts(_));
+  return (
+    (0, _.useEffect)(() => {
+      _.Get().BHasPromotionContact(_)
+        ? _(_.Get().GetAllPromotionContacts(_))
+        : _.Get().LoadPartnerContactList(_);
+    }, [_]),
+    _(_.Get().GetListChangeCallback(_), _),
+    _
+  );
+}
+function _(_) {
+  let [_, _] = (0, _.useState)(null);
+  return (
+    (0, _.useEffect)(() => {
+      if (_?.length > 0) {
+        let _ = _.filter(Boolean).map((_) => _.Get().LoadPartnerContactList(_));
+        Promise.all(_).then(() => {
+          let _ = new Map();
+          (_.forEach((_) => {
+            if (_.Get().BHasPromotionContact(_)) {
+              let _ = _.Get().GetAllPromotionContacts(_);
+              _.set(_, _ ? [..._.keys()] : []);
+            }
+          }),
+            _(_));
+        });
+      }
+    }, [_]),
+    _
+  );
+}
+function _(_) {
+  let { emailEditModel: _, serverDef: _, bAutomaticEmail: _ } = _,
+    _ = _.opt_in_name,
+    { rgEmailSentList: _, oEmailSummary: _ } = _(_.GetServerEmailDefID()),
+    [_, _] = (0, _.useState)(!1),
+    _ = _(_),
+    [_, _] = (0, _.useState)(!1);
+  (0, _.useEffect)(() => {
+    if (_ && !_ && _) {
+      let _ = new Set(_?.map((_) => _.appid).filter(Boolean));
+      _.invited_appids?.forEach((_) => _.add(_));
+      let _ = Array.from(_);
+      _.Get()
+        .QueueMultipleAppRequests(_, {
+          include_release: !0,
+        })
+        .then(() => _(!0));
+    }
+  }, [_, _, _]);
+  let [_, _, _, _, _, _, _, _] = (0, _.useMemo)(() => {
+    let _ = 0,
+      _ = 0,
+      _ = 0,
+      _ = 0,
+      _ = 0,
+      _ = 0,
+      _ = 0,
+      _ = new Set();
+    if (_) {
+      let _ = new Set(_?.map((_) => _.appid).filter(Boolean));
+      (_.forEach((_) => {
+        let _ = !1;
+        (_.eligible_appids.has(_) && ((_ += 1), (_ = !0)),
+          _.opted_in_appids.has(_) && ((_ += 1), (_ = !0)),
+          _.opted_out_appids.has(_) && ((_ += 1), (_ = !0)),
+          _.invited_appids.has(_) && ((_ += 1), (_ = !0)),
+          _.pruned_appids.has(_) && ((_ += 1), (_ = !0)),
+          _.featured_appids.has(_) && ((_ += 1), (_ = !0)),
+          _ || (_ += 1));
+      }),
+        _.invited_appids.forEach((_) => {
+          _ && !_.has(_) && _.add(_);
+        }));
+    }
+    return [_, _, _, _, _, _, _, _];
+  }, [_, _]);
+  if (!_ || !_ || !_) {
+    let _ = _(`#Loading`);
+    return (
+      _
+        ? _
+          ? _ || (_ = `Loading App OptIn Breakdown`)
+          : (_ = `Loading App Details`)
+        : (_ = `Loading Raw Email Stats`),
+      (0, _.jsx)(_, {
+        position: `center`,
+        size: `medium`,
+        string: _,
+      })
+    );
+  }
+  return (0, _.jsxs)(`div`, {
+    children: [
+      (0, _.jsxs)(`div`, {
+        className: _,
+        children: [
+          `Total Appid:`,
+          (0, _.jsx)(`span`, {
+            children: _.unique_appid_count,
+          }),
+        ],
+      }),
+      (0, _.jsxs)(`div`, {
+        className: _,
+        children: [
+          `Appid Emailed:`,
+          (0, _.jsx)(`span`, {
+            children: _.appid_emailed,
+          }),
+        ],
+      }),
+      (0, _.jsx)(_, {
+        toolTipContent: `Attempted to email these apps however all users opted out of receiving communication.`,
+        children: (0, _.jsxs)(`div`, {
+          className: _,
+          children: [
+            `Appid not Emails (?):`,
+            (0, _.jsx)(`span`, {
+              children: _.rg_appid_not_emailed.length,
+            }),
+          ],
+        }),
+      }),
+      (0, _.jsxs)(`div`, {
+        className: _,
+        children: [
+          `Total PartnerID:`,
+          (0, _.jsx)(`span`, {
+            children: _.unique_partner_count,
+          }),
+        ],
+      }),
+      (0, _.jsxs)(`div`, {
+        className: _,
+        children: [
+          `PartnerID Emailed:`,
+          (0, _.jsx)(`span`, {
+            children: _.partner_eailed,
+          }),
+        ],
+      }),
+      (0, _.jsx)(_, {
+        toolTipContent: `Attempted to email these Partenr however all users opted out of receiving communication.`,
+        children: (0, _.jsxs)(`div`, {
+          className: _,
+          children: [`PartnerID not Emails:`, _.rg_partner_not_emailed.length],
+        }),
+      }),
+      (0, _.jsx)(`br`, {}),
+      (0, _.jsx)(`div`, {
+        children: `Emailed Apps based on Latest Refresh Stats`,
+      }),
+      (0, _.jsxs)(`div`, {
+        className: _,
+        children: [
+          `Eligible Apps:`,
+          (0, _.jsx)(`span`, {
+            children: _,
+          }),
+        ],
+      }),
+      (0, _.jsxs)(`div`, {
+        className: _,
+        children: [
+          `Opted In App:`,
+          (0, _.jsx)(`span`, {
+            children: _,
+          }),
+        ],
+      }),
+      (0, _.jsxs)(`div`, {
+        className: _,
+        children: [
+          `Opted Out App:`,
+          (0, _.jsx)(`span`, {
+            children: _,
+          }),
+        ],
+      }),
+      (0, _.jsxs)(`div`, {
+        className: _,
+        children: [
+          `Invited App:`,
+          (0, _.jsx)(`span`, {
+            children: _,
+          }),
+        ],
+      }),
+      (0, _.jsxs)(`div`, {
+        className: _,
+        children: [
+          `Pruned App:`,
+          (0, _.jsx)(`span`, {
+            children: _,
+          }),
+        ],
+      }),
+      (0, _.jsxs)(`div`, {
+        className: _,
+        children: [
+          `Featured App:`,
+          (0, _.jsx)(`span`, {
+            children: _,
+          }),
+        ],
+      }),
+      (0, _.jsx)(_, {
+        toolTipContent: `These apps need investigation as they were emailed but are not in any known set of apps associated with the events. See the csv for list.`,
+        children: (0, _.jsxs)(`div`, {
+          className: _,
+          children: [
+            `Not In Any Above List (?):`,
+            (0, _.jsx)(`span`, {
+              children: _,
+            }),
+          ],
+        }),
+      }),
+      !_ &&
+        (0, _.jsx)(_, {
+          toolTipContent: `We did not email these invited apps. Either they were invited after the email OR we couldn't find a user to email`,
+          children: (0, _.jsxs)(`div`, {
+            className: `xTtO9MMuq-U-`,
+            children: [
+              `Invited App Not Emailed (?):`,
+              (0, _.jsx)(`span`, {
+                children: _.size,
+              }),
+            ],
+          }),
+        }),
+      !_ &&
+        !!_.size &&
+        (0, _.jsx)(_.Fragment, {
+          children: _
+            ? (0, _.jsx)(_, {
+                strOptInName: _,
+                setInvitedAppMissingEmail: _,
+                serverDef: _,
+              })
+            : (0, _.jsx)(_, {
+                label: `Expand Invited Users Missing Emails`,
+                checked: _,
+                onChange: _,
+              }),
+        }),
+      (0, _.jsx)(`br`, {}),
+      (0, _.jsx)(_, {
+        onClick: () => _(_, _, _, _),
+        children: `Download CSV`,
+      }),
+    ],
+  });
+}
+function _(_, _, _, _) {
+  let _ = _.map((_) => {
+    let _ = _.Get().GetApp(_.appid),
+      _;
+    switch (_.status) {
+      case 0:
+        _ = `uninitialized`;
+        break;
+      case 1:
+        _ = `success`;
+        break;
+      case 2:
+        _ = `generic failed`;
+        break;
+      default:
+        _ = `error code: ` + _.status;
+    }
+    return {
+      accountid: _.accountid,
+      appid: _.appid,
+      appName: _?.GetName() || `unknown`,
+      bReleased: _?.BIsReleased() || !1,
+      releaseDate: _?.BIsReleased() ? _(_.GetReleaseDateRTime()) : ``,
+      timeNotified:
+        _(_.rtime_notified) +
+        ` ` +
+        _(_.rtime_notified, {
+          bForce24HourClock: !1,
+        }),
+      status: _,
+      sentTime:
+        _(_.rtime_notified) +
+        ` ` +
+        _(_.send_rtime, {
+          bForce24HourClock: !1,
+        }),
+      bSkipEmailingSinceEmailUnverified: _.ignored_unverified_email,
+      bSkipEmailingAccountOptedOut: _.ignored_email_optout,
+      bEligible: _.eligible_appids.has(_.appid),
+      bOptedIn: _.opted_in_appids.has(_.appid),
+      bOptedOut: _.opted_out_appids.has(_.appid),
+      bInvited: _.invited_appids.has(_.appid),
+      bPruned: _.pruned_appids.has(_.appid),
+      bFeatured: _.featured_appids.has(_.appid),
+      bNotInAnyList:
+        !_.eligible_appids.has(_.appid) &&
+        !_.opted_in_appids.has(_.appid) &&
+        !_.opted_out_appids.has(_.appid) &&
+        !_.invited_appids.has(_.appid) &&
+        !_.pruned_appids.has(_.appid) &&
+        !_.featured_appids.has(_.appid),
+    };
+  });
+  if (_) {
+    _.WriteCSVToFile(_, `email_result_list.csv`);
+    return;
+  }
+  let _ = new Set(_.map((_) => _.appid).filter(Boolean)),
+    _ = _.invited_appids;
+  (_.GetEmailTargeting() == 512 && (_ = new Set(_.GetCustomAppTargetList())),
+    _?.forEach((_) => {
+      if (_ && !_.has(_)) {
+        let _ = _.Get().GetApp(_);
+        _.push({
+          appid: _,
+          appName: _?.GetName() || `unknown`,
+          bReleased: _?.BIsReleased() || !1,
+          releaseDate: _?.BIsReleased() ? _(_.GetReleaseDateRTime()) : ``,
+          status: `Not Emailed`,
+          bEligible: _.eligible_appids.has(_),
+          bOptedIn: _.opted_in_appids.has(_),
+          bOptedOut: _.opted_out_appids.has(_),
+          bInvited: _.invited_appids.has(_),
+          bPruned: _.pruned_appids.has(_),
+          bFeatured: _.featured_appids.has(_),
+          bNotInAnyList: !1,
+        });
+      }
+    }),
+    _.WriteCSVToFile(_, `email_result_list.csv`));
+}
+function _(_, _, _) {
+  let _ = (0, _.useMemo)(() => Array.from(_ || []), [_]),
+    _ = _(_, _),
+    _ = _(_),
+    _ = _(
+      (0, _.useMemo)(
+        () =>
+          Array.from(_?.values() || [])
+            .filter((_) => _?.length > 0)
+            .map((_) => _[0].partner_id),
+        [_],
+      ),
+    ),
+    _ = (0, _.useMemo)(
+      () =>
+        _ && _
+          ? _.filter((_) => {
+              let _ = _.get(_);
+              if (_?.length > 0) {
+                let _ = _.get(_[0].partner_id);
+                if (_?.length > 0 && _[0]) return !1;
+              }
+              return !0;
+            })
+          : null,
+      [_, _, _],
+    ),
+    _ = (0, _.useMemo)(
+      () => _.filter((_) => _?.get(_)?.time_updated > _),
+      [_, _, _],
+    ),
+    _ = (0, _.useMemo)(
+      () =>
+        _ && _
+          ? _.filter(
+              (_) =>
+                _.findIndex((_) => _ == _) == -1 &&
+                _.findIndex((_) => _ == _) == -1,
+            )
+          : null,
+      [_, _, _],
+    ),
+    _ = null;
+  return (
+    (_ && _ && _ && _ && _ && _) ||
+      (_ = _
+        ? _
+          ? _
+            ? _
+              ? _
+                ? _
+                  ? _(`#Loading`)
+                  : `Computing Unexplained Apps`
+                : `Computing App Registrations`
+              : `Fetching Opt In Registrations per App`
+            : `computing games without comm`
+          : `Loading Contact info for Partners`
+        : `Loading Partner Info For Apps`),
+    {
+      rgAppInvitedAfterEmail: _,
+      rgAppWithoutPromotionContact: _,
+      rgAppUnknownReasons: _,
+      strReason: _,
+    }
+  );
+}
+function _(_) {
+  let { setInvitedAppMissingEmail: _, strOptInName: _, serverDef: _ } = _,
+    {
+      rgAppInvitedAfterEmail: _,
+      rgAppWithoutPromotionContact: _,
+      rgAppUnknownReasons: _,
+      strReason: _,
+    } = _(_, _, _.last_update_time);
+  return _
+    ? (0, _.jsx)(_, {
+        size: `small`,
+        string: _,
+        position: `center`,
+      })
+    : (0, _.jsxs)(_.Fragment, {
+        children: [
+          (0, _.jsxs)(`div`, {
+            className: _,
+            children: [
+              `** Apps Added After Email Sent:`,
+              (0, _.jsx)(`span`, {
+                children: _.length,
+              }),
+            ],
+          }),
+          (0, _.jsx)(_, {
+            toolTipContent: `We can only send emails to users who either took an optin action or is a memmber of the partner which permits emails. These app has neither.`,
+            children: (0, _.jsxs)(`div`, {
+              className: _,
+              children: [
+                `** Apps without comm users (?):`,
+                (0, _.jsx)(`span`, {
+                  children: _.length,
+                }),
+              ],
+            }),
+          }),
+          (0, _.jsxs)(`div`, {
+            className: _,
+            children: [
+              `** Unknown Reason:`,
+              (0, _.jsx)(`span`, {
+                children: _.length,
+              }),
+            ],
+          }),
+        ],
+      });
+}
 function _(_, _, _) {
   let _ = _.filter((_) => _.GetEmailTargeting() == _),
     _ = _.filter((_) => _.BIsDraftEmail()),
@@ -64834,6 +65394,9 @@ var _ = _((_) => {
                       (0, _.jsx)(`th`, {
                         children: `Clone`,
                       }),
+                      (0, _.jsx)(`th`, {
+                        children: `Details`,
+                      }),
                     ],
                   }),
                 }),
@@ -64894,7 +65457,7 @@ function _(_) {
             }),
           }),
           (0, _.jsx)(`td`, {
-            colSpan: 3,
+            colSpan: 4,
           }),
         ],
       })
@@ -64913,6 +65476,7 @@ function _(_) {
     { emailEditModel: _, serverDef: _ } = _,
     _ = _(),
     [_, _, _] = _(),
+    [_, _] = (0, _.useState)(!1),
     _ = _.status == `primed`;
   return (
     (0, _.useEffect)(() => {
@@ -64971,6 +65535,19 @@ function _(_) {
         }),
         (0, _.jsx)(_, {
           emailEditModel: _,
+        }),
+        (0, _.jsx)(`td`, {
+          children: _
+            ? (0, _.jsx)(_, {
+                emailEditModel: _,
+                serverDef: _,
+                bAutomaticEmail: !0,
+              })
+            : (0, _.jsx)(_, {
+                label: `Show Details`,
+                checked: _,
+                onChange: _,
+              }),
         }),
       ],
     })
@@ -65168,527 +65745,6 @@ function _(_) {
       }),
     ],
   });
-}
-var _ = class _ {
-  m_mapPartnerCommList = new Map();
-  m_mapPartnerCallbackList = new Map();
-  m_promiseLoadPartnerContacts = new Map();
-  GetAllPromotionContacts(_) {
-    return this.m_mapPartnerCommList.get(_);
-  }
-  GetListChangeCallback(_) {
-    return (
-      this.m_mapPartnerCallbackList.has(_) ||
-        this.m_mapPartnerCallbackList.set(_, new _()),
-      this.m_mapPartnerCallbackList.get(_)
-    );
-  }
-  BHasPromotionContact(_) {
-    return this.m_mapPartnerCommList.has(_);
-  }
-  async LoadPartnerContactList(_) {
-    return (
-      _ == 0 ||
-      _ == null ||
-      _ == null ||
-      (this.m_promiseLoadPartnerContacts.has(_) ||
-        this.m_promiseLoadPartnerContacts.set(
-          _,
-          this.InternalLoadPartnerContactList(_),
-        ),
-      this.m_promiseLoadPartnerContacts.get(_))
-    );
-  }
-  async InternalLoadPartnerContactList(_) {
-    let _ = null;
-    try {
-      let _ = {
-          partnerid: _,
-          sessionid: _(),
-          bIncludeManagePricingRights: !0,
-        },
-        _ =
-          _.PARTNER_BASE_URL +
-          `promotion/planning/ajaxuserwithreceivecommunications`,
-        _ = await _.default.get(_, {
-          params: _,
-          withCredentials: !0,
-        });
-      if (_?.status == 200 && _?.data?.success == 1) {
-        let _ = new Map();
-        for (let [_, _] of Object.entries(_.data.managepricing))
-          _.set(parseInt(_), _);
-        return (
-          this.m_mapPartnerCommList.set(_, _),
-          this.GetListChangeCallback(_).Dispatch(_),
-          !0
-        );
-      }
-      _ = _(_?.data);
-    } catch (_) {
-      _ = _(_);
-    }
-    return (
-      console.error(
-        `CPartnerContactStore.InternalLoadPartnerContactList: ajax request failed with error: ` +
-          _.strErrorMsg,
-        _,
-      ),
-      !1
-    );
-  }
-  static s_Singleton;
-  static Get() {
-    return ((_.s_Singleton ||= new _()), _.s_Singleton);
-  }
-  constructor() {}
-};
-function _(_) {
-  let [_, _] = (0, _.useState)(_.Get().GetAllPromotionContacts(_));
-  return (
-    (0, _.useEffect)(() => {
-      _.Get().BHasPromotionContact(_)
-        ? _(_.Get().GetAllPromotionContacts(_))
-        : _.Get().LoadPartnerContactList(_);
-    }, [_]),
-    _(_.Get().GetListChangeCallback(_), _),
-    _
-  );
-}
-function _(_) {
-  let [_, _] = (0, _.useState)(null);
-  return (
-    (0, _.useEffect)(() => {
-      if (_?.length > 0) {
-        let _ = _.filter(Boolean).map((_) => _.Get().LoadPartnerContactList(_));
-        Promise.all(_).then(() => {
-          let _ = new Map();
-          (_.forEach((_) => {
-            if (_.Get().BHasPromotionContact(_)) {
-              let _ = _.Get().GetAllPromotionContacts(_);
-              _.set(_, _ ? [..._.keys()] : []);
-            }
-          }),
-            _(_));
-        });
-      }
-    }, [_]),
-    _
-  );
-}
-function _(_) {
-  let { emailEditModel: _, serverDef: _ } = _,
-    _ = _.opt_in_name,
-    { rgEmailSentList: _, oEmailSummary: _ } = _(_.GetServerEmailDefID()),
-    [_, _] = (0, _.useState)(!1),
-    _ = _(_),
-    [_, _] = (0, _.useState)(!1);
-  (0, _.useEffect)(() => {
-    if (_ && !_ && _) {
-      let _ = new Set(_?.map((_) => _.appid).filter(Boolean));
-      _.invited_appids?.forEach((_) => _.add(_));
-      let _ = Array.from(_);
-      _.Get()
-        .QueueMultipleAppRequests(_, {
-          include_release: !0,
-        })
-        .then(() => _(!0));
-    }
-  }, [_, _, _]);
-  let [_, _, _, _, _, _, _, _] = (0, _.useMemo)(() => {
-    let _ = 0,
-      _ = 0,
-      _ = 0,
-      _ = 0,
-      _ = 0,
-      _ = 0,
-      _ = 0,
-      _ = new Set();
-    if (_) {
-      let _ = new Set(_?.map((_) => _.appid).filter(Boolean));
-      (_.forEach((_) => {
-        let _ = !1;
-        (_.eligible_appids.has(_) && ((_ += 1), (_ = !0)),
-          _.opted_in_appids.has(_) && ((_ += 1), (_ = !0)),
-          _.opted_out_appids.has(_) && ((_ += 1), (_ = !0)),
-          _.invited_appids.has(_) && ((_ += 1), (_ = !0)),
-          _.pruned_appids.has(_) && ((_ += 1), (_ = !0)),
-          _.featured_appids.has(_) && ((_ += 1), (_ = !0)),
-          _ || (_ += 1));
-      }),
-        _.invited_appids.forEach((_) => {
-          _ && !_.has(_) && _.add(_);
-        }));
-    }
-    return [_, _, _, _, _, _, _, _];
-  }, [_, _]);
-  if (!_ || !_ || !_) {
-    let _ = _(`#Loading`);
-    return (
-      _
-        ? _
-          ? _ || (_ = `Loading App OptIn Breakdown`)
-          : (_ = `Loading App Details`)
-        : (_ = `Loading Raw Email Stats`),
-      (0, _.jsx)(_, {
-        position: `center`,
-        size: `medium`,
-        string: _,
-      })
-    );
-  }
-  return (0, _.jsxs)(`div`, {
-    children: [
-      (0, _.jsxs)(`div`, {
-        className: _,
-        children: [
-          `Total Appid:`,
-          (0, _.jsx)(`span`, {
-            children: _.unique_appid_count,
-          }),
-        ],
-      }),
-      (0, _.jsxs)(`div`, {
-        className: _,
-        children: [
-          `Appid Emailed:`,
-          (0, _.jsx)(`span`, {
-            children: _.appid_emailed,
-          }),
-        ],
-      }),
-      (0, _.jsx)(_, {
-        toolTipContent: `Attempted to email these apps however all users opted out of receiving communication.`,
-        children: (0, _.jsxs)(`div`, {
-          className: _,
-          children: [
-            `Appid not Emails (?):`,
-            (0, _.jsx)(`span`, {
-              children: _.rg_appid_not_emailed.length,
-            }),
-          ],
-        }),
-      }),
-      (0, _.jsxs)(`div`, {
-        className: _,
-        children: [
-          `Total PartnerID:`,
-          (0, _.jsx)(`span`, {
-            children: _.unique_partner_count,
-          }),
-        ],
-      }),
-      (0, _.jsxs)(`div`, {
-        className: _,
-        children: [
-          `PartnerID Emailed:`,
-          (0, _.jsx)(`span`, {
-            children: _.partner_eailed,
-          }),
-        ],
-      }),
-      (0, _.jsx)(_, {
-        toolTipContent: `Attempted to email these Partenr however all users opted out of receiving communication.`,
-        children: (0, _.jsxs)(`div`, {
-          className: _,
-          children: [`PartnerID not Emails:`, _.rg_partner_not_emailed.length],
-        }),
-      }),
-      (0, _.jsx)(`br`, {}),
-      (0, _.jsx)(`div`, {
-        children: `Emailed Apps based on Latest Refresh Stats`,
-      }),
-      (0, _.jsxs)(`div`, {
-        className: _,
-        children: [
-          `Eligible Apps:`,
-          (0, _.jsx)(`span`, {
-            children: _,
-          }),
-        ],
-      }),
-      (0, _.jsxs)(`div`, {
-        className: _,
-        children: [
-          `Opted In App:`,
-          (0, _.jsx)(`span`, {
-            children: _,
-          }),
-        ],
-      }),
-      (0, _.jsxs)(`div`, {
-        className: _,
-        children: [
-          `Opted Out App:`,
-          (0, _.jsx)(`span`, {
-            children: _,
-          }),
-        ],
-      }),
-      (0, _.jsxs)(`div`, {
-        className: _,
-        children: [
-          `Invited App:`,
-          (0, _.jsx)(`span`, {
-            children: _,
-          }),
-        ],
-      }),
-      (0, _.jsxs)(`div`, {
-        className: _,
-        children: [
-          `Pruned App:`,
-          (0, _.jsx)(`span`, {
-            children: _,
-          }),
-        ],
-      }),
-      (0, _.jsxs)(`div`, {
-        className: _,
-        children: [
-          `Featured App:`,
-          (0, _.jsx)(`span`, {
-            children: _,
-          }),
-        ],
-      }),
-      (0, _.jsx)(_, {
-        toolTipContent: `These apps need investigation as they were emailed but are not in any known set of apps associated with the events. See the csv for list.`,
-        children: (0, _.jsxs)(`div`, {
-          className: _,
-          children: [
-            `Not In Any Above List (?):`,
-            (0, _.jsx)(`span`, {
-              children: _,
-            }),
-          ],
-        }),
-      }),
-      (0, _.jsx)(_, {
-        toolTipContent: `We did not email these invited apps. Either they were invited after the email OR we couldn't find a user to email`,
-        children: (0, _.jsxs)(`div`, {
-          className: _,
-          children: [
-            `Invited App Not Emailed (?):`,
-            (0, _.jsx)(`span`, {
-              children: _.size,
-            }),
-          ],
-        }),
-      }),
-      !!_.size &&
-        (0, _.jsx)(_.Fragment, {
-          children: _
-            ? (0, _.jsx)(_, {
-                strOptInName: _,
-                setInvitedAppMissingEmail: _,
-                serverDef: _,
-              })
-            : (0, _.jsx)(_, {
-                label: `Expand Invited Users Missing Emails`,
-                checked: _,
-                onChange: _,
-              }),
-        }),
-      (0, _.jsx)(`br`, {}),
-      (0, _.jsx)(_, {
-        onClick: () => _(_, _, _),
-        children: `Download CSV`,
-      }),
-    ],
-  });
-}
-function _(_, _, _) {
-  let _ = _.map((_) => {
-      let _ = _.Get().GetApp(_.appid),
-        _;
-      switch (_.status) {
-        case 0:
-          _ = `uninitialized`;
-          break;
-        case 1:
-          _ = `success`;
-          break;
-        case 2:
-          _ = `generic failed`;
-          break;
-        default:
-          _ = `error code: ` + _.status;
-      }
-      return {
-        accountid: _.accountid,
-        appid: _.appid,
-        appName: _?.GetName() || `unknown`,
-        bReleased: _?.BIsReleased() || !1,
-        releaseDate: _?.BIsReleased() ? _(_.GetReleaseDateRTime()) : ``,
-        timeNotified:
-          _(_.rtime_notified) +
-          ` ` +
-          _(_.rtime_notified, {
-            bForce24HourClock: !1,
-          }),
-        status: _,
-        sentTime:
-          _(_.rtime_notified) +
-          ` ` +
-          _(_.send_rtime, {
-            bForce24HourClock: !1,
-          }),
-        bSkipEmailingSinceEmailUnverified: _.ignored_unverified_email,
-        bSkipEmailingAccountOptedOut: _.ignored_email_optout,
-        bEligible: _.eligible_appids.has(_.appid),
-        bOptedIn: _.opted_in_appids.has(_.appid),
-        bOptedOut: _.opted_out_appids.has(_.appid),
-        bInvited: _.invited_appids.has(_.appid),
-        bPruned: _.pruned_appids.has(_.appid),
-        bFeatured: _.featured_appids.has(_.appid),
-        bNotInAnyList:
-          !_.eligible_appids.has(_.appid) &&
-          !_.opted_in_appids.has(_.appid) &&
-          !_.opted_out_appids.has(_.appid) &&
-          !_.invited_appids.has(_.appid) &&
-          !_.pruned_appids.has(_.appid) &&
-          !_.featured_appids.has(_.appid),
-      };
-    }),
-    _ = new Set(_.map((_) => _.appid).filter(Boolean)),
-    _ = _.invited_appids;
-  (_.GetEmailTargeting() == 512 && (_ = new Set(_.GetCustomAppTargetList())),
-    _?.forEach((_) => {
-      if (_ && !_.has(_)) {
-        let _ = _.Get().GetApp(_);
-        _.push({
-          appid: _,
-          appName: _?.GetName() || `unknown`,
-          bReleased: _?.BIsReleased() || !1,
-          releaseDate: _?.BIsReleased() ? _(_.GetReleaseDateRTime()) : ``,
-          status: `Not Emailed`,
-          bEligible: _.eligible_appids.has(_),
-          bOptedIn: _.opted_in_appids.has(_),
-          bOptedOut: _.opted_out_appids.has(_),
-          bInvited: _.invited_appids.has(_),
-          bPruned: _.pruned_appids.has(_),
-          bFeatured: _.featured_appids.has(_),
-          bNotInAnyList: !1,
-        });
-      }
-    }),
-    _.WriteCSVToFile(_, `email_result_list.csv`));
-}
-function _(_, _, _) {
-  let _ = (0, _.useMemo)(() => Array.from(_ || []), [_]),
-    _ = _(_, _),
-    _ = _(_),
-    _ = _(
-      (0, _.useMemo)(
-        () =>
-          Array.from(_?.values() || [])
-            .filter((_) => _?.length > 0)
-            .map((_) => _[0].partner_id),
-        [_],
-      ),
-    ),
-    _ = (0, _.useMemo)(
-      () =>
-        _ && _
-          ? _.filter((_) => {
-              let _ = _.get(_);
-              if (_?.length > 0) {
-                let _ = _.get(_[0].partner_id);
-                if (_?.length > 0 && _[0]) return !1;
-              }
-              return !0;
-            })
-          : null,
-      [_, _, _],
-    ),
-    _ = (0, _.useMemo)(
-      () => _.filter((_) => _?.get(_)?.time_updated > _),
-      [_, _, _],
-    ),
-    _ = (0, _.useMemo)(
-      () =>
-        _ && _
-          ? _.filter(
-              (_) =>
-                _.findIndex((_) => _ == _) == -1 &&
-                _.findIndex((_) => _ == _) == -1,
-            )
-          : null,
-      [_, _, _],
-    ),
-    _ = null;
-  return (
-    (_ && _ && _ && _ && _ && _) ||
-      (_ = _
-        ? _
-          ? _
-            ? _
-              ? _
-                ? _
-                  ? _(`#Loading`)
-                  : `Computing Unexplained Apps`
-                : `Computing App Registrations`
-              : `Fetching Opt In Registrations per App`
-            : `computing games without comm`
-          : `Loading Contact info for Partners`
-        : `Loading Partner Info For Apps`),
-    {
-      rgAppInvitedAfterEmail: _,
-      rgAppWithoutPromotionContact: _,
-      rgAppUnknownReasons: _,
-      strReason: _,
-    }
-  );
-}
-function _(_) {
-  let { setInvitedAppMissingEmail: _, strOptInName: _, serverDef: _ } = _,
-    {
-      rgAppInvitedAfterEmail: _,
-      rgAppWithoutPromotionContact: _,
-      rgAppUnknownReasons: _,
-      strReason: _,
-    } = _(_, _, _.last_update_time);
-  return _
-    ? (0, _.jsx)(_, {
-        size: `small`,
-        string: _,
-        position: `center`,
-      })
-    : (0, _.jsxs)(_.Fragment, {
-        children: [
-          (0, _.jsxs)(`div`, {
-            className: _,
-            children: [
-              `** Apps Added After Email Sent:`,
-              (0, _.jsx)(`span`, {
-                children: _.length,
-              }),
-            ],
-          }),
-          (0, _.jsx)(_, {
-            toolTipContent: `We can only send emails to users who either took an optin action or is a memmber of the partner which permits emails. These app has neither.`,
-            children: (0, _.jsxs)(`div`, {
-              className: _,
-              children: [
-                `** Apps without comm users (?):`,
-                (0, _.jsx)(`span`, {
-                  children: _.length,
-                }),
-              ],
-            }),
-          }),
-          (0, _.jsxs)(`div`, {
-            className: _,
-            children: [
-              `** Unknown Reason:`,
-              (0, _.jsx)(`span`, {
-                children: _.length,
-              }),
-            ],
-          }),
-        ],
-      });
 }
 function _(_) {
   if (_.ignored_unverified_email) return `skipped: no verified email`;
@@ -88895,8 +88951,33 @@ function _(_) {
   });
 }
 function _(_) {
+  let { color: _, fnSetColor: _ } = _,
+    { openColorPicker: _ } = _();
+  return (0, _.jsxs)(`div`, {
+    className: _,
+    children: [
+      (0, _.jsx)(_, {
+        className: _,
+        onClick: (_) =>
+          _(_, {
+            color: _,
+            onChange: _,
+          }),
+        style: {
+          backgroundColor: _,
+        },
+        children: _(`#Sale_BackgroundColor`),
+      }),
+      (0, _.jsx)(_, {
+        className: _,
+        onClick: () => _(``),
+        children: _(`#Sale_BackgroundColor_Reset`),
+      }),
+    ],
+  });
+}
+function _(_) {
   let { model: _, fnOnDirty: _ } = _,
-    { openColorPicker: _ } = _(),
     [_, _] = _(() => [_.sale_background_color, _.sale_background_repeat]);
   return (0, _.jsxs)(`div`, {
     className: _(_, _),
@@ -88907,32 +88988,11 @@ function _(_) {
           (0, _.jsx)(_, {
             children: _(`#Sale_Section_Background_Color`),
           }),
-          (0, _.jsxs)(`div`, {
-            className: _,
-            children: [
-              (0, _.jsx)(_, {
-                className: _,
-                onClick: (_) => {
-                  _(_, {
-                    color: _,
-                    onChange: (_) => {
-                      ((_.sale_background_color = _), _());
-                    },
-                  });
-                },
-                style: {
-                  backgroundColor: _,
-                },
-                children: _(`#Sale_BackgroundColor`),
-              }),
-              (0, _.jsx)(_, {
-                className: _,
-                onClick: (_) => {
-                  ((_.sale_background_color = ``), _());
-                },
-                children: _(`#Sale_BackgroundColor_Reset`),
-              }),
-            ],
+          (0, _.jsx)(_, {
+            color: _,
+            fnSetColor: (_) => {
+              ((_.sale_background_color = _), _());
+            },
           }),
         ],
       }),

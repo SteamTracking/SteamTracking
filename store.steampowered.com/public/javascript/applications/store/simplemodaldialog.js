@@ -4,12 +4,12 @@
 import { o as e } from "./chunk~f025431ab0.js";
 import { It as t, M as n, dt as r } from "./chunk~01cfc309bf.js";
 import {
-  Gc as i,
-  Ha as a,
-  Ic as o,
-  Ol as s,
-  ix as c,
-  kl as l,
+  El as i,
+  Hc as a,
+  Nc as o,
+  Tl as s,
+  Va as c,
+  ex as l,
 } from "./main.js";
 var u = e(t(), 1),
   d = e(n(), 1),
@@ -30,9 +30,9 @@ function _(e) {
       className: n,
       navID: r,
       children: i,
-      allowScrollBehind: o,
-      onPointerDown: s,
-      onPointerUp: c,
+      allowScrollBehind: a,
+      onPointerDown: o,
+      onPointerUp: s,
       ...l
     } = e,
     [p, h] = u.useState(!1),
@@ -48,15 +48,15 @@ function _(e) {
     _ = u.useRef(!1),
     y = u.useCallback(
       (e) => {
-        ((_.current = e.target == e.currentTarget), s?.(e));
+        ((_.current = e.target == e.currentTarget), o?.(e));
       },
-      [s],
+      [o],
     ),
     b = u.useCallback(
       (e) => {
-        (e.target != e.currentTarget && (_.current = !1), c?.(e));
+        (e.target != e.currentTarget && (_.current = !1), s?.(e));
       },
-      [c],
+      [s],
     ),
     x = u.useCallback(
       (e) => {
@@ -69,28 +69,28 @@ function _(e) {
     onClose: t,
     children: (0, m.jsx)(`dialog`, {
       ref: g,
-      className: (0, d.default)(f, !o && p && `egtbEvvs2Oc-`, n),
+      className: (0, d.default)(f, !a && p && `egtbEvvs2Oc-`, n),
       onClose: () => t(`onclose`),
       onClick: x,
       ...l,
       onPointerDown: y,
       onPointerUp: b,
-      children: (0, m.jsx)(a, { children: i }),
+      children: (0, m.jsx)(c, { children: i }),
     }),
   });
 }
 function v(e) {
   let { navID: t, onClose: n, children: r } = e,
-    i = u.useCallback(() => n(`cancelbutton`), [n]),
-    a = u.useRef(void 0);
+    a = u.useCallback(() => n(`cancelbutton`), [n]),
+    o = u.useRef(void 0);
   return (
-    s(a, !0, !0),
-    c()
-      ? (0, m.jsx)(l, {
+    s(o, !0, !0),
+    l()
+      ? (0, m.jsx)(i, {
           navID: t ?? `ModalDialog`,
-          onCancelButton: i,
+          onCancelButton: a,
           modal: !0,
-          navTreeRef: a,
+          navTreeRef: o,
           children: r,
         })
       : (0, m.jsx)(m.Fragment, { children: r })
@@ -113,7 +113,7 @@ function w(e) {
     onClose: t,
     className: n,
     navID: r,
-    children: a,
+    children: i,
     strTitle: s,
     wideMode: c,
     ...l
@@ -126,7 +126,7 @@ function w(e) {
       className: (0, d.default)(n, b, c && `GJxb9L6ppZw-`),
       children: [
         ` `,
-        (0, m.jsxs)(i, {
+        (0, m.jsxs)(a, {
           className: x,
           children: [
             s && (0, m.jsx)(`div`, { className: `pxN-7GRnbkY-`, children: s }),
@@ -137,7 +137,7 @@ function w(e) {
             }),
           ],
         }),
-        (0, m.jsx)(`div`, { className: C, children: a }),
+        (0, m.jsx)(`div`, { className: C, children: i }),
       ],
     }),
   });

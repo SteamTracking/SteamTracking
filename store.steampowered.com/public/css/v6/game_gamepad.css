@@ -1112,6 +1112,14 @@ html.GamepadMode body.v6 .page_content {
 	background-color: var(--gpBackground-DarkHard);
 }
 
+html.GamepadMode #game_highlights {
+	padding: 0;
+}
+
+html.GamepadMode [data-featuretarget="write-review"] {
+	margin: 24px 0;
+}
+
 html.GamepadMode body.v6 .review_ctn .page_content {
 	padding: 12px 0px;
 	background-color: unset;
@@ -2205,6 +2213,7 @@ html.GamepadMode .page_content_ctn .page_content.middle_page {
 	display: flex;
 	flex-direction: row-reverse;
 	justify-content: space-between;
+	padding-top: 20px;
 }
 
 /* Content requires base game */

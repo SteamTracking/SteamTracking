@@ -215,6 +215,10 @@ html.responsive.touch .nHdn-Ea4zSg- .maxz19gKOQc- .rsPEubiF9HI- {
 .-UQT03dsikU- .e217oOT2n-w- .ojxRGZ9ipx0- {
   width: 100%;
 }
+.-UQT03dsikU- .e217oOT2n-w- .ojxRGZ9ipx0-.oHnt-uNqzYw- {
+  filter: blur(30px);
+  clip-path: inset(0);
+}
 .-UQT03dsikU- .e217oOT2n-w- video {
   animation: 0.5s ease-in-out j-d9Rkdu7Xo-;
 }

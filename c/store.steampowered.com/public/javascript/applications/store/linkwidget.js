@@ -873,6 +873,8 @@ function _(_) {
       placeholderHeight: _,
       nHiddenCapsules: _,
       personalizedCarousels: _,
+      title: _,
+      subtitle: _,
       children: _,
     } = _,
     [_, _] = _.useState(void 0),
@@ -907,6 +909,8 @@ function _(_) {
             language: _,
             nHiddenCapsules: _,
             personalizedCarousels: _,
+            title: _,
+            subtitle: _,
             bShowSeeMoreHint: _,
             bUseGamepadLinkHint: !0,
             eGamepadLinkHintButton: `X`,
@@ -1280,7 +1284,7 @@ function _(_) {
 }
 function _(_) {
   let { language: _, link: _ } = _,
-    _ = _(),
+    _ = _.EREALM === _.k_ESteamRealmChina,
     [_, _, _] = _(() => [
       _.GetWithFallback(_.localized_link_capsule, _),
       _ ? _.sc_url : _.url,

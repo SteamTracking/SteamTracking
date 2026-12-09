@@ -137,10 +137,9 @@ import {
   _,
   _,
 } from "./chunk~e70aabe4d7.js";
-import { _, _ } from "./chunk~70c16cc80c.js";
 import { _, _, _, _, _ } from "./chunk~a825a84845.js";
 import { _ } from "./chunk~b390ee0f78.js";
-import { _ } from "./chunk~43407e91ef.js";
+import { _, _ } from "./chunk~43407e91ef.js";
 import { _, _, _, _, _ } from "./chunk~cbbb6ae37c.js";
 import { _ } from "./chunk~e7f5a67b58.js";
 import { _ } from "./chunk~8681f5c764.js";
@@ -192,6 +191,7 @@ import {
 } from "./chunk~05a38bc848.js";
 import { _, _ } from "./chunk~af1574091f.js";
 import "./chunk~a6b9ae1345.js";
+import { _, _ } from "./chunk~70c16cc80c.js";
 import "./chunk~ca0c999570.js";
 import { _ } from "./chunk~f0141d9521.js";
 import { _ } from "./chunk~2f8c67b4de.js";
@@ -536,6 +536,12 @@ function _() {
 function _() {
   return !1;
 }
+function _(_, _) {
+  let _ = `${_}curator/${_.clanSteamID.GetAccountID()}`;
+  return _.BIsCreatorHomeSaleLanding() && _.GetSaleVanity()
+    ? `${_}/sale/${encodeURIComponent(_.GetSaleVanity().toLowerCase())}`
+    : _;
+}
 function _(_) {
   return _.clanSteamID.GetAccountID() === 45479024 && !1;
 }
@@ -614,7 +620,7 @@ function _(_, _, _, _) {
         ? _
           ? `${_(_)}/${_.GetSaleUpdateLandingPageVanity()}`
           : _
-            ? `${_}curator/${_.clanSteamID.GetAccountID()}`
+            ? _(_, _)
             : _ +
               _(
                 _.clanSteamID.GetAccountID(),
@@ -630,7 +636,7 @@ function _(_, _, _, _) {
       if (_.clanSteamID.GetAccountID() == _())
         return `${_.STORE_BASE_URL}meetsteam/${_}`;
       if (_) return `${_(_)}/${_.GetSaleUpdateLandingPageVanity()}`;
-      if (_) return `${_}curator/${_.clanSteamID.GetAccountID()}`;
+      if (_) return _(_, _);
       {
         let _ = _.appid
             ? `app/${_.appid}`
@@ -4145,17 +4151,21 @@ function _(_) {
 function _(_) {
   let _ = _(),
     _ = _(940),
-    _ = String(_(_.args, `autoadvance`)).toLowerCase() === `true`;
-  return (0, _.jsx)(_, {
-    hideArrows: !_,
-    hidePips: _,
-    visibleElements: 1,
-    useTestScrollbar: !1,
-    bLazyRenderChildren: !0,
-    screenIsWide: _,
-    bAutoAdvance: _,
-    className: _,
-    children: _.children,
+    _ = String(_(_.args, `autoadvance`)).toLowerCase() === `true`,
+    _ = _.useContext(_);
+  return (0, _.jsx)(_.Provider, {
+    value: _ || !_,
+    children: (0, _.jsx)(_, {
+      hideArrows: !_,
+      hidePips: _,
+      visibleElements: 1,
+      useTestScrollbar: !1,
+      bLazyRenderChildren: !0,
+      screenIsWide: _,
+      bAutoAdvance: _,
+      className: _,
+      children: _.children,
+    }),
   });
 }
 var _ = `FQV2hlT8BYs-`;

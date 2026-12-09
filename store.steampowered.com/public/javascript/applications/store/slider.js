@@ -4,17 +4,17 @@
 import { o as e, r as t } from "./chunk~f025431ab0.js";
 import { It as n, M as r, dt as i } from "./chunk~01cfc309bf.js";
 import {
-  Da as a,
-  Ea as o,
-  Gx as s,
-  Na as c,
-  Oa as l,
-  Pa as u,
-  Ta as d,
-  _a as f,
-  ja as p,
-  ma as m,
-  pS as h,
+  Aa as a,
+  Da as o,
+  Ea as s,
+  Ma as c,
+  Na as l,
+  Ta as u,
+  Vx as d,
+  ga as f,
+  lS as p,
+  pa as m,
+  wa as h,
 } from "./main.js";
 var g = e(n(), 1),
   _ = e(r(), 1),
@@ -70,8 +70,8 @@ function P(e) {
       color: a,
       children: s,
       value: c,
-      onValueChange: f,
-      ...p
+      onValueChange: d,
+      ...f
     } = e,
     [b, S] = (0, g.useState)({}),
     C = (0, g.useCallback)(
@@ -103,32 +103,32 @@ function P(e) {
           i = t > 0 ? -1 : r;
         c !== null &&
           ((i = n.findIndex(([e]) => e === c)),
-          h(i !== -1, `Could not find current segmented value position`));
+          p(i !== -1, `Could not find current segmented value position`));
         for (let a = 1; a <= r; a++) {
           let [o, s] = n[(((i + t * a) % r) + r) % r];
           if (!s.bDisabled) {
-            (o !== c && f(o), e.stopPropagation(), e.preventDefault());
+            (o !== c && d(o), e.stopPropagation(), e.preventDefault());
             break;
           }
         }
       }
     },
-    E = o(`SegmentedControl`, t),
-    D = d(r),
-    O = u(D),
+    E = u(`SegmentedControl`, t),
+    D = h(r),
+    O = l(D),
     k = (0, g.useMemo)(
       () => ({
         value: c,
-        onValueChange: f,
+        onValueChange: d,
         register: C,
         unregister: w,
         radius: n,
         size: O,
       }),
-      [c, f, C, w, n, O],
+      [c, d, C, w, n, O],
     );
   return (0, M.jsx)(m, {
-    ...p,
+    ...f,
     clickable: !1,
     hoverable: !1,
     focusable: !1,
@@ -141,7 +141,7 @@ function P(e) {
     onKeyDown: T,
     children: (0, M.jsx)(N.Provider, {
       value: k,
-      children: (0, M.jsxs)(l, {
+      children: (0, M.jsxs)(o, {
         className: x,
         style: {
           "--outer-radius":
@@ -160,12 +160,12 @@ function P(e) {
 function F(e) {
   let { value: t, children: n, disabled: r } = e,
     i = (0, g.useContext)(N),
-    [o, s] = (0, g.useState)(),
+    [a, o] = (0, g.useState)(),
     { register: c, unregister: l } = i || {};
   if (
     ((0, g.useEffect)(
-      () => (!o || !c || !l ? () => {} : (c(o, t, !!r), () => l(o, t))),
-      [c, l, t, o, r],
+      () => (!a || !c || !l ? () => {} : (c(a, t, !!r), () => l(a, t))),
+      [c, l, t, a, r],
     ),
     !i)
   )
@@ -176,10 +176,10 @@ function F(e) {
       (e.stopPropagation(), e.preventDefault(), !(p || r) && d(t));
     },
     h = n === void 0 ? t : n;
-  return (0, M.jsx)(a, {
+  return (0, M.jsx)(s, {
     justify: `center`,
     align: `center`,
-    ref: s,
+    ref: o,
     onClick: m,
     "data-selected": p ? `true` : `false`,
     className: (0, _.default)(w, f && v[`Size-${f}`], r ? E : ``),
@@ -196,7 +196,7 @@ function I(e) {
 ((I.Item = F), (I.Root = P));
 function L(e) {
   let { radius: t, color: n, size: r } = e;
-  return (0, M.jsx)(l, {
+  return (0, M.jsx)(o, {
     className: (0, _.default)(S, r && v[`Size-${r}`]),
     children: (0, M.jsx)(`div`, { className: b, "data-accent-color": n }),
   });
@@ -248,38 +248,38 @@ function W(e) {
   let { children: t, color: n, ...r } = e,
     {
       min: i,
-      max: a,
-      onValueChange: o,
-      value: s,
-      step: l = 1,
-      onValueSettled: u,
-      ...d
+      max: o,
+      onValueChange: s,
+      value: l,
+      step: u = 1,
+      onValueSettled: d,
+      ...f
     } = r,
-    f = {
+    p = {
       min: i,
-      max: a,
-      step: l,
-      value: s,
-      onValueChange: o,
-      onValueSettled: u,
+      max: o,
+      step: u,
+      value: l,
+      onValueChange: s,
+      onValueSettled: d,
     },
-    m = c({ ...d, className: z }, p),
+    m = c({ ...f, className: z }, a),
     h = (0, g.useRef)(null),
     _ = (0, g.useRef)(null),
     [v] = (0, g.useState)(() => new Set()),
     [y, b] = (0, g.useState)(!1);
   return (0, M.jsx)(U.Provider, {
-    value: { ...f, handles: v, bDragActive: y },
+    value: { ...p, handles: v, bDragActive: y },
     children: (0, M.jsx)(`div`, {
       ...m,
       "data-accent-color": n,
       ref: h,
       onPointerDown: (e) => {
         if (h.current) {
-          if ((e.target.setPointerCapture(e.pointerId), typeof s != `number`)) {
+          if ((e.target.setPointerCapture(e.pointerId), typeof l != `number`)) {
             let t = h.current.getBoundingClientRect(),
-              n = Z(G(h.current, t, e.clientX), [0, t.width], [i, a]);
-            _.current = { activeValueIndex: q(s, n), bMoved: !1 };
+              n = Z(G(h.current, t, e.clientX), [0, t.width], [i, o]);
+            _.current = { activeValueIndex: q(l, n), bMoved: !1 };
           } else _.current = { activeValueIndex: 0, bMoved: !1 };
           b(!0);
         }
@@ -288,34 +288,34 @@ function W(e) {
         let t = e.target;
         t.hasPointerCapture(e.pointerId) &&
           (t.releasePointerCapture(e.pointerId),
-          u && _.current?.bMoved && u(s),
+          d && _.current?.bMoved && d(l),
           b(!1));
       },
       onPointerMove: (e) => {
         if (e.target.hasPointerCapture(e.pointerId) && h.current && _.current) {
           let t = h.current.getBoundingClientRect(),
             n = Q({
-              value: Z(G(h.current, t, e.clientX), [0, t.width], [i, a]),
+              value: Z(G(h.current, t, e.clientX), [0, t.width], [i, o]),
               min: i,
-              max: a,
-              step: l,
+              max: o,
+              step: u,
             }),
-            r = [...s];
+            r = [...l];
           ((r[_.current.activeValueIndex] = n),
             r.sort((e, t) => e - t),
             (_.current.activeValueIndex = r.indexOf(n)),
             (_.current.bMoved = !0),
-            o(r));
+            s(r));
         }
       },
       onClick: (e) => {
         if (!h.current || _.current?.bMoved) return;
         let t = h.current.getBoundingClientRect(),
-          n = Z(G(h.current, t, e.clientX), [0, t.width], [i, a]),
-          r = Q({ value: n, min: i, max: a, step: l }),
-          c = q(s, n),
-          d = [...s];
-        ((d[c] = r), o(d), u && u(d));
+          n = Z(G(h.current, t, e.clientX), [0, t.width], [i, o]),
+          r = Q({ value: n, min: i, max: o, step: u }),
+          a = q(l, n),
+          c = [...l];
+        ((c[a] = r), s(c), d && d(c));
       },
       children: (0, M.jsx)(`div`, { className: B, children: t }),
     }),
@@ -346,7 +346,7 @@ function J(e) {
 function Y(e) {
   let { start: t, end: n, render: r } = e,
     i = (0, g.useContext)(U);
-  h(i, `SliderRange must be used within a SliderRoot!`);
+  p(i, `SliderRange must be used within a SliderRoot!`);
   let { min: a, max: o } = i,
     s = $(t, a, o),
     c = 100 - $(n, a, o);
@@ -363,7 +363,7 @@ function Y(e) {
 function X(e) {
   let { render: t } = e,
     n = (0, g.useContext)(U);
-  h(n, `SliderHandle must be used within a SliderRoot!`);
+  p(n, `SliderHandle must be used within a SliderRoot!`);
   let {
       min: r,
       max: i,
@@ -374,13 +374,13 @@ function X(e) {
       onValueSettled: l,
     } = n,
     [u, d] = (0, g.useState)(null),
-    [p, m] = (0, g.useState)(-1);
+    [m, h] = (0, g.useState)(-1);
   (0, g.useEffect)(
-    () => (u ? (a.add(u), m(a.size - 1), () => a.delete(u)) : () => {}),
+    () => (u ? (a.add(u), h(a.size - 1), () => a.delete(u)) : () => {}),
     [u, a],
   );
-  let _ = p > -1,
-    v = { "--handle-pct": `${$(_ ? o[p] : r, r, i)}%` },
+  let _ = m > -1,
+    v = { "--handle-pct": `${$(_ ? o[m] : r, r, i)}%` },
     y = (e) => {
       switch (e.key) {
         case `ArrowRight`:
@@ -391,9 +391,9 @@ function X(e) {
           e.currentTarget.matches(`:dir(rtl)`) && (t = `ArrowLeft`);
           let n = e.key === t || e.key === `ArrowUp`,
             a = s * (n ? 1 : -1),
-            u = Q({ value: o[p] + a, min: r, max: i, step: s }),
+            u = Q({ value: o[m] + a, min: r, max: i, step: s }),
             d = [...o];
-          ((d[p] = K(o, p, u)),
+          ((d[m] = K(o, m, u)),
             c(d),
             l && l(d),
             e.preventDefault(),
@@ -404,9 +404,9 @@ function X(e) {
         case `PageDown`: {
           let t = e.key === `PageUp`,
             n = Math.round((i - r) / 10) * (t ? 1 : -1),
-            a = Q({ value: o[p] + n, min: r, max: i, step: s }),
+            a = Q({ value: o[m] + n, min: r, max: i, step: s }),
             u = [...o];
-          ((u[p] = K(o, p, a)),
+          ((u[m] = K(o, m, a)),
             c(u),
             l && l(u),
             e.preventDefault(),
@@ -419,26 +419,26 @@ function X(e) {
   let b = {
     ref: d,
     role: `slider`,
-    "aria-valuenow": o[p],
+    "aria-valuenow": o[m],
     "aria-valuemin": r,
     "aria-valuemax": i,
     tabIndex: 0,
     onKeyDown: y,
   };
   return f(t, (0, M.jsx)(`span`, { className: ee, style: v }), b, {
-    value: o[p],
+    value: o[m],
     bDragActive: n.bDragActive,
   });
 }
 function Z(e, t, n) {
   if (t[0] === t[1] || n[0] === n[1]) return n[0];
   let r = ((n[1] - n[0]) / (t[1] - t[0])) * (e - t[0]) + n[0];
-  return s(r, n[0], n[1]);
+  return d(r, n[0], n[1]);
 }
 function Q(e) {
   let { value: t, min: n, max: r, step: i } = e,
     a = Math.round((t - n) / i) / (1 / i);
-  return s(a + n, n, r);
+  return d(a + n, n, r);
 }
 function $(e, t, n) {
   return ((e - t) / (n - t)) * 100;

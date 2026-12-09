@@ -3,46 +3,46 @@
 
 import { o as e } from "./chunk~f025431ab0.js";
 import {
-  F as t,
-  It as n,
+  B as t,
+  F as n,
   M as r,
   N as i,
   P as a,
-  R as o,
+  Rt as o,
   S as s,
-  V as c,
-  k as l,
-  st as u,
-  z as d,
+  U as c,
+  V as l,
+  k as u,
+  lt as d,
 } from "./chunk~01cfc309bf.js";
 import { Jt as f, jn as p, l as m, qt as ee } from "./chunk~3f4314f3b4.js";
-import { l as te, m as ne, n as re } from "./chunk~6eb508043a.js";
-import { i as h } from "./chunk~437071091c.js";
-import { B as g } from "./chunk~05a38bc848.js";
+import { l as te, m as ne, n as h } from "./chunk~6eb508043a.js";
+import { i as g } from "./chunk~437071091c.js";
+import { B as _ } from "./chunk~05a38bc848.js";
 import {
-  Ft as ie,
-  It as ae,
-  Lt as oe,
-  Rt as se,
-  n as ce,
-  t as le,
-  zt as ue,
+  Ft as re,
+  It as ie,
+  Lt as ae,
+  Rt as oe,
+  n as se,
+  t as ce,
+  zt as le,
 } from "./chunk~77ea210942.js";
-import { a as de, n as _ } from "./chunk~0111fcd096.js";
+import { a as ue, n as v } from "./chunk~0111fcd096.js";
 import {
-  Ap as v,
-  Cf as y,
+  $h as y,
+  Ap as b,
+  Cf as de,
   Cp as fe,
-  Df as b,
-  Hf as x,
-  Ih as S,
+  Df as x,
+  Hf as S,
   Ji as pe,
   Lf as C,
   Pd as w,
   Qd as T,
+  Rh as E,
   Xf as me,
   Yf as he,
-  Zh as E,
   af as D,
   d as ge,
   kp as O,
@@ -53,10 +53,10 @@ import {
   sf as ye,
   wp as be,
 } from "./main.js";
-var j = e(n()),
-  M = u(),
-  N = e(l()),
-  P = e(de()),
+var j = e(o()),
+  M = d(),
+  N = e(u()),
+  P = e(ue()),
   F = (function (e) {
     return (
       (e[(e.k_eLibrary = 1)] = `k_eLibrary`),
@@ -89,7 +89,7 @@ var j = e(n()),
           w.Get().GetApp(e)?.GetName() ?? T(`#EventCalendar_MuteApp_Unknown`)
         );
       if (t) {
-        let e = h.GetClanInfoByClanAccountID(t);
+        let e = g.GetClanInfoByClanAccountID(t);
         if (e?.group_name) return e.group_name;
       }
       return T(`#EventCalendar_MuteApp_Unknown`);
@@ -98,7 +98,7 @@ var j = e(n()),
       return e
         ? !!w.Get().GetApp(e)?.GetName()
         : t
-          ? !!h.GetClanInfoByClanAccountID(t)?.group_name
+          ? !!g.GetClanInfoByClanAccountID(t)?.group_name
           : !1;
     }
     GetEntityName() {
@@ -112,7 +112,7 @@ var j = e(n()),
           ?.GetAssets()
           ?.GetMainCapsuleURL();
       if (this.clanInfo) {
-        let e = h.GetClanInfoByClanAccountID(this.clanInfo.clanid);
+        let e = g.GetClanInfoByClanAccountID(this.clanInfo.clanid);
         if (e) return e.avatar_full_url;
       }
       return T(`#EventCalendar_MuteApp_Unknown`);
@@ -125,7 +125,7 @@ var j = e(n()),
           ?.GetAssets()
           ?.GetCommunityIconURL();
       if (this.clanInfo) {
-        let e = h.GetClanInfoByClanAccountID(this.clanInfo.clanid);
+        let e = g.GetClanInfoByClanAccountID(this.clanInfo.clanid);
         if (e) return e.avatar_full_url;
       }
       return T(`#EventCalendar_MuteApp_Unknown`);
@@ -181,7 +181,7 @@ var H = class {
   m_eStorageType = `session`;
   m_strStorageKey;
   constructor(e) {
-    (o(this),
+    (t(this),
       c(() => {
         (e?.rgHiddenApps &&
           e.rgHiddenApps.forEach((e) => this.m_mapHiddenApps.set(e, !0)),
@@ -220,7 +220,7 @@ var H = class {
   InitDefaultCheckboxes(e, t, n) {
     ((this.m_bInitializedForUpdatesOnly = t),
       (this.m_mapEventTypeGroupsAllowed = V(t ? [`updates`] : z)));
-    let r = x() ? L : I;
+    let r = S() ? L : I;
     ((this.m_mapGameSources = V(e ? r : R)),
       n && this.m_mapGameSources.set(`featured`, !0));
   }
@@ -270,7 +270,7 @@ var H = class {
       this.BIsEventTypeGroupAllowed(`updates`) && (e |= 8192),
       this.BIsEventTypeGroupAllowed(`releases`) && (e |= 16384),
       this.BIsEventTypeGroupAllowed(`sales`) && (e |= 32768),
-      oe(me, e));
+      ae(me, e));
   }
   BCuratorUnhideOnFollowDialogDismissed() {
     return this.m_bCuratorUnhideOnFollowDialogDismissed;
@@ -300,7 +300,7 @@ var H = class {
         e == `recent`
           ? this.m_mapGameSources.delete(`library`)
           : e == `library` &&
-            (E(
+            (y(
               !this.m_mapGameSources.has(`recent`),
               `Setting Library although Recent already set - illusion was broken`,
             ),
@@ -317,7 +317,7 @@ var H = class {
       n = !!(
         e.appInfo &&
         e.appInfo.last_played &&
-        e.appInfo.last_played + 15552e3 >= _.GetTimeNowWithOverride()
+        e.appInfo.last_played + 15552e3 >= v.GetTimeNowWithOverride()
       );
     return (!this.enabledEventTypeSet.has(e.event_type) &&
       !(
@@ -350,7 +350,7 @@ var H = class {
     );
   }
   BAreAnyEventsFiltered(e) {
-    let t = x() ? L : I;
+    let t = S() ? L : I;
     return (
       (e ? t : R).some((e) => !this.BIsGameSourceAllowed(e)) ||
       z.some((e) => !this.BIsEventTypeGroupAllowed(e))
@@ -373,19 +373,19 @@ var H = class {
       : this.m_mapHiddenApps.has(e) || this.m_mapHiddenApps.set(e, !0);
   }
 };
-(b([d], H.prototype, `m_mapEventTypeGroupsAllowed`, void 0),
-  b([d], H.prototype, `m_mapGameSources`, void 0),
-  b([d], H.prototype, `m_bCuratorUnhideOnFollowDialogDismissed`, void 0),
-  b([d], H.prototype, `m_mapHiddenApps`, void 0),
-  b([d], H.prototype, `m_mapHiddenClans`, void 0),
-  b(
-    [t({ keepAlive: !0, equals: a.structural })],
+(x([l], H.prototype, `m_mapEventTypeGroupsAllowed`, void 0),
+  x([l], H.prototype, `m_mapGameSources`, void 0),
+  x([l], H.prototype, `m_bCuratorUnhideOnFollowDialogDismissed`, void 0),
+  x([l], H.prototype, `m_mapHiddenApps`, void 0),
+  x([l], H.prototype, `m_mapHiddenClans`, void 0),
+  x(
+    [n({ keepAlive: !0, equals: a.structural })],
     H.prototype,
     `enabledEventTypeSet`,
     null,
   ),
-  b([r], H.prototype, `SetEventTypeGroupAllowed`, null),
-  b([r], H.prototype, `SetGameSourceAllowed`, null));
+  x([r], H.prototype, `SetEventTypeGroupAllowed`, null),
+  x([r], H.prototype, `SetGameSourceAllowed`, null));
 var Ee = (function (e) {
     return (
       (e.Default = `default`),
@@ -402,7 +402,7 @@ var Ee = (function (e) {
   })({}),
   U = class e {
     constructor() {
-      o(this);
+      t(this);
     }
     m_mapBlockedAppIds = new Map();
     m_mapBlockedClanIds = new Map();
@@ -475,7 +475,7 @@ var Ee = (function (e) {
           i.append(`clanId`, n.toString()));
       } else
         return (
-          E(!1, `BlockEventsFromCalenderEvent: Invalid AppID and ClanID`), !1
+          y(!1, `BlockEventsFromCalenderEvent: Invalid AppID and ClanID`), !1
         );
       try {
         return (await N.default.post(r, i)).data.success == 1;
@@ -486,8 +486,8 @@ var Ee = (function (e) {
       }
     }
   };
-(b([d], U.prototype, `m_mapBlockedAppIds`, void 0),
-  b([d], U.prototype, `m_mapBlockedClanIds`, void 0));
+(x([l], U.prototype, `m_mapBlockedAppIds`, void 0),
+  x([l], U.prototype, `m_mapBlockedClanIds`, void 0));
 var De = 2500;
 function W(e, t, n, r) {
   return {
@@ -508,7 +508,7 @@ var G = class {
   m_mapCalendarEventsByGid = new Map();
   m_rgSortedCalendarEvents = [];
   m_visibilityStore;
-  m_currentView = d.box(void 0);
+  m_currentView = l.box(void 0);
   m_bFinishedSearchingForward = !1;
   m_bFinishedSearchingBackward = !1;
   m_rgCalendarSections = [];
@@ -518,10 +518,10 @@ var G = class {
   m_backwardRequestInFlight = null;
   m_key;
   m_collectionMetaData = void 0;
-  constructor(e, t) {
-    (o(this),
+  constructor(e, n) {
+    (t(this),
       (this.m_key = e),
-      (this.m_visibilityStore = new H(t)),
+      (this.m_visibilityStore = new H(n)),
       p.Get().HintLoad());
   }
   GetNumEventsLoaded() {
@@ -538,7 +538,7 @@ var G = class {
   BIsShowingFeaturedFeed() {
     return !!(
       this.GetCollectionID() === Ee.Featured ||
-      (this.BIsGlobalCalendar() && !v.accountid)
+      (this.BIsGlobalCalendar() && !b.accountid)
     );
   }
   BIsSingleSourceCalendar() {
@@ -657,7 +657,7 @@ var G = class {
   }
   GetStoreInitializationTimestamp() {
     return (
-      (this.m_dtInitTime ||= _.GetTimeNowWithOverrideAsDate()),
+      (this.m_dtInitTime ||= v.GetTimeNowWithOverrideAsDate()),
       this.m_dtInitTime
     );
   }
@@ -829,7 +829,7 @@ var G = class {
   }
   RegisterEventVotes(e) {
     e &&
-      ie(
+      re(
         e.map((e) => ({
           gidAnnouncement: e.id,
           vote: e.vote === void 0 ? null : e.vote ? `up` : `down`,
@@ -881,7 +881,7 @@ var G = class {
       : this.m_backwardRequestInFlight;
   }
   SetRequestInFlight(e, t) {
-    (E(
+    (y(
       !t || !this.GetRequestInFlight(e),
       `Already have a request in flight for`,
       e,
@@ -902,7 +902,7 @@ var G = class {
       a = i < 3 ? i : 0,
       o = +(i >= 3),
       s = 250 + 50 * a,
-      c = _.GetTimeNowWithOverride(),
+      c = v.GetTimeNowWithOverride(),
       l = this.GetTimeEdgeForDirection(e, c) ?? c,
       u = {
         minTime: 0,
@@ -970,7 +970,7 @@ var G = class {
   BInternalInsertCalendarEventItem(e) {
     if (!e.unique_id)
       return (
-        E(
+        y(
           !1,
           `Attmpted to register a calendar event item with an invalid unique id!`,
         ),
@@ -1008,11 +1008,11 @@ var G = class {
     let n = e.appid || void 0,
       r = e.clanInfo ? e.clanInfo.clanid : void 0;
     n == null && r == null
-      ? E(
+      ? y(
           !1,
           `Both clan id and account id are missing, cannot change communication status`,
         )
-      : (await U.Get().UpdateCommunicationSetting(t, n, r), se(ae.k_eMuted));
+      : (await U.Get().UpdateCommunicationSetting(t, n, r), oe(ie.k_eMuted));
   }
   GetAllClans() {
     return Array.from(this.m_mapCalendarClansByID.keys());
@@ -1021,26 +1021,26 @@ var G = class {
     return Array.from(this.m_mapCalendarAppsByID.keys());
   }
 };
-(b([d], G.prototype, `m_mapCalendarAppsByID`, void 0),
-  b([d], G.prototype, `m_mapCalendarClansByID`, void 0),
-  b([d], G.prototype, `m_mapCalendarEventsByGid`, void 0),
-  b([d], G.prototype, `m_rgSortedCalendarEvents`, void 0),
-  b([d], G.prototype, `m_bFinishedSearchingForward`, void 0),
-  b([d], G.prototype, `m_bFinishedSearchingBackward`, void 0),
-  b([d], G.prototype, `m_rgCalendarSections`, void 0),
-  b([d], G.prototype, `m_rgFutureSections`, void 0),
-  b([d], G.prototype, `m_collectionMetaData`, void 0),
-  b([r], G.prototype, `InitCalendarSections`, null),
-  b([r], G.prototype, `InitFutureCalendarSections`, null),
-  b([r], G.prototype, `RegisterCalendarEventsAndModels`, null),
-  b([r], G.prototype, `RegisterCalendarApps`, null),
-  b([r], G.prototype, `RegisterCalendarClans`, null),
-  b([r], G.prototype, `RegisterCalendarEvents`, null),
-  b([S], G.prototype, `BHitEventHorizon`, null),
-  b([r.bound], G.prototype, `LoadAdditionalEvents`, null),
-  b([r], G.prototype, `UpdateEventBlockFromCalendarEvent`, null));
+(x([l], G.prototype, `m_mapCalendarAppsByID`, void 0),
+  x([l], G.prototype, `m_mapCalendarClansByID`, void 0),
+  x([l], G.prototype, `m_mapCalendarEventsByGid`, void 0),
+  x([l], G.prototype, `m_rgSortedCalendarEvents`, void 0),
+  x([l], G.prototype, `m_bFinishedSearchingForward`, void 0),
+  x([l], G.prototype, `m_bFinishedSearchingBackward`, void 0),
+  x([l], G.prototype, `m_rgCalendarSections`, void 0),
+  x([l], G.prototype, `m_rgFutureSections`, void 0),
+  x([l], G.prototype, `m_collectionMetaData`, void 0),
+  x([r], G.prototype, `InitCalendarSections`, null),
+  x([r], G.prototype, `InitFutureCalendarSections`, null),
+  x([r], G.prototype, `RegisterCalendarEventsAndModels`, null),
+  x([r], G.prototype, `RegisterCalendarApps`, null),
+  x([r], G.prototype, `RegisterCalendarClans`, null),
+  x([r], G.prototype, `RegisterCalendarEvents`, null),
+  x([E], G.prototype, `BHitEventHorizon`, null),
+  x([r.bound], G.prototype, `LoadAdditionalEvents`, null),
+  x([r], G.prototype, `UpdateEventBlockFromCalendarEvent`, null));
 var K = class {
-  m_rgLoadedEventsBox = d.box([]);
+  m_rgLoadedEventsBox = l.box([]);
   m_lastLoadLatch = null;
   m_fnGetUnfilteredEvents;
   m_fnLoadAdditionalEvents;
@@ -1049,13 +1049,13 @@ var K = class {
   m_bSkipStorePreferenceCheck;
   m_bAllowMutedAndIgnoredSources;
   m_rgAutorunDisposer;
-  constructor(e, t, n, r, a, s) {
-    (o(this),
+  constructor(e, n, r, a, o, s) {
+    (t(this),
       (this.m_fnGetUnfilteredEvents = e),
-      (this.m_fnLoadAdditionalEvents = t),
-      (this.m_fnBHitEventHorizon = n),
-      (this.m_fnBIsEventInView = r),
-      (this.m_bSkipStorePreferenceCheck = a),
+      (this.m_fnLoadAdditionalEvents = n),
+      (this.m_fnBHitEventHorizon = r),
+      (this.m_fnBIsEventInView = a),
+      (this.m_bSkipStorePreferenceCheck = o),
       (this.m_bAllowMutedAndIgnoredSources = s),
       (this.m_rgAutorunDisposer = i(async () => {
         let e = this.viewFilteredEvents.slice();
@@ -1152,9 +1152,9 @@ var K = class {
       });
   }
 };
-(b([t.struct], K.prototype, `viewFilteredEvents`, null),
-  b([t.struct], K.prototype, `filteredAndCheckedEvents`, null));
-var q = d.box(null),
+(x([n.struct], K.prototype, `viewFilteredEvents`, null),
+  x([n.struct], K.prototype, `filteredAndCheckedEvents`, null));
+var q = l.box(null),
   J = new Map();
 window.g_EventCalendarMap = J;
 function Y(e, t) {
@@ -1196,7 +1196,7 @@ var ke = `rde3mdS-0gs-`;
 function Ae(e) {
   let { event: t, closeModal: n } = e,
     r = ve();
-  return (0, M.jsx)(le, {
+  return (0, M.jsx)(ce, {
     initialEvent: t,
     bShowOnlyInitialEvent: !0,
     partnerEventStore: m,
@@ -1235,11 +1235,11 @@ var Z = class extends j.Component {
       children: (0, M.jsx)(_e, {
         children: (r) =>
           (0, M.jsx)(
-            ce,
+            se,
             {
               event: e,
               emoticonStore: r,
-              partnerEventStore: re.Get(),
+              partnerEventStore: h.Get(),
               langOverride: t,
               isPreview: n,
               bDisableBroadcastPlayer: !1,
@@ -1250,9 +1250,9 @@ var Z = class extends j.Component {
     });
   }
 };
-(b([S], Z.prototype, `escFunction`, null),
-  b([S], Z.prototype, `OnBackgroundClick`, null),
-  (Z = b([s], Z)));
+(x([E], Z.prototype, `escFunction`, null),
+  x([E], Z.prototype, `OnBackgroundClick`, null),
+  (Z = x([s], Z)));
 var Q = class {
     m_bHasBeenTracked = !1;
     m_fnSubmit = null;
@@ -1274,7 +1274,7 @@ var Q = class {
       (n || ((n = new Q()), this.m_mapEvents.set(e, n)),
         n.m_bHasBeenTracked ||
           n.m_fnSubmit ||
-          ((n.m_fnSubmit = new y()),
+          ((n.m_fnSubmit = new de()),
           n.m_fnSubmit.Schedule(this.m_nImpressionDelayMS, () => {
             (t(), this.MarkTracked(e));
           })));
@@ -1309,9 +1309,9 @@ var Q = class {
   Me = (e) => {
     let { event: t } = e,
       n = k(),
-      r = ue();
+      r = le();
     return $.ShouldTrack(t)
-      ? (0, M.jsx)(g, {
+      ? (0, M.jsx)(_, {
           onEnter: () =>
             $.StartTracking(t, e.recordNewsHubStats ? r : void 0, n),
           onLeave: () => $.StopTracking(t),
@@ -1323,7 +1323,7 @@ function Ne(e) {
     r = k();
   return !n || !$.BShouldTrackGID(n)
     ? null
-    : (0, M.jsx)(g, {
+    : (0, M.jsx)(_, {
         onEnter: () => $.StartTrackingGID(n, () => r.MarkEventShown(n, t, 8)),
         onLeave: () => $.StopTrackingGID(n),
       });

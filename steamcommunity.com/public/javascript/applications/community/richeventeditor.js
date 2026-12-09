@@ -4,37 +4,37 @@
 import { o as e } from "./chunk~f025431ab0.js";
 import {
   C as t,
-  It as n,
-  S as r,
-  U as i,
-  k as a,
-  q as o,
-  st as s,
+  G as n,
+  Rt as r,
+  S as i,
+  Y as a,
+  k as o,
+  lt as s,
 } from "./chunk~01cfc309bf.js";
 import {
   $ as c,
-  Bt as l,
+  $n as l,
   F as u,
-  Ir as d,
-  Lr as f,
-  Q as p,
-  Rr as m,
+  Fr as d,
+  Ir as f,
+  Lr as p,
+  Q as m,
   a as h,
   c as g,
-  er as ee,
   h as _,
-  ht as te,
-  i as ne,
-  n as re,
-  nt as ie,
-  o as ae,
-  ot as oe,
-  r as se,
-  tt as ce,
-  z as le,
+  i as ee,
+  mt as te,
+  n as ne,
+  nt as re,
+  o as ie,
+  ot as ae,
+  r as oe,
+  tt as se,
+  z as ce,
+  zt as le,
 } from "./chunk~35b0bf48ef.js";
 import { S as ue } from "./chunk~3f4314f3b4.js";
-import { C as v, a as de } from "./chunk~437071091c.js";
+import { a as de, v } from "./chunk~437071091c.js";
 import { P as y, U as fe, u as pe, v as me } from "./chunk~05a38bc848.js";
 import {
   At as he,
@@ -62,13 +62,13 @@ import { V as S, x as Pe } from "./chunk~91ae5e1167.js";
 import { r as Fe } from "./chunk~739842ca30.js";
 import { j as C } from "./chunk~2bb3c0c267.js";
 import {
+  $h as w,
   Ap as Ie,
   Bo as Le,
   Cu as Re,
   Eo as ze,
   Ga as Be,
-  Gd as w,
-  Gh as T,
+  Gd as T,
   Ha as Ve,
   Hs as He,
   Is as E,
@@ -95,82 +95,82 @@ import {
   Ya as ot,
   Yo as A,
   Za as st,
-  Zh as j,
   au as ct,
-  bu as M,
+  bu as j,
   cd as lt,
-  dd as N,
+  dd as M,
   df as ut,
   ga as dt,
-  h as P,
-  jo as F,
+  h as N,
+  jo as P,
   kp as ft,
   m as pt,
   na as mt,
   ns as ht,
-  os as gt,
-  ps as _t,
-  qa as vt,
-  s as yt,
-  sp as I,
-  ss as bt,
-  ts as L,
-  ua as R,
-  vn as xt,
-  xc as St,
-  yr as Ct,
+  os as F,
+  ps as gt,
+  qa as _t,
+  qh as I,
+  s as vt,
+  sp as L,
+  ss as yt,
+  ts as R,
+  ua as z,
+  vn as bt,
+  xc as xt,
+  yr as St,
 } from "./main.js";
 import {
-  B as wt,
-  E as Tt,
-  F as Et,
-  G as Dt,
-  H as Ot,
-  I as kt,
-  K as At,
-  L as jt,
-  N as Mt,
-  R as Nt,
-  S as Pt,
-  T as Ft,
-  U as It,
-  V as z,
-  W as Lt,
-  X as Rt,
-  Y as zt,
-  Z as Bt,
-  _ as Vt,
-  a as Ht,
-  c as Ut,
-  g as B,
-  h as Wt,
-  i as Gt,
-  j as Kt,
-  l as qt,
-  m as V,
-  n as Jt,
-  o as Yt,
-  p as H,
-  r as Xt,
-  s as Zt,
-  v as Qt,
-  w as $t,
-  x as en,
-  y as U,
-  z as tn,
+  B as Ct,
+  E as wt,
+  F as Tt,
+  G as Et,
+  H as Dt,
+  I as Ot,
+  K as kt,
+  L as At,
+  N as jt,
+  R as Mt,
+  S as Nt,
+  T as Pt,
+  U as Ft,
+  V as B,
+  W as It,
+  X as Lt,
+  Y as Rt,
+  Z as zt,
+  _ as Bt,
+  a as Vt,
+  c as Ht,
+  g as V,
+  h as Ut,
+  i as Wt,
+  j as Gt,
+  l as Kt,
+  m as H,
+  n as qt,
+  o as Jt,
+  p as U,
+  r as Yt,
+  s as Xt,
+  v as Zt,
+  w as Qt,
+  x as $t,
+  y as W,
+  z as en,
 } from "./chunk~5c33f42766.js";
-import { t as nn } from "./chunk~01d6da9524.js";
-function rn(e) {
-  return Rt({ rules: [Bt(/^>$/, e.nodes.quote)] });
+import { t as tn } from "./chunk~01d6da9524.js";
+function nn(e) {
+  return Lt({ rules: [zt(/^>$/, e.nodes.quote)] });
 }
-var W = e(n()),
-  G = s();
-function an(e, t, n, r = y.left) {
+var G = e(r()),
+  K = s();
+function rn(e, t, n, r = y.left) {
   e.dispatch(
     e.state.tr.insert(e.state.selection.to, t.create({ videoID: n, align: r })),
   );
 }
-function on(e) {
+function an(e) {
   let {
       videoID: t,
       align: n,
@@ -179,36 +179,36 @@ function on(e) {
       setAttrs: a,
       focusView: o,
     } = e,
-    [s, c, l] = N(),
-    u = W.useCallback(() => {
+    [s, c, l] = M(),
+    u = G.useCallback(() => {
       (l(), o());
     }, [l, o]),
-    d = W.useCallback(
+    d = G.useCallback(
       (e, t) => {
         (a({ videoID: e, align: t }), u());
       },
       [a, u],
     );
-  return (0, G.jsxs)(G.Fragment, {
+  return (0, K.jsxs)(K.Fragment, {
     children: [
       s &&
-        (0, G.jsx)(sn, {
+        (0, K.jsx)(on, {
           videoID: t,
           align: n,
           bEditing: !0,
           hideModal: u,
           onSave: d,
         }),
-      (0, G.jsxs)(f, {
-        className: M(ie, i && `ef5sjCjBDrY-`),
+      (0, K.jsxs)(f, {
+        className: j(re, i && `ef5sjCjBDrY-`),
         children: [
-          (0, G.jsx)(m, {
+          (0, K.jsx)(p, {
             onEditClick: c,
             onDeleteClick: e.removeNode,
             bStrongShadows: !0,
           }),
-          i && (0, G.jsx)(`div`, { className: `RhG8qWaN38o-` }),
-          (0, G.jsx)(Te, {
+          i && (0, K.jsx)(`div`, { className: `RhG8qWaN38o-` }),
+          (0, K.jsx)(Te, {
             event: r.GetEventModel(),
             strTag: `previewyoutube`,
             args: { "": `${t};${n}` },
@@ -220,7 +220,7 @@ function on(e) {
     ],
   });
 }
-function sn(e) {
+function on(e) {
   let {
       videoID: t = ``,
       align: n = ``,
@@ -228,46 +228,46 @@ function sn(e) {
       hideModal: i,
       onSave: a,
     } = e,
-    [o, s] = W.useState(n || y.full),
-    [c, l] = W.useState(t ? `https://www.youtube.com/watch?v=${t}` : ``),
-    [u, d] = W.useState(void 0),
-    f = W.useCallback(() => {
+    [o, s] = G.useState(n || y.full),
+    [c, l] = G.useState(t ? `https://www.youtube.com/watch?v=${t}` : ``),
+    [u, d] = G.useState(void 0),
+    f = G.useCallback(() => {
       let { strVideoID: e } = fe(c);
       return (e ? a(e, o) : d(D(`#EventEditor_InsertYouTube_NoURL`)), !1);
     }, [c, o, a]),
-    p = W.useCallback((e) => {
+    p = G.useCallback((e) => {
       e && (e.element.focus(), e.element.select());
     }, []);
-  return (0, G.jsx)(E, {
+  return (0, K.jsx)(E, {
     active: !0,
-    children: (0, G.jsxs)($t, {
+    children: (0, K.jsxs)(Qt, {
       strTitle: D(`#EventEditor_InsertYouTube`),
       closeModal: i,
       strOKText: D(r ? `#Button_Save` : `#EventEditor_InsertYouTube`),
       onOK: f,
       children: [
-        u && (0, G.jsx)(`div`, { className: `O-jb07OKlag-`, children: u }),
-        (0, G.jsx)(O, {
+        u && (0, K.jsx)(`div`, { className: `O-jb07OKlag-`, children: u }),
+        (0, K.jsx)(O, {
           label: D(`#EventEditor_InsertYouTube_URL`),
           placeholder: D(`#EventEditor_InsertYouTube_Placholder`),
           value: c,
           ref: p,
           onChange: (e) => l(e.currentTarget.value),
         }),
-        (0, G.jsxs)(ht, {
+        (0, K.jsxs)(ht, {
           label: D(`#EventEditor_InsertYouTube_Position`),
           children: [
-            (0, G.jsx)(gt, {
+            (0, K.jsx)(F, {
               checked: o == y.left,
               onChange: (e) => e && s(y.left),
               label: D(`#EventEditor_InsertYouTube_Left`),
             }),
-            (0, G.jsx)(gt, {
+            (0, K.jsx)(F, {
               checked: o == y.right,
               onChange: (e) => e && s(y.right),
               label: D(`#EventEditor_InsertYouTube_Right`),
             }),
-            (0, G.jsx)(gt, {
+            (0, K.jsx)(F, {
               checked: o == y.full,
               onChange: (e) => e && s(y.full),
               label: D(`#EventEditor_InsertYouTube_Full`),
@@ -278,34 +278,34 @@ function sn(e) {
     }),
   });
 }
-var cn = `bkCqOWe6u70-`,
-  ln = `F-Iu9ouJkU4-`,
-  un = `Orxop48kS2w-`,
-  dn = `p-atMVHbHCY-`,
-  K = `-dznvStnO7w-`,
+var sn = `bkCqOWe6u70-`,
+  cn = `F-Iu9ouJkU4-`,
+  ln = `Orxop48kS2w-`,
+  un = `p-atMVHbHCY-`,
+  dn = `-dznvStnO7w-`,
   fn = `UXQ6tbkrOG0-`,
   pn = `tKQoekDRds8-`,
   q = e(Ne()),
-  mn = e(a());
+  mn = e(o());
 function hn(e) {
   let { hideModal: n, fnUpdateSession: r } = e,
-    [i, a] = (0, W.useState)(() => J(!0, null)),
-    [o, s] = (0, W.useState)(() => Y(!0, null)),
+    [i, a] = (0, G.useState)(() => J(!0, null)),
+    [o, s] = (0, G.useState)(() => Y(!0, null)),
     [c] = t(() => [o.location_type]);
-  return (0, G.jsx)(E, {
+  return (0, K.jsx)(E, {
     active: !0,
-    children: (0, G.jsx)(k, {
+    children: (0, K.jsx)(k, {
       strTitle: D(`#MeetSteam_create_title`),
       onOK: () => r(i, o),
       closeModal: () => {
         (s(Y(!0, null)), a(J(!0, null)), n());
       },
       bOKDisabled: !c == null,
-      children: (0, G.jsxs)(`div`, {
-        className: K,
+      children: (0, K.jsxs)(`div`, {
+        className: dn,
         children: [
-          (0, G.jsx)(vn, { group: i, fnSetGroup: a }),
-          (0, G.jsx)(bn, { session: o, fnSetSession: s }),
+          (0, K.jsx)(vn, { group: i, fnSetGroup: a }),
+          (0, K.jsx)(bn, { session: o, fnSetSession: s }),
         ],
       }),
     }),
@@ -313,10 +313,10 @@ function hn(e) {
 }
 function gn(e) {
   let { hideModal: t, groupInput: n, fnUpdateGroupSession: r } = e,
-    [i, a] = (0, W.useState)(() => J(!1, n));
-  return (0, G.jsx)(E, {
+    [i, a] = (0, G.useState)(() => J(!1, n));
+  return (0, K.jsx)(E, {
     active: !0,
-    children: (0, G.jsx)(k, {
+    children: (0, K.jsx)(k, {
       strTitle: D(`#MeetSteam_edit_title`),
       onOK: () => {
         (r(i), t());
@@ -324,20 +324,20 @@ function gn(e) {
       onCancel: () => {
         (a(J(!1, n)), t());
       },
-      children: (0, G.jsx)(`div`, {
-        className: K,
-        children: (0, G.jsx)(vn, { group: i, fnSetGroup: a }),
+      children: (0, K.jsx)(`div`, {
+        className: dn,
+        children: (0, K.jsx)(vn, { group: i, fnSetGroup: a }),
       }),
     }),
   });
 }
 function _n(e) {
   let { bCreate: n, hideModal: r, sessionInput: i, fnUpdateSession: a } = e,
-    [o, s] = (0, W.useState)(() => Y(n, i)),
+    [o, s] = (0, G.useState)(() => Y(n, i)),
     [c] = t(() => [o.location_type]);
-  return (0, G.jsx)(E, {
+  return (0, K.jsx)(E, {
     active: !0,
-    children: (0, G.jsx)(k, {
+    children: (0, K.jsx)(k, {
       strTitle: D(n ? `#MeetSteam_create_title` : `#MeetSteam_edit_title`),
       onOK: () => {
         (a(o), r());
@@ -346,9 +346,9 @@ function _n(e) {
         (s(Y(n, i)), r());
       },
       bOKDisabled: !c,
-      children: (0, G.jsx)(`div`, {
-        className: K,
-        children: (0, G.jsx)(bn, { session: o, fnSetSession: s }),
+      children: (0, K.jsx)(`div`, {
+        className: dn,
+        children: (0, K.jsx)(bn, { session: o, fnSetSession: s }),
       }),
     }),
   });
@@ -356,15 +356,15 @@ function _n(e) {
 function vn(e) {
   let { group: t, fnSetGroup: n } = e,
     r = S();
-  return (0, G.jsxs)(G.Fragment, {
+  return (0, K.jsxs)(K.Fragment, {
     children: [
-      (0, G.jsx)(O, {
+      (0, K.jsx)(O, {
         type: `text`,
         label: D(`#MeetSteam_edit_session_name`),
-        value: w.Get(t.localized_session_title, r),
+        value: T.Get(t.localized_session_title, r),
         onChange: (e) => {
           let i = { ...t };
-          ((i.localized_session_title = w.Set(
+          ((i.localized_session_title = T.Set(
             i.localized_session_title,
             r,
             e.currentTarget.value,
@@ -372,14 +372,14 @@ function vn(e) {
             n(i));
         },
       }),
-      (0, G.jsx)(L, { children: D(`#MeetSteam_edit_session_desc`) }),
-      (0, G.jsx)(`textarea`, {
-        className: M(`DialogTextInputBase`, pn),
-        value: w.Get(t.localized_session_description, r),
+      (0, K.jsx)(R, { children: D(`#MeetSteam_edit_session_desc`) }),
+      (0, K.jsx)(`textarea`, {
+        className: j(`DialogTextInputBase`, pn),
+        value: T.Get(t.localized_session_description, r),
         rows: 5,
         onChange: (e) => {
           let i = { ...t };
-          ((i.localized_session_description = w.Set(
+          ((i.localized_session_description = T.Set(
             i.localized_session_description,
             r,
             e.currentTarget.value,
@@ -387,14 +387,14 @@ function vn(e) {
             n(i));
         },
       }),
-      (0, G.jsx)(O, {
+      (0, K.jsx)(O, {
         type: `text`,
         label: `Intended Audience`,
         tooltip: `A short descriptions for whom then event is designed for to help partners self select`,
-        value: w.Get(t.localized_intended_audience, r),
+        value: T.Get(t.localized_intended_audience, r),
         onChange: (e) => {
           let i = { ...t };
-          ((i.localized_intended_audience = w.Set(
+          ((i.localized_intended_audience = T.Set(
             i.localized_intended_audience,
             r,
             e.currentTarget.value,
@@ -402,21 +402,21 @@ function vn(e) {
             n(i));
         },
       }),
-      (0, G.jsxs)(L, {
+      (0, K.jsxs)(R, {
         children: [
           `FAQ `,
-          (0, G.jsx)(_t, {
+          (0, K.jsx)(gt, {
             tooltip: `Optional FAQ section which appears in the pop-up display and hidden by default`,
           }),
         ],
       }),
-      (0, G.jsx)(`textarea`, {
-        className: M(`DialogTextInputBase`, pn),
-        value: w.Get(t.localized_sesssion_faq, r),
+      (0, K.jsx)(`textarea`, {
+        className: j(`DialogTextInputBase`, pn),
+        value: T.Get(t.localized_sesssion_faq, r),
         rows: 5,
         onChange: (e) => {
           let i = { ...t };
-          ((i.localized_sesssion_faq = w.Set(
+          ((i.localized_sesssion_faq = T.Set(
             i.localized_sesssion_faq,
             r,
             e.currentTarget.value,
@@ -424,7 +424,7 @@ function vn(e) {
             n(i));
         },
       }),
-      (0, G.jsx)(A, {
+      (0, K.jsx)(A, {
         checked: t.ask_registration_question,
         onChange: (e) => {
           let r = { ...t };
@@ -432,21 +432,21 @@ function vn(e) {
         },
         label: `Ask partner to tell us what they want to learn from the sessions`,
       }),
-      (0, G.jsx)(yn, { ...e }),
+      (0, K.jsx)(yn, { ...e }),
     ],
   });
 }
 function yn(e) {
   let { group: t, fnSetGroup: n } = e,
-    [r, i] = (0, W.useState)(t.group_visibility_tokens?.length > 0);
+    [r, i] = (0, G.useState)(t.group_visibility_tokens?.length > 0);
   return r
-    ? (0, G.jsxs)(G.Fragment, {
+    ? (0, K.jsxs)(K.Fragment, {
         children: [
-          (0, G.jsx)(`div`, {
+          (0, K.jsx)(`div`, {
             children: `By default, all sessions are visibility to any partner wiht a list. We can limit visibility to users by adding tokens below. Multiple Meet Steam sections can be visible together if they share the same token. To make the tokens appears most friendly, we are limiting them to exactly 5 digits. Only one token can be set on the URL.`,
           }),
           t.group_visibility_tokens.map((e, r) =>
-            (0, G.jsx)(
+            (0, K.jsx)(
               O,
               {
                 type: `number`,
@@ -465,7 +465,7 @@ function yn(e) {
               `token` + e + `_` + r,
             ),
           ),
-          (0, G.jsx)(We, {
+          (0, K.jsx)(We, {
             onClick: () => {
               let e = { ...t };
               ((e.group_visibility_tokens = [
@@ -477,7 +477,7 @@ function yn(e) {
             children: `Add Token`,
           }),
           t.group_visibility_tokens.length > 0 &&
-            (0, G.jsx)(We, {
+            (0, K.jsx)(We, {
               onClick: () => {
                 let e = { ...t };
                 ((e.group_visibility_tokens = e.group_visibility_tokens.slice(
@@ -490,7 +490,7 @@ function yn(e) {
             }),
         ],
       })
-    : (0, G.jsx)(A, {
+    : (0, K.jsx)(A, {
         checked: !1,
         onChange: i,
         label: `Change Visibility Options`,
@@ -511,43 +511,43 @@ function bn(e) {
   let d = Math.max(0, Math.floor((a - i) / 60)),
     f = Intl.DateTimeFormat().resolvedOptions().timeZone,
     p = c === `in_person` ? (l ?? `America/Los_Angeles`) : f;
-  return (0, G.jsxs)(G.Fragment, {
+  return (0, K.jsxs)(K.Fragment, {
     children: [
-      (0, G.jsx)(Sn, {
+      (0, K.jsx)(Sn, {
         startTime: n.rtime_start,
         location_type: c,
         fnUpdateLocationAndTZ: (e, t) =>
           r({ ...n, location_type: e, in_person_time_zone: t }),
         in_person_time_zone: l,
       }),
-      (0, G.jsx)(`br`, {}),
-      (0, G.jsx)(te, {
+      (0, K.jsx)(`br`, {}),
+      (0, K.jsx)(te, {
         strDescription: D(`#MeetSteam_edit_start`),
         nEarliestTime: 0,
         fnGetTimeToUpdate: () => i,
         fnSetTimeToUpdate: (e) =>
-          r({ ...n, rtime_start: e, rtime_end: e + I.PerMinute * d }),
+          r({ ...n, rtime_start: e, rtime_end: e + L.PerMinute * d }),
         fnIsValidDateTime: () => !0,
         bShowTimeZone: !0,
       }),
-      (0, G.jsx)(`br`, {}),
-      (0, G.jsx)(O, {
+      (0, K.jsx)(`br`, {}),
+      (0, K.jsx)(O, {
         type: `number`,
         min: 0,
         label: D(`#MeetSteam_edit_duration`),
         onChange: (e) => {
           let t = Number.parseInt(e.currentTarget.value);
-          r({ ...n, rtime_end: n.rtime_start + I.PerMinute * t });
+          r({ ...n, rtime_end: n.rtime_start + L.PerMinute * t });
         },
         value: d,
       }),
-      (0, G.jsx)(xn, { rtime_start: i, rtime_end: a, sDisplayTimeZone: p }),
-      (0, G.jsx)(`br`, {}),
-      (0, G.jsx)(`br`, {}),
-      (0, G.jsxs)(`div`, {
+      (0, K.jsx)(xn, { rtime_start: i, rtime_end: a, sDisplayTimeZone: p }),
+      (0, K.jsx)(`br`, {}),
+      (0, K.jsx)(`br`, {}),
+      (0, K.jsxs)(`div`, {
         className: fn,
         children: [
-          (0, G.jsx)(O, {
+          (0, K.jsx)(O, {
             type: `number`,
             value: o,
             label: D(`#MeetSteam_edit_max_capacity`),
@@ -555,7 +555,7 @@ function bn(e) {
             onChange: (e) =>
               r({ ...n, max_capacity: Number.parseInt(e.currentTarget.value) }),
           }),
-          (0, G.jsx)(Ze, {
+          (0, K.jsx)(Ze, {
             controlled: !0,
             label: D(`#MeetSteam_edit_guest_count`),
             tooltip: D(`#MeetSteam_edit_guest_count_ttip`),
@@ -576,9 +576,9 @@ function xn(e) {
     s = q.unix(n).tz(Ee),
     c = q.unix(n).tz(r),
     l = c.utcOffset() - s.utcOffset();
-  return (0, G.jsxs)(G.Fragment, {
+  return (0, K.jsxs)(K.Fragment, {
     children: [
-      (0, G.jsxs)(`div`, {
+      (0, K.jsxs)(`div`, {
         children: [
           D(`#MeetSteam_edit_displayed_start`),
           `: `,
@@ -586,7 +586,7 @@ function xn(e) {
           ` `,
         ],
       }),
-      (0, G.jsxs)(`div`, {
+      (0, K.jsxs)(`div`, {
         children: [
           D(`#MeetSteam_edit_displayed_end`),
           `: `,
@@ -606,43 +606,43 @@ function Sn(e) {
     } = e,
     a = { option: (e) => ({ ...e, color: `#444444` }) },
     o = Cn(t),
-    s = W.useMemo(
+    s = G.useMemo(
       () => o.reduce((e, t) => e.set(t.name, t.friendly_name), new Map()),
       [o],
     ),
     c = (e) => s.get(e) ?? e,
-    u = W.useId(),
-    d = W.useId();
-  return (0, G.jsxs)(G.Fragment, {
+    l = G.useId(),
+    u = G.useId();
+  return (0, K.jsxs)(K.Fragment, {
     children: [
-      (0, G.jsx)(`div`, {
-        id: u,
+      (0, K.jsx)(`div`, {
+        id: l,
         className: Ye,
         children: D(`#MeetSteam_edit_date_display_title`),
       }),
-      (0, G.jsx)(`div`, {
-        id: d,
+      (0, K.jsx)(`div`, {
+        id: u,
         className: qe,
         children: D(`#MeetSteam_edit_date_display_desc`),
       }),
-      (0, G.jsxs)(nt, {
-        labelId: u,
-        descriptionId: d,
+      (0, K.jsxs)(nt, {
+        labelId: l,
+        descriptionId: u,
         value: n,
         onChange: (e) => r(e, i),
         children: [
-          (0, G.jsx)(Le, {
+          (0, K.jsx)(Le, {
             value: `in_person`,
             children: D(`#MeetSteam_edit_date_display_in_person`),
           }),
-          (0, G.jsx)(Le, {
+          (0, K.jsx)(Le, {
             value: `virtual`,
             children: D(`#MeetSteam_edit_date_display_virtual`),
           }),
         ],
       }),
       n === `in_person` &&
-        (0, G.jsx)(l._default, {
+        (0, K.jsx)(le._default, {
           styles: a,
           isSearchable: !0,
           isMulti: !1,
@@ -657,7 +657,7 @@ function Sn(e) {
   });
 }
 function Cn(e) {
-  let t = o({
+  let t = a({
     queryKey: [`timezone`, e],
     queryFn: async () => {
       let t = `${ft.COMMUNITY_BASE_URL}/eventadmin/ajaxgettimezones`,
@@ -675,10 +675,10 @@ function J(e, t) {
     while (e && e.findIndex((e) => e.group_id == t) >= 0);
     return {
       group_id: t,
-      localized_session_title: T([], 32, null),
-      localized_session_description: T([], 32, null),
-      localized_sesssion_faq: T([], 32, null),
-      localized_intended_audience: T([], 32, null),
+      localized_session_title: I([], 32, null),
+      localized_session_description: I([], 32, null),
+      localized_sesssion_faq: I([], 32, null),
+      localized_intended_audience: I([], 32, null),
       group_visibility_tokens: [],
       ask_registration_question: !1,
       sessions: [],
@@ -694,7 +694,7 @@ function J(e, t) {
         group_visibility_tokens: [...(t.group_visibility_tokens || [])],
         ask_registration_question: t.ask_registration_question,
       }
-    : (j(
+    : (w(
         !1,
         `HelperCreateOrCloneGroupSessionModel Expect Create or previous model`,
       ),
@@ -713,15 +713,15 @@ function Y(e, t) {
     let r = Math.ceil(e / 3600) * 3600;
     return {
       id: n,
-      rtime_start: r + I.PerDay,
-      rtime_end: r + I.PerDay + I.PerHour,
+      rtime_start: r + L.PerDay,
+      rtime_end: r + L.PerDay + L.PerHour,
       max_capacity: 100,
       max_per_team: 3,
     };
   }
   return t
     ? { ...t }
-    : (j(
+    : (w(
         !1,
         `HelperCreateOrCloneSessionInstanceModel Expect Create or previous model`,
       ),
@@ -777,51 +777,51 @@ function On(e) {
         .GetEventModel()
         .jsondata.meet_steam_groups?.find((e) => e.group_id == i),
     ),
-    [s, c, l] = N(),
-    u = W.useCallback(() => {
+    [s, c, l] = M(),
+    u = G.useCallback(() => {
       (n(), l());
     }, [n, l]),
-    [d, f, p] = N(),
-    m = W.useCallback(() => {
+    [d, f, p] = M(),
+    m = G.useCallback(() => {
       (n(), p());
     }, [n, p]);
   return !o || a.GetClanAccountID() != v()
-    ? (0, G.jsx)(`div`, {
+    ? (0, K.jsx)(`div`, {
         children: `Error: Cannot edit meet steam session group`,
       })
-    : (0, G.jsxs)(`div`, {
-        className: un,
+    : (0, K.jsxs)(`div`, {
+        className: ln,
         children: [
-          (0, G.jsx)(kn, { groupData: o, focusView: n }),
-          (0, G.jsxs)(`div`, {
-            className: ln,
+          (0, K.jsx)(kn, { groupData: o, focusView: n }),
+          (0, K.jsxs)(`div`, {
+            className: cn,
             children: [
-              (0, G.jsx)(B, {
+              (0, K.jsx)(V, {
                 onClick: c,
                 tooltip: D(`#Button_Edit`),
-                children: (0, G.jsx)(R, {}),
+                children: (0, K.jsx)(z, {}),
               }),
-              (0, G.jsx)(B, {
+              (0, K.jsx)(V, {
                 onClick: f,
                 tooltip: D(`#Button_Delete`),
-                children: (0, G.jsx)(F, {}),
+                children: (0, K.jsx)(P, {}),
               }),
               o.group_visibility_tokens?.length > 0 &&
-                (0, G.jsx)(B, {
+                (0, K.jsx)(V, {
                   onClick: () => {},
                   tooltip: `Limited visibility to those with the appropriate URLs`,
-                  children: (0, G.jsx)(ct, {}),
+                  children: (0, K.jsx)(ct, {}),
                 }),
               !!o.ask_registration_question &&
-                (0, G.jsx)(B, {
+                (0, K.jsx)(V, {
                   onClick: () => {},
                   tooltip: `Will ask partner to provides questions for us for this session.`,
-                  children: (0, G.jsx)(St, {}),
+                  children: (0, K.jsx)(xt, {}),
                 }),
             ],
           }),
           !!s &&
-            (0, G.jsx)(gn, {
+            (0, K.jsx)(gn, {
               hideModal: u,
               groupInput: o,
               fnUpdateGroupSession: (e) => {
@@ -832,9 +832,9 @@ function On(e) {
               },
             }),
           !!d &&
-            (0, G.jsx)(E, {
+            (0, K.jsx)(E, {
               active: !0,
-              children: (0, G.jsx)(k, {
+              children: (0, K.jsx)(k, {
                 strTitle: D(`#Button_Delete`),
                 strDescription: D(`#Dialog_AreYouSure`),
                 onOK: () => {
@@ -855,29 +855,29 @@ function On(e) {
 function kn(e) {
   let { groupData: n, focusView: r } = e,
     i = t(() => n.sessions || []),
-    [a, o, s] = N(),
-    c = W.useCallback(() => {
+    [a, o, s] = M(),
+    c = G.useCallback(() => {
       (r(), s());
     }, [r, s]);
   return n
-    ? (0, G.jsxs)(be, {
+    ? (0, K.jsxs)(be, {
         groupData: n,
         children: [
           i.map((e, t) =>
-            (0, G.jsx)(
+            (0, K.jsx)(
               An,
               { focusView: r, sessionID: e.id, bShowOR: t + 1 < i.length },
               `timecol_` + n.group_id + `_` + e.id,
             ),
           ),
-          (0, G.jsx)(B, {
-            className: dn,
+          (0, K.jsx)(V, {
+            className: un,
             onClick: o,
             tooltip: D(`#MeetSteam_add`),
-            children: (0, G.jsx)(mt, {}),
+            children: (0, K.jsx)(mt, {}),
           }),
           a &&
-            (0, G.jsx)(_n, {
+            (0, K.jsx)(_n, {
               bCreate: !0,
               hideModal: c,
               fnUpdateSession: (e) => {
@@ -900,39 +900,39 @@ function An(e) {
       return g.GetEditModel().GetEventModel().jsondata.meet_steam_groups[e]
         .sessions[t];
     }),
-    [c, l, u] = N(),
-    d = W.useCallback(() => {
+    [c, l, u] = M(),
+    d = G.useCallback(() => {
       (i(), u());
     }, [i, u]),
-    [f, p, m] = N(),
-    h = W.useCallback(() => {
+    [f, p, m] = M(),
+    h = G.useCallback(() => {
       (i(), m());
     }, [i, m]);
-  return (0, G.jsxs)(G.Fragment, {
+  return (0, K.jsxs)(K.Fragment, {
     children: [
-      (0, G.jsxs)(`div`, {
-        className: cn,
+      (0, K.jsxs)(`div`, {
+        className: sn,
         ...o,
         children: [
-          (0, G.jsx)(De, { sessionData: s }),
+          (0, K.jsx)(De, { sessionData: s }),
           !!a &&
-            (0, G.jsxs)(`div`, {
+            (0, K.jsxs)(`div`, {
               className: `F-Iu9ouJkU4-`,
               children: [
-                (0, G.jsx)(B, {
+                (0, K.jsx)(V, {
                   onClick: l,
                   tooltip: D(`#Button_Edit`),
-                  children: (0, G.jsx)(R, {}),
+                  children: (0, K.jsx)(z, {}),
                 }),
-                (0, G.jsx)(B, {
+                (0, K.jsx)(V, {
                   onClick: p,
                   tooltip: D(`#Button_Delete`),
-                  children: (0, G.jsx)(F, {}),
+                  children: (0, K.jsx)(P, {}),
                 }),
               ],
             }),
           !!c &&
-            (0, G.jsx)(_n, {
+            (0, K.jsx)(_n, {
               bCreate: !1,
               hideModal: d,
               sessionInput: s,
@@ -950,9 +950,9 @@ function An(e) {
               },
             }),
           !!f &&
-            (0, G.jsx)(E, {
+            (0, K.jsx)(E, {
               active: !0,
-              children: (0, G.jsx)(k, {
+              children: (0, K.jsx)(k, {
                 strTitle: D(`#Button_Delete`),
                 strDescription: D(`#Dialog_AreYouSure`),
                 onOK: () => {
@@ -973,7 +973,7 @@ function An(e) {
             }),
         ],
       }),
-      r && (0, G.jsx)(he, {}),
+      r && (0, K.jsx)(he, {}),
     ],
   });
 }
@@ -994,99 +994,99 @@ function Mn(e) {
       table_cell: a,
       paragraph: o,
     } = t.nodes,
-    s = W.useCallback(
+    s = G.useCallback(
       (e, t, s) =>
-        !z(e) && (t && t(e.tr.insert(e.selection.to, jn(n, r, i, a, o))), !0),
+        !B(e) && (t && t(e.tr.insert(e.selection.to, jn(n, r, i, a, o))), !0),
       [n, r, i, a, o],
     );
   return n
-    ? (0, G.jsx)(H, {
+    ? (0, K.jsx)(U, {
         tooltip: D(`#FormattingToolbar_Tables_InsertTable`),
         command: s,
-        children: (0, G.jsx)(Be, {}),
+        children: (0, K.jsx)(Be, {}),
       })
     : null;
 }
 function Nn(e) {
   let { schema: t, className: n } = e,
-    { callbacks: r, view: i } = U(),
-    [a, o] = W.useState(() => !!t.nodes.table && z(i.state));
+    { callbacks: r, view: i } = W(),
+    [a, o] = G.useState(() => !!t.nodes.table && B(i.state));
   return (
     lt(
       r,
-      W.useCallback((e) => o(!!t.nodes.table && z(e.state)), [t.nodes.table]),
+      G.useCallback((e) => o(!!t.nodes.table && B(e.state)), [t.nodes.table]),
     ),
-    (0, G.jsx)(Ae, {
+    (0, K.jsx)(Ae, {
       visible: a,
       msAnimationDuration: 100,
-      children: (0, G.jsx)(Qt, {
+      children: (0, K.jsx)(Zt, {
         className: n,
-        children: (0, G.jsx)(Pn, { schema: t }),
+        children: (0, K.jsx)(Pn, { schema: t }),
       }),
     })
   );
 }
 function Pn(e) {
   let { schema: t } = e;
-  return (0, G.jsxs)(G.Fragment, {
+  return (0, K.jsxs)(K.Fragment, {
     children: [
-      (0, G.jsx)(H, {
+      (0, K.jsx)(U, {
         tooltip: D(`#FormattingToolbar_Tables_AddRowBefore`),
-        command: Nt,
-        children: (0, G.jsx)(Ke, {}),
+        command: Mt,
+        children: (0, K.jsx)(Ke, {}),
       }),
-      (0, G.jsx)(H, {
+      (0, K.jsx)(U, {
         tooltip: D(`#FormattingToolbar_Tables_AddRowAfter`),
-        command: jt,
-        children: (0, G.jsx)(vt, {}),
-      }),
-      (0, G.jsx)(H, {
-        tooltip: D(`#FormattingToolbar_Tables_DeleteRow`),
-        command: wt,
-        children: (0, G.jsx)(Ve, {}),
-      }),
-      (0, G.jsx)(V, {}),
-      (0, G.jsx)(H, {
-        tooltip: D(`#FormattingToolbar_Tables_AddColumnBefore`),
-        command: kt,
-        children: (0, G.jsx)(et, {}),
-      }),
-      (0, G.jsx)(H, {
-        tooltip: D(`#FormattingToolbar_Tables_AddColumnAfter`),
-        command: Et,
-        children: (0, G.jsx)(rt, {}),
-      }),
-      (0, G.jsx)(H, {
-        tooltip: D(`#FormattingToolbar_Tables_DeleteColumn`),
-        command: tn,
-        children: (0, G.jsx)(tt, {}),
-      }),
-      (0, G.jsx)(V, {}),
-      (0, G.jsx)(H, {
-        tooltip: D(`#FormattingToolbar_Tables_HeaderRow`),
         command: At,
-        children: (0, G.jsx)(Xe, {}),
+        children: (0, K.jsx)(_t, {}),
       }),
-      (0, G.jsx)(H, {
-        tooltip: D(`#FormattingToolbar_Tables_HeaderColumn`),
-        command: Dt,
-        children: (0, G.jsx)(st, {}),
+      (0, K.jsx)(U, {
+        tooltip: D(`#FormattingToolbar_Tables_DeleteRow`),
+        command: Ct,
+        children: (0, K.jsx)(Ve, {}),
       }),
-      (0, G.jsx)(H, {
-        tooltip: D(`#FormattingToolbar_Tables_HeaderCell`),
-        command: Lt,
-        children: (0, G.jsx)(it, {}),
-      }),
-      (0, G.jsx)(V, {}),
-      (0, G.jsx)(H, {
-        tooltip: D(`#FormattingToolbar_Tables_MergeCells`),
+      (0, K.jsx)(H, {}),
+      (0, K.jsx)(U, {
+        tooltip: D(`#FormattingToolbar_Tables_AddColumnBefore`),
         command: Ot,
-        children: (0, G.jsx)(Ue, {}),
+        children: (0, K.jsx)(et, {}),
       }),
-      (0, G.jsx)(H, {
-        tooltip: D(`#FormattingToolbar_Tables_SplitCells`),
+      (0, K.jsx)(U, {
+        tooltip: D(`#FormattingToolbar_Tables_AddColumnAfter`),
+        command: Tt,
+        children: (0, K.jsx)(rt, {}),
+      }),
+      (0, K.jsx)(U, {
+        tooltip: D(`#FormattingToolbar_Tables_DeleteColumn`),
+        command: en,
+        children: (0, K.jsx)(tt, {}),
+      }),
+      (0, K.jsx)(H, {}),
+      (0, K.jsx)(U, {
+        tooltip: D(`#FormattingToolbar_Tables_HeaderRow`),
+        command: kt,
+        children: (0, K.jsx)(Xe, {}),
+      }),
+      (0, K.jsx)(U, {
+        tooltip: D(`#FormattingToolbar_Tables_HeaderColumn`),
+        command: Et,
+        children: (0, K.jsx)(st, {}),
+      }),
+      (0, K.jsx)(U, {
+        tooltip: D(`#FormattingToolbar_Tables_HeaderCell`),
         command: It,
-        children: (0, G.jsx)(ot, {}),
+        children: (0, K.jsx)(it, {}),
+      }),
+      (0, K.jsx)(H, {}),
+      (0, K.jsx)(U, {
+        tooltip: D(`#FormattingToolbar_Tables_MergeCells`),
+        command: Dt,
+        children: (0, K.jsx)(Ue, {}),
+      }),
+      (0, K.jsx)(U, {
+        tooltip: D(`#FormattingToolbar_Tables_SplitCells`),
+        command: Ft,
+        children: (0, K.jsx)(ot, {}),
       }),
       !1,
     ],
@@ -1109,7 +1109,7 @@ function Rn(e, t) {
   }
   return t
     ? { ...t }
-    : (j(
+    : (w(
         !1,
         `HelperCreateOrCloneMeetSteamSchedule Expect Create or previous model`,
       ),
@@ -1119,19 +1119,19 @@ function zn(e) {
   let { hideModal: n, fnUpdateSession: r, inputScheduleModel: i } = e,
     a = Me(),
     o = C(),
-    [s, c] = (0, W.useState)(() => Rn(!i, i)),
+    [s, c] = (0, G.useState)(() => Rn(!i, i)),
     [l, u, d] = t(() => [
       s.location_type,
       s.in_person_time_zone,
       o.GetEventModel().jsondata.meet_steam_groups || [],
     ]),
-    f = (0, W.useMemo)(() => {
+    f = (0, G.useMemo)(() => {
       let e = d.reduce((e, t) => e.concat(t.sessions), []);
       return e.length == 0 ? a : Math.min(...e.map((e) => e.rtime_start));
     }, [d, a]);
-  return (0, G.jsx)(E, {
+  return (0, K.jsx)(E, {
     active: !0,
-    children: (0, G.jsx)(k, {
+    children: (0, K.jsx)(k, {
       strTitle: i
         ? `Update Meet Steam Schedule`
         : `Create Meet Steam Schedule View`,
@@ -1139,17 +1139,17 @@ function zn(e) {
       closeModal: () => {
         (c(Rn(!i, i)), n());
       },
-      children: (0, G.jsxs)(`div`, {
+      children: (0, K.jsxs)(`div`, {
         className: void 0,
         children: [
-          (0, G.jsx)(Sn, {
+          (0, K.jsx)(Sn, {
             startTime: o.GetEventStartTime(),
             location_type: l,
             in_person_time_zone: u,
             fnUpdateLocationAndTZ: (e, t) =>
               c({ ...s, location_type: e, in_person_time_zone: t }),
           }),
-          (0, G.jsx)(Bn, {
+          (0, K.jsx)(Bn, {
             inputScheduleModel: s,
             fnUpdateSession: (e) => c(e),
             rtBreakStartingTime: f,
@@ -1165,7 +1165,7 @@ function Bn(e) {
       r.session_breaks || [],
       r.in_person_time_zone || `America/Los_Angeles`,
     ]),
-    s = (0, W.useCallback)(
+    s = (0, G.useCallback)(
       (e, t) => {
         let i = { ...r };
         ((i.session_breaks = i.session_breaks ? [...i.session_breaks] : []),
@@ -1176,13 +1176,13 @@ function Bn(e) {
       },
       [n, r],
     );
-  return (0, G.jsxs)(`div`, {
+  return (0, K.jsxs)(`div`, {
     children: [
-      (0, G.jsx)(`div`, { children: `Scheduled Breaks` }),
+      (0, K.jsx)(`div`, { children: `Scheduled Breaks` }),
       a
         .sort((e, t) => t.rtime_start - e.rtime_start)
         .map((e, t) =>
-          (0, G.jsx)(
+          (0, K.jsx)(
             Vn,
             {
               sDisplayTimeZone: o,
@@ -1193,7 +1193,7 @@ function Bn(e) {
             `breakedit` + e.break_id,
           ),
         ),
-      (0, G.jsx)(We, {
+      (0, K.jsx)(We, {
         onClick: () => {
           let e = r.session_breaks ? [...r.session_breaks] : [],
             t = Math.floor(1 + Math.random() * 1e5);
@@ -1202,9 +1202,9 @@ function Bn(e) {
           s(
             {
               break_id: t,
-              localized_break_description: T([], 32, null),
+              localized_break_description: I([], 32, null),
               rtime_start: i,
-              rtime_end: i + I.PerHour,
+              rtime_end: i + L.PerHour,
             },
             r.session_breaks?.length || 0,
           );
@@ -1223,31 +1223,31 @@ function Vn(e) {
       n.localized_break_description[o] || ``,
       Math.max(0, Math.floor((n.rtime_end - n.rtime_start) / 60)),
     ]);
-  return (0, G.jsxs)(`div`, {
+  return (0, K.jsxs)(`div`, {
     children: [
-      (0, G.jsxs)(`div`, { children: [`Break # `, i + 1] }),
-      (0, G.jsx)(`br`, {}),
-      (0, G.jsx)(te, {
+      (0, K.jsxs)(`div`, { children: [`Break # `, i + 1] }),
+      (0, K.jsx)(`br`, {}),
+      (0, K.jsx)(te, {
         strDescription: `Break Start Time`,
         nEarliestTime: 0,
         fnGetTimeToUpdate: () => s,
         fnSetTimeToUpdate: (e) =>
-          r({ ...n, rtime_start: e, rtime_end: e + I.PerMinute * u }),
+          r({ ...n, rtime_start: e, rtime_end: e + L.PerMinute * u }),
         fnIsValidDateTime: () => !0,
         bShowTimeZone: !0,
       }),
-      (0, G.jsx)(`br`, {}),
-      (0, G.jsx)(O, {
+      (0, K.jsx)(`br`, {}),
+      (0, K.jsx)(O, {
         type: `number`,
         min: 0,
         label: `Break duration in minutes`,
         onChange: (e) => {
           let t = Number.parseInt(e.currentTarget.value);
-          r({ ...n, rtime_end: n.rtime_start + I.PerMinute * t });
+          r({ ...n, rtime_end: n.rtime_start + L.PerMinute * t });
         },
         value: u,
       }),
-      (0, G.jsx)(O, {
+      (0, K.jsx)(O, {
         type: `text`,
         label: `Break Description`,
         value: l,
@@ -1256,7 +1256,7 @@ function Vn(e) {
           ((t.localized_break_description[o] = e.currentTarget.value), r(t));
         },
       }),
-      (0, G.jsx)(xn, { rtime_start: s, rtime_end: c, sDisplayTimeZone: a }),
+      (0, K.jsx)(xn, { rtime_start: s, rtime_end: c, sDisplayTimeZone: a }),
     ],
   });
 }
@@ -1268,39 +1268,39 @@ function Hn(e) {
         .GetEventModel()
         .jsondata.meet_steam_schedules?.find((e) => e.schedule_id == i),
     ),
-    [s, c, l] = N(),
-    u = W.useCallback(() => {
+    [s, c, l] = M(),
+    u = G.useCallback(() => {
       (n(), l());
     }, [n, l]),
-    [d, f, p] = N(),
-    m = W.useCallback(() => {
+    [d, f, p] = M(),
+    m = G.useCallback(() => {
       (n(), p());
     }, [n, p]);
   return !o || a.GetClanAccountID() != v()
-    ? (0, G.jsx)(`div`, {
+    ? (0, K.jsx)(`div`, {
         children: `Error: Cannot edit meet steam schedule view`,
       })
-    : (0, G.jsxs)(`div`, {
+    : (0, K.jsxs)(`div`, {
         className: Fn,
         children: [
-          (0, G.jsx)(_e, { eventModel: a.GetEventModel(), scheduleData: o }),
-          (0, G.jsxs)(`div`, {
+          (0, K.jsx)(_e, { eventModel: a.GetEventModel(), scheduleData: o }),
+          (0, K.jsxs)(`div`, {
             className: In,
             children: [
-              (0, G.jsx)(B, {
+              (0, K.jsx)(V, {
                 onClick: c,
                 tooltip: D(`#Button_Edit`),
-                children: (0, G.jsx)(R, {}),
+                children: (0, K.jsx)(z, {}),
               }),
-              (0, G.jsx)(B, {
+              (0, K.jsx)(V, {
                 onClick: f,
                 tooltip: D(`#Button_Delete`),
-                children: (0, G.jsx)(F, {}),
+                children: (0, K.jsx)(P, {}),
               }),
             ],
           }),
           !!s &&
-            (0, G.jsx)(zn, {
+            (0, K.jsx)(zn, {
               hideModal: u,
               inputScheduleModel: o,
               fnUpdateSession: (e) => {
@@ -1310,9 +1310,9 @@ function Hn(e) {
               },
             }),
           !!d &&
-            (0, G.jsx)(E, {
+            (0, K.jsx)(E, {
               active: !0,
-              children: (0, G.jsx)(k, {
+              children: (0, K.jsx)(k, {
                 strTitle: D(`#Button_Delete`),
                 strDescription: D(`#Dialog_AreYouSure`),
                 onOK: () => {
@@ -1332,61 +1332,61 @@ function Hn(e) {
 }
 function Un(e) {
   let { schema: t } = e,
-    { callbacks: n, view: r } = U(),
-    [a, o] = W.useState(!1),
-    s = W.useCallback(
+    { callbacks: r, view: i } = W(),
+    [a, o] = G.useState(!1),
+    s = G.useCallback(
       (e, n) => {
-        (r.dispatch(
-          r.state.tr.insert(
-            r.state.selection.to,
+        (i.dispatch(
+          i.state.tr.insert(
+            i.state.selection.to,
             t.nodes.emoticon.create(null, t.text(e)),
           ),
         ),
-          n || r.focus());
+          n || i.focus());
       },
-      [r, t],
+      [i, t],
     ),
-    c = W.useCallback(
+    c = G.useCallback(
       (e) => {
         o(!0);
-        let t = He((0, G.jsx)(Wn, { OnSelected: s }), e, {
+        let t = He((0, K.jsx)(Wn, { OnSelected: s }), e, {
           bOverlapHorizontal: !0,
         });
-        i(
+        n(
           () => !t.visible,
           () => o(!1),
         );
       },
       [s],
     );
-  return (0, G.jsx)(B, {
+  return (0, K.jsx)(V, {
     tooltip: D(`#Editor_Emoticon`),
     onClick: c,
     toggled: a,
-    children: (0, G.jsx)(Je, {}),
+    children: (0, K.jsx)(Je, {}),
   });
 }
 function Wn(e) {
-  let t = yt();
-  return (P(t), (0, G.jsx)(pe, { emoticonStore: t, OnSelected: e.OnSelected }));
+  let t = vt();
+  return (N(t), (0, K.jsx)(pe, { emoticonStore: t, OnSelected: e.OnSelected }));
 }
 var Gn = `KJ1XyPiGQj0-`,
   X = `fiKe4PCXweM-`,
   Kn = `yuw8NnJmdB8-`;
 function qn(e) {
   let { hideModal: t, fnUpdateSession: n, clanAccountID: r } = e,
-    [i, a] = (0, W.useState)(() => $(!0, null));
-  return (0, G.jsx)(E, {
+    [i, a] = (0, G.useState)(() => $(!0, null));
+  return (0, K.jsx)(E, {
     active: !0,
-    children: (0, G.jsx)(k, {
+    children: (0, K.jsx)(k, {
       strTitle: D(`#UserPolls_Create_title`),
       onOK: () => n(i),
       closeModal: () => {
         (a($(!0, null)), t());
       },
-      children: (0, G.jsx)(`div`, {
+      children: (0, K.jsx)(`div`, {
         className: Gn,
-        children: (0, G.jsx)(Xn, {
+        children: (0, K.jsx)(Xn, {
           clanAccountID: r,
           userPollDef: i,
           fnSetDef: a,
@@ -1402,10 +1402,10 @@ function Jn(e) {
       clanAccountID: r,
       fnUpdateUserPollDef: i,
     } = e,
-    [a, o] = (0, W.useState)(() => $(!1, n));
-  return (0, G.jsx)(E, {
+    [a, o] = (0, G.useState)(() => $(!1, n));
+  return (0, K.jsx)(E, {
     active: !0,
-    children: (0, G.jsx)(k, {
+    children: (0, K.jsx)(k, {
       strTitle: D(`#UserPolls_Edit_title`),
       onOK: () => {
         i(a);
@@ -1414,9 +1414,9 @@ function Jn(e) {
         o($(!1, n));
       },
       closeModal: t,
-      children: (0, G.jsx)(`div`, {
+      children: (0, K.jsx)(`div`, {
         className: Gn,
-        children: (0, G.jsx)(Xn, {
+        children: (0, K.jsx)(Xn, {
           userPollDef: a,
           clanAccountID: r,
           fnSetDef: o,
@@ -1445,15 +1445,15 @@ function Xn(e) {
     i = S(),
     [a] = t(() => [n.results_visibility_settings]),
     o = Object.values(b).map((e) => ({ data: e, label: Yn(e) }));
-  return (0, G.jsxs)(G.Fragment, {
+  return (0, K.jsxs)(K.Fragment, {
     children: [
-      (0, G.jsx)(O, {
+      (0, K.jsx)(O, {
         type: `text`,
         label: D(`#UserPolls_Description`),
-        value: w.Get(n.localized_poll_description, i),
+        value: T.Get(n.localized_poll_description, i),
         onChange: (e) => {
           let t = { ...n };
-          ((t.localized_poll_description = w.Set(
+          ((t.localized_poll_description = T.Set(
             t.localized_poll_description,
             i,
             e.currentTarget.value,
@@ -1461,13 +1461,13 @@ function Xn(e) {
             r(t));
         },
       }),
-      (0, G.jsx)($n, { ...e }),
-      (0, G.jsx)(Qn, { ...e }),
-      (0, G.jsx)(L, { children: D(`#UserPolls_Visibility`) }),
-      (0, G.jsx)(`div`, {
+      (0, K.jsx)($n, { ...e }),
+      (0, K.jsx)(Qn, { ...e }),
+      (0, K.jsx)(R, { children: D(`#UserPolls_Visibility`) }),
+      (0, K.jsx)(`div`, {
         className: X,
-        children: (0, G.jsx)(Ze, {
-          strDropDownClassName: xt,
+        children: (0, K.jsx)(Ze, {
+          strDropDownClassName: bt,
           rgOptions: o,
           selectedOption: a,
           onChange: (e) => {
@@ -1478,7 +1478,7 @@ function Xn(e) {
           contextMenuPositionOptions: { bDisableMouseOverlay: !0 },
         }),
       }),
-      (0, G.jsx)(Zn, { ...e }),
+      (0, K.jsx)(Zn, { ...e }),
     ],
   });
 }
@@ -1487,23 +1487,23 @@ function Zn(e) {
     a = C(),
     o = Se(a.GetClanSteamID()),
     [s] = t(() => [r.user_poll_background]),
-    c = (0, W.useCallback)(
+    c = (0, G.useCallback)(
       (e, t, n, a, o) => {
-        (j(n != null && n >= 0 && n < 32, `Unexpected value for elang: ` + n),
-          j(o === `user_poll_background`, `Unexpected artwork type ` + o));
+        (w(n != null && n >= 0 && n < 32, `Unexpected value for elang: ` + n),
+          w(o === `user_poll_background`, `Unexpected artwork type ` + o));
         let s = u(e, t);
         s.image && i({ ...r, user_poll_background: s.image });
       },
       [i, r],
     );
-  return (0, G.jsxs)(G.Fragment, {
+  return (0, K.jsxs)(K.Fragment, {
     children: [
-      (0, G.jsx)(L, { children: D(`#UserPolls_BackgroundImage`) }),
-      (0, G.jsxs)(`div`, {
+      (0, K.jsx)(R, { children: D(`#UserPolls_BackgroundImage`) }),
+      (0, K.jsxs)(`div`, {
         className: X,
         children: [
-          (0, G.jsx)(`p`, { children: D(`#UserPolls_BackgroundImage_desc`) }),
-          (0, G.jsx)(le, {
+          (0, K.jsx)(`p`, { children: D(`#UserPolls_BackgroundImage_desc`) }),
+          (0, K.jsx)(ce, {
             rgRealmList: a.GetIncludedRealmList(),
             rgSupportArtwork: ve,
             strUploadAjaxURL: o,
@@ -1514,7 +1514,7 @@ function Zn(e) {
             bTwoPhaseUpload: !0,
             bDirectTempStorageUpload: !0,
           }),
-          !!s && (0, G.jsx)(`img`, { src: ue(n, s) }),
+          !!s && (0, K.jsx)(`img`, { src: ue(n, s) }),
         ],
       }),
     ],
@@ -1536,7 +1536,7 @@ function Qn(e) {
   let { clanAccountID: n, userPollDef: r, fnSetDef: i } = e,
     [a, o] = de(n),
     [s, c] = t(() => [r.voter_min_playtime_seconds, r.voter_eligibility]),
-    l = (0, W.useMemo)(() => {
+    l = (0, G.useMemo)(() => {
       let e = [
         { label: Z(x.k_EPollVoter_AnyUser), data: x.k_EPollVoter_AnyUser },
       ];
@@ -1559,14 +1559,14 @@ function Qn(e) {
         e
       );
     }, [n, o]);
-  return (0, G.jsxs)(G.Fragment, {
+  return (0, K.jsxs)(K.Fragment, {
     children: [
-      (0, G.jsx)(L, { children: D(`#UserPolls_Voters`) }),
-      (0, G.jsxs)(`div`, {
+      (0, K.jsx)(R, { children: D(`#UserPolls_Voters`) }),
+      (0, K.jsxs)(`div`, {
         className: X,
         children: [
-          (0, G.jsx)(Ze, {
-            strDropDownClassName: xt,
+          (0, K.jsx)(Ze, {
+            strDropDownClassName: bt,
             rgOptions: l,
             selectedOption: c,
             onChange: (e) => {
@@ -1581,9 +1581,9 @@ function Qn(e) {
             contextMenuPositionOptions: { bDisableMouseOverlay: !0 },
           }),
           c == x.k_EPollVoter_MinPlayTime &&
-            (0, G.jsx)(`div`, {
+            (0, K.jsx)(`div`, {
               className: `_1iRX-KtzqgY-`,
-              children: (0, G.jsx)(O, {
+              children: (0, K.jsx)(O, {
                 type: `number`,
                 label: D(`#UserPolls_MinPlayTime`),
                 value: s / tr,
@@ -1603,16 +1603,16 @@ function Qn(e) {
 function $n(e) {
   let { userPollDef: n, fnSetDef: r } = e,
     [i, a] = t(() => [n.poll_end_time, n.poll_end_days_since_start]);
-  return (0, G.jsxs)(G.Fragment, {
+  return (0, K.jsxs)(K.Fragment, {
     children: [
-      (0, G.jsx)(L, { children: D(`#UserPolls_Starts`) }),
-      (0, G.jsxs)(`div`, {
+      (0, K.jsx)(R, { children: D(`#UserPolls_Starts`) }),
+      (0, K.jsxs)(`div`, {
         className: X,
         children: [
-          (0, G.jsxs)(`div`, {
-            className: M(at, Ct),
+          (0, K.jsxs)(`div`, {
+            className: j(at, St),
             children: [
-              (0, G.jsx)(`input`, {
+              (0, K.jsx)(`input`, {
                 type: `radio`,
                 name: `StartDateRadio`,
                 id: `UserPollDialog_Days`,
@@ -1626,18 +1626,18 @@ function $n(e) {
                     });
                 },
               }),
-              (0, G.jsx)(`label`, {
+              (0, K.jsx)(`label`, {
                 htmlFor: `UserPollDialog_Days`,
-                children: (0, G.jsx)(`span`, {
+                children: (0, K.jsx)(`span`, {
                   children: D(`#UserPolls_EndTime_In_Days`),
                 }),
               }),
             ],
           }),
           !!a &&
-            (0, G.jsx)(`div`, {
+            (0, K.jsx)(`div`, {
               className: `_1iRX-KtzqgY-`,
-              children: (0, G.jsx)(O, {
+              children: (0, K.jsx)(O, {
                 type: `number`,
                 value: a / Q,
                 min: 1,
@@ -1652,10 +1652,10 @@ function $n(e) {
                 },
               }),
             }),
-          (0, G.jsxs)(`div`, {
-            className: M(at, Ct),
+          (0, K.jsxs)(`div`, {
+            className: j(at, St),
             children: [
-              (0, G.jsx)(`input`, {
+              (0, K.jsx)(`input`, {
                 type: `radio`,
                 name: `StartDateRadio`,
                 id: `UserPollDialog_SpecificTime`,
@@ -1669,19 +1669,19 @@ function $n(e) {
                     });
                 },
               }),
-              (0, G.jsx)(`label`, {
+              (0, K.jsx)(`label`, {
                 htmlFor: `UserPollDialog_SpecificTime`,
-                children: (0, G.jsx)(`span`, {
+                children: (0, K.jsx)(`span`, {
                   children: D(`#UserPolls_EndTime_Specific`),
                 }),
               }),
             ],
           }),
           !!i &&
-            (0, G.jsxs)(`div`, {
-              className: M(`_1iRX-KtzqgY-`, `befdhdeb-HY-`),
+            (0, K.jsxs)(`div`, {
+              className: j(`_1iRX-KtzqgY-`, `befdhdeb-HY-`),
               children: [
-                (0, G.jsx)(te, {
+                (0, K.jsx)(te, {
                   strDescription: ``,
                   nEarliestTime: Math.floor(Date.now() / 1e3) + 3600,
                   fnGetTimeToUpdate: () => i,
@@ -1696,7 +1696,7 @@ function $n(e) {
                   fnIsValidDateTime: () =>
                     i > Math.floor(Date.now() / 1e3) + 3600,
                 }),
-                (0, G.jsx)(`span`, { children: D(`#UserPolls_EndTime_Zone`) }),
+                (0, K.jsx)(`span`, { children: D(`#UserPolls_EndTime_Zone`) }),
               ],
             }),
         ],
@@ -1716,7 +1716,7 @@ function $(e, t) {
     return {
       poll_id: t,
       options: [],
-      localized_poll_description: T([], 32, null),
+      localized_poll_description: I([], 32, null),
       poll_end_days_since_start: er * Q,
       poll_end_time: void 0,
       results_visibility_settings: b.k_EPollResult_Visible_On_Demand,
@@ -1725,7 +1725,7 @@ function $(e, t) {
   }
   return t
     ? { ...t, localized_poll_description: [...t.localized_poll_description] }
-    : (j(
+    : (w(
         !1,
         `HelperCreateOrCloneUserPollModel Expect Create or previous model`,
       ),
@@ -1738,11 +1738,11 @@ function nr(e) {
       pollOptionsInput: r,
       fnUpdatePollOption: i,
     } = e,
-    [a, o] = (0, W.useState)(() => rr(t, r)),
+    [a, o] = (0, G.useState)(() => rr(t, r)),
     s = S();
-  return (0, G.jsx)(E, {
+  return (0, K.jsx)(E, {
     active: !0,
-    children: (0, G.jsx)(k, {
+    children: (0, K.jsx)(k, {
       strTitle: D(t ? `#UserPolls_Option_Create` : `#UserPolls_Option_Edit`),
       onOK: () => {
         (i(a), n());
@@ -1750,16 +1750,16 @@ function nr(e) {
       onCancel: () => {
         (o(rr(t, r)), n());
       },
-      children: (0, G.jsx)(`div`, {
+      children: (0, K.jsx)(`div`, {
         className: Gn,
-        children: (0, G.jsx)(O, {
+        children: (0, K.jsx)(O, {
           type: `text`,
           label: D(`#UserPolls_Option_Title`),
-          value: w.Get(a.localized_option, s),
+          value: T.Get(a.localized_option, s),
           onChange: (e) => {
             let t = { ...a };
             ((t.localized_option = [...t.localized_option]),
-              (t.localized_option = w.Set(
+              (t.localized_option = T.Set(
                 t.localized_option,
                 s,
                 e.currentTarget.value,
@@ -1780,11 +1780,11 @@ function rr(e, t) {
       t = 0;
     do t = Math.floor(1e4 + Math.random() * 9e4);
     while (e && e.findIndex((e) => e.option_id == t) >= 0);
-    return { option_id: t, localized_option: T([], 32, null) };
+    return { option_id: t, localized_option: I([], 32, null) };
   }
   return t
     ? { ...t }
-    : (j(
+    : (w(
         !1,
         `HelperCreateOrClonePollOptionModel Expect Create or previous model`,
       ),
@@ -1816,46 +1816,46 @@ function sr(e) {
     o = t(() =>
       a.GetEventModel().jsondata.user_polls?.find((e) => e.poll_id == i),
     ),
-    [s, c, l] = N(),
-    u = W.useCallback(() => {
+    [s, c, l] = M(),
+    u = G.useCallback(() => {
       (n(), l());
     }, [n, l]),
-    [d, f, p] = N(),
-    m = W.useCallback(() => {
+    [d, f, p] = M(),
+    m = G.useCallback(() => {
       (n(), p());
     }, [n, p]);
   return o
-    ? (0, G.jsxs)(`div`, {
-        className: un,
+    ? (0, K.jsxs)(`div`, {
+        className: ln,
         children: [
-          (0, G.jsx)(cr, { userPollDef: o, focusView: n }),
-          (0, G.jsxs)(`div`, {
-            className: ln,
+          (0, K.jsx)(cr, { userPollDef: o, focusView: n }),
+          (0, K.jsxs)(`div`, {
+            className: cn,
             children: [
-              (0, G.jsx)(B, {
+              (0, K.jsx)(V, {
                 onClick: c,
                 tooltip: D(`#Button_Edit`),
-                children: (0, G.jsx)(R, {}),
+                children: (0, K.jsx)(z, {}),
               }),
-              (0, G.jsx)(B, {
+              (0, K.jsx)(V, {
                 onClick: f,
                 tooltip: D(`#Button_Delete`),
-                children: (0, G.jsx)(F, {}),
+                children: (0, K.jsx)(P, {}),
               }),
-              (0, G.jsx)(B, {
+              (0, K.jsx)(V, {
                 onClick: () => {},
                 tooltip: Yn(o.results_visibility_settings),
-                children: (0, G.jsx)(ct, {}),
+                children: (0, K.jsx)(ct, {}),
               }),
-              (0, G.jsx)(B, {
+              (0, K.jsx)(V, {
                 onClick: () => {},
                 tooltip: Z(o.voter_eligibility),
-                children: (0, G.jsx)(Ge, {}),
+                children: (0, K.jsx)(Ge, {}),
               }),
             ],
           }),
           !!s &&
-            (0, G.jsx)(Jn, {
+            (0, K.jsx)(Jn, {
               hideModal: u,
               userPollDef: o,
               clanAccountID: a.GetClanAccountID(),
@@ -1867,9 +1867,9 @@ function sr(e) {
               },
             }),
           !!d &&
-            (0, G.jsx)(E, {
+            (0, K.jsx)(E, {
               active: !0,
-              children: (0, G.jsx)(k, {
+              children: (0, K.jsx)(k, {
                 strTitle: D(`#Button_Delete`),
                 strDescription: D(`#Dialog_AreYouSure`),
                 onOK: () => {
@@ -1886,7 +1886,7 @@ function sr(e) {
             }),
         ],
       })
-    : (0, G.jsx)(`div`, {
+    : (0, K.jsx)(`div`, {
         className: Fe,
         children: D(`#UserPolls_Editor_FailToFindModel`, i),
       });
@@ -1896,36 +1896,36 @@ function cr(e) {
     [i, a] = t(() => [n.options || [], n.randomize_option_order]),
     o = C(),
     s = S(),
-    [c, l, u] = N(),
-    d = W.useCallback(() => {
+    [c, l, u] = M(),
+    d = G.useCallback(() => {
       (r(), u());
     }, [r, u]),
-    [f, p, m] = N(),
-    h = W.useCallback(() => {
+    [f, p, m] = M(),
+    h = G.useCallback(() => {
       (r(), m());
     }, [r, m]);
   return n
-    ? (0, G.jsxs)(ke, {
+    ? (0, K.jsxs)(ke, {
         userPollDef: n,
         eventModel: o.GetEventModel(),
         lang: s,
         children: [
           i.map((e) =>
-            (0, G.jsx)(
+            (0, K.jsx)(
               ur,
               { focusView: r, optionID: e.option_id },
               `polloption` + n.poll_id + `_` + e.option_id,
             ),
           ),
-          (0, G.jsxs)(`div`, {
+          (0, K.jsxs)(`div`, {
             className: Kn,
             children: [
-              (0, G.jsx)(bt, {
+              (0, K.jsx)(yt, {
                 className: ``,
                 onClick: l,
                 children: D(`#UserPolls_Option_Add`),
               }),
-              (0, G.jsx)(bt, {
+              (0, K.jsx)(yt, {
                 className: ``,
                 onClick: p,
                 children: D(`#UserPolls_Option_Reorder`),
@@ -1933,7 +1933,7 @@ function cr(e) {
             ],
           }),
           c &&
-            (0, G.jsx)(nr, {
+            (0, K.jsx)(nr, {
               bCreate: !0,
               hideModal: d,
               fnUpdatePollOption: (e) => {
@@ -1944,7 +1944,7 @@ function cr(e) {
               },
             }),
           f &&
-            (0, G.jsx)(lr, {
+            (0, K.jsx)(lr, {
               hideModal: h,
               options: i,
               bRandomize: a,
@@ -1959,34 +1959,34 @@ function cr(e) {
 function lr(e) {
   let { options: t, bRandomize: n, fnUpdateOptions: r, hideModal: i } = e,
     a = S(),
-    [o, s] = (0, W.useState)(n),
-    [c, l] = (0, W.useState)(t);
-  return (0, G.jsx)(E, {
+    [o, s] = (0, G.useState)(n),
+    [c, u] = (0, G.useState)(t);
+  return (0, K.jsx)(E, {
     active: !0,
-    children: (0, G.jsxs)(k, {
+    children: (0, K.jsxs)(k, {
       strTitle: D(`#UserPolls_Option_Reorder`),
       strDescription: D(`#UserPolls_Option_Reorder_desc`),
       onCancel: () => {
-        (s(n), l(t));
+        (s(n), u(t));
       },
       onOK: () => {
         r([...c], o);
       },
       closeModal: i,
       children: [
-        (0, G.jsx)(A, {
+        (0, K.jsx)(A, {
           label: D(`#UserPolls_Option_Randomize`),
           checked: o,
           onChange: s,
         }),
-        (0, G.jsx)(ee, {
+        (0, K.jsx)(l, {
           items: c,
           render: (e) =>
-            (0, G.jsx)(`div`, {
+            (0, K.jsx)(`div`, {
               children:
                 e.localized_option?.[a] || e.localized_option?.[0] || ``,
             }),
-          onReorder: (e) => l(e),
+          onReorder: (e) => u(e),
         }),
       ],
     }),
@@ -2000,37 +2000,37 @@ function ur(e) {
       return g.GetEditModel().GetEventModel().jsondata.user_polls[t].options[e];
     }),
     s = S(),
-    [c, l, u] = N(),
-    d = W.useCallback(() => {
+    [c, l, u] = M(),
+    d = G.useCallback(() => {
       (r(), u());
     }, [r, u]),
-    [f, p, m] = N(),
-    h = W.useCallback(() => {
+    [f, p, m] = M(),
+    h = G.useCallback(() => {
       (r(), m());
     }, [r, m]);
-  return (0, G.jsxs)(`div`, {
-    className: cn,
+  return (0, K.jsxs)(`div`, {
+    className: sn,
     ...a,
     children: [
-      (0, G.jsx)(xe, { pollOptionDef: o, lang: s }),
+      (0, K.jsx)(xe, { pollOptionDef: o, lang: s }),
       !!i &&
-        (0, G.jsxs)(`div`, {
+        (0, K.jsxs)(`div`, {
           className: `F-Iu9ouJkU4-`,
           children: [
-            (0, G.jsx)(B, {
+            (0, K.jsx)(V, {
               onClick: l,
               tooltip: D(`#Button_Edit`),
-              children: (0, G.jsx)(R, {}),
+              children: (0, K.jsx)(z, {}),
             }),
-            (0, G.jsx)(B, {
+            (0, K.jsx)(V, {
               onClick: p,
               tooltip: D(`#Button_Delete`),
-              children: (0, G.jsx)(F, {}),
+              children: (0, K.jsx)(P, {}),
             }),
           ],
         }),
       !!c &&
-        (0, G.jsx)(nr, {
+        (0, K.jsx)(nr, {
           bCreate: !1,
           hideModal: d,
           pollOptionsInput: o,
@@ -2044,9 +2044,9 @@ function ur(e) {
           },
         }),
       !!f &&
-        (0, G.jsx)(E, {
+        (0, K.jsx)(E, {
           active: !0,
-          children: (0, G.jsx)(k, {
+          children: (0, K.jsx)(k, {
             strTitle: D(`#Button_Delete`),
             strDescription: D(`#Dialog_AreYouSure`),
             onOK: () => {
@@ -2063,7 +2063,7 @@ function ur(e) {
     ],
   });
 }
-var dr = W.memo(function (e) {
+var dr = G.memo(function (e) {
   let {
     view: t,
     schema: n,
@@ -2073,57 +2073,57 @@ var dr = W.memo(function (e) {
     bSpellcheckEnabled: o,
     setSpellcheckEnabled: s,
   } = e;
-  return (0, G.jsx)(Vt, {
+  return (0, K.jsx)(Bt, {
     refUpdateToolbar: r,
     view: t,
-    children: (0, G.jsxs)(`div`, {
+    children: (0, K.jsxs)(`div`, {
       className: e.className,
       children: [
-        (0, G.jsxs)(Qt, {
+        (0, K.jsxs)(Zt, {
           className: e.className,
           children: [
-            (0, G.jsx)(Ut, {}),
-            (0, G.jsx)(V, {}),
-            (0, G.jsx)(Jt, { schema: n }),
-            (0, G.jsx)(V, {}),
-            n.marks.link && (0, G.jsx)(fr, { schema: n }),
-            (0, G.jsx)(V, {}),
-            (0, G.jsx)(Yt, { schema: n }),
-            (0, G.jsx)(Xt, { schema: n, levels: 3 }),
-            (0, G.jsx)(V, {}),
-            (0, G.jsx)(Un, { schema: n }),
-            (0, G.jsx)(mr, { schema: n, clanSteamID: a }),
-            (0, G.jsx)(Mn, { schema: n }),
-            (0, G.jsx)(Ht, { schema: n, showIndentButtonsAsNeeded: !0 }),
-            (0, G.jsx)(Wt, {}),
+            (0, K.jsx)(Ht, {}),
+            (0, K.jsx)(H, {}),
+            (0, K.jsx)(qt, { schema: n }),
+            (0, K.jsx)(H, {}),
+            n.marks.link && (0, K.jsx)(fr, { schema: n }),
+            (0, K.jsx)(H, {}),
+            (0, K.jsx)(Jt, { schema: n }),
+            (0, K.jsx)(Yt, { schema: n, levels: 3 }),
+            (0, K.jsx)(H, {}),
+            (0, K.jsx)(Un, { schema: n }),
+            (0, K.jsx)(mr, { schema: n, clanSteamID: a }),
+            (0, K.jsx)(Mn, { schema: n }),
+            (0, K.jsx)(Vt, { schema: n, showIndentButtonsAsNeeded: !0 }),
+            (0, K.jsx)(Ut, {}),
             s &&
-              (0, G.jsx)(Zt, {
+              (0, K.jsx)(Xt, {
                 bSpellcheckEnabled: o,
                 setSpellcheckEnabled: s,
               }),
-            n.nodes.meetsteamsessiongroup && (0, G.jsx)(gr, { schema: n }),
-            n.nodes.meetsteamscheduleview && (0, G.jsx)(_r, { schema: n }),
-            n.nodes.userpolls && Ie.is_support && (0, G.jsx)(pr, { schema: n }),
+            n.nodes.meetsteamsessiongroup && (0, K.jsx)(gr, { schema: n }),
+            n.nodes.meetsteamscheduleview && (0, K.jsx)(_r, { schema: n }),
+            n.nodes.userpolls && Ie.is_support && (0, K.jsx)(pr, { schema: n }),
           ],
         }),
-        (0, G.jsx)(Nn, { className: e.className, schema: n }),
+        (0, K.jsx)(Nn, { className: e.className, schema: n }),
       ],
     }),
   });
 });
 function fr(e) {
-  let t = oe();
-  return (0, G.jsx)(Gt, { schema: e.schema, addtlAttrs: t });
+  let t = ae();
+  return (0, K.jsx)(Wt, { schema: e.schema, addtlAttrs: t });
 }
 function pr(e) {
   let { schema: t } = e,
-    { callbacks: n, view: r } = U(),
+    { callbacks: n, view: r } = W(),
     i = C(),
-    [a, o, s] = N(),
-    c = W.useCallback(() => {
+    [a, o, s] = M(),
+    c = G.useCallback(() => {
       (s(), r.focus());
     }, [s, r]),
-    l = W.useCallback(
+    l = G.useCallback(
       (e) => {
         (i.GetEventModel().jsondata.user_polls ||
           (i.GetEventModel().jsondata.user_polls = []),
@@ -2133,102 +2133,102 @@ function pr(e) {
       },
       [t, r, c, i],
     );
-  return (0, G.jsxs)(G.Fragment, {
+  return (0, K.jsxs)(K.Fragment, {
     children: [
       a &&
-        (0, G.jsx)(qn, {
+        (0, K.jsx)(qn, {
           hideModal: c,
           clanAccountID: i.GetClanAccountID(),
           fnUpdateSession: l,
         }),
-      (0, G.jsx)(B, {
+      (0, K.jsx)(V, {
         tooltip: D(`#UserPolls_Toolbar_ttip`),
         onClick: o,
         toggled: a,
-        children: (0, G.jsx)($e, {}),
+        children: (0, K.jsx)($e, {}),
       }),
     ],
   });
 }
 function mr(e) {
   let { schema: t, clanSteamID: n } = e,
-    { callbacks: r, view: i } = U(),
+    { callbacks: r, view: i } = W(),
     { image: a, video: o, previewyoutube: s } = t.nodes,
-    c = W.useCallback(
+    c = G.useCallback(
       (e, t) => {
         i.dispatch(i.state.tr.insert(i.state.selection.to, t.create(e)));
       },
       [i],
     ),
-    l = W.useCallback(() => i.focus(), [i]),
+    l = G.useCallback(() => i.focus(), [i]),
     {
       showInsertImageModal: u,
       showInsertVideoModal: d,
       imageModal: f,
       activeModal: p,
-    } = ne({
+    } = ee({
       clanSteamID: n,
       imageNodeType: a,
       videoNodeType: o,
       onItemSelected: c,
       onHideModal: l,
     });
-  return (0, G.jsxs)(G.Fragment, {
+  return (0, K.jsxs)(K.Fragment, {
     children: [
       f,
       a &&
-        (0, G.jsx)(B, {
+        (0, K.jsx)(V, {
           tooltip: D(`#EventEditor_InsertImage_Title`),
           onClick: u,
           toggled: p == `image`,
-          children: (0, G.jsx)(dt, {}),
+          children: (0, K.jsx)(dt, {}),
         }),
       o &&
-        (0, G.jsx)(B, {
+        (0, K.jsx)(V, {
           tooltip: D(`#EventEditor_EditVideo_Title`),
           onClick: d,
           toggled: p == `video`,
-          children: (0, G.jsx)(ze, {}),
+          children: (0, K.jsx)(ze, {}),
         }),
-      s && (0, G.jsx)(hr, { schema: t }),
-      (a || o || s) && (0, G.jsx)(V, {}),
+      s && (0, K.jsx)(hr, { schema: t }),
+      (a || o || s) && (0, K.jsx)(H, {}),
     ],
   });
 }
 function hr(e) {
   let { schema: t } = e,
-    { callbacks: n, view: r } = U(),
-    [i, a, o] = N(),
-    s = W.useCallback(() => {
+    { callbacks: n, view: r } = W(),
+    [i, a, o] = M(),
+    s = G.useCallback(() => {
       (o(), r.focus());
     }, [o, r]),
-    c = W.useCallback(
+    c = G.useCallback(
       (e, n) => {
-        (an(r, t.nodes.previewyoutube, e, n), s());
+        (rn(r, t.nodes.previewyoutube, e, n), s());
       },
       [t, r, s],
     );
-  return (0, G.jsxs)(G.Fragment, {
+  return (0, K.jsxs)(K.Fragment, {
     children: [
-      i && (0, G.jsx)(sn, { hideModal: s, onSave: c }),
-      (0, G.jsx)(B, {
+      i && (0, K.jsx)(on, { hideModal: s, onSave: c }),
+      (0, K.jsx)(V, {
         tooltip: D(`#EventEditor_InsertYouTube`),
         onClick: a,
         toggled: i,
-        children: (0, G.jsx)(`img`, { src: Pe }),
+        children: (0, K.jsx)(`img`, { src: Pe }),
       }),
     ],
   });
 }
 function gr(e) {
   let { schema: t } = e,
-    { callbacks: n, view: r } = U(),
+    { callbacks: n, view: r } = W(),
     i = C(),
-    [a, o, s] = N(),
-    c = W.useCallback(() => {
+    [a, o, s] = M(),
+    c = G.useCallback(() => {
       (s(), r.focus());
     }, [s, r]),
-    l = W.useCallback(
+    l = G.useCallback(
       (e, n) => {
         (i.GetEventModel().jsondata.meet_steam_groups ||
           (i.GetEventModel().jsondata.meet_steam_groups = []),
@@ -2241,27 +2241,27 @@ function gr(e) {
       [t, r, c, i],
     );
   if (i?.GetClanAccountID() == v())
-    return (0, G.jsxs)(G.Fragment, {
+    return (0, K.jsxs)(K.Fragment, {
       children: [
-        a && (0, G.jsx)(hn, { hideModal: c, fnUpdateSession: l }),
-        (0, G.jsx)(B, {
+        a && (0, K.jsx)(hn, { hideModal: c, fnUpdateSession: l }),
+        (0, K.jsx)(V, {
           tooltip: D(`#MeetSteam_add_group_ttip`),
           onClick: o,
           toggled: a,
-          children: (0, G.jsx)(`img`, { src: Pe }),
+          children: (0, K.jsx)(`img`, { src: Pe }),
         }),
       ],
     });
 }
 function _r(e) {
   let { schema: t } = e,
-    { callbacks: n, view: r } = U(),
+    { callbacks: n, view: r } = W(),
     i = C(),
-    [a, o, s] = N(),
-    c = W.useCallback(() => {
+    [a, o, s] = M(),
+    c = G.useCallback(() => {
       (s(), r.focus());
     }, [s, r]),
-    l = W.useCallback(
+    l = G.useCallback(
       (e) => {
         (i.GetEventModel().jsondata.meet_steam_schedules ||
           (i.GetEventModel().jsondata.meet_steam_schedules = []),
@@ -2272,19 +2272,19 @@ function _r(e) {
       [t, r, c, i],
     );
   if (i?.GetClanAccountID() == v())
-    return (0, G.jsxs)(G.Fragment, {
+    return (0, K.jsxs)(K.Fragment, {
       children: [
         a &&
-          (0, G.jsx)(zn, {
+          (0, K.jsx)(zn, {
             hideModal: c,
             inputScheduleModel: null,
             fnUpdateSession: l,
           }),
-        (0, G.jsx)(B, {
+        (0, K.jsx)(V, {
           tooltip: D(`#MeetSteam_add_schedule_ttip`),
           onClick: o,
           toggled: a,
-          children: (0, G.jsx)(`img`, { src: Pe }),
+          children: (0, K.jsx)(`img`, { src: Pe }),
         }),
       ],
     });
@@ -2292,11 +2292,11 @@ function _r(e) {
 function vr(e) {
   let { schema: t, emoticonStore: n } = e,
     r = t.nodes.emoticon;
-  (P(n),
-    Mt(
-      W.useMemo(() => Rt({ rules: [br(/:([a-zA-Z0-9_]+):$/, r, n)] }), [r, n]),
+  (N(n),
+    jt(
+      G.useMemo(() => Lt({ rules: [br(/:([a-zA-Z0-9_]+):$/, r, n)] }), [r, n]),
     ));
-  let i = W.useMemo(
+  let i = G.useMemo(
     () => [
       {
         type: r,
@@ -2306,37 +2306,37 @@ function vr(e) {
     ],
     [r, n],
   );
-  return (0, G.jsx)(Kt, { specs: i });
+  return (0, K.jsx)(Gt, { specs: i });
 }
 function yr(e) {
   let { selected: t, emoticonStore: n, emoticon: r } = e;
   return (
-    P(n),
+    N(n),
     n.BHasEmoticon(r)
-      ? (0, G.jsx)(`span`, {
+      ? (0, K.jsx)(`span`, {
           style: t
             ? { background: `#54a5d4`, filter: `brightness(1.2)` }
             : void 0,
-          children: (0, G.jsx)(me, { emoticon: r }),
+          children: (0, K.jsx)(me, { emoticon: r }),
         })
       : `:${r}:`
   );
 }
 function br(e, t, n) {
-  return new zt(e, (e, r, i, a) => {
+  return new Rt(e, (e, r, i, a) => {
     let o = r[1];
     if (!n.BHasEmoticon(o)) return null;
     let s = t.create(null, e.schema.text(o));
     return e.tr.replaceWith(i, a, s);
   });
 }
-var xr = r(function (e) {
+var xr = i(function (e) {
   let { editModel: t } = e,
     n = t.GetEventModel().loadedAllLanguages,
     r = t.GetCurEditLanguage();
   return n
-    ? (0, G.jsx)(Re, {
-        children: (0, G.jsx)(Cr, { ...e, eCurrentEditLanguage: r }),
+    ? (0, K.jsx)(Re, {
+        children: (0, K.jsx)(Cr, { ...e, eCurrentEditLanguage: r }),
       })
     : null;
 });
@@ -2347,55 +2347,55 @@ function Sr(e, t, n, r) {
       pt.GetUnvalidatedEmoticonReplaceRegex(),
       `[emoticon]$1[/emoticon]`,
     )),
-    new Tt(e, i, (e) => t.SetDescription(n, e), {
+    new wt(e, i, (e) => t.SetDescription(n, e), {
       parser: {
-        fnProcessText: (t) => Pt(e.pm_schema, t, e.pm_schema.marks.link, r),
+        fnProcessText: (t) => Nt(e.pm_schema, t, e.pm_schema.marks.link, r),
       },
     })
   );
 }
-var Cr = W.memo(function (e) {
+var Cr = G.memo(function (e) {
   let {
       editModel: t,
       refOnInsertImage: n,
       limitBBCode: r,
       eCurrentEditLanguage: i,
     } = e,
-    [a, o] = W.useState(),
-    s = W.useMemo(() => ce(r), [r]),
-    [c, l] = W.useState(),
+    [a, o] = G.useState(),
+    s = G.useMemo(() => se(r), [r]),
+    [c, l] = G.useState(),
     u = wr(t.GetClanSteamID(), s);
-  W.useEffect(() => {
+  G.useEffect(() => {
     l(Sr(s, t, i, u));
   }, [s, u, t, i]);
-  let d = W.useRef(void 0);
-  Ft(c, { msAutosaveTimeout: 1e3 });
+  let d = G.useRef(void 0);
+  Pt(c, { msAutosaveTimeout: 1e3 });
   let { nodes: f, marks: p } = s.pm_schema;
   return (
     h(n, f.image, f.video, p.link, a),
-    (0, G.jsx)(se, {
+    (0, K.jsx)(oe, {
       clanSteamID: t.GetClanSteamID(),
       imageNode: f.image,
       videoNode: f.video,
-      children: (0, G.jsxs)(`div`, {
+      children: (0, K.jsxs)(`div`, {
         className: Ce,
         children: [
-          (0, G.jsx)(dr, {
+          (0, K.jsx)(dr, {
             view: a,
             schema: s.pm_schema,
             refUpdateToolbar: d,
             className: Oe,
             clanSteamID: t.GetClanSteamID(),
           }),
-          (0, G.jsx)(`div`, {
+          (0, K.jsx)(`div`, {
             className: ge,
-            children: (0, G.jsx)(qt, {
+            children: (0, K.jsx)(Kt, {
               pmState: c,
-              className: M(ye, we),
+              className: j(ye, we),
               refOnUpdate: d,
               refView: o,
               panelProps: { onBlur: () => c.CommitChanges() },
-              children: (0, G.jsx)(Tr, {
+              children: (0, K.jsx)(Tr, {
                 eventSchemaConfig: s,
                 editModel: t,
                 onURLPasted: u,
@@ -2409,9 +2409,9 @@ var Cr = W.memo(function (e) {
 });
 function wr(e, t) {
   let { nodes: n } = t.pm_schema,
-    r = ae(e, n.image, n.video),
+    r = ie(e, n.image, n.video),
     i = c(n.dynamiclink);
-  return W.useCallback(
+  return G.useCallback(
     (...e) => {
       let t = `default`;
       return (r && (t = r(...e)), t == "default" && i && (t = i(...e)), t);
@@ -2419,37 +2419,37 @@ function wr(e, t) {
     [r, i],
   );
 }
-var Tr = W.memo(function (e) {
+var Tr = G.memo(function (e) {
   let { eventSchemaConfig: t, editModel: n, onURLPasted: r } = e,
-    i = yt(),
+    i = vt(),
     { marks: a, nodes: o } = t.pm_schema;
-  return (0, G.jsxs)(G.Fragment, {
+  return (0, K.jsxs)(K.Fragment, {
     children: [
-      (0, G.jsx)(nn, {
+      (0, K.jsx)(tn, {
         linkMarkType: a.link,
         onURLPasted: r,
         schema: t.pm_schema,
       }),
-      o.image && (0, G.jsx)(en, { nodeType: o.image }),
-      (0, G.jsx)(Er, {
+      o.image && (0, K.jsx)($t, { nodeType: o.image }),
+      (0, K.jsx)(Er, {
         schemaConfig: t,
         editModel: n,
         clanSteamID: n.GetClanSteamID(),
       }),
-      (0, G.jsx)(vr, { emoticonStore: i, schema: t.pm_schema }),
+      (0, K.jsx)(vr, { emoticonStore: i, schema: t.pm_schema }),
     ],
   });
 });
 function Er(e) {
   let { schemaConfig: t, editModel: n, clanSteamID: r } = e,
     i = t.pm_schema,
-    a = W.useMemo(() => rn(i), [i]);
-  Mt(a);
+    a = G.useMemo(() => nn(i), [i]);
+  jt(a);
   let o = i.nodes,
     s = o.image,
     c = o.video,
     l = o.carousel,
-    u = W.useCallback(
+    u = G.useCallback(
       (e, i) => ({
         schemaConfig: t,
         node: i,
@@ -2461,19 +2461,19 @@ function Er(e) {
       }),
       [t, s, c, l, n, r],
     ),
-    f = W.useMemo(
+    f = G.useMemo(
       () => [
         o.previewyoutube && {
           type: o.previewyoutube,
-          component: on,
+          component: an,
           readProps: (e) => ({
             videoID: e.attrs.videoID,
             align: e.attrs.align,
             editModel: n,
           }),
         },
-        s && { type: s, component: re, readProps: (e) => u(`image`, e) },
-        c && { type: c, component: re, readProps: (e) => u(`video`, e) },
+        s && { type: s, component: ne, readProps: (e) => u(`image`, e) },
+        c && { type: c, component: ne, readProps: (e) => u(`video`, e) },
         o.meetsteamsessiongroup && {
           type: o.meetsteamsessiongroup,
           component: On,
@@ -2491,7 +2491,7 @@ function Er(e) {
         },
         o.dynamiclink && {
           type: o.dynamiclink,
-          component: p,
+          component: m,
           readProps: (e) => ({
             editModel: n,
             href: e.attrs.href,
@@ -2512,6 +2512,6 @@ function Er(e) {
       ],
       [o, s, c, n, u, t],
     );
-  return (0, G.jsx)(Kt, { specs: f });
+  return (0, K.jsx)(Gt, { specs: f });
 }
 export { xr as default };

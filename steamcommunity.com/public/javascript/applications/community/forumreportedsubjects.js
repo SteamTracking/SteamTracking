@@ -2,18 +2,18 @@
  ****/
 
 import { o as e } from "./chunk~f025431ab0.js";
-import { It as t, q as n, st as r } from "./chunk~01cfc309bf.js";
+import { Rt as t, Y as n, lt as r } from "./chunk~01cfc309bf.js";
 import { l as i } from "./chunk~1e67c3e4e4.js";
 import { t as a } from "./chunk~eefd71512b.js";
 import {
   N as o,
   Q as s,
-  Ym as c,
-  _h as l,
-  bu as u,
-  k as d,
-  kp as f,
-  ll as p,
+  Zm as c,
+  bu as l,
+  k as u,
+  kp as d,
+  ll as f,
+  yh as p,
 } from "./main.js";
 var m = `_9-W7SdmsKXY-`,
   h = `ek4QiIo5ajA-`,
@@ -65,7 +65,7 @@ function S(e) {
                 (0, b.jsx)(`button`, {
                   className: g,
                   onClick: o,
-                  children: (0, b.jsx)(p, {}),
+                  children: (0, b.jsx)(f, {}),
                 }),
               ],
             }),
@@ -89,7 +89,7 @@ function S(e) {
                   : (0, b.jsx)(
                       `div`,
                       {
-                        className: u(`moderatorToolLink`, `-LcpvovFNxA-`),
+                        className: l(`moderatorToolLink`, `-LcpvovFNxA-`),
                         children: `Bug - inform Valve`,
                       },
                       `bad-${c++}`,
@@ -157,33 +157,33 @@ function E(e) {
     ? (o = r === `0` ? `#forum_op_${t.coordinates?.topic}` : `#c${r}`)
     : t.subject_type === 2 && (o = `#comment_${r}`);
   let c = t.unresolved_dispute_count > 0 || t.unresolved_report_count > 0,
-    l = t.required_moderator_level === 10,
-    d = t.required_moderator_level === 1;
+    u = t.required_moderator_level === 10,
+    f = t.required_moderator_level === 1;
   return (0, b.jsxs)(`div`, {
-    className: u(`moderatorToolLink`, _),
+    className: l(`moderatorToolLink`, _),
     children: [
       (0, b.jsxs)(`a`, {
         href: o,
         children: [
           c &&
-            !l &&
-            !d &&
+            !u &&
+            !f &&
             (0, b.jsx)(`img`, {
               className: `pSFLKLsjgbM-`,
-              src: `${f.COMMUNITY_BASE_URL}public/images/skin_1/notification_icon_flag.png`,
+              src: `${d.COMMUNITY_BASE_URL}public/images/skin_1/notification_icon_flag.png`,
             }),
           !c &&
             (0, b.jsx)(`span`, { className: `pSFLKLsjgbM-`, children: `\xA0` }),
           c &&
-            l &&
+            u &&
             (0, b.jsx)(`span`, {
-              className: u(`pSFLKLsjgbM-`, `W8Ft0tBdYIM-`),
+              className: l(`pSFLKLsjgbM-`, `W8Ft0tBdYIM-`),
               children: `VO`,
             }),
           c &&
-            d &&
+            f &&
             (0, b.jsx)(`span`, {
-              className: u(`pSFLKLsjgbM-`, `sERoHMrC-4o-`),
+              className: l(`pSFLKLsjgbM-`, `sERoHMrC-4o-`),
               children: `▲`,
             }),
           `\xA0`,
@@ -211,7 +211,7 @@ function D(e, t, r, i) {
   return n({
     queryKey: [`comment_thread`, e, t, r, i],
     queryFn: async () => {
-      let n = l.Init(d);
+      let n = p.Init(u);
       return (
         n.Body().set_steamid(e),
         n.Body().set_comment_thread_type(t),

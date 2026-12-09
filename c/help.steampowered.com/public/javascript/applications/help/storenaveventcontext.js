@@ -19372,7 +19372,7 @@ var StoreGameRating = class _ extends import_google_protobuf.Message {
           _,
           0,
           -1,
-          [2, 3, 4, 6],
+          [2, 3, 4, 6, 8],
           null,
         ));
     }
@@ -19423,6 +19423,22 @@ var StoreGameRating = class _ extends import_google_protobuf.Message {
               _: 7,
               _: ReaderProto.readUint32,
               _: WriterProto.writeUint32,
+            },
+            featured_creator_home_apps: {
+              _: 8,
+              _: StoreItem_BasicInfo_FeaturedCreatorHomeApp,
+              _: !0,
+              _: !0,
+            },
+            featured_creator_home_sort: {
+              _: 9,
+              _: ReaderProto.readEnum,
+              _: WriterProto.writeEnum,
+            },
+            featured_creator_home_first_app_reason: {
+              _: 10,
+              _: ReaderProto.readEnum,
+              _: WriterProto.writeEnum,
             },
           },
         }),
@@ -19535,6 +19551,79 @@ var StoreGameRating = class _ extends import_google_protobuf.Message {
     }
     getClassName() {
       return `StoreItem_BasicInfo_CreatorHomeLink`;
+    }
+  },
+  StoreItem_BasicInfo_FeaturedCreatorHomeApp = class _
+    extends import_google_protobuf.Message
+  {
+    static ImplementsStaticInterface() {}
+    constructor(_ = null) {
+      (super(),
+        _.prototype.appid || AddAccessors(_._()),
+        import_google_protobuf.Message.initialize(
+          this,
+          _,
+          0,
+          -1,
+          void 0,
+          null,
+        ));
+    }
+    static sm_m;
+    static sm_mbf;
+    static M() {
+      return (
+        (_.sm_m ||= {
+          proto: _,
+          fields: {
+            appid: {
+              _: 1,
+              _: ReaderProto.readUint32,
+              _: WriterProto.writeUint32,
+            },
+            creator_clan_account_id: {
+              _: 2,
+              _: ReaderProto.readUint32,
+              _: WriterProto.writeUint32,
+            },
+          },
+        }),
+        _.sm_m
+      );
+    }
+    static MBF() {
+      return ((_.sm_mbf ||= RemapMetadataByField(_._())), _.sm_mbf);
+    }
+    toObject(_ = !1) {
+      return _.toObject(_, this);
+    }
+    static toObject(_, _) {
+      return ToObject(_._(), _, _);
+    }
+    static fromObject(_) {
+      return FromObject(_._(), _);
+    }
+    static deserializeBinary(_) {
+      let _ = new import_google_protobuf.BinaryReader(_),
+        _ = new _();
+      return _.deserializeBinaryFromReader(_, _);
+    }
+    static deserializeBinaryFromReader(_, _) {
+      return DeserializeBinary(_.MBF(), _, _);
+    }
+    serializeBinary() {
+      var _ = new import_google_protobuf.BinaryWriter();
+      return (_.serializeBinaryToWriter(this, _), _.getResultBuffer());
+    }
+    static serializeBinaryToWriter(_, _) {
+      SerializeBinary(_._(), _, _);
+    }
+    serializeBase64String() {
+      var _ = new import_google_protobuf.BinaryWriter();
+      return (_.serializeBinaryToWriter(this, _), _.getResultBase64String());
+    }
+    getClassName() {
+      return `StoreItem_BasicInfo_FeaturedCreatorHomeApp`;
     }
   },
   StoreItem_Tag = class _ extends import_google_protobuf.Message {
@@ -21538,6 +21627,15 @@ var StoreGameRating = class _ extends import_google_protobuf.Message {
             dlc_for_purchase: {
               _: 39,
               _: StoreItem_ExtraDetails_DLCForPurchase,
+            },
+            public_branch_time_updated: {
+              _: 40,
+              _: ReaderProto.readUint32,
+              _: WriterProto.writeUint32,
+            },
+            master_sub: {
+              _: 41,
+              _: StoreItem_ExtraDetails_MasterSub,
             },
           },
         }),
@@ -23679,6 +23777,84 @@ var StoreGameRating = class _ extends import_google_protobuf.Message {
     }
     getClassName() {
       return `StoreItem_ExtraDetails_DLCForPurchase_Dependency`;
+    }
+  },
+  StoreItem_ExtraDetails_MasterSub = class _
+    extends import_google_protobuf.Message
+  {
+    static ImplementsStaticInterface() {}
+    constructor(_ = null) {
+      (super(),
+        _.prototype.has_purchase_option || AddAccessors(_._()),
+        import_google_protobuf.Message.initialize(
+          this,
+          _,
+          0,
+          -1,
+          void 0,
+          null,
+        ));
+    }
+    static sm_m;
+    static sm_mbf;
+    static M() {
+      return (
+        (_.sm_m ||= {
+          proto: _,
+          fields: {
+            has_purchase_option: {
+              _: 1,
+              _: ReaderProto.readBool,
+              _: WriterProto.writeBool,
+            },
+            more_info_page: {
+              _: 2,
+              _: ReaderProto.readString,
+              _: WriterProto.writeString,
+            },
+            badge_image: {
+              _: 3,
+              _: ReaderProto.readString,
+              _: WriterProto.writeString,
+            },
+          },
+        }),
+        _.sm_m
+      );
+    }
+    static MBF() {
+      return ((_.sm_mbf ||= RemapMetadataByField(_._())), _.sm_mbf);
+    }
+    toObject(_ = !1) {
+      return _.toObject(_, this);
+    }
+    static toObject(_, _) {
+      return ToObject(_._(), _, _);
+    }
+    static fromObject(_) {
+      return FromObject(_._(), _);
+    }
+    static deserializeBinary(_) {
+      let _ = new import_google_protobuf.BinaryReader(_),
+        _ = new _();
+      return _.deserializeBinaryFromReader(_, _);
+    }
+    static deserializeBinaryFromReader(_, _) {
+      return DeserializeBinary(_.MBF(), _, _);
+    }
+    serializeBinary() {
+      var _ = new import_google_protobuf.BinaryWriter();
+      return (_.serializeBinaryToWriter(this, _), _.getResultBuffer());
+    }
+    static serializeBinaryToWriter(_, _) {
+      SerializeBinary(_._(), _, _);
+    }
+    serializeBase64String() {
+      var _ = new import_google_protobuf.BinaryWriter();
+      return (_.serializeBinaryToWriter(this, _), _.getResultBase64String());
+    }
+    getClassName() {
+      return `StoreItem_ExtraDetails_MasterSub`;
     }
   },
   StoreItem_OptInRegistrationTags = class _
@@ -26449,620 +26625,6 @@ function GET_BASE_URL() {
 function GET_BASE_WEB_PROPERTY() {
   return `help`;
 }
-var CAccountPrivacyCookiePreferences = class _
-    extends import_google_protobuf.Message
-  {
-    static ImplementsStaticInterface() {}
-    constructor(_ = null) {
-      (super(),
-        _.prototype.version || AddAccessors(_._()),
-        import_google_protobuf.Message.initialize(
-          this,
-          _,
-          0,
-          -1,
-          void 0,
-          null,
-        ));
-    }
-    static sm_m;
-    static sm_mbf;
-    static M() {
-      return (
-        (_.sm_m ||= {
-          proto: _,
-          fields: {
-            version: {
-              _: 1,
-              _: ReaderProto.readEnum,
-              _: WriterProto.writeEnum,
-            },
-            preference_state: {
-              _: 2,
-              _: ReaderProto.readEnum,
-              _: WriterProto.writeEnum,
-            },
-            content_customization: {
-              _: 3,
-              _: CAccountPrivacyCookiePreferences_ContentCustomization,
-            },
-            valve_analytics: {
-              _: 4,
-              _: CAccountPrivacyCookiePreferences_ValveAnalytics,
-            },
-            third_party_analytics: {
-              _: 5,
-              _: CAccountPrivacyCookiePreferences_ThirdPartyAnalytics,
-            },
-            third_party_content: {
-              _: 6,
-              _: CAccountPrivacyCookiePreferences_ThirdPartyContent,
-            },
-            utm_enabled: {
-              _: 7,
-              _: !0,
-              _: ReaderProto.readBool,
-              _: WriterProto.writeBool,
-            },
-          },
-        }),
-        _.sm_m
-      );
-    }
-    static MBF() {
-      return ((_.sm_mbf ||= RemapMetadataByField(_._())), _.sm_mbf);
-    }
-    toObject(_ = !1) {
-      return _.toObject(_, this);
-    }
-    static toObject(_, _) {
-      return ToObject(_._(), _, _);
-    }
-    static fromObject(_) {
-      return FromObject(_._(), _);
-    }
-    static deserializeBinary(_) {
-      let _ = new import_google_protobuf.BinaryReader(_),
-        _ = new _();
-      return _.deserializeBinaryFromReader(_, _);
-    }
-    static deserializeBinaryFromReader(_, _) {
-      return DeserializeBinary(_.MBF(), _, _);
-    }
-    serializeBinary() {
-      var _ = new import_google_protobuf.BinaryWriter();
-      return (_.serializeBinaryToWriter(this, _), _.getResultBuffer());
-    }
-    static serializeBinaryToWriter(_, _) {
-      SerializeBinary(_._(), _, _);
-    }
-    serializeBase64String() {
-      var _ = new import_google_protobuf.BinaryWriter();
-      return (_.serializeBinaryToWriter(this, _), _.getResultBase64String());
-    }
-    getClassName() {
-      return `CAccountPrivacyCookiePreferences`;
-    }
-  },
-  CAccountPrivacyCookiePreferences_ContentCustomization = class _
-    extends import_google_protobuf.Message
-  {
-    static ImplementsStaticInterface() {}
-    constructor(_ = null) {
-      (super(),
-        _.prototype.recentapps || AddAccessors(_._()),
-        import_google_protobuf.Message.initialize(
-          this,
-          _,
-          0,
-          -1,
-          void 0,
-          null,
-        ));
-    }
-    static sm_m;
-    static sm_mbf;
-    static M() {
-      return (
-        (_.sm_m ||= {
-          proto: _,
-          fields: {
-            recentapps: {
-              _: 1,
-              _: ReaderProto.readBool,
-              _: WriterProto.writeBool,
-            },
-          },
-        }),
-        _.sm_m
-      );
-    }
-    static MBF() {
-      return ((_.sm_mbf ||= RemapMetadataByField(_._())), _.sm_mbf);
-    }
-    toObject(_ = !1) {
-      return _.toObject(_, this);
-    }
-    static toObject(_, _) {
-      return ToObject(_._(), _, _);
-    }
-    static fromObject(_) {
-      return FromObject(_._(), _);
-    }
-    static deserializeBinary(_) {
-      let _ = new import_google_protobuf.BinaryReader(_),
-        _ = new _();
-      return _.deserializeBinaryFromReader(_, _);
-    }
-    static deserializeBinaryFromReader(_, _) {
-      return DeserializeBinary(_.MBF(), _, _);
-    }
-    serializeBinary() {
-      var _ = new import_google_protobuf.BinaryWriter();
-      return (_.serializeBinaryToWriter(this, _), _.getResultBuffer());
-    }
-    static serializeBinaryToWriter(_, _) {
-      SerializeBinary(_._(), _, _);
-    }
-    serializeBase64String() {
-      var _ = new import_google_protobuf.BinaryWriter();
-      return (_.serializeBinaryToWriter(this, _), _.getResultBase64String());
-    }
-    getClassName() {
-      return `CAccountPrivacyCookiePreferences_ContentCustomization`;
-    }
-  },
-  CAccountPrivacyCookiePreferences_ValveAnalytics = class _
-    extends import_google_protobuf.Message
-  {
-    static ImplementsStaticInterface() {}
-    constructor(_ = null) {
-      (super(),
-        _.prototype.product_impressions_tracking || AddAccessors(_._()),
-        import_google_protobuf.Message.initialize(
-          this,
-          _,
-          0,
-          -1,
-          void 0,
-          null,
-        ));
-    }
-    static sm_m;
-    static sm_mbf;
-    static M() {
-      return (
-        (_.sm_m ||= {
-          proto: _,
-          fields: {
-            product_impressions_tracking: {
-              _: 1,
-              _: ReaderProto.readBool,
-              _: WriterProto.writeBool,
-            },
-          },
-        }),
-        _.sm_m
-      );
-    }
-    static MBF() {
-      return ((_.sm_mbf ||= RemapMetadataByField(_._())), _.sm_mbf);
-    }
-    toObject(_ = !1) {
-      return _.toObject(_, this);
-    }
-    static toObject(_, _) {
-      return ToObject(_._(), _, _);
-    }
-    static fromObject(_) {
-      return FromObject(_._(), _);
-    }
-    static deserializeBinary(_) {
-      let _ = new import_google_protobuf.BinaryReader(_),
-        _ = new _();
-      return _.deserializeBinaryFromReader(_, _);
-    }
-    static deserializeBinaryFromReader(_, _) {
-      return DeserializeBinary(_.MBF(), _, _);
-    }
-    serializeBinary() {
-      var _ = new import_google_protobuf.BinaryWriter();
-      return (_.serializeBinaryToWriter(this, _), _.getResultBuffer());
-    }
-    static serializeBinaryToWriter(_, _) {
-      SerializeBinary(_._(), _, _);
-    }
-    serializeBase64String() {
-      var _ = new import_google_protobuf.BinaryWriter();
-      return (_.serializeBinaryToWriter(this, _), _.getResultBase64String());
-    }
-    getClassName() {
-      return `CAccountPrivacyCookiePreferences_ValveAnalytics`;
-    }
-  },
-  CAccountPrivacyCookiePreferences_ThirdPartyAnalytics = class _
-    extends import_google_protobuf.Message
-  {
-    static ImplementsStaticInterface() {}
-    constructor(_ = null) {
-      (super(),
-        _.prototype.google_analytics || AddAccessors(_._()),
-        import_google_protobuf.Message.initialize(
-          this,
-          _,
-          0,
-          -1,
-          void 0,
-          null,
-        ));
-    }
-    static sm_m;
-    static sm_mbf;
-    static M() {
-      return (
-        (_.sm_m ||= {
-          proto: _,
-          fields: {
-            google_analytics: {
-              _: 1,
-              _: ReaderProto.readBool,
-              _: WriterProto.writeBool,
-            },
-          },
-        }),
-        _.sm_m
-      );
-    }
-    static MBF() {
-      return ((_.sm_mbf ||= RemapMetadataByField(_._())), _.sm_mbf);
-    }
-    toObject(_ = !1) {
-      return _.toObject(_, this);
-    }
-    static toObject(_, _) {
-      return ToObject(_._(), _, _);
-    }
-    static fromObject(_) {
-      return FromObject(_._(), _);
-    }
-    static deserializeBinary(_) {
-      let _ = new import_google_protobuf.BinaryReader(_),
-        _ = new _();
-      return _.deserializeBinaryFromReader(_, _);
-    }
-    static deserializeBinaryFromReader(_, _) {
-      return DeserializeBinary(_.MBF(), _, _);
-    }
-    serializeBinary() {
-      var _ = new import_google_protobuf.BinaryWriter();
-      return (_.serializeBinaryToWriter(this, _), _.getResultBuffer());
-    }
-    static serializeBinaryToWriter(_, _) {
-      SerializeBinary(_._(), _, _);
-    }
-    serializeBase64String() {
-      var _ = new import_google_protobuf.BinaryWriter();
-      return (_.serializeBinaryToWriter(this, _), _.getResultBase64String());
-    }
-    getClassName() {
-      return `CAccountPrivacyCookiePreferences_ThirdPartyAnalytics`;
-    }
-  },
-  CAccountPrivacyCookiePreferences_ThirdPartyContent = class _
-    extends import_google_protobuf.Message
-  {
-    static ImplementsStaticInterface() {}
-    constructor(_ = null) {
-      (super(),
-        _.prototype.youtube || AddAccessors(_._()),
-        import_google_protobuf.Message.initialize(
-          this,
-          _,
-          0,
-          -1,
-          void 0,
-          null,
-        ));
-    }
-    static sm_m;
-    static sm_mbf;
-    static M() {
-      return (
-        (_.sm_m ||= {
-          proto: _,
-          fields: {
-            youtube: {
-              _: 1,
-              _: ReaderProto.readBool,
-              _: WriterProto.writeBool,
-            },
-            vimeo: {
-              _: 2,
-              _: ReaderProto.readBool,
-              _: WriterProto.writeBool,
-            },
-            sketchfab: {
-              _: 3,
-              _: ReaderProto.readBool,
-              _: WriterProto.writeBool,
-            },
-            twitter: {
-              _: 4,
-              _: ReaderProto.readBool,
-              _: WriterProto.writeBool,
-            },
-          },
-        }),
-        _.sm_m
-      );
-    }
-    static MBF() {
-      return ((_.sm_mbf ||= RemapMetadataByField(_._())), _.sm_mbf);
-    }
-    toObject(_ = !1) {
-      return _.toObject(_, this);
-    }
-    static toObject(_, _) {
-      return ToObject(_._(), _, _);
-    }
-    static fromObject(_) {
-      return FromObject(_._(), _);
-    }
-    static deserializeBinary(_) {
-      let _ = new import_google_protobuf.BinaryReader(_),
-        _ = new _();
-      return _.deserializeBinaryFromReader(_, _);
-    }
-    static deserializeBinaryFromReader(_, _) {
-      return DeserializeBinary(_.MBF(), _, _);
-    }
-    serializeBinary() {
-      var _ = new import_google_protobuf.BinaryWriter();
-      return (_.serializeBinaryToWriter(this, _), _.getResultBuffer());
-    }
-    static serializeBinaryToWriter(_, _) {
-      SerializeBinary(_._(), _, _);
-    }
-    serializeBase64String() {
-      var _ = new import_google_protobuf.BinaryWriter();
-      return (_.serializeBinaryToWriter(this, _), _.getResultBase64String());
-    }
-    getClassName() {
-      return `CAccountPrivacyCookiePreferences_ThirdPartyContent`;
-    }
-  },
-  CAccountPrivacy_GetCookiePreferences_Request = class _
-    extends import_google_protobuf.Message
-  {
-    static ImplementsStaticInterface() {}
-    constructor(_ = null) {
-      (super(),
-        import_google_protobuf.Message.initialize(
-          this,
-          _,
-          0,
-          -1,
-          void 0,
-          null,
-        ));
-    }
-    toObject(_ = !1) {
-      return _.toObject(_, this);
-    }
-    static toObject(_, _) {
-      return _
-        ? {
-            $jspbMessageInstance: _,
-          }
-        : {};
-    }
-    static fromObject(_) {
-      return new _();
-    }
-    static deserializeBinary(_) {
-      let _ = new import_google_protobuf.BinaryReader(_),
-        _ = new _();
-      return _.deserializeBinaryFromReader(_, _);
-    }
-    static deserializeBinaryFromReader(_, _) {
-      return _;
-    }
-    serializeBinary() {
-      var _ = new import_google_protobuf.BinaryWriter();
-      return (_.serializeBinaryToWriter(this, _), _.getResultBuffer());
-    }
-    static serializeBinaryToWriter(_, _) {}
-    serializeBase64String() {
-      var _ = new import_google_protobuf.BinaryWriter();
-      return (_.serializeBinaryToWriter(this, _), _.getResultBase64String());
-    }
-    getClassName() {
-      return `CAccountPrivacy_GetCookiePreferences_Request`;
-    }
-  },
-  CAccountPrivacy_GetCookiePreferences_Response = class _
-    extends import_google_protobuf.Message
-  {
-    static ImplementsStaticInterface() {}
-    constructor(_ = null) {
-      (super(),
-        _.prototype.preferences || AddAccessors(_._()),
-        import_google_protobuf.Message.initialize(
-          this,
-          _,
-          0,
-          -1,
-          void 0,
-          null,
-        ));
-    }
-    static sm_m;
-    static sm_mbf;
-    static M() {
-      return (
-        (_.sm_m ||= {
-          proto: _,
-          fields: {
-            preferences: {
-              _: 1,
-              _: CAccountPrivacyCookiePreferences,
-            },
-          },
-        }),
-        _.sm_m
-      );
-    }
-    static MBF() {
-      return ((_.sm_mbf ||= RemapMetadataByField(_._())), _.sm_mbf);
-    }
-    toObject(_ = !1) {
-      return _.toObject(_, this);
-    }
-    static toObject(_, _) {
-      return ToObject(_._(), _, _);
-    }
-    static fromObject(_) {
-      return FromObject(_._(), _);
-    }
-    static deserializeBinary(_) {
-      let _ = new import_google_protobuf.BinaryReader(_),
-        _ = new _();
-      return _.deserializeBinaryFromReader(_, _);
-    }
-    static deserializeBinaryFromReader(_, _) {
-      return DeserializeBinary(_.MBF(), _, _);
-    }
-    serializeBinary() {
-      var _ = new import_google_protobuf.BinaryWriter();
-      return (_.serializeBinaryToWriter(this, _), _.getResultBuffer());
-    }
-    static serializeBinaryToWriter(_, _) {
-      SerializeBinary(_._(), _, _);
-    }
-    serializeBase64String() {
-      var _ = new import_google_protobuf.BinaryWriter();
-      return (_.serializeBinaryToWriter(this, _), _.getResultBase64String());
-    }
-    getClassName() {
-      return `CAccountPrivacy_GetCookiePreferences_Response`;
-    }
-  },
-  AccountPrivacyService;
-(function (_) {
-  function _(_, _, _) {
-    return _.SendMsg(
-      `AccountPrivacy.GetCookiePreferences#1`,
-      initProtoBufMsgForServiceMethod(
-        CAccountPrivacy_GetCookiePreferences_Request,
-        _,
-        _,
-      ),
-      CAccountPrivacy_GetCookiePreferences_Response,
-      {
-        bConstMethod: !0,
-        ePrivilege: 1,
-        rgBrowserAPISites: [`all`],
-      },
-    );
-  }
-  _.GetCookiePreferences = _;
-})((AccountPrivacyService ||= {}));
-function IsCookieAllowedByPreferences(_) {
-  if (_.preferenceControls.isTechnicallyNecessary) return !0;
-  let _ = GetCurrentCookiePreferences();
-  if (!_) return !1;
-  switch (_.preference_state) {
-    case 1:
-    case 0:
-      return !0;
-    case 2:
-    case 4:
-      return !1;
-  }
-  return (
-    `IsAllowed` in _.preferenceControls && _.preferenceControls.IsAllowed(_)
-  );
-}
-var k_preferencesCookie = {
-    name: `cookieSettings`,
-    options: {
-      secure: !0,
-      httpOnly: !1,
-      path: `/`,
-      sameSite: `none`,
-      maxAge: 31536e6,
-    },
-    preferenceControls: {
-      isTechnicallyNecessary: !0,
-    },
-  },
-  k_sessionIDCookie = {
-    name: `sessionid`,
-    options: {
-      secure: !0,
-      path: `/`,
-      sameSite: `none`,
-    },
-    preferenceControls: {
-      isTechnicallyNecessary: !0,
-    },
-  },
-  k_responsiveViewPrefsCookie = {
-    name: `strResponsiveViewPrefs`,
-    options: {
-      maxAge: 31536e6,
-    },
-    preferenceControls: {
-      isTechnicallyNecessary: !0,
-    },
-  },
-  k_spoofedSteamIDCookie = {
-    name: `steamLoginSpoofSteamID`,
-    options: {
-      path: `/`,
-      secure: !0,
-    },
-    preferenceControls: {
-      isTechnicallyNecessary: !0,
-    },
-  };
-function ReadCookie(_) {
-  if (!(`document` in globalThis) || !document.cookie) return;
-  let _ = document.cookie.match(`(^|; )` + _.name + `=([^;]*)`);
-  if (_ && _[2]) return decodeURIComponent(_[2]);
-}
-function WriteCookie(_, _) {
-  if (!(`document` in globalThis) || !IsCookieAllowedByPreferences(_)) return;
-  let _ = _.options?.path ?? `/`,
-    _ = ``;
-  (_.options?.expires
-    ? (_ += `;expires=` + _.options.expires.toUTCString())
-    : _.options?.maxAge &&
-      (_ += `;max-age=` + Math.floor(_.options.maxAge / 1e3)),
-    _.options?.secure && (_ += `;secure`),
-    (document.cookie =
-      encodeURIComponent(_.name) +
-      `=` +
-      encodeURIComponent(_) +
-      _ +
-      `;path=` +
-      _));
-}
-function ClearCookie(_) {
-  return WriteCookie(
-    {
-      ..._,
-      options: {
-        ..._.options,
-        expires: new Date(0),
-      },
-    },
-    ``,
-  );
-}
-function GetCurrentCookiePreferences() {
-  return window.SSR?.renderContext?.cookiePrefs;
-}
 function __decorate(_, _, _, _) {
   var _ = arguments.length,
     _ =
@@ -29517,7 +29079,8 @@ var Logger = new CLog(`FocusNavigationMovement`),
         this.m_bMounted &&
           _.BFocusWithin() &&
           (AssertMsg(
-            !this.m_ActiveChild && this.BFocusWithin(),
+            (!this.m_ActiveChild || this.m_ActiveChild == _) &&
+              this.BFocusWithin(),
             `Invalid focus state in AddChild`,
           ),
           this.SetActiveChild(this.m_rgChildren.length - 1)));

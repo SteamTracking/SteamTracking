@@ -36,11 +36,12 @@ import {
   u as ne,
 } from "./chunk~25a6634263.js";
 import { Ha as D, Ka as re, T as ie, Ua as ae } from "./chunk~1fa4b8f2ff.js";
-import { i as oe, o as se, r as ce } from "./chunk~70c16cc80c.js";
-import { t as le } from "./chunk~baca8b8889.js";
-import { t as ue } from "./chunk~f4e4ed5c17.js";
-import { n as de, t as fe } from "./chunk~eefd71512b.js";
-import { t as pe } from "./chunk~4571d27d07.js";
+import { r as oe, t as se } from "./chunk~d9c3dab17a.js";
+import { t as ce } from "./chunk~baca8b8889.js";
+import { t as le } from "./chunk~f4e4ed5c17.js";
+import { n as ue, t as de } from "./chunk~eefd71512b.js";
+import { t as fe } from "./chunk~4571d27d07.js";
+import { r as pe } from "./chunk~70c16cc80c.js";
 var O = v(t(), 1);
 function k(e, ...t) {
   let n = [],
@@ -4350,8 +4351,8 @@ function Ri(e, t) {
     r = Pi.encrypt(e, n);
   return r === !1 ? null : r;
 }
-var G = v(ue(), 1),
-  zi = v(pe(), 1),
+var G = v(le(), 1),
+  zi = v(fe(), 1),
   K = (function (e) {
     return (
       (e[(e.None = 0)] = `None`),
@@ -4592,7 +4593,7 @@ var q = class {
   e([T], q.prototype, `SetTokenToRevoke`, null));
 function Wi(e) {
   let t = new FormData();
-  (t.append(`nonce`, e), t.append(`sessionid`, oe(se) ?? ``));
+  (t.append(`nonce`, e), t.append(`sessionid`, se(oe) ?? ``));
   let n = new URL(location.href),
     r = new URLSearchParams(n.search);
   (r.has(`need_password`) &&
@@ -6287,7 +6288,7 @@ var J = class extends q {
     this.m_eStatus = 7;
   }
   async StartMoveAuthenticator() {
-    this.m_weakAuthWebInterface = new ce(
+    this.m_weakAuthWebInterface = new pe(
       d.WEBAPI_BASE_URL,
       this.m_strWeakAuthToken,
     );
@@ -7764,7 +7765,7 @@ function to(e) {
   });
 }
 function no(e) {
-  return (0, j.jsx)(le, {
+  return (0, j.jsx)(ce, {
     color: `dull`,
     variant: `ghost`,
     onClick: e.reset,
@@ -7860,7 +7861,7 @@ function co(e) {
   });
 }
 function lo(e) {
-  if (de()) return null;
+  if (ue()) return null;
   let { variant: t } = e;
   return typeof t == `function`
     ? (0, j.jsx)(Z, { onClick: t, children: D.Localize(`#Login_Help_SignIn`) })
@@ -8539,7 +8540,7 @@ function Lo() {
       alignItems: `center`,
       className: (0, A.default)(At, d.IN_STEAMUI && `ZV64fnc7PdA-`),
       children: [
-        (0, j.jsx)(fe, { size: `xlarge` }),
+        (0, j.jsx)(de, { size: `xlarge` }),
         (0, j.jsx)(`div`, {
           className: (0, A.default)(Ze),
           children: D.Localize(
@@ -8720,7 +8721,7 @@ function Ho(e) {
   );
 }
 function Uo(e) {
-  if (de()) return null;
+  if (ue()) return null;
   let t, n;
   return (
     e.type === `mobile`
@@ -9162,7 +9163,7 @@ function os() {
   return (0, j.jsx)(Q, {
     alignItems: `center`,
     justifyContent: `center`,
-    children: (0, j.jsx)(fe, {}),
+    children: (0, j.jsx)(de, {}),
   });
 }
 function ss(e) {

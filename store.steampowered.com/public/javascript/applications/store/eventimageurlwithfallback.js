@@ -2,20 +2,20 @@
  ****/
 
 import { ot as e, ut as t } from "./chunk~01cfc309bf.js";
-import { at as n } from "./chunk~f57d770d64.js";
+import { nt as n } from "./chunk~f57d770d64.js";
 import { c as r } from "./chunk~8c66e1c7a5.js";
 import {
-  Bc as i,
-  Dv as a,
-  Iv as o,
-  el as s,
-  ib as c,
-  sx as l,
-  wv as u,
+  Cv as i,
+  Lc as a,
+  Mv as o,
+  Zc as s,
+  bv as c,
+  rb as l,
+  rx as u,
 } from "./main.js";
 function d(n) {
   let r = t(),
-    i = u();
+    i = c();
   return e(f(r, i, n)).data ?? void 0;
 }
 function f(e, t, n) {
@@ -40,7 +40,7 @@ function f(e, t, n) {
             );
             return (
               (e %= i.all_ages_screenshots.length),
-              `${l.STORE_ITEM_BASE_URL}${i.all_ages_screenshots[e].filename}`
+              `${u.STORE_ITEM_BASE_URL}${i.all_ages_screenshots[e].filename}`
             );
           }
         } else return ``;
@@ -57,21 +57,21 @@ function p(e) {
   return [`useFallbackArtworkScreenshot`, e?.GID];
 }
 function m(r, i, a, o = n.full, s = !0) {
-  let c = t(),
-    l = u();
-  return e(g(c, l, r, i, a, o, s)).data ?? void 0;
+  let l = t(),
+    u = c();
+  return e(g(l, u, r, i, a, o, s)).data ?? void 0;
 }
 function h(e, t, r, i = n.full, a = !0) {
   return [`useEventImageURLWithFallback`, e?.GID, t, r, i, a];
 }
-function g(e, t, o, s, c, u = n.full, d = !0) {
+function g(e, t, o, s, c, l = n.full, d = !0) {
   return {
-    queryKey: h(o, s, c, u, d),
+    queryKey: h(o, s, c, l, d),
     enabled: !!o?.GID,
-    initialData: () => _(o, s, c, u, d),
+    initialData: () => _(o, s, c, l, d),
     queryFn: async () => {
       if (!o) return null;
-      let n = _(o, s, c, u, d);
+      let n = _(o, s, c, l, d);
       if (n) return n;
       let p = await e.ensureQueryData(r(o.clanSteamID.GetAccountID(), e));
       if (s == `capsule`) {
@@ -81,12 +81,12 @@ function g(e, t, o, s, c, u = n.full, d = !0) {
             n = o.jsondata.referenced_appids[0];
           else return p.avatar_full_url ?? null;
         }
-        let r = await e.ensureQueryData(a(t, { appid: n }));
+        let r = await e.ensureQueryData(i(t, { appid: n }));
         return r
-          ? (i(r, `main_capsule`) ?? null)
+          ? (a(r, `main_capsule`) ?? null)
           : p?.avatar_full_url
             ? p.avatar_full_url
-            : `${l.STORE_ITEM_BASE_URL}steam/apps/${n}/header.jpg`;
+            : `${u.STORE_ITEM_BASE_URL}steam/apps/${n}/header.jpg`;
       }
       return s == `background` &&
         p &&
@@ -100,9 +100,9 @@ function _(e, t, r, i = n.full, a = !0) {
   if (!e) return;
   let o = e.GetImageURL(t, r, i);
   if (o && o.trim().length > 0) return o;
-  let l = c.GetELanguageFallback(r);
-  if (r != l) {
-    let n = e.GetImageURL(t, l, i);
+  let c = l.GetELanguageFallback(r);
+  if (r != c) {
+    let n = e.GetImageURL(t, c, i);
     if (n && n.trim().length > 0) return n;
   }
   if (t == `capsule`) {

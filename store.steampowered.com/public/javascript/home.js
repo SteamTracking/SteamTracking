@@ -553,7 +553,10 @@ GHomepage = {
 		var k_nTier2ItemsMax = 16;
 
 		if ( !GHomepage.oDisplayLists.sale_tier1 )
+		{
+			$J( '.home_morefeatured_ctn' ).hide();
 			return;
+		}
 
 		if ( GHomepage.oDisplayLists.steam_award_winners && GHomepage.rgSteamAwardDefs.length )
 		{
@@ -581,8 +584,12 @@ GHomepage = {
 		GDynamicStore.MarkAppDisplayed( rgTier2 );
 
 		GHomepage.RenderHomeCapsuleBlock( rgTier1, $J('#tier1_target' ), 'sale_dailydeals_priority' );
+		if ( !rgTier1.length )
+			$J( '#tier1_target' ).closest( '.home_morefeatured_ctn' ).hide();
 
 		var $Tier2 = $J('#tier2_target' );
+		if ( !rgTier2.length )
+			$Tier2.closest( '.home_morefeatured_ctn' ).hide();
 		new CScrollOffsetWatcher( $Tier2, function() { GHomepage.RenderHomeCapsuleBlock( rgTier2, $Tier2, 'sale_dailydeals_t2_priority'  ); } );
 
 		$J( '.home_morefeatured_ctn' ).css( 'minHeight', '' );
@@ -3659,7 +3666,7 @@ GHomepage = {
 		}
 		else
 		{
-			if ( $elDesktopVideo )
+			if ( $elDesktopVideo && !$J( '.home_page_body_ctn' ).hasClass( 'transition_header' ) )
 				$elDesktopVideo.play();
 			if ( $elMobileVideo )
 				$elMobileVideo.pause();
@@ -3744,30 +3751,42 @@ GHomepage = {
 			}
 			else
 			{
+				elStaticBackgroundHolder.css('background-image', 'url(' + strPageBackgroundURL + ')');
+
+				let elVideo = $J('.fullscreen-bg__video')[0];
+				if ( !elVideo )
+					return;
+
+				let $HomeBody = $J('.home_page_body_ctn');
 				if ( strBackgroundWebm && !GDynamicStore.s_preferences.disable_animated_marketing )
 				{
-					let elVideo = $J('.fullscreen-bg__video')[0];
-					if ( elVideo )
+					const fnLoadData = function()
 					{
-						let $HomeBody = $J('.home_page_body_ctn');
-						$HomeBody.addClass('transition_header');
-						elStaticBackgroundHolder.css('background-image', 'url(' + strPageBackgroundURL + ')');
-						elVideo.addEventListener("transitionend", function fnLoadData()
+						elVideo.src = strBackgroundWebm;
+						elVideo.poster = strPageBackgroundURL;
+						elVideo.load();
+						elVideo.addEventListener("canplay", function fnPlayVideo()
 						{
-							elVideo.src = strBackgroundWebm;
-							elVideo.poster = strPageBackgroundURL;
-							elVideo.load();
-							elVideo.addEventListener("canplay", function fnPlayVideo()
-							{
-								$HomeBody.removeClass('transition_header');
-								elVideo.play();
-							}, { once: true } );
-						}, { once: true });
+							$HomeBody.removeClass('transition_header');
+							elVideo.play();
+						}, { once: true } );
+					};
+
+					// Already faded out, so no transitionend will fire
+					if ( $HomeBody.hasClass('transition_header') )
+					{
+						fnLoadData();
+					}
+					else
+					{
+						$HomeBody.addClass('transition_header');
+						elVideo.addEventListener("transitionend", fnLoadData, { once: true });
 					}
 				}
 				else
 				{
-					elStaticBackgroundHolder.css('background-image', 'url(' + strPageBackgroundURL + ')');
+					$HomeBody.addClass('transition_header');
+					elVideo.pause();
 				}
 			}
 		}

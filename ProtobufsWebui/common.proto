@@ -3561,7 +3561,7 @@ message SteamAward_Localization {
 	optional string title = 1;
 }
 
-// Used by: Checkout, MarketingMessages, PartnerStoreBrowse, SteamCharts, Store, StoreAppSimilarity, StoreBrowse, StoreMarketing, StoreQuery, StoreTopSellers, UserStoreVisit, Wishlist
+// Used by: Checkout, MarketingMessages, PartnerStoreBrowse, SteamCharts, Store, StoreAppSimilarity, StoreBrowse, StoreMarketing, StoreQuery, StoreRecommendations, StoreTopSellers, UserStoreVisit, Wishlist
 message StoreBrowseContext {
 	optional string language = 1;
 	optional int32 elanguage = 2;
@@ -3723,11 +3723,20 @@ message StoreItem_BasicInfo {
 	optional string capsule_headline = 5;
 	repeated uint32 featured_creator_home_clan_account_ids = 6;
 	optional uint32 first_franchise_clan_account_id = 7;
+	repeated .StoreItem_BasicInfo_FeaturedCreatorHomeApp featured_creator_home_apps = 8;
+	optional int32 featured_creator_home_sort = 9 [(.description) = "enum"];
+	optional int32 featured_creator_home_first_app_reason = 10 [(.description) = "enum"];
 }
 
 // Used by: Checkout, MarketingMessages, PartnerStoreBrowse, SteamCharts, Store, StoreAppSimilarity, StoreBrowse, StoreMarketing, StoreQuery, StoreTopSellers, UserStoreVisit, Wishlist
 message StoreItem_BasicInfo_CreatorHomeLink {
 	optional string name = 1;
+	optional uint32 creator_clan_account_id = 2;
+}
+
+// Used by: Checkout, MarketingMessages, PartnerStoreBrowse, SteamCharts, Store, StoreAppSimilarity, StoreBrowse, StoreMarketing, StoreQuery, StoreTopSellers, UserStoreVisit, Wishlist
+message StoreItem_BasicInfo_FeaturedCreatorHomeApp {
+	optional uint32 appid = 1;
 	optional uint32 creator_clan_account_id = 2;
 }
 
@@ -3785,6 +3794,8 @@ message StoreItem_ExtraDetails {
 	optional bool item_store_show_featured = 37;
 	optional .StoreItem_ExtraDetails_HardwareCompatibility hardware_compatibility = 38;
 	optional .StoreItem_ExtraDetails_DLCForPurchase dlc_for_purchase = 39;
+	optional uint32 public_branch_time_updated = 40;
+	optional .StoreItem_ExtraDetails_MasterSub master_sub = 41;
 }
 
 // Used by: Checkout, MarketingMessages, PartnerStoreBrowse, SteamCharts, Store, StoreAppSimilarity, StoreBrowse, StoreMarketing, StoreQuery, StoreTopSellers, UserStoreVisit, Wishlist
@@ -3900,6 +3911,13 @@ message StoreItem_ExtraDetails_LinksAndInfo {
 	repeated string manufacturers = 8;
 	optional bool achievements_visible = 9;
 	optional uint32 achievement_count = 10;
+}
+
+// Used by: Checkout, MarketingMessages, PartnerStoreBrowse, SteamCharts, Store, StoreAppSimilarity, StoreBrowse, StoreMarketing, StoreQuery, StoreTopSellers, UserStoreVisit, Wishlist
+message StoreItem_ExtraDetails_MasterSub {
+	optional bool has_purchase_option = 1;
+	optional string more_info_page = 2;
+	optional string badge_image = 3;
 }
 
 // Used by: Checkout, MarketingMessages, PartnerStoreBrowse, SteamCharts, Store, StoreAppSimilarity, StoreBrowse, StoreMarketing, StoreQuery, StoreTopSellers, UserStoreVisit, Wishlist

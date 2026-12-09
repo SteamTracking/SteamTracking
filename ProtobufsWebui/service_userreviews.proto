@@ -8,6 +8,16 @@ message CUserReviews_BackfillSavedHardware_Response {
 	optional uint32 num_backfilled = 1;
 }
 
+message CUserReviews_CheckCanUserWriteReview_Request {
+	optional uint32 appid = 1;
+	optional string country_code = 2;
+}
+
+message CUserReviews_CheckCanUserWriteReview_Response {
+	optional int32 eligibility = 1 [default = 0, (.description) = "enum"];
+	optional uint32 playtime_minutes = 2;
+}
+
 message CUserReviews_GetFriendsRecommendedApp_Request {
 	optional uint32 appid = 1;
 }
@@ -121,6 +131,8 @@ message RecommendationDetails {
 service UserReviews {
 	// ePrivilege=1
 	rpc BackfillSavedHardware (.CUserReviews_BackfillSavedHardware_Request) returns (.CUserReviews_BackfillSavedHardware_Response);
+	// bConstMethod=true, ePrivilege=1
+	rpc CheckCanUserWriteReview (.CUserReviews_CheckCanUserWriteReview_Request) returns (.CUserReviews_CheckCanUserWriteReview_Response);
 	// bConstMethod=true, ePrivilege=1
 	rpc GetFriendsRecommendedApp (.CUserReviews_GetFriendsRecommendedApp_Request) returns (.CUserReviews_GetFriendsRecommendedApp_Response);
 	// bConstMethod=true, ePrivilege=1, eWebAPIKeyRequirement=2

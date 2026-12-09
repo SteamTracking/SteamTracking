@@ -4,13 +4,13 @@
 import { o as e } from "./chunk~f025431ab0.js";
 import { It as t, ct as n, dt as r, ot as i } from "./chunk~01cfc309bf.js";
 import {
-  Cy as a,
-  Hb as o,
-  Rc as s,
-  Vb as c,
-  dt as l,
-  la as u,
-  sx as d,
+  Fc as a,
+  Lb as o,
+  Rb as s,
+  Sy as c,
+  ca as l,
+  dt as u,
+  rx as d,
 } from "./main.js";
 function f(e) {
   let { appid: t, profileUrl: n, dlc: r } = e,
@@ -23,83 +23,83 @@ function p(e) {
   return f(e);
 }
 var m = e(t(), 1),
-  h = `CK7wluN09Eo-`,
-  g = `dc7pWlMQLmU-`,
-  _ = `gKxbRyrbiIU-`,
-  v = {};
-((v.arabic = () =>
-  c(() => import(`./chunk~9465be5be3.js`), [], import.meta.url)),
-  (v.brazilian = () =>
-    c(() => import(`./chunk~2027cf6ba7.js`), [], import.meta.url)),
-  (v.bulgarian = () =>
-    c(() => import(`./chunk~68086bdbd2.js`), [], import.meta.url)),
-  (v.czech = () =>
-    c(() => import(`./chunk~395548bcfb.js`), [], import.meta.url)),
-  (v.danish = () =>
-    c(() => import(`./chunk~f5cd104b90.js`), [], import.meta.url)),
-  (v.dutch = () =>
-    c(() => import(`./chunk~b9b23c4881.js`), [], import.meta.url)),
-  (v.english = () =>
-    c(() => import(`./chunk~30012300b3.js`), [], import.meta.url)),
-  (v.finnish = () =>
-    c(() => import(`./chunk~85dbf37835.js`), [], import.meta.url)),
-  (v.french = () =>
-    c(() => import(`./chunk~7310bd1e9f.js`), [], import.meta.url)),
-  (v.german = () =>
-    c(() => import(`./chunk~faafba15c1.js`), [], import.meta.url)),
-  (v.greek = () =>
-    c(() => import(`./chunk~3344aa5ba1.js`), [], import.meta.url)),
-  (v.hungarian = () =>
-    c(() => import(`./chunk~e4e799e129.js`), [], import.meta.url)),
-  (v.indonesian = () =>
-    c(() => import(`./chunk~2c42a49fc3.js`), [], import.meta.url)),
-  (v.italian = () =>
-    c(() => import(`./chunk~c4e900cbd8.js`), [], import.meta.url)),
-  (v.japanese = () =>
-    c(() => import(`./chunk~4d9917879e.js`), [], import.meta.url)),
-  (v.koreana = () =>
-    c(() => import(`./chunk~87dcf8f3e0.js`), [], import.meta.url)),
-  (v.latam = () =>
-    c(() => import(`./chunk~b2f33036b0.js`), [], import.meta.url)),
-  (v.malay = () =>
-    c(() => import(`./chunk~1af5cd205c.js`), [], import.meta.url)),
-  (v.norwegian = () =>
-    c(() => import(`./chunk~621e94d76e.js`), [], import.meta.url)),
-  (v.polish = () =>
-    c(() => import(`./chunk~538bc539b9.js`), [], import.meta.url)),
-  (v.portuguese = () =>
-    c(() => import(`./chunk~c422b65626.js`), [], import.meta.url)),
-  (v.romanian = () =>
-    c(() => import(`./chunk~db8db31702.js`), [], import.meta.url)),
-  (v.russian = () =>
-    c(() => import(`./chunk~ced2be1757.js`), [], import.meta.url)),
-  (v.sc_schinese = () =>
-    c(() => import(`./chunk~c6041e7242.js`), [], import.meta.url)),
-  (v.schinese = () =>
-    c(() => import(`./chunk~78dc5c618e.js`), [], import.meta.url)),
-  (v.spanish = () =>
-    c(() => import(`./chunk~219e0af30d.js`), [], import.meta.url)),
-  (v.swedish = () =>
-    c(() => import(`./chunk~c0138fb192.js`), [], import.meta.url)),
-  (v.tchinese = () =>
-    c(() => import(`./chunk~5bf062d8db.js`), [], import.meta.url)),
-  (v.thai = () =>
-    c(() => import(`./chunk~b394970be5.js`), [], import.meta.url)),
-  (v.turkish = () =>
-    c(() => import(`./chunk~9f9803f307.js`), [], import.meta.url)),
-  (v.ukrainian = () =>
-    c(() => import(`./chunk~068f0b42dc.js`), [], import.meta.url)),
-  (v.vietnamese = () =>
-    c(() => import(`./chunk~56c8ff51ea.js`), [], import.meta.url)));
-async function y(e) {
-  if (v[e]) return await v[e]();
+  ee = `CK7wluN09Eo-`,
+  h = `dc7pWlMQLmU-`,
+  g = `gKxbRyrbiIU-`,
+  _ = {};
+((_.arabic = () =>
+  o(() => import(`./chunk~9465be5be3.js`), [], import.meta.url)),
+  (_.brazilian = () =>
+    o(() => import(`./chunk~2027cf6ba7.js`), [], import.meta.url)),
+  (_.bulgarian = () =>
+    o(() => import(`./chunk~68086bdbd2.js`), [], import.meta.url)),
+  (_.czech = () =>
+    o(() => import(`./chunk~395548bcfb.js`), [], import.meta.url)),
+  (_.danish = () =>
+    o(() => import(`./chunk~f5cd104b90.js`), [], import.meta.url)),
+  (_.dutch = () =>
+    o(() => import(`./chunk~b9b23c4881.js`), [], import.meta.url)),
+  (_.english = () =>
+    o(() => import(`./chunk~30012300b3.js`), [], import.meta.url)),
+  (_.finnish = () =>
+    o(() => import(`./chunk~85dbf37835.js`), [], import.meta.url)),
+  (_.french = () =>
+    o(() => import(`./chunk~7310bd1e9f.js`), [], import.meta.url)),
+  (_.german = () =>
+    o(() => import(`./chunk~faafba15c1.js`), [], import.meta.url)),
+  (_.greek = () =>
+    o(() => import(`./chunk~3344aa5ba1.js`), [], import.meta.url)),
+  (_.hungarian = () =>
+    o(() => import(`./chunk~e4e799e129.js`), [], import.meta.url)),
+  (_.indonesian = () =>
+    o(() => import(`./chunk~2c42a49fc3.js`), [], import.meta.url)),
+  (_.italian = () =>
+    o(() => import(`./chunk~c4e900cbd8.js`), [], import.meta.url)),
+  (_.japanese = () =>
+    o(() => import(`./chunk~4d9917879e.js`), [], import.meta.url)),
+  (_.koreana = () =>
+    o(() => import(`./chunk~87dcf8f3e0.js`), [], import.meta.url)),
+  (_.latam = () =>
+    o(() => import(`./chunk~b2f33036b0.js`), [], import.meta.url)),
+  (_.malay = () =>
+    o(() => import(`./chunk~1af5cd205c.js`), [], import.meta.url)),
+  (_.norwegian = () =>
+    o(() => import(`./chunk~621e94d76e.js`), [], import.meta.url)),
+  (_.polish = () =>
+    o(() => import(`./chunk~538bc539b9.js`), [], import.meta.url)),
+  (_.portuguese = () =>
+    o(() => import(`./chunk~c422b65626.js`), [], import.meta.url)),
+  (_.romanian = () =>
+    o(() => import(`./chunk~db8db31702.js`), [], import.meta.url)),
+  (_.russian = () =>
+    o(() => import(`./chunk~ced2be1757.js`), [], import.meta.url)),
+  (_.sc_schinese = () =>
+    o(() => import(`./chunk~c6041e7242.js`), [], import.meta.url)),
+  (_.schinese = () =>
+    o(() => import(`./chunk~78dc5c618e.js`), [], import.meta.url)),
+  (_.spanish = () =>
+    o(() => import(`./chunk~219e0af30d.js`), [], import.meta.url)),
+  (_.swedish = () =>
+    o(() => import(`./chunk~c0138fb192.js`), [], import.meta.url)),
+  (_.tchinese = () =>
+    o(() => import(`./chunk~5bf062d8db.js`), [], import.meta.url)),
+  (_.thai = () =>
+    o(() => import(`./chunk~b394970be5.js`), [], import.meta.url)),
+  (_.turkish = () =>
+    o(() => import(`./chunk~9f9803f307.js`), [], import.meta.url)),
+  (_.ukrainian = () =>
+    o(() => import(`./chunk~068f0b42dc.js`), [], import.meta.url)),
+  (_.vietnamese = () =>
+    o(() => import(`./chunk~56c8ff51ea.js`), [], import.meta.url)));
+async function v(e) {
+  if (_[e]) return await _[e]();
 }
-var b = o(y);
-function x(e) {
+var y = s(v);
+function b(e) {
   return e !== void 0 && e < 10;
 }
-function S(e, t) {
-  return new Intl.DateTimeFormat(u(), {
+function te(e, t) {
+  return new Intl.DateTimeFormat(l(), {
     year: `numeric`,
     month: `short`,
     day: `numeric`,
@@ -108,58 +108,61 @@ function S(e, t) {
     hourCycle: t ? `h23` : void 0,
   }).format(new Date(e * 1e3));
 }
-function C(e, t) {
-  return b.Localize(`#Achievements_PercentFormat`, e.toLocaleString(u(), t));
+function x(e, t) {
+  return y.Localize(`#Achievements_PercentFormat`, e.toLocaleString(l(), t));
 }
-function w(e) {
+function S() {
+  return y.Localize(`#Achievements_Set_DLCLabel`);
+}
+function C(e) {
   return e === void 0
     ? ``
-    : C(e, { maximumFractionDigits: 1, minimumFractionDigits: 1 });
+    : x(e, { maximumFractionDigits: 1, minimumFractionDigits: 1 });
 }
-function T(e) {
-  return b.Localize(`#Achievements_Tooltip_GlobalUnlockPercent`, w(e));
+function w(e) {
+  return y.Localize(`#Achievements_Tooltip_GlobalUnlockPercent`, C(e));
 }
-function E(e, t) {
+function T(e, t) {
   return t
     ? {
-        name: b.Localize(`#AchievementSpoilerName`),
-        description: b.Localize(`#AchievementSpoilerDescription`),
+        name: y.Localize(`#AchievementSpoilerName`),
+        description: y.Localize(`#AchievementSpoilerDescription`),
       }
     : { name: e.name ?? ``, description: e.description ?? `` };
 }
-var D = `steamQueryPersist`,
-  O = m.createContext(void 0);
-O.Provider;
-function k(e) {
+var E = `steamQueryPersist`,
+  D = m.createContext(void 0);
+D.Provider;
+function O(e) {
   let { area: t, maxAgeSeconds: n, meta: r, ...a } = e,
-    o = m.useContext(O),
-    s = m.useMemo(() => j(r, t, n), [r, t, n]);
+    o = m.useContext(D),
+    s = m.useMemo(() => A(r, t, n), [r, t, n]);
   return i({ ...a, meta: s, persister: o?.GetPersister(t) });
 }
-function A(e) {
-  let t = m.useContext(O),
+function k(e) {
+  let t = m.useContext(D),
     r = m.useMemo(
       () =>
         e.queries.map((e) => {
           let { area: n, maxAgeSeconds: r, meta: i, ...a } = e;
-          return { ...a, meta: j(i, n, r), persister: t?.GetPersister(n) };
+          return { ...a, meta: A(i, n, r), persister: t?.GetPersister(n) };
         }),
       [e.queries, t],
     );
   return n({ queries: r, combine: e.combine });
 }
-function j(e, t, n) {
-  return { ...e, [D]: { area: t, maxAgeSeconds: n } };
+function A(e, t, n) {
+  return { ...e, [E]: { area: t, maxAgeSeconds: n } };
 }
-function M(e, ...t) {
+function j(e, ...t) {
   return [`achievements`, e, ...t];
 }
-var ee = (e) => M(e, `schema_v2`);
-async function te(e, t, n, r) {
-  return (await r?.(t)) ?? ne(e, t, n);
+var ne = (e) => j(e, `schema_v2`);
+async function re(e, t, n, r) {
+  return (await r?.(t)) ?? ie(e, t, n);
 }
-async function ne(e, t, n) {
-  let r = await l.GetGameAchievements(e, { appid: t, language: n });
+async function ie(e, t, n) {
+  let r = await u.GetGameAchievements(e, { appid: t, language: n });
   if (r.GetEResult() === 42)
     return {
       appid: t,
@@ -232,9 +235,9 @@ async function ne(e, t, n) {
     }
   );
 }
-var re = (e) => M(e, `globalpercentages`);
+var M = (e) => j(e, `globalpercentages`);
 async function N(e, t) {
-  let n = await l.GetGlobalAchievementPercentages(e, { appid: t });
+  let n = await u.GetGlobalAchievementPercentages(e, { appid: t });
   if (n.GetEResult() === 42) return { percentages: {} };
   if (z(n)) throw new R();
   if (n.GetEResult() !== 1)
@@ -256,10 +259,10 @@ async function N(e, t) {
   };
 }
 function P(e, t) {
-  return M(e, `user_achievements`, t);
+  return j(e, `user_achievements`, t);
 }
 function F(e, t) {
-  return M(e, `local_user_achievements`, t);
+  return j(e, `local_user_achievements`, t);
 }
 function I(e, t, n, r) {
   return {
@@ -322,7 +325,7 @@ function z(e) {
 }
 async function B(e, t, n) {
   if (n == `` || n == `0`) return I(t, n, void 0, 0);
-  let r = await l.GetUserAchievements(e, { appid: t, steamid: n });
+  let r = await u.GetUserAchievements(e, { appid: t, steamid: n });
   if (r.GetEResult() === 15 || r.GetEResult() === 18) return I(t, n, void 0, 0);
   if (z(r)) throw new R();
   if (r.GetEResult() !== 1)
@@ -365,43 +368,43 @@ function J(e, t) {
     ...e,
     groups: e.groups.map((n) => ({
       ...n,
-      name: n.id === 0 ? b.Localize(`#Achievements_Set_BaseGame`) : n.name,
+      name: n.id === 0 ? y.Localize(`#Achievements_Set_BaseGame`) : n.name,
       achievements: n.achievements.map((n) => q(e.appid, n, t)),
     })),
   };
 }
 function Y(e, t, n) {
   return {
-    queryKey: ee(t),
-    queryFn: () => te(e, t, d.LANGUAGE, n),
+    queryKey: ne(t),
+    queryFn: () => re(e, t, d.LANGUAGE, n),
     staleTime: 864e5,
     retry: G,
     area: `achievements`,
   };
 }
-function ie(e, t) {
-  let n = a(),
+function ae(e, t) {
+  let n = c(),
     { fnGetAchievementIconURL: r = K, fnFetchLocalGameAchievements: i } = U(),
-    o = (0, m.useCallback)((e) => J(e, r), [r]);
-  return k({ ...Y(n, e, i), select: o, ...W(t) });
-}
-function ae(e) {
-  return e.map((e) => e.data);
+    a = (0, m.useCallback)((e) => J(e, r), [r]);
+  return O({ ...Y(n, e, i), select: a, ...W(t) });
 }
 function oe(e) {
-  let t = a(),
+  return e.map((e) => e.data);
+}
+function se(e) {
+  let t = c(),
     { fnGetAchievementIconURL: n = K, fnFetchLocalGameAchievements: r } = U();
-  return A({
+  return k({
     queries: (0, m.useMemo)(
       () => e.map((e) => ({ ...Y(t, e, r), select: (e) => J(e, n) })),
       [t, e, r, n],
     ),
-    combine: ae,
+    combine: oe,
   });
 }
-function se(e, t) {
+function ce(e, t) {
   return {
-    queryKey: re(t),
+    queryKey: M(t),
     queryFn: async () => N(e, t),
     staleTime: 864e5,
     retry: G,
@@ -409,13 +412,13 @@ function se(e, t) {
   };
 }
 function X(e, t) {
-  return k({ ...se(a(), e), ...W(t) });
+  return O({ ...ce(c(), e), ...W(t) });
 }
-function ce(e, t) {
+function Z(e, t) {
   let { data: n } = X(e);
   if (n) return n.percentages[t] ?? void 0;
 }
-function Z(e, t, n) {
+function le(e, t, n) {
   return {
     queryKey: P(t, n),
     queryFn: async () => B(e, t, n),
@@ -424,7 +427,7 @@ function Z(e, t, n) {
     area: `achievements`,
   };
 }
-function le(e, t, n) {
+function ue(e, t, n) {
   let { fnFetchLocalUserAchievements: r } = U(),
     a = !!r && !!t,
     o = i({
@@ -463,8 +466,8 @@ function le(e, t, n) {
     [n, s, c, l],
   );
 }
-function ue(e, t) {
-  return le(e, t, k(Z(a(), e, t)));
+function de(e, t) {
+  return ue(e, t, O(le(c(), e, t)));
 }
 function Q(e) {
   if (e !== void 0) return { "--icon-size": e == `fill` ? `100%` : `${e}px` };
@@ -475,8 +478,8 @@ function $(e) {
       glow: n,
       pauseAnimation: r,
       hidden: i,
-      alt: a,
-      hideNativeTooltip: o = !1,
+      alt: o,
+      hideNativeTooltip: s = !1,
       className: c,
       size: l,
       ...u
@@ -490,14 +493,14 @@ function $(e) {
               f(!0);
             }));
     }, []),
-    v = n && (i || d),
-    y = Q(l);
+    _ = n && (i || d),
+    v = Q(l);
   return (0, V.jsxs)(`div`, {
-    className: s(g, c, r && `QitWOKeXzIo-`),
-    style: y,
+    className: a(h, c, r && `QitWOKeXzIo-`),
+    style: v,
     ...u,
     children: [
-      v &&
+      _ &&
         (0, V.jsx)(`div`, {
           className: `pZot2CAG0rQ-`,
           children: (0, V.jsx)(`div`, {
@@ -507,21 +510,21 @@ function $(e) {
         }),
       i
         ? (0, V.jsx)(`div`, {
-            className: s(_, v && `HTU-WDYrxMw-`),
+            className: a(g, _ && `HTU-WDYrxMw-`),
             children: `?`,
           })
         : (0, V.jsx)(`img`, {
             ref: p,
-            className: s(h, v && `HTU-WDYrxMw-`),
+            className: a(ee, _ && `HTU-WDYrxMw-`),
             src: t == `` ? void 0 : t,
             loading: `lazy`,
-            alt: a,
-            title: o ? void 0 : a,
+            alt: o,
+            title: s ? void 0 : o,
           }),
     ],
   });
 }
-function de(e) {
+function fe(e) {
   let {
       achievement: t,
       globalUnlockPercentage: n,
@@ -532,24 +535,25 @@ function de(e) {
     } = e,
     s = a ?? (!r && !i && t.hidden),
     c = (r ? t.icon_achieved : t.icon_unachieved) ?? ``,
-    l = r && x(n),
-    u = s ? b.Localize(`#AchievementSpoilerName`) : (t.name ?? ` `);
+    l = r && b(n),
+    u = s ? y.Localize(`#AchievementSpoilerName`) : (t.name ?? ` `);
   return (0, V.jsx)($, { hidden: s, imgURL: c, glow: l, alt: u, ...o });
 }
 export {
-  oe as a,
-  ue as c,
-  E as d,
-  T as f,
-  p as h,
-  ie as i,
+  se as a,
+  de as c,
+  T as d,
+  S as f,
+  p as g,
+  y as h,
+  ae as i,
   U as l,
   b as m,
   $ as n,
-  ce as o,
-  x as p,
+  Z as o,
+  w as p,
   Q as r,
   X as s,
-  de as t,
-  S as u,
+  fe as t,
+  te as u,
 };

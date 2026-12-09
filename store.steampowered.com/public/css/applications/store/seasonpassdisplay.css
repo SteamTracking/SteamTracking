@@ -1,3 +1,27 @@
+.vNNhEahPBA0- {
+  background-color: var(--separator-color, var(--color-text-body-description));
+}
+.vNNhEahPBA0-[aria-orientation="horizontal"] {
+  width: var(--separator-length);
+  height: 1px;
+  min-height: 1px;
+}
+.vNNhEahPBA0-[aria-orientation="vertical"] {
+  height: var(--separator-length);
+  width: 1px;
+}
+.cG3Bl0aMLsI- {
+  --separator-length: var(--spacing-4);
+}
+.sTGfTmWlAtM- {
+  --separator-length: var(--spacing-6);
+}
+.SaUen44WwpY- {
+  --separator-length: var(--spacing-9);
+}
+.KZc7C2EnUyw- {
+  --separator-length: 100%;
+}
 .vZHzprwxhsg- {
   box-sizing: border-box;
   flex-direction: row;

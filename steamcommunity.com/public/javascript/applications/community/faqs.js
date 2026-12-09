@@ -4,18 +4,18 @@
 import { o as e } from "./chunk~f025431ab0.js";
 import {
   Ct as t,
-  It as n,
-  K as r,
-  S as i,
-  St as a,
-  V as o,
-  q as s,
-  st as c,
-  wt as l,
-  xt as u,
-  yt as d,
+  Et as n,
+  J as r,
+  Rt as i,
+  S as a,
+  Tt as o,
+  U as s,
+  Y as c,
+  lt as l,
+  wt as u,
+  xt as d,
 } from "./chunk~01cfc309bf.js";
-import { cs as f, l as p } from "./chunk~3f4314f3b4.js";
+import { l as f, ls as p } from "./chunk~3f4314f3b4.js";
 import { t as m } from "./chunk~eefd71512b.js";
 import { t as h } from "./chunk~92931c6310.js";
 import { p as ee } from "./chunk~0111fcd096.js";
@@ -52,31 +52,31 @@ import {
   Xn as Te,
   Xo as Ee,
   Yf as De,
-  Ym as Oe,
   Yo as D,
+  Zm as Oe,
   Zn as ke,
-  _h as Ae,
-  as as je,
+  as as Ae,
   bn as O,
-  br as Me,
-  bs as Ne,
+  br as je,
+  bs as Me,
   bu as k,
-  dn as Pe,
+  dn as Ne,
   es as A,
-  ff as Fe,
-  gf as Ie,
+  ff as Pe,
+  gf as Fe,
   hs as j,
   ii as M,
   kp as N,
-  lf as Le,
-  lr as Re,
-  mf as ze,
+  lf as Ie,
+  lr as Le,
+  mf as Re,
   nd as P,
-  nf as Be,
-  pc as Ve,
-  pn as He,
+  nf as ze,
+  pc as Be,
+  pn as Ve,
   qo as F,
   rs as I,
+  yh as He,
   zr as Ue,
 } from "./main.js";
 import {
@@ -103,8 +103,8 @@ import {
   s as it,
   u as at,
 } from "./chunk~cbfff8c814.js";
-var B = e(n()),
-  V = c(),
+var B = e(i()),
+  V = l(),
   H = (function (e) {
     return (
       (e.k_eView = `view`),
@@ -119,7 +119,7 @@ var B = e(n()),
     let { route: t, faqid: n } = e,
       r = ot(t, n);
     return e.bForceRedirect
-      ? (0, V.jsx)(a, { push: !0, to: r })
+      ? (0, V.jsx)(u, { push: !0, to: r })
       : e.bForceAnchor
         ? (0, V.jsx)(`a`, {
             href: N.COMMUNITY_BASE_URL.slice(0, -1) + r,
@@ -199,7 +199,7 @@ function Ut(e, t, n) {
   let r = new Set(),
     i = t.GetSortedTokenList();
   return (
-    o(() => {
+    s(() => {
       n.forEach((n) => {
         (i.forEach((r) => {
           let i = t.GetLocalization(r, n) || ``;
@@ -414,9 +414,9 @@ var Wt = (e) => {
       c = a
         ? w(
             `#FAQCrowdin_SavedAtTimeByAuthor`,
-            Le(a.timestamp) +
+            Ie(a.timestamp) +
               ` @ ` +
-              Fe(a.timestamp, { bForce24HourClock: !1 }),
+              Pe(a.timestamp, { bForce24HourClock: !1 }),
             s?.m_strPlayerName ?? a.author_account_id,
           )
         : w(`#FAQCrowdin_NoDraftFound`),
@@ -568,14 +568,14 @@ function $t(e) {
               children: [
                 (0, V.jsx)(j, {
                   toolTipContent: r.internal_name,
-                  strTooltipClassname: Ne,
+                  strTooltipClassname: Me,
                   nAllowOffscreenPx: 4e4,
                   className: zt,
                   children: r.url_code + `: `,
                 }),
                 (0, V.jsx)(j, {
                   toolTipContent: i,
-                  strTooltipClassname: Ne,
+                  strTooltipClassname: Me,
                   nAllowOffscreenPx: 4e4,
                   direction: `left`,
                   className: Ft,
@@ -599,7 +599,7 @@ var en = `NBUvJ8CE384-`,
         children: w(`#FAQDashboard_TimeNever`),
       });
     let r = Date.now() / 1e3 - t,
-      i = r < 86400 ? Ie(r, !1, !0) : ze(t);
+      i = r < 86400 ? Fe(r, !1, !0) : Re(t);
     return (0, V.jsx)(ne, {
       className: n && `egvO-S9VIG4-`,
       rtFullDate: t,
@@ -607,7 +607,7 @@ var en = `NBUvJ8CE384-`,
       children: i,
     });
   },
-  nn = i((e) => {
+  nn = a((e) => {
     let [t, n] = Je(),
       [r, i] = B.useState(1),
       a = t
@@ -698,7 +698,7 @@ var en = `NBUvJ8CE384-`,
               onClick: n,
               children: w(`#FAQDashboard_CrowdinToolButton`),
             }),
-            (0, V.jsx)(je, {
+            (0, V.jsx)(Ae, {
               onClick: t,
               children: w(`#FAQDashboard_CreateFAQButton`),
             }),
@@ -878,7 +878,7 @@ var en = `NBUvJ8CE384-`,
       ),
       [],
     ),
-    (0, V.jsx)(u, {
+    (0, V.jsx)(t, {
       message: (e) =>
         z
           .Get()
@@ -910,7 +910,7 @@ var en = `NBUvJ8CE384-`,
     (0, V.jsx)(j, {
       toolTipContent: w(`#FAQEditor_DeleteAction_ttip`),
       children: (0, V.jsx)(`div`, {
-        className: k(O, He),
+        className: k(O, Ve),
         onClick: (t) => {
           b((0, V.jsx)(En, { draft: e.draft }), P(t));
         },
@@ -985,7 +985,7 @@ var en = `NBUvJ8CE384-`,
       })
     );
   },
-  Dn = i((e) => {
+  Dn = a((e) => {
     let { draft: t, bDisabled: n } = e,
       r = t.BNeedsSaving();
     return (0, V.jsx)(j, {
@@ -1208,7 +1208,7 @@ var en = `NBUvJ8CE384-`,
   Bn = `_2yPR2ZgXFns-`,
   Vn = `cCEUdVcX5R8-`,
   Hn = `yiNao4kxF-k-`,
-  Un = i((e) => {
+  Un = a((e) => {
     let { draft: t, eLanguage: n } = e,
       r = t.GetFAQID(),
       [i, a] = Xe(r);
@@ -1356,7 +1356,7 @@ var en = `NBUvJ8CE384-`,
       }),
     });
   }),
-  Wn = i((e) => {
+  Wn = a((e) => {
     let { draft: t } = e;
     Kn(t.GetFAQID());
     let n = qn(C.CLANSTEAMID, t.GetFAQID()),
@@ -1369,7 +1369,7 @@ var en = `NBUvJ8CE384-`,
       null
     );
   }),
-  Gn = i((e) => {
+  Gn = a((e) => {
     let { info: t, rtEnglishUpdateTime: n } = e,
       r = !!n && n > t.last_update_timestamp,
       i = t.last_update_timestamp > t.last_publish_timestamp;
@@ -1396,7 +1396,7 @@ function Kn(e) {
   return r({
     mutationKey: [`fetch_faq_translation`, e],
     mutationFn: async (n) => {
-      let r = Ae.Init(Qe);
+      let r = He.Init(Qe);
       return (
         r.Body().set_faq_id(e),
         r.Body().set_language(n),
@@ -1408,10 +1408,10 @@ function Kn(e) {
 }
 function qn(e, t) {
   let n = Oe();
-  return s({
+  return c({
     queryKey: [`get_faq_crowdin_metadata`, e, t],
     queryFn: async () => {
-      let r = Ae.Init(Ge);
+      let r = He.Init(Ge);
       return (
         r.Body().set_faq_id(t),
         r.Body().set_steamid(e),
@@ -1420,7 +1420,7 @@ function qn(e, t) {
     },
   });
 }
-var Jn = i((e) => {
+var Jn = a((e) => {
     let { draft: t } = e,
       n = t.BNeedsSaving();
     return (0, V.jsx)(`div`, {
@@ -1496,14 +1496,14 @@ var Jn = i((e) => {
         }),
         (0, V.jsx)(T, {
           children:
-            !r && (0, V.jsx)(je, { onClick: n, children: w(`#Button_OK`) }),
+            !r && (0, V.jsx)(Ae, { onClick: n, children: w(`#Button_OK`) }),
         }),
       ],
     });
   },
   Xn = `mZQqPWZ36ck-`,
   Zn = `sZZCyY-6QMg-`,
-  Qn = i((e) => {
+  Qn = a((e) => {
     let { draft: t, bPreview: n } = e,
       r = t.BHasPublished();
     return (0, V.jsx)(_, {
@@ -1629,7 +1629,7 @@ var Jn = i((e) => {
       ],
     });
   },
-  er = i((e) => {
+  er = a((e) => {
     let { draft: t, eLanguage: n } = e,
       r = t.GetFAQID(),
       [i, a] = Xe(r),
@@ -1660,7 +1660,7 @@ var Jn = i((e) => {
       }),
     });
   }),
-  tr = i((e) => {
+  tr = a((e) => {
     let { faqid: t } = e,
       [n, r] = L(t),
       i = B.useRef(void 0);
@@ -1687,10 +1687,10 @@ var Jn = i((e) => {
               children: (0, V.jsx)(`div`, {
                 className: fn,
                 children: (0, V.jsxs)(`div`, {
-                  className: k(Pe, pn),
+                  className: k(Ne, pn),
                   children: [
                     (0, V.jsxs)(`div`, {
-                      className: k(Re, mn),
+                      className: k(Le, mn),
                       children: [
                         (0, V.jsx)(rr, { draft: n, eLanguage: a }),
                         (0, V.jsx)(ir, {
@@ -1703,7 +1703,7 @@ var Jn = i((e) => {
                     (0, V.jsx)(nr, {
                       draft: n,
                       bbcodeEditorRef: i,
-                      className: k(Me, hn),
+                      className: k(je, hn),
                     }),
                   ],
                 }),
@@ -1733,19 +1733,19 @@ var Jn = i((e) => {
             rgRealmList: n.GetIncludedRealmList(),
             fnLangHasData: n.BHasSomeTextForLanguage,
             fnGetImageHash: (e, t) => {
-              if (f.includes(e)) {
+              if (p.includes(e)) {
                 let e = ae.GetAllLocalizedGroupImages();
                 return e && e.length > t && e[t] != null ? e[t] : null;
               }
               return null;
             },
-            partnerEventStore: p,
+            partnerEventStore: f,
           }),
         ],
       }),
     });
   },
-  rr = i((e) => {
+  rr = a((e) => {
     let { draft: t, eLanguage: n } = e;
     return (0, V.jsxs)(`div`, {
       className: _n,
@@ -1766,7 +1766,7 @@ var Jn = i((e) => {
       ],
     });
   }),
-  ir = i((e) => {
+  ir = a((e) => {
     let { draft: t, eLanguage: n, bbcodeEditorRef: r } = e;
     return (0, V.jsxs)(`div`, {
       className: bn,
@@ -1896,7 +1896,7 @@ var Jn = i((e) => {
             }),
             (0, V.jsx)(`div`, {
               className: _r,
-              children: Be(
+              children: ze(
                 `#FAQViewer_Admin_LastUpdate`,
                 n?.author_account_id
                   ? (0, V.jsx)(se, {
@@ -1905,9 +1905,9 @@ var Jn = i((e) => {
                   : w(`#FAQViewer_UnknownUser`),
                 (0, V.jsx)(`span`, {
                   children:
-                    Le(t.timestamp) +
+                    Ie(t.timestamp) +
                     `@` +
-                    Fe(t.timestamp, { bForce24HourClock: !1 }),
+                    Pe(t.timestamp, { bForce24HourClock: !1 }),
                 }),
               ),
             }),
@@ -1930,12 +1930,12 @@ var Jn = i((e) => {
     let i = n.GetLastSavedDraftVersion(t.language);
     return (0, V.jsx)(`div`, {
       className: _r,
-      children: Be(
+      children: ze(
         `#FAQViewer_DraftNewer`,
         (0, V.jsx)(se, { accountID: Number.parseInt(i.author_account_id) }),
         (0, V.jsx)(`span`, {
           children:
-            Le(i.timestamp) + `@` + Fe(i.timestamp, { bForce24HourClock: !1 }),
+            Ie(i.timestamp) + `@` + Pe(i.timestamp, { bForce24HourClock: !1 }),
         }),
       ),
     });
@@ -1978,7 +1978,7 @@ var Jn = i((e) => {
             children: [
               (0, V.jsx)(`div`, {
                 className: `VTYYqUrNc1w-`,
-                children: (0, V.jsx)(Ve, { role: `presentation` }),
+                children: (0, V.jsx)(Be, { role: `presentation` }),
               }),
               (0, V.jsxs)(`div`, {
                 className: void 0,
@@ -2048,7 +2048,7 @@ var Jn = i((e) => {
       ],
     });
   },
-  jr = i((e) => {
+  jr = a((e) => {
     let { faqid: t } = e,
       [n, r] = L(t),
       i = g.Get().GetCurEditLanguage();
@@ -2083,13 +2083,13 @@ var Jn = i((e) => {
     DashboardFAQ: (e) => `/faqs/${e}/dashboard`,
     PreviewFAQ: (e, t) => `/faqs/${e}/preview/${t}*`,
   },
-  Mr = i((e) =>
+  Mr = a((e) =>
     (0, V.jsxs)(V.Fragment, {
       children: [
         (0, V.jsx)(cn, {}),
-        (0, V.jsxs)(l, {
+        (0, V.jsxs)(n, {
           children: [
-            (0, V.jsx)(t, {
+            (0, V.jsx)(o, {
               path: $.ViewFAQ(`:vanity_str`, `:faqid`),
               render: (e) =>
                 (0, V.jsx)(M, {
@@ -2102,7 +2102,7 @@ var Jn = i((e) => {
                   },
                 }),
             }),
-            (0, V.jsx)(t, {
+            (0, V.jsx)(o, {
               path: $.EditFAQ(`:vanity_str`, `:faqid`),
               render: (e) =>
                 (0, V.jsx)(M, {
@@ -2113,7 +2113,7 @@ var Jn = i((e) => {
                         let e = R(t);
                         return e
                           ? (0, V.jsx)(tr, { faqid: e })
-                          : (0, V.jsx)(a, {
+                          : (0, V.jsx)(u, {
                               push: !0,
                               to: ot(H.k_eCommunityDashboard),
                             });
@@ -2123,14 +2123,14 @@ var Jn = i((e) => {
                   },
                 }),
             }),
-            (0, V.jsx)(t, {
+            (0, V.jsx)(o, {
               path: $.DashboardFAQ(`:vanity_str`),
               render: (e) =>
                 (0, V.jsx)(M, {
                   config: { "faqs-root": () => (0, V.jsx)(nn, {}) },
                 }),
             }),
-            (0, V.jsx)(t, {
+            (0, V.jsx)(o, {
               path: $.PreviewFAQ(`:vanity_str`, `:faqid`),
               render: (e) =>
                 (0, V.jsx)(M, {
@@ -2143,7 +2143,7 @@ var Jn = i((e) => {
                   },
                 }),
             }),
-            (0, V.jsx)(t, { component: Ue }),
+            (0, V.jsx)(o, { component: Ue }),
           ],
         }),
       ],

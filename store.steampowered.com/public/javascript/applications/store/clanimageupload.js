@@ -11,10 +11,10 @@ import {
   kt as o,
 } from "./chunk~01cfc309bf.js";
 import {
-  dt as s,
-  ft as c,
+  ct as s,
+  it as c,
   lt as l,
-  pt as u,
+  ot as u,
   st as d,
   ut as f,
 } from "./chunk~f57d770d64.js";
@@ -22,27 +22,27 @@ import "./chunk~8681f5c764.js";
 import { t as p } from "./chunk~92931c6310.js";
 import { t as m } from "./chunk~874b4cd3a1.js";
 import {
-  $y as h,
-  AS as ee,
-  BS as te,
-  Rc as g,
-  Rl as ne,
-  Sr as re,
-  Sx as _,
-  Tr as ie,
-  Ul as ae,
-  Wn as oe,
-  Wu as se,
-  Zb as v,
-  cb as y,
-  ed as ce,
-  fx as b,
-  iS as x,
-  ib as S,
-  kS as le,
-  pS as C,
-  rS as ue,
-  wx as de,
+  $x as ee,
+  Bl as te,
+  ES as ne,
+  Fc as h,
+  Fl as re,
+  IS as ie,
+  Qy as g,
+  TS as ae,
+  Vu as oe,
+  Wn as se,
+  Zu as ce,
+  bx as le,
+  cx as _,
+  eS as v,
+  lS as y,
+  qb as b,
+  rb as x,
+  sb as S,
+  vx as C,
+  wr as ue,
+  xr as de,
 } from "./main.js";
 var w = e(a()),
   T = e(n()),
@@ -67,7 +67,7 @@ var w = e(a()),
     GetImageListCallbackForClanAccountIDInternal(e) {
       return (
         this.m_imageListChangeCallback.has(e) ||
-          this.m_imageListChangeCallback.set(e, new ue()),
+          this.m_imageListChangeCallback.set(e, new ee()),
         this.m_imageListChangeCallback.get(e)
       );
     }
@@ -100,13 +100,13 @@ var w = e(a()),
     async InternalLoadClanImages(e, n, r) {
       let i = e.GetAccountID();
       if (
-        (C(e && i != 0, `ClanSteamID missing:` + e),
+        (y(e && i != 0, `ClanSteamID missing:` + e),
         e && (!this.m_mapClanToImages.has(i) || n))
       ) {
         let n = {},
           a,
           o =
-            _.COMMUNITY_BASE_URL +
+            C.COMMUNITY_BASE_URL +
             `/gid/` +
             e.ConvertTo64BitString() +
             `/getimages/`;
@@ -174,10 +174,10 @@ var w = e(a()),
       return r ? r.find((e) => e.image_hash == t) : void 0;
     }
     async DeleteClanImageByID(e, t) {
-      let n = { sessionid: b(), imageid: t },
+      let n = { sessionid: _(), imageid: t },
         r = e.GetAccountID(),
         i = await w.default.get(
-          _.COMMUNITY_BASE_URL +
+          C.COMMUNITY_BASE_URL +
             `/gid/` +
             e.ConvertTo64BitString() +
             `/deleteimage/`,
@@ -199,20 +199,20 @@ var w = e(a()),
       return this.DeleteClanImageByID(e, t.imageid);
     }
   };
-(v([o], E.prototype, `m_mapClanToImages`, void 0),
-  v([o], E.prototype, `m_mapClanImageLoadState`, void 0));
+(b([o], E.prototype, `m_mapClanToImages`, void 0),
+  b([o], E.prototype, `m_mapClanImageLoadState`, void 0));
 var D = new E();
 function fe(e) {
   let [t, n] = (0, T.useState)(D.GetClanImagesByAccount(e));
-  return (ne(D.GetImageListCallbackForClanAccountID(e), n), t);
+  return (re(D.GetImageListCallbackForClanAccountID(e), n), t);
 }
 function pe(e) {
-  let t = h.InitFromClanID(e, _.EUNIVERSE),
+  let t = g.InitFromClanID(e, C.EUNIVERSE),
     n = p(`useLoadClanImages`),
     [r, i] = (0, T.useState)(() => D.BHasLoadedClanImages(t));
   return (
     (0, T.useEffect)(() => {
-      let t = h.InitFromClanID(e, _.EUNIVERSE);
+      let t = g.InitFromClanID(e, C.EUNIVERSE);
       return (
         D.BHasLoadedClanImages(t) ||
           D.LoadClanImages(t, !1, n.token).then(() => i(!0)),
@@ -455,6 +455,7 @@ var ke = [1, 3, 2, 10],
       bDisableEnforceDimensions: !0,
       rgAcceptableTypes: R,
     },
+    creator_home_header: { width: 1500, height: 220, rgAcceptableTypes: z },
     spotlight_art: { width: 306, height: 260, rgAcceptableTypes: R },
     spotlight_art_hero: { width: 748, height: 896, rgAcceptableTypes: z },
     old_spotlight_art: { width: 306, height: 350, rgAcceptableTypes: R },
@@ -612,22 +613,22 @@ var je = `A5DZIArSiNc-`,
           800,
           500,
         );
-      return (0, K.jsx)(oe, {
+      return (0, K.jsx)(se, {
         onEscKeypress: this.props.closeModal,
         bDisableBackgroundDismiss: !0,
         children: (0, K.jsxs)(`div`, {
-          className: g(`DialogContent`, `_DialogCenterVertically`),
+          className: h(`DialogContent`, `_DialogCenterVertically`),
           children: [
-            (0, K.jsx)(ie, {
-              children: y(
+            (0, K.jsx)(ue, {
+              children: S(
                 `#ImageUpload_CropModalTitleDims`,
                 this.GetDestWidth(),
                 this.GetDestHeight(),
               ),
             }),
             (0, K.jsx)(`div`, {
-              className: g(`DialogBodyText`),
-              children: y(`#ImageUpload_CropModalDescription`),
+              className: h(`DialogBodyText`),
+              children: S(`#ImageUpload_CropModalDescription`),
             }),
             (0, K.jsxs)(`div`, {
               className: je,
@@ -660,21 +661,21 @@ var je = `A5DZIArSiNc-`,
               children: [
                 (0, K.jsx)(`div`, {
                   className: Ne,
-                  children: y(`#ImageUpload_CropPreview`),
+                  children: S(`#ImageUpload_CropPreview`),
                 }),
                 (0, K.jsx)(`div`, { style: this.GetPreviewWindowStyle() }),
               ],
             }),
-            (0, K.jsx)(re, {
+            (0, K.jsx)(de, {
               onClick: this.OnCrop,
-              children: y(`#ImageUpload_CropAndContinue`),
+              children: S(`#ImageUpload_CropAndContinue`),
             }),
           ],
         }),
       });
     }
   };
-(v([x], q.prototype, `OnCrop`, null), v([x], q.prototype, `UpdateCrop`, null));
+(b([v], q.prototype, `OnCrop`, null), b([v], q.prototype, `UpdateCrop`, null));
 async function Pe(e, t, n, r, i, a, o, s, c) {
   return new Promise((l, u) => {
     let d = J(c);
@@ -691,7 +692,7 @@ async function Pe(e, t, n, r, i, a, o, s, c) {
         c !== 3 && n.startsWith(`data:image/png`)
           ? u(`Unable to encode into the requested file format`)
           : t
-            ? ((e.file = se(t, e.filename)),
+            ? ((e.file = oe(t, e.filename)),
               (e.width = o),
               (e.height = s),
               (e.dataUrl = n),
@@ -761,12 +762,12 @@ var X = class {
   }
   GetImageOptionLabel() {}
 };
-(v([o], X.prototype, `dataUrl`, void 0),
-  v([o], X.prototype, `width`, void 0),
-  v([o], X.prototype, `height`, void 0),
-  v([o], X.prototype, `status`, void 0),
-  v([o.ref], X.prototype, `message`, void 0),
-  v([o], X.prototype, `language`, void 0));
+(b([o], X.prototype, `dataUrl`, void 0),
+  b([o], X.prototype, `width`, void 0),
+  b([o], X.prototype, `height`, void 0),
+  b([o], X.prototype, `status`, void 0),
+  b([o.ref], X.prototype, `message`, void 0),
+  b([o], X.prototype, `language`, void 0));
 var Ie = 960,
   Le = 311,
   Re = 480,
@@ -811,21 +812,21 @@ var Ie = 960,
       return (
         a
           ? u
-            ? (f = y(`#ImageUpload_InvalidFileType`))
+            ? (f = S(`#ImageUpload_InvalidFileType`))
             : l
-              ? (f = y(`#ImageUpload_InvalidFormat`, s(t) ?? ``))
+              ? (f = S(`#ImageUpload_InvalidFormat`, s(t) ?? ``))
               : !c && !d
-                ? (f = y(`#ImageUpload_InvalidResolution`, F(n), F(r)))
+                ? (f = S(`#ImageUpload_InvalidResolution`, F(n), F(r)))
                 : o
                   ? !c && d
-                    ? ((f = y(`#ImageUpload_InvalidDimensions`, F(n), F(r))),
+                    ? ((f = S(`#ImageUpload_InvalidDimensions`, F(n), F(r))),
                       (p = !0))
                     : ((Array.isArray(n) && this.width != F(n)) ||
                         (Array.isArray(r) && this.height != F(r))) &&
                       ((m ??= []),
-                      m.push(y(`#ImageUpload_PreferredDimension`, F(n), F(r))))
-                  : (f = y(`#ImageUpload_TooSmall`, F(n), F(r)))
-          : (f = y(`#ImageUpload_InvalidFormatSelected`)),
+                      m.push(S(`#ImageUpload_PreferredDimension`, F(n), F(r))))
+                  : (f = S(`#ImageUpload_TooSmall`, F(n), F(r)))
+          : (f = S(`#ImageUpload_InvalidFormatSelected`)),
         {
           error: f,
           warnings: m,
@@ -869,8 +870,8 @@ var Ie = 960,
         (this.m_currentImageOptionKey = e?.sKey));
     }
   };
-(v([o], Z.prototype, `m_currentImageOption`, void 0),
-  v([o], Z.prototype, `m_currentImageOptionKey`, void 0));
+(b([o], Z.prototype, `m_currentImageOption`, void 0),
+  b([o], Z.prototype, `m_currentImageOptionKey`, void 0));
 var Q = class extends Z {
   bCropped = !1;
   localizedImageGroupPrimaryImage;
@@ -903,7 +904,7 @@ var Q = class extends Z {
     return Be(this.GetCurrentImageOption()?.artworkType);
   }
 };
-v([o], Q.prototype, `bCropped`, void 0);
+b([o], Q.prototype, `bCropped`, void 0);
 function Be(e) {
   if (e === `background`)
     return [
@@ -984,14 +985,14 @@ var Ke = class extends He {
     );
   }
   CancelAllUploads() {
-    this.m_cancel?.cancel(y(`#ImageUpload_CancelRequest`));
+    this.m_cancel?.cancel(S(`#ImageUpload_CancelRequest`));
   }
 };
 function qe(e, t, n) {
   if (((e == null || e == null) && (e = t), !n || n.length === 0)) return e;
-  for (let t of n) if (S.IsELanguageValidInRealm(e, t)) return e;
-  for (let e of n) if (S.IsELanguageValidInRealm(t, e)) return t;
-  return n.includes(te.k_ESteamRealmGlobal) ? 0 : 29;
+  for (let t of n) if (x.IsELanguageValidInRealm(e, t)) return e;
+  for (let e of n) if (x.IsELanguageValidInRealm(t, e)) return t;
+  return n.includes(ie.k_ESteamRealmGlobal) ? 0 : 29;
 }
 function Je(e, t = 0) {
   let n = e.lastIndexOf(`.`);
@@ -1000,13 +1001,13 @@ function Je(e, t = 0) {
     i = 0;
   e.endsWith(`korean`) && ((r = 4), (i = 6));
   for (let t = 0; t < 32; ++t) {
-    let n = ee(t);
+    let n = ne(t);
     if (n.length <= i) continue;
     if (e.endsWith(n) && e.length > n.length + 2) {
       let a = e[e.length - n.length - 1];
       /\p{Alphabetic}|\p{Number}/u.test(a) || ((r = t), (i = n.length));
     }
-    let a = le(t);
+    let a = ae(t);
     a.length <= i || (e.endsWith(a) && ((r = t), (i = a.length)));
   }
   return {
@@ -1030,8 +1031,8 @@ function Ye(e, t, n) {
     bDeprecated: (n ?? 0) >= 1,
     fnGetLabelText() {
       return this.artworkType == `spotlight`
-        ? y(`#EventEditor_ArtworkType_store_spotlight`)
-        : y(`#EventEditor_ArtworkType_` + this.artworkType);
+        ? S(`#EventEditor_ArtworkType_store_spotlight`)
+        : S(`#EventEditor_ArtworkType_` + this.artworkType);
     },
   };
 }
@@ -1039,7 +1040,7 @@ function Xe(e) {
   return e?.flatMap((e) => {
     let t = B[e];
     if (
-      (C(!!t, `Artwork Type not in Map ${e}`),
+      (y(!!t, `Artwork Type not in Map ${e}`),
       typeof t.width == `number` && typeof t.height == `number`)
     )
       return [Ye(e, t)];
@@ -1076,8 +1077,8 @@ var $ = class extends Ke {
     return this.AddImageForLanguage(e, n);
   }
   async AddImageForLanguage(e, t) {
-    if (!l(e.type) && !(de.is_support && f(e.type))) return !1;
-    let n = await c(e, f(e.type));
+    if (!u(e.type) && !(le.is_support && d(e.type))) return !1;
+    let n = await l(e, d(e.type));
     if (!n) return !1;
     let r = new Q(
       e,
@@ -1085,18 +1086,18 @@ var $ = class extends Ke {
       t,
       this.m_rgImageOptions,
       n.src,
-      u(n),
+      f(n),
       n,
       this.m_localizedImageGroupPrimaryImage,
     );
     return ((this.m_filesToUpload = [...this.m_filesToUpload, r]), !0);
   }
   async AddExistingClanImage(e, t = 0) {
-    let n = d.GetHashAndExt(e);
+    let n = c.GetHashAndExt(e);
     if (!n) return !1;
-    let r = d.GenerateEditableURLFromHashAndExt(this.m_clanSteamID, n),
+    let r = c.GenerateEditableURLFromHashAndExt(this.m_clanSteamID, n),
       i = await (0, w.default)({ url: r, method: `GET`, responseType: `blob` }),
-      a = se(i.data, e.file_name);
+      a = oe(i.data, e.file_name);
     return await this.AddImage(a, t);
   }
   DeleteUploadImageByIndex(e) {
@@ -1157,7 +1158,7 @@ var $ = class extends Ke {
       o = e.GetResizeDimension(),
       s = new FormData();
     (s.append(`clanimage`, i, t),
-      s.append(`sessionid`, b()),
+      s.append(`sessionid`, _()),
       this.m_clanImagesV2 && s.append(`clan_images_v2`, `1`),
       a?.artworkType && s.append(`arttype`, a.artworkType),
       o &&
@@ -1176,7 +1177,7 @@ var $ = class extends Ke {
       (s.append(`video_width`, `` + e.width),
       s.append(`video_height`, `` + e.height));
     let d =
-        _.COMMUNITY_BASE_URL +
+        C.COMMUNITY_BASE_URL +
         `/gid/` +
         this.m_clanSteamID.ConvertTo64BitString() +
         c,
@@ -1203,14 +1204,14 @@ var $ = class extends Ke {
     );
   }
 };
-(v([o], $.prototype, `m_filesToUpload`, void 0),
-  v([o], $.prototype, `m_filesCompleted`, void 0),
-  v([o], $.prototype, `m_lastError`, void 0),
-  v([x], $.prototype, `AddImage`, null),
-  v([x], $.prototype, `AddExistingClanImage`, null),
-  v([x], $.prototype, `DeleteUploadImageByIndex`, null),
-  v([x], $.prototype, `DeleteUploadImage`, null),
-  v([x], $.prototype, `ClearImages`, null));
+(b([o], $.prototype, `m_filesToUpload`, void 0),
+  b([o], $.prototype, `m_filesCompleted`, void 0),
+  b([o], $.prototype, `m_lastError`, void 0),
+  b([v], $.prototype, `AddImage`, null),
+  b([v], $.prototype, `AddExistingClanImage`, null),
+  b([v], $.prototype, `DeleteUploadImageByIndex`, null),
+  b([v], $.prototype, `DeleteUploadImage`, null),
+  b([v], $.prototype, `ClearImages`, null));
 var Ze = class extends $ {
   constructor(e, t, n) {
     super(e, t, n, !1);
@@ -1218,7 +1219,7 @@ var Ze = class extends $ {
 };
 async function Qe(e, t, n, r, i) {
   let a =
-      _.COMMUNITY_BASE_URL +
+      C.COMMUNITY_BASE_URL +
       `/gid/` +
       t.ConvertTo64BitString() +
       `/resizeimage/`,
@@ -1227,12 +1228,12 @@ async function Qe(e, t, n, r, i) {
     o.append(`imagehash`, n),
     o.append(`extension`, r),
     o.append(`resize`, i.map((e) => e.width + `x` + e.height).join(`,`)),
-    o.append(`sessionid`, b()),
+    o.append(`sessionid`, _()),
     (await w.default.post(a, o, { cancelToken: e })).data.count
   );
 }
 function $e(e, t, n) {
-  let r = ae(t instanceof Array ? t : [t]),
+  let r = te(t instanceof Array ? t : [t]),
     i = e.ConvertTo64BitString();
   return T.useMemo(() => new Ze(e, r, n), [i, r]);
 }

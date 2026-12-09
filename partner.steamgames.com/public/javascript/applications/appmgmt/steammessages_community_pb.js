@@ -1600,7 +1600,7 @@ var m = f(a(), 1),
     constructor(t = null) {
       (super(),
         e.prototype.steamids_nonmembers || s(e.M()),
-        m.Message.initialize(this, t, 0, -1, [1], null));
+        m.Message.initialize(this, t, 0, -1, [1, 2], null));
     }
     static sm_m;
     static sm_mbf;
@@ -1611,6 +1611,14 @@ var m = f(a(), 1),
           fields: {
             steamids_nonmembers: {
               n: 1,
+              r: !0,
+              q: !0,
+              br: p.readUint64String,
+              pbr: p.readPackedUint64String,
+              bw: u.writeRepeatedUint64String,
+            },
+            steamids_officers: {
+              n: 2,
               r: !0,
               q: !0,
               br: p.readUint64String,
@@ -4457,7 +4465,7 @@ var m = f(a(), 1),
   function u(e, t, n) {
     return e.SendMsg(`Community.VerifyClanMembership#1`, d(E, t, n), D, {
       bConstMethod: !0,
-      ePrivilege: 0,
+      ePrivilege: 2,
       eWebAPIKeyRequirement: 2,
     });
   }

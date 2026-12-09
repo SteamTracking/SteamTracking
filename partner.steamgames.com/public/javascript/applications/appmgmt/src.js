@@ -1955,7 +1955,8 @@ var qt = new w(`FocusNavigationMovement`),
         this.m_bMounted &&
           e.BFocusWithin() &&
           (s(
-            !this.m_ActiveChild && this.BFocusWithin(),
+            (!this.m_ActiveChild || this.m_ActiveChild == e) &&
+              this.BFocusWithin(),
             `Invalid focus state in AddChild`,
           ),
           this.SetActiveChild(this.m_rgChildren.length - 1)));

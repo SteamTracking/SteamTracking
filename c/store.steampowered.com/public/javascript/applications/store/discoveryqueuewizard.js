@@ -2,11 +2,11 @@ import { _ } from "./chunk~f025431ab0.js";
 import { _, _, _ } from "./chunk~01cfc309bf.js";
 import { _, _, _, _, _, _, _, _ } from "./chunk~6b8ddcaac8.js";
 import { _ } from "./chunk~4eed35ad1f.js";
+import { _ } from "./chunk~7b4b9eb713.js";
 import { _ } from "./chunk~684e72ad45.js";
 import { _ } from "./chunk~2f085f1384.js";
 import { _ } from "./chunk~92931c6310.js";
 import { _ } from "./chunk~eefd71512b.js";
-import { _ } from "./chunk~7b4b9eb713.js";
 import { _ } from "./chunk~38061b7abb.js";
 import "./chunk~9e9562d60b.js";
 import { _, _ } from "./chunk~cb3200f06e.js";
@@ -199,7 +199,7 @@ function _(_) {
       queryKey: [`SimilarPlayedAppsLoad`, _],
       queryFn: () =>
         _.Get().QueueMultipleAppRequests(
-          _.data.arrSimilarPlayedApps?.map((_) => _.appid),
+          _.data?.arrSimilarPlayedApps?.map((_) => _.appid) ?? [],
           {
             include_basic_info: !0,
             include_assets: !0,
@@ -249,30 +249,20 @@ function _(_) {
         let _ = [],
           _ = [],
           _ = [],
-          _ = _ ? 10 : 1;
-        for (
-          let _ = 0;
-          _.data.accountids_recommended &&
-          _ < _.data.accountids_recommended.length &&
-          _ < _;
-          _++
-        ) {
-          let _ = _.InitFromAccountID(
-            _.data.accountids_recommended[_],
-            _.EUNIVERSE,
-          );
+          _ = _ ? 10 : 1,
+          _ = _.data?.accountids_recommended ?? [];
+        for (let _ = 0; _ < _.length && _ < _; _++) {
+          let _ = _.InitFromAccountID(_[_], _.EUNIVERSE);
           _.push(_.ConvertTo64BitString());
         }
-        for (
-          let _ = 0;
-          _.data.in_wishlist && _ < _.data.in_wishlist.length && _ < _;
-          _++
-        ) {
-          let _ = new _(_.data.in_wishlist[_].steamid);
+        let _ = _.data?.in_wishlist ?? [];
+        for (let _ = 0; _ < _.length && _ < _; _++) {
+          let _ = new _(_[_].steamid);
           _.push(_.ConvertTo64BitString());
         }
-        for (let _ = 0; _.data.owns && _ < _.data.owns.length && _ < _; _++) {
-          let _ = new _(_.data.owns[_].steamid);
+        let _ = _.data?.owns ?? [];
+        for (let _ = 0; _ < _.length && _ < _; _++) {
+          let _ = new _(_[_].steamid);
           _.push(_.ConvertTo64BitString());
         }
         return {
@@ -323,9 +313,9 @@ function _(_) {
     _ = _.data?.accountids_recommended?.length,
     _ = 0;
   return (
-    _ > 0 && _++,
-    _ > 0 && _++,
-    _ > 0 && _++,
+    _ && _++,
+    _ && _++,
+    _ && _++,
     _ && _++,
     _ >= 0 && _++,
     _.length > 0 && _++,
@@ -359,15 +349,17 @@ function _(_) {
                       header: _(`#ContentHub_Recommendation_Curators`),
                       children: (0, _.jsx)(`div`, {
                         className: _(`d7rsPMqqO4s-`, `GQ2d2HGUoPA-`),
-                        children: _.data.filter(Boolean).map((_) =>
-                          (0, _.jsx)(
-                            _,
-                            {
-                              curator: _,
-                            },
-                            `curator_` + _.clanAccountID,
+                        children: _.data
+                          .filter((_) => !!_)
+                          .map((_) =>
+                            (0, _.jsx)(
+                              _,
+                              {
+                                curator: _,
+                              },
+                              `curator_` + _.clanAccountID,
+                            ),
                           ),
-                        ),
                       }),
                     }),
                   _ &&
@@ -414,7 +406,7 @@ function _(_) {
           }),
         !_ || _ == 0
           ? (0, _.jsx)(`div`, {
-              className: _(_, _ && void 0),
+              className: _(_, _ > 0 && void 0),
               children: _.GetShortDescription(),
             })
           : (0, _.jsx)(`div`, {
@@ -481,13 +473,13 @@ function _(_) {
       children: (0, _.jsx)(`img`, {
         className: _,
         alt: _.GetName(),
-        src: _.GetAssets().GetSmallCapsuleURL(),
+        src: _.GetAssets()?.GetSmallCapsuleURL(),
       }),
     }),
   });
 }
 function _(_) {
-  let { arrSteamIDs: _, count: _, locToken: _, bShowAvatars: _ } = _;
+  let { arrSteamIDs: _ = [], count: _, locToken: _, bShowAvatars: _ } = _;
   return _
     ? _ == 1 && !_
       ? (0, _.jsx)(_, {
@@ -572,7 +564,7 @@ function _(_) {
             persona: _,
             eFriendRelationship: 3,
             bIsSelf: !1,
-            strNickname: null,
+            strNickname: void 0,
             bParenthesizeNicknames: !1,
             bCompactView: !1,
             bNoMask: !0,

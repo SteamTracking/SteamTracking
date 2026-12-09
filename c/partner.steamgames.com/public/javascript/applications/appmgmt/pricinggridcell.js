@@ -134,16 +134,18 @@ function _(_) {
   (0, _.useEffect)(
     () =>
       _
-        ? (_.current?.showPopover(),
+        ? (_.current?.matches(`:popover-open`) || _.current?.showPopover(),
           _(),
           _?.addEventListener(`scroll`, _),
           window.addEventListener(`scroll`, _),
           () => {
             (_?.removeEventListener(`scroll`, _),
-              window.addEventListener(`scroll`, _));
+              window.removeEventListener(`scroll`, _));
           })
         : (window.sessionStorage.getItem(`DEBUG_StickyContextMenus`) !=
-            `true` && _.current?.hidePopover(),
+            `true` &&
+            _.current?.matches(`:popover-open`) &&
+            _.current.hidePopover(),
           () => {}),
     [_, _, _],
   );

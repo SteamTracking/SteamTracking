@@ -5,12 +5,12 @@ import { o as e } from "./chunk~f025431ab0.js";
 import { It as t, Ot as n, et as r, kt as i } from "./chunk~01cfc309bf.js";
 import "./chunk~5214caf193.js";
 import {
-  Sx as a,
-  Zb as o,
-  ed as s,
-  fx as c,
-  px as l,
-  wx as u,
+  Zu as a,
+  bx as o,
+  cx as s,
+  lx as c,
+  qb as l,
+  vx as u,
 } from "./main.js";
 var d = e(r()),
   f = e(t()),
@@ -25,7 +25,7 @@ var d = e(r()),
     }
     constructor() {
       n(this);
-      let e = l(`summerstory`, `application_config`);
+      let e = c(`summerstory`, `application_config`);
       if (e) {
         if (e.story_choices) {
           let t = e.story_choices;
@@ -56,12 +56,12 @@ var d = e(r()),
       return this.m_mapGenreToStickerResponse.get(e);
     }
     async LoadClaimForGenre(e, t) {
-      if (this.m_mapGenreToStickerResponse.has(e) || !u.logged_in) return;
+      if (this.m_mapGenreToStickerResponse.has(e) || !o.logged_in) return;
       this.m_mapGenreToStickerResponse.set(e, {});
       let n = null;
       try {
         let r = await d.default.get(
-          a.STORE_BASE_URL + `promotion/ajaxhasclaimedgenresticker`,
+          u.STORE_BASE_URL + `promotion/ajaxhasclaimedgenresticker`,
           { params: { genre: e }, cancelToken: t?.token },
         );
         if (r?.status == 200 && r.data?.success == 1 && r.data?.results) {
@@ -73,45 +73,45 @@ var d = e(r()),
       } catch (e) {
         n = e;
       }
-      let r = s(n);
+      let r = a(n);
       console.error(`Could not check claim on genre`, e, r.strErrorMsg, r);
     }
     async MakeClaimForGenre(e, t, n) {
-      if (!u.logged_in) return 21;
+      if (!o.logged_in) return 21;
       let r = new FormData();
       (r.append(`genre`, e.toString()),
         r.append(`choice`, t.toString()),
-        r.append(`sessionid`, c()));
+        r.append(`sessionid`, s()));
       let i = null;
       try {
-        let o = await d.default.post(
-          a.STORE_BASE_URL + `promotion/ajaxclaimstickerforgenre`,
+        let a = await d.default.post(
+          u.STORE_BASE_URL + `promotion/ajaxclaimstickerforgenre`,
           r,
           { withCredentials: !0, cancelToken: n?.token },
         );
-        if (o?.status == 200 && o.data?.success == 1 && o.data?.results) {
-          let n = o.data.results,
+        if (a?.status == 200 && a.data?.success == 1 && a.data?.results) {
+          let n = a.data.results,
             r = this.m_mapGenreToStickerResponse.get(e);
           return (
             (r.choice = t),
             (r.sticker_def = n.claimed_sticker_def),
             (r.has_completed_story = n.has_completed_story),
-            o.data.success
+            a.data.success
           );
         }
-        i = { response: o };
+        i = { response: a };
       } catch (e) {
         i = e;
       }
-      let o = s(i);
+      let c = a(i);
       return (
-        console.error(`Could not make claim on genre`, e, o.strErrorMsg, o),
+        console.error(`Could not make claim on genre`, e, c.strErrorMsg, c),
         i?.data?.success || 2
       );
     }
   };
-(o([i], p.prototype, `m_mapGenreToStickerResponse`, void 0),
-  o([i], p.prototype, `m_eStoryBadgeGranted`, void 0));
+(l([i], p.prototype, `m_mapGenreToStickerResponse`, void 0),
+  l([i], p.prototype, `m_eStoryBadgeGranted`, void 0));
 function m() {
   return p.Get().GetStoryBadgeGranted();
 }
@@ -144,7 +144,7 @@ var y = 1658760;
 function b(e) {
   let [t] = v(e);
   return t?.sticker_def
-    ? `${a.MEDIA_CDN_COMMUNITY_URL}images/items/${y}/${t.sticker_def.item_image_small}`
+    ? `${u.MEDIA_CDN_COMMUNITY_URL}images/items/${y}/${t.sticker_def.item_image_small}`
     : null;
 }
 function x(e) {

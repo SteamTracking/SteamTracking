@@ -7,18 +7,18 @@ import { l as i, r as a } from "./chunk~4eed35ad1f.js";
 import { r as o } from "./chunk~21cdc464a1.js";
 import { n as s } from "./chunk~3ea79bd96d.js";
 import {
-  Av as c,
-  Gc as l,
-  Ha as u,
-  Jv as d,
-  Rc as f,
-  Vv as p,
-  bl as m,
-  cb as h,
-  cd as g,
-  ix as _,
-  jl as v,
-  wv as y,
+  Ev as c,
+  Fc as l,
+  Hc as u,
+  Lv as d,
+  Ol as f,
+  Va as p,
+  Wv as m,
+  ad as h,
+  bv as g,
+  ex as _,
+  sb as v,
+  xa as y,
 } from "./main.js";
 var b = `suuwCJznXS8-`,
   x = `_4fKmv-vjN18-`,
@@ -31,65 +31,64 @@ var b = `suuwCJznXS8-`,
   O = `gwjlwW1LUMg-`,
   k = `YJubucvqj5U-`,
   A = `_2WFQauzr4Wk-`,
-  j = `w1DznW6A1RU-`,
-  M = r(),
-  N = -1,
-  P = parseInt(T),
-  F = 250;
-function I(e) {
+  j = r(),
+  M = -1,
+  N = parseInt(T),
+  P = 250;
+function F(e) {
   let {
       navKey: t,
       classes: r,
       appIDs: a,
       sortOrder: s,
-      scorePenaltyIfOwned: l,
-      capsuleSize: u,
-      maxItemCount: d,
+      scorePenaltyIfOwned: u,
+      capsuleSize: f,
+      maxItemCount: p,
       mapAppToCreatorClan: m,
       strFeatureFirstAppMsg: h,
-      setNumberVisibleItems: g,
-      bLazyRender: v = !0,
+      setNumberVisibleItems: v,
+      bLazyRender: y = !0,
     } = e,
     b = i(910),
     x = _(),
-    S = y(),
-    C = n({ queries: a.map((e) => c(S, { appid: e })), combine: L }),
-    T = n({ queries: a.map((e) => p(S, { appid: e })), combine: R }),
+    S = g(),
+    C = n({ queries: a.map((e) => c(S, { appid: e })), combine: I }),
+    T = n({ queries: a.map((e) => d(S, { appid: e })), combine: L }),
     D = C.some((e) => e === void 0),
     O = !D && !!h && b && !x && !!C[0],
     k = w.useMemo(() => {
       if (D) return a;
       let e = a.filter((e, t) => C[t]);
-      return O ? [e[0], N, ...e.slice(1)] : e;
+      return O ? [e[0], M, ...e.slice(1)] : e;
     }, [a, D, O, C]);
   w.useEffect(() => {
-    D || g?.(k.length);
-  }, [D, k, g]);
-  let A = B(
+    D || v?.(k.length);
+  }, [D, k, v]);
+  let A = z(
       k,
       w.useMemo(() => new Map(a.map((e, t) => [e, T[t]])), [a, T]),
       s ?? `none`,
-      l ?? 3,
+      u ?? 3,
     ),
-    j = x;
-  return (0, M.jsx)(o, {
-    className: f(r, { SaleSectionCarousel: !0, [E]: !0 }),
-    visibleElements: d,
+    F = x;
+  return (0, j.jsx)(o, {
+    className: l(r, { SaleSectionCarousel: !0, [E]: !0 }),
+    visibleElements: p,
     useTestScrollbar: !0,
-    bLazyRenderChildren: v,
-    lazyRenderPlaceholderHeight: P,
-    lazyRenderPlaceholderWidth: F,
+    bLazyRenderChildren: y,
+    lazyRenderPlaceholderHeight: N,
+    lazyRenderPlaceholderWidth: P,
     gap: 12,
     hideArrows: !1,
     screenIsWide: b,
     navKey: t,
-    bForceSimpleCarousel: j,
+    bForceSimpleCarousel: F,
     children: A.map((e, t) =>
-      (0, M.jsx)(
-        z,
+      (0, j.jsx)(
+        R,
         {
           appID: e,
-          size: u,
+          size: f,
           creatorClanAccountID: m?.get(e),
           strFeaturingMsg: t == 0 && O ? h : void 0,
         },
@@ -98,34 +97,34 @@ function I(e) {
     ),
   });
 }
-function L(e) {
+function I(e) {
   return e.map((e) => (e.isPending ? void 0 : !!e.data?.visible));
 }
-function R(e) {
+function L(e) {
   return e.map((e) => e.data);
 }
-function z(e) {
+function R(e) {
   let { appID: t, size: n, creatorClanAccountID: r, strFeaturingMsg: i } = e,
-    a = t == N,
-    { data: o } = d(a ? void 0 : { appid: t });
+    a = t == M,
+    { data: o } = m(a ? void 0 : { appid: t });
   if (a)
-    return (0, M.jsx)(`div`, { className: f({ [D]: !0, [O]: n == `small` }) });
-  if (!o) return (0, M.jsx)(`div`, { className: f(D, A) });
+    return (0, j.jsx)(`div`, { className: l({ [D]: !0, [O]: n == `small` }) });
+  if (!o) return (0, j.jsx)(`div`, { className: l(D, A) });
   let c = !!i;
-  return (0, M.jsx)(`div`, {
-    className: f({ [D]: !0, [k]: c, [O]: n == `small` }),
-    children: (0, M.jsx)(s, {
+  return (0, j.jsx)(`div`, {
+    className: l({ [D]: !0, [k]: c, [O]: n == `small` }),
+    children: (0, j.jsx)(s, {
       capsule: { id: t },
       imageType: `header`,
       bHidePlatforms: !0,
       bHideStoreHover: c,
       creatorAccountID: r,
-      strDoubleCapsuleMessage: i ? h(i) : void 0,
+      strDoubleCapsuleMessage: i ? v(i) : void 0,
       bPreferAssetWithoutOverride: !1,
     }),
   });
 }
-function B(e, t, n, r) {
+function z(e, t, n, r) {
   let i = w.useMemo(() => e.filter((e) => !t.get(e)?.ignored), [e, t]),
     a = w.useMemo(
       () => Array.from({ length: i.length }, () => Math.random()),
@@ -152,17 +151,17 @@ function B(e, t, n, r) {
           .map((e) => e.id)
       : i;
 }
-function V(e) {
+function B(e) {
   let { url: t } = e;
   return t
-    ? (0, M.jsx)(m, {
+    ? (0, j.jsx)(y, {
         href: t,
-        className: f(j, `btnv6_grey_black btn_medium`),
-        children: (0, M.jsx)(`span`, { children: h(`#StoreApp_SeeAll`) }),
+        minWidth: `max-content`,
+        children: v(`#StoreApp_SeeAll`),
       })
     : void 0;
 }
-function H(e) {
+function V(e) {
   let {
       title: t,
       navKey: n,
@@ -172,28 +171,28 @@ function H(e) {
       scorePenaltyIfOwned: s,
       capsuleSize: c,
       bFullWidth: d,
-      bLazyRender: p,
+      bLazyRender: m,
     } = e,
-    m = g(r),
+    g = h(r),
     y = _(),
-    { panelProps: w } = a(m, `X`);
-  return (0, M.jsx)(l, {
-    className: f(x, d && `SM0cpitFrNE-`),
-    navEntryPreferPosition: v.PREFERRED_CHILD,
+    { panelProps: w } = a(g, `X`);
+  return (0, j.jsx)(u, {
+    className: l(x, d && `SM0cpitFrNE-`),
+    navEntryPreferPosition: f.PREFERRED_CHILD,
     ...w,
-    onSecondaryActionDescription: m ? h(`#StoreApp_SeeAll`) : void 0,
-    children: (0, M.jsxs)(u, {
+    onSecondaryActionDescription: g ? v(`#StoreApp_SeeAll`) : void 0,
+    children: (0, j.jsxs)(p, {
       children: [
-        (0, M.jsxs)(`div`, {
+        (0, j.jsxs)(`div`, {
           className: b,
           children: [
-            (0, M.jsx)(`div`, { className: C, children: t }),
-            !y && (0, M.jsx)(V, { url: m }),
+            (0, j.jsx)(`div`, { className: C, children: t }),
+            !y && (0, j.jsx)(B, { url: g }),
           ],
         }),
-        (0, M.jsx)(l, {
+        (0, j.jsx)(u, {
           preferredFocus: !0,
-          children: (0, M.jsx)(I, {
+          children: (0, j.jsx)(F, {
             navKey: n,
             classes: S,
             appIDs: i,
@@ -201,11 +200,11 @@ function H(e) {
             sortOrder: o,
             scorePenaltyIfOwned: s,
             capsuleSize: c,
-            bLazyRender: p,
+            bLazyRender: m,
           }),
         }),
       ],
     }),
   });
 }
-export { H as default, V as n, I as t };
+export { V as default, B as n, F as t };

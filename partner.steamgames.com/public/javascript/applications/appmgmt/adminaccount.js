@@ -3,8 +3,8 @@
 
 import { cn as e, rt as t } from "./chunk~de7f2df91c.js";
 import { t as n } from "./chunk~ede3e357a2.js";
-import { r, t as i } from "./chunk~70c16cc80c.js";
-import { t as a } from "./chunk~f4e4ed5c17.js";
+import { t as r } from "./chunk~f4e4ed5c17.js";
+import { r as i, t as a } from "./chunk~70c16cc80c.js";
 var o = class e {
   m_steamInterface;
   GetPromotionTransport() {
@@ -15,13 +15,13 @@ var o = class e {
     return ((e.s_Singleton ||= new e()), e.s_Singleton);
   }
   constructor() {
-    this.m_steamInterface = i(new r(t.WEBAPI_BASE_URL));
+    this.m_steamInterface = a(new i(t.WEBAPI_BASE_URL));
   }
 };
 function s() {
   return o.Get().GetPromotionTransport().GetServiceTransport();
 }
-var c = e(a());
+var c = e(r());
 function l() {
   let e = n({
     queryKey: [`useValveAccounts`],

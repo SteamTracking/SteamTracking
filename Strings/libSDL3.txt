@@ -93,6 +93,7 @@
 !"Cannot blit during a pass!"
 !"Cannot cancel command buffer after a swapchain texture has been acquired!"
 !"Cannot create a buffer with size less than 4 bytes!"
+!"Cannot create a transfer buffer with size less than 4 bytes!"
 !"Cannot cycle color target when load op is LOAD!"
 !"Cannot cycle depth target when load op or stencil load op is LOAD!"
 !"Cannot generate mipmaps during a pass!"
@@ -234,7 +235,6 @@ $ORIGIN
 %s textures can't be render targets
 %s%s%s%.4x,%s
 %s%s%s%s%s%s/
-%s() failed: %s
 %s.tray%d
 %s/.config
 %s/.local/share/applications/%s.desktop
@@ -315,7 +315,6 @@ $ORIGIN
 /dev/urandom
 /home/phablet/.config/lomiri-ui-toolkit/theme.ini
 /home/phablet/.config/ubuntu-ui-toolkit/theme.ini
-/org/freedesktop/DBus
 /org/freedesktop/IBus
 /org/freedesktop/Notifications
 /org/freedesktop/RealtimeKit1
@@ -659,7 +658,6 @@ $ORIGIN
 33?33
 37?;3
 6nffg
-6sB\v
 800>33n
 8<63
 8BitDo
@@ -673,7 +671,7 @@ $ORIGIN
 8Bitdo SF30 Controller
 8Bitdo SN30 Controller
 8Bitdo Ultimate 2 Wireless Controller
-<!DOCTYPE node PUBLIC "-//freedesktop//DTD D-BUS Object Introspection 1.0//EN" "http://www.freedesktop.org/standards/dbus/1.0/introspect.dtd">\r\n<node>\r\n  <interface name="org.kde.StatusNotifierItem">\r\n\r\n    <property name="Category" type="s" access="read"/>\r\n    <property name="Id" type="s" access="read"/>\r\n    <property name="Title" type="s" access="read"/>\r\n    <property name="Status" type="s" access="read"/>\r\n    <property name="WindowId" type="i" access="read"/>\r\n\r\n    <!-- An additional path to add to the theme search path to find the icons specified above. -->\r\n    <property name="IconThemePath" type="s" access="read"/>\r\n    <property name="Menu" type="o" access="read"/>\r\n    <property name="ItemIsMenu" type="b" access="read"/>\r\n\r\n\r\n    <!-- main icon -->\r\n    <!-- names are preferred over pixmaps -->\r\n    <property name="IconName" type="s" access="read"/>\r\n\r\n    <!--struct containing width, height and image data-->\r\n    <property name="IconPixmap" type="a(iiay)" access="read">\r\n      <annotation name="org.qtproject.QtDBus.QtTypeName" value="KDbusImageVector"/>\r\n    </property>\r\n\r\n    <property name="OverlayIconName" type="s" access="read"/>\r\n\r\n    <property name="OverlayIconPixmap" type="a(iiay)" access="read">\r\n      <annotation name="org.qtproject.QtDBus.QtTypeName" value="KDbusImageVector"/>\r\n    </property>\r\n\r\n\r\n    <!-- Requesting attention icon -->\r\n    <property name="AttentionIconName" type="s" access="read"/>\r\n\r\n    <!--same definition as image-->\r\n    <property name="AttentionIconPixmap" type="a(iiay)" access="read">\r\n      <annotation name="org.qtproject.QtDBus.QtTypeName" value="KDbusImageVector"/>\r\n    </property>\r\n\r\n    <property name="AttentionMovieName" type="s" access="read"/>\r\n\r\n\r\n\r\n    <!-- tooltip data -->\r\n\r\n    <!--(iiay) is an image-->\r\n    <property name="ToolTip" type="(sa(iiay)ss)" access="read">\r\n      <annotation name="org.qtproject.QtDBus.QtTypeName" value="KDbusToolTipStruct"/>\r\n    </property>\r\n\r\n    <method name="ProvideXdgActivationToken">\r\n        <arg name="token" type="s" direction="in"/>\r\n    </method>\r\n\r\n    <!-- interaction: the systemtray wants the application to do something -->\r\n    <method name="ContextMenu">\r\n        <!-- we're passing the coordinates of the icon, so the app knows where to put the popup window -->\r\n        <arg name="x" type="i" direction="in"/>\r\n        <arg name="y" type="i" direction="in"/>\r\n    </method>\r\n\r\n    <method name="Activate">\r\n        <arg name="x" type="i" direction="in"/>\r\n        <arg name="y" type="i" direction="in"/>\r\n    </method>\r\n\r\n    <method name="SecondaryActivate">\r\n        <arg name="x" type="i" direction="in"/>\r\n        <arg name="y" type="i" direction="in"/>\r\n    </method>\r\n\r\n    <method name="Scroll">\r\n      <arg name="delta" type="i" direction="in"/>\r\n      <arg name="orientation" type="s" direction="in"/>\r\n    </method>\r\n\r\n    <!-- Signals: the client wants to change something in the status-->\r\n    <signal name="NewTitle">\r\n    </signal>\r\n\r\n    <signal name="NewIcon">\r\n    </signal>\r\n\r\n    <signal name="NewAttentionIcon">\r\n    </signal>\r\n\r\n    <signal name="NewOverlayIcon">\r\n    </signal>\r\n\r\n    <signal name="NewMenu">\r\n    </signal>\r\n\r\n    <signal name="NewToolTip">\r\n    </signal>\r\n\r\n    <signal name="NewStatus">\r\n      <arg name="status" type="s"/>\r\n    </signal>\r\n\r\n  </interface>\r\n</node>
+<!DOCTYPE node PUBLIC "-//freedesktop//DTD D-BUS Object Introspection 1.0//EN" "http://www.freedesktop.org/standards/dbus/1.0/introspect.dtd">\n<node>\n  <interface name="org.kde.StatusNotifierItem">\n\n    <property name="Category" type="s" access="read"/>\n    <property name="Id" type="s" access="read"/>\n    <property name="Title" type="s" access="read"/>\n    <property name="Status" type="s" access="read"/>\n    <property name="WindowId" type="i" access="read"/>\n\n    <!-- An additional path to add to the theme search path to find the icons specified above. -->\n    <property name="IconThemePath" type="s" access="read"/>\n    <property name="Menu" type="o" access="read"/>\n    <property name="ItemIsMenu" type="b" access="read"/>\n\n\n    <!-- main icon -->\n    <!-- names are preferred over pixmaps -->\n    <property name="IconName" type="s" access="read"/>\n\n    <!--struct containing width, height and image data-->\n    <property name="IconPixmap" type="a(iiay)" access="read">\n      <annotation name="org.qtproject.QtDBus.QtTypeName" value="KDbusImageVector"/>\n    </property>\n\n    <property name="OverlayIconName" type="s" access="read"/>\n\n    <property name="OverlayIconPixmap" type="a(iiay)" access="read">\n      <annotation name="org.qtproject.QtDBus.QtTypeName" value="KDbusImageVector"/>\n    </property>\n\n\n    <!-- Requesting attention icon -->\n    <property name="AttentionIconName" type="s" access="read"/>\n\n    <!--same definition as image-->\n    <property name="AttentionIconPixmap" type="a(iiay)" access="read">\n      <annotation name="org.qtproject.QtDBus.QtTypeName" value="KDbusImageVector"/>\n    </property>\n\n    <property name="AttentionMovieName" type="s" access="read"/>\n\n    <!-- tooltip data -->\n\n    <!--(iiay) is an image-->\n    <property name="ToolTip" type="(sa(iiay)ss)" access="read">\n      <annotation name="org.qtproject.QtDBus.QtTypeName" value="KDbusToolTipStruct"/>\n    </property>\n\n    <method name="ProvideXdgActivationToken">\n        <arg name="token" type="s" direction="in"/>\n    </method>\n\n    <!-- interaction: the systemtray wants the application to do something -->\n    <method name="ContextMenu">\n        <!-- we're passing the coordinates of the icon, so the app knows where to put the popup window -->\n        <arg name="x" type="i" direction="in"/>\n        <arg name="y" type="i" direction="in"/>\n    </method>\n\n    <method name="Activate">\n        <arg name="x" type="i" direction="in"/>\n        <arg name="y" type="i" direction="in"/>\n    </method>\n\n    <method name="SecondaryActivate">\n        <arg name="x" type="i" direction="in"/>\n        <arg name="y" type="i" direction="in"/>\n    </method>\n\n    <method name="Scroll">\n      <arg name="delta" type="i" direction="in"/>\n      <arg name="orientation" type="s" direction="in"/>\n    </method>\n\n    <!-- Signals: the client wants to change something in the status-->\n    <signal name="NewTitle">\n    </signal>\n\n    <signal name="NewIcon">\n    </signal>\n\n    <signal name="NewAttentionIcon">\n    </signal>\n\n    <signal name="NewOverlayIcon">\n    </signal>\n\n    <signal name="NewMenu">\n    </signal>\n\n    <signal name="NewToolTip">\n    </signal>\n\n    <signal name="NewStatus">\n      <arg name="status" type="s"/>\n    </signal>\n\n  </interface>\n</node>
 <?xml version="1.0"?><node name="/"><interface name="com.canonical.dbusmenu"><property name="Version" type="u" access="read"></property><property name="TextDirection" type="s" access="read"></property><property name="Status" type="s" access="read"></property><property name="IconThemePath" type="as" access="read"></property><method name="GetLayout"><arg type="i" name="parentId" direction="in"></arg><arg type="i" name="recursionDepth" direction="in"></arg><arg type="as" name="propertyNames" direction="in"></arg><arg type="u" name="revision" direction="out"></arg><arg type="(ia{sv}av)" name="layout" direction="out"></arg></method><method name="GetGroupProperties"><arg type="ai" name="ids" direction="in"></arg><arg type="as" name="propertyNames" direction="in"></arg><arg type="a(ia{sv})" name="properties" direction="out"></arg></method><method name="GetProperty"><arg type="i" name="id" direction="in"></arg><arg type="s" name="name" direction="in"></arg><arg type="v" name="value" direction="out"></arg></method><method name="Event"><arg type="i" name="id" direction="in"></arg><arg type="s" name="eventId" direction="in"></arg><arg type="v" name="data" direction="in"></arg><arg type="u" name="timestamp" direction="in"></arg></method><method name="EventGroup"><arg type="a(isvu)" name="events" direction="in"></arg><arg type="ai" name="idErrors" direction="out"></arg></method><method name="AboutToShow"><arg type="i" name="id" direction="in"></arg><arg type="b" name="needUpdate" direction="out"></arg></method><method name="AboutToShowGroup"><arg type="ai" name="ids" direction="in"></arg><arg type="ai" name="updatesNeeded" direction="out"></arg><arg type="ai" name="idErrors" direction="out"></arg></method><signal name="ItemsPropertiesUpdated"><arg type="a(ia{sv})" name="updatedProps" direction="out"/><arg type="a(ias)" name="removedProps" direction="out"/></signal><signal name="LayoutUpdated"><arg type="u" name="revision" direction="out"></arg><arg type="i" name="parent" direction="out"></arg></signal><signal name="ItemActivationRequested"><arg type="i" name="id" direction="out"></arg><arg type="u" name="timestamp" direction="out"></arg></signal></interface></node>
 <unspecified>
 >cs{og>
@@ -867,6 +865,8 @@ Cancel
 Cannot acquire a swapchain texture from an unclaimed window!
 Cannot change binding on a stream created with SDL_OpenAudioDeviceStream
 Cannot change stream bindings on device opened with SDL_OpenAudioDeviceStream
+Cannot create a buffer with size less than 4 bytes
+Cannot create a transfer buffer with size less than 4 bytes
 Cannot create an OPENGL window invalid egl_data
 Cannot get swapchain format, window has not been claimed!
 Cannot open hidapi haptic from non hidapi joystick
@@ -1198,7 +1198,6 @@ Failed to dispatch org.freedesktop.portal.Notification request (Out of memory?)
 Failed to find an X11 visual for the primary display
 Failed to find any GPUs with Vulkan support
 Failed to get evdev touchscreen limits
-Failed to get evdev touchscreen name
 Failed to initialize Vulkan!
 Failed to initialize internal SDL dynapi. As this would otherwise crash, we have to abort now.
 Failed to initialize pipeline resource layout!
@@ -1209,6 +1208,7 @@ Failed to load the shader %d
 Failed to load the shader %d: %s
 Failed to load vkGetInstanceProcAddr from Vulkan Portability library
 Failed to open a device with path '%s': %s
+Failed to read child PID from pipe: %s
 Failed to read extension type: %u
 Failed to recreate Vulkan surface!
 Failed to register DBus notification filter: %s
@@ -1333,7 +1333,6 @@ GL_ARB_texture_rectangle
 GL_ARB_vertex_shader
 GL_CreatePalette
 GL_CreateTexture
-GL_DestroyRenderer
 GL_EXT_bgra
 GL_EXT_blend_minmax
 GL_EXT_framebuffer_object
@@ -1557,7 +1556,6 @@ Invalid window ID
 Invalid window data
 Invalid window driver data
 IsPresent
-IsStatusNotifierHostRegistered
 Item not found
 ItemIsMenu
 JNI_OnLoad
@@ -1666,7 +1664,6 @@ LevelThree
 Lic Pro Controller
 Line too long (tried to draw %d pixels, max %d)
 Linux
-ListNames
 Logitech ChillStream
 Logitech Driving Force GT
 Logitech Driving Force Pro
@@ -1746,6 +1743,7 @@ NameOwnerChanged
 Negative swap interval unsupported in this GL
 NewIcon
 NewMenu
+NewStatus
 NewToolTip
 Nintendo
 Nintendo Co., Ltd.
@@ -1818,6 +1816,7 @@ Notify
 Null surface in frame %i
 NumLock
 Numlock
+Odin Controller
 Opaque presentation unsupported! Expect weird transparency bugs!
 OpenFile
 OpenGL
@@ -1912,6 +1911,7 @@ Palette doesn't match surface format
 Palettized textures can't be render targets
 Palettized video modes are no longer supported
 Parameter '%s' is invalid
+Passive
 Paste
 Pause
 Peeking past end of incomplete track
@@ -1966,6 +1966,7 @@ Production Week: unspecified
 Production Year: %d\n
 Production Year: unspecified
 PropertiesChanged
+ProvideXdgActivationToken
 PulseAudio
 PulseHotplug
 PulseMainloop
@@ -2168,7 +2169,7 @@ SDL not built with OpenXR support
 SDL not built with camera support
 SDL offscreen video driver
 SDL revision: %s
-SDL-release-3.4.0-2000-gc102117bd
+SDL-release-3.4.0-2139-gc53ff74f2
 SDL.app.metadata.copyright
 SDL.app.metadata.creator
 SDL.app.metadata.identifier
@@ -2202,6 +2203,7 @@ SDL.gpu.device.create.shaders.metallib
 SDL.gpu.device.create.shaders.msl
 SDL.gpu.device.create.shaders.private
 SDL.gpu.device.create.shaders.spirv
+SDL.gpu.device.create.shaders.wgsl
 SDL.gpu.device.create.verbose
 SDL.gpu.device.create.vulkan.options
 SDL.gpu.device.create.vulkan.requirehardwareacceleration
@@ -2237,6 +2239,7 @@ SDL.joystick.cap.rgb_led
 SDL.joystick.cap.rumble
 SDL.joystick.cap.trigger_rumble
 SDL.joystick.container_id
+SDL.joystick.system_guide_button
 SDL.notification.action_count
 SDL.notification.actions
 SDL.notification.header_icon
@@ -2371,10 +2374,10 @@ SDL.thread.create.entry_function
 SDL.thread.create.name
 SDL.thread.create.stacksize
 SDL.thread.create.userdata
+SDL.tray.create.activate_callback
+SDL.tray.create.context_menu_callback
 SDL.tray.create.icon
-SDL.tray.create.leftclick_callback
-SDL.tray.create.middleclick_callback
-SDL.tray.create.rightclick_callback
+SDL.tray.create.secondary_activate_callback
 SDL.tray.create.tooltip
 SDL.tray.create.userdata
 SDL.window.HDR_enabled
@@ -2396,6 +2399,7 @@ SDL.window.create.metal
 SDL.window.create.minimized
 SDL.window.create.modal
 SDL.window.create.mouse_grabbed
+SDL.window.create.mouse_passthrough
 SDL.window.create.opengl
 SDL.window.create.parent
 SDL.window.create.resizable
@@ -3269,10 +3273,12 @@ SDL_GetTrayEntryChecked
 SDL_GetTrayEntryEnabled
 SDL_GetTrayEntryLabel
 SDL_GetTrayEntryParent
+SDL_GetTrayIconRect
 SDL_GetTrayMenu
 SDL_GetTrayMenuParentEntry
 SDL_GetTrayMenuParentTray
 SDL_GetTraySubmenu
+SDL_GetTrayVisible
 SDL_GetUserFolder
 SDL_GetVersion
 SDL_GetVideoDriver
@@ -3916,7 +3922,9 @@ SDL_SetTrayEntryChecked
 SDL_SetTrayEntryEnabled
 SDL_SetTrayEntryLabel
 SDL_SetTrayIcon
+SDL_SetTrayMenuOpenCallback
 SDL_SetTrayTooltip
+SDL_SetTrayVisible
 SDL_SetWindowAlwaysOnTop
 SDL_SetWindowAspectRatio
 SDL_SetWindowBordered
@@ -3933,6 +3941,7 @@ SDL_SetWindowMinimumSize
 SDL_SetWindowMinimumSize(): Tried to set minimum size larger than maximum size
 SDL_SetWindowModal
 SDL_SetWindowMouseGrab
+SDL_SetWindowMousePassthrough
 SDL_SetWindowMouseRect
 SDL_SetWindowOpacity
 SDL_SetWindowParent
@@ -3961,6 +3970,7 @@ SDL_ShowOpenFileDialog
 SDL_ShowOpenFolderDialog
 SDL_ShowSaveFileDialog
 SDL_ShowSimpleMessageBox
+SDL_ShowTrayMenu
 SDL_ShowWindow
 SDL_ShowWindowSystemMenu
 SDL_SignalAsyncIOQueue
@@ -4070,6 +4080,8 @@ SDL_WAVE_CHUNK_LIMIT
 SDL_WAVE_FACT_CHUNK
 SDL_WAVE_RIFF_CHUNK_SIZE
 SDL_WAVE_TRUNCATION
+SDL_WGPU_CreateSurface
+SDL_WGPU_DestroySurface
 SDL_WINDOW_ACTIVATE_WHEN_RAISED
 SDL_WINDOW_ACTIVATE_WHEN_SHOWN
 SDL_WINDOW_ALLOW_TOPMOST
@@ -4430,6 +4442,7 @@ Texture format must be NV12, NV21, or P010
 Texture format must be YV12, IYUV, I444, I0FL, or I4FL
 Texture format not supported
 Texture framebuffer was incomplete
+Texture framebuffer was incomplete (0x%X)
 Texture has no default usage mode!
 Texture is not currently available
 Texture isn't palettized format
@@ -4495,7 +4508,6 @@ Unable to create tray entry: allocation failure!
 Unable to create tray menu: allocation failure!
 Unable to create tray submenu: allocation failure!
 Unable to create tray: %s
-Unable to create tray: no SNI support!
 Unable to create tray: unable to get connection!
 Unable to create tray: unable to register object path!
 Unable to create tray: unable to register status notifier item!
@@ -4626,8 +4638,6 @@ VK_KHR_get_memory_requirements2
 VK_KHR_get_physical_device_properties2
 VK_KHR_maintenance1
 VK_KHR_maintenance2
-VK_KHR_portability_enumeration
-VK_KHR_portability_subset
 VK_KHR_sampler_ycbcr_conversion
 VK_KHR_surface
 VK_KHR_swapchain
@@ -4703,6 +4713,7 @@ WM_TRANSIENT_FOR
 Wacom Serial IDs
 Wacom Tool Type
 Wake
+WebGPU is not supported.
 White X: %f\n
 White Y: %f\n
 Width: %d mm\n
@@ -5476,6 +5487,8 @@ folder
 fopen
 fopen64
 force
+fork
+fork() failed: %s
 format
 fprintf
 frame_count
@@ -5558,7 +5571,6 @@ glEnd
 glFinish
 glFramebufferTexture2D
 glFramebufferTexture2DEXT
-glFramebufferTexture2DEXT() failed
 glGenBuffers
 glGenFramebuffers
 glGenFramebuffersEXT
@@ -6432,6 +6444,7 @@ type='signal', interface='org.freedesktop.Notifications',member='NotificationClo
 type='signal', interface='org.freedesktop.portal.Notification',member='ActionInvoked'
 type='signal', interface='org.freedesktop.portal.Settings',member='SettingChanged', arg0='org.freedesktop.appearance',arg1='color-scheme'
 type='signal',interface='%s'
+type='signal',sender='org.freedesktop.DBus',interface='org.freedesktop.DBus',member='NameOwnerChanged',arg0='org.kde.StatusNotifierWatcher'
 u_matrix
 u_offset
 u_palette
@@ -6542,7 +6555,6 @@ version
 vertical-text
 vertices
 verystrict
-vfork
 video
 video4linux
 video_output

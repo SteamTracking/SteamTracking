@@ -79,7 +79,7 @@ function DownloadFile( publishFileID, revision, manifestid )
         }
         else
         {
-            ShowAlertDialog( 'Error', 'Unable to download file: ' + response.message );
+            ShowAlertDialog( 'Error', 'Unable to download file: ' + V_EscapeHTML( response.message ) );
         }
     });
 }
@@ -511,7 +511,7 @@ function ValidateUserPaymentInfo( baseURL )
 					var json = jqXHR.responseJSON;
 					if ( json.hasOwnProperty( "msg" ) )
 					{
-						ShowAlertDialog( 'Error', json.msg );
+						ShowAlertDialog( 'Error', V_EscapeHTML( json.msg ) );
 					}
 					else
 					{

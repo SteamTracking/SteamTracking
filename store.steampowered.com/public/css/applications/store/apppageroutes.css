@@ -36,30 +36,6 @@ textarea.WKhffzvaq2A- {
   max-width: 100%;
   max-height: 100%;
 }
-.vNNhEahPBA0- {
-  background-color: var(--separator-color, var(--color-text-body-description));
-}
-.vNNhEahPBA0-[aria-orientation="horizontal"] {
-  width: var(--separator-length);
-  height: 1px;
-  min-height: 1px;
-}
-.vNNhEahPBA0-[aria-orientation="vertical"] {
-  height: var(--separator-length);
-  width: 1px;
-}
-.cG3Bl0aMLsI- {
-  --separator-length: var(--spacing-4);
-}
-.sTGfTmWlAtM- {
-  --separator-length: var(--spacing-6);
-}
-.SaUen44WwpY- {
-  --separator-length: var(--spacing-9);
-}
-.KZc7C2EnUyw- {
-  --separator-length: 100%;
-}
 .wlnXL0IxOx4- td,
 .wlnXL0IxOx4- th {
   text-align: start;
@@ -2937,8 +2913,8 @@ button.DialogButton.yRMbWy4dNRQ- {
   text-transform: uppercase;
   color: #fff;
   letter-spacing: 0.5px;
-  padding-top: var(--gpSpace-Gutter);
-  border-top: 1px solid #54748c66;
+  border-top: var(--section-divider, 1px solid #54748c66);
+  padding-top: var(--section-divider-space, var(--gpSpace-Gutter));
   margin-bottom: 8px;
   font-size: 12px;
   font-weight: 700;
@@ -3076,6 +3052,9 @@ button.DialogButton.yRMbWy4dNRQ- {
   font: var(--gpText-BodyMedium);
   color: var(--gpStoreLighterGrey);
 }
+.eyp3cr59EVQ- {
+  display: inline;
+}
 .r5OVdMU7fys- {
   color: var(--gpColor-Blue);
 }
@@ -3085,15 +3064,17 @@ button.DialogButton.yRMbWy4dNRQ- {
   line-height: 1.5em;
 }
 .wdWA8dz-mvE- + .wdWA8dz-mvE- {
+  --section-divider: initial;
+  --section-divider-space: initial;
   margin-top: 20px;
 }
 .wdWA8dz-mvE- .IMHXUoHv-T8- {
   text-transform: uppercase;
   color: #fff;
   letter-spacing: 0.5px;
-  padding-top: var(--gpSpace-Gutter);
+  border-top: var(--section-divider, 1px solid #54748c66);
+  padding-top: var(--section-divider-space, var(--gpSpace-Gutter));
   background-image: none;
-  border-top: 1px solid #54748c66;
   margin-bottom: 8px;
   font-size: 12px;
   font-weight: 700;
@@ -4325,6 +4306,23 @@ button.DialogButton.yRMbWy4dNRQ- {
 }
 .-QoCTiqpxhg- {
   transform: rotate(180deg);
+}
+html.GamepadMode .tckfqK5z-Ds- textarea {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-size: var(--font-size);
+  line-height: var(--line-height);
+}
+html.GamepadMode .tckfqK5z-Ds- textarea:hover {
+  background-color: var(--bg-color-hover);
+}
+html.GamepadMode .tckfqK5z-Ds- textarea:focus {
+  background-color: var(--bg-color-focus);
+  color: var(--text-color);
+}
+.vNwsitESdvw- {
+  font-size: var(--text-size-3);
+  line-height: var(--line-height-3);
 }
 ._5Tz45s7G-GY- {
   padding-top: 8px;

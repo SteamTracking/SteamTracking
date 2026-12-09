@@ -2072,7 +2072,8 @@ var _ = new _(`FocusNavigationMovement`),
         this.m_bMounted &&
           _.BFocusWithin() &&
           (_(
-            !this.m_ActiveChild && this.BFocusWithin(),
+            (!this.m_ActiveChild || this.m_ActiveChild == _) &&
+              this.BFocusWithin(),
             `Invalid focus state in AddChild`,
           ),
           this.SetActiveChild(this.m_rgChildren.length - 1)));

@@ -6,22 +6,22 @@ import { It as t, M as n, dt as r } from "./chunk~01cfc309bf.js";
 import { n as i, r as a, t as o } from "./chunk~2cd73352d8.js";
 import { t as s } from "./chunk~cfd048ddd7.js";
 import {
-  Da as c,
-  Hb as l,
-  Ia as u,
-  Oa as d,
-  Sa as f,
-  Ui as p,
-  Vb as m,
-  fa as h,
-  ix as g,
-  nd as _,
-  od as v,
-  rd as y,
-  sx as b,
-  xa as x,
-  ya as S,
-  zS as C,
+  $u as c,
+  Da as l,
+  Ea as u,
+  FS as d,
+  Fa as f,
+  Hi as p,
+  Lb as m,
+  Rb as h,
+  ba as g,
+  da as _,
+  ed as v,
+  ex as y,
+  rd as b,
+  rx as x,
+  va as S,
+  xa as C,
 } from "./main.js";
 import { n as w, t as T } from "./chunk~d598a62c27.js";
 var E = e(t(), 1),
@@ -122,9 +122,9 @@ function R() {
 }
 function z(e) {
   let { href: t, ...n } = e,
-    r = v();
+    r = b();
   return (
-    t?.startsWith(b.STORE_BASE_URL) && (t = _(r, t)),
+    t?.startsWith(x.STORE_BASE_URL) && (t = c(r, t)),
     (0, F.jsx)(s, {
       href: t,
       color: `dull-11`,
@@ -135,23 +135,23 @@ function z(e) {
   );
 }
 function B(e) {
-  let t = u();
+  let t = f();
   return t === `initial` || t === `sm`
     ? null
     : (0, F.jsx)(`footer`, {
         className: (0, D.default)(M, e.className),
-        children: (0, F.jsxs)(d, {
+        children: (0, F.jsxs)(l, {
           className: N,
           children: [
-            (0, F.jsxs)(c, {
+            (0, F.jsxs)(u, {
               align: `center`,
               justify: `between`,
               children: [
                 (0, F.jsx)(z, {
-                  href: b.STORE_BASE_URL,
+                  href: x.STORE_BASE_URL,
                   children: (0, F.jsx)(I, {}),
                 }),
-                (0, F.jsxs)(d, {
+                (0, F.jsxs)(l, {
                   className: P,
                   children: [
                     (0, F.jsx)(z, {
@@ -160,27 +160,27 @@ function B(e) {
                     }),
                     `\xA0 | \xA0`,
                     (0, F.jsx)(z, {
-                      href: b.STORE_BASE_URL + `about`,
+                      href: x.STORE_BASE_URL + `about`,
                       children: `关于蒸汽平台`,
                     }),
                     `\xA0 | \xA0`,
                     (0, F.jsx)(z, {
-                      href: b.STORE_BASE_URL + `steam_refunds`,
+                      href: x.STORE_BASE_URL + `steam_refunds`,
                       children: `退款政策`,
                     }),
                     `\xA0 | \xA0`,
                     (0, F.jsx)(z, {
-                      href: b.STORE_BASE_URL + `subscriber_agreement`,
+                      href: x.STORE_BASE_URL + `subscriber_agreement`,
                       children: `软件许可服务协议`,
                     }),
                     `\xA0 | \xA0`,
                     (0, F.jsx)(z, {
-                      href: b.STORE_BASE_URL + `privacy_agreement`,
+                      href: x.STORE_BASE_URL + `privacy_agreement`,
                       children: `个人信息保护政策`,
                     }),
                     `\xA0 | \xA0`,
                     (0, F.jsx)(z, {
-                      href: b.STORE_BASE_URL + `data_outbound`,
+                      href: x.STORE_BASE_URL + `data_outbound`,
                       children: `个人信息出境告知书`,
                     }),
                     `\xA0 | \xA0`,
@@ -204,11 +204,11 @@ function B(e) {
               ],
             }),
             (0, F.jsx)(`hr`, {}),
-            (0, F.jsxs)(c, {
+            (0, F.jsxs)(u, {
               align: `center`,
               justify: `between`,
               children: [
-                (0, F.jsxs)(c, {
+                (0, F.jsxs)(u, {
                   gap: `2`,
                   children: [
                     (0, F.jsx)(z, {
@@ -221,23 +221,23 @@ function B(e) {
                     }),
                   ],
                 }),
-                (0, F.jsxs)(c, {
+                (0, F.jsxs)(u, {
                   gap: `5`,
                   children: [
                     (0, F.jsx)(o, {
                       hoverContent: (0, F.jsx)(`img`, {
                         alt: ``,
                         src:
-                          b.STORE_CDN_URL +
+                          x.STORE_CDN_URL +
                           `public/shared/images/footer/Weibo-QR.png?v=2`,
                       }),
-                      children: (0, F.jsxs)(c, {
+                      children: (0, F.jsxs)(u, {
                         align: `center`,
                         children: [
                           (0, F.jsx)(`img`, {
                             alt: `微博`,
                             src:
-                              b.STORE_CDN_URL +
+                              x.STORE_CDN_URL +
                               `public/shared/images/footer/weibo_logo.svg?v=1`,
                           }),
                           (0, F.jsx)(S, { children: `微博` }),
@@ -248,16 +248,16 @@ function B(e) {
                       hoverContent: (0, F.jsx)(`img`, {
                         alt: ``,
                         src:
-                          b.STORE_CDN_URL +
+                          x.STORE_CDN_URL +
                           `public/shared/images/footer/WeChat-QR.png?v=2`,
                       }),
-                      children: (0, F.jsxs)(c, {
+                      children: (0, F.jsxs)(u, {
                         align: `center`,
                         children: [
                           (0, F.jsx)(`img`, {
                             alt: `微信`,
                             src:
-                              b.STORE_CDN_URL +
+                              x.STORE_CDN_URL +
                               `public/shared/images/footer/wechat_logo.svg?v=1`,
                           }),
                           (0, F.jsx)(S, { children: `微信` }),
@@ -268,12 +268,12 @@ function B(e) {
                 }),
               ],
             }),
-            (0, F.jsxs)(c, {
+            (0, F.jsxs)(u, {
               align: `center`,
               justify: `between`,
               marginTop: `5`,
               children: [
-                (0, F.jsxs)(d, {
+                (0, F.jsxs)(l, {
                   children: [
                     `© `,
                     new Date().getFullYear(),
@@ -282,7 +282,7 @@ function B(e) {
                     `所有商标均属于其在美国或其他国家的拥有者。`,
                   ],
                 }),
-                (0, F.jsxs)(d, {
+                (0, F.jsxs)(l, {
                   children: [
                     `© 完美世界征奇(上海)多媒体科技有限公司 版权所有。`,
                     (0, F.jsx)(`br`, {}),
@@ -374,7 +374,7 @@ var V = {};
 async function H(e) {
   if (V[e]) return await V[e]();
 }
-var U = l(H);
+var U = h(H);
 function W() {
   return (0, F.jsxs)(`svg`, {
     xmlns: `http://www.w3.org/2000/svg`,
@@ -498,7 +498,7 @@ function Y() {
   });
 }
 function X(e) {
-  return (0, F.jsx)(c, { direction: `column`, gap: `4`, ...e });
+  return (0, F.jsx)(u, { direction: `column`, gap: `4`, ...e });
 }
 function Z(e) {
   return (0, F.jsx)(a, {
@@ -511,9 +511,9 @@ function Z(e) {
 }
 function Q(e) {
   let { href: t, ...n } = e,
-    r = v();
+    r = b();
   return (
-    t?.startsWith(b.STORE_BASE_URL) && (t = _(r, t)),
+    t?.startsWith(x.STORE_BASE_URL) && (t = c(r, t)),
     (0, F.jsx)(s, {
       href: t,
       color: `dull-11`,
@@ -524,19 +524,19 @@ function Q(e) {
   );
 }
 function $() {
-  let e = u();
-  return (0, F.jsxs)(c, {
+  let e = f();
+  return (0, F.jsxs)(u, {
     gridArea: `main`,
     direction: `column`,
     gap: `5`,
     align: `start`,
     children: [
-      (0, F.jsxs)(c, {
+      (0, F.jsxs)(u, {
         gap: `6`,
         align: `center`,
         children: [
           (0, F.jsx)(Q, {
-            href: b.STORE_BASE_URL,
+            href: x.STORE_BASE_URL,
             children: (0, F.jsx)(W, {}),
           }),
           (0, F.jsx)(Q, {
@@ -549,11 +549,11 @@ function $() {
         as: `p`,
         size: `1`,
         className: k,
-        children: h(
+        children: _(
           U.Localize(`#footer_legal_notice`, new Date().getFullYear()),
         ),
       }),
-      (0, F.jsxs)(c, {
+      (0, F.jsxs)(u, {
         gap: `6`,
         align: `center`,
         className: A,
@@ -576,17 +576,17 @@ function $() {
           }),
         ],
       }),
-      (0, F.jsxs)(c, {
+      (0, F.jsxs)(u, {
         gap: `5`,
         children: [
           e === `initial` &&
-            !b.IN_MOBILE_WEBVIEW &&
-            (0, F.jsx)(f, {
-              href: b.STORE_BASE_URL + `mobile/`,
+            !x.IN_MOBILE_WEBVIEW &&
+            (0, F.jsx)(C, {
+              href: x.STORE_BASE_URL + `mobile/`,
               children: U.Localize(`#footer_link_get_mobile_apps`),
             }),
           T() &&
-            (0, F.jsx)(x, {
+            (0, F.jsx)(g, {
               color: `dull`,
               onClick: w,
               children: U.Localize(`#footer_view_mobile_website`),
@@ -629,23 +629,23 @@ function ee(e) {
                 children: U.Localize(`#footer_link_header_steam`),
               }),
               (0, F.jsx)(Q, {
-                href: b.STORE_BASE_URL + `about/`,
+                href: x.STORE_BASE_URL + `about/`,
                 children: U.Localize(`#footer_link_about_steam`),
               }),
               (0, F.jsx)(Q, {
-                href: b.STORE_BASE_URL + `subscriber_agreement/`,
+                href: x.STORE_BASE_URL + `subscriber_agreement/`,
                 children: U.Localize(`#footer_link_steam_ssa`),
               }),
               (0, F.jsx)(Q, {
-                href: b.PARTNER_BASE_URL,
+                href: x.PARTNER_BASE_URL,
                 children: U.Localize(`#footer_link_steamworks`),
               }),
               (0, F.jsx)(Q, {
-                href: b.PARTNER_BASE_URL + `steamdirect`,
+                href: x.PARTNER_BASE_URL + `steamdirect`,
                 children: U.Localize(`#footer_link_steam_distribution`),
               }),
               (0, F.jsx)(Q, {
-                href: b.STORE_BASE_URL + `digitalgiftcards/`,
+                href: x.STORE_BASE_URL + `digitalgiftcards/`,
                 children: U.Localize(`#footer_link_gift_cards`),
               }),
             ],
@@ -665,11 +665,11 @@ function ee(e) {
                 children: U.Localize(`#footer_link_jobs`),
               }),
               (0, F.jsx)(Q, {
-                href: b.STORE_BASE_URL + `hardware/`,
+                href: x.STORE_BASE_URL + `hardware/`,
                 children: U.Localize(`#footer_link_hardware`),
               }),
               (0, F.jsx)(Q, {
-                href: b.STORE_BASE_URL + `hardware_recycling/`,
+                href: x.STORE_BASE_URL + `hardware_recycling/`,
                 children: U.Localize(`#footer_link_recycling`),
               }),
             ],
@@ -681,7 +681,7 @@ function ee(e) {
                 children: U.Localize(`#footer_link_header_legal`),
               }),
               (0, F.jsx)(Q, {
-                href: b.STORE_BASE_URL + `privacy_agreement/`,
+                href: x.STORE_BASE_URL + `privacy_agreement/`,
                 children: U.Localize(`#footer_link_privacy`),
               }),
               (0, F.jsx)(Q, {
@@ -689,15 +689,15 @@ function ee(e) {
                 children: U.Localize(`#footer_link_accessibility`),
               }),
               (0, F.jsx)(Q, {
-                href: b.STORE_BASE_URL + `legal/`,
+                href: x.STORE_BASE_URL + `legal/`,
                 children: U.Localize(`#footer_link_notices_and_policies`),
               }),
               (0, F.jsx)(Q, {
-                href: b.STORE_BASE_URL + `account/cookiepreferences/`,
+                href: x.STORE_BASE_URL + `account/cookiepreferences/`,
                 children: U.Localize(`#footer_link_cookies`),
               }),
               (0, F.jsx)(Q, {
-                href: b.STORE_BASE_URL + `steam_refunds/`,
+                href: x.STORE_BASE_URL + `steam_refunds/`,
                 children: U.Localize(`#footer_link_refunds`),
               }),
             ],
@@ -709,19 +709,19 @@ function ee(e) {
                 children: U.Localize(`#footer_link_header_more`),
               }),
               (0, F.jsx)(Q, {
-                href: b.STORE_BASE_URL + `about/`,
+                href: x.STORE_BASE_URL + `about/`,
                 children: U.Localize(`#footer_link_get_steam`),
               }),
               (0, F.jsx)(Q, {
-                href: b.STORE_BASE_URL + `mobile/`,
+                href: x.STORE_BASE_URL + `mobile/`,
                 children: U.Localize(`#footer_link_get_mobile_apps`),
               }),
               (0, F.jsx)(Q, {
-                href: b.HELP_BASE_URL,
+                href: x.HELP_BASE_URL,
                 children: U.Localize(`#footer_link_get_support`),
               }),
               (0, F.jsx)(Q, {
-                href: b.STORE_BASE_URL + `account/`,
+                href: x.STORE_BASE_URL + `account/`,
                 children: U.Localize(`#footer_link_my_account`),
               }),
             ],
@@ -732,8 +732,8 @@ function ee(e) {
   );
 }
 function te(e) {
-  if (g()) return null;
-  let t = C(b.EREALM) ? (0, F.jsx)(B, { ...e }) : (0, F.jsx)(ee, { ...e });
-  return (0, F.jsx)(y, { controller: `footer`, method: `footer`, children: t });
+  if (y()) return null;
+  let t = d(x.EREALM) ? (0, F.jsx)(B, { ...e }) : (0, F.jsx)(ee, { ...e });
+  return (0, F.jsx)(v, { controller: `footer`, method: `footer`, children: t });
 }
 export { te as GlobalFooter };

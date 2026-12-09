@@ -15,7 +15,6 @@ var _ = `suuwCJznXS8-`,
   _ = `gwjlwW1LUMg-`,
   _ = `YJubucvqj5U-`,
   _ = `_2WFQauzr4Wk-`,
-  _ = `w1DznW6A1RU-`,
   _ = _(),
   _ = -1,
   _ = parseInt(_),
@@ -182,10 +181,8 @@ function _(_) {
   return _
     ? (0, _.jsx)(_, {
         href: _,
-        className: _(_, `btnv6_grey_black btn_medium`),
-        children: (0, _.jsx)(`span`, {
-          children: _(`#StoreApp_SeeAll`),
-        }),
+        minWidth: `max-content`,
+        children: _(`#StoreApp_SeeAll`),
       })
     : void 0;
 }

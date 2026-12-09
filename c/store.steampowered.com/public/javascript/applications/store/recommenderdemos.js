@@ -22,6 +22,8 @@ var _ = _(_()),
   _ = `_7oh7BX88TCE-`,
   _ = `yhi-3P9hR2Y-`,
   _ = `CkYKLkUv3Us-`,
+  _ = `j1a3E4uLIGM-`,
+  _ = `C-q4MxHJ97w-`,
   _ = `pnpXcQv8pmY-`,
   _ = `c3fxHWQQlC0-`,
   _ = `eVV46lLoBq0-`,
@@ -32,12 +34,20 @@ var _ = _(_()),
   _ = `RXgTvW-0muA-`,
   _ = `OZS99odXDBw-`,
   _ = `JnaKPJOaNwY-`,
-  _ = _(),
-  _ = (_) => {
+  _ = _();
+function _(_) {
+  return _.flScore === void 0
+    ? _.fWeight
+      ? `${(_.fWeight * 100).toFixed(2)}%`
+      : ``
+    : `Score ${_.flScore.toFixed(3)}`;
+}
+var _ = (_) => {
     let _ = _(_.nAppID),
       _ = _(_),
       _ = _(_),
-      { data: _ } = _(_);
+      _ = !!_.price || !!_.bIsFree,
+      { data: _ } = _(_ ? void 0 : _);
     if (!_.data || !_.data) return null;
     let _ = _(_.data, `header`);
     return (0, _.jsxs)(`div`, {
@@ -55,11 +65,11 @@ var _ = _(_()),
           children: [
             (0, _.jsx)(`div`, {
               className: _,
-              children: _.fWeight ? `${(_.fWeight * 100).toFixed(2)}%` : ``,
+              children: _(_),
             }),
             (0, _.jsx)(_, {
-              purchaseOption: _,
-              bIsFree: !!_.data.is_free,
+              purchaseOption: _.price ?? _,
+              bIsFree: _.bIsFree ?? !!_.data.is_free,
             }),
           ],
         }),
@@ -413,8 +423,103 @@ var _ = _(_()),
             switches: _,
           }),
         }),
+        _.children,
       ],
     });
+  };
+function _(_) {
+  let [_, _] = _.useState(void 0);
+  return (
+    _.useEffect(() => {
+      (_(void 0),
+        (async () => {
+          let _ = {
+            accountid: _,
+          };
+          try {
+            let _ = await _.default.get(
+              `${_.STORE_BASE_URL}recommenderdemos/getrecommendeddiscounts`,
+              {
+                params: _,
+                timeout: 1e4,
+              },
+            );
+            _(_.data);
+          } catch (_) {
+            console.error(`Error fetching data`, _);
+          }
+        })());
+    }, [_]),
+    _
+  );
+}
+function _(_) {
+  return _.length ? _.reduce((_, _) => _ + _.base_score, 0) / _.length : 0;
+}
+function _(_) {
+  let _ = [`Country: ${_.country_code ?? ``}`],
+    _ = [
+      [`Full`, _.full],
+      [`Mini`, _.mini],
+      [`Extra`, _.extra],
+    ];
+  for (let [_, _] of _)
+    (_.push(``, `${_} (score, reasons)`),
+      _?.forEach((_, _) =>
+        _.push(
+          `  ${_ + 1}. ${_.name} (${_.appid})  ${_.score.toFixed(3)}  ${_.reasons.join(`, `)}`,
+        ),
+      ));
+  for (let _ of _.reason_lists ?? [])
+    (_.push(
+      ``,
+      `${_.reason} reason list (base score), average ${_(_.apps).toFixed(3)}`,
+    ),
+      _.apps.forEach((_, _) =>
+        _.push(
+          `  ${_ + 1}. ${_.name} (${_.appid})  ${_.base_score.toFixed(3)}`,
+        ),
+      ));
+  return _.join(`
+`);
+}
+var _ = (_) => {
+    let { data: _ } = _;
+    return _?.error
+      ? (0, _.jsx)(`div`, {
+          className: _,
+          children: _.error,
+        })
+      : _
+        ? (0, _.jsxs)(_.Fragment, {
+            children: [
+              (0, _.jsxs)(`details`, {
+                className: _,
+                children: [
+                  (0, _.jsx)(`summary`, {
+                    children: `Picks, with scores and reasons (before the carousel drops apps it can't draw and tops up from the reason lists)`,
+                  }),
+                  (0, _.jsx)(`pre`, {
+                    className: _,
+                    children: _(_),
+                  }),
+                ],
+              }),
+              (0, _.jsxs)(`details`, {
+                className: _,
+                children: [
+                  (0, _.jsx)(`summary`, {
+                    children: `Full response, with debug apps`,
+                  }),
+                  (0, _.jsx)(`pre`, {
+                    className: _,
+                    children: JSON.stringify(_.response, null, 2),
+                  }),
+                ],
+              }),
+            ],
+          })
+        : null;
   },
   _ = {
     Wishlist: `#RecommenderDemos_DiscountReason_Wishlist`,
@@ -434,79 +539,61 @@ function _(_) {
   return _ ? _(_) : _;
 }
 var _ = (_) => {
-    let [_, _] = _.useState(void 0),
-      [_, _] = _.useState(void 0);
-    return (
-      _.useEffect(() => {
-        (async () => {
-          let _ = {
-            accountid: _.nAccountID,
-          };
-          try {
-            let _ = await _.default.get(
-              `${_.STORE_BASE_URL}recommenderdemos/getdiscountreasons`,
-              {
-                params: _,
-                timeout: 1e4,
-              },
-            );
-            (_(_.data.reason_lists), _(_.data.error));
-          } catch (_) {
-            console.error(`Error fetching data`, _);
-          }
-        })();
-      }, [_.nAccountID]),
-      (0, _.jsxs)(`div`, {
-        className: _,
-        children: [
+    let { data: _ } = _;
+    return (0, _.jsxs)(`div`, {
+      className: _,
+      children: [
+        (0, _.jsx)(`div`, {
+          className: _,
+          children: _(`#RecommenderDemos_DiscountReasons`),
+        }),
+        (0, _.jsx)(`div`, {
+          className: _,
+          children: _(`#RecommenderDemos_DiscountReasons_Desc`),
+        }),
+        _?.error &&
           (0, _.jsx)(`div`, {
-            className: _,
-            children: _(`#RecommenderDemos_DiscountReasons`),
+            className: `CsfvVIa26qA-`,
+            children: _.error,
           }),
-          (0, _.jsx)(`div`, {
-            className: _,
-            children: _(`#RecommenderDemos_DiscountReasons_Desc`),
-          }),
-          _ &&
-            (0, _.jsx)(`div`, {
-              className: `CsfvVIa26qA-`,
-              children: _,
-            }),
-          _?.map((_) =>
-            (0, _.jsxs)(
-              `div`,
-              {
-                className: _,
-                children: [
-                  (0, _.jsx)(`div`, {
-                    className: _,
-                    children: _(_.reason),
-                  }),
-                  (0, _.jsx)(_, {
-                    children: _.appids.map((_) =>
-                      (0, _.jsx)(
-                        _,
-                        {
-                          nAppID: _,
-                        },
-                        _,
-                      ),
+        _?.reason_lists?.map((_) =>
+          (0, _.jsxs)(
+            `div`,
+            {
+              className: _,
+              children: [
+                (0, _.jsx)(`div`, {
+                  className: _,
+                  children: `${_(_.reason)} - Average score ${_(_.apps).toFixed(3)}`,
+                }),
+                (0, _.jsx)(_, {
+                  children: _.apps.map((_) =>
+                    (0, _.jsx)(
+                      _,
+                      {
+                        nAppID: _.appid,
+                        flScore: _.base_score,
+                        price: _.price,
+                        bIsFree: _.is_free,
+                      },
+                      _.appid,
                     ),
-                  }),
-                ],
-              },
-              _.reason,
-            ),
+                  ),
+                }),
+              ],
+            },
+            _.reason,
           ),
-        ],
-      })
-    );
+        ),
+      ],
+    });
   },
   _ = () => {
     let [_, _] = _.useState(!1),
       [_, _] = _.useState(0),
       [_, _] = _.useState(``),
-      [_, _] = _.useState(!0);
+      [_, _] = _.useState(!0),
+      _ = _(_);
     return _.logged_in
       ? (0, _.jsx)(_, {
           controller: `recommenderdemos`,
@@ -608,6 +695,9 @@ var _ = (_) => {
                 switches: _,
                 strTitle: _(`#RecommenderDemos_DiscountsNoScheduled`),
                 strSubtitle: _(`#RecommenderDemos_DiscountsNoScheduled_Desc`),
+                children: (0, _.jsx)(_, {
+                  data: _,
+                }),
               }),
               (0, _.jsx)(_, {
                 switches: _,
@@ -615,7 +705,7 @@ var _ = (_) => {
                 strSubtitle: _(`#RecommenderDemos_DiscountsAnonymous_Desc`),
               }),
               (0, _.jsx)(_, {
-                nAccountID: _,
+                data: _,
               }),
               (0, _.jsx)(_, {
                 nAccountID: _,

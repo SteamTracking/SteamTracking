@@ -18,6 +18,9 @@ message CStoreRecommendations_GetLiveSales_Response_Sale {
 message CStoreRecommendations_GetPackagePurchaseRecommendations_Request {
 	optional int32 count = 1;
 	repeated .StoreItemID additional_source_items = 2;
+	optional bool short_term = 3;
+	optional bool on_sale_only = 4;
+	optional .StoreBrowseContext context = 5;
 }
 
 message CStoreRecommendations_GetPackagePurchaseRecommendations_Response {
@@ -32,6 +35,9 @@ message CStoreRecommendations_GetPackagePurchaseRecommendations_Response_Recomme
 message CStoreRecommendations_GetPackagePurchaseRecommendationsForItems_Request {
 	optional int32 count = 1;
 	repeated .StoreItemID item_ids = 2;
+	optional bool short_term = 3;
+	optional bool on_sale_only = 4;
+	optional .StoreBrowseContext context = 5;
 }
 
 message CStoreRecommendations_GetPackagePurchaseRecommendationsForItems_Response {

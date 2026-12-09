@@ -434,16 +434,25 @@ var _ = class {
           }
         } catch (_) {
           let _ = _(_);
-          _.errorCode != 52 &&
-            console.error(
-              `LoadAdjacentPartnerEvents hit error on appid:` +
-                _ +
-                ` clanAccount:` +
-                (_ ? _.GetAccountID() : 0) +
-                ` ` +
-                _.strErrorMsg,
-              _,
-            );
+          _.errorCode == 42
+            ? console.warn(
+                `LoadAdjacentPartnerEvents found no group for appid:` +
+                  _ +
+                  ` clanAccount:` +
+                  (_ ? _.GetAccountID() : 0) +
+                  ` ` +
+                  _.strErrorMsg,
+              )
+            : _.errorCode != 52 &&
+              console.error(
+                `LoadAdjacentPartnerEvents hit error on appid:` +
+                  _ +
+                  ` clanAccount:` +
+                  (_ ? _.GetAccountID() : 0) +
+                  ` ` +
+                  _.strErrorMsg,
+                _,
+              );
         }
       } else {
         let _ = this.m_mapAdjacentAnnouncementGIDs.get(_),

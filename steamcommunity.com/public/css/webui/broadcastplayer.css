@@ -6121,6 +6121,9 @@ iframe.eEhfnGythD0- {
 .MUbRKQFMT7E- .SliderBody {
   background: #000;
 }
+.MUbRKQFMT7E-.ScrollSnapCarousel > div {
+  flex: 0 0 100%;
+}
 .MUbRKQFMT7E- .carousel__inner-slide,
 .MUbRKQFMT7E- .carousel__inner-slide > div {
   height: 100%;
@@ -7322,13 +7325,15 @@ html:not(.GamepadMode) .gxh8RxFKhr8-.ZONqp3dzTMI- {
 @media screen and (width >= 940px) {
   html:not(.GamepadMode) .gxh8RxFKhr8- .oztjxXYIBAk-.CDF-2WDX3lg- {
     align-self: stretch;
+    container-type: size;
   }
   html:not(.GamepadMode) .gxh8RxFKhr8- .oztjxXYIBAk-.CDF-2WDX3lg- img {
-    aspect-ratio: auto;
-    object-fit: cover;
-    height: 100%;
+    width: min(100cqw, 100cqh);
+    height: min(100cqw, 100cqh);
+    margin-inline: auto;
     position: absolute;
-    inset: 0;
+    inset-block-start: 0;
+    inset-inline: 0;
   }
 }
 .X4LW9zxgdTo- {

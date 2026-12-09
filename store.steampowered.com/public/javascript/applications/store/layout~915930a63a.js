@@ -3,7 +3,7 @@
 
 import { o as e } from "./chunk~f025431ab0.js";
 import { It as t, dt as n } from "./chunk~01cfc309bf.js";
-import { Gc as r, Rc as i, ix as a } from "./main.js";
+import { Fc as r, Hc as i, ex as a } from "./main.js";
 var o = e(t()),
   s = `ebvruITp5l4-`,
   c = `lpZBduTm0mM-`,
@@ -65,7 +65,7 @@ var d = n(),
         style: j,
         ...M
       } = e,
-      N = i(
+      N = r(
         w(`padding-left`, l || o || a),
         w(`padding-top`, u || s || a),
         w(`padding-right`, c || o || a),
@@ -91,12 +91,12 @@ var d = n(),
       F = { className: N, style: P, ref: t, ...M };
     return n
       ? (0, d.jsx)(n, { ...F })
-      : (0, d.jsx)(r, { className: N, style: P, ref: t, ...M });
+      : (0, d.jsx)(i, { className: N, style: P, ref: t, ...M });
   }),
   p = (0, o.forwardRef)(function (e, t) {
     let {
         children: n,
-        style: i,
+        style: r,
         spacing: a,
         horizontalSpacing: c,
         verticalSpacing: l,
@@ -107,10 +107,10 @@ var d = n(),
       g = v(),
       _ = g.spacing[E(c || a || `none`)],
       y = g.spacing[E(l || a || `none`)];
-    return (0, d.jsx)(r, {
+    return (0, d.jsx)(i, {
       "flow-children": p,
       ref: t,
-      style: { ...(i || {}), marginTop: h(-y) },
+      style: { ...(r || {}), marginTop: h(-y) },
       ...m,
       children: (0, d.jsx)(`div`, {
         style: { marginInlineStart: h(-_) },
@@ -131,7 +131,7 @@ var d = n(),
   m = (0, o.forwardRef)(function (e, t) {
     let { spacing: n, itemClassName: a, children: s, className: l, ...u } = e,
       p = o.Children.count(s);
-    return (0, d.jsx)(r, {
+    return (0, d.jsx)(i, {
       "flow-children": `column`,
       ref: t,
       className: l,
@@ -141,7 +141,7 @@ var d = n(),
           ? null
           : (0, d.jsx)(f, {
               paddingBottom: t === p - 1 ? void 0 : n,
-              className: i(a, c),
+              className: r(a, c),
               children: e,
             }),
       ),
@@ -231,7 +231,7 @@ function O(e) {
   return e.children(D());
 }
 function k(e) {
-  return (0, d.jsx)(f, { component: r, ...e });
+  return (0, d.jsx)(f, { component: i, ...e });
 }
 export {
   k as a,

@@ -20,6 +20,8 @@ import {
   _,
   _,
   _,
+  _,
+  _,
 } from "./chunk~01cfc309bf.js";
 import {
   _,
@@ -284,9 +286,10 @@ import {
   _,
   _,
   _,
+  _,
+  _,
 } from "./chunk~3f4314f3b4.js";
 import { _, _, _, _, _ } from "./chunk~6eb508043a.js";
-import { _, _, _, _, _, _, _, _ } from "./chunk~437071091c.js";
 import { _ } from "./chunk~e53a8c8667.js";
 import { _, _, _ } from "./chunk~6e8a72cfb5.js";
 import { _ } from "./chunk~5412a9f1de.js";
@@ -294,6 +297,7 @@ import { _, _, _ } from "./chunk~018ae802ee.js";
 import { _ } from "./chunk~91ffd0567f.js";
 import { _ } from "./chunk~c17e16859d.js";
 import { _ } from "./chunk~eefd71512b.js";
+import { _, _, _, _, _, _, _ } from "./chunk~437071091c.js";
 import { _, _, _, _, _, _ } from "./chunk~05a38bc848.js";
 import { _, _, _, _, _, _, _ } from "./chunk~77ea210942.js";
 import { _, _, _, _, _, _, _, _, _, _, _, _ } from "./chunk~21cdc464a1.js";
@@ -2098,6 +2102,79 @@ function _({ fnOnSetDirty: _, section: _, property: _, color: _ }) {
     });
   };
 }
+var _;
+async function _() {
+  return ((_ ||= _(new _(_.WEBAPI_BASE_URL))), _.GetServiceTransport());
+}
+function _(_) {
+  return _.InitFromClanID(_, _.EUNIVERSE).ConvertTo64BitString();
+}
+function _(_, _) {
+  return {
+    queryKey: [`CreatorHomeLists`, _, _],
+    queryFn: async () => {
+      let _ = await _.GetLists(await _(), {
+        steamid: _(_),
+        count: 100,
+      });
+      return _.BSuccess()
+        ? (_.Body().toObject().list_details ?? []).filter(
+            (_) => _ || _.list_state != 0,
+          )
+        : null;
+    },
+    enabled: _ > 0,
+  };
+}
+function _(_, _) {
+  return _(_(_, _)).data;
+}
+function _(_, _) {
+  return {
+    queryKey: [`CreatorHomeListDetails`, _, _],
+    queryFn: async () => {
+      let _ = await _.GetListDetails(await _(), {
+        steamid: _(_),
+        listid: _,
+      });
+      return _.BSuccess() ? (_.Body().toObject().list_details ?? null) : null;
+    },
+    enabled: _ > 0 && !!_,
+  };
+}
+function _(_, _, _) {
+  return {
+    queryKey: [`GetCreatorHomeListAppsQuery`, _, _, _],
+    queryFn: async () => {
+      let _ = await _.GetDevPageListApps(await _(), {
+        clan_account_id: _,
+        listid: _,
+        ignore_dlc: _ || void 0,
+      });
+      if (_.GetEResult() != 1)
+        throw Error(
+          `Error from GetCreatorHomeListAppsQuery: ${_.GetEResult()}`,
+        );
+      return (_.Body().toObject().apps ?? [])
+        .sort((_, _) => (_.sort_order ?? 0) - (_.sort_order ?? 0))
+        .map((_) => _.appid ?? 0)
+        .filter((_) => _ > 0);
+    },
+    enabled: _ > 0 && !!_,
+  };
+}
+function _(_) {
+  return [...new Set(_.flatMap((_) => _ ?? []))];
+}
+function _(_, _) {
+  let _ = _({
+    queries: _.map((_) => _(_, _)),
+  });
+  return _.some((_) => _.isLoading) ? null : _(_.map((_) => _.data));
+}
+async function _(_, _, _) {
+  return _(await Promise.all(_.map((_) => _.fetchQuery(_(_, _)))));
+}
 function _(_) {
   let {
       _: _,
@@ -2999,6 +3076,210 @@ var _ = `terminal`,
   _ = `questdoor_`,
   _ = [
     {
+      label: `#Sale_BrowserSortOption_NewAndTrending`,
+      flavor: `newandtrending`,
+      tooltip: `#Sale_BrowserSortOption_NewAndTrending_ttip`,
+    },
+    {
+      label: `#Sale_BrowserSortOption_TopWishlisted`,
+      flavor: `topwishlisted`,
+      tooltip: `#Sale_BrowserSortOption_TopWishlisted_ttip`,
+    },
+    {
+      label: `#Sale_BrowserSortOption_TrendingWishlisted`,
+      flavor: `trendingwishlisted`,
+      tooltip: `#Sale_BrowserSortOption_TrendingWishlisted_ttip`,
+    },
+    {
+      label: `#Sale_BrowserSortOption_PopularUpcoming`,
+      flavor: `popularcomingsoon`,
+      tooltip: `#Sale_BrowserSortOption_PopularUpcoming_ttip`,
+    },
+    {
+      label: `#Sale_BrowserSortOption_MostPlayedDemo`,
+      flavor: `mostplayeddemo`,
+      tooltip: `#Sale_BrowserSortOption_MostPlayedDemo_ttip`,
+    },
+    {
+      label: `#Sale_BrowserSortOption_DailyActiveUserDemo`,
+      flavor: `dailyactiveuserdemo`,
+      tooltip: `#Sale_BrowserSortOption_DailyActiveUserDemo_ttip`,
+    },
+    {
+      label: `#Sale_BrowserSortOption_PlayedNowDemo`,
+      flavor: `playednowdemo`,
+      tooltip: `#Sale_BrowserSortOption_PlayedNowDemo_ttip`,
+    },
+    {
+      label: `#Sale_BrowserSortOption_RecentlyReleased`,
+      flavor: `recentlyreleased`,
+      tooltip: `#Sale_BrowserSortOption_RecentlyReleased_ttip`,
+    },
+    {
+      label: `#Sale_BrowserSortOption_PopularPurchased`,
+      flavor: `popularpurchased`,
+      tooltip: `#Sale_BrowserSortOption_PopularPurchased_ttip`,
+    },
+    {
+      label: `#Sale_BrowserSortOption_PopularPurchasedDiscounted`,
+      flavor: `popularpurchaseddiscounted`,
+      tooltip: `#Sale_BrowserSortOption_PopularPurchasedDiscounted_ttip`,
+    },
+    {
+      label: `#Sale_BrowserSortOption_Discounted`,
+      flavor: `discounted`,
+      tooltip: `#Sale_BrowserSortOption_Discounted_ttip`,
+    },
+    {
+      label: `#Sale_BrowserSortOption_Price`,
+      flavor: `price`,
+      tooltip: `#Sale_BrowserSortOption_Price_ttip`,
+    },
+    {
+      label: `#Sale_BrowserSortOption_All`,
+      flavor: `all`,
+      tooltip: `#Sale_BrowserSortOption_All_ttip`,
+    },
+    {
+      label: `#Sale_BrowserSortOption_TrendingFree`,
+      flavor: `trendingfree`,
+      tooltip: `#Sale_BrowserSortOption_TrendingFree_ttip`,
+    },
+    {
+      label: `#Sale_BrowserSortOption_ContentHub_NewAndTrending`,
+      flavor: `contenthub_newandtrending`,
+      tooltip: `#Sale_BrowserSortOption_ContentHub_NewAndTrending_ttip`,
+    },
+    {
+      label: `#Sale_BrowserSortOption_ContentHub_TopSellers`,
+      flavor: `contenthub_topsellers`,
+      tooltip: `#Sale_BrowserSortOption_ContentHub_TopSellers_ttip`,
+    },
+    {
+      label: `#Sale_BrowserSortOption_ContentHub_Popular`,
+      flavor: `contenthub_popular`,
+      tooltip: `#Sale_BrowserSortOption_ContentHub_Popular_ttip`,
+    },
+    {
+      label: `#Sale_BrowserSortOption_ContentHub_TopRated`,
+      flavor: `contenthub_toprated`,
+      tooltip: `#Sale_BrowserSortOption_ContentHub_TopRated_ttip`,
+    },
+    {
+      label: `#Sale_BrowserSortOption_ContentHub_Upcoming`,
+      flavor: `contenthub_upcoming`,
+      tooltip: `#Sale_BrowserSortOption_ContentHub_Upcoming_ttip`,
+    },
+    {
+      label: `#Sale_BrowserSortOption_ContentHub_All`,
+      flavor: `contenthub_all`,
+      tooltip: `#Sale_BrowserSortOption_ContentHub_All_ttip`,
+    },
+    {
+      label: `#Sale_BrowserSortOption_TrendingFree`,
+      flavor: `contenthub_trendingfree`,
+      tooltip: `#Sale_BrowserSortOption_TrendingFree_ttip`,
+    },
+    {
+      label: `#Sale_BrowserSortOption_AllReleased`,
+      flavor: `all_released`,
+      tooltip: `#Sale_BrowserSortOption_AllReleased_ttip`,
+    },
+    {
+      label: `#Sale_BrowserSortOption_AllUpcoming`,
+      flavor: `all_upcoming`,
+      tooltip: `#Sale_BrowserSortOption_AllUpcoming_ttip`,
+    },
+  ],
+  _ =
+    `search.newandtrending.topwishlisted.trendingwishlisted.popularcomingsoon.mostplayeddemo.dailyactiveuserdemo.playednowdemo.recentlyreleased.popularpurchased.popularpurchaseddiscounted.discounted.price.contenthub_newandtrending.contenthub_topsellers.contenthub_popular.contenthub_toprated.contenthub_upcoming.contenthub_all.all.trendingfree.contenthub_trendingfree.ml_wishlist_recommender.ml_playtime_recommender.all_released.all_upcoming`.split(
+      `.`,
+    ),
+  _ = new Set([
+    `search`,
+    `topwishlisted`,
+    `trendingwishlisted`,
+    `popularcomingsoon`,
+    `mostplayeddemo`,
+    `dailyactiveuserdemo`,
+    `playednowdemo`,
+    `contenthub_upcoming`,
+    `contenthub_all`,
+    `ml_wishlist_recommender`,
+    `all`,
+    `all_upcoming`,
+  ]);
+function _(_) {
+  return typeof _ == `string` && _.includes(_);
+}
+var _ = [`contenthub_topsellers`, `contenthub_popular`, `contenthub_toprated`],
+  _ = [
+    `contenthub_newandtrending`,
+    `contenthub_topsellers`,
+    `contenthub_popular`,
+    `contenthub_toprated`,
+    `contenthub_upcoming`,
+    `contenthub_all`,
+  ];
+function _(_, _, _) {
+  return _ && !_ ? !0 : _ && _ ? _.indexOf(_) == -1 : _.indexOf(_) == -1;
+}
+function _(_, _) {
+  return _ == null || _ == null || !_(_)
+    ? !0
+    : _.reverse_show_on_tabs
+      ? !(!_.show_on_tabs || _.show_on_tabs.includes(_))
+      : !!(_.show_on_tabs && _.show_on_tabs.includes(_));
+}
+function _(_) {
+  return _.template_tab_id ?? _.unique_id;
+}
+function _(_) {
+  return _(_, `[Feature] Adult Only Sexual Content`);
+}
+function _(_) {
+  return _(_, `[Feature] Coming Soon`);
+}
+function _(_, _) {
+  if (_?.sale_tag_filter?.clauses?.length == 1) {
+    let _ = _.sale_tag_filter.clauses[0];
+    return (
+      _.type === `Must have` && _.or_tags.length === 1 && _.or_tags[0] === _
+    );
+  }
+  return !1;
+}
+function _(_) {
+  return !!(
+    _.show_on_tabs &&
+    _.show_on_tabs.length > 0 &&
+    !_.diable_tab_id_filtering
+  );
+}
+function _(_, _) {
+  return !_(_) || !_ || _.length == 0
+    ? _?.map((_) => _.unique_id) || []
+    : _.reverse_show_on_tabs
+      ? _.filter(
+          (_) => _.show_on_tabs && !_.show_on_tabs.includes(_.unique_id),
+        ).map((_) => _.unique_id)
+      : (_.show_on_tabs ?? []);
+}
+function _(_, _) {
+  return _.show_deck_compability_details ||
+    _.display_hw_compatibility_details == 1 ||
+    _?.BFilterRequiresSteamDeckVerifiedOrPlayable()
+    ? 1
+    : _.display_hw_compatibility_details == 4 ||
+        _?.BFilterRequiresSteamFrameVerifiedOrPlayable()
+      ? 4
+      : _.display_hw_compatibility_details == 3 ||
+          _?.BFilterRequiresSteamMachineVerifiedOrPlayable()
+        ? 3
+        : 0;
+}
+var _ = [
+    {
       nOptInTagID: 9,
       rgChildren: [
         {
@@ -3635,60 +3916,6 @@ function _(_, _, _) {
       rgSubexpressions: [_(_, _), _(_, _)],
     };
 }
-function _(_, _) {
-  return _ == null || _ == null || !_(_)
-    ? !0
-    : _.reverse_show_on_tabs
-      ? !(!_.show_on_tabs || _.show_on_tabs.includes(_))
-      : !!(_.show_on_tabs && _.show_on_tabs.includes(_));
-}
-function _(_) {
-  return _.template_tab_id ?? _.unique_id;
-}
-function _(_) {
-  return _(_, `[Feature] Adult Only Sexual Content`);
-}
-function _(_) {
-  return _(_, `[Feature] Coming Soon`);
-}
-function _(_, _) {
-  if (_?.sale_tag_filter?.clauses?.length == 1) {
-    let _ = _.sale_tag_filter.clauses[0];
-    return (
-      _.type === `Must have` && _.or_tags.length === 1 && _.or_tags[0] === _
-    );
-  }
-  return !1;
-}
-function _(_) {
-  return !!(
-    _.show_on_tabs &&
-    _.show_on_tabs.length > 0 &&
-    !_.diable_tab_id_filtering
-  );
-}
-function _(_, _) {
-  return !_(_) || !_ || _.length == 0
-    ? _?.map((_) => _.unique_id) || []
-    : _.reverse_show_on_tabs
-      ? _.filter(
-          (_) => _.show_on_tabs && !_.show_on_tabs.includes(_.unique_id),
-        ).map((_) => _.unique_id)
-      : (_.show_on_tabs ?? []);
-}
-function _(_, _) {
-  return _.show_deck_compability_details ||
-    _.display_hw_compatibility_details == 1 ||
-    _?.BFilterRequiresSteamDeckVerifiedOrPlayable()
-    ? 1
-    : _.display_hw_compatibility_details == 4 ||
-        _?.BFilterRequiresSteamFrameVerifiedOrPlayable()
-      ? 4
-      : _.display_hw_compatibility_details == 3 ||
-          _?.BFilterRequiresSteamMachineVerifiedOrPlayable()
-        ? 3
-        : 0;
-}
 var _ = `livepreview_ready`,
   _ = `livepreview_unready`,
   _ = `livepreview_payload`,
@@ -3927,6 +4154,7 @@ var _ = (function (_) {
     (_.Auto = `Auto`),
     (_.Custom = `Custom`),
     (_.AppType = `AppType`),
+    (_.OptInAnswer = `OptInAnswer`),
     _
   );
 })({});
@@ -3940,7 +4168,7 @@ function _(_) {
 function _(_) {
   return _.replace(/^\[(.+)\]/, ``).trim();
 }
-function _(_, _, _) {
+function _(_, _, _, _) {
   let _ = {
     type: _.k_EStoreFilterClauseTypeAnd,
     rgSubexpressions: [],
@@ -3987,8 +4215,18 @@ function _(_, _, _) {
           console.error(`Could not find auto tag: ` + _);
           continue;
         }
-        let _ = _(_, _, _);
+        let _ = _(_, _, _, _);
         _ && _.push(_);
+      } else if (_ === `OptInAnswer`) {
+        if (!_) {
+          console.error(`Opt-in answer used on a sale without an opt-in: ` + _);
+          continue;
+        }
+        _.push({
+          type: _.k_EStoreFilterClauseTypeOptInRegistrationTag,
+          optin: _,
+          value: _(_),
+        });
       } else console.warn(`Sale tag not implemented for faceting: ` + _);
     }
     if (_.length === 0) return null;
@@ -5551,6 +5789,263 @@ function _(_) {
   });
 }
 function _(_) {
+  let { href: _, children: _, bAllowFocuseableAnchor: _, ..._ } = _;
+  return _.EREALM === _.k_ESteamRealmChina
+    ? (0, _.jsx)(`div`, {
+        ..._,
+        children: _,
+      })
+    : _
+      ? (0, _.jsx)(_, {
+          href: _,
+          ..._,
+          children: _,
+        })
+      : (0, _.jsx)(`a`, {
+          href: _,
+          ..._,
+          children: _,
+        });
+}
+function _(_) {
+  let {
+    strURL: _,
+    strName: _,
+    strAvatarURL: _,
+    nFollowers: _,
+    strCreatorType: _,
+    strTagLine: _,
+    strMemberListURL: _,
+    followButton: _,
+    bSmallFormat: _,
+    bMinimalDisplay: _,
+    bCompact: _,
+  } = _;
+  return (0, _.jsx)(_, {
+    feature: `salecreatorhome`,
+    children: (0, _.jsxs)(_, {
+      className: _(_, _ ? _ : _, _ ? _ : ``, _ ? _ : ``),
+      "flow-children": `row`,
+      children: [
+        !!_ &&
+          (0, _.jsx)(`span`, {
+            className: `SG9Xn5tF5a0-`,
+            children: _,
+          }),
+        (0, _.jsxs)(`div`, {
+          className: _,
+          children: [
+            (0, _.jsx)(`div`, {
+              className: _,
+              style: {
+                backgroundImage: `url(${_} )`,
+              },
+            }),
+            (0, _.jsxs)(`div`, {
+              className: _(_),
+              children: [
+                (0, _.jsxs)(`div`, {
+                  className: _,
+                  children: [
+                    (0, _.jsx)(_, {
+                      href: _(_),
+                      className: _,
+                      bAllowFocuseableAnchor: !0,
+                      children: (0, _.jsx)(`img`, {
+                        className: _(_, `Avatar_Trgt`),
+                        src: _,
+                        alt: ``,
+                      }),
+                    }),
+                    (0, _.jsxs)(`div`, {
+                      className: _(_, _),
+                      children: [
+                        (0, _.jsxs)(`div`, {
+                          className: _(_, _),
+                          children: [
+                            (0, _.jsx)(_, {
+                              href: _(_),
+                              className: _,
+                              children: _,
+                            }),
+                            !!_ &&
+                              (0, _.jsx)(`div`, {
+                                className: _(`_0UzWiVhBe8U-`, `ct7kvDppls0-`),
+                                children: _,
+                              }),
+                          ],
+                        }),
+                        (0, _.jsx)(`div`, {
+                          className: _({
+                            [_]: _,
+                            [_]: !_,
+                            [_]: !0,
+                          }),
+                          children: (0, _.jsxs)(`div`, {
+                            className: _(_),
+                            children: [
+                              _,
+                              (0, _.jsxs)(`div`, {
+                                className: _({
+                                  [_]: !0,
+                                }),
+                                children: [
+                                  (0, _.jsx)(`span`, {
+                                    children: _(`#CreatorHome_JustFollowers`),
+                                  }),
+                                  (0, _.jsx)(`span`, {
+                                    className: _,
+                                    children: _(_),
+                                  }),
+                                ],
+                              }),
+                            ],
+                          }),
+                        }),
+                      ],
+                    }),
+                  ],
+                }),
+                !!_ &&
+                  (0, _.jsx)(`a`, {
+                    href: _,
+                    target: `_blank`,
+                    rel: `noopener noreferrer`,
+                    className: `GEroszngeLM-`,
+                    children: _(`#ClanMembershipList`),
+                  }),
+              ],
+            }),
+          ],
+        }),
+      ],
+    }),
+  });
+}
+var _ = `p-tyLSrmD2U-`,
+  _ = `NR-tkW1IE-g-`,
+  _ = `miVVfTEhlLo-`;
+function _(_) {
+  let { data: _, isPending: _ } = _(
+    _
+      ? {
+          appid: _,
+        }
+      : void 0,
+  );
+  return _.useMemo(() => {
+    if (!_) return [];
+    if (!_) return _ ? void 0 : [];
+    let _ = [],
+      _ = new Set(),
+      _ = [
+        [`developer`, _(_.developers)],
+        [`publisher`, _(_.publishers)],
+        [`franchise`, _(_.franchises)],
+      ];
+    for (let [_, _] of _)
+      for (let _ of _)
+        _.has(_) ||
+          (_.add(_),
+          _.push({
+            appid: _,
+            name: ``,
+            clan_account_id: _,
+            type: _,
+          }));
+    return _;
+  }, [_, _, _]);
+}
+function _(_) {
+  let { rgCreators: _, renderCreator: _ } = _,
+    [_, _] = _.useState(0);
+  if (!_.length) return null;
+  if (_.length == 1)
+    return (0, _.jsx)(_.Fragment, {
+      children: _(_[0]),
+    });
+  let _ = _ % _.length;
+  return (0, _.jsxs)(`div`, {
+    className: _,
+    children: [
+      _(_[_]),
+      (0, _.jsx)(`div`, {
+        className: _,
+        children: _.map((_, _) =>
+          (0, _.jsx)(
+            _,
+            {
+              className: _,
+              onClick: () => _(_),
+              "aria-label": _(_.type),
+              children: (0, _.jsx)(_, {
+                bIsActive: _ == _,
+              }),
+            },
+            _.clan_account_id,
+          ),
+        ),
+      }),
+    ],
+  });
+}
+function _(_) {
+  let {
+      creatorID: _,
+      bSmallFormat: _,
+      bHideCreatorType: _,
+      bShowTagline: _,
+      bMinimalDisplay: _,
+      bCompact: _,
+    } = _,
+    { data: _ } = _(_.clan_account_id);
+  return _
+    ? (0, _.jsx)(_, {
+        strURL: _(_, _.type),
+        strName: _.name ?? ``,
+        strAvatarURL: _.avatar_url_full_size ?? ``,
+        nFollowers: _.followers ?? 0,
+        strCreatorType: _ ? void 0 : _(_.type),
+        strTagLine: _ ? _.tag_line_localized : void 0,
+        followButton: (0, _.jsx)(_, {
+          clanAccountID: _.clan_account_id,
+          followType: `creatorhome`,
+        }),
+        bSmallFormat: _,
+        bMinimalDisplay: _,
+        bCompact: _,
+      })
+    : null;
+}
+function _(_) {
+  let { appid: _, bSmallFormat: _, renderCreator: _ } = _,
+    _ = _(_);
+  return _
+    ? (0, _.jsx)(_, {
+        rgCreators: _,
+        renderCreator:
+          _ ??
+          ((_) =>
+            (0, _.jsx)(_, {
+              creatorID: _,
+              bSmallFormat: _,
+            })),
+      })
+    : (0, _.jsx)(`div`, {
+        className: _,
+        children: (0, _.jsx)(_, {}),
+      });
+}
+function _(_) {
+  switch (_) {
+    case `publisher`:
+      return _(`#CreatorHome_PublishedBy`);
+    case `franchise`:
+      return _(`#CreatorHome_InFranchise`);
+  }
+  return _(`#CreatorHome_DevelopedBy`);
+}
+function _(_) {
   let {
       _: _,
       bHidePrice: _,
@@ -5658,156 +6153,6 @@ function _(_) {
       }),
     ],
   });
-}
-var _ = [
-    {
-      label: `#Sale_BrowserSortOption_NewAndTrending`,
-      flavor: `newandtrending`,
-      tooltip: `#Sale_BrowserSortOption_NewAndTrending_ttip`,
-    },
-    {
-      label: `#Sale_BrowserSortOption_TopWishlisted`,
-      flavor: `topwishlisted`,
-      tooltip: `#Sale_BrowserSortOption_TopWishlisted_ttip`,
-    },
-    {
-      label: `#Sale_BrowserSortOption_TrendingWishlisted`,
-      flavor: `trendingwishlisted`,
-      tooltip: `#Sale_BrowserSortOption_TrendingWishlisted_ttip`,
-    },
-    {
-      label: `#Sale_BrowserSortOption_PopularUpcoming`,
-      flavor: `popularcomingsoon`,
-      tooltip: `#Sale_BrowserSortOption_PopularUpcoming_ttip`,
-    },
-    {
-      label: `#Sale_BrowserSortOption_MostPlayedDemo`,
-      flavor: `mostplayeddemo`,
-      tooltip: `#Sale_BrowserSortOption_MostPlayedDemo_ttip`,
-    },
-    {
-      label: `#Sale_BrowserSortOption_DailyActiveUserDemo`,
-      flavor: `dailyactiveuserdemo`,
-      tooltip: `#Sale_BrowserSortOption_DailyActiveUserDemo_ttip`,
-    },
-    {
-      label: `#Sale_BrowserSortOption_PlayedNowDemo`,
-      flavor: `playednowdemo`,
-      tooltip: `#Sale_BrowserSortOption_PlayedNowDemo_ttip`,
-    },
-    {
-      label: `#Sale_BrowserSortOption_RecentlyReleased`,
-      flavor: `recentlyreleased`,
-      tooltip: `#Sale_BrowserSortOption_RecentlyReleased_ttip`,
-    },
-    {
-      label: `#Sale_BrowserSortOption_PopularPurchased`,
-      flavor: `popularpurchased`,
-      tooltip: `#Sale_BrowserSortOption_PopularPurchased_ttip`,
-    },
-    {
-      label: `#Sale_BrowserSortOption_PopularPurchasedDiscounted`,
-      flavor: `popularpurchaseddiscounted`,
-      tooltip: `#Sale_BrowserSortOption_PopularPurchasedDiscounted_ttip`,
-    },
-    {
-      label: `#Sale_BrowserSortOption_Discounted`,
-      flavor: `discounted`,
-      tooltip: `#Sale_BrowserSortOption_Discounted_ttip`,
-    },
-    {
-      label: `#Sale_BrowserSortOption_Price`,
-      flavor: `price`,
-      tooltip: `#Sale_BrowserSortOption_Price_ttip`,
-    },
-    {
-      label: `#Sale_BrowserSortOption_All`,
-      flavor: `all`,
-      tooltip: `#Sale_BrowserSortOption_All_ttip`,
-    },
-    {
-      label: `#Sale_BrowserSortOption_TrendingFree`,
-      flavor: `trendingfree`,
-      tooltip: `#Sale_BrowserSortOption_TrendingFree_ttip`,
-    },
-    {
-      label: `#Sale_BrowserSortOption_ContentHub_NewAndTrending`,
-      flavor: `contenthub_newandtrending`,
-      tooltip: `#Sale_BrowserSortOption_ContentHub_NewAndTrending_ttip`,
-    },
-    {
-      label: `#Sale_BrowserSortOption_ContentHub_TopSellers`,
-      flavor: `contenthub_topsellers`,
-      tooltip: `#Sale_BrowserSortOption_ContentHub_TopSellers_ttip`,
-    },
-    {
-      label: `#Sale_BrowserSortOption_ContentHub_Popular`,
-      flavor: `contenthub_popular`,
-      tooltip: `#Sale_BrowserSortOption_ContentHub_Popular_ttip`,
-    },
-    {
-      label: `#Sale_BrowserSortOption_ContentHub_TopRated`,
-      flavor: `contenthub_toprated`,
-      tooltip: `#Sale_BrowserSortOption_ContentHub_TopRated_ttip`,
-    },
-    {
-      label: `#Sale_BrowserSortOption_ContentHub_Upcoming`,
-      flavor: `contenthub_upcoming`,
-      tooltip: `#Sale_BrowserSortOption_ContentHub_Upcoming_ttip`,
-    },
-    {
-      label: `#Sale_BrowserSortOption_ContentHub_All`,
-      flavor: `contenthub_all`,
-      tooltip: `#Sale_BrowserSortOption_ContentHub_All_ttip`,
-    },
-    {
-      label: `#Sale_BrowserSortOption_TrendingFree`,
-      flavor: `contenthub_trendingfree`,
-      tooltip: `#Sale_BrowserSortOption_TrendingFree_ttip`,
-    },
-    {
-      label: `#Sale_BrowserSortOption_AllReleased`,
-      flavor: `all_released`,
-      tooltip: `#Sale_BrowserSortOption_AllReleased_ttip`,
-    },
-    {
-      label: `#Sale_BrowserSortOption_AllUpcoming`,
-      flavor: `all_upcoming`,
-      tooltip: `#Sale_BrowserSortOption_AllUpcoming_ttip`,
-    },
-  ],
-  _ =
-    `search.newandtrending.topwishlisted.trendingwishlisted.popularcomingsoon.mostplayeddemo.dailyactiveuserdemo.playednowdemo.recentlyreleased.popularpurchased.popularpurchaseddiscounted.discounted.price.contenthub_newandtrending.contenthub_topsellers.contenthub_popular.contenthub_toprated.contenthub_upcoming.contenthub_all.all.trendingfree.contenthub_trendingfree.ml_wishlist_recommender.ml_playtime_recommender.all_released.all_upcoming`.split(
-      `.`,
-    ),
-  _ = new Set([
-    `search`,
-    `topwishlisted`,
-    `trendingwishlisted`,
-    `popularcomingsoon`,
-    `mostplayeddemo`,
-    `dailyactiveuserdemo`,
-    `playednowdemo`,
-    `contenthub_upcoming`,
-    `contenthub_all`,
-    `ml_wishlist_recommender`,
-    `all`,
-    `all_upcoming`,
-  ]);
-function _(_) {
-  return typeof _ == `string` && _.includes(_);
-}
-var _ = [`contenthub_topsellers`, `contenthub_popular`, `contenthub_toprated`],
-  _ = [
-    `contenthub_newandtrending`,
-    `contenthub_topsellers`,
-    `contenthub_popular`,
-    `contenthub_toprated`,
-    `contenthub_upcoming`,
-    `contenthub_all`,
-  ];
-function _(_, _, _) {
-  return _ && !_ ? !0 : _ && _ ? _.indexOf(_) == -1 : _.indexOf(_) == -1;
 }
 var _ = (function (_) {
     return (
@@ -6037,7 +6382,7 @@ function _(_, _) {
 }
 function _(_) {
   let { language: _, link: _ } = _,
-    _ = _(),
+    _ = _.EREALM === _.k_ESteamRealmChina,
     [_, _, _] = _(() => [
       _.GetWithFallback(_.localized_link_capsule, _),
       _ ? _.sc_url : _.url,
@@ -14447,6 +14792,10 @@ function _(_) {
       clauses: [],
     }
   );
+}
+function _(_) {
+  let _ = _.GetEventModel().jsondata;
+  return _.sale_opt_in_page_name || _.prune_list_optin_name;
 }
 function _(_) {
   let _ = _(_);
@@ -24777,7 +25126,9 @@ var _ = (_) => {
   }),
   _ = _((_) => {
     _._default = _().default;
-  })(),
+  }),
+  _ = _(),
+  _ = _(),
   _ = class _ {
     m_hubNames;
     m_promise;
@@ -26921,8 +27272,7 @@ var _ = `new_event_gid`,
     m_mapPrivateData = new Map();
     m_mapPrivateDataCallback = new Map();
     m_inflightRequests = new Map();
-    m_gidDirty = null;
-    m_clanAccountIDDirty = null;
+    m_dirty = null;
     GetPrivateData(_, _) {
       let _ = this.HandleNewEventGID(_);
       return (
@@ -26944,19 +27294,24 @@ var _ = `new_event_gid`,
       let _ = this.HandleNewEventGID(_),
         _ = this.GetPrivateData(_, _);
       if (!this.BIsEqual(_.jsonData, _)) {
-        if (this.m_gidDirty != null && _ != this.m_gidDirty) {
-          let _ = this.m_mapPrivateData.get(this.m_gidDirty),
-            _ = this.m_mapOriginalJSON.get(this.m_gidDirty),
-            _ = {
+        let _ = this.m_dirty;
+        if (_ && _ != _.gidClanEvent) {
+          let _ = this.m_mapPrivateData.get(_.gidClanEvent),
+            _ = this.m_mapOriginalJSON.get(_.gidClanEvent);
+          (_ &&
+            this.m_mapPrivateData.set(_.gidClanEvent, {
               ..._,
-              jsonData: _,
-            };
-          (this.m_mapPrivateData.set(this.m_gidDirty, _),
-            this.DispatchUpdate(this.m_clanAccountIDDirty, this.m_gidDirty));
+              jsonData: _ ?? {},
+            }),
+            this.DispatchUpdate(_.clanAccountID, _.gidClanEvent));
         }
         return (
           (_.jsonData = _),
-          _ && ((this.m_gidDirty = _), (this.m_clanAccountIDDirty = _)),
+          _ &&
+            (this.m_dirty = {
+              gidClanEvent: _,
+              clanAccountID: _,
+            }),
           this.DispatchUpdate(_, _),
           !0
         );
@@ -26971,23 +27326,25 @@ var _ = `new_event_gid`,
       return this.m_mapPrivateData.has(_);
     }
     BIsDirty() {
-      return !!this.m_gidDirty;
+      return !!this.m_dirty?.gidClanEvent;
     }
     BIsEventDirty(_) {
       let _ = this.HandleNewEventGID(_);
-      return this.m_gidDirty == _;
+      return this.m_dirty?.gidClanEvent == _;
     }
     DiscardChanges() {
-      if (this.m_gidDirty) {
-        let _ = this.m_clanAccountIDDirty,
-          _ = this.m_gidDirty;
-        ((this.m_clanAccountIDDirty = null), (this.m_gidDirty = null));
+      let _ = this.m_dirty;
+      if (_?.gidClanEvent) {
+        let _ = _.clanAccountID,
+          _ = _.gidClanEvent;
+        this.m_dirty = null;
         let _ = this.m_mapPrivateData.get(_),
           _ = this.m_mapOriginalJSON.get(_);
-        (this.m_mapPrivateData.set(_, {
-          ..._,
-          jsonData: _,
-        }),
+        (_ &&
+          this.m_mapPrivateData.set(_, {
+            ..._,
+            jsonData: _ ?? {},
+          }),
           this.DispatchUpdate(_, _));
       }
     }
@@ -27000,11 +27357,13 @@ var _ = `new_event_gid`,
       return _ == null || _ == null || _ == `` ? _ : _;
     }
     async LoadPrivateData(_, _) {
-      let _ = this.HandleNewEventGID(_);
+      let _ = this.HandleNewEventGID(_),
+        _ = this.m_inflightRequests.get(_);
       return (
-        this.m_inflightRequests.has(_) ||
-          this.m_inflightRequests.set(_, this.InternalLoadPrivateData(_, _)),
-        await this.m_inflightRequests.get(_)
+        _ ||
+          ((_ = this.InternalLoadPrivateData(_, _)),
+          this.m_inflightRequests.set(_, _)),
+        await _
       );
     }
     async InternalLoadPrivateData(_, _) {
@@ -27073,35 +27432,35 @@ var _ = `new_event_gid`,
       return null;
     }
     async SaveDirtyChanges(_) {
-      if (
-        (_(
-          _ != null && _ != null && _ != ``,
-          `CPartnerEventPrivateDataStore: GID not supplied.`,
-        ),
-        this.BIsDirty())
-      ) {
-        let _ = _.InitFromClanID(this.m_clanAccountIDDirty, _.EUNIVERSE),
-          _ = this.m_mapPrivateData.get(this.m_gidDirty).jsonData;
-        if (this.m_gidDirty == _ || this.m_gidDirty == _)
-          return (
-            this.m_gidDirty == _ &&
-              (this.m_mapOriginalJSON.set(_, {}),
-              this.m_mapPrivateData.set(_, this.m_mapPrivateData.get(_)),
-              this.m_mapPrivateData.delete(_)),
-            this.SavePrivateData(_, _, _)
-          );
+      _(
+        _ != null && _ != null && _ != ``,
+        `CPartnerEventPrivateDataStore: GID not supplied.`,
+      );
+      let _ = this.m_dirty;
+      if (_?.gidClanEvent) {
+        let _ = _.InitFromClanID(_.clanAccountID, _.EUNIVERSE),
+          _ = this.m_mapPrivateData.get(_.gidClanEvent)?.jsonData ?? {};
+        if (_.gidClanEvent == _ || _.gidClanEvent == _) {
+          if (_.gidClanEvent == _) {
+            this.m_mapOriginalJSON.set(_, {});
+            let _ = this.m_mapPrivateData.get(_);
+            (_ && this.m_mapPrivateData.set(_, _),
+              this.m_mapPrivateData.delete(_));
+          }
+          return this.SavePrivateData(_, _, _);
+        }
         console.warn(
           `CPartnerEventPrivateDataStore: Dirty not matching input GID:` +
             _ +
             ` ` +
-            this.m_gidDirty,
+            _.gidClanEvent,
         );
       } else
         console.warn(
           `CPartnerEventPrivateDataStore: Attempting to save private when not dirty: ` +
             _ +
             ` ` +
-            this.m_gidDirty,
+            _?.gidClanEvent,
         );
       return 1;
     }
@@ -27137,8 +27496,7 @@ var _ = `new_event_gid`,
           return (
             this.m_mapPrivateData.set(_, _),
             this.m_mapOriginalJSON.set(_, _),
-            (this.m_clanAccountIDDirty = null),
-            (this.m_gidDirty = null),
+            (this.m_dirty = null),
             this.DispatchUpdate(_.GetAccountID(), _),
             _.data.success
           );
@@ -27203,7 +27561,7 @@ function _(_, _) {
       if (!_.BLoaded(_, _)) {
         let _ = _.InitFromClanID(_, _.EUNIVERSE);
         _.LoadPrivateData(_, _).then((_) => {
-          (_(_), _(!1));
+          (_ && _(_), _(!1));
         });
       }
     }, [_, _, _]),
@@ -31618,34 +31976,113 @@ function _() {
 }
 var _ = `W1h-HVvj740-`,
   _ = `_1scrqu9PqmI-`,
-  _ = `EOZK-r1nqgU-`,
-  _ = [
-    `order`,
-    `section_type`,
-    `sub_type`,
-    `source`,
-    `unique_id`,
-    `label`,
-    `internal_title`,
-    `anchor`,
-    `tabs`,
-    `tab_count`,
-    `capsule_count`,
-    `event_count`,
-    `link_count`,
-    `itemdef_count`,
-    `requires_login`,
-    `smart_section`,
-    `carousel`,
-    `faceted_browsing`,
-    `dynamic_reveal`,
-    `reference`,
-    `hidden`,
-    `disabled`,
-    `gamepadui`,
-    `restrictions`,
-    `json_bytes`,
-  ];
+  _ = `EOZK-r1nqgU-`;
+function _(_) {
+  return {
+    is_ogg: !!_.is_ogg,
+    is_creator_home: !!_.is_creator_home,
+    is_curator: !!_.is_curator,
+    has_visible_store_page: !!_.has_visible_store_page,
+    has_rss_feed: !!_.has_rss_feed,
+    partner_events_enabled: !!_.partner_events_enabled,
+  };
+}
+function _(_) {
+  let { data: _, isPending: _ } = _(_.clanSteamID.GetAccountID());
+  return {
+    clanInfo: _,
+    bLoading: _,
+    bGameLock: _(_, _),
+  };
+}
+function _(_) {
+  let { clanInfo: _, bLoading: _ } = _(_.event),
+    _;
+  if (_) _ = `loading...`;
+  else if (!_) _ = `clan info not found`;
+  else {
+    let _ = Object.entries(_(_))
+      .filter(([, _]) => _)
+      .map(([_]) => _);
+    _ = _.length ? _.join(`, `) : `none`;
+  }
+  return (0, _.jsxs)(`div`, {
+    children: [`Clan Flags: `, _],
+  });
+}
+function _(_) {
+  let { event: _ } = _,
+    { bGameLock: _ } = _(_),
+    _ = _.BUsesContentHubForItemSource();
+  return !_ && !_
+    ? null
+    : (0, _.jsxs)(_.Fragment, {
+        children: [
+          _ &&
+            (0, _.jsxs)(`div`, {
+              className: `aS35LBDolfs-`,
+              children: [
+                (0, _.jsx)(`div`, {
+                  className: `e7aF39x9pJs-`,
+                  children: `Creator Home game lock is ON`,
+                }),
+                (0, _.jsx)(`div`, {
+                  children: `Items sections on this page only show games that belong to this Creator Home. Everything else is filtered out, smart sections included.`,
+                }),
+                (0, _.jsx)(`div`, {
+                  children:
+                    _.GetEventType() == 36
+                      ? `This is a Creator Home event, which is always game locked.`
+                      : `The group is a Creator Home and this event was created after the game lock cutoff (May 12, 2026).`,
+                }),
+              ],
+            }),
+          _ &&
+            (0, _.jsxs)(`div`, {
+              className: `aS35LBDolfs-`,
+              children: [
+                (0, _.jsx)(`div`, {
+                  className: `e7aF39x9pJs-`,
+                  children: `Items come from a content hub: owned games are hidden`,
+                }),
+                (0, _.jsx)(`div`, {
+                  children: `Every items section on this page drops games the user already owns, smart sections included.`,
+                }),
+                (0, _.jsx)(`div`, {
+                  children: `Review the Linked Item List setup, that is where the content hub setting is enabled.`,
+                }),
+              ],
+            }),
+        ],
+      });
+}
+var _ = [
+  `order`,
+  `section_type`,
+  `sub_type`,
+  `source`,
+  `unique_id`,
+  `label`,
+  `internal_title`,
+  `anchor`,
+  `tabs`,
+  `tab_count`,
+  `capsule_count`,
+  `event_count`,
+  `link_count`,
+  `itemdef_count`,
+  `requires_login`,
+  `smart_section`,
+  `carousel`,
+  `faceted_browsing`,
+  `dynamic_reveal`,
+  `reference`,
+  `hidden`,
+  `disabled`,
+  `gamepadui`,
+  `restrictions`,
+  `json_bytes`,
+];
 function _(_) {
   return _.section_type === `vo_internal`
     ? (_.internal_section_data?.internal_type ?? `(no internal type)`)
@@ -31748,6 +32185,7 @@ var _ = _((_) => {
     _ = _(_),
     _ = _(_),
     _ = _.filter((_) => _.source === `automatic`).length,
+    { clanInfo: _, bGameLock: _ } = _(_),
     _ = `salesections_` + (_.GetSaleVanity() || _.GID);
   return (0, _.jsx)(_, {
     title: `Sale Section Inventory`,
@@ -31773,6 +32211,9 @@ var _ = _((_) => {
                     event_type: _.GetEventType(),
                     event_type_name: _.GetEventTypeAsString(),
                     sale_vanity_id: _.jsondata.sale_vanity_id ?? ``,
+                    clan_flags: _ ? _(_) : null,
+                    creator_home_game_lock: _,
+                    content_hub_item_source: _.BUsesContentHubForItemSource(),
                   },
                   summary: {
                     section_count: _.length,
@@ -32017,6 +32458,9 @@ var _ = _((_) => {
       (0, _.jsxs)(`div`, {
         children: [
           (0, _.jsx)(_, {
+            event: _.GetEventModel(),
+          }),
+          (0, _.jsx)(_, {
             label: `collapse empty arrays`,
             checked: _,
             onChange: _,
@@ -32053,6 +32497,9 @@ var _ = _((_) => {
           }),
           (0, _.jsxs)(`div`, {
             children: [`Clan AccountID: `, _.GetClanSteamID().GetAccountID()],
+          }),
+          (0, _.jsx)(_, {
+            event: _.GetEventModel(),
           }),
           (0, _.jsx)(`div`, {
             children: _.BIsValid()
@@ -34733,16 +35180,16 @@ function _(_) {
 }
 function _(_) {
   let { editModel: _, saleSection: _ } = _,
-    { lists: _ } = _(_.GetClanAccountID(), !0),
+    _ = _(_.GetClanAccountID(), !0),
     [_] = _(() => [_.smart_section_creator_listid]),
     _ = _.useMemo(
       () =>
         _?.map((_) => ({
           label:
-            _.list_state() == 0
-              ? _(`#Sale_SmartSection_CreatorList_ListHidden`, _.title())
-              : _.title(),
-          data: _.listid(),
+            _.list_state == 0
+              ? _(`#Sale_SmartSection_CreatorList_ListHidden`, _.title)
+              : _.title,
+          data: _.listid,
         })),
       [_],
     );
@@ -35062,6 +35509,11 @@ function _(_, _) {
               label: `Discounts by reason`,
               tooltip: `Shows the apps on sale for one compelling discount related reason `,
             },
+            {
+              data: `category_playtime`,
+              label: `Games in a store category, mixing played and popular`,
+              tooltip: `Shows a shuffled mix of games with the chosen store category from the ENTIRE Steam catalog, not just this sale page. Half are the visitor's played games that meet the playtime settings, a fifth are their other played games, and the rest are the category's most popular games. When one group runs short, the others make up the difference. Signed out visitors see only popular games. Tab capsule lists don't apply.`,
+            },
             _ && {
               data: `contenthub_popular`,
               label: `Popular - Content Hub`,
@@ -35130,6 +35582,10 @@ function _(_) {
             (0, _.jsx)(_, {
               ..._,
             }),
+          _ === `category_playtime` &&
+            (0, _.jsx)(_, {
+              ..._,
+            }),
           _(_) &&
             (0, _.jsx)(_, {
               ..._,
@@ -35141,13 +35597,12 @@ function _(_) {
 function _(_) {
   let { editModel: _, saleSection: _ } = _,
     [_, _, _, _] = _(() => [
-      _.GetEventType(),
+      _.BUsesCreatorHomeSections(),
       _(_, !0),
       _(_),
       !!_.sale_tag_filter,
     ]),
     { nSectionIndex: _ } = _(_, _.GetEventModel()),
-    _ = _ == 36,
     _ = !_ && (_ !== `personalized_carousel` || _ == 0),
     _ = !_ && _ !== `personalized_carousel` && _ !== `nearby_recommended`;
   return (0, _.jsx)(_, {
@@ -35284,14 +35739,16 @@ function _(_) {
 }
 function _(_) {
   let { saleSection: _, editModel: _ } = _,
-    [_] = _(() => [_.smart_section_category || 1]),
+    [_] = _(() => [_.smart_section_category]),
     [_, _] = (0, _.useState)([]),
     _ = (0, _.useMemo)(
       () =>
-        _.map((_) => ({
-          label: _.name,
-          data: _.categoryid,
-        })),
+        [..._]
+          .sort((_, _) => _.name.localeCompare(_.name))
+          .map((_) => ({
+            label: _.name,
+            data: _.categoryid,
+          })),
       [_],
     ),
     _ = _(`SmartSectionTypeSelectionDropDown`);
@@ -35312,6 +35769,7 @@ function _(_) {
           strDropDownClassName: _,
           rgOptions: _,
           selectedOption: _,
+          strDefaultLabel: _(`#Sale_SelectCategory_Default`),
           onChange: (_) => {
             ((_.smart_section_category = Number(_.data)),
               _.SetDirty(_.jsondata_sales));
@@ -35327,9 +35785,61 @@ function _(_) {
 }
 function _(_) {
   let { saleSection: _, editModel: _ } = _,
+    [_, _] = _(() => [
+      _.smart_section_playtime_min_hours || ``,
+      _.smart_section_playtime_max_months_since_played || ``,
+    ]);
+  return (0, _.jsxs)(_.Fragment, {
+    children: [
+      (0, _.jsx)(_, {
+        ..._,
+      }),
+      (0, _.jsxs)(`div`, {
+        className: _,
+        children: [
+          (0, _.jsx)(_, {
+            type: `number`,
+            label: `Minimum hours played`,
+            tooltip: `The visitor's played games with at least this many hours, and within the months below, fill half the section. Their other played games fill a fifth. Empty means no minimum.`,
+            min: `1`,
+            value: _,
+            onChange: (_) => {
+              let _ = Number.parseInt(_.target.value);
+              ((_.smart_section_playtime_min_hours = _ > 0 ? _ : void 0),
+                _.SetDirty(_.jsondata_sales));
+            },
+          }),
+          (0, _.jsx)(_, {
+            type: `number`,
+            label: `Played within months`,
+            tooltip: `The visitor's played games last played within this many months, and with at least the hours above, fill half the section. Their other played games fill a fifth. A month is 31 days. Empty means no limit.`,
+            min: `1`,
+            value: _,
+            onChange: (_) => {
+              let _ = Number.parseInt(_.target.value);
+              ((_.smart_section_playtime_max_months_since_played =
+                _ > 0 ? _ : void 0),
+                _.SetDirty(_.jsondata_sales));
+            },
+          }),
+          (0, _.jsx)(_, {
+            valveOnly: !0,
+            editModel: _,
+            section: _,
+            varName: `smart_section_include_family_licenses`,
+            textToken: `Include family shared games?`,
+            ttipToken: `If checked, games the visitor has played through a Steam Family share count as their played games.`,
+          }),
+        ],
+      }),
+    ],
+  });
+}
+function _(_) {
+  let { saleSection: _, editModel: _ } = _,
     [_, _, _] = _(() => [
       _.smart_section_type,
-      _.GetEventType() == 36,
+      _.BUsesCreatorHomeSections(),
       _.GetEventModel().BUsesContentHubForItemSource(),
     ]),
     _ = _ ? `wishlist` : `linked_app_list`,
@@ -35788,8 +36298,11 @@ function _(_) {
     [_, _] = _.useState(_(_, !0)),
     [_, _, _] = _(),
     [_, _] = _.useState(!1),
-    [_, _, _] = _(() => [_.GetEventType(), _.capsules?.length || 0, _(_)]),
-    _ = _ == 36,
+    [_, _, _] = _(() => [
+      _.BUsesCreatorHomeSections(),
+      _.capsules?.length || 0,
+      _(_),
+    ]),
     _ = (_) => {
       (_(_),
         _(() => {
@@ -42366,8 +42879,8 @@ function _(_, _) {
 }
 function _(_, _) {
   let { data: _ } = _(_(_)),
-    _ = _(_, _ ?? ``);
-  return _ ? (_ ?? void 0) : _;
+    _ = _(_, _);
+  return _.length ? (_ ?? void 0) : _;
 }
 var _ = -1,
   _ = _((_) => {
@@ -43350,261 +43863,6 @@ function _(_) {
   );
 }
 function _(_) {
-  let { href: _, children: _, bAllowFocuseableAnchor: _, ..._ } = _;
-  return _.EREALM === _.k_ESteamRealmChina
-    ? (0, _.jsx)(`div`, {
-        ..._,
-        children: _,
-      })
-    : _
-      ? (0, _.jsx)(_, {
-          href: _,
-          ..._,
-          children: _,
-        })
-      : (0, _.jsx)(`a`, {
-          href: _,
-          ..._,
-          children: _,
-        });
-}
-function _(_) {
-  let {
-    strURL: _,
-    strName: _,
-    strAvatarURL: _,
-    nFollowers: _,
-    strCreatorType: _,
-    strTagLine: _,
-    strMemberListURL: _,
-    followButton: _,
-    bSmallFormat: _,
-    bMinimalDisplay: _,
-    bCompact: _,
-  } = _;
-  return (0, _.jsx)(_, {
-    feature: `salecreatorhome`,
-    children: (0, _.jsxs)(_, {
-      className: _(_, _ ? _ : _, _ ? _ : ``, _ ? _ : ``),
-      "flow-children": `row`,
-      children: [
-        !!_ &&
-          (0, _.jsx)(`span`, {
-            className: `SG9Xn5tF5a0-`,
-            children: _,
-          }),
-        (0, _.jsxs)(`div`, {
-          className: _,
-          children: [
-            (0, _.jsx)(`div`, {
-              className: _,
-              style: {
-                backgroundImage: `url(${_} )`,
-              },
-            }),
-            (0, _.jsxs)(`div`, {
-              className: _(_),
-              children: [
-                (0, _.jsxs)(`div`, {
-                  className: _,
-                  children: [
-                    (0, _.jsx)(_, {
-                      href: _(_),
-                      className: _,
-                      bAllowFocuseableAnchor: !0,
-                      children: (0, _.jsx)(`img`, {
-                        className: _(_, `Avatar_Trgt`),
-                        src: _,
-                        alt: ``,
-                      }),
-                    }),
-                    (0, _.jsxs)(`div`, {
-                      className: _(_, _),
-                      children: [
-                        (0, _.jsxs)(`div`, {
-                          className: _(_, _),
-                          children: [
-                            (0, _.jsx)(_, {
-                              href: _(_),
-                              className: _,
-                              children: _,
-                            }),
-                            !!_ &&
-                              (0, _.jsx)(`div`, {
-                                className: _(`_0UzWiVhBe8U-`, `ct7kvDppls0-`),
-                                children: _,
-                              }),
-                          ],
-                        }),
-                        (0, _.jsx)(`div`, {
-                          className: _({
-                            [_]: _,
-                            [_]: !_,
-                            [_]: !0,
-                          }),
-                          children: (0, _.jsxs)(`div`, {
-                            className: _(_),
-                            children: [
-                              _,
-                              (0, _.jsxs)(`div`, {
-                                className: _({
-                                  [_]: !0,
-                                }),
-                                children: [
-                                  (0, _.jsx)(`span`, {
-                                    children: _(`#CreatorHome_JustFollowers`),
-                                  }),
-                                  (0, _.jsx)(`span`, {
-                                    className: _,
-                                    children: _(_),
-                                  }),
-                                ],
-                              }),
-                            ],
-                          }),
-                        }),
-                      ],
-                    }),
-                  ],
-                }),
-                !!_ &&
-                  (0, _.jsx)(`a`, {
-                    href: _,
-                    target: `_blank`,
-                    rel: `noopener noreferrer`,
-                    className: `GEroszngeLM-`,
-                    children: _(`#ClanMembershipList`),
-                  }),
-              ],
-            }),
-          ],
-        }),
-      ],
-    }),
-  });
-}
-var _ = `p-tyLSrmD2U-`,
-  _ = `NR-tkW1IE-g-`,
-  _ = `miVVfTEhlLo-`;
-function _(_) {
-  let { data: _, isPending: _ } = _(
-    _
-      ? {
-          appid: _,
-        }
-      : void 0,
-  );
-  return _.useMemo(() => {
-    if (!_) return [];
-    if (!_) return _ ? void 0 : [];
-    let _ = [],
-      _ = new Set(),
-      _ = [
-        [`developer`, _(_.developers)],
-        [`publisher`, _(_.publishers)],
-        [`franchise`, _(_.franchises)],
-      ];
-    for (let [_, _] of _)
-      for (let _ of _)
-        _.has(_) ||
-          (_.add(_),
-          _.push({
-            appid: _,
-            name: ``,
-            clan_account_id: _,
-            type: _,
-          }));
-    return _;
-  }, [_, _, _]);
-}
-function _(_) {
-  let { rgCreators: _, renderCreator: _ } = _,
-    [_, _] = _.useState(0);
-  if (!_.length) return null;
-  if (_.length == 1)
-    return (0, _.jsx)(_.Fragment, {
-      children: _(_[0]),
-    });
-  let _ = _ % _.length;
-  return (0, _.jsxs)(`div`, {
-    className: _,
-    children: [
-      _(_[_]),
-      (0, _.jsx)(`div`, {
-        className: _,
-        children: _.map((_, _) =>
-          (0, _.jsx)(
-            _,
-            {
-              className: _,
-              onClick: () => _(_),
-              "aria-label": _(_.type),
-              children: (0, _.jsx)(_, {
-                bIsActive: _ == _,
-              }),
-            },
-            _.clan_account_id,
-          ),
-        ),
-      }),
-    ],
-  });
-}
-function _(_) {
-  let {
-      creatorID: _,
-      bSmallFormat: _,
-      bHideCreatorType: _,
-      bMinimalDisplay: _,
-      bCompact: _,
-    } = _,
-    { data: _ } = _(_.clan_account_id);
-  return _
-    ? (0, _.jsx)(_, {
-        strURL: _(_, _.type),
-        strName: _.name ?? ``,
-        strAvatarURL: _.avatar_url_full_size ?? ``,
-        nFollowers: _.followers ?? 0,
-        strCreatorType: _ ? void 0 : _(_.type),
-        followButton: (0, _.jsx)(_, {
-          clanAccountID: _.clan_account_id,
-          followType: `creatorhome`,
-        }),
-        bSmallFormat: _,
-        bMinimalDisplay: _,
-        bCompact: _,
-      })
-    : null;
-}
-function _(_) {
-  let { appid: _, bSmallFormat: _, renderCreator: _ } = _,
-    _ = _(_);
-  return _
-    ? (0, _.jsx)(_, {
-        rgCreators: _,
-        renderCreator:
-          _ ??
-          ((_) =>
-            (0, _.jsx)(_, {
-              creatorID: _,
-              bSmallFormat: _,
-            })),
-      })
-    : (0, _.jsx)(`div`, {
-        className: _,
-        children: (0, _.jsx)(_, {}),
-      });
-}
-function _(_) {
-  switch (_) {
-    case `publisher`:
-      return _(`#CreatorHome_PublishedBy`);
-    case `franchise`:
-      return _(`#CreatorHome_InFranchise`);
-  }
-  return _(`#CreatorHome_DevelopedBy`);
-}
-function _(_) {
   let {
       creatorID: _,
       bShowTagline: _,
@@ -43696,44 +43954,42 @@ var _ = `dYe9VMwheKM-`,
           className: _,
           children: _(`#Sale_Broadcast_TabLink`),
         });
-      if (!_.GetEventModel().BHasBroadcastEnabled())
-        return (0, _.jsxs)(_.Fragment, {
-          children: [
-            _,
-            (0, _.jsxs)(`div`, {
-              className: _,
+      return _.GetEventModel().BHasBroadcastEnabled()
+        ? this.BIsFirstBroadcastSaleSection()
+          ? (0, _.jsxs)(_.Fragment, {
               children: [
-                _(`#Sale_Broadcast_Disabled`),
-                (0, _.jsx)(_, {
-                  tooltip: _(`#Sale_Broadcast_Disabled_hint`),
+                (0, _.jsx)(`div`, {
+                  className: _,
+                  children: (0, _.jsx)(_, {
+                    onChange: this.OnShowOnlySaleWhiteListedBroadcasts,
+                    label: _(`#Sale_BroadcastOnlyWhiteListedInSale`),
+                    tooltip: _(`#Sale_BroadcastOnlyWhiteListedInSale_ttip`),
+                    checked:
+                      _.GetEventModel().jsondata
+                        .sale_only_whitelisted_broadcasts,
+                  }),
                 }),
+                _,
               ],
-            }),
-          ],
-        });
-      if (this.BIsFirstBroadcastSaleSection()) {
-        let _ = _.GetEventType() == 36;
-        return (0, _.jsxs)(_.Fragment, {
-          children: [
-            !_ &&
-              (0, _.jsx)(`div`, {
-                className: `_6X-CA8E4ynU-`,
-                children: (0, _.jsx)(_, {
-                  onChange: this.OnShowOnlySaleWhiteListedBroadcasts,
-                  label: _(`#Sale_BroadcastOnlyWhiteListedInSale`),
-                  tooltip: _(`#Sale_BroadcastOnlyWhiteListedInSale_ttip`),
-                  checked:
-                    _.GetEventModel().jsondata.sale_only_whitelisted_broadcasts,
-                }),
+            })
+          : (0, _.jsx)(`div`, {
+              className: _,
+              children: _(`#Sale_ShowingBroadcastElsewhere`),
+            })
+        : (0, _.jsxs)(_.Fragment, {
+            children: [
+              _,
+              (0, _.jsxs)(`div`, {
+                className: _,
+                children: [
+                  _(`#Sale_Broadcast_Disabled`),
+                  (0, _.jsx)(_, {
+                    tooltip: _(`#Sale_Broadcast_Disabled_hint`),
+                  }),
+                ],
               }),
-            _,
-          ],
-        });
-      }
-      return (0, _.jsx)(`div`, {
-        className: _,
-        children: _(`#Sale_ShowingBroadcastElsewhere`),
-      });
+            ],
+          });
     }
   };
 (_([_], _.prototype, `OnShowOnlySaleWhiteListedBroadcasts`, null),
@@ -49017,25 +49273,34 @@ function _(_) {
     ],
   });
 }
+var _ = class extends Error {
+  status;
+  constructor(_, _) {
+    (super(_), (this.status = _));
+  }
+};
 function _(_) {
   return _({
     queryKey: [`useOptInAnswers`, _],
     queryFn: async () => {
-      let _ = {
-        sessionid: _(),
-        optin_name: _,
-      };
-      return (
-        await _.default.get(
-          _.COMMUNITY_BASE_URL + `saleoptin/ajaxgetoptinanswers`,
+      let _ = new URLSearchParams({
+          sessionid: _(),
+          optin_name: _ ?? ``,
+        }),
+        _ = await fetch(
+          `${_.COMMUNITY_BASE_URL}saleoptin/ajaxgetoptinanswers?${_.toString()}`,
           {
-            params: _,
-            withCredentials: !0,
+            credentials: `include`,
           },
-        )
-      ).data.sections;
+        ),
+        _ = await _.json().catch(() => null);
+      if (!_._ || !_?.sections)
+        throw new _(_?.err_msg || `Request failed: ${_.status}`, _.status);
+      return _.sections;
     },
     enabled: !!_,
+    retry: (_, _) =>
+      _ < 3 && !(_ instanceof _ && _.status >= 400 && _.status < 500),
     staleTime: 1 / 0,
   });
 }
@@ -49101,7 +49366,7 @@ function _(_) {
       strOptIn: _,
       rgAnswerSections: _.data,
       bAnswersLoading: _.isLoading,
-      strAnswersError: _.error ? _(_.error).strErrorMsg : void 0,
+      strAnswersError: _.error?.message,
       eEditLanguage: _,
     },
     _ = _.find((_) => _.strClass === _)?.strLocToken;
@@ -54647,11 +54912,11 @@ function _(_) {
   let { editModel: _ } = _,
     _ = _(() => _.GetClanAccountID()),
     { creatorHome: _, isFetching: _ } = _(_),
-    { lists: _ } = _(_.GetClanAccountID(), !0);
+    _ = _(_.GetClanAccountID(), !0);
   if (_) return (0, _.jsx)(_, {});
   if (!_) return null;
   let _ = _.GetCreatorHomeURL(null) + `admin/lists_manage`,
-    _ = !!_?.some((_) => _.list_state() != 0);
+    _ = !!_?.some((_) => _.list_state != 0);
   return (0, _.jsxs)(`div`, {
     className: _,
     children: [
@@ -54684,7 +54949,7 @@ function _(_) {
                   {
                     list: _,
                   },
-                  _.listid(),
+                  _.listid,
                 ),
               ),
             }),
@@ -54700,10 +54965,8 @@ function _(_) {
 }
 function _(_) {
   let { list: _ } = _,
-    _ = _.list_state() == 0,
-    _ = _
-      ? _(`#Sale_SmartSection_CreatorList_ListHidden`, _.title())
-      : _.title();
+    _ = _.list_state == 0,
+    _ = _ ? _(`#Sale_SmartSection_CreatorList_ListHidden`, _.title) : _.title;
   return (0, _.jsx)(`li`, {
     className: _(_, _ ? _ : ``),
     children: _,
@@ -57009,52 +57272,56 @@ function _(_) {
       });
 }
 var _ = `_3Y6H--Cjshk-`,
-  _ = ``,
+  _ = `WukVMPKEHgA-`,
   _ = 8;
 function _(_) {
-  let { closeModal: _, clanAccountID: _, currentListID: _, onSelect: _ } = _,
-    { lists: _ } = _(_, !0),
+  return _.title || _(`#Sale_CreatorHomeListFilter_Untitled`);
+}
+function _(_) {
+  let { closeModal: _, clanAccountID: _, rgCurrentListIDs: _, onSelect: _ } = _,
+    _ = _(_, !0),
     { creatorHome: _ } = _(_),
     _ = _ ? _.GetCreatorHomeURL(null) + `admin/lists_manage` : void 0,
     _ = !!_?.length,
-    [_, _] = _.useState(_ ?? _),
+    [_, _] = _.useState(_),
     [_, _] = _.useState(``),
+    _ = _(_, []),
+    _ = _(_, _),
     _ = _.trim().toLowerCase(),
-    _ = _ ? _?.filter((_) => (_.title() ?? ``).toLowerCase().includes(_)) : _,
+    _ = _ ? _?.filter((_) => _(_).toLowerCase().includes(_)) : _,
     _ = !!_ && _.length >= _,
+    _ = (_, _) => {
+      _((_) => (_ ? [..._, _] : _.filter((_) => _ !== _)));
+    },
     _ = () => {
-      (_(_ === _ ? void 0 : _), _?.());
+      (_(_), _?.());
     },
     _ = (_) => {
       let _ =
-          _.list_state() == 0
-            ? _(`#Sale_CreatorHomeListFilter_ListUnlisted`, _.title())
-            : _.title(),
-        _ = _.apps().length;
+        _.list_state == 0
+          ? _(`#Sale_CreatorHomeListFilter_ListUnlisted`, _(_))
+          : _(_);
       return (0, _.jsxs)(_.Fragment, {
         children: [
           _,
-          (0, _.jsx)(`span`, {
-            className: _,
-            children: _(`#Sale_CreatorHomeListFilter_ListCount`, _, String(_)),
+          (0, _.jsx)(_, {
+            nCount: _.apps?.length ?? 0,
           }),
         ],
       });
     },
-    _ = (_, _) => {
-      let _ = `CreatorHomeListFilter_` + (_ || `none`);
+    _ = (_, _, _, _) => {
+      let _ = `CreatorHomeListFilter_` + _;
       return (0, _.jsxs)(
         `div`,
         {
           className: _(_, _),
           children: [
             (0, _.jsx)(`input`, {
-              type: `radio`,
-              name: `CreatorHomeListFilter`,
+              type: `checkbox`,
               _: _,
-              value: _,
-              checked: _ === _,
-              onChange: () => _(_),
+              checked: _,
+              onChange: (_) => _(_.target.checked),
             }),
             (0, _.jsx)(`label`, {
               htmlFor: _,
@@ -57068,7 +57335,7 @@ function _(_) {
       );
     };
   return (0, _.jsxs)(_, {
-    title: _(`#Sale_CreatorHomeListFilter_DialogTitle`),
+    title: _(`#Sale_CreatorHomeListFilter_DialogTitle_Lists`),
     onCancel: _,
     closeModal: _,
     bDisableBackgroundDismiss: !0,
@@ -57077,7 +57344,7 @@ function _(_) {
       (0, _.jsxs)(_, {
         children: [
           (0, _.jsx)(`div`, {
-            children: _(`#Sale_CreatorHomeListFilter_DialogDesc`),
+            children: _(`#Sale_CreatorHomeListFilter_DialogDesc_Lists`),
           }),
           (0, _.jsx)(`br`, {}),
           !_ &&
@@ -57088,6 +57355,25 @@ function _(_) {
           _ &&
             (0, _.jsxs)(_.Fragment, {
               children: [
+                _(
+                  `all`,
+                  (0, _.jsxs)(_.Fragment, {
+                    children: [
+                      _(`#Sale_CreatorHomeListFilter_AllApps`),
+                      _ &&
+                        (0, _.jsx)(_, {
+                          nCount: _.length,
+                        }),
+                    ],
+                  }),
+                  _.length === 0,
+                  () => _([]),
+                ),
+                _ &&
+                  (0, _.jsx)(`div`, {
+                    className: `RuEPcdhpMfQ-`,
+                    children: _(`#Sale_CreatorHomeListFilter_ListsHeader`),
+                  }),
                 _ &&
                   (0, _.jsx)(`div`, {
                     className: `RyovRNwUcHY-`,
@@ -57099,19 +57385,26 @@ function _(_) {
                       onChange: (_) => _(_.target.value),
                     }),
                   }),
-                (0, _.jsxs)(`div`, {
-                  className: `zZJUiEQCVzk-`,
-                  children: [
-                    _(_, _(`#Sale_CreatorHomeListFilter_None`)),
-                    _?.map((_) => _(_.listid(), _(_))),
-                    _ &&
-                      _?.length === 0 &&
-                      (0, _.jsx)(`div`, {
-                        className: `_15GGWdV8aQ8-`,
-                        children: _(`#Sale_CreatorHomeListFilter_NoMatches`),
-                      }),
-                  ],
-                }),
+                _ &&
+                  (0, _.jsxs)(`div`, {
+                    className: `zZJUiEQCVzk-`,
+                    children: [
+                      _?.map((_) =>
+                        _(
+                          _.listid ?? ``,
+                          _(_),
+                          _.includes(_.listid ?? ``),
+                          (_) => _(_.listid ?? ``, _),
+                        ),
+                      ),
+                      _ &&
+                        _?.length === 0 &&
+                        (0, _.jsx)(`div`, {
+                          className: `_15GGWdV8aQ8-`,
+                          children: _(`#Sale_CreatorHomeListFilter_NoMatches`),
+                        }),
+                    ],
+                  }),
                 _ &&
                   (0, _.jsx)(`div`, {
                     className: _(`l3FA2mt2ZuA-`, `dKOewnfmDQc-`),
@@ -57126,6 +57419,10 @@ function _(_) {
                       }),
                     ),
                   }),
+                (0, _.jsx)(_, {
+                  bAllApps: _.length === 0,
+                  rgApps: _,
+                }),
               ],
             }),
         ],
@@ -57146,6 +57443,35 @@ function _(_) {
     ],
   });
 }
+function _(_) {
+  let { nCount: _ } = _;
+  return (0, _.jsx)(`span`, {
+    className: _,
+    children: _(`#Sale_CreatorHomeListFilter_ListCount`, _, String(_)),
+  });
+}
+function _(_) {
+  let { bAllApps: _, rgApps: _ } = _;
+  if (!_)
+    return (0, _.jsx)(`div`, {
+      className: _,
+      children: (0, _.jsx)(_, {
+        size: `small`,
+      }),
+    });
+  if (!_ && _.length === 0)
+    return (0, _.jsx)(`div`, {
+      className: _(_, _),
+      children: _(`#Sale_CreatorHomeListFilter_Empty_Lists`),
+    });
+  let _ = _
+    ? `#Sale_CreatorHomeListFilter_Summary_All`
+    : `#Sale_CreatorHomeListFilter_Summary_Lists`;
+  return (0, _.jsx)(`div`, {
+    className: _,
+    children: _(_, _.length, String(_.length)),
+  });
+}
 var _ = `ImCA2Sqy71g-`,
   _ = `-cIkmIAPqDU-`,
   _ = `gxVsvoRaEwg-`,
@@ -57155,14 +57481,19 @@ function _(_) {
   let { editModel: _ } = _,
     _ = _.GetClanAccountID(),
     [, _] = _(_),
-    _ = _(() => _.GetEventModel().jsondata.sale_creator_home_filter_listid),
-    { lists: _ } = _(_, !0),
+    _ = _(() => _.GetEventModel().GetCreatorHomeFilterListIDs()),
+    _ = _(_, !0),
     [_, _, _] = _(),
-    _ = _(_, _ ?? ``);
+    _ = _(_, _);
   if (!_?.is_creator_home) return null;
-  let _ = _ ? _?.find((_) => _.listid() === _) : void 0,
-    _ = _ ? (_ ? _.title() : _) : _(`#Sale_CreatorHomeListFilter_None`),
-    _ = !!_ && Array.isArray(_) && _.length === 0;
+  let _ = _.length > 0,
+    _ = _
+      ? _.map((_) => {
+          let _ = _?.find((_) => _.listid === _);
+          return _ ? _(_) : _;
+        }).join(`, `)
+      : _(`#Sale_CreatorHomeListFilter_AllApps`),
+    _ = _ && Array.isArray(_) && _.length === 0;
   return (0, _.jsxs)(`div`, {
     className: _,
     children: [
@@ -57178,40 +57509,224 @@ function _(_) {
             children: _,
           }),
           (0, _.jsx)(_, {
-            toolTipContent: _(`#Sale_CreatorHomeListFilter_ttip`),
+            toolTipContent: _(`#Sale_CreatorHomeListFilter_Lists_ttip`),
             direction: `top`,
             children: (0, _.jsx)(_, {
               className: _,
               onClick: _,
-              children: _(`#Sale_CreatorHomeListFilter_Choose`),
+              children: _(`#Sale_CreatorHomeListFilter_ChooseLists`),
             }),
           }),
         ],
       }),
       (0, _.jsx)(`div`, {
         className: _,
-        children: _(`#Sale_CreatorHomeListFilter_ControlDesc`),
+        children: _(`#Sale_CreatorHomeListFilter_ControlDesc_Lists`),
       }),
       _ &&
         (0, _.jsx)(`div`, {
           className: `QNb3vHdws-s-`,
-          children: _(`#Sale_CreatorHomeListFilter_Empty`),
+          children: _(`#Sale_CreatorHomeListFilter_Empty_Lists`),
         }),
       (0, _.jsx)(_, {
         active: _,
         children: (0, _.jsx)(_, {
           clanAccountID: _,
-          currentListID: _,
+          rgCurrentListIDs: _,
           closeModal: _,
           onSelect: (_) => {
             _(() => {
-              ((_.GetEventModel().jsondata.sale_creator_home_filter_listid = _),
+              let _ = _.GetEventModel().jsondata;
+              ((_.sale_creator_home_filter_listids = _.length ? _ : void 0),
+                (_.sale_creator_home_filter_listid = void 0),
                 _.SetDirty(_.jsondata_sales));
             });
           },
         }),
       }),
     ],
+  });
+}
+var _ = `sjNHot-4iOc-`,
+  _ = `v8PjXrjyP5U-`,
+  _ = `KAjADfd4RcU-`,
+  _ = `z-w-W8A8HKw-`,
+  _ = ` › `,
+  _ = (0, _.createFilter)({
+    stringify: (_) => _.label,
+  }),
+  _ = {
+    option: (_) => ({
+      ..._,
+      color: `#444444`,
+    }),
+    multiValue: () => ({}),
+    multiValueLabel: () => ({}),
+  },
+  _ = {
+    multiValue: (_) => (_.data.isBackButton ? _ : _),
+  };
+function _(_, _) {
+  for (let _ of _) {
+    if (!_.children) {
+      if (_.value === _) return [_];
+      continue;
+    }
+    let _ = _(_.children, _);
+    if (_) return [_, ..._];
+  }
+}
+function _(_, _, _) {
+  for (let _ of _) _.children ? _(_.children, [..._, _], _) : _.push([..._, _]);
+}
+function _(_) {
+  let {
+      value: _,
+      valueLabels: _,
+      placeholder: _,
+      backLabel: _,
+      getTree: _,
+      onChange: _,
+    } = _,
+    [_, _] = _.useState(null),
+    [_, _] = _.useState(``),
+    _ = _.useRef(null),
+    _ = () => {
+      let _ = _(),
+        _ = (_ && _(_, _)) || [];
+      _({
+        tree: _,
+        path: _.slice(0, -1),
+      });
+    },
+    _ = () => {
+      (_(null), _(``));
+    },
+    _ = () => {
+      (_ &&
+        _({
+          tree: _.tree,
+          path: _.path.slice(0, -1),
+        }),
+        _(``),
+        _.current?.focus());
+    },
+    _ = _.useRef(_);
+  _.current = _;
+  let _ = _.useMemo(
+      () => ({
+        MultiValueLabel: (_) => {
+          let _ = _.data;
+          return _.isBackButton
+            ? (0, _.jsx)(`div`, {
+                className: _,
+                title: _.label,
+                onMouseDown: (_) => {
+                  (_.preventDefault(), _.stopPropagation(), _.current());
+                },
+                children: (0, _.jsx)(`svg`, {
+                  viewBox: `0 0 16 16`,
+                  width: `16`,
+                  height: `16`,
+                  fill: `none`,
+                  stroke: `currentColor`,
+                  strokeWidth: `2`,
+                  strokeLinecap: `round`,
+                  strokeLinejoin: `round`,
+                  children: (0, _.jsx)(`path`, {
+                    _: `M14 8H2M7 3L2 8l5 5`,
+                  }),
+                }),
+              })
+            : (0, _.jsx)(`div`, {
+                className: _,
+                title: _.label,
+                children: _.children,
+              });
+        },
+        MultiValueRemove: () => null,
+      }),
+      [],
+    ),
+    _ = (_ ? _.path.map((_) => _.label) : _).map((_, _) => ({
+      label: _,
+      value: `chip` + _,
+      nodes: [],
+    }));
+  _ &&
+    _.path.length > 0 &&
+    _.unshift({
+      label: _,
+      value: `back`,
+      nodes: [],
+      isBackButton: !0,
+    });
+  let _ = [];
+  if (_) {
+    if (_.path.length === 0 && _.trim()) {
+      let _ = [];
+      (_(_.tree, [], _),
+        (_ = _.map((_, _) => ({
+          label: _.map((_) => _.label).join(_),
+          value: String(_),
+          nodes: _,
+        }))));
+    } else
+      _ = (
+        _.path.length > 0 ? (_.path[_.path.length - 1].children ?? []) : _.tree
+      ).map((_, _) => ({
+        label: _.label,
+        value: String(_),
+        nodes: [_],
+      }));
+  }
+  return (0, _.jsx)(_._default, {
+    ref: _,
+    className: `react-select-container`,
+    classNamePrefix: `react-select`,
+    styles: _,
+    classNames: _,
+    components: _,
+    isMulti: !0,
+    isSearchable: !0,
+    isClearable: !1,
+    hideSelectedOptions: !1,
+    closeMenuOnSelect: !1,
+    blurInputOnSelect: !1,
+    placeholder: _,
+    value: _,
+    options: _,
+    filterOption: _,
+    inputValue: _,
+    onInputChange: (_, _) => {
+      _.action === `input-change` && _(_);
+    },
+    menuIsOpen: !!_,
+    onMenuOpen: () => {
+      _ || _();
+    },
+    onMenuClose: _,
+    onChange: (_, _) => {
+      if (_.action === `select-option` && _.option && _) {
+        let _ = [..._.path, ..._.option.nodes],
+          _ = _[_.length - 1];
+        _.children
+          ? (_({
+              tree: _.tree,
+              path: _,
+            }),
+            _(``))
+          : (_(_.value ?? ``), _());
+      } else
+        _.action === `pop-value` &&
+          (_
+            ? _({
+                tree: _.tree,
+                path: _.path.slice(0, -1),
+              })
+            : _());
+    },
+    menuPlacement: `bottom`,
   });
 }
 function _(_) {
@@ -57236,14 +57751,48 @@ var _ = (_) =>
       src: _,
       onClick: _.onClick,
     }),
-  _ = (_) => {
-    let { clause: _ } = _;
+  _ = ` › `;
+function _(_) {
+  return _(_) === _.OptInAnswer;
+}
+function _(_, _) {
+  let _ = _(_);
+  for (let _ of _ ?? []) {
+    let _ = _.answers.find((_) => _._ === _);
+    if (_)
+      return {
+        section: _,
+        answer: _,
+      };
+  }
+}
+function _(_, _) {
+  if (!_) return [];
+  let _ = _(_);
+  if (!_) return [_];
+  if (_ !== _.OptInAnswer) return [_, _(_)];
+  let _ = _(`#Sale_TagFilter_Category_OptInAnswers`),
+    _ = _(_, _);
+  return _ ? [_, _.section.name, _.answer.text] : [_, _(_)];
+}
+function _(_, _) {
+  let _ = _(() => (_ ? _(_) : void 0)),
+    { data: _ } = _(_ ? _ : void 0);
+  return {
+    strOptIn: _,
+    rgAnswerSections: _,
+  };
+}
+var _ = (_) => {
+    let { clause: _, rgAnswerSections: _ } = _;
     if (!_.or_tags?.length) return null;
     let _ =
         _.type === `Must have`
           ? _(`#Sale_TagFilter_MustHave`)
           : _(`#Sale_TagFilter_MustNotHave`),
-      _ = _.or_tags.join(`' ` + _(`#Sale_TagFilter_Or`) + ` '`),
+      _ = _.or_tags
+        .map((_) => (_(_) ? _(_, _).join(_) : _))
+        .join(`' ` + _(`#Sale_TagFilter_Or`) + ` '`),
       _ = _ + ` '` + _ + `'`,
       _ = _.type === `Must have` ? _ : _;
     return (0, _.jsx)(`div`, {
@@ -57252,29 +57801,47 @@ var _ = (_) =>
     });
   },
   _ = (_) => {
-    let { filter: _ } = _;
-    return _(_)
-      ? (0, _.jsxs)(`div`, {
-          className: _,
-          children: [
-            _(`#Sale_TagFilter_NoFilter`),
-            (0, _.jsx)(_, {
-              tooltip: _(`#Sale_TagFilter_NoFilter_ttip`),
-            }),
-          ],
-        })
-      : (0, _.jsx)(`div`, {
-          className: _,
-          children: _.clauses.map((_, _) =>
+    let { filter: _, editModel: _ } = _,
+      _ = (_?.clauses ?? []).flatMap((_) => (_.or_tags ?? []).filter(_)),
+      { strOptIn: _, rgAnswerSections: _ } = _(_, _.length > 0);
+    if (_(_))
+      return (0, _.jsxs)(`div`, {
+        className: _,
+        children: [
+          _(`#Sale_TagFilter_NoFilter`),
+          (0, _.jsx)(_, {
+            tooltip: _(`#Sale_TagFilter_NoFilter_ttip`),
+          }),
+        ],
+      });
+    let _;
+    return (
+      _.length > 0 && !_
+        ? (_ = `#Sale_Tabs_TagFilter_Node_Err_NoOptIn`)
+        : _ &&
+          _.some((_) => !_(_, _)) &&
+          (_ = `#Sale_Tabs_TagFilter_Node_Err_UnknownAnswer`),
+      (0, _.jsxs)(`div`, {
+        className: _,
+        children: [
+          _.clauses.map((_, _) =>
             (0, _.jsx)(
               _,
               {
                 clause: _,
+                rgAnswerSections: _,
               },
               `clause` + _,
             ),
           ),
-        });
+          _ &&
+            (0, _.jsx)(`div`, {
+              className: `gtudVzPP4AY-`,
+              children: _(_),
+            }),
+        ],
+      })
+    );
   },
   _ = class _ {
     static m_mapStores = new Map();
@@ -57459,6 +58026,7 @@ function _(_) {
         children: [
           (0, _.jsx)(_, {
             filter: _,
+            editModel: _,
           }),
           (0, _.jsx)(_, {
             onClick: _,
@@ -57577,7 +58145,7 @@ function _(_) {
     [_, _] = _.useState(``),
     [_, _] = _(() => [
       _.GetEventModel().clanSteamID,
-      _.GetEventModel().jsondata.sale_creator_home_filter_listid,
+      _.GetEventModel().GetCreatorHomeFilterListIDs(),
     ]),
     _ = _(_.GetAccountID(), _),
     _ = _(),
@@ -59010,47 +59578,22 @@ function _(_) {
       clauseIndex: _,
       tagIndex: _,
       rgOptions: _,
+      rgAnswerSections: _,
     } = _,
-    [_, _] = _.useState([]),
-    _ = {
-      label: _(`#Sale_TagFilter_SelectTag`),
-      value: ``,
-    },
-    _ = _
-      ? {
-          label: _,
-          value: _,
-        }
-      : _;
-  return (0, _.jsx)(_._default, {
-    className: `react-select-container`,
-    classNamePrefix: `react-select`,
-    styles: {
-      option: (_) => ({
-        ..._,
-        color: `#444444`,
-      }),
-    },
-    isSearchable: !0,
-    isMulti: !1,
-    onChange: (_) => _(_.value),
-    value: _,
-    options: _,
-    defaultMenuIsOpen: _.length > 0,
-    onMenuOpen: () => {
-      if (_) _(_);
-      else {
-        let _ = _(_),
-          _ = [_],
-          _ = _.clauses[_].or_tags[_];
-        _.clauses[_].or_tags[_] = ``;
-        let _ = !0;
-        _.clauses.forEach((_) => {
-          _.or_tags.some(Boolean) && (_ = !1);
-        });
-        let _ = _ ? _ : _(_, _),
-          _ = new Set(_.map((_) => _.capsule._));
-        (_.forEach((_) => {
+    _ = _(`#Sale_TagFilter_SelectTag`),
+    _ = () => {
+      let _ = _(_),
+        _ = [],
+        _ = _.clauses[_].or_tags[_];
+      _.clauses[_].or_tags[_] = ``;
+      let _ = !0;
+      _.clauses.forEach((_) => {
+        _.or_tags.some(Boolean) && (_ = !1);
+      });
+      let _ = _ ? _ : _(_, _),
+        _ = new Set(_.map((_) => _.capsule._));
+      return (
+        _.forEach((_) => {
           _.clauses[_].or_tags[_] = _.properCaseString;
           let _ = 0,
             _ = 0;
@@ -59069,25 +59612,86 @@ function _(_) {
             value: _.properCaseString,
           });
         }),
-          (_.clauses[_].or_tags[_] = _),
-          _.sort((_, _) => _.value.localeCompare(_.value)),
-          _(_));
-      }
+        (_.clauses[_].or_tags[_] = _),
+        _
+      );
+    };
+  return (0, _.jsx)(_, {
+    value: _,
+    valueLabels: _(_, _),
+    placeholder: _,
+    backLabel: _(`#Button_Back`),
+    getTree: () => {
+      let _ = _ ? _.filter((_) => _.value) : _();
+      return [
+        {
+          label: _,
+          value: ``,
+        },
+        ..._(_),
+        ..._(_),
+      ];
     },
-    onMenuClose: () => {
-      _([]);
-    },
-    menuPlacement: `bottom`,
+    onChange: _,
   });
+}
+function _(_) {
+  let _ = new Map(),
+    _ = [];
+  for (let _ of _) {
+    let _ = _(_.value);
+    _
+      ? (_.has(_) || _.set(_, []),
+        _.get(_).push({
+          label: _(_.label),
+          value: _.value,
+        }))
+      : _.push({
+          label: _.label,
+          value: _.value,
+        });
+  }
+  let _ = Array.from(_.entries()).map(([_, _]) => ({
+    label: _,
+    children: _.sort((_, _) => _.label.localeCompare(_.label)),
+  }));
+  return (
+    _.sort((_, _) => _.label.localeCompare(_.label)),
+    _.sort((_, _) => _.label.localeCompare(_.label)),
+    [..._, ..._]
+  );
+}
+function _(_) {
+  let _ = (_ ?? [])
+    .filter((_) => _.answers.length > 0)
+    .map((_) => ({
+      label: _.valve_only
+        ? _(`#Sale_Tabs_TagFilter_Node_OptInSection_ValveOnly`, _.name)
+        : _.name,
+      children: _.answers.map((_) => ({
+        label: _.text,
+        value: _(_._, _.OptInAnswer),
+      })),
+    }));
+  return _.length > 0
+    ? [
+        {
+          label: _(`#Sale_TagFilter_Category_OptInAnswers`),
+          children: _,
+        },
+      ]
+    : [];
 }
 function _(_) {
   let { editModel: _ } = _,
     { data: _ } = _(_(_.GetCurEditLanguage())),
-    _ = _();
+    _ = _(),
+    { rgAnswerSections: _ } = _(_, !_(_, _.k_ETaggedItems));
   return (0, _.jsx)(_, {
     ..._,
     mapLocalizedTags: _,
     fnUpdateDefaultTagsForItems: _,
+    rgAnswerSections: _,
   });
 }
 var _ = class extends _.Component {
@@ -59292,6 +59896,7 @@ var _ = class extends _.Component {
                   tagIndex: _,
                   filter: this.state.currentFilter,
                   rgOptions: _,
+                  rgAnswerSections: this.props.rgAnswerSections,
                 }),
               }),
               _ > 0 &&
@@ -60303,6 +60908,7 @@ var _ = (_) => {
           children: [
             (0, _.jsx)(_, {
               filter: _,
+              editModel: _.editModel,
             }),
             (0, _.jsx)(_, {
               onClick: _,
@@ -60637,6 +61243,7 @@ var _ = _((_) => {
             className: `sRFBRiqwnuY-`,
             children: (0, _.jsx)(_, {
               filter: _.filter,
+              editModel: _,
             }),
           }),
         (0, _.jsxs)(`div`, {
@@ -61373,13 +61980,14 @@ async function _(_) {
     let _ = _.toLocaleLowerCase();
     _.has(_) ? console.error(`Duplicate tag name: ` + _) : _.set(_, _);
   });
-  let _ = _(_);
+  let _ = _(_),
+    _ = _(_);
   for (let _ of _.GetSaleSections()) {
     if (_.sale_tag_filter) {
       let _,
         _ = !1;
       try {
-        _ = _(_.sale_tag_filter, _, _);
+        _ = _(_.sale_tag_filter, _, _, _);
       } catch (_) {
         (console.error(
           `Unable to convert section filter for section ` +
@@ -61399,7 +62007,7 @@ async function _(_) {
           let _,
             _ = !1;
           try {
-            _ = _(_.sale_tag_filter, _, _);
+            _ = _(_.sale_tag_filter, _, _, _);
           } catch (_) {
             (console.error(
               `Unable to convert tab filter for tab ` +
@@ -61414,7 +62022,9 @@ async function _(_) {
         } else _.store_filter &&= void 0;
       }),
       _.enable_faceted_browsing &&
-        (_(_, _, _), _(_, _, _, _), (_.metadata_matching_capsules &&= void 0)));
+        (_(_, _, _, _),
+        _(_, _, _, _),
+        (_.metadata_matching_capsules &&= void 0)));
   }
 }
 function _(_) {
@@ -61441,7 +62051,7 @@ function _(_, _) {
     }
   return 0;
 }
-function _(_, _, _) {
+function _(_, _, _, _) {
   for (let _ of _.facets) {
     let _ = new Map(),
       _ = new Map();
@@ -61452,7 +62062,7 @@ function _(_, _, _) {
         let _,
           _ = !1;
         try {
-          _ = _(_.filter, _, _);
+          _ = _(_.filter, _, _, _);
         } catch (_) {
           (console.error(
             `Unable to convert facet value filter for facet ` +
@@ -61573,6 +62183,7 @@ var _ = class _ {
   m_editDurationType = void 0;
   m_editDurationValue = void 0;
   m_schPreviewUpdate = new _();
+  m_fnStopJSONDataIntercept = void 0;
   constructor(_) {
     (_(this),
       (this.m_originalEvent = _),
@@ -61586,7 +62197,20 @@ var _ = class _ {
   SetCurrentModel(_) {
     ((_.fnGetLocalizedGroupImages = () =>
       _.GetAllLocalizedGroupImageHashAndExts()),
+      this.TrackJSONDataChanges(_),
       (this.m_curModel = _));
+  }
+  TrackJSONDataChanges(_) {
+    (this.m_fnStopJSONDataIntercept?.(),
+      _(_.jsondata) || (_.jsondata = _(_.jsondata)),
+      (this.m_fnStopJSONDataIntercept = _(
+        _,
+        `jsondata`,
+        (_) => (
+          _.newValue && !_(_.newValue) && (_.newValue = _(_.newValue)),
+          _
+        ),
+      )));
   }
   GetCreatorUserSteamID() {
     return new _(this.m_originalEvent.creator_steamid);
@@ -61815,8 +62439,23 @@ var _ = class _ {
   BHasSaleEnabled() {
     return this.m_curModel.jsondata.bSaleEnabled;
   }
+  BIsSalePage() {
+    return this.GetEventType() == 20;
+  }
   BIsCreatorHomeSaleLanding() {
     return this.m_curModel.BIsCreatorHomeSaleLanding();
+  }
+  BUsesCreatorHomeSections() {
+    return this.GetEventType() == 36 || this.BIsCreatorHomeSaleLanding();
+  }
+  BIsCreatorHomeSaleTooLong() {
+    if (!this.BIsCreatorHomeSaleLanding()) return !1;
+    let _ = this.ComputeStartTime(_.GetTimeNowWithOverride()),
+      _ =
+        this.m_endTimeEditChoice == `duration`
+          ? this.ComputeDurationBasedRoundedEndTime()
+          : this.GetEventEndTime();
+    return !_ || _ <= 1 || !_ || _ <= 1 ? !1 : _ - _ > _;
   }
   BHasScheduleEnabled() {
     return this.m_curModel.jsondata.bScheduleEnabled;
@@ -62327,12 +62966,13 @@ var _ = class _ {
       !this.BPublished() &&
         this.GetEventStartTime() < _.GetTimeNowWithOverride() &&
         this.SetEventStartTime(0));
-    let _ =
-        !this.GetEventStartTime() || this.GetEventStartTime() <= 1
+    let _ = this.BIsSalePage(),
+      _ =
+        (!this.GetEventStartTime() || this.GetEventStartTime() <= 1) && !_
           ? `now`
           : `specified`,
       _ =
-        !this.GetEventEndTime() || this.GetEventEndTime() <= 1 || _
+        ((!this.GetEventEndTime() || this.GetEventEndTime() <= 1) && !_) || _
           ? `duration`
           : `specified`;
     (this.SetStartTimeEditChoice(_), this.SetEndTimeEditChoice(_));
@@ -62678,10 +63318,15 @@ var _ = class _ {
           };
   }
   ComputeDefaultDuration() {
-    return {
-      durationType: `hour`,
-      value: 1,
-    };
+    return this.BIsCreatorHomeSaleLanding()
+      ? {
+          durationType: `week`,
+          value: 1,
+        }
+      : {
+          durationType: `hour`,
+          value: 1,
+        };
   }
   ComputeDurationBasedRoundedEndTime() {
     if (this.m_endTimeEditChoice != `duration`) return;

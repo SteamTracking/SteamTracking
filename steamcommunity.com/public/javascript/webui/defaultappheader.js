@@ -67,24 +67,24 @@ import {
   zt as De,
 } from "./chunk~d3515eca4e.js";
 import {
+  Bs as Oe,
   Fr as I,
-  Gr as Oe,
-  Lo as ke,
-  Mo as Ae,
-  Ms as je,
-  No as Me,
-  Nr as Ne,
-  Vo as Pe,
-  Yo as Fe,
-  as as Ie,
-  fs as Le,
-  rs as Re,
-  t as ze,
-  vo as Be,
-  wo as L,
-  xo as Ve,
-  yo as He,
-  zs as Ue,
+  Gr as ke,
+  Ho as Ae,
+  No as je,
+  Nr as Me,
+  Ns as Ne,
+  Po as Pe,
+  Ro as Fe,
+  So as Ie,
+  To as L,
+  Xo as Le,
+  bo as Re,
+  is as ze,
+  os as Be,
+  ps as Ve,
+  t as He,
+  yo as Ue,
 } from "./chunk~e464778a03.js";
 import { l as R, n as We, u as Ge } from "./chunk~0ef0cd2c00.js";
 import {
@@ -5947,18 +5947,18 @@ function Jn(e, t, n) {
       year: `numeric`,
       ...r,
     };
-  return i.toLocaleDateString(je(), a);
+  return i.toLocaleDateString(Ne(), a);
 }
 function Yn(e, t) {
   let n = new Date(e * 1e3),
     r = { year: `numeric`, month: `short`, day: `numeric`, ...t };
-  return n.toLocaleDateString(je(), r);
+  return n.toLocaleDateString(Ne(), r);
 }
 function Xn(e) {
-  return e.toLocaleDateString(je(), { year: `numeric` });
+  return e.toLocaleDateString(Ne(), { year: `numeric` });
 }
 function Zn(e) {
-  return e.toLocaleDateString(je(), { month: `long`, year: `numeric` });
+  return e.toLocaleDateString(Ne(), { month: `long`, year: `numeric` });
 }
 function Qn(e, t) {
   switch (e.getUTCMonth()) {
@@ -5990,7 +5990,7 @@ function Qn(e, t) {
       );
   }
 }
-var $n = class extends Ie {
+var $n = class extends Be {
   #e;
   #t = void 0;
   #n;
@@ -6005,7 +6005,7 @@ var $n = class extends Ie {
   setOptions(e) {
     let t = this.options;
     ((this.options = this.#e.defaultMutationOptions(e)),
-      Re(this.options, t) ||
+      ze(this.options, t) ||
         this.#e
           .getMutationCache()
           .notify({
@@ -6015,7 +6015,7 @@ var $n = class extends Ie {
           }),
       t?.mutationKey &&
       this.options.mutationKey &&
-      Fe(t.mutationKey) !== Fe(this.options.mutationKey)
+      Le(t.mutationKey) !== Le(this.options.mutationKey)
         ? this.reset()
         : this.#n?.state.status === `pending` &&
           this.#n.setOptions(this.options));
@@ -6054,7 +6054,7 @@ var $n = class extends Ie {
     };
   }
   #a(e) {
-    Pe.batch(() => {
+    Ae.batch(() => {
       if (this.#r && this.hasListeners()) {
         let t = this.#t.variables,
           n = this.#t.context;
@@ -6072,23 +6072,23 @@ var $n = class extends Ie {
   }
 };
 function er(e, t) {
-  let n = ke(t),
+  let n = Fe(t),
     [r] = B.useState(() => new $n(n, e));
   B.useEffect(() => {
     r.setOptions(e);
   }, [r, e]);
   let i = B.useSyncExternalStore(
-      B.useCallback((e) => r.subscribe(Pe.batchCalls(e)), [r]),
+      B.useCallback((e) => r.subscribe(Ae.batchCalls(e)), [r]),
       () => r.getCurrentResult(),
       () => r.getCurrentResult(),
     ),
     a = B.useCallback(
       (e, t) => {
-        r.mutate(e, t).catch(Ae);
+        r.mutate(e, t).catch(je);
       },
       [r],
     );
-  if (i.error && Me(r.options.throwOnError, [i.error])) throw i.error;
+  if (i.error && Pe(r.options.throwOnError, [i.error])) throw i.error;
   return { ...i, mutate: a, mutateAsync: i.mutate };
 }
 var tr = We(),
@@ -6105,11 +6105,11 @@ var tr = We(),
           ...o
         } = this.props,
         s = { ...(t || {}), transitionDuration: `${n / 1e3}s` };
-      return (0, tr.jsx)(He, {
+      return (0, tr.jsx)(Re, {
         ...o,
-        className: Be(`crossfade`, r),
+        className: Ue(`crossfade`, r),
         children: (0, tr.jsx)(
-          Ve,
+          Ie,
           {
             nodeRef: a,
             classNames: `crossfade-anim`,
@@ -6430,7 +6430,7 @@ var gr = class e extends V.Message {
           t,
           0,
           -1,
-          [4, 10, 11, 15, 16, 45, 46, 48],
+          [4, 10, 11, 15, 16, 45, 46, 48, 49],
           null,
         ));
     }
@@ -6530,6 +6530,7 @@ var gr = class e extends V.Message {
               pbr: S.readPackedUint32,
               bw: M.writeRepeatedUint32,
             },
+            categoryids_must_match: { n: 49, c: Er, r: !0, q: !0 },
           },
         }),
         e.sm_m
@@ -7113,6 +7114,68 @@ var gr = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
+        e.prototype.categoryids || k(e.M()),
+        V.Message.initialize(this, t, 0, -1, [1], null));
+    }
+    static sm_m;
+    static sm_mbf;
+    static M() {
+      return (
+        (e.sm_m ||= {
+          proto: e,
+          fields: {
+            categoryids: {
+              n: 1,
+              r: !0,
+              q: !0,
+              br: S.readUint32,
+              pbr: S.readPackedUint32,
+              bw: M.writeRepeatedUint32,
+            },
+          },
+        }),
+        e.sm_m
+      );
+    }
+    static MBF() {
+      return ((e.sm_mbf ||= n(e.M())), e.sm_mbf);
+    }
+    toObject(t = !1) {
+      return e.toObject(t, this);
+    }
+    static toObject(t, n) {
+      return F(e.M(), t, n);
+    }
+    static fromObject(t) {
+      return A(e.M(), t);
+    }
+    static deserializeBinary(t) {
+      let n = new V.BinaryReader(t),
+        r = new e();
+      return e.deserializeBinaryFromReader(r, n);
+    }
+    static deserializeBinaryFromReader(t, n) {
+      return D(e.MBF(), t, n);
+    }
+    serializeBinary() {
+      var t = new V.BinaryWriter();
+      return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
+    }
+    static serializeBinaryToWriter(t, n) {
+      j(e.M(), t, n);
+    }
+    serializeBase64String() {
+      var t = new V.BinaryWriter();
+      return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
+    }
+    getClassName() {
+      return `CStoreQueryFilters_CategoryFilter`;
+    }
+  },
+  Dr = class e extends V.Message {
+    static ImplementsStaticInterface() {}
+    constructor(t = null) {
+      (super(),
         e.prototype.start || k(e.M()),
         V.Message.initialize(this, t, 0, -1, void 0, null));
     }
@@ -7167,7 +7230,7 @@ var gr = class e extends V.Message {
       return `CStoreQueryParams`;
     }
   },
-  Dr = class e extends V.Message {
+  Or = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -7228,7 +7291,7 @@ var gr = class e extends V.Message {
       return `CStoreQueryPerResultMetadata`;
     }
   },
-  Or = class e extends V.Message {
+  kr = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -7245,7 +7308,7 @@ var gr = class e extends V.Message {
             total_matching_records: { n: 1, br: S.readInt32, bw: M.writeInt32 },
             start: { n: 2, br: S.readInt32, bw: M.writeInt32 },
             count: { n: 3, br: S.readInt32, bw: M.writeInt32 },
-            per_result_metadata: { n: 4, c: Dr, r: !0, q: !0 },
+            per_result_metadata: { n: 4, c: Or, r: !0, q: !0 },
             spellcheck_suggestions: {
               n: 5,
               r: !0,
@@ -7293,7 +7356,7 @@ var gr = class e extends V.Message {
       return `CStoreQueryResultMetadata`;
     }
   },
-  kr = class e extends V.Message {
+  Ar = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -7308,7 +7371,7 @@ var gr = class e extends V.Message {
           proto: e,
           fields: {
             query_name: { n: 1, br: S.readString, bw: M.writeString },
-            query: { n: 2, c: Er },
+            query: { n: 2, c: Dr },
             context: { n: 3, c: i },
             data_request: { n: 4, c: T },
             override_country_code: {
@@ -7356,7 +7419,7 @@ var gr = class e extends V.Message {
       return `CStoreQuery_Query_Request`;
     }
   },
-  Ar = class e extends V.Message {
+  jr = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -7370,7 +7433,7 @@ var gr = class e extends V.Message {
         (e.sm_m ||= {
           proto: e,
           fields: {
-            metadata: { n: 1, c: Or },
+            metadata: { n: 1, c: kr },
             ids: { n: 2, c: E, r: !0, q: !0 },
             store_items: { n: 3, c: ae, r: !0, q: !0 },
           },
@@ -7413,7 +7476,7 @@ var gr = class e extends V.Message {
       return `CStoreQuery_Query_Response`;
     }
   },
-  jr = class e extends V.Message {
+  Mr = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -7477,7 +7540,7 @@ var gr = class e extends V.Message {
       return `CStoreQuery_SearchSuggestions_Request`;
     }
   },
-  Mr = class e extends V.Message {
+  Nr = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -7491,7 +7554,7 @@ var gr = class e extends V.Message {
         (e.sm_m ||= {
           proto: e,
           fields: {
-            metadata: { n: 1, c: Or },
+            metadata: { n: 1, c: kr },
             ids: { n: 2, c: E, r: !0, q: !0 },
             store_items: { n: 3, c: ae, r: !0, q: !0 },
           },
@@ -7534,7 +7597,7 @@ var gr = class e extends V.Message {
       return `CStoreQuery_SearchSuggestions_Response`;
     }
   },
-  Nr = class e extends V.Message {
+  Pr = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -7554,7 +7617,7 @@ var gr = class e extends V.Message {
             item_id: { n: 4, c: E },
             count: { n: 5, d: 20, br: S.readInt32, bw: M.writeInt32 },
             filters: { n: 6, c: gr },
-            options: { n: 7, c: Pr },
+            options: { n: 7, c: Fr },
           },
         }),
         e.sm_m
@@ -7595,7 +7658,7 @@ var gr = class e extends V.Message {
       return `CStoreQuery_MoreLikeThis_Request`;
     }
   },
-  Pr = class e extends V.Message {
+  Fr = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -7656,7 +7719,7 @@ var gr = class e extends V.Message {
       return `CStoreQuery_MoreLikeThis_Request_MoreLikeThisOptions`;
     }
   },
-  Fr = class e extends V.Message {
+  Ir = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -7670,7 +7733,7 @@ var gr = class e extends V.Message {
         (e.sm_m ||= {
           proto: e,
           fields: {
-            metadata: { n: 1, c: Or },
+            metadata: { n: 1, c: kr },
             ids: { n: 2, c: E, r: !0, q: !0 },
             store_items: { n: 3, c: ae, r: !0, q: !0 },
           },
@@ -7713,7 +7776,7 @@ var gr = class e extends V.Message {
       return `CStoreQuery_MoreLikeThis_Response`;
     }
   },
-  Ir = class e extends V.Message {
+  Lr = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -7728,9 +7791,9 @@ var gr = class e extends V.Message {
           proto: e,
           fields: {
             filters: { n: 2, c: p },
-            sections: { n: 6, c: Lr, r: !0, q: !0 },
+            sections: { n: 6, c: Rr, r: !0, q: !0 },
             context: { n: 5, c: i },
-            recommended_tags: { n: 7, c: Rr, r: !0, q: !0 },
+            recommended_tags: { n: 7, c: zr, r: !0, q: !0 },
           },
         }),
         e.sm_m
@@ -7771,7 +7834,7 @@ var gr = class e extends V.Message {
       return `CStoreQuery_GetItemsByUserRecommendedTags_Request`;
     }
   },
-  Lr = class e extends V.Message {
+  Rr = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -7832,7 +7895,7 @@ var gr = class e extends V.Message {
       return `CStoreQuery_GetItemsByUserRecommendedTags_Request_Section`;
     }
   },
-  Rr = class e extends V.Message {
+  zr = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -7888,7 +7951,7 @@ var gr = class e extends V.Message {
       return `CStoreQuery_GetItemsByUserRecommendedTags_Request_RecommendedTag`;
     }
   },
-  zr = class e extends V.Message {
+  Br = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -7901,7 +7964,7 @@ var gr = class e extends V.Message {
       return (
         (e.sm_m ||= {
           proto: e,
-          fields: { sections: { n: 1, c: Br, r: !0, q: !0 } },
+          fields: { sections: { n: 1, c: Vr, r: !0, q: !0 } },
         }),
         e.sm_m
       );
@@ -7941,7 +8004,7 @@ var gr = class e extends V.Message {
       return `CStoreQuery_GetItemsByUserRecommendedTags_Response`;
     }
   },
-  Br = class e extends V.Message {
+  Vr = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -7998,7 +8061,7 @@ var gr = class e extends V.Message {
       return `CStoreQuery_GetItemsByUserRecommendedTags_Response_Section`;
     }
   },
-  Vr = class e extends V.Message {
+  Hr = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -8059,7 +8122,7 @@ var gr = class e extends V.Message {
       return `CStoreQuery_GetItemByUserCombinedTagsPriority_Request`;
     }
   },
-  Hr = class e extends V.Message {
+  Ur = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -8129,7 +8192,7 @@ var gr = class e extends V.Message {
       return `CStoreQuery_GetItemByUserCombinedTagsPriority_Response`;
     }
   },
-  Ur = class e extends V.Message {
+  Wr = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -8200,7 +8263,7 @@ var gr = class e extends V.Message {
       return `CStoreQuery_GetSaleBrowserItems_Request`;
     }
   },
-  Wr = class e extends V.Message {
+  Gr = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -8217,7 +8280,7 @@ var gr = class e extends V.Message {
             ids: { n: 1, c: E, r: !0, q: !0 },
             total_matching: { n: 2, br: S.readInt32, bw: M.writeInt32 },
             more_results_remaining: { n: 3, br: S.readBool, bw: M.writeBool },
-            facet_fields: { n: 4, c: Kr, r: !0, q: !0 },
+            facet_fields: { n: 4, c: qr, r: !0, q: !0 },
           },
         }),
         e.sm_m
@@ -8258,7 +8321,7 @@ var gr = class e extends V.Message {
       return `CStoreQuery_GetSaleBrowserItems_Response`;
     }
   },
-  Gr = class e extends V.Message {
+  Kr = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -8314,7 +8377,7 @@ var gr = class e extends V.Message {
       return `CStoreQuery_GetSaleBrowserItems_Response_FacetValue`;
     }
   },
-  Kr = class e extends V.Message {
+  qr = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -8329,7 +8392,7 @@ var gr = class e extends V.Message {
           proto: e,
           fields: {
             field: { n: 1, br: S.readString, bw: M.writeString },
-            values: { n: 2, c: Gr, r: !0, q: !0 },
+            values: { n: 2, c: Kr, r: !0, q: !0 },
           },
         }),
         e.sm_m
@@ -8370,10 +8433,10 @@ var gr = class e extends V.Message {
       return `CStoreQuery_GetSaleBrowserItems_Response_FacetField`;
     }
   },
-  qr;
+  Jr;
 (function (e) {
   function t(e, t, n) {
-    return e.SendMsg(`StoreQuery.Query#1`, _(kr, t, n), Ar, {
+    return e.SendMsg(`StoreQuery.Query#1`, _(Ar, t, n), jr, {
       bConstMethod: !0,
       ePrivilege: 1,
       eWebAPIKeyRequirement: 1,
@@ -8382,7 +8445,7 @@ var gr = class e extends V.Message {
   }
   e.Query = t;
   function n(e, t, n) {
-    return e.SendMsg(`StoreQuery.SearchSuggestions#1`, _(jr, t, n), Mr, {
+    return e.SendMsg(`StoreQuery.SearchSuggestions#1`, _(Mr, t, n), Nr, {
       bConstMethod: !0,
       ePrivilege: 2,
       eWebAPIKeyRequirement: 1,
@@ -8391,7 +8454,7 @@ var gr = class e extends V.Message {
   }
   e.SearchSuggestions = n;
   function r(e, t, n) {
-    return e.SendMsg(`StoreQuery.MoreLikeThis#1`, _(Nr, t, n), Fr, {
+    return e.SendMsg(`StoreQuery.MoreLikeThis#1`, _(Pr, t, n), Ir, {
       bConstMethod: !0,
       ePrivilege: 1,
       eWebAPIKeyRequirement: 1,
@@ -8401,8 +8464,8 @@ var gr = class e extends V.Message {
   function i(e, t, n) {
     return e.SendMsg(
       `StoreQuery.GetItemsByUserRecommendedTags#1`,
-      _(Ir, t, n),
-      zr,
+      _(Lr, t, n),
+      Br,
       { bConstMethod: !0, ePrivilege: 1, rgBrowserAPISites: [`all`] },
     );
   }
@@ -8410,29 +8473,29 @@ var gr = class e extends V.Message {
   function a(e, t, n) {
     return e.SendMsg(
       `StoreQuery.GetItemByUserCombinedTagsPriority#1`,
-      _(Vr, t, n),
-      Hr,
+      _(Hr, t, n),
+      Ur,
       { bConstMethod: !0, ePrivilege: 1 },
     );
   }
   e.GetItemByUserCombinedTagsPriority = a;
   function o(e, t, n) {
-    return e.SendMsg(`StoreQuery.GetSaleBrowserItems#1`, _(Ur, t, n), Wr, {
+    return e.SendMsg(`StoreQuery.GetSaleBrowserItems#1`, _(Wr, t, n), Gr, {
       bConstMethod: !0,
       ePrivilege: 0,
       rgBrowserAPISites: [`all`],
     });
   }
   e.GetSaleBrowserItems = o;
-})((qr ||= {}));
-function Jr(e, t) {
-  e.Body().set_context(Yr(t));
+})((Jr ||= {}));
+function Yr(e, t) {
+  e.Body().set_context(Xr(t));
 }
-function Yr(e) {
+function Xr(e) {
   let t = new i();
   return (e || t.set_country_code(x.COUNTRY), t.set_language(x.LANGUAGE), t);
 }
-function Xr(e, t) {
+function Zr(e, t) {
   e.Body().set_data_request(T.fromObject(t));
 }
 var U = class e extends V.Message {
@@ -8534,7 +8597,7 @@ var U = class e extends V.Message {
       return `CMarketingMessageProto`;
     }
   },
-  Zr = class e extends V.Message {
+  Qr = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -8603,7 +8666,7 @@ var U = class e extends V.Message {
       return `CDisplayMarketingMessage`;
     }
   },
-  Qr = class e extends V.Message {
+  $r = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -8659,7 +8722,7 @@ var U = class e extends V.Message {
       return `CMarketingMessages_GetActiveMarketingMessages_Request`;
     }
   },
-  $r = class e extends V.Message {
+  ei = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -8719,7 +8782,7 @@ var U = class e extends V.Message {
       return `CMarketingMessages_GetActiveMarketingMessages_Response`;
     }
   },
-  ei = class e extends V.Message {
+  ti = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -8775,7 +8838,7 @@ var U = class e extends V.Message {
       return `CMarketingMessages_GetPastMarketingMessages_Request`;
     }
   },
-  ti = class e extends V.Message {
+  ni = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -8828,7 +8891,7 @@ var U = class e extends V.Message {
       return `CMarketingMessages_GetPastMarketingMessages_Response`;
     }
   },
-  ni = class e extends V.Message {
+  ri = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -8889,7 +8952,7 @@ var U = class e extends V.Message {
       return `CMarketingMessages_GetMarketingMessagesForUser_Request`;
     }
   },
-  ri = class e extends V.Message {
+  ii = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -8902,7 +8965,7 @@ var U = class e extends V.Message {
       return (
         (e.sm_m ||= {
           proto: e,
-          fields: { messages: { n: 1, c: ii, r: !0, q: !0 } },
+          fields: { messages: { n: 1, c: ai, r: !0, q: !0 } },
         }),
         e.sm_m
       );
@@ -8942,7 +9005,7 @@ var U = class e extends V.Message {
       return `CMarketingMessages_GetMarketingMessagesForUser_Response`;
     }
   },
-  ii = class e extends V.Message {
+  ai = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -8957,7 +9020,7 @@ var U = class e extends V.Message {
           proto: e,
           fields: {
             already_seen: { n: 1, br: S.readBool, bw: M.writeBool },
-            message: { n: 2, c: Zr },
+            message: { n: 2, c: Qr },
           },
         }),
         e.sm_m
@@ -8998,7 +9061,7 @@ var U = class e extends V.Message {
       return `CMarketingMessages_GetMarketingMessagesForUser_Response_MarketingMessageForUser`;
     }
   },
-  ai = class e extends V.Message {
+  oi = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -9056,7 +9119,7 @@ var U = class e extends V.Message {
       return `CMarketingMessages_DoesUserHavePendingMarketingMessages_Request`;
     }
   },
-  oi = class e extends V.Message {
+  si = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -9112,7 +9175,7 @@ var U = class e extends V.Message {
       return `CMarketingMessages_DoesUserHavePendingMarketingMessages_Response`;
     }
   },
-  si = class e extends V.Message {
+  ci = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -9169,7 +9232,7 @@ var U = class e extends V.Message {
       return `CMarketingMessages_GetDisplayMarketingMessage_Request`;
     }
   },
-  ci = class e extends V.Message {
+  li = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -9180,7 +9243,7 @@ var U = class e extends V.Message {
     static sm_mbf;
     static M() {
       return (
-        (e.sm_m ||= { proto: e, fields: { message: { n: 1, c: Zr } } }), e.sm_m
+        (e.sm_m ||= { proto: e, fields: { message: { n: 1, c: Qr } } }), e.sm_m
       );
     }
     static MBF() {
@@ -9218,7 +9281,7 @@ var U = class e extends V.Message {
       return `CMarketingMessages_GetDisplayMarketingMessage_Response`;
     }
   },
-  li = class e extends V.Message {
+  ui = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -9275,7 +9338,7 @@ var U = class e extends V.Message {
       return `CMarketingMessages_MarkMessageSeen_Notification`;
     }
   },
-  ui = class e extends V.Message {
+  di = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -9333,7 +9396,7 @@ var U = class e extends V.Message {
       return `CMarketingMessages_MarkMessageClicked_Notification`;
     }
   },
-  di = class e extends V.Message {
+  fi = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -9388,7 +9451,7 @@ var U = class e extends V.Message {
       return `CMarketingMessages_GetMarketingMessage_Request`;
     }
   },
-  fi = class e extends V.Message {
+  pi = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -9437,7 +9500,7 @@ var U = class e extends V.Message {
       return `CMarketingMessages_GetMarketingMessage_Response`;
     }
   },
-  pi = class e extends V.Message {
+  mi = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -9504,7 +9567,7 @@ var U = class e extends V.Message {
       return `CMarketingMessages_FindMarketingMessages_Request`;
     }
   },
-  mi = class e extends V.Message {
+  hi = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -9557,7 +9620,7 @@ var U = class e extends V.Message {
       return `CMarketingMessages_FindMarketingMessages_Response`;
     }
   },
-  hi = class e extends V.Message {
+  gi = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -9613,7 +9676,7 @@ var U = class e extends V.Message {
       return `CMarketingMessages_CreateMarketingMessage_Request`;
     }
   },
-  gi = class e extends V.Message {
+  _i = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -9668,7 +9731,7 @@ var U = class e extends V.Message {
       return `CMarketingMessages_CreateMarketingMessage_Response`;
     }
   },
-  _i = class e extends V.Message {
+  vi = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -9725,7 +9788,7 @@ var U = class e extends V.Message {
       return `CMarketingMessages_UpdateMarketingMessage_Request`;
     }
   },
-  vi = class e extends V.Message {
+  yi = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(), V.Message.initialize(this, e, 0, -1, void 0, null));
@@ -9760,7 +9823,7 @@ var U = class e extends V.Message {
       return `CMarketingMessages_UpdateMarketingMessage_Response`;
     }
   },
-  yi = class e extends V.Message {
+  bi = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -9815,7 +9878,7 @@ var U = class e extends V.Message {
       return `CMarketingMessages_DeleteMarketingMessage_Request`;
     }
   },
-  bi = class e extends V.Message {
+  xi = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(), V.Message.initialize(this, e, 0, -1, void 0, null));
@@ -9850,7 +9913,7 @@ var U = class e extends V.Message {
       return `CMarketingMessages_DeleteMarketingMessage_Response`;
     }
   },
-  xi = class e extends V.Message {
+  Si = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -9905,7 +9968,7 @@ var U = class e extends V.Message {
       return `CMarketingMessages_GetMarketingMessageViewerStats_Request`;
     }
   },
-  Si = class e extends V.Message {
+  Ci = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -9963,7 +10026,7 @@ var U = class e extends V.Message {
       return `CMarketingMessageHourlyStats`;
     }
   },
-  Ci = class e extends V.Message {
+  wi = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -9976,7 +10039,7 @@ var U = class e extends V.Message {
       return (
         (e.sm_m ||= {
           proto: e,
-          fields: { stats: { n: 1, c: Si, r: !0, q: !0 } },
+          fields: { stats: { n: 1, c: Ci, r: !0, q: !0 } },
         }),
         e.sm_m
       );
@@ -10016,7 +10079,7 @@ var U = class e extends V.Message {
       return `CMarketingMessages_GetMarketingMessageViewerStats_Response`;
     }
   },
-  wi = class e extends V.Message {
+  Ti = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -10072,7 +10135,7 @@ var U = class e extends V.Message {
       return `CMarketingMessages_GetMarketingMessagesViewerRangeStats_Request`;
     }
   },
-  Ti = class e extends V.Message {
+  Ei = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -10131,7 +10194,7 @@ var U = class e extends V.Message {
       return `CMarketingMessageClickedHourlyStats`;
     }
   },
-  Ei = class e extends V.Message {
+  Di = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -10145,8 +10208,8 @@ var U = class e extends V.Message {
         (e.sm_m ||= {
           proto: e,
           fields: {
-            stats: { n: 1, c: Si, r: !0, q: !0 },
-            clicked_stats: { n: 2, c: Ti, r: !0, q: !0 },
+            stats: { n: 1, c: Ci, r: !0, q: !0 },
+            clicked_stats: { n: 2, c: Ei, r: !0, q: !0 },
           },
         }),
         e.sm_m
@@ -10187,7 +10250,7 @@ var U = class e extends V.Message {
       return `CMarketingMessages_GetMarketingMessagesViewerRangeStats_Response`;
     }
   },
-  Di = class e extends V.Message {
+  Oi = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -10242,7 +10305,7 @@ var U = class e extends V.Message {
       return `CMarketingMessages_GetMarketingMessageClickedStats_Request`;
     }
   },
-  Oi = class e extends V.Message {
+  ki = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -10255,7 +10318,7 @@ var U = class e extends V.Message {
       return (
         (e.sm_m ||= {
           proto: e,
-          fields: { stats: { n: 1, c: Ti, r: !0, q: !0 } },
+          fields: { stats: { n: 1, c: Ei, r: !0, q: !0 } },
         }),
         e.sm_m
       );
@@ -10295,7 +10358,7 @@ var U = class e extends V.Message {
       return `CMarketingMessages_GetMarketingMessageClickedStats_Response`;
     }
   },
-  ki = class e extends V.Message {
+  Ai = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -10348,7 +10411,7 @@ var U = class e extends V.Message {
       return `CMarketingMessages_GetPartnerReadyToPublishMessages_Request`;
     }
   },
-  Ai = class e extends V.Message {
+  ji = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -10361,7 +10424,7 @@ var U = class e extends V.Message {
       return (
         (e.sm_m ||= {
           proto: e,
-          fields: { messages: { n: 1, c: Zr, r: !0, q: !0 } },
+          fields: { messages: { n: 1, c: Qr, r: !0, q: !0 } },
         }),
         e.sm_m
       );
@@ -10401,7 +10464,7 @@ var U = class e extends V.Message {
       return `CMarketingMessages_GetPartnerReadyToPublishMessages_Response`;
     }
   },
-  ji = class e extends V.Message {
+  Mi = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -10457,7 +10520,7 @@ var U = class e extends V.Message {
       return `CMarketingMessages_PartnerPublishMessage_Request`;
     }
   },
-  Mi = class e extends V.Message {
+  Ni = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(), V.Message.initialize(this, e, 0, -1, void 0, null));
@@ -10492,7 +10555,7 @@ var U = class e extends V.Message {
       return `CMarketingMessages_PartnerPublishMessage_Response`;
     }
   },
-  Ni = class e extends V.Message {
+  Pi = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -10548,7 +10611,7 @@ var U = class e extends V.Message {
       return `CMarketingMessages_GetPartnerMessagePreview_Request`;
     }
   },
-  Pi = class e extends V.Message {
+  Fi = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -10597,7 +10660,7 @@ var U = class e extends V.Message {
       return `CMarketingMessages_GetPartnerMessagePreview_Response`;
     }
   },
-  Fi = class e extends V.Message {
+  Ii = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -10659,7 +10722,7 @@ var U = class e extends V.Message {
       return `CMarketingMessage_GetMarketingMessagesForApps_Request`;
     }
   },
-  Ii = class e extends V.Message {
+  Li = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -10712,7 +10775,7 @@ var U = class e extends V.Message {
       return `CMarketingMessage_GetMarketingMessagesForApps_Response`;
     }
   },
-  Li = class e extends V.Message {
+  Ri = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -10765,7 +10828,7 @@ var U = class e extends V.Message {
       return `CMarketingMessage_GetMarketingMessagesForPartner_Request`;
     }
   },
-  Ri = class e extends V.Message {
+  zi = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -10818,13 +10881,13 @@ var U = class e extends V.Message {
       return `CMarketingMessage_GetMarketingMessagesForPartner_Response`;
     }
   },
-  zi;
+  Bi;
 (function (e) {
   function t(e, t, n) {
     return e.SendMsg(
       `MarketingMessages.GetActiveMarketingMessages#1`,
-      _(Qr, t, n),
-      $r,
+      _($r, t, n),
+      ei,
       { bConstMethod: !0, ePrivilege: 0, eWebAPIKeyRequirement: 1 },
     );
   }
@@ -10832,8 +10895,8 @@ var U = class e extends V.Message {
   function n(e, t, n) {
     return e.SendMsg(
       `MarketingMessages.GetPastMarketingMessages#1`,
-      _(ei, t, n),
-      ti,
+      _(ti, t, n),
+      ni,
       { bConstMethod: !0, ePrivilege: 4, rgBrowserAPISites: [`partner`] },
     );
   }
@@ -10841,8 +10904,8 @@ var U = class e extends V.Message {
   function r(e, t, n) {
     return e.SendMsg(
       `MarketingMessages.GetMarketingMessagesForUser#1`,
-      _(ni, t, n),
-      ri,
+      _(ri, t, n),
+      ii,
       { bConstMethod: !0, ePrivilege: 1, rgBrowserAPISites: [`all`] },
     );
   }
@@ -10850,8 +10913,8 @@ var U = class e extends V.Message {
   function i(e, t, n) {
     return e.SendMsg(
       `MarketingMessages.DoesUserHavePendingMarketingMessages#1`,
-      _(ai, t, n),
-      oi,
+      _(oi, t, n),
+      si,
       { bConstMethod: !0, ePrivilege: 1 },
     );
   }
@@ -10859,8 +10922,8 @@ var U = class e extends V.Message {
   function a(e, t, n) {
     return e.SendMsg(
       `MarketingMessages.GetDisplayMarketingMessage#1`,
-      _(si, t, n),
-      ci,
+      _(ci, t, n),
+      li,
       {
         bConstMethod: !0,
         ePrivilege: 0,
@@ -10873,8 +10936,8 @@ var U = class e extends V.Message {
   function o(e, t, n) {
     return e.SendMsg(
       `MarketingMessages.GetDisplayMarketingMessageForUser#1`,
-      _(si, t, n),
-      ci,
+      _(ci, t, n),
+      li,
       { bConstMethod: !0, ePrivilege: 1, rgBrowserAPISites: [`all`] },
     );
   }
@@ -10882,14 +10945,14 @@ var U = class e extends V.Message {
   function s(e, t, n) {
     return e.SendMsg(
       `MarketingMessages.GetDisplayMarketingMessageAdmin#1`,
-      _(si, t, n),
-      ci,
+      _(ci, t, n),
+      li,
       { bConstMethod: !0, ePrivilege: 4 },
     );
   }
   e.GetDisplayMarketingMessageAdmin = s;
   function c(e, t) {
-    return e.SendNotification(`MarketingMessages.MarkMessageSeen#1`, _(li, t), {
+    return e.SendNotification(`MarketingMessages.MarkMessageSeen#1`, _(ui, t), {
       ePrivilege: 1,
       rgBrowserAPISites: [`all`],
     });
@@ -10898,7 +10961,7 @@ var U = class e extends V.Message {
   function l(e, t) {
     return e.SendNotification(
       `MarketingMessages.MarkMessageClicked#1`,
-      _(ui, t),
+      _(di, t),
       { ePrivilege: 1, rgBrowserAPISites: [`all`] },
     );
   }
@@ -10906,8 +10969,8 @@ var U = class e extends V.Message {
   function u(e, t, n) {
     return e.SendMsg(
       `MarketingMessages.GetMarketingMessage#1`,
-      _(di, t, n),
-      fi,
+      _(fi, t, n),
+      pi,
       { ePrivilege: 2, eWebAPIKeyRequirement: 1 },
     );
   }
@@ -10915,8 +10978,8 @@ var U = class e extends V.Message {
   function d(e, t, n) {
     return e.SendMsg(
       `MarketingMessages.CreateMarketingMessage#1`,
-      _(hi, t, n),
-      gi,
+      _(gi, t, n),
+      _i,
       { ePrivilege: 4, rgBrowserAPISites: [`partner`] },
     );
   }
@@ -10924,8 +10987,8 @@ var U = class e extends V.Message {
   function f(e, t, n) {
     return e.SendMsg(
       `MarketingMessages.UpdateMarketingMessage#1`,
-      _(_i, t, n),
-      vi,
+      _(vi, t, n),
+      yi,
       { ePrivilege: 5, rgBrowserAPISites: [`partner`] },
     );
   }
@@ -10933,8 +10996,8 @@ var U = class e extends V.Message {
   function p(e, t, n) {
     return e.SendMsg(
       `MarketingMessages.DeleteMarketingMessage#1`,
-      _(yi, t, n),
-      bi,
+      _(bi, t, n),
+      xi,
       { ePrivilege: 4, rgBrowserAPISites: [`partner`] },
     );
   }
@@ -10942,8 +11005,8 @@ var U = class e extends V.Message {
   function m(e, t, n) {
     return e.SendMsg(
       `MarketingMessages.FindMarketingMessages#1`,
-      _(pi, t, n),
-      mi,
+      _(mi, t, n),
+      hi,
       { ePrivilege: 5, rgBrowserAPISites: [`partner`] },
     );
   }
@@ -10951,8 +11014,8 @@ var U = class e extends V.Message {
   function h(e, t, n) {
     return e.SendMsg(
       `MarketingMessages.GetMarketingMessageViewerStats#1`,
-      _(xi, t, n),
-      Ci,
+      _(Si, t, n),
+      wi,
       { ePrivilege: 4, rgBrowserAPISites: [`partner`] },
     );
   }
@@ -10960,8 +11023,8 @@ var U = class e extends V.Message {
   function ee(e, t, n) {
     return e.SendMsg(
       `MarketingMessages.GetMarketingMessagesViewerRangeStats#1`,
-      _(wi, t, n),
-      Ei,
+      _(Ti, t, n),
+      Di,
       { ePrivilege: 4, rgBrowserAPISites: [`partner`] },
     );
   }
@@ -10969,8 +11032,8 @@ var U = class e extends V.Message {
   function g(e, t, n) {
     return e.SendMsg(
       `MarketingMessages.GetMarketingMessageClickedStats#1`,
-      _(Di, t, n),
-      Oi,
+      _(Oi, t, n),
+      ki,
       { ePrivilege: 4, rgBrowserAPISites: [`partner`] },
     );
   }
@@ -10978,8 +11041,8 @@ var U = class e extends V.Message {
   function v(e, t, n) {
     return e.SendMsg(
       `MarketingMessages.GetPartnerReadyToPublishMessages#1`,
-      _(ki, t, n),
-      Ai,
+      _(Ai, t, n),
+      ji,
       { bConstMethod: !0, ePrivilege: 1, eWebAPIKeyRequirement: 2 },
     );
   }
@@ -10987,8 +11050,8 @@ var U = class e extends V.Message {
   function y(e, t, n) {
     return e.SendMsg(
       `MarketingMessages.PublishPartnerMessage#1`,
-      _(ji, t, n),
-      Mi,
+      _(Mi, t, n),
+      Ni,
       {
         bConstMethod: !0,
         ePrivilege: 1,
@@ -11001,8 +11064,8 @@ var U = class e extends V.Message {
   function te(e, t, n) {
     return e.SendMsg(
       `MarketingMessages.GetPartnerMessagePreview#1`,
-      _(Ni, t, n),
-      Pi,
+      _(Pi, t, n),
+      Fi,
       {
         bConstMethod: !0,
         ePrivilege: 1,
@@ -11015,8 +11078,8 @@ var U = class e extends V.Message {
   function b(e, t, n) {
     return e.SendMsg(
       `MarketingMessages.GetMarketingMessagesForPartner#1`,
-      _(Li, t, n),
-      Ri,
+      _(Ri, t, n),
+      zi,
       { bConstMethod: !0, ePrivilege: 1, eWebAPIKeyRequirement: 2 },
     );
   }
@@ -11024,21 +11087,21 @@ var U = class e extends V.Message {
   function ne(e, t, n) {
     return e.SendMsg(
       `MarketingMessages.GetMarketingMessagesForApps#1`,
-      _(Fi, t, n),
-      Ii,
+      _(Ii, t, n),
+      Li,
       { ePrivilege: 4 },
     );
   }
   e.GetMarketingMessagesForApps = ne;
-})((zi ||= {}));
-function Bi(e) {
-  return Vi(
+})((Bi ||= {}));
+function Vi(e) {
+  return Hi(
     e.coming_soon_display,
     e.steam_release_date,
     e.custom_release_date_message,
   );
 }
-function Vi(e, t, n, r) {
+function Hi(e, t, n, r) {
   switch (e) {
     case `date_full`:
       return ce(t);
@@ -11056,14 +11119,14 @@ function Vi(e, t, n, r) {
       return ``;
   }
 }
-function Hi(e) {
+function Ui(e) {
   if (e.bIncludeUnpublished) return `partner-unpublished`;
   if (e.bUsePartnerAPI) return `partner`;
 }
-function Ui(e, t) {
-  t.Body().set_context(Wi(e));
+function Wi(e, t) {
+  t.Body().set_context(Gi(e));
 }
-function Wi(e) {
+function Gi(e) {
   let t = new i();
   return (
     e.bUsePartnerAPI || t.set_country_code(e.country),
@@ -11071,10 +11134,10 @@ function Wi(e) {
     t
   );
 }
-function Gi(e, t) {
+function Ki(e, t) {
   e.Body().set_data_request(T.fromObject(t));
 }
-var Ki = t((e, t) => {
+var qi = t((e, t) => {
   var n = (function () {
       function e(e, t) {
         if (typeof e != `function`)
@@ -11310,7 +11373,7 @@ Values:
   }
   t.exports = n;
 });
-function qi(e) {
+function Ji(e) {
   return `appid` in e
     ? `app_${e.appid}`
     : `packageid` in e
@@ -11327,7 +11390,7 @@ function qi(e) {
                 ? `salepage_${e.salepagegid}`
                 : (g(e, `Unknown store item id type`), ``);
 }
-function Ji(e, t) {
+function Yi(e, t) {
   switch (e) {
     case 0:
       return `app_${t}`;
@@ -11350,9 +11413,9 @@ function Ji(e, t) {
       return (g(e, `Unknown EStoreItemType ${e} ${De(e)} `), ``);
   }
 }
-var Yi = /^(app|package|bundle|mtx|tag|creator|hubcategory|salepage)_(\d*)$/;
-function Xi(e) {
-  let t = e.match(Yi);
+var Xi = /^(app|package|bundle|mtx|tag|creator|hubcategory|salepage)_(\d*)$/;
+function Zi(e) {
+  let t = e.match(Xi);
   if (t)
     switch (t[1]) {
       case `app`:
@@ -11372,8 +11435,8 @@ function Xi(e) {
     }
   P(!1, `Failed to parse StoreItemID ${e}`);
 }
-function Zi(e) {
-  let t = e.match(Yi);
+function Qi(e) {
+  let t = e.match(Xi);
   if (t)
     switch (t[1]) {
       case `app`:
@@ -11393,7 +11456,7 @@ function Zi(e) {
     }
   return { item_type: -1, id: t ? parseInt(t[2]) : 0 };
 }
-function Qi(e) {
+function $i(e) {
   let t = e.item_type ?? -1,
     n = e.id || 0;
   switch (t) {
@@ -11419,13 +11482,13 @@ function Qi(e) {
       return;
   }
 }
-var $i = e(Ki(), 1);
-function ea(e, t, n, r, i = !1) {
+var ea = e(qi(), 1);
+function ta(e, t, n, r, i = !1) {
   P(
     !t.bIncludeUnpublished || !!t.bUsePartnerAPI,
     `bIncludeUnpublished requires bUsePartnerAPI`,
   );
-  let a = new $i.default(
+  let a = new ea.default(
     async (n) => {
       let a = new Set(),
         o = new Map(),
@@ -11450,10 +11513,10 @@ function ea(e, t, n, r, i = !1) {
         c.included_item_data_request = t;
       }
       let l = xe.Init(te);
-      (Ui(t, l), Gi(l, c));
+      (Wi(t, l), Ki(l, c));
       let u = [];
       a.forEach((e) => {
-        let t = Xi(e);
+        let t = Zi(e);
         t && (l.Body().add_ids(E.fromObject(t)), u.push(e));
       });
       let d;
@@ -11471,24 +11534,24 @@ function ea(e, t, n, r, i = !1) {
         .store_items()
         .forEach((e, t) => {
           let n = e.item_type(),
-            r = n === void 0 ? u[t] : Ji(n, e.gid() ?? e.id());
+            r = n === void 0 ? u[t] : Yi(n, e.gid() ?? e.id());
           r && f.set(r, e);
         }),
-        r && ta(f, s, o, c.included_item_data_request, r));
+        r && na(f, s, o, c.included_item_data_request, r));
       let p = new Map();
       return n.map((e) => {
         let [t] = Qe(e, `|`),
           n = f.get(t);
-        if (!n) return { ...Zi(t), success: 2 };
+        if (!n) return { ...Qi(t), success: 2 };
         let r = p.get(t);
         return (r || ((r = n.toObject()), p.set(t, r)), r);
       });
     },
     { maxBatchSize: 500, cache: !1, ...n },
   );
-  return ((a.cacheScope = Hi(t)), a);
+  return ((a.cacheScope = Ui(t)), a);
 }
-function ta(e, t, n, r, i) {
+function na(e, t, n, r, i) {
   e.forEach((e, a) => {
     let o = n.get(a);
     if ((P(o, `Missing request data for ${a}`), !o)) return;
@@ -11519,19 +11582,19 @@ function ta(e, t, n, r, i) {
         i(e, r);
   });
 }
-function na(e) {
-  let t = q();
-  return L(qa(t, e));
-}
 function ra(e) {
-  return aa(e, qa);
+  let t = q();
+  return L(Ja(t, e));
 }
 function ia(e) {
-  return aa(e, Sa, `include_assets`);
+  return oa(e, Ja);
 }
-function aa(e, t, n) {
+function aa(e) {
+  return oa(e, Ca, `include_assets`);
+}
+function oa(e, t, n) {
   let r = q(),
-    i = ke(),
+    i = Fe(),
     a = e && `packageid` in e && !!e.packageid,
     o;
   if (a) {
@@ -11540,99 +11603,99 @@ function aa(e, t, n) {
       t.included_appids?.length == 1 &&
       (o = { appid: t.included_appids[0] });
   }
-  let { data: s } = L({ ...oa(r, e, n), enabled: a && !o });
+  let { data: s } = L({ ...sa(r, e, n), enabled: a && !o });
   return (s && s.length == 1 && (o = { appid: s[0] }), L(t(r, a && o ? o : e)));
 }
-function oa(e, t, n) {
+function sa(e, t, n) {
   let r = t && `appid` in t && !!t.appid;
   return {
     queryKey: K(t, `include_included_items`, e.cacheScope),
     queryFn: async () => (
-      n && no(e, t, n).catch(() => {}),
-      (await no(e, t, `include_included_items`)).included_appids ?? []
+      n && ro(e, t, n).catch(() => {}),
+      (await ro(e, t, `include_included_items`)).included_appids ?? []
     ),
     initialData: r ? [t.appid] : void 0,
     enabled: !r,
   };
 }
-function sa(e, t, n, r) {
+function ca(e, t, n, r) {
   e.setQueryData(K(t, `include_included_items`, r), n.included_appids ?? []);
-}
-function ca(e) {
-  let t = q();
-  return L(ya(t, e));
 }
 function la(e) {
   let t = q();
-  return L(Ja(t, e));
+  return L(ba(t, e));
 }
 function ua(e) {
   let t = q();
-  return L(e && `bundleid` in e ? Ja(t, e) : Ya(t, e));
+  return L(Ya(t, e));
 }
-function da(e, t = !1) {
-  let n = q();
-  return L(t ? ka(n, e) : Sa(n, e));
-}
-function fa(e) {
+function da(e) {
   let t = q();
-  return L(wa(t, e));
+  return L(e && `bundleid` in e ? Ya(t, e) : Xa(t, e));
+}
+function fa(e, t = !1) {
+  let n = q();
+  return L(t ? Aa(n, e) : Ca(n, e));
 }
 function pa(e) {
   let t = q();
-  return L(Da(t, e));
+  return L(Ta(t, e));
 }
 function ma(e) {
   let t = q();
-  return L(ja(t, e));
+  return L(Oa(t, e));
 }
 function ha(e) {
   let t = q();
-  return L(Na(t, e));
+  return L(Ma(t, e));
 }
 function ga(e) {
   let t = q();
-  return L(Fa(t, e));
+  return L(Pa(t, e));
 }
 function _a(e) {
   let t = q();
-  return L(La(t, e));
+  return L(Ia(t, e));
 }
 function va(e) {
   let t = q();
-  return L(za(t, e));
+  return L(Ra(t, e));
 }
-function ya(e, t) {
+function ya(e) {
+  let t = q();
+  return L(Ba(t, e));
+}
+function ba(e, t) {
   return W(e, t, `include_basic_info`, `basic_info`);
 }
-function ba(e, t, n, r) {
+function xa(e, t, n, r) {
   G(e, t, n, `include_basic_info`, `basic_info`, r);
 }
-function xa(e, t, n, r) {
+function Sa(e, t, n, r) {
   G(e, t, n, `include_full_description`, `full_description_bbcode`, r);
 }
-function Sa(e, t) {
+function Ca(e, t) {
   return W(e, t, `include_assets`, `assets`);
 }
-function Ca(e, t, n, r) {
+function wa(e, t, n, r) {
   G(e, t, n, `include_assets`, `assets`, r);
 }
-function wa(e, t) {
+function Ta(e, t) {
   return W(e, t, `include_screenshots`, `screenshots`);
 }
-function Ta(e, t, n, r) {
+function Ea(e, t, n, r) {
   G(e, t, n, `include_screenshots`, `screenshots`, r);
 }
-function Ea(e, t, n, r) {
+function Da(e, t, n, r) {
   G(e, t, n, `include_links`, `links`, r);
 }
-function Da(e, t) {
+function Oa(e, t) {
   return W(e, t, `include_trailers`, `trailers`);
 }
-function Oa(e, t, n, r) {
+function ka(e, t, n, r) {
   G(e, t, n, `include_trailers`, `trailers`, r);
 }
-function ka(e, t) {
+function Aa(e, t) {
   return W(
     e,
     t,
@@ -11640,59 +11703,59 @@ function ka(e, t) {
     `assets_without_overrides`,
   );
 }
-function Aa(e, t, n, r) {
+function ja(e, t, n, r) {
   G(e, t, n, `include_assets_without_overrides`, `assets_without_overrides`, r);
 }
-function ja(e, t) {
+function Ma(e, t) {
   return W(e, t, `include_reviews`, `reviews`);
 }
-function Ma(e, t, n, r) {
+function Na(e, t, n, r) {
   G(e, t, n, `include_reviews`, `reviews`, r);
 }
-function Na(e, t) {
+function Pa(e, t) {
   return W(e, t, `include_release`, `release`);
 }
-function Pa(e, t, n, r) {
+function Fa(e, t, n, r) {
   G(e, t, n, `include_release`, `release`, r);
 }
-function Fa(e, t) {
+function Ia(e, t) {
   return W(e, t, `top_tags`, `tags`);
 }
-function Ia(e, t, n, r) {
+function La(e, t, n, r) {
   G(e, t, n, `top_tags`, `tags`, r);
 }
-function La(e, t) {
+function Ra(e, t) {
   return W(e, t, `include_platforms`, `platforms`);
 }
-function Ra(e, t, n, r) {
+function za(e, t, n, r) {
   G(e, t, n, `include_platforms`, `platforms`, r);
 }
-function za(e, t) {
+function Ba(e, t) {
   return W(e, t, `apply_user_filters`, `user_filter_failure`);
 }
-function Ba(e, t, n, r) {
+function Va(e, t, n, r) {
   G(e, t, n, `apply_user_filters`, `user_filter_failure`, r);
 }
-function Va(e, t, n, r) {
+function Ha(e, t, n, r) {
   e.setQueryData(K(t, `include_all_purchase_options`, r), {
     purchase_options: n.purchase_options,
     package_groups: n.package_groups,
     purchase_notes: n.purchase_notes,
   });
 }
-function Ha(e, t, n, r) {
+function Ua(e, t, n, r) {
   G(e, t, n, `include_supported_languages`, `supported_languages`, r);
 }
-function Ua(e, t, n, r) {
+function Wa(e, t, n, r) {
   G(e, t, n, `include_extra_details`, `extra_details`, r);
 }
-function Wa(e, t, n, r) {
+function Ga(e, t, n, r) {
   G(e, t, n, `include_ratings`, `game_rating`, r);
 }
-function Ga(e, t, n, r) {
+function Ka(e, t, n, r) {
   G(e, t, n, `include_optin_registration_tags`, `optin_registration_tags`, r);
 }
-function Ka(e) {
+function qa(e) {
   return e
     ? `appid` in e && !e.appid
       ? (P(!1, `Invalid appid passed to useStoreItem`), !1)
@@ -11704,32 +11767,32 @@ function Ka(e) {
 function W(e, t, n, r) {
   return {
     queryKey: K(t, n, e.cacheScope),
-    queryFn: async () => (await no(e, t, n))[r] || null,
+    queryFn: async () => (await ro(e, t, n))[r] || null,
     staleTime: 216e5,
-    enabled: Ka(t),
+    enabled: qa(t),
   };
 }
 function G(e, t, n, r, i, a) {
   e.setQueryData(K(t, r, a), n[i] ?? null);
 }
-function qa(e, t) {
-  return {
-    queryKey: K(t, `default_info`, e.cacheScope),
-    queryFn: async () => eo(await no(e, t, `default_info`)),
-    staleTime: 216e5,
-    enabled: Ka(t),
-  };
-}
 function Ja(e, t) {
   return {
-    ...qa(e, t),
-    select: (e) => e.best_purchase_option || null,
-    staleTime: 6e5,
+    queryKey: K(t, `default_info`, e.cacheScope),
+    queryFn: async () => to(await ro(e, t, `default_info`)),
+    staleTime: 216e5,
+    enabled: qa(t),
   };
 }
 function Ya(e, t) {
   return {
-    ...Xa(e, t),
+    ...Ja(e, t),
+    select: (e) => e.best_purchase_option || null,
+    staleTime: 6e5,
+  };
+}
+function Xa(e, t) {
+  return {
+    ...Za(e, t),
     select: (e) =>
       e?.purchase_options && e.purchase_options.length > 0
         ? e.purchase_options[0]
@@ -11737,12 +11800,12 @@ function Ya(e, t) {
     staleTime: 6e5,
   };
 }
-function Xa(e, t) {
+function Za(e, t) {
   let n = `include_all_purchase_options`;
   return {
     queryKey: K(t, n, e.cacheScope),
     queryFn: async () => {
-      let r = await no(e, t, n);
+      let r = await ro(e, t, n);
       return {
         purchase_options: r.purchase_options,
         package_groups: r.package_groups,
@@ -11750,52 +11813,52 @@ function Xa(e, t) {
       };
     },
     staleTime: 6e5,
-    enabled: Ka(t),
+    enabled: qa(t),
   };
 }
-var Za = `StoreItem`;
+var Qa = `StoreItem`;
 function K(e, t, n) {
-  let r = [Za, e && qi(e), t];
+  let r = [Qa, e && Ji(e), t];
   return (n && r.push(n), r);
 }
-function Qa(e, t, n, r) {
-  let i = Qi(t);
+function $a(e, t, n, r) {
+  let i = $i(t);
   i &&
-    (to(e, i, t, r),
-    n.include_basic_info && ba(e, i, t, r),
-    n.include_assets && Ca(e, i, t, r),
-    n.include_screenshots && Ta(e, i, t, r),
-    n.include_links && Ea(e, i, t, r),
-    n.include_trailers && Oa(e, i, t, r),
-    n.include_assets_without_overrides && Aa(e, i, t, r),
-    n.include_reviews && Ma(e, i, t, r),
-    n.include_release && Pa(e, i, t, r),
-    n.include_tag_count && n.include_tag_count > 0 && Ia(e, i, t, r),
-    n.include_platforms && Ra(e, i, t, r),
-    n.apply_user_filters && Ba(e, i, t, r),
-    n.include_all_purchase_options && Va(e, i, t, r),
-    n.include_full_description && xa(e, i, t, r),
-    n.include_supported_languages && Ha(e, i, t, r),
-    n.include_extra_details && Ua(e, i, t, r),
-    n.include_ratings && Wa(e, i, t, r),
-    n.include_optin_registration_tags && Ga(e, i, t, r),
-    n.include_included_items && sa(e, i, t, r),
+    (no(e, i, t, r),
+    n.include_basic_info && xa(e, i, t, r),
+    n.include_assets && wa(e, i, t, r),
+    n.include_screenshots && Ea(e, i, t, r),
+    n.include_links && Da(e, i, t, r),
+    n.include_trailers && ka(e, i, t, r),
+    n.include_assets_without_overrides && ja(e, i, t, r),
+    n.include_reviews && Na(e, i, t, r),
+    n.include_release && Fa(e, i, t, r),
+    n.include_tag_count && n.include_tag_count > 0 && La(e, i, t, r),
+    n.include_platforms && za(e, i, t, r),
+    n.apply_user_filters && Va(e, i, t, r),
+    n.include_all_purchase_options && Ha(e, i, t, r),
+    n.include_full_description && Sa(e, i, t, r),
+    n.include_supported_languages && Ua(e, i, t, r),
+    n.include_extra_details && Wa(e, i, t, r),
+    n.include_ratings && Ga(e, i, t, r),
+    n.include_optin_registration_tags && Ka(e, i, t, r),
+    n.include_included_items && ca(e, i, t, r),
     n.include_included_items &&
       n.included_item_data_request &&
       (t.included_items?.included_apps?.forEach((t) =>
-        Qa(e, t, n.included_item_data_request, r),
+        $a(e, t, n.included_item_data_request, r),
       ),
       t.included_items?.included_packages?.forEach((t) =>
-        Qa(e, t, n.included_item_data_request, r),
+        $a(e, t, n.included_item_data_request, r),
       ),
       t.included_items?.included_bundles?.forEach((t) =>
-        Qa(e, t, n.included_item_data_request, r),
+        $a(e, t, n.included_item_data_request, r),
       ),
       t.included_items?.included_creators?.forEach((t) =>
-        Qa(e, t, n.included_item_data_request, r),
+        $a(e, t, n.included_item_data_request, r),
       )));
 }
-var $a = [
+var eo = [
   `assets`,
   `tagids`,
   `tags`,
@@ -11817,25 +11880,25 @@ var $a = [
   `extra_details`,
   `optin_registration_tags`,
 ];
-function eo(e) {
+function to(e) {
   let t = { ...e };
-  for (let e of $a) delete t[e];
+  for (let e of eo) delete t[e];
   return t;
 }
-function to(e, t, n, r) {
-  e.setQueryData(K(t, `default_info`, r), eo(n));
+function no(e, t, n, r) {
+  e.setQueryData(K(t, `default_info`, r), to(n));
 }
-async function no(e, t, n) {
-  return await e.load(`${qi(t)}|${n}`);
+async function ro(e, t, n) {
+  return await e.load(`${Ji(t)}|${n}`);
 }
-var ro = B.createContext({});
+var io = B.createContext({});
 function q() {
-  return B.useContext(ro).dataLoader;
+  return B.useContext(io).dataLoader;
 }
-function io() {
-  return B.useContext(ro);
+function ao() {
+  return B.useContext(io);
 }
-function ao(e) {
+function oo(e) {
   let {
       context: t,
       msDelayBatch: n,
@@ -11844,8 +11907,8 @@ function ao(e) {
       bRejectOnRequestFailure: a,
       children: o,
     } = e,
-    s = Oe(),
-    c = ke(),
+    s = ke(),
+    c = Fe(),
     { country: l, language: u, bUsePartnerAPI: d, bIncludeUnpublished: f } = t,
     p = B.useMemo(
       () => ({
@@ -11856,25 +11919,25 @@ function ao(e) {
       }),
       [l, u, d, f],
     ),
-    m = Hi(p),
+    m = Ui(p),
     h = B.useCallback(
       (e, t) => {
-        (Qa(c, e.toObject(), t, m), i && i(e, t));
+        ($a(c, e.toObject(), t, m), i && i(e, t));
       },
       [c, i, m],
     ),
     ee = r || s,
     g = B.useMemo(() => {
-      let e = n ? oo(n) : void 0;
-      return ea(ee, p, { cache: !1, batchScheduleFn: e }, h, a);
+      let e = n ? so(n) : void 0;
+      return ta(ee, p, { cache: !1, batchScheduleFn: e }, h, a);
     }, [ee, h, p, n, a]),
     _ = B.useMemo(
       () => ({ dataLoader: g, storeBrowseContext: p, cacheStoreItemData: h }),
       [g, p, h],
     );
-  return (0, tr.jsx)(ro.Provider, { value: _, children: o });
+  return (0, tr.jsx)(io.Provider, { value: _, children: o });
 }
-function oo(e) {
+function so(e) {
   let t = 0;
   return (n) => {
     let r,
@@ -11885,24 +11948,24 @@ function oo(e) {
       }, r));
   };
 }
-var so = B.createContext({ eAdultOnlyMediaBehavior: `masked` }),
-  co = {
+var co = B.createContext({ eAdultOnlyMediaBehavior: `masked` }),
+  lo = {
     name: `forceallages`,
     preferenceControls: { isTechnicallyNecessary: !0 },
   };
-function lo() {
+function uo() {
   return B.useMemo(() => {
-    let e = Ye(co);
+    let e = Ye(lo);
     return !!(
       (e && e !== `0`) ||
       (s.IN_MOBILE_WEBVIEW && navigator.userAgent.match(/Android/))
     );
   }, []);
 }
-function uo() {
-  let { eAdultOnlyMediaBehavior: e } = B.useContext(so),
-    t = go();
-  return lo() ||
+function fo() {
+  let { eAdultOnlyMediaBehavior: e } = B.useContext(co),
+    t = _o();
+  return uo() ||
     (e == `masked` &&
       (u.excluded_content_descriptors.includes(4) ||
         u.excluded_content_descriptors.includes(3)))
@@ -11911,42 +11974,42 @@ function uo() {
       ? `allowed`
       : e;
 }
-function fo() {
-  return uo() != `allowed`;
+function po() {
+  return fo() != `allowed`;
 }
-var po = {
+var mo = {
   name: `bDisableAOWarning`,
   options: { path: `/` },
   preferenceControls: { isTechnicallyNecessary: !0 },
 };
 2 * Ee.PerDay;
-function mo() {
-  let e = Ye(po),
+function ho() {
+  let e = Ye(mo),
     t = e ? parseInt(e) : 0;
   return t == 0 ? null : t;
 }
-function ho() {
+function go() {
   return {
     queryKey: [`AOWarningCookie`],
-    queryFn: () => mo(),
-    placeholderData: () => mo(),
+    queryFn: () => ho(),
+    placeholderData: () => ho(),
     staleTime: 0,
   };
 }
-function go() {
-  let { data: e } = L(ho());
+function _o() {
+  let { data: e } = L(go());
   return e && e > Date.now() / 1e3;
 }
-function _o(e) {
-  let { eAdultOnlyMediaBehavior: t } = B.useContext(so),
-    n = lo(),
+function vo(e) {
+  let { eAdultOnlyMediaBehavior: t } = B.useContext(co),
+    n = uo(),
     r = t == `allowed` && !n,
-    { data: i } = na(r ? void 0 : e);
+    { data: i } = ra(r ? void 0 : e);
   return r || !e ? !1 : !i || !!i.content_descriptorids?.includes(3);
 }
-function vo(e, t) {
-  let { data: n } = pa(e),
-    r = fo();
+function yo(e, t) {
+  let { data: n } = ma(e),
+    r = po();
   return B.useMemo(() => {
     if (n === void 0) return;
     if (n === null) return null;
@@ -11954,25 +12017,25 @@ function vo(e, t) {
     return r && !t ? e.filter((e) => !!e.all_ages) : e;
   }, [n, r, t]);
 }
-function yo(e) {
-  let t = vo(e);
+function bo(e) {
+  let t = yo(e);
   if (t && t.length != 0) return t[0];
 }
-function bo(e) {
+function xo(e) {
   let { trailer: t, ...n } = e,
-    r = xo(t);
+    r = So(t);
   return (0, tr.jsx)(`img`, { ...n, src: r, alt: t.trailer_name });
 }
-function xo(e) {
+function So(e) {
   return `${s.STORE_ITEM_BASE_URL}${e.trailer_url_format.replace("${FILENAME}", e.screenshot_full ?? e.screenshot_medium ?? ``)}`;
 }
-function So(e, t) {
+function Co(e, t) {
   return `${s.VIDEO_CDN_URL}store_trailers/${e.trailer_url_format.replace("${FILENAME}", t)}`;
 }
-function Co(e, t) {
+function wo(e, t) {
   return `${s.VIDEO_CDN_URL}store_trailers/${t}`;
 }
-function wo(e) {
+function To(e) {
   let t =
     typeof e.captions_manifest == `function`
       ? e.captions_manifest()
@@ -11988,7 +12051,7 @@ function wo(e) {
   )
     return `${r}/${t}`;
 }
-function To(e) {
+function Eo(e) {
   let t = [];
   e.adaptive_trailers &&
     (t = e.adaptive_trailers
@@ -11996,17 +12059,17 @@ function To(e) {
         (e) =>
           (e.encoding == `dash_h264` || e.encoding == `dash_av1`) && e.cdn_path,
       )
-      .map((t) => Co(e, t.cdn_path || ``)));
+      .map((t) => wo(e, t.cdn_path || ``)));
   let n = [];
   return (
     e.adaptive_trailers &&
       (n = e.adaptive_trailers
         .filter((e) => e.encoding == `hls_h264` && e.cdn_path)
-        .map((t) => Co(e, t.cdn_path || ``))),
+        .map((t) => wo(e, t.cdn_path || ``))),
     { rgDashTrailers: t, rgHlsTrailers: n }
   );
 }
-var Eo = class e {
+var Do = class e {
   m_eItemType;
   m_unID;
   m_bVisible = !1;
@@ -12076,11 +12139,11 @@ var Eo = class e {
   MergeData(e, t) {
     (t.include_assets &&
       !this.m_Assets &&
-      ((this.m_Assets = new Oo(e.assets(), e.id())),
+      ((this.m_Assets = new ko(e.assets(), e.id())),
       (this.m_DataRequested.include_assets = !0)),
       t.include_assets_without_overrides &&
         !this.m_AssetsWithoutOverrides &&
-        ((this.m_AssetsWithoutOverrides = new Oo(
+        ((this.m_AssetsWithoutOverrides = new ko(
           e.assets_without_overrides(),
           e.id(),
         )),
@@ -12101,11 +12164,11 @@ var Eo = class e {
         (this.m_DataRequested.include_all_purchase_options = !0)),
       t.include_screenshots &&
         !this.m_Screenshots &&
-        ((this.m_Screenshots = new jo(e.screenshots())),
+        ((this.m_Screenshots = new Mo(e.screenshots())),
         (this.m_DataRequested.include_screenshots = !0)),
       t.include_trailers &&
         !this.m_Trailers &&
-        ((this.m_Trailers = new ko(e.trailers())),
+        ((this.m_Trailers = new Ao(e.trailers())),
         (this.m_DataRequested.include_trailers = !0)),
       t.include_tag_count &&
         t.include_tag_count > this.m_rgStoreTags.length &&
@@ -12373,7 +12436,7 @@ var Eo = class e {
     return (
       this.BCheckDataRequestIncluded({ include_basic_info: !0 }),
       this.m_BasicInfo
-        ? Do([
+        ? Oo([
             ...this.m_BasicInfo.developers,
             ...this.m_BasicInfo.publishers,
             ...this.m_BasicInfo.franchises,
@@ -12384,19 +12447,19 @@ var Eo = class e {
   GetAllPublisherCreatorClans() {
     return (
       this.BCheckDataRequestIncluded({ include_basic_info: !0 }),
-      this.m_BasicInfo ? Do(this.m_BasicInfo.publishers) : []
+      this.m_BasicInfo ? Oo(this.m_BasicInfo.publishers) : []
     );
   }
   GetAllDeveloperCreatorClans() {
     return (
       this.BCheckDataRequestIncluded({ include_basic_info: !0 }),
-      this.m_BasicInfo ? Do(this.m_BasicInfo.developers) : []
+      this.m_BasicInfo ? Oo(this.m_BasicInfo.developers) : []
     );
   }
   GetAllFranchiseCreatorClans() {
     return (
       this.BCheckDataRequestIncluded({ include_basic_info: !0 }),
-      this.m_BasicInfo ? Do(this.m_BasicInfo.franchises) : []
+      this.m_BasicInfo ? Oo(this.m_BasicInfo.franchises) : []
     );
   }
   GetCapsuleHeadline() {
@@ -12461,7 +12524,7 @@ var Eo = class e {
       this.m_ReleaseInfo?.is_coming_soon)
     ) {
       if (this.m_ReleaseInfo?.coming_soon_display)
-        return Bi(this.m_ReleaseInfo);
+        return Vi(this.m_ReleaseInfo);
       if (this.m_ReleaseInfo?.custom_release_date_message)
         return this.m_ReleaseInfo.custom_release_date_message;
       let e = this.m_ReleaseInfo?.steam_release_date;
@@ -12616,12 +12679,12 @@ var Eo = class e {
     return this.m_strInternalName;
   }
 };
-function Do(e) {
+function Oo(e) {
   if (!e?.length) return [];
   let t = e.map((e) => e.creator_clan_account_id).filter((e) => !!e);
   return Array.from(new Set(t));
 }
-var Oo = class {
+var ko = class {
     m_strMainCapsuleURL;
     m_strSmallCapsuleURL;
     m_strHeaderURL;
@@ -12747,19 +12810,19 @@ var Oo = class {
       return this.m_strCommunityIcon_Full;
     }
   },
-  ko = class {
+  Ao = class {
     m_mapTrailer;
     m_highlightTrailers;
     m_highlightTrailersAllAges;
     m_otherTrailers;
     m_otherTrailersAllAges;
     constructor(e) {
-      ((this.m_highlightTrailers = e.highlights()?.map((e) => new Ao(e)) ?? []),
+      ((this.m_highlightTrailers = e.highlights()?.map((e) => new jo(e)) ?? []),
         (this.m_highlightTrailersAllAges = this.m_highlightTrailers.filter(
           (e) => e.BIsAllAges(),
         )),
         (this.m_otherTrailers =
-          e.other_trailers()?.map((e) => new Ao(e)) ?? []),
+          e.other_trailers()?.map((e) => new jo(e)) ?? []),
         (this.m_otherTrailersAllAges = this.m_otherTrailers.filter((e) =>
           e.BIsAllAges(),
         )),
@@ -12790,7 +12853,7 @@ var Oo = class {
       return this.m_mapTrailer.get(e);
     }
   },
-  Ao = class {
+  jo = class {
     m_strTrailerName;
     m_eTrailerCategory;
     m_nBaseID;
@@ -12833,7 +12896,7 @@ var Oo = class {
         t.length > 0 && (this.m_rgHlsTrailer = t[0]);
       }
       ((this.m_bIsAllAges = e.all_ages() ?? !0),
-        (this.m_strCaptionManifest = wo(e)));
+        (this.m_strCaptionManifest = To(e)));
     }
     GetName() {
       return this.m_strTrailerName;
@@ -12898,7 +12961,7 @@ var Oo = class {
       return x.VIDEO_CDN_URL + `/store_trailers/` + e.replace("${FILENAME}", t);
     }
   },
-  jo = class {
+  Mo = class {
     m_rgAllScreenshots;
     m_rgOnlyAllAgesScreenshots;
     constructor(e) {
@@ -12917,7 +12980,7 @@ var Oo = class {
       return this.m_rgOnlyAllAgesScreenshots;
     }
   };
-function Mo(e) {
+function No(e) {
   if (e)
     switch (e.item_type) {
       case 0:
@@ -12945,7 +13008,7 @@ function Mo(e) {
         return;
     }
 }
-function No(e, t) {
+function Po(e, t) {
   typeof window < `u` && (window[e] = t);
 }
 function J(e, t) {
@@ -12985,12 +13048,12 @@ function J(e, t) {
       : e
     : t;
 }
-async function Po(e, t) {
+async function Fo(e, t) {
   let n = await e,
     r = await t;
   return n == 1 ? r : n;
 }
-var Fo = class e {
+var Io = class e {
   k_QueueWaitUntilRequestMS = 5;
   k_nMaxBatchSize = 250;
   m_bReturnUnavailableItems = !1;
@@ -13036,7 +13099,7 @@ var Fo = class e {
   static Get() {
     return (
       e.sm_instance ||
-        ((e.sm_instance = new e()), No(`StoreItemCache`, e.sm_instance)),
+        ((e.sm_instance = new e()), Po(`StoreItemCache`, e.sm_instance)),
       e.sm_instance
     );
   }
@@ -13325,7 +13388,7 @@ var Fo = class e {
       case 6:
         r = this.m_mapHubCategoriesInFlight.get(e);
     }
-    return r && Eo.BDataRequestContainsOtherDataRequest(r.dataRequest, n)
+    return r && Do.BDataRequestContainsOtherDataRequest(r.dataRequest, n)
       ? r.promise
       : null;
   }
@@ -13344,7 +13407,7 @@ var Fo = class e {
         ((t = J(n?.dataRequest, t)),
           n && u.push(n.promise),
           this.m_mapAppsInFlight.set(e, {
-            promise: n ? Po(n.promise, c) : c,
+            promise: n ? Fo(n.promise, c) : c,
             dataRequest: t,
           }));
       }
@@ -13359,7 +13422,7 @@ var Fo = class e {
           ((t = J(n?.dataRequest, t)),
             n && u.push(n.promise),
             this.m_mapPackageInFlight.set(e, {
-              promise: n ? Po(n.promise, c) : c,
+              promise: n ? Fo(n.promise, c) : c,
               dataRequest: t,
             }));
         }
@@ -13374,7 +13437,7 @@ var Fo = class e {
           ((t = J(n?.dataRequest, t)),
             n && u.push(n.promise),
             this.m_mapBundleInFlight.set(e, {
-              promise: n ? Po(n.promise, c) : c,
+              promise: n ? Fo(n.promise, c) : c,
               dataRequest: t,
             }));
         }
@@ -13389,7 +13452,7 @@ var Fo = class e {
           ((t = J(n?.dataRequest, t)),
             n && u.push(n.promise),
             this.m_mapTagsInFlight.set(e, {
-              promise: n ? Po(n.promise, c) : c,
+              promise: n ? Fo(n.promise, c) : c,
               dataRequest: t,
             }));
         }
@@ -13404,7 +13467,7 @@ var Fo = class e {
           ((t = J(n?.dataRequest, t)),
             n && u.push(n.promise),
             this.m_mapCreatorsInFlight.set(e, {
-              promise: n ? Po(n.promise, c) : c,
+              promise: n ? Fo(n.promise, c) : c,
               dataRequest: t,
             }));
         }
@@ -13419,7 +13482,7 @@ var Fo = class e {
           ((t = J(n?.dataRequest, t)),
             n && u.push(n.promise),
             this.m_mapHubCategoriesInFlight.set(e, {
-              promise: n ? Po(n.promise, c) : c,
+              promise: n ? Fo(n.promise, c) : c,
               dataRequest: t,
             }));
         }
@@ -13519,14 +13582,14 @@ var Fo = class e {
           let e = xe.Init(dr);
           e.Body().set_include_unpublished(!1);
           let r = e.Body().getitems_request(!0);
-          (r.set_context(Yr(this.m_bUsePartnerAPI)),
+          (r.set_context(Xr(this.m_bUsePartnerAPI)),
             r.set_data_request(T.fromObject(t)),
             r.set_ids(n),
             i.push(hr.GetItems(this.GetServiceTransport(), e)));
         } else {
           let e = xe.Init(te);
-          (Jr(e, this.m_bUsePartnerAPI),
-            Xr(e, t),
+          (Yr(e, this.m_bUsePartnerAPI),
+            Zr(e, t),
             e.Body().set_ids(n),
             i.push(h.GetItems(this.GetServiceTransport(), e)));
         }
@@ -13806,7 +13869,7 @@ var Fo = class e {
     }
     let i = r.get(e.id());
     if (
-      (i ? i.MergeData(e, t) : ((i = new Eo(e, t)), r.set(e.id(), i)),
+      (i ? i.MergeData(e, t) : ((i = new Do(e, t)), r.set(e.id(), i)),
       t.include_included_items && e.included_items(!1))
     ) {
       let n = t.included_item_data_request ?? {
@@ -13819,8 +13882,8 @@ var Fo = class e {
     return i;
   }
 };
-b([y], Fo.prototype, `ReadItem`, null);
-var Io = {
+b([y], Io.prototype, `ReadItem`, null);
+var Lo = {
   unknown: 0,
   "store.steampowered.com": 1,
   "steamcommunity.com": 2,
@@ -14542,8 +14605,8 @@ var Io = {
   "home-sale-crosspromo": 100830,
   "sale-crosspromo": 100831,
 };
-function Lo(e) {
-  return e in Io;
+function Ro(e) {
+  return e in Lo;
 }
 var Y = class e {
   static InstrumentLink(t, n, r = null) {
@@ -14600,16 +14663,16 @@ var Y = class e {
   }
   static EncodeEventComponent(e) {
     return e
-      ? Lo(e)
-        ? `` + Io[e]
+      ? Ro(e)
+        ? `` + Lo[e]
         : (e.match(/^[0-9]+$/) || (e = e.replace(/^[0-9]+/, ``)),
           e.replace(/[^a-zA-Z0-9\- ]+/g, ``))
       : ``;
   }
   static DecodeEventComponent(t) {
     let n = t && parseInt(t);
-    if (n && Io) {
-      for (let e in Io) if (Io[e] == n) return e;
+    if (n && Lo) {
+      for (let e in Lo) if (Lo[e] == n) return e;
     }
     return e.SanitizeEventComponent(t);
   }
@@ -14617,7 +14680,7 @@ var Y = class e {
     return !e || !e.match(/^[a-zA-Z0-9\-.]*$/) ? `` : e;
   }
 };
-function Ro(e) {
+function zo(e) {
   return {
     ...e,
     domain: Y.SanitizeEventComponent(e.domain),
@@ -14628,15 +14691,15 @@ function Ro(e) {
     depth: e.depth || 0,
   };
 }
-var zo = B.createContext({});
+var Bo = B.createContext({});
 B.createContext(void 0);
-function Bo() {
-  return B.useContext(zo);
+function Vo() {
+  return B.useContext(Bo);
 }
-function Vo(e, t) {
-  return Ho(Bo(), e, t);
+function Ho(e, t) {
+  return Uo(Vo(), e, t);
 }
-function Ho(e, t, n) {
+function Uo(e, t, n) {
   return {
     ...e,
     feature: t || e.feature,
@@ -14645,40 +14708,40 @@ function Ho(e, t, n) {
     is_client: s.IN_CLIENT,
   };
 }
-function Uo(e, t, n) {
-  let r = Bo();
-  return B.useMemo(() => e && Go(r, e, t, n), [e, r, t, n]);
+function Wo(e, t, n) {
+  let r = Vo();
+  return B.useMemo(() => e && Ko(r, e, t, n), [e, r, t, n]);
 }
-function Wo(e, t) {
-  let n = Bo();
+function Go(e, t) {
+  let n = Vo();
   return B.useMemo(
     () => Y.GetSNRLinkParam({ ...n, feature: e || n.feature }, t),
     [n, e, t],
   );
 }
-function Go(e, t, n, r) {
+function Ko(e, t, n, r) {
   let i = Y.GetSNRLinkParam({ ...e, feature: n || e.feature }, r),
     a = Y.GetCuratorClanIDParam(e);
   return Y.AddNavParamToURL(t, i, a);
 }
-function Ko(e) {
+function qo(e) {
   let { children: t, ...n } = e,
     r = B.useRef(null);
-  return (0, tr.jsx)(Ve, { nodeRef: r, ...n, children: e.children(r) });
-}
-function qo(e, t) {
-  return e < t ? -1 : +(e > t);
+  return (0, tr.jsx)(Ie, { nodeRef: r, ...n, children: e.children(r) });
 }
 function Jo(e, t) {
-  return qo(e.toLocaleLowerCase(), t.toLocaleLowerCase());
+  return e < t ? -1 : +(e > t);
 }
 function Yo(e, t) {
+  return Jo(e.toLocaleLowerCase(), t.toLocaleLowerCase());
+}
+function Xo(e, t) {
   let n = e.toString(),
     r = ``;
   for (let e = 0; e < t - n.length; e++) r += `0`;
   return r + n;
 }
-function Xo(e) {
+function Zo(e) {
   return (
     (e >= 55356 && e <= 57343) ||
     (e >= 8205 && e <= 11093) ||
@@ -14695,7 +14758,7 @@ function Xo(e) {
     e == 174
   );
 }
-function Zo(e) {
+function Qo(e) {
   let t = !1,
     n = !1,
     r = !0;
@@ -14704,7 +14767,7 @@ function Zo(e) {
     if (
       ((r && a >= 48 && a <= 57) || a == 35 || a == 42 || a == 10
         ? (n = !0)
-        : Xo(a) && ((n = !0), (r = !1)),
+        : Zo(a) && ((n = !0), (r = !1)),
       n && i == 0)
     )
       ((t = !0), (n = !1));
@@ -14714,17 +14777,17 @@ function Zo(e) {
   }
   return !r && t;
 }
-function Qo(e) {
+function $o(e) {
   let t = e.charCodeAt(0);
   return t >= 65 && t <= 90;
 }
-function $o(e) {
+function es(e) {
   if (e.length <= 2) return e;
   let t = e.charAt(1),
-    n = Qo(t);
+    n = $o(t);
   for (let r = 2; r < e.length; r++) {
     let i = e.charAt(r);
-    if (!n && Qo(i)) ((n = !0), (t = i));
+    if (!n && $o(i)) ((n = !0), (t = i));
     else if (i == ` `) {
       ((i = e.charAt(r + 1)), i.length > 0 && (t = i));
       break;
@@ -14732,7 +14795,7 @@ function $o(e) {
   }
   return e.charAt(0) + t;
 }
-function es(e, t = !1) {
+function ts(e, t = !1) {
   if (Number.isNaN(e) || !Number.isFinite(e)) return ``;
   let n = e < 0;
   e = Math.abs(e);
@@ -14741,10 +14804,10 @@ function es(e, t = !1) {
     a = Math.floor(e % 60),
     o = n ? `-` : ``;
   return !t || r > 0
-    ? `${o}${r}:${Yo(i, 2)}:${Yo(a, 2)}`
-    : `${o}${i}:${Yo(a, 2)}`;
+    ? `${o}${r}:${Xo(i, 2)}:${Xo(a, 2)}`
+    : `${o}${i}:${Xo(a, 2)}`;
 }
-function ts(e) {
+function ns(e) {
   return e
     ? DOMParser
       ? new DOMParser().parseFromString(e, `text/html`).documentElement
@@ -14752,10 +14815,10 @@ function ts(e) {
       : e
     : ``;
 }
-function ns(e, t = ``) {
+function rs(e, t = ``) {
   return e.replace(/\bhttps?:\/\/\S+/gi, t);
 }
-function rs(e, t, n = !0) {
+function is(e, t, n = !0) {
   let r = e.trim();
   if (((r = r.replace(n ? /\s+/g : /[ \t]+/g, ` `)), r.length > t)) {
     r = r.substring(0, t);
@@ -14766,7 +14829,7 @@ function rs(e, t, n = !0) {
   }
   return r;
 }
-function is(e) {
+function as(e) {
   if (e.startsWith(`[emoticon`)) {
     let t = e.match(/^(?:\[emoticon\][^\[]+\[\/emoticon\]\s*)+$/);
     if (t && t.length) {
@@ -14776,32 +14839,32 @@ function is(e) {
   }
   return !1;
 }
-function as(e) {
+function os(e) {
   return e.length <= 1
     ? e.toUpperCase()
     : e.charAt(0).toUpperCase() + e.slice(1);
 }
-function os(e, t) {
+function ss(e, t) {
   let n = e.lastIndexOf(t);
   return n == -1 ? `` : e.substr(n + t.length);
 }
-var ss = f.box(void 0);
-function cs() {
-  return ss.get();
+var cs = f.box(void 0);
+function ls() {
+  return cs.get();
 }
-function ls(e) {
-  O(() => ss.set(e));
-}
-function us() {
-  return ss.get() || Math.floor(Date.now() / 1e3);
+function us(e) {
+  O(() => cs.set(e));
 }
 function ds() {
-  let e = ss.get();
+  return cs.get() || Math.floor(Date.now() / 1e3);
+}
+function fs() {
+  let e = cs.get();
   return e ? new Date(e * 1e3) : new Date();
 }
-var fs = `{STEAM_CLAN_IMAGE}`,
-  ps = `{STEAM_CLAN_LOC_IMAGE}`;
-function ms(e) {
+var ps = `{STEAM_CLAN_IMAGE}`,
+  ms = `{STEAM_CLAN_LOC_IMAGE}`;
+function hs(e) {
   let t = e.toLowerCase();
   if (t.endsWith(`.jpg`) || t.endsWith(`.jpeg`)) return `image/jpeg`;
   if (t.endsWith(`.png`)) return `image/png`;
@@ -14812,7 +14875,7 @@ function ms(e) {
   if (t.endsWith(`.vtt`)) return `text/vtt`;
   if (t.endsWith(`.webp`)) return `image/webp`;
 }
-function hs(e) {
+function gs(e) {
   switch (e) {
     case 1:
       return `.jpg`;
@@ -14832,45 +14895,48 @@ function hs(e) {
       return `.webp`;
   }
 }
-function gs(e, t) {
+function _s(e, t) {
   return `${e}/${t}`;
 }
-var _s = B.createContext({});
-function vs() {
-  return B.useContext(_s);
+var vs = B.createContext({});
+function ys() {
+  return B.useContext(vs);
 }
-RegExp(`${ps.replace(/[{}]/g, `\\$&`)}/(\\d+)/([0-9a-f]+\\.[a-z0-9]+)`, `gi`);
-function ys(e, t, n = 0) {
-  return bs(e, t, n, vs());
+RegExp(`${ms.replace(/[{}]/g, `\\$&`)}/(\\d+)/([0-9a-f]+\\.[a-z0-9]+)`, `gi`);
+function bs(e, t, n = 0) {
+  return xs(e, t, n, ys());
 }
-function bs(e, t, n = 0, r) {
+function xs(e, t, n = 0, r) {
   if (!e || e.length == 0) return null;
   if (e?.startsWith(`{STEAM_CLAN_IMAGE}`))
-    return xs.ReplacementTokenToClanImageURL(e);
+    return Ss.ReplacementTokenToClanImageURL(e);
   if (e?.startsWith(`{STEAM_CLAN_LOC_IMAGE}`)) {
-    let i = xs.GetBaseURL(),
-      a = e.substring(ps.length + 1),
+    let i = Ss.GetBaseURL(),
+      a = e.substring(ms.length + 1),
       o = parseInt(a.substring(0, a.indexOf(`/`))),
       s = a.substring(a.indexOf(`/`) + 1),
-      c = xs.GenerateURLFromHashAndExt(o, s);
-    if (r?.[gs(o, s)] === !1) return c;
-    let l = xs
-      .GetLocalizedClanImageFileNames(s, t)
-      .map((e) => i + o + `/` + e + `?t=` + n);
+      c = Ss.GenerateURLFromHashAndExt(o, s);
+    if (r?.[_s(o, s)] === !1) return c;
+    let l = Ss.GetLocalizedClanImageFileNames(s, t).map(
+      (e) => i + o + `/` + e + `?t=` + n,
+    );
     return (l.push(c), l);
   }
   return e;
 }
-var xs = {
+var Ss = {
     GetBaseURL() {
       return `${s.CLAN_CDN_ASSET_URL}images/`;
+    },
+    GetPageImageURL(e, t) {
+      return `${this.GetBaseURL()}${e}/${encodeURIComponent(t)}`;
     },
     GetBaseURLV2() {
       return `${s.CLAN_CDN_ASSET_URL}locimages/`;
     },
     ReplacementTokenToClanImageURL(e) {
       return (
-        (e = e.replace(fs, this.GetBaseURL())), e.replace(`http://`, `https://`)
+        (e = e.replace(ps, this.GetBaseURL())), e.replace(`http://`, `https://`)
       );
     },
     ExtractHashFromBBCodeURL(e) {
@@ -14883,7 +14949,7 @@ var xs = {
         : [void 0, void 0];
     },
     GetExtensionString(e) {
-      return (e.file_type == null ? null : hs(e.file_type)) ?? `.jpg`;
+      return (e.file_type == null ? null : gs(e.file_type)) ?? `.jpg`;
     },
     GetHashAndExt(e) {
       return e ? e.image_hash + this.GetExtensionString(e) : null;
@@ -14905,14 +14971,14 @@ var xs = {
         i = [n + `/` + ge(t) + r];
       return (t == 4 && i.push(n + `/` + de(ge(t)) + r), i);
     },
-    GenerateURLFromHashAndExt(e, t, n = Ss.full) {
+    GenerateURLFromHashAndExt(e, t, n = Cs.full) {
       return this.GenerateURLFromHashAndExtAndLang(e, t, n, -1, void 0);
     },
-    GenerateURLFromHashAndExtAndLang(e, t, n = Ss.full, r, i) {
+    GenerateURLFromHashAndExtAndLang(e, t, n = Cs.full, r, i) {
       e instanceof R && (e = e.GetAccountID());
       let a = this.GetBaseURL(),
         o = r != null && r != -1;
-      if (n == Ss.full && !o) return a + e + `/` + t;
+      if (n == Cs.full && !o) return a + e + `/` + t;
       {
         let s = t.substring(t.lastIndexOf(`.`)),
           c = t.substring(0, t.length - s.length);
@@ -14938,7 +15004,7 @@ var xs = {
       return (n && (r += `&lang=` + n), r);
     },
     GetMimeType(e) {
-      return ms(e);
+      return hs(e);
     },
     async AsyncGetImageResolution(e, t, n, r, i) {
       let a = t + this.GetExtensionString({ file_type: n }),
@@ -14995,7 +15061,7 @@ var xs = {
       return e.file_type == 4 || e.file_type == 5;
     },
   },
-  Ss = (function (e) {
+  Cs = (function (e) {
     return (
       (e.full = ``),
       (e.background_main = `_960x311`),
@@ -15005,7 +15071,7 @@ var xs = {
       e
     );
   })({}),
-  Cs = [
+  ws = [
     `localized_image_group`,
     `link_capsule`,
     `product_mobile_banner_override`,
@@ -15014,7 +15080,7 @@ var xs = {
     `schedule_track_art`,
     `localized_background_art`,
   ];
-function ws(e, t, n) {
+function Ts(e, t, n) {
   return e == 45559995
     ? `charts/topnewreleases/${t}`
     : e == 45902273
@@ -15023,10 +15089,10 @@ function ws(e, t, n) {
         ? `sale/${t}`
         : `curator/${e}/sale/${t}`;
 }
-function Ts(e, t) {
-  return ws(e, ``, t).startsWith(`curator/`);
+function Es(e, t) {
+  return Ts(e, ``, t).startsWith(`curator/`);
 }
-var Es = class e extends V.Message {
+var Ds = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -15044,11 +15110,11 @@ var Es = class e extends V.Message {
             active: { n: 2, br: S.readBool, bw: M.writeBool },
             start_time: { n: 3, br: S.readUint32, bw: M.writeUint32 },
             end_time: { n: 4, br: S.readUint32, bw: M.writeUint32 },
-            app_discounts: { n: 5, c: Ds, r: !0, q: !0 },
+            app_discounts: { n: 5, c: Os, r: !0, q: !0 },
             grouped_vote_options: { n: 6, br: S.readUint32, bw: M.writeUint32 },
-            groups: { n: 7, c: Os, r: !0, q: !0 },
+            groups: { n: 7, c: ks, r: !0, q: !0 },
             internal_name: { n: 8, br: S.readString, bw: M.writeString },
-            localization: { n: 9, c: ks },
+            localization: { n: 9, c: As },
             reveal_time: { n: 10, br: S.readUint32, bw: M.writeUint32 },
             release_date_min: { n: 11, br: S.readUint32, bw: M.writeUint32 },
             winner_appid: { n: 12, br: S.readUint32, bw: M.writeUint32 },
@@ -15095,7 +15161,7 @@ var Es = class e extends V.Message {
       return `CStore_VoteDefinition`;
     }
   },
-  Ds = class e extends V.Message {
+  Os = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -15151,7 +15217,7 @@ var Es = class e extends V.Message {
       return `CStore_VoteDefinition_AppDefinition`;
     }
   },
-  Os = class e extends V.Message {
+  ks = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -15167,7 +15233,7 @@ var Es = class e extends V.Message {
           fields: {
             groupid: { n: 1, br: S.readUint32, bw: M.writeUint32 },
             group_name: { n: 2, br: S.readString, bw: M.writeString },
-            app_discounts: { n: 3, c: Ds, r: !0, q: !0 },
+            app_discounts: { n: 3, c: Os, r: !0, q: !0 },
           },
         }),
         e.sm_m
@@ -15208,7 +15274,7 @@ var Es = class e extends V.Message {
       return `CStore_VoteDefinition_GroupDefinition`;
     }
   },
-  ks = class e extends V.Message {
+  As = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -15266,7 +15332,7 @@ var Es = class e extends V.Message {
       return `CStore_VoteDefinition_Localization`;
     }
   },
-  As = class e extends V.Message {
+  js = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -15322,7 +15388,7 @@ var Es = class e extends V.Message {
       return `CStore_GetVoteDefinitions_Request`;
     }
   },
-  js = class e extends V.Message {
+  Ms = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -15336,7 +15402,7 @@ var Es = class e extends V.Message {
         (e.sm_m ||= {
           proto: e,
           fields: {
-            votes: { n: 1, c: Es, r: !0, q: !0 },
+            votes: { n: 1, c: Ds, r: !0, q: !0 },
             labor_of_love_winners: {
               n: 2,
               r: !0,
@@ -15385,7 +15451,7 @@ var Es = class e extends V.Message {
       return `CStore_GetVoteDefinitions_Response`;
     }
   },
-  Ms = class e extends V.Message {
+  Ns = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -15446,7 +15512,7 @@ var Es = class e extends V.Message {
       return `SteamAwardsUserVote`;
     }
   },
-  Ns = class e extends V.Message {
+  Ps = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -15499,7 +15565,7 @@ var Es = class e extends V.Message {
       return `CStore_GetUserVotes_Request`;
     }
   },
-  Ps = class e extends V.Message {
+  Fs = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -15512,7 +15578,7 @@ var Es = class e extends V.Message {
       return (
         (e.sm_m ||= {
           proto: e,
-          fields: { user_votes: { n: 1, c: Ms, r: !0, q: !0 } },
+          fields: { user_votes: { n: 1, c: Ns, r: !0, q: !0 } },
         }),
         e.sm_m
       );
@@ -15552,7 +15618,7 @@ var Es = class e extends V.Message {
       return `CStore_GetUserVotes_Response`;
     }
   },
-  Fs = class e extends V.Message {
+  Is = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -15609,7 +15675,7 @@ var Es = class e extends V.Message {
       return `CStore_SetVote_Request`;
     }
   },
-  Is = class e extends V.Message {
+  Ls = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -15622,7 +15688,7 @@ var Es = class e extends V.Message {
       return (
         (e.sm_m ||= {
           proto: e,
-          fields: { user_votes: { n: 1, c: Ms, r: !0, q: !0 } },
+          fields: { user_votes: { n: 1, c: Ns, r: !0, q: !0 } },
         }),
         e.sm_m
       );
@@ -15662,7 +15728,7 @@ var Es = class e extends V.Message {
       return `CStore_SetVote_Response`;
     }
   },
-  Ls = class e extends V.Message {
+  Rs = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -15719,7 +15785,7 @@ var Es = class e extends V.Message {
       return `CSteamAwardsNomination`;
     }
   },
-  Rs = class e extends V.Message {
+  zs = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(), V.Message.initialize(this, e, 0, -1, void 0, null));
@@ -15754,7 +15820,7 @@ var Es = class e extends V.Message {
       return `CSteamAwards_GetUserNominations_Request`;
     }
   },
-  zs = class e extends V.Message {
+  Bs = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -15767,7 +15833,7 @@ var Es = class e extends V.Message {
       return (
         (e.sm_m ||= {
           proto: e,
-          fields: { nominations: { n: 1, c: Ls, r: !0, q: !0 } },
+          fields: { nominations: { n: 1, c: Rs, r: !0, q: !0 } },
         }),
         e.sm_m
       );
@@ -15807,7 +15873,7 @@ var Es = class e extends V.Message {
       return `CSteamAwards_GetUserNominations_Response`;
     }
   },
-  Bs = class e extends V.Message {
+  Vs = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -15867,7 +15933,7 @@ var Es = class e extends V.Message {
       return `CSteamAwards_GetOtherUserNominations_Request`;
     }
   },
-  Vs = class e extends V.Message {
+  Hs = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -15924,7 +15990,7 @@ var Es = class e extends V.Message {
       return `CSteamAwards_Nominate_Request`;
     }
   },
-  Hs = class e extends V.Message {
+  Us = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -15937,7 +16003,7 @@ var Es = class e extends V.Message {
       return (
         (e.sm_m ||= {
           proto: e,
-          fields: { nominations: { n: 1, c: Ls, r: !0, q: !0 } },
+          fields: { nominations: { n: 1, c: Rs, r: !0, q: !0 } },
         }),
         e.sm_m
       );
@@ -15977,7 +16043,7 @@ var Es = class e extends V.Message {
       return `CSteamAwards_Nominate_Response`;
     }
   },
-  Us = class e extends V.Message {
+  Ws = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -16032,7 +16098,7 @@ var Es = class e extends V.Message {
       return `CSteamAwards_GetNominationRecommendations_Request`;
     }
   },
-  Ws = class e extends V.Message {
+  Gs = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -16046,9 +16112,9 @@ var Es = class e extends V.Message {
         (e.sm_m ||= {
           proto: e,
           fields: {
-            played_app: { n: 1, c: Gs, r: !0, q: !0 },
-            suggested_events: { n: 2, c: Ks, r: !0, q: !0 },
-            suggested_apps: { n: 3, c: qs, r: !0, q: !0 },
+            played_app: { n: 1, c: Ks, r: !0, q: !0 },
+            suggested_events: { n: 2, c: qs, r: !0, q: !0 },
+            suggested_apps: { n: 3, c: Js, r: !0, q: !0 },
             debug_query: { n: 4, br: S.readString, bw: M.writeString },
           },
         }),
@@ -16090,7 +16156,7 @@ var Es = class e extends V.Message {
       return `CSteamAwards_GetNominationRecommendations_Response`;
     }
   },
-  Gs = class e extends V.Message {
+  Ks = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -16146,7 +16212,7 @@ var Es = class e extends V.Message {
       return `CSteamAwards_GetNominationRecommendations_Response_PlayedApps`;
     }
   },
-  Ks = class e extends V.Message {
+  qs = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -16207,7 +16273,7 @@ var Es = class e extends V.Message {
       return `CSteamAwards_GetNominationRecommendations_Response_SuggestedEvent`;
     }
   },
-  qs = class e extends V.Message {
+  Js = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -16260,7 +16326,7 @@ var Es = class e extends V.Message {
       return `CSteamAwards_GetNominationRecommendations_Response_SuggestedApp`;
     }
   },
-  Js = class e extends V.Message {
+  Ys = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -16313,7 +16379,7 @@ var Es = class e extends V.Message {
       return `CSteamAwards_GetNominationShareLink_Request`;
     }
   },
-  Ys = class e extends V.Message {
+  Xs = class e extends V.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -16368,10 +16434,10 @@ var Es = class e extends V.Message {
       return `CSteamAwards_GetNominationShareLink_Response`;
     }
   },
-  Xs;
+  Zs;
 (function (e) {
   function t(e, t, n) {
-    return e.SendMsg(`StoreSales.GetVoteDefinitions#1`, _(As, t, n), js, {
+    return e.SendMsg(`StoreSales.GetVoteDefinitions#1`, _(js, t, n), Ms, {
       bConstMethod: !0,
       ePrivilege: 2,
       eWebAPIKeyRequirement: 1,
@@ -16380,25 +16446,25 @@ var Es = class e extends V.Message {
   }
   e.GetVoteDefinitions = t;
   function n(e, t, n) {
-    return e.SendMsg(`StoreSales.SetVote#1`, _(Fs, t, n), Is, {
+    return e.SendMsg(`StoreSales.SetVote#1`, _(Is, t, n), Ls, {
       ePrivilege: 1,
       rgBrowserAPISites: [`all`],
     });
   }
   e.SetVote = n;
   function r(e, t, n) {
-    return e.SendMsg(`StoreSales.GetUserVotes#1`, _(Ns, t, n), Ps, {
+    return e.SendMsg(`StoreSales.GetUserVotes#1`, _(Ps, t, n), Fs, {
       bConstMethod: !0,
       ePrivilege: 1,
       rgBrowserAPISites: [`all`],
     });
   }
   e.GetUserVotes = r;
-})((Xs ||= {}));
-var Zs;
+})((Zs ||= {}));
+var Qs;
 (function (e) {
   function t(e, t, n) {
-    return e.SendMsg(`SteamAwards.GetUserNominations#1`, _(Rs, t, n), zs, {
+    return e.SendMsg(`SteamAwards.GetUserNominations#1`, _(zs, t, n), Bs, {
       bConstMethod: !0,
       ePrivilege: 1,
       rgBrowserAPISites: [`all`],
@@ -16406,7 +16472,7 @@ var Zs;
   }
   e.GetUserNominations = t;
   function n(e, t, n) {
-    return e.SendMsg(`SteamAwards.GetOtherUserNominations#1`, _(Bs, t, n), zs, {
+    return e.SendMsg(`SteamAwards.GetOtherUserNominations#1`, _(Vs, t, n), Bs, {
       bConstMethod: !0,
       ePrivilege: 2,
       rgBrowserAPISites: [`all`],
@@ -16414,7 +16480,7 @@ var Zs;
   }
   e.GetOtherUserNominations = n;
   function r(e, t, n) {
-    return e.SendMsg(`SteamAwards.Nominate#1`, _(Vs, t, n), Hs, {
+    return e.SendMsg(`SteamAwards.Nominate#1`, _(Hs, t, n), Us, {
       bConstMethod: !0,
       ePrivilege: 1,
       rgBrowserAPISites: [`all`],
@@ -16424,21 +16490,21 @@ var Zs;
   function i(e, t, n) {
     return e.SendMsg(
       `SteamAwards.GetNominationRecommendations#1`,
-      _(Us, t, n),
-      Ws,
+      _(Ws, t, n),
+      Gs,
       { bConstMethod: !0, ePrivilege: 1, rgBrowserAPISites: [`all`] },
     );
   }
   e.GetNominationRecommendations = i;
   function a(e, t, n) {
-    return e.SendMsg(`SteamAwards.GetNominationShareLink#1`, _(Js, t, n), Ys, {
+    return e.SendMsg(`SteamAwards.GetNominationShareLink#1`, _(Ys, t, n), Xs, {
       ePrivilege: 1,
       rgBrowserAPISites: [`all`],
     });
   }
   e.GetNominationShareLink = a;
-})((Zs ||= {}));
-var Qs = {
+})((Qs ||= {}));
+var $s = {
   bBroadcastEnabled: !1,
   broadcastChatSetting: `hide`,
   default_broadcast_title: `#Broadcast_default_title_dev`,
@@ -16447,12 +16513,12 @@ var Qs = {
   localized_broadcast_right_image: Array(32),
   broadcast_whitelist: [],
 };
-function $s(e) {
+function ec(e) {
   let t = `#PartnerEvent_` + e,
     n = Te.Localize(t);
   return n == t ? Te.Localize(`#PartnerEvent_Other`) : n;
 }
-var ec = { bScheduleEnabled: !1, scheduleEntries: [] };
+var tc = { bScheduleEnabled: !1, scheduleEntries: [] };
 b(
   [y],
   class {
@@ -16471,8 +16537,8 @@ b(
   `GetEventStartTime`,
   null,
 );
-var tc = 99999,
-  nc = (function (e) {
+var nc = 99999,
+  rc = (function (e) {
     return (
       (e[(e.k_EEventStateUnpublished = 0)] = `k_EEventStateUnpublished`),
       (e[(e.k_EEventStateStaged = 1)] = `k_EEventStateStaged`),
@@ -16481,7 +16547,7 @@ var tc = 99999,
       e
     );
   })({});
-function rc(e) {
+function ic(e) {
   e.section_type === `crosspromotesalepage` &&
     !e.sale_page_cross_promo_sales &&
     (e.sale_page_cross_promo_event_gid ||
@@ -16498,12 +16564,12 @@ function rc(e) {
     delete e.sale_page_cross_promo_clan_account_id,
     delete e.sale_page_cross_promo_featured_app_tagid);
 }
-var ic = {
+var ac = {
   enable_search: !0,
   tabs: [`all_released`, `popularpurchased`, `all_upcoming`, `discounted`],
   prefer_assets_without_overrides: !1,
 };
-function ac(e) {
+function oc(e) {
   switch (e) {
     case `items`:
     case `trailercarousel`:
@@ -16514,7 +16580,7 @@ function ac(e) {
   }
   return !1;
 }
-function oc(e) {
+function sc(e) {
   switch (e) {
     case `items`:
     case `trailercarousel`:
@@ -16528,8 +16594,8 @@ function oc(e) {
   }
   return !1;
 }
-function sc(e, t = !1) {
-  return !e || !oc(e.section_type)
+function cc(e, t = !1) {
+  return !e || !sc(e.section_type)
     ? !1
     : t
       ? e.sale_tag_filter?.clauses?.length
@@ -16537,10 +16603,10 @@ function sc(e, t = !1) {
         : !!e.smart_section
       : !!e.smart_section && e.smart_section_type != null;
 }
-function cc(e) {
-  return sc(e) ? e?.smart_section_type : void 0;
+function lc(e) {
+  return cc(e) ? e?.smart_section_type : void 0;
 }
-var lc = {
+var uc = {
   capsules: [],
   events: [],
   links: [],
@@ -16549,15 +16615,15 @@ var lc = {
   default_label: `#Sale_default_label`,
   section_type: `unselected_empty`,
 };
-function uc(e) {
+function dc(e) {
   e.sale_sections?.forEach((t, n) => {
     ((t.localized_label &&= w(t.localized_label, 32, null)),
       t.section_type === `trailercarousel` && (t.show_as_carousel = !1),
-      rc(t),
-      (e.sale_sections[n] = { ...lc, ...t }));
+      ic(t),
+      (e.sale_sections[n] = { ...uc, ...t }));
   });
 }
-var dc = {
+var fc = {
     localized_subtitle: Array(32),
     localized_summary: Array(32),
     localized_title_image: Array(32),
@@ -16578,11 +16644,11 @@ var dc = {
     sale_background_color: ``,
     sale_header_offset: 530,
     referenced_appids: [],
-    ...Qs,
-    ...ec,
+    ...$s,
+    ...tc,
   },
-  fc = `old_announce_`;
-function pc(e, t, n) {
+  pc = `old_announce_`;
+function mc(e, t, n) {
   let r = (e) => t.includes(e);
   return r(`steam_award_nomination_request`)
     ? N(`#PartnerEvent_SteamAwardNominations`)
@@ -16597,9 +16663,9 @@ function pc(e, t, n) {
             ? N(`#PartnerEvent_SteamGameFestival_Broadcast`)
             : r(`vo_marketing_message`) && n
               ? N(`#PartnerEvent_MM_MajorUpdate`)
-              : $s(e);
+              : ec(e);
 }
-var mc = [
+var hc = [
     `workshop`,
     `patchnotes`,
     `contenthub`,
@@ -16615,12 +16681,12 @@ var mc = [
     `betachannel`,
     `previewchannel`,
   ],
-  hc = [20, 31, 34],
-  gc = [9, 11, 20, 21, 22, 23, 24, 25, 26, 27, 31, 35],
-  _c = [ie.k_ESteamRealmGlobal],
-  vc = [ie.k_ESteamRealmChina],
-  yc = [ie.k_ESteamRealmGlobal, ie.k_ESteamRealmChina],
-  bc = [],
+  gc = [20, 31, 34],
+  _c = [9, 11, 20, 21, 22, 23, 24, 25, 26, 27, 31, 35],
+  vc = [ie.k_ESteamRealmGlobal],
+  yc = [ie.k_ESteamRealmChina],
+  bc = [ie.k_ESteamRealmGlobal, ie.k_ESteamRealmChina],
+  xc = [],
   X = class e {
     constructor() {
       oe(this);
@@ -16645,7 +16711,7 @@ var mc = [
     postTime = void 0;
     visibility_state = 0;
     broadcaster = void 0;
-    jsondata = dc;
+    jsondata = structuredClone(fc);
     nCommentCount = 0;
     nVotesUp = 0;
     nVotesDown = 0;
@@ -16694,7 +16760,7 @@ var mc = [
             `Invalid Broadcast SteamID: ` +
               n.broadcaster.ConvertTo64BitString(),
           )),
-        uc(n.jsondata),
+        dc(n.jsondata),
         n
       );
     }
@@ -16711,7 +16777,7 @@ var mc = [
         (r.creator_steamid = t.creator_steamid),
         (r.last_update_steamid = t.last_update_steamid),
         (r.jsondata = JSON.parse(t.jsondata ?? `{}`)),
-        uc(r.jsondata),
+        dc(r.jsondata),
         (r.rtime32_last_local_modification = t.rtime32_last_modified),
         (r.visibility_state = t.published
           ? t.hidden
@@ -16823,7 +16889,7 @@ var mc = [
             (n.m_strBuildBranch = this.m_strBuildBranch),
             this.vecTags.forEach((e) => n.vecTags.push(e)))
           : this.vecTags.forEach((e) => {
-              mc.includes(e) && n.vecTags.push(e);
+              hc.includes(e) && n.vecTags.push(e);
             }),
         n.jsondata.email_setting)
       ) {
@@ -16861,7 +16927,7 @@ var mc = [
         e
       );
     }
-    GetDayIndexFromEventStart(e = us()) {
+    GetDayIndexFromEventStart(e = ds()) {
       let t = 0;
       (this.startTime !== void 0 &&
         e >= this.startTime &&
@@ -16924,7 +16990,7 @@ var mc = [
               ? (t = this.jsondata.localized_sale_cross_promo_logo_image)
               : e === `sale_secondary_background`
                 ? (t = this.jsondata.localized_sale_secondary_background_image)
-                : Cs.includes(e)
+                : ws.includes(e)
                   ? (t = this.fnGetLocalizedGroupImages?.())
                   : e === `product_banner`
                     ? (t = this.jsondata.localized_sale_product_banner)
@@ -16943,13 +17009,13 @@ var mc = [
                                   .localized_store_app_spotlight_mobile);
       return t;
     }
-    GetImageURL(e, t = 0, n = Ss.full) {
+    GetImageURL(e, t = 0, n = Cs.full) {
       let r = this.GetImgArray(e),
         i = r && r.length > t && r[t] != null;
       return i && r[t]?.startsWith(`http`)
         ? r[t]
         : i
-          ? xs.GenerateURLFromHashAndExt(this.clanSteamID, r[t] ?? ``, n)
+          ? Ss.GenerateURLFromHashAndExt(this.clanSteamID, r[t] ?? ``, n)
           : void 0;
     }
     GetImageHash(e, t = 0) {
@@ -17023,10 +17089,10 @@ var mc = [
             `/announcements/old_detail/` +
             this.AnnouncementGID;
     }
-    BIsEventInFuture(e = us()) {
+    BIsEventInFuture(e = ds()) {
       return e < (this.startTime ?? 0);
     }
-    BHasEventEnded(e = us()) {
+    BHasEventEnded(e = ds()) {
       return (this.endTime ?? 0) < e;
     }
     UpdateVoteCount(e, t) {
@@ -17044,7 +17110,7 @@ var mc = [
           let t = n.indexOf(`[/img]`, e);
           if (t != -1) {
             let r = n.substring(e, t).trim();
-            if (r.length != 0) return xs.ReplacementTokenToClanImageURL(r);
+            if (r.length != 0) return Ss.ReplacementTokenToClanImageURL(r);
           }
         }
       }
@@ -17077,7 +17143,7 @@ var mc = [
             n.clanInfo.is_curator))
       );
     }
-    BIsVisibleEvent(e = us()) {
+    BIsVisibleEvent(e = ds()) {
       let t = Math.floor(e);
       return (
         this.visibility_state == 3 ||
@@ -17105,7 +17171,7 @@ var mc = [
     GetVisibilityStartTimeAndDateUnixSeconds() {
       return this.visibilityStartTime ?? 0;
     }
-    BIsEventActionEnabled(e = us()) {
+    BIsEventActionEnabled(e = ds()) {
       return (
         !!this.jsondata.action_end_time &&
         (this.jsondata.action_end_time > e ||
@@ -17169,8 +17235,8 @@ var mc = [
           ])),
           (e = ur(e, [`p`], ` `)),
           (e = ur(e)),
-          (e = ns(e)),
-          rs(e, t || 180));
+          (e = rs(e)),
+          is(e, t || 180));
     }
     BHasTag(e) {
       return this.vecTags.indexOf(e) != -1;
@@ -17183,10 +17249,10 @@ var mc = [
     }
     BShowLibrarySpotlight(e) {
       if (!e) return !!this.jsondata.library_spotlight;
-      if (!this.jsondata.library_spotlight || hc.includes(this.type)) return !1;
+      if (!this.jsondata.library_spotlight || gc.includes(this.type)) return !1;
       let t = new Date().getTime() / 1e3;
       return !(
-        (gc.includes(this.type) && this.endTime && t > this.endTime) ||
+        (_c.includes(this.type) && this.endTime && t > this.endTime) ||
         (this.startTime && t > this.startTime + Ee.PerDay * 60)
       );
     }
@@ -17196,7 +17262,7 @@ var mc = [
     BHasBroadcastEnabled() {
       return !!this.jsondata.bBroadcastEnabled;
     }
-    BEventCanShowBroadcastWidget(e, t = us()) {
+    BEventCanShowBroadcastWidget(e, t = ds()) {
       if (this.jsondata.bSaleEnabled) return this.BHasBroadcastEnabled();
       let n = this.endTime ? this.endTime : t + 3600;
       return (
@@ -17254,6 +17320,13 @@ var mc = [
     BIsCreatorHomeSaleLanding() {
       return !!this.jsondata.creator_home_sale_landing;
     }
+    GetCreatorHomeFilterListIDs() {
+      return this.jsondata.sale_creator_home_filter_listids
+        ? this.jsondata.sale_creator_home_filter_listids
+        : this.jsondata.sale_creator_home_filter_listid
+          ? [this.jsondata.sale_creator_home_filter_listid]
+          : [];
+    }
     BHasSaleVanity() {
       return !!this.jsondata.bSaleEnabled && !!this.jsondata.sale_vanity_id;
     }
@@ -17309,7 +17382,7 @@ var mc = [
       let t = this.clanSteamID.GetAccountID(),
         n = !!this.jsondata.sale_vanity_id_valve_approved_for_sale_subpath,
         r = this.GetSaleVanity();
-      return e && Ts(t, n) ? e + `sale/` + r : s.STORE_BASE_URL + ws(t, r, n);
+      return e && Es(t, n) ? e + `sale/` + r : s.STORE_BASE_URL + Ts(t, r, n);
     }
     BHasEmailEnabled() {
       return (
@@ -17329,7 +17402,7 @@ var mc = [
           localized_label: [],
           default_label: ``,
         },
-        c = tc + 10;
+        c = nc + 10;
       return (
         e &&
           o.push({
@@ -17417,7 +17490,7 @@ var mc = [
           e.AccumulateCapsuleListIDs([t.capsule], r, i, n);
         }),
         this.jsondata.sale_sections.forEach((t) => {
-          if (ac(t.section_type))
+          if (oc(t.section_type))
             e.AccumulateCapsuleListIDs(t.capsules, r, i, n);
           else if (t.section_type === `tabs` && t.tabs)
             for (let a of t.tabs)
@@ -17475,10 +17548,10 @@ var mc = [
       return this.type;
     }
     GetEventTypeAsString() {
-      return $s(this.type);
+      return ec(this.type);
     }
     GetCategoryAsString(e) {
-      return pc(this.type, this.vecTags, e);
+      return mc(this.type, this.vecTags, e);
     }
     GetAllTags() {
       return this.vecTags;
@@ -17595,7 +17668,7 @@ var mc = [
           e || t,
           `Event ${this.GID} is currently configured so that no realms are valid for display. Either enable Steam China or Global to address this issue`,
         ),
-        e && t ? yc : e ? _c : t ? vc : bc
+        e && t ? bc : e ? vc : t ? yc : xc
       );
     }
     BIsValidForRealm(e) {
@@ -17624,7 +17697,7 @@ var mc = [
         ...t,
         section_type: `sale_item_browser`,
         unique_id: e,
-        item_browse_section_data: { ...ic },
+        item_browse_section_data: { ...ac },
         prefer_assets_without_overrides: !1,
         enable_faceted_browsing: r,
         min_capsule_matches_for_facet_values: 5,
@@ -17678,7 +17751,7 @@ var mc = [
   b([f], X.prototype, `postTime`, void 0),
   b([f], X.prototype, `visibility_state`, void 0),
   b([f], X.prototype, `broadcaster`, void 0),
-  b([f], X.prototype, `jsondata`, void 0),
+  b([f.ref], X.prototype, `jsondata`, void 0),
   b([f], X.prototype, `nCommentCount`, void 0),
   b([f], X.prototype, `nVotesUp`, void 0),
   b([f], X.prototype, `nVotesDown`, void 0),
@@ -17696,19 +17769,19 @@ var mc = [
   b([f], X.prototype, `video_preview_type`, void 0),
   b([f], X.prototype, `video_preview_id`, void 0),
   b([f], X.prototype, `m_overrideCurrentDay`, void 0));
-function xc(e) {
+function Sc(e) {
   return window.StoreDefaults ? window.StoreDefaults[e] : void 0;
 }
 var Z = e(Ge());
-function Sc(e) {
-  let [t, n] = (0, B.useState)(() => Dc.GetClanEventModel(e)),
-    r = ze(`usePartnerEventByEventGID`);
+function Cc(e) {
+  let [t, n] = (0, B.useState)(() => Oc.GetClanEventModel(e)),
+    r = He(`usePartnerEventByEventGID`);
   return (
     (0, B.useEffect)(() => {
       e &&
         t?.GID != e &&
-        (Dc.Init(),
-        Dc.LoadBatchPartnerEventsByEventGIDsOrAnnouncementGIDs([e], [], r).then(
+        (Oc.Init(),
+        Oc.LoadBatchPartnerEventsByEventGIDsOrAnnouncementGIDs([e], [], r).then(
           (t) => {
             t?.length == 1 && t[0].GID == e && !r.token.reason && n(t[0]);
           },
@@ -17717,12 +17790,12 @@ function Sc(e) {
     t
   );
 }
-function Cc(e) {
+function wc(e) {
   let t = `` + e,
     n = ye.GetELanguageFallback(e);
   return (e != n && (t += `_` + n), t);
 }
-function wc(e) {
+function Tc(e) {
   return (
     (e.gid == null || e.gid == null || e.gid == `0`) &&
     !!e.announcement_body &&
@@ -17730,9 +17803,9 @@ function wc(e) {
   );
 }
 function Q(e) {
-  return wc(e) ? fc + e.announcement_body?.gid : e.gid;
+  return Tc(e) ? pc + e.announcement_body?.gid : e.gid;
 }
-function Tc(e, t) {
+function Ec(e, t) {
   let n = new X();
   if (
     ((n.clanSteamID = e),
@@ -17744,7 +17817,7 @@ function Tc(e, t) {
         x.EUNIVERSE,
     ),
     (n.GID = Q(t)),
-    (n.bOldAnnouncement = wc(t)),
+    (n.bOldAnnouncement = Tc(t)),
     (n.appid = t.appid ?? 0),
     (n.createTime = t.rtime_created),
     (n.startTime = t.rtime32_start_time),
@@ -17798,7 +17871,7 @@ function Tc(e, t) {
       n.name.set(0, t.event_name ?? ``),
       n.description.set(0, t.event_notes ?? ``));
   t.broadcaster_accountid && (n.broadcaster = new R(t.broadcaster_accountid));
-  let r = dc;
+  let r = fc;
   try {
     n.jsondata = { ...r, ...(t.jsondata ? JSON.parse(t.jsondata) : void 0) };
   } catch (e) {
@@ -17883,7 +17956,7 @@ function Tc(e, t) {
         null,
       );
   return (
-    uc(n.jsondata),
+    dc(n.jsondata),
     n.jsondata.email_setting &&
       n.jsondata.email_setting.sections &&
       n.jsondata.email_setting.sections.forEach((e) => {
@@ -17907,15 +17980,15 @@ function Tc(e, t) {
     (n.bLoaded = !0),
     (n.visibility_state = t.published
       ? t.unlisted
-        ? nc.k_EEventStateUnlisted
+        ? rc.k_EEventStateUnlisted
         : t.hidden
-          ? nc.k_EEventStateStaged
-          : nc.k_EEventStateVisible
-      : nc.k_EEventStateUnpublished),
+          ? rc.k_EEventStateStaged
+          : rc.k_EEventStateVisible
+      : rc.k_EEventStateUnpublished),
     n
   );
 }
-var Ec = class {
+var Dc = class {
     appid;
     date;
     can_play;
@@ -17955,14 +18028,14 @@ var Ec = class {
     m_bLoadedFromConfig = !1;
     Init() {
       if (!this.m_bLoadedFromConfig) {
-        let e = xc(`PartnerEventStore`);
+        let e = Sc(`PartnerEventStore`);
         this.ValidateStoreDefault(e) &&
           e.forEach((e) => {
             if (e) {
               let t = new R(e.clan_steamid),
                 n = this.InsertEventModelFromClanEventData(t, e);
               e.announcement_body &&
-                this.m_mapExistingEvents.set(fc + e.announcement_body.gid, n);
+                this.m_mapExistingEvents.set(pc + e.announcement_body.gid, n);
             }
           });
         let t = r(`partnereventstore`, `application_config`);
@@ -17975,7 +18048,7 @@ var Ec = class {
                 !this.m_mapExistingEvents.has(
                   `old_announce_` + e.announcement_body.gid,
                 ) &&
-                this.m_mapExistingEvents.set(fc + e.announcement_body.gid, n);
+                this.m_mapExistingEvents.set(pc + e.announcement_body.gid, n);
             }
           });
         let n = r(`partnereventadjacents`, `application_config`);
@@ -18046,7 +18119,7 @@ var Ec = class {
     }
     DefaultEventSortFunction(e, t) {
       return e.startTime == t.startTime
-        ? qo(e.GID ?? ``, t.GID ?? ``)
+        ? Jo(e.GID ?? ``, t.GID ?? ``)
         : (t.startTime ?? 0) - (e.startTime ?? 0);
     }
     RegisterClanEvents(e) {
@@ -18074,7 +18147,7 @@ var Ec = class {
       return (n.sort(this.DefaultEventSortFunction), n);
     }
     InsertEventModelFromClanEventData(e, t) {
-      let n = Tc(e, t);
+      let n = Ec(e, t);
       return (
         this.InsertUniqueEventGID(e.GetAccountID(), n.appid, n.GID),
         this.m_mapExistingEvents.set(n.GID, n),
@@ -18138,7 +18211,7 @@ var Ec = class {
           (r
             ? `events/ajaxgeteventdetailsforedit/`
             : `events/ajaxgeteventdetails/`),
-        a = Cc(be(x.LANGUAGE)),
+        a = wc(be(x.LANGUAGE)),
         o = {
           clanid_list: e.join(`,`),
           uniqueid_list: t.join(`,`),
@@ -18205,7 +18278,7 @@ var Ec = class {
       let c = [];
       if (!t || !this.m_mapAdjacentAnnouncementGIDs.has(t)) {
         let l = x.STORE_BASE_URL + `events/ajaxgetadjacentpartnerevents/`,
-          u = Cc(be(x.LANGUAGE));
+          u = wc(be(x.LANGUAGE));
         o?.only_summaries &&
           !this.m_bOnlySummary &&
           (P(
@@ -18270,16 +18343,25 @@ var Ec = class {
           }
         } catch (e) {
           let t = z(e);
-          t.errorCode != 52 &&
-            console.error(
-              `LoadAdjacentPartnerEvents hit error on appid:` +
-                r +
-                ` clanAccount:` +
-                (n ? n.GetAccountID() : 0) +
-                ` ` +
-                t.strErrorMsg,
-              t,
-            );
+          t.errorCode == 42
+            ? console.warn(
+                `LoadAdjacentPartnerEvents found no group for appid:` +
+                  r +
+                  ` clanAccount:` +
+                  (n ? n.GetAccountID() : 0) +
+                  ` ` +
+                  t.strErrorMsg,
+              )
+            : t.errorCode != 52 &&
+              console.error(
+                `LoadAdjacentPartnerEvents hit error on appid:` +
+                  r +
+                  ` clanAccount:` +
+                  (n ? n.GetAccountID() : 0) +
+                  ` ` +
+                  t.strErrorMsg,
+                t,
+              );
         }
       } else {
         let e = this.m_mapAdjacentAnnouncementGIDs.get(t),
@@ -18443,7 +18525,7 @@ var Ec = class {
           this.m_mapExistingEvents.delete(e)),
         t &&
           (this.m_mapExistingEvents.has(`old_announce_` + t) &&
-            this.m_mapExistingEvents.delete(fc + t),
+            this.m_mapExistingEvents.delete(pc + t),
           this.m_mapAnnouncementBodyToEvent.has(t)))
       ) {
         let e = this.m_mapAnnouncementBodyToEvent.get(t);
@@ -18461,7 +18543,7 @@ var Ec = class {
       i,
       a = !1,
     ) {
-      let o = Cc(a ? 0 : be(x.LANGUAGE)),
+      let o = wc(a ? 0 : be(x.LANGUAGE)),
         s = {
           appid: t,
           clan_accountid: e ? e.GetAccountID() : void 0,
@@ -18523,7 +18605,7 @@ var Ec = class {
         return this.m_mapExistingEvents.get(n);
       if (r) {
         if (this.m_mapExistingEvents.has(`old_announce_` + r))
-          return this.m_mapExistingEvents.get(fc + r);
+          return this.m_mapExistingEvents.get(pc + r);
         if (this.m_mapAnnouncementBodyToEvent.has(r)) {
           let e = this.m_mapAnnouncementBodyToEvent.get(r);
           if (e && this.m_mapExistingEvents.has(e))
@@ -18618,7 +18700,7 @@ var Ec = class {
         r.data.apps &&
           r.data.apps.length > 0 &&
           O(() => {
-            let e = new Map(r.data.apps?.map((e) => [e.appid, new Ec(e)]));
+            let e = new Map(r.data.apps?.map((e) => [e.appid, new Dc(e)]));
             this.m_mapUpdatedApps = e;
           });
       }
@@ -18644,7 +18726,7 @@ var Ec = class {
     async LoadBatchPartnerEventsByEventGIDsOrAnnouncementGIDs(e, t, n) {
       let r = [],
         i = x.STORE_BASE_URL + `events/ajaxgetbatchedpartnerevent/`,
-        a = Cc(be(x.LANGUAGE)),
+        a = wc(be(x.LANGUAGE)),
         o = null,
         s = null;
       if (e) {
@@ -18780,27 +18862,27 @@ var Ec = class {
   b([v], $.prototype, `RemoveGIDFromList`, null),
   b([v], $.prototype, `FlushEventFromCache`, null),
   b([y], $.prototype, `SavePartnerEventSaleAssets`, null));
-var Dc = new $();
-(No(`g_PartnerEventStore`, Dc), No(`g_PartnerEventSummaryStore`, new $(!0)));
-function Oc(e, t = ``, n = null) {
-  return Pc.InstrumentLink(e, t, n);
+var Oc = new $();
+(Po(`g_PartnerEventStore`, Oc), Po(`g_PartnerEventSummaryStore`, new $(!0)));
+function kc(e, t = ``, n = null) {
+  return Fc.InstrumentLink(e, t, n);
 }
-function kc(e, t, n) {
-  let r = Bo();
+function Ac(e, t, n) {
+  let r = Vo();
   return B.useMemo(() => {
-    let i = Le(e).toLowerCase(),
-      a = Le(s.COMMUNITY_BASE_URL).toLowerCase(),
-      o = Le(s.STORE_BASE_URL).toLowerCase();
-    return i === a || i === o ? Go(r, e, t, n) : e;
+    let i = Ve(e).toLowerCase(),
+      a = Ve(s.COMMUNITY_BASE_URL).toLowerCase(),
+      o = Ve(s.STORE_BASE_URL).toLowerCase();
+    return i === a || i === o ? Ko(r, e, t, n) : e;
   }, [r, e, t, n]);
 }
-function Ac(e, t, n = null) {
-  let r = Mc(t, n),
+function jc(e, t, n = null) {
+  let r = Nc(t, n),
     i = t ? Y.GetCuratorClanIDParam(t) : null;
   return Y.AddNavParamToURL(e, r, i);
 }
-function jc(e, t, n, r = null) {
-  let i = Ac(e, t, r);
+function Mc(e, t, n, r = null) {
+  let i = jc(e, t, r);
   if (n && Object.keys(n).length > 0)
     try {
       let e = new URL(et(i)),
@@ -18814,13 +18896,13 @@ function jc(e, t, n, r = null) {
     } catch {}
   return i;
 }
-function Mc(e, t = null) {
-  return e?.domain ? Pc.GetLinkParam(e, t) : x.SNR;
+function Nc(e, t = null) {
+  return e?.domain ? Fc.GetLinkParam(e, t) : x.SNR;
 }
-function Nc(e, t = ``, n = null) {
-  return Oc(`${x.STORE_BASE_URL}app/${e}`, t, n);
+function Pc(e, t = ``, n = null) {
+  return kc(`${x.STORE_BASE_URL}app/${e}`, t, n);
 }
-var Pc = class e {
+var Fc = class e {
   static sm_strDomain;
   static sm_strController;
   static sm_strMethod;
@@ -18875,7 +18957,7 @@ var Pc = class e {
         !1);
   }
 };
-function Fc(e, t) {
+function Ic(e, t) {
   if (e[t]) {
     if (t == `community_icon`) {
       let n = e.asset_url_format
@@ -18890,7 +18972,7 @@ function Fc(e, t) {
     }
   }
 }
-function Ic(e, t = `full`) {
+function Lc(e, t = `full`) {
   let n = ``;
   switch (t) {
     case `thumb`:
@@ -18912,9 +18994,9 @@ function Ic(e, t = `full`) {
     s.STORE_ITEM_BASE_URL + e.filename.replace(/\.([^.]+)(\?.*)?$/, `${n}.$1$2`)
   );
 }
-function Lc(e) {
-  let { data: t } = fa(e),
-    n = fo();
+function Rc(e) {
+  let { data: t } = pa(e),
+    n = po();
   if (t)
     return [
       ...(t.all_ages_screenshots || []),
@@ -18923,21 +19005,21 @@ function Lc(e) {
         : []),
     ].sort((e, t) => e.ordinal - t.ordinal);
 }
-function Rc(e, ...t) {
-  let { data: n } = da(e);
-  return zc(n, ...t);
-}
 function zc(e, ...t) {
+  let { data: n } = fa(e);
+  return Bc(n, ...t);
+}
+function Bc(e, ...t) {
   if (!e?.asset_url_format) return;
   let n = t.find((t) => {
     let n = e[t];
     return typeof n == `string` && n.trim() !== ``;
   });
-  return n && Fc(e, n);
+  return n && Ic(e, n);
 }
-function Bc(e) {
+function Vc(e) {
   return e?.is_coming_soon
-    ? Hc(
+    ? Uc(
         e.coming_soon_display,
         e.steam_release_date,
         e.custom_release_date_message,
@@ -18946,10 +19028,10 @@ function Bc(e) {
       ? Yn(e.steam_release_date)
       : ``;
 }
-function Vc(e) {
-  return Bc(e.releaseInfo);
+function Hc(e) {
+  return Vc(e.releaseInfo);
 }
-function Hc(e, t, n) {
+function Uc(e, t, n) {
   switch (e) {
     case `date_full`:
       return Yn(t);
@@ -18967,10 +19049,10 @@ function Hc(e, t, n) {
       return ``;
   }
 }
-function Uc(e) {
+function Wc(e) {
   if (!e) return ``;
   if (e && e.is_coming_soon) {
-    if (e.coming_soon_display) return Bi(e);
+    if (e.coming_soon_display) return Vi(e);
     if (e.custom_release_date_message) return e.custom_release_date_message;
     let t = e.steam_release_date;
     return t
@@ -18982,7 +19064,7 @@ function Uc(e) {
   let t = e.steam_release_date;
   return ((t ||= e.original_release_date), t ? Yn(t) : ``);
 }
-var Wc = (function (e) {
+var Gc = (function (e) {
   return (
     (e[(e.A = 0)] = `A`),
     (e[(e.B = 1)] = `B`),
@@ -19015,7 +19097,7 @@ var Wc = (function (e) {
     e
   );
 })({});
-function Gc(e) {
+function Kc(e) {
   switch (e) {
     case I.OK:
       return 0;
@@ -19061,12 +19143,12 @@ function Gc(e) {
       return 0;
   }
 }
-var Kc = class e {
+var qc = class e {
   m_boundActions = new Map();
   m_defaultActions = new Map();
   m_globalActionsSubscriptions = [];
   m_actionDescriptionChangedCallbackRegistrations = [];
-  static Log = new Ue(`ActionDescription`).Debug;
+  static Log = new Oe(`ActionDescription`).Debug;
   m_nodeForCurrentDescriptions;
   InitContext(e) {
     let t = new pe();
@@ -19126,7 +19208,7 @@ var Kc = class e {
     );
   }
   GetActionDescriptions() {
-    let e = Object.values(Wc).filter((e) => typeof e == `number`),
+    let e = Object.values(Gc).filter((e) => typeof e == `number`),
       t = {};
     for (let n of e) t[n] = this.GetActionDescription(n);
     return t;
@@ -19173,7 +19255,7 @@ var Kc = class e {
     let t = {};
     for (let n in e) {
       let r = parseInt(n),
-        i = Gc(r);
+        i = Kc(r);
       t[i] = e[r];
     }
     this.SetActionsFromMap(t);
@@ -19183,7 +19265,7 @@ var Kc = class e {
       if (!this.m_boundActions.has(t)) return !1;
       this.m_boundActions.delete(t);
     } else {
-      if (Ne(this.m_boundActions.get(t), n)) return !1;
+      if (Me(this.m_boundActions.get(t), n)) return !1;
       this.m_boundActions.set(t, n);
     }
     return !0;
@@ -19203,99 +19285,99 @@ var Kc = class e {
     );
   }
 };
-(b([y], Kc.prototype, `OnFocusNavigationChanged`, null),
-  b([y], Kc.prototype, `OnActiveNavTreeChanged`, null),
-  b([y], Kc.prototype, `SetActionDescriptionsFromMap`, null));
-var qc = new URL(
+(b([y], qc.prototype, `OnFocusNavigationChanged`, null),
+  b([y], qc.prototype, `OnActiveNavTreeChanged`, null),
+  b([y], qc.prototype, `SetActionDescriptionsFromMap`, null));
+var Jc = new URL(
   `../../images/webui/defaultappheader.png?v=valveisgoodatcaching`,
   import.meta.url,
 ).href;
 export {
-  ao as $,
-  $o as A,
+  oo as $,
+  es as A,
   Mt as At,
-  Wo as B,
-  ys as C,
-  Ki as Ct,
-  ls as D,
+  Go as B,
+  bs as C,
+  qi as Ct,
+  us as D,
   er as Dt,
-  cs as E,
+  ls as E,
   ir as Et,
-  Jo as F,
-  Mo as G,
-  Ro as H,
-  Ko as I,
-  To as J,
-  xo as K,
-  Bo as L,
-  ts as M,
+  Yo as F,
+  No as G,
+  zo as H,
+  qo as I,
+  Eo as J,
+  So as K,
+  Vo as L,
+  ns as M,
   tt as Mt,
-  Zo as N,
+  Qo as N,
   vt as Nt,
-  is as O,
+  as as O,
   Jn as Ot,
-  as as P,
-  _o as Q,
-  Vo as R,
-  xs as S,
-  qi as St,
-  us as T,
-  Yr as Tt,
-  Fo as U,
+  os as P,
+  vo as Q,
+  Ho as R,
+  Ss as S,
+  Ji as St,
+  ds as T,
+  Xr as Tt,
+  Io as U,
   Y as V,
-  No as W,
-  yo as X,
-  bo as Y,
-  vo as Z,
-  Tc as _,
-  fa as _t,
-  Fc as a,
-  La as at,
-  cc as b,
-  pa as bt,
-  Rc as c,
-  da as ct,
-  Ac as d,
-  ua as dt,
-  io as et,
-  jc as f,
-  na as ft,
-  Dc as g,
-  ma as gt,
-  kc as h,
-  ha as ht,
-  Vc as i,
-  wa as it,
-  os as j,
+  Po as W,
+  bo as X,
+  xo as Y,
+  yo as Z,
+  Ec as _,
+  pa as _t,
+  Ic as a,
+  Ra as at,
+  lc as b,
+  ma as bt,
+  zc as c,
+  fa as ct,
+  jc as d,
+  da as dt,
+  ao as et,
+  Mc as f,
+  ra as ft,
+  Oc as g,
+  ha as gt,
+  Ac as h,
+  ga as ht,
+  Hc as i,
+  Ta as it,
+  ss as j,
   Un as jt,
-  es as k,
+  ts as k,
   en as kt,
-  Pc as l,
-  ca as lt,
-  Nc as m,
-  ia as mt,
-  Wc as n,
-  Sa as nt,
-  Ic as o,
-  Fa as ot,
-  Mc as p,
-  ra as pt,
-  So as q,
-  Uc as r,
-  qa as rt,
-  Lc as s,
-  za as st,
-  qc as t,
+  Fc as l,
+  la as lt,
+  Pc as m,
+  aa as mt,
+  Gc as n,
+  Ca as nt,
+  Lc as o,
+  Ia as ot,
+  Nc as p,
+  ia as pt,
+  Co as q,
+  Wc as r,
+  Ja as rt,
+  Rc as s,
+  Ba as st,
+  Jc as t,
   q as tt,
-  Oc as u,
-  la as ut,
-  Sc as v,
-  _a as vt,
-  ds as w,
-  Bi as wt,
-  Ss as x,
-  va as xt,
-  ac as y,
-  ga as yt,
-  Uo as z,
+  kc as u,
+  ua as ut,
+  Cc as v,
+  va as vt,
+  fs as w,
+  Vi as wt,
+  Cs as x,
+  ya as xt,
+  oc as y,
+  _a as yt,
+  Wo as z,
 };

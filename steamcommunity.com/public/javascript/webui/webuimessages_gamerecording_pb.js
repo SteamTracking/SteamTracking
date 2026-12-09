@@ -14,7 +14,7 @@ import {
   rr as ee,
   tr as l,
 } from "./chunk~d3515eca4e.js";
-import { kc as u } from "./chunk~e464778a03.js";
+import { Ac as u } from "./chunk~e464778a03.js";
 var d = e(ee(), 1),
   te = class e extends d.Message {
     static ImplementsStaticInterface() {}

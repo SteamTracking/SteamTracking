@@ -53,13 +53,13 @@ import { n as ce, r as le } from "./chunk~9a06851bec.js";
 import { w as R } from "./chunk~44f252525d.js";
 import { t as ue } from "./chunk~ede3e357a2.js";
 import { S as de, _ as fe } from "./chunk~a825a84845.js";
-import { s as pe } from "./chunk~7b4b9eb713.js";
-import { n as me } from "./chunk~9d71b14b50.js";
-import { t as he } from "./chunk~f4e4ed5c17.js";
+import { n as pe } from "./chunk~9d71b14b50.js";
+import { t as me } from "./chunk~f4e4ed5c17.js";
 import { t as z } from "./chunk~c55709d290.js";
 import { t as B } from "./chunk~eefd71512b.js";
-import { a as ge } from "./chunk~8ceeb46076.js";
+import { a as he } from "./chunk~8ceeb46076.js";
 import "./chunk~a6b9ae1345.js";
+import { s as ge } from "./chunk~7b4b9eb713.js";
 import { m as V, p as H } from "./chunk~2f8c67b4de.js";
 import { r as _e } from "./chunk~0111fcd096.js";
 import { i as U } from "./chunk~739842ca30.js";
@@ -69,19 +69,139 @@ import { r as be } from "./chunk~437071091c.js";
 function W(e) {
   return e;
 }
-var G = r(he()),
+var G = r(me()),
   K = r(e()),
   q = c();
 function xe(e) {
   let { children: t, ...n } = e,
     r = le(),
     i = K.useMemo(
-      () => ({ ...ge.GetDefaultParams(), ...r, ...n }),
+      () => ({ ...he.GetDefaultParams(), ...r, ...n }),
       [r, n.domain, n.controller, n.method, n.submethod, n.feature, n.depth],
     );
   return (0, q.jsx)(ce, { ...i, children: t });
 }
-var J = class e {
+function J(e) {
+  let { href: r, children: i, bAllowFocuseableAnchor: a, ...o } = e;
+  return t.EREALM === n.k_ESteamRealmChina
+    ? (0, q.jsx)(`div`, { ...o, children: i })
+    : a
+      ? (0, q.jsx)(d, { href: r, ...o, children: i })
+      : (0, q.jsx)(`a`, { href: r, ...o, children: i });
+}
+function Se(e) {
+  let {
+    strURL: t,
+    strName: n,
+    strAvatarURL: r,
+    nFollowers: a,
+    strCreatorType: o,
+    strTagLine: s,
+    strMemberListURL: c,
+    followButton: l,
+    bSmallFormat: u,
+    bMinimalDisplay: d,
+    bCompact: f,
+  } = e;
+  return (0, q.jsx)(xe, {
+    feature: `salecreatorhome`,
+    children: (0, q.jsxs)(v, {
+      className: i(N, u ? O : j, d ? D : ``, f ? I : ``),
+      "flow-children": `row`,
+      children: [
+        !!o && (0, q.jsx)(`span`, { className: `SG9Xn5tF5a0-`, children: o }),
+        (0, q.jsxs)(`div`, {
+          className: L,
+          children: [
+            (0, q.jsx)(`div`, {
+              className: ae,
+              style: { backgroundImage: `url(${r} )` },
+            }),
+            (0, q.jsxs)(`div`, {
+              className: i(se),
+              children: [
+                (0, q.jsxs)(`div`, {
+                  className: V,
+                  children: [
+                    (0, q.jsx)(J, {
+                      href: _(t),
+                      className: F,
+                      bAllowFocuseableAnchor: !0,
+                      children: (0, q.jsx)(`img`, {
+                        className: i(ie, `Avatar_Trgt`),
+                        src: r,
+                        alt: ``,
+                      }),
+                    }),
+                    (0, q.jsxs)(`div`, {
+                      className: i(H, re),
+                      children: [
+                        (0, q.jsxs)(`div`, {
+                          className: i(ee, H),
+                          children: [
+                            (0, q.jsx)(J, {
+                              href: _(t),
+                              className: ne,
+                              children: n,
+                            }),
+                            !!s &&
+                              (0, q.jsx)(`div`, {
+                                className: i(`_0UzWiVhBe8U-`, `ct7kvDppls0-`),
+                                children: s,
+                              }),
+                          ],
+                        }),
+                        (0, q.jsx)(`div`, {
+                          className: i({ [H]: u, [V]: !u, [te]: !0 }),
+                          children: (0, q.jsxs)(`div`, {
+                            className: i(A),
+                            children: [
+                              l,
+                              (0, q.jsxs)(`div`, {
+                                className: i({ [oe]: !0 }),
+                                children: [
+                                  (0, q.jsx)(`span`, {
+                                    children: y(`#CreatorHome_JustFollowers`),
+                                  }),
+                                  (0, q.jsx)(`span`, {
+                                    className: E,
+                                    children: pe(a),
+                                  }),
+                                ],
+                              }),
+                            ],
+                          }),
+                        }),
+                      ],
+                    }),
+                  ],
+                }),
+                !!c &&
+                  (0, q.jsx)(`a`, {
+                    href: c,
+                    target: `_blank`,
+                    rel: `noopener noreferrer`,
+                    className: `GEroszngeLM-`,
+                    children: y(`#ClanMembershipList`),
+                  }),
+              ],
+            }),
+          ],
+        }),
+      ],
+    }),
+  });
+}
+function Ce(e) {
+  switch (e) {
+    case `publisher`:
+      return y(`#CreatorHome_PublishedBy`);
+    case `franchise`:
+      return y(`#CreatorHome_InFranchise`);
+  }
+  return y(`#CreatorHome_DevelopedBy`);
+}
+var Y = class e {
   m_mapAppIDToPaymentPartners = new Map();
   m_mapAppIDToPromise = new Map();
   m_mapPackageIDToPaymentPartners = new Map();
@@ -205,37 +325,37 @@ var J = class e {
   }
   constructor() {}
 };
-function Se(e) {
-  return Y(e, 0);
+function we(e) {
+  return X(e, 0);
 }
-function Ce(e) {
-  return Y(e.id, de(e));
+function Te(e) {
+  return X(e.id, de(e));
 }
-function Y(e, t) {
-  let [n, r] = K.useState(() => J.Get().GetInfoForStoreItem(e, t));
+function X(e, t) {
+  let [n, r] = K.useState(() => Y.Get().GetInfoForStoreItem(e, t));
   return (
     K.useEffect(() => {
       e
-        ? !J.Get().BHasInfoForStoreItem(e, t) || n == null
-          ? J.Get().LoadStoreItemPartnerInfo(e, t).then(r)
-          : J.Get().BHasInfoForStoreItem(e, t) &&
-            n != J.Get().GetInfoForStoreItem(e, t) &&
-            r(J.Get().GetInfoForStoreItem(e, t))
+        ? !Y.Get().BHasInfoForStoreItem(e, t) || n == null
+          ? Y.Get().LoadStoreItemPartnerInfo(e, t).then(r)
+          : Y.Get().BHasInfoForStoreItem(e, t) &&
+            n != Y.Get().GetInfoForStoreItem(e, t) &&
+            r(Y.Get().GetInfoForStoreItem(e, t))
         : r(null);
     }, [e, t, n]),
     n
   );
 }
-function we(e) {
+function Ee(e) {
   let [t, n] = (0, K.useState)(null);
   return (
     (0, K.useEffect)(() => {
       if (e?.length > 0) {
-        let t = e.map((e) => J.Get().LoadStoreItemPartnerInfo(e, 0));
+        let t = e.map((e) => Y.Get().LoadStoreItemPartnerInfo(e, 0));
         Promise.all(t).then(() => {
           let t = new Map();
           (e.forEach((e) => {
-            J.Get().BHasInfoForApp(e) && t.set(e, J.Get().GetInfoForApp(e));
+            Y.Get().BHasInfoForApp(e) && t.set(e, Y.Get().GetInfoForApp(e));
           }),
             n(t));
         });
@@ -243,126 +363,6 @@ function we(e) {
     }, [e]),
     t
   );
-}
-function X(e) {
-  let { href: r, children: i, bAllowFocuseableAnchor: a, ...o } = e;
-  return t.EREALM === n.k_ESteamRealmChina
-    ? (0, q.jsx)(`div`, { ...o, children: i })
-    : a
-      ? (0, q.jsx)(d, { href: r, ...o, children: i })
-      : (0, q.jsx)(`a`, { href: r, ...o, children: i });
-}
-function Te(e) {
-  let {
-    strURL: t,
-    strName: n,
-    strAvatarURL: r,
-    nFollowers: a,
-    strCreatorType: o,
-    strTagLine: s,
-    strMemberListURL: c,
-    followButton: l,
-    bSmallFormat: u,
-    bMinimalDisplay: d,
-    bCompact: f,
-  } = e;
-  return (0, q.jsx)(xe, {
-    feature: `salecreatorhome`,
-    children: (0, q.jsxs)(v, {
-      className: i(N, u ? O : j, d ? D : ``, f ? I : ``),
-      "flow-children": `row`,
-      children: [
-        !!o && (0, q.jsx)(`span`, { className: `SG9Xn5tF5a0-`, children: o }),
-        (0, q.jsxs)(`div`, {
-          className: L,
-          children: [
-            (0, q.jsx)(`div`, {
-              className: ae,
-              style: { backgroundImage: `url(${r} )` },
-            }),
-            (0, q.jsxs)(`div`, {
-              className: i(se),
-              children: [
-                (0, q.jsxs)(`div`, {
-                  className: V,
-                  children: [
-                    (0, q.jsx)(X, {
-                      href: _(t),
-                      className: F,
-                      bAllowFocuseableAnchor: !0,
-                      children: (0, q.jsx)(`img`, {
-                        className: i(ie, `Avatar_Trgt`),
-                        src: r,
-                        alt: ``,
-                      }),
-                    }),
-                    (0, q.jsxs)(`div`, {
-                      className: i(H, re),
-                      children: [
-                        (0, q.jsxs)(`div`, {
-                          className: i(ee, H),
-                          children: [
-                            (0, q.jsx)(X, {
-                              href: _(t),
-                              className: ne,
-                              children: n,
-                            }),
-                            !!s &&
-                              (0, q.jsx)(`div`, {
-                                className: i(`_0UzWiVhBe8U-`, `ct7kvDppls0-`),
-                                children: s,
-                              }),
-                          ],
-                        }),
-                        (0, q.jsx)(`div`, {
-                          className: i({ [H]: u, [V]: !u, [te]: !0 }),
-                          children: (0, q.jsxs)(`div`, {
-                            className: i(A),
-                            children: [
-                              l,
-                              (0, q.jsxs)(`div`, {
-                                className: i({ [oe]: !0 }),
-                                children: [
-                                  (0, q.jsx)(`span`, {
-                                    children: y(`#CreatorHome_JustFollowers`),
-                                  }),
-                                  (0, q.jsx)(`span`, {
-                                    className: E,
-                                    children: me(a),
-                                  }),
-                                ],
-                              }),
-                            ],
-                          }),
-                        }),
-                      ],
-                    }),
-                  ],
-                }),
-                !!c &&
-                  (0, q.jsx)(`a`, {
-                    href: c,
-                    target: `_blank`,
-                    rel: `noopener noreferrer`,
-                    className: `GEroszngeLM-`,
-                    children: y(`#ClanMembershipList`),
-                  }),
-              ],
-            }),
-          ],
-        }),
-      ],
-    }),
-  });
-}
-function Ee(e) {
-  switch (e) {
-    case `publisher`:
-      return y(`#CreatorHome_PublishedBy`);
-    case `franchise`:
-      return y(`#CreatorHome_InFranchise`);
-  }
-  return y(`#CreatorHome_DevelopedBy`);
 }
 function De(e) {
   let {
@@ -375,7 +375,7 @@ function De(e) {
       bMinimalDisplay: c,
       bCompact: l,
     } = e,
-    { creatorHome: d, isFetching: f } = pe(t.clan_account_id),
+    { creatorHome: d, isFetching: f } = ge(t.clan_account_id),
     [p] = k();
   return p || (!d && f)
     ? (0, q.jsx)(`div`, {
@@ -388,12 +388,12 @@ function De(e) {
       })
     : d
       ? (0, q.jsx)(u, {
-          children: (0, q.jsx)(Te, {
+          children: (0, q.jsx)(Se, {
             strURL: d.GetCreatorHomeURL(t.type),
             strName: d.GetName(),
             strAvatarURL: d.GetAvatarURLFullSize(),
             nFollowers: d.GetNumFollowers(),
-            strCreatorType: r ? void 0 : Ee(t.type),
+            strCreatorType: r ? void 0 : Ce(t.type),
             strTagLine: n ? d.GetTagLine() : void 0,
             strMemberListURL: s
               ? o.COMMUNITY_BASE_URL +
@@ -851,16 +851,16 @@ function $(e) {
         });
 }
 export {
-  we as _,
+  Ee as _,
   Ie as a,
   Be as c,
   Me as d,
   De as f,
-  Y as g,
-  Ce as h,
+  X as g,
+  Te as h,
   ze as i,
   Fe as l,
-  Se as m,
+  we as m,
   $ as n,
   Re as o,
   Oe as p,

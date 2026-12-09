@@ -30,11 +30,13 @@ import {
   _,
   _,
   _,
+  _,
 } from "./chunk~6b8ddcaac8.js";
 import { _, _ } from "./chunk~f57d770d64.js";
 import { _, _, _, _, _ } from "./chunk~4eed35ad1f.js";
 import { _, _, _, _ } from "./chunk~cbbb6ae37c.js";
 import { _ } from "./chunk~f4c928a27a.js";
+import { _ } from "./chunk~a393b9c0b6.js";
 import "./chunk~21cdc464a1.js";
 import { _, _ } from "./chunk~710e3cfd2f.js";
 import {
@@ -56,7 +58,26 @@ import {
 } from "./chunk~b8ca037aae.js";
 import { _, _, _, _, _, _, _, _, _, _ } from "./chunk~3720b337f3.js";
 import { _ } from "./chunk~379edc388d.js";
-import { _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _ } from "./main.js";
+import {
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+} from "./main.js";
 async function _(_, _ = 1e3) {
   return await new Promise((_, _) => {
     let _ = new Image();
@@ -146,6 +167,31 @@ function _(_, _) {
       ? _.capsule_style_per_row_array.includes(`fullrow`)
       : _(_, !1);
 }
+var _ = _.createContext(10),
+  _ = 500;
+function _(_, _) {
+  let _ = _.useContext(_),
+    _ = _.useRef(void 0),
+    _ = _.useCallback(() => {
+      (window.clearTimeout(_.current), (_.current = void 0));
+    }, []),
+    _ = _.useCallback(() => {
+      _.current === void 0 &&
+        _ !== null &&
+        _ &&
+        _ &&
+        (_.current = window.setTimeout(() => {
+          ((_.current = void 0), _().MarkEventShown(_, _, _));
+        }, _));
+    }, [_, _, _]);
+  return (
+    _.useEffect(() => _, [_]),
+    {
+      onEnter: _,
+      onLeave: _,
+    }
+  );
+}
 var _ = _.createContext(void 0),
   _ = _.createContext(void 0);
 function _(_) {
@@ -205,6 +251,7 @@ function _(_) {
       nMaxCapsules: _,
     } = _,
     _ = _(),
+    _ = _(_, _),
     _ = _(),
     { nMaxCapsulesPerRow: _, bScreenIsWide: _ } = _(_.section_type),
     _ = _.useContext(_),
@@ -282,6 +329,8 @@ function _(_) {
       nHiddenCapsules: _,
       personalizedCarousels: _,
       promotedSaleEvent: _,
+      title: _?.strTitle,
+      subtitle: _?.strDescription,
       children: [
         (0, _.jsx)(_, {
           event: _,
@@ -601,6 +650,8 @@ function _(_) {
       ..._
     } = _,
     _ = _(),
+    _ = _(_)[0],
+    _ = _(_?.clan_account_id, _?.event_gid),
     _ = _(_, _, _),
     _ = _(_),
     _ = _ ? 2 : _,
@@ -620,16 +671,22 @@ function _(_) {
     });
   if (_(_, _) !== null) return null;
   let _ = (0, _.jsx)(_, {
-    ..._,
-    section: _,
-    language: _,
-    promotedSaleEvent: _ ?? void 0,
-    Frame: _[_],
-    nMaxCapsules: _ ? (_ ? 12 : _) : void 0,
-  });
-  return _
+      ..._,
+      section: _,
+      language: _,
+      promotedSaleEvent: _ ?? void 0,
+      Frame: _[_],
+      nMaxCapsules: _ ? (_ ? 12 : _) : void 0,
+    }),
+    _ = _
+      ? (0, _.jsx)(_, {
+          enabled: !1,
+          children: _,
+        })
+      : _;
+  return _?.event_gid
     ? (0, _.jsx)(_, {
-        enabled: !1,
+        ..._,
         children: _,
       })
     : _;

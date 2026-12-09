@@ -11,27 +11,27 @@ import {
 } from "./chunk~01cfc309bf.js";
 import { u as o } from "./chunk~e867464c75.js";
 import {
-  $y as ee,
-  Cy as s,
-  Dy as c,
-  F as l,
-  M as u,
-  Nx as d,
-  Sx as f,
-  cb as p,
-  dt as m,
-  hx as h,
+  Ey as s,
+  F as c,
+  M as l,
+  Qy as u,
+  Sy as d,
+  dt as f,
+  dx as p,
+  kx as m,
+  sb as h,
   tt as g,
-  w as te,
-  xb as _,
+  vx as _,
+  w as ee,
+  yb as v,
 } from "./main.js";
 import {
-  _ as v,
-  a as y,
-  c as b,
-  d as ne,
-  f as x,
-  g as S,
+  _ as y,
+  a as b,
+  c as x,
+  d as te,
+  f as S,
+  g as ne,
   h as C,
   i as w,
   l as T,
@@ -72,32 +72,32 @@ function B(e) {
   return j.createElement(z.Provider, { value: r }, n);
 }
 function V(e = !1) {
-  return H(c(), e);
+  return H(s(), e);
 }
 function H(e, t = !1) {
-  let n = s(),
+  let n = d(),
     i = (0, j.useContext)(z).staleTimeMs;
   return r({
     queryKey: M(e, t),
     queryFn: async () => {
-      let r = d.Init(ie);
+      let r = m.Init(ie);
       (r.Body().set_steamid(e), r.Body().set_include_family_group_response(t));
       let i = await A.GetFamilyGroupForUser(n, r);
       return (R(i.GetEResult(), `GetFamilyGroupForUser`), i.Body());
     },
     staleTime: i,
     enabled: !!e,
-    placeholderData: e ? void 0 : new b(),
+    placeholderData: e ? void 0 : new x(),
   });
 }
 function U(e) {
-  let t = s(),
+  let t = d(),
     n = (0, j.useContext)(z).staleTimeMs;
   return r({
     queryKey: N(e),
     queryFn: async () => {
       if (e) {
-        let n = d.Init(T);
+        let n = m.Init(T);
         n.Body().set_family_groupid(e);
         let r = await A.GetFamilyGroup(t, n);
         return (R(r.GetEResult(), `GetFamilyGroup`), r.Body());
@@ -108,12 +108,12 @@ function U(e) {
   });
 }
 function W() {
-  let e = s(),
+  let e = d(),
     t = i(),
-    r = c();
+    r = s();
   return n({
     mutationFn: async (t) => {
-      let n = d.Init(w);
+      let n = m.Init(w);
       n.Body().set_name(t);
       let r = await A.CreateFamilyGroup(e, n);
       return (R(r.GetEResult(), `CreateFamilyGroup`), r.Body());
@@ -124,12 +124,12 @@ function W() {
   });
 }
 function G(e) {
-  let t = s(),
+  let t = d(),
     r = i(),
-    a = c();
+    a = s();
   return n({
     mutationFn: async () => {
-      let n = d.Init(y);
+      let n = m.Init(b);
       n.Body().set_family_groupid(e);
       let r = await A.DeleteFamilyGroup(t, n);
       return (R(r.GetEResult(), `DeleteFamilyGroup`), r.Body());
@@ -142,11 +142,11 @@ function G(e) {
   });
 }
 function K(e) {
-  let t = s(),
+  let t = d(),
     r = i();
   return n({
     mutationFn: async (n) => {
-      let r = d.Init(C);
+      let r = m.Init(C);
       (r.Body().set_family_groupid(e), r.Body().set_name(n));
       let i = await A.ModifyFamilyGroupDetails(t, r);
       return (R(i.GetEResult(), `ModifyFamilyGroupDetails`), i.Body());
@@ -158,11 +158,11 @@ function K(e) {
   });
 }
 function ce(e, t, r) {
-  let a = s(),
+  let a = d(),
     o = i();
   return n({
     mutationFn: async () => {
-      let n = d.Init(k);
+      let n = m.Init(k);
       (n.Body().set_family_groupid(e),
         n.Body().set_receiver_steamid(t),
         n.Body().set_receiver_role(r));
@@ -177,12 +177,12 @@ function ce(e, t, r) {
   });
 }
 function le(e) {
-  let t = s(),
-    r = c(),
+  let t = d(),
+    r = s(),
     a = i();
   return n({
     mutationFn: async () => {
-      let n = d.Init(E);
+      let n = m.Init(E);
       n.Body().set_family_groupid(e);
       let r = await A.JoinFamilyGroup(t, n);
       return (R(r.GetEResult(), `JoinFamilyGroup`), r.Body());
@@ -195,11 +195,11 @@ function le(e) {
   });
 }
 function ue(e, t) {
-  let r = s(),
+  let r = d(),
     a = i();
   return n({
     mutationFn: async () => {
-      let n = d.Init(ae);
+      let n = m.Init(ae);
       (n.Body().set_family_groupid(e), n.Body().set_steamid_to_cancel(t));
       let i = await A.CancelFamilyGroupInvite(r, n);
       return (R(i.GetEResult(), `CancelFamilyGroupInvite`), i.Body());
@@ -212,11 +212,11 @@ function ue(e, t) {
   });
 }
 function q(e, t) {
-  let r = s(),
+  let r = d(),
     a = i();
   return n({
     mutationFn: async () => {
-      let n = d.Init(S);
+      let n = m.Init(ne);
       (n.Body().set_family_groupid(e), n.Body().set_steamid_to_remove(t));
       let i = await A.RemoveFromFamilyGroup(r, n);
       return (R(i.GetEResult(), `RemoveFromFamilyGroup`), i.Body());
@@ -229,13 +229,13 @@ function q(e, t) {
   });
 }
 function de(e) {
-  let t = s();
+  let t = d();
   return r({
     queryKey: F(e),
     queryFn: async () => {
-      let n = h(`clientsessionid`),
+      let n = p(`clientsessionid`),
         r = n && BigInt(`0x` + n).toString(),
-        i = d.Init(x);
+        i = m.Init(S);
       (i.Body().set_family_groupid(e),
         i.Body().set_client_instance_id(r ?? void 0));
       let a = await A.GetUsersSharingDevice(t, i);
@@ -244,19 +244,19 @@ function de(e) {
   });
 }
 function fe(e) {
-  let t = c();
+  let t = s();
   return U(e)
     .data?.members()
     .find((e) => e.steamid() == t)
     ?.role();
 }
 function pe(e, t) {
-  let n = s(),
-    i = c();
+  let n = d(),
+    i = s();
   return r({
     queryKey: L(e, i),
     queryFn: async () => {
-      let r = d.Init(oe);
+      let r = m.Init(oe);
       (r.Body().set_family_groupid(e),
         t !== void 0 && r.Body().set_rt_include_completed_since(t));
       let i = await A.GetPurchaseRequests(n, r);
@@ -265,11 +265,11 @@ function pe(e, t) {
   });
 }
 function me(e, t, r) {
-  let a = s(),
+  let a = d(),
     o = i();
   return n({
     mutationFn: async () => {
-      let n = d.Init(v);
+      let n = m.Init(y);
       (n.Body().set_family_groupid(e),
         n.Body().set_request_id(t),
         n.Body().set_action(r));
@@ -354,13 +354,13 @@ function _e(e, t, n, r) {
   let i = ``;
   if (e in Y) {
     let t = Y[e];
-    if (typeof t == `string`) i = p(t, ...r);
+    if (typeof t == `string`) i = h(t, ...r);
     else {
       let e = t;
-      n in e && (i = p(e[n], ...r));
+      n in e && (i = h(e[n], ...r));
     }
   }
-  return he(p(t, i), e);
+  return he(h(t, i), e);
 }
 function X() {
   let { setErrorMessage: e } = (0, j.useContext)(J);
@@ -385,26 +385,26 @@ function ve(e, t, n) {
 }
 function ye(e) {
   return e
-    ? _(Date.now() / 1e3 + e, {
+    ? v(Date.now() / 1e3 + e, {
         month: `long`,
         day: `numeric`,
         year: `numeric`,
         weekday: void 0,
       })
-    : p(`#FamilyManagement_LoadingPlaceholder`);
+    : h(`#FamilyManagement_LoadingPlaceholder`);
 }
 function be(e, t) {
   let { setErrorMessage: n } = X();
   (0, j.useEffect)(() => {
-    e.isError && n(p(t));
+    e.isError && n(h(t));
   }, [n, e.isError, t]);
 }
 function xe(e) {
-  let t = s();
+  let t = d();
   return r({
     queryKey: P(e),
     queryFn: async () => {
-      let n = d.Init(O);
+      let n = m.Init(O);
       n.Body().set_family_groupid(e);
       let r = await A.GetChangeLog(t, n);
       return (R(r.GetEResult(), `GetFamilyGroupChangeLog`), r.Body().changes());
@@ -413,7 +413,7 @@ function xe(e) {
   });
 }
 function Se(e, t) {
-  return `${f.STORE_BASE_URL}cart/purchaserequest/${e}/${t}`;
+  return `${_.STORE_BASE_URL}cart/purchaserequest/${e}/${t}`;
 }
 function Z(e, t, n, r) {
   return [
@@ -428,54 +428,54 @@ function Z(e, t, n, r) {
   ];
 }
 function Ce(e, t) {
-  let n = c(),
-    { settings: i, mapAppsAllowed: o } = l(n).data,
-    p = u(),
-    m = s(),
+  let n = s(),
+    { settings: i, mapAppsAllowed: o } = c(n).data,
+    f = l(),
+    p = d(),
     {
       bIncludeOwn: h,
       bIncludeExcluded: g,
-      bIncludeNonGames: _,
-      for_account_id: v,
+      bIncludeNonGames: v,
+      for_account_id: y,
     } = t ?? {},
-    y = t?.enabled === void 0 || t.enabled,
-    b = Z(e, t, i, p),
-    x = (e) => !te(e.appid(), p, i, o);
+    b = t?.enabled === void 0 || t.enabled,
+    x = Z(e, t, i, f),
+    S = (e) => !ee(e.appid(), f, i, o);
   return r({
-    queryKey: b,
+    queryKey: x,
     queryFn: async () => {
-      let t = d.Init(ne);
+      let t = m.Init(te);
       if (
         (t.Body().set_family_groupid(e),
         t.Body().set_include_own(h),
         t.Body().set_include_excluded(g),
-        t.Body().set_language(f.LANGUAGE),
-        t.Body().set_include_non_games(_),
-        v)
+        t.Body().set_language(_.LANGUAGE),
+        t.Body().set_include_non_games(v),
+        y)
       ) {
-        let e = ee.InitFromAccountID(v, f.EUNIVERSE);
+        let e = u.InitFromAccountID(y, _.EUNIVERSE);
         t.Body().set_steamid(e.ConvertTo64BitString());
       }
-      let n = await A.GetSharedLibraryApps(m, t);
+      let n = await A.GetSharedLibraryApps(p, t);
       return (
         R(n.GetEResult(), `GetSharedLibraryApps`),
         n
           .Body()
           .apps()
-          .filter(x)
+          .filter(S)
           .map((e) => e.toObject())
       );
     },
-    enabled: !!i && y,
+    enabled: !!i && b,
     placeholderData: a,
     select: t?.select,
   });
 }
 function we(e, t) {
   let n = i(),
-    r = c(),
-    { settings: a } = l(r).data ?? {},
-    o = Z(e, t, a, u());
+    r = s(),
+    { settings: a } = c(r).data ?? {},
+    o = Z(e, t, a, l());
   return (0, j.useCallback)(() => {
     n.invalidateQueries({ queryKey: o });
   }, [n, o]);
@@ -528,12 +528,12 @@ function Ee(e, t, n, r = []) {
   return (0, j.useMemo)(() => i.slice().sort(a), [i, a]);
 }
 function De(e, t) {
-  let r = s(),
+  let r = d(),
     a = i(),
-    o = c();
+    o = s();
   return n({
     mutationFn: async (n) => {
-      let i = d.Init(re);
+      let i = m.Init(re);
       (i.Body().set_family_groupid(e),
         i.Body().set_invite_id(t),
         i.Body().set_nonce(n));
@@ -548,11 +548,11 @@ function De(e, t) {
   });
 }
 function Oe(e, t, r) {
-  let a = s(),
+  let a = d(),
     o = i();
   return n({
     mutationFn: async () => {
-      let n = d.Init(D);
+      let n = m.Init(D);
       (n.Body().set_family_groupid(e),
         n.Body().set_invite_id(t),
         n.Body().set_nonce(r));
@@ -581,13 +581,13 @@ function ke(e) {
   return (t.sort((e, t) => e.time_start - t.time_start), t);
 }
 function Ae(e) {
-  let t = s();
+  let t = d();
   return r({
     queryKey: I(e),
     queryFn: async () => {
-      let n = d.Init(g);
+      let n = m.Init(g);
       n.Body().set_steamid(e);
-      let r = await m.GetRecentPlaytimeSessionsForChild(t, n);
+      let r = await f.GetRecentPlaytimeSessionsForChild(t, n);
       return (
         R(r.GetEResult(), `GetRecentPlaytimeSessionsForChild`),
         ke(r.Body().toObject().sessions || [])
@@ -596,12 +596,12 @@ function Ae(e) {
   });
 }
 function je(e) {
-  let t = s(),
-    r = c(),
+  let t = d(),
+    r = s(),
     a = i();
   return n({
     mutationFn: async () => {
-      let n = d.Init(se);
+      let n = m.Init(se);
       n.Body().set_family_groupid(e);
       let r = await A.UndeleteFamilyGroup(t, n);
       return (R(r.GetEResult(), `UndeleteFamilyGroup`), r);

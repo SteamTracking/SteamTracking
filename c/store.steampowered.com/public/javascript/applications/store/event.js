@@ -16,6 +16,8 @@ const __vite__mapDeps = (
       "./chunk~4eed35ad1f.js",
       "../../../css/applications/store/chunk~0c0e8c89c4.css",
       "./chunk~8c66e1c7a5.js",
+      "./chunk~7b4b9eb713.js",
+      "./chunk~b7c2818157.js",
       "./chunk~4c13037b22.js",
       "./chunk~8681f5c764.js",
       "./chunk~2f085f1384.js",
@@ -27,8 +29,6 @@ const __vite__mapDeps = (
       "./chunk~593a6b8ddc.js",
       "./chunk~2f8c67b4de.js",
       "../../../css/applications/store/chunk~bc10934db3.css",
-      "./chunk~7b4b9eb713.js",
-      "./chunk~b7c2818157.js",
       "./chunk~0278ae6236.js",
       "./chunk~90b9831ad2.js",
       "../../../css/applications/store/chunk~0e41f12ba5.css",
@@ -48,6 +48,7 @@ const __vite__mapDeps = (
       "../../../css/applications/store/chunk~eabb00f56a.css",
       "./chunk~a19d1add1e.js",
       "./chunk~6cf3fe3e07.js",
+      "./chunk~a393b9c0b6.js",
       "../../../css/applications/store/chunk~3a19a61cd4.css",
       "./chunk~710e3cfd2f.js",
       "./chunk~4d16ce5d1a.js",
@@ -69,8 +70,7 @@ const __vite__mapDeps = (
       "./chunk~85f65a382b.js",
       "./chunk~7cbe6011f7.js",
       "./chunk~2e8feda0b1.js",
-      "../../../css/applications/store/chunk~21fdd7c699.css",
-      "./chunk~383ae316bd.js",
+      "../../../css/applications/store/chunk~21fdd7c6992.css",
       "./chunk~eee3bbd4cd.js",
       "./chunk~874b4cd3a1.js",
       "../../../css/applications/store/chunk~12e15c8243.css",
@@ -119,10 +119,12 @@ import {
   _,
   _,
   _,
-} from "./chunk~2185942436.js";
+  _,
+} from "./chunk~3135e25ddf.js";
 import { _ } from "./chunk~751f63337e.js";
 import { _, _ } from "./chunk~4eed35ad1f.js";
 import { _ } from "./chunk~8c66e1c7a5.js";
+import { _ } from "./chunk~7b4b9eb713.js";
 import {
   _,
   _,
@@ -182,14 +184,12 @@ import {
 import { _, _, _, _, _, _ } from "./chunk~673650a653.js";
 import "./chunk~8681f5c764.js";
 import { _ } from "./chunk~2f085f1384.js";
-import { _ } from "./chunk~3135e25ddf.js";
 import { _ } from "./chunk~f4c928a27a.js";
 import { _ } from "./chunk~92931c6310.js";
 import { _, _, _, _, _, _ } from "./chunk~af36c62e9f.js";
 import { _ } from "./chunk~eefd71512b.js";
 import { _ } from "./chunk~e867464c75.js";
 import { _, _, _, _, _, _, _, _, _, _ } from "./chunk~2f8c67b4de.js";
-import { _ } from "./chunk~7b4b9eb713.js";
 import { _ } from "./chunk~466a63c735.js";
 import { _ } from "./chunk~0111fcd096.js";
 import { _, _ } from "./chunk~5a091db425.js";
@@ -290,10 +290,10 @@ import {
   _,
   _,
   _,
-  _,
 } from "./main.js";
 import { _, _, _ } from "./chunk~437071091c.js";
 import { _ } from "./chunk~6eb508043a.js";
+import { _, _ } from "./chunk~06db2bef89.js";
 import { _, _, _ } from "./chunk~7b1a6a633b.js";
 var _ = _(_(), 1),
   _ = _();
@@ -673,196 +673,7 @@ var _ = _((_) => {
               }),
           })
     );
-  }),
-  _ = class {
-    constructor(_) {
-      (_(this),
-        (this.m_stats = {
-          event_gid: `0`,
-          library_overview_shown: 0,
-          library_overview_read: 0,
-          app_details_spotlight_shown: 0,
-          app_details_spotlight_read: 0,
-          app_details_activity_shown: 0,
-          app_details_activity_read: 0,
-          store_app_page_shown: 0,
-          store_app_page_read: 0,
-          store_front_page_shown: 0,
-          store_front_page_read: 0,
-          community_hub_shown: 0,
-          community_hub_read: 0,
-          news_hub_shown: 0,
-          news_hub_read: 0,
-          event_scroller_read: 0,
-          ..._,
-        }),
-        (this.m_stats.total_showm =
-          this.m_stats.library_overview_shown +
-          this.m_stats.app_details_activity_shown +
-          this.m_stats.app_details_spotlight_shown +
-          this.m_stats.store_app_page_shown +
-          this.m_stats.store_front_page_shown +
-          this.m_stats.community_hub_shown +
-          this.m_stats.news_hub_shown),
-        (this.m_stats.total_read =
-          this.m_stats.library_overview_read +
-          this.m_stats.app_details_activity_read +
-          this.m_stats.app_details_spotlight_read +
-          this.m_stats.store_app_page_read +
-          this.m_stats.store_front_page_read +
-          this.m_stats.community_hub_read +
-          this.m_stats.news_hub_read +
-          this.m_stats.event_scroller_read),
-        (this.m_lastUpdateTime = _ ? Math.floor(Date.now() / 1e3) : 0));
-    }
-    reset(_) {
-      ((this.m_stats.library_overview_shown = _.library_overview_shown),
-        (this.m_stats.library_overview_read = _.library_overview_read),
-        (this.m_stats.app_details_spotlight_shown =
-          _.app_details_spotlight_shown),
-        (this.m_stats.app_details_spotlight_read =
-          _.app_details_spotlight_read),
-        (this.m_stats.app_details_activity_shown =
-          _.app_details_activity_shown),
-        (this.m_stats.app_details_activity_read = _.app_details_activity_read),
-        (this.m_stats.store_app_page_shown = _.store_app_page_shown),
-        (this.m_stats.store_app_page_read = _.store_app_page_read),
-        (this.m_stats.store_front_page_shown = _.store_front_page_shown),
-        (this.m_stats.store_front_page_read = _.store_front_page_read),
-        (this.m_stats.community_hub_shown = _.community_hub_shown),
-        (this.m_stats.community_hub_read = _.community_hub_read),
-        (this.m_stats.news_hub_shown = _.news_hub_shown),
-        (this.m_stats.news_hub_read = _.news_hub_read),
-        (this.m_stats.event_scroller_read = _.event_scroller_read),
-        (this.m_stats.total_showm =
-          _.library_overview_shown +
-          _.app_details_activity_shown +
-          _.app_details_spotlight_shown +
-          _.store_app_page_shown +
-          _.store_front_page_shown +
-          _.community_hub_shown +
-          _.news_hub_shown),
-        (this.m_stats.total_read =
-          _.library_overview_read +
-          _.app_details_activity_read +
-          _.app_details_spotlight_read +
-          _.store_app_page_read +
-          _.store_front_page_read +
-          _.community_hub_read +
-          _.news_hub_read +
-          _.event_scroller_read),
-        (this.m_lastUpdateTime = Date.now() / 1e3));
-    }
-    m_stats = void 0;
-    m_lastUpdateTime = void 0;
-  };
-(_([_], _.prototype, `m_stats`, void 0),
-  _([_], _.prototype, `m_lastUpdateTime`, void 0));
-var _ = 3600,
-  _ = class {
-    m_mapPerEventStats = new Map();
-    m_mapSummaryStats = new Map();
-    m_bLoadedFromConfig = !1;
-    constructor() {
-      _(this);
-    }
-    LazyInit() {
-      if (!this.m_bLoadedFromConfig) {
-        let _ = _(`trackingdatasummary`, `application_config`);
-        this.ValidateStoreDefault(_) &&
-          this.m_mapSummaryStats.set(_.clan_account_id, new _(_));
-        let _ = _(`trackingdataevents`, `application_config`);
-        (this.ValidateStoreDefaultList(_) &&
-          _.forEach((_) => {
-            let _ = _.InitFromClanID(_.clan_account_id, _.EUNIVERSE),
-              _ = this.GetKey(_, _.event_gid);
-            this.m_mapPerEventStats.set(_, new _(_));
-          }),
-          (this.m_bLoadedFromConfig = !0));
-      }
-    }
-    ValidateStoreDefault(_) {
-      let _ = _;
-      return _ && typeof _ == `object` && _.clan_account_id
-        ? typeof _.clan_account_id == `number` && _.clan_account_id > 0
-        : !1;
-    }
-    ValidateStoreDefaultList(_) {
-      let _ = _;
-      return _ && Array.isArray(_) && _.length > 0 && typeof _[0] == `object`
-        ? typeof _[0].clan_account_id == `number` && _[0].clan_account_id > 0
-        : !1;
-    }
-    GetStatsFor(_, _) {
-      this.LazyInit();
-      let _ = this.GetKey(_, _),
-        _ = this.m_mapPerEventStats.get(_);
-      return (_ || ((_ = new _(null)), this.m_mapPerEventStats.set(_, _)), _);
-    }
-    GetTotalStats(_) {
-      this.LazyInit();
-      let _ = this.m_mapSummaryStats.get(_.GetAccountID());
-      return (
-        _ ||
-          ((_ = new _(null)), this.m_mapSummaryStats.set(_.GetAccountID(), _)),
-        _
-      );
-    }
-    GetKey(_, _) {
-      return _.GetAccountID() + `_` + _;
-    }
-    async LoadStatsForEvents(_, _, _) {
-      this.LazyInit();
-      let _ = Date.now() / 1e3,
-        _ = _.filter((_) => {
-          let _ = this.GetKey(_, _),
-            _ = this.m_mapPerEventStats.get(_);
-          return !_ || _.m_stats == null || _.m_lastUpdateTime < _ - _;
-        });
-      if (!_ || _.length == 0) return !0;
-      let _ = _() + `actions/ajaxgetpartnereventsreport`,
-        _ = {
-          sessionid: _(),
-          clan_account_id: _.GetAccountID(),
-          gidlist: _.join(`,`),
-        };
-      try {
-        let _ = await _.default.get(_, {
-          params: _,
-          withCredentials: !0,
-          cancelToken: _?.token,
-        });
-        return (
-          _(() => {
-            (this.m_mapSummaryStats.set(
-              _.GetAccountID(),
-              new _(_.data.summary),
-            ),
-              _.data.events_detail?.forEach((_) => {
-                let _ = this.GetKey(_, _.event_gid),
-                  _ = this.m_mapPerEventStats.get(_);
-                _ ? _.reset(_) : this.m_mapPerEventStats.set(_, new _(_));
-              }));
-          }),
-          !0
-        );
-      } catch (_) {
-        let _ = _(_);
-        console.error(`CPartnerEventReportingStore ` + _.strErrorMsg, _);
-      }
-      return !1;
-    }
-    BHasEventStats(_, _) {
-      let _ = _.InitFromClanID(_, _.EUNIVERSE),
-        _ = this.GetKey(_, _),
-        _ = this.m_mapPerEventStats.get(_);
-      return !!(_ && _.m_stats);
-    }
-  };
-(_([_], _.prototype, `m_mapPerEventStats`, void 0),
-  _([_], _.prototype, `m_mapSummaryStats`, void 0),
-  _([_], _.prototype, `LazyInit`, null));
-var _ = new _();
+  });
 function _(_) {
   let { appid: _, creatorHome: _ } = _;
   return (0, _.jsx)(`div`, {
@@ -904,323 +715,6 @@ function _(_) {
       }),
     ],
   });
-}
-var _ = `hb8M4McjnY0-`,
-  _ = `_5Oji4nFqXAc-`,
-  _ = `xYo1g0NDhqo-`,
-  _ = `A8oYb8l7LVE-`,
-  _ = `uroGt4fECQw-`,
-  _ = `xjV-4UVwNKQ-`;
-function _(_) {
-  let {
-      summary: _,
-      bEventIsInModerationQueue: _,
-      bIsAllowedInLibrary: _,
-      bCompact: _,
-      bExpanded: _,
-      header: _,
-    } = _,
-    {
-      total_showm: _ = 0,
-      total_read: _ = 0,
-      library_overview_shown: _ = 0,
-      library_overview_read: _ = 0,
-      app_details_spotlight_shown: _ = 0,
-      app_details_spotlight_read: _ = 0,
-      app_details_activity_shown: _ = 0,
-      app_details_activity_read: _ = 0,
-      store_app_page_shown: _ = 0,
-      store_app_page_read: _ = 0,
-      community_hub_shown: _ = 0,
-      community_hub_read: _ = 0,
-      news_hub_shown: _ = 0,
-      news_hub_read: _ = 0,
-    } = _;
-  return _ + _ == 0
-    ? null
-    : (0, _.jsxs)(`div`, {
-        className: _(_ ? _ : _),
-        children: [
-          (0, _.jsxs)(`div`, {
-            className: _(_),
-            children: [
-              _,
-              (0, _.jsxs)(`div`, {
-                className: _,
-                children: [
-                  (0, _.jsxs)(`div`, {
-                    className: _,
-                    children: [
-                      (0, _.jsx)(`span`, {
-                        className: void 0,
-                        children: _(
-                          `#EventDashBoard_SummaryStats_TotalImpressions`,
-                        ),
-                      }),
-                      (0, _.jsx)(`span`, {
-                        className: _,
-                        children: _(_),
-                      }),
-                    ],
-                  }),
-                  (0, _.jsxs)(`div`, {
-                    className: _,
-                    children: [
-                      (0, _.jsx)(`span`, {
-                        className: void 0,
-                        children: _(`#EventDashBoard_SummaryStats_TotalViews`),
-                      }),
-                      (0, _.jsx)(`span`, {
-                        className: _,
-                        children: _(_),
-                      }),
-                    ],
-                  }),
-                ],
-              }),
-            ],
-          }),
-          !!(_ && _) &&
-            (0, _.jsxs)(`div`, {
-              className: `g2M5qxpNbc0-`,
-              children: [
-                (0, _.jsx)(`div`, {
-                  className: `_5uAuMCFB1mA-`,
-                  children: _(`#EventDashBoard_ModerationQueueWarning`),
-                }),
-                (0, _.jsx)(`a`, {
-                  href:
-                    _.PARTNER_BASE_URL + `doc/marketing/event_tools/moderation`,
-                  children: _(`#EventDashBoard_Location_ModerationTitle`),
-                }),
-              ],
-            }),
-          _ &&
-            (0, _.jsxs)(`div`, {
-              className: _(`_7gP-7IL8pWM-`),
-              children: [
-                _ &&
-                  (0, _.jsxs)(`div`, {
-                    className: _(`txBIc-iUtwo-`, _ && `TmD6LK-KQ2g-`),
-                    children: [
-                      (0, _.jsxs)(`div`, {
-                        className: `M2UcssSbqTM-`,
-                        children: [
-                          (0, _.jsx)(`span`, {
-                            children: _(`#EventDashBoard_Location_LibraryHome`),
-                          }),
-                          (0, _.jsxs)(`span`, {
-                            className: `_1E0Xm5nvOIs-`,
-                            children: [
-                              `( `,
-                              _(`#EventDashBoard_Location_WaitingModeraion`),
-                              ` )`,
-                            ],
-                          }),
-                        ],
-                      }),
-                      (0, _.jsxs)(`div`, {
-                        className: `pPkrPZbyS28-`,
-                        children: [
-                          (0, _.jsx)(`span`, {
-                            children: _(
-                              `#EventDashBoard_Summary_LibraryHome_Shown`,
-                            ),
-                          }),
-                          (0, _.jsx)(`span`, {
-                            children: _(_),
-                          }),
-                        ],
-                      }),
-                      (0, _.jsxs)(`div`, {
-                        className: `pPkrPZbyS28-`,
-                        children: [
-                          (0, _.jsx)(`span`, {
-                            children: _(
-                              `#EventDashBoard_Summary_LibraryHome_Read`,
-                            ),
-                          }),
-                          (0, _.jsx)(`span`, {
-                            children: _(_),
-                          }),
-                        ],
-                      }),
-                      (0, _.jsxs)(`div`, {
-                        className: `M2UcssSbqTM-`,
-                        children: [
-                          (0, _.jsx)(`span`, {
-                            children: _(
-                              `#EventDashBoard_Location_LibraryDetail`,
-                            ),
-                          }),
-                          (0, _.jsxs)(`span`, {
-                            className: `_1E0Xm5nvOIs-`,
-                            children: [
-                              `( `,
-                              _(`#EventDashBoard_Location_WaitingModeraion`),
-                              ` )`,
-                            ],
-                          }),
-                        ],
-                      }),
-                      _ > 0 &&
-                        (0, _.jsxs)(_.Fragment, {
-                          children: [
-                            (0, _.jsxs)(`div`, {
-                              className: `pPkrPZbyS28-`,
-                              children: [
-                                (0, _.jsx)(`span`, {
-                                  children: _(
-                                    `#EventDashBoard_Summary_AppDetailSpotlight_Shown`,
-                                  ),
-                                }),
-                                (0, _.jsx)(`span`, {
-                                  children: _(_),
-                                }),
-                              ],
-                            }),
-                            (0, _.jsxs)(`div`, {
-                              className: `pPkrPZbyS28-`,
-                              children: [
-                                (0, _.jsx)(`span`, {
-                                  children: _(
-                                    `#EventDashBoard_Summary_AppDetailSpotlight_Read`,
-                                  ),
-                                }),
-                                (0, _.jsx)(`span`, {
-                                  children: _(_),
-                                }),
-                              ],
-                            }),
-                          ],
-                        }),
-                      (0, _.jsxs)(`div`, {
-                        className: `pPkrPZbyS28-`,
-                        children: [
-                          (0, _.jsx)(`span`, {
-                            children: _(
-                              `#EventDashBoard_Summary_AppDetailActivity_Shown`,
-                            ),
-                          }),
-                          (0, _.jsx)(`span`, {
-                            children: _(_),
-                          }),
-                        ],
-                      }),
-                      (0, _.jsxs)(`div`, {
-                        className: `pPkrPZbyS28-`,
-                        children: [
-                          (0, _.jsx)(`span`, {
-                            children: _(
-                              `#EventDashBoard_Summary_AppDetailActivity_Read`,
-                            ),
-                          }),
-                          (0, _.jsx)(`span`, {
-                            children: _(_),
-                          }),
-                        ],
-                      }),
-                    ],
-                  }),
-                (0, _.jsxs)(`div`, {
-                  className: `mev6biKK3PY-`,
-                  children: [
-                    (0, _.jsx)(`div`, {
-                      className: `M2UcssSbqTM-`,
-                      children: (0, _.jsx)(`span`, {
-                        children: _(`#EventDashBoard_Location_StoreDetail`),
-                      }),
-                    }),
-                    (0, _.jsxs)(`div`, {
-                      className: `pPkrPZbyS28-`,
-                      children: [
-                        (0, _.jsx)(`span`, {
-                          children: _(
-                            `#EventDashBoard_Summary_StoreAppPage_Shown`,
-                          ),
-                        }),
-                        (0, _.jsx)(`span`, {
-                          children: _(_),
-                        }),
-                      ],
-                    }),
-                    (0, _.jsxs)(`div`, {
-                      className: `pPkrPZbyS28-`,
-                      children: [
-                        (0, _.jsx)(`span`, {
-                          children: _(
-                            `#EventDashBoard_Summary_StoreAppPage_Read`,
-                          ),
-                        }),
-                        (0, _.jsx)(`span`, {
-                          children: _(_),
-                        }),
-                      ],
-                    }),
-                    (0, _.jsx)(`div`, {
-                      className: `M2UcssSbqTM-`,
-                      children: (0, _.jsx)(`span`, {
-                        children: _(`#EventDashBoard_Location_CommunityDetail`),
-                      }),
-                    }),
-                    (0, _.jsxs)(`div`, {
-                      className: `pPkrPZbyS28-`,
-                      children: [
-                        (0, _.jsx)(`span`, {
-                          children: _(
-                            `#EventDashBoard_Summary_Community_Shown`,
-                          ),
-                        }),
-                        (0, _.jsx)(`span`, {
-                          children: _(_),
-                        }),
-                      ],
-                    }),
-                    (0, _.jsxs)(`div`, {
-                      className: `pPkrPZbyS28-`,
-                      children: [
-                        (0, _.jsx)(`span`, {
-                          children: _(`#EventDashBoard_Summary_Community_Read`),
-                        }),
-                        (0, _.jsx)(`span`, {
-                          children: _(_),
-                        }),
-                      ],
-                    }),
-                    (0, _.jsx)(`div`, {
-                      className: `M2UcssSbqTM-`,
-                      children: (0, _.jsx)(`span`, {
-                        children: _(`#EventDashBoard_Location_NewsHubDetail`),
-                      }),
-                    }),
-                    (0, _.jsxs)(`div`, {
-                      className: `pPkrPZbyS28-`,
-                      children: [
-                        (0, _.jsx)(`span`, {
-                          children: _(`#EventDashBoard_Summary_NewsHub_Shown`),
-                        }),
-                        (0, _.jsx)(`span`, {
-                          children: _(_),
-                        }),
-                      ],
-                    }),
-                    (0, _.jsxs)(`div`, {
-                      className: `pPkrPZbyS28-`,
-                      children: [
-                        (0, _.jsx)(`span`, {
-                          children: _(`#EventDashBoard_Summary_NewsHub_Read`),
-                        }),
-                        (0, _.jsx)(`span`, {
-                          children: _(_),
-                        }),
-                      ],
-                    }),
-                  ],
-                }),
-              ],
-            }),
-        ],
-      });
 }
 var _ = _(function (_) {
     let { event: _, bIsOGG: _, summary: _ } = _,
@@ -1545,7 +1039,8 @@ var _ = _.lazy(() =>
         bPopup: !1,
       });
     let _ = _(_, _.k_eStoreNewsHub, `allowRelative`),
-      _ = _(_, _.k_eStoreUsersNewsHub, `allowRelative`);
+      _ = _(_, _.k_eStoreUsersNewsHub, `allowRelative`),
+      _ = _(_, _.k_eStoreSalePage, `forceAbsolute`);
     if (!_.bLoaded || _ || (_ && _))
       return (0, _.jsx)(`div`, {
         className: _,
@@ -1558,7 +1053,8 @@ var _ = _.lazy(() =>
         }),
       });
     let _ = _?.name || _?.group_name,
-      _ = _.GetDescriptionWithFallback(_);
+      _ = _.GetDescriptionWithFallback(_),
+      _ = _ && !_.BIsVisibleEvent(_) && _ ? _ + `?preview=1` : void 0;
     return (0, _.jsx)(_, {
       event: _,
       lang: _,
@@ -1649,6 +1145,7 @@ var _ = _.lazy(() =>
                           (0, _.jsx)(_, {
                             event: _,
                             language: _,
+                            strSaleURL: _,
                           }),
                         !!_.jsondata.associated_appid &&
                           (0, _.jsx)(_, {

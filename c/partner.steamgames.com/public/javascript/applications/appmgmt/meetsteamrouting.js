@@ -51,7 +51,6 @@ import { _ } from "./chunk~8fb30ea08b.js";
 import { _ } from "./chunk~ede3e357a2.js";
 import { _ } from "./chunk~9aa05d2c7d.js";
 import { _ } from "./chunk~4406a7b793.js";
-import { _, _ } from "./chunk~70c16cc80c.js";
 import { _ } from "./chunk~b390ee0f78.js";
 import { _, _, _ } from "./chunk~9fc22a4638.js";
 import { _, _, _ } from "./chunk~fc8a9e4879.js";
@@ -64,6 +63,7 @@ import { _ } from "./chunk~c55709d290.js";
 import { _ } from "./chunk~af36c62e9f.js";
 import { _ } from "./chunk~eefd71512b.js";
 import "./chunk~a6b9ae1345.js";
+import { _, _ } from "./chunk~70c16cc80c.js";
 import { _ } from "./chunk~2f8c67b4de.js";
 import { _, _ } from "./chunk~0111fcd096.js";
 import "./chunk~739842ca30.js";
@@ -1523,6 +1523,7 @@ function _(_) {
 }
 var _ = _(_()),
   _ = `ANKJ3z6hmzE-`,
+  _ = `Wqwr2wBU5l4-`,
   _ = `qjW9VuTG-ok-`,
   _ = `BKpSlMPxT2U-`,
   _ = `zCTRiSHH0GY-`,
@@ -3823,9 +3824,11 @@ function _() {
   return _;
 }
 function _(_) {
-  let { rgEvents: _ } = _(),
+  let { rgEvents: _, rgOldEvents: _ } = _(),
     _ = _(),
     [_, _] = (0, _.useState)(``),
+    [_, _] = (0, _.useState)(() => _.length == 0),
+    _ = _ ? [..._, ..._] : _,
     _ = _.PARTNER_BASE_URL + `meetsteam`,
     _ = (0, _.useMemo)(() => {
       let _ = new Map();
@@ -3859,13 +3862,19 @@ function _(_) {
           }),
         ],
       }),
+      (0, _.jsx)(_, {
+        label: `Show past events (${_(_.length)})`,
+        checked: _,
+        onChange: _,
+      }),
       _.filter(
         (_) => _.length == 0 || _.name.includes(_) || _._.includes(_),
-      ).map((_) =>
+      ).map((_, _) =>
         (0, _.jsx)(
           _,
           {
             conf: _,
+            bAlternateRow: _ % 2 == 1,
             nInterestCount: _.get(_._) ?? 0,
             rgSurveyInterest: _,
           },
@@ -3879,9 +3888,10 @@ function _(_) {
   });
 }
 function _(_) {
-  let { conf: _, nInterestCount: _, rgSurveyInterest: _ } = _;
+  let { conf: _, bAlternateRow: _, nInterestCount: _, rgSurveyInterest: _ } = _;
   return (0, _.jsx)(_, {
     title: `${_.name} in ${_.place} around ${_.time}: Interest: ${_(_)}`,
+    className: _(_, _ && `MAol-1tDrvE-`),
     bStartMinimized: !0,
     children: (0, _.jsx)(_, {
       conf: _,
@@ -3956,6 +3966,8 @@ function _(_) {
             `Best AppID`,
             `Best AppID Name`,
             `Long Term Sales Rank`,
+            `Wishlists`,
+            `Best App By Wishlists`,
           ]),
             _.forEach((_) => {
               let _ = [],
@@ -3996,8 +4008,17 @@ function _(_) {
                 ? (_.push(`` + _(_.strGrossUSD)),
                   _.push(`` + _.nBestAppID),
                   _.push(_.Get().GetApp(_.nBestAppID)?.GetName()),
-                  _.push(`` + _.nBestAppLongTermSalesRank))
-                : (_.push(``), _.push(``), _.push(``), _.push(``)),
+                  _.push(`` + _.nBestAppLongTermSalesRank),
+                  _.push(
+                    _.nBestAppWishlists >= 0 ? `` + _.nBestAppWishlists : ``,
+                  ),
+                  _.push(_.bBestAppByWishlists ? `yes` : `no`))
+                : (_.push(``),
+                  _.push(``),
+                  _.push(``),
+                  _.push(``),
+                  _.push(``),
+                  _.push(``)),
                 _.push(_));
             }));
           let _ = _.name.replace(` `, `_`) + `_conference_interest.csv`;
@@ -4013,6 +4034,9 @@ function _(_) {
               children: [
                 (0, _.jsx)(`th`, {
                   children: `Name and Email`,
+                }),
+                (0, _.jsx)(`th`, {
+                  children: `Account ID`,
                 }),
                 (0, _.jsx)(`th`, {
                   children: `Have you met steam?`,
@@ -4031,6 +4055,9 @@ function _(_) {
                 }),
                 (0, _.jsx)(`th`, {
                   children: `Long Term Sales Rank`,
+                }),
+                (0, _.jsx)(`th`, {
+                  children: `Wishlists`,
                 }),
                 (0, _.jsx)(`th`, {
                   children: `Attending count?`,
@@ -4073,6 +4100,9 @@ function _(_) {
         children: (0, _.jsx)(_, {
           ..._,
         }),
+      }),
+      (0, _.jsx)(`td`, {
+        children: new _(_.strsteamid).GetAccountID(),
       }),
       (0, _.jsx)(`td`, {
         children: _.have_you_met_steam ? `` : `NO`,
@@ -4132,16 +4162,30 @@ function _(_) {
       (0, _.jsxs)(`td`, {
         children: [`$`, _?.strGrossUSD],
       }),
-      (0, _.jsx)(`td`, {
-        children:
+      (0, _.jsxs)(`td`, {
+        children: [
           _?.nBestAppID > 0
             ? (0, _.jsx)(_, {
                 appid: _?.nBestAppID,
               })
             : `N/A`,
+          _?.bBestAppByWishlists &&
+            (0, _.jsxs)(_.Fragment, {
+              children: [
+                (0, _.jsx)(`br`, {}),
+                (0, _.jsx)(`span`, {
+                  children: `(no sales rank, picked by wishlists)`,
+                }),
+              ],
+            }),
+        ],
       }),
       (0, _.jsx)(`td`, {
-        children: _?.nBestAppLongTermSalesRank,
+        children:
+          _?.nBestAppLongTermSalesRank >= 0 ? _.nBestAppLongTermSalesRank : ``,
+      }),
+      (0, _.jsx)(`td`, {
+        children: _?.nBestAppWishlists >= 0 ? _(_.nBestAppWishlists) : ``,
       }),
     ],
   });
@@ -4192,6 +4236,7 @@ function _(_) {
             `Gross USD`,
             `Best AppID`,
             `Long Term Sales Rank`,
+            `Wishlists`,
             `Suggestion`,
           ]),
             _.forEach((_) => {
@@ -4219,8 +4264,11 @@ function _(_) {
               (_
                 ? (_.push(`` + _(_.strGrossUSD)),
                   _.push(`` + _.nBestAppID),
-                  _.push(`` + _.nBestAppLongTermSalesRank))
-                : (_.push(``), _.push(``), _.push(``)),
+                  _.push(`` + _.nBestAppLongTermSalesRank),
+                  _.push(
+                    _.nBestAppWishlists >= 0 ? `` + _.nBestAppWishlists : ``,
+                  ))
+                : (_.push(``), _.push(``), _.push(``), _.push(``)),
                 _.push(_.results.suggestion),
                 _.push(_));
             }),
@@ -4238,6 +4286,9 @@ function _(_) {
                   children: `Name and Email`,
                 }),
                 (0, _.jsx)(`th`, {
+                  children: `Account ID`,
+                }),
+                (0, _.jsx)(`th`, {
                   children: `Partner`,
                 }),
                 (0, _.jsx)(`th`, {
@@ -4251,6 +4302,9 @@ function _(_) {
                 }),
                 (0, _.jsx)(`th`, {
                   children: `Long Term Sales Rank`,
+                }),
+                (0, _.jsx)(`th`, {
+                  children: `Wishlists`,
                 }),
                 (0, _.jsx)(`th`, {
                   children: `Suggestions`,
@@ -4275,27 +4329,28 @@ function _(_) {
   });
 }
 function _(_) {
-  let { survey: _ } = _;
-  return (
-    new _(_.steamid),
-    (0, _.jsxs)(`tr`, {
-      children: [
-        (0, _.jsx)(`td`, {
-          children: (0, _.jsx)(_, {
-            strsteamid: _.steamid,
-            partnerID: _.results.partner_id,
-            registration: _.results,
-          }),
+  let { survey: _ } = _,
+    _ = new _(_.steamid);
+  return (0, _.jsxs)(`tr`, {
+    children: [
+      (0, _.jsx)(`td`, {
+        children: (0, _.jsx)(_, {
+          strsteamid: _.steamid,
+          partnerID: _.results.partner_id,
+          registration: _.results,
         }),
-        (0, _.jsx)(_, {
-          nPartnerID: _.results.partner_id,
-        }),
-        (0, _.jsx)(`td`, {
-          children: _.results.suggestion.trim(),
-        }),
-      ],
-    })
-  );
+      }),
+      (0, _.jsx)(`td`, {
+        children: _.GetAccountID(),
+      }),
+      (0, _.jsx)(_, {
+        nPartnerID: _.results.partner_id,
+      }),
+      (0, _.jsx)(`td`, {
+        children: _.results.suggestion.trim(),
+      }),
+    ],
+  });
 }
 function _(_) {
   let _ = _.useContext(_);
@@ -4687,11 +4742,15 @@ function _(_) {
       (0, _.jsx)(`h1`, {
         children: _(`#MeetSteam_Events_Interest`),
       }),
-      (0, _.jsx)(`p`, {
-        children: _(
-          `#MeetSteam_Events_title`,
-          _(`meet_steam_year`, `application_config`) || `2025`,
-        ),
+      (0, _.jsxs)(`p`, {
+        children: [
+          _(
+            `#MeetSteam_Events_title`,
+            _(`meet_steam_year`, `application_config`) || `2025`,
+          ),
+          ` `,
+          _(`#MeetSteam_Events_DatesNote`),
+        ],
       }),
       (0, _.jsxs)(`p`, {
         children: [
@@ -5324,7 +5383,7 @@ function _() {
 var _ = {
   YearlySurvery: (_ = `:year`) => `/${_}`,
   PostEventSurvey: (_ = `:surveyGID`) => `/survey/${_}`,
-  AdminDashboard: () => `/admin`,
+  AdminDashboard: (_ = `:year`) => `/admin/${_}`,
   PostEventSurveyResults: (_ = `:surveyGID`) => `/surveyresults/${_}`,
 };
 function _(_) {
@@ -5348,7 +5407,7 @@ function _(_) {
             }),
             (0, _.jsx)(_, {
               exact: !0,
-              path: _.AdminDashboard(),
+              path: _.AdminDashboard(`:year(\\d+)`),
               component: _,
             }),
             (0, _.jsx)(_, {

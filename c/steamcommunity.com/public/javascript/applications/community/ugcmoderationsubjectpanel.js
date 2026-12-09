@@ -15,10 +15,8 @@ function _(_) {
   return !!_ && _ !== 3;
 }
 function _(_) {
-  if (_.subject_type !== 3) return !1;
-  let _ = _.coordinates?.ugc_content_type === 16;
-  return !!_.reports?.some(
-    (_) => _.report_reason === 70 || (_ && _.report_reason === 16),
+  return (
+    _.subject_type === 3 && !!_.reports?.some((_) => _.report_reason === 70)
   );
 }
 function _(_) {

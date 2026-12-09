@@ -40,9 +40,9 @@ import {
   _,
 } from "./chunk~01cfc309bf.js";
 import { _ } from "./chunk~cc40f6af5e.js";
-import { _, _, _, _, _, _, _, _, _ } from "./chunk~437071091c.js";
 import { _ } from "./chunk~eefd71512b.js";
 import { _ } from "./chunk~75db1bf948.js";
+import { _, _, _, _, _, _, _, _, _ } from "./chunk~437071091c.js";
 import { _, _ } from "./chunk~05a38bc848.js";
 import { _, _, _, _ } from "./chunk~2e61cac879.js";
 import { _ } from "./chunk~92931c6310.js";
@@ -56,6 +56,7 @@ import { _ } from "./chunk~395a1fb77b.js";
 import { _ } from "./chunk~0278ae6236.js";
 import "./chunk~c55d6473b2.js";
 import {
+  _,
   _,
   _,
   _,
@@ -6315,7 +6316,639 @@ var _ = class _ extends _.Message {
       return `CUserInterface_NavData`;
     }
   },
-  _ = (function (_) {
+  _ = class _ extends _.Message {
+    static ImplementsStaticInterface() {}
+    constructor(_ = null) {
+      (super(),
+        _.prototype.appid || _(_._()),
+        _.Message.initialize(this, _, 0, -1, void 0, null));
+    }
+    static sm_m;
+    static sm_mbf;
+    static M() {
+      return (
+        (_.sm_m ||= {
+          proto: _,
+          fields: {
+            appid: {
+              _: 1,
+              _: _.readUint32,
+              _: _.writeUint32,
+            },
+            clanid: {
+              _: 2,
+              _: _.readUint32,
+              _: _.writeUint32,
+            },
+            link_url: {
+              _: 3,
+              _: _.readString,
+              _: _.writeString,
+            },
+            link_text: {
+              _: 4,
+              _: _.readString,
+              _: _.writeString,
+            },
+            blurb: {
+              _: 5,
+              _: _.readString,
+              _: _.writeString,
+            },
+            time_recommended: {
+              _: 6,
+              _: _.readUint32,
+              _: _.writeUint32,
+            },
+            comment_count: {
+              _: 7,
+              _: _.readInt32,
+              _: _.writeInt32,
+            },
+            upvote_count: {
+              _: 8,
+              _: _.readInt32,
+              _: _.writeInt32,
+            },
+            accountid_creator: {
+              _: 9,
+              _: _.readUint32,
+              _: _.writeUint32,
+            },
+            recommendation_state: {
+              _: 10,
+              _: _.readEnum,
+              _: _.writeEnum,
+            },
+            received_compensation: {
+              _: 11,
+              _: _.readBool,
+              _: _.writeBool,
+            },
+            received_for_free: {
+              _: 12,
+              _: _.readBool,
+              _: _.writeBool,
+            },
+          },
+        }),
+        _.sm_m
+      );
+    }
+    static MBF() {
+      return ((_.sm_mbf ||= _(_._())), _.sm_mbf);
+    }
+    toObject(_ = !1) {
+      return _.toObject(_, this);
+    }
+    static toObject(_, _) {
+      return _(_._(), _, _);
+    }
+    static fromObject(_) {
+      return _(_._(), _);
+    }
+    static deserializeBinary(_) {
+      let _ = new _.BinaryReader(_),
+        _ = new _();
+      return _.deserializeBinaryFromReader(_, _);
+    }
+    static deserializeBinaryFromReader(_, _) {
+      return _(_.MBF(), _, _);
+    }
+    serializeBinary() {
+      var _ = new _.BinaryWriter();
+      return (_.serializeBinaryToWriter(this, _), _.getResultBuffer());
+    }
+    static serializeBinaryToWriter(_, _) {
+      _(_._(), _, _);
+    }
+    serializeBase64String() {
+      var _ = new _.BinaryWriter();
+      return (_.serializeBinaryToWriter(this, _), _.getResultBase64String());
+    }
+    getClassName() {
+      return `CStoreCuration_RecommendedApp`;
+    }
+  },
+  _ = class _ extends _.Message {
+    static ImplementsStaticInterface() {}
+    constructor(_ = null) {
+      (super(),
+        _.prototype.listid || _(_._()),
+        _.Message.initialize(this, _, 0, -1, [10, 12, 13, 14], null));
+    }
+    static sm_m;
+    static sm_mbf;
+    static M() {
+      return (
+        (_.sm_m ||= {
+          proto: _,
+          fields: {
+            listid: {
+              _: 1,
+              _: _.readUint64String,
+              _: _.writeUint64String,
+            },
+            title: {
+              _: 2,
+              _: _.readString,
+              _: _.writeString,
+            },
+            blurb: {
+              _: 3,
+              _: _.readString,
+              _: _.writeString,
+            },
+            link: {
+              _: 4,
+              _: _.readString,
+              _: _.writeString,
+            },
+            list_state: {
+              _: 5,
+              _: _.readEnum,
+              _: _.writeEnum,
+            },
+            sort_order: {
+              _: 6,
+              _: _.readUint32,
+              _: _.writeUint32,
+            },
+            time_created: {
+              _: 7,
+              _: _.readUint32,
+              _: _.writeUint32,
+            },
+            time_updated: {
+              _: 8,
+              _: _.readUint32,
+              _: _.writeUint32,
+            },
+            accountid: {
+              _: 9,
+              _: _.readUint32,
+              _: _.writeUint32,
+            },
+            apps: {
+              _: 10,
+              _: _,
+              _: !0,
+              _: !0,
+            },
+            list_type: {
+              _: 11,
+              _: _.readEnum,
+              _: _.writeEnum,
+            },
+            title_localization: {
+              _: 12,
+              _: _,
+              _: !0,
+              _: !0,
+            },
+            blurb_localization: {
+              _: 13,
+              _: _,
+              _: !0,
+              _: !0,
+            },
+            link_localization: {
+              _: 14,
+              _: _,
+              _: !0,
+              _: !0,
+            },
+            sale_clan_steamid: {
+              _: 15,
+              _: _.readFixed64String,
+              _: _.writeFixed64String,
+            },
+            sale_clan_event_gid: {
+              _: 16,
+              _: _.readFixed64String,
+              _: _.writeFixed64String,
+            },
+            list_jsondata: {
+              _: 17,
+              _: _.readString,
+              _: _.writeString,
+            },
+            clan_account_id: {
+              _: 18,
+              _: _.readUint32,
+              _: _.writeUint32,
+            },
+          },
+        }),
+        _.sm_m
+      );
+    }
+    static MBF() {
+      return ((_.sm_mbf ||= _(_._())), _.sm_mbf);
+    }
+    toObject(_ = !1) {
+      return _.toObject(_, this);
+    }
+    static toObject(_, _) {
+      return _(_._(), _, _);
+    }
+    static fromObject(_) {
+      return _(_._(), _);
+    }
+    static deserializeBinary(_) {
+      let _ = new _.BinaryReader(_),
+        _ = new _();
+      return _.deserializeBinaryFromReader(_, _);
+    }
+    static deserializeBinaryFromReader(_, _) {
+      return _(_.MBF(), _, _);
+    }
+    serializeBinary() {
+      var _ = new _.BinaryWriter();
+      return (_.serializeBinaryToWriter(this, _), _.getResultBuffer());
+    }
+    static serializeBinaryToWriter(_, _) {
+      _(_._(), _, _);
+    }
+    serializeBase64String() {
+      var _ = new _.BinaryWriter();
+      return (_.serializeBinaryToWriter(this, _), _.getResultBase64String());
+    }
+    getClassName() {
+      return `CStoreCuration_ListDetails`;
+    }
+  },
+  _ = class _ extends _.Message {
+    static ImplementsStaticInterface() {}
+    constructor(_ = null) {
+      (super(),
+        _.prototype.recommended_app || _(_._()),
+        _.Message.initialize(this, _, 0, -1, void 0, null));
+    }
+    static sm_m;
+    static sm_mbf;
+    static M() {
+      return (
+        (_.sm_m ||= {
+          proto: _,
+          fields: {
+            recommended_app: {
+              _: 1,
+              _: _,
+            },
+            blurb: {
+              _: 2,
+              _: _.readString,
+              _: _.writeString,
+            },
+            sort_order: {
+              _: 3,
+              _: _.readUint32,
+              _: _.writeUint32,
+            },
+          },
+        }),
+        _.sm_m
+      );
+    }
+    static MBF() {
+      return ((_.sm_mbf ||= _(_._())), _.sm_mbf);
+    }
+    toObject(_ = !1) {
+      return _.toObject(_, this);
+    }
+    static toObject(_, _) {
+      return _(_._(), _, _);
+    }
+    static fromObject(_) {
+      return _(_._(), _);
+    }
+    static deserializeBinary(_) {
+      let _ = new _.BinaryReader(_),
+        _ = new _();
+      return _.deserializeBinaryFromReader(_, _);
+    }
+    static deserializeBinaryFromReader(_, _) {
+      return _(_.MBF(), _, _);
+    }
+    serializeBinary() {
+      var _ = new _.BinaryWriter();
+      return (_.serializeBinaryToWriter(this, _), _.getResultBuffer());
+    }
+    static serializeBinaryToWriter(_, _) {
+      _(_._(), _, _);
+    }
+    serializeBase64String() {
+      var _ = new _.BinaryWriter();
+      return (_.serializeBinaryToWriter(this, _), _.getResultBase64String());
+    }
+    getClassName() {
+      return `CStoreCuration_ListDetails_ListItem`;
+    }
+  },
+  _ = class _ extends _.Message {
+    static ImplementsStaticInterface() {}
+    constructor(_ = null) {
+      (super(),
+        _.prototype.steamid || _(_._()),
+        _.Message.initialize(this, _, 0, -1, void 0, null));
+    }
+    static sm_m;
+    static sm_mbf;
+    static M() {
+      return (
+        (_.sm_m ||= {
+          proto: _,
+          fields: {
+            steamid: {
+              _: 1,
+              _: _.readFixed64String,
+              _: _.writeFixed64String,
+            },
+            list_state: {
+              _: 2,
+              _: _.readEnum,
+              _: _.writeEnum,
+            },
+            start: {
+              _: 3,
+              _: _.readUint32,
+              _: _.writeUint32,
+            },
+            count: {
+              _: 4,
+              _: _.readUint32,
+              _: _.writeUint32,
+            },
+            return_total_only: {
+              _: 5,
+              _: _.readBool,
+              _: _.writeBool,
+            },
+            return_metadata_only: {
+              _: 6,
+              _: _.readBool,
+              _: _.writeBool,
+            },
+            max_apps: {
+              _: 7,
+              _: _.readInt32,
+              _: _.writeInt32,
+            },
+            sale_clan_event_gid: {
+              _: 8,
+              _: _.readFixed64String,
+              _: _.writeFixed64String,
+            },
+          },
+        }),
+        _.sm_m
+      );
+    }
+    static MBF() {
+      return ((_.sm_mbf ||= _(_._())), _.sm_mbf);
+    }
+    toObject(_ = !1) {
+      return _.toObject(_, this);
+    }
+    static toObject(_, _) {
+      return _(_._(), _, _);
+    }
+    static fromObject(_) {
+      return _(_._(), _);
+    }
+    static deserializeBinary(_) {
+      let _ = new _.BinaryReader(_),
+        _ = new _();
+      return _.deserializeBinaryFromReader(_, _);
+    }
+    static deserializeBinaryFromReader(_, _) {
+      return _(_.MBF(), _, _);
+    }
+    serializeBinary() {
+      var _ = new _.BinaryWriter();
+      return (_.serializeBinaryToWriter(this, _), _.getResultBuffer());
+    }
+    static serializeBinaryToWriter(_, _) {
+      _(_._(), _, _);
+    }
+    serializeBase64String() {
+      var _ = new _.BinaryWriter();
+      return (_.serializeBinaryToWriter(this, _), _.getResultBase64String());
+    }
+    getClassName() {
+      return `CStoreCuration_GetLists_Request`;
+    }
+  },
+  _ = class _ extends _.Message {
+    static ImplementsStaticInterface() {}
+    constructor(_ = null) {
+      (super(),
+        _.prototype.list_details || _(_._()),
+        _.Message.initialize(this, _, 0, -1, [1], null));
+    }
+    static sm_m;
+    static sm_mbf;
+    static M() {
+      return (
+        (_.sm_m ||= {
+          proto: _,
+          fields: {
+            list_details: {
+              _: 1,
+              _: _,
+              _: !0,
+              _: !0,
+            },
+            total: {
+              _: 2,
+              _: _.readUint32,
+              _: _.writeUint32,
+            },
+          },
+        }),
+        _.sm_m
+      );
+    }
+    static MBF() {
+      return ((_.sm_mbf ||= _(_._())), _.sm_mbf);
+    }
+    toObject(_ = !1) {
+      return _.toObject(_, this);
+    }
+    static toObject(_, _) {
+      return _(_._(), _, _);
+    }
+    static fromObject(_) {
+      return _(_._(), _);
+    }
+    static deserializeBinary(_) {
+      let _ = new _.BinaryReader(_),
+        _ = new _();
+      return _.deserializeBinaryFromReader(_, _);
+    }
+    static deserializeBinaryFromReader(_, _) {
+      return _(_.MBF(), _, _);
+    }
+    serializeBinary() {
+      var _ = new _.BinaryWriter();
+      return (_.serializeBinaryToWriter(this, _), _.getResultBuffer());
+    }
+    static serializeBinaryToWriter(_, _) {
+      _(_._(), _, _);
+    }
+    serializeBase64String() {
+      var _ = new _.BinaryWriter();
+      return (_.serializeBinaryToWriter(this, _), _.getResultBase64String());
+    }
+    getClassName() {
+      return `CStoreCuration_GetLists_Response`;
+    }
+  },
+  _ = class _ extends _.Message {
+    static ImplementsStaticInterface() {}
+    constructor(_ = null) {
+      (super(),
+        _.prototype.steamid || _(_._()),
+        _.Message.initialize(this, _, 0, -1, void 0, null));
+    }
+    static sm_m;
+    static sm_mbf;
+    static M() {
+      return (
+        (_.sm_m ||= {
+          proto: _,
+          fields: {
+            steamid: {
+              _: 1,
+              _: _.readFixed64String,
+              _: _.writeFixed64String,
+            },
+            listid: {
+              _: 2,
+              _: _.readUint64String,
+              _: _.writeUint64String,
+            },
+          },
+        }),
+        _.sm_m
+      );
+    }
+    static MBF() {
+      return ((_.sm_mbf ||= _(_._())), _.sm_mbf);
+    }
+    toObject(_ = !1) {
+      return _.toObject(_, this);
+    }
+    static toObject(_, _) {
+      return _(_._(), _, _);
+    }
+    static fromObject(_) {
+      return _(_._(), _);
+    }
+    static deserializeBinary(_) {
+      let _ = new _.BinaryReader(_),
+        _ = new _();
+      return _.deserializeBinaryFromReader(_, _);
+    }
+    static deserializeBinaryFromReader(_, _) {
+      return _(_.MBF(), _, _);
+    }
+    serializeBinary() {
+      var _ = new _.BinaryWriter();
+      return (_.serializeBinaryToWriter(this, _), _.getResultBuffer());
+    }
+    static serializeBinaryToWriter(_, _) {
+      _(_._(), _, _);
+    }
+    serializeBase64String() {
+      var _ = new _.BinaryWriter();
+      return (_.serializeBinaryToWriter(this, _), _.getResultBase64String());
+    }
+    getClassName() {
+      return `CStoreCuration_GetListDetails_Request`;
+    }
+  },
+  _ = class _ extends _.Message {
+    static ImplementsStaticInterface() {}
+    constructor(_ = null) {
+      (super(),
+        _.prototype.list_details || _(_._()),
+        _.Message.initialize(this, _, 0, -1, void 0, null));
+    }
+    static sm_m;
+    static sm_mbf;
+    static M() {
+      return (
+        (_.sm_m ||= {
+          proto: _,
+          fields: {
+            list_details: {
+              _: 1,
+              _: _,
+            },
+          },
+        }),
+        _.sm_m
+      );
+    }
+    static MBF() {
+      return ((_.sm_mbf ||= _(_._())), _.sm_mbf);
+    }
+    toObject(_ = !1) {
+      return _.toObject(_, this);
+    }
+    static toObject(_, _) {
+      return _(_._(), _, _);
+    }
+    static fromObject(_) {
+      return _(_._(), _);
+    }
+    static deserializeBinary(_) {
+      let _ = new _.BinaryReader(_),
+        _ = new _();
+      return _.deserializeBinaryFromReader(_, _);
+    }
+    static deserializeBinaryFromReader(_, _) {
+      return _(_.MBF(), _, _);
+    }
+    serializeBinary() {
+      var _ = new _.BinaryWriter();
+      return (_.serializeBinaryToWriter(this, _), _.getResultBuffer());
+    }
+    static serializeBinaryToWriter(_, _) {
+      _(_._(), _, _);
+    }
+    serializeBase64String() {
+      var _ = new _.BinaryWriter();
+      return (_.serializeBinaryToWriter(this, _), _.getResultBase64String());
+    }
+    getClassName() {
+      return `CStoreCuration_GetListDetails_Response`;
+    }
+  },
+  _;
+(function (_) {
+  function _(_, _, _) {
+    return _.SendMsg(`StoreCuration.GetLists#1`, _(_, _, _), _, {
+      bConstMethod: !0,
+      ePrivilege: 2,
+      eWebAPIKeyRequirement: 1,
+      rgBrowserAPISites: [`all`],
+    });
+  }
+  _.GetLists = _;
+  function _(_, _, _) {
+    return _.SendMsg(`StoreCuration.GetListDetails#1`, _(_, _, _), _, {
+      bConstMethod: !0,
+      ePrivilege: 2,
+      eWebAPIKeyRequirement: 1,
+      rgBrowserAPISites: [`all`],
+    });
+  }
+  _.GetListDetails = _;
+})((_ ||= {}));
+var _ = (function (_) {
     return (
       (_[(_.AnyController = 0)] = `AnyController`),
       (_[(_.XboxController = 1)] = `XboxController`),
@@ -7456,6 +8089,9 @@ function _(_, _, _ = 0, _) {
 var _ = {
     GetBaseURL() {
       return `${_.CLAN_CDN_ASSET_URL}images/`;
+    },
+    GetPageImageURL(_, _) {
+      return `${this.GetBaseURL()}${_}/${encodeURIComponent(_)}`;
     },
     GetBaseURLV2() {
       return `${_.CLAN_CDN_ASSET_URL}locimages/`;
@@ -19385,8 +20021,8 @@ function _(_) {
   }
   return !1;
 }
-function _(_, _) {
-  return !(_ == 12 || _ == 36 || (_ && _.indexOf(`curator`) != -1));
+function _(_, _, _) {
+  return _ == 12 || _ == 36 ? !1 : _ ? !0 : !(_ && _.indexOf(`curator`) != -1);
 }
 function _(_) {
   return [14, 10, 15, 32].includes(_);
@@ -19604,9 +20240,10 @@ var _ = (function (_) {
     );
   })({}),
   _ =
-    `sale_tag_filter.store_filter.smart_section_type.smart_section_tag.smart_section_category.smart_section_max_apps.smart_section_event_tags.smart_section_deck_compatibility.smart_section_data_source.smart_section_personalized_carousel_sort.smart_section_personalized_carousel_min_items.smart_section_personalized_carousel_randomize.smart_section_filter_by_deck_compatibility.smart_section_creator_listid.smart_section_min_discount_percent.smart_section_include_packages.smart_section_include_bundles.smart_section_include_dlc.smart_section_discount_reason.random_from_entire_set.prioritize_discounts.store_item_filter_require_discount.store_item_filter_require_coming_soon.store_item_filter_require_released.store_item_filter_require_free.store_item_filter_require_demo.store_item_filter_require_playtest`.split(
+    `sale_tag_filter.store_filter.smart_section_type.smart_section_tag.smart_section_category.smart_section_max_apps.smart_section_event_tags.smart_section_deck_compatibility.smart_section_data_source.smart_section_personalized_carousel_sort.smart_section_personalized_carousel_min_items.smart_section_personalized_carousel_randomize.smart_section_wishlist_onsale_sort.smart_section_filter_by_deck_compatibility.smart_section_creator_listid.smart_section_min_discount_percent.smart_section_include_packages.smart_section_include_bundles.smart_section_include_dlc.smart_section_discount_reason.smart_section_playtime_min_hours.smart_section_playtime_max_months_since_played.smart_section_include_family_licenses.random_from_entire_set.prioritize_discounts.store_item_filter_require_discount.store_item_filter_require_coming_soon.store_item_filter_require_released.store_item_filter_require_free.store_item_filter_require_demo.store_item_filter_require_playtest`.split(
       `.`,
     ),
+  _ = 1213200,
   _ = {
     enable_search: !0,
     tabs: [`all_released`, `popularpurchased`, `all_upcoming`, `discounted`],
@@ -19761,7 +20398,7 @@ function _(_, _, _) {
     (_.app_right_requirement_info = void 0),
     (_.clone_from_event_gid = _),
     (_.clone_from_sale_enabled = _.bSaleEnabled),
-    (_.bSaleEnabled = _ == 36),
+    (_.bSaleEnabled = _ == 36 || !!_.creator_home_sale_landing),
     (_.sale_discount_event_id = void 0),
     (_.valve_access_log = []),
     (_.bInvisibleGameOptIn = void 0),
@@ -19884,7 +20521,7 @@ var _ = [
     postTime = void 0;
     visibility_state = 0;
     broadcaster = void 0;
-    jsondata = _;
+    jsondata = structuredClone(_);
     nCommentCount = 0;
     nVotesUp = 0;
     nVotesDown = 0;
@@ -20493,6 +21130,13 @@ var _ = [
     BIsCreatorHomeSaleLanding() {
       return !!this.jsondata.creator_home_sale_landing;
     }
+    GetCreatorHomeFilterListIDs() {
+      return this.jsondata.sale_creator_home_filter_listids
+        ? this.jsondata.sale_creator_home_filter_listids
+        : this.jsondata.sale_creator_home_filter_listid
+          ? [this.jsondata.sale_creator_home_filter_listid]
+          : [];
+    }
     BHasSaleVanity() {
       return !!this.jsondata.bSaleEnabled && !!this.jsondata.sale_vanity_id;
     }
@@ -20935,7 +21579,7 @@ var _ = [
   _([_], _.prototype, `postTime`, void 0),
   _([_], _.prototype, `visibility_state`, void 0),
   _([_], _.prototype, `broadcaster`, void 0),
-  _([_], _.prototype, `jsondata`, void 0),
+  _([_.ref], _.prototype, `jsondata`, void 0),
   _([_], _.prototype, `nCommentCount`, void 0),
   _([_], _.prototype, `nVotesUp`, void 0),
   _([_], _.prototype, `nVotesDown`, void 0),
@@ -24030,69 +24674,6 @@ function _() {
     ),
   };
 }
-function _(_) {
-  return _.section_type === `crosspromotesalepage`
-    ? (_.sale_page_cross_promo_sales ?? [])
-    : [];
-}
-function _(_) {
-  return _(_).map((_) => ({
-    ..._,
-    sale_page_cross_promo_sales: [_],
-    capsules: _.capsules ?? [],
-  }));
-}
-function _(_) {
-  return _(_)[0]?.event_gid || void 0;
-}
-function _(_) {
-  return _(_).flatMap((_) => _.event_gid || []);
-}
-function _(_) {
-  return _(_)[0]?.featured_app_tagid || void 0;
-}
-function _(_, _) {
-  return _(_) ? (_?.BIsVisibleEvent() ? null : `missing`) : `setup`;
-}
-function _(_) {
-  let _ = _(_)[0];
-  return _?.creator_clan_account_id
-    ? !!_.capsules?.length
-    : !!_?.event_gid && (!!_.featured_app_tagid || !!_.capsules?.length);
-}
-function _(_, _) {
-  return _
-    ? _(`#Sale_CrossPromoSale_SectionTitle`, _.GetNameWithFallback(_) ?? ``)
-    : _(`#Sale_CrossPromoSale_DefaultSectionTitle`);
-}
-function _(_, _) {
-  let _ = _.GetELanguageFallback(_),
-    _ =
-      _.jsondata.localized_sale_cross_promo_logo_image?.findIndex((_) => !!_) ??
-      -1;
-  return (
-    _.GetImageURL(`sale_cross_promo_logo`, _) ||
-    _.GetImageURL(`sale_cross_promo_logo`, _) ||
-    (_ >= 0 ? _.GetImageURL(`sale_cross_promo_logo`, _) : void 0) ||
-    _.GetImageURL(`sale_logo`, _) ||
-    _.GetImageURL(`sale_logo`, _)
-  );
-}
-function _(_, _) {
-  let _ = _.GetSaleSections().filter(
-    (_) => _(_.section_type) && _(_) == `personalized_carousel`,
-  );
-  if (_.length == 0)
-    return {
-      nNumSections: 0,
-      nSectionIndex: -1,
-    };
-  let _ = _.findIndex((_) => _.unique_id == _.unique_id);
-  return {
-    nNumSections: _.length,
-    nSectionIndex: _,
-  };
-}
 var _ = class _ extends _.Message {
     static ImplementsStaticInterface() {}
     constructor(_ = null) {
@@ -24117,6 +24698,20 @@ var _ = class _ extends _.Message {
               _: _,
               _: !0,
               _: !0,
+            },
+            short_term: {
+              _: 3,
+              _: _.readBool,
+              _: _.writeBool,
+            },
+            on_sale_only: {
+              _: 4,
+              _: _.readBool,
+              _: _.writeBool,
+            },
+            context: {
+              _: 5,
+              _: _,
             },
           },
         }),
@@ -24305,6 +24900,20 @@ var _ = class _ extends _.Message {
               _: _,
               _: !0,
               _: !0,
+            },
+            short_term: {
+              _: 3,
+              _: _.readBool,
+              _: _.writeBool,
+            },
+            on_sale_only: {
+              _: 4,
+              _: _.readBool,
+              _: _.writeBool,
+            },
+            context: {
+              _: 5,
+              _: _,
             },
           },
         }),
@@ -24699,11 +25308,25 @@ var _ = class _ extends _.Message {
   }
   _.GetLiveSales = _;
 })((_ ||= {}));
-var _ = `saleaction/recommendeddiscounts`;
+var _ = `saleaction/recommendeddiscounts`,
+  _ = {
+    nFullCount: 6,
+    nMiniCount: 6,
+    nExtraCount: 4,
+    nReasonListCount: 30,
+  };
 function _(_) {
   let _ = new URLSearchParams(),
-    { contentHub: _ } = _;
+    { contentHub: _, shape: _ } = _;
   return (
+    _.set(`full`, String(_.nFullCount)),
+    _.set(`mini`, String(_.nMiniCount)),
+    _.set(`extra`, String(_.nExtraCount)),
+    _.set(`reason_list`, String(_.nReasonListCount)),
+    _.rgExcludeCarouselReasons?.length &&
+      _.set(`exclude_carousel`, _.rgExcludeCarouselReasons.join(`,`)),
+    _.rgExcludeListReasons?.length &&
+      _.set(`exclude_list`, _.rgExcludeListReasons.join(`,`)),
     _ &&
       (_.set(`hub_type`, _.strHubType),
       _.strCategory && _.set(`hub_category`, _.strCategory),
@@ -24724,23 +25347,73 @@ async function _(_, _, _) {
   return _.discounts;
 }
 var _ = 6e5;
-function _(_, _, _, _) {
+function _(_, _, _, _, _ = _) {
   return {
     queryKey: [
       `RecommendedDiscounts`,
       _ ?? 0,
       _.country,
       _ ? JSON.stringify(_) : null,
+      JSON.stringify(_),
     ],
     queryFn: () =>
       _(_, _.country, {
         contentHub: _,
+        shape: _,
       }),
     staleTime: _,
   };
 }
 function _(_, _) {
   return _.rgReasonLists.find((_) => _.eReason === _)?.rgAppIDs ?? [];
+}
+function _(_) {
+  return _.section_type === `crosspromotesalepage`
+    ? (_.sale_page_cross_promo_sales ?? [])
+    : [];
+}
+function _(_) {
+  return _(_).map((_) => ({
+    ..._,
+    sale_page_cross_promo_sales: [_],
+    capsules: _.capsules ?? [],
+  }));
+}
+function _(_) {
+  return _(_)[0]?.event_gid || void 0;
+}
+function _(_) {
+  return _(_).flatMap((_) => _.event_gid || []);
+}
+function _(_) {
+  return _(_)[0]?.featured_app_tagid || void 0;
+}
+function _(_, _) {
+  return _(_) ? (_?.BIsVisibleEvent() ? null : `missing`) : `setup`;
+}
+function _(_) {
+  let _ = _(_)[0];
+  return _?.creator_clan_account_id
+    ? !!_.capsules?.length
+    : !!_?.event_gid && (!!_.featured_app_tagid || !!_.capsules?.length);
+}
+function _(_, _) {
+  return _
+    ? _(`#Sale_CrossPromoSale_SectionTitle`, _.GetNameWithFallback(_) ?? ``)
+    : _(`#Sale_CrossPromoSale_DefaultSectionTitle`);
+}
+function _(_, _) {
+  let _ = _.GetELanguageFallback(_),
+    _ =
+      _.jsondata.localized_sale_cross_promo_logo_image?.findIndex((_) => !!_) ??
+      -1;
+  return (
+    _.GetImageURL(`sale_cross_promo_logo`, _) ||
+    _.GetImageURL(`sale_cross_promo_logo`, _) ||
+    (_ >= 0 ? _.GetImageURL(`sale_cross_promo_logo`, _) : void 0) ||
+    _.GetImageURL(`sale_logo`, _) ||
+    _.GetImageURL(`sale_logo`, _)
+  );
 }
 function _(_) {
   if (_.jsondata.item_source_type !== _.k_EContentHub) return;
@@ -24845,6 +25518,21 @@ function _(_, _, _) {
     (_?.bHideWishlisted && _.on_wishlist)
     ? !0
     : _ && !!(_.already_owned || _.demo_for_owned_game);
+}
+function _(_, _) {
+  let _ = _.GetSaleSections().filter(
+    (_) => _(_.section_type) && _(_) == `personalized_carousel`,
+  );
+  if (_.length == 0)
+    return {
+      nNumSections: 0,
+      nSectionIndex: -1,
+    };
+  let _ = _.findIndex((_) => _.unique_id == _.unique_id);
+  return {
+    nNumSections: _.length,
+    nSectionIndex: _,
+  };
 }
 function _(_) {
   return Math.max(1, _.smart_section_min_discount_percent ?? 1);
@@ -29035,16 +29723,25 @@ var _ = class {
           }
         } catch (_) {
           let _ = _(_);
-          _.errorCode != 52 &&
-            console.error(
-              `LoadAdjacentPartnerEvents hit error on appid:` +
-                _ +
-                ` clanAccount:` +
-                (_ ? _.GetAccountID() : 0) +
-                ` ` +
-                _.strErrorMsg,
-              _,
-            );
+          _.errorCode == 42
+            ? console.warn(
+                `LoadAdjacentPartnerEvents found no group for appid:` +
+                  _ +
+                  ` clanAccount:` +
+                  (_ ? _.GetAccountID() : 0) +
+                  ` ` +
+                  _.strErrorMsg,
+              )
+            : _.errorCode != 52 &&
+              console.error(
+                `LoadAdjacentPartnerEvents hit error on appid:` +
+                  _ +
+                  ` clanAccount:` +
+                  (_ ? _.GetAccountID() : 0) +
+                  ` ` +
+                  _.strErrorMsg,
+                _,
+              );
         }
       } else {
         let _ = this.m_mapAdjacentAnnouncementGIDs.get(_),

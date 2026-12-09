@@ -1817,7 +1817,7 @@ var _ = class _ extends _.Message {
     constructor(_ = null) {
       (super(),
         _.prototype.short_description || _(_._()),
-        _.Message.initialize(this, _, 0, -1, [2, 3, 4, 6], null));
+        _.Message.initialize(this, _, 0, -1, [2, 3, 4, 6, 8], null));
     }
     static sm_m;
     static sm_mbf;
@@ -1866,6 +1866,22 @@ var _ = class _ extends _.Message {
               _: 7,
               _: _.readUint32,
               _: _.writeUint32,
+            },
+            featured_creator_home_apps: {
+              _: 8,
+              _: _,
+              _: !0,
+              _: !0,
+            },
+            featured_creator_home_sort: {
+              _: 9,
+              _: _.readEnum,
+              _: _.writeEnum,
+            },
+            featured_creator_home_first_app_reason: {
+              _: 10,
+              _: _.readEnum,
+              _: _.writeEnum,
             },
           },
         }),
@@ -1969,6 +1985,70 @@ var _ = class _ extends _.Message {
     }
     getClassName() {
       return `StoreItem_BasicInfo_CreatorHomeLink`;
+    }
+  },
+  _ = class _ extends _.Message {
+    static ImplementsStaticInterface() {}
+    constructor(_ = null) {
+      (super(),
+        _.prototype.appid || _(_._()),
+        _.Message.initialize(this, _, 0, -1, void 0, null));
+    }
+    static sm_m;
+    static sm_mbf;
+    static M() {
+      return (
+        (_.sm_m ||= {
+          proto: _,
+          fields: {
+            appid: {
+              _: 1,
+              _: _.readUint32,
+              _: _.writeUint32,
+            },
+            creator_clan_account_id: {
+              _: 2,
+              _: _.readUint32,
+              _: _.writeUint32,
+            },
+          },
+        }),
+        _.sm_m
+      );
+    }
+    static MBF() {
+      return ((_.sm_mbf ||= _(_._())), _.sm_mbf);
+    }
+    toObject(_ = !1) {
+      return _.toObject(_, this);
+    }
+    static toObject(_, _) {
+      return _(_._(), _, _);
+    }
+    static fromObject(_) {
+      return _(_._(), _);
+    }
+    static deserializeBinary(_) {
+      let _ = new _.BinaryReader(_),
+        _ = new _();
+      return _.deserializeBinaryFromReader(_, _);
+    }
+    static deserializeBinaryFromReader(_, _) {
+      return _(_.MBF(), _, _);
+    }
+    serializeBinary() {
+      var _ = new _.BinaryWriter();
+      return (_.serializeBinaryToWriter(this, _), _.getResultBuffer());
+    }
+    static serializeBinaryToWriter(_, _) {
+      _(_._(), _, _);
+    }
+    serializeBase64String() {
+      var _ = new _.BinaryWriter();
+      return (_.serializeBinaryToWriter(this, _), _.getResultBase64String());
+    }
+    getClassName() {
+      return `StoreItem_BasicInfo_FeaturedCreatorHomeApp`;
     }
   },
   _ = class _ extends _.Message {
@@ -3840,6 +3920,15 @@ var _ = class _ extends _.Message {
             },
             dlc_for_purchase: {
               _: 39,
+              _: _,
+            },
+            public_branch_time_updated: {
+              _: 40,
+              _: _.readUint32,
+              _: _.writeUint32,
+            },
+            master_sub: {
+              _: 41,
               _: _,
             },
           },
@@ -5787,6 +5876,75 @@ var _ = class _ extends _.Message {
     }
     getClassName() {
       return `StoreItem_ExtraDetails_DLCForPurchase_Dependency`;
+    }
+  },
+  _ = class _ extends _.Message {
+    static ImplementsStaticInterface() {}
+    constructor(_ = null) {
+      (super(),
+        _.prototype.has_purchase_option || _(_._()),
+        _.Message.initialize(this, _, 0, -1, void 0, null));
+    }
+    static sm_m;
+    static sm_mbf;
+    static M() {
+      return (
+        (_.sm_m ||= {
+          proto: _,
+          fields: {
+            has_purchase_option: {
+              _: 1,
+              _: _.readBool,
+              _: _.writeBool,
+            },
+            more_info_page: {
+              _: 2,
+              _: _.readString,
+              _: _.writeString,
+            },
+            badge_image: {
+              _: 3,
+              _: _.readString,
+              _: _.writeString,
+            },
+          },
+        }),
+        _.sm_m
+      );
+    }
+    static MBF() {
+      return ((_.sm_mbf ||= _(_._())), _.sm_mbf);
+    }
+    toObject(_ = !1) {
+      return _.toObject(_, this);
+    }
+    static toObject(_, _) {
+      return _(_._(), _, _);
+    }
+    static fromObject(_) {
+      return _(_._(), _);
+    }
+    static deserializeBinary(_) {
+      let _ = new _.BinaryReader(_),
+        _ = new _();
+      return _.deserializeBinaryFromReader(_, _);
+    }
+    static deserializeBinaryFromReader(_, _) {
+      return _(_.MBF(), _, _);
+    }
+    serializeBinary() {
+      var _ = new _.BinaryWriter();
+      return (_.serializeBinaryToWriter(this, _), _.getResultBuffer());
+    }
+    static serializeBinaryToWriter(_, _) {
+      _(_._(), _, _);
+    }
+    serializeBase64String() {
+      var _ = new _.BinaryWriter();
+      return (_.serializeBinaryToWriter(this, _), _.getResultBase64String());
+    }
+    getClassName() {
+      return `StoreItem_ExtraDetails_MasterSub`;
     }
   },
   _ = class _ extends _.Message {

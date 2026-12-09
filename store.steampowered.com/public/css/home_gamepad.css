@@ -1340,6 +1340,7 @@ html.GamepadMode body.v7 .carousel_container .carousel_items .hero_name {
 
 html.GamepadMode body.v7 .hero_capsule img.hero_capsule_img {
 	height: auto;
+	max-height: 450px;
 }
 
 html.GamepadMode body.v7 .salerow4, html.GamepadMode body.v7 .salerow3 {

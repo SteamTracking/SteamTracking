@@ -613,6 +613,9 @@ iframe.eEhfnGythD0- {
 .MUbRKQFMT7E- .SliderBody {
   background: #000;
 }
+.MUbRKQFMT7E-.ScrollSnapCarousel > div {
+  flex: 0 0 100%;
+}
 .MUbRKQFMT7E- .carousel__inner-slide,
 .MUbRKQFMT7E- .carousel__inner-slide > div {
   height: 100%;

@@ -7536,7 +7536,7 @@ var _ = class _ extends _.Message {
           _,
           0,
           -1,
-          [4, 10, 11, 15, 16, 45, 46, 48],
+          [4, 10, 11, 15, 16, 45, 46, 48, 49],
           null,
         ));
     }
@@ -7679,6 +7679,12 @@ var _ = class _ extends _.Message {
               _: _.readUint32,
               pbr: _.readPackedUint32,
               _: _.writeRepeatedUint32,
+            },
+            categoryids_must_match: {
+              _: 49,
+              _: _,
+              _: !0,
+              _: !0,
             },
           },
         }),
@@ -8373,6 +8379,68 @@ var _ = class _ extends _.Message {
     }
     getClassName() {
       return `CStoreQueryFilters_PlatformFilter`;
+    }
+  },
+  _ = class _ extends _.Message {
+    static ImplementsStaticInterface() {}
+    constructor(_ = null) {
+      (super(),
+        _.prototype.categoryids || _(_._()),
+        _.Message.initialize(this, _, 0, -1, [1], null));
+    }
+    static sm_m;
+    static sm_mbf;
+    static M() {
+      return (
+        (_.sm_m ||= {
+          proto: _,
+          fields: {
+            categoryids: {
+              _: 1,
+              _: !0,
+              _: !0,
+              _: _.readUint32,
+              pbr: _.readPackedUint32,
+              _: _.writeRepeatedUint32,
+            },
+          },
+        }),
+        _.sm_m
+      );
+    }
+    static MBF() {
+      return ((_.sm_mbf ||= _(_._())), _.sm_mbf);
+    }
+    toObject(_ = !1) {
+      return _.toObject(_, this);
+    }
+    static toObject(_, _) {
+      return _(_._(), _, _);
+    }
+    static fromObject(_) {
+      return _(_._(), _);
+    }
+    static deserializeBinary(_) {
+      let _ = new _.BinaryReader(_),
+        _ = new _();
+      return _.deserializeBinaryFromReader(_, _);
+    }
+    static deserializeBinaryFromReader(_, _) {
+      return _(_.MBF(), _, _);
+    }
+    serializeBinary() {
+      var _ = new _.BinaryWriter();
+      return (_.serializeBinaryToWriter(this, _), _.getResultBuffer());
+    }
+    static serializeBinaryToWriter(_, _) {
+      _(_._(), _, _);
+    }
+    serializeBase64String() {
+      var _ = new _.BinaryWriter();
+      return (_.serializeBinaryToWriter(this, _), _.getResultBase64String());
+    }
+    getClassName() {
+      return `CStoreQueryFilters_CategoryFilter`;
     }
   },
   _ = class _ extends _.Message {
@@ -17257,6 +17325,9 @@ var _ = {
     GetBaseURL() {
       return `${_.CLAN_CDN_ASSET_URL}images/`;
     },
+    GetPageImageURL(_, _) {
+      return `${this.GetBaseURL()}${_}/${encodeURIComponent(_)}`;
+    },
     GetBaseURLV2() {
       return `${_.CLAN_CDN_ASSET_URL}locimages/`;
     },
@@ -19312,7 +19383,7 @@ var _ = [
     postTime = void 0;
     visibility_state = 0;
     broadcaster = void 0;
-    jsondata = _;
+    jsondata = structuredClone(_);
     nCommentCount = 0;
     nVotesUp = 0;
     nVotesDown = 0;
@@ -19921,6 +19992,13 @@ var _ = [
     BIsCreatorHomeSaleLanding() {
       return !!this.jsondata.creator_home_sale_landing;
     }
+    GetCreatorHomeFilterListIDs() {
+      return this.jsondata.sale_creator_home_filter_listids
+        ? this.jsondata.sale_creator_home_filter_listids
+        : this.jsondata.sale_creator_home_filter_listid
+          ? [this.jsondata.sale_creator_home_filter_listid]
+          : [];
+    }
     BHasSaleVanity() {
       return !!this.jsondata.bSaleEnabled && !!this.jsondata.sale_vanity_id;
     }
@@ -20363,7 +20441,7 @@ var _ = [
   _([_], _.prototype, `postTime`, void 0),
   _([_], _.prototype, `visibility_state`, void 0),
   _([_], _.prototype, `broadcaster`, void 0),
-  _([_], _.prototype, `jsondata`, void 0),
+  _([_.ref], _.prototype, `jsondata`, void 0),
   _([_], _.prototype, `nCommentCount`, void 0),
   _([_], _.prototype, `nVotesUp`, void 0),
   _([_], _.prototype, `nVotesDown`, void 0),
@@ -20964,16 +21042,25 @@ var _ = class {
           }
         } catch (_) {
           let _ = _(_);
-          _.errorCode != 52 &&
-            console.error(
-              `LoadAdjacentPartnerEvents hit error on appid:` +
-                _ +
-                ` clanAccount:` +
-                (_ ? _.GetAccountID() : 0) +
-                ` ` +
-                _.strErrorMsg,
-              _,
-            );
+          _.errorCode == 42
+            ? console.warn(
+                `LoadAdjacentPartnerEvents found no group for appid:` +
+                  _ +
+                  ` clanAccount:` +
+                  (_ ? _.GetAccountID() : 0) +
+                  ` ` +
+                  _.strErrorMsg,
+              )
+            : _.errorCode != 52 &&
+              console.error(
+                `LoadAdjacentPartnerEvents hit error on appid:` +
+                  _ +
+                  ` clanAccount:` +
+                  (_ ? _.GetAccountID() : 0) +
+                  ` ` +
+                  _.strErrorMsg,
+                _,
+              );
         }
       } else {
         let _ = this.m_mapAdjacentAnnouncementGIDs.get(_),

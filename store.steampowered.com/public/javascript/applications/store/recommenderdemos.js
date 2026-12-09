@@ -3,112 +3,122 @@
 
 import { o as e } from "./chunk~f025431ab0.js";
 import { It as t, dt as n, et as r } from "./chunk~01cfc309bf.js";
-import { k as i, l as a } from "./chunk~4eed35ad1f.js";
+import { A as i, l as a } from "./chunk~4eed35ad1f.js";
 import { r as o } from "./chunk~21cdc464a1.js";
 import { t as s } from "./chunk~4d16ce5d1a.js";
-import { _ as c, i as ee } from "./chunk~3720b337f3.js";
-import { i as te } from "./chunk~fc8a9e4879.js";
+import { _ as c, i as l } from "./chunk~3720b337f3.js";
+import { i as u } from "./chunk~fc8a9e4879.js";
 import {
-  Jv as l,
-  Kv as u,
-  PS as d,
-  Rc as f,
-  Sx as p,
-  Uv as m,
+  AS as d,
+  Fc as f,
+  Hv as p,
+  Wv as m,
   _t as h,
-  c as g,
-  cb as _,
-  ix as ne,
-  pr as v,
-  wx as re,
-  x as y,
+  bx as g,
+  c as _,
+  ex as v,
+  fr as y,
+  sb as b,
+  vx as x,
+  x as ee,
+  zv as te,
 } from "./main.js";
-import b from "./chunk~ec2a077c3e.js";
-import { t as x } from "./chunk~4d6f892b8c.js";
-import { t as S } from "./chunk~85f65a382b.js";
-var C = e(t()),
-  w = e(r()),
-  T = `_3qrofBB-aBQ-`,
-  E = `xABO8-oxGRA-`,
-  D = `fh6Buxcrbt8-`,
-  O = `_2j5jZzvpJTE-`,
-  k = `LuwmqeZ2qf8-`,
-  A = `SqnqFBdriWw-`,
-  j = `EMw4B5LOLPc-`,
-  M = `CsfvVIa26qA-`,
-  N = `_7oh7BX88TCE-`,
-  P = `yhi-3P9hR2Y-`,
-  F = `CkYKLkUv3Us-`,
-  I = `pnpXcQv8pmY-`,
-  L = `c3fxHWQQlC0-`,
-  R = `eVV46lLoBq0-`,
-  z = `_07uXB52HKbs-`,
-  B = `OPtkpP5fmuc-`,
-  V = `qaMMN0bGRU0-`,
-  H = `VUSjpUSCHKo-`,
-  ie = `RXgTvW-0muA-`,
-  U = `OZS99odXDBw-`,
-  W = `JnaKPJOaNwY-`,
-  G = n(),
-  K = (e) => {
+import ne from "./chunk~ec2a077c3e.js";
+import { t as re } from "./chunk~4d6f892b8c.js";
+import { t as ie } from "./chunk~85f65a382b.js";
+var S = e(t()),
+  C = e(r()),
+  w = `_3qrofBB-aBQ-`,
+  T = `xABO8-oxGRA-`,
+  E = `fh6Buxcrbt8-`,
+  D = `_2j5jZzvpJTE-`,
+  O = `LuwmqeZ2qf8-`,
+  k = `SqnqFBdriWw-`,
+  A = `EMw4B5LOLPc-`,
+  j = `CsfvVIa26qA-`,
+  M = `_7oh7BX88TCE-`,
+  N = `yhi-3P9hR2Y-`,
+  P = `CkYKLkUv3Us-`,
+  F = `j1a3E4uLIGM-`,
+  I = `C-q4MxHJ97w-`,
+  L = `pnpXcQv8pmY-`,
+  R = `c3fxHWQQlC0-`,
+  z = `eVV46lLoBq0-`,
+  B = `_07uXB52HKbs-`,
+  V = `OPtkpP5fmuc-`,
+  H = `qaMMN0bGRU0-`,
+  U = `VUSjpUSCHKo-`,
+  W = `RXgTvW-0muA-`,
+  G = `OZS99odXDBw-`,
+  ae = `JnaKPJOaNwY-`,
+  K = n();
+function q(e) {
+  return e.flScore === void 0
+    ? e.fWeight
+      ? `${(e.fWeight * 100).toFixed(2)}%`
+      : ``
+    : `Score ${e.flScore.toFixed(3)}`;
+}
+var J = (e) => {
     let t = i(e.nAppID),
-      n = m(t),
-      r = l(t),
-      { data: a } = u(t);
+      n = te(t),
+      r = m(t),
+      a = !!e.price || !!e.bIsFree,
+      { data: o } = p(a ? void 0 : t);
     if (!n.data || !r.data) return null;
-    let o = x(n.data, `header`);
-    return (0, G.jsxs)(`div`, {
-      className: z,
+    let c = re(n.data, `header`);
+    return (0, K.jsxs)(`div`, {
+      className: B,
       children: [
-        (0, G.jsx)(s, {
+        (0, K.jsx)(s, {
           id: t,
-          children: (0, G.jsx)(`img`, { className: U, src: o }),
+          children: (0, K.jsx)(`img`, { className: G, src: c }),
         }),
-        (0, G.jsxs)(`div`, {
-          className: H,
+        (0, K.jsxs)(`div`, {
+          className: U,
           children: [
-            (0, G.jsx)(`div`, {
-              className: ie,
-              children: e.fWeight ? `${(e.fWeight * 100).toFixed(2)}%` : ``,
+            (0, K.jsx)(`div`, { className: W, children: q(e) }),
+            (0, K.jsx)(oe, {
+              purchaseOption: e.price ?? o,
+              bIsFree: e.bIsFree ?? !!r.data.is_free,
             }),
-            (0, G.jsx)(q, { purchaseOption: a, bIsFree: !!r.data.is_free }),
           ],
         }),
       ],
     });
   },
-  q = (e) =>
+  oe = (e) =>
     e.purchaseOption
-      ? (0, G.jsx)(g, {
+      ? (0, K.jsx)(_, {
           purchaseOption: e.purchaseOption,
           size: `inline`,
           legacyStyle: !0,
         })
       : e.bIsFree
-        ? (0, G.jsx)(`div`, {
-            className: W,
-            children: y.Localize(`#Price_Free`),
+        ? (0, K.jsx)(`div`, {
+            className: ae,
+            children: ee.Localize(`#Price_Free`),
           })
         : null,
-  J = 5,
-  Y = 940,
-  X = (e) => {
-    let t = a(Y);
-    return (0, G.jsx)(`div`, {
-      className: R,
-      children: (0, G.jsx)(o, {
-        visibleElements: J,
+  se = 5,
+  ce = 940,
+  Y = (e) => {
+    let t = a(ce);
+    return (0, K.jsx)(`div`, {
+      className: z,
+      children: (0, K.jsx)(o, {
+        visibleElements: se,
         disableEdgeWrap: !0,
         screenIsWide: t,
         children: e.children,
       }),
     });
   },
-  Z = (e) => {
-    let [t, n] = C.useState([]),
-      [r, i] = C.useState([]);
+  X = (e) => {
+    let [t, n] = S.useState([]),
+      [r, i] = S.useState([]);
     return (
-      C.useEffect(() => {
+      S.useEffect(() => {
         (async () => {
           let t = {
             rec: e.strName,
@@ -117,8 +127,8 @@ var C = e(t()),
             accountid: e.nAccountID,
           };
           try {
-            let e = await w.default.get(
-              `${p.STORE_BASE_URL}recommenderdemos/getlist`,
+            let e = await C.default.get(
+              `${x.STORE_BASE_URL}recommenderdemos/getlist`,
               { params: t, timeout: 1e4 },
             );
             (n(e.data.appids), i(e.data.weights));
@@ -127,55 +137,55 @@ var C = e(t()),
           }
         })();
       }, [e.strName, e.nAccountID, e.bExclude]),
-      (0, G.jsxs)(`div`, {
-        className: A,
+      (0, K.jsxs)(`div`, {
+        className: k,
         children: [
-          (0, G.jsx)(`div`, { className: j, children: e.strTitle }),
-          (0, G.jsx)(`div`, { className: M, children: e.strSubtitle }),
-          (0, G.jsx)(X, {
+          (0, K.jsx)(`div`, { className: A, children: e.strTitle }),
+          (0, K.jsx)(`div`, { className: j, children: e.strSubtitle }),
+          (0, K.jsx)(Y, {
             children: t?.map((t, n) =>
-              (0, G.jsx)(K, { nAppID: t, fWeight: r[n] }, `${e.strName}_${n}`),
+              (0, K.jsx)(J, { nAppID: t, fWeight: r[n] }, `${e.strName}_${n}`),
             ),
           }),
         ],
       })
     );
   },
-  ae = (e) =>
-    (0, G.jsxs)(`div`, {
-      className: A,
+  le = (e) =>
+    (0, K.jsxs)(`div`, {
+      className: k,
       children: [
-        (0, G.jsx)(`div`, { className: j, children: e.strName }),
-        (0, G.jsx)(`div`, {
-          className: M,
-          children: _(`#RecommenderDemos_ReleasedGames`),
+        (0, K.jsx)(`div`, { className: A, children: e.strName }),
+        (0, K.jsx)(`div`, {
+          className: j,
+          children: b(`#RecommenderDemos_ReleasedGames`),
         }),
-        (0, G.jsx)(X, {
+        (0, K.jsx)(Y, {
           children: e.arrPlaytimeAppIDs.map((t, n) =>
-            (0, G.jsx)(K, { nAppID: t }, `${e.strName}_${n}`),
+            (0, K.jsx)(J, { nAppID: t }, `${e.strName}_${n}`),
           ),
         }),
-        (0, G.jsx)(`div`, { className: L }),
-        (0, G.jsx)(`div`, {
-          className: M,
-          children: _(`#RecommenderDemos_UnreleasedGames`),
+        (0, K.jsx)(`div`, { className: R }),
+        (0, K.jsx)(`div`, {
+          className: j,
+          children: b(`#RecommenderDemos_UnreleasedGames`),
         }),
-        (0, G.jsx)(X, {
+        (0, K.jsx)(Y, {
           children: e.arrWishlistAppIDs.map((t, n) =>
-            (0, G.jsx)(K, { nAppID: t }, `${e.strName}_${n}`),
+            (0, K.jsx)(J, { nAppID: t }, `${e.strName}_${n}`),
           ),
         }),
       ],
     }),
-  oe = (e) => {
-    let [t, n] = C.useState(void 0);
+  ue = (e) => {
+    let [t, n] = S.useState(void 0);
     return (
-      C.useEffect(() => {
+      S.useEffect(() => {
         (async () => {
           let t = { max: 40, exclude: +!!e.bExclude, accountid: e.nAccountID };
           try {
-            let e = await w.default.get(
-              `${p.STORE_BASE_URL}recommenderdemos/getfests`,
+            let e = await C.default.get(
+              `${x.STORE_BASE_URL}recommenderdemos/getfests`,
               { params: t, timeout: 1e4 },
             );
             n(e.data);
@@ -184,11 +194,11 @@ var C = e(t()),
           }
         })();
       }, [e.bExclude, e.nAccountID]),
-      (0, G.jsx)(`div`, {
+      (0, K.jsx)(`div`, {
         className: void 0,
         children: t?.map((e) =>
-          (0, G.jsx)(
-            ae,
+          (0, K.jsx)(
+            le,
             {
               strName: e.title,
               nStartTime: e.start_date,
@@ -202,9 +212,9 @@ var C = e(t()),
       })
     );
   },
-  se = 1,
-  ce = { 1: `Publisher`, 2: `Franchise`, 3: `Developer` },
-  le = {
+  de = 1,
+  fe = { 1: `Publisher`, 2: `Franchise`, 3: `Developer` },
+  pe = {
     section_type: `crosspromotesalepage`,
     capsules: [],
     events: [],
@@ -212,63 +222,63 @@ var C = e(t()),
     localized_label: [],
     default_label: ``,
   },
-  ue = (e) => {
+  me = (e) => {
     let { sale: t } = e,
-      n = ce[t.host] ?? `Creator`;
-    return (0, G.jsxs)(`div`, {
+      n = fe[t.host] ?? `Creator`;
+    return (0, K.jsxs)(`div`, {
       children: [
-        (0, G.jsxs)(`div`, {
-          className: M,
+        (0, K.jsxs)(`div`, {
+          className: j,
           children: [
-            (0, G.jsx)(`a`, { href: t.url, children: t.name || t.url }),
+            (0, K.jsx)(`a`, { href: t.url, children: t.name || t.url }),
             ` - ${n} home - Score ${t.score.toFixed(3)}`,
           ],
         }),
-        (0, G.jsx)(`div`, {
-          className: V,
-          children: t.appids.map((e) => (0, G.jsx)(K, { nAppID: e }, e)),
+        (0, K.jsx)(`div`, {
+          className: H,
+          children: t.appids.map((e) => (0, K.jsx)(J, { nAppID: e }, e)),
         }),
       ],
     });
   },
-  de = (e) => {
+  he = (e) => {
     let { sale: t } = e,
-      { eventModel: n } = te(t.clan_account_id, t.clan_event_gid),
-      r = d(p.LANGUAGE),
+      { eventModel: n } = u(t.clan_account_id, t.clan_event_gid),
+      r = d(x.LANGUAGE),
       i = c(n, r),
-      a = ne();
-    return (0, G.jsxs)(`div`, {
+      a = v();
+    return (0, K.jsxs)(`div`, {
       children: [
-        (0, G.jsx)(`div`, {
-          className: M,
+        (0, K.jsx)(`div`, {
+          className: j,
           children: `${t.name || t.url} - Score ${t.score.toFixed(3)}`,
         }),
         n &&
-          (0, G.jsx)(ee, {
+          (0, K.jsx)(l, {
             event: n,
-            section: le,
+            section: pe,
             language: r,
             bInGamepadUI: a,
             placeholderHeight: 300,
             promotedSaleEvent: i,
             nItemsToFeature: t.appids.length,
-            children: (0, G.jsx)(`div`, {
+            children: (0, K.jsx)(`div`, {
               className: `qaMMN0bGRU0-`,
-              children: t.appids.map((e) => (0, G.jsx)(K, { nAppID: e }, e)),
+              children: t.appids.map((e) => (0, K.jsx)(J, { nAppID: e }, e)),
             }),
           }),
       ],
     });
   },
-  fe = (e) =>
-    e.sale.kind === se
-      ? (0, G.jsx)(ue, { sale: e.sale })
-      : (0, G.jsx)(de, { sale: e.sale }),
-  pe = (e) => {
-    let [t, n] = C.useState(void 0),
-      [r, i] = C.useState(void 0);
+  ge = (e) =>
+    e.sale.kind === de
+      ? (0, K.jsx)(me, { sale: e.sale })
+      : (0, K.jsx)(he, { sale: e.sale }),
+  _e = (e) => {
+    let [t, n] = S.useState(void 0),
+      [r, i] = S.useState(void 0);
     return (
-      C.useEffect(() => {
+      S.useEffect(() => {
         (async () => {
           let t = {
             max_sales: 5,
@@ -277,8 +287,8 @@ var C = e(t()),
             include_creator_homes: 1,
           };
           try {
-            let e = await w.default.get(
-              `${p.STORE_BASE_URL}recommenderdemos/getcreatorsales`,
+            let e = await C.default.get(
+              `${x.STORE_BASE_URL}recommenderdemos/getcreatorsales`,
               { params: t, timeout: 1e4 },
             );
             (n(e.data.sales), i(e.data.error));
@@ -287,49 +297,133 @@ var C = e(t()),
           }
         })();
       }, [e.nAccountID]),
-      (0, G.jsxs)(`div`, {
-        className: A,
+      (0, K.jsxs)(`div`, {
+        className: k,
         children: [
-          (0, G.jsx)(`div`, {
+          (0, K.jsx)(`div`, {
+            className: A,
+            children: b(`#RecommenderDemos_CreatorSales`),
+          }),
+          (0, K.jsx)(`div`, {
             className: j,
-            children: _(`#RecommenderDemos_CreatorSales`),
+            children: b(`#RecommenderDemos_CreatorSales_Desc`),
           }),
-          (0, G.jsx)(`div`, {
-            className: M,
-            children: _(`#RecommenderDemos_CreatorSales_Desc`),
-          }),
-          r && (0, G.jsx)(`div`, { className: `CsfvVIa26qA-`, children: r }),
-          (0, G.jsx)(`div`, {
-            className: B,
-            children: t?.map((e) => (0, G.jsx)(fe, { sale: e }, e.url)),
+          r && (0, K.jsx)(`div`, { className: `CsfvVIa26qA-`, children: r }),
+          (0, K.jsx)(`div`, {
+            className: V,
+            children: t?.map((e) => (0, K.jsx)(ge, { sale: e }, e.url)),
           }),
         ],
       })
     );
   },
-  me = { no_scheduled: `1` },
-  Q = { no_scheduled: `1`, as_anon: `1` },
-  $ = (e) => {
-    let t = C.useMemo(
+  ve = { no_scheduled: `1` },
+  ye = { no_scheduled: `1`, as_anon: `1` },
+  Z = (e) => {
+    let t = S.useMemo(
       () =>
         e.nAccountID
           ? { ...e.switches, accountid: String(e.nAccountID) }
           : e.switches,
       [e.switches, e.nAccountID],
     );
-    return (0, G.jsxs)(`div`, {
-      className: A,
+    return (0, K.jsxs)(`div`, {
+      className: k,
       children: [
-        (0, G.jsx)(`div`, { className: j, children: e.strTitle }),
-        (0, G.jsx)(`div`, { className: M, children: e.strSubtitle }),
-        (0, G.jsx)(`div`, {
-          className: F,
-          children: (0, G.jsx)(b, { switches: t }),
+        (0, K.jsx)(`div`, { className: A, children: e.strTitle }),
+        (0, K.jsx)(`div`, { className: j, children: e.strSubtitle }),
+        (0, K.jsx)(`div`, {
+          className: P,
+          children: (0, K.jsx)(ne, { switches: t }),
         }),
+        e.children,
       ],
     });
+  };
+function be(e) {
+  let [t, n] = S.useState(void 0);
+  return (
+    S.useEffect(() => {
+      (n(void 0),
+        (async () => {
+          let t = { accountid: e };
+          try {
+            let e = await C.default.get(
+              `${x.STORE_BASE_URL}recommenderdemos/getrecommendeddiscounts`,
+              { params: t, timeout: 1e4 },
+            );
+            n(e.data);
+          } catch (e) {
+            console.error(`Error fetching data`, e);
+          }
+        })());
+    }, [e]),
+    t
+  );
+}
+function Q(e) {
+  return e.length ? e.reduce((e, t) => e + t.base_score, 0) / e.length : 0;
+}
+function $(e) {
+  let t = [`Country: ${e.country_code ?? ``}`],
+    n = [
+      [`Full`, e.full],
+      [`Mini`, e.mini],
+      [`Extra`, e.extra],
+    ];
+  for (let [e, r] of n)
+    (t.push(``, `${e} (score, reasons)`),
+      r?.forEach((e, n) =>
+        t.push(
+          `  ${n + 1}. ${e.name} (${e.appid})  ${e.score.toFixed(3)}  ${e.reasons.join(`, `)}`,
+        ),
+      ));
+  for (let n of e.reason_lists ?? [])
+    (t.push(
+      ``,
+      `${n.reason} reason list (base score), average ${Q(n.apps).toFixed(3)}`,
+    ),
+      n.apps.forEach((e, n) =>
+        t.push(
+          `  ${n + 1}. ${e.name} (${e.appid})  ${e.base_score.toFixed(3)}`,
+        ),
+      ));
+  return t.join(`
+`);
+}
+var xe = (e) => {
+    let { data: t } = e;
+    return t?.error
+      ? (0, K.jsx)(`div`, { className: j, children: t.error })
+      : t
+        ? (0, K.jsxs)(K.Fragment, {
+            children: [
+              (0, K.jsxs)(`details`, {
+                className: I,
+                children: [
+                  (0, K.jsx)(`summary`, {
+                    children: `Picks, with scores and reasons (before the carousel drops apps it can't draw and tops up from the reason lists)`,
+                  }),
+                  (0, K.jsx)(`pre`, { className: F, children: $(t) }),
+                ],
+              }),
+              (0, K.jsxs)(`details`, {
+                className: I,
+                children: [
+                  (0, K.jsx)(`summary`, {
+                    children: `Full response, with debug apps`,
+                  }),
+                  (0, K.jsx)(`pre`, {
+                    className: F,
+                    children: JSON.stringify(t.response, null, 2),
+                  }),
+                ],
+              }),
+            ],
+          })
+        : null;
   },
-  he = {
+  Se = {
     Wishlist: `#RecommenderDemos_DiscountReason_Wishlist`,
     FirstTimeOnSale: `#RecommenderDemos_DiscountReason_FirstTimeOnSale`,
     LargestDiscount: `#RecommenderDemos_DiscountReason_LargestDiscount`,
@@ -342,96 +436,93 @@ var C = e(t()),
     PopularInRegion: `#RecommenderDemos_DiscountReason_PopularInRegion`,
     JustUpdated: `#RecommenderDemos_DiscountReason_JustUpdated`,
   };
-function ge(e) {
-  let t = he[e];
-  return t ? _(t) : e;
+function Ce(e) {
+  let t = Se[e];
+  return t ? b(t) : e;
 }
-var _e = (e) => {
-    let [t, n] = C.useState(void 0),
-      [r, i] = C.useState(void 0);
-    return (
-      C.useEffect(() => {
-        (async () => {
-          let t = { accountid: e.nAccountID };
-          try {
-            let e = await w.default.get(
-              `${p.STORE_BASE_URL}recommenderdemos/getdiscountreasons`,
-              { params: t, timeout: 1e4 },
-            );
-            (n(e.data.reason_lists), i(e.data.error));
-          } catch (e) {
-            console.error(`Error fetching data`, e);
-          }
-        })();
-      }, [e.nAccountID]),
-      (0, G.jsxs)(`div`, {
-        className: A,
-        children: [
-          (0, G.jsx)(`div`, {
-            className: j,
-            children: _(`#RecommenderDemos_DiscountReasons`),
-          }),
-          (0, G.jsx)(`div`, {
-            className: M,
-            children: _(`#RecommenderDemos_DiscountReasons_Desc`),
-          }),
-          r && (0, G.jsx)(`div`, { className: `CsfvVIa26qA-`, children: r }),
-          t?.map((e) =>
-            (0, G.jsxs)(
-              `div`,
-              {
-                className: N,
-                children: [
-                  (0, G.jsx)(`div`, { className: P, children: ge(e.reason) }),
-                  (0, G.jsx)(X, {
-                    children: e.appids.map((e) =>
-                      (0, G.jsx)(K, { nAppID: e }, e),
+var we = (e) => {
+    let { data: t } = e;
+    return (0, K.jsxs)(`div`, {
+      className: k,
+      children: [
+        (0, K.jsx)(`div`, {
+          className: A,
+          children: b(`#RecommenderDemos_DiscountReasons`),
+        }),
+        (0, K.jsx)(`div`, {
+          className: j,
+          children: b(`#RecommenderDemos_DiscountReasons_Desc`),
+        }),
+        t?.error &&
+          (0, K.jsx)(`div`, { className: `CsfvVIa26qA-`, children: t.error }),
+        t?.reason_lists?.map((e) =>
+          (0, K.jsxs)(
+            `div`,
+            {
+              className: M,
+              children: [
+                (0, K.jsx)(`div`, {
+                  className: N,
+                  children: `${Ce(e.reason)} - Average score ${Q(e.apps).toFixed(3)}`,
+                }),
+                (0, K.jsx)(Y, {
+                  children: e.apps.map((e) =>
+                    (0, K.jsx)(
+                      J,
+                      {
+                        nAppID: e.appid,
+                        flScore: e.base_score,
+                        price: e.price,
+                        bIsFree: e.is_free,
+                      },
+                      e.appid,
                     ),
-                  }),
-                ],
-              },
-              e.reason,
-            ),
+                  ),
+                }),
+              ],
+            },
+            e.reason,
           ),
-        ],
-      })
-    );
+        ),
+      ],
+    });
   },
-  ve = () => {
-    let [e, t] = C.useState(!1),
-      [n, r] = C.useState(0),
-      [i, a] = C.useState(``),
-      [o, s] = C.useState(!0);
-    return re.logged_in
-      ? (0, G.jsx)(h, {
+  Te = () => {
+    let [e, t] = S.useState(!1),
+      [n, r] = S.useState(0),
+      [i, a] = S.useState(``),
+      [o, s] = S.useState(!0),
+      c = be(n);
+    return g.logged_in
+      ? (0, K.jsx)(h, {
           controller: `recommenderdemos`,
           method: `default`,
           feature: `capsule`,
-          children: (0, G.jsxs)(`div`, {
-            className: E,
+          children: (0, K.jsxs)(`div`, {
+            className: T,
             children: [
-              (0, G.jsx)(`div`, { className: T, children: `(Valve-Only)` }),
-              (0, G.jsxs)(`div`, {
-                className: D,
+              (0, K.jsx)(`div`, { className: w, children: `(Valve-Only)` }),
+              (0, K.jsxs)(`div`, {
+                className: E,
                 children: [
-                  (0, G.jsxs)(`div`, {
-                    className: O,
+                  (0, K.jsxs)(`div`, {
+                    className: D,
                     children: [
-                      (0, G.jsx)(`input`, {
+                      (0, K.jsx)(`input`, {
                         type: `text`,
                         value: i,
                         onChange: (e) => a(e.target.value),
                       }),
-                      (0, G.jsx)(v, {
-                        className: k,
+                      (0, K.jsx)(y, {
+                        className: O,
                         onClick: () => {
                           isNaN(parseInt(i)) || (t(!0), r(parseInt(i)));
                         },
                         children: `Use AccountID`,
                       }),
-                      (0, G.jsx)(v, {
+                      (0, K.jsx)(y, {
                         disabled: !e,
-                        className: k,
+                        className: O,
                         onClick: () => {
                           (t(!1), r(0), a(``));
                         },
@@ -440,129 +531,130 @@ var _e = (e) => {
                     ],
                   }),
                   e &&
-                    (0, G.jsxs)(`div`, {
+                    (0, K.jsxs)(`div`, {
                       className: `gh60-zeqs54-`,
                       children: [
-                        _(`#RecommenderDemos_OverrideAccountID`),
-                        (0, G.jsx)(`div`, {
+                        b(`#RecommenderDemos_OverrideAccountID`),
+                        (0, K.jsx)(`div`, {
                           className: `NXkGB7Y5tWc-`,
                           children: n,
                         }),
                       ],
                     }),
-                  (0, G.jsxs)(`div`, {
-                    className: I,
+                  (0, K.jsxs)(`div`, {
+                    className: L,
                     children: [
-                      (0, G.jsx)(`input`, {
+                      (0, K.jsx)(`input`, {
                         type: `checkbox`,
                         id: `exclude_owned_wishlisted`,
                         checked: o,
                         onChange: () => s(!o),
                       }),
-                      (0, G.jsx)(`label`, {
+                      (0, K.jsx)(`label`, {
                         htmlFor: `exclude_owned_wishlisted`,
-                        children: _(`#RecommenderDemos_Exclude`),
+                        children: b(`#RecommenderDemos_Exclude`),
                       }),
                     ],
                   }),
                 ],
               }),
-              (0, G.jsx)(Z, {
+              (0, K.jsx)(X, {
                 nAccountID: n,
                 bExclude: o,
                 strName: `WishlistsOneWeek`,
-                strTitle: _(`#RecommenderDemos_HotWishlists`),
-                strSubtitle: _(`#RecommenderDemos_HotWishlists_Desc`),
+                strTitle: b(`#RecommenderDemos_HotWishlists`),
+                strSubtitle: b(`#RecommenderDemos_HotWishlists_Desc`),
               }),
-              (0, G.jsx)(Z, {
+              (0, K.jsx)(X, {
                 nAccountID: n,
                 bExclude: o,
                 strName: `NextFestPopular`,
-                strTitle: _(`#RecommenderDemos_NextFestPopular`),
-                strSubtitle: _(`#RecommenderDemos_NextFestDesc`),
+                strTitle: b(`#RecommenderDemos_NextFestPopular`),
+                strSubtitle: b(`#RecommenderDemos_NextFestDesc`),
               }),
-              (0, G.jsx)(Z, {
+              (0, K.jsx)(X, {
                 nAccountID: n,
                 bExclude: o,
                 strName: `NextFestInversePopular`,
-                strTitle: _(`#RecommenderDemos_NextFestInversePopular`),
-                strSubtitle: _(`#RecommenderDemos_NextFestDesc`),
+                strTitle: b(`#RecommenderDemos_NextFestInversePopular`),
+                strSubtitle: b(`#RecommenderDemos_NextFestDesc`),
               }),
-              (0, G.jsx)(oe, { nAccountID: n, bExclude: o }),
-              (0, G.jsx)(pe, { nAccountID: n }),
-              (0, G.jsx)($, {
+              (0, K.jsx)(ue, { nAccountID: n, bExclude: o }),
+              (0, K.jsx)(_e, { nAccountID: n }),
+              (0, K.jsx)(Z, {
                 nAccountID: n,
-                switches: me,
-                strTitle: _(`#RecommenderDemos_DiscountsNoScheduled`),
-                strSubtitle: _(`#RecommenderDemos_DiscountsNoScheduled_Desc`),
+                switches: ve,
+                strTitle: b(`#RecommenderDemos_DiscountsNoScheduled`),
+                strSubtitle: b(`#RecommenderDemos_DiscountsNoScheduled_Desc`),
+                children: (0, K.jsx)(xe, { data: c }),
               }),
-              (0, G.jsx)($, {
-                switches: Q,
-                strTitle: _(`#RecommenderDemos_DiscountsAnonymous`),
-                strSubtitle: _(`#RecommenderDemos_DiscountsAnonymous_Desc`),
+              (0, K.jsx)(Z, {
+                switches: ye,
+                strTitle: b(`#RecommenderDemos_DiscountsAnonymous`),
+                strSubtitle: b(`#RecommenderDemos_DiscountsAnonymous_Desc`),
               }),
-              (0, G.jsx)(_e, { nAccountID: n }),
-              (0, G.jsx)(Z, {
+              (0, K.jsx)(we, { data: c }),
+              (0, K.jsx)(X, {
                 nAccountID: n,
                 bExclude: o,
                 strName: `RecAllTime`,
-                strTitle: _(`#RecommenderDemos_RecAllTime`),
-                strSubtitle: _(`#RecommenderDemos_Rec_Desc`),
+                strTitle: b(`#RecommenderDemos_RecAllTime`),
+                strSubtitle: b(`#RecommenderDemos_Rec_Desc`),
               }),
-              (0, G.jsx)(Z, {
+              (0, K.jsx)(X, {
                 nAccountID: n,
                 bExclude: o,
                 strName: `RecFiveYear`,
-                strTitle: _(`#RecommenderDemos_RecFiveYear`),
-                strSubtitle: _(`#RecommenderDemos_Rec_Desc`),
+                strTitle: b(`#RecommenderDemos_RecFiveYear`),
+                strSubtitle: b(`#RecommenderDemos_Rec_Desc`),
               }),
-              (0, G.jsx)(Z, {
+              (0, K.jsx)(X, {
                 nAccountID: n,
                 bExclude: o,
                 strName: `RecTwoYear`,
-                strTitle: _(`#RecommenderDemos_RecTwoYear`),
-                strSubtitle: _(`#RecommenderDemos_Rec_Desc`),
+                strTitle: b(`#RecommenderDemos_RecTwoYear`),
+                strSubtitle: b(`#RecommenderDemos_Rec_Desc`),
               }),
-              (0, G.jsx)(Z, {
+              (0, K.jsx)(X, {
                 nAccountID: n,
                 bExclude: o,
                 strName: `RecOneYear`,
-                strTitle: _(`#RecommenderDemos_RecOneYear`),
-                strSubtitle: _(`#RecommenderDemos_Rec_Desc`),
+                strTitle: b(`#RecommenderDemos_RecOneYear`),
+                strSubtitle: b(`#RecommenderDemos_Rec_Desc`),
               }),
-              (0, G.jsx)(Z, {
+              (0, K.jsx)(X, {
                 nAccountID: n,
                 bExclude: o,
                 strName: `RecSixMonths`,
-                strTitle: _(`#RecommenderDemos_RecSixMonths`),
-                strSubtitle: _(`#RecommenderDemos_Rec_Desc`),
+                strTitle: b(`#RecommenderDemos_RecSixMonths`),
+                strSubtitle: b(`#RecommenderDemos_Rec_Desc`),
               }),
-              (0, G.jsx)(Z, {
+              (0, K.jsx)(X, {
                 nAccountID: n,
                 bExclude: o,
                 strName: `RecEmbedding`,
-                strTitle: _(`#RecommenderDemos_RecEmbedding`),
+                strTitle: b(`#RecommenderDemos_RecEmbedding`),
                 strSubtitle: ``,
               }),
             ],
           }),
         })
-      : (0, G.jsx)(`div`, {
+      : (0, K.jsx)(`div`, {
           className: void 0,
-          children: (0, G.jsxs)(`div`, {
+          children: (0, K.jsxs)(`div`, {
             className: void 0,
             children: [
-              (0, G.jsx)(`div`, {
+              (0, K.jsx)(`div`, {
                 className: void 0,
-                children: _(`#LoginText`),
+                children: b(`#LoginText`),
               }),
-              (0, G.jsx)(`div`, {
+              (0, K.jsx)(`div`, {
                 className: f(`btn_green_white_innerfade`, ` btn_medium`),
-                onClick: S,
-                children: (0, G.jsx)(`span`, { children: _(`#LoginButton`) }),
+                onClick: ie,
+                children: (0, K.jsx)(`span`, { children: b(`#LoginButton`) }),
               }),
             ],
           }),
         });
   };
-export { ve as default };
+export { Te as default };

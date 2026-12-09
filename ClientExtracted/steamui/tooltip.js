@@ -22,7 +22,7 @@ import {
 } from "./chunk~3126832f23.js?contenthash=B40GC_DU";
 import { t as b } from "./chunk~7f38fefeac.js?contenthash=B2NENpWg";
 import { t as x } from "./chunk~9302435e81.js?contenthash=DpC9ZrAj";
-import { rt as S } from "./library.js?contenthash=BB-VKQKg";
+import { rt as S } from "./library.js?contenthash=D-hiFXAo";
 import { t as C } from "./chunk~103fa94b69.js?contenthash=jEOtRBMw";
 function w() {
   return !1;
@@ -1845,7 +1845,8 @@ var Nt = new C(`FocusNavigationMovement`),
         this.m_bMounted &&
           e.BFocusWithin() &&
           (d(
-            !this.m_ActiveChild && this.BFocusWithin(),
+            (!this.m_ActiveChild || this.m_ActiveChild == e) &&
+              this.BFocusWithin(),
             `Invalid focus state in AddChild`,
           ),
           this.SetActiveChild(this.m_rgChildren.length - 1)));

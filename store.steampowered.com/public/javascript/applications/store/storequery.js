@@ -4,15 +4,15 @@
 import { o as e } from "./chunk~f025431ab0.js";
 import { It as t, dt as n, ot as r } from "./chunk~01cfc309bf.js";
 import {
-  Au as i,
-  Cy as a,
-  Nx as o,
-  _y as s,
-  au as c,
-  ku as l,
-  pS as u,
-  xy as d,
-  yy as f,
+  Du as i,
+  Eu as a,
+  Sy as o,
+  by as s,
+  hy as c,
+  kx as l,
+  lS as u,
+  nu as d,
+  vy as f,
 } from "./main.js";
 var p = e(t()),
   m = n(),
@@ -25,10 +25,10 @@ function _(e) {
 }
 var v = `StoreQueryStore`;
 function y(e, t, n, i) {
-  let o = g(),
-    s = a();
-  o || u(!1, `useStoreQuery called outside of a <StoreQueryRoot>`);
-  let c = o.defaultOptions,
+  let a = g(),
+    s = o();
+  a || u(!1, `useStoreQuery called outside of a <StoreQueryRoot>`);
+  let c = a.defaultOptions,
     l = p.useMemo(() => {
       let e = [];
       return (
@@ -53,17 +53,17 @@ function y(e, t, n, i) {
     })
   );
 }
-async function b(e, t, n, r, a) {
-  let c = o.Init(f);
-  (l(c),
-    r && i(c, r),
-    a && c.Body().set_override_country_code(a),
-    c.Body().set_query(s.fromObject(n)),
-    c.Body().set_query_name(t));
-  let u = await d.Query(e, c);
-  if (u.GetEResult() != 1)
-    throw `Error executing StoreQuery "${t}", EResult: ${u.GetEResult()}`;
-  return new x(u, r);
+async function b(e, t, n, r, o) {
+  let u = l.Init(f);
+  (a(u),
+    r && i(u, r),
+    o && u.Body().set_override_country_code(o),
+    u.Body().set_query(c.fromObject(n)),
+    u.Body().set_query_name(t));
+  let d = await s.Query(e, u);
+  if (d.GetEResult() != 1)
+    throw `Error executing StoreQuery "${t}", EResult: ${d.GetEResult()}`;
+  return new x(d, r);
 }
 var x = class {
   m_Items = void 0;
@@ -93,7 +93,7 @@ var x = class {
       ((this.m_rgItemIDs = n.map((e) => e.toObject())), e.Body().store_items())
     )
       for (let n of e.Body().store_items()) {
-        let e = c.Get().ReadItem(n, t);
+        let e = d.Get().ReadItem(n, t);
         e && this.m_Items.push(e);
       }
     this.m_metadata = e.Body().metadata().toObject();

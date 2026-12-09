@@ -2,19 +2,19 @@
  ****/
 
 import "./chunk~f025431ab0.js";
-import { Ct as e, It as t, st as n, wt as r } from "./chunk~01cfc309bf.js";
+import { Et as e, Rt as t, Tt as n, lt as r } from "./chunk~01cfc309bf.js";
 import { ii as i, zr as a } from "./main.js";
 import { n as o, t as s } from "./chunk~eb66d0e2b2.js";
 t();
-var c = n(),
+var c = r(),
   l = {
     Dashboard: (e) => `/questions/${e}/dashboard`,
     FullPageView: (e, t) => `/questions/${e}/view/${t}`,
   };
 function u(t) {
-  return (0, c.jsxs)(r, {
+  return (0, c.jsxs)(e, {
     children: [
-      (0, c.jsx)(e, {
+      (0, c.jsx)(n, {
         path: l.Dashboard(`:vanity_str`),
         render: (e) =>
           (0, c.jsx)(i, {
@@ -26,7 +26,7 @@ function u(t) {
             },
           }),
       }),
-      (0, c.jsx)(e, {
+      (0, c.jsx)(n, {
         path: l.FullPageView(`:vanity_str`, `:session_gid`),
         render: (e) =>
           (0, c.jsx)(i, {
@@ -38,7 +38,7 @@ function u(t) {
             },
           }),
       }),
-      (0, c.jsx)(e, { component: a }),
+      (0, c.jsx)(n, { component: a }),
     ],
   });
 }

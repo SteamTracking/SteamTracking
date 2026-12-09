@@ -2,7 +2,7 @@
  ****/
 
 import { o as e } from "./chunk~f025431ab0.js";
-import { E as t, It as n, ot as r, st as i } from "./chunk~01cfc309bf.js";
+import { E as t, Rt as n, ct as r, lt as i } from "./chunk~01cfc309bf.js";
 import { t as a } from "./chunk~5412a9f1de.js";
 import { c as o, l as s, n as c, t as l } from "./chunk~1e67c3e4e4.js";
 import { i as u, n as d, r as f, t as p } from "./chunk~0f9e58b0a5.js";
@@ -28,10 +28,8 @@ function A(e) {
   return !!e && e !== 3;
 }
 function j(e) {
-  if (e.subject_type !== 3) return !1;
-  let t = e.coordinates?.ugc_content_type === 16;
-  return !!e.reports?.some(
-    (e) => e.report_reason === 70 || (t && e.report_reason === 16),
+  return (
+    e.subject_type === 3 && !!e.reports?.some((e) => e.report_reason === 70)
   );
 }
 function M(e) {

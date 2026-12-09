@@ -14,18 +14,18 @@ import {
   Cu as u,
   Mu as d,
   Zs as f,
-  ad as p,
-  ml as m,
+  ml as p,
+  od as m,
   pl as h,
   ws as ee,
-} from "./chunk~6780060d19.js?contenthash=DY1KwpyA";
+} from "./chunk~6780060d19.js?contenthash=BYNUKqnG";
 import { t as g } from "./chunk~7f38fefeac.js?contenthash=B2NENpWg";
 import {
   Cr as _,
   ur as v,
   yt as te,
-} from "./chunk~1fa4b8f2ff.js?contenthash=CZbZFeUg";
-import { a as y } from "./chunk~fac4c69429.js?contenthash=6PIMSVfL";
+} from "./chunk~1fa4b8f2ff.js?contenthash=DfKJIvF2";
+import { a as y } from "./chunk~fac4c69429.js?contenthash=Cwp7tNin";
 import {
   On as ne,
   Tr as b,
@@ -41,27 +41,27 @@ import {
   p as w,
   v as T,
   yn as E,
-} from "./chunk~6b8ddcaac8.js?contenthash=ghTqZieM";
+} from "./chunk~6b8ddcaac8.js?contenthash=BIUhPHmC";
 import {
   A as le,
   C as ue,
   b as de,
   x as fe,
-} from "./chunk~cbbb6ae37c.js?contenthash=ehHkdWfI";
+} from "./chunk~cbbb6ae37c.js?contenthash=CnIQAUjq";
 import { t as pe } from "./chunk~9302435e81.js?contenthash=DpC9ZrAj";
 import "./chunk~6efc40bd45.js?contenthash=BD8MmAIt";
 import { t as me } from "./chunk~25a6634263.js?contenthash=DFHxRlLQ";
-import { C as he, Q as ge, rt as D } from "./library.js?contenthash=BB-VKQKg";
-import { t as O } from "./chunk~10c934b72c.js?contenthash=DfgTbTwA";
+import { C as he, Q as ge, rt as D } from "./library.js?contenthash=D-hiFXAo";
+import { t as O } from "./chunk~10c934b72c.js?contenthash=DG8Ocr8s";
 import {
   A as _e,
   n as k,
   t as A,
-} from "./chunk~b0b4327181.js?contenthash=plcON8bY";
-import { j } from "./chunk~a19d1add1e.js?contenthash=CasPS3Le";
-import { s as M } from "./chunk~b980797e15.js?contenthash=BngbDoL4";
-import { t as N } from "./chunk~a7c5e71e12.js?contenthash=oXN0fkuB";
-import "./chunk~8681f5c764.js?contenthash=Cp5lgvij";
+} from "./chunk~b0b4327181.js?contenthash=BcgdfvKy";
+import { j } from "./chunk~a19d1add1e.js?contenthash=039Sg59j";
+import { s as M } from "./chunk~b980797e15.js?contenthash=Cz3yWhqS";
+import { t as N } from "./chunk~a7c5e71e12.js?contenthash=DEypEWdY";
+import "./chunk~8681f5c764.js?contenthash=BaUzzwL7";
 import {
   A as P,
   f as F,
@@ -70,14 +70,14 @@ import {
   m as L,
   p as ye,
   r as be,
-} from "./chunk~967b42dac9.js?contenthash=ai3ZPDYP";
-import { n as R } from "./chunk~7b4b9eb713.js?contenthash=C26Rj8fj";
+} from "./chunk~967b42dac9.js?contenthash=BX4su5zE";
+import { n as R } from "./chunk~7b4b9eb713.js?contenthash=BJxUjs12";
 import {
   n as xe,
   r as Se,
   t as Ce,
 } from "./chunk~56e6a40e9e.js?contenthash=DGaEvP8i";
-import { n as we } from "./chunk~eee3bbd4cd.js?contenthash=SjRf3FQy";
+import { n as we } from "./chunk~eee3bbd4cd.js?contenthash=BrDS60og";
 import {
   At as z,
   Mt as Te,
@@ -86,7 +86,7 @@ import {
   jt as De,
   kt as Oe,
   vn as V,
-} from "./chunk~5ad53110ba.js?contenthash=DXSWnBbW";
+} from "./chunk~5ad53110ba.js?contenthash=BBbsLIpJ";
 var ke = 1004,
   Ae = 1005,
   je = 1006,
@@ -96,7 +96,7 @@ var ke = 1004,
   Ne = `l3NO7dsjryo-`,
   Pe = `gxhjub7-6JQ-`,
   W = pe(),
-  Fe = p((e) => {
+  Fe = m((e) => {
     let { appid: t } = e,
       n = ae(),
       r = (0, H.useRef)({ include_assets: !0, include_release: !0 }),
@@ -203,7 +203,7 @@ var Ie = `58px`,
   vt = `_6NUM7GMUXrI-`,
   yt = `eWHilAZFWEA-`,
   bt = `yzeJT1XucOE-`,
-  xt = p((e) => {
+  xt = m((e) => {
     let { event: t } = e,
       n = t.clanSteamID.GetAccountID(),
       r = !t || !t.jsondata || !t.jsondata.broadcast_item_drops_enabled,
@@ -659,7 +659,7 @@ var Y = class extends H.Component {
   l([n], Y.prototype, `OnShrinkTransitionEnd`, null),
   l([n], Y.prototype, `onStreamSelect`, null),
   l([n], Y.prototype, `PlayNextNonVOD`, null),
-  (Y = l([p], Y)));
+  (Y = l([m], Y)));
 var X = class extends H.Component {
   m_iVideoContainerRef = H.createRef();
   constructor(e) {
@@ -828,7 +828,7 @@ var Z = class extends H.Component {
               (0, W.jsxs)(`div`, {
                 className: `ZfSk6AxA-Tw-`,
                 children: [
-                  (0, W.jsx)(m, {}),
+                  (0, W.jsx)(p, {}),
                   (0, W.jsx)(`a`, {
                     href: `#`,
                     className: void 0,
@@ -873,7 +873,7 @@ var Z = class extends H.Component {
 };
 (l([n], Z.prototype, `OnToggleChat`, null),
   l([n], Z.prototype, `onWatchBroadcastPage`, null),
-  (Z = l([p], Z)));
+  (Z = l([m], Z)));
 var Q = class extends H.Component {
     render() {
       let e = this.props.ImgUrl;
@@ -890,7 +890,7 @@ var Q = class extends H.Component {
       });
     }
   },
-  $ = p((e) => {
+  $ = m((e) => {
     let { steamIDBroadcast: t } = e,
       n = O.GetOrCreateBroadcastInfo(t).m_nAppID;
     n = n == 7 ? 0 : n;

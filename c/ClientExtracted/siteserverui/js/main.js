@@ -49546,7 +49546,8 @@ var Logger = new CLog(`FocusNavigationMovement`),
         this.m_bMounted &&
           _.BFocusWithin() &&
           (AssertMsg(
-            !this.m_ActiveChild && this.BFocusWithin(),
+            (!this.m_ActiveChild || this.m_ActiveChild == _) &&
+              this.BFocusWithin(),
             `Invalid focus state in AddChild`,
           ),
           this.SetActiveChild(this.m_rgChildren.length - 1)));

@@ -32426,7 +32426,7 @@ Error generating stack: ` +
             _,
             0,
             -1,
-            [2, 3, 4, 6],
+            [2, 3, 4, 6, 8],
             null,
           ));
       }
@@ -32477,6 +32477,22 @@ Error generating stack: ` +
                 _: 7,
                 _: ReaderProto.readUint32,
                 _: WriterProto.writeUint32,
+              },
+              featured_creator_home_apps: {
+                _: 8,
+                _: StoreItem_BasicInfo_FeaturedCreatorHomeApp,
+                _: !0,
+                _: !0,
+              },
+              featured_creator_home_sort: {
+                _: 9,
+                _: ReaderProto.readEnum,
+                _: WriterProto.writeEnum,
+              },
+              featured_creator_home_first_app_reason: {
+                _: 10,
+                _: ReaderProto.readEnum,
+                _: WriterProto.writeEnum,
               },
             },
           }),
@@ -32589,6 +32605,79 @@ Error generating stack: ` +
       }
       getClassName() {
         return `StoreItem_BasicInfo_CreatorHomeLink`;
+      }
+    },
+    StoreItem_BasicInfo_FeaturedCreatorHomeApp = class _
+      extends import_google_protobuf.Message
+    {
+      static ImplementsStaticInterface() {}
+      constructor(_ = null) {
+        (super(),
+          _.prototype.appid || AddAccessors(_._()),
+          import_google_protobuf.Message.initialize(
+            this,
+            _,
+            0,
+            -1,
+            void 0,
+            null,
+          ));
+      }
+      static sm_m;
+      static sm_mbf;
+      static M() {
+        return (
+          (_.sm_m ||= {
+            proto: _,
+            fields: {
+              appid: {
+                _: 1,
+                _: ReaderProto.readUint32,
+                _: WriterProto.writeUint32,
+              },
+              creator_clan_account_id: {
+                _: 2,
+                _: ReaderProto.readUint32,
+                _: WriterProto.writeUint32,
+              },
+            },
+          }),
+          _.sm_m
+        );
+      }
+      static MBF() {
+        return ((_.sm_mbf ||= RemapMetadataByField(_._())), _.sm_mbf);
+      }
+      toObject(_ = !1) {
+        return _.toObject(_, this);
+      }
+      static toObject(_, _) {
+        return ToObject(_._(), _, _);
+      }
+      static fromObject(_) {
+        return FromObject(_._(), _);
+      }
+      static deserializeBinary(_) {
+        let _ = new import_google_protobuf.BinaryReader(_),
+          _ = new _();
+        return _.deserializeBinaryFromReader(_, _);
+      }
+      static deserializeBinaryFromReader(_, _) {
+        return DeserializeBinary(_.MBF(), _, _);
+      }
+      serializeBinary() {
+        var _ = new import_google_protobuf.BinaryWriter();
+        return (_.serializeBinaryToWriter(this, _), _.getResultBuffer());
+      }
+      static serializeBinaryToWriter(_, _) {
+        SerializeBinary(_._(), _, _);
+      }
+      serializeBase64String() {
+        var _ = new import_google_protobuf.BinaryWriter();
+        return (_.serializeBinaryToWriter(this, _), _.getResultBase64String());
+      }
+      getClassName() {
+        return `StoreItem_BasicInfo_FeaturedCreatorHomeApp`;
       }
     },
     StoreItem_Tag = class _ extends import_google_protobuf.Message {
@@ -34603,6 +34692,15 @@ Error generating stack: ` +
               dlc_for_purchase: {
                 _: 39,
                 _: StoreItem_ExtraDetails_DLCForPurchase,
+              },
+              public_branch_time_updated: {
+                _: 40,
+                _: ReaderProto.readUint32,
+                _: WriterProto.writeUint32,
+              },
+              master_sub: {
+                _: 41,
+                _: StoreItem_ExtraDetails_MasterSub,
               },
             },
           }),
@@ -36746,6 +36844,84 @@ Error generating stack: ` +
       }
       getClassName() {
         return `StoreItem_ExtraDetails_DLCForPurchase_Dependency`;
+      }
+    },
+    StoreItem_ExtraDetails_MasterSub = class _
+      extends import_google_protobuf.Message
+    {
+      static ImplementsStaticInterface() {}
+      constructor(_ = null) {
+        (super(),
+          _.prototype.has_purchase_option || AddAccessors(_._()),
+          import_google_protobuf.Message.initialize(
+            this,
+            _,
+            0,
+            -1,
+            void 0,
+            null,
+          ));
+      }
+      static sm_m;
+      static sm_mbf;
+      static M() {
+        return (
+          (_.sm_m ||= {
+            proto: _,
+            fields: {
+              has_purchase_option: {
+                _: 1,
+                _: ReaderProto.readBool,
+                _: WriterProto.writeBool,
+              },
+              more_info_page: {
+                _: 2,
+                _: ReaderProto.readString,
+                _: WriterProto.writeString,
+              },
+              badge_image: {
+                _: 3,
+                _: ReaderProto.readString,
+                _: WriterProto.writeString,
+              },
+            },
+          }),
+          _.sm_m
+        );
+      }
+      static MBF() {
+        return ((_.sm_mbf ||= RemapMetadataByField(_._())), _.sm_mbf);
+      }
+      toObject(_ = !1) {
+        return _.toObject(_, this);
+      }
+      static toObject(_, _) {
+        return ToObject(_._(), _, _);
+      }
+      static fromObject(_) {
+        return FromObject(_._(), _);
+      }
+      static deserializeBinary(_) {
+        let _ = new import_google_protobuf.BinaryReader(_),
+          _ = new _();
+        return _.deserializeBinaryFromReader(_, _);
+      }
+      static deserializeBinaryFromReader(_, _) {
+        return DeserializeBinary(_.MBF(), _, _);
+      }
+      serializeBinary() {
+        var _ = new import_google_protobuf.BinaryWriter();
+        return (_.serializeBinaryToWriter(this, _), _.getResultBuffer());
+      }
+      static serializeBinaryToWriter(_, _) {
+        SerializeBinary(_._(), _, _);
+      }
+      serializeBase64String() {
+        var _ = new import_google_protobuf.BinaryWriter();
+        return (_.serializeBinaryToWriter(this, _), _.getResultBase64String());
+      }
+      getClassName() {
+        return `StoreItem_ExtraDetails_MasterSub`;
       }
     },
     StoreItem_OptInRegistrationTags = class _
@@ -41906,7 +42082,8 @@ Error generating stack: ` +
           this.m_bMounted &&
             _.BFocusWithin() &&
             (AssertMsg(
-              !this.m_ActiveChild && this.BFocusWithin(),
+              (!this.m_ActiveChild || this.m_ActiveChild == _) &&
+                this.BFocusWithin(),
               `Invalid focus state in AddChild`,
             ),
             this.SetActiveChild(this.m_rgChildren.length - 1)));
@@ -46780,16 +46957,18 @@ Error generating stack: ` +
     (0, import_react.useEffect)(
       () =>
         _
-          ? (_.current?.showPopover(),
+          ? (_.current?.matches(`:popover-open`) || _.current?.showPopover(),
             _(),
             _?.addEventListener(`scroll`, _),
             window.addEventListener(`scroll`, _),
             () => {
               (_?.removeEventListener(`scroll`, _),
-                window.addEventListener(`scroll`, _));
+                window.removeEventListener(`scroll`, _));
             })
           : (window.sessionStorage.getItem(`DEBUG_StickyContextMenus`) !=
-              `true` && _.current?.hidePopover(),
+              `true` &&
+              _.current?.matches(`:popover-open`) &&
+              _.current.hidePopover(),
             () => {}),
       [_, _, _],
     );
@@ -47070,7 +47249,7 @@ Error generating stack: ` +
       Header_Global_Resources: () => Header_Global_Resources$30,
       Header_Global_Resources_Discussions: () =>
         Header_Global_Resources_Discussions$30,
-      Header_Global_Resources_PCCafe: () => Header_Global_Resources_PCCafe$30,
+      Header_Global_Resources_PCCafe: () => Header_Global_Resources_PCCafe$29,
       Header_Global_Resources_VideoTutorials: () =>
         Header_Global_Resources_VideoTutorials$30,
       Header_Nav_AppsPackages: () => Header_Nav_AppsPackages$30,
@@ -47152,7 +47331,7 @@ Error generating stack: ` +
       Header_Nav_UsersPermissions_Groups: () =>
         Header_Nav_UsersPermissions_Groups$30,
       Header_Nav_UsersPermissions_Overview: () =>
-        Header_Nav_UsersPermissions_Overview$30,
+        Header_Nav_UsersPermissions_Overview$29,
       Header_Nav_UsersPermissions_Users: () =>
         Header_Nav_UsersPermissions_Users$30,
       Header_Nav_ViewDocumentation: () => Header_Nav_ViewDocumentation$30,
@@ -47165,7 +47344,7 @@ Error generating stack: ` +
       Header_Nav_WalletFunding_Usage: () => Header_Nav_WalletFunding_Usage$30,
       Header_Search_By_Appid: () => Header_Search_By_Appid$30,
       Steamworks_Logo_Label: () => Steamworks_Logo_Label$30,
-      change_partner_dialog_cancel: () => change_partner_dialog_cancel$30,
+      change_partner_dialog_cancel: () => change_partner_dialog_cancel$29,
       change_partner_dialog_desc_part1: () =>
         change_partner_dialog_desc_part1$30,
       change_partner_dialog_desc_part2: () =>
@@ -47194,7 +47373,7 @@ Error generating stack: ` +
     Header_Global_Documentation_Seeall$30,
     Header_Nav_DocumentationAdmin$30,
     Header_Global_Resources$30,
-    Header_Global_Resources_PCCafe$30,
+    Header_Global_Resources_PCCafe$29,
     Header_Global_Resources_Discussions$30,
     Header_Global_Resources_VideoTutorials$30,
     Header_Global_News$30,
@@ -47234,7 +47413,7 @@ Error generating stack: ` +
     Header_Nav_Tools_HealthChecks$30,
     Header_Nav_Tools_MeetSteam$30,
     Header_Nav_UsersPermissions$30,
-    Header_Nav_UsersPermissions_Overview$30,
+    Header_Nav_UsersPermissions_Overview$29,
     Header_Nav_UsersPermissions_CompanyDetails$30,
     Header_Nav_UsersPermissions_Applications$30,
     Header_Nav_UsersPermissions_Users$30,
@@ -47281,7 +47460,7 @@ Error generating stack: ` +
     change_partner_dialog_desc_part2$30,
     change_partner_dialog_desc_part3$30,
     change_partner_dialog_submit$29,
-    change_partner_dialog_cancel$30,
+    change_partner_dialog_cancel$29,
     AppType_TitleCase_Advertising$30,
     AppType_TitleCase_Game$30,
     AppType_TitleCase_Application$30,
@@ -47316,7 +47495,7 @@ Error generating stack: ` +
         (Header_Global_Documentation_Seeall$30 = `عرض الكل`),
         (Header_Nav_DocumentationAdmin$30 = `أدوات الإدارة`),
         (Header_Global_Resources$30 = `الموارد`),
-        (Header_Global_Resources_PCCafe$30 = `برنامج تشغيل Steam PC Café`),
+        (Header_Global_Resources_PCCafe$29 = `برنامج تشغيل Steam PC Café`),
         (Header_Global_Resources_Discussions$30 = `مناقشات Steamworks`),
         (Header_Global_Resources_VideoTutorials$30 = `فيديوهات Steamworks التعليمية`),
         (Header_Global_News$30 = `الأخبار والتحديثات`),
@@ -47356,7 +47535,7 @@ Error generating stack: ` +
         (Header_Nav_Tools_HealthChecks$30 = `الإجراءات الموصى بها للفهرس`),
         (Header_Nav_Tools_MeetSteam$30 = `لقاء فريق Steam في المؤتمرات المتخصصة`),
         (Header_Nav_UsersPermissions$30 = `المستخدمون والصلاحيات`),
-        (Header_Nav_UsersPermissions_Overview$30 = `نظرة عامة`),
+        (Header_Nav_UsersPermissions_Overview$29 = `نظرة عامة`),
         (Header_Nav_UsersPermissions_CompanyDetails$30 = `تفاصيل الشركة`),
         (Header_Nav_UsersPermissions_Applications$30 = `عرض التطبيقات`),
         (Header_Nav_UsersPermissions_Users$30 = `إدارة المستخدمين`),
@@ -47403,7 +47582,7 @@ Error generating stack: ` +
         (change_partner_dialog_desc_part2$30 = `تعتمد إمكانية الوصول إلى العديد من ميزات Steamworks على الصلاحيات الممنوحة لك داخل مؤسسة Steamworks المحددة حاليًا.`),
         (change_partner_dialog_desc_part3$30 = `يُرجى الاختيار من القائمة المنسدلة أدناه للتبديل:`),
         (change_partner_dialog_submit$29 = `تبديل`),
-        (change_partner_dialog_cancel$30 = `إلغاء`),
+        (change_partner_dialog_cancel$29 = `إلغاء`),
         (AppType_TitleCase_Advertising$30 = `العرض الترويجي`),
         (AppType_TitleCase_Game$30 = `لعبة`),
         (AppType_TitleCase_Application$30 = `تطبيق`),
@@ -47446,7 +47625,7 @@ Error generating stack: ` +
             Header_Global_Documentation_Seeall$30,
           Header_Nav_DocumentationAdmin: Header_Nav_DocumentationAdmin$30,
           Header_Global_Resources: Header_Global_Resources$30,
-          Header_Global_Resources_PCCafe: Header_Global_Resources_PCCafe$30,
+          Header_Global_Resources_PCCafe: Header_Global_Resources_PCCafe$29,
           Header_Global_Resources_Discussions:
             Header_Global_Resources_Discussions$30,
           Header_Global_Resources_VideoTutorials:
@@ -47498,7 +47677,7 @@ Error generating stack: ` +
           Header_Nav_Tools_MeetSteam: Header_Nav_Tools_MeetSteam$30,
           Header_Nav_UsersPermissions: Header_Nav_UsersPermissions$30,
           Header_Nav_UsersPermissions_Overview:
-            Header_Nav_UsersPermissions_Overview$30,
+            Header_Nav_UsersPermissions_Overview$29,
           Header_Nav_UsersPermissions_CompanyDetails:
             Header_Nav_UsersPermissions_CompanyDetails$30,
           Header_Nav_UsersPermissions_Applications:
@@ -47556,7 +47735,7 @@ Error generating stack: ` +
           change_partner_dialog_desc_part2: change_partner_dialog_desc_part2$30,
           change_partner_dialog_desc_part3: change_partner_dialog_desc_part3$30,
           change_partner_dialog_submit: change_partner_dialog_submit$29,
-          change_partner_dialog_cancel: change_partner_dialog_cancel$30,
+          change_partner_dialog_cancel: change_partner_dialog_cancel$29,
           AppType_TitleCase_Advertising: AppType_TitleCase_Advertising$30,
           AppType_TitleCase_Game: AppType_TitleCase_Game$30,
           AppType_TitleCase_Application: AppType_TitleCase_Application$30,
@@ -47629,7 +47808,7 @@ Error generating stack: ` +
       Header_Global_Resources: () => Header_Global_Resources$29,
       Header_Global_Resources_Discussions: () =>
         Header_Global_Resources_Discussions$29,
-      Header_Global_Resources_PCCafe: () => Header_Global_Resources_PCCafe$29,
+      Header_Global_Resources_PCCafe: () => Header_Global_Resources_PCCafe$28,
       Header_Global_Resources_VideoTutorials: () =>
         Header_Global_Resources_VideoTutorials$29,
       Header_Nav_AppsPackages: () => Header_Nav_AppsPackages$29,
@@ -47711,7 +47890,7 @@ Error generating stack: ` +
       Header_Nav_UsersPermissions_Groups: () =>
         Header_Nav_UsersPermissions_Groups$29,
       Header_Nav_UsersPermissions_Overview: () =>
-        Header_Nav_UsersPermissions_Overview$29,
+        Header_Nav_UsersPermissions_Overview$28,
       Header_Nav_UsersPermissions_Users: () =>
         Header_Nav_UsersPermissions_Users$29,
       Header_Nav_ViewDocumentation: () => Header_Nav_ViewDocumentation$29,
@@ -47724,7 +47903,7 @@ Error generating stack: ` +
       Header_Nav_WalletFunding_Usage: () => Header_Nav_WalletFunding_Usage$29,
       Header_Search_By_Appid: () => Header_Search_By_Appid$29,
       Steamworks_Logo_Label: () => Steamworks_Logo_Label$29,
-      change_partner_dialog_cancel: () => change_partner_dialog_cancel$29,
+      change_partner_dialog_cancel: () => change_partner_dialog_cancel$28,
       change_partner_dialog_desc_part1: () =>
         change_partner_dialog_desc_part1$29,
       change_partner_dialog_desc_part2: () =>
@@ -47753,7 +47932,7 @@ Error generating stack: ` +
     Header_Global_Documentation_Seeall$29,
     Header_Nav_DocumentationAdmin$29,
     Header_Global_Resources$29,
-    Header_Global_Resources_PCCafe$29,
+    Header_Global_Resources_PCCafe$28,
     Header_Global_Resources_Discussions$29,
     Header_Global_Resources_VideoTutorials$29,
     Header_Global_News$29,
@@ -47793,7 +47972,7 @@ Error generating stack: ` +
     Header_Nav_Tools_HealthChecks$29,
     Header_Nav_Tools_MeetSteam$29,
     Header_Nav_UsersPermissions$29,
-    Header_Nav_UsersPermissions_Overview$29,
+    Header_Nav_UsersPermissions_Overview$28,
     Header_Nav_UsersPermissions_CompanyDetails$29,
     Header_Nav_UsersPermissions_Applications$29,
     Header_Nav_UsersPermissions_Users$29,
@@ -47840,7 +48019,7 @@ Error generating stack: ` +
     change_partner_dialog_desc_part2$29,
     change_partner_dialog_desc_part3$29,
     change_partner_dialog_submit$28,
-    change_partner_dialog_cancel$29,
+    change_partner_dialog_cancel$28,
     AppType_TitleCase_Advertising$29,
     AppType_TitleCase_Game$29,
     AppType_TitleCase_Application$29,
@@ -47875,7 +48054,7 @@ Error generating stack: ` +
         (Header_Global_Documentation_Seeall$29 = `Ver tudo`),
         (Header_Nav_DocumentationAdmin$29 = `Ferramentas de administração`),
         (Header_Global_Resources$29 = `Recursos`),
-        (Header_Global_Resources_PCCafe$29 = `Programa de Cyber Cafés Steam`),
+        (Header_Global_Resources_PCCafe$28 = `Programa de Cyber Cafés Steam`),
         (Header_Global_Resources_Discussions$29 = `Discussões do Steamworks`),
         (Header_Global_Resources_VideoTutorials$29 = `Videotutoriais do Steamworks`),
         (Header_Global_News$29 = `Notícias e atualizações`),
@@ -47915,7 +48094,7 @@ Error generating stack: ` +
         (Header_Nav_Tools_HealthChecks$29 = `Ações recomendadas para o catálogo`),
         (Header_Nav_Tools_MeetSteam$29 = `Meet Steam em conferências da indústria`),
         (Header_Nav_UsersPermissions$29 = `Usuários e permissões`),
-        (Header_Nav_UsersPermissions_Overview$29 = `Visão geral`),
+        (Header_Nav_UsersPermissions_Overview$28 = `Visão geral`),
         (Header_Nav_UsersPermissions_CompanyDetails$29 = `Detalhes da empresa`),
         (Header_Nav_UsersPermissions_Applications$29 = `Ver aplicativos`),
         (Header_Nav_UsersPermissions_Users$29 = `Gerenciar usuários`),
@@ -47962,7 +48141,7 @@ Error generating stack: ` +
         (change_partner_dialog_desc_part2$29 = `Muitos recursos do Steamworks só podem ser acessados de acordo com as suas permissões na organização atualmente selecionada.`),
         (change_partner_dialog_desc_part3$29 = `Selecione abaixo para qual organização deseja alterar:`),
         (change_partner_dialog_submit$28 = `Trocar`),
-        (change_partner_dialog_cancel$29 = `Cancelar`),
+        (change_partner_dialog_cancel$28 = `Cancelar`),
         (AppType_TitleCase_Advertising$29 = `Promoção`),
         (AppType_TitleCase_Game$29 = `Jogo`),
         (AppType_TitleCase_Application$29 = `Aplicativo`),
@@ -48004,7 +48183,7 @@ Error generating stack: ` +
             Header_Global_Documentation_Seeall$29,
           Header_Nav_DocumentationAdmin: Header_Nav_DocumentationAdmin$29,
           Header_Global_Resources: Header_Global_Resources$29,
-          Header_Global_Resources_PCCafe: Header_Global_Resources_PCCafe$29,
+          Header_Global_Resources_PCCafe: Header_Global_Resources_PCCafe$28,
           Header_Global_Resources_Discussions:
             Header_Global_Resources_Discussions$29,
           Header_Global_Resources_VideoTutorials:
@@ -48056,7 +48235,7 @@ Error generating stack: ` +
           Header_Nav_Tools_MeetSteam: Header_Nav_Tools_MeetSteam$29,
           Header_Nav_UsersPermissions: Header_Nav_UsersPermissions$29,
           Header_Nav_UsersPermissions_Overview:
-            Header_Nav_UsersPermissions_Overview$29,
+            Header_Nav_UsersPermissions_Overview$28,
           Header_Nav_UsersPermissions_CompanyDetails:
             Header_Nav_UsersPermissions_CompanyDetails$29,
           Header_Nav_UsersPermissions_Applications:
@@ -48114,7 +48293,7 @@ Error generating stack: ` +
           change_partner_dialog_desc_part2: change_partner_dialog_desc_part2$29,
           change_partner_dialog_desc_part3: change_partner_dialog_desc_part3$29,
           change_partner_dialog_submit: change_partner_dialog_submit$28,
-          change_partner_dialog_cancel: change_partner_dialog_cancel$29,
+          change_partner_dialog_cancel: change_partner_dialog_cancel$28,
           AppType_TitleCase_Advertising: AppType_TitleCase_Advertising$29,
           AppType_TitleCase_Game: AppType_TitleCase_Game$29,
           AppType_TitleCase_Application: AppType_TitleCase_Application$29,
@@ -48187,7 +48366,7 @@ Error generating stack: ` +
       Header_Global_Resources: () => Header_Global_Resources$28,
       Header_Global_Resources_Discussions: () =>
         Header_Global_Resources_Discussions$28,
-      Header_Global_Resources_PCCafe: () => Header_Global_Resources_PCCafe$28,
+      Header_Global_Resources_PCCafe: () => Header_Global_Resources_PCCafe$27,
       Header_Global_Resources_VideoTutorials: () =>
         Header_Global_Resources_VideoTutorials$28,
       Header_Nav_AppsPackages: () => Header_Nav_AppsPackages$28,
@@ -48269,7 +48448,7 @@ Error generating stack: ` +
       Header_Nav_UsersPermissions_Groups: () =>
         Header_Nav_UsersPermissions_Groups$28,
       Header_Nav_UsersPermissions_Overview: () =>
-        Header_Nav_UsersPermissions_Overview$28,
+        Header_Nav_UsersPermissions_Overview$27,
       Header_Nav_UsersPermissions_Users: () =>
         Header_Nav_UsersPermissions_Users$28,
       Header_Nav_ViewDocumentation: () => Header_Nav_ViewDocumentation$28,
@@ -48282,7 +48461,7 @@ Error generating stack: ` +
       Header_Nav_WalletFunding_Usage: () => Header_Nav_WalletFunding_Usage$28,
       Header_Search_By_Appid: () => Header_Search_By_Appid$28,
       Steamworks_Logo_Label: () => Steamworks_Logo_Label$28,
-      change_partner_dialog_cancel: () => change_partner_dialog_cancel$28,
+      change_partner_dialog_cancel: () => change_partner_dialog_cancel$27,
       change_partner_dialog_desc_part1: () =>
         change_partner_dialog_desc_part1$28,
       change_partner_dialog_desc_part2: () =>
@@ -48311,7 +48490,7 @@ Error generating stack: ` +
     Header_Global_Documentation_Seeall$28,
     Header_Nav_DocumentationAdmin$28,
     Header_Global_Resources$28,
-    Header_Global_Resources_PCCafe$28,
+    Header_Global_Resources_PCCafe$27,
     Header_Global_Resources_Discussions$28,
     Header_Global_Resources_VideoTutorials$28,
     Header_Global_News$28,
@@ -48351,7 +48530,7 @@ Error generating stack: ` +
     Header_Nav_Tools_HealthChecks$28,
     Header_Nav_Tools_MeetSteam$28,
     Header_Nav_UsersPermissions$28,
-    Header_Nav_UsersPermissions_Overview$28,
+    Header_Nav_UsersPermissions_Overview$27,
     Header_Nav_UsersPermissions_CompanyDetails$28,
     Header_Nav_UsersPermissions_Applications$28,
     Header_Nav_UsersPermissions_Users$28,
@@ -48398,7 +48577,7 @@ Error generating stack: ` +
     change_partner_dialog_desc_part2$28,
     change_partner_dialog_desc_part3$28,
     change_partner_dialog_submit$27,
-    change_partner_dialog_cancel$28,
+    change_partner_dialog_cancel$27,
     AppType_TitleCase_Advertising$28,
     AppType_TitleCase_Game$28,
     AppType_TitleCase_Application$28,
@@ -48433,7 +48612,7 @@ Error generating stack: ` +
         (Header_Global_Documentation_Seeall$28 = `Вижте всички`),
         (Header_Nav_DocumentationAdmin$28 = `Административни инструменти`),
         (Header_Global_Resources$28 = `Ресурси`),
-        (Header_Global_Resources_PCCafe$28 = `Steam програмата за компютърни зали`),
+        (Header_Global_Resources_PCCafe$27 = `Steam програмата за компютърни зали`),
         (Header_Global_Resources_Discussions$28 = `Steamworks дискусии`),
         (Header_Global_Resources_VideoTutorials$28 = `Видео упътвания за Steamworks`),
         (Header_Global_News$28 = `Новини и обновления`),
@@ -48473,7 +48652,7 @@ Error generating stack: ` +
         (Header_Nav_Tools_HealthChecks$28 = `Препоръчани действия за каталога`),
         (Header_Nav_Tools_MeetSteam$28 = `Запознайте се със Steam на конференции за индустрията`),
         (Header_Nav_UsersPermissions$28 = `Потребители и правомощия`),
-        (Header_Nav_UsersPermissions_Overview$28 = `Обзор`),
+        (Header_Nav_UsersPermissions_Overview$27 = `Обзор`),
         (Header_Nav_UsersPermissions_CompanyDetails$28 = `Подробности за дружеството`),
         (Header_Nav_UsersPermissions_Applications$28 = `Преглед на приложенията`),
         (Header_Nav_UsersPermissions_Users$28 = `Управление на потребители`),
@@ -48520,7 +48699,7 @@ Error generating stack: ` +
         (change_partner_dialog_desc_part2$28 = `Много Steamworks характеристики са достъпни само спрямо правомощията Ви в понастоящем избраната Steamworks организация.`),
         (change_partner_dialog_desc_part3$28 = `Моля, изберете от падащото меню по-долу, за да я смените:`),
         (change_partner_dialog_submit$27 = `Switch`),
-        (change_partner_dialog_cancel$28 = `Отказ`),
+        (change_partner_dialog_cancel$27 = `Отказ`),
         (AppType_TitleCase_Advertising$28 = `Промоция`),
         (AppType_TitleCase_Game$28 = `Игра`),
         (AppType_TitleCase_Application$28 = `Приложение`),
@@ -48563,7 +48742,7 @@ Error generating stack: ` +
             Header_Global_Documentation_Seeall$28,
           Header_Nav_DocumentationAdmin: Header_Nav_DocumentationAdmin$28,
           Header_Global_Resources: Header_Global_Resources$28,
-          Header_Global_Resources_PCCafe: Header_Global_Resources_PCCafe$28,
+          Header_Global_Resources_PCCafe: Header_Global_Resources_PCCafe$27,
           Header_Global_Resources_Discussions:
             Header_Global_Resources_Discussions$28,
           Header_Global_Resources_VideoTutorials:
@@ -48615,7 +48794,7 @@ Error generating stack: ` +
           Header_Nav_Tools_MeetSteam: Header_Nav_Tools_MeetSteam$28,
           Header_Nav_UsersPermissions: Header_Nav_UsersPermissions$28,
           Header_Nav_UsersPermissions_Overview:
-            Header_Nav_UsersPermissions_Overview$28,
+            Header_Nav_UsersPermissions_Overview$27,
           Header_Nav_UsersPermissions_CompanyDetails:
             Header_Nav_UsersPermissions_CompanyDetails$28,
           Header_Nav_UsersPermissions_Applications:
@@ -48673,7 +48852,7 @@ Error generating stack: ` +
           change_partner_dialog_desc_part2: change_partner_dialog_desc_part2$28,
           change_partner_dialog_desc_part3: change_partner_dialog_desc_part3$28,
           change_partner_dialog_submit: change_partner_dialog_submit$27,
-          change_partner_dialog_cancel: change_partner_dialog_cancel$28,
+          change_partner_dialog_cancel: change_partner_dialog_cancel$27,
           AppType_TitleCase_Advertising: AppType_TitleCase_Advertising$28,
           AppType_TitleCase_Game: AppType_TitleCase_Game$28,
           AppType_TitleCase_Application: AppType_TitleCase_Application$28,
@@ -48746,7 +48925,7 @@ Error generating stack: ` +
       Header_Global_Resources: () => Header_Global_Resources$27,
       Header_Global_Resources_Discussions: () =>
         Header_Global_Resources_Discussions$27,
-      Header_Global_Resources_PCCafe: () => Header_Global_Resources_PCCafe$27,
+      Header_Global_Resources_PCCafe: () => Header_Global_Resources_PCCafe$26,
       Header_Global_Resources_VideoTutorials: () =>
         Header_Global_Resources_VideoTutorials$27,
       Header_Nav_AppsPackages: () => Header_Nav_AppsPackages$27,
@@ -48828,7 +49007,7 @@ Error generating stack: ` +
       Header_Nav_UsersPermissions_Groups: () =>
         Header_Nav_UsersPermissions_Groups$27,
       Header_Nav_UsersPermissions_Overview: () =>
-        Header_Nav_UsersPermissions_Overview$27,
+        Header_Nav_UsersPermissions_Overview$26,
       Header_Nav_UsersPermissions_Users: () =>
         Header_Nav_UsersPermissions_Users$27,
       Header_Nav_ViewDocumentation: () => Header_Nav_ViewDocumentation$27,
@@ -48841,7 +49020,7 @@ Error generating stack: ` +
       Header_Nav_WalletFunding_Usage: () => Header_Nav_WalletFunding_Usage$27,
       Header_Search_By_Appid: () => Header_Search_By_Appid$27,
       Steamworks_Logo_Label: () => Steamworks_Logo_Label$27,
-      change_partner_dialog_cancel: () => change_partner_dialog_cancel$27,
+      change_partner_dialog_cancel: () => change_partner_dialog_cancel$26,
       change_partner_dialog_desc_part1: () =>
         change_partner_dialog_desc_part1$27,
       change_partner_dialog_desc_part2: () =>
@@ -48870,7 +49049,7 @@ Error generating stack: ` +
     Header_Global_Documentation_Seeall$27,
     Header_Nav_DocumentationAdmin$27,
     Header_Global_Resources$27,
-    Header_Global_Resources_PCCafe$27,
+    Header_Global_Resources_PCCafe$26,
     Header_Global_Resources_Discussions$27,
     Header_Global_Resources_VideoTutorials$27,
     Header_Global_News$27,
@@ -48910,7 +49089,7 @@ Error generating stack: ` +
     Header_Nav_Tools_HealthChecks$27,
     Header_Nav_Tools_MeetSteam$27,
     Header_Nav_UsersPermissions$27,
-    Header_Nav_UsersPermissions_Overview$27,
+    Header_Nav_UsersPermissions_Overview$26,
     Header_Nav_UsersPermissions_CompanyDetails$27,
     Header_Nav_UsersPermissions_Applications$27,
     Header_Nav_UsersPermissions_Users$27,
@@ -48957,7 +49136,7 @@ Error generating stack: ` +
     change_partner_dialog_desc_part2$27,
     change_partner_dialog_desc_part3$27,
     change_partner_dialog_submit$26,
-    change_partner_dialog_cancel$27,
+    change_partner_dialog_cancel$26,
     AppType_TitleCase_Advertising$27,
     AppType_TitleCase_Game$27,
     AppType_TitleCase_Application$27,
@@ -48992,7 +49171,7 @@ Error generating stack: ` +
         (Header_Global_Documentation_Seeall$27 = `Zobrazit vše`),
         (Header_Nav_DocumentationAdmin$27 = `Nástroje správce`),
         (Header_Global_Resources$27 = `Zdroje`),
-        (Header_Global_Resources_PCCafe$27 = `Program Steam PC Café`),
+        (Header_Global_Resources_PCCafe$26 = `Program Steam PC Café`),
         (Header_Global_Resources_Discussions$27 = `Diskuze vývojářů`),
         (Header_Global_Resources_VideoTutorials$27 = `Video návody`),
         (Header_Global_News$27 = `Novinky a aktualizace`),
@@ -49032,7 +49211,7 @@ Error generating stack: ` +
         (Header_Nav_Tools_HealthChecks$27 = `Analýza doporučených akcí`),
         (Header_Nav_Tools_MeetSteam$27 = `Meet Steam – setkání na vývojářských konferencích`),
         (Header_Nav_UsersPermissions$27 = `Uživatelé a oprávnění`),
-        (Header_Nav_UsersPermissions_Overview$27 = `Přehled`),
+        (Header_Nav_UsersPermissions_Overview$26 = `Přehled`),
         (Header_Nav_UsersPermissions_CompanyDetails$27 = `Informace o společnosti`),
         (Header_Nav_UsersPermissions_Applications$27 = `Aplikace`),
         (Header_Nav_UsersPermissions_Users$27 = `Správa uživatelů`),
@@ -49079,7 +49258,7 @@ Error generating stack: ` +
         (change_partner_dialog_desc_part2$27 = `Dostupnost některých funkcí systému Steamworks nicméně závisí na Vašich oprávněních v rámci dané organizace.`),
         (change_partner_dialog_desc_part3$27 = `Níže tedy z rozbalovací nabídky vyberte požadovanou organizaci:`),
         (change_partner_dialog_submit$26 = `Změnit`),
-        (change_partner_dialog_cancel$27 = `Zrušit`),
+        (change_partner_dialog_cancel$26 = `Zrušit`),
         (AppType_TitleCase_Advertising$27 = `Propagační aplikace`),
         (AppType_TitleCase_Application$27 = `Aplikace`),
         (AppType_TitleCase_Tool$27 = `Nástroj`),
@@ -49120,7 +49299,7 @@ Error generating stack: ` +
             Header_Global_Documentation_Seeall$27,
           Header_Nav_DocumentationAdmin: Header_Nav_DocumentationAdmin$27,
           Header_Global_Resources: Header_Global_Resources$27,
-          Header_Global_Resources_PCCafe: Header_Global_Resources_PCCafe$27,
+          Header_Global_Resources_PCCafe: Header_Global_Resources_PCCafe$26,
           Header_Global_Resources_Discussions:
             Header_Global_Resources_Discussions$27,
           Header_Global_Resources_VideoTutorials:
@@ -49172,7 +49351,7 @@ Error generating stack: ` +
           Header_Nav_Tools_MeetSteam: Header_Nav_Tools_MeetSteam$27,
           Header_Nav_UsersPermissions: Header_Nav_UsersPermissions$27,
           Header_Nav_UsersPermissions_Overview:
-            Header_Nav_UsersPermissions_Overview$27,
+            Header_Nav_UsersPermissions_Overview$26,
           Header_Nav_UsersPermissions_CompanyDetails:
             Header_Nav_UsersPermissions_CompanyDetails$27,
           Header_Nav_UsersPermissions_Applications:
@@ -49230,7 +49409,7 @@ Error generating stack: ` +
           change_partner_dialog_desc_part2: change_partner_dialog_desc_part2$27,
           change_partner_dialog_desc_part3: change_partner_dialog_desc_part3$27,
           change_partner_dialog_submit: change_partner_dialog_submit$26,
-          change_partner_dialog_cancel: change_partner_dialog_cancel$27,
+          change_partner_dialog_cancel: change_partner_dialog_cancel$26,
           AppType_TitleCase_Advertising: AppType_TitleCase_Advertising$27,
           AppType_TitleCase_Game: `Hra`,
           AppType_TitleCase_Application: AppType_TitleCase_Application$27,
@@ -49303,7 +49482,7 @@ Error generating stack: ` +
       Header_Global_Resources: () => Header_Global_Resources$26,
       Header_Global_Resources_Discussions: () =>
         Header_Global_Resources_Discussions$26,
-      Header_Global_Resources_PCCafe: () => Header_Global_Resources_PCCafe$26,
+      Header_Global_Resources_PCCafe: () => Header_Global_Resources_PCCafe$25,
       Header_Global_Resources_VideoTutorials: () =>
         Header_Global_Resources_VideoTutorials$26,
       Header_Nav_AppsPackages: () => Header_Nav_AppsPackages$26,
@@ -49385,7 +49564,7 @@ Error generating stack: ` +
       Header_Nav_UsersPermissions_Groups: () =>
         Header_Nav_UsersPermissions_Groups$26,
       Header_Nav_UsersPermissions_Overview: () =>
-        Header_Nav_UsersPermissions_Overview$26,
+        Header_Nav_UsersPermissions_Overview$25,
       Header_Nav_UsersPermissions_Users: () =>
         Header_Nav_UsersPermissions_Users$26,
       Header_Nav_ViewDocumentation: () => Header_Nav_ViewDocumentation$26,
@@ -49398,7 +49577,7 @@ Error generating stack: ` +
       Header_Nav_WalletFunding_Usage: () => Header_Nav_WalletFunding_Usage$26,
       Header_Search_By_Appid: () => Header_Search_By_Appid$26,
       Steamworks_Logo_Label: () => Steamworks_Logo_Label$26,
-      change_partner_dialog_cancel: () => change_partner_dialog_cancel$26,
+      change_partner_dialog_cancel: () => change_partner_dialog_cancel$25,
       change_partner_dialog_desc_part1: () =>
         change_partner_dialog_desc_part1$26,
       change_partner_dialog_desc_part2: () =>
@@ -49427,7 +49606,7 @@ Error generating stack: ` +
     Header_Global_Documentation_Seeall$26,
     Header_Nav_DocumentationAdmin$26,
     Header_Global_Resources$26,
-    Header_Global_Resources_PCCafe$26,
+    Header_Global_Resources_PCCafe$25,
     Header_Global_Resources_Discussions$26,
     Header_Global_Resources_VideoTutorials$26,
     Header_Global_News$26,
@@ -49467,7 +49646,7 @@ Error generating stack: ` +
     Header_Nav_Tools_HealthChecks$26,
     Header_Nav_Tools_MeetSteam$26,
     Header_Nav_UsersPermissions$26,
-    Header_Nav_UsersPermissions_Overview$26,
+    Header_Nav_UsersPermissions_Overview$25,
     Header_Nav_UsersPermissions_CompanyDetails$26,
     Header_Nav_UsersPermissions_Applications$26,
     Header_Nav_UsersPermissions_Users$26,
@@ -49514,7 +49693,7 @@ Error generating stack: ` +
     change_partner_dialog_desc_part2$26,
     change_partner_dialog_desc_part3$26,
     change_partner_dialog_submit$25,
-    change_partner_dialog_cancel$26,
+    change_partner_dialog_cancel$25,
     AppType_TitleCase_Advertising$26,
     AppType_TitleCase_Game$26,
     AppType_TitleCase_Application$26,
@@ -49549,7 +49728,7 @@ Error generating stack: ` +
         (Header_Global_Documentation_Seeall$26 = `Se alle`),
         (Header_Nav_DocumentationAdmin$26 = `Administratorværktøjer`),
         (Header_Global_Resources$26 = `Resurser`),
-        (Header_Global_Resources_PCCafe$26 = `Steams program til PC-caféer`),
+        (Header_Global_Resources_PCCafe$25 = `Steams program til PC-caféer`),
         (Header_Global_Resources_Discussions$26 = `Steamworks-diskussioner`),
         (Header_Global_Resources_VideoTutorials$26 = `Steamworks-videointroduktioner`),
         (Header_Global_News$26 = `Nyheder og opdateringer`),
@@ -49589,7 +49768,7 @@ Error generating stack: ` +
         (Header_Nav_Tools_HealthChecks$26 = `Anbefalede handlinger`),
         (Header_Nav_Tools_MeetSteam$26 = `Meet Steam – branchekonferencer`),
         (Header_Nav_UsersPermissions$26 = `Brugere og tilladelser`),
-        (Header_Nav_UsersPermissions_Overview$26 = `Oversigt`),
+        (Header_Nav_UsersPermissions_Overview$25 = `Oversigt`),
         (Header_Nav_UsersPermissions_CompanyDetails$26 = `Firmaoplysninger`),
         (Header_Nav_UsersPermissions_Applications$26 = `Vis applikationer`),
         (Header_Nav_UsersPermissions_Users$26 = `Administrer brugere`),
@@ -49636,7 +49815,7 @@ Error generating stack: ` +
         (change_partner_dialog_desc_part2$26 = `Mange Steamworks-funktioner kan kun tilgås baseret på dine tilladelser i den nuværende valgte Steamworks-organisation.`),
         (change_partner_dialog_desc_part3$26 = `Vælg fra rullemenuen nedenfor, hvilken du vil skifte til:`),
         (change_partner_dialog_submit$25 = `Skift`),
-        (change_partner_dialog_cancel$26 = `Annuller`),
+        (change_partner_dialog_cancel$25 = `Annuller`),
         (AppType_TitleCase_Advertising$26 = `Kampagne`),
         (AppType_TitleCase_Game$26 = `Spil`),
         (AppType_TitleCase_Application$26 = `Applikation`),
@@ -49677,7 +49856,7 @@ Error generating stack: ` +
             Header_Global_Documentation_Seeall$26,
           Header_Nav_DocumentationAdmin: Header_Nav_DocumentationAdmin$26,
           Header_Global_Resources: Header_Global_Resources$26,
-          Header_Global_Resources_PCCafe: Header_Global_Resources_PCCafe$26,
+          Header_Global_Resources_PCCafe: Header_Global_Resources_PCCafe$25,
           Header_Global_Resources_Discussions:
             Header_Global_Resources_Discussions$26,
           Header_Global_Resources_VideoTutorials:
@@ -49729,7 +49908,7 @@ Error generating stack: ` +
           Header_Nav_Tools_MeetSteam: Header_Nav_Tools_MeetSteam$26,
           Header_Nav_UsersPermissions: Header_Nav_UsersPermissions$26,
           Header_Nav_UsersPermissions_Overview:
-            Header_Nav_UsersPermissions_Overview$26,
+            Header_Nav_UsersPermissions_Overview$25,
           Header_Nav_UsersPermissions_CompanyDetails:
             Header_Nav_UsersPermissions_CompanyDetails$26,
           Header_Nav_UsersPermissions_Applications:
@@ -49787,7 +49966,7 @@ Error generating stack: ` +
           change_partner_dialog_desc_part2: change_partner_dialog_desc_part2$26,
           change_partner_dialog_desc_part3: change_partner_dialog_desc_part3$26,
           change_partner_dialog_submit: change_partner_dialog_submit$25,
-          change_partner_dialog_cancel: change_partner_dialog_cancel$26,
+          change_partner_dialog_cancel: change_partner_dialog_cancel$25,
           AppType_TitleCase_Advertising: AppType_TitleCase_Advertising$26,
           AppType_TitleCase_Game: AppType_TitleCase_Game$26,
           AppType_TitleCase_Application: AppType_TitleCase_Application$26,
@@ -49860,7 +50039,7 @@ Error generating stack: ` +
       Header_Global_Resources: () => Header_Global_Resources$25,
       Header_Global_Resources_Discussions: () =>
         Header_Global_Resources_Discussions$25,
-      Header_Global_Resources_PCCafe: () => Header_Global_Resources_PCCafe$25,
+      Header_Global_Resources_PCCafe: () => Header_Global_Resources_PCCafe$24,
       Header_Global_Resources_VideoTutorials: () =>
         Header_Global_Resources_VideoTutorials$25,
       Header_Nav_AppsPackages: () => Header_Nav_AppsPackages$25,
@@ -49942,7 +50121,7 @@ Error generating stack: ` +
       Header_Nav_UsersPermissions_Groups: () =>
         Header_Nav_UsersPermissions_Groups$25,
       Header_Nav_UsersPermissions_Overview: () =>
-        Header_Nav_UsersPermissions_Overview$25,
+        Header_Nav_UsersPermissions_Overview$24,
       Header_Nav_UsersPermissions_Users: () =>
         Header_Nav_UsersPermissions_Users$25,
       Header_Nav_ViewDocumentation: () => Header_Nav_ViewDocumentation$25,
@@ -49955,7 +50134,7 @@ Error generating stack: ` +
       Header_Nav_WalletFunding_Usage: () => Header_Nav_WalletFunding_Usage$25,
       Header_Search_By_Appid: () => Header_Search_By_Appid$25,
       Steamworks_Logo_Label: () => Steamworks_Logo_Label$25,
-      change_partner_dialog_cancel: () => change_partner_dialog_cancel$25,
+      change_partner_dialog_cancel: () => change_partner_dialog_cancel$24,
       change_partner_dialog_desc_part1: () =>
         change_partner_dialog_desc_part1$25,
       change_partner_dialog_desc_part2: () =>
@@ -49984,7 +50163,7 @@ Error generating stack: ` +
     Header_Global_Documentation_Seeall$25,
     Header_Nav_DocumentationAdmin$25,
     Header_Global_Resources$25,
-    Header_Global_Resources_PCCafe$25,
+    Header_Global_Resources_PCCafe$24,
     Header_Global_Resources_Discussions$25,
     Header_Global_Resources_VideoTutorials$25,
     Header_Global_News$25,
@@ -50024,7 +50203,7 @@ Error generating stack: ` +
     Header_Nav_Tools_HealthChecks$25,
     Header_Nav_Tools_MeetSteam$25,
     Header_Nav_UsersPermissions$25,
-    Header_Nav_UsersPermissions_Overview$25,
+    Header_Nav_UsersPermissions_Overview$24,
     Header_Nav_UsersPermissions_CompanyDetails$25,
     Header_Nav_UsersPermissions_Applications$25,
     Header_Nav_UsersPermissions_Users$25,
@@ -50071,7 +50250,7 @@ Error generating stack: ` +
     change_partner_dialog_desc_part2$25,
     change_partner_dialog_desc_part3$25,
     change_partner_dialog_submit$24,
-    change_partner_dialog_cancel$25,
+    change_partner_dialog_cancel$24,
     AppType_TitleCase_Advertising$25,
     AppType_TitleCase_Game$25,
     AppType_TitleCase_Application$25,
@@ -50106,7 +50285,7 @@ Error generating stack: ` +
         (Header_Global_Documentation_Seeall$25 = `Alle weergeven`),
         (Header_Nav_DocumentationAdmin$25 = `Beheerderstools`),
         (Header_Global_Resources$25 = `Bronnen`),
-        (Header_Global_Resources_PCCafe$25 = `Steam-internetcaféprogramma`),
+        (Header_Global_Resources_PCCafe$24 = `Steam-internetcaféprogramma`),
         (Header_Global_Resources_Discussions$25 = `Steamworks-discussies`),
         (Header_Global_Resources_VideoTutorials$25 = `Steamworks-videotutorials`),
         (Header_Global_News$25 = `Nieuws en updates`),
@@ -50146,7 +50325,7 @@ Error generating stack: ` +
         (Header_Nav_Tools_HealthChecks$25 = `Aanbevolen handelingen voor catalogus`),
         (Header_Nav_Tools_MeetSteam$25 = `Meet Steam @ industrieconferenties`),
         (Header_Nav_UsersPermissions$25 = `Gebruikers en rechten`),
-        (Header_Nav_UsersPermissions_Overview$25 = `Overzicht`),
+        (Header_Nav_UsersPermissions_Overview$24 = `Overzicht`),
         (Header_Nav_UsersPermissions_CompanyDetails$25 = `Bedrijfsgegevens`),
         (Header_Nav_UsersPermissions_Applications$25 = `Applicaties weergeven`),
         (Header_Nav_UsersPermissions_Users$25 = `Gebruikers beheren`),
@@ -50193,7 +50372,7 @@ Error generating stack: ` +
         (change_partner_dialog_desc_part2$25 = `Veel Steamworks-functies zijn alleen toegankelijk als je daarvoor de benodigde rechten binnen de geselecteerde Steamworks-organisatie hebt.`),
         (change_partner_dialog_desc_part3$25 = `Via het keuzemenu hieronder kun je naar een andere organisatie wisselen:`),
         (change_partner_dialog_submit$24 = `Wisselen`),
-        (change_partner_dialog_cancel$25 = `Annuleren`),
+        (change_partner_dialog_cancel$24 = `Annuleren`),
         (AppType_TitleCase_Advertising$25 = `Promotie`),
         (AppType_TitleCase_Game$25 = `Spel`),
         (AppType_TitleCase_Application$25 = `Applicatie`),
@@ -50234,7 +50413,7 @@ Error generating stack: ` +
             Header_Global_Documentation_Seeall$25,
           Header_Nav_DocumentationAdmin: Header_Nav_DocumentationAdmin$25,
           Header_Global_Resources: Header_Global_Resources$25,
-          Header_Global_Resources_PCCafe: Header_Global_Resources_PCCafe$25,
+          Header_Global_Resources_PCCafe: Header_Global_Resources_PCCafe$24,
           Header_Global_Resources_Discussions:
             Header_Global_Resources_Discussions$25,
           Header_Global_Resources_VideoTutorials:
@@ -50286,7 +50465,7 @@ Error generating stack: ` +
           Header_Nav_Tools_MeetSteam: Header_Nav_Tools_MeetSteam$25,
           Header_Nav_UsersPermissions: Header_Nav_UsersPermissions$25,
           Header_Nav_UsersPermissions_Overview:
-            Header_Nav_UsersPermissions_Overview$25,
+            Header_Nav_UsersPermissions_Overview$24,
           Header_Nav_UsersPermissions_CompanyDetails:
             Header_Nav_UsersPermissions_CompanyDetails$25,
           Header_Nav_UsersPermissions_Applications:
@@ -50344,7 +50523,7 @@ Error generating stack: ` +
           change_partner_dialog_desc_part2: change_partner_dialog_desc_part2$25,
           change_partner_dialog_desc_part3: change_partner_dialog_desc_part3$25,
           change_partner_dialog_submit: change_partner_dialog_submit$24,
-          change_partner_dialog_cancel: change_partner_dialog_cancel$25,
+          change_partner_dialog_cancel: change_partner_dialog_cancel$24,
           AppType_TitleCase_Advertising: AppType_TitleCase_Advertising$25,
           AppType_TitleCase_Game: AppType_TitleCase_Game$25,
           AppType_TitleCase_Application: AppType_TitleCase_Application$25,
@@ -50417,7 +50596,7 @@ Error generating stack: ` +
       Header_Global_Resources: () => Header_Global_Resources$24,
       Header_Global_Resources_Discussions: () =>
         Header_Global_Resources_Discussions$24,
-      Header_Global_Resources_PCCafe: () => Header_Global_Resources_PCCafe$24,
+      Header_Global_Resources_PCCafe: () => Header_Global_Resources_PCCafe$23,
       Header_Global_Resources_VideoTutorials: () =>
         Header_Global_Resources_VideoTutorials$24,
       Header_Nav_AppsPackages: () => Header_Nav_AppsPackages$24,
@@ -50499,7 +50678,7 @@ Error generating stack: ` +
       Header_Nav_UsersPermissions_Groups: () =>
         Header_Nav_UsersPermissions_Groups$24,
       Header_Nav_UsersPermissions_Overview: () =>
-        Header_Nav_UsersPermissions_Overview$24,
+        Header_Nav_UsersPermissions_Overview$23,
       Header_Nav_UsersPermissions_Users: () =>
         Header_Nav_UsersPermissions_Users$24,
       Header_Nav_ViewDocumentation: () => Header_Nav_ViewDocumentation$24,
@@ -50512,7 +50691,7 @@ Error generating stack: ` +
       Header_Nav_WalletFunding_Usage: () => Header_Nav_WalletFunding_Usage$24,
       Header_Search_By_Appid: () => Header_Search_By_Appid$24,
       Steamworks_Logo_Label: () => Steamworks_Logo_Label$24,
-      change_partner_dialog_cancel: () => change_partner_dialog_cancel$24,
+      change_partner_dialog_cancel: () => change_partner_dialog_cancel$23,
       change_partner_dialog_desc_part1: () =>
         change_partner_dialog_desc_part1$24,
       change_partner_dialog_desc_part2: () =>
@@ -50541,7 +50720,7 @@ Error generating stack: ` +
     Header_Global_Documentation_Seeall$24,
     Header_Nav_DocumentationAdmin$24,
     Header_Global_Resources$24,
-    Header_Global_Resources_PCCafe$24,
+    Header_Global_Resources_PCCafe$23,
     Header_Global_Resources_Discussions$24,
     Header_Global_Resources_VideoTutorials$24,
     Header_Global_News$24,
@@ -50581,7 +50760,7 @@ Error generating stack: ` +
     Header_Nav_Tools_HealthChecks$24,
     Header_Nav_Tools_MeetSteam$24,
     Header_Nav_UsersPermissions$24,
-    Header_Nav_UsersPermissions_Overview$24,
+    Header_Nav_UsersPermissions_Overview$23,
     Header_Nav_UsersPermissions_CompanyDetails$24,
     Header_Nav_UsersPermissions_Applications$24,
     Header_Nav_UsersPermissions_Users$24,
@@ -50628,7 +50807,7 @@ Error generating stack: ` +
     change_partner_dialog_desc_part2$24,
     change_partner_dialog_desc_part3$24,
     change_partner_dialog_submit$23,
-    change_partner_dialog_cancel$24,
+    change_partner_dialog_cancel$23,
     AppType_TitleCase_Advertising$24,
     AppType_TitleCase_Game$24,
     AppType_TitleCase_Application$24,
@@ -50663,7 +50842,7 @@ Error generating stack: ` +
         (Header_Global_Documentation_Seeall$24 = `See all`),
         (Header_Nav_DocumentationAdmin$24 = `Admin Tools`),
         (Header_Global_Resources$24 = `Resources`),
-        (Header_Global_Resources_PCCafe$24 = `Steam PC Café Program`),
+        (Header_Global_Resources_PCCafe$23 = `Steam PC Café Program`),
         (Header_Global_Resources_Discussions$24 = `Steamworks Discussions`),
         (Header_Global_Resources_VideoTutorials$24 = `Steamworks Video Tutorials`),
         (Header_Global_News$24 = `News & Updates`),
@@ -50703,7 +50882,7 @@ Error generating stack: ` +
         (Header_Nav_Tools_HealthChecks$24 = `Catalog Recommended Actions`),
         (Header_Nav_Tools_MeetSteam$24 = `Meet Steam @ Industry Conferences`),
         (Header_Nav_UsersPermissions$24 = `Users & Permissions`),
-        (Header_Nav_UsersPermissions_Overview$24 = `Overview`),
+        (Header_Nav_UsersPermissions_Overview$23 = `Overview`),
         (Header_Nav_UsersPermissions_CompanyDetails$24 = `Company Details`),
         (Header_Nav_UsersPermissions_Applications$24 = `View Applications`),
         (Header_Nav_UsersPermissions_Users$24 = `Manage Users`),
@@ -50750,7 +50929,7 @@ Error generating stack: ` +
         (change_partner_dialog_desc_part2$24 = `Many Steamworks features are only accessible based on your permissions within the currently selected Steamworks organization.`),
         (change_partner_dialog_desc_part3$24 = `Please select from the drop-down below to switch:`),
         (change_partner_dialog_submit$23 = `Switch`),
-        (change_partner_dialog_cancel$24 = `Cancel`),
+        (change_partner_dialog_cancel$23 = `Cancel`),
         (AppType_TitleCase_Advertising$24 = `Promotion`),
         (AppType_TitleCase_Game$24 = `Game`),
         (AppType_TitleCase_Application$24 = `Application`),
@@ -50791,7 +50970,7 @@ Error generating stack: ` +
             Header_Global_Documentation_Seeall$24,
           Header_Nav_DocumentationAdmin: Header_Nav_DocumentationAdmin$24,
           Header_Global_Resources: Header_Global_Resources$24,
-          Header_Global_Resources_PCCafe: Header_Global_Resources_PCCafe$24,
+          Header_Global_Resources_PCCafe: Header_Global_Resources_PCCafe$23,
           Header_Global_Resources_Discussions:
             Header_Global_Resources_Discussions$24,
           Header_Global_Resources_VideoTutorials:
@@ -50843,7 +51022,7 @@ Error generating stack: ` +
           Header_Nav_Tools_MeetSteam: Header_Nav_Tools_MeetSteam$24,
           Header_Nav_UsersPermissions: Header_Nav_UsersPermissions$24,
           Header_Nav_UsersPermissions_Overview:
-            Header_Nav_UsersPermissions_Overview$24,
+            Header_Nav_UsersPermissions_Overview$23,
           Header_Nav_UsersPermissions_CompanyDetails:
             Header_Nav_UsersPermissions_CompanyDetails$24,
           Header_Nav_UsersPermissions_Applications:
@@ -50901,7 +51080,7 @@ Error generating stack: ` +
           change_partner_dialog_desc_part2: change_partner_dialog_desc_part2$24,
           change_partner_dialog_desc_part3: change_partner_dialog_desc_part3$24,
           change_partner_dialog_submit: change_partner_dialog_submit$23,
-          change_partner_dialog_cancel: change_partner_dialog_cancel$24,
+          change_partner_dialog_cancel: change_partner_dialog_cancel$23,
           AppType_TitleCase_Advertising: AppType_TitleCase_Advertising$24,
           AppType_TitleCase_Game: AppType_TitleCase_Game$24,
           AppType_TitleCase_Application: AppType_TitleCase_Application$24,
@@ -50974,7 +51153,7 @@ Error generating stack: ` +
       Header_Global_Resources: () => Header_Global_Resources$23,
       Header_Global_Resources_Discussions: () =>
         Header_Global_Resources_Discussions$23,
-      Header_Global_Resources_PCCafe: () => Header_Global_Resources_PCCafe$23,
+      Header_Global_Resources_PCCafe: () => Header_Global_Resources_PCCafe$22,
       Header_Global_Resources_VideoTutorials: () =>
         Header_Global_Resources_VideoTutorials$23,
       Header_Nav_AppsPackages: () => Header_Nav_AppsPackages$23,
@@ -51056,7 +51235,7 @@ Error generating stack: ` +
       Header_Nav_UsersPermissions_Groups: () =>
         Header_Nav_UsersPermissions_Groups$23,
       Header_Nav_UsersPermissions_Overview: () =>
-        Header_Nav_UsersPermissions_Overview$23,
+        Header_Nav_UsersPermissions_Overview$22,
       Header_Nav_UsersPermissions_Users: () =>
         Header_Nav_UsersPermissions_Users$23,
       Header_Nav_ViewDocumentation: () => Header_Nav_ViewDocumentation$23,
@@ -51069,7 +51248,7 @@ Error generating stack: ` +
       Header_Nav_WalletFunding_Usage: () => Header_Nav_WalletFunding_Usage$23,
       Header_Search_By_Appid: () => Header_Search_By_Appid$23,
       Steamworks_Logo_Label: () => Steamworks_Logo_Label$23,
-      change_partner_dialog_cancel: () => change_partner_dialog_cancel$23,
+      change_partner_dialog_cancel: () => change_partner_dialog_cancel$22,
       change_partner_dialog_desc_part1: () =>
         change_partner_dialog_desc_part1$23,
       change_partner_dialog_desc_part2: () =>
@@ -51098,7 +51277,7 @@ Error generating stack: ` +
     Header_Global_Documentation_Seeall$23,
     Header_Nav_DocumentationAdmin$23,
     Header_Global_Resources$23,
-    Header_Global_Resources_PCCafe$23,
+    Header_Global_Resources_PCCafe$22,
     Header_Global_Resources_Discussions$23,
     Header_Global_Resources_VideoTutorials$23,
     Header_Global_News$23,
@@ -51138,7 +51317,7 @@ Error generating stack: ` +
     Header_Nav_Tools_HealthChecks$23,
     Header_Nav_Tools_MeetSteam$23,
     Header_Nav_UsersPermissions$23,
-    Header_Nav_UsersPermissions_Overview$23,
+    Header_Nav_UsersPermissions_Overview$22,
     Header_Nav_UsersPermissions_CompanyDetails$23,
     Header_Nav_UsersPermissions_Applications$23,
     Header_Nav_UsersPermissions_Users$23,
@@ -51185,7 +51364,7 @@ Error generating stack: ` +
     change_partner_dialog_desc_part2$23,
     change_partner_dialog_desc_part3$23,
     change_partner_dialog_submit$22,
-    change_partner_dialog_cancel$23,
+    change_partner_dialog_cancel$22,
     AppType_TitleCase_Advertising$23,
     AppType_TitleCase_Game$23,
     AppType_TitleCase_Application$23,
@@ -51220,7 +51399,7 @@ Error generating stack: ` +
         (Header_Global_Documentation_Seeall$23 = `Näytä kaikki`),
         (Header_Nav_DocumentationAdmin$23 = `Ylläpitotyökalut`),
         (Header_Global_Resources$23 = `Resurssit`),
-        (Header_Global_Resources_PCCafe$23 = `Steam PC Café -ohjelma`),
+        (Header_Global_Resources_PCCafe$22 = `Steam PC Café -ohjelma`),
         (Header_Global_Resources_Discussions$23 = `Steamworks-keskustelut`),
         (Header_Global_Resources_VideoTutorials$23 = `Steamworksin videotutoriaalit`),
         (Header_Global_News$23 = `Uutiset ja päivitykset`),
@@ -51260,7 +51439,7 @@ Error generating stack: ` +
         (Header_Nav_Tools_HealthChecks$23 = `Valikoiman suositellut toiminnot`),
         (Header_Nav_Tools_MeetSteam$23 = `Meet Steam -kysely`),
         (Header_Nav_UsersPermissions$23 = `Käyttäjät ja käyttöoikeudet`),
-        (Header_Nav_UsersPermissions_Overview$23 = `Yleiskatsaus`),
+        (Header_Nav_UsersPermissions_Overview$22 = `Yleiskatsaus`),
         (Header_Nav_UsersPermissions_CompanyDetails$23 = `Yrityksen tiedot`),
         (Header_Nav_UsersPermissions_Applications$23 = `Näytä sovellukset`),
         (Header_Nav_UsersPermissions_Users$23 = `Käyttäjien hallinnointi`),
@@ -51307,7 +51486,7 @@ Error generating stack: ` +
         (change_partner_dialog_desc_part2$23 = `Monet Steamworksin ominaisuudet vaativat tiettyjä käyttöoikeuksia valitussa Steamworks-organisaatiossa.`),
         (change_partner_dialog_desc_part3$23 = `Tee valinta pudotusvalikosta suorittaaksesi vaihdon:`),
         (change_partner_dialog_submit$22 = `Vaihda`),
-        (change_partner_dialog_cancel$23 = `Peru`),
+        (change_partner_dialog_cancel$22 = `Peru`),
         (AppType_TitleCase_Advertising$23 = `Mainostus`),
         (AppType_TitleCase_Game$23 = `Peli`),
         (AppType_TitleCase_Application$23 = `Sovellus`),
@@ -51350,7 +51529,7 @@ Error generating stack: ` +
             Header_Global_Documentation_Seeall$23,
           Header_Nav_DocumentationAdmin: Header_Nav_DocumentationAdmin$23,
           Header_Global_Resources: Header_Global_Resources$23,
-          Header_Global_Resources_PCCafe: Header_Global_Resources_PCCafe$23,
+          Header_Global_Resources_PCCafe: Header_Global_Resources_PCCafe$22,
           Header_Global_Resources_Discussions:
             Header_Global_Resources_Discussions$23,
           Header_Global_Resources_VideoTutorials:
@@ -51402,7 +51581,7 @@ Error generating stack: ` +
           Header_Nav_Tools_MeetSteam: Header_Nav_Tools_MeetSteam$23,
           Header_Nav_UsersPermissions: Header_Nav_UsersPermissions$23,
           Header_Nav_UsersPermissions_Overview:
-            Header_Nav_UsersPermissions_Overview$23,
+            Header_Nav_UsersPermissions_Overview$22,
           Header_Nav_UsersPermissions_CompanyDetails:
             Header_Nav_UsersPermissions_CompanyDetails$23,
           Header_Nav_UsersPermissions_Applications:
@@ -51460,7 +51639,7 @@ Error generating stack: ` +
           change_partner_dialog_desc_part2: change_partner_dialog_desc_part2$23,
           change_partner_dialog_desc_part3: change_partner_dialog_desc_part3$23,
           change_partner_dialog_submit: change_partner_dialog_submit$22,
-          change_partner_dialog_cancel: change_partner_dialog_cancel$23,
+          change_partner_dialog_cancel: change_partner_dialog_cancel$22,
           AppType_TitleCase_Advertising: AppType_TitleCase_Advertising$23,
           AppType_TitleCase_Game: AppType_TitleCase_Game$23,
           AppType_TitleCase_Application: AppType_TitleCase_Application$23,
@@ -51533,7 +51712,7 @@ Error generating stack: ` +
       Header_Global_Resources: () => Header_Global_Resources$22,
       Header_Global_Resources_Discussions: () =>
         Header_Global_Resources_Discussions$22,
-      Header_Global_Resources_PCCafe: () => Header_Global_Resources_PCCafe$22,
+      Header_Global_Resources_PCCafe: () => Header_Global_Resources_PCCafe$21,
       Header_Global_Resources_VideoTutorials: () =>
         Header_Global_Resources_VideoTutorials$22,
       Header_Nav_AppsPackages: () => Header_Nav_AppsPackages$22,
@@ -51627,7 +51806,7 @@ Error generating stack: ` +
       Header_Nav_WalletFunding_Usage: () => Header_Nav_WalletFunding_Usage$22,
       Header_Search_By_Appid: () => Header_Search_By_Appid$22,
       Steamworks_Logo_Label: () => Steamworks_Logo_Label$22,
-      change_partner_dialog_cancel: () => change_partner_dialog_cancel$22,
+      change_partner_dialog_cancel: () => change_partner_dialog_cancel$21,
       change_partner_dialog_desc_part1: () =>
         change_partner_dialog_desc_part1$22,
       change_partner_dialog_desc_part2: () =>
@@ -51656,7 +51835,7 @@ Error generating stack: ` +
     Header_Global_Documentation_Seeall$22,
     Header_Nav_DocumentationAdmin$22,
     Header_Global_Resources$22,
-    Header_Global_Resources_PCCafe$22,
+    Header_Global_Resources_PCCafe$21,
     Header_Global_Resources_Discussions$22,
     Header_Global_Resources_VideoTutorials$22,
     Header_Global_News$22,
@@ -51696,7 +51875,7 @@ Error generating stack: ` +
     Header_Nav_Tools_HealthChecks$22,
     Header_Nav_Tools_MeetSteam$22,
     Header_Nav_UsersPermissions$22,
-    Header_Nav_UsersPermissions_Overview$22,
+    Header_Nav_UsersPermissions_Overview$21,
     Header_Nav_UsersPermissions_CompanyDetails$22,
     Header_Nav_UsersPermissions_Applications$22,
     Header_Nav_UsersPermissions_Users$22,
@@ -51743,7 +51922,7 @@ Error generating stack: ` +
     change_partner_dialog_desc_part2$22,
     change_partner_dialog_desc_part3$22,
     change_partner_dialog_submit$21,
-    change_partner_dialog_cancel$22,
+    change_partner_dialog_cancel$21,
     AppType_TitleCase_Advertising$22,
     AppType_TitleCase_Game$22,
     AppType_TitleCase_Application$22,
@@ -51778,7 +51957,7 @@ Error generating stack: ` +
         (Header_Global_Documentation_Seeall$22 = `Tout afficher`),
         (Header_Nav_DocumentationAdmin$22 = `Outils d'administration`),
         (Header_Global_Resources$22 = `Ressources`),
-        (Header_Global_Resources_PCCafe$22 = `Programme Steam PC Café`),
+        (Header_Global_Resources_PCCafe$21 = `Programme Steam PC Café`),
         (Header_Global_Resources_Discussions$22 = `Discussions Steamworks`),
         (Header_Global_Resources_VideoTutorials$22 = `Tutoriels vidéo Steamworks`),
         (Header_Global_News$22 = `Actualités et mises à jour`),
@@ -51864,7 +52043,7 @@ Error generating stack: ` +
         (change_partner_dialog_desc_part2$22 = `De nombreuses fonctionnalités Steamworks ne sont accessibles qu'en fonction de vos autorisations au sein de l'organisation Steamworks actuellement sélectionnée.`),
         (change_partner_dialog_desc_part3$22 = `Si vous désirez changer d'organisation, veuillez la sélectionner dans le menu déroulant ci-dessous\xA0:`),
         (change_partner_dialog_submit$21 = `Changer`),
-        (change_partner_dialog_cancel$22 = `Annuler`),
+        (change_partner_dialog_cancel$21 = `Annuler`),
         (AppType_TitleCase_Advertising$22 = `Promotion`),
         (AppType_TitleCase_Application$22 = `Application`),
         (AppType_TitleCase_Tool$22 = `Outil`),
@@ -51904,7 +52083,7 @@ Error generating stack: ` +
             Header_Global_Documentation_Seeall$22,
           Header_Nav_DocumentationAdmin: Header_Nav_DocumentationAdmin$22,
           Header_Global_Resources: Header_Global_Resources$22,
-          Header_Global_Resources_PCCafe: Header_Global_Resources_PCCafe$22,
+          Header_Global_Resources_PCCafe: Header_Global_Resources_PCCafe$21,
           Header_Global_Resources_Discussions:
             Header_Global_Resources_Discussions$22,
           Header_Global_Resources_VideoTutorials:
@@ -52013,7 +52192,7 @@ Error generating stack: ` +
           change_partner_dialog_desc_part2: change_partner_dialog_desc_part2$22,
           change_partner_dialog_desc_part3: change_partner_dialog_desc_part3$22,
           change_partner_dialog_submit: change_partner_dialog_submit$21,
-          change_partner_dialog_cancel: change_partner_dialog_cancel$22,
+          change_partner_dialog_cancel: change_partner_dialog_cancel$21,
           AppType_TitleCase_Advertising: AppType_TitleCase_Advertising$22,
           AppType_TitleCase_Game: `Jeu`,
           AppType_TitleCase_Application: AppType_TitleCase_Application$22,
@@ -52086,7 +52265,7 @@ Error generating stack: ` +
       Header_Global_Resources: () => Header_Global_Resources$21,
       Header_Global_Resources_Discussions: () =>
         Header_Global_Resources_Discussions$21,
-      Header_Global_Resources_PCCafe: () => Header_Global_Resources_PCCafe$21,
+      Header_Global_Resources_PCCafe: () => Header_Global_Resources_PCCafe$20,
       Header_Global_Resources_VideoTutorials: () =>
         Header_Global_Resources_VideoTutorials$21,
       Header_Nav_AppsPackages: () => Header_Nav_AppsPackages$21,
@@ -52168,7 +52347,7 @@ Error generating stack: ` +
       Header_Nav_UsersPermissions_Groups: () =>
         Header_Nav_UsersPermissions_Groups$21,
       Header_Nav_UsersPermissions_Overview: () =>
-        Header_Nav_UsersPermissions_Overview$21,
+        Header_Nav_UsersPermissions_Overview$20,
       Header_Nav_UsersPermissions_Users: () =>
         Header_Nav_UsersPermissions_Users$21,
       Header_Nav_ViewDocumentation: () => Header_Nav_ViewDocumentation$21,
@@ -52181,7 +52360,7 @@ Error generating stack: ` +
       Header_Nav_WalletFunding_Usage: () => Header_Nav_WalletFunding_Usage$21,
       Header_Search_By_Appid: () => Header_Search_By_Appid$21,
       Steamworks_Logo_Label: () => Steamworks_Logo_Label$21,
-      change_partner_dialog_cancel: () => change_partner_dialog_cancel$21,
+      change_partner_dialog_cancel: () => change_partner_dialog_cancel$20,
       change_partner_dialog_desc_part1: () =>
         change_partner_dialog_desc_part1$21,
       change_partner_dialog_desc_part2: () =>
@@ -52210,7 +52389,7 @@ Error generating stack: ` +
     Header_Global_Documentation_Seeall$21,
     Header_Nav_DocumentationAdmin$21,
     Header_Global_Resources$21,
-    Header_Global_Resources_PCCafe$21,
+    Header_Global_Resources_PCCafe$20,
     Header_Global_Resources_Discussions$21,
     Header_Global_Resources_VideoTutorials$21,
     Header_Global_News$21,
@@ -52250,7 +52429,7 @@ Error generating stack: ` +
     Header_Nav_Tools_HealthChecks$21,
     Header_Nav_Tools_MeetSteam$21,
     Header_Nav_UsersPermissions$21,
-    Header_Nav_UsersPermissions_Overview$21,
+    Header_Nav_UsersPermissions_Overview$20,
     Header_Nav_UsersPermissions_CompanyDetails$21,
     Header_Nav_UsersPermissions_Applications$21,
     Header_Nav_UsersPermissions_Users$21,
@@ -52297,7 +52476,7 @@ Error generating stack: ` +
     change_partner_dialog_desc_part2$21,
     change_partner_dialog_desc_part3$21,
     change_partner_dialog_submit$20,
-    change_partner_dialog_cancel$21,
+    change_partner_dialog_cancel$20,
     AppType_TitleCase_Advertising$21,
     AppType_TitleCase_Game$21,
     AppType_TitleCase_Application$21,
@@ -52332,7 +52511,7 @@ Error generating stack: ` +
         (Header_Global_Documentation_Seeall$21 = `Alle anzeigen`),
         (Header_Nav_DocumentationAdmin$21 = `Admin-Werkzeuge`),
         (Header_Global_Resources$21 = `Ressourcen`),
-        (Header_Global_Resources_PCCafe$21 = `Steam-Café-Programm`),
+        (Header_Global_Resources_PCCafe$20 = `Steam-Café-Programm`),
         (Header_Global_Resources_Discussions$21 = `Steamworks-Diskussionen`),
         (Header_Global_Resources_VideoTutorials$21 = `Steamworks-Videoanleitungen`),
         (Header_Global_News$21 = `Neuigkeiten und Updates`),
@@ -52372,7 +52551,7 @@ Error generating stack: ` +
         (Header_Nav_Tools_HealthChecks$21 = `Empfohlene Aktionen für den Katalog`),
         (Header_Nav_Tools_MeetSteam$21 = `Steam treffen @ Branchenkonferenzen`),
         (Header_Nav_UsersPermissions$21 = `Benutzer und Berechtigungen`),
-        (Header_Nav_UsersPermissions_Overview$21 = `Übersicht`),
+        (Header_Nav_UsersPermissions_Overview$20 = `Übersicht`),
         (Header_Nav_UsersPermissions_CompanyDetails$21 = `Informationen zum Unternehmen`),
         (Header_Nav_UsersPermissions_Applications$21 = `Anwendungen anzeigen`),
         (Header_Nav_UsersPermissions_Users$21 = `Benutzer verwalten`),
@@ -52419,7 +52598,7 @@ Error generating stack: ` +
         (change_partner_dialog_desc_part2$21 = `Viele Steamworks-Funktionen sind nur basierend auf Ihren Berechtigungen innerhalb des aktuell ausgewählten Steamworks-Unternehmens zugänglich.`),
         (change_partner_dialog_desc_part3$21 = `Bitte wählen Sie ein Unternehmen aus der Dropdown-Liste aus, um dieses zu wechseln:`),
         (change_partner_dialog_submit$20 = `Wechseln`),
-        (change_partner_dialog_cancel$21 = `Abbrechen`),
+        (change_partner_dialog_cancel$20 = `Abbrechen`),
         (AppType_TitleCase_Advertising$21 = `Aktion`),
         (AppType_TitleCase_Game$21 = `Spiel`),
         (AppType_TitleCase_Application$21 = `Anwendung`),
@@ -52461,7 +52640,7 @@ Error generating stack: ` +
             Header_Global_Documentation_Seeall$21,
           Header_Nav_DocumentationAdmin: Header_Nav_DocumentationAdmin$21,
           Header_Global_Resources: Header_Global_Resources$21,
-          Header_Global_Resources_PCCafe: Header_Global_Resources_PCCafe$21,
+          Header_Global_Resources_PCCafe: Header_Global_Resources_PCCafe$20,
           Header_Global_Resources_Discussions:
             Header_Global_Resources_Discussions$21,
           Header_Global_Resources_VideoTutorials:
@@ -52513,7 +52692,7 @@ Error generating stack: ` +
           Header_Nav_Tools_MeetSteam: Header_Nav_Tools_MeetSteam$21,
           Header_Nav_UsersPermissions: Header_Nav_UsersPermissions$21,
           Header_Nav_UsersPermissions_Overview:
-            Header_Nav_UsersPermissions_Overview$21,
+            Header_Nav_UsersPermissions_Overview$20,
           Header_Nav_UsersPermissions_CompanyDetails:
             Header_Nav_UsersPermissions_CompanyDetails$21,
           Header_Nav_UsersPermissions_Applications:
@@ -52571,7 +52750,7 @@ Error generating stack: ` +
           change_partner_dialog_desc_part2: change_partner_dialog_desc_part2$21,
           change_partner_dialog_desc_part3: change_partner_dialog_desc_part3$21,
           change_partner_dialog_submit: change_partner_dialog_submit$20,
-          change_partner_dialog_cancel: change_partner_dialog_cancel$21,
+          change_partner_dialog_cancel: change_partner_dialog_cancel$20,
           AppType_TitleCase_Advertising: AppType_TitleCase_Advertising$21,
           AppType_TitleCase_Game: AppType_TitleCase_Game$21,
           AppType_TitleCase_Application: AppType_TitleCase_Application$21,
@@ -52644,7 +52823,7 @@ Error generating stack: ` +
       Header_Global_Resources: () => Header_Global_Resources$20,
       Header_Global_Resources_Discussions: () =>
         Header_Global_Resources_Discussions$20,
-      Header_Global_Resources_PCCafe: () => Header_Global_Resources_PCCafe$20,
+      Header_Global_Resources_PCCafe: () => Header_Global_Resources_PCCafe$19,
       Header_Global_Resources_VideoTutorials: () =>
         Header_Global_Resources_VideoTutorials$20,
       Header_Nav_AppsPackages: () => Header_Nav_AppsPackages$20,
@@ -52726,7 +52905,7 @@ Error generating stack: ` +
       Header_Nav_UsersPermissions_Groups: () =>
         Header_Nav_UsersPermissions_Groups$20,
       Header_Nav_UsersPermissions_Overview: () =>
-        Header_Nav_UsersPermissions_Overview$20,
+        Header_Nav_UsersPermissions_Overview$19,
       Header_Nav_UsersPermissions_Users: () =>
         Header_Nav_UsersPermissions_Users$20,
       Header_Nav_ViewDocumentation: () => Header_Nav_ViewDocumentation$20,
@@ -52739,7 +52918,7 @@ Error generating stack: ` +
       Header_Nav_WalletFunding_Usage: () => Header_Nav_WalletFunding_Usage$20,
       Header_Search_By_Appid: () => Header_Search_By_Appid$20,
       Steamworks_Logo_Label: () => Steamworks_Logo_Label$20,
-      change_partner_dialog_cancel: () => change_partner_dialog_cancel$20,
+      change_partner_dialog_cancel: () => change_partner_dialog_cancel$19,
       change_partner_dialog_desc_part1: () =>
         change_partner_dialog_desc_part1$20,
       change_partner_dialog_desc_part2: () =>
@@ -52768,7 +52947,7 @@ Error generating stack: ` +
     Header_Global_Documentation_Seeall$20,
     Header_Nav_DocumentationAdmin$20,
     Header_Global_Resources$20,
-    Header_Global_Resources_PCCafe$20,
+    Header_Global_Resources_PCCafe$19,
     Header_Global_Resources_Discussions$20,
     Header_Global_Resources_VideoTutorials$20,
     Header_Global_News$20,
@@ -52808,7 +52987,7 @@ Error generating stack: ` +
     Header_Nav_Tools_HealthChecks$20,
     Header_Nav_Tools_MeetSteam$20,
     Header_Nav_UsersPermissions$20,
-    Header_Nav_UsersPermissions_Overview$20,
+    Header_Nav_UsersPermissions_Overview$19,
     Header_Nav_UsersPermissions_CompanyDetails$20,
     Header_Nav_UsersPermissions_Applications$20,
     Header_Nav_UsersPermissions_Users$20,
@@ -52855,7 +53034,7 @@ Error generating stack: ` +
     change_partner_dialog_desc_part2$20,
     change_partner_dialog_desc_part3$20,
     change_partner_dialog_submit$19,
-    change_partner_dialog_cancel$20,
+    change_partner_dialog_cancel$19,
     AppType_TitleCase_Advertising$20,
     AppType_TitleCase_Game$20,
     AppType_TitleCase_Application$20,
@@ -52890,7 +53069,7 @@ Error generating stack: ` +
         (Header_Global_Documentation_Seeall$20 = `Εμφάνιση όλων`),
         (Header_Nav_DocumentationAdmin$20 = `Εργαλεία διαχειριστή`),
         (Header_Global_Resources$20 = `Πόροι`),
-        (Header_Global_Resources_PCCafe$20 = `Πρόγραμμα Steam Internet Café`),
+        (Header_Global_Resources_PCCafe$19 = `Πρόγραμμα Steam Internet Café`),
         (Header_Global_Resources_Discussions$20 = `Συζητήσεις Steamworks`),
         (Header_Global_Resources_VideoTutorials$20 = `Βίντεο εκμάθησης Steamworks`),
         (Header_Global_News$20 = `Νέα και ενημερώσεις`),
@@ -52930,7 +53109,7 @@ Error generating stack: ` +
         (Header_Nav_Tools_HealthChecks$20 = `Προτεινόμενες ενέργειες καταλόγου`),
         (Header_Nav_Tools_MeetSteam$20 = `Meet Steam – Συναντήστε μας σε συνέδρια της βιομηχανίας`),
         (Header_Nav_UsersPermissions$20 = `Χρήστες και δικαιώματα`),
-        (Header_Nav_UsersPermissions_Overview$20 = `Επισκόπηση`),
+        (Header_Nav_UsersPermissions_Overview$19 = `Επισκόπηση`),
         (Header_Nav_UsersPermissions_CompanyDetails$20 = `Εταιρικά στοιχεία`),
         (Header_Nav_UsersPermissions_Applications$20 = `Προβολή εφαρμογών`),
         (Header_Nav_UsersPermissions_Users$20 = `Διαχείριση χρηστών`),
@@ -52977,7 +53156,7 @@ Error generating stack: ` +
         (change_partner_dialog_desc_part2$20 = `Πολλά χαρακτηριστικά του Steamworks είναι προσβάσιμα μόνο βάσει των δικαιωμάτων σας εντός του επιλεγμένου οργανισμού Steamworks.`),
         (change_partner_dialog_desc_part3$20 = `Επιλέξτε από το αναπτυσσόμενο μενού παρακάτω για αλλαγή:`),
         (change_partner_dialog_submit$19 = `Αλλαγή`),
-        (change_partner_dialog_cancel$20 = `Ακύρωση`),
+        (change_partner_dialog_cancel$19 = `Ακύρωση`),
         (AppType_TitleCase_Advertising$20 = `Προωθητική ενέργεια`),
         (AppType_TitleCase_Game$20 = `Παιχνίδι`),
         (AppType_TitleCase_Application$20 = `Εφαρμογή`),
@@ -53019,7 +53198,7 @@ Error generating stack: ` +
             Header_Global_Documentation_Seeall$20,
           Header_Nav_DocumentationAdmin: Header_Nav_DocumentationAdmin$20,
           Header_Global_Resources: Header_Global_Resources$20,
-          Header_Global_Resources_PCCafe: Header_Global_Resources_PCCafe$20,
+          Header_Global_Resources_PCCafe: Header_Global_Resources_PCCafe$19,
           Header_Global_Resources_Discussions:
             Header_Global_Resources_Discussions$20,
           Header_Global_Resources_VideoTutorials:
@@ -53071,7 +53250,7 @@ Error generating stack: ` +
           Header_Nav_Tools_MeetSteam: Header_Nav_Tools_MeetSteam$20,
           Header_Nav_UsersPermissions: Header_Nav_UsersPermissions$20,
           Header_Nav_UsersPermissions_Overview:
-            Header_Nav_UsersPermissions_Overview$20,
+            Header_Nav_UsersPermissions_Overview$19,
           Header_Nav_UsersPermissions_CompanyDetails:
             Header_Nav_UsersPermissions_CompanyDetails$20,
           Header_Nav_UsersPermissions_Applications:
@@ -53129,7 +53308,7 @@ Error generating stack: ` +
           change_partner_dialog_desc_part2: change_partner_dialog_desc_part2$20,
           change_partner_dialog_desc_part3: change_partner_dialog_desc_part3$20,
           change_partner_dialog_submit: change_partner_dialog_submit$19,
-          change_partner_dialog_cancel: change_partner_dialog_cancel$20,
+          change_partner_dialog_cancel: change_partner_dialog_cancel$19,
           AppType_TitleCase_Advertising: AppType_TitleCase_Advertising$20,
           AppType_TitleCase_Game: AppType_TitleCase_Game$20,
           AppType_TitleCase_Application: AppType_TitleCase_Application$20,
@@ -53202,7 +53381,7 @@ Error generating stack: ` +
       Header_Global_Resources: () => Header_Global_Resources$19,
       Header_Global_Resources_Discussions: () =>
         Header_Global_Resources_Discussions$19,
-      Header_Global_Resources_PCCafe: () => Header_Global_Resources_PCCafe$19,
+      Header_Global_Resources_PCCafe: () => Header_Global_Resources_PCCafe$18,
       Header_Global_Resources_VideoTutorials: () =>
         Header_Global_Resources_VideoTutorials$19,
       Header_Nav_AppsPackages: () => Header_Nav_AppsPackages$19,
@@ -53284,7 +53463,7 @@ Error generating stack: ` +
       Header_Nav_UsersPermissions_Groups: () =>
         Header_Nav_UsersPermissions_Groups$19,
       Header_Nav_UsersPermissions_Overview: () =>
-        Header_Nav_UsersPermissions_Overview$19,
+        Header_Nav_UsersPermissions_Overview$18,
       Header_Nav_UsersPermissions_Users: () =>
         Header_Nav_UsersPermissions_Users$19,
       Header_Nav_ViewDocumentation: () => Header_Nav_ViewDocumentation$19,
@@ -53297,7 +53476,7 @@ Error generating stack: ` +
       Header_Nav_WalletFunding_Usage: () => Header_Nav_WalletFunding_Usage$19,
       Header_Search_By_Appid: () => Header_Search_By_Appid$19,
       Steamworks_Logo_Label: () => Steamworks_Logo_Label$19,
-      change_partner_dialog_cancel: () => change_partner_dialog_cancel$19,
+      change_partner_dialog_cancel: () => change_partner_dialog_cancel$18,
       change_partner_dialog_desc_part1: () =>
         change_partner_dialog_desc_part1$19,
       change_partner_dialog_desc_part2: () =>
@@ -53326,7 +53505,7 @@ Error generating stack: ` +
     Header_Global_Documentation_Seeall$19,
     Header_Nav_DocumentationAdmin$19,
     Header_Global_Resources$19,
-    Header_Global_Resources_PCCafe$19,
+    Header_Global_Resources_PCCafe$18,
     Header_Global_Resources_Discussions$19,
     Header_Global_Resources_VideoTutorials$19,
     Header_Global_News$19,
@@ -53366,7 +53545,7 @@ Error generating stack: ` +
     Header_Nav_Tools_HealthChecks$19,
     Header_Nav_Tools_MeetSteam$19,
     Header_Nav_UsersPermissions$19,
-    Header_Nav_UsersPermissions_Overview$19,
+    Header_Nav_UsersPermissions_Overview$18,
     Header_Nav_UsersPermissions_CompanyDetails$19,
     Header_Nav_UsersPermissions_Applications$19,
     Header_Nav_UsersPermissions_Users$19,
@@ -53413,7 +53592,7 @@ Error generating stack: ` +
     change_partner_dialog_desc_part2$19,
     change_partner_dialog_desc_part3$19,
     change_partner_dialog_submit$18,
-    change_partner_dialog_cancel$19,
+    change_partner_dialog_cancel$18,
     AppType_TitleCase_Advertising$19,
     AppType_TitleCase_Game$19,
     AppType_TitleCase_Application$19,
@@ -53448,7 +53627,7 @@ Error generating stack: ` +
         (Header_Global_Documentation_Seeall$19 = `Összes megnézése`),
         (Header_Nav_DocumentationAdmin$19 = `Admin eszközök`),
         (Header_Global_Resources$19 = `Információforrások`),
-        (Header_Global_Resources_PCCafe$19 = `Steam PC Café program`),
+        (Header_Global_Resources_PCCafe$18 = `Steam PC Café program`),
         (Header_Global_Resources_Discussions$19 = `Steamworks témák`),
         (Header_Global_Resources_VideoTutorials$19 = `Steamworks oktatóvideók`),
         (Header_Global_News$19 = `Hírek és frissítések`),
@@ -53488,7 +53667,7 @@ Error generating stack: ` +
         (Header_Nav_Tools_HealthChecks$19 = `Javasolt műveletek a katalógusban`),
         (Header_Nav_Tools_MeetSteam$19 = `Meet Steam – Iparági konferenciák`),
         (Header_Nav_UsersPermissions$19 = `Felhasználók és engedélyek`),
-        (Header_Nav_UsersPermissions_Overview$19 = `Áttekintés`),
+        (Header_Nav_UsersPermissions_Overview$18 = `Áttekintés`),
         (Header_Nav_UsersPermissions_CompanyDetails$19 = `Cég adatai`),
         (Header_Nav_UsersPermissions_Applications$19 = `Alkalmazások megnézése`),
         (Header_Nav_UsersPermissions_Users$19 = `Felhasználók kezelése`),
@@ -53535,7 +53714,7 @@ Error generating stack: ` +
         (change_partner_dialog_desc_part2$19 = `Sok Steamworks funkció csak a jelenleg kiválasztott Steamworks szervezeten belüli engedélyeid alapján férhető hozzá.`),
         (change_partner_dialog_desc_part3$19 = `Kérjük, válassz az alábbi lenyíló menüből a váltáshoz:`),
         (change_partner_dialog_submit$18 = `Váltás`),
-        (change_partner_dialog_cancel$19 = `Mégse`),
+        (change_partner_dialog_cancel$18 = `Mégse`),
         (AppType_TitleCase_Advertising$19 = `Promóció`),
         (AppType_TitleCase_Game$19 = `Játék`),
         (AppType_TitleCase_Application$19 = `Alkalmazás`),
@@ -53576,7 +53755,7 @@ Error generating stack: ` +
             Header_Global_Documentation_Seeall$19,
           Header_Nav_DocumentationAdmin: Header_Nav_DocumentationAdmin$19,
           Header_Global_Resources: Header_Global_Resources$19,
-          Header_Global_Resources_PCCafe: Header_Global_Resources_PCCafe$19,
+          Header_Global_Resources_PCCafe: Header_Global_Resources_PCCafe$18,
           Header_Global_Resources_Discussions:
             Header_Global_Resources_Discussions$19,
           Header_Global_Resources_VideoTutorials:
@@ -53628,7 +53807,7 @@ Error generating stack: ` +
           Header_Nav_Tools_MeetSteam: Header_Nav_Tools_MeetSteam$19,
           Header_Nav_UsersPermissions: Header_Nav_UsersPermissions$19,
           Header_Nav_UsersPermissions_Overview:
-            Header_Nav_UsersPermissions_Overview$19,
+            Header_Nav_UsersPermissions_Overview$18,
           Header_Nav_UsersPermissions_CompanyDetails:
             Header_Nav_UsersPermissions_CompanyDetails$19,
           Header_Nav_UsersPermissions_Applications:
@@ -53686,7 +53865,7 @@ Error generating stack: ` +
           change_partner_dialog_desc_part2: change_partner_dialog_desc_part2$19,
           change_partner_dialog_desc_part3: change_partner_dialog_desc_part3$19,
           change_partner_dialog_submit: change_partner_dialog_submit$18,
-          change_partner_dialog_cancel: change_partner_dialog_cancel$19,
+          change_partner_dialog_cancel: change_partner_dialog_cancel$18,
           AppType_TitleCase_Advertising: AppType_TitleCase_Advertising$19,
           AppType_TitleCase_Game: AppType_TitleCase_Game$19,
           AppType_TitleCase_Application: AppType_TitleCase_Application$19,
@@ -53759,7 +53938,7 @@ Error generating stack: ` +
       Header_Global_Resources: () => Header_Global_Resources$18,
       Header_Global_Resources_Discussions: () =>
         Header_Global_Resources_Discussions$18,
-      Header_Global_Resources_PCCafe: () => Header_Global_Resources_PCCafe$18,
+      Header_Global_Resources_PCCafe: () => Header_Global_Resources_PCCafe$17,
       Header_Global_Resources_VideoTutorials: () =>
         Header_Global_Resources_VideoTutorials$18,
       Header_Nav_AppsPackages: () => Header_Nav_AppsPackages$18,
@@ -53841,7 +54020,7 @@ Error generating stack: ` +
       Header_Nav_UsersPermissions_Groups: () =>
         Header_Nav_UsersPermissions_Groups$18,
       Header_Nav_UsersPermissions_Overview: () =>
-        Header_Nav_UsersPermissions_Overview$18,
+        Header_Nav_UsersPermissions_Overview$17,
       Header_Nav_UsersPermissions_Users: () =>
         Header_Nav_UsersPermissions_Users$18,
       Header_Nav_ViewDocumentation: () => Header_Nav_ViewDocumentation$18,
@@ -53854,7 +54033,7 @@ Error generating stack: ` +
       Header_Nav_WalletFunding_Usage: () => Header_Nav_WalletFunding_Usage$18,
       Header_Search_By_Appid: () => Header_Search_By_Appid$18,
       Steamworks_Logo_Label: () => Steamworks_Logo_Label$18,
-      change_partner_dialog_cancel: () => change_partner_dialog_cancel$18,
+      change_partner_dialog_cancel: () => change_partner_dialog_cancel$17,
       change_partner_dialog_desc_part1: () =>
         change_partner_dialog_desc_part1$18,
       change_partner_dialog_desc_part2: () =>
@@ -53883,7 +54062,7 @@ Error generating stack: ` +
     Header_Global_Documentation_Seeall$18,
     Header_Nav_DocumentationAdmin$18,
     Header_Global_Resources$18,
-    Header_Global_Resources_PCCafe$18,
+    Header_Global_Resources_PCCafe$17,
     Header_Global_Resources_Discussions$18,
     Header_Global_Resources_VideoTutorials$18,
     Header_Global_News$18,
@@ -53923,7 +54102,7 @@ Error generating stack: ` +
     Header_Nav_Tools_HealthChecks$18,
     Header_Nav_Tools_MeetSteam$18,
     Header_Nav_UsersPermissions$18,
-    Header_Nav_UsersPermissions_Overview$18,
+    Header_Nav_UsersPermissions_Overview$17,
     Header_Nav_UsersPermissions_CompanyDetails$18,
     Header_Nav_UsersPermissions_Applications$18,
     Header_Nav_UsersPermissions_Users$18,
@@ -53970,7 +54149,7 @@ Error generating stack: ` +
     change_partner_dialog_desc_part2$18,
     change_partner_dialog_desc_part3$18,
     change_partner_dialog_submit$17,
-    change_partner_dialog_cancel$18,
+    change_partner_dialog_cancel$17,
     AppType_TitleCase_Advertising$18,
     AppType_TitleCase_Game$18,
     AppType_TitleCase_Application$18,
@@ -54005,7 +54184,7 @@ Error generating stack: ` +
         (Header_Global_Documentation_Seeall$18 = `Lihat semua`),
         (Header_Nav_DocumentationAdmin$18 = `Alat Admin`),
         (Header_Global_Resources$18 = `Sumber Daya`),
-        (Header_Global_Resources_PCCafe$18 = `Program Cyber Cafe Steam`),
+        (Header_Global_Resources_PCCafe$17 = `Program Cyber Cafe Steam`),
         (Header_Global_Resources_Discussions$18 = `Diskusi Steamworks`),
         (Header_Global_Resources_VideoTutorials$18 = `Video Tutorial Steamworks`),
         (Header_Global_News$18 = `Berita & Pembaruan`),
@@ -54045,7 +54224,7 @@ Error generating stack: ` +
         (Header_Nav_Tools_HealthChecks$18 = `Katalog Tindakan yang Direkomendasikan`),
         (Header_Nav_Tools_MeetSteam$18 = `Meet Steam @ Konferensi Industri`),
         (Header_Nav_UsersPermissions$18 = `Pengguna & Perizinan`),
-        (Header_Nav_UsersPermissions_Overview$18 = `Ringkasan`),
+        (Header_Nav_UsersPermissions_Overview$17 = `Ringkasan`),
         (Header_Nav_UsersPermissions_CompanyDetails$18 = `Rincian Perusahaan`),
         (Header_Nav_UsersPermissions_Applications$18 = `Lihat Aplikasi`),
         (Header_Nav_UsersPermissions_Users$18 = `Kelola Pengguna`),
@@ -54092,7 +54271,7 @@ Error generating stack: ` +
         (change_partner_dialog_desc_part2$18 = `Banyak fitur Steamworks yang hanya dapat diakses berdasarkan perizinanmu dalam organisasi Steamworks yang dipilih.`),
         (change_partner_dialog_desc_part3$18 = `Silakan pilih dari menu dropdown di bawah untuk beralih:`),
         (change_partner_dialog_submit$17 = `Beralih`),
-        (change_partner_dialog_cancel$18 = `Batal`),
+        (change_partner_dialog_cancel$17 = `Batal`),
         (AppType_TitleCase_Advertising$18 = `Promosi`),
         (AppType_TitleCase_Game$18 = `Game`),
         (AppType_TitleCase_Application$18 = `Aplikasi`),
@@ -54133,7 +54312,7 @@ Error generating stack: ` +
             Header_Global_Documentation_Seeall$18,
           Header_Nav_DocumentationAdmin: Header_Nav_DocumentationAdmin$18,
           Header_Global_Resources: Header_Global_Resources$18,
-          Header_Global_Resources_PCCafe: Header_Global_Resources_PCCafe$18,
+          Header_Global_Resources_PCCafe: Header_Global_Resources_PCCafe$17,
           Header_Global_Resources_Discussions:
             Header_Global_Resources_Discussions$18,
           Header_Global_Resources_VideoTutorials:
@@ -54185,7 +54364,7 @@ Error generating stack: ` +
           Header_Nav_Tools_MeetSteam: Header_Nav_Tools_MeetSteam$18,
           Header_Nav_UsersPermissions: Header_Nav_UsersPermissions$18,
           Header_Nav_UsersPermissions_Overview:
-            Header_Nav_UsersPermissions_Overview$18,
+            Header_Nav_UsersPermissions_Overview$17,
           Header_Nav_UsersPermissions_CompanyDetails:
             Header_Nav_UsersPermissions_CompanyDetails$18,
           Header_Nav_UsersPermissions_Applications:
@@ -54243,7 +54422,7 @@ Error generating stack: ` +
           change_partner_dialog_desc_part2: change_partner_dialog_desc_part2$18,
           change_partner_dialog_desc_part3: change_partner_dialog_desc_part3$18,
           change_partner_dialog_submit: change_partner_dialog_submit$17,
-          change_partner_dialog_cancel: change_partner_dialog_cancel$18,
+          change_partner_dialog_cancel: change_partner_dialog_cancel$17,
           AppType_TitleCase_Advertising: AppType_TitleCase_Advertising$18,
           AppType_TitleCase_Game: AppType_TitleCase_Game$18,
           AppType_TitleCase_Application: AppType_TitleCase_Application$18,
@@ -54316,7 +54495,7 @@ Error generating stack: ` +
       Header_Global_Resources: () => Header_Global_Resources$17,
       Header_Global_Resources_Discussions: () =>
         Header_Global_Resources_Discussions$17,
-      Header_Global_Resources_PCCafe: () => Header_Global_Resources_PCCafe$17,
+      Header_Global_Resources_PCCafe: () => Header_Global_Resources_PCCafe$16,
       Header_Global_Resources_VideoTutorials: () =>
         Header_Global_Resources_VideoTutorials$17,
       Header_Nav_AppsPackages: () => Header_Nav_AppsPackages$17,
@@ -54398,7 +54577,7 @@ Error generating stack: ` +
       Header_Nav_UsersPermissions_Groups: () =>
         Header_Nav_UsersPermissions_Groups$17,
       Header_Nav_UsersPermissions_Overview: () =>
-        Header_Nav_UsersPermissions_Overview$17,
+        Header_Nav_UsersPermissions_Overview$16,
       Header_Nav_UsersPermissions_Users: () =>
         Header_Nav_UsersPermissions_Users$17,
       Header_Nav_ViewDocumentation: () => Header_Nav_ViewDocumentation$17,
@@ -54411,7 +54590,7 @@ Error generating stack: ` +
       Header_Nav_WalletFunding_Usage: () => Header_Nav_WalletFunding_Usage$17,
       Header_Search_By_Appid: () => Header_Search_By_Appid$17,
       Steamworks_Logo_Label: () => Steamworks_Logo_Label$17,
-      change_partner_dialog_cancel: () => change_partner_dialog_cancel$17,
+      change_partner_dialog_cancel: () => change_partner_dialog_cancel$16,
       change_partner_dialog_desc_part1: () =>
         change_partner_dialog_desc_part1$17,
       change_partner_dialog_desc_part2: () =>
@@ -54440,7 +54619,7 @@ Error generating stack: ` +
     Header_Global_Documentation_Seeall$17,
     Header_Nav_DocumentationAdmin$17,
     Header_Global_Resources$17,
-    Header_Global_Resources_PCCafe$17,
+    Header_Global_Resources_PCCafe$16,
     Header_Global_Resources_Discussions$17,
     Header_Global_Resources_VideoTutorials$17,
     Header_Global_News$17,
@@ -54480,7 +54659,7 @@ Error generating stack: ` +
     Header_Nav_Tools_HealthChecks$17,
     Header_Nav_Tools_MeetSteam$17,
     Header_Nav_UsersPermissions$17,
-    Header_Nav_UsersPermissions_Overview$17,
+    Header_Nav_UsersPermissions_Overview$16,
     Header_Nav_UsersPermissions_CompanyDetails$17,
     Header_Nav_UsersPermissions_Applications$17,
     Header_Nav_UsersPermissions_Users$17,
@@ -54527,7 +54706,7 @@ Error generating stack: ` +
     change_partner_dialog_desc_part2$17,
     change_partner_dialog_desc_part3$17,
     change_partner_dialog_submit$16,
-    change_partner_dialog_cancel$17,
+    change_partner_dialog_cancel$16,
     AppType_TitleCase_Advertising$17,
     AppType_TitleCase_Game$17,
     AppType_TitleCase_Application$17,
@@ -54562,7 +54741,7 @@ Error generating stack: ` +
         (Header_Global_Documentation_Seeall$17 = `Mostra tutti`),
         (Header_Nav_DocumentationAdmin$17 = `Strumenti di amministrazione`),
         (Header_Global_Resources$17 = `Risorse`),
-        (Header_Global_Resources_PCCafe$17 = `Programma PC Cafe di Steam`),
+        (Header_Global_Resources_PCCafe$16 = `Programma PC Cafe di Steam`),
         (Header_Global_Resources_Discussions$17 = `Discussioni di Steamworks`),
         (Header_Global_Resources_VideoTutorials$17 = `Video tutorial di Steamworks`),
         (Header_Global_News$17 = `Notizie e aggiornamenti`),
@@ -54602,7 +54781,7 @@ Error generating stack: ` +
         (Header_Nav_Tools_HealthChecks$17 = `Azioni consigliate per il catalogo`),
         (Header_Nav_Tools_MeetSteam$17 = `Meet Steam durante le conferenze di settore`),
         (Header_Nav_UsersPermissions$17 = `Utenti e autorizzazioni`),
-        (Header_Nav_UsersPermissions_Overview$17 = `Panoramica`),
+        (Header_Nav_UsersPermissions_Overview$16 = `Panoramica`),
         (Header_Nav_UsersPermissions_CompanyDetails$17 = `Dettagli della società`),
         (Header_Nav_UsersPermissions_Applications$17 = `Mostra le applicazioni`),
         (Header_Nav_UsersPermissions_Users$17 = `Gestione utenti`),
@@ -54649,7 +54828,7 @@ Error generating stack: ` +
         (change_partner_dialog_desc_part2$17 = `Molte funzionalità di Steamworks sono accessibili soltanto in base ai permessi che detieni all'interno dell'organizzazione di Steamworks attualmente selezionata.`),
         (change_partner_dialog_desc_part3$17 = `Seleziona dal menu a tendina qui in basso a quale organizzazione vuoi passare:`),
         (change_partner_dialog_submit$16 = `Cambia`),
-        (change_partner_dialog_cancel$17 = `Annulla`),
+        (change_partner_dialog_cancel$16 = `Annulla`),
         (AppType_TitleCase_Advertising$17 = `Promozione`),
         (AppType_TitleCase_Game$17 = `Gioco`),
         (AppType_TitleCase_Application$17 = `Applicazione`),
@@ -54690,7 +54869,7 @@ Error generating stack: ` +
             Header_Global_Documentation_Seeall$17,
           Header_Nav_DocumentationAdmin: Header_Nav_DocumentationAdmin$17,
           Header_Global_Resources: Header_Global_Resources$17,
-          Header_Global_Resources_PCCafe: Header_Global_Resources_PCCafe$17,
+          Header_Global_Resources_PCCafe: Header_Global_Resources_PCCafe$16,
           Header_Global_Resources_Discussions:
             Header_Global_Resources_Discussions$17,
           Header_Global_Resources_VideoTutorials:
@@ -54742,7 +54921,7 @@ Error generating stack: ` +
           Header_Nav_Tools_MeetSteam: Header_Nav_Tools_MeetSteam$17,
           Header_Nav_UsersPermissions: Header_Nav_UsersPermissions$17,
           Header_Nav_UsersPermissions_Overview:
-            Header_Nav_UsersPermissions_Overview$17,
+            Header_Nav_UsersPermissions_Overview$16,
           Header_Nav_UsersPermissions_CompanyDetails:
             Header_Nav_UsersPermissions_CompanyDetails$17,
           Header_Nav_UsersPermissions_Applications:
@@ -54800,7 +54979,7 @@ Error generating stack: ` +
           change_partner_dialog_desc_part2: change_partner_dialog_desc_part2$17,
           change_partner_dialog_desc_part3: change_partner_dialog_desc_part3$17,
           change_partner_dialog_submit: change_partner_dialog_submit$16,
-          change_partner_dialog_cancel: change_partner_dialog_cancel$17,
+          change_partner_dialog_cancel: change_partner_dialog_cancel$16,
           AppType_TitleCase_Advertising: AppType_TitleCase_Advertising$17,
           AppType_TitleCase_Game: AppType_TitleCase_Game$17,
           AppType_TitleCase_Application: AppType_TitleCase_Application$17,
@@ -54873,7 +55052,7 @@ Error generating stack: ` +
       Header_Global_Resources: () => Header_Global_Resources$16,
       Header_Global_Resources_Discussions: () =>
         Header_Global_Resources_Discussions$16,
-      Header_Global_Resources_PCCafe: () => Header_Global_Resources_PCCafe$16,
+      Header_Global_Resources_PCCafe: () => Header_Global_Resources_PCCafe$15,
       Header_Global_Resources_VideoTutorials: () =>
         Header_Global_Resources_VideoTutorials$16,
       Header_Nav_AppsPackages: () => Header_Nav_AppsPackages$16,
@@ -54955,7 +55134,7 @@ Error generating stack: ` +
       Header_Nav_UsersPermissions_Groups: () =>
         Header_Nav_UsersPermissions_Groups$16,
       Header_Nav_UsersPermissions_Overview: () =>
-        Header_Nav_UsersPermissions_Overview$16,
+        Header_Nav_UsersPermissions_Overview$15,
       Header_Nav_UsersPermissions_Users: () =>
         Header_Nav_UsersPermissions_Users$16,
       Header_Nav_ViewDocumentation: () => Header_Nav_ViewDocumentation$16,
@@ -54968,7 +55147,7 @@ Error generating stack: ` +
       Header_Nav_WalletFunding_Usage: () => Header_Nav_WalletFunding_Usage$16,
       Header_Search_By_Appid: () => Header_Search_By_Appid$16,
       Steamworks_Logo_Label: () => Steamworks_Logo_Label$16,
-      change_partner_dialog_cancel: () => change_partner_dialog_cancel$16,
+      change_partner_dialog_cancel: () => change_partner_dialog_cancel$15,
       change_partner_dialog_desc_part1: () =>
         change_partner_dialog_desc_part1$16,
       change_partner_dialog_desc_part2: () =>
@@ -54997,7 +55176,7 @@ Error generating stack: ` +
     Header_Global_Documentation_Seeall$16,
     Header_Nav_DocumentationAdmin$16,
     Header_Global_Resources$16,
-    Header_Global_Resources_PCCafe$16,
+    Header_Global_Resources_PCCafe$15,
     Header_Global_Resources_Discussions$16,
     Header_Global_Resources_VideoTutorials$16,
     Header_Global_News$16,
@@ -55037,7 +55216,7 @@ Error generating stack: ` +
     Header_Nav_Tools_HealthChecks$16,
     Header_Nav_Tools_MeetSteam$16,
     Header_Nav_UsersPermissions$16,
-    Header_Nav_UsersPermissions_Overview$16,
+    Header_Nav_UsersPermissions_Overview$15,
     Header_Nav_UsersPermissions_CompanyDetails$16,
     Header_Nav_UsersPermissions_Applications$16,
     Header_Nav_UsersPermissions_Users$16,
@@ -55084,7 +55263,7 @@ Error generating stack: ` +
     change_partner_dialog_desc_part2$16,
     change_partner_dialog_desc_part3$16,
     change_partner_dialog_submit$15,
-    change_partner_dialog_cancel$16,
+    change_partner_dialog_cancel$15,
     AppType_TitleCase_Advertising$16,
     AppType_TitleCase_Game$16,
     AppType_TitleCase_Application$16,
@@ -55119,7 +55298,7 @@ Error generating stack: ` +
         (Header_Global_Documentation_Seeall$16 = `すべて表示`),
         (Header_Nav_DocumentationAdmin$16 = `管理ツール`),
         (Header_Global_Resources$16 = `リソース`),
-        (Header_Global_Resources_PCCafe$16 = `Steam PCカフェプログラム`),
+        (Header_Global_Resources_PCCafe$15 = `Steam PCカフェプログラム`),
         (Header_Global_Resources_Discussions$16 = `Steamworks掲示板`),
         (Header_Global_Resources_VideoTutorials$16 = `Steamworksチュートリアル動画`),
         (Header_Global_News$16 = `ニュース＆アップデート`),
@@ -55159,7 +55338,7 @@ Error generating stack: ` +
         (Header_Nav_Tools_HealthChecks$16 = `カタログ推奨アクション`),
         (Header_Nav_Tools_MeetSteam$16 = `業界カンファレンスでMeet Steamに参加`),
         (Header_Nav_UsersPermissions$16 = `ユーザーと権限`),
-        (Header_Nav_UsersPermissions_Overview$16 = `概要`),
+        (Header_Nav_UsersPermissions_Overview$15 = `概要`),
         (Header_Nav_UsersPermissions_CompanyDetails$16 = `企業詳細`),
         (Header_Nav_UsersPermissions_Applications$16 = `アプリケーションを表示`),
         (Header_Nav_UsersPermissions_Users$16 = `ユーザーの管理`),
@@ -55206,7 +55385,7 @@ Error generating stack: ` +
         (change_partner_dialog_desc_part2$16 = `Steamworksの多くの機能へのアクセスは、現在選択しているSteamworks組織内の権限に基づきます。`),
         (change_partner_dialog_desc_part3$16 = `切り替えるには、以下のドロップダウンから選択してください。`),
         (change_partner_dialog_submit$15 = `切り替え`),
-        (change_partner_dialog_cancel$16 = `キャンセル`),
+        (change_partner_dialog_cancel$15 = `キャンセル`),
         (AppType_TitleCase_Advertising$16 = `プロモーション`),
         (AppType_TitleCase_Game$16 = `ゲーム`),
         (AppType_TitleCase_Application$16 = `アプリケーション`),
@@ -55247,7 +55426,7 @@ Error generating stack: ` +
             Header_Global_Documentation_Seeall$16,
           Header_Nav_DocumentationAdmin: Header_Nav_DocumentationAdmin$16,
           Header_Global_Resources: Header_Global_Resources$16,
-          Header_Global_Resources_PCCafe: Header_Global_Resources_PCCafe$16,
+          Header_Global_Resources_PCCafe: Header_Global_Resources_PCCafe$15,
           Header_Global_Resources_Discussions:
             Header_Global_Resources_Discussions$16,
           Header_Global_Resources_VideoTutorials:
@@ -55299,7 +55478,7 @@ Error generating stack: ` +
           Header_Nav_Tools_MeetSteam: Header_Nav_Tools_MeetSteam$16,
           Header_Nav_UsersPermissions: Header_Nav_UsersPermissions$16,
           Header_Nav_UsersPermissions_Overview:
-            Header_Nav_UsersPermissions_Overview$16,
+            Header_Nav_UsersPermissions_Overview$15,
           Header_Nav_UsersPermissions_CompanyDetails:
             Header_Nav_UsersPermissions_CompanyDetails$16,
           Header_Nav_UsersPermissions_Applications:
@@ -55357,7 +55536,7 @@ Error generating stack: ` +
           change_partner_dialog_desc_part2: change_partner_dialog_desc_part2$16,
           change_partner_dialog_desc_part3: change_partner_dialog_desc_part3$16,
           change_partner_dialog_submit: change_partner_dialog_submit$15,
-          change_partner_dialog_cancel: change_partner_dialog_cancel$16,
+          change_partner_dialog_cancel: change_partner_dialog_cancel$15,
           AppType_TitleCase_Advertising: AppType_TitleCase_Advertising$16,
           AppType_TitleCase_Game: AppType_TitleCase_Game$16,
           AppType_TitleCase_Application: AppType_TitleCase_Application$16,
@@ -55429,7 +55608,7 @@ Error generating stack: ` +
       Header_Global_Resources: () => Header_Global_Resources$15,
       Header_Global_Resources_Discussions: () =>
         Header_Global_Resources_Discussions$15,
-      Header_Global_Resources_PCCafe: () => Header_Global_Resources_PCCafe$15,
+      Header_Global_Resources_PCCafe: () => Header_Global_Resources_PCCafe$14,
       Header_Global_Resources_VideoTutorials: () =>
         Header_Global_Resources_VideoTutorials$15,
       Header_Nav_AppsPackages: () => Header_Nav_AppsPackages$15,
@@ -55511,7 +55690,7 @@ Error generating stack: ` +
       Header_Nav_UsersPermissions_Groups: () =>
         Header_Nav_UsersPermissions_Groups$15,
       Header_Nav_UsersPermissions_Overview: () =>
-        Header_Nav_UsersPermissions_Overview$15,
+        Header_Nav_UsersPermissions_Overview$14,
       Header_Nav_UsersPermissions_Users: () =>
         Header_Nav_UsersPermissions_Users$15,
       Header_Nav_ViewDocumentation: () => Header_Nav_ViewDocumentation$15,
@@ -55524,7 +55703,7 @@ Error generating stack: ` +
       Header_Nav_WalletFunding_Usage: () => Header_Nav_WalletFunding_Usage$15,
       Header_Search_By_Appid: () => Header_Search_By_Appid$15,
       Steamworks_Logo_Label: () => Steamworks_Logo_Label$15,
-      change_partner_dialog_cancel: () => change_partner_dialog_cancel$15,
+      change_partner_dialog_cancel: () => change_partner_dialog_cancel$14,
       change_partner_dialog_desc_part1: () =>
         change_partner_dialog_desc_part1$15,
       change_partner_dialog_desc_part2: () =>
@@ -55553,7 +55732,7 @@ Error generating stack: ` +
     Header_Global_Documentation_Seeall$15,
     Header_Nav_DocumentationAdmin$15,
     Header_Global_Resources$15,
-    Header_Global_Resources_PCCafe$15,
+    Header_Global_Resources_PCCafe$14,
     Header_Global_Resources_Discussions$15,
     Header_Global_Resources_VideoTutorials$15,
     Header_Global_News$15,
@@ -55593,7 +55772,7 @@ Error generating stack: ` +
     Header_Nav_Tools_HealthChecks$15,
     Header_Nav_Tools_MeetSteam$15,
     Header_Nav_UsersPermissions$15,
-    Header_Nav_UsersPermissions_Overview$15,
+    Header_Nav_UsersPermissions_Overview$14,
     Header_Nav_UsersPermissions_CompanyDetails$15,
     Header_Nav_UsersPermissions_Applications$15,
     Header_Nav_UsersPermissions_Users$15,
@@ -55640,7 +55819,7 @@ Error generating stack: ` +
     change_partner_dialog_desc_part2$15,
     change_partner_dialog_desc_part3$15,
     change_partner_dialog_submit$14,
-    change_partner_dialog_cancel$15,
+    change_partner_dialog_cancel$14,
     AppType_TitleCase_Advertising$15,
     AppType_TitleCase_Game$15,
     AppType_TitleCase_Application$15,
@@ -55674,7 +55853,7 @@ Error generating stack: ` +
         (Header_Global_Documentation_Seeall$15 = `전체 보기`),
         (Header_Nav_DocumentationAdmin$15 = `관리자 도구`),
         (Header_Global_Resources$15 = `리소스`),
-        (Header_Global_Resources_PCCafe$15 = `Steam PC방 프로그램`),
+        (Header_Global_Resources_PCCafe$14 = `Steam PC방 프로그램`),
         (Header_Global_Resources_Discussions$15 = `Steamworks 토론`),
         (Header_Global_Resources_VideoTutorials$15 = `Steamworks 동영상 튜토리얼`),
         (Header_Global_News$15 = `뉴스 및 업데이트`),
@@ -55714,7 +55893,7 @@ Error generating stack: ` +
         (Header_Nav_Tools_HealthChecks$15 = `카탈로그 추천 작업`),
         (Header_Nav_Tools_MeetSteam$15 = `업계 컨퍼런스에서 Meet Steam`),
         (Header_Nav_UsersPermissions$15 = `사용자 및 사용 권한`),
-        (Header_Nav_UsersPermissions_Overview$15 = `개요`),
+        (Header_Nav_UsersPermissions_Overview$14 = `개요`),
         (Header_Nav_UsersPermissions_CompanyDetails$15 = `회사 정보`),
         (Header_Nav_UsersPermissions_Applications$15 = `애플리케이션 보기`),
         (Header_Nav_UsersPermissions_Users$15 = `사용자 관리`),
@@ -55761,7 +55940,7 @@ Error generating stack: ` +
         (change_partner_dialog_desc_part2$15 = `현재 선택된 Steamworks 조직 내의 권한만을 기준으로 Steamworks의 많은 기능을 이용할 수 있습니다.`),
         (change_partner_dialog_desc_part3$15 = `드롭다운 메뉴에서 Steamworks 조직을 선택하여 전환하세요.`),
         (change_partner_dialog_submit$14 = `전환`),
-        (change_partner_dialog_cancel$15 = `취소`),
+        (change_partner_dialog_cancel$14 = `취소`),
         (AppType_TitleCase_Advertising$15 = `프로모션`),
         (AppType_TitleCase_Game$15 = `게임`),
         (AppType_TitleCase_Application$15 = `애플리케이션`),
@@ -55803,7 +55982,7 @@ Error generating stack: ` +
             Header_Global_Documentation_Seeall$15,
           Header_Nav_DocumentationAdmin: Header_Nav_DocumentationAdmin$15,
           Header_Global_Resources: Header_Global_Resources$15,
-          Header_Global_Resources_PCCafe: Header_Global_Resources_PCCafe$15,
+          Header_Global_Resources_PCCafe: Header_Global_Resources_PCCafe$14,
           Header_Global_Resources_Discussions:
             Header_Global_Resources_Discussions$15,
           Header_Global_Resources_VideoTutorials:
@@ -55855,7 +56034,7 @@ Error generating stack: ` +
           Header_Nav_Tools_MeetSteam: Header_Nav_Tools_MeetSteam$15,
           Header_Nav_UsersPermissions: Header_Nav_UsersPermissions$15,
           Header_Nav_UsersPermissions_Overview:
-            Header_Nav_UsersPermissions_Overview$15,
+            Header_Nav_UsersPermissions_Overview$14,
           Header_Nav_UsersPermissions_CompanyDetails:
             Header_Nav_UsersPermissions_CompanyDetails$15,
           Header_Nav_UsersPermissions_Applications:
@@ -55913,7 +56092,7 @@ Error generating stack: ` +
           change_partner_dialog_desc_part2: change_partner_dialog_desc_part2$15,
           change_partner_dialog_desc_part3: change_partner_dialog_desc_part3$15,
           change_partner_dialog_submit: change_partner_dialog_submit$14,
-          change_partner_dialog_cancel: change_partner_dialog_cancel$15,
+          change_partner_dialog_cancel: change_partner_dialog_cancel$14,
           AppType_TitleCase_Advertising: AppType_TitleCase_Advertising$15,
           AppType_TitleCase_Game: AppType_TitleCase_Game$15,
           AppType_TitleCase_Application: AppType_TitleCase_Application$15,
@@ -55986,7 +56165,7 @@ Error generating stack: ` +
       Header_Global_Resources: () => Header_Global_Resources$14,
       Header_Global_Resources_Discussions: () =>
         Header_Global_Resources_Discussions$14,
-      Header_Global_Resources_PCCafe: () => Header_Global_Resources_PCCafe$14,
+      Header_Global_Resources_PCCafe: () => Header_Global_Resources_PCCafe$13,
       Header_Global_Resources_VideoTutorials: () =>
         Header_Global_Resources_VideoTutorials$14,
       Header_Nav_AppsPackages: () => Header_Nav_AppsPackages$14,
@@ -56068,7 +56247,7 @@ Error generating stack: ` +
       Header_Nav_UsersPermissions_Groups: () =>
         Header_Nav_UsersPermissions_Groups$14,
       Header_Nav_UsersPermissions_Overview: () =>
-        Header_Nav_UsersPermissions_Overview$14,
+        Header_Nav_UsersPermissions_Overview$13,
       Header_Nav_UsersPermissions_Users: () =>
         Header_Nav_UsersPermissions_Users$14,
       Header_Nav_ViewDocumentation: () => Header_Nav_ViewDocumentation$14,
@@ -56081,7 +56260,7 @@ Error generating stack: ` +
       Header_Nav_WalletFunding_Usage: () => Header_Nav_WalletFunding_Usage$14,
       Header_Search_By_Appid: () => Header_Search_By_Appid$14,
       Steamworks_Logo_Label: () => Steamworks_Logo_Label$14,
-      change_partner_dialog_cancel: () => change_partner_dialog_cancel$14,
+      change_partner_dialog_cancel: () => change_partner_dialog_cancel$13,
       change_partner_dialog_desc_part1: () =>
         change_partner_dialog_desc_part1$14,
       change_partner_dialog_desc_part2: () =>
@@ -56110,7 +56289,7 @@ Error generating stack: ` +
     Header_Global_Documentation_Seeall$14,
     Header_Nav_DocumentationAdmin$14,
     Header_Global_Resources$14,
-    Header_Global_Resources_PCCafe$14,
+    Header_Global_Resources_PCCafe$13,
     Header_Global_Resources_Discussions$14,
     Header_Global_Resources_VideoTutorials$14,
     Header_Global_News$14,
@@ -56150,7 +56329,7 @@ Error generating stack: ` +
     Header_Nav_Tools_HealthChecks$14,
     Header_Nav_Tools_MeetSteam$14,
     Header_Nav_UsersPermissions$14,
-    Header_Nav_UsersPermissions_Overview$14,
+    Header_Nav_UsersPermissions_Overview$13,
     Header_Nav_UsersPermissions_CompanyDetails$14,
     Header_Nav_UsersPermissions_Applications$14,
     Header_Nav_UsersPermissions_Users$14,
@@ -56197,7 +56376,7 @@ Error generating stack: ` +
     change_partner_dialog_desc_part2$14,
     change_partner_dialog_desc_part3$14,
     change_partner_dialog_submit$13,
-    change_partner_dialog_cancel$14,
+    change_partner_dialog_cancel$13,
     AppType_TitleCase_Advertising$14,
     AppType_TitleCase_Game$14,
     AppType_TitleCase_Application$14,
@@ -56232,7 +56411,7 @@ Error generating stack: ` +
         (Header_Global_Documentation_Seeall$14 = `Ver todos`),
         (Header_Nav_DocumentationAdmin$14 = `Herramientas de administrador`),
         (Header_Global_Resources$14 = `Recursos`),
-        (Header_Global_Resources_PCCafe$14 = `Programa para cibercafés de Steam`),
+        (Header_Global_Resources_PCCafe$13 = `Programa para cibercafés de Steam`),
         (Header_Global_Resources_Discussions$14 = `Discusiones de Steamworks`),
         (Header_Global_Resources_VideoTutorials$14 = `Videotutoriales de Steamworks`),
         (Header_Global_News$14 = `Noticias y actualizaciones`),
@@ -56272,7 +56451,7 @@ Error generating stack: ` +
         (Header_Nav_Tools_HealthChecks$14 = `Acciones recomendadas del catálogo`),
         (Header_Nav_Tools_MeetSteam$14 = `Conoce al equipo de Steam en conferencias de la industria`),
         (Header_Nav_UsersPermissions$14 = `Usuarios y permisos`),
-        (Header_Nav_UsersPermissions_Overview$14 = `Descripción general`),
+        (Header_Nav_UsersPermissions_Overview$13 = `Descripción general`),
         (Header_Nav_UsersPermissions_CompanyDetails$14 = `Detalles de la compañía`),
         (Header_Nav_UsersPermissions_Applications$14 = `Ver aplicaciones`),
         (Header_Nav_UsersPermissions_Users$14 = `Administrar usuarios`),
@@ -56319,7 +56498,7 @@ Error generating stack: ` +
         (change_partner_dialog_desc_part2$14 = `Muchas funciones de Steamworks solo son accesibles según tus permisos dentro de la organización de Steamworks actualmente seleccionada.`),
         (change_partner_dialog_desc_part3$14 = `Selecciona del menú desplegable a continuación para cambiar:`),
         (change_partner_dialog_submit$13 = `Cambiar`),
-        (change_partner_dialog_cancel$14 = `Cancelar `),
+        (change_partner_dialog_cancel$13 = `Cancelar `),
         (AppType_TitleCase_Advertising$14 = `Promoción`),
         (AppType_TitleCase_Game$14 = `Juego`),
         (AppType_TitleCase_Application$14 = `Aplicación`),
@@ -56360,7 +56539,7 @@ Error generating stack: ` +
             Header_Global_Documentation_Seeall$14,
           Header_Nav_DocumentationAdmin: Header_Nav_DocumentationAdmin$14,
           Header_Global_Resources: Header_Global_Resources$14,
-          Header_Global_Resources_PCCafe: Header_Global_Resources_PCCafe$14,
+          Header_Global_Resources_PCCafe: Header_Global_Resources_PCCafe$13,
           Header_Global_Resources_Discussions:
             Header_Global_Resources_Discussions$14,
           Header_Global_Resources_VideoTutorials:
@@ -56412,7 +56591,7 @@ Error generating stack: ` +
           Header_Nav_Tools_MeetSteam: Header_Nav_Tools_MeetSteam$14,
           Header_Nav_UsersPermissions: Header_Nav_UsersPermissions$14,
           Header_Nav_UsersPermissions_Overview:
-            Header_Nav_UsersPermissions_Overview$14,
+            Header_Nav_UsersPermissions_Overview$13,
           Header_Nav_UsersPermissions_CompanyDetails:
             Header_Nav_UsersPermissions_CompanyDetails$14,
           Header_Nav_UsersPermissions_Applications:
@@ -56470,7 +56649,7 @@ Error generating stack: ` +
           change_partner_dialog_desc_part2: change_partner_dialog_desc_part2$14,
           change_partner_dialog_desc_part3: change_partner_dialog_desc_part3$14,
           change_partner_dialog_submit: change_partner_dialog_submit$13,
-          change_partner_dialog_cancel: change_partner_dialog_cancel$14,
+          change_partner_dialog_cancel: change_partner_dialog_cancel$13,
           AppType_TitleCase_Advertising: AppType_TitleCase_Advertising$14,
           AppType_TitleCase_Game: AppType_TitleCase_Game$14,
           AppType_TitleCase_Application: AppType_TitleCase_Application$14,
@@ -56543,7 +56722,6 @@ Error generating stack: ` +
       Header_Global_Resources: () => Header_Global_Resources$13,
       Header_Global_Resources_Discussions: () =>
         Header_Global_Resources_Discussions$13,
-      Header_Global_Resources_PCCafe: () => Header_Global_Resources_PCCafe$13,
       Header_Global_Resources_VideoTutorials: () =>
         Header_Global_Resources_VideoTutorials$13,
       Header_Nav_AppsPackages: () => Header_Nav_AppsPackages$13,
@@ -56621,8 +56799,6 @@ Error generating stack: ` +
         Header_Nav_UsersPermissions_CompanyDetails$13,
       Header_Nav_UsersPermissions_Groups: () =>
         Header_Nav_UsersPermissions_Groups$13,
-      Header_Nav_UsersPermissions_Overview: () =>
-        Header_Nav_UsersPermissions_Overview$13,
       Header_Nav_UsersPermissions_Users: () =>
         Header_Nav_UsersPermissions_Users$13,
       Header_Nav_ViewDocumentation: () => Header_Nav_ViewDocumentation$13,
@@ -56635,7 +56811,6 @@ Error generating stack: ` +
       Header_Nav_WalletFunding_Usage: () => Header_Nav_WalletFunding_Usage$13,
       Header_Search_By_Appid: () => Header_Search_By_Appid$13,
       Steamworks_Logo_Label: () => Steamworks_Logo_Label$13,
-      change_partner_dialog_cancel: () => change_partner_dialog_cancel$13,
       change_partner_dialog_desc_part1: () =>
         change_partner_dialog_desc_part1$13,
       change_partner_dialog_desc_part2: () =>
@@ -56663,7 +56838,6 @@ Error generating stack: ` +
     Header_Global_Documentation_Seeall$13,
     Header_Nav_DocumentationAdmin$13,
     Header_Global_Resources$13,
-    Header_Global_Resources_PCCafe$13,
     Header_Global_Resources_Discussions$13,
     Header_Global_Resources_VideoTutorials$13,
     Header_Global_News$13,
@@ -56701,7 +56875,6 @@ Error generating stack: ` +
     Header_Nav_Tools_HealthChecks$13,
     Header_Nav_Tools_MeetSteam$13,
     Header_Nav_UsersPermissions$13,
-    Header_Nav_UsersPermissions_Overview$13,
     Header_Nav_UsersPermissions_CompanyDetails$13,
     Header_Nav_UsersPermissions_Applications$13,
     Header_Nav_UsersPermissions_Users$13,
@@ -56747,7 +56920,6 @@ Error generating stack: ` +
     change_partner_dialog_desc_part1$13,
     change_partner_dialog_desc_part2$13,
     change_partner_dialog_desc_part3$13,
-    change_partner_dialog_cancel$13,
     AppType_TitleCase_Advertising$13,
     AppType_TitleCase_Game$13,
     AppType_TitleCase_Application$13,
@@ -56782,7 +56954,6 @@ Error generating stack: ` +
         (Header_Global_Documentation_Seeall$13 = `Lihat semua`),
         (Header_Nav_DocumentationAdmin$13 = `Alat Pentadbir`),
         (Header_Global_Resources$13 = `Sumber`),
-        (Header_Global_Resources_PCCafe$13 = `Program PC Café Steam`),
         (Header_Global_Resources_Discussions$13 = `Perbincangan Steamworks`),
         (Header_Global_Resources_VideoTutorials$13 = `Tutorial Video Steamworks`),
         (Header_Global_News$13 = `Berita & Kemas Kini`),
@@ -56820,7 +56991,6 @@ Error generating stack: ` +
         (Header_Nav_Tools_HealthChecks$13 = `Tindakan Katalog Dicadangkan`),
         (Header_Nav_Tools_MeetSteam$13 = `Meet Steam @ Persidangan Industri`),
         (Header_Nav_UsersPermissions$13 = `Pengguna & Kebenaran`),
-        (Header_Nav_UsersPermissions_Overview$13 = `Gambaran`),
         (Header_Nav_UsersPermissions_CompanyDetails$13 = `Butiran Syarikat`),
         (Header_Nav_UsersPermissions_Applications$13 = `Lihat Aplikasi`),
         (Header_Nav_UsersPermissions_Users$13 = `Urus Pengguna`),
@@ -56866,7 +57036,6 @@ Error generating stack: ` +
         (change_partner_dialog_desc_part1$13 = `Akaun Steam anda adalah ahli kepada pelbagai organisasi Steamworks.`),
         (change_partner_dialog_desc_part2$13 = `Banyak ciri Steamworks hanya boleh diakses berdasarkan kebenaran anda dalam organisasi Steamworks terpilih sekarang.`),
         (change_partner_dialog_desc_part3$13 = `Sila pilih dari menu juntai bawah di bawah untuk menukar:`),
-        (change_partner_dialog_cancel$13 = `Batal`),
         (AppType_TitleCase_Advertising$13 = `Promosi`),
         (AppType_TitleCase_Game$13 = `Permainan`),
         (AppType_TitleCase_Application$13 = `Aplikasi`),
@@ -56907,7 +57076,6 @@ Error generating stack: ` +
             Header_Global_Documentation_Seeall$13,
           Header_Nav_DocumentationAdmin: Header_Nav_DocumentationAdmin$13,
           Header_Global_Resources: Header_Global_Resources$13,
-          Header_Global_Resources_PCCafe: Header_Global_Resources_PCCafe$13,
           Header_Global_Resources_Discussions:
             Header_Global_Resources_Discussions$13,
           Header_Global_Resources_VideoTutorials:
@@ -56955,8 +57123,6 @@ Error generating stack: ` +
           Header_Nav_Tools_HealthChecks: Header_Nav_Tools_HealthChecks$13,
           Header_Nav_Tools_MeetSteam: Header_Nav_Tools_MeetSteam$13,
           Header_Nav_UsersPermissions: Header_Nav_UsersPermissions$13,
-          Header_Nav_UsersPermissions_Overview:
-            Header_Nav_UsersPermissions_Overview$13,
           Header_Nav_UsersPermissions_CompanyDetails:
             Header_Nav_UsersPermissions_CompanyDetails$13,
           Header_Nav_UsersPermissions_Applications:
@@ -57013,7 +57179,6 @@ Error generating stack: ` +
           change_partner_dialog_desc_part1: change_partner_dialog_desc_part1$13,
           change_partner_dialog_desc_part2: change_partner_dialog_desc_part2$13,
           change_partner_dialog_desc_part3: change_partner_dialog_desc_part3$13,
-          change_partner_dialog_cancel: change_partner_dialog_cancel$13,
           AppType_TitleCase_Advertising: AppType_TitleCase_Advertising$13,
           AppType_TitleCase_Game: AppType_TitleCase_Game$13,
           AppType_TitleCase_Application: AppType_TitleCase_Application$13,
@@ -65102,7 +65267,7 @@ Error generating stack: ` +
         (global_menu_view_wallet$30 = `عرض محفظتي`),
         (global_menu_view_wallet_with_amount$30 = `عرض محفظتي: <1>%1$s</1>`),
         (m_ext_new$30 = `الجديد`),
-        (Cart_CountWidget$30 = `عربة التسوق (%1$s)`),
+        (Cart_CountWidget$30 = `سلة التسوق (%1$s)`),
         (responsive_menu_wallet_balance$30 = `المحفظة (%1$s)`),
         (responsive_footer_copyright$30 = `©️ Valve Corporation. جميع الحقوق محفوظة. تُعد كل العلامات التجارية ملكًا لأصحابها المعنيين في الولايات المتحدة ودول أخرى.`),
         (Common_Footer_PrivacyPolicy$30 = `سياسة الخصوصية`),

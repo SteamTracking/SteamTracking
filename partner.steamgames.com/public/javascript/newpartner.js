@@ -670,7 +670,7 @@ function SignWalletCodePurchaseAgreement( returnURL )
 		ShowAlertDialog('Warning', 'By selecting the box to the left, you are accepting the Steam Wallet Code Reseller agreement as an authorized representative of the party you identified in the "Company Legal Name" field. These Wallet Code Purchase agreements takes effect upon Valve’s acceptance of it by email notice to you.');
 		return;
 	}
-	
+
 	var inviteID = $J("#inviteID");
 
 	var waitingDialog = ShowBlockingWaitDialog( 'Saving',  'Saving your information...'  );
@@ -878,7 +878,7 @@ function SignLatestCafeWalletFundingAgreement( returnURL )
 		ShowAlertDialog('Warning', 'You must agree to the terms in the Steam Café Wallet Funding License Agreement before continuing.');
 		return;
 	}
-	
+
 	var inviteID = $J("#inviteID");
 
 	var waitingDialog = ShowBlockingWaitDialog( 'Saving',  'Saving your information...'  );
@@ -1121,43 +1121,16 @@ function SignLatestPurchaseOncePolicy( returnURL )
 
 function EnterBankDetails()
 {
-	var dialog = ShowDialog( 'Enter Bank Details', $J( "#BankAccountRedirectModal" ) );
-	dialog.SetRemoveContentOnDismissal( false );
+	ShowPageElementDialog( 'Enter Bank Details', $J( "#BankAccountRedirectModal" ), { nMaxWidth: 500 } );
 }
 
-function EnterKYCDetails( eKYCProvider )
+function CallAjaxMethodThatContactsThirdPartyService( method )
 {
 	var waitingDialog = ShowBlockingWaitDialog( 'Please Wait', 'Contacting the third party service...' );
 	$J.ajax(
 		{
 			type: "POST",
-			url: 'https://partner.steamgames.com/newpartner/ajaxstartkycworkflow/',
-			data: {
-				'sessionid': g_sessionID,
-				'kycprovider': eKYCProvider,
-			},
-			success: function ( response ) {
-				if ( response.success == 1 )
-				{
-					top.location.href = response.url;
-				}
-				else
-				{
-					waitingDialog.Dismiss();
-					ShowAlertDialog( 'Error', 'An error was encountered while processing your request: ' + response.success );
-				}
-			}
-		}
-	);
-}
-
-function EnterTaxDetails()
-{
-	var waitingDialog = ShowBlockingWaitDialog( 'Please Wait', 'Contacting the third party service...' );
-	$J.ajax(
-		{
-			type: "POST",
-			url: 'https://partner.steamgames.com/newpartner/ajaxstarttaxidentityworkflow/',
+			url: 'https://partner.steamgames.com/newpartner/' + method + '/',
 			data: {'sessionid': g_sessionID},
 			success: function ( response ) {
 				if ( response.success == 1 )
@@ -1172,6 +1145,21 @@ function EnterTaxDetails()
 			}
 		}
 	);
+}
+
+function EnterKYCDetails()
+{
+	CallAjaxMethodThatContactsThirdPartyService( 'ajaxstartkycworkflow' );
+}
+
+function EnterTaxDetails()
+{
+	CallAjaxMethodThatContactsThirdPartyService( 'ajaxstarttaxidentityworkflow' );
+}
+
+function SumsubOptin()
+{
+	CallAjaxMethodThatContactsThirdPartyService( 'ajaxperformsumsuboptin' );
 }
 
 function Abandon()

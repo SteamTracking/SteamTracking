@@ -4,7 +4,7 @@
 import { o as e } from "./chunk~f025431ab0.js";
 import { It as t, dt as n } from "./chunk~01cfc309bf.js";
 import { o as r } from "./chunk~af36c62e9f.js";
-import { Gc as i, Ko as a, Pc as o, cb as s, g as c, ix as l } from "./main.js";
+import { Hc as i, Uo as a, ex as o, g as s, jc as c, sb as l } from "./main.js";
 import { i as u, r as d } from "./chunk~7401689b78.js";
 import { t as f } from "./chunk~237be05bcf.js";
 var p = e(t(), 1),
@@ -16,7 +16,7 @@ function _(e) {
     n = f(),
     [_] = r(`inqueue`, `0`),
     [v, y] = (0, p.useState)(!1),
-    b = l(),
+    b = o(),
     { eStoreDiscoveryQueueType: x, storePageFilter: S } = p.useMemo(() => {
       if (_?.length > 0) {
         let e = _.split(`_`),
@@ -29,7 +29,7 @@ function _(e) {
       }
       return { eStoreDiscoveryQueueType: 0, storePageFilter: void 0 };
     }, [_]),
-    { showDiscoveryQueue: C } = c(x, { includeAppID: t, storePageFilter: S }),
+    { showDiscoveryQueue: C } = s(x, { includeAppID: t, storePageFilter: S }),
     w = p.useCallback(() => {
       y(!0);
     }, []),
@@ -41,15 +41,15 @@ function _(e) {
         className: m,
         onSecondaryButton: w,
         onOKButton: C,
-        onOKActionDescription: s(`#DiscoveryQueue_ResumeWizard`),
-        onSecondaryActionDescription: s(`#Button_Close`),
+        onOKActionDescription: l(`#DiscoveryQueue_ResumeWizard`),
+        onSecondaryActionDescription: l(`#Button_Close`),
         children: [
           (0, g.jsxs)(`div`, {
             onClick: C,
             className: h,
             children: [
               (0, g.jsx)(a, {}),
-              s(`#DiscoveryQueue_ResumeWizard`),
+              l(`#DiscoveryQueue_ResumeWizard`),
               T?.length > 0 && `: ` + T,
             ],
           }),
@@ -57,7 +57,7 @@ function _(e) {
             (0, g.jsx)(`div`, {
               className: `CqOWAiNFmcU-`,
               onClick: w,
-              children: (0, g.jsx)(o, {}),
+              children: (0, g.jsx)(c, {}),
             }),
         ],
       });

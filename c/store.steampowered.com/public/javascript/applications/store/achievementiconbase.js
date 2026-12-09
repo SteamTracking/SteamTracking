@@ -100,6 +100,9 @@ function _(_, _) {
 function _(_, _) {
   return _.Localize(`#Achievements_PercentFormat`, _.toLocaleString(_(), _));
 }
+function _() {
+  return _.Localize(`#Achievements_Set_DLCLabel`);
+}
 function _(_) {
   return _ === void 0
     ? ``

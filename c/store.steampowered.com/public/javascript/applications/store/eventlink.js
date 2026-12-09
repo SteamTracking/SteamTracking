@@ -96,6 +96,12 @@ function _() {
 function _() {
   return !1;
 }
+function _(_, _) {
+  let _ = `${_}curator/${_.clanSteamID.GetAccountID()}`;
+  return _.BIsCreatorHomeSaleLanding() && _.GetSaleVanity()
+    ? `${_}/sale/${encodeURIComponent(_.GetSaleVanity().toLowerCase())}`
+    : _;
+}
 function _(_) {
   return _.clanSteamID.GetAccountID() === 45479024 && !1;
 }
@@ -174,7 +180,7 @@ function _(_, _, _, _) {
         ? _
           ? `${_(_)}/${_.GetSaleUpdateLandingPageVanity()}`
           : _
-            ? `${_}curator/${_.clanSteamID.GetAccountID()}`
+            ? _(_, _)
             : _ +
               _(
                 _.clanSteamID.GetAccountID(),
@@ -190,7 +196,7 @@ function _(_, _, _, _) {
       if (_.clanSteamID.GetAccountID() == _())
         return `${_.STORE_BASE_URL}meetsteam/${_}`;
       if (_) return `${_(_)}/${_.GetSaleUpdateLandingPageVanity()}`;
-      if (_) return `${_}curator/${_.clanSteamID.GetAccountID()}`;
+      if (_) return _(_, _);
       {
         let _ = _.appid
             ? `app/${_.appid}`

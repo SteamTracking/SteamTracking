@@ -4,67 +4,67 @@
 import { o as e } from "./chunk~f025431ab0.js";
 import { It as t, dt as n } from "./chunk~01cfc309bf.js";
 import {
-  $n as r,
-  $u as i,
+  $l as r,
+  $n as i,
   Ba as a,
-  Hi as o,
-  Kn as s,
-  Lr as c,
-  Rc as l,
-  Ur as u,
-  Va as d,
-  Wn as f,
-  Xn as p,
-  Zn as m,
-  bn as h,
-  er as g,
-  fl as _,
-  gr as v,
-  hr as y,
-  ix as b,
-  nu as x,
-  qn as S,
-  vl as C,
+  Fc as o,
+  Gn as s,
+  Hr as c,
+  Ir as l,
+  Kn as u,
+  Qn as d,
+  Vi as f,
+  Wn as p,
+  Xn as m,
+  Xu as h,
+  Yn as g,
+  bn as _,
+  ex as v,
+  hl as y,
+  hr as b,
+  ll as x,
+  mr as S,
+  za as C,
 } from "./main.js";
 var w = e(t()),
   T = n();
 function E(e) {
   let { popup: t, className: n, ...r } = e,
-    a = m(t),
-    o = w.useRef(null);
+    i = m(t),
+    a = w.useRef(null);
   return (
     w.useEffect(() => {
-      let e = o.current;
-      if (e && i(t, `Window.SetResizeGrip`)) {
+      let e = a.current;
+      if (e && h(t, `Window.SetResizeGrip`)) {
         let n = 0,
           r = 0,
-          i = e.getBoundingClientRect(),
+          a = e.getBoundingClientRect(),
           o = e.ownerDocument.defaultView;
-        (i &&
+        (a &&
           o &&
-          !a &&
-          ((n = Math.ceil(o.innerWidth - i.left)),
-          (r = Math.ceil(o.innerHeight - i.top))),
+          !i &&
+          ((n = Math.ceil(o.innerWidth - a.left)),
+          (r = Math.ceil(o.innerHeight - a.top))),
           t.SteamClient.Window.SetResizeGrip(n, r));
       }
       return () => {
-        i(t, `Window.SetResizeGrip`) &&
+        h(t, `Window.SetResizeGrip`) &&
           t.SteamClient.Window.SetResizeGrip(0, 0);
       };
-    }, [t, a]),
-    a
+    }, [t, i]),
+    i
       ? null
       : (0, T.jsx)(`div`, {
-          className: l(`window_resize_grip`, n),
-          ref: o,
+          className: o(`window_resize_grip`, n),
+          ref: a,
           ...r,
         })
   );
 }
 var D = (e) => O({ modal: !0, ...e });
 function O(e) {
-  let t = d().ownerWindow,
-    n = b(),
+  let t = a().ownerWindow,
+    n = v(),
     [r, i] = w.useState(() =>
       n ||
       (e.onlyPopoutIfNeeded === !0 &&
@@ -75,14 +75,14 @@ function O(e) {
         : `popout`,
     );
   return r === `inline`
-    ? (0, T.jsx)(h, { active: !0, children: e.children })
+    ? (0, T.jsx)(_, { active: !0, children: e.children })
     : r === `popout`
       ? (0, T.jsx)(A, { ...e })
       : null;
 }
 function k(e) {
   let { popup: t, children: n, bFitToContent: r, className: i, ...a } = e,
-    o = w.useCallback(
+    s = w.useCallback(
       (e) => {
         let n = Math.ceil(e.borderBoxSize[0].inlineSize),
           r = Math.ceil(e.borderBoxSize[0].blockSize);
@@ -90,10 +90,10 @@ function k(e) {
       },
       [t],
     ),
-    s = C(o);
+    c = y(s);
   return (0, T.jsx)(`div`, {
-    className: l(`PopupFullWindow`, r && `FitToContent`, i),
-    ref: r ? s : void 0,
+    className: o(`PopupFullWindow`, r && `FitToContent`, i),
+    ref: r ? c : void 0,
     ...a,
     children: n,
   });
@@ -102,33 +102,33 @@ function A(e) {
   let {
       strName: t,
       strTitle: n,
-      popupWidth: i,
-      popupHeight: l,
-      browserType: f,
-      onDismiss: m,
-      bFitToContent: h,
+      popupWidth: o,
+      popupHeight: p,
+      browserType: m,
+      onDismiss: h,
+      bFitToContent: _,
       refPopup: v,
       children: y,
       titleBarClassName: b,
-      saveDimensionsKey: C,
+      saveDimensionsKey: S,
     } = e,
-    D = d()?.ownerWindow,
-    O = S(),
-    A = { ...g(C), onClose: m },
+    D = a()?.ownerWindow,
+    O = u(),
+    A = { ...i(S), onClose: h },
     M = 0;
-  (e.resizable && (M |= c.Resizable),
-    (e.minWidth || e.minHeight) && (M |= c.ApplyBrowserScaleToDimensions),
-    e.fullscreen && (M |= c.FullScreen));
+  (e.resizable && (M |= l.Resizable),
+    (e.minWidth || e.minHeight) && (M |= l.ApplyBrowserScaleToDimensions),
+    e.fullscreen && (M |= l.FullScreen));
   let N = `PopupWindow_` + (t ? `${t}_` : ``) + w.useId(),
-    { popup: P, element: F } = r(
+    { popup: P, element: F } = d(
       N,
       {
         title: n,
-        dimensions: { width: i, height: l },
+        dimensions: { width: o, height: p },
         html_class: `client_chat_frame fullheight ModalDialogPopup`,
         body_class: `fullheight ModalDialogBody`,
         popup_class: `fullheight`,
-        browserType: f,
+        browserType: m,
         minWidth: e.minWidth,
         minHeight: e.minHeight,
         replace_existing_popup: !0,
@@ -139,7 +139,7 @@ function A(e) {
       A,
     );
   if (
-    (w.useEffect(() => (x(v, P), () => x(v, void 0)), [v, P]),
+    (w.useEffect(() => (r(v, P), () => r(v, void 0)), [v, P]),
     w.useEffect(() => {
       P && (P.document.title = n ?? t);
     }, [P, n, t]),
@@ -151,22 +151,22 @@ function A(e) {
   return (0, T.jsxs)(T.Fragment, {
     children: [
       I && (0, T.jsx)(j, { popup: P }),
-      _(
-        (0, T.jsx)(a, {
+      x(
+        (0, T.jsx)(C, {
           ownerWindow: P,
-          children: (0, T.jsxs)(o, {
+          children: (0, T.jsxs)(f, {
             children: [
               (0, T.jsxs)(k, {
                 popup: P,
-                bFitToContent: h,
-                onContextMenu: u,
+                bFitToContent: _,
+                onContextMenu: c,
                 children: [
-                  (0, T.jsx)(p, {
+                  (0, T.jsx)(g, {
                     className: b,
                     hideMin: L,
                     hideMax: L,
                     popup: P,
-                    hideActions: !m,
+                    hideActions: !h,
                   }),
                   (0, T.jsx)(s, {
                     bCenterPopupsOnWindow: O?.BCenterPopupsOnWindow(),
@@ -178,7 +178,7 @@ function A(e) {
                   }),
                 ],
               }),
-              e.resizable && !h && (0, T.jsx)(E, { popup: P }),
+              e.resizable && !_ && (0, T.jsx)(E, { popup: P }),
             ],
           }),
         }),
@@ -194,7 +194,7 @@ function j(e) {
     }, [t]);
   return (
     w.useEffect(n, [n]),
-    (0, T.jsx)(h, {
+    (0, T.jsx)(_, {
       active: !0,
       children: (0, T.jsx)(`div`, {
         style: { position: `fixed`, left: 0, top: 0, right: 0, bottom: 0 },
@@ -220,15 +220,15 @@ function N(e) {
       ...s
     } = e,
     { headerId: c, context: l } = M({ labelledBy: e[`aria-labelledby`] });
-  return (0, T.jsx)(v.Provider, {
+  return (0, T.jsx)(b.Provider, {
     value: l,
-    children: (0, T.jsx)(h, {
+    children: (0, T.jsx)(_, {
       active: t,
-      children: (0, T.jsx)(f, {
+      children: (0, T.jsx)(p, {
         onEscKeypress: n,
         className: i,
         bGamepadUIScrollWithin: a,
-        children: (0, T.jsx)(y, {
+        children: (0, T.jsx)(S, {
           role: `dialog`,
           "aria-labelledby": c,
           className: r,
@@ -241,7 +241,7 @@ function N(e) {
 }
 function P(e) {
   let { className: t, children: n } = e;
-  return (0, T.jsx)(h, {
+  return (0, T.jsx)(_, {
     active: !0,
     children: (0, T.jsx)(`div`, { className: t, children: n }),
   });

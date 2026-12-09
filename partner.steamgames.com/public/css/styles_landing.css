@@ -2928,6 +2928,12 @@ ul.actualUL li,
 	width: 100%;
 }
 
+/* Widen only the "mark build ready for review" dialog; overrides the shared 500px .newmodal_prompt_with_textarea width */
+#confirm_build_ready_dialog .newmodal_prompt_with_textarea {
+	width: 700px;
+	max-width: 100%;
+}
+
 /* App landing release steps */
 .releaseProgressContainer {
 			font-family: "Motiva Sans", Sans-serif;
@@ -4076,12 +4082,18 @@ div#webapi_panel a.webapi_key_unsecured {
 	margin-bottom: 0px;
 }
 
+.checkboxGroup {
+	margin-bottom: 4px;
+	border: 1px solid rgba(255,255,255,0.2);
+	padding: 8px 8px;
+	border-radius: 5px;
+}
+
 .checkboxRow {
 	display: flex;
 	flex-direction: row;
 	gap: 4px;
 	align-items: start;
-	margin-bottom: 4px;
 }
 
 .checkboxRow b {
@@ -4093,6 +4105,69 @@ div#webapi_panel a.webapi_key_unsecured {
 	display: flex;
 	flex-direction: column;
 	margin-bottom: 14px;
+}
+
+.build_review_branch_section {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+}
+
+.build_review_branch_list {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	margin-left: 4px;
+}
+
+.build_review_branch_row {
+	align-items: center;
+	background: rgba(255, 255, 255, 0.1);
+	padding: 3px 2px 3px 6px;
+}
+
+.build_review_branch_row:has(input:checked) {
+	background: #3090bfa1;
+}
+
+.build_review_branch_row input {
+	margin: unset;
+}
+
+.build_review_branch_row label {
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	color: #d8dce0;
+	cursor: pointer;
+	flex-grow: 1;
+}
+.build_review_branch_name {
+	width: 50%;
+}
+
+.build_review_branch_build {
+	margin-left: 8px;
+}
+
+.build_review_branch_row.build_review_branch_disabled {
+	background: #e2404426;
+	border-inline-start: solid 2px #e24044;
+}
+
+.build_review_branch_row.build_review_branch_disabled label {
+	cursor: default;
+}
+
+.build_review_branch_error {
+	font-size: 13px;
+	color: #e24044;
+	padding-inline-start: 8px;
+}
+
+.build_review_branch_error a {
+	color: inherit;
+	text-decoration: underline;
 }
 
 .emphasis,
@@ -4108,6 +4183,7 @@ div.emphasis,
 .feature_list {
 	display: flex;
 	flex-direction: row;
+	margin-block-start: 6px;
 	flex-wrap: wrap;
 	gap: 4px;
 }

@@ -1,11 +1,12 @@
 import { _ } from "./chunk~f025431ab0.js";
 import { _, _ } from "./chunk~01cfc309bf.js";
-import { _, _, _, _ } from "./chunk~4eed35ad1f.js";
+import { _, _, _, _, _ } from "./chunk~4eed35ad1f.js";
 import { _ } from "./chunk~56437c278a.js";
 import { _ } from "./chunk~21cdc464a1.js";
 import { _ } from "./chunk~710e3cfd2f.js";
 import { _ } from "./chunk~4d16ce5d1a.js";
 import {
+  _,
   _,
   _,
   _,
@@ -349,13 +350,19 @@ function _(_) {
     _ = _(_, _ || _ ? `main_capsule` : `hero_capsule`),
     { data: _ } = _(),
     _ = _?.preferences?.disable_microtrailers,
-    _ = _ || _ || _;
+    _ = _ || _ || _,
+    { data: _ } = _({
+      appid: _.nAppID,
+    }),
+    _ = !!_?.excluded_content_descriptorids?.length,
+    _ = _ === void 0 || _;
   return (0, _.jsx)(_, {
     feature: _,
     children: (0, _.jsx)(_, {
       itemid: {
         appid: _.nAppID,
       },
+      preferOwnedOrWishlistedOverExcluded: !0,
       children: (0, _.jsxs)(_, {
         className: _,
         onGamepadFocus: () => _(!0),
@@ -377,7 +384,7 @@ function _(_) {
                 onMouseOut: () => _(!1),
                 children: [
                   (0, _.jsx)(`img`, {
-                    className: _,
+                    className: _(_, _ && `oHnt-uNqzYw-`),
                     src: _,
                     alt: ``,
                   }),
@@ -387,9 +394,18 @@ function _(_) {
                       _: {
                         appid: _.nAppID,
                       },
+                    }),
+                  !_ &&
+                    _ &&
+                    _ &&
+                    (0, _.jsx)(_, {
+                      _: {
+                        appid: _.nAppID,
+                      },
                       nIntervalMS: 1e3,
                     }),
                   !_ &&
+                    !_ &&
                     (0, _.jsx)(_, {
                       _: {
                         appid: _.nAppID,

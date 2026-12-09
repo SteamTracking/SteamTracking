@@ -2,20 +2,20 @@
  ****/
 
 import { o as e } from "./chunk~f025431ab0.js";
-import { It as t, T as n, st as r } from "./chunk~01cfc309bf.js";
+import { Rt as t, T as n, lt as r } from "./chunk~01cfc309bf.js";
 import {
-  Fh as i,
+  $h as i,
   Hs as a,
   Ju as o,
   Kt as s,
-  Ot as c,
-  Wt as l,
-  Zh as u,
-  bu as d,
-  cd as f,
-  ma as p,
-  ms as m,
-  rh as h,
+  Lh as c,
+  Ot as l,
+  Wt as u,
+  ah as d,
+  bu as f,
+  cd as p,
+  ma as m,
+  ms as h,
   vf as g,
 } from "./main.js";
 var _ = e(t(), 1),
@@ -62,19 +62,19 @@ function E(e) {
       max: a,
       onValueChange: o,
       value: c,
-      step: u = 1,
+      step: l = 1,
       onValueSettled: d,
       ...f
     } = r,
     p = {
       min: i,
       max: a,
-      step: u,
+      step: l,
       value: c,
       onValueChange: o,
       onValueSettled: d,
     },
-    m = s({ ...f, className: v }, l),
+    m = s({ ...f, className: v }, u),
     h = (0, _.useRef)(null),
     g = (0, _.useRef)(null),
     [b] = (0, _.useState)(() => new Set()),
@@ -109,7 +109,7 @@ function E(e) {
               value: N(D(h.current, t, e.clientX), [0, t.width], [i, a]),
               min: i,
               max: a,
-              step: u,
+              step: l,
             }),
             r = [...c];
           ((r[g.current.activeValueIndex] = n),
@@ -123,10 +123,10 @@ function E(e) {
         if (!h.current || g.current?.bMoved) return;
         let t = h.current.getBoundingClientRect(),
           n = N(D(h.current, t, e.clientX), [0, t.width], [i, a]),
-          r = P({ value: n, min: i, max: a, step: u }),
+          r = P({ value: n, min: i, max: a, step: l }),
           s = k(c, n),
-          l = [...c];
-        ((l[s] = r), o(l), d && d(l));
+          u = [...c];
+        ((u[s] = r), o(u), d && d(u));
       },
       children: (0, C.jsx)(`div`, { className: y, children: t }),
     }),
@@ -152,20 +152,20 @@ function k(e, t) {
 }
 function A(e) {
   let { render: t, ...n } = e;
-  return c(t, (0, C.jsx)(`div`, { className: b }), n, void 0);
+  return l(t, (0, C.jsx)(`div`, { className: b }), n, void 0);
 }
 function j(e) {
   let { start: t, end: n, render: r } = e,
-    i = (0, _.useContext)(T);
-  u(i, `SliderRange must be used within a SliderRoot!`);
-  let { min: a, max: o } = i,
-    s = F(t, a, o),
-    l = 100 - F(n, a, o);
-  return c(
+    a = (0, _.useContext)(T);
+  i(a, `SliderRange must be used within a SliderRoot!`);
+  let { min: o, max: s } = a,
+    c = F(t, o, s),
+    u = 100 - F(n, o, s);
+  return l(
     r,
     (0, C.jsx)(`div`, {
       className: x,
-      style: { "--pct-left": `${s}%`, "--pct-right": `${l}%` },
+      style: { "--pct-left": `${c}%`, "--pct-right": `${u}%` },
     }),
     {},
     void 0,
@@ -174,24 +174,24 @@ function j(e) {
 function M(e) {
   let { render: t } = e,
     n = (0, _.useContext)(T);
-  u(n, `SliderHandle must be used within a SliderRoot!`);
+  i(n, `SliderHandle must be used within a SliderRoot!`);
   let {
       min: r,
-      max: i,
-      handles: a,
-      value: o,
-      step: s = 1,
-      onValueChange: l,
+      max: a,
+      handles: o,
+      value: s,
+      step: c = 1,
+      onValueChange: u,
       onValueSettled: d,
     } = n,
     [f, p] = (0, _.useState)(null),
     [m, h] = (0, _.useState)(-1);
   (0, _.useEffect)(
-    () => (f ? (a.add(f), h(a.size - 1), () => a.delete(f)) : () => {}),
-    [f, a],
+    () => (f ? (o.add(f), h(o.size - 1), () => o.delete(f)) : () => {}),
+    [f, o],
   );
   let g = m > -1,
-    v = { "--handle-pct": `${F(g ? o[m] : r, r, i)}%` },
+    v = { "--handle-pct": `${F(g ? s[m] : r, r, a)}%` },
     y = (e) => {
       switch (e.key) {
         case `ArrowRight`:
@@ -201,12 +201,12 @@ function M(e) {
           let t = `ArrowRight`;
           e.currentTarget.matches(`:dir(rtl)`) && (t = `ArrowLeft`);
           let n = e.key === t || e.key === `ArrowUp`,
-            a = s * (n ? 1 : -1),
-            c = P({ value: o[m] + a, min: r, max: i, step: s }),
-            u = [...o];
-          ((u[m] = O(o, m, c)),
-            l(u),
-            d && d(u),
+            i = c * (n ? 1 : -1),
+            o = P({ value: s[m] + i, min: r, max: a, step: c }),
+            l = [...s];
+          ((l[m] = O(s, m, o)),
+            u(l),
+            d && d(l),
             e.preventDefault(),
             e.stopPropagation());
           break;
@@ -214,12 +214,12 @@ function M(e) {
         case `PageUp`:
         case `PageDown`: {
           let t = e.key === `PageUp`,
-            n = Math.round((i - r) / 10) * (t ? 1 : -1),
-            a = P({ value: o[m] + n, min: r, max: i, step: s }),
-            c = [...o];
-          ((c[m] = O(o, m, a)),
-            l(c),
-            d && d(c),
+            n = Math.round((a - r) / 10) * (t ? 1 : -1),
+            i = P({ value: s[m] + n, min: r, max: a, step: c }),
+            o = [...s];
+          ((o[m] = O(s, m, i)),
+            u(o),
+            d && d(o),
             e.preventDefault(),
             e.stopPropagation());
           break;
@@ -230,26 +230,26 @@ function M(e) {
   let b = {
     ref: p,
     role: `slider`,
-    "aria-valuenow": o[m],
+    "aria-valuenow": s[m],
     "aria-valuemin": r,
-    "aria-valuemax": i,
+    "aria-valuemax": a,
     tabIndex: 0,
     onKeyDown: y,
   };
-  return c(t, (0, C.jsx)(`span`, { className: S, style: v }), b, {
-    value: o[m],
+  return l(t, (0, C.jsx)(`span`, { className: S, style: v }), b, {
+    value: s[m],
     bDragActive: n.bDragActive,
   });
 }
 function N(e, t, n) {
   if (t[0] === t[1] || n[0] === n[1]) return n[0];
   let r = ((n[1] - n[0]) / (t[1] - t[0])) * (e - t[0]) + n[0];
-  return h(r, n[0], n[1]);
+  return d(r, n[0], n[1]);
 }
 function P(e) {
   let { value: t, min: n, max: r, step: i } = e,
     a = Math.round((t - n) / i) / (1 / i);
-  return h(a + n, n, r);
+  return d(a + n, n, r);
 }
 function F(e, t, n) {
   return ((e - t) / (n - t)) * 100;
@@ -282,7 +282,7 @@ function L(e, t) {
           ? (s = t.constructor(o !== `false`))
           : t != null && t != null && (s = t.constructor(o))
         : (s = o)),
-    f(R.Get().GetLocalStoreChangeCallback(e), r),
+    p(R.Get().GetLocalStoreChangeCallback(e), r),
     [s, a]
   );
 }
@@ -291,7 +291,7 @@ var R = class e {
   GetLocalStoreChangeCallback(e) {
     return (
       this.m_mapChangeCallback.has(e) ||
-        this.m_mapChangeCallback.set(e, new i()),
+        this.m_mapChangeCallback.set(e, new c()),
       this.m_mapChangeCallback.get(e)
     );
   }
@@ -441,10 +441,10 @@ function ue(e) {
   return (
     o && (s /= 100),
     {
-      r: h(Math.round(parseFloat(n)), 0, 255),
-      g: h(Math.round(parseFloat(r)), 0, 255),
-      b: h(Math.round(parseFloat(i)), 0, 255),
-      a: h(s, 0, 1),
+      r: d(Math.round(parseFloat(n)), 0, 255),
+      g: d(Math.round(parseFloat(r)), 0, 255),
+      b: d(Math.round(parseFloat(i)), 0, 255),
+      a: d(s, 0, 1),
     }
   );
 }
@@ -524,11 +524,11 @@ function Pe(e) {
       },
       [i, n],
     ),
-    f = V(s),
-    p = H({ ...f, a: 1 }, `hex`),
-    m = U(f);
+    d = V(s),
+    p = H({ ...d, a: 1 }, `hex`),
+    m = U(d);
   return (0, C.jsxs)(`div`, {
-    className: d(pe, `noOpinionatedGlobalStyles`),
+    className: f(pe, `noOpinionatedGlobalStyles`),
     style: {
       "--colorpicker-hue": `hsl( ${s.h}deg 100% 50% )`,
       "--colorpicker-opaque": p,
@@ -557,7 +557,7 @@ function Pe(e) {
       (0, C.jsx)(ze, { hsva: s, disableAlpha: i, fnSetColor: u, onSubmit: a }),
       (0, C.jsx)(Ve, {
         strCurrentHex: p,
-        bOpaque: f.a >= 1,
+        bOpaque: d.a >= 1,
         fnPick: (e) => {
           let t = Y(e, s.h, i);
           t && u(t);
@@ -589,7 +589,7 @@ function Le(e) {
     let n = t.currentTarget.getBoundingClientRect(),
       r = n.width ? (t.clientX - n.left) / n.width : 0,
       i = n.height ? (t.clientY - n.top) / n.height : 0;
-    e(h(r, 0, 1), h(i, 0, 1));
+    e(d(r, 0, 1), d(i, 0, 1));
   };
   return {
     onPointerDown: (e) => {
@@ -626,7 +626,7 @@ function Re(e) {
         i = X(e, `ArrowUp`, `ArrowDown`);
       (r !== void 0 || i !== void 0) &&
         (e.preventDefault(),
-        n({ ...t, s: h(t.s + (r ?? 0), 0, 1), v: h(t.v + (i ?? 0), 0, 1) }));
+        n({ ...t, s: d(t.s + (r ?? 0), 0, 1), v: d(t.v + (i ?? 0), 0, 1) }));
     },
     ...r,
     children: (0, C.jsx)(`div`, {
@@ -652,7 +652,7 @@ function Z(e) {
       value: [i],
       onValueChange: (e) => o(e[0]),
       children: (0, C.jsx)(w.Track, {
-        render: (0, C.jsx)(`div`, { className: d(ge, t) }),
+        render: (0, C.jsx)(`div`, { className: f(ge, t) }),
         children: (0, C.jsx)(w.Handle, {
           render: (e) =>
             (0, C.jsx)(`span`, {
@@ -673,7 +673,7 @@ function ze(e) {
     s = z.find((e) => e === a) ?? `hex`,
     [c, l] = (0, _.useState)(void 0),
     u = H(V(t), s),
-    f = c !== void 0 && c.trim() !== `` && !G(c),
+    d = c !== void 0 && c.trim() !== `` && !G(c),
     p = (e) => {
       l(e);
       let i = Y(e, t.h, n);
@@ -690,12 +690,12 @@ function ze(e) {
         children: [
           (0, C.jsx)(`div`, { className: be, "aria-hidden": !0 }),
           (0, C.jsx)(`input`, {
-            className: d(xe, f && `_5Zk11eFAaLo-`),
+            className: f(xe, d && `_5Zk11eFAaLo-`),
             type: `text`,
             spellCheck: !1,
             autoComplete: `off`,
             "aria-label": g.Localize(`#ColorPicker_ColorValue`),
-            "aria-invalid": f,
+            "aria-invalid": d,
             value: c ?? u,
             onChange: (e) => p(e.currentTarget.value),
             onBlur: () => l(void 0),
@@ -706,7 +706,7 @@ function ze(e) {
           (0, C.jsx)(Be, { hsva: t, disableAlpha: n, fnSetColor: r }),
         ],
       }),
-      f &&
+      d &&
         (0, C.jsx)(`div`, {
           className: `tHsVe8Ptn-s-`,
           children: g.Localize(`#ColorPicker_InvalidColor`),
@@ -721,7 +721,7 @@ function ze(e) {
               type: `button`,
               role: `radio`,
               "aria-checked": e === s,
-              className: d(we, e === s && `wBwV8sUsuTo-`),
+              className: f(we, e === s && `wBwV8sUsuTo-`),
               onClick: () => m(e),
               children: e.toUpperCase(),
             },
@@ -750,14 +750,14 @@ function Be(e) {
   };
   if (!i) return null;
   let s = g.Localize(`#Sale_BackgroundColorPicker`);
-  return (0, C.jsx)(m, {
+  return (0, C.jsx)(h, {
     toolTipContent: s,
     children: (0, C.jsx)(`button`, {
       type: `button`,
       className: Se,
       "aria-label": s,
       onClick: o,
-      children: (0, C.jsx)(p, {}),
+      children: (0, C.jsx)(m, {}),
     }),
   });
 }
@@ -773,7 +773,7 @@ function Ve(e) {
         `button`,
         {
           type: `button`,
-          className: d(Ee, i && `wBwV8sUsuTo-`),
+          className: f(Ee, i && `wBwV8sUsuTo-`),
           style: { background: e },
           "aria-label": e,
           "aria-pressed": i,
@@ -799,13 +799,13 @@ function He(e) {
     c = (0, _.useRef)(null),
     l = (0, _.useRef)(void 0),
     u = (0, _.useRef)(!1),
-    f = (0, _.useRef)({
+    d = (0, _.useRef)({
       color: t,
       onChange: n,
       fnRestoreChanges: s,
       bLivePreview: o,
     });
-  f.current = { color: t, onChange: n, fnRestoreChanges: s, bLivePreview: o };
+  d.current = { color: t, onChange: n, fnRestoreChanges: s, bLivePreview: o };
   let p = (0, _.useCallback)(
       (e) => {
         ((l.current = e), o && n(e));
@@ -818,7 +818,7 @@ function He(e) {
   return (
     (0, _.useEffect)(
       () => () => {
-        let e = f.current;
+        let e = d.current;
         if (!u.current && e.bLivePreview && l.current !== void 0)
           try {
             (e.onChange(e.color), e.fnRestoreChanges?.());
@@ -858,7 +858,7 @@ function He(e) {
           children: [
             (0, C.jsx)(`button`, {
               type: `button`,
-              className: d(q, Oe),
+              className: f(q, Oe),
               onClick: m,
               children: g.Localize(`#Button_Save`),
             }),

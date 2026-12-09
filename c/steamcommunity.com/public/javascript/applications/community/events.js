@@ -4,8 +4,8 @@ import { _, _ } from "./chunk~35b0bf48ef.js";
 import { _, _ } from "./chunk~b986e50637.js";
 import { _, _ } from "./chunk~3f4314f3b4.js";
 import { _ } from "./chunk~6eb508043a.js";
-import { _ } from "./chunk~437071091c.js";
 import { _ } from "./chunk~eefd71512b.js";
+import { _ } from "./chunk~437071091c.js";
 import { _, _, _, _ } from "./chunk~21cdc464a1.js";
 import { _ } from "./chunk~2bb3c0c267.js";
 import { _ } from "./chunk~c55d6473b2.js";
@@ -46,6 +46,7 @@ var _ = _(_(), 1),
 function _(_) {
   let {
       strClassName: _,
+      strHeaderClassName: _,
       rgEvents: _,
       fnEventShowModal: _,
       elPostRowElement: _,
@@ -75,6 +76,7 @@ function _(_) {
                 children: (0, _.jsxs)(_, {
                   children: [
                     (0, _.jsxs)(`h2`, {
+                      className: _,
                       children: [
                         _.Localize(`#EventBrowse_RecentEvents`),
                         !_ &&

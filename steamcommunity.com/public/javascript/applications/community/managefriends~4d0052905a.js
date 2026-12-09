@@ -3,32 +3,32 @@
 
 import { o as e } from "./chunk~f025431ab0.js";
 import {
-  It as t,
-  R as n,
-  k as r,
-  st as i,
-  z as a,
+  B as t,
+  Rt as n,
+  V as r,
+  k as i,
+  lt as a,
 } from "./chunk~01cfc309bf.js";
 import { n as o } from "./chunk~0278ae6236.js";
 import {
-  Ap as s,
-  Cp as c,
-  Df as l,
-  Ih as u,
+  $h as s,
+  Ap as c,
+  Cp as l,
+  Df as u,
   Jo as d,
   Kc as f,
   Nu as p,
   Qd as m,
   Qu as h,
-  Uo as g,
-  Wf as _,
-  Yf as v,
-  Zh as y,
+  Rh as g,
+  Uo as _,
+  Wf as v,
+  Yf as y,
   as as b,
   kp as x,
 } from "./main.js";
-var S = e(t()),
-  C = e(r()),
+var S = e(n()),
+  C = e(i()),
   w = `RQiiCbyKjEE-`,
   T = `-V10ZWmz3JE-`,
   E = `F9dQZli7jy8-`,
@@ -48,12 +48,12 @@ var S = e(t()),
   B = `ErXa2f9p5nY-`,
   V = class {
     constructor() {
-      n(this);
+      t(this);
     }
     m_mapProfiles = new Map();
     m_mapProfilesLoading = new Map();
     async LoadProfiles(e, t) {
-      y(e.length <= 500, `Check LoadProfiles, requesting too many steam IDs`);
+      s(e.length <= 500, `Check LoadProfiles, requesting too many steam IDs`);
       let n = e.filter(
         (e) => !this.m_mapProfiles.has(e) && !this.m_mapProfilesLoading.has(e),
       );
@@ -82,7 +82,7 @@ var S = e(t()),
     }
     GetProfileByAccountID(e) {
       return this.m_mapProfiles.get(
-        v.InitFromAccountID(e, x.EUNIVERSE).ConvertTo64BitString(),
+        y.InitFromAccountID(e, x.EUNIVERSE).ConvertTo64BitString(),
       );
     }
     GetProfileBySteamID(e) {
@@ -93,7 +93,7 @@ var S = e(t()),
     }
     BHasProfileByAccountID(e) {
       return this.m_mapProfiles.has(
-        v.InitFromAccountID(e, x.EUNIVERSE).ConvertTo64BitString(),
+        y.InitFromAccountID(e, x.EUNIVERSE).ConvertTo64BitString(),
       );
     }
     BHasProfileBySteamID(e) {
@@ -113,9 +113,9 @@ var S = e(t()),
       return t && t.persona_name ? t.persona_name : ``;
     }
   };
-l([a], V.prototype, `m_mapProfiles`, void 0);
+u([r], V.prototype, `m_mapProfiles`, void 0);
 var H = new V(),
-  U = i(),
+  U = a(),
   W = class extends S.Component {
     state = {
       invite_token: ``,
@@ -125,7 +125,7 @@ var H = new V(),
     };
     async componentDidMount() {
       let e = await C.default.get(x.COMMUNITY_BASE_URL + `invites/ajaxgetall`, {
-        params: { sessionid: c() },
+        params: { sessionid: l() },
       });
       if (e && e.data && e.data.tokens) {
         let t = e.data.tokens.filter((e) => e.valid);
@@ -136,8 +136,8 @@ var H = new V(),
     }
     async OnCreateInviteLink() {
       let e = new FormData();
-      (e.append(`sessionid`, c()),
-        e.append(`steamid_user`, s.steamid),
+      (e.append(`sessionid`, l()),
+        e.append(`steamid_user`, c.steamid),
         e.append(`duration`, `2592000`));
       let t = await C.default.post(
         x.COMMUNITY_BASE_URL + `invites/ajaxcreate`,
@@ -159,7 +159,7 @@ var H = new V(),
     }
     async OnAddFriend(e) {
       let t = new FormData();
-      (t.append(`sessionID`, c()),
+      (t.append(`sessionID`, l()),
         t.append(`steamid`, e),
         t.append(`accept_invite`, `0`));
       try {
@@ -187,7 +187,7 @@ var H = new V(),
       );
     }
     render() {
-      let e = s.short_url + `/` + this.state.invite_token;
+      let e = c.short_url + `/` + this.state.invite_token;
       return (0, U.jsxs)(`div`, {
         children: [
           (0, U.jsx)(`div`, {
@@ -204,12 +204,12 @@ var H = new V(),
               (0, U.jsxs)(`div`, {
                 className: A,
                 children: [
-                  (0, U.jsx)(`h1`, { className: j, children: s.accountid }),
+                  (0, U.jsx)(`h1`, { className: j, children: c.accountid }),
                   (0, U.jsx)(b, {
                     autoFocus: !0,
                     className: M,
                     onClick: () =>
-                      this.OnCopy(`friend_code`, String(s.accountid)),
+                      this.OnCopy(`friend_code`, String(c.accountid)),
                     children: this.state.friend_code_copied
                       ? m(`#ManageFriends_Copied`)
                       : m(`#ManageFriends_Copy`),
@@ -286,7 +286,7 @@ var H = new V(),
                 children: [
                   (0, U.jsx)(`div`, {
                     style: { width: `100%` },
-                    children: (0, U.jsx)(g, {
+                    children: (0, U.jsx)(_, {
                       className: k,
                       onKeyDown: this.OnSearchKeyDown,
                       value: this.state.input_search,
@@ -312,12 +312,12 @@ var H = new V(),
       });
     }
   };
-(l([u], W.prototype, `OnCreateInviteLink`, null),
-  l([u], W.prototype, `OnCopy`, null),
-  l([u], W.prototype, `OnAddFriend`, null),
-  l([u], W.prototype, `OnSearchChange`, null),
-  l([u], W.prototype, `OnSearchKeyDown`, null),
-  l([u], W.prototype, `OnSearchSubmit`, null));
+(u([g], W.prototype, `OnCreateInviteLink`, null),
+  u([g], W.prototype, `OnCopy`, null),
+  u([g], W.prototype, `OnAddFriend`, null),
+  u([g], W.prototype, `OnSearchChange`, null),
+  u([g], W.prototype, `OnSearchKeyDown`, null),
+  u([g], W.prototype, `OnSearchSubmit`, null));
 var G = class extends S.Component {
   state = {
     input_friend_code: ``,
@@ -337,23 +337,23 @@ var G = class extends S.Component {
   }
   async LoadProfile(e) {
     if (e) {
-      let t = v.InitFromAccountID(Number(e), x.EUNIVERSE);
+      let t = y.InitFromAccountID(Number(e), x.EUNIVERSE);
       await H.LoadProfiles([t.ConvertTo64BitString()]);
       let n = H.GetProfile(t.ConvertTo64BitString());
       n
         ? this.setState({
             searchResult: n,
             disable_send_invite:
-              s.is_limited ||
+              c.is_limited ||
               (this.props.bDisableForFriends && n.is_friend) ||
-              (this.props.bDisableForSelf && n.steamid === s.steamid),
+              (this.props.bDisableForSelf && n.steamid === c.steamid),
           })
         : this.setState({ searchResult: null });
     } else this.setState({ searchResult: null });
   }
   async OnActionClick(e) {
     let t = new FormData();
-    (t.append(`sessionID`, c()),
+    (t.append(`sessionID`, l()),
       t.append(`steamid`, e),
       t.append(`accept_invite`, `0`),
       this.setState({ disable_send_invite: !0 }),
@@ -366,7 +366,7 @@ var G = class extends S.Component {
     return (0, U.jsxs)(`div`, {
       className: z,
       children: [
-        (0, U.jsx)(g, {
+        (0, U.jsx)(_, {
           className: k,
           value: this.state.input_friend_code,
           onChange: this.OnFriendCodeChange,
@@ -387,12 +387,12 @@ var G = class extends S.Component {
     });
   }
 };
-(l([u], G.prototype, `OnFriendCodeChange`, null),
-  l([u], G.prototype, `LoadProfile`, null),
-  l([u], G.prototype, `OnActionClick`, null));
+(u([g], G.prototype, `OnFriendCodeChange`, null),
+  u([g], G.prototype, `LoadProfile`, null),
+  u([g], G.prototype, `OnActionClick`, null));
 var K = (e) => {
   let { searchResult: t, invite_status: n, bShowStatus: r, children: i } = e,
-    a = _();
+    a = v();
   return t
     ? (0, U.jsxs)(`div`, {
         className: P,

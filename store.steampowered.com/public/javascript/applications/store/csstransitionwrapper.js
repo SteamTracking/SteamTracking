@@ -3,7 +3,7 @@
 
 import { o as e } from "./chunk~f025431ab0.js";
 import { It as t, dt as n, r } from "./chunk~01cfc309bf.js";
-import { Rc as i } from "./main.js";
+import { Fc as i } from "./main.js";
 var a = e(t()),
   o = `b70IXFNJqco-`,
   s = n();

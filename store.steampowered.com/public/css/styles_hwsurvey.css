@@ -149,7 +149,7 @@ p.blurb2 {
 
 .stats_col_mid,.stats_col_mid_details {
 	float:left;
-	width:217px;
+	width:205px;
 	padding:2px 0px 2px 8px;
 	overflow:hidden;
 }
@@ -186,7 +186,7 @@ p.blurb2 {
 .stats_col_right {
 	float:left;
 	width:69px;
-	padding:2px 16px 2px 0px;
+	padding:2px 28px 2px 0px;
 	text-align:right;
 }
 
@@ -371,6 +371,41 @@ p.blurb2 {
 
 .total_row {
 	padding-top: 20px;
+}
+
+.stats_sort_header {
+	padding-top: 6px;
+}
+
+.stats_row_details .stats_sort_header div {
+	border-bottom: none;
+}
+
+.stats_sort_col {
+	cursor: pointer;
+	text-transform: uppercase;
+	user-select: none;
+	white-space: nowrap;
+}
+
+/* percentage header is right aligned and nearly full, hang the arrow out into the right padding */
+.stats_sort_col.stats_col_right::after {
+	display: inline-block;
+	width: 14px;
+	margin-right: -14px;
+	text-align: right;
+}
+
+.stats_sort_col:hover {
+	color: #ffffff;
+}
+
+.stats_sort_col.sort_asc::after {
+	content: ' \25B2';
+}
+
+.stats_sort_col.sort_desc::after {
+	content: ' \25BC';
 }
 
 .appdata_row {

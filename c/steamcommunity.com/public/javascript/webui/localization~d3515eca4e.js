@@ -19483,7 +19483,7 @@ var StoreGameRating = class _ extends import_google_protobuf.Message {
           _,
           0,
           -1,
-          [2, 3, 4, 6],
+          [2, 3, 4, 6, 8],
           null,
         ));
     }
@@ -19534,6 +19534,22 @@ var StoreGameRating = class _ extends import_google_protobuf.Message {
               _: 7,
               _: ReaderProto.readUint32,
               _: WriterProto.writeUint32,
+            },
+            featured_creator_home_apps: {
+              _: 8,
+              _: StoreItem_BasicInfo_FeaturedCreatorHomeApp,
+              _: !0,
+              _: !0,
+            },
+            featured_creator_home_sort: {
+              _: 9,
+              _: ReaderProto.readEnum,
+              _: WriterProto.writeEnum,
+            },
+            featured_creator_home_first_app_reason: {
+              _: 10,
+              _: ReaderProto.readEnum,
+              _: WriterProto.writeEnum,
             },
           },
         }),
@@ -19646,6 +19662,79 @@ var StoreGameRating = class _ extends import_google_protobuf.Message {
     }
     getClassName() {
       return `StoreItem_BasicInfo_CreatorHomeLink`;
+    }
+  },
+  StoreItem_BasicInfo_FeaturedCreatorHomeApp = class _
+    extends import_google_protobuf.Message
+  {
+    static ImplementsStaticInterface() {}
+    constructor(_ = null) {
+      (super(),
+        _.prototype.appid || AddAccessors(_._()),
+        import_google_protobuf.Message.initialize(
+          this,
+          _,
+          0,
+          -1,
+          void 0,
+          null,
+        ));
+    }
+    static sm_m;
+    static sm_mbf;
+    static M() {
+      return (
+        (_.sm_m ||= {
+          proto: _,
+          fields: {
+            appid: {
+              _: 1,
+              _: ReaderProto.readUint32,
+              _: WriterProto.writeUint32,
+            },
+            creator_clan_account_id: {
+              _: 2,
+              _: ReaderProto.readUint32,
+              _: WriterProto.writeUint32,
+            },
+          },
+        }),
+        _.sm_m
+      );
+    }
+    static MBF() {
+      return ((_.sm_mbf ||= RemapMetadataByField(_._())), _.sm_mbf);
+    }
+    toObject(_ = !1) {
+      return _.toObject(_, this);
+    }
+    static toObject(_, _) {
+      return ToObject(_._(), _, _);
+    }
+    static fromObject(_) {
+      return FromObject(_._(), _);
+    }
+    static deserializeBinary(_) {
+      let _ = new import_google_protobuf.BinaryReader(_),
+        _ = new _();
+      return _.deserializeBinaryFromReader(_, _);
+    }
+    static deserializeBinaryFromReader(_, _) {
+      return DeserializeBinary(_.MBF(), _, _);
+    }
+    serializeBinary() {
+      var _ = new import_google_protobuf.BinaryWriter();
+      return (_.serializeBinaryToWriter(this, _), _.getResultBuffer());
+    }
+    static serializeBinaryToWriter(_, _) {
+      SerializeBinary(_._(), _, _);
+    }
+    serializeBase64String() {
+      var _ = new import_google_protobuf.BinaryWriter();
+      return (_.serializeBinaryToWriter(this, _), _.getResultBase64String());
+    }
+    getClassName() {
+      return `StoreItem_BasicInfo_FeaturedCreatorHomeApp`;
     }
   },
   StoreItem_Tag = class _ extends import_google_protobuf.Message {
@@ -21649,6 +21738,15 @@ var StoreGameRating = class _ extends import_google_protobuf.Message {
             dlc_for_purchase: {
               _: 39,
               _: StoreItem_ExtraDetails_DLCForPurchase,
+            },
+            public_branch_time_updated: {
+              _: 40,
+              _: ReaderProto.readUint32,
+              _: WriterProto.writeUint32,
+            },
+            master_sub: {
+              _: 41,
+              _: StoreItem_ExtraDetails_MasterSub,
             },
           },
         }),
@@ -23790,6 +23888,84 @@ var StoreGameRating = class _ extends import_google_protobuf.Message {
     }
     getClassName() {
       return `StoreItem_ExtraDetails_DLCForPurchase_Dependency`;
+    }
+  },
+  StoreItem_ExtraDetails_MasterSub = class _
+    extends import_google_protobuf.Message
+  {
+    static ImplementsStaticInterface() {}
+    constructor(_ = null) {
+      (super(),
+        _.prototype.has_purchase_option || AddAccessors(_._()),
+        import_google_protobuf.Message.initialize(
+          this,
+          _,
+          0,
+          -1,
+          void 0,
+          null,
+        ));
+    }
+    static sm_m;
+    static sm_mbf;
+    static M() {
+      return (
+        (_.sm_m ||= {
+          proto: _,
+          fields: {
+            has_purchase_option: {
+              _: 1,
+              _: ReaderProto.readBool,
+              _: WriterProto.writeBool,
+            },
+            more_info_page: {
+              _: 2,
+              _: ReaderProto.readString,
+              _: WriterProto.writeString,
+            },
+            badge_image: {
+              _: 3,
+              _: ReaderProto.readString,
+              _: WriterProto.writeString,
+            },
+          },
+        }),
+        _.sm_m
+      );
+    }
+    static MBF() {
+      return ((_.sm_mbf ||= RemapMetadataByField(_._())), _.sm_mbf);
+    }
+    toObject(_ = !1) {
+      return _.toObject(_, this);
+    }
+    static toObject(_, _) {
+      return ToObject(_._(), _, _);
+    }
+    static fromObject(_) {
+      return FromObject(_._(), _);
+    }
+    static deserializeBinary(_) {
+      let _ = new import_google_protobuf.BinaryReader(_),
+        _ = new _();
+      return _.deserializeBinaryFromReader(_, _);
+    }
+    static deserializeBinaryFromReader(_, _) {
+      return DeserializeBinary(_.MBF(), _, _);
+    }
+    serializeBinary() {
+      var _ = new import_google_protobuf.BinaryWriter();
+      return (_.serializeBinaryToWriter(this, _), _.getResultBuffer());
+    }
+    static serializeBinaryToWriter(_, _) {
+      SerializeBinary(_._(), _, _);
+    }
+    serializeBase64String() {
+      var _ = new import_google_protobuf.BinaryWriter();
+      return (_.serializeBinaryToWriter(this, _), _.getResultBase64String());
+    }
+    getClassName() {
+      return `StoreItem_ExtraDetails_MasterSub`;
     }
   },
   StoreItem_OptInRegistrationTags = class _

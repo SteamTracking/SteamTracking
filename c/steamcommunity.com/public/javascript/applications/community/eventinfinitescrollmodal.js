@@ -499,7 +499,7 @@ async function _(_, _, _, _) {
   let _ = 0,
     _ = 0,
     _ = [];
-  await _(_, _, _);
+  (await _.Get().HintLoad(), await _(_, _, _));
   for (let _ of _) {
     let _ = _.Get().GetStoreItem(_._, _(_.type));
     if (!_) {

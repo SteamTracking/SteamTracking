@@ -794,24 +794,24 @@ var re = class e extends T.Message {
             categories: { n: 22, c: le },
             reviews: { n: 23, c: ue },
             basic_info: { n: 24, c: fe },
-            tags: { n: 25, c: me, r: !0, q: !0 },
-            assets: { n: 30, c: he },
-            release: { n: 31, c: ge },
-            platforms: { n: 32, c: _e },
+            tags: { n: 25, c: he, r: !0, q: !0 },
+            assets: { n: 30, c: ge },
+            release: { n: 31, c: _e },
+            platforms: { n: 32, c: ve },
             game_rating: { n: 33, c: re },
             is_coming_soon: { n: 34, br: b.readBool, bw: f.writeBool },
-            best_purchase_option: { n: 40, c: ye },
-            purchase_options: { n: 41, c: ye, r: !0, q: !0 },
-            self_purchase_option: { n: 43, c: ye },
-            screenshots: { n: 50, c: Se },
-            trailers: { n: 51, c: we },
-            supported_languages: { n: 52, c: Oe, r: !0, q: !0 },
+            best_purchase_option: { n: 40, c: be },
+            purchase_options: { n: 41, c: be, r: !0, q: !0 },
+            self_purchase_option: { n: 43, c: be },
+            screenshots: { n: 50, c: Ce },
+            trailers: { n: 51, c: Te },
+            supported_languages: { n: 52, c: ke, r: !0, q: !0 },
             store_url_path_override: {
               n: 53,
               br: b.readString,
               bw: f.writeString,
             },
-            free_weekend: { n: 54, c: ke },
+            free_weekend: { n: 54, c: Ae },
             unlisted: { n: 55, br: b.readBool, bw: f.writeBool },
             game_count: { n: 56, br: b.readUint32, bw: f.writeUint32 },
             internal_name: { n: 57, br: b.readString, bw: f.writeString },
@@ -821,18 +821,18 @@ var re = class e extends T.Message {
               bw: f.writeString,
             },
             is_free_temporarily: { n: 59, br: b.readBool, bw: f.writeBool },
-            assets_without_overrides: { n: 60, c: he },
-            user_filter_failure: { n: 70, c: kt },
-            links: { n: 71, c: Ae, r: !0, q: !0 },
+            assets_without_overrides: { n: 60, c: ge },
+            user_filter_failure: { n: 70, c: jt },
+            links: { n: 71, c: je, r: !0, q: !0 },
             purchase_description_bbcode: {
               n: 72,
               br: b.readString,
               bw: f.writeString,
             },
-            package_groups: { n: 74, c: je, r: !0, q: !0 },
-            extra_details: { n: 75, c: Me },
-            optin_registration_tags: { n: 77, c: it, r: !0, q: !0 },
-            purchase_notes: { n: 78, c: at, r: !0, q: !0 },
+            package_groups: { n: 74, c: Me, r: !0, q: !0 },
+            extra_details: { n: 75, c: Ne },
+            optin_registration_tags: { n: 77, c: ot, r: !0, q: !0 },
+            purchase_notes: { n: 78, c: st, r: !0, q: !0 },
           },
         }),
         e.sm_m
@@ -1391,7 +1391,7 @@ var re = class e extends T.Message {
     constructor(t = null) {
       (super(),
         e.prototype.short_description || l(e.M()),
-        T.Message.initialize(this, t, 0, -1, [2, 3, 4, 6], null));
+        T.Message.initialize(this, t, 0, -1, [2, 3, 4, 6, 8], null));
     }
     static sm_m;
     static sm_mbf;
@@ -1417,6 +1417,17 @@ var re = class e extends T.Message {
               n: 7,
               br: b.readUint32,
               bw: f.writeUint32,
+            },
+            featured_creator_home_apps: { n: 8, c: me, r: !0, q: !0 },
+            featured_creator_home_sort: {
+              n: 9,
+              br: b.readEnum,
+              bw: f.writeEnum,
+            },
+            featured_creator_home_first_app_reason: {
+              n: 10,
+              br: b.readEnum,
+              bw: f.writeEnum,
             },
           },
         }),
@@ -1522,6 +1533,66 @@ var re = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
+        e.prototype.appid || l(e.M()),
+        T.Message.initialize(this, t, 0, -1, void 0, null));
+    }
+    static sm_m;
+    static sm_mbf;
+    static M() {
+      return (
+        (e.sm_m ||= {
+          proto: e,
+          fields: {
+            appid: { n: 1, br: b.readUint32, bw: f.writeUint32 },
+            creator_clan_account_id: {
+              n: 2,
+              br: b.readUint32,
+              bw: f.writeUint32,
+            },
+          },
+        }),
+        e.sm_m
+      );
+    }
+    static MBF() {
+      return ((e.sm_mbf ||= i(e.M())), e.sm_mbf);
+    }
+    toObject(t = !1) {
+      return e.toObject(t, this);
+    }
+    static toObject(t, n) {
+      return u(e.M(), t, n);
+    }
+    static fromObject(t) {
+      return a(e.M(), t);
+    }
+    static deserializeBinary(t) {
+      let n = new T.BinaryReader(t),
+        r = new e();
+      return e.deserializeBinaryFromReader(r, n);
+    }
+    static deserializeBinaryFromReader(t, r) {
+      return n(e.MBF(), t, r);
+    }
+    serializeBinary() {
+      var t = new T.BinaryWriter();
+      return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
+    }
+    static serializeBinaryToWriter(t, n) {
+      d(e.M(), t, n);
+    }
+    serializeBase64String() {
+      var t = new T.BinaryWriter();
+      return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
+    }
+    getClassName() {
+      return `StoreItem_BasicInfo_FeaturedCreatorHomeApp`;
+    }
+  },
+  he = class e extends T.Message {
+    static ImplementsStaticInterface() {}
+    constructor(t = null) {
+      (super(),
         e.prototype.tagid || l(e.M()),
         T.Message.initialize(this, t, 0, -1, void 0, null));
     }
@@ -1574,7 +1645,7 @@ var re = class e extends T.Message {
       return `StoreItem_Tag`;
     }
   },
-  he = class e extends T.Message {
+  ge = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -1658,7 +1729,7 @@ var re = class e extends T.Message {
       return `StoreItem_Assets`;
     }
   },
-  ge = class e extends T.Message {
+  _e = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -1747,7 +1818,7 @@ var re = class e extends T.Message {
       return `StoreItem_ReleaseInfo`;
     }
   },
-  _e = class e extends T.Message {
+  ve = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -1764,7 +1835,7 @@ var re = class e extends T.Message {
             windows: { n: 1, br: b.readBool, bw: f.writeBool },
             mac: { n: 2, br: b.readBool, bw: f.writeBool },
             steamos_linux: { n: 3, br: b.readBool, bw: f.writeBool },
-            vr_support: { n: 10, c: ve },
+            vr_support: { n: 10, c: ye },
             steam_deck_compat_category: {
               n: 11,
               br: b.readEnum,
@@ -1825,7 +1896,7 @@ var re = class e extends T.Message {
       return `StoreItem_Platforms`;
     }
   },
-  ve = class e extends T.Message {
+  ye = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -1890,7 +1961,7 @@ var re = class e extends T.Message {
       return `StoreItem_Platforms_VRSupport`;
     }
   },
-  ye = class e extends T.Message {
+  be = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -1940,7 +2011,7 @@ var re = class e extends T.Message {
               br: b.readString,
               bw: f.writeString,
             },
-            active_discounts: { n: 20, c: be, r: !0, q: !0 },
+            active_discounts: { n: 20, c: xe, r: !0, q: !0 },
             user_can_purchase_as_gift: {
               n: 31,
               br: b.readBool,
@@ -1970,7 +2041,7 @@ var re = class e extends T.Message {
               bw: f.writeInt64String,
             },
             requires_shipping: { n: 45, br: b.readBool, bw: f.writeBool },
-            recurrence_info: { n: 46, c: xe },
+            recurrence_info: { n: 46, c: Se },
             free_to_keep_ends: { n: 47, br: b.readUint32, bw: f.writeUint32 },
             must_purchase_as_set: {
               n: 48,
@@ -2048,7 +2119,7 @@ var re = class e extends T.Message {
       return `StoreItem_PurchaseOption`;
     }
   },
-  be = class e extends T.Message {
+  xe = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -2110,7 +2181,7 @@ var re = class e extends T.Message {
       return `StoreItem_PurchaseOption_Discount`;
     }
   },
-  xe = class e extends T.Message {
+  Se = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -2178,7 +2249,7 @@ var re = class e extends T.Message {
       return `StoreItem_PurchaseOption_RecurrenceInfo`;
     }
   },
-  Se = class e extends T.Message {
+  Ce = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -2192,8 +2263,8 @@ var re = class e extends T.Message {
         (e.sm_m ||= {
           proto: e,
           fields: {
-            all_ages_screenshots: { n: 2, c: Ce, r: !0, q: !0 },
-            mature_content_screenshots: { n: 3, c: Ce, r: !0, q: !0 },
+            all_ages_screenshots: { n: 2, c: we, r: !0, q: !0 },
+            mature_content_screenshots: { n: 3, c: we, r: !0, q: !0 },
           },
         }),
         e.sm_m
@@ -2234,7 +2305,7 @@ var re = class e extends T.Message {
       return `StoreItem_Screenshots`;
     }
   },
-  Ce = class e extends T.Message {
+  we = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -2292,7 +2363,7 @@ var re = class e extends T.Message {
       return `StoreItem_Screenshots_Screenshot`;
     }
   },
-  we = class e extends T.Message {
+  Te = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -2306,8 +2377,8 @@ var re = class e extends T.Message {
         (e.sm_m ||= {
           proto: e,
           fields: {
-            highlights: { n: 1, c: De, r: !0, q: !0 },
-            other_trailers: { n: 2, c: De, r: !0, q: !0 },
+            highlights: { n: 1, c: Oe, r: !0, q: !0 },
+            other_trailers: { n: 2, c: Oe, r: !0, q: !0 },
           },
         }),
         e.sm_m
@@ -2348,7 +2419,7 @@ var re = class e extends T.Message {
       return `StoreItem_Trailers`;
     }
   },
-  Te = class e extends T.Message {
+  Ee = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -2404,7 +2475,7 @@ var re = class e extends T.Message {
       return `StoreItem_Trailers_VideoSource`;
     }
   },
-  Ee = class e extends T.Message {
+  De = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -2460,7 +2531,7 @@ var re = class e extends T.Message {
       return `StoreItem_Trailers_AdaptiveTrailer`;
     }
   },
-  De = class e extends T.Message {
+  Oe = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -2477,8 +2548,8 @@ var re = class e extends T.Message {
             trailer_name: { n: 1, br: b.readString, bw: f.writeString },
             trailer_url_format: { n: 2, br: b.readString, bw: f.writeString },
             trailer_category: { n: 13, br: b.readEnum, bw: f.writeEnum },
-            microtrailer: { n: 5, c: Te, r: !0, q: !0 },
-            adaptive_trailers: { n: 6, c: Ee, r: !0, q: !0 },
+            microtrailer: { n: 5, c: Ee, r: !0, q: !0 },
+            adaptive_trailers: { n: 6, c: De, r: !0, q: !0 },
             captions_manifest: { n: 7, br: b.readString, bw: f.writeString },
             screenshot_medium: { n: 10, br: b.readString, bw: f.writeString },
             screenshot_full: { n: 11, br: b.readString, bw: f.writeString },
@@ -2526,7 +2597,7 @@ var re = class e extends T.Message {
       return `StoreItem_Trailers_Trailer`;
     }
   },
-  Oe = class e extends T.Message {
+  ke = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -2590,7 +2661,7 @@ var re = class e extends T.Message {
       return `StoreItem_SupportedLanguage`;
     }
   },
-  ke = class e extends T.Message {
+  Ae = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -2648,7 +2719,7 @@ var re = class e extends T.Message {
       return `StoreItem_FreeWeekend`;
     }
   },
-  Ae = class e extends T.Message {
+  je = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -2705,7 +2776,7 @@ var re = class e extends T.Message {
       return `StoreItem_Link`;
     }
   },
-  je = class e extends T.Message {
+  Me = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -2768,7 +2839,7 @@ var re = class e extends T.Message {
       return `StoreItem_PackageGroup`;
     }
   },
-  Me = class e extends T.Message {
+  Ne = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -2813,15 +2884,15 @@ var re = class e extends T.Message {
               br: b.readBool,
               bw: f.writeBool,
             },
-            anticheat: { n: 9, c: Ne },
-            eula: { n: 10, c: Pe, r: !0, q: !0 },
-            ai_generation_service: { n: 11, c: Fe },
+            anticheat: { n: 9, c: Pe },
+            eula: { n: 10, c: Fe, r: !0, q: !0 },
+            ai_generation_service: { n: 11, c: Ie },
             refund_checks_ea_playtime: {
               n: 12,
               br: b.readBool,
               bw: f.writeBool,
             },
-            section: { n: 13, c: Ie, r: !0, q: !0 },
+            section: { n: 13, c: Le, r: !0, q: !0 },
             legal_notice_bbcode: { n: 14, br: b.readString, bw: f.writeString },
             interactive_elements: {
               n: 15,
@@ -2841,39 +2912,45 @@ var re = class e extends T.Message {
               br: b.readString,
               bw: f.writeString,
             },
-            press_review: { n: 18, c: Le, r: !0, q: !0 },
+            press_review: { n: 18, c: Re, r: !0, q: !0 },
             partner_awards_bbcode: {
               n: 19,
               br: b.readString,
               bw: f.writeString,
             },
-            early_access: { n: 20, c: Re },
+            early_access: { n: 20, c: ze },
             season_pass: { n: 21, c: k },
-            links_and_info: { n: 22, c: ze },
+            links_and_info: { n: 22, c: Be },
             item_store_eligible: { n: 23, br: b.readBool, bw: f.writeBool },
             points_shop_eligible: { n: 24, br: b.readBool, bw: f.writeBool },
-            metacritic: { n: 26, c: Be },
-            cast_and_crew: { n: 27, c: Ve },
-            system_requirements: { n: 28, c: He },
+            metacritic: { n: 26, c: Ve },
+            cast_and_crew: { n: 27, c: He },
+            system_requirements: { n: 28, c: Ue },
             running_time_minutes: {
               n: 29,
               br: b.readUint32,
               bw: f.writeUint32,
             },
-            episode: { n: 30, c: Ke },
-            seasons: { n: 31, c: qe, r: !0, q: !0 },
+            episode: { n: 30, c: qe },
+            seasons: { n: 31, c: Je, r: !0, q: !0 },
             video_extras_note: { n: 32, br: b.readEnum, bw: f.writeEnum },
             has_community_hub: { n: 33, br: b.readBool, bw: f.writeBool },
-            event_spotlight: { n: 34, c: Je },
-            music_album: { n: 35, c: Ye },
-            sale_pages: { n: 36, c: Ze, r: !0, q: !0 },
+            event_spotlight: { n: 34, c: Ye },
+            music_album: { n: 35, c: Xe },
+            sale_pages: { n: 36, c: Qe, r: !0, q: !0 },
             item_store_show_featured: {
               n: 37,
               br: b.readBool,
               bw: f.writeBool,
             },
-            hardware_compatibility: { n: 38, c: Qe },
-            dlc_for_purchase: { n: 39, c: tt },
+            hardware_compatibility: { n: 38, c: $e },
+            dlc_for_purchase: { n: 39, c: nt },
+            public_branch_time_updated: {
+              n: 40,
+              br: b.readUint32,
+              bw: f.writeUint32,
+            },
+            master_sub: { n: 41, c: at },
           },
         }),
         e.sm_m
@@ -2914,7 +2991,7 @@ var re = class e extends T.Message {
       return `StoreItem_ExtraDetails`;
     }
   },
-  Ne = class e extends T.Message {
+  Pe = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -2974,7 +3051,7 @@ var re = class e extends T.Message {
       return `StoreItem_ExtraDetails_Anticheat`;
     }
   },
-  Pe = class e extends T.Message {
+  Fe = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -3030,7 +3107,7 @@ var re = class e extends T.Message {
       return `StoreItem_ExtraDetails_Eula`;
     }
   },
-  Fe = class e extends T.Message {
+  Ie = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -3086,7 +3163,7 @@ var re = class e extends T.Message {
       return `StoreItem_ExtraDetails_AIGeneratedContentService`;
     }
   },
-  Ie = class e extends T.Message {
+  Le = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -3143,7 +3220,7 @@ var re = class e extends T.Message {
       return `StoreItem_ExtraDetails_PageSection`;
     }
   },
-  Le = class e extends T.Message {
+  Re = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -3201,7 +3278,7 @@ var re = class e extends T.Message {
       return `StoreItem_ExtraDetails_PressReview`;
     }
   },
-  Re = class e extends T.Message {
+  ze = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -3262,7 +3339,7 @@ var re = class e extends T.Message {
       return `StoreItem_ExtraDetails_EarlyAccess`;
     }
   },
-  ze = class e extends T.Message {
+  Be = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -3346,7 +3423,7 @@ var re = class e extends T.Message {
       return `StoreItem_ExtraDetails_LinksAndInfo`;
     }
   },
-  Be = class e extends T.Message {
+  Ve = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -3403,7 +3480,7 @@ var re = class e extends T.Message {
       return `StoreItem_ExtraDetails_Metacritic`;
     }
   },
-  Ve = class e extends T.Message {
+  He = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -3492,7 +3569,7 @@ var re = class e extends T.Message {
       return `StoreItem_ExtraDetails_CastAndCrew`;
     }
   },
-  He = class e extends T.Message {
+  Ue = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -3505,7 +3582,7 @@ var re = class e extends T.Message {
       return (
         (e.sm_m ||= {
           proto: e,
-          fields: { platforms: { n: 1, c: Ge, r: !0, q: !0 } },
+          fields: { platforms: { n: 1, c: Ke, r: !0, q: !0 } },
         }),
         e.sm_m
       );
@@ -3545,7 +3622,7 @@ var re = class e extends T.Message {
       return `StoreItem_ExtraDetails_SystemRequirements`;
     }
   },
-  Ue = class e extends T.Message {
+  We = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -3601,7 +3678,7 @@ var re = class e extends T.Message {
       return `StoreItem_ExtraDetails_SystemRequirements_Size`;
     }
   },
-  We = class e extends T.Message {
+  Ge = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -3618,12 +3695,12 @@ var re = class e extends T.Message {
             os_version: { n: 1, br: b.readString, bw: f.writeString },
             os_version_unsupported: { n: 2, br: b.readBool, bw: f.writeBool },
             processor: { n: 3, br: b.readString, bw: f.writeString },
-            memory: { n: 4, c: Ue },
+            memory: { n: 4, c: We },
             graphics: { n: 5, br: b.readString, bw: f.writeString },
             directx: { n: 6, br: b.readString, bw: f.writeString },
             broadband: { n: 7, br: b.readBool, bw: f.writeBool },
-            storage: { n: 8, c: Ue },
-            storage_hq: { n: 9, c: Ue },
+            storage: { n: 8, c: We },
+            storage_hq: { n: 9, c: We },
             sound_card: { n: 10, br: b.readString, bw: f.writeString },
             vr_support: { n: 11, br: b.readString, bw: f.writeString },
             notes: { n: 12, br: b.readString, bw: f.writeString },
@@ -3668,7 +3745,7 @@ var re = class e extends T.Message {
       return `StoreItem_ExtraDetails_SystemRequirements_Requirements`;
     }
   },
-  Ge = class e extends T.Message {
+  Ke = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -3683,8 +3760,8 @@ var re = class e extends T.Message {
           proto: e,
           fields: {
             platform: { n: 1, br: b.readEnum, bw: f.writeEnum },
-            minimum: { n: 2, c: We },
-            recommended: { n: 3, c: We },
+            minimum: { n: 2, c: Ge },
+            recommended: { n: 3, c: Ge },
             requires_64bit: { n: 4, br: b.readBool, bw: f.writeBool },
             requires_apple_silicon: { n: 5, br: b.readBool, bw: f.writeBool },
             unsupported_os_note: { n: 6, br: b.readEnum, bw: f.writeEnum },
@@ -3728,7 +3805,7 @@ var re = class e extends T.Message {
       return `StoreItem_ExtraDetails_SystemRequirements_PlatformRequirements`;
     }
   },
-  Ke = class e extends T.Message {
+  qe = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -3785,7 +3862,7 @@ var re = class e extends T.Message {
       return `StoreItem_ExtraDetails_Episode`;
     }
   },
-  qe = class e extends T.Message {
+  Je = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -3849,7 +3926,7 @@ var re = class e extends T.Message {
       return `StoreItem_ExtraDetails_Season`;
     }
   },
-  Je = class e extends T.Message {
+  Ye = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -3914,7 +3991,7 @@ var re = class e extends T.Message {
       return `StoreItem_ExtraDetails_EventSpotlight`;
     }
   },
-  Ye = class e extends T.Message {
+  Xe = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -3928,7 +4005,7 @@ var re = class e extends T.Message {
         (e.sm_m ||= {
           proto: e,
           fields: {
-            tracks: { n: 1, c: Xe, r: !0, q: !0 },
+            tracks: { n: 1, c: Ze, r: !0, q: !0 },
             artist: { n: 2, br: b.readString, bw: f.writeString },
             composer: { n: 3, br: b.readString, bw: f.writeString },
             label: { n: 4, br: b.readString, bw: f.writeString },
@@ -3973,7 +4050,7 @@ var re = class e extends T.Message {
       return `StoreItem_ExtraDetails_MusicAlbum`;
     }
   },
-  Xe = class e extends T.Message {
+  Ze = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -4032,7 +4109,7 @@ var re = class e extends T.Message {
       return `StoreItem_ExtraDetails_MusicAlbum_Track`;
     }
   },
-  Ze = class e extends T.Message {
+  Qe = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -4092,7 +4169,7 @@ var re = class e extends T.Message {
       return `StoreItem_ExtraDetails_SalePage`;
     }
   },
-  Qe = class e extends T.Message {
+  $e = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -4106,10 +4183,10 @@ var re = class e extends T.Message {
         (e.sm_m ||= {
           proto: e,
           fields: {
-            steam_deck_tests: { n: 1, c: $e, r: !0, q: !0 },
-            steam_os_tests: { n: 2, c: et, r: !0, q: !0 },
-            steam_machine_tests: { n: 3, c: $e, r: !0, q: !0 },
-            steam_frame_tests: { n: 4, c: $e, r: !0, q: !0 },
+            steam_deck_tests: { n: 1, c: et, r: !0, q: !0 },
+            steam_os_tests: { n: 2, c: tt, r: !0, q: !0 },
+            steam_machine_tests: { n: 3, c: et, r: !0, q: !0 },
+            steam_frame_tests: { n: 4, c: et, r: !0, q: !0 },
             steam_deck_blog_url: { n: 5, br: b.readString, bw: f.writeString },
           },
         }),
@@ -4149,62 +4226,6 @@ var re = class e extends T.Message {
     }
     getClassName() {
       return `StoreItem_ExtraDetails_HardwareCompatibility`;
-    }
-  },
-  $e = class e extends T.Message {
-    static ImplementsStaticInterface() {}
-    constructor(t = null) {
-      (super(),
-        e.prototype.display_type || l(e.M()),
-        T.Message.initialize(this, t, 0, -1, void 0, null));
-    }
-    static sm_m;
-    static sm_mbf;
-    static M() {
-      return (
-        (e.sm_m ||= {
-          proto: e,
-          fields: {
-            display_type: { n: 1, br: b.readEnum, bw: f.writeEnum },
-            loc_token: { n: 2, br: b.readString, bw: f.writeString },
-          },
-        }),
-        e.sm_m
-      );
-    }
-    static MBF() {
-      return ((e.sm_mbf ||= i(e.M())), e.sm_mbf);
-    }
-    toObject(t = !1) {
-      return e.toObject(t, this);
-    }
-    static toObject(t, n) {
-      return u(e.M(), t, n);
-    }
-    static fromObject(t) {
-      return a(e.M(), t);
-    }
-    static deserializeBinary(t) {
-      let n = new T.BinaryReader(t),
-        r = new e();
-      return e.deserializeBinaryFromReader(r, n);
-    }
-    static deserializeBinaryFromReader(t, r) {
-      return n(e.MBF(), t, r);
-    }
-    serializeBinary() {
-      var t = new T.BinaryWriter();
-      return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
-    }
-    static serializeBinaryToWriter(t, n) {
-      d(e.M(), t, n);
-    }
-    serializeBase64String() {
-      var t = new T.BinaryWriter();
-      return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
-    }
-    getClassName() {
-      return `StoreItem_ExtraDetails_HardwareCompatibility_TestResult`;
     }
   },
   et = class e extends T.Message {
@@ -4260,10 +4281,66 @@ var re = class e extends T.Message {
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
-      return `StoreItem_ExtraDetails_HardwareCompatibility_SteamOSTestResult`;
+      return `StoreItem_ExtraDetails_HardwareCompatibility_TestResult`;
     }
   },
   tt = class e extends T.Message {
+    static ImplementsStaticInterface() {}
+    constructor(t = null) {
+      (super(),
+        e.prototype.display_type || l(e.M()),
+        T.Message.initialize(this, t, 0, -1, void 0, null));
+    }
+    static sm_m;
+    static sm_mbf;
+    static M() {
+      return (
+        (e.sm_m ||= {
+          proto: e,
+          fields: {
+            display_type: { n: 1, br: b.readEnum, bw: f.writeEnum },
+            loc_token: { n: 2, br: b.readString, bw: f.writeString },
+          },
+        }),
+        e.sm_m
+      );
+    }
+    static MBF() {
+      return ((e.sm_mbf ||= i(e.M())), e.sm_mbf);
+    }
+    toObject(t = !1) {
+      return e.toObject(t, this);
+    }
+    static toObject(t, n) {
+      return u(e.M(), t, n);
+    }
+    static fromObject(t) {
+      return a(e.M(), t);
+    }
+    static deserializeBinary(t) {
+      let n = new T.BinaryReader(t),
+        r = new e();
+      return e.deserializeBinaryFromReader(r, n);
+    }
+    static deserializeBinaryFromReader(t, r) {
+      return n(e.MBF(), t, r);
+    }
+    serializeBinary() {
+      var t = new T.BinaryWriter();
+      return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
+    }
+    static serializeBinaryToWriter(t, n) {
+      d(e.M(), t, n);
+    }
+    serializeBase64String() {
+      var t = new T.BinaryWriter();
+      return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
+    }
+    getClassName() {
+      return `StoreItem_ExtraDetails_HardwareCompatibility_SteamOSTestResult`;
+    }
+  },
+  nt = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -4277,9 +4354,9 @@ var re = class e extends T.Message {
         (e.sm_m ||= {
           proto: e,
           fields: {
-            dlc: { n: 1, c: nt, r: !0, q: !0 },
+            dlc: { n: 1, c: rt, r: !0, q: !0 },
             dlc_count: { n: 2, br: b.readUint32, bw: f.writeUint32 },
-            dependencies: { n: 3, c: rt, r: !0, q: !0 },
+            dependencies: { n: 3, c: it, r: !0, q: !0 },
             packageid: { n: 4, br: b.readUint32, bw: f.writeUint32 },
             formatted_total_price: {
               n: 5,
@@ -4326,7 +4403,7 @@ var re = class e extends T.Message {
       return `StoreItem_ExtraDetails_DLCForPurchase`;
     }
   },
-  nt = class e extends T.Message {
+  rt = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -4391,7 +4468,7 @@ var re = class e extends T.Message {
       return `StoreItem_ExtraDetails_DLCForPurchase_DLC`;
     }
   },
-  rt = class e extends T.Message {
+  it = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -4448,7 +4525,64 @@ var re = class e extends T.Message {
       return `StoreItem_ExtraDetails_DLCForPurchase_Dependency`;
     }
   },
-  it = class e extends T.Message {
+  at = class e extends T.Message {
+    static ImplementsStaticInterface() {}
+    constructor(t = null) {
+      (super(),
+        e.prototype.has_purchase_option || l(e.M()),
+        T.Message.initialize(this, t, 0, -1, void 0, null));
+    }
+    static sm_m;
+    static sm_mbf;
+    static M() {
+      return (
+        (e.sm_m ||= {
+          proto: e,
+          fields: {
+            has_purchase_option: { n: 1, br: b.readBool, bw: f.writeBool },
+            more_info_page: { n: 2, br: b.readString, bw: f.writeString },
+            badge_image: { n: 3, br: b.readString, bw: f.writeString },
+          },
+        }),
+        e.sm_m
+      );
+    }
+    static MBF() {
+      return ((e.sm_mbf ||= i(e.M())), e.sm_mbf);
+    }
+    toObject(t = !1) {
+      return e.toObject(t, this);
+    }
+    static toObject(t, n) {
+      return u(e.M(), t, n);
+    }
+    static fromObject(t) {
+      return a(e.M(), t);
+    }
+    static deserializeBinary(t) {
+      let n = new T.BinaryReader(t),
+        r = new e();
+      return e.deserializeBinaryFromReader(r, n);
+    }
+    static deserializeBinaryFromReader(t, r) {
+      return n(e.MBF(), t, r);
+    }
+    serializeBinary() {
+      var t = new T.BinaryWriter();
+      return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
+    }
+    static serializeBinaryToWriter(t, n) {
+      d(e.M(), t, n);
+    }
+    serializeBase64String() {
+      var t = new T.BinaryWriter();
+      return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
+    }
+    getClassName() {
+      return `StoreItem_ExtraDetails_MasterSub`;
+    }
+  },
+  ot = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -4510,7 +4644,7 @@ var re = class e extends T.Message {
       return `StoreItem_OptInRegistrationTags`;
     }
   },
-  at = class e extends T.Message {
+  st = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -4567,7 +4701,7 @@ var re = class e extends T.Message {
       return `StoreItem_PurchaseNote`;
     }
   },
-  ot = class e extends T.Message {
+  ct = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -4723,7 +4857,7 @@ var re = class e extends T.Message {
       return `StoreBrowseContext`;
     }
   },
-  st = class e extends T.Message {
+  lt = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -4788,7 +4922,7 @@ var re = class e extends T.Message {
       return `StoreItemID`;
     }
   },
-  ct = class e extends T.Message {
+  ut = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -4802,9 +4936,9 @@ var re = class e extends T.Message {
         (e.sm_m ||= {
           proto: e,
           fields: {
-            ids: { n: 1, c: st, r: !0, q: !0 },
+            ids: { n: 1, c: lt, r: !0, q: !0 },
             context: { n: 2, c: F },
-            data_request: { n: 3, c: ot },
+            data_request: { n: 3, c: ct },
           },
         }),
         e.sm_m
@@ -4845,7 +4979,7 @@ var re = class e extends T.Message {
       return `CStoreBrowse_GetItems_Request`;
     }
   },
-  lt = class e extends T.Message {
+  dt = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -4898,7 +5032,7 @@ var re = class e extends T.Message {
       return `CStoreBrowse_GetItems_Response`;
     }
   },
-  ut = class e extends T.Message {
+  ft = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -4954,7 +5088,7 @@ var re = class e extends T.Message {
       return `CStoreBrowse_GetStoreCategories_Request`;
     }
   },
-  dt = class e extends T.Message {
+  pt = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -4967,7 +5101,7 @@ var re = class e extends T.Message {
       return (
         (e.sm_m ||= {
           proto: e,
-          fields: { categories: { n: 1, c: ft, r: !0, q: !0 } },
+          fields: { categories: { n: 1, c: mt, r: !0, q: !0 } },
         }),
         e.sm_m
       );
@@ -5007,7 +5141,7 @@ var re = class e extends T.Message {
       return `CStoreBrowse_GetStoreCategories_Response`;
     }
   },
-  ft = class e extends T.Message {
+  mt = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -5070,7 +5204,7 @@ var re = class e extends T.Message {
       return `CStoreBrowse_GetStoreCategories_Response_Category`;
     }
   },
-  pt = class e extends T.Message {
+  ht = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -5133,7 +5267,7 @@ var re = class e extends T.Message {
       return `CStoreBrowse_GetContentHubConfig_Request`;
     }
   },
-  mt = class e extends T.Message {
+  gt = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -5146,7 +5280,7 @@ var re = class e extends T.Message {
       return (
         (e.sm_m ||= {
           proto: e,
-          fields: { hubconfigs: { n: 1, c: ht, r: !0, q: !0 } },
+          fields: { hubconfigs: { n: 1, c: _t, r: !0, q: !0 } },
         }),
         e.sm_m
       );
@@ -5186,7 +5320,7 @@ var re = class e extends T.Message {
       return `CStoreBrowse_GetContentHubConfig_Response`;
     }
   },
-  ht = class e extends T.Message {
+  _t = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -5278,7 +5412,7 @@ var re = class e extends T.Message {
       return `CStoreBrowse_GetContentHubConfig_Response_ContentHubConfig`;
     }
   },
-  gt = class e extends T.Message {
+  vt = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -5334,7 +5468,7 @@ var re = class e extends T.Message {
       return `CStoreBrowse_GetPriceStops_Request`;
     }
   },
-  _t = class e extends T.Message {
+  yt = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -5348,7 +5482,7 @@ var re = class e extends T.Message {
         (e.sm_m ||= {
           proto: e,
           fields: {
-            price_stops: { n: 1, c: vt, r: !0, q: !0 },
+            price_stops: { n: 1, c: bt, r: !0, q: !0 },
             currency_code: { n: 2, br: b.readString, bw: f.writeString },
           },
         }),
@@ -5390,7 +5524,7 @@ var re = class e extends T.Message {
       return `CStoreBrowse_GetPriceStops_Response`;
     }
   },
-  vt = class e extends T.Message {
+  bt = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -5450,7 +5584,7 @@ var re = class e extends T.Message {
       return `CStoreBrowse_GetPriceStops_Response_PriceStop`;
     }
   },
-  yt = class e extends T.Message {
+  xt = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -5466,7 +5600,7 @@ var re = class e extends T.Message {
           fields: {
             context: { n: 1, c: F },
             store_page_filter: { n: 2, c: A },
-            appids: { n: 3, c: st, r: !0, q: !0 },
+            appids: { n: 3, c: lt, r: !0, q: !0 },
             steamid: { n: 4, br: b.readUint64String, bw: f.writeUint64String },
           },
         }),
@@ -5508,7 +5642,7 @@ var re = class e extends T.Message {
       return `CStoreBrowse_GetDLCForApps_Request`;
     }
   },
-  bt = class e extends T.Message {
+  St = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -5522,8 +5656,8 @@ var re = class e extends T.Message {
         (e.sm_m ||= {
           proto: e,
           fields: {
-            dlc_data: { n: 1, c: xt, r: !0, q: !0 },
-            playtime: { n: 2, c: St, r: !0, q: !0 },
+            dlc_data: { n: 1, c: Ct, r: !0, q: !0 },
+            playtime: { n: 2, c: wt, r: !0, q: !0 },
           },
         }),
         e.sm_m
@@ -5564,7 +5698,7 @@ var re = class e extends T.Message {
       return `CStoreBrowse_GetDLCForApps_Response`;
     }
   },
-  xt = class e extends T.Message {
+  Ct = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -5625,7 +5759,7 @@ var re = class e extends T.Message {
       return `CStoreBrowse_GetDLCForApps_Response_DLCData`;
     }
   },
-  St = class e extends T.Message {
+  wt = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -5682,7 +5816,7 @@ var re = class e extends T.Message {
       return `CStoreBrowse_GetDLCForApps_Response_PlaytimeForApp`;
     }
   },
-  Ct = class e extends T.Message {
+  Tt = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -5748,7 +5882,7 @@ var re = class e extends T.Message {
       return `CStoreBrowse_GetDLCForAppsSolr_Request`;
     }
   },
-  wt = class e extends T.Message {
+  Et = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -5761,7 +5895,7 @@ var re = class e extends T.Message {
       return (
         (e.sm_m ||= {
           proto: e,
-          fields: { dlc_lists: { n: 1, c: Tt, r: !0, q: !0 } },
+          fields: { dlc_lists: { n: 1, c: Dt, r: !0, q: !0 } },
         }),
         e.sm_m
       );
@@ -5801,7 +5935,7 @@ var re = class e extends T.Message {
       return `CStoreBrowse_GetDLCForAppsSolr_Response`;
     }
   },
-  Tt = class e extends T.Message {
+  Dt = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -5864,7 +5998,7 @@ var re = class e extends T.Message {
       return `CStoreBrowse_GetDLCForAppsSolr_Response_DLCList`;
     }
   },
-  Et = class e extends T.Message {
+  Ot = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -5927,7 +6061,7 @@ var re = class e extends T.Message {
       return `CStoreBrowse_GetHardwareItems_Request`;
     }
   },
-  Dt = class e extends T.Message {
+  kt = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -6056,7 +6190,7 @@ var re = class e extends T.Message {
       return `CHardwarePackageDetails`;
     }
   },
-  Ot = class e extends T.Message {
+  At = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -6069,7 +6203,7 @@ var re = class e extends T.Message {
       return (
         (e.sm_m ||= {
           proto: e,
-          fields: { details: { n: 1, c: Dt, r: !0, q: !0 } },
+          fields: { details: { n: 1, c: kt, r: !0, q: !0 } },
         }),
         e.sm_m
       );
@@ -6109,7 +6243,7 @@ var re = class e extends T.Message {
       return `CStoreBrowse_GetHardwareItems_Response`;
     }
   },
-  kt = class e extends T.Message {
+  jt = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -6204,10 +6338,10 @@ var re = class e extends T.Message {
       return `StoreBrowseFilterFailure`;
     }
   },
-  At;
+  Mt;
 (function (e) {
   function t(e, t, n) {
-    return e.SendMsg(`StoreBrowse.GetItems#1`, p(ct, t, n), lt, {
+    return e.SendMsg(`StoreBrowse.GetItems#1`, p(ut, t, n), dt, {
       bConstMethod: !0,
       ePrivilege: 1,
       eWebAPIKeyRequirement: 1,
@@ -6216,7 +6350,7 @@ var re = class e extends T.Message {
   }
   e.GetItems = t;
   function n(e, t, n) {
-    return e.SendMsg(`StoreBrowse.GetStoreCategories#1`, p(ut, t, n), dt, {
+    return e.SendMsg(`StoreBrowse.GetStoreCategories#1`, p(ft, t, n), pt, {
       bConstMethod: !0,
       ePrivilege: 1,
       eWebAPIKeyRequirement: 1,
@@ -6224,7 +6358,7 @@ var re = class e extends T.Message {
   }
   e.GetStoreCategories = n;
   function r(e, t, n) {
-    return e.SendMsg(`StoreBrowse.GetContentHubConfig#1`, p(pt, t, n), mt, {
+    return e.SendMsg(`StoreBrowse.GetContentHubConfig#1`, p(ht, t, n), gt, {
       bConstMethod: !0,
       ePrivilege: 0,
       eWebAPIKeyRequirement: 1,
@@ -6233,7 +6367,7 @@ var re = class e extends T.Message {
   }
   e.GetContentHubConfig = r;
   function i(e, t, n) {
-    return e.SendMsg(`StoreBrowse.GetPriceStops#1`, p(gt, t, n), _t, {
+    return e.SendMsg(`StoreBrowse.GetPriceStops#1`, p(vt, t, n), yt, {
       bConstMethod: !0,
       ePrivilege: 0,
       eWebAPIKeyRequirement: 1,
@@ -6242,14 +6376,14 @@ var re = class e extends T.Message {
   }
   e.GetPriceStops = i;
   function a(e, t, n) {
-    return e.SendMsg(`StoreBrowse.GetDLCForApps#1`, p(yt, t, n), bt, {
+    return e.SendMsg(`StoreBrowse.GetDLCForApps#1`, p(xt, t, n), St, {
       bConstMethod: !0,
       ePrivilege: 1,
     });
   }
   e.GetDLCForApps = a;
   function o(e, t, n) {
-    return e.SendMsg(`StoreBrowse.GetDLCForAppsSolr#1`, p(Ct, t, n), wt, {
+    return e.SendMsg(`StoreBrowse.GetDLCForAppsSolr#1`, p(Tt, t, n), Et, {
       bConstMethod: !0,
       ePrivilege: 0,
       eWebAPIKeyRequirement: 1,
@@ -6258,7 +6392,7 @@ var re = class e extends T.Message {
   }
   e.GetDLCForAppsSolr = o;
   function s(e, t, n) {
-    return e.SendMsg(`StoreBrowse.GetHardwareItems#1`, p(Et, t, n), Ot, {
+    return e.SendMsg(`StoreBrowse.GetHardwareItems#1`, p(Ot, t, n), At, {
       bConstMethod: !0,
       ePrivilege: 2,
       eWebAPIKeyRequirement: 1,
@@ -6266,16 +6400,16 @@ var re = class e extends T.Message {
     });
   }
   e.GetHardwareItems = s;
-})((At ||= {}));
-var jt = new Set(
+})((Mt ||= {}));
+var Nt = new Set(
   `sc_schinese.schinese.tchinese.japanese.koreana.thai.arabic.indonesian.malay.bulgarian.czech.danish.german.english.spanish.latam.greek.french.italian.hungarian.dutch.norwegian.polish.portuguese.brazilian.romanian.russian.finnish.swedish.turkish.vietnamese.ukrainian`.split(
     `.`,
   ),
 );
-function Mt(e) {
-  return jt.has(e);
+function Pt(e) {
+  return Nt.has(e);
 }
-var Nt = new Map([
+var Ft = new Map([
     [`en`, `english`],
     [`de`, `german`],
     [`fr`, `french`],
@@ -6312,15 +6446,15 @@ var Nt = new Map([
     [`ms`, `malay`],
   ]),
   I = new Map();
-for (let [e, t] of Nt.entries()) I.set(t, e);
+for (let [e, t] of Ft.entries()) I.set(t, e);
 (I.set(`sc_schinese`, I.get(`schinese`)), I.set(`korean`, I.get(`koreana`)));
-function Pt(e) {
+function It(e) {
   if (e !== `english`) return e === `sc_schinese` ? `schinese` : `english`;
 }
-function Ft(e) {
+function Lt(e) {
   return e === `arabic`;
 }
-function It(e, ...t) {
+function Rt(e, ...t) {
   return (
     t.length == 0 ||
       (e = e.replace(/%(?:(\d+)\$)?s/g, function (e, n) {
@@ -6335,14 +6469,14 @@ function It(e, ...t) {
 }
 var L;
 L ??= new Set();
-var Lt = void 0;
-function Rt() {
-  return (Lt ??= Promise.all(L));
+var zt = void 0;
+function Bt() {
+  return (zt ??= Promise.all(L));
 }
-function zt(e) {
-  ((L ??= new Set()), L.add(e), (Lt = Promise.all(L)));
+function Vt(e) {
+  ((L ??= new Set()), L.add(e), (zt = Promise.all(L)));
 }
-var Bt = {
+var Ht = {
   5: `_Guide`,
   10: `_Hardware`,
   4: `_DLC`,
@@ -6350,17 +6484,17 @@ var Bt = {
   8: `_Series`,
   1: `_Demo`,
 };
-function Vt(e, t, n) {
+function Ut(e, t, n) {
   switch (t) {
     case 6:
       return e + `_Software`;
     case 7:
       return e + `_Video`;
   }
-  let r = Bt[t];
+  let r = Ht[t];
   return r && n(e + r) ? e + r : e;
 }
-function Ht(e) {
+function Wt(e) {
   let t = new Map();
   async function n() {
     await r();
@@ -6368,7 +6502,7 @@ function Ht(e) {
       i = new Set([]);
     for (let e of n.languages) {
       i.add(e.strLanguage);
-      let t = Pt(e.strLanguage);
+      let t = It(e.strLanguage);
       t && i.add(t);
     }
     return Promise.all(
@@ -6393,12 +6527,12 @@ function Ht(e) {
     .catch((e) => {
       (console.error(`LoadStrings error`, e), (o = !0));
     }),
-    zt(i));
+    Vt(i));
   function s(e, n) {
     let [r, ...c] = n,
       l =
         t.get(r.strLanguage)?.get(e) ??
-        t.get(Pt(r.strLanguage) ?? `english`)?.get(e);
+        t.get(It(r.strLanguage) ?? `english`)?.get(e);
     if (l !== void 0) return l;
     if (c.length === 0) {
       if (o)
@@ -6421,11 +6555,11 @@ function Ht(e) {
   }
   function c(e, ...t) {
     let n = R().languages;
-    return It(s(e, n), ...t);
+    return Rt(s(e, n), ...t);
   }
   function l(e) {
     let n = R().languages,
-      r = [...n.map((e) => e.strLanguage), Pt(n[0].strLanguage)];
+      r = [...n.map((e) => e.strLanguage), It(n[0].strLanguage)];
     for (let n of r) {
       if (!n) continue;
       let r = t.get(n);
@@ -6455,7 +6589,7 @@ function Ht(e) {
       return c(t === 1 || t === `1` ? e : e + `_Plural`, t, ...n);
     },
     GetAppTypeLocKey(e, t) {
-      return Vt(e, t, l);
+      return Ut(e, t, l);
     },
     GetAppTypePluralLocKey(e, t) {
       switch (t) {
@@ -6468,7 +6602,7 @@ function Ht(e) {
       }
     },
     LocalizeInSpecificLang(e, t, ...n) {
-      return It(s(t, [e]), ...n);
+      return Rt(s(t, [e]), ...n);
     },
     Ready() {
       return i;
@@ -6480,7 +6614,7 @@ function Ht(e) {
   };
 }
 function R() {
-  if (!Mt(c.LANGUAGE)) throw `unknown language ${c.LANGUAGE}`;
+  if (!Pt(c.LANGUAGE)) throw `unknown language ${c.LANGUAGE}`;
   return {
     languages: [
       { strLanguage: c.LANGUAGE, strISOCode: I.get(c.LANGUAGE), eSource: 5 },
@@ -6493,23 +6627,23 @@ if (!s)
   throw Error(
     `mobx-react-lite@3 requires mobx at least version 6 to be available`,
   );
-var Ut = m(S());
-function Wt(e) {
+var Gt = m(S());
+function Kt(e) {
   e();
 }
-function Gt(e) {
-  ((e ||= Wt), _({ reactionScheduler: e }));
+function qt(e) {
+  ((e ||= Kt), _({ reactionScheduler: e }));
 }
-function Kt(e) {
+function Jt(e) {
   return y(e);
 }
-var qt = !1;
+var Yt = !1;
 function z() {
-  return qt;
+  return Yt;
 }
-var Jt = 1e4,
-  Yt = 1e4,
-  Xt = (function () {
+var Xt = 1e4,
+  Zt = 1e4,
+  Qt = (function () {
     function e(e) {
       var t = this;
       (Object.defineProperty(this, "finalize", {
@@ -6535,7 +6669,7 @@ var Jt = 1e4,
           configurable: !0,
           writable: !0,
           value: function (e) {
-            (e === void 0 && (e = Jt),
+            (e === void 0 && (e = Xt),
               clearTimeout(t.sweepTimeout),
               (t.sweepTimeout = void 0));
             var n = Date.now();
@@ -6579,19 +6713,19 @@ var Jt = 1e4,
         writable: !0,
         value: function () {
           this.sweepTimeout === void 0 &&
-            (this.sweepTimeout = setTimeout(this.sweep, Yt));
+            (this.sweepTimeout = setTimeout(this.sweep, Zt));
         },
       }),
       e
     );
   })(),
-  B = new (typeof FinalizationRegistry < `u` ? FinalizationRegistry : Xt)(
+  B = new (typeof FinalizationRegistry < `u` ? FinalizationRegistry : Qt)(
     function (e) {
       var t;
       ((t = e.reaction) == null || t.dispose(), (e.reaction = null));
     },
   ),
-  Zt = x((t) => {
+  $t = x((t) => {
     var n = e();
     function r(e, t) {
       return (e === t && (e !== 0 || 1 / e == 1 / t)) || (e !== e && t !== t);
@@ -6650,18 +6784,18 @@ var Jt = 1e4,
     t.useSyncExternalStore =
       n.useSyncExternalStore === void 0 ? f : n.useSyncExternalStore;
   }),
-  Qt = x((e, t) => {
-    t.exports = Zt();
+  en = x((e, t) => {
+    t.exports = $t();
   }),
-  $t = Qt(),
-  en = function () {};
-function tn(e) {
+  tn = en(),
+  nn = function () {};
+function rn(e) {
   e.reaction = new h(`observer${e.name}`, function () {
     var t;
     ((e.stateVersion = Symbol()), (t = e.onStoreChange) == null || t.call(e));
   });
 }
-function nn(e, t) {
+function an(e, t) {
   if ((t === void 0 && (t = `observed`), z())) return e();
   var n = w.useRef(null);
   if (!n.current) {
@@ -6674,7 +6808,7 @@ function nn(e, t) {
         return (
           B.unregister(r),
           (r.onStoreChange = e),
-          r.reaction || (tn(r), (r.stateVersion = Symbol())),
+          r.reaction || (rn(r), (r.stateVersion = Symbol())),
           function () {
             var e;
             ((r.onStoreChange = null),
@@ -6690,9 +6824,9 @@ function nn(e, t) {
     n.current = r;
   }
   var i = n.current;
-  (i.reaction || (tn(i), B.register(n, i, i)),
-    w.useDebugValue(i.reaction, Kt),
-    (0, $t.useSyncExternalStore)(i.subscribe, i.getSnapshot, en));
+  (i.reaction || (rn(i), B.register(n, i, i)),
+    w.useDebugValue(i.reaction, Jt),
+    (0, tn.useSyncExternalStore)(i.subscribe, i.getSnapshot, nn));
   var a, o;
   if (
     (i.reaction.track(function () {
@@ -6707,21 +6841,21 @@ function nn(e, t) {
     throw o;
   return a;
 }
-var rn = typeof Symbol == `function` && Symbol.for,
-  an = rn
+var on = typeof Symbol == `function` && Symbol.for,
+  sn = on
     ? Symbol.for(`react.forward_ref`)
     : typeof w.forwardRef == `function` &&
       (0, w.forwardRef)(function (e) {
         return null;
       }).$$typeof,
-  on = rn
+  cn = on
     ? Symbol.for(`react.memo`)
     : typeof w.memo == `function` &&
       (0, w.memo)(function (e) {
         return null;
       }).$$typeof;
-function sn(e, t) {
-  if (on && e.$$typeof === on)
+function ln(e, t) {
+  if (cn && e.$$typeof === cn)
     throw Error(
       "[mobx-react-lite] You are trying to use `observer` on a function component wrapped in either another `observer` or `React.memo`. The observer already applies 'React.memo' for you.",
     );
@@ -6730,15 +6864,15 @@ function sn(e, t) {
     r = e,
     i = e.displayName || e.name;
   if (
-    an &&
-    e.$$typeof === an &&
+    sn &&
+    e.$$typeof === sn &&
     ((n = !0), (r = e.render), typeof r != `function`)
   )
     throw Error(
       "[mobx-react-lite] `render` property of ForwardRef was not a function",
     );
   var a = function (e, t) {
-    return nn(function () {
+    return an(function () {
       return r(e, t);
     }, i);
   };
@@ -6752,42 +6886,42 @@ function sn(e, t) {
     e.contextTypes && (a.contextTypes = e.contextTypes),
     n && (a = (0, w.forwardRef)(a)),
     (a = (0, w.memo)(a)),
-    ln(e, a),
+    dn(e, a),
     a
   );
 }
-var cn = { $$typeof: !0, render: !0, compare: !0, type: !0, displayName: !0 };
-function ln(e, t) {
+var un = { $$typeof: !0, render: !0, compare: !0, type: !0, displayName: !0 };
+function dn(e, t) {
   Object.keys(e).forEach(function (n) {
-    cn[n] || Object.defineProperty(t, n, Object.getOwnPropertyDescriptor(e, n));
+    un[n] || Object.defineProperty(t, n, Object.getOwnPropertyDescriptor(e, n));
   });
 }
-(Gt(Ut.unstable_batchedUpdates), B.finalizeAllImmediately);
-function un(e, t) {
-  return (t === void 0 && (t = `observed`), nn(e, t));
+(qt(Gt.unstable_batchedUpdates), B.finalizeAllImmediately);
+function fn(e, t) {
+  return (t === void 0 && (t = `observed`), an(e, t));
 }
-function dn(e, t) {
-  if (fn(e, t)) return !0;
+function pn(e, t) {
+  if (mn(e, t)) return !0;
   if (typeof e != `object` || !e || typeof t != `object` || !t) return !1;
   var n = Object.keys(e),
     r = Object.keys(t);
   if (n.length !== r.length) return !1;
   for (var i = 0; i < n.length; i++)
-    if (!Object.hasOwnProperty.call(t, n[i]) || !fn(e[n[i]], t[n[i]]))
+    if (!Object.hasOwnProperty.call(t, n[i]) || !mn(e[n[i]], t[n[i]]))
       return !1;
   return !0;
 }
-function fn(e, t) {
+function mn(e, t) {
   return e === t ? e !== 0 || 1 / e == 1 / t : e !== e && t !== t;
 }
-var pn = Symbol(`patchMixins`),
-  mn = Symbol(`patchedDefinition`);
-function hn(e, t) {
-  var n = (e[pn] = e[pn] || {}),
+var hn = Symbol(`patchMixins`),
+  gn = Symbol(`patchedDefinition`);
+function _n(e, t) {
+  var n = (e[hn] = e[hn] || {}),
     r = (n[t] = n[t] || {});
   return ((r.locks = r.locks || 0), (r.methods = r.methods || []), r);
 }
-function gn(e, t) {
+function vn(e, t) {
   var n = this,
     r = [...arguments].slice(2);
   t.locks++;
@@ -6802,35 +6936,35 @@ function gn(e, t) {
         }));
   }
 }
-function _n(e, t) {
+function yn(e, t) {
   return function () {
     var n = [...arguments];
-    gn.call.apply(gn, [this, e, t].concat(n));
+    vn.call.apply(vn, [this, e, t].concat(n));
   };
 }
-function vn(e, t, n) {
-  var r = hn(e, t);
+function bn(e, t, n) {
+  var r = _n(e, t);
   r.methods.indexOf(n) < 0 && r.methods.push(n);
   var i = Object.getOwnPropertyDescriptor(e, t);
-  if (!(i && i[mn])) {
+  if (!(i && i[gn])) {
     var a = e[t],
-      o = yn(e, t, i ? i.enumerable : void 0, r, a);
+      o = xn(e, t, i ? i.enumerable : void 0, r, a);
     Object.defineProperty(e, t, o);
   }
 }
-function yn(e, t, n, r, i) {
+function xn(e, t, n, r, i) {
   var a,
-    o = _n(i, r);
+    o = yn(i, r);
   return (
     (a = {}),
-    (a[mn] = !0),
+    (a[gn] = !0),
     (a.get = function () {
       return o;
     }),
     (a.set = function (i) {
-      if (this === e) o = _n(i, r);
+      if (this === e) o = yn(i, r);
       else {
-        var a = yn(this, t, n, r, i);
+        var a = xn(this, t, n, r, i);
         Object.defineProperty(this, t, a);
       }
     }),
@@ -6839,12 +6973,12 @@ function yn(e, t, n, r, i) {
     a
   );
 }
-var bn = Symbol(`ObserverAdministration`),
-  xn = Symbol(`isMobXReactObserver`);
+var Sn = Symbol(`ObserverAdministration`),
+  Cn = Symbol(`isMobXReactObserver`);
 function V(e) {
   return (
-    e[bn] ??
-    (e[bn] = {
+    e[Sn] ??
+    (e[Sn] = {
       reaction: null,
       mounted: !1,
       reactionInvalidatedBeforeMount: !1,
@@ -6856,9 +6990,9 @@ function V(e) {
     })
   );
 }
-function Sn(e) {
+function wn(e) {
   var t = e.prototype;
-  if (e[xn]) {
+  if (e[Cn]) {
     var n = H(e);
     throw Error(
       `The provided component class (` +
@@ -6866,13 +7000,13 @@ function Sn(e) {
         `) has already been declared as an observer component.`,
     );
   }
-  if (((e[xn] = !0), t.componentWillReact))
+  if (((e[Cn] = !0), t.componentWillReact))
     throw Error(
       `The componentWillReact life-cycle event is no longer supported`,
     );
   if (e.__proto__ !== w.PureComponent) {
-    if (!t.shouldComponentUpdate) t.shouldComponentUpdate = Tn;
-    else if (t.shouldComponentUpdate !== Tn)
+    if (!t.shouldComponentUpdate) t.shouldComponentUpdate = Dn;
+    else if (t.shouldComponentUpdate !== Dn)
       throw Error(
         `It is not allowed to use shouldComponentUpdate in observer based components.`,
       );
@@ -6891,7 +7025,7 @@ function Sn(e) {
       Object.defineProperty(this, "render", {
         configurable: !1,
         writable: !1,
-        value: z() ? r : Cn.call(this, r),
+        value: z() ? r : Tn.call(this, r),
       }),
       this.render()
     );
@@ -6911,7 +7045,7 @@ function Sn(e) {
         a?.apply(this, arguments)
       );
     }),
-    vn(t, `componentWillUnmount`, function () {
+    bn(t, `componentWillUnmount`, function () {
       var e;
       if (!z()) {
         var t = V(this);
@@ -6928,12 +7062,12 @@ function Sn(e) {
 function H(e) {
   return e.displayName || e.name || `<component>`;
 }
-function Cn(e) {
+function Tn(e) {
   var t = e.bind(this),
     n = V(this);
   function r() {
     n.reaction ||
-      ((n.reaction = wn(n)), n.mounted || B.register(this, n, this));
+      ((n.reaction = En(n)), n.mounted || B.register(this, n, this));
     var e = void 0,
       r = void 0;
     if (
@@ -6951,7 +7085,7 @@ function Cn(e) {
   }
   return r;
 }
-function wn(e) {
+function En(e) {
   return new h(e.name + `.render()`, function () {
     if (!e.mounted) e.reactionInvalidatedBeforeMount = !0;
     else
@@ -6963,16 +7097,16 @@ function wn(e) {
       }
   });
 }
-function Tn(e, t) {
+function Dn(e, t) {
   return (
     z() &&
       console.warn(
         `[mobx-react] It seems that a re-rendering of a React component is triggered while in static (server-side) mode. Please make sure components are rendered only once server-side.`,
       ),
-    this.state !== t || !dn(this.props, e)
+    this.state !== t || !pn(this.props, e)
   );
 }
-function En(e, t) {
+function On(e, t) {
   if (t && t.kind !== `class`)
     throw Error(`The @observer decorator can be used on classes only`);
   return (
@@ -6982,8 +7116,8 @@ function En(e, t) {
       ),
     Object.prototype.isPrototypeOf.call(w.Component, e) ||
     Object.prototype.isPrototypeOf.call(w.PureComponent, e)
-      ? Sn(e)
-      : sn(e)
+      ? wn(e)
+      : ln(e)
   );
 }
 if ((`19.1.1`.split(`.`)[0], !w.Component))
@@ -7003,7 +7137,7 @@ function U() {
     U.apply(null, arguments)
   );
 }
-function Dn(e, t) {
+function kn(e, t) {
   if (e == null) return {};
   var n = {};
   for (var r in e)
@@ -7028,11 +7162,11 @@ function G(e, t) {
     (e.prototype.constructor = e),
     W(e, t));
 }
-var On = x((e, t) => {
+var An = x((e, t) => {
     t.exports = `SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED`;
   }),
-  kn = x((e, t) => {
-    var n = On();
+  jn = x((e, t) => {
+    var n = An();
     function r() {}
     function i() {}
     ((i.resetWarningCache = r),
@@ -7075,18 +7209,18 @@ var On = x((e, t) => {
         return ((a.PropTypes = a), a);
       }));
   }),
-  An = x((e, t) => {
-    t.exports = kn()();
+  Mn = x((e, t) => {
+    t.exports = jn()();
   }),
-  jn = m(An());
+  Nn = m(Mn());
 function K(e) {
   return e.charAt(0) === `/`;
 }
-function Mn(e, t) {
+function Pn(e, t) {
   for (var n = t, r = n + 1, i = e.length; r < i; n += 1, r += 1) e[n] = e[r];
   e.pop();
 }
-function Nn(e, t) {
+function Fn(e, t) {
   t === void 0 && (t = ``);
   var n = (e && e.split(`/`)) || [],
     r = (t && t.split(`/`)) || [],
@@ -7104,14 +7238,14 @@ function Nn(e, t) {
   } else s = !1;
   for (var l = 0, u = r.length; u >= 0; u--) {
     var d = r[u];
-    d === `.` ? Mn(r, u) : d === `..` ? (Mn(r, u), l++) : l && (Mn(r, u), l--);
+    d === `.` ? Pn(r, u) : d === `..` ? (Pn(r, u), l++) : l && (Pn(r, u), l--);
   }
   if (!o) for (; l--;) r.unshift(`..`);
   !o || r[0] === `` || (r[0] && K(r[0])) || r.unshift(``);
   var f = r.join(`/`);
   return (s && f.substr(-1) !== `/` && (f += `/`), f);
 }
-function Pn(e) {
+function In(e) {
   return e.valueOf ? e.valueOf() : Object.prototype.valueOf.call(e);
 }
 function q(e, t) {
@@ -7126,8 +7260,8 @@ function q(e, t) {
       })
     );
   if (typeof e == `object` || typeof t == `object`) {
-    var n = Pn(e),
-      r = Pn(t);
+    var n = In(e),
+      r = In(t);
     return n !== e || r !== t
       ? q(n, r)
       : Object.keys(Object.assign({}, e, t)).every(function (n) {
@@ -7136,29 +7270,29 @@ function q(e, t) {
   }
   return !1;
 }
-var Fn = `Invariant failed`;
+var Ln = `Invariant failed`;
 function J(e, t) {
-  if (!e) throw Error(Fn);
+  if (!e) throw Error(Ln);
 }
 function Y(e) {
   return e.charAt(0) === `/` ? e : `/` + e;
 }
-function In(e) {
+function Rn(e) {
   return e.charAt(0) === `/` ? e.substr(1) : e;
 }
-function Ln(e, t) {
+function zn(e, t) {
   return (
     e.toLowerCase().indexOf(t.toLowerCase()) === 0 &&
     `/?#`.indexOf(e.charAt(t.length)) !== -1
   );
 }
-function Rn(e, t) {
-  return Ln(e, t) ? e.substr(t.length) : e;
+function Bn(e, t) {
+  return zn(e, t) ? e.substr(t.length) : e;
 }
-function zn(e) {
+function Vn(e) {
   return e.charAt(e.length - 1) === `/` ? e.slice(0, -1) : e;
 }
-function Bn(e) {
+function Hn(e) {
   var t = e || `/`,
     n = ``,
     r = ``,
@@ -7184,7 +7318,7 @@ function X(e) {
 function Z(e, t, n, r) {
   var i;
   typeof e == `string`
-    ? ((i = Bn(e)), (i.state = t))
+    ? ((i = Hn(e)), (i.state = t))
     : ((i = U({}, e)),
       i.pathname === void 0 && (i.pathname = ``),
       i.search
@@ -7210,13 +7344,13 @@ function Z(e, t, n, r) {
     r
       ? i.pathname
         ? i.pathname.charAt(0) !== `/` &&
-          (i.pathname = Nn(i.pathname, r.pathname))
+          (i.pathname = Fn(i.pathname, r.pathname))
         : (i.pathname = r.pathname)
       : i.pathname || (i.pathname = `/`),
     i
   );
 }
-function Vn(e, t) {
+function Un(e, t) {
   return (
     e.pathname === t.pathname &&
     e.search === t.search &&
@@ -7225,7 +7359,7 @@ function Vn(e, t) {
     q(e.state, t.state)
   );
 }
-function Hn() {
+function Wn() {
   var e = null;
   function t(t) {
     return (
@@ -7274,15 +7408,15 @@ function Hn() {
     notifyListeners: a,
   };
 }
-var Un = !!(
+var Gn = !!(
   typeof window < `u` &&
   window.document &&
   window.document.createElement
 );
-function Wn(e, t) {
+function Kn(e, t) {
   t(window.confirm(e));
 }
-function Gn() {
+function qn() {
   var e = window.navigator.userAgent;
   return (e.indexOf(`Android 2.`) !== -1 || e.indexOf(`Android 4.0`) !== -1) &&
     e.indexOf(`Mobile Safari`) !== -1 &&
@@ -7291,37 +7425,37 @@ function Gn() {
     ? !1
     : window.history && `pushState` in window.history;
 }
-function Kn() {
+function Jn() {
   return window.navigator.userAgent.indexOf(`Trident`) === -1;
 }
-function qn() {
+function Yn() {
   return window.navigator.userAgent.indexOf(`Firefox`) === -1;
 }
-function Jn(e) {
+function Xn(e) {
   return e.state === void 0 && navigator.userAgent.indexOf(`CriOS`) === -1;
 }
-var Yn = `popstate`,
-  Xn = `hashchange`;
-function Zn() {
+var Zn = `popstate`,
+  Qn = `hashchange`;
+function $n() {
   try {
     return window.history.state || {};
   } catch {
     return {};
   }
 }
-function Qn(e) {
-  (e === void 0 && (e = {}), !Un && J(!1));
+function er(e) {
+  (e === void 0 && (e = {}), !Gn && J(!1));
   var t = window.history,
-    n = Gn(),
-    r = !Kn(),
+    n = qn(),
+    r = !Jn(),
     i = e,
     a = i.forceRefresh,
     o = a !== void 0 && a,
     s = i.getUserConfirmation,
-    c = s === void 0 ? Wn : s,
+    c = s === void 0 ? Kn : s,
     l = i.keyLength,
     u = l === void 0 ? 6 : l,
-    d = e.basename ? zn(Y(e.basename)) : ``;
+    d = e.basename ? Vn(Y(e.basename)) : ``;
   function f(e) {
     var t = e || {},
       n = t.key,
@@ -7331,20 +7465,20 @@ function Qn(e) {
       o = i.search,
       s = i.hash,
       c = a + o + s;
-    return (d && (c = Rn(c, d)), Z(c, r, n));
+    return (d && (c = Bn(c, d)), Z(c, r, n));
   }
   function p() {
     return Math.random().toString(36).substr(2, u);
   }
-  var m = Hn();
+  var m = Wn();
   function h(e) {
     (U(M, e), (M.length = t.length), m.notifyListeners(M.location, M.action));
   }
   function g(e) {
-    Jn(e) || y(f(e.state));
+    Xn(e) || y(f(e.state));
   }
   function _() {
-    y(f(Zn()));
+    y(f($n()));
   }
   var v = !1;
   function y(e) {
@@ -7365,7 +7499,7 @@ function Qn(e) {
     var i = n - r;
     i && ((v = !0), E(i));
   }
-  var x = f(Zn()),
+  var x = f($n()),
     S = [x.key];
   function C(e) {
     return d + X(e);
@@ -7422,10 +7556,10 @@ function Qn(e) {
   function k(e) {
     ((O += e),
       O === 1 && e === 1
-        ? (window.addEventListener(Yn, g), r && window.addEventListener(Xn, _))
+        ? (window.addEventListener(Zn, g), r && window.addEventListener(Qn, _))
         : O === 0 &&
-          (window.removeEventListener(Yn, g),
-          r && window.removeEventListener(Xn, _)));
+          (window.removeEventListener(Zn, g),
+          r && window.removeEventListener(Qn, _)));
   }
   var A = !1;
   function j(e) {
@@ -7462,20 +7596,20 @@ function Qn(e) {
   };
   return M;
 }
-var $n = `hashchange`,
-  er = {
+var tr = `hashchange`,
+  nr = {
     hashbang: {
       encodePath: function (e) {
-        return e.charAt(0) === `!` ? e : `!/` + In(e);
+        return e.charAt(0) === `!` ? e : `!/` + Rn(e);
       },
       decodePath: function (e) {
         return e.charAt(0) === `!` ? e.substr(1) : e;
       },
     },
-    noslash: { encodePath: In, decodePath: Y },
+    noslash: { encodePath: Rn, decodePath: Y },
     slash: { encodePath: Y, decodePath: Y },
   };
-function tr(e) {
+function rr(e) {
   var t = e.indexOf(`#`);
   return t === -1 ? e : e.slice(0, t);
 }
@@ -7484,30 +7618,30 @@ function Q() {
     t = e.indexOf(`#`);
   return t === -1 ? `` : e.substring(t + 1);
 }
-function nr(e) {
+function ir(e) {
   window.location.hash = e;
 }
-function rr(e) {
-  window.location.replace(tr(window.location.href) + `#` + e);
+function ar(e) {
+  window.location.replace(rr(window.location.href) + `#` + e);
 }
-function ir(e) {
-  (e === void 0 && (e = {}), !Un && J(!1));
+function or(e) {
+  (e === void 0 && (e = {}), !Gn && J(!1));
   var t = window.history;
-  qn();
+  Yn();
   var n = e,
     r = n.getUserConfirmation,
-    i = r === void 0 ? Wn : r,
+    i = r === void 0 ? Kn : r,
     a = n.hashType,
     o = a === void 0 ? `slash` : a,
-    s = e.basename ? zn(Y(e.basename)) : ``,
-    c = er[o],
+    s = e.basename ? Vn(Y(e.basename)) : ``,
+    c = nr[o],
     l = c.encodePath,
     u = c.decodePath;
   function d() {
     var e = u(Q());
-    return (s && (e = Rn(e, s)), Z(e));
+    return (s && (e = Bn(e, s)), Z(e));
   }
-  var f = Hn();
+  var f = Wn();
   function p(e) {
     (U(N, e), (N.length = t.length), f.notifyListeners(N.location, N.action));
   }
@@ -7521,7 +7655,7 @@ function ir(e) {
   function _() {
     var e = Q(),
       t = l(e);
-    if (e !== t) rr(t);
+    if (e !== t) ar(t);
     else {
       var n = d(),
         r = N.location;
@@ -7549,14 +7683,14 @@ function ir(e) {
   }
   var b = Q(),
     x = l(b);
-  b !== x && rr(x);
+  b !== x && ar(x);
   var S = d(),
     C = [X(S)];
   function w(e) {
     var t = document.querySelector(`base`),
       n = ``;
     return (
-      t && t.getAttribute(`href`) && (n = tr(window.location.href)),
+      t && t.getAttribute(`href`) && (n = rr(window.location.href)),
       n + `#` + l(s + X(e))
     );
   }
@@ -7568,7 +7702,7 @@ function ir(e) {
         var t = X(r),
           i = l(s + t);
         if (Q() !== i) {
-          ((h = t), nr(i));
+          ((h = t), ir(i));
           var a = C.lastIndexOf(X(N.location)),
             o = C.slice(0, a + 1);
           (o.push(t), (C = o), p({ action: n, location: r }));
@@ -7583,7 +7717,7 @@ function ir(e) {
       if (e) {
         var t = X(r),
           i = l(s + t);
-        Q() !== i && ((h = t), rr(i));
+        Q() !== i && ((h = t), ar(i));
         var a = C.indexOf(X(N.location));
         (a !== -1 && (C[a] = t), p({ action: n, location: r }));
       }
@@ -7602,8 +7736,8 @@ function ir(e) {
   function A(e) {
     ((k += e),
       k === 1 && e === 1
-        ? window.addEventListener($n, _)
-        : k === 0 && window.removeEventListener($n, _));
+        ? window.addEventListener(tr, _)
+        : k === 0 && window.removeEventListener(tr, _));
   }
   var j = !1;
   function te(e) {
@@ -7640,15 +7774,15 @@ function ir(e) {
   };
   return N;
 }
-var ar = x((e, t) => {
+var sr = x((e, t) => {
     t.exports =
       Array.isArray ||
       function (e) {
         return Object.prototype.toString.call(e) == `[object Array]`;
       };
   }),
-  or = x((e, t) => {
-    var n = ar();
+  cr = x((e, t) => {
+    var n = sr();
     ((t.exports = v),
       (t.exports.parse = i),
       (t.exports.compile = o),
@@ -7857,13 +7991,13 @@ var ar = x((e, t) => {
       );
     }
   }),
-  sr = x((e) => {
+  lr = x((e) => {
     typeof Symbol == `function` && Symbol.for;
   }),
-  cr = x((e, t) => {
-    t.exports = sr();
+  ur = x((e, t) => {
+    t.exports = lr();
   }),
-  lr = x((e) => {
+  dr = x((e) => {
     var t = typeof Symbol == `function` && Symbol.for,
       n = t ? Symbol.for(`react.element`) : 60103,
       r = t ? Symbol.for(`react.portal`) : 60106,
@@ -7991,11 +8125,11 @@ var ar = x((e, t) => {
       }),
       (e.typeOf = b));
   }),
-  ur = x((e, t) => {
-    t.exports = lr();
+  fr = x((e, t) => {
+    t.exports = dr();
   }),
-  dr = x((e, t) => {
-    var n = ur(),
+  pr = x((e, t) => {
+    var n = fr(),
       r = {
         childContextTypes: !0,
         contextType: !0,
@@ -8066,11 +8200,11 @@ var ar = x((e, t) => {
     }
     t.exports = h;
   }),
-  fr = m(or());
-cr();
-var pr = m(dr()),
-  mr = 1073741823,
-  hr =
+  mr = m(cr());
+ur();
+var hr = m(pr()),
+  gr = 1073741823,
+  _r =
     typeof globalThis < `u`
       ? globalThis
       : typeof window < `u`
@@ -8078,14 +8212,14 @@ var pr = m(dr()),
         : typeof global < `u`
           ? global
           : {};
-function gr() {
+function vr() {
   var e = `__global_unique_id__`;
-  return (hr[e] = (hr[e] || 0) + 1);
+  return (_r[e] = (_r[e] || 0) + 1);
 }
-function _r(e, t) {
+function yr(e, t) {
   return e === t ? e !== 0 || 1 / e == 1 / t : e !== e && t !== t;
 }
-function vr(e) {
+function br(e) {
   var t = [];
   return {
     on: function (e) {
@@ -8107,13 +8241,13 @@ function vr(e) {
     },
   };
 }
-function yr(e) {
+function xr(e) {
   return Array.isArray(e) ? e[0] : e;
 }
-function br(e, t) {
+function Sr(e, t) {
   var n,
     r,
-    i = `__create-react-context-` + gr() + `__`,
+    i = `__create-react-context-` + vr() + `__`,
     a = (function (e) {
       G(n, e);
       function n() {
@@ -8121,7 +8255,7 @@ function br(e, t) {
           n = [...arguments];
         return (
           (t = e.call.apply(e, [this].concat(n)) || this),
-          (t.emitter = vr(t.props.value)),
+          (t.emitter = br(t.props.value)),
           t
         );
       }
@@ -8136,9 +8270,9 @@ function br(e, t) {
             var n = this.props.value,
               r = e.value,
               i;
-            _r(n, r)
+            yr(n, r)
               ? (i = 0)
-              : ((i = typeof t == `function` ? t(n, r) : mr),
+              : ((i = typeof t == `function` ? t(n, r) : gr),
                 (i |= 0),
                 i !== 0 && this.emitter.set(e.value, i));
           }
@@ -8149,7 +8283,7 @@ function br(e, t) {
         n
       );
     })(w.Component);
-  a.childContextTypes = ((n = {}), (n[i] = jn.default.object.isRequired), n);
+  a.childContextTypes = ((n = {}), (n[i] = Nn.default.object.isRequired), n);
   var o = (function (t) {
     G(n, t);
     function n() {
@@ -8169,12 +8303,12 @@ function br(e, t) {
     return (
       (r.componentWillReceiveProps = function (e) {
         var t = e.observedBits;
-        this.observedBits = t ?? mr;
+        this.observedBits = t ?? gr;
       }),
       (r.componentDidMount = function () {
         this.context[i] && this.context[i].on(this.onUpdate);
         var e = this.props.observedBits;
-        this.observedBits = e ?? mr;
+        this.observedBits = e ?? gr;
       }),
       (r.componentWillUnmount = function () {
         this.context[i] && this.context[i].off(this.onUpdate);
@@ -8183,24 +8317,24 @@ function br(e, t) {
         return this.context[i] ? this.context[i].get() : e;
       }),
       (r.render = function () {
-        return yr(this.props.children)(this.state.value);
+        return xr(this.props.children)(this.state.value);
       }),
       n
     );
   })(w.Component);
   return (
-    (o.contextTypes = ((r = {}), (r[i] = jn.default.object), r)),
+    (o.contextTypes = ((r = {}), (r[i] = Nn.default.object), r)),
     { Provider: a, Consumer: o }
   );
 }
-var xr = w.createContext || br,
-  Sr = function (e) {
-    var t = xr();
+var Cr = w.createContext || Sr,
+  wr = function (e) {
+    var t = Cr();
     return ((t.displayName = e), t);
   },
-  Cr = Sr(`Router-History`),
-  $ = Sr(`Router`),
-  wr = (function (e) {
+  Tr = wr(`Router-History`),
+  $ = wr(`Router`),
+  Er = (function (e) {
     (G(t, e),
       (t.computeRootMatch = function (e) {
         return { path: `/`, url: `/`, params: {}, isExact: e === `/` };
@@ -8248,7 +8382,7 @@ var xr = w.createContext || br,
               staticContext: this.props.staticContext,
             },
           },
-          w.createElement(Cr.Provider, {
+          w.createElement(Tr.Provider, {
             children: this.props.children || null,
             value: this.props.history,
           }),
@@ -8258,7 +8392,7 @@ var xr = w.createContext || br,
     );
   })(w.Component);
 w.Component;
-var Tr = (function (e) {
+var Dr = (function (e) {
   G(t, e);
   function t() {
     return e.apply(this, arguments) || this;
@@ -8280,14 +8414,14 @@ var Tr = (function (e) {
     t
   );
 })(w.Component);
-function Er(e) {
+function Or(e) {
   var t = e.message,
     n = e.when,
     r = n === void 0 || n;
   return w.createElement($.Consumer, null, function (e) {
     if ((!e && J(!1), !r || e.staticContext)) return null;
     var n = e.history.block;
-    return w.createElement(Tr, {
+    return w.createElement(Dr, {
       onMount: function (e) {
         e.release = n(t);
       },
@@ -8301,22 +8435,22 @@ function Er(e) {
     });
   });
 }
-var Dr = {},
-  Or = 1e4,
-  kr = 0;
-function Ar(e) {
-  if (Dr[e]) return Dr[e];
-  var t = fr.default.compile(e);
-  return (kr < Or && ((Dr[e] = t), kr++), t);
+var kr = {},
+  Ar = 1e4,
+  jr = 0;
+function Mr(e) {
+  if (kr[e]) return kr[e];
+  var t = mr.default.compile(e);
+  return (jr < Ar && ((kr[e] = t), jr++), t);
 }
-function jr(e, t) {
+function Nr(e, t) {
   return (
     e === void 0 && (e = `/`),
     t === void 0 && (t = {}),
-    e === `/` ? e : Ar(e)(t, { pretty: !0 })
+    e === `/` ? e : Mr(e)(t, { pretty: !0 })
   );
 }
-function Mr(e) {
+function Pr(e) {
   var t = e.computedMatch,
     n = e.to,
     r = e.push,
@@ -8329,36 +8463,36 @@ function Mr(e) {
       s = Z(
         t
           ? typeof n == `string`
-            ? jr(n, t.params)
-            : U({}, n, { pathname: jr(n.pathname, t.params) })
+            ? Nr(n, t.params)
+            : U({}, n, { pathname: Nr(n.pathname, t.params) })
           : n,
       );
     return a
       ? (o(s), null)
-      : w.createElement(Tr, {
+      : w.createElement(Dr, {
           onMount: function () {
             o(s);
           },
           onUpdate: function (e, t) {
             var n = Z(t.to);
-            Vn(n, U({}, s, { key: n.key })) || o(s);
+            Un(n, U({}, s, { key: n.key })) || o(s);
           },
           to: n,
         });
   });
 }
-var Nr = {},
-  Pr = 1e4,
-  Fr = 0;
-function Ir(e, t) {
+var Fr = {},
+  Ir = 1e4,
+  Lr = 0;
+function Rr(e, t) {
   var n = `` + t.end + t.strict + t.sensitive,
-    r = Nr[n] || (Nr[n] = {});
+    r = Fr[n] || (Fr[n] = {});
   if (r[e]) return r[e];
   var i = [],
-    a = { regexp: (0, fr.default)(e, i, t), keys: i };
-  return (Fr < Pr && ((r[e] = a), Fr++), a);
+    a = { regexp: (0, mr.default)(e, i, t), keys: i };
+  return (Lr < Ir && ((r[e] = a), Lr++), a);
 }
-function Lr(e, t) {
+function zr(e, t) {
   (t === void 0 && (t = {}),
     (typeof t == `string` || Array.isArray(t)) && (t = { path: t }));
   var n = t,
@@ -8372,7 +8506,7 @@ function Lr(e, t) {
   return [].concat(r).reduce(function (t, n) {
     if (!n && n !== ``) return null;
     if (t) return t;
-    var r = Ir(n, { end: a, strict: s, sensitive: l }),
+    var r = Rr(n, { end: a, strict: s, sensitive: l }),
       i = r.regexp,
       o = r.keys,
       c = i.exec(e);
@@ -8392,10 +8526,10 @@ function Lr(e, t) {
         };
   }, null);
 }
-function Rr(e) {
+function Br(e) {
   return w.Children.count(e) === 0;
 }
-var zr = (function (e) {
+var Vr = (function (e) {
   G(t, e);
   function t() {
     return e.apply(this, arguments) || this;
@@ -8410,7 +8544,7 @@ var zr = (function (e) {
           r = e.props.computedMatch
             ? e.props.computedMatch
             : e.props.path
-              ? Lr(n.pathname, e.props)
+              ? zr(n.pathname, e.props)
               : t.match,
           i = U({}, t, { location: n, match: r }),
           a = e.props,
@@ -8418,7 +8552,7 @@ var zr = (function (e) {
           s = a.component,
           c = a.render;
         return (
-          Array.isArray(o) && Rr(o) && (o = null),
+          Array.isArray(o) && Br(o) && (o = null),
           w.createElement(
             $.Provider,
             { value: i },
@@ -8443,7 +8577,7 @@ var zr = (function (e) {
   );
 })(w.Component);
 w.Component;
-var Br = (function (e) {
+var Hr = (function (e) {
   G(t, e);
   function t() {
     return e.apply(this, arguments) || this;
@@ -8462,7 +8596,7 @@ var Br = (function (e) {
             if (i == null && w.isValidElement(e)) {
               r = e;
               var a = e.props.path || e.props.from;
-              i = a ? Lr(n.pathname, U({}, e.props, { path: a })) : t.match;
+              i = a ? zr(n.pathname, U({}, e.props, { path: a })) : t.match;
             }
           }),
           i ? w.cloneElement(r, { location: n, computedMatch: i }) : null
@@ -8472,67 +8606,67 @@ var Br = (function (e) {
     t
   );
 })(w.Component);
-function Vr(e) {
+function Ur(e) {
   var t = `withRouter(` + (e.displayName || e.name) + `)`,
     n = function (t) {
       var n = t.wrappedComponentRef,
-        r = Dn(t, [`wrappedComponentRef`]);
+        r = kn(t, [`wrappedComponentRef`]);
       return w.createElement($.Consumer, null, function (t) {
         return (!t && J(!1), w.createElement(e, U({}, r, t, { ref: n })));
       });
     };
-  return ((n.displayName = t), (n.WrappedComponent = e), (0, pr.default)(n, e));
+  return ((n.displayName = t), (n.WrappedComponent = e), (0, hr.default)(n, e));
 }
-var Hr = w.useContext;
-function Ur() {
-  return Hr(Cr);
-}
-function Wr() {
-  return Hr($).location;
-}
+var Wr = w.useContext;
 function Gr() {
-  var e = Hr($).match;
+  return Wr(Tr);
+}
+function Kr() {
+  return Wr($).location;
+}
+function qr() {
+  var e = Wr($).match;
   return e ? e.params : {};
 }
 export {
-  Ct as A,
+  Tt as A,
   A as B,
-  En as C,
+  On as C,
   R as D,
-  Ht as E,
+  Wt as E,
   F,
-  ot as I,
-  At as L,
-  ct as M,
-  lt as N,
-  Rt as O,
+  ct as I,
+  Mt as L,
+  ut as M,
+  dt as N,
+  Bt as O,
   ne as P,
   P as R,
   U as S,
-  Qt as T,
+  en as T,
   J as _,
-  Br as a,
+  Hr as a,
   W as b,
-  Ur as c,
-  Vr as d,
-  dr as f,
+  Gr as c,
+  Ur as d,
+  pr as f,
   X as g,
   Z as h,
-  wr as i,
-  Et as j,
-  Ft as k,
-  Wr as l,
-  ir as m,
-  Mr as n,
+  Er as i,
+  Ot as j,
+  Lt as k,
+  Kr as l,
+  or as m,
+  Pr as n,
   $ as o,
-  Qn as p,
-  zr as r,
-  Lr as s,
-  Er as t,
-  Gr as u,
-  An as v,
-  un as w,
-  Dn as x,
+  er as p,
+  Vr as r,
+  zr as s,
+  Or as t,
+  qr as u,
+  Mn as v,
+  fn as w,
+  kn as x,
   G as y,
-  st as z,
+  lt as z,
 };

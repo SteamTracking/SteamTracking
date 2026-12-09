@@ -21,7 +21,7 @@ import {
 } from "./chunk~3126832f23.js?contenthash=B40GC_DU";
 import { _ } from "./chunk~7f38fefeac.js?contenthash=B2NENpWg";
 import { _ } from "./chunk~9302435e81.js?contenthash=DpC9ZrAj";
-import { _ } from "./library.js?contenthash=BB-VKQKg";
+import { _ } from "./library.js?contenthash=D-hiFXAo";
 import { _ } from "./chunk~103fa94b69.js?contenthash=jEOtRBMw";
 function _() {
   return !1;
@@ -1994,7 +1994,8 @@ var _ = new _(`FocusNavigationMovement`),
         this.m_bMounted &&
           _.BFocusWithin() &&
           (_(
-            !this.m_ActiveChild && this.BFocusWithin(),
+            (!this.m_ActiveChild || this.m_ActiveChild == _) &&
+              this.BFocusWithin(),
             `Invalid focus state in AddChild`,
           ),
           this.SetActiveChild(this.m_rgChildren.length - 1)));

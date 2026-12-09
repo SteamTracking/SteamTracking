@@ -443,6 +443,7 @@ import {
   _,
   _,
   _,
+  _,
 } from "./chunk~e464778a03.js";
 import {
   _,
@@ -16042,7 +16043,34 @@ var _ = {
         dismisstimes: Object.fromEntries(this.m_mapDismissedInvites),
       });
     }
+  };
+function _(_) {
+  return !!_?.chatid && _.chatid != `0`;
+}
+function _(_) {
+  return _.startsWith(`[invite `)
+    ? _(_).every(
+        (_) =>
+          (_.type == 2 && _.tag == `invite` && _(_.args)) ||
+          (_.type == 3 && _.text == `invite`) ||
+          (_.type == 1 && !_.text.trim()),
+      )
+    : !1;
+}
+var _ = class {
+    unAccountIDInviter;
+    rtTimestamp;
+    ulChatRoomGroupID;
+    ulChatID;
+    constructor(_, _, _, _) {
+      ((this.unAccountIDInviter = _),
+        (this.rtTimestamp = _),
+        (this.ulChatRoomGroupID = _),
+        (this.ulChatID = _));
+    }
   },
+  _ = `VoiceChannelInvites`,
+  _ = 21600,
   _ = class extends _ {
     constructor(_) {
       (super(_), _(this));
@@ -16079,8 +16107,85 @@ _([_], _.prototype, `InitFromInviteLinkInfo`, null);
 var _ = class {
   m_ChatStore;
   m_mapInviteByCode = new Map();
+  m_mapLatestVoiceChannelInvite = _.map(void 0, {
+    deep: !1,
+  });
+  m_mapVoiceChannelInviteDismissTimes = _.map();
+  m_bVoiceChannelInviteDismissTimesLoaded = !1;
   constructor(_) {
     this.m_ChatStore = _;
+  }
+  Init() {
+    ((this.m_bVoiceChannelInviteDismissTimesLoaded = !1),
+      _.SettingsStore.GetObjectFromLocalStorageWhenReady(_, {
+        dismisstimes: {},
+      }).then(
+        _((_) => {
+          let _ = Date.now() / 1e3 - 2 * _,
+            _ = this.m_mapVoiceChannelInviteDismissTimes.size > 0;
+          for (let _ of Object.keys(_.dismisstimes)) {
+            let _ = Number(_),
+              _ = Number(_.dismisstimes[_]);
+            _ > _ &&
+              !(this.m_mapVoiceChannelInviteDismissTimes.get(_) >= _) &&
+              this.m_mapVoiceChannelInviteDismissTimes.set(_, _);
+          }
+          ((this.m_bVoiceChannelInviteDismissTimesLoaded = !0),
+            _ && this.WriteVoiceChannelInviteDismissTimes());
+        }),
+      ));
+  }
+  RegisterVoiceChannelInvitesInMessage(_, _, _) {
+    if (!(!_ || _.indexOf(`[invite `) < 0 || _ == _.FriendStore.self.accountid))
+      for (let _ of _(_))
+        _.type == 2 &&
+          _.tag == `invite` &&
+          _(_.args) &&
+          (this.m_mapLatestVoiceChannelInvite.get(_)?.rtTimestamp >= _ ||
+            this.m_mapLatestVoiceChannelInvite.set(
+              _,
+              new _(_, _, _.args.chatgroupid, _.args.chatid),
+            ));
+  }
+  GetPendingVoiceChannelInvites(_) {
+    let _ = [],
+      _ = _.GetServerRTime32(),
+      _ = this.m_ChatStore.VoiceChat.GetActiveVoiceChatID();
+    return (
+      this.m_mapLatestVoiceChannelInvite.forEach((_, _) => {
+        _(_) &&
+          (_.rtTimestamp <= this.m_mapVoiceChannelInviteDismissTimes.get(_) ||
+            _ - _.rtTimestamp > _ ||
+            _.ulChatID == _ ||
+            _.push(_));
+      }),
+      _.sort((_, _) => _.rtTimestamp - _.rtTimestamp)
+    );
+  }
+  DismissVoiceChannelInvite(_) {
+    this.m_mapVoiceChannelInviteDismissTimes.get(_.unAccountIDInviter) >=
+      _.rtTimestamp ||
+      (this.m_mapVoiceChannelInviteDismissTimes.set(
+        _.unAccountIDInviter,
+        _.rtTimestamp,
+      ),
+      this.m_bVoiceChannelInviteDismissTimesLoaded &&
+        this.WriteVoiceChannelInviteDismissTimes());
+  }
+  AcceptVoiceChannelInvite(_, _) {
+    return this.JoinChatGroup(_.ulChatRoomGroupID, _.ulChatID, _).then(
+      (_) => (
+        (_.result == 1 || _.result == 42) && this.DismissVoiceChannelInvite(_),
+        _
+      ),
+    );
+  }
+  WriteVoiceChannelInviteDismissTimes() {
+    _.SettingsStore.StoreObjectInLocalStorage(_, {
+      dismisstimes: Object.fromEntries(
+        this.m_mapVoiceChannelInviteDismissTimes,
+      ),
+    });
   }
   JoinChatGroup(_, _, _) {
     let _ = new _();
@@ -16174,6 +16279,7 @@ var _ = class {
     return _;
   }
 };
+_([_], _.prototype, `DismissVoiceChannelInvite`, null);
 function _(_) {
   if (_.result == 15) {
     _.time == 0 && console.log(`no longer valid`);
@@ -40282,11 +40388,16 @@ var _ = `FriendRecentChats`,
                 _ = this.GetFriendChat(_.GetAccountID(), !_);
               !_ &&
                 !_.is_blocked &&
-                this.m_ChatStore.GameInviteStore.RegisterGameInvitesInMessage(
+                (this.m_ChatStore.GameInviteStore.RegisterGameInvitesInMessage(
                   _.GetAccountID(),
                   _.Body().rtime32_server_timestamp(),
                   _.Body().message(),
-                );
+                ),
+                this.m_ChatStore.InviteStore.RegisterVoiceChannelInvitesInMessage(
+                  _.GetAccountID(),
+                  _.Body().rtime32_server_timestamp(),
+                  _.Body().message(),
+                ));
               let _ = _?.GetVisibilityState() ?? 0;
               if (
                 (_ ||
@@ -40593,11 +40704,16 @@ var _ = class extends _ {
   }
   AddMessagesToHistory(_, _) {
     for (let _ of _)
-      this.m_ChatStore.GameInviteStore.RegisterGameInvitesInMessage(
+      (this.m_ChatStore.GameInviteStore.RegisterGameInvitesInMessage(
         _.unAccountID,
         _.rtTimestamp,
         _.strMessage,
-      );
+      ),
+        this.m_ChatStore.InviteStore.RegisterVoiceChannelInvitesInMessage(
+          _.unAccountID,
+          _.rtTimestamp,
+          _.strMessage,
+        ));
     super.AddMessagesToHistory(_, _);
   }
   GetLastMessage() {
@@ -44671,7 +44787,7 @@ var _ = class extends _ {
             ),
               this.m_FriendChatStore.OnLogon(),
               (_ = !0));
-          this.m_GameInviteStore.Init();
+          (this.m_GameInviteStore.Init(), this.m_InviteStore.Init());
         }, 102),
         this.m_CMInterface.AddOnDisconnectCallback(
           () => (_ = Date.now() / 1e3),
@@ -68437,7 +68553,7 @@ function _(_) {
             _ = _ && _.dataTransfer.types.indexOf(`Files`) != -1;
           ((_ && _.indexOf(_.type) != -1) || _
             ? (_.current = !0)
-            : _.filter((_) => _.dataTransfer.types.includes(_)).length > 0
+            : !_ && _.filter((_) => _.dataTransfer.types.includes(_)).length > 0
               ? ((_.current = _.filter((_) =>
                   _.dataTransfer.types.includes(_),
                 )),
@@ -114205,34 +114321,34 @@ var _ = class extends _.Component {
         };
         _.eDeleteState != _.Deleting &&
           _.eDeleteState != _.Deleted &&
-          ((!_ &&
-            this.context?.IN_GAMEPADUI &&
-            _.unAccountID != this.props.chatView.chat.self.accountid &&
-            _(_.strMessage)) ||
-            (_.GetSlashCommand() === `/me`
-              ? _.push(
-                  (0, _.jsx)(_, {
-                    ..._,
-                  }),
-                )
-              : _ instanceof _
-                ? ((_ = !1),
-                  _.push(
-                    (0, _.jsx)(
-                      _,
-                      {
-                        ..._,
-                      },
-                      _.UniqueKey(),
-                    ),
-                  ))
-                : _.push(
-                    (0, _.createElement)(_, {
+          (_ ||
+            !this.context?.IN_GAMEPADUI ||
+            _.unAccountID == this.props.chatView.chat.self.accountid ||
+            (!_(_.strMessage) && !_(_.strMessage))) &&
+          (_.GetSlashCommand() === `/me`
+            ? _.push(
+                (0, _.jsx)(_, {
+                  ..._,
+                }),
+              )
+            : _ instanceof _
+              ? ((_ = !1),
+                _.push(
+                  (0, _.jsx)(
+                    _,
+                    {
                       ..._,
-                      key: _.UniqueKey(),
-                      speakerWidth: this.props.speakerWidth,
-                    }),
-                  )));
+                    },
+                    _.UniqueKey(),
+                  ),
+                ))
+              : _.push(
+                  (0, _.createElement)(_, {
+                    ..._,
+                    key: _.UniqueKey(),
+                    speakerWidth: this.props.speakerWidth,
+                  }),
+                ));
       }
     } else
       (_.push(
@@ -115446,10 +115562,19 @@ var _ = class extends _.Component {
 var _ = _.box(0),
   _ = _(function (_) {
     let { unAccountIDFriend: _, group: _ } = _,
-      _ = _.ChatStore.GameInviteStore.GetPendingInvites((_) =>
-        _ ? _.readyToRender && _.IsInRoom(_) : _ == _,
-      );
-    if (!_.length) return null;
+      _ = (_) => (_ ? _.readyToRender && _.IsInRoom(_) : _ == _),
+      _ = _.VoiceStore,
+      _ = _.FriendStore.self.accountid,
+      _ = Array.from(_.GetOneOnOneCallsWaitingForJoinOrAccept().keys()).filter(
+        (_) =>
+          _ != _ &&
+          _(_) &&
+          _.BPartnerHasRequestedAndIsInOneOnOneChat(_) &&
+          !_.BSelfHasAcceptedOrInitiatedOneOnOneChat(_),
+      ),
+      _ = _.ChatStore.InviteStore.GetPendingVoiceChannelInvites(_),
+      _ = _.ChatStore.GameInviteStore.GetPendingInvites(_);
+    if (!_.length && !_.length && !_.length) return null;
     let _ = _.get(),
       _ =
         _ > 1
@@ -115460,19 +115585,39 @@ var _ = _.box(0),
               () => _,
             ).flat()
           : _;
-    return (0, _.jsx)(_, {
+    return (0, _.jsxs)(_, {
       scrollDirection: `x`,
       className: `PendingGameInvitesBar`,
       "flow-children": `row`,
-      children: _.map((_, _) =>
-        (0, _.jsx)(
-          _,
-          {
-            invite: _,
-          },
-          _.unAccountIDInviter + `_` + Math.floor(_ / _.length),
+      children: [
+        _.map((_) =>
+          (0, _.jsx)(
+            _,
+            {
+              unAccountIDPartner: _,
+            },
+            `voice_` + _,
+          ),
         ),
-      ),
+        _.map((_) =>
+          (0, _.jsx)(
+            _,
+            {
+              invite: _,
+            },
+            `voicechannel_` + _.unAccountIDInviter,
+          ),
+        ),
+        _.map((_, _) =>
+          (0, _.jsx)(
+            _,
+            {
+              invite: _,
+            },
+            _.unAccountIDInviter + `_` + Math.floor(_ / _.length),
+          ),
+        ),
+      ],
     });
   }),
   _ = _(function (_) {
@@ -115521,15 +115666,8 @@ var _ = _.box(0),
               className: `PendingGameInviteLabel`,
               children: _(
                 _,
-                (0, _.jsxs)(`span`, {
-                  className: `PendingGameInviteInviter`,
-                  children: [
-                    (0, _.jsx)(_, {
-                      friend: _,
-                      context: null,
-                    }),
-                    _.display_name,
-                  ],
+                (0, _.jsx)(_, {
+                  inviter: _,
                 }),
               ),
             }),
@@ -115562,6 +115700,134 @@ var _ = _.box(0),
           noFocusRing: !0,
           className: `PendingGameInviteButton Dismiss`,
           onActivate: () => _.DismissInvite(),
+          onOKActionDescription: _(`#ChatRoom_GameInvite_Dismiss`),
+          children: (0, _.jsx)(_, {}),
+        }),
+      ],
+    });
+  });
+function _(_) {
+  return (0, _.jsxs)(`span`, {
+    className: `PendingGameInviteInviter`,
+    children: [
+      (0, _.jsx)(_, {
+        friend: _.inviter,
+        context: null,
+      }),
+      _.inviter.display_name,
+    ],
+  });
+}
+var _ = _(function (_) {
+    let { unAccountIDPartner: _ } = _,
+      _ = _.VoiceStore,
+      _ = _.FriendStore.GetPlayer(_),
+      _ = _.BSelfHadPreviouslyJoinedOneOnOneChat(_)
+        ? `#Voice_ChannelRejoinAvailable`
+        : `#Voice_ChannelAvailable`;
+    return (0, _.jsxs)(_, {
+      className: `PendingGameInvite PendingVoiceInvite`,
+      "flow-children": `row`,
+      scrollIntoViewWhenChildFocused: !0,
+      children: [
+        (0, _.jsx)(`div`, {
+          className: `PendingVoiceInviteIcon`,
+          children: (0, _.jsx)(_, {}),
+        }),
+        (0, _.jsx)(`div`, {
+          className: `PendingGameInviteText`,
+          children: (0, _.jsx)(`div`, {
+            className: `PendingGameInviteLabel`,
+            children: _(
+              _,
+              (0, _.jsx)(_, {
+                inviter: _,
+              }),
+            ),
+          }),
+        }),
+        (0, _.jsx)(_, {
+          noFocusRing: !0,
+          className: `PendingGameInviteButton Accept`,
+          onActivate: () => _.InitiateFriendChat(_),
+          onOKActionDescription: _(`#Voice_StartTalking`),
+          children: (0, _.jsx)(_, {}),
+        }),
+        (0, _.jsx)(_, {
+          noFocusRing: !0,
+          className: `PendingGameInviteButton Dismiss`,
+          onActivate: () => _.OnRejectOneOnOneVoiceChatForPartner(_),
+          onOKActionDescription: _(`#Voice_DeclineVoiceChat`),
+          children: (0, _.jsx)(_, {}),
+        }),
+      ],
+    });
+  }),
+  _ = _(function (_) {
+    let { invite: _ } = _,
+      _ = _.ChatStore.InviteStore,
+      _ = _.useMemo(
+        () =>
+          _.GetDirectInviteInfo(
+            _.ulChatRoomGroupID,
+            _.ulChatID,
+            _.FriendStore.self.accountid,
+          ),
+        [_, _],
+      );
+    if (!_.BIsReady() || !_.BIsValid()) return null;
+    let _ = _.ChatStore.GetChatRoomGroup(_.ulChatRoomGroupID),
+      _ = _.BIsUserBanned() || _.GetTimeKickExpires() > _.GetServerRTime32();
+    if (!_ || _) return null;
+    let _ = _.FriendStore.GetPlayer(_.unAccountIDInviter),
+      _ = _.GetChatRoom(_.ulChatID)?.name;
+    return (0, _.jsxs)(_, {
+      className: `PendingGameInvite PendingVoiceInvite`,
+      "flow-children": `row`,
+      scrollIntoViewWhenChildFocused: !0,
+      children: [
+        (0, _.jsx)(_, {
+          group: _,
+          large: !0,
+        }),
+        (0, _.jsxs)(`div`, {
+          className: `PendingGameInviteText`,
+          children: [
+            (0, _.jsx)(`div`, {
+              className: `PendingGameInviteLabel`,
+              children: _(
+                `#bbcode_invite_voice_description`,
+                (0, _.jsx)(_, {
+                  inviter: _,
+                }),
+                _.name,
+              ),
+            }),
+            _ &&
+              (0, _.jsx)(`div`, {
+                className: `PendingGameInviteAppName`,
+                children: _,
+              }),
+          ],
+        }),
+        (0, _.jsx)(_, {
+          noFocusRing: !0,
+          className: `PendingGameInviteButton Accept`,
+          onActivate: (_) => {
+            let _ = _(_);
+            _.AcceptVoiceChannelInvite(_, _(_)).then((_) => {
+              let _ = _(_);
+              _ &&
+                _(_, _(`#ChatRoom_InviteMessage_Header`), _, _(`#Button_OK`));
+            });
+          },
+          onOKActionDescription: _(`#Voice_StartTalking`),
+          children: (0, _.jsx)(_, {}),
+        }),
+        (0, _.jsx)(_, {
+          noFocusRing: !0,
+          className: `PendingGameInviteButton Dismiss`,
+          onActivate: () => _.DismissVoiceChannelInvite(_),
           onOKActionDescription: _(`#ChatRoom_GameInvite_Dismiss`),
           children: (0, _.jsx)(_, {}),
         }),
@@ -144227,6 +144493,7 @@ var _ = class extends _ {
     }
   },
   _ = class extends _ {
+    static contextType = _;
     constructor(_) {
       (super(_),
         (this.state = {
@@ -144258,11 +144525,15 @@ var _ = class extends _ {
       );
     }
     render() {
-      return (0, _.jsx)(_, {
-        invite: this.state.invite,
-        inviter: this.state.inviter,
-        invitee: this.state.invitee,
-      });
+      return this.context?.IN_GAMEPADUI &&
+        this.state.inviter != this.props.context.chat.self &&
+        _(this.props.args)
+        ? null
+        : (0, _.jsx)(_, {
+            invite: this.state.invite,
+            inviter: this.state.inviter,
+            invitee: this.state.invitee,
+          });
     }
   },
   _ = class extends _ {

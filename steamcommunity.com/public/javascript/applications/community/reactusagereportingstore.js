@@ -4,18 +4,18 @@
 import {
   Df as e,
   Gu as t,
-  Ih as n,
+  Rh as n,
   _h as r,
-  fh as i,
-  gh as a,
-  hh as o,
-  mh as s,
-  ph as c,
-  sp as l,
+  gh as i,
+  hh as a,
+  mh as o,
+  sp as s,
+  vh as c,
+  yh as l,
 } from "./main.js";
 var u = new t(`ReactUsageReporting`).Debug,
   d = 100,
-  f = l.PerMinute * 1e3,
+  f = s.PerMinute * 1e3,
   p = class {
     m_strProduct;
     m_strVersion;
@@ -58,26 +58,26 @@ var u = new t(`ReactUsageReporting`).Debug,
     }
     SendMetrics() {
       if (!this.m_bInitialized) return;
-      let e = r.Init(i);
+      let e = l.Init(o);
       (e.Body().set_product(this.m_strProduct),
         e.Body().set_version(this.m_strVersion),
         this.m_mapRoutes.forEach((t, n) => {
-          let r = new o();
-          (r.set_route(n), r.set_count(t), e.Body().add_routes(r));
+          let i = new r();
+          (i.set_route(n), i.set_count(t), e.Body().add_routes(i));
         }),
         this.m_mapComponents.forEach((t, n) => {
-          let r = new s();
+          let r = new i();
           (r.set_component(n), r.set_count(t), e.Body().add_components(r));
         }),
         this.m_mapActions.forEach((t, n) => {
-          let r = new c();
+          let r = new a();
           (r.set_action(n), r.set_count(t), e.Body().add_actions(r));
         }),
         this.m_mapRoutes.clear(),
         this.m_mapComponents.clear(),
         this.m_mapActions.clear(),
         (this.m_reportCount = 0),
-        a.ReportReactUsage(this.m_transport, e));
+        c.ReportReactUsage(this.m_transport, e));
     }
     get version() {
       return this.m_strVersion;

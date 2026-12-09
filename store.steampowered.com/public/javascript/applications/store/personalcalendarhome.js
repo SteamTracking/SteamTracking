@@ -3,94 +3,95 @@
 
 import { o as e } from "./chunk~f025431ab0.js";
 import { It as t, dt as n } from "./chunk~01cfc309bf.js";
-import { _ as r, l as i, n as a, r as o } from "./chunk~4eed35ad1f.js";
-import { n as s } from "./chunk~56437c278a.js";
-import { r as c } from "./chunk~21cdc464a1.js";
-import { n as l } from "./chunk~710e3cfd2f.js";
-import { t as u } from "./chunk~4d16ce5d1a.js";
+import { _ as r, l as i, n as a, r as o, v as s } from "./chunk~4eed35ad1f.js";
+import { n as c } from "./chunk~56437c278a.js";
+import { r as l } from "./chunk~21cdc464a1.js";
+import { n as u } from "./chunk~710e3cfd2f.js";
+import { t as d } from "./chunk~4d16ce5d1a.js";
 import {
-  Ad as d,
-  Bl as f,
-  Gc as p,
-  Ky as m,
-  Qt as h,
-  Rc as g,
-  Sx as _,
-  Uc as v,
-  Uv as y,
-  Xc as b,
-  bl as x,
-  d as S,
-  da as C,
-  ix as w,
-  jl as T,
-  la as E,
-  ld as D,
-  od as O,
+  Bc as f,
+  Ed as p,
+  Fc as m,
+  Gy as h,
+  Hc as g,
+  Ll as _,
+  Ol as v,
+  Qt as y,
+  _l as b,
+  ay as x,
+  ca as S,
+  d as C,
+  ed as w,
+  ex as T,
+  od as E,
+  ox as D,
+  qc as O,
   rd as k,
-  sx as A,
+  rx as A,
   tn as j,
-  ux as M,
-  x as N,
+  ua as M,
+  vx as N,
+  x as P,
+  zv as F,
 } from "./main.js";
-import { t as P } from "./chunk~6417efccc1.js";
-import { n as F, r as I } from "./chunk~06708cbb41.js";
-import { t as L } from "./chunk~4d6f892b8c.js";
-var R = e(t(), 1),
-  z = `nHdn-Ea4zSg-`,
-  B = `_37RLKwjtCwE-`,
-  V = `U-HkHHn6qDk-`,
-  H = `IdjQXo6E9yc-`,
-  U = `sGDLZ2AYREY-`,
-  W = `maxz19gKOQc-`,
-  G = `CAnATFwmik4-`,
-  K = `N83ri6QShHM-`,
-  q = `yD3gdO7T1NY-`,
-  J = `-UQT03dsikU-`,
-  Y = `e217oOT2n-w-`,
-  X = `ojxRGZ9ipx0-`,
-  ee = `DgabeNaTSbY-`,
-  te = `_1P6OIcWhV5A-`,
+import { t as I } from "./chunk~6417efccc1.js";
+import { n as L, r as R } from "./chunk~06708cbb41.js";
+import { t as z } from "./chunk~4d6f892b8c.js";
+var B = e(t(), 1),
+  V = `nHdn-Ea4zSg-`,
+  H = `_37RLKwjtCwE-`,
+  U = `U-HkHHn6qDk-`,
+  W = `IdjQXo6E9yc-`,
+  G = `sGDLZ2AYREY-`,
+  K = `maxz19gKOQc-`,
+  q = `CAnATFwmik4-`,
+  J = `N83ri6QShHM-`,
+  Y = `yD3gdO7T1NY-`,
+  X = `-UQT03dsikU-`,
+  ee = `e217oOT2n-w-`,
+  te = `ojxRGZ9ipx0-`,
+  ne = `DgabeNaTSbY-`,
+  re = `_1P6OIcWhV5A-`,
   Z = n(),
-  ne = {
+  ie = {
     name: `personalcalendarPrefs`,
     options: { path: `/personalcalendar`, secure: !0, maxAge: 31536e6 },
     preferenceControls: { isTechnicallyNecessary: !0 },
   };
-function re(e) {
+function ae(e) {
   let {
       bShowNewBadge: t,
       bHasFooterActionLegend: n,
       onSeeMore: r,
       eGamepadSeeMoreButton: s = `Y`,
     } = e,
-    l = m(ne),
-    u = l ? JSON.parse(l) : void 0,
+    c = h(ie),
+    u = c ? JSON.parse(c) : void 0,
     d = i(940),
-    f = O(),
-    g = h(),
-    _ = w(),
-    v = new Date().getDay(),
-    y = 13 + v,
-    x = 22 - v,
-    S = I(0, y, x),
-    C = F(y, x, !0, !0).flat(),
-    E = b(`${A.STORE_BASE_URL}personalcalendar`, f, g),
-    { bShowSeeMoreHint: D, panelProps: k } = o(E, s),
-    j = N.Localize(`#PersonalCalendar_Explore`),
-    M = R.useCallback(() => r?.(E), [r, E]),
-    P = r ? M : (k.onOptionsButton ?? k.onSecondaryButton),
-    L =
+    f = k(),
+    p = y(),
+    m = T(),
+    _ = new Date().getDay(),
+    b = 13 + _,
+    x = 22 - _,
+    S = R(0, b, x),
+    C = L(b, x, !0, !0).flat(),
+    w = O(`${A.STORE_BASE_URL}personalcalendar`, f, p),
+    { bShowSeeMoreHint: E, panelProps: D } = o(w, s),
+    j = P.Localize(`#PersonalCalendar_Explore`),
+    M = B.useCallback(() => r?.(w), [r, w]),
+    N = r ? M : (D.onOptionsButton ?? D.onSecondaryButton),
+    F =
       s == `X`
-        ? { onSecondaryButton: P, onSecondaryActionDescription: j }
-        : { onOptionsButton: P, onOptionsActionDescription: j };
-  if (!S.data) return (0, Z.jsx)(p, { className: z });
-  let W = S.data.arrAppInfos;
+        ? { onSecondaryButton: N, onSecondaryActionDescription: j }
+        : { onOptionsButton: N, onOptionsActionDescription: j };
+  if (!S.data) return (0, Z.jsx)(g, { className: V });
+  let I = S.data.arrAppInfos;
   return (
     u &&
-      ((W = W.filter((e) => !u.bHideOwned || !e.bIsOwned)),
-      (W = W.filter((e) => !u.bHideEarlyAccess || !e.bIsEarlyAccess)),
-      (W = W.filter((e) => {
+      ((I = I.filter((e) => !u.bHideOwned || !e.bIsOwned)),
+      (I = I.filter((e) => !u.bHideEarlyAccess || !e.bIsEarlyAccess)),
+      (I = I.filter((e) => {
         switch (u.eWishlistDisplay) {
           case 0:
             return !0;
@@ -102,54 +103,54 @@ function re(e) {
             return !0;
         }
       }))),
-    (0, Z.jsxs)(p, {
-      className: z,
-      navEntryPreferPosition: T.PREFERRED_CHILD,
-      ...k,
-      ...L,
+    (0, Z.jsxs)(g, {
+      className: V,
+      navEntryPreferPosition: v.PREFERRED_CHILD,
+      ...D,
+      ...F,
       children: [
         (0, Z.jsxs)(`div`, {
-          className: B,
+          className: H,
           children: [
             (0, Z.jsxs)(`div`, {
-              className: V,
+              className: U,
               children: [
                 (0, Z.jsxs)(`div`, {
-                  className: H,
+                  className: W,
                   children: [
                     t &&
                       (0, Z.jsx)(`span`, {
                         className: `x8jWPgfdVoI-`,
-                        children: N.Localize(`#NewBadge`),
+                        children: P.Localize(`#NewBadge`),
                       }),
-                    N.Localize(`#PersonalCalendar_Title`),
+                    P.Localize(`#PersonalCalendar_Title`),
                   ],
                 }),
                 (0, Z.jsx)(`div`, {
-                  className: U,
-                  children: N.Localize(`#PersonalCalendar_Subtitle`),
+                  className: G,
+                  children: P.Localize(`#PersonalCalendar_Subtitle`),
                 }),
               ],
             }),
-            !_ && (0, Z.jsx)(Q, { calendarURL: E, location: `desktop` }),
-            _ && !n && (0, Z.jsx)(a, { label: j, shown: D, button: s }),
+            !m && (0, Z.jsx)(Q, { calendarURL: w, location: `desktop` }),
+            m && !n && (0, Z.jsx)(a, { label: j, shown: E, button: s }),
           ],
         }),
-        (0, Z.jsx)(c, {
+        (0, Z.jsx)(l, {
           visibleElements: 5,
           hideArrows: !1,
           disableEdgeWrap: !0,
-          hidePips: _,
+          hidePips: m,
           screenIsWide: d,
           startingSlide: 10,
-          className: _ ? void 0 : `fiveElementEightGap`,
+          className: m ? void 0 : `fiveElementEightGap`,
           children: C.map((e, t) =>
             (0, Z.jsx)(
-              ae,
+              se,
               {
                 bInitialFocus: t === 10,
                 nTimestamp: e,
-                arrAppInfos: W,
+                arrAppInfos: I,
                 nRankThreshold: u?.nResultsToShow ?? 100,
                 bGamepadWishlist: s == `X`,
               },
@@ -157,7 +158,7 @@ function re(e) {
             ),
           ),
         }),
-        !_ && (0, Z.jsx)(Q, { calendarURL: E, location: `mobile` }),
+        !m && (0, Z.jsx)(Q, { calendarURL: w, location: `mobile` }),
       ],
     })
   );
@@ -170,12 +171,12 @@ function Q(e) {
       href: t,
       className: `btn_small btn_medium btnv6_white_transparent`,
       children: (0, Z.jsx)(`span`, {
-        children: N.Localize(`#PersonalCalendar_Explore`),
+        children: P.Localize(`#PersonalCalendar_Explore`),
       }),
     }),
   });
 }
-function ie(e) {
+function oe(e) {
   let t = new Date(e * 1e3);
   t.getDay() == 1 && t.setDate(t.getDate() - 2);
   let n = new Date(e * 1e3);
@@ -184,7 +185,7 @@ function ie(e) {
     [Math.floor(t.getTime() / 1e3), Math.floor(n.getTime() / 1e3)]
   );
 }
-function ae(e) {
+function se(e) {
   let {
       nTimestamp: t,
       bInitialFocus: n,
@@ -192,23 +193,23 @@ function ae(e) {
       nRankThreshold: i,
       bGamepadWishlist: a,
     } = e,
-    o = O(),
-    s = h(),
-    c = b(`${A.STORE_BASE_URL}personalcalendar`, o, s),
+    o = k(),
+    s = y(),
+    c = O(`${A.STORE_BASE_URL}personalcalendar`, o, s),
     l = { weekday: `short` },
     u = { day: `numeric`, month: `numeric` },
     d = new Date(t * 1e3),
     f = new Date(),
-    m =
+    p =
       d.getDate() === f.getDate() &&
       d.getMonth() === f.getMonth() &&
       d.getFullYear() === f.getFullYear(),
-    _ = d > f,
-    v = d.toLocaleDateString(E(), l),
-    y = d.toLocaleString(E(), u),
-    [S, D] = ie(t),
-    k = r
-      .filter((e) => e.nReleaseDate >= S && e.nReleaseDate < D)
+    h = d > f,
+    _ = d.toLocaleDateString(S(), l),
+    x = d.toLocaleString(S(), u),
+    [C, w] = oe(t),
+    E = r
+      .filter((e) => e.nReleaseDate >= C && e.nReleaseDate < w)
       .sort((e, t) =>
         e.bIsWishlisted && !t.bIsWishlisted
           ? -1
@@ -216,59 +217,57 @@ function ae(e) {
             ? 1
             : e.nRank - t.nRank,
       ),
-    j = i ?? 100,
-    M = k.filter((e) => e.nRank <= j).length - 2,
-    P = k.length == 0,
-    [F, I] = R.useState(!1),
-    L = w(),
-    z = R.useRef(null);
+    D = i ?? 100,
+    j = E.filter((e) => e.nRank <= D).length - 2,
+    N = E.length == 0,
+    [F, I] = B.useState(!1),
+    L = T(),
+    R = B.useRef(null);
   return (
-    R.useEffect(() => {
-      if (n && L && z.current) {
-        let e = z.current.closest(`.carousel__slide`),
-          t = z.current.closest(`.carousel__slider-tray-wrapper`);
+    B.useEffect(() => {
+      if (n && L && R.current) {
+        let e = R.current.closest(`.carousel__slide`),
+          t = R.current.closest(`.carousel__slider-tray-wrapper`);
         t && e && (t.scrollLeft = e.offsetLeft);
       }
     }, [n, L]),
-    (0, Z.jsxs)(p, {
-      className: g(W, m && `_8XPG-IbvHHs-`, _ && `N3v3VnhKgU8-`, P && void 0),
+    (0, Z.jsxs)(g, {
+      className: m(K, p && `_8XPG-IbvHHs-`, h && `N3v3VnhKgU8-`, N && void 0),
       "flow-children": `column`,
       children: [
         (0, Z.jsxs)(`div`, {
-          className: G,
+          className: q,
           children: [
-            !m && (0, Z.jsx)(`div`, { className: `FeN6na6SvAg-`, children: v }),
-            !m && (0, Z.jsx)(`div`, { className: `bLQQ-syFWHg-`, children: y }),
-            m &&
+            !p && (0, Z.jsx)(`div`, { className: `FeN6na6SvAg-`, children: _ }),
+            !p && (0, Z.jsx)(`div`, { className: `bLQQ-syFWHg-`, children: x }),
+            p &&
               (0, Z.jsx)(`div`, {
                 className: `lGsGMjZ-9IE-`,
-                children: N.Localize(`#Time_Today`),
+                children: P.Localize(`#Time_Today`),
               }),
           ],
         }),
-        (0, Z.jsx)(p, {
-          className: K,
+        (0, Z.jsx)(g, {
+          className: J,
           "flow-children": `column`,
-          navEntryPreferPosition: T.MAINTAIN_Y,
+          navEntryPreferPosition: v.MAINTAIN_Y,
           preferredFocus: n && !F,
-          ref: z,
+          ref: R,
           onFocusWithin: () => I(!0),
           children: (0, Z.jsxs)(Z.Fragment, {
             children: [
-              k
-                .slice(0, 2)
-                .map((e) =>
-                  (0, Z.jsx)(
-                    oe,
-                    { nAppID: e.nAppID, bGamepadWishlist: a },
-                    e.nAppID,
-                  ),
+              E.slice(0, 2).map((e) =>
+                (0, Z.jsx)(
+                  ce,
+                  { nAppID: e.nAppID, bGamepadWishlist: a },
+                  e.nAppID,
                 ),
-              P &&
+              ),
+              N &&
                 (0, Z.jsx)(`div`, {
                   className: `MDx-yf8h-Ww-`,
-                  children: C(
-                    N.Localize(`#PersonalCalendar_EmptyDay`),
+                  children: M(
+                    P.Localize(`#PersonalCalendar_EmptyDay`),
                     (0, Z.jsx)(`a`, { href: c }),
                   ),
                 }),
@@ -276,93 +275,104 @@ function ae(e) {
           }),
         }),
         !L &&
-          M > 0 &&
-          (0, Z.jsx)(x, {
+          j > 0 &&
+          (0, Z.jsx)(b, {
             href: c,
             className: `rsPEubiF9HI-`,
-            children: N.Localize(`#PersonalCalendar_More`, M),
+            children: P.Localize(`#PersonalCalendar_More`, j),
           }),
       ],
     })
   );
 }
 var $ = `personalcalendar-homepage`;
-function oe(e) {
-  let t = y({ appid: e.nAppID }),
-    n = s(e.bGamepadWishlist ? { appid: e.nAppID } : void 0),
+function ce(e) {
+  let t = F({ appid: e.nAppID }),
+    n = c(e.bGamepadWishlist ? { appid: e.nAppID } : void 0),
     a = i(940),
-    o = w(),
-    [c, l] = R.useState(!1),
-    [f, m] = R.useState(!1),
-    [h, _] = R.useState(!1),
-    v = D($),
+    o = T(),
+    [l, u] = B.useState(!1),
+    [f, h] = B.useState(!1),
+    [_, v] = B.useState(!1),
+    y = E($),
     b = t.data === null ? void 0 : t.data,
-    x = L(b, a || o ? `main_capsule` : `hero_capsule`),
-    { data: C } = d(),
-    T = C?.preferences?.disable_microtrailers,
-    E = c || f || h;
-  return (0, Z.jsx)(k, {
+    S = z(b, a || o ? `main_capsule` : `hero_capsule`),
+    { data: D } = p(),
+    O = D?.preferences?.disable_microtrailers,
+    k = l || f || _,
+    { data: A } = x({ appid: e.nAppID }),
+    M = !!A?.excluded_content_descriptorids?.length,
+    N = A === void 0 || M;
+  return (0, Z.jsx)(w, {
     feature: $,
-    children: (0, Z.jsx)(S, {
+    children: (0, Z.jsx)(C, {
       itemid: { appid: e.nAppID },
-      children: (0, Z.jsxs)(p, {
-        className: q,
-        onGamepadFocus: () => m(!0),
-        onGamepadBlur: () => m(!1),
+      preferOwnedOrWishlistedOverExcluded: !0,
+      children: (0, Z.jsxs)(g, {
+        className: Y,
+        onGamepadFocus: () => h(!0),
+        onGamepadBlur: () => h(!1),
         ...n,
         onOKActionDescription: n.onOptionsButton ? null : void 0,
         children: [
-          (0, Z.jsx)(u, {
+          (0, Z.jsx)(d, {
             id: { appid: e.nAppID },
-            hoverClassName: J,
+            hoverClassName: X,
             disableScreenshots: !0,
             children: (0, Z.jsx)(j, {
               appID: e.nAppID,
-              children: (0, Z.jsxs)(p, {
-                className: g(Y, (c || h) && `T5zU104tmR0-`),
-                onMouseOver: () => l(!0),
-                onMouseOut: () => l(!1),
+              children: (0, Z.jsxs)(g, {
+                className: m(ee, (l || _) && `T5zU104tmR0-`),
+                onMouseOver: () => u(!0),
+                onMouseOut: () => u(!1),
                 children: [
-                  (0, Z.jsx)(`img`, { className: X, src: x, alt: `` }),
-                  T &&
-                    E &&
-                    (0, Z.jsx)(se, {
+                  (0, Z.jsx)(`img`, {
+                    className: m(te, N && `oHnt-uNqzYw-`),
+                    src: S,
+                    alt: ``,
+                  }),
+                  N && k && (0, Z.jsx)(r, { id: { appid: e.nAppID } }),
+                  !N &&
+                    O &&
+                    k &&
+                    (0, Z.jsx)(le, {
                       id: { appid: e.nAppID },
                       nIntervalMS: 1e3,
                     }),
-                  !T &&
-                    (0, Z.jsx)(r, {
+                  !N &&
+                    !O &&
+                    (0, Z.jsx)(s, {
                       id: { appid: e.nAppID },
-                      active: E,
+                      active: k,
                       bIsHoverMode: !0,
                     }),
                 ],
               }),
             }),
           }),
-          (0, Z.jsx)(P, { appid: e.nAppID, snr: v, onActiveChange: _ }),
+          (0, Z.jsx)(I, { appid: e.nAppID, snr: y, onActiveChange: v }),
         ],
       }),
     }),
   });
 }
-function se(e) {
-  let t = v(e.id) ?? [],
-    [n, r] = R.useState(0);
+function le(e) {
+  let t = f(e.id) ?? [],
+    [n, r] = B.useState(0);
   return (
-    f(() => {
+    _(() => {
       t.length > 0 && r((n + 1) % t.length);
     }, e.nIntervalMS),
     !t?.length || n == -1
       ? null
       : (0, Z.jsx)(`div`, {
-          className: ee,
+          className: ne,
           children: t.map((e, t) =>
             (0, Z.jsx)(
               `img`,
               {
-                className: g(te, t == n && `B638L5YAOi8-`),
-                src: _.BASE_URL_SHARED_CDN + `/store_item_assets/` + e.filename,
+                className: m(re, t == n && `B638L5YAOi8-`),
+                src: N.BASE_URL_SHARED_CDN + `/store_item_assets/` + e.filename,
                 alt: ``,
               },
               e.filename,
@@ -371,12 +381,12 @@ function se(e) {
         })
   );
 }
-function ce(e) {
-  return M.logged_in
-    ? (0, Z.jsx)(l, {
+function ue(e) {
+  return D.logged_in
+    ? (0, Z.jsx)(u, {
         placeholderHeight: 390,
         rootMargin: `100% 0px 100% 0px`,
-        children: (0, Z.jsx)(re, {
+        children: (0, Z.jsx)(ae, {
           ...e,
           bHasFooterActionLegend: !0,
           eGamepadSeeMoreButton: `X`,
@@ -384,4 +394,4 @@ function ce(e) {
       })
     : null;
 }
-export { ce as default };
+export { ue as default };

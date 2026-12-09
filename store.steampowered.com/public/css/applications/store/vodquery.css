@@ -115,6 +115,7 @@
   outline: none;
   flex-grow: 10;
   width: 485px;
+  min-width: 0;
   height: 32px;
   padding: 8px;
   font-family:

@@ -6,33 +6,33 @@ import { It as t, dt as n } from "./chunk~01cfc309bf.js";
 import { d as r } from "./chunk~2f8c67b4de.js";
 import {
   As as i,
-  BS as a,
-  Bs as ee,
-  Ds as o,
-  Es as s,
-  Fs as c,
-  Gs as l,
-  Hs as u,
-  Is as d,
-  Ks as f,
-  Ls as p,
-  Ms as m,
-  Ns as h,
-  Os as g,
-  Ps as _,
-  Qv as v,
-  Rc as y,
-  Rs as b,
+  Bs as a,
+  Cs as o,
+  Ds as s,
+  Es as c,
+  Fc as l,
+  Fs as u,
+  Hs as d,
+  IS as f,
+  Is as p,
+  Jv as m,
+  Ls as h,
+  Ms as g,
+  Ns as _,
+  Os as ee,
+  Ps as v,
+  Rs as y,
+  Ts as b,
   Us as x,
   Vs as S,
   Ws as C,
-  Zr as w,
-  cb as T,
+  Xr as w,
+  el as T,
   js as E,
   ks as D,
-  qs as O,
-  rl as k,
-  sx as A,
+  rx as O,
+  sb as k,
+  ws as A,
   zs as j,
 } from "./main.js";
 var M = e(t(), 1),
@@ -84,11 +84,11 @@ function H(e) {
 }
 function U(e) {
   let { appid: t } = e,
-    { data: n } = v({ appid: t });
+    { data: n } = m({ appid: t });
   return !n || n.length == 0
     ? null
-    : (0, V.jsx)(K, {
-        strTitle: T(`#EventDisplay_SocialTitle`),
+    : (0, V.jsx)(q, {
+        strTitle: k(`#EventDisplay_SocialTitle`),
         id: `` + t,
         rgSocialMedia: n,
       });
@@ -111,106 +111,113 @@ function G(e) {
   let { gidClanEvent: t, rgSocial: n, bIsCreatorHomeEvent: r } = e,
     i = W(n);
   if (i.length == 0) return null;
-  let a = T(
+  let a = k(
     r ? `#EventDisplay_Sale_SocialTitle_Dev` : `#EventDisplay_Sale_SocialTitle`,
   );
-  return (0, V.jsx)(K, { strTitle: a, id: t, rgSocialMedia: i });
+  return (0, V.jsx)(q, { strTitle: a, id: t, rgSocialMedia: i });
 }
 function K(e) {
+  let { clanAccountID: t, items: n } = e,
+    r = W(n);
+  return r.length == 0
+    ? null
+    : (0, V.jsx)(Y, { id: `social_` + t, rgSocialMedia: r });
+}
+function q(e) {
   let { strTitle: t, id: n, rgSocialMedia: i } = e;
   return (0, V.jsxs)(V.Fragment, {
     children: [
       (0, V.jsx)(`div`, {
-        className: y(r, `EventEditorTextTitle`),
+        className: l(r, `EventEditorTextTitle`),
         children: t,
       }),
-      (0, V.jsx)(J, { id: n, rgSocialMedia: i }),
+      (0, V.jsx)(Y, { id: n, rgSocialMedia: i }),
     ],
   });
 }
-var q = [6, 23, 18, 8, 9, 19, 24];
-function J(e) {
+var J = [6, 23, 18, 8, 9, 19, 24];
+function Y(e) {
   let { id: t, rgSocialMedia: n, className: r } = e,
-    i = A.EREALM === a.k_ESteamRealmChina;
+    i = O.EREALM === f.k_ESteamRealmChina;
   return (0, V.jsx)(`div`, {
-    className: y(te, r),
+    className: l(te, r),
     children: n
-      .filter((e) => !i || q.includes(e.link_type || 0))
+      .filter((e) => !i || J.includes(e.link_type || 0))
       .map((e) =>
         e.url
           ? (0, V.jsx)(
-              Y,
+              X,
               { social: e },
               `app_social_link_` + t + `_` + e.link_type,
             )
           : (0, V.jsx)(
-              X,
+              Z,
               { social: e },
               `app_social_text_` + t + `_` + e.link_type + `_` + e.text,
             ),
       ),
   });
 }
-function Y(e) {
+function X(e) {
   let { social: t } = e;
   return t.url
     ? (0, V.jsx)(`a`, {
-        href: k(t.url, !0),
-        target: A.IN_CLIENT ? void 0 : `_blank`,
+        href: T(t.url, !0),
+        target: O.IN_CLIENT ? void 0 : `_blank`,
         rel: `noopener noreferrer`,
         children: (0, V.jsx)(w, {
           toolTipContent: t.url,
-          children: (0, V.jsx)(Z, { social: t }),
+          children: (0, V.jsx)(Q, { social: t }),
         }),
       })
     : null;
 }
-function X(e) {
+function Z(e) {
   let { social: t } = e;
   return (0, V.jsxs)(`div`, {
     className: F,
     children: [
       (0, V.jsx)(w, {
         toolTipContent: t.text,
-        children: (0, V.jsx)(Z, { social: t }),
+        children: (0, V.jsx)(Q, { social: t }),
       }),
       (0, V.jsx)(`div`, { className: I, children: t.text }),
     ],
   });
 }
-function Z(e) {
+function Q(e) {
   let { social: t } = e;
   return (0, V.jsx)($, { linkType: t.link_type || 0, className: P });
 }
-var Q = {
-  1: O,
-  2: i,
-  3: x,
-  4: u,
-  5: g,
-  6: _,
-  18: _,
-  23: _,
-  7: C,
-  8: s,
-  9: f,
-  10: d,
-  11: E,
-  12: S,
-  13: j,
-  14: ee,
-  15: p,
-  16: m,
-  17: l,
-  19: D,
-  20: o,
-  21: h,
-  22: b,
-  24: c,
+var ne = {
+  1: C,
+  2: s,
+  3: a,
+  4: j,
+  5: b,
+  6: E,
+  18: E,
+  23: E,
+  7: S,
+  8: o,
+  9: x,
+  10: _,
+  11: ee,
+  12: y,
+  13: p,
+  14: h,
+  15: v,
+  16: D,
+  17: d,
+  19: c,
+  20: A,
+  21: i,
+  22: u,
+  24: g,
 };
 function $(e) {
   let { linkType: t, ...n } = e,
-    r = Q[t];
+    r = ne[t];
   return r ? (0, V.jsx)(r, { ...n }) : null;
 }
-export { W as a, $ as i, H as n, B as o, G as r, J as t };
+export { B as a, $ as i, H as n, G as r, K as t };

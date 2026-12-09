@@ -28,6 +28,86 @@ function toggleRow( statID )
 	}
 }
 
+function GetStatsRowSortValue( elRow, strKey )
+{
+	if ( strKey == 'name' )
+		return jQuery( elRow ).children( '.stats_col_mid' ).text().trim();
+
+	var strValue = elRow.getAttribute( 'data-' + strKey );
+	if ( strValue === null )
+		return null;
+	return parseFloat( strValue );
+}
+
+function CompareStatsRows( rowA, rowB, strKey, bAscending, collator )
+{
+	// rows with no value go last either direction
+	if ( rowA.value === null || rowB.value === null )
+	{
+		if ( rowA.value === rowB.value )
+			return rowA.nOrder - rowB.nOrder;
+		return rowA.value === null ? 1 : -1;
+	}
+
+	var nResult;
+	if ( strKey == 'name' )
+		nResult = collator.compare( rowA.value, rowB.value );
+	else
+		nResult = rowA.value - rowB.value;
+
+	if ( !bAscending )
+		nResult = -nResult;
+	if ( nResult == 0 )
+		nResult = rowA.nOrder - rowB.nOrder;
+	return nResult;
+}
+
+function SortStatsDetails( elHeaderCol, strKey )
+{
+	var $HeaderCol = jQuery( elHeaderCol );
+	var $Details = $HeaderCol.closest( '.stats_row_details' );
+
+	// first click sorts names A-Z and numbers biggest first, clicking again flips it
+	var bAscending;
+	if ( $HeaderCol.hasClass( 'sort_asc' ) )
+		bAscending = false;
+	else if ( $HeaderCol.hasClass( 'sort_desc' ) )
+		bAscending = true;
+	else
+		bAscending = ( strKey == 'name' );
+
+	$Details.find( '.stats_sort_col' ).removeClass( 'sort_asc sort_desc' );
+	$HeaderCol.addClass( bAscending ? 'sort_asc' : 'sort_desc' );
+
+	var collator = new Intl.Collator( undefined, { numeric: true, sensitivity: 'base' } );
+	$Details.find( '.stats_sort_group' ).each( function()
+	{
+		var $Group = jQuery( this );
+		var rgElements = $Group.children( '.stats_data_row' ).get();
+		var rgSortable = [];
+		var rgPinned = [];
+		for ( var i = 0; i < rgElements.length; i++ )
+		{
+			var elRow = rgElements[i];
+			if ( elRow.nSortOrder === undefined )
+				elRow.nSortOrder = i;
+
+			// Other and Total always stay at the bottom
+			if ( elRow.hasAttribute( 'data-pinned' ) )
+				rgPinned.push( elRow );
+			else
+				rgSortable.push( { elRow: elRow, value: GetStatsRowSortValue( elRow, strKey ), nOrder: elRow.nSortOrder } );
+		}
+
+		rgSortable.sort( function( rowA, rowB ) { return CompareStatsRows( rowA, rowB, strKey, bAscending, collator ); } );
+
+		var rgSorted = [];
+		for ( var j = 0; j < rgSortable.length; j++ )
+			rgSorted.push( rgSortable[j].elRow );
+		$Group.append( rgSorted.concat( rgPinned ) );
+	} );
+}
+
 function iSwap( imgID, t )
 {
 	e = document.getElementById( imgID );

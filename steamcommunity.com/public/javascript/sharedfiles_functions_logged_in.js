@@ -16,7 +16,7 @@ function WorkshopSetAccepted(item_id)
 				window.location.reload();
 				break;
 			default:
-				ShowAlertDialog( 'Error', json.error );
+				ShowAlertDialog( 'Error', V_EscapeHTML( json.error ) );
 		}
 	} );
 }

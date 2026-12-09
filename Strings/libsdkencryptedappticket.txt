@@ -170,12 +170,11 @@ $ORIGIN
 *NSt13__facet_shims12_GLOBAL__N_115moneypunct_shimIwLb1EEE
 ++CCUNG
 ++CCUNG%s: __pos (which is %zu) > __size (which is %zu)
-++CCUNG\f8\f
+++CCUNG\n8\f
 ++CCUNGpure virtual method called\n
 ++CCUNGstd::exception
 , but was
 , not just within "
-,std::bad_alloc
 -+xX0123456789abcdef0123456789ABCDEF
 -+xX0123456789abcdefABCDEF
 -0123456789
@@ -220,6 +219,7 @@ A protocol message was rejected because it was too big (more than
 ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/
 ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_
 ABORTED
+AES for x86_64, CRYPTOGAMS by <appro@openssl.org>
 AKST
 ALREADY_EXISTS
 ASCII
@@ -615,7 +615,6 @@ Found invalid proto option data for:
 Friday
 GCC: (SteamRT 14.2.0-19~steamrt3.1+bsrt3c.1) 14.2.0
 GCC: (SteamRT 9.3.0-17+steamrt1.3+srt1) 9.3.1 20210309
-GCC: (SteamRT 9.3.0-17+steamrt1.5+srt1) 9.3.1 20210309
 GLIBCXX_TUNABLES
 GLIBC_2.14
 GLIBC_2.17
@@ -1655,6 +1654,7 @@ static_cast
 statvfs
 statvfs64
 std::allocator
+std::bad_alloc
 std::bad_array_new_length
 std::bad_cast
 std::bad_exception

@@ -2,7 +2,7 @@
  ****/
 
 import { o as e, r as t } from "./chunk~f025431ab0.js";
-import { It as n, k as r, st as i } from "./chunk~01cfc309bf.js";
+import { Rt as n, k as r, lt as i } from "./chunk~01cfc309bf.js";
 import { t as a } from "./chunk~eefd71512b.js";
 import { t as o } from "./chunk~92931c6310.js";
 import { f as s, i as c } from "./chunk~0111fcd096.js";
@@ -12,15 +12,15 @@ import {
   Ap as f,
   Cp as p,
   Df as ee,
-  Fh as m,
-  Ih as h,
   Jl as te,
-  Jo as g,
-  Ki as ne,
-  Kl as re,
-  Lf as _,
+  Jo as m,
+  Ki as h,
+  Kl as ne,
+  Lf as g,
+  Lh as _,
   Op as v,
   Qd as y,
+  Rh as re,
   Sc as ie,
   Uo as ae,
   Vi as oe,
@@ -49,7 +49,7 @@ var w = e(n()),
   ],
   ge = 2e3,
   T = class e {
-    m_callbackList = new m();
+    m_callbackList = new _();
     m_timer = null;
     m_bAreEventListenersRegistered = !1;
     static s_Singleton;
@@ -83,7 +83,7 @@ var w = e(n()),
       return ((this.m_bAreEventListenersRegistered = !1), !1);
     }
   };
-ee([h], T.prototype, `ResetFidgetTimer`, null);
+ee([re], T.prototype, `ResetFidgetTimer`, null);
 function _e() {
   w.useEffect(() => {
     let e = T.Get().BRegisterEventListeners();
@@ -116,7 +116,7 @@ var E = e(r()),
   D = class e {
     m_mapQAndASessions = new Map();
     m_mapQAndAChangeCallbackList = new Map();
-    m_dashboardCallbackList = new m();
+    m_dashboardCallbackList = new _();
     m_mapQuestions = new Map();
     m_mapQuestionCallbackList = new Map();
     m_rgPendingQuestionGIDs = [];
@@ -128,13 +128,13 @@ var E = e(r()),
     GetQAndACallbackList(e) {
       let t = this.m_mapQAndAChangeCallbackList.get(e);
       return (
-        t || ((t = new m()), this.m_mapQAndAChangeCallbackList.set(e, t)), t
+        t || ((t = new _()), this.m_mapQAndAChangeCallbackList.set(e, t)), t
       );
     }
     GetQuestionCallbackList(e) {
       let t = this.m_mapQuestionCallbackList.get(e);
       return (
-        t || ((t = new m()), this.m_mapQuestionCallbackList.set(e, t)), t
+        t || ((t = new _()), this.m_mapQuestionCallbackList.set(e, t)), t
       );
     }
     GetDashboardCallbackList() {
@@ -174,7 +174,7 @@ var E = e(r()),
       } catch (e) {
         r = e;
       }
-      let i = _(r);
+      let i = g(r);
       return (
         console.error(
           `Could not load question and answer sessions for group`,
@@ -209,7 +209,7 @@ var E = e(r()),
       } catch (e) {
         i = e;
       }
-      let a = _(i);
+      let a = g(i);
       return (
         console.error(`Could not create Q&A`, e, a.strErrorMsg, a),
         i?.response?.data?.success ?? 2
@@ -243,7 +243,7 @@ var E = e(r()),
       } catch (e) {
         a = e;
       }
-      let o = _(a);
+      let o = g(a);
       return (
         console.error(`Could not rename Q&A`, e, t, o.strErrorMsg, o),
         a?.response?.data?.success ?? 2
@@ -275,7 +275,7 @@ var E = e(r()),
       } catch (e) {
         i = e;
       }
-      let a = _(i);
+      let a = g(i);
       return (
         console.error(`Could not delete Q&A`, e, a.strErrorMsg, a),
         i?.response?.data?.success ?? 2
@@ -331,7 +331,7 @@ var E = e(r()),
       } catch (e) {
         s = e;
       }
-      let c = _(s);
+      let c = g(s);
       return (
         console.error(`Could not load Q&A`, e, c.strErrorMsg, c),
         s?.response?.data?.success ?? 2
@@ -383,7 +383,7 @@ var E = e(r()),
       } catch (e) {
         a = e;
       }
-      let o = _(a);
+      let o = g(a);
       return (
         console.error(`Could not upload question`, e, t, o.strErrorMsg, o),
         a?.response?.data?.success ?? 2
@@ -420,7 +420,7 @@ var E = e(r()),
       } catch (e) {
         o = e;
       }
-      let s = _(o);
+      let s = g(o);
       return (
         console.error(`Could not moderate question`, e, t, n, s.strErrorMsg, s),
         o?.response?.data?.success ?? 2
@@ -455,7 +455,7 @@ var E = e(r()),
       } catch (e) {
         o = e;
       }
-      let s = _(o);
+      let s = g(o);
       return (
         console.error(`Could not upload answer`, e, t, n, s.strErrorMsg, s),
         o?.response?.data?.success ?? 2
@@ -500,7 +500,7 @@ var E = e(r()),
       ((i = { ...i, nVoteCount: a, bUserUpVoted: !n }),
         this.m_mapQuestions.set(t, i),
         this.GetQuestionCallbackList(t).Dispatch(i));
-      let u = _(l);
+      let u = g(l);
       return (
         console.error(`Could not upload vote`, e, t, n, u.strErrorMsg, u),
         l?.response?.data?.success ?? 2
@@ -907,7 +907,7 @@ function St(e) {
 function Ct(e) {
   let t = w.useCallback(
     () =>
-      ne((0, Q.jsx)(Tt, {}), window, {
+      h((0, Q.jsx)(Tt, {}), window, {
         strTitle: y(`#QAndA_CreateQAndA_Title`),
       }),
     [],
@@ -918,7 +918,7 @@ function Ct(e) {
       (0, Q.jsx)(`div`, { className: pt, children: y(`#QAndA_Dashboard`) }),
       (0, Q.jsx)(`div`, {
         className: mt,
-        children: (0, Q.jsx)(g, {
+        children: (0, Q.jsx)(m, {
           onClick: t,
           children: y(`#QAndA_CreateQAndA_Button`),
         }),
@@ -961,7 +961,7 @@ function Et(e) {
       (e) => {
         (e.stopPropagation(),
           e.preventDefault(),
-          ne((0, Q.jsx)(Ot, { qanda: t }), window, {
+          h((0, Q.jsx)(Ot, { qanda: t }), window, {
             strTitle: y(`#QAndA_CreateQAndA_Title`),
           }));
       },
@@ -1101,7 +1101,7 @@ function $(e) {
                       className: b(p, et),
                       onClick: f,
                       children: [
-                        (0, Q.jsx)(re, { className: rt }),
+                        (0, Q.jsx)(ne, { className: rt }),
                         (0, Q.jsx)(`div`, {
                           className: void 0,
                           children: ce(Number(s.nVoteCount)),
@@ -1214,7 +1214,7 @@ function jt(e) {
           y(`#QAndA_ModeratorOtherOptionsLabel`),
           (0, Q.jsx)(S, {
             toolTipContent: y(`#QAndA_ModerateApproveButton_ttip`),
-            children: (0, Q.jsx)(g, {
+            children: (0, Q.jsx)(m, {
               onClick: o,
               className: I,
               disabled: !l,
@@ -1223,7 +1223,7 @@ function jt(e) {
           }),
           (0, Q.jsx)(S, {
             toolTipContent: y(`#QAndA_ModerateHideButton_ttip`),
-            children: (0, Q.jsx)(g, {
+            children: (0, Q.jsx)(m, {
               onClick: s,
               className: I,
               disabled: !u,
@@ -1232,7 +1232,7 @@ function jt(e) {
           }),
           (0, Q.jsx)(S, {
             toolTipContent: y(`#QAndA_QuickAnswerButton_ttip`),
-            children: (0, Q.jsx)(g, {
+            children: (0, Q.jsx)(m, {
               onClick: c,
               className: I,
               disabled: !d,
@@ -1336,16 +1336,16 @@ function Pt(e) {
       rgNewQuestionGIDs: f,
     } = O(t),
     { fnReload: p, bIsReloading: ee } = ye(t),
-    m = c(10),
+    te = c(10),
     h = o && n,
-    { fnModerateQuestion: te } = xe(t);
+    { fnModerateQuestion: ne } = xe(t);
   return (0, Q.jsxs)(`div`, {
     className: b(M, n && `jikb8cKLdwg-`),
     children: [
       (0, Q.jsxs)(`div`, {
         className: b(Me, h && `YASLZpdIsfU-`),
         children: [
-          (0, Q.jsx)(g, {
+          (0, Q.jsx)(m, {
             onClick: p,
             disabled: !r,
             className: b(I, ke, ee && `_7zP2DXBFo3Y-`),
@@ -1360,10 +1360,10 @@ function Pt(e) {
                   y(`#QAndA_ModeratorLabelHeader`),
                   (0, Q.jsx)(S, {
                     toolTipContent: y(`#QAndA_ModerateHideAllButton_ttip`),
-                    children: (0, Q.jsx)(g, {
+                    children: (0, Q.jsx)(m, {
                       onClick: async () => {
                         for (let e of [f, u, d])
-                          for (let t of e) await te(t, 3);
+                          for (let t of e) await ne(t, 3);
                       },
                       className: I,
                       children: y(`#QAndA_ModerateHideAllButton`),
@@ -1400,7 +1400,7 @@ function Pt(e) {
                           bUserCanModerate: h,
                           bUserCanVote: i,
                           fnVoteOnQuestion: l,
-                          rtNow: m,
+                          rtNow: te,
                         },
                         e,
                       ),
@@ -1425,7 +1425,7 @@ function Pt(e) {
                             bUserCanModerate: h,
                             bUserCanVote: i,
                             fnVoteOnQuestion: l,
-                            rtNow: m,
+                            rtNow: te,
                           },
                           e,
                         ),
@@ -1492,7 +1492,7 @@ function It(e) {
                 className: `MHDRZEocQLo-`,
                 children: (0, Q.jsx)(a, { size: `small`, position: `center` }),
               }),
-            (0, Q.jsx)(g, {
+            (0, Q.jsx)(m, {
               onClick: async () => {
                 (s(!0), (await n(r)) == 1 && i(``), s(!1));
               },
@@ -1512,7 +1512,7 @@ function Lt(e) {
     children: [
       (0, Q.jsx)(`div`, { className: Re, children: y(`#QAndA_LogInPrompt`) }),
       !f.logged_in &&
-        (0, Q.jsx)(g, {
+        (0, Q.jsx)(m, {
           onClick: me,
           className: b(`JOMsuYcfEgE-`, `KtfZY3EXbm4-`),
           children: y(`#Login_SignIn`),

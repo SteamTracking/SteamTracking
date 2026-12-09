@@ -43,6 +43,13 @@ body.v6.creatorhome.game_bg {
 	background-size: cover;
 }
 
+.background_header_ctn.filled {
+	max-width: none;
+}
+.background_header_ctn.filled .background_gradient_ctn {
+	display: none;
+}
+
 
 .background_image_ctn img {
 	overflow: hidden;

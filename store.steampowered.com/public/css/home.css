@@ -193,76 +193,76 @@ body.v7 #footer .rule {
 	max-height: 150px;
 	max-width: 175px;
 	position: absolute;
-	top: 18%;
-	inset-inline-end: 20%;
+	top: 30%;
+	inset-inline-end: 70%;
 	pointer-events: auto;
-	cursor: url('https://cdn.fastly.steamstatic.com/store/promo/spring2026/01.svg?v=1') 15 25, pointer;
+	cursor: url('https://cdn.fastly.steamstatic.com/store/promo/winter2026/01.svg?v=1') 15 25, pointer;
 	animation: playcursor 1.5s steps(1, end) infinite;
 	-webkit-animation: playcursor 1.5s steps(1, end) infinite;
 }
 
 .click_for_alt.alternate_1 {
 	inset-inline-start: unset;
-	inset-inline-end: 17%;
+	inset-inline-end: 70%;
 	top: 30%;
 }
 
 .click_for_alt.alternate_2 {
-	inset-inline-start: 8%;
-	top: 14%;
+	inset-inline-start: 70%;
+	top: 30%;
 	inset-inline-end: unset;
 }
 
 @keyframes playcursor {
 	0% {
-		cursor: url('https://cdn.fastly.steamstatic.com/store/promo/spring2026/01.svg?v=1') 15 25, pointer;
+		cursor: url('https://cdn.fastly.steamstatic.com/store/promo/winter2026/01.svg?v=1') 15 25, pointer;
 		outline-color: rgba(0,0,0,0);
 	}
 	10% {
-		cursor: url('https://cdn.fastly.steamstatic.com/store/promo/spring2026/03.svg?v=1') 15 25, pointer;
+		cursor: url('https://cdn.fastly.steamstatic.com/store/promo/winter2026/03.svg?v=1') 15 25, pointer;
 		outline-color: rgba(0,0,0,0);
 	}
 	20% {
-		cursor: url('https://cdn.fastly.steamstatic.com/store/promo/spring2026/02.svg?v=1') 15 25, pointer;
+		cursor: url('https://cdn.fastly.steamstatic.com/store/promo/winter2026/02.svg?v=1') 15 25, pointer;
 		outline-color: rgba(0,0,0,0);
 	}
 	30% {
-		cursor: url('https://cdn.fastly.steamstatic.com/store/promo/spring2026/03.svg?v=1') 15 25, pointer;
+		cursor: url('https://cdn.fastly.steamstatic.com/store/promo/winter2026/03.svg?v=1') 15 25, pointer;
 		outline-color: rgba(0,0,0,0);
 	}
 	40% {
-		cursor: url('https://cdn.fastly.steamstatic.com/store/promo/spring2026/02.svg?v=1') 15 25, pointer;
+		cursor: url('https://cdn.fastly.steamstatic.com/store/promo/winter2026/02.svg?v=1') 15 25, pointer;
 		outline-color: rgba(0,0,0,0.01); /* this is to trick the browser into pushing the animation through, dumb but it works */
 	}
 	70%, 100% {
-		cursor: url('https://cdn.fastly.steamstatic.com/store/promo/spring2026/04.svg?v=1') 15 25, pointer;
+		cursor: url('https://cdn.fastly.steamstatic.com/store/promo/winter2026/04.svg?v=1') 15 25, pointer;
 		outline-color: rgba(0,0,0,0);
 	}
 }
 
 @-webkit-keyframes playcursor {
 	0% {
-		cursor: url('https://cdn.fastly.steamstatic.com/store/promo/spring2026/01.svg?v=1') 15 25, pointer;
+		cursor: url('https://cdn.fastly.steamstatic.com/store/promo/winter2026/01.svg?v=1') 15 25, pointer;
 		outline-color: rgba(0,0,0,0);
 	}
 	10% {
-		cursor: url('https://cdn.fastly.steamstatic.com/store/promo/spring2026/03.svg?v=1') 15 25, pointer;
+		cursor: url('https://cdn.fastly.steamstatic.com/store/promo/winter2026/03.svg?v=1') 15 25, pointer;
 		outline-color: rgba(0,0,0,0);
 	}
 	20% {
-		cursor: url('https://cdn.fastly.steamstatic.com/store/promo/spring2026/02.svg?v=1') 15 25, pointer;
+		cursor: url('https://cdn.fastly.steamstatic.com/store/promo/winter2026/02.svg?v=1') 15 25, pointer;
 		outline-color: rgba(0,0,0,0);
 	}
 	30% {
-		cursor: url('https://cdn.fastly.steamstatic.com/store/promo/spring2026/03.svg?v=1') 15 25, pointer;
+		cursor: url('https://cdn.fastly.steamstatic.com/store/promo/winter2026/03.svg?v=1') 15 25, pointer;
 		outline-color: rgba(0,0,0,0);
 	}
 	40% {
-		cursor: url('https://cdn.fastly.steamstatic.com/store/promo/spring2026/02.svg?v=1') 15 25, pointer;
+		cursor: url('https://cdn.fastly.steamstatic.com/store/promo/winter2026/02.svg?v=1') 15 25, pointer;
 		outline-color: rgba(0,0,0,0.01); /* this is to trick the browser into pushing the animation through, dumb but it works */
 	}
 	70%, 100% {
-		cursor: url('https://cdn.fastly.steamstatic.com/store/promo/spring2026/04.svg?v=1') 15 25, pointer;
+		cursor: url('https://cdn.fastly.steamstatic.com/store/promo/winter2026/04.svg?v=1') 15 25, pointer;
 		outline-color: rgba(0,0,0,0);
 	}
 }
@@ -368,221 +368,582 @@ html.responsive .fullscreen-bg__video_mobile {
 		}
 
 /* ============================================ */
-/* Split Home Banners */
-.home_split_banner_ctn {
+/* Steam Awards and Steam Replay banners */
+.home_seasonal_banners {
+	display: grid;
+	grid-auto-flow: column;
+	grid-auto-columns: minmax( 0, 1fr );
+	gap: 32px;
+}
+.home_seasonal_banners:has( .home_seasonal_banner_trophy ) {
+	padding-top: 36px;
+}
+
+.home_seasonal_banner {
+	--banner-edge: #000000;
+	position: relative;
+	min-width: 0;
+	min-height: 96px;
+	box-sizing: border-box;
 	display: flex;
-	flex: 1 1 50%;
-	gap: 50px;
+	flex-wrap: wrap;
+	align-items: center;
+	align-content: center;
+	gap: 12px 20px;
+	padding: 16px 20px;
+	border: 2px solid var( --banner-edge );
+	border-radius: 2px;
+	box-shadow: 0.5px 0.5px 0 var( --banner-edge ), 1px 1px 0 var( --banner-edge ), 1.5px 1.5px 0 var( --banner-edge ), 2px 2px 0 var( --banner-edge ), 2.5px 2.5px 0 var( --banner-edge ), 3px 3px 0 var( --banner-edge ), 3.5px 3.5px 0 var( --banner-edge ), 4px 4px 0 var( --banner-edge ), 4.5px 4.5px 0 var( --banner-edge ), 5px 5px 0 var( --banner-edge ), 5.5px 5.5px 0 var( --banner-edge ), 6px 6px 0 var( --banner-edge );
+	transition: translate 0.15s ease-out, box-shadow 0.15s ease-out;
+	color: #ffffff;
+	text-decoration: none;
+	container-type: inline-size;
+			font-family: "Motiva Sans", Sans-serif;
+		font-weight: normal; /* normal */
+
+		}
+.home_seasonal_banner:hover,
+.home_seasonal_banner.gpfocus {
+	color: #ffffff;
+	translate: -3px -3px;
+	box-shadow: 0.75px 0.75px 0 var( --banner-edge ), 1.5px 1.5px 0 var( --banner-edge ), 2.25px 2.25px 0 var( --banner-edge ), 3px 3px 0 var( --banner-edge ), 3.75px 3.75px 0 var( --banner-edge ), 4.5px 4.5px 0 var( --banner-edge ), 5.25px 5.25px 0 var( --banner-edge ), 6px 6px 0 var( --banner-edge ), 6.75px 6.75px 0 var( --banner-edge ), 7.5px 7.5px 0 var( --banner-edge ), 8.25px 8.25px 0 var( --banner-edge ), 9px 9px 0 var( --banner-edge );
 }
-.home_split_banner {
-	transition: transform 0.15s ease-in-out;
+.home_seasonal_banner:focus-visible,
+.home_seasonal_banner.gpfocus {
+	outline: 2px solid #ffffff;
+	outline-offset: 4px;
+}
+.home_seasonal_banner::before {
+	content: '';
+	position: absolute;
+	inset: 0;
+	pointer-events: none;
 }
 
-.home_split_banner:hover {
-	transform: translateY(-3px);
+.home_seasonal_banner_art {
+	position: absolute;
+	inset: 0;
+	overflow: hidden;
+	pointer-events: none;
 }
 
-.home_split_banner_ctn img {
-	max-width: 100%;
+.home_seasonal_banner_text {
+	position: relative;
+	flex: 1 1 auto;
+	min-width: 0;
+	display: flex;
+	flex-direction: column;
+	gap: 2px;
+}
+
+.home_seasonal_banner_eyebrow {
+	font-size: 13px;
+	font-weight: 700;
+	letter-spacing: 0.12em;
+	line-height: 1.3;
+	text-transform: uppercase;
+	overflow-wrap: anywhere;
+}
+
+.home_seasonal_banner_title {
+	font-size: clamp( 20px, 5cqi, 28px );
+	font-weight: 900;
+	line-height: 1.1;
+	text-wrap: balance;
+	overflow-wrap: anywhere;
+}
+
+.home_seasonal_banner_button {
+	position: relative;
+	flex: none;
+	padding: 7px 16px;
+	border: 2px solid #1b1b1b;
+	border-radius: 2px;
+	color: #111111;
+	font-size: 14px;
+	font-weight: 900;
+	text-transform: uppercase;
+	transition: background-color 0.15s ease-out;
+}
+.home_seasonal_banner:hover .home_seasonal_banner_button,
+.home_seasonal_banner.gpfocus .home_seasonal_banner_button {
+	background: #ffffff;
+}
+
+/* Colors from steamawards2026theme.scss */
+.home_seasonal_banner.steamawards {
+	--banner-edge: #4e1139;
+	padding-inline-end: 88px;
+	background: #24091b;
+}
+.home_seasonal_banner.steamawards::before {
+	background: #ffffff;
+	opacity: 0.05;
+	mask: var( --banner-tile ) 0 0 / 160px repeat;
+}
+.home_seasonal_banner.steamawards .home_seasonal_banner_art {
+	background: var( --banner-art ) right -40px top 42% / auto 300% no-repeat;
+	opacity: 0.4;
+	mask-image: linear-gradient( to right, transparent 40%, black 85% );
+}
+.home_seasonal_banner.steamawards .home_seasonal_banner_eyebrow {
+	color: #ffd979;
+}
+.home_seasonal_banner.steamawards .home_seasonal_banner_title {
+	color: #ea707e;
+	text-transform: uppercase;
+	-webkit-text-stroke: 0.1em #4e1139;
+	paint-order: stroke fill;
+	text-shadow: 0.5px 0.5px 0 #4e1139, 1px 1px 0 #4e1139, 1.5px 1.5px 0 #4e1139, 2px 2px 0 #4e1139;
+}
+.home_seasonal_banner.steamawards .home_seasonal_banner_button {
+	background: #ffd979;
+}
+.home_seasonal_banner_trophy {
+	position: absolute;
+	inset-inline-end: 20px;
+	bottom: 10px;
+	height: 116px;
+	filter: drop-shadow( 3px 3px 0 #4e1139 );
+	pointer-events: none;
+	transition: translate 0.2s ease-out, rotate 0.2s ease-out;
+}
+.home_seasonal_banner:hover .home_seasonal_banner_trophy,
+.home_seasonal_banner.gpfocus .home_seasonal_banner_trophy {
+	translate: 0 -6px;
+	rotate: -4deg;
+}
+
+/* Colors from yir2026.scss */
+.home_seasonal_banner.steamreplay {
+	--banner-edge: #1c4214;
+	padding-inline-end: 120px;
+	background:
+		radial-gradient( closest-side, hsl( 98 53% 40% / 0.55 ), transparent ) 0% 30% / 70% 260% no-repeat,
+		radial-gradient( 125% 125% at 100% 100%, hsl( 110 53% 10% ) 0%, hsl( 110 53% 4% ) 60% );
+	animation: HomeSeasonalBannerDrift 14s ease-in-out infinite alternate;
+}
+.home_seasonal_banner.steamreplay::before {
+	background: url( '/public/images/yearinreview/steam_logo_offset.png' ) 0 0 / 200px repeat;
+	mix-blend-mode: screen;
+	opacity: 0.06;
+}
+.home_seasonal_banner.steamreplay .home_seasonal_banner_eyebrow {
+	color: #ceff00;
+}
+.home_seasonal_banner.steamreplay .home_seasonal_banner_title {
+	text-shadow: 0.5px 0.5px 0 #051d00, 1px 1px 0 #051d00, 1.5px 1.5px 0 #051d00, 2px 2px 0 #051d00;
+}
+.home_seasonal_banner.steamreplay .home_seasonal_banner_button {
+	background: #65e234;
+}
+.home_seasonal_banner_replay_logo {
+	position: absolute;
+	inset-inline-end: 24px;
+	top: 50%;
+	height: 56px;
+	translate: 0 -50%;
+	overflow: visible;
+	color: #ffffff;
+	pointer-events: none;
+}
+.home_seasonal_banner_replay_arcs {
+	fill: #65e234;
+}
+.home_seasonal_banner_replay_disc {
+	transition: translate 0.2s ease-out;
+}
+.home_seasonal_banner:hover .home_seasonal_banner_replay_disc,
+.home_seasonal_banner.gpfocus .home_seasonal_banner_replay_disc {
+	translate: -4.8px 0;
+}
+.home_seasonal_banner_replay_arc {
+	transition: d 0.2s ease-out;
+}
+.home_seasonal_banner:hover .home_seasonal_banner_replay_arc.inner,
+.home_seasonal_banner.gpfocus .home_seasonal_banner_replay_arc.inner {
+	d: path( 'M26.357 0L29.235 0A22.937 22.937 0 0 1 29.235 45.874L26.357 45.874A24.254 24.254 0 0 0 26.357 0Z' );
+}
+.home_seasonal_banner:hover .home_seasonal_banner_replay_arc.outer,
+.home_seasonal_banner.gpfocus .home_seasonal_banner_replay_arc.outer {
+	d: path( 'M37.119 0L39.997 0A22.937 22.937 0 0 1 39.997 45.874L37.119 45.874A24.254 24.254 0 0 0 37.119 0Z' );
+}
+.home_seasonal_banner.steamreplay:only-child {
+	padding-inline-end: 150px;
+}
+.home_seasonal_banner.steamreplay:only-child .home_seasonal_banner_replay_logo {
+	height: 72px;
+	inset-inline-end: 36px;
+}
+
+@keyframes HomeSeasonalBannerDrift {
+	from {
+		background-position: 0% 30%, 0 0;
+	}
+	to {
+		background-position: 100% 70%, 0 0;
+	}
+}
+
+@media ( prefers-reduced-motion: reduce ) {
+	.home_seasonal_banner.steamreplay {
+		animation: none;
+	}
+	.home_seasonal_banner,
+	.home_seasonal_banner_trophy,
+	.home_seasonal_banner_replay_disc,
+	.home_seasonal_banner_replay_arc {
+		transition: none;
+	}
+}
+
+@container ( width < 420px ) {
+	.home_seasonal_banner_eyebrow {
+		font-size: 12px;
+	}
 }
 
 @media screen and ( max-width: 500px )
 {
-	.home_split_banner_ctn {
-		flex-wrap: wrap;
-		gap: 15px;
+	.home_seasonal_banners {
+		grid-auto-flow: row;
+		gap: 20px;
+	}
+	.home_seasonal_banner.steamreplay:only-child {
+		padding-inline-end: 120px;
+	}
+	.home_seasonal_banner.steamreplay:only-child .home_seasonal_banner_replay_logo {
+		height: 56px;
+		inset-inline-end: 24px;
 	}
 }
 
 /* ============================================ */
 /* STEAM AWARDS homepage section */
+/* Colors from steamawards2026theme.scss and steamawardsthemes.ts */
+/* Above the page's header art */
 .home_steamawards_ctn.home_pagecontent_ctn {
 	position: relative;
-	background: url('https://cdn.fastly.steamstatic.com/store/promo/steamawards2025/header_notrophy.webp'), #040c65;
-	box-sizing: border-box;
+	z-index: 1;
+	padding-top: 40px;
+	padding-bottom: 32px;
+}
+
+.home_steamawards_panel {
+	--steamawards-edge: #4e1139;
+	--steamawards-panel-padding: 24px;
+	--steamawards-panel-border: 2px;
+	position: relative;
 	display: flex;
 	flex-direction: column;
-	padding-bottom: 50px;
-	margin-bottom: 60px;
-	max-width: 1200px;
-	z-index: 1;
+	gap: 20px;
+	padding: 20px var( --steamawards-panel-padding ) var( --steamawards-panel-padding );
+	border: var( --steamawards-panel-border ) solid var( --steamawards-edge );
+	border-radius: 2px;
+	background: #24091b;
+	box-shadow: 0.75px 0.75px 0 var( --steamawards-edge ), 1.5px 1.5px 0 var( --steamawards-edge ), 2.25px 2.25px 0 var( --steamawards-edge ), 3px 3px 0 var( --steamawards-edge ), 3.75px 3.75px 0 var( --steamawards-edge ), 4.5px 4.5px 0 var( --steamawards-edge ), 5.25px 5.25px 0 var( --steamawards-edge ), 6px 6px 0 var( --steamawards-edge );
+	color: #ffffff;
+			font-family: "Motiva Sans", Sans-serif;
+		font-weight: normal; /* normal */
+
+		}
+.home_steamawards_panel::before {
+	content: '';
+	position: absolute;
+	inset: 0;
+	background: #ffffff;
+	opacity: 0.05;
+	mask: var( --steamawards-page-tile ) 0 0 / 160px repeat;
+	pointer-events: none;
+}
+.home_steamawards_panel > * {
+	position: relative;
+}
+
+.home_steamawards_header {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 12px 20px;
+}
+
+.home_steamawards_trophy {
+	flex: none;
+	height: 104px;
+	margin-top: -48px;
+	filter: drop-shadow( 3px 3px 0 #4e1139 );
+}
+
+.home_steamawards_heading {
+	flex: 1 1 320px;
+	min-width: 0;
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
 }
 
 .home_steamawards_title {
-    		font-family: "Motiva Sans", Sans-serif;
-		font-weight: 900; /* black */
-
-		    font-size: 44px;
-    letter-spacing: -0.7px;
-    color: #ee6c5d;
-    line-height: 47px;
-    padding-inline-start: calc(100%/6);
-    -webkit-box-sizing: border-box;
-    -moz-box-sizing: border-box;
-    box-sizing: border-box;
+	color: #ea707e;
+	font-size: clamp( 22px, 3cqi, 34px );
+	font-weight: 900;
+	line-height: 1.1;
+	text-transform: uppercase;
+	text-wrap: balance;
+	overflow-wrap: anywhere;
+	-webkit-text-stroke: 0.1em #4e1139;
+	paint-order: stroke fill;
+	text-shadow: 0.5px 0.5px 0 #4e1139, 1px 1px 0 #4e1139, 1.5px 1.5px 0 #4e1139, 2px 2px 0 #4e1139;
 }
 
 .home_steamawards_subtitle {
-    		font-family: "Motiva Sans", Sans-serif;
-		font-weight: 300; /* light */
-
-		    font-size: 16px;
-    color: #feeae6;
-    padding-inline-start: calc(100%/6);
-    margin-bottom: 15px;
-    display: flex;
-    width: 100%;
-    justify-content: space-between;
-    -webkit-box-sizing: border-box;
-    -moz-box-sizing: border-box;
-    box-sizing: border-box;
+	color: #f3dde6;
+	font-size: 15px;
+	line-height: 1.4;
 }
 
-.trophy_icon {
-    position: absolute;
-    width: 153px;
-    height: auto;
-    top: -91px;
-    inset-inline-start: 34px;
+.home_steamawards_header .see_more_desktop {
+	flex: none;
+	margin-inline-start: auto;
 }
 
-.trophy_icon img {
-    width: 100%;
+.home_steamawards_carousel {
+	min-width: 0;
+}
+.home_steamawards_carousel.single_page .carousel_thumbs,
+.home_steamawards_carousel.single_page .arrow {
+	display: none;
 }
 
-.winner_grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax( 175px, 1fr ) );
-    gap: 50px 10px;
+/* Page arrows sit 50px outside; add the panel inset */
+.home_steamawards_panel .home_steamawards_carousel .arrow.left {
+	inset-inline-start: calc( -50px - var( --steamawards-panel-padding ) - var( --steamawards-panel-border ) );
+}
+.home_steamawards_panel .home_steamawards_carousel .arrow.right {
+	inset-inline-end: calc( -50px - var( --steamawards-panel-padding ) - var( --steamawards-panel-border ) );
+}
+
+/* Auto advance countdown pill */
+.home_steamawards_carousel .carousel_thumbs {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	min-height: 32px;
+	padding: 0;
+}
+.home_steamawards_carousel .carousel_thumbs > div {
+	margin-block: 0;
+	transition: width 0.2s, background-color 0.2s;
+}
+.home_steamawards_carousel[data-auto-advance="running"] .carousel_thumbs > div.focus,
+.home_steamawards_carousel[data-auto-advance="paused"] .carousel_thumbs > div.focus {
+	position: relative;
+	width: 32px;
+	overflow: hidden;
+	background-color: rgba( 255, 255, 255, 0.35 );
+}
+.home_steamawards_carousel[data-auto-advance="running"] .carousel_thumbs > div.focus::after,
+.home_steamawards_carousel[data-auto-advance="paused"] .carousel_thumbs > div.focus::after {
+	content: '';
+	position: absolute;
+	inset-block: 0;
+	inset-inline-start: 0;
+	width: var( --auto-advance-ratio, 0% );
+	background-color: #ffffff;
+}
+.home_steamawards_carousel[data-auto-advance="paused"] .carousel_thumbs > div.focus::after {
+	opacity: 0.6;
+}
+
+.home_steamawards_autoadvance {
+	position: absolute;
+	inset-inline-end: 0;
+	bottom: 0;
+	height: 32px;
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	color: rgba( 255, 255, 255, 0.6 );
+	font-size: 12px;
+	cursor: pointer;
+	user-select: none;
+}
+.home_steamawards_autoadvance:hover {
+	color: #ffffff;
+}
+.home_steamawards_autoadvance input {
+	margin: 0;
+	accent-color: #ffffff;
+	cursor: pointer;
+}
+.home_steamawards_carousel.single_page .home_steamawards_autoadvance,
+html.GamepadMode .home_steamawards_autoadvance {
+	display: none;
+}
+
+/* Padding keeps the lift and hover rise unclipped */
+.home_steamawards_row {
+	--row-gap: 16px;
+	display: grid;
+	grid-auto-flow: column;
+	grid-auto-columns: calc( ( 100% - 4 * var( --row-gap ) ) / 5 );
+	gap: var( --row-gap );
+	margin: -4px -10px -10px -4px;
+	padding: 4px 10px 10px 4px;
+	overflow-x: auto;
+	overscroll-behavior-x: contain;
+	scroll-snap-type: x mandatory;
+	scroll-padding-inline: 4px;
+	scrollbar-width: none;
+}
+.home_steamawards_row::-webkit-scrollbar {
+	display: none;
+}
+.home_steamawards_row > .winner_slot {
+	min-width: 0;
+	display: flex;
+	scroll-snap-align: start;
+}
+.winner_slot > .winner_ctn {
+	flex: 1 1 auto;
+}
+
+.winner_ctn {
+	--winner-color: #1e1e1e;
+	--winner-edge: color-mix( in oklab, var( --winner-color ), black 35% );
+	position: relative;
+	min-width: 0;
+	display: flex;
+	flex-direction: column;
+	border: 2px solid var( --winner-edge );
+	border-radius: 2px;
+	background: var( --winner-color );
+	box-shadow: 0.5px 0.5px 0 var( --winner-edge ), 1px 1px 0 var( --winner-edge ), 1.5px 1.5px 0 var( --winner-edge ), 2px 2px 0 var( --winner-edge ), 2.5px 2.5px 0 var( --winner-edge ), 3px 3px 0 var( --winner-edge ), 3.5px 3.5px 0 var( --winner-edge ), 4px 4px 0 var( --winner-edge );
+	color: #ffffff;
+	transition: translate 0.15s ease-out, box-shadow 0.15s ease-out;
+}
+.winner_ctn:hover,
+.winner_ctn.gpfocus,
+.winner_ctn:has( .hero_click_overlay:focus-visible ) {
+	translate: -3px -3px;
+	box-shadow: 0.875px 0.875px 0 var( --winner-edge ), 1.75px 1.75px 0 var( --winner-edge ), 2.625px 2.625px 0 var( --winner-edge ), 3.5px 3.5px 0 var( --winner-edge ), 4.375px 4.375px 0 var( --winner-edge ), 5.25px 5.25px 0 var( --winner-edge ), 6.125px 6.125px 0 var( --winner-edge ), 7px 7px 0 var( --winner-edge );
+}
+.winner_ctn.gpfocus,
+.winner_ctn:has( .hero_click_overlay:focus-visible ) {
+	outline: 2px solid #ffffff;
+	outline-offset: 4px;
+}
+.winner_ctn .hero_click_overlay:focus-visible {
+	outline: none;
+}
+.winner_ctn[data-category="BestGameYouSuckAt"] { --winner-color: #521437; }
+.winner_ctn[data-category="BestHandheldGame"] { --winner-color: #452138; }
+.winner_ctn[data-category="BestSoundtrack"] { --winner-color: #521422; }
+.winner_ctn[data-category="BetterWithFriends"] { --winner-color: #521514; }
+.winner_ctn[data-category="DefiesDescription"] { --winner-color: #194d39; }
+.winner_ctn[data-category="HallOfFame"] { --winner-color: #862e30; }
+.winner_ctn[data-category="JustFiveMoreMinutes"] { --winner-color: #281452; }
+.winner_ctn[data-category="LaborOfLove"] { --winner-color: #61132b; }
+.winner_ctn[data-category="OutstandingStoryRichGame"] { --winner-color: #183e4e; }
+.winner_ctn[data-category="OutstandingVisualStyle"] { --winner-color: #222344; }
+.winner_ctn[data-category="SitBackAndRelax"] { --winner-color: #1e2d5c; }
+.winner_ctn[data-category="ThisIsMyJobNow"] { --winner-color: #4c1a30; }
+.winner_ctn[data-category="VRGOTY"] { --winner-color: #3b5e3e; }
+
+.winner_category {
+	position: relative;
+	min-height: 56px;
+	box-sizing: border-box;
+	display: flex;
+	align-items: center;
+	padding: 10px 12px;
+	overflow: hidden;
+}
+
+.winner_category_art {
+	position: absolute;
+	inset: 0;
+	background: var( --winner-tile ) center / 256px;
+	opacity: 0.55;
+	mask-image: linear-gradient( to right, transparent 30%, black 100% );
+}
+
+.winner_category_title {
+	position: relative;
+	font-size: 15px;
+	font-weight: 700;
+	line-height: 1.2;
+	text-wrap: balance;
+	overflow-wrap: anywhere;
+	text-shadow: 1px 1px 0 var( --winner-edge );
+}
+
+.winner_capsule {
+	display: block;
+	width: 100%;
+	height: auto;
+	aspect-ratio: 460 / 215;
+	object-fit: cover;
+	box-sizing: border-box;
+	border-block: 2px solid var( --winner-edge );
+}
+
+.winner_footer {
+	display: flex;
+	align-items: center;
+	justify-content: flex-end;
+	gap: 12px;
+	padding: 8px 10px;
+}
+
+.winner_ctn[data-category="GOTY"] {
+	--winner-color: #17464f;
+	--winner-edge: #8f6328;
+	border-color: #ffd979;
+}
+.winner_ctn[data-category="GOTY"] .winner_category_title {
+	color: #ffd979;
+	text-shadow: 1px 1px 0 #4e1139;
 }
 
 @media screen and ( max-width: 1200px )
 {
-    html.responsive .trophy_icon {
-        width: 13%;
-    }
-
-    html.responsive .home_steamawards_title,
-    html.responsive .home_steamawards_subtitle {
-        padding-inline-start: 21%;
-    }
+	html.responsive .home_steamawards_row {
+		grid-auto-columns: calc( ( 100% - 3 * var( --row-gap ) ) / 4 );
+	}
 }
 
 @media screen and ( max-width: 910px )
 {
-    html.responsive .trophy_icon {
-         top: -5vw;
-     }
-
-	html.responsive .winner_ctn:nth-child(1) {
-		grid-column-start: unset;
+	html.responsive .home_steamawards_ctn.home_pagecontent_ctn {
+		padding-top: 32px;
 	}
 
-	html.responsive .winner_ctn {
-		min-height: max( 250px, 33vw );
+	html.responsive .home_steamawards_panel {
+		--steamawards-panel-padding: 16px;
+		padding: 16px;
+	}
+
+	html.responsive .home_steamawards_trophy {
+		height: 80px;
+		margin-top: -36px;
+	}
+
+	/* Peek at the next card */
+	html.responsive .home_steamawards_row {
+		grid-auto-columns: calc( ( 100% - 2 * var( --row-gap ) ) / 2.4 );
+	}
+
+	html.responsive .home_steamawards_autoadvance {
+		display: none;
 	}
 }
 
-.winner_ctn {
-    position: relative;
-    width: 100%;
-    min-height: 200px;
-    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
-    box-shadow: 0 0 8px #050e64;
-    background-color: #050e64;
-    justify-self: center;
-}
-
-/* offset the first item in the grid so that there is room for the trophy on the left */
-.winner_ctn:nth-child(1) {
-    grid-column-start: 2;
-}
-
-.winner_ctn .category_background {
-    position: absolute;
-    top: 0;
-    inset-inline-start: 0;
-    inset-inline-end: 0;
-    bottom: 0;
-    -webkit-background-size: cover;
-    background-size: cover;
-    filter: opacity(0.6);
-}
-
-.winner_ctn .category_content {
-    position: relative;
-    height: 100%;
-    box-shadow: 1px 1px 0px rgba(255, 255, 255, 0.0784313725) inset;
-}
-
-.winner_ctn .category_content .category_title {
-    		font-family: "Motiva Sans", Sans-serif;
-		font-weight: bold; /* bold */
-
-		    padding: 10px;
-    font-size: 19px;
-    line-height: 21px;
-    color: white;
-    text-align: center;
-    height: 50%;
-    display: flex;
-    flex-direction: column;
-}
-
-.winner_ctn:hover, .winner_ctn.gpfocus {
-    transform: scale(1.1);
-    z-index: 1;
-    cursor: pointer;
-}
-
-.winner_ctn .category_content .game_capsule {
-    position: absolute;
-    top: 0;
-    bottom: 0;
-    inset-inline-start: 0;
-    inset-inline-end: 0;
-    transition: transform 0.3s ease-in-out;
-    box-shadow: 0 0 8px black;
-}
-
-.winner_ctn:hover .category_content .game_capsule img, .winner_ctn.gpfocus .category_content .game_capsule img {
-    transform: scale(1);
-}
-
-.winner_ctn .category_content .game_capsule img {
-    position: absolute;
-    bottom: 0;
-    width: 100%;
-    height: auto;
-    transition: transform 0.3s ease-in-out, filter 0.3s ease-in-out;
-}
-
-.winner_ctn .category_content .game_capsule img:nth-child(1) {
-    transform: scale(0.75);
-    transform-origin: 50% 80%;
-    filter: opacity(0);
-}
-
-.winner_ctn:hover .category_content .game_capsule img:nth-child(1), .winner_ctn.gpfocus .category_content .game_capsule img:nth-child(1) {
-    transform: scale(1);
-    filter: opacity(1);
-}
-
-.winner_ctn .category_content .game_capsule img:nth-child(2) {
-    transform: scale(0.90);
-    transform-origin: 50% 0%;
-    filter: opacity(1);
-}
-
-.winner_ctn:hover .category_content .game_capsule img:nth-child(2), .winner_ctn.gpfocus .category_content .game_capsule img:nth-child(2) {
-    filter: opacity(0);
-}
-
-
-.winner_price {
-    background: black;
-    height: 20px;
-    width: 100px;
+@media screen and ( max-width: 500px )
+{
+	html.responsive .home_steamawards_row {
+		--row-gap: 12px;
+		grid-auto-columns: 72%;
+	}
 }
 /* ================================================= */
 /* End STEAM AWARDS */
@@ -591,6 +952,19 @@ body.v7 .carousel_container.paging_capsules .carousel_items.hero_row > * {
 	transition: opacity 400ms;
 	width: auto;
 	gap: 16px;
+}
+
+html:not( .GamepadMode ) body.v7 .carousel_container.paging_capsules .carousel_items.hero_row > * {
+	width: 100%;
+}
+html:not( .GamepadMode ) .hero_capsule {
+	flex: 1 1 0;
+	min-width: 0;
+	max-width: none;
+	max-height: none;
+}
+html:not( .GamepadMode ) .hero_capsule img.hero_capsule_img {
+	width: 100%;
 }
 
 /* Add space for arrows */
@@ -637,10 +1011,6 @@ body.v7 .sale_capsule_carousel .carousel_items > * {
 
 .home_pagecontent_ctn.featured_special_deals .ctn_background .btnv6_white_transparent, .home_pagecontent_ctn.hero_parent_ctn .ctn_background .btnv6_white_transparent {
 	background: #cccccc;
-	padding: 6px 12px;
-}
-.home_pagecontent_ctn.featured_special_deals .ctn_background .btnv6_white_transparent span, .home_pagecontent_ctn.hero_parent_ctn .ctn_background .btnv6_white_transparent span {
-	font-size: 16px;
 }
 
 /* ================================================= */
@@ -1052,13 +1422,6 @@ body.v7 .ds_flag {
 
 .sale_capsule_image.autosize {
 	width: 100%;
-}
-
-.home_morefeatured_ctn .home_section_title {
-		font-family: "Motiva Sans", Sans-serif;
-		font-weight: 300; /* light */
-
-		font-size: clamp(1rem, 1.75cqi, 1.5rem);
 }
 
 .home_morefeatured_ctn .three_row, .home_morefeatured_ctn .four_row {

@@ -1,8 +1,9 @@
 import { _ } from "./chunk~f025431ab0.js";
 import { _, _, _, _, _ } from "./chunk~01cfc309bf.js";
+import { _ } from "./chunk~f57d770d64.js";
+import { _ } from "./chunk~7b4b9eb713.js";
 import { _, _ } from "./chunk~673650a653.js";
 import { _ } from "./chunk~eefd71512b.js";
-import { _ } from "./chunk~7b4b9eb713.js";
 import { _, _ } from "./chunk~95ecbf576c.js";
 import { _ } from "./chunk~fc8a9e4879.js";
 import {
@@ -29,20 +30,23 @@ import {
 var _ = _(_()),
   _ = _(_()),
   _ = `_4hPz4YeujBg-`,
+  _ = `hDuFdbr41vs-`,
   _ = `p4so9IR0aGE-`,
+  _ = `rh4o7L-VRbU-`,
   _ = `xFTpIMdpqCY-`,
+  _ = `_-4utxQA1wCE-`,
   _ = `DIRIJGRo8us-`,
   _ = `FqVVL--jZ-o-`,
   _ = `yTvMODmO0CY-`,
+  _ = `XlyTHGOEoBM-`,
+  _ = `y6-aRjcfGiY-`,
   _ = `s4rSfzcETAg-`,
   _ = _();
 function _(_) {
-  let { clanAccountID: _, bCanCreateSale: _ } = _,
+  let { clanAccountID: _ } = _,
     _ = _(() => new _(_, _.EUNIVERSE, 7, 0)),
     { bIsFetching: _, rgEventModels: _, fnRefetch: _ } = _(_),
-    _ = `${_.COMMUNITY_BASE_URL}gid/${_.ConvertTo64BitString()}/partnerevents/create?type=creatorhome`,
-    _ = () => window.location.assign(_),
-    _ = () => window.location.assign(_ + `sale`),
+    _ = () => window.location.assign(_(_, `creatorhome`)),
     { creatorHome: _, isFetching: _, refetch: _ } = _(_),
     _ = _?.GetLinkedEventGID(),
     _ = _ && _?.some((_) => _ == _.GID),
@@ -65,21 +69,9 @@ function _(_) {
         },
         children: (0, _.jsx)(_, {
           onClick: _,
-          children: _(`#CreatorHome_EventLink_Create`),
+          children: _(`#CreatorHome_EventLink_CreateLandingPage`),
         }),
       }),
-      _ &&
-        _ &&
-        (0, _.jsx)(_, {
-          toolTipContent: _(`#CreatorHome_EventLink_CreateSale_ttip`),
-          style: {
-            width: `25%`,
-          },
-          children: (0, _.jsx)(_, {
-            onClick: _,
-            children: `(VO) ` + _(`#CreatorHome_EventLink_CreateSale`),
-          }),
-        }),
       (0, _.jsx)(`h4`, {
         children: _(`#CreatorHome_EventLink_Title`),
       }),
@@ -158,6 +150,18 @@ function _(_) {
     ],
   });
 }
+function _(_, _) {
+  return `${_.COMMUNITY_BASE_URL}gid/${_.ConvertTo64BitString()}/partnerevents/create?type=${_}`;
+}
+function _(_) {
+  let { clanSteamID: _ } = _;
+  return (0, _.jsx)(`p`, {
+    children: (0, _.jsx)(`a`, {
+      href: `${_.COMMUNITY_BASE_URL}gid/${_.ConvertTo64BitString()}/partnerevents`,
+      children: _(`#RSSManager_EventDashBoard`),
+    }),
+  });
+}
 function _(_) {
   let {
     data: _,
@@ -180,19 +184,26 @@ function _(_) {
           })
           .catch(() => void 0),
         _ = [];
-      return (
-        _.push(
-          ..._.data.creatorhome_event_gids.map((_) =>
-            _.LoadHiddenPartnerEvent(_, _),
-          ),
+      _.push(
+        ..._.data.creatorhome_event_gids.map((_) =>
+          _.LoadHiddenPartnerEvent(_, _),
         ),
-        await Promise.all(_)
       );
+      let _ = (_.data.creatorhome_sale_gids ?? []).map((_) =>
+          _.LoadHiddenPartnerEvent(_, _),
+        ),
+        _ = (_) => _.filter((_) => !!_),
+        [_, _] = await Promise.all([Promise.all(_), Promise.all(_)]);
+      return {
+        rgEventModels: _(_),
+        rgSaleModels: _(_),
+      };
     },
   });
   return {
     bIsFetching: _,
-    rgEventModels: _,
+    rgEventModels: _?.rgEventModels,
+    rgSaleModels: _?.rgSaleModels,
     fnRefetch: _,
   };
 }
@@ -205,8 +216,7 @@ function _(_) {
     _ = _(),
     _ = _?.GetLinkedEventGID(),
     _ = _ && _ == _.GID,
-    _ = !_ && _.BIsVisibleEvent(),
-    _ = `${_.COMMUNITY_BASE_URL}gid/${_.ConvertTo64BitString()}/partnerevents/clone/${_.GID}?redir=${window.location.href}`;
+    _ = !_ && _.BIsVisibleEvent();
   return (0, _.jsxs)(_.Fragment, {
     children: [
       (0, _.jsx)(_, {
@@ -294,7 +304,6 @@ function _(_) {
                 }),
               _
                 ? (0, _.jsx)(_, {
-                    eventModel: _,
                     label: _(`#CreatorHome_EventLink_Select`),
                     icon: (0, _.jsx)(_, {}),
                     onClick: () => _(!0),
@@ -313,7 +322,6 @@ function _(_) {
                   }),
               _ &&
                 (0, _.jsx)(_, {
-                  eventModel: _,
                   label: _(`#CreatorHome_EventLink_Clear`),
                   icon: (0, _.jsx)(_, {
                     filled: !0,
@@ -327,26 +335,25 @@ function _(_) {
             className: _,
             children: [
               (0, _.jsx)(_, {
-                eventModel: _,
                 label: _(`#Button_Edit`),
                 icon: (0, _.jsx)(_, {}),
-                route: _.k_eCommunityEdit,
+                href: _(_, null, _.k_eCommunityEdit, `absolute`),
               }),
               (0, _.jsx)(_, {
-                eventModel: _,
                 label: _(`#Button_Preview`),
                 icon: (0, _.jsx)(_, {}),
-                route: _.k_eCommunityPreviewSale,
+                href: _(_),
+              }),
+              (0, _.jsx)(_, {
+                label: _(`#Button_Clone`),
+                icon: (0, _.jsx)(_, {}),
+                href: _(_),
               }),
               (0, _.jsx)(_, {
                 eventModel: _,
-                label: _(`#Button_Clone`),
-                icon: (0, _.jsx)(_, {}),
-                onClick: () => window.location.assign(_),
               }),
               !_ &&
                 (0, _.jsx)(_, {
-                  eventModel: _,
                   label: _(`#Button_Delete`),
                   icon: (0, _.jsx)(_, {}),
                   onClick: () => _(!0),
@@ -438,24 +445,25 @@ function _() {
   });
 }
 function _(_) {
-  let {
-    eventModel: _,
-    label: _,
-    tooltip: _,
-    icon: _,
-    route: _,
-    onClick: _,
-  } = _;
-  _(_ || _, `Must specify route or onClick`);
-  let _ =
-    _ ||
-    (() => {
-      let _ = _ ? _(_, null, _, `absolute`) : void 0;
-      window.location.assign(_);
-    });
-  return (0, _.jsxs)(`div`, {
-    className: _,
-    onClick: _,
+  return `${_.STORE_BASE_URL}curator/${_.clanSteamID.GetAccountID()}/?previewsale=${_.GID}`;
+}
+function _(_) {
+  return `${_.COMMUNITY_BASE_URL}gid/${_.clanSteamID.ConvertTo64BitString()}/partnerevents/clone/${_.GID}?redir=${window.location.href}`;
+}
+function _(_) {
+  let { eventModel: _ } = _;
+  return _.visibility_state == _.k_EEventStateUnpublished
+    ? (0, _.jsx)(_, {
+        label: _(`#Button_Publish`),
+        icon: (0, _.jsx)(_, {}),
+        href: _(_, null, _.k_eCommunityPublish, `absolute`),
+      })
+    : null;
+}
+function _(_) {
+  let { href: _, label: _, tooltip: _, icon: _, onClick: _ } = _;
+  _(_ || _, `Must specify href or onClick`);
+  let _ = (0, _.jsxs)(_.Fragment, {
     children: [
       (0, _.jsx)(`div`, {
         className: _,
@@ -469,5 +477,27 @@ function _(_) {
         }),
     ],
   });
+  return _
+    ? (0, _.jsx)(`a`, {
+        className: _,
+        href: _,
+        children: _,
+      })
+    : (0, _.jsx)(`div`, {
+        className: _,
+        onClick: _,
+        children: _,
+      });
 }
-export { _ as default };
+export {
+  _ as ConfirmDialog,
+  _ as CreatorHomeLinkButton,
+  _ as EventsDashboardLink,
+  _ as GetCloneURL,
+  _ as GetCreateCreatorHomeEventURL,
+  _ as GetCreatorHomePreviewURL,
+  _ as PublishButton,
+  _ as default,
+  _ as useDeleteCreatorHomeMutation,
+  _ as useDraftAndHiddenCreatorHomeEvents,
+};

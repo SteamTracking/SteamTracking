@@ -4,15 +4,15 @@
 import { o as e, r as t } from "./chunk~f025431ab0.js";
 import { It as n, c as r, dt as i } from "./chunk~01cfc309bf.js";
 import {
-  Fc as a,
-  Gx as o,
-  Jb as s,
-  Zb as c,
-  cb as l,
-  cr as u,
-  iS as d,
-  pr as f,
-  us as p,
+  Mc as a,
+  Vx as o,
+  Wb as s,
+  cs as c,
+  eS as l,
+  fr as u,
+  qb as d,
+  sb as f,
+  sr as p,
 } from "./main.js";
 var m = e(n()),
   h = t({
@@ -437,7 +437,7 @@ var m = e(n()),
                       (0, G.jsx)(`div`, {
                         className: `-e4w8MaVU8k-`,
                         onClick: this.OnEditLink,
-                        children: (0, G.jsx)(p, {}),
+                        children: (0, G.jsx)(c, {}),
                       }),
                     (0, G.jsxs)(`div`, {
                       className: U,
@@ -479,36 +479,36 @@ var m = e(n()),
               (0, G.jsxs)(`div`, {
                 className: `_1Be3592R7Ao-`,
                 children: [
-                  (0, G.jsx)(u, {
+                  (0, G.jsx)(p, {
                     className: void 0,
                     type: `text`,
                     name: `link_url`,
                     value: this.state.text_link_url,
-                    label: l(`#SteamTV_LinkURL`),
+                    label: f(`#SteamTV_LinkURL`),
                     placeholder: `https://www.example.com`,
                     onChange: this.OnSetLinkURLChange,
                     mustBeURL: !0,
                   }),
-                  (0, G.jsx)(u, {
+                  (0, G.jsx)(p, {
                     className: void 0,
                     type: `text`,
                     name: `link_description`,
                     value: this.state.text_link_description,
-                    label: l(`#SteamTV_LinkDescription`),
-                    placeholder: l(`#SteamTV_LinkDescription_Placeholder`),
+                    label: f(`#SteamTV_LinkDescription`),
+                    placeholder: f(`#SteamTV_LinkDescription_Placeholder`),
                     onChange: this.OnSetLinkDescriptionChange,
                   }),
                   (0, G.jsxs)(`div`, {
                     className: `fzB9IY83oAQ-`,
                     children: [
-                      (0, G.jsxs)(f, {
+                      (0, G.jsxs)(u, {
                         disabled: !this.state.valid_link,
                         onClick: this.OnSaveLink,
-                        children: [` `, l(`#Button_OK`), ` `],
+                        children: [` `, f(`#Button_OK`), ` `],
                       }),
-                      (0, G.jsxs)(f, {
+                      (0, G.jsxs)(u, {
                         onClick: this.OnEditLink,
-                        children: [` `, l(`#Button_Cancel`)],
+                        children: [` `, f(`#Button_Cancel`)],
                       }),
                     ],
                   }),
@@ -519,14 +519,14 @@ var m = e(n()),
       );
     }
   };
-(c([d], K.prototype, `LinkRegionBoxRef`, null),
-  c([d], K.prototype, `OnMouseDown`, null),
-  c([d], K.prototype, `OnMouseMove`, null),
-  c([d], K.prototype, `OnMouseUp`, null),
-  c([d], K.prototype, `HandleDelete`, null),
-  c([d], K.prototype, `OnSetLinkURLChange`, null),
-  c([d], K.prototype, `OnSetLinkDescriptionChange`, null),
-  c([d], K.prototype, `OnSaveLink`, null),
-  c([d], K.prototype, `OnEditLink`, null),
-  (K = c([r], K)));
+(d([l], K.prototype, `LinkRegionBoxRef`, null),
+  d([l], K.prototype, `OnMouseDown`, null),
+  d([l], K.prototype, `OnMouseMove`, null),
+  d([l], K.prototype, `OnMouseUp`, null),
+  d([l], K.prototype, `HandleDelete`, null),
+  d([l], K.prototype, `OnSetLinkURLChange`, null),
+  d([l], K.prototype, `OnSetLinkDescriptionChange`, null),
+  d([l], K.prototype, `OnSaveLink`, null),
+  d([l], K.prototype, `OnEditLink`, null),
+  (K = d([r], K)));
 export { K as t };

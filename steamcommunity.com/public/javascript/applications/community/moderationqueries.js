@@ -1,7 +1,7 @@
 /**** (c) Valve Corporation. Use is governed by the terms of the Steam Subscriber Agreement http://store.steampowered.com/subscriber_agreement/.
  ****/
 
-import { K as e, ot as t, q as n } from "./chunk~01cfc309bf.js";
+import { J as e, Y as t, ct as n } from "./chunk~01cfc309bf.js";
 import {
   c as r,
   d as i,
@@ -22,9 +22,9 @@ import {
   N as _,
   P as v,
   S as y,
-  Ym as b,
-  _h as x,
-  j as S,
+  Zm as b,
+  j as x,
+  yh as S,
 } from "./main.js";
 var C = `get_reported_content`,
   w = `get_reported_content_by_id`,
@@ -44,7 +44,7 @@ function A(e, t) {
     queryKey: E(t),
     enabled: v(t),
     queryFn: async () => {
-      let n = x.Init(o);
+      let n = S.Init(o);
       n.Body().set_coordinates(c.fromObject(t));
       let r = await a.GetReportedContent(e, n);
       if (!r.BSuccess())
@@ -54,8 +54,8 @@ function A(e, t) {
   };
 }
 function j(e) {
-  let t = b();
-  return n(A(t, e));
+  let n = b();
+  return t(A(n, e));
 }
 function M(e) {
   return { subject_type: 3, published_file_id: e };
@@ -68,7 +68,7 @@ function P(e, t, n = !1) {
     queryKey: [...D(t), n],
     enabled: !!t,
     queryFn: async () => {
-      let r = x.Init(f);
+      let r = S.Init(f);
       (r.Body().set_reported_content_id(t),
         n && r.Body().set_include_reporter_account_status(!0));
       let i = await a.GetReportedContentByID(e, r);
@@ -80,16 +80,16 @@ function P(e, t, n = !1) {
     },
   };
 }
-function F(e, t = !1) {
+function F(e, n = !1) {
   let r = b();
-  return n(P(r, e, t));
+  return t(P(r, e, n));
 }
 function I(e, t) {
   return {
     queryKey: O(t),
     queryFn: async () => {
       if (!t) return;
-      let n = x.Init(l);
+      let n = S.Init(l);
       return (
         n.Body().set_reported_content_id(t),
         (await a.GetAuditLogByID(e, n)).Body().toObject()
@@ -98,26 +98,26 @@ function I(e, t) {
   };
 }
 function L(e) {
-  let t = b();
-  return n(I(t, e));
+  let n = b();
+  return t(I(n, e));
 }
-function R(n) {
+function R(t) {
   let r = b(),
-    i = t();
+    i = n();
   return e({
     mutationFn: async (e) => {
-      let t = x.Init(m);
-      (t.Body().set_reported_content_id(n),
-        t.Body().set_new_level(e.eNewLevel),
-        e.eReason && t.Body().set_reason(e.eReason),
-        e.strNote && t.Body().set_note(e.strNote));
-      let i = await a.EscalateSubjectByID(r, t);
+      let n = S.Init(m);
+      (n.Body().set_reported_content_id(t),
+        n.Body().set_new_level(e.eNewLevel),
+        e.eReason && n.Body().set_reason(e.eReason),
+        e.strNote && n.Body().set_note(e.strNote));
+      let i = await a.EscalateSubjectByID(r, n);
       if (i.GetEResult() !== 1)
         throw Error(`Failed to escalate subject: ${i.GetEMsg()}`);
     },
     onSuccess: async () => {
       await Promise.all([
-        k(i, n),
+        k(i, t),
         i.invalidateQueries({ queryKey: [`get_claimed`] }),
         i.invalidateQueries({ queryKey: [`get_subject_overview`] }),
       ]);
@@ -125,13 +125,13 @@ function R(n) {
   });
 }
 function z() {
-  let n = b(),
-    r = t();
+  let t = b(),
+    r = n();
   return e({
     mutationFn: async (e) => {
-      let t = x.Init(s);
-      t.Body().set_reported_content_id(e.reportedContentID);
-      let r = await a.SustainModerationByID(n, t);
+      let n = S.Init(s);
+      n.Body().set_reported_content_id(e.reportedContentID);
+      let r = await a.SustainModerationByID(t, n);
       if (!r.BSuccess()) throw Error(`EResult ` + r.GetEResult());
     },
     onSuccess: async (e, t) => {
@@ -140,57 +140,57 @@ function z() {
     },
   });
 }
-function B(n) {
-  let i = t(),
+function B(t) {
+  let i = n(),
     o = b();
   return e({
-    mutationKey: [`release_subject`, ...n],
+    mutationKey: [`release_subject`, ...t],
     mutationFn: async () => {
-      let e = x.Init(r);
-      for (let t of n) {
-        let n = new d();
-        (n.set_reported_content_id(t), e.Body().add_subjects_to_release(n));
+      let e = S.Init(r);
+      for (let n of t) {
+        let t = new d();
+        (t.set_reported_content_id(n), e.Body().add_subjects_to_release(t));
       }
-      let t = await a.ReleaseSubjects(o, e);
-      if (!t.BSuccess()) throw Error(`EResult ` + t.GetEResult());
+      let n = await a.ReleaseSubjects(o, e);
+      if (!n.BSuccess()) throw Error(`EResult ` + n.GetEResult());
     },
     onSuccess: async () => {
       await Promise.all([
         i.invalidateQueries({ queryKey: [`get_claimed`] }),
         i.invalidateQueries({ queryKey: [`get_subject_overview`] }),
-        ...n.map((e) => k(i, e)),
+        ...t.map((e) => k(i, e)),
       ]);
     },
   });
 }
-function V(n, r) {
+function V(t, r) {
   let i = b(),
-    o = t();
+    o = n();
   return e({
     mutationFn: async () => {
-      let e = x.Init(p);
-      (e.Body().set_reported_content_id(n), e.Body().set_details(r));
-      let t = await a.OwnerDisputeModeration(i, e);
-      if (!t.BSuccess()) throw Error(`EResult ` + t.GetEResult());
+      let e = S.Init(p);
+      (e.Body().set_reported_content_id(t), e.Body().set_details(r));
+      let n = await a.OwnerDisputeModeration(i, e);
+      if (!n.BSuccess()) throw Error(`EResult ` + n.GetEResult());
     },
     onSuccess: async () => {
-      await k(o, n);
+      await k(o, t);
     },
   });
 }
-function H(n, r) {
-  let o = t(),
+function H(t, r) {
+  let o = n(),
     s = b();
   return e({
     mutationFn: async () => {
-      let e = x.Init(i);
-      (e.Body().set_reported_content_id(n),
+      let e = S.Init(i);
+      (e.Body().set_reported_content_id(t),
         e.Body().set_owner_dispute_details(r));
-      let t = await a.UpdateSubjectByID(s, e);
-      if (!t.BSuccess()) throw Error(`EResult ` + t.GetEResult());
+      let n = await a.UpdateSubjectByID(s, e);
+      if (!n.BSuccess()) throw Error(`EResult ` + n.GetEResult());
     },
     onSuccess: async () => {
-      await k(o, n);
+      await k(o, t);
     },
   });
 }
@@ -198,7 +198,7 @@ function U(e, t) {
   return {
     queryKey: [`reporterstats`, t],
     queryFn: async () => {
-      let n = x.Init(u);
+      let n = S.Init(u);
       n.Body().set_steamid(t);
       let r = await a.GetReporterStats(e, n);
       if (!r.BSuccess()) throw Error(`EResult ` + r.GetEResult());
@@ -207,27 +207,27 @@ function U(e, t) {
   };
 }
 function W(e) {
-  let t = b();
-  return n(U(t, e));
+  let n = b();
+  return t(U(n, e));
 }
-function G(n, r, i) {
+function G(t, r, i) {
   let a = b(),
-    o = t();
+    o = n();
   return e({
     mutationFn: async (e) => {
-      let t = x.Init(h);
-      (t.Body().set_steamid(n),
-        t.Body().set_comment_thread_id(r),
-        t.Body().set_gidcomment(i),
-        t.Body().set_reason(e.reason),
-        t.Body().set_note(e.message));
-      for (let n of e.sanctions) {
-        let e = new S();
-        (e.set_sanction(n.sanction),
-          n.days && e.set_days(n.days),
-          t.Body().add_sanctions(e));
+      let n = S.Init(h);
+      (n.Body().set_steamid(t),
+        n.Body().set_comment_thread_id(r),
+        n.Body().set_gidcomment(i),
+        n.Body().set_reason(e.reason),
+        n.Body().set_note(e.message));
+      for (let t of e.sanctions) {
+        let e = new x();
+        (e.set_sanction(t.sanction),
+          t.days && e.set_days(t.days),
+          n.Body().add_sanctions(e));
       }
-      let o = await _.SanctionComment(a, t);
+      let o = await _.SanctionComment(a, n);
       if (!o.BSuccess())
         throw Error(
           `SanctionComment failed. EResult: ${o.GetEResult()} (${o.GetErrorMessage()})`,
@@ -238,13 +238,13 @@ function G(n, r, i) {
     },
   });
 }
-function K(n, r, i) {
+function K(t, r, i) {
   let a = b(),
-    o = t();
+    o = n();
   return e({
     mutationFn: async () => {
-      let e = x.Init(y);
-      (e.Body().set_steamid(n),
+      let e = S.Init(y);
+      (e.Body().set_steamid(t),
         e.Body().set_comment_thread_id(r),
         e.Body().set_gidcomment(i),
         e.Body().set_report_action(1),

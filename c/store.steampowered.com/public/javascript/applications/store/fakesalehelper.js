@@ -1,4 +1,4 @@
-import { _, _, _, _ } from "./chunk~f57d770d64.js";
+import { _, _ } from "./chunk~f57d770d64.js";
 import { _, _ } from "./main.js";
 function _(_, _, _, _) {
   let _ = new _();
@@ -26,42 +26,5 @@ function _(_, _) {
     section_type: _,
     localized_label: [],
     default_label: _,
-  };
-}
-var _ = `socialcontent_`;
-function _() {
-  return {
-    platforms: [
-      {
-        label: _.Steam,
-        checked: !0,
-      },
-      {
-        label: _.Facebook,
-        checked: !0,
-      },
-      {
-        label: _.Twitter,
-        checked: !0,
-      },
-      {
-        label: _.Reddit,
-        checked: !0,
-      },
-    ],
-    doorsEnabled: !1,
-    content_options: [
-      {
-        unique_id: _ + Math.floor(Math.random() * 1e6),
-        door: void 0,
-        twitter_card: _.SummaryLargeImage,
-        localized_option_fields: {
-          localized_header: [],
-          title: [],
-          description: [],
-          image: [],
-        },
-      },
-    ],
   };
 }

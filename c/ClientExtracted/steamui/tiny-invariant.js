@@ -51,10 +51,10 @@ import {
   _,
   _,
   _,
-} from "./chunk~fac4c69429.js?contenthash=6PIMSVfL";
+} from "./chunk~fac4c69429.js?contenthash=Cwp7tNin";
 import { _ } from "./chunk~9302435e81.js?contenthash=DpC9ZrAj";
 import "./chunk~6efc40bd45.js?contenthash=BD8MmAIt";
-import { _, _, _, _ } from "./library.js?contenthash=BB-VKQKg";
+import { _, _, _, _ } from "./library.js?contenthash=D-hiFXAo";
 var _ = _(_());
 function _(_, _) {
   if (_(_, _)) return !0;
@@ -5818,6 +5818,14 @@ var _ = (function (_) {
       (_[(_.GAMEPAD_ANALOG_RIGHT_KEYBOARD_CURSOR = 49)] =
         `GAMEPAD_ANALOG_RIGHT_KEYBOARD_CURSOR`),
       (_[(_.GAMEPAD_ANALOG_LAST = 50)] = `GAMEPAD_ANALOG_LAST`),
+      _
+    );
+  })({}),
+  _ = (function (_) {
+    return (
+      (_[(_.Unknown = 0)] = `Unknown`),
+      (_[(_.Steam = 1)] = `Steam`),
+      (_[(_.System = 2)] = `System`),
       _
     );
   })({}),

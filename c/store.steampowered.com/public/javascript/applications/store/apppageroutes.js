@@ -16,6 +16,8 @@ const __vite__mapDeps = (
       "./chunk~4eed35ad1f.js",
       "../../../css/applications/store/chunk~0c0e8c89c4.css",
       "./chunk~8c66e1c7a5.js",
+      "./chunk~7b4b9eb713.js",
+      "./chunk~b7c2818157.js",
       "./chunk~4c13037b22.js",
       "./chunk~8681f5c764.js",
       "./chunk~2f085f1384.js",
@@ -27,8 +29,6 @@ const __vite__mapDeps = (
       "./chunk~593a6b8ddc.js",
       "./chunk~2f8c67b4de.js",
       "../../../css/applications/store/chunk~bc10934db3.css",
-      "./chunk~7b4b9eb713.js",
-      "./chunk~b7c2818157.js",
       "./chunk~0278ae6236.js",
       "./chunk~90b9831ad2.js",
       "../../../css/applications/store/chunk~0e41f12ba5.css",
@@ -60,6 +60,7 @@ const __vite__mapDeps = (
       "./chunk~673650a653.js",
       "./chunk~a19d1add1e.js",
       "./chunk~6cf3fe3e07.js",
+      "./chunk~a393b9c0b6.js",
       "../../../css/applications/store/chunk~3a19a61cd4.css",
       "./chunk~466a63c735.js",
       "./chunk~0111fcd096.js",
@@ -116,7 +117,7 @@ const __vite__mapDeps = (
       "../../../css/applications/store/chunk~ea6751f6d0.css",
       "../../../css/applications/store/chunk~f852ef005f.css",
       "./chunk~379edc388d.js",
-      "../../../css/applications/store/chunk~bbf4f5dc0e2.css",
+      "../../../css/applications/store/chunk~bbf4f5dc0e.css",
       "../../../css/applications/store/chunk~60675c9a27.css",
       "./chunk~432f9c68b6.js",
       "./chunk~7401689b78.js",
@@ -134,8 +135,7 @@ const __vite__mapDeps = (
       "./chunk~85f65a382b.js",
       "./chunk~7cbe6011f7.js",
       "./chunk~2e8feda0b1.js",
-      "../../../css/applications/store/chunk~21fdd7c699.css",
-      "./chunk~383ae316bd.js",
+      "../../../css/applications/store/chunk~21fdd7c6992.css",
       "./chunk~eee3bbd4cd.js",
       "./chunk~874b4cd3a1.js",
       "../../../css/applications/store/chunk~12e15c8243.css",
@@ -201,9 +201,11 @@ import {
   _,
   _,
   _,
-} from "./chunk~2185942436.js";
+  _,
+} from "./chunk~3135e25ddf.js";
 import { _, _, _, _, _, _, _ } from "./chunk~4eed35ad1f.js";
 import { _ } from "./chunk~8c66e1c7a5.js";
+import { _ } from "./chunk~7b4b9eb713.js";
 import { _, _, _, _, _, _, _, _, _, _ } from "./chunk~cf3721cc1c.js";
 import { _, _ } from "./chunk~4c13037b22.js";
 import { _, _, _ } from "./chunk~673650a653.js";
@@ -215,9 +217,7 @@ import { _, _ } from "./chunk~cfd048ddd7.js";
 import { _ } from "./chunk~7e995db925.js";
 import "./chunk~19394a4118.js";
 import { _, _ } from "./chunk~8681f5c764.js";
-import { _ } from "./chunk~3135e25ddf.js";
 import { _, _, _, _, _, _ } from "./chunk~a19d1add1e.js";
-import { _ } from "./chunk~7b4b9eb713.js";
 import { _ } from "./chunk~0111fcd096.js";
 import { _, _, _, _, _ } from "./chunk~4180b1a25d.js";
 import {
@@ -247,9 +247,6 @@ import { _ } from "./chunk~5e5f1b9ccf.js";
 import { _, _, _, _, _, _ } from "./chunk~21654e981a.js";
 import { _, _ } from "./chunk~fc8a9e4879.js";
 import {
-  _,
-  _,
-  _,
   _,
   _,
   _,
@@ -496,54 +493,7 @@ var _ = `WKhffzvaq2A-`;
 function _() {
   return _;
 }
-var _ = _({
-    Separator: () => _,
-    "Size-1": () => _,
-    "Size-2": () => _,
-    "Size-3": () => _,
-    "Size-4": () => _,
-    default: () => _,
-  }),
-  _ = `vNNhEahPBA0-`,
-  _ = `cG3Bl0aMLsI-`,
-  _ = `sTGfTmWlAtM-`,
-  _ = `SaUen44WwpY-`,
-  _ = `KZc7C2EnUyw-`,
-  _ = {
-    Separator: _,
-    "Size-1": `cG3Bl0aMLsI-`,
-    "Size-2": `sTGfTmWlAtM-`,
-    "Size-3": `SaUen44WwpY-`,
-    "Size-4": `KZc7C2EnUyw-`,
-  },
-  _ = _();
-function _(_) {
-  let { orientation: _ = `horizontal`, size: _ = `1`, ..._ } = _;
-  return (0, _.jsx)(`div`, {
-    role: `separator`,
-    "aria-orientation": _,
-    ..._(
-      {
-        ..._,
-        size: _,
-        className: _,
-      },
-      _,
-    ),
-  });
-}
-var _ = [
-    ..._,
-    {
-      prop: `size`,
-      className: (_) => _[`Size-${_}`],
-      responsive: !0,
-    },
-    {
-      prop: `color`,
-      cssProperty: (_) => [`--separator-color`, _(_)],
-    },
-  ],
+var _ = _(),
   _ = (_) =>
     (0, _.jsx)(_, {
       icon: !0,
@@ -658,6 +608,7 @@ var _ = 500;
 function _(_) {
   let {
       strClassName: _,
+      strHeaderClassName: _,
       rgEvents: _,
       fnEventShowModal: _,
       elPostRowElement: _,
@@ -687,6 +638,7 @@ function _(_) {
                 children: (0, _.jsxs)(_, {
                   children: [
                     (0, _.jsxs)(`h2`, {
+                      className: _,
                       children: [
                         _.Localize(`#EventBrowse_RecentEvents`),
                         !_ &&
@@ -1032,10 +984,10 @@ function _(_) {
   );
 }
 function _(_) {
-  let { text: _, languageOverride: _, bBypassLinkFilter: _ } = _,
+  let { text: _, languageOverride: _, bBypassLinkFilter: _, className: _ } = _,
     [_] = (0, _.useState)(new _(_(_), _, _ || 0));
   return (0, _.jsx)(`div`, {
-    className: _,
+    className: _(_, _),
     children: _.ParseBBCode(_, {}, !0),
   });
 }
@@ -9780,6 +9732,7 @@ var _ = `SmjknELvUJc-`,
   _ = `mFXN9RHFnFg-`,
   _ = `_4oRcyz2NLmA-`,
   _ = `_8V9fwX5AIOQ-`,
+  _ = `eyp3cr59EVQ-`,
   _ = `r5OVdMU7fys-`,
   _ = {
     1: `date_full`,
@@ -9966,6 +9919,7 @@ function _(_) {
               _.Localize(`#AppPage_EarlyAccess_Quote`),
               (0, _.jsx)(_, {
                 text: _,
+                className: _,
               }),
             ),
           }),
@@ -10502,7 +10456,7 @@ function _(_) {
   return (0, _.jsxs)(_, {
     direction: `column`,
     paddingX: `5`,
-    paddingY: `3`,
+    paddingY: `4`,
     background: `greyneutral-2 80%`,
     children: [
       _ &&
@@ -17809,6 +17763,8 @@ function _() {
   return _ == 0 || _ >= _;
 }
 var _ = `_2GB3qMfl4Ks-`,
+  _ = `tckfqK5z-Ds-`,
+  _ = `vNwsitESdvw-`,
   _ = `6862-8119-C23E-EA7B`,
   _ = 8e3,
   _ = _.filter((_) => _ != `sc_schinese` && _ != `arabic`);
@@ -17855,8 +17811,8 @@ function _(_) {
     children: (0, _.jsxs)(_, {
       direction: `column`,
       gap: `3`,
-      padding: `4`,
-      borderColor: `greyneutral-9 50%`,
+      paddingX: `5`,
+      paddingY: `4`,
       children: [
         (0, _.jsx)(_, {
           strAppName: _,
@@ -17880,6 +17836,7 @@ function _(_) {
               navProps: {
                 preferredFocus: !0,
               },
+              className: _,
               children: [
                 (!!_ || !!_) &&
                   (0, _.jsx)(_, {
@@ -17891,13 +17848,8 @@ function _(_) {
                   value: _.review ?? ``,
                   onTextChange: _,
                   placeholder: _.Localize(`#AppPage_WriteReview_Placeholder`),
-                  rows: 4,
+                  rows: 6,
                   maxLength: _,
-                }),
-                (0, _.jsx)(_, {
-                  review: _,
-                  bFreeApp: !!_.is_free,
-                  UpdateForm: _,
                 }),
                 (0, _.jsx)(_, {
                   bVotedUp: _.voted_up,
@@ -17908,6 +17860,11 @@ function _(_) {
                   OnSubmit: _,
                 }),
               ],
+            }),
+            (0, _.jsx)(_, {
+              review: _,
+              bFreeApp: !!_.is_free,
+              UpdateForm: _,
             }),
           ],
         }),
@@ -17950,8 +17907,6 @@ function _(_) {
 }
 function _(_) {
   let { review: _, bFreeApp: _, UpdateForm: _ } = _,
-    [_, _] = _.useState(!1),
-    _ = _.useCallback(() => _((_) => !_), []),
     _ = _.useCallback(
       (_) =>
         _({
@@ -17996,109 +17951,79 @@ function _(_) {
       label: _(_),
       data: _,
     }));
-  return (0, _.jsxs)(_.Fragment, {
+  return (0, _.jsxs)(_, {
+    direction: `column`,
+    gap: `3`,
+    flexBasis: `35%`,
+    flexShrink: `0`,
+    className: _,
     children: [
-      (0, _.jsx)(_, {
-        variant: `basic`,
-        color: `greyneutral`,
-        width: `100%`,
-        focusable: !0,
-        onClick: _,
-        children: (0, _.jsxs)(_, {
-          justify: `between`,
-          align: `center`,
-          width: `100%`,
+      (0, _.jsxs)(_, {
+        direction: `column`,
+        gap: `1`,
+        children: [
+          (0, _.jsx)(_, {
+            size: `2`,
+            color: `greyneutral-11`,
+            children: _,
+          }),
+          _.is_limited
+            ? (0, _.jsx)(_, {
+                size: `3`,
+                color: `greyneutral-11`,
+                children: _.Localize(`#AppPage_WriteReview_VisibilityLimited`),
+              })
+            : (0, _.jsx)(_, {
+                controlled: !0,
+                rgOptions: _,
+                selectedOption: !!_.is_public,
+                onChange: _,
+                menuLabel: _,
+              }),
+        ],
+      }),
+      !_(_.EREALM) &&
+        (0, _.jsxs)(_, {
+          direction: `column`,
+          gap: `1`,
           children: [
-            _.Localize(`#AppPage_WriteReview_Settings`),
             (0, _.jsx)(_, {
-              direction: _ ? `up` : `down`,
+              size: `2`,
+              color: `greyneutral-11`,
+              children: _,
+            }),
+            (0, _.jsx)(_, {
+              controlled: !0,
+              rgOptions: _,
+              selectedOption: _.language,
+              onChange: _,
+              menuLabel: _,
+              strDefaultLabel: _(_.language ?? ``),
             }),
           ],
         }),
+      (0, _.jsx)(_, {
+        align: `start`,
+        checked: !_.comments_disabled,
+        onChange: _,
+        children: (0, _.jsx)(_, {
+          size: `3`,
+          children: _.Localize(`#AppPage_WriteReview_AllowComments`),
+        }),
       }),
-      _ &&
-        (0, _.jsxs)(_, {
-          direction: `column`,
-          gap: `2`,
-          children: [
-            (0, _.jsxs)(_, {
-              justify: `between`,
-              align: `center`,
-              gap: `2`,
-              children: [
-                (0, _.jsx)(_, {
-                  size: `3`,
-                  children: _,
-                }),
-                _.is_limited
-                  ? (0, _.jsx)(_, {
-                      size: `3`,
-                      color: `greyneutral-11`,
-                      children: _.Localize(
-                        `#AppPage_WriteReview_VisibilityLimited`,
-                      ),
-                    })
-                  : (0, _.jsx)(_, {
-                      width: `50%`,
-                      children: (0, _.jsx)(_, {
-                        controlled: !0,
-                        rgOptions: _,
-                        selectedOption: !!_.is_public,
-                        onChange: _,
-                        menuLabel: _,
-                      }),
-                    }),
-              ],
-            }),
-            !_(_.EREALM) &&
-              (0, _.jsxs)(_, {
-                justify: `between`,
-                align: `center`,
-                gap: `2`,
-                children: [
-                  (0, _.jsx)(_, {
-                    size: `3`,
-                    children: _,
-                  }),
-                  (0, _.jsx)(_, {
-                    width: `50%`,
-                    children: (0, _.jsx)(_, {
-                      controlled: !0,
-                      rgOptions: _,
-                      selectedOption: _.language,
-                      onChange: _,
-                      menuLabel: _,
-                      strDefaultLabel: _(_.language ?? ``),
-                    }),
-                  }),
-                ],
-              }),
-            (0, _.jsx)(_, {
-              checked: !_.comments_disabled,
-              onChange: _,
-              children: (0, _.jsx)(_, {
-                size: `3`,
-                children: _.Localize(`#AppPage_WriteReview_AllowComments`),
-              }),
-            }),
-            (0, _.jsx)(_, {
-              strSavedHardwareID: _.saved_hardware_id,
-              UpdateForm: _,
-            }),
-            !_ &&
-              (0, _.jsx)(_, {
-                checked: !!_.received_compensation,
-                onChange: _,
-                children: (0, _.jsx)(_, {
-                  size: `3`,
-                  children: _.Localize(`#AppPage_WriteReview_ReceivedFree`),
-                }),
-              }),
-            (0, _.jsx)(_, {
-              color: `greyneutral-9 50%`,
-              size: `4`,
-            }),
-          ],
+      (0, _.jsx)(_, {
+        strSavedHardwareID: _.saved_hardware_id,
+        UpdateForm: _,
+      }),
+      !_ &&
+        (0, _.jsx)(_, {
+          align: `start`,
+          checked: !!_.received_compensation,
+          onChange: _,
+          children: (0, _.jsx)(_, {
+            size: `3`,
+            children: _.Localize(`#AppPage_WriteReview_ReceivedFree`),
+          }),
         }),
     ],
   });
@@ -18142,6 +18067,7 @@ function _(_) {
   return (0, _.jsxs)(_.Fragment, {
     children: [
       (0, _.jsx)(_, {
+        align: `start`,
         checked: _,
         onChange: _,
         children: (0, _.jsx)(_, {
@@ -18153,27 +18079,24 @@ function _(_) {
         (0, _.jsxs)(_.Fragment, {
           children: [
             (0, _.jsxs)(_, {
-              justify: `between`,
-              align: `center`,
-              gap: `2`,
+              direction: `column`,
+              gap: `1`,
               children: [
                 (0, _.jsx)(_, {
-                  size: `3`,
+                  size: `2`,
+                  color: `greyneutral-11`,
                   children: _,
                 }),
                 (0, _.jsx)(_, {
-                  width: `50%`,
-                  children: (0, _.jsx)(_, {
-                    controlled: !0,
-                    disabled: !_.length,
-                    rgOptions: _,
-                    selectedOption: _,
-                    onChange: _,
-                    menuLabel: _,
-                    strDefaultLabel: _
-                      ? _.Localize(`#Loading`)
-                      : _.Localize(`#AppPage_WriteReview_PCSpecsNone`),
-                  }),
+                  controlled: !0,
+                  disabled: !_.length,
+                  rgOptions: _,
+                  selectedOption: _,
+                  onChange: _,
+                  menuLabel: _,
+                  strDefaultLabel: _
+                    ? _.Localize(`#Loading`)
+                    : _.Localize(`#AppPage_WriteReview_PCSpecsNone`),
                 }),
               ],
             }),
@@ -18223,7 +18146,7 @@ function _(_) {
         gap: `2`,
         children: [
           (0, _.jsx)(_, {
-            size: `4`,
+            size: `3`,
             children: _.Localize(
               _.GetAppTypeLocKey(`#AppPage_WriteReview_Recommend`, _),
             ),
@@ -18246,7 +18169,6 @@ function _(_) {
         ],
       }),
       (0, _.jsx)(_, {
-        justify: `end`,
         children: (0, _.jsx)(_, {
           focusable: !0,
           color: `blue`,
@@ -18276,7 +18198,7 @@ function _(_) {
           className: _(_, !_ && `-QoCTiqpxhg-`),
         }),
         (0, _.jsx)(_, {
-          size: `4`,
+          size: `3`,
           contrast: `title`,
           children: _.Localize(
             _
@@ -18337,8 +18259,6 @@ function _(_) {
   return _
     ? (0, _.jsx)(_, {
         direction: `column`,
-        paddingX: `5`,
-        paddingY: `3`,
         background: `greyneutral-2 80%`,
         children:
           _ && !_
@@ -19326,12 +19246,12 @@ var _ = _({
     _(
       () => import(`./chunk~1e9bb01655.js`),
       __vite__mapDeps([
-        42, 1, 2, 10, 5, 6, 7, 8, 9, 11, 13, 43, 44, 45, 46, 47, 48, 49, 26, 17,
-        21, 50, 51, 3, 4, 12, 14, 15, 16, 18, 19, 20, 22, 23, 24, 25, 27, 28,
+        42, 1, 2, 10, 5, 6, 7, 8, 9, 11, 15, 43, 44, 45, 46, 47, 48, 49, 26, 19,
+        23, 50, 51, 3, 4, 12, 13, 14, 16, 17, 18, 20, 21, 22, 24, 25, 27, 28,
         29, 30, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67,
-        68, 69, 33, 34, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83,
+        68, 69, 70, 33, 34, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83,
         84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100,
-        101, 102,
+        101, 102, 103,
       ]),
       import.meta.url,
     ),
@@ -19348,12 +19268,12 @@ var _ = _({
           };
         },
         __vite__mapDeps([
-          42, 1, 2, 10, 5, 6, 7, 8, 9, 11, 13, 43, 44, 45, 46, 47, 48, 49, 26,
-          17, 21, 50, 51, 3, 4, 12, 14, 15, 16, 18, 19, 20, 22, 23, 24, 25, 27,
+          42, 1, 2, 10, 5, 6, 7, 8, 9, 11, 15, 43, 44, 45, 46, 47, 48, 49, 26,
+          19, 23, 50, 51, 3, 4, 12, 13, 14, 16, 17, 18, 20, 21, 22, 24, 25, 27,
           28, 29, 30, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65,
-          66, 67, 68, 69, 33, 34, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80,
+          66, 67, 68, 69, 70, 33, 34, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80,
           81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97,
-          98, 99, 100, 101, 102,
+          98, 99, 100, 101, 102, 103,
         ]),
         import.meta.url,
       )
@@ -19363,10 +19283,10 @@ var _ = _({
     _(
       () => import(`./chunk~60675c9a27.js`),
       __vite__mapDeps([
-        103, 1, 2, 104, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
-        19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 69, 64, 65, 66, 33, 34,
-        70, 67, 68, 71, 72, 81, 82, 83, 105, 106, 107, 108, 79, 76, 77, 78, 80,
-        86, 73, 74, 109, 96, 110, 94, 75, 95, 111, 112, 113, 114,
+        104, 1, 2, 105, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 70, 65, 66, 67, 33, 34,
+        71, 68, 69, 72, 73, 57, 82, 83, 84, 106, 107, 108, 109, 80, 77, 78, 79,
+        81, 87, 74, 75, 110, 97, 111, 95, 76, 96, 112, 113, 114, 115,
       ]),
       import.meta.url,
     ),
@@ -19374,7 +19294,7 @@ var _ = _({
   _ = _.lazy(() =>
     _(
       () => import(`./chunk~432f9c68b6.js`),
-      __vite__mapDeps([115, 1, 2, 18, 8, 9, 116, 6, 117, 118]),
+      __vite__mapDeps([116, 1, 2, 20, 8, 9, 117, 6, 118, 119]),
       import.meta.url,
     ),
   ),
@@ -19382,11 +19302,11 @@ var _ = _({
     _(
       () => import(`./chunk~404eafa76f.js`),
       __vite__mapDeps([
-        119, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19,
-        20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 120, 64, 65, 66, 69, 33, 34,
-        70, 67, 68, 71, 72, 55, 56, 57, 82, 86, 90, 91, 47, 121, 122, 123, 124,
-        125, 126, 77, 127, 59, 58, 48, 49, 128, 129, 130, 131, 132, 133, 134,
-        135, 94, 73, 74, 75, 95, 136, 137,
+        120, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19,
+        20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 121, 65, 66, 67, 70, 33, 34,
+        71, 68, 69, 72, 73, 55, 56, 57, 58, 83, 87, 91, 92, 47, 122, 123, 124,
+        125, 126, 127, 78, 128, 60, 59, 48, 49, 129, 130, 131, 132, 133, 134,
+        135, 95, 74, 75, 76, 96, 136, 137,
       ]),
       import.meta.url,
     ),

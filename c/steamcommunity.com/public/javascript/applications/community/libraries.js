@@ -18202,6 +18202,17 @@ function cancelPromise(_) {
 function isFlow(_) {
   return _?.isMobXFlow === !0;
 }
+function intercept(_, _, _) {
+  return isFunction(_)
+    ? interceptProperty(_, _, _)
+    : interceptInterceptable(_, _);
+}
+function interceptInterceptable(_, _) {
+  return getAdministration$1(_).intercept_(_);
+}
+function interceptProperty(_, _, _) {
+  return getAdministration$1(_, _).intercept_(_);
+}
 function _isComputed(_, _) {
   return _ === void 0
     ? isComputedValue(_)

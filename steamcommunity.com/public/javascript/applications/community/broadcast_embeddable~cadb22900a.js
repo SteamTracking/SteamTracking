@@ -2,29 +2,29 @@
  ****/
 
 import { o as e } from "./chunk~f025431ab0.js";
-import { M as t, R as n, V as r, k as i, z as a } from "./chunk~01cfc309bf.js";
+import { B as t, M as n, U as r, V as i, k as a } from "./chunk~01cfc309bf.js";
 import {
   da as o,
   fa as s,
   l as c,
-  pa as l,
-  ua as u,
+  ma as l,
+  pa as u,
 } from "./chunk~3f4314f3b4.js";
 import { t as d } from "./chunk~10c934b72c.js";
 import { n as f } from "./chunk~0111fcd096.js";
 import {
-  Df as p,
-  Lf as m,
-  Pd as h,
-  Yf as g,
-  Zh as _,
+  $h as p,
+  Df as m,
+  Lf as h,
+  Pd as g,
+  Yf as _,
   c as v,
   kp as y,
   wp as b,
 } from "./main.js";
 var x = class e {
   constructor() {
-    n(this);
+    t(this);
   }
   m_mapBroadcasterSteamIDToEvents = new Map();
   m_mapBroadcasterSteamIDData = new Map();
@@ -42,7 +42,7 @@ var x = class e {
         o = i[2],
         s = e.GetBBCodeParam(a, `steamid`),
         c = {
-          steamID: s ? new g(s) : void 0,
+          steamID: s ? new _(s) : void 0,
           name: e.GetBBCodeParam(a, `name`),
           title: e.GetBBCodeParam(a, `title`),
           company: e.GetBBCodeParam(a, `company`),
@@ -82,7 +82,7 @@ var x = class e {
       c.QueueLoadPartnerEvent(e.clanid, e.unique_id);
     let r = n.rgCalendarItems.map((e) =>
         c.LoadPartnerEventFromClanEventGIDAndClanSteamID(
-          g.InitFromClanID(e.clanid, y.EUNIVERSE),
+          _.InitFromClanID(e.clanid, y.EUNIVERSE),
           e.unique_id,
           0,
         ),
@@ -154,9 +154,9 @@ var x = class e {
     return this.m_mapBroadcasterSteamIDData.get(e)?.m_rgAppIDs;
   }
 };
-p([a], x.prototype, `m_mapBroadcasterSteamIDData`, void 0);
+m([i], x.prototype, `m_mapBroadcasterSteamIDData`, void 0);
 var S = new x(),
-  C = e(i()),
+  C = e(a()),
   w = !1;
 function T(e) {
   return !!(e && e.thumbnail_http_address);
@@ -170,7 +170,7 @@ function E(e, t) {
 }
 var D = class e {
   constructor() {
-    n(this);
+    t(this);
   }
   static s_GlobalStore;
   m_inFlightRequests = new Map();
@@ -251,8 +251,8 @@ var D = class e {
     let t;
     return (
       (t = e.steamid
-        ? new g(e.steamid)
-        : g.InitFromAccountID(e.accountid, y.EUNIVERSE)),
+        ? new _(e.steamid)
+        : _.InitFromAccountID(e.accountid, y.EUNIVERSE)),
       y.COMMUNITY_BASE_URL + `broadcast/watch/` + t.ConvertTo64BitString()
     );
   }
@@ -294,7 +294,7 @@ var D = class e {
           t = (await C.default.get(n, { params: {}, cancelToken: e.token }))
             .data;
         } catch (e) {
-          (console.log(`LoadBIsEmbeddedBroadcastHidden: ` + m(e).strErrorMsg),
+          (console.log(`LoadBIsEmbeddedBroadcastHidden: ` + h(e).strErrorMsg),
             (t = { bHideStoreBroadcast: !1 }));
         }
       r(() => {
@@ -307,24 +307,24 @@ var D = class e {
   async SetupEmbeddableVOD(e, t) {
     ((this.m_bUseFakeData = !1),
       (this.m_streamChatStatus = `remove`),
-      _(!!e.nAppIDVOD, `SetupEmbeddableVOD requires a VOD appid`),
-      await h
+      p(!!e.nAppIDVOD, `SetupEmbeddableVOD requires a VOD appid`),
+      await g
         .Get()
         .QueueAppRequest(e.nAppIDVOD, {
           include_assets: !0,
           include_trailers: !0,
         }));
-    let n = h.Get().GetApp(e.nAppIDVOD),
-      r = new s();
+    let n = g.Get().GetApp(e.nAppIDVOD),
+      r = new u();
     ((r.accountid = 0),
       (r.nAppIDVOD = e.nAppIDVOD),
-      (r.default_selection_priority = o.k_ePrimary),
-      (r.current_selection_priority = o.k_ePrimary),
+      (r.default_selection_priority = s.k_ePrimary),
+      (r.current_selection_priority = s.k_ePrimary),
       (r.thumbnail_http_address = n?.GetAssets()?.GetHeaderURL() || ``),
       (r.title = n?.GetName() || ``));
     let i = this.GetStreams(e);
     if (
-      (_(
+      (p(
         !!i,
         `SetupEmbeddableVOD called before the streams loaded`,
         e.nAppIDVOD,
@@ -351,7 +351,7 @@ var D = class e {
       );
       return this.HandleHintLoadBroadcastResponse(e, n.data);
     } catch (e) {
-      let t = m(e);
+      let t = h(e);
       console.error(
         `HintLoadEmbeddablePreviewStreams hit error loading: ` + t.strErrorMsg,
         t,
@@ -381,7 +381,7 @@ var D = class e {
       );
       return this.HandleHintLoadBroadcastResponse(e, n.data);
     } catch (e) {
-      let t = m(e);
+      let t = h(e);
       console.error(
         `HintLoadEmbeddableStreams hit error loading: ` + t.strErrorMsg,
         t,
@@ -393,7 +393,7 @@ var D = class e {
     ((this.m_bUseFakeData = !1),
       e.bIsPreview &&
         (t?.filtered?.length > 0
-          ? (_(!!e.event, `Broadcast preview requires an event`),
+          ? (p(!!e.event, `Broadcast preview requires an event`),
             this.ExtractBroadcastPrioritiesFromPartnerEventForPreview(
               e.event,
               t.filtered,
@@ -411,9 +411,10 @@ var D = class e {
     let n = [];
     r(() => {
       t.filtered.forEach((e) => {
-        e.steamid ||= g
-          .InitFromAccountID(e.accountid, y.EUNIVERSE)
-          .ConvertTo64BitString();
+        e.steamid ||= _.InitFromAccountID(
+          e.accountid,
+          y.EUNIVERSE,
+        ).ConvertTo64BitString();
         let t = d.GetOrCreateBroadcastInfo(e.steamid),
           r = e.appid ? Number(e.appid) : 7;
         ((t.m_nAppID = r),
@@ -437,7 +438,7 @@ var D = class e {
     let n = Array.from(e.jsondata.broadcast_whitelist ?? []),
       r = Array.from(e.jsondata.broadcast_priority ?? []),
       i = new Map();
-    for (let e = 0; e < n.length && !(e >= r.length); e++) i.set(n[e], u(r[e]));
+    for (let e = 0; e < n.length && !(e >= r.length); e++) i.set(n[e], o(r[e]));
     t.forEach((e) => {
       let t = Number(e.accountid);
       i.has(t) && (e.current_selection_priority = i.get(t));
@@ -451,8 +452,8 @@ var D = class e {
         let e = {
           accountid: 0,
           thumbnail_http_address: ``,
-          default_selection_priority: o.k_eGeneral,
-          current_selection_priority: o.k_eGeneral,
+          default_selection_priority: s.k_eGeneral,
+          current_selection_priority: s.k_eGeneral,
         };
         this.m_playReadyStream.set(n, e);
       }
@@ -510,7 +511,7 @@ var D = class e {
         };
       return (await C.default.get(e, { params: n })).data;
     } catch (e) {
-      let t = m(e);
+      let t = h(e);
       console.error(`Broadcast.AttemptToPlayStream: ` + t.strErrorMsg, t);
     }
     return null;
@@ -568,17 +569,17 @@ var D = class e {
   }
   Init() {}
 };
-(p([a], D.prototype, `m_lookupStreams`, void 0),
-  p([a], D.prototype, `m_playReadyStream`, void 0),
-  p([a], D.prototype, `m_pageChatStatus`, void 0),
-  p([a], D.prototype, `m_streamChatStatus`, void 0),
-  p([a], D.prototype, `m_bUserChatExpanded`, void 0),
-  p([a], D.prototype, `m_bUserPreferenceHideBroadcastByDefault`, void 0),
-  p([a], D.prototype, `m_bCollapsed`, void 0),
-  p([t], D.prototype, `HintLoadEmbeddablePreviewStreams`, null),
-  p([t], D.prototype, `AttemptToPlayStream`, null));
+(m([i], D.prototype, `m_lookupStreams`, void 0),
+  m([i], D.prototype, `m_playReadyStream`, void 0),
+  m([i], D.prototype, `m_pageChatStatus`, void 0),
+  m([i], D.prototype, `m_streamChatStatus`, void 0),
+  m([i], D.prototype, `m_bUserChatExpanded`, void 0),
+  m([i], D.prototype, `m_bUserPreferenceHideBroadcastByDefault`, void 0),
+  m([i], D.prototype, `m_bCollapsed`, void 0),
+  m([n], D.prototype, `HintLoadEmbeddablePreviewStreams`, null),
+  m([n], D.prototype, `AttemptToPlayStream`, null));
 function O(e) {
-  return e.current_selection_priority || o.k_eGeneral;
+  return e.current_selection_priority || s.k_eGeneral;
 }
 function k(e) {
   e.sort((e, t) =>

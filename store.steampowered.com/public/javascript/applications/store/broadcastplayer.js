@@ -20,52 +20,52 @@ import { t as p } from "./chunk~874b4cd3a1.js";
 import { a as ee } from "./chunk~3720b337f3.js";
 import { o as m } from "./chunk~fc8a9e4879.js";
 import {
-  Ao as h,
-  Br as g,
-  Cs as _,
-  Fc as v,
-  Fr as te,
-  Gr as ne,
-  Gu as re,
-  Gx as y,
-  Hr as ie,
-  Jb as ae,
-  Jc as oe,
-  Oc as se,
-  PS as ce,
-  Rc as b,
+  AS as h,
+  Ar as g,
+  Bu as _,
+  Do as v,
+  Ec as y,
+  Fc as b,
+  Gc as te,
+  Hu as ne,
+  Ju as re,
+  Kx as ie,
+  Lr as ae,
+  Mc as oe,
+  Pr as se,
   Rr as x,
-  Ss as le,
-  St as ue,
-  Sx as de,
-  Uu as fe,
-  Vu as pe,
-  Wr as S,
-  Xx as me,
-  Zb as C,
-  Zu as he,
-  au as ge,
-  cb as w,
-  fb as _e,
-  fs as ve,
-  iS as T,
-  jr as ye,
-  kc as be,
-  os as E,
-  ps as D,
+  Ru as S,
+  St as ce,
+  Tc as le,
+  Ub as C,
+  Ur as w,
+  Vr as ue,
+  Vx as T,
+  Wb as de,
+  Wr as fe,
+  bs as pe,
+  db as me,
+  ds as he,
+  eS as E,
+  go as ge,
+  is as D,
+  nu as _e,
   qb as O,
-  sx as xe,
-  xs as Se,
-  yo as Ce,
-  zr as k,
+  rx as ve,
+  sb as k,
+  us as ye,
+  vs as be,
+  vx as xe,
+  ys as Se,
+  zr as A,
 } from "./main.js";
-import { i as A, n as j, r as M, t as N } from "./chunk~10c934b72c.js";
-var P = e(t()),
-  F = o(),
-  I = class extends P.Component {
+import { i as j, n as M, r as N, t as P } from "./chunk~10c934b72c.js";
+var F = e(t()),
+  I = o(),
+  L = class extends F.Component {
     m_elCanvas = null;
     m_Context = null;
-    m_schUpdate = new O();
+    m_schUpdate = new C();
     m_bSetupComplete = !1;
     componentDidMount() {
       this.props.updateRate == 0 && this.updateCanvas();
@@ -109,7 +109,7 @@ var P = e(t()),
       (o(), (this.m_bSetupComplete = !0));
     }
     render() {
-      return (0, F.jsx)(`canvas`, {
+      return (0, I.jsx)(`canvas`, {
         id: this.props.id,
         className: this.props.className,
         ref: this.BindCanvasRef,
@@ -118,25 +118,25 @@ var P = e(t()),
       });
     }
   };
-(C([T], I.prototype, `BindCanvasRef`, null),
-  C([T], I.prototype, `updateCanvas`, null));
-var we = 500,
-  Te = class extends P.Component {
+(O([E], L.prototype, `BindCanvasRef`, null),
+  O([E], L.prototype, `updateCanvas`, null));
+var Ce = 500,
+  we = class extends F.Component {
     render() {
       let {
           keyExtractor: e,
           style: t,
-          duration: n = we,
+          duration: n = Ce,
           className: r,
           children: i,
           childRef: a,
           ...o
         } = this.props,
         s = { ...(t || {}), transitionDuration: `${n / 1e3}s` };
-      return (0, F.jsx)(l, {
+      return (0, I.jsx)(l, {
         ...o,
         className: b(`crossfade`, r),
-        children: (0, F.jsx)(
+        children: (0, I.jsx)(
           c,
           {
             nodeRef: a,
@@ -150,75 +150,75 @@ var we = 500,
       });
     }
   };
-function Ee(e) {
+function Te(e) {
   let { src: t, ...n } = e,
     r = { backgroundImage: `url(${t})` },
-    i = P.useRef(null);
-  return (0, F.jsx)(Te, {
+    i = F.useRef(null);
+  return (0, I.jsx)(we, {
     style: r,
     keyExtractor: () => t,
     childRef: i,
     ...n,
-    children: (0, F.jsx)(`div`, { ref: i, className: `crossfade-img` }),
+    children: (0, I.jsx)(`div`, { ref: i, className: `crossfade-img` }),
   });
 }
-function De(e) {
+function Ee(e) {
   let { gidEvent: t } = e,
     n = m(t);
-  return n ? (0, F.jsx)(ee, { event: n, language: ce(xe.LANGUAGE) }) : null;
+  return n ? (0, I.jsx)(ee, { event: n, language: h(ve.LANGUAGE) }) : null;
 }
-function Oe() {
-  return (0, F.jsx)(`div`, {
+function De() {
+  return (0, I.jsx)(`div`, {
     className: `STV_ReplayBanner`,
-    children: w(`#DASHPlayerControls_IsReplay`),
+    children: k(`#DASHPlayerControls_IsReplay`),
   });
 }
-var ke = a((e) => {
+var Oe = a((e) => {
     let t = e.video;
     if (t && (t.IsBroadcastClip() || t.IsBroadcastVOD())) return null;
-    let n = j.Loading,
+    let n = M.Loading,
       r = ``;
     if (t) {
       ((n = t.GetBroadcastState()), (r = t.GetBroadcastStateDescription()));
       let e = t.IsBuffering();
-      (n == j.Unlocking && ((n = j.Loading), (r = ``)),
-        n == j.Ready && e && ((n = j.Loading), (r = ``)));
+      (n == M.Unlocking && ((n = M.Loading), (r = ``)),
+        n == M.Ready && e && ((n = M.Loading), (r = ``)));
     }
-    if ((t && n != j.Error && t.GetUserInputNeeded()) || n == j.Ready)
+    if ((t && n != M.Error && t.GetUserInputNeeded()) || n == M.Ready)
       return null;
-    let i = n == j.Loading;
-    return (0, F.jsxs)(`div`, {
+    let i = n == M.Loading;
+    return (0, I.jsxs)(`div`, {
       className: `BroadcastVideoWatchState`,
       style: { filter: `hue-rotate(40deg)` },
       children: [
-        i && (0, F.jsx)(d, {}),
+        i && (0, I.jsx)(d, {}),
         !i &&
-          (0, F.jsx)(`div`, {
+          (0, I.jsx)(`div`, {
             className: `BroadcastVideoWatchState_Text`,
             children: r,
           }),
       ],
     });
   }),
-  Ae = class extends P.Component {
+  ke = class extends F.Component {
     OnClick() {
-      N.UserInputClickVideo(this.props.video);
+      P.UserInputClickVideo(this.props.video);
     }
     render() {
-      return (0, F.jsxs)(`div`, {
+      return (0, I.jsxs)(`div`, {
         className: `BroadcastVideoUserInputNeeded`,
         onClick: this.OnClick,
         children: [
-          (0, F.jsx)(D, {}),
-          (0, F.jsx)(`span`, {
-            children: w(`#DASHPlayerControls_ClickToPlay`),
+          (0, I.jsx)(he, {}),
+          (0, I.jsx)(`span`, {
+            children: k(`#DASHPlayerControls_ClickToPlay`),
           }),
         ],
       });
     }
   };
-C([T], Ae.prototype, `OnClick`, null);
-var L = class extends P.Component {
+O([E], ke.prototype, `OnClick`, null);
+var R = class extends F.Component {
   constructor(e) {
     super(e);
   }
@@ -227,101 +227,101 @@ var L = class extends P.Component {
   }
   render() {
     let e = this.props.stats;
-    return (0, F.jsxs)(`div`, {
+    return (0, I.jsxs)(`div`, {
       className: `dash_video_stats`,
       children: [
-        (0, F.jsx)(`button`, {
+        (0, I.jsx)(`button`, {
           className: `dash_stat_close_button`,
           onClick: this.HideStats,
-          children: (0, F.jsx)(v, {}),
+          children: (0, I.jsx)(oe, {}),
         }),
-        (0, F.jsxs)(`div`, {
+        (0, I.jsxs)(`div`, {
           children: [
-            w(`#DASHPlayerStats_BufferingResolution`),
+            k(`#DASHPlayerStats_BufferingResolution`),
             ` `,
-            (0, F.jsx)(`span`, {
+            (0, I.jsx)(`span`, {
               className: `videoStatsValue`,
               children: e.GetBufferingResolutionToDisplay(),
             }),
           ],
         }),
-        (0, F.jsxs)(`div`, {
+        (0, I.jsxs)(`div`, {
           children: [
-            w(`#DASHPlayerStats_PlaybackResolution`),
+            k(`#DASHPlayerStats_PlaybackResolution`),
             ` `,
-            (0, F.jsx)(`span`, {
+            (0, I.jsx)(`span`, {
               className: `videoStatsValue`,
               children: e.GetPlaybackResolutionToDisplay(),
             }),
           ],
         }),
-        (0, F.jsxs)(`div`, {
+        (0, I.jsxs)(`div`, {
           children: [
-            w(`#DASHPlayerStats_HtmlResolution`),
+            k(`#DASHPlayerStats_HtmlResolution`),
             ` `,
-            (0, F.jsx)(`span`, {
+            (0, I.jsx)(`span`, {
               className: `videoStatsValue`,
               children: e.GetHTMLVideoResolutionToDisplay(),
             }),
           ],
         }),
-        (0, F.jsxs)(`div`, {
+        (0, I.jsxs)(`div`, {
           children: [
-            w(`#DASHPlayerStats_ContentServer`),
+            k(`#DASHPlayerStats_ContentServer`),
             ` `,
-            (0, F.jsx)(`span`, {
+            (0, I.jsx)(`span`, {
               className: `videoStatsValue`,
               children: e.GetContentServerToDisplay(),
             }),
           ],
         }),
-        (0, F.jsxs)(`div`, {
+        (0, I.jsxs)(`div`, {
           children: [
-            w(`#DASHPlayerStats_StallEvents`),
+            k(`#DASHPlayerStats_StallEvents`),
             ` `,
-            (0, F.jsx)(`span`, {
+            (0, I.jsx)(`span`, {
               className: `videoStatsValue`,
               children: e.GetStalledEventsToDisplay(),
             }),
           ],
         }),
-        (0, F.jsxs)(`div`, {
+        (0, I.jsxs)(`div`, {
           children: [
-            w(`#DASHPlayerStats_FailedDownloads`),
+            k(`#DASHPlayerStats_FailedDownloads`),
             ` `,
-            (0, F.jsx)(`span`, {
+            (0, I.jsx)(`span`, {
               className: `videoStatsValue`,
               children: e.GetFailedDownloadsToDisplay(),
             }),
           ],
         }),
-        (0, F.jsxs)(`div`, {
+        (0, I.jsxs)(`div`, {
           children: [
-            w(`#DASHPlayerStats_TimeToFirstFrame`),
+            k(`#DASHPlayerStats_TimeToFirstFrame`),
             ` `,
-            (0, F.jsx)(`span`, {
+            (0, I.jsx)(`span`, {
               className: `videoStatsValue`,
               children: e.GetTimeToFirstFrameToDisplay(),
             }),
           ],
         }),
-        (0, F.jsxs)(`div`, {
+        (0, I.jsxs)(`div`, {
           children: [
-            w(`#DASHPlayerStats_PlaybackRate`),
+            k(`#DASHPlayerStats_PlaybackRate`),
             ` `,
-            (0, F.jsx)(`span`, {
+            (0, I.jsx)(`span`, {
               className: `videoStatsValue`,
               children: e.GetPlaybackRateForDisplay(),
             }),
           ],
         }),
-        (0, F.jsx)(R, { stats: e }),
+        (0, I.jsx)(z, { stats: e }),
       ],
     });
   }
 };
-(C([T], L.prototype, `HideStats`, null), (L = C([a], L)));
-var R = class extends P.Component {
+(O([E], R.prototype, `HideStats`, null), (R = O([a], R)));
+var z = class extends F.Component {
   constructor(e) {
     super(e);
   }
@@ -332,7 +332,7 @@ var R = class extends P.Component {
       i = e ? t.GetNumBufferedVideoRanges() : t.GetNumBufferedAudioRanges();
     if (i > 0)
       for (let a = 0; a < i; ++a) {
-        let i = w(
+        let i = k(
             e
               ? `#DASHPlayerStats_VideoBufferRange`
               : `#DASHPlayerStats_AudioBufferRange`,
@@ -342,13 +342,13 @@ var R = class extends P.Component {
             ? t.GetBufferedVideoSegmentForDisplay(a)
             : t.GetBufferedAudioSegmentForDisplay(a);
         n.push(
-          (0, F.jsxs)(
+          (0, I.jsxs)(
             `div`,
             {
               children: [
                 i,
                 ` `,
-                (0, F.jsx)(`span`, {
+                (0, I.jsx)(`span`, {
                   className: `videoStatsValue`,
                   children: o,
                 }),
@@ -359,56 +359,56 @@ var R = class extends P.Component {
         );
       }
     else {
-      let t = w(
+      let t = k(
         e
           ? `#DASHPlayerStats_VideoNoRangeInformation`
           : `#DASHPlayerStats_AudioNoRangeInformation`,
       );
-      n.push((0, F.jsx)(`div`, { children: t }, r + `none`));
+      n.push((0, I.jsx)(`div`, { children: t }, r + `none`));
     }
     return n;
   }
   render() {
     let e = this.props.stats;
-    return (0, F.jsxs)(`div`, {
+    return (0, I.jsxs)(`div`, {
       className: `dash_video_quick_stats`,
       children: [
-        (0, F.jsxs)(`div`, {
+        (0, I.jsxs)(`div`, {
           children: [
-            w(`#DASHPlayerStats_BytesReceived`),
+            k(`#DASHPlayerStats_BytesReceived`),
             ` `,
-            (0, F.jsx)(`span`, {
+            (0, I.jsx)(`span`, {
               className: `videoStatsValue`,
               children: e.GetBytesReceivedToDisplay(),
             }),
           ],
         }),
         this.props.stats.BHasFrameInformation() &&
-          (0, F.jsxs)(`div`, {
+          (0, I.jsxs)(`div`, {
             children: [
-              w(`#DASHPlayerStats_DroppedFrames`),
+              k(`#DASHPlayerStats_DroppedFrames`),
               ` `,
-              (0, F.jsx)(`span`, {
+              (0, I.jsx)(`span`, {
                 className: `videoStatsValue`,
                 children: e.GetDroppedFramesToDisplay(),
               }),
             ],
           }),
-        (0, F.jsxs)(`div`, {
+        (0, I.jsxs)(`div`, {
           children: [
-            w(`#DASHPlayerStats_VideoBuffered`),
+            k(`#DASHPlayerStats_VideoBuffered`),
             ` `,
-            (0, F.jsxs)(`span`, {
+            (0, I.jsxs)(`span`, {
               className: `videoStatsValue`,
               children: [e.GetVideoBufferedToDisplay(), ` `],
             }),
           ],
         }),
-        (0, F.jsxs)(`div`, {
+        (0, I.jsxs)(`div`, {
           children: [
-            w(`#DASHPlayerStats_AudioBuffered`),
+            k(`#DASHPlayerStats_AudioBuffered`),
             ` `,
-            (0, F.jsxs)(`span`, {
+            (0, I.jsxs)(`span`, {
               className: `videoStatsValue`,
               children: [e.GetAudioBufferedToDisplay(), ` `],
             }),
@@ -416,81 +416,81 @@ var R = class extends P.Component {
         }),
         this.createBufferedRange(!0),
         this.createBufferedRange(!1),
-        (0, F.jsxs)(`div`, {
+        (0, I.jsxs)(`div`, {
           children: [
-            w(`#DASHPlayerStats_BandwidthRequired`),
+            k(`#DASHPlayerStats_BandwidthRequired`),
             ` `,
-            (0, F.jsx)(`span`, {
+            (0, I.jsx)(`span`, {
               className: `videoStatsValue`,
               children: e.GetBandwidthRequiredToDisplay(),
             }),
           ],
         }),
-        (0, F.jsxs)(`div`, {
+        (0, I.jsxs)(`div`, {
           children: [
-            w(`#DASHPlayerStats_BandwidthVideo`),
+            k(`#DASHPlayerStats_BandwidthVideo`),
             ` `,
-            (0, F.jsx)(`span`, {
+            (0, I.jsx)(`span`, {
               className: `videoStatsValue`,
               children: e.GetBandwithVideoToDisplay(),
             }),
           ],
         }),
-        (0, F.jsxs)(`div`, {
+        (0, I.jsxs)(`div`, {
           children: [
-            w(`#DASHPlayerStats_BandwidthNums`),
+            k(`#DASHPlayerStats_BandwidthNums`),
             ` `,
-            (0, F.jsx)(`span`, {
+            (0, I.jsx)(`span`, {
               className: `videoStatsValue`,
               children: e.GetBandwidthStatsToDisplay(),
             }),
           ],
         }),
-        (0, F.jsxs)(`div`, {
+        (0, I.jsxs)(`div`, {
           children: [
-            w(`#DASHPlayerStats_DownloadNums`),
+            k(`#DASHPlayerStats_DownloadNums`),
             ` `,
-            (0, F.jsx)(`span`, {
+            (0, I.jsx)(`span`, {
               className: `videoStatsValue`,
               children: e.GetDownloadTimeStatsToDisplay(),
             }),
           ],
         }),
-        (0, F.jsxs)(`div`, {
+        (0, I.jsxs)(`div`, {
           children: [
-            w(`#DASHPlayerStats_ActiveDownloads`),
+            k(`#DASHPlayerStats_ActiveDownloads`),
             ` `,
-            (0, F.jsx)(`span`, {
+            (0, I.jsx)(`span`, {
               className: `videoStatsValue`,
               children: e.GetActiveDownloadsToDisplay(),
             }),
           ],
         }),
-        (0, F.jsxs)(`div`, {
+        (0, I.jsxs)(`div`, {
           children: [
-            w(`#DASHPlayerStats_VideoDownloadProgress`),
+            k(`#DASHPlayerStats_VideoDownloadProgress`),
             ` `,
-            (0, F.jsx)(`span`, {
+            (0, I.jsx)(`span`, {
               className: `videoStatsValue`,
               children: e.GetVideoDownloadProgressToDisplay(),
             }),
           ],
         }),
-        (0, F.jsxs)(`div`, {
+        (0, I.jsxs)(`div`, {
           children: [
-            w(`#DASHPlayerStats_DroppingFrames`),
+            k(`#DASHPlayerStats_DroppingFrames`),
             ` `,
-            (0, F.jsx)(`span`, {
+            (0, I.jsx)(`span`, {
               className: `videoStatsValue`,
               children: e.GetPersistentFrameDropsForDisplay(),
             }),
           ],
         }),
-        (0, F.jsxs)(`div`, {
+        (0, I.jsxs)(`div`, {
           children: [
-            w(`#DASHPlayerStats_CurrentFPS`),
+            k(`#DASHPlayerStats_CurrentFPS`),
             ` `,
-            (0, F.jsx)(`span`, {
+            (0, I.jsx)(`span`, {
               className: `videoStatsValue`,
               children: e.GetCurrentFPSForDisplay(),
             }),
@@ -500,14 +500,14 @@ var R = class extends P.Component {
     });
   }
 };
-R = C([a], R);
-var z = class extends P.Component {
+z = O([a], z);
+var B = class extends F.Component {
   m_elSettingsButton;
   m_SettingsButtonPos;
   m_elClickListener = null;
   m_elSettingsPanel = null;
-  m_elSubtitlesButton = P.createRef();
-  m_elSubtitlesPanel = P.createRef();
+  m_elSubtitlesButton = F.createRef();
+  m_elSubtitlesPanel = F.createRef();
   m_SubtitlesButtonPos;
   constructor(e) {
     (super(e), (this.state = { bSettingsOpen: !1, bSubtitlesOpen: !1 }));
@@ -532,9 +532,9 @@ var z = class extends P.Component {
   }
   OnMouseUp(e) {
     (this.m_elClickListener?.removeEventListener(`mouseup`, this.OnMouseUp, !0),
-      fe(this.m_elSettingsPanel, e.target) ||
+      _(this.m_elSettingsPanel, e.target) ||
         this.setState({ bSettingsOpen: !1 }),
-      fe(this.m_elSubtitlesPanel.current, e.target) ||
+      _(this.m_elSubtitlesPanel.current, e.target) ||
         this.setState({ bSubtitlesOpen: !1 }));
   }
   bindSettingsButton(e) {
@@ -554,7 +554,7 @@ var z = class extends P.Component {
       i,
       a = [],
       o = 0,
-      s = (0, F.jsx)(
+      s = (0, I.jsx)(
         `div`,
         { className: `settingsMenuSeparator` },
         `separator`,
@@ -564,8 +564,8 @@ var z = class extends P.Component {
         ((e = !0),
         (i = this.props.video.GetVideoRepresentations()),
         (a = i.map((e) =>
-          (0, F.jsx)(
-            S,
+          (0, I.jsx)(
+            w,
             {
               onClick: () => {
                 (this.props.video.SetVideoRepresentation(e),
@@ -579,11 +579,11 @@ var z = class extends P.Component {
         )),
         a.push(s),
         a.push(
-          (0, F.jsxs)(
-            ne,
+          (0, I.jsxs)(
+            fe,
             {
               onClick: this.OnShowStats,
-              children: [w(`#Broadcast_VideoContext_ToggleStats`), `	`],
+              children: [k(`#Broadcast_VideoContext_ToggleStats`), `	`],
             },
             `statsToggle`,
           ),
@@ -594,8 +594,8 @@ var z = class extends P.Component {
       ((t = !0),
         (a = []),
         a.push(
-          (0, F.jsx)(
-            S,
+          (0, I.jsx)(
+            w,
             {
               onClick: () => {
                 (this.props.video.SetSubtitles(null),
@@ -605,7 +605,7 @@ var z = class extends P.Component {
               },
               className: `NoSubtitles`,
               bChecked: !1,
-              children: w(`#Broadcast_None`),
+              children: k(`#Broadcast_None`),
             },
             `none`,
           ),
@@ -613,8 +613,8 @@ var z = class extends P.Component {
       for (let e = 0; e < this.props.video.ListSubtitles().length; e++) {
         let t = this.props.video.ListSubtitles()[e];
         a.push(
-          (0, F.jsx)(
-            S,
+          (0, I.jsx)(
+            w,
             {
               onClick: () => {
                 (this.props.video.SetSubtitles(t.language),
@@ -632,29 +632,29 @@ var z = class extends P.Component {
       o = -292;
     }
     let c = this.props.video.BHasPlayer() && this.props.video.BHasTimedText();
-    return (0, F.jsxs)(`div`, {
+    return (0, I.jsxs)(`div`, {
       className: `STV_BroadcastSettings`,
       children: [
         c &&
-          (0, F.jsx)(`div`, {
+          (0, I.jsx)(`div`, {
             className:
               `videoControlButton` + (c ? ` ClosedCaptionsActive` : ``),
             onClick: this.OnSubtitlesClick,
             ref: this.m_elSubtitlesButton,
-            children: (0, F.jsx)(Ce, {}),
+            children: (0, I.jsx)(ge, {}),
           }),
-        (0, F.jsx)(`div`, {
+        (0, I.jsx)(`div`, {
           className:
             `videoControlButton VideoSettings ` +
             (e ? ` VideoSettingsOpen` : ``),
           onClick: this.OnVideoControlClick,
           ref: this.bindSettingsButton,
-          children: (0, F.jsx)(_, {}),
+          children: (0, I.jsx)(pe, {}),
         }),
-        (0, F.jsx)(B, { video: n }),
+        (0, I.jsx)(V, { video: n }),
         r &&
           r.map((e) =>
-            (0, F.jsx)(
+            (0, I.jsx)(
               `div`,
               {
                 className: `videoControlButton videoControlFitWidth`,
@@ -664,7 +664,7 @@ var z = class extends P.Component {
             ),
           ),
         e &&
-          (0, F.jsx)(`div`, {
+          (0, I.jsx)(`div`, {
             ref: this.BindSettingsPanel,
             className: `STV_BroadcastSettingsPanel`,
             style: {
@@ -672,13 +672,13 @@ var z = class extends P.Component {
               top: this.m_SettingsButtonPos[1],
               marginTop: o,
             },
-            children: (0, F.jsx)(`div`, {
+            children: (0, I.jsx)(`div`, {
               className: `STV_BroadcastSettingsMenuItems`,
               children: a,
             }),
           }),
         t &&
-          (0, F.jsx)(`div`, {
+          (0, I.jsx)(`div`, {
             ref: this.m_elSubtitlesPanel,
             className: `STV_BroadcastSettingsPanel SubtitlesMenu`,
             style: {
@@ -687,7 +687,7 @@ var z = class extends P.Component {
               top: this.m_SubtitlesButtonPos[1],
               marginTop: o,
             },
-            children: (0, F.jsx)(`div`, {
+            children: (0, I.jsx)(`div`, {
               className: `STV_BroadcastSettingsMenuItems`,
               children: a,
             }),
@@ -696,20 +696,20 @@ var z = class extends P.Component {
     });
   }
 };
-(C([T], z.prototype, `OnVideoControlClick`, null),
-  C([T], z.prototype, `OnSubtitlesClick`, null),
-  C([T], z.prototype, `OnMouseUp`, null),
-  C([T], z.prototype, `bindSettingsButton`, null),
-  C([T], z.prototype, `BindSettingsPanel`, null),
-  C([T], z.prototype, `OnShowStats`, null));
-var je = !0,
-  B = class extends P.Component {
+(O([E], B.prototype, `OnVideoControlClick`, null),
+  O([E], B.prototype, `OnSubtitlesClick`, null),
+  O([E], B.prototype, `OnMouseUp`, null),
+  O([E], B.prototype, `bindSettingsButton`, null),
+  O([E], B.prototype, `BindSettingsPanel`, null),
+  O([E], B.prototype, `OnShowStats`, null));
+var Ae = !0,
+  V = class extends F.Component {
     constructor(e) {
       (super(e), n(this));
     }
     k_nHideSliderTimeout = 1500;
-    m_bShowSlider = je;
-    m_schHideSlider = new O();
+    m_bShowSlider = Ae;
+    m_schHideSlider = new C();
     m_bChildDragging = !1;
     m_bMouseOver = !1;
     componentWillUnmount() {
@@ -736,7 +736,7 @@ var je = !0,
         this.m_bChildDragging ||
         this.m_schHideSlider.Schedule(
           this.k_nHideSliderTimeout,
-          () => (this.m_bShowSlider = je),
+          () => (this.m_bShowSlider = Ae),
         );
     }
     render() {
@@ -755,32 +755,32 @@ var je = !0,
       return (
         this.m_bShowSlider && (i += ` ShowVolumeSlider`),
         t && (i += ` muted`),
-        (0, F.jsx)(`div`, {
+        (0, I.jsx)(`div`, {
           className: i,
           onMouseEnter: this.OnMouseEnter,
           onMouseLeave: this.OnMouseLeave,
-          children: (0, F.jsxs)(`div`, {
+          children: (0, I.jsxs)(`div`, {
             className: `BroadcastVolumeControl_FixedLayout`,
             children: [
-              (0, F.jsx)(`div`, {
+              (0, I.jsx)(`div`, {
                 className: r,
                 onClick: this.ToggleMute,
-                children: (0, F.jsx)(be, {}),
+                children: (0, I.jsx)(y, {}),
               }),
-              (0, F.jsx)(V, { video: e, onDrag: this.OnChildDrag }),
+              (0, I.jsx)(H, { video: e, onDrag: this.OnChildDrag }),
             ],
           }),
         })
       );
     }
   };
-(C([s], B.prototype, `m_bShowSlider`, void 0),
-  C([T], B.prototype, `ToggleMute`, null),
-  C([T], B.prototype, `OnMouseEnter`, null),
-  C([T], B.prototype, `OnMouseLeave`, null),
-  C([T], B.prototype, `OnChildDrag`, null),
-  (B = C([a], B)));
-var V = class extends P.Component {
+(O([s], V.prototype, `m_bShowSlider`, void 0),
+  O([E], V.prototype, `ToggleMute`, null),
+  O([E], V.prototype, `OnMouseEnter`, null),
+  O([E], V.prototype, `OnMouseLeave`, null),
+  O([E], V.prototype, `OnChildDrag`, null),
+  (V = O([a], V)));
+var H = class extends F.Component {
   constructor(e) {
     (super(e), n(this));
   }
@@ -820,8 +820,8 @@ var V = class extends P.Component {
   }
   SetVolumeWithCoord(e, t) {
     let n = e.getBoundingClientRect(),
-      r = me(t, n.left, n.right, 0, 1),
-      i = y(r, 0, 1),
+      r = ie(t, n.left, n.right, 0, 1),
+      i = T(r, 0, 1),
       a = this.props.video;
     (a.SetMute(r < 0.01), a.SetVolume(i));
   }
@@ -831,16 +831,16 @@ var V = class extends P.Component {
     e.IsMuted() && (t = 0);
     let n = { left: `${t}%` },
       r = { width: `${t}%` };
-    return (0, F.jsxs)(`div`, {
+    return (0, I.jsxs)(`div`, {
       className: `BroadcastVolumeSlider`,
       onMouseDown: this.OnMouseDown,
       children: [
-        (0, F.jsx)(`div`, { className: `BroadcastVolumeSlider_Track` }),
-        (0, F.jsx)(`div`, {
+        (0, I.jsx)(`div`, { className: `BroadcastVolumeSlider_Track` }),
+        (0, I.jsx)(`div`, {
           className: `BroadcastVolumeSlider_Fill`,
           style: r,
         }),
-        (0, F.jsx)(`div`, {
+        (0, I.jsx)(`div`, {
           className: `BroadcastVolumeSlider_Thumb`,
           style: n,
         }),
@@ -848,21 +848,21 @@ var V = class extends P.Component {
     });
   }
 };
-(C([T], V.prototype, `OnMouseDown`, null),
-  C([T], V.prototype, `OnMouseMove`, null),
-  C([T], V.prototype, `OnMouseUp`, null),
-  C([r], V.prototype, `SetVolumeWithCoord`, null),
-  (V = C([a], V)));
-var Me = 3200,
-  H = 15,
-  U = class extends P.Component {
-    m_schHideControls = new O();
-    m_schUnmountControls = new O();
+(O([E], H.prototype, `OnMouseDown`, null),
+  O([E], H.prototype, `OnMouseMove`, null),
+  O([E], H.prototype, `OnMouseUp`, null),
+  O([r], H.prototype, `SetVolumeWithCoord`, null),
+  (H = O([a], H)));
+var je = 3200,
+  U = 15,
+  W = class extends F.Component {
+    m_schHideControls = new C();
+    m_schUnmountControls = new C();
     m_elVideo = null;
     m_elBroadcastPlayer = null;
     m_bMouseDown = !1;
     m_elMouseDown = null;
-    m_listeners = new ae();
+    m_listeners = new de();
     constructor(e) {
       (super(e),
         (this.state = {
@@ -877,7 +877,7 @@ var Me = 3200,
     StopVideo() {
       let e = this.state.video;
       e &&
-        (N.StopVideo(e),
+        (P.StopVideo(e),
         this.setState({ video: null }),
         this.props.fnSetBroadcastVideo?.(null));
     }
@@ -904,11 +904,11 @@ var Me = 3200,
       let n = this.props.nAppIDVOD;
       n &&
         (t.strInitialCapsuleImageUrl === void 0 || e.nAppIDVOD != n) &&
-        ge
+        _e
           .Get()
           .QueueAppRequest(n, { include_assets: !0, include_trailers: !0 })
           .then(() => {
-            let e = ge.Get().GetApp(n)?.GetAssets()?.GetMainCapsuleURL() || ``;
+            let e = _e.Get().GetApp(n)?.GetAssets()?.GetMainCapsuleURL() || ``;
             this.setState({ strInitialCapsuleImageUrl: e });
           });
     }
@@ -948,7 +948,7 @@ var Me = 3200,
       (this.StopVideo(),
         this.props.steamIDBroadcast
           ? e &&
-            (t = N.CreateBroadcastVideo(
+            (t = P.CreateBroadcastVideo(
               e,
               this.props.steamIDBroadcast,
               this.props.watchLocation,
@@ -956,14 +956,14 @@ var Me = 3200,
             ))
           : this.props.broadcastClipID
             ? e &&
-              (t = N.CreateClipVideo(
+              (t = P.CreateClipVideo(
                 e,
                 this.props.broadcastClipID,
                 this.props.watchLocation,
               ))
             : this.props.nAppIDVOD &&
               e &&
-              ((t = N.CreateVODVideo(
+              ((t = P.CreateVODVideo(
                 e,
                 this.props.nAppIDVOD,
                 this.props.watchLocation,
@@ -992,7 +992,7 @@ var Me = 3200,
           `mouseup`,
           this.OnMouseUp,
         ),
-        this.m_schHideControls.Schedule(Me, this.HideControls));
+        this.m_schHideControls.Schedule(je, this.HideControls));
     }
     OnMouseMove(e) {
       (this.m_schHideControls.Cancel(),
@@ -1001,7 +1001,7 @@ var Me = 3200,
           ? this.state.bControlsVisible ||
             this.setState({ bControlsVisible: !0 })
           : this.setState({ bMountControls: !0 }),
-        this.m_schHideControls.Schedule(Me, this.HideControls));
+        this.m_schHideControls.Schedule(je, this.HideControls));
     }
     OnMouseLeave(e) {
       this.HideControls();
@@ -1024,7 +1024,7 @@ var Me = 3200,
     }
     OnContextMenu(e) {
       this.state.bFullscreen ||
-        (x((0, F.jsx)(g, { children: this.GetContextMenuItems() }), e),
+        (ae((0, I.jsx)(A, { children: this.GetContextMenuItems() }), e),
         e.preventDefault());
     }
     ToggleStatsView(e) {
@@ -1038,7 +1038,7 @@ var Me = 3200,
       if (!t || !this.props.onOpenLinkInNewWindow) return;
       let n = t.GetBroadcastInfo();
       if (!n) return;
-      let r = oe(`${de.STORE_BASE_URL}app/${n.m_strAppId}`);
+      let r = te(`${xe.STORE_BASE_URL}app/${n.m_strAppId}`);
       (this.props.onOpenLinkInNewWindow(e, r), e.stopPropagation());
     }
     GetContextMenuItems() {
@@ -1048,14 +1048,14 @@ var Me = 3200,
       let n = t.GetBroadcastInfo();
       return (
         e.push(
-          (0, F.jsx)(
-            k,
+          (0, I.jsx)(
+            x,
             {
               bChecked: this.state.bShowStats,
               onSelected: (e) => {
                 this.ToggleStatsView(e);
               },
-              children: w(`#Broadcast_VideoContext_ToggleStats`),
+              children: k(`#Broadcast_VideoContext_ToggleStats`),
             },
             `togglestats`,
           ),
@@ -1064,13 +1064,13 @@ var Me = 3200,
           n.m_strAppId != `0` &&
           Number.parseInt(n.m_strAppId) != 7 &&
           e.push(
-            (0, F.jsx)(
-              ie,
+            (0, I.jsx)(
+              ue,
               {
                 onSelected: (e) => {
                   this.ShowStorePage(e);
                 },
-                children: w(`#Broadcast_VideoContext_OpenStore`),
+                children: k(`#Broadcast_VideoContext_OpenStore`),
               },
               `visitstore`,
             ),
@@ -1086,20 +1086,20 @@ var Me = 3200,
     }
     OnToggleFullscreen() {
       this.m_elBroadcastPlayer &&
-        (pe(this.m_elBroadcastPlayer)
-          ? re(this.m_elBroadcastPlayer)
-          : he(this.m_elBroadcastPlayer, this.m_elVideo ?? void 0));
+        (S(this.m_elBroadcastPlayer)
+          ? ne(this.m_elBroadcastPlayer)
+          : re(this.m_elBroadcastPlayer, this.m_elVideo ?? void 0));
     }
     OnFullscreenChange(e) {
       if (!this.m_elBroadcastPlayer) return;
-      let t = pe(this.m_elBroadcastPlayer);
+      let t = S(this.m_elBroadcastPlayer);
       this.setState({ bFullscreen: t });
     }
     BHideVideoControls() {
       let e = this.state.video;
       return !e || e.GetUserInputNeeded()
         ? !0
-        : N.GetBroadcastState(e) == j.Error;
+        : P.GetBroadcastState(e) == M.Error;
     }
     render() {
       let e = this.state.video,
@@ -1123,21 +1123,21 @@ var Me = 3200,
         !this.state.bFullscreen &&
           this.props.onTheaterMode &&
           u.push(
-            (0, F.jsx)(
+            (0, I.jsx)(
               `div`,
               {
                 onClick: this.props.onTheaterMode,
-                title: w(`#Broadcast_View_Theater`),
+                title: k(`#Broadcast_View_Theater`),
                 className: `BroadcastTheaterToggle`,
               },
               `ChatPosToggle ChatTheaterToggle`,
             ),
           ),
         u.push(
-          (0, F.jsx)(
+          (0, I.jsx)(
             `div`,
             {
-              title: w(`#Broadcast_View_Fullscreen`),
+              title: k(`#Broadcast_View_Fullscreen`),
               onClick: this.OnToggleFullscreen,
               className: `BroadcastFullscreenToggle`,
             },
@@ -1149,7 +1149,7 @@ var Me = 3200,
         p =
           this.props.fnRenderBroadcastContext &&
           this.props.fnRenderBroadcastContext();
-      return (0, F.jsxs)(`div`, {
+      return (0, I.jsxs)(`div`, {
         ref: this.BindBroadcastPlayerRef,
         className: l,
         onMouseMove: this.OnMouseMove,
@@ -1158,11 +1158,11 @@ var Me = 3200,
         onContextMenu: this.OnContextMenu,
         onMouseDown: this.OnMouseDown,
         children: [
-          p && (0, F.jsx)(`div`, { className: `-E3lTjmAU0M-`, children: p }),
-          r && (0, F.jsx)(Oe, {}),
+          p && (0, I.jsx)(`div`, { className: `-E3lTjmAU0M-`, children: p }),
+          r && (0, I.jsx)(De, {}),
           this.props.showVideoBackgroundBlur &&
             this.m_elVideo &&
-            (0, F.jsx)(I, {
+            (0, I.jsx)(L, {
               className: `videoBlur`,
               elementRef: this.m_elVideo,
               updateRate: 33,
@@ -1171,7 +1171,7 @@ var Me = 3200,
               reductionFactor: 10,
               blurAmount: 5,
             }),
-          (0, F.jsx)(`video`, {
+          (0, I.jsx)(`video`, {
             className: `videoSrc`,
             ref: this.BindVideoRef,
             muted: this.props.bMuted ?? !0,
@@ -1182,7 +1182,7 @@ var Me = 3200,
             onClick: this.props.fnVideoClick,
           }),
           this.props.linkRegions
-            ? (0, F.jsx)($, {
+            ? (0, I.jsx)($, {
                 linkRegions: this.props.linkRegions,
                 editMode: !!this.props.editMode,
                 onSaveLinkRegions: this.props.onSaveLinkRegions,
@@ -1190,75 +1190,75 @@ var Me = 3200,
             : null,
           this.props.linkElement,
           c &&
-            (0, F.jsx)(`img`, {
+            (0, I.jsx)(`img`, {
               loading: `lazy`,
               className: b(`eyYzaS8MDnA-`, `BroadcastPlaceholderImg`),
               src: this.state.strInitialCapsuleImageUrl,
             }),
           d &&
             e &&
-            (0, F.jsx)(W, {
+            (0, I.jsx)(G, {
               video: e,
               actions: u,
               onOpenLinkInNewWindow: this.props.onOpenLinkInNewWindow,
               onShowStats: this.ToggleStatsView,
               bIncludeClipEditor: !!this.props.bIncludeClipEditor,
             }),
-          f && (0, F.jsx)(Pe, { onClick: this.props.onRequestClose }),
-          n && s && (0, F.jsx)(L, { stats: s, closeStats: this.CloseStats }),
-          (0, F.jsx)(ke, { video: e }),
-          o && e && (0, F.jsx)(Ae, { video: e }),
+          f && (0, I.jsx)(Ne, { onClick: this.props.onRequestClose }),
+          n && s && (0, I.jsx)(R, { stats: s, closeStats: this.CloseStats }),
+          (0, I.jsx)(Oe, { video: e }),
+          o && e && (0, I.jsx)(ke, { video: e }),
         ],
       });
     }
   };
-(C([T], U.prototype, `BindBroadcastPlayerRef`, null),
-  C([T], U.prototype, `BindVideoRef`, null),
-  C([T], U.prototype, `OnMouseDown`, null),
-  C([T], U.prototype, `OnMouseUp`, null),
-  C([T], U.prototype, `OnMouseMove`, null),
-  C([T], U.prototype, `OnMouseLeave`, null),
-  C([T], U.prototype, `HideControls`, null),
-  C([T], U.prototype, `UmountControls`, null),
-  C([T], U.prototype, `ShowStatsView`, null),
-  C([T], U.prototype, `OnContextMenu`, null),
-  C([T], U.prototype, `ToggleStatsView`, null),
-  C([T], U.prototype, `ShowStorePage`, null),
-  C([T], U.prototype, `CloseStats`, null),
-  C([T], U.prototype, `OnToggleFullscreen`, null),
-  C([T], U.prototype, `OnFullscreenChange`, null),
-  (U = C([a], U)));
-var Ne = U,
-  W = class extends P.Component {
+(O([E], W.prototype, `BindBroadcastPlayerRef`, null),
+  O([E], W.prototype, `BindVideoRef`, null),
+  O([E], W.prototype, `OnMouseDown`, null),
+  O([E], W.prototype, `OnMouseUp`, null),
+  O([E], W.prototype, `OnMouseMove`, null),
+  O([E], W.prototype, `OnMouseLeave`, null),
+  O([E], W.prototype, `HideControls`, null),
+  O([E], W.prototype, `UmountControls`, null),
+  O([E], W.prototype, `ShowStatsView`, null),
+  O([E], W.prototype, `OnContextMenu`, null),
+  O([E], W.prototype, `ToggleStatsView`, null),
+  O([E], W.prototype, `ShowStorePage`, null),
+  O([E], W.prototype, `CloseStats`, null),
+  O([E], W.prototype, `OnToggleFullscreen`, null),
+  O([E], W.prototype, `OnFullscreenChange`, null),
+  (W = O([a], W)));
+var Me = W,
+  G = class extends F.Component {
     render() {
       let { video: e } = this.props;
       if (!e) return null;
       let t = e.has_segments;
-      return (0, F.jsxs)(`div`, {
+      return (0, I.jsxs)(`div`, {
         className: `videoControls`,
         children: [
-          (0, F.jsx)(Z, {
+          (0, I.jsx)(Q, {
             steamID: this.props.video.GetBroadcastSteamID(),
             bHideThumbnail: !0,
             bVerticalBroadcastChat: !0,
             onOpenLinkInNewWindow: this.props.onOpenLinkInNewWindow,
           }),
-          (0, F.jsxs)(`div`, {
+          (0, I.jsxs)(`div`, {
             className: `videoControlsBottom` + (t ? `` : ` noSegments`),
             children: [
-              (0, F.jsx)(X, {
+              (0, I.jsx)(Z, {
                 video: e,
                 bIncludeClipEditor: this.props.bIncludeClipEditor,
               }),
-              (0, F.jsxs)(`div`, {
+              (0, I.jsxs)(`div`, {
                 className: `STV_BroadcastController`,
                 children: [
-                  (0, F.jsx)(`div`, {
+                  (0, I.jsx)(`div`, {
                     className: `videoControlsButtons LeftSpacer`,
                   }),
-                  (0, F.jsx)(G, { video: e }),
-                  (0, F.jsx)(Fe, { video: e }),
-                  (0, F.jsx)(z, {
+                  (0, I.jsx)(K, { video: e }),
+                  (0, I.jsx)(Pe, { video: e }),
+                  (0, I.jsx)(B, {
                     video: e,
                     actions: this.props.actions,
                     onShowStats: this.props.onShowStats,
@@ -1271,89 +1271,89 @@ var Ne = U,
       });
     }
   };
-W = C([a], W);
-var Pe = class extends P.PureComponent {
+G = O([a], G);
+var Ne = class extends F.PureComponent {
     render() {
       return this.props.onClick
-        ? (0, F.jsx)(`div`, {
+        ? (0, I.jsx)(`div`, {
             className: `STV_BroadcastClose`,
             onClick: this.props.onClick,
-            children: (0, F.jsx)(v, {}),
+            children: (0, I.jsx)(oe, {}),
           })
         : null;
     }
   },
-  G = class extends P.Component {
+  K = class extends F.Component {
     OnJumpBackward() {
       this.props.video.JumpTime(-15);
     }
     OnJumpForward() {
-      this.props.video.JumpTime(H);
+      this.props.video.JumpTime(U);
     }
     render() {
       let e = this.props.video,
         t = e.CanSeek();
-      return (0, F.jsxs)(`div`, {
+      return (0, I.jsxs)(`div`, {
         className: `videoControlsButtons PlayControls`,
         children: [
-          (0, F.jsx)(q, { video: e }),
+          (0, I.jsx)(J, { video: e }),
           t &&
-            (0, F.jsxs)(`div`, {
+            (0, I.jsxs)(`div`, {
               className: `videoControlButton videoControlJump controlFlip`,
               onClick: this.OnJumpBackward,
               children: [
-                (0, F.jsx)(E, {
+                (0, I.jsx)(D, {
                   bHidePostArrow: !0,
                   bHidePreArrow: !0,
                   bShowJumpAheadBox: !0,
                   bFlipHorizontal: !0,
                 }),
-                (0, F.jsx)(`div`, { className: `jumpAheadValue`, children: H }),
+                (0, I.jsx)(`div`, { className: `jumpAheadValue`, children: U }),
               ],
             }),
-          (0, F.jsx)(K, { video: e }),
+          (0, I.jsx)(q, { video: e }),
           t &&
-            (0, F.jsxs)(`div`, {
+            (0, I.jsxs)(`div`, {
               className: `videoControlButton videoControlJump`,
               onClick: this.OnJumpForward,
               children: [
-                (0, F.jsx)(E, {
+                (0, I.jsx)(D, {
                   bHidePostArrow: !0,
                   bHidePreArrow: !0,
                   bShowJumpAheadBox: !0,
                   bFlipHorizontal: !1,
                 }),
-                (0, F.jsx)(`div`, { className: `jumpAheadValue`, children: H }),
+                (0, I.jsx)(`div`, { className: `jumpAheadValue`, children: U }),
               ],
             }),
-          t && (0, F.jsx)(J, { video: e }),
+          t && (0, I.jsx)(Y, { video: e }),
         ],
       });
     }
   };
-(C([T], G.prototype, `OnJumpBackward`, null),
-  C([T], G.prototype, `OnJumpForward`, null));
-var Fe = a((e) => {
+(O([E], K.prototype, `OnJumpBackward`, null),
+  O([E], K.prototype, `OnJumpForward`, null));
+var Pe = a((e) => {
     if (e.video.IsBroadcastClip() || e.video.IsBroadcastVOD()) return null;
     let t = (t) => {
         e.video.JumpToLiveEdge();
       },
       n = e.video.IsOnLiveEdge();
-    return (0, F.jsx)(`div`, {
+    return (0, I.jsx)(`div`, {
       className: `videoControlsButtons GoLive`,
-      children: (0, F.jsxs)(`div`, {
+      children: (0, I.jsxs)(`div`, {
         className:
           `videoControlButton videoControlGoLive` + (n ? ` isLiveEdge` : ``),
         onClick: n ? void 0 : t,
         children: [
-          (0, F.jsx)(E, {
+          (0, I.jsx)(D, {
             bHidePreArrow: !0,
             bHidePostArrow: !0,
             bFlipHorizontal: !1,
           }),
-          (0, F.jsx)(`div`, {
+          (0, I.jsx)(`div`, {
             className: `jumpGoLive`,
-            children: w(
+            children: k(
               n ? `#DASHPlayerControls_IsLive` : `#DASHPlayerControls_GoLive`,
             ),
           }),
@@ -1361,21 +1361,21 @@ var Fe = a((e) => {
       }),
     });
   }),
-  K = class extends P.Component {
+  q = class extends F.Component {
     OnTogglePlayPause() {
       this.props.video.TogglePlayPause();
     }
     render() {
       let e = this.props.video.IsPaused();
-      return (0, F.jsx)(`div`, {
+      return (0, I.jsx)(`div`, {
         className: `videoControlButton buttonPlayPause`,
         onClick: this.OnTogglePlayPause,
-        children: e ? (0, F.jsx)(D, {}) : (0, F.jsx)(ve, {}),
+        children: e ? (0, I.jsx)(he, {}) : (0, I.jsx)(ye, {}),
       });
     }
   };
-(C([T], K.prototype, `OnTogglePlayPause`, null), (K = C([a], K)));
-var q = class extends P.Component {
+(O([E], q.prototype, `OnTogglePlayPause`, null), (q = O([a], q)));
+var J = class extends F.Component {
   constructor(e) {
     (super(e), n(this), (this.video = e.video));
   }
@@ -1400,21 +1400,21 @@ var q = class extends P.Component {
   }
   render() {
     let e = this.props.video.BHasMarkersOrSegments();
-    return (0, F.jsx)(`div`, {
+    return (0, I.jsx)(`div`, {
       className:
         `videoControlButton jumpToMarker controlFlip` +
         (e ? `` : ` noMarkersOrSegments`) +
         (this.has_previous_marker ? `` : ` noMarkersInDirection`),
       onClick: this.OnJumpToPreviousMarkerClicked,
-      children: (0, F.jsx)(E, { bHidePostArrow: !0, bFlipHorizontal: !0 }),
+      children: (0, I.jsx)(D, { bHidePostArrow: !0, bFlipHorizontal: !0 }),
     });
   }
 };
-(C([s], q.prototype, `video`, void 0),
-  C([i], q.prototype, `has_previous_marker`, null),
-  C([T], q.prototype, `OnJumpToPreviousMarkerClicked`, null),
-  (q = C([a], q)));
-var J = class extends P.Component {
+(O([s], J.prototype, `video`, void 0),
+  O([i], J.prototype, `has_previous_marker`, null),
+  O([E], J.prototype, `OnJumpToPreviousMarkerClicked`, null),
+  (J = O([a], J)));
+var Y = class extends F.Component {
   constructor(e) {
     (super(e), n(this), (this.video = e.video));
   }
@@ -1439,55 +1439,55 @@ var J = class extends P.Component {
   }
   render() {
     let e = this.props.video.BHasMarkersOrSegments();
-    return (0, F.jsx)(`div`, {
+    return (0, I.jsx)(`div`, {
       className:
         `videoControlButton jumpToMarker` +
         (e ? `` : ` noMarkersOrSegments`) +
         (this.has_next_marker ? `` : ` noMarkersInDirection`),
       onClick: this.OnJumpToNextMarkerClicked,
-      children: (0, F.jsx)(E, { bHidePostArrow: !0, bFlipHorizontal: !1 }),
+      children: (0, I.jsx)(D, { bHidePostArrow: !0, bFlipHorizontal: !1 }),
     });
   }
 };
-(C([s], J.prototype, `video`, void 0),
-  C([i], J.prototype, `has_next_marker`, null),
-  C([T], J.prototype, `OnJumpToNextMarkerClicked`, null),
-  (J = C([a], J)));
-var Y = (e) =>
-  (0, F.jsx)(`div`, {
+(O([s], Y.prototype, `video`, void 0),
+  O([i], Y.prototype, `has_next_marker`, null),
+  O([E], Y.prototype, `OnJumpToNextMarkerClicked`, null),
+  (Y = O([a], Y)));
+var X = (e) =>
+  (0, I.jsx)(`div`, {
     className: `timelineMarker`,
     title: e.label,
     style: { left: e.pos + `%` },
     onMouseEnter: () => e.onMouseEnter(e.pos),
     onMouseLeave: e.onMouseLeave,
     onMouseDown: e.onMouseDown ? e.onMouseDown : void 0,
-    children: (0, F.jsx)(`div`, {
+    children: (0, I.jsx)(`div`, {
       className: `timelineMarkerIcon`,
-      children: (0, F.jsx)(le, {}),
+      children: (0, I.jsx)(Se, {}),
     }),
   });
-function Ie(e) {
+function Fe(e) {
   let t = e.startPos,
     n = e.endPos,
     r = ``,
     i = 1;
   return (
     t < 0 && ((i = (n - t) / 10), (t = 0), (r = ` hideFront`)),
-    (0, F.jsxs)(`div`, {
+    (0, I.jsxs)(`div`, {
       className: `STV_timelineSegment` + r,
       style: { left: t + `%`, width: n - t + `%`, opacity: i },
       onClick: e.onClick,
       children: [
-        (0, F.jsx)(`div`, {
+        (0, I.jsx)(`div`, {
           className: `STV_timelineSegmentFrontFill`,
           style: { borderColor: `rgb(` + e.color + `)` },
         }),
-        (0, F.jsx)(`div`, {
+        (0, I.jsx)(`div`, {
           className: `STV_timelineSegmentLabel`,
           style: { color: `rgb(` + e.color + `)` },
           children: e.label,
         }),
-        (0, F.jsx)(`div`, {
+        (0, I.jsx)(`div`, {
           className: `STV_timelineSegmentBackFill`,
           style: { borderColor: `rgb(` + e.color + `)` },
         }),
@@ -1495,8 +1495,8 @@ function Ie(e) {
     })
   );
 }
-var X = class extends P.Component {
-  m_elSlider = P.createRef();
+var Z = class extends F.Component {
+  m_elSlider = F.createRef();
   m_rectSlider = void 0;
   constructor(e) {
     (super(e),
@@ -1564,9 +1564,9 @@ var X = class extends P.Component {
       i = n.GetTimelineStartPos() + n.GetTimelineDuration(),
       a = n.GetTimeAtMousePosition(e, t, r, i);
     this.state.bStartMouseDown
-      ? (n.m_editorStartTime = y(a, r, n.m_editorEndTime - 5))
+      ? (n.m_editorStartTime = T(a, r, n.m_editorEndTime - 5))
       : this.state.bEndMouseDown
-        ? (n.m_editorEndTime = y(a, n.m_editorStartTime + 5, i))
+        ? (n.m_editorEndTime = T(a, n.m_editorStartTime + 5, i))
         : a != this.state.nGrabberMouseDownTime &&
           this.setState({ nGrabberMouseDownTime: a });
   }
@@ -1598,17 +1598,17 @@ var X = class extends P.Component {
       t = this.state.bGrabberMouseDown,
       n = e.GetPercentOffsetFromTime(
         this.state.nGrabberMouseDownTime,
-        M.Timeline,
+        N.Timeline,
       ),
-      r = e.GetPercentOffsetFromTime(e.GetPlaybackTime(), M.Timeline),
+      r = e.GetPercentOffsetFromTime(e.GetPlaybackTime(), N.Timeline),
       i = e.GetPercentOffsetFromTime(
         e.GetVideoAvailableStartTime(),
-        M.Timeline,
+        N.Timeline,
       );
     i < 0.05 && (i = 0);
-    let a = y(n, 0, 100).toFixed(1) + `%`,
-      o = y(r, 0, 100).toFixed(1) + `%`,
-      s = y(i, 0, 100).toFixed(1) + `%`,
+    let a = T(n, 0, 100).toFixed(1) + `%`,
+      o = T(r, 0, 100).toFixed(1) + `%`,
+      s = T(i, 0, 100).toFixed(1) + `%`,
       c = {},
       l = {},
       u = {},
@@ -1628,12 +1628,12 @@ var X = class extends P.Component {
         : n < 0 && (h = ` grabberOffScreenLeft grabberOffscreen`));
     let g = [];
     e.GetTimelineMarkers().forEach((t, n) => {
-      let r = e.GetPercentOffsetFromTime(t.nTime, M.Timeline);
+      let r = e.GetPercentOffsetFromTime(t.nTime, N.Timeline);
       r < 0 ||
         r > 100 ||
         g.push(
-          (0, F.jsx)(
-            Y,
+          (0, I.jsx)(
+            X,
             {
               pos: r,
               label: t.strTemplateName,
@@ -1646,13 +1646,13 @@ var X = class extends P.Component {
     });
     let _ = [];
     e.GetTimelineSegments().forEach((t, n) => {
-      let r = e.GetPercentOffsetFromTime(t.nTimeStart, M.Timeline);
+      let r = e.GetPercentOffsetFromTime(t.nTimeStart, N.Timeline);
       if (r > 100) return;
-      let i = e.GetPercentOffsetFromTime(t.nTimeEnd, M.Timeline);
+      let i = e.GetPercentOffsetFromTime(t.nTimeEnd, N.Timeline);
       i < 0 ||
         _.push(
-          (0, F.jsx)(
-            Ie,
+          (0, I.jsx)(
+            Fe,
             {
               startPos: r,
               endPos: i,
@@ -1664,26 +1664,26 @@ var X = class extends P.Component {
           ),
         );
     });
-    let v = e.GetPercentOffsetFromTime(e.m_editorStartTime, M.Timeline),
-      te = e.GetPercentOffsetFromTime(e.m_editorEndTime, M.Timeline),
-      ne = this.props.bIncludeClipEditor
+    let v = e.GetPercentOffsetFromTime(e.m_editorStartTime, N.Timeline),
+      y = e.GetPercentOffsetFromTime(e.m_editorEndTime, N.Timeline),
+      b = this.props.bIncludeClipEditor
         ? [
-            (0, F.jsx)(
-              Y,
+            (0, I.jsx)(
+              X,
               {
                 pos: v,
-                label: w(`#DASHPlayerControls_Start`),
+                label: k(`#DASHPlayerControls_Start`),
                 onMouseEnter: this.OnMarkerMouseEnter,
                 onMouseLeave: this.OnMarkerMouseLeave,
                 onMouseDown: (e) => this.OnMouseDown(e, `start`),
               },
               `start`,
             ),
-            (0, F.jsx)(
-              Y,
+            (0, I.jsx)(
+              X,
               {
-                pos: te,
-                label: w(`#DASHPlayerControls_End`),
+                pos: y,
+                label: k(`#DASHPlayerControls_End`),
                 onMouseEnter: this.OnMarkerMouseEnter,
                 onMouseLeave: this.OnMarkerMouseLeave,
                 onMouseDown: (e) => this.OnMouseDown(e, `end`),
@@ -1692,39 +1692,39 @@ var X = class extends P.Component {
             ),
           ]
         : [];
-    return (0, F.jsx)(`div`, {
+    return (0, I.jsx)(`div`, {
       className: `videoTimelineMain`,
       tabIndex: 0,
       onKeyDown: this.OnKeyDown,
-      children: (0, F.jsxs)(`div`, {
+      children: (0, I.jsxs)(`div`, {
         className: m,
         children: [
-          (0, F.jsx)(`div`, { className: `DialogLabel`, children: p }),
-          (0, F.jsx)(`div`, {
+          (0, I.jsx)(`div`, { className: `DialogLabel`, children: p }),
+          (0, I.jsx)(`div`, {
             className: `STV_timelineSegmentsContainer`,
             children: _,
           }),
-          (0, F.jsx)(`div`, {
+          (0, I.jsx)(`div`, {
             onMouseDown: this.OnMouseDown,
             onMouseMove: this.OnMouseHoverMove,
             onMouseLeave: this.OnMouseHoverLeave,
             ref: this.m_elSlider,
-            children: (0, F.jsxs)(`div`, {
+            children: (0, I.jsxs)(`div`, {
               className: `VideoTimelineSlider`,
               children: [
-                (0, F.jsx)(`div`, { className: `STV_timelineValue`, style: c }),
-                (0, F.jsx)(`div`, {
+                (0, I.jsx)(`div`, { className: `STV_timelineValue`, style: c }),
+                (0, I.jsx)(`div`, {
                   className: `STV_timelineGhostValue`,
                   style: l,
                 }),
-                (0, F.jsx)(`div`, {
+                (0, I.jsx)(`div`, {
                   className: `STV_timelineNoVideo`,
                   style: u,
                 }),
                 g,
-                ne,
+                b,
                 !!this.state.hoverX &&
-                  (0, F.jsx)(
+                  (0, I.jsx)(
                     `div`,
                     {
                       style: {
@@ -1732,7 +1732,7 @@ var X = class extends P.Component {
                         left: this.state.hoverX - 75,
                         bottom: `30px`,
                       },
-                      children: (0, F.jsxs)(`div`, {
+                      children: (0, I.jsxs)(`div`, {
                         style: {
                           position: `relative`,
                           display: `flex`,
@@ -1740,11 +1740,11 @@ var X = class extends P.Component {
                         },
                         children: [
                           this.state.thumbnailURL &&
-                            (0, F.jsx)(`img`, {
+                            (0, I.jsx)(`img`, {
                               style: { width: `150px` },
                               src: this.state.thumbnailURL,
                             }),
-                          (0, F.jsx)(`span`, {
+                          (0, I.jsx)(`span`, {
                             className: `STV_timelineGrabberValue`,
                             style: { position: `absolute`, bottom: `4px` },
                             children: ee,
@@ -1754,14 +1754,14 @@ var X = class extends P.Component {
                     },
                     `grabbertime`,
                   ),
-                (0, F.jsx)(`div`, {
+                (0, I.jsx)(`div`, {
                   className: `STV_timelineGrabber_Wrapper`,
                   style: d,
-                  children: (0, F.jsx)(`div`, {
+                  children: (0, I.jsx)(`div`, {
                     className: `STV_timelineGrabber` + h,
-                    children: (0, F.jsx)(`div`, {
+                    children: (0, I.jsx)(`div`, {
                       className: `STV_timelineGrabberArrow`,
-                      children: (0, F.jsx)(Se, {}),
+                      children: (0, I.jsx)(be, {}),
                     }),
                   }),
                 }),
@@ -1773,41 +1773,41 @@ var X = class extends P.Component {
     });
   }
 };
-(C([T], X.prototype, `OnMouseDown`, null),
-  C([T], X.prototype, `OnMouseMove`, null),
-  C([T], X.prototype, `OnMouseUp`, null),
-  C([T], X.prototype, `OnKeyDown`, null),
-  C([T], X.prototype, `OnMouseHoverMove`, null),
-  C([T], X.prototype, `OnMouseHoverLeave`, null),
-  C([T], X.prototype, `AdjustHoverForClientX`, null),
-  C([T], X.prototype, `OnSegmentClick`, null),
-  C([T], X.prototype, `OnMarkerMouseEnter`, null),
-  C([T], X.prototype, `OnMarkerMouseLeave`, null),
-  (X = C([a], X)));
-var Z = class extends P.Component {
+(O([E], Z.prototype, `OnMouseDown`, null),
+  O([E], Z.prototype, `OnMouseMove`, null),
+  O([E], Z.prototype, `OnMouseUp`, null),
+  O([E], Z.prototype, `OnKeyDown`, null),
+  O([E], Z.prototype, `OnMouseHoverMove`, null),
+  O([E], Z.prototype, `OnMouseHoverLeave`, null),
+  O([E], Z.prototype, `AdjustHoverForClientX`, null),
+  O([E], Z.prototype, `OnSegmentClick`, null),
+  O([E], Z.prototype, `OnMarkerMouseEnter`, null),
+  O([E], Z.prototype, `OnMarkerMouseLeave`, null),
+  (Z = O([a], Z)));
+var Q = class extends F.Component {
   state = { info: null };
   static getDerivedStateFromProps(e, t) {
     return (!t.info || t.info.m_steamIDBroadcast !== e.steamID) &&
-      ((t.info &&= (N.StopInfo(t.info), null)), e.steamID)
-      ? { info: N.StartInfo(e.steamID) }
+      ((t.info &&= (P.StopInfo(t.info), null)), e.steamID)
+      ? { info: P.StartInfo(e.steamID) }
       : null;
   }
   componentWillUnmount() {
-    this.state.info && N.StopInfo(this.state.info);
+    this.state.info && P.StopInfo(this.state.info);
   }
   RenderStreamSwitcher() {
     let e = this.props.steamID,
       t = this.props.onLocalStreamChange;
-    return t && A.stream[e]
-      ? (0, F.jsx)(Q, { value: e, options: A.stream, onChange: t })
+    return t && j.stream[e]
+      ? (0, I.jsx)(Ie, { value: e, options: j.stream, onChange: t })
       : null;
   }
   render() {
     let { info: e } = this.state;
     if (!e) return null;
     let t = ``;
-    e.m_nViewerCount && (t = ue(e.m_nViewerCount));
-    let n = A.bValid && A.stream && A.stream[e.m_steamIDBroadcast],
+    e.m_nViewerCount && (t = ce(e.m_nViewerCount));
+    let n = j.bValid && j.stream && j.stream[e.m_steamIDBroadcast],
       r =
         !this.props.bHideThumbnail &&
         this.props.bVerticalBroadcastChat &&
@@ -1816,34 +1816,34 @@ var Z = class extends P.Component {
         !this.props.bHideThumbnail &&
         this.props.bVerticalBroadcastChat &&
         n &&
-        A.gidEvent;
-    return (0, F.jsxs)(`div`, {
+        j.gidEvent;
+    return (0, I.jsxs)(`div`, {
       className: `BroadcastDetails`,
       children: [
         !this.props.bHideThumbnail &&
-          (0, F.jsx)(Ee, {
+          (0, I.jsx)(Te, {
             className: `broadcastDetailsThumbBlur`,
             src: e.m_strThumbnailUrl,
             draggable: !1,
             duration: 2500,
           }),
-        (0, F.jsxs)(`div`, {
+        (0, I.jsxs)(`div`, {
           className: `BroadcastDetailsHeader`,
           children: [
             e &&
               e.m_strAppTitle &&
-              (0, F.jsxs)(`div`, {
+              (0, I.jsxs)(`div`, {
                 className: `displayColumn`,
                 children: [
-                  (0, F.jsxs)(`div`, {
+                  (0, I.jsxs)(`div`, {
                     className: `Info`,
                     children: [
-                      (0, F.jsx)(`span`, {
+                      (0, I.jsx)(`span`, {
                         className: `AppTitle`,
                         children: e.m_strAppTitle,
                       }),
                       e.m_strTitle &&
-                        (0, F.jsxs)(`span`, {
+                        (0, I.jsxs)(`span`, {
                           className: `BroadcastTitle`,
                           children: [`\xA0- `, e.m_strTitle],
                         }),
@@ -1852,33 +1852,33 @@ var Z = class extends P.Component {
                     ],
                   }),
                   t &&
-                    (0, F.jsxs)(`div`, {
+                    (0, I.jsxs)(`div`, {
                       className: `BroadcastDetailsHeader_ViewerCount`,
                       children: [
-                        (0, F.jsx)(se, {}),
-                        _e(`#Broadcast_ViewerCount`, t),
+                        (0, I.jsx)(le, {}),
+                        me(`#Broadcast_ViewerCount`, t),
                       ],
                     }),
                 ],
               }),
             n &&
               this.props.onOpenLinkInNewWindow &&
-              (0, F.jsx)(`div`, {
+              (0, I.jsx)(`div`, {
                 className: `Actions`,
-                children: (0, F.jsx)(`div`, {
-                  onClick: (e) => this.props.onOpenLinkInNewWindow?.(e, A.link),
+                children: (0, I.jsx)(`div`, {
+                  onClick: (e) => this.props.onOpenLinkInNewWindow?.(e, j.link),
                   className: `BroadcastLink`,
-                  children: A.linkName,
+                  children: j.linkName,
                 }),
               }),
           ],
         }),
-        i && (0, F.jsx)(De, { gidEvent: A.gidEvent }),
+        i && (0, I.jsx)(Ee, { gidEvent: j.gidEvent }),
         r &&
-          (0, F.jsx)(u, {
+          (0, I.jsx)(u, {
             id:
-              A.bValid && A.stream && A.stream[e.m_steamIDBroadcast]
-                ? A.appID
+              j.bValid && j.stream && j.stream[e.m_steamIDBroadcast]
+                ? j.appID
                 : parseInt(e.m_strAppId),
             type: `game`,
             bPreferAssetWithoutOverride: !1,
@@ -1887,37 +1887,37 @@ var Z = class extends P.Component {
     });
   }
 };
-Z = C([a], Z);
-var Q = class extends P.Component {
+Q = O([a], Q);
+var Ie = class extends F.Component {
   showContextMenu(e) {
     let { options: t, value: n, onChange: r } = this.props,
       i = Object.keys(t).map((e) =>
-        (0, F.jsx)(
-          k,
-          { onSelected: () => r(e), bChecked: e === n, children: w(t[e]) },
+        (0, I.jsx)(
+          x,
+          { onSelected: () => r(e), bChecked: e === n, children: k(t[e]) },
           e,
         ),
       );
-    x((0, F.jsx)(g, { children: i }), e);
+    ae((0, I.jsx)(A, { children: i }), e);
   }
   render() {
     let { value: e, options: t } = this.props,
       n = t[e];
-    return (0, F.jsxs)(`div`, {
+    return (0, I.jsxs)(`div`, {
       className: `BroadcastLanguage`,
       onClick: this.showContextMenu,
       children: [
-        (0, F.jsxs)(`span`, { children: [`\xA0- `, w(n)] }),
-        (0, F.jsx)(`div`, {
+        (0, I.jsxs)(`span`, { children: [`\xA0- `, k(n)] }),
+        (0, I.jsx)(`div`, {
           className: `ContextMenuButton`,
-          children: (0, F.jsx)(h, {}),
+          children: (0, I.jsx)(v, {}),
         }),
       ],
     });
   }
 };
-C([T], Q.prototype, `showContextMenu`, null);
-var $ = class extends P.Component {
+O([E], Ie.prototype, `showContextMenu`, null);
+var $ = class extends F.Component {
   constructor(e) {
     (super(e), (this.state = { sizableRegion: [] }));
   }
@@ -1982,22 +1982,22 @@ var $ = class extends P.Component {
       this.setState({ sizableRegion: n }, () => this.OnSaveRegions()));
   }
   render() {
-    return (0, F.jsxs)(`div`, {
+    return (0, I.jsxs)(`div`, {
       className: `LinkOverlayContainer`,
       children: [
-        (0, F.jsxs)(`div`, {
+        (0, I.jsxs)(`div`, {
           className: `LinkOverlayValidRegion`,
           children: [
             !this.props.editMode && this.props.linkRegions
               ? this.props.linkRegions.map((e) => {
-                  let t = te(e.url);
-                  return (0, F.jsx)(
-                    ye,
+                  let t = se(e.url);
+                  return (0, I.jsx)(
+                    g,
                     {
                       href: e.url,
                       bForceExternal: t,
                       bUseLinkFilter: t,
-                      children: (0, F.jsx)(`div`, {
+                      children: (0, I.jsx)(`div`, {
                         className: `LinkRegion`,
                         style: {
                           left: e.left + `%`,
@@ -2005,7 +2005,7 @@ var $ = class extends P.Component {
                           width: e.width + `%`,
                           height: e.height + `%`,
                         },
-                        children: (0, F.jsxs)(`div`, {
+                        children: (0, I.jsxs)(`div`, {
                           className: `LinkRegionText`,
                           children: [e.link_description, ` `],
                         }),
@@ -2017,7 +2017,7 @@ var $ = class extends P.Component {
               : null,
             this.props.editMode &&
               this.state.sizableRegion.map((e, t) =>
-                (0, F.jsx)(
+                (0, I.jsx)(
                   p,
                   {
                     index: t,
@@ -2034,27 +2034,27 @@ var $ = class extends P.Component {
                 ),
               ),
             this.props.editMode &&
-              (0, F.jsx)(`div`, {
+              (0, I.jsx)(`div`, {
                 className: `AddLinkRegion`,
                 onClick: this.AddLinkRegion,
-                children: w(`#SteamTV_AddLinkRegion`),
+                children: k(`#SteamTV_AddLinkRegion`),
               }),
           ],
         }),
-        (0, F.jsx)(`div`, {
+        (0, I.jsx)(`div`, {
           className: `LinkOverlayInvalidRegion`,
-          children: (0, F.jsx)(`div`, {
-            children: w(`#SteamTV_LinkRegionReserved`),
+          children: (0, I.jsx)(`div`, {
+            children: k(`#SteamTV_LinkRegionReserved`),
           }),
         }),
       ],
     });
   }
 };
-(C([T], $.prototype, `AddLinkRegion`, null),
-  C([T], $.prototype, `LoadLinkRegion`, null),
-  C([T], $.prototype, `OnSaveRegions`, null),
-  C([T], $.prototype, `DeleteRegion`, null),
-  C([T], $.prototype, `UpdatePanel`, null),
-  ($ = C([a], $)));
-export { Ne as default };
+(O([E], $.prototype, `AddLinkRegion`, null),
+  O([E], $.prototype, `LoadLinkRegion`, null),
+  O([E], $.prototype, `OnSaveRegions`, null),
+  O([E], $.prototype, `DeleteRegion`, null),
+  O([E], $.prototype, `UpdatePanel`, null),
+  ($ = O([a], $)));
+export { Me as default };

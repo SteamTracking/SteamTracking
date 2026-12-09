@@ -19018,7 +19018,7 @@ var StoreGameRating = class t extends import_google_protobuf.Message {
           n,
           0,
           -1,
-          [2, 3, 4, 6],
+          [2, 3, 4, 6, 8],
           null,
         ));
     }
@@ -19069,6 +19069,22 @@ var StoreGameRating = class t extends import_google_protobuf.Message {
               n: 7,
               br: ReaderProto.readUint32,
               bw: WriterProto.writeUint32,
+            },
+            featured_creator_home_apps: {
+              n: 8,
+              c: StoreItem_BasicInfo_FeaturedCreatorHomeApp,
+              r: !0,
+              q: !0,
+            },
+            featured_creator_home_sort: {
+              n: 9,
+              br: ReaderProto.readEnum,
+              bw: WriterProto.writeEnum,
+            },
+            featured_creator_home_first_app_reason: {
+              n: 10,
+              br: ReaderProto.readEnum,
+              bw: WriterProto.writeEnum,
             },
           },
         }),
@@ -19181,6 +19197,79 @@ var StoreGameRating = class t extends import_google_protobuf.Message {
     }
     getClassName() {
       return `StoreItem_BasicInfo_CreatorHomeLink`;
+    }
+  },
+  StoreItem_BasicInfo_FeaturedCreatorHomeApp = class t
+    extends import_google_protobuf.Message
+  {
+    static ImplementsStaticInterface() {}
+    constructor(n = null) {
+      (super(),
+        t.prototype.appid || AddAccessors(t.M()),
+        import_google_protobuf.Message.initialize(
+          this,
+          n,
+          0,
+          -1,
+          void 0,
+          null,
+        ));
+    }
+    static sm_m;
+    static sm_mbf;
+    static M() {
+      return (
+        (t.sm_m ||= {
+          proto: t,
+          fields: {
+            appid: {
+              n: 1,
+              br: ReaderProto.readUint32,
+              bw: WriterProto.writeUint32,
+            },
+            creator_clan_account_id: {
+              n: 2,
+              br: ReaderProto.readUint32,
+              bw: WriterProto.writeUint32,
+            },
+          },
+        }),
+        t.sm_m
+      );
+    }
+    static MBF() {
+      return ((t.sm_mbf ||= RemapMetadataByField(t.M())), t.sm_mbf);
+    }
+    toObject(n = !1) {
+      return t.toObject(n, this);
+    }
+    static toObject(n, r) {
+      return ToObject(t.M(), n, r);
+    }
+    static fromObject(n) {
+      return FromObject(t.M(), n);
+    }
+    static deserializeBinary(n) {
+      let r = new import_google_protobuf.BinaryReader(n),
+        i = new t();
+      return t.deserializeBinaryFromReader(i, r);
+    }
+    static deserializeBinaryFromReader(n, r) {
+      return DeserializeBinary(t.MBF(), n, r);
+    }
+    serializeBinary() {
+      var n = new import_google_protobuf.BinaryWriter();
+      return (t.serializeBinaryToWriter(this, n), n.getResultBuffer());
+    }
+    static serializeBinaryToWriter(n, r) {
+      SerializeBinary(t.M(), n, r);
+    }
+    serializeBase64String() {
+      var n = new import_google_protobuf.BinaryWriter();
+      return (t.serializeBinaryToWriter(this, n), n.getResultBase64String());
+    }
+    getClassName() {
+      return `StoreItem_BasicInfo_FeaturedCreatorHomeApp`;
     }
   },
   StoreItem_Tag = class t extends import_google_protobuf.Message {
@@ -21134,6 +21223,12 @@ var StoreGameRating = class t extends import_google_protobuf.Message {
               n: 39,
               c: StoreItem_ExtraDetails_DLCForPurchase,
             },
+            public_branch_time_updated: {
+              n: 40,
+              br: ReaderProto.readUint32,
+              bw: WriterProto.writeUint32,
+            },
+            master_sub: { n: 41, c: StoreItem_ExtraDetails_MasterSub },
           },
         }),
         t.sm_m
@@ -23267,6 +23362,84 @@ var StoreGameRating = class t extends import_google_protobuf.Message {
     }
     getClassName() {
       return `StoreItem_ExtraDetails_DLCForPurchase_Dependency`;
+    }
+  },
+  StoreItem_ExtraDetails_MasterSub = class t
+    extends import_google_protobuf.Message
+  {
+    static ImplementsStaticInterface() {}
+    constructor(n = null) {
+      (super(),
+        t.prototype.has_purchase_option || AddAccessors(t.M()),
+        import_google_protobuf.Message.initialize(
+          this,
+          n,
+          0,
+          -1,
+          void 0,
+          null,
+        ));
+    }
+    static sm_m;
+    static sm_mbf;
+    static M() {
+      return (
+        (t.sm_m ||= {
+          proto: t,
+          fields: {
+            has_purchase_option: {
+              n: 1,
+              br: ReaderProto.readBool,
+              bw: WriterProto.writeBool,
+            },
+            more_info_page: {
+              n: 2,
+              br: ReaderProto.readString,
+              bw: WriterProto.writeString,
+            },
+            badge_image: {
+              n: 3,
+              br: ReaderProto.readString,
+              bw: WriterProto.writeString,
+            },
+          },
+        }),
+        t.sm_m
+      );
+    }
+    static MBF() {
+      return ((t.sm_mbf ||= RemapMetadataByField(t.M())), t.sm_mbf);
+    }
+    toObject(n = !1) {
+      return t.toObject(n, this);
+    }
+    static toObject(n, r) {
+      return ToObject(t.M(), n, r);
+    }
+    static fromObject(n) {
+      return FromObject(t.M(), n);
+    }
+    static deserializeBinary(n) {
+      let r = new import_google_protobuf.BinaryReader(n),
+        i = new t();
+      return t.deserializeBinaryFromReader(i, r);
+    }
+    static deserializeBinaryFromReader(n, r) {
+      return DeserializeBinary(t.MBF(), n, r);
+    }
+    serializeBinary() {
+      var n = new import_google_protobuf.BinaryWriter();
+      return (t.serializeBinaryToWriter(this, n), n.getResultBuffer());
+    }
+    static serializeBinaryToWriter(n, r) {
+      SerializeBinary(t.M(), n, r);
+    }
+    serializeBase64String() {
+      var n = new import_google_protobuf.BinaryWriter();
+      return (t.serializeBinaryToWriter(this, n), n.getResultBase64String());
+    }
+    getClassName() {
+      return `StoreItem_ExtraDetails_MasterSub`;
     }
   },
   StoreItem_OptInRegistrationTags = class t
@@ -25954,586 +26127,6 @@ function GET_BASE_URL() {
 function GET_BASE_WEB_PROPERTY() {
   return `help`;
 }
-var CAccountPrivacyCookiePreferences = class t
-    extends import_google_protobuf.Message
-  {
-    static ImplementsStaticInterface() {}
-    constructor(n = null) {
-      (super(),
-        t.prototype.version || AddAccessors(t.M()),
-        import_google_protobuf.Message.initialize(
-          this,
-          n,
-          0,
-          -1,
-          void 0,
-          null,
-        ));
-    }
-    static sm_m;
-    static sm_mbf;
-    static M() {
-      return (
-        (t.sm_m ||= {
-          proto: t,
-          fields: {
-            version: {
-              n: 1,
-              br: ReaderProto.readEnum,
-              bw: WriterProto.writeEnum,
-            },
-            preference_state: {
-              n: 2,
-              br: ReaderProto.readEnum,
-              bw: WriterProto.writeEnum,
-            },
-            content_customization: {
-              n: 3,
-              c: CAccountPrivacyCookiePreferences_ContentCustomization,
-            },
-            valve_analytics: {
-              n: 4,
-              c: CAccountPrivacyCookiePreferences_ValveAnalytics,
-            },
-            third_party_analytics: {
-              n: 5,
-              c: CAccountPrivacyCookiePreferences_ThirdPartyAnalytics,
-            },
-            third_party_content: {
-              n: 6,
-              c: CAccountPrivacyCookiePreferences_ThirdPartyContent,
-            },
-            utm_enabled: {
-              n: 7,
-              d: !0,
-              br: ReaderProto.readBool,
-              bw: WriterProto.writeBool,
-            },
-          },
-        }),
-        t.sm_m
-      );
-    }
-    static MBF() {
-      return ((t.sm_mbf ||= RemapMetadataByField(t.M())), t.sm_mbf);
-    }
-    toObject(n = !1) {
-      return t.toObject(n, this);
-    }
-    static toObject(n, r) {
-      return ToObject(t.M(), n, r);
-    }
-    static fromObject(n) {
-      return FromObject(t.M(), n);
-    }
-    static deserializeBinary(n) {
-      let r = new import_google_protobuf.BinaryReader(n),
-        i = new t();
-      return t.deserializeBinaryFromReader(i, r);
-    }
-    static deserializeBinaryFromReader(n, r) {
-      return DeserializeBinary(t.MBF(), n, r);
-    }
-    serializeBinary() {
-      var n = new import_google_protobuf.BinaryWriter();
-      return (t.serializeBinaryToWriter(this, n), n.getResultBuffer());
-    }
-    static serializeBinaryToWriter(n, r) {
-      SerializeBinary(t.M(), n, r);
-    }
-    serializeBase64String() {
-      var n = new import_google_protobuf.BinaryWriter();
-      return (t.serializeBinaryToWriter(this, n), n.getResultBase64String());
-    }
-    getClassName() {
-      return `CAccountPrivacyCookiePreferences`;
-    }
-  },
-  CAccountPrivacyCookiePreferences_ContentCustomization = class t
-    extends import_google_protobuf.Message
-  {
-    static ImplementsStaticInterface() {}
-    constructor(n = null) {
-      (super(),
-        t.prototype.recentapps || AddAccessors(t.M()),
-        import_google_protobuf.Message.initialize(
-          this,
-          n,
-          0,
-          -1,
-          void 0,
-          null,
-        ));
-    }
-    static sm_m;
-    static sm_mbf;
-    static M() {
-      return (
-        (t.sm_m ||= {
-          proto: t,
-          fields: {
-            recentapps: {
-              n: 1,
-              br: ReaderProto.readBool,
-              bw: WriterProto.writeBool,
-            },
-          },
-        }),
-        t.sm_m
-      );
-    }
-    static MBF() {
-      return ((t.sm_mbf ||= RemapMetadataByField(t.M())), t.sm_mbf);
-    }
-    toObject(n = !1) {
-      return t.toObject(n, this);
-    }
-    static toObject(n, r) {
-      return ToObject(t.M(), n, r);
-    }
-    static fromObject(n) {
-      return FromObject(t.M(), n);
-    }
-    static deserializeBinary(n) {
-      let r = new import_google_protobuf.BinaryReader(n),
-        i = new t();
-      return t.deserializeBinaryFromReader(i, r);
-    }
-    static deserializeBinaryFromReader(n, r) {
-      return DeserializeBinary(t.MBF(), n, r);
-    }
-    serializeBinary() {
-      var n = new import_google_protobuf.BinaryWriter();
-      return (t.serializeBinaryToWriter(this, n), n.getResultBuffer());
-    }
-    static serializeBinaryToWriter(n, r) {
-      SerializeBinary(t.M(), n, r);
-    }
-    serializeBase64String() {
-      var n = new import_google_protobuf.BinaryWriter();
-      return (t.serializeBinaryToWriter(this, n), n.getResultBase64String());
-    }
-    getClassName() {
-      return `CAccountPrivacyCookiePreferences_ContentCustomization`;
-    }
-  },
-  CAccountPrivacyCookiePreferences_ValveAnalytics = class t
-    extends import_google_protobuf.Message
-  {
-    static ImplementsStaticInterface() {}
-    constructor(n = null) {
-      (super(),
-        t.prototype.product_impressions_tracking || AddAccessors(t.M()),
-        import_google_protobuf.Message.initialize(
-          this,
-          n,
-          0,
-          -1,
-          void 0,
-          null,
-        ));
-    }
-    static sm_m;
-    static sm_mbf;
-    static M() {
-      return (
-        (t.sm_m ||= {
-          proto: t,
-          fields: {
-            product_impressions_tracking: {
-              n: 1,
-              br: ReaderProto.readBool,
-              bw: WriterProto.writeBool,
-            },
-          },
-        }),
-        t.sm_m
-      );
-    }
-    static MBF() {
-      return ((t.sm_mbf ||= RemapMetadataByField(t.M())), t.sm_mbf);
-    }
-    toObject(n = !1) {
-      return t.toObject(n, this);
-    }
-    static toObject(n, r) {
-      return ToObject(t.M(), n, r);
-    }
-    static fromObject(n) {
-      return FromObject(t.M(), n);
-    }
-    static deserializeBinary(n) {
-      let r = new import_google_protobuf.BinaryReader(n),
-        i = new t();
-      return t.deserializeBinaryFromReader(i, r);
-    }
-    static deserializeBinaryFromReader(n, r) {
-      return DeserializeBinary(t.MBF(), n, r);
-    }
-    serializeBinary() {
-      var n = new import_google_protobuf.BinaryWriter();
-      return (t.serializeBinaryToWriter(this, n), n.getResultBuffer());
-    }
-    static serializeBinaryToWriter(n, r) {
-      SerializeBinary(t.M(), n, r);
-    }
-    serializeBase64String() {
-      var n = new import_google_protobuf.BinaryWriter();
-      return (t.serializeBinaryToWriter(this, n), n.getResultBase64String());
-    }
-    getClassName() {
-      return `CAccountPrivacyCookiePreferences_ValveAnalytics`;
-    }
-  },
-  CAccountPrivacyCookiePreferences_ThirdPartyAnalytics = class t
-    extends import_google_protobuf.Message
-  {
-    static ImplementsStaticInterface() {}
-    constructor(n = null) {
-      (super(),
-        t.prototype.google_analytics || AddAccessors(t.M()),
-        import_google_protobuf.Message.initialize(
-          this,
-          n,
-          0,
-          -1,
-          void 0,
-          null,
-        ));
-    }
-    static sm_m;
-    static sm_mbf;
-    static M() {
-      return (
-        (t.sm_m ||= {
-          proto: t,
-          fields: {
-            google_analytics: {
-              n: 1,
-              br: ReaderProto.readBool,
-              bw: WriterProto.writeBool,
-            },
-          },
-        }),
-        t.sm_m
-      );
-    }
-    static MBF() {
-      return ((t.sm_mbf ||= RemapMetadataByField(t.M())), t.sm_mbf);
-    }
-    toObject(n = !1) {
-      return t.toObject(n, this);
-    }
-    static toObject(n, r) {
-      return ToObject(t.M(), n, r);
-    }
-    static fromObject(n) {
-      return FromObject(t.M(), n);
-    }
-    static deserializeBinary(n) {
-      let r = new import_google_protobuf.BinaryReader(n),
-        i = new t();
-      return t.deserializeBinaryFromReader(i, r);
-    }
-    static deserializeBinaryFromReader(n, r) {
-      return DeserializeBinary(t.MBF(), n, r);
-    }
-    serializeBinary() {
-      var n = new import_google_protobuf.BinaryWriter();
-      return (t.serializeBinaryToWriter(this, n), n.getResultBuffer());
-    }
-    static serializeBinaryToWriter(n, r) {
-      SerializeBinary(t.M(), n, r);
-    }
-    serializeBase64String() {
-      var n = new import_google_protobuf.BinaryWriter();
-      return (t.serializeBinaryToWriter(this, n), n.getResultBase64String());
-    }
-    getClassName() {
-      return `CAccountPrivacyCookiePreferences_ThirdPartyAnalytics`;
-    }
-  },
-  CAccountPrivacyCookiePreferences_ThirdPartyContent = class t
-    extends import_google_protobuf.Message
-  {
-    static ImplementsStaticInterface() {}
-    constructor(n = null) {
-      (super(),
-        t.prototype.youtube || AddAccessors(t.M()),
-        import_google_protobuf.Message.initialize(
-          this,
-          n,
-          0,
-          -1,
-          void 0,
-          null,
-        ));
-    }
-    static sm_m;
-    static sm_mbf;
-    static M() {
-      return (
-        (t.sm_m ||= {
-          proto: t,
-          fields: {
-            youtube: {
-              n: 1,
-              br: ReaderProto.readBool,
-              bw: WriterProto.writeBool,
-            },
-            vimeo: {
-              n: 2,
-              br: ReaderProto.readBool,
-              bw: WriterProto.writeBool,
-            },
-            sketchfab: {
-              n: 3,
-              br: ReaderProto.readBool,
-              bw: WriterProto.writeBool,
-            },
-            twitter: {
-              n: 4,
-              br: ReaderProto.readBool,
-              bw: WriterProto.writeBool,
-            },
-          },
-        }),
-        t.sm_m
-      );
-    }
-    static MBF() {
-      return ((t.sm_mbf ||= RemapMetadataByField(t.M())), t.sm_mbf);
-    }
-    toObject(n = !1) {
-      return t.toObject(n, this);
-    }
-    static toObject(n, r) {
-      return ToObject(t.M(), n, r);
-    }
-    static fromObject(n) {
-      return FromObject(t.M(), n);
-    }
-    static deserializeBinary(n) {
-      let r = new import_google_protobuf.BinaryReader(n),
-        i = new t();
-      return t.deserializeBinaryFromReader(i, r);
-    }
-    static deserializeBinaryFromReader(n, r) {
-      return DeserializeBinary(t.MBF(), n, r);
-    }
-    serializeBinary() {
-      var n = new import_google_protobuf.BinaryWriter();
-      return (t.serializeBinaryToWriter(this, n), n.getResultBuffer());
-    }
-    static serializeBinaryToWriter(n, r) {
-      SerializeBinary(t.M(), n, r);
-    }
-    serializeBase64String() {
-      var n = new import_google_protobuf.BinaryWriter();
-      return (t.serializeBinaryToWriter(this, n), n.getResultBase64String());
-    }
-    getClassName() {
-      return `CAccountPrivacyCookiePreferences_ThirdPartyContent`;
-    }
-  },
-  CAccountPrivacy_GetCookiePreferences_Request = class t
-    extends import_google_protobuf.Message
-  {
-    static ImplementsStaticInterface() {}
-    constructor(t = null) {
-      (super(),
-        import_google_protobuf.Message.initialize(
-          this,
-          t,
-          0,
-          -1,
-          void 0,
-          null,
-        ));
-    }
-    toObject(n = !1) {
-      return t.toObject(n, this);
-    }
-    static toObject(t, n) {
-      return t ? { $jspbMessageInstance: n } : {};
-    }
-    static fromObject(n) {
-      return new t();
-    }
-    static deserializeBinary(n) {
-      let r = new import_google_protobuf.BinaryReader(n),
-        i = new t();
-      return t.deserializeBinaryFromReader(i, r);
-    }
-    static deserializeBinaryFromReader(t, n) {
-      return t;
-    }
-    serializeBinary() {
-      var n = new import_google_protobuf.BinaryWriter();
-      return (t.serializeBinaryToWriter(this, n), n.getResultBuffer());
-    }
-    static serializeBinaryToWriter(t, n) {}
-    serializeBase64String() {
-      var n = new import_google_protobuf.BinaryWriter();
-      return (t.serializeBinaryToWriter(this, n), n.getResultBase64String());
-    }
-    getClassName() {
-      return `CAccountPrivacy_GetCookiePreferences_Request`;
-    }
-  },
-  CAccountPrivacy_GetCookiePreferences_Response = class t
-    extends import_google_protobuf.Message
-  {
-    static ImplementsStaticInterface() {}
-    constructor(n = null) {
-      (super(),
-        t.prototype.preferences || AddAccessors(t.M()),
-        import_google_protobuf.Message.initialize(
-          this,
-          n,
-          0,
-          -1,
-          void 0,
-          null,
-        ));
-    }
-    static sm_m;
-    static sm_mbf;
-    static M() {
-      return (
-        (t.sm_m ||= {
-          proto: t,
-          fields: {
-            preferences: { n: 1, c: CAccountPrivacyCookiePreferences },
-          },
-        }),
-        t.sm_m
-      );
-    }
-    static MBF() {
-      return ((t.sm_mbf ||= RemapMetadataByField(t.M())), t.sm_mbf);
-    }
-    toObject(n = !1) {
-      return t.toObject(n, this);
-    }
-    static toObject(n, r) {
-      return ToObject(t.M(), n, r);
-    }
-    static fromObject(n) {
-      return FromObject(t.M(), n);
-    }
-    static deserializeBinary(n) {
-      let r = new import_google_protobuf.BinaryReader(n),
-        i = new t();
-      return t.deserializeBinaryFromReader(i, r);
-    }
-    static deserializeBinaryFromReader(n, r) {
-      return DeserializeBinary(t.MBF(), n, r);
-    }
-    serializeBinary() {
-      var n = new import_google_protobuf.BinaryWriter();
-      return (t.serializeBinaryToWriter(this, n), n.getResultBuffer());
-    }
-    static serializeBinaryToWriter(n, r) {
-      SerializeBinary(t.M(), n, r);
-    }
-    serializeBase64String() {
-      var n = new import_google_protobuf.BinaryWriter();
-      return (t.serializeBinaryToWriter(this, n), n.getResultBase64String());
-    }
-    getClassName() {
-      return `CAccountPrivacy_GetCookiePreferences_Response`;
-    }
-  },
-  AccountPrivacyService;
-(function (t) {
-  function n(t, n, r) {
-    return t.SendMsg(
-      `AccountPrivacy.GetCookiePreferences#1`,
-      initProtoBufMsgForServiceMethod(
-        CAccountPrivacy_GetCookiePreferences_Request,
-        n,
-        r,
-      ),
-      CAccountPrivacy_GetCookiePreferences_Response,
-      { bConstMethod: !0, ePrivilege: 1, rgBrowserAPISites: [`all`] },
-    );
-  }
-  t.GetCookiePreferences = n;
-})((AccountPrivacyService ||= {}));
-function IsCookieAllowedByPreferences(t) {
-  if (t.preferenceControls.isTechnicallyNecessary) return !0;
-  let n = GetCurrentCookiePreferences();
-  if (!n) return !1;
-  switch (n.preference_state) {
-    case 1:
-    case 0:
-      return !0;
-    case 2:
-    case 4:
-      return !1;
-  }
-  return (
-    `IsAllowed` in t.preferenceControls && t.preferenceControls.IsAllowed(n)
-  );
-}
-var k_preferencesCookie = {
-    name: `cookieSettings`,
-    options: {
-      secure: !0,
-      httpOnly: !1,
-      path: `/`,
-      sameSite: `none`,
-      maxAge: 31536e6,
-    },
-    preferenceControls: { isTechnicallyNecessary: !0 },
-  },
-  k_sessionIDCookie = {
-    name: `sessionid`,
-    options: { secure: !0, path: `/`, sameSite: `none` },
-    preferenceControls: { isTechnicallyNecessary: !0 },
-  },
-  k_responsiveViewPrefsCookie = {
-    name: `strResponsiveViewPrefs`,
-    options: { maxAge: 31536e6 },
-    preferenceControls: { isTechnicallyNecessary: !0 },
-  },
-  k_spoofedSteamIDCookie = {
-    name: `steamLoginSpoofSteamID`,
-    options: { path: `/`, secure: !0 },
-    preferenceControls: { isTechnicallyNecessary: !0 },
-  };
-function ReadCookie(t) {
-  if (!(`document` in globalThis) || !document.cookie) return;
-  let n = document.cookie.match(`(^|; )` + t.name + `=([^;]*)`);
-  if (n && n[2]) return decodeURIComponent(n[2]);
-}
-function WriteCookie(t, n) {
-  if (!(`document` in globalThis) || !IsCookieAllowedByPreferences(t)) return;
-  let r = t.options?.path ?? `/`,
-    i = ``;
-  (t.options?.expires
-    ? (i += `;expires=` + t.options.expires.toUTCString())
-    : t.options?.maxAge &&
-      (i += `;max-age=` + Math.floor(t.options.maxAge / 1e3)),
-    t.options?.secure && (i += `;secure`),
-    (document.cookie =
-      encodeURIComponent(t.name) +
-      `=` +
-      encodeURIComponent(n) +
-      i +
-      `;path=` +
-      r));
-}
-function ClearCookie(t) {
-  return WriteCookie(
-    { ...t, options: { ...t.options, expires: new Date(0) } },
-    ``,
-  );
-}
-function GetCurrentCookiePreferences() {
-  return window.SSR?.renderContext?.cookiePrefs;
-}
 function __decorate(t, n, r, i) {
   var o = arguments.length,
     s =
@@ -28851,7 +28444,8 @@ var Logger = new CLog(`FocusNavigationMovement`),
         this.m_bMounted &&
           t.BFocusWithin() &&
           (AssertMsg(
-            !this.m_ActiveChild && this.BFocusWithin(),
+            (!this.m_ActiveChild || this.m_ActiveChild == t) &&
+              this.BFocusWithin(),
             `Invalid focus state in AddChild`,
           ),
           this.SetActiveChild(this.m_rgChildren.length - 1)));
@@ -31568,154 +31162,146 @@ function GetStoreNavLink(t, n, r, i) {
 }
 export {
   useCallbackList as $,
-  initProtoBufMsgForServiceMethod as $t,
+  RemapValClamped as $t,
   ENavPreferPosition as A,
-  BIsEFriendRelationshipFriend as An,
-  AssetURL as At,
+  PchLanguageToELanguage as An,
+  GetConfigJSON as At,
   AddMissingStylesheetsToWindow as B,
-  BIsChinaRealm as Bn,
-  CommunityConfig as Bt,
+  StoreBrowseItemDataRequest as Bt,
   useActiveFocusNavTreeContext as C,
-  FromObject as Cn,
-  GET_BASE_URL as Ct,
+  BIsReducedUILauncher as Cn,
+  AssetURL as Ct,
   GetNavTreeBridgeGlobal as D,
-  ToObject as Dn,
-  IsSteamChina as Dt,
+  EUIModeToString as Dn,
+  UserConfig as Dt,
   PanelFlowChildrenToNavLayout as E,
-  SerializeBinary as En,
-  IsPlatformWindows as Et,
+  ENotificationLocationToString as En,
+  GetWebConfig as Et,
   FindAncestrally as F,
-  EUIModeToString as Fn,
-  GetSessionID as Ft,
+  require_react as Fn,
+  UserConfig$1 as Ft,
   GetOwningWindowForElement$1 as G,
-  EStoreItemTypeToString as Gt,
+  CProtoBufMsg as Gt,
   BIsParentOrSelf as H,
-  require_react_dom as Hn,
-  UserConfig$1 as Ht,
+  StoreItem as Ht,
   useGamepadEvents as I,
-  EWindowBringToFront as In,
-  InitConfig as It,
+  CStoreBrowse_GetItems_Request as It,
   HandleMutationAddAndRemove as J,
-  StoreBrowseService as Jt,
+  CUtlBuffer as Jt,
   GetOwningWindowForEvent as K,
-  StoreBrowseContext as Kt,
+  initProtoBufMsgForServiceMethod as Kt,
   EFocusSource as L,
-  MapKoreanaToKorean as Ln,
-  GetConfigJSON as Lt,
+  CStoreBrowse_GetItems_Response as Lt,
   DeltaVec2 as M,
-  ELanguagePchLanguage as Mn,
-  GetSteamUIConfig as Mt,
+  BIsChinaRealm as Mn,
+  GetCookie as Mt,
   Dist2 as N,
-  ELanguagePchWebLanguageCode as Nn,
-  GetWebConfig as Nt,
+  ESteamRealm as Nn,
+  CommunityConfig as Nt,
   EFlowDir as O,
-  WriterProto as On,
-  UNKNOWN_BASE_URL as Ot,
+  EWindowBringToFront as On,
+  GetSessionID as Ot,
   OriginPos2 as P,
-  ENotificationLocationToString as Pn,
-  UserConfig as Pt,
+  require_react_dom as Pn,
+  Config$1 as Pt,
   require_classnames as Q,
-  CProtoBufMsg as Qt,
+  RemapVal as Qt,
   EGamepadButton as R,
-  PchLanguageToELanguage as Rn,
-  GetOptionalConfigJSON as Rt,
+  EStoreItemTypeToString as Rt,
   FocusNavigationRoot as S,
-  DeserializeBinary as Sn,
-  ConfigContextRoot as St,
+  BIsEFriendRelationshipFriend as Sn,
+  useInGamepadUI as St,
   useShowDebugFocusRing as T,
-  RemapMetadataByField as Tn,
-  IsPlatformMac as Tt,
+  ELanguagePchWebLanguageCode as Tn,
+  GetSteamUIConfig as Tt,
   ClientRectToScreenCoords as U,
-  require_react as Un,
-  CStoreBrowse_GetItems_Request as Ut,
+  StoreItemID as Ut,
   AddStylesheetsToDocument as V,
-  ESteamRealm as Vn,
-  Config$1 as Vt,
+  StoreBrowseService as Vt,
   ComputeZoomForElement as W,
-  CStoreBrowse_GetItems_Response as Wt,
+  CStorePageFilter as Wt,
   AudioStore as X,
-  StoreItemID as Xt,
+  k_LinkRegex as Xt,
   RunWhenDocumentReady as Y,
-  StoreItem as Yt,
+  k_EMsgServiceMethodCallFromClientNonAuthed as Yt,
   ENavigationSoundType as Z,
-  CStorePageFilter as Zt,
+  Clamp as Zt,
   FocusRingNavigationContext as _,
-  FindAndRemoveWhere as _n,
-  k_preferencesCookie as _t,
+  RemapMetadataByField as _n,
+  GET_BASE_WEB_PROPERTY as _t,
   CStoreNavEvents as a,
-  RemapVal as an,
+  UserContentDescriptorPreferences as an,
   useMultipleRefs as at,
   useHandleRequestFocusEvent as b,
-  AssertNever as bn,
-  k_spoofedSteamIDCookie as bt,
+  WriterProto as bn,
+  IsSteamChina as bt,
   FocusableButton as c,
-  CCDDBAppDetailCommon as cn,
+  FindAndRemove as cn,
   useSetRef as ct,
   FocusableTextarea as d,
-  CLocalizationToken as dn,
+  AssertMsg as dn,
   BShouldLanguageUseRTL as dt,
-  BinaryToHex as en,
+  ErrorReportingStore as en,
   useForceUpdate as et,
   useActivateNavTree as f,
-  CMsgIPAddress as fn,
+  AssertNever as fn,
   __vitePreload as ft,
   FocusReactiveDiv as g,
-  FindAndRemove as gn,
-  ReadCookie as gt,
+  ReaderProto as gn,
+  GET_BASE_URL as gt,
   ExpandNavProps as h,
-  bind as hn,
-  ClearCookie as ht,
+  FromObject as hn,
+  ConfigContextRoot as ht,
   useStoreNavLink as i,
-  Clamp as in,
+  CMsgIPAddress as in,
   setRef as it,
   EScrollIntoViewType as j,
-  BIsReducedUILauncher as jn,
-  Config as jt,
+  k_GIDNil as jn,
+  GetOptionalConfigJSON as jt,
   ENavLayout as k,
-  require_google_protobuf as kn,
-  useInGamepadUI as kt,
+  MapKoreanaToKorean as kn,
+  InitConfig as kt,
   FocusableDiv as l,
-  CClanEventData as ln,
+  FindAndRemoveWhere as ln,
   CreateProjectLocalization as lt,
   ExpandGamepadEventProps as m,
-  CCallbackList as mn,
+  DeserializeBinary as mn,
   __decorate as mt,
   NavEventContext as n,
-  k_EMsgServiceMethodCallFromClientNonAuthed as nn,
+  CClanEventData as nn,
   useValueWasTrueRecentlyOrNow as nt,
   CreateFocusNavRef as o,
-  RemapValClamped as on,
+  CCallbackList as on,
   useRefAndShareWith as ot,
   DefaultOKHandler as p,
-  UserContentDescriptorPreferences as pn,
+  AddAccessors as pn,
   require_jsx_runtime as pt,
   GetStyleSheetLinks as q,
-  StoreBrowseItemDataRequest as qt,
+  BinaryToHex as qt,
   useStoreNavEventContext as r,
-  k_LinkRegex as rn,
+  CClanMatchEventByRange as rn,
   MergeRefs as rt,
   FocusableAnchor as s,
-  ErrorReportingStore as sn,
+  bind as sn,
   useRefCallbackWithCleanup as st,
   GetStoreNavLink as t,
-  CUtlBuffer as tn,
+  CCDDBAppDetailCommon as tn,
   useLazyMemoizedValue as tt,
   FocusableInput as u,
-  CClanMatchEventByRange as un,
+  MoveElement as un,
   CurrentLocalizationSettings as ut,
   GamepadNavigationContext as v,
-  MoveElement as vn,
-  k_responsiveViewPrefsCookie as vt,
+  SerializeBinary as vn,
+  IsPlatformMac as vt,
   useNavigationSourceSupportsFocus as w,
-  ReaderProto as wn,
-  GET_BASE_WEB_PROPERTY as wt,
+  ELanguagePchLanguage as wn,
+  Config as wt,
   FocusNavRootContainer as x,
-  AddAccessors as xn,
-  AccountPrivacyService as xt,
+  require_google_protobuf as xn,
+  UNKNOWN_BASE_URL as xt,
   useFocusNavRef as y,
-  AssertMsg as yn,
-  k_sessionIDCookie as yt,
+  ToObject as yn,
+  IsPlatformWindows as yt,
   CLog as z,
-  k_GIDNil as zn,
-  GetCookie as zt,
+  StoreBrowseContext as zt,
 };

@@ -16,187 +16,187 @@ const __vite__mapDeps = (
 
 import { o as e, r as t } from "./chunk~f025431ab0.js";
 import {
-  C as n,
-  Ct as r,
-  It as i,
-  K as a,
-  M as o,
-  N as s,
-  R as c,
-  S as l,
-  St as u,
-  T as d,
-  V as f,
-  bt as ee,
-  k as p,
-  ot as te,
-  q as m,
-  st as ne,
-  wt as re,
-  xt as h,
-  z as g,
+  B as n,
+  C as r,
+  Ct as i,
+  Et as a,
+  J as o,
+  M as s,
+  N as c,
+  Rt as l,
+  S as u,
+  St as d,
+  T as ee,
+  Tt as f,
+  U as p,
+  V as m,
+  Y as h,
+  ct as te,
+  k as ne,
+  lt as re,
+  wt as ie,
 } from "./chunk~01cfc309bf.js";
-import { a as ie, f as _, u as ae } from "./chunk~93de6fa506.js";
-import { d as oe } from "./chunk~1e67c3e4e4.js";
-import { t as se } from "./chunk~eefd71512b.js";
+import { a as ae, f as g, u as oe } from "./chunk~93de6fa506.js";
+import { d as se } from "./chunk~1e67c3e4e4.js";
+import { t as ce } from "./chunk~eefd71512b.js";
 import {
-  _ as ce,
-  f as le,
-  g as ue,
-  n as de,
-  t as fe,
+  _ as le,
+  f as ue,
+  g as de,
+  n as fe,
+  t as pe,
 } from "./chunk~05a38bc848.js";
-import { n as pe } from "./chunk~0278ae6236.js";
+import { n as me } from "./chunk~0278ae6236.js";
 import "./chunk~4e18b7e430.js";
-import { n as me } from "./chunk~c55d6473b2.js";
-import { n as v, t as he } from "./chunk~a35e3605eb.js";
-import { n as ge } from "./chunk~a7c5e71e12.js";
-import { n as _e } from "./chunk~bc8f991cc0.js";
+import { n as he } from "./chunk~c55d6473b2.js";
+import { n as _, t as ge } from "./chunk~a35e3605eb.js";
+import { n as _e } from "./chunk~a7c5e71e12.js";
+import { n as ve } from "./chunk~bc8f991cc0.js";
 import {
-  $ as y,
-  $d as ve,
-  Ap as b,
-  Bf as ye,
-  Bu as be,
-  Ci as xe,
-  Cp as x,
-  Cu as S,
-  Df as C,
-  E as Se,
-  Ei as w,
-  El as Ce,
-  Fh as we,
-  Fo as Te,
-  Go as Ee,
-  Gp as T,
-  Ih as E,
-  Is as De,
-  Iu as Oe,
-  Jo as ke,
-  Lo as Ae,
-  N as je,
-  Nu as D,
-  Qd as O,
-  Ro as Me,
-  Si as Ne,
-  Su as k,
-  Uo as Pe,
-  Vi as Fe,
-  Wf as Ie,
-  Yf as Le,
-  Yi as Re,
-  Ym as ze,
-  Yo as Be,
-  Zf as Ve,
-  Zm as He,
-  _h as A,
-  _i as Ue,
-  _t as We,
-  ai as Ge,
-  as as Ke,
-  bi as qe,
-  bu as j,
-  c as Je,
-  dt as Ye,
-  es as M,
-  gf as Xe,
-  ii as Ze,
-  kp as N,
-  mi as Qe,
-  mu as $e,
-  nf as et,
-  os as tt,
-  pi as nt,
-  qm as rt,
-  qo as P,
-  rc as it,
-  rf as at,
-  sp as ot,
-  tu as st,
-  vi as ct,
-  vp as lt,
-  wp as ut,
-  xi as dt,
-  yi as ft,
+  $ as v,
+  $d as ye,
+  $m as be,
+  Ap as y,
+  Bf as xe,
+  Bu as Se,
+  Ci as Ce,
+  Cp as b,
+  Cu as x,
+  Df as S,
+  E as we,
+  Ei as C,
+  El as Te,
+  Fo as Ee,
+  Go as De,
+  Gp as w,
+  Is as Oe,
+  Iu as ke,
+  Jo as Ae,
+  Lh as je,
+  Lo as Me,
+  N as Ne,
+  Nu as T,
+  Qd as E,
+  Rh as D,
+  Ro as Pe,
+  Si as Fe,
+  Su as O,
+  Uo as Ie,
+  Vi as Le,
+  Wf as Re,
+  Yf as ze,
+  Yi as Be,
+  Ym as Ve,
+  Yo as He,
+  Zf as Ue,
+  Zm as We,
+  _i as Ge,
+  _t as Ke,
+  ai as qe,
+  as as Je,
+  bi as Ye,
+  bu as k,
+  c as Xe,
+  dt as Ze,
+  es as A,
+  gf as Qe,
+  ii as $e,
+  kp as j,
+  mi as et,
+  mu as tt,
+  nf as nt,
+  os as rt,
+  pi as it,
+  qo as M,
+  rc as at,
+  rf as ot,
+  sp as st,
+  tu as ct,
+  vi as lt,
+  vp as ut,
+  wp as dt,
+  xi as ft,
+  yh as N,
+  yi as pt,
 } from "./main.js";
-import { n as pt, t as mt } from "./chunk~65da1d3223.js";
-var F = e(i()),
-  I = ne(),
-  L = e(p()),
-  ht = e(d()),
-  gt = `p2qHAjJueVk-`,
-  _t = `z7ELsY1zt-M-`,
-  vt = `rIoW7wYpbBY-`,
-  yt = `Xen-Cls5O14-`,
-  bt = `LaHmAVJETcU-`,
-  xt = `O-zq4PqisDQ-`,
-  St = `mgdmZBRFg8w-`,
-  Ct = `OJboGmDV8vM-`,
-  wt = `X1rC-yWVtvw-`,
-  Tt = `C5AkaKn-eYk-`,
-  Et = `-I-g6uoCik0-`,
-  Dt = `inRjWa-7gLI-`,
-  Ot = `MTmVFSRfvm8-`,
-  R = { ProfileURL: `` },
-  kt = l((e) => {
+import { n as mt, t as ht } from "./chunk~65da1d3223.js";
+var P = e(l()),
+  F = re(),
+  I = e(ne()),
+  gt = e(ee()),
+  _t = `p2qHAjJueVk-`,
+  vt = `z7ELsY1zt-M-`,
+  yt = `rIoW7wYpbBY-`,
+  bt = `Xen-Cls5O14-`,
+  xt = `LaHmAVJETcU-`,
+  St = `O-zq4PqisDQ-`,
+  Ct = `mgdmZBRFg8w-`,
+  wt = `OJboGmDV8vM-`,
+  Tt = `X1rC-yWVtvw-`,
+  Et = `C5AkaKn-eYk-`,
+  Dt = `-I-g6uoCik0-`,
+  Ot = `inRjWa-7gLI-`,
+  kt = `MTmVFSRfvm8-`,
+  L = { ProfileURL: `` },
+  At = u((e) => {
     let { persona: t, className: n, ...r } = e;
     if (!t || !t.is_online) return null;
     let i = t.HasStateFlag(512),
-      a = t.HasStateFlag(Te),
+      a = t.HasStateFlag(Ee),
       o = t.m_eGamingDeviceType == 544,
       s = t.m_eGamingDeviceType == 545,
       c = !o && !s && !a && t.HasStateFlag(1024);
-    return (0, I.jsxs)(F.Fragment, {
+    return (0, F.jsxs)(P.Fragment, {
       children: [
         i &&
-          (0, I.jsx)(`div`, {
-            className: j(n, `da-aiolTzeA-`, `blHJJNodWx8-`, v(t)),
-            title: O(`#Platform_Hint_Mobile`),
+          (0, F.jsx)(`div`, {
+            className: k(n, `da-aiolTzeA-`, `blHJJNodWx8-`, _(t)),
+            title: E(`#Platform_Hint_Mobile`),
             ...r,
-            children: (0, I.jsx)(de, {}),
+            children: (0, F.jsx)(fe, {}),
           }),
         a &&
-          (0, I.jsx)(`div`, {
-            className: j(n, `da-aiolTzeA-`, `BcFXA8lWH3E-`, v(t)),
-            title: O(`#Platform_Hint_VR`),
+          (0, F.jsx)(`div`, {
+            className: k(n, `da-aiolTzeA-`, `BcFXA8lWH3E-`, _(t)),
+            title: E(`#Platform_Hint_VR`),
             ...r,
-            children: (0, I.jsx)(st, {}),
+            children: (0, F.jsx)(ct, {}),
           }),
         c &&
-          (0, I.jsx)(`div`, {
-            className: j(n, `da-aiolTzeA-`, void 0, v(t)),
-            title: O(`#Platform_Hint_BigPicture`),
+          (0, F.jsx)(`div`, {
+            className: k(n, `da-aiolTzeA-`, void 0, _(t)),
+            title: E(`#Platform_Hint_BigPicture`),
             ...r,
-            children: (0, I.jsx)(it, {}),
+            children: (0, F.jsx)(at, {}),
           }),
         o &&
-          (0, I.jsx)(`div`, {
-            className: j(n, `da-aiolTzeA-`, `mTNeCLqRe-M-`, v(t)),
-            title: O(`#Platform_Hint_SteamDeck`),
+          (0, F.jsx)(`div`, {
+            className: k(n, `da-aiolTzeA-`, `mTNeCLqRe-M-`, _(t)),
+            title: E(`#Platform_Hint_SteamDeck`),
             ...r,
-            children: (0, I.jsx)(Ce, {}),
+            children: (0, F.jsx)(Te, {}),
           }),
         s &&
-          (0, I.jsx)(`div`, {
-            className: j(n, `da-aiolTzeA-`, `mTNeCLqRe-M-`, v(t)),
-            title: O(`#Platform_Hint_LegionGoS`),
+          (0, F.jsx)(`div`, {
+            className: k(n, `da-aiolTzeA-`, `mTNeCLqRe-M-`, _(t)),
+            title: E(`#Platform_Hint_LegionGoS`),
             ...r,
-            children: (0, I.jsx)(Ce, {}),
+            children: (0, F.jsx)(Te, {}),
           }),
       ],
     });
   }),
-  At = `SF1sJnuMqxw-`,
-  jt = `rALHh8gNXzk-`,
-  Mt = `BPUdGzLfnOs-`,
-  Nt = `JOLhLnwh07k-`,
-  Pt = `ZNkrEoiqVl8-`,
-  Ft = `QJ-7IJ25nrU-`,
-  It = `PxCAsy1vdvA-`,
-  Lt = `mJ-ovG6Q-Nw-`,
-  Rt = class extends F.Component {
+  jt = `SF1sJnuMqxw-`,
+  Mt = `rALHh8gNXzk-`,
+  Nt = `BPUdGzLfnOs-`,
+  Pt = `JOLhLnwh07k-`,
+  Ft = `ZNkrEoiqVl8-`,
+  It = `QJ-7IJ25nrU-`,
+  Lt = `PxCAsy1vdvA-`,
+  Rt = `mJ-ovG6Q-Nw-`,
+  zt = class extends P.Component {
     static get hoverClass() {
-      return Lt;
+      return Rt;
     }
     render() {
       let {
@@ -209,10 +209,10 @@ var F = e(i()),
         } = this.props,
         o = ``;
       return (
-        r == `medium` ? (o = Mt) : r == `large` && (o = Nt),
-        (0, I.jsxs)(`div`, {
-          className: j(
-            At,
+        r == `medium` ? (o = Nt) : r == `large` && (o = Pt),
+        (0, F.jsxs)(`div`, {
+          className: k(
+            jt,
             e.online_state,
             n,
             t && `h-MpRJExIDY-`,
@@ -221,19 +221,19 @@ var F = e(i()),
           ),
           ...a,
           children: [
-            (0, I.jsx)(`div`, {
+            (0, F.jsx)(`div`, {
               "data-text": `Z`,
-              className: j(jt, Pt),
+              className: k(Mt, Ft),
               children: `Z`,
             }),
-            (0, I.jsx)(`div`, {
+            (0, F.jsx)(`div`, {
               "data-text": `Z`,
-              className: j(jt, Ft),
+              className: k(Mt, It),
               children: `Z`,
             }),
-            (0, I.jsx)(`div`, {
+            (0, F.jsx)(`div`, {
               "data-text": `Z`,
-              className: j(jt, It),
+              className: k(Mt, Lt),
               children: `Z`,
             }),
           ],
@@ -241,51 +241,51 @@ var F = e(i()),
       );
     }
   };
-Rt = C([l], Rt);
-var zt = `tJCpCo5r9dY-`,
-  Bt = `vOGePKVOcl4-`,
-  Vt = `W9WrG6H-58k-`,
-  Ht = `gVMK7GEJtxc-`,
-  Ut = `y9n13dnyfCw-`,
-  Wt = `_84ZaP76AcBk-`,
-  Gt = `_5YE4gQ-Aa54-`,
-  Kt = `_11qqBHZE40o-`,
-  qt = `muiMo43G1Mg-`,
-  Jt = `c8rm5taJRsE-`,
-  Yt = `ih7RbrXvcd0-`,
-  Xt = `aLLtr4iXlQQ-`,
-  Zt = `yVNUkOCIdd4-`,
-  Qt = `_1m1KTkH3GjI-`,
-  $t = `yjHG9mbKfm4-`,
-  en = `mwHzy7NJhJk-`,
-  tn = `VuzjFfrri28-`,
-  nn = `Bw6VX4ofFas-`,
-  rn = `A28yS0adoTw-`,
-  an = `W4juJFR0EN8-`,
-  on = `UGtn0gSxtMk-`,
-  sn = `IdfuZLuribQ-`,
-  cn = `DCC9W4izxl0-`,
-  ln = `KyChXFxK0cQ-`,
-  un = `_4-gcw3hITg8-`,
-  dn = `Vu9XIZWBmwQ-`,
-  fn = `-ZWvjbdSHXw-`,
-  pn = `ayL7gitFbYs-`,
-  mn = `hTquQzAOTec-`,
-  hn = `fGoygYjbW50-`,
-  gn = `GfwCcJI8Vgc-`,
-  _n = `yk9Vhsv1R1I-`,
-  vn = `_09eWVnweoF8-`,
-  yn = `tF7oTMhWdDg-`,
-  bn = `_19GIiDBM-wg-`,
-  xn = `Uw1JA4OREuk-`,
-  Sn = ot.PerMinute,
-  Cn = class {
+zt = S([u], zt);
+var Bt = `tJCpCo5r9dY-`,
+  Vt = `vOGePKVOcl4-`,
+  Ht = `W9WrG6H-58k-`,
+  Ut = `gVMK7GEJtxc-`,
+  Wt = `y9n13dnyfCw-`,
+  Gt = `_84ZaP76AcBk-`,
+  Kt = `_5YE4gQ-Aa54-`,
+  qt = `_11qqBHZE40o-`,
+  Jt = `muiMo43G1Mg-`,
+  Yt = `c8rm5taJRsE-`,
+  Xt = `ih7RbrXvcd0-`,
+  Zt = `aLLtr4iXlQQ-`,
+  Qt = `yVNUkOCIdd4-`,
+  $t = `_1m1KTkH3GjI-`,
+  en = `yjHG9mbKfm4-`,
+  tn = `mwHzy7NJhJk-`,
+  nn = `VuzjFfrri28-`,
+  rn = `Bw6VX4ofFas-`,
+  an = `A28yS0adoTw-`,
+  on = `W4juJFR0EN8-`,
+  sn = `UGtn0gSxtMk-`,
+  cn = `IdfuZLuribQ-`,
+  ln = `DCC9W4izxl0-`,
+  un = `KyChXFxK0cQ-`,
+  dn = `_4-gcw3hITg8-`,
+  fn = `Vu9XIZWBmwQ-`,
+  pn = `-ZWvjbdSHXw-`,
+  mn = `ayL7gitFbYs-`,
+  hn = `hTquQzAOTec-`,
+  gn = `fGoygYjbW50-`,
+  _n = `GfwCcJI8Vgc-`,
+  vn = `yk9Vhsv1R1I-`,
+  yn = `_09eWVnweoF8-`,
+  bn = `tF7oTMhWdDg-`,
+  xn = `_19GIiDBM-wg-`,
+  Sn = `Uw1JA4OREuk-`,
+  Cn = st.PerMinute,
+  wn = class {
     m_accountid;
     m_bLoadingData = !1;
     m_rtLastLoad = 0;
     m_communityData = void 0;
     constructor(e) {
-      (c(this), (this.m_accountid = e));
+      (n(this), (this.m_accountid = e));
     }
     get community_data() {
       return this.m_communityData;
@@ -310,16 +310,16 @@ var zt = `tJCpCo5r9dY-`,
     }
     EnsureCommunityDataLoaded() {
       let e = this.m_communityData || this.m_bLoadingData,
-        t = Date.now() > this.m_rtLastLoad + Sn * 1e3;
+        t = Date.now() > this.m_rtLastLoad + Cn * 1e3;
       (!e || (t && !this.m_bLoadingData)) &&
         ((this.m_bLoadingData = !0),
-        L.default
+        I.default
           .get(
-            N.CHAT_BASE_URL +
+            j.CHAT_BASE_URL +
               `miniprofile/` +
               this.m_accountid +
               `/json/?origin=` +
-              ye(),
+              xe(),
           )
           .then((e) => {
             let t = e.data;
@@ -334,26 +334,26 @@ var zt = `tJCpCo5r9dY-`,
           }));
     }
   };
-C([g], Cn.prototype, `m_communityData`, void 0);
-var wn = class extends F.Component {
+S([m], wn.prototype, `m_communityData`, void 0);
+var Tn = class extends P.Component {
   render() {
     let { community_data: e } = this.props,
       t = e && e.favorite_badge;
     return t
-      ? (0, I.jsxs)(`div`, {
-          className: j(mn, this.props.className),
+      ? (0, F.jsxs)(`div`, {
+          className: k(hn, this.props.className),
           children: [
-            (0, I.jsx)(`div`, {
-              className: hn,
-              children: (0, I.jsx)(`img`, { src: t.icon, className: gn }),
+            (0, F.jsx)(`div`, {
+              className: gn,
+              children: (0, F.jsx)(`img`, { src: t.icon, className: _n }),
             }),
-            (0, I.jsxs)(`div`, {
-              className: j(_n, void 0),
+            (0, F.jsxs)(`div`, {
+              className: k(vn, void 0),
               children: [
-                (0, I.jsx)(`div`, { className: yn, children: t.name }),
-                (0, I.jsx)(`div`, {
-                  className: xn,
-                  children: O(`#Hover_BadgeXP`, t.xp),
+                (0, F.jsx)(`div`, { className: bn, children: t.name }),
+                (0, F.jsx)(`div`, {
+                  className: Sn,
+                  children: E(`#Hover_BadgeXP`, t.xp),
                 }),
               ],
             }),
@@ -362,26 +362,26 @@ var wn = class extends F.Component {
       : null;
   }
 };
-wn = C([l], wn);
-var Tn = class extends F.Component {
+Tn = S([u], Tn);
+var En = class extends P.Component {
   render() {
     let { community_data: e, className: t } = this.props;
     return e
-      ? (0, I.jsxs)(`div`, {
-          className: j(mn, t),
+      ? (0, F.jsxs)(`div`, {
+          className: k(hn, t),
           children: [
-            (0, I.jsx)(`div`, {
+            (0, F.jsx)(`div`, {
               className: e.level_class,
-              children: (0, I.jsx)(`span`, {
-                className: vn,
+              children: (0, F.jsx)(`span`, {
+                className: yn,
                 children: e.level,
               }),
             }),
-            (0, I.jsx)(`div`, {
-              className: _n,
-              children: (0, I.jsx)(`div`, {
-                className: yn,
-                children: O(`#Hover_SteamLevel`) + ` `,
+            (0, F.jsx)(`div`, {
+              className: vn,
+              children: (0, F.jsx)(`div`, {
+                className: bn,
+                children: E(`#Hover_SteamLevel`) + ` `,
               }),
             }),
           ],
@@ -389,22 +389,22 @@ var Tn = class extends F.Component {
       : null;
   }
 };
-Tn = C([l], Tn);
-var En = class extends F.Component {
+En = S([u], En);
+var Dn = class extends P.Component {
   render() {
     let e = this.props.persona,
       t = this.props.community_data;
-    return (0, I.jsxs)(`div`, {
-      className: j(sn, this.props.className),
+    return (0, F.jsxs)(`div`, {
+      className: k(cn, this.props.className),
       children: [
         t?.in_game?.logo &&
-          (0, I.jsx)(`img`, { className: `DCC9W4izxl0-`, src: t.in_game.logo }),
-        (0, I.jsxs)(`div`, {
-          className: j(pn, tn, ln, void 0),
+          (0, F.jsx)(`img`, { className: `DCC9W4izxl0-`, src: t.in_game.logo }),
+        (0, F.jsxs)(`div`, {
+          className: k(mn, nn, un, void 0),
           children: [
-            (0, I.jsx)(`div`, {
-              className: un,
-              children: O(
+            (0, F.jsx)(`div`, {
+              className: dn,
+              children: E(
                 e.is_in_nonsteam_game
                   ? `#PersonaStateInNonSteamGame`
                   : `#PersonaStateInGame`,
@@ -412,7 +412,7 @@ var En = class extends F.Component {
             }),
             this.props.persona.GetCurrentGameName(),
             this.props.persona.HasCurrentGameRichPresence() &&
-              (0, I.jsx)(`div`, {
+              (0, F.jsx)(`div`, {
                 className: `UxdrnEX3kUU-`,
                 children: this.props.persona.GetCurrentGameRichPresence(),
               }),
@@ -423,33 +423,33 @@ var En = class extends F.Component {
     });
   }
 };
-En = C([l], En);
-function Dn(e) {
+Dn = S([u], Dn);
+function On(e) {
   let { appID: t } = e,
-    [n] = ge(t, { include_assets_without_overrides: !0 }),
+    [n] = _e(t, { include_assets_without_overrides: !0 }),
     r = n?.GetAssetsWithoutOverrides()?.GetHeaderURL();
-  return r ? (0, I.jsx)(`img`, { className: cn, src: r }) : null;
+  return r ? (0, F.jsx)(`img`, { className: ln, src: r }) : null;
 }
-var On = class extends F.Component {
+var kn = class extends P.Component {
   render() {
     let e,
       t,
       n = this.props.broadcast_description;
     return (
-      n && ((e = O(`#PersonaStateWatchingBroadcast`)), (t = n)),
-      (0, I.jsxs)(`div`, {
-        className: j(sn, this.props.className),
+      n && ((e = E(`#PersonaStateWatchingBroadcast`)), (t = n)),
+      (0, F.jsxs)(`div`, {
+        className: k(cn, this.props.className),
         children: [
           this.props.persona.m_broadcastAppId &&
-            (0, I.jsx)(Dn, { appID: this.props.persona.m_broadcastAppId }),
-          (0, I.jsxs)(`div`, {
-            className: j(pn, tn, dn, void 0),
+            (0, F.jsx)(On, { appID: this.props.persona.m_broadcastAppId }),
+          (0, F.jsxs)(`div`, {
+            className: k(mn, nn, fn, void 0),
             children: [
-              (0, I.jsx)(`div`, { className: un, children: e }),
+              (0, F.jsx)(`div`, { className: dn, children: e }),
               t &&
-                (0, I.jsx)(`div`, { className: `UxdrnEX3kUU-`, children: t }),
-              (0, I.jsx)(`div`, {
-                className: fn,
+                (0, F.jsx)(`div`, { className: `UxdrnEX3kUU-`, children: t }),
+              (0, F.jsx)(`div`, {
+                className: pn,
                 children: this.props.broadcast_thumbnail,
               }),
             ],
@@ -459,8 +459,8 @@ var On = class extends F.Component {
     );
   }
 };
-On = C([l], On);
-var kn = class extends F.Component {
+kn = S([u], kn);
+var An = class extends P.Component {
   render() {
     let {
         className: e,
@@ -475,60 +475,61 @@ var kn = class extends F.Component {
         broadcast_thumbnail: l,
         mutual_friends: u,
         in_game_section_additional: d,
-        bottom_section_additional: f,
-        ...ee
+        bottom_section_additional: ee,
+        ...f
       } = this.props,
       p = n.community_data;
     r && (p = { ...p, ...r });
-    let te = Object.keys((p && p.profile_background) || {}).length > 0,
-      m,
-      ne = Bt;
+    let m = Object.keys((p && p.profile_background) || {}).length > 0,
+      h,
+      te = Vt;
     t.is_ingame
-      ? (m = (0, I.jsx)(En, {
+      ? (h = (0, F.jsx)(Dn, {
           ...this.props,
           community_data: p,
-          className: te ? Jt : void 0,
+          className: m ? Yt : void 0,
         }))
       : t.is_watchingbroadcast
-        ? (m = (0, I.jsx)(On, { ...this.props, className: te ? Jt : void 0 }))
-        : (ne += ` ` + an);
-    let re = !0,
-      h = !1,
-      g = !1;
-    (a || ((ne += ` ` + Yt), (re = !1)), o && ((ne += ` undefined`), (g = !0)));
-    let ie = i !== void 0,
-      _ = t.is_awayOrSnooze,
-      ae;
+        ? (h = (0, F.jsx)(kn, { ...this.props, className: m ? Yt : void 0 }))
+        : (te += ` ` + on);
+    let ne = !0,
+      re = !1,
+      ie = !1;
+    (a || ((te += ` ` + Xt), (ne = !1)),
+      o && ((te += ` undefined`), (ie = !0)));
+    let ae = i !== void 0,
+      g = t.is_awayOrSnooze,
+      oe;
     return (
-      (ae = ie
-        ? (0, I.jsxs)(`div`, {
+      (oe = ae
+        ? (0, F.jsxs)(`div`, {
             children: [
-              (0, I.jsxs)(`div`, {
-                className: nn,
+              (0, F.jsxs)(`div`, {
+                className: rn,
                 children: [
-                  (0, I.jsxs)(`div`, {
-                    className: j(Zt, en),
+                  (0, F.jsxs)(`div`, {
+                    className: k(Qt, tn),
                     children: [
-                      (0, I.jsx)(`div`, {
-                        className: $t,
+                      (0, F.jsx)(`div`, {
+                        className: en,
                         children: this.props.nickname,
                       }),
-                      (0, I.jsx)(`div`, {
-                        className: rn,
-                        title: O(`#isNickname`),
+                      (0, F.jsx)(`div`, {
+                        className: an,
+                        title: E(`#isNickname`),
                         children: `*`,
                       }),
                     ],
                   }),
-                  (0, I.jsx)(kt, { persona: t }),
+                  (0, F.jsx)(At, { persona: t }),
                 ],
               }),
-              (0, I.jsxs)(`div`, {
-                className: j(Zt, Qt),
+              (0, F.jsxs)(`div`, {
+                className: k(Qt, $t),
                 children: [
                   `( `,
-                  (0, I.jsx)(`div`, {
-                    className: $t,
+                  (0, F.jsx)(`div`, {
+                    className: en,
                     children: t.m_strPlayerName,
                   }),
                   ` )`,
@@ -536,84 +537,84 @@ var kn = class extends F.Component {
               }),
             ],
           })
-        : (0, I.jsxs)(`div`, {
-            className: nn,
+        : (0, F.jsxs)(`div`, {
+            className: rn,
             children: [
-              (0, I.jsx)(`div`, {
-                className: Zt,
-                children: (0, I.jsx)(`div`, {
-                  className: $t,
+              (0, F.jsx)(`div`, {
+                className: Qt,
+                children: (0, F.jsx)(`div`, {
+                  className: en,
                   children: t.m_strPlayerName,
                 }),
               }),
-              (0, I.jsx)(kt, { persona: t }),
+              (0, F.jsx)(At, { persona: t }),
             ],
           })),
-      this.props.friend_relationship == 2 && (h = !0),
-      (0, I.jsx)(F.Fragment, {
-        children: (0, I.jsx)(
+      this.props.friend_relationship == 2 && (re = !0),
+      (0, F.jsx)(P.Fragment, {
+        children: (0, F.jsx)(
           `div`,
           {
-            className: j(this.props.className, zt),
-            ...ee,
-            children: (0, I.jsxs)(`div`, {
-              className: ne,
+            className: k(this.props.className, Bt),
+            ...f,
+            children: (0, F.jsxs)(`div`, {
+              className: te,
               children: [
-                (0, I.jsx)(An, { community_data: p, persona: t }),
-                (0, I.jsx)(`div`, {
-                  className: Vt,
-                  children: (0, I.jsxs)(`div`, {
-                    className: j(Ht, t.online_state, _ && void 0, v(t)),
+                (0, F.jsx)(jn, { community_data: p, persona: t }),
+                (0, F.jsx)(`div`, {
+                  className: Ht,
+                  children: (0, F.jsxs)(`div`, {
+                    className: k(Ut, t.online_state, g && void 0, _(t)),
                     children: [
-                      (0, I.jsx)(jn, {
+                      (0, F.jsx)(Mn, {
                         persona: this.props.persona,
                         community_data: p,
                       }),
-                      _ &&
-                        (0, I.jsx)(Rt, {
+                      g &&
+                        (0, F.jsx)(zt, {
                           persona: t,
                           animating: !0,
                           className: `rUdBu1-c7IY-`,
                           size: `large`,
                         }),
-                      (0, I.jsx)(`div`, {
-                        className: Ut,
-                        children: (0, I.jsx)(`div`, {
+                      (0, F.jsx)(`div`, {
+                        className: Wt,
+                        children: (0, F.jsx)(`div`, {
                           className: void 0,
-                          children: (0, I.jsxs)(`div`, {
-                            className: tn,
+                          children: (0, F.jsxs)(`div`, {
+                            className: nn,
                             children: [
-                              ae,
-                              _ &&
-                                (0, I.jsx)(`div`, {
+                              oe,
+                              g &&
+                                (0, F.jsx)(`div`, {
                                   className: `Ggu8D-7EzqA-`,
-                                  children: O(`#PersonaStateAway`),
+                                  children: E(`#PersonaStateAway`),
                                 }),
                               !t.is_online &&
-                                (0, I.jsx)(`div`, {
+                                (0, F.jsx)(`div`, {
                                   className: `Ggu8D-7EzqA-`,
                                   children:
                                     this.props.persona.GetLocalizedOnlineStatus(),
                                 }),
                               t.online_state == `online` &&
-                                !_ &&
-                                (0, I.jsx)(`div`, {
+                                !g &&
+                                (0, F.jsx)(`div`, {
                                   className: `Ggu8D-7EzqA-`,
-                                  children: O(`#PersonaStateOnline`),
+                                  children: E(`#PersonaStateOnline`),
                                 }),
-                              !re &&
-                                (0, I.jsx)(`div`, {
+                              !ne &&
+                                (0, F.jsx)(`div`, {
                                   className: `fbkPk4kqT14-`,
-                                  children: O(
-                                    h
+                                  children: E(
+                                    re
                                       ? `#Friend_Menu_NotAFriendRequesting`
                                       : `#Friend_Menu_NotAFriendLabel`,
                                   ),
                                 }),
-                              g &&
-                                (0, I.jsx)(`div`, {
+                              ie &&
+                                (0, F.jsx)(`div`, {
                                   className: `TI-9NNXiqzI-`,
-                                  children: O(`#PersonaStateBlocked`),
+                                  children: E(`#PersonaStateBlocked`),
                                 }),
                             ],
                           }),
@@ -622,17 +623,17 @@ var kn = class extends F.Component {
                     ],
                   }),
                 }),
-                m,
-                (0, I.jsxs)(`div`, {
-                  className: j(on, te && `c8rm5taJRsE-`),
+                h,
+                (0, F.jsxs)(`div`, {
+                  className: k(sn, m && `c8rm5taJRsE-`),
                   children: [
-                    (0, I.jsx)(wn, { community_data: p }),
-                    (0, I.jsx)(Tn, { community_data: p }),
+                    (0, F.jsx)(Tn, { community_data: p }),
+                    (0, F.jsx)(En, { community_data: p }),
                   ],
                 }),
-                f,
-                (0, I.jsx)(`div`, {
-                  className: bn,
+                ee,
+                (0, F.jsx)(`div`, {
+                  className: xn,
                   children: this.props.mutual_friends,
                 }),
               ],
@@ -644,58 +645,58 @@ var kn = class extends F.Component {
     );
   }
 };
-kn = C([l], kn);
-var An = ({ community_data: e, persona: t }) => {
+An = S([u], An);
+var jn = ({ community_data: e, persona: t }) => {
     if (e && e.profile_background) {
       let { image: t, ...n } = e.profile_background;
       if (Object.keys(n).length)
-        return (0, I.jsx)(
+        return (0, F.jsx)(
           `div`,
           {
-            className: qt,
-            children: (0, I.jsx)(`video`, {
-              className: Kt,
+            className: Jt,
+            children: (0, F.jsx)(`video`, {
+              className: qt,
               playsInline: !0,
               muted: !0,
               autoPlay: !0,
               loop: !0,
               poster: t,
               children: Object.keys(n).map((e) =>
-                (0, I.jsx)(`source`, { src: n[e], type: e }, e),
+                (0, F.jsx)(`source`, { src: n[e], type: e }, e),
               ),
             }),
           },
           n[`video/webm`] || n[`video/mp4`] || `image`,
         );
       if (t)
-        return (0, I.jsx)(`div`, {
-          className: qt,
-          children: (0, I.jsx)(`img`, { className: Kt, src: t }),
+        return (0, F.jsx)(`div`, {
+          className: Jt,
+          children: (0, F.jsx)(`img`, { className: qt, src: t }),
         });
     }
-    return (0, I.jsx)(`div`, {
-      className: Wt,
-      children: (0, I.jsx)(`img`, { className: Gt, src: t.avatar_url }),
+    return (0, F.jsx)(`div`, {
+      className: Gt,
+      children: (0, F.jsx)(`img`, { className: Kt, src: t.avatar_url }),
     });
   },
-  jn = (e) => {
+  Mn = (e) => {
     let { persona: t, community_data: n, size: r, ...i } = e,
       a =
         n &&
         n.avatar_frame &&
-        (0, I.jsx)(`img`, { src: n.avatar_frame, className: `lgtcHnfBxhs-` }),
+        (0, F.jsx)(`img`, { src: n.avatar_frame, className: `lgtcHnfBxhs-` }),
       o = n && n.animated_avatar,
-      s = { size: r || `X-Large`, statusPosition: `bottom`, className: Xt };
+      s = { size: r || `X-Large`, statusPosition: `bottom`, className: Zt };
     return o
-      ? (0, I.jsx)(mt, { ...i, strAvatarURL: o, ...s, children: a })
-      : (0, I.jsx)(pt, { persona: t, ...i, ...s, children: a });
+      ? (0, F.jsx)(ht, { ...i, strAvatarURL: o, ...s, children: a })
+      : (0, F.jsx)(mt, { persona: t, ...i, ...s, children: a });
   },
-  Mn = class {
+  Nn = class {
     m_SteamInterface;
     m_rgPreviousAvatars = [];
     m_promiseLoading;
     constructor(e) {
-      (c(this), (this.m_SteamInterface = e));
+      (n(this), (this.m_SteamInterface = e));
     }
     GetAvatarHistory() {
       return (this.StartLoadIfNeeded(), this.m_rgPreviousAvatars || []);
@@ -710,9 +711,9 @@ var An = ({ community_data: e, persona: t }) => {
       this.m_promiseLoading ||= this.LoadAvatarHistory();
     }
     async LoadAvatarHistory() {
-      let e = A.Init(Se);
-      e.SetBodyFields({ steamid: b.steamid, filter_user_uploaded_only: !0 });
-      let t = await je.GetAvatarHistory(
+      let e = N.Init(we);
+      e.SetBodyFields({ steamid: y.steamid, filter_user_uploaded_only: !0 });
+      let t = await Ne.GetAvatarHistory(
         this.m_SteamInterface.GetServiceTransport(),
         e,
       );
@@ -743,21 +744,21 @@ var An = ({ community_data: e, persona: t }) => {
     }
     async SelectAvatar(e, t) {
       let n = new FormData();
-      (n.append(`sessionid`, x()), n.append(`json`, `1`), n.append(`sha`, t));
+      (n.append(`sessionid`, b()), n.append(`json`, `1`), n.append(`sha`, t));
       let r =
         (
-          await L.default.post(
-            `${N.COMMUNITY_BASE_URL}actions/selectPreviousAvatar`,
+          await I.default.post(
+            `${j.COMMUNITY_BASE_URL}actions/selectPreviousAvatar`,
             n,
           )
         ).data.success || 2;
       return (r == 1 && e.CommitAvatarHash(), r);
     }
   };
-C([g], Mn.prototype, `m_rgPreviousAvatars`, void 0);
-var Nn = class {
+S([m], Nn.prototype, `m_rgPreviousAvatars`, void 0);
+var Pn = class {
   constructor() {
-    c(this);
+    n(this);
   }
   m_AvatarData = void 0;
   m_promiseLoading;
@@ -786,13 +787,13 @@ var Nn = class {
     this.m_promiseLoading ||= this.LoadOGGAvatars();
   }
   async LoadOGGAvatars() {
-    let e = await L.default.get(
-      `${N.COMMUNITY_BASE_URL}actions/GameAvatars/?json=1&l=${N.LANGUAGE}`,
+    let e = await I.default.get(
+      `${j.COMMUNITY_BASE_URL}actions/GameAvatars/?json=1&l=${j.LANGUAGE}`,
     );
     return ((this.m_AvatarData = e.data || null), !!e.data);
   }
   async SetPlayerOGGAvatar(e) {
-    let t = Fn(this),
+    let t = In(this),
       n,
       r = e.GetAvatarHash();
     for (; (n = t.next().value);) {
@@ -803,11 +804,11 @@ var Nn = class {
   }
   async SelectGameAvatar(e, t, n) {
     let r = new FormData();
-    (r.append(`sessionid`, x()),
+    (r.append(`sessionid`, b()),
       r.append(`json`, `1`),
       r.append(`selectedAvatar`, `` + n));
     let i =
-      (await L.default.post(`${N.COMMUNITY_BASE_URL}ogg/${t}/selectAvatar`, r))
+      (await I.default.post(`${j.COMMUNITY_BASE_URL}ogg/${t}/selectAvatar`, r))
         .data.success || 2;
     return (i == 1 && e.CommitAvatarHash(), i);
   }
@@ -825,8 +826,8 @@ var Nn = class {
     });
   }
 };
-C([g.shallow], Nn.prototype, `m_AvatarData`, void 0);
-function* Pn(e) {
+S([m.shallow], Pn.prototype, `m_AvatarData`, void 0);
+function* Fn(e) {
   for (let t of [
     e.GetRecentGameAvatars(),
     e.GetOwnedGameAvatars(),
@@ -834,7 +835,7 @@ function* Pn(e) {
   ])
     for (let e of t) for (let t of e.avatars) yield t;
 }
-function* Fn(e) {
+function* In(e) {
   for (let t of [
     e.GetRecentGameAvatars(),
     e.GetOwnedGameAvatars(),
@@ -842,67 +843,67 @@ function* Fn(e) {
   ])
     for (let e of t) yield e;
 }
-function In(e) {
-  switch (e) {
-    case 1:
-      return O(`#Privacy_Private`);
-    case 2:
-      return O(`#Privacy_FriendsOnly`);
-    case 3:
-      return O(`#Privacy_Public`);
-    default:
-      return ``;
-  }
-}
 function Ln(e) {
   switch (e) {
-    case 0:
-      return O(`#Privacy_FriendsOnly`);
     case 1:
-      return O(`#Privacy_Public`);
+      return E(`#Privacy_Private`);
     case 2:
-      return O(`#Privacy_Private`);
+      return E(`#Privacy_FriendsOnly`);
+    case 3:
+      return E(`#Privacy_Public`);
     default:
       return ``;
   }
 }
-function z(e, t) {
+function Rn(e) {
+  switch (e) {
+    case 0:
+      return E(`#Privacy_FriendsOnly`);
+    case 1:
+      return E(`#Privacy_Public`);
+    case 2:
+      return E(`#Privacy_Private`);
+    default:
+      return ``;
+  }
+}
+function R(e, t) {
   return e < t ? e : t;
 }
-function Rn(e, t) {
+function zn(e, t) {
   return t == 1 ? 2 : t == 2 && e == 1 ? 0 : e;
 }
-var B = class {
+var z = class {
   m_PrivacySettings = void 0;
   m_eCommentPermission = void 0;
   m_eSaveStateByKey = new Map();
   m_eCommentSaveState = 0;
   constructor(e, t) {
-    (c(this), (this.m_PrivacySettings = e), (this.m_eCommentPermission = t));
+    (n(this), (this.m_PrivacySettings = e), (this.m_eCommentPermission = t));
   }
   GetPrivacySetting(e) {
     return e == `PrivacyOwnedGames`
-      ? z(
+      ? R(
           this.m_PrivacySettings.PrivacyProfile,
           this.m_PrivacySettings.PrivacyOwnedGames,
         )
       : e == `PrivacyPlaytime`
-        ? z(
+        ? R(
             this.GetPrivacySetting(`PrivacyOwnedGames`),
             this.m_PrivacySettings.PrivacyPlaytime,
           )
         : e == `PrivacyInventory`
-          ? z(
+          ? R(
               this.m_PrivacySettings.PrivacyProfile,
               this.m_PrivacySettings.PrivacyInventory,
             )
           : e == `PrivacyInventoryGifts`
-            ? z(
+            ? R(
                 this.GetPrivacySetting(`PrivacyInventory`),
                 this.m_PrivacySettings.PrivacyInventoryGifts,
               )
             : e == `PrivacyFriendsList`
-              ? z(
+              ? R(
                   this.m_PrivacySettings.PrivacyProfile,
                   this.m_PrivacySettings.PrivacyFriendsList,
                 )
@@ -945,18 +946,18 @@ var B = class {
   SavePrivacy() {
     let e = new FormData();
     return (
-      e.append(`sessionid`, x()),
+      e.append(`sessionid`, b()),
       e.append(`Privacy`, JSON.stringify(this.m_PrivacySettings)),
       e.append(`eCommentPermission`, JSON.stringify(this.m_eCommentPermission)),
-      L.default
-        .post(R.ProfileURL + `ajaxsetprivacy/`, e)
+      I.default
+        .post(L.ProfileURL + `ajaxsetprivacy/`, e)
         .then((e) => {
           let t = e.data;
           if (t.success != 1)
             return (
               window.ShowAlertDialog(
-                O(`#Error_Error`),
-                O(`#Error_CommentEditFailed`),
+                E(`#Error_Error`),
+                E(`#Error_CommentEditFailed`),
               ),
               !1
             );
@@ -965,7 +966,7 @@ var B = class {
             n &&
               n.PrivacySettings &&
               n.eCommentPermission &&
-              f(() => {
+              p(() => {
                 ((this.m_PrivacySettings = n.PrivacySettings),
                   (this.m_eCommentPermission = n.eCommentPermission));
               }),
@@ -975,8 +976,8 @@ var B = class {
         .catch(
           (e) => (
             window.ShowAlertDialog(
-              O(`#Error_Error`),
-              O(`#Error_CommentEditFailed`),
+              E(`#Error_Error`),
+              E(`#Error_CommentEditFailed`),
             ),
             !1
           ),
@@ -984,29 +985,29 @@ var B = class {
     );
   }
 };
-(C([g], B.prototype, `m_PrivacySettings`, void 0),
-  C([g], B.prototype, `m_eCommentPermission`, void 0),
-  C([g], B.prototype, `m_eSaveStateByKey`, void 0),
-  C([g], B.prototype, `m_eCommentSaveState`, void 0));
-var zn = class {
+(S([m], z.prototype, `m_PrivacySettings`, void 0),
+  S([m], z.prototype, `m_eCommentPermission`, void 0),
+  S([m], z.prototype, `m_eSaveStateByKey`, void 0),
+  S([m], z.prototype, `m_eCommentSaveState`, void 0));
+var Bn = class {
   m_rgBadges = [];
   m_FavoriteBadge = void 0;
   m_CommittedFavoriteBadge;
   m_AppInfoStore;
   m_CMInterface;
-  constructor(e, t, n) {
-    (c(this), (this.m_CMInterface = e), (this.m_AppInfoStore = t));
-    let r = n.rgBadges,
-      i = n.FavoriteBadge;
-    if (!Array.isArray(r))
-      for (let e in r) {
-        let t = r[e],
+  constructor(e, t, r) {
+    (n(this), (this.m_CMInterface = e), (this.m_AppInfoStore = t));
+    let i = r.rgBadges,
+      a = r.FavoriteBadge;
+    if (!Array.isArray(i))
+      for (let e in i) {
+        let t = i[e],
           n;
         ((n =
-          `communityitemid` in t ? new Hn(t, this.m_AppInfoStore) : new Vn(t)),
+          `communityitemid` in t ? new Un(t, this.m_AppInfoStore) : new Hn(t)),
           this.m_rgBadges.push(n),
-          i &&
-            n.BIsFavoriteBadge(i) &&
+          a &&
+            n.BIsFavoriteBadge(a) &&
             (this.m_CommittedFavoriteBadge = this.m_FavoriteBadge = n));
       }
   }
@@ -1033,11 +1034,11 @@ var zn = class {
   async CommitFavoriteBadgeChanges() {
     if (this.m_FavoriteBadge == this.m_CommittedFavoriteBadge) return 1;
     let e = this.FavoriteBadgeID,
-      t = A.Init(qe);
+      t = N.Init(Ye);
     e.badgeid
       ? t.Body().set_badgeid(e.badgeid)
       : e.communityitemid && t.Body().set_communityitemid(e.communityitemid);
-    let n = await w.SetFavoriteBadge(
+    let n = await C.SetFavoriteBadge(
       this.m_CMInterface.GetServiceTransport(),
       t,
     );
@@ -1059,10 +1060,10 @@ var zn = class {
       : null;
   }
 };
-(C([g], zn.prototype, `m_FavoriteBadge`, void 0),
-  C([o], zn.prototype, `SetFavoriteBadge`, null),
-  C([o], zn.prototype, `RevertFavoriteBadge`, null));
-var Bn = class {
+(S([m], Bn.prototype, `m_FavoriteBadge`, void 0),
+  S([s], Bn.prototype, `SetFavoriteBadge`, null),
+  S([s], Bn.prototype, `RevertFavoriteBadge`, null));
+var Vn = class {
     m_strIconURL;
     m_strName;
     m_strXP;
@@ -1087,7 +1088,7 @@ var Bn = class {
       return !1;
     }
   },
-  Vn = class extends Bn {
+  Hn = class extends Vn {
     m_unBadgeID;
     constructor(e) {
       (super(e), (this.m_unBadgeID = e.badgeid));
@@ -1099,7 +1100,7 @@ var Bn = class {
       return e.badgeid && e.badgeid == this.m_unBadgeID;
     }
   },
-  Hn = class extends Bn {
+  Un = class extends Vn {
     m_ulCommunityItemID;
     m_usItemType;
     m_unAppID;
@@ -1126,59 +1127,59 @@ var Bn = class {
       return this.m_unBorderColor == 1;
     }
   };
-function Un(e) {
-  return H(e.movie_webm);
-}
 function Wn(e) {
-  return H(e.movie_webm_small) || H(e.movie_webm);
+  return V(e.movie_webm);
 }
 function Gn(e) {
-  return H(e.movie_mp4);
+  return V(e.movie_webm_small) || V(e.movie_webm);
 }
 function Kn(e) {
-  return H(e.movie_mp4_small) || H(e.movie_mp4);
+  return V(e.movie_mp4);
 }
 function qn(e) {
-  return H(e.image_small);
-}
-function V(e) {
-  return H(e.image_large);
+  return V(e.movie_mp4_small) || V(e.movie_mp4);
 }
 function Jn(e) {
-  return Yn(e, 252, 160);
+  return V(e.image_small);
 }
-function Yn(e, t, n) {
+function B(e) {
+  return V(e.image_large);
+}
+function Yn(e) {
+  return Xn(e, 252, 160);
+}
+function Xn(e, t, n) {
   return e
     ? e.image_large
-      ? `${N.COMMUNITY_CDN_URL}economy/profilebackground/${e.image_large}?size=${t}x${n}`
+      ? `${j.COMMUNITY_CDN_URL}economy/profilebackground/${e.image_large}?size=${t}x${n}`
       : null
-    : `${N.COMMUNITY_CDN_URL}public/images/profile/2020/bg_dots.png`;
+    : `${j.COMMUNITY_CDN_URL}public/images/profile/2020/bg_dots.png`;
 }
-function Xn(e, t = !1) {
+function Zn(e, t = !1) {
   let n = {},
-    r = t ? Wn(e) : Un(e);
+    r = t ? Gn(e) : Wn(e);
   r && (n[`video/webm`] = r);
-  let i = t ? Kn(e) : Gn(e);
+  let i = t ? qn(e) : Kn(e);
   return (i && (n[`video/mp4`] = i), n);
 }
-function H(e) {
-  return e ? `${N.MEDIA_CDN_COMMUNITY_URL}images/${e}` : null;
+function V(e) {
+  return e ? `${j.MEDIA_CDN_COMMUNITY_URL}images/${e}` : null;
 }
-var U = class {
+var Qn = class {
   m_SteamInterface;
   m_AppInfoStore;
   m_promiseOwned;
   m_promiseEquipped;
-  m_Backgrounds = new W(this);
-  m_MiniProfileBackgrounds = new W(this);
-  m_Avatars = new W(this);
-  m_AvatarFrames = new W(this);
-  m_ProfileModifiers = new W(this);
-  m_OnAvatarEquipmentChangedCallbacks = new we();
+  m_Backgrounds = new H(this);
+  m_MiniProfileBackgrounds = new H(this);
+  m_Avatars = new H(this);
+  m_AvatarFrames = new H(this);
+  m_ProfileModifiers = new H(this);
+  m_OnAvatarEquipmentChangedCallbacks = new je();
   m_mapGoldenProfileConfigByAppID = new Map();
-  constructor(e, t, n) {
-    (c(this), (this.m_SteamInterface = e), (this.m_AppInfoStore = t));
-    for (let e of n) this.m_mapGoldenProfileConfigByAppID.set(e.appid, e);
+  constructor(e, t, r) {
+    (n(this), (this.m_SteamInterface = e), (this.m_AppInfoStore = t));
+    for (let e of r) this.m_mapGoldenProfileConfigByAppID.set(e.appid, e);
     this.Initialize();
   }
   get AppInfoStore() {
@@ -1220,12 +1221,12 @@ var U = class {
       (this.m_Backgrounds.SetEquipped(e), this.m_Backgrounds.BIsUncomitted())
     ) {
       {
-        let e = A.Init(Ne);
+        let e = N.Init(Fe);
         e.Body().set_communityitemid(
           this.m_Backgrounds.m_EquippedItem &&
             this.m_Backgrounds.m_EquippedItem.communityitemid,
         );
-        let t = await w.SetProfileBackground(
+        let t = await C.SetProfileBackground(
           this.m_SteamInterface.GetServiceTransport(),
           e,
         );
@@ -1235,14 +1236,14 @@ var U = class {
         this.m_Backgrounds.m_EquippedItem &&
         this.m_Backgrounds.m_EquippedItem.communityitemid
       ) {
-        let e = A.Init(ft);
+        let e = N.Init(pt);
         (e
           .Body()
           .set_communityitemid(
             this.m_Backgrounds.m_EquippedItem.communityitemid,
           ),
           e.Body().set_flags(this.m_Backgrounds.m_EquipFlags));
-        let t = await w.SetEquippedProfileItemFlags(
+        let t = await C.SetEquippedProfileItemFlags(
           this.m_SteamInterface.GetServiceTransport(),
           e,
         );
@@ -1284,12 +1285,12 @@ var U = class {
   }
   async CommitMiniProfileChanges() {
     if (this.m_MiniProfileBackgrounds.BIsUncomitted()) {
-      let e = A.Init(dt);
+      let e = N.Init(ft);
       e.Body().set_communityitemid(
         this.m_MiniProfileBackgrounds.m_EquippedItem &&
           this.m_MiniProfileBackgrounds.m_EquippedItem.communityitemid,
       );
-      let t = await w.SetMiniProfileBackground(
+      let t = await C.SetMiniProfileBackground(
         this.m_SteamInterface.GetServiceTransport(),
         e,
       );
@@ -1312,27 +1313,27 @@ var U = class {
   async CommitAvatarChanges() {
     let e, t;
     if (this.m_Avatars.BIsUncomitted()) {
-      let t = A.Init(Ue);
+      let t = N.Init(Ge);
       (t
         .Body()
         .set_communityitemid(
           this.m_Avatars.m_EquippedItem &&
             this.m_Avatars.m_EquippedItem.communityitemid,
         ),
-        (e = w.SetAnimatedAvatar(
+        (e = C.SetAnimatedAvatar(
           this.m_SteamInterface.GetServiceTransport(),
           t,
         )));
     }
     if (this.m_AvatarFrames.BIsUncomitted()) {
-      let e = A.Init(ct);
+      let e = N.Init(lt);
       (e
         .Body()
         .set_communityitemid(
           this.m_AvatarFrames.m_EquippedItem &&
             this.m_AvatarFrames.m_EquippedItem.communityitemid,
         ),
-        (t = w.SetAvatarFrame(this.m_SteamInterface.GetServiceTransport(), e)));
+        (t = C.SetAvatarFrame(this.m_SteamInterface.GetServiceTransport(), e)));
     }
     let [n, r] = await Promise.all([e, t]);
     return n && n.GetEResult() != 1
@@ -1456,10 +1457,10 @@ var U = class {
     this.m_ProfileModifiers.Revert();
   }
   ReloadEquippedItems() {
-    let e = A.Init(nt);
-    (e.Body().set_steamid(b.steamid),
-      e.Body().set_language(N.LANGUAGE),
-      (this.m_promiseEquipped = w.GetProfileItemsEquipped(
+    let e = N.Init(it);
+    (e.Body().set_steamid(y.steamid),
+      e.Body().set_language(j.LANGUAGE),
+      (this.m_promiseEquipped = C.GetProfileItemsEquipped(
         this.m_SteamInterface.GetServiceTransport(),
         e,
       )),
@@ -1481,7 +1482,7 @@ var U = class {
         this.m_ProfileModifiers.m_CommittedEquippedItem !=
           this.m_ProfileModifiers.m_EquippedItem
       ) {
-        let t = A.Init(le);
+        let t = N.Init(ue);
         (t
           .Body()
           .set_communityitemid(
@@ -1491,7 +1492,7 @@ var U = class {
             .Body()
             .set_appid(this.m_ProfileModifiers.m_CommittedEquippedItem.appid),
           t.Body().set_activate(!1));
-        let n = await ue.ActivateProfileModifierItem(
+        let n = await de.ActivateProfileModifierItem(
           this.m_SteamInterface.GetServiceTransport(),
           t,
         );
@@ -1499,7 +1500,7 @@ var U = class {
         e = !0;
       }
       if (this.m_ProfileModifiers.m_EquippedItem) {
-        let t = A.Init(le);
+        let t = N.Init(ue);
         (t
           .Body()
           .set_communityitemid(
@@ -1507,7 +1508,7 @@ var U = class {
           ),
           t.Body().set_appid(this.m_ProfileModifiers.m_EquippedItem.appid),
           t.Body().set_activate(!0));
-        let n = await ue.ActivateProfileModifierItem(
+        let n = await de.ActivateProfileModifierItem(
           this.m_SteamInterface.GetServiceTransport(),
           t,
         );
@@ -1516,7 +1517,7 @@ var U = class {
       }
       (this.m_ProfileModifiers.SetComitted(),
         e &&
-          f(() => {
+          p(() => {
             this.ReloadEquippedItems();
           }));
     }
@@ -1544,26 +1545,26 @@ var U = class {
     return this.GetGoldenProfileConfigValue(`miniprofile_movie`);
   }
   async Initialize() {
-    let e = A.Init(Qe);
-    (e.Body().set_language(N.LANGUAGE),
-      (this.m_promiseOwned = w.GetProfileItemsOwned(
+    let e = N.Init(et);
+    (e.Body().set_language(j.LANGUAGE),
+      (this.m_promiseOwned = C.GetProfileItemsOwned(
         this.m_SteamInterface.GetServiceTransport(),
         e,
       )));
-    let t = A.Init(nt);
-    (t.Body().set_steamid(b.steamid),
-      t.Body().set_language(N.LANGUAGE),
-      (this.m_promiseEquipped = w.GetProfileItemsEquipped(
+    let t = N.Init(it);
+    (t.Body().set_steamid(y.steamid),
+      t.Body().set_language(j.LANGUAGE),
+      (this.m_promiseEquipped = C.GetProfileItemsEquipped(
         this.m_SteamInterface.GetServiceTransport(),
         t,
       )));
   }
 };
-(C([o], U.prototype, `RevertBackgroundChanges`, null),
-  C([o], U.prototype, `RevertMiniProfileBackgroundChanges`, null),
-  C([o], U.prototype, `RevertAvatarChanges`, null),
-  C([o], U.prototype, `ReloadEquippedItems`, null));
-var W = class {
+(S([s], Qn.prototype, `RevertBackgroundChanges`, null),
+  S([s], Qn.prototype, `RevertMiniProfileBackgroundChanges`, null),
+  S([s], Qn.prototype, `RevertAvatarChanges`, null),
+  S([s], Qn.prototype, `ReloadEquippedItems`, null));
+var H = class {
   m_cItemsOwned = void 0;
   m_bEquippedLoaded = !1;
   m_bUnsavedChanges = !1;
@@ -1573,7 +1574,7 @@ var W = class {
   m_rgOwnedItems;
   m_parent;
   constructor(e) {
-    (c(this), (this.m_parent = e));
+    (n(this), (this.m_parent = e));
   }
   GetOwnedItemCount() {
     return this.m_cItemsOwned;
@@ -1588,7 +1589,7 @@ var W = class {
       let t = e.toObject();
       if (t) {
         let [e] = await this.FillAppNames([t]);
-        f(() => {
+        p(() => {
           ((this.m_CommittedEquippedItem = this.m_EquippedItem = e),
             (this.m_EquipFlags = e && e.equipped_flags));
         });
@@ -1640,15 +1641,15 @@ var W = class {
     return e;
   }
 };
-(C([g], W.prototype, `m_cItemsOwned`, void 0),
-  C([g], W.prototype, `m_bUnsavedChanges`, void 0),
-  C([g], W.prototype, `m_CommittedEquippedItem`, void 0),
-  C([g], W.prototype, `m_EquippedItem`, void 0),
-  C([g], W.prototype, `m_EquipFlags`, void 0),
-  C([o], W.prototype, `SetEquipped`, null),
-  C([o], W.prototype, `SetEquippedFlags`, null),
-  C([o], W.prototype, `Revert`, null));
-var G = class {
+(S([m], H.prototype, `m_cItemsOwned`, void 0),
+  S([m], H.prototype, `m_bUnsavedChanges`, void 0),
+  S([m], H.prototype, `m_CommittedEquippedItem`, void 0),
+  S([m], H.prototype, `m_EquippedItem`, void 0),
+  S([m], H.prototype, `m_EquipFlags`, void 0),
+  S([s], H.prototype, `SetEquipped`, null),
+  S([s], H.prototype, `SetEquippedFlags`, null),
+  S([s], H.prototype, `Revert`, null));
+var U = class {
   m_strDisplayCountry = void 0;
   m_strDisplayState = void 0;
   m_strDisplayCity = void 0;
@@ -1661,14 +1662,14 @@ var G = class {
   m_promiseLoadCountries;
   m_bStateSelectionAvailable = !1;
   m_bCitySelectionAvailable = !1;
-  constructor(e, t, n, r, i, a) {
-    (c(this),
+  constructor(e, t, r, i, a, o) {
+    (n(this),
       (this.m_strDisplayCountry = e),
-      (this.m_strDisplayState = n),
-      (this.m_strDisplayCity = i),
+      (this.m_strDisplayState = r),
+      (this.m_strDisplayCity = a),
       (this.m_strCountryCode = t),
-      (this.m_strStateCode = r),
-      (this.m_strCityCode = a),
+      (this.m_strStateCode = i),
+      (this.m_strCityCode = o),
       this.m_strStateCode
         ? (this.m_bStateSelectionAvailable = !0)
         : this.m_strCountryCode && this.GetCountryList(),
@@ -1723,8 +1724,8 @@ var G = class {
     return this.m_rgCountryList
       ? this.m_rgCountryList
       : (this.m_promiseLoadCountries ||
-          ((this.m_promiseLoadCountries = L.default
-            .get(N.COMMUNITY_BASE_URL + `/actions/QueryLocations/`)
+          ((this.m_promiseLoadCountries = I.default
+            .get(j.COMMUNITY_BASE_URL + `/actions/QueryLocations/`)
             .then((e) => e.data)),
           this.m_promiseLoadCountries.then(
             (e) => {
@@ -1752,9 +1753,9 @@ var G = class {
       ? []
       : e.states === void 0
         ? (e.stateloader ||
-            ((e.stateloader = L.default
+            ((e.stateloader = I.default
               .get(
-                N.COMMUNITY_BASE_URL +
+                j.COMMUNITY_BASE_URL +
                   `/actions/QueryLocations/${e.countrycode}/`,
               )
               .then((e) => e.data)),
@@ -1784,9 +1785,9 @@ var G = class {
     return e
       ? e.cities === void 0
         ? (e.cityloader ||
-            ((e.cityloader = L.default
+            ((e.cityloader = I.default
               .get(
-                N.COMMUNITY_BASE_URL +
+                j.COMMUNITY_BASE_URL +
                   `/actions/QueryLocations/${e.countrycode}/${e.statecode}`,
               )
               .then((e) => e.data)),
@@ -1803,31 +1804,31 @@ var G = class {
       : [];
   }
 };
-(C([g], G.prototype, `m_strDisplayCountry`, void 0),
-  C([g], G.prototype, `m_strDisplayState`, void 0),
-  C([g], G.prototype, `m_strDisplayCity`, void 0),
-  C([g], G.prototype, `m_strCountryCode`, void 0),
-  C([g], G.prototype, `m_strStateCode`, void 0),
-  C([g], G.prototype, `m_strCityCode`, void 0),
-  C([g], G.prototype, `m_bStateSelectionAvailable`, void 0),
-  C([g], G.prototype, `m_bCitySelectionAvailable`, void 0),
-  C([o], G.prototype, `SetCountry`, null),
-  C([o], G.prototype, `SetState`, null),
-  C([o], G.prototype, `SetCity`, null),
-  C([o], G.prototype, `FindAndSetActiveCountry`, null),
-  C([o], G.prototype, `FindAndSetActiveState`, null));
-var Zn = class {
+(S([m], U.prototype, `m_strDisplayCountry`, void 0),
+  S([m], U.prototype, `m_strDisplayState`, void 0),
+  S([m], U.prototype, `m_strDisplayCity`, void 0),
+  S([m], U.prototype, `m_strCountryCode`, void 0),
+  S([m], U.prototype, `m_strStateCode`, void 0),
+  S([m], U.prototype, `m_strCityCode`, void 0),
+  S([m], U.prototype, `m_bStateSelectionAvailable`, void 0),
+  S([m], U.prototype, `m_bCitySelectionAvailable`, void 0),
+  S([s], U.prototype, `SetCountry`, null),
+  S([s], U.prototype, `SetState`, null),
+  S([s], U.prototype, `SetCity`, null),
+  S([s], U.prototype, `FindAndSetActiveCountry`, null),
+  S([s], U.prototype, `FindAndSetActiveState`, null));
+var $n = class {
   m_ActiveTheme = void 0;
   m_ComittedActiveTheme;
   m_rgAvailableThemes;
   m_CMInterface;
-  constructor(e, t, n) {
-    (c(this),
+  constructor(e, t, r) {
+    (n(this),
       (this.m_CMInterface = e),
-      (this.m_rgAvailableThemes = n.map((e) => ({
+      (this.m_rgAvailableThemes = r.map((e) => ({
         ...e,
         theme_id: e.theme_id || `Default`,
-        title: O(e.title),
+        title: E(e.title),
       }))),
       t === void 0 || t.theme_id === ``
         ? this.SetActiveTheme(`Default`, !0)
@@ -1853,11 +1854,11 @@ var Zn = class {
     this.m_ActiveTheme = this.m_ComittedActiveTheme;
   }
   async CommitActiveTheme() {
-    let e = A.Init(xe);
+    let e = N.Init(Ce);
     e.Body().set_theme_id(
       this.ActiveTheme.theme_id == `Default` ? `` : this.ActiveTheme.theme_id,
     );
-    let t = await w.SetProfileTheme(
+    let t = await C.SetProfileTheme(
       this.m_CMInterface.GetServiceTransport(),
       e,
     );
@@ -1867,19 +1868,19 @@ var Zn = class {
     );
   }
 };
-(C([g], Zn.prototype, `m_ActiveTheme`, void 0),
-  C([o], Zn.prototype, `RevertActiveTheme`, null));
-async function Qn(e, t) {
+(S([m], $n.prototype, `m_ActiveTheme`, void 0),
+  S([s], $n.prototype, `RevertActiveTheme`, null));
+async function er(e, t) {
   let n;
   if (t instanceof FormData) n = t;
   else {
     n = new FormData();
     for (let e in t) n.append(e, t[e]);
   }
-  (n.append(`type`, e), n.append(`sessionID`, x()), n.append(`json`, `1`));
-  let r = `${R.ProfileURL}edit/`;
+  (n.append(`type`, e), n.append(`sessionID`, b()), n.append(`json`, `1`));
+  let r = `${L.ProfileURL}edit/`;
   try {
-    let e = await L.default.post(r, n);
+    let e = await I.default.post(r, n);
     return {
       eResult: e.data.success,
       strHTMLError: e.data.errmsg,
@@ -1888,21 +1889,21 @@ async function Qn(e, t) {
   } catch {
     return {
       eResult: 35,
-      strHTMLError: O(`#ConnectionTrouble_FailedToConnect`),
+      strHTMLError: E(`#ConnectionTrouble_FailedToConnect`),
     };
   }
 }
-var $n = class {
+var tr = class {
   m_rgUserGroups;
   m_PrimaryGroup = void 0;
   m_CommittedPrimaryGroup;
   m_bLoaded = !1;
   m_promiseLoading;
   constructor(e) {
-    (c(this),
+    (n(this),
       e &&
         (this.m_CommittedPrimaryGroup = this.m_PrimaryGroup =
-          new er(new Le(e.steamid), e.name, e.avatarHash)));
+          new nr(new ze(e.steamid), e.name, e.avatarHash)));
   }
   get PrimaryGroup() {
     return this.m_PrimaryGroup;
@@ -1926,14 +1927,14 @@ var $n = class {
     this.m_promiseLoading ||= this.LoadUserGroups();
   }
   async LoadUserGroups() {
-    let e = await L.default.get(
-      `${R.ProfileURL}ajaxgroupinvite?select_primary=1&json=1`,
+    let e = await I.default.get(
+      `${L.ProfileURL}ajaxgroupinvite?select_primary=1&json=1`,
     );
     return (
-      f(() => {
+      p(() => {
         (e.data &&
           (this.m_rgUserGroups = e.data.map(
-            (e) => new er(new Le(e.steamid), e.name, e.avatarHash),
+            (e) => new nr(new ze(e.steamid), e.name, e.avatarHash),
           )),
           (this.m_bLoaded = !0));
       }),
@@ -1949,7 +1950,7 @@ var $n = class {
     );
   }
   async CommitPrimaryGroup() {
-    let e = await Qn(`favoriteclan`, {
+    let e = await er(`favoriteclan`, {
       primary_group_steamid: this.m_PrimaryGroup
         .GetSteamID()
         .ConvertTo64BitString(),
@@ -1962,11 +1963,11 @@ var $n = class {
     this.m_PrimaryGroup = this.m_CommittedPrimaryGroup;
   }
 };
-(C([g], $n.prototype, `m_PrimaryGroup`, void 0),
-  C([g], $n.prototype, `m_bLoaded`, void 0),
-  C([o], $n.prototype, `SetPrimaryGroup`, null),
-  C([o], $n.prototype, `RevertPrimaryGroupChanges`, null));
-var er = class {
+(S([m], tr.prototype, `m_PrimaryGroup`, void 0),
+  S([m], tr.prototype, `m_bLoaded`, void 0),
+  S([s], tr.prototype, `SetPrimaryGroup`, null),
+  S([s], tr.prototype, `RevertPrimaryGroupChanges`, null));
+var nr = class {
     m_steamID;
     m_strName;
     m_strAvatarHash;
@@ -1980,45 +1981,45 @@ var er = class {
       return this.m_strName;
     }
     GetAvatarURL(e) {
-      return pe(
+      return me(
         this.m_strAvatarHash || `0000000000000000000000000000000000000000`,
         e,
       );
     }
   },
-  tr = class {
+  rr = class {
     m_Profile;
     m_ProfileBadges;
     m_ProfileItems;
     m_ProfileTheme;
     m_ProfilePrivacy;
-    m_OGGAvatars = new Nn();
+    m_OGGAvatars = new Pn();
     m_AvatarHistory;
-    m_EmoticonStore = new Je();
+    m_EmoticonStore = new Xe();
     m_WebAPI;
     m_AppInfoStore;
     constructor(e, t, n) {
-      ((this.m_Profile = new K(e)),
+      ((this.m_Profile = new W(e)),
         (this.m_WebAPI = n),
-        (this.m_AppInfoStore = new me()),
+        (this.m_AppInfoStore = new he()),
         this.m_AppInfoStore.Init(this.m_WebAPI),
-        this.m_AppInfoStore.SetCacheStorage(new rt()),
-        (this.m_ProfileBadges = new zn(this.m_WebAPI, this.m_AppInfoStore, t)),
-        (this.m_ProfileItems = new U(
+        this.m_AppInfoStore.SetCacheStorage(new Ve()),
+        (this.m_ProfileBadges = new Bn(this.m_WebAPI, this.m_AppInfoStore, t)),
+        (this.m_ProfileItems = new Qn(
           this.m_WebAPI,
           this.m_AppInfoStore,
           e.rgGoldenProfileData,
         )),
-        (this.m_ProfileTheme = new Zn(
+        (this.m_ProfileTheme = new $n(
           this.m_WebAPI,
           e.ActiveTheme,
           e.rgAvailableThemes,
         )),
-        (this.m_ProfilePrivacy = new B(
+        (this.m_ProfilePrivacy = new z(
           e.Privacy.PrivacySettings,
           e.Privacy.eCommentPermission,
         )),
-        (this.m_AvatarHistory = new Mn(this.m_WebAPI)),
+        (this.m_AvatarHistory = new Nn(this.m_WebAPI)),
         this.m_ProfileItems.AddOnAvatarEquipmentChangedCallback(() => {
           (this.m_Profile.MiniProfileData.Reload(),
             this.m_AvatarHistory.RefreshAvatarHistory());
@@ -2055,7 +2056,7 @@ var er = class {
       return { favorite_badge: this.m_ProfileBadges.GetFavoriteBadgePreview() };
     }
   },
-  K = class {
+  W = class {
     m_strPersonaName = void 0;
     m_strCommittedPersonaName = void 0;
     m_strFilteredPersonaName;
@@ -2079,7 +2080,7 @@ var er = class {
     m_rtAvatarBannedUntil;
     m_Preferences = void 0;
     constructor(e) {
-      (c(this),
+      (n(this),
         (this.m_strPersonaName = e.strPersonaName),
         (this.m_strFilteredPersonaName = e.strFilteredPersonaName),
         (this.m_strCustomURL = e.strCustomURL),
@@ -2093,19 +2094,19 @@ var er = class {
       let {
         LocationData: {
           locCountry: t,
-          locCountryCode: n,
-          locState: r,
-          locStateCode: i,
-          locCity: a,
-          locCityCode: o,
+          locCountryCode: r,
+          locState: i,
+          locStateCode: a,
+          locCity: o,
+          locCityCode: s,
         },
       } = e;
-      ((this.m_Location = new G(t, n, r, i, a, o)),
-        (this.m_GroupList = new $n(e.PrimaryGroup)));
-      let l = new Le(b.steamid);
-      ((this.m_MiniProfileData = new Cn(l.GetAccountID())),
-        (this.m_persona = new he(l)),
-        s(() => {
+      ((this.m_Location = new U(t, r, i, a, o, s)),
+        (this.m_GroupList = new tr(e.PrimaryGroup)));
+      let l = new ze(y.steamid);
+      ((this.m_MiniProfileData = new wn(l.GetAccountID())),
+        (this.m_persona = new ge(l)),
+        c(() => {
           this.BuildPersonaStateObject();
         }),
         (this.m_rtPersonaNameBannedUntil =
@@ -2135,7 +2136,7 @@ var er = class {
     NotifyRNMobileAppStateChanged() {
       let e = Reflect.get(window, `ReactNativeWebView`);
       if (e?.postMessage) {
-        let t = { event_name: `personastatechanged`, steamid: b.steamid };
+        let t = { event_name: `personastatechanged`, steamid: y.steamid };
         e.postMessage(JSON.stringify(t));
       }
     }
@@ -2168,8 +2169,8 @@ var er = class {
     }
     GetConstructedURL() {
       return this.m_strCustomURL
-        ? `${N.COMMUNITY_BASE_URL}id/${this.m_strCustomURL}/`
-        : `${N.COMMUNITY_BASE_URL}profiles/${b.steamid}/`;
+        ? `${j.COMMUNITY_BASE_URL}id/${this.m_strCustomURL}/`
+        : `${j.COMMUNITY_BASE_URL}profiles/${y.steamid}/`;
     }
     GetAvatarHash() {
       return this.m_strAvatarHash;
@@ -2219,26 +2220,26 @@ var er = class {
       let t = new FormData();
       (t.append(`avatar`, e),
         t.append(`type`, `player_avatar_image`),
-        t.append(`sId`, b.steamid),
-        t.append(`sessionid`, x()),
+        t.append(`sId`, y.steamid),
+        t.append(`sessionid`, b()),
         t.append(`doSub`, `1`),
         t.append(`json`, `1`));
       let n = !1,
         r = ``;
       try {
-        let e = await L.default.post(
-          `${N.COMMUNITY_BASE_URL}actions/FileUploader/`,
+        let e = await I.default.post(
+          `${j.COMMUNITY_BASE_URL}actions/FileUploader/`,
           t,
         );
         e.data && e.data.success
           ? ((n = !0), this.SetAvatarHash(e.data.hash, !0))
           : (r =
               (e.data && e.data.message) ||
-              O(`#Chat_Settings_Error_ServerError`));
+              E(`#Chat_Settings_Error_ServerError`));
       } catch (e) {
         r =
           (e.response && e.response.data.message) ||
-          O(`#Chat_Settings_Error_ServerError`);
+          E(`#Chat_Settings_Error_ServerError`);
       }
       return { bSuccess: n, strError: r };
     }
@@ -2277,74 +2278,74 @@ var er = class {
     static k_strAvatarCooldownSupportURL = `https://help.steampowered.com/faqs/view/6862-8119-C23E-EA7B`;
     static k_strNameFilteredSupportURL = `https://help.steampowered.com/wizard/HelpWithSteamIssue/?issueid=415`;
   };
-(C([g], K.prototype, `m_strPersonaName`, void 0),
-  C([g], K.prototype, `m_strCommittedPersonaName`, void 0),
-  C([g], K.prototype, `m_strCustomURL`, void 0),
-  C([g], K.prototype, `m_strRealName`, void 0),
-  C([g], K.prototype, `m_strSummary`, void 0),
-  C([g], K.prototype, `m_strAvatarHash`, void 0),
-  C([g], K.prototype, `m_strCommittedAvatarHash`, void 0),
-  C([g], K.prototype, `m_Preferences`, void 0),
-  C([o], K.prototype, `RevertBasicInfoChanges`, null),
-  C([o], K.prototype, `SetAvatarHash`, null),
-  C([o], K.prototype, `RevertToComittedAvatarHash`, null));
-var nr = `MgL-7khVeG4-`,
-  rr = `zgXBEH3YPKg-`,
-  ir = `BKFlxpkJD9Y-`,
-  ar = `E2GZhqQmQ7g-`,
-  or = `Go2YjzqqaWI-`,
-  sr = `xAkjeixxh-c-`,
-  cr = `-TKxu7swhb0-`,
-  lr = `_7HNDc2I39bQ-`,
-  ur = `_8DA8CD7jFaw-`,
-  dr = `PXySEFmgS70-`,
-  fr = `z11dQ2xGD5Y-`,
-  pr = `owF-UJEtkRg-`,
-  mr = `hR8R-S2EKZg-`,
-  hr = `mK7xNpPSbv4-`,
-  gr = `Ds7fxFhYqb0-`,
-  _r = `vcw-WFNW6A0-`,
-  vr = `fMGkOTaVXBM-`,
-  yr = `fqoWnxDgsEo-`,
-  br = `iy0RD2xatU0-`,
-  xr = `WWhf4MDzOEc-`,
-  Sr = `c-pKPhyHDvg-`,
-  Cr = `q9Xolii2Wsc-`,
-  wr = `gt-96Wh0foQ-`,
-  Tr = `lUi7liv2ag8-`,
-  Er = `UEFI3rDhOkY-`,
-  Dr = `JV3UMKtCqNA-`,
-  Or = `_6ova2adpglg-`,
-  kr = `_0wD-xgu1s5M-`,
-  Ar = `dTgIyft-Wjo-`,
-  jr = ({ title: e, className: t, children: n }) =>
-    (0, I.jsxs)(`div`, {
-      className: j(wr, t),
+(S([m], W.prototype, `m_strPersonaName`, void 0),
+  S([m], W.prototype, `m_strCommittedPersonaName`, void 0),
+  S([m], W.prototype, `m_strCustomURL`, void 0),
+  S([m], W.prototype, `m_strRealName`, void 0),
+  S([m], W.prototype, `m_strSummary`, void 0),
+  S([m], W.prototype, `m_strAvatarHash`, void 0),
+  S([m], W.prototype, `m_strCommittedAvatarHash`, void 0),
+  S([m], W.prototype, `m_Preferences`, void 0),
+  S([s], W.prototype, `RevertBasicInfoChanges`, null),
+  S([s], W.prototype, `SetAvatarHash`, null),
+  S([s], W.prototype, `RevertToComittedAvatarHash`, null));
+var ir = `MgL-7khVeG4-`,
+  ar = `zgXBEH3YPKg-`,
+  or = `BKFlxpkJD9Y-`,
+  sr = `E2GZhqQmQ7g-`,
+  cr = `Go2YjzqqaWI-`,
+  lr = `xAkjeixxh-c-`,
+  ur = `-TKxu7swhb0-`,
+  dr = `_7HNDc2I39bQ-`,
+  fr = `_8DA8CD7jFaw-`,
+  pr = `PXySEFmgS70-`,
+  mr = `z11dQ2xGD5Y-`,
+  G = `owF-UJEtkRg-`,
+  hr = `hR8R-S2EKZg-`,
+  gr = `mK7xNpPSbv4-`,
+  _r = `Ds7fxFhYqb0-`,
+  vr = `vcw-WFNW6A0-`,
+  yr = `fMGkOTaVXBM-`,
+  br = `fqoWnxDgsEo-`,
+  xr = `iy0RD2xatU0-`,
+  Sr = `WWhf4MDzOEc-`,
+  Cr = `c-pKPhyHDvg-`,
+  wr = `q9Xolii2Wsc-`,
+  Tr = `gt-96Wh0foQ-`,
+  Er = `lUi7liv2ag8-`,
+  Dr = `UEFI3rDhOkY-`,
+  Or = `JV3UMKtCqNA-`,
+  kr = `_6ova2adpglg-`,
+  Ar = `_0wD-xgu1s5M-`,
+  jr = `dTgIyft-Wjo-`,
+  Mr = ({ title: e, className: t, children: n }) =>
+    (0, F.jsxs)(`div`, {
+      className: k(Tr, t),
       children: [
-        (0, I.jsx)(`div`, { className: Tr, children: e }),
-        (0, I.jsx)(`div`, {
-          className: Er,
-          children: (0, I.jsx)(S, { children: n }),
+        (0, F.jsx)(`div`, { className: Er, children: e }),
+        (0, F.jsx)(`div`, {
+          className: Dr,
+          children: (0, F.jsx)(x, { children: n }),
         }),
       ],
     }),
-  q = ({ onSave: e, onCancel: t, disabled: n }) =>
-    (0, I.jsxs)(k, {
-      className: Cr,
+  K = ({ onSave: e, onCancel: t, disabled: n }) =>
+    (0, F.jsxs)(O, {
+      className: wr,
       "flow-children": `row-reverse`,
       children: [
-        (0, I.jsx)(Ke, {
+        (0, F.jsx)(Je, {
           onClick: e,
           disabled: n,
-          children: O(`#Button_Save`),
+          children: E(`#Button_Save`),
         }),
-        (0, I.jsx)(ke, { onClick: t, children: O(`#Button_Cancel`) }),
+        (0, F.jsx)(Ae, { onClick: t, children: E(`#Button_Cancel`) }),
       ],
     });
-function Mr(e) {
-  return O(e).replace(/%s/g, ``);
+function Nr(e) {
+  return E(e).replace(/%s/g, ``);
 }
-var J = class extends F.Component {
+var q = class extends P.Component {
   state = { activeItem: void 0, bSaving: !1 };
   static getDerivedStateFromProps(e, t) {
     return {
@@ -2369,39 +2370,39 @@ var J = class extends F.Component {
         ActiveItem: t,
         className: n,
         fnRenderPreview: r,
-        ...i
+        ...a
       } = this.props,
-      { activeItem: a, bSaving: o } = this.state;
-    return (0, I.jsxs)(Ee, {
-      className: j(br, n),
+      { activeItem: o, bSaving: s } = this.state;
+    return (0, F.jsxs)(De, {
+      className: k(xr, n),
       children: [
-        (0, I.jsx)(h, {
-          when: !i.fnIsSameItem(a, this.props.ActiveItem),
-          message: O(`#Profile_Edit_UnsavedChangesWarning`),
+        (0, F.jsx)(i, {
+          when: !a.fnIsSameItem(o, this.props.ActiveItem),
+          message: E(`#Profile_Edit_UnsavedChangesWarning`),
         }),
-        (0, I.jsxs)(k, {
-          className: xr,
+        (0, F.jsxs)(O, {
+          className: Sr,
           "flow-children": `column`,
           children: [
-            (0, I.jsx)(`div`, {
+            (0, F.jsx)(`div`, {
               className: void 0,
-              children: (0, I.jsx)(S, { children: r(a) }),
+              children: (0, F.jsx)(x, { children: r(o) }),
             }),
-            e && (0, I.jsx)(M, { children: e }),
-            (0, I.jsx)(`div`, {
-              className: Sr,
-              children: (0, I.jsx)(S, {
-                children: (0, I.jsx)(Pr, {
-                  ...i,
+            e && (0, F.jsx)(A, { children: e }),
+            (0, F.jsx)(`div`, {
+              className: Cr,
+              children: (0, F.jsx)(x, {
+                children: (0, F.jsx)(Fr, {
+                  ...a,
                   onItemSelected: this.OnItemSelected,
-                  activeItem: a,
+                  activeItem: o,
                 }),
               }),
             }),
-            (0, I.jsx)(q, {
+            (0, F.jsx)(K, {
               onSave: this.CommitChanges,
               onCancel: this.RevertChanges,
-              disabled: o,
+              disabled: s,
             }),
           ],
         }),
@@ -2409,25 +2410,25 @@ var J = class extends F.Component {
     });
   }
 };
-(C([E], J.prototype, `CommitChanges`, null),
-  C([E], J.prototype, `RevertChanges`, null),
-  C([E], J.prototype, `OnItemSelected`, null));
-function Nr(e) {
+(S([D], q.prototype, `CommitChanges`, null),
+  S([D], q.prototype, `RevertChanges`, null),
+  S([D], q.prototype, `OnItemSelected`, null));
+function Pr(e) {
   return e ? e.toLocaleLowerCase().replace(/\W/g, ``) : ``;
 }
-var Pr = class extends F.Component {
+var Fr = class extends P.Component {
   state = { strSearch: `` };
   m_rgSearchableItems = null;
   m_fnSearchFieldsDisposer;
-  m_refRootDiv = F.createRef();
+  m_refRootDiv = P.createRef();
   async componentDidMount() {
     if (this.m_rgSearchableItems === null) {
       let { getItems: e, getSearchFields: t, onItemSelected: n } = this.props,
         r = await e();
-      this.m_fnSearchFieldsDisposer = s(() => {
+      this.m_fnSearchFieldsDisposer = c(() => {
         ((this.m_rgSearchableItems = r.map((e, r) => ({
           key: `` + r,
-          normalized_search_strings: t && t(e).map(Nr),
+          normalized_search_strings: t && t(e).map(Pr),
           OnSelected: () => {
             n(e);
           },
@@ -2501,34 +2502,34 @@ var Pr = class extends F.Component {
       function (e, t) {
         return e == t;
       };
-    return (0, I.jsxs)(k, {
-      className: j(_r, a),
+    return (0, F.jsxs)(O, {
+      className: k(vr, a),
       ref: this.m_refRootDiv,
       style: u,
       "flow-children": `column`,
       children: [
         n &&
-          (0, I.jsx)(`div`, {
+          (0, F.jsx)(`div`, {
             className: void 0,
-            children: (0, I.jsx)(Pe, {
+            children: (0, F.jsx)(Ie, {
               value: o,
-              label: O(`#ItemPicker_Filter`),
+              label: E(`#ItemPicker_Filter`),
               onChange: this.OnSearchChange,
             }),
           }),
-        (0, I.jsx)(`div`, {
-          className: vr,
-          children: (0, I.jsx)(k, {
-            className: yr,
+        (0, F.jsx)(`div`, {
+          className: yr,
+          children: (0, F.jsx)(O, {
+            className: br,
             "flow-children": `grid`,
             children: this.m_rgSearchableItems.map((n) =>
               l && !l(n)
                 ? null
                 : n.item
-                  ? (0, I.jsx)(
-                      S,
+                  ? (0, F.jsx)(
+                      x,
                       {
-                        children: (0, I.jsx)(e, {
+                        children: (0, F.jsx)(e, {
                           Item: n.item,
                           onSelected: n.OnSelected,
                           active: r && d(n.item, r),
@@ -2536,8 +2537,8 @@ var Pr = class extends F.Component {
                       },
                       n.key,
                     )
-                  : (0, I.jsx)(
-                      S,
+                  : (0, F.jsx)(
+                      x,
                       { children: t({ onSelected: n.OnSelected, active: !r }) },
                       n.key,
                     ),
@@ -2548,65 +2549,65 @@ var Pr = class extends F.Component {
     });
   }
 };
-C([E], Pr.prototype, `OnSearchChange`, null);
-var Y = ({ strHTMLError: e }) =>
+S([D], Fr.prototype, `OnSearchChange`, null);
+var J = ({ strHTMLError: e }) =>
     e
-      ? (0, I.jsxs)(`div`, {
-          className: Dr,
+      ? (0, F.jsxs)(`div`, {
+          className: Or,
           children: [
-            (0, I.jsxs)(`b`, { children: [O(`#Error_Generic_Label`), `\xA0`] }),
-            (0, I.jsx)(`span`, {
+            (0, F.jsxs)(`b`, { children: [E(`#Error_Generic_Label`), `\xA0`] }),
+            (0, F.jsx)(`span`, {
               className: void 0,
               dangerouslySetInnerHTML: { __html: e },
             }),
           ],
         })
       : null,
-  Fr = ({
+  Ir = ({
     strCooldownLabel: e,
     rtCooldownEnd: t,
     strCooldownDescHTML: n,
     children: r,
   }) => {
-    if (!t) return (0, I.jsx)(I.Fragment, { children: r });
+    if (!t) return (0, F.jsx)(F.Fragment, { children: r });
     let i = Math.max(0, t - Date.now() / 1e3);
-    return (0, I.jsxs)(`div`, {
-      className: Or,
+    return (0, F.jsxs)(`div`, {
+      className: kr,
       children: [
-        (0, I.jsxs)(`div`, {
-          className: Dr,
+        (0, F.jsxs)(`div`, {
+          className: Or,
           children: [
-            (0, I.jsxs)(`div`, {
-              className: kr,
+            (0, F.jsxs)(`div`, {
+              className: Ar,
               children: [
                 e,
                 ` `,
-                Xe(i, { eSuffix: at.None, bForceSingleUnits: !0 }),
+                Qe(i, { eSuffix: ot.None, bForceSingleUnits: !0 }),
                 ` `,
               ],
             }),
-            (0, I.jsx)(`div`, { dangerouslySetInnerHTML: { __html: n } }),
+            (0, F.jsx)(`div`, { dangerouslySetInnerHTML: { __html: n } }),
           ],
         }),
-        (0, I.jsx)(`div`, { className: Ar, children: r }),
+        (0, F.jsx)(`div`, { className: jr, children: r }),
       ],
     });
   };
-function Ir(e) {
+function Lr(e) {
   let { image: t, onSelected: n, className: r } = e,
-    [i, a] = F.useState(!1),
-    [o, s] = F.useState(!1);
-  return (0, I.jsx)(k, {
+    [i, a] = P.useState(!1),
+    [o, s] = P.useState(!1);
+  return (0, F.jsx)(O, {
     className: r,
     onGamepadFocus: () => s(!0),
     onGamepadBlur: () => s(!1),
     onMouseEnter: () => a(!0),
     onMouseLeave: () => a(!1),
     onActivate: () => n(t),
-    children: (0, I.jsx)(`img`, { src: qn(t), loading: `lazy` }),
+    children: (0, F.jsx)(`img`, { src: Jn(t), loading: `lazy` }),
   });
 }
-var X = class extends F.Component {
+var Y = class extends P.Component {
   state = { bReady: !1 };
   m_rgAvatars;
   async componentDidMount() {
@@ -2639,7 +2640,7 @@ var X = class extends F.Component {
       for (let r = 0; r < n.length && (t.push(n[r]), !(t.length >= e)); ++r);
     }
     if (t.length < e) {
-      let n = Pn(this.props.OGGAvatars);
+      let n = Fn(this.props.OGGAvatars);
       for (
         let r = n.next();
         r.value && (t.push(r.value), !(t.length >= e));
@@ -2658,11 +2659,11 @@ var X = class extends F.Component {
       fnOnCollapse: i,
     } = this.props;
     if (e)
-      return (0, I.jsxs)(`div`, {
-        className: ir,
+      return (0, F.jsxs)(`div`, {
+        className: or,
         children: [
-          (0, I.jsx)(Rr, { children: O(`#Profile_Edit_Avatar_YourAvatars`) }),
-          (0, I.jsx)(Vr, {
+          (0, F.jsx)(zr, { children: E(`#Profile_Edit_Avatar_YourAvatars`) }),
+          (0, F.jsx)(Hr, {
             rgAnimatedAvatars: this.m_rgAvatars,
             OGGAvatars: n,
             AvatarHistory: r,
@@ -2674,56 +2675,56 @@ var X = class extends F.Component {
       });
     {
       let e = this.GetTopAvatars();
-      return (0, I.jsxs)(`div`, {
-        className: ir,
+      return (0, F.jsxs)(`div`, {
+        className: or,
         children: [
-          (0, I.jsx)(Rr, { children: O(`#Profile_Edit_Avatar_YourAvatars`) }),
-          (0, I.jsx)(`div`, {
-            className: ar,
-            children: (0, I.jsx)(k, {
-              className: sr,
+          (0, F.jsx)(zr, { children: E(`#Profile_Edit_Avatar_YourAvatars`) }),
+          (0, F.jsx)(`div`, {
+            className: sr,
+            children: (0, F.jsx)(O, {
+              className: lr,
               "flow-children": `row`,
               children: e.map((e) =>
                 `communityitemid` in e
-                  ? (0, I.jsxs)(
-                      F.Fragment,
+                  ? (0, F.jsxs)(
+                      P.Fragment,
                       {
                         children: [
-                          (0, I.jsx)(zr, {
+                          (0, F.jsx)(Br, {
                             avatar: e,
                             onSelected: this.SelectAnimatedAvatar,
                             large: !0,
                           }),
-                          (0, I.jsx)(`div`, { className: cr }),
+                          (0, F.jsx)(`div`, { className: ur }),
                         ],
                       },
                       e.communityitemid,
                     )
                   : `timestamp` in e
-                    ? (0, I.jsxs)(
-                        F.Fragment,
+                    ? (0, F.jsxs)(
+                        P.Fragment,
                         {
                           children: [
-                            (0, I.jsx)(Br, {
+                            (0, F.jsx)(Vr, {
                               hash: e.avatar_hash,
                               onSelected: this.SelectPreviousAvatar,
                               large: !0,
                             }),
-                            (0, I.jsx)(`div`, { className: cr }),
+                            (0, F.jsx)(`div`, { className: ur }),
                           ],
                         },
                         e.avatar_hash,
                       )
-                    : (0, I.jsxs)(
-                        F.Fragment,
+                    : (0, F.jsxs)(
+                        P.Fragment,
                         {
                           children: [
-                            (0, I.jsx)(Br, {
+                            (0, F.jsx)(Vr, {
                               hash: e.avatar_hash,
                               onSelected: this.SelectOGGAvatar,
                               large: !0,
                             }),
-                            (0, I.jsx)(`div`, { className: cr }),
+                            (0, F.jsx)(`div`, { className: ur }),
                           ],
                         },
                         e.avatar_hash,
@@ -2731,11 +2732,11 @@ var X = class extends F.Component {
               ),
             }),
           }),
-          (0, I.jsx)(`div`, {
-            className: or,
-            children: (0, I.jsx)(ke, {
+          (0, F.jsx)(`div`, {
+            className: cr,
+            children: (0, F.jsx)(Ae, {
               onClick: t,
-              children: O(`#Profile_Edit_Avatar_SeeAll`),
+              children: E(`#Profile_Edit_Avatar_SeeAll`),
             }),
           }),
         ],
@@ -2743,35 +2744,35 @@ var X = class extends F.Component {
     }
   }
 };
-(C([E], X.prototype, `SelectAnimatedAvatar`, null),
-  C([E], X.prototype, `SelectOGGAvatar`, null),
-  C([E], X.prototype, `SelectPreviousAvatar`, null),
-  (X = C([l], X)));
-var Lr = X,
-  Rr = ({ children: e }) =>
-    (0, I.jsx)(`div`, {
-      className: nr,
-      children: (0, I.jsx)(`div`, { className: rr, children: e }),
+(S([D], Y.prototype, `SelectAnimatedAvatar`, null),
+  S([D], Y.prototype, `SelectOGGAvatar`, null),
+  S([D], Y.prototype, `SelectPreviousAvatar`, null),
+  (Y = S([u], Y)));
+var Rr = Y,
+  zr = ({ children: e }) =>
+    (0, F.jsx)(`div`, {
+      className: ir,
+      children: (0, F.jsx)(`div`, { className: ar, children: e }),
     });
-function zr(e) {
+function Br(e) {
   let { avatar: t, onSelected: n, large: r } = e;
-  return (0, I.jsx)(Ir, {
+  return (0, F.jsx)(Lr, {
     image: t,
     onSelected: n,
-    className: j(lr, void 0, r && `te-1DEm8Vm0-`),
+    className: k(dr, void 0, r && `te-1DEm8Vm0-`),
   });
 }
-var Br = ({ hash: e, onSelected: t, large: n }) =>
-    (0, I.jsx)(k, {
-      className: j(lr, void 0, n && `te-1DEm8Vm0-`),
+var Vr = ({ hash: e, onSelected: t, large: n }) =>
+    (0, F.jsx)(O, {
+      className: k(dr, void 0, n && `te-1DEm8Vm0-`),
       onClick: () => t(e),
       onActivate: () => t(e),
-      children: (0, I.jsx)(`img`, {
-        src: pe(e, n ? `full` : `medium`),
+      children: (0, F.jsx)(`img`, {
+        src: me(e, n ? `full` : `medium`),
         loading: `lazy`,
       }),
     }),
-  Vr = l(
+  Hr = u(
     ({
       rgAnimatedAvatars: e,
       OGGAvatars: t,
@@ -2782,61 +2783,61 @@ var Br = ({ hash: e, onSelected: t, large: n }) =>
     }) => {
       let o = n.GetAvatarHistory(),
         s = [...t.GetRecentGameAvatars(), ...t.GetOwnedGameAvatars()];
-      return (0, I.jsxs)(k, {
+      return (0, F.jsxs)(O, {
         "flow-children": `column`,
         children: [
-          (0, I.jsx)(Hr, { rgAnimatedAvatars: e, onSelected: r }),
-          (0, I.jsx)(Ur, { rgAvatars: o, onSelected: a }),
-          (0, I.jsx)(Wr, {
+          (0, F.jsx)(Ur, { rgAnimatedAvatars: e, onSelected: r }),
+          (0, F.jsx)(Wr, { rgAvatars: o, onSelected: a }),
+          (0, F.jsx)(Gr, {
             OGGAvatars: t,
             rgAvatars: s,
             onSelected: i,
-            title: O(`#Profile_Edit_YourGameAvatars`),
+            title: E(`#Profile_Edit_YourGameAvatars`),
           }),
           s.length < 20 &&
-            (0, I.jsx)(Wr, {
+            (0, F.jsx)(Gr, {
               OGGAvatars: t,
               rgAvatars: t.GetOtherGameAvatars(),
               onSelected: i,
-              title: O(`#Profile_Edit_MoreGameAvatars`),
+              title: E(`#Profile_Edit_MoreGameAvatars`),
             }),
         ],
       });
     },
   ),
-  Hr = ({ rgAnimatedAvatars: e, onSelected: t }) =>
+  Ur = ({ rgAnimatedAvatars: e, onSelected: t }) =>
     e.length
-      ? (0, I.jsxs)(`div`, {
-          className: j(pr, hr),
+      ? (0, F.jsxs)(`div`, {
+          className: k(G, gr),
           children: [
-            (0, I.jsx)(`div`, {
-              className: mr,
-              children: O(`#Profile_Edit_PurchasedFromRewardsStore`),
+            (0, F.jsx)(`div`, {
+              className: hr,
+              children: E(`#Profile_Edit_PurchasedFromRewardsStore`),
             }),
-            (0, I.jsx)(k, {
-              className: gr,
+            (0, F.jsx)(O, {
+              className: _r,
               "flow-children": `grid`,
               children: e.map((e) =>
-                (0, I.jsx)(zr, { avatar: e, onSelected: t }, e.communityitemid),
+                (0, F.jsx)(Br, { avatar: e, onSelected: t }, e.communityitemid),
               ),
             }),
           ],
         })
       : null,
-  Ur = l(({ rgAvatars: e, onSelected: t }) =>
+  Wr = u(({ rgAvatars: e, onSelected: t }) =>
     e.length
-      ? (0, I.jsxs)(`div`, {
-          className: j(pr, hr),
+      ? (0, F.jsxs)(`div`, {
+          className: k(G, gr),
           children: [
-            (0, I.jsx)(`div`, {
-              className: mr,
-              children: O(`#Profile_Edit_YourPreviousAvatars`),
+            (0, F.jsx)(`div`, {
+              className: hr,
+              children: E(`#Profile_Edit_YourPreviousAvatars`),
             }),
-            (0, I.jsx)(`div`, {
-              className: gr,
+            (0, F.jsx)(`div`, {
+              className: _r,
               children: e.map((e) =>
-                (0, I.jsx)(
-                  Br,
+                (0, F.jsx)(
+                  Vr,
                   { hash: e.avatar_hash, onSelected: t },
                   e.avatar_hash,
                 ),
@@ -2846,24 +2847,24 @@ var Br = ({ hash: e, onSelected: t, large: n }) =>
         })
       : null,
   );
-function Wr(e) {
+function Gr(e) {
   let { rgAvatars: t, OGGAvatars: n, onSelected: r, title: i } = e;
   return t.length
-    ? (0, I.jsxs)(`div`, {
-        className: j(pr, hr),
+    ? (0, F.jsxs)(`div`, {
+        className: k(G, gr),
         children: [
-          (0, I.jsx)(`div`, { className: mr, children: i }),
+          (0, F.jsx)(`div`, { className: hr, children: i }),
           t.map((e) =>
-            (0, I.jsx)(Gr, { OGGAvatars: n, game: e, onSelected: r }, e.appid),
+            (0, F.jsx)(Kr, { OGGAvatars: n, game: e, onSelected: r }, e.appid),
           ),
         ],
       })
     : null;
 }
-function Gr(e) {
+function Kr(e) {
   let { game: t, onSelected: n, OGGAvatars: r } = e,
-    [i, a] = F.useState(!1),
-    { isLoading: o, data: s } = Kr(r, t.appid, i),
+    [i, a] = P.useState(!1),
+    { isLoading: o, data: s } = qr(r, t.appid, i),
     c;
   c =
     i && s
@@ -2872,48 +2873,48 @@ function Gr(e) {
         ? t.avatars
         : t.avatars.slice(0, 5);
   let l = t.avatar_count - c.length;
-  return (0, I.jsxs)(`div`, {
-    className: pr,
+  return (0, F.jsxs)(`div`, {
+    className: G,
     children: [
-      (0, I.jsx)(`div`, { className: mr, children: t.name }),
-      (0, I.jsxs)(k, {
-        className: gr,
+      (0, F.jsx)(`div`, { className: hr, children: t.name }),
+      (0, F.jsxs)(O, {
+        className: _r,
         "flow-children": `grid`,
         children: [
           c.map((e) =>
-            (0, I.jsx)(
-              Br,
+            (0, F.jsx)(
+              Vr,
               { hash: e.avatar_hash, onSelected: n },
               e.avatar_hash,
             ),
           ),
           (!i || o) &&
             l > 0 &&
-            (0, I.jsxs)(ke, {
+            (0, F.jsxs)(Ae, {
               type: `button`,
-              className: j(`_7HNDc2I39bQ-`, `v3-XCudXMsM-`, void 0),
+              className: k(`_7HNDc2I39bQ-`, `v3-XCudXMsM-`, void 0),
               disabled: o,
               onClick: o ? void 0 : () => a(!0),
-              children: [`+`, We(l)],
+              children: [`+`, Ke(l)],
             }),
         ],
       }),
     ],
   });
 }
-function Kr(e, t, n) {
-  return m({
+function qr(e, t, n) {
+  return h({
     queryKey: [`OGGAvatars`, t],
     queryFn: async () => {
       let n = await (
-        await fetch(`${lt.COMMUNITY_BASE_URL}actions/GameAvatarsForGame/${t}`)
+        await fetch(`${ut.COMMUNITY_BASE_URL}actions/GameAvatarsForGame/${t}`)
       ).json();
       return (e.UpdateAvatarsForGame(t, n), n);
     },
     enabled: n,
   });
 }
-var qr = class extends F.Component {
+var Jr = class extends P.Component {
   state = { bReady: !1 };
   m_rgFrames;
   async componentDidMount() {
@@ -2933,12 +2934,12 @@ var qr = class extends F.Component {
       fnOnCollapse: r,
     } = this.props;
     if (e)
-      return (0, I.jsxs)(`div`, {
-        className: ir,
+      return (0, F.jsxs)(`div`, {
+        className: or,
         children: [
-          (0, I.jsx)(Rr, { children: O(`#Profile_Edit_Avatar_YourFrames`) }),
-          (0, I.jsx)(S, {
-            children: (0, I.jsx)(Xr, {
+          (0, F.jsx)(zr, { children: E(`#Profile_Edit_Avatar_YourFrames`) }),
+          (0, F.jsx)(x, {
+            children: (0, F.jsx)(Zr, {
               rgFrames: this.m_rgFrames,
               ProfileItems: t,
               onSelected: this.SelectFrame,
@@ -2949,35 +2950,35 @@ var qr = class extends F.Component {
     {
       let e = this.m_rgFrames.slice(0, 2),
         r = this.m_rgFrames.length > 2;
-      return (0, I.jsxs)(k, {
-        className: ir,
+      return (0, F.jsxs)(O, {
+        className: or,
         "flow-children": `column`,
         children: [
-          (0, I.jsx)(Rr, { children: O(`#Profile_Edit_Avatar_YourFrames`) }),
-          (0, I.jsx)(`div`, {
-            className: ar,
-            children: (0, I.jsxs)(k, {
-              className: j(sr, void 0),
+          (0, F.jsx)(zr, { children: E(`#Profile_Edit_Avatar_YourFrames`) }),
+          (0, F.jsx)(`div`, {
+            className: sr,
+            children: (0, F.jsxs)(O, {
+              className: k(lr, void 0),
               "flow-children": `row`,
               children: [
-                (0, I.jsx)(Yr, {
+                (0, F.jsx)(Xr, {
                   onSelected: this.SelectFrame,
                   large: !0,
                   ProfileItems: t,
                 }),
-                (0, I.jsx)(`div`, { className: cr }),
-                (0, I.jsx)(S, {
+                (0, F.jsx)(`div`, { className: ur }),
+                (0, F.jsx)(x, {
                   children: e.map((e) =>
-                    (0, I.jsxs)(
-                      F.Fragment,
+                    (0, F.jsxs)(
+                      P.Fragment,
                       {
                         children: [
-                          (0, I.jsx)(Jr, {
+                          (0, F.jsx)(Yr, {
                             frame: e,
                             onSelected: this.SelectFrame,
                             large: !0,
                           }),
-                          (0, I.jsx)(`div`, { className: cr }),
+                          (0, F.jsx)(`div`, { className: ur }),
                         ],
                       },
                       e.communityitemid,
@@ -2988,11 +2989,11 @@ var qr = class extends F.Component {
             }),
           }),
           r &&
-            (0, I.jsx)(`div`, {
+            (0, F.jsx)(`div`, {
               className: `Go2YjzqqaWI-`,
-              children: (0, I.jsx)(ke, {
+              children: (0, F.jsx)(Ae, {
                 onClick: n,
-                children: O(`#Profile_Edit_Avatar_SeeAll`),
+                children: E(`#Profile_Edit_Avatar_SeeAll`),
               }),
             }),
         ],
@@ -3000,73 +3001,73 @@ var qr = class extends F.Component {
     }
   }
 };
-C([E], qr.prototype, `SelectFrame`, null);
-function Jr(e) {
+S([D], Jr.prototype, `SelectFrame`, null);
+function Yr(e) {
   let { frame: t, onSelected: n, large: r } = e;
-  return (0, I.jsx)(Ir, {
+  return (0, F.jsx)(Lr, {
     image: t,
     onSelected: n,
-    className: j(ur, r && `te-1DEm8Vm0-`),
+    className: k(fr, r && `te-1DEm8Vm0-`),
   });
 }
-var Yr = l(({ onSelected: e, ProfileItems: t, large: n }) => {
+var Xr = u(({ onSelected: e, ProfileItems: t, large: n }) => {
     let r = t.GetProfileModifierAvatarFrameURL();
     return r
-      ? (0, I.jsx)(k, {
-          className: j(ur, n && `te-1DEm8Vm0-`),
+      ? (0, F.jsx)(O, {
+          className: k(fr, n && `te-1DEm8Vm0-`),
           onActivate: () => e(null),
-          children: (0, I.jsx)(`img`, { src: r }),
+          children: (0, F.jsx)(`img`, { src: r }),
         })
-      : (0, I.jsx)(k, {
-          className: j(ur, n && `te-1DEm8Vm0-`, void 0),
+      : (0, F.jsx)(O, {
+          className: k(fr, n && `te-1DEm8Vm0-`, void 0),
           onActivate: () => e(null),
-          children: (0, I.jsx)(`div`, {
-            className: dr,
-            children: (0, I.jsx)(`div`, { className: fr }),
+          children: (0, F.jsx)(`div`, {
+            className: pr,
+            children: (0, F.jsx)(`div`, { className: mr }),
           }),
         });
   }),
-  Xr = ({ rgFrames: e, ProfileItems: t, onSelected: n }) =>
-    (0, I.jsxs)(`div`, {
-      className: j(pr, hr),
+  Zr = ({ rgFrames: e, ProfileItems: t, onSelected: n }) =>
+    (0, F.jsxs)(`div`, {
+      className: k(G, gr),
       children: [
-        (0, I.jsx)(`div`, {
-          className: mr,
-          children: O(`#Profile_Edit_PurchasedFromRewardsStore`),
+        (0, F.jsx)(`div`, {
+          className: hr,
+          children: E(`#Profile_Edit_PurchasedFromRewardsStore`),
         }),
-        (0, I.jsxs)(k, {
-          className: gr,
+        (0, F.jsxs)(O, {
+          className: _r,
           "flow-children": `grid`,
           children: [
-            (0, I.jsx)(Yr, { onSelected: n, ProfileItems: t }),
+            (0, F.jsx)(Xr, { onSelected: n, ProfileItems: t }),
             e.map((e) =>
-              (0, I.jsx)(Jr, { frame: e, onSelected: n }, e.communityitemid),
+              (0, F.jsx)(Yr, { frame: e, onSelected: n }, e.communityitemid),
             ),
           ],
         }),
       ],
     }),
-  Zr = F.lazy(() =>
-    Ve(
+  Qr = P.lazy(() =>
+    Ue(
       () => import(`./chunk~69c47c6f43.js`),
       __vite__mapDeps([0, 1, 2, 3, 4, 5]),
       import.meta.url,
     ),
   ),
-  Qr = class extends F.Component {
+  $r = class extends P.Component {
     render() {
-      return (0, I.jsx)(Z, { ...this.props });
+      return (0, F.jsx)(X, { ...this.props });
     }
   };
-Qr = C([l], Qr);
-var $r = Qr,
-  ei = class extends F.Component {
+$r = S([u], $r);
+var ei = $r,
+  ti = class extends P.Component {
     m_disposer;
     componentDidMount() {
-      (document.querySelector(`.profile_small_header_avatar`).classList.add(Ot),
-        (this.m_disposer = s(() => {
+      (document.querySelector(`.profile_small_header_avatar`).classList.add(kt),
+        (this.m_disposer = c(() => {
           let { Profile: e, ProfileItems: t } = this.props,
-            n = ni(
+            n = ri(
               e.GetCommittedAvatarHash(),
               t.GetCommittedEquippedAvatar(),
               `small`,
@@ -3080,18 +3081,18 @@ var $r = Qr,
     componentWillUnmount() {
       (document
         .querySelector(`.profile_small_header_avatar`)
-        .classList.remove(Ot),
+        .classList.remove(kt),
         this.m_disposer());
     }
     render() {
       let { Profile: e, ProfileItems: t } = this.props;
-      return ht.createPortal(
-        (0, I.jsx)(oi, { Profile: e, ProfileItems: t }),
+      return gt.createPortal(
+        (0, F.jsx)(si, { Profile: e, ProfileItems: t }),
         document.querySelector(`.profile_small_header_avatar`),
       );
     }
   },
-  Z = class extends F.Component {
+  X = class extends P.Component {
     state = {
       uploadImage: null,
       strUploadError: ``,
@@ -3100,7 +3101,7 @@ var $r = Qr,
       bSaving: !1,
       bHTMLError: !1,
     };
-    cropRef = F.createRef();
+    cropRef = P.createRef();
     OnUploadSelected(e) {
       this.setState({
         uploadImage: e,
@@ -3121,7 +3122,7 @@ var $r = Qr,
       });
     }
     Reset() {
-      ((this.cropRef = F.createRef()),
+      ((this.cropRef = P.createRef()),
         this.setState({
           uploadImage: null,
           strUploadError: ``,
@@ -3148,7 +3149,7 @@ var $r = Qr,
         r = await e.UploadAvatar(await this.cropRef.current?.getBlob());
       r.bSuccess
         ? (this.setState({ uploadImage: null, strUploadError: `` }),
-          (this.cropRef = F.createRef()),
+          (this.cropRef = P.createRef()),
           t.SetEquippedAvatar(null, !0),
           n.RefreshAvatarHistory(),
           this.setState({ bHTMLError: (await t.CommitAvatarChanges()) !== 1 }))
@@ -3184,58 +3185,58 @@ var $r = Qr,
           AvatarHistory: r,
         } = this.props,
         {
-          uploadImage: i,
-          bAvatarCollectionExpanded: a,
-          bFrameCollectionExpanded: o,
-          bSaving: s,
+          uploadImage: a,
+          bAvatarCollectionExpanded: o,
+          bFrameCollectionExpanded: s,
+          bSaving: c,
         } = this.state,
-        c = {
+        l = {
           Profile: e,
           ProfileItems: t,
           OGGAvatars: n,
           AvatarHistory: r,
           fnOnCollapse: this.Reset,
         };
-      return (0, I.jsxs)(Ee, {
-        className: wt,
+      return (0, F.jsxs)(De, {
+        className: Tt,
         children: [
-          (0, I.jsx)(h, {
+          (0, F.jsx)(i, {
             when: t.BIsAvatarUncomitted(),
-            message: O(`#Profile_Edit_UnsavedChangesWarning`),
+            message: E(`#Profile_Edit_UnsavedChangesWarning`),
           }),
-          (0, I.jsxs)(k, {
+          (0, F.jsxs)(O, {
             "flow-children": `column`,
             children: [
-              (0, I.jsxs)(k, {
-                className: Tt,
+              (0, F.jsxs)(O, {
+                className: Et,
                 "flow-children": `column`,
                 children: [
-                  (0, I.jsx)(M, { children: O(`#Profile_FieldAvatar`) }),
-                  (0, I.jsx)(P, {
-                    children: O(`#Profile_Edit_Avatar_Instructions`),
+                  (0, F.jsx)(A, { children: E(`#Profile_FieldAvatar`) }),
+                  (0, F.jsx)(M, {
+                    children: E(`#Profile_Edit_Avatar_Instructions`),
                   }),
-                  (0, I.jsx)(Y, {
+                  (0, F.jsx)(J, {
                     strHTMLError: this.state.bHTMLError
-                      ? O(`#ConnectionTrouble_FailedToConnect`)
+                      ? E(`#ConnectionTrouble_FailedToConnect`)
                       : ``,
                   }),
-                  (0, I.jsxs)(ti, {
+                  (0, F.jsxs)(ni, {
                     Profile: e,
                     children: [
-                      (0, I.jsxs)(`div`, {
-                        className: Et,
+                      (0, F.jsxs)(`div`, {
+                        className: Dt,
                         children: [
-                          (0, I.jsx)(ri, { Profile: e, ProfileItems: t }),
-                          (0, I.jsxs)(`div`, {
-                            className: Dt,
+                          (0, F.jsx)(ii, { Profile: e, ProfileItems: t }),
+                          (0, F.jsxs)(`div`, {
+                            className: Ot,
                             children: [
-                              (0, I.jsx)(ai, {
+                              (0, F.jsx)(oi, {
                                 OnAvatarSelected: this.OnUploadSelected,
                                 disabled: this.state.bSaving,
                                 strError: this.state.strUploadError,
                               }),
-                              (0, I.jsx)(`div`, {
-                                children: O(
+                              (0, F.jsx)(`div`, {
+                                children: E(
                                   `#Profile_Edit_Avatar_UploadInstructions`,
                                 ),
                               }),
@@ -3243,36 +3244,36 @@ var $r = Qr,
                           }),
                         ],
                       }),
-                      i &&
-                        (0, I.jsx)(F.Suspense, {
+                      a &&
+                        (0, F.jsx)(P.Suspense, {
                           fallback: null,
-                          children: (0, I.jsx)(Zr, {
-                            imageData: i,
+                          children: (0, F.jsx)(Qr, {
+                            imageData: a,
                             ref: this.cropRef,
                           }),
                         }),
-                      !i &&
-                        !o &&
-                        (0, I.jsx)(Lr, {
-                          ...c,
-                          bExpanded: a,
+                      !a &&
+                        !s &&
+                        (0, F.jsx)(Rr, {
+                          ...l,
+                          bExpanded: o,
                           fnOnExpand: this.OnShowAllAvatarsClicked,
                         }),
-                      !i &&
-                        !a &&
-                        (0, I.jsx)(qr, {
-                          ...c,
-                          bExpanded: o,
+                      !a &&
+                        !o &&
+                        (0, F.jsx)(Jr, {
+                          ...l,
+                          bExpanded: s,
                           fnOnExpand: this.OnShowAllFramesClicked,
                         }),
                     ],
                   }),
                 ],
               }),
-              (0, I.jsx)(q, {
+              (0, F.jsx)(K, {
                 onSave: this.OnSave,
                 onCancel: this.RevertChanges,
-                disabled: s || e.BIsAvatarChangeOnCooldown(),
+                disabled: c || e.BIsAvatarChangeOnCooldown(),
               }),
             ],
           }),
@@ -3280,34 +3281,34 @@ var $r = Qr,
       });
     }
   };
-(C([E], Z.prototype, `OnUploadSelected`, null),
-  C([E], Z.prototype, `OnShowAllAvatarsClicked`, null),
-  C([E], Z.prototype, `OnShowAllFramesClicked`, null),
-  C([E], Z.prototype, `Reset`, null),
-  C([E], Z.prototype, `RevertChanges`, null),
-  C([E], Z.prototype, `OnSave`, null),
-  C([E], Z.prototype, `SaveUpload`, null),
-  C([E], Z.prototype, `CommitChanges`, null));
-var ti = ({ Profile: e, children: t }) =>
+(S([D], X.prototype, `OnUploadSelected`, null),
+  S([D], X.prototype, `OnShowAllAvatarsClicked`, null),
+  S([D], X.prototype, `OnShowAllFramesClicked`, null),
+  S([D], X.prototype, `Reset`, null),
+  S([D], X.prototype, `RevertChanges`, null),
+  S([D], X.prototype, `OnSave`, null),
+  S([D], X.prototype, `SaveUpload`, null),
+  S([D], X.prototype, `CommitChanges`, null));
+var ni = ({ Profile: e, children: t }) =>
   e.BIsAvatarChangeOnCooldown()
-    ? (0, I.jsx)(Fr, {
+    ? (0, F.jsx)(Ir, {
         rtCooldownEnd: e.GetAvatarChangeCooldownEndRTime(),
-        strCooldownLabel: O(`#Profile_AvatarUploadingBanned`),
-        strCooldownDescHTML: O(
+        strCooldownLabel: E(`#Profile_AvatarUploadingBanned`),
+        strCooldownDescHTML: E(
           `#Profile_AvatarUploadingBanned_Desc`,
-          K.k_strAvatarCooldownSupportURL,
+          W.k_strAvatarCooldownSupportURL,
         ),
         children: t,
       })
-    : (0, I.jsx)(I.Fragment, { children: t });
-function ni(e, t, n, r) {
+    : (0, F.jsx)(F.Fragment, { children: t });
+function ri(e, t, n, r) {
   return t
     ? r?.disableAnimation
-      ? V(t)
-      : qn(t)
-    : pe(e || `fef49e7fa7e1997310d705b2a6158ff8dc1cdfeb`, n);
+      ? B(t)
+      : Jn(t)
+    : me(e || `fef49e7fa7e1997310d705b2a6158ff8dc1cdfeb`, n);
 }
-var ri = l(({ Profile: e, ProfileItems: t }) => {
+var ii = u(({ Profile: e, ProfileItems: t }) => {
     let n = e.GetAvatarHash(),
       r = t.GetEquippedAvatar(),
       i = t.GetEquippedAvatarFrame(),
@@ -3315,28 +3316,28 @@ var ri = l(({ Profile: e, ProfileItems: t }) => {
     a && !t.BIsLegacyGoldenProfile(a.appid) && (a = null);
     let o = null;
     return (
-      a ? (o = t.GetProfileModifierAvatarFrameURL()) : i && (o = qn(i)),
-      (0, I.jsxs)(`div`, {
-        className: gt,
+      a ? (o = t.GetProfileModifierAvatarFrameURL()) : i && (o = Jn(i)),
+      (0, F.jsxs)(`div`, {
+        className: _t,
         children: [
-          (0, I.jsx)(ii, {
-            sizeClassName: bt,
-            sizePx: 184,
-            avatarURL: ni(n, r, `full`),
-            frameURL: o,
-            isGolden: !!a,
-          }),
-          (0, I.jsx)(ii, {
+          (0, F.jsx)(ai, {
             sizeClassName: xt,
-            sizePx: 64,
-            avatarURL: ni(n, r, `medium`),
+            sizePx: 184,
+            avatarURL: ri(n, r, `full`),
             frameURL: o,
             isGolden: !!a,
           }),
-          (0, I.jsx)(ii, {
+          (0, F.jsx)(ai, {
             sizeClassName: St,
+            sizePx: 64,
+            avatarURL: ri(n, r, `medium`),
+            frameURL: o,
+            isGolden: !!a,
+          }),
+          (0, F.jsx)(ai, {
+            sizeClassName: Ct,
             sizePx: 32,
-            avatarURL: ni(n, r, `small`),
+            avatarURL: ri(n, r, `small`),
             frameURL: o,
             isGolden: !!a,
           }),
@@ -3344,61 +3345,61 @@ var ri = l(({ Profile: e, ProfileItems: t }) => {
       })
     );
   }),
-  ii = ({
+  ai = ({
     sizeClassName: e,
     sizePx: t,
     avatarURL: n,
     frameURL: r,
     isGolden: i,
   }) =>
-    (0, I.jsxs)(`div`, {
-      className: j(_t, e),
+    (0, F.jsxs)(`div`, {
+      className: k(vt, e),
       children: [
-        (0, I.jsxs)(`div`, {
-          className: vt,
+        (0, F.jsxs)(`div`, {
+          className: yt,
           children: [
-            (0, I.jsx)(`div`, { className: yt }),
+            (0, F.jsx)(`div`, { className: bt }),
             r &&
-              (0, I.jsx)(`div`, {
+              (0, F.jsx)(`div`, {
                 className: `Sddlck3cDZg-`,
-                children: (0, I.jsx)(`img`, { src: r }),
+                children: (0, F.jsx)(`img`, { src: r }),
               }),
-            i && (0, I.jsx)(`div`, { className: `goldenAvatarOverlay` }),
-            (0, I.jsx)(`img`, { src: n }),
+            i && (0, F.jsx)(`div`, { className: `goldenAvatarOverlay` }),
+            (0, F.jsx)(`img`, { src: n }),
           ],
         }),
-        (0, I.jsxs)(`div`, { className: Ct, children: [t, `px`] }),
+        (0, F.jsxs)(`div`, { className: wt, children: [t, `px`] }),
       ],
     });
-function ai(e) {
+function oi(e) {
   let { OnAvatarSelected: t, disabled: n, strError: r } = e,
-    i = F.useRef(void 0),
-    a = F.useCallback(() => {
+    i = P.useRef(void 0),
+    a = P.useCallback(() => {
       let e = i.current?.files;
       e?.length > 0 &&
         e[0].type.startsWith(`image/`) &&
         (t(e[0]), (i.current.value = null));
     }, [t]);
-  return (0, I.jsxs)(I.Fragment, {
+  return (0, F.jsxs)(F.Fragment, {
     children: [
-      (0, I.jsx)(`input`, {
+      (0, F.jsx)(`input`, {
         type: `file`,
         accept: `image/*`,
         style: { display: `none` },
         ref: i,
         onInput: a,
       }),
-      !!r && (0, I.jsx)(`div`, { className: `L7lx2nCcx6E-`, children: r }),
-      (0, I.jsx)(ke, {
+      !!r && (0, F.jsx)(`div`, { className: `L7lx2nCcx6E-`, children: r }),
+      (0, F.jsx)(Ae, {
         onClick: () => i.current.click(),
         disabled: n,
-        children: O(`#Profile_UploadAvatar`),
+        children: E(`#Profile_UploadAvatar`),
       }),
     ],
   });
 }
-var oi = l(({ Profile: e, ProfileItems: t }) => {
-    let n = ni(
+var si = u(({ Profile: e, ProfileItems: t }) => {
+    let n = ri(
         e.GetCommittedAvatarHash(),
         t.GetCommittedEquippedAvatar(),
         `full`,
@@ -3407,40 +3408,40 @@ var oi = l(({ Profile: e, ProfileItems: t }) => {
       i = !r && t.GetCommittedEquippedProfileModifier(),
       a = null;
     return (
-      i ? (a = t.GetProfileModifierAvatarFrameURL()) : r && (a = qn(r)),
-      (0, I.jsx)(`div`, {
-        className: j(_t, xt),
-        children: (0, I.jsxs)(`div`, {
-          className: vt,
+      i ? (a = t.GetProfileModifierAvatarFrameURL()) : r && (a = Jn(r)),
+      (0, F.jsx)(`div`, {
+        className: k(vt, St),
+        children: (0, F.jsxs)(`div`, {
+          className: yt,
           children: [
             a &&
-              (0, I.jsx)(`div`, {
+              (0, F.jsx)(`div`, {
                 className: `Sddlck3cDZg-`,
-                children: (0, I.jsx)(`img`, { src: a }),
+                children: (0, F.jsx)(`img`, { src: a }),
               }),
-            (0, I.jsx)(`img`, { src: n }),
+            (0, F.jsx)(`img`, { src: n }),
           ],
         }),
       })
     );
   }),
-  si = `u0Y6LE6vVFo-`;
-function ci(e) {
+  ci = `u0Y6LE6vVFo-`;
+function li(e) {
   let {
     Profile: { Location: t },
   } = e;
-  return (0, I.jsxs)(I.Fragment, {
+  return (0, F.jsxs)(F.Fragment, {
     children: [
-      (0, I.jsx)(ui, { LocationStore: t }),
-      (0, I.jsx)(di, { LocationStore: t }),
-      (0, I.jsx)(fi, { LocationStore: t }),
+      (0, F.jsx)(di, { LocationStore: t }),
+      (0, F.jsx)(fi, { LocationStore: t }),
+      (0, F.jsx)(pi, { LocationStore: t }),
     ],
   });
 }
-async function li(e, t) {
+async function ui(e, t) {
   let n = await e();
   return [
-    { label: O(`#Profile_LocationDoNotDisplay`), data: null },
+    { label: E(`#Profile_LocationDoNotDisplay`), data: null },
     ...n
       .map(t)
       .sort((e, t) =>
@@ -3448,14 +3449,14 @@ async function li(e, t) {
       ),
   ];
 }
-function ui(e) {
+function di(e) {
   let { LocationStore: t } = e,
     { CountryCode: n, Country: r } = t,
-    [i, a] = F.useState(),
-    o = m({
+    [i, a] = P.useState(),
+    o = h({
       queryKey: [`CountryEdit`],
       queryFn: async () =>
-        await li(
+        await ui(
           () => t.GetCountryList(),
           (e) => ({
             label: e.countryname,
@@ -3464,13 +3465,13 @@ function ui(e) {
         ),
       staleTime: 1 / 0,
     });
-  F.useEffect(() => {
+  P.useEffect(() => {
     a(
       o.data?.find((e) => e.data?.strCode == t.CountryCode) ??
         (o.data?.length > 0 ? o.data[0] : void 0),
     );
   }, [o.data, t.CountryCode]);
-  let s = F.useCallback(
+  let s = P.useCallback(
     (e) => {
       (t.SetCountry(
         e.data?.strCode,
@@ -3480,32 +3481,32 @@ function ui(e) {
     },
     [t],
   );
-  return (0, I.jsxs)(I.Fragment, {
+  return (0, F.jsxs)(F.Fragment, {
     children: [
-      (0, I.jsx)(`input`, { type: `hidden`, name: `country`, value: n || `` }),
-      (0, I.jsx)(Me, {
+      (0, F.jsx)(`input`, { type: `hidden`, name: `country`, value: n || `` }),
+      (0, F.jsx)(Pe, {
         contextMenuPositionOptions: { bDisablePopTop: !0 },
-        label: O(`#Profile_FieldCountry`),
+        label: E(`#Profile_FieldCountry`),
         rgOptions: o.data,
         selectedOption: i?.data,
         controlled: !0,
         disabled: o.isFetching,
         onChange: s,
-        strDefaultLabel: r || O(`#Profile_LocationDoNotDisplay`),
-        tooltip: Mr(`#Profile_DescriptionLocation`),
+        strDefaultLabel: r || E(`#Profile_LocationDoNotDisplay`),
+        tooltip: Nr(`#Profile_DescriptionLocation`),
       }),
     ],
   });
 }
-function di(e) {
+function fi(e) {
   let { LocationStore: t } = e,
-    { StateCode: r, State: i } = t,
-    [a, o] = F.useState(),
-    [s, c] = n(() => [t.BIsStateSelectionAvailable(), t.CountryCode]),
-    l = m({
+    { StateCode: n, State: i } = t,
+    [a, o] = P.useState(),
+    [s, c] = r(() => [t.BIsStateSelectionAvailable(), t.CountryCode]),
+    l = h({
       queryKey: [`StateEdit`, c],
       queryFn: async () =>
-        await li(
+        await ui(
           () => t.GetStateList(),
           (e) => ({
             label: e.statename,
@@ -3514,13 +3515,13 @@ function di(e) {
         ),
       staleTime: 1 / 0,
     });
-  F.useEffect(() => {
+  P.useEffect(() => {
     o(
       l.data?.find((e) => e.data?.strCode == t.StateCode) ??
         (l.data?.length > 0 ? l.data[0] : void 0),
     );
   }, [l.data, t.StateCode]);
-  let u = F.useCallback(
+  let u = P.useCallback(
       (e) => {
         (t.SetState(
           e.data?.strCode,
@@ -3531,37 +3532,37 @@ function di(e) {
       [t],
     ),
     d = s && !l.isError;
-  return (0, I.jsxs)(I.Fragment, {
+  return (0, F.jsxs)(F.Fragment, {
     children: [
-      (0, I.jsx)(`input`, { type: `hidden`, name: `state`, value: r || `` }),
+      (0, F.jsx)(`input`, { type: `hidden`, name: `state`, value: n || `` }),
       d &&
-        (0, I.jsx)(Me, {
+        (0, F.jsx)(Pe, {
           contextMenuPositionOptions: { bDisablePopTop: !0 },
-          label: O(`#Profile_FieldState`),
+          label: E(`#Profile_FieldState`),
           rgOptions: l.data,
           selectedOption: a?.data,
           controlled: !0,
           disabled: l.isFetching,
           onChange: u,
-          strDefaultLabel: i || O(`#Profile_LocationDoNotDisplay`),
-          tooltip: Mr(`#Profile_DescriptionLocation`),
+          strDefaultLabel: i || E(`#Profile_LocationDoNotDisplay`),
+          tooltip: Nr(`#Profile_DescriptionLocation`),
         }),
     ],
   });
 }
-function fi(e) {
+function pi(e) {
   let { LocationStore: t } = e,
-    { CityCode: r, City: i } = t,
-    [a, o] = F.useState(),
-    [s, c, l] = n(() => [
+    { CityCode: n, City: i } = t,
+    [a, o] = P.useState(),
+    [s, c, l] = r(() => [
       t.BIsCitySelectionAvailable(),
       t.CountryCode,
       t.StateCode,
     ]),
-    u = m({
+    u = h({
       queryKey: [`CityEdit`, c, l],
       queryFn: async () =>
-        await li(
+        await ui(
           () => t.GetCityList(),
           (e) => ({
             label: e.cityname,
@@ -3571,13 +3572,13 @@ function fi(e) {
       staleTime: 1 / 0,
       retry: !1,
     });
-  F.useEffect(() => {
+  P.useEffect(() => {
     o(
       u.data?.find((e) => e.data?.strCode == t.CityCode) ??
         (u.data?.length > 0 ? u.data[0] : void 0),
     );
   }, [u.data, t.CityCode]);
-  let d = F.useCallback(
+  let d = P.useCallback(
       (e) => {
         (t.SetCity(
           e.data?.strCode,
@@ -3587,32 +3588,32 @@ function fi(e) {
       },
       [t],
     ),
-    f = s && !u.isError;
-  return (0, I.jsxs)(I.Fragment, {
+    ee = s && !u.isError;
+  return (0, F.jsxs)(F.Fragment, {
     children: [
-      (0, I.jsx)(`input`, { type: `hidden`, name: `city`, value: r || `` }),
-      f &&
-        (0, I.jsx)(Me, {
+      (0, F.jsx)(`input`, { type: `hidden`, name: `city`, value: n || `` }),
+      ee &&
+        (0, F.jsx)(Pe, {
           contextMenuPositionOptions: { bDisablePopTop: !0 },
-          label: O(`#Profile_FieldCity`),
+          label: E(`#Profile_FieldCity`),
           rgOptions: u.data,
           selectedOption: a?.data,
           controlled: !0,
           disabled: u.isFetching,
           onChange: d,
-          strDefaultLabel: i || O(`#Profile_LocationDoNotDisplay`),
-          tooltip: Mr(`#Profile_DescriptionLocation`),
+          strDefaultLabel: i || E(`#Profile_LocationDoNotDisplay`),
+          tooltip: Nr(`#Profile_DescriptionLocation`),
         }),
     ],
   });
 }
-var pi = `oK53QBwGoIY-`,
-  mi = `trjttlcEZl4-`,
-  hi = `QtUPaJi8HDw-`,
-  gi = `SMZU--YCUFM-`,
-  _i = class extends F.Component {
+var mi = `oK53QBwGoIY-`,
+  hi = `trjttlcEZl4-`,
+  gi = `QtUPaJi8HDw-`,
+  _i = `SMZU--YCUFM-`,
+  vi = class extends P.Component {
     state = { strSummary: `` };
-    m_refTextInput = F.createRef();
+    m_refTextInput = P.createRef();
     static getDerivedStateFromProps(e) {
       return { strSummary: e.Profile.GetSummary() };
     }
@@ -3637,25 +3638,25 @@ var pi = `oK53QBwGoIY-`,
     render() {
       let { EmoticonStore: e, Profile: t } = this.props,
         { strSummary: n } = this.state;
-      return (0, I.jsx)(vi, {
+      return (0, F.jsx)(yi, {
         Profile: t,
-        children: (0, I.jsxs)(`div`, {
-          className: gi,
+        children: (0, F.jsxs)(`div`, {
+          className: _i,
           children: [
-            (0, I.jsx)(Re, {
+            (0, F.jsx)(Be, {
               nMinHeight: 40,
               name: `summary`,
               rows: 3,
               cols: 40,
               onChange: this.OnChange,
-              className: hi,
+              className: gi,
               value: n,
               ref: this.m_refTextInput,
             }),
-            (0, I.jsx)(`div`, {
-              className: pi,
-              children: (0, I.jsx)(fe, {
-                className: mi,
+            (0, F.jsx)(`div`, {
+              className: mi,
+              children: (0, F.jsx)(pe, {
+                className: hi,
                 disabled: !1,
                 OnEmoticonSelected: this.InsertEmoticon,
                 emoticonStore: e,
@@ -3666,28 +3667,28 @@ var pi = `oK53QBwGoIY-`,
       });
     }
   };
-(C([E], _i.prototype, `OnChange`, null),
-  C([E], _i.prototype, `InsertEmoticon`, null));
-var vi = ({ Profile: e, children: t }) =>
+(S([D], vi.prototype, `OnChange`, null),
+  S([D], vi.prototype, `InsertEmoticon`, null));
+var yi = ({ Profile: e, children: t }) =>
     e.BIsProfileSummaryChangeOnCooldown()
-      ? (0, I.jsx)(Fr, {
+      ? (0, F.jsx)(Ir, {
           rtCooldownEnd: e.GetProfileSummaryCooldownEndRTime(),
-          strCooldownLabel: O(`#Profile_ProfileSummaryCooldown`),
-          strCooldownDescHTML: O(
+          strCooldownLabel: E(`#Profile_ProfileSummaryCooldown`),
+          strCooldownDescHTML: E(
             `#Profile_ProfileSummaryCooldown_Desc`,
-            K.k_strProfileSummaryCooldownSupportURL,
+            W.k_strProfileSummaryCooldownSupportURL,
           ),
           children: t,
         })
-      : (0, I.jsx)(I.Fragment, { children: t }),
-  yi = class extends F.Component {
+      : (0, F.jsx)(F.Fragment, { children: t }),
+  bi = class extends P.Component {
     state = { bSaving: !1, strHTMLError: `` };
     OnSubmit(e) {
       (e.preventDefault(), this.CommitChanges(e.currentTarget));
     }
     async CommitChanges(e) {
       this.setState({ bSaving: !0, strHTMLError: `` });
-      let t = await Qn(`profileSave`, new FormData(e));
+      let t = await er(`profileSave`, new FormData(e));
       t.strRedirectURL
         ? (window.location.href = `${t.strRedirectURL}/info`)
         : (this.props.Profile.SetBasicInfoChangesComitted(),
@@ -3704,94 +3705,94 @@ var vi = ({ Profile: e, children: t }) =>
     render() {
       let { Profile: e, EmoticonStore: t } = this.props,
         { bSaving: n, strHTMLError: r } = this.state;
-      return (0, I.jsx)(k, {
+      return (0, F.jsx)(O, {
         "flow-children": `column`,
-        navEntryPreferPosition: be.MAINTAIN_Y,
-        children: (0, I.jsxs)(`form`, {
+        navEntryPreferPosition: Se.MAINTAIN_Y,
+        children: (0, F.jsxs)(`form`, {
           method: `POST`,
-          action: `${R.ProfileURL}edit/info`,
+          action: `${L.ProfileURL}edit/info`,
           onSubmit: this.OnSubmit,
           children: [
-            (0, I.jsx)(`input`, {
+            (0, F.jsx)(`input`, {
               type: `hidden`,
               name: `sessionID`,
-              value: x(),
+              value: b(),
             }),
-            (0, I.jsx)(`input`, {
+            (0, F.jsx)(`input`, {
               type: `hidden`,
               name: `type`,
               value: `profileSave`,
             }),
-            (0, I.jsx)(`input`, {
+            (0, F.jsx)(`input`, {
               type: `hidden`,
               name: `weblink_1_title`,
               value: ``,
             }),
-            (0, I.jsx)(`input`, {
+            (0, F.jsx)(`input`, {
               type: `hidden`,
               name: `weblink_1_url`,
               value: ``,
             }),
-            (0, I.jsx)(`input`, {
+            (0, F.jsx)(`input`, {
               type: `hidden`,
               name: `weblink_2_title`,
               value: ``,
             }),
-            (0, I.jsx)(`input`, {
+            (0, F.jsx)(`input`, {
               type: `hidden`,
               name: `weblink_2_url`,
               value: ``,
             }),
-            (0, I.jsx)(`input`, {
+            (0, F.jsx)(`input`, {
               type: `hidden`,
               name: `weblink_3_title`,
               value: ``,
             }),
-            (0, I.jsx)(`input`, {
+            (0, F.jsx)(`input`, {
               type: `hidden`,
               name: `weblink_3_url`,
               value: ``,
             }),
-            (0, I.jsx)(M, { children: O(`#Profile_About`) }),
-            (0, I.jsx)(P, { children: (0, I.jsx)(bi, {}) }),
-            (0, I.jsx)(Y, { strHTMLError: r }),
-            (0, I.jsxs)(jr, {
-              title: O(`#Profile_Edit_BasicInfo`),
+            (0, F.jsx)(A, { children: E(`#Profile_About`) }),
+            (0, F.jsx)(M, { children: (0, F.jsx)(xi, {}) }),
+            (0, F.jsx)(J, { strHTMLError: r }),
+            (0, F.jsxs)(Mr, {
+              title: E(`#Profile_Edit_BasicInfo`),
               children: [
-                (0, I.jsx)(xi, { Profile: e }),
-                !T(N.EREALM) && (0, I.jsx)(Ei, { Profile: e }),
+                (0, F.jsx)(Si, { Profile: e }),
+                !w(j.EREALM) && (0, F.jsx)(Di, { Profile: e }),
               ],
             }),
-            !T(N.EREALM) &&
-              (0, I.jsx)(jr, {
-                title: O(`#Profile_Edit_Location`),
-                children: (0, I.jsx)(ci, { Profile: e }),
+            !w(j.EREALM) &&
+              (0, F.jsx)(Mr, {
+                title: E(`#Profile_Edit_Location`),
+                children: (0, F.jsx)(li, { Profile: e }),
               }),
-            !T(N.EREALM) &&
-              (0, I.jsx)(jr, {
-                title: O(`#Profile_FieldSummary`),
-                children: (0, I.jsx)(_i, { Profile: e, EmoticonStore: t }),
+            !w(j.EREALM) &&
+              (0, F.jsx)(Mr, {
+                title: E(`#Profile_FieldSummary`),
+                children: (0, F.jsx)(vi, { Profile: e, EmoticonStore: t }),
               }),
-            !T(N.EREALM) &&
-              (0, I.jsx)(jr, {
-                title: O(`#Profile_Edit_Preferences`),
-                children: (0, I.jsx)(Oi, { Profile: e }),
+            !w(j.EREALM) &&
+              (0, F.jsx)(Mr, {
+                title: E(`#Profile_Edit_Preferences`),
+                children: (0, F.jsx)(ki, { Profile: e }),
               }),
-            (0, I.jsx)(q, { onCancel: this.RevertChanges, disabled: n }),
+            (0, F.jsx)(K, { onCancel: this.RevertChanges, disabled: n }),
           ],
         }),
       });
     }
   };
-(C([E], yi.prototype, `OnSubmit`, null),
-  C([E], yi.prototype, `RevertChanges`, null));
-var bi = class extends F.Component {
+(S([D], bi.prototype, `OnSubmit`, null),
+  S([D], bi.prototype, `RevertChanges`, null));
+var xi = class extends P.Component {
     render() {
-      return (0, I.jsx)(`div`, {
+      return (0, F.jsx)(`div`, {
         style: { display: `block` },
-        children: (0, I.jsx)(ce, {
-          text: O(
-            T(N.EREALM)
+        children: (0, F.jsx)(le, {
+          text: E(
+            w(j.EREALM)
               ? `#Profile_Edit_About_Instructions_SteamChina`
               : `#Profile_Edit_About_Instructions`,
           ),
@@ -3799,7 +3800,7 @@ var bi = class extends F.Component {
       });
     }
   },
-  xi = class extends F.Component {
+  Si = class extends P.Component {
     OnPersonaNameChange(e) {
       this.props.Profile.SetPersonaName(e.target.value);
     }
@@ -3808,109 +3809,109 @@ var bi = class extends F.Component {
     }
     render() {
       let { Profile: e } = this.props;
-      return (0, I.jsxs)(I.Fragment, {
+      return (0, F.jsxs)(F.Fragment, {
         children: [
-          (0, I.jsxs)(Si, {
+          (0, F.jsxs)(Ci, {
             Profile: e,
             children: [
-              (0, I.jsx)(Pe, {
-                label: O(`#Profile_FieldProfileName`),
+              (0, F.jsx)(Ie, {
+                label: E(`#Profile_FieldProfileName`),
                 disabled: e.BIsPersonaNameChangeOnCooldown(),
                 name: `personaName`,
                 value: e.GetPersonaName(),
                 onChange: this.OnPersonaNameChange,
               }),
-              (0, I.jsx)(Ci, { Profile: e }),
+              (0, F.jsx)(wi, { Profile: e }),
             ],
           }),
-          !T(N.EREALM) &&
-            (0, I.jsxs)(wi, {
+          !w(j.EREALM) &&
+            (0, F.jsxs)(Ti, {
               Profile: e,
               children: [
-                (0, I.jsx)(Pe, {
-                  label: O(`#Profile_FieldRealName`),
+                (0, F.jsx)(Ie, {
+                  label: E(`#Profile_FieldRealName`),
                   disabled: e.BIsProfileSummaryChangeOnCooldown(),
-                  tooltip: Mr(`#Profile_DescriptionRealName`),
+                  tooltip: Nr(`#Profile_DescriptionRealName`),
                   name: `real_name`,
                   value: e.GetRealName(),
                   onChange: this.OnRealNameChange,
                 }),
-                (0, I.jsx)(Ti, { Profile: e }),
+                (0, F.jsx)(Ei, { Profile: e }),
               ],
             }),
         ],
       });
     }
   };
-(C([E], xi.prototype, `OnPersonaNameChange`, null),
-  C([E], xi.prototype, `OnRealNameChange`, null),
-  (xi = C([l], xi)));
-var Si = ({ Profile: e, children: t }) =>
+(S([D], Si.prototype, `OnPersonaNameChange`, null),
+  S([D], Si.prototype, `OnRealNameChange`, null),
+  (Si = S([u], Si)));
+var Ci = ({ Profile: e, children: t }) =>
     e.BIsPersonaNameChangeOnCooldown()
-      ? (0, I.jsx)(Fr, {
+      ? (0, F.jsx)(Ir, {
           rtCooldownEnd: e.GetPersonaNameCooldownEndRTime(),
-          strCooldownLabel: O(`#Profile_PersonaNameCooldown`),
-          strCooldownDescHTML: O(
+          strCooldownLabel: E(`#Profile_PersonaNameCooldown`),
+          strCooldownDescHTML: E(
             `#Profile_PersonaNameCooldown_Desc`,
-            K.k_strPersonaNameCooldownSupportURL,
+            W.k_strPersonaNameCooldownSupportURL,
           ),
           children: t,
         })
-      : (0, I.jsx)(I.Fragment, { children: t }),
-  Ci = class extends F.Component {
+      : (0, F.jsx)(F.Fragment, { children: t }),
+  wi = class extends P.Component {
     render() {
       let { Profile: e } = this.props;
       return e.HasFilteredPersonaName()
-        ? (0, I.jsx)(`div`, {
-            className: si,
-            children: ve(
+        ? (0, F.jsx)(`div`, {
+            className: ci,
+            children: ye(
               `#Profile_PersonaNameFiltered`,
-              (0, I.jsx)(`a`, { href: K.k_strNameFilteredSupportURL }),
+              (0, F.jsx)(`a`, { href: W.k_strNameFilteredSupportURL }),
             ),
           })
         : null;
     }
   },
-  wi = ({ Profile: e, children: t }) =>
+  Ti = ({ Profile: e, children: t }) =>
     e.BIsProfileSummaryChangeOnCooldown()
-      ? (0, I.jsx)(Fr, {
+      ? (0, F.jsx)(Ir, {
           rtCooldownEnd: e.GetProfileSummaryCooldownEndRTime(),
-          strCooldownLabel: O(`#Profile_RealNameCooldown`),
-          strCooldownDescHTML: O(
+          strCooldownLabel: E(`#Profile_RealNameCooldown`),
+          strCooldownDescHTML: E(
             `#Profile_RealNameCooldown_Desc`,
-            K.k_strPersonaNameCooldownSupportURL,
+            W.k_strPersonaNameCooldownSupportURL,
           ),
           children: t,
         })
-      : (0, I.jsx)(I.Fragment, { children: t }),
-  Ti = class extends F.Component {
+      : (0, F.jsx)(F.Fragment, { children: t }),
+  Ei = class extends P.Component {
     render() {
       let { Profile: e } = this.props;
       return e.HasFilteredRealName()
-        ? (0, I.jsx)(`div`, {
-            className: si,
-            children: ve(
+        ? (0, F.jsx)(`div`, {
+            className: ci,
+            children: ye(
               `#Profile_RealNameFiltered`,
-              (0, I.jsx)(`a`, { href: K.k_strNameFilteredSupportURL }),
+              (0, F.jsx)(`a`, { href: W.k_strNameFilteredSupportURL }),
             ),
           })
         : null;
     }
   },
-  Ei = class extends F.Component {
+  Di = class extends P.Component {
     OnProfileURLChange(e) {
       this.props.Profile.SetCustomURL(e.target.value);
     }
     render() {
       let { Profile: e } = this.props;
-      return (0, I.jsx)(I.Fragment, {
-        children: (0, I.jsx)(Pe, {
-          label: O(`#Profile_FieldCustomURL`),
-          tooltip: Mr(`#Profile_DescriptionCustomURL`),
+      return (0, F.jsx)(F.Fragment, {
+        children: (0, F.jsx)(Ie, {
+          label: E(`#Profile_FieldCustomURL`),
+          tooltip: Nr(`#Profile_DescriptionCustomURL`),
           name: `customURL`,
           value: e.GetCustomURL(),
           onChange: this.OnProfileURLChange,
-          description: O(
+          description: E(
             `#Profile_ProfileAvailableAtURL`,
             e.GetConstructedURL(),
           ),
@@ -3918,11 +3919,11 @@ var Si = ({ Profile: e, children: t }) =>
       });
     }
   };
-(C([E], Ei.prototype, `OnProfileURLChange`, null), (Ei = C([l], Ei)));
-var Di = class extends F.Component {
+(S([D], Di.prototype, `OnProfileURLChange`, null), (Di = S([u], Di)));
+var Oi = class extends P.Component {
   m_disposer;
   componentDidMount() {
-    this.m_disposer = s(() => {
+    this.m_disposer = c(() => {
       let { Profile: e } = this.props;
       document
         .querySelectorAll(`.persona_name_text_content`)
@@ -3936,8 +3937,8 @@ var Di = class extends F.Component {
     return null;
   }
 };
-Di = C([l], Di);
-var Oi = class extends F.Component {
+Oi = S([u], Oi);
+var ki = class extends P.Component {
   OnProfileAwardsCheckboxChecked(e) {
     let { Profile: t } = this.props,
       n = e,
@@ -3947,14 +3948,14 @@ var Oi = class extends F.Component {
   render() {
     let { Profile: e } = this.props,
       t = e.GetPreferences();
-    return (0, I.jsxs)(`div`, {
+    return (0, F.jsxs)(`div`, {
       children: [
-        (0, I.jsx)(Be, {
-          label: O(`#Profile_Preferences_HideProfileAwards`),
+        (0, F.jsx)(He, {
+          label: E(`#Profile_Preferences_HideProfileAwards`),
           checked: t.hide_profile_awards,
           onChange: this.OnProfileAwardsCheckboxChecked,
         }),
-        (0, I.jsx)(`input`, {
+        (0, F.jsx)(`input`, {
           type: `hidden`,
           name: `hide_profile_awards`,
           value: +!!t.hide_profile_awards,
@@ -3963,16 +3964,16 @@ var Oi = class extends F.Component {
     });
   }
 };
-(C([E], Oi.prototype, `OnProfileAwardsCheckboxChecked`, null),
-  (Oi = C([l], Oi)));
-var ki = `GhpgMs4LuzQ-`,
-  Ai = `yOrk2V0Iu-4-`,
-  ji = `p8t4WX8LgAY-`,
-  Mi = `uAxgcoAsxCo-`,
-  Ni = `_5PAQ8Ex2u08-`,
-  Pi = `MnZjEyxdqWQ-`,
-  Fi = `vIWKwoLihG4-`,
-  Ii = class extends F.Component {
+(S([D], ki.prototype, `OnProfileAwardsCheckboxChecked`, null),
+  (ki = S([u], ki)));
+var Ai = `GhpgMs4LuzQ-`,
+  ji = `yOrk2V0Iu-4-`,
+  Mi = `p8t4WX8LgAY-`,
+  Ni = `uAxgcoAsxCo-`,
+  Pi = `_5PAQ8Ex2u08-`,
+  Fi = `MnZjEyxdqWQ-`,
+  Ii = `vIWKwoLihG4-`,
+  Li = class extends P.Component {
     state = { bSaving: !1, strHTMLError: `` };
     async CommitFavoriteBadge() {
       let e = this.props.Badges;
@@ -3980,7 +3981,7 @@ var ki = `GhpgMs4LuzQ-`,
         (await e.CommitFavoriteBadgeChanges()) == 1
           ? this.setState({ strHTMLError: `` })
           : this.setState({
-              strHTMLError: O(`#ConnectionTrouble_FailedToConnect`),
+              strHTMLError: E(`#ConnectionTrouble_FailedToConnect`),
             }),
         this.setState({ bSaving: !1 }));
     }
@@ -3995,28 +3996,28 @@ var ki = `GhpgMs4LuzQ-`,
       let { Badges: e } = this.props,
         { bSaving: t, strHTMLError: n } = this.state,
         r = e.FavoriteBadge;
-      return (0, I.jsx)(S, {
-        children: (0, I.jsxs)(k, {
+      return (0, F.jsx)(x, {
+        children: (0, F.jsxs)(O, {
           "flow-children": `column`,
           children: [
-            (0, I.jsx)(h, {
+            (0, F.jsx)(i, {
               when: e.BFavoriteBadgeUncomitted(),
-              message: O(`#Profile_Edit_UnsavedChangesWarning`),
+              message: E(`#Profile_Edit_UnsavedChangesWarning`),
             }),
-            (0, I.jsx)(M, { children: O(`#Profile_Edit_FavoriteBadge`) }),
-            (0, I.jsx)(P, { children: O(`#Profile_Edit_Badge_Instructions`) }),
-            (0, I.jsx)(Y, { strHTMLError: n }),
-            r && (0, I.jsx)(Ri, { badge: r }),
-            !r && (0, I.jsx)(zi, { count: e.Badges.length }),
-            (0, I.jsx)(Pr, {
-              getSearchFields: Bi,
+            (0, F.jsx)(A, { children: E(`#Profile_Edit_FavoriteBadge`) }),
+            (0, F.jsx)(M, { children: E(`#Profile_Edit_Badge_Instructions`) }),
+            (0, F.jsx)(J, { strHTMLError: n }),
+            r && (0, F.jsx)(zi, { badge: r }),
+            !r && (0, F.jsx)(Bi, { count: e.Badges.length }),
+            (0, F.jsx)(Fr, {
+              getSearchFields: Vi,
               getItems: async () => e.Badges,
               onItemSelected: (t) => {
                 e.SetFavoriteBadge(t);
               },
-              ItemComponent: Vi,
+              ItemComponent: Hi,
             }),
-            (0, I.jsx)(q, {
+            (0, F.jsx)(K, {
               onSave: this.CommitFavoriteBadge,
               onCancel: this.RevertFavoriteBadge,
               disabled: t,
@@ -4026,75 +4027,75 @@ var ki = `GhpgMs4LuzQ-`,
       });
     }
   };
-(C([E], Ii.prototype, `CommitFavoriteBadge`, null),
-  C([E], Ii.prototype, `RevertFavoriteBadge`, null),
-  (Ii = C([l], Ii)));
-var Li = Ii,
-  Ri = ({ badge: e, children: t }) =>
-    (0, I.jsxs)(`div`, {
-      className: j(ki, Pi),
+(S([D], Li.prototype, `CommitFavoriteBadge`, null),
+  S([D], Li.prototype, `RevertFavoriteBadge`, null),
+  (Li = S([u], Li)));
+var Ri = Li,
+  zi = ({ badge: e, children: t }) =>
+    (0, F.jsxs)(`div`, {
+      className: k(Ai, Fi),
       children: [
-        (0, I.jsx)(`img`, { className: Ai, src: e.GetIconURL() }),
-        (0, I.jsxs)(`div`, {
-          className: Mi,
+        (0, F.jsx)(`img`, { className: ji, src: e.GetIconURL() }),
+        (0, F.jsxs)(`div`, {
+          className: Ni,
           children: [
-            (0, I.jsx)(`div`, { className: void 0, children: e.GetName() }),
-            (0, I.jsx)(`div`, { className: Ni, children: e.GetGameName() }),
+            (0, F.jsx)(`div`, { className: void 0, children: e.GetName() }),
+            (0, F.jsx)(`div`, { className: Pi, children: e.GetGameName() }),
           ],
         }),
       ],
     }),
-  zi = ({ count: e, children: t }) =>
-    (0, I.jsxs)(`div`, {
-      className: j(ki, Pi),
+  Bi = ({ count: e, children: t }) =>
+    (0, F.jsxs)(`div`, {
+      className: k(Ai, Fi),
       children: [
-        (0, I.jsx)(`div`, {
-          className: ji,
-          children: (0, I.jsx)(`img`, {
-            className: Ai,
-            src: `${N.COMMUNITY_CDN_URL}public/images/trans.gif`,
+        (0, F.jsx)(`div`, {
+          className: Mi,
+          children: (0, F.jsx)(`img`, {
+            className: ji,
+            src: `${j.COMMUNITY_CDN_URL}public/images/trans.gif`,
           }),
         }),
-        (0, I.jsxs)(`div`, {
-          className: Mi,
+        (0, F.jsxs)(`div`, {
+          className: Ni,
           children: [
-            (0, I.jsx)(`div`, { className: void 0, children: `None selected` }),
-            (0, I.jsx)(`div`, {
-              className: Ni,
+            (0, F.jsx)(`div`, { className: void 0, children: `None selected` }),
+            (0, F.jsx)(`div`, {
+              className: Pi,
               children: `${e} badges available`,
             }),
           ],
         }),
       ],
     }),
-  Bi = (e) => [e.GetName(), e.GetGameName()],
-  Vi = ({ Item: e, onSelected: t }) => {
+  Vi = (e) => [e.GetName(), e.GetGameName()],
+  Hi = ({ Item: e, onSelected: t }) => {
     let n = e;
-    return (0, I.jsxs)(k, {
-      className: j(ki, Fi),
+    return (0, F.jsxs)(O, {
+      className: k(Ai, Ii),
       onActivate: t,
       children: [
-        (0, I.jsx)(`img`, {
-          className: Ai,
+        (0, F.jsx)(`img`, {
+          className: ji,
           src: n.GetIconURL(),
           loading: `lazy`,
         }),
-        (0, I.jsxs)(`div`, {
-          className: Mi,
+        (0, F.jsxs)(`div`, {
+          className: Ni,
           children: [
-            (0, I.jsx)(`div`, { className: void 0, children: n.GetName() }),
-            (0, I.jsx)(`div`, { className: Ni, children: n.GetGameName() }),
+            (0, F.jsx)(`div`, { className: void 0, children: n.GetName() }),
+            (0, F.jsx)(`div`, { className: Pi, children: n.GetGameName() }),
           ],
         }),
       ],
     });
   },
-  Hi = `-eDTNUE7eD0-`,
-  Ui = `_0lb1WNpEm4w-`,
-  Wi = `_0QDGl6xh9r0-`,
-  Gi = `XbfPY-6airw-`,
-  Ki = `ew8T-alpGiA-`,
-  qi = class extends F.Component {
+  Ui = `-eDTNUE7eD0-`,
+  Wi = `_0lb1WNpEm4w-`,
+  Gi = `_0QDGl6xh9r0-`,
+  Ki = `XbfPY-6airw-`,
+  qi = `ew8T-alpGiA-`,
+  Ji = class extends P.Component {
     state = { bSaving: !1, strHTMLError: `` };
     async CommitFavoriteGroup() {
       let e = this.props.Profile.GroupList;
@@ -4116,20 +4117,20 @@ var Li = Ii,
       let { Profile: e } = this.props,
         { bSaving: t, strHTMLError: n } = this.state,
         r = e.GroupList,
-        i = r.PrimaryGroup;
-      return (0, I.jsxs)(k, {
+        a = r.PrimaryGroup;
+      return (0, F.jsxs)(O, {
         "flow-children": `column`,
         children: [
-          (0, I.jsx)(h, {
+          (0, F.jsx)(i, {
             when: r.BPrimaryGroupUncomitted(),
-            message: O(`#Profile_Edit_UnsavedChangesWarning`),
+            message: E(`#Profile_Edit_UnsavedChangesWarning`),
           }),
-          (0, I.jsx)(M, { children: O(`#Profile_Edit_FavoriteGroup`) }),
-          (0, I.jsx)(P, { children: O(`#Profile_Edit_Group_Instructions`) }),
-          (0, I.jsx)(Y, { strHTMLError: n }),
-          i && (0, I.jsx)(Yi, { group: i }),
-          (0, I.jsx)(Pr, {
-            getSearchFields: Xi,
+          (0, F.jsx)(A, { children: E(`#Profile_Edit_FavoriteGroup`) }),
+          (0, F.jsx)(M, { children: E(`#Profile_Edit_Group_Instructions`) }),
+          (0, F.jsx)(J, { strHTMLError: n }),
+          a && (0, F.jsx)(Xi, { group: a }),
+          (0, F.jsx)(Fr, {
+            getSearchFields: Zi,
             getItems: async () => (
               await r.BWaitForUserGroups(),
               r.GetUserGroups()
@@ -4137,9 +4138,9 @@ var Li = Ii,
             onItemSelected: (e) => {
               r.SetPrimaryGroup(e);
             },
-            ItemComponent: Zi,
+            ItemComponent: Qi,
           }),
-          (0, I.jsx)(q, {
+          (0, F.jsx)(K, {
             onSave: this.CommitFavoriteGroup,
             onCancel: this.RevertFavoriteGroup,
             disabled: t,
@@ -4148,39 +4149,39 @@ var Li = Ii,
       });
     }
   };
-(C([E], qi.prototype, `CommitFavoriteGroup`, null),
-  C([E], qi.prototype, `RevertFavoriteGroup`, null),
-  (qi = C([l], qi)));
-var Ji = qi,
-  Yi = ({ group: e, children: t }) =>
-    (0, I.jsxs)(`div`, {
-      className: j(Hi, Gi),
+(S([D], Ji.prototype, `CommitFavoriteGroup`, null),
+  S([D], Ji.prototype, `RevertFavoriteGroup`, null),
+  (Ji = S([u], Ji)));
+var Yi = Ji,
+  Xi = ({ group: e, children: t }) =>
+    (0, F.jsxs)(`div`, {
+      className: k(Ui, Ki),
       children: [
-        (0, I.jsx)(`img`, { className: Ui, src: e.GetAvatarURL(`full`) }),
-        (0, I.jsx)(`div`, {
-          className: Wi,
-          children: (0, I.jsx)(`div`, {
+        (0, F.jsx)(`img`, { className: Wi, src: e.GetAvatarURL(`full`) }),
+        (0, F.jsx)(`div`, {
+          className: Gi,
+          children: (0, F.jsx)(`div`, {
             className: void 0,
             children: e.GetName(),
           }),
         }),
       ],
     }),
-  Xi = (e) => [e.GetName()],
-  Zi = ({ Item: e, onSelected: t }) => {
+  Zi = (e) => [e.GetName()],
+  Qi = ({ Item: e, onSelected: t }) => {
     let n = e;
-    return (0, I.jsxs)(k, {
-      className: j(Hi, Ki),
+    return (0, F.jsxs)(O, {
+      className: k(Ui, qi),
       onActivate: t,
       children: [
-        (0, I.jsx)(`img`, {
-          className: Ui,
+        (0, F.jsx)(`img`, {
+          className: Wi,
           src: n.GetAvatarURL(`full`),
           loading: `lazy`,
         }),
-        (0, I.jsx)(`div`, {
-          className: Wi,
-          children: (0, I.jsx)(`div`, {
+        (0, F.jsx)(`div`, {
+          className: Gi,
+          children: (0, F.jsx)(`div`, {
             className: void 0,
             children: n.GetName(),
           }),
@@ -4188,48 +4189,48 @@ var Ji = qi,
       ],
     });
   },
-  Qi = `CHixAKCJVI4-`,
-  $i = `H3rXlZmoLOw-`,
-  ea = `pPe3pevh0N0-`,
-  ta = `l9xD6AJjWLU-`,
-  na = `Iv5qi9wmi0A-`,
-  ra = `_8kigsBPtEnA-`,
-  ia = `NJ-UhbLtvH0-`,
-  aa = ({ Item: e, small: t }) => {
-    let n = Xn(e, t);
+  $i = `CHixAKCJVI4-`,
+  ea = `H3rXlZmoLOw-`,
+  ta = `pPe3pevh0N0-`,
+  na = `l9xD6AJjWLU-`,
+  ra = `Iv5qi9wmi0A-`,
+  ia = `_8kigsBPtEnA-`,
+  aa = `NJ-UhbLtvH0-`,
+  oa = ({ Item: e, small: t }) => {
+    let n = Zn(e, t);
     return Object.keys(n).length == 0
       ? null
-      : (0, I.jsx)(`video`, {
+      : (0, F.jsx)(`video`, {
           loop: !0,
           preload: `none`,
           muted: !0,
           autoPlay: !0,
           playsInline: !0,
           children: Object.keys(n).map((e) =>
-            (0, I.jsx)(`source`, { src: n[e], type: e }, e),
+            (0, F.jsx)(`source`, { src: n[e], type: e }, e),
           ),
         });
   },
-  oa = ({ Background: e, className: t, small: n }) =>
+  sa = ({ Background: e, className: t, small: n }) =>
     e
-      ? (0, I.jsx)(`div`, {
+      ? (0, F.jsx)(`div`, {
           className: t,
-          children: (0, I.jsx)(aa, { Item: e, small: n }),
+          children: (0, F.jsx)(oa, { Item: e, small: n }),
         })
       : null;
-function sa(e) {
+function ca(e) {
   e.currentTarget.querySelector(`video`).play();
 }
-function ca(e) {
+function la(e) {
   e.detail.focusedNode.Element.querySelector(`video`).play();
 }
-function la(e) {
+function ua(e) {
   return [e.item_title, e.app_name];
 }
-function ua(e, t) {
+function da(e, t) {
   return e ? (t ? e.communityitemid === t.communityitemid : !1) : !t;
 }
-var da = class extends F.Component {
+var fa = class extends P.Component {
   RevertChanges() {
     this.props.ProfileEdit.ProfileItems.RevertMiniProfileBackgroundChanges();
   }
@@ -4237,13 +4238,13 @@ var da = class extends F.Component {
     let { ProfileEdit: e } = this.props,
       { Profile: t, ProfileItems: n, MiniProfileOverrideData: r } = e,
       { MiniProfileData: i, PersonaState: a } = t;
-    return (0, I.jsxs)(I.Fragment, {
+    return (0, F.jsxs)(F.Fragment, {
       children: [
-        (0, I.jsx)(M, { children: O(`#Profile_Edit_MiniProfile`) }),
-        (0, I.jsx)(P, {
-          children: O(`#Profile_Edit_MiniProfile_Instructions`),
+        (0, F.jsx)(A, { children: E(`#Profile_Edit_MiniProfile`) }),
+        (0, F.jsx)(M, {
+          children: E(`#Profile_Edit_MiniProfile_Instructions`),
         }),
-        (0, I.jsx)(pa, {
+        (0, F.jsx)(ma, {
           ProfileItems: n,
           Profile: t,
           MiniProfileOverrideData: r,
@@ -4253,9 +4254,9 @@ var da = class extends F.Component {
     });
   }
 };
-(C([E], da.prototype, `RevertChanges`, null), (da = C([l], da)));
-var fa = da,
-  pa = l(
+(S([D], fa.prototype, `RevertChanges`, null), (fa = S([u], fa)));
+var pa = fa,
+  ma = u(
     ({
       Profile: e,
       ProfileItems: t,
@@ -4265,21 +4266,21 @@ var fa = da,
       let i = t.GetEquippedProfileModifier();
       return (
         i && !t.BIsLegacyGoldenProfile(i.appid) && (i = null),
-        (0, I.jsx)(J, {
+        (0, F.jsx)(q, {
           fnRevertChanges: r,
-          getSearchFields: la,
+          getSearchFields: ua,
           getItems: () => t.GetOwnedMiniProfileBackgrounds(),
           fnCommitChanges: async (e) => (
             t.SetEquippedMiniProfileBackground(e),
             t.CommitMiniProfileChanges()
           ),
-          ItemComponent: ha,
+          ItemComponent: ga,
           RenderDefaultComponent: ({ onSelected: e, active: t }) =>
-            (0, I.jsx)(ga, { onSelected: e, active: t, Modifier: i }),
+            (0, F.jsx)(_a, { onSelected: e, active: t, Modifier: i }),
           ActiveItem: t.GetEquippedMiniProfileBackground(),
-          fnIsSameItem: ua,
+          fnIsSameItem: da,
           fnRenderPreview: (r) =>
-            (0, I.jsx)(ma, {
+            (0, F.jsx)(ha, {
               MiniProfileBackground: r,
               Profile: e,
               ProfileItems: t,
@@ -4289,7 +4290,7 @@ var fa = da,
       );
     },
   ),
-  ma = ({
+  ha = ({
     MiniProfileBackground: e,
     MiniProfileOverrideData: t,
     Profile: n,
@@ -4298,52 +4299,52 @@ var fa = da,
     let { MiniProfileData: i, PersonaState: a } = n,
       o;
     if (e) {
-      o = Xn(e);
-      let t = V(e);
+      o = Zn(e);
+      let t = B(e);
       t && (o.image = t);
     } else {
       o = r.GetProfileModifierMiniProfileBackgroundMovies();
       let e = r.GetProfileModifierMiniProfileBackground();
       e && (o.image = e);
     }
-    return (0, I.jsx)(I.Fragment, {
-      children: (0, I.jsx)(`div`, {
+    return (0, F.jsx)(F.Fragment, {
+      children: (0, F.jsx)(`div`, {
         className: void 0,
-        children: (0, I.jsx)(kn, {
+        children: (0, F.jsx)(An, {
           persona: a,
-          className: Qi,
+          className: $i,
           data_loader: i,
           community_data_override: { ...t, profile_background: o },
         }),
       }),
     });
   },
-  ha = ({ Item: e, onSelected: t, children: n, active: r }) => {
-    let i = Xn(e),
+  ga = ({ Item: e, onSelected: t, children: n, active: r }) => {
+    let i = Zn(e),
       a = Object.keys(i).length > 0;
-    return (0, I.jsxs)(k, {
-      className: j($i, a && `ZV8vOfk4n5Q-`, r && `zEk-OP0Mu08-`),
+    return (0, F.jsxs)(O, {
+      className: k(ea, a && `ZV8vOfk4n5Q-`, r && `zEk-OP0Mu08-`),
       onActivate: t,
-      onMouseEnter: a ? sa : void 0,
+      onMouseEnter: a ? ca : void 0,
       children: [
-        (0, I.jsxs)(`div`, {
-          className: ea,
+        (0, F.jsxs)(`div`, {
+          className: ta,
           children: [
-            (0, I.jsx)(`img`, { src: V(e), loading: `lazy` }),
+            (0, F.jsx)(`img`, { src: B(e), loading: `lazy` }),
             a &&
-              (0, I.jsx)(`div`, {
+              (0, F.jsx)(`div`, {
                 className: `_0Pw3llB9it0-`,
-                children: (0, I.jsx)(aa, { Item: e }),
+                children: (0, F.jsx)(oa, { Item: e }),
               }),
           ],
         }),
-        (0, I.jsxs)(`div`, {
-          className: ta,
+        (0, F.jsxs)(`div`, {
+          className: na,
           children: [
-            (0, I.jsxs)(`div`, {
+            (0, F.jsxs)(`div`, {
               children: [
-                (0, I.jsx)(`div`, { className: ra, children: e.item_title }),
-                (0, I.jsx)(`div`, { className: ia, children: e.app_name }),
+                (0, F.jsx)(`div`, { className: ia, children: e.item_title }),
+                (0, F.jsx)(`div`, { className: aa, children: e.app_name }),
               ],
             }),
             n,
@@ -4352,31 +4353,31 @@ var fa = da,
       ],
     });
   },
-  ga = ({ Modifier: e, onSelected: t, children: n, active: r }) =>
+  _a = ({ Modifier: e, onSelected: t, children: n, active: r }) =>
     e
-      ? (0, I.jsx)(ha, { Item: e, onSelected: t, active: r })
-      : (0, I.jsxs)(k, {
-          className: j($i, r && `zEk-OP0Mu08-`),
+      ? (0, F.jsx)(ga, { Item: e, onSelected: t, active: r })
+      : (0, F.jsxs)(O, {
+          className: k(ea, r && `zEk-OP0Mu08-`),
           onClick: t,
           onActivate: t,
           children: [
-            (0, I.jsx)(`div`, {
-              className: j(ea, na),
-              children: (0, I.jsx)(`img`, {
-                src: `${N.COMMUNITY_CDN_URL}public/images/trans.gif`,
+            (0, F.jsx)(`div`, {
+              className: k(ta, ra),
+              children: (0, F.jsx)(`img`, {
+                src: `${j.COMMUNITY_CDN_URL}public/images/trans.gif`,
                 loading: `lazy`,
               }),
             }),
-            (0, I.jsxs)(`div`, {
-              className: ta,
+            (0, F.jsxs)(`div`, {
+              className: na,
               children: [
-                (0, I.jsxs)(`div`, {
+                (0, F.jsxs)(`div`, {
                   children: [
-                    (0, I.jsx)(`div`, {
-                      className: ra,
-                      children: O(`#Profile_Edit_DefaultBlankBackground`),
+                    (0, F.jsx)(`div`, {
+                      className: ia,
+                      children: E(`#Profile_Edit_DefaultBlankBackground`),
                     }),
-                    (0, I.jsx)(`div`, { className: ia }),
+                    (0, F.jsx)(`div`, { className: aa }),
                   ],
                 }),
                 n,
@@ -4384,113 +4385,113 @@ var fa = da,
             }),
           ],
         }),
-  _a = class extends F.Component {
+  va = class extends P.Component {
     render() {
       let e = this.props.PrivacyStore;
-      return (0, I.jsxs)(k, {
+      return (0, F.jsxs)(O, {
         className: `ProfilePrivacyRoot`,
         "flow-children": `column`,
-        navEntryPreferPosition: be.MAINTAIN_Y,
+        navEntryPreferPosition: Se.MAINTAIN_Y,
         children: [
-          (0, I.jsx)(Q, {
+          (0, F.jsx)(Z, {
             PrivacyStore: e,
-            strLabel: O(`#ProfilePrivacy_BasicDetails`),
-            strReadOnlySetting: In(3),
-            children: O(`#ProfilePrivacy_BasicDetails_Desc`),
+            strLabel: E(`#ProfilePrivacy_BasicDetails`),
+            strReadOnlySetting: Ln(3),
+            children: E(`#ProfilePrivacy_BasicDetails_Desc`),
           }),
-          (0, I.jsx)(`div`, { className: `ProfilePrivacyHR` }),
-          (0, I.jsxs)(Q, {
+          (0, F.jsx)(`div`, { className: `ProfilePrivacyHR` }),
+          (0, F.jsxs)(Z, {
             PrivacyStore: e,
-            strLabel: O(`#ProfilePrivacy_Profile`),
+            strLabel: E(`#ProfilePrivacy_Profile`),
             PrivacyKey: `PrivacyProfile`,
             children: [
-              (0, I.jsx)(`p`, { children: O(`#ProfilePrivacy_Profile_Desc`) }),
-              (0, I.jsx)(`p`, { children: O(`#ProfilePrivacy_Profile_Desc2`) }),
+              (0, F.jsx)(`p`, { children: E(`#ProfilePrivacy_Profile_Desc`) }),
+              (0, F.jsx)(`p`, { children: E(`#ProfilePrivacy_Profile_Desc2`) }),
             ],
           }),
-          (0, I.jsxs)(`div`, {
+          (0, F.jsxs)(`div`, {
             className: `ProfilePrivacyRoot_Indent`,
             children: [
-              (0, I.jsxs)(Q, {
+              (0, F.jsxs)(Z, {
                 PrivacyStore: e,
-                strLabel: O(`#ProfilePrivacy_GameLibrary`),
+                strLabel: E(`#ProfilePrivacy_GameLibrary`),
                 PrivacyKey: `PrivacyOwnedGames`,
                 LimitPrivacyKey: `PrivacyProfile`,
                 children: [
-                  O(`#ProfilePrivacy_GameLibrary_Desc`),
+                  E(`#ProfilePrivacy_GameLibrary_Desc`),
                   e.GetPrivacySetting(`PrivacyOwnedGames`) != 1 &&
-                    (0, I.jsx)(Ca, {
+                    (0, F.jsx)(wa, {
                       PrivacyStore: e,
                       PrivacyKey: `PrivacyPlaytime`,
                       LimitPrivacyKey: `PrivacyOwnedGames`,
-                      children: O(`#ProfilePrivacy_Playtime`),
+                      children: E(`#ProfilePrivacy_Playtime`),
                     }),
                 ],
               }),
-              (0, I.jsx)(`div`, { className: `ProfilePrivacyHR` }),
-              (0, I.jsx)(Q, {
+              (0, F.jsx)(`div`, { className: `ProfilePrivacyHR` }),
+              (0, F.jsx)(Z, {
                 PrivacyStore: e,
-                strLabel: O(`#ProfilePrivacy_FriendsList`),
+                strLabel: E(`#ProfilePrivacy_FriendsList`),
                 PrivacyKey: `PrivacyFriendsList`,
                 LimitPrivacyKey: `PrivacyProfile`,
-                children: O(`#ProfilePrivacy_FriendsList_Desc`),
+                children: E(`#ProfilePrivacy_FriendsList_Desc`),
               }),
-              (0, I.jsx)(`div`, { className: `ProfilePrivacyHR` }),
-              (0, I.jsxs)(Q, {
+              (0, F.jsx)(`div`, { className: `ProfilePrivacyHR` }),
+              (0, F.jsxs)(Z, {
                 PrivacyStore: e,
-                strLabel: O(`#ProfilePrivacy_Inventory`),
+                strLabel: E(`#ProfilePrivacy_Inventory`),
                 PrivacyKey: `PrivacyInventory`,
                 LimitPrivacyKey: `PrivacyProfile`,
                 children: [
-                  (0, I.jsx)(k, {
+                  (0, F.jsx)(O, {
                     "flow-children": `row`,
-                    children: et(
+                    children: nt(
                       `#ProfilePrivacy_Inventory_Desc`,
-                      (0, I.jsx)(D, {
-                        href: R.ProfileURL + `inventory/`,
-                        children: O(`#ProfilePrivacy_Inventory_Inventory`),
+                      (0, F.jsx)(T, {
+                        href: L.ProfileURL + `inventory/`,
+                        children: E(`#ProfilePrivacy_Inventory_Inventory`),
                       }),
-                      (0, I.jsx)(D, {
-                        href: R.ProfileURL + `inventory/#753_6`,
-                        children: O(`#ProfilePrivacy_Inventory_TradingCards`),
+                      (0, F.jsx)(T, {
+                        href: L.ProfileURL + `inventory/#753_6`,
+                        children: E(`#ProfilePrivacy_Inventory_TradingCards`),
                       }),
                     ),
                   }),
                   e.GetPrivacySetting(`PrivacyInventory`) != 1 &&
-                    (0, I.jsx)(Ca, {
+                    (0, F.jsx)(wa, {
                       PrivacyStore: e,
                       PrivacyKey: `PrivacyInventoryGifts`,
                       LimitPrivacyKey: `PrivacyInventory`,
-                      children: O(`#ProfilePrivacy_Gifts`),
+                      children: E(`#ProfilePrivacy_Gifts`),
                     }),
                 ],
               }),
-              (0, I.jsx)(`div`, { className: `ProfilePrivacyHR` }),
-              (0, I.jsxs)(va, {
+              (0, F.jsx)(`div`, { className: `ProfilePrivacyHR` }),
+              (0, F.jsxs)(ya, {
                 children: [
-                  O(`#ProfilePrivacy_Comments`),
+                  E(`#ProfilePrivacy_Comments`),
                   `:`,
-                  (0, I.jsx)(Ta, { PrivacyStore: e }),
+                  (0, F.jsx)(Ea, { PrivacyStore: e }),
                 ],
               }),
-              !T(N.EREALM) &&
-                (0, I.jsx)(`div`, { className: `ProfilePrivacyHR` }),
-              !T(N.EREALM) &&
-                (0, I.jsx)(Q, {
+              !w(j.EREALM) &&
+                (0, F.jsx)(`div`, { className: `ProfilePrivacyHR` }),
+              !w(j.EREALM) &&
+                (0, F.jsx)(Z, {
                   PrivacyStore: e,
-                  strLabel: O(`#ProfilePrivacy_UGC`),
-                  strReadOnlySetting: O(`#Privacy_PerItem`),
-                  children: (0, I.jsx)(k, {
+                  strLabel: E(`#ProfilePrivacy_UGC`),
+                  strReadOnlySetting: E(`#Privacy_PerItem`),
+                  children: (0, F.jsx)(O, {
                     "flow-children": `row`,
-                    children: et(
+                    children: nt(
                       `#ProfilePrivacy_UGC_Desc`,
-                      (0, I.jsx)(D, {
-                        href: R.ProfileURL + `screenshots/`,
-                        children: O(`#ProfilePrivacy_UGC_Desc_Screenshots`),
+                      (0, F.jsx)(T, {
+                        href: L.ProfileURL + `screenshots/`,
+                        children: E(`#ProfilePrivacy_UGC_Desc_Screenshots`),
                       }),
-                      (0, I.jsx)(D, {
-                        href: R.ProfileURL + `myworkshopfiles/`,
-                        children: O(`#ProfilePrivacy_UGC_Desc_WorkshopItems`),
+                      (0, F.jsx)(T, {
+                        href: L.ProfileURL + `myworkshopfiles/`,
+                        children: E(`#ProfilePrivacy_UGC_Desc_WorkshopItems`),
                       }),
                     ),
                   }),
@@ -4501,115 +4502,115 @@ var fa = da,
       });
     }
   };
-_a = C([l], _a);
-function Q(e) {
+va = S([u], va);
+function Z(e) {
   let t;
   return (
     (t = e.strReadOnlySetting
-      ? (0, I.jsx)(Ea, { strLabel: e.strReadOnlySetting })
-      : (0, I.jsx)(xa, {
+      ? (0, F.jsx)(Da, { strLabel: e.strReadOnlySetting })
+      : (0, F.jsx)(Sa, {
           PrivacyStore: e.PrivacyStore,
           PrivacyKey: e.PrivacyKey,
           LimitPrivacyKey: e.LimitPrivacyKey,
         })),
-    (0, I.jsxs)(F.Fragment, {
+    (0, F.jsxs)(P.Fragment, {
       children: [
-        (0, I.jsxs)(va, { children: [e.strLabel, `:`, t] }),
-        (0, I.jsx)(ya, { children: e.children }),
+        (0, F.jsxs)(ya, { children: [e.strLabel, `:`, t] }),
+        (0, F.jsx)(ba, { children: e.children }),
       ],
     })
   );
 }
-function va(e) {
-  return (0, I.jsx)(`div`, {
+function ya(e) {
+  return (0, F.jsx)(`div`, {
     className: `ProfilePrivacyHeader`,
     children: e.children,
   });
 }
-function ya(e) {
-  return (0, I.jsx)(`div`, {
+function ba(e) {
+  return (0, F.jsx)(`div`, {
     className: `ProfilePrivacyDesc`,
     children: e.children,
   });
 }
-function ba(e) {
+function xa(e) {
   let t = [
-      { label: O(`#Privacy_Public`), data: 3 },
-      { label: O(`#Privacy_FriendsOnly`), data: 2 },
-      { label: O(`#Privacy_Private`), data: 1 },
+      { label: E(`#Privacy_Public`), data: 3 },
+      { label: E(`#Privacy_FriendsOnly`), data: 2 },
+      { label: E(`#Privacy_Private`), data: 1 },
     ],
     n = e ?? 3;
   return t.filter((e) => n >= e.data);
 }
-var xa = l(function (e) {
+var Sa = u(function (e) {
   let { PrivacyStore: t, PrivacyKey: n, LimitPrivacyKey: r, children: i } = e,
-    a = F.useCallback(() => {
+    a = P.useCallback(() => {
       if (r) return t.GetPrivacySetting(r);
     }, [t, r]),
-    o = F.useCallback(
+    o = P.useCallback(
       (e) => {
         t.ChangePrivacySetting(n, e);
       },
       [t, n],
     ),
     s = t.GetPrivacySetting(n);
-  In(s);
-  let c = ba(a());
-  return (0, I.jsxs)(F.Fragment, {
+  Ln(s);
+  let c = xa(a());
+  return (0, F.jsxs)(P.Fragment, {
     children: [
-      (0, I.jsx)(Ae, {
+      (0, F.jsx)(Me, {
         strDropDownButtonClassName: `ProfilePrivacyDropDown`,
         bMatchWidth: !1,
         rgOptions: c,
         onChange: (e) => o(e.data),
         selectedOption: s,
       }),
-      (0, I.jsx)(Sa, { eSaveState: t.GetSaveState(n) }),
+      (0, F.jsx)(Ca, { eSaveState: t.GetSaveState(n) }),
     ],
   });
 });
-function Sa(e) {
+function Ca(e) {
   switch (e.eSaveState) {
     case 1:
-      return (0, I.jsx)(`div`, {
+      return (0, F.jsx)(`div`, {
         className: `PrivacySaveNotice Saving`,
-        children: O(`#Shared_Saving`),
+        children: E(`#Shared_Saving`),
       });
     case 3:
-      return (0, I.jsx)(`div`, {
+      return (0, F.jsx)(`div`, {
         className: `PrivacySaveNotice Error`,
-        children: O(`#Error_Error`),
+        children: E(`#Error_Error`),
       });
     case 2:
-      return (0, I.jsx)(`div`, {
+      return (0, F.jsx)(`div`, {
         className: `PrivacySaveNotice Saved`,
-        children: O(`#Shared_Saved`),
+        children: E(`#Shared_Saved`),
       });
     default:
       return null;
   }
 }
-function Ca(e) {
-  let { PrivacyStore: t, PrivacyKey: r, LimitPrivacyKey: i, children: a } = e,
-    o = F.useCallback(
+function wa(e) {
+  let { PrivacyStore: t, PrivacyKey: n, LimitPrivacyKey: i, children: a } = e,
+    o = P.useCallback(
       (e) => {
-        let n = e.currentTarget.checked ? 1 : 3;
-        t.ChangePrivacySetting(r, n, i);
+        let r = e.currentTarget.checked ? 1 : 3;
+        t.ChangePrivacySetting(n, r, i);
       },
-      [t, r, i],
+      [t, n, i],
     ),
-    s = n(() => t.GetPrivacySetting(r)) == 1;
-  return (0, I.jsx)(`div`, {
+    s = r(() => t.GetPrivacySetting(n)) == 1;
+  return (0, F.jsx)(`div`, {
     className: `ProfilePrivacyCheckbox`,
-    children: (0, I.jsxs)(`label`, {
+    children: (0, F.jsxs)(`label`, {
       children: [
-        (0, I.jsx)(Oe, {
+        (0, F.jsx)(ke, {
           className: `ProfilePrivacyCheckbox_Input`,
           type: `checkbox`,
           checked: s,
           onChange: o,
         }),
-        (0, I.jsx)(`div`, {
+        (0, F.jsx)(`div`, {
           className: `ProfilePrivacyCheckbox_Desc`,
           children: a,
         }),
@@ -4617,16 +4618,16 @@ function Ca(e) {
     }),
   });
 }
-function wa(e) {
+function Ta(e) {
   let t = [
-      { label: O(`#Profile_CommentPermission_Public_Desc`), data: 1 },
-      { label: O(`#Profile_CommentPermission_FriendsOnly_Desc`), data: 0 },
-      { label: O(`#Profile_CommentPermission_Private_Desc`), data: 2 },
+      { label: E(`#Profile_CommentPermission_Public_Desc`), data: 1 },
+      { label: E(`#Profile_CommentPermission_FriendsOnly_Desc`), data: 0 },
+      { label: E(`#Profile_CommentPermission_Private_Desc`), data: 2 },
     ],
     n = e ?? 3;
   return t.filter((e) => n >= e.data);
 }
-var Ta = class extends F.Component {
+var Ea = class extends P.Component {
   constructor(e) {
     (super(e), (this.state = { eSaveState: 0 }));
   }
@@ -4636,156 +4637,156 @@ var Ta = class extends F.Component {
   render() {
     let e = this.props.PrivacyStore.CommentPermission,
       t = this.props.PrivacyStore.GetPrivacySetting(`PrivacyProfile`);
-    Ln(Rn(e, t));
-    let n = wa(t);
-    return (0, I.jsxs)(F.Fragment, {
+    Rn(zn(e, t));
+    let n = Ta(t);
+    return (0, F.jsxs)(P.Fragment, {
       children: [
-        (0, I.jsx)(Ae, {
+        (0, F.jsx)(Me, {
           strDropDownButtonClassName: `ProfilePrivacyDropDown`,
           rgOptions: n,
           bMatchWidth: !1,
           onChange: (e) => this.OnSettingChanged(e.data),
           selectedOption: e,
         }),
-        (0, I.jsx)(Sa, {
+        (0, F.jsx)(Ca, {
           eSaveState: this.props.PrivacyStore.GetCommentSaveState(),
         }),
       ],
     });
   }
 };
-(C([E], Ta.prototype, `OnSettingChanged`, null), (Ta = C([l], Ta)));
-function Ea(e) {
-  return (0, I.jsx)(`div`, {
+(S([D], Ea.prototype, `OnSettingChanged`, null), (Ea = S([u], Ea)));
+function Da(e) {
+  return (0, F.jsx)(`div`, {
     className: `ProfilePrivacyDropDown readonly`,
     children: e.strLabel,
   });
 }
-var Da = `QSRYwDyRJpA-`,
-  Oa = `Kl4yLVAlSK4-`,
-  ka = `P5Ee-D6e8fE-`,
-  Aa = `_37gbYtNnaBY-`,
-  ja = `FLabDw-GIVg-`,
-  Ma = `RAj32F9TtcA-`,
-  Na = `_19-QX3QBDv8-`,
-  Pa = `yPKUSjQQsqE-`,
-  Fa = `p-SRcfdbkRA-`,
-  Ia = `-J2fk28lcs4-`,
-  La = `U6-9u2ehi-8-`,
-  Ra = `_3TjgVFdpBiM-`,
-  za = `HxxypIoo01A-`,
-  Ba = `VY6D0pbOuM8-`,
-  Va = `kRZ2mFx0iSE-`,
-  Ha = `QOvV5Hm8kmE-`,
-  Ua = `SK1jYtAz1f0-`,
-  Wa = t({
-    BlueRedTheme: () => eo,
-    BurntOrangeTheme: () => lo,
-    ColorNightmareTheme: () => ho,
-    CosmicTheme: () => Ka,
-    DarkModeTheme: () => Ya,
-    DefaultTheme: () => Ga,
-    FlatGreyTheme: () => uo,
-    GhostTheme: () => mo,
-    GoldBurgundyTheme: () => to,
-    GoldTheme: () => co,
-    GoldenProfileDebutTheme: () => ro,
-    GoldenWeekProfile2021Theme: () => ao,
-    GreenSlimeTheme: () => po,
-    Lunar2022Theme: () => vo,
-    MidnightTheme: () => Ja,
-    MurugiahTheme: () => go,
-    MutedBlueTheme: () => so,
-    MutedRedTheme: () => Qa,
-    PinkTealTheme: () => Za,
-    PurpleTheme: () => fo,
-    SteamDeckTheme: () => yo,
-    SteamGreenTheme: () => $a,
-    SteelTheme: () => Xa,
-    Summer2021Theme: () => oo,
-    SummerTheme: () => qa,
-    VibrantBlueTheme: () => no,
-    Winter2021Theme: () => _o,
-    WinterProfile2020Theme: () => io,
-    default: () => bo,
+var Oa = `QSRYwDyRJpA-`,
+  ka = `Kl4yLVAlSK4-`,
+  Aa = `P5Ee-D6e8fE-`,
+  ja = `_37gbYtNnaBY-`,
+  Ma = `FLabDw-GIVg-`,
+  Na = `RAj32F9TtcA-`,
+  Pa = `_19-QX3QBDv8-`,
+  Fa = `yPKUSjQQsqE-`,
+  Ia = `p-SRcfdbkRA-`,
+  La = `-J2fk28lcs4-`,
+  Ra = `U6-9u2ehi-8-`,
+  za = `_3TjgVFdpBiM-`,
+  Ba = `HxxypIoo01A-`,
+  Va = `VY6D0pbOuM8-`,
+  Ha = `kRZ2mFx0iSE-`,
+  Ua = `QOvV5Hm8kmE-`,
+  Wa = `SK1jYtAz1f0-`,
+  Ga = t({
+    BlueRedTheme: () => to,
+    BurntOrangeTheme: () => uo,
+    ColorNightmareTheme: () => go,
+    CosmicTheme: () => qa,
+    DarkModeTheme: () => Xa,
+    DefaultTheme: () => Ka,
+    FlatGreyTheme: () => fo,
+    GhostTheme: () => ho,
+    GoldBurgundyTheme: () => no,
+    GoldTheme: () => lo,
+    GoldenProfileDebutTheme: () => io,
+    GoldenWeekProfile2021Theme: () => oo,
+    GreenSlimeTheme: () => mo,
+    Lunar2022Theme: () => yo,
+    MidnightTheme: () => Ya,
+    MurugiahTheme: () => _o,
+    MutedBlueTheme: () => co,
+    MutedRedTheme: () => $a,
+    PinkTealTheme: () => Qa,
+    PurpleTheme: () => po,
+    SteamDeckTheme: () => bo,
+    SteamGreenTheme: () => eo,
+    SteelTheme: () => Za,
+    Summer2021Theme: () => so,
+    SummerTheme: () => Ja,
+    VibrantBlueTheme: () => ro,
+    Winter2021Theme: () => vo,
+    WinterProfile2020Theme: () => ao,
+    default: () => xo,
   }),
-  Ga = `_29uIKY6HXVk-`,
-  Ka = `qYxOfyXHDsA-`,
-  qa = `fZf6-fp5PGw-`,
-  Ja = `_0qcWfIeqxHg-`,
-  Ya = `EGTYGHd0kkw-`,
-  Xa = `RHL-SU2yops-`,
-  Za = `WT8fRbo2yOY-`,
-  Qa = `nCpY1W72MW4-`,
-  $a = `-fxY9plRjng-`,
-  eo = `MqvIQAdSgiA-`,
-  to = `_0bZPPKROH7E-`,
-  no = `mDUaEVQckdI-`,
-  ro = `n6Dil7HsC4g-`,
-  io = `sqrA6WBozlQ-`,
-  ao = `kU6APp51-8g-`,
-  oo = `_-0Cg7RgIZtw-`,
-  so = `jSWzo2CPn5k-`,
-  co = `Wjs2GRZGgn4-`,
-  lo = `C4-FzVpDsKA-`,
-  uo = `VcxeAZeDRVU-`,
-  fo = `-sbfakNdtMs-`,
-  po = `ZVQG3mT-ouk-`,
-  mo = `Ar7x0bGD5F4-`,
-  ho = `-T3gxQCuMyk-`,
-  go = `S80cuaoieJE-`,
-  _o = `NkgHTDHRSZI-`,
-  vo = `cNnWTpLutW8-`,
-  yo = `yxQHh-wmkgM-`,
-  bo = {
-    DefaultTheme: Ga,
-    CosmicTheme: Ka,
-    SummerTheme: qa,
-    MidnightTheme: Ja,
-    DarkModeTheme: Ya,
-    SteelTheme: Xa,
-    PinkTealTheme: Za,
-    MutedRedTheme: Qa,
-    SteamGreenTheme: $a,
-    BlueRedTheme: eo,
-    GoldBurgundyTheme: to,
-    VibrantBlueTheme: no,
-    GoldenProfileDebutTheme: ro,
-    WinterProfile2020Theme: io,
-    GoldenWeekProfile2021Theme: ao,
-    Summer2021Theme: oo,
-    MutedBlueTheme: so,
-    GoldTheme: co,
-    BurntOrangeTheme: lo,
-    FlatGreyTheme: uo,
-    PurpleTheme: fo,
-    GreenSlimeTheme: po,
-    GhostTheme: mo,
-    ColorNightmareTheme: ho,
-    MurugiahTheme: go,
-    Winter2021Theme: _o,
-    Lunar2022Theme: vo,
-    SteamDeckTheme: yo,
+  Ka = `_29uIKY6HXVk-`,
+  qa = `qYxOfyXHDsA-`,
+  Ja = `fZf6-fp5PGw-`,
+  Ya = `_0qcWfIeqxHg-`,
+  Xa = `EGTYGHd0kkw-`,
+  Za = `RHL-SU2yops-`,
+  Qa = `WT8fRbo2yOY-`,
+  $a = `nCpY1W72MW4-`,
+  eo = `-fxY9plRjng-`,
+  to = `MqvIQAdSgiA-`,
+  no = `_0bZPPKROH7E-`,
+  ro = `mDUaEVQckdI-`,
+  io = `n6Dil7HsC4g-`,
+  ao = `sqrA6WBozlQ-`,
+  oo = `kU6APp51-8g-`,
+  so = `_-0Cg7RgIZtw-`,
+  co = `jSWzo2CPn5k-`,
+  lo = `Wjs2GRZGgn4-`,
+  uo = `C4-FzVpDsKA-`,
+  fo = `VcxeAZeDRVU-`,
+  po = `-sbfakNdtMs-`,
+  mo = `ZVQG3mT-ouk-`,
+  ho = `Ar7x0bGD5F4-`,
+  go = `-T3gxQCuMyk-`,
+  _o = `S80cuaoieJE-`,
+  vo = `NkgHTDHRSZI-`,
+  yo = `cNnWTpLutW8-`,
+  bo = `yxQHh-wmkgM-`,
+  xo = {
+    DefaultTheme: Ka,
+    CosmicTheme: qa,
+    SummerTheme: Ja,
+    MidnightTheme: Ya,
+    DarkModeTheme: Xa,
+    SteelTheme: Za,
+    PinkTealTheme: Qa,
+    MutedRedTheme: $a,
+    SteamGreenTheme: eo,
+    BlueRedTheme: to,
+    GoldBurgundyTheme: no,
+    VibrantBlueTheme: ro,
+    GoldenProfileDebutTheme: io,
+    WinterProfile2020Theme: ao,
+    GoldenWeekProfile2021Theme: oo,
+    Summer2021Theme: so,
+    MutedBlueTheme: co,
+    GoldTheme: lo,
+    BurntOrangeTheme: uo,
+    FlatGreyTheme: fo,
+    PurpleTheme: po,
+    GreenSlimeTheme: mo,
+    GhostTheme: ho,
+    ColorNightmareTheme: go,
+    MurugiahTheme: _o,
+    Winter2021Theme: vo,
+    Lunar2022Theme: yo,
+    SteamDeckTheme: bo,
   },
-  xo = ({ className: e, width: t, height: n, theme: r }) => {
+  So = ({ className: e, width: t, height: n, theme: r }) => {
     ((r ||= `Default`), (r += `Theme`));
-    let [i, a] = $e(),
-      [o, s] = $e();
-    return (0, I.jsxs)(`svg`, {
+    let [i, a] = tt(),
+      [o, s] = tt();
+    return (0, F.jsxs)(`svg`, {
       width: t || `401`,
       height: n || `399`,
       viewBox: `0 0 401 399`,
       fill: `none`,
       xmlns: `http://www.w3.org/2000/svg`,
-      className: j(e, Fa, Wa[r]),
+      className: k(e, Ia, Ga[r]),
       children: [
-        (0, I.jsx)(`rect`, {
+        (0, F.jsx)(`rect`, {
           y: `13`,
           width: `401`,
           height: `386`,
           fill: `#373C42`,
         }),
-        (0, I.jsx)(`rect`, {
+        (0, F.jsx)(`rect`, {
           x: `0.5`,
           y: `13.5`,
           width: `400`,
@@ -4793,7 +4794,7 @@ var Da = `QSRYwDyRJpA-`,
           stroke: `black`,
           strokeOpacity: `0.5`,
         }),
-        (0, I.jsx)(`rect`, {
+        (0, F.jsx)(`rect`, {
           x: `26`,
           y: `33`,
           width: `61`,
@@ -4801,15 +4802,15 @@ var Da = `QSRYwDyRJpA-`,
           rx: `10`,
           fill: `#272B30`,
         }),
-        (0, I.jsx)(`path`, {
+        (0, F.jsx)(`path`, {
           d: `M57.0246 64.052C63.4696 64.052 68.6942 58.8273 68.6942 52.3823C68.6942 45.9373 63.4696 40.7126 57.0246 40.7126C50.5796 40.7126 45.3549 45.9373 45.3549 52.3823C45.3549 58.8273 50.5796 64.052 57.0246 64.052Z`,
           fill: `#444A51`,
         }),
-        (0, I.jsx)(`path`, {
+        (0, F.jsx)(`path`, {
           d: `M77.4319 72.8873C76.6734 68.1167 70.0792 66.5175 65.3744 65.0024C63.1235 66.918 60.2118 68.0792 57.0246 68.0792C53.8374 68.0792 50.9262 66.918 48.6753 65.0024C43.97 66.5175 37.3763 68.1167 36.6172 72.8873C35.2667 81.3728 47.8848 86.2873 57.0246 86.2873C66.1648 86.2873 78.7825 81.3728 77.4319 72.8873Z`,
           fill: `#444A51`,
         }),
-        (0, I.jsx)(`rect`, {
+        (0, F.jsx)(`rect`, {
           x: `299`,
           y: `50`,
           width: `91`,
@@ -4817,7 +4818,7 @@ var Da = `QSRYwDyRJpA-`,
           rx: `3`,
           fill: `#272B30`,
         }),
-        (0, I.jsx)(`rect`, {
+        (0, F.jsx)(`rect`, {
           x: `299`,
           y: `87`,
           width: `44`,
@@ -4825,7 +4826,7 @@ var Da = `QSRYwDyRJpA-`,
           rx: `3`,
           fill: `#272B30`,
         }),
-        (0, I.jsx)(`rect`, {
+        (0, F.jsx)(`rect`, {
           x: `346`,
           y: `87`,
           width: `44`,
@@ -4833,7 +4834,7 @@ var Da = `QSRYwDyRJpA-`,
           rx: `3`,
           fill: `#272B30`,
         }),
-        (0, I.jsx)(`rect`, {
+        (0, F.jsx)(`rect`, {
           x: `299`,
           y: `104.091`,
           width: `91`,
@@ -4841,7 +4842,7 @@ var Da = `QSRYwDyRJpA-`,
           rx: `3`,
           fill: `#272B30`,
         }),
-        (0, I.jsx)(`rect`, {
+        (0, F.jsx)(`rect`, {
           x: `103`,
           y: `57`,
           width: `82`,
@@ -4849,7 +4850,7 @@ var Da = `QSRYwDyRJpA-`,
           rx: `3`,
           fill: `#444A51`,
         }),
-        (0, I.jsx)(`rect`, {
+        (0, F.jsx)(`rect`, {
           x: `103`,
           y: `67`,
           width: `82`,
@@ -4857,7 +4858,7 @@ var Da = `QSRYwDyRJpA-`,
           rx: `3`,
           fill: `#444A51`,
         }),
-        (0, I.jsx)(`rect`, {
+        (0, F.jsx)(`rect`, {
           x: `26`,
           y: `117.755`,
           width: `260`,
@@ -4865,7 +4866,7 @@ var Da = `QSRYwDyRJpA-`,
           rx: `3`,
           fill: `#272B30`,
         }),
-        (0, I.jsx)(`rect`, {
+        (0, F.jsx)(`rect`, {
           x: `32`,
           y: `182.755`,
           width: `246`,
@@ -4873,7 +4874,7 @@ var Da = `QSRYwDyRJpA-`,
           rx: `3`,
           fill: `#262B31`,
         }),
-        (0, I.jsx)(`rect`, {
+        (0, F.jsx)(`rect`, {
           x: `37`,
           y: `185.755`,
           width: `21`,
@@ -4881,7 +4882,7 @@ var Da = `QSRYwDyRJpA-`,
           rx: `2`,
           fill: `#373C42`,
         }),
-        (0, I.jsx)(`rect`, {
+        (0, F.jsx)(`rect`, {
           x: `37`,
           y: `192.755`,
           width: `12`,
@@ -4889,7 +4890,7 @@ var Da = `QSRYwDyRJpA-`,
           rx: `2`,
           fill: `#373C42`,
         }),
-        (0, I.jsx)(`rect`, {
+        (0, F.jsx)(`rect`, {
           x: `71`,
           y: `185.755`,
           width: `21`,
@@ -4897,7 +4898,7 @@ var Da = `QSRYwDyRJpA-`,
           rx: `2`,
           fill: `#373C42`,
         }),
-        (0, I.jsx)(`rect`, {
+        (0, F.jsx)(`rect`, {
           x: `71`,
           y: `192.755`,
           width: `12`,
@@ -4905,11 +4906,11 @@ var Da = `QSRYwDyRJpA-`,
           rx: `2`,
           fill: `#373C42`,
         }),
-        (0, I.jsx)(`path`, {
+        (0, F.jsx)(`path`, {
           d: `M26 120.755C26 119.098 27.3431 117.755 29 117.755H283C284.657 117.755 286 119.098 286 120.755V131.755H26V120.755Z`,
           fill: `#444A51`,
         }),
-        (0, I.jsx)(`rect`, {
+        (0, F.jsx)(`rect`, {
           x: `35`,
           y: `120.755`,
           width: `37`,
@@ -4917,7 +4918,7 @@ var Da = `QSRYwDyRJpA-`,
           rx: `3`,
           fill: `#373C42`,
         }),
-        (0, I.jsx)(`rect`, {
+        (0, F.jsx)(`rect`, {
           x: `103`,
           y: `38.0502`,
           width: `57`,
@@ -4925,7 +4926,7 @@ var Da = `QSRYwDyRJpA-`,
           rx: `3`,
           fill: `#4F555C`,
         }),
-        (0, I.jsx)(`rect`, {
+        (0, F.jsx)(`rect`, {
           x: `299`,
           y: `32`,
           width: `35`,
@@ -4933,7 +4934,7 @@ var Da = `QSRYwDyRJpA-`,
           rx: `3`,
           fill: `#4F555C`,
         }),
-        (0, I.jsx)(`rect`, {
+        (0, F.jsx)(`rect`, {
           x: `26`,
           y: `214.54`,
           width: `260`,
@@ -4941,7 +4942,7 @@ var Da = `QSRYwDyRJpA-`,
           rx: `3`,
           fill: `#272B30`,
         }),
-        (0, I.jsx)(`rect`, {
+        (0, F.jsx)(`rect`, {
           x: `32`,
           y: `358.54`,
           width: `246`,
@@ -4949,7 +4950,7 @@ var Da = `QSRYwDyRJpA-`,
           rx: `3`,
           fill: `#262B31`,
         }),
-        (0, I.jsx)(`rect`, {
+        (0, F.jsx)(`rect`, {
           x: `37`,
           y: `361.54`,
           width: `21`,
@@ -4957,7 +4958,7 @@ var Da = `QSRYwDyRJpA-`,
           rx: `2`,
           fill: `#373C42`,
         }),
-        (0, I.jsx)(`rect`, {
+        (0, F.jsx)(`rect`, {
           x: `37`,
           y: `368.54`,
           width: `12`,
@@ -4965,7 +4966,7 @@ var Da = `QSRYwDyRJpA-`,
           rx: `2`,
           fill: `#373C42`,
         }),
-        (0, I.jsx)(`rect`, {
+        (0, F.jsx)(`rect`, {
           x: `71`,
           y: `361.54`,
           width: `21`,
@@ -4973,7 +4974,7 @@ var Da = `QSRYwDyRJpA-`,
           rx: `2`,
           fill: `#373C42`,
         }),
-        (0, I.jsx)(`rect`, {
+        (0, F.jsx)(`rect`, {
           x: `71`,
           y: `368.54`,
           width: `12`,
@@ -4981,11 +4982,11 @@ var Da = `QSRYwDyRJpA-`,
           rx: `2`,
           fill: `#373C42`,
         }),
-        (0, I.jsx)(`path`, {
+        (0, F.jsx)(`path`, {
           d: `M26 217.54C26 215.883 27.3431 214.54 29 214.54H283C284.657 214.54 286 215.883 286 217.54V228.54H26V217.54Z`,
           fill: `#444A51`,
         }),
-        (0, I.jsx)(`rect`, {
+        (0, F.jsx)(`rect`, {
           x: `35`,
           y: `217.54`,
           width: `37`,
@@ -4993,14 +4994,14 @@ var Da = `QSRYwDyRJpA-`,
           rx: `3`,
           fill: `#373C42`,
         }),
-        (0, I.jsx)(`circle`, {
+        (0, F.jsx)(`circle`, {
           cx: `347.5`,
           cy: `37.5`,
           r: `8.5`,
           stroke: `#4F555C`,
           strokeWidth: `2`,
         }),
-        (0, I.jsx)(`rect`, {
+        (0, F.jsx)(`rect`, {
           x: `41`,
           y: `144`,
           width: `31`,
@@ -5008,7 +5009,7 @@ var Da = `QSRYwDyRJpA-`,
           rx: `5`,
           fill: `#373C42`,
         }),
-        (0, I.jsx)(`rect`, {
+        (0, F.jsx)(`rect`, {
           x: `36`,
           y: `241`,
           width: `111`,
@@ -5016,7 +5017,7 @@ var Da = `QSRYwDyRJpA-`,
           rx: `5`,
           fill: `#373C42`,
         }),
-        (0, I.jsx)(`rect`, {
+        (0, F.jsx)(`rect`, {
           x: `36`,
           y: `283`,
           width: `111`,
@@ -5024,7 +5025,7 @@ var Da = `QSRYwDyRJpA-`,
           rx: `5`,
           fill: `#373C42`,
         }),
-        (0, I.jsx)(`rect`, {
+        (0, F.jsx)(`rect`, {
           x: `161`,
           y: `241`,
           width: `111`,
@@ -5032,7 +5033,7 @@ var Da = `QSRYwDyRJpA-`,
           rx: `5`,
           fill: `#373C42`,
         }),
-        (0, I.jsx)(`rect`, {
+        (0, F.jsx)(`rect`, {
           x: `161`,
           y: `283`,
           width: `111`,
@@ -5040,7 +5041,7 @@ var Da = `QSRYwDyRJpA-`,
           rx: `5`,
           fill: `#373C42`,
         }),
-        (0, I.jsx)(`rect`, {
+        (0, F.jsx)(`rect`, {
           x: `91`,
           y: `144`,
           width: `31`,
@@ -5048,7 +5049,7 @@ var Da = `QSRYwDyRJpA-`,
           rx: `5`,
           fill: `#373C42`,
         }),
-        (0, I.jsx)(`rect`, {
+        (0, F.jsx)(`rect`, {
           x: `141`,
           y: `144`,
           width: `31`,
@@ -5056,7 +5057,7 @@ var Da = `QSRYwDyRJpA-`,
           rx: `5`,
           fill: `#373C42`,
         }),
-        (0, I.jsx)(`rect`, {
+        (0, F.jsx)(`rect`, {
           x: `191`,
           y: `144`,
           width: `31`,
@@ -5064,7 +5065,7 @@ var Da = `QSRYwDyRJpA-`,
           rx: `5`,
           fill: `#373C42`,
         }),
-        (0, I.jsx)(`rect`, {
+        (0, F.jsx)(`rect`, {
           x: `241`,
           y: `144`,
           width: `31`,
@@ -5072,31 +5073,31 @@ var Da = `QSRYwDyRJpA-`,
           rx: `5`,
           fill: `#373C42`,
         }),
-        (0, I.jsx)(`rect`, {
+        (0, F.jsx)(`rect`, {
           y: `13`,
           width: `401`,
           height: `382`,
           fill: `var(--gradient-background)`,
           fillOpacity: `0.23`,
-          className: Ra,
+          className: za,
         }),
-        (0, I.jsx)(`rect`, {
+        (0, F.jsx)(`rect`, {
           y: `13`,
           width: `401`,
           height: `382`,
           fill: a,
-          className: Ia,
+          className: La,
         }),
-        (0, I.jsx)(`rect`, {
+        (0, F.jsx)(`rect`, {
           y: `13`,
           width: `401`,
           height: `382`,
           fill: s,
-          className: La,
+          className: Ra,
         }),
-        (0, I.jsxs)(`defs`, {
+        (0, F.jsxs)(`defs`, {
           children: [
-            (0, I.jsxs)(`radialGradient`, {
+            (0, F.jsxs)(`radialGradient`, {
               id: i,
               cx: `0`,
               cy: `0`,
@@ -5104,15 +5105,15 @@ var Da = `QSRYwDyRJpA-`,
               gradientUnits: `userSpaceOnUse`,
               gradientTransform: `translate(11 126) rotate(9.77175) scale(182.65 191.735)`,
               children: [
-                (0, I.jsx)(`stop`, { stopColor: `var(--gradient-left)` }),
-                (0, I.jsx)(`stop`, {
+                (0, F.jsx)(`stop`, { stopColor: `var(--gradient-left)` }),
+                (0, F.jsx)(`stop`, {
                   offset: `1`,
                   stopColor: `var(--gradient-background-left)`,
                   stopOpacity: `0`,
                 }),
               ],
             }),
-            (0, I.jsxs)(`radialGradient`, {
+            (0, F.jsxs)(`radialGradient`, {
               id: o,
               cx: `0`,
               cy: `0`,
@@ -5120,11 +5121,11 @@ var Da = `QSRYwDyRJpA-`,
               gradientUnits: `userSpaceOnUse`,
               gradientTransform: `translate(385 148) rotate(-164.809) scale(312.935 328.499)`,
               children: [
-                (0, I.jsx)(`stop`, {
+                (0, F.jsx)(`stop`, {
                   offset: `0.348958`,
                   stopColor: `var(--gradient-right)`,
                 }),
-                (0, I.jsx)(`stop`, {
+                (0, F.jsx)(`stop`, {
                   offset: `1`,
                   stopColor: `var(--gradient-background-right)`,
                   stopOpacity: `0`,
@@ -5136,11 +5137,11 @@ var Da = `QSRYwDyRJpA-`,
       ],
     });
   },
-  So = l(({ ProfileItems: e, Background: t, theme: n }) => {
+  Co = u(({ ProfileItems: e, Background: t, theme: n }) => {
     t === void 0 && (t = e.GetEquippedBackground());
     let r = t && t.movie_webm,
       i = t && t.tiled,
-      a = t ? V(t) : Jn(null),
+      a = t ? B(t) : Yn(null),
       o = t && !i && e.GetEquippedBackgroundFlags() == 1,
       s = null;
     return (
@@ -5150,26 +5151,26 @@ var Da = `QSRYwDyRJpA-`,
           backgroundRepeat: `repeat`,
           backgroundSize: `125px 125px`,
         }),
-      (0, I.jsxs)(`div`, {
+      (0, F.jsxs)(`div`, {
         style: s,
-        className: za,
+        className: Ba,
         children: [
-          (0, I.jsx)(`div`, {
-            className: Ba,
-            children: (0, I.jsxs)(`div`, {
-              className: j(Va, o && `F98tMVD1fsI-`),
+          (0, F.jsx)(`div`, {
+            className: Va,
+            children: (0, F.jsxs)(`div`, {
+              className: k(Ha, o && `F98tMVD1fsI-`),
               children: [
-                !r && !i && (0, I.jsx)(`img`, { src: a }),
-                r && (0, I.jsx)(oa, { Background: t, className: `` }),
+                !r && !i && (0, F.jsx)(`img`, { src: a }),
+                r && (0, F.jsx)(sa, { Background: t, className: `` }),
               ],
             }),
           }),
-          (0, I.jsx)(`div`, {
-            className: Ha,
-            children: (0, I.jsx)(`div`, {
-              className: Ua,
-              children: (0, I.jsx)(xo, {
-                className: Fa,
+          (0, F.jsx)(`div`, {
+            className: Ua,
+            children: (0, F.jsx)(`div`, {
+              className: Wa,
+              children: (0, F.jsx)(So, {
+                className: Ia,
                 width: `50%`,
                 height: `auto`,
                 theme: n,
@@ -5180,7 +5181,7 @@ var Da = `QSRYwDyRJpA-`,
       })
     );
   }),
-  Co = class extends F.Component {
+  wo = class extends P.Component {
     state = { equipFlags: 0 };
     async componentDidMount() {
       let { ProfileItems: e } = this.props;
@@ -5200,26 +5201,26 @@ var Da = `QSRYwDyRJpA-`,
       let n = e.GetEquippedProfileModifier();
       return (
         n && !e.BIsLegacyGoldenProfile(n.appid) && (n = null),
-        (0, I.jsxs)(k, {
+        (0, F.jsxs)(O, {
           "flow-children": `column`,
           children: [
-            (0, I.jsx)(M, { children: O(`#Profile_Edit_ChooseBackground`) }),
-            (0, I.jsx)(P, {
-              children: O(`#Profile_Edit_Background_Instructions`),
+            (0, F.jsx)(A, { children: E(`#Profile_Edit_ChooseBackground`) }),
+            (0, F.jsx)(M, {
+              children: E(`#Profile_Edit_Background_Instructions`),
             }),
-            (0, I.jsx)(J, {
+            (0, F.jsx)(q, {
               className: void 0,
-              getSearchFields: la,
+              getSearchFields: ua,
               getItems: () => e.GetOwnedBackgrounds(),
               fnCommitChanges: this.CommitChanges,
               fnRevertChanges: this.RevertChanges,
-              ItemComponent: ko,
+              ItemComponent: Ao,
               RenderDefaultComponent: ({ onSelected: e, active: t }) =>
-                (0, I.jsx)(Ao, { Modifier: n, onSelected: e, active: t }),
+                (0, F.jsx)(jo, { Modifier: n, onSelected: e, active: t }),
               ActiveItem: e.GetEquippedBackground(),
-              fnIsSameItem: ua,
+              fnIsSameItem: da,
               fnRenderPreview: (n) =>
-                (0, I.jsx)(Do, {
+                (0, F.jsx)(Oo, {
                   Background: n,
                   ProfileItems: e,
                   theme: t.ActiveTheme.theme_id,
@@ -5230,14 +5231,14 @@ var Da = `QSRYwDyRJpA-`,
       );
     }
   };
-(C([E], Co.prototype, `CommitChanges`, null),
-  C([E], Co.prototype, `RevertChanges`, null),
-  (Co = C([l], Co)));
-var wo = Co,
-  To = ({ label: e, currentFlag: t, flag: n, onSelect: r }) =>
-    (0, I.jsx)(`div`, {
-      className: Pa,
-      children: (0, I.jsx)(tt, {
+(S([D], wo.prototype, `CommitChanges`, null),
+  S([D], wo.prototype, `RevertChanges`, null),
+  (wo = S([u], wo)));
+var To = wo,
+  Eo = ({ label: e, currentFlag: t, flag: n, onSelect: r }) =>
+    (0, F.jsx)(`div`, {
+      className: Fa,
+      children: (0, F.jsx)(rt, {
         checked: t == n,
         disabled: t == n,
         onChange: (e) => {
@@ -5246,7 +5247,7 @@ var wo = Co,
         label: e,
       }),
     }),
-  Eo = class extends F.Component {
+  Do = class extends P.Component {
     OnChange(e) {
       this.props.ProfileItems.SetEquippedBackgroundFlags(e);
     }
@@ -5254,94 +5255,94 @@ var wo = Co,
       let { Background: e, ProfileItems: t } = this.props,
         n = !e || e?.tiled,
         r = t.GetEquippedBackgroundFlags(),
-        i = (0, I.jsx)(To, {
+        i = (0, F.jsx)(Eo, {
           flag: 1,
           currentFlag: r,
           onSelect: this.OnChange,
-          label: O(`#Profile_Edit_BackgroundEquipFlag_FullScreen`),
+          label: E(`#Profile_Edit_BackgroundEquipFlag_FullScreen`),
         }),
-        a = (0, I.jsx)(To, {
+        a = (0, F.jsx)(Eo, {
           flag: 0,
           currentFlag: r,
           onSelect: this.OnChange,
-          label: O(`#Profile_Edit_BackgroundEquipFlag_OriginalSize`),
+          label: E(`#Profile_Edit_BackgroundEquipFlag_OriginalSize`),
         });
-      return (0, I.jsxs)(`div`, {
-        className: j(Na, n && `EEHeOyj-UvI-`),
+      return (0, F.jsxs)(`div`, {
+        className: k(Pa, n && `EEHeOyj-UvI-`),
         children: [i, a],
       });
     }
   };
-(C([E], Eo.prototype, `OnChange`, null), (Eo = C([l], Eo)));
-var Do = l(({ Background: e, ProfileItems: t, theme: n }) =>
-    (0, I.jsxs)(`div`, {
+(S([D], Do.prototype, `OnChange`, null), (Do = S([u], Do)));
+var Oo = u(({ Background: e, ProfileItems: t, theme: n }) =>
+    (0, F.jsxs)(`div`, {
       children: [
-        (0, I.jsx)(
-          So,
+        (0, F.jsx)(
+          Co,
           { Background: e, ProfileItems: t, theme: n },
           e && e.communityitemid,
         ),
-        (0, I.jsx)(Eo, { ProfileItems: t, Background: e }),
+        (0, F.jsx)(Do, { ProfileItems: t, Background: e }),
       ],
     }),
   ),
-  Oo = ({ Background: e, children: t }) =>
-    (0, I.jsxs)(`div`, {
-      className: ka,
+  ko = ({ Background: e, children: t }) =>
+    (0, F.jsxs)(`div`, {
+      className: Aa,
       children: [
-        (0, I.jsxs)(`div`, {
+        (0, F.jsxs)(`div`, {
           children: [
-            (0, I.jsx)(`div`, {
-              className: ja,
+            (0, F.jsx)(`div`, {
+              className: Ma,
               children: e
                 ? e.item_title
-                : O(`#Profile_Edit_DefaultBlankBackground`),
+                : E(`#Profile_Edit_DefaultBlankBackground`),
             }),
-            (0, I.jsx)(`div`, { className: Ma, children: e && e.app_name }),
+            (0, F.jsx)(`div`, { className: Na, children: e && e.app_name }),
           ],
         }),
         t,
       ],
     }),
-  ko = ({ Item: e, onSelected: t, active: n, children: r }) => {
+  Ao = ({ Item: e, onSelected: t, active: n, children: r }) => {
     let i = !!e.movie_webm;
-    return (0, I.jsxs)(k, {
-      className: j(Da, i && `pP080g2uFFI-`, n && `_0xpO9duoOyE-`),
+    return (0, F.jsxs)(O, {
+      className: k(Oa, i && `pP080g2uFFI-`, n && `_0xpO9duoOyE-`),
       onClick: t,
       onActivate: t,
-      onGamepadFocus: i ? ca : void 0,
-      onMouseEnter: i ? sa : void 0,
+      onGamepadFocus: i ? la : void 0,
+      onMouseEnter: i ? ca : void 0,
       focusable: !0,
       children: [
-        (0, I.jsxs)(`div`, {
-          className: Oa,
+        (0, F.jsxs)(`div`, {
+          className: ka,
           children: [
-            (0, I.jsx)(`img`, { src: Jn(e), loading: `lazy` }),
-            (0, I.jsx)(oa, { Background: e, className: Aa, small: !0 }),
+            (0, F.jsx)(`img`, { src: Yn(e), loading: `lazy` }),
+            (0, F.jsx)(sa, { Background: e, className: ja, small: !0 }),
           ],
         }),
-        (0, I.jsx)(Oo, { Background: e, children: r }),
+        (0, F.jsx)(ko, { Background: e, children: r }),
       ],
     });
   },
-  Ao = ({ onSelected: e, Modifier: t, active: n, children: r }) =>
+  jo = ({ onSelected: e, Modifier: t, active: n, children: r }) =>
     t
-      ? (0, I.jsx)(ko, { Item: t, onSelected: e, active: n })
-      : (0, I.jsxs)(`div`, {
-          className: j(Da, n && `_0xpO9duoOyE-`),
+      ? (0, F.jsx)(Ao, { Item: t, onSelected: e, active: n })
+      : (0, F.jsxs)(`div`, {
+          className: k(Oa, n && `_0xpO9duoOyE-`),
           onClick: e,
           children: [
-            (0, I.jsx)(`div`, {
-              className: Oa,
-              children: (0, I.jsx)(`img`, { src: Jn(null) }),
+            (0, F.jsx)(`div`, {
+              className: ka,
+              children: (0, F.jsx)(`img`, { src: Yn(null) }),
             }),
-            (0, I.jsx)(Oo, { Background: null, children: r }),
+            (0, F.jsx)(ko, { Background: null, children: r }),
           ],
         });
-function jo(e) {
+function Mo(e) {
   return !!(e.metaKey || e.altKey || e.ctrlKey || e.shiftKey);
 }
-function Mo(e) {
+function No(e) {
   let { navigate: t, onClick: n, ...r } = e,
     { target: i } = r,
     a = (e) => {
@@ -5353,126 +5354,126 @@ function Mo(e) {
       e.defaultPrevented ||
         e.button !== 0 ||
         (i && i !== `_self`) ||
-        jo(e) ||
+        Mo(e) ||
         (e.preventDefault(), t());
     };
-  return (0, I.jsx)(D, { ...r, onClick: a });
+  return (0, F.jsx)(T, { ...r, onClick: a });
 }
-function No(e) {
-  return (0, I.jsx)(ee, { component: Mo, ...e });
+function Po(e) {
+  return (0, F.jsx)(d, { component: No, ...e });
 }
-var Po = `J4WPFftrUDc-`,
-  Fo = `zP-WPH7p35M-`,
-  Io = `vTcFSSwtmjE-`,
-  Lo = `mLQTg1nAnzM-`,
-  Ro = `yClg36QuOdA-`,
-  zo = `c43-A-W1A-c-`,
-  Bo = `yew8ZahHGxM-`,
-  Vo = `mayzuiN-AE4-`;
-function Ho(e) {
+var Fo = `J4WPFftrUDc-`,
+  Io = `zP-WPH7p35M-`,
+  Lo = `vTcFSSwtmjE-`,
+  Ro = `mLQTg1nAnzM-`,
+  zo = `yClg36QuOdA-`,
+  Bo = `c43-A-W1A-c-`,
+  Vo = `yew8ZahHGxM-`,
+  Ho = `mayzuiN-AE4-`;
+function Uo(e) {
   let { root: t, currentPath: n, linksAvailable: r, children: i } = e;
-  return (0, I.jsx)(Ge, {
+  return (0, F.jsx)(qe, {
     navID: `ProfileEditShell`,
-    children: (0, I.jsx)(k, {
-      children: (0, I.jsxs)(k, {
-        className: Po,
+    children: (0, F.jsx)(O, {
+      children: (0, F.jsxs)(O, {
+        className: Fo,
         "flow-children": `row`,
-        navEntryPreferPosition: be.FIRST,
+        navEntryPreferPosition: Se.FIRST,
         children: [
-          (0, I.jsx)(Uo, { root: t, currentPath: n, linksAvailable: r }),
-          (0, I.jsx)(`div`, {
-            className: zo,
-            children: (0, I.jsx)(S, { children: i }),
+          (0, F.jsx)(Wo, { root: t, currentPath: n, linksAvailable: r }),
+          (0, F.jsx)(`div`, {
+            className: Bo,
+            children: (0, F.jsx)(x, { children: i }),
           }),
         ],
       }),
     }),
   });
 }
-var Uo = ({ root: e, currentPath: t, linksAvailable: n }) => {
+var Wo = ({ root: e, currentPath: t, linksAvailable: n }) => {
     let r = { root: e, currentPath: t },
       i = Ms,
-      a = Ie();
-    return (0, I.jsxs)(k, {
-      className: Fo,
+      a = Re();
+    return (0, F.jsxs)(O, {
+      className: Io,
       "flow-children": `column`,
       children: [
-        (0, I.jsx)(`div`, {
-          className: Vo,
-          children: (0, I.jsx)(D, {
-            href: R.ProfileURL,
-            children: O(`#Profile_ReturnToYourProfile`),
+        (0, F.jsx)(`div`, {
+          className: Ho,
+          children: (0, F.jsx)(T, {
+            href: L.ProfileURL,
+            children: E(`#Profile_ReturnToYourProfile`),
           }),
         }),
-        (0, I.jsx)(`div`, { className: Bo }),
-        (0, I.jsx)($, {
+        (0, F.jsx)(`div`, { className: Vo }),
+        (0, F.jsx)(Q, {
           ...r,
           to: i.Info(),
-          children: O(`#Profile_Edit_BasicInfo`),
+          children: E(`#Profile_Edit_BasicInfo`),
         }),
-        (0, I.jsx)($, {
+        (0, F.jsx)(Q, {
           ...r,
           to: i.Avatar(),
-          children: O(`#Profile_FieldAvatar`),
+          children: E(`#Profile_FieldAvatar`),
         }),
-        (0, I.jsx)($, {
+        (0, F.jsx)(Q, {
           ...r,
           to: i.Background(),
-          children: O(`#Profile_FieldProfileBackground`),
+          children: E(`#Profile_FieldProfileBackground`),
         }),
-        (0, I.jsx)($, {
+        (0, F.jsx)(Q, {
           ...r,
           to: i.MiniProfile(),
-          children: O(`#Profile_Edit_MiniProfile`),
+          children: E(`#Profile_Edit_MiniProfile`),
         }),
-        (0, I.jsx)($, {
+        (0, F.jsx)(Q, {
           ...r,
           to: i.Theme(),
-          children: O(`#Profile_Edit_Theme`),
+          children: E(`#Profile_Edit_Theme`),
         }),
-        (0, I.jsx)($, {
+        (0, F.jsx)(Q, {
           ...r,
           to: i.ProfileModifier(),
           fnVisible: n.ProfileModifierAvailable,
-          children: O(`#Profile_Edit_ProfileModifier`),
+          children: E(`#Profile_Edit_ProfileModifier`),
         }),
-        (0, I.jsx)($, {
+        (0, F.jsx)(Q, {
           ...r,
           to: i.FavoriteBadge(),
           fnVisible: n.BadgesAvailable,
-          children: O(`#Profile_Edit_FavoriteBadge`),
+          children: E(`#Profile_Edit_FavoriteBadge`),
         }),
-        (0, I.jsx)($, {
+        (0, F.jsx)(Q, {
           ...r,
           to: i.FavoriteGroup(),
           fnVisible: n.GroupsAvailable,
-          children: O(`#Profile_Edit_FavoriteGroup`),
+          children: E(`#Profile_Edit_FavoriteGroup`),
         }),
         !a &&
-          (0, I.jsx)($, {
+          (0, F.jsx)(Q, {
             ...r,
             to: i.Showcases(),
             fnVisible: n.ShowcasesAvailable,
-            children: O(`#Profile_Edit_FeaturedShowcase`),
+            children: E(`#Profile_Edit_FeaturedShowcase`),
           }),
-        (0, I.jsx)(`div`, { className: Bo }),
-        (0, I.jsx)($, {
+        (0, F.jsx)(`div`, { className: Vo }),
+        (0, F.jsx)(Q, {
           ...r,
           to: i.Privacy(),
-          children: O(`#Profile_EditPrivacySettings`),
+          children: E(`#Profile_EditPrivacySettings`),
         }),
-        (0, I.jsx)(`div`, {
-          className: Ro,
-          children: (0, I.jsx)(D, {
-            className: j(Lo),
-            href: `${N.STORE_BASE_URL}points/`,
-            children: O(`#SteamPointsShop`),
+        (0, F.jsx)(`div`, {
+          className: zo,
+          children: (0, F.jsx)(T, {
+            className: k(Ro),
+            href: `${j.STORE_BASE_URL}points/`,
+            children: E(`#SteamPointsShop`),
           }),
         }),
       ],
     });
   },
-  $ = l(
+  Q = u(
     ({
       root: e,
       currentPath: t,
@@ -5489,8 +5490,8 @@ var Uo = ({ root: e, currentPath: t, linksAvailable: n }) => {
         u;
       return (
         c && (u = (e) => e.preventDefault()),
-        (0, I.jsx)(No, {
-          className: j(Io, s && `h48mSlphF-g-`, l && `_72jtp-06-cI-`),
+        (0, F.jsx)(Po, {
+          className: k(Lo, s && `h48mSlphF-g-`, l && `_72jtp-06-cI-`),
           to: o,
           onClick: u,
           title: c,
@@ -5499,13 +5500,13 @@ var Uo = ({ root: e, currentPath: t, linksAvailable: n }) => {
       );
     },
   ),
-  Wo = `aA-d0b9NLbU-`,
-  Go = `E1gp-BIM-P0-`,
-  Ko = `NbnlI0mjp-A-`,
-  qo = `xxKk3UzmBl0-`,
-  Jo = `mgtdvbuRSRY-`,
-  Yo = `mQr0QbokC74-`,
-  Xo = class extends F.Component {
+  Go = `aA-d0b9NLbU-`,
+  Ko = `E1gp-BIM-P0-`,
+  qo = `NbnlI0mjp-A-`,
+  Jo = `xxKk3UzmBl0-`,
+  Yo = `mgtdvbuRSRY-`,
+  Xo = `mQr0QbokC74-`,
+  Zo = class extends P.Component {
     state = { bDialogActive: !1 };
     ShowDialog() {
       this.setState({ bDialogActive: !0 });
@@ -5516,7 +5517,7 @@ var Uo = ({ root: e, currentPath: t, linksAvailable: n }) => {
     render() {
       let { ProfileItems: e } = this.props;
       return e.BHasAnyProfileModifiers()
-        ? (0, I.jsx)(es, {
+        ? (0, F.jsx)(ts, {
             active: this.state.bDialogActive,
             ProfileItems: e,
             onDismiss: this.HideDialog,
@@ -5524,80 +5525,80 @@ var Uo = ({ root: e, currentPath: t, linksAvailable: n }) => {
         : null;
     }
   };
-(C([E], Xo.prototype, `ShowDialog`, null),
-  C([E], Xo.prototype, `HideDialog`, null),
-  (Xo = C([l], Xo)));
-var Zo = Xo,
-  Qo = l(({ ProfileItems: e }) => {
+(S([D], Zo.prototype, `ShowDialog`, null),
+  S([D], Zo.prototype, `HideDialog`, null),
+  (Zo = S([u], Zo)));
+var Qo = Zo,
+  $o = u(({ ProfileItems: e }) => {
     let t = e.GetProfileModifierCSSURL();
     return t
-      ? (0, I.jsx)(`link`, { rel: `stylesheet`, type: `text/css`, href: t })
+      ? (0, F.jsx)(`link`, { rel: `stylesheet`, type: `text/css`, href: t })
       : null;
   }),
-  $o = ({ ProfileModifier: e }) => {
-    let t = e ? V(e) : `${N.COMMUNITY_CDN_URL}public/images/trans.gif`,
-      n = e ? e.item_title : O(`#Profile_Edit_DefaultBlankBackground`),
+  es = ({ ProfileModifier: e }) => {
+    let t = e ? B(e) : `${j.COMMUNITY_CDN_URL}public/images/trans.gif`,
+      n = e ? e.item_title : E(`#Profile_Edit_DefaultBlankBackground`),
       r = e ? e.app_name : ``;
-    return (0, I.jsx)(I.Fragment, {
-      children: (0, I.jsxs)(`div`, {
+    return (0, F.jsx)(F.Fragment, {
+      children: (0, F.jsxs)(`div`, {
         className: void 0,
         children: [
-          (0, I.jsx)(`img`, { className: void 0, src: t }),
-          (0, I.jsx)(`div`, { className: void 0, children: n }),
-          (0, I.jsx)(`div`, { className: void 0, children: r }),
+          (0, F.jsx)(`img`, { className: void 0, src: t }),
+          (0, F.jsx)(`div`, { className: void 0, children: n }),
+          (0, F.jsx)(`div`, { className: void 0, children: r }),
         ],
       }),
     });
   },
-  es = class extends F.Component {
+  ts = class extends P.Component {
     OnDismiss() {
       (this.props.ProfileItems.RevertProfileModifierChanges(),
         this.props.onDismiss());
     }
     render() {
       let { ProfileItems: e } = this.props;
-      return (0, I.jsxs)(I.Fragment, {
+      return (0, F.jsxs)(F.Fragment, {
         children: [
-          (0, I.jsx)(M, { children: O(`#Profile_Edit_ProfileModifier`) }),
-          (0, I.jsx)(P, {
-            children: O(`#Profile_Edit_ProfileModifier_Instructions`),
+          (0, F.jsx)(A, { children: E(`#Profile_Edit_ProfileModifier`) }),
+          (0, F.jsx)(M, {
+            children: E(`#Profile_Edit_ProfileModifier_Instructions`),
           }),
-          (0, I.jsx)(J, {
+          (0, F.jsx)(q, {
             fnRevertChanges: this.OnDismiss,
-            getSearchFields: la,
+            getSearchFields: ua,
             getItems: () => e.GetOwnedProfileModifiers(),
             fnCommitChanges: async (t) => (
               e.SetEquippedProfileModifier(t),
               e.CommitProfileModifierChanges()
             ),
-            ItemComponent: ts,
+            ItemComponent: ns,
             RenderDefaultComponent: ({ onSelected: e, active: t }) =>
-              (0, I.jsx)(ns, { onSelected: e, active: t }),
+              (0, F.jsx)(rs, { onSelected: e, active: t }),
             ActiveItem: e.GetEquippedProfileModifier(),
-            fnIsSameItem: ua,
-            fnRenderPreview: (e) => (0, I.jsx)($o, { ProfileModifier: e }),
+            fnIsSameItem: da,
+            fnRenderPreview: (e) => (0, F.jsx)(es, { ProfileModifier: e }),
           }),
         ],
       });
     }
   };
-(C([E], es.prototype, `OnDismiss`, null), (es = C([l], es)));
-var ts = ({ Item: e, onSelected: t, children: n, active: r }) =>
-    (0, I.jsxs)(k, {
-      className: j(Wo, r && `YGzcD6kqN6Q-`),
+(S([D], ts.prototype, `OnDismiss`, null), (ts = S([u], ts)));
+var ns = ({ Item: e, onSelected: t, children: n, active: r }) =>
+    (0, F.jsxs)(O, {
+      className: k(Go, r && `YGzcD6kqN6Q-`),
       onActivate: t,
       children: [
-        (0, I.jsx)(`div`, {
-          className: Go,
-          children: (0, I.jsx)(`img`, { src: V(e), loading: `lazy` }),
-        }),
-        (0, I.jsxs)(`div`, {
+        (0, F.jsx)(`div`, {
           className: Ko,
+          children: (0, F.jsx)(`img`, { src: B(e), loading: `lazy` }),
+        }),
+        (0, F.jsxs)(`div`, {
+          className: qo,
           children: [
-            (0, I.jsxs)(`div`, {
+            (0, F.jsxs)(`div`, {
               children: [
-                (0, I.jsx)(`div`, { className: Jo, children: e.item_title }),
-                (0, I.jsx)(`div`, { className: Yo, children: e.app_name }),
+                (0, F.jsx)(`div`, { className: Yo, children: e.item_title }),
+                (0, F.jsx)(`div`, { className: Xo, children: e.app_name }),
               ],
             }),
             n,
@@ -5605,28 +5606,28 @@ var ts = ({ Item: e, onSelected: t, children: n, active: r }) =>
         }),
       ],
     }),
-  ns = ({ onSelected: e, children: t, active: n }) =>
-    (0, I.jsxs)(k, {
-      className: j(Wo, n && `YGzcD6kqN6Q-`),
+  rs = ({ onSelected: e, children: t, active: n }) =>
+    (0, F.jsxs)(O, {
+      className: k(Go, n && `YGzcD6kqN6Q-`),
       onActivate: e,
       children: [
-        (0, I.jsx)(`div`, {
-          className: j(Go, qo),
-          children: (0, I.jsx)(`img`, {
-            src: `${N.COMMUNITY_CDN_URL}public/images/trans.gif`,
+        (0, F.jsx)(`div`, {
+          className: k(Ko, Jo),
+          children: (0, F.jsx)(`img`, {
+            src: `${j.COMMUNITY_CDN_URL}public/images/trans.gif`,
             loading: `lazy`,
           }),
         }),
-        (0, I.jsxs)(`div`, {
-          className: Ko,
+        (0, F.jsxs)(`div`, {
+          className: qo,
           children: [
-            (0, I.jsxs)(`div`, {
+            (0, F.jsxs)(`div`, {
               children: [
-                (0, I.jsx)(`div`, {
-                  className: Jo,
-                  children: O(`#ProfileModifier_DisabledTitle`),
+                (0, F.jsx)(`div`, {
+                  className: Yo,
+                  children: E(`#ProfileModifier_DisabledTitle`),
                 }),
-                (0, I.jsx)(`div`, { className: Yo }),
+                (0, F.jsx)(`div`, { className: Xo }),
               ],
             }),
             t,
@@ -5634,18 +5635,18 @@ var ts = ({ Item: e, onSelected: t, children: n, active: r }) =>
         }),
       ],
     }),
-  rs = `kqlAKTWIQw0-`,
-  is = `_9719Oes8HVA-`,
-  as = `GqC7xP5CEiY-`,
-  os = `deAy9YKRyPY-`,
-  ss = `W0IKlgfOaV0-`,
-  cs = `_1cp-Jw42ztI-`,
-  ls = `aDpnBOMtY4E-`,
-  us = `vyS-ctsmzyY-`,
-  ds = `_9HQVMqikVhI-`,
-  fs = `U-fHA0UJmho-`,
-  ps = `NYNhg0dRPFY-`,
-  ms = class extends F.Component {
+  is = `kqlAKTWIQw0-`,
+  as = `_9719Oes8HVA-`,
+  os = `GqC7xP5CEiY-`,
+  ss = `deAy9YKRyPY-`,
+  cs = `W0IKlgfOaV0-`,
+  ls = `_1cp-Jw42ztI-`,
+  us = `aDpnBOMtY4E-`,
+  ds = `vyS-ctsmzyY-`,
+  fs = `_9HQVMqikVhI-`,
+  ps = `U-fHA0UJmho-`,
+  ms = `NYNhg0dRPFY-`,
+  $ = class extends P.Component {
     state = { bSaving: !1, strHTMLError: `` };
     async CommitChanges(e) {
       let { ProfileTheme: t } = this.props;
@@ -5655,7 +5656,7 @@ var ts = ({ Item: e, onSelected: t, children: n, active: r }) =>
       return (
         n != 1 &&
           this.setState({
-            strHTMLError: O(`#ConnectionTrouble_FailedToConnect`),
+            strHTMLError: E(`#ConnectionTrouble_FailedToConnect`),
           }),
         this.setState({ bSaving: !1 }),
         n
@@ -5668,33 +5669,33 @@ var ts = ({ Item: e, onSelected: t, children: n, active: r }) =>
     render() {
       let { ProfileTheme: e, ProfileItems: t } = this.props,
         n = !!t.GetEquippedProfileModifier();
-      return (0, I.jsxs)(I.Fragment, {
+      return (0, F.jsxs)(F.Fragment, {
         children: [
-          (0, I.jsx)(M, { children: O(`#Profile_Edit_Theme`) }),
-          (0, I.jsx)(P, { children: O(`#Profile_Edit_Theme_Instructions`) }),
-          (0, I.jsx)(Y, { strHTMLError: this.state.strHTMLError }),
-          n && (0, I.jsx)(bs, {}),
-          (0, I.jsx)(J, {
+          (0, F.jsx)(A, { children: E(`#Profile_Edit_Theme`) }),
+          (0, F.jsx)(M, { children: E(`#Profile_Edit_Theme_Instructions`) }),
+          (0, F.jsx)(J, { strHTMLError: this.state.strHTMLError }),
+          n && (0, F.jsx)(bs, {}),
+          (0, F.jsx)(q, {
             getSearchFields: null,
             ActiveItem: e.ActiveTheme,
             getItems: async () => e.AvailableThemes,
             fnCommitChanges: this.CommitChanges,
             fnRevertChanges: this.RevertChanges,
             fnRenderPreview: (e) =>
-              (0, I.jsx)(_s, { Theme: e, ProfileItems: t }),
+              (0, F.jsx)(_s, { Theme: e, ProfileItems: t }),
             fnIsSameItem: vs,
             ItemComponent: ys,
-            classNameItemPicker: rs,
-            className: j(n && `_4fbbCwyR3Ms-`),
+            classNameItemPicker: is,
+            className: k(n && `_4fbbCwyR3Ms-`),
           }),
         ],
       });
     }
   };
-(C([E], ms.prototype, `CommitChanges`, null),
-  C([E], ms.prototype, `RevertChanges`, null),
-  (ms = C([l], ms)));
-var hs = ms,
+(S([D], $.prototype, `CommitChanges`, null),
+  S([D], $.prototype, `RevertChanges`, null),
+  ($ = S([u], $)));
+var hs = $,
   gs = ({ Theme: e, children: t }) => {
     let n;
     return (
@@ -5702,59 +5703,59 @@ var hs = ms,
         typeof e == `string`
           ? e + `Theme`
           : (e?.theme_id || `Default`) + `Theme`),
-      (0, I.jsx)(`div`, { className: Wa[n], children: t })
+      (0, F.jsx)(`div`, { className: Ga[n], children: t })
     );
   },
-  _s = l(({ Theme: e, ProfileItems: t }) =>
-    (0, I.jsx)(`div`, {
-      className: is,
-      children: (0, I.jsx)(So, { ProfileItems: t, theme: e.theme_id }),
+  _s = u(({ Theme: e, ProfileItems: t }) =>
+    (0, F.jsx)(`div`, {
+      className: as,
+      children: (0, F.jsx)(Co, { ProfileItems: t, theme: e.theme_id }),
     }),
   ),
   vs = (e, t) => (e && e.theme_id) === (t && t.theme_id),
   ys = ({ Item: e, onSelected: t, active: n, children: r }) => {
     let i = e.theme_id + `Theme`,
       a = `ThemeOption${i}`;
-    return (0, I.jsxs)(k, {
-      className: j(ss, t && `Y8DR4WHSYXo-`, n && `r9N13F0lLg0-`, Wa[i]),
+    return (0, F.jsxs)(O, {
+      className: k(cs, t && `Y8DR4WHSYXo-`, n && `r9N13F0lLg0-`, Ga[i]),
       onActivate: t,
       children: [
-        (0, I.jsx)(`div`, {
-          className: us,
-          children: (0, I.jsxs)(`svg`, {
-            className: j(ls),
+        (0, F.jsx)(`div`, {
+          className: ds,
+          children: (0, F.jsxs)(`svg`, {
+            className: k(us),
             viewBox: `0 0 382 382`,
             width: `100%`,
             height: `100%`,
             children: [
-              (0, I.jsx)(`rect`, {
+              (0, F.jsx)(`rect`, {
                 width: `382`,
                 height: `382`,
                 fill: `var(--edit-background)`,
-                className: ds,
+                className: fs,
               }),
-              (0, I.jsx)(`rect`, {
+              (0, F.jsx)(`rect`, {
                 width: `382`,
                 height: `382`,
                 fill: `var(--gradient-background)`,
                 fillOpacity: `0.23`,
                 className: void 0,
               }),
-              (0, I.jsx)(`rect`, {
+              (0, F.jsx)(`rect`, {
                 width: `382`,
                 height: `382`,
                 fill: `url(#${a}paint0_radial)`,
-                className: fs,
+                className: ps,
               }),
-              (0, I.jsx)(`rect`, {
+              (0, F.jsx)(`rect`, {
                 width: `382`,
                 height: `382`,
                 fill: `url(#${a}paint1_radial)`,
-                className: ps,
+                className: ms,
               }),
-              (0, I.jsxs)(`defs`, {
+              (0, F.jsxs)(`defs`, {
                 children: [
-                  (0, I.jsxs)(`radialGradient`, {
+                  (0, F.jsxs)(`radialGradient`, {
                     id: `${a}paint0_radial`,
                     cx: `0`,
                     cy: `0`,
@@ -5762,15 +5763,15 @@ var hs = ms,
                     gradientUnits: `userSpaceOnUse`,
                     gradientTransform: `translate(11 126) rotate(9.77175) scale(182.65 191.735)`,
                     children: [
-                      (0, I.jsx)(`stop`, { stopColor: `var(--gradient-left)` }),
-                      (0, I.jsx)(`stop`, {
+                      (0, F.jsx)(`stop`, { stopColor: `var(--gradient-left)` }),
+                      (0, F.jsx)(`stop`, {
                         offset: `1`,
                         stopColor: `var(--gradient-background-left)`,
                         stopOpacity: `0`,
                       }),
                     ],
                   }),
-                  (0, I.jsxs)(`radialGradient`, {
+                  (0, F.jsxs)(`radialGradient`, {
                     id: `${a}paint1_radial`,
                     cx: `0`,
                     cy: `0`,
@@ -5778,11 +5779,11 @@ var hs = ms,
                     gradientUnits: `userSpaceOnUse`,
                     gradientTransform: `translate(385 148) rotate(-164.809) scale(312.935 328.499)`,
                     children: [
-                      (0, I.jsx)(`stop`, {
+                      (0, F.jsx)(`stop`, {
                         offset: `0.348958`,
                         stopColor: `var(--gradient-right)`,
                       }),
-                      (0, I.jsx)(`stop`, {
+                      (0, F.jsx)(`stop`, {
                         offset: `1`,
                         stopColor: `var(--gradient-background-right)`,
                         stopOpacity: `0`,
@@ -5794,10 +5795,10 @@ var hs = ms,
             ],
           }),
         }),
-        (0, I.jsxs)(`div`, {
-          className: cs,
+        (0, F.jsxs)(`div`, {
+          className: ls,
           children: [
-            (0, I.jsx)(`div`, { className: void 0, children: e.title }),
+            (0, F.jsx)(`div`, { className: void 0, children: e.title }),
             r,
           ],
         }),
@@ -5805,29 +5806,29 @@ var hs = ms,
     });
   },
   bs = ({ children: e }) =>
-    (0, I.jsx)(`div`, {
-      className: as,
-      children: (0, I.jsx)(`div`, {
-        className: os,
-        children: O(`#Profile_Edit_GoldenProfileOverridesTheme`),
+    (0, F.jsx)(`div`, {
+      className: os,
+      children: (0, F.jsx)(`div`, {
+        className: ss,
+        children: E(`#Profile_Edit_GoldenProfileOverridesTheme`),
       }),
     }),
-  xs = class extends F.Component {
-    m_refDiv = F.createRef();
+  xs = class extends P.Component {
+    m_refDiv = P.createRef();
     state = { bSaving: !1, strHTMLError: `` };
     OnSubmit(e) {
       (e.preventDefault(), this.CommitChanges(e.currentTarget));
     }
     async CommitChanges(e) {
       this.setState({ bSaving: !0, strHTMLError: `` });
-      let t = await Qn(`showcases`, new FormData(e));
+      let t = await er(`showcases`, new FormData(e));
       (t.strHTMLError
         ? this.setState({ strHTMLError: t.strHTMLError })
         : this.setState({ strHTMLError: `` }),
         this.setState({ bSaving: !1 }));
     }
     RevertChanges() {
-      window.location.href = R.ProfileURL;
+      window.location.href = L.ProfileURL;
     }
     componentDidMount() {
       this.props.elShowcases &&
@@ -5837,50 +5838,50 @@ var hs = ms,
     render() {
       let { bSaving: e, strHTMLError: t } = this.state,
         { ProfileTheme: n } = this.props;
-      return (0, I.jsx)(gs, {
+      return (0, F.jsx)(gs, {
         Theme: n.ActiveTheme,
-        children: (0, I.jsxs)(`form`, {
+        children: (0, F.jsxs)(`form`, {
           onSubmit: this.OnSubmit,
           children: [
-            (0, I.jsx)(M, { children: O(`#Profile_Edit_FeaturedShowcase`) }),
-            (0, I.jsx)(P, {
-              children: ve(
+            (0, F.jsx)(A, { children: E(`#Profile_Edit_FeaturedShowcase`) }),
+            (0, F.jsx)(M, {
+              children: ye(
                 `#Profile_Edit_Showcase_Instructions`,
-                (0, I.jsx)(`a`, {
-                  href: N.STORE_BASE_URL + `points/shop/profileshowcases`,
+                (0, F.jsx)(`a`, {
+                  href: j.STORE_BASE_URL + `points/shop/profileshowcases`,
                 }),
               ),
             }),
-            (0, I.jsx)(Y, { strHTMLError: t }),
-            (0, I.jsx)(`div`, { ref: this.m_refDiv }),
-            (0, I.jsx)(q, { onCancel: this.RevertChanges, disabled: e }),
+            (0, F.jsx)(J, { strHTMLError: t }),
+            (0, F.jsx)(`div`, { ref: this.m_refDiv }),
+            (0, F.jsx)(K, { onCancel: this.RevertChanges, disabled: e }),
           ],
         }),
       });
     }
   };
-(C([E], xs.prototype, `OnSubmit`, null),
-  C([E], xs.prototype, `RevertChanges`, null));
+(S([D], xs.prototype, `OnSubmit`, null),
+  S([D], xs.prototype, `RevertChanges`, null));
 var Ss, Cs, ws;
 async function Ts(e) {
-  let t = ut(`config`, `profile_config`);
-  (t && Object.assign(R, t),
-    (Ss = new tr(
-      ut(`profile-edit`, `profile_edit_config`),
-      ut(`profile-badges`, `profile_edit_config`),
+  let t = dt(`config`, `profile_config`);
+  (t && Object.assign(L, t),
+    (Ss = new rr(
+      dt(`profile-edit`, `profile_edit_config`),
+      dt(`profile-badges`, `profile_edit_config`),
       e,
     )),
-    T(N.EREALM) || Ss.Profile.GroupList.GetUserGroups(),
+    w(j.EREALM) || Ss.Profile.GroupList.GetUserGroups(),
     (Cs = document.getElementById(`showcases`)));
 }
 function Es(e) {
-  let [t, n] = F.useState(!1),
-    i = He();
+  let [t, n] = P.useState(!1),
+    r = be();
   if (
-    (F.useEffect(() => {
-      ((ws ||= Ts(i)), ws.then(() => n(!0)));
-    }, [i]),
-    F.useLayoutEffect(() => {
+    (P.useEffect(() => {
+      ((ws ||= Ts(r)), ws.then(() => n(!0)));
+    }, [r]),
+    P.useLayoutEffect(() => {
       if (t)
         for (let e of [`profile_edit_main_content`, `profile_edit_leftcol`]) {
           let t = document.getElementById(e);
@@ -5890,78 +5891,78 @@ function Es(e) {
     !t)
   )
     return null;
-  let a = e.match.url,
+  let i = e.match.url,
     o = Ss,
-    { Profile: s, ProfileItems: c, ProfileTheme: l, EmoticonStore: d } = o,
-    f = Ms;
-  return (0, I.jsxs)(I.Fragment, {
+    { Profile: s, ProfileItems: c, ProfileTheme: l, EmoticonStore: u } = o,
+    d = Ms;
+  return (0, F.jsxs)(F.Fragment, {
     children: [
-      (0, I.jsx)(Qo, { ProfileItems: c }),
-      (0, I.jsx)(Di, { Profile: s }),
-      (0, I.jsx)(ei, { Profile: s, ProfileItems: c }),
-      (0, I.jsx)(Ho, {
-        root: a,
+      (0, F.jsx)($o, { ProfileItems: c }),
+      (0, F.jsx)(Oi, { Profile: s }),
+      (0, F.jsx)(ti, { Profile: s, ProfileItems: c }),
+      (0, F.jsx)(Uo, {
+        root: i,
         currentPath: e.location.pathname,
         linksAvailable: {
           ProfileModifierAvailable: () => c.BHasAnyProfileModifiers(),
           BadgesAvailable: () =>
-            !T(N.EREALM) && o.ProfileBadges.Badges.length > 0,
+            !w(j.EREALM) && o.ProfileBadges.Badges.length > 0,
           GroupsAvailable: () =>
-            !T(N.EREALM) &&
+            !w(j.EREALM) &&
             (!s.GroupList.BGroupsLoaded() || s.GroupList.BHasAnyGroups()),
           ShowcasesAvailable: () => Cs != null,
         },
-        children: (0, I.jsxs)(re, {
+        children: (0, F.jsxs)(a, {
           children: [
-            (0, I.jsx)(r, {
-              path: `${a}${f.Info()}`,
-              children: (0, I.jsx)(yi, { Profile: s, EmoticonStore: d }),
+            (0, F.jsx)(f, {
+              path: `${i}${d.Info()}`,
+              children: (0, F.jsx)(bi, { Profile: s, EmoticonStore: u }),
             }),
-            (0, I.jsx)(r, {
-              path: `${a}${f.Avatar()}`,
-              children: (0, I.jsx)($r, {
+            (0, F.jsx)(f, {
+              path: `${i}${d.Avatar()}`,
+              children: (0, F.jsx)(ei, {
                 Profile: s,
                 ProfileItems: c,
                 OGGAvatars: o.OGGAvatarStore,
                 AvatarHistory: o.AvatarHistory,
               }),
             }),
-            (0, I.jsx)(r, {
-              path: `${a}${f.Background()}`,
-              children: (0, I.jsx)(wo, { ProfileTheme: l, ProfileItems: c }),
+            (0, F.jsx)(f, {
+              path: `${i}${d.Background()}`,
+              children: (0, F.jsx)(To, { ProfileTheme: l, ProfileItems: c }),
             }),
-            (0, I.jsx)(r, {
-              path: `${a}${f.MiniProfile()}`,
-              children: (0, I.jsx)(fa, { ProfileEdit: o }),
+            (0, F.jsx)(f, {
+              path: `${i}${d.MiniProfile()}`,
+              children: (0, F.jsx)(pa, { ProfileEdit: o }),
             }),
-            (0, I.jsx)(r, {
-              path: `${a}${f.Theme()}`,
-              children: (0, I.jsx)(hs, { ProfileTheme: l, ProfileItems: c }),
+            (0, F.jsx)(f, {
+              path: `${i}${d.Theme()}`,
+              children: (0, F.jsx)(hs, { ProfileTheme: l, ProfileItems: c }),
             }),
-            (0, I.jsx)(r, {
-              path: `${a}${f.ProfileModifier()}`,
-              children: (0, I.jsx)(Zo, { ProfileItems: c }),
+            (0, F.jsx)(f, {
+              path: `${i}${d.ProfileModifier()}`,
+              children: (0, F.jsx)(Qo, { ProfileItems: c }),
             }),
-            !T(N.EREALM) &&
-              (0, I.jsx)(r, {
-                path: `${a}${f.FavoriteBadge()}`,
-                children: (0, I.jsx)(Li, { Badges: o.ProfileBadges }),
+            !w(j.EREALM) &&
+              (0, F.jsx)(f, {
+                path: `${i}${d.FavoriteBadge()}`,
+                children: (0, F.jsx)(Ri, { Badges: o.ProfileBadges }),
               }),
-            !T(N.EREALM) &&
-              (0, I.jsx)(r, {
-                path: `${a}${f.FavoriteGroup()}`,
-                children: (0, I.jsx)(Ji, { Profile: s }),
+            !w(j.EREALM) &&
+              (0, F.jsx)(f, {
+                path: `${i}${d.FavoriteGroup()}`,
+                children: (0, F.jsx)(Yi, { Profile: s }),
               }),
-            (0, I.jsx)(r, {
-              path: `${a}${f.Privacy()}`,
-              children: (0, I.jsx)(_a, { PrivacyStore: o.ProfilePrivacy }),
+            (0, F.jsx)(f, {
+              path: `${i}${d.Privacy()}`,
+              children: (0, F.jsx)(va, { PrivacyStore: o.ProfilePrivacy }),
             }),
-            (0, I.jsx)(r, {
-              path: `${a}${f.Showcases()}`,
-              children: (0, I.jsx)(xs, { elShowcases: Cs, ProfileTheme: l }),
+            (0, F.jsx)(f, {
+              path: `${i}${d.Showcases()}`,
+              children: (0, F.jsx)(xs, { elShowcases: Cs, ProfileTheme: l }),
             }),
-            (0, I.jsx)(r, {
-              children: (0, I.jsx)(u, { to: `${a}${f.Info()}` }),
+            (0, F.jsx)(f, {
+              children: (0, F.jsx)(ie, { to: `${i}${d.Info()}` }),
             }),
           ],
         }),
@@ -5970,13 +5971,13 @@ function Es(e) {
   });
 }
 function Ds(e) {
-  let [t, n] = (0, F.useState)(!1),
+  let [t, n] = (0, P.useState)(!1),
     r = Os(e.steamid),
     i = ks(e.steamid),
-    a = (0, F.useRef)(null),
-    o = (0, F.useRef)(null),
-    [s, c] = (0, F.useState)(!1),
-    l = oe(e.steamid),
+    a = (0, P.useRef)(null),
+    o = (0, P.useRef)(null),
+    [s, c] = (0, P.useState)(!1),
+    l = se(e.steamid),
     u = async () => {
       if ((c(!0), !a.current)) return;
       let e = a.current.value,
@@ -5990,53 +5991,53 @@ function Ds(e) {
     d = async () => {
       (await i.mutateAsync({ rtCooldownEnds: 0 }), n(!1));
     },
-    f = ``;
+    ee = ``;
   if (r.isSuccess && r.data > 0) {
     let e = Math.floor((r.data - new Date().getTime() / 1e3) / 86400);
-    f = ` ` + y.Localize(`#setcooldown_cooldownsummary`, e);
+    ee = ` ` + v.Localize(`#setcooldown_cooldownsummary`, e);
   }
-  return (0, I.jsxs)(I.Fragment, {
+  return (0, F.jsxs)(F.Fragment, {
     children: [
-      (0, I.jsx)(De, {
+      (0, F.jsx)(Oe, {
         active: t,
-        children: (0, I.jsxs)(Fe, {
+        children: (0, F.jsxs)(Le, {
           onCancel: () => n(!1),
           onOK: u,
-          strTitle: y.Localize(`#setcooldown_dialogtitle`),
-          strDescription: y.Localize(`#setcooldown_dialogdescription`),
-          strOKButtonText: y.Localize(`#setcooldown_setbutton`),
+          strTitle: v.Localize(`#setcooldown_dialogtitle`),
+          strDescription: v.Localize(`#setcooldown_dialogdescription`),
+          strOKButtonText: v.Localize(`#setcooldown_setbutton`),
           bOKDisabled: s,
           children: [
             r.isLoading &&
-              (0, I.jsxs)(`p`, {
+              (0, F.jsxs)(`p`, {
                 children: [
-                  (0, I.jsx)(se, { size: `small` }),
+                  (0, F.jsx)(ce, { size: `small` }),
                   ` `,
-                  y.Localize(`#setcooldown_loading`),
+                  v.Localize(`#setcooldown_loading`),
                 ],
               }),
             r.isError &&
-              (0, I.jsx)(`p`, {
-                children: y.Localize(`#setcooldown_errorloading`),
+              (0, F.jsx)(`p`, {
+                children: v.Localize(`#setcooldown_errorloading`),
               }),
             r.isSuccess &&
               r.data > 0 &&
-              (0, I.jsx)(`p`, {
-                children: y.Localize(
+              (0, F.jsx)(`p`, {
+                children: v.Localize(
                   `#setcooldown_expireson`,
-                  Ye(r.data, !1, ``),
+                  Ze(r.data, !1, ``),
                 ),
               }),
             r.isSuccess &&
               r.data === 0 &&
-              (0, I.jsx)(`p`, {
-                children: y.Localize(`#setcooldown_nocooldown`),
+              (0, F.jsx)(`p`, {
+                children: v.Localize(`#setcooldown_nocooldown`),
               }),
             l.isSuccess &&
               !!l.data &&
-              (0, I.jsx)(I.Fragment, {
-                children: (0, I.jsx)(`p`, {
-                  children: y.Localize(
+              (0, F.jsx)(F.Fragment, {
+                children: (0, F.jsx)(`p`, {
+                  children: v.Localize(
                     `#setcooldown_statssummary`,
                     l.data.total_acquitted_reports,
                     l.data.total_reports,
@@ -6045,69 +6046,69 @@ function Ds(e) {
                   ),
                 }),
               }),
-            (0, I.jsxs)(`p`, {
+            (0, F.jsxs)(`p`, {
               children: [
-                (0, I.jsxs)(`label`, {
+                (0, F.jsxs)(`label`, {
                   children: [
-                    y.Localize(`#setcooldown_newcooldownlabel`),
+                    v.Localize(`#setcooldown_newcooldownlabel`),
                     ` `,
-                    (0, I.jsx)(`input`, {
+                    (0, F.jsx)(`input`, {
                       type: `number`,
                       min: `0`,
-                      placeholder: y.Localize(`#setcooldown_days`),
+                      placeholder: v.Localize(`#setcooldown_days`),
                       ref: a,
                     }),
                   ],
                 }),
-                (0, I.jsxs)(`p`, {
+                (0, F.jsxs)(`p`, {
                   children: [
-                    (0, I.jsx)(`input`, { type: `checkbox`, ref: o }),
+                    (0, F.jsx)(`input`, { type: `checkbox`, ref: o }),
                     ` `,
-                    y.Localize(`#setcooldown_clearopenreports`),
+                    v.Localize(`#setcooldown_clearopenreports`),
                   ],
                 }),
-                (0, I.jsx)(`button`, {
+                (0, F.jsx)(`button`, {
                   disabled: s,
                   onClick: d,
-                  children: y.Localize(`#setcooldown_clearcooldown`),
+                  children: v.Localize(`#setcooldown_clearcooldown`),
                 }),
               ],
             }),
           ],
         }),
       }),
-      (0, I.jsxs)(`a`, {
+      (0, F.jsxs)(`a`, {
         className: `popup_menu_item`,
         onClick: () => n(!0),
-        children: [`Reporting Cooldown`, f],
+        children: [`Reporting Cooldown`, ee],
       }),
     ],
   });
 }
 function Os(e) {
-  let t = ze();
-  return m({
+  let t = We();
+  return h({
     queryKey: [`reportercooldown`, e],
     queryFn: async () => {
-      let n = A.Init(ie);
+      let n = N.Init(ae);
       n.Body().set_steamid(e);
-      let r = await _.GetReporterCooldown(t, n);
+      let r = await g.GetReporterCooldown(t, n);
       if (!r.BSuccess()) throw Error(`EResult ` + r.GetEResult());
       return r.Body().rtime_cooldown_ends() ?? 0;
     },
   });
 }
 function ks(e) {
-  let t = ze(),
+  let t = We(),
     n = te();
-  return a({
+  return o({
     mutationFn: async (n) => {
-      let r = A.Init(ae);
+      let r = N.Init(oe);
       (r.Body().set_steamid(e),
         r.Body().set_rtime_cooldown_ends(n.rtCooldownEnds),
         n.bClearOpenReports !== void 0 &&
           r.Body().set_acquit_unresolved_reports(n.bClearOpenReports));
-      let i = await _.UpdateReporterCooldown(t, r);
+      let i = await g.UpdateReporterCooldown(t, r);
       if (!i.BSuccess()) throw Error(`EResult ` + i.GetEResult());
     },
     onSuccess: async () => {
@@ -6135,27 +6136,27 @@ var As = t({ ProfileEditRoutes: () => Ms, default: () => Ps }),
     Showcases: () => `/showcases`,
   };
 function Ns(e) {
-  return (0, I.jsx)(`div`, { children: (0, I.jsx)(_e, { targetType: 3 }) });
+  return (0, F.jsx)(`div`, { children: (0, F.jsx)(ve, { targetType: 3 }) });
 }
 function Ps(e) {
   let t = e.match.path;
-  return (0, I.jsxs)(re, {
+  return (0, F.jsxs)(a, {
     children: [
-      (0, I.jsx)(r, {
+      (0, F.jsx)(f, {
         path: `${t}/${js.ProfileEdit()}`,
-        render: (e) => (0, I.jsx)(Es, { ...e }),
+        render: (e) => (0, F.jsx)(Es, { ...e }),
       }),
-      (0, I.jsx)(r, {
+      (0, F.jsx)(f, {
         path: `${t}`,
         render: (e) =>
-          (0, I.jsx)(Ze, {
+          (0, F.jsx)($e, {
             config: {
-              "profile-rewards": () => (0, I.jsx)(Ns, { ...e }),
-              "reporter-cooldown-dialog": (e) => (0, I.jsx)(Ds, { ...e }),
+              "profile-rewards": () => (0, F.jsx)(Ns, { ...e }),
+              "reporter-cooldown-dialog": (e) => (0, F.jsx)(Ds, { ...e }),
             },
           }),
       }),
     ],
   });
 }
-export { Ms as ProfileEditRoutes, Ps as default, yt as n, As as t };
+export { Ms as ProfileEditRoutes, Ps as default, bt as n, As as t };

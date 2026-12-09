@@ -19133,7 +19133,7 @@ var StoreGameRating = class t extends import_google_protobuf.Message {
           n,
           0,
           -1,
-          [2, 3, 4, 6],
+          [2, 3, 4, 6, 8],
           null,
         ));
     }
@@ -19184,6 +19184,22 @@ var StoreGameRating = class t extends import_google_protobuf.Message {
               n: 7,
               br: ReaderProto.readUint32,
               bw: WriterProto.writeUint32,
+            },
+            featured_creator_home_apps: {
+              n: 8,
+              c: StoreItem_BasicInfo_FeaturedCreatorHomeApp,
+              r: !0,
+              q: !0,
+            },
+            featured_creator_home_sort: {
+              n: 9,
+              br: ReaderProto.readEnum,
+              bw: WriterProto.writeEnum,
+            },
+            featured_creator_home_first_app_reason: {
+              n: 10,
+              br: ReaderProto.readEnum,
+              bw: WriterProto.writeEnum,
             },
           },
         }),
@@ -19296,6 +19312,79 @@ var StoreGameRating = class t extends import_google_protobuf.Message {
     }
     getClassName() {
       return `StoreItem_BasicInfo_CreatorHomeLink`;
+    }
+  },
+  StoreItem_BasicInfo_FeaturedCreatorHomeApp = class t
+    extends import_google_protobuf.Message
+  {
+    static ImplementsStaticInterface() {}
+    constructor(n = null) {
+      (super(),
+        t.prototype.appid || AddAccessors(t.M()),
+        import_google_protobuf.Message.initialize(
+          this,
+          n,
+          0,
+          -1,
+          void 0,
+          null,
+        ));
+    }
+    static sm_m;
+    static sm_mbf;
+    static M() {
+      return (
+        (t.sm_m ||= {
+          proto: t,
+          fields: {
+            appid: {
+              n: 1,
+              br: ReaderProto.readUint32,
+              bw: WriterProto.writeUint32,
+            },
+            creator_clan_account_id: {
+              n: 2,
+              br: ReaderProto.readUint32,
+              bw: WriterProto.writeUint32,
+            },
+          },
+        }),
+        t.sm_m
+      );
+    }
+    static MBF() {
+      return ((t.sm_mbf ||= RemapMetadataByField(t.M())), t.sm_mbf);
+    }
+    toObject(n = !1) {
+      return t.toObject(n, this);
+    }
+    static toObject(n, r) {
+      return ToObject(t.M(), n, r);
+    }
+    static fromObject(n) {
+      return FromObject(t.M(), n);
+    }
+    static deserializeBinary(n) {
+      let r = new import_google_protobuf.BinaryReader(n),
+        i = new t();
+      return t.deserializeBinaryFromReader(i, r);
+    }
+    static deserializeBinaryFromReader(n, r) {
+      return DeserializeBinary(t.MBF(), n, r);
+    }
+    serializeBinary() {
+      var n = new import_google_protobuf.BinaryWriter();
+      return (t.serializeBinaryToWriter(this, n), n.getResultBuffer());
+    }
+    static serializeBinaryToWriter(n, r) {
+      SerializeBinary(t.M(), n, r);
+    }
+    serializeBase64String() {
+      var n = new import_google_protobuf.BinaryWriter();
+      return (t.serializeBinaryToWriter(this, n), n.getResultBase64String());
+    }
+    getClassName() {
+      return `StoreItem_BasicInfo_FeaturedCreatorHomeApp`;
     }
   },
   StoreItem_Tag = class t extends import_google_protobuf.Message {
@@ -21249,6 +21338,12 @@ var StoreGameRating = class t extends import_google_protobuf.Message {
               n: 39,
               c: StoreItem_ExtraDetails_DLCForPurchase,
             },
+            public_branch_time_updated: {
+              n: 40,
+              br: ReaderProto.readUint32,
+              bw: WriterProto.writeUint32,
+            },
+            master_sub: { n: 41, c: StoreItem_ExtraDetails_MasterSub },
           },
         }),
         t.sm_m
@@ -23382,6 +23477,84 @@ var StoreGameRating = class t extends import_google_protobuf.Message {
     }
     getClassName() {
       return `StoreItem_ExtraDetails_DLCForPurchase_Dependency`;
+    }
+  },
+  StoreItem_ExtraDetails_MasterSub = class t
+    extends import_google_protobuf.Message
+  {
+    static ImplementsStaticInterface() {}
+    constructor(n = null) {
+      (super(),
+        t.prototype.has_purchase_option || AddAccessors(t.M()),
+        import_google_protobuf.Message.initialize(
+          this,
+          n,
+          0,
+          -1,
+          void 0,
+          null,
+        ));
+    }
+    static sm_m;
+    static sm_mbf;
+    static M() {
+      return (
+        (t.sm_m ||= {
+          proto: t,
+          fields: {
+            has_purchase_option: {
+              n: 1,
+              br: ReaderProto.readBool,
+              bw: WriterProto.writeBool,
+            },
+            more_info_page: {
+              n: 2,
+              br: ReaderProto.readString,
+              bw: WriterProto.writeString,
+            },
+            badge_image: {
+              n: 3,
+              br: ReaderProto.readString,
+              bw: WriterProto.writeString,
+            },
+          },
+        }),
+        t.sm_m
+      );
+    }
+    static MBF() {
+      return ((t.sm_mbf ||= RemapMetadataByField(t.M())), t.sm_mbf);
+    }
+    toObject(n = !1) {
+      return t.toObject(n, this);
+    }
+    static toObject(n, r) {
+      return ToObject(t.M(), n, r);
+    }
+    static fromObject(n) {
+      return FromObject(t.M(), n);
+    }
+    static deserializeBinary(n) {
+      let r = new import_google_protobuf.BinaryReader(n),
+        i = new t();
+      return t.deserializeBinaryFromReader(i, r);
+    }
+    static deserializeBinaryFromReader(n, r) {
+      return DeserializeBinary(t.MBF(), n, r);
+    }
+    serializeBinary() {
+      var n = new import_google_protobuf.BinaryWriter();
+      return (t.serializeBinaryToWriter(this, n), n.getResultBuffer());
+    }
+    static serializeBinaryToWriter(n, r) {
+      SerializeBinary(t.M(), n, r);
+    }
+    serializeBase64String() {
+      var n = new import_google_protobuf.BinaryWriter();
+      return (t.serializeBinaryToWriter(this, n), n.getResultBase64String());
+    }
+    getClassName() {
+      return `StoreItem_ExtraDetails_MasterSub`;
     }
   },
   StoreItem_OptInRegistrationTags = class t

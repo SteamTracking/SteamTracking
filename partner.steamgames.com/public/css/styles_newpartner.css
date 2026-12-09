@@ -410,19 +410,23 @@ background: -webkit-linear-gradient( 325deg, #407999 5%,#2A3E59 95%);
 
 }
 .steamworks_direct_header {
+	display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
 	background: url( 'https://partner.steamgames.com/public/images/steamworks_cubes_1.png' ) left 0px no-repeat;
 	height: 160px;
 	color: #fff;
 	font-size: 29px;
-		font-family: "Motiva Sans", Sans-serif;
+	position: relative;
+	max-width: 1280px;
+	width: 100%;
+	margin: 0 auto;
+	padding: 0 4px 12px 12px;
+	box-sizing: border-box;
+			font-family: "Motiva Sans", Sans-serif;
 		font-weight: 300; /* light */
 
-			position: relative;
-	max-width: 1280px;
-	min-width: 800px;
-	margin: 0 auto;
-	padding: 50px 0px 0px 46px;
-}
+		}
 .steamworks_direct_header span {
 	font-size: 17px;
 }

@@ -16,37 +16,37 @@ import { t as c } from "./chunk~eefd71512b.js";
 import { C as l, j as u } from "./chunk~2f8c67b4de.js";
 import { h as d, p as f } from "./chunk~0be5d7b286.js";
 import {
-  BS as p,
-  Ob as m,
-  PS as h,
-  Rc as g,
-  Sx as _,
-  Wn as v,
-  Zb as y,
-  Zr as b,
-  _r as x,
-  cb as S,
-  cr as C,
-  dS as w,
+  $x as p,
+  AS as m,
+  Fc as h,
+  IS as g,
+  Sb as _,
+  TS as v,
+  Tb as y,
+  Wn as b,
+  Xr as x,
+  _r as S,
+  dr as C,
+  eS as w,
   fr as T,
-  hr as E,
-  iS as D,
-  ib as O,
-  kS as k,
-  pr as A,
-  rS as j,
-  ul as M,
-  ur as N,
-  vr as P,
-  wb as F,
+  gr as E,
+  lr as D,
+  mr as O,
+  qb as k,
+  rb as A,
+  sS as j,
+  sb as M,
+  sl as N,
+  sr as P,
+  vx as F,
 } from "./main.js";
 var I = e(t()),
   L = a(),
   R = class e {
-    m_eCurLang = h(_.LANGUAGE);
-    m_rgHasData = w([], 32, !1);
+    m_eCurLang = m(F.LANGUAGE);
+    m_rgHasData = j([], 32, !1);
     m_bHasLocalizationContext = !1;
-    m_callback = new j();
+    m_callback = new p();
     GetCallback() {
       return this.m_callback;
     }
@@ -82,13 +82,13 @@ var I = e(t()),
       n(this);
     }
   };
-(y([o], R.prototype, `m_eCurLang`, void 0),
-  y([o], R.prototype, `m_rgHasData`, void 0),
-  y([o], R.prototype, `m_bHasLocalizationContext`, void 0),
-  y([D], R.prototype, `GetCurEditLanguage`, null),
-  y([D], R.prototype, `SetCurEditLanguage`, null),
-  y([r.bound], R.prototype, `SetHasLanguage`, null),
-  y([D], R.prototype, `BHasLanguageData`, null));
+(k([o], R.prototype, `m_eCurLang`, void 0),
+  k([o], R.prototype, `m_rgHasData`, void 0),
+  k([o], R.prototype, `m_bHasLocalizationContext`, void 0),
+  k([w], R.prototype, `GetCurEditLanguage`, null),
+  k([w], R.prototype, `SetCurEditLanguage`, null),
+  k([r.bound], R.prototype, `SetHasLanguage`, null),
+  k([w], R.prototype, `BHasLanguageData`, null));
 function z() {
   return s(() => R.Get().GetCurEditLanguage());
 }
@@ -106,25 +106,25 @@ var B = `_1ZQxfdsiPgM-`,
       l = (e) => {
         (n(e), o());
       };
-    return (0, L.jsx)(M, {
-      children: (0, L.jsx)(v, {
+    return (0, L.jsx)(N, {
+      children: (0, L.jsx)(b, {
         onEscKeypress: o,
-        children: (0, L.jsxs)(E, {
+        children: (0, L.jsxs)(O, {
           children: [
-            (0, L.jsx)(P, { children: S(`#ClanImageChooser_Title`) }),
-            (0, L.jsx)(N, {
-              children: (0, L.jsxs)(T, {
+            (0, L.jsx)(S, { children: M(`#ClanImageChooser_Title`) }),
+            (0, L.jsx)(D, {
+              children: (0, L.jsxs)(C, {
                 children: [
-                  (0, L.jsx)(`p`, { children: S(`#ClanImageChooser_Desc`) }),
-                  (0, L.jsx)(C, {
-                    placeholder: S(`#ClanImageChooser_Search`),
+                  (0, L.jsx)(`p`, { children: M(`#ClanImageChooser_Desc`) }),
+                  (0, L.jsx)(P, {
+                    placeholder: M(`#ClanImageChooser_Search`),
                     value: r,
                     onChange: (e) => i(e.currentTarget.value),
                   }),
                   (0, L.jsx)(`div`, {
                     className: B,
                     children: a
-                      ? (0, L.jsx)(c, { size: `medium`, string: S(`#Loading`) })
+                      ? (0, L.jsx)(c, { size: `medium`, string: M(`#Loading`) })
                       : s.length > 0
                         ? s.map((e) =>
                             (0, L.jsx)(
@@ -139,10 +139,10 @@ var B = `_1ZQxfdsiPgM-`,
                           )
                         : r.trim().length == 0
                           ? (0, L.jsx)(`div`, {
-                              children: S(`#ClanImageChooser_None`),
+                              children: M(`#ClanImageChooser_None`),
                             })
                           : (0, L.jsx)(`div`, {
-                              children: S(
+                              children: M(
                                 `#EventCalendar_GameSearch_NoneFound`,
                               ),
                             }),
@@ -150,10 +150,10 @@ var B = `_1ZQxfdsiPgM-`,
                 ],
               }),
             }),
-            (0, L.jsx)(x, {
-              children: (0, L.jsx)(A, {
+            (0, L.jsx)(E, {
+              children: (0, L.jsx)(T, {
                 onClick: o,
-                children: S(`#Button_Cancel`),
+                children: M(`#Button_Cancel`),
               }),
             }),
           ],
@@ -222,16 +222,16 @@ var J = class extends I.Component {
       e.push(
         (0, L.jsx)(
           `option`,
-          { value: -1, children: S(`#language_selection_none`) },
+          { value: -1, children: M(`#language_selection_none`) },
           `langpicker_unset`,
         ),
       );
     let a = [],
-      o = this.props.realms || [p.k_ESteamRealmGlobal];
-    for (let e of O.GetLanguageListForRealms(o)) {
+      o = this.props.realms || [g.k_ESteamRealmGlobal];
+    for (let e of A.GetLanguageListForRealms(o)) {
       if (t && !t(e)) continue;
-      let n = k(e),
-        r = S(`#Language_` + n),
+      let n = v(e),
+        r = M(`#Language_` + n),
         o = !!(i && i(e));
       a.push({ eLang: e, sLocName: r, bSupported: o });
     }
@@ -251,7 +251,7 @@ var J = class extends I.Component {
             {
               className: u,
               disabled: !0,
-              children: S(
+              children: M(
                 t.bSupported
                   ? `#LanguageGroup_Supported`
                   : `#LanguageGroup_Unsupported`,
@@ -267,16 +267,16 @@ var J = class extends I.Component {
       (a &&
         a !== 0 &&
         ((o += ` `),
-        (o += S(
+        (o += M(
           `#Language_Last_Update`,
-          m(a) + ` @ ` + F(a, { bForce24HourClock: !1 }),
+          y(a) + ` @ ` + _(a, { bForce24HourClock: !1 }),
         ))),
         e.push(
           (0, L.jsx)(
             `option`,
             {
               value: t.eLang,
-              className: g({ [l]: i }, (t.bSupported, void 0)),
+              className: h({ [l]: i }, (t.bSupported, void 0)),
               children: o,
             },
             `langpicker` + t.eLang + (i ? `_hasdata` : ``),
@@ -293,7 +293,7 @@ var J = class extends I.Component {
   render() {
     let { selectedLang: e, bDisabled: t, strTooltip: n } = this.props,
       r = this.GenerateLanguageOptions();
-    return (0, L.jsx)(b, {
+    return (0, L.jsx)(x, {
       toolTipContent: n,
       children: (0, L.jsx)(`select`, {
         value: e,
@@ -304,5 +304,5 @@ var J = class extends I.Component {
     });
   }
 };
-(y([D], J.prototype, `OnLanguageChange`, null), (J = y([i], J)));
+(k([w], J.prototype, `OnLanguageChange`, null), (J = k([i], J)));
 export { z as a, R as i, G as n, q as r, J as t };

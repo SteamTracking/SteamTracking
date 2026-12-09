@@ -2560,7 +2560,6 @@ button.VCubv9Yx4Q0-.DialogButton:enabled:active:hover:before {
   transform: translate(-11px);
 }
 .MGJwtg4H5Gw- {
-  inset-inline-start: 0;
   background: #fff;
   border-radius: 9001px;
   width: 22px;
@@ -2568,6 +2567,7 @@ button.VCubv9Yx4Q0-.DialogButton:enabled:active:hover:before {
   position: absolute;
   top: 0;
   bottom: 0;
+  left: 0;
 }
 .afIqIzaVohw-.tZJ0p3KkoMw- .MGJwtg4H5Gw- {
   background: #8b929a;
@@ -2754,7 +2754,11 @@ button.VCubv9Yx4Q0-.DialogButton:enabled:active:hover:before {
   text-transform: none;
   letter-spacing: 0;
   padding-top: calc(8px + var(--basicui-header-height, 0px));
-  text-overflow: ellipsis;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  overflow-wrap: break-word;
+  -webkit-box-orient: vertical;
+  flex-shrink: 0;
   padding-inline: calc(12px + 1.4vw) 16px;
   font-family:
     Motiva Sans,
@@ -2765,6 +2769,7 @@ button.VCubv9Yx4Q0-.DialogButton:enabled:active:hover:before {
   font-weight: 700;
   line-height: 28px;
   text-decoration: none;
+  display: -webkit-box;
   overflow: hidden;
 }
 .tDi3vkWVNT8- {

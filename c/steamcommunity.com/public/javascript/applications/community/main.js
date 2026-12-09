@@ -31,9 +31,9 @@ const __vite__mapDeps = (
       "./chunk~35b0bf48ef.js",
       "./chunk~3f4314f3b4.js",
       "./chunk~cc40f6af5e.js",
-      "./chunk~437071091c.js",
       "./chunk~75db1bf948.js",
       "../../../css/applications/community/chunk~12fdcf9214.css",
+      "./chunk~437071091c.js",
       "./chunk~2e61cac879.js",
       "./chunk~92931c6310.js",
       "./chunk~37e5316e27.js",
@@ -7619,7 +7619,7 @@ var _ = class _ extends _.Message {
     constructor(_ = null) {
       (super(),
         _.prototype.short_description || _(_._()),
-        _.Message.initialize(this, _, 0, -1, [2, 3, 4, 6], null));
+        _.Message.initialize(this, _, 0, -1, [2, 3, 4, 6, 8], null));
     }
     static sm_m;
     static sm_mbf;
@@ -7668,6 +7668,22 @@ var _ = class _ extends _.Message {
               _: 7,
               _: _.readUint32,
               _: _.writeUint32,
+            },
+            featured_creator_home_apps: {
+              _: 8,
+              _: _,
+              _: !0,
+              _: !0,
+            },
+            featured_creator_home_sort: {
+              _: 9,
+              _: _.readEnum,
+              _: _.writeEnum,
+            },
+            featured_creator_home_first_app_reason: {
+              _: 10,
+              _: _.readEnum,
+              _: _.writeEnum,
             },
           },
         }),
@@ -7771,6 +7787,70 @@ var _ = class _ extends _.Message {
     }
     getClassName() {
       return `StoreItem_BasicInfo_CreatorHomeLink`;
+    }
+  },
+  _ = class _ extends _.Message {
+    static ImplementsStaticInterface() {}
+    constructor(_ = null) {
+      (super(),
+        _.prototype.appid || _(_._()),
+        _.Message.initialize(this, _, 0, -1, void 0, null));
+    }
+    static sm_m;
+    static sm_mbf;
+    static M() {
+      return (
+        (_.sm_m ||= {
+          proto: _,
+          fields: {
+            appid: {
+              _: 1,
+              _: _.readUint32,
+              _: _.writeUint32,
+            },
+            creator_clan_account_id: {
+              _: 2,
+              _: _.readUint32,
+              _: _.writeUint32,
+            },
+          },
+        }),
+        _.sm_m
+      );
+    }
+    static MBF() {
+      return ((_.sm_mbf ||= _(_._())), _.sm_mbf);
+    }
+    toObject(_ = !1) {
+      return _.toObject(_, this);
+    }
+    static toObject(_, _) {
+      return _(_._(), _, _);
+    }
+    static fromObject(_) {
+      return _(_._(), _);
+    }
+    static deserializeBinary(_) {
+      let _ = new _.BinaryReader(_),
+        _ = new _();
+      return _.deserializeBinaryFromReader(_, _);
+    }
+    static deserializeBinaryFromReader(_, _) {
+      return _(_.MBF(), _, _);
+    }
+    serializeBinary() {
+      var _ = new _.BinaryWriter();
+      return (_.serializeBinaryToWriter(this, _), _.getResultBuffer());
+    }
+    static serializeBinaryToWriter(_, _) {
+      _(_._(), _, _);
+    }
+    serializeBase64String() {
+      var _ = new _.BinaryWriter();
+      return (_.serializeBinaryToWriter(this, _), _.getResultBase64String());
+    }
+    getClassName() {
+      return `StoreItem_BasicInfo_FeaturedCreatorHomeApp`;
     }
   },
   _ = class _ extends _.Message {
@@ -9642,6 +9722,15 @@ var _ = class _ extends _.Message {
             },
             dlc_for_purchase: {
               _: 39,
+              _: _,
+            },
+            public_branch_time_updated: {
+              _: 40,
+              _: _.readUint32,
+              _: _.writeUint32,
+            },
+            master_sub: {
+              _: 41,
               _: _,
             },
           },
@@ -11589,6 +11678,75 @@ var _ = class _ extends _.Message {
     }
     getClassName() {
       return `StoreItem_ExtraDetails_DLCForPurchase_Dependency`;
+    }
+  },
+  _ = class _ extends _.Message {
+    static ImplementsStaticInterface() {}
+    constructor(_ = null) {
+      (super(),
+        _.prototype.has_purchase_option || _(_._()),
+        _.Message.initialize(this, _, 0, -1, void 0, null));
+    }
+    static sm_m;
+    static sm_mbf;
+    static M() {
+      return (
+        (_.sm_m ||= {
+          proto: _,
+          fields: {
+            has_purchase_option: {
+              _: 1,
+              _: _.readBool,
+              _: _.writeBool,
+            },
+            more_info_page: {
+              _: 2,
+              _: _.readString,
+              _: _.writeString,
+            },
+            badge_image: {
+              _: 3,
+              _: _.readString,
+              _: _.writeString,
+            },
+          },
+        }),
+        _.sm_m
+      );
+    }
+    static MBF() {
+      return ((_.sm_mbf ||= _(_._())), _.sm_mbf);
+    }
+    toObject(_ = !1) {
+      return _.toObject(_, this);
+    }
+    static toObject(_, _) {
+      return _(_._(), _, _);
+    }
+    static fromObject(_) {
+      return _(_._(), _);
+    }
+    static deserializeBinary(_) {
+      let _ = new _.BinaryReader(_),
+        _ = new _();
+      return _.deserializeBinaryFromReader(_, _);
+    }
+    static deserializeBinaryFromReader(_, _) {
+      return _(_.MBF(), _, _);
+    }
+    serializeBinary() {
+      var _ = new _.BinaryWriter();
+      return (_.serializeBinaryToWriter(this, _), _.getResultBuffer());
+    }
+    static serializeBinaryToWriter(_, _) {
+      _(_._(), _, _);
+    }
+    serializeBase64String() {
+      var _ = new _.BinaryWriter();
+      return (_.serializeBinaryToWriter(this, _), _.getResultBase64String());
+    }
+    getClassName() {
+      return `StoreItem_ExtraDetails_MasterSub`;
     }
   },
   _ = class _ extends _.Message {
@@ -13853,7 +14011,7 @@ var _ = class _ extends _.Message {
           _,
           0,
           -1,
-          [4, 10, 11, 15, 16, 45, 46, 48],
+          [4, 10, 11, 15, 16, 45, 46, 48, 49],
           null,
         ));
     }
@@ -13996,6 +14154,12 @@ var _ = class _ extends _.Message {
               _: _.readUint32,
               pbr: _.readPackedUint32,
               _: _.writeRepeatedUint32,
+            },
+            categoryids_must_match: {
+              _: 49,
+              _: _,
+              _: !0,
+              _: !0,
             },
           },
         }),
@@ -14690,6 +14854,68 @@ var _ = class _ extends _.Message {
     }
     getClassName() {
       return `CStoreQueryFilters_PlatformFilter`;
+    }
+  },
+  _ = class _ extends _.Message {
+    static ImplementsStaticInterface() {}
+    constructor(_ = null) {
+      (super(),
+        _.prototype.categoryids || _(_._()),
+        _.Message.initialize(this, _, 0, -1, [1], null));
+    }
+    static sm_m;
+    static sm_mbf;
+    static M() {
+      return (
+        (_.sm_m ||= {
+          proto: _,
+          fields: {
+            categoryids: {
+              _: 1,
+              _: !0,
+              _: !0,
+              _: _.readUint32,
+              pbr: _.readPackedUint32,
+              _: _.writeRepeatedUint32,
+            },
+          },
+        }),
+        _.sm_m
+      );
+    }
+    static MBF() {
+      return ((_.sm_mbf ||= _(_._())), _.sm_mbf);
+    }
+    toObject(_ = !1) {
+      return _.toObject(_, this);
+    }
+    static toObject(_, _) {
+      return _(_._(), _, _);
+    }
+    static fromObject(_) {
+      return _(_._(), _);
+    }
+    static deserializeBinary(_) {
+      let _ = new _.BinaryReader(_),
+        _ = new _();
+      return _.deserializeBinaryFromReader(_, _);
+    }
+    static deserializeBinaryFromReader(_, _) {
+      return _(_.MBF(), _, _);
+    }
+    serializeBinary() {
+      var _ = new _.BinaryWriter();
+      return (_.serializeBinaryToWriter(this, _), _.getResultBuffer());
+    }
+    static serializeBinaryToWriter(_, _) {
+      _(_._(), _, _);
+    }
+    serializeBase64String() {
+      var _ = new _.BinaryWriter();
+      return (_.serializeBinaryToWriter(this, _), _.getResultBase64String());
+    }
+    getClassName() {
+      return `CStoreQueryFilters_CategoryFilter`;
     }
   },
   _ = class _ extends _.Message {
@@ -28556,7 +28782,8 @@ var _ = new _(`FocusNavigationMovement`),
         this.m_bMounted &&
           _.BFocusWithin() &&
           (_(
-            !this.m_ActiveChild && this.BFocusWithin(),
+            (!this.m_ActiveChild || this.m_ActiveChild == _) &&
+              this.BFocusWithin(),
             `Invalid focus state in AddChild`,
           ),
           this.SetActiveChild(this.m_rgChildren.length - 1)));
@@ -33980,6 +34207,30 @@ function _(_) {
     });
   }
 }
+function _(_, _, _, _ = ``, _) {
+  let _ = _.map(
+      (_) => `<path ${_.evenOdd ? `fill-rule="evenodd" ` : ``}d="${_._}"/>`,
+    ).join(``),
+    _ = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${_} ${_}">${_}<g fill="white"${_ ? ` mask="url(#${_})"` : ``}>${_}</g></svg>`;
+  return `url("data:image/svg+xml,${encodeURIComponent(_)}")`;
+}
+_(
+  [
+    {
+      _: `M25.4278 43.2456V44.1845H4.21729V43.2456H25.4278ZM23.8378 40.4288H5.8073V42.3066H23.8378V40.4288ZM17.4343 38.3771H20.7699L24.612 29.7202H21.3489L17.4343 31.9455L17.4363 38.377L17.4343 38.3771Z`,
+      evenOdd: !0,
+    },
+    {
+      _: `M12.2118 38.3771H8.87618L5.03307 29.7202H9.07046L12.2118 31.9455V38.3771Z`,
+    },
+    {
+      _: `M19.0231 4.20573H25.1627V10.3453L29.3684 14.6842L25.1627 19.0231V25.1627H19.0231L14.6842 29.3684L10.3453 25.1627H4.20573V19.0231L0 14.6842L4.20573 10.3453V4.20573H10.3453L14.6842 0L19.0231 4.20573ZM17.0933 8.87034C15.9436 8.39411 14.6777 8.26919 13.4571 8.51184C12.2363 8.75467 11.1148 9.35458 10.2347 10.2347C9.35458 11.1148 8.75467 12.2363 8.51184 13.4571C8.26919 14.6777 8.39411 15.9436 8.87034 17.0933C9.34661 18.2427 10.1529 19.225 11.1873 19.9163C12.2222 20.6078 13.4395 20.9774 14.6842 20.9774C15.5112 20.9793 16.331 20.8178 17.0954 20.5022C17.8595 20.1866 18.5532 19.7224 19.1378 19.1378C19.7224 18.5532 20.1866 17.8595 20.5022 17.0954C20.8178 16.331 20.9793 15.5112 20.9774 14.6842C20.9774 13.4395 20.6078 12.2222 19.9163 11.1873C19.225 10.1529 18.2427 9.34661 17.0933 8.87034Z`,
+      evenOdd: !0,
+    },
+  ],
+  30,
+  45,
+);
 function _() {
   return (0, _.jsx)(`svg`, {
     version: `1.1`,
@@ -47889,7 +48140,8 @@ function _(_, _) {
     _().state?.[_] ?? _,
     _.useCallback(
       (_) => {
-        _.replace(_.location.pathname, {
+        let { pathname: _, search: _, hash: _ } = _.location;
+        _.replace(_ + _ + _, {
           ..._.location.state,
           [_]: _,
         });
@@ -47910,13 +48162,17 @@ function _(_, _, _) {
         if (_.current && ((_.current = _), !_.current)) {
           let _ = _.location.pathname;
           _.current = window.setTimeout(() => {
-            (_.location.pathname != _ ||
-              (_.location.state && _.location.state[_] == _.current) ||
-              _.replace(_.location.pathname, {
+            if (
+              _.location.pathname == _ &&
+              (!_.location.state || _.location.state[_] != _.current)
+            ) {
+              let { search: _, hash: _ } = _.location;
+              _.replace(_ + _ + _, {
                 ...(_.location.state || {}),
                 [_]: _.current,
-              }),
-              (_.current = void 0));
+              });
+            }
+            _.current = void 0;
           }, _);
         }
       },
@@ -73903,7 +74159,7 @@ var _ = class _ extends _.Message {
     constructor(_ = null) {
       (super(),
         _.prototype.steamids_nonmembers || _(_._()),
-        _.Message.initialize(this, _, 0, -1, [1], null));
+        _.Message.initialize(this, _, 0, -1, [1, 2], null));
     }
     static sm_m;
     static sm_mbf;
@@ -73914,6 +74170,14 @@ var _ = class _ extends _.Message {
           fields: {
             steamids_nonmembers: {
               _: 1,
+              _: !0,
+              _: !0,
+              _: _.readUint64String,
+              pbr: _.readPackedUint64String,
+              _: _.writeRepeatedUint64String,
+            },
+            steamids_officers: {
+              _: 2,
               _: !0,
               _: !0,
               _: _.readUint64String,
@@ -77177,7 +77441,7 @@ var _ = class _ extends _.Message {
   function _(_, _, _) {
     return _.SendMsg(`Community.VerifyClanMembership#1`, _(_, _, _), _, {
       bConstMethod: !0,
-      ePrivilege: 0,
+      ePrivilege: 2,
       eWebAPIKeyRequirement: 2,
     });
   }
@@ -92174,7 +92438,7 @@ var _ = _.lazy(() =>
     _(
       () => import(`./chunk~3056eb587a.js`),
       __vite__mapDeps([
-        24, 1, 2, 25, 26, 27, 28, 5, 6, 29, 30, 7, 8, 9, 10, 11, 12, 13, 14, 31,
+        24, 1, 2, 25, 26, 27, 5, 6, 28, 29, 30, 7, 8, 9, 10, 11, 12, 13, 14, 31,
         32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 15, 17, 44, 45, 46, 47,
         48, 49, 50, 51, 16, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64,
         65, 66, 67, 68, 18, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81,
@@ -92187,7 +92451,7 @@ var _ = _.lazy(() =>
     _(
       () => import(`./chunk~3d19a4d13e.js`),
       __vite__mapDeps([
-        91, 1, 2, 25, 26, 27, 28, 5, 6, 29, 30, 7, 8, 9, 10, 11, 12, 13, 14, 31,
+        91, 1, 2, 25, 26, 27, 5, 6, 28, 29, 30, 7, 8, 9, 10, 11, 12, 13, 14, 31,
         32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 15, 17, 44, 45, 46, 47,
         48, 49, 50, 51, 16, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64,
         65, 66, 67, 68, 18, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81,
@@ -92200,7 +92464,7 @@ var _ = _.lazy(() =>
     _(
       () => import(`./chunk~b4379065c0.js`),
       __vite__mapDeps([
-        100, 1, 2, 25, 26, 27, 28, 5, 6, 29, 30, 7, 8, 9, 10, 11, 12, 13, 14,
+        100, 1, 2, 25, 26, 27, 5, 6, 28, 29, 30, 7, 8, 9, 10, 11, 12, 13, 14,
         31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 15, 17, 44, 45, 46,
         47, 48, 49, 50, 51, 16, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63,
         64, 65, 66, 67, 68, 18, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80,
@@ -92220,7 +92484,7 @@ var _ = _.lazy(() =>
     _(
       () => import(`./chunk~a660b35c87.js`),
       __vite__mapDeps([
-        103, 1, 2, 25, 26, 27, 28, 5, 6, 29, 30, 7, 8, 9, 10, 11, 12, 13, 14,
+        103, 1, 2, 25, 26, 27, 5, 6, 28, 29, 30, 7, 8, 9, 10, 11, 12, 13, 14,
         31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 15, 17, 44, 45, 46,
         47, 48, 49, 50, 51, 16, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63,
         64, 65, 66, 67, 68, 18, 69, 70, 71, 72, 73, 74, 75, 76, 78, 104, 105,
@@ -92249,7 +92513,7 @@ var _ = _.lazy(() =>
     _(
       () => import(`./chunk~084244ab43.js`),
       __vite__mapDeps([
-        120, 1, 2, 26, 27, 28, 5, 6, 29, 30, 7, 8, 9, 10, 11, 12, 13, 14, 31,
+        120, 1, 2, 26, 27, 5, 6, 28, 29, 30, 7, 8, 9, 10, 11, 12, 13, 14, 31,
         32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 15, 17, 44, 53, 54, 67,
         68, 18, 69, 72, 63, 64, 46, 47, 48, 49, 50, 51, 16, 52, 55, 73, 121,
         122, 87, 88, 95, 96, 123,
@@ -92261,7 +92525,7 @@ var _ = _.lazy(() =>
     _(
       () => import(`./chunk~a14d6256c9.js`),
       __vite__mapDeps([
-        124, 1, 2, 26, 27, 28, 5, 6, 29, 30, 7, 8, 9, 10, 11, 12, 13, 14, 31,
+        124, 1, 2, 26, 27, 5, 6, 28, 29, 30, 7, 8, 9, 10, 11, 12, 13, 14, 31,
         32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 15, 17, 44, 45, 46, 47,
         48, 49, 50, 51, 16, 52, 53, 54, 55, 125, 78, 104, 105, 93, 106, 107,
         108, 83, 109, 110, 111, 94, 112, 84, 126, 127, 121, 122, 128, 68, 18,
@@ -92305,7 +92569,7 @@ var _ = _.lazy(() =>
     _(
       () => import(`./chunk~ef6e72cfc2.js`),
       __vite__mapDeps([
-        138, 1, 2, 43, 139, 28, 3, 31, 68, 27, 15, 18, 17, 140, 107, 108, 141,
+        138, 1, 2, 43, 139, 3, 30, 31, 68, 27, 15, 18, 17, 140, 107, 108, 141,
         142,
       ]),
       import.meta.url,
@@ -92315,7 +92579,7 @@ var _ = _.lazy(() =>
     _(
       () => import(`./chunk~a5ef2be4d8.js`),
       __vite__mapDeps([
-        143, 1, 2, 139, 28, 3, 31, 68, 27, 15, 18, 17, 140, 107, 108, 141, 144,
+        143, 1, 2, 139, 3, 30, 31, 68, 27, 15, 18, 17, 140, 107, 108, 141, 144,
       ]),
       import.meta.url,
     ),
@@ -92375,7 +92639,7 @@ var _ = _.lazy(() =>
       () => import(`./chunk~7dfa3522ea.js`),
       __vite__mapDeps([
         158, 2, 1, 4, 3, 159, 47, 48, 5, 6, 160, 65, 59, 60, 79, 66, 80, 81, 27,
-        161, 162, 29, 30, 163, 33, 34, 35, 164, 165, 166,
+        161, 162, 28, 29, 163, 33, 34, 35, 164, 165, 166,
       ]),
       import.meta.url,
     ),
@@ -92392,7 +92656,7 @@ var _ = _.lazy(() =>
       () => import(`./chunk~84da070c72.js`),
       __vite__mapDeps([
         168, 2, 1, 4, 3, 159, 47, 48, 5, 6, 160, 65, 59, 60, 79, 66, 80, 81, 27,
-        161, 162, 29, 30, 163, 33, 34, 35, 164,
+        161, 162, 28, 29, 163, 33, 34, 35, 164,
       ]),
       import.meta.url,
     ),
@@ -92415,7 +92679,7 @@ var _ = _.lazy(() =>
             UGCBanDialogOnGlobalVariable: _,
           };
         },
-        __vite__mapDeps([170, 1, 2, 61, 62, 65, 59, 60, 162, 29, 30, 163, 171]),
+        __vite__mapDeps([170, 1, 2, 61, 62, 65, 59, 60, 162, 28, 29, 163, 171]),
         import.meta.url,
       )
     ).UGCBanDialogOnGlobalVariable,

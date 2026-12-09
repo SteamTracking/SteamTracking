@@ -3,12 +3,12 @@
 /* Third-party software licenses can be found at licenses.txt */
 import { o as e } from "./chunk~f025431ab0.js";
 import {
-  M as t,
-  R as n,
-  V as r,
-  _t as i,
+  B as t,
+  M as n,
+  U as r,
+  V as i,
   k as a,
-  z as o,
+  yt as o,
 } from "./chunk~01cfc309bf.js";
 import { t as s } from "./chunk~3f4314f3b4.js";
 import {
@@ -20,34 +20,34 @@ import {
   u as d,
 } from "./chunk~95ecbf576c.js";
 import {
+  $h as ne,
   Ah as f,
   Ap as p,
   Cf as m,
   Cp as h,
   Df as g,
-  Dh as _,
-  Eh as v,
-  Ih as y,
-  Jf as ne,
-  Lf as b,
-  Mh as x,
-  Nh as S,
-  Oh as C,
-  Qd as w,
-  Rf as re,
-  Uh as ie,
-  Xd as ae,
-  Xf as oe,
-  Zh as se,
-  _h as ce,
-  jh as T,
-  kh as E,
-  kp as D,
-  od as O,
-  oh as k,
-  rh as A,
-  vh as j,
+  Fh as _,
+  Gh as v,
+  Jf as re,
+  Lf as ie,
+  Mh as y,
+  Nh as b,
+  Oh as x,
+  Ph as S,
+  Qd as C,
+  Rf as ae,
+  Rh as w,
+  Xd as oe,
+  Xf as se,
+  ah as T,
+  bh as E,
+  ch as D,
+  jh as O,
+  kh as k,
+  kp as A,
+  od as j,
   wf as M,
+  yh as ce,
   zf as le,
 } from "./main.js";
 function ue(e) {
@@ -58,7 +58,7 @@ function ue(e) {
   return e;
 }
 var N = e(a());
-(D.CHAT_BASE_URL + ``, D.CHAT_BASE_URL + ``);
+(A.CHAT_BASE_URL + ``, A.CHAT_BASE_URL + ``);
 var P = class {
   bValid = !1;
   stream = { 0: `#Broadcast_EnglishMain` };
@@ -71,7 +71,7 @@ var P = class {
   offlineImage = ``;
   gidEvent = ``;
   constructor(e) {
-    (n(this), this.init(e));
+    (t(this), this.init(e));
   }
   init(e) {
     ((this.bValid = e.bValid),
@@ -86,16 +86,16 @@ var P = class {
       (this.gidEvent = e.gidEvent ?? ``));
   }
 };
-(g([o], P.prototype, `bValid`, void 0),
-  g([o], P.prototype, `stream`, void 0),
-  g([o], P.prototype, `name`, void 0),
-  g([o], P.prototype, `appName`, void 0),
-  g([o], P.prototype, `appID`, void 0),
-  g([o], P.prototype, `link`, void 0),
-  g([o], P.prototype, `linkName`, void 0),
-  g([o], P.prototype, `tabIcon`, void 0),
-  g([o], P.prototype, `offlineImage`, void 0),
-  g([o], P.prototype, `gidEvent`, void 0));
+(g([i], P.prototype, `bValid`, void 0),
+  g([i], P.prototype, `stream`, void 0),
+  g([i], P.prototype, `name`, void 0),
+  g([i], P.prototype, `appName`, void 0),
+  g([i], P.prototype, `appID`, void 0),
+  g([i], P.prototype, `link`, void 0),
+  g([i], P.prototype, `linkName`, void 0),
+  g([i], P.prototype, `tabIcon`, void 0),
+  g([i], P.prototype, `offlineImage`, void 0),
+  g([i], P.prototype, `gidEvent`, void 0));
 var F = new P({
     bValid: !1,
     stream: { 0: `#Broadcast_EnglishMain` },
@@ -288,7 +288,7 @@ var L = class extends Error {},
     m_schCaptureDisplayStatsTrigger = new m();
     m_stats = new te();
     constructor(e) {
-      (n(this), (this.m_elVideo = e));
+      (t(this), (this.m_elVideo = e));
     }
     async PlayMPD(e, t, n) {}
     async PlayWebRTC(e, t, n, r, i) {
@@ -335,7 +335,7 @@ var L = class extends Error {},
               t.append(`candidate`, e.candidate.candidate),
               N.default
                 .post(
-                  `${D.CHAT_BASE_URL}broadcast/addbroadcastwebrtccandidate`,
+                  `${A.CHAT_BASE_URL}broadcast/addbroadcastwebrtccandidate`,
                   t,
                 )
                 .then((e) => {
@@ -367,7 +367,7 @@ var L = class extends Error {},
             e.append(`answer`, o.localDescription?.sdp ?? ``));
           try {
             await N.default
-              .post(`${D.CHAT_BASE_URL}broadcast/setbroadcastwebrtcanswer`, e)
+              .post(`${A.CHAT_BASE_URL}broadcast/setbroadcastwebrtcanswer`, e)
               .then((e) => {
                 let t = e.data;
                 if (!(t.success && t.success == 1))
@@ -395,7 +395,7 @@ var L = class extends Error {},
         ));
       try {
         await N.default
-          .post(`${D.CHAT_BASE_URL}broadcast/getbroadcastwebrtccandidates`, e)
+          .post(`${A.CHAT_BASE_URL}broadcast/getbroadcastwebrtccandidates`, e)
           .then((e) => {
             let t = e.data,
               n = t.data,
@@ -503,7 +503,7 @@ var L = class extends Error {},
       this.m_elVideo.muted = e;
     }
     SetVolume(e) {
-      ((e = A(e, 0, 1)), (this.m_elVideo.volume = e));
+      ((e = T(e, 0, 1)), (this.m_elVideo.volume = e));
     }
     GetVolume() {
       return this.m_elVideo.volume;
@@ -553,16 +553,16 @@ var L = class extends Error {},
       return !1;
     }
   };
-(g([y], z.prototype, `PlayWebRTC`, null),
-  g([t.bound], z.prototype, `CaptureStatsForDisplay`, null),
-  g([y], z.prototype, `OnVideoPause`, null),
-  g([y], z.prototype, `OnVideoResize`, null));
-var B = e(i(), 1),
+(g([w], z.prototype, `PlayWebRTC`, null),
+  g([n.bound], z.prototype, `CaptureStatsForDisplay`, null),
+  g([w], z.prototype, `OnVideoPause`, null),
+  g([w], z.prototype, `OnVideoResize`, null));
+var B = e(o(), 1),
   he = class e extends B.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.video_id || v(e.M()),
+        e.prototype.video_id || x(e.M()),
         B.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
@@ -572,24 +572,24 @@ var B = e(i(), 1),
         (e.sm_m ||= {
           proto: e,
           fields: {
-            video_id: { n: 1, br: E.readUint64String, bw: S.writeUint64String },
-            client_cellid: { n: 2, br: E.readUint32, bw: S.writeUint32 },
+            video_id: { n: 1, br: O.readUint64String, bw: _.writeUint64String },
+            client_cellid: { n: 2, br: O.readUint32, bw: _.writeUint32 },
           },
         }),
         e.sm_m
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= f(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= y(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return x(e.M(), t, n);
+      return S(e.M(), t, n);
     }
     static fromObject(t) {
-      return C(e.M(), t);
+      return f(e.M(), t);
     }
     static deserializeBinary(t) {
       let n = new B.BinaryReader(t),
@@ -597,14 +597,14 @@ var B = e(i(), 1),
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return _(e.MBF(), t, n);
+      return k(e.MBF(), t, n);
     }
     serializeBinary() {
       var t = new B.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      T(e.M(), t, n);
+      b(e.M(), t, n);
     }
     serializeBase64String() {
       var t = new B.BinaryWriter();
@@ -618,7 +618,7 @@ var B = e(i(), 1),
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.video_id || v(e.M()),
+        e.prototype.video_id || x(e.M()),
         B.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
@@ -628,24 +628,24 @@ var B = e(i(), 1),
         (e.sm_m ||= {
           proto: e,
           fields: {
-            video_id: { n: 1, br: E.readUint64String, bw: S.writeUint64String },
-            video_url: { n: 2, br: E.readString, bw: S.writeString },
+            video_id: { n: 1, br: O.readUint64String, bw: _.writeUint64String },
+            video_url: { n: 2, br: O.readString, bw: _.writeString },
           },
         }),
         e.sm_m
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= f(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= y(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return x(e.M(), t, n);
+      return S(e.M(), t, n);
     }
     static fromObject(t) {
-      return C(e.M(), t);
+      return f(e.M(), t);
     }
     static deserializeBinary(t) {
       let n = new B.BinaryReader(t),
@@ -653,14 +653,14 @@ var B = e(i(), 1),
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return _(e.MBF(), t, n);
+      return k(e.MBF(), t, n);
     }
     serializeBinary() {
       var t = new B.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      T(e.M(), t, n);
+      b(e.M(), t, n);
     }
     serializeBase64String() {
       var t = new B.BinaryWriter();
@@ -670,11 +670,11 @@ var B = e(i(), 1),
       return `CVideo_ClientGetVideoURL_Response`;
     }
   },
-  V = class e extends B.Message {
+  _e = class e extends B.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.encryption_key || v(e.M()),
+        e.prototype.encryption_key || x(e.M()),
         B.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
@@ -684,23 +684,23 @@ var B = e(i(), 1),
         (e.sm_m ||= {
           proto: e,
           fields: {
-            encryption_key: { n: 1, br: E.readBytes, bw: S.writeBytes },
+            encryption_key: { n: 1, br: O.readBytes, bw: _.writeBytes },
           },
         }),
         e.sm_m
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= f(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= y(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return x(e.M(), t, n);
+      return S(e.M(), t, n);
     }
     static fromObject(t) {
-      return C(e.M(), t);
+      return f(e.M(), t);
     }
     static deserializeBinary(t) {
       let n = new B.BinaryReader(t),
@@ -708,14 +708,14 @@ var B = e(i(), 1),
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return _(e.MBF(), t, n);
+      return k(e.MBF(), t, n);
     }
     serializeBinary() {
       var t = new B.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      T(e.M(), t, n);
+      b(e.M(), t, n);
     }
     serializeBase64String() {
       var t = new B.BinaryWriter();
@@ -725,11 +725,11 @@ var B = e(i(), 1),
       return `CVideo_UnlockedH264_Notification`;
     }
   },
-  _e = class e extends B.Message {
+  ve = class e extends B.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.app_id || v(e.M()),
+        e.prototype.app_id || x(e.M()),
         B.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
@@ -739,24 +739,24 @@ var B = e(i(), 1),
         (e.sm_m ||= {
           proto: e,
           fields: {
-            app_id: { n: 1, br: E.readUint32, bw: S.writeUint32 },
-            client_cellid: { n: 2, br: E.readUint32, bw: S.writeUint32 },
+            app_id: { n: 1, br: O.readUint32, bw: _.writeUint32 },
+            client_cellid: { n: 2, br: O.readUint32, bw: _.writeUint32 },
           },
         }),
         e.sm_m
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= f(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= y(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return x(e.M(), t, n);
+      return S(e.M(), t, n);
     }
     static fromObject(t) {
-      return C(e.M(), t);
+      return f(e.M(), t);
     }
     static deserializeBinary(t) {
       let n = new B.BinaryReader(t),
@@ -764,14 +764,14 @@ var B = e(i(), 1),
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return _(e.MBF(), t, n);
+      return k(e.MBF(), t, n);
     }
     serializeBinary() {
       var t = new B.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      T(e.M(), t, n);
+      b(e.M(), t, n);
     }
     serializeBase64String() {
       var t = new B.BinaryWriter();
@@ -781,11 +781,11 @@ var B = e(i(), 1),
       return `CFovasVideo_ClientGetOPFSettings_Request`;
     }
   },
-  ve = class e extends B.Message {
+  ye = class e extends B.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.app_id || v(e.M()),
+        e.prototype.app_id || x(e.M()),
         B.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
@@ -795,24 +795,24 @@ var B = e(i(), 1),
         (e.sm_m ||= {
           proto: e,
           fields: {
-            app_id: { n: 1, br: E.readUint32, bw: S.writeUint32 },
-            opf_settings: { n: 2, br: E.readString, bw: S.writeString },
+            app_id: { n: 1, br: O.readUint32, bw: _.writeUint32 },
+            opf_settings: { n: 2, br: O.readString, bw: _.writeString },
           },
         }),
         e.sm_m
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= f(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= y(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return x(e.M(), t, n);
+      return S(e.M(), t, n);
     }
     static fromObject(t) {
-      return C(e.M(), t);
+      return f(e.M(), t);
     }
     static deserializeBinary(t) {
       let n = new B.BinaryReader(t),
@@ -820,14 +820,14 @@ var B = e(i(), 1),
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return _(e.MBF(), t, n);
+      return k(e.MBF(), t, n);
     }
     serializeBinary() {
       var t = new B.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      T(e.M(), t, n);
+      b(e.M(), t, n);
     }
     serializeBase64String() {
       var t = new B.BinaryWriter();
@@ -837,11 +837,11 @@ var B = e(i(), 1),
       return `CFovasVideo_ClientGetOPFSettings_Response`;
     }
   },
-  H = class e extends B.Message {
+  V = class e extends B.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.app_id || v(e.M()),
+        e.prototype.app_id || x(e.M()),
         B.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
@@ -851,51 +851,51 @@ var B = e(i(), 1),
         (e.sm_m ||= {
           proto: e,
           fields: {
-            app_id: { n: 1, br: E.readUint32, bw: S.writeUint32 },
+            app_id: { n: 1, br: O.readUint32, bw: _.writeUint32 },
             playback_position_in_seconds: {
               n: 2,
-              br: E.readUint32,
-              bw: S.writeUint32,
+              br: O.readUint32,
+              bw: _.writeUint32,
             },
             video_track_id: {
               n: 3,
-              br: E.readUint64String,
-              bw: S.writeUint64String,
+              br: O.readUint64String,
+              bw: _.writeUint64String,
             },
             audio_track_id: {
               n: 4,
-              br: E.readUint64String,
-              bw: S.writeUint64String,
+              br: O.readUint64String,
+              bw: _.writeUint64String,
             },
             timedtext_track_id: {
               n: 5,
-              br: E.readUint64String,
-              bw: S.writeUint64String,
+              br: O.readUint64String,
+              bw: _.writeUint64String,
             },
-            last_modified: { n: 6, br: E.readUint32, bw: S.writeUint32 },
+            last_modified: { n: 6, br: O.readUint32, bw: _.writeUint32 },
             hide_from_watch_history: {
               n: 7,
               d: !1,
-              br: E.readBool,
-              bw: S.writeBool,
+              br: O.readBool,
+              bw: _.writeBool,
             },
-            hide_from_library: { n: 8, d: !1, br: E.readBool, bw: S.writeBool },
+            hide_from_library: { n: 8, d: !1, br: O.readBool, bw: _.writeBool },
           },
         }),
         e.sm_m
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= f(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= y(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return x(e.M(), t, n);
+      return S(e.M(), t, n);
     }
     static fromObject(t) {
-      return C(e.M(), t);
+      return f(e.M(), t);
     }
     static deserializeBinary(t) {
       let n = new B.BinaryReader(t),
@@ -903,14 +903,14 @@ var B = e(i(), 1),
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return _(e.MBF(), t, n);
+      return k(e.MBF(), t, n);
     }
     serializeBinary() {
       var t = new B.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      T(e.M(), t, n);
+      b(e.M(), t, n);
     }
     serializeBase64String() {
       var t = new B.BinaryWriter();
@@ -920,11 +920,11 @@ var B = e(i(), 1),
       return `VideoBookmark`;
     }
   },
-  U = class e extends B.Message {
+  H = class e extends B.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.bookmarks || v(e.M()),
+        e.prototype.bookmarks || x(e.M()),
         B.Message.initialize(this, t, 0, -1, [1], null));
     }
     static sm_m;
@@ -933,22 +933,22 @@ var B = e(i(), 1),
       return (
         (e.sm_m ||= {
           proto: e,
-          fields: { bookmarks: { n: 1, c: H, r: !0, q: !0 } },
+          fields: { bookmarks: { n: 1, c: V, r: !0, q: !0 } },
         }),
         e.sm_m
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= f(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= y(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return x(e.M(), t, n);
+      return S(e.M(), t, n);
     }
     static fromObject(t) {
-      return C(e.M(), t);
+      return f(e.M(), t);
     }
     static deserializeBinary(t) {
       let n = new B.BinaryReader(t),
@@ -956,14 +956,14 @@ var B = e(i(), 1),
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return _(e.MBF(), t, n);
+      return k(e.MBF(), t, n);
     }
     serializeBinary() {
       var t = new B.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      T(e.M(), t, n);
+      b(e.M(), t, n);
     }
     serializeBase64String() {
       var t = new B.BinaryWriter();
@@ -973,11 +973,11 @@ var B = e(i(), 1),
       return `CVideo_SetVideoBookmark_Notification`;
     }
   },
-  ye = class e extends B.Message {
+  U = class e extends B.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.appids || v(e.M()),
+        e.prototype.appids || x(e.M()),
         B.Message.initialize(this, t, 0, -1, [1], null));
     }
     static sm_m;
@@ -991,27 +991,27 @@ var B = e(i(), 1),
               n: 1,
               r: !0,
               q: !0,
-              br: E.readUint32,
-              pbr: E.readPackedUint32,
-              bw: S.writeRepeatedUint32,
+              br: O.readUint32,
+              pbr: O.readPackedUint32,
+              bw: _.writeRepeatedUint32,
             },
-            updated_since: { n: 2, br: E.readUint32, bw: S.writeUint32 },
+            updated_since: { n: 2, br: O.readUint32, bw: _.writeUint32 },
           },
         }),
         e.sm_m
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= f(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= y(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return x(e.M(), t, n);
+      return S(e.M(), t, n);
     }
     static fromObject(t) {
-      return C(e.M(), t);
+      return f(e.M(), t);
     }
     static deserializeBinary(t) {
       let n = new B.BinaryReader(t),
@@ -1019,14 +1019,14 @@ var B = e(i(), 1),
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return _(e.MBF(), t, n);
+      return k(e.MBF(), t, n);
     }
     serializeBinary() {
       var t = new B.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      T(e.M(), t, n);
+      b(e.M(), t, n);
     }
     serializeBase64String() {
       var t = new B.BinaryWriter();
@@ -1040,7 +1040,7 @@ var B = e(i(), 1),
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.bookmarks || v(e.M()),
+        e.prototype.bookmarks || x(e.M()),
         B.Message.initialize(this, t, 0, -1, [1], null));
     }
     static sm_m;
@@ -1049,22 +1049,22 @@ var B = e(i(), 1),
       return (
         (e.sm_m ||= {
           proto: e,
-          fields: { bookmarks: { n: 1, c: H, r: !0, q: !0 } },
+          fields: { bookmarks: { n: 1, c: V, r: !0, q: !0 } },
         }),
         e.sm_m
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= f(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= y(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return x(e.M(), t, n);
+      return S(e.M(), t, n);
     }
     static fromObject(t) {
-      return C(e.M(), t);
+      return f(e.M(), t);
     }
     static deserializeBinary(t) {
       let n = new B.BinaryReader(t),
@@ -1072,14 +1072,14 @@ var B = e(i(), 1),
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return _(e.MBF(), t, n);
+      return k(e.MBF(), t, n);
     }
     serializeBinary() {
       var t = new B.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      T(e.M(), t, n);
+      b(e.M(), t, n);
     }
     serializeBase64String() {
       var t = new B.BinaryWriter();
@@ -1092,20 +1092,20 @@ var B = e(i(), 1),
   W;
 (function (e) {
   function t(e, t, n) {
-    return e.SendMsg(`Video.ClientGetVideoURL#1`, j(he, t, n), ge, {
+    return e.SendMsg(`Video.ClientGetVideoURL#1`, E(he, t, n), ge, {
       ePrivilege: 1,
     });
   }
   e.ClientGetVideoURL = t;
   function n(e, t) {
-    return e.SendNotification(`Video.SetVideoBookmark#1`, j(U, t), {
+    return e.SendNotification(`Video.SetVideoBookmark#1`, E(H, t), {
       ePrivilege: 1,
       rgBrowserAPISites: [`all`],
     });
   }
   e.SetVideoBookmark = n;
   function r(e, t, n) {
-    return e.SendMsg(`Video.GetVideoBookmarks#1`, j(ye, t, n), be, {
+    return e.SendMsg(`Video.GetVideoBookmarks#1`, E(U, t, n), be, {
       ePrivilege: 1,
     });
   }
@@ -1115,13 +1115,13 @@ var xe;
 (function (e) {
   e.NotifyUnlockedH264Handler = {
     name: `VideoClient.NotifyUnlockedH264#1`,
-    request: V,
+    request: _e,
   };
 })((xe ||= {}));
 var Se;
 (function (e) {
   function t(e, t, n) {
-    return e.SendMsg(`FovasVideo.ClientGetOPFSettings#1`, j(_e, t, n), ve, {
+    return e.SendMsg(`FovasVideo.ClientGetOPFSettings#1`, E(ve, t, n), ye, {
       ePrivilege: 1,
     });
   }
@@ -1133,7 +1133,7 @@ var G = class e {
     m_mapBookmarks = new Map();
     SetBookmarkForApp(e, t) {
       this.ValidateBookmarkData(t)
-        ? this.m_mapBookmarks.set(e, H.fromObject(t))
+        ? this.m_mapBookmarks.set(e, V.fromObject(t))
         : this.InitializeBookmarkForApp(e);
     }
     ValidateBookmarkData(e) {
@@ -1155,7 +1155,7 @@ var G = class e {
           hide_from_watch_history: !1,
           hide_from_library: !1,
         };
-        this.m_mapBookmarks.set(e, new H(t));
+        this.m_mapBookmarks.set(e, new V(t));
       }
     }
     GetBookmarkPlayTimeInSeconds(e) {
@@ -1174,7 +1174,7 @@ var G = class e {
         );
         return;
       }
-      let a = ce.Init(U),
+      let a = ce.Init(H),
         o = this.m_mapBookmarks.get(e);
       if (o) {
         let s = !1;
@@ -1201,10 +1201,10 @@ var G = class e {
     }
     Init() {
       if (!p.logged_in) return;
-      let e = re();
+      let e = ae();
       this.m_transport = e
         ? e.GetServiceTransport()
-        : le(new ne(D.WEBAPI_BASE_URL)).GetServiceTransport();
+        : le(new re(A.WEBAPI_BASE_URL)).GetServiceTransport();
     }
   },
   Ce = class {
@@ -1248,7 +1248,7 @@ async function De(e, t, n) {
     r.append(`broadcastid`, t),
     r.append(`viewertoken`, n));
   try {
-    await N.default.post(D.CHAT_BASE_URL + `broadcast/stopwatching`, r);
+    await N.default.post(A.CHAT_BASE_URL + `broadcast/stopwatching`, r);
   } catch {}
 }
 var q = class {
@@ -1265,20 +1265,20 @@ var q = class {
           (this.m_video = t),
           (this.m_rtUnlockTime = Date.now()),
           this.m_schUnlockTimeout.Schedule(100, () => this.CheckUnlockState()))
-        : e.SetState(4, w(`#BroadcastWatch_MinBrowser`));
+        : e.SetState(4, C(`#BroadcastWatch_MinBrowser`));
     }
     BCanUnlockH264() {
-      return O(`RemotePlay.UnlockH264`)
+      return j(`RemotePlay.UnlockH264`)
         ? (console.log(`Client supports direct H.264 unlock`), !0)
-        : O(`BrowserView.PostMessageToParent`)
+        : j(`BrowserView.PostMessageToParent`)
           ? (console.log(`Client supports browserview H.264 unlock`), !0)
           : (console.log(`Client does not support H.264 unlock`), !1);
     }
     RequestUnlockH264() {
-      O(`RemotePlay.UnlockH264`)
+      j(`RemotePlay.UnlockH264`)
         ? (console.log(`Requesting direct H.264 unlock`),
           SteamClient.RemotePlay.UnlockH264())
-        : O(`BrowserView.PostMessageToParent`)
+        : j(`BrowserView.PostMessageToParent`)
           ? (console.log(`Requesting browserview unlock`),
             SteamClient.BrowserView.PostMessageToParent(
               `UnlockH264Request`,
@@ -1296,7 +1296,7 @@ var q = class {
             ? (console.log(
                 `Unlocking H.264 timed out (Steam client or servers offline?)`,
               ),
-              this.m_broadcast.SetState(4, w(`#BroadcastWatch_MinBrowser`)))
+              this.m_broadcast.SetState(4, C(`#BroadcastWatch_MinBrowser`)))
             : this.m_schUnlockTimeout.Schedule(100, () =>
                 this.CheckUnlockState(),
               ));
@@ -1304,7 +1304,7 @@ var q = class {
   },
   J = class {
     constructor() {
-      n(this);
+      t(this);
     }
     m_steamIDBroadcast = ``;
     m_ulBroadcastID = ``;
@@ -1323,10 +1323,10 @@ var q = class {
         e == 4 && console.log(this.m_strStateDescription));
     }
   };
-(g([o], J.prototype, `m_ulBroadcastID`, void 0),
-  g([o], J.prototype, `m_eWatchState`, void 0),
-  g([o], J.prototype, `m_strStateDescription`, void 0),
-  g([t], J.prototype, `SetState`, null));
+(g([i], J.prototype, `m_ulBroadcastID`, void 0),
+  g([i], J.prototype, `m_eWatchState`, void 0),
+  g([i], J.prototype, `m_strStateDescription`, void 0),
+  g([n], J.prototype, `SetState`, null));
 var Y = class {
   m_steamIDBroadcast = ``;
   m_bInitialized = !1;
@@ -1340,20 +1340,20 @@ var Y = class {
   m_schUpdateTimeout = new m();
   m_nRefCount = 0;
   constructor(e) {
-    (n(this), (this.m_steamIDBroadcast = e));
+    (t(this), (this.m_steamIDBroadcast = e));
   }
 };
-(g([o], Y.prototype, `m_bInitialized`, void 0),
-  g([o], Y.prototype, `m_strTitle`, void 0),
-  g([o], Y.prototype, `m_strAppId`, void 0),
-  g([o], Y.prototype, `m_nAppID`, void 0),
-  g([o], Y.prototype, `m_strAppTitle`, void 0),
-  g([o], Y.prototype, `m_strThumbnailUrl`, void 0),
-  g([o], Y.prototype, `m_nViewerCount`, void 0),
-  g([o], Y.prototype, `m_bIsOnline`, void 0));
+(g([i], Y.prototype, `m_bInitialized`, void 0),
+  g([i], Y.prototype, `m_strTitle`, void 0),
+  g([i], Y.prototype, `m_strAppId`, void 0),
+  g([i], Y.prototype, `m_nAppID`, void 0),
+  g([i], Y.prototype, `m_strAppTitle`, void 0),
+  g([i], Y.prototype, `m_strThumbnailUrl`, void 0),
+  g([i], Y.prototype, `m_nViewerCount`, void 0),
+  g([i], Y.prototype, `m_bIsOnline`, void 0));
 var X = class {
   constructor() {
-    n(this);
+    t(this);
   }
   m_eWatchState = 0;
   m_strStateDescription = ``;
@@ -1364,9 +1364,9 @@ var X = class {
       e == 4 && console.log(this.m_strStateDescription));
   }
 };
-(g([o], X.prototype, `m_eWatchState`, void 0),
-  g([o], X.prototype, `m_strStateDescription`, void 0),
-  g([t], X.prototype, `SetState`, null));
+(g([i], X.prototype, `m_eWatchState`, void 0),
+  g([i], X.prototype, `m_strStateDescription`, void 0),
+  g([n], X.prototype, `SetState`, null));
 var Oe = class extends X {
     m_clipID;
     m_data;
@@ -1384,7 +1384,7 @@ var Oe = class extends X {
     m_schSaveSettings = new m();
     m_broadcastInfos = {};
     constructor() {
-      (n(this), this.LoadBroadcastSettings());
+      (t(this), this.LoadBroadcastSettings());
     }
     GetBroadcastState(e) {
       if (e.IsBroadcastClip()) {
@@ -1495,7 +1495,7 @@ var Oe = class extends X {
         n &&
           (n.m_ulBroadcastID &&
             De(t, n.m_ulBroadcastID, this.m_broadcastSettings.ulViewerToken),
-          ie(n.m_rgVideos, (t) => t == e),
+          v(n.m_rgVideos, (t) => t == e),
           this.RemoveBroadcastIfUnused(n)));
     }
     StartInfo(e) {
@@ -1513,7 +1513,7 @@ var Oe = class extends X {
     GetOrCreateBroadcastInfo(e) {
       if (!e) return new Y(``);
       if (!this.m_broadcastInfos[e]) {
-        let t = o(new Y(e));
+        let t = i(new Y(e));
         this.m_broadcastInfos[e] = t;
       }
       return this.m_broadcastInfos[e];
@@ -1581,7 +1581,7 @@ var Oe = class extends X {
       };
       try {
         let t = await N.default.get(
-          `${D.CHAT_BASE_URL}broadcast/getbroadcastinfo/`,
+          `${A.CHAT_BASE_URL}broadcast/getbroadcastinfo/`,
           { params: i },
         );
         if (!t || !t.data || !t.data.success || t.data.success != 1) {
@@ -1631,15 +1631,15 @@ var Oe = class extends X {
         i = null;
       try {
         i = await N.default.get(
-          D.CHAT_BASE_URL + `broadcast/getbroadcastmpd/`,
+          A.CHAT_BASE_URL + `broadcast/getbroadcastmpd/`,
           { params: r, withCredentials: !0 },
         );
       } catch (e) {
-        let t = b(e);
+        let t = ie(e);
         console.error(`Failed to get broadcast manifest!` + t.strErrorMsg, t);
       }
       if (!i || i.status != 200) {
-        e.SetState(4, w(`#BroadcastWatch_RequestFailed`));
+        e.SetState(4, C(`#BroadcastWatch_RequestFailed`));
         return;
       }
       let a = i.data;
@@ -1660,10 +1660,10 @@ var Oe = class extends X {
             );
           }, Math.random() * 3e4));
       else if (o == `waiting`) {
-        e.SetState(2, w(`#BroadcastWatch_WaitingForResponse`));
+        e.SetState(2, C(`#BroadcastWatch_WaitingForResponse`));
         let r = Date.now() - n;
         if (r > 6e4) {
-          e.SetState(4, w(`#BroadcastWatch_NotAvailable`));
+          e.SetState(4, C(`#BroadcastWatch_NotAvailable`));
           return;
         }
         let i = r > 3e4 ? a.retry : 5e3;
@@ -1672,37 +1672,37 @@ var Oe = class extends X {
         );
       } else
         o == `waiting_for_start`
-          ? (e.SetState(2, w(`#BroadcastWatch_WaitingForStart`)),
+          ? (e.SetState(2, C(`#BroadcastWatch_WaitingForStart`)),
             e.m_schManifestTimeout.Schedule(a.retry, () =>
               this.GetBroadcastManifest(e, t, n),
             ))
           : o == `waiting_for_reconnect`
-            ? (e.SetState(2, w(`#BroadcastWatch_WaitingForReconnect`)),
+            ? (e.SetState(2, C(`#BroadcastWatch_WaitingForReconnect`)),
               e.m_schManifestTimeout.Schedule(a.retry, () =>
                 this.GetBroadcastManifest(e, t, n),
               ))
             : o == `end`
-              ? e.SetState(4, w(`#BroadcastWatch_NotAvailable`))
+              ? e.SetState(4, C(`#BroadcastWatch_NotAvailable`))
               : o == `too_many_broadcasts`
-                ? e.SetState(4, w(`#BroadcastWatch_TooManyBroadcasts`))
+                ? e.SetState(4, C(`#BroadcastWatch_TooManyBroadcasts`))
                 : o == `system_not_supported`
-                  ? e.SetState(4, w(`#BroadcastWatch_SystemNotSupported`))
+                  ? e.SetState(4, C(`#BroadcastWatch_SystemNotSupported`))
                   : o == `user_restricted`
-                    ? e.SetState(4, w(`#BroadcastWatch_UserRestricted`))
+                    ? e.SetState(4, C(`#BroadcastWatch_UserRestricted`))
                     : o == `poor_upload_quality`
-                      ? e.SetState(4, w(`#BroadcastWatch_PoorUploadQuality`))
+                      ? e.SetState(4, C(`#BroadcastWatch_PoorUploadQuality`))
                       : o == `request_failed`
-                        ? e.SetState(4, w(`#BroadcastWatch_RequestFailed`))
+                        ? e.SetState(4, C(`#BroadcastWatch_RequestFailed`))
                         : o == `too_many_viewers`
-                          ? e.SetState(4, w(`#BroadcastWatch_TooManyViewers`))
-                          : e.SetState(4, w(`#BroadcastWatch_NotAvailable`));
+                          ? e.SetState(4, C(`#BroadcastWatch_TooManyViewers`))
+                          : e.SetState(4, C(`#BroadcastWatch_NotAvailable`));
     }
     async GetClipManifest(e, t) {
       e.SetState(2, ``);
       let n = { clipid: e.m_clipID, watchlocation: t, sessionid: h() },
         r = null;
       try {
-        r = await N.default.get(D.CHAT_BASE_URL + `broadcast/getclipdetails`, {
+        r = await N.default.get(A.CHAT_BASE_URL + `broadcast/getclipdetails`, {
           params: n,
           withCredentials: !0,
         });
@@ -1710,17 +1710,17 @@ var Oe = class extends X {
         (console.error(e), console.log(`Failed to get clip manifest!`));
       }
       if (!r || r.status != 200) {
-        e.SetState(4, w(`#BroadcastWatch_RequestFailed`));
+        e.SetState(4, C(`#BroadcastWatch_RequestFailed`));
         return;
       }
       let i = r.data;
       i.success == 1
         ? (e.SetState(3), (e.m_data = i), this.LoadClip(e))
-        : e.SetState(4, w(`#BroadcastWatch_RequestFailed`));
+        : e.SetState(4, C(`#BroadcastWatch_RequestFailed`));
     }
     async GetVODManifest(e, t) {
       e.SetState(2, ``);
-      let n = await oe.fetchQuery(s(e.m_nAppIDVOD)).catch((t) => {
+      let n = await se.fetchQuery(s(e.m_nAppIDVOD)).catch((t) => {
         console.error(
           `BroadcastWatchStore:GetVODManifest: Failed to load VOD ` +
             e.m_nAppIDVOD,
@@ -1734,14 +1734,14 @@ var Oe = class extends X {
           e.SetState(3),
           (e.m_manifestURL = n.video_url),
           this.LoadVOD(e))
-        : e.SetState(4, w(`#BroadcastWatch_RequestFailed`));
+        : e.SetState(4, C(`#BroadcastWatch_RequestFailed`));
     }
     async HeartbeatBroadcast(e) {
       let t = new FormData();
       (t.append(`steamid`, e.m_steamIDBroadcast),
         t.append(`broadcastid`, e.m_ulBroadcastID),
         t.append(`viewertoken`, this.m_broadcastSettings.ulViewerToken),
-        N.default.post(D.CHAT_BASE_URL + `broadcast/heartbeat/`, t),
+        N.default.post(A.CHAT_BASE_URL + `broadcast/heartbeat/`, t),
         e.m_schHeartbeatTimeout.Schedule(
           e.m_data.heartbeat_interval * 1e3,
           () => this.HeartbeatBroadcast(e),
@@ -1790,7 +1790,7 @@ var Oe = class extends X {
       Object.assign(this.m_broadcastSettings, t);
       let n = this.m_broadcastSettings;
       ((n.bMuted = !!n.bMuted),
-        (n.nVolume = A(n.nVolume, 0, 1)),
+        (n.nVolume = T(n.nVolume, 0, 1)),
         typeof n.ulViewerToken != `string` && (n.ulViewerToken = `0`));
     }
     SaveBroadcastSettings() {
@@ -1820,7 +1820,7 @@ var Oe = class extends X {
         this.SaveBroadcastSettings());
     }
   };
-g([o], Z.prototype, `m_mapBroadcasts`, void 0);
+g([i], Z.prototype, `m_mapBroadcasts`, void 0);
 var Ae = (function (e) {
     return (
       (e[(e.Timeline = 1)] = `Timeline`), (e[(e.Minimap = 2)] = `Minimap`), e
@@ -1850,15 +1850,15 @@ var Ae = (function (e) {
     m_nVideoEndPos = 0;
     m_editorStartTime = 0;
     m_editorEndTime = 0;
-    m_rgMarkers = o.array();
-    m_rgSegments = o.array();
-    m_rgRegions = o.array();
+    m_rgMarkers = i.array();
+    m_rgSegments = i.array();
+    m_rgRegions = i.array();
     m_fnOnVideoEnd;
     m_videoEndingTimer;
-    constructor(e, t, r, i) {
-      (n(this),
+    constructor(e, n, r, i) {
+      (t(this),
         (this.m_elVideo = e),
-        (this.m_nVolume = t),
+        (this.m_nVolume = n),
         (this.m_bMuted = r),
         (this.m_eWatchLocation = i));
     }
@@ -1954,7 +1954,7 @@ var Ae = (function (e) {
       return null;
     }
     SetSubtitles(e) {
-      let t = e ? ae[e] : -1;
+      let t = e ? oe[e] : -1;
       this.m_player.SetSubtitles(t);
     }
     SetStartWithSubtitles(e) {
@@ -1970,7 +1970,7 @@ var Ae = (function (e) {
       this.m_fnOnVideoEnd = e;
     }
     InitPlayer() {
-      (se(!this.m_player, `Initialized twice?`),
+      (ne(!this.m_player, `Initialized twice?`),
         this.m_listeners.AddEventListener(
           this.m_elVideo,
           `playing`,
@@ -2257,7 +2257,7 @@ var Ae = (function (e) {
       return this.m_nTimelineDuration;
     }
     GetTimeAtMousePosition(e, t, n, r) {
-      let i = k(e, t.left, t.right, n, r);
+      let i = D(e, t.left, t.right, n, r);
       return Math.floor(i + 0.5);
     }
     GetPercentOffsetFromTime(e, t) {
@@ -2267,7 +2267,7 @@ var Ae = (function (e) {
         t == 1
           ? ((r = this.m_nVideoEndPos), (n = r - this.m_nTimelineDuration))
           : ((n = 0), (r = 0)),
-        k(e, n, r, 0, 100)
+        D(e, n, r, 0, 100)
       );
     }
     GetTimelineMarkers() {
@@ -2289,32 +2289,32 @@ var Ae = (function (e) {
       return this.m_rgSegments.length > 0;
     }
   };
-(g([o], Q.prototype, `m_player`, void 0),
-  g([o], Q.prototype, `m_bPaused`, void 0),
-  g([o], Q.prototype, `m_nPlaybackTime`, void 0),
-  g([o], Q.prototype, `m_bBuffering`, void 0),
-  g([o], Q.prototype, `m_bOnLiveEdge`, void 0),
-  g([o], Q.prototype, `m_nVolume`, void 0),
-  g([o], Q.prototype, `m_bMuted`, void 0),
-  g([o], Q.prototype, `m_bUserInputNeeded`, void 0),
-  g([o], Q.prototype, `m_bIsReplay`, void 0),
-  g([o], Q.prototype, `m_nTimelineDuration`, void 0),
-  g([o], Q.prototype, `m_nVideoStartPos`, void 0),
-  g([o], Q.prototype, `m_nVideoEndPos`, void 0),
-  g([o], Q.prototype, `m_editorStartTime`, void 0),
-  g([o], Q.prototype, `m_editorEndTime`, void 0),
-  g([t.bound], Q.prototype, `StartBroadcast`, null),
-  g([t.bound], Q.prototype, `StartClip`, null),
-  g([t.bound], Q.prototype, `StartVOD`, null),
-  g([y], Q.prototype, `OnVideoPlaying`, null),
-  g([y], Q.prototype, `OnVideoPause`, null),
-  g([t.bound], Q.prototype, `OnVideoTimeUpdate`, null),
-  g([y], Q.prototype, `OnVolumeUpdated`, null),
-  g([t.bound], Q.prototype, `OnGameDataUpdate`, null),
-  g([y], Q.prototype, `OnDownloadFailed`, null),
-  g([y], Q.prototype, `OnWebRTCRetry`, null),
-  g([y], Q.prototype, `OnWebRTCFailed`, null),
-  g([y], Q.prototype, `OnUserInputNeeded`, null));
+(g([i], Q.prototype, `m_player`, void 0),
+  g([i], Q.prototype, `m_bPaused`, void 0),
+  g([i], Q.prototype, `m_nPlaybackTime`, void 0),
+  g([i], Q.prototype, `m_bBuffering`, void 0),
+  g([i], Q.prototype, `m_bOnLiveEdge`, void 0),
+  g([i], Q.prototype, `m_nVolume`, void 0),
+  g([i], Q.prototype, `m_bMuted`, void 0),
+  g([i], Q.prototype, `m_bUserInputNeeded`, void 0),
+  g([i], Q.prototype, `m_bIsReplay`, void 0),
+  g([i], Q.prototype, `m_nTimelineDuration`, void 0),
+  g([i], Q.prototype, `m_nVideoStartPos`, void 0),
+  g([i], Q.prototype, `m_nVideoEndPos`, void 0),
+  g([i], Q.prototype, `m_editorStartTime`, void 0),
+  g([i], Q.prototype, `m_editorEndTime`, void 0),
+  g([n.bound], Q.prototype, `StartBroadcast`, null),
+  g([n.bound], Q.prototype, `StartClip`, null),
+  g([n.bound], Q.prototype, `StartVOD`, null),
+  g([w], Q.prototype, `OnVideoPlaying`, null),
+  g([w], Q.prototype, `OnVideoPause`, null),
+  g([n.bound], Q.prototype, `OnVideoTimeUpdate`, null),
+  g([w], Q.prototype, `OnVolumeUpdated`, null),
+  g([n.bound], Q.prototype, `OnGameDataUpdate`, null),
+  g([w], Q.prototype, `OnDownloadFailed`, null),
+  g([w], Q.prototype, `OnWebRTCRetry`, null),
+  g([w], Q.prototype, `OnWebRTCFailed`, null),
+  g([w], Q.prototype, `OnUserInputNeeded`, null));
 var $ = new Z();
 window.uiBroadcastWatchStore = $;
 export { F as a, de as i, Ee as n, ue as o, Ae as r, $ as t };

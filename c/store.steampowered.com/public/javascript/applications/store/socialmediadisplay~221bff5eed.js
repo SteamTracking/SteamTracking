@@ -128,6 +128,16 @@ function _(_) {
   });
 }
 function _(_) {
+  let { clanAccountID: _, items: _ } = _,
+    _ = _(_);
+  return _.length == 0
+    ? null
+    : (0, _.jsx)(_, {
+        _: `social_` + _,
+        rgSocialMedia: _,
+      });
+}
+function _(_) {
   let { strTitle: _, _: _, rgSocialMedia: _ } = _;
   return (0, _.jsxs)(_.Fragment, {
     children: [

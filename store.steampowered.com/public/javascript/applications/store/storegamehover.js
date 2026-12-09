@@ -5,12 +5,12 @@ import { o as e } from "./chunk~f025431ab0.js";
 import { It as t, dt as n } from "./chunk~01cfc309bf.js";
 import {
   Qt as r,
-  Xc as i,
-  bl as a,
-  dy as o,
-  od as s,
-  rl as c,
-  sx as l,
+  _l as i,
+  el as a,
+  ly as o,
+  qc as s,
+  rd as c,
+  rx as l,
 } from "./main.js";
 var u = e(t(), 1),
   d = n();
@@ -69,13 +69,13 @@ function p(e) {
 }
 function m(e) {
   let { id: t, strExtraParams: n, fnOnClickOverride: u, strOverrideURL: m } = e,
-    h = s(),
+    h = c(),
     g = r(),
-    _ = c(
+    _ = a(
       m ||
         (t && `creatorid` in t
-          ? i(`${l.STORE_BASE_URL}curator/${o(t).id}${n ? `?${n}` : ``}`, h, g)
-          : i(
+          ? s(`${l.STORE_BASE_URL}curator/${o(t).id}${n ? `?${n}` : ``}`, h, g)
+          : s(
               `${l.STORE_BASE_URL}${f(t)}/${o(t).id}${n ? `?${n}` : ``}`,
               h,
               g,
@@ -83,7 +83,7 @@ function m(e) {
     );
   return (0, d.jsx)(p, {
     ...e,
-    children: (0, d.jsx)(a, {
+    children: (0, d.jsx)(i, {
       className: e.className,
       href: u ? void 0 : _,
       target: l.IN_CLIENT || u ? void 0 : `_blank`,

@@ -134,12 +134,12 @@ import {
   _,
   _,
   _,
+  _,
 } from "./main.js";
 import { _ } from "./chunk~85f65a382b.js";
 import { _, _, _, _ } from "./chunk~65da1d3223.js";
 import { _ } from "./chunk~71ac6b59f3.js";
 import { _, _, _, _, _, _, _, _, _, _, _, _ } from "./chunk~915930a63a.js";
-import { _, _ } from "./chunk~a952f596c4.js";
 var _ = _(_()),
   _,
   _;
@@ -8086,6 +8086,41 @@ function _() {
     padding: _,
     scrollPadding: _,
   };
+}
+function _(_) {
+  return !!(_.metaKey || _.altKey || _.ctrlKey || _.shiftKey);
+}
+function _(_) {
+  let { navigate: _, onClick: _, ..._ } = _,
+    { target: _ } = _,
+    _ = (_) => {
+      try {
+        _ && _(_);
+      } catch (_) {
+        throw (_.preventDefault(), _);
+      }
+      _.defaultPrevented ||
+        _.button !== 0 ||
+        (_ && _ !== `_self`) ||
+        _(_) ||
+        (_.preventDefault(), _());
+    };
+  return (0, _.jsx)(_, {
+    ..._,
+    onClick: _,
+  });
+}
+function _(_) {
+  return (0, _.jsx)(_, {
+    component: _,
+    ..._,
+  });
+}
+function _(_) {
+  return (0, _.jsx)(_, {
+    component: _,
+    ..._,
+  });
 }
 var _ = ``,
   _ = null,

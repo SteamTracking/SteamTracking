@@ -1,7 +1,7 @@
 /**** (c) Valve Corporation. Use is governed by the terms of the Steam Subscriber Agreement http://store.steampowered.com/subscriber_agreement/.
  ****/
 
-import { O as e, R as t, z as n } from "./chunk~01cfc309bf.js";
+import { B as e, O as t, V as n } from "./chunk~01cfc309bf.js";
 import { n as r, r as i } from "./chunk~0278ae6236.js";
 import { t as a } from "./chunk~c55d6473b2.js";
 import { Df as o, Qd as s, gf as c, kp as l } from "./main.js";
@@ -46,8 +46,8 @@ var d = class {
   m_bNameInitialized = !1;
   m_bStatusInitialized = !1;
   m_strProfileURL = void 0;
-  constructor(e) {
-    (t(this), (this.m_steamid = e));
+  constructor(t) {
+    (e(this), (this.m_steamid = t));
   }
   Reset() {
     ((this.m_ePersonaState = 0),
@@ -174,8 +174,8 @@ var d = class {
   }
   GetOfflineStatusTime() {
     if (this.last_seen_online == 0) return s(`#PersonaStateOffline`);
-    let t = this.GetOfflineStatusUpdateRate();
-    (!l.IN_MOBILE || t <= 60) && e(t);
+    let e = this.GetOfflineStatusUpdateRate();
+    (!l.IN_MOBILE || e <= 60) && t(e);
     let n = a.CMInterface.GetServerRTime32() - this.last_seen_online;
     return n < 60
       ? s(`#PersonaStateLastSeen_JustNow`)

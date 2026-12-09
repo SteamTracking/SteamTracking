@@ -3,94 +3,94 @@ const __vite__mapDeps = (
   _ = __vite__mapDeps,
   _ = _._ ||
     (_._ = [
-      "./chunk~10c934b72c.js?contenthash=DfgTbTwA",
+      "./chunk~10c934b72c.js?contenthash=DG8Ocr8s",
       "./chunk~f025431ab0.js?contenthash=C8f2gWku",
       "./chunk~3126832f23.js?contenthash=B40GC_DU",
       "./chunk~ede3e357a2.js?contenthash=Cc5o6zVM",
       "./chunk~9302435e81.js?contenthash=DpC9ZrAj",
-      "./library.js?contenthash=BB-VKQKg",
+      "./library.js?contenthash=D-hiFXAo",
       "./chunk~7f38fefeac.js?contenthash=B2NENpWg",
       "./chunk~6efc40bd45.js?contenthash=BD8MmAIt",
       "./chunk~25a6634263.js?contenthash=DFHxRlLQ",
       "./css/chunk~7c8d31ab0c.css?contenthash=CVi2CKiF",
-      "./chunk~70c16cc80c.js?contenthash=CzPLM41J",
-      "./chunk~b980797e15.js?contenthash=BngbDoL4",
+      "./chunk~70c16cc80c.js?contenthash=BWJ-HHuK",
+      "./chunk~b980797e15.js?contenthash=Cz3yWhqS",
       "./chunk~103fa94b69.js?contenthash=jEOtRBMw",
       "./chunk~e29b7ee76a.js?contenthash=BUwfEH00",
       "./chunk~31ad425656.js?contenthash=_TsKeIxN",
-      "./chunk~0550778148.js?contenthash=Db6vBHBt",
-      "./chunk~1fa4b8f2ff.js?contenthash=CZbZFeUg",
-      "./chunk~6780060d19.js?contenthash=DY1KwpyA",
-      "./chunk~fac4c69429.js?contenthash=6PIMSVfL",
+      "./chunk~0550778148.js?contenthash=Dw3oPg2s",
+      "./chunk~1fa4b8f2ff.js?contenthash=DfKJIvF2",
+      "./chunk~6780060d19.js?contenthash=BYNUKqnG",
+      "./chunk~fac4c69429.js?contenthash=Cwp7tNin",
       "./css/chunk~51ff8f3773.css?contenthash=C8ofiqUo",
       "./css/chunk~258181182a2.css?contenthash=B7B06xJI",
-      "./css/chunk~1fc66b8190.css?contenthash=BEStu0F7",
-      "./chunk~6a0f174a11.js?contenthash=Dux8-HaU",
-      "./chunk~198b531c82.js?contenthash=BB5MQm4v",
+      "./css/chunk~1fc66b8190.css?contenthash=DpdasEtn",
+      "./chunk~6a0f174a11.js?contenthash=DO92zsnA",
+      "./chunk~198b531c82.js?contenthash=Aul2UdrZ",
       "./css/chunk~0550778148.css?contenthash=Qv3GjLUk",
-      "./chunk~1be18041c2.js?contenthash=7TGl23k-",
-      "./chunk~6b8ddcaac8.js?contenthash=ghTqZieM",
+      "./chunk~1be18041c2.js?contenthash=Dd5lmPsA",
+      "./chunk~6b8ddcaac8.js?contenthash=BIUhPHmC",
       "./chunk~68b7e78d68.js?contenthash=CsFhGy-4",
-      "./chunk~008c00a198.js?contenthash=CCuH9dZg",
+      "./chunk~008c00a198.js?contenthash=C6JdcOWa",
       "./chunk~19394a4118.js?contenthash=Bcss-IZs",
       "./chunk~4406a7b793.js?contenthash=CjP8U_b4",
-      "./chunk~8681f5c764.js?contenthash=Cp5lgvij",
-      "./chunk~a292304e38.js?contenthash=9xqNvcqF",
+      "./chunk~8681f5c764.js?contenthash=BaUzzwL7",
+      "./chunk~a292304e38.js?contenthash=DLi1xY3a",
       "./css/chunk~909c5188bd.css?contenthash=BW2vKi2i",
       "./css/chunk~5c3bf7f497.css?contenthash=DuT1Mnk-",
-      "./chunk~92931c6310.js?contenthash=0gzPAWIg",
+      "./chunk~92931c6310.js?contenthash=BhyUsNAh",
       "./css/chunk~7e3e341a02.css?contenthash=CAdl7_rm",
-      "./chunk~cbbb6ae37c.js?contenthash=ehHkdWfI",
+      "./chunk~cbbb6ae37c.js?contenthash=CnIQAUjq",
       "./chunk~ca0c999570.js?contenthash=BCFlMf8K",
       "./css/chunk~9f001c4d7c.css?contenthash=E__476iG",
       "./chunk~f25232ab1e.js?contenthash=DxqY1Uao",
-      "./chunk~c55d6473b2.js?contenthash=C9QC2ZSr",
-      "./chunk~a19d1add1e.js?contenthash=CasPS3Le",
-      "./chunk~a7c5e71e12.js?contenthash=oXN0fkuB",
+      "./chunk~c55d6473b2.js?contenthash=Z5D8wqxU",
+      "./chunk~a19d1add1e.js?contenthash=039Sg59j",
+      "./chunk~a7c5e71e12.js?contenthash=DEypEWdY",
       "./chunk~af1574091f.js?contenthash=Dpj-LM_5",
       "./css/chunk~bc29451df5.css?contenthash=DmXoZDJA",
       "./css/chunk~3a19a61cd4.css?contenthash=DLHwYDYU",
-      "./chunk~967b42dac9.js?contenthash=ai3ZPDYP",
+      "./chunk~967b42dac9.js?contenthash=BX4su5zE",
       "./css/chunk~f5475c231f.css?contenthash=Cv8dXrVv",
-      "./chunk~874b4cd3a1.js?contenthash=Cg4jygK8",
+      "./chunk~874b4cd3a1.js?contenthash=LnPeK66X",
       "./css/chunk~12e15c8243.css?contenthash=BkRypmQ4",
       "./chunk~56e6a40e9e.js?contenthash=DGaEvP8i",
       "./css/chunk~1be18041c2.css?contenthash=cPnkFoqP",
-      "./chunk~fe021c3c3a.js?contenthash=7ef8sxsG",
-      "./chunk~eee3bbd4cd.js?contenthash=SjRf3FQy",
-      "./chunk~9a3ef4764b.js?contenthash=CMcLm7mx",
-      "./chunk~7b4b9eb713.js?contenthash=C26Rj8fj",
+      "./chunk~fe021c3c3a.js?contenthash=kDvMTC1J",
+      "./chunk~eee3bbd4cd.js?contenthash=BrDS60og",
+      "./chunk~9a3ef4764b.js?contenthash=BZgIADW9",
+      "./chunk~7b4b9eb713.js?contenthash=BJxUjs12",
       "./css/chunk~6c2150e274.css?contenthash=CBFZLs_b",
       "./css/chunk~6bd2e40da3.css?contenthash=DOh61pDO",
-      "./chunk~4b79ccdaa8.js?contenthash=BP9CeYpu",
-      "./chunk~b0b4327181.js?contenthash=plcON8bY",
-      "./chunk~971d501580.js?contenthash=7lHmpdbz",
-      "./chunk~5f339e9a5f.js?contenthash=0nZhV1TM",
+      "./chunk~4b79ccdaa8.js?contenthash=AdVs0l6X",
+      "./chunk~b0b4327181.js?contenthash=BcgdfvKy",
+      "./chunk~971d501580.js?contenthash=DWxr6bSr",
+      "./chunk~5f339e9a5f.js?contenthash=VBA05vof",
       "./css/chunk~14131c2b6b.css?contenthash=EKLaQj2e",
       "./css/chunk~2deb5b0668.css?contenthash=LKqXWYdL",
       "./css/chunk~ae57ddf2c1.css?contenthash=Dm5pUbe9",
       "./css/chunk~4b79ccdaa8.css?contenthash=DLwrs7u4",
-      "./chunk~fc13f9dff4.js?contenthash=Bv9Csjwg",
-      "./chunk~4c84692d6e.js?contenthash=DpGF0RZD",
+      "./chunk~fc13f9dff4.js?contenthash=BKjzwSN8",
+      "./chunk~4c84692d6e.js?contenthash=K23QZFTy",
       "./chunk~ee1261e57e.js?contenthash=cMKHMRzT",
       "./css/chunk~fc13f9dff4.css?contenthash=CL-XacFS",
-      "./chunk~486e25f986.js?contenthash=D4qoqHHx",
+      "./chunk~486e25f986.js?contenthash=CUswI6b3",
       "./css/chunk~486e25f986.css?contenthash=DAcahQCP",
-      "./chunk~91057a6c77.js?contenthash=DbSy7e3B",
-      "./chunk~25756a3d72.js?contenthash=D7F8m-4f",
+      "./chunk~91057a6c77.js?contenthash=rLPi58dt",
+      "./chunk~25756a3d72.js?contenthash=D3LM2YlU",
       "./chunk~9658266888.js?contenthash=Dw_hXRxO",
       "./css/chunk~a22934a9e6.css?contenthash=DRGLv1tG",
       "./css/chunk~bf0dac4a05.css?contenthash=iJTd-N1z",
       "./chunk~726542bc75.js?contenthash=Pe9U2pKI",
       "./css/chunk~91057a6c77.css?contenthash=BPxwdu6k",
-      "./chunk~0a349b2968.js?contenthash=Bu6_nl8i",
+      "./chunk~0a349b2968.js?contenthash=VCbo5Hn6",
       "./css/chunk~0a349b2968.css?contenthash=uARQsl8g",
-      "./chunk~61cfadc62b.js?contenthash=CK31qk0b",
-      "./chunk~404eafa76f.js?contenthash=vUZfoCAL",
+      "./chunk~61cfadc62b.js?contenthash=S_Cg5jBO",
+      "./chunk~404eafa76f.js?contenthash=B1NKrqXf",
       "./css/chunk~404eafa76f.css?contenthash=xK_BQZUG",
-      "./chunk~51a72c6b13.js?contenthash=Cns13QTp",
+      "./chunk~51a72c6b13.js?contenthash=CIVmyBXR",
       "./css/chunk~51a72c6b13.css?contenthash=CnCcB9yJ",
-      "./chunk~afd6b5d460.js?contenthash=BQgAq4fN",
+      "./chunk~afd6b5d460.js?contenthash=D4NND0E5",
       "./css/chunk~afd6b5d460.css?contenthash=DEvhHi6i",
     ]),
 ) => _.map((_) => _[_]);
@@ -921,7 +921,8 @@ import {
   _,
   _,
   _,
-} from "./chunk~6780060d19.js?contenthash=DY1KwpyA";
+  _,
+} from "./chunk~6780060d19.js?contenthash=BYNUKqnG";
 import { _ } from "./chunk~7f38fefeac.js?contenthash=B2NENpWg";
 import {
   _,
@@ -1161,7 +1162,7 @@ import {
   _,
   _,
   _,
-} from "./chunk~1fa4b8f2ff.js?contenthash=CZbZFeUg";
+} from "./chunk~1fa4b8f2ff.js?contenthash=DfKJIvF2";
 import { _, _ } from "./chunk~68b7e78d68.js?contenthash=CsFhGy-4";
 import {
   _,
@@ -1233,7 +1234,7 @@ import {
   _,
   _,
   _,
-} from "./chunk~fac4c69429.js?contenthash=6PIMSVfL";
+} from "./chunk~fac4c69429.js?contenthash=Cwp7tNin";
 import {
   _,
   _,
@@ -1401,8 +1402,8 @@ import {
   _,
   _,
   _,
-} from "./chunk~6b8ddcaac8.js?contenthash=ghTqZieM";
-import { _, _, _, _ } from "./chunk~008c00a198.js?contenthash=CCuH9dZg";
+} from "./chunk~6b8ddcaac8.js?contenthash=BIUhPHmC";
+import { _, _, _, _ } from "./chunk~008c00a198.js?contenthash=C6JdcOWa";
 import {
   _,
   _,
@@ -1453,7 +1454,7 @@ import {
   _,
   _,
   _,
-} from "./chunk~cbbb6ae37c.js?contenthash=ehHkdWfI";
+} from "./chunk~cbbb6ae37c.js?contenthash=CnIQAUjq";
 import { _ } from "./chunk~9302435e81.js?contenthash=DpC9ZrAj";
 import {
   _,
@@ -1463,7 +1464,7 @@ import {
   _,
   _,
   _,
-} from "./chunk~25756a3d72.js?contenthash=D7F8m-4f";
+} from "./chunk~25756a3d72.js?contenthash=D3LM2YlU";
 import {
   _,
   _,
@@ -1560,8 +1561,8 @@ import {
   _,
   _,
   _,
-} from "./library.js?contenthash=BB-VKQKg";
-import { _, _, _, _, _, _ } from "./chunk~10c934b72c.js?contenthash=DfgTbTwA";
+} from "./library.js?contenthash=D-hiFXAo";
+import { _, _, _, _, _, _ } from "./chunk~10c934b72c.js?contenthash=DG8Ocr8s";
 import { _, _, _ } from "./chunk~103fa94b69.js?contenthash=jEOtRBMw";
 import {
   _,
@@ -1592,7 +1593,7 @@ import {
   _,
   _,
 } from "./chunk~f25232ab1e.js?contenthash=DxqY1Uao";
-import { _, _, _ } from "./chunk~c55d6473b2.js?contenthash=C9QC2ZSr";
+import { _, _, _ } from "./chunk~c55d6473b2.js?contenthash=Z5D8wqxU";
 import {
   _,
   _,
@@ -1652,9 +1653,9 @@ import {
   _,
   _,
   _,
-} from "./chunk~b0b4327181.js?contenthash=plcON8bY";
-import { _, _, _, _, _, _ } from "./chunk~73f829e6f9.js?contenthash=BnSk32N9";
-import { _, _, _, _ } from "./chunk~70c16cc80c.js?contenthash=CzPLM41J";
+} from "./chunk~b0b4327181.js?contenthash=BcgdfvKy";
+import { _, _, _, _, _, _ } from "./chunk~73f829e6f9.js?contenthash=xuBe4f_v";
+import { _, _, _, _ } from "./chunk~70c16cc80c.js?contenthash=BWJ-HHuK";
 import {
   _,
   _,
@@ -1717,7 +1718,7 @@ import {
   _,
   _,
   _,
-} from "./chunk~a19d1add1e.js?contenthash=CasPS3Le";
+} from "./chunk~a19d1add1e.js?contenthash=039Sg59j";
 import {
   _,
   _,
@@ -1734,10 +1735,10 @@ import {
   _,
   _,
   _,
-} from "./chunk~9a3ef4764b.js?contenthash=CMcLm7mx";
+} from "./chunk~9a3ef4764b.js?contenthash=BZgIADW9";
 import { _ } from "./chunk~e29b7ee76a.js?contenthash=BUwfEH00";
 import { _ } from "./chunk~726542bc75.js?contenthash=Pe9U2pKI";
-import { _, _, _, _, _ } from "./chunk~b980797e15.js?contenthash=BngbDoL4";
+import { _, _, _, _, _ } from "./chunk~b980797e15.js?contenthash=Cz3yWhqS";
 import {
   _,
   _,
@@ -1770,7 +1771,7 @@ import {
   _,
   _,
   _,
-} from "./chunk~a7c5e71e12.js?contenthash=oXN0fkuB";
+} from "./chunk~a7c5e71e12.js?contenthash=DEypEWdY";
 import {
   _,
   _,
@@ -1813,7 +1814,7 @@ import {
   _,
   _,
   _,
-} from "./chunk~8681f5c764.js?contenthash=Cp5lgvij";
+} from "./chunk~8681f5c764.js?contenthash=BaUzzwL7";
 import {
   _,
   _,
@@ -1824,9 +1825,9 @@ import {
   _,
   _,
   _,
-} from "./chunk~a292304e38.js?contenthash=9xqNvcqF";
-import { _, _, _, _ } from "./chunk~971d501580.js?contenthash=7lHmpdbz";
-import { _, _, _, _, _, _ } from "./chunk~5f339e9a5f.js?contenthash=0nZhV1TM";
+} from "./chunk~a292304e38.js?contenthash=DLi1xY3a";
+import { _, _, _, _ } from "./chunk~971d501580.js?contenthash=DWxr6bSr";
+import { _, _, _, _, _, _ } from "./chunk~5f339e9a5f.js?contenthash=VBA05vof";
 import {
   _,
   _,
@@ -1851,7 +1852,7 @@ import {
   _,
   _,
   _,
-} from "./chunk~4c84692d6e.js?contenthash=DpGF0RZD";
+} from "./chunk~4c84692d6e.js?contenthash=K23QZFTy";
 import {
   _,
   _,
@@ -1955,10 +1956,10 @@ import {
   _,
   _,
   _,
-} from "./chunk~6a0f174a11.js?contenthash=Dux8-HaU";
-import { _ } from "./chunk~198b531c82.js?contenthash=BB5MQm4v";
+} from "./chunk~6a0f174a11.js?contenthash=DO92zsnA";
+import { _ } from "./chunk~198b531c82.js?contenthash=Aul2UdrZ";
 import { _, _, _ } from "./chunk~ee1261e57e.js?contenthash=cMKHMRzT";
-import { _ } from "./chunk~92931c6310.js?contenthash=0gzPAWIg";
+import { _ } from "./chunk~92931c6310.js?contenthash=BhyUsNAh";
 import {
   _,
   _,
@@ -1978,8 +1979,8 @@ import {
   _,
   _,
   _,
-} from "./chunk~967b42dac9.js?contenthash=ai3ZPDYP";
-import { _, _ } from "./chunk~7b4b9eb713.js?contenthash=C26Rj8fj";
+} from "./chunk~967b42dac9.js?contenthash=BX4su5zE";
+import { _, _ } from "./chunk~7b4b9eb713.js?contenthash=BJxUjs12";
 import {
   _,
   _,
@@ -52828,7 +52829,7 @@ var _ = class {
       let { BroadcastWatchStore: _ } = await _(
         async () => {
           let { BroadcastWatchStore: _ } = await import(
-            `./chunk~10c934b72c.js?contenthash=DfgTbTwA`
+            `./chunk~10c934b72c.js?contenthash=DG8Ocr8s`
           ).then((_) => _._);
           return {
             BroadcastWatchStore: _,
@@ -58358,7 +58359,7 @@ function _(_) {
             _ = _ && _.dataTransfer.types.indexOf(`Files`) != -1;
           ((_ && _.indexOf(_.type) != -1) || _
             ? (_.current = !0)
-            : _.filter((_) => _.dataTransfer.types.includes(_)).length > 0
+            : !_ && _.filter((_) => _.dataTransfer.types.includes(_)).length > 0
               ? ((_.current = _.filter((_) =>
                   _.dataTransfer.types.includes(_),
                 )),
@@ -79220,7 +79221,7 @@ function _() {
 }
 var _ = _.lazy(() =>
   _(
-    () => import(`./chunk~0550778148.js?contenthash=Db6vBHBt`),
+    () => import(`./chunk~0550778148.js?contenthash=Dw3oPg2s`),
     __vite__mapDeps([
       15, 1, 2, 16, 17, 6, 18, 4, 5, 7, 8, 3, 9, 12, 19, 20, 14, 21, 22, 23, 24,
     ]),
@@ -93143,7 +93144,7 @@ function _(_, _) {
 var _ = _.lazy(() =>
   _(
     () =>
-      import(`./chunk~1be18041c2.js?contenthash=7TGl23k-`).then((_) => ({
+      import(`./chunk~1be18041c2.js?contenthash=Dd5lmPsA`).then((_) => ({
         default: _.ShareEventDialogBody,
       })),
     __vite__mapDeps([
@@ -94162,7 +94163,7 @@ async function _(_, _, _, _) {
   let _ = 0,
     _ = 0,
     _ = [];
-  await _(_, _, _);
+  (await _.Get().HintLoad(), await _(_, _, _));
   for (let _ of _) {
     let _ = _.Get().GetStoreItem(_._, _(_.type));
     if (!_) {
@@ -120327,7 +120328,7 @@ function _(_) {
 }
 var _ = _.lazy(() =>
     _(
-      () => import(`./chunk~fe021c3c3a.js?contenthash=7ef8sxsG`),
+      () => import(`./chunk~fe021c3c3a.js?contenthash=kDvMTC1J`),
       __vite__mapDeps([
         53, 1, 2, 16, 17, 6, 18, 4, 5, 7, 8, 3, 9, 12, 19, 20, 14, 21, 54, 26,
         27, 28, 29, 10, 13, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 0, 11, 55,
@@ -122722,7 +122723,7 @@ var _ = class extends _.Component {
 var _ = _.lazy(() =>
     _(
       () =>
-        import(`./chunk~eee3bbd4cd.js?contenthash=SjRf3FQy`).then((_) => _._),
+        import(`./chunk~eee3bbd4cd.js?contenthash=BrDS60og`).then((_) => _._),
       __vite__mapDeps([
         54, 1, 2, 17, 6, 18, 4, 5, 7, 8, 3, 9, 12, 19, 20, 16, 14, 21, 26, 27,
         28, 29, 10, 13, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 0, 11, 55, 56,
@@ -129783,7 +129784,7 @@ function _(_) {
 }
 var _ = _.lazy(() =>
     _(
-      () => import(`./chunk~4b79ccdaa8.js?contenthash=BP9CeYpu`),
+      () => import(`./chunk~4b79ccdaa8.js?contenthash=AdVs0l6X`),
       __vite__mapDeps([
         59, 1, 2, 17, 6, 18, 4, 5, 7, 8, 3, 9, 12, 19, 20, 16, 14, 21, 0, 10,
         11, 13, 60, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40,
@@ -146920,7 +146921,7 @@ var _,
   _ = 1280,
   _ = _.lazy(() =>
     _(
-      () => import(`./chunk~fc13f9dff4.js?contenthash=Bv9Csjwg`),
+      () => import(`./chunk~fc13f9dff4.js?contenthash=BKjzwSN8`),
       __vite__mapDeps([
         67, 1, 2, 17, 6, 18, 4, 5, 7, 8, 3, 9, 12, 19, 20, 68, 41, 29, 38, 22,
         23, 69, 70,
@@ -182438,7 +182439,7 @@ function _(_) {
         ),
       "../../localization/steamui_english.json": () =>
         _(
-          () => import(`./chunk~dbe53e4716.js?contenthash=BwFpP-_f`),
+          () => import(`./chunk~dbe53e4716.js?contenthash=C3UlMP7w`),
           [],
           import.meta.url,
         ),
@@ -236937,8 +236938,8 @@ var _ = `#Audio_DeviceExternal`,
     m_bSupportsHdmiCec;
     m_bHdmiCecEnabled;
     m_bHdmiCecActive;
-    m_bEchoCancellationEnabled;
-    m_bNoiseSuppressionEnabled;
+    m_bEchoCancellationEnabled = void 0;
+    m_bNoiseSuppressionEnabled = void 0;
     m_mapVolumes = new Map();
     m_rtLastUpdate = void 0;
     m_VolumeChangedSubscribable = new _();
@@ -237129,7 +237130,11 @@ var _ = `#Audio_DeviceExternal`,
       });
     }
   };
-_([_], _.prototype, `m_rtLastUpdate`, void 0);
+(_([_], _.prototype, `m_bEchoCancellationEnabled`, void 0),
+  _([_], _.prototype, `m_bNoiseSuppressionEnabled`, void 0),
+  _([_], _.prototype, `m_rtLastUpdate`, void 0),
+  _([_], _.prototype, `SetEchoCancellationEnabled`, null),
+  _([_], _.prototype, `SetNoiseSuppressionEnabled`, null));
 var _ = class {
   id;
   strName;
@@ -298362,7 +298367,7 @@ function _(_, _) {
 function _(_, _) {
   return _(_(_, _));
 }
-function _(_, _, _) {
+function _(_, _, _, _) {
   let _ = {
     bOverlapHorizontal: !0,
     bMatchWidth: !0,
@@ -298375,7 +298380,7 @@ function _(_, _, _) {
       appid: _,
       name: _,
     }),
-    null,
+    _,
     _,
   ).SetLabel(_(`#ActionButtonLabelContextMenu`));
 }
@@ -298412,7 +298417,7 @@ function _(_) {
     })
   );
 }
-function _(_, _) {
+function _(_, _, _) {
   let _ = {
     bOverlapHorizontal: !0,
     bMatchWidth: !0,
@@ -298424,7 +298429,7 @@ function _(_, _) {
       steamid: _,
       appid: _,
     }),
-    null,
+    _,
     _,
   ).SetLabel(_(`#ActionButtonLabelContextMenu`));
 }
@@ -298509,7 +298514,7 @@ var _ = (_) => {
       includeGameName: _,
       appid: _,
       onActivate: _,
-      onShowContextMenu: () => _(_, _.appid),
+      onShowContextMenu: (_) => _(_.currentTarget, _, _.appid),
     });
   },
   _ = (_) => {
@@ -298521,7 +298526,7 @@ var _ = (_) => {
       includeGameName: !0,
       appid: _,
       onActivate: _,
-      onShowContextMenu: () => _(_, _, _?.name),
+      onShowContextMenu: (_) => _(_.currentTarget, _, _, _?.name),
     });
   },
   _ = (_) => {
@@ -298619,7 +298624,7 @@ var _ = (_) => {
   _ = (_) => {
     let { appid: _, steamid: _, ..._ } = _,
       _ = _(_, !0),
-      _ = () => _(_, _);
+      _ = (_) => _(_.currentTarget, _, _);
     return (0, _.jsx)(_, {
       appid: _,
       ..._,
@@ -298651,7 +298656,7 @@ var _ = (_) => {
     let { steamid: _, appid: _, ..._ } = _,
       { data: _ } = _(_(_)),
       _ = _(_, _?.name),
-      _ = () => _(_, _, _?.name);
+      _ = (_) => _(_.currentTarget, _, _, _?.name);
     return (0, _.jsx)(_, {
       appid: _,
       ..._,
@@ -318843,7 +318848,7 @@ var _ = `Rt1W3uXgXFk-`,
   _ = _.lazy(() =>
     _(
       () =>
-        import(`./chunk~486e25f986.js?contenthash=D4qoqHHx`).then((_) => ({
+        import(`./chunk~486e25f986.js?contenthash=CUswI6b3`).then((_) => ({
           default: _.AwardIconList,
         })),
       __vite__mapDeps([71, 1, 2, 6, 18, 4, 5, 7, 8, 3, 9, 12, 19, 72]),
@@ -329506,10 +329511,11 @@ var _ = new _(`HardwareUpdater`),
         _.Warning(`Failed to check for updates`);
         return;
       }
-      let _ = _.Body().toObject().updates ?? [];
+      let _ = _.Body().toObject().updates ?? [],
+        _ = this.eUpdatePriority >= 3 ? this.eUpdatePriority : 0;
       ((this.m_eUpdatePriority = _.reduce(
         (_, _) => (_.priority > _ ? _.priority : _),
-        this.eUpdatePriority,
+        _,
       )),
         (this.m_bUpdateAvailable = !!_.find((_) => !_.is_downgrade)),
         (this.m_bDowngradeAvailable = !!_.find((_) => _.is_downgrade)),
@@ -330134,9 +330140,8 @@ var _ = _(function () {
     _ = _(),
     _ = _(),
     _ = _ > 1,
-    [_, _] = _.useState(!0);
-  _();
-  let [_, _] = _.useState(!1),
+    [_, _] = _.useState(!0),
+    [_, _] = _.useState(!1),
     [_, _] = _.useState(!1),
     _ = _.useCallback(
       async (_) => {
@@ -330156,15 +330161,17 @@ var _ = _(function () {
     }, [_, _]);
   if (
     (_.useEffect(() => {
-      _ || _(!1);
+      _ && _(!1);
     }, [_]),
     _.useEffect(() => {
       if (_) return;
       let _ = _.IsMainGamepadUIWindow();
-      if ((_.IsGamepadUIWindow() || _.IsControllerConfiguratorWindow()) && !_)
-        return;
-      let _ = _ >= 3;
-      (_ || _) && (_ || _ || ((_ || (!_ && _)) && (_(!_), _(!0))));
+      ((_.IsGamepadUIWindow() || _.IsControllerConfiguratorWindow()) && !_) ||
+        (!_ && !_) ||
+        _ ||
+        _ ||
+        !(_ || (!_ && _)) ||
+        (_(!(_ >= 3)), _(!0));
     }, [_, _, _, _, _, _, _, _, _]),
     !_ || _)
   )
@@ -339530,6 +339537,7 @@ var _ = class extends _.Component {
   m_BytesToMove = 0;
   m_AppsToMove = [];
   m_FailedApps = [];
+  m_unMovingAppID = void 0;
   constructor(_) {
     (super(_),
       _(this),
@@ -339570,16 +339578,18 @@ var _ = class extends _.Component {
       ));
   }
   async OnMoveContentProgress(_) {
-    this.m_AppsToMove.includes(_.appid) &&
-      this.state.eStep == 1 &&
+    this.m_unMovingAppID !== void 0 &&
+      _.appid == this.m_unMovingAppID &&
       (_.eError == 0
-        ? ((this.m_AppsToMove = this.m_AppsToMove.filter((_) => _ !== _.appid)),
+        ? ((this.m_unMovingAppID = void 0),
+          (this.m_AppsToMove = this.m_AppsToMove.filter((_) => _ !== _.appid)),
           this.MoveNextApp())
         : _.eError == 20
           ? this.setState({
               progress: _,
             })
-          : (this.m_FailedApps.push({
+          : ((this.m_unMovingAppID = void 0),
+            this.m_FailedApps.push({
               appid: _.appid,
               eError: _.eError,
             }),
@@ -339600,20 +339610,23 @@ var _ = class extends _.Component {
       return;
     }
     let _ = this.m_AppsToMove[0];
-    SteamClient.InstallFolder.MoveInstallFolderForApp(_, this.state.toFolder)
-      .then((_) => {
-        this.setState({
-          eStep: 1,
-        });
-      })
-      .catch((_) => {
-        (this.m_FailedApps.push({
-          appid: _,
-          eError: _,
-        }),
-          (this.m_AppsToMove = this.m_AppsToMove.filter((_) => _ !== _)),
-          this.MoveNextApp());
-      });
+    ((this.m_unMovingAppID = _),
+      SteamClient.InstallFolder.MoveInstallFolderForApp(_, this.state.toFolder)
+        .then((_) => {
+          this.m_unMovingAppID === _ &&
+            this.setState({
+              eStep: 1,
+            });
+        })
+        .catch((_) => {
+          (this.m_unMovingAppID === _ && (this.m_unMovingAppID = void 0),
+            this.m_FailedApps.push({
+              appid: _,
+              eError: _,
+            }),
+            (this.m_AppsToMove = this.m_AppsToMove.filter((_) => _ !== _)),
+            this.MoveNextApp());
+        }));
   }
   onOk() {
     this.state.eStep == 0
@@ -343229,18 +343242,25 @@ function _(_) {
 function _(_) {
   let _ = _.device,
     _ = _(!0).ON_FRAME && _.BOnboardAudio(),
-    [_, _, _, _, _] = _(_._, _),
-    _ = _;
+    [_, _, _, _, _] = _(_._, _);
   return _
     ? (0, _.jsxs)(_.Fragment, {
         children: [
           (0, _.jsx)(_, {
             label: _(`#Audio_EnableEchoCancellation`),
             description: _(`#Audio_EnableEchoCancellation_Description`),
-            disabled: _,
-            checked: _ || _,
+            checked: _,
             onChange: _,
           }),
+          _ &&
+            !_ &&
+            (0, _.jsx)(_, {
+              type: `warning`,
+              heading: _(`#Audio_EnableEchoCancellation_BuiltinWarning`),
+              body: _(
+                `#Audio_EnableEchoCancellation_BuiltinWarning_Description`,
+              ),
+            }),
           (0, _.jsx)(_, {
             label: _(`#Audio_EnableNoiseSuppression`),
             description: _(`#Audio_EnableNoiseSuppression_Description`),
@@ -365590,7 +365610,7 @@ function _(_) {
 }
 var _ = _.lazy(() =>
     _(
-      () => import(`./chunk~3199095768.js?contenthash=Byrawbu8`),
+      () => import(`./chunk~3199095768.js?contenthash=D90eu1Fq`),
       [],
       import.meta.url,
     ),
@@ -366151,7 +366171,7 @@ function _(_) {
     [_] = _(`b24HourClock`),
     _ = _(_(_.CurrentTimeZoneID)),
     _ = _.nSteamVersion > 0 ? _.nSteamVersion.toString() : `local`,
-    _ = _(1796254048, _, _),
+    _ = _(1796757605, _, _),
     _ = ((_.nCPUHz || 0) / 1e3 / 1e3 / 1e3).toFixed(2) + ` GHz`,
     _ = _(_.nSystemRAMSizeMB * 1024 * 1024, 0),
     _ = _(_.nVideoRAMSizeMB * 1024 * 1024, 0),
@@ -374372,7 +374392,7 @@ function _(_) {
 }
 var _ = _.lazy(() =>
   _(
-    () => import(`./chunk~91057a6c77.js?contenthash=DbSy7e3B`),
+    () => import(`./chunk~91057a6c77.js?contenthash=rLPi58dt`),
     __vite__mapDeps([
       73, 1, 2, 17, 6, 18, 4, 5, 7, 8, 3, 9, 12, 19, 20, 16, 14, 21, 26, 27, 28,
       29, 10, 13, 30, 31, 32, 33, 34, 35, 36, 74, 41, 38, 11, 75, 76, 77, 78,
@@ -384235,7 +384255,7 @@ var _ = `BWLiOQeNSPs-`,
   _ = (0, _.lazy)(() =>
     _(
       () =>
-        import(`./chunk~0a349b2968.js?contenthash=Bu6_nl8i`).then((_) => ({
+        import(`./chunk~0a349b2968.js?contenthash=VCbo5Hn6`).then((_) => ({
           default: _.PinnedAchievementsList,
         })),
       __vite__mapDeps([
@@ -385000,7 +385020,7 @@ var _ = _(function (_) {
   }),
   _ = _.lazy(() =>
     _(
-      () => import(`./chunk~37f46d878b.js?contenthash=JbqezKdR`),
+      () => import(`./chunk~37f46d878b.js?contenthash=CwmA1_oG`),
       [],
       import.meta.url,
     ),
@@ -388653,12 +388673,20 @@ function _(_) {
   for (let _ = 0; _ < 5; ++_)
     _.push(
       _ + 1 <= _ && _
-        ? (0, _.jsx)(_, {
-            className: _,
-          })
-        : (0, _.jsx)(_, {
-            className: _,
-          }),
+        ? (0, _.jsx)(
+            _,
+            {
+              className: _,
+            },
+            _,
+          )
+        : (0, _.jsx)(
+            _,
+            {
+              className: _,
+            },
+            _,
+          ),
     );
   return (0, _.jsxs)(`div`, {
     className: _,
@@ -389525,7 +389553,7 @@ function _(_) {
 }
 var _ = _.lazy(() =>
   _(
-    () => import(`./chunk~61cfadc62b.js?contenthash=CK31qk0b`),
+    () => import(`./chunk~61cfadc62b.js?contenthash=S_Cg5jBO`),
     __vite__mapDeps([
       82, 1, 2, 16, 17, 6, 18, 4, 5, 7, 8, 3, 9, 12, 19, 20, 14, 21,
     ]),
@@ -389578,7 +389606,7 @@ function _(_) {
 var _ = _.Fragment,
   _ = _.lazy(() =>
     _(
-      () => import(`./chunk~03f221b53a.js?contenthash=Cv-qc5Od`),
+      () => import(`./chunk~03f221b53a.js?contenthash=tB1-Ze3S`),
       [],
       import.meta.url,
     ),
@@ -401023,8 +401051,8 @@ for (
       221: `}`,
       222: `"`,
     },
-    ffi = typeof navigator < `u` && /Mac/.test(navigator.platform),
-    pfi =
+    pfi = typeof navigator < `u` && /Mac/.test(navigator.platform),
+    mfi =
       typeof navigator < `u` &&
       /MSIE \d|Trident\/(?:[7-9]|\d{2,})\..*rv:(\d+)/.exec(navigator.userAgent),
     _ = 0;
@@ -401035,12 +401063,12 @@ for (
 for (var _ = 1; _ <= 24; _++) _[_ + 111] = `F` + _;
 for (var _ = 65; _ <= 90; _++)
   ((_[_] = String.fromCharCode(_ + 32)), (_[_] = String.fromCharCode(_)));
-for (var mfi in _) _.hasOwnProperty(mfi) || (_[mfi] = _[mfi]);
+for (var hfi in _) _.hasOwnProperty(hfi) || (_[hfi] = _[hfi]);
 function _(_) {
   var _ =
     (!(
-      (ffi && _.metaKey && _.shiftKey && !_.ctrlKey && !_.altKey) ||
-      (pfi && _.shiftKey && _.key && _.key.length == 1) ||
+      (pfi && _.metaKey && _.shiftKey && !_.ctrlKey && !_.altKey) ||
+      (mfi && _.shiftKey && _.key && _.key.length == 1) ||
       _.key == `Unidentified`
     ) &&
       _.key) ||
@@ -412091,7 +412119,7 @@ var _ = `_8eEm0FMiv8s-`,
                   await _(
                     async () => {
                       let { default: _ } = await import(
-                        `./chunk~eee3bbd4cd.js?contenthash=SjRf3FQy`
+                        `./chunk~eee3bbd4cd.js?contenthash=BrDS60og`
                       ).then((_) => _._);
                       return {
                         default: _,
@@ -413325,7 +413353,7 @@ var _ = 56,
   _ = 136,
   _ = _.lazy(() =>
     _(
-      () => import(`./chunk~404eafa76f.js?contenthash=vUZfoCAL`),
+      () => import(`./chunk~404eafa76f.js?contenthash=B1NKrqXf`),
       __vite__mapDeps([
         83, 1, 2, 17, 6, 18, 4, 5, 7, 8, 3, 9, 12, 19, 20, 16, 14, 21, 26, 27,
         28, 29, 10, 13, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 0, 11, 60, 40,
@@ -422305,9 +422333,13 @@ function _(_) {
     _ = _(),
     _ = _(_);
   _(_.data.controller_index());
-  let _ = _(`#Notification_CannotReadControllerGuideButton_Title`),
-    _ = _(`#Notification_CannotReadControllerGuideButton_Body`),
-    _ = _(_) ? _ : _,
+  let _, _;
+  _()
+    ? ((_ = _(`#Notification_CannotReadControllerGuideButton_Title_Mac`)),
+      (_ = _(`#Notification_CannotReadControllerGuideButton_Body_Mac`)))
+    : ((_ = _(`#Notification_CannotReadControllerGuideButton_Title`)),
+      (_ = _(`#Notification_CannotReadControllerGuideButton_Body`)));
+  let _ = _(_) ? _ : _,
     _ = (0, _.jsx)(_, {
       className: _,
     }),
@@ -430844,7 +430876,7 @@ var _ = `bJ4Imc3knvY-`,
   _;
 async function _() {
   let _ = await _(
-    () => import(`./chunk~51a72c6b13.js?contenthash=Cns13QTp`),
+    () => import(`./chunk~51a72c6b13.js?contenthash=CIVmyBXR`),
     __vite__mapDeps([
       85, 1, 2, 17, 6, 18, 4, 5, 7, 8, 3, 9, 12, 19, 20, 16, 14, 21, 26, 27, 28,
       29, 10, 13, 30, 31, 32, 33, 34, 35, 36, 42, 37, 38, 39, 11, 43, 44, 45,
@@ -432528,10 +432560,11 @@ var _ = new _(`VR`),
       _ = _(),
       _ = _(_.GamepadUI.AppRunning()),
       _ = _(),
-      _ = _(16);
+      _ = _(16),
+      _ = _();
     if (!_) return null;
     if (_.IN_VR)
-      return _
+      return _ || !_
         ? void 0
         : (0, _.jsx)(_, {
             loggedIn: _,
@@ -436937,7 +436970,7 @@ function _() {
       _.nSteamVersion > 0
         ? _.nSteamVersion.toString()
         : _(`#Settings_System_SteamLocalBuild`),
-    _ = _(1796254048, _, _),
+    _ = _(1796757605, _, _),
     _ = _.sSteamBuildDate,
     _ = _() ? ` GMT+0000` : ` GMT-0800`,
     _ = Date.parse(_ + _) / 1e3,
@@ -438071,7 +438104,7 @@ var _ = 1024,
   _ = `ud7CNjXN20U-`,
   _ = _.lazy(() =>
     _(
-      () => import(`./chunk~37f46d878b.js?contenthash=JbqezKdR`),
+      () => import(`./chunk~37f46d878b.js?contenthash=CwmA1_oG`),
       [],
       import.meta.url,
     ),
@@ -438116,7 +438149,7 @@ function _(_) {
 var _ = `ASeGpOxEMuk-`,
   _ = _.lazy(() =>
     _(
-      () => import(`./chunk~0ccfa34748.js?contenthash=BnxD8_Wz`),
+      () => import(`./chunk~0ccfa34748.js?contenthash=BVQX13XF`),
       [],
       import.meta.url,
     ),
@@ -444427,7 +444460,7 @@ function _() {
 }
 var _ = _.lazy(() =>
   _(
-    () => import(`./chunk~afd6b5d460.js?contenthash=BQgAq4fN`),
+    () => import(`./chunk~afd6b5d460.js?contenthash=D4NND0E5`),
     __vite__mapDeps([
       87, 1, 2, 16, 17, 6, 18, 4, 5, 7, 8, 3, 9, 12, 19, 20, 14, 21, 31, 32, 33,
       34, 82, 88,
@@ -444468,7 +444501,8 @@ function _(_) {
   _.useEffect(() => {
     _ &&
       _.SetShowContextMenuCallback((_) => {
-        let _ = _.ownerWindow.document.elementFromPoint(_.coord_x, _.coord_y),
+        let _ = _.ownerWindow.document,
+          _ = _.elementFromPoint(_.coord_x, _.coord_y) ?? _.body,
           _ = _.GetBounds(),
           _ = {
             preventDefault: () => {},
@@ -459151,7 +459185,7 @@ var _ = class {
   },
   _ = _.lazy(() =>
     _(
-      () => import(`./chunk~7f7a933e18.js?contenthash=Dg1iyikL`),
+      () => import(`./chunk~7f7a933e18.js?contenthash=BnIhbUTa`),
       [],
       import.meta.url,
     ),
@@ -460925,7 +460959,7 @@ function _() {
 }
 var _ = _.lazy(() =>
   _(
-    () => import(`./chunk~61cfadc62b.js?contenthash=CK31qk0b`),
+    () => import(`./chunk~61cfadc62b.js?contenthash=S_Cg5jBO`),
     __vite__mapDeps([
       82, 1, 2, 16, 17, 6, 18, 4, 5, 7, 8, 3, 9, 12, 19, 20, 14, 21,
     ]),
@@ -475270,7 +475304,12 @@ var _ = class {
     );
   }
   OnShowPowerMenu() {
-    return (_.OpenPowerMenu(null), 1);
+    let _ = _.WindowStore;
+    return (
+      (!_.GamepadUIMainWindowInstance && !_.VRGamepadUIMainWindowInstance) ||
+        _.OpenPowerMenu(null),
+      1
+    );
   }
   OnRequestSuspend(_) {
     return (
@@ -477835,6 +477874,7 @@ function _(_) {
         label: _(`#Settings_ExternalController_Settings`),
         children: [
           (0, _.jsx)(_, {}),
+          (0, _.jsx)(_, {}),
           !_(!0).IS_STEAMOS && (0, _.jsx)(_, {}),
           (0, _.jsx)(_, {}),
           (0, _.jsx)(_, {}),
@@ -478053,6 +478093,38 @@ function _(_) {
     feature: 0,
     label: _(`#Settings_Controller_GuideButtonFocus`),
     setting: `controller_guide_button_focus_steam`,
+  });
+}
+function _() {
+  let [_, _] = _.useState(_.Unknown);
+  return (
+    _.useEffect(() => {
+      let _ = SteamClient.Input.RegisterForControllerGuideButtonAccessChanges(
+        (_) => _(_),
+      );
+      return () => _.unregister();
+    }, []),
+    _
+  );
+}
+function _(_) {
+  let _ = _(),
+    _;
+  switch (_) {
+    case _.Steam:
+      _ = _(`#Settings_Controller_GuideButtonAccess_Steam`);
+      break;
+    case _.System:
+      _ = _(`#Settings_Controller_GuideButtonAccess_System`);
+      break;
+    default:
+      return null;
+  }
+  return (0, _.jsx)(_, {
+    label: _(`#Settings_Controller_GuideButtonAccess`),
+    description: _,
+    onClick: () => SteamClient.Input.OpenControllerGuideButtonSettings(),
+    children: _(`#Settings_Controller_GuideButtonAccess_Settings`),
   });
 }
 function _(_) {
@@ -508903,10 +508975,8 @@ var _ = new _(),
   _ = [
     `firewall-config`,
     `vrurlhandler`,
-    `vlc`,
     `dolphin`,
     `cmake-gui`,
-    `plasma-discover`,
     `konsole`,
     `systemsettings`,
     `qrenderdoc`,

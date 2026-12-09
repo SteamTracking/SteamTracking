@@ -598,7 +598,7 @@ function Curator_Follow( groupid, bFollow )
 			}
 			else if ( data.error )
 			{
-				ShowAlertDialog( 'Could not change follow state', data.error );
+				ShowAlertDialog( 'Could not change follow state', V_EscapeHTML( data.error ) );
 			}
 			else
 			{
@@ -630,7 +630,7 @@ function Curator_DeleteReview( groupid, appid, appname )
 				if ( data.success == 1 )
 					dialog = ShowAlertDialog( 'Review deleted', data.message );
 				else if ( data.error )
-					dialog = ShowAlertDialog( 'Could not delete review', data.error );
+					dialog = ShowAlertDialog( 'Could not delete review', V_EscapeHTML( data.error ) );
 				else
 					dialog = ShowAlertDialog( 'Could not delete review', 'Sorry! There was an issue with the Steam servers and the review could not be deleted. Please try again later.' );
 
@@ -665,7 +665,7 @@ function Curator_DeleteRecommendation( groupid, appid, appname )
 				if ( data.success == 1 )
 					dialog = ShowAlertDialog( 'Recommendation deleted', data.message );
 				else if ( data.error )
-					dialog = ShowAlertDialog( 'Could not deleted recommendation', data.error );
+					dialog = ShowAlertDialog( 'Could not deleted recommendation', V_EscapeHTML( data.error ) );
 				else
 					dialog = ShowAlertDialog( 'Could not deleted recommendation', 'Sorry! There was an issue with the Steam servers and the recommendation could not be deleted. Please try again later.' );
 
@@ -701,7 +701,7 @@ function Curator_SetDetails( groupid, tagline, gaTrackingID )
 			}
 			else if ( data.error )
 			{
-				ShowAlertDialog( 'Could not set tagline', data.error );
+				ShowAlertDialog( 'Could not set tagline', V_EscapeHTML( data.error ) );
 			}
 			else
 			{
@@ -732,7 +732,7 @@ function UpdateAnnouncementTextContentCheckResult( steamID, gidAnnouncement, ban
 				if ( data.eresult == '1' )
 					top.location.reload();
 				else
-					ShowAlertDialog( 'Error', data.error );
+					ShowAlertDialog( 'Error', V_EscapeHTML( data.error ) );
 			} );
 	});
 }

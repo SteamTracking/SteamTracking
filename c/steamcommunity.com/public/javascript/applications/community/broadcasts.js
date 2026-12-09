@@ -2,10 +2,10 @@ import { _ } from "./chunk~f025431ab0.js";
 import { _, _, _, _, _, _, _, _, _, _ } from "./chunk~01cfc309bf.js";
 import { _, _ } from "./chunk~35b0bf48ef.js";
 import { _ } from "./chunk~3f4314f3b4.js";
-import { _ } from "./chunk~437071091c.js";
 import { _ } from "./chunk~10c934b72c.js";
 import { _ } from "./chunk~eee3bbd4cd.js";
 import { _ } from "./chunk~eefd71512b.js";
+import { _ } from "./chunk~437071091c.js";
 import { _ } from "./chunk~af36c62e9f.js";
 import { _ } from "./chunk~ec644f97c6.js";
 import { _ } from "./chunk~9d71b14b50.js";
@@ -629,15 +629,26 @@ var _ = _(_()),
               className: _,
               children: `Manifest Information`,
             }),
-            (0, _.jsxs)(`div`, {
-              children: [`Heartbeat Interval: `, _.m_data.heartbeat_interval],
-            }),
-            (0, _.jsxs)(`div`, {
-              children: [`DASH MPEG Url: `, _.m_data.url],
-            }),
-            (0, _.jsxs)(`div`, {
-              children: [`HLS Url: `, _.m_data.hls_url],
-            }),
+            _?.m_data
+              ? (0, _.jsxs)(_.Fragment, {
+                  children: [
+                    (0, _.jsxs)(`div`, {
+                      children: [
+                        `Heartbeat Interval: `,
+                        _.m_data.heartbeat_interval,
+                      ],
+                    }),
+                    (0, _.jsxs)(`div`, {
+                      children: [`DASH MPEG Url: `, _.m_data.url],
+                    }),
+                    (0, _.jsxs)(`div`, {
+                      children: [`HLS Url: `, _.m_data.hls_url],
+                    }),
+                  ],
+                })
+              : (0, _.jsx)(`div`, {
+                  children: `Manifest not loaded (the stream is not ready on this page yet, or the request failed).`,
+                }),
           ],
         }),
         (0, _.jsx)(_, {

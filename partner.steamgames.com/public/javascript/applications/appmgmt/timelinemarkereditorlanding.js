@@ -87,13 +87,13 @@ import {
 } from "./chunk~1fa4b8f2ff.js";
 import { w as j } from "./chunk~44f252525d.js";
 import { t as M } from "./chunk~7b8a87bd30.js";
-import { r as qe, t as Je } from "./chunk~70c16cc80c.js";
 import "./chunk~19394a4118.js";
 import "./chunk~8681f5c764.js";
-import { t as Ye } from "./chunk~f4e4ed5c17.js";
-import { t as Xe } from "./chunk~92931c6310.js";
+import { t as qe } from "./chunk~f4e4ed5c17.js";
+import { t as Je } from "./chunk~92931c6310.js";
 import { t as N } from "./chunk~c55709d290.js";
-import { r as Ze } from "./chunk~af36c62e9f.js";
+import { r as Ye } from "./chunk~af36c62e9f.js";
+import { r as Xe, t as Ze } from "./chunk~70c16cc80c.js";
 import { T as Qe, t as $e } from "./chunk~2f8c67b4de.js";
 import "./chunk~739842ca30.js";
 import {
@@ -312,7 +312,7 @@ function Dn(e) {
 }
 var L = te(f(), 1),
   R = te(t(), 1),
-  On = te(Ye(), 1),
+  On = te(qe(), 1),
   kn = null;
 function An(e) {
   kn
@@ -6965,7 +6965,7 @@ var Wn = class e extends L.Message {
     );
   }
   e.NotifyOpenOverlayToTimelineEvent = Je;
-  function Ye(e, t) {
+  function N(e, t) {
     return (
       (t ||= M().GetDefaultTransport()),
       t == null
@@ -6980,12 +6980,12 @@ var Wn = class e extends L.Message {
           )
     );
   }
-  ((e.SendMsgNotifyOpenOverlayToTimelineEvent = Ye),
+  ((e.SendMsgNotifyOpenOverlayToTimelineEvent = N),
     (e.NotifyPhaseListChangedHandler = {
       name: `GameRecording.NotifyPhaseListChanged#1`,
       request: wr,
     }));
-  function Xe(e, t) {
+  function Ye(e, t) {
     return (
       (t ||= M().GetDefaultHandlerRegistry()),
       t == null
@@ -6999,8 +6999,8 @@ var Wn = class e extends L.Message {
           )
     );
   }
-  e.RegisterForNotifyPhaseListChanged = Xe;
-  function N(e, t) {
+  e.RegisterForNotifyPhaseListChanged = Ye;
+  function Xe(e, t) {
     return (
       (t ||= M().GetDefaultTransport()),
       t == null
@@ -7015,7 +7015,7 @@ var Wn = class e extends L.Message {
           )
     );
   }
-  e.NotifyPhaseListChanged = N;
+  e.NotifyPhaseListChanged = Xe;
   function Ze(e, t) {
     return (
       (t ||= M().GetDefaultTransport()),
@@ -12928,7 +12928,7 @@ e([n], $c.prototype, `m_mapThumbnailImages`, void 0);
 function el(e) {
   let t = (0, R.useRef)(null),
     n = pe(),
-    r = Xe(`useThumbnailAsURL`);
+    r = Je(`useThumbnailAsURL`);
   return (
     (0, R.useEffect)(() => {
       if (e && !r?.token?.reason) {
@@ -16162,7 +16162,7 @@ var vd = `default`,
       let e = d(`asset_sets`, `application_config`);
       (this.ValidateStoreDefault(e) &&
         e.forEach((e) => this.m_mapAssetSets.set(e.assetset_id, e)),
-        (this.m_SteamInterface = Je(new qe(ie.WEBAPI_BASE_URL))));
+        (this.m_SteamInterface = Ze(new Xe(ie.WEBAPI_BASE_URL))));
     }
     ValidateStoreDefault(e) {
       let t = e;
@@ -18042,7 +18042,7 @@ function mp(e) {
 function hp(e) {
   let { appid: t } = e,
     n = wd(t),
-    [r] = Ze(`branchset`, !1);
+    [r] = Ye(`branchset`, !1);
   return (0, W.jsxs)(`div`, {
     className: Lf,
     children: [

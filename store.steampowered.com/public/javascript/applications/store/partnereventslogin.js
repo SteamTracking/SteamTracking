@@ -5,12 +5,12 @@ import { o as e } from "./chunk~f025431ab0.js";
 import { It as t, dt as n } from "./chunk~01cfc309bf.js";
 import "./chunk~8681f5c764.js";
 import {
-  Sx as r,
-  Un as i,
+  Un as r,
+  Uy as i,
   Wn as a,
-  Wy as o,
-  cb as s,
-  tb as c,
+  eb as o,
+  sb as s,
+  vx as c,
 } from "./main.js";
 import "./chunk~7cbe6011f7.js";
 import { i as l, n as u, r as d, t as f } from "./chunk~2e8feda0b1.js";
@@ -27,14 +27,14 @@ function h(e) {
   });
 }
 function g() {
-  i(
+  r(
     (0, m.jsx)(h, { ownerWin: window, redirectURL: window.location.href }),
     window,
     { strTitle: s(`#Login_SignInTitle`) },
   );
 }
 function _(e, t) {
-  i(
+  r(
     (0, m.jsx)(h, { ownerWin: window, redirectURL: e, guestOption: t }),
     window,
     { strTitle: s(`#Login_SignInTitle`) },
@@ -42,8 +42,8 @@ function _(e, t) {
 }
 function v(e) {
   let { redirectURL: t, guestOption: n } = e,
-    [i] = (0, p.useState)(
-      new c(new o(r.WEBAPI_BASE_URL)).GetAnonymousServiceTransport(),
+    [r] = (0, p.useState)(
+      new o(new i(c.WEBAPI_BASE_URL)).GetAnonymousServiceTransport(),
     ),
     [a, s] = (0, p.useState)(!1);
   return (0, m.jsx)(`div`, {
@@ -51,7 +51,7 @@ function v(e) {
       ? (0, m.jsx)(u, {})
       : (0, m.jsx)(f, {
           autoFocus: !0,
-          transport: i,
+          transport: r,
           platform: 2,
           onComplete: (e) => {
             e == l.k_PrimaryDomainFail ? s(!0) : window.location.assign(t);

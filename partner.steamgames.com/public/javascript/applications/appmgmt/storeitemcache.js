@@ -11,9 +11,9 @@ import {
 import { It as a } from "./chunk~25a6634263.js";
 import { M as o, N as s } from "./chunk~0a99e05c44.js";
 import { I as c, L as l, M as u, z as d } from "./chunk~44f252525d.js";
-import { r as f, t as p } from "./chunk~70c16cc80c.js";
-import { F as m, I as h, L as g, t as _ } from "./chunk~a825a84845.js";
-import { t as v } from "./chunk~c55709d290.js";
+import { F as f, I as p, L as m, t as h } from "./chunk~a825a84845.js";
+import { t as g } from "./chunk~c55709d290.js";
+import { r as _, t as v } from "./chunk~70c16cc80c.js";
 import { t as y } from "./chunk~f3a565e188.js";
 function b() {}
 function x(e, t) {
@@ -393,7 +393,7 @@ var C = class e {
       case 6:
         r = this.m_mapHubCategoriesInFlight.get(e);
     }
-    return r && _.BDataRequestContainsOtherDataRequest(r.dataRequest, n)
+    return r && h.BDataRequestContainsOtherDataRequest(r.dataRequest, n)
       ? r.promise
       : null;
   }
@@ -563,7 +563,7 @@ var C = class e {
     return (
       (this.m_serviceTransport ||=
         (console.warn(`Service transport not initialized for StoreItemCache`),
-        p(new f(n.WEBAPI_BASE_URL)).GetAnonymousServiceTransport())),
+        v(new _(n.WEBAPI_BASE_URL)).GetAnonymousServiceTransport())),
       this.m_serviceTransport
     );
   }
@@ -577,26 +577,26 @@ var C = class e {
         }));
     let d = [];
     try {
-      let f = [];
+      let h = [];
       for (; e.length > 0;) {
         let t = e.splice(0, this.k_nMaxBatchSize);
         if ((d.push(t), this.m_bUsePartnerAPI)) {
           let e = i.Init(o);
           e.Body().set_include_unpublished(!1);
           let n = e.Body().getitems_request(!0);
-          (n.set_context(m(this.m_bUsePartnerAPI)),
+          (n.set_context(f(this.m_bUsePartnerAPI)),
             n.set_data_request(c.fromObject(r)),
             n.set_ids(t),
-            f.push(s.GetItems(this.GetServiceTransport(), e)));
+            h.push(s.GetItems(this.GetServiceTransport(), e)));
         } else {
           let e = i.Init(u);
-          (h(e, this.m_bUsePartnerAPI),
-            g(e, r),
+          (p(e, this.m_bUsePartnerAPI),
+            m(e, r),
             e.Body().set_ids(t),
-            f.push(l.GetItems(this.GetServiceTransport(), e)));
+            h.push(l.GetItems(this.GetServiceTransport(), e)));
         }
       }
-      (await Promise.all(f)).forEach((i, o) => {
+      (await Promise.all(h)).forEach((i, o) => {
         i.GetEResult() == 1
           ? i
               .Body()
@@ -681,7 +681,7 @@ var C = class e {
             a == 1 && (a = i.GetEResult()));
       });
     } catch (e) {
-      let t = v(e);
+      let t = g(e);
       return (
         console.error(
           `CStoreItemCache::InternalHandleLoadStoreItems failed: ` +
@@ -871,7 +871,7 @@ var C = class e {
     }
     let i = r.get(e.id());
     if (
-      (i ? i.MergeData(e, t) : ((i = new _(e, t)), r.set(e.id(), i)),
+      (i ? i.MergeData(e, t) : ((i = new h(e, t)), r.set(e.id(), i)),
       t.include_included_items && e.included_items(!1))
     ) {
       let n = t.included_item_data_request ?? {

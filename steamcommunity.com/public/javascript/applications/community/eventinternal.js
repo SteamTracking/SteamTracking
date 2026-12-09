@@ -3,21 +3,21 @@
 
 import { o as e } from "./chunk~f025431ab0.js";
 import {
-  Ct as t,
-  It as n,
-  R as r,
+  B as t,
+  Et as n,
+  Rt as r,
   S as i,
-  V as a,
-  k as o,
-  st as s,
-  wt as c,
-  z as l,
+  Tt as a,
+  U as o,
+  V as s,
+  k as c,
+  lt as l,
 } from "./chunk~01cfc309bf.js";
-import { X as u, c as d, dt as f, st as p } from "./chunk~35b0bf48ef.js";
+import { X as u, c as d, st as f, ut as p } from "./chunk~35b0bf48ef.js";
 import { t as m } from "./chunk~b986e50637.js";
 import { l as h } from "./chunk~3f4314f3b4.js";
-import { g, i as _ } from "./chunk~437071091c.js";
-import { t as v } from "./chunk~eefd71512b.js";
+import { t as g } from "./chunk~eefd71512b.js";
+import { i as _, p as v } from "./chunk~437071091c.js";
 import { o as y } from "./chunk~af36c62e9f.js";
 import { l as b } from "./chunk~0111fcd096.js";
 import {
@@ -43,14 +43,14 @@ import {
   zr as ae,
 } from "./main.js";
 import "./chunk~bf4b546728.js";
-var F = e(n()),
-  I = e(o()),
+var F = e(r()),
+  I = e(c()),
   L = `_2QW4jBjN1Zk-`,
   R = `wBp0X6XIyYg-`,
   z = `JGRxCB9gdso-`,
   B = `oLJu698DJfs-`,
   V = `KoQBt-5Be2g-`,
-  H = s(),
+  H = l(),
   U = (e) => {
     let {
         strLabel: t,
@@ -81,7 +81,7 @@ var F = e(n()),
             let e = I.default.CancelToken.source();
             a.current = e.cancel;
             try {
-              let n = await g.SearchCreatorHomeStore(t, i, e);
+              let n = await v.SearchCreatorHomeStore(t, i, e);
               if (e.token.reason || !c.current) return;
               o.current = T(
                 (0, H.jsx)(W, { list: n, fnSetCurator: r }),
@@ -150,7 +150,7 @@ var F = e(n()),
   G = i((e) => {
     let t = se();
     if (!t)
-      return (0, H.jsx)(v, {
+      return (0, H.jsx)(g, {
         string: k(`#Loading`),
         position: `center`,
         size: `medium`,
@@ -222,7 +222,7 @@ var F = e(n()),
   },
   q = i((e) => {
     let { record: t } = e,
-      n = f(t.clan_account_id);
+      n = p(t.clan_account_id);
     return (0, H.jsxs)(H.Fragment, {
       children: [
         (0, H.jsxs)(`div`, {
@@ -321,7 +321,7 @@ var F = e(n()),
                 !!p && (0, H.jsx)(oe, { creatorHome: p }),
               ],
             }),
-        !(!a || s) && (0, H.jsx)(v, { position: `center`, size: `medium` }),
+        !(!a || s) && (0, H.jsx)(g, { position: `center`, size: `medium` }),
         !!s && (0, H.jsx)(`div`, { children: s }),
         !!l &&
           (0, H.jsxs)(`div`, {
@@ -384,7 +384,7 @@ var F = e(n()),
                   }),
                 ],
               }),
-            (0, H.jsx)(p, {
+            (0, H.jsx)(f, {
               creatorID: t.GetCreatorHomeIdentifier(),
               bHideCreatorType: !0,
             }),
@@ -420,15 +420,15 @@ var F = e(n()),
         ];
       try {
         let i = N.COMMUNITY_BASE_URL + `migrate/ajaxcreateupdatesalepage`,
-          o = new URLSearchParams();
-        (o.append(`sessionid`, x()),
-          o.append(`salePageID`, e),
-          o.append(`clanAccountID`, `` + t),
-          n && o.append(`gidClanEvent`, n));
-        let s = await I.default.post(i, o, { withCredentials: !0 });
+          a = new URLSearchParams();
+        (a.append(`sessionid`, x()),
+          a.append(`salePageID`, e),
+          a.append(`clanAccountID`, `` + t),
+          n && a.append(`gidClanEvent`, n));
+        let s = await I.default.post(i, a, { withCredentials: !0 });
         if (s?.status == 200 && s?.data?.success == 1 && s?.data?.gidClanEvent)
           return (
-            a(() => {
+            o(() => {
               r.gid_clan_event ||
                 ((r.gid_clan_event = s.data.gidClanEvent),
                 (r.clan_account_id = t),
@@ -475,7 +475,7 @@ var F = e(n()),
           n?.status == 200 && n?.data?.success == 1 && n?.data?.data)
         )
           return (
-            a(() => {
+            o(() => {
               n.data.data.forEach((e) => {
                 (this.m_mapSaleIDToInfo.set(e.sale_page_id, e),
                   this.m_listSaleState.push(
@@ -512,11 +512,11 @@ var F = e(n()),
       return ((e.s_Singleton ||= new e()), e.s_Singleton);
     }
     constructor() {
-      r(this);
+      t(this);
     }
   };
-(C([l], Y.prototype, `m_mapSaleIDToInfo`, void 0),
-  C([l], Y.prototype, `m_listSaleState`, void 0));
+(C([s], Y.prototype, `m_mapSaleIDToInfo`, void 0),
+  C([s], Y.prototype, `m_listSaleState`, void 0));
 function se() {
   let [e, t] = F.useState(!Y.Get().BHasLoadCompleted());
   return (
@@ -531,7 +531,7 @@ function se() {
 }
 var X = class e {
   constructor() {
-    r(this);
+    t(this);
   }
   m_rgApps = [];
   m_rgClanAccountIDs = [];
@@ -568,17 +568,17 @@ var X = class e {
       i > 0;
     ) {
       let t = Math.min(i, 100),
-        o = { offset: e, nBatchSize: t, start_appid: n },
+        a = { offset: e, nBatchSize: t, start_appid: n },
         s = N.COMMUNITY_BASE_URL + `migrate/ajaxgetallapps`,
         c = null;
       try {
         let n = await I.default.get(s, {
-          params: o,
+          params: a,
           withCredentials: !0,
           cancelToken: r?.token,
         });
         if (n?.data?.success == 1 && n.data.apps) {
-          (a(() => {
+          (o(() => {
             if (e > this.m_rgApps.length)
               for (let t = this.m_rgApps.length; t < e; t++)
                 this.m_rgApps[t] = null;
@@ -632,8 +632,8 @@ var X = class e {
     console.error(`FetchClans: ajax request failed with error`, a.strErrorMsg);
   }
 };
-(C([l.shallow], X.prototype, `m_rgApps`, void 0),
-  C([l.shallow], X.prototype, `m_rgClanAccountIDs`, void 0));
+(C([s.shallow], X.prototype, `m_rgApps`, void 0),
+  C([s.shallow], X.prototype, `m_rgClanAccountIDs`, void 0));
 var ce = `vvKfa--ozEA-`,
   le = `oZ8bKUw8W-4-`,
   ue = `EZ-PZVqoIHM-`,
@@ -655,14 +655,14 @@ var ce = `vvKfa--ozEA-`,
       [l, u] = y(`autoload`, !0),
       [f, p] = y(`batch_size`, 1),
       [m, h] = y(`automigrate`, !1),
-      [g, _] = (0, F.useState)(!1),
+      [_, v] = (0, F.useState)(!1),
       [b, x] = y(`rolling`, 0),
       [S, C] = (0, F.useState)(new Set()),
       w = (0, F.useRef)(0),
       T = () => {
-        (_(!1), C(new Set()), i(r + s));
+        (v(!1), C(new Set()), i(r + s));
       },
-      E = () => _(!0),
+      E = () => v(!0),
       D = X.Get().GetApps(r, s, a),
       O = b == 0 ? D : D.filter((e) => !S.has(Number(e.id))).slice(0, b),
       k = (e, t) => {
@@ -685,7 +685,7 @@ var ce = `vvKfa--ozEA-`,
             {
               app: e,
               bAutoLoad: l,
-              bAutoMigrate: m || g,
+              bAutoMigrate: m || _,
               nMigrateBatchSize: f,
               fnOnCompletion: k,
             },
@@ -693,13 +693,13 @@ var ce = `vvKfa--ozEA-`,
           ),
         ),
         t &&
-          (0, H.jsx)(v, {
+          (0, H.jsx)(g, {
             size: `xlarge`,
             position: `center`,
             string: `initializing`,
           }),
         !D.length &&
-          (0, H.jsx)(v, {
+          (0, H.jsx)(g, {
             size: `xlarge`,
             position: `center`,
             string: `loading apps`,
@@ -750,15 +750,15 @@ var ce = `vvKfa--ozEA-`,
       p = `${N.COMMUNITY_BASE_URL}games/${u ? u.vanity_url : t}/partnerevents/`,
       m = i.length,
       h = n == m,
-      g = i.filter((e) => e.BIsVisibleEvent()),
-      y = g.length,
-      b = g.filter(
+      v = i.filter((e) => e.BIsVisibleEvent()),
+      y = v.length,
+      b = v.filter(
         (e) =>
           e.bOldAnnouncement &&
           u &&
           u.clanAccountID != e.announcementClanSteamID.GetAccountID(),
       ).length,
-      x = g.filter(
+      x = v.filter(
         (e) =>
           e.bOldAnnouncement &&
           !c.current.has(e.AnnouncementGID) &&
@@ -811,7 +811,7 @@ var ce = `vvKfa--ozEA-`,
                 children: `LOAD EVENTS`,
               })
             : o
-              ? (0, H.jsx)(v, { size: `small` })
+              ? (0, H.jsx)(g, { size: `small` })
               : C
                 ? (0, H.jsx)(`div`, {
                     className: he,
@@ -850,18 +850,18 @@ async function ve(e, t, n, r, i) {
   }
 }
 function ye(e) {
-  let [n, r] = F.useState(!0);
+  let [t, r] = F.useState(!0);
   return (
     F.useEffect(() => {
       (h.Init(), Promise.all([]).then(() => r(!1)));
     }, []),
-    n
-      ? (0, H.jsx)(v, { position: `center`, size: `medium` })
-      : (0, H.jsxs)(c, {
+    t
+      ? (0, H.jsx)(g, { position: `center`, size: `medium` })
+      : (0, H.jsxs)(n, {
           children: [
-            (0, H.jsx)(t, { path: u.MigrateSaleEvents(), component: G }),
-            (0, H.jsx)(t, { path: u.MigrateEvents(), component: ge }),
-            (0, H.jsx)(t, { component: ae }),
+            (0, H.jsx)(a, { path: u.MigrateSaleEvents(), component: G }),
+            (0, H.jsx)(a, { path: u.MigrateEvents(), component: ge }),
+            (0, H.jsx)(a, { component: ae }),
           ],
         })
   );

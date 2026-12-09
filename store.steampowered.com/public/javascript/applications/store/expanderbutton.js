@@ -3,16 +3,16 @@
 
 import { o as e } from "./chunk~f025431ab0.js";
 import { M as t, dt as n } from "./chunk~01cfc309bf.js";
-import { ko as r, wr as i } from "./main.js";
+import { Cr as r, Eo as i } from "./main.js";
 var a = e(t(), 1),
   o = `UsXiB1C-X8I-`,
   s = n();
 function c(e) {
   let { bExpanded: t, setExpanded: n } = e;
-  return (0, s.jsx)(i, {
+  return (0, s.jsx)(r, {
     className: (0, a.default)(o, t && `kQONFOetCiQ-`),
     onClick: () => n(!t),
-    children: (0, s.jsx)(r, { direction: `down` }),
+    children: (0, s.jsx)(i, { direction: `down` }),
   });
 }
 export { c as t };

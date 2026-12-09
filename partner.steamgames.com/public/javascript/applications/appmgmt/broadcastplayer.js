@@ -70,15 +70,15 @@ import {
 import { C as O, S as Me, x as Ne, y as Pe } from "./chunk~44f252525d.js";
 import { t as Fe } from "./chunk~9aa05d2c7d.js";
 import { _ as Ie } from "./chunk~e70aabe4d7.js";
-import { r as Le, t as Re } from "./chunk~70c16cc80c.js";
-import { n as ze, r as Be } from "./chunk~90b9831ad2.js";
-import { t as Ve } from "./chunk~aae8417744.js";
-import { o as He } from "./chunk~fc8a9e4879.js";
-import { n as Ue } from "./chunk~9d71b14b50.js";
-import { t as We } from "./chunk~f4e4ed5c17.js";
-import { t as Ge } from "./chunk~c55709d290.js";
-import { t as Ke } from "./chunk~eefd71512b.js";
-import { o as qe } from "./chunk~8ceeb46076.js";
+import { n as Le, r as Re } from "./chunk~90b9831ad2.js";
+import { t as ze } from "./chunk~aae8417744.js";
+import { o as Be } from "./chunk~fc8a9e4879.js";
+import { n as Ve } from "./chunk~9d71b14b50.js";
+import { t as He } from "./chunk~f4e4ed5c17.js";
+import { t as Ue } from "./chunk~c55709d290.js";
+import { t as We } from "./chunk~eefd71512b.js";
+import { o as Ge } from "./chunk~8ceeb46076.js";
+import { r as Ke, t as qe } from "./chunk~70c16cc80c.js";
 import {
   a as Je,
   c as Ye,
@@ -198,7 +198,7 @@ var ut =
       return (
         (r.state = {
           contextValue: { isMounting: !0 },
-          handleExited: r.handleExited.bind(Ve(r)),
+          handleExited: r.handleExited.bind(ze(r)),
           firstRender: !0,
         }),
         r
@@ -243,9 +243,9 @@ var ut =
           delete r.enter,
           delete r.exit,
           t === null
-            ? A.createElement(Be.Provider, { value: i }, a)
+            ? A.createElement(Re.Provider, { value: i }, a)
             : A.createElement(
-                Be.Provider,
+                Re.Provider,
                 { value: i },
                 A.createElement(t, r, a),
               )
@@ -255,7 +255,7 @@ var ut =
     );
   })(A.Component);
 ((ft.propTypes = {}), (ft.defaultProps = dt));
-var M = v(We()),
+var M = v(He()),
   pt = (function (e) {
     return (
       (e[(e.Chat = 0)] = `Chat`),
@@ -1402,7 +1402,7 @@ var jt = class e {
       let e = et();
       this.m_transport = e
         ? e.GetServiceTransport()
-        : Re(new Le(x.WEBAPI_BASE_URL)).GetServiceTransport();
+        : qe(new Ke(x.WEBAPI_BASE_URL)).GetServiceTransport();
     }
   },
   Mt = class {
@@ -1829,7 +1829,7 @@ var Rt = class extends V {
           { params: r, withCredentials: !0 },
         );
       } catch (e) {
-        let t = Ge(e);
+        let t = Ue(e);
         console.error(`Failed to get broadcast manifest!` + t.strErrorMsg, t);
       }
       if (!i || i.status != 200) {
@@ -2529,7 +2529,7 @@ var G = ie(),
         ...o,
         className: te(`crossfade`, r),
         children: (0, G.jsx)(
-          ze,
+          Le,
           {
             nodeRef: a,
             classNames: `crossfade-anim`,
@@ -2556,7 +2556,7 @@ function Ut(e) {
 }
 function Wt(e) {
   let { gidEvent: t } = e,
-    n = He(t);
+    n = Be(t);
   return n ? (0, G.jsx)(it, { event: n, language: ne(u.LANGUAGE) }) : null;
 }
 function Gt() {
@@ -2583,7 +2583,7 @@ var Kt = O((e) => {
       className: `BroadcastVideoWatchState`,
       style: { filter: `hue-rotate(40deg)` },
       children: [
-        i && (0, G.jsx)(Ke, {}),
+        i && (0, G.jsx)(We, {}),
         !i &&
           (0, G.jsx)(`div`, {
             className: `BroadcastVideoWatchState_Text`,
@@ -3430,7 +3430,7 @@ var Zt = 3200,
       if (!t || !this.props.onOpenLinkInNewWindow) return;
       let n = t.GetBroadcastInfo();
       if (!n) return;
-      let r = qe(`${x.STORE_BASE_URL}app/${n.m_strAppId}`);
+      let r = Ge(`${x.STORE_BASE_URL}app/${n.m_strAppId}`);
       (this.props.onOpenLinkInNewWindow(e, r), e.stopPropagation());
     }
     GetContextMenuItems() {
@@ -4204,7 +4204,7 @@ var cn = class extends A.Component {
     let { info: e } = this.state;
     if (!e) return null;
     let t = ``;
-    e.m_nViewerCount && (t = Ue(e.m_nViewerCount));
+    e.m_nViewerCount && (t = Ve(e.m_nViewerCount));
     let n = P.bValid && P.stream && P.stream[e.m_steamIDBroadcast],
       r =
         !this.props.bHideThumbnail &&

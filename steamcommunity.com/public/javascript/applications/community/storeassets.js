@@ -1,7 +1,7 @@
 /**** (c) Valve Corporation. Use is governed by the terms of the Steam Subscriber Agreement http://store.steampowered.com/subscriber_agreement/.
  ****/
 
-import { Qh as e, bm as t, np as n, um as r, vp as i } from "./main.js";
+import { dm as e, eg as t, np as n, vp as r, xm as i } from "./main.js";
 function a(e, t) {
   if (e[t]) {
     if (t == `community_icon`) {
@@ -9,61 +9,61 @@ function a(e, t) {
         .replace(/^steam\//, `images/`)
         .replace("${FILENAME}", `${e[t]}.jpg`)
         .replace(/\?.*$/, ``);
-      return `${i.MEDIA_CDN_COMMUNITY_URL}${n}`;
+      return `${r.MEDIA_CDN_COMMUNITY_URL}${n}`;
     }
     if (typeof e[t] == `string`) {
       let n = e.asset_url_format.replace("${FILENAME}", e[t]);
-      return `${i.STORE_ITEM_BASE_URL}${n}`;
+      return `${r.STORE_ITEM_BASE_URL}${n}`;
     }
   }
 }
-function o(t, n = `full`) {
-  let r = ``;
+function o(e, n = `full`) {
+  let i = ``;
   switch (n) {
     case `thumb`:
-      r = `.116x65`;
+      i = `.116x65`;
       break;
     case `600x338`:
-      r = `.600x338`;
+      i = `.600x338`;
       break;
     case `1920x1080`:
-      r = `.1920x1080`;
+      i = `.1920x1080`;
       break;
     case `full`:
-      r = ``;
+      i = ``;
       break;
     default:
-      e(n, `Invalid size: ${n}`);
+      t(n, `Invalid size: ${n}`);
   }
   return (
-    i.STORE_ITEM_BASE_URL + t.filename.replace(/\.([^.]+)(\?.*)?$/, `${r}.$1$2`)
+    r.STORE_ITEM_BASE_URL + e.filename.replace(/\.([^.]+)(\?.*)?$/, `${i}.$1$2`)
   );
 }
 function s(e) {
-  let { data: r } = t(e),
-    i = n();
-  if (r)
+  let { data: t } = i(e),
+    r = n();
+  if (t)
     return [
-      ...(r.all_ages_screenshots || []),
-      ...(!i && r.mature_content_screenshots
-        ? r.mature_content_screenshots
+      ...(t.all_ages_screenshots || []),
+      ...(!r && t.mature_content_screenshots
+        ? t.mature_content_screenshots
         : []),
     ].sort((e, t) => e.ordinal - t.ordinal);
 }
-function c(e, t = !1) {
-  let { data: n } = r({ appid: e });
-  if (n !== void 0)
-    return n === null
+function c(t, n = !1) {
+  let { data: i } = e({ appid: t });
+  if (i !== void 0)
+    return i === null
       ? null
-      : t && n.library_capsule_2x
-        ? a(n, `library_capsule_2x`)
-        : n.library_capsule
-          ? a(n, `library_capsule`)
-          : `${i.STORE_ITEM_BASE_URL}steam/apps/${e}/portrait.png`;
+      : n && i.library_capsule_2x
+        ? a(i, `library_capsule_2x`)
+        : i.library_capsule
+          ? a(i, `library_capsule`)
+          : `${r.STORE_ITEM_BASE_URL}steam/apps/${t}/portrait.png`;
 }
-function l(e, ...t) {
-  let { data: n } = r(e);
-  return u(n, ...t);
+function l(t, ...n) {
+  let { data: r } = e(t);
+  return u(r, ...n);
 }
 function u(e, ...t) {
   if (!e?.asset_url_format) return;

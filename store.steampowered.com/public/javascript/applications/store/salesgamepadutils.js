@@ -1,31 +1,31 @@
 /**** (c) Valve Corporation. Use is governed by the terms of the Steam Subscriber Agreement http://store.steampowered.com/subscriber_agreement/.
  ****/
 
-import { S as e, g as t, h as n, k as r } from "./chunk~4eed35ad1f.js";
+import { A as e, C as t, g as n, h as r } from "./chunk~4eed35ad1f.js";
 import { t as i } from "./chunk~4c13037b22.js";
 import {
-  Bb as a,
-  Jv as o,
-  Yc as s,
-  Yu as c,
-  in as l,
-  ix as u,
-  ld as d,
-  pS as f,
-  rl as p,
-  ux as m,
+  Ib as a,
+  Kc as o,
+  Ku as s,
+  Wv as c,
+  el as l,
+  ex as u,
+  in as d,
+  lS as f,
+  od as p,
+  ox as m,
 } from "./main.js";
-function h(e, t, r, o, l, u) {
-  if (!r) return;
-  if (!n(e.item_type)) {
+function h(e, t, n, c, u, d) {
+  if (!n) return;
+  if (!r(e.item_type)) {
     f(!1, `StoreItemWidgetSalePageAction: unexpected type: ` + e.item_type);
     return;
   }
-  let d = s(`${i(e, o)}${l ? `?${l}` : ``}`, t);
+  let p = o(`${i(e, c)}${u ? `?${u}` : ``}`, t);
   return {
     onClick: (e) => {
-      let t = c(e) || window;
-      u ? u(e) : d.startsWith(`steam://`) || (t.location.href = p(d));
+      let t = s(e) || window;
+      d ? d(e) : p.startsWith(`steam://`) || (t.location.href = l(p));
     },
     onOKActionDescription: a.Localize(`#Sale_Gamepad_Action_Select`),
   };
@@ -42,21 +42,21 @@ function g(e) {
         return e.appid;
     }
 }
-function _(n) {
+function _(r) {
   let i = u(),
-    { data: s } = o(i ? n : void 0),
-    c = g(s),
-    f = !!l(c),
-    { bIsOwned: p } = e(r(c)),
-    h = d(),
-    { mutate: _ } = t(c, !f, h),
-    v = !!p && s?.type != 10;
-  return !i || !m.logged_in || !c || v
+    { data: o } = c(i ? r : void 0),
+    s = g(o),
+    l = !!d(s),
+    { bIsOwned: f } = t(e(s)),
+    h = p(),
+    { mutate: _ } = n(s, !l, h),
+    v = !!f && o?.type != 10;
+  return !i || !m.logged_in || !s || v
     ? {}
     : {
         onOptionsButton: () => _(),
         onOptionsActionDescription: a.Localize(
-          f ? `#Sale_RemoveFromWishlist` : `#Sale_AddToWishlist`,
+          l ? `#Sale_RemoveFromWishlist` : `#Sale_AddToWishlist`,
         ),
       };
 }

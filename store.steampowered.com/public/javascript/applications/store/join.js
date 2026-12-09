@@ -12,18 +12,18 @@ import {
 import { t as o } from "./chunk~eefd71512b.js";
 import { r as s, t as c } from "./chunk~f162f235ea.js";
 import {
-  Cy as l,
-  Ey as u,
-  Nx as d,
-  PS as f,
-  Sx as p,
-  cb as m,
-  cl as h,
-  ll as g,
-  pr as _,
-  px as v,
-  wx as y,
-  yr as b,
+  AS as l,
+  Sy as u,
+  Ty as d,
+  al as f,
+  bx as p,
+  fr as m,
+  kx as h,
+  lx as g,
+  ol as _,
+  sb as v,
+  vr as y,
+  vx as b,
 } from "./main.js";
 import { t as x } from "./chunk~85f65a382b.js";
 function S(e) {
@@ -60,7 +60,7 @@ var w = `HQgdwH5tXUk-`,
   I,
   L = 864e5;
 function R(e) {
-  return `appinfo_${e}_${p.LANGUAGE}`;
+  return `appinfo_${e}_${b.LANGUAGE}`;
 }
 function z(e) {
   return !!(e && Date.now() - e.timeCached < L);
@@ -75,9 +75,9 @@ function B(e, t) {
           .forEach(({ value: e }) => r.set(e.appid, e));
         let i = n.slice().filter((e) => !r.has(e));
         if (i.length) {
-          let n = d.Init(h);
-          (n.Body().set_language(f(p.LANGUAGE)), n.Body().set_appids(i));
-          let a = await g.GetApps(e, n);
+          let n = h.Init(f);
+          (n.Body().set_language(l(b.LANGUAGE)), n.Body().set_appids(i));
+          let a = await _.GetApps(e, n);
           if (a.GetEResult() != 1) throw a.GetErrorMessage();
           a.Body()
             .toObject()
@@ -94,8 +94,8 @@ function B(e, t) {
   );
 }
 function V(e) {
-  let t = l(),
-    n = u();
+  let t = u(),
+    n = d();
   return i({
     queryKey: [`appinfo`, e],
     queryFn: async () => B(t, n).load(e),
@@ -108,7 +108,7 @@ function U(e) {
   return `?joinsessionid=${e}`;
 }
 function W(e) {
-  return (0, H.jsx)(_, {
+  return (0, H.jsx)(m, {
     className: D,
     onClick: () =>
       (window.location.href =
@@ -118,12 +118,12 @@ function W(e) {
 }
 function G(e) {
   let t = s(),
-    n = l();
+    n = u();
   return t.isSuccess
     ? t.data?.sessions?.length > 0
       ? (0, H.jsxs)(H.Fragment, {
           children: [
-            (0, H.jsx)(b, {
+            (0, H.jsx)(y, {
               className: M,
               children: `Available Steam Sessions:`,
             }),
@@ -140,7 +140,7 @@ function G(e) {
                         children: t.machine_name,
                       }),
                       (0, H.jsx)(`div`, { className: j, children: t.os_name }),
-                      (0, H.jsx)(_, {
+                      (0, H.jsx)(m, {
                         className: D,
                         onClick: () =>
                           c(
@@ -188,7 +188,7 @@ function K(e) {
             className: T,
             children: (0, H.jsx)(`iframe`, { src: e.sessionLiveDataUrl }),
           }),
-          p.IN_CLIENT
+          b.IN_CLIENT
             ? (0, H.jsx)(`div`, {
                 className: E,
                 children: (0, H.jsx)(W, { ...e, children: `Launch Game` }),
@@ -197,25 +197,25 @@ function K(e) {
                 children: [
                   (0, H.jsx)(`div`, {
                     className: E,
-                    children: y.logged_in
+                    children: p.logged_in
                       ? (0, H.jsx)(G, { ...e })
                       : (0, H.jsxs)(H.Fragment, {
                           children: [
-                            (0, H.jsx)(b, {
+                            (0, H.jsx)(y, {
                               children: `Login to join on another device`,
                             }),
-                            (0, H.jsx)(_, {
+                            (0, H.jsx)(m, {
                               onClick: x,
-                              children: m(`#Login_SignIn`),
+                              children: v(`#Login_SignIn`),
                             }),
                           ],
                         }),
                   }),
-                  !p.IN_MOBILE_WEBVIEW &&
+                  !b.IN_MOBILE_WEBVIEW &&
                     (0, H.jsxs)(`div`, {
                       className: `SqHuEyf-R0c-`,
                       children: [
-                        (0, H.jsx)(b, { children: `Or launch on this PC` }),
+                        (0, H.jsx)(y, { children: `Or launch on this PC` }),
                         (0, H.jsx)(W, { ...e, children: `Launch Game Here` }),
                       ],
                     }),
@@ -226,7 +226,7 @@ function K(e) {
     : (0, H.jsx)(o, {});
 }
 function q() {
-  let e = v(`multiplayersession_join`, `application_config`),
+  let e = g(`multiplayersession_join`, `application_config`),
     { header: n, body: r } = S(new URLSearchParams(t().search).get(`jws`)) || {
       header: {},
       body: {},

@@ -2602,6 +2602,55 @@ div.bb_table div.bb_table_td img.sharedFilePreviewImage
 video.bb_video {
 	width: 100%;
 }
+
+/* [carousel] bb code component. One image per screen, swipe or scroll sideways */
+div.bb_carousel {
+	display: flex;
+	overflow-x: auto;
+	scroll-snap-type: x mandatory;
+	overscroll-behavior-x: contain;
+}
+
+div.bb_carousel > img {
+	flex: 0 0 100%;
+	min-width: 0px;
+	max-width: 100%;
+	scroll-snap-align: start;
+	object-fit: contain;
+}
+
+/* Native scroll markers as pills styled the same as our React carousel's pills in browsers that support it. Other browsers keep a horizontal snapping scrollbar. */
+@supports ( scroll-marker-group: after ) {
+	div.bb_carousel {
+		scroll-marker-group: after;
+		scrollbar-width: none;
+	}
+
+	div.bb_carousel::scroll-marker-group {
+		display: flex;
+		justify-content: center;
+		gap: 2px;
+		margin-top: 12px;
+		padding-bottom: 12px;
+	}
+
+	div.bb_carousel > img::scroll-marker {
+		content: '';
+		width: 16px;
+		height: 8px;
+		margin: 6px 0px;
+		border-radius: 4px;
+		background-color: #ffffff;
+		opacity: 0.15;
+		transition: width 0.15s ease-in-out, opacity 0.15s ease-in-out;
+	}
+
+	div.bb_carousel > img::scroll-marker:target-current {
+		width: 24px;
+		opacity: 1;
+	}
+}
+
 .bb_ul > li {
     list-style-position: outside;
 	list-style-type: disc;

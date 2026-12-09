@@ -3743,7 +3743,11 @@ function _(_) {
     [_] = _(_, {
       include_assets: !0,
     }),
-    [_, _] = _(() => [_?.GetEventType(), _?.BHasTag(`vo_marketing_message`)]),
+    [_, _, _] = _(() => [
+      _?.GetEventType(),
+      _?.BHasTag(`vo_marketing_message`),
+      _?.BHasSaleEnabled(),
+    ]),
     _ = _ == 36,
     _ = null;
   _ === 2
@@ -3815,7 +3819,11 @@ function _(_) {
                     children: _(`#selectimage_tip_design_title`),
                   }),
                   `: `,
-                  _(`#selectimage_tip_capsule_1`),
+                  _(
+                    _
+                      ? `#selectimage_tip_capsule_sale_1`
+                      : `#selectimage_tip_capsule_1`,
+                  ),
                 ],
               }),
               (0, _.jsxs)(`p`, {
@@ -3824,7 +3832,11 @@ function _(_) {
                     children: _(`#selectimage_tip_usage_title`),
                   }),
                   `: `,
-                  _(`#selectimage_tip_capsule_2`),
+                  _(
+                    _
+                      ? `#selectimage_tip_capsule_sale_2`
+                      : `#selectimage_tip_capsule_2`,
+                  ),
                 ],
               }),
             ],
@@ -3837,7 +3849,11 @@ function _(_) {
                 children: _(`#selectimage_tip_design_title`),
               }),
               `: `,
-              _(`#selectimage_tip_background_1`),
+              _(
+                _
+                  ? `#selectimage_tip_background_sale_1`
+                  : `#selectimage_tip_background_1`,
+              ),
             ],
           }),
         }))

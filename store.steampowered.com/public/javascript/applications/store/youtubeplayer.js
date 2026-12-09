@@ -4,23 +4,24 @@
 import { o as e } from "./chunk~f025431ab0.js";
 import { It as t, dt as n, ot as r } from "./chunk~01cfc309bf.js";
 import { t as i } from "./chunk~eefd71512b.js";
+import { n as a } from "./chunk~a393b9c0b6.js";
 import {
-  Cy as a,
-  Ky as o,
-  Qy as s,
-  Rc as c,
-  Yy as l,
-  Zb as u,
-  cS as d,
-  cb as f,
-  gl as p,
+  FS as o,
+  Fc as s,
+  Gy as c,
+  Jy as l,
+  Sy as u,
+  Zy as d,
+  eS as f,
+  eu as p,
   iS as m,
-  ru as h,
-  sx as g,
-  ux as _,
-  zS as v,
+  ox as h,
+  pl as g,
+  qb as _,
+  rx as v,
+  sb as y,
 } from "./main.js";
-var y = {
+var b = {
   countrycodes: {
     countries: {
       AF: `Afghanistan`,
@@ -363,7 +364,7 @@ var y = {
     },
   },
 }.countrycodes;
-function b(e, t) {
+function x(e, t) {
   switch (e.preference_state) {
     case 0:
     case 1:
@@ -383,7 +384,7 @@ function b(e, t) {
       }
   }
 }
-function x(e) {
+function S(e) {
   switch (e.preference_state) {
     case 0:
     case 1:
@@ -392,58 +393,58 @@ function x(e) {
       return !0;
   }
 }
-async function S(e, t, n, r) {
-  if (v(r)) return { version: 1, preference_state: 0 };
+async function C(e, t, n, r) {
+  if (o(r)) return { version: 1, preference_state: 0 };
   if (t) {
-    let t = (await s.GetCookiePreferences(e, {})).Body().toObject().preferences;
+    let t = (await d.GetCookiePreferences(e, {})).Body().toObject().preferences;
     if (t && t.version !== void 0 && t.version != 0) return t;
   }
   try {
-    let e = o(l);
+    let e = c(l);
     if (e) {
       let t = JSON.parse(e);
       if (t && t.version !== void 0 && t.version != 0) return t;
     }
   } catch {}
-  return n in y.eucountries || n in y.eeacountries || n === `CH`
+  return n in b.eucountries || n in b.eeacountries || n === `CH`
     ? { version: 1, preference_state: 4 }
     : { version: 1, preference_state: 0 };
 }
-function C(e) {
+function w(e) {
   return {
     queryKey: [`CookiePreferences`],
-    queryFn: () => S(e, _.logged_in, g.COUNTRY, g.EREALM),
+    queryFn: () => C(e, h.logged_in, v.COUNTRY, v.EREALM),
   };
 }
-function w() {
-  let e = a();
-  return r(C(e));
+function T() {
+  let e = u();
+  return r(w(e));
 }
-function T(e) {
-  let { data: t } = w();
-  return t ? b(t, e) : void 0;
+function E(e) {
+  let { data: t } = T();
+  return t ? x(t, e) : void 0;
 }
-function E() {
-  let { data: e } = w();
-  return e ? !x(e) : void 0;
+function D() {
+  let { data: e } = T();
+  return e ? !S(e) : void 0;
 }
-var D = 20,
-  O = /^.*youtube[^v]+v=(.{11}).*/,
-  k = /^.*youtu\.be\/(.{11}).*/,
-  A = /^.*youtube.*\/embed\/(.{11}).*/,
-  j = /^.*[?&]t=([^&]+)(?:&|$)/,
-  M = /^(?:(?:([\d]+)h)?(?:([\d]+)m)?(?:([\d]+)s)?|([\d]+))$/;
-function N(e) {
-  return !!P(e);
-}
+var O = 20,
+  k = /^.*youtube[^v]+v=(.{11}).*/,
+  A = /^.*youtu\.be\/(.{11}).*/,
+  j = /^.*youtube.*\/embed\/(.{11}).*/,
+  M = /^.*[?&]t=([^&]+)(?:&|$)/,
+  N = /^(?:(?:([\d]+)h)?(?:([\d]+)m)?(?:([\d]+)s)?|([\d]+))$/;
 function P(e) {
-  return (e?.length < D ? void 0 : O.exec(e) || k.exec(e) || A.exec(e))?.[1];
+  return !!F(e);
 }
 function F(e) {
-  return j.exec(e)?.[1];
+  return (e?.length < O ? void 0 : k.exec(e) || A.exec(e) || j.exec(e))?.[1];
 }
 function I(e) {
-  let t = M.exec(e);
+  return M.exec(e)?.[1];
+}
+function L(e) {
+  let t = N.exec(e);
   if (!(t?.[1] || t?.[2] || t?.[3] || t?.[4])) return;
   if (t?.[4]) return parseInt(t?.[4]);
   let n = 0;
@@ -454,53 +455,43 @@ function I(e) {
     n
   );
 }
-function L(e) {
-  let t = P(e);
+function R(e) {
+  let t = F(e);
   if (!t) return;
-  let n = F(e);
-  return { strVideoID: t, nStartSeconds: n ? I(n) : void 0 };
+  let n = I(e);
+  return { strVideoID: t, nStartSeconds: n ? L(n) : void 0 };
 }
-var R = e(t(), 1),
-  z = n();
-function B(e) {
-  let t = p(e, e.options);
-  return (0, z.jsx)(`span`, { ref: t, style: { fontSize: 0 } });
-}
-var V = R.forwardRef(function (e, t) {
-    let { onLeave: n, onEnter: r, options: i, ...a } = e,
-      o = p(e, e.options),
-      s = h(o, t);
-    return (0, z.jsx)(`div`, { ref: s, ...a });
-  }),
-  H = 0,
-  U = [];
-function W(e) {
-  if (H == 2) e && e();
+var z = e(t()),
+  B = n(),
+  V = 0,
+  H = [];
+function U(e) {
+  if (V == 2) e && e();
   else {
-    if (H == 0) {
+    if (V == 0) {
       let e = document.createElement(`script`);
       e.src = `https://www.youtube.com/iframe_api`;
       let t = document.getElementsByTagName(`script`)[0];
-      (t.parentNode?.insertBefore(e, t), (window.onYouTubeIframeAPIReady = q));
+      (t.parentNode?.insertBefore(e, t), (window.onYouTubeIframeAPIReady = K));
     }
-    e && (U.includes(e) || U.push(e));
+    e && (H.includes(e) || H.push(e));
   }
 }
-function G(e = !0) {
-  let t = T(`youtube`);
-  (0, R.useEffect)(() => {
-    t && e && W();
+function W(e = !0) {
+  let t = E(`youtube`);
+  (0, z.useEffect)(() => {
+    t && e && U();
   }, [t, e]);
 }
-function K(e) {
-  d(U, e);
+function G(e) {
+  m(H, e);
 }
-function q() {
-  H = 2;
-  for (let e of U) e();
-  U = [];
+function K() {
+  V = 2;
+  for (let e of H) e();
+  H = [];
 }
-var J = class e extends R.Component {
+var q = class e extends z.Component {
   m_strPlayerID = ``;
   m_player = null;
   m_playerContainer = null;
@@ -512,7 +503,7 @@ var J = class e extends R.Component {
       (this.state = { bYoutubeLoaded: !1 }));
   }
   componentWillUnmount() {
-    (this.DestroyPlayer(), K(this.OnYoutubeScriptsReady));
+    (this.DestroyPlayer(), G(this.OnYoutubeScriptsReady));
   }
   shouldComponentUpdate(e, t) {
     if (!this.m_player) return !1;
@@ -556,7 +547,7 @@ var J = class e extends R.Component {
       this.m_playerContainer != e &&
       ((this.m_playerContainer = e),
       this.DestroyPlayer(),
-      W(this.OnYoutubeScriptsReady));
+      U(this.OnYoutubeScriptsReady));
   }
   OnYoutubeScriptsReady() {
     this.CreatePlayer(this.props);
@@ -647,39 +638,39 @@ var J = class e extends R.Component {
       (e && this.m_player.seekTo(0, !0), this.m_player.playVideo());
   }
   render() {
-    return (0, z.jsx)(Y, {
+    return (0, B.jsx)(J, {
       video: this.props.video,
-      children: (0, z.jsx)(
-        V,
+      children: (0, B.jsx)(
+        a,
         {
           onLeave: this.props.autopause ? this.OnPlayerLeftView : void 0,
           ref: this.BindPlayerContainer,
-          className: c(`YoutubePlayer`, this.props.classnames),
-          children: (0, z.jsx)(i, { className: `YoutubePlayerThrobber` }),
+          className: s(`YoutubePlayer`, this.props.classnames),
+          children: (0, B.jsx)(i, { className: `YoutubePlayerThrobber` }),
         },
         this.m_strPlayerID,
       ),
     });
   }
 };
-(u([m], J.prototype, `BindPlayerContainer`, null),
-  u([m], J.prototype, `OnYoutubeScriptsReady`, null),
-  u([m], J.prototype, `CreatePlayer`, null),
-  u([m], J.prototype, `OnPlayerReady`, null),
-  u([m], J.prototype, `OnPlayerStateChange`, null),
-  u([m], J.prototype, `OnError`, null),
-  u([m], J.prototype, `OnPlayerLeftView`, null),
-  u([m], J.prototype, `PlayVideo`, null));
-function Y(e) {
+(_([f], q.prototype, `BindPlayerContainer`, null),
+  _([f], q.prototype, `OnYoutubeScriptsReady`, null),
+  _([f], q.prototype, `CreatePlayer`, null),
+  _([f], q.prototype, `OnPlayerReady`, null),
+  _([f], q.prototype, `OnPlayerStateChange`, null),
+  _([f], q.prototype, `OnError`, null),
+  _([f], q.prototype, `OnPlayerLeftView`, null),
+  _([f], q.prototype, `PlayVideo`, null));
+function J(e) {
   let { video: t, children: n } = e;
-  return T(`youtube`)
+  return E(`youtube`)
     ? n
-    : (0, z.jsx)(`a`, {
+    : (0, B.jsx)(`a`, {
         href: `https://www.youtube.com/watch?v=${t}`,
-        children: f(`#EventCalendar_WatchYouTubeVideo`),
+        children: y(`#EventCalendar_WatchYouTubeVideo`),
       });
 }
-function X(e) {
+function Y(e) {
   let t = new URLSearchParams({
     autoplay: e.autoplay ? `1` : `0`,
     controls: e.controls ? `1` : `0`,
@@ -695,21 +686,21 @@ function X(e) {
     `https://www.youtube-nocookie.com/embed/${encodeURIComponent(e.video)}?${t.toString()}`
   );
 }
-function Z(e) {
+function X(e) {
   let { video: t, autopause: n, className: r } = e,
-    i = R.useRef(null),
-    a = R.useRef(null),
-    o = R.useRef(void 0),
-    s = R.useCallback(() => {
+    i = z.useRef(null),
+    a = z.useRef(null),
+    o = z.useRef(void 0),
+    s = z.useCallback(() => {
       typeof i.current?.pauseVideo == `function` && i.current.pauseVideo();
     }, []),
-    c = R.useCallback((e) => {
+    c = z.useCallback((e) => {
       o.current = e.isIntersecting;
     }, []),
-    l = p({ onLeave: n ? s : void 0, onIntersectionChange: c }),
-    u = h(a, l);
+    l = g({ onLeave: n ? s : void 0, onIntersectionChange: c }),
+    u = p(a, l);
   return (
-    R.useEffect(() => {
+    z.useEffect(() => {
       let e = () => {
           o.current === !1 && s();
         },
@@ -718,16 +709,16 @@ function Z(e) {
             (i.current = new YT.Player(a.current, { events: { onReady: e } }));
         };
       return (
-        n && W(t),
+        n && U(t),
         () => {
-          (K(t), (i.current = null));
+          (G(t), (i.current = null));
         }
       );
     }, [n, s]),
-    (0, z.jsx)(`iframe`, {
+    (0, B.jsx)(`iframe`, {
       ref: u,
       className: r,
-      src: X(e),
+      src: Y(e),
       title: t,
       allow: `autoplay; encrypted-media; picture-in-picture; web-share`,
       allowFullScreen: !0,
@@ -735,15 +726,4 @@ function Z(e) {
     })
   );
 }
-export {
-  B as a,
-  L as c,
-  G as i,
-  E as l,
-  Z as n,
-  V as o,
-  J as r,
-  N as s,
-  Y as t,
-  T as u,
-};
+export { P as a, E as c, W as i, X as n, R as o, q as r, D as s, J as t };

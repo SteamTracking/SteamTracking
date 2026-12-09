@@ -3,9 +3,9 @@
 
 import { At as e, cn as t, rt as n, vt as r } from "./chunk~de7f2df91c.js";
 import { g as i, h as a } from "./chunk~1fa4b8f2ff.js";
-import { r as o, t as s } from "./chunk~70c16cc80c.js";
-import { a as c, n as l, t as u } from "./chunk~2e8feda0b1.js";
+import { a as o, n as s, t as c } from "./chunk~2e8feda0b1.js";
 import "./chunk~8681f5c764.js";
+import { r as l, t as u } from "./chunk~70c16cc80c.js";
 var d = t(e()),
   f = r();
 function p() {
@@ -29,7 +29,7 @@ function p() {
 function m(e) {
   let { redirectUrl: t = n.PARTNER_BASE_URL, closeModal: r } = e,
     a = (0, d.useRef)(
-      s(new o(n.WEBAPI_BASE_URL)).GetServiceTransport(),
+      u(new l(n.WEBAPI_BASE_URL)).GetServiceTransport(),
     ).current,
     [p, m] = (0, d.useState)(!1);
   return (0, f.jsx)(i, {
@@ -37,12 +37,12 @@ function m(e) {
     hideTopBar: !0,
     bDisableBackgroundDismiss: !0,
     children: p
-      ? (0, f.jsx)(l, {})
-      : (0, f.jsx)(u, {
+      ? (0, f.jsx)(s, {})
+      : (0, f.jsx)(c, {
           platform: 2,
           transport: a,
           onComplete: (e) => {
-            e == c.k_PrimaryDomainFail ? m(!0) : window.location.assign(t);
+            e == o.k_PrimaryDomainFail ? m(!0) : window.location.assign(t);
           },
           autoFocus: !0,
           theme: `modal`,

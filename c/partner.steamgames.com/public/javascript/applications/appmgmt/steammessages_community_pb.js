@@ -1908,7 +1908,7 @@ var _ = _(_(), 1),
     constructor(_ = null) {
       (super(),
         _.prototype.steamids_nonmembers || _(_._()),
-        _.Message.initialize(this, _, 0, -1, [1], null));
+        _.Message.initialize(this, _, 0, -1, [1, 2], null));
     }
     static sm_m;
     static sm_mbf;
@@ -1919,6 +1919,14 @@ var _ = _(_(), 1),
           fields: {
             steamids_nonmembers: {
               _: 1,
+              _: !0,
+              _: !0,
+              _: _.readUint64String,
+              pbr: _.readPackedUint64String,
+              _: _.writeRepeatedUint64String,
+            },
+            steamids_officers: {
+              _: 2,
               _: !0,
               _: !0,
               _: _.readUint64String,
@@ -5182,7 +5190,7 @@ var _ = _(_(), 1),
   function _(_, _, _) {
     return _.SendMsg(`Community.VerifyClanMembership#1`, _(_, _, _), _, {
       bConstMethod: !0,
-      ePrivilege: 0,
+      ePrivilege: 2,
       eWebAPIKeyRequirement: 2,
     });
   }

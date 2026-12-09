@@ -159,6 +159,11 @@ message CStoreQueryFilters {
 	repeated uint32 creator_clan_account_ids_exclude = 46;
 	optional .CStoreQueryFilters_PlatformFilter platform_filter = 47;
 	repeated uint32 mod_for_engine_appids = 48;
+	repeated .CStoreQueryFilters_CategoryFilter categoryids_must_match = 49;
+}
+
+message CStoreQueryFilters_CategoryFilter {
+	repeated uint32 categoryids = 1;
 }
 
 message CStoreQueryFilters_CompatibilityFilter {

@@ -34,8 +34,8 @@ import {
   _,
   _,
 } from "./chunk~3f4314f3b4.js";
-import { _, _, _ } from "./chunk~437071091c.js";
 import { _ } from "./chunk~eefd71512b.js";
+import { _, _, _ } from "./chunk~437071091c.js";
 import {
   _,
   _,
@@ -280,6 +280,12 @@ function _() {
 function _() {
   return !1;
 }
+function _(_, _) {
+  let _ = `${_}curator/${_.clanSteamID.GetAccountID()}`;
+  return _.BIsCreatorHomeSaleLanding() && _.GetSaleVanity()
+    ? `${_}/sale/${encodeURIComponent(_.GetSaleVanity().toLowerCase())}`
+    : _;
+}
 function _(_) {
   return _.clanSteamID.GetAccountID() === 45479024 && !1;
 }
@@ -360,7 +366,7 @@ function _(_, _, _, _) {
         ? _
           ? `${_(_)}/${_.GetSaleUpdateLandingPageVanity()}`
           : _
-            ? `${_}curator/${_.clanSteamID.GetAccountID()}`
+            ? _(_, _)
             : _ +
               _(
                 _.clanSteamID.GetAccountID(),
@@ -376,7 +382,7 @@ function _(_, _, _, _) {
       if (_.clanSteamID.GetAccountID() == _())
         return `${_.STORE_BASE_URL}meetsteam/${_}`;
       if (_) return `${_(_)}/${_.GetSaleUpdateLandingPageVanity()}`;
-      if (_) return `${_}curator/${_.clanSteamID.GetAccountID()}`;
+      if (_) return _(_, _);
       {
         let _ = _.appid
             ? `app/${_.appid}`
@@ -9117,17 +9123,21 @@ function _(_) {
 function _(_) {
   let _ = _(),
     _ = _(940),
-    _ = String(_(_.args, `autoadvance`)).toLowerCase() === `true`;
-  return (0, _.jsx)(_, {
-    hideArrows: !_,
-    hidePips: _,
-    visibleElements: 1,
-    useTestScrollbar: !1,
-    bLazyRenderChildren: !0,
-    screenIsWide: _,
-    bAutoAdvance: _,
-    className: _,
-    children: _.children,
+    _ = String(_(_.args, `autoadvance`)).toLowerCase() === `true`,
+    _ = _.useContext(_);
+  return (0, _.jsx)(_.Provider, {
+    value: _ || !_,
+    children: (0, _.jsx)(_, {
+      hideArrows: !_,
+      hidePips: _,
+      visibleElements: 1,
+      useTestScrollbar: !1,
+      bLazyRenderChildren: !0,
+      screenIsWide: _,
+      bAutoAdvance: _,
+      className: _,
+      children: _.children,
+    }),
   });
 }
 var _ = `FQV2hlT8BYs-`;

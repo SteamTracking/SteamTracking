@@ -22,11 +22,11 @@ import {
   _,
   _,
 } from "./chunk~3126832f23.js?contenthash=B40GC_DU";
-import { _, _ } from "./chunk~6780060d19.js?contenthash=DY1KwpyA";
+import { _, _ } from "./chunk~6780060d19.js?contenthash=BYNUKqnG";
 import { _ } from "./chunk~7f38fefeac.js?contenthash=B2NENpWg";
-import { _, _ } from "./chunk~1fa4b8f2ff.js?contenthash=CZbZFeUg";
+import { _, _ } from "./chunk~1fa4b8f2ff.js?contenthash=DfKJIvF2";
 import { _ } from "./chunk~68b7e78d68.js?contenthash=CsFhGy-4";
-import { _ } from "./chunk~fac4c69429.js?contenthash=6PIMSVfL";
+import { _ } from "./chunk~fac4c69429.js?contenthash=Cwp7tNin";
 import {
   _,
   _,
@@ -35,18 +35,18 @@ import {
   _,
   _,
   _,
-} from "./chunk~6b8ddcaac8.js?contenthash=ghTqZieM";
-import { _, _, _, _ } from "./chunk~cbbb6ae37c.js?contenthash=ehHkdWfI";
+} from "./chunk~6b8ddcaac8.js?contenthash=BIUhPHmC";
+import { _, _, _, _ } from "./chunk~cbbb6ae37c.js?contenthash=CnIQAUjq";
 import { _ } from "./chunk~9302435e81.js?contenthash=DpC9ZrAj";
 import "./chunk~19394a4118.js?contenthash=Bcss-IZs";
 import "./chunk~6efc40bd45.js?contenthash=BD8MmAIt";
 import { _ } from "./chunk~25a6634263.js?contenthash=DFHxRlLQ";
 import { _ } from "./chunk~ede3e357a2.js?contenthash=Cc5o6zVM";
-import { _ } from "./library.js?contenthash=BB-VKQKg";
-import { _ } from "./chunk~70c16cc80c.js?contenthash=CzPLM41J";
+import { _ } from "./library.js?contenthash=D-hiFXAo";
+import { _ } from "./chunk~70c16cc80c.js?contenthash=BWJ-HHuK";
 import "./chunk~31ad425656.js?contenthash=_TsKeIxN";
-import { _ } from "./chunk~92931c6310.js?contenthash=0gzPAWIg";
-import { _ } from "./chunk~7b4b9eb713.js?contenthash=C26Rj8fj";
+import { _ } from "./chunk~92931c6310.js?contenthash=BhyUsNAh";
+import { _ } from "./chunk~7b4b9eb713.js?contenthash=BJxUjs12";
 var _ = _(_(), 1),
   _ = _();
 (0, _.createContext)(!1);
@@ -619,16 +619,25 @@ var _ = class {
           }
         } catch (_) {
           let _ = _(_);
-          _.errorCode != 52 &&
-            console.error(
-              `LoadAdjacentPartnerEvents hit error on appid:` +
-                _ +
-                ` clanAccount:` +
-                (_ ? _.GetAccountID() : 0) +
-                ` ` +
-                _.strErrorMsg,
-              _,
-            );
+          _.errorCode == 42
+            ? console.warn(
+                `LoadAdjacentPartnerEvents found no group for appid:` +
+                  _ +
+                  ` clanAccount:` +
+                  (_ ? _.GetAccountID() : 0) +
+                  ` ` +
+                  _.strErrorMsg,
+              )
+            : _.errorCode != 52 &&
+              console.error(
+                `LoadAdjacentPartnerEvents hit error on appid:` +
+                  _ +
+                  ` clanAccount:` +
+                  (_ ? _.GetAccountID() : 0) +
+                  ` ` +
+                  _.strErrorMsg,
+                _,
+              );
         }
       } else {
         let _ = this.m_mapAdjacentAnnouncementGIDs.get(_),

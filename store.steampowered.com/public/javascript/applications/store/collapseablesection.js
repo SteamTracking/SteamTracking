@@ -5,14 +5,14 @@ import { o as e } from "./chunk~f025431ab0.js";
 import { It as t, dt as n, l as r } from "./chunk~01cfc309bf.js";
 import { s as i } from "./chunk~2f8c67b4de.js";
 import {
-  Rc as a,
-  Yr as o,
-  as as s,
-  cb as c,
-  cs as l,
-  kr as u,
-  pr as d,
-  ul as f,
+  Fc as a,
+  Jr as o,
+  Or as s,
+  fr as c,
+  os as l,
+  rs as u,
+  sb as d,
+  sl as f,
 } from "./main.js";
 var p = e(t()),
   m = `-POP4zTRo6U-`,
@@ -25,31 +25,31 @@ function y(e) {
       title: t,
       tooltip: n,
       getMinimized: o,
-      toggleMinimized: s,
-      className: c,
-      children: l,
+      toggleMinimized: c,
+      className: l,
+      children: u,
       elAdditionalButtons: d,
     } = e,
     p = r(() => o());
   return (0, v.jsxs)(v.Fragment, {
     children: [
       (0, v.jsxs)(`div`, {
-        className: a(c, m, g, `SectionTitleHeader`),
+        className: a(l, m, g, `SectionTitleHeader`),
         children: [
           (0, v.jsxs)(`div`, {
             className: a(i, `EventEditorTextTitle`),
-            children: [t, !!n && (0, v.jsx)(u, { tooltip: n })],
+            children: [t, !!n && (0, v.jsx)(s, { tooltip: n })],
           }),
           (0, v.jsxs)(`div`, {
             className: h,
             children: [
               d,
-              (0, v.jsx)(x, { bIsMinimized: p, fnToggleMinimize: s }),
+              (0, v.jsx)(x, { bIsMinimized: p, fnToggleMinimize: c }),
             ],
           }),
         ],
       }),
-      !p && (0, v.jsx)(f, { children: l }),
+      !p && (0, v.jsx)(f, { children: u }),
     ],
   });
 }
@@ -65,13 +65,13 @@ function b(e) {
 function x(e) {
   let { bIsMinimized: t, fnToggleMinimize: n } = e;
   return (0, v.jsx)(o, {
-    toolTipContent: c(
+    toolTipContent: d(
       t ? `#Section_Maximize_Tooltip` : `#Section_Minimize_Tooltip`,
     ),
-    children: (0, v.jsx)(d, {
+    children: (0, v.jsx)(c, {
       className: _,
       onClick: n,
-      children: e.bIsMinimized ? (0, v.jsx)(s, {}) : (0, v.jsx)(l, {}),
+      children: e.bIsMinimized ? (0, v.jsx)(u, {}) : (0, v.jsx)(l, {}),
     }),
   });
 }

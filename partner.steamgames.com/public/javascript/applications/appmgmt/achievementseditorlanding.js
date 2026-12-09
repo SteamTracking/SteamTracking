@@ -137,10 +137,9 @@ function ot(e) {
     [l, u] = (0, N.useState)(null),
     d = l ?? (t === void 0 ? `` : r(t)),
     f = (e) => {
-      let t = i(e);
-      t !== at && e === r(t)
-        ? (u(null), n(t))
-        : (!a || a(e, t)) && (u(e), t !== at && n(t, !0));
+      let t = i(e),
+        o = t !== at && e === r(t);
+      (o || !a || a(e, t)) && (u(e), o ? n(t) : t !== at && n(t, !0));
     },
     p = () => {
       if (l !== null) {

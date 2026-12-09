@@ -1488,6 +1488,7 @@
     "MeetSteam_CapabableEnglish_Yes": "Yes, I would be comfortable with English as the primary language",
     "MeetSteam_ConferenceOrg": "Conference organizers would like you to indicate whether you plan to attend and if you are interested in meeting with Steam members.",
     "MeetSteam_Desc1": "Listed below are events that members of the Steam Team are considering attending. If you are also considering attendance, or if you live nearby and would be available for meetups, please let us know in the form below. We will use this to better plan our travel and event schedules. If you register for an event that we plan on attending, we will prioritize those who are attending the event before sending our broader invites.",
+    "MeetSteam_Events_DatesNote": "Please note that the timing listed for some events below is an estimate based on historical precedence; not all event dates have been finalized.",
     "MeetSteam_Events_Interest": "Where are you headed?",
     "MeetSteam_Events_desc": "Indicates events that Steam Team members are planning to attend. All others, we are still considering.",
     "MeetSteam_Events_title": "Let us know which game industry events you are considering attending in %1$s.",

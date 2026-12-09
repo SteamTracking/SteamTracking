@@ -16,11 +16,11 @@ import {
   k as d,
   qn as f,
 } from "./chunk~d3515eca4e.js";
-import { Ps as p, n as m, zs as h } from "./chunk~e464778a03.js";
+import { Bs as p, Fs as m, n as h } from "./chunk~e464778a03.js";
 import { u as g } from "./chunk~0ef0cd2c00.js";
 import { t as _ } from "./chunk~198b531c82.js";
 var v = e(g(), 1),
-  y = new h(`GR`);
+  y = new p(`GR`);
 function b(e) {
   return (...t) => {
     e(`[${(performance.now() / 1e3).toFixed(3)}]`, ...t);
@@ -1221,10 +1221,10 @@ var V = 1e4,
         if (f) break;
       }
       let u = i?.strTitle ?? o?.title,
-        d = new m(this.GetGameID());
+        d = new h(this.GetGameID());
       return {
         strTimelinePart: u,
-        strAppNamePart: p.GetAppInfo(d.GetInternalAppID())?.name,
+        strAppNamePart: m.GetAppInfo(d.GetInternalAppID())?.name,
         rtStart: c,
         rtEnd: l,
       };

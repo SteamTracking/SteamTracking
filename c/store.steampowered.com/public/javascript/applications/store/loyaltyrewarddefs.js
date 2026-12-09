@@ -2,7 +2,7 @@ import { _ } from "./chunk~f025431ab0.js";
 import { _, _, _, _ } from "./chunk~01cfc309bf.js";
 import { _, _, _, _, _, _, _ } from "./chunk~6b8ddcaac8.js";
 import { _, _ } from "./chunk~f57d770d64.js";
-import { _, _ } from "./chunk~4eed35ad1f.js";
+import { _, _, _ } from "./chunk~4eed35ad1f.js";
 import { _, _ } from "./chunk~8c66e1c7a5.js";
 import { _ } from "./chunk~f0141d9521.js";
 import { _, _ } from "./chunk~673650a653.js";
@@ -1139,17 +1139,21 @@ function _(_) {
 function _(_) {
   let _ = _(),
     _ = _(940),
-    _ = String(_(_.args, `autoadvance`)).toLowerCase() === `true`;
-  return (0, _.jsx)(_, {
-    hideArrows: !_,
-    hidePips: _,
-    visibleElements: 1,
-    useTestScrollbar: !1,
-    bLazyRenderChildren: !0,
-    screenIsWide: _,
-    bAutoAdvance: _,
-    className: _,
-    children: _.children,
+    _ = String(_(_.args, `autoadvance`)).toLowerCase() === `true`,
+    _ = _.useContext(_);
+  return (0, _.jsx)(_.Provider, {
+    value: _ || !_,
+    children: (0, _.jsx)(_, {
+      hideArrows: !_,
+      hidePips: _,
+      visibleElements: 1,
+      useTestScrollbar: !1,
+      bLazyRenderChildren: !0,
+      screenIsWide: _,
+      bAutoAdvance: _,
+      className: _,
+      children: _.children,
+    }),
   });
 }
 var _ = `FQV2hlT8BYs-`;

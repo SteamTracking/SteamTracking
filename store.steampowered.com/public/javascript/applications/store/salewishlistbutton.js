@@ -3,63 +3,63 @@
 
 import { o as e } from "./chunk~f025431ab0.js";
 import { It as t, dt as n } from "./chunk~01cfc309bf.js";
-import { Fs as r, Gt as i } from "./chunk~6b8ddcaac8.js";
-import { S as a, g as o, k as s } from "./chunk~4eed35ad1f.js";
+import { Yt as r, zs as i } from "./chunk~6b8ddcaac8.js";
+import { A as a, C as o, g as s } from "./chunk~4eed35ad1f.js";
 import { n as c } from "./chunk~90b9831ad2.js";
 import {
-  Jv as l,
-  Mc as u,
-  Nc as d,
-  Rc as f,
-  Zc as p,
-  Zr as m,
-  cb as h,
+  Ac as l,
+  Fc as u,
+  Jc as d,
+  Wv as f,
+  Xr as p,
+  Zv as m,
+  bx as h,
   in as g,
-  od as _,
-  ty as v,
-  wx as y,
+  kc as _,
+  rd as v,
+  sb as y,
 } from "./main.js";
 var b = e(t(), 1),
   x = n();
 function S(e) {
   let { appid: t, className: n, bTextMode: r } = e,
-    i = s(t),
-    { data: a } = l(i),
-    { data: o } = v(i);
+    i = a(t),
+    { data: o } = f(i),
+    { data: s } = m(i);
   return (0, x.jsx)(C, {
     appid: t,
-    bIsFree: !!a?.is_free,
-    bIsComingSoon: !!o?.is_coming_soon,
+    bIsFree: !!o?.is_free,
+    bIsComingSoon: !!s?.is_coming_soon,
     bTextMode: r,
     className: n,
   });
 }
 function C(e) {
   let [t, n] = b.useState(!1),
-    l = _(),
-    { appid: v, bIsFree: S, bIsComingSoon: C, className: T, bTextMode: E } = e,
-    D = s(v),
-    { bIsOwned: O } = a(D),
-    k = g(v),
-    { mutateAsync: A } = o(v, !k, p(l)),
-    { elDialogElement: j, fnShowLogonDialog: M } = i(),
+    f = v(),
+    { appid: m, bIsFree: S, bIsComingSoon: C, className: T, bTextMode: E } = e,
+    D = a(m),
+    { bIsOwned: O } = o(D),
+    k = g(m),
+    { mutateAsync: A } = s(m, !k, d(f)),
+    { elDialogElement: j, fnShowLogonDialog: M } = r(),
     N = async () => {
-      y.logged_in ? t || (n(!0), await A(), n(!1)) : M();
+      h.logged_in ? t || (n(!0), await A(), n(!1)) : M();
     };
-  if (O || (!C && S)) return S ? (0, x.jsx)(w, { possibleDemoAppID: v }) : null;
+  if (O || (!C && S)) return S ? (0, x.jsx)(w, { possibleDemoAppID: m }) : null;
   let P = null;
   return (
     t && !E
       ? (P = (0, x.jsx)(c, { size: 18 }))
       : k
-        ? k && (P = E ? h(`#OnWishlist`) : (0, x.jsx)(u, {}))
-        : (P = E ? h(`#wishlist_add_to_wishlist`) : (0, x.jsx)(d, {})),
+        ? k && (P = E ? y(`#OnWishlist`) : (0, x.jsx)(_, {}))
+        : (P = E ? y(`#wishlist_add_to_wishlist`) : (0, x.jsx)(l, {})),
     (0, x.jsxs)(x.Fragment, {
       children: [
-        (0, x.jsx)(m, {
-          toolTipContent: h(`#AddToWishlist_ttip`),
+        (0, x.jsx)(p, {
+          toolTipContent: y(`#AddToWishlist_ttip`),
           children: (0, x.jsx)(`div`, {
-            className: f(r, T),
+            className: u(i, T),
             onClick: N,
             children: P,
           }),
@@ -71,8 +71,8 @@ function C(e) {
 }
 function w(e) {
   let { possibleDemoAppID: t, className: n } = e,
-    r = s(t),
-    { data: i } = l(r);
+    r = a(t),
+    { data: i } = f(r);
   return i && (i.type == 1 || i.type == 12) && i.related_items?.parent_appid
     ? (0, x.jsx)(T, {
         parentAppID: i.related_items?.parent_appid,
@@ -82,14 +82,14 @@ function w(e) {
 }
 function T(e) {
   let { parentAppID: t, className: n } = e,
-    r = s(t),
-    { data: i } = l(r),
-    { data: a } = v(r);
-  return !i || !a
+    r = a(t),
+    { data: i } = f(r),
+    { data: o } = m(r);
+  return !i || !o
     ? null
     : (0, x.jsx)(C, {
         appid: t,
-        bIsComingSoon: !!a.is_coming_soon,
+        bIsComingSoon: !!o.is_coming_soon,
         bIsFree: !!i.is_free,
         className: n,
       });

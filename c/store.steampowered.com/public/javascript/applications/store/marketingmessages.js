@@ -111,7 +111,6 @@ import {
   _,
 } from "./main.js";
 import { _ } from "./chunk~d7992cfd18.js";
-import { _ } from "./chunk~c20130a1f0.js";
 var _ = _(),
   _ = _(_()),
   _ = class _ {
@@ -1709,7 +1708,7 @@ var _ = `OdjDhjB2yrA-`,
     month: `short`,
     day: `numeric`,
   },
-  _ = [20, 50, 100, 200, 500, 1e3, 2e3, 5e3];
+  _ = [20, 50, 100, 250, 500, 1e3];
 function _() {
   let _ = _(),
     { sale_clan_account: _, sale_clan_event_gid: _ } = _.GetTemplateVars(),
@@ -1913,8 +1912,20 @@ var _ = `Gm5nLJRXJaY-`,
   _ = `-dG-criVXmY-`,
   _ = `PkEcCtT0EDE-`,
   _ = `sAb-WXDAZ0o-`,
-  _ = `gr2LCUjvkns-`,
-  _ = 8,
+  _ = `gr2LCUjvkns-`;
+function _(_) {
+  _.useEffect(() => {
+    if (!_) return;
+    let _ = [];
+    for (let _ of _.split(/ /))
+      document.body.classList.contains(_) || _.push(_);
+    return (
+      document.body.classList.add(..._),
+      () => document.body.classList.remove(..._)
+    );
+  }, [_]);
+}
+var _ = 8,
   _ = _.createContext(null);
 function _() {
   return _.useContext(_);

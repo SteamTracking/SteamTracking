@@ -5,20 +5,20 @@ import { o as e } from "./chunk~f025431ab0.js";
 import { It as t, Ot as n, kt as r } from "./chunk~01cfc309bf.js";
 import { n as i, t as a } from "./chunk~e867464c75.js";
 import {
-  Gl as o,
-  Iy as s,
-  Nx as c,
-  Ny as l,
-  Rl as u,
-  Xb as d,
-  Zb as f,
-  ft as p,
-  jy as m,
-  nb as h,
-  pt as g,
-  px as _,
-  rS as v,
-  wx as y,
+  $x as o,
+  Ay as s,
+  Fl as c,
+  Fy as l,
+  Hl as u,
+  Kb as d,
+  My as f,
+  bx as p,
+  ft as m,
+  kx as h,
+  lx as g,
+  pt as _,
+  qb as v,
+  tb as y,
 } from "./main.js";
 var b = e(t());
 function x(e, t) {
@@ -82,7 +82,7 @@ var w = class e {
     let n = x(e, t);
     return (
       this.m_mapInClientCompletedCallback.has(n) ||
-        this.m_mapInClientCompletedCallback.set(n, new v()),
+        this.m_mapInClientCompletedCallback.set(n, new o()),
       this.m_mapInClientCompletedCallback.get(n)
     );
   }
@@ -102,9 +102,9 @@ var w = class e {
     let r = x(e, n);
     if (!this.m_transport) return 2;
     try {
-      let i = p(this.m_transport, e, t, n);
-      t && (await h.invalidateQueries({ queryKey: i.queryKey }));
-      let a = await h.fetchQuery(i);
+      let i = m(this.m_transport, e, t, n);
+      t && (await y.invalidateQueries({ queryKey: i.queryKey }));
+      let a = await y.fetchQuery(i);
       return (
         this.m_mapDiscoveryQueues.set(r, a),
         a.exhausted
@@ -151,23 +151,23 @@ var w = class e {
           i,
           (this.m_mapSkippedAppCount.get(i) || 0) + 1,
         ));
-      let u = c.Init(l);
+      let s = h.Init(f);
       if (
-        (u.Body().set_appid(e),
-        u.Body().set_queue_type(t),
+        (s.Body().set_appid(e),
+        s.Body().set_queue_type(t),
         (n?.nSaleTagID || n?.strContentHubType) &&
-          u.Body().set_store_page_filter(g(n, !0)),
+          s.Body().set_store_page_filter(_(n, !0)),
         !this.m_transport)
       ) {
         (console.warn(`Error`, `no transport`, `failed to skip appid `, e),
           this.m_mapSkippedApps.delete(r));
         return;
       }
-      let d = (
-        await s.SkipDiscoveryQueueItem(this.m_transport, u)
+      let c = (
+        await l.SkipDiscoveryQueueItem(this.m_transport, s)
       ).GetEResult();
-      d != 1 && d != 29
-        ? (console.warn(`Error`, d, `failed to skip appid `, e),
+      c != 1 && c != 29
+        ? (console.warn(`Error`, c, `failed to skip appid `, e),
           this.m_mapSkippedApps.delete(r))
         : o && this.MarkDiscoveryQueueCompleted(t, n);
     }
@@ -184,12 +184,12 @@ var w = class e {
   }
   async LoadSkippedApps(e, t) {
     x(e, t);
-    let n = c.Init(m);
+    let n = h.Init(s);
     if (
-      (n.Body().set_steamid(y.steamid),
+      (n.Body().set_steamid(p.steamid),
       n.Body().set_queue_type(e),
       (t?.nSaleTagID || t?.strContentHubType) &&
-        n.Body().set_store_page_filter(g(t, !0)),
+        n.Body().set_store_page_filter(_(t, !0)),
       !this.m_transport)
     )
       return (
@@ -200,7 +200,7 @@ var w = class e {
         ),
         []
       );
-    let r = await s.GetDiscoveryQueueSkippedApps(this.m_transport, n);
+    let r = await l.GetDiscoveryQueueSkippedApps(this.m_transport, n);
     return r.GetEResult() === 1
       ? r.Body().appids() || []
       : (console.warn(
@@ -227,16 +227,16 @@ var w = class e {
     n(this);
   }
 };
-f([r], w.prototype, `m_mapDiscoveryQueues`, void 0);
+v([r], w.prototype, `m_mapDiscoveryQueues`, void 0);
 function T(e, t) {
   let [n, r] = (0, b.useState)(w.Get().GetInClientCompletedQueues(e, t));
-  return (u(w.Get().GetInClientCompletedQueuesCallback(e, t), r), n);
+  return (c(w.Get().GetInClientCompletedQueuesCallback(e, t), r), n);
 }
 function E(e, t) {
-  return o(w.Get().GetExhaustedCallback(e, t));
+  return u(w.Get().GetExhaustedCallback(e, t));
 }
 function D(e, t) {
-  let n = b.useMemo(() => _(`discovery_queue_name`, `application_config`), []);
+  let n = b.useMemo(() => g(`discovery_queue_name`, `application_config`), []);
   return typeof n == `string` && n.length > 0 ? n : ``;
 }
 export { T as a, D as i, w as n, E as o, C as r, S as t };

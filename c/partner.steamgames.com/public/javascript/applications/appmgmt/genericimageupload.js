@@ -308,6 +308,11 @@ var _ = [1, 3, 2, 10],
       bDisableEnforceDimensions: !0,
       rgAcceptableTypes: _,
     },
+    creator_home_header: {
+      width: 1500,
+      height: 220,
+      rgAcceptableTypes: _,
+    },
     spotlight_art: {
       width: 306,
       height: 260,

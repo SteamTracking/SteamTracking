@@ -13,11 +13,11 @@ const __vite__mapDeps = (
       "./chunk~35b0bf48ef.js",
       "./chunk~3f4314f3b4.js",
       "./chunk~cc40f6af5e.js",
-      "./chunk~437071091c.js",
       "./chunk~eefd71512b.js",
       "../../../css/applications/community/chunk~73d2876771.css",
       "./chunk~75db1bf948.js",
       "../../../css/applications/community/chunk~12fdcf9214.css",
+      "./chunk~437071091c.js",
       "./chunk~05a38bc848.js",
       "./chunk~d6c6ad29fc.js",
       "./chunk~727db9c01f.js",
@@ -281,8 +281,6 @@ import {
   _,
   _,
   _,
-  _,
-  _,
 } from "./chunk~b986e50637.js";
 import {
   _,
@@ -337,9 +335,9 @@ import {
   _,
   _,
 } from "./chunk~3f4314f3b4.js";
-import { _, _, _, _, _, _, _, _ } from "./chunk~437071091c.js";
 import { _, _ } from "./chunk~018ae802ee.js";
 import { _ } from "./chunk~eefd71512b.js";
+import { _, _, _, _, _, _, _, _ } from "./chunk~437071091c.js";
 import { _ } from "./chunk~05a38bc848.js";
 import { _, _, _, _, _ } from "./chunk~77ea210942.js";
 import {
@@ -1203,49 +1201,21 @@ function _(_) {
     bEventIsInModerationQueue: _,
     header: _
       ? void 0
-      : (0, _.jsxs)(`div`, {
-          className: _,
-          children: [
-            (0, _.jsxs)(`div`, {
-              className: _,
-              children: [
-                _(`#EventDashBoard_SummaryStats_Title`),
+      : (0, _.jsx)(_, {
+          strTitle: _(`#EventDashBoard_SummaryStats_Title`),
+          strTooltip: _(`#EventDashBoard_SummaryStats_Desc`),
+          bExpanded: !!_,
+          fnSetExpanded: _,
+          children: (0, _.jsx)(_, {
+            onClick: (_) =>
+              _(
                 (0, _.jsx)(_, {
-                  tooltip: _(`#EventDashBoard_SummaryStats_Desc`),
+                  clanInfo: _,
                 }),
-              ],
-            }),
-            (0, _.jsxs)(`div`, {
-              className: _,
-              children: [
-                (0, _.jsx)(_, {
-                  onClick: (_) =>
-                    _(
-                      _,
-                      `${_.PARTNER_BASE_URL}/doc/marketing/event_tools/stats`,
-                    ),
-                  children: _(`#EventDashBoard_SummaryStats_AboutStats`),
-                }),
-                (0, _.jsx)(_, {
-                  onClick: (_) =>
-                    _(
-                      (0, _.jsx)(_, {
-                        clanInfo: _,
-                      }),
-                      _(_),
-                    ),
-                  children: _(`#EventDashBoard_SummaryStats_Export`),
-                }),
-              ],
-            }),
-            (0, _.jsx)(`div`, {
-              className: _,
-              children: (0, _.jsx)(_, {
-                onClick: () => _(!_),
-                children: _(`#EventDashBoard_SummaryStats_Details`),
-              }),
-            }),
-          ],
+                _(_),
+              ),
+            children: _(`#EventDashBoard_SummaryStats_Export`),
+          }),
         }),
   });
 }
@@ -5200,8 +5170,33 @@ function _(_) {
   });
 }
 function _(_) {
+  let { color: _, fnSetColor: _ } = _,
+    { openColorPicker: _ } = _();
+  return (0, _.jsxs)(`div`, {
+    className: _,
+    children: [
+      (0, _.jsx)(_, {
+        className: _,
+        onClick: (_) =>
+          _(_, {
+            color: _,
+            onChange: _,
+          }),
+        style: {
+          backgroundColor: _,
+        },
+        children: _(`#Sale_BackgroundColor`),
+      }),
+      (0, _.jsx)(_, {
+        className: _,
+        onClick: () => _(``),
+        children: _(`#Sale_BackgroundColor_Reset`),
+      }),
+    ],
+  });
+}
+function _(_) {
   let { model: _, fnOnDirty: _ } = _,
-    { openColorPicker: _ } = _(),
     [_, _] = _(() => [_.sale_background_color, _.sale_background_repeat]);
   return (0, _.jsxs)(`div`, {
     className: _(_, _),
@@ -5212,32 +5207,11 @@ function _(_) {
           (0, _.jsx)(_, {
             children: _(`#Sale_Section_Background_Color`),
           }),
-          (0, _.jsxs)(`div`, {
-            className: _,
-            children: [
-              (0, _.jsx)(_, {
-                className: _,
-                onClick: (_) => {
-                  _(_, {
-                    color: _,
-                    onChange: (_) => {
-                      ((_.sale_background_color = _), _());
-                    },
-                  });
-                },
-                style: {
-                  backgroundColor: _,
-                },
-                children: _(`#Sale_BackgroundColor`),
-              }),
-              (0, _.jsx)(_, {
-                className: _,
-                onClick: (_) => {
-                  ((_.sale_background_color = ``), _());
-                },
-                children: _(`#Sale_BackgroundColor_Reset`),
-              }),
-            ],
+          (0, _.jsx)(_, {
+            color: _,
+            fnSetColor: (_) => {
+              ((_.sale_background_color = _), _());
+            },
           }),
         ],
       }),
@@ -6122,9 +6096,14 @@ function _(_) {
   });
 }
 var _ = [`sale_secondary_background`],
+  _ = [`creator_home_header`],
   _ = _((_) => {
     let { editModel: _ } = _,
-      [_, _] = _(() => [_.GetAppID(), _.GetEventType()]),
+      [_, _, _] = _(() => [
+        _.GetAppID(),
+        _.GetEventType(),
+        _.BIsCreatorHomeSaleLanding(),
+      ]),
       _ = _ == 36,
       _ = (_, _ = !1) => _(_, _),
       _ = (_, _ = !1) => _(_, _),
@@ -6164,6 +6143,13 @@ var _ = [`sale_secondary_background`],
               }),
             }),
           }),
+          _ &&
+            (0, _.jsx)(_, {
+              strSectionId: `SalePageEdit_CreatorHomeHeader`,
+              children: (0, _.jsx)(_, {
+                editModel: _,
+              }),
+            }),
           (0, _.jsx)(_, {
             strSectionId: `SalePageEdit_SecondaryBg`,
             children: (0, _.jsx)(_, {
@@ -6225,6 +6211,119 @@ var _ = [`sale_secondary_background`],
   }),
   _ = _((_) => {
     let { editModel: _ } = _,
+      _ = _.GetEventModel().jsondata,
+      _ = _(`creator_home_header`),
+      _ = () => _(`creator_home_header`),
+      _ = (_, _) => {
+        let _ = _(_, _);
+        _?.image
+          ? _(() => {
+              ((_.creator_home_header_image = _.image),
+                _.SetDirty(_.jsondata_image));
+            })
+          : _(!1, `Creator home header conversion produced no image: ` + _);
+      },
+      _ = () =>
+        _(() => {
+          (delete _.creator_home_header_image,
+            delete _.creator_home_header_color,
+            _.SetDirty(_.jsondata_image));
+        }),
+      _ = (_) =>
+        _(() => {
+          ((_.creator_home_header_color = _ || void 0),
+            _.SetDirty(_.jsondata_sales));
+        }),
+      _ = _(_.GetClanAccountID(), _.creator_home_header_image);
+    return (0, _.jsxs)(`div`, {
+      className: _,
+      children: [
+        (0, _.jsxs)(`div`, {
+          className: _(_, _),
+          onClick: _,
+          children: [
+            _(`#EventEditor_ArtworkType_creator_home_header`),
+            (0, _.jsx)(_, {
+              bIsMinimized: _,
+              fnToggleMinimize: _,
+            }),
+          ],
+        }),
+        !_ &&
+          (0, _.jsxs)(_.Fragment, {
+            children: [
+              (0, _.jsxs)(`div`, {
+                className: _(`XRZj1OeBHRk-`, `hvd5bQPy4pQ-`),
+                children: [
+                  (0, _.jsx)(`p`, {
+                    children: _(`#EventEditor_CreatorHomeHeader_Desc`),
+                  }),
+                  (0, _.jsxs)(`p`, {
+                    children: [
+                      (0, _.jsx)(`b`, {
+                        children: _(`#selectimage_tip_dimensions_title`),
+                      }),
+                      `: `,
+                      _(
+                        `#selectimage_tip1`,
+                        _(_.creator_home_header.width),
+                        _(_.creator_home_header.height),
+                      ),
+                    ],
+                  }),
+                ],
+              }),
+              (0, _.jsx)(`div`, {
+                className: `XRZj1OeBHRk-`,
+                children: (0, _.jsx)(_, {
+                  rgRealmList: _.GetIncludedRealmList(),
+                  rgSupportArtwork: _,
+                  strUploadAjaxURL: _(_.GetClanSteamID()),
+                  fnOnUploadSuccess: _,
+                  bTwoPhaseUpload: !0,
+                  bDirectTempStorageUpload: !0,
+                }),
+              }),
+              _ &&
+                (0, _.jsxs)(`div`, {
+                  className: `XRZj1OeBHRk-`,
+                  children: [
+                    (0, _.jsx)(`img`, {
+                      src: _,
+                      style: {
+                        maxWidth: `100%`,
+                      },
+                    }),
+                    (0, _.jsx)(_, {
+                      onClick: _,
+                      children: _(`#EventEditor_CreatorHomeHeader_Remove`),
+                    }),
+                    (0, _.jsxs)(`div`, {
+                      className: `_8R-vFXPq55U-`,
+                      children: [
+                        (0, _.jsx)(_, {
+                          children: _(`#EventEditor_CreatorHomeHeader_Color`),
+                        }),
+                        (0, _.jsx)(`p`, {
+                          children: _(
+                            `#EventEditor_CreatorHomeHeader_Color_Desc`,
+                          ),
+                        }),
+                        (0, _.jsx)(_, {
+                          color: _.creator_home_header_color,
+                          fnSetColor: _,
+                        }),
+                      ],
+                    }),
+                  ],
+                }),
+            ],
+          }),
+      ],
+    });
+  }),
+  _ = _((_) => {
+    let { editModel: _ } = _,
       _ = _.GetEventModel(),
       _ = _.BHasSomeImage(`sale_secondary_background`);
     return (0, _.jsx)(_, {
@@ -6276,12 +6375,25 @@ var _ = [`sale_secondary_background`],
   }),
   _ = _((_) => {
     let { editModel: _ } = _,
-      _ = !!_.GetEventModel().jsondata.sale_logo_cross_promo_only;
+      _ = !!_.GetEventModel().jsondata.sale_logo_cross_promo_only,
+      _ = !!_.GetEventModel().jsondata.sale_logo_links_to_store_home;
     return (0, _.jsxs)(_, {
       clanSteamID: _.GetClanSteamID(),
       requireAdmin: !0,
       className: _,
       children: [
+        (0, _.jsx)(_, {
+          label: _(`#EventEditor_SaleLogo_LinksToStoreHome`),
+          tooltip: _(`#EventEditor_SaleLogo_LinksToStoreHome_ttip`),
+          checked: _,
+          onChange: (_) => {
+            _(() => {
+              ((_.GetEventModel().jsondata.sale_logo_links_to_store_home =
+                _ || void 0),
+                _.SetDirty(_.jsondata_sales));
+            });
+          },
+        }),
         (0, _.jsx)(_, {
           label: _(`#EventEditor_SaleLogo_CrossPromoOnly`),
           tooltip: _(`#EventEditor_SaleLogo_CrossPromoOnly_ttip`),
@@ -6435,7 +6547,12 @@ function _(_) {
       });
 }
 function _(_) {
-  let { clanSteamID: _, gidClanEvent: _, fnOkCallbackList: _ } = _,
+  let {
+      clanSteamID: _,
+      gidClanEvent: _,
+      fnOkCallbackList: _,
+      bDefaultRequiresApproval: _ = !0,
+    } = _,
     {
       bPublishRequiresValveApproval: _,
       fnSetStorePublishingRequiresValveApproval: _,
@@ -6445,7 +6562,7 @@ function _(_) {
       strExternalSaleEventType: _,
       fnSetExternalSaleEventType: _,
     } = _(_.GetAccountID(), _),
-    [_, _] = (0, _.useState)(!_ || _),
+    [_, _] = (0, _.useState)(_ ? _ : _),
     [_, _] = (0, _.useState)(_);
   return (
     _(_, () => {
@@ -6454,7 +6571,7 @@ function _(_) {
     (0, _.jsxs)(_.Fragment, {
       children: [
         (0, _.jsx)(_, {
-          checked: _ ? _ : !_ || _,
+          checked: _ ? _ : _ ? _ : _,
           onChange: (_) => {
             (_(_), _ || _(_));
           },
@@ -7259,6 +7376,7 @@ function _(_) {
       : (0, _.jsx)(_, {
           gidClanEvent: _.GetGID(),
           clanSteamID: _.GetClanSteamID(),
+          bDefaultRequiresApproval: !_.BIsCreatorHomeSaleLanding(),
         })
   );
 }
@@ -7770,95 +7888,97 @@ function _(_) {
       _.GetEventModel().jsondata.sale_show_creator,
       _.BIsCreatorHomeSaleLanding(),
     ]);
-  return (0, _.jsxs)(`div`, {
-    className: _,
-    children: [
-      (0, _.jsxs)(`div`, {
+  return _
+    ? (0, _.jsx)(_, {})
+    : (0, _.jsxs)(`div`, {
         className: _,
         children: [
-          _ && !_ && (0, _.jsx)(_, {}),
-          _ && (0, _.jsx)(_, {}),
-          _ && (0, _.jsx)(_, {}),
-        ],
-      }),
-      (0, _.jsxs)(`div`, {
-        className: _,
-        children: [
-          _ && (0, _.jsx)(_, {}),
-          _ &&
-            (0, _.jsx)(_, {
-              clanSteamID: _.GetClanSteamID(),
-              className: `ugkEbNZ8MZc-`,
-              children: (0, _.jsx)(_, {
-                type: `text`,
-                label: _(`#Sale_OptInPageName`),
-                tooltip: _(`#Sale_OptInPageName_ttip`),
-                value: _,
-                onChange: (_) => {
-                  _(() => {
-                    ((_.GetEventModel().jsondata.sale_opt_in_page_name =
-                      _.target.value),
-                      _.SetDirty(_.jsondata_sales));
-                  });
-                },
-              }),
-            }),
-          _ &&
-            (0, _.jsx)(_, {
-              toolTipContent: _(`#Sale_ShowCreatorHome_ttip`),
-              direction: `top`,
-              children: (0, _.jsx)(`div`, {
-                className: `_6X-CA8E4ynU-`,
-                children: (0, _.jsx)(_, {
-                  onChange: (_) => {
-                    _(() => {
-                      ((_.GetEventModel().jsondata.sale_show_creator = _),
-                        _.SetDirty(_.jsondata_sales));
-                    });
-                  },
-                  label: _(`#Sale_ShowCreatorHome`),
-                  checked: _,
-                }),
-              }),
-            }),
-          _ &&
-            (0, _.jsxs)(_, {
-              clanSteamID: _.GetClanSteamID(),
-              children: [
-                (0, _.jsx)(_, {}),
-                (0, _.jsx)(_, {}),
+          (0, _.jsxs)(`div`, {
+            className: _,
+            children: [
+              _ && (0, _.jsx)(_, {}),
+              _ && (0, _.jsx)(_, {}),
+              _ && (0, _.jsx)(_, {}),
+            ],
+          }),
+          (0, _.jsxs)(`div`, {
+            className: _,
+            children: [
+              _ && (0, _.jsx)(_, {}),
+              _ &&
                 (0, _.jsx)(_, {
-                  toolTipContent: `Update what a partner is able to change after a sale page is reviewed by Valve`,
+                  clanSteamID: _.GetClanSteamID(),
+                  className: `ugkEbNZ8MZc-`,
                   children: (0, _.jsx)(_, {
-                    onClick: (_) =>
-                      _(
-                        (0, _.jsx)(_, {
-                          clanSteamID: _.GetClanSteamID(),
-                          gidClanEvent: _.GetGID(),
-                        }),
-                        _(_),
-                      ),
-                    children: `Update Sale Page Editability`,
+                    type: `text`,
+                    label: _(`#Sale_OptInPageName`),
+                    tooltip: _(`#Sale_OptInPageName_ttip`),
+                    value: _,
+                    onChange: (_) => {
+                      _(() => {
+                        ((_.GetEventModel().jsondata.sale_opt_in_page_name =
+                          _.target.value),
+                          _.SetDirty(_.jsondata_sales));
+                      });
+                    },
                   }),
                 }),
-              ],
-            }),
-          (0, _.jsx)(_, {
-            clanSteamID: _.GetClanSteamID(),
-            children: (0, _.jsx)(_, {
-              editModel: _,
-            }),
-          }),
-          (0, _.jsx)(_, {
-            clanSteamID: _.GetClanSteamID(),
-            children: (0, _.jsx)(_, {
-              editModel: _,
-            }),
+              _ &&
+                (0, _.jsx)(_, {
+                  toolTipContent: _(`#Sale_ShowCreatorHome_ttip`),
+                  direction: `top`,
+                  children: (0, _.jsx)(`div`, {
+                    className: `_6X-CA8E4ynU-`,
+                    children: (0, _.jsx)(_, {
+                      onChange: (_) => {
+                        _(() => {
+                          ((_.GetEventModel().jsondata.sale_show_creator = _),
+                            _.SetDirty(_.jsondata_sales));
+                        });
+                      },
+                      label: _(`#Sale_ShowCreatorHome`),
+                      checked: _,
+                    }),
+                  }),
+                }),
+              _ &&
+                (0, _.jsxs)(_, {
+                  clanSteamID: _.GetClanSteamID(),
+                  children: [
+                    (0, _.jsx)(_, {}),
+                    (0, _.jsx)(_, {}),
+                    (0, _.jsx)(_, {
+                      toolTipContent: `Update what a partner is able to change after a sale page is reviewed by Valve`,
+                      children: (0, _.jsx)(_, {
+                        onClick: (_) =>
+                          _(
+                            (0, _.jsx)(_, {
+                              clanSteamID: _.GetClanSteamID(),
+                              gidClanEvent: _.GetGID(),
+                            }),
+                            _(_),
+                          ),
+                        children: `Update Sale Page Editability`,
+                      }),
+                    }),
+                  ],
+                }),
+              (0, _.jsx)(_, {
+                clanSteamID: _.GetClanSteamID(),
+                children: (0, _.jsx)(_, {
+                  editModel: _,
+                }),
+              }),
+              (0, _.jsx)(_, {
+                clanSteamID: _.GetClanSteamID(),
+                children: (0, _.jsx)(_, {
+                  editModel: _,
+                }),
+              }),
+            ],
           }),
         ],
-      }),
-    ],
-  });
+      });
 }
 function _(_) {
   let _ = _.GetEditModel();
@@ -8270,16 +8390,14 @@ function _(_) {
       _
         ? (0, _.jsxs)(`div`, {
             children: [
-              (0, _.jsx)(`span`, {
-                className: `DialogLabel`,
-                children: _(`#Sale_VanityID_Link`),
+              (0, _.jsx)(_, {
+                eventLink: _,
+                labelOverride: `#Sale_VanityID_Link`,
               }),
-              (0, _.jsx)(`br`, {}),
               (0, _.jsx)(`a`, {
                 href: _,
-                className: `LongURL`,
                 target: _.IN_CLIENT ? `` : `_blank`,
-                children: _,
+                children: _(`#Button_Preview`),
               }),
             ],
           })
@@ -11518,7 +11636,14 @@ function _(_) {
 }
 function _(_) {
   let { editModel: _, mode: _ } = _,
-    [_, _] = _(() => [_.GetGID(), _.GetEventType()]);
+    [_, _, _] = _(() => [
+      _.GetGID(),
+      _.GetEventType(),
+      !!(
+        _.GetEventModel().jsondata.clone_from_event_gid &&
+        _.GetEventModel().jsondata.clone_from_sale_enabled
+      ),
+    ]);
   return _
     ? (0, _.jsx)(_, {
         children: (0, _.jsx)(_, {
@@ -11534,7 +11659,7 @@ function _(_) {
         })
       : (0, _.jsx)(`div`, {
           className: _(_, `SaleContainer`),
-          children: _(`#Sale_SaveFirst`),
+          children: _(_ ? `#Sale_SaveFirst_Cloned` : `#Sale_SaveFirst`),
         });
 }
 function _(_) {
@@ -11744,7 +11869,7 @@ function _(_) {
       _.GetEventType(),
       _.GetEventModel().clanSteamID,
       _.GetEventModel().GID,
-      _.GetEventModel().jsondata.sale_creator_home_filter_listid,
+      _.GetEventModel().GetCreatorHomeFilterListIDs(),
     ]),
     _ = _(_.GetAccountID(), _),
     {
@@ -13106,10 +13231,9 @@ var _ = class extends _.Component {
                 },
                 children: _(`#Broadcast_GradientInnerColor`),
               }),
-              _.GetEventType() != 36 &&
-                (0, _.jsx)(_, {
-                  broadcastEditModel: this.GetBroadcastEditModel(),
-                }),
+              (0, _.jsx)(_, {
+                broadcastEditModel: this.GetBroadcastEditModel(),
+              }),
               (0, _.jsx)(_, {
                 editModel: _,
                 broadcastEditModel: this.GetBroadcastEditModel(),
@@ -16282,9 +16406,10 @@ function _(_) {
                   }),
                 ],
               }),
-            (0, _.jsx)(_, {
-              editModel: _,
-            }),
+            !_ &&
+              (0, _.jsx)(_, {
+                editModel: _,
+              }),
           ],
         }),
         (0, _.jsx)(_, {
@@ -18430,7 +18555,9 @@ function _(_) {
         fnLangHasData: _.BHasTitleImage,
         fnSetImageURL: _.SetImageURL,
         fnGetImageHashAndExt: _.GetImageHashAndExt,
-        headerHint: _(_, _) ? _.k_Required : void 0,
+        headerHint: _(_, _, _.BIsCreatorHomeSaleLanding())
+          ? _.k_Required
+          : void 0,
         elEventArtworkExample: (0, _.jsx)(_, {
           artworkType: `capsule`,
         }),
