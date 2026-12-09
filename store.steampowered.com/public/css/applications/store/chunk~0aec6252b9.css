@@ -1,0 +1,19 @@
+._9ba2ib7ZRIQ- .DialogCheckbox {
+  float: inline-start;
+  background-color: #0004;
+  border-radius: 2px;
+  width: 22px;
+  height: 22px;
+  margin-inline-end: 8px;
+}
+._9ba2ib7ZRIQ- .SVGIcon_DialogCheck {
+  margin-top: 9%;
+  opacity: 0;
+  width: 18px;
+  height: 18px;
+  margin-inline-start: 12%;
+}
+._9ba2ib7ZRIQ- .DialogCheckbox.Active .SVGIcon_DialogCheck {
+  opacity: 1;
+}
+/*$vite$:1*/

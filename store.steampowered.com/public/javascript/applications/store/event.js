@@ -72,7 +72,7 @@ const __vite__mapDeps = (
       "./chunk~85f65a382b.js",
       "./chunk~7cbe6011f7.js",
       "./chunk~2e8feda0b1.js",
-      "../../../css/applications/store/chunk~21fdd7c6992.css",
+      "../../../css/applications/store/chunk~21fdd7c699.css",
       "./chunk~eee3bbd4cd.js",
       "./chunk~874b4cd3a1.js",
       "../../../css/applications/store/chunk~12e15c8243.css",

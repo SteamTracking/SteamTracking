@@ -25706,7 +25706,7 @@ function Uz(e) {
       p &&
         (0, Z.jsx)(`div`, {
           className: `QNb3vHdws-s-`,
-          children: R(`#EventEdit_Error_CreatorHomeSaleTooLong`),
+          children: um(`#EventEdit_Error_CreatorHomeSaleTooLong`, `30`),
         }),
     ],
   });
@@ -26398,7 +26398,7 @@ function Qz(e, t, n) {
           {
             children: (0, Z.jsx)(`div`, {
               className: gl,
-              children: R(`#EventEdit_Error_CreatorHomeSaleTooLong`),
+              children: um(`#EventEdit_Error_CreatorHomeSaleTooLong`, `30`),
             }),
           },
           `EventEdit_Error_CreatorHomeSaleTooLong`,

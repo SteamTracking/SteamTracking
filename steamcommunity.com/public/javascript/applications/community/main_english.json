@@ -431,7 +431,7 @@
     "EventDisplay_Visible_Featured_Tooltip": "This event is marked as 'featured'. The most recent 'featured' event will appear highlighted to players at the top of your game's library page.",
     "EventDisplay_Visible_Title": "Publicly Visible Events (visible, published)",
     "EventDisplay_Visible_Title_WithRange": "This is a list of events that all Steam customers can see in various places on the store, community and in their Steam library. Scroll down to load more.",
-    "EventEdit_Error_CreatorHomeSaleTooLong": "A Creator Home sale can run for at most 14 days. Move the end date closer to the start date.",
+    "EventEdit_Error_CreatorHomeSaleTooLong": "A Creator Home sale can run for at most %1$s days. Move the end date closer to the start date.",
     "EventEdit_Error_DescExistsMissingTitle": "The event description exists in language %1$s but the event title is missing. Both are required per language supported.",
     "EventEdit_Error_DescriptionTooLong": "Description max size is 32,000 characters. The description in language %1$s is longer than 32,000 characters.",
     "EventEdit_Error_EndTimeBeforeStart": "The event end time is before the event start time",

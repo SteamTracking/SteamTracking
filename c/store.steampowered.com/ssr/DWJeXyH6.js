@@ -3714,6 +3714,7 @@ var _ = {
   _ = `dryVzy0maR0-`,
   _ = `_8EzR7fXjYGc-`,
   _ = `tnVo-Hl0rEE-`,
+  _ = `qwQXR-2d48A-`,
   _ = `bTrailerCarouselAutoAdvance`,
   _,
   _ = new Set();
@@ -3738,7 +3739,7 @@ function _(_) {
   return (0, _.jsx)(`div`, {
     className: _(_, _.bPhoneOnly && `Yj-Uot5IkdU-`),
     children: (0, _.jsx)(_, {
-      className: _,
+      className: _(_, _),
       controlled: !0,
       checked: _,
       label: _(`#SaleTrailerCarousel_AutoAdvanceEnabled`),

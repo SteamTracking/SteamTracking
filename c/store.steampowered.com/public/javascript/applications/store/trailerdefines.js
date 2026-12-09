@@ -3,6 +3,7 @@ import { _, _, _, _ } from "./chunk~01cfc309bf.js";
 import { _, _, _, _ } from "./chunk~6b8ddcaac8.js";
 import { _, _, _, _ } from "./chunk~4eed35ad1f.js";
 import { _, _ } from "./chunk~38061b7abb.js";
+import { _ } from "./chunk~a8caa1e785.js";
 import { _ } from "./chunk~4dd1695ad6.js";
 import {
   _,
@@ -477,7 +478,7 @@ function _(_) {
         {
           controlled: !0,
           checked: _,
-          className: _,
+          className: _(_, _),
           style: _,
           label: _.Localize(`#StoreTrailer_AutoPlayVideos`),
           onChange: _,

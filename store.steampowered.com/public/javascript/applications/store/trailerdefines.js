@@ -6,58 +6,59 @@ import { It as t, Nt as n, dt as r, ot as i } from "./chunk~01cfc309bf.js";
 import { Ha as a, Ma as o, Na as s, ja as c } from "./chunk~6b8ddcaac8.js";
 import { A as l, b as u, g as d, t as f } from "./chunk~4eed35ad1f.js";
 import { r as p, t as m } from "./chunk~38061b7abb.js";
-import { t as h } from "./chunk~4dd1695ad6.js";
+import { t as h } from "./chunk~a8caa1e785.js";
+import { t as g } from "./chunk~4dd1695ad6.js";
 import {
-  Ax as g,
-  Bc as _,
-  Fc as v,
-  Hc as y,
-  Ib as b,
-  Lc as x,
-  Nl as S,
-  Od as C,
-  Rc as w,
-  Sy as T,
-  Wv as E,
-  _S as D,
-  au as O,
-  bd as k,
-  bt as A,
-  bx as j,
-  cu as M,
-  dS as N,
-  dn as P,
-  dx as F,
-  ex as I,
+  Ax as _,
+  Bc as v,
+  Fc as y,
+  Hc as b,
+  Ib as x,
+  Lc as S,
+  Nl as C,
+  Od as w,
+  Rc as T,
+  Sy as E,
+  Wv as D,
+  _S as O,
+  au as k,
+  bd as A,
+  bt as j,
+  bx as M,
+  cu as N,
+  dS as P,
+  dn as F,
+  dx as I,
+  ex as ee,
   fS as L,
-  fx as ee,
+  fx as te,
   gS as R,
   hS as z,
-  hn as te,
-  ht as B,
-  in as V,
-  kd as ne,
+  hn as B,
+  ht as V,
+  in as ne,
+  kd as re,
   mS as H,
-  ny as re,
+  ny as ie,
   od as U,
-  ox as ie,
+  ox as ae,
   pS as W,
-  pr as ae,
+  pr as oe,
   sb as G,
-  uu as oe,
+  uu as se,
   vS as K,
-  vx as se,
-  wc as ce,
-  zv as le,
+  vx as ce,
+  wc as le,
+  zv as ue,
 } from "./main.js";
 var q = e(t()),
-  ue = `tYEw8zCMszM-`,
-  de = `NCpHzW0zAz4-`,
-  fe = `_8LSrWZvsPDA-`,
-  pe = `bUpZq7n9J9M-`,
-  me = `qXndu6aUanY-`,
+  de = `tYEw8zCMszM-`,
+  fe = `NCpHzW0zAz4-`,
+  pe = `_8LSrWZvsPDA-`,
+  me = `bUpZq7n9J9M-`,
+  he = `qXndu6aUanY-`,
   J = r();
-function he(e) {
+function ge(e) {
   let {
     className: t,
     showPriorAsActive: n,
@@ -65,14 +66,14 @@ function he(e) {
     selectedIndex: i,
     fnNavigate: a,
   } = e;
-  return (0, J.jsx)(y, {
+  return (0, J.jsx)(b, {
     "flow-children": `row`,
-    className: v(ue, t),
+    className: y(de, t),
     children: Array.from({ length: r }).map((e, t) =>
       (0, J.jsx)(
         `div`,
         {
-          className: v({ [de]: !0, [fe]: n && t < i, [pe]: t == i, [me]: !!a }),
+          className: y({ [fe]: !0, [pe]: n && t < i, [me]: t == i, [he]: !!a }),
           onClick: a ? () => a(t) : void 0,
         },
         `dot_` + t,
@@ -80,45 +81,45 @@ function he(e) {
     ),
   });
 }
-async function ge(e, t) {
-  let n = k(se.STORE_BASE_URL, t, j.country_code);
+async function _e(e, t) {
+  let n = A(ce.STORE_BASE_URL, t, M.country_code);
   return (await (await fetch(n)).json()).rgRecommendedTags || [];
 }
-function _e() {
-  let e = T(),
-    t = ie.accountid;
+function ve() {
+  let e = E(),
+    t = ae.accountid;
   return i(Y(e, t));
 }
 function Y(e, t) {
   return {
-    queryKey: ve(t),
-    queryFn: async () => (t ? await ge(e, t) : []),
+    queryKey: ye(t),
+    queryFn: async () => (t ? await _e(e, t) : []),
     staleTime: 6e5,
   };
 }
-function ve(e) {
+function ye(e) {
   return [`RecommendedTag`, e ?? 0];
 }
-var ye = `_1wbMyxGnGy8-`,
-  be = `-D61WKs-ZxQ-`,
-  xe = `XUHGRxAX2xY-`,
-  Se = `NH1MEWmeFeg-`,
-  Ce = `Ef3pPDTc654-`,
-  we = `URoGnzLvPas-`,
-  Te = `T-FsaU490gE-`,
-  Ee = `rMfcun2JSm8-`,
-  De = `YVFVQr81mPI-`,
-  Oe = `atnaqSRaIew-`,
-  ke = `LkfujtBIcfQ-`,
-  Ae = `RmSUNTNiH6o-`,
-  je = `nVMhmfpEhl0-`,
-  Me = `D-0yhpQ3YbY-`,
-  Ne = `_2J2v30O7L10-`,
-  Pe = `md8klOzvRXo-`,
-  Fe = `G80uW2Mpt6o-`,
-  Ie = `_4KA4WmZc39M-`,
-  Le = `lnv5hodvZ5U-`;
-function Re(e, t) {
+var be = `_1wbMyxGnGy8-`,
+  xe = `-D61WKs-ZxQ-`,
+  Se = `XUHGRxAX2xY-`,
+  Ce = `NH1MEWmeFeg-`,
+  we = `Ef3pPDTc654-`,
+  Te = `URoGnzLvPas-`,
+  Ee = `T-FsaU490gE-`,
+  De = `rMfcun2JSm8-`,
+  Oe = `YVFVQr81mPI-`,
+  ke = `atnaqSRaIew-`,
+  Ae = `LkfujtBIcfQ-`,
+  je = `RmSUNTNiH6o-`,
+  Me = `nVMhmfpEhl0-`,
+  Ne = `D-0yhpQ3YbY-`,
+  Pe = `_2J2v30O7L10-`,
+  Fe = `md8klOzvRXo-`,
+  Ie = `G80uW2Mpt6o-`,
+  Le = `_4KA4WmZc39M-`,
+  Re = `lnv5hodvZ5U-`;
+function ze(e, t) {
   q.useEffect(() => {
     if (!t || !t.onended || !e) return;
     let n = t.onended,
@@ -128,7 +129,7 @@ function Re(e, t) {
     return () => clearTimeout(r);
   }, [e, t]);
 }
-function ze(e, t) {
+function Be(e, t) {
   q.useEffect(() => {
     if (!e) return;
     let n = () => t(!0),
@@ -142,7 +143,7 @@ function ze(e, t) {
     );
   }, [t, e]);
 }
-function Be(e, t, n, r) {
+function Ve(e, t, n, r) {
   return q.useCallback(() => {
     e == 0
       ? t(!0)
@@ -153,7 +154,7 @@ function Be(e, t, n, r) {
         : e == 2 && r && (r.IsPaused() ? r.Play() : r.Pause());
   }, [e, n, r, t]);
 }
-function Ve(e, t, n, r, i, a) {
+function He(e, t, n, r, i, a) {
   let [o, s] = q.useState(!1);
   q.useEffect(() => {
     e && !o
@@ -163,9 +164,9 @@ function Ve(e, t, n, r, i, a) {
       : !e && o && (t == 1 && n ? n.play() : t == 2 && i && i.Play(), s(!1));
   }, [t, e, o, r, a, n, i]);
 }
-var X = new S(`TrailerAppVideo`),
-  He = `bGameHighlightAutoplayDisabled`;
-function Ue(e) {
+var X = new C(`TrailerAppVideo`),
+  Ue = `bGameHighlightAutoplayDisabled`;
+function We(e) {
   let {
       id: t,
       bCurrentlyActive: n,
@@ -179,72 +180,72 @@ function Ue(e) {
     } = e,
     [u, d] = q.useState(!1),
     [f, p] = q.useState(!1),
-    h = C(),
-    g = oe(t, i, !0, c),
-    { data: S } = E(t),
-    { data: T } = le(t),
-    D = _(t),
+    h = w(),
+    g = se(t, i, !0, c),
+    { data: _ } = D(t),
+    { data: C } = ue(t),
+    E = v(t),
     O = (c ?? !0) && g && !g.all_ages && h == `masked`,
-    k = ne(),
+    k = re(),
     [A, j] = q.useState(!1),
     [M, N] = q.useState(0),
     [P, F] = (0, q.useState)(null),
-    [I, L] = (0, q.useState)(null),
-    { bCookieLoaded: R } = Ge(r, n, d),
-    z = R;
+    [I, ee] = (0, q.useState)(null),
+    { bCookieLoaded: L } = Ke(r, n, d),
+    R = L;
   (q.useEffect(() => {
-    n && z && u && !O && p(!0);
-  }, [u, z, n, O]),
+    n && R && u && !O && p(!0);
+  }, [u, R, n, O]),
     q.useEffect(() => {
       O && f && u && k();
     }, [f, O, u, k]));
-  let te = (e) => {
-      (ee(r ?? He, String(!e), 3650), d(e), p(e));
+  let z = (e) => {
+      (te(r ?? Ue, String(!e), 3650), d(e), p(e));
     },
-    B = Be(M, p, I, P);
+    B = Ve(M, p, I, P);
   q.useEffect(() => {
     s && (s.current = B);
   }, [B, s]);
   let V =
-    a && D && D.length > 0
-      ? w(D[0], `600x338`)
-      : T
-        ? x(T, `main_capsule`)
+    a && E && E.length > 0
+      ? T(E[0], `600x338`)
+      : C
+        ? S(C, `main_capsule`)
         : void 0;
-  return (0, J.jsxs)(y, {
-    className: Oe,
+  return (0, J.jsxs)(b, {
+    className: ke,
     onMouseEnter: () => j(!0),
     onMouseLeave: () => j(!1),
     children: [
       (0, J.jsx)(`button`, {
         onClick: B,
-        "aria-label": b.Localize(`#SaleTrailerCarousel_PlayPause`),
+        "aria-label": x.Localize(`#SaleTrailerCarousel_PlayPause`),
         children: (0, J.jsx)(`img`, {
-          className: v(Ie, M != 0 && void 0),
+          className: y(Le, M != 0 && void 0),
           src: V,
           alt: ``,
         }),
       }),
-      S &&
-        (0, J.jsx)(Ze, {
-          appID: S.appid,
+      _ &&
+        (0, J.jsx)(Qe, {
+          appID: _.appid,
           bAutoplayVideos: u,
           autoplayCheckboxPosition: o,
-          fnSetAutoPlayVideos: te,
+          fnSetAutoPlayVideos: z,
         }),
       (0, J.jsx)(m, {
-        name: S?.name ?? ``,
+        name: _?.name ?? ``,
         trailerCategory: g?.trailer_category,
         trailerDisplay: M,
         mouseOver: A,
       }),
-      (0, J.jsx)(Ke, {
+      (0, J.jsx)(qe, {
         eTrailerDisplay: M,
         setTrailerDisplay: N,
         featuredTrailer: g,
         fnSetMainTrailer: F,
-        fnSetMicroTrailer: L,
-        loadedAndActive: z && n,
+        fnSetMicroTrailer: ee,
+        loadedAndActive: R && n,
         setVideoShouldStart: p,
         bMouseOverVideo: A,
         id: t,
@@ -271,23 +272,23 @@ function Ue(e) {
     ],
   });
 }
-function We(e, t) {
+function Ge(e, t) {
   let [n, r] = q.useState(!1);
   return (
     q.useEffect(() => (e && (t(), r(!0)), () => r(!1)), [e, t]),
     { bCookieLoaded: n }
   );
 }
-function Ge(e, t, n) {
-  return We(
+function Ke(e, t, n) {
+  return Ge(
     t,
     q.useCallback(() => {
-      let t = F(e ?? He);
+      let t = I(e ?? Ue);
       n(!(t && t.toLowerCase() === `true`));
     }, [e, n]),
   );
 }
-function Ke(e) {
+function qe(e) {
   let {
       id: t,
       featuredTrailer: n,
@@ -306,25 +307,25 @@ function Ke(e) {
       bAutoplayVideos: g,
       bVideoShouldStart: _,
     } = e,
-    [v, b] = q.useState(!1),
+    [v, y] = q.useState(!1),
     [x, S] = q.useState(!1),
     [C, w] = q.useState(!1),
-    [T, D] = q.useState(!1),
+    [T, E] = q.useState(!1),
     [O, k] = (0, q.useState)(null),
     [A, j] = (0, q.useState)(null),
-    { data: M } = E(t),
+    { data: M } = D(t),
     N = !!n;
   (q.useEffect(() => {
     let e = !1;
     (p && x && N && (e = c === 0 || (c === 1 && !C) || (c === 2 && !T)),
-      b(e),
+      y(e),
       a?.(g && e));
   }, [a, c, T, C, p, g, x, N]),
-    ze(A, w),
+    Be(A, w),
     q.useEffect(() => {
       _ ||
         (l(0),
-        b(!1),
+        y(!1),
         S(!1),
         A && (A.pause(), (A.currentTime = 0)),
         O && (O.Pause(), O.SeekToStart()));
@@ -335,19 +336,19 @@ function Ke(e) {
       if ((S(!0), _)) {
         if (O) {
           (X.Debug(`Starting microtrailer`), l(1));
-          let e = () => Je(P, l, O);
+          let e = () => Ye(P, l, O);
           r || !A
             ? e()
-            : (w(!0), (A.onended = e), Ye(A, `microtrailer`, () => w(!1)));
+            : (w(!0), (A.onended = e), Xe(A, `microtrailer`, () => w(!1)));
         }
       } else X.Debug(`Showing image`);
     }
   }, [p, c, r, _, s, l, O, A]),
-    Re(C, A),
+    ze(C, A),
     q.useEffect(() => {
       p || m(!1);
     }, [p, m]),
-    Ve(!!o, c, A, C, O, T));
+    He(!!o, c, A, C, O, T));
   let F = (0, q.useCallback)((e) => {
     (f(e), j(e));
   }, []);
@@ -356,15 +357,15 @@ function Ke(e) {
     : (0, J.jsxs)(J.Fragment, {
         children: [
           v &&
-            (0, J.jsx)(y, {
+            (0, J.jsx)(b, {
               focusable: !0,
               onClick: h,
               className: `z39v7Mbdy8s-`,
-              children: (0, J.jsx)(ce, {}),
+              children: (0, J.jsx)(le, {}),
             }),
           n.microtrailer &&
             (0, J.jsx)(`video`, {
-              className: Xe(!0, c),
+              className: Ze(!0, c),
               ref: F,
               preload: `auto`,
               playsInline: !0,
@@ -372,20 +373,20 @@ function Ke(e) {
               onClick: h,
               children: (0, J.jsx)(u, { trailer: n }),
             }),
-          (0, J.jsx)(qe, {
+          (0, J.jsx)(Je, {
             trailer: n,
             onRefChange: (e) => {
               (k(e), d(e));
             },
             eTrailerDisplay: c,
             fadeRatio: i,
-            onPlayPauseChange: D,
+            onPlayPauseChange: E,
             onPlaybackEnd: s,
           }),
         ],
       });
 }
-function qe(e) {
+function Je(e) {
   let {
       trailer: t,
       eTrailerDisplay: n,
@@ -402,22 +403,22 @@ function qe(e) {
     }
   }, [r, s]);
   let l = n != 2,
-    u = Xe(!1, n),
-    d = (0, q.useMemo)(() => M(t), [t]),
+    u = Ze(!1, n),
+    d = (0, q.useMemo)(() => N(t), [t]),
     f = (0, q.useCallback)((e) => {
       (c(e), o(e));
     }, []),
     m = (0, q.useCallback)(() => {
       i(!0);
     }, [i]);
-  return (0, J.jsx)(h, {
+  return (0, J.jsx)(g, {
     children: (0, J.jsx)(`div`, {
       className: u,
       children: (0, J.jsx)(p, {
         ref: f,
         dashManifests: d.rgDashTrailers,
         hlsManifest: d.rgHlsTrailers[0],
-        captionManifest: O(t),
+        captionManifest: k(t),
         screenshot: ``,
         altText: t.trailer_name,
         forcePause: l,
@@ -429,26 +430,26 @@ function qe(e) {
     }),
   });
 }
-function Je(e, t, n) {
+function Ye(e, t, n) {
   e.current ||
     ((e.current = !0), X.Debug(`Starting main trailer`), t(2), n.Play());
 }
-function Ye(e, t, n) {
+function Xe(e, t, n) {
   e.play().catch((e) => {
     (n(), X.Warning(`Failed to play ${t}: `, e));
   });
 }
-function Xe(e, t) {
-  return v({
-    [Ae]: !0,
-    [Me]: t == 2,
-    [Ne]: t == 1,
-    [Pe]: t == 0,
-    [je]: e,
-    [Fe]: !e,
+function Ze(e, t) {
+  return y({
+    [je]: !0,
+    [Ne]: t == 2,
+    [Pe]: t == 1,
+    [Fe]: t == 0,
+    [Me]: e,
+    [Ie]: !e,
   });
 }
-function Ze(e) {
+function Qe(e) {
   let {
       appID: t,
       bAutoplayVideos: n,
@@ -461,15 +462,15 @@ function Ze(e) {
       onClick: (e) => {
         (e.preventDefault(), e.stopPropagation());
       },
-      className: Le,
+      className: Re,
       children: (0, J.jsx)(
-        ae,
+        oe,
         {
           controlled: !0,
           checked: n,
-          className: ke,
+          className: y(h, Ae),
           style: a,
-          label: A.Localize(`#StoreTrailer_AutoPlayVideos`),
+          label: j.Localize(`#StoreTrailer_AutoPlayVideos`),
           onChange: r,
         },
         t,
@@ -477,7 +478,7 @@ function Ze(e) {
     }),
   });
 }
-function Qe(e) {
+function $e(e) {
   let {
       appID: t,
       trailerBaseID: n,
@@ -493,31 +494,31 @@ function Qe(e) {
       fnComplete: p,
     } = e,
     m = l(t),
-    { data: h } = E(m),
-    { data: g } = re(m),
+    { data: h } = D(m),
+    { data: g } = ie(m),
     { bIsIgnored: _ } = Z(t),
-    { bIsWishlisted: b } = Q(t),
+    { bIsWishlisted: v } = Q(t),
     { bIsWishlisted: x } = Q(h?.related_items?.parent_appid),
-    [S, C] = te();
-  return (0, J.jsxs)(y, {
-    className: v(ye, `AppVideoCtn`),
+    [S, C] = B();
+  return (0, J.jsxs)(b, {
+    className: y(be, `AppVideoCtn`),
     children: [
       (0, J.jsx)(`div`, {
-        className: v(be, (b || x) && `cIdEvZnHFHs-`),
+        className: y(xe, (v || x) && `cIdEvZnHFHs-`),
         children: G(`#Sale_OnWishlist`),
       }),
       S &&
-        (0, J.jsx)(P, {
+        (0, J.jsx)(F, {
           eDisplay: C,
           className: `ojoUrkK-4ss-`,
           storeItemPlatform: g,
         }),
       (0, J.jsxs)(`div`, {
-        className: xe,
+        className: Se,
         children: [
-          (0, J.jsx)($e, { appID: t }),
+          (0, J.jsx)(et, { appID: t }),
           (0, J.jsx)(
-            Ue,
+            We,
             {
               id: m,
               trailerBaseID: n,
@@ -541,30 +542,30 @@ function Qe(e) {
   });
 }
 function Z(e) {
-  let t = B(e),
+  let t = V(e),
     n = U(),
     { mutateAsync: r } = f(e, !t, n);
   return { bIsIgnored: t, fnUpdateIgnored: r };
 }
-function $e(e) {
+function et(e) {
   let { appID: t } = e,
-    n = I(),
+    n = ee(),
     { bIsIgnored: r, fnUpdateIgnored: i } = Z(t);
   return (0, J.jsx)(`div`, {
-    className: v(Se, r && `cIdEvZnHFHs-`),
+    className: y(Ce, r && `cIdEvZnHFHs-`),
     children: (0, J.jsxs)(`div`, {
-      className: v(Ce, r && `cIdEvZnHFHs-`),
+      className: y(we, r && `cIdEvZnHFHs-`),
       children: [
         (0, J.jsx)(`div`, {
-          className: we,
+          className: Te,
           children: G(`#SaleTrailerCarousel_Ignored`),
         }),
         (0, J.jsx)(`div`, {
-          className: Te,
+          className: Ee,
           children: G(`#SaleTrailerCarousel_IgnoredConfirmation`),
         }),
-        (0, J.jsxs)(y, {
-          className: v(De, Ee),
+        (0, J.jsxs)(b, {
+          className: y(Oe, De),
           onClick: i,
           children: [
             n && (0, J.jsx)(c, { button: a.X, type: s.Light, size: o.Medium }),
@@ -576,13 +577,13 @@ function $e(e) {
   });
 }
 function Q(e) {
-  let t = !!V(e),
+  let t = !!ne(e),
     n = U(),
     { mutate: r } = d(e, !t, n);
   return { bIsWishlisted: t, fnUpdateWishlist: r };
 }
-function et(e) {
-  let { data: t } = _e(),
+function tt(e) {
+  let { data: t } = ve(),
     n = q.useMemo(
       () => new Map((t || []).map((e) => e.tagid).map((e, t) => [e, t])),
       [t],
@@ -605,11 +606,11 @@ function et(e) {
   );
 }
 var $ = e(n(), 1),
-  tt = class e extends $.Message {
+  nt = class e extends $.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.recommendationid || N(e.M()),
+        e.prototype.recommendationid || P(e.M()),
         $.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
@@ -649,7 +650,7 @@ var $ = e(n(), 1),
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return D(e.M(), t, n);
+      return O(e.M(), t, n);
     }
     static fromObject(t) {
       return W(e.M(), t);
@@ -677,7 +678,7 @@ var $ = e(n(), 1),
       return `CUserReviews_Update_Request`;
     }
   },
-  nt = class e extends $.Message {
+  rt = class e extends $.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(), $.Message.initialize(this, e, 0, -1, void 0, null));
@@ -712,11 +713,11 @@ var $ = e(n(), 1),
       return `CUserReviews_Update_Response`;
     }
   },
-  rt = class e extends $.Message {
+  it = class e extends $.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.saved_hardware_id || N(e.M()),
+        e.prototype.saved_hardware_id || P(e.M()),
         $.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
@@ -743,7 +744,7 @@ var $ = e(n(), 1),
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return D(e.M(), t, n);
+      return O(e.M(), t, n);
     }
     static fromObject(t) {
       return W(e.M(), t);
@@ -771,11 +772,11 @@ var $ = e(n(), 1),
       return `CUserReviews_BackfillSavedHardware_Request`;
     }
   },
-  it = class e extends $.Message {
+  at = class e extends $.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.num_backfilled || N(e.M()),
+        e.prototype.num_backfilled || P(e.M()),
         $.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
@@ -798,7 +799,7 @@ var $ = e(n(), 1),
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return D(e.M(), t, n);
+      return O(e.M(), t, n);
     }
     static fromObject(t) {
       return W(e.M(), t);
@@ -826,11 +827,11 @@ var $ = e(n(), 1),
       return `CUserReviews_BackfillSavedHardware_Response`;
     }
   },
-  at = class e extends $.Message {
+  ot = class e extends $.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.reaction_type || N(e.M()),
+        e.prototype.reaction_type || P(e.M()),
         $.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
@@ -854,7 +855,7 @@ var $ = e(n(), 1),
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return D(e.M(), t, n);
+      return O(e.M(), t, n);
     }
     static fromObject(t) {
       return W(e.M(), t);
@@ -882,11 +883,11 @@ var $ = e(n(), 1),
       return `CUserReviews_Recommendation_LoyaltyReaction`;
     }
   },
-  ot = class e extends $.Message {
+  st = class e extends $.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.id || N(e.M()),
+        e.prototype.id || P(e.M()),
         $.Message.initialize(this, t, 0, -1, [2], null));
     }
     static sm_m;
@@ -897,7 +898,7 @@ var $ = e(n(), 1),
           proto: e,
           fields: {
             id: { n: 1, br: H.readEnum, bw: K.writeEnum },
-            ranges: { n: 2, c: st, r: !0, q: !0 },
+            ranges: { n: 2, c: ct, r: !0, q: !0 },
           },
         }),
         e.sm_m
@@ -910,7 +911,7 @@ var $ = e(n(), 1),
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return D(e.M(), t, n);
+      return O(e.M(), t, n);
     }
     static fromObject(t) {
       return W(e.M(), t);
@@ -938,11 +939,11 @@ var $ = e(n(), 1),
       return `CUserReviews_Recommendation_Tag`;
     }
   },
-  st = class e extends $.Message {
+  ct = class e extends $.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.start || N(e.M()),
+        e.prototype.start || P(e.M()),
         $.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
@@ -966,7 +967,7 @@ var $ = e(n(), 1),
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return D(e.M(), t, n);
+      return O(e.M(), t, n);
     }
     static fromObject(t) {
       return W(e.M(), t);
@@ -994,11 +995,11 @@ var $ = e(n(), 1),
       return `CUserReviews_Recommendation_Tag_Range`;
     }
   },
-  ct = class e extends $.Message {
+  lt = class e extends $.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.recommendationid || N(e.M()),
+        e.prototype.recommendationid || P(e.M()),
         $.Message.initialize(this, t, 0, -1, [27, 40, 54], null));
     }
     static sm_m;
@@ -1078,7 +1079,7 @@ var $ = e(n(), 1),
             ban_check_result: { n: 37, br: H.readEnum, bw: K.writeEnum },
             refunded: { n: 38, br: H.readBool, bw: K.writeBool },
             account_score_spend: { n: 39, br: H.readInt32, bw: K.writeInt32 },
-            reactions: { n: 40, c: at, r: !0, q: !0 },
+            reactions: { n: 40, c: ot, r: !0, q: !0 },
             ipaddress: { n: 41, br: H.readString, bw: K.writeString },
             hidden_in_steam_china: { n: 42, br: H.readBool, bw: K.writeBool },
             steam_china_location: {
@@ -1110,7 +1111,7 @@ var $ = e(n(), 1),
             },
             is_bot_review_pct: { n: 50, br: H.readUint32, bw: K.writeUint32 },
             positivity_pct: { n: 51, br: H.readUint32, bw: K.writeUint32 },
-            tags_with_ranges: { n: 54, c: ot, r: !0, q: !0 },
+            tags_with_ranges: { n: 54, c: st, r: !0, q: !0 },
             saved_hardware_id: {
               n: 56,
               br: H.readUint64String,
@@ -1133,7 +1134,7 @@ var $ = e(n(), 1),
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return D(e.M(), t, n);
+      return O(e.M(), t, n);
     }
     static fromObject(t) {
       return W(e.M(), t);
@@ -1161,11 +1162,11 @@ var $ = e(n(), 1),
       return `RecommendationDetails`;
     }
   },
-  lt = class e extends $.Message {
+  ut = class e extends $.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.appid || N(e.M()),
+        e.prototype.appid || P(e.M()),
         $.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
@@ -1186,7 +1187,7 @@ var $ = e(n(), 1),
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return D(e.M(), t, n);
+      return O(e.M(), t, n);
     }
     static fromObject(t) {
       return W(e.M(), t);
@@ -1214,11 +1215,11 @@ var $ = e(n(), 1),
       return `CUserReviews_GetFriendsRecommendedApp_Request`;
     }
   },
-  ut = class e extends $.Message {
+  dt = class e extends $.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.accountids_recommended || N(e.M()),
+        e.prototype.accountids_recommended || P(e.M()),
         $.Message.initialize(this, t, 0, -1, [1, 3], null));
     }
     static sm_m;
@@ -1256,7 +1257,7 @@ var $ = e(n(), 1),
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return D(e.M(), t, n);
+      return O(e.M(), t, n);
     }
     static fromObject(t) {
       return W(e.M(), t);
@@ -1284,11 +1285,11 @@ var $ = e(n(), 1),
       return `CUserReviews_GetFriendsRecommendedApp_Response`;
     }
   },
-  dt = class e extends $.Message {
+  ft = class e extends $.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.requests || N(e.M()),
+        e.prototype.requests || P(e.M()),
         $.Message.initialize(this, t, 0, -1, [1], null));
     }
     static sm_m;
@@ -1297,7 +1298,7 @@ var $ = e(n(), 1),
       return (
         (e.sm_m ||= {
           proto: e,
-          fields: { requests: { n: 1, c: ft, r: !0, q: !0 } },
+          fields: { requests: { n: 1, c: pt, r: !0, q: !0 } },
         }),
         e.sm_m
       );
@@ -1309,7 +1310,7 @@ var $ = e(n(), 1),
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return D(e.M(), t, n);
+      return O(e.M(), t, n);
     }
     static fromObject(t) {
       return W(e.M(), t);
@@ -1337,11 +1338,11 @@ var $ = e(n(), 1),
       return `CUserReviews_GetIndividualRecommendations_Request`;
     }
   },
-  ft = class e extends $.Message {
+  pt = class e extends $.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.steamid || N(e.M()),
+        e.prototype.steamid || P(e.M()),
         $.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
@@ -1365,7 +1366,7 @@ var $ = e(n(), 1),
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return D(e.M(), t, n);
+      return O(e.M(), t, n);
     }
     static fromObject(t) {
       return W(e.M(), t);
@@ -1393,11 +1394,11 @@ var $ = e(n(), 1),
       return `CUserReviews_GetIndividualRecommendations_Request_RecommendationRequest`;
     }
   },
-  pt = class e extends $.Message {
+  mt = class e extends $.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.recommendations || N(e.M()),
+        e.prototype.recommendations || P(e.M()),
         $.Message.initialize(this, t, 0, -1, [1], null));
     }
     static sm_m;
@@ -1406,7 +1407,7 @@ var $ = e(n(), 1),
       return (
         (e.sm_m ||= {
           proto: e,
-          fields: { recommendations: { n: 1, c: ct, r: !0, q: !0 } },
+          fields: { recommendations: { n: 1, c: lt, r: !0, q: !0 } },
         }),
         e.sm_m
       );
@@ -1418,7 +1419,7 @@ var $ = e(n(), 1),
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return D(e.M(), t, n);
+      return O(e.M(), t, n);
     }
     static fromObject(t) {
       return W(e.M(), t);
@@ -1446,11 +1447,11 @@ var $ = e(n(), 1),
       return `CUserReviews_GetIndividualRecommendations_Response`;
     }
   },
-  mt = class e extends $.Message {
+  ht = class e extends $.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.appid || N(e.M()),
+        e.prototype.appid || P(e.M()),
         $.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
@@ -1474,7 +1475,7 @@ var $ = e(n(), 1),
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return D(e.M(), t, n);
+      return O(e.M(), t, n);
     }
     static fromObject(t) {
       return W(e.M(), t);
@@ -1502,11 +1503,11 @@ var $ = e(n(), 1),
       return `CUserReviews_CheckCanUserWriteReview_Request`;
     }
   },
-  ht = class e extends $.Message {
+  gt = class e extends $.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.eligibility || N(e.M()),
+        e.prototype.eligibility || P(e.M()),
         $.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
@@ -1530,7 +1531,7 @@ var $ = e(n(), 1),
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return D(e.M(), t, n);
+      return O(e.M(), t, n);
     }
     static fromObject(t) {
       return W(e.M(), t);
@@ -1558,16 +1559,16 @@ var $ = e(n(), 1),
       return `CUserReviews_CheckCanUserWriteReview_Response`;
     }
   },
-  gt;
+  _t;
 (function (e) {
   function t(e, t, n) {
-    return e.SendMsg(`UserReviews.Update#1`, g(tt, t, n), nt, {
+    return e.SendMsg(`UserReviews.Update#1`, _(nt, t, n), rt, {
       ePrivilege: 3,
     });
   }
   e.Update = t;
   function n(e, t, n) {
-    return e.SendMsg(`UserReviews.BackfillSavedHardware#1`, g(rt, t, n), it, {
+    return e.SendMsg(`UserReviews.BackfillSavedHardware#1`, _(it, t, n), at, {
       ePrivilege: 1,
     });
   }
@@ -1575,8 +1576,8 @@ var $ = e(n(), 1),
   function r(e, t, n) {
     return e.SendMsg(
       `UserReviews.GetFriendsRecommendedApp#1`,
-      g(lt, t, n),
-      ut,
+      _(ut, t, n),
+      dt,
       { bConstMethod: !0, ePrivilege: 1, rgBrowserAPISites: [`store`] },
     );
   }
@@ -1584,8 +1585,8 @@ var $ = e(n(), 1),
   function i(e, t, n) {
     return e.SendMsg(
       `UserReviews.GetIndividualRecommendations#1`,
-      g(dt, t, n),
-      pt,
+      _(ft, t, n),
+      mt,
       {
         bConstMethod: !0,
         ePrivilege: 1,
@@ -1596,91 +1597,91 @@ var $ = e(n(), 1),
   }
   e.GetIndividualRecommendations = i;
   function a(e, t, n) {
-    return e.SendMsg(`UserReviews.CheckCanUserWriteReview#1`, g(mt, t, n), ht, {
+    return e.SendMsg(`UserReviews.CheckCanUserWriteReview#1`, _(ht, t, n), gt, {
       bConstMethod: !0,
       ePrivilege: 1,
     });
   }
   e.CheckCanUserWriteReview = a;
-})((gt ||= {}));
-var _t = `f6ytvVy3zPE-`,
-  vt = `dR6nviGksys-`,
-  yt = `cHqcdcYARwo-`,
-  bt = `_17ZH-YderNw-`,
-  xt = `E5dDz0rMQn4-`,
-  St = `zvXifbes22U-`,
-  Ct = `vyD3DBFIFUc-`,
-  wt = `n0EVijwEHbs-`,
-  Tt = `nlcoKfY7CS8-`,
-  Et = `f4g-Ypg3PLw-`,
-  Dt = `bz0gWfRA4vo-`,
-  Ot = `_7Nd6h2zRP0s-`,
-  kt = `fjYnq0ifPfE-`,
-  At = `kivEfnxaaMw-`,
-  jt = `HX5vY-Q3jvw-`,
-  Mt = `_0363ELeIufA-`,
-  Nt = `_-6qCNJHr4Z0-`,
-  Pt = `Q3mOh913Yuw-`,
-  Ft = `k5tHhP269dw-`,
-  It = `HZwPEaho3zY-`,
-  Lt = `QGtGxOFRQ-w-`,
-  Rt = `ncEgLH6OqGs-`,
-  zt = `_830jPtjL2hI-`,
-  Bt = `mRIBvQf4dkQ-`,
-  Vt = `M9g7Z8vAw60-`,
-  Ht = `GzKtbjDNI6o-`,
-  Ut = `j-P2Mge5-9c-`,
-  Wt = `Gcft-8jrlN4-`,
-  Gt = `Ud5K2f6NQFA-`,
-  Kt = `sRPPHGX-rq4-`,
-  qt = `BxLuFJsRaUQ-`,
-  Jt = `kjR6Qum8rRo-`,
-  Yt = `d6gjRWs-cbs-`,
-  Xt = `_3ZYr-Efwvg8-`,
-  Zt = `_5o5y8Ev8dws-`,
-  Qt = `sX1tnSkZalw-`,
-  $t = `imhq51q87gg-`,
-  en = `yuYfj9fDIGo-`,
-  tn = `a-wHbIOxF8U-`,
-  nn = `-gCgopjBEis-`,
-  rn = `HpPBskZI7NE-`,
-  an = `cxmUHct4Mx8-`,
-  on = `aEOWko6pl2Y-`,
-  sn = `qc--Gu1VOvc-`,
-  cn = `GX9fmB9rByo-`,
-  ln = `_622HuKrUbVg-`,
-  un = `jddjtbg0dIU-`,
-  dn = `V-tCdhirF0E-`,
-  fn = `fCsooya3i5U-`,
-  pn = `naQ5--hS5ms-`,
-  mn = `_9hedOZJts3E-`,
-  hn = `RJg7ZyjyMZk-`,
-  gn = `VE8INnFzaCw-`,
-  _n = `enD9-bmgGhA-`,
-  vn = `_5spq1pOe-Sg-`,
-  yn = `O4OwJvlcb2o-`,
-  bn = `_4dyYanLcAPg-`,
-  xn = `_9fAelXUNIEs-`,
-  Sn = `-MiAmOisc-Q-`,
-  Cn = `d7rsPMqqO4s-`,
-  wn = `GQ2d2HGUoPA-`,
-  Tn = `ASoaeJU9Iow-`,
-  En = `Hw5Md-rtn-k-`,
-  Dn = `VxsjojbvAqk-`,
-  On = `_7qeKWap2Gvc-`,
-  kn = `nd1w3QliCfE-`,
-  An = `wdv04oGNxck-`,
-  jn = `Vw-KXTl20bw-`,
-  Mn = `RM7VDI2ue3Q-`,
-  Nn = `X17vOunFzrk-`,
-  Pn = `pSJl-iNXTZw-`,
-  Fn = `oge6UIoFqiQ-`,
-  In = `x7yACsfXkig-`,
-  Ln = `Wp-fkK6n2-I-`,
-  Rn = `sRQkEW1Z3IU-`,
-  zn = `NyKGuXbQchs-`,
-  Bn = `u6sC2PhNZss-`,
-  Vn = {
+})((_t ||= {}));
+var vt = `f6ytvVy3zPE-`,
+  yt = `dR6nviGksys-`,
+  bt = `cHqcdcYARwo-`,
+  xt = `_17ZH-YderNw-`,
+  St = `E5dDz0rMQn4-`,
+  Ct = `zvXifbes22U-`,
+  wt = `vyD3DBFIFUc-`,
+  Tt = `n0EVijwEHbs-`,
+  Et = `nlcoKfY7CS8-`,
+  Dt = `f4g-Ypg3PLw-`,
+  Ot = `bz0gWfRA4vo-`,
+  kt = `_7Nd6h2zRP0s-`,
+  At = `fjYnq0ifPfE-`,
+  jt = `kivEfnxaaMw-`,
+  Mt = `HX5vY-Q3jvw-`,
+  Nt = `_0363ELeIufA-`,
+  Pt = `_-6qCNJHr4Z0-`,
+  Ft = `Q3mOh913Yuw-`,
+  It = `k5tHhP269dw-`,
+  Lt = `HZwPEaho3zY-`,
+  Rt = `QGtGxOFRQ-w-`,
+  zt = `ncEgLH6OqGs-`,
+  Bt = `_830jPtjL2hI-`,
+  Vt = `mRIBvQf4dkQ-`,
+  Ht = `M9g7Z8vAw60-`,
+  Ut = `GzKtbjDNI6o-`,
+  Wt = `j-P2Mge5-9c-`,
+  Gt = `Gcft-8jrlN4-`,
+  Kt = `Ud5K2f6NQFA-`,
+  qt = `sRPPHGX-rq4-`,
+  Jt = `BxLuFJsRaUQ-`,
+  Yt = `kjR6Qum8rRo-`,
+  Xt = `d6gjRWs-cbs-`,
+  Zt = `_3ZYr-Efwvg8-`,
+  Qt = `_5o5y8Ev8dws-`,
+  $t = `sX1tnSkZalw-`,
+  en = `imhq51q87gg-`,
+  tn = `yuYfj9fDIGo-`,
+  nn = `a-wHbIOxF8U-`,
+  rn = `-gCgopjBEis-`,
+  an = `HpPBskZI7NE-`,
+  on = `cxmUHct4Mx8-`,
+  sn = `aEOWko6pl2Y-`,
+  cn = `qc--Gu1VOvc-`,
+  ln = `GX9fmB9rByo-`,
+  un = `_622HuKrUbVg-`,
+  dn = `jddjtbg0dIU-`,
+  fn = `V-tCdhirF0E-`,
+  pn = `fCsooya3i5U-`,
+  mn = `naQ5--hS5ms-`,
+  hn = `_9hedOZJts3E-`,
+  gn = `RJg7ZyjyMZk-`,
+  _n = `VE8INnFzaCw-`,
+  vn = `enD9-bmgGhA-`,
+  yn = `_5spq1pOe-Sg-`,
+  bn = `O4OwJvlcb2o-`,
+  xn = `_4dyYanLcAPg-`,
+  Sn = `_9fAelXUNIEs-`,
+  Cn = `-MiAmOisc-Q-`,
+  wn = `d7rsPMqqO4s-`,
+  Tn = `GQ2d2HGUoPA-`,
+  En = `ASoaeJU9Iow-`,
+  Dn = `Hw5Md-rtn-k-`,
+  On = `VxsjojbvAqk-`,
+  kn = `_7qeKWap2Gvc-`,
+  An = `nd1w3QliCfE-`,
+  jn = `wdv04oGNxck-`,
+  Mn = `Vw-KXTl20bw-`,
+  Nn = `RM7VDI2ue3Q-`,
+  Pn = `X17vOunFzrk-`,
+  Fn = `pSJl-iNXTZw-`,
+  In = `oge6UIoFqiQ-`,
+  Ln = `x7yACsfXkig-`,
+  Rn = `Wp-fkK6n2-I-`,
+  zn = `sRQkEW1Z3IU-`,
+  Bn = `NyKGuXbQchs-`,
+  Vn = `u6sC2PhNZss-`,
+  Hn = {
     include_assets: !0,
     include_trailers: !0,
     include_basic_info: !0,
@@ -1691,90 +1692,90 @@ var _t = `f6ytvVy3zPE-`,
     include_reviews: !0,
   };
 export {
-  Ut as $,
-  Pn as A,
+  Wt as $,
+  Fn as A,
   Q as At,
-  _n as B,
-  Ln as C,
-  tn as Ct,
-  Et as D,
-  Qe as Dt,
-  bn as E,
-  gt as Et,
-  Yt as F,
-  gn as G,
-  Dt as H,
-  $t as I,
-  yn as J,
-  In as K,
-  Zt as L,
-  ln as M,
-  he as Mt,
-  un as N,
-  At as O,
-  et as Ot,
-  cn as P,
-  Vt as Q,
-  Qt as R,
-  xt as S,
-  vn as St,
-  Tt as T,
-  lt as Tt,
-  Sn as U,
-  pn as V,
-  Fn as W,
-  Wt as X,
-  wn as Y,
-  Ht as Z,
-  Ot as _,
-  fn as _t,
-  jn as a,
-  It as at,
-  _t as b,
-  en as bt,
-  Ft as c,
-  Ct as ct,
-  Tn as d,
-  dn as dt,
-  An as et,
-  Bt as f,
-  nn as ft,
-  mn as g,
-  vt as gt,
-  Nt as h,
-  zt as ht,
-  Kt as i,
-  xn as it,
-  sn as j,
+  vn as B,
+  Rn as C,
+  nn as Ct,
+  Dt as D,
+  $e as Dt,
+  xn as E,
+  _t as Et,
+  Xt as F,
+  _n as G,
+  Ot as H,
+  en as I,
+  bn as J,
+  Ln as K,
+  Qt as L,
+  un as M,
+  ge as Mt,
+  dn as N,
+  jt as O,
+  tt as Ot,
+  ln as P,
+  Ht as Q,
+  $t as R,
+  St as S,
+  yn as St,
+  Et as T,
+  ut as Tt,
+  Cn as U,
+  mn as V,
+  In as W,
+  Gt as X,
+  Tn as Y,
+  Ut as Z,
+  kt as _,
+  pn as _t,
+  Mn as a,
+  Lt as at,
+  vt as b,
+  tn as bt,
+  It as c,
+  wt as ct,
+  En as d,
+  fn as dt,
+  jn as et,
+  Vt as f,
+  rn as ft,
+  hn as g,
+  yt as gt,
+  Pt as h,
+  Bt as ht,
+  qt as i,
+  Sn as it,
+  cn as j,
   Y as jt,
-  kn as k,
+  An as k,
   Z as kt,
-  Pt as l,
-  Dn as lt,
-  Jt as m,
-  rn as mt,
-  Xt as n,
-  zn as nt,
-  jt as o,
-  Bn as ot,
-  Rt as p,
-  on as pt,
-  qt as q,
-  Gt as r,
-  kt as rt,
-  Mt as s,
-  Rn as st,
-  Vn as t,
-  Cn as tt,
-  Lt as u,
-  On as ut,
-  hn as v,
-  Mn as vt,
-  bt as w,
-  an as wt,
-  St as x,
-  En as xt,
-  yt as y,
-  Nn as yt,
-  wt as z,
+  Ft as l,
+  On as lt,
+  Yt as m,
+  an as mt,
+  Zt as n,
+  Bn as nt,
+  Mt as o,
+  Vn as ot,
+  zt as p,
+  sn as pt,
+  Jt as q,
+  Kt as r,
+  At as rt,
+  Nt as s,
+  zn as st,
+  Hn as t,
+  wn as tt,
+  Rt as u,
+  kn as ut,
+  gn as v,
+  Nn as vt,
+  xt as w,
+  on as wt,
+  Ct as x,
+  Dn as xt,
+  bt as y,
+  Pn as yt,
+  Tt as z,
 };

@@ -1,6 +1,7 @@
 import { _ } from "./chunk~f025431ab0.js";
 import { _, _, _ } from "./chunk~01cfc309bf.js";
 import { _ } from "./chunk~4eed35ad1f.js";
+import { _ } from "./chunk~a8caa1e785.js";
 import { _ } from "./chunk~710e3cfd2f.js";
 import {
   _,
@@ -3666,7 +3667,7 @@ function _(_) {
   return (0, _.jsx)(`div`, {
     className: _(_, _.bPhoneOnly && `fvIP8xIxKbo-`),
     children: (0, _.jsx)(_, {
-      className: _,
+      className: _(_, _),
       controlled: !0,
       checked: _,
       label: _(`#SaleTrailerCarousel_AutoAdvanceEnabled`),
