@@ -25706,7 +25706,7 @@ function Uz(e) {
       p &&
         (0, Z.jsx)(`div`, {
           className: `QNb3vHdws-s-`,
-          children: um(`#EventEdit_Error_CreatorHomeSaleTooLong`, `30`),
+          children: um(`#EventEdit_Error_CreatorHomeSaleTooLong_2`, `30`),
         }),
     ],
   });
@@ -26398,10 +26398,10 @@ function Qz(e, t, n) {
           {
             children: (0, Z.jsx)(`div`, {
               className: gl,
-              children: um(`#EventEdit_Error_CreatorHomeSaleTooLong`, `30`),
+              children: um(`#EventEdit_Error_CreatorHomeSaleTooLong_2`, `30`),
             }),
           },
-          `EventEdit_Error_CreatorHomeSaleTooLong`,
+          `EventEdit_Error_CreatorHomeSaleTooLong_2`,
         ),
       ));
   let m = [

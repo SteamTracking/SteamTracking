@@ -28455,7 +28455,7 @@ function _(_) {
       _ &&
         (0, _.jsx)(`div`, {
           className: `QNb3vHdws-s-`,
-          children: _(`#EventEdit_Error_CreatorHomeSaleTooLong`, `30`),
+          children: _(`#EventEdit_Error_CreatorHomeSaleTooLong_2`, `30`),
         }),
     ],
   });
@@ -29184,10 +29184,10 @@ function _(_, _, _) {
           {
             children: (0, _.jsx)(`div`, {
               className: _,
-              children: _(`#EventEdit_Error_CreatorHomeSaleTooLong`, `30`),
+              children: _(`#EventEdit_Error_CreatorHomeSaleTooLong_2`, `30`),
             }),
           },
-          `EventEdit_Error_CreatorHomeSaleTooLong`,
+          `EventEdit_Error_CreatorHomeSaleTooLong_2`,
         ),
       ));
   let _ = [

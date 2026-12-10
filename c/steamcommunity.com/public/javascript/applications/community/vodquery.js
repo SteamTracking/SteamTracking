@@ -20243,7 +20243,7 @@ var _ = (function (_) {
     `sale_tag_filter.store_filter.smart_section_type.smart_section_tag.smart_section_category.smart_section_max_apps.smart_section_event_tags.smart_section_deck_compatibility.smart_section_data_source.smart_section_personalized_carousel_sort.smart_section_personalized_carousel_min_items.smart_section_personalized_carousel_randomize.smart_section_wishlist_onsale_sort.smart_section_filter_by_deck_compatibility.smart_section_creator_listid.smart_section_min_discount_percent.smart_section_include_packages.smart_section_include_bundles.smart_section_include_dlc.smart_section_discount_reason.smart_section_playtime_min_hours.smart_section_playtime_max_months_since_played.smart_section_include_family_licenses.random_from_entire_set.prioritize_discounts.store_item_filter_require_discount.store_item_filter_require_coming_soon.store_item_filter_require_released.store_item_filter_require_free.store_item_filter_require_demo.store_item_filter_require_playtest`.split(
       `.`,
     ),
-  _ = 1213200,
+  _ = 2595600,
   _ = {
     enable_search: !0,
     tabs: [`all_released`, `popularpurchased`, `all_upcoming`, `discounted`],

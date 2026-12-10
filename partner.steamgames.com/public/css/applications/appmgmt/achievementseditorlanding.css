@@ -2063,7 +2063,7 @@ div._9tyDx-RnbZ0- {
   font-size: var(--text-size-3);
 }
 .mBqXy6qapwM- {
-  aspect-ratio: 92/43;
+  aspect-ratio: 231/87;
   isolation: isolate;
   contain: size;
   background: linear-gradient(155deg, #3d4249, #272b30);
@@ -2076,9 +2076,12 @@ div._9tyDx-RnbZ0- {
 }
 .n9FuF6n8Vdo- {
   align-items: center;
+  width: 100%;
+  height: 100%;
   display: flex;
 }
 .n9FuF6n8Vdo- img {
+  object-fit: cover;
   width: 100%;
   height: 100%;
 }

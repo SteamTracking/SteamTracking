@@ -77,7 +77,7 @@ function W(e) {
   return (0, U.jsxs)(U.Fragment, {
     children: [
       (0, U.jsx)(h, {
-        toolTipContent: y(`#CreatorHome_EventLink_CreateSale_ttip`),
+        toolTipContent: y(`#CreatorHome_EventLink_CreateSale_ttip_2`, `30`),
         style: { width: `25%` },
         children: (0, U.jsx)(S, {
           onClick: u,

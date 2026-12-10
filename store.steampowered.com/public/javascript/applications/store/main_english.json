@@ -68,7 +68,7 @@
     "CreatorHome_EventLink_Clear_ttip": "Deselect this Creator Home event so that your basic Creator Home is active.",
     "CreatorHome_EventLink_CreateLandingPage": "Create New Landing Page",
     "CreatorHome_EventLink_CreateSale": "Create Sale",
-    "CreatorHome_EventLink_CreateSale_ttip": "Create a sale of up to 14 days. While it runs, it replaces your Creator Home page, which moves to a Home tab.",
+    "CreatorHome_EventLink_CreateSale_ttip_2": "Create a sale of up to %1$s days. While it runs, it replaces your Creator Home page, which moves to a Home tab.",
     "CreatorHome_EventLink_Create_ttip": "Create a new Creator Home event.",
     "CreatorHome_EventLink_DeleteSale_Dialog_Desc": "Delete this sale? This cannot be undone.",
     "CreatorHome_EventLink_Delete_Dialog_Desc": "Delete this Creator Home Event?",

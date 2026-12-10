@@ -58,7 +58,7 @@ function _(_) {
   return (0, _.jsxs)(_.Fragment, {
     children: [
       (0, _.jsx)(_, {
-        toolTipContent: _(`#CreatorHome_EventLink_CreateSale_ttip`),
+        toolTipContent: _(`#CreatorHome_EventLink_CreateSale_ttip_2`, `30`),
         style: {
           width: `25%`,
         },

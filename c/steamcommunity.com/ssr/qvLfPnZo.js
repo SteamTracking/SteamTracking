@@ -209,6 +209,33 @@ function _(_) {
   });
 }
 function _(_) {
+  let { appid: _ } = _,
+    { data: _ } = _({
+      appid: _,
+    }),
+    { data: _ } = _({
+      appid: _,
+    }),
+    _ =
+      _ &&
+      (_(_, `small_capsule_2x`) ??
+        _(_, `small_capsule`) ??
+        _(_, `header_2x`) ??
+        _(_, `header`));
+  return _
+    ? (0, _.jsx)(_, {
+        width: `100%`,
+        height: `100%`,
+        objectFit: `cover`,
+        src: _,
+        alt: _?.name ?? ``,
+      })
+    : (0, _.jsx)(_, {
+        width: `100%`,
+        height: `100%`,
+      });
+}
+function _(_) {
   let _ = _().AppArtwork;
   return _
     ? (0, _.jsx)(_, {
@@ -233,16 +260,20 @@ function _(_) {
           bPreferAssetWithoutOverride: !0,
           bNoShadow: !0,
         })
-      : _ == `header`
+      : _ == `smallcapsule`
         ? (0, _.jsx)(_, {
-            _: {
-              appid: _,
-            },
-            bPreferAssetWithoutOverride: !0,
-            imageType: `header`,
-            bNoShadow: !0,
+            appid: _,
           })
-        : null;
+        : _ == `header`
+          ? (0, _.jsx)(_, {
+              _: {
+                appid: _,
+              },
+              bPreferAssetWithoutOverride: !0,
+              imageType: `header`,
+              bNoShadow: !0,
+            })
+          : null;
 }
 var _ = `s5yKVlQqjbQ-`,
   _ = `pLLO-d06swU-`,
@@ -1564,7 +1595,7 @@ function _(_) {
                 maxHeight: `215px`,
                 maxWidth: `410px`,
                 height: `62px`,
-                aspectRatio: `92/43`,
+                aspectRatio: `231/87`,
               },
               children: (0, _.jsx)(_, {
                 appid: _,
@@ -1572,7 +1603,7 @@ function _(_) {
                 children: (0, _.jsx)(_, {
                   appid: _,
                   parentAppID: _,
-                  variant: `header`,
+                  variant: `smallcapsule`,
                 }),
               }),
             }),

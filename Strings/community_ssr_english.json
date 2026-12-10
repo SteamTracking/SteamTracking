@@ -404,6 +404,7 @@
     "AppReportedContent_Filter_Screenshots": "Screenshots",
     "AppReportedContent_Filter_Videos": "Videos",
     "AppReportedContent_Flag_Banned": "BANNED",
+    "AppReportedContent_Flag_Deleted": "DELETED",
     "AppReportedContent_Flag_Inappropriate": "Inappropriate",
     "AppReportedContent_Flag_Incompatible": "Incompatible",
     "AppReportedContent_GlobalBan": "Global UGC Ban",
