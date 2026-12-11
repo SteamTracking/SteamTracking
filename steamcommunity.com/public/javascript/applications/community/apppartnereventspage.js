@@ -153,15 +153,15 @@ import {
 import { B as qe, S as E, dt as Je, g as Ye } from "./chunk~05a38bc848.js";
 import {
   D as Xe,
-  G as Ze,
-  J as Qe,
-  K as $e,
-  U as et,
-  W as tt,
-  X as nt,
-  c as rt,
-  d as it,
-  l as at,
+  K as Ze,
+  U as Qe,
+  W as $e,
+  Y as et,
+  Z as tt,
+  c as nt,
+  d as rt,
+  l as it,
+  q as at,
   u as ot,
 } from "./chunk~21cdc464a1.js";
 import { t as st } from "./chunk~2e61cac879.js";
@@ -1833,7 +1833,7 @@ function Ui(e) {
 function Wi(e) {
   let { eventModel: t, emoticonStore: n } = e,
     [r, i, a] = z(),
-    o = nt(t);
+    o = tt(t);
   return (0, Y.jsxs)(Y.Fragment, {
     children: [
       (0, Y.jsxs)(sn, {
@@ -2296,8 +2296,8 @@ function za(e) {
         p(!1);
       }
     },
-    b = t.jsondata.bSaleEnabled ? et.k_eStoreSalePage : et.k_eStoreView,
-    x = Qe(t, b, `forceAbsolute`),
+    b = t.jsondata.bSaleEnabled ? Qe.k_eStoreSalePage : Qe.k_eStoreView,
+    x = et(t, b, `forceAbsolute`),
     S = () => {
       let e = t.GetSubTitleWithLanguageFallback(n);
       e = e ? `${e}\n\n\n` : ``;
@@ -2320,7 +2320,7 @@ function za(e) {
           ? `app/` + t.appid
           : `group/` + t.clanSteamID.GetAccountID(),
         i = `l=` + Nt(n);
-      return `${G.STORE_BASE_URL}${$e()}/download/${r}/${e}/${t.GID}?${i}`;
+      return `${G.STORE_BASE_URL}${at()}/download/${r}/${e}/${t.GID}?${i}`;
     },
     {
       bHasVerifiedEmail: w,
@@ -3676,7 +3676,7 @@ function $s(e) {
                 l &&
                   (0, Y.jsx)(`div`, {
                     className: `jvyIIEyjFZw-`,
-                    children: (0, Y.jsx)(at, { text: s ?? `` }),
+                    children: (0, Y.jsx)(it, { text: s ?? `` }),
                   }),
               ],
             }),
@@ -4200,7 +4200,7 @@ function hc(e) {
                 (0, Y.jsxs)(Y.Fragment, {
                   children: [
                     (0, Y.jsx)(`div`, { children: I(`#MeetSteam_FAQ`) }),
-                    (0, Y.jsx)(at, { text: l }),
+                    (0, Y.jsx)(it, { text: l }),
                   ],
                 }),
             ],
@@ -5274,7 +5274,7 @@ var gl = `_8eEm0FMiv8s-`,
         });
   };
 function vl(e) {
-  let t = it(e.args, `appid`, 0);
+  let t = rt(e.args, `appid`, 0);
   return (0, Y.jsx)(_l, { appid: t, bPreviewMode: !!e.context.showErrorInfo });
 }
 var yl = null;
@@ -5306,13 +5306,13 @@ function Sl() {
   );
 }
 function Cl(e) {
-  return (0, Y.jsx)(Tl, { children: (0, Y.jsx)(at, { ...e }) });
+  return (0, Y.jsx)(Tl, { children: (0, Y.jsx)(it, { ...e }) });
 }
 function wl(e) {
   return (0, Y.jsx)(Tl, { children: (0, Y.jsx)(ot, { ...e }) });
 }
 function Tl(e) {
-  return (0, Y.jsx)(rt, { dictionary: Sl(), children: e.children });
+  return (0, Y.jsx)(nt, { dictionary: Sl(), children: e.children });
 }
 var El = t({
     DateAndTime: () => Nl,
@@ -6497,7 +6497,7 @@ function qf(e) {
     c =
       U.STORE_BASE_URL +
       `feeds/` +
-      $e() +
+      at() +
       (t ? `/app/` + t : `/group/` + n) +
       `/?cc=` +
       U.COUNTRY +
@@ -6629,7 +6629,7 @@ function Zf(e) {
     s = ur(`#EventDisplay_ReferencedApps`, n.length, o);
   return (0, Y.jsx)(`div`, {
     className: Xf,
-    children: (0, Y.jsx)(at, { text: s, event: t }),
+    children: (0, Y.jsx)(it, { text: s, event: t }),
   });
 }
 function Qf(e) {
@@ -7172,9 +7172,9 @@ var lp = c((e) => {
                           className: Ou,
                           children: e.GetNameWithFallback(u),
                         })
-                      : (0, Y.jsx)(tt, {
+                      : (0, Y.jsx)($e, {
                           eventModel: e,
-                          route: et.k_eView,
+                          route: Qe.k_eView,
                           className: Ou,
                           children: e.GetNameWithFallback(u),
                         }),

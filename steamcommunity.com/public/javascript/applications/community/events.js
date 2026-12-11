@@ -16,7 +16,7 @@ import { l as d, m as f } from "./chunk~3f4314f3b4.js";
 import { t as p } from "./chunk~6eb508043a.js";
 import { t as m } from "./chunk~eefd71512b.js";
 import { i as h } from "./chunk~437071091c.js";
-import { H as g, Q as _, U as v, W as y } from "./chunk~21cdc464a1.js";
+import { $ as g, H as _, U as v, W as y } from "./chunk~21cdc464a1.js";
 import { W as b } from "./chunk~2bb3c0c267.js";
 import { t as x } from "./chunk~c55d6473b2.js";
 import {
@@ -116,7 +116,7 @@ function Q(e) {
                       className: `YZMD3BYfIGw-`,
                       children: r.slice(0, d).map((e) => {
                         let t =
-                          i && !g()
+                          i && !_()
                             ? (t) => {
                                 (i(e), t.stopPropagation(), t.preventDefault());
                               }
@@ -465,7 +465,7 @@ function le(e) {
     }, []),
     n
       ? null
-      : (0, W.jsx)(_.Provider, {
+      : (0, W.jsx)(g.Provider, {
           value: { bCanUseLink: !0 },
           children: (0, W.jsxs)(t, {
             children: [

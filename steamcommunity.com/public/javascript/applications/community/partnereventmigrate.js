@@ -536,17 +536,17 @@ import {
   F as Qs,
   I as $s,
   J as ec,
-  K as tc,
-  L as nc,
-  M as rc,
-  N as ic,
-  O as ac,
-  P as oc,
+  L as tc,
+  M as nc,
+  N as rc,
+  O as ic,
+  P as ac,
+  Q as oc,
   R as sc,
   S as cc,
   U as lc,
   W as uc,
-  Z as dc,
+  Y as dc,
   _ as fc,
   a as pc,
   b as mc,
@@ -1798,7 +1798,7 @@ var e_ = h(function (e) {
     });
   });
 function r_() {
-  return !nc(940);
+  return !tc(940);
 }
 function i_(e) {
   let { section: t, event: n } = e,
@@ -3016,7 +3016,7 @@ function zv(e) {
   }
   return (
     (i = Gc(Kn(i), Rv)),
-    (0, Z.jsx)(rc, {
+    (0, Z.jsx)(nc, {
       strURL: t.strURL,
       strTitle: r,
       strPreviewURL: t.strPreviewURL,
@@ -6009,7 +6009,7 @@ var Xx = `d3elVPeljM8-`,
 function rS(e) {
   let { eventModel: t, titleOverride: n } = e,
     [i, a, o] = yp(),
-    s = dc(t) ?? ``,
+    s = oc(t) ?? ``,
     { gidClanEvent: c, rgSocialShare: l } = r(() => ({
       gidClanEvent: t.GID,
       rgSocialShare: t.jsondata.sale_social_media_items,
@@ -8051,7 +8051,7 @@ function _T(e) {
         me.k_MobileCarousel_Disable,
     })),
     d = V(),
-    f = nc(940),
+    f = tc(940),
     p = BC(),
     m = p == `mobile` || p == `tablet`,
     h = u == me.k_MobileCarousel_Disable,
@@ -22601,7 +22601,7 @@ function XL(e) {
   let { id: t, classNameCarousel: n, classNameImage: r, bHideArrows: i } = e,
     a = kc(t),
     o = V(),
-    s = nc(940);
+    s = tc(940);
   return a
     ? (0, Z.jsx)(hc, {
         hideArrows: i || !s,
@@ -27822,14 +27822,14 @@ var bB = Y.lazy(() =>
       }, [l, u]),
       !d && t.GetEventType() == 36)
     )
-      return (0, Z.jsx)(xc, {
+      return (0, Z.jsx)(ec, {
         eventModel: t,
         route: lc.k_eStoreSalePage,
         bPopup: !1,
       });
-    let _ = ec(t, lc.k_eStoreNewsHub, `allowRelative`),
-      v = ec(t, lc.k_eStoreUsersNewsHub, `allowRelative`),
-      y = ec(t, lc.k_eStoreSalePage, `forceAbsolute`);
+    let _ = dc(t, lc.k_eStoreNewsHub, `allowRelative`),
+      v = dc(t, lc.k_eStoreUsersNewsHub, `allowRelative`),
+      y = dc(t, lc.k_eStoreSalePage, `forceAbsolute`);
     if (!t.bLoaded || g || (l && m))
       return (0, Z.jsx)(`div`, {
         className: cm,
@@ -27917,7 +27917,7 @@ var bB = Y.lazy(() =>
                             strSaleURL: S,
                           }),
                         !!t.jsondata.associated_appid &&
-                          (0, Z.jsx)(ac, {
+                          (0, Z.jsx)(ic, {
                             id: t.jsondata.associated_appid,
                             inputType: `game`,
                             bApplyUserContentPref: !1,
@@ -33266,7 +33266,7 @@ function vH(e) {
     _ = wx(),
     { creatorHome: v } = So(m);
   if (s)
-    return (0, Z.jsx)(xc, { eventModel: t, route: lc.k_eCommunityAdminPage });
+    return (0, Z.jsx)(ec, { eventModel: t, route: lc.k_eCommunityAdminPage });
   if (_) return (0, Z.jsx)(`span`, {});
   let y = [];
   if (l !== void 0)
@@ -37564,7 +37564,7 @@ function MW(e) {
 }
 var NW = 700;
 function PW() {
-  return !nc(NW);
+  return !tc(NW);
 }
 function FW(e) {
   let { partnerTakeoverData: t } = e,
@@ -37807,17 +37807,17 @@ function WW(e, t, n, r, i, a, o, s, c) {
 function GW() {
   let [e, t] = (0, Y.useState)(window.innerWidth),
     [n, r] = (0, Y.useState)(window.innerHeight),
-    [i, a] = (0, Y.useState)(ic()),
-    [o, s] = (0, Y.useState)(oc(`items`)),
-    [c, l] = (0, Y.useState)(oc(`contenthubspecials`));
+    [i, a] = (0, Y.useState)(rc()),
+    [o, s] = (0, Y.useState)(ac(`items`)),
+    [c, l] = (0, Y.useState)(ac(`contenthubspecials`));
   return (
     (0, Y.useEffect)(() => {
       let e = () => {
         (t(window.innerWidth),
           r(window.innerHeight),
-          a(ic()),
-          s(oc(`items`)),
-          l(oc(`contenthubspecials`)));
+          a(rc()),
+          s(ac(`items`)),
+          l(ac(`contenthubspecials`)));
       };
       return (
         window.addEventListener(`resize`, e),
@@ -39088,7 +39088,7 @@ var NK = h((e) => {
             feature: `salecuratorrec`,
             children: (0, Z.jsx)(hc, {
               ...ai(n.jsondata),
-              hideArrows: !ic(),
+              hideArrows: !rc(),
               visibleElements: 1,
               useTestScrollbar: !0,
               bLazyRenderChildren: !0,
@@ -39099,7 +39099,7 @@ var NK = h((e) => {
                 si,
               ),
               padded: !0,
-              screenIsWide: ic(),
+              screenIsWide: rc(),
               children: r.map((e) =>
                 (0, Z.jsx)(FK, { list: e, event: n }, e.listid),
               ),
@@ -39267,8 +39267,8 @@ function UK(e) {
       rewards: i,
       renderers: ZK,
       language: a,
-      nMaxCapsulesPerRow: oc(`point_shop_smart`),
-      bScreenIsWide: ic(),
+      nMaxCapsulesPerRow: ac(`point_shop_smart`),
+      bScreenIsWide: rc(),
       nShowAdditionalRows: 0,
       bInGamepadUI: o,
       activeTab: n,
@@ -39538,8 +39538,8 @@ function rq(e) {
       itemdefs: i,
       renderers: ZK,
       language: a,
-      nMaxCapsulesPerRow: oc(`itemdef`),
-      bScreenIsWide: ic(),
+      nMaxCapsulesPerRow: ac(`itemdef`),
+      bScreenIsWide: rc(),
       nShowAdditionalRows: 0,
       bInGamepadUI: o,
       activeTab: n,
@@ -45590,7 +45590,7 @@ var GZ = C(WZ),
       });
       let r =
         K.STORE_BASE_URL +
-        tc() +
+        xc() +
         `/sale/` +
         e.GetSaleID() +
         `?upcoming=true` +
@@ -49093,9 +49093,9 @@ function S1(e) {
       selectedTab: o,
       backgroundImageEditModel: s,
     } = e,
-    [c, l] = Y.useState(ic()),
+    [c, l] = Y.useState(rc()),
     u = Y.useMemo(() => new OU(), []),
-    d = Y.useCallback(() => l(ic()), []);
+    d = Y.useCallback(() => l(rc()), []);
   (Y.useEffect(
     () => (
       window.addEventListener(`resize`, d),

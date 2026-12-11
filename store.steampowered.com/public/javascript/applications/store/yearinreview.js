@@ -11694,12 +11694,12 @@ function Dw(e) {
       }),
       (0, H.jsx)(`img`, {
         className: pw,
-        src: `https://store.local.steam.dev/public/images/yearinreview/SteamMachineDevice.png?v=2`,
+        src: dw(`SteamMachineDevice.png?v=2`),
         alt: ``,
       }),
       (0, H.jsx)(`img`, {
         className: fw,
-        src: `https://store.local.steam.dev/public/images/yearinreview/SteamMachineBackground.png?v=2`,
+        src: dw(`SteamMachineBackground.png?v=2`),
         alt: ``,
       }),
     ],

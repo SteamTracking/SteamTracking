@@ -13437,12 +13437,12 @@ function _(_) {
       }),
       (0, _.jsx)(`img`, {
         className: _,
-        src: `https://store.local.steam.dev/public/images/yearinreview/SteamMachineDevice.png?v=2`,
+        src: _(`SteamMachineDevice.png?v=2`),
         alt: ``,
       }),
       (0, _.jsx)(`img`, {
         className: _,
-        src: `https://store.local.steam.dev/public/images/yearinreview/SteamMachineBackground.png?v=2`,
+        src: _(`SteamMachineBackground.png?v=2`),
         alt: ``,
       }),
     ],

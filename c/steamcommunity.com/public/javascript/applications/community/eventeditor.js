@@ -356,6 +356,7 @@ import {
   _,
   _,
   _,
+  _,
 } from "./chunk~21cdc464a1.js";
 import { _ } from "./chunk~92931c6310.js";
 import { _ } from "./chunk~af36c62e9f.js";
@@ -9477,6 +9478,7 @@ function _(_) {
   let { editModel: _ } = _,
     _ = _.GetEventModel(),
     _ = _(_, _.k_eStoreSalePage, `forceAbsolute`),
+    _ = _(_) ?? _,
     _ = _(_, _.k_eStoreHardwarePreview, `forceAbsolute`),
     _ = _(_.GetClanSteamID(), !0) && _(_),
     _ = [

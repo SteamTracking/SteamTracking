@@ -51,9 +51,9 @@ import {
 import {
   D as he,
   H as ge,
-  J as _e,
-  U as ve,
-  W as ye,
+  U as _e,
+  W as ve,
+  Y as ye,
 } from "./chunk~21cdc464a1.js";
 import { t as be } from "./chunk~92931c6310.js";
 import { o as xe } from "./chunk~af36c62e9f.js";
@@ -550,7 +550,7 @@ var Bn = a((e) => {
           ),
         ));
     },
-    l = _e(t, ve.k_eStoreNewsHub, `allowRelative`),
+    l = ye(t, _e.k_eStoreNewsHub, `allowRelative`),
     u = () => {
       l.startsWith(`http`) ? (window.location.href = l) : r.push(l);
     };
@@ -814,7 +814,7 @@ function qn(e) {
     fe = oe(),
     pe = v(C && re && f ? void 0 : t, h, m, le, fe) ?? f,
     he = Yn(t, a),
-    _e = Re(w),
+    ye = Re(w),
     be = Y[`EventType${y}`],
     xe = x.map((e) => Y[`Tag-${e}`]),
     Se = V(
@@ -824,7 +824,7 @@ function qn(e) {
       i ? void 0 : X,
       c && `utI2vL1PRLs-`,
       he && `_4wxMhjLGDEo-`,
-      _e && void 0,
+      ye && void 0,
       a === `wide` && void 0,
       a === `carousel` && `_6IHSOcZWQTI-`,
       a === `upcoming` && `i7ABr2eulso-`,
@@ -866,9 +866,9 @@ function qn(e) {
     className: Se,
     children: [
       (0, J.jsx)(ft, { event: t, recordNewsHubStats: !0 }),
-      (0, J.jsx)(ye, {
+      (0, J.jsx)(ve, {
         eventModel: t,
-        route: ve.k_eView,
+        route: _e.k_eView,
         children: (0, J.jsxs)(`div`, {
           className: Yt,
           onClick: (e) => {
@@ -1086,7 +1086,7 @@ var Qn = a((e) => {
         bSuppressHoverEffects: r,
         history: i,
       } = e,
-      a = _e(t, ve.k_eStoreNewsHub, `allowRelative`),
+      a = ye(t, _e.k_eStoreNewsHub, `allowRelative`),
       o = (e) => {
         (a.startsWith(`http`) ? (window.location.href = a) : i.push(a),
           e.stopPropagation(),

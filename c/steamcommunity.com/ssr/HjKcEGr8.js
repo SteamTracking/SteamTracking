@@ -93,7 +93,7 @@ function _(_) {
 function _(_, _) {
   if (!_) return !1;
   let _ = _(window.location.href),
-    _ = _.GetEventType() == 36,
+    _ = _.GetEventType() == 36 || _.BIsCreatorHomeSaleLanding(),
     _ =
       (_.appid ? `games` : `groups`) == _ &&
       ((_.appid && _.appid === _.APPID) ||
@@ -220,9 +220,11 @@ function _(_, _, _, _) {
     case `previewsale`:
       return _ + `partnerevents/previewsale/` + _;
     case `admin`:
-      return _
-        ? `${_}curator/${_.clanSteamID.GetAccountID()}/admin/creatorhome_link`
-        : _ + `partnerevents`;
+      return _.BIsCreatorHomeSaleLanding()
+        ? `${_}curator/${_.clanSteamID.GetAccountID()}/admin/creatorhome_sales`
+        : _
+          ? `${_}curator/${_.clanSteamID.GetAccountID()}/admin/creatorhome_link`
+          : _ + `partnerevents`;
     case `community_announcehub`:
       return _ + `announcements`;
     case `newshub`: {

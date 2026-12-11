@@ -62,8 +62,9 @@ function ClaimTickerCategoryRequests( elButton, ulCategoryID, strCategoryName, b
 }
 
 // App review (StoreReview/BuildReview) buckets: opens a dialog to pick review level / submission status / app details flag
-// filters, showing how many waiting tickets match each option for the current selection, then claims with those filters
-function ClaimAppReviewTickerCategoryRequests( elButton, ulCategoryID, strCategoryName, bRequestElevated )
+// filters, showing how many waiting tickets match each option for the current selection, then claims with those filters.
+// bStoreReview: store page reviews have no review level, so the review level row isn't shown (always Any)
+function ClaimAppReviewTickerCategoryRequests( elButton, ulCategoryID, strCategoryName, bRequestElevated, bStoreReview )
 {
 	var rgFilters = {
 		app_testing_review_level: 0,
@@ -112,12 +113,15 @@ function ClaimAppReviewTickerCategoryRequests( elButton, ulCategoryID, strCatego
 		$Content.append( $J( '<div/>', { 'class': 'appreview_claim_row' } ).append( $J( '<div/>', { 'class': 'appreview_claim_row_title', text: strTitle } ), $Buttons ) );
 	}
 
-	// review level counts are unfiltered (see CSupportAgents_GetAgentAppReviewDataForCategory_Response) so they never change
-	AddButtonRow( 'Choose scope of testing', 'app_testing_review_level', [
-		{ value: 0, label: 'All', countKey: 'total' },
-		{ value: 1, label: 'Full', countKey: 'review_level_full' },
-		{ value: 2, label: 'Conditional', countKey: 'review_level_conditional' }
-	], true );
+	// review level counts are unfiltered. Store reviews have no review level, so the row is left out and the filter stays Any
+	if ( !bStoreReview )
+	{
+		AddButtonRow( 'Choose scope of testing', 'app_testing_review_level', [
+			{ value: 0, label: 'All', countKey: 'total' },
+			{ value: 1, label: 'Full', countKey: 'review_level_full' },
+			{ value: 2, label: 'Conditional', countKey: 'review_level_conditional' }
+		], true );
+	}
 
 	AddButtonRow( 'Choose status of submission', 'app_testing_submission_status', [
 		{ value: 0, label: 'All', countKey: 'submission_status_any' },
@@ -125,8 +129,11 @@ function ClaimAppReviewTickerCategoryRequests( elButton, ulCategoryID, strCatego
 		{ value: 2, label: 'Resubmissions', countKey: 'submission_status_resubmission' }
 	] );
 
-	// app details flags enabled in the agent's settings (g_rgAgentAppDetailsFlags from home.php), none selected by default
+	// app details flags enabled in the agent's settings g_rgAgentAppDetailsFlags (every flag for Valve escalated agents),
+	// none selected by default. Store page review tickets never have the build review only flags, so those aren't offered
 	var rgAgentFlags = ( typeof g_rgAgentAppDetailsFlags !== 'undefined' ) ? g_rgAgentAppDetailsFlags : [];
+	if ( bStoreReview )
+		rgAgentFlags = rgAgentFlags.filter( function( agentFlag ) { return !agentFlag.build_review_only; } );
 	var $FlagsRow = $J( '<div/>', { 'class': 'appreview_claim_row' } ).append( $J( '<div/>', { 'class': 'appreview_claim_row_title', text: 'Only claim apps with...' } ) );
 	if ( rgAgentFlags.length == 0 )
 	{
@@ -168,6 +175,19 @@ function ClaimAppReviewTickerCategoryRequests( elButton, ulCategoryID, strCatego
 		$ClaimButton.toggleClass( 'btn_disabled', !bEnabled ).css( 'pointer-events', bEnabled ? '' : 'none' );
 	}
 
+	// label the claim button with how many tickets a claim will take: the matching total, capped at the agent's claim_count
+	// setting (the support server's per claim max, from the AjaxGetAppReviewDataForCategory response). null = unknown, plain Claim Tickets label
+	function SetClaimButtonCount( nMatching, nClaimCount )
+	{
+		var strLabel = 'Claim Tickets';
+		if ( nMatching !== null )
+		{
+			var nToClaim = nClaimCount > 0 ? Math.min( nMatching, nClaimCount ) : nMatching;
+			strLabel = ( nToClaim == 1 ? 'Claim %s Ticket' : 'Claim %s Tickets' ).replace( /%s/, nToClaim );
+		}
+		$ClaimButton.children( 'span' ).text( strLabel );
+	}
+
 	// re-query counts for the current selection; only the latest request updates the dialog
 	var nLatestRequest = 0;
 	var bFixedCountsLoaded = false;
@@ -190,6 +210,7 @@ function ClaimAppReviewTickerCategoryRequests( elButton, ulCategoryID, strCatego
 
 			// counts unknown, let the claim try (it reports if nothing matched)
 			SetCanClaim( true );
+			SetClaimButtonCount( null );
 		})
 		.done( function( data )
 		{
@@ -211,8 +232,9 @@ function ClaimAppReviewTickerCategoryRequests( elButton, ulCategoryID, strCatego
 
 			$Available.text( data.total_matching_filters || 0 );
 			SetCanClaim( data.total_matching_filters > 0 );
-			$OldestWait.text( data.total_matching_filters ? '%s days'.replace( /%s/, ( ( data.oldest_wait_seconds || 0 ) / 86400 ).toFixed( 0 ) ) : '-' );
-			$OldestLastSubmission.text( data.oldest_last_submission_seconds ? '%s days'.replace( /%s/, ( data.oldest_last_submission_seconds / 86400 ).toFixed( 0 ) ) : '-' );
+			SetClaimButtonCount( data.total_matching_filters || 0, data.claim_count || 0 );
+			$OldestWait.text( data.total_matching_filters ? '%s days'.replace( /%s/, ( ( data.oldest_wait_seconds || 0 ) / 86400 ).toFixed( 1 ) ) : '-' );
+			$OldestLastSubmission.text( data.oldest_last_submission_seconds ? '%s days'.replace( /%s/, ( data.oldest_last_submission_seconds / 86400 ).toFixed( 1 ) ) : '-' );
 		})
 		.always( function()
 		{
@@ -221,8 +243,13 @@ function ClaimAppReviewTickerCategoryRequests( elButton, ulCategoryID, strCatego
 		});
 	}
 
-	var strTitle = 'Select %s to claim'.replace( /%s/, strCategoryName );
+	var strTitle = 'Select %s to Claim'.replace( /%s/, strCategoryName );
 	var Modal = ShowConfirmDialog( strTitle, $Content, 'Claim Tickets', 'Cancel' );
+
+	// the modal is a native <dialog>, whose showModal() focuses the first focusable element (the first app details flag
+	// checkbox) and draws a focus outline on it. Nothing should look selected when the dialog opens
+	if ( $Content.has( document.activeElement ).length )
+		document.activeElement.blur();
 
 	// first newmodal button is the OK (Claim Tickets) button, see ShowConfirmDialog
 	$ClaimButton = Modal.GetContent().find( '.newmodal_buttons' ).children().first();
@@ -3202,6 +3229,26 @@ function StorePageReview_AddTrailerThumbnails( player, strManifest )
 	});
 }
 
+// animated images in store page text pause and resume on click, like on the store; a gif's poster is its paused frame
+$J( document ).off( 'click.storepagereviewanimated' ).on( 'click.storepagereviewanimated', '.storepagereview_bbcode .bb_img_ctn > video, .storepagereview_bbcode .bb_img_ctn > picture', function() {
+	var bPaused = !$J( this ).parent().hasClass( 'paused' );
+	$J( this ).parent().toggleClass( 'paused', bPaused );
+	if ( this.tagName === 'VIDEO' )
+	{
+		if ( bPaused )
+			this.pause();
+		else
+			this.play();
+		return;
+	}
+
+	var $Source = $J( this ).children( 'source' );
+	if ( bPaused )
+		$Source.data( 'animated', $Source.attr( 'srcset' ) ).attr( 'srcset', $J( this ).children( 'img' ).attr( 'src' ) );
+	else
+		$Source.attr( 'srcset', $Source.data( 'animated' ) );
+});
+
 // image tiles open full size in a dialog that steps through the other images on the same tab; modified clicks still open a new tab
 $J( document ).off( 'click.storepagereviewimages' ).on( 'click.storepagereviewimages', '.storepagereview_asset > a', function( event ) {
 	if ( event.ctrlKey || event.shiftKey || event.metaKey || event.altKey )
@@ -3380,6 +3427,7 @@ function InitReportPanel( strReferenceCode, strAssetBaseURL )
 		this.style.height = this.scrollHeight + 'px';
 	});
 	$J( document ).off( 'change.reportPanel' ).on( 'change.reportPanel', '.reportOutcome', function() { ReportPanel.OnOutcomeChanged( this ); } );
+	$J( document ).off( 'input.reportSearch' ).on( 'input.reportSearch', '.reportSearch', function() { ReportPanel.FilterOutcomes( $J( this ).closest( '.reportTrainingForm, .reportAnchorPopover' ), this.value ); } );
 	$J( document ).off( 'mouseup.reportPanel' ).on( 'mouseup.reportPanel', ReportPanel.OnMouseUp );
 	// in the reply box and the Pass/Fail dialog
 	$J( document ).off( 'click.reportPanel' ).on( 'click.reportPanel', '.reportOptionalKeep, .reportOptionalRemove', function() { ReportPanel.OnOptionalTextControl( this ); } );
@@ -3462,6 +3510,8 @@ var ReportPanel = {
 		});
 		$Popover.children( 'ol' ).append( $Steps );
 		$Steps.find( '.reportOutcome' ).each( function() { ReportPanel.RenderOutcomeTargets( this ); } );
+		$Popover.children( '.reportSearch' ).val( '' );
+		ReportPanel.FilterOutcomes( $Popover, '' );
 
 		// a modal dialog makes everything outside it unclickable, so open inside the dialog when the trigger is in one
 		$Popover.appendTo( $J( elTrigger ).closest( 'dialog' ).get( 0 ) || document.body ).show();
@@ -3482,6 +3532,7 @@ var ReportPanel = {
 			$J( this ).data( 'placeholder' ).replaceWith( this );
 		});
 		$Steps.find( '.reportOutcome' ).each( function() { ReportPanel.RenderOutcomeTargets( this ); } );
+		$J( '.reportTrainingForm .reportSearch' ).each( function() { ReportPanel.FilterOutcomes( $J( this ).closest( '.reportTrainingForm' ), this.value ); } );
 		$Popover.hide().appendTo( document.body );
 		ReportPanel.elAnchorTriggerOpen = null;
 	},
@@ -3514,6 +3565,8 @@ var ReportPanel = {
 			var target = null;
 			if ( this.dataset.reportItem )
 				target = { anchor: $J( this ).closest( '[data-report-anchor]' ).attr( 'data-report-anchor' ), item: this.dataset.reportItem, lang: this.dataset.reportLang };
+			if ( this.dataset.reportName )
+				target.name = this.dataset.reportName;
 
 			var strStepNumbers = $Steps.map( function() { return this.value; } ).get().join( ', ' );
 			var $Trigger = $J( '<button type="button" class="reportAnchorTrigger btn_small btnv6_blue_hoverfade">' )
@@ -3608,12 +3661,13 @@ var ReportPanel = {
 		}
 	},
 
-	// the quote's range in elText, ignoring whitespace: a selection's text has line breaks between blocks that the page's text doesn't
-	FindQuoteRange: function( elText, strQuote )
+	// the text in el without whitespace, which differs between the page, a selection of it and the editor, and the range
+	// in el of any part of it
+	GetTextWithoutWhitespace: function( el )
 	{
 		var strText = '';
 		var rgChars = [];
-		var walker = document.createTreeWalker( elText, NodeFilter.SHOW_TEXT );
+		var walker = document.createTreeWalker( el, NodeFilter.SHOW_TEXT );
 		for ( var node = walker.nextNode(); node; node = walker.nextNode() )
 		{
 			for ( var i = 0; i < node.data.length; i++ )
@@ -3625,16 +3679,26 @@ var ReportPanel = {
 			}
 		}
 
-		var strFind = strQuote.replace( /\s+/g, '' );
-		var iStart = strText.indexOf( strFind );
-		if ( iStart < 0 )
-			return null;
+		return {
+			strText: strText,
+			GetRange: function( iStart, iEnd )
+			{
+				var start = rgChars[iStart], end = rgChars[iEnd - 1];
+				var range = document.createRange();
+				range.setStart( start.node, start.offset );
+				range.setEnd( end.node, end.offset + 1 );
+				return range;
+			}
+		};
+	},
 
-		var start = rgChars[iStart], end = rgChars[iStart + strFind.length - 1];
-		var range = document.createRange();
-		range.setStart( start.node, start.offset );
-		range.setEnd( end.node, end.offset + 1 );
-		return range;
+	// the quote's range in elText, ignoring whitespace: a selection's text has line breaks between blocks that the page's text doesn't
+	FindQuoteRange: function( elText, strQuote )
+	{
+		var text = ReportPanel.GetTextWithoutWhitespace( elText );
+		var strFind = strQuote.replace( /\s+/g, '' );
+		var iStart = text.strText.indexOf( strFind );
+		return iStart < 0 ? null : text.GetRange( iStart, iStart + strFind.length );
 	},
 
 	// offers to record highlighted store page text against an outcome of the steps anchored to where it is
@@ -3705,6 +3769,10 @@ var ReportPanel = {
 		{
 			$Chip.attr( 'title', target.quote ).append( $J( '<q>' ).text( target.quote ) );
 		}
+		else if ( target.name )
+		{
+			$Chip.attr( 'title', target.name ).text( target.name );
+		}
 		else
 		{
 			var strURL = ReportPanel.strAssetBaseURL + target.item;
@@ -3755,6 +3823,38 @@ var ReportPanel = {
 					ReportPanel.RenderOutcomeTargets( elOutcome );
 				}));
 		}
+	},
+
+	// steps move between the side panel and the popover, so each filter is reapplied to the steps it gets back
+	FilterOutcomes: function( $Container, strFilter )
+	{
+		strFilter = strFilter.trim().toLowerCase();
+		$Container.find( 'li.reportStep' ).each( function() {
+			var bAnyShown = false;
+
+			// a matching parent shows all its children, and a matching child keeps its parent shown for context
+			$J( this ).find( '.outcomeParent' ).closest( 'label' ).each( function() {
+				var $Children = $J( this ).nextUntil( 'label', '.outcomeChildren' );
+				var bParentMatches = ReportPanel.BOutcomeMatches( this, strFilter );
+				var bAnyChildShown = false;
+				$Children.find( 'label' ).each( function() {
+					var bChildShown = bParentMatches || ReportPanel.BOutcomeMatches( this, strFilter );
+					$J( this ).next( '.reportOutcomeTargets' ).addBack().toggle( bChildShown );
+					bAnyChildShown = bAnyChildShown || bChildShown;
+				});
+
+				var bShown = bParentMatches || bAnyChildShown;
+				$J( this ).next( '.reportOutcomeTargets' ).addBack().add( $Children ).toggle( bShown );
+				bAnyShown = bAnyShown || bShown;
+			});
+
+			$J( this ).toggle( strFilter === '' || bAnyShown );
+		});
+	},
+
+	BOutcomeMatches: function( elLabel, strFilter )
+	{
+		return $J( elLabel ).children( 'span' ).text().toLowerCase().indexOf( strFilter ) !== -1;
 	},
 
 	CheckParent: function( elInput )
@@ -3983,10 +4083,10 @@ var ReportPanel = {
 		$J( '#reply_text' ).data( 'textautocomplete' ).InsertHTMLAndFocus( ReportPanel.GetResponseHTML( $J( elBtn ).closest( '.reportTrainingForm' ) ) );
 	},
 
-	// the canned responses for the outcomes ticked in $Form, with the recorded items filled into their ⭈…⭊ sections
-	GetResponseHTML: function( $Form )
+	// the canned responses for the outcomes ticked in $Form, one per #tag, with the recorded items filled into their ⭈…⭊
+	// sections. In English for the agent to read, or in the ticket's language where a quick text has one.
+	GetResponses: function( $Form, bTicketLanguage )
 	{
-		ReportPanel.CloseAnchorPopover();
 		var regexHashtag = new RegExp( "(?:^| )#[\\w\\-]+(?= |$)", 'g' );
 		var mapTargetsByTag = new Map();
 		$Form.find( 'input:checked, textarea' ).each( function() {
@@ -4010,19 +4110,30 @@ var ReportPanel = {
 		});
 
 		var autocomplete = $J( '#reply_text' ).data( 'textautocomplete' );
-		var rgResponses = Array.from( mapTargetsByTag, function( entry ) {
-			// TEMPORARY: English only for now, whatever the ticket's language
-			var strResponse = ReportPanel.mapEnglishPlaceholders[ entry[0] ] || autocomplete.ReplacePlaceholders( entry[0] );
+		return Array.from( mapTargetsByTag, function( entry ) {
+			var strResponse = ( !bTicketLanguage && ReportPanel.mapEnglishPlaceholders[ entry[0] ] ) || autocomplete.ReplacePlaceholders( entry[0] );
 			if ( !entry[1].length )
 				return strResponse;
 
 			var strTargets = entry[1].map( ReportPanel.FormatTargetForReply ).join( '<br>' );
 			return strResponse.replace( /⭈[^⭊]*⭊/u, function() { return strTargets; } );
 		});
-		// highlight >>>optional text<<< (escaped in the quick texts' HTML), with controls to keep or remove it. The markers
-		// stay until the agent picks, so a reply can't go out undecided. The controls are drawn by CSS, so no text of
-		// theirs gets sent.
-		return rgResponses.join( '<br><br><hr><br>' ).replace( /&gt;&gt;&gt;[\s\S]*?&lt;&lt;&lt;/g, function( strOptional ) {
+	},
+
+	// the responses in English, for Fill Response and the Pass/Fail dialog. TEMPORARY for Fill Response, which sends them
+	// as they are whatever the ticket's language.
+	GetResponseHTML: function( $Form )
+	{
+		ReportPanel.CloseAnchorPopover();
+		return ReportPanel.MarkOptionalText( ReportPanel.GetResponses( $Form, false ).join( '<br><br><hr><br>' ) );
+	},
+
+	// highlight >>>optional text<<< (escaped in the quick texts' HTML), with controls to keep or remove it. The markers
+	// stay until the agent picks, so a reply can't go out undecided. The controls are drawn by CSS, so no text of theirs
+	// gets sent.
+	MarkOptionalText: function( strHTML )
+	{
+		return strHTML.replace( /&gt;&gt;&gt;[\s\S]*?&lt;&lt;&lt;/g, function( strOptional ) {
 			return '<span class="reportOptionalText">' + strOptional +
 				'<span class="reportOptionalControls" contenteditable="false">' +
 					'<span class="reportOptionalKeep" title="Keep this text"></span>' +
@@ -4063,6 +4174,59 @@ var ReportPanel = {
 		$J( rgBreaks.slice( 0, rgBreaks.length - nKeep ) ).remove();
 	},
 
+	// the canned responses in $Form whose translation has the same optional sections, each with a pattern for its English
+	// as it reads in the editor, ignoring whitespace as the editor and keep/remove both change it, and its translation with
+	// the sections marked. Each optional section is a group in the pattern that only matches if the agent kept it.
+	GetTranslations: function( $Form )
+	{
+		var rgTranslated = ReportPanel.GetResponses( $Form, true );
+		var rgTranslations = [];
+		ReportPanel.GetResponses( $Form, false ).forEach( function( strEnglish, iResponse ) {
+			var rgEnglishParts = ReportPanel.GetTextWithoutWhitespace( $J( '<div/>' ).html( strEnglish )[0] ).strText.split( /(>>>[\s\S]*?<<<)/ );
+			var strTranslatedHTML = ReportPanel.MarkOptionalText( rgTranslated[ iResponse ] );
+			if ( rgTranslated[ iResponse ] === strEnglish || $J( '<div/>' ).html( strTranslatedHTML ).find( '.reportOptionalText' ).length !== ( rgEnglishParts.length - 1 ) / 2 )
+				return;
+
+			// a section still has its markers while the agent decides, and counts as kept for showing what's translated
+			var strPattern = rgEnglishParts.map( function( strPart, iPart ) {
+				return iPart % 2 ? '((?:>>>)?' + RegExp.escape( strPart.slice( 3, -3 ) ) + '(?:<<<)?)?' : RegExp.escape( strPart );
+			}).join( '' );
+			rgTranslations.push( { regex: new RegExp( strPattern, 'g' ), strTranslatedHTML: strTranslatedHTML } );
+		});
+		return rgTranslations;
+	},
+
+	// where the editor el still holds each of rgTranslations as filled, as a range, with the translation's BBCode keeping
+	// the optional sections the agent kept. A response the agent edited isn't found, so it stays as they wrote it.
+	FindTranslated: function( rgTranslations, el )
+	{
+		var text = ReportPanel.GetTextWithoutWhitespace( el );
+		var rgFound = [];
+		rgTranslations.forEach( function( translation ) {
+			translation.regex.lastIndex = 0;
+			var match;
+			while ( ( match = translation.regex.exec( text.strText ) ) )
+			{
+				var nEnd = match.index + match[0].length;
+				if ( !match[0] )
+				{
+					translation.regex.lastIndex++;
+					continue;
+				}
+				if ( rgFound.some( function( found ) { return match.index < found.nEnd && found.nStart < nEnd; } ) )
+					continue;
+
+				var $Translated = $J( '<div/>' ).html( translation.strTranslatedHTML );
+				$Translated.find( '.reportOptionalText' ).each( function( iSection ) {
+					ReportPanel.OnOptionalTextControl( $J( this ).find( match[ iSection + 1 ] !== undefined ? '.reportOptionalKeep' : '.reportOptionalRemove' )[0] );
+				});
+				rgFound.push( { nStart: match.index, nEnd: nEnd, range: text.GetRange( match.index, nEnd ), strBBCode: ConvertEditableContentToBBCode( $Translated[0] ).trim() } );
+				break;
+			}
+		});
+		return rgFound;
+	},
+
 	FormatTargetForReply: function( target )
 	{
 		var fnEscape = function( str ) { return $J( '<div>' ).text( str ).html(); };
@@ -4074,6 +4238,9 @@ var ReportPanel = {
 			strLabel = ( $Block.length ? $Block : $Text ).prevAll( '.storepagereview_subheader' ).first().text();
 			return '"' + fnEscape( target.quote ) + '"' + ( strLabel ? ' (' + fnEscape( strLabel ) + ')' : '' );
 		}
+
+		if ( target.name )
+			return fnEscape( target.name );
 
 		// an image whose language isn't shown takes the label from the version that is
 		strLabel = $J( '[data-report-item]' ).filter( function() { return this.dataset.reportItem === target.item || this.dataset.reportAnchor === target.anchor; } ).attr( 'data-report-label' );
