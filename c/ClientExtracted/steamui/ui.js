@@ -3,94 +3,94 @@ const __vite__mapDeps = (
   _ = __vite__mapDeps,
   _ = _._ ||
     (_._ = [
-      "./chunk~10c934b72c.js?contenthash=DG8Ocr8s",
+      "./chunk~10c934b72c.js?contenthash=D9hSSd8J",
       "./chunk~f025431ab0.js?contenthash=C8f2gWku",
       "./chunk~3126832f23.js?contenthash=B40GC_DU",
       "./chunk~ede3e357a2.js?contenthash=Cc5o6zVM",
       "./chunk~9302435e81.js?contenthash=DpC9ZrAj",
-      "./library.js?contenthash=D-hiFXAo",
+      "./library.js?contenthash=COKBjvHh",
       "./chunk~7f38fefeac.js?contenthash=B2NENpWg",
       "./chunk~6efc40bd45.js?contenthash=BD8MmAIt",
       "./chunk~25a6634263.js?contenthash=DFHxRlLQ",
       "./css/chunk~7c8d31ab0c.css?contenthash=CVi2CKiF",
-      "./chunk~70c16cc80c.js?contenthash=BWJ-HHuK",
-      "./chunk~b980797e15.js?contenthash=Cz3yWhqS",
+      "./chunk~70c16cc80c.js?contenthash=D5Pm6_CP",
+      "./chunk~b980797e15.js?contenthash=BmyCdWXG",
       "./chunk~103fa94b69.js?contenthash=jEOtRBMw",
       "./chunk~e29b7ee76a.js?contenthash=BUwfEH00",
       "./chunk~31ad425656.js?contenthash=_TsKeIxN",
-      "./chunk~0550778148.js?contenthash=Dw3oPg2s",
-      "./chunk~1fa4b8f2ff.js?contenthash=DfKJIvF2",
-      "./chunk~6780060d19.js?contenthash=BYNUKqnG",
-      "./chunk~fac4c69429.js?contenthash=Cwp7tNin",
+      "./chunk~0550778148.js?contenthash=BITH4ysb",
+      "./chunk~1fa4b8f2ff.js?contenthash=B03IWWbH",
+      "./chunk~6780060d19.js?contenthash=C1EowFDg",
+      "./chunk~fac4c69429.js?contenthash=B3cPJHG0",
       "./css/chunk~51ff8f3773.css?contenthash=C8ofiqUo",
       "./css/chunk~258181182a2.css?contenthash=B7B06xJI",
       "./css/chunk~1fc66b8190.css?contenthash=DpdasEtn",
-      "./chunk~6a0f174a11.js?contenthash=DO92zsnA",
-      "./chunk~198b531c82.js?contenthash=Aul2UdrZ",
+      "./chunk~6a0f174a11.js?contenthash=B-0g8dD5",
+      "./chunk~198b531c82.js?contenthash=BHYWgVg5",
       "./css/chunk~0550778148.css?contenthash=Qv3GjLUk",
-      "./chunk~1be18041c2.js?contenthash=Dd5lmPsA",
-      "./chunk~6b8ddcaac8.js?contenthash=BIUhPHmC",
+      "./chunk~1be18041c2.js?contenthash=D8VgtFPx",
+      "./chunk~6b8ddcaac8.js?contenthash=BGBakYT8",
       "./chunk~68b7e78d68.js?contenthash=CsFhGy-4",
-      "./chunk~008c00a198.js?contenthash=C6JdcOWa",
+      "./chunk~008c00a198.js?contenthash=DphiUpUK",
       "./chunk~19394a4118.js?contenthash=Bcss-IZs",
       "./chunk~4406a7b793.js?contenthash=CjP8U_b4",
-      "./chunk~8681f5c764.js?contenthash=BaUzzwL7",
-      "./chunk~a292304e38.js?contenthash=DLi1xY3a",
+      "./chunk~8681f5c764.js?contenthash=Bsrj-lbE",
+      "./chunk~a292304e38.js?contenthash=DRSPZi4e",
       "./css/chunk~909c5188bd.css?contenthash=BW2vKi2i",
       "./css/chunk~5c3bf7f497.css?contenthash=DuT1Mnk-",
-      "./chunk~92931c6310.js?contenthash=BhyUsNAh",
+      "./chunk~92931c6310.js?contenthash=CIejiiNt",
       "./css/chunk~7e3e341a02.css?contenthash=CAdl7_rm",
-      "./chunk~cbbb6ae37c.js?contenthash=CnIQAUjq",
+      "./chunk~cbbb6ae37c.js?contenthash=Crd3WoF4",
       "./chunk~ca0c999570.js?contenthash=BCFlMf8K",
       "./css/chunk~9f001c4d7c.css?contenthash=E__476iG",
       "./chunk~f25232ab1e.js?contenthash=DxqY1Uao",
-      "./chunk~c55d6473b2.js?contenthash=Z5D8wqxU",
-      "./chunk~a19d1add1e.js?contenthash=039Sg59j",
-      "./chunk~a7c5e71e12.js?contenthash=DEypEWdY",
+      "./chunk~c55d6473b2.js?contenthash=DQ-QNwHD",
+      "./chunk~a19d1add1e.js?contenthash=zWqW4-BG",
+      "./chunk~a7c5e71e12.js?contenthash=Da4ScDqu",
       "./chunk~af1574091f.js?contenthash=Dpj-LM_5",
       "./css/chunk~bc29451df5.css?contenthash=DmXoZDJA",
       "./css/chunk~3a19a61cd4.css?contenthash=DLHwYDYU",
-      "./chunk~967b42dac9.js?contenthash=BX4su5zE",
+      "./chunk~967b42dac9.js?contenthash=CTr1rxdt",
       "./css/chunk~f5475c231f.css?contenthash=Cv8dXrVv",
-      "./chunk~874b4cd3a1.js?contenthash=LnPeK66X",
+      "./chunk~874b4cd3a1.js?contenthash=DwKtFOXW",
       "./css/chunk~12e15c8243.css?contenthash=BkRypmQ4",
       "./chunk~56e6a40e9e.js?contenthash=DGaEvP8i",
       "./css/chunk~1be18041c2.css?contenthash=cPnkFoqP",
-      "./chunk~fe021c3c3a.js?contenthash=kDvMTC1J",
-      "./chunk~eee3bbd4cd.js?contenthash=BrDS60og",
-      "./chunk~9a3ef4764b.js?contenthash=BZgIADW9",
-      "./chunk~7b4b9eb713.js?contenthash=BJxUjs12",
+      "./chunk~fe021c3c3a.js?contenthash=B80mEl_r",
+      "./chunk~eee3bbd4cd.js?contenthash=lq86yio2",
+      "./chunk~9a3ef4764b.js?contenthash=CWfYd5Zi",
+      "./chunk~7b4b9eb713.js?contenthash=Bq4P7xBD",
       "./css/chunk~6c2150e274.css?contenthash=CBFZLs_b",
       "./css/chunk~6bd2e40da3.css?contenthash=DOh61pDO",
-      "./chunk~4b79ccdaa8.js?contenthash=AdVs0l6X",
-      "./chunk~b0b4327181.js?contenthash=BcgdfvKy",
-      "./chunk~971d501580.js?contenthash=DWxr6bSr",
-      "./chunk~5f339e9a5f.js?contenthash=VBA05vof",
+      "./chunk~4b79ccdaa8.js?contenthash=DDrPWaO5",
+      "./chunk~b0b4327181.js?contenthash=BUV0VH5a",
+      "./chunk~95681666c7.js?contenthash=9ZPlzoDO",
+      "./chunk~5f339e9a5f.js?contenthash=ToOROZID",
       "./css/chunk~14131c2b6b.css?contenthash=EKLaQj2e",
-      "./css/chunk~2deb5b0668.css?contenthash=LKqXWYdL",
-      "./css/chunk~ae57ddf2c1.css?contenthash=Dm5pUbe9",
+      "./css/chunk~4db1fc3e91.css?contenthash=Cw2j7kVb",
+      "./css/chunk~ae57ddf2c1.css?contenthash=CvqtVA1S",
       "./css/chunk~4b79ccdaa8.css?contenthash=DLwrs7u4",
-      "./chunk~fc13f9dff4.js?contenthash=BKjzwSN8",
-      "./chunk~4c84692d6e.js?contenthash=K23QZFTy",
+      "./chunk~fc13f9dff4.js?contenthash=C-WDKfrK",
+      "./chunk~4c84692d6e.js?contenthash=DJeDJzgb",
       "./chunk~ee1261e57e.js?contenthash=cMKHMRzT",
       "./css/chunk~fc13f9dff4.css?contenthash=CL-XacFS",
-      "./chunk~486e25f986.js?contenthash=CUswI6b3",
+      "./chunk~486e25f986.js?contenthash=ABMjtUMV",
       "./css/chunk~486e25f986.css?contenthash=DAcahQCP",
-      "./chunk~91057a6c77.js?contenthash=rLPi58dt",
-      "./chunk~25756a3d72.js?contenthash=D3LM2YlU",
+      "./chunk~91057a6c77.js?contenthash=Cj38FdcS",
+      "./chunk~25756a3d72.js?contenthash=B3p-6RUs",
       "./chunk~9658266888.js?contenthash=Dw_hXRxO",
       "./css/chunk~a22934a9e6.css?contenthash=DRGLv1tG",
       "./css/chunk~bf0dac4a05.css?contenthash=iJTd-N1z",
       "./chunk~726542bc75.js?contenthash=Pe9U2pKI",
       "./css/chunk~91057a6c77.css?contenthash=BPxwdu6k",
-      "./chunk~0a349b2968.js?contenthash=VCbo5Hn6",
-      "./css/chunk~0a349b2968.css?contenthash=uARQsl8g",
-      "./chunk~61cfadc62b.js?contenthash=S_Cg5jBO",
-      "./chunk~404eafa76f.js?contenthash=B1NKrqXf",
+      "./chunk~0a349b2968.js?contenthash=B9-GX3gB",
+      "./css/chunk~0a349b2968.css?contenthash=Cdje8ukN",
+      "./chunk~61cfadc62b.js?contenthash=Dgpu8eg4",
+      "./chunk~404eafa76f.js?contenthash=qqeTCy3D",
       "./css/chunk~404eafa76f.css?contenthash=xK_BQZUG",
-      "./chunk~51a72c6b13.js?contenthash=CIVmyBXR",
+      "./chunk~51a72c6b13.js?contenthash=C12TotpP",
       "./css/chunk~51a72c6b13.css?contenthash=CnCcB9yJ",
-      "./chunk~afd6b5d460.js?contenthash=D4NND0E5",
+      "./chunk~afd6b5d460.js?contenthash=D__YVGfg",
       "./css/chunk~afd6b5d460.css?contenthash=DEvhHi6i",
     ]),
 ) => _.map((_) => _[_]);
@@ -922,7 +922,7 @@ import {
   _,
   _,
   _,
-} from "./chunk~6780060d19.js?contenthash=BYNUKqnG";
+} from "./chunk~6780060d19.js?contenthash=C1EowFDg";
 import { _ } from "./chunk~7f38fefeac.js?contenthash=B2NENpWg";
 import {
   _,
@@ -1162,7 +1162,7 @@ import {
   _,
   _,
   _,
-} from "./chunk~1fa4b8f2ff.js?contenthash=DfKJIvF2";
+} from "./chunk~1fa4b8f2ff.js?contenthash=B03IWWbH";
 import { _, _ } from "./chunk~68b7e78d68.js?contenthash=CsFhGy-4";
 import {
   _,
@@ -1234,7 +1234,7 @@ import {
   _,
   _,
   _,
-} from "./chunk~fac4c69429.js?contenthash=Cwp7tNin";
+} from "./chunk~fac4c69429.js?contenthash=B3cPJHG0";
 import {
   _,
   _,
@@ -1402,8 +1402,8 @@ import {
   _,
   _,
   _,
-} from "./chunk~6b8ddcaac8.js?contenthash=BIUhPHmC";
-import { _, _, _, _ } from "./chunk~008c00a198.js?contenthash=C6JdcOWa";
+} from "./chunk~6b8ddcaac8.js?contenthash=BGBakYT8";
+import { _, _, _, _ } from "./chunk~008c00a198.js?contenthash=DphiUpUK";
 import {
   _,
   _,
@@ -1454,7 +1454,7 @@ import {
   _,
   _,
   _,
-} from "./chunk~cbbb6ae37c.js?contenthash=CnIQAUjq";
+} from "./chunk~cbbb6ae37c.js?contenthash=Crd3WoF4";
 import { _ } from "./chunk~9302435e81.js?contenthash=DpC9ZrAj";
 import {
   _,
@@ -1464,7 +1464,7 @@ import {
   _,
   _,
   _,
-} from "./chunk~25756a3d72.js?contenthash=D3LM2YlU";
+} from "./chunk~25756a3d72.js?contenthash=B3p-6RUs";
 import {
   _,
   _,
@@ -1561,8 +1561,8 @@ import {
   _,
   _,
   _,
-} from "./library.js?contenthash=D-hiFXAo";
-import { _, _, _, _, _, _ } from "./chunk~10c934b72c.js?contenthash=DG8Ocr8s";
+} from "./library.js?contenthash=COKBjvHh";
+import { _, _, _, _, _, _ } from "./chunk~10c934b72c.js?contenthash=D9hSSd8J";
 import { _, _, _ } from "./chunk~103fa94b69.js?contenthash=jEOtRBMw";
 import {
   _,
@@ -1593,7 +1593,7 @@ import {
   _,
   _,
 } from "./chunk~f25232ab1e.js?contenthash=DxqY1Uao";
-import { _, _, _ } from "./chunk~c55d6473b2.js?contenthash=Z5D8wqxU";
+import { _, _, _ } from "./chunk~c55d6473b2.js?contenthash=DQ-QNwHD";
 import {
   _,
   _,
@@ -1653,9 +1653,9 @@ import {
   _,
   _,
   _,
-} from "./chunk~b0b4327181.js?contenthash=BcgdfvKy";
-import { _, _, _, _, _, _ } from "./chunk~73f829e6f9.js?contenthash=xuBe4f_v";
-import { _, _, _, _ } from "./chunk~70c16cc80c.js?contenthash=BWJ-HHuK";
+} from "./chunk~b0b4327181.js?contenthash=BUV0VH5a";
+import { _, _, _, _, _, _ } from "./chunk~73f829e6f9.js?contenthash=Dc7kSVO4";
+import { _, _, _, _ } from "./chunk~70c16cc80c.js?contenthash=D5Pm6_CP";
 import {
   _,
   _,
@@ -1718,7 +1718,7 @@ import {
   _,
   _,
   _,
-} from "./chunk~a19d1add1e.js?contenthash=039Sg59j";
+} from "./chunk~a19d1add1e.js?contenthash=zWqW4-BG";
 import {
   _,
   _,
@@ -1735,10 +1735,10 @@ import {
   _,
   _,
   _,
-} from "./chunk~9a3ef4764b.js?contenthash=BZgIADW9";
+} from "./chunk~9a3ef4764b.js?contenthash=CWfYd5Zi";
 import { _ } from "./chunk~e29b7ee76a.js?contenthash=BUwfEH00";
 import { _ } from "./chunk~726542bc75.js?contenthash=Pe9U2pKI";
-import { _, _, _, _, _ } from "./chunk~b980797e15.js?contenthash=Cz3yWhqS";
+import { _, _, _, _, _ } from "./chunk~b980797e15.js?contenthash=BmyCdWXG";
 import {
   _,
   _,
@@ -1771,7 +1771,7 @@ import {
   _,
   _,
   _,
-} from "./chunk~a7c5e71e12.js?contenthash=DEypEWdY";
+} from "./chunk~a7c5e71e12.js?contenthash=Da4ScDqu";
 import {
   _,
   _,
@@ -1814,7 +1814,7 @@ import {
   _,
   _,
   _,
-} from "./chunk~8681f5c764.js?contenthash=BaUzzwL7";
+} from "./chunk~8681f5c764.js?contenthash=Bsrj-lbE";
 import {
   _,
   _,
@@ -1825,9 +1825,9 @@ import {
   _,
   _,
   _,
-} from "./chunk~a292304e38.js?contenthash=DLi1xY3a";
-import { _, _, _, _ } from "./chunk~971d501580.js?contenthash=DWxr6bSr";
-import { _, _, _, _, _, _ } from "./chunk~5f339e9a5f.js?contenthash=VBA05vof";
+} from "./chunk~a292304e38.js?contenthash=DRSPZi4e";
+import { _, _, _, _, _ } from "./chunk~95681666c7.js?contenthash=9ZPlzoDO";
+import { _, _, _, _, _, _ } from "./chunk~5f339e9a5f.js?contenthash=ToOROZID";
 import {
   _,
   _,
@@ -1852,7 +1852,7 @@ import {
   _,
   _,
   _,
-} from "./chunk~4c84692d6e.js?contenthash=K23QZFTy";
+} from "./chunk~4c84692d6e.js?contenthash=DJeDJzgb";
 import {
   _,
   _,
@@ -1956,10 +1956,10 @@ import {
   _,
   _,
   _,
-} from "./chunk~6a0f174a11.js?contenthash=DO92zsnA";
-import { _ } from "./chunk~198b531c82.js?contenthash=Aul2UdrZ";
+} from "./chunk~6a0f174a11.js?contenthash=B-0g8dD5";
+import { _ } from "./chunk~198b531c82.js?contenthash=BHYWgVg5";
 import { _, _, _ } from "./chunk~ee1261e57e.js?contenthash=cMKHMRzT";
-import { _ } from "./chunk~92931c6310.js?contenthash=BhyUsNAh";
+import { _ } from "./chunk~92931c6310.js?contenthash=CIejiiNt";
 import {
   _,
   _,
@@ -1979,8 +1979,8 @@ import {
   _,
   _,
   _,
-} from "./chunk~967b42dac9.js?contenthash=BX4su5zE";
-import { _, _ } from "./chunk~7b4b9eb713.js?contenthash=BJxUjs12";
+} from "./chunk~967b42dac9.js?contenthash=CTr1rxdt";
+import { _, _ } from "./chunk~7b4b9eb713.js?contenthash=Bq4P7xBD";
 import {
   _,
   _,
@@ -15038,7 +15038,7 @@ var _ = class {
   m_mapVoiceChannelInviteDismissTimes = _.map();
   m_bVoiceChannelInviteDismissTimesLoaded = !1;
   constructor(_) {
-    this.m_ChatStore = _;
+    (_(this), (this.m_ChatStore = _));
   }
   Init() {
     ((this.m_bVoiceChannelInviteDismissTimesLoaded = !1),
@@ -52829,7 +52829,7 @@ var _ = class {
       let { BroadcastWatchStore: _ } = await _(
         async () => {
           let { BroadcastWatchStore: _ } = await import(
-            `./chunk~10c934b72c.js?contenthash=DG8Ocr8s`
+            `./chunk~10c934b72c.js?contenthash=D9hSSd8J`
           ).then((_) => _._);
           return {
             BroadcastWatchStore: _,
@@ -58473,6 +58473,9 @@ function _(_) {
         (_(!_), _.preventDefault(), _.stopPropagation());
     },
     tabIndex: 0,
+    navProps: {
+      noFocusRing: !0,
+    },
     "data-accent-color": _,
     ..._(
       {
@@ -58728,16 +58731,22 @@ function _(_, _, _, _) {
   return _(_ || _, _, _);
 }
 var _ = `_3jpwJsAoUYI-`,
-  _ = `_1ogKYNGwSuc-`;
+  _ = `_1ogKYNGwSuc-`,
+  _ = `bd8TgcyHNCM-`;
 function _(_) {
   let { render: _, ..._ } = _;
   return _(
     _,
-    (0, _.jsx)(_, {
-      radius: `sm`,
-      background: `dull-8`,
-      className: _,
-    }),
+    _()
+      ? (0, _.jsx)(_, {
+          background: `greyneutral-6`,
+          className: (0, _.default)(_, _),
+        })
+      : (0, _.jsx)(_, {
+          radius: `sm`,
+          background: `dull-8`,
+          className: _,
+        }),
     {
       role: `listbox`,
       ..._,
@@ -58746,24 +58755,39 @@ function _(_) {
 }
 function _(_) {
   let {
-    selected: _,
-    focused: _,
-    label: _ = null,
-    render: _,
-    disabled: _,
-    ..._
-  } = _;
+      selected: _,
+      focused: _,
+      label: _ = null,
+      render: _,
+      disabled: _,
+      ..._
+    } = _,
+    _ = _ ? `true` : `false`,
+    _ = _ ? `true` : void 0;
   return _(
     _,
-    (0, _.jsx)(_, {
-      focusable: !0,
-      "data-selected": _ ? `true` : `false`,
-      "data-focused": _ ? `true` : void 0,
-      "aria-disabled": _,
-      className: _,
-      paddingY: `2`,
-      paddingX: `3`,
-    }),
+    _()
+      ? (0, _.jsx)(_, {
+          focusable: !0,
+          navProps: {
+            noFocusRing: !0,
+          },
+          "data-selected": _,
+          "data-focused": _,
+          "aria-disabled": _,
+          className: (0, _.default)(_, _),
+          paddingY: `3`,
+          paddingX: `4`,
+        })
+      : (0, _.jsx)(_, {
+          focusable: !0,
+          "data-selected": _,
+          "data-focused": _,
+          "aria-disabled": _,
+          className: _,
+          paddingY: `2`,
+          paddingX: `3`,
+        }),
     {
       role: `option`,
       ..._,
@@ -59075,6 +59099,7 @@ var _ = {
     Disabled: () => _,
     Focusable: () => _,
     Hoverable: () => _,
+    SimpleFocus: () => _,
     "Size-1": () => _,
     "Size-2": () => _,
     "Size-3": () => _,
@@ -59090,6 +59115,7 @@ var _ = {
   }),
   _ = `WvP1Y18EUvo-`,
   _ = `jwWjaxXPsDM-`,
+  _ = `v-iPLczD4mw-`,
   _ = `cD3sooLYRIw-`,
   _ = `D6wVVV-X5y0-`,
   _ = `DNP-2w2VuQY-`,
@@ -59107,6 +59133,7 @@ var _ = {
   _ = {
     "Variant-basic": `WvP1Y18EUvo-`,
     "Size-3": `jwWjaxXPsDM-`,
+    SimpleFocus: _,
     "Variant-inset": `cD3sooLYRIw-`,
     "Variant-inset-focus": `D6wVVV-X5y0-`,
     Focusable: _,
@@ -59123,9 +59150,28 @@ var _ = {
     "Size-2": `_0OUc2St8owc-`,
   };
 function _(_) {
-  let { children: _, beforeContent: _, afterContent: _, hasValue: _, ..._ } = _,
-    _ = _(_);
+  let {
+      children: _,
+      beforeContent: _,
+      afterContent: _,
+      hasValue: _,
+      className: _,
+      navProps: _,
+      ..._
+    } = _,
+    _ = _() && _.focusable !== !1,
+    _ = _ ? _() : _,
+    _ = _({
+      ..._,
+      className: (0, _.default)(_, _),
+    });
   return (0, _.jsxs)(_, {
+    navProps: _
+      ? {
+          ..._,
+          noFocusRing: !0,
+        }
+      : _,
     ..._,
     align: `center`,
     "data-has-value": !!_,
@@ -79221,7 +79267,7 @@ function _() {
 }
 var _ = _.lazy(() =>
   _(
-    () => import(`./chunk~0550778148.js?contenthash=Dw3oPg2s`),
+    () => import(`./chunk~0550778148.js?contenthash=BITH4ysb`),
     __vite__mapDeps([
       15, 1, 2, 16, 17, 6, 18, 4, 5, 7, 8, 3, 9, 12, 19, 20, 14, 21, 22, 23, 24,
     ]),
@@ -93144,7 +93190,7 @@ function _(_, _) {
 var _ = _.lazy(() =>
   _(
     () =>
-      import(`./chunk~1be18041c2.js?contenthash=Dd5lmPsA`).then((_) => ({
+      import(`./chunk~1be18041c2.js?contenthash=D8VgtFPx`).then((_) => ({
         default: _.ShareEventDialogBody,
       })),
     __vite__mapDeps([
@@ -120328,7 +120374,7 @@ function _(_) {
 }
 var _ = _.lazy(() =>
     _(
-      () => import(`./chunk~fe021c3c3a.js?contenthash=kDvMTC1J`),
+      () => import(`./chunk~fe021c3c3a.js?contenthash=B80mEl_r`),
       __vite__mapDeps([
         53, 1, 2, 16, 17, 6, 18, 4, 5, 7, 8, 3, 9, 12, 19, 20, 14, 21, 54, 26,
         27, 28, 29, 10, 13, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 0, 11, 55,
@@ -122723,7 +122769,7 @@ var _ = class extends _.Component {
 var _ = _.lazy(() =>
     _(
       () =>
-        import(`./chunk~eee3bbd4cd.js?contenthash=BrDS60og`).then((_) => _._),
+        import(`./chunk~eee3bbd4cd.js?contenthash=lq86yio2`).then((_) => _._),
       __vite__mapDeps([
         54, 1, 2, 17, 6, 18, 4, 5, 7, 8, 3, 9, 12, 19, 20, 16, 14, 21, 26, 27,
         28, 29, 10, 13, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 0, 11, 55, 56,
@@ -129784,7 +129830,7 @@ function _(_) {
 }
 var _ = _.lazy(() =>
     _(
-      () => import(`./chunk~4b79ccdaa8.js?contenthash=AdVs0l6X`),
+      () => import(`./chunk~4b79ccdaa8.js?contenthash=DDrPWaO5`),
       __vite__mapDeps([
         59, 1, 2, 17, 6, 18, 4, 5, 7, 8, 3, 9, 12, 19, 20, 16, 14, 21, 0, 10,
         11, 13, 60, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40,
@@ -146921,7 +146967,7 @@ var _,
   _ = 1280,
   _ = _.lazy(() =>
     _(
-      () => import(`./chunk~fc13f9dff4.js?contenthash=BKjzwSN8`),
+      () => import(`./chunk~fc13f9dff4.js?contenthash=C-WDKfrK`),
       __vite__mapDeps([
         67, 1, 2, 17, 6, 18, 4, 5, 7, 8, 3, 9, 12, 19, 20, 68, 41, 29, 38, 22,
         23, 69, 70,
@@ -155811,10 +155857,9 @@ function _(_) {
     children: (0, _.jsx)(`div`, {
       style: {
         position: `absolute`,
-        top: 0,
+        top: _,
         left: 0,
         width: `100%`,
-        transform: `translateY( ${_}px )`,
       },
       children: _.map((_) =>
         (0, _.jsx)(
@@ -162775,6 +162820,11 @@ function _(
       };
 }
 function _() {
+  let { isPanel: _, headerVariant: _ } = _(),
+    _ = _();
+  return _ && _ != `compact` ? `2` : _;
+}
+function _() {
   let { isOverlayPinned: _ } = _();
   return {
     isPinned: _,
@@ -163100,6 +163150,7 @@ function _(_) {
 var _ = `mO--At6y9Bk-`,
   _ = `FG2fskqwjdY-`,
   _ = `nuOFpx43hCU-`,
+  _ = `wHwAz6eEVvE-`,
   _ = `_3Z80kiMJIeI-`,
   _ = `RdF7WIlWeKA-`,
   _ = `eEtCL8zfSBU-`,
@@ -163531,11 +163582,29 @@ function _(_) {
   };
 }
 function _(_) {
+  _.detail > 1 && _.preventDefault();
+}
+function _(_) {
   let { achievement: _ } = _,
     { enabled: _ } = _(),
     { pinned: _, setPinned: _ } = _(_),
-    { isPinned: _ } = _();
+    { isPinned: _ } = _(),
+    _ = _();
   if (!_) return null;
+  if (_)
+    return (0, _.jsx)(_, {
+      align: `center`,
+      justify: `center`,
+      flexShrink: `0`,
+      alignSelf: `center`,
+      className: _(_, _),
+      style: _
+        ? {
+            opacity: 0,
+          }
+        : void 0,
+      children: _ && (0, _.jsx)(_, {}),
+    });
   let _ = _.Localize(_ ? `#Achievements_Pin_Unpin` : `#Achievements_Pin_Pin`);
   return (0, _.jsx)(_, {
     align: `center`,
@@ -163544,6 +163613,7 @@ function _(_) {
     height: `var(--icon-size, 48px)`,
     className: _,
     onClick: (_) => _.stopPropagation(),
+    onMouseDown: _,
     style: _
       ? {
           opacity: 0,
@@ -163600,6 +163670,7 @@ function _(_) {
       _ && `bQPJXkx-DjY-`,
       _ && `ODmwUEnvJHM-`,
       _ && !_ && `jAdOiQfiTMg-`,
+      _ && _(),
     ),
     _ = _ && _,
     _ = !_ && !_ ? void 0 : () => _(),
@@ -163613,8 +163684,18 @@ function _(_) {
     _ =
       _ &&
       (0, _.jsx)(_, {
-        achievement: _,
+        flexShrink: `0`,
+        className: _(`RdF7WIlWeKA-`, _ ? `wHwAz6eEVvE-` : `_0EsEyJNMwMM-`),
       }),
+    _ = _
+      ? (0, _.jsx)(_, {
+          achievement: _,
+        })
+      : _,
+    _ = _ && !_,
+    _ = (_) => {
+      !_ || _ ? _ && _() : _.defaultPrevented || _(!_);
+    },
     _ =
       !!_ &&
       (_.unlocked ||
@@ -163622,6 +163703,15 @@ function _(_) {
     _ = _ || _ || (_ && _ !== void 0),
     _ = _ == `initial`,
     _ = _ && !_,
+    _ =
+      _ &&
+      (0, _.jsxs)(_, {
+        gap: `2`,
+        align: `center`,
+        alignSelf: `start`,
+        flexShrink: `0`,
+        children: [_, _],
+      }),
     _ = _
       ? {
           initial: `140px`,
@@ -163692,12 +163782,13 @@ function _(_) {
           ..._?.actionDescriptionMap,
         },
         autoFocus: _,
+        noFocusRing: !0,
       },
       className: _,
       direction: `column`,
       "data-tableindex": _,
-      cursor: _ && !_ ? `pointer` : void 0,
-      onClick: _,
+      cursor: _ ? `pointer` : void 0,
+      onClick: _ || _ ? _ : void 0,
       children: (0, _.jsxs)(_, {
         direction: `row`,
         wrap: `wrap`,
@@ -163724,12 +163815,13 @@ function _(_) {
             direction: `row`,
             gap: `2`,
             flexGrow: `999`,
-            flexBasis: _
-              ? `100%`
-              : {
-                  initial: `0`,
-                  _: `300px`,
-                },
+            flexBasis:
+              _ && _
+                ? `100%`
+                : {
+                    initial: `0`,
+                    _: `300px`,
+                  },
             wrap: _
               ? {
                   initial: `wrap`,
@@ -163830,14 +163922,7 @@ function _(_) {
                     }),
                   ],
                 }),
-              _ &&
-                (0, _.jsxs)(_, {
-                  gap: `2`,
-                  align: `center`,
-                  alignSelf: `start`,
-                  flexShrink: `0`,
-                  children: [_, _],
-                }),
+              _ && _,
             ],
           }),
           _ && _,
@@ -163872,6 +163957,7 @@ function _(_) {
                     className: _(
                       `_8bMU-c7g7HI-`,
                       _ && `_8i39kgRalrM-`,
+                      _ && `dTSkXR1oKOM-`,
                       _ == `initial` || _ == `xs` ? `xuh-7QxqKdk-` : void 0,
                     ),
                     direction: `row`,
@@ -163909,6 +163995,7 @@ function _(_) {
               ],
             }),
           !_ && !_ && _,
+          !_ && _,
         ],
       }),
     },
@@ -163940,7 +164027,10 @@ function _(_) {
     align: `center`,
     background: `dull-6`,
     cursor: `pointer`,
-    className: _,
+    className: _(_, _ && _()),
+    navProps: {
+      noFocusRing: !0,
+    },
     onClick: () => _(``),
     children: [
       (0, _.jsx)(_, {
@@ -164004,7 +164094,10 @@ function _(_) {
     background: `dull-6`,
     cursor: `pointer`,
     onClick: _,
-    className: _,
+    className: _(_, _ && _()),
+    navProps: {
+      noFocusRing: !0,
+    },
     children: [
       (0, _.jsx)(_, {
         display: {
@@ -182439,7 +182532,7 @@ function _(_) {
         ),
       "../../localization/steamui_english.json": () =>
         _(
-          () => import(`./chunk~dbe53e4716.js?contenthash=C3UlMP7w`),
+          () => import(`./chunk~dbe53e4716.js?contenthash=CAHLrxRI`),
           [],
           import.meta.url,
         ),
@@ -183804,6 +183897,33 @@ function _(_) {
   });
 }
 function _(_) {
+  let { appid: _ } = _,
+    { data: _ } = _({
+      appid: _,
+    }),
+    { data: _ } = _({
+      appid: _,
+    }),
+    _ =
+      _ &&
+      (_(_, `small_capsule_2x`) ??
+        _(_, `small_capsule`) ??
+        _(_, `header_2x`) ??
+        _(_, `header`));
+  return _
+    ? (0, _.jsx)(_, {
+        width: `100%`,
+        height: `100%`,
+        objectFit: `cover`,
+        src: _,
+        alt: _?.name ?? ``,
+      })
+    : (0, _.jsx)(_, {
+        width: `100%`,
+        height: `100%`,
+      });
+}
+function _(_) {
   let _ = _().AppArtwork;
   return _
     ? (0, _.jsx)(_, {
@@ -183828,16 +183948,20 @@ function _(_) {
           bPreferAssetWithoutOverride: !0,
           bNoShadow: !0,
         })
-      : _ == `header`
+      : _ == `smallcapsule`
         ? (0, _.jsx)(_, {
-            _: {
-              appid: _,
-            },
-            bPreferAssetWithoutOverride: !0,
-            imageType: `header`,
-            bNoShadow: !0,
+            appid: _,
           })
-        : null;
+        : _ == `header`
+          ? (0, _.jsx)(_, {
+              _: {
+                appid: _,
+              },
+              bPreferAssetWithoutOverride: !0,
+              imageType: `header`,
+              bNoShadow: !0,
+            })
+          : null;
 }
 var _ = `1158px`,
   _ = `1774px`,
@@ -196013,7 +196137,8 @@ var _ = class {
   _([_], _.prototype, `AppsWithTouchMenusEnabled`, null));
 var _ = new _(),
   _ = new _(`ControllerConfigurator`),
-  _ = [`/modesettings`, `/choosebinding`, `/mouseposition`];
+  _ = [`/modesettings`, `/choosebinding`, `/mouseposition`],
+  _ = 5;
 function _(_) {
   for (let _ of _) {
     let _ = _.indexOf(_ + `/`);
@@ -197000,24 +197125,35 @@ var _ = class _ {
       );
   }
   GetWorkshopConfigsForApp(_, _) {
-    return _(_)
-      ? []
-      : this.GetConfigsForApp(_).filter(
-          (_) =>
-            _.URL.startsWith(`workshop`) &&
-            (!this.m_bFilterOtherControllerTypes ||
-              this.BControllerTypesEquivalent(_, _.nControllerType, !1)),
-        );
+    if (_(_)) return [];
+    let _ = this.GetConfigsForApp(_).filter((_) =>
+      _.URL.startsWith(`workshop`),
+    );
+    return this.FilterConfigsForDevice(_, _);
   }
   GetUserConfigsForApp(_, _, _) {
-    return this.GetConfigsForApp(_).filter(
-      (_) =>
-        _.accountID == _ &&
-        (!this.m_bFilterOtherControllerTypes ||
-          _ == _.nControllerType ||
-          (_ == 4 && _.nControllerType == 10) ||
-          this.BControllerTypesEquivalent(_, _.nControllerType, !1)),
+    let _ = this.GetConfigsForApp(_).filter((_) => _.accountID == _);
+    return this.FilterConfigsForDevice(_, _);
+  }
+  BIsSteamDeckStyleControllerType(_) {
+    return _ == 4 || _ == 10;
+  }
+  FilterConfigsForDevice(_, _) {
+    if (!this.m_bFilterOtherControllerTypes) return _;
+    if (!this.BIsSteamDeckStyleControllerType(_))
+      return _.filter((_) =>
+        this.BControllerTypesEquivalent(_, _.nControllerType, !1),
+      );
+    let _ = _.filter((_) =>
+      this.BIsSteamDeckStyleControllerType(_.nControllerType),
     );
+    return _.length >= _
+      ? _
+      : _.filter(
+          (_) =>
+            this.BIsSteamDeckStyleControllerType(_.nControllerType) ||
+            this.BControllerTypesEquivalent(4, _.nControllerType, !1),
+        );
   }
   GetAllConfigs() {
     let _ = [];
@@ -212937,6 +213073,11 @@ var _ = class _ extends _.Message {
             },
             is_ec_logging_available: {
               _: 37,
+              _: _.readBool,
+              _: _.writeBool,
+            },
+            is_wifi_power_management_available: {
+              _: 38,
               _: _.readBool,
               _: _.writeBool,
             },
@@ -233156,7 +233297,7 @@ var _ = _.memo(function (_) {
     _ = _(_.ownerWindow),
     [_, _] = _.useState(!1),
     _ = _(),
-    _ = _(_, _, _, _, _, _);
+    _ = _(_, _, _, _, _, _, _);
   (_(_),
     _(
       _,
@@ -233200,7 +233341,7 @@ var _ = _.memo(function (_) {
     },
   });
 });
-function _(_, _, _, _, _, _) {
+function _(_, _, _, _, _, _, _) {
   let _ = _.useRef(null),
     _ = _.useRef(!1),
     _ = _.useRef({
@@ -241919,6 +242060,1422 @@ function _(_) {
   let _ = parseInt(_);
   return isNaN(_) ? 0 : _;
 }
+var _ = class _ {
+  static s_Singleton = null;
+  static Get() {
+    return (
+      _.s_Singleton ??
+        ((_.s_Singleton = new _()), (window.SystemStoragStore = _.s_Singleton)),
+      _.s_Singleton
+    );
+  }
+  m_msgSettings = {};
+  m_bAirplaneMode = _(!1);
+  m_flDisplayBrightness = _(1);
+  m_bNightModeAdvancedView = _(!1);
+  get msgSettings() {
+    return this.m_msgSettings;
+  }
+  constructor() {
+    (_(this),
+      SteamClient.System &&
+        (SteamClient.System.RegisterForSettingsChanges(this.OnSettingsChanged),
+        SteamClient.System.RegisterForAirplaneModeChanges(
+          this.OnAirplaneModeChanged,
+        ),
+        SteamClient.System.Display.RegisterForBrightnessChanges(
+          this.OnDisplayBrightnessChanged,
+        )));
+  }
+  OnSettingsChanged(_) {
+    let _ = _.deserializeBinary(_).toObject();
+    Object.keys(_).forEach((_) => (this.m_msgSettings[_] = _[_]));
+  }
+  OnAirplaneModeChanged(_) {
+    this.m_bAirplaneMode.Set(_.bEnabled);
+  }
+  OnDisplayBrightnessChanged(_) {
+    this.m_flDisplayBrightness.Set(_.flBrightness);
+  }
+  get DisplayBrightness() {
+    return this.m_flDisplayBrightness;
+  }
+  get AirplaneModeEnabled() {
+    return this.m_bAirplaneMode;
+  }
+  get NightModeAdvancedView() {
+    return this.m_bNightModeAdvancedView;
+  }
+  SetAirplaneMode(_) {
+    SteamClient.System.SetAirplaneMode(_);
+  }
+  SetNightModeAdvancedView(_) {
+    this.m_bNightModeAdvancedView.Set(_);
+  }
+  SetNightModeEnabled(_) {
+    let _ = new _();
+    (_.set_display_nightmode_enabled(_),
+      SteamClient.System?.UpdateSettings(_.serializeBase64String()));
+  }
+  SetNightModeTintStrength(_) {
+    let _ = new _();
+    (_.set_display_nightmode_tintstrength(_),
+      SteamClient.System?.UpdateSettings(_.serializeBase64String()));
+  }
+  SetNightModeMaxSat(_) {
+    let _ = new _();
+    (_.set_display_nightmode_maxsat(_),
+      SteamClient.System?.UpdateSettings(_.serializeBase64String()));
+  }
+  SetNightModeMaxHue(_) {
+    let _ = new _();
+    (_.set_display_nightmode_maxhue(_),
+      SteamClient.System?.UpdateSettings(_.serializeBase64String()));
+  }
+  SetNightModeUIExp(_) {
+    let _ = new _();
+    (_.set_display_nightmode_uiexp(_),
+      SteamClient.System?.UpdateSettings(_.serializeBase64String()));
+  }
+  SetNightModeBlend(_) {
+    let _ = new _();
+    (_.set_display_nightmode_blend(_),
+      SteamClient.System?.UpdateSettings(_.serializeBase64String()));
+  }
+  SetNightModeScheduleEnabled(_) {
+    let _ = new _();
+    (_.set_display_nightmode_schedule_enabled(_),
+      SteamClient.System?.UpdateSettings(_.serializeBase64String()));
+  }
+  SetNightModeScheduleStartTime(_) {
+    let _ = new _();
+    (_.set_display_nightmode_schedule_starttime(_),
+      SteamClient.System?.UpdateSettings(_.serializeBase64String()));
+  }
+  SetNightModeScheduleEndTime(_) {
+    let _ = new _();
+    (_.set_display_nightmode_schedule_endtime(_),
+      SteamClient.System?.UpdateSettings(_.serializeBase64String()));
+  }
+  ResetNightMode() {
+    let _ = new _();
+    (_.set_display_nightmode_reset(!0),
+      SteamClient.System?.UpdateSettings(_.serializeBase64String()));
+  }
+  SetIdleBacklightDimSeconds(_, _) {
+    let _ = new _();
+    (_
+      ? _.set_idle_backlight_dim_ac_seconds(_)
+      : _.set_idle_backlight_dim_battery_seconds(_),
+      SteamClient.System?.UpdateSettings(_.serializeBase64String()));
+  }
+  SetDisplayAdaptiveBrightnessEnabled(_) {
+    let _ = new _();
+    (_.set_display_adaptive_brightness_enabled(_),
+      SteamClient.System?.UpdateSettings(_.serializeBase64String()));
+  }
+  SetDisplayDiagnosticsEnabled(_) {
+    let _ = new _();
+    (_.set_display_diagnostics_enabled(_),
+      SteamClient.System?.UpdateSettings(_.serializeBase64String()));
+  }
+  SetDisplayColorGamut(_) {
+    let _ = new _();
+    (_.set_display_colorgamut(_),
+      SteamClient.System?.UpdateSettings(_.serializeBase64String()));
+  }
+  SetDisplayColorTemp(_) {
+    let _ = new _();
+    (_.set_display_colortemp(_),
+      SteamClient.System?.UpdateSettings(_.serializeBase64String()));
+  }
+  SetDisplayColorTempEnabled(_) {
+    let _ = new _();
+    (_.set_display_colortemp_enabled(_),
+      SteamClient.System?.UpdateSettings(_.serializeBase64String()));
+  }
+  SetDisplayBrightness(_) {
+    SteamClient.System?.Display.SetBrightness(_);
+  }
+  SetFanControlEnabled(_) {
+    let _ = new _();
+    (_.set_fan_control_mode(_ ? 2 : 1),
+      SteamClient.System?.UpdateSettings(_.serializeBase64String()));
+  }
+};
+(_([_], _.prototype, `m_msgSettings`, void 0),
+  _([_.bound], _.prototype, `OnSettingsChanged`, null),
+  _([_], _.prototype, `OnAirplaneModeChanged`, null),
+  _([_], _.prototype, `OnDisplayBrightnessChanged`, null));
+function _() {
+  return [
+    _(() => _.Get().msgSettings?.is_display_brightness_available ?? !0),
+    _(_.Get().DisplayBrightness),
+    _(() => _.Get().msgSettings?.display_brightness_overdrive_hdr_split ?? 0),
+    _.Get().SetDisplayBrightness,
+  ];
+}
+function _(_, _ = 50) {
+  let { secAC: _, secBattery: _ } = _(() => ({
+      secAC: _.Get().msgSettings.idle_backlight_dim_ac_seconds,
+      secBattery: _.Get().msgSettings.idle_backlight_dim_battery_seconds,
+    })),
+    _ = _ ? _ : _,
+    _ = _(_);
+  return [_, (_) => _(() => _.Get().SetIdleBacklightDimSeconds(_, _))];
+}
+function _() {
+  return _(_.Get().AirplaneModeEnabled);
+}
+function _() {
+  return _(_.Get().NightModeAdvancedView);
+}
+function _() {
+  return _(() => _.Get().msgSettings.display_nightmode_enabled);
+}
+function _() {
+  return [
+    _(() => _.Get().msgSettings.display_nightmode_tintstrength),
+    _.Get().SetNightModeTintStrength,
+  ];
+}
+function _() {
+  return _(() => _.Get().msgSettings.display_nightmode_maxhue);
+}
+function _() {
+  return _(() => _.Get().msgSettings.display_nightmode_maxsat);
+}
+function _() {
+  return [
+    _(() => !_.Get().msgSettings?.is_display_colormanagement_available),
+    _(() => _.Get().msgSettings?.display_nightmode_blend ?? 0),
+  ];
+}
+function _() {
+  return [
+    _(() => _.Get().msgSettings?.is_adaptive_brightness_available ?? !1),
+    _(() => _.Get().msgSettings.display_adaptive_brightness_enabled ?? !1),
+  ];
+}
+function _() {
+  return [
+    _(() => _.Get().msgSettings?.is_display_colormanagement_available ?? !1),
+    _(() => _.Get().msgSettings?.display_colorgamut_labelset ?? 0),
+    _(() => _.Get().msgSettings?.display_colorgamut ?? 0),
+    (_) => _.Get().SetDisplayColorGamut(_),
+  ];
+}
+function _() {
+  return [
+    _(() => _.Get().msgSettings?.is_display_colortemp_available ?? !1),
+    _(() => _.Get().msgSettings?.display_colortemp ?? 0),
+    _(() => _.Get().msgSettings?.display_colortemp_default ?? 6500),
+    (_) => _.Get().SetDisplayColorTemp(_),
+  ];
+}
+function _() {
+  return [
+    _(() => _.Get().msgSettings?.is_display_colortemp_available ?? !1),
+    _(() => _.Get().msgSettings?.display_colortemp_enabled ?? !0),
+    (_) => _.Get().SetDisplayColorTempEnabled(_),
+  ];
+}
+function _() {
+  return [
+    _(() => _.Get().msgSettings?.display_nightmode_schedule_enabled ?? !1),
+    _(() => _.Get().msgSettings?.display_nightmode_schedule_starttime ?? 0),
+    _(() => _.Get().msgSettings?.display_nightmode_schedule_endtime ?? 0),
+  ];
+}
+function _() {
+  return [
+    _(() => _.Get().msgSettings?.display_diagnostics_enabled ?? !1),
+    (_) => _.Get().SetDisplayDiagnosticsEnabled(_),
+  ];
+}
+function _() {
+  return [
+    _(() => _.Get().msgSettings?.is_fan_control_available ?? !1),
+    _(() => _.Get().msgSettings?.fan_control_mode ?? 0) == 2,
+    (_) => _.Get().SetFanControlEnabled(_),
+  ];
+}
+function _(_) {
+  let { feature: _, disabled: _, ..._ } = _,
+    _ = _(_),
+    _ = _ !== 0,
+    _ = _();
+  return (0, _.jsx)(_, {
+    onActivate: _ && !_ ? () => _(_, _) : void 0,
+    ..._,
+    disabled: _ || _,
+  });
+}
+function _(_) {
+  let { feature: _, disabled: _, ..._ } = _,
+    _ = _(_),
+    _ = _ !== 0,
+    _ = _();
+  return (0, _.jsx)(_, {
+    onActivate: _ && !_ ? () => _(_, _) : void 0,
+    ..._,
+    disabled: _ || _,
+  });
+}
+function _(_) {
+  let { title: _, onResult: _, children: _, ..._ } = _,
+    _ = _();
+  return (0, _.jsx)(_, {
+    onClick: () =>
+      _(
+        _.cloneElement(_, {
+          onResult: _,
+        }),
+        _.ownerWindow ?? window,
+      ),
+    ..._,
+    children: _,
+  });
+}
+function _(_) {
+  let _ = _();
+  return (0, _.jsx)(_, {
+    onSelected: () =>
+      _(
+        _.cloneElement(_.children, {
+          onResult: _.onResult,
+        }),
+        _.ownerWindow ?? window,
+      ),
+    children: _.title,
+  });
+}
+function _(_) {
+  let {
+      className: _,
+      title: _,
+      description: _,
+      closeModal: _,
+      disableCommit: _,
+      onCommitResult: _,
+      onCancel: _,
+      onCustomOK: _,
+      bAlertDialog: _,
+      children: _,
+    } = _,
+    _ = () => {
+      (_ && _(), _ && _());
+    },
+    _ = () => {
+      _ || (_ && _(), _ && _());
+    },
+    _ = _.useId();
+  return (0, _.jsxs)(_, {
+    title: _,
+    "aria-describedby": _,
+    className: _,
+    onOK: _ ?? _,
+    onCancel: _,
+    children: [
+      _ != null &&
+        (0, _.jsx)(_, {
+          _: _,
+          children: _,
+        }),
+      _,
+      (0, _.jsx)(_, {
+        children: _
+          ? (0, _.jsxs)(_, {
+              onClick: _,
+              children: [` `, _(`#Button_Cancel`), ` `],
+            })
+          : (0, _.jsx)(_, {
+              bOKDisabled: _,
+              onCancel: _,
+            }),
+      }),
+    ],
+  });
+}
+function _(_) {
+  let {
+      onResult: _,
+      isValid: _,
+      inputOptions: _,
+      strInitialValue: _,
+      children: _,
+      ..._
+    } = _,
+    [_, _] = _.useState(_ ?? ``),
+    _ = _ ? _(_) : _?.length > 0,
+    _ = (_) => {
+      _(_.target.value);
+    },
+    _ =
+      _ == null
+        ? void 0
+        : () => {
+            _ && _ && _(_);
+          };
+  return (0, _.jsxs)(_, {
+    ..._,
+    disableCommit: !_,
+    onCommitResult: _,
+    children: [
+      (0, _.jsx)(_, {
+        autoFocus: !0,
+        defaultValue: _,
+        onChange: _,
+        ..._,
+      }),
+      _,
+    ],
+  });
+}
+function _(_, _) {
+  let [_, _] = (0, _.useState)(_);
+  return [
+    _,
+    _(_, {
+      nTimeoutMS: _,
+      nTimeoutExtensionMS: _,
+      nMaxTimeoutExtensions: 1 / 0,
+    }),
+    _,
+  ];
+}
+function _(_, _ = {}) {
+  let {
+      nTimeoutMS: _ = 350,
+      nTimeoutExtensionMS: _ = 125,
+      nMaxTimeoutExtensions: _ = 3,
+    } = _,
+    [_, _] = _.useState(_),
+    _ = _.useRef(void 0);
+  return (
+    _.useEffect(() => {
+      let _ = performance.now();
+      _.current
+        ? _ - _.current.tsLastChange < _ * _ &&
+          (_.current.tsScheduledTimeout = Math.max(
+            performance.now() + _,
+            _.current.tsScheduledTimeout,
+          ))
+        : (_.current = {
+            tsLastChange: _,
+            tsScheduledTimeout: performance.now() + _,
+          });
+      let _ = _.current.tsScheduledTimeout - performance.now(),
+        _ = window.setTimeout(() => {
+          ((_.current = void 0), _(_));
+        }, _);
+      return () => window.clearTimeout(_);
+    }, [_, _, _, _]),
+    _
+  );
+}
+function _(_) {
+  let {
+      setting: _,
+      onChange: _,
+      onChangeComplete: _,
+      visible: _ = !0,
+      nDebounceMs: _,
+      disjointed: _,
+      feature: _,
+      ..._
+    } = _,
+    [_, _] = _(_),
+    _ = _ > 0,
+    [_, _, _] = _(_, _),
+    [_, _] = _(_, _),
+    [_, _] = _ || _ ? [_, _] : [_, _],
+    _ = _.useCallback(
+      (_, _) => {
+        (_(_), _ && _(_, _));
+      },
+      [_, _],
+    ),
+    _ = _.useCallback(
+      (_, _) => {
+        (_(_), _(_), _ && _(_, _));
+      },
+      [_, _, _],
+    );
+  return (
+    _.useEffect(() => {
+      _ && _ != _ && _(_);
+    }, [_]),
+    _
+      ? (0, _.jsx)(_, {
+          feature: _,
+          value: _,
+          onChange: _,
+          onChangeComplete: _,
+          ..._,
+        })
+      : null
+  );
+}
+function _(_) {
+  let { info: _, ..._ } = _;
+  return (0, _.jsx)(_, {
+    visible: _.visible,
+    min: _.min,
+    max: _.max,
+    resetValue: _.resetValue,
+    ..._,
+  });
+}
+function _(_) {
+  let {
+      setting: _,
+      onChange: _,
+      onChangeComplete: _,
+      visible: _ = !0,
+      nDebounceMs: _,
+      feature: _,
+      valueDisabled: _ = null,
+      ..._
+    } = _,
+    [_, _] = _(_),
+    _ = _ > 0,
+    [_, _, _] = _(_, _),
+    [_, _] = _(_, _),
+    [_, _] = _ ? [_, _] : [_, _],
+    _ = _.useCallback(
+      (_, _) => {
+        (_(_), _ && _(_, _));
+      },
+      [_, _],
+    ),
+    _ = _.useCallback(
+      (_, _) => {
+        (_(_), _(_), _ && _(_, _));
+      },
+      [_, _, _],
+    );
+  _.useEffect(() => {
+    _ && _ != _ && _(_);
+  }, [_]);
+  let _ = _.disabled && _ != null ? _ : _;
+  return (0, _.jsx)(_, {
+    feature: _,
+    value: _,
+    onChange: _,
+    onChangeComplete: _,
+    ..._,
+  });
+}
+var _ = `SteamOSService`,
+  _ = `State`;
+function _() {
+  return [_, _, `Manager`];
+}
+function _() {
+  return [_, _, `Telemetry`];
+}
+var _ = class {
+  async Init() {
+    (_.RegisterForNotifyStateChanged(this.OnStateChanged),
+      _.RegisterForNotifyStateChanged(this.OnTelemetryStateChanged));
+  }
+  OnStateChanged(_) {
+    return (
+      _.invalidateQueries({
+        queryKey: _(),
+      }),
+      1
+    );
+  }
+  OnTelemetryStateChanged(_) {
+    return (
+      _.invalidateQueries({
+        queryKey: _(),
+      }),
+      1
+    );
+  }
+  async RefreshScreenReaderAutoLocale() {
+    let _ = await _.GetState({});
+    return _.BSuccess()
+      ? (_.Body().toObject()?.state?.is_screen_reader_supported &&
+          (await _.RefreshScreenReaderAutoLocale({})),
+        !0)
+      : !1;
+  }
+};
+(_([_], _.prototype, `OnStateChanged`, null),
+  _([_], _.prototype, `OnTelemetryStateChanged`, null));
+function _(_) {
+  let _ = _.useCallback(async () => {
+    let _ = await _.GetState({});
+    if (!_.BSuccess()) throw Error(`Failed to fetch steamos manager state`);
+    return _.Body().toObject().state;
+  }, []);
+  return _({
+    queryKey: _(),
+    queryFn: _,
+    staleTime: 1 / 0,
+    select: _,
+  });
+}
+function _() {
+  let _ = _((_) => _.is_service_available ?? !1);
+  return _.isSuccess && _.data;
+}
+function _() {
+  let _ = _((_) => _.is_mandatory_update_available ?? !1);
+  return _.isSuccess && _.data;
+}
+function _() {
+  let _ = _((_) => _.is_status_led_control_available ?? !1);
+  return _.isSuccess && _.data;
+}
+function _() {
+  let _ = _((_) => _.factory_reset_state);
+  return _.isSuccess ? _.data : null;
+}
+function _() {
+  let _ = _((_) => _.is_tdp_limit_available ?? !1);
+  return _.isSuccess && _.data;
+}
+function _() {
+  let _ = _(),
+    [_] = _(`steamos_tdp_limit_enabled`),
+    _ = _((_) => ({
+      visible: _ && _,
+      min: _.tdp_limit_min,
+      max: _.tdp_limit_max,
+    }));
+  return _.isSuccess
+    ? _.data
+    : {
+        visible: !1,
+      };
+}
+function _() {
+  let _ = _((_) => _.is_charge_limit_available ?? !1);
+  return _.isSuccess && _.data;
+}
+function _() {
+  let _ = _(),
+    [_] = _(`steamos_charge_limit_enabled`),
+    [_] = _(`steamos_charge_limit_devmode`),
+    _ = _((_) => {
+      let _ = Math.max(50, _.charge_limit_min),
+        _ = _.charge_limit_min;
+      return {
+        visible: _ && _,
+        min: _ ? _ : _,
+        max: _.charge_limit_max,
+        resetValue: _.charge_limit_default,
+      };
+    });
+  return _.isSuccess
+    ? _.data
+    : {
+        visible: !1,
+      };
+}
+function _() {
+  let _ = _((_) => _.is_manual_gpu_clock_available ?? !1);
+  return _.isSuccess && _.data;
+}
+function _() {
+  let _ = _(),
+    [_] = _(`steamos_manual_gpu_clock_enabled`),
+    _ = _((_) => ({
+      visible: _ && _,
+      min: _.manual_gpu_clock_min,
+      max: _.manual_gpu_clock_max,
+    }));
+  return _.isSuccess
+    ? _.data
+    : {
+        visible: !1,
+      };
+}
+function _() {
+  let _ = _((_) => _.is_extended_cec_available ?? !1);
+  return _.isSuccess && _.data;
+}
+function _() {
+  let _ = _((_) => _.is_extended_cec_wake_device_supported ?? !1);
+  return _.isSuccess && _.data;
+}
+function _() {
+  let _ = _((_) => _.is_wifi_debug_supported ?? !1);
+  return _.isSuccess && _.data;
+}
+function _() {
+  let _ = _((_) => _.is_wifi_force_wpa_supplicant_supported ?? !1);
+  return _.isSuccess && _.data;
+}
+function _() {
+  let _ = _((_) => _.is_wifi_driver_reload_available ?? !1);
+  return _.isSuccess && _.data;
+}
+function _() {
+  let _ = _((_) => _.is_wifi_power_management_available ?? !1);
+  return _.isSuccess && _.data;
+}
+function _() {
+  let _ = _((_) => _.is_wifi_debug_force_disabled ?? !1);
+  return _.isSuccess && _.data;
+}
+function _() {
+  let _ = _((_) => _.is_screen_reader_supported ?? !1);
+  return _.isSuccess && _.data;
+}
+function _() {
+  let _ = _((_) => _.is_vrs_available ?? !1);
+  return _.isSuccess && _.data;
+}
+function _() {
+  let _ = _((_) => _.is_system_tracing_available ?? !1);
+  return _.isSuccess && _.data;
+}
+function _() {
+  let _ = _((_) => _.is_password_change_supported ?? !1);
+  return _.isSuccess && _.data;
+}
+function _() {
+  let _ = _((_) => {
+    let _ = _?.platform_performance_profiles_available?.map((_) => ({
+      data: _,
+      label: _,
+    }));
+    return {
+      bAvailable: _.platform_performance_profiles_available.length > 0,
+      rgOptions: _,
+      strDefaultValue: _.platform_performance_profile_default,
+    };
+  });
+  return !_.isSuccess || _.data == null
+    ? {
+        bAvailable: !1,
+      }
+    : _.data;
+}
+function _() {
+  let _ = _((_) => {
+    let _ = ``;
+    _.screen_reader_locale_default &&
+      (_ = _(
+        `#Settings_ScreenReader_Locale_` + _.screen_reader_locale_default,
+      ));
+    let _ = _?.screen_reader_locales_available?.map((_) => ({
+      data: _,
+      label: _(`#Settings_ScreenReader_Locale_` + _, _),
+    }));
+    _.sort((_, _) => _.label.localeCompare(_.label));
+    let _ = _.findIndex((_) => _.data == `auto`);
+    return (
+      _.unshift(_.splice(_, 1)[0]),
+      {
+        bAvailable: _.screen_reader_locales_available?.length > 0,
+        rgOptions: _,
+        strDefaultValue: _.screen_reader_locale_default,
+      }
+    );
+  });
+  return !_.isSuccess || _.data == null
+    ? {
+        bAvailable: !1,
+      }
+    : _.data;
+}
+function _(_) {
+  let _ = _.useCallback(async () => {
+    let _ = await _.GetState({});
+    if (!_.BSuccess()) throw Error(`Failed to fetch steamos telemetry state`);
+    return _.Body().toObject().state;
+  }, []);
+  return _({
+    queryKey: _(),
+    queryFn: _,
+    staleTime: 1 / 0,
+    select: _,
+  });
+}
+function _() {
+  let _ = _((_) => _.is_available);
+  return _.isSuccess && _.data;
+}
+function _() {
+  let _ = _((_) => ({
+    bAvailable: _.is_available,
+    bEnabled: _.is_enabled,
+  }));
+  return _.isSuccess
+    ? {
+        bAvailable: _.data?.bAvailable ?? !1,
+        bEnabled: _.data?.bEnabled ?? !1,
+        setEnabled: (_) =>
+          _.SetEnabled({
+            enabled: _,
+          }),
+      }
+    : {
+        bAvailable: !1,
+      };
+}
+function _(_) {
+  let _ = _((_) => _.plugins?.find((_) => _.etype == _));
+  return _.isSuccess && _.data;
+}
+function _(_) {
+  let _ = _(_),
+    _ = _.useCallback(
+      (_) => {
+        _.SetPluginEnabled({
+          etype: _,
+          enabled: _,
+        });
+      },
+      [_],
+    );
+  return {
+    bAvailable: _?.is_available ?? !1,
+    bEnabled: _?.is_enabled ?? !1,
+    setEnabled: _,
+  };
+}
+function _() {
+  let _ = _((_) => ({
+    sessions: _.desktop_sessions_available,
+    default: _.desktop_session_default,
+  }));
+  return !_.isSuccess || _.data == null
+    ? {
+        sessions: [],
+        default: null,
+      }
+    : _.data;
+}
+function _() {
+  return [
+    _((_) => ({
+      bSupported: _.is_session_management_supported,
+      bIsDesktopDefault: _.is_desktop_default_login_mode,
+    })),
+    _.useCallback((_) => {
+      _.SetDesktopAsDefaultLoginMode({
+        is_desktop_default: _,
+      });
+    }, []),
+  ];
+}
+function _() {
+  let _ = _((_) => _.is_ec_logging_available ?? !1);
+  return _.isSuccess && _.data;
+}
+var _ = new _();
+function _() {
+  _.SteamVR.ResetHMDSettings({});
+}
+function _() {
+  let _ = _(_) ?? {},
+    [_] = _(`steamos_platform_performance_profile`);
+  return _.playtime_profile_name && _ == _.playtime_profile_name;
+}
+function _(_) {
+  let _ = _(_) ?? {},
+    [_, _] = _(`steamos_platform_performance_profile`),
+    [_, _] = _(
+      +(_ == _.playtime_profile_name),
+      (_) => _(_ ? _.playtime_profile_name : _.performance_profile_name),
+      _,
+    );
+  return _.playtime_profile_name == null || _.performance_profile_name == null
+    ? null
+    : (0, _.jsx)(_, {
+        feature: 0,
+        value: _,
+        layout: `below`,
+        onChange: _,
+        min: 0,
+        max: 1,
+        step: 1,
+        bottomSeparator: `standard`,
+        notchCount: 2,
+        notchLabels: [
+          {
+            notchIndex: 0,
+            label: _(`#QuickAccess_Tab_Perf_SystemProfile_Performance`),
+          },
+          {
+            notchIndex: 1,
+            label: _(`#QuickAccess_Tab_Perf_SystemProfile_Playtime`),
+          },
+        ],
+        notchTicksVisible: !1,
+      });
+}
+function _(_) {
+  let _ = _(_) ?? {},
+    _ = _?.display_brightness_max ?? 1,
+    _ = _?.display_brightness_min ?? 0.2,
+    _ = _?.display_brightness_user_value,
+    [_, _] = _(
+      _,
+      (_) => {
+        (_.SteamVR.SetHMDSettings({
+          user_brightness_value: _,
+        }),
+          _.SteamVR.SetDisplayBrightness({
+            user_brightness_value: _,
+          }));
+      },
+      _,
+    );
+  if (_ == null) return null;
+  _ ??= 1;
+  let _ = _ == 100 ? void 0 : 100;
+  return (0, _.jsx)(_, {
+    feature: 0,
+    label: _.iconOnly ? null : _(`#Settings_Display_Brightness`),
+    "aria-label": _(`#Settings_Display_Brightness`),
+    icon: (0, _.jsx)(_, {}),
+    resetValueAppearance: {
+      trackForegroundColor: `#b0deff`,
+      side: `right`,
+    },
+    value: _,
+    onChange: _,
+    min: _,
+    max: _,
+    step: 1,
+    stepSound: !1,
+    childrenContainerWidth: `max`,
+    layout: `below`,
+    bottomSeparator: `standard`,
+    valueSuffix: `%`,
+    resetValue: _,
+  });
+}
+function _(_) {
+  let _ = _(_) ?? {},
+    [_, _] = _(
+      _.env_brightness_construct_theater?.value,
+      (_) =>
+        _.SteamVR.SetHMDSettings({
+          env_brightness_construct_theater: _,
+        }),
+      _,
+    ),
+    [_, _] = _(
+      _.env_brightness_construct_nominal?.value,
+      (_) =>
+        _.SteamVR.SetHMDSettings({
+          env_brightness_construct_nominal: _,
+        }),
+      _,
+    );
+  if (
+    _.env_theater_active == null ||
+    _.env_brightness_construct_nominal?.value == null ||
+    _.env_brightness_construct_theater?.value == null
+  )
+    return null;
+  let _ = {
+      min: -1,
+      max: 1,
+      ...(_.env_theater_active
+        ? _.env_brightness_construct_theater
+        : _.env_brightness_construct_nominal),
+    },
+    _ = (_) => (Number.isFinite(_) ? _(_, _.min, _.max, 0, 1) : _),
+    _ = (_) => (Number.isFinite(_) ? _(_, 0, 1, _.min, _.max) : _),
+    _ = _.env_theater_active
+      ? _(`#Settings_Display_VR_TheaterBrightness`)
+      : _(`#Settings_Display_VR_EnvironmentBrightness`);
+  return (0, _.jsx)(_, {
+    feature: 0,
+    label: _.iconOnly ? null : _,
+    "aria-label": _,
+    icon: (0, _.jsx)(_, {}),
+    value: _(_.env_theater_active ? _ : _),
+    onChange: (_) => {
+      let _ = _(_);
+      _.env_theater_active ? _(_) : _(_);
+    },
+    min: 0,
+    max: 1,
+    clampMin: 0,
+    clampMax: 1,
+    step: 0,
+    stepSound: !1,
+    childrenContainerWidth: `max`,
+    layout: `below`,
+    bottomSeparator: `standard`,
+    resetValue: _(_.default),
+  });
+}
+function _(_) {
+  let _ = _(),
+    _ = _(),
+    [_, _] = _(`steamos_manual_gpu_clock_enabled`),
+    _ = _();
+  _ && (_ = !1);
+  let [_, _] = _(_, (_) => _(_), _);
+  return _
+    ? (0, _.jsx)(_, {
+        feature: 7,
+        label: _(`#QuickAccess_Tab_Perf_GPUClockControl`),
+        explainer: _(`#QuickAccess_Tab_Perf_GPUClockManual_Explainer`),
+        icon: (0, _.jsx)(_, {}),
+        checked: _,
+        onChange: _,
+        bottomSeparator: _.visible ? `none` : null,
+        disabled: _,
+      })
+    : null;
+}
+function _(_) {
+  let _ = _(),
+    _ = _();
+  return (
+    _ && (_.visible = !1),
+    (0, _.jsx)(_, {
+      setting: `steamos_manual_gpu_clock_hz`,
+      info: _,
+      showValue: !0,
+      valueSuffix: _(`#QuickAccess_Tab_Perf_GPUClockUnits`),
+      step: 100,
+      showBookendLabels: !0,
+      nDebounceMs: 200,
+      disabled: _,
+    })
+  );
+}
+function _(_) {
+  let _ = _(_) ?? {},
+    _ = _(),
+    _ = _(),
+    [_] = _(`gamescope_enable_app_target_framerate`),
+    [_, _] = _(`gamescope_app_target_framerate`),
+    [_] = _(`gamescope_disable_framelimit`),
+    _ = _(),
+    _ = _();
+  _ && ((_ = !1), (_ = _.gamescope_framerate_limit));
+  let [_, _] = _(_, (_) => _(_), _);
+  return !_ || !_ || _ == null || _
+    ? null
+    : (0, _.jsx)(_, {
+        feature: 7,
+        label: _(`#QuickAccess_Tab_Perf_AppRefreshRate`),
+        explainer: _(
+          _
+            ? `#QuickAccess_Tab_Perf_AppRefreshRate_Restricted_Body`
+            : `#QuickAccess_Tab_Perf_AppRefreshRate_Explainer`,
+        ),
+        explainerTitle: _
+          ? _(`#QuickAccess_Tab_Perf_AppRefreshRate_Restricted_Title`)
+          : (0, _.jsx)(_.Fragment, {}),
+        value: _,
+        onChange: _,
+        showValue: !0,
+        rValues: _,
+        showBookendLabels: !0,
+        disabled: _ || _ || _,
+      });
+}
+function _(_) {
+  let _ = _(),
+    [_] = _(`gamescope_enable_app_target_framerate`),
+    [_, _] = _(`gamescope_disable_framelimit`),
+    _ = _();
+  _ && (_ = !1);
+  let [_, _] = _(_, (_) => _(_), _);
+  return !_ || !_
+    ? null
+    : (0, _.jsx)(_, {
+        feature: 7,
+        icon: (0, _.jsx)(_, {}),
+        label: _(`#QuickAccess_Tab_Perf_DisableFrameLimit`),
+        checked: _,
+        onChange: _,
+        explainer: _(`#QuickAccess_Tab_Perf_DisableFrameLimit_Explainer`),
+        disabled: _,
+      });
+}
+function _(_) {
+  let _ = _(_) ?? {},
+    _ = _?.display_refresh_rate_value,
+    _ = Math.round(_),
+    _ = _?.display_refresh_rates_available?.map((_) => Math.round(_)) ?? [],
+    _ = _(),
+    [_, _] = _(
+      _,
+      (_) =>
+        _.SteamVR.SetHMDSettings({
+          refresh_rate_value: _,
+        }),
+      _,
+    );
+  return _ == null
+    ? null
+    : (0, _.jsx)(_, {
+        feature: 0,
+        showValue: !0,
+        showBookendLabels: !0,
+        label: _(`#QuickAccess_Tab_Perf_RefreshRate`),
+        explainer: _(`#QuickAccess_Tab_Perf_RefreshRate_Explainer`),
+        rValues: _,
+        value: _,
+        onChangeComplete: _,
+        disabled: _,
+      });
+}
+function _(_) {
+  let _ = _(_) ?? {},
+    _ = _?.supersample_manual_override,
+    _ = _?.supersample_scale_min,
+    _ = _?.supersample_scale_max,
+    _ = _?.supersample_scale_step,
+    _ = _?.supersample_scale_value,
+    _ = _?.supersample_effective_resolution,
+    _ = _(),
+    [_, _] = _(
+      _,
+      (_) =>
+        _.SteamVR.SetHMDSettings({
+          supersample_scale_value: _,
+        }),
+      _,
+    );
+  if (_ == null) return null;
+  let _ = null;
+  return (
+    _ !== void 0 &&
+      (_ = _(
+        `#QuickAccess_Tab_Perf_VRSupersampleScale_WidthByHeight`,
+        _[0],
+        _[1],
+      )),
+    (0, _.jsxs)(_.Fragment, {
+      children: [
+        (0, _.jsx)(_, {
+          feature: 0,
+          label: _(`#QuickAccess_Tab_Perf_VRSupersampleManualOverride`),
+          explainer: _(
+            `#QuickAccess_Tab_Perf_VRSupersampleManualOverride_Explainer`,
+          ),
+          checked: _,
+          onChange: (_) =>
+            _.SteamVR.SetHMDSettings({
+              supersample_manual_override: _,
+            }),
+          disabled: _,
+        }),
+        _ &&
+          (0, _.jsx)(_, {
+            feature: 0,
+            showValue: !0,
+            min: _,
+            max: _,
+            step: _,
+            explainer: _(`#QuickAccess_Tab_Perf_VRSupersampleScale_Explainer`),
+            value: _,
+            renderValue: (_) => (_ === null ? _.toFixed(2) : _),
+            onChange: _,
+            disabled: _,
+          }),
+      ],
+    })
+  );
+}
+function _(_) {
+  let _ = (_(_) ?? {})?.motion_smoothing_value;
+  return _ == null
+    ? null
+    : (0, _.jsx)(_, {
+        feature: 0,
+        label: _(`#QuickAccess_Tab_Perf_VRMotionSmoothing`),
+        explainer: _(`#QuickAccess_Tab_Perf_VRMotionSmoothing_Explainer`),
+        checked: _,
+        onChange: (_) =>
+          _.SteamVR.SetHMDSettings({
+            motion_smoothing: _,
+          }),
+      });
+}
+function _(_) {
+  let _ = (_(_) ?? {})?.perf_graph_in_hmd_value;
+  return _ == null
+    ? null
+    : (0, _.jsx)(_, {
+        feature: 0,
+        label: _(`#QuickAccess_Tab_Perf_PerfOverlayOverVR`),
+        checked: _,
+        onChange: (_) =>
+          _.SteamVR.SetHMDSettings({
+            perf_graph_in_hmd: _,
+          }),
+      });
+}
+function _(_) {
+  let _ = (_(_) ?? {})?.record_vr_stats_value,
+    [_] = _();
+  return (!_ && !_) || _ == null
+    ? null
+    : (0, _.jsx)(_, {
+        feature: 0,
+        label: _(`#QuickAccess_Tab_Perf_PerfRecordVRStats`),
+        checked: _,
+        onChange: (_) =>
+          _.SteamVR.SetHMDSettings({
+            record_vr_stats: _,
+          }),
+      });
+}
+function _(_) {
+  let _ = (_(_) ?? {})?.record_tracking_value,
+    [_] = _();
+  return (!_ && !_) || _ == null
+    ? null
+    : (0, _.jsx)(_, {
+        feature: 0,
+        label: _(`#QuickAccess_Tab_Perf_PerfRecordTracking`),
+        checked: _,
+        onChange: (_) =>
+          _.SteamVR.SetHMDSettings({
+            record_tracking: _,
+          }),
+      });
+}
+var _ = 1e3;
+function _(_) {
+  let _ = _(),
+    [_, _, _, _] = _(),
+    [_, _] = _(_, _, _),
+    _ = _();
+  return _
+    ? (0, _.jsx)(_, {
+        feature: 0,
+        label: _.iconOnly ? null : _(`#Settings_Display_Brightness`),
+        "aria-label": _(`#Settings_Display_Brightness`),
+        icon: (0, _.jsx)(_, {}),
+        disabled: _,
+        value: _,
+        onChange: _,
+        min: 0,
+        max: 1,
+        step: 0,
+        resetValue: _ ? _ : void 0,
+        resetValueAppearance: {
+          trackForegroundColor: `#b0deff`,
+          side: `right`,
+        },
+      })
+    : null;
+}
+function _() {
+  let _ = _(`#Settings_Display_AdaptiveBrightness`),
+    [_, _] = _();
+  return (0, _.jsx)(_, {
+    feature: 7,
+    disabled: !_,
+    label: _,
+    checked: _ && _,
+    onChange: _.Get().SetDisplayAdaptiveBrightnessEnabled,
+  });
+}
+var _ = -1,
+  _ = 0;
+function _(_) {
+  return _ == _
+    ? _(`#Settings_System_IdleDisabled`)
+    : _ == _
+      ? _(`#Settings_System_IdleCustom`)
+      : _(_, {
+          eSuffix: _.None,
+          bHighGranularity: !0,
+        });
+}
+function _(_) {
+  let _ = [];
+  return (
+    _.sort((_, _) => _ - _),
+    _.unshift(_),
+    _(!0).DEV_MODE && _.push(_),
+    Array.from(new Set(_)).forEach((_) => {
+      _.push({
+        data: _,
+        label: _(_),
+      });
+    }),
+    _
+  );
+}
+function _(_) {
+  return _([60, 300, 900, 1800, 3600, _]);
+}
+function _(_) {
+  let { fnSetSeconds: _, closeModal: _ } = _,
+    [_, _] = _.useState(),
+    _ = !isNaN(_) && _ > 5,
+    _ = _.useCallback(() => {
+      (_ && _(_), _ && _());
+    }, [_, _, _, _]),
+    _ = _.useCallback((_) => {
+      _(Number(_.target.value));
+    }, []);
+  return (0, _.jsx)(_, {
+    title: _(`#Settings_System_IdleCustom_EnterDuration`),
+    onCommitResult: _,
+    disableCommit: !_,
+    onCancel: _,
+    children: (0, _.jsx)(_, {
+      onChange: _,
+      placeholder: _(`#Settings_System_IdleCustom_Seconds`),
+    }),
+  });
+}
+function _(_, _, _) {
+  _ == _
+    ? _(
+        (0, _.jsx)(_, {
+          fnSetSeconds: _,
+        }),
+        _(_),
+      )
+    : _(_);
+}
+function _(_) {
+  let [_, _] = _(_.bOnAC),
+    _ = Math.round(_),
+    _ = _(_);
+  return (0, _.jsx)(_, {
+    feature: 7,
+    label: _(`#Settings_System_Idle_Dim_Label`),
+    selectedOption: _,
+    onChange: (_, _, _) => _(_.data, _, _),
+    rgOptions: _,
+    controlled: !0,
+  });
+}
+function _(_) {
+  let { location: _ } = _,
+    [_, _] = _(
+      _ == `powersettings_battery`
+        ? `system_idle_screensaver_battery_sec`
+        : `system_idle_screensaver_ac_sec`,
+    ),
+    _ = _(
+      _ == `customizationsettings`
+        ? `#Settings_Customization_Screensaver_Idle`
+        : `#Settings_System_Idle_Screensaver_Label`,
+    ),
+    _ = _(_);
+  return (0, _.jsx)(_, {
+    feature: 7,
+    label: _,
+    selectedOption: _,
+    rgOptions: _,
+    onChange: (_, _, _) => _(_.data, _, _),
+    controlled: !0,
+  });
+}
+function _(_) {
+  let { bOnAC: _ } = _,
+    _ = _(`#Settings_System_Idle_Sleep_Label`),
+    [_, _] = _(
+      _ ? `system_idle_suspend_ac_sec` : `system_idle_suspend_battery_sec`,
+    ),
+    _ = _(_);
+  return (0, _.jsx)(_, {
+    feature: 7,
+    label: _,
+    selectedOption: _,
+    rgOptions: _,
+    onChange: (_, _, _) => _(_.data, _, _),
+    controlled: !0,
+  });
+}
+function _(_) {
+  return _()
+    ? (0, _.jsx)(_, {
+        feature: 7,
+        setting: `system_enable_low_power_downloads`,
+        label: _(`#Settings_LowPowerDownloads_Enable`),
+        description: _(`#Settings_LowPowerDownloads_Details`),
+      })
+    : null;
+}
+function _(_) {
+  let _ = _(),
+    _ = _();
+  return !_ || !_.bHasBattery
+    ? null
+    : (0, _.jsx)(_, {
+        feature: 7,
+        setting: `system_allow_battery_low_power_downloads`,
+        label: _(`#Settings_LowPowerDownloads_AllowBattery`),
+        description: _(`#Settings_LowPowerDownloads_AllowBatteryDetails`),
+      });
+}
+function _() {
+  let _ = _();
+  return _()
+    ? _
+      ? (0, _.jsx)(_, {
+          feature: 7,
+          label: _(`#Settings_Developer_WifiPowersave`),
+          description: _(`#Settings_Developer_WifiPowersave_Playtime_Desc`),
+          checked: !0,
+          disabled: !0,
+        })
+      : (0, _.jsx)(_, {
+          feature: 7,
+          setting: `steamos_wifi_power_management_enabled`,
+          label: _(`#Settings_Developer_WifiPowersave`),
+          description: _(`#Settings_Developer_WifiPowersave_Desc`),
+        })
+    : null;
+}
+function _(_) {
+  let _ = _(),
+    _ = _.bForceFormat ?? !1,
+    _ = _.strLabel ?? _(`#Settings_System_FormatSD_Label`),
+    _ = _();
+  return (0, _.jsx)(_.Fragment, {
+    children: (0, _.jsx)(_, {
+      feature: 7,
+      label: _,
+      onClick: () => _.Settings(`Storage`),
+      disabled: !_ && !_,
+      bottomSeparator: _.bottomSeparator,
+      children: _(`#Settings_System_FormatSD_Btn_Format`),
+    }),
+  });
+}
+function _(_) {
+  let [_, _, _] = _();
+  return _
+    ? (0, _.jsx)(_, {
+        label: _(`#Settings_System_FanControlToggle`),
+        checked: _,
+        onChange: _,
+      })
+    : null;
+}
+function _() {
+  switch (_()) {
+    case 544:
+    case _:
+    case 546:
+      return null;
+  }
+  return (0, _.jsx)(_, {
+    feature: 7,
+    setting: `steam_cef_gpu_blocklist_disabled`,
+    label: _(`#Settings_CEFDisableGPUBlocklist`),
+    bRequiresRestart: !0,
+  });
+}
 function _(_) {
   switch (_.state) {
     case _.Failed:
@@ -242210,7 +243767,12 @@ function _(_) {
         }),
       (0, _.jsxs)(_, {
         label: _(`#Settings_Internet_Advanced_Settings`),
-        children: [(0, _.jsx)(_, {}), (0, _.jsx)(_, {}), (0, _.jsx)(_, {})],
+        children: [
+          (0, _.jsx)(_, {}),
+          (0, _.jsx)(_, {}),
+          (0, _.jsx)(_, {}),
+          (0, _.jsx)(_, {}),
+        ],
       }),
     ],
   });
@@ -243389,6 +244951,7 @@ var _ = `40px`,
   _ = `yJivaitEoNM-`,
   _ = `_2MwpEnB55QY-`,
   _ = `mMmok87KCa4-`,
+  _ = `yEJ7yUQeltA-`,
   _ = `hoQnXMPGbh4-`,
   _ = `sD1uSCwgl3U-`,
   _ = `e2fA8e3pGT0-`,
@@ -243502,47 +245065,40 @@ function _(_) {
       (_.closeModal && _.closeModal(), _ && _());
     },
     [_, _] = _.useState(0),
-    [_, _] = _.useState(null),
-    _ = _.useCallback(
+    _ = _(`#CloudConflict_KeepLocal_Description`),
+    _ = _(`#CloudConflict_KeepRemote_Description`);
+  _ &&
+    (_
+      ? ((_ = _(
+          `#CloudConflict_RemoteHost_ControllerConfigs_KeepLocal_Description`,
+          _.strMachineName,
+        )),
+        (_ = _(
+          `#CloudConflict_RemoteHost_ControllerConfigs_KeepRemote_Description`,
+          _.strMachineName,
+        )))
+      : ((_ = _(
+          `#CloudConflict_RemoteHost_KeepLocal_Description`,
+          _.strMachineName,
+        )),
+        (_ = _(
+          `#CloudConflict_RemoteHost_KeepRemote_Description`,
+          _.strMachineName,
+        ))));
+  let _ = _.useCallback(
       (_) => {
         switch (_) {
           case 0:
           default:
             break;
           case 1:
-            (_(_),
-              _(
-                (0, _.jsx)(`div`, {
-                  className: _,
-                  children: _
-                    ? _(
-                        _
-                          ? `#CloudConflict_RemoteHost_ControllerConfigs_KeepLocal_Description`
-                          : `#CloudConflict_RemoteHost_KeepLocal_Description`,
-                        _.strMachineName,
-                      )
-                    : _(`#CloudConflict_KeepLocal_Description`),
-                }),
-              ));
+            _(_);
             break;
           case 2:
-            (_(_),
-              _(
-                (0, _.jsx)(`div`, {
-                  className: _,
-                  children: _
-                    ? _(
-                        _
-                          ? `#CloudConflict_RemoteHost_ControllerConfigs_KeepRemote_Description`
-                          : `#CloudConflict_RemoteHost_KeepRemote_Description`,
-                        _.strMachineName,
-                      )
-                    : _(`#CloudConflict_KeepRemote_Description`),
-                }),
-              ));
+            _(_);
         }
       },
-      [1, 2, 0, _, _],
+      [1, 2, 0],
     ),
     _ = (_) => {
       switch (_) {
@@ -243644,7 +245200,19 @@ function _(_) {
             }),
           ],
         }),
-        _,
+        (0, _.jsxs)(`div`, {
+          className: _,
+          children: [
+            (0, _.jsx)(`div`, {
+              className: _(_, _ !== 2 && `hx458K-mGlY-`),
+              children: _,
+            }),
+            (0, _.jsx)(`div`, {
+              className: _(_, _ !== 1 && `hx458K-mGlY-`),
+              children: _,
+            }),
+          ],
+        }),
       ],
     })),
       (_ = (0, _.jsx)(_, {
@@ -244685,116 +246253,6 @@ function _(_) {
         }),
       ],
     }),
-  });
-}
-function _(_) {
-  let { title: _, onResult: _, children: _, ..._ } = _,
-    _ = _();
-  return (0, _.jsx)(_, {
-    onClick: () =>
-      _(
-        _.cloneElement(_, {
-          onResult: _,
-        }),
-        _.ownerWindow ?? window,
-      ),
-    ..._,
-    children: _,
-  });
-}
-function _(_) {
-  let _ = _();
-  return (0, _.jsx)(_, {
-    onSelected: () =>
-      _(
-        _.cloneElement(_.children, {
-          onResult: _.onResult,
-        }),
-        _.ownerWindow ?? window,
-      ),
-    children: _.title,
-  });
-}
-function _(_) {
-  let {
-      className: _,
-      title: _,
-      description: _,
-      closeModal: _,
-      disableCommit: _,
-      onCommitResult: _,
-      onCancel: _,
-      onCustomOK: _,
-      bAlertDialog: _,
-      children: _,
-    } = _,
-    _ = () => {
-      (_ && _(), _ && _());
-    },
-    _ = () => {
-      _ || (_ && _(), _ && _());
-    },
-    _ = _.useId();
-  return (0, _.jsxs)(_, {
-    title: _,
-    "aria-describedby": _,
-    className: _,
-    onOK: _ ?? _,
-    onCancel: _,
-    children: [
-      _ != null &&
-        (0, _.jsx)(_, {
-          _: _,
-          children: _,
-        }),
-      _,
-      (0, _.jsx)(_, {
-        children: _
-          ? (0, _.jsxs)(_, {
-              onClick: _,
-              children: [` `, _(`#Button_Cancel`), ` `],
-            })
-          : (0, _.jsx)(_, {
-              bOKDisabled: _,
-              onCancel: _,
-            }),
-      }),
-    ],
-  });
-}
-function _(_) {
-  let {
-      onResult: _,
-      isValid: _,
-      inputOptions: _,
-      strInitialValue: _,
-      children: _,
-      ..._
-    } = _,
-    [_, _] = _.useState(_ ?? ``),
-    _ = _ ? _(_) : _?.length > 0,
-    _ = (_) => {
-      _(_.target.value);
-    },
-    _ =
-      _ == null
-        ? void 0
-        : () => {
-            _ && _ && _(_);
-          };
-  return (0, _.jsxs)(_, {
-    ..._,
-    disableCommit: !_,
-    onCommitResult: _,
-    children: [
-      (0, _.jsx)(_, {
-        autoFocus: !0,
-        defaultValue: _,
-        onChange: _,
-        ..._,
-      }),
-      _,
-    ],
   });
 }
 var _ = `daE2MxRISDQ-`,
@@ -264616,7 +266074,7 @@ var _ = `HIIVdo0wJis-`,
     constructor(_ = null) {
       (super(),
         _.prototype.update_time || _(_._()),
-        _.Message.initialize(this, _, 0, -1, [2, 3], null));
+        _.Message.initialize(this, _, 0, -1, [2, 3, 4], null));
     }
     static sm_m;
     static sm_mbf;
@@ -264638,6 +266096,14 @@ var _ = `HIIVdo0wJis-`,
             },
             private_items: {
               _: 3,
+              _: !0,
+              _: !0,
+              _: _.readFixed64String,
+              pbr: _.readPackedFixed64String,
+              _: _.writeRepeatedFixed64String,
+            },
+            banned_items: {
+              _: 4,
               _: !0,
               _: !0,
               _: _.readFixed64String,
@@ -269102,7 +270568,7 @@ var _ = `HIIVdo0wJis-`,
     constructor(_ = null) {
       (super(),
         _.prototype.update_time || _(_._()),
-        _.Message.initialize(this, _, 0, -1, [2], null));
+        _.Message.initialize(this, _, 0, -1, [2, 3], null));
     }
     static sm_m;
     static sm_mbf;
@@ -269121,6 +270587,14 @@ var _ = `HIIVdo0wJis-`,
               _: _,
               _: !0,
               _: !0,
+            },
+            banned_items: {
+              _: 3,
+              _: !0,
+              _: !0,
+              _: _.readFixed64String,
+              pbr: _.readPackedFixed64String,
+              _: _.writeRepeatedFixed64String,
             },
           },
         }),
@@ -318848,7 +320322,7 @@ var _ = `Rt1W3uXgXFk-`,
   _ = _.lazy(() =>
     _(
       () =>
-        import(`./chunk~486e25f986.js?contenthash=CUswI6b3`).then((_) => ({
+        import(`./chunk~486e25f986.js?contenthash=ABMjtUMV`).then((_) => ({
           default: _.AwardIconList,
         })),
       __vite__mapDeps([71, 1, 2, 6, 18, 4, 5, 7, 8, 3, 9, 12, 19, 72]),
@@ -325119,163 +326593,6 @@ function _(_) {
     .filter((_) => typeof _ == `number`)
     .map((_) => _);
 }
-function _(_, _) {
-  let [_, _] = (0, _.useState)(_);
-  return [
-    _,
-    _(_, {
-      nTimeoutMS: _,
-      nTimeoutExtensionMS: _,
-      nMaxTimeoutExtensions: 1 / 0,
-    }),
-    _,
-  ];
-}
-function _(_, _ = {}) {
-  let {
-      nTimeoutMS: _ = 350,
-      nTimeoutExtensionMS: _ = 125,
-      nMaxTimeoutExtensions: _ = 3,
-    } = _,
-    [_, _] = _.useState(_),
-    _ = _.useRef(void 0);
-  return (
-    _.useEffect(() => {
-      let _ = performance.now();
-      _.current
-        ? _ - _.current.tsLastChange < _ * _ &&
-          (_.current.tsScheduledTimeout = Math.max(
-            performance.now() + _,
-            _.current.tsScheduledTimeout,
-          ))
-        : (_.current = {
-            tsLastChange: _,
-            tsScheduledTimeout: performance.now() + _,
-          });
-      let _ = _.current.tsScheduledTimeout - performance.now(),
-        _ = window.setTimeout(() => {
-          ((_.current = void 0), _(_));
-        }, _);
-      return () => window.clearTimeout(_);
-    }, [_, _, _, _]),
-    _
-  );
-}
-function _(_) {
-  let { feature: _, disabled: _, ..._ } = _,
-    _ = _(_),
-    _ = _ !== 0,
-    _ = _();
-  return (0, _.jsx)(_, {
-    onActivate: _ && !_ ? () => _(_, _) : void 0,
-    ..._,
-    disabled: _ || _,
-  });
-}
-function _(_) {
-  let { feature: _, disabled: _, ..._ } = _,
-    _ = _(_),
-    _ = _ !== 0,
-    _ = _();
-  return (0, _.jsx)(_, {
-    onActivate: _ && !_ ? () => _(_, _) : void 0,
-    ..._,
-    disabled: _ || _,
-  });
-}
-function _(_) {
-  let {
-      setting: _,
-      onChange: _,
-      onChangeComplete: _,
-      visible: _ = !0,
-      nDebounceMs: _,
-      disjointed: _,
-      feature: _,
-      ..._
-    } = _,
-    [_, _] = _(_),
-    _ = _ > 0,
-    [_, _, _] = _(_, _),
-    [_, _] = _(_, _),
-    [_, _] = _ || _ ? [_, _] : [_, _],
-    _ = _.useCallback(
-      (_, _) => {
-        (_(_), _ && _(_, _));
-      },
-      [_, _],
-    ),
-    _ = _.useCallback(
-      (_, _) => {
-        (_(_), _(_), _ && _(_, _));
-      },
-      [_, _, _],
-    );
-  return (
-    _.useEffect(() => {
-      _ && _ != _ && _(_);
-    }, [_]),
-    _
-      ? (0, _.jsx)(_, {
-          feature: _,
-          value: _,
-          onChange: _,
-          onChangeComplete: _,
-          ..._,
-        })
-      : null
-  );
-}
-function _(_) {
-  let { info: _, ..._ } = _;
-  return (0, _.jsx)(_, {
-    visible: _.visible,
-    min: _.min,
-    max: _.max,
-    resetValue: _.resetValue,
-    ..._,
-  });
-}
-function _(_) {
-  let {
-      setting: _,
-      onChange: _,
-      onChangeComplete: _,
-      visible: _ = !0,
-      nDebounceMs: _,
-      feature: _,
-      valueDisabled: _ = null,
-      ..._
-    } = _,
-    [_, _] = _(_),
-    _ = _ > 0,
-    [_, _, _] = _(_, _),
-    [_, _] = _(_, _),
-    [_, _] = _ ? [_, _] : [_, _],
-    _ = _.useCallback(
-      (_, _) => {
-        (_(_), _ && _(_, _));
-      },
-      [_, _],
-    ),
-    _ = _.useCallback(
-      (_, _) => {
-        (_(_), _(_), _ && _(_, _));
-      },
-      [_, _, _],
-    );
-  _.useEffect(() => {
-    _ && _ != _ && _(_);
-  }, [_]);
-  let _ = _.disabled && _ != null ? _ : _;
-  return (0, _.jsx)(_, {
-    feature: _,
-    value: _,
-    onChange: _,
-    onChangeComplete: _,
-    ..._,
-  });
-}
 function _(_) {
   let { setting: _, onChange: _, onBlur: _, ..._ } = _,
     [_, _] = _(_),
@@ -331032,308 +332349,7 @@ var _ = _(function (_) {
       }),
     });
   }),
-  _ = `_7cVEhwjP-QQ-`,
-  _ = `SteamOSService`,
-  _ = `State`;
-function _() {
-  return [_, _, `Manager`];
-}
-function _() {
-  return [_, _, `Telemetry`];
-}
-var _ = class {
-  async Init() {
-    (_.RegisterForNotifyStateChanged(this.OnStateChanged),
-      _.RegisterForNotifyStateChanged(this.OnTelemetryStateChanged));
-  }
-  OnStateChanged(_) {
-    return (
-      _.invalidateQueries({
-        queryKey: _(),
-      }),
-      1
-    );
-  }
-  OnTelemetryStateChanged(_) {
-    return (
-      _.invalidateQueries({
-        queryKey: _(),
-      }),
-      1
-    );
-  }
-  async RefreshScreenReaderAutoLocale() {
-    let _ = await _.GetState({});
-    return _.BSuccess()
-      ? (_.Body().toObject()?.state?.is_screen_reader_supported &&
-          (await _.RefreshScreenReaderAutoLocale({})),
-        !0)
-      : !1;
-  }
-};
-(_([_], _.prototype, `OnStateChanged`, null),
-  _([_], _.prototype, `OnTelemetryStateChanged`, null));
-function _(_) {
-  let _ = _.useCallback(async () => {
-    let _ = await _.GetState({});
-    if (!_.BSuccess()) throw Error(`Failed to fetch steamos manager state`);
-    return _.Body().toObject().state;
-  }, []);
-  return _({
-    queryKey: _(),
-    queryFn: _,
-    staleTime: 1 / 0,
-    select: _,
-  });
-}
-function _() {
-  let _ = _((_) => _.is_service_available ?? !1);
-  return _.isSuccess && _.data;
-}
-function _() {
-  let _ = _((_) => _.is_mandatory_update_available ?? !1);
-  return _.isSuccess && _.data;
-}
-function _() {
-  let _ = _((_) => _.is_status_led_control_available ?? !1);
-  return _.isSuccess && _.data;
-}
-function _() {
-  let _ = _((_) => _.factory_reset_state);
-  return _.isSuccess ? _.data : null;
-}
-function _() {
-  let _ = _((_) => _.is_tdp_limit_available ?? !1);
-  return _.isSuccess && _.data;
-}
-function _() {
-  let _ = _(),
-    [_] = _(`steamos_tdp_limit_enabled`),
-    _ = _((_) => ({
-      visible: _ && _,
-      min: _.tdp_limit_min,
-      max: _.tdp_limit_max,
-    }));
-  return _.isSuccess
-    ? _.data
-    : {
-        visible: !1,
-      };
-}
-function _() {
-  let _ = _((_) => _.is_charge_limit_available ?? !1);
-  return _.isSuccess && _.data;
-}
-function _() {
-  let _ = _(),
-    [_] = _(`steamos_charge_limit_enabled`),
-    [_] = _(`steamos_charge_limit_devmode`),
-    _ = _((_) => {
-      let _ = Math.max(50, _.charge_limit_min),
-        _ = _.charge_limit_min;
-      return {
-        visible: _ && _,
-        min: _ ? _ : _,
-        max: _.charge_limit_max,
-        resetValue: _.charge_limit_default,
-      };
-    });
-  return _.isSuccess
-    ? _.data
-    : {
-        visible: !1,
-      };
-}
-function _() {
-  let _ = _((_) => _.is_manual_gpu_clock_available ?? !1);
-  return _.isSuccess && _.data;
-}
-function _() {
-  let _ = _(),
-    [_] = _(`steamos_manual_gpu_clock_enabled`),
-    _ = _((_) => ({
-      visible: _ && _,
-      min: _.manual_gpu_clock_min,
-      max: _.manual_gpu_clock_max,
-    }));
-  return _.isSuccess
-    ? _.data
-    : {
-        visible: !1,
-      };
-}
-function _() {
-  let _ = _((_) => _.is_extended_cec_available ?? !1);
-  return _.isSuccess && _.data;
-}
-function _() {
-  let _ = _((_) => _.is_extended_cec_wake_device_supported ?? !1);
-  return _.isSuccess && _.data;
-}
-function _() {
-  let _ = _((_) => _.is_wifi_debug_supported ?? !1);
-  return _.isSuccess && _.data;
-}
-function _() {
-  let _ = _((_) => _.is_wifi_force_wpa_supplicant_supported ?? !1);
-  return _.isSuccess && _.data;
-}
-function _() {
-  let _ = _((_) => _.is_wifi_driver_reload_available ?? !1);
-  return _.isSuccess && _.data;
-}
-function _() {
-  let _ = _((_) => _.is_wifi_debug_force_disabled ?? !1);
-  return _.isSuccess && _.data;
-}
-function _() {
-  let _ = _((_) => _.is_screen_reader_supported ?? !1);
-  return _.isSuccess && _.data;
-}
-function _() {
-  let _ = _((_) => _.is_vrs_available ?? !1);
-  return _.isSuccess && _.data;
-}
-function _() {
-  let _ = _((_) => _.is_system_tracing_available ?? !1);
-  return _.isSuccess && _.data;
-}
-function _() {
-  let _ = _((_) => _.is_password_change_supported ?? !1);
-  return _.isSuccess && _.data;
-}
-function _() {
-  let _ = _((_) => {
-    let _ = _?.platform_performance_profiles_available?.map((_) => ({
-      data: _,
-      label: _,
-    }));
-    return {
-      bAvailable: _.platform_performance_profiles_available.length > 0,
-      rgOptions: _,
-      strDefaultValue: _.platform_performance_profile_default,
-    };
-  });
-  return !_.isSuccess || _.data == null
-    ? {
-        bAvailable: !1,
-      }
-    : _.data;
-}
-function _() {
-  let _ = _((_) => {
-    let _ = ``;
-    _.screen_reader_locale_default &&
-      (_ = _(
-        `#Settings_ScreenReader_Locale_` + _.screen_reader_locale_default,
-      ));
-    let _ = _?.screen_reader_locales_available?.map((_) => ({
-      data: _,
-      label: _(`#Settings_ScreenReader_Locale_` + _, _),
-    }));
-    _.sort((_, _) => _.label.localeCompare(_.label));
-    let _ = _.findIndex((_) => _.data == `auto`);
-    return (
-      _.unshift(_.splice(_, 1)[0]),
-      {
-        bAvailable: _.screen_reader_locales_available?.length > 0,
-        rgOptions: _,
-        strDefaultValue: _.screen_reader_locale_default,
-      }
-    );
-  });
-  return !_.isSuccess || _.data == null
-    ? {
-        bAvailable: !1,
-      }
-    : _.data;
-}
-function _(_) {
-  let _ = _.useCallback(async () => {
-    let _ = await _.GetState({});
-    if (!_.BSuccess()) throw Error(`Failed to fetch steamos telemetry state`);
-    return _.Body().toObject().state;
-  }, []);
-  return _({
-    queryKey: _(),
-    queryFn: _,
-    staleTime: 1 / 0,
-    select: _,
-  });
-}
-function _() {
-  let _ = _((_) => _.is_available);
-  return _.isSuccess && _.data;
-}
-function _() {
-  let _ = _((_) => ({
-    bAvailable: _.is_available,
-    bEnabled: _.is_enabled,
-  }));
-  return _.isSuccess
-    ? {
-        bAvailable: _.data?.bAvailable ?? !1,
-        bEnabled: _.data?.bEnabled ?? !1,
-        setEnabled: (_) =>
-          _.SetEnabled({
-            enabled: _,
-          }),
-      }
-    : {
-        bAvailable: !1,
-      };
-}
-function _(_) {
-  let _ = _((_) => _.plugins?.find((_) => _.etype == _));
-  return _.isSuccess && _.data;
-}
-function _(_) {
-  let _ = _(_),
-    _ = _.useCallback(
-      (_) => {
-        _.SetPluginEnabled({
-          etype: _,
-          enabled: _,
-        });
-      },
-      [_],
-    );
-  return {
-    bAvailable: _?.is_available ?? !1,
-    bEnabled: _?.is_enabled ?? !1,
-    setEnabled: _,
-  };
-}
-function _() {
-  let _ = _((_) => ({
-    sessions: _.desktop_sessions_available,
-    default: _.desktop_session_default,
-  }));
-  return !_.isSuccess || _.data == null
-    ? {
-        sessions: [],
-        default: null,
-      }
-    : _.data;
-}
-function _() {
-  return [
-    _((_) => ({
-      bSupported: _.is_session_management_supported,
-      bIsDesktopDefault: _.is_desktop_default_login_mode,
-    })),
-    _.useCallback((_) => {
-      _.SetDesktopAsDefaultLoginMode({
-        is_desktop_default: _,
-      });
-    }, []),
-  ];
-}
-function _() {
-  let _ = _((_) => _.is_ec_logging_available ?? !1);
-  return _.isSuccess && _.data;
-}
-var _ = new _();
+  _ = `_7cVEhwjP-QQ-`;
 function _() {
   return !_().bEnabled;
 }
@@ -331833,465 +332849,6 @@ function _(_) {
         onChange: _,
       });
 }
-var _ = class _ {
-  static s_Singleton = null;
-  static Get() {
-    return (
-      _.s_Singleton ??
-        ((_.s_Singleton = new _()), (window.SystemStoragStore = _.s_Singleton)),
-      _.s_Singleton
-    );
-  }
-  m_msgSettings = {};
-  m_bAirplaneMode = _(!1);
-  m_flDisplayBrightness = _(1);
-  m_bNightModeAdvancedView = _(!1);
-  get msgSettings() {
-    return this.m_msgSettings;
-  }
-  constructor() {
-    (_(this),
-      SteamClient.System &&
-        (SteamClient.System.RegisterForSettingsChanges(this.OnSettingsChanged),
-        SteamClient.System.RegisterForAirplaneModeChanges(
-          this.OnAirplaneModeChanged,
-        ),
-        SteamClient.System.Display.RegisterForBrightnessChanges(
-          this.OnDisplayBrightnessChanged,
-        )));
-  }
-  OnSettingsChanged(_) {
-    let _ = _.deserializeBinary(_).toObject();
-    Object.keys(_).forEach((_) => (this.m_msgSettings[_] = _[_]));
-  }
-  OnAirplaneModeChanged(_) {
-    this.m_bAirplaneMode.Set(_.bEnabled);
-  }
-  OnDisplayBrightnessChanged(_) {
-    this.m_flDisplayBrightness.Set(_.flBrightness);
-  }
-  get DisplayBrightness() {
-    return this.m_flDisplayBrightness;
-  }
-  get AirplaneModeEnabled() {
-    return this.m_bAirplaneMode;
-  }
-  get NightModeAdvancedView() {
-    return this.m_bNightModeAdvancedView;
-  }
-  SetAirplaneMode(_) {
-    SteamClient.System.SetAirplaneMode(_);
-  }
-  SetNightModeAdvancedView(_) {
-    this.m_bNightModeAdvancedView.Set(_);
-  }
-  SetNightModeEnabled(_) {
-    let _ = new _();
-    (_.set_display_nightmode_enabled(_),
-      SteamClient.System?.UpdateSettings(_.serializeBase64String()));
-  }
-  SetNightModeTintStrength(_) {
-    let _ = new _();
-    (_.set_display_nightmode_tintstrength(_),
-      SteamClient.System?.UpdateSettings(_.serializeBase64String()));
-  }
-  SetNightModeMaxSat(_) {
-    let _ = new _();
-    (_.set_display_nightmode_maxsat(_),
-      SteamClient.System?.UpdateSettings(_.serializeBase64String()));
-  }
-  SetNightModeMaxHue(_) {
-    let _ = new _();
-    (_.set_display_nightmode_maxhue(_),
-      SteamClient.System?.UpdateSettings(_.serializeBase64String()));
-  }
-  SetNightModeUIExp(_) {
-    let _ = new _();
-    (_.set_display_nightmode_uiexp(_),
-      SteamClient.System?.UpdateSettings(_.serializeBase64String()));
-  }
-  SetNightModeBlend(_) {
-    let _ = new _();
-    (_.set_display_nightmode_blend(_),
-      SteamClient.System?.UpdateSettings(_.serializeBase64String()));
-  }
-  SetNightModeScheduleEnabled(_) {
-    let _ = new _();
-    (_.set_display_nightmode_schedule_enabled(_),
-      SteamClient.System?.UpdateSettings(_.serializeBase64String()));
-  }
-  SetNightModeScheduleStartTime(_) {
-    let _ = new _();
-    (_.set_display_nightmode_schedule_starttime(_),
-      SteamClient.System?.UpdateSettings(_.serializeBase64String()));
-  }
-  SetNightModeScheduleEndTime(_) {
-    let _ = new _();
-    (_.set_display_nightmode_schedule_endtime(_),
-      SteamClient.System?.UpdateSettings(_.serializeBase64String()));
-  }
-  ResetNightMode() {
-    let _ = new _();
-    (_.set_display_nightmode_reset(!0),
-      SteamClient.System?.UpdateSettings(_.serializeBase64String()));
-  }
-  SetIdleBacklightDimSeconds(_, _) {
-    let _ = new _();
-    (_
-      ? _.set_idle_backlight_dim_ac_seconds(_)
-      : _.set_idle_backlight_dim_battery_seconds(_),
-      SteamClient.System?.UpdateSettings(_.serializeBase64String()));
-  }
-  SetDisplayAdaptiveBrightnessEnabled(_) {
-    let _ = new _();
-    (_.set_display_adaptive_brightness_enabled(_),
-      SteamClient.System?.UpdateSettings(_.serializeBase64String()));
-  }
-  SetDisplayDiagnosticsEnabled(_) {
-    let _ = new _();
-    (_.set_display_diagnostics_enabled(_),
-      SteamClient.System?.UpdateSettings(_.serializeBase64String()));
-  }
-  SetDisplayColorGamut(_) {
-    let _ = new _();
-    (_.set_display_colorgamut(_),
-      SteamClient.System?.UpdateSettings(_.serializeBase64String()));
-  }
-  SetDisplayColorTemp(_) {
-    let _ = new _();
-    (_.set_display_colortemp(_),
-      SteamClient.System?.UpdateSettings(_.serializeBase64String()));
-  }
-  SetDisplayColorTempEnabled(_) {
-    let _ = new _();
-    (_.set_display_colortemp_enabled(_),
-      SteamClient.System?.UpdateSettings(_.serializeBase64String()));
-  }
-  SetDisplayBrightness(_) {
-    SteamClient.System?.Display.SetBrightness(_);
-  }
-  SetFanControlEnabled(_) {
-    let _ = new _();
-    (_.set_fan_control_mode(_ ? 2 : 1),
-      SteamClient.System?.UpdateSettings(_.serializeBase64String()));
-  }
-};
-(_([_], _.prototype, `m_msgSettings`, void 0),
-  _([_.bound], _.prototype, `OnSettingsChanged`, null),
-  _([_], _.prototype, `OnAirplaneModeChanged`, null),
-  _([_], _.prototype, `OnDisplayBrightnessChanged`, null));
-function _() {
-  return [
-    _(() => _.Get().msgSettings?.is_display_brightness_available ?? !0),
-    _(_.Get().DisplayBrightness),
-    _(() => _.Get().msgSettings?.display_brightness_overdrive_hdr_split ?? 0),
-    _.Get().SetDisplayBrightness,
-  ];
-}
-function _(_, _ = 50) {
-  let { secAC: _, secBattery: _ } = _(() => ({
-      secAC: _.Get().msgSettings.idle_backlight_dim_ac_seconds,
-      secBattery: _.Get().msgSettings.idle_backlight_dim_battery_seconds,
-    })),
-    _ = _ ? _ : _,
-    _ = _(_);
-  return [_, (_) => _(() => _.Get().SetIdleBacklightDimSeconds(_, _))];
-}
-function _() {
-  return _(_.Get().AirplaneModeEnabled);
-}
-function _() {
-  return _(_.Get().NightModeAdvancedView);
-}
-function _() {
-  return _(() => _.Get().msgSettings.display_nightmode_enabled);
-}
-function _() {
-  return [
-    _(() => _.Get().msgSettings.display_nightmode_tintstrength),
-    _.Get().SetNightModeTintStrength,
-  ];
-}
-function _() {
-  return _(() => _.Get().msgSettings.display_nightmode_maxhue);
-}
-function _() {
-  return _(() => _.Get().msgSettings.display_nightmode_maxsat);
-}
-function _() {
-  return [
-    _(() => !_.Get().msgSettings?.is_display_colormanagement_available),
-    _(() => _.Get().msgSettings?.display_nightmode_blend ?? 0),
-  ];
-}
-function _() {
-  return [
-    _(() => _.Get().msgSettings?.is_adaptive_brightness_available ?? !1),
-    _(() => _.Get().msgSettings.display_adaptive_brightness_enabled ?? !1),
-  ];
-}
-function _() {
-  return [
-    _(() => _.Get().msgSettings?.is_display_colormanagement_available ?? !1),
-    _(() => _.Get().msgSettings?.display_colorgamut_labelset ?? 0),
-    _(() => _.Get().msgSettings?.display_colorgamut ?? 0),
-    (_) => _.Get().SetDisplayColorGamut(_),
-  ];
-}
-function _() {
-  return [
-    _(() => _.Get().msgSettings?.is_display_colortemp_available ?? !1),
-    _(() => _.Get().msgSettings?.display_colortemp ?? 0),
-    _(() => _.Get().msgSettings?.display_colortemp_default ?? 6500),
-    (_) => _.Get().SetDisplayColorTemp(_),
-  ];
-}
-function _() {
-  return [
-    _(() => _.Get().msgSettings?.is_display_colortemp_available ?? !1),
-    _(() => _.Get().msgSettings?.display_colortemp_enabled ?? !0),
-    (_) => _.Get().SetDisplayColorTempEnabled(_),
-  ];
-}
-function _() {
-  return [
-    _(() => _.Get().msgSettings?.display_nightmode_schedule_enabled ?? !1),
-    _(() => _.Get().msgSettings?.display_nightmode_schedule_starttime ?? 0),
-    _(() => _.Get().msgSettings?.display_nightmode_schedule_endtime ?? 0),
-  ];
-}
-function _() {
-  return [
-    _(() => _.Get().msgSettings?.display_diagnostics_enabled ?? !1),
-    (_) => _.Get().SetDisplayDiagnosticsEnabled(_),
-  ];
-}
-function _() {
-  return [
-    _(() => _.Get().msgSettings?.is_fan_control_available ?? !1),
-    _(() => _.Get().msgSettings?.fan_control_mode ?? 0) == 2,
-    (_) => _.Get().SetFanControlEnabled(_),
-  ];
-}
-var _ = 1e3;
-function _(_) {
-  let _ = _(),
-    [_, _, _, _] = _(),
-    [_, _] = _(_, _, _),
-    _ = _();
-  return _
-    ? (0, _.jsx)(_, {
-        feature: 0,
-        label: _.iconOnly ? null : _(`#Settings_Display_Brightness`),
-        "aria-label": _(`#Settings_Display_Brightness`),
-        icon: (0, _.jsx)(_, {}),
-        disabled: _,
-        value: _,
-        onChange: _,
-        min: 0,
-        max: 1,
-        step: 0,
-        resetValue: _ ? _ : void 0,
-        resetValueAppearance: {
-          trackForegroundColor: `#b0deff`,
-          side: `right`,
-        },
-      })
-    : null;
-}
-function _() {
-  let _ = _(`#Settings_Display_AdaptiveBrightness`),
-    [_, _] = _();
-  return (0, _.jsx)(_, {
-    feature: 7,
-    disabled: !_,
-    label: _,
-    checked: _ && _,
-    onChange: _.Get().SetDisplayAdaptiveBrightnessEnabled,
-  });
-}
-var _ = -1,
-  _ = 0;
-function _(_) {
-  return _ == _
-    ? _(`#Settings_System_IdleDisabled`)
-    : _ == _
-      ? _(`#Settings_System_IdleCustom`)
-      : _(_, {
-          eSuffix: _.None,
-          bHighGranularity: !0,
-        });
-}
-function _(_) {
-  let _ = [];
-  return (
-    _.sort((_, _) => _ - _),
-    _.unshift(_),
-    _(!0).DEV_MODE && _.push(_),
-    Array.from(new Set(_)).forEach((_) => {
-      _.push({
-        data: _,
-        label: _(_),
-      });
-    }),
-    _
-  );
-}
-function _(_) {
-  return _([60, 300, 900, 1800, 3600, _]);
-}
-function _(_) {
-  let { fnSetSeconds: _, closeModal: _ } = _,
-    [_, _] = _.useState(),
-    _ = !isNaN(_) && _ > 5,
-    _ = _.useCallback(() => {
-      (_ && _(_), _ && _());
-    }, [_, _, _, _]),
-    _ = _.useCallback((_) => {
-      _(Number(_.target.value));
-    }, []);
-  return (0, _.jsx)(_, {
-    title: _(`#Settings_System_IdleCustom_EnterDuration`),
-    onCommitResult: _,
-    disableCommit: !_,
-    onCancel: _,
-    children: (0, _.jsx)(_, {
-      onChange: _,
-      placeholder: _(`#Settings_System_IdleCustom_Seconds`),
-    }),
-  });
-}
-function _(_, _, _) {
-  _ == _
-    ? _(
-        (0, _.jsx)(_, {
-          fnSetSeconds: _,
-        }),
-        _(_),
-      )
-    : _(_);
-}
-function _(_) {
-  let [_, _] = _(_.bOnAC),
-    _ = Math.round(_),
-    _ = _(_);
-  return (0, _.jsx)(_, {
-    feature: 7,
-    label: _(`#Settings_System_Idle_Dim_Label`),
-    selectedOption: _,
-    onChange: (_, _, _) => _(_.data, _, _),
-    rgOptions: _,
-    controlled: !0,
-  });
-}
-function _(_) {
-  let { location: _ } = _,
-    [_, _] = _(
-      _ == `powersettings_battery`
-        ? `system_idle_screensaver_battery_sec`
-        : `system_idle_screensaver_ac_sec`,
-    ),
-    _ = _(
-      _ == `customizationsettings`
-        ? `#Settings_Customization_Screensaver_Idle`
-        : `#Settings_System_Idle_Screensaver_Label`,
-    ),
-    _ = _(_);
-  return (0, _.jsx)(_, {
-    feature: 7,
-    label: _,
-    selectedOption: _,
-    rgOptions: _,
-    onChange: (_, _, _) => _(_.data, _, _),
-    controlled: !0,
-  });
-}
-function _(_) {
-  let { bOnAC: _ } = _,
-    _ = _(`#Settings_System_Idle_Sleep_Label`),
-    [_, _] = _(
-      _ ? `system_idle_suspend_ac_sec` : `system_idle_suspend_battery_sec`,
-    ),
-    _ = _(_);
-  return (0, _.jsx)(_, {
-    feature: 7,
-    label: _,
-    selectedOption: _,
-    rgOptions: _,
-    onChange: (_, _, _) => _(_.data, _, _),
-    controlled: !0,
-  });
-}
-function _(_) {
-  return _()
-    ? (0, _.jsx)(_, {
-        feature: 7,
-        setting: `system_enable_low_power_downloads`,
-        label: _(`#Settings_LowPowerDownloads_Enable`),
-        description: _(`#Settings_LowPowerDownloads_Details`),
-      })
-    : null;
-}
-function _(_) {
-  let _ = _(),
-    _ = _();
-  return !_ || !_.bHasBattery
-    ? null
-    : (0, _.jsx)(_, {
-        feature: 7,
-        setting: `system_allow_battery_low_power_downloads`,
-        label: _(`#Settings_LowPowerDownloads_AllowBattery`),
-        description: _(`#Settings_LowPowerDownloads_AllowBatteryDetails`),
-      });
-}
-function _() {
-  return (0, _.jsx)(_, {
-    feature: 7,
-    setting: `steamos_wifi_power_management_enabled`,
-    label: _(`#Settings_Developer_WifiPowersave`),
-    description: _(`#Settings_Developer_WifiPowersave_Desc`),
-  });
-}
-function _(_) {
-  let _ = _(),
-    _ = _.bForceFormat ?? !1,
-    _ = _.strLabel ?? _(`#Settings_System_FormatSD_Label`),
-    _ = _();
-  return (0, _.jsx)(_.Fragment, {
-    children: (0, _.jsx)(_, {
-      feature: 7,
-      label: _,
-      onClick: () => _.Settings(`Storage`),
-      disabled: !_ && !_,
-      bottomSeparator: _.bottomSeparator,
-      children: _(`#Settings_System_FormatSD_Btn_Format`),
-    }),
-  });
-}
-function _(_) {
-  let [_, _, _] = _();
-  return _
-    ? (0, _.jsx)(_, {
-        label: _(`#Settings_System_FanControlToggle`),
-        checked: _,
-        onChange: _,
-      })
-    : null;
-}
-function _() {
-  switch (_()) {
-    case 544:
-    case _:
-    case 546:
-      return null;
-  }
-  return (0, _.jsx)(_, {
-    feature: 7,
-    setting: `steam_cef_gpu_blocklist_disabled`,
-    label: _(`#Settings_CEFDisableGPUBlocklist`),
-    bRequiresRestart: !0,
-  });
-}
 var _ = `BrPqj3XzQ7Y-`,
   _ = `_0WKX8J7PkKQ-`,
   _ = `MEYDdIm3exc-`,
@@ -332305,380 +332862,6 @@ var _ = `BrPqj3XzQ7Y-`,
   _ = `AYoZ-gT-S04-`,
   _ = `sFYlwJVQHBE-`,
   _ = `eqQceIk-sB0-`;
-function _() {
-  _.SteamVR.ResetHMDSettings({});
-}
-function _() {
-  let _ = _(_) ?? {},
-    [_] = _(`steamos_platform_performance_profile`);
-  return _.playtime_profile_name && _ == _.playtime_profile_name;
-}
-function _(_) {
-  let _ = _(_) ?? {},
-    [_, _] = _(`steamos_platform_performance_profile`),
-    [_, _] = _(
-      +(_ == _.playtime_profile_name),
-      (_) => _(_ ? _.playtime_profile_name : _.performance_profile_name),
-      _,
-    );
-  return _.playtime_profile_name == null || _.performance_profile_name == null
-    ? null
-    : (0, _.jsx)(_, {
-        feature: 0,
-        value: _,
-        layout: `below`,
-        onChange: _,
-        min: 0,
-        max: 1,
-        step: 1,
-        bottomSeparator: `standard`,
-        notchCount: 2,
-        notchLabels: [
-          {
-            notchIndex: 0,
-            label: _(`#QuickAccess_Tab_Perf_SystemProfile_Performance`),
-          },
-          {
-            notchIndex: 1,
-            label: _(`#QuickAccess_Tab_Perf_SystemProfile_Playtime`),
-          },
-        ],
-        notchTicksVisible: !1,
-      });
-}
-function _(_) {
-  let _ = _(_) ?? {},
-    _ = _?.display_brightness_max ?? 1,
-    _ = _?.display_brightness_min ?? 0.2,
-    _ = _?.display_brightness_user_value,
-    [_, _] = _(
-      _,
-      (_) => {
-        (_.SteamVR.SetHMDSettings({
-          user_brightness_value: _,
-        }),
-          _.SteamVR.SetDisplayBrightness({
-            user_brightness_value: _,
-          }));
-      },
-      _,
-    );
-  if (_ == null) return null;
-  _ ??= 1;
-  let _ = _ == 100 ? void 0 : 100;
-  return (0, _.jsx)(_, {
-    feature: 0,
-    label: _.iconOnly ? null : _(`#Settings_Display_Brightness`),
-    "aria-label": _(`#Settings_Display_Brightness`),
-    icon: (0, _.jsx)(_, {}),
-    resetValueAppearance: {
-      trackForegroundColor: `#b0deff`,
-      side: `right`,
-    },
-    value: _,
-    onChange: _,
-    min: _,
-    max: _,
-    step: 1,
-    stepSound: !1,
-    childrenContainerWidth: `max`,
-    layout: `below`,
-    bottomSeparator: `standard`,
-    valueSuffix: `%`,
-    resetValue: _,
-  });
-}
-function _(_) {
-  let _ = _(_) ?? {},
-    [_, _] = _(
-      _.env_brightness_construct_theater?.value,
-      (_) =>
-        _.SteamVR.SetHMDSettings({
-          env_brightness_construct_theater: _,
-        }),
-      _,
-    ),
-    [_, _] = _(
-      _.env_brightness_construct_nominal?.value,
-      (_) =>
-        _.SteamVR.SetHMDSettings({
-          env_brightness_construct_nominal: _,
-        }),
-      _,
-    );
-  if (
-    _.env_theater_active == null ||
-    _.env_brightness_construct_nominal?.value == null ||
-    _.env_brightness_construct_theater?.value == null
-  )
-    return null;
-  let _ = {
-      min: -1,
-      max: 1,
-      ...(_.env_theater_active
-        ? _.env_brightness_construct_theater
-        : _.env_brightness_construct_nominal),
-    },
-    _ = (_) => (Number.isFinite(_) ? _(_, _.min, _.max, 0, 1) : _),
-    _ = (_) => (Number.isFinite(_) ? _(_, 0, 1, _.min, _.max) : _),
-    _ = _.env_theater_active
-      ? _(`#Settings_Display_VR_TheaterBrightness`)
-      : _(`#Settings_Display_VR_EnvironmentBrightness`);
-  return (0, _.jsx)(_, {
-    feature: 0,
-    label: _.iconOnly ? null : _,
-    "aria-label": _,
-    icon: (0, _.jsx)(_, {}),
-    value: _(_.env_theater_active ? _ : _),
-    onChange: (_) => {
-      let _ = _(_);
-      _.env_theater_active ? _(_) : _(_);
-    },
-    min: 0,
-    max: 1,
-    clampMin: 0,
-    clampMax: 1,
-    step: 0,
-    stepSound: !1,
-    childrenContainerWidth: `max`,
-    layout: `below`,
-    bottomSeparator: `standard`,
-    resetValue: _(_.default),
-  });
-}
-function _(_) {
-  let _ = _(),
-    _ = _(),
-    [_, _] = _(`steamos_manual_gpu_clock_enabled`),
-    _ = _();
-  _ && (_ = !1);
-  let [_, _] = _(_, (_) => _(_), _);
-  return _
-    ? (0, _.jsx)(_, {
-        feature: 7,
-        label: _(`#QuickAccess_Tab_Perf_GPUClockControl`),
-        explainer: _(`#QuickAccess_Tab_Perf_GPUClockManual_Explainer`),
-        icon: (0, _.jsx)(_, {}),
-        checked: _,
-        onChange: _,
-        bottomSeparator: _.visible ? `none` : null,
-        disabled: _,
-      })
-    : null;
-}
-function _(_) {
-  let _ = _(),
-    _ = _();
-  return (
-    _ && (_.visible = !1),
-    (0, _.jsx)(_, {
-      setting: `steamos_manual_gpu_clock_hz`,
-      info: _,
-      showValue: !0,
-      valueSuffix: _(`#QuickAccess_Tab_Perf_GPUClockUnits`),
-      step: 100,
-      showBookendLabels: !0,
-      nDebounceMs: 200,
-      disabled: _,
-    })
-  );
-}
-function _(_) {
-  let _ = _(_) ?? {},
-    _ = _(),
-    _ = _(),
-    [_] = _(`gamescope_enable_app_target_framerate`),
-    [_, _] = _(`gamescope_app_target_framerate`),
-    [_] = _(`gamescope_disable_framelimit`),
-    _ = _(),
-    _ = _();
-  _ && ((_ = !1), (_ = _.gamescope_framerate_limit));
-  let [_, _] = _(_, (_) => _(_), _);
-  return !_ || !_ || _ == null || _
-    ? null
-    : (0, _.jsx)(_, {
-        feature: 7,
-        label: _(`#QuickAccess_Tab_Perf_AppRefreshRate`),
-        explainer: _(
-          _
-            ? `#QuickAccess_Tab_Perf_AppRefreshRate_Restricted_Body`
-            : `#QuickAccess_Tab_Perf_AppRefreshRate_Explainer`,
-        ),
-        explainerTitle: _
-          ? _(`#QuickAccess_Tab_Perf_AppRefreshRate_Restricted_Title`)
-          : (0, _.jsx)(_.Fragment, {}),
-        value: _,
-        onChange: _,
-        showValue: !0,
-        rValues: _,
-        showBookendLabels: !0,
-        disabled: _ || _ || _,
-      });
-}
-function _(_) {
-  let _ = _(),
-    [_] = _(`gamescope_enable_app_target_framerate`),
-    [_, _] = _(`gamescope_disable_framelimit`),
-    _ = _();
-  _ && (_ = !1);
-  let [_, _] = _(_, (_) => _(_), _);
-  return !_ || !_
-    ? null
-    : (0, _.jsx)(_, {
-        feature: 7,
-        icon: (0, _.jsx)(_, {}),
-        label: _(`#QuickAccess_Tab_Perf_DisableFrameLimit`),
-        checked: _,
-        onChange: _,
-        explainer: _(`#QuickAccess_Tab_Perf_DisableFrameLimit_Explainer`),
-        disabled: _,
-      });
-}
-function _(_) {
-  let _ = _(_) ?? {},
-    _ = _?.display_refresh_rate_value,
-    _ = Math.round(_),
-    _ = _?.display_refresh_rates_available?.map((_) => Math.round(_)) ?? [],
-    _ = _(),
-    [_, _] = _(
-      _,
-      (_) =>
-        _.SteamVR.SetHMDSettings({
-          refresh_rate_value: _,
-        }),
-      _,
-    );
-  return _ == null
-    ? null
-    : (0, _.jsx)(_, {
-        feature: 0,
-        showValue: !0,
-        showBookendLabels: !0,
-        label: _(`#QuickAccess_Tab_Perf_RefreshRate`),
-        explainer: _(`#QuickAccess_Tab_Perf_RefreshRate_Explainer`),
-        rValues: _,
-        value: _,
-        onChangeComplete: _,
-        disabled: _,
-      });
-}
-function _(_) {
-  let _ = _(_) ?? {},
-    _ = _?.supersample_manual_override,
-    _ = _?.supersample_scale_min,
-    _ = _?.supersample_scale_max,
-    _ = _?.supersample_scale_step,
-    _ = _?.supersample_scale_value,
-    _ = _?.supersample_effective_resolution,
-    _ = _(),
-    [_, _] = _(
-      _,
-      (_) =>
-        _.SteamVR.SetHMDSettings({
-          supersample_scale_value: _,
-        }),
-      _,
-    );
-  if (_ == null) return null;
-  let _ = null;
-  return (
-    _ !== void 0 &&
-      (_ = _(
-        `#QuickAccess_Tab_Perf_VRSupersampleScale_WidthByHeight`,
-        _[0],
-        _[1],
-      )),
-    (0, _.jsxs)(_.Fragment, {
-      children: [
-        (0, _.jsx)(_, {
-          feature: 0,
-          label: _(`#QuickAccess_Tab_Perf_VRSupersampleManualOverride`),
-          explainer: _(
-            `#QuickAccess_Tab_Perf_VRSupersampleManualOverride_Explainer`,
-          ),
-          checked: _,
-          onChange: (_) =>
-            _.SteamVR.SetHMDSettings({
-              supersample_manual_override: _,
-            }),
-          disabled: _,
-        }),
-        _ &&
-          (0, _.jsx)(_, {
-            feature: 0,
-            showValue: !0,
-            min: _,
-            max: _,
-            step: _,
-            explainer: _(`#QuickAccess_Tab_Perf_VRSupersampleScale_Explainer`),
-            value: _,
-            renderValue: (_) => (_ === null ? _.toFixed(2) : _),
-            onChange: _,
-            disabled: _,
-          }),
-      ],
-    })
-  );
-}
-function _(_) {
-  let _ = (_(_) ?? {})?.motion_smoothing_value;
-  return _ == null
-    ? null
-    : (0, _.jsx)(_, {
-        feature: 0,
-        label: _(`#QuickAccess_Tab_Perf_VRMotionSmoothing`),
-        explainer: _(`#QuickAccess_Tab_Perf_VRMotionSmoothing_Explainer`),
-        checked: _,
-        onChange: (_) =>
-          _.SteamVR.SetHMDSettings({
-            motion_smoothing: _,
-          }),
-      });
-}
-function _(_) {
-  let _ = (_(_) ?? {})?.perf_graph_in_hmd_value;
-  return _ == null
-    ? null
-    : (0, _.jsx)(_, {
-        feature: 0,
-        label: _(`#QuickAccess_Tab_Perf_PerfOverlayOverVR`),
-        checked: _,
-        onChange: (_) =>
-          _.SteamVR.SetHMDSettings({
-            perf_graph_in_hmd: _,
-          }),
-      });
-}
-function _(_) {
-  let _ = (_(_) ?? {})?.record_vr_stats_value,
-    [_] = _();
-  return (!_ && !_) || _ == null
-    ? null
-    : (0, _.jsx)(_, {
-        feature: 0,
-        label: _(`#QuickAccess_Tab_Perf_PerfRecordVRStats`),
-        checked: _,
-        onChange: (_) =>
-          _.SteamVR.SetHMDSettings({
-            record_vr_stats: _,
-          }),
-      });
-}
-function _(_) {
-  let _ = (_(_) ?? {})?.record_tracking_value,
-    [_] = _();
-  return (!_ && !_) || _ == null
-    ? null
-    : (0, _.jsx)(_, {
-        feature: 0,
-        label: _(`#QuickAccess_Tab_Perf_PerfRecordTracking`),
-        checked: _,
-        onChange: (_) =>
-          _.SteamVR.SetHMDSettings({
-            record_tracking: _,
-          }),
-      });
-}
 function _(_) {
   let [_] = _(`force_deck_perf_tab`);
   return _ || _;
@@ -345204,12 +345387,7 @@ function _(_) {
   return _()
     ? (0, _.jsxs)(_, {
         label: _(`#Settings_Developer_WiFi_Title`),
-        children: [
-          (0, _.jsx)(_, {}),
-          (0, _.jsx)(_, {}),
-          (0, _.jsx)(_, {}),
-          (0, _.jsx)(_, {}),
-        ],
+        children: [(0, _.jsx)(_, {}), (0, _.jsx)(_, {}), (0, _.jsx)(_, {})],
       })
     : null;
 }
@@ -365610,7 +365788,7 @@ function _(_) {
 }
 var _ = _.lazy(() =>
     _(
-      () => import(`./chunk~3199095768.js?contenthash=D90eu1Fq`),
+      () => import(`./chunk~3199095768.js?contenthash=CsKVS84P`),
       [],
       import.meta.url,
     ),
@@ -366171,7 +366349,7 @@ function _(_) {
     [_] = _(`b24HourClock`),
     _ = _(_(_.CurrentTimeZoneID)),
     _ = _.nSteamVersion > 0 ? _.nSteamVersion.toString() : `local`,
-    _ = _(1796757605, _, _),
+    _ = _(1797031866, _, _),
     _ = ((_.nCPUHz || 0) / 1e3 / 1e3 / 1e3).toFixed(2) + ` GHz`,
     _ = _(_.nSystemRAMSizeMB * 1024 * 1024, 0),
     _ = _(_.nVideoRAMSizeMB * 1024 * 1024, 0),
@@ -367051,6 +367229,7 @@ function _() {
       onOKActionDescription: null,
       children: (0, _.jsxs)(_, {
         children: [
+          (0, _.jsx)(_, {}),
           (0, _.jsx)(_, {}),
           (0, _.jsx)(_, {}),
           (0, _.jsx)(_, {}),
@@ -374392,7 +374571,7 @@ function _(_) {
 }
 var _ = _.lazy(() =>
   _(
-    () => import(`./chunk~91057a6c77.js?contenthash=rLPi58dt`),
+    () => import(`./chunk~91057a6c77.js?contenthash=Cj38FdcS`),
     __vite__mapDeps([
       73, 1, 2, 17, 6, 18, 4, 5, 7, 8, 3, 9, 12, 19, 20, 16, 14, 21, 26, 27, 28,
       29, 10, 13, 30, 31, 32, 33, 34, 35, 36, 74, 41, 38, 11, 75, 76, 77, 78,
@@ -382404,6 +382583,7 @@ function _(_) {
       archived: _,
     } = _,
     { appid: _, targetsteamid: _, viewersteamid: _ } = _(),
+    _ = _(),
     _ = _.achievements.unlocked,
     _ = _.achievements.total,
     { percentUnlocked: _, percentUnlockedStr: _ } = _(_, _),
@@ -382440,189 +382620,189 @@ function _(_) {
     }),
     _ = (0, _.useRef)(null),
     _;
-  return (
-    _ &&
-      (_ = {
-        onOptionsButton: () => _.current?.click(),
-        actionDescriptionMap: {
-          [_.OPTIONS]: _.Localize(`#Achievements_Links_StorePage`),
-        },
-      }),
-    (0, _.jsx)(_, {
-      groupid: _,
-      className: _,
-      children: (0, _.jsxs)(_, {
-        direction: `row`,
-        padding: `2`,
-        gap: `2`,
-        justify: `between`,
-        align: `center`,
-        className: _(_, _ && _ == `initial` && `eV5LiwqIh8o-`),
-        navProps: _,
-        onClick: (_) => {
-          _.target.closest(`a`) || _(!_);
-        },
-        children: [
-          _ &&
-            (0, _.jsx)(_, {
-              isDlc: _,
-              isComplete: _.isCompleted,
-              variant: `flat`,
-            }),
-          _ &&
-            (0, _.jsx)(_, {
-              style: {
-                maxHeight: `215px`,
-                maxWidth: `410px`,
-                height: `62px`,
-                aspectRatio: `92/43`,
-              },
+  _ &&
+    (_ = {
+      onOptionsButton: () => _.current?.click(),
+      actionDescriptionMap: {
+        [_.OPTIONS]: _.Localize(`#Achievements_Links_StorePage`),
+      },
+    });
+  let _ = (_) => {
+    _.target.closest(`a`) || _(!_);
+  };
+  return (0, _.jsx)(_, {
+    groupid: _,
+    className: _,
+    children: (0, _.jsxs)(_, {
+      direction: `row`,
+      padding: `2`,
+      gap: `2`,
+      justify: `between`,
+      align: `center`,
+      className: _(_, _ && _ == `initial` && `eV5LiwqIh8o-`, _ && _()),
+      navProps: {
+        ..._,
+        noFocusRing: !0,
+      },
+      onClick: _,
+      children: [
+        _ &&
+          (0, _.jsx)(_, {
+            isDlc: _,
+            isComplete: _.isCompleted,
+            variant: `flat`,
+          }),
+        _ &&
+          (0, _.jsx)(_, {
+            style: {
+              maxHeight: `215px`,
+              maxWidth: `410px`,
+              height: `62px`,
+              aspectRatio: `231/87`,
+            },
+            children: (0, _.jsx)(_, {
+              appid: _,
+              ref: _,
               children: (0, _.jsx)(_, {
                 appid: _,
-                ref: _,
-                children: (0, _.jsx)(_, {
-                  appid: _,
-                  parentAppID: _,
-                  variant: `header`,
-                }),
+                parentAppID: _,
+                variant: `smallcapsule`,
               }),
             }),
-          (0, _.jsxs)(_, {
-            direction: `column`,
-            justify: `between`,
-            gap: `1`,
-            flexGrow: `1`,
-            className: _,
-            children: [
-              (0, _.jsxs)(_, {
-                direction: `row`,
-                justify: `between`,
-                flexGrow: `1`,
-                align: `center`,
-                children: [
-                  _
-                    ? (0, _.jsxs)(_, {
-                        direction: `row`,
-                        gap: `1`,
-                        align: `center`,
-                        children: [
-                          (0, _.jsx)(_, {
-                            contrast: `subtitle`,
-                            weight: `medium`,
-                            size: `4`,
-                            children: _,
-                          }),
-                          (0, _.jsx)(_, {}),
-                        ],
-                      })
-                    : (0, _.jsx)(_, {
-                        contrast: `title`,
-                        weight: `medium`,
-                        size: `4`,
-                        children: _,
+          }),
+        (0, _.jsxs)(_, {
+          direction: `column`,
+          justify: `between`,
+          gap: `1`,
+          flexGrow: `1`,
+          className: _,
+          children: [
+            (0, _.jsxs)(_, {
+              direction: `row`,
+              justify: `between`,
+              flexGrow: `1`,
+              align: `center`,
+              children: [
+                _
+                  ? (0, _.jsxs)(_, {
+                      direction: `row`,
+                      gap: `1`,
+                      align: `center`,
+                      children: [
+                        (0, _.jsx)(_, {
+                          contrast: `subtitle`,
+                          weight: `medium`,
+                          size: `4`,
+                          children: _,
+                        }),
+                        (0, _.jsx)(_, {}),
+                      ],
+                    })
+                  : (0, _.jsx)(_, {
+                      contrast: `title`,
+                      weight: `medium`,
+                      size: `4`,
+                      children: _,
+                    }),
+                !_ &&
+                  (0, _.jsxs)(_, {
+                    direction: `row`,
+                    gap: `1`,
+                    align: `center`,
+                    style: {
+                      color: `var(--color-amber-11)`,
+                    },
+                    children: [
+                      (0, _.jsx)(_, {
+                        className: `vXmHrYgGgT0-`,
+                        children: (0, _.jsx)(_, {
+                          color: `currentColor`,
+                        }),
                       }),
-                  !_ &&
+                      (0, _.jsx)(_, {
+                        color: `amber-11`,
+                        children: _.Localize(
+                          _
+                            ? `#Achievements_Set_DeveloperOnly`
+                            : `#Achievements_Set_Unreleased`,
+                        ),
+                      }),
+                    ],
+                  }),
+              ],
+            }),
+            _
+              ? (0, _.jsxs)(_, {
+                  direction: {
+                    initial: `column`,
+                    _: `row`,
+                  },
+                  gap: {
+                    initial: `1`,
+                    _: `2`,
+                  },
+                  justify: _ ? `start` : `end`,
+                  align: {
+                    initial: `stretch`,
+                    _: `center`,
+                  },
+                  flexGrow: `1`,
+                  children: [
                     (0, _.jsxs)(_, {
                       direction: `row`,
                       gap: `1`,
                       align: `center`,
-                      style: {
-                        color: `var(--color-amber-11)`,
-                      },
                       children: [
-                        (0, _.jsx)(_, {
-                          className: `vXmHrYgGgT0-`,
-                          children: (0, _.jsx)(_, {
-                            color: `currentColor`,
+                        _ != _ &&
+                          _ !== void 0 &&
+                          (0, _.jsx)(_, {
+                            steamid: _,
                           }),
-                        }),
                         (0, _.jsx)(_, {
-                          color: `amber-11`,
+                          contrast: _ ? `subtitle` : `title`,
+                          whiteSpace: `nowrap`,
                           children: _.Localize(
-                            _
-                              ? `#Achievements_Set_DeveloperOnly`
-                              : `#Achievements_Set_Unreleased`,
+                            `#Achievements_Set_UnlockedCount`,
+                            _(_),
+                            _(_),
+                            _,
                           ),
                         }),
                       ],
                     }),
-                ],
-              }),
-              _
-                ? (0, _.jsxs)(_, {
-                    direction: {
-                      initial: `column`,
-                      _: `row`,
-                    },
-                    gap: {
-                      initial: `1`,
-                      _: `2`,
-                    },
-                    justify: _ ? `start` : `end`,
-                    align: {
-                      initial: `stretch`,
-                      _: `center`,
-                    },
-                    flexGrow: `1`,
-                    children: [
-                      (0, _.jsxs)(_, {
-                        direction: `row`,
-                        gap: `1`,
-                        align: `center`,
-                        children: [
-                          _ != _ &&
-                            _ !== void 0 &&
-                            (0, _.jsx)(_, {
-                              steamid: _,
-                            }),
-                          (0, _.jsx)(_, {
-                            contrast: _ ? `subtitle` : `title`,
-                            whiteSpace: `nowrap`,
-                            children: _.Localize(
-                              `#Achievements_Set_UnlockedCount`,
-                              _(_),
-                              _(_),
-                              _,
-                            ),
-                          }),
-                        ],
+                    !_ &&
+                      (0, _.jsx)(_, {
+                        className: _(`J8cB4nRy0ZI-`, _ && `PBxbXDJoV-o-`),
+                        percent: _ * 100,
                       }),
-                      !_ &&
-                        (0, _.jsx)(_, {
-                          className: _(`J8cB4nRy0ZI-`, _ && `PBxbXDJoV-o-`),
-                          percent: _ * 100,
-                        }),
-                    ],
-                  })
-                : _ &&
-                  (0, _.jsx)(_, {
-                    children: (0, _.jsx)(_, {
-                      appid: _,
-                      underline: `hover`,
-                      contrast: `description`,
-                      children: _.Localize(
-                        `#Achievements_Set_AvailableInStore`,
-                      ),
-                    }),
+                  ],
+                })
+              : _ &&
+                (0, _.jsx)(_, {
+                  children: (0, _.jsx)(_, {
+                    appid: _,
+                    underline: `hover`,
+                    contrast: `description`,
+                    children: _.Localize(`#Achievements_Set_AvailableInStore`),
                   }),
-            ],
-          }),
-          (0, _.jsx)(_, {
-            direction: `column`,
-            justify: `around`,
-            padding: `1`,
+                }),
+          ],
+        }),
+        (0, _.jsx)(_, {
+          direction: `column`,
+          justify: `around`,
+          padding: `1`,
+          className: _,
+          children: (0, _.jsx)(_, {
             className: _,
             children: (0, _.jsx)(_, {
-              className: _,
-              children: (0, _.jsx)(_, {
-                direction: _ ? `left` : `down`,
-              }),
+              direction: _ ? `left` : `down`,
             }),
           }),
-        ],
-      }),
-    })
-  );
+        }),
+      ],
+    }),
+  });
 }
 function _(_) {
   let { fill: _ } = _;
@@ -382924,35 +383104,35 @@ function _(_) {
         (_?.description ?? ``).toLocaleLowerCase().includes(_);
     }, [_]),
     _ = _(_),
-    _ = (0, _.useMemo)(
-      () =>
-        _
-          ? _({
-              groups: _.groups.filter((_) => _(_, _, _)),
-              userAchievements: _,
-              compareAchievements: _,
-              globalPercentages: _,
-              ownsAnything: _,
-              typeFilter: _,
-              unlockedSort: _,
-              filter: _,
-              isCollapsed: (_, _) => {
-                let _ = _.get(_._);
-                return _ === void 0
-                  ? _ === void 0
-                    ? _ &&
-                      _.ispublic &&
-                      !_.isAchievable &&
-                      !_.isCompleted &&
-                      _ !== void 0
-                    : !_.dlcappid || (_ !== `all` && _ !== _.dlcappid)
-                  : _;
-              },
-              revealedHiddenGroups: _,
-            })
-          : [],
-      [_, _, _, _, _, _, _, _, _, _, _, _],
-    ),
+    _ = _(),
+    _ = (0, _.useMemo)(() => {
+      if (!_) return [];
+      let _ = _({
+          groups: _.groups.filter((_) => _(_, _, _)),
+          userAchievements: _,
+          compareAchievements: _,
+          globalPercentages: _,
+          ownsAnything: _,
+          typeFilter: _,
+          unlockedSort: _,
+          filter: _,
+          isCollapsed: (_, _) => {
+            let _ = _.get(_._);
+            return _ === void 0
+              ? _ === void 0
+                ? _ &&
+                  _.ispublic &&
+                  !_.isAchievable &&
+                  !_.isCompleted &&
+                  _ !== void 0
+                : !_.dlcappid || (_ !== `all` && _ !== _.dlcappid)
+              : _;
+          },
+          revealedHiddenGroups: _,
+        }),
+        _ = _[_.length - 1];
+      return (_?.type == `footer` && (_.collapsed || !_) && _.pop(), _);
+    }, [_, _, _, _, _, _, _, _, _, _, _, _, _]),
     [_, _] = (0, _.useState)(56),
     _ = (0, _.useRef)(null);
   (0, _.useEffect)(() => {
@@ -383053,6 +383233,7 @@ function _(_) {
             let _ = `5`;
             return (
               _.collapsed && (_ = `3`),
+              _ == _.length - 1 && (_ = `0`),
               (0, _.jsx)(_, {
                 paddingBottom: _,
                 children:
@@ -384255,7 +384436,7 @@ var _ = `BWLiOQeNSPs-`,
   _ = (0, _.lazy)(() =>
     _(
       () =>
-        import(`./chunk~0a349b2968.js?contenthash=VCbo5Hn6`).then((_) => ({
+        import(`./chunk~0a349b2968.js?contenthash=B9-GX3gB`).then((_) => ({
           default: _.PinnedAchievementsList,
         })),
       __vite__mapDeps([
@@ -384388,6 +384569,7 @@ function _(_) {
           }));
   let _ = _ && !_ && !_,
     _ = _ && !_ && _,
+    _ = _ && _ && _,
     _ = _
       ? {
           maxHeight: `100%`,
@@ -384423,6 +384605,7 @@ function _(_) {
         _ && `_9PbFd-rcOXc-`,
         _ && `zkgtVT8rcpY-`,
         _ && `UjloWcTKWAs-`,
+        _ && `Samy4qNrnbM-`,
         _ && !_ && `_2CUEPpLwAg8-`,
       ),
       ..._,
@@ -384573,7 +384756,8 @@ function _(_) {
     setShowPinning: _,
   };
 }
-var _ = `k3DAhNLRgsg-`;
+var _ = `k3DAhNLRgsg-`,
+  _ = `e0MG6-zkbNU-`;
 function _(_, _, _) {
   return _
     ? [..._.GetHeaderImages(_), _]
@@ -384599,23 +384783,52 @@ function _(_, _, _) {
       ];
 }
 function _(_) {
+  let { appid: _, overview: _, dlc: _ } = _,
+    [_, _] = _.useState(!1),
+    { useIsConnectedToSteam: _ } = _(),
+    _ = _?.() ?? !0,
+    { data: _, isPending: _ } = _(
+      {
+        appid: _,
+      },
+      {
+        enabled: _,
+      },
+    );
+  if (_ && _) return null;
+  let _ = _ && (_(_, `small_capsule_2x`) ?? _(_, `small_capsule`)),
+    _ = [...(_ ? [_] : []), ..._(_, _, _)];
+  return (0, _.jsx)(_, {
+    className: _(_, _ && `ZuGu-AakyxU-`),
+    rgSources: _,
+    onLoad: () => _(!0),
+    strAltText: _?.display_name ?? ``,
+  });
+}
+function _(_) {
   let { appid: _, variant: _, parentAppID: _ } = _,
     _ = _(_),
     _ = _(_),
     _ = _(_),
     _ = _(_ && _ != _ ? _ : null)?.vecDLC?.find((_) => _.unAppID == _);
-  return _ == `header`
+  return _ == `header` || _ == `smallcapsule`
     ? !_ && !_
       ? (0, _.jsx)(_, {
           ..._,
         })
-      : (0, _.jsx)(_, {
-          className: _,
-          appid: _,
-          eAssetType: 3,
-          rgSources: _(_, _, _),
-          neverShowTitle: !0,
-        })
+      : _ == `smallcapsule`
+        ? (0, _.jsx)(_, {
+            appid: _,
+            overview: _,
+            dlc: _,
+          })
+        : (0, _.jsx)(_, {
+            className: _,
+            appid: _,
+            eAssetType: 3,
+            rgSources: _(_, _, _),
+            neverShowTitle: !0,
+          })
     : _ == `icon` && (_ || _?.is_valid)
       ? (0, _.jsx)(_, {
           className: _,
@@ -385020,7 +385233,7 @@ var _ = _(function (_) {
   }),
   _ = _.lazy(() =>
     _(
-      () => import(`./chunk~37f46d878b.js?contenthash=CwmA1_oG`),
+      () => import(`./chunk~37f46d878b.js?contenthash=CK8DyHrG`),
       [],
       import.meta.url,
     ),
@@ -389553,7 +389766,7 @@ function _(_) {
 }
 var _ = _.lazy(() =>
   _(
-    () => import(`./chunk~61cfadc62b.js?contenthash=S_Cg5jBO`),
+    () => import(`./chunk~61cfadc62b.js?contenthash=Dgpu8eg4`),
     __vite__mapDeps([
       82, 1, 2, 16, 17, 6, 18, 4, 5, 7, 8, 3, 9, 12, 19, 20, 14, 21,
     ]),
@@ -389606,7 +389819,7 @@ function _(_) {
 var _ = _.Fragment,
   _ = _.lazy(() =>
     _(
-      () => import(`./chunk~03f221b53a.js?contenthash=tB1-Ze3S`),
+      () => import(`./chunk~03f221b53a.js?contenthash=B48Emh96`),
       [],
       import.meta.url,
     ),
@@ -401051,8 +401264,8 @@ for (
       221: `}`,
       222: `"`,
     },
-    pfi = typeof navigator < `u` && /Mac/.test(navigator.platform),
-    mfi =
+    Tfi = typeof navigator < `u` && /Mac/.test(navigator.platform),
+    Efi =
       typeof navigator < `u` &&
       /MSIE \d|Trident\/(?:[7-9]|\d{2,})\..*rv:(\d+)/.exec(navigator.userAgent),
     _ = 0;
@@ -401063,12 +401276,12 @@ for (
 for (var _ = 1; _ <= 24; _++) _[_ + 111] = `F` + _;
 for (var _ = 65; _ <= 90; _++)
   ((_[_] = String.fromCharCode(_ + 32)), (_[_] = String.fromCharCode(_)));
-for (var hfi in _) _.hasOwnProperty(hfi) || (_[hfi] = _[hfi]);
+for (var Dfi in _) _.hasOwnProperty(Dfi) || (_[Dfi] = _[Dfi]);
 function _(_) {
   var _ =
     (!(
-      (pfi && _.metaKey && _.shiftKey && !_.ctrlKey && !_.altKey) ||
-      (mfi && _.shiftKey && _.key && _.key.length == 1) ||
+      (Tfi && _.metaKey && _.shiftKey && !_.ctrlKey && !_.altKey) ||
+      (Efi && _.shiftKey && _.key && _.key.length == 1) ||
       _.key == `Unidentified`
     ) &&
       _.key) ||
@@ -412119,7 +412332,7 @@ var _ = `_8eEm0FMiv8s-`,
                   await _(
                     async () => {
                       let { default: _ } = await import(
-                        `./chunk~eee3bbd4cd.js?contenthash=BrDS60og`
+                        `./chunk~eee3bbd4cd.js?contenthash=lq86yio2`
                       ).then((_) => _._);
                       return {
                         default: _,
@@ -413353,7 +413566,7 @@ var _ = 56,
   _ = 136,
   _ = _.lazy(() =>
     _(
-      () => import(`./chunk~404eafa76f.js?contenthash=B1NKrqXf`),
+      () => import(`./chunk~404eafa76f.js?contenthash=qqeTCy3D`),
       __vite__mapDeps([
         83, 1, 2, 17, 6, 18, 4, 5, 7, 8, 3, 9, 12, 19, 20, 16, 14, 21, 26, 27,
         28, 29, 10, 13, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 0, 11, 60, 40,
@@ -430876,7 +431089,7 @@ var _ = `bJ4Imc3knvY-`,
   _;
 async function _() {
   let _ = await _(
-    () => import(`./chunk~51a72c6b13.js?contenthash=CIVmyBXR`),
+    () => import(`./chunk~51a72c6b13.js?contenthash=C12TotpP`),
     __vite__mapDeps([
       85, 1, 2, 17, 6, 18, 4, 5, 7, 8, 3, 9, 12, 19, 20, 16, 14, 21, 26, 27, 28,
       29, 10, 13, 30, 31, 32, 33, 34, 35, 36, 42, 37, 38, 39, 11, 43, 44, 45,
@@ -436970,7 +437183,7 @@ function _() {
       _.nSteamVersion > 0
         ? _.nSteamVersion.toString()
         : _(`#Settings_System_SteamLocalBuild`),
-    _ = _(1796757605, _, _),
+    _ = _(1797031866, _, _),
     _ = _.sSteamBuildDate,
     _ = _() ? ` GMT+0000` : ` GMT-0800`,
     _ = Date.parse(_ + _) / 1e3,
@@ -438104,7 +438317,7 @@ var _ = 1024,
   _ = `ud7CNjXN20U-`,
   _ = _.lazy(() =>
     _(
-      () => import(`./chunk~37f46d878b.js?contenthash=CwmA1_oG`),
+      () => import(`./chunk~37f46d878b.js?contenthash=CK8DyHrG`),
       [],
       import.meta.url,
     ),
@@ -438149,7 +438362,7 @@ function _(_) {
 var _ = `ASeGpOxEMuk-`,
   _ = _.lazy(() =>
     _(
-      () => import(`./chunk~0ccfa34748.js?contenthash=BVQX13XF`),
+      () => import(`./chunk~0ccfa34748.js?contenthash=DJWd1JbN`),
       [],
       import.meta.url,
     ),
@@ -444460,7 +444673,7 @@ function _() {
 }
 var _ = _.lazy(() =>
   _(
-    () => import(`./chunk~afd6b5d460.js?contenthash=D4NND0E5`),
+    () => import(`./chunk~afd6b5d460.js?contenthash=D__YVGfg`),
     __vite__mapDeps([
       87, 1, 2, 16, 17, 6, 18, 4, 5, 7, 8, 3, 9, 12, 19, 20, 14, 21, 31, 32, 33,
       34, 82, 88,
@@ -459185,7 +459398,7 @@ var _ = class {
   },
   _ = _.lazy(() =>
     _(
-      () => import(`./chunk~7f7a933e18.js?contenthash=BnIhbUTa`),
+      () => import(`./chunk~7f7a933e18.js?contenthash=B68sbX-v`),
       [],
       import.meta.url,
     ),
@@ -460959,7 +461172,7 @@ function _() {
 }
 var _ = _.lazy(() =>
   _(
-    () => import(`./chunk~61cfadc62b.js?contenthash=S_Cg5jBO`),
+    () => import(`./chunk~61cfadc62b.js?contenthash=Dgpu8eg4`),
     __vite__mapDeps([
       82, 1, 2, 16, 17, 6, 18, 4, 5, 7, 8, 3, 9, 12, 19, 20, 14, 21,
     ]),

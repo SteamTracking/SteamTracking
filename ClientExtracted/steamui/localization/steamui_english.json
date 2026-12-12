@@ -8119,6 +8119,7 @@
     "Settings_Developer_WiFi_Title": "Wi-Fi",
     "Settings_Developer_WifiPowersave": "Enable Wi-Fi Power Management",
     "Settings_Developer_WifiPowersave_Desc": "Disabling power management may increase connection reliability on 5GHz networks",
+    "Settings_Developer_WifiPowersave_Playtime_Desc": "Wi-Fi power management stays on in Playtime mode. To change this setting, open the Quick Access Menu and turn off Playtime mode in the Performance tab.",
     "Settings_Display_AdaptiveBrightness": "Enable Adaptive Brightness",
     "Settings_Display_AdjustDisplayColors": "Adjust Display Colors",
     "Settings_Display_Advanced_Header": "Advanced",

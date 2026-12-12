@@ -1337,9 +1337,11 @@ ${LANGUAGE}
 %s: failed to load platform app
 %s: failed to load platform app extended section
 %s: failed to open %s: %s\n
+%s: failed to read host lifetime fd: %d\n
 %s: failed to refresh platform data
 %s: failed to retrieve system version details\n
 %s: failed to run command: %s\n
+%s: fd %d is not the host lifetime pipe\n
 %s: file does not exist, assuming success: %s
 %s: firing update available notification[%d]: %s
 %s: forcing desktopui via -nobigpicture\n
@@ -1350,6 +1352,7 @@ ${LANGUAGE}
 %s: found device: %s
 %s: found registry default startup mode: %d\n
 %s: found registry override startup mode: %d\n
+%s: host steam exited, shutting down\n
 %s: ignoring gamepadui request via registry for SteamOS\n
 %s: ignoring request because trim is unsupported
 %s: login advertising error: failed to create advertisement object
@@ -1899,6 +1902,7 @@ ${LANGUAGE}
 *ZN16CSleepController10InitializeEvEUlRK30CSleepManager_GetState_RequestR31CSleepManager_GetState_ResponseE_
 *ZN16CSleepController10InitializeEvEUlRK34CSleepManager_RequestSleep_RequestR35CSleepManager_RequestSleep_ResponseE_
 *ZN16CSleepController10InitializeEvEUlRK40CSleepManager_SwitchToPowerState_RequestR41CSleepManager_SwitchToPowerState_ResponseE_
+*ZN16CSleepController10InitializeEvEUlvE_
 *ZN17CSteamOSTelemetry10InitializeEvE27CWebUISteamOSSLSGetStateJob
 *ZN17CSteamOSTelemetry10InitializeEvE29CWebUISteamOSSLSSetEnabledJob
 *ZN17CSteamOSTelemetry10InitializeEvE35CWebUISteamOSSLSSetPluginEnabledJob
@@ -2529,6 +2533,7 @@ ${LANGUAGE}
 -silent
 -singleapp
 -sls-skip-version-check
+-steam-lifetime-fd
 -steam_game %d
 -steamconsole
 -steamdeckdisplay
@@ -14438,7 +14443,7 @@ Deactivated
 Debit Card (Nodwin)
 Debug
 DebugStatsSystem
-Dec  8 2026 22:09:26
+Dec 12 2026 00:08:08
 December
 Decipher Only
 Deckard
@@ -15762,6 +15767,7 @@ Fail
 Failed
 Failed Dependency
 Failed To Load %s for App ID %u, Controller %u: %s\n
+Failed To Load Game Bundled Path for App ID %u, Controller %u: %s (exists: %d)\n
 Failed creating HTML browser %s: %s
 Failed creating file mapping %s\n
 Failed creating offscreen shared JS context
@@ -16970,7 +16976,7 @@ Game
 Game %s is not currently recording, can't save an instant clip\n
 Game %s is not running\n
 Game %s timeline missing, can't save an instant clip\n
-Game Action Block Failed to Load for App %d: %s
+Game Action Block Failed to Load for App %d: %s (exists: %d)
 Game Managed Item
 Game Recording - Already have active recording. Can't start one for %s while %s is recording\n
 Game Recording - Already starting %s when request for %s game arrived\n
@@ -17607,6 +17613,8 @@ Home
 HorizScrollBar
 Host
 Host app query failed for desktop file: %s\n
+HostLifetime
+HostLifetimeThread
 HostPlayAudio
 HostStringToNetAdr
 Hosting
@@ -19096,6 +19104,7 @@ LoadOverviewData
 LoadTGA: Only type 2 and 10 targa RGB images supported\n
 LoadUserSettingsData
 Loaded Config for %s for App ID %u, Controller %u: %s\n
+Loaded Config for Game Bundled Path for App ID %u, Controller %u: %s\n
 Loaded Config for RemotePlayConfig for App ID %u, Controller %u: %s\n
 Loaded SDL version %s\n
 LoaderWindowSynchronization
@@ -26776,6 +26785,7 @@ VR capture behind
 VR frame captured
 VR frame ready, buffer full
 VR frame ready, buffer ready
+VR playtime mode %d: wifi power management %d
 VR session running; can't start %s
 VR sleep done
 VR sleep until capture
@@ -27111,6 +27121,7 @@ Warning: tried to set config selection to invalid URL
 Warning: unknown JFIF revision number %d.%02d
 Warning: wayland init failed, some functionality may be unavailable\n
 WasSpectating
+WatchHostSteamLifetime
 WatchVideo
 We didn't think %d was a connected controller?
 We don't know about process %u for window %llu
@@ -42390,6 +42401,7 @@ pthread_rwlock_unlock
 pthread_rwlock_wrlock
 pthread_self
 pthread_setspecific
+pthread_sigmask
 pthreads futex robust_list is corrupt
 ptr + escape_overhead < s
 ptr 0x%p,
@@ -43696,6 +43708,7 @@ sig_alg
 sig_algor
 sigaction
 sigalgs
+sigfillset
 signTool
 signToolCert
 signal

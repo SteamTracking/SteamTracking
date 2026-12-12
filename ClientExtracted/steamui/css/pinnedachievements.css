@@ -22,6 +22,7 @@
     filter 0.2s ease-in-out,
     box-shadow 0.2s ease-in-out;
   display: flex;
+  position: relative;
 }
 .QVhrOAytWng-:hover,
 .QVhrOAytWng-:focus-within {
@@ -78,6 +79,7 @@
 }
 .OKiuZfoJJfo- > :first-child {
   border-top: none;
+  position: static;
 }
 .ETIQ7fGYNMw- {
   width: 21.6px;

@@ -11,7 +11,7 @@ import {
   u as l,
   y as u,
 } from "./chunk~ede3e357a2.js?contenthash=Cc5o6zVM";
-import { x as d } from "./library.js?contenthash=D-hiFXAo";
+import { x as d } from "./library.js?contenthash=COKBjvHh";
 var f =
     /((?:(?:https?:)|(?:www[.,])|(?:[!#-;=?-Z\\^-~]+[.,](?:(?:[a-zA-Z]{2,4}[.?]*[/\\?#])|(?:(?:biz|com|gallery|in|name|net|online|org|tech|trade|xyz)(?=\W|$)))))(?:[^ː\s"<>[\]]*[^\s"<>[\],.ː:])?)/,
   p = /^(steam|ftp|https?):\/\//;

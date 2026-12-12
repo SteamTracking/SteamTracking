@@ -36,7 +36,9 @@ function _(_) {
 function _(_, _) {
   if (!_) return !1;
   let _ = _(window.location.href) == `news`;
-  switch ((_.GetEventType(), _.appid, _)) {
+  switch (
+    (_.GetEventType() == 36 || _.BIsCreatorHomeSaleLanding(), _.appid, _)
+  ) {
     case `view`:
       return _ && !_();
     case `communityview`:
@@ -159,9 +161,11 @@ function _(_, _, _, _) {
     case `previewsale`:
       return _ + `partnerevents/previewsale/` + _;
     case `admin`:
-      return _
-        ? `${_}curator/${_.clanSteamID.GetAccountID()}/admin/creatorhome_link`
-        : _ + `partnerevents`;
+      return _.BIsCreatorHomeSaleLanding()
+        ? `${_}curator/${_.clanSteamID.GetAccountID()}/admin/creatorhome_sales`
+        : _
+          ? `${_}curator/${_.clanSteamID.GetAccountID()}/admin/creatorhome_link`
+          : _ + `partnerevents`;
     case `community_announcehub`:
       return _ + `announcements`;
     case `newshub`: {

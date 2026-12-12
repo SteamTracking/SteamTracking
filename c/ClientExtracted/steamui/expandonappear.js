@@ -10,7 +10,7 @@ import {
   _,
   _,
 } from "./chunk~ede3e357a2.js?contenthash=Cc5o6zVM";
-import { _ } from "./library.js?contenthash=D-hiFXAo";
+import { _ } from "./library.js?contenthash=COKBjvHh";
 var _ =
     /((?:(?:https?:)|(?:www[.,])|(?:[!#-;=?-Z\\^-~]+[.,](?:(?:[a-zA-Z]{2,4}[.?]*[/\\?#])|(?:(?:biz|com|gallery|in|name|net|online|org|tech|trade|xyz)(?=\W|$)))))(?:[^ː\s"<>[\]]*[^\s"<>[\],.ː:])?)/,
   _ = /^(steam|ftp|https?):\/\//;

@@ -310,6 +310,7 @@ message CPublishedFile_GetItemInfo_Response {
 	optional uint32 update_time = 1;
 	repeated .CPublishedFile_GetItemInfo_Response.WorkshopItemInfo workshop_items = 2;
 	repeated fixed64 private_items = 3;
+	repeated fixed64 banned_items = 4;
 }
 
 message CPublishedFile_GetUserFiles_Request {
@@ -702,6 +703,7 @@ message CPublishedFile_GetItemChanges_Response {
 
 	optional uint32 update_time = 1;
 	repeated .CPublishedFile_GetItemChanges_Response.WorkshopItemInfo workshop_items = 2;
+	repeated fixed64 banned_items = 3;
 }
 
 message CPublishedFile_GetContentDescriptors_Request {

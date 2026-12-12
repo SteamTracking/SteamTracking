@@ -119,7 +119,7 @@ const __vite__mapDeps = (
       "../../../css/applications/store/chunk~ea6751f6d0.css",
       "../../../css/applications/store/chunk~f852ef005f.css",
       "./chunk~379edc388d.js",
-      "../../../css/applications/store/chunk~bbf4f5dc0e2.css",
+      "../../../css/applications/store/chunk~bbf4f5dc0e.css",
       "../../../css/applications/store/chunk~60675c9a27.css",
       "./chunk~432f9c68b6.js",
       "./chunk~7401689b78.js",
@@ -470,6 +470,7 @@ import { _ } from "./chunk~f169880238.js";
 import { _, _ } from "./chunk~15f90ada43.js";
 import { _, _ } from "./chunk~9eea33c2a2.js";
 import { _, _, _, _ } from "./chunk~4c65b375ad.js";
+import { _ } from "./chunk~10e8e3d739.js";
 import { _ } from "./chunk~71ac6b59f3.js";
 var _ = _(_(), 1);
 function _(_) {
@@ -17743,7 +17744,7 @@ function _() {
     _ = _();
   _.useEffect(() => {
     if (_)
-      return SteamClient.BrowserView.RegisterForMessageFromParent((_) => {
+      return _((_) => {
         _ == `OnCloseSaveHardwareDialog` &&
           _.invalidateQueries({
             queryKey: _(_.steamid),

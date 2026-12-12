@@ -438,7 +438,7 @@ ${HELP_BASE_URL}/faqs/view/4F8E-AE41-B6B1-F836
 ${HELP_BASE_URL}/wizard/HelpChangePassword
 ${HELP_BASE_URL}en/ticketmaster/ticket/${}
 ${HELP_BASE_URL}en/wizard/HelpRequest/${}
-${HELP_BASE_URL}faqs/view/${YVe}
+${HELP_BASE_URL}faqs/view/${LHe}
 ${HELP_BASE_URL}faqs/view/${url_code}
 ${HELP_BASE_URL}faqs/view/${}
 ${HELP_BASE_URL}faqs/view/02F5-ACB2-6038-0F36
@@ -1008,15 +1008,14 @@ ${STATS_BASE_URL}sales/details/?gid=${}&clanid=${}
 ${STATS_BASE_URL}steamdeck/reservations/
 ${STEAMTV_BASE_URL}parental/ajaxunlock
 ${STORE_BASE_URL}
-${STORE_BASE_URL}${A8e}
-${STORE_BASE_URL}${Pyi}
-${STORE_BASE_URL}${V8e}
+${STORE_BASE_URL}${Kyi}
 ${STORE_BASE_URL}${_ ? "events/ajaxgeteventdetailsforedit/" : "events/ajaxgeteventdetails/"}
 ${STORE_BASE_URL}${_ ? `events/ajaxgeteventdetailsforedit/` : `events/ajaxgeteventdetails/`}
 ${STORE_BASE_URL}${_ ? `saleaction/ajaxpreviewgetsaledynamicappqueryforuser` : `saleaction/ajaxgetsaledynamicappqueryforuser`}
 ${STORE_BASE_URL}${_ ? `saleaction/ajaxpreviewsaledynamicappquery` : `saleaction/ajaxgetsaledynamicappquery`}
+${STORE_BASE_URL}${_5e}?gid=${}
 ${STORE_BASE_URL}${image_url}
-${STORE_BASE_URL}${k8e}?gid=${}
+${STORE_BASE_URL}${k5e}
 ${STORE_BASE_URL}${m_strStoreURLPath}
 ${STORE_BASE_URL}${newshubUrl}
 ${STORE_BASE_URL}${store_path}
@@ -1027,6 +1026,7 @@ ${STORE_BASE_URL}${strURLPath}
 ${STORE_BASE_URL}${type}
 ${STORE_BASE_URL}${url_path}
 ${STORE_BASE_URL}${url}
+${STORE_BASE_URL}${v5e}
 ${STORE_BASE_URL}${}
 ${STORE_BASE_URL}${}${_ ? `?${}` : ``}
 ${STORE_BASE_URL}${}/${id}${_ ? `?${}` : ``}

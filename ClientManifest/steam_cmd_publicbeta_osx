@@ -1,6 +1,6 @@
 "osx"
 {
-	"version"		"1796774824"
+	"version"		"1797037477"
 	"ostype"		"macos1015"
 	"steamcmd_public_all"
 	{
@@ -10,11 +10,11 @@
 	}
 	"steamcmd_bins_osx"
 	{
-		"file"		"steamcmd_bins_osx.zip.519e97ab6cb54e6f49549eedfcbf7a8dd49daafe"
-		"size"		"25568970"
-		"sha2"		"daaacacac619253dc2f3a821bd380146af085eb536837451daabbf1d6d31f491"
-		"zipvz"		"steamcmd_bins_osx.zip.vz.1b32145220ea2531624acf58595c771b08723eca_15929368"
-		"sha2vz"		"bb42988b4d5a57a25762d68e33e756884d89caea5c0c6a27dcb4ab3857edd683"
+		"file"		"steamcmd_bins_osx.zip.68d16b96d6496de0b44af6fe208c46a8db44baf6"
+		"size"		"25572295"
+		"sha2"		"fbf037ce54543bcad77c80693a6297888c1b05da45d25213361ddc1f3f8322b3"
+		"zipvz"		"steamcmd_bins_osx.zip.vz.e475dda1b7df30fbe17630465d582211b1703045_15931952"
+		"sha2vz"		"a5b0b50cbfee67c28074b051ec4cfcdeec965eb29b9e06916612f80eea15a140"
 	}
 	"steamcmd_breakpad_osx"
 	{
@@ -26,19 +26,19 @@
 	}
 	"steamcmd_osx"
 	{
-		"file"		"steamcmd_osx.zip.0109b3f629509170823bf36b13b5e9a9267d83fb"
-		"size"		"5978911"
-		"sha2"		"88544a0b55e92ae8d33f52e23d63a39bfe02d4989dc232bc127de39e6e2def51"
-		"zipvz"		"steamcmd_osx.zip.vz.9e0efa2a578ce16334f12ff829ae97663106eefe_4505853"
-		"sha2vz"		"79b3b549f88c660998bc17444c032723545d9d8af3e1681fd2b033377b6f343a"
+		"file"		"steamcmd_osx.zip.65a0429b9ef080e4def5a220023f9a255f557feb"
+		"size"		"5978980"
+		"sha2"		"2a16704a8b7eceeedef7ce8c849fdac3d0955b3df50d5dcef6a72696a0fda0dc"
+		"zipvz"		"steamcmd_osx.zip.vz.2abda21b3604cf2d601a3c27f9fc50344b92d7e6_4506466"
+		"sha2vz"		"c84452a8b822cd491b32aa81458f344827a061adc388b04488fd8c8dab4787d0"
 		"IsBootstrapperPackage"		"1"
 	}
 }
 "kvsign2"
 {
-	"osx"		"3db29a9e4d4292aefcb52148f0bbb600b9f00b674aea9799b448f0b812055f1795df178878b92dc22bf0400ff5824f54116bad5b3fdf8e3a883245bc8033ff08"
+	"osx"		"74c1a06baed4932e419b37d281f5787d06d1199ea0c9025cf0f210e7f236a0715339c28508c27fcffc13551d4e909e062f6f8b8e0365bbf7015d75a5be42da00"
 }
 "kvsignatures"
 {
-	"osx"		"44508032e612a2ac985aa833cefb858a1c158edfa5ffa73329910f9305d89700dfc33de3b1a4d52d8d4cc5fc999415347f5e55fb769bb9d3a5a72bd0e420ee13802b90a86f4c415aa15baebfc112266e9e4f9bbd69289acebf5fc3d39302a99521a85693bf2f56cb3d81950aa1e49393fa6357a49096c674407a54df5273cda7"
+	"osx"		"136329e830e702137cbc401da9a52d6f139db160bf7762f0e4d2ca65f190c2f0f4f82ba776a54fd95bd9eda3f0c41606c0d6223a1a726517f5c9db8756c13294b1c773fc7c5a1c8fae1ec924b31a7c1f1547ed371c018d8517534659df58da589747819ddbb56ff7f5babd460c53986f7bf29813e8c273f0f9b5312d231c3999"
 }

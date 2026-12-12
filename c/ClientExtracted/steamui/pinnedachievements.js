@@ -1,11 +1,11 @@
 import { _ } from "./chunk~f025431ab0.js?contenthash=C8f2gWku";
-import { _, _ } from "./chunk~3126832f23.js?contenthash=B40GC_DU";
-import { _, _, _, _, _ } from "./chunk~6780060d19.js?contenthash=BYNUKqnG";
+import { _, _, _ } from "./chunk~3126832f23.js?contenthash=B40GC_DU";
+import { _, _, _, _, _ } from "./chunk~6780060d19.js?contenthash=C1EowFDg";
 import { _ } from "./chunk~7f38fefeac.js?contenthash=B2NENpWg";
-import { _, _ } from "./chunk~fac4c69429.js?contenthash=Cwp7tNin";
+import { _, _ } from "./chunk~fac4c69429.js?contenthash=B3cPJHG0";
 import { _ } from "./chunk~9302435e81.js?contenthash=DpC9ZrAj";
 import { _ } from "./chunk~726542bc75.js?contenthash=Pe9U2pKI";
-import { _, _ } from "./chunk~971d501580.js?contenthash=DWxr6bSr";
+import { _, _ } from "./chunk~95681666c7.js?contenthash=9ZPlzoDO";
 import {
   _,
   _,
@@ -25,7 +25,7 @@ import {
   _,
   _,
   _,
-} from "./chunk~5ad53110ba.js?contenthash=BBbsLIpJ";
+} from "./chunk~5ad53110ba.js?contenthash=B3krLg4g";
 var _ = _(_(), 1),
   _ = `hBLCLdn2tcs-`,
   _ = `bN6u4xtOHtc-`,
@@ -37,11 +37,71 @@ var _ = _(_(), 1),
   _ = _(),
   _ = 4;
 function _(_) {
+  let _ = _.ownerDocument.defaultView;
+  for (let _ = _.parentElement; _ && _; _ = _.parentElement)
+    if (/auto|scroll/.test(_.getComputedStyle(_).overflowY)) return _;
+  return _.ownerDocument.scrollingElement;
+}
+function _() {
+  return _((_) => {
+    let _ = _?.ownerDocument.defaultView;
+    if (!_ || !_) return;
+    let _ = _(_),
+      _ = _ == _.ownerDocument.scrollingElement,
+      _ = _.offsetHeight,
+      _ = _.getBoundingClientRect().bottom,
+      _ = () => {
+        ((_ = _.offsetHeight), (_ = _.getBoundingClientRect().bottom));
+      },
+      _ = new _.ResizeObserver(() => {
+        let _ = _.devicePixelRatio,
+          _ =
+            (_.getBoundingClientRect().height -
+              (parseFloat(_.style.paddingBottom) || 0)) *
+            _;
+        _.style.paddingBottom = `${Math.max(0, Math.ceil(_ - 0.01) - _) / _}px`;
+        let _ = _.getBoundingClientRect(),
+          _ =
+            _ || !_
+              ? {
+                  top: 0,
+                  bottom: _.innerHeight,
+                }
+              : _.getBoundingClientRect(),
+          _ = Math.round((_.bottom - _) * _);
+        (_ &&
+          _.scrollTop > 0 &&
+          _.top < _.top &&
+          _ < _.bottom &&
+          _ != 0 &&
+          (_.scrollTop += _ / _),
+          _());
+      });
+    _.observe(_);
+    let _ = () => {
+      _.offsetHeight == _ && _();
+    };
+    return (
+      _.ownerDocument.addEventListener(`scroll`, _, {
+        capture: !0,
+        passive: !0,
+      }),
+      () => {
+        (_.disconnect(),
+          _.ownerDocument.removeEventListener(`scroll`, _, {
+            capture: !0,
+          }));
+      }
+    );
+  }, []);
+}
+function _(_) {
   let { appid: _, showGlobalRate: _ } = _(),
     { isPinned: _ } = _(),
     _ = _(),
     _ = _(),
     { data: _ } = _(_),
+    _ = _(),
     _ = (0, _.useMemo)(() => {
       let _ = new Map();
       for (let _ of _?.groups ?? [])
@@ -73,6 +133,7 @@ function _(_) {
   return !_ || !_
     ? null
     : (0, _.jsxs)(_, {
+        ref: _,
         direction: `column`,
         gap: _.length > 0 ? `0` : `2`,
         paddingTop: {
@@ -185,10 +246,8 @@ function _(_) {
         propertyName: `transform`,
       });
   }, [_, _]);
-  let _ = (0, _.useId)(),
-    _ = _
+  let _ = _
       ? {
-          focusRingSizeElementID: _,
           onButtonDown: (_) => {
             let _ =
               _.detail?.button == _.BUMPER_LEFT
@@ -220,7 +279,6 @@ function _(_) {
         _.isDragging && !_.draggingOver && `SUzEIytDHSo-`,
         _ && `gRleWv2icIA-`,
       ),
-      _: _ ? _ : void 0,
       ref: _.innerRef,
       ..._.draggableProps,
       ..._.dragHandleProps,

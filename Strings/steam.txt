@@ -762,6 +762,7 @@ $ORIGIN
 %s: exec failed: %d\n
 %s: exiting\n
 %s: failed to build environment for process launch\n
+%s: failed to create pipe: %d\n
 %s: failed to create pipe\n
 %s: failed to create steam config path: '%s'\n
 %s: failed to find steam root directory: '%s'\n
@@ -779,6 +780,7 @@ $ORIGIN
 %s: lseek start failed: %s\n
 %s: mkstemp %s: errno %s\n
 %s: moving existing file failed: '%s' -> '%s' errno: %d (%s)\n
+%s: no argv[0], can't re-execute steam\n
 %s: no free backup name for '%s'\n
 %s: no such process %d - %d\n
 %s: none\n
@@ -1063,10 +1065,9 @@ $ORIGIN
 *secretlen too small
 ++CCUNG
 ++CCUNG%s: __pos (which is %zu) > __size (which is %zu)
-++CCUNG;
-++CCUNG`!
 ++CCUNGpure virtual method called\n
 ++CCUNGstd::exception
+++CCUNG{/
 +XlA
 +automatic
 +login
@@ -1114,6 +1115,7 @@ $ORIGIN
 --enable
 --error
 --forward-fd=%d
+--pass-fd=%d
 --terminate-when-signaled
 --title
 --warning
@@ -1206,6 +1208,7 @@ $ORIGIN
 -skipsystemcheck
 -srt-logger-opened
 -stack=
+-steam-lifetime-fd
 -steamchina
 -steamconsole
 -steamdeck
@@ -2083,6 +2086,8 @@ $ORIGIN
 00000000
 00010203040506070809101112131415161718192021222324252627282930313233343536373839404142434445464748495051525354555657585960616263646566676869707172737475767778798081828384858687888990919293949596979899
 00:00:00
+00:07:57
+00:08:04
 01 (default)
 01/01/00
 0123456789
@@ -2662,8 +2667,6 @@ $ORIGIN
 21IWorkThreadPoolSignal
 21UserSystemInformation
 222x
-22:09:14
-22:09:20
 22CBaseScheduledFunction
 22CClanMatchEventByRange
 22CClientStructNetPacket
@@ -5295,7 +5298,7 @@ Date
 Days
 Debit Card (Nodwin)
 Debug
-Dec  8 2026
+Dec 12 2026
 December
 Decipher Only
 Deckard
@@ -6207,6 +6210,7 @@ ForceUpdateNextRestart: %p\n
 Forced Off
 Forcing a fatal error
 ForkAndRunProcess
+ForwardLifetimeTrackerFd
 Found
 Found invalid proto option data for:
 Found pending update
@@ -9739,7 +9743,7 @@ StartSteamRTLogger
 Starting packet has timeout of 0?  Caller should not have sent it!
 Startup
 Startup - Steam Client launched with: %s%s
-Startup - updater built Dec  8 2026 22:09:20
+Startup - updater built Dec 12 2026 00:08:04
 State
 StaticFileWriterThread()
 Steam

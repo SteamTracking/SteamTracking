@@ -197,7 +197,6 @@ $ORIGIN
 *N12_GLOBAL__N_122generic_error_categoryE
 ++CCUNG
 ++CCUNG%s: __pos (which is %zu) > __size (which is %zu)
-++CCUNG:
 ++CCUNGstd::exception
 -- Hierarchical Call Graph --\n
 -- Profile scopes sorted by average time (including children) --
@@ -285,6 +284,8 @@ $ORIGIN
 /tmp/steam_monitor.log.last
 /usr
 /usr/bin/crosdisk %s
+00:07:57
+00:07:59
 0123456789
 0123456789ABCDEF
 0123456789abcdef
@@ -317,8 +318,6 @@ $ORIGIN
 20CUniformRandomStream
 20IUniformRandomStream
 21CUtlCStringConversion
-22:09:14
-22:09:18
 24CDirWatcherPollingThread
 31CAdHocValidation_SimpleCallback
 7CUtlMapI10CUtlStringN19CDirContentsWatcher13FileWatchDataEi8CDefLessE
@@ -434,7 +433,7 @@ DF32x
 DF64_
 DF64x
 DONT_BREAK_ON_ASSERT
-Dec  8 2026
+Dec 12 2026
 Deleting thread object from the thread, this is bad
 Don't know how to check filesystem type on POSIX!
 DumpMemTrackingStats %d %d \n

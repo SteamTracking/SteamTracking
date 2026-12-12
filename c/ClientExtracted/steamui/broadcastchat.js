@@ -58,18 +58,18 @@ import {
   _,
   _,
   _,
-} from "./chunk~6780060d19.js?contenthash=BYNUKqnG";
+} from "./chunk~6780060d19.js?contenthash=C1EowFDg";
 import { _ } from "./chunk~7f38fefeac.js?contenthash=B2NENpWg";
-import { _, _, _, _, _ } from "./chunk~1fa4b8f2ff.js?contenthash=DfKJIvF2";
-import { _, _, _, _, _, _ } from "./chunk~fac4c69429.js?contenthash=Cwp7tNin";
-import { _, _, _ } from "./chunk~6b8ddcaac8.js?contenthash=BIUhPHmC";
-import { _ } from "./chunk~008c00a198.js?contenthash=C6JdcOWa";
-import { _, _, _, _, _ } from "./chunk~cbbb6ae37c.js?contenthash=CnIQAUjq";
+import { _, _, _, _, _ } from "./chunk~1fa4b8f2ff.js?contenthash=B03IWWbH";
+import { _, _, _, _, _, _ } from "./chunk~fac4c69429.js?contenthash=B3cPJHG0";
+import { _, _, _ } from "./chunk~6b8ddcaac8.js?contenthash=BGBakYT8";
+import { _ } from "./chunk~008c00a198.js?contenthash=DphiUpUK";
+import { _, _, _, _, _ } from "./chunk~cbbb6ae37c.js?contenthash=Crd3WoF4";
 import { _ } from "./chunk~9302435e81.js?contenthash=DpC9ZrAj";
 import "./chunk~6efc40bd45.js?contenthash=BD8MmAIt";
 import { _ } from "./chunk~25a6634263.js?contenthash=DFHxRlLQ";
 import { _, _ } from "./chunk~ede3e357a2.js?contenthash=Cc5o6zVM";
-import { _, _, _, _, _, _, _, _, _ } from "./library.js?contenthash=D-hiFXAo";
+import { _, _, _, _, _, _, _, _, _ } from "./library.js?contenthash=COKBjvHh";
 import {
   _,
   _,
@@ -78,10 +78,10 @@ import {
   _,
   _,
   _,
-} from "./chunk~10c934b72c.js?contenthash=DG8Ocr8s";
+} from "./chunk~10c934b72c.js?contenthash=D9hSSd8J";
 import { _ } from "./chunk~103fa94b69.js?contenthash=jEOtRBMw";
 import { _, _, _, _, _, _ } from "./chunk~f25232ab1e.js?contenthash=DxqY1Uao";
-import { _, _, _, _, _ } from "./chunk~70c16cc80c.js?contenthash=BWJ-HHuK";
+import { _, _, _, _, _ } from "./chunk~70c16cc80c.js?contenthash=D5Pm6_CP";
 import {
   _,
   _,
@@ -92,14 +92,14 @@ import {
   _,
   _,
   _,
-} from "./chunk~a19d1add1e.js?contenthash=039Sg59j";
-import { _ } from "./chunk~9a3ef4764b.js?contenthash=BZgIADW9";
+} from "./chunk~a19d1add1e.js?contenthash=zWqW4-BG";
+import { _ } from "./chunk~9a3ef4764b.js?contenthash=CWfYd5Zi";
 import { _ } from "./chunk~31ad425656.js?contenthash=_TsKeIxN";
-import "./chunk~8681f5c764.js?contenthash=BaUzzwL7";
-import { _, _, _ } from "./chunk~a292304e38.js?contenthash=DLi1xY3a";
-import { _, _ } from "./chunk~971d501580.js?contenthash=DWxr6bSr";
-import { _, _ } from "./chunk~5f339e9a5f.js?contenthash=VBA05vof";
-import "./chunk~92931c6310.js?contenthash=BhyUsNAh";
+import "./chunk~8681f5c764.js?contenthash=Bsrj-lbE";
+import { _, _, _ } from "./chunk~a292304e38.js?contenthash=DRSPZi4e";
+import { _, _, _ } from "./chunk~95681666c7.js?contenthash=9ZPlzoDO";
+import { _, _ } from "./chunk~5f339e9a5f.js?contenthash=ToOROZID";
+import "./chunk~92931c6310.js?contenthash=CIejiiNt";
 var _ = _(_(), 1),
   _ = class _ extends _.Message {
     static ImplementsStaticInterface() {}
@@ -2393,6 +2393,7 @@ var _ = _(_(), 1),
     Button: () => _,
     Icon: () => _,
     MinWidth: () => _,
+    SimpleFocus: () => _,
     "Size-1": () => _,
     "Size-2": () => _,
     "Size-3": () => _,
@@ -2406,6 +2407,7 @@ var _ = _(_(), 1),
     default: () => _,
   }),
   _ = `Yyx5Rkc0C04-`,
+  _ = `LLan086m3yE-`,
   _ = `_-56FHcFNl2U-`,
   _ = `hRuF7XXiT3w-`,
   _ = `j8iZOirRLc8-`,
@@ -2420,6 +2422,7 @@ var _ = _(_(), 1),
   _ = `n-Q3jnI7IeY-`,
   _ = {
     Button: _,
+    SimpleFocus: _,
     "Size-1": `_-56FHcFNl2U-`,
     Icon: _,
     "Size-2": `j8iZOirRLc8-`,
@@ -2610,6 +2613,7 @@ function _(_) {
       : _,
     _ = _ ? void 0 : _,
     _ = _ ?? _?.focusable ?? !!_,
+    _ = _ && (_ || !!_),
     _ = _(`Button`, _),
     _ = {
       type: `button`,
@@ -2620,16 +2624,17 @@ function _(_) {
           size: _,
           minWidth: _,
           color: _,
-          className: (0, _.default)(_, _ && `hRuF7XXiT3w-`),
+          className: (0, _.default)(_, _ && `hRuF7XXiT3w-`, _ ? _() : _),
           onClick: _,
         },
         _,
       ),
       children: _,
     };
-  return _ && (_ || _)
+  return _
     ? (0, _.jsx)(_, {
         ..._,
+        noFocusRing: !0,
         ...(_ || {}),
         focusable: _,
       })
@@ -2657,7 +2662,7 @@ function _(_) {
         variant: _,
         size: _,
         minWidth: _,
-        className: (0, _.default)(_, _ && `hRuF7XXiT3w-`, _()),
+        className: (0, _.default)(_, _ && `hRuF7XXiT3w-`, _, _()),
       },
       _,
     );

@@ -111,6 +111,7 @@ import {
   _,
 } from "./main.js";
 import { _ } from "./chunk~d7992cfd18.js";
+import { _ } from "./chunk~10e8e3d739.js";
 var _ = _(),
   _ = _(_()),
   _ = class _ {
@@ -554,7 +555,7 @@ function _(_) {
     }, [_]),
     _.useEffect(
       () =>
-        SteamClient.BrowserView.RegisterForMessageFromParent((_) => {
+        _((_) => {
           _ == `MarketingMessageDialogReady` &&
             SteamClient.BrowserView.PostMessageToParent(
               `MarketingMessageLegal`,

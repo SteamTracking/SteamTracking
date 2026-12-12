@@ -60,7 +60,7 @@ const __vite__mapDeps = (
       "../../../css/applications/store/chunk~b67e503730.css",
       "./chunk~f6ebb80c8b.js",
       "./chunk~0411c935a1.js",
-      "../../../css/applications/store/chunk~9a4b036952.css",
+      "../../../css/applications/store/chunk~9a4b0369522.css",
       "./chunk~915930a63a.js",
       "../../../css/applications/store/chunk~14131c2b6b.css",
       "../../../css/applications/store/chunk~25b8cff72c.css",
@@ -147,9 +147,10 @@ import {
 import "./chunk~7cbe6011f7.js";
 import { i as Ne } from "./chunk~65da1d3223.js";
 import { r as Pe, t as Fe } from "./chunk~9eea33c2a2.js";
+import { t as Ie } from "./chunk~10e8e3d739.js";
 var H = e(i()),
-  Ie = e(l()),
-  Le = class {
+  Le = e(l()),
+  Re = class {
     m_Preferences = void 0;
     constructor(e) {
       (a(this),
@@ -268,7 +269,7 @@ var H = e(i()),
       (t.set(`sessionid`, M()),
         t.append(`cookiepreferences`, JSON.stringify(this.m_Preferences)));
       try {
-        let n = await Ie.default.post(e, t, { withCredentials: !0 });
+        let n = await Le.default.post(e, t, { withCredentials: !0 });
         if (n.status != 200 || n?.data?.success != 1)
           window.ShowAlertDialog(
             B(`#CookiePref_Error`),
@@ -288,28 +289,28 @@ var H = e(i()),
     TransferCookiePreferencesToSites(e, t) {
       let n = new FormData();
       n.set(`transfer_params`, t);
-      for (let t of e) Ie.default.post(t, n);
+      for (let t of e) Le.default.post(t, n);
     }
   };
-R([u], Le.prototype, `m_Preferences`, void 0);
-var Re = `VK34WouHuaw-`,
-  ze = `_5poRwjVM2xA-`,
-  Be = `f5Yon4sBMms-`,
-  Ve = `dAbDU2dWSc8-`,
+R([u], Re.prototype, `m_Preferences`, void 0);
+var ze = `VK34WouHuaw-`,
+  Be = `_5poRwjVM2xA-`,
+  Ve = `f5Yon4sBMms-`,
+  He = `dAbDU2dWSc8-`,
   U = `FhWHeCBXNTE-`,
   W = `_1jidsj59ecM-`,
   G = `nsVR689da2w-`,
   K = `KRR6D4MqfmI-`,
   q = `ianSd3EEgC4-`,
   J = `GNihUgwOi5E-`,
-  He = `-vGnfVpkS8E-`,
-  Ue = `xexqER2-FTo-`,
-  We = `YBWuxM9Y7u8-`,
-  Ge = `_4ZnBPObA-Zo-`,
-  Ke = `i9VafgXk4E0-`,
-  qe = `wH9bvzYo4Oo-`,
-  Je = `TLijdnKtJ-U-`,
-  Ye = class {
+  Ue = `-vGnfVpkS8E-`,
+  We = `xexqER2-FTo-`,
+  Ge = `YBWuxM9Y7u8-`,
+  Ke = `_4ZnBPObA-Zo-`,
+  qe = `i9VafgXk4E0-`,
+  Je = `wH9bvzYo4Oo-`,
+  Ye = `TLijdnKtJ-U-`,
+  Xe = class {
     m_Preferences = void 0;
     constructor(e) {
       (a(this), (this.m_Preferences = e));
@@ -351,7 +352,7 @@ var Re = `VK34WouHuaw-`,
           this.m_Preferences.game_frame_rate_reporting.toString(),
         ));
       try {
-        let n = await Ie.default.post(e, t, { withCredentials: !0 });
+        let n = await Le.default.post(e, t, { withCredentials: !0 });
         n.status != 200 || n?.data?.success != 1
           ? window.ShowAlertDialog(
               B(`#DataCollectionPref_Error`),
@@ -366,8 +367,8 @@ var Re = `VK34WouHuaw-`,
       }
     }
   };
-R([u], Ye.prototype, `m_Preferences`, void 0);
-var Xe = class e {
+R([u], Xe.prototype, `m_Preferences`, void 0);
+var Ze = class e {
   m_rgSavedHardware = [];
   static s_AccountSavedHardwareStore;
   constructor() {
@@ -389,7 +390,7 @@ var Xe = class e {
   }
   async PostRequest(e, t) {
     try {
-      let n = await Ie.default.post(e, t, { withCredentials: !0 });
+      let n = await Le.default.post(e, t, { withCredentials: !0 });
       return n.status != 200 || n?.data?.success != 1
         ? (window.ShowAlertDialog(
             B(`#SavedHardware_Error_Title`),
@@ -436,15 +437,15 @@ var Xe = class e {
     }
   }
 };
-R([u], Xe.prototype, `m_rgSavedHardware`, void 0);
-function Ze() {
-  return Xe.Get().GetSavedHardware();
+R([u], Ze.prototype, `m_rgSavedHardware`, void 0);
+function Qe() {
+  return Ze.Get().GetSavedHardware();
 }
 var Y = c();
-function Qe(e) {
+function $e(e) {
   let { hw: t, closeModal: n } = e,
     r = H.useCallback(() => {
-      (Xe.Get().DeleteHardware(t.hardware_id), n());
+      (Ze.Get().DeleteHardware(t.hardware_id), n());
     }, [n, t.hardware_id]);
   return (0, Y.jsx)(ae, {
     bDisableBackgroundDismiss: !0,
@@ -455,11 +456,11 @@ function Qe(e) {
     children: B(`#SavedHardware_Delete_Confirm_Desc`, t.friendly_name),
   });
 }
-function $e(e) {
+function et(e) {
   let { hw: t, closeModal: n } = e,
     [r, i] = H.useState(t.friendly_name),
     a = H.useCallback(() => {
-      (Xe.Get().RenameHardware(t.hardware_id, r.trim()), n());
+      (Ze.Get().RenameHardware(t.hardware_id, r.trim()), n());
     }, [r, n, t.hardware_id]);
   return (0, Y.jsx)(ae, {
     bDisableBackgroundDismiss: !0,
@@ -478,7 +479,7 @@ function $e(e) {
     }),
   });
 }
-var et = d((e) => {
+var tt = d((e) => {
     let { hw: t } = e,
       n;
     switch (t.system_info.gaming_device_type) {
@@ -492,16 +493,16 @@ var et = d((e) => {
         n = B(`#HardwareVariant_SteamMachine`);
     }
     return (0, Y.jsxs)(`div`, {
-      className: Ue,
+      className: We,
       children: [
         (0, Y.jsxs)(`div`, {
           children: [
             (0, Y.jsxs)(`div`, {
-              className: We,
+              className: Ge,
               children: [t.friendly_name, ` `],
             }),
             (0, Y.jsxs)(`div`, {
-              className: Ge,
+              className: Ke,
               children: [
                 n && (0, Y.jsx)(`div`, { children: n }),
                 (0, Y.jsx)(`div`, { children: t.system_info.os }),
@@ -528,16 +529,16 @@ var et = d((e) => {
           ],
         }),
         (0, Y.jsxs)(`div`, {
-          className: Ke,
+          className: qe,
           children: [
             (0, Y.jsx)(P, {
-              className: Je,
-              onClick: (e) => D((0, Y.jsx)($e, { hw: t }), E(e)),
+              className: Ye,
+              onClick: (e) => D((0, Y.jsx)(et, { hw: t }), E(e)),
               children: B(`#SavedHardware_Rename`),
             }),
             (0, Y.jsx)(P, {
-              className: qe,
-              onClick: (e) => D((0, Y.jsx)(Qe, { hw: t }), E(e)),
+              className: Je,
+              onClick: (e) => D((0, Y.jsx)($e, { hw: t }), E(e)),
               children: B(`#SavedHardware_Delete`),
             }),
           ],
@@ -545,19 +546,22 @@ var et = d((e) => {
       ],
     });
   }),
-  tt = d(() => {
-    let e = Ze(),
-      t = typeof SteamClient < `u`,
-      n = H.useCallback(() => {
-        window.location.reload();
-      }, []),
-      r = H.useCallback(() => {
-        (window.SteamClient.BrowserView.RegisterForMessageFromParent(n),
-          SteamClient.BrowserView.PostMessageToParent(
-            `ShowSavedHardwareDialog`,
-            ``,
-          ));
-      }, [n]);
+  nt = d(() => {
+    let e = Qe(),
+      t = typeof SteamClient < `u`;
+    H.useEffect(
+      () =>
+        Ie((e) => {
+          e == `OnCloseSaveHardwareDialog` && window.location.reload();
+        }).unregister,
+      [],
+    );
+    let n = H.useCallback(() => {
+      SteamClient.BrowserView.PostMessageToParent(
+        `ShowSavedHardwareDialog`,
+        ``,
+      );
+    }, []);
     return (0, Y.jsxs)(`div`, {
       className: U,
       children: [
@@ -572,33 +576,33 @@ var et = d((e) => {
           ],
         }),
         (0, Y.jsx)(`div`, {
-          className: He,
-          children: e.map((e) => (0, Y.jsx)(et, { hw: e }, e.hardware_id)),
+          className: Ue,
+          children: e.map((e) => (0, Y.jsx)(tt, { hw: e }, e.hardware_id)),
         }),
         (0, Y.jsx)(`div`, {
-          className: Ke,
+          className: qe,
           children:
             t &&
             (0, Y.jsxs)(P, {
               className: `_6xNO-D5DinA-`,
-              onClick: r,
+              onClick: n,
               children: [B(`#SavedHardware_AddNew`), ` `],
             }),
         }),
       ],
     });
   }),
-  nt = null,
-  rt = null;
-function it() {
+  rt = null,
+  it = null;
+function at() {
   return (
-    (nt ||= new Le(I(`cookiepreferences`, `application_config`))),
-    (rt ||= new Ye(I(`storedatapreferences`, `application_config`))),
-    [nt, rt]
+    (rt ||= new Re(I(`cookiepreferences`, `application_config`))),
+    (it ||= new Xe(I(`storedatapreferences`, `application_config`))),
+    [rt, it]
   );
 }
-var at = s(() => {
-    let [e, t] = it(),
+var ot = s(() => {
+    let [e, t] = at(),
       n = (0, H.useCallback)(() => {
         e.SetPreferenceState(1);
       }, [e]),
@@ -609,7 +613,7 @@ var at = s(() => {
     return (0, Y.jsxs)(`div`, {
       children: [
         (0, Y.jsx)(`div`, {
-          className: T(Be, `account_header_line noicon`),
+          className: T(Ve, `account_header_line noicon`),
           children: (0, Y.jsx)(`div`, {
             children: B(`#CookiePref_OptionalCookies_Title`),
           }),
@@ -619,27 +623,27 @@ var at = s(() => {
           children: [
             (0, Y.jsxs)(re, {
               "flow-children": `row`,
-              className: Ve,
+              className: He,
               children: [
                 (0, Y.jsx)(je, {
-                  className: T(Re, e.BIsRejectAll() ? ze : ``),
+                  className: T(ze, e.BIsRejectAll() ? Be : ``),
                   onClick: r,
                   children: B(`#CookiePref_RejectAll`),
                 }),
                 (0, Y.jsx)(je, {
-                  className: T(Re, e.BIsAllowAll() ? ze : ``),
+                  className: T(ze, e.BIsAllowAll() ? Be : ``),
                   onClick: n,
                   children: B(`#CookiePref_AcceptAll`),
                 }),
               ],
             }),
-            (0, Y.jsx)(ot, { settings: e }),
             (0, Y.jsx)(st, { settings: e }),
             (0, Y.jsx)(ct, { settings: e }),
+            (0, Y.jsx)(lt, { settings: e }),
           ],
         }),
         (0, Y.jsx)(`div`, {
-          className: T(Be, `account_header_line noicon`),
+          className: T(Ve, `account_header_line noicon`),
           children: (0, Y.jsx)(`div`, {
             children: B(`#CookiePref_TechnicallyNeccesary_Title`),
           }),
@@ -762,14 +766,14 @@ var at = s(() => {
           ],
         }),
         (0, Y.jsx)(`div`, {
-          className: T(Be, `account_header_line noicon`),
+          className: T(Ve, `account_header_line noicon`),
           children: (0, Y.jsx)(`div`, {
             children: B(`#PrivacySettings_Marketing_Header`),
           }),
         }),
         (0, Y.jsx)(`div`, {
           className: `account_settings_container`,
-          children: (0, Y.jsx)(lt, { settings: e }),
+          children: (0, Y.jsx)(ut, { settings: e }),
         }),
         !!i &&
           (0, Y.jsxs)(Y.Fragment, {
@@ -782,7 +786,7 @@ var at = s(() => {
               }),
               (0, Y.jsx)(`div`, {
                 className: `account_settings_container`,
-                children: (0, Y.jsx)(ut, { settings: t }),
+                children: (0, Y.jsx)(dt, { settings: t }),
               }),
             ],
           }),
@@ -790,7 +794,7 @@ var at = s(() => {
       ],
     });
   }),
-  ot = s((e) => {
+  st = s((e) => {
     let { settings: t } = e,
       n = (0, H.useCallback)(() => {
         t.ToggleRecentApps();
@@ -815,7 +819,7 @@ var at = s(() => {
       }),
     });
   }),
-  st = s((e) => {
+  ct = s((e) => {
     let { settings: t } = e,
       n = (0, H.useCallback)(() => {
         t.ToggleImpressions();
@@ -840,7 +844,7 @@ var at = s(() => {
       }),
     });
   }),
-  ct = s((e) => {
+  lt = s((e) => {
     let { settings: t } = e,
       n = (0, H.useCallback)(() => {
         t.ToggleYouTube();
@@ -904,7 +908,7 @@ var at = s(() => {
       }),
     });
   }),
-  lt = s((e) => {
+  ut = s((e) => {
     let { settings: t } = e,
       n = (0, H.useCallback)(() => {
         t.ToggleUTMEnabled();
@@ -929,7 +933,7 @@ var at = s(() => {
       }),
     });
   }),
-  ut = s((e) => {
+  dt = s((e) => {
     let { settings: t } = e,
       n = (0, H.useCallback)(() => {
         t.ToggleProvideDeckFeeback();
@@ -982,24 +986,24 @@ var at = s(() => {
             ],
           }),
         }),
-        (0, Y.jsx)(tt, {}),
+        (0, Y.jsx)(nt, {}),
       ],
     });
   }),
-  dt = `sML4yrXupis-`,
-  ft = `PN-BLDRmOi8-`,
-  pt = `dbVek-y66VM-`,
-  mt = `G9YiArwIWMc-`,
-  ht = `RLZi3mFotC8-`,
-  gt = `pF1Nwx-LELQ-`,
-  _t = `oWGsep6hjnY-`,
-  vt = `F5865fLuKas-`,
-  yt = `FrKp3u6aEXY-`,
-  bt = `Ygu4WfbzVL8-`,
-  xt = `qpPlg5ibwQY-`,
-  St = `jR5Et-4d2rw-`,
-  Ct = 1422450;
-function wt(e) {
+  ft = `sML4yrXupis-`,
+  pt = `PN-BLDRmOi8-`,
+  mt = `dbVek-y66VM-`,
+  ht = `G9YiArwIWMc-`,
+  gt = `RLZi3mFotC8-`,
+  _t = `pF1Nwx-LELQ-`,
+  vt = `oWGsep6hjnY-`,
+  yt = `F5865fLuKas-`,
+  bt = `FrKp3u6aEXY-`,
+  xt = `Ygu4WfbzVL8-`,
+  St = `qpPlg5ibwQY-`,
+  Ct = `jR5Et-4d2rw-`,
+  wt = 1422450;
+function Tt(e) {
   let { bShowPlaytestOverview: t } = e,
     n = Fe(),
     r = [];
@@ -1010,9 +1014,9 @@ function wt(e) {
         .map((e) => {
           switch (e.status) {
             case 3:
-              return (0, Y.jsx)(Tt, { invite: e }, e.invite_id);
-            default:
               return (0, Y.jsx)(Et, { invite: e }, e.invite_id);
+            default:
+              return (0, Y.jsx)(Dt, { invite: e }, e.invite_id);
           }
         })),
     (0, Y.jsxs)(`div`, {
@@ -1022,7 +1026,7 @@ function wt(e) {
           children: B(`#PlaytestInvites_Title`),
         }),
         (0, Y.jsx)(`div`, {
-          className: T(dt, `account_settings_container`),
+          className: T(ft, `account_settings_container`),
           children:
             n.isLoading || r.length > 0 ? r : B(`#PlaytestInvites_NoInvites`),
         }),
@@ -1045,10 +1049,10 @@ function wt(e) {
     })
   );
 }
-function Tt(e) {
+function Et(e) {
   let { invite: t } = e,
     n = t.appid,
-    r = jt(t.appid)?.GetName() ?? t.app_name,
+    r = Mt(t.appid)?.GetName() ?? t.app_name,
     i = H.useCallback(
       (e) => {
         se(E(e), `steam://open/games/details/${n}`);
@@ -1056,10 +1060,10 @@ function Tt(e) {
       [n],
     );
   return (0, Y.jsxs)(`div`, {
-    className: ft,
+    className: pt,
     children: [
       (0, Y.jsx)(`div`, {
-        className: pt,
+        className: mt,
         children: (0, Y.jsx)(`span`, {
           children: B(`#PlaytestInvites_Welcome`, r),
         }),
@@ -1080,10 +1084,10 @@ function Tt(e) {
     ],
   });
 }
-function Et(e) {
+function Dt(e) {
   let { invite: t } = e,
     n = g(),
-    r = jt(t.appid),
+    r = Mt(t.appid),
     i = r?.GetName() ?? t.app_name,
     a = Pe(t.invite_id),
     o = H.useCallback(
@@ -1095,22 +1099,22 @@ function Et(e) {
     s = new ue(t.steamid_inviter);
   return (0, Y.jsx)(Ee, {
     children: (0, Y.jsxs)(re, {
-      className: ft,
+      className: pt,
       navEntryPreferPosition: ce.MAINTAIN_X,
       children: [
         (0, Y.jsxs)(`div`, {
-          className: pt,
+          className: mt,
           children: [
-            (0, Y.jsx)(Ot, { steamIDInviter: s }),
-            (0, Y.jsx)(Dt, { appStoreItem: r, strAppName: i, nAppID: t.appid }),
+            (0, Y.jsx)(kt, { steamIDInviter: s }),
+            (0, Y.jsx)(Ot, { appStoreItem: r, strAppName: i, nAppID: t.appid }),
             (0, Y.jsx)(`div`, {
-              className: ht,
+              className: gt,
               children: ye(t.time_created ?? n),
             }),
           ],
         }),
         (0, Y.jsx)(`div`, {
-          className: gt,
+          className: _t,
           children: a.isPending
             ? (0, Y.jsx)(h, {
                 size: `medium`,
@@ -1118,7 +1122,7 @@ function Et(e) {
                 msDelayAppear: 250,
               })
             : (0, Y.jsxs)(`div`, {
-                className: _t,
+                className: vt,
                 children: [
                   (0, Y.jsx)(ke, {
                     noFocusRing: !1,
@@ -1137,24 +1141,24 @@ function Et(e) {
     }),
   });
 }
-function Dt(e) {
+function Ot(e) {
   let { appStoreItem: t, strAppName: n, nAppID: r } = e,
     i = t?.GetDeveloperNames()?.length ? t.GetDeveloperNames()[0] : null,
     a = t?.GetStorePageURL(),
     o = (0, Y.jsx)(`img`, {
-      className: xt,
+      className: St,
       src: t?.GetAssets().GetSmallCapsuleURL() ?? p,
     });
   return (
-    r == Ct && (i = `Valve`),
+    r == wt && (i = `Valve`),
     (0, Y.jsxs)(`div`, {
-      className: vt,
+      className: yt,
       children: [
         a ? (0, Y.jsxs)(k, { href: a, children: [` `, o, ` `] }) : o,
         (0, Y.jsxs)(`div`, {
-          className: bt,
+          className: xt,
           children: [
-            (0, Y.jsx)(`div`, { className: yt, children: n }),
+            (0, Y.jsx)(`div`, { className: bt, children: n }),
             i &&
               (0, Y.jsx)(`div`, {
                 className: `_5NumTItJbZc-`,
@@ -1166,19 +1170,19 @@ function Dt(e) {
     })
   );
 }
-function Ot(e) {
+function kt(e) {
   let { steamIDInviter: t } = e;
   return t.BIsValid()
-    ? (0, Y.jsx)(kt, { steamIDInviter: t })
-    : (0, Y.jsx)(At, {});
+    ? (0, Y.jsx)(At, { steamIDInviter: t })
+    : (0, Y.jsx)(jt, {});
 }
-function kt(e) {
+function At(e) {
   let { steamIDInviter: t } = e,
     n = _(t.ConvertTo64BitString()),
     r = n?.data;
   return n.isSuccess
     ? (0, Y.jsxs)(`div`, {
-        className: T(St, mt),
+        className: T(Ct, ht),
         children: [
           (0, Y.jsx)(Ne, {
             persona: r,
@@ -1196,29 +1200,29 @@ function kt(e) {
           }),
         ],
       })
-    : (0, Y.jsx)(At, {});
+    : (0, Y.jsx)(jt, {});
 }
-function At(e) {
+function jt(e) {
   return (0, Y.jsx)(`div`, {
-    className: mt,
+    className: ht,
     children: B(`#PlaytestInvites_InviteDescription_FromApp2`),
   });
 }
-function jt(e) {
+function Mt(e) {
   let [t, n] = v(e, { include_basic_info: !0, include_assets: !0 });
   return t && n == 3 ? t : null;
 }
-var Mt = `bCxa8Ii97Bk-`;
-function Nt(e) {
+var Nt = `bCxa8Ii97Bk-`;
+function Pt(e) {
   return (0, Y.jsxs)(`div`, {
     children: [
-      (0, Y.jsx)(wt, { bShowPlaytestOverview: !1 }),
+      (0, Y.jsx)(Tt, { bShowPlaytestOverview: !1 }),
       (0, Y.jsx)(`div`, {
         className: `account_header_line noicon`,
         children: B(`#PlaytestStatus_Title`),
       }),
       (0, Y.jsx)(`div`, {
-        className: T(Mt, `account_settings_container`),
+        className: T(Nt, `account_settings_container`),
         children: B(`#PlaytestStatus_None`),
       }),
       (0, Y.jsxs)(`div`, {
@@ -1297,19 +1301,19 @@ var X = class e {
 };
 (R([u], X.prototype, `m_rgActiveDevices`, void 0),
   R([u], X.prototype, `m_rgRevokedDevices`, void 0));
-var Pt = new URL(
+var Ft = new URL(
     `../../../images/applications/store/sg_shield_off.png?v=valveisgoodatcaching`,
     import.meta.url,
   ).href,
-  Ft = new URL(
+  It = new URL(
     `../../../images/applications/store/sg_shield_on.png?v=valveisgoodatcaching`,
     import.meta.url,
   ).href,
-  It = new URL(
+  Lt = new URL(
     `../../../images/applications/store/steam_mobile_qr_code.png?v=valveisgoodatcaching`,
     import.meta.url,
   ).href,
-  Lt = t((e, t, n) => {
+  Rt = t((e, t, n) => {
     (function (n, r) {
       var i = `1.0.41`,
         a = ``,
@@ -2196,39 +2200,39 @@ var Pt = new URL(
       }
     })(typeof window == `object` ? window : n);
   })(),
-  Rt = `viqEyBlMfbY-`,
-  zt = `shgsJDaY3CY-`,
-  Bt = `jYhMQWJDOI0-`,
-  Vt = `hjaE7AQsOK0-`,
-  Ht = `xKL55sYr9nU-`,
+  zt = `viqEyBlMfbY-`,
+  Bt = `shgsJDaY3CY-`,
+  Vt = `jYhMQWJDOI0-`,
+  Ht = `hjaE7AQsOK0-`,
+  Ut = `xKL55sYr9nU-`,
   Z = `UhBY1FfjFrU-`,
-  Ut = `qyZsB6JuVjY-`,
-  Wt = `saDXcTipZ7A-`,
-  Gt = `VLFX-mKqLNw-`,
-  Kt = `YRwct28ezfU-`,
-  qt = `epOqB4sJsvo-`,
-  Jt = `VXFw-xEFbdo-`,
-  Yt = `rkTP-9I7urk-`,
-  Xt = `fz9qBoc1vQM-`,
-  Zt = `tjO6BKRl12o-`,
-  Qt = `ayE79te7Zzo-`,
-  $t = `_8EDXdeI-GJU-`,
-  en = `L4f9mqbFIEU-`,
-  tn = `G87uOZgrnCw-`,
-  nn = `CtCaOVl6dE0-`,
-  rn = `_0tit-21mIgs-`,
-  an = `C7BpVBVjnOM-`,
-  on = `N-1Yp4EnJ8k-`,
-  sn = `urfarZbyAYI-`,
-  cn = `p-1G-Tb-pSA-`,
-  ln = s(() => {
+  Wt = `qyZsB6JuVjY-`,
+  Gt = `saDXcTipZ7A-`,
+  Kt = `VLFX-mKqLNw-`,
+  qt = `YRwct28ezfU-`,
+  Jt = `epOqB4sJsvo-`,
+  Yt = `VXFw-xEFbdo-`,
+  Xt = `rkTP-9I7urk-`,
+  Zt = `fz9qBoc1vQM-`,
+  Qt = `tjO6BKRl12o-`,
+  $t = `ayE79te7Zzo-`,
+  en = `_8EDXdeI-GJU-`,
+  tn = `L4f9mqbFIEU-`,
+  nn = `G87uOZgrnCw-`,
+  rn = `CtCaOVl6dE0-`,
+  an = `_0tit-21mIgs-`,
+  on = `C7BpVBVjnOM-`,
+  sn = `N-1Yp4EnJ8k-`,
+  cn = `urfarZbyAYI-`,
+  ln = `p-1G-Tb-pSA-`,
+  un = s(() => {
     let e = X.Get(),
-      t = fn(),
+      t = pn(),
       n = (e) => {
-        D((0, Y.jsx)(wn, {}), E(e));
+        D((0, Y.jsx)(Tn, {}), E(e));
       },
       r = Date.now() / 1e3,
-      i = dn(e),
+      i = fn(e),
       a = e.GetTwoFactorStatus(),
       o = null;
     switch (a.steamguard_scheme) {
@@ -2247,9 +2251,9 @@ var Pt = new URL(
       l = [];
     for (let n of e.GetActiveDevices()) {
       let e = n.logged_in && n.last_seen?.time > r - 900,
-        o = n.effective_token_state == 5 ? Ht : null,
+        o = n.effective_token_state == 5 ? Ut : null,
         u = (0, Y.jsx)(
-          mn,
+          hn,
           {
             className: o,
             device: n,
@@ -2266,9 +2270,9 @@ var Pt = new URL(
       .GetRevokedDevices()
       .map((e) =>
         (0, Y.jsx)(
-          mn,
+          hn,
           {
-            className: Ut,
+            className: Wt,
             device: e,
             strActiveCountry: i,
             msgTwoFactorStatus: a,
@@ -2279,7 +2283,7 @@ var Pt = new URL(
     return (0, Y.jsxs)(Y.Fragment, {
       children: [
         (0, Y.jsx)(`div`, {
-          className: T(Rt, `account_header_line noicon`),
+          className: T(zt, `account_header_line noicon`),
           children: (0, Y.jsx)(`div`, {
             children: B(`#accountpreferences_authorized_devices_header`),
           }),
@@ -2288,43 +2292,43 @@ var Pt = new URL(
           className: `account_settings_container`,
           children: [
             (0, Y.jsx)(`div`, {
-              className: zt,
+              className: Bt,
               children: N(
                 `#accountpreferences_authorized_devices_description`,
                 (0, Y.jsx)(`p`, {}),
               ),
             }),
             (0, Y.jsxs)(`div`, {
-              className: Bt,
+              className: Vt,
               children: [
-                (0, Y.jsx)(un, {
+                (0, Y.jsx)(dn, {
                   elHeader: (0, Y.jsxs)(`div`, {
-                    className: nn,
+                    className: rn,
                     children: [
-                      (0, Y.jsx)(xe, { className: rn }),
+                      (0, Y.jsx)(xe, { className: an }),
                       B(`#accountpreferences_authorized_device_active_now`),
                     ],
                   }),
                   rgDevices: s,
                 }),
-                (0, Y.jsx)(un, {
+                (0, Y.jsx)(dn, {
                   elHeader: B(
                     `#accountpreferences_authorized_devices_recentseen_heading`,
                   ),
                   rgDevices: c,
                 }),
-                (0, Y.jsx)(un, {
+                (0, Y.jsx)(dn, {
                   elHeader: B(
                     `#accountpreferences_authorized_devices_pat_heading`,
                   ),
                   rgDevices: l,
                 }),
                 (0, Y.jsx)(`div`, {
-                  className: Vt,
+                  className: Ht,
                   children: (0, Y.jsx)(`div`, {
-                    className: sn,
+                    className: cn,
                     children: (0, Y.jsx)(x, {
-                      className: cn,
+                      className: ln,
                       onClick: n,
                       children: B(
                         `#accountpreferences_authorized_devices_remove_button`,
@@ -2356,7 +2360,7 @@ var Pt = new URL(
                   }),
                   (0, Y.jsx)(`div`, {
                     className: `jYhMQWJDOI0-`,
-                    children: (0, Y.jsx)(un, { rgDevices: u }),
+                    children: (0, Y.jsx)(dn, { rgDevices: u }),
                   }),
                 ],
               }),
@@ -2365,29 +2369,29 @@ var Pt = new URL(
       ],
     });
   });
-function un(e) {
+function dn(e) {
   let { rgDevices: t, elHeader: n } = e;
   return t.length == 0
     ? null
-    : (0, Y.jsxs)(`div`, { className: Vt, children: [n && n, t] });
+    : (0, Y.jsxs)(`div`, { className: Ht, children: [n && n, t] });
 }
-function dn(e) {
+function fn(e) {
   let t = Date.now() / 1e3;
-  return Sn(
+  return Cn(
     e
       .GetActiveDevices()
       .find((e) => e.logged_in && e.last_seen?.time > t - 900) ??
       e.GetActiveDevices()[0],
   ).country;
 }
-function fn() {
+function pn() {
   let [e] = H.useState(() => I(`requesting_token_id`, `application_config`));
   return e;
 }
-function pn(e, t) {
+function mn(e, t) {
   return t?.state > 0 && e.token_id && e.token_id == t?.last_seen_auth_token_id;
 }
-function mn(e) {
+function hn(e) {
   let {
       device: t,
       bActiveNow: n,
@@ -2402,10 +2406,10 @@ function mn(e) {
   H.useEffect(() => {
     u.current?.BHasFocus() && u.current?.Node().ForceMeasureFocusRing();
   }, [c]);
-  let d = xn(t);
+  let d = Sn(t);
   d.length &&
     (d = ` ${B(`#accountpreferences_authorized_devices_name_separator`)} "${d}"`);
-  let f = Sn(t),
+  let f = Cn(t),
     p = null;
   p =
     !f.country || !i || i == f.country
@@ -2417,31 +2421,31 @@ function mn(e) {
           ),
           direction: `top`,
           children: (0, Y.jsxs)(`div`, {
-            className: Yt,
+            className: Xt,
             children: [f.location, (0, Y.jsx)(Oe, {})],
           }),
         });
-  let m = pn(t, o);
+  let m = mn(t, o);
   return (0, Y.jsxs)(
     re,
     {
-      className: T(Wt, n && `fXJ1YocT7BI-`, a),
+      className: T(Gt, n && `fXJ1YocT7BI-`, a),
       navRef: u,
       onActivate: () => l(!c),
       children: [
-        (0, Y.jsx)(bn, { device: t, bHasAuthenticator: m }),
+        (0, Y.jsx)(xn, { device: t, bHasAuthenticator: m }),
         (0, Y.jsxs)(`div`, {
-          className: Gt,
+          className: Kt,
           children: [
             (0, Y.jsxs)(`div`, {
-              className: Kt,
+              className: qt,
               children: [
                 (0, Y.jsxs)(`div`, {
-                  className: qt,
+                  className: Jt,
                   children: [
                     (0, Y.jsxs)(`div`, {
-                      className: Jt,
-                      children: [(0, Y.jsx)(Cn, { device: t }), d],
+                      className: Yt,
+                      children: [(0, Y.jsx)(wn, { device: t }), d],
                     }),
                     r &&
                       (0, Y.jsx)(`div`, {
@@ -2453,13 +2457,13 @@ function mn(e) {
                   ],
                 }),
                 (0, Y.jsxs)(`div`, {
-                  className: $t,
+                  className: en,
                   children: [
                     p,
                     (0, Y.jsx)(`div`, {
-                      className: en,
+                      className: tn,
                       children: (0, Y.jsx)(x, {
-                        className: T({ [en]: !0, [tn]: c }),
+                        className: T({ [tn]: !0, [nn]: c }),
                         children: (0, Y.jsx)(L, { direction: `down` }),
                       }),
                     }),
@@ -2467,12 +2471,12 @@ function mn(e) {
                 }),
               ],
             }),
-            (0, Y.jsx)(hn, {
+            (0, Y.jsx)(gn, {
               device: t,
               bActiveNow: n,
               msgTwoFactorStatus: s && o,
             }),
-            c && (0, Y.jsx)(vn, { device: t }),
+            c && (0, Y.jsx)(yn, { device: t }),
           ],
         }),
       ],
@@ -2480,17 +2484,17 @@ function mn(e) {
     `id_` + t.token_id,
   );
 }
-function hn(e) {
+function gn(e) {
   let { device: t, bActiveNow: n, msgTwoFactorStatus: r } = e;
   return r?.state > 0
-    ? (0, Y.jsx)(gn, {
+    ? (0, Y.jsx)(_n, {
         msgTwoFactorUsage: r.usages?.length > 0 ? r.usages[0] : null,
       })
     : n
       ? null
-      : (0, Y.jsx)(_n, { device: t });
+      : (0, Y.jsx)(vn, { device: t });
 }
-function gn(e) {
+function _n(e) {
   let { msgTwoFactorUsage: t } = e;
   if (!t || !t.time) return null;
   let n = ye(t.time),
@@ -2562,12 +2566,12 @@ function gn(e) {
   }
   return r
     ? (0, Y.jsx)(`div`, {
-        className: Xt,
+        className: Zt,
         children: (0, Y.jsx)(`div`, { children: r }),
       })
     : null;
 }
-function _n(e) {
+function vn(e) {
   let { device: t } = e,
     n =
       t.first_seen?.time &&
@@ -2581,12 +2585,12 @@ function _n(e) {
         t.time_updated > Math.floor(Date.now() / 1e3 - 7776e3) &&
         (i = ye(t.time_updated)),
     (0, Y.jsxs)(`div`, {
-      className: Xt,
+      className: Zt,
       children: [
         (0, Y.jsxs)(`div`, {
           children: [
             (0, Y.jsx)(`span`, {
-              className: Zt,
+              className: Qt,
               children: B(
                 `#accountpreferences_authorized_devices_last_seen_title`,
               ),
@@ -2619,14 +2623,14 @@ function _n(e) {
     })
   );
 }
-function vn(e) {
+function yn(e) {
   let { device: t } = e;
   return (0, Y.jsx)(`div`, {
-    className: Qt,
-    children: B(yn(t), Ae(t.first_seen.time) + ` @ ` + de(t.first_seen.time)),
+    className: $t,
+    children: B(bn(t), Ae(t.first_seen.time) + ` @ ` + de(t.first_seen.time)),
   });
 }
-function yn(e) {
+function bn(e) {
   let t = e.authentication_type,
     n = e.auth_type;
   if (t == 2) return `#authorized_devices_default_qr`;
@@ -2646,13 +2650,13 @@ function yn(e) {
       return `#authorized_devices_default_password`;
   }
 }
-function bn(e) {
+function xn(e) {
   let { device: t, bHasAuthenticator: n } = e,
     r = t.effective_token_state == 5,
     i = null;
   if (t.platform_type == 2)
     i = r
-      ? (0, Y.jsx)(Te, { className: T(Z, Ht) })
+      ? (0, Y.jsx)(Te, { className: T(Z, Ut) })
       : (0, Y.jsx)(Ce, { className: Z });
   else if (t.platform_type == 4) i = (0, Y.jsx)(me, { className: Z });
   else if (
@@ -2662,7 +2666,7 @@ function bn(e) {
       t.gaming_device_type == 541)
   )
     i = r
-      ? (0, Y.jsx)(F, { className: T(Z, Ht) })
+      ? (0, Y.jsx)(F, { className: T(Z, Ut) })
       : (0, Y.jsx)(y, { className: Z });
   else
     switch (t.os_platform) {
@@ -2670,7 +2674,7 @@ function bn(e) {
       case m.k_EPlatformTypeWin64:
       case m.k_EPlatformTypeOSX:
         i = r
-          ? (0, Y.jsx)(he, { className: T(Z, Ht) })
+          ? (0, Y.jsx)(he, { className: T(Z, Ut) })
           : (0, Y.jsx)(_e, { className: Z });
         break;
       case m.k_EPlatformTypeAndroid32:
@@ -2685,14 +2689,14 @@ function bn(e) {
     }
   return n
     ? (0, Y.jsxs)(`div`, {
-        className: an,
-        children: [i, (0, Y.jsx)(`img`, { src: Ft, className: on })],
+        className: on,
+        children: [i, (0, Y.jsx)(`img`, { src: It, className: sn })],
       })
     : i;
 }
-function xn(e) {
+function Sn(e) {
   if (e.platform_type == 2) {
-    let t = new Lt.UAParser(e.token_description).getResult();
+    let t = new Rt.UAParser(e.token_description).getResult();
     return t.browser.name && t.os.name
       ? t.browser.name == `WebKit`
         ? t.os.name
@@ -2705,7 +2709,7 @@ function xn(e) {
   }
   return e.token_description;
 }
-function Sn(e) {
+function Cn(e) {
   let t = e.last_seen ?? e.first_seen;
   if (t) {
     if (t.country && !ee(V.EREALM))
@@ -2720,7 +2724,7 @@ function Sn(e) {
     country: ``,
   };
 }
-function Cn(e) {
+function wn(e) {
   let { device: t } = e;
   switch (t.platform_type) {
     case 3:
@@ -2741,7 +2745,7 @@ function Cn(e) {
       return B(`#accountpreferences_authorized_devices_type_unknown`);
   }
 }
-function wn(e) {
+function Tn(e) {
   let { closeModal: t } = e;
   return (0, Y.jsx)(pe, {
     onEscKeypress: t,
@@ -2760,7 +2764,7 @@ function wn(e) {
                   let e = new FormData();
                   (e.set(`action`, `deauthorize`),
                     e.set(`sessionid`, M()),
-                    await Ie.default.post(
+                    await Le.default.post(
                       V.STORE_BASE_URL + `twofactor/manage_action`,
                       e,
                     ));
@@ -2784,32 +2788,32 @@ function wn(e) {
     }),
   });
 }
-var Tn = `jUbJDWS4KbM-`,
-  En = `_0KS5vxiuuas-`,
-  Dn = `RKNvgkD9-fw-`,
-  On = `fYndRKZmMkc-`,
-  kn = `h8-4lFF5M58-`,
-  An = `xGrGbCIFdZU-`,
-  jn = `_5P46ZCZGTXo-`,
-  Mn = `-NSP4bX00mY-`,
-  Nn = `FDb0NIXOm0A-`,
-  Pn = `FdmRCehAGYI-`,
-  Fn = `TJDzvw9F008-`,
-  In = `UdRjmwOXHfE-`,
-  Ln = `M0mNJBjOgYk-`,
-  Rn = `_9fLN420LJa4-`,
-  zn = `_1v5wNzaTsw8-`,
-  Bn = `q-crQp6szwI-`,
-  Vn = `n8evf-z8Ij8-`,
-  Hn = `mTLl2oNfUQ4-`,
-  Un = `wiKtgWcwiPk-`,
-  Wn = `_5Uqj-ZJajHU-`,
-  Gn = `kzUM4acS-oo-`,
-  Kn = `Ik-mDI6yuZA-`,
-  qn = `_8k8bd7Cwz7o-`,
-  Jn = `_7-ZGCcZvb7s-`,
-  Yn = `S--CyhEr6Jk-`;
-function Xn() {
+var En = `jUbJDWS4KbM-`,
+  Dn = `_0KS5vxiuuas-`,
+  On = `RKNvgkD9-fw-`,
+  kn = `fYndRKZmMkc-`,
+  An = `h8-4lFF5M58-`,
+  jn = `xGrGbCIFdZU-`,
+  Mn = `_5P46ZCZGTXo-`,
+  Nn = `-NSP4bX00mY-`,
+  Pn = `FDb0NIXOm0A-`,
+  Fn = `FdmRCehAGYI-`,
+  In = `TJDzvw9F008-`,
+  Ln = `UdRjmwOXHfE-`,
+  Rn = `M0mNJBjOgYk-`,
+  zn = `_9fLN420LJa4-`,
+  Bn = `_1v5wNzaTsw8-`,
+  Vn = `q-crQp6szwI-`,
+  Hn = `n8evf-z8Ij8-`,
+  Un = `mTLl2oNfUQ4-`,
+  Wn = `wiKtgWcwiPk-`,
+  Gn = `_5Uqj-ZJajHU-`,
+  Kn = `kzUM4acS-oo-`,
+  qn = `Ik-mDI6yuZA-`,
+  Jn = `_8k8bd7Cwz7o-`,
+  Yn = `_7-ZGCcZvb7s-`,
+  Xn = `S--CyhEr6Jk-`;
+function Zn() {
   if (!V.IN_MOBILE_WEBVIEW) return !1;
   let e = /(\d+)\.(\d+)/.exec(ne(z) ?? ``);
   if (!e) return !0;
@@ -2817,12 +2821,12 @@ function Xn() {
     n = Number(e[2]);
   return t < 3 || (t == 3 && n < 11);
 }
-function Zn(e) {
+function Qn(e) {
   return (0, Y.jsxs)(`div`, {
-    children: [(0, Y.jsx)(Qn, {}), (0, Y.jsx)(ln, {})],
+    children: [(0, Y.jsx)($n, {}), (0, Y.jsx)(un, {})],
   });
 }
-function Qn(e) {
+function $n(e) {
   let t = V.HELP_BASE_URL + `faqs/view/7EFD-3CAE-64D3-1C31`,
     n = X.Get(),
     r = n.GetTwoFactorStatus()?.steamguard_scheme == 2;
@@ -2832,13 +2836,13 @@ function Qn(e) {
         className: `account_header_line`,
         children: (0, Y.jsxs)(`div`, {
           children: [
-            (0, Y.jsx)(oe, { className: Tn }),
+            (0, Y.jsx)(oe, { className: En }),
             B(`#youraccount_account_security`),
           ],
         }),
       }),
       (0, Y.jsxs)(`div`, {
-        className: T(En, `account_settings_container`),
+        className: T(Dn, `account_settings_container`),
         children: [
           (0, Y.jsx)(`div`, {
             children: j(
@@ -2847,19 +2851,19 @@ function Qn(e) {
             ),
           }),
           r
-            ? (0, Y.jsx)($n, {
+            ? (0, Y.jsx)(er, {
                 msgTwoFactorStatus: n.GetTwoFactorStatus(),
                 strFaqUrl: t,
               })
-            : (0, Y.jsx)(er, { strFaqUrl: t }),
+            : (0, Y.jsx)(tr, { strFaqUrl: t }),
           (0, Y.jsxs)(`div`, {
-            className: Dn,
+            className: On,
             children: [
-              (0, Y.jsx)(nr, {}),
-              (0, Y.jsx)(`div`, { className: On }),
-              (0, Y.jsx)(ir, {}),
-              (0, Y.jsx)(rr, { msgTwoFactorStatus: n.GetTwoFactorStatus() }),
-              r && (0, Y.jsx)(ar, {}),
+              (0, Y.jsx)(rr, {}),
+              (0, Y.jsx)(`div`, { className: kn }),
+              (0, Y.jsx)(ar, {}),
+              (0, Y.jsx)(ir, { msgTwoFactorStatus: n.GetTwoFactorStatus() }),
+              r && (0, Y.jsx)(or, {}),
             ],
           }),
         ],
@@ -2867,11 +2871,11 @@ function Qn(e) {
     ],
   });
 }
-function $n(e) {
+function er(e) {
   let { msgTwoFactorStatus: t, strFaqUrl: n } = e,
     r = X.Get(),
-    i = dn(r),
-    a = fn(),
+    i = fn(r),
+    a = pn(),
     o = [...(r.GetActiveDevices() ?? []), ...(r.GetActiveDevices() ?? [])],
     s = null;
   return (
@@ -2881,15 +2885,15 @@ function $n(e) {
     (0, Y.jsxs)(`div`, {
       children: [
         (0, Y.jsxs)(`div`, {
-          className: Nn,
+          className: Pn,
           children: [
-            (0, Y.jsx)(`img`, { className: Fn, src: Ft }),
+            (0, Y.jsx)(`img`, { className: In, src: It }),
             (0, Y.jsx)(`div`, {
-              className: Pn,
+              className: Fn,
               children: B(`#accountpreferences_account_security_steamguard`),
             }),
             (0, Y.jsx)(`div`, {
-              className: In,
+              className: Ln,
               children: (0, Y.jsx)(k, {
                 href: V.STORE_BASE_URL + `twofactor/remove?step=promptdevice`,
                 children: B(
@@ -2900,12 +2904,12 @@ function $n(e) {
           ],
         }),
         (0, Y.jsxs)(`div`, {
-          className: Ln,
+          className: Rn,
           children: [
             !!s &&
               (0, Y.jsxs)(Y.Fragment, {
                 children: [
-                  (0, Y.jsx)(mn, {
+                  (0, Y.jsx)(hn, {
                     className: `-jL8shO-BT4-`,
                     device: s,
                     strActiveCountry: i,
@@ -2916,7 +2920,7 @@ function $n(e) {
                 ],
               }),
             (0, Y.jsxs)(`div`, {
-              className: Rn,
+              className: zn,
               children: [
                 (0, Y.jsx)($, {
                   strLabel: B(`#accountpreferences_account_security_move`),
@@ -2927,7 +2931,7 @@ function $n(e) {
                   href: V.STORE_BASE_URL + `twofactor/remove?step=promptdevice`,
                 }),
                 (0, Y.jsx)(`div`, {
-                  className: zn,
+                  className: Bn,
                   children: (0, Y.jsx)(k, {
                     href: n,
                     target: `_blank`,
@@ -2944,34 +2948,34 @@ function $n(e) {
     })
   );
 }
-function er(e) {
+function tr(e) {
   let { strFaqUrl: t } = e,
     n = X.Get().GetLatestAndroidAppVersion();
   return (0, Y.jsxs)(`div`, {
-    className: Bn,
+    className: Vn,
     children: [
       (0, Y.jsxs)(`div`, {
-        className: Nn,
+        className: Pn,
         children: [
-          (0, Y.jsx)(`img`, { className: Fn, src: Pt }),
+          (0, Y.jsx)(`img`, { className: In, src: Ft }),
           (0, Y.jsx)(`div`, {
-            className: Pn,
+            className: Fn,
             children: B(`#accountpreferences_account_security_no_steamguard`),
           }),
         ],
       }),
-      (0, Y.jsx)(`div`, { className: On }),
+      (0, Y.jsx)(`div`, { className: kn }),
       (0, Y.jsxs)(`div`, {
-        className: Vn,
+        className: Hn,
         children: [
           (0, Y.jsxs)(`div`, {
-            className: Wn,
+            className: Gn,
             children: [
               (0, Y.jsxs)(`div`, {
-                className: Hn,
+                className: Un,
                 children: [
                   (0, Y.jsx)(`div`, {
-                    className: Un,
+                    className: Wn,
                     children: j(
                       `#accountpreferences_account_security_get_app`,
                       (0, Y.jsx)(k, {
@@ -2984,11 +2988,11 @@ function er(e) {
                   }),
                 ],
               }),
-              (0, Y.jsx)(`img`, { src: It, className: Gn }),
+              (0, Y.jsx)(`img`, { src: Lt, className: Kn }),
             ],
           }),
           (0, Y.jsxs)(`div`, {
-            className: Kn,
+            className: qn,
             children: [
               (0, Y.jsx)(`div`, {
                 children: B(
@@ -2996,19 +3000,19 @@ function er(e) {
                 ),
               }),
               (0, Y.jsxs)(`div`, {
-                className: qn,
+                className: Jn,
                 children: [
                   (0, Y.jsx)(k, {
                     href: `https://itunes.apple.com/us/app/steam-mobile/id495369748`,
                     rel: `noopener`,
                     target: `_blank`,
                     children: (0, Y.jsx)(f, {
-                      srcs: tr(
+                      srcs: nr(
                         V.IMG_URL +
                           `mobile/localizedimages/appleappstore/apple_store_`,
                         `.png`,
                       ),
-                      className: Jn,
+                      className: Yn,
                     }),
                   }),
                   (0, Y.jsx)(k, {
@@ -3016,12 +3020,12 @@ function er(e) {
                     rel: `noopener`,
                     target: `_blank`,
                     children: (0, Y.jsx)(f, {
-                      srcs: tr(
+                      srcs: nr(
                         V.IMG_URL +
                           `mobile/localizedimages/googleplaystore/google_play_store_`,
                         `.png`,
                       ),
-                      className: Yn,
+                      className: Xn,
                     }),
                   }),
                 ],
@@ -3050,16 +3054,16 @@ function er(e) {
     ],
   });
 }
-function tr(e, t) {
+function nr(e, t) {
   let n = we.GetLanguageFallback(V.LANGUAGE),
     r = [e + V.LANGUAGE + t];
   return (V.LANGUAGE != n && r.push(e + n + t), r);
 }
-function nr(e) {
+function rr(e) {
   let t = X.Get(),
-    n = Xn();
+    n = Zn();
   return (0, Y.jsxs)(`div`, {
-    className: kn,
+    className: An,
     children: [
       (0, Y.jsx)(Q, {
         strLabel: B(`#accountpreferences_account_security_account_name`),
@@ -3074,14 +3078,14 @@ function nr(e) {
     ],
   });
 }
-function rr(e) {
+function ir(e) {
   let { msgTwoFactorStatus: t } = e,
     n = X.Get(),
     r = t.email_validated,
     i = t.steamguard_scheme == 1,
-    a = Xn();
+    a = Zn();
   return (0, Y.jsxs)(`div`, {
-    className: kn,
+    className: An,
     children: [
       (0, Y.jsx)(Q, {
         strLabel: B(`#accountpreferences_account_security_email`),
@@ -3099,7 +3103,7 @@ function rr(e) {
           strText: B(`#accountpreferences_account_security_via_email`),
         }),
       (0, Y.jsxs)(`div`, {
-        className: An,
+        className: jn,
         children: [
           (0, Y.jsx)($, {
             strLabel: B(`#accountpreferences_account_security_change_email`),
@@ -3119,7 +3123,7 @@ function rr(e) {
     ],
   });
 }
-function ir(e) {
+function ar(e) {
   let t = X.Get(),
     n = B(`#accountpreferences_account_security_phone_none`);
   return (
@@ -3129,7 +3133,7 @@ function ir(e) {
         t.GetPhoneHint(),
       )),
     (0, Y.jsxs)(`div`, {
-      className: kn,
+      className: An,
       children: [
         (0, Y.jsx)(Q, {
           strLabel: B(`#accountpreferences_account_security_phone`),
@@ -3143,9 +3147,9 @@ function ir(e) {
     })
   );
 }
-function ar(e) {
+function or(e) {
   return (0, Y.jsxs)(`div`, {
-    className: kn,
+    className: An,
     children: [
       (0, Y.jsx)(Q, {
         strLabel: B(`#accountpreferences_account_security_backup_codes`),
@@ -3161,7 +3165,7 @@ function Q(e) {
   let { strLabel: t, strText: n } = e;
   return (0, Y.jsxs)(`div`, {
     children: [
-      (0, Y.jsx)(`span`, { className: jn, children: t }),
+      (0, Y.jsx)(`span`, { className: Mn, children: t }),
       !!n && (0, Y.jsx)(`span`, { children: n }),
     ],
   });
@@ -3169,10 +3173,10 @@ function Q(e) {
 function $(e) {
   let { strLabel: t, href: n, target: r } = e;
   return (0, Y.jsx)(`div`, {
-    children: (0, Y.jsx)(k, { className: Mn, href: n, target: r, children: t }),
+    children: (0, Y.jsx)(k, { className: Nn, href: n, target: r, children: t }),
   });
 }
-var or = H.lazy(() =>
+var sr = H.lazy(() =>
     ie(
       () => import(`./chunk~25b8cff72c.js`),
       __vite__mapDeps([
@@ -3184,39 +3188,39 @@ var or = H.lazy(() =>
       import.meta.url,
     ),
   ),
-  sr = {
+  cr = {
     CookieSettings: () => `/cookiepreferences`,
     FamilyManagement: () => `/familymanagement`,
     SecurityDevices: () => `/authorizeddevices`,
     PlaytestInvites: () => `/playtestinvites`,
     Playtests: () => `/playtests`,
   },
-  cr = (e) => {
+  lr = (e) => {
     let t = e.match.url,
-      n = sr;
+      n = cr;
     return (
-      lr(),
+      ur(),
       (0, Y.jsxs)(r, {
         children: [
           (0, Y.jsx)(o, {
             path: `${t}${n.CookieSettings()}`,
             render: () =>
               (0, Y.jsx)(b, {
-                config: { "cookie-preferences": () => (0, Y.jsx)(at, {}) },
+                config: { "cookie-preferences": () => (0, Y.jsx)(ot, {}) },
               }),
           }),
           (0, Y.jsx)(o, {
             path: `${t}${n.FamilyManagement()}`,
             render: () =>
               (0, Y.jsx)(b, {
-                config: { "family-management": () => (0, Y.jsx)(or, {}) },
+                config: { "family-management": () => (0, Y.jsx)(sr, {}) },
               }),
           }),
           (0, Y.jsx)(o, {
             path: `${t}${n.SecurityDevices()}`,
             render: () =>
               (0, Y.jsx)(b, {
-                config: { "security-devices": () => (0, Y.jsx)(Zn, {}) },
+                config: { "security-devices": () => (0, Y.jsx)(Qn, {}) },
               }),
           }),
           (0, Y.jsx)(o, {
@@ -3225,7 +3229,7 @@ var or = H.lazy(() =>
               (0, Y.jsx)(b, {
                 config: {
                   "playtest-invites": () =>
-                    (0, Y.jsx)(wt, { bShowPlaytestOverview: !0 }),
+                    (0, Y.jsx)(Tt, { bShowPlaytestOverview: !0 }),
                 },
               }),
           }),
@@ -3233,14 +3237,14 @@ var or = H.lazy(() =>
             path: `${t}${n.Playtests()}`,
             render: () =>
               (0, Y.jsx)(b, {
-                config: { playtests: (e) => (0, Y.jsx)(Nt, { ...e }) },
+                config: { playtests: (e) => (0, Y.jsx)(Pt, { ...e }) },
               }),
           }),
         ],
       })
     );
   };
-function lr() {
+function ur() {
   let { hash: e } = n();
   (0, H.useEffect)(() => {
     if (e && e.length > 1) {
@@ -3250,4 +3254,4 @@ function lr() {
     }
   }, [e]);
 }
-export { sr as AccountPreferencesRoutes, cr as default };
+export { cr as AccountPreferencesRoutes, lr as default };

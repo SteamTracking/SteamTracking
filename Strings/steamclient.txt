@@ -1569,6 +1569,7 @@ $bucketdir/steam_pipeline_cache.foz;$bucketdir/steamapp_pipeline_cache.foz
 %s.%10u.txt
 %s.%u.tmp
 %s.async%u.tmp
+%s.corrupted.bak
 %s.current.txt
 %s.decompressed
 %s.guids
@@ -5057,6 +5058,7 @@ $bucketdir/steam_pipeline_cache.foz;$bucketdir/steamapp_pipeline_cache.foz
 10CUtlMemoryIP5CUserE
 10CUtlMemoryIP7CSocketE
 10CUtlMemoryIP9CWorkItemE
+10CUtlMemoryIP9KeyValuesE
 10CUtlMemoryIPK11CFileWriterE
 10CUtlMemoryIPK16CContentManifestE
 10CUtlMemoryIPK18CManifestChunkDataE
@@ -5583,6 +5585,7 @@ $bucketdir/steam_pipeline_cache.foz;$bucketdir/steamapp_pipeline_cache.foz
 10CUtlVectorIP5CUser10CUtlMemoryIS1_EE
 10CUtlVectorIP7CSocket10CUtlMemoryIS1_EE
 10CUtlVectorIP9CWorkItem10CUtlMemoryIS1_EE
+10CUtlVectorIP9KeyValues10CUtlMemoryIS1_EE
 10CUtlVectorIPK11CFileWriter10CUtlMemoryIS2_EE
 10CUtlVectorIPK16CContentManifest10CUtlMemoryIS2_EE
 10CUtlVectorIPK18CManifestChunkData10CUtlMemoryIS2_EE
@@ -17494,6 +17497,7 @@ Config fetch is in progess, but network config avail is %d?
 Config store has m_bDisableDiskSave on beta or public!
 ConfigSet - failed to find config set file on-disk: %s
 ConfigSet - failed to find ibex config set file on-disk, saving now: %s
+ConfigSet - failed to parse %s, %s %s: %s
 ConfigSet - found config set file on-disk: %s
 ConfigSet - found ibex config set file on-disk: %s
 ConfigSet Failed to Resolve Path: %s
@@ -34010,7 +34014,7 @@ Zulu
 [AppID %u] Legacy item %llu fetch of UGC %llu failed : %s
 [AppID %u] Legacy item %llu not installed : can't parse %s (%d bytes)
 [AppID %u] Legacy item %llu not installed : can't read %s (exists: %d)
-[AppID %u] Legacy item %llu not installed : copy %s to %s failed (folder exists: %d)
+[AppID %u] Legacy item %llu not installed : copy %s to %s failed (error %d, folder exists: %d)
 [AppID %u] Legacy item %llu not installed : missing content file %s
 [AppID %u] Loaded schema from disk.
 [AppID %u] Loaded workshop items in "%s" (%u installed, %u needed)
@@ -38681,6 +38685,7 @@ failed to parse patch file\n
 failed to parse request message for target: %s
 failed to read '%s'
 failed to read file
+failed to rename to
 failed to request appinfo
 failed to restore
 failed to roll-back installed file
@@ -42443,7 +42448,7 @@ low-pri yield - ../clientdll/clientjob.cpp:432
 low-pri yield - ../clientdll/clientjob.cpp:463
 low-pri yield - ../clientdll/clientjob.cpp:772
 low-pri yield - ../clientdll/clientjobbuildchunkstore.cpp:1009
-low-pri yield - ../clientdll/clientugc.cpp:7116
+low-pri yield - ../clientdll/clientugc.cpp:7117
 low-pri yield - ../clientdll/compatmanager.cpp:2249
 low-pri yield - ../clientdll/compatmanager.cpp:2532
 low-pri yield - ../clientdll/compatmanager.cpp:2827
@@ -44511,6 +44516,7 @@ m_vecClanNames
 m_vecClanNames[i].m_sClanName
 m_vecClientStreams
 m_vecClientUIPID
+m_vecClosedSockets
 m_vecCompatTools
 m_vecCompletedAndWaiting
 m_vecConfigFeatures
@@ -44672,6 +44678,7 @@ m_vecRequestsToSend.Count() == 1
 m_vecResendStatus
 m_vecReservedStreamingControllers
 m_vecRetiredActionSets
+m_vecRetiredComputedSections
 m_vecRetiredModes
 m_vecRichPresenceAppIDsToUpload
 m_vecRoutes.empty()
@@ -48362,6 +48369,7 @@ remove_layer
 removed
 removed from schedule
 rename
+renamed to
 render_ipc_connections
 renegotiate ext too long
 renegotiation encoding err
@@ -49944,7 +49952,7 @@ stderr
 stdin
 stdout
 steam
-steam Dec  8 2026 22:09:25
+steam Dec 12 2026 00:08:03
 steam-runtime-launch-client
 steam-runtime-launch-client --alongside-steam --
 steam-runtime-launch-client --alongside-steam -- bash -c "for i in \`xrandr | grep ' connected' | cut -d' ' -f1 | xargs\`; do xrandr --output \$i --gamma %f:%f:%f; done" &

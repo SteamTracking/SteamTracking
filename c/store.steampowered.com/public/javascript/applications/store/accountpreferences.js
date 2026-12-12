@@ -58,7 +58,7 @@ const __vite__mapDeps = (
       "../../../css/applications/store/chunk~b67e503730.css",
       "./chunk~f6ebb80c8b.js",
       "./chunk~0411c935a1.js",
-      "../../../css/applications/store/chunk~9a4b036952.css",
+      "../../../css/applications/store/chunk~9a4b0369522.css",
       "./chunk~915930a63a.js",
       "../../../css/applications/store/chunk~14131c2b6b.css",
       "../../../css/applications/store/chunk~25b8cff72c.css",
@@ -133,6 +133,7 @@ import {
 import "./chunk~7cbe6011f7.js";
 import { _ } from "./chunk~65da1d3223.js";
 import { _, _ } from "./chunk~9eea33c2a2.js";
+import { _ } from "./chunk~10e8e3d739.js";
 var _ = _(_()),
   _ = _(_()),
   _ = class {
@@ -556,17 +557,20 @@ var _ = _((_) => {
   }),
   _ = _(() => {
     let _ = _(),
-      _ = typeof SteamClient < `u`,
-      _ = _.useCallback(() => {
-        window.location.reload();
-      }, []),
-      _ = _.useCallback(() => {
-        (window.SteamClient.BrowserView.RegisterForMessageFromParent(_),
-          SteamClient.BrowserView.PostMessageToParent(
-            `ShowSavedHardwareDialog`,
-            ``,
-          ));
-      }, [_]);
+      _ = typeof SteamClient < `u`;
+    _.useEffect(
+      () =>
+        _((_) => {
+          _ == `OnCloseSaveHardwareDialog` && window.location.reload();
+        }).unregister,
+      [],
+    );
+    let _ = _.useCallback(() => {
+      SteamClient.BrowserView.PostMessageToParent(
+        `ShowSavedHardwareDialog`,
+        ``,
+      );
+    }, []);
     return (0, _.jsxs)(`div`, {
       className: _,
       children: [

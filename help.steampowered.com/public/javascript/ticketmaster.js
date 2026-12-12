@@ -3229,6 +3229,19 @@ function StorePageReview_AddTrailerThumbnails( player, strManifest )
 	});
 }
 
+function StorePageReview_ScrollToTop( element )
+{
+	$J( element ).closest( '.requesttype_assistant' ).prev( '.requesttype_assistant_header' )[0].scrollIntoView( { behavior: 'smooth' } );
+	return false;
+}
+
+// an assistant's back to top button shows once its top has scrolled off the page
+$J( window ).off( 'scroll.storepagereviewtotop' ).on( 'scroll.storepagereviewtotop', function() {
+	$J( '.storepagereview_totop' ).each( function() {
+		$J( this ).toggleClass( 'shown', $J( this ).closest( '.requesttype_assistant' )[0].getBoundingClientRect().top < 0 );
+	});
+});
+
 // animated images in store page text pause and resume on click, like on the store; a gif's poster is its paused frame
 $J( document ).off( 'click.storepagereviewanimated' ).on( 'click.storepagereviewanimated', '.storepagereview_bbcode .bb_img_ctn > video, .storepagereview_bbcode .bb_img_ctn > picture', function() {
 	var bPaused = !$J( this ).parent().hasClass( 'paused' );
@@ -3335,13 +3348,26 @@ function StorePageReview_ShowImages( elLink )
 	Modal.AdjustSizing();
 }
 
-// a localized store page text or image's language links swap in that language's version. An image's report button goes
-// with the version it was on, so the swapped in one needs its own.
+// a localized store page text or image's language links swap in that language's version of everything on the tab that has
+// one; the rest go back to the version they started with. An image's report button goes with the version it was on, so
+// the swapped in one needs its own.
 function StorePageReview_ShowLanguage( element )
 {
-	var container = $J( element ).closest( '.storepagereview_localized' );
-	var version = container.children( 'template' ).filter( function() { return this.dataset.language === element.dataset.language; } );
-	container.children( '.storepagereview_localizedshown' ).html( version.html() );
+	var strLanguage = element.dataset.language;
+	var $Tab = $J( element ).closest( '.storepagereview_tab_data' );
+
+	$Tab.find( '.storepagereview_localized' ).each( function( i, elItem ) {
+		var $Versions = $J( elItem ).children( 'template' );
+		var $Version = $Versions.filter( function() { return this.dataset.language === strLanguage; } );
+		if ( !$Version.length )
+			$Version = $Versions.filter( function() { return this.dataset.language === elItem.dataset.defaultLanguage; } );
+
+		// one already showing it is left alone, so it keeps its state, like a paused gif
+		var $Shown = $J( elItem ).children( '.storepagereview_localizedshown' );
+		var strShownLanguage = $Shown.find( '.storepagereview_activelanguage' ).attr( 'data-language' );
+		if ( strShownLanguage !== $Version.attr( 'data-language' ) )
+			$Shown.html( $Version.html() );
+	});
 	ReportPanel.UpdateAnchorTriggers();
 	ReportPanel.ShowSavedFlags();
 	return false;
@@ -3619,12 +3645,13 @@ var ReportPanel = {
 				var rgOutcome = [ fnOutcomeName( target.outcome ) ];
 				if ( !target.quote )
 				{
-					// an image in a language that isn't shown flags that language's link
-					var $Item = $J( '[data-report-item]' ).filter( function() { return this.dataset.reportItem === target.item; } );
+					// an item in a language that isn't shown flags that language's link, next to the version that is
+					var fnIsItem = function() { return this.dataset.reportItem === target.item; };
+					var $Item = $J( '[data-report-item]' ).filter( fnIsItem );
 					if ( !$Item.length )
 					{
-						$Item = $J( '[data-report-anchor]' ).filter( function() { return this.dataset.reportAnchor === target.anchor; } )
-							.find( 'a[data-language]:not(.storepagereview_activelanguage)' ).filter( function() { return this.dataset.language === target.lang; } );
+						$Item = $J( '.storepagereview_localized' ).filter( function() { return $J( this ).children( 'template' ).is( function() { return $J( this.content.querySelectorAll( '[data-report-item]' ) ).is( fnIsItem ); } ); } )
+							.children( '.storepagereview_localizedshown' ).find( 'a[data-language]' ).filter( function() { return this.dataset.language === target.lang; } );
 					}
 					fnFlag( $Item, rgOutcome );
 					return;
@@ -3857,6 +3884,21 @@ var ReportPanel = {
 		return $J( elLabel ).children( 'span' ).text().toLowerCase().indexOf( strFilter ) !== -1;
 	},
 
+	// unticks every outcome in the report elLink is in and drops their targets, leaving the save to the agent
+	ClearReport: function( elLink )
+	{
+		ShowConfirmDialog( 'Clear Report', 'Uncheck every outcome in this report and remove what each was recorded against? Notes, custom fields and attachments are kept.  You will still need to save the report to keep this change.', 'Clear Report' ).done( function() {
+			// the popover holds some of the report's steps while it's open
+			ReportPanel.CloseAnchorPopover();
+
+			var $Steps = $J( elLink ).closest( '.renderedReport' ).find( 'li.reportStep' );
+			$Steps.find( '.reportOutcome' ).prop( 'checked', false );
+			$Steps.each( function() { $J( this ).data( 'targets', [] ); } );
+			$Steps.find( '.reportOutcome' ).each( function() { ReportPanel.RenderOutcomeTargets( this ); } );
+			ReportPanel.UpdateUnsavedIndicator();
+		});
+	},
+
 	CheckParent: function( elInput )
 	{
 		var strParent = $J( elInput ).attr( 'data-parent' );
@@ -3864,10 +3906,11 @@ var ReportPanel = {
 		$J( '.outcomeParent[data-outcome="' + strParent + '"]' ).prop( 'checked', bAnyChildChecked );
 	},
 
+	// elBtn is the panel's save button or its copy in the assistant
 	SaveReport: function( elBtn, unReportTemplateID )
 	{
-		var $Form = $J( elBtn ).closest( '.renderedReport#reportTemplate_' + unReportTemplateID + ' .reportTrainingForm' );
-		var $SaveBtn = $Form.find( '#reportSaveBtn' );
+		var $Form = $J( '#reportTemplate_' + unReportTemplateID + ' .reportTrainingForm' );
+		var $SaveBtn = $Form.find( '#reportSaveBtn' ).add( elBtn );
 		var $SaveStatus = $Form.find( '#reportSaveStatus' );
 
 		$SaveStatus.text( 'Saving…' );
@@ -3878,6 +3921,8 @@ var ReportPanel = {
 		}).fail( function() {
 			$SaveStatus.text( 'Error submitting report' );
 			$SaveBtn.prop( 'disabled', false );
+			if ( !$J.contains( $Form[0], elBtn ) )
+				ShowAlertDialog( 'Save Report', 'Error submitting report' );
 		});
 	},
 

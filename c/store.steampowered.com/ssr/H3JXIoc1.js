@@ -1298,7 +1298,7 @@ var _ = `GamepadInput`,
   _ = class {
     m_fnCallback = void 0;
     constructor() {
-      SteamClient.BrowserView.RegisterForMessageFromParent(this.OnMessage);
+      _(this.OnMessage);
     }
     RegisterForMessage(_) {
       this.m_fnCallback = _;

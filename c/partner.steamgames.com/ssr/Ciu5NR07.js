@@ -1297,6 +1297,7 @@ var _ = new Set([
   _ = [38, 40],
   _ = [..._, 49],
   _ = new Map([[40, [38]], [49, _], ..._.rgQuestions.map((_) => [_._, _])]),
+  _ = [5, 2, 1, 4, 3],
   _ = new Map([
     [1, 2],
     [2, 2],
@@ -1428,16 +1429,20 @@ function _(_, _) {
   for (let _ of _) {
     let _ = _.Localize(_.strNameToken);
     if (_.eSection == 1) {
-      for (let _ of _.rgContentDescriptors)
+      let _ = [
+        ..._.filter((_) => _.rgContentDescriptors.includes(_)),
+        ..._.rgContentDescriptors.filter((_) => !_.includes(_)),
+      ];
+      for (let _ of _)
         _.push({
           strSection: _,
           strQuestion: ``,
           strAnswer: _(_),
         });
-      for (let _ of _.rgMatureTags) {
-        let _ = _.get(_);
-        _ !== void 0 && _.rgContentDescriptors.includes(_) && _(_, _, ``, _(_));
-      }
+      for (let [_, _] of _)
+        _.rgMatureTags.includes(_) &&
+          _.rgContentDescriptors.includes(_) &&
+          _(_, _, ``, _(_));
       _.rgContentDescriptors.includes(5) &&
         (_(
           _,
