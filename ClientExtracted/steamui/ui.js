@@ -3,94 +3,94 @@ const __vite__mapDeps = (
   m = __vite__mapDeps,
   d = m.f ||
     (m.f = [
-      "./chunk~10c934b72c.js?contenthash=D9hSSd8J",
+      "./chunk~10c934b72c.js?contenthash=Dst29P4B",
       "./chunk~f025431ab0.js?contenthash=C8f2gWku",
       "./chunk~3126832f23.js?contenthash=B40GC_DU",
       "./chunk~ede3e357a2.js?contenthash=Cc5o6zVM",
       "./chunk~9302435e81.js?contenthash=DpC9ZrAj",
-      "./library.js?contenthash=COKBjvHh",
+      "./library.js?contenthash=DnmCOHsL",
       "./chunk~7f38fefeac.js?contenthash=B2NENpWg",
       "./chunk~6efc40bd45.js?contenthash=BD8MmAIt",
       "./chunk~25a6634263.js?contenthash=DFHxRlLQ",
       "./css/chunk~7c8d31ab0c.css?contenthash=CVi2CKiF",
-      "./chunk~70c16cc80c.js?contenthash=D5Pm6_CP",
-      "./chunk~b980797e15.js?contenthash=BmyCdWXG",
+      "./chunk~70c16cc80c.js?contenthash=MapDKzn_",
+      "./chunk~b980797e15.js?contenthash=C8byoFKJ",
       "./chunk~103fa94b69.js?contenthash=jEOtRBMw",
       "./chunk~e29b7ee76a.js?contenthash=BUwfEH00",
       "./chunk~31ad425656.js?contenthash=_TsKeIxN",
-      "./chunk~0550778148.js?contenthash=BITH4ysb",
-      "./chunk~1fa4b8f2ff.js?contenthash=B03IWWbH",
-      "./chunk~6780060d19.js?contenthash=C1EowFDg",
-      "./chunk~fac4c69429.js?contenthash=B3cPJHG0",
+      "./chunk~0550778148.js?contenthash=ku9kQb7g",
+      "./chunk~1fa4b8f2ff.js?contenthash=b59IZx4q",
+      "./chunk~6780060d19.js?contenthash=Bsk3fACz",
+      "./chunk~fac4c69429.js?contenthash=DKmf83oz",
       "./css/chunk~51ff8f3773.css?contenthash=C8ofiqUo",
       "./css/chunk~258181182a2.css?contenthash=B7B06xJI",
       "./css/chunk~1fc66b8190.css?contenthash=DpdasEtn",
-      "./chunk~6a0f174a11.js?contenthash=B-0g8dD5",
-      "./chunk~198b531c82.js?contenthash=BHYWgVg5",
+      "./chunk~6a0f174a11.js?contenthash=CIfdDm8k",
+      "./chunk~198b531c82.js?contenthash=D5iNUqrY",
       "./css/chunk~0550778148.css?contenthash=Qv3GjLUk",
-      "./chunk~1be18041c2.js?contenthash=D8VgtFPx",
-      "./chunk~6b8ddcaac8.js?contenthash=BGBakYT8",
+      "./chunk~1be18041c2.js?contenthash=D-KBGrl9",
+      "./chunk~6b8ddcaac8.js?contenthash=Cx8zPThL",
       "./chunk~68b7e78d68.js?contenthash=CsFhGy-4",
-      "./chunk~008c00a198.js?contenthash=DphiUpUK",
+      "./chunk~008c00a198.js?contenthash=CfgFUSFi",
       "./chunk~19394a4118.js?contenthash=Bcss-IZs",
       "./chunk~4406a7b793.js?contenthash=CjP8U_b4",
-      "./chunk~8681f5c764.js?contenthash=Bsrj-lbE",
-      "./chunk~a292304e38.js?contenthash=DRSPZi4e",
+      "./chunk~8681f5c764.js?contenthash=yFKejVCN",
+      "./chunk~a292304e38.js?contenthash=D3qwoKAT",
       "./css/chunk~909c5188bd.css?contenthash=BW2vKi2i",
       "./css/chunk~5c3bf7f497.css?contenthash=DuT1Mnk-",
-      "./chunk~92931c6310.js?contenthash=CIejiiNt",
+      "./chunk~92931c6310.js?contenthash=K3_ZiXga",
       "./css/chunk~7e3e341a02.css?contenthash=CAdl7_rm",
-      "./chunk~cbbb6ae37c.js?contenthash=Crd3WoF4",
+      "./chunk~cbbb6ae37c.js?contenthash=0R4el0BF",
       "./chunk~ca0c999570.js?contenthash=BCFlMf8K",
       "./css/chunk~9f001c4d7c.css?contenthash=E__476iG",
       "./chunk~f25232ab1e.js?contenthash=DxqY1Uao",
-      "./chunk~c55d6473b2.js?contenthash=DQ-QNwHD",
-      "./chunk~a19d1add1e.js?contenthash=zWqW4-BG",
-      "./chunk~a7c5e71e12.js?contenthash=Da4ScDqu",
+      "./chunk~c55d6473b2.js?contenthash=CBZmpVX2",
+      "./chunk~a19d1add1e.js?contenthash=CiKpyQwH",
+      "./chunk~a7c5e71e12.js?contenthash=D1zPZJQH",
       "./chunk~af1574091f.js?contenthash=Dpj-LM_5",
       "./css/chunk~bc29451df5.css?contenthash=DmXoZDJA",
       "./css/chunk~3a19a61cd4.css?contenthash=DLHwYDYU",
-      "./chunk~967b42dac9.js?contenthash=CTr1rxdt",
+      "./chunk~967b42dac9.js?contenthash=DiR-NbhD",
       "./css/chunk~f5475c231f.css?contenthash=Cv8dXrVv",
-      "./chunk~874b4cd3a1.js?contenthash=DwKtFOXW",
+      "./chunk~874b4cd3a1.js?contenthash=BQGXoPz3",
       "./css/chunk~12e15c8243.css?contenthash=BkRypmQ4",
       "./chunk~56e6a40e9e.js?contenthash=DGaEvP8i",
       "./css/chunk~1be18041c2.css?contenthash=cPnkFoqP",
-      "./chunk~fe021c3c3a.js?contenthash=B80mEl_r",
-      "./chunk~eee3bbd4cd.js?contenthash=lq86yio2",
-      "./chunk~9a3ef4764b.js?contenthash=CWfYd5Zi",
-      "./chunk~7b4b9eb713.js?contenthash=Bq4P7xBD",
+      "./chunk~fe021c3c3a.js?contenthash=CGZz8nlO",
+      "./chunk~eee3bbd4cd.js?contenthash=9VzHdDRh",
+      "./chunk~9a3ef4764b.js?contenthash=CZHA-7Qq",
+      "./chunk~7b4b9eb713.js?contenthash=Db1xKTV5",
       "./css/chunk~6c2150e274.css?contenthash=CBFZLs_b",
       "./css/chunk~6bd2e40da3.css?contenthash=DOh61pDO",
-      "./chunk~4b79ccdaa8.js?contenthash=DDrPWaO5",
-      "./chunk~b0b4327181.js?contenthash=BUV0VH5a",
-      "./chunk~95681666c7.js?contenthash=9ZPlzoDO",
-      "./chunk~5f339e9a5f.js?contenthash=ToOROZID",
+      "./chunk~4b79ccdaa8.js?contenthash=r17s9N-E",
+      "./chunk~b0b4327181.js?contenthash=Bsag4gEo",
+      "./chunk~95681666c7.js?contenthash=Dxg0DXni",
+      "./chunk~5f339e9a5f.js?contenthash=nr4iF8yB",
       "./css/chunk~14131c2b6b.css?contenthash=EKLaQj2e",
       "./css/chunk~4db1fc3e91.css?contenthash=Cw2j7kVb",
       "./css/chunk~ae57ddf2c1.css?contenthash=CvqtVA1S",
       "./css/chunk~4b79ccdaa8.css?contenthash=DLwrs7u4",
-      "./chunk~fc13f9dff4.js?contenthash=C-WDKfrK",
-      "./chunk~4c84692d6e.js?contenthash=DJeDJzgb",
+      "./chunk~fc13f9dff4.js?contenthash=D2Y2N8MH",
+      "./chunk~4c84692d6e.js?contenthash=B9OT7ZZ8",
       "./chunk~ee1261e57e.js?contenthash=cMKHMRzT",
       "./css/chunk~fc13f9dff4.css?contenthash=CL-XacFS",
-      "./chunk~486e25f986.js?contenthash=ABMjtUMV",
+      "./chunk~486e25f986.js?contenthash=HeD_o5lk",
       "./css/chunk~486e25f986.css?contenthash=DAcahQCP",
-      "./chunk~91057a6c77.js?contenthash=Cj38FdcS",
-      "./chunk~25756a3d72.js?contenthash=B3p-6RUs",
+      "./chunk~91057a6c77.js?contenthash=C-0V8kPb",
+      "./chunk~25756a3d72.js?contenthash=ChXGB_1H",
       "./chunk~9658266888.js?contenthash=Dw_hXRxO",
       "./css/chunk~a22934a9e6.css?contenthash=DRGLv1tG",
       "./css/chunk~bf0dac4a05.css?contenthash=iJTd-N1z",
       "./chunk~726542bc75.js?contenthash=Pe9U2pKI",
       "./css/chunk~91057a6c77.css?contenthash=BPxwdu6k",
-      "./chunk~0a349b2968.js?contenthash=B9-GX3gB",
+      "./chunk~0a349b2968.js?contenthash=BaCNPPqP",
       "./css/chunk~0a349b2968.css?contenthash=Cdje8ukN",
-      "./chunk~61cfadc62b.js?contenthash=Dgpu8eg4",
-      "./chunk~404eafa76f.js?contenthash=qqeTCy3D",
+      "./chunk~61cfadc62b.js?contenthash=C9znnUl3",
+      "./chunk~404eafa76f.js?contenthash=C2luYvgi",
       "./css/chunk~404eafa76f.css?contenthash=xK_BQZUG",
-      "./chunk~51a72c6b13.js?contenthash=C12TotpP",
+      "./chunk~51a72c6b13.js?contenthash=pO0skzB5",
       "./css/chunk~51a72c6b13.css?contenthash=CnCcB9yJ",
-      "./chunk~afd6b5d460.js?contenthash=D__YVGfg",
+      "./chunk~afd6b5d460.js?contenthash=CqoexhSM",
       "./css/chunk~afd6b5d460.css?contenthash=DEvhHi6i",
     ]),
 ) => i.map((i) => d[i]);
@@ -929,7 +929,7 @@ import {
   zs as Zce,
   zt as ja,
   zu as Ma,
-} from "./chunk~6780060d19.js?contenthash=C1EowFDg";
+} from "./chunk~6780060d19.js?contenthash=Bsk3fACz";
 import { t as U } from "./chunk~7f38fefeac.js?contenthash=B2NENpWg";
 import {
   $ as Na,
@@ -1169,7 +1169,7 @@ import {
   z as $ue,
   zn as ede,
   zr as Zs,
-} from "./chunk~1fa4b8f2ff.js?contenthash=B03IWWbH";
+} from "./chunk~1fa4b8f2ff.js?contenthash=b59IZx4q";
 import { n as tde, r as Qs } from "./chunk~68b7e78d68.js?contenthash=CsFhGy-4";
 import {
   A as nde,
@@ -1241,7 +1241,7 @@ import {
   xt as Oc,
   y as kc,
   yt as Ac,
-} from "./chunk~fac4c69429.js?contenthash=B3cPJHG0";
+} from "./chunk~fac4c69429.js?contenthash=DKmf83oz";
 import {
   $ as Rde,
   $n as zde,
@@ -1409,13 +1409,13 @@ import {
   zi as ame,
   zn as dl,
   zr as ome,
-} from "./chunk~6b8ddcaac8.js?contenthash=BGBakYT8";
+} from "./chunk~6b8ddcaac8.js?contenthash=Cx8zPThL";
 import {
   i as sme,
   n as fl,
   r as cme,
   t as pl,
-} from "./chunk~008c00a198.js?contenthash=DphiUpUK";
+} from "./chunk~008c00a198.js?contenthash=CfgFUSFi";
 import {
   A as lme,
   B as ume,
@@ -1466,7 +1466,7 @@ import {
   w as Xme,
   y as Zme,
   z as Qme,
-} from "./chunk~cbbb6ae37c.js?contenthash=Crd3WoF4";
+} from "./chunk~cbbb6ae37c.js?contenthash=0R4el0BF";
 import { t as $me } from "./chunk~9302435e81.js?contenthash=DpC9ZrAj";
 import {
   c as yl,
@@ -1476,7 +1476,7 @@ import {
   o as nhe,
   s as xl,
   t as Sl,
-} from "./chunk~25756a3d72.js?contenthash=B3p-6RUs";
+} from "./chunk~25756a3d72.js?contenthash=ChXGB_1H";
 import {
   a as Cl,
   c as rhe,
@@ -1573,7 +1573,7 @@ import {
   w as oge,
   y as sge,
   z as cge,
-} from "./library.js?contenthash=COKBjvHh";
+} from "./library.js?contenthash=DnmCOHsL";
 import {
   a as lge,
   c as uge,
@@ -1581,7 +1581,7 @@ import {
   s as Zl,
   t as Ql,
   u as fge,
-} from "./chunk~10c934b72c.js?contenthash=D9hSSd8J";
+} from "./chunk~10c934b72c.js?contenthash=Dst29P4B";
 import {
   n as $l,
   r as pge,
@@ -1620,7 +1620,7 @@ import {
   n as au,
   r as Lge,
   t as ou,
-} from "./chunk~c55d6473b2.js?contenthash=DQ-QNwHD";
+} from "./chunk~c55d6473b2.js?contenthash=CBZmpVX2";
 import {
   a as Rge,
   c as zge,
@@ -1680,7 +1680,7 @@ import {
   x as x_e,
   y as S_e,
   z as C_e,
-} from "./chunk~b0b4327181.js?contenthash=BUV0VH5a";
+} from "./chunk~b0b4327181.js?contenthash=Bsag4gEo";
 import {
   a as w_e,
   i as T_e,
@@ -1688,13 +1688,13 @@ import {
   o as Cu,
   r as D_e,
   t as O_e,
-} from "./chunk~73f829e6f9.js?contenthash=Dc7kSVO4";
+} from "./chunk~73f829e6f9.js?contenthash=DI4G1knH";
 import {
   a as k_e,
   d as wu,
   r as Tu,
   t as Eu,
-} from "./chunk~70c16cc80c.js?contenthash=D5Pm6_CP";
+} from "./chunk~70c16cc80c.js?contenthash=MapDKzn_";
 import {
   A as Du,
   B as A_e,
@@ -1757,7 +1757,7 @@ import {
   y as Tve,
   yt as Iu,
   z as Eve,
-} from "./chunk~a19d1add1e.js?contenthash=zWqW4-BG";
+} from "./chunk~a19d1add1e.js?contenthash=CiKpyQwH";
 import {
   a as Dve,
   c as Ove,
@@ -1774,7 +1774,7 @@ import {
   s as Rve,
   t as zve,
   u as Bve,
-} from "./chunk~9a3ef4764b.js?contenthash=CWfYd5Zi";
+} from "./chunk~9a3ef4764b.js?contenthash=CZHA-7Qq";
 import { t as Ru } from "./chunk~e29b7ee76a.js?contenthash=BUwfEH00";
 import { t as zu } from "./chunk~726542bc75.js?contenthash=Pe9U2pKI";
 import {
@@ -1783,7 +1783,7 @@ import {
   r as Vu,
   s as Hu,
   t as Hve,
-} from "./chunk~b980797e15.js?contenthash=BmyCdWXG";
+} from "./chunk~b980797e15.js?contenthash=C8byoFKJ";
 import {
   a as Uve,
   c as Uu,
@@ -1816,7 +1816,7 @@ import {
   v as cye,
   x as lye,
   y as uye,
-} from "./chunk~a7c5e71e12.js?contenthash=Da4ScDqu";
+} from "./chunk~a7c5e71e12.js?contenthash=D1zPZJQH";
 import {
   G as dye,
   H as Xu,
@@ -1859,7 +1859,7 @@ import {
   w as Rye,
   x as zye,
   y as Bye,
-} from "./chunk~8681f5c764.js?contenthash=Bsrj-lbE";
+} from "./chunk~8681f5c764.js?contenthash=yFKejVCN";
 import {
   a as ad,
   f as od,
@@ -1870,14 +1870,14 @@ import {
   p as ld,
   r as Uye,
   u as Wye,
-} from "./chunk~a292304e38.js?contenthash=DRSPZi4e";
+} from "./chunk~a292304e38.js?contenthash=D3qwoKAT";
 import {
   a as Gye,
   i as Kye,
   n as ud,
   r as dd,
   t as fd,
-} from "./chunk~95681666c7.js?contenthash=9ZPlzoDO";
+} from "./chunk~95681666c7.js?contenthash=Dxg0DXni";
 import {
   a as qye,
   i as Jye,
@@ -1885,7 +1885,7 @@ import {
   o as md,
   s as Yye,
   t as hd,
-} from "./chunk~5f339e9a5f.js?contenthash=ToOROZID";
+} from "./chunk~5f339e9a5f.js?contenthash=nr4iF8yB";
 import {
   C as gd,
   S as Xye,
@@ -1910,7 +1910,7 @@ import {
   v as tbe,
   x as jd,
   y as Md,
-} from "./chunk~4c84692d6e.js?contenthash=DJeDJzgb";
+} from "./chunk~4c84692d6e.js?contenthash=B9OT7ZZ8";
 import {
   $ as Nd,
   A as nbe,
@@ -2014,14 +2014,14 @@ import {
   w as tf,
   x as nf,
   y as rf,
-} from "./chunk~6a0f174a11.js?contenthash=B-0g8dD5";
-import { t as af } from "./chunk~198b531c82.js?contenthash=BHYWgVg5";
+} from "./chunk~6a0f174a11.js?contenthash=CIfdDm8k";
+import { t as af } from "./chunk~198b531c82.js?contenthash=D5iNUqrY";
 import {
   n as of,
   r as Cxe,
   t as sf,
 } from "./chunk~ee1261e57e.js?contenthash=cMKHMRzT";
-import { t as wxe } from "./chunk~92931c6310.js?contenthash=CIejiiNt";
+import { t as wxe } from "./chunk~92931c6310.js?contenthash=K3_ZiXga";
 import {
   C as Txe,
   D as Exe,
@@ -2041,8 +2041,8 @@ import {
   t as Lxe,
   w as Rxe,
   x as zxe,
-} from "./chunk~967b42dac9.js?contenthash=CTr1rxdt";
-import { n as Bxe, t as Vxe } from "./chunk~7b4b9eb713.js?contenthash=Bq4P7xBD";
+} from "./chunk~967b42dac9.js?contenthash=DiR-NbhD";
+import { n as Bxe, t as Vxe } from "./chunk~7b4b9eb713.js?contenthash=Db1xKTV5";
 import {
   a as Hxe,
   i as Uxe,
@@ -48763,7 +48763,7 @@ var sNe = class {
       let { BroadcastWatchStore: e } = await Dn(
         async () => {
           let { BroadcastWatchStore: e } = await import(
-            `./chunk~10c934b72c.js?contenthash=D9hSSd8J`
+            `./chunk~10c934b72c.js?contenthash=Dst29P4B`
           ).then((e) => e.i);
           return { BroadcastWatchStore: e };
         },
@@ -72656,7 +72656,7 @@ function PZe() {
 }
 var FZe = q.lazy(() =>
   Dn(
-    () => import(`./chunk~0550778148.js?contenthash=BITH4ysb`),
+    () => import(`./chunk~0550778148.js?contenthash=ku9kQb7g`),
     __vite__mapDeps([
       15, 1, 2, 16, 17, 6, 18, 4, 5, 7, 8, 3, 9, 12, 19, 20, 14, 21, 22, 23, 24,
     ]),
@@ -85173,7 +85173,7 @@ function f7e(e, t) {
 var p7e = q.lazy(() =>
   Dn(
     () =>
-      import(`./chunk~1be18041c2.js?contenthash=D8VgtFPx`).then((e) => ({
+      import(`./chunk~1be18041c2.js?contenthash=D-KBGrl9`).then((e) => ({
         default: e.ShareEventDialogBody,
       })),
     __vite__mapDeps([
@@ -109405,7 +109405,7 @@ function w_t(e) {
 }
 var T_t = q.lazy(() =>
     Dn(
-      () => import(`./chunk~fe021c3c3a.js?contenthash=B80mEl_r`),
+      () => import(`./chunk~fe021c3c3a.js?contenthash=CGZz8nlO`),
       __vite__mapDeps([
         53, 1, 2, 16, 17, 6, 18, 4, 5, 7, 8, 3, 9, 12, 19, 20, 14, 21, 54, 26,
         27, 28, 29, 10, 13, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 0, 11, 55,
@@ -111602,7 +111602,7 @@ var dC = class extends q.Component {
 var X_t = q.lazy(() =>
     Dn(
       () =>
-        import(`./chunk~eee3bbd4cd.js?contenthash=lq86yio2`).then((e) => e.r),
+        import(`./chunk~eee3bbd4cd.js?contenthash=9VzHdDRh`).then((e) => e.r),
       __vite__mapDeps([
         54, 1, 2, 17, 6, 18, 4, 5, 7, 8, 3, 9, 12, 19, 20, 16, 14, 21, 26, 27,
         28, 29, 10, 13, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 0, 11, 55, 56,
@@ -116852,7 +116852,7 @@ function avt(e) {
 }
 var ovt = q.lazy(() =>
     Dn(
-      () => import(`./chunk~4b79ccdaa8.js?contenthash=DDrPWaO5`),
+      () => import(`./chunk~4b79ccdaa8.js?contenthash=r17s9N-E`),
       __vite__mapDeps([
         59, 1, 2, 17, 6, 18, 4, 5, 7, 8, 3, 9, 12, 19, 20, 16, 14, 21, 0, 10,
         11, 13, 60, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40,
@@ -132470,7 +132470,7 @@ var zTt,
   VTt = 1280,
   HTt = q.lazy(() =>
     Dn(
-      () => import(`./chunk~fc13f9dff4.js?contenthash=C-WDKfrK`),
+      () => import(`./chunk~fc13f9dff4.js?contenthash=D2Y2N8MH`),
       __vite__mapDeps([
         67, 1, 2, 17, 6, 18, 4, 5, 7, 8, 3, 9, 12, 19, 20, 68, 41, 29, 38, 22,
         23, 69, 70,
@@ -153292,6 +153292,7 @@ var aBt = class e extends J.Message {
               br: k.readBool,
               bw: R.writeBool,
             },
+            account_has_logged_in: { n: 5014, br: k.readBool, bw: R.writeBool },
             disable_all_toasts: { n: 6e3, br: k.readBool, bw: R.writeBool },
             disable_toasts_in_game: {
               n: 6001,
@@ -283475,7 +283476,7 @@ var Adr = `Rt1W3uXgXFk-`,
   cfr = q.lazy(() =>
     Dn(
       () =>
-        import(`./chunk~486e25f986.js?contenthash=ABMjtUMV`).then((e) => ({
+        import(`./chunk~486e25f986.js?contenthash=HeD_o5lk`).then((e) => ({
           default: e.AwardIconList,
         })),
       __vite__mapDeps([71, 1, 2, 6, 18, 4, 5, 7, 8, 3, 9, 12, 19, 72]),
@@ -323458,7 +323459,7 @@ function sKr(e) {
 }
 var cKr = q.lazy(() =>
     Dn(
-      () => import(`./chunk~3199095768.js?contenthash=CsKVS84P`),
+      () => import(`./chunk~3199095768.js?contenthash=duaBv3hq`),
       [],
       import.meta.url,
     ),
@@ -324011,7 +324012,7 @@ function RKr(e) {
     [r] = Y9(`b24HourClock`),
     i = dQ(Fn(G9.CurrentTimeZoneID)),
     a = t.nSteamVersion > 0 ? t.nSteamVersion.toString() : `local`,
-    o = Ie(1797031866, r, i),
+    o = Ie(1797287835, r, i),
     s = ((t.nCPUHz || 0) / 1e3 / 1e3 / 1e3).toFixed(2) + ` GHz`,
     c = Bu(t.nSystemRAMSizeMB * 1024 * 1024, 0),
     l = Bu(t.nVideoRAMSizeMB * 1024 * 1024, 0),
@@ -331165,7 +331166,7 @@ function T0r(e) {
 }
 var E0r = q.lazy(() =>
   Dn(
-    () => import(`./chunk~91057a6c77.js?contenthash=Cj38FdcS`),
+    () => import(`./chunk~91057a6c77.js?contenthash=C-0V8kPb`),
     __vite__mapDeps([
       73, 1, 2, 17, 6, 18, 4, 5, 7, 8, 3, 9, 12, 19, 20, 16, 14, 21, 26, 27, 28,
       29, 10, 13, 30, 31, 32, 33, 34, 35, 36, 74, 41, 38, 11, 75, 76, 77, 78,
@@ -339925,7 +339926,7 @@ var Iei = `BWLiOQeNSPs-`,
   zei = (0, q.lazy)(() =>
     Dn(
       () =>
-        import(`./chunk~0a349b2968.js?contenthash=B9-GX3gB`).then((e) => ({
+        import(`./chunk~0a349b2968.js?contenthash=BaCNPPqP`).then((e) => ({
           default: e.PinnedAchievementsList,
         })),
       __vite__mapDeps([
@@ -340631,7 +340632,7 @@ var mti = H(function (e) {
   }),
   hti = q.lazy(() =>
     Dn(
-      () => import(`./chunk~37f46d878b.js?contenthash=CK8DyHrG`),
+      () => import(`./chunk~37f46d878b.js?contenthash=vaccsXJY`),
       [],
       import.meta.url,
     ),
@@ -344748,7 +344749,7 @@ function Oai(e) {
 }
 var kai = q.lazy(() =>
   Dn(
-    () => import(`./chunk~61cfadc62b.js?contenthash=Dgpu8eg4`),
+    () => import(`./chunk~61cfadc62b.js?contenthash=C9znnUl3`),
     __vite__mapDeps([
       82, 1, 2, 16, 17, 6, 18, 4, 5, 7, 8, 3, 9, 12, 19, 20, 14, 21,
     ]),
@@ -344799,7 +344800,7 @@ function Aai(e) {
 var jai = q.Fragment,
   Mai = q.lazy(() =>
     Dn(
-      () => import(`./chunk~03f221b53a.js?contenthash=B48Emh96`),
+      () => import(`./chunk~03f221b53a.js?contenthash=BzOQ9r7_`),
       [],
       import.meta.url,
     ),
@@ -365566,7 +365567,7 @@ var ASi = `_8eEm0FMiv8s-`,
                   await Dn(
                     async () => {
                       let { default: e } = await import(
-                        `./chunk~eee3bbd4cd.js?contenthash=lq86yio2`
+                        `./chunk~eee3bbd4cd.js?contenthash=9VzHdDRh`
                       ).then((e) => e.r);
                       return { default: e };
                     },
@@ -366572,7 +366573,7 @@ var Uwi = 56,
   Wwi = 136,
   Gwi = q.lazy(() =>
     Dn(
-      () => import(`./chunk~404eafa76f.js?contenthash=qqeTCy3D`),
+      () => import(`./chunk~404eafa76f.js?contenthash=C2luYvgi`),
       __vite__mapDeps([
         83, 1, 2, 17, 6, 18, 4, 5, 7, 8, 3, 9, 12, 19, 20, 16, 14, 21, 26, 27,
         28, 29, 10, 13, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 0, 11, 60, 40,
@@ -370869,13 +370870,17 @@ function ZOi(e) {
   );
 }
 function QOi(e) {
-  let t = Rk(`HardwareSurvey`);
+  let t = Rk(`HardwareSurvey`),
+    n = () => D8.RemoveHardwareSurveyNotification();
   return (0, Y.jsx)(Xs, {
     closeModal: e.closeModal,
     className: bJ,
     strTitle: A(`#SteamUI_ValveSurvey_Title`),
     strDescription: A(`#SteamUI_ValveSurvey_ResultsLabel`),
-    onOK: t,
+    onOK: () => {
+      (n(), t());
+    },
+    onCancel: n,
     strOKButtonText: A(`#SteamUI_ValveSurvey_ResultsButton`),
     strCancelButtonText: A(`#SteamUI_ValveSurvey_FinishButton`),
   });
@@ -374278,17 +374283,12 @@ function CMi(e) {
     o = A(`#Notification_HardwareSurveyPending_Body`),
     s = (0, Y.jsx)(v4, { location: t }),
     c = (0, Y.jsx)(vi, {}),
-    l = et(),
-    u = de(),
-    d = JM(),
-    f = G2(
-      q.useCallback(
-        (e) => {
-          let t = l && !u ? v(e) : d.BrowserWindow;
-          G7().BHardwareSurveyPending() ? ZOi(t) : $Oi(t);
-        },
-        [l, d, u],
-      ),
+    l = JM(),
+    u = G2(
+      q.useCallback(() => {
+        let e = l.BrowserWindow;
+        G7().BHardwareSurveyPending() ? ZOi(e) : $Oi(e);
+      }, [l]),
       r,
     );
   if (W2(e.location))
@@ -374297,15 +374297,15 @@ function CMi(e) {
       icon: c,
       title: a,
       body: o,
-      onActivate: f,
+      onActivate: u,
       onDismiss: r,
     });
-  let p = n.notifications[0].bNewIndicator;
+  let d = n.notifications[0].bNewIndicator;
   return (0, Y.jsxs)(u4, {
     location: t,
     logo: s,
-    onActivate: f,
-    bNewIndicator: p,
+    onActivate: u,
+    bNewIndicator: d,
     children: [
       (0, Y.jsx)($2, {
         icon: c,
@@ -381967,7 +381967,7 @@ var FIi = `bJ4Imc3knvY-`,
   qIi;
 async function JIi() {
   let e = await Dn(
-    () => import(`./chunk~51a72c6b13.js?contenthash=C12TotpP`),
+    () => import(`./chunk~51a72c6b13.js?contenthash=pO0skzB5`),
     __vite__mapDeps([
       85, 1, 2, 17, 6, 18, 4, 5, 7, 8, 3, 9, 12, 19, 20, 16, 14, 21, 26, 27, 28,
       29, 10, 13, 30, 31, 32, 33, 34, 35, 36, 42, 37, 38, 39, 11, 43, 44, 45,
@@ -385494,34 +385494,37 @@ function zBi(e) {
     h = (e) => {
       (f(!0), e || m(!1));
     },
-    [g, _] = q.useState(!1),
-    [v, y] = q.useState(!1),
-    b = () => {
-      (g || _(!0), v && u.Focus(Tt.k_EWindowBringToFrontAndForceOS));
+    g = Ct(!0).SILENT_STARTUP,
+    [_, v] = q.useState(!1),
+    [y, b] = q.useState(!1),
+    x = () => {
+      (_ || v(!0), y && u.Focus(Tt.k_EWindowBringToFrontAndForceOS));
     },
-    [x, S] = q.useState(0),
-    C = pSa();
+    [S, C] = q.useState(0),
+    w = pSa();
   return (
     q.useEffect(() => {
-      if (d && u) {
-        if (p && x < 3) {
+      if (!u) return;
+      let e = g && _;
+      if (d || e) {
+        if (p && S < 3 && !e) {
           let e = u.window.requestAnimationFrame(() => {
-            S(x + 1);
+            C(S + 1);
           });
           return () => u.window.cancelAnimationFrame(e);
         }
-        if (!v) {
-          if (!C && !Ct(!0).SILENT_STARTUP) {
-            let e = g
+        if (!y) {
+          if (!w && (!g || _)) {
+            let e = _
               ? Tt.k_EWindowBringToFrontAndForceOS
               : Tt.k_EWindowBringToFrontUsingExistingOSState;
             (u.Focus(e), SteamClient.UI.NotifyLoginWindowShown());
           }
-          y(!0);
+          b(!0);
         }
       }
-    }, [d, v, C, p, g, x, u]),
-    Kbr(g ? c : void 0, v, `login window`),
+    }, [d, y, w, g, p, _, S, u]),
+    Kbr(_ ? c : void 0, y, `login window`),
     l
       ? $.MainInstanceUIMode == 4
         ? (console.error(
@@ -385548,7 +385551,7 @@ function zBi(e) {
                               includeTitleBar: !0,
                               popup: c,
                               onLoginContentDisplayable: h,
-                              setWaitingOnUser: b,
+                              setWaitingOnUser: x,
                               onLoginComplete: () => {
                                 i.current = !0;
                               },
@@ -387371,7 +387374,7 @@ function kUi() {
       a.nSteamVersion > 0
         ? a.nSteamVersion.toString()
         : A(`#Settings_System_SteamLocalBuild`),
-    s = Ie(1797031866, e, t),
+    s = Ie(1797287835, e, t),
     c = a.sSteamBuildDate,
     l = gt() ? ` GMT+0000` : ` GMT-0800`,
     u = Date.parse(c + l) / 1e3,
@@ -388357,7 +388360,7 @@ var IWi = 1024,
   VWi = `ud7CNjXN20U-`,
   HWi = q.lazy(() =>
     Dn(
-      () => import(`./chunk~37f46d878b.js?contenthash=CK8DyHrG`),
+      () => import(`./chunk~37f46d878b.js?contenthash=vaccsXJY`),
       [],
       import.meta.url,
     ),
@@ -388393,7 +388396,7 @@ function KWi(e) {
 var qWi = `ASeGpOxEMuk-`,
   JWi = q.lazy(() =>
     Dn(
-      () => import(`./chunk~0ccfa34748.js?contenthash=DJWd1JbN`),
+      () => import(`./chunk~0ccfa34748.js?contenthash=Crl2S294`),
       [],
       import.meta.url,
     ),
@@ -394072,7 +394075,7 @@ function $Ki() {
 }
 var eqi = q.lazy(() =>
   Dn(
-    () => import(`./chunk~afd6b5d460.js?contenthash=D__YVGfg`),
+    () => import(`./chunk~afd6b5d460.js?contenthash=CqoexhSM`),
     __vite__mapDeps([
       87, 1, 2, 16, 17, 6, 18, 4, 5, 7, 8, 3, 9, 12, 19, 20, 14, 21, 31, 32, 33,
       34, 82, 88,
@@ -407300,7 +407303,7 @@ var x5i = class {
   },
   S5i = q.lazy(() =>
     Dn(
-      () => import(`./chunk~7f7a933e18.js?contenthash=B68sbX-v`),
+      () => import(`./chunk~7f7a933e18.js?contenthash=CLCBfP1i`),
       [],
       import.meta.url,
     ),
@@ -408809,7 +408812,7 @@ function x7i() {
 }
 var S7i = q.lazy(() =>
   Dn(
-    () => import(`./chunk~61cfadc62b.js?contenthash=Dgpu8eg4`),
+    () => import(`./chunk~61cfadc62b.js?contenthash=C9znnUl3`),
     __vite__mapDeps([
       82, 1, 2, 16, 17, 6, 18, 4, 5, 7, 8, 3, 9, 12, 19, 20, 14, 21,
     ]),
@@ -416439,12 +416442,13 @@ var kia = H((e) => {
     b = !p.IN_VR,
     x = Dia(),
     [S] = K9(`show_switch_to_desktop_at_login`),
-    C = x && !s && !c && (S || r),
-    w = O5.GetController(O5.GetControllerPowerMenuIndex()),
-    ee = K(() => w?.bBluetooth || w?.bWireless),
-    te = K(() => O5.GetControllers()?.length);
+    [C] = K9(`account_has_logged_in`),
+    w = x && !s && !c && (S || r || C === !1),
+    ee = O5.GetController(O5.GetControllerPowerMenuIndex()),
+    te = K(() => ee?.bBluetooth || ee?.bWireless),
+    ne = K(() => O5.GetControllers()?.length);
   a8();
-  let ne = () => {
+  let re = () => {
       Va(
         (0, Y.jsx)(Wa, {
           title: A(`#ControllerChord_GuideButtonShortcuts`),
@@ -416453,37 +416457,37 @@ var kia = H((e) => {
         window,
       );
     },
-    re = () => {
+    ie = () => {
       SteamClient.Input.TurnOffController(O5.GetControllerPowerMenuIndex());
     },
-    ie = (e) => {
+    ae = (e) => {
       SteamClient.RemotePlay.StopStreamingSession(e.unStreamingSessionID);
     },
-    ae = (e) => {
+    oe = (e) => {
       SteamClient.RemotePlay.StopStreamingSessionAndSuspendDevice(
         e.unStreamingSessionID,
       );
     },
-    oe = () => {
+    se = () => {
       U8.RequestSleep();
     },
-    se = () => {
+    ce = () => {
       wia();
     },
-    ce = () => {
+    le = () => {
       Tia();
     },
-    le = () => {
+    ue = () => {
       W8() ||
         (SteamClient.User.StartRestart(!1),
         Va((0, Y.jsx)(d8, {}), l.BrowserWindow));
     },
-    ue = () => {
+    de = () => {
       W8() ||
         (SteamClient.User.StartShutdown(!0),
         Va((0, Y.jsx)(d8, {}), l.BrowserWindow));
     },
-    de = Oia(`#SwitchToDesktop`, (e) => {
+    fe = Oia(`#SwitchToDesktop`, (e) => {
       let t = () => {
         Va(
           (0, Y.jsx)(Aia, {
@@ -416504,16 +416508,16 @@ var kia = H((e) => {
     onCancel: t,
     children: [
       n &&
-        te > 0 &&
+        ne > 0 &&
         (0, Y.jsxs)(Y.Fragment, {
           children: [
             (0, Y.jsx)(V, {
-              onSelected: ne,
+              onSelected: re,
               children: A(`#PowerChordMenu_ChordScreen`),
             }),
-            ee &&
+            te &&
               (0, Y.jsx)(V, {
-                onSelected: re,
+                onSelected: ie,
                 children: A(`#PowerChordMenu_TurnOffController`),
               }),
             (0, Y.jsx)(Fi, {}),
@@ -416525,12 +416529,12 @@ var kia = H((e) => {
           {
             children: [
               (0, Y.jsx)(V, {
-                onSelected: () => ie(e),
+                onSelected: () => ae(e),
                 children: A(`#StopStreamingTo`, e.clientName),
               }),
               e.bCanSuspend &&
                 (0, Y.jsx)(V, {
-                  onSelected: () => ae(e),
+                  onSelected: () => oe(e),
                   children: A(`#StopStreamingAndSuspendDevice`, e.clientName),
                 }),
             ],
@@ -416541,13 +416545,13 @@ var kia = H((e) => {
       d.length > 0 && (0, Y.jsx)(Fi, {}),
       g &&
         (0, Y.jsx)(V, {
-          onSelected: oe,
+          onSelected: se,
           children: A(yn() ? `#Sleep` : `#Quit_Sleep`),
         }),
       _ &&
         (0, Y.jsx)(u8, {
           strDisplayNameLocToken: yn() ? `#Shutdown` : `#Quit_Shutdown`,
-          onSelected: se,
+          onSelected: ce,
         }),
       v &&
         (0, Y.jsx)(u8, {
@@ -416556,7 +416560,7 @@ var kia = H((e) => {
             : yn()
               ? `#Restart`
               : `#Quit_Restart`,
-          onSelected: ce,
+          onSelected: le,
         }),
       y &&
         (0, Y.jsx)(u8, {
@@ -416593,7 +416597,7 @@ var kia = H((e) => {
             (i || !1) &&
               (0, Y.jsx)(u8, {
                 strDisplayNameLocToken: `#RestartSteam`,
-                onSelected: le,
+                onSelected: ue,
               }),
             !Ct(!0).IN_GAMESCOPE &&
               (u || h) &&
@@ -416614,18 +416618,18 @@ var kia = H((e) => {
                     }),
                   (0, Y.jsx)(u8, {
                     strDisplayNameLocToken: `#ExitSteam`,
-                    onSelected: ue,
+                    onSelected: de,
                   }),
                 ],
               }),
-            C &&
+            w &&
               (0, Y.jsxs)(Y.Fragment, {
                 children: [
                   (0, Y.jsx)(Fi, {}),
                   (0, Y.jsx)(Pen, {
                     feature: 16,
                     tone: `destructive`,
-                    onSelected: de,
+                    onSelected: fe,
                     children: A(`#SwitchToDesktop`),
                   }),
                 ],
@@ -419633,6 +419637,9 @@ var E8 = class {
       14,
       n.serializeBinary(),
     );
+  }
+  RemoveHardwareSurveyNotification() {
+    this.RemoveFromTrayWhere((e) => e.eType != 21);
   }
   RemoveScreenshotNotification(e) {
     (this.RemoveFromTrayWhere(
@@ -441484,7 +441491,8 @@ var E_a = [
     }
     SendSurvey() {
       (SteamClient.User.SendSurvey(),
-        (this.m_CurrentUser.bHWSurveyPending = !1));
+        (this.m_CurrentUser.bHWSurveyPending = !1),
+        D8.RemoveHardwareSurveyNotification());
     }
     OptOutOfSurvey() {
       (SteamClient.User.OptOutOfSurvey(),

@@ -871,6 +871,20 @@ p {
 		color: #ab9c73;
 	}
 
+	.landingTable .tr.testingRequest .td {
+		background-color: #3d4450;
+		color: #ffffff;
+	}
+
+	.landingTable .tr.testingReport .td {
+		background-color: #35383c;
+	}
+
+	.landingTable .tr.testingReport + .tr.testingRequest .td {
+		background-clip: padding-box;
+		border-top: 16px solid transparent;
+	}
+
 	.landingTable tr.released td, .landingTable .tr.released .td, .td.released, td.released, option.released {
 		color: #A4D007;
 	}

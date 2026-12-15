@@ -1939,6 +1939,7 @@ https://help.steampowered.com/agents/ticketdetails/${ticket_id}
 https://help.steampowered.com/agents/ticketlisting/
 https://help.steampowered.com/en/faqs/view/6639-EB3C-EC79-FF60
 https://help.steampowered.com/en/ticketmaster/ticket/
+https://help.steampowered.com/en/ticketmaster/ticket/${}
 https://help.steampowered.com/login${}
 https://help.steampowered.com/login/getmenuactions/
 https://help.steampowered.com/login/getrsakey/

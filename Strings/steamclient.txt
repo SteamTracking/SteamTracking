@@ -5003,6 +5003,7 @@ $bucketdir/steam_pipeline_cache.foz;$bucketdir/steamapp_pipeline_cache.foz
 10CUtlMemoryIN20CRemoteClientManager14ResendStatus_tEE
 10CUtlMemoryIN20CRemoteClientManager20RemoteClientWaitUI_tEE
 10CUtlMemoryIN20CRemoteClientManager22StatusUpdateListener_tEE
+10CUtlMemoryIN20CRemoteClientManager23PendingProofChallenge_tEE
 10CUtlMemoryIN20CRemoteClientManager24StreamingSessionRecord_tEE
 10CUtlMemoryIN20CRemoteClientManager26QueuedSteamToSteamPacket_tEE
 10CUtlMemoryIN21CP2PNetworkingSession16IncomingPacket_tEE
@@ -5530,6 +5531,7 @@ $bucketdir/steam_pipeline_cache.foz;$bucketdir/steamapp_pipeline_cache.foz
 10CUtlVectorIN20CRemoteClientManager14ResendStatus_tE10CUtlMemoryIS1_EE
 10CUtlVectorIN20CRemoteClientManager20RemoteClientWaitUI_tE10CUtlMemoryIS1_EE
 10CUtlVectorIN20CRemoteClientManager22StatusUpdateListener_tE10CUtlMemoryIS1_EE
+10CUtlVectorIN20CRemoteClientManager23PendingProofChallenge_tE10CUtlMemoryIS1_EE
 10CUtlVectorIN20CRemoteClientManager24StreamingSessionRecord_tE10CUtlMemoryIS1_EE
 10CUtlVectorIN20CRemoteClientManager26QueuedSteamToSteamPacket_tE10CUtlMemoryIS1_EE
 10CUtlVectorIN21CP2PNetworkingSession16IncomingPacket_tE10CUtlMemoryIS1_EE
@@ -26391,6 +26393,7 @@ PS3ControllerInput
 PS4ControllerInput
 PS4SettingsChanged
 PS5ControllerInput
+PSK client got a server certificate instead of a PSK handshake, failing\n
 PSK larger than allowed
 PSK-AES128-CBC-SHA
 PSK-AES128-CBC-SHA256
@@ -27448,6 +27451,9 @@ Refundable
 Refunded
 Refunded to wallet
 Refusing HTTP/2 request to %s, path contains control characters\n
+Refusing proof request from client %llu: %u byte challenge
+Refusing proof request from client %llu: it sent back our own challenge
+Refusing proof request from client %llu: no pairing key
 Refusing request to %s, URL or a header contains control characters\n
 Refusing to init SteamVR build %u because it crashed. Last successful version was %u\n
 Reggae
@@ -28492,6 +28498,7 @@ SSL_CTX_set_cipher list failure
 SSL_CTX_set_cipher_list
 SSL_CTX_set_ct_validation_callback
 SSL_CTX_set_domain_flags
+SSL_CTX_set_max_proto_version failure
 SSL_CTX_set_session_id_context
 SSL_CTX_set_ssl_version
 SSL_CTX_set_tlsext_max_fragment_length
@@ -29374,6 +29381,7 @@ SetMapName
 SetMatchAnyTag
 SetMaxPlayerCount
 SetMaxStatsLoaded
+SetMaxTLSVersion is TLS only
 SetMicBoost
 SetMicrophoneState
 SetModDir
@@ -44641,6 +44649,7 @@ m_vecPendingCommands
 m_vecPendingLicenses
 m_vecPendingPaintData
 m_vecPendingPeerRequests.empty()
+m_vecPendingProofChallenges
 m_vecPendingRemoveBrowser
 m_vecPendingRemoves
 m_vecPendingToolRegistered
@@ -49952,7 +49961,7 @@ stderr
 stdin
 stdout
 steam
-steam Dec 12 2026 00:08:03
+steam Dec 14 2026 23:32:10
 steam-runtime-launch-client
 steam-runtime-launch-client --alongside-steam --
 steam-runtime-launch-client --alongside-steam -- bash -c "for i in \`xrandr | grep ' connected' | cut -d' ' -f1 | xargs\`; do xrandr --output \$i --gamma %f:%f:%f; done" &

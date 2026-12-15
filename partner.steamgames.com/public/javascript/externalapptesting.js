@@ -145,6 +145,82 @@ function ViewLatestTestingReport( appid, test_type )
 	);
 }
 
+function FormatTestingDate( rtDate )
+{
+	var t = new Date( rtDate * 1000 );
+	return t.getFullYear() + "-" + ( t.getMonth() + 1 ) + "-" + t.getDate();
+}
+
+function GetAppTestTypeName( test_type )
+{
+	switch ( Number( test_type ) )
+	{
+		case 0: return 'Build Review';
+		case 1: return 'Store Page Review';
+		case 2: return 'Steam China Build Review';
+		case 3: return 'Steam China Store Page Review';
+		case 4: return 'Steam China Platform Operator Store Page Review';
+		case 5: return 'Steam China Platform Operator Build Review';
+	}
+
+	return 'External';
+}
+
+function AppendTestingRequestRow( content, request )
+{
+	var strRefCode = request.help_request_reference_code;
+
+	var requestDiv = $J( '<div/>', { class: "tr testingRequest" } );
+	requestDiv.append( $J( '<div/>', { class: "td", text: FormatTestingDate( request.request_date ) } ) );
+
+	var titleDiv = $J( '<div/>', { class: "td", text: "Testing Request" } );
+	if ( strRefCode )
+	{
+		titleDiv.append( document.createTextNode( " - " ) );
+		titleDiv.append( $J( '<a/>', { href: 'https://help.steampowered.com/en/ticketmaster/ticket/' + encodeURIComponent( strRefCode ), target: '_blank', text: strRefCode } ) );
+	}
+
+	if ( !request.processed )
+		titleDiv.append( document.createTextNode( " (in progress)" ) );
+
+	requestDiv.append( titleDiv );
+	requestDiv.append( $J( '<div/>', { class: "td", text: "" } ) );
+
+	content.append( requestDiv );
+}
+
+function AppendTestingReportRow( content, report, reportJSON, test_type, bNewestReport )
+{
+	var formatted = FormatTestingDate( report.report_date );
+
+	var reportDiv = $J( '<div/>', { class: "tr testingReport" } );
+	reportDiv.append( $J( '<div/>', { class: "td", text: formatted } ) );
+	var strResult = ( reportJSON['result'] == 'Pass' ) ? 'Passed' : 'Failed';
+	var strNotified = report['notified_partner'] ? 'Notified' : 'Not Notified';
+	reportDiv.append( $J( '<div/>', { class: "td", text: strResult + ' - ' + strNotified } ) );
+
+	var actionsDiv = $J( '<div/>', { class: "td" } );
+	var btn = $J( '<span/>', { class: "btn_blue_white_innerfade btn_small_thin" } );
+	btn.click( function() {
+		ShowReportDetails( report['appid'], reportJSON, formatted );
+	} );
+	btn.append( $J( '<span/>', { text: "Report Details" } ) );
+	actionsDiv.append( btn );
+
+	if ( bNewestReport && reportJSON['result'] == 'Pass' )
+	{
+		var btnForceFail = $J( '<span/>', { class: "btn_blue_white_innerfade btn_small_thin", style: "margin-left:10px" } );
+		btnForceFail.click( function() {
+			ForceSubmitAppTestingReport( report['appid'], reportJSON['name'], test_type, false, true /* force reload on success */ );
+		} );
+		btnForceFail.append( $J( '<span/>', { text: "Force Fail" } ) );
+		actionsDiv.append( btnForceFail );
+	}
+
+	reportDiv.append( actionsDiv );
+	content.append( reportDiv );
+}
+
 function ViewTestingReports( appid, test_type, start, count )
 {
 	$J.get(
@@ -152,70 +228,60 @@ function ViewTestingReports( appid, test_type, start, count )
 			{
 				start: start,
 				count: count,
-				test_type: test_type
+				test_type: test_type,
+				include_requests: 1
 			}
 		).done( function( json ) {
 			var appName = '';
 
-			var content = $J( '<div/>', { class: "landingTable" } );
+			var content = $J( '<div/>', { class: "landingTable", style: "margin-bottom: 40px" } );
 
-			var header = $J( '<div/>', { class: "tr" } );
-			header.append( $J( '<div/>', { class: "th", text: "Date" } ) );
-			header.append( $J( '<div/>', { class: "th", text: "Result" } ) );
-			header.append( $J( '<div/>', { class: "th", text: "Help Request" } ) );
-			header.append( $J( '<div/>', { class: "th", text: "Notified?" } ) );
-			header.append( $J( '<div/>', { class: "th", text: "" } ) );
-			content.append( header );
+						var rgRows = [];
+			var rgRequests = json.requests || [];
+			for ( var i = 0; i < rgRequests.length; ++i )
+			{
+				rgRows.push( { rtTime: rgRequests[i].request_date, request: rgRequests[i] } );
+			}
 
 			for ( var i = 0; i < json.reports.length; ++i )
 			{
-				var report = json.reports[i];
-				var t = new Date( report.report_date * 1000 );
-				var formatted = t.getFullYear() + "-" + ( t.getMonth() + 1 ) + "-" + t.getDate();
-
-				var reportJSON = $J.parseJSON( report['report_json'] );
-				appName = reportJSON['name'];
-
-				var reportDiv = $J( '<div/>', { class: "tr" } );
-				reportDiv.append( $J( '<div/>', { class: "td", text: formatted } ) );
-				reportDiv.append( $J( '<div/>', { class: "td", text: reportJSON['result'] == 'Pass' ? 'Passed' : 'Failed' } ) );
-				reportDiv.append( $J( '<div/>', { class: "td", html: reportJSON['help_request_reference_code'] ? '<a href="' + 'https://help.steampowered.com/en/ticketmaster/ticket/' + reportJSON['help_request_reference_code'] + '">' + reportJSON['help_request_reference_code'] + '</a>' : "" } ) );
-				reportDiv.append( $J( '<div/>', { class: "td", text: report['notified_partner'] ? 'Y' : 'N' } ) );
-
-				var actionsDiv = $J( '<div/>', { class: "td" });
-				var btn = $J( '<span/>', { class: "btn_blue_white_innerfade btn_small_thin" } );
-				btn.click(
-					( function(specificReport, reportDate) {
-						return function() {
-							ShowReportDetails( specificReport['appid'], $J.parseJSON( specificReport.report_json ), reportDate );
-						};
-					} )( report, formatted )
-				);
-				btn.append( $J( '<span/>', { text: "Report Details" } ) );
-				actionsDiv.append( btn );
-
-				if ( i == 0 && reportJSON['result'] == 'Pass' )
-				{
-					var btnForceFail = $J( '<span/>', { class: "btn_blue_white_innerfade btn_small_thin", style: "margin-left:10px"  } );
-					btnForceFail.click( 
-						( function(specificReport, specificAppName, specificTestType ) {
-							return function() {
-								ForceSubmitAppTestingReport( specificReport['appid'], specificAppName, specificTestType, false, true /* force reload on success */ );
-							};
-						} )( report, appName, test_type )
-					);
-					btnForceFail.append( $J( '<span/>', { text: "Force Fail" } ) );				
-					actionsDiv.append( btnForceFail );
-				}
-				reportDiv.append( actionsDiv );
-
-				content.append( reportDiv );
+				rgRows.push( { rtTime: json.reports[i].report_date, report: json.reports[i], bNewestReport: ( i == 0 ) } );
 			}
 
-			var dialog = ShowConfirmDialog( 'External Testing Reports', content, 'Notify Partner' );
-			dialog.done( function() {
-				NotifyPartnerOfTestResults( appid, appName, report['test_type'] );
+			rgRows.sort( function( a, b )
+      {
+				if ( a.rtTime != b.rtTime )
+					return a.rtTime - b.rtTime;
+
+				return ( a.request ? 0 : 1 ) - ( b.request ? 0 : 1 );
 			} );
+
+			for ( var i = 0; i < rgRows.length; ++i )
+			{
+				var row = rgRows[i];
+				if ( row.request )
+				{
+					AppendTestingRequestRow( content, row.request );
+					continue;
+				}
+
+				var reportJSON = $J.parseJSON( row.report['report_json'] );
+				appName = reportJSON['name'];
+				AppendTestingReportRow( content, row.report, reportJSON, test_type, row.bNewestReport );
+			}
+
+			var bHasReports = ( json.reports.length != 0 );
+			var dialog = ShowConfirmDialog( GetAppTestTypeName( test_type ) + ' Testing Reports', content, 'Notify Partner' );
+
+						if ( !bHasReports )
+				dialog.m_$Content.find( '.newmodal_buttons' ).children().first().addClass( 'btn_disabled' ).off( 'click' );
+
+			dialog.done( function() {
+								if ( bHasReports )
+					NotifyPartnerOfTestResults( appid, appName, test_type );
+			} );
+
+						dialog.m_$Content.attr( 'tabindex', -1 ).css( 'outline', 'none' ).focus();
 		}
 	);
 }

@@ -14443,7 +14443,7 @@ Deactivated
 Debit Card (Nodwin)
 Debug
 DebugStatsSystem
-Dec 12 2026 00:08:08
+Dec 14 2026 23:32:16
 December
 Decipher Only
 Deckard
@@ -21896,6 +21896,7 @@ PS3 Unattributed
 PS3ControllerInput
 PS4ControllerInput
 PS5ControllerInput
+PSK client got a server certificate instead of a PSK handshake, failing\n
 PSK larger than allowed
 PSK-AES128-CBC-SHA
 PSK-AES128-CBC-SHA256
@@ -23521,6 +23522,7 @@ SSL_CTX_set_cipher list failure
 SSL_CTX_set_cipher_list
 SSL_CTX_set_ct_validation_callback
 SSL_CTX_set_domain_flags
+SSL_CTX_set_max_proto_version failure
 SSL_CTX_set_session_id_context
 SSL_CTX_set_ssl_version
 SSL_CTX_set_tlsext_max_fragment_length
@@ -24180,6 +24182,7 @@ SetLoginState: %s - %s
 SetLowPowerModeEnabled
 SetManualGPUClock
 SetManualGPUClockEnabled
+SetMaxTLSVersion is TLS only
 SetMiniDumpBuildID
 SetMiniDumpSteamID
 SetMinidumpsEnabled
@@ -26014,7 +26017,7 @@ TimeSent
 TimeSubmitted
 Timed Trial
 Timed out waiting for available space in CSharedMemStream::BLockMemoryForWrite()\n
-Timed out waiting for library ready: %fs - %s
+Timed out waiting for library ready: waited %.0fs (timeout %.0fs, %s) - platform data not loaded, progress type %d %.0f%%
 Timed out waiting for lock in CSharedMemStream::BLockMemoryForWrite
 Timed out waiting for mutex in GetInternal()\n
 Timed out waiting for mutex in PutInternal()\n
@@ -28570,6 +28573,7 @@ account
 account flags changed
 accountID
 accountName
+account_has_logged_in
 account_name
 accountid
 achievement
@@ -39233,6 +39237,7 @@ m_server.m_NetAdr.GetIP()
 m_setAppsPendingNotify
 m_setCallbacks
 m_setConnectionsPendingDestruction
+m_settingAccountHasLoggedIn
 m_settingDeveloperModeEnabled
 m_settingMagnifierScale
 m_settingTestBool

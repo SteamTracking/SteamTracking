@@ -965,6 +965,7 @@ message CMsgClientSettings {
 	optional bool enable_gamescope_composer_vr = 5011;
 	optional bool show_switch_to_desktop_at_login = 5012;
 	optional bool enable_steamrtarm64_client = 5013;
+	optional bool account_has_logged_in = 5014;
 	optional bool disable_all_toasts = 6000;
 	optional bool disable_toasts_in_game = 6001;
 	optional bool play_sound_on_toast = 6002;
