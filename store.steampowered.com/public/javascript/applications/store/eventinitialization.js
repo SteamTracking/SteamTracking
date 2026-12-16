@@ -272,12 +272,12 @@ import {
   d as jn,
   g as N,
   h as Mn,
-  it as Nn,
-  j as Pn,
-  k as Fn,
-  l as In,
-  n as Ln,
-  nt as Rn,
+  j as Nn,
+  k as Pn,
+  l as Fn,
+  n as In,
+  ot as Ln,
+  rt as Rn,
   s as zn,
   u as Bn,
   v as Vn,
@@ -6904,7 +6904,7 @@ function yb(e) {
                   nMaxCapsulesPerRow: u,
                   bScreenIsWide: d,
                   nShowAdditionalRows: 0,
-                  bShowAsCarousel: Fn(n),
+                  bShowAsCarousel: Pn(n),
                   bAutoAdvance: !!n.carousel_auto_advance,
                   bHideIfTooFewItems: !!n.hide_section_if_too_few_items,
                   ..._n(t.jsondata),
@@ -7114,6 +7114,7 @@ function zb(e) {
               showErrorInfo: o,
               event: n,
               languageOverride: r,
+              bStripLinks: n.BStripsTextSectionLinks(),
             }),
           }),
         ],
@@ -7427,7 +7428,7 @@ function px(e) {
   let S = j(t, n, u);
   (a.tab_bar_bg_image &&
     a.tab_bar_bg_image.length > 0 &&
-    (S.background = `url(${Nn.GenerateURLFromHashAndExt(n.clanSteamID, a.tab_bar_bg_image)})`),
+    (S.background = `url(${kn.GenerateURLFromHashAndExt(n.clanSteamID, a.tab_bar_bg_image)})`),
     t.tab_highlight_label_color &&
       (S[`--SaleTabActiveColor`] = t.tab_highlight_label_color));
   let C = a.tab_jump_list,
@@ -22709,12 +22710,12 @@ function sI(e) {
   return !t || !e.clan_accountid
     ? []
     : e.capsule_image?.from_body
-      ? [Nn.ReplacementTokenToClanImageURL(t)]
+      ? [kn.ReplacementTokenToClanImageURL(t)]
       : t.startsWith(`http`)
         ? [t]
         : [
-            Nn.GenerateURLFromHashAndExt(e.clan_accountid, t, Rn.capsule_main),
-            Nn.GenerateURLFromHashAndExt(e.clan_accountid, t, Rn.full),
+            kn.GenerateURLFromHashAndExt(e.clan_accountid, t, Rn.capsule_main),
+            kn.GenerateURLFromHashAndExt(e.clan_accountid, t, Rn.full),
           ];
 }
 function cI(e) {
@@ -24400,7 +24401,7 @@ function cL(e) {
       nShowAdditionalRows: 0,
       bInGamepadUI: o,
       activeTab: n,
-      bShowAsCarousel: Fn(r),
+      bShowAsCarousel: Pn(r),
       bAutoAdvance: r.carousel_auto_advance,
       bHideIfTooFewItems: r.hide_section_if_too_few_items,
       ..._n(t.jsondata),
@@ -24412,7 +24413,7 @@ function cL(e) {
     children: (0, X.jsxs)(Na, {
       placeholderHeight: 250,
       rootMargin: br,
-      className: z(A, Fn(r) && `_1z-QD5sz6XA-`, xa, `SaleSectionForCustomCSS`),
+      className: z(A, Pn(r) && `_1z-QD5sz6XA-`, xa, `SaleSectionForCustomCSS`),
       style: j(r, t, o),
       children: [
         (0, X.jsx)(`div`, {
@@ -24530,7 +24531,7 @@ function dL(e, t) {
           ? e.jsondata.localized_store_app_spotlight_mobile
           : e.jsondata.localized_store_app_spotlight) || [],
       a = (r < t.length && t[r]) || t[0] || ``,
-      o = Nn.GenerateURLFromHashAndExt(e.clanSteamID, a);
+      o = kn.GenerateURLFromHashAndExt(e.clanSteamID, a);
     return (0, X.jsxs)(
       H,
       {
@@ -24671,7 +24672,7 @@ function SL(e) {
       nShowAdditionalRows: 0,
       bInGamepadUI: o,
       activeTab: n,
-      bShowAsCarousel: Fn(r),
+      bShowAsCarousel: Pn(r),
       bAutoAdvance: r.carousel_auto_advance,
       bHideIfTooFewItems: r.hide_section_if_too_few_items,
       ..._n(t.jsondata),
@@ -24683,7 +24684,7 @@ function SL(e) {
     children: (0, X.jsxs)(Na, {
       placeholderHeight: 250,
       rootMargin: br,
-      className: z(A, Fn(r) && `_1z-QD5sz6XA-`, xa, `SaleSectionForCustomCSS`),
+      className: z(A, Pn(r) && `_1z-QD5sz6XA-`, xa, `SaleSectionForCustomCSS`),
       style: j(r, t, o),
       children: [
         (0, X.jsx)(`div`, {
@@ -24709,7 +24710,7 @@ function CL(e) {
   if (!a) return null;
   let l = Md.GetWithFallback(t.localized_itemdef_capsule, n),
     u;
-  l?.length && (u = Nn.GenerateURLFromHashAndExt(r, l));
+  l?.length && (u = kn.GenerateURLFromHashAndExt(r, l));
   let d = Pu(L.STORE_BASE_URL + `buyitem/${a.nAppID}/${a.nItemDefID}/${o}`, c);
   return (0, X.jsxs)(`div`, {
     className: z(bL, `ItemDefCtn`),
@@ -29764,7 +29765,7 @@ function YB(e) {
       (D ? m < n.quiz.questions.length : m + 1 < n.quiz.questions.length),
     re = n.quiz?.last_revealed_footer_img_url,
     ie = (0, Y.useMemo)(() => {
-      if (ne && re) return Ul(Nn.ReplacementTokenToClanImageURL(re));
+      if (ne && re) return Ul(kn.ReplacementTokenToClanImageURL(re));
     }, [ne, re]),
     ae = !!D && ((!!n.quiz?.questions && m >= n.quiz.questions.length) || te),
     oe = ae || te;
@@ -30333,7 +30334,7 @@ function dV(e) {
   return (0, X.jsxs)(`div`, {
     className: z({
       [A]: !0,
-      [Et]: Fn(t),
+      [Et]: Pn(t),
       [xa]: !0,
       SaleSectionForCustomCSS: !0,
     }),
@@ -30377,7 +30378,7 @@ function mV(e, t, n, r, i, a, o) {
     (e.hide_section_after_rtime && e.hide_section_after_rtime < s) ||
     (e.show_section_on_gamepadui === `hide-in-gamepadui` && i) ||
     (e.show_section_on_gamepadui === `show-only-in-gamepadui` && !i) ||
-    Ln(n, e, a.bPersonalizedAvailable, a.eExplorationMode)
+    In(n, e, a.bPersonalizedAvailable, a.eExplorationMode)
   ) {
     if (t == 3) {
       let t = F(`#EventEditor_Preview_SectionMarkedHidden`);
@@ -31607,14 +31608,14 @@ async function _H(e, t, n, r, i, a, o, s, c, l, u = 0) {
                 (e) => e.featured_app_tagid === a,
               ),
         f = {
-          strSectionFilter: Pn(i),
+          strSectionFilter: Nn(i),
           nTabUniqueID: n?.GetActiveTabUniqueID(),
           strTabFilter: n?.GetStoreFilter(),
           facetFilter: o,
           contentHub: r.GetContentHub(),
           bContentHubDiscountedOnly: r.BContentHubDiscountedOnly(),
           bPrioritizeDiscounts: s,
-          nSectionUniqueID: In(i.section_type) ? i.unique_id : void 0,
+          nSectionUniqueID: Fn(i.section_type) ? i.unique_id : void 0,
           bRequestFacetCounts: i.enable_faceted_browsing,
           eControllerCategory: c,
           salePageOptInIDOverride: a,
@@ -31753,7 +31754,7 @@ async function _H(e, t, n, r, i, a, o, s, c, l, u = 0) {
               r.GetContentHub(),
               n?.GetStoreFilter(),
               s,
-              Pn(i),
+              Nn(i),
               vH(r, t),
             )));
         break;
@@ -31794,7 +31795,7 @@ function vH(e, t) {
 }
 async function yH(e, t, n, r, i, a, o, s, c, l, u = 0, d, f, p, m) {
   let h = TV(t, n, r, f);
-  if (In(h.section_type) && hn(h) != `sale_tabhub`)
+  if (Fn(h.section_type) && hn(h) != `sale_tabhub`)
     return await bH(e, t, h, r, i, a, o, s, c, l, u, d, f, p, m);
   if (SH(h)) return { rgEventSummaries: await CH(e, t, h, r, f, i) };
   if (h.section_type === `events` || h.section_type == `sale_events`)
@@ -31881,7 +31882,7 @@ async function bH(e, t, n, r, i, a, o, s, c, l, u = 0, d, f, p, m, h) {
   {
     let e = _.length,
       r = b > 0 || Xn(t, n);
-    if (!Fn(n) && r) {
+    if (!Pn(n) && r) {
       let t = MV(n, b, l) + 20;
       e > t + 4 && ((e = t), (S = !0));
     }
@@ -32192,7 +32193,7 @@ function MH(e) {
     [oe] = gi(En, void 0),
     se = eH(
       t,
-      In(e.section.section_type) && hn(e.section) === `personalized_carousel`,
+      Fn(e.section.section_type) && hn(e.section) === `personalized_carousel`,
     );
   ((0, Y.useEffect)(() => {
     let r = new AbortController();
@@ -33236,7 +33237,7 @@ var tU = e(
       try {
         let r = {
             nSectionUniqueID: n.unique_id,
-            strSectionFilter: Pn(n),
+            strSectionFilter: Nn(n),
             nTabUniqueID: c ? void 0 : t?.GetActiveTabUniqueID(),
             strTabFilter: c ? void 0 : t?.GetStoreFilter(),
             strTabTagFilter: c ? void 0 : Lt(t?.GetTagSelection()),
@@ -33795,7 +33796,7 @@ function dU(e) {
       (e) => {
         let r = ``;
         for (let i of a)
-          In(i.section_type) &&
+          Fn(i.section_type) &&
             i.capsules &&
             po(s, i) &&
             i.capsules.find((t) => t.type === e.type && t.id === e.id) &&
@@ -34236,7 +34237,7 @@ var MU = class e {
         let n = wl(L.LANGUAGE),
           r = Md.GetWithFallback(t.localized_track_image, n),
           i = this.m_mapAnnounceGIDToSaleClanID.get(e.AnnouncementGID);
-        return Nn.GenerateURLFromHashAndExtAndLang(i, r, null, n);
+        return kn.GenerateURLFromHashAndExtAndLang(i, r, null, n);
       }
     }
     BHasTracks() {
@@ -35696,7 +35697,7 @@ var bG = y((e) => {
         class_name: f,
       } = e,
       p = null;
-    kn(i, r) &&
+    Ln(i, r) &&
       (p = (0, X.jsx)(`div`, {
         className: aG,
         children: (0, X.jsx)(Ar, { strImageToken: i, language: r }),
@@ -36692,7 +36693,7 @@ function aK(e, t, n, r, i, a, o) {
           strTabFilter: a?.GetStoreFilter(),
           strTabFilterCacheKey: a?.GetStoreFilterCacheKey(),
           nSectionID: t.unique_id,
-          strSectionFilter: Pn(t),
+          strSectionFilter: Nn(t),
           nFacetCount: o?.GetSelectedOptionsCount(),
           strFacetURLParam: o?.GetURLParam(),
           strFacetFilter: o?.GetQuery(),
@@ -36901,7 +36902,7 @@ function hK(e) {
 function gK(e) {
   return (
     4 *
-    (Fn(e) ? 2 * (e.carousel_rows || 1) : 2 * (e.cap_section_row_count || 10))
+    (Pn(e) ? 2 * (e.carousel_rows || 1) : 2 * (e.cap_section_row_count || 10))
   );
 }
 function _K(e) {

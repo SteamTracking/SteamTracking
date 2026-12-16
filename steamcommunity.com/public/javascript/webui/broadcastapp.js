@@ -18,26 +18,26 @@ import {
   zt as f,
 } from "./chunk~d3515eca4e.js";
 import {
-  Cs as p,
-  Cu as m,
-  Fc as h,
-  Hc as g,
-  Ma as _,
-  Mc as te,
-  Tr as v,
-  Yl as y,
-  _r as b,
-  br as x,
-  cs as ne,
-  ec as re,
-  ei as ie,
-  fr as ae,
-  mr as S,
-  ni as oe,
-  ns as se,
-  pc as ce,
-  ri as le,
-  wr as ue,
+  Ic as te,
+  Ma as p,
+  Nc as m,
+  Tr as h,
+  Uc as g,
+  Xl as ne,
+  _r as _,
+  br as v,
+  ei as y,
+  fr as b,
+  ls as re,
+  mc as ie,
+  mr as x,
+  ni as ae,
+  ri as oe,
+  rs as se,
+  tc as ce,
+  wr as le,
+  ws as ue,
+  wu as S,
 } from "./chunk~e464778a03.js";
 import {
   a as C,
@@ -127,28 +127,28 @@ var H = e(s()),
         r = t;
       return (0, U.jsx)(`div`, {
         className: `chatModalCover`,
-        children: (0, U.jsx)(oe, {
+        children: (0, U.jsx)(ae, {
           onEscKeypress: e,
-          children: (0, U.jsxs)(b, {
+          children: (0, U.jsxs)(_, {
             className: `watchPartyDialog`,
             children: [
-              (0, U.jsxs)(ae, {
+              (0, U.jsxs)(b, {
                 children: [
                   (0, U.jsx)(`div`, {
                     className: `watchPartyPrompt`,
                     children: l(`#Broadcast_WatchPrompt`),
                   }),
-                  (0, U.jsxs)(ue, {
+                  (0, U.jsxs)(le, {
                     children: [
                       !this.props.bIsNewSteamTVDialog &&
-                        (0, U.jsx)(S, {
+                        (0, U.jsx)(x, {
                           svgicon: se,
                           className: `watchHowButton`,
                           onClick: this.WatchAlone,
                           children: l(`#Broadcast_WatchAlone`),
                         }),
                       r &&
-                        (0, U.jsxs)(S, {
+                        (0, U.jsxs)(x, {
                           className: `watchHowButton`,
                           onClick: () => this.CreateWatchParty(!0),
                           children: [
@@ -169,7 +169,7 @@ var H = e(s()),
                       n.length !== 0 &&
                         (0, U.jsxs)(H.Fragment, {
                           children: [
-                            (0, U.jsx)(v, {
+                            (0, U.jsx)(h, {
                               children: l(
                                 `#Broadcast_WatchWithExistingWatchParty`,
                               ),
@@ -186,9 +186,9 @@ var H = e(s()),
                             ),
                           ],
                         }),
-                      (0, U.jsx)(S, {
+                      (0, U.jsx)(x, {
                         className: `watchHowButton newWatchGroup`,
-                        svgicon: p,
+                        svgicon: ue,
                         onClick: () => this.CreateWatchParty(!1),
                         children: l(`#Broadcast_LinkBroadcastToGroup_New`),
                       }),
@@ -196,7 +196,7 @@ var H = e(s()),
                   }),
                 ],
               }),
-              (0, U.jsx)(x, {}),
+              (0, U.jsx)(v, {}),
             ],
           }),
         }),
@@ -205,7 +205,7 @@ var H = e(s()),
   };
 (r([i], W.prototype, `WatchAlone`, null), r([i], W.prototype, `Close`, null));
 function fe(e, t, n, r) {
-  ie(
+  y(
     (0, U.jsx)(k, {
       browserContext: e,
       bHideChatNameEntry: !1,
@@ -335,7 +335,7 @@ var K = class extends H.Component {
                     children: [
                       (0, U.jsx)(`div`, {
                         className: `STV_Logo`,
-                        children: (0, U.jsx)(re, {}),
+                        children: (0, U.jsx)(ce, {}),
                       }),
                       (0, U.jsxs)(`div`, {
                         className:
@@ -372,23 +372,23 @@ var K = class extends H.Component {
   r([i], K.prototype, `ToggleTheaterMode`, null),
   (K = r([I], K)));
 function he() {
-  return te(new h(f.WEBAPI_BASE_URL));
+  return m(new te(f.WEBAPI_BASE_URL));
 }
 function ge(e) {
   let { children: n } = e,
     r = H.useCallback(() => E?.CMInterface, []),
-    i = m(H.useCallback(() => new T(), [])),
-    a = m(he);
+    i = S(H.useCallback(() => new T(), [])),
+    a = S(he);
   return (0, U.jsx)(g, {
     children: (0, U.jsx)(c, {
-      children: (0, U.jsx)(le, {
+      children: (0, U.jsx)(oe, {
         children: t.logged_in
-          ? (0, U.jsx)(_, {
+          ? (0, U.jsx)(p, {
               useActiveCMInterface: r,
               useStorage: i,
               children: n,
             })
-          : (0, U.jsx)(_, {
+          : (0, U.jsx)(p, {
               useActiveSteamInterface: a,
               useStorage: i,
               children: n,
@@ -411,7 +411,7 @@ function q(e) {
   return (0, U.jsxs)(`div`, {
     className: `BroadcastButton WatchWithFriends`,
     onClick: e.onClick,
-    children: [(0, U.jsx)(ce, {}), l(`#Broadcast_WatchWithFriends`)],
+    children: [(0, U.jsx)(ie, {}), l(`#Broadcast_WatchWithFriends`)],
   });
 }
 function J(e) {
@@ -419,7 +419,7 @@ function J(e) {
     className: `ToggleBroadcastChat`,
     title: l(`#Broadcast_ToggleChat`),
     onClick: e.onClick,
-    children: (0, U.jsx)(ne, { showChat: e.hideIcon }),
+    children: (0, U.jsx)(re, { showChat: e.hideIcon }),
   });
 }
 function Y() {
@@ -455,7 +455,7 @@ var X = class extends H.Component {
             broadcastAccountId: e.GetSteamID().GetAccountID(),
             broadcastTabId: e.GetUniqueID(),
             initialFriend: e.m_watchPromptInitialFriend,
-            browserContext: y,
+            browserContext: ne,
             ownerWindow: t,
           })
         : null;

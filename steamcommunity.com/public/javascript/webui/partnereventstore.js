@@ -23,16 +23,16 @@ import {
   zt as v,
 } from "./chunk~d3515eca4e.js";
 import {
-  Dc as y,
-  Ec as b,
-  Rl as x,
+  Ac as y,
+  Dc as b,
+  Oc as x,
   V as S,
   Yi as C,
   b as w,
   gn as T,
-  kc as E,
-  w as D,
-  x as O,
+  w as E,
+  x as D,
+  zl as O,
 } from "./chunk~e464778a03.js";
 import { l as k, n as A, u as j } from "./chunk~0ef0cd2c00.js";
 var M = e(a()),
@@ -50,11 +50,11 @@ var M = e(a()),
           ...o
         } = this.props,
         s = { ...(t || {}), transitionDuration: `${n / 1e3}s` };
-      return (0, N.jsx)(y, {
+      return (0, N.jsx)(x, {
         ...o,
         className: b(`crossfade`, r),
         children: (0, N.jsx)(
-          E,
+          y,
           {
             nodeRef: a,
             classNames: `crossfade-anim`,
@@ -152,7 +152,7 @@ var V = class {
               let t = new k(e.clan_steamid),
                 n = this.InsertEventModelFromClanEventData(t, e);
               e.announcement_body &&
-                this.m_mapExistingEvents.set(D + e.announcement_body.gid, n);
+                this.m_mapExistingEvents.set(E + e.announcement_body.gid, n);
             }
           });
         let t = o(`partnereventstore`, `application_config`);
@@ -165,7 +165,7 @@ var V = class {
                 !this.m_mapExistingEvents.has(
                   `old_announce_` + e.announcement_body.gid,
                 ) &&
-                this.m_mapExistingEvents.set(D + e.announcement_body.gid, n);
+                this.m_mapExistingEvents.set(E + e.announcement_body.gid, n);
             }
           });
         let n = o(`partnereventadjacents`, `application_config`);
@@ -264,7 +264,7 @@ var V = class {
       return (n.sort(this.DefaultEventSortFunction), n);
     }
     InsertEventModelFromClanEventData(e, t) {
-      let n = O(e, t);
+      let n = D(e, t);
       return (
         this.InsertUniqueEventGID(e.GetAccountID(), n.appid, n.GID),
         this.m_mapExistingEvents.set(n.GID, n),
@@ -339,7 +339,7 @@ var V = class {
         let e = await R.default.get(i, { params: o, withCredentials: r });
         this.RegisterClanEvents(e.data.events);
       } catch (e) {
-        let t = x(e);
+        let t = O(e);
         console.error(`GetEventDetails hit error ` + t.strErrorMsg, t);
       }
     }
@@ -447,7 +447,7 @@ var V = class {
               }
             });
           else {
-            let e = x(i?.data);
+            let e = O(i?.data);
             console.error(
               `LoadAdjacentPartnerEvents Success but empty response:` +
                 r +
@@ -459,7 +459,7 @@ var V = class {
             );
           }
         } catch (e) {
-          let t = x(e);
+          let t = O(e);
           t.errorCode == 42
             ? console.warn(
                 `LoadAdjacentPartnerEvents found no group for appid:` +
@@ -527,7 +527,7 @@ var V = class {
           }
         });
       } catch (e) {
-        console.error(`LoadClanEventInDateRange hit error ` + x(e).strErrorMsg);
+        console.error(`LoadClanEventInDateRange hit error ` + O(e).strErrorMsg);
       }
       return a;
     }
@@ -642,7 +642,7 @@ var V = class {
           this.m_mapExistingEvents.delete(e)),
         t &&
           (this.m_mapExistingEvents.has(`old_announce_` + t) &&
-            this.m_mapExistingEvents.delete(D + t),
+            this.m_mapExistingEvents.delete(E + t),
           this.m_mapAnnouncementBodyToEvent.has(t)))
       ) {
         let e = this.m_mapAnnouncementBodyToEvent.get(t);
@@ -722,7 +722,7 @@ var V = class {
         return this.m_mapExistingEvents.get(n);
       if (r) {
         if (this.m_mapExistingEvents.has(`old_announce_` + r))
-          return this.m_mapExistingEvents.get(D + r);
+          return this.m_mapExistingEvents.get(E + r);
         if (this.m_mapAnnouncementBodyToEvent.has(r)) {
           let e = this.m_mapAnnouncementBodyToEvent.get(r);
           if (e && this.m_mapExistingEvents.has(e))
@@ -906,7 +906,7 @@ var V = class {
                 r.push(this.m_mapExistingEvents.get(e));
               }
             else {
-              let t = x(e);
+              let t = O(e);
               console.error(
                 `LoadBatchPartnerEventsByEventGIDsOrAnnouncementGIDs partial processing hit error ` +
                   t.strErrorMsg,
@@ -917,7 +917,7 @@ var V = class {
           }),
         );
       } catch (e) {
-        let t = x(e);
+        let t = O(e);
         console.error(
           `LoadBatchPartnerEventsByEventGIDsOrAnnouncementGIDs hit error ` +
             t.strErrorMsg,
@@ -949,9 +949,9 @@ var V = class {
           }
           return (this.GetPartnerEventChangeCallback(n).Dispatch(e), !0);
         }
-        a = x(c);
+        a = O(c);
       } catch (e) {
-        a = x(e);
+        a = O(e);
       }
       return (
         console.error(

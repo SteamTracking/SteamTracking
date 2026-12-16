@@ -10,7 +10,7 @@ import {
   dt as a,
   et as o,
 } from "./chunk~01cfc309bf.js";
-import { X as s, Y as c, it as l, pt as u } from "./chunk~f57d770d64.js";
+import { X as s, Z as c, at as l, mt as u } from "./chunk~f57d770d64.js";
 import "./chunk~8681f5c764.js";
 import { t as d } from "./chunk~eefd71512b.js";
 import { A as f, a as p, t as ee } from "./chunk~a19d1add1e.js";
@@ -831,7 +831,7 @@ var G,
               C.COMMUNITY_CDN_URL + `public/images/sharedfiles/guides/`,
             fnTextareaRef: this.GetTextAreaRef,
             emoticonStore: this.props.emoticonStore,
-            supportBBCodes: this.props.limitBBCode ? this.props.limitBBCode : c,
+            supportBBCodes: this.props.limitBBCode ? this.props.limitBBCode : s,
             bSupportHTMLImport: this.props.bSupportHTMLImport,
             showFormatHelp: this.props.showFormatHelp,
             bEmbeddedInDialog: this.props.bEmbeddedInDialog,
@@ -863,7 +863,7 @@ var G,
               fnSetText: this.props.fnSetText,
               supportBBCodes: this.props.limitBBCode
                 ? this.props.limitBBCode
-                : c,
+                : s,
             }),
           }),
         ],
@@ -1985,13 +1985,13 @@ async function ot(e, t, n) {
 function st(e) {
   let { appid: t, eventLink: n, emoticonStore: i, closeModal: a } = e,
     { data: o } = v(he.steamid),
-    [c, l] = I.useState(``),
+    [s, l] = I.useState(``),
     u =
       T.COMMUNITY_BASE_URL +
       `profiles/` +
       D.InitFromAccountID(he.accountid, T.EUNIVERSE).ConvertTo64BitString() +
       `/`,
-    f = r({ mutationFn: () => ot(u, t, at(c, n)) });
+    f = r({ mutationFn: () => ot(u, t, at(s, n)) });
   return f.isIdle
     ? (0, R.jsx)(E, {
         strDescription: ``,
@@ -2022,13 +2022,13 @@ function st(e) {
                         strPlaceholder: S(
                           `#EventDisplay_Share_OnMyStatus_Placeholder`,
                         ),
-                        fnGetCurText: () => c,
+                        fnGetCurText: () => s,
                         fnOnTextChange: (e) => l(e.currentTarget.value),
                         fnSetText: l,
                         emoticonStore: i,
                         bSupportHTMLImport: !1,
                         showFormatHelp: `UserStatusPublished`,
-                        limitBBCode: s,
+                        limitBBCode: c,
                         classNameForTextArea: rt,
                         bEmbeddedInDialog: !0,
                       }),

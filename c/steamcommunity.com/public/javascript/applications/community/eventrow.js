@@ -294,6 +294,7 @@ import {
   _,
   _,
   _,
+  _,
 } from "./chunk~3f4314f3b4.js";
 import { _, _, _, _, _ } from "./chunk~6eb508043a.js";
 import { _ } from "./chunk~e53a8c8667.js";
@@ -53996,7 +53997,7 @@ function _(_) {
     _ = _(),
     _ = _.useRef(void 0),
     _ = _(),
-    [_, _, _, _, _, _] = _(() => [
+    [_, _, _, _, _, _, _] = _(() => [
       (_.text_section_contents &&
         _.text_section_contents[_.GetCurEditLanguage()]) ||
         ``,
@@ -54005,7 +54006,9 @@ function _(_) {
       _.GetClanSteamID(),
       _.GetIncludedRealmList(),
       _.GetAppID(),
+      _.GetEventModel().BStripsTextSectionLinks(),
     ]),
+    _ = _.CAN_UPLOAD_IMAGES ? _ : _,
     _ = _.useCallback((_, _) => {
       _.current && _(_.current, _, _);
     }, []);
@@ -54020,6 +54023,12 @@ function _(_) {
               ..._,
               text: _,
             }),
+            _ &&
+              /\[(url|dynamiclink)\b/i.test(_) &&
+              (0, _.jsx)(`div`, {
+                className: `wizbFzhGtBc-`,
+                children: _(`#Sale_Section_TextSection_NoLinks`),
+              }),
             (0, _.jsx)(_, {
               fnGetCurText: () => _,
               fnOnTextChange: (_) =>
@@ -54040,7 +54049,7 @@ function _(_) {
               bSupportHTMLImport: !0,
               showFormatHelp: `PartnerEvents`,
               classNameForTextArea: _,
-              limitBBCode: _.CAN_UPLOAD_IMAGES ? void 0 : _,
+              limitBBCode: _ ? _.filter((_) => _ != `url`) : _,
               clanSteamID: _,
             }),
             (0, _.jsxs)(`div`, {

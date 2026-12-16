@@ -4336,6 +4336,9 @@ var _ = [
     BIsCreatorHomeSaleLanding() {
       return !!this.jsondata.creator_home_sale_landing;
     }
+    BStripsTextSectionLinks() {
+      return this.type == 36 || this.BIsCreatorHomeSaleLanding();
+    }
     GetCreatorHomeFilterListIDs() {
       return this.jsondata.sale_creator_home_filter_listids
         ? this.jsondata.sale_creator_home_filter_listids

@@ -2969,6 +2969,8 @@ ${FILENAME}
 15CSetActivityMsg
 15CSetCapslockMsg
 15StoreGameRating
+16:38:55
+16:39:00
 16AppRatingAuxData
 16CAdHocValidation
 16CBilling_Address
@@ -3124,8 +3126,6 @@ ${FILENAME}
 21StoreItem_Screenshots
 21UserSystemInformation
 222x
-22:54:54
-22:54:59
 22AES_ECB_DecryptContext
 22AES_ECB_EncryptContext
 22AES_GCM_DecryptContext
@@ -6419,7 +6419,7 @@ De streamclient is verouderd.
 De streamserver is verouderd.
 De uitnodiging voor Remote Play kon niet worden teruggevonden. Vraag een nieuwe uitnodiging aan.
 Deaktiviert
-Dec 15 2026
+Dec 16 2026
 December
 Decipher Only
 Decoder configuration failed, aborting\n
@@ -20398,7 +20398,7 @@ lg inputtilstand for %s
 lg maskinen, der skal forbindes til
 lg maskinen, der skal forbindes til:
 lhatod r
-lib Dec 15 2026 22:54:58
+lib Dec 16 2026 16:38:59
 lib(%lu)
 libEGL.so.1
 libGL.so.1

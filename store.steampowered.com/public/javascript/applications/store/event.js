@@ -114,13 +114,13 @@ import {
   ht as ie,
 } from "./chunk~6b8ddcaac8.js";
 import {
-  I as ae,
-  L as oe,
-  P as se,
-  Q as ce,
+  $ as ae,
+  I as oe,
+  L as se,
+  P as ce,
   W as le,
-  nt as b,
   o as ue,
+  rt as b,
 } from "./chunk~f57d770d64.js";
 import {
   C as de,
@@ -818,7 +818,7 @@ function ei(e) {
     children: [
       (0, q.jsx)(`div`, {
         className: ut,
-        children: ae.some((e) => t === e)
+        children: oe.some((e) => t === e)
           ? j(`#EventDisplay_RightColumnTitle_Blog`)
           : j(`#EventDisplay_RightColumnTitle_Game`),
       }),
@@ -3401,7 +3401,7 @@ function xc(e) {
       t.GetSubTitleWithLanguageFallback(f),
       t.GetSummaryWithFallback(f),
     ]),
-    [oe, ce] = K.useState(() => (Nt() && g == 14 ? b.full : b.capsule_main)),
+    [oe, se] = K.useState(() => (Nt() && g == 14 ? b.full : b.capsule_main)),
     le = tn(),
     ue = rn(y && te && d ? void 0 : t, p, f, oe, le) ?? d,
     de = Cc(t, i),
@@ -3424,7 +3424,7 @@ function xc(e) {
     C = ie,
     he = ae;
   (C === he && (he = void 0), C === v && (C = void 0));
-  let ge = se(ue),
+  let ge = ce(ue),
     _e = (0, q.jsx)(Tc, {
       setVideoPlayerReady: c,
       calendarEvent: n,
@@ -3432,7 +3432,7 @@ function xc(e) {
       mode: i,
       artworkType: p,
       strCapsuleImgURLForBackground: ge,
-      fnSetCoverSize: ce,
+      fnSetCoverSize: se,
     }),
     ve = r && g != 14 && !(s && i !== `carousel`),
     ye = ve && _e,
@@ -4505,7 +4505,7 @@ var $ = class extends K.Component {
     let e = D(this.props.location, `megaphone`);
     if (e && e !== `0` && e !== `false`) {
       Rt(this.props.history, `megaphone`, null);
-      let e = await k.LoadAdjacentPartnerEvents(null, void 0, oe, 0, 1, {
+      let e = await k.LoadAdjacentPartnerEvents(null, void 0, se, 0, 1, {
         exclude_tags: [`patchnotes`, `skip_megaphone`],
       });
       if (e?.length == 1) {
@@ -4519,9 +4519,9 @@ var $ = class extends K.Component {
     let t = D(this.props.location, `clientpatchnotes`);
     if (t && t !== `0` && t !== `false`) {
       Rt(this.props.history, `clientpatchnotes`, null);
-      let e = oe,
+      let e = se,
         n;
-      t === `beta` && ((e = void 0), (n = F.InitFromClanID(ce, M.EUNIVERSE)));
+      t === `beta` && ((e = void 0), (n = F.InitFromClanID(ae, M.EUNIVERSE)));
       let r = await k.LoadAdjacentPartnerEvents(null, n, e, 0, 1, {
         require_tags: [`patchnotes`],
       });
@@ -5732,6 +5732,6 @@ var Vl = (e) => {
   };
 function Wl(e) {
   if (e === `steam` && new URLSearchParams().get(`branch`) !== `beta`)
-    return { rgHiddenClans: [ce] };
+    return { rgHiddenClans: [ae] };
 }
 export { Ul as default };

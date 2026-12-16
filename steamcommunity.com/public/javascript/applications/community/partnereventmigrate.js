@@ -228,25 +228,25 @@ import {
   $a as bn,
   $i as xn,
   $r as Sn,
-  Aa as Cn,
-  Ao as wn,
-  Ar as Tn,
-  As as En,
+  $s as Cn,
+  Aa as wn,
+  Ao as Tn,
+  Ar as En,
   Ba as Dn,
   Bi as On,
   Bl as kn,
   Br as An,
-  Bs as jn,
-  Ca as Mn,
-  Ci as Nn,
-  Cn as Pn,
-  Cr as Fn,
+  Ca as jn,
+  Ci as Mn,
+  Cn as Nn,
+  Cr as Pn,
+  Da as Fn,
   Dr as In,
-  Dt as Ln,
-  Ea as Rn,
+  Ds as Ln,
+  Dt as Rn,
   Ei as zn,
-  Es as Bn,
-  Et as Vn,
+  Et as Bn,
+  Fl as Vn,
   Fr as Hn,
   Ft as Un,
   Ga as Wn,
@@ -258,120 +258,120 @@ import {
   Hi as Xn,
   Hl as Zn,
   Hn as k,
-  Ho as Qn,
-  Hr as $n,
-  Il as er,
-  Ir as tr,
-  Ja as nr,
-  Ji as rr,
-  Jn as ir,
-  Js as ar,
+  Hr as Qn,
+  Hs as $n,
+  Ir as er,
+  Ja as tr,
+  Ji as nr,
+  Jn as rr,
+  Js as ir,
+  Ka as ar,
   Ki as or,
-  Kn as sr,
-  Kr as cr,
-  La as lr,
-  Ll as ur,
-  Ln as dr,
-  Lr as fr,
-  Ml as pr,
+  Kl as sr,
+  Kn as cr,
+  Ko as lr,
+  Kr as ur,
+  Ll as dr,
+  Ln as fr,
+  Lr as pr,
   Mr as mr,
   Nl as hr,
-  Oa as gr,
-  Oi as _r,
-  Or as vr,
-  Os as yr,
-  Pl as br,
-  Qa as xr,
-  Qi as Sr,
-  Qn as Cr,
-  Qr as wr,
-  Qs as Tr,
-  R as Er,
-  Ra as Dr,
-  Rl as Or,
-  Rr as kr,
-  S as Ar,
-  Sa as jr,
-  Si as Mr,
-  Sn as Nr,
-  Sr as Pr,
+  Oi as gr,
+  Or as _r,
+  Pl as vr,
+  Qa as yr,
+  Qi as br,
+  Qn as xr,
+  Qo as Sr,
+  Qr as Cr,
+  Qs as wr,
+  R as Tr,
+  Ra as Er,
+  Rl as Dr,
+  Rr as Or,
+  S as kr,
+  Sa as Ar,
+  Si as jr,
+  Sn as Mr,
+  Sr as Nr,
+  Ta as Pr,
   Tr as Fr,
   Ui as Ir,
   Ul as Lr,
   Un as Rr,
-  Us as zr,
-  Vi as Br,
-  Vl as Vr,
-  Vr as Hr,
-  Vs as Ur,
-  Wa as Wr,
+  Uo as zr,
+  Va as Br,
+  Vi as Vr,
+  Vl as Hr,
+  Vr as Ur,
+  Vs as Wr,
   Wi as Gr,
   Wl as Kr,
   Wn as qr,
-  Wo as Jr,
-  Wr as Yr,
+  Wr as Jr,
+  Ws as Yr,
   Xa as Xr,
   Xi as Zr,
   Xn as Qr,
-  Xo as $r,
-  Ya as ei,
-  Yi as ti,
-  Yn as ni,
+  Ya as $r,
+  Yi as ei,
+  Yn as ti,
+  Ys as ni,
   Za as ri,
   Zi as ii,
   Zn as ai,
   Zo as oi,
-  Zs as si,
-  _ as ci,
+  _ as si,
+  _a as ci,
   _i as li,
   _n as ui,
-  _s as di,
-  _t as fi,
-  ao as pi,
-  ar as mi,
-  at as hi,
-  ba as gi,
-  bi as _i,
-  bn as vi,
-  br as yi,
-  bt as bi,
-  ci as xi,
-  cn as Si,
-  co as Ci,
-  cr as wi,
-  cs as Ti,
-  di as Ei,
-  dn as Di,
-  do as Oi,
-  dt as ki,
-  ea as Ai,
-  eo as ji,
-  er as Mi,
-  fa as Ni,
-  fi as Pi,
-  fn as Fi,
-  fo as Ii,
-  ft as Li,
-  g as Ri,
-  ga as zi,
-  gi as Bi,
-  gn as Vi,
-  gr as Hi,
-  gt as Ui,
-  hs as Wi,
-  it as Gi,
+  _t as di,
+  ar as fi,
+  at as pi,
+  ba as mi,
+  bi as hi,
+  bn as gi,
+  br as _i,
+  bt as vi,
+  ci as yi,
+  cn as bi,
+  co as xi,
+  cr as Si,
+  da as Ci,
+  di as wi,
+  dn as Ti,
+  dt as Ei,
+  ea as Di,
+  eo as Oi,
+  er as ki,
+  fi as Ai,
+  fn as ji,
+  fo as Mi,
+  ft as Ni,
+  g as Pi,
+  gi as Fi,
+  gn as Ii,
+  gr as Li,
+  gs as Ri,
+  gt as zi,
+  ha as Bi,
+  hs as Vi,
+  it as Hi,
+  ja as Ui,
+  jo as Wi,
+  js as Gi,
   ka as Ki,
   ki as qi,
-  ko as Ji,
-  kr as Yi,
+  kr as Ji,
+  ks as Yi,
   l as Xi,
   li as Zi,
-  lr as Qi,
-  lt as $i,
-  ma as ea,
-  mi as ta,
-  mn as na,
-  ms as ra,
+  lo as Qi,
+  lr as $i,
+  ls as ea,
+  lt as ta,
+  mi as na,
+  mn as ra,
   mt as ia,
   ni as aa,
   no as oa,
@@ -382,31 +382,31 @@ import {
   oo as da,
   or as fa,
   ot as pa,
-  pn as ma,
-  pt as ha,
-  qa as ga,
-  qi as _a,
-  qn as va,
-  qr as ya,
-  qs as ba,
+  pa as ma,
+  pn as ha,
+  po as ga,
+  pt as _a,
+  qi as va,
+  qn as ya,
+  qr as ba,
   ri as xa,
-  rr as Sa,
-  rt as Ca,
-  si as wa,
-  sn as Ta,
-  so as Ea,
-  sr as Da,
-  ti as Oa,
-  to as ka,
-  tr as Aa,
-  tt as ja,
-  ua as Ma,
+  ro as Sa,
+  rr as Ca,
+  rt as wa,
+  si as Ta,
+  sn as Ea,
+  so as Da,
+  sr as Oa,
+  ti as ka,
+  to as Aa,
+  tr as ja,
+  tt as Ma,
   ui as Na,
   ur as Pa,
   ut as Fa,
   v as Ia,
-  va as La,
-  vi as Ra,
+  vi as La,
+  vs as Ra,
   vt as za,
   w as Ba,
   wa as Va,
@@ -1087,7 +1087,7 @@ function tg(e) {
 }
 function ng(e) {
   let { strImageToken: t, language: n, strAltText: r } = e,
-    i = En(t, n);
+    i = Gi(t, n);
   return i
     ? typeof i == `string`
       ? (0, Z.jsx)(`img`, { src: i, alt: r })
@@ -1371,7 +1371,7 @@ var Bg = `hts1AEUagvA-`,
         onInitFilter: c,
       } = e,
       [l, u] = (0, Y.useState)(``),
-      { data: d } = si(Qu(t)),
+      { data: d } = wr(Qu(t)),
       f;
     a?.menu || (f = { ...i, color: n || `white` });
     let p;
@@ -1410,7 +1410,7 @@ var Bg = `hts1AEUagvA-`,
             .GetFacets()
             .some((e) =>
               e.facetValues.some(
-                (e) => e.bEnabled && e.facetValue.type === xi.k_EPrice,
+                (e) => e.bEnabled && e.facetValue.type === yi.k_EPrice,
               ),
             ) && g());
       }, [v, o, g]),
@@ -1509,7 +1509,7 @@ var Bg = `hts1AEUagvA-`,
       n = [];
     for (let e of t ?? [])
       for (let t of e.facetValues)
-        t.bEnabled && t.facetValue.type !== xi.k_EPrice && n.push(t);
+        t.bEnabled && t.facetValue.type !== yi.k_EPrice && n.push(t);
     return (0, Z.jsx)(Z.Fragment, {
       children: (0, Z.jsx)(`div`, {
         className: Yg,
@@ -1563,7 +1563,7 @@ var Bg = `hts1AEUagvA-`,
       _ = i.facetValues.reduce((e, t) => e + +!!t.bDeactivated, 0);
     g = Math.min(g, i.facetValues.length - _);
     let v = i.facetValues.reduce(
-        (e, t) => e + (t.bEnabled || t.facetValue.type === xi.k_EPrice ? 1 : 0),
+        (e, t) => e + (t.bEnabled || t.facetValue.type === yi.k_EPrice ? 1 : 0),
         0,
       ),
       y = i.facetValues.some((e) => !e.bEnabled && !e.bDeactivated);
@@ -1629,7 +1629,7 @@ function n_(e, t) {
   n?.length > 0 &&
     n[0]?.startsWith(`#tagid_`) &&
     (r = parseInt(n[0].substring(7)));
-  let i = Tr(r ?? 0, Qu(t));
+  let i = Cn(r ?? 0, Qu(t));
   return r ? i : R((nd.GetWithFallback(n, t) || ``).trim());
 }
 var r_ = h(function (e) {
@@ -1645,7 +1645,7 @@ var r_ = h(function (e) {
       c = n_(i.facetValue, t),
       l = $a();
     if (
-      (i.facetValue.type === xi.k_EPrice && l.length == 0) ||
+      (i.facetValue.type === yi.k_EPrice && l.length == 0) ||
       i.bHiddenBySearch
     )
       return null;
@@ -1679,7 +1679,7 @@ var r_ = h(function (e) {
       b = i.facetValue.subtitle
         ? nd.GetWithFallback(i.facetValue.subtitle, t)
         : null;
-    if (i.facetValue.type === xi.k_EPrice) {
+    if (i.facetValue.type === yi.k_EPrice) {
       let e =
         i.nPriceStopIndex != null && i.nPriceStopIndex != -1
           ? i.nPriceStopIndex
@@ -1802,7 +1802,7 @@ var r_ = h(function (e) {
     });
   });
 function o_() {
-  return !_a(940);
+  return !va(940);
 }
 function s_(e) {
   let { section: t, event: n } = e,
@@ -1812,7 +1812,7 @@ function s_(e) {
       t.highlighted_facet_color,
     ]),
     s = V(),
-    c = Cr(t, n, s);
+    c = xr(t, n, s);
   return (0, Z.jsx)(i_, {
     labelColor: i,
     headingColor: a,
@@ -1884,7 +1884,7 @@ var __ = `NOWMI8171os-`,
   M_ = `JcC4gm72eF0-`;
 function N_(e) {
   let { hardwareDetail: t, storeItemReleaseInfo: n } = e,
-    r = Ci(n);
+    r = Qi(n);
   return (0, Z.jsxs)(Z.Fragment, {
     children: [
       (0, Z.jsx)(`div`, {
@@ -1917,8 +1917,8 @@ function N_(e) {
   });
 }
 function P_(e, t) {
-  let { data: n } = Wa(e),
-    { data: r } = Wa(t),
+  let { data: n } = Ar(e),
+    { data: r } = Ar(t),
     i = op(),
     a = x();
   return c({
@@ -1941,11 +1941,11 @@ function P_(e, t) {
           ),
           !1
         );
-      let o = vh.Init(Vr);
+      let o = vh.Init(Zn);
       (e && o.Body().add_packages_to_reserve(e),
         t && o.Body().add_packages_to_unreserve(t),
         o.Body().set_country_code(ph.country_code));
-      let s = await Zn.UpdatePackageReservations(i, o);
+      let s = await Lr.UpdatePackageReservations(i, o);
       return s.GetEResult() == 1
         ? (uu(
             s.Body().reservation_status().length <= 2,
@@ -1967,7 +1967,7 @@ function P_(e, t) {
                 (i.queue_waitlist_token = e.queue_waitlist_token()),
                 (i.position_is_waitlist = e.position_is_waitlist()),
                 (i.user_waitlist_token = e.user_waitlist_token()),
-                a.setQueryData(gi(t?.packageid), i));
+                a.setQueryData(Wa(t?.packageid), i));
             }),
           !0)
         : (console.log(
@@ -2078,14 +2078,14 @@ function L_(e) {
 }
 function R_(e) {
   let { hardwareDetail: t, bShufflePool: n } = e,
-    r = ar(t.packageid),
+    r = ni(t.packageid),
     { data: i } = Up(r);
   if (n)
     return (0, Z.jsx)(`div`, {
       className: D_,
       children: i?.name
-        ? Ma.Localize(`#Reservation_InPool_WithName`, i.name)
-        : Ma.Localize(`#Reservation_InPool_NoName`),
+        ? Ci.Localize(`#Reservation_InPool_WithName`, i.name)
+        : Ci.Localize(`#Reservation_InPool_NoName`),
     });
   if (t.time_reserved) {
     let e = (0, Z.jsx)(ul, {
@@ -2097,8 +2097,8 @@ function R_(e) {
       ? (0, Z.jsx)(`div`, {
           className: D_,
           children: i?.name
-            ? Ma.LocalizeReact(`#Reservation_In_Waitlist_WithName`, i.name, e)
-            : Ma.LocalizeReact(`#Reservation_In_Waitlist`, e),
+            ? Ci.LocalizeReact(`#Reservation_In_Waitlist_WithName`, i.name, e)
+            : Ci.LocalizeReact(`#Reservation_In_Waitlist`, e),
         })
       : (0, Z.jsx)(`div`, {
           className: D_,
@@ -2111,8 +2111,8 @@ function R_(e) {
     ? (0, Z.jsx)(`div`, {
         className: D_,
         children: i?.name
-          ? Ma.Localize(`#Reservation_In_Waitlist_WithName_NoDate`, i.name)
-          : Ma.Localize(`#Reservation_In_Waitlist_NoDate`),
+          ? Ci.Localize(`#Reservation_In_Waitlist_WithName_NoDate`, i.name)
+          : Ci.Localize(`#Reservation_In_Waitlist_NoDate`),
       })
     : (0, Z.jsx)(`div`, {
         className: D_,
@@ -2134,9 +2134,9 @@ function z_(e) {
     [u, d] = (0, Y.useState)(null),
     f = Ic(`DisplayCancelReservationButton`),
     [p, m, h] = Sp(),
-    g = ar(n?.packageid),
+    g = ni(n?.packageid),
     { data: _ } = Up(g),
-    v = ar(t.packageid),
+    v = ni(t.packageid),
     { data: y } = Up(v),
     b = q.Localize(`#Sale_ReserveNow_Change`),
     x = q.LocalizeReact(
@@ -2152,25 +2152,25 @@ function z_(e) {
       (0, Z.jsx)(`b`, {}),
     );
   r
-    ? ((b = Ma.Localize(`#Reservation_Change_Pool`)),
-      (S = Ma.LocalizeReact(
+    ? ((b = Ci.Localize(`#Reservation_Change_Pool`)),
+      (S = Ci.LocalizeReact(
         `#Reservation_Change_Pool_Desc1`,
         (0, Z.jsx)(`b`, { children: _?.name ?? `` }),
       )),
-      (x = Ma.LocalizeReact(
+      (x = Ci.LocalizeReact(
         `#Reservation_Change_Pool_Desc2`,
         (0, Z.jsx)(`b`, { children: y?.name ?? `` }),
       )))
     : (t.queue_in_waitlist &&
         ((b = n?.position_is_waitlist
-          ? Ma.Localize(`#Reservation_Change_WaitList`)
-          : Ma.Localize(`#Reservation_JoinWaitList`)),
-        (x = Ma.LocalizeReact(
+          ? Ci.Localize(`#Reservation_Change_WaitList`)
+          : Ci.Localize(`#Reservation_JoinWaitList`)),
+        (x = Ci.LocalizeReact(
           `#Reservation_Change_WaitList_Desc2`,
           (0, Z.jsx)(`b`, { children: y?.name ?? `` }),
         ))),
       n?.position_is_waitlist &&
-        (S = Ma.LocalizeReact(
+        (S = Ci.LocalizeReact(
           `#Reservation_Change_WaitList_Desc1`,
           (0, Z.jsx)(`b`, { children: _?.name ?? `` }),
         )));
@@ -2252,7 +2252,7 @@ function H_(e) {
       t.background_gradient_bottom ?? `green`,
     ]),
     l = r(() => t.background_gradient_angle),
-    u = ni(c, s, l);
+    u = ti(c, s, l);
   return (0, Z.jsx)(`div`, {
     className: V_,
     style: { color: o, background: u },
@@ -2382,7 +2382,7 @@ function Z_(e) {
       : a &&
         o &&
         !o.position_is_waitlist &&
-        ((c = Ma.Localize(`#Reservation_Join_Waitlist_Cancel_Reservation`)),
+        ((c = Ci.Localize(`#Reservation_Join_Waitlist_Cancel_Reservation`)),
         (l = !0)),
     !t || !n || l)
   )
@@ -2485,14 +2485,14 @@ function Q_(e) {
   let t = e.purchase_requires_purchasable_packages,
     n = e.purchase_requires_owned_appid,
     r = (t ?? []).filter(Boolean),
-    { rgHardwareDetails: i, eHardwareLoadingState: a } = Mn(r),
-    { data: o } = br(),
+    { rgHardwareDetails: i, eHardwareLoadingState: a } = Va(r),
+    { data: o } = Vn(),
     s = dl();
   return r.length == 0 && !n
     ? { bGated: !1, bLoading: !1, bUnlocked: !0 }
     : {
         bGated: !0,
-        bLoading: (r.length > 0 && a == La.k_Loading) || (!!n && o === void 0),
+        bLoading: (r.length > 0 && a == qa.k_Loading) || (!!n && o === void 0),
         bUnlocked: !!i?.some((e) => $_(e, s)) || (!!n && !!o?.has(n)),
       };
 }
@@ -2535,7 +2535,7 @@ function nv(e) {
       bPSULessModel: r,
       reservedHardwareDetail: i,
     } = e,
-    { elDialogElement: a, fnShowLogonDialog: o } = ir(),
+    { elDialogElement: a, fnShowLogonDialog: o } = rr(),
     { bGated: s, bLoading: c, bUnlocked: l } = Q_(t),
     u = ev(n);
   return !ph.logged_in &&
@@ -3175,7 +3175,7 @@ function ny(e) {
     return (0, Z.jsxs)(`div`, {
       className: U(k_),
       children: [
-        Ma.Localize(
+        Ci.Localize(
           a
             ? `#Reservation_Pool_InProgress_Joined`
             : `#Reservation_Pool_InProgress_NotJoined`,
@@ -3198,7 +3198,7 @@ function ny(e) {
         children: [
           (0, Z.jsx)(`div`, {
             className: ty,
-            children: Ma.LocalizeReact(
+            children: Ci.LocalizeReact(
               `#Reservation_InPool_Message_Date`,
               (0, Z.jsx)(Ke, { rtime: s || t.collection_time_active }),
             ),
@@ -3224,7 +3224,7 @@ function ny(e) {
               children: [
                 ` `,
                 cu(
-                  Ma.Localize(`#Reservation_JoinPool_Terms`),
+                  Ci.Localize(`#Reservation_JoinPool_Terms`),
                   (0, Z.jsx)(`a`, {
                     href: n.collection_time_term_and_conditions_url,
                     className: `_1e3r6r-G2F8-`,
@@ -3245,9 +3245,9 @@ function ny(e) {
           })
         : (0, Z.jsx)(`div`, {
             className: U(S_),
-            children: (0, Z.jsx)(va, {
-              label: Ma.Localize(`#Reservation_Pool_NotSignedIn`),
-              strDialogDesc: Ma.Localize(`#Reservation_Pool_NotSignedIn_Desc`),
+            children: (0, Z.jsx)(ya, {
+              label: Ci.Localize(`#Reservation_Pool_NotSignedIn`),
+              strDialogDesc: Ci.Localize(`#Reservation_Pool_NotSignedIn_Desc`),
             }),
           }),
     ],
@@ -3268,7 +3268,7 @@ function ry(e) {
         ? (0, Z.jsx)(lm, {
             toolTipContent: r
               ? void 0
-              : Ma.Localize(`#Reservation_JoinPool_ClickTerms`),
+              : Ci.Localize(`#Reservation_JoinPool_ClickTerms`),
             children: (0, Z.jsx)(z_, {
               hardwareDetail: t,
               reservedHardwareDetail: n,
@@ -3279,11 +3279,11 @@ function ry(e) {
         : (0, Z.jsx)(lm, {
             toolTipContent: r
               ? void 0
-              : Ma.Localize(`#Reservation_JoinPool_ClickTerms`),
+              : Ci.Localize(`#Reservation_JoinPool_ClickTerms`),
             children: (0, Z.jsx)(F_, {
               bInputDisabled: !r,
               packageid: t.packageid,
-              label: Ma.Localize(`#Reservation_JoinPool`),
+              label: Ci.Localize(`#Reservation_JoinPool`),
             }),
           });
     case h_.k_EPurchaseReservationState_Reserved:
@@ -3291,8 +3291,8 @@ function ry(e) {
     default:
       return (0, Z.jsx)(I_, {
         packageid: t.packageid,
-        strAction: Ma.Localize(`#Reservation_Cancel_Pool`),
-        strDesc: Ma.Localize(`#Reservation_Cancel_Pool_Desc`),
+        strAction: Ci.Localize(`#Reservation_Cancel_Pool`),
+        strDesc: Ci.Localize(`#Reservation_Cancel_Pool_Desc`),
         onCancelSucceeded: i,
       });
     case h_.k_EPurchaseReservationState_UnavailableRegion:
@@ -3312,9 +3312,9 @@ function iy(e) {
         ? (0, Z.jsx)(ay, { hardwareDetail: t, reservedHardwareDetail: i })
         : (0, Z.jsx)(`div`, {
             className: U(S_),
-            children: (0, Z.jsx)(va, {
-              label: Ma.Localize(`#Reservation_Waitlist_NotSignedIn`),
-              strDialogDesc: Ma.Localize(
+            children: (0, Z.jsx)(ya, {
+              label: Ci.Localize(`#Reservation_Waitlist_NotSignedIn`),
+              strDialogDesc: Ci.Localize(
                 `#Reservation_Waitlist_NotSignedIn_Desc`,
               ),
             }),
@@ -3322,8 +3322,8 @@ function iy(e) {
       (0, Z.jsx)(`div`, {
         className: U(k_),
         children: g_(t.reservation_state)
-          ? Ma.LocalizeReact(`#Reservation_In_Waitlist_Message`)
-          : Ma.LocalizeReact(`#Reservation_In_Waitlist_Message_NotJoin`),
+          ? Ci.LocalizeReact(`#Reservation_In_Waitlist_Message`)
+          : Ci.LocalizeReact(`#Reservation_In_Waitlist_Message_NotJoin`),
       }),
       a &&
         (0, Z.jsx)(`a`, {
@@ -3344,15 +3344,15 @@ function ay(e) {
         ? (0, Z.jsx)(z_, { hardwareDetail: t, reservedHardwareDetail: n })
         : (0, Z.jsx)(F_, {
             packageid: t.packageid,
-            label: Ma.Localize(`#Reservation_JoinWaitList`),
+            label: Ci.Localize(`#Reservation_JoinWaitList`),
           });
     case h_.k_EPurchaseReservationState_Reserved:
     case h_.k_EPurchaseReservationState_Allocated:
     default:
       return (0, Z.jsx)(I_, {
         packageid: t.packageid,
-        strAction: Ma.Localize(`#Reservation_Cancel_Waitlist`),
-        strDesc: Ma.Localize(`#Reservation_Cancel_Waitlist_Desc`),
+        strAction: Ci.Localize(`#Reservation_Cancel_Waitlist`),
+        strDesc: Ci.Localize(`#Reservation_Cancel_Waitlist_Desc`),
       });
     case h_.k_EPurchaseReservationState_UnavailableRegion:
       return (0, Z.jsx)(L_, {});
@@ -3363,23 +3363,23 @@ function oy(e) {
   return t ? null : (0, Z.jsx)(cy, { ...e });
 }
 function sy(e) {
-  let { data: t } = Wa(e?.reservation_package),
-    { data: n } = Wa(e?.psu_less_package),
-    r = ar(e?.reservation_package),
+  let { data: t } = Ar(e?.reservation_package),
+    { data: n } = Ar(e?.psu_less_package),
+    r = ni(e?.reservation_package),
     { data: i } = Up(r),
-    { eHardwareLoadingState: a } = Mn(
+    { eHardwareLoadingState: a } = Va(
       (e?.purchase_requires_purchasable_packages ?? []).filter(Boolean),
     );
   return (
     !e ||
-    (!!t && (!e.psu_less_package || !!n) && i !== void 0 && a != La.k_Loading)
+    (!!t && (!e.psu_less_package || !!n) && i !== void 0 && a != qa.k_Loading)
   );
 }
 function cy(e) {
   let { reservationDef: t, section: n, reservedHardwareDetail: r } = e,
-    { data: i } = Wa(t.reservation_package),
-    { data: a } = Wa(t.psu_less_package),
-    o = ar(t.reservation_package),
+    { data: i } = Ar(t.reservation_package),
+    { data: a } = Ar(t.psu_less_package),
+    o = ni(t.reservation_package),
     { data: s } = Up(o),
     { data: c } = yh(o);
   if (!i || (t.psu_less_package && !a) || s === void 0)
@@ -3479,7 +3479,7 @@ function ly(e, t) {
 }
 function uy(e) {
   let { section: t, language: n, event: r, elAfterLabel: i, children: a } = e,
-    o = na(),
+    o = ra(),
     s = V(),
     c = ly(t.localized_description, n),
     l = ly(t.text_section_contents, n);
@@ -3488,10 +3488,10 @@ function uy(e) {
     children: (0, Z.jsxs)(ui, {
       placeholderHeight: `100vh`,
       rootMargin: Gn,
-      className: U(Hn, dr, `ReservationCustomCSS`),
-      style: Cr(t, r, s),
+      className: U(Hn, fr, `ReservationCustomCSS`),
+      style: xr(t, r, s),
       children: [
-        (0, Z.jsx)(Sa, { section: t, event: r, language: n }),
+        (0, Z.jsx)(Ca, { section: t, event: r, language: n }),
         i,
         !!c &&
           (0, Z.jsx)(`div`, {
@@ -3532,7 +3532,7 @@ function dy(e) {
   return (0, Z.jsxs)(Z.Fragment, {
     children: [
       (0, Z.jsx)(`span`, { className: n, children: o.name }),
-      (0, Z.jsx)(lr, {
+      (0, Z.jsx)(Er, {
         id: t,
         bSingleLineMode: !0,
         bHidePrePurchase: s,
@@ -3568,7 +3568,7 @@ function yy(e) {
             children: n
               ? (0, Z.jsx)(pR, { id: n })
               : i &&
-                (0, Z.jsx)(Ii, {
+                (0, Z.jsx)(ga, {
                   id: t,
                   imageType: `main`,
                   bPreferAssetWithoutOverride: !1,
@@ -3615,7 +3615,7 @@ function wy(e) {
           n
             ? (0, Z.jsx)(pR, { id: n, bHideArrows: !0 })
             : i &&
-              (0, Z.jsx)(Ii, {
+              (0, Z.jsx)(ga, {
                 id: t,
                 imageType: `main`,
                 bPreferAssetWithoutOverride: !1,
@@ -3647,7 +3647,7 @@ function Ey(e) {
       event: o,
       language: s,
     } = e,
-    c = na();
+    c = ra();
   return (0, Z.jsx)(`div`, {
     className: x_,
     children: n
@@ -3691,7 +3691,7 @@ function Oy(e) {
       use_package_description: t.use_package_description,
       bEnabledCallout: !!(t.callout && t.callout.enable_callout),
     })),
-    f = ar(t.reservation_package),
+    f = ni(t.reservation_package),
     { data: p } = Up(f),
     m = (0, Y.useMemo)(() => {
       if (l && p && p.included_appids && p.included_appids.length > 0)
@@ -3755,7 +3755,7 @@ function Jy(e) {
       n?.find((e) => g_(e.reservation_state)),
       n?.find((e) => !!e.packageid && e.packageid === i?.reservation_package),
     ]),
-    d = ar(l?.packageid),
+    d = ni(l?.packageid),
     { data: f } = Up(d);
   if (!n) return null;
   let p = l && g_(l.reservation_state);
@@ -3765,25 +3765,25 @@ function Jy(e) {
         return (0, Z.jsx)(`div`, {
           className: qy,
           children: f?.name
-            ? Ma.Localize(`#Reservation_InPool_WithName`, f.name)
-            : Ma.Localize(`#Reservation_InPool_NoName`),
+            ? Ci.Localize(`#Reservation_InPool_WithName`, f.name)
+            : Ci.Localize(`#Reservation_InPool_NoName`),
         });
       if (!s)
         return (0, Z.jsx)(`div`, {
           className: qy,
-          children: Ma.Localize(`#Reservation_NoListJoined_OneModel`),
+          children: Ci.Localize(`#Reservation_NoListJoined_OneModel`),
         });
     } else if (s && p)
       return (0, Z.jsx)(`div`, {
         className: qy,
-        children: Ma.Localize(`#Reservation_InPool`),
+        children: Ci.Localize(`#Reservation_InPool`),
       });
     else if (!s)
       return (0, Z.jsx)(`div`, {
         className: qy,
         children: p
-          ? Ma.Localize(`#Reservation_InPool_NoDate`, c)
-          : Ma.Localize(`#Reserationn_NoListJoined`, c),
+          ? Ci.Localize(`#Reservation_InPool_NoDate`, c)
+          : Ci.Localize(`#Reserationn_NoListJoined`, c),
       });
   }
   let m = B_(l, u),
@@ -3792,18 +3792,18 @@ function Jy(e) {
     if (h && p)
       return (0, Z.jsx)(`div`, {
         className: qy,
-        children: Ma.Localize(`#Reservation_In_Waitlist_WithName_NoDate`, h),
+        children: Ci.Localize(`#Reservation_In_Waitlist_WithName_NoDate`, h),
       });
     if (!p)
       return (0, Z.jsx)(`div`, {
         className: qy,
-        children: Ma.Localize(`#Reservation_Pool_Closed`),
+        children: Ci.Localize(`#Reservation_Pool_Closed`),
       });
   }
   return h && p
     ? (0, Z.jsx)(`div`, {
         className: qy,
-        children: Ma.Localize(`#Reservation_OnRegularReserveForModel`, h),
+        children: Ci.Localize(`#Reservation_OnRegularReserveForModel`, h),
       })
     : null;
 }
@@ -3928,9 +3928,9 @@ function Zy(e) {
 }
 function Qy(e) {
   let { reservationDef: t } = e,
-    n = ar(t.reservation_package),
+    n = ni(t.reservation_package),
     { data: r } = Up(n),
-    i = ba(r?.included_appids?.[0]),
+    i = ir(r?.included_appids?.[0]),
     { data: a } = Up(i);
   return (0, Z.jsxs)(`div`, {
     className: My,
@@ -3939,7 +3939,7 @@ function Qy(e) {
         className: Fy,
         children: [
           (0, Z.jsx)(`div`, { className: Iy, children: a?.name ?? `` }),
-          (0, Z.jsx)(lr, {
+          (0, Z.jsx)(Er, {
             id: n,
             bSingleLineMode: !0,
             strContainerClassName: void 0,
@@ -3957,7 +3957,7 @@ function Qy(e) {
 }
 function $y(e) {
   let { reservationDef: t } = e,
-    n = ar(t.reservation_package),
+    n = ni(t.reservation_package),
     { data: r } = Rp(n),
     i = Du(J.LANGUAGE),
     a = Ad.GetELanguageFallback(i),
@@ -3973,11 +3973,11 @@ function $y(e) {
 }
 function eb(e) {
   let { reservationDef: t } = e,
-    n = ar(t.reservation_package),
+    n = ni(t.reservation_package),
     { data: r } = Tp(n);
   return (0, Z.jsx)(Z.Fragment, {
     children: r
-      ? (0, Z.jsx)(Ii, {
+      ? (0, Z.jsx)(ga, {
           id: n,
           imageType: `main`,
           bPreferAssetWithoutOverride: !1,
@@ -4086,7 +4086,7 @@ function ib(e) {
       bShowDeltaPricing: c,
       ...l
     } = e,
-    { data: u } = Wa(o),
+    { data: u } = Ar(o),
     d = Ad.GetELanguageFallback(n),
     f =
       t.localized_variation_name?.[n] || t.localized_variation_name?.[d] || ``,
@@ -4111,7 +4111,7 @@ function ab(e) {
     } = e,
     a = _n(t, n, r.unique_id),
     o = i.find((e) => e.tuple_id == a),
-    s = ar(o?.package_id),
+    s = ni(o?.package_id),
     { data: c } = Cm(s),
     { data: l } = Up(s);
   if (c && c.final_price_in_cents && l) {
@@ -4132,12 +4132,12 @@ function ob(e) {
       rgPackageTuples: r,
       selectedVariationID: i,
     } = e,
-    a = ar(n.package_id),
+    a = ni(n.package_id),
     { data: o } = Cm(a),
     { data: s } = Up(a),
     c = _n(n, i, t.unique_id),
     l = r.find((e) => e.tuple_id == c),
-    u = ar(l?.package_id),
+    u = ni(l?.package_id),
     { data: d } = Cm(u);
   if (o && d && s) {
     let e = Number(d.final_price_in_cents) - Number(o.final_price_in_cents),
@@ -4156,7 +4156,7 @@ function ob(e) {
 function sb(e) {
   let t = x(),
     n = Qf(),
-    r = jr(op());
+    r = jn(op());
   (0, Y.useEffect)(() => {
     if (e && e.length > 0) {
       new Set(
@@ -4166,7 +4166,7 @@ function sb(e) {
             ...(e.purchase_requires_purchasable_packages ?? []),
           ])
           .filter((e) => !!e),
-      ).forEach((e) => t.prefetchQuery(qa(r, e)));
+      ).forEach((e) => t.prefetchQuery(mi(r, e)));
       let i = new Set(e.map((e) => e.reservation_package).filter((e) => !!e));
       i.size > 0 &&
         Array.from(i).forEach((e) => {
@@ -4187,7 +4187,7 @@ function db(e, t, n, r, i, a, o) {
   let s = null,
     c = !1,
     l;
-  if (n == La.k_LoadFailure || !i)
+  if (n == qa.k_LoadFailure || !i)
     s = q.Localize(`#Sale_Reservations_BusyServer`);
   else if (m_(r, e))
     ((c = !0),
@@ -4281,14 +4281,14 @@ function pb(e) {
     i = cp(),
     a = Id(i),
     o = r(() => t.internal_section_data?.reservation_appid_wishlist),
-    s = ba(o);
+    s = ir(o);
   return n.length == 0
     ? null
     : (0, Z.jsx)(uy, {
         ...e,
         elAfterLabel:
           !!o &&
-          (0, Z.jsx)(xr, {
+          (0, Z.jsx)(bn, {
             snr: a,
             id: s,
             bShowInGamepadUI: !0,
@@ -4299,7 +4299,7 @@ function pb(e) {
 }
 function mb(e) {
   let { section: t } = e,
-    { data: n } = br(),
+    { data: n } = Vn(),
     r = t.internal_section_data?.reservation_layout,
     i = (0, Y.useMemo)(
       () =>
@@ -4309,11 +4309,11 @@ function mb(e) {
       [t.internal_section_data?.reservation_options],
     ),
     a = t.internal_section_data?.reservation_appid_wishlist,
-    o = ba(a),
+    o = ir(a),
     { data: s } = Up(o),
-    { rgHardwareDetails: c, eHardwareLoadingState: l } = Mn(i),
+    { rgHardwareDetails: c, eHardwareLoadingState: l } = Va(i),
     u = (0, Y.useMemo)(() => c?.find((e) => g_(e.reservation_state)), [c]);
-  if ((!c && l == La.k_Loading) || n === void 0)
+  if ((!c && l == qa.k_Loading) || n === void 0)
     return (0, Z.jsx)(Oo, {
       size: `medium`,
       position: `center`,
@@ -4470,8 +4470,8 @@ function Tb(e) {
       bVerticalLayout: a,
       bHideSoldOut: o,
     } = e,
-    { data: s } = Wa(t.supply_package),
-    c = ar(t.supply_package),
+    { data: s } = Ar(t.supply_package),
+    c = ni(t.supply_package),
     l = ly(t.localized_supply_desc, n) ?? ``,
     u = R(`#EventEmail_Button_BuyNow`);
   return s
@@ -4687,7 +4687,7 @@ function Qb(e) {
 }
 function $b(e) {
   let { eventModel: t, language: n } = e,
-    r = Pn(t, `sale_logo`, n);
+    r = Nn(t, `sale_logo`, n);
   return (0, Z.jsx)(`img`, { src: r, alt: `logo` });
 }
 var ex = `_1Bceni0-cAw-`;
@@ -4712,10 +4712,10 @@ function nx(e) {
           autoPlay: !0,
           playsInline: !0,
           className: U(
-            vr,
+            _r,
             Yn[`CustomStyle_${t.jsondata.sale_vanity_id}`],
             `SaleBackground`,
-            Yr,
+            Jr,
           ),
           style: {
             backgroundColor: n ? t.jsondata.sale_background_color : void 0,
@@ -4739,8 +4739,8 @@ function rx(e) {
       personalizedCarousels: o,
     } = e,
     s = Y.useRef(null),
-    c = Pn(t, `sale_header`, n),
-    l = r(() => Nr(t, `sale_secondary_background`, n)),
+    c = Nn(t, `sale_header`, n),
+    l = r(() => Mr(t, `sale_secondary_background`, n)),
     [u] = r(() => [t.jsondata.sale_sub_menu]);
   Y.useEffect(() => {
     if (!c) return;
@@ -4778,7 +4778,7 @@ function rx(e) {
           className: U(
             Yn[`CustomStyle_${t.jsondata.sale_vanity_id}`],
             `SaleCustomCSS`,
-            vr,
+            _r,
             `SaleBackground`,
           ),
           style: {
@@ -4826,7 +4826,7 @@ function ox(e) {
   return e && t?.strPosterFile === e ? t.strDataURI : void 0;
 }
 function sx(e) {
-  return Nn(e) === `frame_compatibility` ? `frame` : `deck`;
+  return Mn(e) === `frame_compatibility` ? `frame` : `deck`;
 }
 function cx(e, t) {
   let n = e.smart_section_deck_compatibility ?? 3;
@@ -4861,13 +4861,13 @@ function dx(e, t) {
   return [`DiscoveryQueue`, e, t];
 }
 async function fx(e, t, n = !1, r = void 0) {
-  let i = vh.Init(Za);
+  let i = vh.Init(kn);
   (i.Body().set_queue_type(t),
     i.Body().set_country_code(K.COUNTRY),
     i.Body().set_rebuild_queue(n),
     i.Body().set_rebuild_queue_if_stale(!0),
     ux(r) && i.Body().set_store_page_filter(px(r, !0)));
-  let a = await Zn.GetDiscoveryQueue(e, i);
+  let a = await Lr.GetDiscoveryQueue(e, i);
   if (!a.BSuccess())
     throw `Error loading discovery queue: ${a.GetErrorMessage()}`;
   return a.Body().toObject();
@@ -4950,7 +4950,7 @@ function vx(e) {
 function yx(e) {
   return e
     .GetSaleSections()
-    .filter((e) => Oa(e.section_type) && Nn(e) === `personalized_carousel`);
+    .filter((e) => ka(e.section_type) && Mn(e) === `personalized_carousel`);
 }
 function bx(e) {
   return yx(e)[0];
@@ -4971,7 +4971,7 @@ function Sx(e, t, n, r, i, a, o) {
         bIncludeBundles: e.smart_section_include_bundles,
         bIncludeDLC: e.smart_section_include_dlc,
         nMinDiscountPercent:
-          e.smart_section_min_discount_percent === void 0 ? void 0 : Gi(e),
+          e.smart_section_min_discount_percent === void 0 ? void 0 : Hi(e),
       })),
       storePageFilter: mx(n, !!s[0]?.prioritize_discounts, r),
       strStoreFilterJSON: s[0] ? Ha(s[0]) : void 0,
@@ -5046,7 +5046,7 @@ function Tx(e, t, n, r) {
 }
 function Ex(e, t, n, r = new Set()) {
   for (let t of e.GetSaleSections())
-    if (!(!Oa(t.section_type) || (n && !n.BIncludeSection(t))))
+    if (!(!ka(t.section_type) || (n && !n.BIncludeSection(t))))
       for (let e of t.capsules) wx(e) && r.add(e.id);
   for (let e of t ?? []) {
     let t = e.capsule;
@@ -5200,7 +5200,7 @@ function Px(e) {
     Mx((e) => t == e && (d.current?.scrollIntoView(), s(!0), !0)),
     (0, Z.jsxs)(`div`, {
       ref: d,
-      className: U({ [Qa]: !0, [Fn]: !!l, [Fr]: !!o }),
+      className: U({ [Qa]: !0, [Pn]: !!l, [Fr]: !!o }),
       onAnimationEnd: () => s(!1),
       onMouseEnter: () => a(!0),
       onMouseLeave: () => a(!1),
@@ -5231,7 +5231,7 @@ function Fx(e, t, n) {
   return i;
 }
 function Ix(e, t) {
-  if (Mr(e)) return 0;
+  if (jr(e)) return 0;
   let n = Ja(e);
   return n <= 0 ? 0 : n + t;
 }
@@ -5434,30 +5434,30 @@ function Hx(e, t, n, r, i, a) {
       this.m_strFacetDefinitionHash = String(qc(S(e)));
     },
     UpdateQuery() {
-      let e = { type: Ei.k_EStoreFilterClauseTypeAnd, rgSubexpressions: [] };
+      let e = { type: wi.k_EStoreFilterClauseTypeAnd, rgSubexpressions: [] };
       this.m_facets.forEach((t) => {
         if (Vx(t)) return;
         let n = {
           type: t.facet.logical_and
-            ? Ei.k_EStoreFilterClauseTypeAnd
-            : Ei.k_EStoreFilterClauseTypeOr,
+            ? wi.k_EStoreFilterClauseTypeAnd
+            : wi.k_EStoreFilterClauseTypeOr,
           rgSubexpressions: [],
         };
         (t.facetValues.forEach((e) => {
           let t =
-            e.facetValue.type === xi.k_EAppType
+            e.facetValue.type === yi.k_EAppType
               ? ut(e.facetValue, new Map(), null)
               : e.facetValue.rgStoreTagFilter;
           if (e.bEnabled && t) {
-            if (e.facetValue.type === xi.k_EUserPreference) return;
+            if (e.facetValue.type === yi.k_EUserPreference) return;
             let r = { ...t };
-            if (e.facetValue.type === xi.k_EPrice) {
+            if (e.facetValue.type === yi.k_EPrice) {
               let t = this.m_rgPriceStops,
                 n = e.nPriceStopIndex;
               r.value =
                 t.length > 0 && n != null && n != -1 ? t[n].price : void 0;
             }
-            (e.facetValue.type !== xi.k_EPrice ||
+            (e.facetValue.type !== yi.k_EPrice ||
               this.m_rgPriceStops.length > 0) &&
               n.rgSubexpressions.push(r);
           }
@@ -5474,7 +5474,7 @@ function Hx(e, t, n, r, i, a) {
         if (
           (t.facetValues.forEach((e, t) => {
             e.bEnabled !== !!e.facetValue.bEnabledByDefault &&
-              (e.facetValue.type === xi.k_EPrice
+              (e.facetValue.type === yi.k_EPrice
                 ? r.push(t + `_` + e.nPriceStopIndex)
                 : r.push(t.toString()));
           }),
@@ -5499,7 +5499,7 @@ function Hx(e, t, n, r, i, a) {
       ((this.m_userPreferences = new Set()),
         this.m_facets.forEach((e) => {
           e.facetValues.forEach((e) => {
-            e.facetValue.type === xi.k_EUserPreference &&
+            e.facetValue.type === yi.k_EUserPreference &&
               e.bEnabled &&
               this.m_userPreferences.add(e.facetValue.userPreference);
           });
@@ -5519,14 +5519,14 @@ function Hx(e, t, n, r, i, a) {
       let e = this.m_viewer;
       (this.m_prunedFacets.forEach((t) => {
         t.facetValues = t.facetValues.filter((t) => {
-          if (t.facetValue.type === xi.k_EContentDescriptor)
+          if (t.facetValue.type === yi.k_EContentDescriptor)
             return (
               !e ||
               !e.setExcludedContentDescriptors.has(
                 t.facetValue.contentDescriptor,
               )
             );
-          if (t.facetValue.type === xi.k_ELanguage)
+          if (t.facetValue.type === yi.k_ELanguage)
             return !e || t.facetValue.language === 0
               ? !0
               : e.setSecondaryLanguages.size === 0 && e.ePrimaryLanguage === 0
@@ -5534,8 +5534,8 @@ function Hx(e, t, n, r, i, a) {
                 : e.ePrimaryLanguage === t.facetValue.language ||
                   (t.facetValue.language != null &&
                     e.setSecondaryLanguages.has(t.facetValue.language));
-          if (t.facetValue.type === xi.k_EUserPreference) return !!e?.bSignedIn;
-          if (t.facetValue.type === xi.k_EAppType) {
+          if (t.facetValue.type === yi.k_EUserPreference) return !!e?.bSignedIn;
+          if (t.facetValue.type === yi.k_EAppType) {
             let e = $t(t.facetValue);
             return e !== `video` && e !== `hardware`;
           }
@@ -5559,16 +5559,16 @@ function Hx(e, t, n, r, i, a) {
       if (t) {
         let n = this.CollapseFilter(e.facetValue.rgStoreTagFilter ?? void 0);
         switch (e.facetValue.type) {
-          case xi.k_ESaleTagFilter:
+          case yi.k_ESaleTagFilter:
           case void 0:
             if (
-              n?.type === Ei.k_EStoreFilterClauseTypeStoreTag &&
+              n?.type === wi.k_EStoreFilterClauseTypeStoreTag &&
               e.facetValue.nAtomicStoreTagID
             )
               return t
                 .get(`tagidset`)
                 ?.get(e.facetValue.nAtomicStoreTagID.toString());
-            if (n?.type === Ei.k_EStoreFilterClauseTypeFeatureTag)
+            if (n?.type === wi.k_EStoreFilterClauseTypeFeatureTag)
               switch (n.value) {
                 case `windows`:
                   return t.get(`platform_win`)?.get(`true`);
@@ -5605,15 +5605,15 @@ function Hx(e, t, n, r, i, a) {
                   return t.get(`category`)?.get(`61`);
               }
             break;
-          case xi.k_EAppType: {
+          case yi.k_EAppType: {
             let n = $t(e.facetValue);
             return n ? t.get(`type`)?.get(n) : void 0;
           }
-          case xi.k_ELanguage: {
+          case yi.k_ELanguage: {
             let n = Qu(e.facetValue.language);
             return t.get(`supportedlang_` + n)?.get(`true`);
           }
-          case xi.k_EContentDescriptor:
+          case yi.k_EContentDescriptor:
             return t
               .get(`descids`)
               ?.get(e.facetValue.contentDescriptor.toString());
@@ -5625,8 +5625,8 @@ function Hx(e, t, n, r, i, a) {
       let t = e;
       for (
         ;
-        (t.type == Ei.k_EStoreFilterClauseTypeOr ||
-          t.type == Ei.k_EStoreFilterClauseTypeAnd) &&
+        (t.type == wi.k_EStoreFilterClauseTypeOr ||
+          t.type == wi.k_EStoreFilterClauseTypeAnd) &&
         t.rgSubexpressions?.length == 1;
       )
         t = t.rgSubexpressions[0];
@@ -5646,7 +5646,7 @@ function Hx(e, t, n, r, i, a) {
               !e.bEnabled &&
               !t &&
               n === 0 &&
-              e.facetValue.type !== xi.k_EUserPreference;
+              e.facetValue.type !== yi.k_EUserPreference;
           });
         }));
     },
@@ -5658,13 +5658,13 @@ function Hx(e, t, n, r, i, a) {
           let t = e.facetValues.slice();
           (t.sort((e, t) => {
             if (
-              e.facetValue.type === xi.k_EPrice &&
-              t.facetValue.type !== xi.k_EPrice
+              e.facetValue.type === yi.k_EPrice &&
+              t.facetValue.type !== yi.k_EPrice
             )
               return 1;
             if (
-              e.facetValue.type !== xi.k_EPrice &&
-              t.facetValue.type == xi.k_EPrice
+              e.facetValue.type !== yi.k_EPrice &&
+              t.facetValue.type == yi.k_EPrice
             )
               return -1;
             if (e.bEnabled !== t.bEnabled) return t.bEnabled ? 1 : -1;
@@ -5672,8 +5672,8 @@ function Hx(e, t, n, r, i, a) {
               return e.bDeactivated ? 1 : -1;
             if (!e.bEnabled && !e.bDeactivated) {
               if (
-                e.facetValue.type === xi.k_ELanguage &&
-                t.facetValue.type === xi.k_ELanguage
+                e.facetValue.type === yi.k_ELanguage &&
+                t.facetValue.type === yi.k_ELanguage
               )
                 return t.facetValue.language === this.m_viewer?.ePrimaryLanguage
                   ? 1
@@ -5681,12 +5681,12 @@ function Hx(e, t, n, r, i, a) {
               let n = e.nMatchingFilteredCapsules || 0,
                 r = t.nMatchingFilteredCapsules || 0;
               if (
-                this.m_facetSortKey === wa.k_ESortFacetsByMatchCount &&
+                this.m_facetSortKey === Ta.k_ESortFacetsByMatchCount &&
                 n !== r
               )
                 return r - n;
             }
-            if (this.m_facetSortKey === wa.k_ESortFacetsByName) {
+            if (this.m_facetSortKey === Ta.k_ESortFacetsByName) {
               let n =
                   nd.GetWithFallback(e.facetValue.name, this.m_language) || ``,
                 r =
@@ -5734,7 +5734,7 @@ function Hx(e, t, n, r, i, a) {
     (o.m_bHasHideIgnoredItemsFacetValue = e.some((e) =>
       e.facetValues.some(
         (e) =>
-          e.type === xi.k_EUserPreference &&
+          e.type === yi.k_EUserPreference &&
           e.userPreference === Zi.k_EHideIgnoredItems,
       ),
     )),
@@ -5769,7 +5769,7 @@ function Gx(e, t) {
 function Kx(e, t, n, r, i, a) {
   let o = Hx(
     t.facets ?? [],
-    t.facet_sort_order || wa.k_ESortFacetsByMatchCount,
+    t.facet_sort_order || Ta.k_ESortFacetsByMatchCount,
     n,
     no(e, t),
     r,
@@ -5803,14 +5803,14 @@ function Jx(e) {
     [d, f] = Y.useState(void 0),
     p = Xx(t, n),
     m = i && !!p && !d,
-    { bShowSeeMoreHint: h, panelProps: g } = wi(m ? p : d, `X`);
+    { bShowSeeMoreHint: h, panelProps: g } = Si(m ? p : d, `X`);
   return (0, Z.jsxs)(ui, {
     placeholderHeight: a,
     className: U({
       [Hn]: !0,
-      [Hi]: Mr(n),
-      [yi]: n.disable_background,
-      [dr]: !0,
+      [Li]: jr(n),
+      [_i]: n.disable_background,
+      [fr]: !0,
       SaleSectionForCustomCSS: !0,
       [n.sale_section_classname || ``]: !!n.sale_section_classname,
       [void 0]: n.background_repeat == `coverBlur`,
@@ -5821,12 +5821,12 @@ function Jx(e) {
     children: [
       (0, Z.jsx)(`div`, {
         className: U(gm, n.background_repeat == `coverBlur` ? Mm : ``),
-        style: Cr(n, t, i),
+        style: xr(n, t, i),
       }),
       (0, Z.jsxs)(`div`, {
-        className: $n,
+        className: Qn,
         children: [
-          (0, Z.jsx)(Sa, {
+          (0, Z.jsx)(Ca, {
             section: n,
             event: t,
             language: r,
@@ -5840,7 +5840,7 @@ function Jx(e) {
             onLinkResolved: (e) => f(e ?? void 0),
           }),
           m
-            ? (0, Z.jsx)(Da, {
+            ? (0, Z.jsx)(Oa, {
                 label: R(`#EventBrowse_AllEventsBtn`),
                 shown: h,
                 button: `X`,
@@ -5849,7 +5849,7 @@ function Jx(e) {
         ],
       }),
       u,
-      (0, Z.jsx)(ja, { section: n }),
+      (0, Z.jsx)(Ma, { section: n }),
     ],
   });
 }
@@ -5857,7 +5857,7 @@ function Yx(e) {
   let t = Xx(e.event, e.section);
   return t
     ? (0, Z.jsx)(`div`, {
-        className: Pr,
+        className: Nr,
         children: (0, Z.jsx)(Hm, {
           onClick: (e) => lh(e, t),
           children: R(`#EventBrowse_AllEventsBtn`),
@@ -5889,10 +5889,10 @@ function Zx(e) {
   let { saleEvent: t, section: n, bInGamepadUI: r } = e,
     i = {
       ...e,
-      bShowAsCarousel: Mr(n),
+      bShowAsCarousel: jr(n),
       bAutoAdvance: !!n.carousel_auto_advance,
       bHideIfTooFewItems: !!n.hide_section_if_too_few_items,
-      ...Bi(t.jsondata),
+      ...Fi(t.jsondata),
     },
     a = Ix(n, i.nShowAdditionalRows),
     o = Fx(nt(n, r), a, i.capsules?.length ?? 0);
@@ -5942,7 +5942,7 @@ function nS(e, t, n = ``, r = 0) {
   if (e.enable_faceted_browsing && r > 0)
     return { feature: `salefacetbrowse` + n, depth: r };
   if (Sn(e) && e.section_type != `crosspromotesalepage`) {
-    let r = Nn(e);
+    let r = Mn(e);
     if (r)
       switch (r) {
         case `wishlist`:
@@ -5966,7 +5966,7 @@ function nS(e, t, n = ``, r = 0) {
         case `personalized_carousel`:
           return {
             feature: `salesmartpersonalizedcarousel` + n,
-            depth: hi(e, t).nSectionIndex,
+            depth: pi(e, t).nSectionIndex,
           };
         case `discount_reason`: {
           let t = e.smart_section_discount_reason;
@@ -6148,7 +6148,7 @@ function bS(e) {
 function xS(e) {
   let { event: t, section: n, rgSlides: r, onSlide: i, onNavIntent: a } = e,
     o = V(),
-    { bScreenIsWide: s } = rr(n.section_type);
+    { bScreenIsWide: s } = nr(n.section_type);
   return r.length === 0
     ? null
     : r.length === 1
@@ -6161,9 +6161,9 @@ function xS(e) {
             ),
           })
         : (0, Z.jsx)(`div`, {
-            className: U(Hn, ci),
+            className: U(Hn, si),
             children: (0, Z.jsx)(Ec, {
-              ...Bi(t.jsondata),
+              ...Fi(t.jsondata),
               visibleElements: 1,
               screenIsWide: !0,
               useTestScrollbar: !0,
@@ -6202,12 +6202,12 @@ function AS(e) {
   let { event: t, section: n } = e,
     r = V(),
     i = Y.useContext(Zr),
-    { bScreenIsWide: a } = rr(`items`),
+    { bScreenIsWide: a } = nr(`items`),
     o = i && !a && !r;
   return (0, Z.jsx)(`div`, {
-    className: U(Hn, Hi, dr, `SaleSectionForCustomCSS`),
-    style: Cr(n, t, r),
-    children: (0, Z.jsx)(Rn, {
+    className: U(Hn, Li, fr, `SaleSectionForCustomCSS`),
+    style: xr(n, t, r),
+    children: (0, Z.jsx)(Fn, {
       capsules_per_row: nt(n, r),
       swipe_row: o ? { width: `85%`, height: `240px` } : void 0,
     }),
@@ -6231,26 +6231,26 @@ function MS(e) {
     } = e,
     c = !!n.dlc_for_you_data?.group_by_parent_app,
     l = V(),
-    { nMaxCapsulesPerRow: u, bScreenIsWide: d } = rr(`items`),
+    { nMaxCapsulesPerRow: u, bScreenIsWide: d } = nr(`items`),
     f = Qf(),
-    p = Y.useMemo(() => i.filter((e) => !!Dn(e)), [i]),
-    { bLoading: m, rgPurchaseOptions: h } = Kn({
-      queries: p.map((e) => Ap(f, Dn(e))),
+    p = Y.useMemo(() => i.filter((e) => !!Br(e)), [i]),
+    { bLoading: m, rgPurchaseOptions: h } = sr({
+      queries: p.map((e) => Ap(f, Br(e))),
       combine: jS,
     }),
-    { data: g, isPending: _ } = Up(c ? Dn(p[0]) : void 0),
+    { data: g, isPending: _ } = Up(c ? Br(p[0]) : void 0),
     v = g?.related_items?.parent_appid,
-    y = ba(v),
+    y = ir(v),
     { data: b, isPending: x } = Up(y),
     S = jc(y, `library_capsule`),
     C = jc(y, `library_hero`),
-    w = Si(v),
-    { strStoreURL: T } = Va(b ?? void 0, n.prefer_demo_store_page),
+    w = bi(v),
+    { strStoreURL: T } = Pr(b ?? void 0, n.prefer_demo_store_page),
     [E, D] = Y.useState(void 0),
     O = c && v ? `${J.STORE_BASE_URL}dlc/${v}` : void 0,
     ee = l && !!O && !E,
-    { bShowSeeMoreHint: te, panelProps: ne } = wi(ee ? O : E, `X`),
-    re = ea(c ? y : void 0),
+    { bShowSeeMoreHint: te, panelProps: ne } = Si(ee ? O : E, `X`),
+    re = Bi(c ? y : void 0),
     ie = Y.useMemo(
       () => p.filter((e, t) => !!h[t]?.packageid).slice(0, a),
       [p, h, a],
@@ -6279,7 +6279,7 @@ function MS(e) {
         {
           id: e.id,
           type: e.type ?? `game`,
-          displayStyle: _r,
+          displayStyle: gr,
           requestCompact: ie.length > 1,
           bNarrowScreen: !1,
           bShowDemoButton: n.show_as_demos,
@@ -6307,8 +6307,8 @@ function MS(e) {
     ...ne,
     className: U({
       [Hn]: !0,
-      [Hi]: !0,
-      [dr]: !0,
+      [Li]: !0,
+      [fr]: !0,
       [wS]: !0,
       SaleSectionForCustomCSS: !0,
       [OS]: !c,
@@ -6320,14 +6320,14 @@ function MS(e) {
       }),
       (0, Z.jsxs)(B, {
         "flow-children": `row`,
-        className: U({ [$n]: !0, [ES]: c }),
+        className: U({ [Qn]: !0, [ES]: c }),
         children: [
           c &&
             (0, Z.jsx)(`div`, {
               className: `scVGp6oDXR4-`,
-              children: (0, Z.jsx)(Wn, {
+              children: (0, Z.jsx)(ar, {
                 appid: v,
-                children: (0, Z.jsx)(Wr, {
+                children: (0, Z.jsx)(Wn, {
                   id: y,
                   bPreferDemoStorePage: n.prefer_demo_store_page,
                   hoverProps: { style: { width: `300px` } },
@@ -6349,7 +6349,7 @@ function MS(e) {
                 }),
               }),
             }),
-          (0, Z.jsx)(Sa, {
+          (0, Z.jsx)(Ca, {
             event: t,
             section: n,
             language: r,
@@ -6361,7 +6361,7 @@ function MS(e) {
             onLinkResolved: (e) => D(e ?? void 0),
           }),
           ee &&
-            (0, Z.jsx)(Da, {
+            (0, Z.jsx)(Oa, {
               label: R(`#DLCForYou_ViewAll`),
               shown: te,
               button: `X`,
@@ -6379,7 +6379,7 @@ function MS(e) {
       }),
       de
         ? (0, Z.jsx)(B, {
-            className: U(Pf, fr, `SaleSectionContainer`, kS),
+            className: U(Pf, pr, `SaleSectionContainer`, kS),
             children: ie.map(fe),
           })
         : a
@@ -6405,15 +6405,15 @@ function MS(e) {
                   nMaxCapsulesPerRow: u,
                   bScreenIsWide: d,
                   nShowAdditionalRows: 0,
-                  bShowAsCarousel: Mr(n),
+                  bShowAsCarousel: jr(n),
                   bAutoAdvance: !!n.carousel_auto_advance,
                   bHideIfTooFewItems: !!n.hide_section_if_too_few_items,
-                  ...Bi(t.jsondata),
+                  ...Fi(t.jsondata),
                 },
                 ie.map((e) => ({ Render: (t) => pe(e) })),
                 nt(n, l) || [2, 3, 4, 3],
                 [`grid`],
-                _i(n) || 10,
+                hi(n) || 10,
                 (e) => Pe(n, e) || 10,
                 { section: n, saleEvent: t, language: r },
                 l,
@@ -6426,7 +6426,7 @@ function NS(e) {
     r = t - Math.min(n.length, t) + 1;
   return (0, Z.jsx)(B, {
     "flow-children": `row`,
-    className: U(Pf, fr, `SaleSectionContainer`, `ItemCount_` + t),
+    className: U(Pf, pr, `SaleSectionContainer`, `ItemCount_` + t),
     style: { gridTemplateColumns: `repeat(${t * 2}, 1fr)` },
     children: n.map((e, t) =>
       (0, Z.jsx)(
@@ -6597,17 +6597,17 @@ function ZS(e, t) {
 function QS(e) {
   let { section: t, event: n, language: i } = e,
     a = V(),
-    o = ma(),
-    s = na(),
+    o = ha(),
+    s = ra(),
     [c, l] = r(() => [t.hide_section_if_logged_out, t.text_section_contents]);
   if (c && !ph.logged_in) return null;
   let u = nd.GetWithFallback(l, i);
   return u
     ? (0, Z.jsxs)(`div`, {
-        className: U(Hn, dr, `SaleSectionForCustomCSS`),
-        style: Cr(t, n, a),
+        className: U(Hn, fr, `SaleSectionForCustomCSS`),
+        style: xr(t, n, a),
         children: [
-          (0, Z.jsx)(Sa, { ...e }),
+          (0, Z.jsx)(Ca, { ...e }),
           (0, Z.jsx)(`div`, {
             className: U(Pf, `SaleTextCtn`),
             children: (0, Z.jsx)(wc, {
@@ -6615,15 +6615,16 @@ function QS(e) {
               showErrorInfo: s,
               event: n,
               languageOverride: i,
+              bStripLinks: n.BStripsTextSectionLinks(),
             }),
           }),
         ],
       })
-    : mi(t, n, i, n.clanSteamID.GetAccountID(), o.eLocation)
+    : fi(t, n, i, n.clanSteamID.GetAccountID(), o.eLocation)
       ? (0, Z.jsx)(`div`, {
-          className: U(Hn, dr, `SaleSectionForCustomCSS`),
-          style: Cr(t, n, a),
-          children: (0, Z.jsx)(Sa, { ...e }),
+          className: U(Hn, fr, `SaleSectionForCustomCSS`),
+          style: xr(t, n, a),
+          children: (0, Z.jsx)(Ca, { ...e }),
         })
       : null;
 }
@@ -6683,7 +6684,7 @@ function cC(e) {
     onMouseLeave: f,
     children: (0, Z.jsx)(`div`, {
       className: U({ [tC]: i == 0, [aC]: i == 1 }),
-      style: { ...Cr(n, t, o) },
+      style: { ...xr(n, t, o) },
       children: n.menu_items.map((e) =>
         (0, Z.jsx)(
           `div`,
@@ -6716,7 +6717,7 @@ function lC(e) {
       personalizedCarousels: c,
     } = e,
     [l, u] = (0, Y.useState)(!1),
-    d = ma(),
+    d = ha(),
     [f, p] = (0, Y.useState)(!1);
   (0, Y.useEffect)(() => p(uC(n.sub_menu_url, a)), [n.sub_menu_url, a]);
   let [m, h, g, _, v] = r(() => {
@@ -6732,7 +6733,7 @@ function lC(e) {
         ``
       ).trim();
     if (e && !l && i) {
-      let n = mi(i, o, t, a, d.eLocation, !0, c);
+      let n = fi(i, o, t, a, d.eLocation, !0, c);
       l = (typeof n == `string` ? n.trim() : ``) || e;
     }
     let u =
@@ -6757,7 +6758,7 @@ function lC(e) {
           (0, Z.jsx)(`span`, {
             className: `w6otMd9iHpg-`,
             children: (0, Z.jsx)(`img`, {
-              src: Ar(a, _),
+              src: kr(a, _),
               alt: g,
               className: `W08WMzBM8JY-`,
             }),
@@ -6838,7 +6839,7 @@ function TC(e) {
   Y.useEffect(() => {
     u && document.documentElement.style.setProperty(`--SaleTabActiveColor`, u);
   }, [u]);
-  let d = Aa(t, n);
+  let d = ja(t, n);
   return d
     ? (0, Z.jsx)(B, {
         focusable: !0,
@@ -6880,7 +6881,7 @@ function EC(e) {
       personalizedCarousels: s,
       children: c,
     } = e,
-    l = na(),
+    l = ra(),
     u = V(),
     d = Y.useRef(null),
     f = Y.useContext(Zr),
@@ -6925,10 +6926,10 @@ function EC(e) {
     i.length < 2)
   )
     return null;
-  let S = Cr(t, n, u);
+  let S = xr(t, n, u);
   (a.tab_bar_bg_image &&
     a.tab_bar_bg_image.length > 0 &&
-    (S.background = `url(${yr.GenerateURLFromHashAndExt(n.clanSteamID, a.tab_bar_bg_image)})`),
+    (S.background = `url(${Yi.GenerateURLFromHashAndExt(n.clanSteamID, a.tab_bar_bg_image)})`),
     t.tab_highlight_label_color &&
       (S[`--SaleTabActiveColor`] = t.tab_highlight_label_color));
   let C = a.tab_jump_list,
@@ -7035,7 +7036,7 @@ function RC(e) {
       onSelectionIntent: s,
       onSelectionIntentEnd: c,
     } = e,
-    { data: l } = si(Qu(n)),
+    { data: l } = wr(Qu(n)),
     u = Y.useContext(Zr),
     {
       rgNodes: d,
@@ -7303,17 +7304,17 @@ function XC(e, t) {
   );
 }
 function ZC() {
-  let e = ti();
-  return e > parseInt(Wi.strMaxTabletWidth)
+  let e = ei();
+  return e > parseInt(Ri.strMaxTabletWidth)
     ? `desktop`
-    : e > parseInt(Wi.strMaxMobileWidth)
+    : e > parseInt(Ri.strMaxMobileWidth)
       ? `tablet`
       : `mobile`;
 }
 function QC(e) {
   let { section: t, event: n, language: r, title: i, subtitle: a } = e,
-    o = ma(),
-    s = i || mi(t, n, r, n.clanSteamID.GetAccountID(), o.eLocation);
+    o = ha(),
+    s = i || fi(t, n, r, n.clanSteamID.GetAccountID(), o.eLocation);
   if (!s) return null;
   let c = a || fa(t, n, r);
   return (0, Z.jsx)(`div`, {
@@ -7561,9 +7562,9 @@ function Zw(e) {
     m = [];
   return (
     t.video_webm_src &&
-      m.push({ sURL: Ar(n, t.video_webm_src), sFormat: `video/webm` }),
+      m.push({ sURL: kr(n, t.video_webm_src), sFormat: `video/webm` }),
     t.video_mp4_src &&
-      m.push({ sURL: Ar(n, t.video_mp4_src), sFormat: `video/mp4` }),
+      m.push({ sURL: kr(n, t.video_mp4_src), sFormat: `video/mp4` }),
     (0, Z.jsx)(Jw, {
       href: s ? void 0 : l,
       onClick: s,
@@ -7572,7 +7573,7 @@ function Zw(e) {
       style: p,
       children: (0, Z.jsx)(Qo, {
         ref: u,
-        video: { sPoster: f ?? Ar(n, d), rgVideoSources: m },
+        video: { sPoster: f ?? kr(n, d), rgVideoSources: m },
         bAutoPlay: !0,
         bControls: !1,
         bLoop: !0,
@@ -7618,7 +7619,7 @@ function Qw(e) {
           className: U(Vw),
           ref: m,
           onLoad: f,
-          src: Ar(n, t.image),
+          src: kr(n, t.image),
           alt: s,
           style: {
             maxWidth: u ? `${u.width}px` : `100%`,
@@ -7706,7 +7707,7 @@ function eT(e) {
 }
 function tT(e) {
   let { event: t, subtitle: n, className: r, language: i, eTextAlign: a } = e,
-    o = na();
+    o = ra();
   return rT(n)
     ? null
     : (0, Z.jsx)(`div`, {
@@ -7739,7 +7740,7 @@ function iT(e) {
       language: a,
       eTextAlign: o,
     } = e,
-    s = na();
+    s = ra();
   return rT(n)
     ? null
     : (0, Z.jsx)(`div`, {
@@ -7771,7 +7772,7 @@ function aT(e) {
       eTextAlign: i,
       eDescriptionDisplaySize: a,
     } = e,
-    o = na();
+    o = ra();
   return rT(n)
     ? null
     : (0, Z.jsx)(`div`, {
@@ -7795,7 +7796,7 @@ function aT(e) {
 }
 function oT(e) {
   let { event: t, section: n, language: i } = e,
-    a = na(),
+    a = ra(),
     o = V(),
     [s, c] = r(() => [!!n.quiz?.display_border, n.quiz?.border_color]),
     l = r(() => n.quiz?.questions || []),
@@ -7813,7 +7814,7 @@ function oT(e) {
         [WC]: u == Ae.TemplateFAQDisplayColumn,
         [GC]: u == Ae.TemplateFAQDisplaySimpleRow,
       }),
-      style: Cr(n, t, o),
+      style: xr(n, t, o),
       children: [
         (0, Z.jsx)(QC, { section: n, event: t, language: i }),
         !!d && (0, Z.jsx)(sT, { titleSubDesc: d, event: t, language: i }),
@@ -7975,8 +7976,8 @@ function ET(e) {
     children: (0, Z.jsxs)(ui, {
       placeholderHeight: `100vh`,
       rootMargin: Gn,
-      className: U(Hn, dr, lT, `TemplateMediaOverlay`, e.className),
-      style: { ...Cr(n, t, i), ...qw(n) },
+      className: U(Hn, fr, lT, `TemplateMediaOverlay`, e.className),
+      style: { ...xr(n, t, i), ...qw(n) },
       children: [
         (0, Z.jsx)(QC, { section: n, event: t, language: r }),
         o
@@ -8124,7 +8125,7 @@ function OT(e) {
         me.k_MobileCarousel_Disable,
     })),
     d = V(),
-    f = _a(940),
+    f = va(940),
     p = ZC(),
     m = p == `mobile` || p == `tablet`,
     h = u == me.k_MobileCarousel_Disable,
@@ -8144,13 +8145,13 @@ function OT(e) {
     children: (0, Z.jsxs)(ui, {
       placeholderHeight: `100vh`,
       rootMargin: Gn,
-      className: U({ [Hn]: !0, [dr]: !0, [ew]: !0, [nw]: g }),
-      style: { ...Cr(n, t, d), ...qw(n) },
+      className: U({ [Hn]: !0, [fr]: !0, [ew]: !0, [nw]: g }),
+      style: { ...xr(n, t, d), ...qw(n) },
       children: [
         (0, Z.jsx)(QC, { section: n, event: t, language: i }),
         g
           ? (0, Z.jsx)(Ec, {
-              ...Bi(t.jsondata),
+              ...Fi(t.jsondata),
               hideArrows: !f,
               hidePips: d,
               useTestScrollbar: !1,
@@ -8566,10 +8567,10 @@ function qT(e) {
 }
 function JT(e) {
   let { tagid: t, language: n = J.LANGUAGE } = e;
-  return Tr(t, n) || String(t);
+  return Cn(t, n) || String(t);
 }
 function YT(e, t = J.LANGUAGE) {
-  let n = Tr(e, t);
+  let n = Cn(e, t);
   return `${J.STORE_BASE_URL}tags/${Ef(t)}/${n}`;
 }
 function XT(e) {
@@ -8853,7 +8854,7 @@ function TE(e) {
               playsInline: !0,
               muted: !0,
               onClick: m,
-              children: (0, Z.jsx)(Oi, { trailer: n }),
+              children: (0, Z.jsx)(Mi, { trailer: n }),
             }),
           (0, Z.jsx)(EE, {
             trailer: n,
@@ -8975,13 +8976,13 @@ function jE(e) {
       bRequestPause: d,
       fnComplete: f,
     } = e,
-    p = ba(t),
+    p = ir(t),
     { data: m } = Up(p),
     { data: h } = Df(p),
     { bIsIgnored: g } = ME(t),
     { bIsWishlisted: _ } = PE(t),
     { bIsWishlisted: v } = PE(m?.related_items?.parent_appid),
-    [y, b] = da();
+    [y, b] = Da();
   return (0, Z.jsxs)(B, {
     className: U(ZT, `AppVideoCtn`),
     children: [
@@ -8990,7 +8991,7 @@ function jE(e) {
         children: R(`#Sale_OnWishlist`),
       }),
       y &&
-        (0, Z.jsx)(pi, {
+        (0, Z.jsx)(da, {
           eDisplay: b,
           className: `ojoUrkK-4ss-`,
           storeItemPlatform: h,
@@ -9024,9 +9025,9 @@ function jE(e) {
   });
 }
 function ME(e) {
-  let t = Si(e),
+  let t = bi(e),
     n = Gm(),
-    { mutateAsync: r } = Ta(e, !t, n);
+    { mutateAsync: r } = Ea(e, !t, n);
   return { bIsIgnored: t, fnUpdateIgnored: r };
 }
 function NE(e) {
@@ -9051,7 +9052,7 @@ function NE(e) {
           onClick: i,
           children: [
             n &&
-              (0, Z.jsx)(nr, { button: ri.X, type: Xr.Light, size: ei.Medium }),
+              (0, Z.jsx)($r, { button: yr.X, type: ri.Light, size: Xr.Medium }),
             R(`#SaleTrailerCarousel_Undo`),
           ],
         }),
@@ -9060,9 +9061,9 @@ function NE(e) {
   });
 }
 function PE(e) {
-  let t = !!ji(e),
+  let t = !!Aa(e),
     n = Gm(),
-    { mutate: r } = bn(e, !t, n);
+    { mutate: r } = Oi(e, !t, n);
   return { bIsWishlisted: t, fnUpdateWishlist: r };
 }
 function FE(e) {
@@ -9133,13 +9134,13 @@ function XE(e) {
     [y, b] = Y.useState(!1),
     [x, S] = Y.useState(!!s),
     C = Y.useRef(void 0),
-    w = ba(t),
+    w = ir(t),
     { data: T } = Up(w),
     E = YE(T, r),
-    D = ba(E),
+    D = ir(E),
     O = Lf(D),
     ee = Wf(),
-    te = kp(di(T, r)),
+    te = kp(Ra(T, r)),
     [ne, re] = Y.useState(0),
     [ie, ae] = Y.useState(),
     oe = Y.useRef(void 0),
@@ -9201,7 +9202,7 @@ function XE(e) {
     xe = d ? u > 1 : c < u - 1,
     Se = f && (be || xe);
   return !T || (E && O === void 0)
-    ? (0, Z.jsx)(Rn, {
+    ? (0, Z.jsx)(Fn, {
         capsules_per_row: [1],
         is_trailer_carousel: !0,
         show_auto_advance_bar: he,
@@ -9310,19 +9311,19 @@ function ZE(e) {
     a = V(),
     o = yf(),
     s = Id(o),
-    c = ba(t),
+    c = ir(t),
     { data: l } = Up(c),
     { data: u } = Tp(c),
     { data: d } = yh(c),
     { data: f } = Mp(c),
     { data: p } = Nu(c),
-    m = kp(di(l, n)),
-    h = ba(l?.type == 1 ? l.related_items?.parent_appid : void 0),
+    m = kp(Ra(l, n)),
+    h = ir(l?.type == 1 ? l.related_items?.parent_appid : void 0),
     { data: g } = Up(h),
     { data: _ } = yh(h),
     v = u ? (Fc(u, `main_capsule`) ?? Fc(u, `header`)) : void 0,
     y = u ? Fc(u, `library_capsule`) : void 0,
-    b = Ea(_ ?? d),
+    b = xi(_ ?? d),
     x =
       l && l.type && (l?.type != 1 || g?.related_items?.standalone_demo_appid)
         ? { id: t, type: $h(l.type) }
@@ -9358,7 +9359,7 @@ function ZE(e) {
               ],
             }),
           !i &&
-            (0, Z.jsx)(xr, { classOverride: U(`GquxGAj33Pc-`), id: c, snr: s }),
+            (0, Z.jsx)(bn, { classOverride: U(`GquxGAj33Pc-`), id: c, snr: s }),
         ],
       }),
       (0, Z.jsxs)(`div`, {
@@ -9392,7 +9393,7 @@ function ZE(e) {
                 x &&
                   (0, Z.jsx)(`div`, {
                     className: `JR6bLGVrwSk-`,
-                    children: (0, Z.jsx)(ka, { id: c }),
+                    children: (0, Z.jsx)(oa, { id: c }),
                   }),
               ],
             }),
@@ -9406,7 +9407,7 @@ function ZE(e) {
             className: GE,
             children: [
               S &&
-                (0, Z.jsx)(zi, {
+                (0, Z.jsx)(ci, {
                   id: c,
                   className: U(`SnAO6HGECUQ-`, `HsLNS2ZFh84-`),
                 }),
@@ -9414,7 +9415,7 @@ function ZE(e) {
                 className: UE,
                 children:
                   !i &&
-                  (0, Z.jsx)(lr, {
+                  (0, Z.jsx)(Er, {
                     bSingleLineMode: !1,
                     id: c,
                     bHideReleaseDate: !0,
@@ -9422,7 +9423,7 @@ function ZE(e) {
                   }),
               }),
               !i &&
-                (0, Z.jsx)(xr, {
+                (0, Z.jsx)(bn, {
                   classOverride: U(`_2demPkupCc4-`),
                   id: c,
                   snr: s,
@@ -9531,12 +9532,12 @@ function rD(e) {
 function iD(e) {
   let t = Du(J.LANGUAGE),
     n = Pa(t),
-    r = [...new Set(e.flatMap((e) => ki(e) || []))].join(`,`),
+    r = [...new Set(e.flatMap((e) => Ei(e) || []))].join(`,`),
     i = Y.useMemo(() => (r ? r.split(`,`) : []), [r]),
-    a = Kn({ queries: i.map((e) => Qi(e, t, n)), combine: aD });
+    a = sr({ queries: i.map((e) => $i(e, t, n)), combine: aD });
   return Y.useCallback(
     (e) => {
-      let t = ki(e),
+      let t = Ei(e),
         n = t ? i.indexOf(t) : -1;
       return n >= 0 ? a[n] : void 0;
     },
@@ -10847,7 +10848,7 @@ function tO(e, t) {
 }
 function nO(e, t, n, r) {
   let i = x();
-  return Kr({
+  return Kn({
     queryKey: tO(e, n),
     queryFn: async (r) => ZD(i, e, t, n, r.pageParam),
     enabled: r,
@@ -19665,7 +19666,7 @@ var DP = `q1UYThmqcl0-`,
   NP = `faqs/view/2DA6-9CB3-F84A-643E`;
 function PP(e) {
   let { onClose: t } = e,
-    n = ur(),
+    n = Dr(),
     r = iO(),
     i = Y.useId(),
     a = (n.data?.preferences?.review_score_preference ?? 0) != 1,
@@ -22353,7 +22354,7 @@ function ZL(e) {
     a = V(),
     o = _P(n),
     s =
-      ur().data?.preferences?.review_score_preference ??
+      Dr().data?.preferences?.review_score_preference ??
       t.eUserReviewScorePreference ??
       0;
   return (0, Z.jsxs)(Z.Fragment, {
@@ -22484,7 +22485,7 @@ function oR(e) {
   let { rgLanguagePreferences: t, options: n } = e,
     { appid: r, steamworks_appid: i, summary_options: a } = Y.useContext(oO),
     [o, s] = Y.useState(!1),
-    c = ur(),
+    c = Dr(),
     l = V(),
     u = !l,
     d = gP(r, 0),
@@ -22741,7 +22742,7 @@ function uR(e) {
       }),
       [t, l, s, c, r, i],
     ),
-    d = er(),
+    d = dr(),
     f = Y.useMemo(() => (d.data ?? []).map((e) => Qu(e)), [d.data]);
   return r && !r.bHasAnyReviews
     ? (0, Z.jsx)(oO.Provider, {
@@ -22774,7 +22775,7 @@ function pR(e) {
   let { id: t, classNameCarousel: n, classNameImage: r, bHideArrows: i } = e,
     a = Mc(t),
     o = V(),
-    s = _a(940);
+    s = va(940);
   return a
     ? (0, Z.jsx)(Ec, {
         hideArrows: i || !s,
@@ -22867,7 +22868,7 @@ function CR(e) {
     i = e.bundle_discount_percent || 0,
     a = !!i && (e.discount_percent || 0) > i,
     o = !!i && !a,
-    s = Dr(!!i, a, !0);
+    s = Ya(!!i, a, !0);
   return (0, Z.jsxs)(`span`, {
     className: U({ [bR]: !0, [e.className ?? ``]: !!e.className, [void 0]: t }),
     children: [
@@ -22972,12 +22973,12 @@ function OR(e) {
   return !t || !e.clan_accountid
     ? []
     : e.capsule_image?.from_body
-      ? [yr.ReplacementTokenToClanImageURL(t)]
+      ? [Yi.ReplacementTokenToClanImageURL(t)]
       : t.startsWith(`http`)
         ? [t]
         : [
-            yr.GenerateURLFromHashAndExt(e.clan_accountid, t, Bn.capsule_main),
-            yr.GenerateURLFromHashAndExt(e.clan_accountid, t, Bn.full),
+            Yi.GenerateURLFromHashAndExt(e.clan_accountid, t, Ln.capsule_main),
+            Yi.GenerateURLFromHashAndExt(e.clan_accountid, t, Ln.full),
           ];
 }
 function kR(e) {
@@ -22991,7 +22992,7 @@ function kR(e) {
     },
     l = t.event_name ?? ``,
     u = t.summary ?? ``,
-    d = Ra(t.event_type, t.tags ?? []),
+    d = La(t.event_type, t.tags ?? []),
     f = t.rtime32_start_time ?? 0,
     p = t.subtitle;
   p && (p.length > DR || l.length > DR) && (p = void 0);
@@ -23109,7 +23110,7 @@ function MR(e) {
       bSupportsSticky: u = !1,
     } = e,
     d = V(),
-    f = na(),
+    f = ra(),
     [p, m, h, g] = r(() => [
       t.visibility_state,
       t.jsondata.bSaleEnabled,
@@ -23371,7 +23372,7 @@ function RR(e) {
     : (0, Z.jsx)(zR, { appid: t });
 }
 function zR(e) {
-  return pr(e.appid) === !1
+  return hr(e.appid) === !1
     ? (0, Z.jsxs)(`div`, {
         className: Ks,
         children: [
@@ -23397,7 +23398,7 @@ var BR = h((e) => {
         postbody: o,
         footer: s,
       } = e,
-      c = Pn(t, `background`, n),
+      c = Nn(t, `background`, n),
       { data: l } = dh(t.appid ? { appid: t.appid } : void 0),
       { data: u } = ko(t.clanSteamID.GetAccountID()),
       d = t.BIsImageSafeForAllAges(`background`, n, {
@@ -23707,7 +23708,7 @@ var YR = `data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAFo9M/3AAAA
 function XR(e) {
   let t = lt.GetEditModel();
   (t.setEventType(e.type),
-    t.ClearTags(ta),
+    t.ClearTags(na),
     qR.Get().BHasOptInSpecialEvents() &&
       t.ClearTags(
         qR
@@ -23750,8 +23751,8 @@ function XR(e) {
 function ZR(e, t, n) {
   if (e.GetCategoryAsType() == t) {
     let t = qR.Get().BHasOptInSpecialEvents()
-        ? [...ta, ...qR.Get().GetAllSpecialEventTags()]
-        : ta,
+        ? [...na, ...qR.Get().GetAllSpecialEventTags()]
+        : na,
       r = new Set(n || []);
     return t.every((t) => e.BHasTag(t) == r.has(t));
   }
@@ -24117,7 +24118,7 @@ function tz(e) {
     );
     let r = ii(n.type),
       i = !xn(n.type, n.tags),
-      a = Ai(n.type);
+      a = Di(n.type);
     (i || r || a) &&
       (t.push(
         (0, Z.jsx)(
@@ -26107,7 +26108,7 @@ function fB(e) {
     [o, s] = r(() => [t.GetCategoryAsType(), t.GetAllTags()]),
     c = Zc(),
     l = JR(s),
-    u = Sr(o),
+    u = br(o),
     d = n && n > c ? n : c;
   return (0, Z.jsxs)(`div`, {
     className: a ? nB : ``,
@@ -27683,7 +27684,7 @@ function kB(e) {
       }),
       (0, Z.jsx)(`div`, {
         className: U(Rs, `AppSummaryWidgetCtn`),
-        children: (0, Z.jsx)(Ni, {
+        children: (0, Z.jsx)(ma, {
           id: t,
           type: r,
           bPreferAssetWithoutOverride: !1,
@@ -27735,7 +27736,7 @@ var AB = h(function (e) {
               (0, Z.jsx)(Wz, {
                 summary: r,
                 bIsAllowedInLibrary: n,
-                bEventIsInModerationQueue: wr(t, i),
+                bEventIsInModerationQueue: Cr(t, i),
                 bCompact: !0,
                 bExpanded: !0,
               }),
@@ -27839,10 +27840,10 @@ function NB(e) {
   let { clanSteamID: t } = e,
     n = t.GetAccountID(),
     { data: r } = ko(n),
-    { data: i } = Ur(n);
+    { data: i } = $n(n);
   if (!r) return null;
   let a = i
-    ? jn(i, `developer`)
+    ? Wr(i, `developer`)
     : J.COMMUNITY_BASE_URL +
       (r.vanity_url
         ? `groups/` + r.vanity_url
@@ -27987,7 +27988,7 @@ var LB = Y.lazy(() =>
       } = e,
       l = t.appid,
       u = t.clanSteamID.GetAccountID(),
-      d = na(),
+      d = ra(),
       f = dl(),
       { data: p, isPending: m } = Up(l ? { appid: l } : void 0),
       { data: h, isPending: g } = ko(u);
@@ -28086,7 +28087,7 @@ var LB = Y.lazy(() =>
                         !!(
                           t.jsondata.bSaleEnabled && t.jsondata.sale_vanity_id
                         ) &&
-                          (0, Z.jsx)(Ri, {
+                          (0, Z.jsx)(Pi, {
                             event: t,
                             language: n,
                             strSaleURL: S,
@@ -28372,7 +28373,7 @@ function YB(e, t) {
       return !0;
     if (Sn(e, !0) && Sn(t, !0))
       return !(
-        Nn(e) !== Nn(t) ||
+        Mn(e) !== Mn(t) ||
         (e.smart_section_tag &&
           t.smart_section_tag &&
           e.smart_section_tag !== t.smart_section_tag) ||
@@ -33486,7 +33487,7 @@ function IH(e) {
   if (e?.BHasSaleEnabled()) {
     e.GetSaleSectionCount() > 0 &&
       e.GetSaleSections().forEach((e) => {
-        Oa(e.section_type) &&
+        ka(e.section_type) &&
           !Sn(e) &&
           e.capsules.forEach((e) => {
             e.visibility_index !== void 0 &&
@@ -34136,8 +34137,8 @@ function ZH(e) {
         children: (0, Z.jsxs)(`div`, {
           ref: _,
           className: U({
-            [Tn]: d,
-            [Yi]: !d,
+            [En]: d,
+            [Ji]: !d,
             WideBroadcastCtn: i && !h,
             WideBroadcastNoChatCtn: i && !o,
             SaleBroadcastSection_trgt: !0,
@@ -34678,13 +34679,13 @@ function IU(e) {
   return (0, Z.jsxs)(`div`, {
     className: U({
       [Hn]: !0,
-      [Hi]: Mr(t),
-      [dr]: !0,
+      [Li]: jr(t),
+      [fr]: !0,
       SaleSectionForCustomCSS: !0,
     }),
-    style: Cr(t, n, i),
+    style: xr(t, n, i),
     children: [
-      (0, Z.jsx)(Sa, { ...e }),
+      (0, Z.jsx)(Ca, { ...e }),
       (0, Z.jsx)(`div`, { children: r || R(`#Sale_SectionDisabled`) }),
     ],
   });
@@ -34694,9 +34695,9 @@ function LU(e) {
     i = V();
   return (0, Z.jsxs)(B, {
     className: Hn,
-    style: Cr(t, n, i),
+    style: xr(t, n, i),
     children: [
-      (0, Z.jsx)(Sa, { ...e }),
+      (0, Z.jsx)(Ca, { ...e }),
       (0, Z.jsx)(B, {
         className: An,
         children: r || R(`#SalePage_LoginPrompt`),
@@ -34722,7 +34723,7 @@ function zU(e, t, n, r, i, a, o) {
     (e.hide_section_after_rtime && e.hide_section_after_rtime < s) ||
     (e.show_section_on_gamepadui === `hide-in-gamepadui` && i) ||
     (e.show_section_on_gamepadui === `show-only-in-gamepadui` && !i) ||
-    ya(n, e, a.bPersonalizedAvailable, a.eExplorationMode)
+    ba(n, e, a.bPersonalizedAvailable, a.eExplorationMode)
   ) {
     if (t == 3) {
       let t = R(`#EventEditor_Preview_SectionMarkedHidden`);
@@ -34789,7 +34790,7 @@ function zU(e, t, n, r, i, a, o) {
           })
         : void 0;
     if (e.section_type == `crosspromotesalepage`) {
-      let i = Ui(e),
+      let i = zi(e),
         a;
       if (
         ((a =
@@ -34879,7 +34880,7 @@ function UU(e) {
           ? e
           : Ad.GetLanguageFallback(K.LANGUAGE),
       i = t.localized_background_art[n];
-    i && (c = yr.GenerateURLFromHashAndExt(r.clanSteamID, i));
+    i && (c = Yi.GenerateURLFromHashAndExt(r.clanSteamID, i));
   }
   let l = `linear-gradient(`;
   switch (t.gradient_setting) {
@@ -35012,7 +35013,7 @@ function eW(e) {
     fnSetImageURL: async (e, t, n) => {
       c((e) => {
         let r = { ...e.localized_background_art },
-          i = yr.GetHashAndExt(t);
+          i = Yi.GetHashAndExt(t);
         return (
           i ? (r[Qu(n)] = i) : delete r[Qu(n)],
           { ...e, localized_background_art: r }
@@ -35337,7 +35338,7 @@ var oW = Y.forwardRef(function (e, t) {
     [v, y, b] = Sp(),
     x;
   u?.nUniqueIDNextSaleSection &&
-    (x = Mi(
+    (x = ki(
       2,
       i.GetSaleSectionByID(u?.nUniqueIDNextSaleSection),
       l,
@@ -35347,7 +35348,7 @@ var oW = Y.forwardRef(function (e, t) {
   let S;
   if (u && d?.length > 1) {
     let e = d[d.length - 1];
-    S = Mi(2, i?.GetSaleSectionByID(e), l, s, u.nSaleSectionLastIndex);
+    S = ki(2, i?.GetSaleSectionByID(e), l, s, u.nSaleSectionLastIndex);
   }
   return (0, Z.jsx)(fl, {
     bStartMinimized: !1,
@@ -35388,7 +35389,7 @@ var oW = Y.forwardRef(function (e, t) {
               (0, Z.jsx)(
                 `li`,
                 {
-                  children: Mi(
+                  children: ki(
                     3,
                     i.GetSaleSectionByID(e),
                     l,
@@ -37742,7 +37743,7 @@ function YW(e) {
 }
 var XW = 700;
 function ZW() {
-  return !_a(XW);
+  return !va(XW);
 }
 function QW(e) {
   let { partnerTakeoverData: t } = e,
@@ -37765,7 +37766,7 @@ function QW(e) {
           ? `linear-gradient(to right, rgb(` + o + `) 49%, rgb(` + s + `) 51%)`
           : void 0,
     };
-  return (0, Z.jsxs)(Wn, {
+  return (0, Z.jsxs)(ar, {
     appid: t.takeoverAppID,
     children: [
       (0, Z.jsx)(eG, { partnerTakeoverData: t }),
@@ -38082,14 +38083,14 @@ function kG(e) {
   if (p) {
     let r = Array(f).fill(3);
     return (0, Z.jsxs)(`div`, {
-      className: U(Hn, Hi, dr, `SaleSectionForCustomCSS`),
-      style: Cr(n, t, y),
+      className: U(Hn, Li, fr, `SaleSectionForCustomCSS`),
+      style: xr(n, t, y),
       children: [
         (0, Z.jsx)(`div`, {
-          className: $n,
-          children: (0, Z.jsx)(Sa, { ...e, nHiddenCapsules: _ }),
+          className: Qn,
+          children: (0, Z.jsx)(Ca, { ...e, nHiddenCapsules: _ }),
         }),
-        (0, Z.jsx)(Rn, { capsules_per_row: r }),
+        (0, Z.jsx)(Fn, { capsules_per_row: r }),
       ],
     });
   }
@@ -38114,7 +38115,7 @@ function kG(e) {
       bShowAsCarousel: !0,
       bAutoAdvance: !1,
       bHideIfTooFewItems: !1,
-      ...Bi(t.jsondata),
+      ...Fi(t.jsondata),
     },
     ee = rn(n.unique_id, O, S, C, w, T, E, D, y).content;
   return (0, Z.jsx)(Ou, {
@@ -38123,12 +38124,12 @@ function kG(e) {
       placeholderHeight: 250,
       rootMargin: Gn,
       children: (0, Z.jsxs)(`div`, {
-        className: U(Hn, Hi, dr, `SaleSectionForCustomCSS`),
-        style: Cr(n, t, y),
+        className: U(Hn, Li, fr, `SaleSectionForCustomCSS`),
+        style: xr(n, t, y),
         children: [
           (0, Z.jsx)(`div`, {
-            className: $n,
-            children: (0, Z.jsx)(Sa, { ...e, nHiddenCapsules: _ }),
+            className: Qn,
+            children: (0, Z.jsx)(Ca, { ...e, nHiddenCapsules: _ }),
           }),
           ee,
         ],
@@ -38194,7 +38195,7 @@ function jG(e) {
           children: [
             (0, Z.jsx)(`div`, {
               className: U(widgetstyles.CapsuleDecorators, pG),
-              children: t.has_live_broadcast && (0, Z.jsx)(gr, {}),
+              children: t.has_live_broadcast && (0, Z.jsx)(Ki, {}),
             }),
             t.open_in_new_window
               ? (0, Z.jsx)(kf, {
@@ -38275,24 +38276,24 @@ var NG = (e) => {
       ? null
       : t.discount_min == null || t.discount_min <= 0
         ? (0, Z.jsx)(`div`, {
-            className: U(oi, wn),
+            className: U(Sr, Wi),
             children: (0, Z.jsxs)(`div`, {
-              className: Jr,
+              className: Jn,
               children: [`Up to -`, t.discount_max, `%`],
             }),
           })
         : r
-          ? (0, Z.jsx)(`div`, { className: Ji, children: (0, Z.jsx)(Sf, {}) })
+          ? (0, Z.jsx)(`div`, { className: Tn, children: (0, Z.jsx)(Sf, {}) })
           : (0, Z.jsx)(`div`, {
-              className: U(oi, wn),
+              className: U(Sr, Wi),
               children:
                 t.discount_min === t.discount_max
                   ? (0, Z.jsxs)(`div`, {
-                      className: Jr,
+                      className: Jn,
                       children: [t.discount_min, `%`],
                     })
                   : (0, Z.jsxs)(`div`, {
-                      className: Jr,
+                      className: Jn,
                       children: [t.discount_min, ` - `, t.discount_max, `%`],
                     }),
             })
@@ -38309,37 +38310,37 @@ var NG = (e) => {
         : t.discount_percent != null && t.discount_percent > 0
           ? r
             ? (0, Z.jsxs)(`div`, {
-                className: U(oi, wn),
+                className: U(Sr, Wi),
                 children: [
                   (0, Z.jsx)(`div`, {
-                    className: Ji,
+                    className: Tn,
                     children: (0, Z.jsx)(Sf, {}),
                   }),
                   (0, Z.jsx)(`div`, {
-                    className: Jn,
+                    className: lr,
                     children: (0, Z.jsx)(`div`, {
-                      className: $r,
+                      className: oi,
                       children: t.final_price,
                     }),
                   }),
                 ],
               })
             : (0, Z.jsxs)(`div`, {
-                className: U(oi, wn),
+                className: U(Sr, Wi),
                 children: [
                   (0, Z.jsxs)(`div`, {
-                    className: Jr,
+                    className: Jn,
                     children: [t.discount_percent, `%`],
                   }),
                   (0, Z.jsxs)(`div`, {
-                    className: Jn,
+                    className: lr,
                     children: [
                       (0, Z.jsx)(`div`, {
-                        className: Qn,
+                        className: zr,
                         children: t.orig_price,
                       }),
                       (0, Z.jsx)(`div`, {
-                        className: $r,
+                        className: oi,
                         children: t.final_price,
                       }),
                     ],
@@ -38347,11 +38348,11 @@ var NG = (e) => {
                 ],
               })
           : (0, Z.jsx)(`div`, {
-              className: U(oi),
+              className: U(Sr),
               children: (0, Z.jsx)(`div`, {
-                className: Jn,
+                className: lr,
                 children: (0, Z.jsx)(`div`, {
-                  className: $r,
+                  className: oi,
                   children: t.final_price,
                 }),
               }),
@@ -38372,7 +38373,7 @@ function PG(e) {
       optin_only: d,
     } = e,
     { bLoading: f, spotlights: p, dailyDeals: m } = rG(t, n, r, s, c, l, u, d),
-    h = Nn(a),
+    h = Mn(a),
     { bLoading: g, rgMatchingCapsules: _ } = sG(
       o,
       i,
@@ -38394,21 +38395,21 @@ function PG(e) {
     return (0, Z.jsxs)(`div`, {
       className: U({
         [Hn]: !0,
-        [Hi]: !0,
-        [dr]: !0,
+        [Li]: !0,
+        [fr]: !0,
         SaleSectionForCustomCSS: !0,
         [void 0]: a.background_repeat == `coverBlur`,
       }),
       children: [
         (0, Z.jsx)(`div`, {
           className: U(gm, a.background_repeat == `coverBlur` ? Mm : ``),
-          style: Cr(a, i, b),
+          style: xr(a, i, b),
         }),
         (0, Z.jsx)(`div`, {
-          className: $n,
-          children: (0, Z.jsx)(Sa, { ...e }),
+          className: Qn,
+          children: (0, Z.jsx)(Ca, { ...e }),
         }),
-        (0, Z.jsx)(Rn, { capsules_per_row: [C], is_spotlights: !0 }),
+        (0, Z.jsx)(Fn, { capsules_per_row: [C], is_spotlights: !0 }),
       ],
     });
   if (!v) return null;
@@ -38426,7 +38427,7 @@ function PG(e) {
       bShowAsCarousel: !0,
       bAutoAdvance: !1,
       bHideIfTooFewItems: !0,
-      ...Bi(i.jsondata),
+      ...Fi(i.jsondata),
     },
     te = rn(a.unique_id, ee, w, T, E, 1, D, O, b, !0).content;
   return te == null
@@ -38434,19 +38435,19 @@ function PG(e) {
     : (0, Z.jsxs)(`div`, {
         className: U({
           [Hn]: !0,
-          [Hi]: !0,
-          [dr]: !0,
+          [Li]: !0,
+          [fr]: !0,
           SaleSectionForCustomCSS: !0,
           [void 0]: a.background_repeat == `coverBlur`,
         }),
         children: [
           (0, Z.jsx)(`div`, {
             className: U(gm, a.background_repeat == `coverBlur` ? Mm : ``),
-            style: Cr(a, i, b),
+            style: xr(a, i, b),
           }),
           (0, Z.jsx)(`div`, {
-            className: $n,
-            children: (0, Z.jsx)(Sa, { ...e }),
+            className: Qn,
+            children: (0, Z.jsx)(Ca, { ...e }),
           }),
           te,
         ],
@@ -38567,7 +38568,7 @@ function UG(e, t, n, r) {
         o = {
           nTabUniqueID: void 0,
           contentHub: { type: `greatondeck` },
-          facetFilter: Hx([], wa.k_ESortFacetsByMatchCount, i, !0, void 0, []),
+          facetFilter: Hx([], Ta.k_ESortFacetsByMatchCount, i, !0, void 0, []),
         };
       HW.Get()
         .GetSaleGamesByFlavor(!1, null, e, o, t, n, r)
@@ -38649,7 +38650,7 @@ function rK(e) {
     n = (0, Y.useMemo)(() => ({ appid: t }), [t]),
     { data: r } = Tp(n),
     { data: i } = Up(n);
-  return (0, Z.jsxs)(Wr, {
+  return (0, Z.jsxs)(Wn, {
     id: n,
     bHidePrice: !0,
     eHardwareCompatibilityDisplay: 1,
@@ -38660,7 +38661,7 @@ function rK(e) {
         src: r ? Fc(r, `library_capsule`) : void 0,
         alt: i ? i.name : void 0,
       }),
-      (0, Z.jsx)(oa, { bAllowOutsideOfDeck: !0, id: e, className: XG }),
+      (0, Z.jsx)(Sa, { bAllowOutsideOfDeck: !0, id: e, className: XG }),
     ],
   });
 }
@@ -38789,7 +38790,7 @@ var oK = class e {
           i,
           (this.m_mapSkippedAppCount.get(i) || 0) + 1,
         ));
-      let s = vh.Init(kn);
+      let s = vh.Init(Hr);
       if (
         (s.Body().set_appid(e),
         s.Body().set_queue_type(t),
@@ -38802,7 +38803,7 @@ var oK = class e {
         return;
       }
       let c = (
-        await Zn.SkipDiscoveryQueueItem(this.m_transport, s)
+        await Lr.SkipDiscoveryQueueItem(this.m_transport, s)
       ).GetEResult();
       c != 1 && c != 29
         ? (console.warn(`Error`, c, `failed to skip appid `, e),
@@ -38822,7 +38823,7 @@ var oK = class e {
   }
   async LoadSkippedApps(e, t) {
     aK(e, t);
-    let n = vh.Init(Or);
+    let n = vh.Init(Za);
     if (
       (n.Body().set_steamid(j.steamid),
       n.Body().set_queue_type(e),
@@ -38838,7 +38839,7 @@ var oK = class e {
         ),
         []
       );
-    let r = await Zn.GetDiscoveryQueueSkippedApps(this.m_transport, n);
+    let r = await Lr.GetDiscoveryQueueSkippedApps(this.m_transport, n);
     return r.GetEResult() === 1
       ? r.Body().appids() || []
       : (console.warn(
@@ -38947,7 +38948,7 @@ function dK(e) {
       ? (0, Z.jsx)(B, {
           className: iK,
           focusable: !0,
-          children: (0, Z.jsx)(Rn, {
+          children: (0, Z.jsx)(Fn, {
             capsules_per_row: [1],
             is_trailer_carousel: !0,
           }),
@@ -39157,7 +39158,7 @@ function OK(e) {
 var kK = Y.Fragment;
 function AK(e) {
   let { section: t } = e,
-    n = na();
+    n = ra();
   return (0, Z.jsxs)(OK, {
     children: [
       (0, Z.jsx)(Y.Suspense, {
@@ -39193,7 +39194,7 @@ var MK = `CvssOw9Img0-`,
   JK = `_5Sv-g-aaWp4-`;
 function YK(e) {
   let { section: t, event: n } = e,
-    r = na();
+    r = ra();
   return dd() ||
     n.BHasTag(`contenthub`) ||
     (!r &&
@@ -39265,7 +39266,7 @@ var XK = h((e) => {
         : (0, Z.jsx)(Ou, {
             feature: `salecuratorrec`,
             children: (0, Z.jsx)(Ec, {
-              ...Bi(n.jsondata),
+              ...Fi(n.jsondata),
               hideArrows: !Ir(),
               visibleElements: 1,
               useTestScrollbar: !0,
@@ -39274,7 +39275,7 @@ var XK = h((e) => {
                 `SaleSectionCarousel`,
                 `SaleSectionCarouselPadding`,
                 Hn,
-                Hi,
+                Li,
               ),
               padded: !0,
               screenIsWide: Ir(),
@@ -39450,10 +39451,10 @@ function oq(e) {
       nShowAdditionalRows: 0,
       bInGamepadUI: o,
       activeTab: n,
-      bShowAsCarousel: Mr(r),
+      bShowAsCarousel: jr(r),
       bAutoAdvance: r.carousel_auto_advance,
       bHideIfTooFewItems: r.hide_section_if_too_few_items,
-      ...Bi(t.jsondata),
+      ...Fi(t.jsondata),
     },
     { content: c, bAdditionalContent: l } = te(s);
   return (0, Z.jsx)(Ou, {
@@ -39462,15 +39463,15 @@ function oq(e) {
     children: (0, Z.jsxs)(ui, {
       placeholderHeight: 250,
       rootMargin: Gn,
-      className: U(Hn, Mr(r) && `_1z-QD5sz6XA-`, dr, `SaleSectionForCustomCSS`),
-      style: Cr(r, t, o),
+      className: U(Hn, jr(r) && `_1z-QD5sz6XA-`, fr, `SaleSectionForCustomCSS`),
+      style: xr(r, t, o),
       children: [
         (0, Z.jsx)(`div`, {
-          className: U($n, void 0),
-          children: (0, Z.jsx)(Sa, { ...e, nHiddenCapsules: 0 }),
+          className: U(Qn, void 0),
+          children: (0, Z.jsx)(Ca, { ...e, nHiddenCapsules: 0 }),
         }),
         c,
-        (0, Z.jsx)(ja, { section: r }),
+        (0, Z.jsx)(Ma, { section: r }),
       ],
     }),
   });
@@ -39559,10 +39560,10 @@ function cq(e) {
 }
 function lq(e, t) {
   let { section: n, language: r } = t,
-    i = ra(),
+    i = Vi(),
     a = n.events?.length || 0,
     [o, s, c, l] = [
-      !!Nn(n),
+      !!Mn(n),
       n.section_type,
       n.click_opens_event_directly,
       n.hide_prices,
@@ -39580,7 +39581,7 @@ function lq(e, t) {
           ? e.jsondata.localized_store_app_spotlight_mobile
           : e.jsondata.localized_store_app_spotlight) || [],
       a = (r < t.length && t[r]) || t[0] || ``,
-      o = yr.GenerateURLFromHashAndExt(e.clanSteamID, a);
+      o = Yi.GenerateURLFromHashAndExt(e.clanSteamID, a);
     return (0, Z.jsxs)(
       B,
       {
@@ -39721,10 +39722,10 @@ function bq(e) {
       nShowAdditionalRows: 0,
       bInGamepadUI: o,
       activeTab: n,
-      bShowAsCarousel: Mr(r),
+      bShowAsCarousel: jr(r),
       bAutoAdvance: r.carousel_auto_advance,
       bHideIfTooFewItems: r.hide_section_if_too_few_items,
-      ...Bi(t.jsondata),
+      ...Fi(t.jsondata),
     },
     { content: c, bAdditionalContent: l } = te(s);
   return (0, Z.jsx)(Ou, {
@@ -39733,15 +39734,15 @@ function bq(e) {
     children: (0, Z.jsxs)(ui, {
       placeholderHeight: 250,
       rootMargin: Gn,
-      className: U(Hn, Mr(r) && `_1z-QD5sz6XA-`, dr, `SaleSectionForCustomCSS`),
-      style: Cr(r, t, o),
+      className: U(Hn, jr(r) && `_1z-QD5sz6XA-`, fr, `SaleSectionForCustomCSS`),
+      style: xr(r, t, o),
       children: [
         (0, Z.jsx)(`div`, {
-          className: $n,
-          children: (0, Z.jsx)(Sa, { ...e, nHiddenCapsules: 0 }),
+          className: Qn,
+          children: (0, Z.jsx)(Ca, { ...e, nHiddenCapsules: 0 }),
         }),
         c,
-        (0, Z.jsx)(ja, { section: r }),
+        (0, Z.jsx)(Ma, { section: r }),
       ],
     }),
   });
@@ -39759,7 +39760,7 @@ function xq(e) {
   if (!a) return null;
   let l = nd.GetWithFallback(t.localized_itemdef_capsule, n),
     u;
-  l?.length && (u = yr.GenerateURLFromHashAndExt(r, l));
+  l?.length && (u = Yi.GenerateURLFromHashAndExt(r, l));
   let d = Jf(K.STORE_BASE_URL + `buyitem/${a.nAppID}/${a.nItemDefID}/${o}`, c);
   return (0, Z.jsxs)(`div`, {
     className: U(vq, `ItemDefCtn`),
@@ -40100,7 +40101,7 @@ function fJ(e, t) {
 function pJ(e) {
   let { eStoreDiscoveryQueueType: t, strQueueDescriptionOverride: n, ...r } = e,
     { showDiscoveryQueue: i, bQueueVisible: a } = lJ(t, r),
-    o = ur(),
+    o = Dr(),
     [s, c] = fJ(t, r.storePageFilter),
     l = a || !!o.data?.preferences?.disable_animated_marketing,
     u = Y.useCallback(() => {
@@ -40309,8 +40310,8 @@ function wJ(e) {
   return (0, Z.jsxs)(ui, {
     placeholderHeight: `100vh`,
     rootMargin: Gn,
-    className: U(Hn, dr, `DiscoveryQueueCSS`),
-    style: Cr(n, t, a),
+    className: U(Hn, fr, `DiscoveryQueueCSS`),
+    style: xr(n, t, a),
     children: [
       !!d &&
         (0, Z.jsx)(`div`, {
@@ -40342,7 +40343,7 @@ function EJ(e) {
   let { event: t, section: n, language: r } = e,
     i = V(),
     a = !!n?.badge_progress?.granted_by_discovery_queue;
-  return (ra() && a) || !TJ(n)
+  return (Vi() && a) || !TJ(n)
     ? null
     : (0, Z.jsx)(Ou, {
         feature: `badgeprogress`,
@@ -40351,13 +40352,13 @@ function EJ(e) {
           rootMargin: Gn,
           className: U({
             [Hn]: !0,
-            [dr]: !0,
+            [fr]: !0,
             BadgeProgressCSS: !0,
             [Mq]: a && j.logged_in,
           }),
-          style: Cr(n, t, i),
+          style: xr(n, t, i),
           children: [
-            (0, Z.jsx)(Sa, { section: n, event: t, language: r }),
+            (0, Z.jsx)(Ca, { section: n, event: t, language: r }),
             j.logged_in
               ? (0, Z.jsx)(jJ, { event: t, section: n, language: r })
               : (0, Z.jsx)(DJ, { event: t, section: n, language: r }),
@@ -40368,7 +40369,7 @@ function EJ(e) {
 function DJ(e) {
   let { event: t, section: n, language: r } = e,
     { badge_progress: i } = n,
-    a = na();
+    a = ra();
   if (i.levels?.length < 2 && a)
     return (0, Z.jsx)(`div`, {
       children: `Warning: Badge widget error, we require at least two badge levels`,
@@ -40420,7 +40421,7 @@ function DJ(e) {
   });
 }
 function OJ() {
-  let { elDialogElement: e, fnShowLogonDialog: t } = ir();
+  let { elDialogElement: e, fnShowLogonDialog: t } = rr();
   return (0, Z.jsxs)(Z.Fragment, {
     children: [
       cu(
@@ -40441,7 +40442,7 @@ function kJ(e) {
       nCurrentBadgeLevel: o,
     } = e,
     { badge_progress: s } = i,
-    c = na(),
+    c = ra(),
     l = Ad.GetELanguageFallback(a),
     u = s.localized_name
       ? s.localized_name[a] || s.localized_name[l] || ``
@@ -40522,7 +40523,7 @@ function AJ(e) {
       nCurrentBadgeLevel: a,
     } = e,
     { badge_progress: o } = r,
-    s = na(),
+    s = ra(),
     c = Ad.GetELanguageFallback(i),
     l = o.localized_name
       ? o.localized_name[i] || o.localized_name[c] || ``
@@ -40617,7 +40618,7 @@ function PJ(e) {
     o = V(),
     s = Cg(),
     c = wg(),
-    l = na(),
+    l = ra(),
     u = n.localized_description?.length
       ? n.localized_description[i] || n.localized_description[a] || ``
       : void 0,
@@ -40641,10 +40642,10 @@ function PJ(e) {
     children: (0, Z.jsxs)(ui, {
       placeholderHeight: `100vh`,
       rootMargin: Gn,
-      className: U(Hn, dr, `SaleQuestCSS`),
-      style: Cr(n, t, o),
+      className: U(Hn, fr, `SaleQuestCSS`),
+      style: xr(n, t, o),
       children: [
-        (0, Z.jsx)(Sa, { section: n, event: t, language: i }),
+        (0, Z.jsx)(Ca, { section: n, event: t, language: i }),
         !!u &&
           (0, Z.jsx)(`div`, {
             className: `_1kz-mpX18cQ-`,
@@ -40729,7 +40730,7 @@ function VJ(e) {
 }
 function HJ(e) {
   let { event: t, section: n, language: i } = e,
-    a = na(),
+    a = ra(),
     o = Ad.GetELanguageFallback(i),
     s = V(),
     [c, l, u, d] = r(() => [
@@ -40807,7 +40808,7 @@ function HJ(e) {
       (O ? h < n.quiz.questions.length : h + 1 < n.quiz.questions.length),
     ie = n.quiz?.last_revealed_footer_img_url,
     ae = (0, Y.useMemo)(() => {
-      if (re && ie) return ed(yr.ReplacementTokenToClanImageURL(ie));
+      if (re && ie) return ed(Yi.ReplacementTokenToClanImageURL(ie));
     }, [re, ie]),
     oe = !!O && ((!!n.quiz?.questions && h >= n.quiz.questions.length) || ne),
     se = oe || ne;
@@ -40816,10 +40817,10 @@ function HJ(e) {
     children: (0, Z.jsxs)(ui, {
       placeholderHeight: `100vh`,
       rootMargin: Gn,
-      className: U(Hn, dr, `SaleQuizCSS`),
-      style: Cr(n, t, s),
+      className: U(Hn, fr, `SaleQuizCSS`),
+      style: xr(n, t, s),
       children: [
-        (0, Z.jsx)(Sa, { section: n, event: t, language: i }),
+        (0, Z.jsx)(Ca, { section: n, event: t, language: i }),
         !!D &&
           (0, Z.jsx)(`div`, {
             className: `_0wREmw425Nc-`,
@@ -41277,7 +41278,7 @@ function tY(e) {
       n.rewards?.reward_items ?? eY,
       n.rewards?.only_show_gratned_items,
     ]),
-    d = na();
+    d = ra();
   $J(l);
   let f = (0, Y.useMemo)(() => {
     let e = [],
@@ -41318,10 +41319,10 @@ function tY(e) {
         children: (0, Z.jsxs)(ui, {
           placeholderHeight: `100vh`,
           rootMargin: Gn,
-          className: U(Hn, dr, `SaleRewardShelfCSS`),
-          style: Cr(n, t, c),
+          className: U(Hn, fr, `SaleRewardShelfCSS`),
+          style: xr(n, t, c),
           children: [
-            (0, Z.jsx)(Sa, { section: n, event: t, language: i }),
+            (0, Z.jsx)(Ca, { section: n, event: t, language: i }),
             (0, Z.jsx)(`div`, { className: YJ, children: f }),
           ],
         }),
@@ -42221,11 +42222,11 @@ async function VY(e, t, n) {
 async function HY(e) {
   try {
     return await Xf.fetchQuery(
-      bi(
+      vi(
         TY(),
         { country: K.COUNTRY, language: K.LANGUAGE },
         j.accountid,
-        $i(e),
+        ta(e),
       ),
     );
   } catch (e) {
@@ -42284,7 +42285,7 @@ function GY(e, t) {
   return e ? t.filter((t) => e.ShouldShowOnTab(t)) : t;
 }
 async function KY(e, t, n, r, i, a, o, s, c, l, u = 0) {
-  let d = Nn(i),
+  let d = Mn(i),
     {
       smart_section_max_apps: f,
       smart_section_tag: p,
@@ -42406,11 +42407,11 @@ async function KY(e, t, n, r, i, a, o, s, c, l, u = 0) {
   if (ne(d))
     try {
       let e = [],
-        a = ha(i),
+        a = _a(i),
         l =
           a === void 0
             ? void 0
-            : fi(r.GetSaleSectionByID(i.unique_id) ?? i).findIndex(
+            : di(r.GetSaleSectionByID(i.unique_id) ?? i).findIndex(
                 (e) => e.featured_app_tagid === a,
               ),
         f = {
@@ -42421,7 +42422,7 @@ async function KY(e, t, n, r, i, a, o, s, c, l, u = 0) {
           contentHub: r.GetContentHub(),
           bContentHubDiscountedOnly: r.BContentHubDiscountedOnly(),
           bPrioritizeDiscounts: s,
-          nSectionUniqueID: Oa(i.section_type) ? i.unique_id : void 0,
+          nSectionUniqueID: ka(i.section_type) ? i.unique_id : void 0,
           bRequestFacetCounts: i.enable_faceted_browsing,
           eControllerCategory: c,
           salePageOptInIDOverride: a,
@@ -42488,7 +42489,7 @@ async function KY(e, t, n, r, i, a, o, s, c, l, u = 0) {
     };
   }
   if (j.logged_in && d == `personalized_carousel`) {
-    let e = Ca(r, i, await EY(r));
+    let e = wa(r, i, await EY(r));
     if (n && n.BIsTabFilteringEnabled()) {
       let t =
         e?.rgCapsules?.filter((e) => e.type == `game`).map((e) => e.id) || [];
@@ -42600,7 +42601,7 @@ function qY(e, t) {
 }
 async function JY(e, t, n, r, i, a, o, s, c, l, u = 0, d, f, p, m) {
   let h = iU(t, n, r, f);
-  if (Oa(h.section_type) && Nn(h) != `sale_tabhub`)
+  if (ka(h.section_type) && Mn(h) != `sale_tabhub`)
     return await YY(e, t, h, r, i, a, o, s, c, l, u, d, f, p, m);
   if (ZY(h)) return { rgEventSummaries: await QY(e, t, h, r, f, i) };
   if (h.section_type === `events` || h.section_type == `sale_events`)
@@ -42608,7 +42609,7 @@ async function JY(e, t, n, r, i, a, o, s, c, l, u = 0, d, f, p, m) {
   if (
     h.section_type === `links` ||
     h.section_type === `title_image` ||
-    Nn(h) === `sale_tabhub`
+    Mn(h) === `sale_tabhub`
   )
     return h.section_type === `title_image` &&
       h.title_image_selected === `title`
@@ -42687,7 +42688,7 @@ async function YY(e, t, n, r, i, a, o, s, c, l, u = 0, d, f, p, m, h) {
   {
     let e = _.length,
       r = b > 0 || no(t, n);
-    if (!Mr(n) && r) {
+    if (!jr(n) && r) {
       let t = dU(n, b, l) + 20;
       e > t + 4 && ((e = t), (S = !0));
     }
@@ -42756,7 +42757,7 @@ async function YY(e, t, n, r, i, a, o, s, c, l, u = 0, d, f, p, m, h) {
     e > 0 && e < T.length && (T = T.slice(0, e));
   }
   n.dynamic_reveal &&
-    !Nn(n) &&
+    !Mn(n) &&
     (oY.Get().AddSaleCapsules(n.unique_id, n.capsules),
     oY.Get().IncrementalSectionNeedingReveal(t.clanSteamID, t.GID, r));
   let O = T.length <= x && v;
@@ -42768,7 +42769,7 @@ async function YY(e, t, n, r, i, a, o, s, c, l, u = 0, d, f, p, m, h) {
   };
 }
 async function XY(e, t, n, r) {
-  let i = Nn(t),
+  let i = Mn(t),
     a = [];
   return (
     i === `recent_events`
@@ -42794,7 +42795,7 @@ function ZY(e) {
     e.dynamic_reveal
   )
     return !1;
-  let t = Nn(e);
+  let t = Mn(e);
   return (
     t === `recent_events` ||
     t === `recent_tagged_events` ||
@@ -42871,7 +42872,7 @@ async function $Y(e, t, n, r, i) {
   }
   return (
     t.dynamic_reveal &&
-      (!Nn(t) || Nn(t) === `recent_tagged_events`) &&
+      (!Mn(t) || Mn(t) === `recent_tagged_events`) &&
       (oY.Get().AddEvents(t.unique_id, o),
       oY.Get().IncrementalSectionNeedingReveal(e.clanSteamID, e.GID, n)),
     s
@@ -42880,7 +42881,7 @@ async function $Y(e, t, n, r, i) {
 async function eX(e, t, n, r, i) {
   let a = t.links;
   return (
-    Nn(t) === `sale_tabhub` &&
+    Mn(t) === `sale_tabhub` &&
       ((a = (await HW.Get().GetSaleTags()).map((e) => ({
         url: e.url,
         localized_link_capsule: void 0,
@@ -42918,7 +42919,7 @@ async function iX(e, t, n, r, i) {
   for (let n of e.GetSaleSectionsByType(`events`)) {
     if (n.unique_id === t.unique_id) break;
     if (Sn(t)) {
-      if (Nn(n) === `recent_tagged_events`) {
+      if (Mn(n) === `recent_tagged_events`) {
         if (n.recent_tagged_events_source === `wishlist`)
           a = a.filter((e) => !k.Get().BIsGameWishlisted(e.appid));
         else if (n.recent_tagged_events_source === `library`)
@@ -42987,13 +42988,13 @@ function sX(e) {
     [E, D] = (0, Y.useState)([]),
     [O, ee] = (0, Y.useState)([]),
     [ne, re] = oX(t, e.section, r),
-    { nMaxCapsulesPerRow: ie, bScreenIsWide: ae } = rr(e.section.section_type),
-    oe = na(),
+    { nMaxCapsulesPerRow: ie, bScreenIsWide: ae } = nr(e.section.section_type),
+    oe = ra(),
     se = x(),
     [ce] = Bc(Xn, void 0),
     le = DY(
       t,
-      Oa(e.section.section_type) && Nn(e.section) === `personalized_carousel`,
+      ka(e.section.section_type) && Mn(e.section) === `personalized_carousel`,
     );
   ((0, Y.useEffect)(() => {
     let r = new AbortController();
@@ -43081,7 +43082,7 @@ function sX(e) {
   if (!l)
     he = me.enable_faceted_browsing
       ? (0, Z.jsx)(`div`, { className: sY, children: (0, Z.jsx)(Oo, {}) })
-      : (0, Z.jsx)(Rn, { capsules_per_row: nt(e.section, c) });
+      : (0, Z.jsx)(Fn, { capsules_per_row: nt(e.section, c) });
   else {
     let e = Zx({
         saleEvent: t,
@@ -43172,14 +43173,14 @@ function cX(e) {
   let { section: t, nMaxCapsulesPerRow: n, bInGamepadUI: r } = e;
   return t.enable_faceted_browsing
     ? (0, Z.jsx)(`div`, {
-        className: cr,
+        className: ur,
         children: R(`#FacetedBrowse_NoMatches`),
       })
     : (0, Z.jsxs)(`div`, {
         className: Ka,
         children: [
           (0, Z.jsx)(`div`, {
-            className: cr,
+            className: ur,
             children: R(Sn(t) ? `#Sale_SmartPlaceHolder` : `#Sale_PlaceHolder`),
           }),
           (0, Z.jsx)(ht, {
@@ -43193,10 +43194,10 @@ function cX(e) {
 function lX(e) {
   let { section: t, event: n, language: r, ePreviewMode: i } = e,
     a = JSON.stringify(t),
-    o = Y.useMemo(() => Ui(JSON.parse(a)), [a]);
-  if (uX(Li(t))) return (0, Z.jsx)(Rn, { capsules_per_row: [3] });
+    o = Y.useMemo(() => zi(JSON.parse(a)), [a]);
+  if (uX(Ni(t))) return (0, Z.jsx)(Fn, { capsules_per_row: [3] });
   let s = o.flatMap((t, a) => {
-    let o = ki(t),
+    let o = Ei(t),
       s = o ? Xi.GetClanEventModel(o) : void 0,
       c = ia(t, s);
     if (c) {
@@ -43253,7 +43254,7 @@ function yX(e) {
     [p, m] = (0, Y.useState)([]),
     [h, g] = (0, Y.useState)(!1),
     [_, v] = (0, Y.useState)(e.section.calendar_section_data?.day_count ?? 7),
-    y = na(),
+    y = ra(),
     b = V(),
     S = x(),
     { feature: C, depth: w } = nS(e.section, t, r?.GetActiveTabSNRPostFix()),
@@ -43338,9 +43339,9 @@ function yX(e) {
             className: Hn,
             children: [
               (0, Z.jsxs)(`div`, {
-                className: $n,
+                className: Qn,
                 children: [
-                  (0, Z.jsx)(Sa, {
+                  (0, Z.jsx)(Ca, {
                     section: e.section,
                     event: e.event,
                     language: e.language,
@@ -43348,7 +43349,7 @@ function yX(e) {
                     subtitle: R(`#SaleSectionCalendar_Upcoming_Sub`),
                   }),
                   (0, Z.jsx)(`div`, {
-                    className: Pr,
+                    className: Nr,
                     children: (0, Z.jsx)(Hm, {
                       onClick: (e) => lh(e, T),
                       children: R(`#SaleSectionCalendar_SeeFull`),
@@ -43388,7 +43389,7 @@ function yX(e) {
           children: (0, Z.jsxs)(`div`, {
             className: Hn,
             children: [
-              (0, Z.jsx)(Sa, {
+              (0, Z.jsx)(Ca, {
                 section: e.section,
                 event: e.event,
                 language: e.language,
@@ -43841,7 +43842,7 @@ var CX = new cd(`SalePage`),
   kX = new cd(`SaleItemBrowser`),
   AX = 12,
   jX = class extends Y.Component {
-    static contextType = Di;
+    static contextType = Ti;
     state = {
       currentFlavor: this.GetDefaultTab(),
       bInitialLoadComplete: !1,
@@ -43853,7 +43854,7 @@ var CX = new cd(`SalePage`),
       nHiddenCapsules: 0,
       strSearchQuery: ``,
       strRawSearch: ``,
-      bIsNarrowScreen: ra(),
+      bIsNarrowScreen: Vi(),
       results: null,
     };
     m_timerForChange = new Mu();
@@ -44188,7 +44189,7 @@ var CX = new cd(`SalePage`),
           }));
     }
     OnResize() {
-      this.setState({ bIsNarrowScreen: ra() });
+      this.setState({ bIsNarrowScreen: Vi() });
     }
     BDisplayStyleIsCompact(e) {
       return !e || e == `compactlist`;
@@ -44258,7 +44259,7 @@ var CX = new cd(`SalePage`),
               className: U(`WG2aFl-nbr4-`, !o && `U6B0VUcMFtQ-`),
               children:
                 !o || u
-                  ? (0, Z.jsx)(Rn, {
+                  ? (0, Z.jsx)(Fn, {
                       capsules_per_row: [AX],
                       is_item_browser: !0,
                     })
@@ -44291,7 +44292,7 @@ var CX = new cd(`SalePage`),
                 facetFilterState: Hx(
                   e ?? [],
                   this.props.section.facet_sort_order ||
-                    wa.k_ESortFacetsByMatchCount,
+                    Ta.k_ESortFacetsByMatchCount,
                   this.props.language,
                   no(this.props.event, this.props.section),
                   ao(),
@@ -44308,8 +44309,8 @@ var CX = new cd(`SalePage`),
       return (0, Z.jsxs)(Z.Fragment, {
         children: [
           (0, Z.jsx)(`div`, {
-            className: $n,
-            children: (0, Z.jsx)(Sa, { ...this.props, nHiddenCapsules: f }),
+            className: Qn,
+            children: (0, Z.jsx)(Ca, { ...this.props, nHiddenCapsules: f }),
           }),
           (0, Z.jsxs)(`div`, {
             className: GS,
@@ -44398,7 +44399,7 @@ function NX(e) {
       activeTab: s,
       compactDisplay: c,
     } = e,
-    l = ra();
+    l = Vi();
   return (0, Z.jsxs)(Ou, {
     feature: a,
     depth: o,
@@ -44514,8 +44515,8 @@ var IX = h((e) => {
     placeholderHeight: `100vh`,
     rootMargin: Gn,
     mode: `JustLoad`,
-    className: U(Hn, dr, `SaleSectionForCustomCSS`),
-    style: Cr(t, n, i),
+    className: U(Hn, fr, `SaleSectionForCustomCSS`),
+    style: xr(t, n, i),
     children: (0, Z.jsx)(
       jX,
       {
@@ -44533,9 +44534,9 @@ function LX(e) {
   let { section: t, event: n } = e,
     r = V();
   return (0, Z.jsxs)(`div`, {
-    style: Cr(t, n, r),
+    style: xr(t, n, r),
     children: [
-      (0, Z.jsx)(Sa, { ...e }),
+      (0, Z.jsx)(Ca, { ...e }),
       (0, Z.jsx)(`div`, { children: (0, Z.jsx)(RX, { ...e }) }),
     ],
   });
@@ -44543,17 +44544,17 @@ function LX(e) {
 function RX(e) {
   let { event: t, language: n, tab: i, showReferences: a } = e,
     [o, s, c] = r(() => [t.GetSaleSections(), t.clanSteamID, i.unique_id]),
-    l = ma().eLocation,
+    l = ha().eLocation,
     u = DY(t, !!bx(t)),
     d = Y.useCallback(
       (e) => {
         let r = ``;
         for (let i of o)
-          Oa(i.section_type) &&
+          ka(i.section_type) &&
             i.capsules &&
             jt(c, i) &&
             i.capsules.find((t) => t.type === e.type && t.id === e.id) &&
-            (r && (r += `; `), (r += mi(i, t, n, s.GetAccountID(), l, !0, u)));
+            (r && (r += `; `), (r += fi(i, t, n, s.GetAccountID(), l, !0, u)));
         return r;
       },
       [t, o, s, n, c, l, u],
@@ -44642,7 +44643,7 @@ function WX(e) {
       onTabSelected: a,
       tagSelection: o,
     } = e,
-    s = na(),
+    s = ra(),
     [c, l] = Rr(),
     u = VX(Le(t, r), s, c, l),
     d = HX(s),
@@ -44695,8 +44696,8 @@ var GX = (e) => {
     );
   });
   return (0, Z.jsxs)(`div`, {
-    style: Cr(t, i, c),
-    children: [(0, Z.jsx)(Sa, { ...e }), (0, Z.jsx)(`div`, { children: f })],
+    style: xr(t, i, c),
+    children: [(0, Z.jsx)(Ca, { ...e }), (0, Z.jsx)(`div`, { children: f })],
   });
 };
 function KX(e) {
@@ -44707,7 +44708,7 @@ function KX(e) {
       activeTab: i,
       setTabUniqueIDQueryParam: a,
     } = e,
-    o = na(),
+    o = ra(),
     s = Y.useRef(null),
     c = Y.useCallback(
       (e) => {
@@ -44735,7 +44736,7 @@ function KX(e) {
             ) && (r = R(`#Sale_Section_TabsUnnamed`)),
         r
           ? o
-            ? (0, Z.jsx)(`div`, { className: cr, children: r })
+            ? (0, Z.jsx)(`div`, { className: ur, children: r })
             : null
           : (0, Z.jsxs)(Z.Fragment, {
               children: [
@@ -44782,12 +44783,12 @@ function qX(e, t, n, i) {
 function JX(e) {
   let { section: t, event: n, language: r } = e,
     i = V(),
-    a = na();
+    a = ra();
   return (0, Z.jsxs)(`div`, {
-    className: U(Hn, dr, `SaleSectionForCustomCSS`),
-    style: Cr(t, n, i),
+    className: U(Hn, fr, `SaleSectionForCustomCSS`),
+    style: xr(t, n, i),
     children: [
-      (0, Z.jsx)(Sa, { ...e }),
+      (0, Z.jsx)(Ca, { ...e }),
       (0, Z.jsx)(`div`, {
         className: U(Pf, `SaleTextCtn`),
         children: (0, Z.jsx)(oc, {
@@ -44817,7 +44818,7 @@ function XX(e) {
 function ZX(e) {
   let { event: t, section: n, language: r } = e,
     i = V(),
-    a = na(),
+    a = ra(),
     o = n.social_share;
   if (!o) return null;
   let s;
@@ -44854,8 +44855,8 @@ function ZX(e) {
     children: (0, Z.jsx)(ui, {
       placeholderHeight: `100vh`,
       rootMargin: Gn,
-      className: U(Hn, dr),
-      style: Cr(n, t, i),
+      className: U(Hn, fr),
+      style: xr(n, t, i),
       children: s,
     }),
   });
@@ -44902,7 +44903,7 @@ function QX(e) {
                 children: (0, Z.jsx)(kf, {
                   bDisableContextMenu: !0,
                   href: rZ(e.label, n.door),
-                  className: U(Er, `SocialShareButton`),
+                  className: U(Tr, `SocialShareButton`),
                   children: (0, Z.jsx)(`img`, {
                     className: hp,
                     src: $X(e.label),
@@ -44920,9 +44921,9 @@ function QX(e) {
 }
 function $X(e) {
   switch (e) {
-    case Pi.Facebook:
+    case Ai.Facebook:
       return kh;
-    case Pi.Twitter:
+    case Ai.Twitter:
       return Ah;
     default:
       return ``;
@@ -44930,9 +44931,9 @@ function $X(e) {
 }
 function eZ(e) {
   switch (e) {
-    case Pi.Facebook:
+    case Ai.Facebook:
       return `#EventDisplay_Share_OnFaceBook`;
-    case Pi.Twitter:
+    case Ai.Twitter:
       return `#EventDisplay_Share_OnTwitter`;
     default:
       return ``;
@@ -44944,9 +44945,9 @@ function rZ(e, t) {
   let n = `${window.location}${window.location.search ? `&` : `?`}shareOption=${t}`,
     r = new URLSearchParams({});
   switch (e) {
-    case Pi.Facebook:
+    case Ai.Facebook:
       return (r.append(`u`, n), `${nZ}${r.toString()}`);
-    case Pi.Twitter:
+    case Ai.Twitter:
       return (
         r.append(`url`, n),
         r.append(`via`, `steam`),
@@ -44990,7 +44991,7 @@ var aZ = class e {
         let n = Du(K.LANGUAGE),
           r = nd.GetWithFallback(t.localized_track_image, n),
           i = this.m_mapAnnounceGIDToSaleClanID.get(e.AnnouncementGID);
-        return yr.GenerateURLFromHashAndExtAndLang(i, r, null, n);
+        return Yi.GenerateURLFromHashAndExtAndLang(i, r, null, n);
       }
     }
     BHasTracks() {
@@ -45222,7 +45223,7 @@ var tQ = h((e) => {
         u &&
           (0, Z.jsx)(`div`, {
             className: `HNh8J9PqPQs-`,
-            children: (0, Z.jsx)(gr, {}),
+            children: (0, Z.jsx)(Ki, {}),
           }),
         !u &&
           (0, Z.jsx)(`div`, {
@@ -45350,7 +45351,7 @@ var tQ = h((e) => {
   iQ = h((e) => {
     let t = e.presenters.map((t) =>
       (0, Z.jsx)(
-        vi,
+        gi,
         {
           name: t.name,
           title: t.title,
@@ -45400,7 +45401,7 @@ var cQ = class extends Y.Component {
   static {
     aQ = this;
   }
-  static contextType = Di;
+  static contextType = Ti;
   state = { bLoaded: !1, rgVisibleEvents: [] };
   m_cancelSignal = ix.default.CancelToken.source();
   m_scheduledUpdate = new Mu();
@@ -45501,12 +45502,12 @@ var cQ = class extends Y.Component {
     for (let i of t ?? []) {
       let t = bo.GetOrCreateBroadcastInfo(i?.steamid).m_nAppID,
         a = e.some((e) => Number(e.appid) === t)
-          ? Cn.k_eFeatured
-          : Cn.k_eGeneral;
+          ? Ui.k_eFeatured
+          : Ui.k_eGeneral;
       if (n?.length) {
         let e = n.findIndex((e) => i.accountid == e);
         if (e >= 0 && r && e < r.length) {
-          let t = Ki(r[e]);
+          let t = wn(r[e]);
           a < t && (a = t);
         }
       }
@@ -45886,7 +45887,7 @@ var pQ = h((e) => {
 function mQ(e) {
   let { event: t, eventCalendarItem: n } = e,
     r = Du(K.LANGUAGE),
-    i = Pn(t, `capsule`, r, Bn.capsule_main);
+    i = Nn(t, `capsule`, r, Ln.capsule_main);
   return (0, Z.jsxs)(`div`, {
     className: GZ,
     onClick: () => t.GID && oZ.Get().SelectClanEventGID(t.GID),
@@ -45916,7 +45917,7 @@ function gQ(e) {
 function _Q(e) {
   let { event: t, bShowDemoButton: n, bPreferDemoStorePage: r } = e,
     i = sQ(t),
-    a = ba(i),
+    a = ir(i),
     { data: o } = Up(a),
     s = Du(K.LANGUAGE),
     c = wh.ParseEventModelPresenters(t, s),
@@ -45949,7 +45950,7 @@ function _Q(e) {
 function vQ(e) {
   let { event: t } = e,
     n = Du(K.LANGUAGE),
-    r = Pn(t, `capsule`, n),
+    r = Nn(t, `capsule`, n),
     i = zn(r);
   return (0, Z.jsx)(`div`, {
     className: qZ,
@@ -45963,7 +45964,7 @@ function yQ(e) {
       bShowDemoButton: r,
       bPreferDemoStorePage: i,
     } = e,
-    { bIsOwned: a } = hr(t),
+    { bIsOwned: a } = vr(t),
     { data: o } = Tp(t),
     { data: s } = yh(t);
   return !o || !s
@@ -45971,7 +45972,7 @@ function yQ(e) {
     : (0, Z.jsxs)(`div`, {
         className: kZ,
         children: [
-          (0, Z.jsx)(Wr, {
+          (0, Z.jsx)(Wn, {
             id: t,
             className: jZ,
             bPreferDemoStorePage: i,
@@ -45985,7 +45986,7 @@ function yQ(e) {
             className: NZ,
             children: [
               (0, Z.jsx)(`div`, { className: CZ, children: n.name || `` }),
-              (0, Z.jsx)(`div`, { className: PZ, children: Ea(s) }),
+              (0, Z.jsx)(`div`, { className: PZ, children: xi(s) }),
             ],
           }),
           (0, Z.jsxs)(`div`, {
@@ -46004,7 +46005,7 @@ function yQ(e) {
                       bIsComingSoon: !!n.is_coming_soon,
                     }),
                   }),
-              !!r && (0, Z.jsx)(zi, { id: t, className: `rvjaVSiIbqQ-` }),
+              !!r && (0, Z.jsx)(ci, { id: t, className: `rvjaVSiIbqQ-` }),
             ],
           }),
         ],
@@ -46017,7 +46018,7 @@ function bQ(e) {
     className: _Z,
     children: [
       (0, Z.jsx)(`div`, {
-        className: Ti,
+        className: ea,
         children: n
           ?.slice(0, 10)
           .map(
@@ -46033,7 +46034,7 @@ function bQ(e) {
               ),
           ),
       }),
-      (0, Z.jsx)(Ya, { id: t }),
+      (0, Z.jsx)(Dn, { id: t }),
     ],
   });
 }
@@ -46134,7 +46135,7 @@ var SQ = (e) => {
                 (0, Z.jsxs)(Dd, {
                   className: `C86oRuItXjI-`,
                   onClick: i,
-                  children: [(0, Z.jsx)(gr, {}), R(`#Sale_WatchNow`)],
+                  children: [(0, Z.jsx)(Ki, {}), R(`#Sale_WatchNow`)],
                 }),
               (0, Z.jsx)(lc, {
                 eventModel: t,
@@ -46448,7 +46449,7 @@ var qQ = h((e) => {
         class_name: f,
       } = e,
       p = null;
-    En(i, r) &&
+    Gi(i, r) &&
       (p = (0, Z.jsx)(`div`, {
         className: MQ,
         children: (0, Z.jsx)(ng, { strImageToken: i, language: r }),
@@ -46948,7 +46949,7 @@ var n$ = `-qssch4aLfM-`,
       c = t.background_gradient_top || `dimgray`,
       l = t.label_color || `black`;
     s && ([c, l] = [l, c]);
-    let { elDialogElement: u, fnShowLogonDialog: d } = ir(),
+    let { elDialogElement: u, fnShowLogonDialog: d } = rr(),
       f = { backgroundColor: c, color: l },
       p = (e) => {
         let t = fm(e);
@@ -47047,7 +47048,7 @@ var n$ = `-qssch4aLfM-`,
       closeModal: t,
       bHideCloseIcon: !0,
       children: [
-        (0, Z.jsx)(zr, {
+        (0, Z.jsx)(Yr, {
           nodeRef: m,
           timeout: 500,
           in: !0,
@@ -47152,7 +47153,7 @@ var n$ = `-qssch4aLfM-`,
     let o = Y.useRef(null);
     if (i) return null;
     let s = K.COMMUNITY_BASE_URL + `profiles/` + j.steamid + `/inventory`;
-    return (0, Z.jsx)(zr, {
+    return (0, Z.jsx)(Yr, {
       nodeRef: o,
       timeout: 500,
       in: !0,
@@ -47194,7 +47195,7 @@ function I$(e) {
     r = V(),
     { data: i } = L$();
   (0, Y.useEffect)(() => {
-    i !== void 0 && !t && n?.(Br(i), !0);
+    i !== void 0 && !t && n?.(Vr(i), !0);
   }, [i, n]);
   let a = [
     {
@@ -47221,8 +47222,8 @@ function I$(e) {
     { value: void 0, label: `#Store_ControllerFilter_All` },
   ];
   return (0, Z.jsxs)(`div`, {
-    className: U(Hn, dr, `SaleSectionForCustomCSS`),
-    style: Cr(e.section, e.event, r),
+    className: U(Hn, fr, `SaleSectionForCustomCSS`),
+    style: xr(e.section, e.event, r),
     children: [
       (0, Z.jsx)(`div`, {
         className: F$,
@@ -47252,7 +47253,7 @@ function I$(e) {
   });
 }
 function L$() {
-  return ga((e) =>
+  return tr((e) =>
     e?.has_ps5_controller
       ? 45
       : e?.has_ps4_controller
@@ -47445,7 +47446,7 @@ var R$ = class e {
       n = null;
     try {
       await k.Get().HintLoad();
-      let r = vh.Init(Za),
+      let r = vh.Init(kn),
         i = null;
       switch (e.strFlavor) {
         case `discounted`:
@@ -47508,7 +47509,7 @@ var R$ = class e {
             .store_page_filter()
             .sale_filter()
             .set_sale_tagid(e.nSaleTagID);
-      let a = await Zn.GetDiscoveryQueue(this.m_serviceTransport, r);
+      let a = await Lr.GetDiscoveryQueue(this.m_serviceTransport, r);
       if (a.GetEResult() === 1) {
         if (a.Body().appids()?.length > 0)
           for (let e of a.Body().appids()) k.Get().BOwnsApp(e) || t.push(e);
@@ -47885,13 +47886,13 @@ function J$(e) {
       : n.dlc_for_you_data?.group_by_parent_app
         ? (0, Z.jsxs)(B, {
             className: U(Hn),
-            style: Cr(n, t, u),
+            style: xr(n, t, u),
             scrollIntoViewWhenChildFocused: !0,
             children: [
               n.dlc_for_you_data?.hide_dlc_grouping
                 ? (0, Z.jsx)(`div`, {
-                    className: $n,
-                    children: (0, Z.jsx)(Sa, { ...e }),
+                    className: Qn,
+                    children: (0, Z.jsx)(Ca, { ...e }),
                   })
                 : (0, Z.jsx)(Z$, {
                     ...e,
@@ -47928,7 +47929,7 @@ function J$(e) {
           })
         : (0, Z.jsxs)(`div`, {
             className: U(Hn),
-            style: Cr(n, t, u),
+            style: xr(n, t, u),
             children: [
               !n.dlc_for_you_data?.hide_dlc_stats && (0, Z.jsx)(Y$, { ...e }),
               (0, Z.jsx)(MS, {
@@ -47944,7 +47945,7 @@ function J$(e) {
 function Y$(e) {
   let { bLoading: t, dlcStats: n } = B$();
   return (0, Z.jsx)(`div`, {
-    className: U(K$, Hn, Hi, dr, `SaleSectionForCustomCSS`),
+    className: U(K$, Hn, Li, fr, `SaleSectionForCustomCSS`),
     children:
       !t &&
       (0, Z.jsxs)(`div`, {
@@ -47996,7 +47997,7 @@ function Y$(e) {
 function X$(e) {
   return (
     4 *
-    (Mr(e) ? 2 * (e.carousel_rows || 1) : 2 * (e.cap_section_row_count || 10))
+    (jr(e) ? 2 * (e.carousel_rows || 1) : 2 * (e.cap_section_row_count || 10))
   );
 }
 function Z$(e) {
@@ -48012,8 +48013,8 @@ function Z$(e) {
       );
     }, []);
   return (0, Z.jsx)(B, {
-    className: U(H$, Hn, Hi, dr, `SaleSectionForCustomCSS`),
-    style: { ...Cr(n, t, a) },
+    className: U(H$, Hn, Li, fr, `SaleSectionForCustomCSS`),
+    style: { ...xr(n, t, a) },
     "flow-children": `row`,
     children: (0, Z.jsxs)(`div`, {
       className: V$,
@@ -48090,9 +48091,9 @@ var n1 = `semGMZ8pb2Y-`,
 function a1(e) {
   let { event: t, section: n, language: r } = e,
     i = V(),
-    a = na(),
+    a = ra(),
     [o] = Bc(`beta`, !1),
-    s = Vn(),
+    s = Bn(),
     c =
       !s.bLoading &&
       (a || o) &&
@@ -48108,10 +48109,10 @@ function a1(e) {
         children: (0, Z.jsxs)(ui, {
           placeholderHeight: `100vh`,
           rootMargin: Gn,
-          className: U(Hn, dr, i1, `SaleClaimItemCSS`),
-          style: Cr(n, t, i),
+          className: U(Hn, fr, i1, `SaleClaimItemCSS`),
+          style: xr(n, t, i),
           children: [
-            (0, Z.jsx)(Sa, { section: n, event: t, language: r }),
+            (0, Z.jsx)(Ca, { section: n, event: t, language: r }),
             (0, Z.jsxs)(`div`, {
               className: n1,
               children: [
@@ -48183,8 +48184,8 @@ function a1(e) {
 }
 function o1(e) {
   let { closeModal: t } = e,
-    n = Vn(),
-    { fnSetClaimState: r } = Ln(),
+    n = Bn(),
+    { fnSetClaimState: r } = Rn(),
     [i, a] = (0, Y.useState)(`noclaim`);
   (0, Y.useEffect)(() => {
     n.bLoading ||
@@ -48260,8 +48261,8 @@ function l1(e) {
         children: (0, Z.jsx)(ui, {
           placeholderHeight: `100vh`,
           rootMargin: Gn,
-          className: U(Hn, dr),
-          style: Cr(n, t, i),
+          className: U(Hn, fr),
+          style: xr(n, t, i),
           children: (0, Z.jsx)(u1, {
             event: t,
             contents: n.media_layout.media_content,
@@ -48274,7 +48275,7 @@ function u1(e) {
   let { event: t, contents: n, language: r } = e,
     [i, a] = (0, Y.useState)(0),
     o = (0, Y.useRef)([!1, !1, !1, !1]),
-    s = na(),
+    s = ra(),
     c = Ad.GetELanguageFallback(r);
   return (0, Z.jsx)(`div`, {
     className: s1,
@@ -48422,11 +48423,11 @@ function h1(e) {
     children: (0, Z.jsxs)(ui, {
       placeholderHeight: 450,
       rootMargin: Gn,
-      className: U(Hn, dr, VT),
-      style: Cr(r, t, u),
+      className: U(Hn, fr, VT),
+      style: xr(r, t, u),
       holdGamepadFocus: u,
       children: [
-        (0, Z.jsx)(Sa, { section: r, event: t, language: c }),
+        (0, Z.jsx)(Ca, { section: r, event: t, language: c }),
         (0, Z.jsx)(XE, {
           appID: v,
           autoAdvanceMsec: r.trailer_carousel_auto_advance_msec,
@@ -48451,7 +48452,7 @@ function g1(e, t, n, r, i, a, o, s, c, l) {
   let u = V(),
     [d, f] = Y.useState(!0),
     [p, m] = Y.useState([]),
-    h = na(),
+    h = ra(),
     g = hf(),
     _ = x(),
     v = Qf(),
@@ -48483,7 +48484,7 @@ function g1(e, t, n, r, i, a, o, s, c, l) {
           d,
           (e) => b1(e, b),
         );
-        ((p = p.filter((e) => e.type != null && Lr(e.type))),
+        ((p = p.filter((e) => e.type != null && Kr(e.type))),
           t.trailer_carousel_allow_apps_without_trailers ||
             (p = p.filter((e) =>
               sf
@@ -48588,7 +48589,7 @@ function x1(e) {
 }
 function S1(e) {
   let { event: t, section: n, language: r } = e,
-    i = na(),
+    i = ra(),
     a = V(),
     o = Ad.GetELanguageFallback(r),
     s = n.localized_description?.length
@@ -48599,8 +48600,8 @@ function S1(e) {
     children: (0, Z.jsxs)(ui, {
       placeholderHeight: `100vh`,
       rootMargin: Gn,
-      className: U(Hn, dr, `SaleQuizCSS`),
-      style: Cr(n, t, a),
+      className: U(Hn, fr, `SaleQuizCSS`),
+      style: xr(n, t, a),
       children: [
         (0, Z.jsx)(QC, { section: n, event: t, language: r }),
         !!s &&
@@ -48786,7 +48787,7 @@ function N1(e) {
     case `creator_list_of_lists`:
       return (0, Z.jsx)(sX, { ...e });
     case `crosspromotesalepage`:
-      return fi(n).length > 1
+      return di(n).length > 1
         ? (0, Z.jsx)(lX, { ...e })
         : (0, Z.jsx)(sX, { ...e });
     case `itemdef`:
@@ -49096,7 +49097,7 @@ function P1(e) {
       children: (0, Z.jsx)(qb, {
         eventModel: n,
         language: a,
-        children: (0, Z.jsx)(Fi, {
+        children: (0, Z.jsx)(ji, {
           location: i ? 2 : 0,
           children: (0, Z.jsxs)(rx, {
             event: n,
@@ -49260,7 +49261,7 @@ function L1(e) {
     if (p === void 0) return;
     if (!p) {
       if (qr(r, pn()) && !j.logged_in)
-        y ||= ((p = (0, Z.jsx)(sr, { section: r, event: t, language: n })), !0);
+        y ||= ((p = (0, Z.jsx)(cr, { section: r, event: t, language: n })), !0);
       else {
         let t = r.diable_tab_id_filtering
           ? new He(void 0, l && l.GetSaleDay())
@@ -49293,7 +49294,7 @@ function L1(e) {
           salePageBackgroundDerivedConfig: _,
           backgroundImageEditModel: s,
           bExpanded: f,
-          children: (0, Z.jsx)(Vi, { enabled: !E || i > E, children: p }),
+          children: (0, Z.jsx)(Ii, { enabled: !E || i > E, children: p }),
         },
         `SaleSectionIndex_` + r.unique_id + `_` + i,
       ),
@@ -49321,7 +49322,7 @@ function L1(e) {
   let D = b.map((e, t) =>
     (0, Z.jsx)(
       `div`,
-      { className: U(Hr, `SaleSectionTabListContainer`), children: e.elements },
+      { className: U(Ur, `SaleSectionTabListContainer`), children: e.elements },
       `TabSection_` + t,
     ),
   );
@@ -49392,13 +49393,13 @@ function H1(e) {
                 navKey: l,
                 id: l,
                 className: U({
-                  [kr]: !0,
+                  [Or]: !0,
                   SaleSectionCtn: !0,
                   [t.section_type]: !0,
                   [t.internal_section_data?.internal_type || ``]: !0,
                   expanded: s,
                   [t.single_item_style || ``]: !0,
-                  [tr]: i == RU.EPreviewMode_EditBackground,
+                  [er]: i == RU.EPreviewMode_EditBackground,
                   [In]: t.collapse_header_space,
                 }),
                 children:
@@ -49422,8 +49423,8 @@ function H1(e) {
                     ? (0, Z.jsxs)(`div`, {
                         id: l,
                         className: U({
-                          [kr]: !0,
-                          [tr]: !0,
+                          [Or]: !0,
+                          [er]: !0,
                           [In]: t.collapse_header_space,
                         }),
                         children: [
@@ -49770,7 +49771,7 @@ function X1(e) {
           }),
         })
       : (0, Z.jsx)(Ru, {
-          children: (0, Z.jsx)(Fi, {
+          children: (0, Z.jsx)(ji, {
             location: 2,
             children: (0, Z.jsx)(RB, {
               event: c,

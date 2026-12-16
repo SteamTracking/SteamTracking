@@ -13,7 +13,7 @@ import {
   lt as s,
   yt as c,
 } from "./chunk~01cfc309bf.js";
-import { As as l, ds as te } from "./chunk~3f4314f3b4.js";
+import { fs as l, js as te } from "./chunk~3f4314f3b4.js";
 import {
   I as ne,
   S as u,
@@ -2966,13 +2966,13 @@ function $e(e) {
     r = e?.children?.toString();
   (r == null || r == null || r.length == 0) && (r = e?.args?.[``]);
   let i = e?.args?.alt,
-    a = l(r, e.language, Number.parseInt(n));
+    a = te(r, e.language, Number.parseInt(n));
   return a == null
     ? null
     : typeof a == `string`
       ? ((r = a),
         t
-          ? (0, $.jsx)(te, { className: Q, src: r, alt: i })
+          ? (0, $.jsx)(l, { className: Q, src: r, alt: i })
           : ((r = r.replace(`http://`, `https://`)),
             (0, $.jsx)(`img`, { className: Q, src: r, alt: i })))
       : (0, $.jsx)(f, { className: Q, rgSources: a, alt: i });

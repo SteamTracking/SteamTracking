@@ -16,11 +16,11 @@ import {
   q as d,
   tr as f,
 } from "./chunk~d3515eca4e.js";
-import { H as p, Hl as m, ql as h } from "./chunk~e464778a03.js";
+import { H as p, Jl as m, Ul as h } from "./chunk~e464778a03.js";
 import { u as g } from "./chunk~0ef0cd2c00.js";
 import { t as _ } from "./chunk~198b531c82.js";
 var v = e(g(), 1),
-  y = new h(`GR`);
+  y = new m(`GR`);
 function b(e) {
   return (...t) => {
     e(`[${(performance.now() / 1e3).toFixed(3)}]`, ...t);
@@ -1224,7 +1224,7 @@ var V = 1e4,
         d = new p(this.GetGameID());
       return {
         strTimelinePart: u,
-        strAppNamePart: m.GetAppInfo(d.GetInternalAppID())?.name,
+        strAppNamePart: h.GetAppInfo(d.GetInternalAppID())?.name,
         rtStart: c,
         rtEnd: l,
       };

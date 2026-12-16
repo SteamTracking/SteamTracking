@@ -7870,6 +7870,7 @@ function _(_) {
               showErrorInfo: _,
               event: _,
               languageOverride: _,
+              bStripLinks: _.BStripsTextSectionLinks(),
             }),
           }),
         ],

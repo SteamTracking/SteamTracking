@@ -14,10 +14,10 @@ import {
   yt as l,
 } from "./chunk~01cfc309bf.js";
 import {
-  Os as u,
-  St as d,
-  a as f,
-  i as p,
+  St as u,
+  a as d,
+  i as f,
+  ks as p,
   o as m,
   r as h,
   s as g,
@@ -5106,7 +5106,7 @@ var X = class {
     let t = e.trim();
     if (t.length != 0)
       try {
-        let e = U.Init(f);
+        let e = U.Init(d);
         e.SetBodyFields({
           chat_id: this.m_ulChatID,
           message: t,
@@ -5460,7 +5460,7 @@ var X = class {
     if (!this.m_mapMutedUsers[e]) {
       this.m_mapMutedUsers[e] = t;
       try {
-        let t = U.Init(p);
+        let t = U.Init(f);
         (t.SetBodyFields({
           chat_id: this.m_ulChatID,
           user_steamid: e,
@@ -5502,7 +5502,7 @@ var X = class {
         this.m_ulBroadcastSteamID == this.m_strUserSteamID)
       )
         try {
-          let n = U.Init(p);
+          let n = U.Init(f);
           (n.SetBodyFields({
             chat_id: this.m_ulChatID,
             user_steamid: e,
@@ -5666,11 +5666,11 @@ function Bn(e) {
     a = t.winners_info ?? [],
     o = a.length > 0 ? a[0].accountid : 0,
     [s, c] = W.useState(o),
-    l = se(`${u.GetBaseURL()}4/080b1f163b02a9810fa78f0b32b9396fab012aef.gif`),
-    d = se(`${u.GetBaseURL()}4/56521811317a8298a7aff4a914be964b67dd0325.png`);
+    l = se(`${p.GetBaseURL()}4/080b1f163b02a9810fa78f0b32b9396fab012aef.gif`),
+    u = se(`${p.GetBaseURL()}4/56521811317a8298a7aff4a914be964b67dd0325.png`);
   S(!!t.giveaway_gid, `Giveaway draw announcement is missing its giveaway`, t);
-  let f = Te(t.giveaway_gid),
-    p = f.bLoadingGiveawayInfo || f.closed ? null : f.seconds_until_drawing,
+  let d = Te(t.giveaway_gid),
+    f = d.bLoadingGiveawayInfo || d.closed ? null : d.seconds_until_drawing,
     m = o === w.accountid;
   W.useEffect(() => {
     s != o && setTimeout(() => c(o), 1500);
@@ -5711,14 +5711,14 @@ function Bn(e) {
                   (0, Z.jsx)(`br`, {}),
                 ),
               }),
-            !!(p && p > 0) &&
+            !!(f && f > 0) &&
               (0, Z.jsx)(`div`, {
                 className: `B7DECy1bqvs-`,
-                children: H(`#GA2022_Congrats_NextDraw`, p),
+                children: H(`#GA2022_Congrats_NextDraw`, f),
               }),
           ],
         }),
-        (0, Z.jsx)(`img`, { className: Fn, src: d }),
+        (0, Z.jsx)(`img`, { className: Fn, src: u }),
         !!r &&
           (0, Z.jsx)(`div`, {
             className: i,
@@ -5756,7 +5756,7 @@ function Vn(e, t) {
 function Hn(e) {
   let { gidGiveaway: t, stream: n } = e,
     r = Vn(t, n),
-    i = d(`GameAwardDrop2022`),
+    i = u(`GameAwardDrop2022`),
     a = null,
     o = Ln;
   return (

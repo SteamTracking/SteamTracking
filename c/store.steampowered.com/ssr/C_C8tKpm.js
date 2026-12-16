@@ -80,6 +80,20 @@ var _ = class extends _ {
       _.length > 0 && super.AppendText(_, _);
     }
   },
+  _ = class extends _ {
+    m_parentNode = void 0;
+    constructor(_, _) {
+      (super(_), (this.m_parentNode = _));
+    }
+    AppendText(_, _ = !1) {
+      let _ = _;
+      if (!this.m_parentNode || !_.includes(this.m_parentNode.tag))
+        for (let _ = _.exec(_); _; _ = _.exec(_))
+          (_.index > 0 && super.AppendText(_.substring(0, _.index), _),
+            (_ = _.substring(_.index + _[0].length)));
+      _.length > 0 && super.AppendText(_, _);
+    }
+  },
   _ = `[ː:]([a-zA-Z0-9_]+)[ː:]`,
   _ = class extends _ {
     m_EmoteRegex = new RegExp(_);
@@ -871,6 +885,7 @@ function _(_) {
     _ = _.context.event,
     _ = _(_, _.language, _?.rtime32_last_modified),
     _ = _(_(_.children, _) ? `` : (_ ?? ``));
+  if (_.context.bStripLinks) return _.children || ``;
   if (_ && _)
     return _.fnBBComponent(_, {
       event: _.context.event,
@@ -903,13 +918,15 @@ function _(_) {
 function _(_) {
   let _ = _(_.args, `href`),
     _ = _(_);
-  return _
-    ? _.fnBBComponent(_, {
-        event: _.context.event,
-      })
-    : (0, _.jsx)(_, {
-        ..._,
-      });
+  return _.context.bStripLinks
+    ? _.children || ``
+    : _
+      ? _.fnBBComponent(_, {
+          event: _.context.event,
+        })
+      : (0, _.jsx)(_, {
+          ..._,
+        });
 }
 var _ = `ICRstR5dKek-`,
   _ = `NRWghazl1IY-`,
@@ -1378,19 +1395,24 @@ function _(_) {
       event: _,
       showErrorInfo: _,
       bShowShortSpeakerInfo: _,
+      bStripLinks: _,
     } = _,
     _ = _(),
     _ = _.useCallback(
-      (_) =>
-        new _(
+      (_) => {
+        let _ = new _(new _());
+        return new _(
           new _(
-            new _(new _(new _()), _, _, {
-              event: _,
-            }),
+            _
+              ? new _(_, _)
+              : new _(_, _, _, {
+                  event: _,
+                }),
           ),
           _,
-        ),
-      [_, _],
+        );
+      },
+      [_, _, _],
     ),
     _ = _();
   return _.useMemo(() => new _(_, _, _ || _.LANGUAGE), [_, _, _]).ParseBBCode(
@@ -1399,6 +1421,7 @@ function _(_) {
       showErrorInfo: _,
       event: _,
       bShowShortSpeakerInfo: _,
+      bStripLinks: _,
       bbcode: _,
     },
   );

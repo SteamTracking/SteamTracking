@@ -2538,6 +2538,7 @@
     "Sale_Section_TabSettings_DisableIDFiltering_ttip": "When checked, the normal ID filtering that is done by the active tab will be skipped. This can be used if you want a section on several tabs to show all apps, such as everything on a user's wishlist.",
     "Sale_Section_TextSection_Convert": "This section only has an image, do you want to <1>convert</1> to an Title Image section instead?",
     "Sale_Section_TextSection_Convert_ttip": "Image sections allow for easier localization of the image and are quicker to render in the final sale page presented to customers. Also images used in the title header do not clutter up the image selector.",
+    "Sale_Section_TextSection_NoLinks": "Links are not allowed on Creator Home pages. Please remove the [url] tag; only its text will be shown.",
     "Sale_Section_TitleLink_BrowseAll": "Show Browse All Button",
     "Sale_Section_TitleLink_BrowseAll_ttip": "By default the provided link will make the title a link, but setting this will also add a 'browse all' button to the title region",
     "Sale_Section_TopPadding": "Disable Section's Top Padding",

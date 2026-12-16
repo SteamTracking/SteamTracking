@@ -35,17 +35,17 @@ import {
 } from "./chunk~d3515eca4e.js";
 import {
   Fc as ne,
-  Mc as k,
-  Pc as re,
-  Rl as ie,
-  Vc as ae,
-  _l as A,
-  _u as j,
-  hl as oe,
-  nl as M,
-  ol as se,
-  rl as N,
-  vl as P,
+  Hc as k,
+  Ic as re,
+  Nc as ie,
+  gl as ae,
+  il as A,
+  rl as j,
+  sl as oe,
+  vl as M,
+  vu as N,
+  yl as P,
+  zl as se,
 } from "./chunk~e464778a03.js";
 import { u as ce } from "./chunk~0ef0cd2c00.js";
 var F = e(ce()),
@@ -5424,7 +5424,7 @@ var U = class extends Error {},
     m_bFirstPlay = !0;
     m_bStatsViewVisible = !1;
     m_schCaptureDisplayStatsTrigger = new v();
-    m_stats = new oe();
+    m_stats = new ae();
     constructor(e) {
       (l(this), (this.m_elVideo = e));
     }
@@ -5681,7 +5681,7 @@ var U = class extends Error {},
     }
     GetVideoRepresentations() {
       let e = [];
-      return (e.push({ id: se, displayName: `Auto`, selected: !0 }), e);
+      return (e.push({ id: oe, displayName: `Auto`, selected: !0 }), e);
     }
     SetVideoRepresentation(e) {}
     IsLiveContent() {
@@ -6353,10 +6353,10 @@ var K = class e {
     }
     Init() {
       if (!r.logged_in) return;
-      let e = re();
+      let e = ne();
       this.m_transport = e
         ? e.GetServiceTransport()
-        : k(new ne(O.WEBAPI_BASE_URL)).GetServiceTransport();
+        : ie(new re(O.WEBAPI_BASE_URL)).GetServiceTransport();
     }
   },
   nn = class {
@@ -6429,17 +6429,17 @@ var q = class {
         : e.SetState(4, x(`#BroadcastWatch_MinBrowser`));
     }
     BCanUnlockH264() {
-      return j(`RemotePlay.UnlockH264`)
+      return N(`RemotePlay.UnlockH264`)
         ? (console.log(`Client supports direct H.264 unlock`), !0)
-        : j(`BrowserView.PostMessageToParent`)
+        : N(`BrowserView.PostMessageToParent`)
           ? (console.log(`Client supports browserview H.264 unlock`), !0)
           : (console.log(`Client does not support H.264 unlock`), !1);
     }
     RequestUnlockH264() {
-      j(`RemotePlay.UnlockH264`)
+      N(`RemotePlay.UnlockH264`)
         ? (console.log(`Requesting direct H.264 unlock`),
           SteamClient.RemotePlay.UnlockH264())
-        : j(`BrowserView.PostMessageToParent`)
+        : N(`BrowserView.PostMessageToParent`)
           ? (console.log(`Requesting browserview unlock`),
             SteamClient.BrowserView.PostMessageToParent(
               `UnlockH264Request`,
@@ -6449,7 +6449,7 @@ var q = class {
     }
     CheckUnlockState() {
       this.m_broadcast.m_eWatchState == 1 &&
-        (A() || P()
+        (M() || P()
           ? (console.log(`Unlocking H.264 successful`),
             this.m_broadcast.SetState(0, ``),
             this.m_video.Restart())
@@ -6583,7 +6583,7 @@ var un = class extends X {
         s.SetBroadcastSteamID(t),
         i.m_rgVideos.push(s),
         (i.m_bWebRTC = r),
-        !A() && !P() && new q().UnlockH264(i, s),
+        !M() && !P() && new q().UnlockH264(i, s),
         s
       );
     }
@@ -6594,7 +6594,7 @@ var un = class extends X {
       return (
         o.SetBroadcastClipID(t),
         r.m_rgVideos.push(o),
-        !A() && !P() && new q().UnlockH264(r, o),
+        !M() && !P() && new q().UnlockH264(r, o),
         o
       );
     }
@@ -6605,7 +6605,7 @@ var un = class extends X {
       return (
         o.SetBroadcastAppIDVOD(t),
         r.m_rgVideos.push(o),
-        !A() && !P() && new q().UnlockH264(r, o),
+        !M() && !P() && new q().UnlockH264(r, o),
         o
       );
     }
@@ -6796,7 +6796,7 @@ var un = class extends X {
           { params: i, withCredentials: !0 },
         );
       } catch (e) {
-        let t = ie(e);
+        let t = se(e);
         console.error(`Failed to get broadcast manifest!` + t.strErrorMsg, t);
       }
       if (!a || a.status != 200) {
@@ -6881,7 +6881,7 @@ var un = class extends X {
     }
     async GetVODManifest(e, t) {
       e.SetState(2, ``);
-      let n = await ae.fetchQuery(Wt(e.m_nAppIDVOD)).catch((t) => {
+      let n = await k.fetchQuery(Wt(e.m_nAppIDVOD)).catch((t) => {
         console.error(
           `BroadcastWatchStore:GetVODManifest: Failed to load VOD ` +
             e.m_nAppIDVOD,
@@ -6920,13 +6920,13 @@ var un = class extends X {
       let t = this.m_activeVideo;
       t && e.m_rgVideos.findIndex((e) => e == t) >= 0 && t.StartVOD(e);
     }
-    BroadcastDownloadFailed(e, t = !0, n = N.Invalid) {
+    BroadcastDownloadFailed(e, t = !0, n = A.Invalid) {
       e.Stop();
       let r = this.m_mapBroadcasts.get(e.GetBroadcastSteamID());
       r &&
         r.m_eWatchState != 2 &&
         (r.m_bWebRTC && t && (r.m_bWebRTC = !1),
-        n == N.StreamGone
+        n == A.StreamGone
           ? this.DelayedGetBroadcastManifest(r, e.GetWatchLocation())
           : this.GetBroadcastManifest(r, e.GetWatchLocation()));
     }
@@ -7201,7 +7201,7 @@ var fn = (function (e) {
     }
     StartBroadcast(e) {
       if ((this.InitPlayer(), e.m_data.url)) {
-        let t = new M(this.m_elVideo);
+        let t = new j(this.m_elVideo);
         (t.SetAlwaysStartWithSubtitles(this.m_bStartWithSubtitles),
           (this.m_player = t),
           t.PlayMPD(
@@ -7234,7 +7234,7 @@ var fn = (function (e) {
     }
     StartClip(e) {
       this.InitPlayer();
-      let t = new M(this.m_elVideo);
+      let t = new j(this.m_elVideo);
       (t.SetAlwaysStartWithSubtitles(this.m_bStartWithSubtitles),
         (this.m_player = t),
         t.PlayMPD(e.m_data.clip_url),
@@ -7243,7 +7243,7 @@ var fn = (function (e) {
     }
     StartVOD(e) {
       this.InitPlayer();
-      let t = new M(this.m_elVideo);
+      let t = new j(this.m_elVideo);
       (t.SetAlwaysStartWithSubtitles(this.m_bStartWithSubtitles),
         (this.m_player = t),
         r.logged_in &&
@@ -7392,7 +7392,7 @@ var fn = (function (e) {
           );
     }
     OnDownloadFailed(e) {
-      let t = e.detail || N.Invalid;
+      let t = e.detail || A.Invalid;
       $.BroadcastDownloadFailed(this, !0, t);
     }
     OnWebRTCRetry() {

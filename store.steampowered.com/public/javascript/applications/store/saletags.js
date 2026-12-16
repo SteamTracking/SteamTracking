@@ -25,8 +25,8 @@ import {
 import { t as x } from "./chunk~68b7e78d68.js";
 import {
   A as S,
-  d as C,
-  it as w,
+  at as C,
+  d as w,
   j as T,
   l as E,
   s as D,
@@ -25873,7 +25873,7 @@ function UW(e, t, n, r, i, a, o, s) {
   }
   let f = wa.GetWithFallback(e.localized_label_image, n);
   if (!a && f) {
-    let e = w.GenerateURLFromHashAndExt(r, f);
+    let e = C.GenerateURLFromHashAndExt(r, f);
     return (0, z.jsx)(`img`, { loading: `lazy`, src: e, alt: u });
   }
   return u;
@@ -26101,7 +26101,7 @@ function sG(e, t, n) {
   if (e.disable_background) return { paddingLeft: 0, paddingRight: 0 };
   let r = ``;
   if (e.background_image) {
-    let n = w.GenerateURLFromHashAndExt(t.clanSteamID, e.background_image);
+    let n = C.GenerateURLFromHashAndExt(t.clanSteamID, e.background_image);
     r += `,url(${n})`;
   }
   return e.background_gradient_bottom ||
@@ -27010,7 +27010,7 @@ function GK() {
   return B.useContext(WK);
 }
 function KK(e, t, n, r) {
-  return r === void 0 || n.length <= 1 || !C(e, t, void 0)
+  return r === void 0 || n.length <= 1 || !w(e, t, void 0)
     ? n
     : qK(t, n, r, t.random_order_top_x ?? 0);
 }

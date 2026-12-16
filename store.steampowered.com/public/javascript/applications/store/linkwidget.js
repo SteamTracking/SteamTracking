@@ -35,8 +35,8 @@ import {
   D as ee,
   E as te,
   F as ne,
-  c as re,
-  it as ie,
+  at as re,
+  c as ie,
   k as A,
   s as j,
 } from "./chunk~f57d770d64.js";
@@ -457,7 +457,7 @@ function dt(e, t, n, r, i, a, o, s, c, l) {
         !n
         ? []
         : n.map((e) => ({ Render: (t) => st(e, t) }))
-      : re(e.section_type)
+      : ie(e.section_type)
         ? t
           ? t
               .filter((e) => !ae(e))
@@ -1125,7 +1125,7 @@ function Ut(e) {
       i ? n.sc_url : n.url,
       n.materialized_link_capsule,
     ]),
-    l = a ? ie.GenerateURLFromHashAndExt(e.clanAccountID, a) : void 0;
+    l = a ? re.GenerateURLFromHashAndExt(e.clanAccountID, a) : void 0;
   return (0, V.jsx)(v, {
     url: o,
     className: e.strClassName,

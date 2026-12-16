@@ -3,94 +3,94 @@ const __vite__mapDeps = (
   m = __vite__mapDeps,
   d = m.f ||
     (m.f = [
-      "./chunk~10c934b72c.js?contenthash=BGxXrsRW",
+      "./chunk~10c934b72c.js?contenthash=CJhAzww8",
       "./chunk~f025431ab0.js?contenthash=C8f2gWku",
       "./chunk~3126832f23.js?contenthash=CGzBZlWe",
       "./chunk~ede3e357a2.js?contenthash=DYQYSj__",
       "./chunk~9302435e81.js?contenthash=DpC9ZrAj",
-      "./library.js?contenthash=leULuL-t",
+      "./library.js?contenthash=U-QAYmgs",
       "./chunk~7f38fefeac.js?contenthash=B2NENpWg",
       "./chunk~6efc40bd45.js?contenthash=Po9-1QFs",
       "./chunk~25a6634263.js?contenthash=62qSYogr",
       "./css/chunk~7c8d31ab0c.css?contenthash=CVi2CKiF",
-      "./chunk~70c16cc80c.js?contenthash=CfWm34gk",
-      "./chunk~b980797e15.js?contenthash=FxNdHYEl",
+      "./chunk~70c16cc80c.js?contenthash=Cw2fuhhS",
+      "./chunk~b980797e15.js?contenthash=qDlKd5h4",
       "./chunk~103fa94b69.js?contenthash=DRpVbFGn",
       "./chunk~e29b7ee76a.js?contenthash=C5wReuyi",
       "./chunk~31ad425656.js?contenthash=Bio51V1i",
-      "./chunk~0550778148.js?contenthash=BS5cNY0M",
-      "./chunk~1fa4b8f2ff.js?contenthash=CQrs_fFl",
-      "./chunk~6780060d19.js?contenthash=DR7uvKtJ",
-      "./chunk~fac4c69429.js?contenthash=C_yq3IjL",
+      "./chunk~0550778148.js?contenthash=Dc3h69g-",
+      "./chunk~1fa4b8f2ff.js?contenthash=CJYsmsuH",
+      "./chunk~6780060d19.js?contenthash=DOmsMYqJ",
+      "./chunk~fac4c69429.js?contenthash=QiIGGJpB",
       "./css/chunk~51ff8f3773.css?contenthash=C8ofiqUo",
       "./css/chunk~258181182a2.css?contenthash=B7B06xJI",
       "./css/chunk~1fc66b8190.css?contenthash=DpdasEtn",
-      "./chunk~6a0f174a11.js?contenthash=DpAupMTk",
-      "./chunk~198b531c82.js?contenthash=Cry44iZa",
+      "./chunk~6a0f174a11.js?contenthash=VZEI5nuo",
+      "./chunk~198b531c82.js?contenthash=Ih4XhBAB",
       "./css/chunk~0550778148.css?contenthash=Qv3GjLUk",
-      "./chunk~1be18041c2.js?contenthash=B-2dPcdR",
-      "./chunk~6b8ddcaac8.js?contenthash=BOhwVgto",
+      "./chunk~1be18041c2.js?contenthash=Ctgwopeg",
+      "./chunk~6b8ddcaac8.js?contenthash=D-4Bm3-p",
       "./chunk~68b7e78d68.js?contenthash=B3geH3Ns",
-      "./chunk~008c00a198.js?contenthash=CsLmQSrR",
+      "./chunk~008c00a198.js?contenthash=BFxl-7uB",
       "./chunk~19394a4118.js?contenthash=BRH9q3Rn",
       "./chunk~4406a7b793.js?contenthash=CjP8U_b4",
-      "./chunk~8681f5c764.js?contenthash=B60DViQH",
-      "./chunk~a292304e38.js?contenthash=BuG6-nlt",
+      "./chunk~8681f5c764.js?contenthash=DXSdoRbP",
+      "./chunk~a292304e38.js?contenthash=DLnYNlWv",
       "./css/chunk~909c5188bd.css?contenthash=BW2vKi2i",
       "./css/chunk~5c3bf7f497.css?contenthash=DuT1Mnk-",
-      "./chunk~92931c6310.js?contenthash=bkd3ehqZ",
+      "./chunk~92931c6310.js?contenthash=TnMnPAa-",
       "./css/chunk~7e3e341a02.css?contenthash=CAdl7_rm",
-      "./chunk~cbbb6ae37c.js?contenthash=_XWHskjb",
+      "./chunk~cbbb6ae37c.js?contenthash=BHSwZhtL",
       "./chunk~ca0c999570.js?contenthash=DYz8TW2R",
       "./css/chunk~9f001c4d7c.css?contenthash=E__476iG",
       "./chunk~f25232ab1e.js?contenthash=C0z5P_aX",
-      "./chunk~c55d6473b2.js?contenthash=CDnYsgLf",
-      "./chunk~a19d1add1e.js?contenthash=DEPWFFxn",
-      "./chunk~a7c5e71e12.js?contenthash=B0y_4aTj",
+      "./chunk~c55d6473b2.js?contenthash=D_qO1FHe",
+      "./chunk~a19d1add1e.js?contenthash=BpTx_4yt",
+      "./chunk~a7c5e71e12.js?contenthash=BZZ_8z5Z",
       "./chunk~af1574091f.js?contenthash=Dpj-LM_5",
       "./css/chunk~bc29451df5.css?contenthash=DmXoZDJA",
       "./css/chunk~3a19a61cd4.css?contenthash=DLHwYDYU",
-      "./chunk~967b42dac9.js?contenthash=BFdV-oBA",
+      "./chunk~967b42dac9.js?contenthash=CdrRkQQv",
       "./css/chunk~f5475c231f.css?contenthash=Cv8dXrVv",
-      "./chunk~874b4cd3a1.js?contenthash=Ch4wGnvh",
+      "./chunk~874b4cd3a1.js?contenthash=DjV3RIN7",
       "./css/chunk~12e15c8243.css?contenthash=BkRypmQ4",
       "./chunk~56e6a40e9e.js?contenthash=DGaEvP8i",
       "./css/chunk~1be18041c2.css?contenthash=cPnkFoqP",
-      "./chunk~fe021c3c3a.js?contenthash=DBAebjNS",
-      "./chunk~eee3bbd4cd.js?contenthash=CJvj2pgG",
-      "./chunk~9a3ef4764b.js?contenthash=Cu8pOxqM",
-      "./chunk~7b4b9eb713.js?contenthash=Ce9uOHy0",
+      "./chunk~fe021c3c3a.js?contenthash=C9utnw3K",
+      "./chunk~eee3bbd4cd.js?contenthash=DzDDG5FX",
+      "./chunk~9a3ef4764b.js?contenthash=BOMCsOnO",
+      "./chunk~7b4b9eb713.js?contenthash=D0uiBSv8",
       "./css/chunk~6c2150e274.css?contenthash=CBFZLs_b",
       "./css/chunk~6bd2e40da3.css?contenthash=DOh61pDO",
-      "./chunk~4b79ccdaa8.js?contenthash=JuodE0ta",
-      "./chunk~b0b4327181.js?contenthash=D1PDOs-O",
-      "./chunk~95681666c7.js?contenthash=BydwjOO9",
-      "./chunk~5f339e9a5f.js?contenthash=DSHA0BOy",
+      "./chunk~4b79ccdaa8.js?contenthash=BGu58PLp",
+      "./chunk~b0b4327181.js?contenthash=DsprnhYF",
+      "./chunk~95681666c7.js?contenthash=OHId65yj",
+      "./chunk~5f339e9a5f.js?contenthash=Cz1qzqdo",
       "./css/chunk~14131c2b6b.css?contenthash=EKLaQj2e",
       "./css/chunk~4db1fc3e91.css?contenthash=Cw2j7kVb",
       "./css/chunk~ae57ddf2c1.css?contenthash=CvqtVA1S",
       "./css/chunk~4b79ccdaa8.css?contenthash=DLwrs7u4",
-      "./chunk~fc13f9dff4.js?contenthash=BolgRk1q",
-      "./chunk~4c84692d6e.js?contenthash=CkWZa7Ln",
+      "./chunk~fc13f9dff4.js?contenthash=D1NLd6IO",
+      "./chunk~4c84692d6e.js?contenthash=Dz2kDK5h",
       "./chunk~ee1261e57e.js?contenthash=DchKOGo_",
       "./css/chunk~fc13f9dff4.css?contenthash=CL-XacFS",
-      "./chunk~486e25f986.js?contenthash=C5V1wj93",
+      "./chunk~486e25f986.js?contenthash=BKxafFlk",
       "./css/chunk~486e25f986.css?contenthash=DAcahQCP",
-      "./chunk~91057a6c77.js?contenthash=C-XMhQFr",
-      "./chunk~25756a3d72.js?contenthash=CsR1QIsb",
+      "./chunk~91057a6c77.js?contenthash=K0hXaMSL",
+      "./chunk~25756a3d72.js?contenthash=BF83VXEn",
       "./chunk~9658266888.js?contenthash=Cmcx7nn3",
       "./css/chunk~a22934a9e6.css?contenthash=DRGLv1tG",
       "./css/chunk~bf0dac4a05.css?contenthash=iJTd-N1z",
       "./chunk~726542bc75.js?contenthash=KLiYTi2d",
       "./css/chunk~91057a6c77.css?contenthash=BPxwdu6k",
-      "./chunk~0a349b2968.js?contenthash=BGeAXCDJ",
+      "./chunk~0a349b2968.js?contenthash=D_WNprOl",
       "./css/chunk~0a349b2968.css?contenthash=Cdje8ukN",
-      "./chunk~61cfadc62b.js?contenthash=D5bB37uO",
-      "./chunk~404eafa76f.js?contenthash=Dg1F_TmI",
+      "./chunk~61cfadc62b.js?contenthash=BuWF1VPi",
+      "./chunk~404eafa76f.js?contenthash=CxIoYa_t",
       "./css/chunk~404eafa76f.css?contenthash=xK_BQZUG",
-      "./chunk~51a72c6b13.js?contenthash=BPr1kL50",
+      "./chunk~51a72c6b13.js?contenthash=CTzRGVb7",
       "./css/chunk~51a72c6b13.css?contenthash=CnCcB9yJ",
-      "./chunk~afd6b5d460.js?contenthash=DGgARdFJ",
+      "./chunk~afd6b5d460.js?contenthash=DsAo1cUC",
       "./css/chunk~afd6b5d460.css?contenthash=DEvhHi6i",
     ]),
 ) => i.map((i) => d[i]);
@@ -929,7 +929,7 @@ import {
   zs as Zce,
   zt as ja,
   zu as Ma,
-} from "./chunk~6780060d19.js?contenthash=DR7uvKtJ";
+} from "./chunk~6780060d19.js?contenthash=DOmsMYqJ";
 import { t as U } from "./chunk~7f38fefeac.js?contenthash=B2NENpWg";
 import {
   $ as Na,
@@ -1169,7 +1169,7 @@ import {
   z as $ue,
   zn as ede,
   zr as Zs,
-} from "./chunk~1fa4b8f2ff.js?contenthash=CQrs_fFl";
+} from "./chunk~1fa4b8f2ff.js?contenthash=CJYsmsuH";
 import { n as tde, r as Qs } from "./chunk~68b7e78d68.js?contenthash=B3geH3Ns";
 import {
   A as nde,
@@ -1241,7 +1241,7 @@ import {
   xt as Oc,
   y as kc,
   yt as Ac,
-} from "./chunk~fac4c69429.js?contenthash=C_yq3IjL";
+} from "./chunk~fac4c69429.js?contenthash=QiIGGJpB";
 import {
   $ as Rde,
   $n as zde,
@@ -1409,13 +1409,13 @@ import {
   zi as ame,
   zn as dl,
   zr as ome,
-} from "./chunk~6b8ddcaac8.js?contenthash=BOhwVgto";
+} from "./chunk~6b8ddcaac8.js?contenthash=D-4Bm3-p";
 import {
   i as sme,
   n as fl,
   r as cme,
   t as pl,
-} from "./chunk~008c00a198.js?contenthash=CsLmQSrR";
+} from "./chunk~008c00a198.js?contenthash=BFxl-7uB";
 import {
   A as lme,
   B as ume,
@@ -1466,7 +1466,7 @@ import {
   w as Xme,
   y as Zme,
   z as Qme,
-} from "./chunk~cbbb6ae37c.js?contenthash=_XWHskjb";
+} from "./chunk~cbbb6ae37c.js?contenthash=BHSwZhtL";
 import { t as $me } from "./chunk~9302435e81.js?contenthash=DpC9ZrAj";
 import {
   c as yl,
@@ -1476,7 +1476,7 @@ import {
   o as nhe,
   s as xl,
   t as Sl,
-} from "./chunk~25756a3d72.js?contenthash=CsR1QIsb";
+} from "./chunk~25756a3d72.js?contenthash=BF83VXEn";
 import {
   a as Cl,
   c as rhe,
@@ -1573,7 +1573,7 @@ import {
   w as oge,
   y as sge,
   z as cge,
-} from "./library.js?contenthash=leULuL-t";
+} from "./library.js?contenthash=U-QAYmgs";
 import {
   a as lge,
   c as uge,
@@ -1581,7 +1581,7 @@ import {
   s as Zl,
   t as Ql,
   u as fge,
-} from "./chunk~10c934b72c.js?contenthash=BGxXrsRW";
+} from "./chunk~10c934b72c.js?contenthash=CJhAzww8";
 import {
   n as $l,
   r as pge,
@@ -1620,7 +1620,7 @@ import {
   n as au,
   r as Lge,
   t as ou,
-} from "./chunk~c55d6473b2.js?contenthash=CDnYsgLf";
+} from "./chunk~c55d6473b2.js?contenthash=D_qO1FHe";
 import {
   a as Rge,
   c as zge,
@@ -1680,7 +1680,7 @@ import {
   x as x_e,
   y as S_e,
   z as C_e,
-} from "./chunk~b0b4327181.js?contenthash=D1PDOs-O";
+} from "./chunk~b0b4327181.js?contenthash=DsprnhYF";
 import {
   a as w_e,
   i as T_e,
@@ -1688,13 +1688,13 @@ import {
   o as Cu,
   r as D_e,
   t as O_e,
-} from "./chunk~73f829e6f9.js?contenthash=-yhZCV-5";
+} from "./chunk~73f829e6f9.js?contenthash=CEonGu7i";
 import {
   a as k_e,
   d as wu,
   r as Tu,
   t as Eu,
-} from "./chunk~70c16cc80c.js?contenthash=CfWm34gk";
+} from "./chunk~70c16cc80c.js?contenthash=Cw2fuhhS";
 import {
   A as Du,
   B as A_e,
@@ -1757,7 +1757,7 @@ import {
   y as Tve,
   yt as Iu,
   z as Eve,
-} from "./chunk~a19d1add1e.js?contenthash=DEPWFFxn";
+} from "./chunk~a19d1add1e.js?contenthash=BpTx_4yt";
 import {
   a as Dve,
   c as Ove,
@@ -1774,7 +1774,7 @@ import {
   s as Rve,
   t as zve,
   u as Bve,
-} from "./chunk~9a3ef4764b.js?contenthash=Cu8pOxqM";
+} from "./chunk~9a3ef4764b.js?contenthash=BOMCsOnO";
 import { t as Ru } from "./chunk~e29b7ee76a.js?contenthash=C5wReuyi";
 import { t as zu } from "./chunk~726542bc75.js?contenthash=KLiYTi2d";
 import {
@@ -1783,7 +1783,7 @@ import {
   r as Vu,
   s as Hu,
   t as Hve,
-} from "./chunk~b980797e15.js?contenthash=FxNdHYEl";
+} from "./chunk~b980797e15.js?contenthash=qDlKd5h4";
 import {
   a as Uve,
   c as Uu,
@@ -1816,7 +1816,7 @@ import {
   v as cye,
   x as lye,
   y as uye,
-} from "./chunk~a7c5e71e12.js?contenthash=B0y_4aTj";
+} from "./chunk~a7c5e71e12.js?contenthash=BZZ_8z5Z";
 import {
   G as dye,
   H as Xu,
@@ -1859,7 +1859,7 @@ import {
   w as Rye,
   x as zye,
   y as Bye,
-} from "./chunk~8681f5c764.js?contenthash=B60DViQH";
+} from "./chunk~8681f5c764.js?contenthash=DXSdoRbP";
 import {
   a as ad,
   f as od,
@@ -1870,14 +1870,14 @@ import {
   p as ld,
   r as Uye,
   u as Wye,
-} from "./chunk~a292304e38.js?contenthash=BuG6-nlt";
+} from "./chunk~a292304e38.js?contenthash=DLnYNlWv";
 import {
   a as Gye,
   i as Kye,
   n as ud,
   r as dd,
   t as fd,
-} from "./chunk~95681666c7.js?contenthash=BydwjOO9";
+} from "./chunk~95681666c7.js?contenthash=OHId65yj";
 import {
   a as qye,
   i as Jye,
@@ -1885,7 +1885,7 @@ import {
   o as md,
   s as Yye,
   t as hd,
-} from "./chunk~5f339e9a5f.js?contenthash=DSHA0BOy";
+} from "./chunk~5f339e9a5f.js?contenthash=Cz1qzqdo";
 import {
   C as gd,
   S as Xye,
@@ -1910,7 +1910,7 @@ import {
   v as tbe,
   x as jd,
   y as Md,
-} from "./chunk~4c84692d6e.js?contenthash=CkWZa7Ln";
+} from "./chunk~4c84692d6e.js?contenthash=Dz2kDK5h";
 import {
   $ as Nd,
   A as nbe,
@@ -2014,14 +2014,14 @@ import {
   w as tf,
   x as nf,
   y as rf,
-} from "./chunk~6a0f174a11.js?contenthash=DpAupMTk";
-import { t as af } from "./chunk~198b531c82.js?contenthash=Cry44iZa";
+} from "./chunk~6a0f174a11.js?contenthash=VZEI5nuo";
+import { t as af } from "./chunk~198b531c82.js?contenthash=Ih4XhBAB";
 import {
   n as of,
   r as Cxe,
   t as sf,
 } from "./chunk~ee1261e57e.js?contenthash=DchKOGo_";
-import { t as wxe } from "./chunk~92931c6310.js?contenthash=bkd3ehqZ";
+import { t as wxe } from "./chunk~92931c6310.js?contenthash=TnMnPAa-";
 import {
   C as Txe,
   D as Exe,
@@ -2041,8 +2041,8 @@ import {
   t as Lxe,
   w as Rxe,
   x as zxe,
-} from "./chunk~967b42dac9.js?contenthash=BFdV-oBA";
-import { n as Bxe, t as Vxe } from "./chunk~7b4b9eb713.js?contenthash=Ce9uOHy0";
+} from "./chunk~967b42dac9.js?contenthash=CdrRkQQv";
+import { n as Bxe, t as Vxe } from "./chunk~7b4b9eb713.js?contenthash=D0uiBSv8";
 import {
   a as Hxe,
   i as Uxe,
@@ -48763,7 +48763,7 @@ var sNe = class {
       let { BroadcastWatchStore: e } = await Dn(
         async () => {
           let { BroadcastWatchStore: e } = await import(
-            `./chunk~10c934b72c.js?contenthash=BGxXrsRW`
+            `./chunk~10c934b72c.js?contenthash=CJhAzww8`
           ).then((e) => e.i);
           return { BroadcastWatchStore: e };
         },
@@ -72656,7 +72656,7 @@ function PZe() {
 }
 var FZe = q.lazy(() =>
   Dn(
-    () => import(`./chunk~0550778148.js?contenthash=BS5cNY0M`),
+    () => import(`./chunk~0550778148.js?contenthash=Dc3h69g-`),
     __vite__mapDeps([
       15, 1, 2, 16, 17, 6, 18, 4, 5, 7, 8, 3, 9, 12, 19, 20, 14, 21, 22, 23, 24,
     ]),
@@ -85173,7 +85173,7 @@ function f7e(e, t) {
 var p7e = q.lazy(() =>
   Dn(
     () =>
-      import(`./chunk~1be18041c2.js?contenthash=B-2dPcdR`).then((e) => ({
+      import(`./chunk~1be18041c2.js?contenthash=Ctgwopeg`).then((e) => ({
         default: e.ShareEventDialogBody,
       })),
     __vite__mapDeps([
@@ -109405,7 +109405,7 @@ function w_t(e) {
 }
 var T_t = q.lazy(() =>
     Dn(
-      () => import(`./chunk~fe021c3c3a.js?contenthash=DBAebjNS`),
+      () => import(`./chunk~fe021c3c3a.js?contenthash=C9utnw3K`),
       __vite__mapDeps([
         53, 1, 2, 16, 17, 6, 18, 4, 5, 7, 8, 3, 9, 12, 19, 20, 14, 21, 54, 26,
         27, 28, 29, 10, 13, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 0, 11, 55,
@@ -111602,7 +111602,7 @@ var dC = class extends q.Component {
 var X_t = q.lazy(() =>
     Dn(
       () =>
-        import(`./chunk~eee3bbd4cd.js?contenthash=CJvj2pgG`).then((e) => e.r),
+        import(`./chunk~eee3bbd4cd.js?contenthash=DzDDG5FX`).then((e) => e.r),
       __vite__mapDeps([
         54, 1, 2, 17, 6, 18, 4, 5, 7, 8, 3, 9, 12, 19, 20, 16, 14, 21, 26, 27,
         28, 29, 10, 13, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 0, 11, 55, 56,
@@ -116852,7 +116852,7 @@ function avt(e) {
 }
 var ovt = q.lazy(() =>
     Dn(
-      () => import(`./chunk~4b79ccdaa8.js?contenthash=JuodE0ta`),
+      () => import(`./chunk~4b79ccdaa8.js?contenthash=BGu58PLp`),
       __vite__mapDeps([
         59, 1, 2, 17, 6, 18, 4, 5, 7, 8, 3, 9, 12, 19, 20, 16, 14, 21, 0, 10,
         11, 13, 60, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40,
@@ -132470,7 +132470,7 @@ var zTt,
   VTt = 1280,
   HTt = q.lazy(() =>
     Dn(
-      () => import(`./chunk~fc13f9dff4.js?contenthash=BolgRk1q`),
+      () => import(`./chunk~fc13f9dff4.js?contenthash=D1NLd6IO`),
       __vite__mapDeps([
         67, 1, 2, 17, 6, 18, 4, 5, 7, 8, 3, 9, 12, 19, 20, 68, 41, 29, 38, 22,
         23, 69, 70,
@@ -163762,7 +163762,7 @@ function DA(e) {
     }),
     `../../localization/steamui_${e}.json`,
     4,
-  );
+  ).then((e) => e.default);
 }
 function BWt(e) {
   return fA(
@@ -163962,7 +163962,7 @@ function BWt(e) {
     }),
     `../../../../shared/localization/shared_${e}.json`,
     7,
-  );
+  ).then((e) => e.default);
 }
 function VWt(e) {
   return Rl()
@@ -163983,7 +163983,7 @@ function VWt(e) {
         }),
         `../../localization/reducedui_${e}.json`,
         4,
-      )
+      ).then((e) => e.default)
     : Promise.resolve({});
 }
 async function HWt() {
@@ -192082,7 +192082,7 @@ function V2t(e) {
     }),
     `../../localization/friendsui_${e}.json`,
     4,
-  );
+  ).then((e) => e.default);
 }
 var H2t = {
   koreana: `korean`,
@@ -283476,7 +283476,7 @@ var Adr = `Rt1W3uXgXFk-`,
   cfr = q.lazy(() =>
     Dn(
       () =>
-        import(`./chunk~486e25f986.js?contenthash=C5V1wj93`).then((e) => ({
+        import(`./chunk~486e25f986.js?contenthash=BKxafFlk`).then((e) => ({
           default: e.AwardIconList,
         })),
       __vite__mapDeps([71, 1, 2, 6, 18, 4, 5, 7, 8, 3, 9, 12, 19, 72]),
@@ -323459,7 +323459,7 @@ function sKr(e) {
 }
 var cKr = q.lazy(() =>
     Dn(
-      () => import(`./chunk~3199095768.js?contenthash=Caa0lUJp`),
+      () => import(`./chunk~3199095768.js?contenthash=DDXiezgi`),
       [],
       import.meta.url,
     ),
@@ -324012,7 +324012,7 @@ function RKr(e) {
     [r] = Y9(`b24HourClock`),
     i = dQ(Fn(G9.CurrentTimeZoneID)),
     a = t.nSteamVersion > 0 ? t.nSteamVersion.toString() : `local`,
-    o = Ie(1797372577, r, i),
+    o = Ie(1797450360, r, i),
     s = ((t.nCPUHz || 0) / 1e3 / 1e3 / 1e3).toFixed(2) + ` GHz`,
     c = Bu(t.nSystemRAMSizeMB * 1024 * 1024, 0),
     l = Bu(t.nVideoRAMSizeMB * 1024 * 1024, 0),
@@ -331166,7 +331166,7 @@ function T0r(e) {
 }
 var E0r = q.lazy(() =>
   Dn(
-    () => import(`./chunk~91057a6c77.js?contenthash=C-XMhQFr`),
+    () => import(`./chunk~91057a6c77.js?contenthash=K0hXaMSL`),
     __vite__mapDeps([
       73, 1, 2, 17, 6, 18, 4, 5, 7, 8, 3, 9, 12, 19, 20, 16, 14, 21, 26, 27, 28,
       29, 10, 13, 30, 31, 32, 33, 34, 35, 36, 74, 41, 38, 11, 75, 76, 77, 78,
@@ -339926,7 +339926,7 @@ var Iei = `BWLiOQeNSPs-`,
   zei = (0, q.lazy)(() =>
     Dn(
       () =>
-        import(`./chunk~0a349b2968.js?contenthash=BGeAXCDJ`).then((e) => ({
+        import(`./chunk~0a349b2968.js?contenthash=D_WNprOl`).then((e) => ({
           default: e.PinnedAchievementsList,
         })),
       __vite__mapDeps([
@@ -340632,7 +340632,7 @@ var mti = H(function (e) {
   }),
   hti = q.lazy(() =>
     Dn(
-      () => import(`./chunk~37f46d878b.js?contenthash=BzdXwDXX`),
+      () => import(`./chunk~37f46d878b.js?contenthash=k_P9_CWY`),
       [],
       import.meta.url,
     ),
@@ -344749,7 +344749,7 @@ function Oai(e) {
 }
 var kai = q.lazy(() =>
   Dn(
-    () => import(`./chunk~61cfadc62b.js?contenthash=D5bB37uO`),
+    () => import(`./chunk~61cfadc62b.js?contenthash=BuWF1VPi`),
     __vite__mapDeps([
       82, 1, 2, 16, 17, 6, 18, 4, 5, 7, 8, 3, 9, 12, 19, 20, 14, 21,
     ]),
@@ -344800,7 +344800,7 @@ function Aai(e) {
 var jai = q.Fragment,
   Mai = q.lazy(() =>
     Dn(
-      () => import(`./chunk~03f221b53a.js?contenthash=P1WkiKrI`),
+      () => import(`./chunk~03f221b53a.js?contenthash=B9D_5D9G`),
       [],
       import.meta.url,
     ),
@@ -365567,7 +365567,7 @@ var ASi = `_8eEm0FMiv8s-`,
                   await Dn(
                     async () => {
                       let { default: e } = await import(
-                        `./chunk~eee3bbd4cd.js?contenthash=CJvj2pgG`
+                        `./chunk~eee3bbd4cd.js?contenthash=DzDDG5FX`
                       ).then((e) => e.r);
                       return { default: e };
                     },
@@ -366573,7 +366573,7 @@ var Uwi = 56,
   Wwi = 136,
   Gwi = q.lazy(() =>
     Dn(
-      () => import(`./chunk~404eafa76f.js?contenthash=Dg1F_TmI`),
+      () => import(`./chunk~404eafa76f.js?contenthash=CxIoYa_t`),
       __vite__mapDeps([
         83, 1, 2, 17, 6, 18, 4, 5, 7, 8, 3, 9, 12, 19, 20, 16, 14, 21, 26, 27,
         28, 29, 10, 13, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 0, 11, 60, 40,
@@ -381967,7 +381967,7 @@ var FIi = `bJ4Imc3knvY-`,
   qIi;
 async function JIi() {
   let e = await Dn(
-    () => import(`./chunk~51a72c6b13.js?contenthash=BPr1kL50`),
+    () => import(`./chunk~51a72c6b13.js?contenthash=CTzRGVb7`),
     __vite__mapDeps([
       85, 1, 2, 17, 6, 18, 4, 5, 7, 8, 3, 9, 12, 19, 20, 16, 14, 21, 26, 27, 28,
       29, 10, 13, 30, 31, 32, 33, 34, 35, 36, 42, 37, 38, 39, 11, 43, 44, 45,
@@ -387374,7 +387374,7 @@ function kUi() {
       a.nSteamVersion > 0
         ? a.nSteamVersion.toString()
         : A(`#Settings_System_SteamLocalBuild`),
-    s = Ie(1797372577, e, t),
+    s = Ie(1797450360, e, t),
     c = a.sSteamBuildDate,
     l = gt() ? ` GMT+0000` : ` GMT-0800`,
     u = Date.parse(c + l) / 1e3,
@@ -388360,7 +388360,7 @@ var IWi = 1024,
   VWi = `ud7CNjXN20U-`,
   HWi = q.lazy(() =>
     Dn(
-      () => import(`./chunk~37f46d878b.js?contenthash=BzdXwDXX`),
+      () => import(`./chunk~37f46d878b.js?contenthash=k_P9_CWY`),
       [],
       import.meta.url,
     ),
@@ -388396,7 +388396,7 @@ function KWi(e) {
 var qWi = `ASeGpOxEMuk-`,
   JWi = q.lazy(() =>
     Dn(
-      () => import(`./chunk~0ccfa34748.js?contenthash=BoVxpUpq`),
+      () => import(`./chunk~0ccfa34748.js?contenthash=BOm2iTyv`),
       [],
       import.meta.url,
     ),
@@ -394075,7 +394075,7 @@ function $Ki() {
 }
 var eqi = q.lazy(() =>
   Dn(
-    () => import(`./chunk~afd6b5d460.js?contenthash=DGgARdFJ`),
+    () => import(`./chunk~afd6b5d460.js?contenthash=DsAo1cUC`),
     __vite__mapDeps([
       87, 1, 2, 16, 17, 6, 18, 4, 5, 7, 8, 3, 9, 12, 19, 20, 14, 21, 31, 32, 33,
       34, 82, 88,
@@ -406207,204 +406207,8 @@ async function L8i() {
   let e = O.LANGUAGE,
     t = null;
   try {
-    t = await fA(
-      Object.assign({
-        "../../localization/steampops_arabic.json": () =>
-          Dn(
-            () => import(`./chunk~b5a1b72866.js?contenthash=BsYa_Z-1`),
-            [],
-            import.meta.url,
-          ),
-        "../../localization/steampops_brazilian.json": () =>
-          Dn(
-            () => import(`./chunk~8d80ab40bf.js?contenthash=CLThpubF`),
-            [],
-            import.meta.url,
-          ),
-        "../../localization/steampops_bulgarian.json": () =>
-          Dn(
-            () => import(`./chunk~bd8de83f07.js?contenthash=CIZpG6N3`),
-            [],
-            import.meta.url,
-          ),
-        "../../localization/steampops_czech.json": () =>
-          Dn(
-            () => import(`./chunk~1f111500bb.js?contenthash=DOsZ-DtK`),
-            [],
-            import.meta.url,
-          ),
-        "../../localization/steampops_danish.json": () =>
-          Dn(
-            () => import(`./chunk~b3bfa0712a.js?contenthash=BnaQB5Hj`),
-            [],
-            import.meta.url,
-          ),
-        "../../localization/steampops_dutch.json": () =>
-          Dn(
-            () => import(`./chunk~d45ddec7ab.js?contenthash=DqoN50-B`),
-            [],
-            import.meta.url,
-          ),
-        "../../localization/steampops_english.json": () =>
-          Dn(
-            () => import(`./chunk~50348b6349.js?contenthash=BtKE-4rH`),
-            [],
-            import.meta.url,
-          ),
-        "../../localization/steampops_finnish.json": () =>
-          Dn(
-            () => import(`./chunk~43b96e0abc.js?contenthash=CD0U8yfE`),
-            [],
-            import.meta.url,
-          ),
-        "../../localization/steampops_french.json": () =>
-          Dn(
-            () => import(`./chunk~d9e5cc95ed.js?contenthash=bpyzt7kk`),
-            [],
-            import.meta.url,
-          ),
-        "../../localization/steampops_german.json": () =>
-          Dn(
-            () => import(`./chunk~8796790cdc.js?contenthash=jvv8G_fP`),
-            [],
-            import.meta.url,
-          ),
-        "../../localization/steampops_greek.json": () =>
-          Dn(
-            () => import(`./chunk~f1987b3b66.js?contenthash=COk2_HLa`),
-            [],
-            import.meta.url,
-          ),
-        "../../localization/steampops_hungarian.json": () =>
-          Dn(
-            () => import(`./chunk~05514bc715.js?contenthash=D7uKcW4L`),
-            [],
-            import.meta.url,
-          ),
-        "../../localization/steampops_indonesian.json": () =>
-          Dn(
-            () => import(`./chunk~50382a03e3.js?contenthash=930x61D8`),
-            [],
-            import.meta.url,
-          ),
-        "../../localization/steampops_italian.json": () =>
-          Dn(
-            () => import(`./chunk~df8e0e53e4.js?contenthash=B1eBfWM2`),
-            [],
-            import.meta.url,
-          ),
-        "../../localization/steampops_japanese.json": () =>
-          Dn(
-            () => import(`./chunk~d5b9d8f614.js?contenthash=BBfthp8f`),
-            [],
-            import.meta.url,
-          ),
-        "../../localization/steampops_koreana.json": () =>
-          Dn(
-            () => import(`./chunk~d6b6117d12.js?contenthash=D7Vcl42n`),
-            [],
-            import.meta.url,
-          ),
-        "../../localization/steampops_latam.json": () =>
-          Dn(
-            () => import(`./chunk~6d89b744f2.js?contenthash=CyxnXMNL`),
-            [],
-            import.meta.url,
-          ),
-        "../../localization/steampops_malay.json": () =>
-          Dn(
-            () => import(`./chunk~946e60f143.js?contenthash=ozIJ8paI`),
-            [],
-            import.meta.url,
-          ),
-        "../../localization/steampops_norwegian.json": () =>
-          Dn(
-            () => import(`./chunk~ecf5874396.js?contenthash=l3ajHdTJ`),
-            [],
-            import.meta.url,
-          ),
-        "../../localization/steampops_polish.json": () =>
-          Dn(
-            () => import(`./chunk~1a85499805.js?contenthash=hkSVFCZa`),
-            [],
-            import.meta.url,
-          ),
-        "../../localization/steampops_portuguese.json": () =>
-          Dn(
-            () => import(`./chunk~e4d05910f2.js?contenthash=D3Xjw0ft`),
-            [],
-            import.meta.url,
-          ),
-        "../../localization/steampops_romanian.json": () =>
-          Dn(
-            () => import(`./chunk~20a4f66ec6.js?contenthash=ECC6IAFk`),
-            [],
-            import.meta.url,
-          ),
-        "../../localization/steampops_russian.json": () =>
-          Dn(
-            () => import(`./chunk~aacc2ac905.js?contenthash=DLOu2Vnq`),
-            [],
-            import.meta.url,
-          ),
-        "../../localization/steampops_schinese.json": () =>
-          Dn(
-            () => import(`./chunk~71358b38e5.js?contenthash=nJYT1KFN`),
-            [],
-            import.meta.url,
-          ),
-        "../../localization/steampops_spanish.json": () =>
-          Dn(
-            () => import(`./chunk~d6a6c62aa3.js?contenthash=D49MucA9`),
-            [],
-            import.meta.url,
-          ),
-        "../../localization/steampops_swedish.json": () =>
-          Dn(
-            () => import(`./chunk~51c0f0db07.js?contenthash=CaczOr-X`),
-            [],
-            import.meta.url,
-          ),
-        "../../localization/steampops_tchinese.json": () =>
-          Dn(
-            () => import(`./chunk~2551863ccc.js?contenthash=B8Pg7eiN`),
-            [],
-            import.meta.url,
-          ),
-        "../../localization/steampops_thai.json": () =>
-          Dn(
-            () => import(`./chunk~57909bd964.js?contenthash=CRJkXVm_`),
-            [],
-            import.meta.url,
-          ),
-        "../../localization/steampops_turkish.json": () =>
-          Dn(
-            () => import(`./chunk~47cd5650c5.js?contenthash=DqpbwU50`),
-            [],
-            import.meta.url,
-          ),
-        "../../localization/steampops_ukrainian.json": () =>
-          Dn(
-            () => import(`./chunk~4a811d932f.js?contenthash=DppM9GNr`),
-            [],
-            import.meta.url,
-          ),
-        "../../localization/steampops_vietnamese.json": () =>
-          Dn(
-            () => import(`./chunk~57d5b259a9.js?contenthash=Cc6fwRFz`),
-            [],
-            import.meta.url,
-          ),
-      }),
-      `../../localization/steampops_${e}.json`,
-      4,
-    );
-  } catch {}
-  let n = null;
-  try {
-    let r = an.GetLanguageFallback(e);
-    if (r != e) {
-      n = await fA(
+    t = (
+      await fA(
         Object.assign({
           "../../localization/steampops_arabic.json": () =>
             Dn(
@@ -406593,9 +406397,209 @@ async function L8i() {
               import.meta.url,
             ),
         }),
-        `../../localization/steampops_${r}.json`,
+        `../../localization/steampops_${e}.json`,
         4,
-      );
+      )
+    ).default;
+  } catch {}
+  let n = null;
+  try {
+    let r = an.GetLanguageFallback(e);
+    if (r != e) {
+      n = (
+        await fA(
+          Object.assign({
+            "../../localization/steampops_arabic.json": () =>
+              Dn(
+                () => import(`./chunk~b5a1b72866.js?contenthash=BsYa_Z-1`),
+                [],
+                import.meta.url,
+              ),
+            "../../localization/steampops_brazilian.json": () =>
+              Dn(
+                () => import(`./chunk~8d80ab40bf.js?contenthash=CLThpubF`),
+                [],
+                import.meta.url,
+              ),
+            "../../localization/steampops_bulgarian.json": () =>
+              Dn(
+                () => import(`./chunk~bd8de83f07.js?contenthash=CIZpG6N3`),
+                [],
+                import.meta.url,
+              ),
+            "../../localization/steampops_czech.json": () =>
+              Dn(
+                () => import(`./chunk~1f111500bb.js?contenthash=DOsZ-DtK`),
+                [],
+                import.meta.url,
+              ),
+            "../../localization/steampops_danish.json": () =>
+              Dn(
+                () => import(`./chunk~b3bfa0712a.js?contenthash=BnaQB5Hj`),
+                [],
+                import.meta.url,
+              ),
+            "../../localization/steampops_dutch.json": () =>
+              Dn(
+                () => import(`./chunk~d45ddec7ab.js?contenthash=DqoN50-B`),
+                [],
+                import.meta.url,
+              ),
+            "../../localization/steampops_english.json": () =>
+              Dn(
+                () => import(`./chunk~50348b6349.js?contenthash=BtKE-4rH`),
+                [],
+                import.meta.url,
+              ),
+            "../../localization/steampops_finnish.json": () =>
+              Dn(
+                () => import(`./chunk~43b96e0abc.js?contenthash=CD0U8yfE`),
+                [],
+                import.meta.url,
+              ),
+            "../../localization/steampops_french.json": () =>
+              Dn(
+                () => import(`./chunk~d9e5cc95ed.js?contenthash=bpyzt7kk`),
+                [],
+                import.meta.url,
+              ),
+            "../../localization/steampops_german.json": () =>
+              Dn(
+                () => import(`./chunk~8796790cdc.js?contenthash=jvv8G_fP`),
+                [],
+                import.meta.url,
+              ),
+            "../../localization/steampops_greek.json": () =>
+              Dn(
+                () => import(`./chunk~f1987b3b66.js?contenthash=COk2_HLa`),
+                [],
+                import.meta.url,
+              ),
+            "../../localization/steampops_hungarian.json": () =>
+              Dn(
+                () => import(`./chunk~05514bc715.js?contenthash=D7uKcW4L`),
+                [],
+                import.meta.url,
+              ),
+            "../../localization/steampops_indonesian.json": () =>
+              Dn(
+                () => import(`./chunk~50382a03e3.js?contenthash=930x61D8`),
+                [],
+                import.meta.url,
+              ),
+            "../../localization/steampops_italian.json": () =>
+              Dn(
+                () => import(`./chunk~df8e0e53e4.js?contenthash=B1eBfWM2`),
+                [],
+                import.meta.url,
+              ),
+            "../../localization/steampops_japanese.json": () =>
+              Dn(
+                () => import(`./chunk~d5b9d8f614.js?contenthash=BBfthp8f`),
+                [],
+                import.meta.url,
+              ),
+            "../../localization/steampops_koreana.json": () =>
+              Dn(
+                () => import(`./chunk~d6b6117d12.js?contenthash=D7Vcl42n`),
+                [],
+                import.meta.url,
+              ),
+            "../../localization/steampops_latam.json": () =>
+              Dn(
+                () => import(`./chunk~6d89b744f2.js?contenthash=CyxnXMNL`),
+                [],
+                import.meta.url,
+              ),
+            "../../localization/steampops_malay.json": () =>
+              Dn(
+                () => import(`./chunk~946e60f143.js?contenthash=ozIJ8paI`),
+                [],
+                import.meta.url,
+              ),
+            "../../localization/steampops_norwegian.json": () =>
+              Dn(
+                () => import(`./chunk~ecf5874396.js?contenthash=l3ajHdTJ`),
+                [],
+                import.meta.url,
+              ),
+            "../../localization/steampops_polish.json": () =>
+              Dn(
+                () => import(`./chunk~1a85499805.js?contenthash=hkSVFCZa`),
+                [],
+                import.meta.url,
+              ),
+            "../../localization/steampops_portuguese.json": () =>
+              Dn(
+                () => import(`./chunk~e4d05910f2.js?contenthash=D3Xjw0ft`),
+                [],
+                import.meta.url,
+              ),
+            "../../localization/steampops_romanian.json": () =>
+              Dn(
+                () => import(`./chunk~20a4f66ec6.js?contenthash=ECC6IAFk`),
+                [],
+                import.meta.url,
+              ),
+            "../../localization/steampops_russian.json": () =>
+              Dn(
+                () => import(`./chunk~aacc2ac905.js?contenthash=DLOu2Vnq`),
+                [],
+                import.meta.url,
+              ),
+            "../../localization/steampops_schinese.json": () =>
+              Dn(
+                () => import(`./chunk~71358b38e5.js?contenthash=nJYT1KFN`),
+                [],
+                import.meta.url,
+              ),
+            "../../localization/steampops_spanish.json": () =>
+              Dn(
+                () => import(`./chunk~d6a6c62aa3.js?contenthash=D49MucA9`),
+                [],
+                import.meta.url,
+              ),
+            "../../localization/steampops_swedish.json": () =>
+              Dn(
+                () => import(`./chunk~51c0f0db07.js?contenthash=CaczOr-X`),
+                [],
+                import.meta.url,
+              ),
+            "../../localization/steampops_tchinese.json": () =>
+              Dn(
+                () => import(`./chunk~2551863ccc.js?contenthash=B8Pg7eiN`),
+                [],
+                import.meta.url,
+              ),
+            "../../localization/steampops_thai.json": () =>
+              Dn(
+                () => import(`./chunk~57909bd964.js?contenthash=CRJkXVm_`),
+                [],
+                import.meta.url,
+              ),
+            "../../localization/steampops_turkish.json": () =>
+              Dn(
+                () => import(`./chunk~47cd5650c5.js?contenthash=DqpbwU50`),
+                [],
+                import.meta.url,
+              ),
+            "../../localization/steampops_ukrainian.json": () =>
+              Dn(
+                () => import(`./chunk~4a811d932f.js?contenthash=DppM9GNr`),
+                [],
+                import.meta.url,
+              ),
+            "../../localization/steampops_vietnamese.json": () =>
+              Dn(
+                () => import(`./chunk~57d5b259a9.js?contenthash=Cc6fwRFz`),
+                [],
+                import.meta.url,
+              ),
+          }),
+          `../../localization/steampops_${r}.json`,
+          4,
+        )
+      ).default;
       for (let [e, r] of Object.entries(n)) e in t || (t[e] = r);
     }
   } catch {}
@@ -407303,7 +407307,7 @@ var x5i = class {
   },
   S5i = q.lazy(() =>
     Dn(
-      () => import(`./chunk~7f7a933e18.js?contenthash=BiX88ORC`),
+      () => import(`./chunk~7f7a933e18.js?contenthash=DLTO0WAq`),
       [],
       import.meta.url,
     ),
@@ -408812,7 +408816,7 @@ function x7i() {
 }
 var S7i = q.lazy(() =>
   Dn(
-    () => import(`./chunk~61cfadc62b.js?contenthash=D5bB37uO`),
+    () => import(`./chunk~61cfadc62b.js?contenthash=BuWF1VPi`),
     __vite__mapDeps([
       82, 1, 2, 16, 17, 6, 18, 4, 5, 7, 8, 3, 9, 12, 19, 20, 14, 21,
     ]),

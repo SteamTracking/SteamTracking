@@ -17,16 +17,16 @@ import {
   yt as f,
 } from "./chunk~01cfc309bf.js";
 import {
-  Fs as p,
+  Bs as p,
   Is as m,
-  Ls as h,
-  Ms as ee,
-  Ns as te,
-  Os as g,
-  T as ne,
-  ca as re,
-  vn as _,
-  zs as ie,
+  Ls as ee,
+  Ns as h,
+  Ps as te,
+  Rs as ne,
+  T as re,
+  ks as g,
+  la as _,
+  vn as ie,
 } from "./chunk~3f4314f3b4.js";
 import { t as ae } from "./chunk~eefd71512b.js";
 import {
@@ -1882,7 +1882,7 @@ var Yn = `A5DZIArSiNc-`,
                   },
                   src: this.props.uploadFile.dataUrl,
                 }),
-                (0, L.jsx)(ne, {
+                (0, L.jsx)(re, {
                   bLockAspectRatio: !0,
                   bDisableLink: !0,
                   index: 0,
@@ -2169,13 +2169,13 @@ var dr = 960,
         u = !!er(this.fileType),
         d = ``,
         f = !1,
-        m;
+        p;
       return (
         a
           ? l
             ? (d = E(`#ImageUpload_InvalidFileType`))
             : c
-              ? (d = E(`#ImageUpload_InvalidFormat`, p(t) ?? ``))
+              ? (d = E(`#ImageUpload_InvalidFormat`, m(t) ?? ``))
               : !s && !u
                 ? (d = E(`#ImageUpload_InvalidResolution`, H(n), H(r)))
                 : o
@@ -2184,13 +2184,13 @@ var dr = 960,
                       (f = !0))
                     : ((Array.isArray(n) && this.width != H(n)) ||
                         (Array.isArray(r) && this.height != H(r))) &&
-                      ((m ??= []),
-                      m.push(E(`#ImageUpload_PreferredDimension`, H(n), H(r))))
+                      ((p ??= []),
+                      p.push(E(`#ImageUpload_PreferredDimension`, H(n), H(r))))
                   : (d = E(`#ImageUpload_TooSmall`, H(n), H(r)))
           : (d = E(`#ImageUpload_InvalidFormatSelected`)),
         {
           error: d,
-          warnings: m,
+          warnings: p,
           needsCrop: f,
           match: this.GetCurrentImageOption(),
         }
@@ -2469,8 +2469,8 @@ var q = class extends Tr {
     return this.AddImageForLanguage(e, n);
   }
   async AddImageForLanguage(e, t) {
-    if (!ee(e.type) && !(pe.is_support && te(e.type))) return !1;
-    let n = await m(e, te(e.type));
+    if (!h(e.type) && !(pe.is_support && te(e.type))) return !1;
+    let n = await ee(e, te(e.type));
     if (!n) return !1;
     let r = new vr(
       e,
@@ -2478,7 +2478,7 @@ var q = class extends Tr {
       t,
       this.m_rgImageOptions,
       n.src,
-      h(n),
+      ne(n),
       n,
       this.m_localizedImageGroupPrimaryImage,
     );
@@ -2651,7 +2651,7 @@ var Nr = o((e) => {
     F.useEffect(() => {
       m(n);
     }, [m, n]);
-    let h = (e) => {
+    let ee = (e) => {
         let t = new k(Me.CLANSTEAMID);
         Te(
           (0, L.jsx)(or, {
@@ -2661,7 +2661,7 @@ var Nr = o((e) => {
           P(e) ?? window,
         );
       },
-      ee = (e) => {
+      h = (e) => {
         let t = P(e) ?? window,
           n = p.GetUploadImages()[0];
         Te(
@@ -2730,8 +2730,7 @@ var Nr = o((e) => {
               },
             }),
         !!ne && (0, L.jsx)(`p`, { children: ne }),
-        re &&
-          (0, L.jsx)(x, { onClick: ee, children: E(`#BBCode_ResizeImage`) }),
+        re && (0, L.jsx)(x, { onClick: h, children: E(`#BBCode_ResizeImage`) }),
         _ &&
           _.bCropped &&
           (0, L.jsxs)(L.Fragment, {
@@ -2747,7 +2746,10 @@ var Nr = o((e) => {
                   }),
             ],
           }),
-        (0, L.jsx)(x, { onClick: h, children: E(`#BBCode_ChooseImage`, r, i) }),
+        (0, L.jsx)(x, {
+          onClick: ee,
+          children: E(`#BBCode_ChooseImage`, r, i),
+        }),
       ],
     });
   }),
@@ -2852,7 +2854,7 @@ var Ir,
         if (t && t.length > 0) {
           for (let e of [g.GetBaseURL(), g.GetBaseURLV2()])
             if (t.startsWith(e)) {
-              let n = `[img]` + ie + `/` + t.substr(e.length) + `[/img]`;
+              let n = `[img]` + p + `/` + t.substr(e.length) + `[/img]`;
               Y.replaceSelection(this.GetTextAreaRef()?.current, n);
               break;
             }
@@ -2870,9 +2872,7 @@ var Ir,
               N.COMMUNITY_CDN_URL + `public/images/sharedfiles/guides/`,
             fnTextareaRef: this.GetTextAreaRef,
             emoticonStore: this.props.emoticonStore,
-            supportBBCodes: this.props.limitBBCode
-              ? this.props.limitBBCode
-              : re,
+            supportBBCodes: this.props.limitBBCode ? this.props.limitBBCode : _,
             bSupportHTMLImport: this.props.bSupportHTMLImport,
             showFormatHelp: this.props.showFormatHelp,
             bEmbeddedInDialog: this.props.bEmbeddedInDialog,
@@ -2904,7 +2904,7 @@ var Ir,
               fnSetText: this.props.fnSetText,
               supportBBCodes: this.props.limitBBCode
                 ? this.props.limitBBCode
-                : re,
+                : _,
             }),
           }),
         ],
@@ -3636,30 +3636,30 @@ var zr = (e) => {
     [s, c] = F.useState(``),
     [l, u] = F.useState(void 0),
     [d, f] = F.useState(void 0),
-    { data: p } = Yt(),
-    { isLoading: m, data: h } = de(d?.GetAccountID()),
-    ee = () => {
+    { data: m } = Yt(),
+    { isLoading: ee, data: h } = de(d?.GetAccountID()),
+    te = () => {
       let n = `[speaker name="${t.trim()}"`;
       if (
         (r.trim().length > 0 && (n += ` title="${r}"`),
         a.trim().length > 0 && (n += ` company="${a}"`),
         l)
       ) {
-        let e = ie + `/` + l.clanAccountID + `/` + g.GetHashAndExt(l);
+        let e = p + `/` + l.clanAccountID + `/` + g.GetHashAndExt(l);
         n += ` photo="${e}"`;
       }
       (d && (n += ` steamid="${d.ConvertTo64BitString()}"`),
         (n += `]${s}[/speaker]`),
         Y.replaceSelection(e.textareaRef.current, n));
     },
-    te = t.trim().length != 0 && s.trim().length != 0;
+    ne = t.trim().length != 0 && s.trim().length != 0;
   return (0, L.jsx)(O, {
     strTitle: E(`#EventEditor_AddSpeaker`),
     strDescription: E(`#EventEditor_AddSpeaker_Desc`),
     closeModal: e.closeModal,
     onCancel: e.closeModal,
-    bOKDisabled: !te,
-    onOK: ee,
+    bOKDisabled: !ne,
+    onOK: te,
     className: hn,
     children: (0, L.jsxs)(`div`, {
       className: ln,
@@ -3697,7 +3697,7 @@ var zr = (e) => {
         }),
         (0, L.jsxs)(`div`, {
           children: [
-            m && (0, L.jsx)(ae, { string: E(`#Loading`), size: `small` }),
+            ee && (0, L.jsx)(ae, { string: E(`#Loading`), size: `small` }),
             d &&
               h &&
               (0, L.jsxs)(`a`, {
@@ -3723,7 +3723,7 @@ var zr = (e) => {
                 }),
                 (0, L.jsx)(x, {
                   onClick: (e) =>
-                    Ce((0, L.jsx)(Br, { friends: p ?? [], setSteamID: f }), e),
+                    Ce((0, L.jsx)(Br, { friends: m ?? [], setSteamID: f }), e),
                   children: E(`#EventEditor_SteamAccount_addfriend`),
                 }),
                 (0, L.jsx)(x, {
@@ -3774,7 +3774,7 @@ var zr = (e) => {
               className: `DialogLabel`,
               children: E(`#Button_Preview`),
             }),
-            (0, L.jsx)(_, {
+            (0, L.jsx)(ie, {
               company: a,
               name: t,
               title: r,

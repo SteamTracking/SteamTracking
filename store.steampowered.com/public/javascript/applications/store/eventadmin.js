@@ -21,11 +21,11 @@ import {
 import {
   G as y,
   a as b,
-  f as x,
-  i as S,
-  it as C,
-  nt as w,
-  r as T,
+  at as x,
+  f as S,
+  i as C,
+  r as w,
+  rt as T,
   t as E,
   x as D,
 } from "./chunk~f57d770d64.js";
@@ -682,8 +682,8 @@ var Q = new st(),
     }
     async GetImageInfo(e, t, n = ``) {
       let r = B(t),
-        i = C.GetHashFromHashAndExt(t) + n;
-      return C.AsyncGetImageResolution(e, i, r, this.m_cancelSignal, !0);
+        i = x.GetHashFromHashAndExt(t) + n;
+      return x.AsyncGetImageResolution(e, i, r, this.m_cancelSignal, !0);
     }
     HandleErrorFatal(e, t, n, r) {
       let i = K(t),
@@ -721,8 +721,8 @@ var Q = new st(),
                 n.bAlreadyProcessed = !0;
               else {
                 n.bProcessing = !0;
-                let e = C.GetHashFromHashAndExt(o),
-                  t = C.GetExtStringFromHashAndExt(o),
+                let e = x.GetHashFromHashAndExt(o),
+                  t = x.GetExtStringFromHashAndExt(o),
                   i = oe(r);
                 if (i)
                   try {
@@ -832,7 +832,7 @@ var Q = new st(),
                 n,
                 r,
                 `capsule`,
-                w.capsule_main,
+                T.capsule_main,
               ).catch((e) =>
                 this.HandleErrorFatal(
                   null,
@@ -849,7 +849,7 @@ var Q = new st(),
                 n,
                 r,
                 `background`,
-                w.background_mini,
+                T.background_mini,
               ).catch((e) =>
                 this.HandleErrorFatal(
                   null,
@@ -866,7 +866,7 @@ var Q = new st(),
                 n,
                 r,
                 `spotlight`,
-                w.spotlight_main,
+                T.spotlight_main,
               ).catch((e) =>
                 this.HandleErrorFatal(
                   null,
@@ -9830,7 +9830,7 @@ var Or = f(Dr),
       a,
       o = !1;
     return (
-      x(n) ||
+      S(n) ||
         ((i = H(`#EventModTile_Moderate_MarkReviewed`)), (a = Gn), (o = !0)),
       r && ((i = H(`#EventModTile_Moderate_Saving`)), (a = void 0)),
       (0, Z.jsxs)(`button`, {
@@ -9944,7 +9944,7 @@ var Pr = class extends X.Component {
     let { solrData: t } = this.props,
       n = t.unique_id,
       r = V.GetClanEventModel(n);
-    if (!r || e === x(r)) return;
+    if (!r || e === S(r)) return;
     let i = [],
       a = [],
       o = new Mn().SetReviewAction(e);
@@ -10143,7 +10143,7 @@ var Pr = class extends X.Component {
   (Pr = G([m], Pr)));
 function Fr(e) {
   let { eventModel: t, lang: n } = e,
-    r = ne(t, `capsule`, n, w.capsule_main),
+    r = ne(t, `capsule`, n, T.capsule_main),
     i = t.BImageNeedScreenshotFallback(`capsule`, n);
   return r && r.length > 0
     ? (0, Z.jsxs)(Z.Fragment, {
@@ -10367,8 +10367,8 @@ var Lr = m((e) => {
               : `#EVentModTile_State_Draft`
             : `#EVentModTile_State_Published`,
         ),
-        i = S(e),
-        a = T(e),
+        i = C(e),
+        a = w(e),
         o = b(e),
         s = o && !e.BHasTag(`hide_store`) && !e.BHasTag(`mod_hide_store`),
         c =

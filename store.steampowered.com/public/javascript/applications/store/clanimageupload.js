@@ -11,10 +11,10 @@ import {
   kt as o,
 } from "./chunk~01cfc309bf.js";
 import {
-  ct as s,
-  it as c,
-  lt as l,
-  ot as u,
+  at as s,
+  ct as c,
+  dt as l,
+  lt as u,
   st as d,
   ut as f,
 } from "./chunk~f57d770d64.js";
@@ -796,9 +796,9 @@ var Ie = 960,
           ((n = e.width), (r = e.height), (i = !e.bDisableEnforceDimensions));
       }
       let o = this.width >= I(n) && this.height >= I(r),
-        c = i ? V(this.width, this.height, n, r) : o,
-        l = t && t != this.fileType,
-        u =
+        s = i ? V(this.width, this.height, n, r) : o,
+        c = t && t != this.fileType,
+        l =
           this.m_rgImageOptions && this.m_rgImageOptions.length > 0
             ? W(
                 this.fileType,
@@ -811,14 +811,14 @@ var Ie = 960,
         m;
       return (
         a
-          ? u
+          ? l
             ? (f = g(`#ImageUpload_InvalidFileType`))
-            : l
-              ? (f = g(`#ImageUpload_InvalidFormat`, s(t) ?? ``))
-              : !c && !d
+            : c
+              ? (f = g(`#ImageUpload_InvalidFormat`, u(t) ?? ``))
+              : !s && !d
                 ? (f = g(`#ImageUpload_InvalidResolution`, F(n), F(r)))
                 : o
-                  ? !c && d
+                  ? !s && d
                     ? ((f = g(`#ImageUpload_InvalidDimensions`, F(n), F(r))),
                       (p = !0))
                     : ((Array.isArray(n) && this.width != F(n)) ||
@@ -1077,8 +1077,8 @@ var $ = class extends Ke {
     return this.AddImageForLanguage(e, n);
   }
   async AddImageForLanguage(e, t) {
-    if (!u(e.type) && !(de.is_support && d(e.type))) return !1;
-    let n = await l(e, d(e.type));
+    if (!d(e.type) && !(de.is_support && c(e.type))) return !1;
+    let n = await f(e, c(e.type));
     if (!n) return !1;
     let r = new Q(
       e,
@@ -1086,16 +1086,16 @@ var $ = class extends Ke {
       t,
       this.m_rgImageOptions,
       n.src,
-      f(n),
+      l(n),
       n,
       this.m_localizedImageGroupPrimaryImage,
     );
     return ((this.m_filesToUpload = [...this.m_filesToUpload, r]), !0);
   }
   async AddExistingClanImage(e, t = 0) {
-    let n = c.GetHashAndExt(e);
+    let n = s.GetHashAndExt(e);
     if (!n) return !1;
-    let r = c.GenerateEditableURLFromHashAndExt(this.m_clanSteamID, n),
+    let r = s.GenerateEditableURLFromHashAndExt(this.m_clanSteamID, n),
       i = await (0, w.default)({ url: r, method: `GET`, responseType: `blob` }),
       a = S(i.data, e.file_name);
     return await this.AddImage(a, t);

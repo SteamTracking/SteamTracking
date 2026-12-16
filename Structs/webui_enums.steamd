@@ -261,47 +261,6 @@ enum EOverlayToStoreFlag
 	k_EOverlayToStoreFlag_AddToCartAndShow = 2;
 }
 
-enum EPFAuditAction
-{
-	k_EPFAuditAction_Banned = 1;
-	k_EPFAuditAction_UnBanned = 2;
-	k_EPFAuditAction_AddedIncompatibleFlag = 3;
-	k_EPFAuditAction_RemovedIncompatibleFlag = 4;
-	k_EPFAuditAction_AddedForceInappropriateFlag = 5;
-	k_EPFAuditAction_RemovedForceInappropriateFlag = 6;
-	k_EPFAuditAction_AddedForceAppropriateFlag = 7;
-	k_EPFAuditAction_RemovedForceAppropriateFlag = 8;
-	k_EPFAuditAction_AddedAcceptedForUseFlag = 9;
-	k_EPFAuditAction_RemovedAcceptedForUseFlag = 10;
-	k_EPFAuditAction_ClearedReports = 11;
-	k_EPFAuditAction_RequireVerification = 12;
-	k_EPFAuditAction_ResendVerificationEmail = 13;
-	k_EPFAuditAction_SubmissionVerified = 14;
-	k_EPFAuditAction_ApprovedByModerator = 15;
-	k_EPFAuditAction_RejectedByModerator = 16;
-	k_EPFAuditAction_ApprovedForSteamChina = 17;
-	k_EPFAuditAction_RejectedForSteamChina = 18;
-	k_EPFAuditAction_AddedIgnoreTextContentCheckFlag = 19;
-	k_EPFAuditAction_RemovedIgnoreTextContentCheckFlag = 20;
-	k_EPFAuditAction_VoteBannedUsers = 21;
-	k_EPFAuditAction_ClearedVoteBannedUsers = 22;
-	k_EPFAuditAction_Deleted = 23;
-	k_EPFAuditAction_PermanentlyDeleted = 24;
-	k_EPFAuditAction_AddedContentDescriptor = 25;
-	k_EPFAuditAction_RemovedContentDescriptor = 26;
-	k_EPFAuditAction_AddedRestrictedCountry = 27;
-	k_EPFAuditAction_RemovedRestrictedCountry = 28;
-	k_EPFAuditAction_TransferredOwnership = 29;
-}
-
-enum EPFSplitType
-{
-	k_EPFSplitType_MicrotransactionItem = 0;
-	k_EPFSplitType_WorkshopItem = 1;
-	k_EPFSplitType_GreenlightItem = 2;
-	k_EPFSplitType_SharedFile = 3;
-}
-
 enum EPosition
 {
 	k_EPositionInvalid = -1;
@@ -354,13 +313,6 @@ enum ESuspendResumeProgressState
 	k_ESuspendResumeProgressState_Working = 5;
 }
 
-enum ETwoFactorTokenSteamguardScheme
-{
-	k_ETwoFactorTokenSteamguardScheme_None = 0;
-	k_ETwoFactorTokenSteamguardScheme_Email = 1;
-	k_ETwoFactorTokenSteamguardScheme_TwoFactor = 2;
-}
-
 enum EWindowBringToFront
 {
 	k_EWindowBringToFrontInvalid = 0;
@@ -374,46 +326,6 @@ enum IDerivationState_
 	UP_TO_DATE_ = 0;
 	POSSIBLY_STALE_ = 1;
 	STALE_ = 2;
-}
-
-enum iEc
-{
-	k_EWindowBringToFrontInvalid = 0;
-	k_EWindowBringToFrontAndForceOS = 1;
-	k_EWindowBringToFrontWithoutForcingOS = 2;
-	k_EWindowBringToFrontUsingExistingOSState = 3;
-}
-
-enum kPFIFlag
-{
-	kPFIFlag_MicroTransactionFile = 1;
-	kPFIFlag_Incompatible = 2;
-	kPFIFlag_RevenueSplitsFinalized = 4;
-	kPFIFlag_AcceptedForUse = 8;
-	kPFIFlag_CollectionShowSubscribeAll = 16;
-	kPFIFlag_ItemInProgress = 32;
-	kPFIFlag_GamePlayable = 64;
-	kPFIFlag_AwaitingModeration = 128;
-	kPFIFlag_PendingApproval = 256;
-	kPFIFlag_FixedStats = 1536;
-	kPFIFlag_LatestWorkshopTermsNotAccepted = 2048;
-	kPFIFlag_DepotContent = 4096;
-	kPFIFlag_CollectionAllOwnerItems = 8192;
-	kPFIFlag_CollectionIsASet = 16384;
-	kPFIFlag_Subscribable = 32768;
-	kPFIFlag_ForceUnbanned = 65536;
-	kPFIFlag_ForceInappropriate = 131072;
-	kPFIFlag_ForceAppropriate = 262144;
-	kPFIFlag_RequireVerification = 524288;
-	kPFIFlag_HasApprovedSteamChinaContent = 1048576;
-	kPFIFlag_HasApprovedContent = 2097152;
-	kPFIFlag_IgnoreTextContentCheckFlag = 4194304;
-	kPFIFlag_DisableComments = 8388608;
-	kPFIFlag_NeedsContentCheck = 16777216;
-	kPFIFlag_SteamChinaCreated = 33554432;
-	kPFIFlag_RejectedLatestContent = 67108864;
-	kPFIFlag_ManagedContentDescriptors = 134217728;
-	kPFIFlag_HasAuthorSnapshots = 268435456;
 }
 
 enum Notification
@@ -461,20 +373,6 @@ enum UnnamedEnum0cd3b70614cdedc8
 	KEYBOARD = 1;
 	APPLICATION = 2;
 	BROWSER = 3;
-}
-
-enum UnnamedEnum0dcb40bf59f915d7
-{
-	MainGamepadUI = 0;
-	OverlayGamepadUI = 1;
-	Keyboard = 2;
-	ControllerConfigurator = 3;
-	MainVRGamepadUI = 4;
-	MainDesktopUI = 5;
-	DesktopLogin = 6;
-	OverlayDesktopUI = 7;
-	SteamChinaReviewLauncher = 8;
-	OverlayVRGamepadUI = 9;
 }
 
 enum UnnamedEnum0edbba0e83cd6a43
@@ -1105,15 +1003,6 @@ enum UnnamedEnum54a08596fc4e0e87
 	MAX_VALUE = 132;
 }
 
-enum UnnamedEnum5512f8eb7f881187
-{
-	GAMEPAD = 0;
-	KEYBOARD = 1;
-	APPLICATION = 2;
-	BROWSER = 3;
-	AUTOFOCUS = 4;
-}
-
 enum UnnamedEnum56fdca98a5fc5dc5
 {
 	NOT_TRACKING_ = -1;
@@ -1476,36 +1365,6 @@ enum UnnamedEnum8ff352285a57e444
 	Suggest = 2;
 }
 
-enum UnnamedEnum904a3ce99bfd1fb9
-{
-	None = 0;
-	Minimized = 1;
-	Hidden = 2;
-	TooltipHint = 4;
-	NoTaskbarIcon = 8;
-	Resizable = 16;
-	NoScalePosition = 32;
-	NoScaleSize = 64;
-	Maximized = 128;
-	Composited = 256;
-	NotFocusable = 512;
-	FullScreen = 1024;
-	Fullscreen_Exclusive = 2048;
-	ApplyBrowserScaleToDimensions = 4096;
-	AlwaysOnTop = 8192;
-	NoWindowShadow = 16384;
-	NoMinimize = 32768;
-	PopUpMenuHint = 65536;
-	IgnoreSavedSize = 131072;
-	NoRoundedCorners = 262144;
-	ForceRoundedCorners = 524288;
-	OverrideRedirect = 1048576;
-	IgnoreSteamDisplayScale = 2097152;
-	TransparentParentWindow = 4194304;
-	DisableDPIScale = 8388608;
-	ForceBrowserVisible = 16777216;
-}
-
 enum UnnamedEnum9524e4d523009738
 {
 	Inline = 1;
@@ -1799,40 +1658,6 @@ enum UnnamedEnumd5afec5988542538
 	Redo = 1;
 	AcceptWord = 2;
 	Other = 3;
-}
-
-enum UnnamedEnumd8b0cee91fc2961d
-{
-	INVALID = 0;
-	OK = 1;
-	CANCEL = 2;
-	SECONDARY = 3;
-	OPTIONS = 4;
-	BUMPER_LEFT = 5;
-	BUMPER_RIGHT = 6;
-	TRIGGER_LEFT = 7;
-	TRIGGER_RIGHT = 8;
-	DIR_UP = 9;
-	DIR_DOWN = 10;
-	DIR_LEFT = 11;
-	DIR_RIGHT = 12;
-	SELECT = 13;
-	START = 14;
-	LSTICK_CLICK = 15;
-	RSTICK_CLICK = 16;
-	LSTICK_TOUCH = 17;
-	RSTICK_TOUCH = 18;
-	LPAD_TOUCH = 19;
-	LPAD_CLICK = 20;
-	RPAD_TOUCH = 21;
-	RPAD_CLICK = 22;
-	REAR_LEFT_UPPER = 23;
-	REAR_LEFT_LOWER = 24;
-	REAR_RIGHT_UPPER = 25;
-	REAR_RIGHT_LOWER = 26;
-	STEAM_GUIDE = 27;
-	STEAM_QUICK_MENU = 28;
-	DUMMY_INPUT = 29;
 }
 
 enum UnnamedEnumd9756707c458b640
