@@ -3,9 +3,9 @@
 
 import { o as e } from "./chunk~f025431ab0.js";
 import { J as t, Rt as n, lt as r } from "./chunk~01cfc309bf.js";
-import { Gi as i, Ln as a, et as o } from "./chunk~3f4314f3b4.js";
+import { Jn as i, et as a, la as o } from "./chunk~3f4314f3b4.js";
 import { t as s } from "./chunk~eefd71512b.js";
-import { X as c, l } from "./chunk~21cdc464a1.js";
+import { H as c, s as l } from "./chunk~21cdc464a1.js";
 import { n as u, t as d } from "./chunk~91ae5e1167.js";
 import { t as f } from "./chunk~c55d6473b2.js";
 import { t as p } from "./chunk~d382bdf2cf.js";
@@ -74,7 +74,7 @@ async function H(e, t, n) {
   if (a?.success != 1) throw Error(a?.message ?? i.statusText);
 }
 function U(e) {
-  let { appid: n, eventLink: r, emoticonStore: a, closeModal: o } = e,
+  let { appid: n, eventLink: r, emoticonStore: i, closeModal: a } = e,
     { data: c } = p(M.steamid),
     [d, f] = F.useState(``),
     m =
@@ -87,7 +87,7 @@ function U(e) {
     ? (0, B.jsx)(w, {
         strDescription: ``,
         strTitle: x(`#Button_Share`),
-        onCancel: o,
+        onCancel: a,
         onOK: () => h.mutate(),
         strOKButtonText: x(`#Button_Post`),
         children: (0, B.jsxs)(`div`, {
@@ -116,10 +116,10 @@ function U(e) {
                         fnGetCurText: () => d,
                         fnOnTextChange: (e) => f(e.currentTarget.value),
                         fnSetText: f,
-                        emoticonStore: a,
+                        emoticonStore: i,
                         bSupportHTMLImport: !1,
                         showFormatHelp: `UserStatusPublished`,
-                        limitBBCode: i,
+                        limitBBCode: o,
                         classNameForTextArea: R,
                         bEmbeddedInDialog: !0,
                       }),
@@ -138,8 +138,8 @@ function U(e) {
     : (0, B.jsx)(w, {
         strDescription: ``,
         strTitle: x(`#Button_Share`),
-        onCancel: o,
-        onOK: o,
+        onCancel: a,
+        onOK: a,
         bAlertDialog: !0,
         children: (0, B.jsxs)(`div`, {
           className: y,
@@ -184,11 +184,11 @@ function G(e) {
 }
 function K(e) {
   let { eventModel: t, strEventLink: n, closeModal: r } = e,
-    i = c(t),
+    o = c(t),
     s = A(),
     [l, u] = F.useState(() => h(j.LANGUAGE)),
     [f, p] = F.useState(!1),
-    { elDialogElement: g, fnShowLogonDialog: _ } = a(
+    { elDialogElement: g, fnShowLogonDialog: _ } = i(
       x(`#EventDisplay_Share_NotLoggedIn_Description`),
     ),
     T = F.useMemo(() => {
@@ -213,7 +213,7 @@ function K(e) {
         modalClassName: `EventDisplay_Share_Dialog`,
         children: [
           (0, B.jsxs)(`div`, {
-            className: D(y, o),
+            className: D(y, a),
             children: [
               !E &&
                 (0, B.jsxs)(B.Fragment, {
@@ -264,7 +264,7 @@ function K(e) {
                         (0, B.jsx)(k, {
                           toolTipContent: x(`#EventDisplay_Share_OnFaceBook`),
                           children: (0, B.jsx)(S, {
-                            href: i.strFacebookUrl,
+                            href: o.strFacebookUrl,
                             className: `D4J8JhjevEo-`,
                             children: (0, B.jsx)(`img`, {
                               className: D(`yYL-OrX9PtQ-`),
@@ -276,7 +276,7 @@ function K(e) {
                         (0, B.jsx)(k, {
                           toolTipContent: x(`#EventDisplay_Share_OnTwitter`),
                           children: (0, B.jsx)(S, {
-                            href: i.strTwitterUrl,
+                            href: o.strTwitterUrl,
                             className: `D4J8JhjevEo-`,
                             children: (0, B.jsx)(`img`, {
                               className: D(`yYL-OrX9PtQ-`),
@@ -288,7 +288,7 @@ function K(e) {
                         (0, B.jsx)(k, {
                           toolTipContent: x(`#EventDisplay_Share_OnReddit`),
                           children: (0, B.jsx)(S, {
-                            href: i.strRedditUrl,
+                            href: o.strRedditUrl,
                             className: `D4J8JhjevEo-`,
                             children: (0, B.jsx)(`img`, {
                               className: D(`yYL-OrX9PtQ-`),

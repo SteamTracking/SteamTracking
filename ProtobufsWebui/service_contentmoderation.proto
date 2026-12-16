@@ -400,6 +400,7 @@ message ReportedContentCoordinates {
 	optional uint64 published_file_id = 13;
 	optional uint32 ugc_content_type = 14;
 	optional uint32 appid = 15;
+	optional fixed64 quarantine_id = 16;
 }
 
 service ContentModeration {

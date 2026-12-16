@@ -12,97 +12,97 @@ import {
 } from "./chunk~01cfc309bf.js";
 import { M as s } from "./chunk~f57d770d64.js";
 import {
-  $v as c,
-  Ad as l,
-  La as u,
-  Ll as d,
-  Rc as f,
-  Sy as p,
-  Wv as m,
-  an as h,
-  bd as g,
-  bx as _,
-  cx as v,
-  du as y,
-  ei as b,
-  gt as ee,
-  ox as x,
-  rx as S,
-  su as te,
-  tn as ne,
-  vx as C,
-  xd as w,
+  Bd as c,
+  Dx as l,
+  Lx as u,
+  Ou as d,
+  Sx as f,
+  Tx as p,
+  Vy as m,
+  Yd as ee,
+  _n as h,
+  eo as g,
+  eu as _,
+  fi as v,
+  in as te,
+  ly as y,
+  tl as b,
+  vy as x,
+  wu as S,
+  yt as C,
+  zd as w,
+  zx as T,
 } from "./main.js";
-var T = e(t(), 1);
-function E(e) {
-  let { data: t } = m(e);
-  return (0, T.useMemo)(
+var E = e(t(), 1);
+function D(e) {
+  let { data: t } = y(e);
+  return (0, E.useMemo)(
     () => (t ? (t.item_type == 0 ? [t.appid] : t.included_appids || []) : []),
     [t],
   );
 }
-function D(e) {
+function ne(e) {
   if (!e?.length) return [];
   let t = e.map((e) => e.creator_clan_account_id).filter((e) => !!e);
   return Array.from(new Set(t));
 }
-function O(e) {
-  let { data: t } = m({ appid: e });
+function re(e) {
+  let { data: t } = y({ appid: e });
   return t?.appid || e;
 }
-function k(e) {
-  let { data: t } = m(e);
-  return (0, T.useMemo)(() => {
+function ie(e) {
+  let { data: t } = y(e);
+  return (0, E.useMemo)(() => {
     if (t && t.related_items && t.related_items.parent_appid)
       return { appid: t.related_items.parent_appid };
   }, [t]);
 }
-function re(e) {
-  return (0, T.useMemo)(() => (e ? { appid: e } : void 0), [e]);
+function ae(e) {
+  return (0, E.useMemo)(() => (e ? { appid: e } : void 0), [e]);
 }
-function ie(e) {
-  return (0, T.useMemo)(() => (e ? { packageid: e } : void 0), [e]);
+function oe(e) {
+  return (0, E.useMemo)(() => (e ? { packageid: e } : void 0), [e]);
 }
-async function A(e, t) {
-  let n = g(C.STORE_BASE_URL, t, _.country_code);
+async function O(e, t) {
+  let n = w(u.STORE_BASE_URL, t, T.country_code);
   return (await (await fetch(n)).json()).rgOwnedApps || [];
 }
-async function ae(e, t, n) {
-  return (await A(e, t)).includes(n);
+async function se(e, t, n) {
+  return (await O(e, t)).includes(n);
 }
-function j() {
-  let e = p(),
-    t = x.accountid;
-  return a(M(e, t));
+function k() {
+  let e = m(),
+    t = p.accountid;
+  return a(A(e, t));
 }
-function M(e, t) {
+function A(e, t) {
   return {
     queryKey: P(t),
     queryFn: async () => {
       if (!t) return new Set();
-      let n = await A(e, t);
+      let n = await O(e, t);
       return new Set(n);
     },
     staleTime: 6e5,
   };
 }
-function oe(e, t, n) {
+function j(e, t, n) {
   return {
     queryKey: [`AccountOwnsApp`, t, n],
-    queryFn: async () => (t ? await ae(e, t, n) : !1),
+    queryFn: async () => (t ? await se(e, t, n) : !1),
     staleTime: 6e5,
   };
 }
-function se(e) {
-  let t = p(),
-    n = x.accountid,
-    { data: r } = a(oe(t, n, e));
+function M(e) {
+  let t = m(),
+    n = p.accountid,
+    { data: r } = a(j(t, n, e));
   return r === void 0 ? void 0 : r;
 }
 function N(e) {
   let t = o(),
-    n = x.accountid;
-  return T.useCallback(
+    n = p.accountid;
+  return E.useCallback(
     (r) => {
       t.setQueryData(P(n), (t) =>
         t ? new Set([...t.values(), ...r]) : e ? new Set(r) : void 0,
@@ -115,8 +115,8 @@ function P(e) {
   return [`AccountOwnedApps`, e ?? 0];
 }
 function F(e) {
-  let { data: t } = m(e && `appid` in e ? void 0 : e),
-    { data: n } = j(),
+  let { data: t } = y(e && `appid` in e ? void 0 : e),
+    { data: n } = k(),
     r;
   return (
     e && `appid` in e ? (r = [e.appid]) : t && (r = t.included_appids),
@@ -144,25 +144,25 @@ var I = e(n(), 1),
   })({});
 function G(e) {
   let { id: t, active: n, bIsHoverMode: r, eGrowOnActivate: i } = e,
-    { data: a } = m(t),
-    o = T.useRef(0),
-    s = T.useRef(null);
-  T.useLayoutEffect(() => {
+    { data: a } = y(t),
+    o = E.useRef(0),
+    s = E.useRef(null);
+  E.useLayoutEffect(() => {
     n && s.current && (s.current.currentTime = o.current);
   }, [n]);
   let c = (e) => {
       o.current = e.currentTarget.currentTime;
     },
-    u = l(t),
-    d = n && !u ? t : void 0,
-    f = y(d),
-    p = y(d, !0);
-  if ((r && S.IN_MOBILE) || !n || !a || !a.visible) return null;
-  if (u) return (0, V.jsx)(q, { id: t });
-  if (!f) return null;
-  let h = f.filter(K);
+    l = ee(t),
+    u = n && !l ? t : void 0,
+    p = d(u),
+    m = d(u, !0);
+  if ((r && f.IN_MOBILE) || !n || !a || !a.visible) return null;
+  if (l) return (0, V.jsx)(q, { id: t });
+  if (!p) return null;
+  let h = p.filter(K);
   if (h.length === 0)
-    return p?.some(K)
+    return m?.some(K)
       ? (0, V.jsx)(q, { id: t })
       : a && a.related_items?.parent_appid && (a.type == 1 || a.type == 12)
         ? (0, V.jsx)(G, { ...e, id: { appid: a.related_items.parent_appid } })
@@ -193,9 +193,9 @@ function K(e) {
 }
 function q(e) {
   let { id: t } = e,
-    { data: n } = c(t),
-    [r, i] = T.useState(0),
-    a = T.useMemo(
+    { data: n } = x(t),
+    [r, i] = E.useState(0),
+    a = E.useMemo(
       () =>
         [...(n?.all_ages_screenshots || [])]
           .sort((e, t) => e.ordinal - t.ordinal)
@@ -203,7 +203,7 @@ function q(e) {
       [n],
     );
   return (
-    d(() => {
+    _(() => {
       a.length > 0 && i((e) => (e + 1) % a.length);
     }, U),
     a.length == 0
@@ -215,7 +215,7 @@ function q(e) {
               `img`,
               {
                 className: (0, I.default)(B, t == r && `_8Ek7qtVBxvk-`),
-                src: f(e, `600x338`),
+                src: b(e, `600x338`),
                 alt: ``,
               },
               e.filename,
@@ -230,11 +230,11 @@ function J(e) {
     ? null
     : (0, V.jsx)(V.Fragment, {
         children: t.microtrailer?.map((e) =>
-          S.IN_CLIENT && e.type == `video/mp4`
+          f.IN_CLIENT && e.type == `video/mp4`
             ? null
             : (0, V.jsx)(
                 `source`,
-                { src: te(t, e.filename || ``), type: e.type },
+                { src: S(t, e.filename || ``), type: e.type },
                 e.filename,
               ),
         ),
@@ -242,18 +242,18 @@ function J(e) {
 }
 function ce(e, t, n) {
   let i = h(),
-    a = _.accountid;
+    a = T.accountid;
   return r({
     mutationKey: [`useUpdateWishlist`, e, a, t],
     mutationFn: async () => {
       if (e == null) return;
       let r =
-          C.STORE_BASE_URL +
+          u.STORE_BASE_URL +
           `api/` +
           (t ? `addtowishlist` : `removefromwishlist`),
         i = new FormData();
       (i.append(`appid`, `` + e),
-        i.append(`sessionid`, v()),
+        i.append(`sessionid`, l()),
         n && i.append(`snr`, n));
       let a = await fetch(r, {
         method: `POST`,
@@ -272,7 +272,7 @@ function ce(e, t, n) {
       e != null && i(t ? void 0 : [e], t ? [e] : void 0);
     },
     onSuccess: () => {
-      w();
+      c();
     },
   });
 }
@@ -289,12 +289,12 @@ var de = (e) => {
         className: `ImpressionTrackedElement`,
         children: e.children,
       });
-    return t ? (0, V.jsx)(ne, { appID: t, children: n }) : n;
+    return t ? (0, V.jsx)(te, { appID: t, children: n }) : n;
   },
-  Y = T.createContext(!1),
+  Y = E.createContext(!1),
   fe = `100% 0px 100% 0px`,
   pe = `SaleSection_`,
-  me = (0, T.createContext)(!1);
+  me = (0, E.createContext)(!1);
 function X() {
   return window.innerWidth ?? 1920;
 }
@@ -302,10 +302,10 @@ function Z() {
   return X() >= 940;
 }
 function Q() {
-  u();
-  let [e, t] = (0, T.useState)(() => X());
+  g();
+  let [e, t] = (0, E.useState)(() => X());
   return (
-    (0, T.useEffect)(() => {
+    (0, E.useEffect)(() => {
       let e = () => {
         t(X());
       };
@@ -323,7 +323,7 @@ function he(e = 940) {
 }
 function ge(e) {
   let t = Q(),
-    n = t >= ((0, T.useContext)(Y) ? 911 : 940),
+    n = t >= ((0, E.useContext)(Y) ? 911 : 940),
     r = s(e);
   return n
     ? { nMaxCapsulesPerRow: r.nMaxItemsPerRow, bScreenIsWide: n }
@@ -347,9 +347,9 @@ function $(e) {
 var _e = `ewL7epZsubk-`,
   ve = `data:image/svg+xml,%3csvg%20width='32'%20height='32'%20viewBox='0%200%2032%2032'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M30.5%2016C30.5%2024.0081%2024.0081%2030.5%2016%2030.5C7.99187%2030.5%201.5%2024.0081%201.5%2016C1.5%207.99187%207.99187%201.5%2016%201.5C24.0081%201.5%2030.5%207.99187%2030.5%2016Z'%20fill='white'/%3e%3cpath%20d='M17.3817%2022.5H14.6183V17.1193L10%209H13.2177L16.0946%2014.4L18.9905%209H22L17.3817%2017.1386V22.5Z'%20fill='%230E141B'/%3e%3c/svg%3e`;
 function ye(e, t = `Y`) {
-  let [n, r] = T.useState(!1),
-    i = T.useCallback((t) => r(t && !!e), [e]),
-    a = T.useCallback(
+  let [n, r] = E.useState(!1),
+    i = E.useCallback((t) => r(t && !!e), [e]),
+    a = E.useCallback(
       () => (!e || e.length === 0 ? !1 : ((window.location.href = e), !0)),
       [e],
     );
@@ -367,23 +367,23 @@ function be(e) {
     className: (0, I.default)(_e, n && `lDd-amB-eCU-`),
     children: [
       r == `X`
-        ? (0, V.jsx)(b, { button: `X`, "aria-label": `X` })
+        ? (0, V.jsx)(v, { button: `X`, "aria-label": `X` })
         : (0, V.jsx)(`img`, { src: ve, alt: `Y` }),
       (0, V.jsx)(`div`, { children: t }),
     ],
   });
 }
 function xe(e, t, n, i = 0) {
-  let a = ee(),
-    o = _.accountid;
+  let a = C(),
+    o = T.accountid;
   return r({
     mutationKey: [`useUpdateAppIgnore`, e, o, t],
     mutationFn: async () => {
       if (e == null) return;
-      let r = C.STORE_BASE_URL + `recommended/ignorerecommendation`,
+      let r = u.STORE_BASE_URL + `recommended/ignorerecommendation`,
         a = new FormData();
       (a.append(`appid`, `` + e),
-        a.append(`sessionid`, v()),
+        a.append(`sessionid`, l()),
         a.append(`remove`, t ? `0` : `1`),
         n && a.append(`snr`, n),
         a.append(`ignore_reason`, `` + i));
@@ -404,17 +404,17 @@ function xe(e, t, n, i = 0) {
       e != null && a(t ? void 0 : [e], t ? [e] : void 0);
     },
     onSuccess: () => {
-      w();
+      c();
     },
   });
 }
 export {
-  re as A,
+  ae as A,
   F as C,
-  k as D,
-  D as E,
-  O,
-  se as S,
+  ie as D,
+  ne as E,
+  re as O,
+  M as S,
   N as T,
   q as _,
   me as a,
@@ -425,8 +425,8 @@ export {
   ce as g,
   le as h,
   Z as i,
-  ie as j,
-  E as k,
+  oe as j,
+  D as k,
   he as l,
   ue as m,
   be as n,
@@ -437,7 +437,7 @@ export {
   xe as t,
   ge as u,
   G as v,
-  j as w,
-  M as x,
+  k as w,
+  A as x,
   W as y,
 };

@@ -10,27 +10,29 @@ import {
   vt as a,
 } from "./chunk~de7f2df91c.js";
 import {
-  Aa as o,
-  Dr as s,
-  Ht as c,
-  Nn as l,
-  Pa as u,
-  Pt as d,
-  Qi as f,
-  ca as p,
-  da as m,
-  dn as h,
-  f as g,
-  fa as _,
-  in as v,
-  l as y,
-  qt as b,
-  tn as x,
-  ya as S,
+  Ht as o,
+  Li as s,
+  Pt as c,
+  dn as l,
+  f as u,
+  fr as d,
+  in as f,
+  l as p,
+  qt as m,
+  tn as h,
 } from "./chunk~1fa4b8f2ff.js";
-import { t as C } from "./chunk~ede3e357a2.js";
-import { t as w } from "./chunk~9aa05d2c7d.js";
-import { t as ee } from "./chunk~6257ebd2d4.js";
+import { t as g } from "./chunk~ede3e357a2.js";
+import { t as _ } from "./chunk~9aa05d2c7d.js";
+import { t as v } from "./chunk~6257ebd2d4.js";
+import {
+  C as y,
+  H as b,
+  K as x,
+  b as S,
+  i as C,
+  j as ee,
+  w,
+} from "./chunk~31ad425656.js";
 import { R as T } from "./chunk~a825a84845.js";
 import { c as te } from "./chunk~a6402cc243.js";
 import { r as E, t as ne } from "./chunk~8681f5c764.js";
@@ -117,7 +119,7 @@ var ue = `Y-x6VTwvyUQ-`,
   R = 748,
   z = 896;
 function be(e, n) {
-  return ee({
+  return v({
     mutationFn: async (r) => {
       let {
           rgEditionsToSave: a,
@@ -190,64 +192,64 @@ var B = class {
 function xe(e) {
   let [t, n] = (0, O.useState)(`closed`),
     a = e.rgEditions,
-    [o, s] = (0, O.useState)(new B(a)),
-    c = new Map();
+    [o, c] = (0, O.useState)(new B(a)),
+    l = new Map();
   for (let t of Object.keys(e.rgEditionsComparisonGraphics))
-    c.set(t, e.rgEditionsComparisonGraphics[t]);
-  let [l, u] = (0, O.useState)(() => {
+    l.set(t, e.rgEditionsComparisonGraphics[t]);
+  let [d, f] = (0, O.useState)(() => {
       let t = new Map();
       for (let n of Object.keys(e.rgEditionsAltText))
         t.set(n, e.rgEditionsAltText[n]);
       return t;
     }),
-    [d, p] = (0, O.useState)(c),
+    [p, m] = (0, O.useState)(l),
     h = Object.keys(e.rgEditionsComparisonGraphics).length > 0,
-    v = be(e.nItemId, a),
-    y = new Map();
-  for (let t of e.rgCandidates) y.set(t.nId, t);
-  let b = null;
+    g = be(e.nItemId, a),
+    _ = new Map();
+  for (let t of e.rgCandidates) _.set(t.nId, t);
+  let v = null;
   if (
     o.size > 0 &&
     e.nBasePackageId !== -1 &&
     !o.has({ packageid: e.nBasePackageId })
   ) {
     let t = e.rgCandidates.find((t) => t.nId === e.nBasePackageId);
-    b = m(
+    v = y(
       `#StoreAdmin_EditEditions_MustIncludeCheapestBasePageError`,
       t?.strName,
       e.nBasePackageId,
     );
   }
-  let x = async () => {
+  let b = async () => {
       let e = new Map();
-      d.forEach((t, n) => {
+      p.forEach((t, n) => {
         t instanceof File && e.set(n, t);
       });
       let t = [];
-      (c.forEach((e, n) => {
-        d.has(n) || t.push(n);
+      (l.forEach((e, n) => {
+        p.has(n) || t.push(n);
       }),
-        v.mutate({
+        g.mutate({
           rgEditionsToSave: Array.from(o),
           mapGraphicsToUpload: e,
-          mapAltText: l,
+          mapAltText: d,
           rgGraphicsToDelete: t,
         }),
         n(`alert`));
     },
-    S = () => {
-      (s(new B(a)), n(`closed`));
+    x = () => {
+      (c(new B(a)), n(`closed`));
     },
-    C = () => {
+    S = () => {
       (n(`refreshing`), window.location.reload());
     },
-    w = O.useId();
+    C = O.useId();
   return (0, k.jsxs)(k.Fragment, {
     children: [
       (0, k.jsx)(E, {
         active: t === `editor` || t === `alert`,
-        children: (0, k.jsxs)(g, {
-          "aria-labelledby": w,
+        children: (0, k.jsxs)(u, {
+          "aria-labelledby": C,
           closeModal: () => n(`closed`),
           children: [
             t === `editor` &&
@@ -257,33 +259,33 @@ function xe(e) {
                     className: `T7v-MZ4cIwI-`,
                     children: [
                       (0, k.jsx)(`h2`, {
-                        id: w,
-                        children: m(`#StoreAdmin_EditEditions_DialogTitle`),
+                        id: C,
+                        children: y(`#StoreAdmin_EditEditions_DialogTitle`),
                       }),
-                      v.isPending && (0, k.jsx)(D, {}),
-                      !v.isPending &&
+                      g.isPending && (0, k.jsx)(D, {}),
+                      !g.isPending &&
                         (0, k.jsxs)(k.Fragment, {
                           children: [
-                            b !== null &&
+                            v !== null &&
                               (0, k.jsxs)(`div`, {
                                 className: `fpGGKKGNA1Y-`,
                                 children: [
-                                  (0, k.jsx)(f, {}),
-                                  (0, k.jsx)(`div`, { children: b }),
+                                  (0, k.jsx)(s, {}),
+                                  (0, k.jsx)(`div`, { children: v }),
                                 ],
                               }),
                             (0, k.jsx)(Ce, {
                               rgEditions: o,
                               rgCandidates: e.rgCandidates,
-                              setEditions: s,
+                              setEditions: c,
                             }),
                             (0, k.jsx)(`div`, { className: `vIHobvnT6b0-` }),
                             (0, k.jsx)(we, {
-                              mapOriginalImages: c,
-                              mapImages: d,
-                              setImages: p,
-                              mapAltText: l,
-                              setAltText: u,
+                              mapOriginalImages: l,
+                              mapImages: p,
+                              setImages: m,
+                              mapAltText: d,
+                              setAltText: f,
                               bAppHasSteamChinaToolsEnabled:
                                 e.bAppHasSteamChinaToolsEnabled,
                             }),
@@ -296,19 +298,19 @@ function xe(e) {
                     children: [
                       (0, k.jsx)(`button`, {
                         className: `btn_green_white_innerfade`,
-                        disabled: b !== null,
-                        onClick: x,
-                        children: m(`#StoreAdmin_EditEditions_SaveButton`),
+                        disabled: v !== null,
+                        onClick: b,
+                        children: y(`#StoreAdmin_EditEditions_SaveButton`),
                       }),
                       (0, k.jsx)(`button`, {
-                        onClick: S,
-                        children: m(`#StoreAdmin_EditEditions_CancelButton`),
+                        onClick: x,
+                        children: y(`#StoreAdmin_EditEditions_CancelButton`),
                       }),
                     ],
                   }),
                   (0, k.jsx)(`p`, {
                     className: `gCn-Vxi9VPw-`,
-                    children: _(
+                    children: w(
                       `#StoreAdmin_EditEditions_NeedToPublishNotice`,
                       (0, k.jsx)(`a`, {
                         target: `_blank`,
@@ -324,28 +326,28 @@ function xe(e) {
                   className: void 0,
                   children: [
                     (0, k.jsx)(`h2`, {
-                      children: m(`#StoreAdmin_EditEditions_SavingTitle`),
+                      children: y(`#StoreAdmin_EditEditions_SavingTitle`),
                     }),
                     (0, k.jsxs)(`div`, {
                       className: `_2Euwmvsq7yw-`,
                       children: [
-                        v.isPending &&
+                        g.isPending &&
                           (0, k.jsxs)(k.Fragment, {
                             children: [
                               (0, k.jsx)(D, {}),
                               ` `,
-                              m(`#StoreAdmin_EditEditions_Saving`),
+                              y(`#StoreAdmin_EditEditions_Saving`),
                             ],
                           }),
-                        !v.isPending &&
+                        !g.isPending &&
                           (0, k.jsx)(`span`, {
-                            children: m(`#StoreAdmin_EditEditions_Saved`),
+                            children: y(`#StoreAdmin_EditEditions_Saved`),
                           }),
                       ],
                     }),
                     (0, k.jsx)(`span`, {
                       className: `_53IA82aOGpo-`,
-                      children: _(
+                      children: w(
                         `#StoreAdmin_EditEditions_NeedToPublishAlert`,
                         (0, k.jsx)(`a`, {
                           target: `_blank`,
@@ -356,8 +358,8 @@ function xe(e) {
                     (0, k.jsx)(`div`, {
                       className: `O-m7d-IwQ2c-`,
                       children: (0, k.jsx)(`button`, {
-                        onClick: C,
-                        children: m(`#StoreAdmin_EditEditions_OK`),
+                        onClick: S,
+                        children: y(`#StoreAdmin_EditEditions_OK`),
                       }),
                     }),
                   ],
@@ -377,19 +379,19 @@ function xe(e) {
                     (0, k.jsx)(`button`, {
                       className: void 0,
                       onClick: () => n(`editor`),
-                      children: m(
+                      children: y(
                         `#StoreAdmin_EditEditions_ManageEditionsButton`,
                       ),
                     }),
                     o?.size > 0
                       ? (0, k.jsx)(`span`, {
-                          children: m(
+                          children: y(
                             `#StoreAdmin_EditEditions_ManageEditionsDescription`,
                             o.size,
                           ),
                         })
                       : (0, k.jsx)(`span`, {
-                          children: m(
+                          children: y(
                             `#StoreAdmin_EditEditions_GroupEditionsDescription`,
                           ),
                         }),
@@ -397,11 +399,11 @@ function xe(e) {
                       children: h
                         ? (0, k.jsx)(`span`, {
                             className: r(`_6XZF74-pNFM-`, `icon_check_green`),
-                            children: m(
+                            children: y(
                               `#StoreAdmin_EditEditions_ManageEditions_HasComparisonGraphic`,
                             ),
                           })
-                        : m(
+                        : y(
                             `#StoreAdmin_EditEditions_ManageEditions_NoComparisonGraphic`,
                           ),
                     }),
@@ -442,7 +444,7 @@ function Ce(e) {
     className: ue,
     children: [
       (0, k.jsx)(`p`, {
-        children: _(
+        children: w(
           `#StoreAdmin_EditEditions_GroupEditionsIntro`,
           (0, k.jsx)(`a`, {
             target: `_blank`,
@@ -451,15 +453,15 @@ function Ce(e) {
         ),
       }),
       (0, k.jsx)(`br`, {}),
-      (0, k.jsx)(`h3`, { children: m(`#StoreAdmin_EditEditions_StepNumber1`) }),
+      (0, k.jsx)(`h3`, { children: y(`#StoreAdmin_EditEditions_StepNumber1`) }),
       (0, k.jsx)(`p`, {
-        children: m(`#StoreAdmin_EditEditions_SelectEditionsDescription`),
+        children: y(`#StoreAdmin_EditEditions_SelectEditionsDescription`),
       }),
       (0, k.jsx)(`div`, {
         className: de,
         children: (0, k.jsx)(`input`, {
           type: `text`,
-          placeholder: m(`#StoreAdmin_EditEditions_FilterDescription`),
+          placeholder: y(`#StoreAdmin_EditEditions_FilterDescription`),
           value: s,
           onChange: u,
         }),
@@ -470,16 +472,16 @@ function Ce(e) {
             children: (0, k.jsxs)(`tr`, {
               children: [
                 (0, k.jsx)(`td`, {
-                  children: m(`#StoreAdmin_EditEditions_ColumnEdition`),
+                  children: y(`#StoreAdmin_EditEditions_ColumnEdition`),
                 }),
                 (0, k.jsx)(`td`, {
-                  children: m(`#StoreAdmin_EditEditions_ColumnPackageTitle`),
+                  children: y(`#StoreAdmin_EditEditions_ColumnPackageTitle`),
                 }),
                 (0, k.jsx)(`td`, {
-                  children: m(`#StoreAdmin_EditEditions_ColumnState`),
+                  children: y(`#StoreAdmin_EditEditions_ColumnState`),
                 }),
                 (0, k.jsx)(`td`, {
-                  children: m(`#StoreAdmin_EditEditions_ColumnPrice`),
+                  children: y(`#StoreAdmin_EditEditions_ColumnPrice`),
                 }),
               ],
             }),
@@ -534,22 +536,22 @@ function we(e) {
       setAltText: a,
       bAppHasSteamChinaToolsEnabled: o,
     } = e,
-    [s, c] = (0, O.useState)(null),
-    l = p(e.bAppHasSteamChinaToolsEnabled),
-    [u, d] = (0, O.useState)(`english`),
-    h = (0, O.useRef)(null),
-    g = null;
-  if (n.has(u)) {
-    let e = n.get(u);
-    g = e instanceof File ? URL.createObjectURL(e) : e;
+    [c, l] = (0, O.useState)(null),
+    u = S(e.bAppHasSteamChinaToolsEnabled),
+    [d, f] = (0, O.useState)(`english`),
+    p = (0, O.useRef)(null),
+    m = null;
+  if (n.has(d)) {
+    let e = n.get(d);
+    m = e instanceof File ? URL.createObjectURL(e) : e;
   }
-  let _ = async (e) => {
+  let h = async (e) => {
       if (e.target.files && e.target.files[0]) {
         let t = e.target.files[0],
           i = await createImageBitmap(t);
         if (i.width !== R || i.height !== z) {
-          c(
-            m(
+          l(
+            y(
               `#StoreAdmin_EditEditions_ImageSizeError`,
               R,
               z,
@@ -560,29 +562,29 @@ function we(e) {
           return;
         }
         let a = new Map(n);
-        (a.set(u, t), r(a), c(null));
+        (a.set(d, t), r(a), l(null));
       }
     },
-    v = (e) => {
+    g = (e) => {
       let t = new Map(i);
-      (t.set(u, e.target.value), a(t));
+      (t.set(d, e.target.value), a(t));
     },
-    y = (e) => {
-      (d(e.target.value), c(null));
+    _ = (e) => {
+      (f(e.target.value), l(null));
     },
-    b = () => {
-      if (n.has(u)) {
+    v = () => {
+      if (n.has(d)) {
         let e = new Map(n);
-        (e.delete(u), r(e), c(null));
+        (e.delete(d), r(e), l(null));
       }
     },
-    x = (e) => (n.has(e) && n.get(e) instanceof File ? A : n.has(e) ? j : M);
+    b = (e) => (n.has(e) && n.get(e) instanceof File ? A : n.has(e) ? j : M);
   return (0, k.jsxs)(`div`, {
     className: ge,
     children: [
-      (0, k.jsx)(`h3`, { children: m(`#StoreAdmin_EditEditions_StepNumber2`) }),
+      (0, k.jsx)(`h3`, { children: y(`#StoreAdmin_EditEditions_StepNumber2`) }),
       (0, k.jsx)(`p`, {
-        children: m(
+        children: y(
           `#StoreAdmin_EditEditions_UploadComparisonGraphicsDescription`,
           R,
           z,
@@ -593,17 +595,17 @@ function we(e) {
         children: [
           (0, k.jsx)(`input`, {
             type: `file`,
-            ref: h,
-            onChange: _,
+            ref: p,
+            onChange: h,
             style: { display: `none` },
           }),
           (0, k.jsx)(`select`, {
-            onChange: y,
-            className: x(u),
-            children: S(l, (e, t) =>
+            onChange: _,
+            className: b(d),
+            children: ee(u, (e, t) =>
               (0, k.jsx)(
                 `option`,
-                { value: t, className: x(t), children: e },
+                { value: t, className: b(t), children: e },
                 t,
               ),
             ),
@@ -613,12 +615,12 @@ function we(e) {
       (0, k.jsx)(`p`, {
         className: ve,
         children:
-          s !== null &&
-          (0, k.jsxs)(k.Fragment, { children: [(0, k.jsx)(f, {}), s] }),
+          c !== null &&
+          (0, k.jsxs)(k.Fragment, { children: [(0, k.jsx)(s, {}), c] }),
       }),
       (0, k.jsx)(`div`, {
         className: N,
-        onClick: () => h.current?.click(),
+        onClick: () => p.current?.click(),
         onDragOver: (e) => e.preventDefault(),
         onDrop: async (e) => {
           if (
@@ -628,8 +630,8 @@ function we(e) {
             let t = e.dataTransfer.files[0],
               i = await createImageBitmap(t);
             if (i.width !== R || i.height !== z) {
-              c(
-                m(
+              l(
+                y(
                   `#StoreAdmin_EditEditions_ImageSizeError`,
                   R,
                   z,
@@ -640,43 +642,43 @@ function we(e) {
               return;
             }
             let a = new Map(n);
-            (a.set(u, t), r(a), c(null));
+            (a.set(d, t), r(a), l(null));
           }
         },
-        children: g
+        children: m
           ? (0, k.jsxs)(k.Fragment, {
               children: [
                 (0, k.jsx)(`div`, {
                   className: P,
-                  children: m(`#StoreAdmin_EditEditions_DragAndDropToReplace`),
+                  children: y(`#StoreAdmin_EditEditions_DragAndDropToReplace`),
                 }),
-                (0, k.jsx)(`img`, { src: g }),
+                (0, k.jsx)(`img`, { src: m }),
                 (0, k.jsx)(`div`, {
                   className: I,
                   children: (0, k.jsx)(`a`, {
-                    onClick: b,
-                    children: m(`#StoreAdmin_EditEditions_Delete`),
+                    onClick: v,
+                    children: y(`#StoreAdmin_EditEditions_Delete`),
                   }),
                 }),
               ],
             })
           : (0, k.jsx)(`div`, {
               className: F,
-              children: m(`#StoreAdmin_EditEditions_DragAndDropHere`),
+              children: y(`#StoreAdmin_EditEditions_DragAndDropHere`),
             }),
       }),
-      (0, k.jsx)(`h3`, { children: m(`#StoreAdmin_EditEditions_StepNumber3`) }),
+      (0, k.jsx)(`h3`, { children: y(`#StoreAdmin_EditEditions_StepNumber3`) }),
       (0, k.jsx)(`label`, {
         htmlFor: `altTextArea`,
         children: (0, k.jsx)(`p`, {
-          children: m(`#StoreAdmin_EditEditions_AltTextDescription`),
+          children: y(`#StoreAdmin_EditEditions_AltTextDescription`),
         }),
       }),
       (0, k.jsx)(`textarea`, {
         id: `altTextArea`,
         className: ye,
-        onChange: v,
-        value: i.get(u) ?? ``,
+        onChange: g,
+        value: i.get(d) ?? ``,
       }),
     ],
   });
@@ -714,21 +716,21 @@ function W(e) {
       () => (i || Ne).map((e) => ({ label: T(e, t, null, a), data: e })),
       [t, i, a],
     ),
-    c = O.useCallback(
+    l = O.useCallback(
       (e) => {
         r(e.data);
       },
       [r],
     ),
-    l = m(
+    u = y(
       t ? `#GameEdit_ComingSoon_SelectAnOption` : `#App_Landing_NoDateSelected`,
     );
-  return (0, k.jsx)(d, {
+  return (0, k.jsx)(c, {
     disabled: !o,
-    strDefaultLabel: l,
+    strDefaultLabel: u,
     rgOptions: s,
     selectedOption: o ? n : null,
-    onChange: c,
+    onChange: l,
   });
 }
 var Fe = `iv9J3f-W39U-`,
@@ -747,7 +749,7 @@ function We(e) {
     l = o?.strReleaseState == `prerelease`,
     u = O.useCallback(
       (e, n) => {
-        (w.invalidateQueries({ queryKey: [`ReleaseRequest`, t] }), r(e, n, l));
+        (_.invalidateQueries({ queryKey: [`ReleaseRequest`, t] }), r(e, n, l));
       },
       [t, r, l],
     ),
@@ -755,7 +757,7 @@ function We(e) {
   return (
     c
       ? (d = (0, k.jsx)(q, {
-          strError: m(`#Error_ErrorCommunicatingWithNetwork`),
+          strError: y(`#Error_ErrorCommunicatingWithNetwork`),
         }))
       : (s || !o) && (d = (0, k.jsx)(D, {})),
     (0, k.jsx)(G.Provider, {
@@ -769,7 +771,7 @@ function K() {
   return O.useContext(G);
 }
 function Ge(e) {
-  return C({
+  return g({
     queryKey: [`ReleaseRequest`, e],
     queryFn: async () => {
       let t = await L.default.get(
@@ -790,56 +792,56 @@ var Ke = O.memo(function (e) {
     { setOnOKButton: o, onCommit: s } = e,
     [c, u] = O.useState(r),
     [d, f] = O.useState(a || void 0),
-    [p, g] = O.useState(`none`),
-    [v, y] = O.useState(),
-    b = O.useCallback((e) => {
-      (y(e), g(`none`));
+    [p, m] = O.useState(`none`),
+    [h, g] = O.useState(),
+    _ = O.useCallback((e) => {
+      (g(e), m(`none`));
     }, []),
-    x = O.useCallback(() => {
+    v = O.useCallback(() => {
       c
         ? d
-          ? (g(`submitting`),
-            y(null),
+          ? (m(`submitting`),
+            g(null),
             Ze({
               unAppID: t,
               rtReleaseDate: n ? c : null,
               strComingSoonDisplay: d,
             })
               .then(() => {
-                (g(`refreshing`), s(c, d));
+                (m(`refreshing`), s(c, d));
               })
               .catch((e) => {
-                b(e);
+                _(e);
               }))
-          : b(m(`#App_Landing_ReleaseDate_Error_ComingSoonDisplay`))
-        : b(m(`#App_Landing_ReleaseDate_Error_NoDate`));
-    }, [t, c, d, n, s, b]);
+          : _(y(`#App_Landing_ReleaseDate_Error_ComingSoonDisplay`))
+        : _(y(`#App_Landing_ReleaseDate_Error_NoDate`));
+    }, [t, c, d, n, s, _]);
   return (
     O.useEffect(() => {
-      o(p == `none` ? () => x : null);
-    }, [x, n, p, o]),
+      o(p == `none` ? () => v : null);
+    }, [v, n, p, o]),
     (0, k.jsxs)(k.Fragment, {
       children: [
-        v && (0, k.jsx)(q, { strError: v }),
+        h && (0, k.jsx)(q, { strError: h }),
         (0, k.jsx)(qe, {}),
-        (0, k.jsxs)(h, {
+        (0, k.jsxs)(l, {
           children: [
             (0, k.jsxs)(J, {
-              label: m(`#App_Landing_IntendedReleaseDateTitle`),
+              label: y(`#App_Landing_IntendedReleaseDateTitle`),
               children: [
                 (0, k.jsx)(Y, { rtSelectedDate: c, setSelectedDate: u }),
                 (0, k.jsx)(Ye, {}),
               ],
             }),
             (0, k.jsxs)(J, {
-              label: m(`#App_Landing_PublicDateDisplayTitle`),
+              label: y(`#App_Landing_PublicDateDisplayTitle`),
               children: [
                 (0, k.jsx)(W, { rtSteamReleaseDate: c, value: d, onChange: f }),
                 (0, k.jsx)(`p`, {
-                  children: m(`#App_Landing_ReleaseDateStorePage`),
+                  children: y(`#App_Landing_ReleaseDateStorePage`),
                 }),
                 (0, k.jsx)(`p`, {
-                  children: m(`#App_Landing_ReleaseDateStoreListing`),
+                  children: y(`#App_Landing_ReleaseDateStoreListing`),
                 }),
               ],
             }),
@@ -847,7 +849,7 @@ var Ke = O.memo(function (e) {
         }),
         (0, k.jsx)(`div`, {
           className: ze,
-          children: _(
+          children: w(
             `#App_Landing_NeedHelpWithReleaseDates`,
             (0, k.jsx)(`a`, {
               target: `_blank`,
@@ -855,7 +857,7 @@ var Ke = O.memo(function (e) {
             }),
             (0, k.jsx)(`a`, {
               target: `_blank`,
-              href: `${l()}wizard/HelpWithPublishing`,
+              href: `${C()}wizard/HelpWithPublishing`,
             }),
           ),
         }),
@@ -880,18 +882,18 @@ function qe() {
   return e && t
     ? n
       ? (0, k.jsx)(X, {
-          children: m(`#App_Landing_Release_EarliestDate_BuildReview`),
+          children: y(`#App_Landing_Release_EarliestDate_BuildReview`),
         })
       : (0, k.jsx)(X, {
-          children: m(`#App_Landing_Release_EarliestDate`, u(i)),
+          children: y(`#App_Landing_Release_EarliestDate`, x(i)),
         })
     : r && a
       ? (0, k.jsx)(X, {
-          children: m(`#App_Landing_Release_EarliestDate_TwoWeeks30Days`),
+          children: y(`#App_Landing_Release_EarliestDate_TwoWeeks30Days`),
         })
       : a
         ? (0, k.jsx)(X, {
-            children: m(`#App_Landing_Release_EarliestDate_TwoWeeks`),
+            children: y(`#App_Landing_Release_EarliestDate_TwoWeeks`),
           })
         : null;
 }
@@ -903,27 +905,27 @@ function Je(e) {
     className: Fe,
     onDismiss: t,
     children: [
-      (0, k.jsx)(x, {
-        children: m(
+      (0, k.jsx)(h, {
+        children: y(
           i
             ? `#App_Landing_Set_Release_Date`
             : `#App_Landing_Change_Release_Date`,
         ),
       }),
-      (0, k.jsx)(c, { className: Ie, children: r }),
-      (0, k.jsx)(v, {
+      (0, k.jsx)(o, { className: Ie, children: r }),
+      (0, k.jsx)(f, {
         bOKDisabled: !n,
         onCancel: t,
-        strCancelText: m(`#App_Landing_Requested_Date_Cancel`),
+        strCancelText: y(`#App_Landing_Requested_Date_Cancel`),
         onOK: n,
-        strOKText: m(`#App_Landing_Requested_Date_Update`),
+        strOKText: y(`#App_Landing_Requested_Date_Update`),
       }),
     ],
   });
 }
 function J(e) {
   let { label: t, children: n } = e;
-  return (0, k.jsxs)(b, {
+  return (0, k.jsxs)(m, {
     className: Le,
     children: [
       (0, k.jsxs)(`div`, { className: Re, children: [t, `:`] }),
@@ -954,24 +956,24 @@ function Ye(e) {
     ? (0, k.jsxs)(k.Fragment, {
         children: [
           (0, k.jsx)(`p`, {
-            children: m(`#App_Landing_Set_Release_Date_SetIntended`),
+            children: y(`#App_Landing_Set_Release_Date_SetIntended`),
           }),
           (0, k.jsx)(`p`, {
-            children: m(`#App_Landing_Set_Release_Date_Weekends`),
+            children: y(`#App_Landing_Set_Release_Date_Weekends`),
           }),
           (0, k.jsx)(`p`, {
-            children: m(`#App_Landing_Set_Release_Date_PacificTime`),
+            children: y(`#App_Landing_Set_Release_Date_PacificTime`),
           }),
         ],
       })
     : (0, k.jsx)(`p`, {
-        children: _(
-          m(
+        children: w(
+          y(
             `#App_Landing_Set_Release_Date_ComingSoonWarning_CantSet_Desc`,
-            u(n),
+            x(n),
           ),
           (0, k.jsx)(`a`, {
-            href: `${l()}wizard/HelpWithPublishing?issueid=905`,
+            href: `${C()}wizard/HelpWithPublishing?issueid=905`,
           }),
         ),
       });
@@ -989,9 +991,9 @@ function Xe(e) {
     ? null
     : (0, k.jsx)(`div`, {
         className: He,
-        children: m(
+        children: y(
           `#App_Landing_Set_Release_Date_ComingSoonWarning_CantSet_Note`,
-          u(t),
+          x(t),
         ),
       });
 }
@@ -1004,7 +1006,7 @@ async function Ze(e) {
     s.append(`coming_soon_display`, a));
   let c = await L.default.post(o, s);
   if (!c.data || c.data.success != 1)
-    throw m(
+    throw y(
       `#Error_Description`,
       c.data?.success,
       c.data?.error_message || `unknown`,
@@ -1038,17 +1040,17 @@ var Z = {
 function tt(e) {
   let { bIsGameEdit: t, unAppID: n, rgEarliestAdvancedAccessDate: i } = e,
     [a, o] = O.useState(e.rtReleaseDate),
-    [c, l] = O.useState(e.strComingSoonDisplay),
-    [u, d] = O.useState(!1),
+    [s, c] = O.useState(e.strComingSoonDisplay),
+    [l, u] = O.useState(!1),
     [f, p] = O.useState(!1),
-    h = O.useCallback(() => d(!0), []),
-    g = O.useCallback(() => d(!1), []),
-    _ = O.useCallback((e, t, n) => {
-      (o(e), l(t), d(!1), n && p(!0));
+    m = O.useCallback(() => u(!0), []),
+    h = O.useCallback(() => u(!1), []),
+    g = O.useCallback((e, t, n) => {
+      (o(e), c(t), u(!1), n && p(!0));
     }, []);
   return (0, k.jsxs)(k.Fragment, {
     children: [
-      u && (0, k.jsx)(We, { appid: n, onClose: g, onCommit: _ }),
+      l && (0, k.jsx)(We, { appid: n, onClose: h, onCommit: g }),
       f &&
         (0, k.jsx)(nt, { appid: n, bIsGameEdit: t, closeModal: () => p(!1) }),
       (0, k.jsxs)(`div`, {
@@ -1058,24 +1060,24 @@ function tt(e) {
             className: Ee,
             children: [
               (0, k.jsx)($, {
-                label: m(`#App_Landing_SpecifiedReleaseDate`),
+                label: y(`#App_Landing_SpecifiedReleaseDate`),
                 children: (0, k.jsx)(Q, { rtReleaseDate: a }),
               }),
               (0, k.jsx)($, {
-                label: m(`#App_Landing_CustomersSeeReleaseDate`),
+                label: y(`#App_Landing_CustomersSeeReleaseDate`),
                 children: (0, k.jsx)(`div`, {
-                  className: r(H, c ? U : void 0),
-                  children: c ? T(c, a) : m(`#App_Landing_UnsetReleaseDate`),
+                  className: r(H, s ? U : void 0),
+                  children: s ? T(s, a) : y(`#App_Landing_UnsetReleaseDate`),
                 }),
               }),
             ],
           }),
           (0, k.jsxs)(`div`, {
             className: De,
-            onClick: h,
+            onClick: m,
             children: [
               (0, k.jsx)(`div`, { className: r(V, Oe) }),
-              (0, k.jsx)(`div`, { className: Ae, children: (0, k.jsx)(s, {}) }),
+              (0, k.jsx)(`div`, { className: Ae, children: (0, k.jsx)(d, {}) }),
               (0, k.jsx)(`div`, { className: r(V, ke) }),
             ],
           }),
@@ -1083,7 +1085,7 @@ function tt(e) {
       }),
       i * 1e3 > new Date().getTime() &&
         (0, k.jsx)($, {
-          label: m(`#App_Landing_EarliestAdvancedAccessDate`),
+          label: y(`#App_Landing_EarliestAdvancedAccessDate`),
           children: (0, k.jsx)(Q, { rtReleaseDate: i }),
         }),
     ],
@@ -1094,16 +1096,16 @@ function Q(e) {
   return t
     ? (0, k.jsxs)(k.Fragment, {
         children: [
-          (0, k.jsx)(`div`, { className: r(H, U), children: u(t) }),
+          (0, k.jsx)(`div`, { className: r(H, U), children: x(t) }),
           (0, k.jsx)(`div`, {
             className: r(void 0, U),
-            children: o(t, {}, { timeZoneName: `short` }),
+            children: b(t, {}, { timeZoneName: `short` }),
           }),
         ],
       })
     : (0, k.jsx)(`div`, {
         className: r(H, void 0),
-        children: m(`#App_Landing_UnsetReleaseDate`),
+        children: y(`#App_Landing_UnsetReleaseDate`),
       });
 }
 function $(e) {
@@ -1126,12 +1128,12 @@ function nt(e) {
     }, [t, n, r]);
   return (0, k.jsx)(E, {
     active: !0,
-    children: (0, k.jsx)(y, {
-      strTitle: m(`#App_Landing_ReleaseDate_ChangesSaved`),
-      strDescription: m(`#App_Landing_Release_PublishStorePrompt`),
-      strOKButtonText: m(`#App_Landing_Release_PrepareToPublish`),
+    children: (0, k.jsx)(p, {
+      strTitle: y(`#App_Landing_ReleaseDate_ChangesSaved`),
+      strDescription: y(`#App_Landing_Release_PublishStorePrompt`),
+      strOKButtonText: y(`#App_Landing_Release_PrepareToPublish`),
       onOK: i,
-      strCancelButtonText: m(`#Button_OK`),
+      strCancelButtonText: y(`#Button_OK`),
       closeModal: r,
     }),
   });

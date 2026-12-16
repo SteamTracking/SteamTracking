@@ -11,45 +11,45 @@ import {
 } from "./chunk~01cfc309bf.js";
 import { n as s, t as c } from "./chunk~eefd71512b.js";
 import {
-  AS as l,
-  Ba as u,
-  Gy as d,
-  Hc as f,
-  IS as p,
-  Ib as m,
-  Nl as h,
-  Px as g,
-  Uy as _,
-  Xy as v,
-  ax as y,
-  ba as b,
-  bl as x,
-  eS as S,
-  ix as ee,
-  kx as C,
-  lS as w,
-  nx as T,
-  qb as E,
-  ql as te,
-  rx as D,
-  sl as ne,
-  ua as re,
+  $x as l,
+  Ca as u,
+  Cx as d,
+  Jx as f,
+  Ll as p,
+  OS as m,
+  Pa as h,
+  Sx as g,
+  Xl as _,
+  YS as v,
+  al as y,
+  cb as b,
+  fx as x,
+  hb as S,
+  ro as C,
+  tC as w,
+  tx as T,
+  ub as E,
+  uu as D,
+  wl as ee,
+  wx as te,
+  xx as ne,
+  yS as O,
 } from "./main.js";
 import {
-  a as ie,
-  c as ae,
-  i as O,
-  l as oe,
-  n as se,
-  o as ce,
-  r as le,
-  s as ue,
-  t as de,
-  u as fe,
+  a as re,
+  c as ie,
+  i as k,
+  l as ae,
+  n as oe,
+  o as se,
+  r as ce,
+  s as le,
+  t as ue,
+  u as de,
 } from "./chunk~7cbe6011f7.js";
-var k,
-  pe = !0;
-function A(e, t, n) {
+var A,
+  fe = !0;
+function j(e, t, n) {
   e != null &&
     (typeof e == `number`
       ? this.fromNumber(e, t, n)
@@ -57,17 +57,17 @@ function A(e, t, n) {
         ? this.fromString(e, 256)
         : this.fromString(e, t));
 }
-function j() {
-  return new A(null);
+function M() {
+  return new j(null);
 }
-function me(e, t, n, r, i, a) {
+function pe(e, t, n, r, i, a) {
   for (; --a >= 0;) {
     var o = t * this[e++] + n[r] + i;
     ((i = Math.floor(o / 67108864)), (n[r++] = o & 67108863));
   }
   return i;
 }
-function he(e, t, n, r, i, a) {
+function me(e, t, n, r, i, a) {
   for (var o = t & 32767, s = t >> 15; --a >= 0;) {
     var c = this[e] & 32767,
       l = this[e++] >> 15,
@@ -78,7 +78,7 @@ function he(e, t, n, r, i, a) {
   }
   return i;
 }
-function ge(e, t, n, r, i, a) {
+function he(e, t, n, r, i, a) {
   for (var o = t & 16383, s = t >> 14; --a >= 0;) {
     var c = this[e] & 16383,
       l = this[e++] >> 14,
@@ -89,46 +89,46 @@ function ge(e, t, n, r, i, a) {
   }
   return i;
 }
-(pe && navigator.appName == `Microsoft Internet Explorer`
-  ? ((A.prototype.am = he), (k = 30))
-  : pe && navigator.appName != `Netscape`
-    ? ((A.prototype.am = me), (k = 26))
-    : ((A.prototype.am = ge), (k = 28)),
-  (A.prototype.DB = k),
-  (A.prototype.DM = (1 << k) - 1),
-  (A.prototype.DV = 1 << k));
-var _e = 52;
-((A.prototype.FV = 2 ** _e),
-  (A.prototype.F1 = _e - k),
-  (A.prototype.F2 = 2 * k - _e));
+(fe && navigator.appName == `Microsoft Internet Explorer`
+  ? ((j.prototype.am = me), (A = 30))
+  : fe && navigator.appName != `Netscape`
+    ? ((j.prototype.am = pe), (A = 26))
+    : ((j.prototype.am = he), (A = 28)),
+  (j.prototype.DB = A),
+  (j.prototype.DM = (1 << A) - 1),
+  (j.prototype.DV = 1 << A));
+var ge = 52;
+((j.prototype.FV = 2 ** ge),
+  (j.prototype.F1 = ge - A),
+  (j.prototype.F2 = 2 * A - ge));
 for (
-  var ve = `0123456789abcdefghijklmnopqrstuvwxyz`, ye = [], M = 48, N = 0;
-  N <= 9;
-  ++N
+  var _e = `0123456789abcdefghijklmnopqrstuvwxyz`, ve = [], N = 48, P = 0;
+  P <= 9;
+  ++P
 )
-  ye[M++] = N;
-for (M = 97, N = 10; N < 36; ++N) ye[M++] = N;
-for (M = 65, N = 10; N < 36; ++N) ye[M++] = N;
-function be(e) {
-  return ve.charAt(e);
+  ve[N++] = P;
+for (N = 97, P = 10; P < 36; ++P) ve[N++] = P;
+for (N = 65, P = 10; P < 36; ++P) ve[N++] = P;
+function ye(e) {
+  return _e.charAt(e);
 }
-function xe(e, t) {
-  return ye[e.charCodeAt(t)] ?? -1;
+function be(e, t) {
+  return ve[e.charCodeAt(t)] ?? -1;
 }
-function Se(e) {
+function xe(e) {
   for (var t = this.t - 1; t >= 0; --t) e[t] = this[t];
   ((e.t = this.t), (e.s = this.s));
 }
-function Ce(e) {
+function Se(e) {
   ((this.t = 1),
     (this.s = e < 0 ? -1 : 0),
     e > 0 ? (this[0] = e) : e < -1 ? (this[0] = e + DV) : (this.t = 0));
 }
-function P(e) {
-  var t = j();
+function F(e) {
+  var t = M();
   return (t.fromInt(e), t);
 }
-function we(e, t) {
+function Ce(e, t) {
   var n;
   if (t == 16) n = 4;
   else if (t == 8) n = 3;
@@ -142,7 +142,7 @@ function we(e, t) {
   }
   ((this.t = 0), (this.s = 0));
   for (var r = e.length, i = !1, a = 0; --r >= 0;) {
-    var o = n == 8 ? e[r] & 255 : xe(e, r);
+    var o = n == 8 ? e[r] & 255 : be(e, r);
     o < 0
       ? e.charAt(r) == `-` && (i = !0)
       : ((i = !1),
@@ -160,12 +160,12 @@ function we(e, t) {
     ((this.s = -1),
     a > 0 && (this[this.t - 1] |= ((1 << (this.DB - a)) - 1) << a)),
     this.clamp(),
-    i && A.ZERO.subTo(this, this));
+    i && j.ZERO.subTo(this, this));
 }
-function Te() {
+function we() {
   for (var e = this.s & this.DM; this.t > 0 && this[this.t - 1] == e;) --this.t;
 }
-function Ee(e) {
+function Te(e) {
   if (this.s < 0) return `-` + this.negate().toString(e);
   var t;
   if (e == 16) t = 4;
@@ -182,7 +182,7 @@ function Ee(e) {
     s = this.DB - ((o * this.DB) % t);
   if (o-- > 0)
     for (
-      s < this.DB && (r = this[o] >> s) > 0 && ((i = !0), (a = be(r)));
+      s < this.DB && (r = this[o] >> s) > 0 && ((i = !0), (a = ye(r)));
       o >= 0;
     )
       (s < t
@@ -190,17 +190,17 @@ function Ee(e) {
           (r |= this[--o] >> (s += this.DB - t)))
         : ((r = (this[o] >> (s -= t)) & n), s <= 0 && ((s += this.DB), --o)),
         r > 0 && (i = !0),
-        i && (a += be(r)));
+        i && (a += ye(r)));
   return i ? a : `0`;
 }
-function De() {
-  var e = j();
-  return (A.ZERO.subTo(this, e), e);
+function Ee() {
+  var e = M();
+  return (j.ZERO.subTo(this, e), e);
 }
-function Oe() {
+function De() {
   return this.s < 0 ? this.negate() : this;
 }
-function ke(e) {
+function Oe(e) {
   var t = this.s - e.s;
   if (t != 0) return t;
   var n = this.t;
@@ -208,7 +208,7 @@ function ke(e) {
   for (; --n >= 0;) if ((t = this[n] - e[n]) != 0) return t;
   return 0;
 }
-function Ae(e) {
+function ke(e) {
   var t = 1,
     n;
   return (
@@ -220,21 +220,21 @@ function Ae(e) {
     t
   );
 }
-function je() {
+function Ae() {
   return this.t <= 0
     ? 0
-    : this.DB * (this.t - 1) + Ae(this[this.t - 1] ^ (this.s & this.DM));
+    : this.DB * (this.t - 1) + ke(this[this.t - 1] ^ (this.s & this.DM));
 }
-function Me(e, t) {
+function je(e, t) {
   for (var n = this.t - 1; n >= 0; --n) t[n + e] = this[n];
   for (n = e - 1; n >= 0; --n) t[n] = 0;
   ((t.t = this.t + e), (t.s = this.s));
 }
-function Ne(e, t) {
+function Me(e, t) {
   for (var n = e; n < this.t; ++n) t[n - e] = this[n];
   ((t.t = Math.max(this.t - e, 0)), (t.s = this.s));
 }
-function Pe(e, t) {
+function Ne(e, t) {
   for (
     var n = e % this.DB,
       r = this.DB - n,
@@ -249,7 +249,7 @@ function Pe(e, t) {
   for (s = a - 1; s >= 0; --s) t[s] = 0;
   ((t[a] = o), (t.t = this.t + a + 1), (t.s = this.s), t.clamp());
 }
-function Fe(e, t) {
+function Pe(e, t) {
   t.s = this.s;
   var n = Math.floor(e / this.DB);
   if (n >= this.t) t.t = 0;
@@ -265,7 +265,7 @@ function Fe(e, t) {
       t.clamp());
   }
 }
-function Ie(e, t) {
+function Fe(e, t) {
   for (var n = 0, r = 0, i = Math.min(e.t, this.t); n < i;)
     ((r += this[n] - e[n]), (t[n++] = r & this.DM), (r >>= this.DB));
   if (e.t < this.t) {
@@ -282,15 +282,15 @@ function Ie(e, t) {
     (t.t = n),
     t.clamp());
 }
-function Le(e, t) {
+function Ie(e, t) {
   var n = this.abs(),
     r = e.abs(),
     i = n.t;
   for (t.t = i + r.t; --i >= 0;) t[i] = 0;
   for (i = 0; i < r.t; ++i) t[i + n.t] = n.am(0, r[i], t, i, 0, n.t);
-  ((t.s = 0), t.clamp(), this.s != e.s && A.ZERO.subTo(t, t));
+  ((t.s = 0), t.clamp(), this.s != e.s && j.ZERO.subTo(t, t));
 }
-function Re(e) {
+function Le(e) {
   for (var t = this.abs(), n = (e.t = 2 * t.t); --n >= 0;) e[n] = 0;
   for (n = 0; n < t.t - 1; ++n) {
     var r = t.am(n, t[n], e, 2 * n, 0, 1);
@@ -301,17 +301,17 @@ function Re(e) {
     (e.s = 0),
     e.clamp());
 }
-function ze(e, t, n) {
+function Re(e, t, n) {
   var r = e.abs();
   if (!(r.t <= 0)) {
     var i = this.abs();
     if (i.t < r.t) (t?.fromInt(0), n != null && this.copyTo(n));
     else {
-      n ??= j();
-      var a = j(),
+      n ??= M();
+      var a = M(),
         o = this.s,
         s = e.s,
-        c = this.DB - Ae(r[r.t - 1]);
+        c = this.DB - ke(r[r.t - 1]);
       c > 0 ? (r.lShiftTo(c, a), i.lShiftTo(c, n)) : (r.copyTo(a), i.copyTo(n));
       var l = a.t,
         u = a[l - 1];
@@ -322,11 +322,11 @@ function ze(e, t, n) {
           m = 1 << this.F2,
           h = n.t,
           g = h - l,
-          _ = t ?? j();
+          _ = t ?? M();
         for (
           a.dlShiftTo(g, _),
             n.compareTo(_) >= 0 && ((n[n.t++] = 1), n.subTo(_, n)),
-            A.ONE.dlShiftTo(l, _),
+            j.ONE.dlShiftTo(l, _),
             _.subTo(a, a);
           a.t < l;
         )
@@ -337,47 +337,47 @@ function ze(e, t, n) {
           if ((n[h] += a.am(0, v, n, g, 0, l)) < v)
             for (a.dlShiftTo(g, _), n.subTo(_, n); n[h] < --v;) n.subTo(_, n);
         }
-        (t != null && (n.drShiftTo(l, t), o != s && A.ZERO.subTo(t, t)),
+        (t != null && (n.drShiftTo(l, t), o != s && j.ZERO.subTo(t, t)),
           (n.t = l),
           n.clamp(),
           c > 0 && n.rShiftTo(c, n),
-          o < 0 && A.ZERO.subTo(n, n));
+          o < 0 && j.ZERO.subTo(n, n));
       }
     }
   }
 }
-function Be(e) {
-  var t = j();
+function ze(e) {
+  var t = M();
   return (
     this.abs().divRemTo(e, null, t),
-    this.s < 0 && t.compareTo(A.ZERO) > 0 && e.subTo(t, t),
+    this.s < 0 && t.compareTo(j.ZERO) > 0 && e.subTo(t, t),
     t
   );
 }
-function F(e) {
+function I(e) {
   this.m = e;
 }
-function Ve(e) {
+function Be(e) {
   return e.s < 0 || e.compareTo(this.m) >= 0 ? e.mod(this.m) : e;
 }
-function He(e) {
+function Ve(e) {
   return e;
 }
-function Ue(e) {
+function He(e) {
   e.divRemTo(this.m, null, e);
 }
-function We(e, t, n) {
+function Ue(e, t, n) {
   (e.multiplyTo(t, n), this.reduce(n));
 }
-function Ge(e, t) {
+function We(e, t) {
   (e.squareTo(t), this.reduce(t));
 }
-((F.prototype.convert = Ve),
-  (F.prototype.revert = He),
-  (F.prototype.reduce = Ue),
-  (F.prototype.mulTo = We),
-  (F.prototype.sqrTo = Ge));
-function Ke() {
+((I.prototype.convert = Be),
+  (I.prototype.revert = Ve),
+  (I.prototype.reduce = He),
+  (I.prototype.mulTo = Ue),
+  (I.prototype.sqrTo = We));
+function Ge() {
   if (this.t < 1) return 0;
   var e = this[0];
   if (!(e & 1)) return 0;
@@ -390,7 +390,7 @@ function Ke() {
     t > 0 ? this.DV - t : -t
   );
 }
-function I(e) {
+function L(e) {
   ((this.m = e),
     (this.mp = e.invDigit()),
     (this.mpl = this.mp & 32767),
@@ -398,20 +398,20 @@ function I(e) {
     (this.um = (1 << (e.DB - 15)) - 1),
     (this.mt2 = 2 * e.t));
 }
-function qe(e) {
-  var t = j();
+function Ke(e) {
+  var t = M();
   return (
     e.abs().dlShiftTo(this.m.t, t),
     t.divRemTo(this.m, null, t),
-    e.s < 0 && t.compareTo(A.ZERO) > 0 && this.m.subTo(t, t),
+    e.s < 0 && t.compareTo(j.ZERO) > 0 && this.m.subTo(t, t),
     t
   );
 }
-function Je(e) {
-  var t = j();
+function qe(e) {
+  var t = M();
   return (e.copyTo(t), this.reduce(t), t);
 }
-function Ye(e) {
+function Je(e) {
   for (; e.t <= this.mt2;) e[e.t++] = 0;
   for (var t = 0; t < this.m.t; ++t) {
     var n = e[t] & 32767,
@@ -429,26 +429,26 @@ function Ye(e) {
     e.drShiftTo(this.m.t, e),
     e.compareTo(this.m) >= 0 && e.subTo(this.m, e));
 }
-function Xe(e, t) {
+function Ye(e, t) {
   (e.squareTo(t), this.reduce(t));
 }
-function Ze(e, t, n) {
+function Xe(e, t, n) {
   (e.multiplyTo(t, n), this.reduce(n));
 }
-((I.prototype.convert = qe),
-  (I.prototype.revert = Je),
-  (I.prototype.reduce = Ye),
-  (I.prototype.mulTo = Ze),
-  (I.prototype.sqrTo = Xe));
-function Qe() {
+((L.prototype.convert = Ke),
+  (L.prototype.revert = qe),
+  (L.prototype.reduce = Je),
+  (L.prototype.mulTo = Xe),
+  (L.prototype.sqrTo = Ye));
+function Ze() {
   return (this.t > 0 ? this[0] & 1 : this.s) == 0;
 }
-function $e(e, t) {
-  if (e > 4294967295 || e < 1) return A.ONE;
-  var n = j(),
-    r = j(),
+function Qe(e, t) {
+  if (e > 4294967295 || e < 1) return j.ONE;
+  var n = M(),
+    r = M(),
     i = t.convert(this),
-    a = Ae(e) - 1;
+    a = ke(e) - 1;
   for (i.copyTo(n); --a >= 0;)
     if ((t.sqrTo(n, r), (e & (1 << a)) > 0)) t.mulTo(r, i, n);
     else {
@@ -457,39 +457,39 @@ function $e(e, t) {
     }
   return t.revert(n);
 }
-function et(e, t) {
-  var n = e < 256 || t.isEven() ? new F(t) : new I(t);
+function $e(e, t) {
+  var n = e < 256 || t.isEven() ? new I(t) : new L(t);
   return this.exp(e, n);
 }
-((A.prototype.copyTo = Se),
-  (A.prototype.fromInt = Ce),
-  (A.prototype.fromString = we),
-  (A.prototype.clamp = Te),
-  (A.prototype.dlShiftTo = Me),
-  (A.prototype.drShiftTo = Ne),
-  (A.prototype.lShiftTo = Pe),
-  (A.prototype.rShiftTo = Fe),
-  (A.prototype.subTo = Ie),
-  (A.prototype.multiplyTo = Le),
-  (A.prototype.squareTo = Re),
-  (A.prototype.divRemTo = ze),
-  (A.prototype.invDigit = Ke),
-  (A.prototype.isEven = Qe),
-  (A.prototype.exp = $e),
-  (A.prototype.toString = Ee),
-  (A.prototype.negate = De),
-  (A.prototype.abs = Oe),
-  (A.prototype.compareTo = ke),
-  (A.prototype.bitLength = je),
-  (A.prototype.mod = Be),
-  (A.prototype.modPowInt = et),
-  (A.ZERO = P(0)),
-  (A.ONE = P(1)));
-function tt() {
-  var e = j();
+((j.prototype.copyTo = xe),
+  (j.prototype.fromInt = Se),
+  (j.prototype.fromString = Ce),
+  (j.prototype.clamp = we),
+  (j.prototype.dlShiftTo = je),
+  (j.prototype.drShiftTo = Me),
+  (j.prototype.lShiftTo = Ne),
+  (j.prototype.rShiftTo = Pe),
+  (j.prototype.subTo = Fe),
+  (j.prototype.multiplyTo = Ie),
+  (j.prototype.squareTo = Le),
+  (j.prototype.divRemTo = Re),
+  (j.prototype.invDigit = Ge),
+  (j.prototype.isEven = Ze),
+  (j.prototype.exp = Qe),
+  (j.prototype.toString = Te),
+  (j.prototype.negate = Ee),
+  (j.prototype.abs = De),
+  (j.prototype.compareTo = Oe),
+  (j.prototype.bitLength = Ae),
+  (j.prototype.mod = ze),
+  (j.prototype.modPowInt = $e),
+  (j.ZERO = F(0)),
+  (j.ONE = F(1)));
+function et() {
+  var e = M();
   return (this.copyTo(e), e);
 }
-function nt() {
+function tt() {
   if (this.s < 0) {
     if (this.t == 1) return this[0] - this.DV;
     if (this.t == 0) return -1;
@@ -497,38 +497,38 @@ function nt() {
   else if (this.t == 0) return 0;
   return ((this[1] & ((1 << (32 - this.DB)) - 1)) << this.DB) | this[0];
 }
-function rt() {
+function nt() {
   return this.t == 0 ? this.s : (this[0] << 24) >> 24;
 }
-function it() {
+function rt() {
   return this.t == 0 ? this.s : (this[0] << 16) >> 16;
 }
-function at(e) {
+function it(e) {
   return Math.floor((Math.LN2 * this.DB) / Math.log(e));
 }
-function ot() {
+function at() {
   return this.s < 0 ? -1 : this.t <= 0 || (this.t == 1 && this[0] <= 0) ? 0 : 1;
 }
-function st(e) {
+function ot(e) {
   if (((e ??= 10), this.signum() == 0 || e < 2 || e > 36)) return `0`;
   var t = this.chunkSize(e),
     n = e ** +t,
-    r = P(n),
-    i = j(),
-    a = j(),
+    r = F(n),
+    i = M(),
+    a = M(),
     o = ``;
   for (this.divRemTo(r, i, a); i.signum() > 0;)
     ((o = (n + a.intValue()).toString(e).substr(1) + o), i.divRemTo(r, i, a));
   return a.intValue().toString(e) + o;
 }
-function ct(e, t) {
+function st(e, t) {
   (this.fromInt(0), (t ??= 10));
   for (
     var n = this.chunkSize(t), r = t ** +n, i = !1, a = 0, o = 0, s = 0;
     s < e.length;
     ++s
   ) {
-    var c = xe(e, s);
+    var c = be(e, s);
     c < 0
       ? e.charAt(s) == `-` && this.signum() == 0 && (i = !0)
       : ((o = t * o + c),
@@ -536,21 +536,21 @@ function ct(e, t) {
           (this.dMultiply(r), this.dAddOffset(o, 0), (a = 0), (o = 0)));
   }
   (a > 0 && (this.dMultiply(t ** +a), this.dAddOffset(o, 0)),
-    i && A.ZERO.subTo(this, this));
+    i && j.ZERO.subTo(this, this));
 }
-function lt(e, t, n) {
+function ct(e, t, n) {
   if (typeof t == `number`) {
     if (e < 2) this.fromInt(1);
     else
       for (
         this.fromNumber(e, n),
           this.testBit(e - 1) ||
-            this.bitwiseTo(A.ONE.shiftLeft(e - 1), _t, this),
+            this.bitwiseTo(j.ONE.shiftLeft(e - 1), gt, this),
           this.isEven() && this.dAddOffset(1, 0);
         !this.isProbablePrime(t);
       )
         (this.dAddOffset(2, 0),
-          this.bitLength() > e && this.subTo(A.ONE.shiftLeft(e - 1), this));
+          this.bitLength() > e && this.subTo(j.ONE.shiftLeft(e - 1), this));
   } else {
     var r = [],
       i = e & 7;
@@ -560,7 +560,7 @@ function lt(e, t, n) {
       this.fromString(r, 256));
   }
 }
-function ut() {
+function lt() {
   var e = this.t,
     t = [];
   t[0] = this.s;
@@ -583,16 +583,16 @@ function ut() {
         (i > 0 || r != this.s) && (t[i++] = r));
   return t;
 }
-function dt(e) {
+function ut(e) {
   return this.compareTo(e) == 0;
 }
-function ft(e) {
+function dt(e) {
   return this.compareTo(e) < 0 ? this : e;
 }
-function pt(e) {
+function ft(e) {
   return this.compareTo(e) > 0 ? this : e;
 }
-function mt(e, t, n) {
+function pt(e, t, n) {
   var r,
     i,
     a = Math.min(e.t, this.t);
@@ -606,47 +606,47 @@ function mt(e, t, n) {
   }
   ((n.s = t(this.s, e.s)), n.clamp());
 }
-function ht(e, t) {
+function mt(e, t) {
   return e & t;
 }
-function gt(e) {
-  var t = j();
-  return (this.bitwiseTo(e, ht, t), t);
+function ht(e) {
+  var t = M();
+  return (this.bitwiseTo(e, mt, t), t);
 }
-function _t(e, t) {
+function gt(e, t) {
   return e | t;
 }
-function vt(e) {
-  var t = j();
-  return (this.bitwiseTo(e, _t, t), t);
+function _t(e) {
+  var t = M();
+  return (this.bitwiseTo(e, gt, t), t);
 }
-function yt(e, t) {
+function vt(e, t) {
   return e ^ t;
 }
-function bt(e) {
-  var t = j();
-  return (this.bitwiseTo(e, yt, t), t);
+function yt(e) {
+  var t = M();
+  return (this.bitwiseTo(e, vt, t), t);
 }
-function xt(e, t) {
+function bt(e, t) {
   return e & ~t;
 }
-function St(e) {
-  var t = j();
-  return (this.bitwiseTo(e, xt, t), t);
+function xt(e) {
+  var t = M();
+  return (this.bitwiseTo(e, bt, t), t);
 }
-function Ct() {
-  for (var e = j(), t = 0; t < this.t; ++t) e[t] = this.DM & ~this[t];
+function St() {
+  for (var e = M(), t = 0; t < this.t; ++t) e[t] = this.DM & ~this[t];
   return ((e.t = this.t), (e.s = ~this.s), e);
 }
-function wt(e) {
-  var t = j();
+function Ct(e) {
+  var t = M();
   return (e < 0 ? this.rShiftTo(-e, t) : this.lShiftTo(e, t), t);
 }
-function Tt(e) {
-  var t = j();
+function wt(e) {
+  var t = M();
   return (e < 0 ? this.lShiftTo(-e, t) : this.rShiftTo(e, t), t);
 }
-function Et(e) {
+function Tt(e) {
   if (e == 0) return -1;
   var t = 0;
   return (
@@ -658,38 +658,38 @@ function Et(e) {
     t
   );
 }
-function Dt() {
+function Et() {
   for (var e = 0; e < this.t; ++e)
-    if (this[e] != 0) return e * this.DB + Et(this[e]);
+    if (this[e] != 0) return e * this.DB + Tt(this[e]);
   return this.s < 0 ? this.t * this.DB : -1;
 }
-function Ot(e) {
+function Dt(e) {
   for (var t = 0; e != 0;) ((e &= e - 1), ++t);
   return t;
 }
-function kt() {
+function Ot() {
   for (var e = 0, t = this.s & this.DM, n = 0; n < this.t; ++n)
-    e += Ot(this[n] ^ t);
+    e += Dt(this[n] ^ t);
   return e;
 }
-function At(e) {
+function kt(e) {
   var t = Math.floor(e / this.DB);
   return t >= this.t ? this.s != 0 : !!(this[t] & (1 << (e % this.DB)));
 }
-function jt(e, t) {
-  var n = A.ONE.shiftLeft(e);
+function At(e, t) {
+  var n = j.ONE.shiftLeft(e);
   return (this.bitwiseTo(n, t, n), n);
 }
+function jt(e) {
+  return this.changeBit(e, gt);
+}
 function Mt(e) {
-  return this.changeBit(e, _t);
+  return this.changeBit(e, bt);
 }
 function Nt(e) {
-  return this.changeBit(e, xt);
+  return this.changeBit(e, vt);
 }
-function Pt(e) {
-  return this.changeBit(e, yt);
-}
-function Ft(e, t) {
+function Pt(e, t) {
   for (var n = 0, r = 0, i = Math.min(e.t, this.t); n < i;)
     ((r += this[n] + e[n]), (t[n++] = r & this.DM), (r >>= this.DB));
   if (e.t < this.t) {
@@ -706,59 +706,59 @@ function Ft(e, t) {
     (t.t = n),
     t.clamp());
 }
-function It(e) {
-  var t = j();
+function Ft(e) {
+  var t = M();
   return (this.addTo(e, t), t);
 }
-function Lt(e) {
-  var t = j();
+function It(e) {
+  var t = M();
   return (this.subTo(e, t), t);
 }
-function Rt(e) {
-  var t = j();
+function Lt(e) {
+  var t = M();
   return (this.multiplyTo(e, t), t);
 }
-function zt(e) {
-  var t = j();
+function Rt(e) {
+  var t = M();
   return (this.divRemTo(e, t, null), t);
 }
-function Bt(e) {
-  var t = j();
+function zt(e) {
+  var t = M();
   return (this.divRemTo(e, null, t), t);
 }
-function Vt(e) {
-  var t = j(),
-    n = j();
+function Bt(e) {
+  var t = M(),
+    n = M();
   return (this.divRemTo(e, t, n), [t, n]);
 }
-function Ht(e) {
+function Vt(e) {
   ((this[this.t] = this.am(0, e - 1, this, 0, 0, this.t)),
     ++this.t,
     this.clamp());
 }
-function Ut(e, t) {
+function Ht(e, t) {
   for (; this.t <= t;) this[this.t++] = 0;
   for (this[t] += e; this[t] >= this.DV;)
     ((this[t] -= this.DV), ++t >= this.t && (this[this.t++] = 0), ++this[t]);
 }
-function L() {}
-function Wt(e) {
+function R() {}
+function Ut(e) {
   return e;
 }
-function Gt(e, t, n) {
+function Wt(e, t, n) {
   e.multiplyTo(t, n);
 }
-function Kt(e, t) {
+function Gt(e, t) {
   e.squareTo(t);
 }
-((L.prototype.convert = Wt),
-  (L.prototype.revert = Wt),
-  (L.prototype.mulTo = Gt),
-  (L.prototype.sqrTo = Kt));
-function qt(e) {
-  return this.exp(e, new L());
+((R.prototype.convert = Ut),
+  (R.prototype.revert = Ut),
+  (R.prototype.mulTo = Wt),
+  (R.prototype.sqrTo = Gt));
+function Kt(e) {
+  return this.exp(e, new R());
 }
-function Jt(e, t, n) {
+function qt(e, t, n) {
   var r = Math.min(this.t + e.t, t);
   for (n.s = 0, n.t = r; r > 0;) n[--r] = 0;
   for (var i = n.t - this.t; r < i; ++r)
@@ -766,7 +766,7 @@ function Jt(e, t, n) {
   for (i = Math.min(e.t, t); r < i; ++r) this.am(0, e[r], n, r, 0, t - r);
   n.clamp();
 }
-function Yt(e, t, n) {
+function Jt(e, t, n) {
   --t;
   var r = (n.t = this.t + e.t - t);
   for (n.s = 0; --r >= 0;) n[r] = 0;
@@ -774,23 +774,23 @@ function Yt(e, t, n) {
     n[this.t + r - t] = this.am(t - r, e[r], n, 0, 0, this.t + r - t);
   (n.clamp(), n.drShiftTo(1, n));
 }
-function R(e) {
-  ((this.r2 = j()),
-    (this.q3 = j()),
-    A.ONE.dlShiftTo(2 * e.t, this.r2),
+function z(e) {
+  ((this.r2 = M()),
+    (this.q3 = M()),
+    j.ONE.dlShiftTo(2 * e.t, this.r2),
     (this.mu = this.r2.divide(e)),
     (this.m = e));
 }
-function Xt(e) {
+function Yt(e) {
   if (e.s < 0 || e.t > 2 * this.m.t) return e.mod(this.m);
   if (e.compareTo(this.m) < 0) return e;
-  var t = j();
+  var t = M();
   return (e.copyTo(t), this.reduce(t), t);
 }
-function Zt(e) {
+function Xt(e) {
   return e;
 }
-function Qt(e) {
+function Zt(e) {
   for (
     e.drShiftTo(this.m.t - 1, this.r2),
       e.t > this.m.t + 1 && ((e.t = this.m.t + 1), e.clamp()),
@@ -801,40 +801,40 @@ function Qt(e) {
     e.dAddOffset(1, this.m.t + 1);
   for (e.subTo(this.r2, e); e.compareTo(this.m) >= 0;) e.subTo(this.m, e);
 }
-function $t(e, t) {
+function Qt(e, t) {
   (e.squareTo(t), this.reduce(t));
 }
-function en(e, t, n) {
+function $t(e, t, n) {
   (e.multiplyTo(t, n), this.reduce(n));
 }
-((R.prototype.convert = Xt),
-  (R.prototype.revert = Zt),
-  (R.prototype.reduce = Qt),
-  (R.prototype.mulTo = en),
-  (R.prototype.sqrTo = $t));
-function tn(e, t) {
+((z.prototype.convert = Yt),
+  (z.prototype.revert = Xt),
+  (z.prototype.reduce = Zt),
+  (z.prototype.mulTo = $t),
+  (z.prototype.sqrTo = Qt));
+function en(e, t) {
   var n = e.bitLength(),
     r,
-    i = P(1),
+    i = F(1),
     a;
   if (n <= 0) return i;
   ((r = n < 18 ? 1 : n < 48 ? 3 : n < 144 ? 4 : n < 768 ? 5 : 6),
-    (a = n < 8 ? new F(t) : t.isEven() ? new R(t) : new I(t)));
+    (a = n < 8 ? new I(t) : t.isEven() ? new z(t) : new L(t)));
   var o = [],
     s = 3,
     c = r - 1,
     l = (1 << r) - 1;
   if (((o[1] = a.convert(this)), r > 1)) {
-    var u = j();
+    var u = M();
     for (a.sqrTo(o[1], u); s <= l;)
-      ((o[s] = j()), a.mulTo(u, o[s - 2], o[s]), (s += 2));
+      ((o[s] = M()), a.mulTo(u, o[s - 2], o[s]), (s += 2));
   }
   var d = e.t - 1,
     f,
     p = !0,
-    m = j(),
+    m = M(),
     h;
-  for (n = Ae(e[d]) - 1; d >= 0;) {
+  for (n = ke(e[d]) - 1; d >= 0;) {
     for (
       n >= c
         ? (f = (e[d] >> (n - c)) & l)
@@ -859,7 +859,7 @@ function tn(e, t) {
   }
   return a.revert(i);
 }
-function nn(e) {
+function tn(e) {
   var t = this.s < 0 ? this.negate() : this.clone(),
     n = e.s < 0 ? e.negate() : e.clone();
   if (t.compareTo(n) < 0) {
@@ -880,7 +880,7 @@ function nn(e) {
         : (n.subTo(t, n), n.rShiftTo(1, n)));
   return (a > 0 && n.lShiftTo(a, n), n);
 }
-function rn(e) {
+function nn(e) {
   if (e <= 0) return 0;
   var t = this.DV % e,
     n = this.s < 0 ? e - 1 : 0;
@@ -890,11 +890,11 @@ function rn(e) {
   }
   return n;
 }
-function an(e) {
+function rn(e) {
   var t = e.isEven();
-  if ((this.isEven() && t) || e.signum() == 0) return A.ZERO;
+  if ((this.isEven() && t) || e.signum() == 0) return j.ZERO;
   for (
-    var n = e.clone(), r = this.clone(), i = P(1), a = P(0), o = P(0), s = P(1);
+    var n = e.clone(), r = this.clone(), i = F(1), a = F(0), o = F(0), s = F(1);
     n.signum() != 0;
   ) {
     for (; n.isEven();)
@@ -915,13 +915,13 @@ function an(e) {
       ? (n.subTo(r, n), t && i.subTo(o, i), a.subTo(s, a))
       : (r.subTo(n, r), t && o.subTo(i, o), s.subTo(a, s));
   }
-  if (r.compareTo(A.ONE) != 0) return A.ZERO;
+  if (r.compareTo(j.ONE) != 0) return j.ZERO;
   if (s.compareTo(e) >= 0) return s.subtract(e);
   if (s.signum() < 0) s.addTo(e, s);
   else return s;
   return s.signum() < 0 ? s.add(e) : s;
 }
-var z = [
+var B = [
     2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71,
     73, 79, 83, 89, 97, 101, 103, 107, 109, 113, 127, 131, 137, 139, 149, 151,
     157, 163, 167, 173, 179, 181, 191, 193, 197, 199, 211, 223, 227, 229, 233,
@@ -930,88 +930,88 @@ var z = [
     421, 431, 433, 439, 443, 449, 457, 461, 463, 467, 479, 487, 491, 499, 503,
     509,
   ],
-  on = (1 << 26) / z[z.length - 1];
-function sn(e) {
+  an = (1 << 26) / B[B.length - 1];
+function on(e) {
   var t,
     n = this.abs();
-  if (n.t == 1 && n[0] <= z[z.length - 1]) {
-    for (t = 0; t < z.length; ++t) if (n[0] == z[t]) return !0;
+  if (n.t == 1 && n[0] <= B[B.length - 1]) {
+    for (t = 0; t < B.length; ++t) if (n[0] == B[t]) return !0;
     return !1;
   }
   if (n.isEven()) return !1;
-  for (t = 1; t < z.length;) {
-    for (var r = z[t], i = t + 1; i < z.length && r < on;) r *= z[i++];
-    for (r = n.modInt(r); t < i;) if (r % z[t++] == 0) return !1;
+  for (t = 1; t < B.length;) {
+    for (var r = B[t], i = t + 1; i < B.length && r < an;) r *= B[i++];
+    for (r = n.modInt(r); t < i;) if (r % B[t++] == 0) return !1;
   }
   return n.millerRabin(e);
 }
-function cn(e) {
-  var t = this.subtract(A.ONE),
+function sn(e) {
+  var t = this.subtract(j.ONE),
     n = t.getLowestSetBit();
   if (n <= 0) return !1;
   var r = t.shiftRight(n);
-  ((e = (e + 1) >> 1), e > z.length && (e = z.length));
-  for (var i = j(), a = 0; a < e; ++a) {
-    i.fromInt(z[a]);
+  ((e = (e + 1) >> 1), e > B.length && (e = B.length));
+  for (var i = M(), a = 0; a < e; ++a) {
+    i.fromInt(B[a]);
     var o = i.modPow(r, this);
-    if (o.compareTo(A.ONE) != 0 && o.compareTo(t) != 0) {
+    if (o.compareTo(j.ONE) != 0 && o.compareTo(t) != 0) {
       for (var s = 1; s++ < n && o.compareTo(t) != 0;)
-        if (((o = o.modPowInt(2, this)), o.compareTo(A.ONE) == 0)) return !1;
+        if (((o = o.modPowInt(2, this)), o.compareTo(j.ONE) == 0)) return !1;
       if (o.compareTo(t) != 0) return !1;
     }
   }
   return !0;
 }
-((A.prototype.chunkSize = at),
-  (A.prototype.toRadix = st),
-  (A.prototype.fromRadix = ct),
-  (A.prototype.fromNumber = lt),
-  (A.prototype.bitwiseTo = mt),
-  (A.prototype.changeBit = jt),
-  (A.prototype.addTo = Ft),
-  (A.prototype.dMultiply = Ht),
-  (A.prototype.dAddOffset = Ut),
-  (A.prototype.multiplyLowerTo = Jt),
-  (A.prototype.multiplyUpperTo = Yt),
-  (A.prototype.modInt = rn),
-  (A.prototype.millerRabin = cn),
-  (A.prototype.clone = tt),
-  (A.prototype.intValue = nt),
-  (A.prototype.byteValue = rt),
-  (A.prototype.shortValue = it),
-  (A.prototype.signum = ot),
-  (A.prototype.toByteArray = ut),
-  (A.prototype.equals = dt),
-  (A.prototype.min = ft),
-  (A.prototype.max = pt),
-  (A.prototype.and = gt),
-  (A.prototype.or = vt),
-  (A.prototype.xor = bt),
-  (A.prototype.andNot = St),
-  (A.prototype.not = Ct),
-  (A.prototype.shiftLeft = wt),
-  (A.prototype.shiftRight = Tt),
-  (A.prototype.getLowestSetBit = Dt),
-  (A.prototype.bitCount = kt),
-  (A.prototype.testBit = At),
-  (A.prototype.setBit = Mt),
-  (A.prototype.clearBit = Nt),
-  (A.prototype.flipBit = Pt),
-  (A.prototype.add = It),
-  (A.prototype.subtract = Lt),
-  (A.prototype.multiply = Rt),
-  (A.prototype.divide = zt),
-  (A.prototype.remainder = Bt),
-  (A.prototype.divideAndRemainder = Vt),
-  (A.prototype.modPow = tn),
-  (A.prototype.modInverse = an),
-  (A.prototype.pow = qt),
-  (A.prototype.gcd = nn),
-  (A.prototype.isProbablePrime = sn));
-var ln = function (e, t) {
-    ((this.modulus = new A(e, 16)), (this.encryptionExponent = new A(t, 16)));
+((j.prototype.chunkSize = it),
+  (j.prototype.toRadix = ot),
+  (j.prototype.fromRadix = st),
+  (j.prototype.fromNumber = ct),
+  (j.prototype.bitwiseTo = pt),
+  (j.prototype.changeBit = At),
+  (j.prototype.addTo = Pt),
+  (j.prototype.dMultiply = Vt),
+  (j.prototype.dAddOffset = Ht),
+  (j.prototype.multiplyLowerTo = qt),
+  (j.prototype.multiplyUpperTo = Jt),
+  (j.prototype.modInt = nn),
+  (j.prototype.millerRabin = sn),
+  (j.prototype.clone = et),
+  (j.prototype.intValue = tt),
+  (j.prototype.byteValue = nt),
+  (j.prototype.shortValue = rt),
+  (j.prototype.signum = at),
+  (j.prototype.toByteArray = lt),
+  (j.prototype.equals = ut),
+  (j.prototype.min = dt),
+  (j.prototype.max = ft),
+  (j.prototype.and = ht),
+  (j.prototype.or = _t),
+  (j.prototype.xor = yt),
+  (j.prototype.andNot = xt),
+  (j.prototype.not = St),
+  (j.prototype.shiftLeft = Ct),
+  (j.prototype.shiftRight = wt),
+  (j.prototype.getLowestSetBit = Et),
+  (j.prototype.bitCount = Ot),
+  (j.prototype.testBit = kt),
+  (j.prototype.setBit = jt),
+  (j.prototype.clearBit = Mt),
+  (j.prototype.flipBit = Nt),
+  (j.prototype.add = Ft),
+  (j.prototype.subtract = It),
+  (j.prototype.multiply = Lt),
+  (j.prototype.divide = Rt),
+  (j.prototype.remainder = zt),
+  (j.prototype.divideAndRemainder = Bt),
+  (j.prototype.modPow = en),
+  (j.prototype.modInverse = rn),
+  (j.prototype.pow = Kt),
+  (j.prototype.gcd = tn),
+  (j.prototype.isProbablePrime = on));
+var cn = function (e, t) {
+    ((this.modulus = new j(e, 16)), (this.encryptionExponent = new j(t, 16)));
   },
-  un = {
+  ln = {
     base64: `ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/=`,
     encode: function (e) {
       if (!e) return !1;
@@ -1062,7 +1062,7 @@ var ln = function (e, t) {
       return t;
     },
   },
-  dn = {
+  un = {
     hex: `0123456789abcdef`,
     encode: function (e) {
       if (!e) return !1;
@@ -1089,9 +1089,9 @@ var ln = function (e, t) {
       return t;
     },
   },
-  fn = {
+  dn = {
     getPublicKey: function (e, t) {
-      return new ln(e, t);
+      return new cn(e, t);
     },
     encrypt: function (e, t) {
       return !t ||
@@ -1100,29 +1100,29 @@ var ln = function (e, t) {
         ? !1
         : ((e = e.toString(16)),
           (e.length & 1) == 1 && (e = `0` + e),
-          un.encode(dn.decode(e)));
+          ln.encode(un.decode(e)));
     },
     pkcs1pad2: function (e, t) {
       if (t < e.length + 11) return null;
       for (var n = [], r = e.length - 1; r >= 0 && t > 0;)
         n[--t] = e.charCodeAt(r--);
       for (n[--t] = 0; t > 2;) n[--t] = Math.floor(Math.random() * 254) + 1;
-      return ((n[--t] = 2), (n[--t] = 0), new A(n));
+      return ((n[--t] = 2), (n[--t] = 0), new j(n));
     },
   },
-  pn = new h(`Login`),
-  mn = pn.Info;
-pn.Debug;
-var hn = pn.Warning,
-  B = pn.Error;
-function gn(e, t) {
-  let n = fn.getPublicKey(t.publickey_mod, t.publickey_exp),
-    r = fn.encrypt(e, n);
+  fn = new _(`Login`),
+  pn = fn.Info;
+fn.Debug;
+var mn = fn.Warning,
+  V = fn.Error;
+function hn(e, t) {
+  let n = dn.getPublicKey(t.publickey_mod, t.publickey_exp),
+    r = dn.encrypt(e, n);
   return r === !1 ? null : r;
 }
-var V = e(a(), 1),
-  _n = e(o(), 1),
-  H = (function (e) {
+var H = e(a(), 1),
+  gn = e(o(), 1),
+  U = (function (e) {
     return (
       (e[(e.None = 0)] = `None`),
       (e[(e.Generic = 1)] = `Generic`),
@@ -1134,7 +1134,7 @@ var V = e(a(), 1),
       e
     );
   })({});
-function vn(e, t) {
+function _n(e, t) {
   if (e !== 1) return e;
   switch (t) {
     case 84:
@@ -1147,7 +1147,7 @@ function vn(e, t) {
   }
   return e;
 }
-function yn(e) {
+function vn(e) {
   let {
     shared_secret: t,
     identity_secret: n,
@@ -1158,13 +1158,13 @@ function yn(e) {
     ...s
   } = e;
   return {
-    shared_secret: _n.fromByteArray(t),
-    identity_secret: _n.fromByteArray(n),
-    secret_1: _n.fromByteArray(r),
+    shared_secret: gn.fromByteArray(t),
+    identity_secret: gn.fromByteArray(n),
+    secret_1: gn.fromByteArray(r),
     ...s,
   };
 }
-var bn = (function (e) {
+var yn = (function (e) {
   return (
     (e[(e.k_Success = 0)] = `k_Success`),
     (e[(e.k_PrimaryDomainFail = 1)] = `k_PrimaryDomainFail`),
@@ -1172,13 +1172,13 @@ var bn = (function (e) {
     e
   );
 })({});
-function xn(e, t) {
+function bn(e, t) {
   let n = Object.keys(e);
   return (
     n.length === Object.keys(t).length && n.every((n) => Object.is(e[n], t[n]))
   );
 }
-var U = class {
+var W = class {
   m_setListeners = new Set();
   m_snapshot;
   m_bNotifyPending = !1;
@@ -1236,7 +1236,7 @@ var U = class {
   GetSnapshot() {
     let e = this.BuildSnapshot();
     return (
-      (this.m_snapshot && xn(this.m_snapshot, e)) || (this.m_snapshot = e),
+      (this.m_snapshot && bn(this.m_snapshot, e)) || (this.m_snapshot = e),
       this.m_snapshot
     );
   }
@@ -1263,19 +1263,19 @@ var U = class {
   }
   async PollForUpdate() {
     try {
-      let e = C.Init(oe);
-      (e.SetEMsg(g),
+      let e = f.Init(ae);
+      (e.SetEMsg(l),
         e.Body().set_client_id(this.m_strClientID),
         e.Body().set_request_id(this.m_rgRequestID),
         this.m_strTokenToRevoke &&
           e.Body().set_token_to_revoke(this.m_strTokenToRevoke));
-      let t = await O.PollAuthSessionStatus(this.m_transport, e),
+      let t = await k.PollAuthSessionStatus(this.m_transport, e),
         n = t.GetEResult();
       if (n !== 1) {
         if (n === 2) {
           let e = t.Hdr().transport_error();
           if (
-            (B(
+            (V(
               `Failed to poll auth session. Result ${n}. Transport Error: ${e}`,
             ),
             e === 2 || e === 3)
@@ -1287,7 +1287,7 @@ var U = class {
         else if (n == 118) {
           let e = t.Body().agreement_session_url();
           if (
-            (w(!!e, `Missing agreement session URL for result`, n),
+            (m(!!e, `Missing agreement session URL for result`, n),
             this.m_onShowAgreement)
           )
             this.m_onShowAgreement(e);
@@ -1297,8 +1297,8 @@ var U = class {
           }
           return (this.m_onCompleteCallback({ bSuccess: !1 }), n);
         } else
-          (B(`Failed to poll auth session. Result: ${n}`),
-            (this.m_eFailureState = vn(1, n)));
+          (V(`Failed to poll auth session. Result: ${n}`),
+            (this.m_eFailureState = _n(1, n)));
         return (this.m_onCompleteCallback({ bSuccess: !1 }), n);
       }
       let {
@@ -1308,12 +1308,12 @@ var U = class {
         access_token: o,
         account_name: s,
         had_remote_interaction: c,
-        new_guard_data: l,
+        new_guard_data: u,
       } = t.Body().toObject();
       return (
         (this.m_bRemoteInteraction = !!c),
         a
-          ? (w(
+          ? (m(
               !!o && !!s,
               `Missing access token or account name with refresh token`,
             ),
@@ -1322,7 +1322,7 @@ var U = class {
               strRefreshToken: a,
               strAccessToken: o,
               strAccountName: s,
-              strNewGuardData: l,
+              strNewGuardData: u,
             }),
             n)
           : (r && (this.m_strChallengeURL = r),
@@ -1332,7 +1332,7 @@ var U = class {
       );
     } catch (e) {
       return (
-        B(`Failed to poll auth session. ${e}`),
+        V(`Failed to poll auth session. ${e}`),
         (this.m_eFailureState = 1),
         this.m_onCompleteCallback({ bSuccess: !1 }),
         2
@@ -1353,23 +1353,23 @@ var U = class {
   }
   async GetDeviceDetails() {
     let e = await this.m_onDeviceDetailsCallback();
-    return ue.fromObject(e);
+    return le.fromObject(e);
   }
 };
-(E([S], U.prototype, `Subscribe`, null),
-  E([S], U.prototype, `GetSnapshot`, null),
-  E([S], U.prototype, `PollForUpdate`, null),
-  E([S], U.prototype, `SetTokenToRevoke`, null));
-function Sn(e) {
+(x([O], W.prototype, `Subscribe`, null),
+  x([O], W.prototype, `GetSnapshot`, null),
+  x([O], W.prototype, `PollForUpdate`, null),
+  x([O], W.prototype, `SetTokenToRevoke`, null));
+function xn(e) {
   let t = new FormData();
-  (t.append(`nonce`, e), t.append(`sessionid`, d(v) ?? ``));
+  (t.append(`nonce`, e), t.append(`sessionid`, E(S) ?? ``));
   let n = new URL(location.href),
     r = new URLSearchParams(n.search);
   (r.has(`need_password`) &&
     (r.delete(`need_password`), (n.search = r.toString())),
     t.append(`redir`, n.toString()));
-  let i = `${D.LOGIN_BASE_URL}jwt/finalizelogin`;
-  return V.default.post(i, t, { withCredentials: !0 }).then(
+  let i = `${g.LOGIN_BASE_URL}jwt/finalizelogin`;
+  return H.default.post(i, t, { withCredentials: !0 }).then(
     (e) => {
       let { data: t } = e;
       if (
@@ -1378,19 +1378,19 @@ function Sn(e) {
         !t.steamID ||
         !Array.isArray(t.transfer_info)
       )
-        return (B(`Result of finalizelogin does not match expectations!`), 1);
+        return (V(`Result of finalizelogin does not match expectations!`), 1);
       let { transfer_info: n, steamID: r, primary_domain: i } = t;
       return Promise.all(
-        n.map(({ url: e, params: t }) => wn(e, { ...t, steamID: r })),
+        n.map(({ url: e, params: t }) => Cn(e, { ...t, steamID: r })),
       ).then(
-        (e) => Cn(e, i),
+        (e) => Sn(e, i),
         () => 2,
       );
     },
-    () => (B(`Failed to finalize login. Initial call failed.`), 1),
+    () => (V(`Failed to finalize login. Initial call failed.`), 1),
   );
 }
-function Cn(e, t) {
+function Sn(e, t) {
   let n = 0;
   return (
     e.forEach((e) => {
@@ -1402,27 +1402,27 @@ function Cn(e, t) {
     n
   );
 }
-async function wn(e, t) {
+async function Cn(e, t) {
   let n = new URL(e),
     r = !0;
   try {
     let i = new FormData();
     Object.keys(t).forEach((e) => i.append(e, t[e]));
-    let a = await V.default.post(e, i, { withCredentials: !0, timeout: 1e4 });
+    let a = await H.default.post(e, i, { withCredentials: !0, timeout: 1e4 });
     a.status === 200
       ? a.data.result !== 1 &&
-        (B(`Transfer login to ${n.host} failed with result: ${a.data.result}`),
+        (V(`Transfer login to ${n.host} failed with result: ${a.data.result}`),
         (r = !1))
-      : (B(`Transfer login to ${n.host} failed with status code: ${a.status}`),
+      : (V(`Transfer login to ${n.host} failed with status code: ${a.status}`),
         (r = !1));
   } catch (e) {
-    (B(`Transfer login to ${n.host} failed: "${e}"`), (r = !1));
+    (V(`Transfer login to ${n.host} failed: "${e}"`), (r = !1));
   }
   return { bSuccess: r, domain: n.host };
 }
-var Tn = 1,
-  En = 2,
-  Dn = (function (e) {
+var wn = 1,
+  Tn = 2,
+  En = (function (e) {
     return (
       (e[(e.RetryCode = 0)] = `RetryCode`),
       (e[(e.MoveComplete = 1)] = `MoveComplete`),
@@ -1430,50 +1430,50 @@ var Tn = 1,
       e
     );
   })({});
-async function On(e) {
+async function Dn(e) {
   try {
-    let t = C.Init(se),
-      n = await le.RemoveAuthenticatorViaChallengeStart(e, t),
+    let t = f.Init(oe),
+      n = await ce.RemoveAuthenticatorViaChallengeStart(e, t),
       r = n.GetEResult();
     return (
       r !== 1 &&
         (n.DEBUG_LogToConsole(),
-        B(`RemoveAuthenticatorViaChallengeStart failed`, r)),
+        V(`RemoveAuthenticatorViaChallengeStart failed`, r)),
       r
     );
   } catch (e) {
     return (
-      B(`Unexpected error from RemoveAuthenticatorViaChallengeStart`, e), 2
+      V(`Unexpected error from RemoveAuthenticatorViaChallengeStart`, e), 2
     );
   }
 }
-async function kn(e, t, n, r) {
+async function On(e, t, n, r) {
   let i, a;
   try {
-    let n = C.Init(de);
+    let n = f.Init(ue);
     (n.Body().set_sms_code(t),
       n.Body().set_generate_new_token(!0),
-      n.Body().set_version(En),
-      n.Body().set_caller_version(Tn),
+      n.Body().set_version(Tn),
+      n.Body().set_caller_version(wn),
       r && n.Body().set_device_identifier(r));
-    let o = await le.RemoveAuthenticatorViaChallengeContinue(e, n);
+    let o = await ce.RemoveAuthenticatorViaChallengeContinue(e, n);
     i = o.GetEResult();
     let s = o.Body().replacement_token();
     i === 1 && o.Body().success() && s
-      ? (a = yn(s.toObject()))
+      ? (a = vn(s.toObject()))
       : (o.DEBUG_LogToConsole(),
-        B(
+        V(
           `RemoveAuthenticatorViaChallengeContinue failed, eresult: ${i}, success: ${o.Body().success()}`,
         ),
         i === 1 && (i = 2));
   } catch (e) {
     return (
-      B(`Unexpected error from RemoveAuthenticatorViaChallengeContinue`, e),
+      V(`Unexpected error from RemoveAuthenticatorViaChallengeContinue`, e),
       { eNextStep: 2, eResult: 2 }
     );
   }
   if (a) {
-    let e = n ? await An(n, a) : void 0;
+    let e = n ? await kn(n, a) : void 0;
     return { eNextStep: 1, eResult: i, guardData: a, eSaveResult: e };
   }
   switch (i) {
@@ -1488,16 +1488,16 @@ async function kn(e, t, n, r) {
       return { eNextStep: 2, eResult: i };
   }
 }
-async function An(e, t) {
+async function kn(e, t) {
   try {
     let n = await e(t);
-    return (n !== 1 && B(`Failed to save the moved authenticator`, n), n);
+    return (n !== 1 && V(`Failed to save the moved authenticator`, n), n);
   } catch (e) {
-    return (B(`Unexpected error saving the moved authenticator`, e), 2);
+    return (V(`Unexpected error saving the moved authenticator`, e), 2);
   }
 }
-var W = e(n(), 1),
-  G = class extends U {
+var G = e(n(), 1),
+  K = class extends W {
     m_eStatusValue = 0;
     get m_eStatus() {
       return this.m_eStatusValue;
@@ -1552,7 +1552,7 @@ var W = e(n(), 1),
     async Start(e, t, n) {
       if (this.m_eStatus !== 0 && this.m_eStatus !== 2)
         return (
-          B(
+          V(
             `Cannot start an already started auth session. Create a new session instance.`,
           ),
           29
@@ -1565,39 +1565,39 @@ var W = e(n(), 1),
         (this.m_bUsingCodeOverride = !1),
         e == `anonymous`)
       )
-        return (this.SetFailureState(H.AnonymousLogin, K.EResult(12)), 12);
+        return (this.SetFailureState(U.AnonymousLogin, q.EResult(12)), 12);
       try {
-        let t = await jn(this.m_transport, r);
+        let t = await An(this.m_transport, r);
         if (!t)
           return (
-            B(`Cannot start auth session without a valid RSA key`),
-            this.SetFailureState(H.Network, K.EResult(20)),
+            V(`Cannot start auth session without a valid RSA key`),
+            this.SetFailureState(U.Network, q.EResult(20)),
             20
           );
-        let a = gn(i, t),
-          o = C.Init(ie);
-        (o.SetEMsg(g),
+        let a = hn(i, t),
+          o = f.Init(re);
+        (o.SetEMsg(l),
           o.Body().set_account_name(r),
           o.Body().set_encrypted_password(a ?? void 0),
           o.Body().set_encryption_timestamp(t.timestamp),
           o.Body().set_remember_login(!!n),
           o.Body().set_persistence(+!!n));
-        let s = y();
+        let s = te();
         s && o.Body().set_website_id(s.WEBSITE_ID);
         try {
           o.Body().set_device_details(await this.GetDeviceDetails());
         } catch (e) {
-          (B(`Failed to GetDeviceDetails`), B(e));
+          (V(`Failed to GetDeviceDetails`), V(e));
         }
         if (
-          (o.Body().set_language(l(D.LANGUAGE)),
+          (o.Body().set_language(v(g.LANGUAGE)),
           this.m_onGetMachineAuth != null)
         ) {
           let e = await this.m_onGetMachineAuth(r);
           e.eresult == 1 && o.Body().set_guard_data(e.data);
         }
         await this.m_transport.MakeReady();
-        let c = await O.BeginAuthSessionViaCredentials(this.m_transport, o);
+        let c = await k.BeginAuthSessionViaCredentials(this.m_transport, o);
         c.DEBUG_LogToConsole();
         let u = c.GetEResult(),
           d = c.Hdr().transport_error();
@@ -1607,15 +1607,15 @@ var W = e(n(), 1),
               return ((this.m_eStatus = 2), u);
             case 20:
             case 3:
-              return (this.SetFailureState(H.Network, K.EResult(20)), u);
+              return (this.SetFailureState(U.Network, q.EResult(20)), u);
             case 84:
               return (
-                this.SetFailureStateWithEResult(H.RateLimitExceeded, u), u
+                this.SetFailureStateWithEResult(U.RateLimitExceeded, u), u
               );
             case 118: {
               let e = c.Body().agreement_session_url();
               if (
-                (w(!!e, `Missing agreement session URL for result`, u),
+                (m(!!e, `Missing agreement session URL for result`, u),
                 this.m_onShowAgreement)
               )
                 this.m_onShowAgreement(e);
@@ -1631,9 +1631,9 @@ var W = e(n(), 1),
             }
             default:
               return (
-                B(`Failed to start auth session. Result: ${u} Transport: ${d}`),
+                V(`Failed to start auth session. Result: ${u} Transport: ${d}`),
                 this.SetFailureStateWithEResult(
-                  H.Generic,
+                  U.Generic,
                   u,
                   c.Body().extended_error_message(),
                 ),
@@ -1643,33 +1643,33 @@ var W = e(n(), 1),
           }
         this.m_strAccountName = e;
         let {
-          client_id: f,
-          request_id: p,
-          interval: m,
-          allowed_confirmations: h = [],
-          steamid: _,
-          weak_token: v,
+          client_id: p,
+          request_id: h,
+          interval: _,
+          allowed_confirmations: y = [],
+          steamid: b,
+          weak_token: x,
         } = c.Body().toObject();
         if (
-          (w(
-            m !== void 0 && !!f && !!_,
+          (m(
+            _ !== void 0 && !!p && !!b,
             `Missing poll interval, client ID, or steamid for result`,
             u,
           ),
-          (this.m_msPollInterval = m * 1e3),
-          (this.m_strClientID = f),
-          (this.m_rgRequestID = p),
-          (this.m_steamid = _),
-          (this.m_strWeakAuthToken = v ?? ``),
-          h.find(({ confirmation_type: e }) => e === 6))
+          (this.m_msPollInterval = _ * 1e3),
+          (this.m_strClientID = p),
+          (this.m_rgRequestID = h),
+          (this.m_steamid = b),
+          (this.m_strWeakAuthToken = x ?? ``),
+          y.find(({ confirmation_type: e }) => e === 6))
         ) {
           let e = new FormData();
-          (e.append(`clientid`, f), e.append(`steamid`, _));
-          let t = `${D.LOGIN_BASE_URL}jwt/checkdevice/${this.m_steamid}`;
+          (e.append(`clientid`, p), e.append(`steamid`, b));
+          let t = `${g.LOGIN_BASE_URL}jwt/checkdevice/${this.m_steamid}`;
           try {
             if (
               (
-                await V.default.post(t, e, {
+                await H.default.post(t, e, {
                   headers: { "Content-Type": `multipart/form-data` },
                   withCredentials: !0,
                 })
@@ -1678,25 +1678,25 @@ var W = e(n(), 1),
               return ((this.m_eStatus = 4), this.StartPolling(!0), 1);
           } catch (e) {
             if (
-              (mn(`checkdevice ajax to ${t} failed: ${e.message}`),
-              e instanceof V.AxiosError)
+              (pn(`checkdevice ajax to ${t} failed: ${e.message}`),
+              e instanceof H.AxiosError)
             ) {
               let t = e;
               return t.response
                 ? (this.SetFailureState(
-                    H.Network,
-                    K.AjaxFailureWithCode(t.response.status),
+                    U.Network,
+                    q.AjaxFailureWithCode(t.response.status),
                   ),
                   20)
-                : (this.SetFailureState(H.Network, K.AjaxFailureNoCode()), 20);
+                : (this.SetFailureState(U.Network, q.AjaxFailureNoCode()), 20);
             }
-            return (this.SetFailureState(H.Network, K.EResult(79)), 79);
+            return (this.SetFailureState(U.Network, q.EResult(79)), 79);
           }
         }
-        let b = Nn(
-            h.map(
+        let S = Mn(
+            y.map(
               ({ confirmation_type: e }) => (
-                w(
+                m(
                   e !== void 0,
                   `Missing confirmation type in allowed confirmations`,
                 ),
@@ -1704,12 +1704,12 @@ var W = e(n(), 1),
               ),
             ),
           ),
-          x = h.find(({ confirmation_type: e }) => e === b);
+          C = y.find(({ confirmation_type: e }) => e === S);
         switch (
-          (x &&
-            x.associated_message &&
-            (this.m_strConfirmationAssociatedMessage = x.associated_message),
-          b)
+          (C &&
+            C.associated_message &&
+            (this.m_strConfirmationAssociatedMessage = C.associated_message),
+          S)
         ) {
           case 1:
             return ((this.m_eStatus = 13), this.StartPolling(), u);
@@ -1728,9 +1728,9 @@ var W = e(n(), 1),
         return u;
       } catch (e) {
         return (
-          B(`Failed to start auth session. Exception: ${JSON.stringify(e)}`),
-          mn(e),
-          this.SetFailureState(H.Generic, K.FailedToStart()),
+          V(`Failed to start auth session. Exception: ${JSON.stringify(e)}`),
+          pn(e),
+          this.SetFailureState(U.Generic, q.FailedToStart()),
           this.m_onCompleteCallback({ bSuccess: !1 }),
           2
         );
@@ -1777,13 +1777,13 @@ var W = e(n(), 1),
       try {
         await this.m_transport.MakeReady();
         let n = this.m_eStatus === 3 || this.m_eStatus === 10,
-          r = C.Init(fe);
-        (r.SetEMsg(g),
+          r = f.Init(de);
+        (r.SetEMsg(l),
           r.Body().set_client_id(this.m_strClientID),
           r.Body().set_steamid(this.m_steamid),
           r.Body().set_code(e),
           r.Body().set_code_type(n ? 2 : 3));
-        let i = await O.UpdateAuthSessionWithSteamGuardCode(
+        let i = await k.UpdateAuthSessionWithSteamGuardCode(
             this.m_transport,
             r,
           ),
@@ -1791,7 +1791,7 @@ var W = e(n(), 1),
         if (a !== 1) {
           if (!t)
             return (
-              B(
+              V(
                 `Failed to automatically update session with local SG info. Result ${a}. Transport ${i.Hdr().transport_error()}`,
               ),
               a
@@ -1802,20 +1802,20 @@ var W = e(n(), 1),
               return ((this.m_eStatus = n ? 10 : 11), a);
             case 27:
               return (
-                this.SetFailureStateWithEResult(H.Expired, a),
+                this.SetFailureStateWithEResult(U.Expired, a),
                 this.m_onCompleteCallback({ bSuccess: !1 }),
                 a
               );
             case 84:
               return (
-                this.SetFailureStateWithEResult(H.RateLimitExceeded, a),
+                this.SetFailureStateWithEResult(U.RateLimitExceeded, a),
                 this.m_onCompleteCallback({ bSuccess: !1 }),
                 a
               );
             case 118: {
               let e = i.Body().agreement_session_url();
               if (
-                (w(!!e, `Missing agreement session URL for result`, a),
+                (m(!!e, `Missing agreement session URL for result`, a),
                 this.m_onShowAgreement)
               )
                 this.m_onShowAgreement(e);
@@ -1831,8 +1831,8 @@ var W = e(n(), 1),
             }
             default:
               return (
-                B(`Failed to update auth session with SG code. Result: ${a}`),
-                this.SetFailureStateWithEResult(H.Generic, a),
+                V(`Failed to update auth session with SG code. Result: ${a}`),
+                this.SetFailureStateWithEResult(U.Generic, a),
                 this.m_onCompleteCallback({ bSuccess: !1 }),
                 a
               );
@@ -1841,8 +1841,8 @@ var W = e(n(), 1),
         return ((this.m_eStatus = 13), this.StartPolling(), a);
       } catch (e) {
         return (
-          B(`Failed to update auth session with SG code. ${e}`),
-          this.SetFailureState(H.Generic, K.FailedToAddCode()),
+          V(`Failed to update auth session with SG code. ${e}`),
+          this.SetFailureState(U.Generic, q.FailedToAddCode()),
           this.m_onCompleteCallback({ bSuccess: !1 }),
           2
         );
@@ -1857,7 +1857,7 @@ var W = e(n(), 1),
           ((this.m_bUsingCodeOverride = !0), (this.m_eStatus = 3));
           return;
         default:
-          B(
+          V(
             `Don't know how to UseCodeOverride from login session status ${this.m_eStatus}`,
           );
           return;
@@ -1867,52 +1867,52 @@ var W = e(n(), 1),
       this.m_eStatus = 7;
     }
     async StartMoveAuthenticator() {
-      this.m_weakAuthWebInterface = new _(
-        D.WEBAPI_BASE_URL,
+      this.m_weakAuthWebInterface = new b(
+        g.WEBAPI_BASE_URL,
         this.m_strWeakAuthToken,
       );
-      let e = await On(this.m_weakAuthWebInterface.GetServiceTransport());
+      let e = await Dn(this.m_weakAuthWebInterface.GetServiceTransport());
       return (
         (this.m_eMoveResult = e),
         e === 1
           ? (this.m_eStatus = 8)
-          : this.SetFailureStateWithEResult(H.MoveAuthenticator, e),
+          : this.SetFailureStateWithEResult(U.MoveAuthenticator, e),
         e
       );
     }
     async ResendMoveCode() {
-      (w(
+      (m(
         !!this.m_weakAuthWebInterface,
         `Resending move code before StartMoveAuthenticator`,
       ),
-        await On(this.m_weakAuthWebInterface.GetServiceTransport()),
+        await Dn(this.m_weakAuthWebInterface.GetServiceTransport()),
         (this.m_eMoveResult = void 0),
         (this.m_eStatus = 8));
     }
     async FinishMoveAuthenticator(e, t, n) {
-      w(
+      m(
         !!this.m_weakAuthWebInterface,
         `Finishing authenticator move before StartMoveAuthenticator`,
       );
-      let r = await kn(
+      let r = await On(
         this.m_weakAuthWebInterface.GetServiceTransport(),
         e,
         t,
         n,
       );
       switch (((this.m_eMoveResult = r.eResult), r.eNextStep)) {
-        case Dn.MoveComplete:
+        case En.MoveComplete:
           ((this.m_replacementAuthenticator = r.guardData),
             (this.m_eMoveSaveResult = r.eSaveResult),
             (this.m_bUsingCodeOverride = !1),
             (this.m_eStatus = 9));
           break;
-        case Dn.RetryCode:
+        case En.RetryCode:
           this.m_eStatus = 12;
           break;
-        case Dn.Failed:
+        case En.Failed:
         default:
-          this.SetFailureStateWithEResult(H.MoveAuthenticator, r.eResult);
+          this.SetFailureStateWithEResult(U.MoveAuthenticator, r.eResult);
       }
       return r.eResult;
     }
@@ -1955,7 +1955,7 @@ var W = e(n(), 1),
           this.m_eStatus = this.m_bUsingCodeOverride ? 4 : 0;
           break;
         default:
-          B(
+          V(
             `Don't know how to GoBack from login session status ${this.m_eStatus}`,
           );
           return;
@@ -1968,13 +1968,13 @@ var W = e(n(), 1),
         (this.m_strExtendedErrorMessage = n));
     }
     SetFailureStateWithEResult(e, t, n = ``) {
-      this.SetFailureState(vn(e, t), K.EResult(t), n);
+      this.SetFailureState(_n(e, t), q.EResult(t), n);
     }
     onAuthComplete = (e) => {
       this.m_eStatus = e.bSuccess ? 14 : 15;
       let t;
       (e.bSuccess
-        ? (w(
+        ? (m(
             !!this.m_strAccountName && !!this.m_steamid,
             `Missing account name or steamid on auth success`,
           ),
@@ -1990,52 +1990,52 @@ var W = e(n(), 1),
       this.m_onLoginComplete = e;
     }
   };
-(E([S], G.prototype, `Start`, null),
-  E([S], G.prototype, `SendSteamGuardCode`, null),
-  E([S], G.prototype, `UseCodeOverride`, null),
-  E([S], G.prototype, `CantAccessCode`, null),
-  E([S], G.prototype, `StartMoveAuthenticator`, null),
-  E([S], G.prototype, `ResendMoveCode`, null),
-  E([S], G.prototype, `FinishMoveAuthenticator`, null),
-  E([S], G.prototype, `FinishMoveRecovery`, null),
-  E([S], G.prototype, `GoBack`, null),
-  E([S], G.prototype, `SetOnLoginComplete`, null));
-async function jn(e, t) {
-  let n = C.Init(ae);
-  (n.Body().set_account_name(t), n.SetEMsg(g));
+(x([O], K.prototype, `Start`, null),
+  x([O], K.prototype, `SendSteamGuardCode`, null),
+  x([O], K.prototype, `UseCodeOverride`, null),
+  x([O], K.prototype, `CantAccessCode`, null),
+  x([O], K.prototype, `StartMoveAuthenticator`, null),
+  x([O], K.prototype, `ResendMoveCode`, null),
+  x([O], K.prototype, `FinishMoveAuthenticator`, null),
+  x([O], K.prototype, `FinishMoveRecovery`, null),
+  x([O], K.prototype, `GoBack`, null),
+  x([O], K.prototype, `SetOnLoginComplete`, null));
+async function An(e, t) {
+  let n = f.Init(ie);
+  (n.Body().set_account_name(t), n.SetEMsg(l));
   try {
     await e.MakeReady();
-    let t = await O.GetPasswordRSAPublicKey(e, n);
+    let t = await k.GetPasswordRSAPublicKey(e, n);
     if ((t.DEBUG_LogToConsole(), t.GetEResult() !== 1))
-      return (B(`Failed to get RSA key with EResult: ${t.GetEResult()}`), null);
+      return (V(`Failed to get RSA key with EResult: ${t.GetEResult()}`), null);
     let {
       publickey_exp: r,
       publickey_mod: i,
       timestamp: a,
     } = t.Body().toObject();
     return !r || !i || !a
-      ? (B(
+      ? (V(
           `Missing expected field in RSA Key: ${JSON.stringify({ publickey_exp: r, publickey_mod: i, timestamp: a })}`,
         ),
         null)
       : { publickey_exp: r, publickey_mod: i, timestamp: a };
   } catch (e) {
-    return (B(`Failed to get RSA key: ${JSON.stringify(e)}`), null);
+    return (V(`Failed to get RSA key: ${JSON.stringify(e)}`), null);
   }
 }
-var Mn = [4, 3, 2, 1, 0, 5].reduce((e, t, n) => ((e[t] = n), e), {});
-function Nn(e) {
+var jn = [4, 3, 2, 1, 0, 5].reduce((e, t, n) => ((e[t] = n), e), {});
+function Mn(e) {
   let t = e[0] || 0;
-  return (e.length > 1 && (t = e.sort((e, t) => Mn[e] - Mn[t])[0]), t);
+  return (e.length > 1 && (t = e.sort((e, t) => jn[e] - jn[t])[0]), t);
 }
-function Pn(e) {
-  let [t, n] = (0, W.useState)(() => new G(e));
+function Nn(e) {
+  let [t, n] = (0, G.useState)(() => new K(e));
   return (
-    (0, W.useEffect)(() => {
+    (0, G.useEffect)(() => {
       t?.SetOnLoginComplete(e.onComplete);
     }, [t, e.onComplete]),
     {
-      ...(0, W.useSyncExternalStore)(t.Subscribe, t.GetSnapshot, t.GetSnapshot),
+      ...(0, G.useSyncExternalStore)(t.Subscribe, t.GetSnapshot, t.GetSnapshot),
       start: t.Start,
       addCode: t.SendSteamGuardCode,
       useCodeOverride: t.UseCodeOverride,
@@ -2044,29 +2044,29 @@ function Pn(e) {
       resendMoveCode: t.ResendMoveCode,
       finishMoveAuthenticator: t.FinishMoveAuthenticator,
       finishMoveRecovery: t.FinishMoveRecovery,
-      reset: () => n(new G(e)),
+      reset: () => n(new K(e)),
       goBack: t.GoBack,
       setTokenToRevoke: t.SetTokenToRevoke,
     }
   );
 }
-function Fn(e) {
+function Pn(e) {
   return e ? 7 : 5;
 }
+function Fn(e, t) {
+  return /[23456789BCDFGHJKMNPQRTVWXY]*/g.test(e) && e.length <= Pn(t);
+}
 function In(e, t) {
-  return /[23456789BCDFGHJKMNPQRTVWXY]*/g.test(e) && e.length <= Fn(t);
+  return Fn(e, t) && e.length === Pn(t);
 }
-function Ln(e, t) {
-  return In(e, t) && e.length === Fn(t);
-}
-var K = {
+var q = {
     EResult: (e) => `e${e}`,
     FailedToStart: () => `c-fts`,
     FailedToAddCode: () => `c-ftac`,
     AjaxFailureNoCode: () => `af`,
     AjaxFailureWithCode: (e) => `af-${e}`,
   },
-  Rn = class extends U {
+  Ln = class extends W {
     m_eStatusValue = 0;
     get m_eStatus() {
       return this.m_eStatusValue;
@@ -2118,16 +2118,16 @@ var K = {
       this.m_eStatus = 1;
       try {
         await this.m_transport.MakeReady();
-        let e = C.Init(ce);
-        e.SetEMsg(g);
+        let e = f.Init(se);
+        e.SetEMsg(l);
         try {
           e.Body().set_device_details(await this.GetDeviceDetails());
         } catch (e) {
           (console.error(`Failed to GetDeviceDetails`), console.log(e));
         }
-        let t = y();
+        let t = te();
         t && e.Body().set_website_id(t.WEBSITE_ID);
-        let n = await O.BeginAuthSessionViaQR(this.m_transport, e),
+        let n = await k.BeginAuthSessionViaQR(this.m_transport, e),
           r = n.GetEResult(),
           i = n.Hdr().transport_error();
         if (r !== 1)
@@ -2135,7 +2135,7 @@ var K = {
             console.error(
               `Failed to start auth session. Result: ${r} Transport: ${i}`,
             ),
-            (this.m_eFailureState = H.Generic),
+            (this.m_eFailureState = U.Generic),
             this.m_onCompleteCallback({ bSuccess: !1 }),
             r
           );
@@ -2146,7 +2146,7 @@ var K = {
           request_id: c,
         } = n.Body().toObject();
         return (
-          w(s !== void 0, `Missing poll interval for QR auth session`),
+          m(s !== void 0, `Missing poll interval for QR auth session`),
           (this.m_strClientID = a),
           (this.m_strChallengeURL = o),
           (this.m_msPollInterval = s * 1e3),
@@ -2158,7 +2158,7 @@ var K = {
       } catch (e) {
         return (
           console.error(`Failed to start auth session: ${JSON.stringify(e)}`),
-          (this.m_eFailureState = H.Generic),
+          (this.m_eFailureState = U.Generic),
           this.m_onCompleteCallback({ bSuccess: !1 }),
           2
         );
@@ -2177,10 +2177,10 @@ var K = {
       return this.m_eStatus;
     }
   };
-function zn(e) {
-  let [t, n] = (0, W.useState)(() => new Rn(e));
+function Rn(e) {
+  let [t, n] = (0, G.useState)(() => new Ln(e));
   return (
-    (0, W.useEffect)(
+    (0, G.useEffect)(
       () => (
         t.Start(),
         () => {
@@ -2190,13 +2190,13 @@ function zn(e) {
       [t],
     ),
     {
-      ...(0, W.useSyncExternalStore)(t.Subscribe, t.GetSnapshot, t.GetSnapshot),
-      reset: () => n(new Rn({ ...e, preloaded: void 0 })),
+      ...(0, G.useSyncExternalStore)(t.Subscribe, t.GetSnapshot, t.GetSnapshot),
+      reset: () => n(new Ln({ ...e, preloaded: void 0 })),
       setTokenToRevoke: t.SetTokenToRevoke,
     }
   );
 }
-async function Bn() {
+async function zn() {
   let [e, t, n, r] = await Promise.all([
     SteamClient.System.GetOSType(),
     SteamClient.System.GetSystemInfo(),
@@ -2211,13 +2211,13 @@ async function Bn() {
     gaming_device_type: t.eGamingDeviceType,
   };
 }
-async function Vn() {
+async function Bn() {
   return { device_friendly_name: window.navigator.userAgent, platform_type: 2 };
 }
-var Hn = `Login_RememberMeSetting`;
-function Un(e) {
+var Vn = `Login_RememberMeSetting`;
+function Hn(e) {
   let { onSuccess: t, secureComputer: n = !0, isProbablySharedPC: r = !1 } = e,
-    i = (0, W.useCallback)(
+    i = (0, G.useCallback)(
       (e) => {
         if (e.bSuccess) {
           let {
@@ -2236,25 +2236,25 @@ function Un(e) {
       },
       [t],
     ),
-    a = Pn({
+    a = Nn({
       transport: e.transport,
       onComplete: i,
       onDeviceDetails: e.onDeviceDetails,
       onGetMachineAuth: e.onGetMachineAuth,
       onShowAgreement: e.onShowAgreement,
     }),
-    [o, s] = (0, W.useState)(0),
-    [c, l] = (0, W.useState)(
+    [o, s] = (0, G.useState)(0),
+    [c, l] = (0, G.useState)(
       e.refreshInfo?.account_name ?? e.defaultAccountName ?? ``,
     ),
-    [u, d] = (0, W.useState)(``),
-    [f, p] = (0, W.useState)(n && !r);
-  (0, W.useLayoutEffect)(() => {
-    typeof localStorage < `u` && localStorage.getItem(Hn) == `0` && p(!1);
+    [u, d] = (0, G.useState)(``),
+    [f, p] = (0, G.useState)(n && !r);
+  (0, G.useLayoutEffect)(() => {
+    typeof localStorage < `u` && localStorage.getItem(Vn) == `0` && p(!1);
   }, []);
   let m = a.eStatus !== 0 && a.eStatus !== 1 && a.eStatus !== 2;
   return (
-    (0, W.useEffect)(() => {
+    (0, G.useEffect)(() => {
       e.refreshInfo?.login_token_id &&
         a.setTokenToRevoke(e.refreshInfo.login_token_id);
     }, [e.refreshInfo, a]),
@@ -2269,139 +2269,139 @@ function Un(e) {
       onPasswordChange: d,
       bRememberMe: f,
       onRememberMeChange: (e) => {
-        (p(e), localStorage?.setItem(Hn, e ? `1` : `0`));
+        (p(e), localStorage?.setItem(Vn, e ? `1` : `0`));
       },
       onPasswordSubmit: () =>
         !c || !u ? Promise.resolve(8) : a.start(c, u, f),
       bInPasswordFlow: m,
       onTryOffline: () => {
-        (mn(`Logging in offline with username ${c}`),
+        (pn(`Logging in offline with username ${c}`),
           SteamClient.User.SetLoginCredentials(c, u, f),
           SteamClient.User.StartOffline(!0));
       },
     }
   );
 }
-function Wn(e, t = ``) {
+function Un(e, t = ``) {
   let n = { title: ``, description: `` };
   switch (e) {
-    case H.None:
+    case U.None:
       return { title: ``, description: `` };
-    case H.Expired:
+    case U.Expired:
       n = {
-        title: m.Localize(`#Login_Error_Expired_Title`),
-        description: m.Localize(`#Login_Error_Expired_Description`),
+        title: T.Localize(`#Login_Error_Expired_Title`),
+        description: T.Localize(`#Login_Error_Expired_Description`),
       };
       break;
-    case H.Network:
+    case U.Network:
       n = {
-        title: m.Localize(`#Login_Error_Network_Title`),
-        description: m.Localize(`#Login_Error_Network_Description`),
+        title: T.Localize(`#Login_Error_Network_Title`),
+        description: T.Localize(`#Login_Error_Network_Description`),
       };
       break;
-    case H.MoveAuthenticator:
+    case U.MoveAuthenticator:
       n = {
-        title: m.Localize(`#Error_Generic`),
-        description: m.Localize(`#Login_Error_MoveAuthenticator_Description`),
+        title: T.Localize(`#Error_Generic`),
+        description: T.Localize(`#Login_Error_MoveAuthenticator_Description`),
       };
       break;
-    case H.RateLimitExceeded:
+    case U.RateLimitExceeded:
       n = {
-        title: m.Localize(`#Login_Error_RateLimit_Title`),
-        description: m.Localize(`#Login_Error_RateLimit_Description`),
+        title: T.Localize(`#Login_Error_RateLimit_Title`),
+        description: T.Localize(`#Login_Error_RateLimit_Description`),
       };
       break;
-    case H.AnonymousLogin:
+    case U.AnonymousLogin:
       n = {
-        title: m.Localize(`#Login_Error_Anonymous_Title`),
-        description: m.Localize(`#Login_Error_Anonymous_Description`),
+        title: T.Localize(`#Login_Error_Anonymous_Title`),
+        description: T.Localize(`#Login_Error_Anonymous_Description`),
       };
       break;
-    case H.Generic:
+    case U.Generic:
     default:
       n = {
-        title: m.Localize(`#Error_Generic`),
-        description: m.Localize(`#Login_Error_Default_Description`),
+        title: T.Localize(`#Error_Generic`),
+        description: T.Localize(`#Login_Error_Default_Description`),
       };
   }
   return (t && (n.description = t), n);
 }
-var Gn = `ZhRwp4aSW-8-`,
-  Kn = `QV15rhpdkBI-`,
-  qn = `StondD-Afl4-`,
-  Jn = `zENCcMUG1lQ-`,
-  Yn = `_3M1tVbU6uAM-`,
-  Xn = `rQS7qJ7cGq8-`,
-  Zn = `WlYK7flUyzk-`,
-  Qn = `p0lt1P2vwbI-`,
-  $n = `Lw5H9Bgq0ww-`,
-  er = `HD-XkY2oIS0-`,
-  tr = `t972389vN-Y-`,
-  nr = `_5U7-qgmzcvo-`,
-  rr = `-HdQ6mrZKtA-`,
-  ir = `Tr28R97XrnU-`,
-  ar = `_17vA1ePJ-dw-`,
-  or = `hYiUBswjB8E-`,
-  sr = `l-m0O8YsKvg-`,
-  cr = `WNU0cJCzPqA-`,
-  lr = `sljnSz9B7VM-`,
-  ur = `KE-CI3fCrt4-`,
-  dr = `F2-23fRyFdg-`,
-  fr = `_9ehBJOSNpjY-`,
-  pr = `H2e67uoFTZo-`,
-  mr = `_0O9XQ4NvNgg-`,
-  hr = `SJJMt5-Nlqc-`,
-  gr = `_5HbDhenxKKA-`,
-  _r = `JRre8-r--eY-`,
-  vr = `-wYn7tUZ-Qc-`,
-  yr = `Y0ZBzWFxTiU-`,
-  br = `_7xRNYgociu0-`,
-  xr = `Rq9MD5lNpxw-`,
-  Sr = `aDxXoSR2-2M-`,
-  Cr = `A44IVG2oXaA-`,
-  wr = `DJzHz8vrR58-`,
-  Tr = `_6uA-qQnXgqs-`,
-  Er = `zS2JKIAoqLs-`,
-  Dr = `g2m1tomZf5Y-`,
-  Or = `DSy9L5eaj5o-`,
-  kr = `riI5q82cESo-`,
-  Ar = `gjs7dr1G9B4-`,
-  jr = `_8tHxNur8iVQ-`,
-  Mr = `QDXFvQ1VRGs-`,
-  Nr = `iI4-KPYmClQ-`,
-  Pr = `FCVI1-X5QXI-`,
-  Fr = `_-7t7WL8ib4U-`,
-  Ir = `_4cSRMvOczro-`,
-  Lr = `urTXd9G8cNM-`,
-  Rr = `tk1GT5on9gQ-`,
-  zr = `EUZmbwRThEY-`,
-  Br = `koI0X-poWGo-`,
-  Vr = `ik9s3tnOv3M-`,
-  Hr = `e5FVer86lmY-`,
-  Ur = `O8iS-RxIxMc-`,
-  Wr = `EWu0dHs0CgM-`,
-  Gr = `G3u-Es6yEe8-`,
-  Kr = `nr0J1UoEl8s-`,
-  qr = `_19NDBszdpt8-`,
-  Jr = `_4p53BqicMtw-`,
-  Yr = `LJXTU0Fs0Mc-`,
-  Xr = `NoRFObwpjo0-`,
-  Zr = `u95III-ojfU-`,
-  Qr = `dfnWU-vLcuI-`,
-  $r = `-iy7zxvavFA-`,
-  ei = `_0wUoYmLYupw-`,
-  ti = `V6VD9IECTcA-`,
-  ni = `eDuVIFYKU84-`,
-  ri = `sH-b0kW7QCY-`,
-  ii = `z8NjGLKg3z0-`,
-  ai = `_4pLGekYMMsE-`,
-  oi = `X1k4Ip6MIC8-`,
-  si = `qeijEUL7oHU-`,
-  ci = `SoYZJobaqlk-`,
-  li = `KQdWHvm1kCY-`,
-  q = e(r(), 1),
-  J = i();
-function ui(e) {
+var Wn = `ZhRwp4aSW-8-`,
+  Gn = `QV15rhpdkBI-`,
+  Kn = `StondD-Afl4-`,
+  qn = `zENCcMUG1lQ-`,
+  Jn = `_3M1tVbU6uAM-`,
+  Yn = `rQS7qJ7cGq8-`,
+  Xn = `WlYK7flUyzk-`,
+  Zn = `p0lt1P2vwbI-`,
+  Qn = `Lw5H9Bgq0ww-`,
+  $n = `HD-XkY2oIS0-`,
+  er = `t972389vN-Y-`,
+  tr = `_5U7-qgmzcvo-`,
+  nr = `-HdQ6mrZKtA-`,
+  rr = `Tr28R97XrnU-`,
+  ir = `_17vA1ePJ-dw-`,
+  ar = `hYiUBswjB8E-`,
+  or = `l-m0O8YsKvg-`,
+  sr = `WNU0cJCzPqA-`,
+  cr = `sljnSz9B7VM-`,
+  lr = `KE-CI3fCrt4-`,
+  ur = `F2-23fRyFdg-`,
+  dr = `_9ehBJOSNpjY-`,
+  fr = `H2e67uoFTZo-`,
+  pr = `_0O9XQ4NvNgg-`,
+  mr = `SJJMt5-Nlqc-`,
+  hr = `_5HbDhenxKKA-`,
+  gr = `JRre8-r--eY-`,
+  _r = `-wYn7tUZ-Qc-`,
+  vr = `Y0ZBzWFxTiU-`,
+  yr = `_7xRNYgociu0-`,
+  br = `Rq9MD5lNpxw-`,
+  xr = `aDxXoSR2-2M-`,
+  Sr = `A44IVG2oXaA-`,
+  Cr = `DJzHz8vrR58-`,
+  wr = `_6uA-qQnXgqs-`,
+  Tr = `zS2JKIAoqLs-`,
+  Er = `g2m1tomZf5Y-`,
+  Dr = `DSy9L5eaj5o-`,
+  Or = `riI5q82cESo-`,
+  kr = `gjs7dr1G9B4-`,
+  Ar = `_8tHxNur8iVQ-`,
+  jr = `QDXFvQ1VRGs-`,
+  Mr = `iI4-KPYmClQ-`,
+  Nr = `FCVI1-X5QXI-`,
+  Pr = `_-7t7WL8ib4U-`,
+  Fr = `_4cSRMvOczro-`,
+  Ir = `urTXd9G8cNM-`,
+  Lr = `tk1GT5on9gQ-`,
+  Rr = `EUZmbwRThEY-`,
+  zr = `koI0X-poWGo-`,
+  Br = `ik9s3tnOv3M-`,
+  Vr = `e5FVer86lmY-`,
+  Hr = `O8iS-RxIxMc-`,
+  Ur = `EWu0dHs0CgM-`,
+  Wr = `G3u-Es6yEe8-`,
+  Gr = `nr0J1UoEl8s-`,
+  Kr = `_19NDBszdpt8-`,
+  qr = `_4p53BqicMtw-`,
+  Jr = `LJXTU0Fs0Mc-`,
+  Yr = `NoRFObwpjo0-`,
+  Xr = `u95III-ojfU-`,
+  Zr = `dfnWU-vLcuI-`,
+  Qr = `-iy7zxvavFA-`,
+  $r = `_0wUoYmLYupw-`,
+  ei = `V6VD9IECTcA-`,
+  ti = `eDuVIFYKU84-`,
+  ni = `sH-b0kW7QCY-`,
+  ri = `z8NjGLKg3z0-`,
+  ii = `_4pLGekYMMsE-`,
+  ai = `X1k4Ip6MIC8-`,
+  oi = `qeijEUL7oHU-`,
+  si = `SoYZJobaqlk-`,
+  ci = `KQdWHvm1kCY-`,
+  J = e(r(), 1),
+  Y = i();
+function li(e) {
   let {
     length: t,
     value: n,
@@ -2414,16 +2414,16 @@ function ui(e) {
     backupCode: l,
     allowCharacter: u,
   } = e;
-  (0, W.useEffect)(() => {
+  (0, G.useEffect)(() => {
     o && g();
   }, []);
-  let d = (0, W.useRef)([]),
-    p = () => r(d.current.map((e) => e.value)),
+  let d = (0, G.useRef)([]),
+    f = () => r(d.current.map((e) => e.value)),
     m = (e) => {
       let t = e.target.value;
       if (t && u && !u(t)) return;
       let n = e.target.nextElementSibling;
-      (e.target.value && n && n.focus(), p());
+      (e.target.value && n && n.focus(), f());
     },
     h = (e) => {
       d.current.findIndex((e) => !!e.value) === -1
@@ -2443,7 +2443,7 @@ function ui(e) {
             : t.nextElementSibling;
         t.value === `` &&
           n &&
-          ((n.value = ``), n.focus(), e.preventDefault(), p());
+          ((n.value = ``), n.focus(), e.preventDefault(), f());
       } else if (
         e.key === `ArrowLeft` ||
         e.key === `ArrowRight` ||
@@ -2463,13 +2463,13 @@ function ui(e) {
         r = 0;
       for (; n && r < t.length;)
         (n.focus(), (n.value = t.charAt(r)), (n = n.nextElementSibling), r++);
-      (p(), e.preventDefault(), i && i());
+      (f(), e.preventDefault(), i && i());
     },
-    y = [];
+    b = [];
   for (let e = 0; e < t; e++)
-    y.push(
-      (0, J.jsx)(
-        x,
+    b.push(
+      (0, Y.jsx)(
+        p,
         {
           noFocusRing: !0,
           type: `text`,
@@ -2486,14 +2486,14 @@ function ui(e) {
           autoComplete: `none`,
           autoFocus: e === 0 && o,
           disabled: s || c,
-          className: li,
+          className: ci,
         },
         e,
       ),
     );
-  return (0, J.jsxs)(f, {
-    className: (0, q.default)(
-      ci,
+  return (0, Y.jsxs)(y, {
+    className: (0, J.default)(
+      si,
       a === `danger` && `faQ-XEuPsJg-`,
       s && `mIAxC7mq9-I-`,
       l && `eQsO7wBQCBc-`,
@@ -2501,39 +2501,39 @@ function ui(e) {
     onClick: g,
     children: [
       c &&
-        (0, J.jsx)(`div`, {
+        (0, Y.jsx)(`div`, {
           className: `_4vkP-m3oW-0-`,
-          children: (0, J.jsx)(ba, { size: `small` }),
+          children: (0, Y.jsx)(ya, { size: `small` }),
         }),
-      y,
+      b,
     ],
   });
 }
-function di() {
-  let e = `svgid_` + (0, W.useId)().replace(/[^A-Za-z0-9_-]/g, ``);
+function ui() {
+  let e = `svgid_` + (0, G.useId)().replace(/[^A-Za-z0-9_-]/g, ``);
   return [e, `url(#${e})`];
 }
-function fi(e) {
-  let [t, n] = di();
-  return (0, J.jsxs)(`svg`, {
+function di(e) {
+  let [t, n] = ui();
+  return (0, Y.jsxs)(`svg`, {
     xmlns: `http://www.w3.org/2000/svg`,
     viewBox: `0 0 15 23`,
     fill: `none`,
     ...e,
     children: [
-      (0, J.jsx)(`g`, {
+      (0, Y.jsx)(`g`, {
         clipPath: n,
-        children: (0, J.jsx)(`path`, {
+        children: (0, Y.jsx)(`path`, {
           fill: `currentColor`,
           fillRule: `evenodd`,
           clipRule: `evenodd`,
           d: `M6.9955 11.5L15 3.4955L11.5045 -1.52793e-07L0.00450275 11.5L11.5045 23L15 19.5045L6.9955 11.5Z`,
         }),
       }),
-      (0, J.jsx)(`defs`, {
-        children: (0, J.jsx)(`clipPath`, {
+      (0, Y.jsx)(`defs`, {
+        children: (0, Y.jsx)(`clipPath`, {
           id: t,
-          children: (0, J.jsx)(`rect`, {
+          children: (0, Y.jsx)(`rect`, {
             fill: `currentColor`,
             width: `15`,
             height: `23`,
@@ -2543,9 +2543,9 @@ function fi(e) {
     ],
   });
 }
-function pi(e) {
+function fi(e) {
   let { color: t = `#fff`, ...n } = e;
-  return (0, J.jsx)(`svg`, {
+  return (0, Y.jsx)(`svg`, {
     version: `1.1`,
     xmlns: `http://www.w3.org/2000/svg`,
     x: `0px`,
@@ -2560,17 +2560,17 @@ function pi(e) {
     strokeLinejoin: `round`,
     strokeMiterlimit: `10`,
     ...n,
-    children: (0, J.jsx)(`polyline`, {
+    children: (0, Y.jsx)(`polyline`, {
       fill: `none`,
       points: `49.5,147.75 95,210.75 206.5,45.25 `,
     }),
   });
 }
-var mi = new URL(
+var pi = new URL(
     `../../../images/applications/store/login_mobile_auth.png?v=valveisgoodatcaching`,
     import.meta.url,
   ).href,
-  hi = t((e, t) => {
+  mi = t((e, t) => {
     t.exports = {
       MODE_NUMBER: 1,
       MODE_ALPHA_NUM: 2,
@@ -2578,8 +2578,8 @@ var mi = new URL(
       MODE_KANJI: 8,
     };
   }),
-  gi = t((e, t) => {
-    var n = hi();
+  hi = t((e, t) => {
+    var n = mi();
     function r(e) {
       ((this.mode = n.MODE_8BIT_BYTE), (this.data = e));
     }
@@ -2594,11 +2594,11 @@ var mi = new URL(
     }),
       (t.exports = r));
   }),
-  _i = t((e, t) => {
+  gi = t((e, t) => {
     t.exports = { L: 1, M: 0, Q: 3, H: 2 };
   }),
-  vi = t((e, t) => {
-    var n = _i();
+  _i = t((e, t) => {
+    var n = gi();
     function r(e, t) {
       ((this.totalCount = e), (this.dataCount = t));
     }
@@ -2795,7 +2795,7 @@ var mi = new URL(
       }),
       (t.exports = r));
   }),
-  yi = t((e, t) => {
+  vi = t((e, t) => {
     function n() {
       ((this.buffer = []), (this.length = 0));
     }
@@ -2819,7 +2819,7 @@ var mi = new URL(
     }),
       (t.exports = n));
   }),
-  bi = t((e, t) => {
+  yi = t((e, t) => {
     for (
       var n = {
           glog: function (e) {
@@ -2848,8 +2848,8 @@ var mi = new URL(
     for (var r = 0; r < 255; r++) n.LOG_TABLE[n.EXP_TABLE[r]] = r;
     t.exports = n;
   }),
-  xi = t((e, t) => {
-    var n = bi();
+  bi = t((e, t) => {
+    var n = yi();
     function r(e, t) {
       if (e.length == null) throw Error(e.length + `/` + t);
       for (var n = 0; n < e.length && e[n] == 0;) n++;
@@ -2890,10 +2890,10 @@ var mi = new URL(
     }),
       (t.exports = r));
   }),
-  Si = t((e, t) => {
-    var n = hi(),
-      r = xi(),
-      i = bi(),
+  xi = t((e, t) => {
+    var n = mi(),
+      r = bi(),
+      i = yi(),
       a = {
         PATTERN000: 0,
         PATTERN001: 1,
@@ -3086,12 +3086,12 @@ var mi = new URL(
       };
     t.exports = o;
   }),
-  Ci = t((e, t) => {
-    var n = gi(),
-      r = vi(),
-      i = yi(),
-      a = Si(),
-      o = xi();
+  Si = t((e, t) => {
+    var n = hi(),
+      r = _i(),
+      i = vi(),
+      a = xi(),
+      o = bi();
     function s(e, t) {
       ((this.typeNumber = e),
         (this.errorCorrectLevel = t),
@@ -3350,9 +3350,9 @@ var mi = new URL(
       }),
       (t.exports = s));
   }),
-  wi = t((e, t) => {
-    var n = Ci(),
-      r = _i(),
+  Ci = t((e, t) => {
+    var n = Si(),
+      r = gi(),
       i = function (e, t) {
         t ||= {};
         var i = new n(t.typeNumber || -1, t.errorCorrectLevel || r.H);
@@ -3360,10 +3360,10 @@ var mi = new URL(
       };
     ((i.ErrorCorrectLevel = r), (t.exports = i));
   }),
-  Ti = `RuVnOcF9yRI-`,
-  Ei = `QhysrBJX1dU-`,
-  Di = e(wi(), 1),
-  Oi = (function (e) {
+  wi = `RuVnOcF9yRI-`,
+  Ti = `QhysrBJX1dU-`,
+  Ei = e(Ci(), 1),
+  Di = (function (e) {
     return (
       (e[(e.L = 1)] = `L`),
       (e[(e.M = 0)] = `M`),
@@ -3372,7 +3372,7 @@ var mi = new URL(
       e
     );
   })({});
-function ki(e, t, n) {
+function Oi(e, t, n) {
   let r = e.length,
     i = e[0].length,
     a = (r + 2) * i,
@@ -3388,7 +3388,7 @@ function ki(e, t, n) {
     (o[s++] = 0),
     (o[s++] = i),
     (o[s++] = 0),
-    w(
+    m(
       t != `transparent` || n != `transparent`,
       `Trying to use transparent for both colors in QR`,
     ),
@@ -3433,7 +3433,7 @@ function ki(e, t, n) {
   }
   return ((o[s++] = 1), (o[s++] = 129), (o[s++] = 0), (o[s++] = 59), o);
 }
-function Ai(
+function ki(
   e,
   {
     activeBitColor: t = [33, 35, 40],
@@ -3442,7 +3442,7 @@ function Ai(
   } = {},
   i = {},
 ) {
-  let a = (0, Di.default)(e, i).modules;
+  let a = (0, Ei.default)(e, i).modules;
   if (!a) return null;
   let o = [];
   for (let e = 0; e < r; e++) o.push(Array(a.length + r * 2).fill(!1));
@@ -3453,9 +3453,9 @@ function Ai(
       ...Array.from({ length: r }, () => !1),
     ]);
   for (let e = 0; e < r; e++) o.push(Array(a.length + r * 2).fill(!1));
-  return ki(o, t, n);
+  return Oi(o, t, n);
 }
-function ji(e) {
+function Ai(e) {
   let {
       quality: t = 0,
       children: n,
@@ -3465,7 +3465,7 @@ function ji(e) {
       borderWidth: o = 3,
       typeNumber: s = 6,
     } = e,
-    c = Mi(n, {
+    c = ji(n, {
       typeNumber: s,
       errorCorrectLevel: t,
       activeBitColor: i,
@@ -3474,13 +3474,13 @@ function ji(e) {
     });
   if (!c) return null;
   let l = `rgb(${a[0]}, ${a[1]}, ${a[2]})`;
-  return (0, J.jsx)(`div`, {
-    className: (0, q.default)(Ti, r),
+  return (0, Y.jsx)(`div`, {
+    className: (0, J.default)(wi, r),
     style: { "--qr-bright-color": l },
-    children: (0, J.jsx)(`img`, { className: Ei, src: c, alt: `` }),
+    children: (0, Y.jsx)(`img`, { className: Ti, src: c, alt: `` }),
   });
 }
-function Mi(e, t) {
+function ji(e, t) {
   let {
     typeNumber: n,
     errorCorrectLevel: r,
@@ -3488,19 +3488,19 @@ function Mi(e, t) {
     inactiveBitColor: a,
     borderWidth: o,
   } = t;
-  return (0, W.useMemo)(() => {
-    let t = Ai(
+  return (0, G.useMemo)(() => {
+    let t = ki(
       e,
       { activeBitColor: i, inactiveBitColor: a, borderWidth: o },
       { typeNumber: n, errorCorrectLevel: r },
     );
-    return t ? `data:image/gif;base64,${(0, _n.fromByteArray)(t)}` : null;
+    return t ? `data:image/gif;base64,${(0, gn.fromByteArray)(t)}` : null;
   }, [e, n, r, i, a, o]);
 }
-var Ni = `WrkY9vjgO-o-`,
-  Pi = `S5cukRF3668-`,
-  Fi = `_-8GxbX7BdEU-`;
-function Ii(e) {
+var Mi = `WrkY9vjgO-o-`,
+  Ni = `S5cukRF3668-`,
+  Pi = `_-8GxbX7BdEU-`;
+function Fi(e) {
   let {
       transport: t,
       onComplete: n,
@@ -3517,86 +3517,86 @@ function Ii(e) {
       bHadRemoteInteraction: d,
       reset: f,
       setTokenToRevoke: p,
-    } = zn({
+    } = Rn({
       transport: t,
       onComplete: n,
-      onDeviceDetails: D.IN_STEAMUI ? Bn : Vn,
+      onDeviceDetails: g.IN_STEAMUI ? zn : Bn,
       preloaded: s,
     });
-  (0, W.useEffect)(() => r && r(c), [r, c]);
-  let m = c === 2 && l ? l : D.STORE_BASE_URL,
+  (0, G.useEffect)(() => r && r(c), [r, c]);
+  let m = c === 2 && l ? l : g.STORE_BASE_URL,
     h = c === 0 || c === 1 || d,
-    g = c === 4,
-    _ = c === 3,
-    v = _
-      ? (0, J.jsx)(Vi, {})
-      : g
-        ? (0, J.jsx)(zi, { reset: f })
+    _ = c === 4,
+    v = c === 3,
+    y = v
+      ? (0, Y.jsx)(Bi, {})
+      : _
+        ? (0, Y.jsx)(Ri, { reset: f })
         : h
-          ? (0, J.jsx)(Ri, { size: `small` })
+          ? (0, Y.jsx)(Li, { size: `small` })
           : null,
-    y = h || g || _;
-  (0, W.useEffect)(() => {
+    b = h || _ || v;
+  (0, G.useEffect)(() => {
     e.refreshInfo?.login_token_id && p(e.refreshInfo.login_token_id);
   }, [e.refreshInfo, p]);
-  let b = D.EUNIVERSE !== 1,
-    x = `rgb(${o}, ${o}, ${o})`;
-  return (0, J.jsx)(`div`, {
-    className: Pi,
-    children: (0, J.jsxs)(`div`, {
+  let x = g.EUNIVERSE !== 1,
+    S = `rgb(${o}, ${o}, ${o})`;
+  return (0, Y.jsx)(`div`, {
+    className: Ni,
+    children: (0, Y.jsxs)(`div`, {
       style: { position: `relative` },
       children: [
-        (0, J.jsx)(ji, {
+        (0, Y.jsx)(Ai, {
           borderWidth: 0,
           activeBitColor: [21, 23, 28],
-          inactiveBitColor: b ? [o, 0, o] : [o, o, o],
-          quality: Li(m),
-          className: (0, q.default)(
-            Ni,
+          inactiveBitColor: x ? [o, 0, o] : [o, o, o],
+          quality: Ii(m),
+          className: (0, J.default)(
+            Mi,
             a == `deck` && `LfwdeqflbQQ-`,
             a == `vr` && `DlrZAVV1kSM-`,
-            y && `AME4jRbjhDs-`,
-            b && `FFV7o6c8MVE-`,
+            b && `AME4jRbjhDs-`,
+            x && `FFV7o6c8MVE-`,
           ),
           children: m,
         }),
-        y &&
-          (0, J.jsx)(`div`, {
+        b &&
+          (0, Y.jsx)(`div`, {
             className: `rAodxgQ4uTs-`,
-            children: (0, J.jsx)(`div`, {
+            children: (0, Y.jsx)(`div`, {
               className: `TxzArhnTYjU-`,
-              style: { "--qr-bright-color": x },
-              children: v,
+              style: { "--qr-bright-color": S },
+              children: y,
             }),
           }),
       ],
     }),
   });
 }
-function Li(e) {
-  return e.length <= 90 ? Oi.Q : void 0;
+function Ii(e) {
+  return e.length <= 90 ? Di.Q : void 0;
 }
-function Ri(e) {
+function Li(e) {
   let { size: t } = e;
-  return (0, J.jsx)(`div`, {
-    className: (0, q.default)(
-      Fi,
+  return (0, Y.jsx)(`div`, {
+    className: (0, J.default)(
+      Pi,
       t == `small` && `UmXCdAcOnc0-`,
       (t == `medium` || !t) && `dkcbyneVVOc-`,
       t == `large` && `y6M90bbs5Os-`,
     ),
   });
 }
-function zi(e) {
-  return (0, J.jsx)(b, {
+function Ri(e) {
+  return (0, Y.jsx)(h, {
     color: `dull`,
     variant: `ghost`,
     onClick: e.reset,
-    children: (0, J.jsx)(Bi, {}),
+    children: (0, Y.jsx)(zi, {}),
   });
 }
-function Bi(e) {
-  return (0, J.jsxs)(`svg`, {
+function zi(e) {
+  return (0, Y.jsxs)(`svg`, {
     version: `1.1`,
     id: `Layer_2`,
     xmlns: `http://www.w3.org/2000/svg`,
@@ -3607,7 +3607,7 @@ function Bi(e) {
     height: `256px`,
     viewBox: `0 0 256 256`,
     children: [
-      (0, J.jsx)(`path`, {
+      (0, Y.jsx)(`path`, {
         fill: `none`,
         stroke: `#fff`,
         strokeWidth: `30`,
@@ -3615,15 +3615,15 @@ function Bi(e) {
         strokeMiterlimit: `10`,
         d: `M229.809,147.639 c-9.178,47.863-51.27,84.027-101.809,84.027c-57.253,0-103.667-46.412-103.667-103.666S70.747,24.334,128,24.334 c34.107,0,64.368,16.472,83.261,41.895`,
       }),
-      (0, J.jsx)(`polygon`, {
+      (0, Y.jsx)(`polygon`, {
         points: `147.639,108.361 245.755,10.166 245.834,108.361`,
         fill: `#fff`,
       }),
     ],
   });
 }
-function Vi() {
-  return (0, J.jsx)(`svg`, {
+function Bi() {
+  return (0, Y.jsx)(`svg`, {
     version: `1.1`,
     id: `base`,
     xmlns: `http://www.w3.org/2000/svg`,
@@ -3633,7 +3633,7 @@ function Vi() {
     width: `256px`,
     height: `256px`,
     viewBox: `0 0 256 256`,
-    children: (0, J.jsx)(`polyline`, {
+    children: (0, Y.jsx)(`polyline`, {
       fill: `none`,
       stroke: `#fff`,
       strokeWidth: `24`,
@@ -3644,85 +3644,85 @@ function Vi() {
     }),
   });
 }
-var Hi = (0, W.createContext)(!1),
-  Y = () => (0, W.useContext)(Hi);
-function Ui() {
-  return (0, J.jsx)(`div`, {
-    className: Gn,
-    children: (0, J.jsx)(X, {
+var Vi = (0, G.createContext)(!1),
+  X = () => (0, G.useContext)(Vi);
+function Hi() {
+  return (0, Y.jsx)(`div`, {
+    className: Wn,
+    children: (0, Y.jsx)(xa, {
       reset: () => window.location.reload(),
-      failure: H.Generic,
+      failure: U.Generic,
     }),
   });
 }
-function Wi(e) {
+function Ui(e) {
   Ha(e.redirectUrl);
   let t = (t) => {
     let { strRefreshToken: n } = t;
-    Sn(n).then(
+    xn(n).then(
       (t) => e.onComplete(t),
-      () => e.onComplete(bn.k_PrimaryDomainFail),
+      () => e.onComplete(yn.k_PrimaryDomainFail),
     );
   };
-  return (0, J.jsx)(Gi, {
+  return (0, Y.jsx)(Wi, {
     ...e,
     creationRedirectUrl: e.redirectUrl,
     onSuccess: t,
     embedded: e.theme === `modal`,
   });
 }
-function Gi(e) {
+function Wi(e) {
   let { embedded: t, children: n, ...r } = e;
-  return (0, J.jsx)(ne, {
-    children: (0, J.jsx)(Hi.Provider, {
+  return (0, Y.jsx)(ee, {
+    children: (0, Y.jsx)(Vi.Provider, {
       value: t ?? !1,
-      children: (0, J.jsxs)(`div`, {
-        className: Gn,
-        children: [(0, J.jsx)(Xi, { ...r }), n],
+      children: (0, Y.jsxs)(`div`, {
+        className: Wn,
+        children: [(0, Y.jsx)(Yi, { ...r }), n],
       }),
     }),
   });
 }
-function Ki(e) {
+function Gi(e) {
   if (s()) return null;
   let { variant: t } = e;
   return typeof t == `function`
-    ? (0, J.jsx)(Z, { onClick: t, children: m.Localize(`#Login_Help_SignIn`) })
-    : (0, J.jsx)(Z, {
-        href: `${D.HELP_BASE_URL}wizard/HelpWithLogin?redir=${encodeURIComponent(location.href)}`,
-        children: m.Localize(`#Login_Help_SignIn`),
+    ? (0, Y.jsx)(Z, { onClick: t, children: T.Localize(`#Login_Help_SignIn`) })
+    : (0, Y.jsx)(Z, {
+        href: `${g.HELP_BASE_URL}wizard/HelpWithLogin?redir=${encodeURIComponent(location.href)}`,
+        children: T.Localize(`#Login_Help_SignIn`),
       });
 }
-function qi(e) {
+function Ki(e) {
   let { variant: t, redirectUrl: n } = e;
   if (typeof t == `function`)
-    return (0, J.jsx)(Z, {
+    return (0, Y.jsx)(Z, {
       inline: !0,
       onClick: t,
-      children: m.Localize(`#Login_CreateAccount`),
+      children: T.Localize(`#Login_CreateAccount`),
     });
   {
     let e = n ? `?redir=${encodeURIComponent(n)}` : ``;
     switch (t ?? `normal`) {
       default:
       case `normal`:
-        return (0, J.jsx)(Z, {
+        return (0, Y.jsx)(Z, {
           inline: !0,
-          href: `${D.STORE_BASE_URL}join/${e}`,
-          children: m.Localize(`#Login_CreateAccount`),
+          href: `${g.STORE_BASE_URL}join/${e}`,
+          children: T.Localize(`#Login_CreateAccount`),
         });
       case `partner`:
-        return (0, J.jsx)(Z, {
+        return (0, Y.jsx)(Z, {
           inline: !0,
-          href: `${D.PARTNER_BASE_URL}${e}`,
-          children: m.Localize(`#Login_CreateSteamworksAccount`),
+          href: `${g.PARTNER_BASE_URL}${e}`,
+          children: T.Localize(`#Login_CreateSteamworksAccount`),
         });
       case `none`:
         return null;
     }
   }
 }
-function Ji(e) {
+function qi(e) {
   let { launcherType: t, variant: n, redirectUrl: r } = e;
   if (t === 8 || n == `none`) return null;
   let i = t !== void 0,
@@ -3735,120 +3735,120 @@ function Ji(e) {
     case `partner`:
       a = `#Login_NoSteamworksAccount`;
   }
-  return (0, J.jsxs)(`div`, {
-    className: (0, q.default)(ei, i && `Kv7QdVcb2UI-`),
+  return (0, Y.jsxs)(`div`, {
+    className: (0, J.default)($r, i && `Kv7QdVcb2UI-`),
     children: [
-      (0, J.jsx)(`span`, { className: ti, children: m.Localize(a) }),
-      (0, J.jsx)(qi, { variant: n, redirectUrl: r }),
+      (0, Y.jsx)(`span`, { className: ei, children: T.Localize(a) }),
+      (0, Y.jsx)(Ki, { variant: n, redirectUrl: r }),
     ],
   });
 }
-function Yi() {
+function Ji() {
   let e =
     window?.location &&
     new URLSearchParams(window.location.search).getAll(`need_password`).pop();
   return e !== void 0 && e !== `false` && e !== `0`;
 }
-function Xi(e) {
+function Yi(e) {
   let {
       transport: t,
       onSuccess: n,
       platform: r,
       autoFocus: i,
       refreshInfo: a,
-      renderSuccess: o = () => (0, J.jsx)(Va, {}),
+      renderSuccess: o = () => (0, Y.jsx)(Va, {}),
       lastResult: s,
       joinLinkVariant: c,
       defaultAccountName: l,
       secureComputer: u = !0,
-      isProbablySharedPC: d = !1,
-      onShowAgreement: f,
+      isProbablySharedPC: f = !1,
+      onShowAgreement: p,
       creationRedirectUrl: h,
-      preloadedQRSession: g,
+      preloadedQRSession: _,
     } = e,
-    _ = D.IN_STEAMUI ? Bn : Vn,
-    v = D.IN_STEAMUI ? (e) => SteamClient.Auth.GetSteamGuardData(e) : null,
-    y = Yi(),
-    b = Un({
+    v = g.IN_STEAMUI ? zn : Bn,
+    y = g.IN_STEAMUI ? (e) => SteamClient.Auth.GetSteamGuardData(e) : null,
+    b = Ji(),
+    x = Hn({
       transport: t,
       platform: r,
       onSuccess: n,
       refreshInfo: a,
-      onDeviceDetails: _,
-      onGetMachineAuth: v,
+      onDeviceDetails: v,
+      onGetMachineAuth: y,
       defaultAccountName: l,
       secureComputer: u,
-      isProbablySharedPC: d,
-      onShowAgreement: f,
+      isProbablySharedPC: f,
+      onShowAgreement: p,
     }),
-    x = Y(),
-    S = (0, W.useId)();
+    S = X(),
+    C = (0, G.useId)();
   if (s != null && s != 1)
-    return (0, J.jsx)(`div`, {
-      className: Gn,
-      children: (0, J.jsx)(X, {
+    return (0, Y.jsx)(`div`, {
+      className: Wn,
+      children: (0, Y.jsx)(xa, {
         reset: () => window.location.reload(),
-        failure: H.Generic,
+        failure: U.Generic,
         errorReference: s.toString(),
-        extendedErrorMessage: b.password.strExtendedErrorMessage,
+        extendedErrorMessage: x.password.strExtendedErrorMessage,
       }),
     });
-  let C = D.EREALM !== p.k_ESteamRealmChina;
-  if (!b.bInPasswordFlow) {
-    let n = (0, J.jsxs)(`div`, {
-      className: (0, q.default)(Kn, x && `rvRWTXNBcK4-`),
+  let E = g.EREALM !== w.k_ESteamRealmChina;
+  if (!x.bInPasswordFlow) {
+    let n = (0, Y.jsxs)(`div`, {
+      className: (0, J.default)(Gn, S && `rvRWTXNBcK4-`),
       children: [
-        (0, J.jsx)($i, {
-          strAccountName: b.strAccountName,
-          onAccountNameChange: b.onAccountNameChange,
-          strPassword: b.strPassword,
-          onPasswordChange: b.onPasswordChange,
-          bRememberMe: b.bRememberMe,
-          onRememberMeChange: b.onRememberMeChange,
-          onSubmit: b.onPasswordSubmit,
-          status: b.password.eStatus,
+        (0, Y.jsx)(Qi, {
+          strAccountName: x.strAccountName,
+          onAccountNameChange: x.onAccountNameChange,
+          strPassword: x.strPassword,
+          onPasswordChange: x.onPasswordChange,
+          bRememberMe: x.bRememberMe,
+          onRememberMeChange: x.onRememberMeChange,
+          onSubmit: x.onPasswordSubmit,
+          status: x.password.eStatus,
           autoFocus: i,
           secureComputer: u,
           refreshInfo: e.refreshInfo,
         }),
-        C &&
-          (0, J.jsx)(ta, {
+        E &&
+          (0, Y.jsx)(ea, {
             transport: t,
-            onQRStatusChange: b.onQRStatusChange,
-            onComplete: b.onComplete,
+            onQRStatusChange: x.onQRStatusChange,
+            onComplete: x.onComplete,
             platform: r,
             refreshInfo: a,
-            preloadedQRSession: g,
+            preloadedQRSession: _,
           }),
       ],
     });
-    if (x) {
-      let t = D.IN_STEAMUI,
-        r = ee()?.LAUNCHER_TYPE;
-      return (0, J.jsxs)(Q, {
-        className: (0, q.default)(Zr, t && `Kv7QdVcb2UI-`),
+    if (S) {
+      let t = g.IN_STEAMUI,
+        r = d()?.LAUNCHER_TYPE;
+      return (0, Y.jsxs)(Q, {
+        className: (0, J.default)(Xr, t && `Kv7QdVcb2UI-`),
         children: [
           !t && !1,
           !e.refreshInfo &&
-            (0, J.jsx)(La, {
-              realm: D.EREALM,
+            (0, Y.jsx)(La, {
+              realm: g.EREALM,
               launcherType: r,
               className: `_19NDBszdpt8-`,
               onBack: e.onBack,
             }),
-          (0, J.jsx)(Zi, { refreshInfo: a }),
+          (0, Y.jsx)(Xi, { refreshInfo: a }),
           n,
-          (0, J.jsxs)(`div`, {
-            className: (0, q.default)($r, t && `Kv7QdVcb2UI-`),
+          (0, Y.jsxs)(`div`, {
+            className: (0, J.default)(Qr, t && `Kv7QdVcb2UI-`),
             children: [
-              (0, J.jsx)(Ki, { variant: e.helpLinkVariant }),
-              (0, J.jsx)(Ji, { launcherType: r, variant: c, redirectUrl: h }),
+              (0, Y.jsx)(Gi, { variant: e.helpLinkVariant }),
+              (0, Y.jsx)(qi, { launcherType: r, variant: c, redirectUrl: h }),
             ],
           }),
         ],
       });
     }
-    let o = (0, J.jsxs)(`div`, {
+    let o = (0, Y.jsxs)(`div`, {
       style: {
         display: `flex`,
         flexDirection: `column`,
@@ -3857,89 +3857,89 @@ function Xi(e) {
       },
       children: [
         !1,
-        (0, J.jsx)(`h2`, {
-          className: Gr,
-          id: S,
+        (0, Y.jsx)(`h2`, {
+          className: Wr,
+          id: C,
           children: e.refreshInfo
-            ? m.Localize(`#Login_RefreshSignIn`)
-            : m.Localize(`#Login_SignInTitle`),
+            ? T.Localize(`#Login_RefreshSignIn`)
+            : T.Localize(`#Login_SignInTitle`),
         }),
-        (0, J.jsx)(Zi, { refreshInfo: e.refreshInfo }),
+        (0, Y.jsx)(Xi, { refreshInfo: e.refreshInfo }),
       ],
     });
-    return (0, J.jsxs)($, {
+    return (0, Y.jsxs)($, {
       title: o,
-      titleId: S,
-      children: [y && (0, J.jsx)(Qi, {}), n],
+      titleId: C,
+      children: [b && (0, Y.jsx)(Zi, {}), n],
     });
   }
-  let T = b.password.eStatus;
-  switch (T) {
+  let D = x.password.eStatus;
+  switch (D) {
     case 13:
       return e.renderLoading
-        ? (0, J.jsx)(J.Fragment, { children: e.renderLoading() })
-        : (0, J.jsx)(ya, {});
+        ? (0, Y.jsx)(Y.Fragment, { children: e.renderLoading() })
+        : (0, Y.jsx)(va, {});
     case 5:
     case 11:
     case 3:
     case 10:
       return (
-        w(
-          !!b.password.strAccountName,
+        m(
+          !!x.password.strAccountName,
           `Missing account name in login session for status`,
-          T,
+          D,
         ),
-        (0, J.jsx)(Ca, {
-          type: T === 5 || T === 11 ? `mobile` : `email`,
-          onSubmitCode: b.password.addCode,
-          status: T,
-          associatedLabel: b.password.strConfirmationAssociatedMessage,
-          accountName: b.password.strAccountName,
-          onBack: b.password.goBack,
+        (0, Y.jsx)(Ca, {
+          type: D === 5 || D === 11 ? `mobile` : `email`,
+          onSubmitCode: x.password.addCode,
+          status: D,
+          associatedLabel: x.password.strConfirmationAssociatedMessage,
+          accountName: x.password.strAccountName,
+          onBack: x.password.goBack,
           onCodeHelp: e.onCodeHelp,
         })
       );
     case 6:
     case 4:
       return (
-        w(
-          !!b.password.strAccountName,
+        m(
+          !!x.password.strAccountName,
           `Missing account name in login session for status`,
-          T,
+          D,
         ),
-        (0, J.jsx)(Ma, {
-          type: T === 6 ? `mobile` : `email`,
-          accountName: b.password.strAccountName,
-          onUseCodeOverride: b.password.useCodeOverride,
+        (0, Y.jsx)(Ma, {
+          type: D === 6 ? `mobile` : `email`,
+          accountName: x.password.strAccountName,
+          onUseCodeOverride: x.password.useCodeOverride,
           onCodeHelp: e.onCodeHelp,
         })
       );
     case 16:
-      return (0, J.jsx)(Sa, { reset: b.password.reset });
+      return (0, Y.jsx)(Sa, { reset: x.password.reset });
     case 15:
-      return (0, J.jsx)(X, {
-        reset: b.password.reset,
-        failure: b.password.eFailureState,
-        onRequestOffline: b.onTryOffline,
-        errorReference: b.password.strErrorReference,
-        extendedErrorMessage: b.password.strExtendedErrorMessage,
+      return (0, Y.jsx)(xa, {
+        reset: x.password.reset,
+        failure: x.password.eFailureState,
+        onRequestOffline: x.onTryOffline,
+        errorReference: x.password.strErrorReference,
+        extendedErrorMessage: x.password.strExtendedErrorMessage,
       });
     case 14:
-      return (0, J.jsx)($, { compact: !0, children: o() });
+      return (0, Y.jsx)($, { compact: !0, children: o() });
     default:
       return (
-        B(`Unknown Phase: ${T}`),
-        (0, J.jsx)(X, {
-          reset: b.password.reset,
-          failure: H.Generic,
-          onRequestOffline: b.onTryOffline,
-          errorReference: b.password.strErrorReference,
-          extendedErrorMessage: b.password.strExtendedErrorMessage,
+        V(`Unknown Phase: ${D}`),
+        (0, Y.jsx)(xa, {
+          reset: x.password.reset,
+          failure: U.Generic,
+          onRequestOffline: x.onTryOffline,
+          errorReference: x.password.strErrorReference,
+          extendedErrorMessage: x.password.strExtendedErrorMessage,
         })
       );
   }
 }
-function Zi(e) {
+function Xi(e) {
   if (!e.refreshInfo) return null;
   let t;
   switch (e.refreshInfo?.reason ?? 2) {
@@ -3975,24 +3975,24 @@ function Zi(e) {
     case 84:
       t = `#Login_RefreshReason_RateLimitExceeded`;
   }
-  return (0, J.jsxs)(`div`, {
-    className: Qr,
+  return (0, Y.jsxs)(`div`, {
+    className: Zr,
     children: [
-      (0, J.jsx)(`div`, {
-        className: Hr,
-        children: m.Localize(`#Login_RefreshSignIn`),
+      (0, Y.jsx)(`div`, {
+        className: Vr,
+        children: T.Localize(`#Login_RefreshSignIn`),
       }),
-      (0, J.jsx)(`div`, { className: Ur, children: m.Localize(t) }),
+      (0, Y.jsx)(`div`, { className: Hr, children: T.Localize(t) }),
     ],
   });
 }
-function Qi() {
-  return (0, J.jsx)(`div`, {
-    className: Qn,
-    children: m.Localize(`#Login_ConfirmCredentials`),
+function Zi() {
+  return (0, Y.jsx)(`div`, {
+    className: Zn,
+    children: T.Localize(`#Login_ConfirmCredentials`),
   });
 }
-function $i(e) {
+function Qi(e) {
   let {
       onSubmit: t,
       status: n,
@@ -4006,48 +4006,48 @@ function $i(e) {
       onRememberMeChange: u,
       secureComputer: d = !0,
     } = e,
-    [f, p] = (0, W.useState)(!1),
-    h = Y(),
-    g = Wa(),
+    [f, p] = (0, G.useState)(!1),
+    m = X(),
+    h = Wa(),
     _ = () => {
       t().then(() => {
-        g() && p(!1);
+        h() && p(!1);
       });
     },
     v = n === 1 || n === 13,
     y = n === 2 && !f,
     b = y
-      ? (0, J.jsx)(va, { children: m.Localize(`#Login_CheckCredentials`) })
-      : (0, J.jsx)(va, { children: `\xA0` }),
+      ? (0, Y.jsx)(_a, { children: T.Localize(`#Login_CheckCredentials`) })
+      : (0, Y.jsx)(_a, { children: `\xA0` }),
     x = r && !a,
     S = r && !!a,
-    ee = !!e.refreshInfo,
-    C = (0, W.useId)(),
-    w = (0, W.useId)();
-  return (0, J.jsxs)(Na, {
+    C = !!e.refreshInfo,
+    w = (0, G.useId)(),
+    E = (0, G.useId)();
+  return (0, Y.jsxs)(Na, {
     onSubmit: _,
-    className: ur,
+    className: lr,
     children: [
-      (0, J.jsx)(sa, {
+      (0, Y.jsx)(oa, {
         tone: y ? `danger` : void 0,
-        label: (0, J.jsx)(ca, {
+        label: (0, Y.jsx)(sa, {
           highlight: !0,
-          inputId: C,
-          children: m.Localize(`#Login_SignIn_WithAccountName`),
+          inputId: w,
+          children: T.Localize(`#Login_SignIn_WithAccountName`),
         }),
         value: a,
         onChange: (e) => {
           (p(!0), o(e));
         },
         autoFocus: x,
-        disabled: ee,
-        id: C,
+        disabled: C,
+        id: w,
       }),
-      (0, J.jsx)(sa, {
+      (0, Y.jsx)(oa, {
         tone: y ? `danger` : void 0,
-        label: (0, J.jsx)(ca, {
-          inputId: w,
-          children: m.Localize(`#Login_Password`),
+        label: (0, Y.jsx)(sa, {
+          inputId: E,
+          children: T.Localize(`#Login_Password`),
         }),
         value: s,
         onChange: (e) => {
@@ -4055,75 +4055,75 @@ function $i(e) {
         },
         type: `password`,
         autoFocus: S,
-        id: w,
+        id: E,
       }),
       d
-        ? (0, J.jsx)(da, {
-            label: m.Localize(`#Login_RememberMe_Short`),
-            title: m.Localize(`#Login_RememberMe_Tooltip`),
+        ? (0, Y.jsx)(ua, {
+            label: T.Localize(`#Login_RememberMe_Short`),
+            title: T.Localize(`#Login_RememberMe_Tooltip`),
             value: l,
             onChange: u,
           })
-        : (0, J.jsx)(`div`, {
-            className: Wr,
-            children: m.Localize(`#Login_InsecureComputer`),
+        : (0, Y.jsx)(`div`, {
+            className: Ur,
+            children: T.Localize(`#Login_InsecureComputer`),
           }),
-      (0, J.jsx)(pa, { loading: v, refreshLogin: ee }),
+      (0, Y.jsx)(fa, { loading: v, refreshLogin: C }),
       b,
-      !h &&
-        (0, J.jsx)(Z, {
-          href: `${D.HELP_BASE_URL}wizard/HelpWithLogin?redir=${encodeURIComponent(location.href)}`,
+      !m &&
+        (0, Y.jsx)(Z, {
+          href: `${g.HELP_BASE_URL}wizard/HelpWithLogin?redir=${encodeURIComponent(location.href)}`,
           align: `center`,
-          children: m.Localize(`#Login_Help_SignIn`),
+          children: T.Localize(`#Login_Help_SignIn`),
         }),
     ],
   });
 }
-var ea = 700;
-function ta(e) {
-  let t = u(),
-    [n, r] = (0, W.useState)(!1);
+var $i = 700;
+function ea(e) {
+  let t = C(),
+    [n, r] = (0, G.useState)(!1);
   return (
-    (0, W.useLayoutEffect)(() => {
-      r(t.ownerWindow.screen.width < ea);
+    (0, G.useLayoutEffect)(() => {
+      r(t.ownerWindow.screen.width < $i);
     }, [t.ownerWindow]),
-    te(t.ownerWindow, `resize`, () => {
-      r(t.ownerWindow.screen.width < ea);
+    D(t.ownerWindow, `resize`, () => {
+      r(t.ownerWindow.screen.width < $i);
     }),
-    (0, J.jsx)(`div`, {
-      className: $n,
-      children: n ? (0, J.jsx)(ia, { ...e }) : (0, J.jsx)(ra, { ...e }),
+    (0, Y.jsx)(`div`, {
+      className: Qn,
+      children: n ? (0, Y.jsx)(ra, { ...e }) : (0, Y.jsx)(na, { ...e }),
     })
   );
 }
-function na(e) {
+function ta(e) {
   let t =
-    D.STORE_BASE_URL +
+    g.STORE_BASE_URL +
     `join/?guest=1&purchaseType=gift&checkout=1&redir=` +
     encodeURIComponent(e.redirectURL);
-  return (0, J.jsx)(`div`, {
-    className: Jn,
-    children: (0, J.jsx)($, {
+  return (0, Y.jsx)(`div`, {
+    className: qn,
+    children: (0, Y.jsx)($, {
       compact: !0,
-      children: (0, J.jsxs)(`div`, {
-        className: qn,
+      children: (0, Y.jsxs)(`div`, {
+        className: Kn,
         children: [
-          (0, J.jsx)(`div`, {
-            className: Xn,
-            children: re(
-              m.Localize(`#Login_Guest`),
-              (0, J.jsx)(`a`, {
+          (0, Y.jsx)(`div`, {
+            className: Yn,
+            children: u(
+              T.Localize(`#Login_Guest`),
+              (0, Y.jsx)(`a`, {
                 href: `${t}`,
                 style: { textDecoration: `underline` },
               }),
             ),
           }),
-          (0, J.jsx)(`a`, {
-            className: Zn,
+          (0, Y.jsx)(`a`, {
+            className: Xn,
             href: `${t}`,
-            children: (0, J.jsx)(`button`, {
-              className: br,
-              children: m.Localize(`#Login_GuestContinue`),
+            children: (0, Y.jsx)(`button`, {
+              className: yr,
+              children: T.Localize(`#Login_GuestContinue`),
             }),
           }),
         ],
@@ -4131,45 +4131,45 @@ function na(e) {
     }),
   });
 }
+function na(e) {
+  return (0, Y.jsx)(aa, { ...e });
+}
 function ra(e) {
-  return (0, J.jsx)(oa, { ...e });
+  let [t, n] = (0, G.useState)(!1);
+  return t
+    ? (0, Y.jsx)(aa, { ...e, bShowHideButton: !0, setShowQR: n })
+    : (0, Y.jsx)(ia, { setShowQR: n });
 }
 function ia(e) {
-  let [t, n] = (0, W.useState)(!1);
-  return t
-    ? (0, J.jsx)(oa, { ...e, bShowHideButton: !0, setShowQR: n })
-    : (0, J.jsx)(aa, { setShowQR: n });
-}
-function aa(e) {
-  return (0, J.jsxs)(`div`, {
-    className: er,
+  return (0, Y.jsxs)(`div`, {
+    className: $n,
     children: [
-      (0, J.jsx)(`div`, {
-        className: tr,
-        children: m.Localize(`#Login_MobileFlow_New`),
+      (0, Y.jsx)(`div`, {
+        className: er,
+        children: T.Localize(`#Login_MobileFlow_New`),
       }),
-      (0, J.jsx)(`div`, {
-        className: nr,
-        children: (0, J.jsx)(`div`, {
-          className: nr,
-          children: m.Localize(`#Login_MobileFlow_SignIn_ScanQR`),
+      (0, Y.jsx)(`div`, {
+        className: tr,
+        children: (0, Y.jsx)(`div`, {
+          className: tr,
+          children: T.Localize(`#Login_MobileFlow_SignIn_ScanQR`),
         }),
       }),
-      (0, J.jsx)(`button`, {
+      (0, Y.jsx)(`button`, {
         type: `button`,
-        className: rr,
+        className: nr,
         onClick: () => e.setShowQR(!0),
-        children: m.Localize(`#Login_MobileFlow_ShowMeQR_Button`),
+        children: T.Localize(`#Login_MobileFlow_ShowMeQR_Button`),
       }),
-      (0, J.jsx)(`a`, {
-        href: `${D.STORE_BASE_URL}mobile`,
-        className: ir,
-        children: m.Localize(`#Login_JoinBeta_Button`),
+      (0, Y.jsx)(`a`, {
+        href: `${g.STORE_BASE_URL}mobile`,
+        className: rr,
+        children: T.Localize(`#Login_JoinBeta_Button`),
       }),
     ],
   });
 }
-function oa(e) {
+function aa(e) {
   let {
     onQRStatusChange: t,
     transport: n,
@@ -4180,16 +4180,16 @@ function oa(e) {
     bShowHideButton: s = !1,
     setShowQR: c,
   } = e;
-  return (0, J.jsxs)(`div`, {
-    className: ar,
+  return (0, Y.jsxs)(`div`, {
+    className: ir,
     children: [
-      (0, J.jsx)(ca, {
+      (0, Y.jsx)(sa, {
         highlight: !0,
-        children: m.Localize(`#Login_SignIn_OrWithQRCode`),
+        children: T.Localize(`#Login_SignIn_OrWithQRCode`),
       }),
-      (0, J.jsx)(`div`, {
-        className: or,
-        children: (0, J.jsx)(Ii, {
+      (0, Y.jsx)(`div`, {
+        className: ar,
+        children: (0, Y.jsx)(Fi, {
           onStatusChange: t,
           transport: n,
           onComplete: r,
@@ -4200,43 +4200,43 @@ function oa(e) {
       }),
       s &&
         c &&
-        (0, J.jsx)(`button`, {
+        (0, Y.jsx)(`button`, {
           type: `button`,
           className: `X1WW6U5nVKQ-`,
           onClick: () => c(!1),
-          children: m.Localize(`#Button_Hide`),
+          children: T.Localize(`#Button_Hide`),
         }),
-      (0, J.jsx)(`div`, {
-        className: sr,
-        children: re(
-          m.Localize(`#Login_UseMobileAppForQR_Inline`),
-          (0, J.jsx)(Z, { href: `${D.STORE_BASE_URL}mobile`, align: `center` }),
+      (0, Y.jsx)(`div`, {
+        className: or,
+        children: u(
+          T.Localize(`#Login_UseMobileAppForQR_Inline`),
+          (0, Y.jsx)(Z, { href: `${g.STORE_BASE_URL}mobile`, align: `center` }),
         ),
       }),
     ],
   });
 }
-function sa(e) {
+function oa(e) {
   let { label: t, error: n, tone: r, autoFocus: i, id: a, ...o } = e,
     s = r ?? (n ? `danger` : void 0);
-  return (0, J.jsxs)(`div`, {
-    className: cr,
+  return (0, Y.jsxs)(`div`, {
+    className: sr,
     children: [
-      typeof t == `string` ? (0, J.jsx)(ca, { inputId: a, children: t }) : t,
-      n && (0, J.jsx)(ua, { type: `error`, children: n }),
-      (0, J.jsx)(la, { autoFocus: i, tone: s, id: a, ...o }),
+      typeof t == `string` ? (0, Y.jsx)(sa, { inputId: a, children: t }) : t,
+      n && (0, Y.jsx)(la, { type: `error`, children: n }),
+      (0, Y.jsx)(ca, { autoFocus: i, tone: s, id: a, ...o }),
     ],
   });
 }
-function ca(e) {
+function sa(e) {
   let { children: t, inputId: n, highlight: r } = e;
-  return (0, J.jsx)(`label`, {
-    className: (0, q.default)(dr, r && `jAjiX6ujKzY-`),
+  return (0, Y.jsx)(`label`, {
+    className: (0, J.default)(ur, r && `jAjiX6ujKzY-`),
     htmlFor: n,
     children: t,
   });
 }
-function la(e) {
+function ca(e) {
   let {
     value: t,
     onChange: n,
@@ -4247,127 +4247,127 @@ function la(e) {
     disabled: s,
     id: c,
   } = e;
-  return (0, J.jsx)(`input`, {
+  return (0, Y.jsx)(`input`, {
     value: t,
     type: r,
     autoFocus: o,
     onChange: (e) => n(e.target.value),
-    className: (0, q.default)(lr, i === `danger` && `kbZo38RXgJ0-`, a),
+    className: (0, J.default)(cr, i === `danger` && `kbZo38RXgJ0-`, a),
     disabled: s,
     id: c,
   });
 }
-function ua(e) {
+function la(e) {
   let { children: t, type: n } = e;
-  return (0, J.jsx)(`div`, {
-    className: (0, q.default)(void 0, n === `error` && void 0),
+  return (0, Y.jsx)(`div`, {
+    className: (0, J.default)(void 0, n === `error` && void 0),
     children: t,
   });
 }
-function da(e) {
+function ua(e) {
   let { label: t, title: n, onChange: r, value: i } = e,
     a = () => {
       r && r(!i);
     },
-    o = (0, W.useId)();
-  return (0, J.jsxs)(`div`, {
+    o = (0, G.useId)();
+  return (0, Y.jsxs)(`div`, {
     role: `presentation`,
-    className: fr,
+    className: dr,
     title: n,
     onClick: a,
     onKeyPress: (e) => {
       e.key == ` ` && (a(), e.preventDefault());
     },
     children: [
-      (0, J.jsx)(fa, { labelledBy: o, value: i }),
-      (0, J.jsx)(`label`, { id: o, className: pr, children: t }),
+      (0, Y.jsx)(da, { labelledBy: o, value: i }),
+      (0, Y.jsx)(`label`, { id: o, className: fr, children: t }),
     ],
   });
 }
-function fa(e) {
+function da(e) {
   let { value: t, labelledBy: n } = e;
-  return (0, J.jsx)(`div`, {
+  return (0, Y.jsx)(`div`, {
     tabIndex: 0,
-    className: mr,
+    className: pr,
     "aria-labelledby": n,
     role: `checkbox`,
     "aria-checked": t,
     children:
       t &&
-      (0, J.jsx)(`div`, {
+      (0, Y.jsx)(`div`, {
         className: `GHsuNp6HqyY-`,
-        children: (0, J.jsx)(pi, { strokeWidth: 35 }),
+        children: (0, Y.jsx)(fi, { strokeWidth: 35 }),
       }),
   });
 }
-function pa(e) {
+function fa(e) {
   let { refreshLogin: t, ...n } = e;
   return t &&
     `SteamClient` in globalThis &&
     `User` in SteamClient &&
     `StartShutdown` in SteamClient.User
-    ? (0, J.jsx)(ha, {})
-    : (0, J.jsx)(ma, { ...n });
+    ? (0, Y.jsx)(ma, {})
+    : (0, Y.jsx)(pa, { ...n });
 }
-function ma(e) {
-  return (0, J.jsx)(`div`, {
-    className: gr,
-    children: (0, J.jsx)(ga, { ...e, children: m.Localize(`#Login_SignIn`) }),
+function pa(e) {
+  return (0, Y.jsx)(`div`, {
+    className: hr,
+    children: (0, Y.jsx)(ha, { ...e, children: T.Localize(`#Login_SignIn`) }),
   });
 }
-function ha() {
-  return (0, J.jsxs)(`div`, {
-    className: hr,
+function ma() {
+  return (0, Y.jsxs)(`div`, {
+    className: mr,
     children: [
-      (0, J.jsx)(`button`, {
-        className: xr,
+      (0, Y.jsx)(`button`, {
+        className: br,
         type: `submit`,
-        children: m.Localize(`#Login_SignIn`),
+        children: T.Localize(`#Login_SignIn`),
       }),
-      (0, J.jsx)(`button`, {
-        className: _r,
+      (0, Y.jsx)(`button`, {
+        className: gr,
         onClick: () => SteamClient.User.StartShutdown(!0),
-        children: m.Localize(`#Login_ExitSteam`),
+        children: T.Localize(`#Login_ExitSteam`),
       }),
     ],
   });
 }
-function ga(e) {
-  return (0, J.jsx)(_a, { type: `submit`, ...e });
+function ha(e) {
+  return (0, Y.jsx)(ga, { type: `submit`, ...e });
 }
-function _a(e) {
+function ga(e) {
   let { className: t, loading: n, disabled: r, children: i, ...a } = e,
     o = r || n;
-  return (0, J.jsxs)(`button`, {
-    className: (0, q.default)(xr, n && `QAA-fChDQFA-`, t),
+  return (0, Y.jsxs)(`button`, {
+    className: (0, J.default)(br, n && `QAA-fChDQFA-`, t),
     disabled: o,
     ...a,
     children: [
       i,
       n &&
-        (0, J.jsx)(`div`, {
+        (0, Y.jsx)(`div`, {
           className: `_7C2-lQ9GWRA-`,
-          children: (0, J.jsx)(ba, { size: `small` }),
+          children: (0, Y.jsx)(ya, { size: `small` }),
         }),
     ],
   });
 }
-function va(e) {
+function _a(e) {
   let t = e.children || `\xA0`;
-  return (0, J.jsx)(`div`, { className: Cr, children: t });
+  return (0, Y.jsx)(`div`, { className: Sr, children: t });
 }
-function ya() {
-  return (0, J.jsx)($, {
+function va() {
+  return (0, Y.jsx)($, {
     compact: !0,
-    children: (0, J.jsxs)(Q, {
+    children: (0, Y.jsxs)(Q, {
       alignItems: `center`,
-      className: (0, q.default)(si, D.IN_STEAMUI && `ZV64fnc7PdA-`),
+      className: (0, J.default)(oi, g.IN_STEAMUI && `ZV64fnc7PdA-`),
       children: [
-        (0, J.jsx)(c, { size: `xlarge` }),
-        (0, J.jsx)(`div`, {
-          className: (0, q.default)(Or),
-          children: m.Localize(
-            D.IN_STEAMUI
+        (0, Y.jsx)(c, { size: `xlarge` }),
+        (0, Y.jsx)(`div`, {
+          className: (0, J.default)(Dr),
+          children: T.Localize(
+            g.IN_STEAMUI
               ? `#Login_ConnectingToSteam`
               : `#Login_LoadingAccountInfo`,
           ),
@@ -4376,28 +4376,28 @@ function ya() {
     }),
   });
 }
-function ba(e) {
+function ya(e) {
   let { size: t } = e;
-  return (0, J.jsx)(`div`, {
-    className: (0, q.default)(
-      oi,
+  return (0, Y.jsx)(`div`, {
+    className: (0, J.default)(
+      ai,
       t == `small` && `-GciojHJFJo-`,
       (t == `medium` || !t) && `aNnjBlEgXeE-`,
       t == `large` && `SkijseWcXzM-`,
     ),
   });
 }
-function xa(e) {
-  return (0, J.jsx)(`div`, {
-    className: ai,
-    children: (0, J.jsx)(`button`, {
-      className: vr,
+function ba(e) {
+  return (0, Y.jsx)(`div`, {
+    className: ii,
+    children: (0, Y.jsx)(`button`, {
+      className: _r,
       onClick: e.onRequestOffline,
-      children: m.Localize(`#Login_GoOffline_Button`),
+      children: T.Localize(`#Login_GoOffline_Button`),
     }),
   });
 }
-function X(e) {
+function xa(e) {
   let {
       reset: t,
       failure: n,
@@ -4405,46 +4405,46 @@ function X(e) {
       errorReference: i,
       extendedErrorMessage: a,
     } = e,
-    { title: o, description: s } = Wn(n, a),
-    c = D.IN_STEAMUI && n == H.Network;
-  return (0, J.jsxs)($, {
+    { title: o, description: s } = Un(n, a),
+    c = g.IN_STEAMUI && n == U.Network;
+  return (0, Y.jsxs)($, {
     compact: !0,
     children: [
-      (0, J.jsxs)(Q, {
+      (0, Y.jsxs)(Q, {
         alignItems: `center`,
         gap: 12,
         children: [
-          (0, J.jsx)(`div`, { className: ni, children: o }),
-          (0, J.jsx)(`div`, { className: ri, children: s }),
+          (0, Y.jsx)(`div`, { className: ti, children: o }),
+          (0, Y.jsx)(`div`, { className: ni, children: s }),
           c &&
-            (0, J.jsx)(`div`, {
+            (0, Y.jsx)(`div`, {
               className: `sH-b0kW7QCY-`,
-              children: m.Localize(`#Login_GoOffline_Description`),
+              children: T.Localize(`#Login_GoOffline_Description`),
             }),
-          (0, J.jsxs)(Pa, {
-            className: ii,
+          (0, Y.jsxs)(Pa, {
+            className: ri,
             children: [
-              (0, J.jsx)(_a, {
-                className: yr,
+              (0, Y.jsx)(ga, {
+                className: vr,
                 onClick: t,
-                children: m.Localize(`#Button_Retry`),
+                children: T.Localize(`#Button_Retry`),
               }),
-              c && r && (0, J.jsx)(xa, { onRequestOffline: r }),
+              c && r && (0, Y.jsx)(ba, { onRequestOffline: r }),
             ],
           }),
         ],
       }),
       i &&
-        (0, J.jsx)(`div`, {
+        (0, Y.jsx)(`div`, {
           className: `La0SBF0lXr0-`,
-          children: m.Localize(`#Login_Error_Reference`, i),
+          children: T.Localize(`#Login_Error_Reference`, i),
         }),
     ],
   });
 }
 function Sa(e) {
   let { reset: t } = e;
-  return (0, J.jsx)(X, { reset: t, failure: H.Generic });
+  return (0, Y.jsx)(xa, { reset: t, failure: U.Generic });
 }
 function Ca(e) {
   let {
@@ -4455,88 +4455,88 @@ function Ca(e) {
       associatedLabel: a,
       onBack: o,
     } = e,
-    [s, c] = (0, W.useState)([]),
-    [l, u] = (0, W.useState)(!1),
-    [d, f] = (0, W.useState)(!1),
-    [p, h] = (0, W.useState)(!1),
-    [g, _] = (0, W.useState)(0),
-    v = t === `mobile`,
-    y = s.join(``),
-    b = Ln(y, p),
-    x = (e) => {
+    [s, c] = (0, G.useState)([]),
+    [l, u] = (0, G.useState)(!1),
+    [d, f] = (0, G.useState)(!1),
+    [p, m] = (0, G.useState)(!1),
+    [h, g] = (0, G.useState)(0),
+    _ = t === `mobile`,
+    v = s.join(``),
+    y = In(v, p),
+    b = (e) => {
       (f(!0),
         n(e).then(() => {
           (u(!1), f(!1));
         }));
     },
-    S = (e) => {
+    x = (e) => {
       (l || u(!0), c(e));
       let t = e.join(``);
-      Ln(t, p) && x(t);
+      In(t, p) && b(t);
     },
-    ee = () => {
-      b && x(y);
+    S = () => {
+      y && b(v);
     },
     C = () => {
-      (h(!p), c([]), n(``), _(g + 1));
+      (m(!p), c([]), n(``), g(h + 1));
     },
     w = !l && (r === 11 || r === 10),
-    T,
-    E;
+    E,
+    D;
   return (
     p
       ? t === `mobile`
-        ? ((E = (0, J.jsx)(Ta, {})), (T = `#Login_UseMobileCode`))
-        : ((E = (0, J.jsx)(Ta, {})), (T = `#Login_UseEmailCode`))
-      : ((E =
+        ? ((D = (0, Y.jsx)(Ta, {})), (E = `#Login_UseMobileCode`))
+        : ((D = (0, Y.jsx)(Ta, {})), (E = `#Login_UseEmailCode`))
+      : ((D =
           t === `mobile`
-            ? (0, J.jsx)(Ea, {})
-            : (0, J.jsx)(Da, { emailAddress: a })),
-        (T = `#Login_UseBackupCode`)),
-    (0, J.jsx)($, {
-      title: (0, J.jsx)(La, {}),
+            ? (0, Y.jsx)(Ea, {})
+            : (0, Y.jsx)(Da, { emailAddress: a })),
+        (E = `#Login_UseBackupCode`)),
+    (0, Y.jsx)($, {
+      title: (0, Y.jsx)(La, {}),
       compact: !0,
-      children: (0, J.jsx)(Na, {
-        onSubmit: ee,
-        children: (0, J.jsxs)(Q, {
+      children: (0, Y.jsx)(Na, {
+        onSubmit: S,
+        children: (0, Y.jsxs)(Q, {
           alignItems: `center`,
           gap: 14,
           children: [
-            (0, J.jsx)(Oa, { type: t, accountName: i }),
-            (0, J.jsxs)(`div`, {
-              className: jr,
+            (0, Y.jsx)(Oa, { type: t, accountName: i }),
+            (0, Y.jsxs)(`div`, {
+              className: Ar,
               children: [
-                (0, J.jsxs)(Q, {
+                (0, Y.jsxs)(Q, {
                   alignItems: `center`,
                   gap: 2,
                   children: [
                     w &&
-                      (0, J.jsx)(va, {
-                        children: m.Localize(`#Login_IncorrectSteamGuard`),
+                      (0, Y.jsx)(_a, {
+                        children: T.Localize(`#Login_IncorrectSteamGuard`),
                       }),
-                    (0, J.jsx)(
+                    (0, Y.jsx)(
                       Fa,
                       {
                         value: s,
-                        onChange: S,
+                        onChange: x,
                         tone: w ? `danger` : void 0,
                         loading: d,
                         backupCode: p,
                       },
-                      g,
+                      h,
                     ),
                   ],
                 }),
-                E,
+                D,
               ],
             }),
-            v &&
-              (0, J.jsx)(Z, {
+            _ &&
+              (0, Y.jsx)(Z, {
                 onClick: C,
                 align: `center`,
-                children: m.Localize(T),
+                children: T.Localize(E),
               }),
-            (0, J.jsx)(wa, { type: t, onCodeHelp: e.onCodeHelp }),
+            (0, Y.jsx)(wa, { type: t, onCodeHelp: e.onCodeHelp }),
           ],
         }),
       }),
@@ -4548,70 +4548,70 @@ function wa(e) {
   let t, n;
   return (
     e.type === `mobile`
-      ? ((t = `${D.HELP_BASE_URL}wizard/HelpWithLoginInfo?lost=8&issueid=402`),
-        (n = m.Localize(`#Login_Help_AccessMobileApp`)))
-      : ((t = `${D.HELP_BASE_URL}wizard/HelpWithSteamGuardCode`),
-        (n = m.Localize(`#Login_Help_AccessEmail`))),
+      ? ((t = `${g.HELP_BASE_URL}wizard/HelpWithLoginInfo?lost=8&issueid=402`),
+        (n = T.Localize(`#Login_Help_AccessMobileApp`)))
+      : ((t = `${g.HELP_BASE_URL}wizard/HelpWithSteamGuardCode`),
+        (n = T.Localize(`#Login_Help_AccessEmail`))),
     e.onCodeHelp
-      ? (0, J.jsx)(Z, {
+      ? (0, Y.jsx)(Z, {
           onClick: () => e.onCodeHelp(t),
           align: `center`,
           children: n,
         })
-      : (0, J.jsx)(Z, { href: t, align: `center`, children: n })
+      : (0, Y.jsx)(Z, { href: t, align: `center`, children: n })
   );
 }
 function Ta() {
-  return (0, J.jsx)(Pa, {
+  return (0, Y.jsx)(Pa, {
     justifyContent: `space-evenly`,
     alignItems: `center`,
-    className: Ir,
-    children: (0, J.jsxs)(Q, {
+    className: Fr,
+    children: (0, Y.jsxs)(Q, {
       children: [
-        (0, J.jsx)(`div`, {
-          className: zr,
-          children: m.Localize(`#Login_EnterBackupCode`),
+        (0, Y.jsx)(`div`, {
+          className: Rr,
+          children: T.Localize(`#Login_EnterBackupCode`),
         }),
-        (0, J.jsx)(`div`, {
-          className: Er,
-          children: m.Localize(`#Login_EnterBackupCodeDescription`),
+        (0, Y.jsx)(`div`, {
+          className: Tr,
+          children: T.Localize(`#Login_EnterBackupCodeDescription`),
         }),
       ],
     }),
   });
 }
 function Ea() {
-  return (0, J.jsxs)(Pa, {
+  return (0, Y.jsxs)(Pa, {
     justifyContent: `space-evenly`,
     alignItems: `center`,
-    className: Lr,
+    className: Ir,
     children: [
-      (0, J.jsx)(`div`, {
-        className: zr,
-        children: m.Localize(`#Login_EnterMobileCode`),
+      (0, Y.jsx)(`div`, {
+        className: Rr,
+        children: T.Localize(`#Login_EnterMobileCode`),
       }),
-      (0, J.jsx)(Aa, { className: Mr }),
+      (0, Y.jsx)(Aa, { className: jr }),
     ],
   });
 }
 function Da(e) {
-  return (0, J.jsxs)(Pa, {
+  return (0, Y.jsxs)(Pa, {
     justifyContent: `space-evenly`,
     alignItems: `center`,
-    className: Rr,
+    className: Lr,
     children: [
-      (0, J.jsx)(Ia, {
+      (0, Y.jsx)(Ia, {
         align: `center`,
         spacing: 6,
-        children: (0, J.jsx)(`div`, {
-          className: Br,
-          children: m.LocalizeReact(
+        children: (0, Y.jsx)(`div`, {
+          className: zr,
+          children: T.LocalizeReact(
             `#Login_EnterEmailCode`,
-            (0, J.jsx)(`span`, { className: Vr, children: e.emailAddress }),
+            (0, Y.jsx)(`span`, { className: Br, children: e.emailAddress }),
           ),
         }),
       }),
-      (0, J.jsx)(ja, { className: Nr }),
+      (0, Y.jsx)(ja, { className: Mr }),
     ],
   });
 }
@@ -4619,67 +4619,67 @@ function Oa(e) {
   let { accountName: t, type: n } = e,
     r =
       n === `mobile`
-        ? m.Localize(`#Login_MobileProtectingAccount`)
-        : m.Localize(`#Login_EmailProtectingAccount`),
-    i = Y();
-  return (0, J.jsxs)(`div`, {
-    className: Tr,
+        ? T.Localize(`#Login_MobileProtectingAccount`)
+        : T.Localize(`#Login_EmailProtectingAccount`),
+    i = X();
+  return (0, Y.jsxs)(`div`, {
+    className: wr,
     children: [
-      (0, J.jsx)(`div`, {
-        className: Er,
-        children: m.LocalizeReact(
+      (0, Y.jsx)(`div`, {
+        className: Tr,
+        children: T.LocalizeReact(
           `#Login_ActiveAccountName`,
-          (0, J.jsx)(`span`, { className: Dr, children: t }),
+          (0, Y.jsx)(`span`, { className: Er, children: t }),
         ),
       }),
-      !i && (0, J.jsx)(`div`, { className: `DSy9L5eaj5o-`, children: r }),
+      !i && (0, Y.jsx)(`div`, { className: `DSy9L5eaj5o-`, children: r }),
     ],
   });
 }
 function ka() {
-  return (0, J.jsx)(Q, {
+  return (0, Y.jsx)(Q, {
     alignItems: `center`,
-    children: (0, J.jsxs)(`div`, {
-      className: kr,
+    children: (0, Y.jsxs)(`div`, {
+      className: Or,
       children: [
-        (0, J.jsx)(`img`, { src: T(mi), alt: `` }),
-        (0, J.jsx)(`div`, {
-          className: Ar,
-          children: re(m.Localize(`#Login_AwaitingMobileConfirmation`)),
+        (0, Y.jsx)(`img`, { src: ne(pi), alt: `` }),
+        (0, Y.jsx)(`div`, {
+          className: kr,
+          children: u(T.Localize(`#Login_AwaitingMobileConfirmation`)),
         }),
       ],
     }),
   });
 }
 function Aa(e) {
-  return (0, J.jsxs)(`svg`, {
+  return (0, Y.jsxs)(`svg`, {
     viewBox: `0 0 33 49`,
     fill: `currentColor`,
     className: e.className,
     children: [
-      (0, J.jsx)(`path`, {
+      (0, Y.jsx)(`path`, {
         fill: `currentColor`,
         fillRule: `evenodd`,
         clipRule: `evenodd`,
         d: `M28 47.1106C29.1046 47.1106 30 46.2151 30 45.1106L30 3.72705C30 2.62248 29.1046 1.72705 28 1.72705L5 1.72705C3.89544 1.72705 3 2.62248 3 3.72705L3 45.1106C3 46.2151 3.89543 47.1106 5 47.1106L28 47.1106ZM5.68119 5.82741L27.3188 5.82741L27.3188 42.7772H5.68119L5.68119 5.82741ZM20.9999 44.944C20.9999 45.3429 20.6766 45.6662 20.2777 45.6662L12.7221 45.6662C12.3233 45.6662 11.9999 45.3429 11.9999 44.944C11.9999 44.5451 12.3233 44.2218 12.7221 44.2218H20.2777C20.6766 44.2218 20.9999 44.5451 20.9999 44.944ZM17.2778 4.44406C17.6767 4.44406 18 4.12071 18 3.72184C18 3.32296 17.6767 2.99962 17.2778 2.99962L15.7222 2.99962C15.3233 2.99962 15 3.32296 15 3.72184C15 4.12071 15.3233 4.44406 15.7222 4.44406L17.2778 4.44406Z`,
       }),
-      (0, J.jsx)(`path`, {
+      (0, Y.jsx)(`path`, {
         fill: `currentColor`,
         d: `M22.2456 22.4164C22.2456 21.6666 22.8127 21.0002 23.6228 21.0002C24.3519 21.0002 25 21.6666 25 22.4164C25 23.1661 24.3519 23.8325 23.6228 23.8325C22.8937 23.8325 22.2456 23.1661 22.2456 22.4164Z`,
       }),
-      (0, J.jsx)(`path`, {
+      (0, Y.jsx)(`path`, {
         fill: `currentColor`,
         d: `M18.6812 22.4164C18.6812 21.6666 19.2483 21.0002 20.0584 21.0002C20.8685 21.0002 21.5166 21.6666 21.4355 22.4164C21.4355 23.1661 20.8685 23.8325 20.0584 23.8325C19.3293 23.8325 18.6812 23.1661 18.6812 22.4164Z`,
       }),
-      (0, J.jsx)(`path`, {
+      (0, Y.jsx)(`path`, {
         fill: `currentColor`,
         d: `M15.1977 22.4164C15.1977 21.6666 15.7648 21.0002 16.5749 21.0002C17.304 21.0002 17.9521 21.6666 17.9521 22.4164C17.9521 23.1661 17.385 23.8325 16.5749 23.8325C15.8458 23.8325 15.1977 23.1661 15.1977 22.4164Z`,
       }),
-      (0, J.jsx)(`path`, {
+      (0, Y.jsx)(`path`, {
         fill: `currentColor`,
         d: `M11.7143 22.4164C11.7143 21.6666 12.2814 21.0002 13.0915 21.0002C13.8206 21.0002 14.4686 21.6666 14.4686 22.4164C14.4686 23.1661 13.9016 23.8325 13.0915 23.8325C12.3624 23.8325 11.7143 23.1661 11.7143 22.4164Z`,
       }),
-      (0, J.jsx)(`path`, {
+      (0, Y.jsx)(`path`, {
         fill: `currentColor`,
         d: `M8.14983 22.4164C8.14983 21.6666 8.7169 21.0002 9.527 21.0002C10.3371 21.0002 10.9852 21.6666 10.9042 22.4164C10.9042 23.1661 10.3371 23.8325 9.527 23.8325C8.79791 23.8325 8.14983 23.1661 8.14983 22.4164Z`,
       }),
@@ -4687,11 +4687,11 @@ function Aa(e) {
   });
 }
 function ja(e) {
-  return (0, J.jsx)(`svg`, {
+  return (0, Y.jsx)(`svg`, {
     viewBox: `0 0 58 56`,
     fill: `none`,
     className: e.className,
-    children: (0, J.jsx)(`path`, {
+    children: (0, Y.jsx)(`path`, {
       d: `M57.9352 24.5887C57.8463 24.233 57.8463 23.8774 57.6684 23.5217C57.4017 22.8993 57.046 22.4547 56.5125 22.0101L49.577 16.4083V10.9844C49.577 8.85041 47.8876 7.16098 45.7536 7.16098H38.1956L31.5269 1.73706C30.1042 0.581137 28.0591 0.581137 26.6364 1.73706L19.9677 7.16098H12.4097C10.2757 7.16098 8.58631 8.93932 8.58631 10.9844V16.4083L1.56188 22.0101C1.02838 22.3658 0.672713 22.8993 0.405962 23.5217V23.6106C0.228128 24.1441 0.050293 24.5887 0.050293 25.1222V52.1529C0.050293 53.2199 0.494878 54.1091 1.1173 54.8204C1.82863 55.5318 2.80672 55.8874 3.7848 55.8874H54.0228C55.0898 55.8874 55.979 55.4428 56.6903 54.8204C57.4017 54.1091 57.7573 53.131 57.7573 52.1529V25.1222C57.9352 24.8554 57.9352 24.7665 57.9352 24.5887ZM49.577 19.7872L54.7342 23.9663L49.577 28.9456V19.7872ZM28.148 3.60431C28.4148 3.42648 28.6815 3.24864 28.9483 3.24864C29.3039 3.24864 29.5707 3.33756 29.7485 3.60431L34.0165 7.07207H23.9689L28.148 3.60431ZM10.9871 10.9844C10.9871 10.2731 11.5206 9.73958 12.2319 9.73958H45.6646C46.376 9.73958 46.9095 10.362 46.9095 10.9844V31.4353L46.8206 31.5242L40.2407 37.9262H17.6558L11.076 31.5242L10.9871 31.4353V10.9844ZM8.40848 19.7872V28.9456L3.34022 23.9663L8.40848 19.7872ZM2.62888 51.6194V26.9005L15.2551 39.26L2.62888 51.6194ZM4.49614 53.3088L17.6558 40.5048H40.2407L53.4004 53.3088H4.49614ZM55.3566 51.6194L42.6415 39.1711L55.2677 26.8116V51.6194H55.3566ZM29.0372 35.3476C30.5488 35.3476 31.9715 35.0809 33.3941 34.5474C34.0165 34.2806 34.3722 33.4804 34.1055 32.858C33.8387 32.2355 33.0385 31.8799 32.416 32.1466C31.349 32.5912 30.1931 32.769 29.0372 32.769C27.3478 32.769 25.7473 32.3245 24.4135 31.5242C21.746 29.9237 20.0566 27.0784 20.0566 23.7884C20.0566 18.8091 24.0579 14.8078 29.0372 14.8078C34.0165 14.8078 38.0178 18.8091 38.0178 23.7884V24.4109C38.0178 25.4779 37.2175 26.367 36.0616 26.367C34.9946 26.367 34.1055 25.4779 34.1055 24.4109V23.7884C34.1055 20.9431 31.7936 18.6313 28.9483 18.6313C26.1029 18.6313 23.7911 20.9431 23.7911 23.7884C23.7911 26.6338 26.1029 28.9456 28.9483 28.9456C30.3709 28.9456 31.7047 28.3232 32.5939 27.434C33.3941 28.4121 34.639 28.9456 35.9727 28.9456C38.4624 28.9456 40.5075 26.9894 40.5075 24.4109V23.7884C40.5075 17.3864 35.2614 12.2292 28.9483 12.2292C22.6352 12.2292 17.3891 17.4753 17.3891 23.7884C17.3891 26.7227 18.545 29.4791 20.3233 31.5242C22.5463 33.925 25.5694 35.3476 29.0372 35.3476ZM29.0372 26.367C27.6145 26.367 26.4586 25.2111 26.4586 23.7884C26.4586 22.3658 27.6145 21.2098 29.0372 21.2098C30.4599 21.2098 31.6158 22.3658 31.6158 23.7884C31.5269 25.2111 30.371 26.367 29.0372 26.367Z`,
       fill: `#1A99FF`,
     }),
@@ -4699,46 +4699,46 @@ function ja(e) {
 }
 function Ma(e) {
   let { type: t, accountName: n, onUseCodeOverride: r } = e,
-    i = Y(),
-    a = (0, J.jsx)(wa, { type: `mobile`, onCodeHelp: e.onCodeHelp }),
+    i = X(),
+    a = (0, Y.jsx)(wa, { type: `mobile`, onCodeHelp: e.onCodeHelp }),
     o = i
-      ? (0, J.jsx)(`div`, {
+      ? (0, Y.jsx)(`div`, {
           style: { paddingBottom: `20px` },
-          children: (0, J.jsx)(Z, {
+          children: (0, Y.jsx)(Z, {
             align: `center`,
             onClick: r,
-            children: m.Localize(`#Login_EnterCodeInstead`),
+            children: T.Localize(`#Login_EnterCodeInstead`),
           }),
         })
-      : (0, J.jsx)(`div`, {
-          className: Fr,
-          children: (0, J.jsx)(Z, {
+      : (0, Y.jsx)(`div`, {
+          className: Pr,
+          children: (0, Y.jsx)(Z, {
             align: `center`,
             onClick: r,
-            children: m.Localize(`#Login_EnterCodeInstead`),
+            children: T.Localize(`#Login_EnterCodeInstead`),
           }),
         });
-  return (0, J.jsx)($, {
-    title: (0, J.jsx)(La, {}),
+  return (0, Y.jsx)($, {
+    title: (0, Y.jsx)(La, {}),
     compact: !0,
-    children: (0, J.jsxs)(Q, {
-      gap: D.IN_STEAMUI ? 24 : 40,
+    children: (0, Y.jsxs)(Q, {
+      gap: g.IN_STEAMUI ? 24 : 40,
       children: [
-        (0, J.jsx)(Oa, { type: t, accountName: n }),
-        (0, J.jsx)(ka, {}),
-        (0, J.jsxs)(`div`, { className: Pr, children: [o, a] }),
+        (0, Y.jsx)(Oa, { type: t, accountName: n }),
+        (0, Y.jsx)(ka, {}),
+        (0, Y.jsxs)(`div`, { className: Nr, children: [o, a] }),
       ],
     }),
   });
 }
 function Z(e) {
   let { children: t, align: n, inline: r } = e,
-    i = (0, q.default)(Sr, n === `center` && `p1pxbjr1kTM-`);
+    i = (0, J.default)(xr, n === `center` && `p1pxbjr1kTM-`);
   if (`href` in e) {
-    let n = D.IN_STEAMUI ? `steam://openurl_external/${e.href}` : e.href;
-    return (0, J.jsx)(`a`, { className: i, href: n, children: t });
+    let n = g.IN_STEAMUI ? `steam://openurl_external/${e.href}` : e.href;
+    return (0, Y.jsx)(`a`, { className: i, href: n, children: t });
   }
-  return (0, J.jsx)(r ? `span` : `div`, {
+  return (0, Y.jsx)(r ? `span` : `div`, {
     className: i,
     onClick: e.onClick,
     children: t,
@@ -4746,7 +4746,7 @@ function Z(e) {
 }
 function Na(e) {
   let { onSubmit: t, children: n, className: r } = e;
-  return (0, J.jsx)(`form`, {
+  return (0, Y.jsx)(`form`, {
     onSubmit: (e) => (e.preventDefault(), t(), !1),
     className: r,
     children: n,
@@ -4761,14 +4761,14 @@ function Q(e) {
       ariaLabelledBy: a,
       children: o,
     } = e,
-    s = (0, q.default)(
-      wr,
+    s = (0, J.default)(
+      Cr,
       t === `center` && `mQfJWqZo0U8-`,
       n === `center` && `h53Pyn--gk4-`,
       i,
     ),
     c = r ? { gap: typeof r == `number` ? `${r}px` : r } : void 0;
-  return (0, J.jsx)(`section`, {
+  return (0, Y.jsx)(`section`, {
     className: s,
     style: c,
     "aria-labelledby": a,
@@ -4777,7 +4777,7 @@ function Q(e) {
 }
 function Pa(e) {
   let { children: t, justifyContent: n, alignItems: r, className: i } = e;
-  return (0, J.jsx)(`div`, {
+  return (0, Y.jsx)(`div`, {
     style: {
       display: `flex`,
       flexDirection: `row`,
@@ -4790,11 +4790,11 @@ function Pa(e) {
 }
 function Fa(e) {
   let { onChange: t, backupCode: n = !1, ...r } = e;
-  return (0, J.jsx)(ui, {
-    length: Fn(n),
+  return (0, Y.jsx)(li, {
+    length: Pn(n),
     backupCode: n,
     onChange: (e) => {
-      ((e = e.map((e) => e.toUpperCase())), In(e.join(``).trim(), n) && t(e));
+      ((e = e.map((e) => e.toUpperCase())), Fn(e.join(``).trim(), n) && t(e));
     },
     autoFocus: !0,
     ...r,
@@ -4803,11 +4803,11 @@ function Fa(e) {
 }
 function Ia(e) {
   let { children: t, spacing: n = 0, align: r } = e;
-  return (0, J.jsx)(Q, {
+  return (0, Y.jsx)(Q, {
     alignItems: r,
-    children: W.Children.map(t, (e, t) =>
+    children: G.Children.map(t, (e, t) =>
       e
-        ? (0, J.jsx)(`div`, {
+        ? (0, Y.jsx)(`div`, {
             style: t > 0 ? { paddingTop: `${n}px` } : void 0,
             children: e,
           })
@@ -4817,95 +4817,95 @@ function Ia(e) {
 }
 function $(e) {
   let { title: t, titleId: n, children: r, compact: i } = e,
-    a = Y(),
-    o = (0, W.useId)();
-  return (0, J.jsxs)(Q, {
-    gap: D.IN_STEAMUI ? 0 : 32,
-    className: (0, q.default)(
-      Yn,
+    a = X(),
+    o = (0, G.useId)();
+  return (0, Y.jsxs)(Q, {
+    gap: g.IN_STEAMUI ? 0 : 32,
+    className: (0, J.default)(
+      Jn,
       a && `rvRWTXNBcK4-`,
       i && `L35Fcv9fbYo-`,
-      D.IN_STEAMUI && `IN_CLIENT`,
+      g.IN_STEAMUI && `IN_CLIENT`,
     ),
     ariaLabelledBy: n ?? o,
     children: [
       typeof t == `string`
-        ? (0, J.jsx)(`div`, { className: Gr, id: n ?? o, children: t })
+        ? (0, Y.jsx)(`div`, { className: Wr, id: n ?? o, children: t })
         : t,
-      (0, J.jsx)(`div`, { className: Kr, children: r }),
+      (0, Y.jsx)(`div`, { className: Gr, children: r }),
     ],
   });
 }
 function La(e) {
   let {
-    realm: t = D.EREALM,
-    launcherType: n = ee()?.LAUNCHER_TYPE,
-    className: r = qr,
+    realm: t = g.EREALM,
+    launcherType: n = d()?.LAUNCHER_TYPE,
+    className: r = Kr,
   } = e;
   return n === 8
-    ? (0, J.jsx)(`div`, { className: r })
-    : (0, J.jsxs)(`div`, {
-        className: Jr,
+    ? (0, Y.jsx)(`div`, { className: r })
+    : (0, Y.jsxs)(`div`, {
+        className: qr,
         children: [
-          (0, J.jsx)(Ra, { onBack: e.onBack }),
-          t === p.k_ESteamRealmChina
-            ? (0, J.jsx)(Ba, { className: r })
-            : (0, J.jsx)(za, { className: r }),
+          (0, Y.jsx)(Ra, { onBack: e.onBack }),
+          t === w.k_ESteamRealmChina
+            ? (0, Y.jsx)(Ba, { className: r })
+            : (0, Y.jsx)(za, { className: r }),
           ` `,
         ],
       });
 }
 function Ra(e) {
   return e.onBack
-    ? (0, J.jsx)(`button`, {
+    ? (0, Y.jsx)(`button`, {
         type: `button`,
-        className: Yr,
+        className: Jr,
         onClick: e.onBack,
-        "aria-label": m.Localize(`#Button_Back`),
-        children: (0, J.jsx)(fi, { className: Xr }),
+        "aria-label": T.Localize(`#Button_Back`),
+        children: (0, Y.jsx)(di, { className: Yr }),
       })
     : null;
 }
 function za(e) {
-  return (0, J.jsxs)(`svg`, {
+  return (0, Y.jsxs)(`svg`, {
     viewBox: `0 0 153 46`,
     fill: `none`,
     xmlns: `http://www.w3.org/2000/svg`,
     className: e.className,
     children: [
-      (0, J.jsx)(`path`, {
+      (0, Y.jsx)(`path`, {
         d: `M22.9891 0C10.8429 0 0.93833 9.30396 0 21.1548L12.3547 26.2486C13.3973 25.5209 14.6484 25.1051 16.0037 25.1051C16.108 25.1051 16.2644 25.1051 16.3687 25.1051L21.8944 17.2045C21.8944 17.1525 21.8944 17.1525 21.8944 17.1006C21.8944 12.3186 25.8041 8.42034 30.6 8.42034C35.3959 8.42034 39.3056 12.3186 39.3056 17.1006C39.3056 21.8825 35.3959 25.7808 30.6 25.7808C30.5479 25.7808 30.4436 25.7808 30.3915 25.7808L22.5721 31.3424C22.5721 31.4463 22.5721 31.5503 22.5721 31.6542C22.5721 35.2407 19.6528 38.1514 16.0559 38.1514C12.876 38.1514 10.2695 35.9164 9.64395 32.9017L0.781942 29.2633C3.5448 38.9311 12.4068 46 22.9891 46C35.7087 46 46.0303 35.7085 46.0303 23.026C46.0303 10.2915 35.7087 0 22.9891 0Z`,
         fill: `#E0E1E6`,
       }),
-      (0, J.jsx)(`path`, {
+      (0, Y.jsx)(`path`, {
         d: `M14.44 34.8766L11.625 33.7331C12.1463 34.7726 12.9804 35.6562 14.1272 36.124C16.6294 37.1636 19.4966 35.9681 20.5391 33.4732C21.0604 32.2777 21.0604 30.9263 20.5391 29.7308C20.0178 28.5353 19.0795 27.5997 17.8805 27.08C16.6816 26.5602 15.3783 26.6122 14.2836 27.028L17.2029 28.2235C19.0274 29.0031 19.9136 31.0822 19.1316 32.9014C18.4018 34.7726 16.2645 35.6562 14.44 34.8766Z`,
         fill: `#E0E1E6`,
       }),
-      (0, J.jsx)(`path`, {
+      (0, Y.jsx)(`path`, {
         d: `M36.3857 17.0488C36.3857 13.8782 33.7793 11.2793 30.5994 11.2793C27.4195 11.2793 24.813 13.8782 24.813 17.0488C24.813 20.2194 27.4195 22.8703 30.5994 22.8703C33.7793 22.8703 36.3857 20.2714 36.3857 17.0488ZM26.2205 17.0488C26.2205 14.6578 28.1493 12.6827 30.5994 12.6827C32.9973 12.6827 34.9782 14.6058 34.9782 17.0488C34.9782 19.4397 33.0495 21.3629 30.5994 21.3629C28.2014 21.4149 26.2205 19.4397 26.2205 17.0488Z`,
         fill: `#E0E1E6`,
       }),
-      (0, J.jsx)(`path`, {
+      (0, Y.jsx)(`path`, {
         d: `M70.6879 15.7489L69.1241 18.4517C67.9251 17.6201 66.3091 17.1003 64.9016 17.1003C63.2856 17.1003 62.2951 17.776 62.2951 18.9715C62.2951 20.4269 64.0675 20.7387 66.674 21.6743C69.489 22.6619 71.105 23.8574 71.105 26.4043C71.105 29.9387 68.3421 31.9139 64.3282 31.9139C62.3994 31.9139 60.0014 31.3941 58.229 30.3026L59.3759 27.2879C60.8355 28.0675 62.6079 28.5353 64.1718 28.5353C66.3091 28.5353 67.2995 27.7557 67.2995 26.6122C67.2995 25.3127 65.7878 24.8969 63.2856 24.0653C60.4706 23.1297 58.5418 21.8822 58.5418 19.0235C58.5418 15.8009 61.1483 13.9297 64.8494 13.9297C67.4038 14.0336 69.489 14.8653 70.6879 15.7489Z`,
         fill: `#E0E1E6`,
       }),
-      (0, J.jsx)(`path`, {
+      (0, Y.jsx)(`path`, {
         d: `M82.7305 17.4643V31.6542H79.0815V17.4643H73.8164V14.3457H87.9956V17.4643H82.7305Z`,
         fill: `#E0E1E6`,
       }),
-      (0, J.jsx)(`path`, {
+      (0, Y.jsx)(`path`, {
         d: `M95.6574 17.4124V21.3107H102.643V24.4293H95.6574V28.4836H103.737V31.6022H92.0083V14.3457H103.737V17.4643H95.6574V17.4124Z`,
         fill: `#E0E1E6`,
       }),
-      (0, J.jsx)(`path`, {
+      (0, Y.jsx)(`path`, {
         d: `M111.87 28.2756L110.723 31.6542H106.917L113.434 14.3457H117.083L123.755 31.6542H119.793L118.594 28.2756H111.87ZM115.258 18.4519L112.912 25.3649H117.708L115.258 18.4519Z`,
         fill: `#E0E1E6`,
       }),
-      (0, J.jsx)(`path`, {
+      (0, Y.jsx)(`path`, {
         d: `M142.47 21.0508L137.726 31.1864H135.693L131.001 21.1547V31.7062H127.509V14.3457H131.001L136.84 26.8723L142.47 14.3457H145.963V31.6542H142.47V21.0508Z`,
         fill: `#E0E1E6`,
       }),
-      (0, J.jsx)(`path`, {
+      (0, Y.jsx)(`path`, {
         d: `M153 16.5288C153 18.0361 151.905 18.9197 150.602 18.9197C149.299 18.9197 148.204 17.9841 148.204 16.5288C148.204 15.0214 149.351 14.1378 150.602 14.1378C151.853 14.0858 153 15.0214 153 16.5288ZM148.569 16.5288C148.569 17.7762 149.455 18.5559 150.55 18.5559C151.645 18.5559 152.531 17.7762 152.531 16.5288C152.531 15.2813 151.645 14.5016 150.55 14.5016C149.455 14.5016 148.569 15.2813 148.569 16.5288ZM150.602 15.2813C151.228 15.2813 151.436 15.5932 151.436 15.957C151.436 16.2689 151.228 16.4768 151.019 16.6327L151.593 17.6723H151.123L150.654 16.7367H150.133V17.6723H149.768V15.2813H150.602ZM150.185 16.3728H150.602C150.863 16.3728 151.019 16.2169 151.019 16.009C151.019 15.8011 150.915 15.6451 150.602 15.6451H150.185V16.3728Z`,
         fill: `#E0E1E6`,
       }),
@@ -4913,67 +4913,67 @@ function za(e) {
   });
 }
 function Ba(e) {
-  return (0, J.jsxs)(`svg`, {
+  return (0, Y.jsxs)(`svg`, {
     viewBox: `0 0 232.73 46.07`,
     xmlns: `http://www.w3.org/2000/svg`,
     className: e.className,
     fill: `#E0E1E6`,
     children: [
-      (0, J.jsxs)(`g`, {
+      (0, Y.jsxs)(`g`, {
         stroke: `null`,
         id: `svg_2`,
         children: [
-          (0, J.jsx)(`path`, {
+          (0, Y.jsx)(`path`, {
             stroke: `null`,
             id: `svg_3`,
             d: `m21.73862,4.25158c-10.07896,0 -18.33997,7.77507 -19.12529,17.65445l10.28722,4.25199c0.87209,-0.59441 1.92641,-0.94585 3.05883,-0.94585c0.09979,0 0.20392,0.00434 0.30371,0.00868l4.57306,-6.62964c0,-0.03037 0,-0.06074 0,-0.09545c0,-3.99167 3.2454,-7.23707 7.23707,-7.23707c3.99167,0 7.23707,3.2454 7.23707,7.23707c0,3.99167 -3.2454,7.23707 -7.23707,7.23707c-0.0564,0 -0.10847,0 -0.16487,-0.00434l-6.52551,4.65984c0.00434,0.08678 0.00868,0.16921 0.00868,0.25599c0,2.99809 -2.43839,5.43214 -5.43214,5.43214c-2.62929,0 -4.82905,-1.87869 -5.32801,-4.36046l-7.35855,-3.04148c2.27785,8.05709 9.67979,13.96216 18.4658,13.96216c10.59961,0 19.19471,-8.5951 19.19471,-19.19471c0,-10.59527 -8.5951,-19.19037 -19.19471,-19.19037`,
           }),
-          (0, J.jsx)(`path`, {
+          (0, Y.jsx)(`path`, {
             stroke: `null`,
             id: `svg_4`,
             d: `m14.64039,33.37339l-2.35595,-0.97622c0.41652,0.86775 1.1411,1.59667 2.09996,2.00017c2.07393,0.86341 4.46459,-0.12149 5.33235,-2.19542c0.41652,-1.00226 0.42086,-2.11298 0.00434,-3.11957c-0.41652,-1.00659 -1.1975,-1.79191 -2.19976,-2.21277c-0.99792,-0.41652 -2.06525,-0.39917 -3.00677,-0.04773l2.43405,1.00659c1.53159,0.6378 2.25182,2.395 1.61836,3.92659c-0.6378,1.53592 -2.395,2.25616 -3.92659,1.61836`,
           }),
-          (0, J.jsx)(`path`, {
+          (0, Y.jsx)(`path`, {
             stroke: `null`,
             id: `svg_5`,
             d: `m32.89793,18.49576c0,-2.65966 -2.16505,-4.82471 -4.82471,-4.82471c-2.65966,0 -4.82471,2.16505 -4.82471,4.82471c0,2.65966 2.16505,4.82037 4.82471,4.82037c2.65966,0.00434 4.82471,-2.16071 4.82471,-4.82037m-8.4389,-0.00434c0,-2.00017 1.6227,-3.62287 3.62287,-3.62287c2.00017,0 3.62287,1.6227 3.62287,3.62287c0,2.00017 -1.6227,3.62287 -3.62287,3.62287c-2.00017,0 -3.62287,-1.6227 -3.62287,-3.62287`,
           }),
         ],
       }),
-      (0, J.jsx)(`path`, {
+      (0, Y.jsx)(`path`, {
         stroke: `null`,
         id: `svg_6`,
         d: `m46.71333,8.08293c0,2.23529 -1.67014,3.62707 -3.5849,3.62707c-1.91476,0 -3.60177,-1.39178 -3.60177,-3.62707c0,-2.23529 1.68701,-3.6102 3.60177,-3.6102c1.91476,-0.00844 3.5849,1.37491 3.5849,3.6102m-6.64682,0c0,1.90632 1.39178,3.1041 3.05349,3.1041c1.66171,0 3.04505,-1.19778 3.04505,-3.1041c0,-1.91476 -1.38335,-3.09566 -3.04505,-3.09566c-1.65327,0 -3.05349,1.18934 -3.05349,3.09566m3.09566,-1.84728c0.95316,0 1.23152,0.49767 1.23152,1.01221c0,0.48923 -0.29523,0.8182 -0.64106,0.9869l0.83507,1.57736l-0.63263,0l-0.71698,-1.40865l-0.76759,0l0,1.40865l-0.52297,0l0,-3.56803l1.21465,0l0,-0.00844zm-0.69167,1.67858l0.65793,0c0.43019,0 0.70011,-0.27836 0.70011,-0.61576c0,-0.3374 -0.17714,-0.56515 -0.69167,-0.56515l-0.66637,0l0,1.18091z`,
       }),
-      (0, J.jsxs)(`g`, {
+      (0, Y.jsxs)(`g`, {
         id: `svg_7`,
         children: [
-          (0, J.jsx)(`path`, {
+          (0, Y.jsx)(`path`, {
             id: `svg_8`,
             d: `m77.46999,20.31667c-2.27,6.12 -7.24,10.13 -13.11,12.2c-0.54,-1.12 -1.7,-2.9 -2.65,-3.76c3.6,-1.03 6.95,-3.06 9.14,-5.63l-7.24,0l0,-3.89l10.05,0l0.79,-0.12l3.02,1.2zm-15.02,20.43c1.7,-1.57 3.39,-4.01 4.47,-6l4.22,2.11c-1.2,2.03 -2.73,4.55 -4.34,6.29l-4.35,-2.4zm8.57,-29.9l-8.23,0l0,-4.26l8.23,0l0,-2.28l5.01,0l0,2.28l10.42,0l0,-2.28l5.01,0l0,2.28l8.15,0l0,4.26l-8.15,0l0,2.15l-5.01,0l0,-2.15l-10.42,0l0,2.15l-5.01,0l0,-2.15zm-2.57,19.85l24.53,0l0,4.1l-24.53,0l0,-4.1zm28.71,-9.8c-1.86,1.45 -3.85,2.81 -5.59,3.81c2.52,1.24 5.46,2.19 8.48,2.77c-1.03,0.95 -2.4,2.9 -3.1,4.14c-5.29,-1.41 -10.05,-4.14 -13.44,-7.82l0,1.99c0,2.03 -0.33,2.94 -1.78,3.52c-1.32,0.54 -3.14,0.58 -5.46,0.58c-0.25,-1.2 -0.87,-2.69 -1.41,-3.76c1.37,0.08 2.85,0.08 3.27,0.08c0.46,-0.04 0.62,-0.12 0.62,-0.58l0,-5.83c1.41,-0.62 2.85,-1.45 4.26,-2.32l-14.23,0l0,-3.72l19.28,0l0.99,-0.25l2.98,2.52c-1.9,1.49 -4.18,3.06 -6.58,4.38c0.7,0.79 1.57,1.53 2.52,2.23c1.78,-1.28 3.97,-3.06 5.25,-4.38l3.94,2.64zm-19.11,14.89c0.7,1.99 1.24,4.63 1.28,6.29l-4.88,0.75c0.04,-1.66 -0.37,-4.34 -0.95,-6.41l4.55,-0.63zm8.65,-0.54c1.16,1.86 2.27,4.3 2.61,6l-4.51,1.41c-0.29,-1.65 -1.28,-4.22 -2.36,-6.12l4.26,-1.29zm8.39,-0.54c1.86,1.82 4.05,4.38 5.09,6.21l-4.43,2.07c-0.91,-1.78 -2.98,-4.47 -4.8,-6.37l4.14,-1.91z`,
           }),
-          (0, J.jsx)(`path`, {
+          (0, Y.jsx)(`path`, {
             id: `svg_9`,
             d: `m110.14999,23.78667c-1.57,-1.12 -4.84,-2.9 -7.16,-4.09l2.61,-3.64c2.23,0.91 5.58,2.56 7.32,3.64l-2.77,4.09zm-5.79,15.14c2.03,-3.06 4.92,-8.07 7.16,-12.74l3.72,3.19c-1.94,4.22 -4.34,8.81 -6.58,12.74l-4.3,-3.19zm8.02,-26.02c-1.49,-1.28 -4.67,-3.14 -6.95,-4.38l2.73,-3.56c2.23,1.03 5.46,2.73 7.07,3.93l-2.85,4.01zm7.62,2.15c-0.91,1.32 -1.86,2.48 -2.81,3.52c-0.91,-0.87 -2.85,-2.36 -3.93,-3.02c2.98,-2.69 5.63,-6.99 7.07,-11.34l4.72,1.28c-0.41,0.99 -0.83,2.03 -1.32,3.06l18.08,0l0,4.22l-20.31,0c-0.46,0.74 -0.91,1.45 -1.41,2.15l17.95,0l0,3.97l-18.04,0l0,-3.84zm17.33,6.17c-0.08,10.05 -0.04,17.13 1.41,17.13c0.5,0 0.66,-2.23 0.7,-5.29c0.83,1.08 1.99,2.32 2.9,3.06c-0.33,4.67 -1.12,6.83 -3.97,6.87c-4.96,-0.04 -5.63,-6.87 -5.79,-17.5l-16.59,0l0,-4.3l19.28,0l0,0.04l2.06,0l0,-0.01z`,
           }),
-          (0, J.jsx)(`path`, {
+          (0, Y.jsx)(`path`, {
             id: `svg_10`,
             d: `m182.70999,29.24667l-16.26,0l0,13.65l-5.13,0l0,-13.65l-16.09,0l0,-5.01l16.09,0l0,-12.53l-13.94,0l0,-4.88l32.93,0l0,4.88l-13.86,0l0,12.53l16.26,0l0,5.01zm-28.3,-16.21c1.37,2.65 2.85,6.12 3.31,8.44l-4.8,1.49c-0.41,-2.19 -1.7,-5.83 -3.02,-8.6l4.51,-1.33zm15.35,8.6c1.32,-2.4 2.81,-6.04 3.6,-8.73l5.25,1.32c-1.49,3.19 -3.19,6.54 -4.55,8.65l-4.3,-1.24z`,
           }),
-          (0, J.jsx)(`path`, {
+          (0, Y.jsx)(`path`, {
             id: `svg_11`,
             d: `m212.48999,8.06667c3.81,3.56 8.73,8.65 10.88,12.12l-4.18,3.02c-0.54,-0.91 -1.28,-1.99 -2.15,-3.14c-21.97,1.08 -24.9,1.16 -27.09,1.9c-0.25,-0.99 -1.03,-3.43 -1.61,-4.72c1.08,-0.29 2.07,-1.08 3.43,-2.4c1.45,-1.28 5.96,-6.29 8.77,-11.25l4.96,2.11c-2.61,3.85 -5.87,7.53 -9.02,10.55l16.96,-0.54c-1.61,-1.82 -3.27,-3.56 -4.8,-5.09l3.85,-2.56zm-21.18,16.63l27.88,0l0,18.12l-5.29,0l0,-2.07l-17.54,0l0,2.11l-5.05,0l0,-18.16zm5.04,4.72l0,6.62l17.54,0l0,-6.62l-17.54,0z`,
           }),
         ],
       }),
-      (0, J.jsxs)(`g`, {
+      (0, Y.jsxs)(`g`, {
         id: `svg_12`,
         children: [
-          (0, J.jsx)(`path`, {
+          (0, Y.jsx)(`path`, {
             id: `svg_13`,
             d: `m224.05999,2.64667l-1.2,0l0,-0.43l2.92,0l0,0.43l-1.21,0l0,3.52l-0.52,0l0,-3.52l0.01,0z`,
           }),
-          (0, J.jsx)(`path`, {
+          (0, Y.jsx)(`path`, {
             id: `svg_14`,
             d: `m229.54999,4.42667c-0.03,-0.55 -0.06,-1.21 -0.06,-1.71l-0.02,0c-0.13,0.46 -0.3,0.96 -0.5,1.5l-0.7,1.92l-0.39,0l-0.64,-1.88c-0.19,-0.56 -0.35,-1.07 -0.46,-1.54l-0.01,0c-0.01,0.49 -0.04,1.15 -0.08,1.75l-0.11,1.69l-0.49,0l0.28,-3.95l0.65,0l0.67,1.91c0.16,0.49 0.3,0.92 0.4,1.33l0.02,0c0.1,-0.4 0.24,-0.83 0.42,-1.33l0.7,-1.91l0.65,0l0.25,3.95l-0.5,0l-0.08,-1.73z`,
           }),
@@ -4983,46 +4983,46 @@ function Ba(e) {
   });
 }
 function Va() {
-  return (0, J.jsx)(Q, {
+  return (0, Y.jsx)(Q, {
     alignItems: `center`,
     justifyContent: `center`,
-    children: (0, J.jsx)(c, {}),
+    children: (0, Y.jsx)(c, {}),
   });
 }
 function Ha(e) {
-  let t = (0, W.useRef)(e);
+  let t = (0, G.useRef)(e);
   ((t.current = e),
-    (0, W.useEffect)(() => {
+    (0, G.useEffect)(() => {
       new URLSearchParams(location.search).get(`need_password`) ||
         (t.current &&
           Ua(t.current).catch((e) => {
-            hn(`PerformRefresh exception`, e);
+            mn(`PerformRefresh exception`, e);
           }));
     }, [t]));
 }
 async function Ua(e) {
   let t = new FormData();
   t.append(`redir`, e);
-  let n = `${D.LOGIN_BASE_URL}jwt/ajaxrefresh`,
-    r = await V.default.post(n, t, { timeout: 1e4, withCredentials: !0 });
+  let n = `${g.LOGIN_BASE_URL}jwt/ajaxrefresh`,
+    r = await H.default.post(n, t, { timeout: 1e4, withCredentials: !0 });
   if (r.status !== 200 || !r?.data?.success) return !1;
   let { success: i, login_url: a, error: o, ...s } = r.data,
     c = new FormData();
   Object.entries(s).forEach(([e, t]) => c.append(e, t));
-  let l = await V.default.post(a, c),
+  let l = await H.default.post(a, c),
     u = l.status === 200 && l.data.result === 1;
   return (u && window.location.assign(e), u);
 }
 function Wa() {
-  let e = (0, W.useRef)(!0);
+  let e = (0, G.useRef)(!0);
   return (
-    (0, W.useEffect)(
+    (0, G.useEffect)(
       () => () => {
         e.current = !1;
       },
       [e],
     ),
-    (0, W.useCallback)(() => e.current, [e])
+    (0, G.useCallback)(() => e.current, [e])
   );
 }
-export { bn as i, Ui as n, na as r, Wi as t };
+export { yn as i, Hi as n, ta as r, Ui as t };

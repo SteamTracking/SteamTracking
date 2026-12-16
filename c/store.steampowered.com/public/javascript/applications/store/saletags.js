@@ -30,7 +30,6 @@ import { _, _, _ } from "./chunk~2f085f1384.js";
 import { _ } from "./chunk~92931c6310.js";
 import { _, _ } from "./chunk~af36c62e9f.js";
 import { _ } from "./chunk~eefd71512b.js";
-import { _ } from "./chunk~e867464c75.js";
 import { _ } from "./chunk~521597d5f9.js";
 import { _ } from "./chunk~593a6b8ddc.js";
 import { _, _, _ } from "./chunk~2f8c67b4de.js";
@@ -38,6 +37,7 @@ import { _ } from "./chunk~0278ae6236.js";
 import { _, _ } from "./chunk~90b9831ad2.js";
 import { _, _ } from "./chunk~f162f235ea.js";
 import {
+  _,
   _,
   _,
   _,
@@ -28356,7 +28356,8 @@ var _ = _((_) => {
     _ = _ !== void 0,
     { data: _ } = _(_ ? void 0 : _(_)),
     _ = (_ ? _ : _) ?? void 0,
-    _ = _.link || _(_) || _(_);
+    _ = _.link || _(_) || _(_),
+    _ = _ && _(_, _.STORE_BASE_URL);
   if (
     (_.useEffect(() => {
       _?.(_);
@@ -30809,6 +30810,15 @@ function _(_, _, _) {
     nCreatorClanAccountId: _ ? _.clanSteamID.GetAccountID() : void 0,
   };
 }
+function _(_) {
+  return !!(_.nSaleTagID || _.strContentHubType || _.nCreatorClanAccountId);
+}
+function _(_, _) {
+  return {
+    ..._(_, !1, _ && !_.BUsesContentHubForItemSource()),
+    strOptInName: void 0,
+  };
+}
 var _ = 4;
 function _(_) {
   return _.smart_section_personalized_carousel_min_items ?? _;
@@ -32057,6 +32067,53 @@ function _(_, _) {
     [_] = _(_);
   return _(_, _, _, _);
 }
+function _(_, _, _, _, _, _, _) {
+  let _ = {
+    storePageFilter: _(_, _),
+    rgStoreFilterJSON: [_(_), _ && JSON.stringify(_)].filter((_) => !!_),
+    nCount: _,
+    bPrioritizeDiscounts: !!_.prioritize_discounts,
+  };
+  return {
+    request: _,
+    queryKey: [
+      `SaleTech`,
+      `TagRecommender`,
+      _,
+      _.country,
+      _.language,
+      JSON.stringify(_),
+    ],
+  };
+}
+function _(_, _, _, _, _, _, _) {
+  let { request: _, queryKey: _ } = _(_, _, _, _, _, _, _);
+  return {
+    queryKey: _,
+    queryFn: () => _(_, _, _(_), _ && JSON.stringify(_)),
+  };
+}
+async function _(_, _, _, _) {
+  if (!_ || !_(_.storePageFilter)) return [];
+  let _ = new URLSearchParams({
+    storepagefilter: JSON.stringify(_.storePageFilter),
+    count: String(_.nCount),
+  });
+  (_.bPrioritizeDiscounts && _.set(`bPrioritizeDiscounts`, `1`),
+    _ && _.set(`strSectionFilter`, _),
+    _ && _.set(`tabfilter`, _));
+  let _ = `${_.STORE_BASE_URL}saleaction/ajaxgetsaletagsrecommendation?${_.toString()}`,
+    _ = await fetch(_, {
+      credentials: `include`,
+    });
+  if (!_._) throw Error(`${_} answered ${_.status}`);
+  let _ = await _.json();
+  if (_?.success !== 1) throw Error(`${_} answered EResult ${_?.success}`);
+  return (_.tag_recommender ?? []).map((_) => ({
+    _: _,
+    type: `game`,
+  }));
+}
 var _ = {
     popularity: {
       eType: `game`,
@@ -32095,6 +32152,7 @@ var _ = {
       bDropsOwned: !1,
     },
   },
+  _ = [],
   _ = 24,
   _ = 100,
   _ = 500;
@@ -32159,14 +32217,15 @@ function _(_, _, _, _, _) {
 function _(_, _) {
   let _ = _(_, _);
   return (
-    _.section_type === `items` &&
+    (_.section_type === `items` || _.section_type === `trailercarousel`) &&
     (_ === `manual` || _ === `wishlist` || _ === `interactive_recommender`)
   );
 }
 function _(_, _) {
   if (_(_)) return `manual`;
   if (_(_)) return `creator_list`;
-  if (_.section_type !== `items`) return;
+  if (_.section_type !== `items` && _.section_type !== `trailercarousel`)
+    return;
   let _ = _(_);
   if (_.enable_faceted_browsing) return _ === void 0 ? `faceted` : void 0;
   if (_ === void 0) return `manual`;
@@ -32188,6 +32247,7 @@ function _(_, _) {
   if (_ === `top_n`) return `top_n`;
   if (_ === `all_discounted`) return `all_discounted`;
   if (_ === `topwishlisted`) return `topwishlisted`;
+  if (_ === `tag_recommender`) return `tag_recommender`;
   if (_(_) && _(_, _, _) !== void 0 && _(_) === void 0) return `game_list`;
   if (_ === `personalized_carousel`) return `personalized_carousel`;
   if (_ === `discount_reason`) return `discount_reason`;
@@ -32199,10 +32259,12 @@ function _(_, _, _) {
   );
 }
 function _(_, _, _) {
-  return _(_, _, _).flatMap((_) => {
+  let _ = [];
+  for (let _ of _(_, _, _)) {
     let _ = _(_);
-    return _ ? [_] : [];
-  });
+    _ && _.push(_);
+  }
+  return _;
 }
 function _(_, _, _, _, _) {
   let _ = _(_),
@@ -32245,6 +32307,8 @@ function _(_, _, _, _, _) {
         ?.map(_)
         .filter((_) => !!_)
         .slice(0, _);
+    case `tag_recommender`:
+      return _.tagRecommenderCapsules?.slice(0, _);
     case `game_list`:
       return _.gameListCapsules?.slice(0, _);
     case `personalized_carousel`: {
@@ -32385,8 +32449,14 @@ function _(_, _, _) {
     }),
     _ = _(_, _),
     _ = _ === `game_list`,
-    _ = _(_, _ && (_ || _)),
+    _ = _ === `tag_recommender`,
+    _ = _(_, _ && (_ || _ || _)),
     _ = _ && _ === !0,
+    { data: _ } = _({
+      ..._(_, _.accountid, _, _, _(_), _, _ === !0),
+      enabled: _ && _ && _ !== void 0,
+    }),
+    _ = _ ?? _,
     { data: _, isPending: _ } = _({
       ..._(_, _.accountid, _.country_code),
       enabled: _ && _,
@@ -32425,6 +32495,7 @@ function _(_, _, _) {
         ownedSoundtracksOnSaleAppIDs: _,
         discountedItems: _,
         topWishlistedItems: _,
+        tagRecommenderCapsules: _,
         gameListCapsules: _,
         personalizedCarousels: _,
         recommendedDiscounts: _,
@@ -32433,7 +32504,7 @@ function _(_, _, _) {
         tabStoreFilter: _,
         creatorHomeLockedAppIDs: _,
       }),
-      [_, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _],
+      [_, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _],
     ),
     _ = !!_ && _(_),
     _ = (0, _.useMemo)(() => (_ ? _(_, _, _, 1 / 0) : void 0), [_, _, _, _]),

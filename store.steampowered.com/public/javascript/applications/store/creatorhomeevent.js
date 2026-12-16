@@ -3,21 +3,21 @@
 
 import { o as e } from "./chunk~f025431ab0.js";
 import { It as t, dt as n } from "./chunk~01cfc309bf.js";
-import { X as r } from "./chunk~3135e25ddf.js";
+import { Y as r } from "./chunk~3135e25ddf.js";
 import { o as i } from "./chunk~af36c62e9f.js";
 import { t as a } from "./chunk~eefd71512b.js";
 import { t as o } from "./chunk~0111fcd096.js";
 import { v as s } from "./chunk~3720b337f3.js";
 import { n as c } from "./chunk~379edc388d.js";
 import { i as l } from "./chunk~fc8a9e4879.js";
-import { AS as u, vx as d } from "./main.js";
+import { Lx as u, YS as d } from "./main.js";
 import f from "./chunk~658231aff7.js";
 var p = e(t()),
   m = n();
 function h(e) {
   let { clanAccountID: t, gidEvent: n, bPreview: r } = e,
     { eventModel: s, bLoading: h } = l(t, n, !!r),
-    _ = u(d.LANGUAGE),
+    _ = d(u.LANGUAGE),
     [v] = i(`livepreview`);
   return (
     v && (s = c(t, 36, `creatorhome_fake`, o())),

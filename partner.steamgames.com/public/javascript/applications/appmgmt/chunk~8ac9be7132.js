@@ -10,8 +10,8 @@ import {
   j as a,
   vt as o,
 } from "./chunk~de7f2df91c.js";
-import { r as s } from "./chunk~25a6634263.js";
-import { on as c } from "./chunk~1fa4b8f2ff.js";
+import { on as s } from "./chunk~1fa4b8f2ff.js";
+import { t as c } from "./chunk~bd90a5fce7.js";
 import { t as l } from "./chunk~f4e4ed5c17.js";
 import { t as u } from "./chunk~c55709d290.js";
 import { t as d } from "./chunk~eefd71512b.js";
@@ -50,7 +50,7 @@ function j() {
 }
 function M(e) {
   let [t, n, r, i] = j(),
-    [o, c] = O.useMemo(() => {
+    [o, s] = O.useMemo(() => {
       if (!t) return [void 0, !1];
       let e = [...t];
       return (
@@ -58,7 +58,7 @@ function M(e) {
         [e, e.length > 0 && !!e.find((e) => e.data.status == 0)]
       );
     }, [t]);
-  return (0, A.jsx)(s, {
+  return (0, A.jsx)(c, {
     children: (0, A.jsx)(`div`, {
       className: v,
       children: (0, A.jsxs)(`div`, {
@@ -74,12 +74,12 @@ function M(e) {
                   (0, A.jsx)(`div`, { className: S, children: n }),
                 ],
               }),
-              !c &&
+              !s &&
                 (0, A.jsx)(`div`, {
                   className: `U-DQ8MEfWkw-`,
                   children: `This identity verification requirement is closed`,
                 }),
-              c &&
+              s &&
                 o.length > 0 &&
                 o.map((e, t) =>
                   (0, A.jsx)(
@@ -178,7 +178,7 @@ function P(e) {
 function F(e) {
   let { requirement: t } = e,
     [i, a] = (0, O.useState)(``),
-    [o, s] = (0, O.useState)(!1),
+    [o, c] = (0, O.useState)(!1),
     l = (0, O.useCallback)(async () => {
       a(``);
       let { partnerid: e, gid: i } = t.deadline?.data ?? {};
@@ -187,10 +187,10 @@ function F(e) {
         return;
       }
       let o = `${n.PARTNER_BASE_URL}kycrequirement/ajaxstartkycworkflow/${e}/${i}`,
-        c = new FormData();
-      (c.append(`sessionid`, r()), s(!0));
+        s = new FormData();
+      (s.append(`sessionid`, r()), c(!0));
       try {
-        let e = await k.default.post(o, c, { withCredentials: !0 });
+        let e = await k.default.post(o, s, { withCredentials: !0 });
         e?.status == 200 && e.data?.success == 1 && e.data.url
           ? window.open(e.data.url, `_blank`) ||
             a(
@@ -200,12 +200,12 @@ function F(e) {
       } catch (e) {
         a(`An error occurred. ` + u(e)?.strErrorMsg);
       }
-      s(!1);
+      c(!1);
     }, [t]);
   return (0, A.jsxs)(A.Fragment, {
     children: [
       !!i && (0, A.jsx)(`div`, { className: `l2vAMaOL2lg-`, children: i }),
-      (0, A.jsx)(c, {
+      (0, A.jsx)(s, {
         disabled: o,
         onClick: l,
         className: D,

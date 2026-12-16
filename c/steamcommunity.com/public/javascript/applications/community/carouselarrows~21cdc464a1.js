@@ -33,6 +33,8 @@ import {
   _,
   _,
   _,
+  _,
+  _,
 } from "./chunk~3f4314f3b4.js";
 import { _ } from "./chunk~eefd71512b.js";
 import { _, _, _ } from "./chunk~437071091c.js";
@@ -78,7 +80,6 @@ import { _, _, _, _, _, _, _, _ } from "./chunk~95ecbf576c.js";
 import { _ } from "./chunk~395a1fb77b.js";
 import { _ } from "./chunk~4e18b7e430.js";
 import {
-  _,
   _,
   _,
   _,
@@ -473,62 +474,6 @@ function _(_) {
           children: _.children,
         })
     : null;
-}
-var _ = _.createContext(!1),
-  _ = `100% 0px 100% 0px`,
-  _ = `SaleSection_`;
-(0, _.createContext)(!1);
-function _() {
-  return window.innerWidth ?? 1920;
-}
-function _() {
-  return _() >= 940;
-}
-function _() {
-  _();
-  let [_, _] = (0, _.useState)(() => _());
-  return (
-    (0, _.useEffect)(() => {
-      let _ = () => {
-        _(_());
-      };
-      return (
-        _(),
-        window.addEventListener(`resize`, _),
-        () => window.removeEventListener(`resize`, _)
-      );
-    }, []),
-    _
-  );
-}
-function _(_ = 940) {
-  return _() >= _;
-}
-function _(_) {
-  let _ = _(),
-    _ = _ >= ((0, _.useContext)(_) ? 911 : 940),
-    _ = _(_);
-  return _
-    ? {
-        nMaxCapsulesPerRow: _.nMaxItemsPerRow,
-        bScreenIsWide: _,
-      }
-    : {
-        nMaxCapsulesPerRow: Math.min(
-          Math.max(Math.floor(_ / _.nItemMinimumWidth), 1),
-          _.nMaxItemsPerRow,
-        ),
-        bScreenIsWide: _,
-      };
-}
-function _(_) {
-  let _ = _(_);
-  return _()
-    ? _.nMaxItemsPerRow
-    : Math.min(
-        Math.max(Math.floor(window.innerWidth / _.nItemMinimumWidth), 1),
-        _.nMaxItemsPerRow,
-      );
 }
 function _(_) {
   return (0, _.jsxs)(`a`, {
@@ -8210,6 +8155,7 @@ var _ = {
   _ = `KLUTL0g4Wbo-`,
   _ = `glnkf1Fqlvc-`,
   _ = `loez15u80yI-`,
+  _ = `_9ba2ib7ZRIQ-`,
   _ = `bTrailerCarouselAutoAdvance`,
   _,
   _ = new Set();
@@ -8234,7 +8180,7 @@ function _(_) {
   return (0, _.jsx)(`div`, {
     className: _(_, _.bPhoneOnly && `fvIP8xIxKbo-`),
     children: (0, _.jsx)(_, {
-      className: _,
+      className: _(_, _),
       controlled: !0,
       checked: _,
       label: _(`#SaleTrailerCarousel_AutoAdvanceEnabled`),
@@ -9600,22 +9546,6 @@ function _(_, _) {
     }, [_, _]),
     _
   );
-}
-var _ = 1778623200;
-function _(_, _) {
-  let _ = !1;
-  return (
-    _ && _.GetEventType() == 36
-      ? (_ = !0)
-      : _ && _ && _.is_creator_home && (_ = _(_, _)),
-    _
-  );
-}
-function _(_, _) {
-  return !!_ && !!_.is_creator_home && (_.createTime ?? 0) > _;
-}
-function _(_) {
-  return _(_, _(_.clanSteamID.GetAccountID()).data);
 }
 function _(_) {
   let { arrowFill: _, arrowStyle: _, direction: _ } = _;

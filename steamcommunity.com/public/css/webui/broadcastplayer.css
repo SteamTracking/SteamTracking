@@ -96,6 +96,52 @@ a._8j-XyEfRwfE- {
   );
   --basebuttons-grey-label-shadow: 2px 2px 15px #00000080;
 }
+.oliNocjo3ok- .DialogContentFullSize .DialogContent_InnerWidth {
+  overflow: hidden;
+}
+.x3qY8Eev7UU- {
+  width: fit-content;
+  height: fit-content;
+}
+.PopupFullWindow .x3qY8Eev7UU- {
+  width: calc(100vw - 48px);
+}
+._3lYhLNSBOpE- {
+  width: auto;
+  max-width: 80vw;
+  height: auto;
+  max-height: 90vh;
+}
+.tyYNnQMYYyw- {
+  top: 20px;
+  display: flex;
+  position: absolute;
+  inset-inline-end: 20px;
+}
+.-WD8g17w7iA- {
+  box-sizing: content-box;
+  background-color: #fff6;
+  border: 0;
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  margin: 8px;
+  padding: 6px;
+}
+.-WD8g17w7iA-:hover {
+  cursor: pointer;
+  background-color: #fff9;
+}
+.-WD8g17w7iA-.apJ9YvEIT9k- {
+  opacity: 0.5;
+  pointer-events: none;
+}
+@media (pointer: coarse) {
+  .-WD8g17w7iA- {
+    margin: 4px;
+    padding: 10px;
+  }
+}
 .xq-I5249Blg- {
   flex-direction: column;
   justify-content: center;

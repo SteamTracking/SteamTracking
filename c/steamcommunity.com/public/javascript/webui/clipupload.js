@@ -47,7 +47,7 @@ function _(_) {
     [_, _] = _.useState();
   return _
     ? (0, _.jsxs)(`div`, {
-        className: _,
+        className: `${_} chatEntryChild`,
         children: [
           (0, _.jsx)(_, {
             clipID: _.clip_id,

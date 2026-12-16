@@ -61,8 +61,6 @@ import {
   _,
   _,
   _,
-  _,
-  _,
 } from "./chunk~25a6634263.js";
 import { _ } from "./chunk~68b7e78d68.js";
 import { _, _, _, _, _, _, _ } from "./chunk~b4171a8747.js";
@@ -129,85 +127,10 @@ import {
   _,
   _,
   _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
 } from "./chunk~1fa4b8f2ff.js";
 import { _, _, _, _, _, _, _, _, _, _, _, _ } from "./chunk~0a99e05c44.js";
-import {
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-} from "./chunk~6b8ddcaac8.js";
-import {
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-} from "./chunk~44f252525d.js";
+import { _, _, _, _, _, _, _, _, _, _, _, _, _ } from "./chunk~6b8ddcaac8.js";
+import { _, _, _, _ } from "./chunk~c0bc1e08f9.js";
 import { _ } from "./chunk~f8b6a4beb3.js";
 import { _, _, _ } from "./chunk~8fb30ea08b.js";
 import { _ } from "./chunk~ede3e357a2.js";
@@ -249,11 +172,48 @@ import {
   _,
   _,
   _,
+  _,
+} from "./chunk~31ad425656.js";
+import {
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
 } from "./chunk~a825a84845.js";
+import { _, _, _, _, _, _, _, _, _, _, _ } from "./chunk~934e5cbcc5.js";
 import { _ } from "./chunk~b390ee0f78.js";
 import { _, _, _, _ } from "./chunk~9fc22a4638.js";
 import { _, _ } from "./chunk~b0a84aab1b.js";
+import { _, _ } from "./chunk~bd90a5fce7.js";
 import { _, _, _, _, _ } from "./chunk~43407e91ef.js";
+import { _, _, _, _, _, _, _, _, _, _, _, _, _ } from "./chunk~44f252525d.js";
 import "./chunk~19394a4118.js";
 import { _ } from "./chunk~aae8417744.js";
 import { _, _ } from "./chunk~2e8feda0b1.js";
@@ -265,7 +225,7 @@ import { _, _ } from "./chunk~9d71b14b50.js";
 import { _ } from "./chunk~710e3cfd2f.js";
 import { _ } from "./chunk~cbbb6ae37c.js";
 import { _, _, _, _ } from "./chunk~91ffd0567f.js";
-import { _ } from "./chunk~971d501580.js";
+import { _ } from "./chunk~95681666c7.js";
 import { _, _ } from "./chunk~baca8b8889.js";
 import { _ } from "./chunk~a58194c5d9.js";
 import { _ } from "./chunk~c12081e677.js";
@@ -399,12 +359,13 @@ import {
   _,
   _,
 } from "./chunk~fd80c4b5eb.js";
-import { _, _, _, _, _, _ } from "./chunk~3f2c78281d.js";
+import { _, _ } from "./chunk~ceada343dc.js";
 import { _, _, _, _, _, _, _, _, _, _, _, _, _ } from "./chunk~2f8c67b4de.js";
 import { _, _, _, _ } from "./chunk~0111fcd096.js";
 import { _ } from "./chunk~429133cc70.js";
 import { _, _ } from "./chunk~802e967112.js";
 import { _, _, _, _, _, _, _, _ } from "./chunk~739842ca30.js";
+import { _, _, _, _ } from "./chunk~3f2c78281d.js";
 import { _, _ } from "./chunk~95ecbf576c.js";
 import { _ } from "./chunk~3ee5188744.js";
 import { _, _, _, _ } from "./chunk~d382bdf2cf.js";
@@ -53155,6 +53116,38 @@ function _(_) {
             appid: _,
             strAppName: _,
           }),
+          (_.public_doc_wiki_url || _.asset_set_doc_file) &&
+            (0, _.jsxs)(`div`, {
+              className: `hOFDWFQ9y9Y-`,
+              children: [
+                (0, _.jsx)(`div`, {
+                  className: `FmUdbsmSRhI-`,
+                  children: _.Localize(`#PartnerOptIn_RightColumn_DocsTitle`),
+                }),
+                _.public_doc_wiki_url &&
+                  (0, _.jsx)(`p`, {
+                    children: (0, _.jsx)(`a`, {
+                      href: _.public_doc_wiki_url,
+                      target: `_blank`,
+                      rel: `noreferrer`,
+                      children: _.Localize(
+                        `#PartnerOptIn_RightColumn_DocsLink`,
+                      ),
+                    }),
+                  }),
+                _.asset_set_doc_file &&
+                  (0, _.jsx)(`p`, {
+                    children: (0, _.jsx)(`a`, {
+                      href: _.asset_set_doc_file,
+                      target: `_blank`,
+                      rel: `noreferrer`,
+                      children: _.Localize(
+                        `#PartnerOptIn_RightColumn_AssetKitLink`,
+                      ),
+                    }),
+                  }),
+              ],
+            }),
           !_ &&
             (0, _.jsxs)(_.Fragment, {
               children: [

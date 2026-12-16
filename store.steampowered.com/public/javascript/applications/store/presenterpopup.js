@@ -9,42 +9,42 @@ import {
   ot as i,
   rt as a,
 } from "./chunk~01cfc309bf.js";
-import { nr as o } from "./chunk~6b8ddcaac8.js";
+import { ar as o } from "./chunk~6b8ddcaac8.js";
 import { at as s } from "./chunk~f57d770d64.js";
 import { t as c } from "./chunk~eefd71512b.js";
 import { n as l, o as u, t as d } from "./chunk~6cf3fe3e07.js";
 import {
-  $c as f,
-  $r as p,
-  AS as m,
-  ES as h,
-  Fc as g,
-  Fr as _,
-  Hc as v,
-  IS as y,
-  Jl as ee,
-  Jr as te,
-  Mo as ne,
-  Pr as re,
-  Rx as ie,
-  St as ae,
-  Xc as oe,
-  Yc as se,
-  Zc as b,
-  _l as ce,
-  eS as x,
-  el as le,
-  lS as ue,
-  qb as S,
-  rb as C,
-  rl as w,
-  rx as T,
-  sb as E,
-  tl as de,
-  tr as fe,
-  ub as pe,
-  vx as D,
-  xt as me,
+  Eb as f,
+  GS as p,
+  Jo as m,
+  Kr as h,
+  Lx as g,
+  OS as _,
+  Pl as ee,
+  Qc as v,
+  Sb as y,
+  Sx as b,
+  Tt as te,
+  YS as x,
+  _l as ne,
+  al as re,
+  bl as S,
+  di as ie,
+  du as ae,
+  fl as oe,
+  fx as C,
+  gl as se,
+  kb as ce,
+  ml as w,
+  oi as le,
+  pl as T,
+  pr as ue,
+  qr as de,
+  rS as fe,
+  tC as E,
+  vl as pe,
+  wt as me,
+  yS as D,
 } from "./main.js";
 var O = e(t(), 1),
   k = class {
@@ -75,7 +75,7 @@ var O = e(t(), 1),
   he = class {
     m_decoratedAccumulator;
     constructor(e) {
-      (ue(e, `decorated accumulator cannot be null`),
+      (_(e, `decorated accumulator cannot be null`),
         (this.m_decoratedAccumulator = e));
     }
     AppendText(e, t = !1) {
@@ -88,7 +88,7 @@ var O = e(t(), 1),
       return this.m_decoratedAccumulator.GetElements();
     }
   },
-  ge = class extends he {
+  A = class extends he {
     constructor(e) {
       super(e);
     }
@@ -111,7 +111,7 @@ var O = e(t(), 1),
         }));
     }
   },
-  _e = class {
+  ge = class {
     m_fnAccumulatorFactory;
     m_dictComponents;
     constructor(e, t) {
@@ -120,7 +120,7 @@ var O = e(t(), 1),
         (this.m_fnAccumulatorFactory = t));
     }
     Parse(e, t, n = !0) {
-      let r = ve(e || ``, n);
+      let r = _e(e || ``, n);
       return this.Parse_BuildElements(r, t);
     }
     Parse_BuildElements(e, t) {
@@ -195,7 +195,7 @@ var O = e(t(), 1),
       return n.GetElements();
     }
   };
-function A(e, t, n = 0) {
+function j(e, t, n = 0) {
   let { type: r, text: i = `` } = t;
   if (r == 2) {
     let t = i.indexOf(`=`),
@@ -207,20 +207,20 @@ function A(e, t, n = 0) {
     (t > 0
       ? ((a = i.substr(0, t).toLocaleLowerCase()),
         (s = i.substr(t)),
-        (o = ye(s)))
+        (o = ve(s)))
       : ((o = {}), (a = i.toLocaleLowerCase())),
       e.push({ type: r, text: i, tag: a, args: o, rawargs: s }));
   } else r != 0 && e.push({ type: r, text: i });
   return { type: n, text: `` };
 }
-function j(e) {
+function M(e) {
   let t = ``;
   return (
     e.type == 3 ? (t = `[/`) : e.type == 2 && (t = `[`),
     { type: 1, text: t + (e.text ?? ``) }
   );
 }
-function ve(e, t) {
+function _e(e, t) {
   let n = [],
     r = { type: 0, text: `` },
     i = !1,
@@ -237,16 +237,16 @@ function ve(e, t) {
       case 2:
       case 3:
         if (c == `/` && a) ((r.type = 3), (r.text = ``), (a = !1));
-        else if (c == `[` && !i) ((r = A(n, j(r), 2)), (a = !0));
+        else if (c == `[` && !i) ((r = j(n, M(r), 2)), (a = !0));
         else if (c == `]` && !i) {
           let e = r.type == 2 && r.text?.toLocaleLowerCase() == `noparse`,
             t = r.type == 3 && r.text?.toLocaleLowerCase() == `noparse`;
           (a || (o && !t)
-            ? ((r = j(r)), (r.text += c))
+            ? ((r = M(r)), (r.text += c))
             : e
               ? (o = !0)
               : t && (o = !1),
-            (r = A(n, r)),
+            (r = j(n, r)),
             (a = !1));
         } else
           c == `\\` && t
@@ -255,7 +255,7 @@ function ve(e, t) {
         break;
       case 1:
         c == `[` && !i
-          ? ((r = A(n, r, 2)), (a = !0))
+          ? ((r = j(n, r, 2)), (a = !0))
           : c == `\\` && t
             ? (i && (r.text += c), (i = !i))
             : ((r.text += c), (i = !1));
@@ -264,12 +264,12 @@ function ve(e, t) {
   return (
     r.type != 0 &&
       (r.type == 2 || r.type == 3
-        ? n.push(j(r))
+        ? n.push(M(r))
         : n.push({ type: r.type, text: r.text ?? `` })),
     n
   );
 }
-function ye(e) {
+function ve(e) {
   if (!e || e.length < 1) return {};
   let t = {},
     n = ``,
@@ -315,11 +315,11 @@ function ye(e) {
   }
   return (i != 0 && (t[n] = r), t);
 }
-var M = class extends _e {
+var ye = class extends ge {
   m_renderingLanguage;
   constructor(e, t, n) {
     (super(e, t ?? (() => new k())),
-      (this.m_renderingLanguage = typeof n == `string` ? m(n) : n));
+      (this.m_renderingLanguage = typeof n == `string` ? x(n) : n));
   }
   UpdateOverrideLanguage(e) {
     this.m_renderingLanguage = e;
@@ -394,18 +394,18 @@ var P = r(),
   Ye = `wf2m1NyifjE-`,
   Xe = `YBHm3uck7ds-`,
   Ze = `lnrpYhOnF4E-`,
-  Qe = `oNRva9jZn5I-`,
-  $e = `TMyoK8naM1k-`,
-  et = `_94faQspIw2E-`,
-  tt = `C-B3bdlHS0I-`;
-function nt(e) {
+  F = `oNRva9jZn5I-`,
+  Qe = `TMyoK8naM1k-`,
+  $e = `_94faQspIw2E-`,
+  et = `C-B3bdlHS0I-`;
+function tt(e) {
   return !(
-    (!oe(e.sPoster) && !b(e.sPoster)) ||
-    (e.rgVideoSources && e.rgVideoSources.some((e) => !b(e.sURL))) ||
-    (e.rgVideoTracks && e.rgVideoTracks.some((e) => !b(e.sURL)))
+    (!T(e.sPoster) && !w(e.sPoster)) ||
+    (e.rgVideoSources && e.rgVideoSources.some((e) => !w(e.sURL))) ||
+    (e.rgVideoTracks && e.rgVideoTracks.some((e) => !w(e.sURL)))
   );
 }
-var F = class e {
+var I = class e {
     m_bUserHasVolumePreference = !1;
     m_flVolumePreference = 0;
     BUserHasVolumePreference() {
@@ -425,7 +425,7 @@ var F = class e {
       return ((e.s_Singleton ||= new e()), e.s_Singleton);
     }
   },
-  I = (0, O.forwardRef)(function (e, t) {
+  L = (0, O.forwardRef)(function (e, t) {
     let {
         video: n,
         bAutoPlay: r,
@@ -446,40 +446,40 @@ var F = class e {
         [n.rgVideoTracks],
       ),
       [p, m] = O.useState(!1),
-      h = rt();
+      h = nt();
     if (!n.rgVideoSources || !n.rgVideoSources.length) return null;
-    let g = nt(n),
+    let g = tt(n),
       _;
-    (!g || (f && T.EUNIVERSE == 1)) && (_ = `anonymous`);
-    let v = o || (r && F.Get().BVolumePreferenceMuted()),
-      y = n.sPoster ? L(n.sPoster, h) : ``;
+    (!g || (f && b.EUNIVERSE == 1)) && (_ = `anonymous`);
+    let ee = o || (r && I.Get().BVolumePreferenceMuted()),
+      v = n.sPoster ? R(n.sPoster, h) : ``;
     return (0, P.jsxs)(`video`, {
       width: `100%`,
       height: `auto`,
       autoPlay: r,
-      muted: v,
+      muted: ee,
       playsInline: !0,
       controls: i,
-      poster: y,
+      poster: v,
       loop: a,
       crossOrigin: _,
       onVolumeChange: (e) => {
         let t = e.target,
           n = t.muted ? 0 : t.volume;
-        p && F.Get().SetVolumePreference(n);
+        p && I.Get().SetVolumePreference(n);
       },
       onPlay: (e) => {
         let t = e.target,
           n = t.currentTime == 0,
-          i = F.Get().BUserHasVolumePreference();
+          i = I.Get().BUserHasVolumePreference();
         if ((m(!0), n)) {
           if (!i && !r) {
             let e = t.muted ? 0 : t.volume;
-            F.Get().SetVolumePreference(e);
+            I.Get().SetVolumePreference(e);
           } else
             i &&
-              ((t.volume = F.Get().GetVolumePreference()),
-              (t.muted = F.Get().BVolumePreferenceMuted()));
+              ((t.volume = I.Get().GetVolumePreference()),
+              (t.muted = I.Get().BVolumePreferenceMuted()));
         }
       },
       ref: t,
@@ -491,26 +491,26 @@ var F = class e {
         aspectRatio: l || void 0,
       },
       children: [
-        (0, P.jsx)(it, {
+        (0, P.jsx)(rt, {
           rgVideoSources: n.rgVideoSources,
           strCacheBreakOrigin: h,
         }),
-        (0, P.jsx)(at, {
+        (0, P.jsx)(it, {
           rgVideoTracks: n.rgVideoTracks,
           strCacheBreakOrigin: h,
         }),
       ],
     });
   });
-function rt() {
+function nt() {
   let e = window.location.href,
     t = [
-      T.STORE_BASE_URL,
-      T.COMMUNITY_BASE_URL,
-      T.PARTNER_BASE_URL,
-      T.HELP_BASE_URL,
-      T.STATS_BASE_URL,
-      T.STORE_CHECKOUT_BASE_URL,
+      b.STORE_BASE_URL,
+      b.COMMUNITY_BASE_URL,
+      b.PARTNER_BASE_URL,
+      b.HELP_BASE_URL,
+      b.STATS_BASE_URL,
+      b.STORE_CHECKOUT_BASE_URL,
     ].find((t) => t && e.startsWith(t));
   if (t) return t;
   try {
@@ -519,9 +519,9 @@ function rt() {
     return `unknown`;
   }
 }
-function L(e, t) {
+function R(e, t) {
   if (e) {
-    if (oe(e)) return e;
+    if (T(e)) return e;
     try {
       let n = new URL(e);
       return (
@@ -533,71 +533,71 @@ function L(e, t) {
     }
   }
 }
-function it(e) {
+function rt(e) {
   let { rgVideoSources: t, strCacheBreakOrigin: n } = e;
   return t
     .filter((e) => !!e.sURL)
     .map((e) =>
-      (0, P.jsx)(`source`, { src: L(e.sURL, n), type: e.sFormat }, e.sURL),
+      (0, P.jsx)(`source`, { src: R(e.sURL, n), type: e.sFormat }, e.sURL),
     );
 }
-function at(e) {
+function it(e) {
   let { rgVideoTracks: t, strCacheBreakOrigin: n } = e;
   return t
     ? t.map((e, r) =>
         (0, P.jsx)(
-          ot,
+          at,
           { track: e, rgVideoTracks: t, strCacheBreakOrigin: n },
           r,
         ),
       )
     : null;
 }
-function ot(e) {
+function at(e) {
   let { track: t, rgVideoTracks: n, strCacheBreakOrigin: r } = e,
     i = t.eLanguage;
-  if (T.EREALM == y.k_ESteamRealmChina) {
-    if (C.IsELanguageValidInRealm(i, y.k_ESteamRealmChina))
-      i = C.GetELanguageFallback(i);
+  if (b.EREALM == E.k_ESteamRealmChina) {
+    if (y.IsELanguageValidInRealm(i, E.k_ESteamRealmChina))
+      i = y.GetELanguageFallback(i);
     else if (i === 6) {
-      if (n.find((e) => C.GetELanguageFallback(e.eLanguage) === i)) return null;
+      if (n.find((e) => y.GetELanguageFallback(e.eLanguage) === i)) return null;
     } else return null;
-  } else if (!C.IsELanguageValidInRealm(i, y.k_ESteamRealmGlobal)) return null;
+  } else if (!y.IsELanguageValidInRealm(i, E.k_ESteamRealmGlobal)) return null;
   return (0, P.jsx)(`track`, {
-    src: L(t.sURL, r),
+    src: R(t.sURL, r),
     kind: t.sKind,
     default: t.bDefault,
-    srcLang: h(i),
-    label: pe(i),
+    srcLang: p(i),
+    label: ce(i),
   });
 }
-var st = e(a());
-function R(e) {
+var ot = e(a());
+function z(e) {
   let t = X(e, `poster`);
-  t &&= w(t);
+  t &&= S(t);
   let n = [];
   {
     let t = X(e, `mp4`);
-    t && n.push({ sURL: w(t), sFormat: `video/mp4` });
+    t && n.push({ sURL: S(t), sFormat: `video/mp4` });
     let r = X(e, `webm`);
-    r && n.push({ sURL: w(r), sFormat: `video/webm` });
+    r && n.push({ sURL: S(r), sFormat: `video/webm` });
   }
-  let r = m(D.LANGUAGE),
+  let r = x(g.LANGUAGE),
     i = r != 0,
     a = [];
   for (let t = 0; t < 32; t++) {
-    let n = X(e, `sub_` + h(t));
+    let n = X(e, `sub_` + p(t));
     n &&
       a.push({
-        sURL: w(n),
+        sURL: S(n),
         eLanguage: t,
         sKind: `subtitles`,
         bDefault: i && t == r,
       });
-    let o = X(e, `cap_` + h(t));
+    let o = X(e, `cap_` + p(t));
     o &&
       a.push({
-        sURL: w(o),
+        sURL: S(o),
         eLanguage: t,
         sKind: `captions`,
         bDefault: i && t == r,
@@ -605,124 +605,124 @@ function R(e) {
   }
   return { sPoster: t, rgVideoSources: n, rgVideoTracks: a };
 }
-function ct(e) {
-  let t = R(e.args);
-  return (0, P.jsx)(I, { video: t, bAutoPlay: !0, bControls: !1, bLoop: !0 });
+function st(e) {
+  let t = z(e.args);
+  return (0, P.jsx)(L, { video: t, bAutoPlay: !0, bControls: !1, bLoop: !0 });
 }
-function z(e) {
-  let t = R(e.args),
+function B(e) {
+  let t = z(e.args),
     n = e.children ? e.children.toString() : void 0;
   n &&
     n.startsWith(`http`) &&
-    t.rgVideoSources.push({ sURL: w(n), sFormat: `video/webm` });
+    t.rgVideoSources.push({ sURL: S(n), sFormat: `video/webm` });
   let r = X(e.args, `autoplay`),
     i = r !== `0` && r !== `off` && r !== `false`,
     a = X(e.args, `controls`),
     o = a !== `0` && a !== `off` && a !== `false`,
     s = X(e.args, `loop`);
-  return (0, P.jsx)(I, {
+  return (0, P.jsx)(L, {
     video: t,
     bAutoPlay: i,
     bControls: o,
     bLoop: s ? a !== `0` && a !== `off` && a !== `false` : i,
   });
 }
-var lt = `m6bojdeQzBM-`,
-  B = `KNKcwZZR0so-`,
-  ut = `OACV7AX319w-`,
-  dt = `D7GTf0-swcc-`,
-  ft = `oknukvR2bfs-`,
-  pt = `Kvlx6JWGlW4-`,
-  mt = `L7AE1SvWgtA-`,
-  ht = `_7iMZXddr1CI-`,
-  gt = `sNG-BnwzjYs-`,
-  _t = `maYcJlnc0JU-`,
-  vt = `akuZJwBr6xc-`,
-  yt = `ZfFIRgkpA2M-`,
-  V = { Box: lt, Preview: B, Type: void 0 };
-function H(e) {
+var ct = `m6bojdeQzBM-`,
+  V = `KNKcwZZR0so-`,
+  lt = `OACV7AX319w-`,
+  ut = `D7GTf0-swcc-`,
+  dt = `oknukvR2bfs-`,
+  ft = `Kvlx6JWGlW4-`,
+  pt = `L7AE1SvWgtA-`,
+  mt = `_7iMZXddr1CI-`,
+  ht = `sNG-BnwzjYs-`,
+  gt = `maYcJlnc0JU-`,
+  _t = `akuZJwBr6xc-`,
+  vt = `ZfFIRgkpA2M-`,
+  H = { Box: ct, Preview: V, Type: void 0 };
+function U(e) {
   return (0, P.jsx)(`img`, {
-    className: B,
+    className: V,
     src: e.strURL || void 0,
     alt: e.strAlt ?? ``,
   });
 }
-function U(e) {
-  return (0, P.jsx)(`div`, { className: mt, children: e.children });
-}
 function W(e) {
-  return (0, P.jsx)(`div`, { className: ht, children: e.children });
-}
-function bt(e) {
-  return (0, P.jsx)(`div`, { className: ut, children: e.children });
-}
-function xt(e) {
-  return (0, P.jsx)(`span`, { className: vt, children: e.children });
-}
-function St(e) {
-  return (0, P.jsx)(`div`, { className: dt, children: e.children });
-}
-function Ct(e) {
-  return (0, P.jsx)(`span`, { className: yt, children: e.children });
+  return (0, P.jsx)(`div`, { className: pt, children: e.children });
 }
 function G(e) {
-  return (0, P.jsx)(`div`, { className: gt, children: e.children });
+  return (0, P.jsx)(`div`, { className: mt, children: e.children });
 }
-function wt(e) {
-  return (0, P.jsx)(`div`, { className: _t, children: e.children });
+function yt(e) {
+  return (0, P.jsx)(`div`, { className: lt, children: e.children });
+}
+function bt(e) {
+  return (0, P.jsx)(`span`, { className: _t, children: e.children });
+}
+function xt(e) {
+  return (0, P.jsx)(`div`, { className: ut, children: e.children });
+}
+function St(e) {
+  return (0, P.jsx)(`span`, { className: vt, children: e.children });
 }
 function K(e) {
+  return (0, P.jsx)(`div`, { className: ht, children: e.children });
+}
+function Ct(e) {
+  return (0, P.jsx)(`div`, { className: gt, children: e.children });
+}
+function q(e) {
   return e
     .replace(/&lt;/g, `<`)
     .replace(/&gt;/g, `>`)
     .replace(/&quot;/g, `"`)
     .replace(/&amp;/g, `&`);
 }
-async function q(e) {
+async function J(e) {
   let t =
-      T.STORE_BASE_URL +
+      b.STORE_BASE_URL +
       `events/ajaxgetdynamiceventmetadata?` +
       new URLSearchParams(e).toString(),
     n = await fetch(t, { credentials: `include` });
   if (!n.ok) throw Error(`${t} answered ${n.status}`);
   return await n.json();
 }
-function Tt(e) {
+function wt(e) {
   return [`DynamicEventMetadata`, `youtube`, e];
 }
-function Et(e, t = !0) {
+function Tt(e, t = !0) {
   return {
-    queryKey: Tt(e),
+    queryKey: wt(e),
     queryFn: async () => {
-      let t = await q({ youtubevideoids: e }),
+      let t = await J({ youtubevideoids: e }),
         n = t.youtube?.find((t) => t.videoid == e) ?? t.youtube?.[0];
       if (!n) throw Error(`no metadata for youtube video ${e}`);
-      return { ...n, title: K(n.title), description: K(n.description) };
+      return { ...n, title: q(n.title), description: q(n.description) };
     },
     enabled: t && !0,
     staleTime: 36e5,
     retry: !1,
   };
 }
-function Dt(e, t = !0) {
-  return i(Et(e, t));
+function Et(e, t = !0) {
+  return i(Tt(e, t));
 }
-function Ot(e) {
+function Dt(e) {
   return [`DynamicEventMetadata`, `sharedfile`, e];
 }
-function kt(e) {
+function Ot(e) {
   return {
-    queryKey: Ot(e),
+    queryKey: Dt(e),
     queryFn: async () => {
-      let t = await q({ sharedfileids: e }),
+      let t = await J({ sharedfileids: e }),
         n =
           t.sharedfiles?.find((t) => t.sharedfileid == e) ?? t.sharedfiles?.[0];
       if (!n) throw Error(`no metadata for shared file ${e}`);
       return {
         ...n,
-        title: K(n.title),
-        description: K(n.description),
-        type: K(n.type),
+        title: q(n.title),
+        description: q(n.description),
+        type: q(n.type),
       };
     },
     enabled: !0,
@@ -730,16 +730,16 @@ function kt(e) {
     retry: !1,
   };
 }
-function At(e) {
-  return i(kt(e));
+function kt(e) {
+  return i(Ot(e));
 }
-var jt = `brm0OeRsTm4-`,
-  Mt = `pcxkPBR3wVQ-`,
-  Nt = `Mamx1lJ2lKQ-`,
-  Pt = `MCiiNDFcgvA-`,
-  Ft = `wDoQNUlMcwk-`,
-  It = `AiYAf8NbQ-E-`,
-  Lt = (function (e) {
+var At = `brm0OeRsTm4-`,
+  jt = `pcxkPBR3wVQ-`,
+  Mt = `Mamx1lJ2lKQ-`,
+  Nt = `MCiiNDFcgvA-`,
+  Pt = `wDoQNUlMcwk-`,
+  Ft = `AiYAf8NbQ-E-`,
+  It = (function (e) {
     return (
       (e.left = `leftthumb`),
       (e.right = `rightthumb`),
@@ -748,10 +748,10 @@ var jt = `brm0OeRsTm4-`,
       e
     );
   })({});
-function Rt(e) {
-  return e == `full` ? Nt : g(Mt, e == `leftthumb` ? Ft : It);
+function Lt(e) {
+  return e == `full` ? Mt : v(jt, e == `leftthumb` ? Pt : Ft);
 }
-function J(e) {
+function Y(e) {
   let {
       videoID: t,
       bShowVideoImmediately: n,
@@ -760,14 +760,14 @@ function J(e) {
       align: a = `full`,
     } = e,
     [o, s] = (0, O.useState)(!n),
-    { data: u, isSuccess: f } = Dt(t, o);
+    { data: u, isSuccess: p } = Et(t, o);
   if (o) {
-    let e = u?.title ?? E(`#Loading`),
+    let e = u?.title ?? f(`#Loading`),
       n = u?.views ?? `0`,
       r = u?.description ?? ``,
       i = () => s(!1);
     return (0, P.jsxs)(`div`, {
-      className: V.Box,
+      className: H.Box,
       role: `button`,
       tabIndex: 0,
       onClick: i,
@@ -775,15 +775,15 @@ function J(e) {
         (e.key == `Enter` || e.key == ` `) && (e.preventDefault(), i());
       },
       children: [
-        (0, P.jsx)(H, { strURL: `https://img.youtube.com/vi/` + t + `/0.jpg` }),
-        (0, P.jsxs)(U, {
+        (0, P.jsx)(U, { strURL: `https://img.youtube.com/vi/` + t + `/0.jpg` }),
+        (0, P.jsxs)(W, {
           children: [
-            (0, P.jsx)(W, { children: E(`#EventEditor_YouTubeVideoTitle`, e) }),
-            (0, P.jsx)(G, {
-              children: E(`#EventEditor_YouTubeVideoViews`, ae(Number(n))),
+            (0, P.jsx)(G, { children: f(`#EventEditor_YouTubeVideoTitle`, e) }),
+            (0, P.jsx)(K, {
+              children: f(`#EventEditor_YouTubeVideoViews`, te(Number(n))),
             }),
-            (0, P.jsxs)(wt, {
-              children: [f && r, !f && (0, P.jsx)(c, { size: `medium` })],
+            (0, P.jsxs)(Ct, {
+              children: [p && r, !p && (0, P.jsx)(c, { size: `medium` })],
             }),
           ],
         }),
@@ -793,14 +793,14 @@ function J(e) {
   return (0, P.jsx)(d, {
     video: t,
     children: (0, P.jsxs)(`div`, {
-      className: g(jt, Rt(a)),
+      className: v(At, Lt(a)),
       id: t,
       children: [
         (0, P.jsx)(`img`, {
-          className: Pt,
+          className: Nt,
           alt: ``,
           src:
-            T.COMMUNITY_CDN_URL +
+            b.COMMUNITY_CDN_URL +
             `public/shared/images/responsive/youtube_16x9_placeholder.gif`,
         }),
         (0, P.jsx)(l, {
@@ -816,39 +816,39 @@ function J(e) {
     }),
   });
 }
-function zt(e, t) {
-  if (T.EREALM === y.k_ESteamRealmChina) return null;
+function Rt(e, t) {
+  if (b.EREALM === E.k_ESteamRealmChina) return null;
   let n = u(e);
   return n?.strVideoID === void 0
     ? o(e, t?.event)
-    : (0, P.jsx)(J, {
+    : (0, P.jsx)(Y, {
         videoID: n.strVideoID,
         nStartSeconds: n.nStartSeconds,
         bShowVideoImmediately: !1,
       });
 }
-function Y() {
-  return T.EREALM === y.k_ESteamRealmChina;
+function zt() {
+  return b.EREALM === E.k_ESteamRealmChina;
 }
 function Bt(e) {
-  if (Y()) return null;
+  if (zt()) return null;
   let t = X(e.args);
   if (t) {
     let e = t.split(`;`);
     if (e.length == 2) {
       let t = e[0],
         n = e[1].toLocaleLowerCase();
-      return (0, P.jsx)(J, { videoID: t, align: n, bShowVideoImmediately: !0 });
+      return (0, P.jsx)(Y, { videoID: t, align: n, bShowVideoImmediately: !0 });
     }
   }
   return (0, P.jsx)(O.Fragment, {});
 }
 function Vt(e) {
-  if (Y() || T.COUNTRY.toLocaleUpperCase() == `CN`) return z(e);
+  if (zt() || b.COUNTRY.toLocaleUpperCase() == `CN`) return B(e);
   let t = X(e.args, `youtubeid`),
     n = X(e.args, `size`),
     r = X(e.args, `seconds`);
-  return (0, P.jsx)(J, {
+  return (0, P.jsx)(Y, {
     videoID: t,
     nStartSeconds: r ? Number.parseInt(r) : void 0,
     align: n,
@@ -932,7 +932,7 @@ function Wt(e) {
 }
 function Gt(e) {
   return (0, P.jsx)(`i`, {
-    className: g(xe, `BB_Italic`),
+    className: v(xe, `BB_Italic`),
     children: e.children,
   });
 }
@@ -966,25 +966,25 @@ function Z(e, t, n) {
       (r = r.substring(1)),
     (0, P.jsx)(e, {
       id: r || void 0,
-      className: g(n, t.className),
+      className: v(n, t.className),
       children: t.children,
     })
   );
 }
 function Xt(e) {
-  return Z(`h1`, e, g(Ee, `BB_Header1`));
+  return Z(`h1`, e, v(Ee, `BB_Header1`));
 }
 function Zt(e) {
-  return Z(`h2`, e, g(De, `BB_Header2`));
+  return Z(`h2`, e, v(De, `BB_Header2`));
 }
 function Qt(e) {
-  return Z(`h3`, e, g(Oe, `BB_Header3`));
+  return Z(`h3`, e, v(Oe, `BB_Header3`));
 }
 function $t(e) {
-  return Z(`h4`, e, g(ke, `BB_Header4`));
+  return Z(`h4`, e, v(ke, `BB_Header4`));
 }
 function en(e) {
-  return Z(`h5`, e, g(Ae, `BB_Header5`));
+  return Z(`h5`, e, v(Ae, `BB_Header5`));
 }
 function tn(e) {
   let t = X(e.args, `id`);
@@ -996,24 +996,24 @@ function tn(e) {
       (t = t.substring(1)),
     (0, P.jsx)(`span`, {
       id: t || void 0,
-      className: g(je, `BB_Center`),
+      className: v(je, `BB_Center`),
       children: e.children,
     })
   );
 }
 function nn(e) {
-  return Z(`div`, e, g(Me, `BB_SmallText`));
+  return Z(`div`, e, v(Me, `BB_SmallText`));
 }
 function rn(e) {
   let [t, n] = O.useState(!1),
     r = O.useCallback(() => {
       n(!t);
     }, [t]);
-  return (0, P.jsx)(v, {
-    className: g(Fe, t && `YDb-da9VezY-`),
+  return (0, P.jsx)(re, {
+    className: v(Fe, t && `YDb-da9VezY-`),
     focusable: !0,
     onActivate: r,
-    onOKActionDescription: E(
+    onOKActionDescription: f(
       t ? `#Bbcode_Spoiler_Hide` : `#Bbcode_Spoiler_Show`,
     ),
     children: (0, P.jsx)(`span`, { className: Ie, children: e.children }),
@@ -1037,9 +1037,9 @@ function cn(e) {
   let t = N(X(e.args));
   if (!t) {
     let n = e.children;
-    typeof n == `string` && de(n) && (t = N(n));
+    typeof n == `string` && pe(n) && (t = N(n));
   }
-  let n = X(e.args, `style`) == `button` ? Qe : void 0,
+  let n = X(e.args, `style`) == `button` ? F : void 0,
     r = n && X(e.args, `buttoncolor`),
     i = X(e.args, `id`);
   return (
@@ -1063,46 +1063,46 @@ function cn(e) {
 }
 function ln(e) {
   let t = X(e.args),
-    n = X(e.args, `style`) == `button` ? Qe : void 0,
+    n = X(e.args, `style`) == `button` ? F : void 0,
     r = n && X(e.args, `buttoncolor`);
   return (0, P.jsx)(Q, {
     className: n,
     style: { backgroundColor: r },
-    href: `${D.PARTNER_BASE_URL}doc/${t}`,
+    href: `${g.PARTNER_BASE_URL}doc/${t}`,
     children: e.children,
   });
 }
 var Q = (e) => {
   let { href: t, ...n } = e,
-    r = se(t ?? ``),
+    r = oe(t ?? ``),
     i;
-  re(r)
-    ? ((r = (D.IN_CLIENT ? `steam://openurl_external/` : ``) + _(r)),
+  h(r)
+    ? ((r = (g.IN_CLIENT ? `steam://openurl_external/` : ``) + de(r)),
       (i = `noopener nofollow`))
-    : (r = le(r));
+    : (r = ne(r));
   let a =
     typeof e.children == `string` &&
     e.children.length > 0 &&
     t &&
     !t.startsWith(`steam://`)
-      ? f(t)
+      ? se(t)
       : void 0;
-  return (0, P.jsx)(te, {
+  return (0, P.jsx)(le, {
     toolTipContent: a,
     direction: `top`,
-    children: (0, P.jsx)(ce, { ...n, href: r, rel: i, children: e.children }),
+    children: (0, P.jsx)(ee, { ...n, href: r, rel: i, children: e.children }),
   });
 };
 function un(e) {
   let t = X(e.args, `author`);
   return (0, P.jsxs)(`blockquote`, {
-    className: g(Le, e.className),
+    className: v(Le, e.className),
     children: [
       !!t &&
         (0, P.jsxs)(`div`, {
           className: `iZjggU7O-fs-`,
           children: [
-            E(`#Bbcode_Originally_Posted_By`) + ` `,
+            f(`#Bbcode_Originally_Posted_By`) + ` `,
             ` `,
             (0, P.jsx)(`b`, { children: t + `:` }),
           ],
@@ -1122,7 +1122,7 @@ function pn(e) {
 }
 function mn(e) {
   return (0, P.jsx)(`ul`, {
-    className: g(Ve, `bullets`),
+    className: v(Ve, `bullets`),
     children: e.children,
   });
 }
@@ -1148,7 +1148,7 @@ function vn(e) {
     n = X(e.args, `equalcells`),
     r = X(e.args, `colwidth`);
   return (0, P.jsxs)(`table`, {
-    className: g(Ge, `BB_Table`, t && `b20E2IrghSY-`, n && `zJnyxE63CCk-`),
+    className: v(Ge, `BB_Table`, t && `b20E2IrghSY-`, n && `zJnyxE63CCk-`),
     children: [
       r &&
         (0, P.jsx)(`colgroup`, {
@@ -1168,7 +1168,7 @@ function yn(e) {
 }
 function bn(e) {
   return (0, P.jsx)(`tr`, {
-    className: g(Ke, `BB_TableRow`),
+    className: v(Ke, `BB_TableRow`),
     children: e.children,
   });
 }
@@ -1181,7 +1181,7 @@ function xn(e, t) {
     r && parseInt(r) > 1 && (a.colSpan = parseInt(r)),
     i && parseInt(i) > 1 && (a.rowSpan = parseInt(i)),
     (0, P.jsx)(e, {
-      className: g(qe, e == `td` && `BB_TableData`),
+      className: v(qe, e == `td` && `BB_TableData`),
       ...a,
       style: n ? { width: n } : void 0,
       children: t.children,
@@ -1231,7 +1231,7 @@ function Tn(e) {
     o = X(e.args, `expanded_str`),
     s = wn(X(e.args, `type`), i, a, o);
   return (0, P.jsxs)(`div`, {
-    className: g({
+    className: v({
       [Je]: !0,
       [s.style ?? ``]: s.style != null,
       [void 0]: n,
@@ -1244,10 +1244,10 @@ function Tn(e) {
         className: Ye,
         onClick: () => r(!n),
         children: [
-          E(n ? s.expanded : s.collapsed),
+          f(n ? s.expanded : s.collapsed),
           (0, P.jsx)(`div`, {
             className: Xe,
-            children: (0, P.jsx)(ne, { angle: n ? 180 : 0 }),
+            children: (0, P.jsx)(m, { angle: n ? 180 : 0 }),
           }),
         ],
       }),
@@ -1298,7 +1298,7 @@ function En(e) {
 `),
       (e += `END:VCALENDAR\r
 `),
-      (d = `data:text/calendar;charset=utf-8;base64,${st.fromByteArray(new TextEncoder().encode(e))}`));
+      (d = `data:text/calendar;charset=utf-8;base64,${ot.fromByteArray(new TextEncoder().encode(e))}`));
   } catch (e) {
     console.error(e);
   }
@@ -1321,25 +1321,25 @@ function En(e) {
     }
   };
   return (0, P.jsxs)(`div`, {
-    className: g(`SaleSectionCalendarEventContainer`, et),
+    className: v(`SaleSectionCalendarEventContainer`, $e),
     id: o,
     children: [
       d &&
         (0, P.jsx)(`a`, {
-          className: g(`SaleSectionCalendarEventLink`, `C-B3bdlHS0I-`),
+          className: v(`SaleSectionCalendarEventLink`, `C-B3bdlHS0I-`),
           href: d,
           onClick: p,
           download: `calendar.ics`,
           children: `Apple`,
         }),
       (0, P.jsx)(`a`, {
-        className: g(`SaleSectionCalendarEventLink`, tt),
+        className: v(`SaleSectionCalendarEventLink`, et),
         href: f,
         children: `Google`,
       }),
       d &&
         (0, P.jsx)(`a`, {
-          className: g(`SaleSectionCalendarEventLink`, `C-B3bdlHS0I-`),
+          className: v(`SaleSectionCalendarEventLink`, `C-B3bdlHS0I-`),
           href: d,
           onClick: p,
           download: `calendar.ics`,
@@ -1388,7 +1388,7 @@ var On = `EYdF9T-t7r0-`,
   Hn = `_7tqUEqEzFXI-`;
 function Un(e) {
   let { emoticon: t, large: n } = e,
-    [r, i] = ee(),
+    [r, i] = ae(),
     [a, o] = O.useState(null),
     s = `:${t}:`,
     c = me(t, n);
@@ -1400,7 +1400,7 @@ function Un(e) {
         children: (0, P.jsx)(`img`, {
           ...i,
           src: c,
-          className: g(An, n ? jn : void 0),
+          className: v(An, n ? jn : void 0),
           "data-emoticon": t,
           alt: t,
           ref: o,
@@ -1424,7 +1424,7 @@ function Gn(e) {
   return i({
     queryKey: [`EmoticonHover`, e],
     queryFn: async () => {
-      let t = `${T.COMMUNITY_CDN_URL}economy/emoticonhoverjson/${encodeURIComponent(e)}?l=${encodeURIComponent(T.LANGUAGE)}&origin=${self.origin}`,
+      let t = `${b.COMMUNITY_CDN_URL}economy/emoticonhoverjson/${encodeURIComponent(e)}?l=${encodeURIComponent(b.LANGUAGE)}&origin=${self.origin}`,
         n = await fetch(t);
       if (n.status != 200)
         throw `Error fetching emoticon: ${n.status} ${n.statusText}`;
@@ -1433,7 +1433,7 @@ function Gn(e) {
   });
 }
 var Kn = ({ target: e, title: t, subtitle: n, children: r }) =>
-  (0, P.jsxs)(p, {
+  (0, P.jsxs)(ie, {
     target: e,
     style: { zIndex: 1700 },
     className: Pn,
@@ -1455,14 +1455,14 @@ var Kn = ({ target: e, title: t, subtitle: n, children: r }) =>
     ],
   });
 function qn(e) {
-  return new ge(new k());
+  return new A(new k());
 }
 function Jn() {
   return new Map([...Array.from(Ht.entries())]);
 }
 function Yn(e) {
   let { text: t, languageOverride: n } = e,
-    [r] = (0, O.useState)(new M(Jn(), qn, n ?? T.LANGUAGE));
+    [r] = (0, O.useState)(new ye(Jn(), qn, n ?? b.LANGUAGE));
   return (0, P.jsx)(P.Fragment, { children: r.ParseBBCode(t, {}) });
 }
 var Xn = `L3HaktJsWWA-`,
@@ -1472,7 +1472,7 @@ var Xn = `L3HaktJsWWA-`,
   er = `PBXxHejQZTU-`,
   tr = `JX6irDhLeng-`,
   nr = n((e) => {
-    let t = s(e.photo, m(T.LANGUAGE)),
+    let t = s(e.photo, x(b.LANGUAGE)),
       n = t ? (typeof t == `string` ? t : t[1]) : void 0,
       r = !!e.title,
       i = !!e.company;
@@ -1516,12 +1516,12 @@ var Xn = `L3HaktJsWWA-`,
     });
   }),
   $ = class e extends O.Component {
-    static sm_embeddedElements = new fe(`presenter-hover-source-elements`);
+    static sm_embeddedElements = new ue(`presenter-hover-source-elements`);
     m_refAnchor = O.createRef();
     m_fnHidePopup = null;
     m_nScrollPosAtHoverStart = 0;
     ClosePopup() {
-      ie() ||
+      fe() ||
         (this.m_fnHidePopup &&
           (this.m_fnHidePopup(),
           (this.m_fnHidePopup = null),
@@ -1551,7 +1551,7 @@ var Xn = `L3HaktJsWWA-`,
         e.sm_embeddedElements.ShowElementDelayed(
           n.ownerDocument,
           150,
-          (0, P.jsx)(p, {
+          (0, P.jsx)(ie, {
             ...r,
             children: (0, P.jsx)(nr, { ...this.props, fnClose: this.OnLeave }),
           }),
@@ -1573,10 +1573,10 @@ var Xn = `L3HaktJsWWA-`,
       });
     }
   };
-(S([x], $.prototype, `ClosePopup`, null),
-  S([x], $.prototype, `OnScroll`, null),
-  S([x], $.prototype, `OnHover`, null),
-  S([x], $.prototype, `OnLeave`, null));
+(C([D], $.prototype, `ClosePopup`, null),
+  C([D], $.prototype, `OnScroll`, null),
+  C([D], $.prototype, `OnHover`, null),
+  C([D], $.prototype, `OnLeave`, null));
 function rr(e) {
   let {
       photo: t,
@@ -1585,7 +1585,7 @@ function rr(e) {
       company: i,
       hidePhotoInCompactView: a,
     } = e,
-    o = s(t, m(T.LANGUAGE)),
+    o = s(t, x(b.LANGUAGE)),
     c = o && !a ? (typeof o == `string` ? o : o[1]) : null,
     l = !!r,
     u = !!i;
@@ -1624,32 +1624,32 @@ function rr(e) {
   });
 }
 export {
-  M as $,
-  Lt as A,
-  H as B,
+  ye as $,
+  It as A,
+  U as B,
   mn as C,
   un as D,
   Yt as E,
-  V as F,
-  R as G,
-  pt as H,
-  U as I,
+  H as F,
+  z as G,
+  ft as H,
+  W as I,
   Te as J,
-  z as K,
-  Ct as L,
-  At as M,
-  bt as N,
+  B as K,
+  St as L,
+  kt as M,
+  yt as N,
   Bt as O,
-  xt as P,
+  bt as P,
   N as Q,
-  St as R,
+  xt as R,
   Q as S,
   hn as T,
-  ft as U,
-  G as V,
-  ct as W,
+  dt as U,
+  K as V,
+  st as W,
   we as X,
-  $e as Y,
+  Qe as Y,
   Ce as Z,
   Ht as _,
   Un as a,
@@ -1661,15 +1661,15 @@ export {
   Ut as g,
   Rn as h,
   Yn as i,
-  zt as j,
+  Rt as j,
   Vt as k,
   zn as l,
   Mn as m,
   $ as n,
-  ge as nt,
+  A as nt,
   Kn as o,
   Bn as p,
-  I as q,
+  L as q,
   rr as r,
   Vn as s,
   nr as t,
@@ -1679,5 +1679,5 @@ export {
   gn as w,
   Qt as x,
   Xt as y,
-  W as z,
+  G as z,
 };

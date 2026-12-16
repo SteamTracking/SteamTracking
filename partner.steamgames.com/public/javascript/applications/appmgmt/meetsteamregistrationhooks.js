@@ -2,9 +2,9 @@
  ****/
 
 import { W as e, cn as t } from "./chunk~de7f2df91c.js";
-import { Ta as n, eo as r, ja as i, wa as a } from "./chunk~1fa4b8f2ff.js";
-import { w as o } from "./chunk~44f252525d.js";
-import { t as s } from "./chunk~ede3e357a2.js";
+import { t as n } from "./chunk~c0bc1e08f9.js";
+import { t as r } from "./chunk~ede3e357a2.js";
+import { I as i, L as a, U as o, pt as s } from "./chunk~31ad425656.js";
 import { c } from "./chunk~fc8a9e4879.js";
 import { t as l } from "./chunk~429133cc70.js";
 import { t as u } from "./chunk~93fc7377c2.js";
@@ -61,11 +61,11 @@ function S(e, t) {
     queryKey: w(e, t),
     queryFn: () => m(t),
     enabled: u() == e,
-    staleTime: r.PerMinute * 10,
+    staleTime: s.PerMinute * 10,
   };
 }
 function C(e, t) {
-  return s(S(e, t));
+  return r(S(e, t));
 }
 var w = (e, t) => [`useMeetSteamGetAvailability`, e, t];
 function T(e, t, n) {
@@ -79,7 +79,7 @@ function T(e, t, n) {
   };
 }
 function E(e, t, n) {
-  return s(T(e, t, n));
+  return r(T(e, t, n));
 }
 var D = (e, t, n) => [`useMeetSteamGetRegistrationDetails`, e, t, n];
 function O(e) {
@@ -87,22 +87,22 @@ function O(e) {
     queryKey: [`MeetSteamRegistrantInfo`, e],
     queryFn: () => _(),
     enabled: !!e,
-    staleTime: r.PerMinute * 10,
+    staleTime: s.PerMinute * 10,
   };
 }
 function k(e) {
-  return s(O(e));
+  return r(O(e));
 }
 function A(e, t) {
   return {
     queryKey: [`useMeetSteamQRCode`, e, t],
     queryFn: () => v(e, t),
     enabled: !!t && !0,
-    staleTime: r.PerMinute * 10,
+    staleTime: s.PerMinute * 10,
   };
 }
 function j(e, t) {
-  return s(A(e, t)).data?.qrcode;
+  return r(A(e, t)).data?.qrcode;
 }
 function M(e, t = Intl.DateTimeFormat().resolvedOptions().timeZone) {
   return e.location_type === `in_person`
@@ -111,7 +111,7 @@ function M(e, t = Intl.DateTimeFormat().resolvedOptions().timeZone) {
 }
 function N(e) {
   let t = c();
-  return o(() => ({
+  return n(() => ({
     rtime_start: e.rtime_start,
     rtime_end: e.rtime_end,
     sDisplayTimeZone: M(e, t),
@@ -123,17 +123,17 @@ function P(e, t) {
   return new Date((e + r * 60) * 1e3);
 }
 function F(e, t) {
-  let r = P(e, t),
-    i = new Date();
-  return r.getFullYear() == i.getFullYear() ? a(r) : n(r);
+  let n = P(e, t),
+    r = new Date();
+  return n.getFullYear() == r.getFullYear() ? i(n) : a(n);
 }
 function I(e, t, n, r) {
-  let a = b.default.unix(e),
-    o = b.default.unix(e).tz(n).utcOffset() - a.utcOffset(),
+  let i = b.default.unix(e),
+    a = b.default.unix(e).tz(n).utcOffset() - i.utcOffset(),
     s = b.default.unix(t),
     c = b.default.unix(t).tz(n),
     l = c.utcOffset() - s.utcOffset();
-  return i(e + o * 60, t + l * 60, !0) + (r ? `` : ` ` + c.format(`z`));
+  return o(e + a * 60, t + l * 60, !0) + (r ? `` : ` ` + c.format(`z`));
 }
 export {
   E as a,

@@ -1007,7 +1007,7 @@
 .Yyx5Rkc0C04-:hover {
   background: var(--hover-background, var(--background));
 }
-.Yyx5Rkc0C04-:focus-visible {
+.Yyx5Rkc0C04-.LLan086m3yE-:focus-visible {
   outline-offset: -2px;
   outline: 2px solid #fff;
 }
@@ -1117,6 +1117,54 @@
 }
 .Yyx5Rkc0C04-:where(.n-Q3jnI7IeY-) {
   min-width: var(--min-width);
+}
+:where(.Qq0VJLggr78-) {
+  position: relative;
+}
+.Qq0VJLggr78-:focus:after,
+.Qq0VJLggr78-.gpfocus:after,
+.Qq0VJLggr78-:has(:is(input, textarea):focus):after {
+  content: "";
+  z-index: 1;
+  pointer-events: none;
+  outline-offset: 2px;
+  outline: 2px solid #fff9;
+  animation:
+    0.5s zIiZtaXu-R0-,
+    0.4s MRL4pVWMKpA-,
+    0.4s _2acRvVdEZvI-,
+    1.2s ease-in-out 0.4s 20 _5l1PjtUHD8k-;
+  position: absolute;
+  inset: 0;
+}
+@keyframes zIiZtaXu-R0- {
+  0% {
+    background-color: #ffffff14;
+  }
+  to {
+    background-color: #fff0;
+  }
+}
+@keyframes MRL4pVWMKpA- {
+  0% {
+    outline: 12px solid;
+  }
+  to {
+    outline: 2px solid;
+  }
+}
+@keyframes _2acRvVdEZvI- {
+  0% {
+    outline-color: #fff0;
+  }
+  to {
+    outline-color: #fff9;
+  }
+}
+@keyframes _5l1PjtUHD8k- {
+  50% {
+    opacity: 0.4;
+  }
 }
 .ghKPu7ElHI4- {
   --spinner-color: var(--color-accent-8);

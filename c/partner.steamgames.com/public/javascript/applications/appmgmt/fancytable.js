@@ -1,6 +1,7 @@
 import { _, _, _, _, _, _, _, _, _, _, _, _, _ } from "./chunk~de7f2df91c.js";
 import { _, _, _, _, _, _ } from "./chunk~25a6634263.js";
-import { _, _ } from "./chunk~1fa4b8f2ff.js";
+import { _ } from "./chunk~1fa4b8f2ff.js";
+import { _ } from "./chunk~31ad425656.js";
 import { _ } from "./chunk~e7f5a67b58.js";
 import { _, _, _, _, _ } from "./chunk~5ab42519dc.js";
 var _ = _(_(), 1),
@@ -7570,10 +7571,9 @@ function _(_) {
     children: (0, _.jsx)(`div`, {
       style: {
         position: `absolute`,
-        top: 0,
+        top: _,
         left: 0,
         width: `100%`,
-        transform: `translateY( ${_}px )`,
       },
       children: _.map((_) =>
         (0, _.jsx)(
@@ -7805,7 +7805,7 @@ var _ = _.forwardRef(function (_, _) {
     });
   }, [_, _]);
   let _ = _.getVirtualItems(),
-    _ = _[0]?.start ?? 0,
+    _ = _[0] ? _[0].start - (_ ?? 0) : 0,
     _ = _.getTotalSize(),
     _ = _({
       estimateSize(_) {

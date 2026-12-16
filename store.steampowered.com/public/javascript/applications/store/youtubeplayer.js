@@ -6,20 +6,20 @@ import { It as t, dt as n, ot as r } from "./chunk~01cfc309bf.js";
 import { t as i } from "./chunk~eefd71512b.js";
 import { n as a } from "./chunk~a393b9c0b6.js";
 import {
-  FS as o,
-  Fc as s,
-  Gy as c,
-  Jy as l,
-  Sy as u,
-  Zy as d,
-  eS as f,
-  eu as p,
-  iS as m,
-  ox as h,
-  pl as g,
-  qb as _,
-  rx as v,
-  sb as y,
+  Al as o,
+  CS as s,
+  Eb as c,
+  Qc as l,
+  Sx as u,
+  Tx as d,
+  Vy as f,
+  _u as p,
+  eC as m,
+  fx as h,
+  gb as g,
+  pb as _,
+  ub as v,
+  yS as y,
 } from "./main.js";
 var b = {
   countrycodes: {
@@ -394,13 +394,13 @@ function S(e) {
   }
 }
 async function C(e, t, n, r) {
-  if (o(r)) return { version: 1, preference_state: 0 };
+  if (m(r)) return { version: 1, preference_state: 0 };
   if (t) {
-    let t = (await d.GetCookiePreferences(e, {})).Body().toObject().preferences;
+    let t = (await g.GetCookiePreferences(e, {})).Body().toObject().preferences;
     if (t && t.version !== void 0 && t.version != 0) return t;
   }
   try {
-    let e = c(l);
+    let e = v(_);
     if (e) {
       let t = JSON.parse(e);
       if (t && t.version !== void 0 && t.version != 0) return t;
@@ -413,11 +413,11 @@ async function C(e, t, n, r) {
 function w(e) {
   return {
     queryKey: [`CookiePreferences`],
-    queryFn: () => C(e, h.logged_in, v.COUNTRY, v.EREALM),
+    queryFn: () => C(e, d.logged_in, u.COUNTRY, u.EREALM),
   };
 }
 function T() {
-  let e = u();
+  let e = f();
   return r(w(e));
 }
 function E(e) {
@@ -484,7 +484,7 @@ function W(e = !0) {
   }, [t, e]);
 }
 function G(e) {
-  m(H, e);
+  s(H, e);
 }
 function K() {
   V = 2;
@@ -645,7 +645,7 @@ var q = class e extends z.Component {
         {
           onLeave: this.props.autopause ? this.OnPlayerLeftView : void 0,
           ref: this.BindPlayerContainer,
-          className: s(`YoutubePlayer`, this.props.classnames),
+          className: l(`YoutubePlayer`, this.props.classnames),
           children: (0, B.jsx)(i, { className: `YoutubePlayerThrobber` }),
         },
         this.m_strPlayerID,
@@ -653,21 +653,21 @@ var q = class e extends z.Component {
     });
   }
 };
-(_([f], q.prototype, `BindPlayerContainer`, null),
-  _([f], q.prototype, `OnYoutubeScriptsReady`, null),
-  _([f], q.prototype, `CreatePlayer`, null),
-  _([f], q.prototype, `OnPlayerReady`, null),
-  _([f], q.prototype, `OnPlayerStateChange`, null),
-  _([f], q.prototype, `OnError`, null),
-  _([f], q.prototype, `OnPlayerLeftView`, null),
-  _([f], q.prototype, `PlayVideo`, null));
+(h([y], q.prototype, `BindPlayerContainer`, null),
+  h([y], q.prototype, `OnYoutubeScriptsReady`, null),
+  h([y], q.prototype, `CreatePlayer`, null),
+  h([y], q.prototype, `OnPlayerReady`, null),
+  h([y], q.prototype, `OnPlayerStateChange`, null),
+  h([y], q.prototype, `OnError`, null),
+  h([y], q.prototype, `OnPlayerLeftView`, null),
+  h([y], q.prototype, `PlayVideo`, null));
 function J(e) {
   let { video: t, children: n } = e;
   return E(`youtube`)
     ? n
     : (0, B.jsx)(`a`, {
         href: `https://www.youtube.com/watch?v=${t}`,
-        children: y(`#EventCalendar_WatchYouTubeVideo`),
+        children: c(`#EventCalendar_WatchYouTubeVideo`),
       });
 }
 function Y(e) {
@@ -690,19 +690,19 @@ function X(e) {
   let { video: t, autopause: n, className: r } = e,
     i = z.useRef(null),
     a = z.useRef(null),
-    o = z.useRef(void 0),
-    s = z.useCallback(() => {
+    s = z.useRef(void 0),
+    c = z.useCallback(() => {
       typeof i.current?.pauseVideo == `function` && i.current.pauseVideo();
     }, []),
-    c = z.useCallback((e) => {
-      o.current = e.isIntersecting;
+    l = z.useCallback((e) => {
+      s.current = e.isIntersecting;
     }, []),
-    l = g({ onLeave: n ? s : void 0, onIntersectionChange: c }),
-    u = p(a, l);
+    u = o({ onLeave: n ? c : void 0, onIntersectionChange: l }),
+    d = p(a, u);
   return (
     z.useEffect(() => {
       let e = () => {
-          o.current === !1 && s();
+          s.current === !1 && c();
         },
         t = () => {
           a.current &&
@@ -714,9 +714,9 @@ function X(e) {
           (G(t), (i.current = null));
         }
       );
-    }, [n, s]),
+    }, [n, c]),
     (0, B.jsx)(`iframe`, {
-      ref: u,
+      ref: d,
       className: r,
       src: Y(e),
       title: t,

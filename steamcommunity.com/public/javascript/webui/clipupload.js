@@ -2,8 +2,8 @@
  ****/
 
 import { i as e } from "./chunk~f025431ab0.js";
-import { Cr as t, o as n } from "./chunk~d3515eca4e.js";
-import { ln as r, m as i, o as a } from "./chunk~e464778a03.js";
+import { Mr as t, o as n } from "./chunk~d3515eca4e.js";
+import { K as r, et as i, mr as a } from "./chunk~e464778a03.js";
 import { n as o } from "./chunk~0ef0cd2c00.js";
 import { t as s } from "./chunk~198b531c82.js";
 var c = e(t(), 1),
@@ -32,15 +32,15 @@ function m(e) {
   let { clipToUpload: t, finishUpload: n } = e,
     [i, o] = c.useState(!1),
     [s, d] = c.useState(),
-    { fnUploadClip: f } = a(),
+    { fnUploadClip: f } = r(),
     [m, g] = c.useState();
   return t
     ? (0, l.jsxs)(`div`, {
-        className: p,
+        className: `${p} chatEntryChild`,
         children: [
           (0, l.jsx)(u, { clipID: t.clip_id }),
           !i &&
-            (0, l.jsx)(r, {
+            (0, l.jsx)(a, {
               onClick: async () => {
                 o(!0);
                 let { eResult: e, strURL: r } = await f(t.clip_id, ``, ``, 3);

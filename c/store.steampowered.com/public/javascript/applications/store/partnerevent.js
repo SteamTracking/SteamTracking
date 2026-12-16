@@ -1,8 +1,9 @@
 import { _ } from "./chunk~f025431ab0.js";
 import { _, _, _, _, _ } from "./chunk~01cfc309bf.js";
-import { _, _ } from "./chunk~e867464c75.js";
 import { _ } from "./chunk~521597d5f9.js";
 import {
+  _,
+  _,
   _,
   _,
   _,
@@ -2059,7 +2060,7 @@ var _;
 })((_ ||= {}));
 var _ = {
   bBroadcastEnabled: !1,
-  broadcastChatSetting: `hide`,
+  broadcastChatSetting: `remove`,
   default_broadcast_title: `#Broadcast_default_title_dev`,
   localized_broadcast_title: Array(32),
   localized_broadcast_left_image: Array(32),

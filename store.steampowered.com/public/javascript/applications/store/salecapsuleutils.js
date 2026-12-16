@@ -6,21 +6,21 @@ import { _ as n, v as r } from "./chunk~f57d770d64.js";
 import { t as i } from "./chunk~751f63337e.js";
 import { r as a } from "./chunk~a243b6a34b.js";
 import {
-  Cx as o,
-  Ex as s,
-  Pu as c,
-  _u as l,
-  bx as u,
-  kx as d,
-  lS as f,
-  lx as p,
-  nb as m,
-  nu as h,
-  sb as g,
-  tb as _,
-  vx as v,
-  xy as y,
-  yv as b,
+  By as o,
+  Eb as s,
+  Gx as c,
+  Hx as l,
+  Jx as u,
+  Lx as d,
+  OS as f,
+  Ox as p,
+  Pu as m,
+  Rv as h,
+  Zu as g,
+  bb as _,
+  xb as v,
+  yu as y,
+  zx as b,
 } from "./main.js";
 function x(e) {
   return [`StoreBrowsePriceStops`, e];
@@ -30,27 +30,27 @@ function S(e, t) {
   return { queryKey: x(n), queryFn: async () => C(e, n), staleTime: 864e5 };
 }
 async function C(e, t) {
-  let n = d.Init(o);
+  let n = u.Init(l);
   n.Body().set_country_code(t);
-  let r = await s.GetPriceStops(e, n);
+  let r = await c.GetPriceStops(e, n);
   if (!r.BSuccess()) throw `Error loading price stops: ${r.GetErrorMessage()}`;
   return r.Body().toObject().price_stops || [];
 }
 function w(e) {
   return e?.length
     ? [
-        { price: 0, label: g(`#FacetedBrowse_Price_Free`) },
+        { price: 0, label: s(`#FacetedBrowse_Price_Free`) },
         ...e.map((e) => ({
           price: Number(e.amount_in_cents ?? 0) / 100,
-          label: g(`#FacetedBrowse_Price_Under`, e.formatted_amount ?? ``),
+          label: s(`#FacetedBrowse_Price_Under`, e.formatted_amount ?? ``),
         })),
-        { price: void 0, label: g(`#FacetedBrowse_Price_Any`) },
+        { price: void 0, label: s(`#FacetedBrowse_Price_Any`) },
       ]
     : [];
 }
 function T() {
-  let e = b(),
-    n = y(),
+  let e = h(),
+    n = o(),
     { data: r } = t({ ...S(n, e), select: w });
   return r ?? [];
 }
@@ -63,7 +63,7 @@ function D(e, t, n) {
     let e = parseInt(r[0].substring(7));
     if (e > 0) return n && n[e];
   }
-  return g((m.GetWithFallback(r, t) || ``).trim());
+  return s((v.GetWithFallback(r, t) || ``).trim());
 }
 function O(e) {
   return String(e.type) + e.id;
@@ -133,7 +133,7 @@ var M = class e {
   }
 };
 function N(e) {
-  return h.Get().BIsStoreItemMissing(e.id, l(e.type));
+  return y.Get().BIsStoreItemMissing(e.id, m(e.type));
 }
 function P(e, t, n) {
   let r = [];
@@ -146,15 +146,15 @@ function P(e, t, n) {
 }
 function F(e) {
   return (
-    (h.Get().GetStoreItem(e.id, l(e.type))?.GetBestPurchaseOption()
+    (y.Get().GetStoreItem(e.id, m(e.type))?.GetBestPurchaseOption()
       ?.discount_pct ?? 0) > 0
   );
 }
 function I(e) {
   if (!M.Get().GetHomeView()?.localized) return !0;
-  let t = h.Get().GetStoreItem(e.id, l(e.type));
+  let t = y.Get().GetStoreItem(e.id, m(e.type));
   return (
-    !t || c.Get().BIsAnyLanguageEnabled(t.GetAllLanguagesWithSomeSupport())
+    !t || g.Get().BIsAnyLanguageEnabled(t.GetAllLanguagesWithSomeSupport())
   );
 }
 async function L(e, t, n) {
@@ -163,46 +163,46 @@ async function L(e, t, n) {
     a = e.filter((e) => e.type === `sub`).map((e) => e.id),
     o = e.filter((e) => e.type === `bundle`).map((e) => e.id);
   {
-    let e = r.filter((e) => !h.Get().BHasApp(e, t)),
-      n = a.filter((e) => !h.Get().BHasApp(e, t)),
-      i = o.filter((e) => !h.Get().BHasApp(e, t));
+    let e = r.filter((e) => !y.Get().BHasApp(e, t)),
+      n = a.filter((e) => !y.Get().BHasApp(e, t)),
+      i = o.filter((e) => !y.Get().BHasApp(e, t));
     (e.length > 0 || n.length > 0 || i.length > 0) &&
       (await Promise.all([
-        h.Get().QueueMultipleAppRequests(e, t),
-        h.Get().QueueMultiplePackageRequests(n, t),
-        h.Get().QueueMultipleBundleRequests(i, t),
+        y.Get().QueueMultipleAppRequests(e, t),
+        y.Get().QueueMultiplePackageRequests(n, t),
+        y.Get().QueueMultipleBundleRequests(i, t),
       ]));
   }
   let s = new Set();
   (o?.forEach((e) => {
-    h.Get()
+    y.Get()
       .GetBundle(e)
       ?.GetIncludedAppIDs()
       .forEach((e) => s.add(e));
   }),
     a?.forEach((e) => {
-      h.Get()
+      y.Get()
         .GetPackage(e)
         ?.GetIncludedAppIDs()
         .forEach((e) => s.add(e));
     }));
-  let c = Array.from(s).filter((e) => !h.Get().BHasApp(e, t));
+  let c = Array.from(s).filter((e) => !y.Get().BHasApp(e, t));
   if (
-    (c.length > 0 && (await h.Get().QueueMultipleAppRequests(c, t)),
+    (c.length > 0 && (await y.Get().QueueMultipleAppRequests(c, t)),
     r.forEach((e) => s.add(e)),
     n)
   ) {
     let e = Array.from(s)
       .map((e) => {
-        let t = h.Get().GetApp(e)?.GetParentAppID();
+        let t = y.Get().GetApp(e)?.GetParentAppID();
         return t ? (s.add(t), t) : null;
       })
       .filter((e) => e !== null)
-      .filter((e) => !h.Get().BHasApp(e, t));
-    e.length > 0 && (await h.Get().QueueMultipleAppRequests(e, t));
+      .filter((e) => !y.Get().BHasApp(e, t));
+    e.length > 0 && (await y.Get().QueueMultipleAppRequests(e, t));
   }
   return Array.from(s).filter((e) => {
-    let t = h.Get().GetApp(e);
+    let t = y.Get().GetApp(e);
     return t && !t.GetParentAppID();
   });
 }
@@ -213,7 +213,7 @@ var R = {
 };
 function z(e, t = !1) {
   if (!e) return !0;
-  let n = c.Get();
+  let n = g.Get();
   if (
     (f(n.BIsLoaded(), `Dynamic Store not loaded`),
     !t && e.GetStoreItemType() == 0)
@@ -243,26 +243,26 @@ async function B(e, t, n, r) {
   let i = 0,
     o = 0,
     s = [];
-  (await c.Get().HintLoad(), await L(e, a, t));
+  (await g.Get().HintLoad(), await L(e, a, t));
   for (let a of e) {
-    let e = h.Get().GetStoreItem(a.id, l(a.type));
+    let e = y.Get().GetStoreItem(a.id, m(a.type));
     if (!e) {
       i++;
       continue;
     }
-    let u = e
+    let c = e
       .GetIncludedAppIDs()
-      .map((e) => h.Get().GetApp(e))
+      .map((e) => y.Get().GetApp(e))
       .filter((e) => !!e);
-    if ((u.push(e), t)) {
-      let e = new Set(u.map((e) => e.GetParentAppID()).filter((e) => !!e)),
+    if ((c.push(e), t)) {
+      let e = new Set(c.map((e) => e.GetParentAppID()).filter((e) => !!e)),
         t = Array.from(e)
-          .map((e) => h.Get().GetApp(e))
+          .map((e) => y.Get().GetApp(e))
           .filter((e) => !!e);
-      t && u.push(...t);
+      t && c.push(...t);
     }
-    u.some((e) => (r || z)(e))
-      ? (o++, n && (c.Get().BIsStoreItemOwned(e) || n.push(a)))
+    c.some((e) => (r || z)(e))
+      ? (o++, n && (g.Get().BIsStoreItemOwned(e) || n.push(a)))
       : s.push(a);
   }
   return s;
@@ -275,35 +275,35 @@ async function V(e, t, n, r, i, a, o) {
       i
         ? (e) =>
             !e ||
-            c.Get().BExcludesContentDescriptor(e.GetContentDescriptorIDs()) ||
-            c.Get().BExcludeTagIDs(e.GetTagIDs())
+            g.Get().BExcludesContentDescriptor(e.GetContentDescriptorIDs()) ||
+            g.Get().BExcludeTagIDs(e.GetTagIDs())
         : z,
     ),
-    u = [];
+    c = [];
   for (let e of s) {
-    let t = h.Get().GetStoreItem(e.id, l(e.type));
+    let t = y.Get().GetStoreItem(e.id, m(e.type));
     if (!t) continue;
     let i = t?.GetIncludedAppIDsOrSelf(),
       s = !1;
-    (n && (s ||= i.every((e) => c.Get().BIsGameOwned(e))),
-      r && (s ||= i.every((e) => c.Get().BIsGameWishlisted(e))),
-      a && (s ||= i.every((e) => c.Get().BIsGameIgnored(e))),
-      s ? o && o.push(e) : u.push(e));
+    (n && (s ||= i.every((e) => g.Get().BIsGameOwned(e))),
+      r && (s ||= i.every((e) => g.Get().BIsGameWishlisted(e))),
+      a && (s ||= i.every((e) => g.Get().BIsGameIgnored(e))),
+      s ? o && o.push(e) : c.push(e));
   }
-  return u;
+  return c;
 }
 function H() {
-  let e = c.Get();
+  let e = g.Get();
   if (e.BIsLoaded())
     return {
-      bSignedIn: !!u.logged_in,
+      bSignedIn: !!b.logged_in,
       ePrimaryLanguage: e.GetPrimaryLanguage(),
       setSecondaryLanguages: e.GetSecondaryLanguages(),
       setExcludedContentDescriptors: new Set(e.ExcludedContentDescriptor),
     };
 }
 function U() {
-  return E(_, v.COUNTRY);
+  return E(_, d.COUNTRY);
 }
 function W(e) {
   return !(

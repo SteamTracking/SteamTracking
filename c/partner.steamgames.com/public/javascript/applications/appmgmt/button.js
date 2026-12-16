@@ -1,6 +1,7 @@
 import { _, _, _, _, _ } from "./chunk~de7f2df91c.js";
-import { _, _ } from "./chunk~25a6634263.js";
-import { _, _ } from "./chunk~971d501580.js";
+import { _ } from "./chunk~25a6634263.js";
+import { _ } from "./chunk~bd90a5fce7.js";
+import { _, _, _ } from "./chunk~95681666c7.js";
 import { _, _ } from "./chunk~5f339e9a5f.js";
 import { _, _, _ } from "./chunk~a292304e38.js";
 import { _ } from "./chunk~b066ecd357.js";
@@ -10,6 +11,7 @@ var _ = _(_(), 1),
     Button: () => _,
     Icon: () => _,
     MinWidth: () => _,
+    SimpleFocus: () => _,
     "Size-1": () => _,
     "Size-2": () => _,
     "Size-3": () => _,
@@ -23,6 +25,7 @@ var _ = _(_(), 1),
     default: () => _,
   }),
   _ = `Yyx5Rkc0C04-`,
+  _ = `LLan086m3yE-`,
   _ = `_-56FHcFNl2U-`,
   _ = `hRuF7XXiT3w-`,
   _ = `j8iZOirRLc8-`,
@@ -37,6 +40,7 @@ var _ = _(_(), 1),
   _ = `n-Q3jnI7IeY-`,
   _ = {
     Button: _,
+    SimpleFocus: _,
     "Size-1": `_-56FHcFNl2U-`,
     Icon: _,
     "Size-2": `j8iZOirRLc8-`,
@@ -174,6 +178,7 @@ function _(_) {
       : _,
     _ = _ ? void 0 : _,
     _ = _ ?? _?.focusable ?? !!_,
+    _ = _ && (_ || !!_),
     _ = _(`Button`, _),
     _ = {
       type: `button`,
@@ -184,16 +189,17 @@ function _(_) {
           size: _,
           minWidth: _,
           color: _,
-          className: (0, _.default)(_, _ && `hRuF7XXiT3w-`),
+          className: (0, _.default)(_, _ && `hRuF7XXiT3w-`, _ ? _() : _),
           onClick: _,
         },
         _,
       ),
       children: _,
     };
-  return _ && (_ || _)
+  return _
     ? (0, _.jsx)(_, {
         ..._,
+        noFocusRing: !0,
         ...(_ || {}),
         focusable: _,
       })
@@ -221,7 +227,7 @@ function _(_) {
         variant: _,
         size: _,
         minWidth: _,
-        className: (0, _.default)(_, _ && `hRuF7XXiT3w-`, _()),
+        className: (0, _.default)(_, _ && `hRuF7XXiT3w-`, _, _()),
       },
       _,
     );

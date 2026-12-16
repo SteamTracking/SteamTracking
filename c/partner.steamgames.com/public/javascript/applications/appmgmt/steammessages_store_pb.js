@@ -1,5 +1,5 @@
 import { _, _, _, _, _, _, _, _, _, _, _, _, _ } from "./chunk~de7f2df91c.js";
-import { _, _, _, _ } from "./chunk~44f252525d.js";
+import { _, _, _, _ } from "./chunk~c0bc1e08f9.js";
 var _ = _(_(), 1),
   _ = class _ extends _.Message {
     static ImplementsStaticInterface() {}

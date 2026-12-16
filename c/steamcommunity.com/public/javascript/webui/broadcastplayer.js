@@ -183,74 +183,74 @@ import {
   _,
   _,
   _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
 } from "./chunk~e464778a03.js";
-import {
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-} from "./chunk~37ff8cec8b.js";
 import { _, _, _, _, _ } from "./chunk~0ef0cd2c00.js";
-import { _, _, _, _, _, _, _, _ } from "./chunk~10c934b72c.js";
+import { _, _, _, _ } from "./chunk~10c934b72c.js";
+import { _, _, _, _ } from "./chunk~e868a3b432.js";
+import { _, _ } from "./chunk~fc8a9e4879.js";
 function _(_) {
   return Object.prototype.toString.call(_) === `[object Object]`;
 }
@@ -1607,6 +1607,9 @@ function _() {
     enabled: !0,
   };
 }
+function _() {
+  return _(_());
+}
 function _(_) {
   let _ = _.getQueryData(_(_.accountid));
   return (_ && !_.bLoaded && _(_), _ ?? _());
@@ -1804,9 +1807,24 @@ function _(_, _ = `height`, _ = 250) {
   );
 }
 async function _(_) {
+  return _(
+    `${_.COMMUNITY_BASE_URL}ogg/${_}/ajaxgetvanityandclanid/?origin=${location.origin}`,
+  );
+}
+async function _(_) {
   let _ = _.InitFromClanID(_, _.EUNIVERSE);
   return _(
     `${_.COMMUNITY_BASE_URL}gid/${_.ConvertTo64BitString()}/ajaxgetvanityandclanid/?origin=${location.origin}`,
+  );
+}
+async function _(_) {
+  return _(
+    `${_.COMMUNITY_BASE_URL}groups/${_}/ajaxgetvanityandclanid/?origin=${location.origin}`,
+  );
+}
+async function _(_) {
+  return _(
+    `${_.COMMUNITY_BASE_URL}games/${_}/ajaxgetvanityandclanid/?origin=${location.origin}`,
   );
 }
 async function _(_) {
@@ -1826,6 +1844,10 @@ function _(_) {
 }
 function _(_, _ = `group`) {
   return [`vanitytoclanid`, _, _?.toLocaleLowerCase()];
+}
+function _(_) {
+  let _ = _?.[0];
+  return _ == `clantoclaninfo` || _ == `apptoclanid` || _ == `vanitytoclanid`;
 }
 var _ = new WeakSet();
 function _(_) {
@@ -1873,6 +1895,9 @@ function _(_, _) {
     _
   );
 }
+function _(_, _) {
+  for (let _ of _) _(_, _);
+}
 function _(_) {
   let _ = _();
   return _(_(_, _));
@@ -1887,6 +1912,65 @@ function _(_, _) {
       select: _,
     }
   );
+}
+function _(_, _) {
+  return (
+    _(_),
+    {
+      queryKey: _(_),
+      queryFn: async () => _(_, await _(_))?.clanAccountID ?? null,
+      enabled: !!_,
+    }
+  );
+}
+function _(_, _, _ = `group`) {
+  return (
+    _(_),
+    {
+      queryKey: _(_, _),
+      queryFn: async () => {
+        if (_ == `store`) {
+          let _ = _.getQueryData(_(_, `group`));
+          if (_) return _;
+        }
+        return (
+          _(_, _ == `store` ? await _(_) : await _(_))?.clanAccountID ?? null
+        );
+      },
+      enabled: !!_,
+    }
+  );
+}
+function _(_) {
+  return _.isPending ? void 0 : (_.data ?? null);
+}
+function _(_, _ = `group`) {
+  let _ = _(),
+    _ = _(_(_, _, _));
+  return _(_ ? _(_) : void 0);
+}
+function _(_, _) {
+  if (_) return _(_.getQueryData(_(_))) ?? void 0;
+}
+function _(_, _) {
+  if (_) return _(_.getQueryData(_(_)), _);
+}
+function _(_, _, _) {
+  if (!_) return;
+  let _ = _ ? [_] : [`store`, `group`];
+  for (let _ of _) {
+    let _ = _(_.getQueryData(_(_, _)), _);
+    if (_) return _;
+  }
+}
+async function _(_, _) {
+  return _ ? _(await _.fetchQuery(_(_, _))) : null;
+}
+async function _(_, _) {
+  return _ ? _(await _.fetchQuery(_(_, _)), _) : null;
+}
+async function _(_, _, _ = `group`) {
+  return _ ? _(await _.fetchQuery(_(_, _, _)), _) : null;
 }
 async function _(_) {
   let _ = {
@@ -2874,22 +2958,8 @@ var _ = _(_(), 1),
   }
   _.GetDevPagesForPartner = _;
 })((_ ||= {}));
-function _(_) {
-  let _ = _?.jsondata?.read_more_link;
-  if (!_) return;
-  let _ = _(_).toLocaleLowerCase();
-  return _ ? [_] : void 0;
-}
-function _(_, _) {
-  return _(_, _(_));
-}
-function _(_, _) {
-  if (!_) return ``;
-  if (!_(_)) return _(_);
-  let _ = _(_, _) ? _(_) : _;
-  return (_.IN_CLIENT ? `steam://openurl_external/` : ``) + _;
-}
-var _ = `qkhMGgZoiEA-`;
+var _ = `Og4Odc3VLI8-`,
+  _ = `qkhMGgZoiEA-`;
 function _(_) {
   let { children: _, ..._ } = _;
   return (0, _.jsx)(_, {
@@ -2901,7 +2971,135 @@ function _(_) {
     }),
   });
 }
+function _(_, _, _, _) {
+  _.useEffect(() => {
+    let _ = (_) => {
+      _.key === _ && (_(_), _ && _.preventDefault(), _ && _.stopPropagation());
+    };
+    return (
+      document.addEventListener(`keydown`, _),
+      () => document.removeEventListener(`keydown`, _)
+    );
+  }, [_, _, _, _]);
+}
+var _ = `oliNocjo3ok-`,
+  _ = `x3qY8Eev7UU-`,
+  _ = `_3lYhLNSBOpE-`,
+  _ = `tyYNnQMYYyw-`,
+  _ = `-WD8g17w7iA-`;
+function _() {
+  let [_, _] = _.useState(void 0),
+    _ = _.useCallback(() => _(void 0), []);
+  return [
+    _,
+    (0, _.jsx)(_, {
+      active: _ !== void 0,
+      children: (0, _.jsx)(_, {
+        closeModal: _,
+        rgImageURL: _,
+      }),
+    }),
+  ];
+}
+function _(_) {
+  let { closeModal: _, rgImageURL: _ } = _,
+    [_, _] = _.useState(0),
+    _ = _?.length ?? 0,
+    _ = _.useCallback(() => {
+      _(_ == 0 ? _ - 1 : _ - 1);
+    }, [_, _]),
+    _ = _.useCallback(() => {
+      _ && _ + 1 >= _ ? _(0) : _(_ + 1);
+    }, [_, _, _]);
+  return (0, _.jsxs)(_, {
+    title: _(`#SaleTech_Screenshot_Viewer`),
+    bAllowFullSize: !0,
+    bOKDisabled: !0,
+    closeModal: _,
+    bHideCloseIcon: !0,
+    modalClassName: _,
+    children: [
+      (0, _.jsx)(_, {
+        index: _,
+        numElements: _?.length || 0,
+        fnForward: _,
+        fnBackwards: _,
+        fnClose: _,
+        bCircular: !0,
+      }),
+      (0, _.jsx)(`div`, {
+        className: _,
+        children: (0, _.jsx)(`img`, {
+          className: _,
+          src: _?.[_],
+          alt: ``,
+        }),
+      }),
+    ],
+  });
+}
+function _(_) {
+  let {
+    index: _,
+    numElements: _,
+    fnForward: _,
+    fnBackwards: _,
+    fnClose: _,
+    bCircular: _,
+  } = _;
+  (_(`ArrowLeft`, () => _?.(), !0, !0),
+    _(`Left`, () => _?.(), !0, !0),
+    _(`ArrowRight`, () => _?.(), !0, !0),
+    _(`Right`, () => _?.(), !0, !0),
+    _(`Escape`, () => _ && _(), !0, !0),
+    _(`Esc`, () => _ && _(), !0, !0));
+  let _ = _ > 1;
+  return (0, _.jsxs)(`div`, {
+    className: _,
+    children: [
+      _ &&
+        (0, _.jsxs)(_.Fragment, {
+          children: [
+            (0, _.jsx)(`button`, {
+              type: `button`,
+              className: _(
+                `-WD8g17w7iA-`,
+                _ === 0 && !_ ? `apJ9YvEIT9k-` : null,
+              ),
+              onClick: _,
+              "aria-label": _(`#Carousel_Prev`),
+              children: (0, _.jsx)(_, {
+                angle: 270,
+              }),
+            }),
+            (0, _.jsx)(`button`, {
+              type: `button`,
+              className: _(
+                `-WD8g17w7iA-`,
+                _ === _ - 1 && !_ ? `apJ9YvEIT9k-` : null,
+              ),
+              onClick: _,
+              "aria-label": _(`#Carousel_Next`),
+              children: (0, _.jsx)(_, {
+                angle: 90,
+              }),
+            }),
+          ],
+        }),
+      (0, _.jsx)(`button`, {
+        type: `button`,
+        className: _,
+        onClick: _,
+        "aria-label": _(`#Button_Close`),
+        children: (0, _.jsx)(_, {}),
+      }),
+    ],
+  });
+}
 var _ = `700px`;
+function _() {
+  return window.innerWidth < parseInt(_);
+}
 function _() {
   let _ = _();
   return (
@@ -2913,6 +3111,73 @@ function _() {
       [_],
     ),
     window.innerWidth < parseInt(_)
+  );
+}
+var _ = `xq-I5249Blg-`,
+  _ = `_-8Ur6QivGZk-`,
+  _ = 1.3,
+  _ = 3,
+  _ = 256;
+function _(_) {
+  let [_, _] = (0, _.useState)(!1),
+    [_, _] = (0, _.useState)({
+      naturalWidth: 0,
+      naturalHeight: 0,
+      displayWidth: 0,
+      displayHeight: 0,
+    }),
+    _ = (0, _.useRef)(null),
+    [_, _] = _();
+  return (
+    (0, _.useEffect)(() => {
+      _.naturalWidth > _.displayWidth * _ &&
+        _.naturalHeight > _.displayHeight * _ &&
+        _.naturalWidth > _ &&
+        _.naturalWidth / _.naturalHeight < _ &&
+        _(!0);
+    }, [_]),
+    _
+      ? (0, _.jsxs)(`span`, {
+          className: _,
+          children: [
+            _,
+            (0, _.jsx)(`span`, {
+              className: _,
+              children: (0, _.jsx)(_, {}),
+            }),
+            (0, _.jsx)(`img`, {
+              ..._,
+              className: _({
+                ...(_.className && {
+                  [_.className]: !0,
+                }),
+              }),
+              onClick: (_) => {
+                _.src && _([_.src]);
+              },
+            }),
+          ],
+        })
+      : (0, _.jsx)(`img`, {
+          ..._,
+          ref: _,
+          onLoad: (_) => {
+            if (!_.currentTarget.closest(`a`) && !_()) {
+              let {
+                naturalWidth: _,
+                naturalHeight: _,
+                width: _,
+                height: _,
+              } = _.currentTarget;
+              _({
+                naturalWidth: _,
+                naturalHeight: _,
+                displayWidth: _,
+                displayHeight: _,
+              });
+            }
+          },
+        })
   );
 }
 function _(_) {
@@ -2941,6 +3206,45 @@ function _(_) {
         src: _[_],
         crossOrigin: _,
         onError: _,
+        loading: _ ? `lazy` : void 0,
+        width: _,
+        height: _,
+        alt: _,
+      });
+}
+function _(_) {
+  let [_, _] = _.useState(!1),
+    {
+      className: _,
+      src: _,
+      lazyLoad: _,
+      width: _,
+      height: _,
+      alt: _,
+      crossOrigin: _,
+    } = _;
+  return _
+    ? (0, _.jsxs)(`div`, {
+        className: _,
+        children: [
+          (0, _.jsx)(`p`, {
+            children: _(`#Image_ErrorTitle`, _),
+          }),
+          (0, _.jsx)(`ul`, {
+            children: (0, _.jsx)(`li`, {
+              children: _(`#Image_Error_msg1`),
+            }),
+          }),
+          (0, _.jsx)(`p`, {
+            children: _(`#Image_Error_suggestion`),
+          }),
+        ],
+      })
+    : (0, _.jsx)(_, {
+        className: _,
+        src: _,
+        onError: () => _(!0),
+        crossOrigin: _,
         loading: _ ? `lazy` : void 0,
         width: _,
         height: _,
@@ -3530,7 +3834,7 @@ var _ = class _ extends _.Message {
           fields: {
             context: {
               _: 2,
-              _,
+              _: _,
             },
             data_request: {
               _: 3,
@@ -30182,6 +30486,25 @@ function _(_, _) {
   return (0, _.useMemo)(() => _(_, _), [_, _]);
 }
 function _(_, _) {
+  return (0, _.useMemo)(() => _(_, _), [_, _]);
+}
+function _(_, _) {
+  switch (_) {
+    case `sub`:
+      return {
+        packageid: _,
+      };
+    case `bundle`:
+      return {
+        bundleid: _,
+      };
+    default:
+      return {
+        appid: _,
+      };
+  }
+}
+function _(_, _) {
   switch (_) {
     case `sub`:
       return {
@@ -32556,6 +32879,11 @@ var _ = class _ extends _.Message {
             navdata: {
               _: 3,
               _: _,
+            },
+            navdata_appid: {
+              _: 4,
+              _: _.readUint32,
+              _: _.writeUint32,
             },
           },
         }),
@@ -35332,7 +35660,7 @@ async function _(_, _, _, _, _) {
   let _ = await _.json();
   return [_?.success ? 1 : 2, _?.contents];
 }
-async function _(_, _, _, _) {
+async function _(_, _, _, _, _) {
   let _ = _.Init(_);
   if (!_ || _.length === 0)
     return (
@@ -35354,6 +35682,7 @@ async function _(_, _, _, _) {
           _.gift_info(!0).set_accountid_giftee(_.nAccountIDGiftee)));
   }),
     _ && _.Body().set_navdata(_.fromObject(_(_))),
+    _ && _ && _.Body().set_navdata_appid(_),
     _.Body().set_user_country(_));
   let _ = await _.AddItemsToCart(_, _);
   return (
@@ -36323,10 +36652,66 @@ async function _(_) {
   if (_[_]) return await _[_]();
 }
 var _ = _(_),
+  _ = `_5uN-ZG0AdmQ-`,
   _ = `JuZBiq95wYE-`;
 function _(_) {
   let _ = _.GetELanguageFallback(_);
   return _ == _ ? `${_}` : `${_}_${_}`;
+}
+function _(_) {
+  return _ ? _(new _(_.clanSteamID64), _.event) : null;
+}
+async function _(_, _) {
+  let _ = new URLSearchParams();
+  (_.clanAccountID && _.set(`clan_accountid`, String(_.clanAccountID)),
+    _.appid && _.set(`appid`, String(_.appid)),
+    _.eventGID && _.set(`event_gid`, _.eventGID),
+    _.announcementGID && _.set(`announcement_gid`, _.announcementGID),
+    _.set(`lang_list`, _(_)),
+    _.set(`last_modified_time`, `0`),
+    _.set(`origin`, window.location.origin));
+  let _ = _.STORE_BASE_URL + `events/ajaxgetpartnerevent?` + _.toString(),
+    _ = await fetch(_);
+  if (!_._) throw Error(`${_} answered ${_.status}`);
+  let _ = await _.json();
+  return _.success !== 1 || !_.event?.clan_steamid
+    ? null
+    : {
+        clanSteamID64: _.event.clan_steamid,
+        event: _.event,
+      };
+}
+function _(_, _) {
+  return [
+    `LinkedPartnerEvent`,
+    _.clanAccountID,
+    _.appid,
+    _.eventGID,
+    _.announcementGID,
+    _,
+  ];
+}
+function _(_) {
+  return (
+    !!_ &&
+    (!!_.clanAccountID || !!_.appid) &&
+    (!!_.eventGID || !!_.announcementGID)
+  );
+}
+function _(_, _) {
+  let _ = _(_);
+  return {
+    queryKey: _(_ ?? {}, _),
+    queryFn: () => _(_ ?? {}, _),
+    select: _,
+    enabled: _,
+    staleTime: 36e5,
+    retry: !1,
+  };
+}
+function _(_) {
+  let _ = _(_.LANGUAGE);
+  return _(_(_, _));
 }
 function _(_) {
   return _?.clan_steamid ? _(new _(_.clan_steamid), _) : null;
@@ -36373,7 +36758,13 @@ function _(_) {
     _ = _(_);
   return _(_(_, _, _));
 }
-var _ = `yYL-OrX9PtQ-`,
+var _ = `-znUDBPGuEA-`,
+  _ = `_0UzWiVhBe8U-`,
+  _ = `befdhdeb-HY-`,
+  _ = `b8sg2eHFI5U-`,
+  _ = `_6h-Izitskl8-`,
+  _ = `yYL-OrX9PtQ-`,
+  _ = `DPUYf3XM-3s-`,
   _ = `fUnUYx6wf8w-`,
   _ = `QHCzNft3fEc-`,
   _ = `ewL7epZsubk-`,
@@ -36694,7 +37085,12 @@ function _(_) {
   return _.GetSaleURL(_?.GetCreatorHomeURL(`developer`));
 }
 function _(_) {
-  if (!_) return;
+  if (
+    !_ ||
+    typeof document > `u` ||
+    !document.getElementById(`application_config`)
+  )
+    return;
   let _ = _(`creator_home_list_info`, `application_config`);
   if (typeof _ != `object` || !_ || Array.isArray(_)) return;
   let _ = _[_];
@@ -36900,7 +37296,8 @@ _((_) => {
     _ = _ !== void 0,
     { data: _ } = _(_ ? void 0 : _(_)),
     _ = (_ ? _ : _) ?? void 0,
-    _ = _.link || _(_) || _(_);
+    _ = _.link || _(_) || _(_),
+    _ = _ && _(_, _.STORE_BASE_URL);
   if (
     (_.useEffect(() => {
       _?.(_);
@@ -37491,6 +37888,23 @@ function _(_) {
     ? _.GetAccountID()
     : Number(_);
 }
+function _() {
+  let { isPending: _ } = _();
+  return [_, _.Get()];
+}
+var _ = `yFKurY5xd-8-`,
+  _ = `x-jXNI-s184-`,
+  _ = `aG-OF9IYlE8-`,
+  _ = `Ef8xOk5PJbg-`,
+  _ = `RTkq2WI2bK4-`,
+  _ = `_4vRcmVJ4gN8-`,
+  _ = `eEhfnGythD0-`,
+  _ = `qtB6DnXH-bs-`,
+  _ = `hBOvJNgGqZc-`,
+  _ = `_0EeL7NnvnjU-`,
+  _ = `L-E-bGfH1Sw-`,
+  _ = `-pV6HCIaaqM-`,
+  _ = `MUbRKQFMT7E-`;
 function _(_, _, _) {
   return {
     queryKey: _(_),
@@ -38490,7 +38904,7 @@ var _ = class _ extends _.Message {
             },
             context: {
               _: 5,
-              _,
+              _: _,
             },
           },
         }),
@@ -38692,7 +39106,7 @@ var _ = class _ extends _.Message {
             },
             context: {
               _: 5,
-              _,
+              _: _,
             },
           },
         }),

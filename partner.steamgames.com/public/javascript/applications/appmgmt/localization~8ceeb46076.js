@@ -9,41 +9,35 @@ import {
   tn as i,
   vt as a,
 } from "./chunk~de7f2df91c.js";
-import { s as o } from "./chunk~25a6634263.js";
-import {
-  Fn as s,
-  In as c,
-  On as l,
-  Pn as u,
-  Xa as d,
-  gn as f,
-  kn as p,
-} from "./chunk~1fa4b8f2ff.js";
-import { l as m, r as h, s as g, t as _ } from "./chunk~9a06851bec.js";
-import { E as v } from "./chunk~44f252525d.js";
+import { On as o, gn as s, kn as c } from "./chunk~1fa4b8f2ff.js";
+import { r as l, t as u } from "./chunk~f23141dfba.js";
+import { o as d } from "./chunk~c0bc1e08f9.js";
+import { a as f, lt as p, o as m, s as h } from "./chunk~31ad425656.js";
+import { i as g } from "./chunk~bd90a5fce7.js";
+import { r as _, t as v } from "./chunk~9a06851bec.js";
 var y = n(e());
 function b(e, t = ``, n = null) {
   return T.InstrumentLink(e, t, n);
 }
 function x(e, n, r) {
-  let i = h();
+  let i = _();
   return y.useMemo(() => {
-    let a = u(e).toLowerCase(),
-      o = u(t.COMMUNITY_BASE_URL).toLowerCase(),
-      s = u(t.STORE_BASE_URL).toLowerCase();
-    return a === o || a === s ? _(i, e, n, r) : e;
+    let a = f(e).toLowerCase(),
+      o = f(t.COMMUNITY_BASE_URL).toLowerCase(),
+      s = f(t.STORE_BASE_URL).toLowerCase();
+    return a === o || a === s ? v(i, e, n, r) : e;
   }, [i, e, n, r]);
 }
 function S(e, t, n = null) {
   let r = w(t, n),
-    i = t ? g.GetCuratorClanIDParam(t) : null;
-  return g.AddNavParamToURL(e, r, i);
+    i = t ? u.GetCuratorClanIDParam(t) : null;
+  return u.AddNavParamToURL(e, r, i);
 }
 function C(e, t, n, r = null) {
   let i = S(e, t, r);
   if (n && Object.keys(n).length > 0)
     try {
-      let e = new URL(m(i)),
+      let e = new URL(l(i)),
         t = new URLSearchParams(e.search);
       return (
         Object.entries(n).forEach(([e, n]) => {
@@ -80,25 +74,25 @@ var T = class e {
     }
     static InstrumentLink(t, n, r = null) {
       let i = e.GetLinkParam(n, r),
-        a = typeof n == `string` ? null : g.GetCuratorClanIDParam(n);
-      return g.AddNavParamToURL(t, i, a);
+        a = typeof n == `string` ? null : u.GetCuratorClanIDParam(n);
+      return u.AddNavParamToURL(t, i, a);
     }
     static GetLinkParam(t, n = null) {
       let r;
       if (typeof t != `string`) {
-        if (t.domain) return g.GetSNRLinkParam(t, n);
+        if (t.domain) return u.GetSNRLinkParam(t, n);
         r = t.feature || ``;
       }
       let i;
       if (!e.sm_strComputedLinkPrefix && !e.ComputeStaticLinkPrefix())
         return null;
       i = e.sm_strComputedLinkPrefix;
-      let a = g.EncodeEventComponent(r);
+      let a = u.EncodeEventComponent(r);
       return (a && ((i += `_` + a), n && (i += `_` + n)), i);
     }
     static ComputeStaticLinkPrefix() {
       return e.sm_strDomain
-        ? ((e.sm_strComputedLinkPrefix = g.ComputeLinkPrefix(
+        ? ((e.sm_strComputedLinkPrefix = u.ComputeLinkPrefix(
             e.sm_strDomain,
             e.sm_strController,
             e.sm_strMethod,
@@ -116,16 +110,16 @@ var T = class e {
 function D(e) {
   let t = e?.jsondata?.read_more_link;
   if (!t) return;
-  let n = u(t).toLocaleLowerCase();
+  let n = f(t).toLocaleLowerCase();
   return n ? [n] : void 0;
 }
 function O(e, t) {
-  return l(e, D(t));
+  return o(e, D(t));
 }
 function k(e, n) {
   if (!e) return ``;
-  if (!l(e)) return c(e);
-  let r = O(e, n) ? p(e) : e;
+  if (!o(e)) return h(e);
+  let r = O(e, n) ? c(e) : e;
   return (t.IN_CLIENT ? `steam://openurl_external/` : ``) + r;
 }
 function A(e, t, n) {
@@ -136,18 +130,18 @@ var j = (e) => {
     let { url: t, event: n, className: r, style: i } = e,
       a = x(t);
     a = k(a, n);
-    let c = l(a) ? `noopener nofollow` : void 0,
-      u =
+    let c = o(a) ? `noopener nofollow` : void 0,
+      l =
         typeof e.children == `string` &&
         e.children.length > 0 &&
         t &&
         !t.startsWith(`steam://`)
-          ? s(t)
+          ? m(t)
           : void 0;
-    return (0, E.jsx)(f, {
-      toolTipContent: u,
+    return (0, E.jsx)(s, {
+      toolTipContent: l,
       direction: `top`,
-      children: (0, E.jsx)(o, {
+      children: (0, E.jsx)(g, {
         className: r,
         href: a,
         rel: c,
@@ -159,73 +153,73 @@ var j = (e) => {
   },
   M = {};
 ((M.arabic = () =>
-  d(() => import(`./chunk~2db238c0f4.js`), [], import.meta.url)),
+  p(() => import(`./chunk~2db238c0f4.js`), [], import.meta.url)),
   (M.brazilian = () =>
-    d(() => import(`./chunk~3044d234ba.js`), [], import.meta.url)),
+    p(() => import(`./chunk~3044d234ba.js`), [], import.meta.url)),
   (M.bulgarian = () =>
-    d(() => import(`./chunk~01db69dc19.js`), [], import.meta.url)),
+    p(() => import(`./chunk~01db69dc19.js`), [], import.meta.url)),
   (M.czech = () =>
-    d(() => import(`./chunk~f4d9ad7041.js`), [], import.meta.url)),
+    p(() => import(`./chunk~f4d9ad7041.js`), [], import.meta.url)),
   (M.danish = () =>
-    d(() => import(`./chunk~1eca88ee2f.js`), [], import.meta.url)),
+    p(() => import(`./chunk~1eca88ee2f.js`), [], import.meta.url)),
   (M.dutch = () =>
-    d(() => import(`./chunk~ceb7dcfb8b.js`), [], import.meta.url)),
+    p(() => import(`./chunk~ceb7dcfb8b.js`), [], import.meta.url)),
   (M.english = () =>
-    d(() => import(`./chunk~456d0392b7.js`), [], import.meta.url)),
+    p(() => import(`./chunk~456d0392b7.js`), [], import.meta.url)),
   (M.finnish = () =>
-    d(() => import(`./chunk~01ed01ea05.js`), [], import.meta.url)),
+    p(() => import(`./chunk~01ed01ea05.js`), [], import.meta.url)),
   (M.french = () =>
-    d(() => import(`./chunk~3126638495.js`), [], import.meta.url)),
+    p(() => import(`./chunk~3126638495.js`), [], import.meta.url)),
   (M.german = () =>
-    d(() => import(`./chunk~d728c5ec5f.js`), [], import.meta.url)),
+    p(() => import(`./chunk~d728c5ec5f.js`), [], import.meta.url)),
   (M.greek = () =>
-    d(() => import(`./chunk~501aa82e4e.js`), [], import.meta.url)),
+    p(() => import(`./chunk~501aa82e4e.js`), [], import.meta.url)),
   (M.hungarian = () =>
-    d(() => import(`./chunk~963ceb2486.js`), [], import.meta.url)),
+    p(() => import(`./chunk~963ceb2486.js`), [], import.meta.url)),
   (M.indonesian = () =>
-    d(() => import(`./chunk~6f8f401629.js`), [], import.meta.url)),
+    p(() => import(`./chunk~6f8f401629.js`), [], import.meta.url)),
   (M.italian = () =>
-    d(() => import(`./chunk~525d1d36ed.js`), [], import.meta.url)),
+    p(() => import(`./chunk~525d1d36ed.js`), [], import.meta.url)),
   (M.japanese = () =>
-    d(() => import(`./chunk~4bfc8cee08.js`), [], import.meta.url)),
+    p(() => import(`./chunk~4bfc8cee08.js`), [], import.meta.url)),
   (M.koreana = () =>
-    d(() => import(`./chunk~17e4249e14.js`), [], import.meta.url)),
+    p(() => import(`./chunk~17e4249e14.js`), [], import.meta.url)),
   (M.latam = () =>
-    d(() => import(`./chunk~c94c5a350a.js`), [], import.meta.url)),
+    p(() => import(`./chunk~c94c5a350a.js`), [], import.meta.url)),
   (M.malay = () =>
-    d(() => import(`./chunk~4bdb31b089.js`), [], import.meta.url)),
+    p(() => import(`./chunk~4bdb31b089.js`), [], import.meta.url)),
   (M.norwegian = () =>
-    d(() => import(`./chunk~e559c7ccb5.js`), [], import.meta.url)),
+    p(() => import(`./chunk~e559c7ccb5.js`), [], import.meta.url)),
   (M.polish = () =>
-    d(() => import(`./chunk~41a1e8083b.js`), [], import.meta.url)),
+    p(() => import(`./chunk~41a1e8083b.js`), [], import.meta.url)),
   (M.portuguese = () =>
-    d(() => import(`./chunk~888ba42df4.js`), [], import.meta.url)),
+    p(() => import(`./chunk~888ba42df4.js`), [], import.meta.url)),
   (M.romanian = () =>
-    d(() => import(`./chunk~5d85cdff8f.js`), [], import.meta.url)),
+    p(() => import(`./chunk~5d85cdff8f.js`), [], import.meta.url)),
   (M.russian = () =>
-    d(() => import(`./chunk~1c942615a6.js`), [], import.meta.url)),
+    p(() => import(`./chunk~1c942615a6.js`), [], import.meta.url)),
   (M.sc_schinese = () =>
-    d(() => import(`./chunk~028c81a906.js`), [], import.meta.url)),
+    p(() => import(`./chunk~028c81a906.js`), [], import.meta.url)),
   (M.schinese = () =>
-    d(() => import(`./chunk~b4f7f522af.js`), [], import.meta.url)),
+    p(() => import(`./chunk~b4f7f522af.js`), [], import.meta.url)),
   (M.spanish = () =>
-    d(() => import(`./chunk~fe8f55d5c6.js`), [], import.meta.url)),
+    p(() => import(`./chunk~fe8f55d5c6.js`), [], import.meta.url)),
   (M.swedish = () =>
-    d(() => import(`./chunk~0110674332.js`), [], import.meta.url)),
+    p(() => import(`./chunk~0110674332.js`), [], import.meta.url)),
   (M.tchinese = () =>
-    d(() => import(`./chunk~567830f83a.js`), [], import.meta.url)),
+    p(() => import(`./chunk~567830f83a.js`), [], import.meta.url)),
   (M.thai = () =>
-    d(() => import(`./chunk~297d834957.js`), [], import.meta.url)),
+    p(() => import(`./chunk~297d834957.js`), [], import.meta.url)),
   (M.turkish = () =>
-    d(() => import(`./chunk~486ca1332b.js`), [], import.meta.url)),
+    p(() => import(`./chunk~486ca1332b.js`), [], import.meta.url)),
   (M.ukrainian = () =>
-    d(() => import(`./chunk~f6d66a3b64.js`), [], import.meta.url)),
+    p(() => import(`./chunk~f6d66a3b64.js`), [], import.meta.url)),
   (M.vietnamese = () =>
-    d(() => import(`./chunk~99cbd54bf9.js`), [], import.meta.url)));
+    p(() => import(`./chunk~99cbd54bf9.js`), [], import.meta.url)));
 async function N(e) {
   if (M[e]) return await M[e]();
 }
-var P = v(N);
+var P = d(N);
 export {
   T as a,
   C as c,

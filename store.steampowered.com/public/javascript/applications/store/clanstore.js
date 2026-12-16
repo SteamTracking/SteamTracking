@@ -17,18 +17,18 @@ import {
 import { o as m } from "./chunk~7b4b9eb713.js";
 import "./chunk~b7c2818157.js";
 import {
-  Iu as h,
-  Qy as g,
-  lS as _,
-  tb as v,
-  ux as y,
-  vx as b,
+  $u as h,
+  Lx as g,
+  OS as _,
+  _b as v,
+  bb as y,
+  kx as b,
 } from "./main.js";
 var x = e(n()),
   S = new WeakSet();
-function C(e = v) {
+function C(e = y) {
   if (typeof window > `u` || typeof document > `u` || S.has(e)) return;
-  let t = y(`groupvanityinfo`, `application_config`);
+  let t = b(`groupvanityinfo`, `application_config`);
   (t !== void 0 || document.readyState == `complete`) &&
     (S.add(e), w(t) && s(e, t));
 }
@@ -46,7 +46,7 @@ function E(e) {
   return typeof e == `string` ? Number.parseInt(e) : e;
 }
 var D = new (class {
-  m_queryClient = v;
+  m_queryClient = y;
   m_boxCacheVersion = r.box(0);
   m_bWatchingCache = !1;
   m_bBumpScheduled = !1;
@@ -123,7 +123,7 @@ var D = new (class {
   }
   GetClanSteamIDForAppID(e) {
     let t = l(T(e), this.ReadCache());
-    return t ? g.InitFromClanID(t.clanAccountID, b.EUNIVERSE) : void 0;
+    return t ? v.InitFromClanID(t.clanAccountID, g.EUNIVERSE) : void 0;
   }
   GetClanVanityForAppID(e) {
     return l(T(e), this.ReadCache())?.vanity_url;
@@ -151,7 +151,7 @@ var D = new (class {
     if (t) return t.GetCreatorHomeURL(`developer`);
     let n = this.GetClanInfoByClanAccountID(e.GetAccountID());
     return (
-      b.COMMUNITY_BASE_URL +
+      g.COMMUNITY_BASE_URL +
       (n.vanity_url
         ? `groups/` + n.vanity_url
         : `gid/` + e.ConvertTo64BitString())

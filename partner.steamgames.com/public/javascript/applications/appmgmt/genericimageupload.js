@@ -13,23 +13,18 @@ import {
   ut as c,
   vt as l,
 } from "./chunk~de7f2df91c.js";
-import { It as u, Q as d } from "./chunk~25a6634263.js";
+import { Ot as u, W as d } from "./chunk~25a6634263.js";
 import { o as f } from "./chunk~b4171a8747.js";
-import {
-  aa as p,
-  da as m,
-  g as h,
-  ln as ee,
-  on as te,
-} from "./chunk~1fa4b8f2ff.js";
+import { g as p, ln as m, on as ee } from "./chunk~1fa4b8f2ff.js";
+import { C as h, _ as g } from "./chunk~31ad425656.js";
 import "./chunk~8681f5c764.js";
-import { t as ne } from "./chunk~f4e4ed5c17.js";
+import { t as te } from "./chunk~f4e4ed5c17.js";
 import "./chunk~ca0c999570.js";
-import { t as re } from "./chunk~874b4cd3a1.js";
-var g = [`app_header_capsule`, `app_main_capsule`],
-  _ = [`sale_header`, `sale_logo`, `capsule`, `localized_title_image`],
-  v = [`takeunder_art`, `takeunder_mobile_art`],
-  y = [
+import { t as ne } from "./chunk~874b4cd3a1.js";
+var _ = [`app_header_capsule`, `app_main_capsule`],
+  v = [`sale_header`, `sale_logo`, `capsule`, `localized_title_image`],
+  y = [`takeunder_art`, `takeunder_mobile_art`],
+  b = [
     `takeover_art`,
     `takeover_mobile_art`,
     `takeover_webm_art`,
@@ -37,146 +32,146 @@ var g = [`app_header_capsule`, `app_main_capsule`],
     `takeover_webm_mobile_art`,
     `takeover_mp4_mobile_art`,
   ],
-  b = [`marketingmessage_art`, `marketingmessage_art_2`],
-  x = [
+  x = [`marketingmessage_art`, `marketingmessage_art_2`],
+  S = [
     `marketingmessage_art_eventcapsule`,
     `marketingmessage_art_2_eventcapsule`,
   ],
-  S = [`spotlight_art_hero`],
-  C = [...g, ..._, ...v, ...y, ...b, ...x, ...S],
-  w = 622,
-  T = 1920,
-  E = 450,
-  D = 800,
-  ie = 460,
-  ae = 2108,
-  oe = 300,
-  se = 800,
-  ce = 300,
-  le = 644,
-  O = 337,
-  k = 155,
-  A = 433,
-  j = 199;
-[...C];
-function M(e) {
+  C = [`spotlight_art_hero`],
+  w = [..._, ...v, ...y, ...b, ...x, ...S, ...C],
+  T = 622,
+  E = 1920,
+  D = 450,
+  O = 800,
+  re = 460,
+  ie = 2108,
+  ae = 300,
+  oe = 800,
+  se = 300,
+  ce = 644,
+  k = 337,
+  A = 155,
+  j = 433,
+  M = 199;
+[...w];
+function N(e) {
   return Array.isArray(e) ? e[0] : e;
 }
-function N(e) {
+function P(e) {
   return Math.min(...(Array.isArray(e) ? e : [e]));
 }
-function ue(e, t) {
-  return t === void 0 ? M(e) : Array.isArray(e) ? e[t] : e;
+function le(e, t) {
+  return t === void 0 ? N(e) : Array.isArray(e) ? e[t] : e;
 }
-var de = [1, 3, 2, 10],
-  P = [1, 3, 2],
-  F = [1, 3],
-  I = [5, 4],
-  fe = [7, 6],
-  L = {
-    capsule: { width: D, height: E, rgAcceptableTypes: F },
+var ue = [1, 3, 2, 10],
+  F = [1, 3, 2],
+  I = [1, 3],
+  L = [5, 4],
+  de = [7, 6],
+  R = {
+    capsule: { width: O, height: D, rgAcceptableTypes: I },
     marketingmessage_art_2_eventcapsule: {
-      width: D,
-      height: E,
-      rgAcceptableTypes: F,
+      width: O,
+      height: D,
+      rgAcceptableTypes: I,
     },
     marketingmessage_art_eventcapsule: {
-      width: D,
-      height: E,
-      rgAcceptableTypes: F,
+      width: O,
+      height: D,
+      rgAcceptableTypes: I,
     },
-    spotlight: { width: ae, height: ie, rgAcceptableTypes: F },
+    spotlight: { width: ie, height: re, rgAcceptableTypes: I },
     localized_store_app_spotlight: {
       width: 1200,
       height: 260,
-      rgAcceptableTypes: F,
+      rgAcceptableTypes: I,
     },
     localized_store_app_spotlight_mobile: {
       width: 500,
       height: 160,
-      rgAcceptableTypes: F,
+      rgAcceptableTypes: I,
     },
-    localized_title_image: { width: T, height: w, rgAcceptableTypes: F },
-    background: { width: T, height: w, rgAcceptableTypes: F },
+    localized_title_image: { width: E, height: T, rgAcceptableTypes: I },
+    background: { width: E, height: T, rgAcceptableTypes: I },
     hero: {
       width: 0,
       height: 0,
       bDisableEnforceDimensions: !0,
-      rgAcceptableTypes: F,
+      rgAcceptableTypes: I,
     },
-    email_full: { width: se, height: oe, rgAcceptableTypes: F },
-    email_centered: { width: le, height: ce, rgAcceptableTypes: F },
-    broadcast_left: { width: [j, k], height: [A, O], rgAcceptableTypes: F },
-    broadcast_right: { width: [j, k], height: [A, O], rgAcceptableTypes: F },
+    email_full: { width: oe, height: ae, rgAcceptableTypes: I },
+    email_centered: { width: ce, height: se, rgAcceptableTypes: I },
+    broadcast_left: { width: [M, A], height: [j, k], rgAcceptableTypes: I },
+    broadcast_right: { width: [M, A], height: [j, k], rgAcceptableTypes: I },
     sale_header: {
       width: 0,
       height: 0,
       bDisableEnforceDimensions: !0,
-      rgAcceptableTypes: P,
+      rgAcceptableTypes: F,
     },
     sale_overlay: {
       width: 0,
       height: 0,
       bDisableEnforceDimensions: !0,
-      rgAcceptableTypes: P,
+      rgAcceptableTypes: F,
     },
     localized_image_group: {
       width: 0,
       height: 0,
       bDisableEnforceDimensions: !0,
-      rgAcceptableTypes: F,
+      rgAcceptableTypes: I,
     },
     localized_background_art: {
       width: 0,
       height: 0,
       bDisableEnforceDimensions: !0,
-      rgAcceptableTypes: F,
+      rgAcceptableTypes: I,
     },
     sale_section_background: {
       width: 0,
       height: 0,
       bDisableEnforceDimensions: !0,
-      rgAcceptableTypes: P,
+      rgAcceptableTypes: F,
     },
     sale_section_title: {
       width: 0,
       height: 0,
       bDisableEnforceDimensions: !0,
-      rgAcceptableTypes: P,
+      rgAcceptableTypes: F,
     },
     link_capsule: {
       width: 0,
       height: 0,
       bDisableEnforceDimensions: !0,
-      rgAcceptableTypes: F,
+      rgAcceptableTypes: I,
     },
     product_banner: {
       width: [1200, 1100],
       height: [175, 160],
-      rgAcceptableTypes: F,
+      rgAcceptableTypes: I,
     },
-    product_mobile_banner: { width: 500, height: 160, rgAcceptableTypes: F },
+    product_mobile_banner: { width: 500, height: 160, rgAcceptableTypes: I },
     product_banner_override: {
       width: [1200, 1100],
       height: [175, 160],
-      rgAcceptableTypes: F,
+      rgAcceptableTypes: I,
     },
     product_mobile_banner_override: {
       width: 500,
       height: 160,
-      rgAcceptableTypes: F,
+      rgAcceptableTypes: I,
     },
-    schedule_track_art: { width: 196, height: 92, rgAcceptableTypes: F },
-    tab_bar_background: { width: 1500, height: 100, rgAcceptableTypes: F },
-    sale_logo: { width: [1200, 940], height: [460, 460], rgAcceptableTypes: F },
-    bestofyear_banner: { width: 1100, height: 160, rgAcceptableTypes: P },
-    bestofyear_banner_mobile: { width: 500, height: 160, rgAcceptableTypes: P },
+    schedule_track_art: { width: 196, height: 92, rgAcceptableTypes: I },
+    tab_bar_background: { width: 1500, height: 100, rgAcceptableTypes: I },
+    sale_logo: { width: [1200, 940], height: [460, 460], rgAcceptableTypes: I },
+    bestofyear_banner: { width: 1100, height: 160, rgAcceptableTypes: F },
+    bestofyear_banner_mobile: { width: 500, height: 160, rgAcceptableTypes: F },
     localized_marketing_message: {
       width: 570,
       height: 600,
-      rgAcceptableTypes: de,
+      rgAcceptableTypes: ue,
     },
-    localized_optin_banner: { width: 1e3, height: 150, rgAcceptableTypes: F },
+    localized_optin_banner: { width: 1e3, height: 150, rgAcceptableTypes: I },
     localized_marketingmessage_webm: {
       width: 570,
       height: 600,
@@ -211,13 +206,13 @@ var de = [1, 3, 2, 10],
     localized_marketingmessage_background: {
       width: 570,
       height: 600,
-      rgAcceptableTypes: F,
+      rgAcceptableTypes: I,
     },
     localized_email_image: {
       width: 0,
       height: 0,
       bDisableEnforceDimensions: !0,
-      rgAcceptableTypes: F,
+      rgAcceptableTypes: I,
     },
     template_asset: {
       width: 0,
@@ -229,47 +224,47 @@ var de = [1, 3, 2, 10],
       width: 0,
       height: 0,
       bDisableEnforceDimensions: !0,
-      rgAcceptableTypes: F,
+      rgAcceptableTypes: I,
     },
     sale_store_capsule_header: {
       width: 920,
       height: 430,
-      rgAcceptableTypes: F,
+      rgAcceptableTypes: I,
     },
-    sale_store_capsule_small: { width: 462, height: 174, rgAcceptableTypes: F },
-    sale_store_capsule_main: { width: 1232, height: 706, rgAcceptableTypes: F },
+    sale_store_capsule_small: { width: 462, height: 174, rgAcceptableTypes: I },
+    sale_store_capsule_main: { width: 1232, height: 706, rgAcceptableTypes: I },
     sale_store_capsule_vertical: {
       width: 748,
       height: 896,
-      rgAcceptableTypes: F,
+      rgAcceptableTypes: I,
     },
     sale_cross_promo_background: {
       width: 1200,
       height: 600,
       bDisableEnforceDimensions: !0,
-      rgAcceptableTypes: F,
+      rgAcceptableTypes: I,
     },
     sale_cross_promo_logo: {
       width: [1200, 940],
       height: [460, 460],
-      rgAcceptableTypes: F,
+      rgAcceptableTypes: I,
     },
     sale_secondary_background: {
       width: 0,
       height: 0,
       bDisableEnforceDimensions: !0,
-      rgAcceptableTypes: P,
+      rgAcceptableTypes: F,
     },
-    creator_home_header: { width: 1500, height: 220, rgAcceptableTypes: F },
-    spotlight_art: { width: 306, height: 260, rgAcceptableTypes: P },
-    spotlight_art_hero: { width: 748, height: 896, rgAcceptableTypes: F },
-    old_spotlight_art: { width: 306, height: 350, rgAcceptableTypes: P },
-    marketingmessage_art: { width: 570, height: 600, rgAcceptableTypes: P },
-    marketingmessage_art_2: { width: 570, height: 600, rgAcceptableTypes: P },
-    takeover_art: { width: 1850, height: 450, rgAcceptableTypes: P },
+    creator_home_header: { width: 1500, height: 220, rgAcceptableTypes: I },
+    spotlight_art: { width: 306, height: 260, rgAcceptableTypes: F },
+    spotlight_art_hero: { width: 748, height: 896, rgAcceptableTypes: I },
+    old_spotlight_art: { width: 306, height: 350, rgAcceptableTypes: F },
+    marketingmessage_art: { width: 570, height: 600, rgAcceptableTypes: F },
+    marketingmessage_art_2: { width: 570, height: 600, rgAcceptableTypes: F },
+    takeover_art: { width: 1850, height: 450, rgAcceptableTypes: F },
     takeover_webm_art: { width: 1850, height: 450, rgAcceptableTypes: [5] },
     takeover_mp4_art: { width: 1850, height: 450, rgAcceptableTypes: [4] },
-    takeover_mobile_art: { width: 500, height: 350, rgAcceptableTypes: P },
+    takeover_mobile_art: { width: 500, height: 350, rgAcceptableTypes: F },
     takeover_webm_mobile_art: {
       width: 500,
       height: 350,
@@ -280,12 +275,12 @@ var de = [1, 3, 2, 10],
       height: 350,
       rgAcceptableTypes: [4],
     },
-    takeunder_art: { width: 1200, height: 190, rgAcceptableTypes: P },
-    takeunder_mobile_art: { width: 500, height: 160, rgAcceptableTypes: P },
-    app_header_capsule: { width: 920, height: 430, rgAcceptableTypes: F },
-    app_main_capsule: { width: 1232, height: 706, rgAcceptableTypes: F },
+    takeunder_art: { width: 1200, height: 190, rgAcceptableTypes: F },
+    takeunder_mobile_art: { width: 500, height: 160, rgAcceptableTypes: F },
+    app_header_capsule: { width: 920, height: 430, rgAcceptableTypes: I },
+    app_main_capsule: { width: 1232, height: 706, rgAcceptableTypes: I },
   };
-function R(e, t, n, r) {
+function z(e, t, n, r) {
   let i = null;
   if (Array.isArray(n)) {
     if (
@@ -303,16 +298,16 @@ function R(e, t, n, r) {
   } else if (t !== r) return !1;
   return !0;
 }
-function z(e, t, n, r) {
-  let i = L[n];
+function B(e, t, n, r) {
+  let i = R[n];
   return i
     ? i.bDisableEnforceDimensions
       ? !!r
-      : R(e, t, i.width, i.height)
+      : z(e, t, i.width, i.height)
     : !1;
 }
-function B(e, t, n) {
-  let r = L[n];
+function V(e, t, n) {
+  let r = R[n];
   if (!r) return !1;
   if (r.bDisableEnforceDimensions) return !0;
   if (Array.isArray(r.width)) {
@@ -323,22 +318,22 @@ function B(e, t, n) {
   } else if (t < r.height) return !1;
   return !0;
 }
-function pe(e) {
-  let t = L[e];
+function fe(e) {
+  let t = R[e];
   return t.rgAcceptableTypes.includes(6) || t.rgAcceptableTypes.includes(7);
 }
-function V(e, t) {
-  return t.filter((t) => H(e, t));
-}
 function H(e, t) {
-  return L[t].rgAcceptableTypes.includes(e);
+  return t.filter((t) => U(e, t));
 }
-var me = a(t()),
-  he = `A5DZIArSiNc-`,
-  ge = `VdxYwmaL6i4-`,
-  _e = `_3PNPGWpNrDs-`,
-  U = l(),
-  W = class extends me.Component {
+function U(e, t) {
+  return R[t].rgAcceptableTypes.includes(e);
+}
+var pe = a(t()),
+  me = `A5DZIArSiNc-`,
+  he = `VdxYwmaL6i4-`,
+  ge = `_3PNPGWpNrDs-`,
+  W = l(),
+  G = class extends pe.Component {
     state = {
       region: {
         xPosPct: 0,
@@ -350,7 +345,7 @@ var me = a(t()),
     async OnCrop() {
       let e = this.props.uploadFile.GetCanvasImageSource();
       (e &&
-        (await ve(
+        (await _e(
           this.props.uploadFile,
           e,
           (this.state.region.xPosPct / 100) * this.props.uploadFile.width,
@@ -371,16 +366,16 @@ var me = a(t()),
       if (t) return t.width;
       let n = e.GetCurrentImageOption();
       if (!n) return 0;
-      let r = L[n.artworkType].width;
-      return n ? M(r) : 0;
+      let r = R[n.artworkType].width;
+      return n ? N(r) : 0;
     }
     GetDestHeight() {
       let { uploadFile: e, forceResolution: t } = this.props;
       if (t) return t.width;
       let n = e.GetCurrentImageOption();
       if (!n) return 0;
-      let r = L[n.artworkType].height;
-      return n ? M(r) : 0;
+      let r = R[n.artworkType].height;
+      return n ? N(r) : 0;
     }
     GetLargestBoxThatFits(e, t, n, r) {
       let i = n,
@@ -423,28 +418,28 @@ var me = a(t()),
           800,
           500,
         );
-      return (0, U.jsx)(h, {
+      return (0, W.jsx)(p, {
         onEscKeypress: this.props.closeModal,
         bDisableBackgroundDismiss: !0,
-        children: (0, U.jsxs)(`div`, {
+        children: (0, W.jsxs)(`div`, {
           className: o(`DialogContent`, `_DialogCenterVertically`),
           children: [
-            (0, U.jsx)(ee, {
-              children: m(
+            (0, W.jsx)(m, {
+              children: h(
                 `#ImageUpload_CropModalTitleDims`,
                 this.GetDestWidth(),
                 this.GetDestHeight(),
               ),
             }),
-            (0, U.jsx)(`div`, {
+            (0, W.jsx)(`div`, {
               className: o(`DialogBodyText`),
-              children: m(`#ImageUpload_CropModalDescription`),
+              children: h(`#ImageUpload_CropModalDescription`),
             }),
-            (0, U.jsxs)(`div`, {
-              className: he,
+            (0, W.jsxs)(`div`, {
+              className: me,
               style: { width: n.width, height: n.height },
               children: [
-                (0, U.jsx)(`img`, {
+                (0, W.jsx)(`img`, {
                   style: {
                     maxWidth: `100%`,
                     maxHeight: `100%`,
@@ -452,7 +447,7 @@ var me = a(t()),
                   },
                   src: this.props.uploadFile.dataUrl,
                 }),
-                (0, U.jsx)(re, {
+                (0, W.jsx)(ne, {
                   bLockAspectRatio: !0,
                   bDisableLink: !0,
                   index: 0,
@@ -466,29 +461,29 @@ var me = a(t()),
                 }),
               ],
             }),
-            (0, U.jsxs)(`div`, {
-              className: ge,
+            (0, W.jsxs)(`div`, {
+              className: he,
               children: [
-                (0, U.jsx)(`div`, {
-                  className: _e,
-                  children: m(`#ImageUpload_CropPreview`),
+                (0, W.jsx)(`div`, {
+                  className: ge,
+                  children: h(`#ImageUpload_CropPreview`),
                 }),
-                (0, U.jsx)(`div`, { style: this.GetPreviewWindowStyle() }),
+                (0, W.jsx)(`div`, { style: this.GetPreviewWindowStyle() }),
               ],
             }),
-            (0, U.jsx)(te, {
+            (0, W.jsx)(ee, {
               onClick: this.OnCrop,
-              children: m(`#ImageUpload_CropAndContinue`),
+              children: h(`#ImageUpload_CropAndContinue`),
             }),
           ],
         }),
       });
     }
   };
-(e([u], W.prototype, `OnCrop`, null), e([u], W.prototype, `UpdateCrop`, null));
-async function ve(e, t, n, r, i, a, o, s, c) {
+(e([u], G.prototype, `OnCrop`, null), e([u], G.prototype, `UpdateCrop`, null));
+async function _e(e, t, n, r, i, a, o, s, c) {
   return new Promise((l, u) => {
-    let f = G(c);
+    let f = K(c);
     if (!f) {
       u(`Invalid format provided`);
       return;
@@ -513,7 +508,7 @@ async function ve(e, t, n, r, i, a, o, s, c) {
       }));
   });
 }
-function G(e) {
+function K(e) {
   switch (e) {
     case 3:
       return `image/png`;
@@ -521,7 +516,7 @@ function G(e) {
       return `image/jpeg`;
   }
 }
-function K(e) {
+function q(e) {
   if (
     (e.indexOf(`?`) > 0 && (e = e.split(`?`)[0]),
     e.endsWith(`.jpg`) || e.endsWith(`.jpeg`))
@@ -535,10 +530,10 @@ function K(e) {
   if (e.endsWith(`.srt`)) return 7;
   if (e.endsWith(`.webp`)) return 10;
 }
-function ye(e) {
+function ve(e) {
   return e == `waiting` || e == `uploading` || e == `processing`;
 }
-var q = class {
+var J = class {
   m_originalSize = { width: 0, height: 0 };
   m_originalDataUrl = ``;
   dataUrl = void 0;
@@ -555,7 +550,7 @@ var q = class {
     (r(this),
       (this.file = e),
       (this.filename = t),
-      (this.fileType = K(t) ?? 0),
+      (this.fileType = q(t) ?? 0),
       (this.language = n),
       (this.uploadTime = Date.now()),
       (this.status = `pending`),
@@ -572,17 +567,17 @@ var q = class {
   }
   GetImageOptionLabel() {}
 };
-(e([n], q.prototype, `dataUrl`, void 0),
-  e([n], q.prototype, `width`, void 0),
-  e([n], q.prototype, `height`, void 0),
-  e([n], q.prototype, `status`, void 0),
-  e([n.ref], q.prototype, `message`, void 0),
-  e([n], q.prototype, `language`, void 0));
-var be = 960,
-  xe = 311,
-  Se = 480,
-  Ce = 156,
-  J = class extends q {
+(e([n], J.prototype, `dataUrl`, void 0),
+  e([n], J.prototype, `width`, void 0),
+  e([n], J.prototype, `height`, void 0),
+  e([n], J.prototype, `status`, void 0),
+  e([n.ref], J.prototype, `message`, void 0),
+  e([n], J.prototype, `language`, void 0));
+var ye = 960,
+  be = 311,
+  xe = 480,
+  Se = 156,
+  Y = class extends J {
     m_rgImageOptions;
     m_currentImageOption = void 0;
     m_currentImageOptionKey = void 0;
@@ -601,45 +596,45 @@ var be = 960,
           );
       if (e) ((n = e.width), (r = e.height), (i = !0));
       else if (this.GetCurrentImageOption()) {
-        let e = L[this.GetCurrentImageOption().artworkType];
+        let e = R[this.GetCurrentImageOption().artworkType];
         e &&
           ((n = e.width), (r = e.height), (i = !e.bDisableEnforceDimensions));
       }
-      let o = this.width >= N(n) && this.height >= N(r),
-        s = i ? R(this.width, this.height, n, r) : o,
+      let o = this.width >= P(n) && this.height >= P(r),
+        s = i ? z(this.width, this.height, n, r) : o,
         c = t && t != this.fileType,
         l =
           this.m_rgImageOptions && this.m_rgImageOptions.length > 0
-            ? V(
+            ? H(
                 this.fileType,
                 this.m_rgImageOptions?.map((e) => e.artworkType) || [],
               ).length == 0
             : !1,
-        u = !!G(this.fileType),
+        u = !!K(this.fileType),
         d = ``,
         p = !1,
-        h;
+        m;
       return (
         a
           ? l
-            ? (d = m(`#ImageUpload_InvalidFileType`))
+            ? (d = h(`#ImageUpload_InvalidFileType`))
             : c
-              ? (d = m(`#ImageUpload_InvalidFormat`, f(t) ?? ``))
+              ? (d = h(`#ImageUpload_InvalidFormat`, f(t) ?? ``))
               : !s && !u
-                ? (d = m(`#ImageUpload_InvalidResolution`, M(n), M(r)))
+                ? (d = h(`#ImageUpload_InvalidResolution`, N(n), N(r)))
                 : o
                   ? !s && u
-                    ? ((d = m(`#ImageUpload_InvalidDimensions`, M(n), M(r))),
+                    ? ((d = h(`#ImageUpload_InvalidDimensions`, N(n), N(r))),
                       (p = !0))
-                    : ((Array.isArray(n) && this.width != M(n)) ||
-                        (Array.isArray(r) && this.height != M(r))) &&
-                      ((h ??= []),
-                      h.push(m(`#ImageUpload_PreferredDimension`, M(n), M(r))))
-                  : (d = m(`#ImageUpload_TooSmall`, M(n), M(r)))
-          : (d = m(`#ImageUpload_InvalidFormatSelected`)),
+                    : ((Array.isArray(n) && this.width != N(n)) ||
+                        (Array.isArray(r) && this.height != N(r))) &&
+                      ((m ??= []),
+                      m.push(h(`#ImageUpload_PreferredDimension`, N(n), N(r))))
+                  : (d = h(`#ImageUpload_TooSmall`, N(n), N(r)))
+          : (d = h(`#ImageUpload_InvalidFormatSelected`)),
         {
           error: d,
-          warnings: h,
+          warnings: m,
           needsCrop: p,
           match: this.GetCurrentImageOption(),
         }
@@ -650,7 +645,7 @@ var be = 960,
     }
     ComputeDefaultImageOption() {
       if (!this.m_rgImageOptions || this.m_rgImageOptions.length == 0) return;
-      let e = V(
+      let e = H(
           this.fileType,
           this.m_rgImageOptions?.map((e) => e.artworkType),
         ),
@@ -680,40 +675,40 @@ var be = 960,
         (this.m_currentImageOptionKey = e?.sKey));
     }
   };
-(e([n], J.prototype, `m_currentImageOption`, void 0),
-  e([n], J.prototype, `m_currentImageOptionKey`, void 0));
-var Y = class extends J {
+(e([n], Y.prototype, `m_currentImageOption`, void 0),
+  e([n], Y.prototype, `m_currentImageOptionKey`, void 0));
+var Ce = class extends Y {
     video;
     constructor(e, t, n, r, i, a, o) {
       (super(e, t, n, r, i, a), (this.video = o));
     }
     BIsOriginalMinimumDimensions(e) {
-      return B(this.video.videoWidth, this.video.videoHeight, e.artworkType);
+      return V(this.video.videoWidth, this.video.videoHeight, e.artworkType);
     }
     FileTypeMatchesImageTypes(e) {
-      return H(this.fileType, e.artworkType);
+      return U(this.fileType, e.artworkType);
     }
     BIsVideo() {
-      return I.includes(this.fileType);
+      return L.includes(this.fileType);
     }
     GetResizeDimension() {}
   },
-  we = class extends J {
+  we = class extends Y {
     constructor(e, t, n, r) {
       super(e, t, n, r, URL.createObjectURL(e), { width: 0, height: 0 });
     }
     BIsOriginalMinimumDimensions(e) {
-      return pe(e.artworkType);
+      return fe(e.artworkType);
     }
     FileTypeMatchesImageTypes(e) {
-      return H(this.fileType, e.artworkType);
+      return U(this.fileType, e.artworkType);
     }
     BIsVideo() {
-      return I.includes(this.fileType);
+      return L.includes(this.fileType);
     }
     GetResizeDimension() {}
   },
-  X = class extends J {
+  X = class extends Y {
     bCropped = !1;
     localizedImageGroupPrimaryImage;
     media;
@@ -733,13 +728,13 @@ var Y = class extends J {
       return this.media;
     }
     BIsOriginalMinimumDimensions(e) {
-      return B(this.media?.width ?? 0, this.media?.height ?? 0, e.artworkType);
+      return V(this.media?.width ?? 0, this.media?.height ?? 0, e.artworkType);
     }
     FileTypeMatchesImageTypes(e) {
-      return H(this.fileType, e.artworkType);
+      return U(this.fileType, e.artworkType);
     }
     BIsVideo() {
-      return I.includes(this.fileType);
+      return L.includes(this.fileType);
     }
     GetResizeDimension() {
       return Te(this.GetCurrentImageOption()?.artworkType);
@@ -749,18 +744,18 @@ e([n], X.prototype, `bCropped`, void 0);
 function Te(e) {
   if (e === `background`)
     return [
-      { width: be, height: xe },
-      { width: Se, height: Ce },
+      { width: ye, height: be },
+      { width: xe, height: Se },
     ];
   if (e === `capsule` || e === `spotlight`)
-    return [{ width: M(L[e].width) / 2, height: M(L[e].height) / 2 }];
+    return [{ width: N(R[e].width) / 2, height: N(R[e].height) / 2 }];
 }
 function Z(e, t, n, r = !1) {
   if (n) {
-    for (let i of n) if (r ? B(e, t, i) : z(e, t, i)) return i;
+    for (let i of n) if (r ? V(e, t, i) : B(e, t, i)) return i;
   }
 }
-var Ee = a(ne()),
+var Ee = a(te()),
   Q = class {};
 function $(e, t, n) {
   let r = e.filter((e) => {
@@ -827,13 +822,13 @@ var ke = class extends Q {
     );
   }
   CancelAllUploads() {
-    this.m_cancel?.cancel(m(`#ImageUpload_CancelRequest`));
+    this.m_cancel?.cancel(h(`#ImageUpload_CancelRequest`));
   }
 };
 function Ae(e, t, n) {
   if (((e == null || e == null) && (e = t), !n || n.length === 0)) return e;
-  for (let t of n) if (p.IsELanguageValidInRealm(e, t)) return e;
-  for (let e of n) if (p.IsELanguageValidInRealm(t, e)) return t;
+  for (let t of n) if (g.IsELanguageValidInRealm(e, t)) return e;
+  for (let e of n) if (g.IsELanguageValidInRealm(t, e)) return t;
   return n.includes(i.k_ESteamRealmGlobal) ? 0 : 29;
 }
 function je(e, t = 0) {
@@ -861,30 +856,30 @@ function je(e, t = 0) {
   };
 }
 export {
-  _ as C,
-  v as E,
-  C as S,
-  y as T,
-  fe as _,
+  v as C,
+  y as E,
+  w as S,
+  b as T,
+  de as _,
   $ as a,
-  x as b,
+  S as b,
   we as c,
-  K as d,
-  W as f,
-  M as g,
-  ue as h,
+  q as d,
+  G as f,
+  N as g,
+  le as h,
   Ae as i,
-  ye as l,
-  z as m,
+  ve as l,
+  B as m,
   ke as n,
   X as o,
-  L as p,
+  R as p,
   je as r,
-  Y as s,
+  Ce as s,
   Q as t,
-  q as u,
-  I as v,
-  S as w,
-  g as x,
-  b as y,
+  J as u,
+  L as v,
+  C as w,
+  _ as x,
+  x as y,
 };

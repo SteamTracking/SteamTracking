@@ -5,17 +5,17 @@ import { ot as e, ut as t } from "./chunk~01cfc309bf.js";
 import { nt as n } from "./chunk~f57d770d64.js";
 import { c as r } from "./chunk~8c66e1c7a5.js";
 import {
-  Cv as i,
-  Lc as a,
-  Mv as o,
-  Zc as s,
-  bv as c,
-  rb as l,
-  rx as u,
+  Hv as i,
+  Sb as a,
+  Sx as o,
+  Zv as s,
+  el as c,
+  ml as l,
+  zv as u,
 } from "./main.js";
 function d(n) {
   let r = t(),
-    i = c();
+    i = u();
   return e(f(r, i, n)).data ?? void 0;
 }
 function f(e, t, n) {
@@ -25,7 +25,7 @@ function f(e, t, n) {
     queryFn: async () => {
       if (!n) return null;
       let i = n.appid
-          ? await e.ensureQueryData(o(t, { appid: n.appid }))
+          ? await e.ensureQueryData(s(t, { appid: n.appid }))
           : null,
         a = await e.ensureQueryData(r(n.clanSteamID.GetAccountID(), e));
       if (n.appid) {
@@ -40,7 +40,7 @@ function f(e, t, n) {
             );
             return (
               (e %= i.all_ages_screenshots.length),
-              `${u.STORE_ITEM_BASE_URL}${i.all_ages_screenshots[e].filename}`
+              `${o.STORE_ITEM_BASE_URL}${i.all_ages_screenshots[e].filename}`
             );
           }
         } else return ``;
@@ -57,57 +57,57 @@ function p(e) {
   return [`useFallbackArtworkScreenshot`, e?.GID];
 }
 function m(r, i, a, o = n.full, s = !0) {
-  let l = t(),
-    u = c();
-  return e(g(l, u, r, i, a, o, s)).data ?? void 0;
+  let c = t(),
+    l = u();
+  return e(g(c, l, r, i, a, o, s)).data ?? void 0;
 }
 function h(e, t, r, i = n.full, a = !0) {
   return [`useEventImageURLWithFallback`, e?.GID, t, r, i, a];
 }
-function g(e, t, o, s, c, l = n.full, d = !0) {
+function g(e, t, a, s, l, u = n.full, d = !0) {
   return {
-    queryKey: h(o, s, c, l, d),
-    enabled: !!o?.GID,
-    initialData: () => _(o, s, c, l, d),
+    queryKey: h(a, s, l, u, d),
+    enabled: !!a?.GID,
+    initialData: () => _(a, s, l, u, d),
     queryFn: async () => {
-      if (!o) return null;
-      let n = _(o, s, c, l, d);
+      if (!a) return null;
+      let n = _(a, s, l, u, d);
       if (n) return n;
-      let p = await e.ensureQueryData(r(o.clanSteamID.GetAccountID(), e));
+      let p = await e.ensureQueryData(r(a.clanSteamID.GetAccountID(), e));
       if (s == `capsule`) {
-        let n = o.appid;
+        let n = a.appid;
         if (!n && p && ((p.is_creator_home && !p.is_ogg) || p.is_curator)) {
-          if (o.jsondata?.referenced_appids?.length)
-            n = o.jsondata.referenced_appids[0];
+          if (a.jsondata?.referenced_appids?.length)
+            n = a.jsondata.referenced_appids[0];
           else return p.avatar_full_url ?? null;
         }
         let r = await e.ensureQueryData(i(t, { appid: n }));
         return r
-          ? (a(r, `main_capsule`) ?? null)
+          ? (c(r, `main_capsule`) ?? null)
           : p?.avatar_full_url
             ? p.avatar_full_url
-            : `${u.STORE_ITEM_BASE_URL}steam/apps/${n}/header.jpg`;
+            : `${o.STORE_ITEM_BASE_URL}steam/apps/${n}/header.jpg`;
       }
       return s == `background` &&
         p &&
         ((p.is_creator_home && !p.is_ogg) || p.is_curator)
         ? (p.creator_page_bg_url ?? null)
-        : await e.ensureQueryData(f(e, t, o));
+        : await e.ensureQueryData(f(e, t, a));
     },
   };
 }
-function _(e, t, r, i = n.full, a = !0) {
+function _(e, t, r, i = n.full, o = !0) {
   if (!e) return;
-  let o = e.GetImageURL(t, r, i);
-  if (o && o.trim().length > 0) return o;
-  let c = l.GetELanguageFallback(r);
+  let s = e.GetImageURL(t, r, i);
+  if (s && s.trim().length > 0) return s;
+  let c = a.GetELanguageFallback(r);
   if (r != c) {
     let n = e.GetImageURL(t, c, i);
     if (n && n.trim().length > 0) return n;
   }
   if (t == `capsule`) {
     let t = e.GetImageFromBeginningOfDescription(r, Number.MAX_VALUE);
-    if (t && (a || s(t))) return t;
+    if (t && (o || l(t))) return t;
   }
 }
 export { d as a, f as i, _ as n, m as r, g as t };

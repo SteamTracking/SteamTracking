@@ -11,12 +11,12 @@ import {
   lt as o,
 } from "./chunk~01cfc309bf.js";
 import {
-  $r as s,
-  Di as c,
-  Qr as l,
-  Tl as u,
-  c as d,
-  jn as f,
+  Hn as s,
+  Li as c,
+  Ul as l,
+  c as u,
+  li as d,
+  ui as f,
 } from "./chunk~3f4314f3b4.js";
 import { t as p } from "./chunk~eefd71512b.js";
 import { t as ee } from "./chunk~77ea210942.js";
@@ -99,7 +99,7 @@ function I(e) {
 function L(e, t) {
   return (
     e.jsondata.item_source_type != null &&
-    e.jsondata.item_source_type !== s.k_ETaggedItems
+    e.jsondata.item_source_type !== f.k_ETaggedItems
   );
 }
 function R(e) {
@@ -208,7 +208,7 @@ function V(e, t, n, r) {
     e.push({ ...t[i], priority: r });
 }
 function H(e, t) {
-  let n = f.Get();
+  let n = s.Get();
   if (
     t.only_current_platform &&
     n.BHasPlatformPreferenceSet() &&
@@ -240,19 +240,19 @@ function ge(e, t, n, r, i) {
   if (!a) return b.k_RejectNotLoaded;
   let o = H(a, t);
   if (o != b.k_NotRejected) return o;
-  let s = f.Get();
-  if (s.BIsGameIgnored(e)) return b.k_RejectIgnoredGame;
-  if (s.BExcludeTagIDs(a.GetTagIDs())) return b.k_RejectIgnoreGameTags;
-  if (s.BExcludesContentDescriptor(a.GetContentDescriptorIDs()))
+  let c = s.Get();
+  if (c.BIsGameIgnored(e)) return b.k_RejectIgnoredGame;
+  if (c.BExcludeTagIDs(a.GetTagIDs())) return b.k_RejectIgnoreGameTags;
+  if (c.BExcludesContentDescriptor(a.GetContentDescriptorIDs()))
     return b.k_RejectIgnoreContentDescriptors;
   if (!t.early_access && a.BIsEarlyAccess()) return b.k_RejectEarlyAccess;
-  let c = a.GetAppType();
-  if (!t.software && c == 6) return b.k_RejectSoftware;
-  if (t.games_already_in_library && s.BIsGameOwned(e))
+  let l = a.GetAppType();
+  if (!t.software && l == 6) return b.k_RejectSoftware;
+  if (t.games_already_in_library && c.BIsGameOwned(e))
     return b.k_RejectInLibrary;
-  if (t.games_not_in_library && !s.BIsGameOwned(e))
+  if (t.games_not_in_library && !c.BIsGameOwned(e))
     return b.k_RejectNotInLibrary;
-  if (!t.video && [7, 8, 9].includes(c)) return b.k_RejectVideo;
+  if (!t.video && [7, 8, 9].includes(l)) return b.k_RejectVideo;
   if (t.has_discount) {
     let e = a.GetBestPurchaseOption();
     if (!e || !e.discount_pct) return b.k_RejectNoDiscount;
@@ -261,12 +261,12 @@ function ge(e, t, n, r, i) {
     t.no_ao_content &&
     (a.HasContentDescriptorID(3) || a.HasContentDescriptorID(4))
     ? b.k_RejectAO
-    : c == 1 &&
+    : l == 1 &&
         t.games_already_in_library &&
-        s.BIsGameOwned(a.GetParentAppID() || 0)
+        c.BIsGameOwned(a.GetParentAppID() || 0)
       ? b.k_RejectInLibrary
       : i
-        ? (c == 1 && r.BHasAppID(a.GetParentAppID() || 0)) || r.BHasAppID(e)
+        ? (l == 1 && r.BHasAppID(a.GetParentAppID() || 0)) || r.BHasAppID(e)
           ? b.k_RejectAlreadyDisplayed
           : t.has_trailer && !a.BHasTrailers(!1)
             ? b.k_RejectNoTrailer
@@ -274,7 +274,7 @@ function ge(e, t, n, r, i) {
         : b.k_NotRejected;
 }
 function W(e, t) {
-  let n = f.Get(),
+  let n = s.Get(),
     r = !1;
   for (let t of e) {
     if (n.BIsGameIgnored(t)) return b.k_RejectIgnoredGame;
@@ -293,10 +293,10 @@ function _e(e, t, n, r) {
   if (a != b.k_NotRejected) return a;
   let o = W(i.GetIncludedAppIDs(), t);
   if (o != b.k_NotRejected) return o;
-  let s = f.Get();
-  return t.games_already_in_library && s.BOwnsPackage(e)
+  let c = s.Get();
+  return t.games_already_in_library && c.BOwnsPackage(e)
     ? b.k_RejectInLibrary
-    : s.BIsPackageIgnored(e)
+    : c.BIsPackageIgnored(e)
       ? b.k_RejectIgnoredGame
       : r
         ? n.BHasPackageID(e)
@@ -387,12 +387,12 @@ function Se(e) {
   if (!G.Get().GetHomeView()?.localized) return !0;
   let t = x.Get().GetStoreItem(e.id, C(e.type));
   return (
-    !t || f.Get().BIsAnyLanguageEnabled(t.GetAllLanguagesWithSomeSupport())
+    !t || s.Get().BIsAnyLanguageEnabled(t.GetAllLanguagesWithSomeSupport())
   );
 }
 async function K(e, t, n) {
   if (!e || e.length == 0) return [];
-  let r = e.filter((e) => u(e.type)).map((e) => e.id),
+  let r = e.filter((e) => l(e.type)).map((e) => e.id),
     i = e.filter((e) => e.type === `sub`).map((e) => e.id),
     a = e.filter((e) => e.type === `bundle`).map((e) => e.id);
   {
@@ -446,7 +446,7 @@ var Ce = {
 };
 function q(e, t = !1) {
   if (!e) return !0;
-  let n = f.Get();
+  let n = s.Get();
   if (
     (m(n.BIsLoaded(), `Dynamic Store not loaded`),
     !t && e.GetStoreItemType() == 0)
@@ -476,57 +476,57 @@ async function J(e, t, n, r) {
   let i = 0,
     a = 0,
     o = [];
-  (await f.Get().HintLoad(), await K(e, B, t));
-  for (let s of e) {
-    let e = x.Get().GetStoreItem(s.id, C(s.type));
+  (await s.Get().HintLoad(), await K(e, B, t));
+  for (let c of e) {
+    let e = x.Get().GetStoreItem(c.id, C(c.type));
     if (!e) {
       i++;
       continue;
     }
-    let c = e
+    let l = e
       .GetIncludedAppIDs()
       .map((e) => x.Get().GetApp(e))
       .filter((e) => !!e);
-    if ((c.push(e), t)) {
-      let e = new Set(c.map((e) => e.GetParentAppID()).filter((e) => !!e)),
+    if ((l.push(e), t)) {
+      let e = new Set(l.map((e) => e.GetParentAppID()).filter((e) => !!e)),
         t = Array.from(e)
           .map((e) => x.Get().GetApp(e))
           .filter((e) => !!e);
-      t && c.push(...t);
+      t && l.push(...t);
     }
-    c.some((e) => (r || q)(e))
-      ? (a++, n && (f.Get().BIsStoreItemOwned(e) || n.push(s)))
-      : o.push(s);
+    l.some((e) => (r || q)(e))
+      ? (a++, n && (s.Get().BIsStoreItemOwned(e) || n.push(c)))
+      : o.push(c);
   }
   return o;
 }
 async function we(e, t, n, r, i, a, o) {
-  let s = await J(
+  let c = await J(
       e,
       t,
       o,
       i
         ? (e) =>
             !e ||
-            f.Get().BExcludesContentDescriptor(e.GetContentDescriptorIDs()) ||
-            f.Get().BExcludeTagIDs(e.GetTagIDs())
+            s.Get().BExcludesContentDescriptor(e.GetContentDescriptorIDs()) ||
+            s.Get().BExcludeTagIDs(e.GetTagIDs())
         : q,
     ),
-    c = [];
-  for (let e of s) {
+    l = [];
+  for (let e of c) {
     let t = x.Get().GetStoreItem(e.id, C(e.type));
     if (!t) continue;
     let i = t?.GetIncludedAppIDsOrSelf(),
-      s = !1;
-    (n && (s ||= i.every((e) => f.Get().BIsGameOwned(e))),
-      r && (s ||= i.every((e) => f.Get().BIsGameWishlisted(e))),
-      a && (s ||= i.every((e) => f.Get().BIsGameIgnored(e))),
-      s ? o && o.push(e) : c.push(e));
+      c = !1;
+    (n && (c ||= i.every((e) => s.Get().BIsGameOwned(e))),
+      r && (c ||= i.every((e) => s.Get().BIsGameWishlisted(e))),
+      a && (c ||= i.every((e) => s.Get().BIsGameIgnored(e))),
+      c ? o && o.push(e) : l.push(e));
   }
-  return c;
+  return l;
 }
 function Y() {
-  let e = f.Get();
+  let e = s.Get();
   if (e.BIsLoaded())
     return {
       bSignedIn: !!h.logged_in,
@@ -541,26 +541,26 @@ function Te() {
 function Ee(e) {
   return !(
     !e?.BHasHideIgnoredItemsFacetValue() ||
-    e.BIsUserPreferenceEnabled(l.k_EHideIgnoredItems)
+    e.BIsUserPreferenceEnabled(d.k_EHideIgnoredItems)
   );
 }
 async function De(e, t, n, i) {
   let a = e.BHasHideIgnoredItemsFacetValue(),
-    o = e.BIsUserPreferenceEnabled(l.k_EHideOwnedItems),
-    s = e.BIsUserPreferenceEnabled(l.k_EHideWishlistedItems),
-    c = e.BIsUserPreferenceEnabled(l.k_EHideIgnoredItems),
-    u = [],
-    d = await we(t, n, o, s, a, c, u);
+    o = e.BIsUserPreferenceEnabled(d.k_EHideOwnedItems),
+    s = e.BIsUserPreferenceEnabled(d.k_EHideWishlistedItems),
+    c = e.BIsUserPreferenceEnabled(d.k_EHideIgnoredItems),
+    l = [],
+    u = await we(t, n, o, s, a, c, l);
   return (
     r(() => {
-      e.SetCapsulesRemovedByUserPreferenceFilters(new Set(u.map(I)));
+      e.SetCapsulesRemovedByUserPreferenceFilters(new Set(l.map(I)));
     }),
-    i?.push(...u),
-    d
+    i?.push(...l),
+    u
   );
 }
 var X = e(a()),
-  Oe = class e extends d {
+  Oe = class e extends u {
     async DeleteOldAnnouncement(e, t) {
       let n = new URLSearchParams();
       n.append(`sessionid`, ne());
@@ -677,17 +677,17 @@ var X = e(a()),
           appid: i,
           clanSteamID: a,
           className: o,
-          partnerEventStore: s,
-          showAppHeader: c,
-          bPrimaryPageFeature: l,
-          additionalParams: u,
-          eventClassName: d,
+          partnerEventStore: c,
+          showAppHeader: l,
+          bPrimaryPageFeature: u,
+          additionalParams: d,
+          eventClassName: f,
         } = this.props,
         m;
       pe.IN_CLIENT &&
         n?.appid &&
-        (f.Get().HintLoad(),
-        f.Get().BOwnsApp(n.appid) &&
+        (s.Get().HintLoad(),
+        s.Get().BOwnsApp(n.appid) &&
           (m = (e) => re(e, `steam://nav/games/details/` + n.appid)));
       let h = (0, Q.jsx)(fe, {
         children: (t) =>
@@ -695,17 +695,17 @@ var X = e(a()),
             initialEvent: n,
             appid: i,
             clanSteamID: a,
-            partnerEventStore: s,
+            partnerEventStore: c,
             emoticonStore: t,
-            closeModal: l ? void 0 : r,
-            showAppHeader: c,
+            closeModal: u ? void 0 : r,
+            showAppHeader: l,
             bShowOnlyInitialEvent: e,
-            additionalParams: u,
-            eventClassName: d,
+            additionalParams: d,
+            eventClassName: f,
             onAppIconClick: m,
           }),
       });
-      return l
+      return u
         ? h
         : (0, Q.jsx)(v, {
             active: !0,

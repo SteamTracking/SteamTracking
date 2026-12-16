@@ -4,7 +4,7 @@
 import { o as e } from "./chunk~f025431ab0.js";
 import { It as t, et as n, ot as r, ut as i } from "./chunk~01cfc309bf.js";
 import { Et as a, Tt as o } from "./chunk~d8bbc3d946.js";
-import { Sy as s, kx as c, ox as l, rx as u } from "./main.js";
+import { Jx as s, Sx as c, Tx as l, Vy as u } from "./main.js";
 import { n as d } from "./chunk~65d992238f.js";
 var f = e(n()),
   p = e(t());
@@ -12,7 +12,7 @@ function m(e) {
   return [`AppRelevanceStore`, `FriendsRecommended`, e];
 }
 function h(e) {
-  let t = s();
+  let t = u();
   return r({ ...g(t, e), enabled: l.logged_in });
 }
 function g(e, t) {
@@ -46,7 +46,7 @@ function b() {
   return e;
 }
 async function x(e, t) {
-  let n = c.Init(o);
+  let n = s.Init(o);
   n.Body().set_appid(t);
   let r = await a.GetFriendsRecommendedApp(e, n),
     i = r.GetEResult();
@@ -58,7 +58,7 @@ async function S(e) {
     n = { arrSimilarPlayedApps: [], bRecommendedByIR: !1 },
     r = (
       await f.default.get(
-        `${u.STORE_BASE_URL}explore/ajaxgetstorerelevancedata`,
+        `${c.STORE_BASE_URL}explore/ajaxgetstorerelevancedata`,
         { params: t, withCredentials: !0, timeout: 1e4 },
       )
     ).data;

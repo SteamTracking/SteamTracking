@@ -1170,7 +1170,10 @@ var _ = _((_) => {
               !_.Get().BShowOnlyChat() &&
                 (0, _.jsx)(_, {
                   children: (0, _.jsx)(`div`, {
-                    className: _(`SObNBjtfgbU-`),
+                    className: _(
+                      `SObNBjtfgbU-`,
+                      !_.Get().BShowOnlyVideo() && `qoajHcIVN-k-`,
+                    ),
                     children: (0, _.jsx)(`div`, {
                       className: _({
                         "-d8EQqzPfNs-": !0,

@@ -1,5 +1,6 @@
 partner.steamgames.com ^/admin/creatorhome/linkroles/?$
 partner.steamgames.com ^/admin/mediaconversion/review/?$
+partner.steamgames.com ^/admin/partneronboardingstats/?$
 partner.steamgames.com ^/apps/hardwarecompatibility(?:/([^/]+?))(?:/([^/]+?))?/?$
 partner.steamgames.com ^/apps/mediaconversion(?:/([^/]+?))/?$
 partner.steamgames.com ^/contentsurvey/edit(?:/([^/]+?))/?$

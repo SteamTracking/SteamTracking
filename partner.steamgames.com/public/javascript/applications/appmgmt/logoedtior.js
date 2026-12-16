@@ -17,17 +17,17 @@ import {
   vt as f,
   wt as p,
 } from "./chunk~de7f2df91c.js";
-import { It as m, gt as h } from "./chunk~25a6634263.js";
+import { Ot as m, ct as h } from "./chunk~25a6634263.js";
 import {
-  Gt as g,
-  Nr as _,
-  Nt as ee,
-  Sn as te,
-  da as v,
-  on as ne,
-  ri as re,
-  ta as ie,
+  Bi as g,
+  Gt as _,
+  Hr as ee,
+  Nt as te,
+  Sn as ne,
+  on as re,
+  vr as ie,
 } from "./chunk~1fa4b8f2ff.js";
+import { C as v } from "./chunk~31ad425656.js";
 import { C as ae } from "./chunk~44f252525d.js";
 import { n as oe, t as se } from "./chunk~90b9831ad2.js";
 import { t as ce } from "./chunk~f4e4ed5c17.js";
@@ -41,7 +41,7 @@ var fe = `UpperLeft`,
   ge = `BottomCenter`,
   y = c(t()),
   _e = c(u()),
-  ve = c(ee()),
+  ve = c(te()),
   ye = c(ce()),
   b = s({
     AddBoxSizer: () => Ve,
@@ -217,7 +217,7 @@ var fe = `UpperLeft`,
     enterDone: A,
     enterActive: D,
   },
-  K = te(Ze),
+  K = ne(Ze),
   q = { pinnedPosition: pe, nWidthPct: 50, nHeightPct: 50 },
   J = y.createContext({ bFullscreen: !1 }),
   Y = class extends y.Component {
@@ -1046,7 +1046,7 @@ var et = (e) => {
   let { title: t, className: n } = e,
     r = 26;
   t.length > 8 && (r = Math.max(r - (t.length - 5) / 2, 5.8));
-  let [i, a] = ie();
+  let [i, a] = g();
   return (0, W.jsxs)(`svg`, {
     className: l(U, n),
     viewBox: `0 0 300 14`,
@@ -1073,7 +1073,6 @@ var et = (e) => {
         x: `-1`,
         y: 14,
         fontSize: r,
-        textAnchor: `bottom`,
         fontWeight: `200`,
         fill: a,
         children: t,
@@ -1212,7 +1211,7 @@ function Jt() {
                 children: [
                   (0, W.jsx)(`div`, {
                     className: Et,
-                    children: (0, W.jsx)(re, {}),
+                    children: (0, W.jsx)(ee, {}),
                   }),
                   (0, W.jsxs)(`div`, {
                     className: wt,
@@ -1220,7 +1219,7 @@ function Jt() {
                       `Game Info`,
                       (0, W.jsx)(`div`, {
                         className: Tt,
-                        children: (0, W.jsx)(_, { angle: 180 }),
+                        children: (0, W.jsx)(ie, { angle: 180 }),
                       }),
                     ],
                   }),
@@ -1493,12 +1492,12 @@ var $ = class extends y.Component {
               (0, W.jsxs)(`div`, {
                 className: mt,
                 children: [
-                  (0, W.jsx)(ne, {
+                  (0, W.jsx)(re, {
                     onClick: this.OnOK,
                     className: ht,
                     children: v(`#Button_Save`),
                   }),
-                  (0, W.jsx)(g, {
+                  (0, W.jsx)(_, {
                     onClick: this.OnCancel,
                     className: ht,
                     children: this.state.unsavedChanges

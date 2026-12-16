@@ -9,8 +9,9 @@ import {
   rt as i,
   vt as a,
 } from "./chunk~de7f2df91c.js";
-import { _n as o, da as s } from "./chunk~1fa4b8f2ff.js";
-import { _ as c, p as l } from "./chunk~0a99e05c44.js";
+import { _n as o } from "./chunk~1fa4b8f2ff.js";
+import { _ as s, p as c } from "./chunk~0a99e05c44.js";
+import { C as l } from "./chunk~31ad425656.js";
 import { a as u, r as d } from "./chunk~0aa5028ef4.js";
 var f = n(e());
 function p(e, t) {
@@ -72,7 +73,7 @@ var m = `IcywFuw-MuY-`,
 function k(e) {
   let t = f.useMemo(() => I(), []);
   return (0, D.jsx)(O, {
-    title: s(`#Dashboard_RecentApps_Title`),
+    title: l(`#Dashboard_RecentApps_Title`),
     headerElement: (0, D.jsx)(j, {}),
     children: (0, D.jsxs)(`div`, {
       className: m,
@@ -88,12 +89,12 @@ function A(e) {
   return (0, D.jsxs)(`div`, {
     className: h,
     children: [
-      s(`#Dashboard_RecentApps_NoRecent`),
+      l(`#Dashboard_RecentApps_NoRecent`),
       ` `,
       (0, D.jsxs)(`a`, {
         href: t,
         target: `_blank`,
-        children: [` `, s(`#Dashboard_RecentApps_ViewAll`)],
+        children: [` `, l(`#Dashboard_RecentApps_ViewAll`)],
       }),
     ],
   });
@@ -106,7 +107,7 @@ function j(e) {
       className: _,
       children: (0, D.jsx)(`a`, {
         href: t,
-        children: s(`#Dashboard_RecentApps_ViewAllShort`),
+        children: l(`#Dashboard_RecentApps_ViewAllShort`),
       }),
     }),
   });
@@ -114,7 +115,7 @@ function j(e) {
 function M(e) {
   let { app: t } = e,
     n = t.appid,
-    { data: r } = l({ appid: n }),
+    { data: r } = c({ appid: n }),
     a = i.PARTNER_BASE_URL + `apps/landing/` + n,
     s = p(r, `header`);
   return (0, D.jsxs)(`div`, {
@@ -148,7 +149,7 @@ function M(e) {
 function N(e) {
   let { app: t } = e,
     n = t.appid,
-    { data: r } = c({ appid: n });
+    { data: r } = s({ appid: n });
   return (0, D.jsxs)(`div`, {
     className: y,
     children: [
@@ -163,14 +164,14 @@ function P(e) {
     i = null;
   return (
     t == `Game`
-      ? (n = s(`#Dashboard_RecentApps_Game`))
+      ? (n = l(`#Dashboard_RecentApps_Game`))
       : t == `DLC`
-        ? ((n = s(`#Dashboard_RecentApps_DLC`)), (i = b))
+        ? ((n = l(`#Dashboard_RecentApps_DLC`)), (i = b))
         : t == `Beta`
-          ? ((n = s(`#Dashboard_RecentApps_Playtest`)), (i = x))
+          ? ((n = l(`#Dashboard_RecentApps_Playtest`)), (i = x))
           : t == `Demo`
-            ? ((n = s(`#Dashboard_RecentApps_Demo`)), (i = S))
-            : t == `Music` && ((n = s(`#Dashboard_RecentApps_Music`)), (i = C)),
+            ? ((n = l(`#Dashboard_RecentApps_Demo`)), (i = S))
+            : t == `Music` && ((n = l(`#Dashboard_RecentApps_Music`)), (i = C)),
     !!n && (0, D.jsx)(`div`, { className: r(`HhP0AqYyACA-`, i), children: n })
   );
 }

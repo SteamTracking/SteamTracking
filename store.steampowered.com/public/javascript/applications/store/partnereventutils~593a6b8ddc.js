@@ -2,7 +2,7 @@
  ****/
 
 import { N as e, S as t, m as n, p as r, z as i } from "./chunk~f57d770d64.js";
-import { Qy as a, Zu as o, lS as s, sS as c, vx as l } from "./main.js";
+import { ES as a, Lx as o, OS as s, _b as c, md as l } from "./main.js";
 function u(e) {
   return (
     (e.gid == null || e.gid == null || e.gid == `0`) &&
@@ -22,7 +22,7 @@ function f(i, f) {
       `Invalid Clan SteamID: ` +
         p.clanSteamID.ConvertTo64BitString() +
         ` ` +
-        l.EUNIVERSE,
+        o.EUNIVERSE,
     ),
     (p.GID = d(f)),
     (p.bOldAnnouncement = u(f)),
@@ -62,7 +62,7 @@ function f(i, f) {
       (p.nCommentCount = e.commentcount),
       (p.postTime = e.posttime),
       p.bOldAnnouncement && !e.hidden && (p.startTime = e.posttime),
-      (p.announcementClanSteamID = new a(e.clanid)),
+      (p.announcementClanSteamID = new c(e.clanid)),
       e.tags && e.tags.length > 0 && e.tags.forEach((e) => p.vecTags.push(e)),
       !p.rtime32_last_solr_search_col_updated &&
         p.rtime32_last_modified &&
@@ -78,12 +78,12 @@ function f(i, f) {
       (p.nCommentCount = f.comment_count ?? 0),
       p.name.set(0, f.event_name ?? ``),
       p.description.set(0, f.event_notes ?? ``));
-  f.broadcaster_accountid && (p.broadcaster = new a(f.broadcaster_accountid));
+  f.broadcaster_accountid && (p.broadcaster = new c(f.broadcaster_accountid));
   let m = r;
   try {
     p.jsondata = { ...m, ...(f.jsondata ? JSON.parse(f.jsondata) : void 0) };
   } catch (e) {
-    let t = o(e);
+    let t = l(e);
     throw (
       console.error(
         `PartnerEventStore::InsertEventModelFromClanEventData: failed to parse embedded json model` +
@@ -94,62 +94,62 @@ function f(i, f) {
     );
   }
   if (
-    ((p.jsondata.localized_capsule_image = c(
+    ((p.jsondata.localized_capsule_image = a(
       p.jsondata.localized_capsule_image || [],
       32,
       null,
     )),
-    (p.jsondata.localized_title_image = c(
+    (p.jsondata.localized_title_image = a(
       p.jsondata.localized_title_image || [],
       32,
       null,
     )),
-    (p.jsondata.localized_subtitle = c(
+    (p.jsondata.localized_subtitle = a(
       p.jsondata.localized_subtitle || [],
       32,
       null,
     )),
-    (p.jsondata.localized_summary = c(
+    (p.jsondata.localized_summary = a(
       p.jsondata.localized_summary || [],
       32,
       null,
     )),
-    (p.jsondata.localized_broadcast_title = c(
+    (p.jsondata.localized_broadcast_title = a(
       p.jsondata.localized_broadcast_title || [],
       32,
       null,
     )),
-    (p.jsondata.localized_broadcast_left_image = c(
+    (p.jsondata.localized_broadcast_left_image = a(
       p.jsondata.localized_broadcast_left_image || [],
       32,
       null,
     )),
-    (p.jsondata.localized_broadcast_right_image = c(
+    (p.jsondata.localized_broadcast_right_image = a(
       p.jsondata.localized_broadcast_right_image || [],
       32,
       null,
     )),
-    (p.jsondata.localized_sale_header = c(
+    (p.jsondata.localized_sale_header = a(
       p.jsondata.localized_sale_header || [],
       32,
       null,
     )),
-    (p.jsondata.localized_sale_overlay = c(
+    (p.jsondata.localized_sale_overlay = a(
       p.jsondata.localized_sale_overlay || [],
       32,
       null,
     )),
-    (p.jsondata.localized_sale_product_banner = c(
+    (p.jsondata.localized_sale_product_banner = a(
       p.jsondata.localized_sale_product_banner || [],
       32,
       null,
     )),
-    (p.jsondata.localized_sale_product_mobile_banner = c(
+    (p.jsondata.localized_sale_product_mobile_banner = a(
       p.jsondata.localized_sale_product_mobile_banner || [],
       32,
       null,
     )),
-    (p.jsondata.localized_sale_logo = c(
+    (p.jsondata.localized_sale_logo = a(
       p.jsondata.localized_sale_logo || [],
       32,
       null,
@@ -158,7 +158,7 @@ function f(i, f) {
       p.jsondata.localized_per_day_sales_header)
   )
     for (let e = 0; e < p.jsondata.sale_num_headers; ++e)
-      p.jsondata.localized_per_day_sales_header[e] = c(
+      p.jsondata.localized_per_day_sales_header[e] = a(
         p.jsondata.localized_per_day_sales_header[e],
         32,
         null,
@@ -170,13 +170,13 @@ function f(i, f) {
       p.jsondata.email_setting.sections.forEach((e) => {
         (e.localized_headline !== void 0 &&
           e.localized_headline !== null &&
-          (e.localized_headline = c(e.localized_headline, 32, null)),
+          (e.localized_headline = a(e.localized_headline, 32, null)),
           e.localized_body !== void 0 &&
             e.localized_body !== null &&
-            (e.localized_body = c(e.localized_body, 32, null)),
+            (e.localized_body = a(e.localized_body, 32, null)),
           e.localized_image !== void 0 &&
             e.localized_image !== null &&
-            (e.localized_image = c(e.localized_image, 32, null)));
+            (e.localized_image = a(e.localized_image, 32, null)));
       }),
     p.jsondata.localized_title_image.forEach((e, t) => {
       if (e != null && e.substr(0, 4) == `http`) {

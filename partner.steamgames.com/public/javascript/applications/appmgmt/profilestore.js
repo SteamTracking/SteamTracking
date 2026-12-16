@@ -26,25 +26,18 @@ import {
   vt as re,
 } from "./chunk~de7f2df91c.js";
 import {
-  Ft as v,
-  It as y,
-  Kt as b,
-  M as x,
-  Pt as ie,
-  t as S,
+  Bt as v,
+  Dt as y,
+  Et as ie,
+  Ot as b,
+  t as x,
+  w as S,
 } from "./chunk~25a6634263.js";
-import {
-  J as ae,
-  _n as oe,
-  da as C,
-  eo as w,
-  ga as se,
-  gn as ce,
-  mr as le,
-} from "./chunk~1fa4b8f2ff.js";
-import "./chunk~44f252525d.js";
-import { i as ue } from "./chunk~8fb30ea08b.js";
-import { t as de } from "./chunk~ede3e357a2.js";
+import { $n as ae, J as oe, _n as se, gn as ce } from "./chunk~1fa4b8f2ff.js";
+import "./chunk~c0bc1e08f9.js";
+import { i as le } from "./chunk~8fb30ea08b.js";
+import { t as ue } from "./chunk~ede3e357a2.js";
+import { C, O as de, pt as w } from "./chunk~31ad425656.js";
 import { C as fe, K as pe, n as me } from "./chunk~360b8fa68b.js";
 import { t as he } from "./chunk~f4e4ed5c17.js";
 import { t as ge } from "./chunk~92931c6310.js";
@@ -2390,7 +2383,7 @@ var P = class e {
   m_mapPackageCallbackList = new Map();
   m_mapPackageDiscountsByDiscountEventId = new Map();
   m_mapDiscountEventCallbackList = new Map();
-  m_allDiscountCallbackList = new v();
+  m_allDiscountCallbackList = new y();
   m_mapMaxDiscountPercentageByPackageId = new Map();
   m_mapExistingPackageRequests = new Map();
   static s_Singleton;
@@ -2490,7 +2483,7 @@ var P = class e {
     return !1;
   }
   async LoadPackageDiscounts(e, t, n = 0) {
-    let r = b(e).sort().join(`,`);
+    let r = v(e).sort().join(`,`);
     return (
       this.m_mapExistingPackageRequests.has(r) ||
         this.m_mapExistingPackageRequests.set(
@@ -2646,21 +2639,21 @@ var P = class e {
   GetCallbackListForDiscount(e) {
     return (
       this.m_mapDiscountCallbackList.has(e) ||
-        this.m_mapDiscountCallbackList.set(e, new v()),
+        this.m_mapDiscountCallbackList.set(e, new y()),
       this.m_mapDiscountCallbackList.get(e)
     );
   }
   GetCallbackListForPackage(e) {
     return (
       this.m_mapPackageCallbackList.has(e) ||
-        this.m_mapPackageCallbackList.set(e, new v()),
+        this.m_mapPackageCallbackList.set(e, new y()),
       this.m_mapPackageCallbackList.get(e)
     );
   }
   GetCallbackListForDiscountEvent(e) {
     return (
       this.m_mapDiscountEventCallbackList.has(e) ||
-        this.m_mapDiscountEventCallbackList.set(e, new v()),
+        this.m_mapDiscountEventCallbackList.set(e, new y()),
       this.m_mapDiscountEventCallbackList.get(e)
     );
   }
@@ -2730,7 +2723,7 @@ function xt(e) {
   let t = E(),
     [n, r] = A.useState(P.Get().GetAllDiscountsForPackage(e));
   return (
-    x(P.Get().GetCallbackListForPackage(e), r),
+    S(P.Get().GetCallbackListForPackage(e), r),
     A.useMemo(() => {
       let e = null;
       if (n == null) return { deepestDiscount: e, bLoading: !0 };
@@ -2801,7 +2794,7 @@ function wt(e) {
   let t = E(),
     [n, r] = A.useState(P.Get().GetAllDiscountsForAllPackages());
   return (
-    x(P.Get().GetGlobalCallbackList(), r),
+    S(P.Get().GetGlobalCallbackList(), r),
     A.useMemo(() => {
       let r = null;
       if (n == null) return { mostRecentDiscount: r, bLoading: !0 };
@@ -2821,11 +2814,11 @@ function wt(e) {
 }
 function Tt(e) {
   let [t, n] = A.useState(P.Get().GetAllDiscountsForDiscountEvent(e));
-  return (x(P.Get().GetCallbackListForDiscountEvent(e), n), t);
+  return (S(P.Get().GetCallbackListForDiscountEvent(e), n), t);
 }
 function Et(e) {
   let [t, n] = A.useState(P.Get().GetAllDiscountsForPackage(e));
-  x(P.Get().GetCallbackListForPackage(e), n);
+  S(P.Get().GetCallbackListForPackage(e), n);
   let [r, i] = A.useState(!1),
     a = vt();
   return (
@@ -2858,7 +2851,7 @@ var At = `SaleEvent_DurationDiscount_Tooltip`,
   I = `unique`,
   L = class e {
     m_mapDiscountEvents = new Map();
-    m_discountEventsListCallback = new v();
+    m_discountEventsListCallback = new y();
     m_mapDiscountEventCallback = new Map();
     m_mapAppList = new Map();
     m_mapAppListCallback = new Map();
@@ -2890,14 +2883,14 @@ var At = `SaleEvent_DurationDiscount_Tooltip`,
     GetDiscountEventCallback(e) {
       return (
         this.m_mapDiscountEventCallback.has(e) ||
-          this.m_mapDiscountEventCallback.set(e, new v()),
+          this.m_mapDiscountEventCallback.set(e, new y()),
         this.m_mapDiscountEventCallback.get(e)
       );
     }
     GetAppListCallback(e) {
       return (
         this.m_mapAppListCallback.has(e) ||
-          this.m_mapAppListCallback.set(e, new v()),
+          this.m_mapAppListCallback.set(e, new y()),
         this.m_mapAppListCallback.get(e)
       );
     }
@@ -3146,10 +3139,10 @@ var At = `SaleEvent_DurationDiscount_Tooltip`,
       return !!(t && Array.isArray(t));
     }
   };
-(e([y], L.prototype, `GetDiscountEvent`, null),
-  e([y], L.prototype, `GetAppList`, null),
-  e([y], L.prototype, `CreateDiscountEvent`, null),
-  e([y], L.prototype, `UpdateDiscountEventPublisherAndAppList`, null));
+(e([b], L.prototype, `GetDiscountEvent`, null),
+  e([b], L.prototype, `GetAppList`, null),
+  e([b], L.prototype, `CreateDiscountEvent`, null),
+  e([b], L.prototype, `UpdateDiscountEventPublisherAndAppList`, null));
 function Nt() {
   return L.Get().GetFutureDiscountEvents();
 }
@@ -3171,7 +3164,7 @@ function It(e, t) {
     [r, i] = A.useState(n ? L.Get().GetAllDiscountEvents() : null),
     [a, s] = A.useState(null),
     c = e || Number.parseInt(o(`publisherid`, `application_config`));
-  (x(L.Get().GetDiscountEventListCallback(), i),
+  (S(L.Get().GetDiscountEventListCallback(), i),
     A.useEffect(() => {
       L.Get().BLoadedViaInitOrFullLoad() ||
         L.Get().LoadAllDiscountEvents(c).then(s);
@@ -3208,7 +3201,7 @@ function Rt(e) {
           })()
         : i(!1);
     }, [e, t]),
-    x(L.Get().GetDiscountEventCallback(e), n),
+    S(L.Get().GetDiscountEventCallback(e), n),
     { data: t, isLoading: r }
   );
 }
@@ -3224,8 +3217,8 @@ function zt(e) {
             e && (n(e.oDiscountEvent), i(e.rgAppList));
           });
     }, [t?.id, r, e]),
-    x(L.Get().GetDiscountEventCallback(e), n),
-    x(L.Get().GetAppListCallback(e), i),
+    S(L.Get().GetDiscountEventCallback(e), n),
+    S(L.Get().GetAppListCallback(e), i),
     r ? { oDiscountEvent: t, rgAppList: r } : null
   );
 }
@@ -3279,7 +3272,7 @@ var z = class e {
   m_mapRequestedAppIDs = new Map();
   m_mapOptInNameCallback = new Map();
   m_mapSingleAppRegistrationChange = new Map();
-  m_loadCountChangeCallback = new v();
+  m_loadCountChangeCallback = new y();
   BHasOptInRegistration(e, t) {
     return !!this.m_mapRegistrations.get(e)?.has(t);
   }
@@ -3296,7 +3289,7 @@ var z = class e {
     let n = this.GetSingleAppRegistrationKey(e, t);
     return (
       this.m_mapSingleAppRegistrationChange.has(n) ||
-        this.m_mapSingleAppRegistrationChange.set(n, new v()),
+        this.m_mapSingleAppRegistrationChange.set(n, new y()),
       this.m_mapSingleAppRegistrationChange.get(n)
     );
   }
@@ -3433,7 +3426,7 @@ var z = class e {
   GetOptInNameRegistrationsCallbackList(e) {
     return e
       ? (this.m_mapOptInNameCallback.has(e) ||
-          this.m_mapOptInNameCallback.set(e, new v()),
+          this.m_mapOptInNameCallback.set(e, new y()),
         this.m_mapOptInNameCallback.get(e))
       : null;
   }
@@ -3518,8 +3511,8 @@ var z = class e {
       a = new Promise((e, t) => {
         i = e;
       });
-    ((e = b(e).sort()),
-      (t = b(t).sort()),
+    ((e = v(e).sort()),
+      (t = v(t).sort()),
       e.forEach((e) => {
         this.m_mapRequestedAppIDs.has(e) ||
           this.m_mapRequestedAppIDs.set(e, new Map());
@@ -3727,11 +3720,11 @@ var z = class e {
       : !1;
   }
 };
-(e([y], z.prototype, `GetOptInRegistrationAndEligibilityForApp`, null),
-  e([y], z.prototype, `GetOptInRegistrationAndEligibilityForApps`, null),
-  e([y], z.prototype, `LoadMultiOptInRegistration`, null),
-  e([y], z.prototype, `UpdateOptInRegistrationJson`, null),
-  e([y], z.prototype, `UpdateAppealState`, null),
+(e([b], z.prototype, `GetOptInRegistrationAndEligibilityForApp`, null),
+  e([b], z.prototype, `GetOptInRegistrationAndEligibilityForApps`, null),
+  e([b], z.prototype, `LoadMultiOptInRegistration`, null),
+  e([b], z.prototype, `UpdateOptInRegistrationJson`, null),
+  e([b], z.prototype, `UpdateAppealState`, null),
   e([ee], z.prototype, `Init`, null));
 function Wt(e, t) {
   let n = e.jsondata?.dynamic_selection;
@@ -3790,7 +3783,7 @@ function Kt(e, t, n) {
 }
 function qt(e) {
   let [t, n] = A.useState(z.Get().GetAllOptInRegistrations(e));
-  return (x(z.Get().GetOptInNameRegistrationsCallbackList(e), n), t);
+  return (S(z.Get().GetOptInNameRegistrationsCallbackList(e), n), t);
 }
 function Jt(e) {
   let t = qt(e),
@@ -3825,7 +3818,7 @@ function Jt(e) {
   );
 }
 function Yt(e, t) {
-  let n = de({
+  let n = ue({
     queryKey: [`useAllOptInRegistrationByName`, e, !!t],
     queryFn: () => z.Get().FetchOptInRegistrationForOptIn(e, t),
     staleTime: 36e5,
@@ -3834,7 +3827,7 @@ function Yt(e, t) {
   return n.isLoading ? null : n.data;
 }
 function Xt(e) {
-  let t = de({
+  let t = ue({
     queryKey: [`useAllPendingReviewOptInRegistrationByName`, e],
     queryFn: () => z.Get().FetchPendingReviewOptInRegistrationn(e),
     retry: !1,
@@ -3849,17 +3842,17 @@ function Xt(e) {
 function Zt(e, t) {
   let n = Yt(e, !1),
     [r, i] = (0, A.useState)(n?.find((e) => e.appid == t));
-  return (x(z.Get().GetSingleAppRegistrationChange(t, e), i), r);
+  return (S(z.Get().GetSingleAppRegistrationChange(t, e), i), r);
 }
 function Qt(e, t) {
   let [n, r] = (0, A.useState)(
     z.Get().GetOptInRegistrationAndEligibilityForAppOrCreate(e, t),
   );
-  return (x(z.Get().GetSingleAppRegistrationChange(e, t), r), n);
+  return (S(z.Get().GetSingleAppRegistrationChange(e, t), r), n);
 }
 function $t(e, t) {
   let [n, r] = (0, A.useState)(z.Get().GetExistingOptInRegistartion(e, t));
-  return (x(z.Get().GetSingleAppRegistrationChange(e, t), r), n);
+  return (S(z.Get().GetSingleAppRegistrationChange(e, t), r), n);
 }
 function en() {
   return { fnUpdateOptInRegistrationJson: z.Get().UpdateOptInRegistrationJson };
@@ -3869,7 +3862,7 @@ function tn() {
 }
 function nn() {
   let [e, t] = (0, A.useState)(z.Get().GetLoadCount());
-  return (x(z.Get().GetLoadCountChange(), t), z.Get().GetLoadCount());
+  return (S(z.Get().GetLoadCountChange(), t), z.Get().GetLoadCount());
 }
 var rn = new Set([0, 2, 6, 13]),
   an = new Set([4, 7, 11]);
@@ -3927,7 +3920,7 @@ var cn = `deepest-past`,
   V = class e {
     m_rgDiscountEvents;
     m_mapDiscountEventsByID = new Map();
-    m_discountEventsCallbackList = new v();
+    m_discountEventsCallbackList = new y();
     m_mapLastTimeRaisedPrices = new Map();
     m_strSelectedDiscountEventID = null;
     m_bIncludeWeeklongEvents = !1;
@@ -3936,10 +3929,10 @@ var cn = `deepest-past`,
     m_bIncludeConflictsInSingleEventView = !0;
     m_bEditingDailyDealDiscount = !1;
     m_eRelatedDiscountView = cn;
-    m_RelatedDiscountViewCallbackList = new v();
-    m_gridEventSelectionParametersCallbackList = new v();
+    m_RelatedDiscountViewCallbackList = new y();
+    m_gridEventSelectionParametersCallbackList = new y();
     m_setVisibleDiscountEventIDs = new Set();
-    m_visibleDiscountEventIDsCallbackList = new v();
+    m_visibleDiscountEventIDsCallbackList = new y();
     static s_Singleton;
     static Get() {
       return (
@@ -4112,28 +4105,28 @@ function fn() {
 }
 function pn() {
   let [e, t] = A.useState(V.Get().m_rgDiscountEvents);
-  return (x(V.Get().m_discountEventsCallbackList, t), e);
+  return (S(V.Get().m_discountEventsCallbackList, t), e);
 }
 function mn() {
   let [e, t] = A.useState(V.Get().m_setVisibleDiscountEventIDs);
-  return (x(V.Get().m_visibleDiscountEventIDsCallbackList, t), e);
+  return (S(V.Get().m_visibleDiscountEventIDsCallbackList, t), e);
 }
 function hn(e) {
   let [t, n] = A.useState(V.Get().m_mapDiscountEventsByID.get(e)),
     r = A.useCallback(() => n(V.Get().m_mapDiscountEventsByID.get(e)), [e]);
   return (
-    x(V.Get().m_discountEventsCallbackList, r), A.useEffect(r, [e, r]), t
+    S(V.Get().m_discountEventsCallbackList, r), A.useEffect(r, [e, r]), t
   );
 }
 function gn(e = !0) {
   let [t, n] = A.useState(V.Get().GetEventSelectionParameters()),
     r = e ? V.Get().m_gridEventSelectionParametersCallbackList : null;
-  return (x(r, n), t);
+  return (S(r, n), t);
 }
 function _n() {
   let [e, t] = A.useState(V.Get().m_eRelatedDiscountView);
   return (
-    x(V.Get().m_RelatedDiscountViewCallbackList, t),
+    S(V.Get().m_RelatedDiscountViewCallbackList, t),
     [
       e,
       A.useCallback((e) => {
@@ -4176,9 +4169,9 @@ var K = 30 * w.PerDay - 1.5 * w.PerHour,
     m_mapDiscountPackageCallbackList = new Map();
     m_mapDiscountGridCellCallbackList = new Map();
     m_mapDiscountEventColumnCallbackList = new Map();
-    m_localPackageDiscountOverrideCallbackList = new v();
+    m_localPackageDiscountOverrideCallbackList = new y();
     static s_Singleton;
-    static s_initializationCallbackList = new v();
+    static s_initializationCallbackList = new y();
     static Get() {
       return (
         e.s_Singleton || ((e.s_Singleton = new e()), e.s_Singleton.Init()),
@@ -4292,19 +4285,19 @@ var K = 30 * w.PerDay - 1.5 * w.PerHour,
       this.m_mapDiscountGridCellCallbackList.has(e) ||
         this.m_mapDiscountGridCellCallbackList.set(e, new Map());
       let n = this.m_mapDiscountGridCellCallbackList.get(e);
-      return (n.has(t) || n.set(t, new v()), n.get(t));
+      return (n.has(t) || n.set(t, new y()), n.get(t));
     }
     GetDiscountPackageCallbackList(e) {
       if (!e) return null;
       let t = this.m_mapDiscountPackageCallbackList.get(e);
       return (
-        t || ((t = new v()), this.m_mapDiscountPackageCallbackList.set(e, t)), t
+        t || ((t = new y()), this.m_mapDiscountPackageCallbackList.set(e, t)), t
       );
     }
     GetDiscountEventColumnCallbackList(e) {
       return e
         ? (this.m_mapDiscountEventColumnCallbackList.has(e) ||
-            this.m_mapDiscountEventColumnCallbackList.set(e, new v()),
+            this.m_mapDiscountEventColumnCallbackList.set(e, new y()),
           this.m_mapDiscountEventColumnCallbackList.get(e))
         : null;
     }
@@ -4596,11 +4589,11 @@ function wn() {
 }
 function Tn() {
   let [e, t] = A.useState(J.IsInitialized());
-  return (x(J.s_initializationCallbackList, t), e);
+  return (S(J.s_initializationCallbackList, t), e);
 }
 function En() {
   let [e, t] = A.useState(J.Get().GetLocalPackageDiscountOverrides());
-  return (x(J.Get().GetLocalPackageDiscountOverrideCallbackList(), t), e);
+  return (S(J.Get().GetLocalPackageDiscountOverrideCallbackList(), t), e);
 }
 function Dn() {
   return A.useCallback(
@@ -4635,7 +4628,7 @@ function Mn(e, t) {
     J.Get().m_mapPackageStateForDiscountEvents.get(e)?.get(t),
   );
   return (
-    x(J.Get().GetDiscountGridCellCallbackList(e, t), r),
+    S(J.Get().GetDiscountGridCellCallbackList(e, t), r),
     {
       packageState: n,
       fnSetDiscountPct: A.useCallback(
@@ -4677,7 +4670,7 @@ function Fn(e) {
     }, [e]);
   return (
     A.useEffect(r, [e, r]),
-    x(J.Get().GetDiscountEventColumnCallbackList(e), r),
+    S(J.Get().GetDiscountEventColumnCallbackList(e), r),
     t
   );
 }
@@ -4741,8 +4734,8 @@ function zn(e) {
       [e, t],
     );
   return (
-    x(t && J.Get().GetLocalPackageDiscountOverrideCallbackList(), i),
-    x(t && ht(e), i),
+    S(t && J.Get().GetLocalPackageDiscountOverrideCallbackList(), i),
+    S(t && ht(e), i),
     A.useEffect(i, [e, t, i]),
     n
   );
@@ -4752,7 +4745,7 @@ function Bn(e) {
     r = A.useCallback(() => {
       n(J.Get().GetHighestPackageDiscount(e));
     }, [e, n]);
-  return (x(J.Get().GetDiscountPackageCallbackList(e), r), t);
+  return (S(J.Get().GetDiscountPackageCallbackList(e), r), t);
 }
 function Vn(e) {
   let t = A.useCallback(
@@ -4791,7 +4784,7 @@ function X() {
 }
 function Zn(e) {
   let { children: t, fnBLocalChangesExist: n, fnWarnUser: r } = e,
-    i = ue(),
+    i = le(),
     a = A.useMemo(
       () => ({ client: i, fnBLocalChangesExist: n, fnWarnUser: r }),
       [n, r, i],
@@ -4860,14 +4853,14 @@ function Z(e) {
     strToolTip: o,
     strClassName: a,
     children: [
-      (0, Y.jsx)(le, { color: `rgb(194, 45, 0)`, className: Hn }),
+      (0, Y.jsx)(ae, { color: `rgb(194, 45, 0)`, className: Hn }),
       e.showUnreleased &&
         !(`released` in i.original && i.original.released) &&
         (0, Y.jsxs)(Y.Fragment, {
           children: [
             (0, Y.jsx)(ce, {
               toolTipContent: C(`#PackageGrid_PackageUnpublishedTooltip`),
-              children: (0, Y.jsx)(ae, { width: `14px`, height: `14px` }),
+              children: (0, Y.jsx)(oe, { width: `14px`, height: `14px` }),
             }),
             ` \xA0`,
           ],
@@ -4978,7 +4971,7 @@ function cr(e) {
         : t,
       (0, Y.jsxs)(`span`, {
         className: Yn,
-        children: [`(`, se(`#PackageGrid_PackageCount`, e.subRows.length), `)`],
+        children: [`(`, de(`#PackageGrid_PackageCount`, e.subRows.length), `)`],
       }),
     ],
   });
@@ -4992,7 +4985,7 @@ function Q(e) {
     strToolTip: a,
     strClassName: o,
   } = e;
-  return (0, Y.jsx)(oe, {
+  return (0, Y.jsx)(se, {
     toolTipContent: a,
     className: o,
     children: (0, Y.jsx)(`a`, {
@@ -5040,7 +5033,7 @@ var lr = class {
   }
   GetProfileByAccountID(e) {
     return this.m_mapProfiles.get(
-      S.InitFromAccountID(e, _.EUNIVERSE).ConvertTo64BitString(),
+      x.InitFromAccountID(e, _.EUNIVERSE).ConvertTo64BitString(),
     );
   }
   GetProfileBySteamID(e) {
@@ -5051,7 +5044,7 @@ var lr = class {
   }
   BHasProfileByAccountID(e) {
     return this.m_mapProfiles.has(
-      S.InitFromAccountID(e, _.EUNIVERSE).ConvertTo64BitString(),
+      x.InitFromAccountID(e, _.EUNIVERSE).ConvertTo64BitString(),
     );
   }
   BHasProfileBySteamID(e) {
@@ -5075,7 +5068,7 @@ e([n], lr.prototype, `m_mapProfiles`, void 0);
 var $ = new lr();
 function ur(e) {
   let t = A.useMemo(
-      () => (e ? (typeof e == `string` ? new S(e) : e) : null),
+      () => (e ? (typeof e == `string` ? new x(e) : e) : null),
       [e],
     ),
     [n, r] = (0, A.useState)(!!t && !$.BHasProfileBySteamID(t));
@@ -5107,7 +5100,7 @@ function ur(e) {
 }
 function dr(e) {
   return ur(
-    A.useMemo(() => (e ? S.InitFromAccountID(e, _.EUNIVERSE) : null), [e]),
+    A.useMemo(() => (e ? x.InitFromAccountID(e, _.EUNIVERSE) : null), [e]),
   );
 }
 export {

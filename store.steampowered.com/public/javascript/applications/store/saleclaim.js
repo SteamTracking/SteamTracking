@@ -5,7 +5,7 @@ import { o as e } from "./chunk~f025431ab0.js";
 import { It as t, at as n, ot as r, ut as i } from "./chunk~01cfc309bf.js";
 import { r as a } from "./chunk~5214caf193.js";
 import { r as o } from "./chunk~9e9562d60b.js";
-import { $y as s, Sy as c, Uy as l, ku as u, rx as d } from "./main.js";
+import { Ku as s, Sx as c, Vy as l, cb as u, vb as d } from "./main.js";
 var f = e(t(), 1),
   p = { bCanClaimNewItem: !1, bAlreadyClaimedCurrentItem: !1 };
 async function m(e, t) {
@@ -75,10 +75,10 @@ async function v(e, t, n, r) {
 }
 var y;
 function b() {
-  let e = u();
+  let e = s();
   return e
     ? e.GetServiceTransport()
-    : ((y ||= s(new l(d.WEBAPI_BASE_URL))), y.GetServiceTransport());
+    : ((y ||= d(new u(c.WEBAPI_BASE_URL))), y.GetServiceTransport());
 }
 async function x(e) {
   return m(b(), e);
@@ -106,7 +106,7 @@ function k(e) {
   };
 }
 function A() {
-  let e = d.LANGUAGE,
+  let e = c.LANGUAGE,
     t = i(),
     { data: n, isLoading: a } = r(k(e)),
     o = n?.rtNextClaimTime;
@@ -136,10 +136,10 @@ function j() {
           return ((E = null), Promise.resolve(e));
         }
         return T
-          ? Promise.resolve(e.getQueryData(O(d.LANGUAGE)) ?? p)
-          : S(d.LANGUAGE);
+          ? Promise.resolve(e.getQueryData(O(c.LANGUAGE)) ?? p)
+          : S(c.LANGUAGE);
       },
-      onSuccess: (t) => e.setQueryData(O(d.LANGUAGE), t),
+      onSuccess: (t) => e.setQueryData(O(c.LANGUAGE), t),
     });
   return { fnClaimItem: (0, f.useCallback)(() => t(), [t]) };
 }
@@ -160,7 +160,7 @@ function N() {
                 ...D,
               }
             : null),
-          e.setQueryData(O(d.LANGUAGE), t));
+          e.setQueryData(O(c.LANGUAGE), t));
       },
       [e],
     ),
@@ -177,7 +177,7 @@ function F(e, t, n, r) {
   };
 }
 function I(e, t, n) {
-  let i = c();
+  let i = l();
   return r(F(i, e, t, n));
 }
 function L(e, t, n, r) {
@@ -191,7 +191,7 @@ function R(e, t, n, r, i) {
   };
 }
 function z(e, t, n, i) {
-  let a = c();
+  let a = l();
   return r(R(a, e, t, n, i));
 }
 export { A as a, j as i, z as n, N as o, I as r, M as t };

@@ -40,6 +40,7 @@ const __vite__mapDeps = (
       "./chunk~8d2b90a325.js",
       "./chunk~395a1fb77b.js",
       "./chunk~0278ae6236.js",
+      "./chunk~4e18b7e430.js",
       "./chunk~c55d6473b2.js",
       "../../../css/applications/community/chunk~863c097d06.css",
       "./chunk~6eb508043a.js",
@@ -49,7 +50,6 @@ const __vite__mapDeps = (
       "./chunk~21cdc464a1.js",
       "./chunk~95ecbf576c.js",
       "../../../css/applications/community/chunk~e00867e6a0.css",
-      "./chunk~4e18b7e430.js",
       "../../../css/applications/community/chunk~70cbcbc9c7.css",
       "./chunk~ec644f97c6.js",
       "../../../css/applications/community/chunk~2b9f3c130a.css",
@@ -334,6 +334,8 @@ import {
   _,
   _,
   _,
+  _,
+  _,
 } from "./chunk~3f4314f3b4.js";
 import { _, _ } from "./chunk~018ae802ee.js";
 import { _ } from "./chunk~eefd71512b.js";
@@ -341,8 +343,6 @@ import { _, _, _, _, _, _, _, _ } from "./chunk~437071091c.js";
 import { _ } from "./chunk~05a38bc848.js";
 import { _, _, _, _, _ } from "./chunk~77ea210942.js";
 import {
-  _,
-  _,
   _,
   _,
   _,
@@ -14920,7 +14920,6 @@ var _ = class extends _.Component {
                             display: `none`,
                           },
                           type: `file`,
-                          onSubmit: (_) => this.OnFileChoice(`app`, _),
                           onChange: (_) => this.OnFileChoice(`app`, _),
                           multiple: !1,
                         }),
@@ -14990,7 +14989,6 @@ var _ = class extends _.Component {
                             display: `none`,
                           },
                           type: `file`,
-                          onSubmit: (_) => this.OnFileChoice(`publisher`, _),
                           onChange: (_) => this.OnFileChoice(`publisher`, _),
                           multiple: !1,
                         }),

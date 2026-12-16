@@ -8,16 +8,15 @@ import {
   rt as r,
   vt as i,
 } from "./chunk~de7f2df91c.js";
-import { r as a } from "./chunk~25a6634263.js";
 import {
-  Bt as o,
-  Kt as s,
-  La as c,
-  Lt as l,
-  Rt as u,
-  on as d,
-  ua as f,
+  Bt as a,
+  Kt as o,
+  Lt as s,
+  Rt as c,
+  on as l,
 } from "./chunk~1fa4b8f2ff.js";
+import { S as u, Y as d } from "./chunk~31ad425656.js";
+import { t as f } from "./chunk~bd90a5fce7.js";
 import { c as p } from "./chunk~44f252525d.js";
 import { t as m } from "./chunk~e29b7ee76a.js";
 import { t as h } from "./chunk~f4e4ed5c17.js";
@@ -523,7 +522,7 @@ function Ce(e) {
               label: `Relay POP`,
               children: t.client.relay_cluster,
             }),
-            (0, U.jsx)(W, { label: `Active`, children: c(t.active_time) }),
+            (0, U.jsx)(W, { label: `Active`, children: d(t.active_time) }),
           ],
         }),
         r,
@@ -549,9 +548,9 @@ function Te(e) {
     r = t.peer,
     i = t.client_e2e,
     a = t.peer_e2e,
-    [o, l] = v.useState(!1),
-    u = we(t.client_sessions),
-    d = null,
+    [s, c] = v.useState(!1),
+    l = we(t.client_sessions),
+    f = null,
     p = null,
     m = null,
     h = null,
@@ -559,16 +558,16 @@ function Te(e) {
     _ = null,
     y = null,
     b = [];
-  if (u) {
+  if (l) {
     if (
       (r &&
-        u.client.connection_id == r.connection_id &&
-        (!n || (u.client.connection_id, n.connection_id)),
-      u.start_time && u.duration)
+        l.client.connection_id == r.connection_id &&
+        (!n || (l.client.connection_id, n.connection_id)),
+      l.start_time && l.duration)
     ) {
-      let e = new Date(u.start_time * 1e3),
-        t = new Date((u.start_time + u.duration) * 1e3),
-        n = f.GetPreferredLocales(),
+      let e = new Date(l.start_time * 1e3),
+        t = new Date((l.start_time + l.duration) * 1e3),
+        n = u.GetPreferredLocales(),
         r = e.toLocaleString(n, {
           weekday: `short`,
           year: `numeric`,
@@ -588,8 +587,8 @@ function Te(e) {
           second: `2-digit`,
           timeZoneName: `short`,
         }),
-        o = c(u.duration);
-      d = (0, U.jsxs)(`span`, {
+        o = d(l.duration);
+      f = (0, U.jsxs)(`span`, {
         className: void 0,
         children: [
           (0, U.jsxs)(W, { label: `Time`, children: [r, ` `, i, `--`, a] }),
@@ -598,21 +597,21 @@ function Te(e) {
       });
     }
     if (
-      (u.close_code &&
+      (l.close_code &&
         (p = (0, U.jsxs)(W, {
           label: `Closed`,
           className: L,
-          children: [u.close_type, ` `, u.close_msg, ` (`, u.close_code, `)`],
+          children: [l.close_type, ` `, l.close_msg, ` (`, l.close_code, `)`],
         })),
-      u.experience_class)
+      l.experience_class)
     ) {
-      let e = u.class_reason ? ` (${u.class_reason})` : ``;
+      let e = l.class_reason ? ` (${l.class_reason})` : ``;
       m = (0, U.jsxs)(W, {
         label: `Experience`,
         children: [
           (0, U.jsx)(`span`, {
-            className: `experience_` + u.experience_class,
-            children: u.experience_class,
+            className: `experience_` + l.experience_class,
+            children: l.experience_class,
           }),
           e,
         ],
@@ -639,9 +638,9 @@ function Te(e) {
   }
   if (i || a) {
     let [e, n] = q(i),
-      [r, s] = q(a),
+      [r, o] = q(a),
       c = Math.min(e, r),
-      l = Math.max(n, s);
+      l = Math.max(n, o);
     if (c <= l) {
       let e =
         c * 0.03 + 2 < l
@@ -659,7 +658,7 @@ function Te(e) {
           label: `Packet delivery`,
           children: `${f.toFixed(2)}%`,
         })),
-      o)
+      s)
     ) {
       let e =
         t.kind == `ded`
@@ -677,7 +676,7 @@ function Te(e) {
       });
     }
   }
-  if (o) {
+  if (s) {
     let e = function (e) {
         let t = [...e];
         return (
@@ -716,12 +715,12 @@ function Te(e) {
         (0, U.jsxs)(`div`, {
           className: C,
           children: [
-            (0, U.jsxs)(`div`, { className: w, children: [d, g, _, m, h, p] }),
-            (0, U.jsx)(s, {
+            (0, U.jsxs)(`div`, { className: w, children: [f, g, _, m, h, p] }),
+            (0, U.jsx)(o, {
               className: M,
               label: `Details`,
-              checked: o,
-              onChange: l,
+              checked: s,
+              onChange: c,
             }),
           ],
         }),
@@ -742,8 +741,8 @@ function Te(e) {
 function Ee(e) {
   let t = p(),
     i = e.appId,
-    [s, c] = v.useState(!1),
-    [f, m] = v.useState(``),
+    [o, u] = v.useState(!1),
+    [d, m] = v.useState(``),
     [h, S] = v.useState(void 0),
     [C, w] = v.useState(``),
     [T, E] = v.useState(``),
@@ -757,13 +756,13 @@ function Ee(e) {
       a = e.get(`peer_id`) || ``,
       o = e.get(`kind`) || ``,
       s = e.get(`app_name1`) || ``,
-      l = e.get(`app_value1`) || ``;
-    if ((w(n), E(a), O(o), M(s), P(l), !e.toString() && k == 0)) return;
-    (c(!0), m(``), i > 0 && e.set(`appid`, `` + i));
-    let u = r.PARTNER_BASE_URL + `sdr/ajaxsessionsearch?` + e.toString();
+      c = e.get(`app_value1`) || ``;
+    if ((w(n), E(a), O(o), M(s), P(c), !e.toString() && k == 0)) return;
+    (u(!0), m(``), i > 0 && e.set(`appid`, `` + i));
+    let l = r.PARTNER_BASE_URL + `sdr/ajaxsessionsearch?` + e.toString();
     (async () => {
       try {
-        let e = await y.default.get(u);
+        let e = await y.default.get(l);
         e?.data?.success == 1
           ? S(e.data.connections)
           : (console.error(
@@ -778,7 +777,7 @@ function Ee(e) {
         (console.error(`sdrsessionsearch: OnPerformSearch ` + t.strErrorMsg, t),
           m(t.strErrorMsg));
       }
-      c(!1);
+      u(!1);
     })();
   }, [i, t.location, k]);
   let F = () => {
@@ -810,7 +809,7 @@ function Ee(e) {
   }
   let L = D == `ded` ? `Gameserver` : `Peer`,
     R = v.useId();
-  return (0, U.jsx)(a, {
+  return (0, U.jsx)(f, {
     children: (0, U.jsxs)(`div`, {
       className: b,
       children: [
@@ -824,7 +823,7 @@ function Ee(e) {
             (0, U.jsx)(U.Fragment, { children: ` [BETA feature]` }),
           ],
         }),
-        f && (0, U.jsx)(`div`, { className: void 0, children: f }),
+        d && (0, U.jsx)(`div`, { className: void 0, children: d }),
         (0, U.jsxs)(`div`, {
           className: te,
           children: [
@@ -836,17 +835,17 @@ function Ee(e) {
                   className: `DialogLabel`,
                   children: `Connection kind`,
                 }),
-                (0, U.jsxs)(u, {
+                (0, U.jsxs)(c, {
                   labelId: R,
                   value: D,
                   onChange: (e) => O(e),
                   children: [
-                    (0, U.jsx)(l, { value: ``, children: `Any` }),
-                    (0, U.jsx)(l, {
+                    (0, U.jsx)(s, { value: ``, children: `Any` }),
+                    (0, U.jsx)(s, {
                       value: `ded`,
                       children: `Dedicated server`,
                     }),
-                    (0, U.jsx)(l, { value: `p2p`, children: `Peer-to-Peer` }),
+                    (0, U.jsx)(s, { value: `p2p`, children: `Peer-to-Peer` }),
                   ],
                 }),
               ],
@@ -854,14 +853,14 @@ function Ee(e) {
             (0, U.jsxs)(`div`, {
               className: x,
               children: [
-                (0, U.jsx)(o, {
+                (0, U.jsx)(a, {
                   type: `text`,
                   value: C,
                   disabled: !1,
                   label: `Client`,
                   onChange: (e) => w(e.currentTarget.value),
                 }),
-                (0, U.jsx)(o, {
+                (0, U.jsx)(a, {
                   type: `text`,
                   value: T,
                   disabled: !1,
@@ -873,14 +872,14 @@ function Ee(e) {
             (0, U.jsxs)(`div`, {
               className: x,
               children: [
-                (0, U.jsx)(o, {
+                (0, U.jsx)(a, {
                   type: `text`,
                   value: j,
                   disabled: !1,
                   label: `App field name 1`,
                   onChange: (e) => M(e.currentTarget.value),
                 }),
-                (0, U.jsx)(o, {
+                (0, U.jsx)(a, {
                   type: `text`,
                   value: N,
                   disabled: !1,
@@ -891,15 +890,15 @@ function Ee(e) {
             }),
             (0, U.jsx)(`div`, {
               className: re,
-              children: (0, U.jsx)(d, {
+              children: (0, U.jsx)(l, {
                 onClick: F,
-                disabled: s,
+                disabled: o,
                 children: `Search `,
               }),
             }),
           ],
         }),
-        s && (0, U.jsx)(_, {}),
+        o && (0, U.jsx)(_, {}),
         I,
       ],
     }),

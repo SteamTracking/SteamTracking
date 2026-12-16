@@ -16,7 +16,7 @@ import {
   _,
   _,
 } from "./chunk~de7f2df91c.js";
-import { _, _, _, _, _, _, _, _, _ } from "./chunk~44f252525d.js";
+import { _, _, _, _, _, _, _, _, _ } from "./chunk~c0bc1e08f9.js";
 import { _ } from "./chunk~f8b6a4beb3.js";
 import { _ } from "./chunk~8fb30ea08b.js";
 import { _ } from "./chunk~ede3e357a2.js";
@@ -1203,6 +1203,11 @@ var _ = _(_(), 1),
               _: 5,
               _: _.readString,
               _: _.writeString,
+            },
+            apply_user_preferences: {
+              _: 6,
+              _: _.readBool,
+              _: _.writeBool,
             },
           },
         }),

@@ -10,29 +10,29 @@ import {
   ut as a,
 } from "./chunk~01cfc309bf.js";
 import {
-  Qy as o,
-  Sy as s,
-  Yb as c,
-  Z as l,
-  Zu as u,
-  bx as d,
-  dt as f,
-  kx as p,
-  vx as m,
+  Jx as o,
+  Lx as s,
+  Vy as c,
+  X as l,
+  _b as u,
+  md as d,
+  mx as f,
+  ut as p,
+  zx as m,
 } from "./main.js";
 var h = e(n()),
   g = e(i()),
   _ = e(t()),
   v = `nicknames`;
 function y(e) {
-  let t = s(),
+  let t = c(),
     { data: n, isLoading: i } = r({
       queryKey: [v],
       queryFn: async () => {
         let e = new Map();
-        if (d.logged_in) {
-          let n = p.Init(l),
-            r = (await f.GetNicknameList(t, n)).Body().toObject();
+        if (m.logged_in) {
+          let n = o.Init(l),
+            r = (await p.GetNicknameList(t, n)).Body().toObject();
           r?.nicknames &&
             r.nicknames.length > 0 &&
             r.nicknames.forEach((t) => {
@@ -46,14 +46,14 @@ function y(e) {
 }
 async function b(e) {
   if (!e || e.length == 0) return [];
-  let t = c() == `community` ? m.COMMUNITY_BASE_URL : m.STORE_BASE_URL;
+  let t = f() == `community` ? s.COMMUNITY_BASE_URL : s.STORE_BASE_URL;
   if (e.length == 1) {
     let n = { accountid: e[0], origin: self.origin },
       r = await h.default.get(`${t}actions/ajaxgetavatarpersona`, {
         params: n,
       });
     if (!r || r.status != 200 || r.data?.success != 1 || !r.data?.userinfo)
-      throw `Load single avatar/persona failed ${u(r).strErrorMsg}`;
+      throw `Load single avatar/persona failed ${d(r).strErrorMsg}`;
     return [r.data.userinfo];
   }
   {
@@ -62,11 +62,11 @@ async function b(e) {
         params: n,
       });
     if (!r || r.status != 200 || r.data?.success != 1 || !r.data?.userinfos)
-      throw `Load single avatar/persona failed ${u(r).strErrorMsg}`;
+      throw `Load single avatar/persona failed ${d(r).strErrorMsg}`;
     let i = new Map();
     return (
       r.data.userinfos.forEach((e) =>
-        i.set(new o(e.steamid).GetAccountID(), e),
+        i.set(new u(e.steamid).GetAccountID(), e),
       ),
       e.map((e) => i.get(e))
     );
@@ -93,7 +93,7 @@ function T(e) {
         return (
           n.forEach((e) => {
             if (e instanceof Error) return;
-            let n = [S, new o(e.steamid).GetAccountID()];
+            let n = [S, new u(e.steamid).GetAccountID()];
             t.setQueryData(n, e);
           }),
           n
@@ -101,7 +101,7 @@ function T(e) {
       },
       enabled: e?.length > 0,
     }),
-    s = (0, _.useMemo)(() => {
+    o = (0, _.useMemo)(() => {
       let e = [];
       return (
         n?.forEach((t) => {
@@ -110,6 +110,6 @@ function T(e) {
         e
       );
     }, [n]);
-  return i ? null : s;
+  return i ? null : o;
 }
 export { y as n, T as r, w as t };

@@ -11,53 +11,53 @@ import {
 } from "./chunk~01cfc309bf.js";
 import {
   $ as s,
-  $o as c,
+  Aa as c,
   D as l,
-  Go as u,
-  I as d,
-  Jo as f,
-  L as p,
+  I as u,
+  L as d,
+  Mt as f,
+  Oa as p,
   R as m,
-  To as h,
-  Ua as ee,
-  Zi as te,
-  bt as g,
-  et as _,
-  fa as ne,
-  ks as v,
-  on as re,
-  ua as y,
-  xt as b,
+  Uo as h,
+  _n as g,
+  _s as _,
+  et as ee,
+  fs as te,
+  ha as ne,
+  jt as re,
+  ls as v,
+  qs as y,
+  so as ie,
 } from "./chunk~3f4314f3b4.js";
-import { t as x } from "./chunk~10c934b72c.js";
-import { t as ie } from "./chunk~eee3bbd4cd.js";
-import { t as ae } from "./chunk~eefd71512b.js";
-import { p as S } from "./chunk~437071091c.js";
-import { V as oe } from "./chunk~05a38bc848.js";
-import { t as C } from "./chunk~2e61cac879.js";
-import { t as w } from "./chunk~9d71b14b50.js";
-import { n as se } from "./chunk~a7c5e71e12.js";
+import { t as b } from "./chunk~10c934b72c.js";
+import { t as ae } from "./chunk~eee3bbd4cd.js";
+import { t as oe } from "./chunk~eefd71512b.js";
+import { p as x } from "./chunk~437071091c.js";
+import { V as se } from "./chunk~05a38bc848.js";
+import { t as S } from "./chunk~2e61cac879.js";
+import { t as C } from "./chunk~9d71b14b50.js";
+import { n as w } from "./chunk~a7c5e71e12.js";
 import "./chunk~5831a6de62.js";
 import {
   Bp as T,
   Df as E,
-  Hf as D,
-  Ji as ce,
-  Pd as O,
-  Qd as k,
-  Qr as le,
-  Rh as A,
-  Ss as j,
-  Vi as ue,
-  Wf as de,
-  Wr as fe,
-  Xn as M,
-  Yf as pe,
-  an as N,
-  bu as P,
-  dm as F,
-  gl as me,
-  hl as he,
+  Hf as ce,
+  Ji as le,
+  Pd as D,
+  Qd as O,
+  Qr as ue,
+  Rh as k,
+  Ss as A,
+  Vi as de,
+  Wf as fe,
+  Wr as pe,
+  Xn as j,
+  Yf as me,
+  an as M,
+  bu as N,
+  dm as P,
+  gl as he,
+  hl as F,
   hm as I,
   hs as L,
   iu as R,
@@ -134,39 +134,39 @@ var ht = 1004,
   K = o(),
   xt = i((e) => {
     let { appid: t } = e,
-      n = le(),
+      n = ue(),
       r = (0, W.useRef)({ include_assets: !0, include_release: !0 }),
-      i = v(t),
+      i = y(t),
       { data: a } = I(i),
-      { data: o } = F(i),
+      { data: o } = P(i),
       { data: s } = be(i),
-      [l, d] = se(t, r.current),
-      f = P(vt, `StoreSaleWidgetContainer_mini`),
-      p = yt,
-      m = bt;
+      [c, l] = w(t, r.current),
+      u = N(vt, `StoreSaleWidgetContainer_mini`),
+      d = yt,
+      p = bt;
     if (a == null)
       return (0, K.jsx)(`div`, {
-        className: f,
-        children: (0, K.jsx)(ae, { size: `medium` }),
+        className: u,
+        children: (0, K.jsx)(oe, { size: `medium` }),
       });
     if (a == null || !a.name) return (0, K.jsx)(`div`, { className: void 0 });
-    let g = a.type != 8,
-      _ = fe(c(a), n);
+    let m = a.type != 8,
+      g = pe(_(a), n);
     return (0, K.jsxs)(`div`, {
-      className: f,
+      className: u,
       children: [
         (0, K.jsx)(`a`, {
-          href: _,
+          href: g,
           target: z.IN_CLIENT ? void 0 : `_blank`,
-          children: (0, K.jsx)(b, {
+          children: (0, K.jsx)(f, {
             id: i,
             children: (0, K.jsx)(`div`, {
-              className: p,
+              className: d,
               children:
                 o &&
                 (0, K.jsx)(`img`, {
-                  className: m,
-                  src: C(o, `small_capsule`),
+                  className: p,
+                  src: S(o, `small_capsule`),
                   alt: a.name,
                 }),
             }),
@@ -176,19 +176,19 @@ var ht = 1004,
           className: h,
           children: [
             (0, K.jsx)(`a`, {
-              href: _,
+              href: g,
               target: z.IN_CLIENT ? void 0 : `_blank`,
-              children: (0, K.jsx)(b, {
+              children: (0, K.jsx)(f, {
                 id: i,
                 children: (0, K.jsx)(`div`, {
-                  className: P(u, `StoreSaleWidgetTitle`),
+                  className: N(v, `StoreSaleWidgetTitle`),
                   children: a.name,
                 }),
               }),
             }),
             s &&
-              (0, K.jsx)(`div`, { className: `A8oyzoRvWQ8-`, children: ee(s) }),
-            !!g && (0, K.jsx)(te, { id: i, bShowDemoButton: !0 }),
+              (0, K.jsx)(`div`, { className: `A8oyzoRvWQ8-`, children: ie(s) }),
+            !!m && (0, K.jsx)(ne, { id: i, bShowDemoButton: !0 }),
           ],
         }),
       ],
@@ -203,15 +203,15 @@ var St = i((e) => {
     n = t.clanSteamID.GetAccountID(),
     r = !t || !t.jsondata || !t.jsondata.broadcast_item_drops_enabled,
     i = (0, W.useRef)(null),
-    [a, o] = (0, W.useState)(t ? S.GetCreatorHome(t.clanSteamID) : void 0);
+    [a, o] = (0, W.useState)(t ? x.GetCreatorHome(t.clanSteamID) : void 0);
   if (
     ((0, W.useEffect)(() => {
       let e = G.default.CancelToken.source();
       return (
         (i.current = e.cancel),
         (async () => {
-          let t = pe.InitFromClanID(n, z.EUNIVERSE),
-            r = await S.LoadCreatorHome(t, !1, e);
+          let t = me.InitFromClanID(n, z.EUNIVERSE),
+            r = await x.LoadCreatorHome(t, !1, e);
           e.token.reason || o(r);
         })(),
         () => {
@@ -233,7 +233,7 @@ var St = i((e) => {
     className: Se,
     children: (0, K.jsxs)(`div`, {
       children: [
-        k(
+        O(
           a.GetName().length > 0
             ? c % 60 == 0
               ? `#SalePage_WatchForDrop_Hours_CreatorNamed`
@@ -248,7 +248,7 @@ var St = i((e) => {
           (0, K.jsx)(`a`, {
             href: s,
             target: z.IN_CLIENT ? `` : `_blank`,
-            children: k(`#SalePage_WatchForDrop_LearnMore`),
+            children: O(`#SalePage_WatchForDrop_LearnMore`),
           }),
       ],
     }),
@@ -256,9 +256,9 @@ var St = i((e) => {
 });
 function Ct(e) {
   let { steamid: t, closeModal: n } = e;
-  return (0, K.jsxs)(ue, {
+  return (0, K.jsxs)(de, {
     strDescription: ``,
-    strTitle: k(`#Button_Share`),
+    strTitle: O(`#Button_Share`),
     onCancel: n,
     onOK: n,
     bAlertDialog: !0,
@@ -270,30 +270,30 @@ function wt(e) {
   let { steamid: t } = e,
     n = Et(t);
   return (0, K.jsxs)(`div`, {
-    className: P(M, _),
+    className: N(j, ee),
     children: [
       (0, K.jsx)(L, {
-        toolTipContent: k(`#EventDisplay_Share_OnFaceBook`),
-        children: (0, K.jsx)(j, {
+        toolTipContent: O(`#EventDisplay_Share_OnFaceBook`),
+        children: (0, K.jsx)(A, {
           href: n.strFacebookUrl,
           className: m,
-          children: (0, K.jsx)(`img`, { className: P(N), src: ft }),
+          children: (0, K.jsx)(`img`, { className: N(M), src: ft }),
         }),
       }),
       (0, K.jsx)(L, {
-        toolTipContent: k(`#EventDisplay_Share_OnTwitter`),
-        children: (0, K.jsx)(j, {
+        toolTipContent: O(`#EventDisplay_Share_OnTwitter`),
+        children: (0, K.jsx)(A, {
           href: n.strTwitterUrl,
           className: m,
-          children: (0, K.jsx)(`img`, { className: P(N), src: pt }),
+          children: (0, K.jsx)(`img`, { className: N(M), src: pt }),
         }),
       }),
       (0, K.jsx)(L, {
-        toolTipContent: k(`#EventDisplay_Share_OnReddit`),
-        children: (0, K.jsx)(j, {
+        toolTipContent: O(`#EventDisplay_Share_OnReddit`),
+        children: (0, K.jsx)(A, {
           href: n.strRedditUrl,
           className: m,
-          children: (0, K.jsx)(`img`, { className: P(N), src: mt }),
+          children: (0, K.jsx)(`img`, { className: N(M), src: mt }),
         }),
       }),
     ],
@@ -310,10 +310,10 @@ function Tt(e) {
           n.current.ownerDocument.defaultView?.navigator.clipboard
             .writeText(n.current.value)
             .then((e) => {
-              i(k(`#EventDisplay_Share_CopiedToClipboard`));
+              i(O(`#EventDisplay_Share_CopiedToClipboard`));
             })
             .catch((e) => {
-              (i(k(`#EventDisplay_Share_FailedToCopyToClipboard`)),
+              (i(O(`#EventDisplay_Share_FailedToCopyToClipboard`)),
                 console.error(`Failed to copy link to clipboard:`, e));
             });
       },
@@ -323,24 +323,24 @@ function Tt(e) {
   return (0, K.jsxs)(`div`, {
     children: [
       (0, K.jsxs)(`div`, {
-        className: P(M, s),
+        className: N(j, s),
         onClick: o,
         children: [
           (0, K.jsx)(`span`, {
-            className: p,
-            children: k(`#EventDisplay_Share_Link`),
+            className: d,
+            children: O(`#EventDisplay_Share_Link`),
           }),
           (0, K.jsx)(`textarea`, {
-            className: d,
+            className: u,
             ref: n,
             value: c,
             readOnly: !0,
           }),
           !!document.queryCommandSupported(`copy`) &&
             (0, K.jsx)(L, {
-              toolTipContent: k(`#ToolTip_CopyLinkToClipboard`),
+              toolTipContent: O(`#ToolTip_CopyLinkToClipboard`),
               children: (0, K.jsx)(`div`, {
-                className: P(`yYL-OrX9PtQ-`, `DPUYf3XM-3s-`, `_6y4EcbHPzTE-`),
+                className: N(`yYL-OrX9PtQ-`, `DPUYf3XM-3s-`, `_6y4EcbHPzTE-`),
                 children: (0, K.jsx)(`img`, {
                   className: `SGi7-TqE4Rs-`,
                   src: `data:image/svg+xml,%3c?xml%20version='1.0'%20encoding='utf-8'?%3e%3c!--%20Generator:%20Adobe%20Illustrator%2016.0.0,%20SVG%20Export%20Plug-In%20.%20SVG%20Version:%206.00%20Build%200)%20--%3e%3c!DOCTYPE%20svg%20PUBLIC%20'-//W3C//DTD%20SVG%201.1//EN'%20'http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd'%3e%3csvg%20version='1.1'%20id='Layer_1'%20xmlns='http://www.w3.org/2000/svg'%20xmlns:xlink='http://www.w3.org/1999/xlink'%20x='0px'%20y='0px'%20width='1400px'%20height='1409px'%20viewBox='0%201801.5%201400%201409'%20enable-background='new%200%201801.5%201400%201409'%20xml:space='preserve'%3e%3cpath%20id='iconmonstr-link-1_1_'%20fill='%23FFFFFF'%20d='M362.353,2310.588c148.235-148.235,387.06-148.235,527.06,0%20c16.471,16.471,32.941,41.177,49.411,57.647L807.059,2500c-41.176-82.353-131.765-131.765-222.353-115.294%20c-41.177,8.235-74.118,24.706-98.823,49.411l-247.059,247.06c-74.118,74.117-74.118,197.646,0,280%20c74.118,74.117,197.647,74.117,280,0l0,0l74.118-74.118c74.117,24.706,148.235,41.177,222.353,32.941l-172.94,172.941%20c-148.235,148.235-387.06,148.235-527.06,0s-148.235-387.059,0-527.059C107.059,2557.647,362.353,2310.588,362.353,2310.588z%20M757.646,1907.059L592.941,2080c74.117-8.235,148.235,8.235,214.117,32.941l74.118-74.118c74.117-74.117,197.646-74.117,280,0%20c82.353,74.118,74.117,197.647,0,280l-255.294,247.06c-74.118,74.117-197.647,74.117-280,0%20c-8.235-16.471-24.706-41.177-32.941-65.883l-131.765,131.765c16.471,24.706,32.94,41.177,49.411,57.647%20c148.235,148.235,387.059,148.235,527.06,0l0,0l247.059-247.06c148.235-148.235,148.235-387.059,0-527.059%20S905.883,1767.059,757.646,1907.059L757.646,1907.059L757.646,1907.059z'/%3e%3c/svg%3e`,
@@ -390,8 +390,8 @@ var Dt = t({ BroadcastEmbeddablePopoutHeader: () => Q, default: () => At }),
     ],
   };
 function kt() {
-  let e = de();
-  return !D() && !e;
+  let e = fe();
+  return !ce() && !e;
 }
 function At(e) {
   return kt() ? (0, K.jsx)(J, { ...e }) : null;
@@ -447,7 +447,7 @@ var J = class extends W.Component {
     let e = U.Get().GetPlayReadyStream(this.props);
     if (!e) return;
     let t = this.state.bExpanded,
-      n = x.GetOrCreateBroadcastInfo(e.steamid).m_nAppID;
+      n = b.GetOrCreateBroadcastInfo(e.steamid).m_nAppID;
     (H(n, t ? 2 : 3, e.snr),
       t && q()?.AddEvent(gt),
       window.setTimeout(
@@ -487,7 +487,7 @@ var J = class extends W.Component {
     let n = { bRightPanelArtworkOrEmpty: !0 };
     if (this.props.bWidePlayer) return n;
     let r = U.Get().GetConcurrentStreams(this.props) > 1,
-      i = x.GetOrCreateBroadcastInfo(e.steamid).m_nAppID,
+      i = b.GetOrCreateBroadcastInfo(e.steamid).m_nAppID,
       a = (0, K.jsx)(Z, { ImgUrl: e.right_panel }, `right` + i),
       o = (0, K.jsx)(Z, { ImgUrl: e.left_panel }, `left` + i);
     if (i < 11) {
@@ -562,19 +562,19 @@ var J = class extends W.Component {
           style: this.state.style,
           children: [
             (0, K.jsxs)(`div`, {
-              className: P({ [Ke]: !0, [Je]: !!n, broadcast_brd_ctn_trgt: !0 }),
+              className: N({ [Ke]: !0, [Je]: !!n, broadcast_brd_ctn_trgt: !0 }),
               children: [
                 (0, K.jsxs)(`div`, {
-                  className: P(at, `bordered_title_trgt`),
+                  className: N(at, `bordered_title_trgt`),
                   children: [
-                    (0, K.jsx)(y, {}),
+                    (0, K.jsx)(p, {}),
                     (0, K.jsx)(`div`, { className: Fe, children: s }),
                     (0, K.jsxs)(`div`, {
                       className: Ue,
                       children: [
                         !this.state.bExpanded &&
                           (0, K.jsx)(L, {
-                            toolTipContent: k(
+                            toolTipContent: O(
                               `#StoreBroadcast_Change_store_Broadcast_settings`,
                             ),
                             children: (0, K.jsx)(`div`, {
@@ -586,7 +586,7 @@ var J = class extends W.Component {
                             }),
                           }),
                         (0, K.jsx)(L, {
-                          toolTipContent: k(`#StoreBroadcast_Hide_Tooltip`),
+                          toolTipContent: O(`#StoreBroadcast_Hide_Tooltip`),
                           children: (0, K.jsx)(`div`, {
                             className: this.state.bExpanded ? it : ot,
                             onClick: this.ToggleBroadcastExpandShrink,
@@ -603,7 +603,7 @@ var J = class extends W.Component {
                 }),
                 !!this.state.bExpanded &&
                   (0, K.jsxs)(`div`, {
-                    className: P({
+                    className: N({
                       "lOf3hlirldE-": !0,
                       embeddable_ctn_trgt: !0,
                       multistream: c,
@@ -651,10 +651,10 @@ var J = class extends W.Component {
     return (0, K.jsx)(`div`, { className: `NoBroadcastAvailable` });
   }
 };
-(E([A], J.prototype, `ToggleBroadcastExpandShrink`, null),
-  E([A], J.prototype, `OnShrinkTransitionEnd`, null),
-  E([A], J.prototype, `onStreamSelect`, null),
-  E([A], J.prototype, `PlayNextNonVOD`, null),
+(E([k], J.prototype, `ToggleBroadcastExpandShrink`, null),
+  E([k], J.prototype, `OnShrinkTransitionEnd`, null),
+  E([k], J.prototype, `onStreamSelect`, null),
+  E([k], J.prototype, `PlayNextNonVOD`, null),
   (J = E([i], J)));
 var Y = class extends W.Component {
   m_iVideoContainerRef = W.createRef();
@@ -666,7 +666,7 @@ var Y = class extends W.Component {
       }));
   }
   CloseBroadcastPopup() {
-    let e = x.GetOrCreateBroadcastInfo(this.props.stream.steamid).m_nAppID;
+    let e = b.GetOrCreateBroadcastInfo(this.props.stream.steamid).m_nAppID;
     (H(e, 7, this.props.stream.snr),
       q()?.AddEvent(_t),
       this.setState({ bPopout: !1, bPreventPopup: !0 }));
@@ -684,13 +684,13 @@ var Y = class extends W.Component {
   render() {
     return (0, K.jsx)(`div`, {
       className: He,
-      children: (0, K.jsx)(oe, {
+      children: (0, K.jsx)(se, {
         onEnter: this.OnEnter,
         onLeave: this.OnLeave,
         onIntersectionChange: (e) => {
           e.isIntersecting || this.OnLeave();
         },
-        className: P({
+        className: N({
           [Oe]: !0,
           video_placeholder_trgt: !0,
           [qe]: this.props.bWidePlayer,
@@ -706,7 +706,7 @@ var Y = class extends W.Component {
               }),
             (0, K.jsx)(`div`, {
               className: $e,
-              children: (0, K.jsx)(ie, {
+              children: (0, K.jsx)(ae, {
                 steamIDBroadcast: this.props.stream.steamid,
                 watchLocation: 6,
                 bStartMuted: this.props.bStartMuted,
@@ -721,13 +721,13 @@ var Y = class extends W.Component {
     });
   }
 };
-(E([A], Y.prototype, `CloseBroadcastPopup`, null),
-  E([A], Y.prototype, `OnEnter`, null),
-  E([A], Y.prototype, `OnLeave`, null));
+(E([k], Y.prototype, `CloseBroadcastPopup`, null),
+  E([k], Y.prototype, `OnEnter`, null),
+  E([k], Y.prototype, `OnLeave`, null));
 function jt(e) {
   let { stream: t } = e,
     [r] = n(() => [t.steamid]),
-    i = x.GetOrCreateBroadcastInfo(r).m_nAppID,
+    i = b.GetOrCreateBroadcastInfo(r).m_nAppID,
     a = Ot.list.find(
       (e) =>
         e.appid == i &&
@@ -743,14 +743,14 @@ function jt(e) {
         (e = `steam://openurl/` + e),
       (0, K.jsx)(`a`, {
         href: e,
-        children: k(`#Broadcast_Embed_Watch_With_Frieds_SteamTV`),
+        children: O(`#Broadcast_Embed_Watch_With_Frieds_SteamTV`),
       })
     );
   }
   {
     let e = z.COMMUNITY_BASE_URL + `broadcast/watch/` + r;
     return (0, K.jsx)(L, {
-      toolTipContent: k(`#BroadcastWatch_View_Broadcast_Page`),
+      toolTipContent: O(`#BroadcastWatch_View_Broadcast_Page`),
       children: (0, K.jsx)(`a`, {
         href: e,
         className: Xe,
@@ -762,7 +762,7 @@ function jt(e) {
 var X = class extends W.Component {
   OnToggleChat(e) {
     e.preventDefault();
-    let t = x.GetOrCreateBroadcastInfo(this.props.stream.steamid).m_nAppID;
+    let t = b.GetOrCreateBroadcastInfo(this.props.stream.steamid).m_nAppID;
     (H(
       t,
       U.Get().GetChatVisibility() === `show` ? 5 : 4,
@@ -771,7 +771,7 @@ var X = class extends W.Component {
       U.Get().ToggleChatVisibility());
   }
   onWatchBroadcastPage() {
-    let e = x.GetOrCreateBroadcastInfo(this.props.stream.steamid).m_nAppID;
+    let e = b.GetOrCreateBroadcastInfo(this.props.stream.steamid).m_nAppID;
     H(e, 9, this.props.stream.snr);
   }
   render() {
@@ -781,17 +781,17 @@ var X = class extends W.Component {
       r = n,
       i = Number.parseInt(
         `` +
-          x.GetOrCreateBroadcastInfo(this.props.stream.steamid).m_nViewerCount,
+          b.GetOrCreateBroadcastInfo(this.props.stream.steamid).m_nViewerCount,
       );
     return (0, K.jsxs)(`div`, {
-      className: P(nt, `viewer_bar`),
+      className: N(nt, `viewer_bar`),
       children: [
         (0, K.jsxs)(`div`, {
-          className: P(B, `viewer_count`),
-          children: [(0, K.jsx)(R, {}), w(i)],
+          className: N(B, `viewer_count`),
+          children: [(0, K.jsx)(R, {}), C(i)],
         }),
         (0, K.jsxs)(`div`, {
-          className: P(Ve, `viewer_links`),
+          className: N(Ve, `viewer_links`),
           children: [
             !!(e && !t && this.props.bMultistream) &&
               (0, K.jsx)(`div`, {
@@ -800,7 +800,7 @@ var X = class extends W.Component {
                   href: `#`,
                   className: void 0,
                   onClick: this.OnToggleChat,
-                  children: k(`#sale_three_section_show_streams`),
+                  children: O(`#sale_three_section_show_streams`),
                 }),
               }),
             e &&
@@ -812,7 +812,7 @@ var X = class extends W.Component {
                     href: `#`,
                     className: void 0,
                     onClick: this.OnToggleChat,
-                    children: k(
+                    children: O(
                       t
                         ? `#sale_three_section_show_chat`
                         : `#sale_three_section_hide_chat`,
@@ -824,26 +824,26 @@ var X = class extends W.Component {
               (0, K.jsxs)(`div`, {
                 className: `ZfSk6AxA-Tw-`,
                 children: [
-                  (0, K.jsx)(me, {}),
+                  (0, K.jsx)(he, {}),
                   (0, K.jsx)(`a`, {
                     href: `#`,
                     className: void 0,
                     onClick: (e) => {
                       let t = _e(e);
                       t &&
-                        ce(
+                        le(
                           (0, K.jsx)(Ct, {
                             steamid: this.props.stream.steamid ?? ``,
                           }),
                           t,
                         );
                     },
-                    children: k(`#Broadcast_ShareBroadcast`),
+                    children: O(`#Broadcast_ShareBroadcast`),
                   }),
                 ],
               }),
             (0, K.jsx)(L, {
-              toolTipContent: k(
+              toolTipContent: O(
                 `#StoreBroadcast_Change_store_Broadcast_settings`,
               ),
               children: (0, K.jsx)(`a`, {
@@ -852,7 +852,7 @@ var X = class extends W.Component {
                   `account/preferences/#store_broadcast_settings`,
                 target: z.IN_CLIENT ? void 0 : `_blank`,
                 className: je,
-                children: (0, K.jsx)(he, {}),
+                children: (0, K.jsx)(F, {}),
               }),
             }),
             n && (0, K.jsx)(jt, { ...this.props }),
@@ -867,8 +867,8 @@ var X = class extends W.Component {
     });
   }
 };
-(E([A], X.prototype, `OnToggleChat`, null),
-  E([A], X.prototype, `onWatchBroadcastPage`, null),
+(E([k], X.prototype, `OnToggleChat`, null),
+  E([k], X.prototype, `onWatchBroadcastPage`, null),
   (X = E([i], X)));
 var Z = class extends W.Component {
     render() {
@@ -888,25 +888,25 @@ var Z = class extends W.Component {
   },
   Q = i((e) => {
     let { steamIDBroadcast: t } = e,
-      n = x.GetOrCreateBroadcastInfo(t).m_nAppID;
+      n = b.GetOrCreateBroadcastInfo(t).m_nAppID;
     n = n == 7 ? 0 : n;
-    let r = v(n),
+    let r = y(n),
       { data: i } = I(r);
     return (0, K.jsxs)(`div`, {
       className: [Ze, void 0].join(` `),
       children: [
         i
-          ? (0, K.jsx)(g, {
+          ? (0, K.jsx)(re, {
               id: r,
               className: V,
-              children: k(`#StoreBroadcast_Detault_popout_Title`),
+              children: O(`#StoreBroadcast_Detault_popout_Title`),
             })
           : (0, K.jsx)(`div`, {
               className: V,
-              children: k(`#StoreBroadcast_Detault_popout_Title`),
+              children: O(`#StoreBroadcast_Detault_popout_Title`),
             }),
         (0, K.jsx)(L, {
-          toolTipContent: k(`#StoreBroadcast_close_broadcast_popup`),
+          toolTipContent: O(`#StoreBroadcast_close_broadcast_popup`),
           children: (0, K.jsx)(`button`, {
             className: We,
             onClick: e.OnPreventPopup,
@@ -917,8 +917,8 @@ var Z = class extends W.Component {
     });
   });
 function Mt(e, t) {
-  let n = x.GetOrCreateBroadcastInfo(t.steamid).m_nAppID,
-    r = O.Get().GetApp(n);
+  let n = b.GetOrCreateBroadcastInfo(t.steamid).m_nAppID,
+    r = D.Get().GetApp(n);
   return e && r?.GetAssets()?.GetHeaderURL() ? parseInt(De) : parseInt(ke);
 }
 function $(e) {
@@ -938,9 +938,9 @@ function $(e) {
     (0, W.useEffect)(() => {
       if (o && o.current) {
         let e = s
-          .map((e) => x.GetOrCreateBroadcastInfo(e.steamid).m_nAppID)
+          .map((e) => b.GetOrCreateBroadcastInfo(e.steamid).m_nAppID)
           .filter(Boolean);
-        O.Get()
+        D.Get()
           .QueueMultipleAppRequests(e, { include_assets: !0 })
           .then(() => {
             if (o.current) {
@@ -956,7 +956,7 @@ function $(e) {
     }, [s, i, t.accountid, o]),
     (0, K.jsx)(`div`, {
       ref: o,
-      className: P({ [Ne]: !0, side_panels: !0, [Ye]: !0, [Ae]: s.length > 3 }),
+      className: N({ [Ne]: !0, side_panels: !0, [Ye]: !0, [Ae]: s.length > 3 }),
       children: (0, K.jsx)(`div`, {
         className: et,
         children: s.map((e) =>
@@ -977,47 +977,47 @@ function $(e) {
 }
 function Nt(e) {
   let { onStreamSelect: t, bSelected: r, stream: i, bShowCapsuleArt: a } = e,
-    o = n(() => x.GetOrCreateBroadcastInfo(i.steamid).m_nAppID);
+    o = n(() => b.GetOrCreateBroadcastInfo(i.steamid).m_nAppID);
   o = o == 7 ? 0 : o;
-  let s = v(o),
-    { data: c } = I(s),
-    { data: l } = F(s);
+  let s = y(o),
+    { data: l } = I(s),
+    { data: u } = P(s);
   if (!ct(i)) return null;
-  let u = a && l ? C(l, `header`) : void 0,
-    d = Number.parseInt(`` + i.viewer_count),
-    f = !Number.isNaN(d),
-    p = !!i.nAppIDVOD && c?.name;
+  let d = a && u ? S(u, `header`) : void 0,
+    p = Number.parseInt(`` + i.viewer_count),
+    m = !Number.isNaN(p),
+    h = !!i.nAppIDVOD && l?.name;
   return (0, K.jsxs)(`div`, {
-    className: P({
+    className: N({
       [Ce]: !0,
-      [void 0]: i.current_selection_priority == ne.k_eFeatured,
-      [Me]: !!u,
+      [void 0]: i.current_selection_priority == c.k_eFeatured,
+      [Me]: !!d,
     }),
     children: [
-      (0, K.jsx)(b, {
+      (0, K.jsx)(f, {
         id: s,
         hoverClassName: tt,
-        children: (0, K.jsx)(re, {
-          className: P(ze, r && void 0),
+        children: (0, K.jsx)(g, {
+          className: N(ze, r && void 0),
           onClick: () => t && t(i),
           rootMargin: `100px 0px 100px 0px`,
           children: (0, K.jsx)(Pt, {
             strThumbnail: i.thumbnail_http_address,
             bSelected: r,
-            strCapsuleArtURL: u,
+            strCapsuleArtURL: d,
           }),
         }),
       }),
       (0, K.jsx)(`div`, {
-        className: P(B, !f && `QP7p0y7iNjE-`),
-        children: f
+        className: N(B, !m && `QP7p0y7iNjE-`),
+        children: m
           ? (0, K.jsxs)(K.Fragment, {
               children: [
                 (0, K.jsx)(R, {}),
-                (0, K.jsx)(`div`, { className: Qe, children: w(d) }),
+                (0, K.jsx)(`div`, { className: Qe, children: C(p) }),
               ],
             })
-          : p,
+          : h,
       }),
     ],
   });
@@ -1029,8 +1029,8 @@ function Pt(e) {
     let e = [t];
     return (0, K.jsxs)(K.Fragment, {
       children: [
-        (0, K.jsx)(`img`, { className: P(i, Ee), src: t }),
-        (0, K.jsx)(f, { className: P(i, Be), srcs: e }),
+        (0, K.jsx)(`img`, { className: N(i, Ee), src: t }),
+        (0, K.jsx)(te, { className: N(i, Be), srcs: e }),
       ],
     });
   }
@@ -1040,13 +1040,13 @@ function Ft(e) {
   let { stream: t, orientation: r } = e,
     i = r == `below`,
     [a, o] = n(() => {
-      let e = t.steamid ? x.GetBroadcast(t.steamid) : void 0;
+      let e = t.steamid ? b.GetBroadcast(t.steamid) : void 0;
       return [e, e?.m_ulBroadcastID];
     }),
     s = n(() => t.steamid);
   return a
     ? (0, K.jsx)(`div`, {
-        className: P({ [void 0]: i, [void 0]: !i, [we]: !0 }),
+        className: N({ [void 0]: i, [void 0]: !i, [we]: !0 }),
         children: (0, K.jsx)(`div`, {
           className: rt,
           children: (0, K.jsx)(Pe, {

@@ -1239,7 +1239,12 @@ function _(_) {
   return _.GetSaleURL(_?.GetCreatorHomeURL(`developer`));
 }
 function _(_) {
-  if (!_) return;
+  if (
+    !_ ||
+    typeof document > `u` ||
+    !document.getElementById(`application_config`)
+  )
+    return;
   let _ = _(`creator_home_list_info`, `application_config`);
   if (typeof _ != `object` || !_ || Array.isArray(_)) return;
   let _ = _[_];

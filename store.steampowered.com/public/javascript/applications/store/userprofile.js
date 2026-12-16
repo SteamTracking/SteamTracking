@@ -3,7 +3,7 @@
 
 import { o as e } from "./chunk~f025431ab0.js";
 import { It as t, dt as n } from "./chunk~01cfc309bf.js";
-import { Qy as r, vx as i } from "./main.js";
+import { Lx as r, _b as i } from "./main.js";
 import { n as a, t as o } from "./chunk~f6ebb80c8b.js";
 var s = e(t()),
   c = `w1edBej-iT4-`,
@@ -17,8 +17,8 @@ function u(e) {
     } = e,
     [f] = o(t),
     p = a(t),
-    m = s.useMemo(() => r.InitFromAccountID(t, i.EUNIVERSE), [t]),
-    h = `${i.COMMUNITY_BASE_URL}profiles/${m.ConvertTo64BitString()}`;
+    m = s.useMemo(() => i.InitFromAccountID(t, r.EUNIVERSE), [t]),
+    h = `${r.COMMUNITY_BASE_URL}profiles/${m.ConvertTo64BitString()}`;
   return (0, l.jsx)(l.Fragment, {
     children: f
       ? (0, l.jsxs)(d ? `a` : `span`, {

@@ -14,82 +14,82 @@ import {
   rt as l,
   vt as u,
 } from "./chunk~de7f2df91c.js";
+import { n as d, r as f, t as p } from "./chunk~9fc22a4638.js";
 import {
-  C as d,
-  a as f,
-  c as p,
-  l as m,
-  n as ee,
-  r as h,
-  s as g,
-  u as _,
+  C as m,
+  a as h,
+  c as ee,
+  l as g,
+  n as _,
+  r as v,
+  s as y,
+  u as b,
 } from "./chunk~44f252525d.js";
-import { n as v, r as y, t as b } from "./chunk~9fc22a4638.js";
 import { t as x } from "./chunk~726542bc75.js";
 import { t as S } from "./chunk~f4e4ed5c17.js";
 var C = s(t()),
   w = `_02J3s0qaZkU-`,
-  T = `XrXc527-eN0-`,
-  E = `_2h8UzfafL2A-`,
-  D = `OUTjRoJcqDI-`,
-  O = `Mba5aeMyD74-`,
-  k = `ZS5lkohTp30-`,
-  te = `gJMyzfvqkDU-`,
-  ne = `ONPdTqvV5is-`,
-  re = `n8I06srQMyE-`,
+  te = `XrXc527-eN0-`,
+  ne = `_2h8UzfafL2A-`,
+  T = `OUTjRoJcqDI-`,
+  E = `Mba5aeMyD74-`,
+  re = `ZS5lkohTp30-`,
+  D = `gJMyzfvqkDU-`,
+  O = `ONPdTqvV5is-`,
+  k = `n8I06srQMyE-`,
   A = `tvx-N1pOzKI-`,
   j = `p3Z6a2v1jSI-`,
   ie = `fZIuooVSW6Y-`,
   ae = `DNGDzyn3pjM-`,
-  M = `_2SGpEv7zmb0-`,
-  oe = `zLPnm4RPZGw-`,
-  se = `x7Z4zGexv3M-`,
-  ce = `gg6Wckp-slI-`,
-  le = `OSFqPWpbgOo-`,
-  ue = `ejkphKJv29s-`,
-  de = `_7Nf-8oVKH8c-`,
-  fe = `aQ89MSCoEO8-`,
-  pe = `tgWb-IZd1os-`,
-  me = `aGdyUNKTIyg-`,
-  N = `yOva2cBwWGo-`,
-  P = `SEsGpoqSlXM-`,
-  he = `ak7K-NfFup8-`,
-  F = `AaOSww5oQOk-`,
-  ge = `BokTpzJnPPs-`,
-  _e = `ZbrKuEQLPZY-`,
-  ve = `W7BCeh-Erbg-`,
-  ye = `s-J90uH4hi0-`,
-  be = `XkXQyg0-G28-`,
-  I = `CW2BJ2R8ZH8-`,
-  L = `obNi1xU4fK8-`,
-  xe = `EzHQYP6eeW0-`,
-  Se = `_3VDjvUJf6ow-`,
-  R = `-nx27Hufw30-`,
-  z = `_8SJPXnsYTCU-`,
-  B = `oTfq5ek2Qb8-`,
-  V = `x0Yx8FPSO78-`,
-  H = `_--Cz8DzUUQs-`,
-  U = `M-Kipwu-EMQ-`,
-  Ce = `_5uD7K-RgZjE-`,
-  we = `Np-MRcB2ZCc-`,
-  Te = `xhSg3O1-s-4-`,
-  Ee = `_0Xb838ZOWhk-`,
-  De = `x6QjzoVnN-k-`,
-  W = `WtoR3YGFUwo-`,
-  G = `LEkmCZFOfsE-`,
-  Oe = `OL29XhgFZFo-`,
-  ke = `YE9yneICx-s-`,
-  Ae = `_101nlblgc0E-`,
-  je = `em4cudlPFQI-`,
-  Me = `Rd6vxmKREw0-`,
-  Ne = `iQCBhM6qmcs-`,
-  Pe = `JMyi-G5QloM-`,
-  Fe = `p7wfXdyaJmc-`,
-  Ie = `efx3iPvt-SU-`,
-  Le = `BhlXNkh8sic-`,
-  Re = `_9KSQ4brMfEA-`,
-  K = s(S()),
-  q = class {
+  oe = `_2SGpEv7zmb0-`,
+  se = `zLPnm4RPZGw-`,
+  ce = `x7Z4zGexv3M-`,
+  le = `gg6Wckp-slI-`,
+  ue = `OSFqPWpbgOo-`,
+  de = `ejkphKJv29s-`,
+  fe = `_7Nf-8oVKH8c-`,
+  pe = `aQ89MSCoEO8-`,
+  me = `tgWb-IZd1os-`,
+  he = `aGdyUNKTIyg-`,
+  M = `yOva2cBwWGo-`,
+  N = `SEsGpoqSlXM-`,
+  ge = `ak7K-NfFup8-`,
+  P = `AaOSww5oQOk-`,
+  _e = `BokTpzJnPPs-`,
+  ve = `ZbrKuEQLPZY-`,
+  ye = `W7BCeh-Erbg-`,
+  be = `s-J90uH4hi0-`,
+  xe = `XkXQyg0-G28-`,
+  F = `CW2BJ2R8ZH8-`,
+  I = `obNi1xU4fK8-`,
+  Se = `EzHQYP6eeW0-`,
+  Ce = `_3VDjvUJf6ow-`,
+  L = `-nx27Hufw30-`,
+  R = `_8SJPXnsYTCU-`,
+  z = `oTfq5ek2Qb8-`,
+  B = `x0Yx8FPSO78-`,
+  V = `_--Cz8DzUUQs-`,
+  H = `M-Kipwu-EMQ-`,
+  we = `_5uD7K-RgZjE-`,
+  Te = `Np-MRcB2ZCc-`,
+  Ee = `xhSg3O1-s-4-`,
+  De = `_0Xb838ZOWhk-`,
+  Oe = `x6QjzoVnN-k-`,
+  U = `WtoR3YGFUwo-`,
+  W = `LEkmCZFOfsE-`,
+  ke = `OL29XhgFZFo-`,
+  Ae = `YE9yneICx-s-`,
+  je = `_101nlblgc0E-`,
+  Me = `em4cudlPFQI-`,
+  Ne = `Rd6vxmKREw0-`,
+  Pe = `iQCBhM6qmcs-`,
+  Fe = `JMyi-G5QloM-`,
+  Ie = `p7wfXdyaJmc-`,
+  Le = `efx3iPvt-SU-`,
+  Re = `BhlXNkh8sic-`,
+  ze = `_9KSQ4brMfEA-`,
+  G = s(S()),
+  K = class {
     constructor() {
       i(this);
     }
@@ -150,15 +150,15 @@ var C = s(t()),
     eState = 0;
     nExpirationTime = 0;
   };
-(e([n], q.prototype, `data`, void 0),
-  e([n], q.prototype, `nExpirationTime`, void 0));
-var J = class {
+(e([n], K.prototype, `data`, void 0),
+  e([n], K.prototype, `nExpirationTime`, void 0));
+var q = class {
   constructor() {
     i(this);
   }
   getAsyncDataWrapper(e) {
     let t = this.m_mapKeyToDataWrapper.get(e);
-    return (t || ((t = new q()), this.m_mapKeyToDataWrapper.set(e, t)), t);
+    return (t || ((t = new K()), this.m_mapKeyToDataWrapper.set(e, t)), t);
   }
   clearKey(e) {
     (this.m_mapKeyToDataWrapper.get(e)?.clearData(),
@@ -180,16 +180,16 @@ var J = class {
   }
   m_mapKeyToDataWrapper = new Map();
 };
-e([n], J.prototype, `m_mapKeyToDataWrapper`, void 0);
-var Y = class e {
+e([n], q.prototype, `m_mapKeyToDataWrapper`, void 0);
+var J = class e {
   constructor() {
     i(this);
   }
   static s_SteamMLStore;
-  m_asyncSchemaList = new J();
-  m_asyncSchemaDetails = new J();
-  m_asyncProblemList = new q();
-  m_asyncProblemDetails = new J();
+  m_asyncSchemaList = new q();
+  m_asyncSchemaDetails = new q();
+  m_asyncProblemList = new K();
+  m_asyncProblemDetails = new q();
   static Get() {
     return (
       e.s_SteamMLStore ||
@@ -203,7 +203,7 @@ var Y = class e {
     return this.m_asyncSchemaList.getAsyncDataWrapper(n).getData(
       30,
       async () =>
-        await K.default.get(
+        await G.default.get(
           `${l.PARTNER_BASE_URL}steamml/get_schemas?appid=${e}&includesteammlapp=${t}&sessionid=${a()}`,
         ),
       (e) => e.data.schemas,
@@ -213,7 +213,7 @@ var Y = class e {
     return this.m_asyncSchemaDetails.getAsyncDataWrapper(t).getData(
       30,
       async () =>
-        await K.default.get(
+        await G.default.get(
           `${l.PARTNER_BASE_URL}steamml/get_schema_details?appid=${e}&schemaid=${t}&sessionid=${a()}`,
         ),
       (e) => JSON.parse(e.data.schema_description_json),
@@ -223,7 +223,7 @@ var Y = class e {
     return this.m_asyncProblemList.getData(
       30,
       async () =>
-        await K.default.get(
+        await G.default.get(
           `${l.PARTNER_BASE_URL}steamml/get_problems?sessionid=${a()}`,
         ),
       (e) => e.data.problems,
@@ -233,7 +233,7 @@ var Y = class e {
     return this.m_asyncProblemDetails.getAsyncDataWrapper(e).getData(
       30,
       async () =>
-        await K.default.get(
+        await G.default.get(
           `${l.PARTNER_BASE_URL}steamml/get_problem_details?problemid=${e}&sessionid=${a()}`,
         ),
       (e) => e.data.problem,
@@ -246,7 +246,7 @@ var Y = class e {
       r.append(`name`, e),
       r.append(`description`, t),
       r.append(`schemaids`, n.join(`,`)),
-      K.default
+      G.default
         .post(`${l.PARTNER_BASE_URL}steamml/create_problem`, r)
         .then(() => {
           this.m_asyncProblemList.clearData();
@@ -269,7 +269,7 @@ var Y = class e {
     return (
       t.append(`sessionid`, a()),
       t.append(`problemid`, e.toString()),
-      K.default
+      G.default
         .post(`${l.PARTNER_BASE_URL}steamml/edit_problem`, t)
         .then(() => {
           this.m_asyncProblemDetails.getAsyncDataWrapper(e).expireData();
@@ -281,7 +281,7 @@ var Y = class e {
     return (
       t.append(`sessionid`, a()),
       t.append(`problemid`, e.toString()),
-      K.default
+      G.default
         .post(`${l.PARTNER_BASE_URL}steamml/delete_problem`, t)
         .then(() => {
           this.m_asyncProblemList.clearData();
@@ -289,14 +289,14 @@ var Y = class e {
     );
   }
 };
-(e([n], Y.prototype, `m_asyncSchemaList`, void 0),
-  e([n], Y.prototype, `m_asyncSchemaDetails`, void 0),
-  e([n], Y.prototype, `m_asyncProblemList`, void 0),
-  e([n], Y.prototype, `m_asyncProblemDetails`, void 0),
-  e([o], Y.prototype, `Init`, null));
-var X = u(),
-  ze = d((e) => {
-    let t = _().schemaid == `0`,
+(e([n], J.prototype, `m_asyncSchemaList`, void 0),
+  e([n], J.prototype, `m_asyncSchemaDetails`, void 0),
+  e([n], J.prototype, `m_asyncProblemList`, void 0),
+  e([n], J.prototype, `m_asyncProblemDetails`, void 0),
+  e([o], J.prototype, `Init`, null));
+var Y = u(),
+  Be = m((e) => {
+    let t = b().schemaid == `0`,
       n = [
         { label: `816 - Dota Beta`, value: `816` },
         { label: `570 - Dota`, value: `570` },
@@ -305,25 +305,25 @@ var X = u(),
       ],
       [r, i] = (0, C.useState)(n[0].value);
     if (!t) return null;
-    let a = Y.Get().GetSchemaList(parseInt(r), !0);
+    let a = J.Get().GetSchemaList(parseInt(r), !0);
     if (!a) return null;
     let o = [];
     for (let e of a)
       o.push(
-        (0, X.jsxs)(
-          v,
+        (0, Y.jsxs)(
+          d,
           {
             to: $.SteamMLSchemas(e.appid, e.schemaid),
             className: A,
             children: [
-              (0, X.jsxs)(`div`, {
-                className: M,
+              (0, Y.jsxs)(`div`, {
+                className: oe,
                 children: [
-                  (0, X.jsx)(`div`, { className: ie, children: e.name }),
-                  (0, X.jsxs)(`div`, {
+                  (0, Y.jsx)(`div`, { className: ie, children: e.name }),
+                  (0, Y.jsxs)(`div`, {
                     className: void 0,
                     children: [
-                      (0, X.jsx)(`span`, {
+                      (0, Y.jsx)(`span`, {
                         className: j,
                         children: `Schema ID`,
                       }),
@@ -333,25 +333,25 @@ var X = u(),
                   }),
                 ],
               }),
-              (0, X.jsxs)(`div`, {
+              (0, Y.jsxs)(`div`, {
                 className: ae,
                 children: [`AppID `, e.appid],
               }),
-              (0, X.jsxs)(`div`, {
-                className: M,
+              (0, Y.jsxs)(`div`, {
+                className: oe,
                 children: [
-                  (0, X.jsxs)(`div`, {
-                    className: oe,
+                  (0, Y.jsxs)(`div`, {
+                    className: se,
                     children: [
-                      (0, X.jsx)(`span`, { className: j, children: `Rows:` }),
+                      (0, Y.jsx)(`span`, { className: j, children: `Rows:` }),
                       ` `,
                       e.row_count,
                     ],
                   }),
-                  (0, X.jsxs)(`div`, {
-                    className: se,
+                  (0, Y.jsxs)(`div`, {
+                    className: ce,
                     children: [
-                      (0, X.jsx)(`span`, {
+                      (0, Y.jsx)(`span`, {
                         className: j,
                         children: `Keep Count:`,
                       }),
@@ -366,15 +366,15 @@ var X = u(),
           e.schemaid,
         ),
       );
-    return (0, X.jsxs)(`div`, {
-      className: te,
+    return (0, Y.jsxs)(`div`, {
+      className: D,
       children: [
-        (0, X.jsx)(`select`, {
-          className: ne,
+        (0, Y.jsx)(`select`, {
+          className: O,
           value: r,
           onChange: (e) => i(e.target.value),
           children: n.map((e) =>
-            (0, X.jsx)(
+            (0, Y.jsx)(
               `option`,
               { value: e.value, children: e.label },
               e.value,
@@ -385,7 +385,7 @@ var X = u(),
       ],
     });
   });
-function Be(e) {
+function X(e) {
   switch (e) {
     case 1:
       return `int32`;
@@ -405,17 +405,17 @@ function Be(e) {
 function Ve(e) {
   switch (e) {
     case 1:
-      return he;
-    case 2:
       return ge;
-    case 3:
+    case 2:
       return _e;
-    case 4:
+    case 3:
       return ve;
-    case 5:
+    case 4:
       return ye;
-    case 6:
+    case 5:
       return be;
+    case 6:
+      return xe;
   }
   return ``;
 }
@@ -425,28 +425,28 @@ function Z(e, t, n) {
     a = i == -1 && !e.count;
   return (
     e.structure
-      ? (r = (0, X.jsxs)(`div`, {
-          className: c(N, void 0),
+      ? (r = (0, Y.jsxs)(`div`, {
+          className: c(M, void 0),
           children: [
             !e.count &&
-              (0, X.jsxs)(`div`, {
+              (0, Y.jsxs)(`div`, {
                 className: `e7iVLXlvG-I-`,
                 onClick: () => {
                   n(a ? [...t, e.name] : t.slice(0, i).concat(t.slice(i + 1)));
                 },
                 children: [
-                  (0, X.jsx)(`div`, {
+                  (0, Y.jsx)(`div`, {
                     className: c(a && `sbhCBV8PUaU-`, `fz2xQh7zg6E-`),
                     children: `▼`,
                   }),
-                  (0, X.jsxs)(`div`, {
+                  (0, Y.jsxs)(`div`, {
                     className: `SEsGpoqSlXM-`,
                     children: [
-                      (0, X.jsx)(`div`, {
+                      (0, Y.jsx)(`div`, {
                         className: `CW2BJ2R8ZH8-`,
                         children: e.name,
                       }),
-                      (0, X.jsx)(`div`, {
+                      (0, Y.jsx)(`div`, {
                         className: `AaOSww5oQOk-`,
                         children: `STRUCT`,
                       }),
@@ -455,25 +455,25 @@ function Z(e, t, n) {
                 ],
               }),
             e.structure.member.map((e) =>
-              (0, X.jsx)(
+              (0, Y.jsx)(
                 `div`,
-                { className: c(a && `aSW2roouXk0-`, L), children: Z(e, t, n) },
+                { className: c(a && `aSW2roouXk0-`, I), children: Z(e, t, n) },
                 e.name,
               ),
             ),
           ],
         }))
       : e.array && e.array.primitive
-        ? (r = (0, X.jsx)(`div`, {
-            className: c(N, void 0),
-            children: (0, X.jsxs)(`div`, {
-              className: c(P, Ve(e.array.primitive.type_info.type)),
+        ? (r = (0, Y.jsx)(`div`, {
+            className: c(M, void 0),
+            children: (0, Y.jsxs)(`div`, {
+              className: c(N, Ve(e.array.primitive.type_info.type)),
               children: [
-                (0, X.jsx)(`div`, { className: I, children: e.name }),
-                (0, X.jsxs)(`div`, {
-                  className: F,
+                (0, Y.jsx)(`div`, { className: F, children: e.name }),
+                (0, Y.jsxs)(`div`, {
+                  className: P,
                   children: [
-                    Be(e.array.primitive.type_info.type),
+                    X(e.array.primitive.type_info.type),
                     ` [`,
                     e.array.max_length,
                     `]`,
@@ -483,11 +483,11 @@ function Z(e, t, n) {
             }),
           }))
         : e.array && e.array.structure
-          ? (r = (0, X.jsxs)(`div`, {
-              className: c(N, void 0),
+          ? (r = (0, Y.jsxs)(`div`, {
+              className: c(M, void 0),
               children: [
                 !e.count &&
-                  (0, X.jsxs)(`div`, {
+                  (0, Y.jsxs)(`div`, {
                     className: `e7iVLXlvG-I-`,
                     onClick: () => {
                       n(
@@ -497,18 +497,18 @@ function Z(e, t, n) {
                       );
                     },
                     children: [
-                      (0, X.jsx)(`div`, {
+                      (0, Y.jsx)(`div`, {
                         className: c(a && `sbhCBV8PUaU-`, `fz2xQh7zg6E-`),
                         children: `▼`,
                       }),
-                      (0, X.jsxs)(`div`, {
+                      (0, Y.jsxs)(`div`, {
                         className: `SEsGpoqSlXM-`,
                         children: [
-                          (0, X.jsx)(`div`, {
+                          (0, Y.jsx)(`div`, {
                             className: `CW2BJ2R8ZH8-`,
                             children: e.name,
                           }),
-                          (0, X.jsxs)(`div`, {
+                          (0, Y.jsxs)(`div`, {
                             className: `AaOSww5oQOk-`,
                             children: [`STRUCT [`, e.array.max_length, `]`],
                           }),
@@ -517,10 +517,10 @@ function Z(e, t, n) {
                     ],
                   }),
                 e.array.structure.member.map((e) =>
-                  (0, X.jsx)(
+                  (0, Y.jsx)(
                     `div`,
                     {
-                      className: c(a && `aSW2roouXk0-`, L),
+                      className: c(a && `aSW2roouXk0-`, I),
                       children: Z(e, t, n),
                     },
                     e.name,
@@ -529,15 +529,15 @@ function Z(e, t, n) {
               ],
             }))
           : e.primitive &&
-            (r = (0, X.jsx)(`div`, {
-              className: c(N, void 0),
-              children: (0, X.jsxs)(`div`, {
-                className: c(P, Ve(e.primitive.type_info.type)),
+            (r = (0, Y.jsx)(`div`, {
+              className: c(M, void 0),
+              children: (0, Y.jsxs)(`div`, {
+                className: c(N, Ve(e.primitive.type_info.type)),
                 children: [
-                  (0, X.jsx)(`div`, { className: I, children: e.name }),
-                  (0, X.jsx)(`div`, {
-                    className: F,
-                    children: Be(e.primitive.type_info.type),
+                  (0, Y.jsx)(`div`, { className: F, children: e.name }),
+                  (0, Y.jsx)(`div`, {
+                    className: P,
+                    children: X(e.primitive.type_info.type),
                   }),
                 ],
               }),
@@ -545,50 +545,50 @@ function Z(e, t, n) {
     r
   );
 }
-var He = d((e) => {
-    let t = _(),
+var He = m((e) => {
+    let t = b(),
       n = t.schemaid == `0`,
       [i, a] = (0, C.useState)([]);
     if (n) return null;
-    let o = Y.Get().GetSchemaDetails(parseInt(t.appid), t.schemaid);
+    let o = J.Get().GetSchemaDetails(parseInt(t.appid), t.schemaid);
     return o
       ? (console.log(r(o)),
-        (0, X.jsxs)(`div`, {
-          className: ce,
+        (0, Y.jsxs)(`div`, {
+          className: le,
           children: [
-            (0, X.jsx)(v, {
+            (0, Y.jsx)(d, {
               to: $.SteamMLSchemas(`0`),
-              className: le,
+              className: ue,
               children: `<< BACK`,
             }),
-            (0, X.jsx)(`div`, {
-              className: ue,
-              children: (0, X.jsxs)(`div`, {
-                className: de,
+            (0, Y.jsx)(`div`, {
+              className: de,
+              children: (0, Y.jsxs)(`div`, {
+                className: fe,
                 children: [
-                  (0, X.jsxs)(`div`, {
-                    className: fe,
+                  (0, Y.jsxs)(`div`, {
+                    className: pe,
                     children: [`SCHEMA `, o.name],
                   }),
-                  (0, X.jsx)(`div`, { className: pe, children: t.schemaid }),
+                  (0, Y.jsx)(`div`, { className: me, children: t.schemaid }),
                 ],
               }),
             }),
-            (0, X.jsx)(`div`, { className: me, children: Z(o, i, a) }),
+            (0, Y.jsx)(`div`, { className: he, children: Z(o, i, a) }),
           ],
         }))
       : null;
   }),
-  Ue = d((e) =>
-    (0, X.jsxs)(`div`, {
-      className: k,
-      children: [(0, X.jsx)(ze, {}), (0, X.jsx)(He, {})],
+  Ue = m((e) =>
+    (0, Y.jsxs)(`div`, {
+      className: re,
+      children: [(0, Y.jsx)(Be, {}), (0, Y.jsx)(He, {})],
     }),
   ),
   Q = (e) =>
-    (0, X.jsx)(`div`, {
+    (0, Y.jsx)(`div`, {
       className: c(
-        T,
+        te,
         e.acceptStyle && `_9JpnoXVXMSQ-`,
         e.cancelStyle && `jUNwRlBUAe4-`,
         e.disabled && `Bnr6Za9kXxQ-`,
@@ -597,34 +597,34 @@ var He = d((e) => {
       onClick: (t) => {
         e.disabled || (e.onClick(), t.stopPropagation());
       },
-      children: (0, X.jsx)(`div`, { className: E, children: e.children }),
+      children: (0, Y.jsx)(`div`, { className: ne, children: e.children }),
     }),
   We = ({ problem: e }) => (
     console.log(r(e)),
-    (0, X.jsxs)(v, {
+    (0, Y.jsxs)(d, {
       to: $.SteamMLProblems(e.problemid),
-      className: Se,
+      className: Ce,
       children: [
-        (0, X.jsx)(`div`, { className: R, children: e.name }),
+        (0, Y.jsx)(`div`, { className: L, children: e.name }),
         !e.active &&
-          (0, X.jsx)(`div`, {
+          (0, Y.jsx)(`div`, {
             className: `ppcbxioOlS4-`,
             children: `Inactive`,
           }),
-        (0, X.jsx)(`div`, { className: z, children: e.problem_description }),
-        (0, X.jsx)(`div`, { className: B, children: e.problemid }),
-        (0, X.jsxs)(`div`, {
-          className: V,
+        (0, Y.jsx)(`div`, { className: R, children: e.problem_description }),
+        (0, Y.jsx)(`div`, { className: z, children: e.problemid }),
+        (0, Y.jsxs)(`div`, {
+          className: B,
           children: [
-            (0, X.jsxs)(`div`, {
-              className: H,
+            (0, Y.jsxs)(`div`, {
+              className: V,
               children: [
                 `Created `,
                 new Date(e.create_time * 1e3).toLocaleDateString([`en-us`]),
               ],
             }),
-            (0, X.jsxs)(`div`, {
-              className: U,
+            (0, Y.jsxs)(`div`, {
+              className: H,
               children: [
                 `Last modified `,
                 new Date(e.update_time * 1e3).toLocaleDateString([`en-us`]),
@@ -640,52 +640,52 @@ var He = d((e) => {
       [r, i] = (0, C.useState)(``),
       [a, o] = (0, C.useState)(``),
       [s, u] = (0, C.useState)([]),
-      d = Y.Get()
+      d = J.Get()
         .GetSchemaList(0, !0)
         ?.sort((e, t) => (e.name < t.name ? -1 : 1))
         ?.filter((e, t, n) => t == 0 || e.name != n[t - 1].name),
       f = r.length > 0 && a.length > 0 && s.length > 0,
       p = () => {
-        Y.Get().CreateProblem(r, a, s);
+        J.Get().CreateProblem(r, a, s);
       };
-    return (0, X.jsxs)(`div`, {
-      className: c(Ce, !t && `rJjXnBtPbjo-`, t && `_6g8QQ-OtiVc-`),
+    return (0, Y.jsxs)(`div`, {
+      className: c(we, !t && `rJjXnBtPbjo-`, t && `_6g8QQ-OtiVc-`),
       onClick: () => n(!0),
       children: [
-        (0, X.jsxs)(`div`, {
-          className: we,
+        (0, Y.jsxs)(`div`, {
+          className: Te,
           children: [
-            (0, X.jsx)(`img`, {
-              className: Te,
+            (0, Y.jsx)(`img`, {
+              className: Ee,
               src: `${l.IMG_URL}webui/storeadmin/plus.png`,
             }),
-            (0, X.jsx)(`div`, {
-              className: De,
+            (0, Y.jsx)(`div`, {
+              className: Oe,
               children: `Add New Problem` + (t ? `` : `?`),
             }),
           ],
         }),
-        (0, X.jsxs)(`div`, {
-          className: Ee,
+        (0, Y.jsxs)(`div`, {
+          className: De,
           children: [
-            (0, X.jsxs)(`div`, {
-              className: W,
+            (0, Y.jsxs)(`div`, {
+              className: U,
               children: [
-                (0, X.jsx)(`div`, { className: j, children: `Name` }),
-                (0, X.jsx)(`input`, {
-                  className: G,
+                (0, Y.jsx)(`div`, { className: j, children: `Name` }),
+                (0, Y.jsx)(`input`, {
+                  className: W,
                   type: `text`,
                   value: r,
                   onChange: (e) => i(e.target.value),
                 }),
               ],
             }),
-            (0, X.jsxs)(`div`, {
-              className: W,
+            (0, Y.jsxs)(`div`, {
+              className: U,
               children: [
-                (0, X.jsx)(`div`, { className: j, children: `Description` }),
-                (0, X.jsx)(`input`, {
-                  className: G,
+                (0, Y.jsx)(`div`, { className: j, children: `Description` }),
+                (0, Y.jsx)(`input`, {
+                  className: W,
                   type: `text`,
                   value: a,
                   onChange: (e) => o(e.target.value),
@@ -693,18 +693,18 @@ var He = d((e) => {
               ],
             }),
             d &&
-              (0, X.jsxs)(`div`, {
+              (0, Y.jsxs)(`div`, {
                 className: `OL29XhgFZFo-`,
                 children: [
-                  (0, X.jsx)(`div`, {
+                  (0, Y.jsx)(`div`, {
                     className: `_0sDeXpjQOF0-`,
                     children: `Select Schemas to Include`,
                   }),
-                  (0, X.jsx)(`div`, {
+                  (0, Y.jsx)(`div`, {
                     className: `_101nlblgc0E-`,
                     children: d.map((e) => {
                       let t = s.indexOf(e.schemaid) != -1;
-                      return (0, X.jsx)(
+                      return (0, Y.jsx)(
                         `div`,
                         {
                           className: c(`OFyWGKrCiFg-`, t && `O-GKWpa9oIQ-`),
@@ -722,17 +722,17 @@ var He = d((e) => {
                   }),
                 ],
               }),
-            (0, X.jsxs)(`div`, {
-              className: ke,
+            (0, Y.jsxs)(`div`, {
+              className: Ae,
               children: [
-                (0, X.jsx)(Q, {
+                (0, Y.jsx)(Q, {
                   acceptStyle: !0,
                   minWidth: 100,
                   disabled: !f,
                   onClick: () => f && p(),
                   children: `Create`,
                 }),
-                (0, X.jsx)(Q, {
+                (0, Y.jsx)(Q, {
                   cancelStyle: !0,
                   minWidth: 100,
                   onClick: () => n(!1),
@@ -745,17 +745,17 @@ var He = d((e) => {
       ],
     });
   },
-  Ke = d(({ schemaid: e }) => {
-    let t = Y.Get().GetSchemaList(0, !0),
+  Ke = m(({ schemaid: e }) => {
+    let t = J.Get().GetSchemaList(0, !0),
       n;
     if (t) {
       let r = t.filter((t) => t.schemaid == e);
       r.length > 0 && (n = r[0]);
     }
-    return (0, X.jsx)(`div`, {
+    return (0, Y.jsx)(`div`, {
       className: A,
       children:
-        n && (0, X.jsx)(`div`, { className: `fZIuooVSW6Y-`, children: n.name }),
+        n && (0, Y.jsx)(`div`, { className: `fZIuooVSW6Y-`, children: n.name }),
     });
   }),
   qe = (e) => {
@@ -771,18 +771,18 @@ var He = d((e) => {
       );
     }, [e]);
   },
-  Je = d(({ problem: e }) => {
+  Je = m(({ problem: e }) => {
     let [t, n] = (0, C.useState)(!1),
       [r, i] = (0, C.useState)(e.name),
       [a, o] = (0, C.useState)(!1),
       [s, l] = (0, C.useState)(e.problem_description),
-      [u, d] = (0, C.useState)(!1),
-      [f, m] = (0, C.useState)(e.schemaid),
-      ee = p(),
-      h = (0, C.useRef)(null),
+      [u, f] = (0, C.useState)(!1),
+      [p, m] = (0, C.useState)(e.schemaid),
+      h = ee(),
       g = (0, C.useRef)(null),
-      _ = parseInt(e.problemid),
-      y = Y.Get()
+      _ = (0, C.useRef)(null),
+      v = parseInt(e.problemid),
+      y = J.Get()
         .GetSchemaList(0, !0)
         ?.slice()
         .sort((e, t) => (e.name < t.name ? -1 : 1))
@@ -797,56 +797,56 @@ var He = d((e) => {
         (l(e.problem_description), o(!1));
       },
       S = () => {
-        (m(e.schemaid), d(!1));
+        (m(e.schemaid), f(!1));
       },
       w = () => {
         (x(), S(), n(!0));
       },
-      T = () => {
+      te = () => {
         (b(), S(), o(!0));
       },
-      E = () => {
-        (b(), x(), d(!0));
+      ne = () => {
+        (b(), x(), f(!0));
       },
-      D = () => {
-        (Y.Get().EditProblemName(_, r), (e.name = r), n(!1));
+      T = () => {
+        (J.Get().EditProblemName(v, r), (e.name = r), n(!1));
+      },
+      E = () => {
+        (J.Get().EditProblemDesc(v, s), (e.problem_description = s), o(!1));
+      },
+      re = () => {
+        (J.Get().EditProblemSchemas(v, p), (e.schemaid = p), f(!1));
       },
       O = () => {
-        (Y.Get().EditProblemDesc(_, s), (e.problem_description = s), o(!1));
-      },
-      k = () => {
-        (Y.Get().EditProblemSchemas(_, f), (e.schemaid = f), d(!1));
-      },
-      ne = () => {
-        (Y.Get().DeleteProblem(_), ee.push($.SteamMLProblems(0)));
+        (J.Get().DeleteProblem(v), h.push($.SteamMLProblems(0)));
       };
     return (
-      t && h.current.focus(),
-      a && g.current.focus(),
-      (0, X.jsxs)(`div`, {
-        className: je,
+      t && g.current.focus(),
+      a && _.current.focus(),
+      (0, Y.jsxs)(`div`, {
+        className: Me,
         children: [
-          (0, X.jsx)(v, {
+          (0, Y.jsx)(d, {
             to: $.SteamMLProblems(0),
-            className: Me,
+            className: Ne,
             children: `<< BACK `,
           }),
-          (0, X.jsxs)(`div`, {
-            className: Ne,
+          (0, Y.jsxs)(`div`, {
+            className: Pe,
             children: [
-              (0, X.jsx)(`div`, {
-                className: c(R, t && `n8I06srQMyE-`),
+              (0, Y.jsx)(`div`, {
+                className: c(L, t && `n8I06srQMyE-`),
                 onClick: (e) => w(),
                 children: e.name,
               }),
-              (0, X.jsx)(`form`, {
-                className: t ? void 0 : re,
+              (0, Y.jsx)(`form`, {
+                className: t ? void 0 : k,
                 onSubmit: (e) => {
-                  (D(), e.preventDefault());
+                  (T(), e.preventDefault());
                 },
-                children: (0, X.jsx)(`input`, {
-                  ref: h,
-                  className: Pe,
+                children: (0, Y.jsx)(`input`, {
+                  ref: g,
+                  className: Fe,
                   type: `text`,
                   value: r,
                   onBlur: () => b(),
@@ -854,19 +854,19 @@ var He = d((e) => {
                   onChange: (e) => i(e.target.value),
                 }),
               }),
-              (0, X.jsx)(`div`, {
-                className: c(z, a && `n8I06srQMyE-`),
-                onClick: (e) => T(),
+              (0, Y.jsx)(`div`, {
+                className: c(R, a && `n8I06srQMyE-`),
+                onClick: (e) => te(),
                 children: e.problem_description,
               }),
-              (0, X.jsx)(`form`, {
-                className: a ? void 0 : re,
+              (0, Y.jsx)(`form`, {
+                className: a ? void 0 : k,
                 onSubmit: (e) => {
-                  (O(), e.preventDefault());
+                  (E(), e.preventDefault());
                 },
-                children: (0, X.jsx)(`input`, {
-                  ref: g,
-                  className: Fe,
+                children: (0, Y.jsx)(`input`, {
+                  ref: _,
+                  className: Ie,
                   type: `text`,
                   value: s,
                   onBlur: () => x(),
@@ -874,12 +874,12 @@ var He = d((e) => {
                   onChange: (e) => l(e.target.value),
                 }),
               }),
-              (0, X.jsx)(`div`, { className: B, children: e.problemid }),
-              (0, X.jsxs)(`div`, {
-                className: V,
+              (0, Y.jsx)(`div`, { className: z, children: e.problemid }),
+              (0, Y.jsxs)(`div`, {
+                className: B,
                 children: [
-                  (0, X.jsxs)(`div`, {
-                    className: H,
+                  (0, Y.jsxs)(`div`, {
+                    className: V,
                     children: [
                       `Created `,
                       new Date(e.create_time * 1e3).toLocaleDateString([
@@ -887,8 +887,8 @@ var He = d((e) => {
                       ]),
                     ],
                   }),
-                  (0, X.jsxs)(`div`, {
-                    className: U,
+                  (0, Y.jsxs)(`div`, {
+                    className: H,
                     children: [
                       `Last modified `,
                       new Date(e.update_time * 1e3).toLocaleDateString([
@@ -900,36 +900,36 @@ var He = d((e) => {
               }),
             ],
           }),
-          (0, X.jsxs)(`div`, {
-            className: Oe,
+          (0, Y.jsxs)(`div`, {
+            className: ke,
             children: [
-              (0, X.jsx)(`div`, { className: Ie, children: `Schemas:` }),
-              (0, X.jsx)(`div`, {
-                className: Le,
-                onClick: () => E(),
+              (0, Y.jsx)(`div`, { className: Le, children: `Schemas:` }),
+              (0, Y.jsx)(`div`, {
+                className: Re,
+                onClick: () => ne(),
                 children: `Edit`,
               }),
-              (0, X.jsx)(`div`, {
-                className: c(te, u && `n8I06srQMyE-`),
+              (0, Y.jsx)(`div`, {
+                className: c(D, u && `n8I06srQMyE-`),
                 children: e.schemaid.map((e) =>
-                  (0, X.jsx)(Ke, { schemaid: e }, e),
+                  (0, Y.jsx)(Ke, { schemaid: e }, e),
                 ),
               }),
-              (0, X.jsx)(`div`, {
-                className: c(Ae, (!u || !y) && `n8I06srQMyE-`),
+              (0, Y.jsx)(`div`, {
+                className: c(je, (!u || !y) && `n8I06srQMyE-`),
                 children:
                   y &&
                   y.map((e) => {
-                    let t = f.indexOf(e.schemaid) != -1;
-                    return (0, X.jsx)(
+                    let t = p.indexOf(e.schemaid) != -1;
+                    return (0, Y.jsx)(
                       `div`,
                       {
                         className: c(`OFyWGKrCiFg-`, t && `O-GKWpa9oIQ-`),
                         onClick: () =>
                           m(
                             t
-                              ? f.filter((t) => t != e.schemaid)
-                              : f.concat(e.schemaid),
+                              ? p.filter((t) => t != e.schemaid)
+                              : p.concat(e.schemaid),
                           ),
                         children: e.name,
                       },
@@ -938,17 +938,17 @@ var He = d((e) => {
                   }),
               }),
               u &&
-                (0, X.jsxs)(`div`, {
+                (0, Y.jsxs)(`div`, {
                   className: `YE9yneICx-s-`,
                   children: [
-                    (0, X.jsx)(Q, {
+                    (0, Y.jsx)(Q, {
                       minWidth: 100,
                       acceptStyle: !0,
-                      disabled: f.length == 0,
-                      onClick: () => k(),
+                      disabled: p.length == 0,
+                      onClick: () => re(),
                       children: `Accept`,
                     }),
-                    (0, X.jsx)(Q, {
+                    (0, Y.jsx)(Q, {
                       minWidth: 100,
                       cancelStyle: !0,
                       onClick: () => S(),
@@ -956,9 +956,9 @@ var He = d((e) => {
                     }),
                   ],
                 }),
-              (0, X.jsx)(`div`, {
-                className: c(Re, u && `n8I06srQMyE-`),
-                onClick: () => ne(),
+              (0, Y.jsx)(`div`, {
+                className: c(ze, u && `n8I06srQMyE-`),
+                onClick: () => O(),
                 children: `Delete Problem`,
               }),
             ],
@@ -967,37 +967,37 @@ var He = d((e) => {
       })
     );
   }),
-  Ye = d((e) => {
-    let t = _(),
+  Ye = m((e) => {
+    let t = b(),
       n = t.problemid == `0`,
       r,
       i;
     return (
       n
-        ? (r = Y.Get().GetProblemList())
-        : (i = Y.Get().GetProblemDetails(parseInt(t.problemid))),
-      (0, X.jsxs)(`div`, {
-        className: xe,
+        ? (r = J.Get().GetProblemList())
+        : (i = J.Get().GetProblemDetails(parseInt(t.problemid))),
+      (0, Y.jsxs)(`div`, {
+        className: Se,
         children: [
           n &&
             r &&
-            (0, X.jsxs)(`div`, {
+            (0, Y.jsxs)(`div`, {
               className: `TCfr0Ygz3UA-`,
               children: [
-                r.map((e) => (0, X.jsx)(We, { problem: e }, e.problemid)),
+                r.map((e) => (0, Y.jsx)(We, { problem: e }, e.problemid)),
                 r.length == 0 &&
-                  (0, X.jsx)(`div`, {
+                  (0, Y.jsx)(`div`, {
                     className: `_90sG72RgVkI-`,
                     children: `No Existing Problems`,
                   }),
-                (0, X.jsx)(Ge, {}),
+                (0, Y.jsx)(Ge, {}),
               ],
             }),
           !n &&
             i &&
-            (0, X.jsx)(`div`, {
+            (0, Y.jsx)(`div`, {
               className: `em4cudlPFQI-`,
-              children: (0, X.jsx)(Je, { problem: i }),
+              children: (0, Y.jsx)(Je, { problem: i }),
             }),
         ],
       })
@@ -1011,33 +1011,33 @@ var He = d((e) => {
   },
   Xe = class extends C.Component {
     render() {
-      return (0, X.jsx)(`div`, {
+      return (0, Y.jsx)(`div`, {
         className: w,
-        children: (0, X.jsxs)(b, {
-          basename: y() + $.SteamMLBase(),
+        children: (0, Y.jsxs)(p, {
+          basename: f() + $.SteamMLBase(),
           children: [
-            (0, X.jsx)(Ze, {}),
-            (0, X.jsxs)(f, {
+            (0, Y.jsx)(Ze, {}),
+            (0, Y.jsxs)(h, {
               children: [
-                (0, X.jsx)(h, {
+                (0, Y.jsx)(v, {
                   exact: !0,
                   path: $.SteamMLSchemas(`:appid`, `:schemaid`),
                   component: Ue,
                 }),
-                (0, X.jsx)(h, {
+                (0, Y.jsx)(v, {
                   exact: !0,
                   path: $.SteamMLModels(),
                   component: Qe,
                 }),
-                (0, X.jsx)(h, {
+                (0, Y.jsx)(v, {
                   exact: !0,
                   path: $.SteamMLProblems(`:problemid`),
                   component: Ye,
                 }),
-                (0, X.jsx)(h, {
+                (0, Y.jsx)(v, {
                   exact: !0,
                   path: `/`,
-                  children: (0, X.jsx)(ee, { to: $.SteamMLSchemas() }),
+                  children: (0, Y.jsx)(_, { to: $.SteamMLSchemas() }),
                 }),
               ],
             }),
@@ -1047,33 +1047,33 @@ var He = d((e) => {
     }
   },
   Ze = (e) => {
-    let t = m(),
-      n = g(t.pathname, {
+    let t = g(),
+      n = y(t.pathname, {
         path: $.SteamMLSchemas(`:appid`, `:schemaid`),
         exact: !0,
       }),
-      r = g(t.pathname, { path: $.SteamMLModels(), exact: !0 }),
-      i = g(t.pathname, { path: $.SteamMLProblems(`:problemid`), exact: !0 });
-    return (0, X.jsxs)(`div`, {
-      className: D,
+      r = y(t.pathname, { path: $.SteamMLModels(), exact: !0 }),
+      i = y(t.pathname, { path: $.SteamMLProblems(`:problemid`), exact: !0 });
+    return (0, Y.jsxs)(`div`, {
+      className: T,
       children: [
-        (0, X.jsx)(v, {
+        (0, Y.jsx)(d, {
           to: $.SteamMLSchemas(),
-          className: c(O, n && `O-GKWpa9oIQ-`),
+          className: c(E, n && `O-GKWpa9oIQ-`),
           children: `SCHEMAS`,
         }),
-        (0, X.jsx)(v, {
+        (0, Y.jsx)(d, {
           to: $.SteamMLModels(),
-          className: c(O, r && `O-GKWpa9oIQ-`),
+          className: c(E, r && `O-GKWpa9oIQ-`),
           children: `MODELS`,
         }),
-        (0, X.jsx)(v, {
+        (0, Y.jsx)(d, {
           to: $.SteamMLProblems(),
-          className: c(O, i && `O-GKWpa9oIQ-`),
+          className: c(E, i && `O-GKWpa9oIQ-`),
           children: `PROBLEMS`,
         }),
       ],
     });
   },
-  Qe = (e) => (0, X.jsx)(`div`, { children: `MODEL PAGE` });
+  Qe = (e) => (0, Y.jsx)(`div`, { children: `MODEL PAGE` });
 export { $ as SteamMLRoutes, Xe as default };

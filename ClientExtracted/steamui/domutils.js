@@ -30846,31 +30846,31 @@ var scriptRel = (function () {
   )),
   (paths.brazilian = () =>
     __vitePreload(
-      () => import(`./chunk~48154d369e.js?contenthash=BrDovRhG`),
+      () => import(`./chunk~48154d369e.js?contenthash=DYrKa36V`),
       [],
       import.meta.url,
     )),
   (paths.bulgarian = () =>
     __vitePreload(
-      () => import(`./chunk~ea65e6d803.js?contenthash=C2ZsZXNd`),
+      () => import(`./chunk~ea65e6d803.js?contenthash=ClcURSO-`),
       [],
       import.meta.url,
     )),
   (paths.czech = () =>
     __vitePreload(
-      () => import(`./chunk~67b3ea481a.js?contenthash=DezIkbfp`),
+      () => import(`./chunk~67b3ea481a.js?contenthash=DkiIrQfs`),
       [],
       import.meta.url,
     )),
   (paths.danish = () =>
     __vitePreload(
-      () => import(`./chunk~6f35984f93.js?contenthash=Cx7pL8_S`),
+      () => import(`./chunk~6f35984f93.js?contenthash=CeYs2Rbc`),
       [],
       import.meta.url,
     )),
   (paths.dutch = () =>
     __vitePreload(
-      () => import(`./chunk~90c393a7ba.js?contenthash=C3nih1k9`),
+      () => import(`./chunk~90c393a7ba.js?contenthash=D6aRuB77`),
       [],
       import.meta.url,
     )),
@@ -30882,151 +30882,151 @@ var scriptRel = (function () {
     )),
   (paths.finnish = () =>
     __vitePreload(
-      () => import(`./chunk~c09c732a26.js?contenthash=BDn9r2B-`),
+      () => import(`./chunk~c09c732a26.js?contenthash=Cb41MQ5P`),
       [],
       import.meta.url,
     )),
   (paths.french = () =>
     __vitePreload(
-      () => import(`./chunk~97920d858d.js?contenthash=Z1x62UoC`),
+      () => import(`./chunk~97920d858d.js?contenthash=BCwY8Hzr`),
       [],
       import.meta.url,
     )),
   (paths.german = () =>
     __vitePreload(
-      () => import(`./chunk~985df93161.js?contenthash=B-xJkkLa`),
+      () => import(`./chunk~985df93161.js?contenthash=DQX3SGxp`),
       [],
       import.meta.url,
     )),
   (paths.greek = () =>
     __vitePreload(
-      () => import(`./chunk~64dad12ad8.js?contenthash=BVdWzaNr`),
+      () => import(`./chunk~64dad12ad8.js?contenthash=CXOXfLGM`),
       [],
       import.meta.url,
     )),
   (paths.hungarian = () =>
     __vitePreload(
-      () => import(`./chunk~52ce97b513.js?contenthash=8t785AvX`),
+      () => import(`./chunk~52ce97b513.js?contenthash=W7aog_mt`),
       [],
       import.meta.url,
     )),
   (paths.indonesian = () =>
     __vitePreload(
-      () => import(`./chunk~595181e31c.js?contenthash=DkpzMqV3`),
+      () => import(`./chunk~595181e31c.js?contenthash=CgsskHip`),
       [],
       import.meta.url,
     )),
   (paths.italian = () =>
     __vitePreload(
-      () => import(`./chunk~56e88f3973.js?contenthash=Cxe1xmSp`),
+      () => import(`./chunk~56e88f3973.js?contenthash=CS5uGDVo`),
       [],
       import.meta.url,
     )),
   (paths.japanese = () =>
     __vitePreload(
-      () => import(`./chunk~e95e086803.js?contenthash=DZmTWLvt`),
+      () => import(`./chunk~e95e086803.js?contenthash=Cat8COGA`),
       [],
       import.meta.url,
     )),
   (paths.koreana = () =>
     __vitePreload(
-      () => import(`./chunk~da0870b77d.js?contenthash=BJAowmxk`),
+      () => import(`./chunk~da0870b77d.js?contenthash=CJ5FWzDt`),
       [],
       import.meta.url,
     )),
   (paths.latam = () =>
     __vitePreload(
-      () => import(`./chunk~4eaab11f02.js?contenthash=C3zX1PfK`),
+      () => import(`./chunk~4eaab11f02.js?contenthash=Dpy4CveX`),
       [],
       import.meta.url,
     )),
   (paths.malay = () =>
     __vitePreload(
-      () => import(`./chunk~8a3a66fc04.js?contenthash=Dx4Aqsf2`),
+      () => import(`./chunk~8a3a66fc04.js?contenthash=Us60zP_b`),
       [],
       import.meta.url,
     )),
   (paths.norwegian = () =>
     __vitePreload(
-      () => import(`./chunk~5691e43cac.js?contenthash=Dx0dxtXq`),
+      () => import(`./chunk~5691e43cac.js?contenthash=BD0Qiht4`),
       [],
       import.meta.url,
     )),
   (paths.polish = () =>
     __vitePreload(
-      () => import(`./chunk~d651e68968.js?contenthash=PDGuBDEf`),
+      () => import(`./chunk~d651e68968.js?contenthash=C2BU6RwQ`),
       [],
       import.meta.url,
     )),
   (paths.portuguese = () =>
     __vitePreload(
-      () => import(`./chunk~137e9a177c.js?contenthash=d1H0zj0D`),
+      () => import(`./chunk~137e9a177c.js?contenthash=DUEqfz0Q`),
       [],
       import.meta.url,
     )),
   (paths.romanian = () =>
     __vitePreload(
-      () => import(`./chunk~ff7d7748af.js?contenthash=DGWYJVmU`),
+      () => import(`./chunk~ff7d7748af.js?contenthash=TBjS-6-g`),
       [],
       import.meta.url,
     )),
   (paths.russian = () =>
     __vitePreload(
-      () => import(`./chunk~862bcf150f.js?contenthash=ChXjmEGx`),
+      () => import(`./chunk~862bcf150f.js?contenthash=C9awv0lq`),
       [],
       import.meta.url,
     )),
   (paths.sc_schinese = () =>
     __vitePreload(
-      () => import(`./chunk~fee5cc5721.js?contenthash=Divx6wuf`),
+      () => import(`./chunk~fee5cc5721.js?contenthash=B3kdbYx-`),
       [],
       import.meta.url,
     )),
   (paths.schinese = () =>
     __vitePreload(
-      () => import(`./chunk~fd64bdf6d8.js?contenthash=vN7hpNug`),
+      () => import(`./chunk~fd64bdf6d8.js?contenthash=Dj6Rych_`),
       [],
       import.meta.url,
     )),
   (paths.spanish = () =>
     __vitePreload(
-      () => import(`./chunk~8125ec8da5.js?contenthash=De_9BQjW`),
+      () => import(`./chunk~8125ec8da5.js?contenthash=CRu2eoLV`),
       [],
       import.meta.url,
     )),
   (paths.swedish = () =>
     __vitePreload(
-      () => import(`./chunk~56c7b1d32b.js?contenthash=B--SiGrH`),
+      () => import(`./chunk~56c7b1d32b.js?contenthash=BDXYGLOH`),
       [],
       import.meta.url,
     )),
   (paths.tchinese = () =>
     __vitePreload(
-      () => import(`./chunk~474b83d552.js?contenthash=Dk8Qg_v8`),
+      () => import(`./chunk~474b83d552.js?contenthash=DRuLNQrz`),
       [],
       import.meta.url,
     )),
   (paths.thai = () =>
     __vitePreload(
-      () => import(`./chunk~12a0e1095b.js?contenthash=Dcnj-sYx`),
+      () => import(`./chunk~12a0e1095b.js?contenthash=uvQ_578p`),
       [],
       import.meta.url,
     )),
   (paths.turkish = () =>
     __vitePreload(
-      () => import(`./chunk~5c8086e6db.js?contenthash=C32r8Sfl`),
+      () => import(`./chunk~5c8086e6db.js?contenthash=D4ESUL9G`),
       [],
       import.meta.url,
     )),
   (paths.ukrainian = () =>
     __vitePreload(
-      () => import(`./chunk~e8eadbb2b4.js?contenthash=BR9FOCqn`),
+      () => import(`./chunk~e8eadbb2b4.js?contenthash=DwREguch`),
       [],
       import.meta.url,
     )),
   (paths.vietnamese = () =>
     __vitePreload(
-      () => import(`./chunk~010e73650f.js?contenthash=BrjBCj7J`),
+      () => import(`./chunk~010e73650f.js?contenthash=7srVf-qw`),
       [],
       import.meta.url,
     )));

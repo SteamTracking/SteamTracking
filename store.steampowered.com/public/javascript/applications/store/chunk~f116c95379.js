@@ -7,18 +7,18 @@ import { l as i, r as a } from "./chunk~4eed35ad1f.js";
 import { r as o } from "./chunk~21cdc464a1.js";
 import { n as s } from "./chunk~3ea79bd96d.js";
 import {
-  Ev as c,
-  Fc as l,
-  Hc as u,
-  Lv as d,
-  Ol as f,
-  Va as p,
-  Wv as m,
-  ad as h,
-  bv as g,
-  ex as _,
-  sb as v,
-  xa as y,
+  Eb as c,
+  Fa as l,
+  Gl as u,
+  Gv as d,
+  Qc as f,
+  al as p,
+  io as m,
+  ly as h,
+  ny as g,
+  wd as _,
+  yx as v,
+  zv as y,
 } from "./main.js";
 var b = `suuwCJznXS8-`,
   x = `_4fKmv-vjN18-`,
@@ -41,41 +41,41 @@ function F(e) {
       classes: r,
       appIDs: a,
       sortOrder: s,
-      scorePenaltyIfOwned: u,
-      capsuleSize: f,
-      maxItemCount: p,
-      mapAppToCreatorClan: m,
-      strFeatureFirstAppMsg: h,
-      setNumberVisibleItems: v,
-      bLazyRender: y = !0,
+      scorePenaltyIfOwned: c,
+      capsuleSize: l,
+      maxItemCount: u,
+      mapAppToCreatorClan: p,
+      strFeatureFirstAppMsg: m,
+      setNumberVisibleItems: h,
+      bLazyRender: _ = !0,
     } = e,
     b = i(910),
-    x = _(),
-    S = g(),
-    C = n({ queries: a.map((e) => c(S, { appid: e })), combine: I }),
-    T = n({ queries: a.map((e) => d(S, { appid: e })), combine: L }),
+    x = v(),
+    S = y(),
+    C = n({ queries: a.map((e) => d(S, { appid: e })), combine: I }),
+    T = n({ queries: a.map((e) => g(S, { appid: e })), combine: L }),
     D = C.some((e) => e === void 0),
-    O = !D && !!h && b && !x && !!C[0],
+    O = !D && !!m && b && !x && !!C[0],
     k = w.useMemo(() => {
       if (D) return a;
       let e = a.filter((e, t) => C[t]);
       return O ? [e[0], M, ...e.slice(1)] : e;
     }, [a, D, O, C]);
   w.useEffect(() => {
-    D || v?.(k.length);
-  }, [D, k, v]);
+    D || h?.(k.length);
+  }, [D, k, h]);
   let A = z(
       k,
       w.useMemo(() => new Map(a.map((e, t) => [e, T[t]])), [a, T]),
       s ?? `none`,
-      u ?? 3,
+      c ?? 3,
     ),
     F = x;
   return (0, j.jsx)(o, {
-    className: l(r, { SaleSectionCarousel: !0, [E]: !0 }),
-    visibleElements: p,
+    className: f(r, { SaleSectionCarousel: !0, [E]: !0 }),
+    visibleElements: u,
     useTestScrollbar: !0,
-    bLazyRenderChildren: y,
+    bLazyRenderChildren: _,
     lazyRenderPlaceholderHeight: N,
     lazyRenderPlaceholderWidth: P,
     gap: 12,
@@ -88,9 +88,9 @@ function F(e) {
         R,
         {
           appID: e,
-          size: f,
-          creatorClanAccountID: m?.get(e),
-          strFeaturingMsg: t == 0 && O ? h : void 0,
+          size: l,
+          creatorClanAccountID: p?.get(e),
+          strFeaturingMsg: t == 0 && O ? m : void 0,
         },
         e,
       ),
@@ -106,20 +106,20 @@ function L(e) {
 function R(e) {
   let { appID: t, size: n, creatorClanAccountID: r, strFeaturingMsg: i } = e,
     a = t == M,
-    { data: o } = m(a ? void 0 : { appid: t });
+    { data: o } = h(a ? void 0 : { appid: t });
   if (a)
-    return (0, j.jsx)(`div`, { className: l({ [D]: !0, [O]: n == `small` }) });
-  if (!o) return (0, j.jsx)(`div`, { className: l(D, A) });
-  let c = !!i;
+    return (0, j.jsx)(`div`, { className: f({ [D]: !0, [O]: n == `small` }) });
+  if (!o) return (0, j.jsx)(`div`, { className: f(D, A) });
+  let l = !!i;
   return (0, j.jsx)(`div`, {
-    className: l({ [D]: !0, [k]: c, [O]: n == `small` }),
+    className: f({ [D]: !0, [k]: l, [O]: n == `small` }),
     children: (0, j.jsx)(s, {
       capsule: { id: t },
       imageType: `header`,
       bHidePlatforms: !0,
-      bHideStoreHover: c,
+      bHideStoreHover: l,
       creatorAccountID: r,
-      strDoubleCapsuleMessage: i ? v(i) : void 0,
+      strDoubleCapsuleMessage: i ? c(i) : void 0,
       bPreferAssetWithoutOverride: !1,
     }),
   });
@@ -154,10 +154,10 @@ function z(e, t, n, r) {
 function B(e) {
   let { url: t } = e;
   return t
-    ? (0, j.jsx)(y, {
+    ? (0, j.jsx)(l, {
         href: t,
         minWidth: `max-content`,
-        children: v(`#StoreApp_SeeAll`),
+        children: c(`#StoreApp_SeeAll`),
       })
     : void 0;
 }
@@ -169,19 +169,19 @@ function V(e) {
       appIDs: i,
       sortOrder: o,
       scorePenaltyIfOwned: s,
-      capsuleSize: c,
+      capsuleSize: l,
       bFullWidth: d,
-      bLazyRender: m,
+      bLazyRender: h,
     } = e,
-    g = h(r),
-    y = _(),
+    g = _(r),
+    y = v(),
     { panelProps: w } = a(g, `X`);
-  return (0, j.jsx)(u, {
-    className: l(x, d && `SM0cpitFrNE-`),
-    navEntryPreferPosition: f.PREFERRED_CHILD,
+  return (0, j.jsx)(p, {
+    className: f(x, d && `SM0cpitFrNE-`),
+    navEntryPreferPosition: u.PREFERRED_CHILD,
     ...w,
-    onSecondaryActionDescription: g ? v(`#StoreApp_SeeAll`) : void 0,
-    children: (0, j.jsxs)(p, {
+    onSecondaryActionDescription: g ? c(`#StoreApp_SeeAll`) : void 0,
+    children: (0, j.jsxs)(m, {
       children: [
         (0, j.jsxs)(`div`, {
           className: b,
@@ -190,7 +190,7 @@ function V(e) {
             !y && (0, j.jsx)(B, { url: g }),
           ],
         }),
-        (0, j.jsx)(u, {
+        (0, j.jsx)(p, {
           preferredFocus: !0,
           children: (0, j.jsx)(F, {
             navKey: n,
@@ -199,8 +199,8 @@ function V(e) {
             maxItemCount: 4,
             sortOrder: o,
             scorePenaltyIfOwned: s,
-            capsuleSize: c,
-            bLazyRender: m,
+            capsuleSize: l,
+            bLazyRender: h,
           }),
         }),
       ],

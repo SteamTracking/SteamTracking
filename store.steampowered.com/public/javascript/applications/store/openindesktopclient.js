@@ -4,14 +4,14 @@
 import { o as e, r as t } from "./chunk~f025431ab0.js";
 import { It as n, dt as r } from "./chunk~01cfc309bf.js";
 import {
-  Da as i,
-  Ea as a,
-  Xb as o,
-  ba as s,
-  dx as c,
-  ox as l,
-  va as u,
-  x as d,
+  Ax as i,
+  Ha as a,
+  Ma as o,
+  Pa as s,
+  Tx as c,
+  Ua as l,
+  b as u,
+  hx as d,
 } from "./main.js";
 var f = e(n(), 1),
   p = `Y6jQLvaUs3E-`,
@@ -19,7 +19,7 @@ var f = e(n(), 1),
   h = r();
 function g(e) {
   let { children: t, ...n } = e;
-  return (0, h.jsx)(i, {
+  return (0, h.jsx)(l, {
     className: p,
     ...n,
     children: (0, h.jsx)(`div`, { className: m, children: e.children }),
@@ -53,12 +53,12 @@ var b = `oQvwi1Y4MaQ-`,
     useShowOpenInSteamBanner: () => T,
   });
 function T() {
-  return !l.logged_in && !v() && !y();
+  return !c.logged_in && !v() && !y();
 }
 function E() {
   let { fnOpenInSteamClient: e } = D();
   return T()
-    ? (0, h.jsx)(i, {
+    ? (0, h.jsx)(l, {
         className: b,
         children: (0, h.jsx)(g, {
           children: (0, h.jsxs)(a, {
@@ -66,25 +66,25 @@ function E() {
             gap: `5`,
             padding: `3`,
             children: [
-              (0, h.jsx)(i, {
+              (0, h.jsx)(l, {
                 className: C,
                 children: (0, h.jsx)(s, {
                   onClick: e,
-                  children: d.Localize(`#OpenInDesktopAppBanner_OpenAppButton`),
+                  children: u.Localize(`#OpenInDesktopAppBanner_OpenAppButton`),
                 }),
               }),
-              (0, h.jsxs)(u, {
+              (0, h.jsxs)(o, {
                 as: `div`,
                 size: `4`,
                 className: x,
                 children: [
-                  (0, h.jsx)(u, {
+                  (0, h.jsx)(o, {
                     weight: `heavy`,
                     className: S,
-                    children: d.Localize(`#OpenInDesktopAppBanner_NotSignedIn`),
+                    children: u.Localize(`#OpenInDesktopAppBanner_NotSignedIn`),
                   }),
                   (0, h.jsx)(`br`, {}),
-                  d.Localize(`#OpenInDesktopAppBanner_Body`),
+                  u.Localize(`#OpenInDesktopAppBanner_Body`),
                 ],
               }),
             ],
@@ -96,8 +96,8 @@ function E() {
 function D() {
   return {
     fnOpenInSteamClient: f.useCallback(() => {
-      let e = `${o()}//openurl/`,
-        t = c(`browserid`);
+      let e = `${d()}//openurl/`,
+        t = i(`browserid`);
       if (t) {
         let n = new URL(window.location.href),
           r = new URLSearchParams(n.search);
@@ -108,4 +108,4 @@ function D() {
     }, []),
   };
 }
-export { D as n, w as t };
+export { g as i, D as n, v as r, w as t };

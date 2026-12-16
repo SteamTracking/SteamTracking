@@ -15333,6 +15333,16 @@ var CClientMetrics_ClientBootstrap_RequestInfo = class _
               _: ReaderProto.readUint32,
               _: WriterProto.writeUint32,
             },
+            width: {
+              _: 8,
+              _: ReaderProto.readUint32,
+              _: WriterProto.writeUint32,
+            },
+            height: {
+              _: 9,
+              _: ReaderProto.readUint32,
+              _: WriterProto.writeUint32,
+            },
           },
         }),
         _.sm_m
@@ -15908,6 +15918,7 @@ var require_react_production = __commonJSMin((_) => {
       _ = Symbol.for(`react.suspense`),
       _ = Symbol.for(`react.memo`),
       _ = Symbol.for(`react.lazy`),
+      _ = Symbol.for(`react.activity`),
       _ = Symbol.iterator;
     function _(_) {
       return typeof _ != `object` || !_
@@ -15952,29 +15963,27 @@ var require_react_production = __commonJSMin((_) => {
     }
     var _ = (_.prototype = new _());
     ((_.constructor = _), _(_, _.prototype), (_.isPureReactComponent = !0));
-    var _ = Array.isArray,
-      _ = {
-        _: null,
+    var _ = Array.isArray;
+    function _() {}
+    var _ = {
         _: null,
         _: null,
         _: null,
         _: null,
       },
       _ = Object.prototype.hasOwnProperty;
-    function _(_, _, _, _, _, _) {
-      return (
-        (_ = _.ref),
-        {
-          $$typeof: _,
-          type: _,
-          key: _,
-          ref: _ === void 0 ? null : _,
-          props: _,
-        }
-      );
+    function _(_, _, _) {
+      var _ = _.ref;
+      return {
+        $$typeof: _,
+        type: _,
+        key: _,
+        ref: _ === void 0 ? null : _,
+        props: _,
+      };
     }
     function _(_, _) {
-      return _(_.type, _, void 0, void 0, void 0, _.props);
+      return _(_.type, _, _.props);
     }
     function _(_) {
       return typeof _ == `object` && !!_ && _.$$typeof === _;
@@ -15997,7 +16006,6 @@ var require_react_production = __commonJSMin((_) => {
         ? _(`` + _.key)
         : _.toString(36);
     }
-    function _() {}
     function _(_) {
       switch (_.status) {
         case `fulfilled`:
@@ -16128,68 +16136,69 @@ var require_react_production = __commonJSMin((_) => {
       throw _._result;
     }
     var _ =
-      typeof reportError == `function`
-        ? reportError
-        : function (_) {
-            if (
-              typeof window == `object` &&
-              typeof window.ErrorEvent == `function`
-            ) {
-              var _ = new window.ErrorEvent(`error`, {
-                bubbles: !0,
-                cancelable: !0,
-                message:
-                  typeof _ == `object` && _ && typeof _.message == `string`
-                    ? String(_.message)
-                    : String(_),
-                error: _,
-              });
-              if (!window.dispatchEvent(_)) return;
-            } else if (
-              typeof process == `object` &&
-              typeof process.emit == `function`
-            ) {
-              process.emit(`uncaughtException`, _);
-              return;
-            }
-            console.error(_);
-          };
-    function _() {}
-    ((_.Children = {
-      map: _,
-      forEach: function (_, _, _) {
-        _(
-          _,
-          function () {
-            _.apply(this, arguments);
-          },
-          _,
-        );
-      },
-      count: function (_) {
-        var _ = 0;
-        return (
-          _(_, function () {
-            _++;
-          }),
-          _
-        );
-      },
-      toArray: function (_) {
-        return (
-          _(_, function (_) {
-            return _;
-          }) || []
-        );
-      },
-      only: function (_) {
-        if (!_(_))
-          throw Error(
-            `React.Children.only expected to receive a single React element child.`,
+        typeof reportError == `function`
+          ? reportError
+          : function (_) {
+              if (
+                typeof window == `object` &&
+                typeof window.ErrorEvent == `function`
+              ) {
+                var _ = new window.ErrorEvent(`error`, {
+                  bubbles: !0,
+                  cancelable: !0,
+                  message:
+                    typeof _ == `object` && _ && typeof _.message == `string`
+                      ? String(_.message)
+                      : String(_),
+                  error: _,
+                });
+                if (!window.dispatchEvent(_)) return;
+              } else if (
+                typeof process == `object` &&
+                typeof process.emit == `function`
+              ) {
+                process.emit(`uncaughtException`, _);
+                return;
+              }
+              console.error(_);
+            },
+      _ = {
+        map: _,
+        forEach: function (_, _, _) {
+          _(
+            _,
+            function () {
+              _.apply(this, arguments);
+            },
+            _,
           );
-        return _;
-      },
-    }),
+        },
+        count: function (_) {
+          var _ = 0;
+          return (
+            _(_, function () {
+              _++;
+            }),
+            _
+          );
+        },
+        toArray: function (_) {
+          return (
+            _(_, function (_) {
+              return _;
+            }) || []
+          );
+        },
+        only: function (_) {
+          if (!_(_))
+            throw Error(
+              `React.Children.only expected to receive a single React element child.`,
+            );
+          return _;
+        },
+      };
+    ((_.Activity = _),
+      (_.Children = _),
       (_.Component = _),
       (_.Fragment = _),
       (_.Profiler = _),
@@ -16208,18 +16217,18 @@ var require_react_production = __commonJSMin((_) => {
           return _.apply(null, arguments);
         };
       }),
+      (_.cacheSignal = function () {
+        return null;
+      }),
       (_.cloneElement = function (_, _, _) {
         if (_ == null)
           throw Error(
             `The argument must be a React element, but you passed ` + _ + `.`,
           );
         var _ = _({}, _.props),
-          _ = _.key,
-          _ = void 0;
+          _ = _.key;
         if (_ != null)
-          for (_ in (_.ref !== void 0 && (_ = void 0),
-          _.key !== void 0 && (_ = `` + _.key),
-          _))
+          for (_ in (_.key !== void 0 && (_ = `` + _.key), _))
             !_.call(_, _) ||
               _ === `key` ||
               _ === `__self` ||
@@ -16232,7 +16241,7 @@ var require_react_production = __commonJSMin((_) => {
           for (var _ = Array(_), _ = 0; _ < _; _++) _[_] = arguments[_ + 2];
           _.children = _;
         }
-        return _(_.type, _, void 0, void 0, _, _);
+        return _(_.type, _, _);
       }),
       (_.createContext = function (_) {
         return (
@@ -16271,7 +16280,7 @@ var require_react_production = __commonJSMin((_) => {
         }
         if (_ && _.defaultProps)
           for (_ in ((_ = _.defaultProps), _)) _[_] === void 0 && (_[_] = _[_]);
-        return _(_, _, void 0, void 0, null, _);
+        return _(_, _, _);
       }),
       (_.createRef = function () {
         return {
@@ -16317,7 +16326,7 @@ var require_react_production = __commonJSMin((_) => {
         } catch (_) {
           _(_);
         } finally {
-          _._ = _;
+          (_ !== null && _.types !== null && (_.types = _.types), (_._ = _));
         }
       }),
       (_.unstable_useCacheRefresh = function () {
@@ -16339,13 +16348,11 @@ var require_react_production = __commonJSMin((_) => {
       (_.useDeferredValue = function (_, _) {
         return _._.useDeferredValue(_, _);
       }),
-      (_.useEffect = function (_, _, _) {
-        var _ = _._;
-        if (typeof _ == `function`)
-          throw Error(
-            `useEffect CRUD overload is not enabled in this build of React.`,
-          );
-        return _.useEffect(_, _);
+      (_.useEffect = function (_, _) {
+        return _._.useEffect(_, _);
+      }),
+      (_.useEffectEvent = function (_) {
+        return _._.useEffectEvent(_);
       }),
       (_.useId = function () {
         return _._.useId();
@@ -16380,7 +16387,7 @@ var require_react_production = __commonJSMin((_) => {
       (_.useTransition = function () {
         return _._.useTransition();
       }),
-      (_.version = `19.1.1`));
+      (_.version = `19.2.9`));
   }),
   require_react = __commonJSMin((_, _) => {
     _.exports = require_react_production();
@@ -22178,7 +22185,7 @@ var require_react_dom_production = __commonJSMin((_) => {
       (_.useFormStatus = function () {
         return _._.useHostTransitionStatus();
       }),
-      (_.version = `19.1.1`));
+      (_.version = `19.2.9`));
   }),
   require_react_dom = __commonJSMin((_, _) => {
     function _() {

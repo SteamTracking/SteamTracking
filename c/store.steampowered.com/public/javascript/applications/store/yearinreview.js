@@ -116,12 +116,30 @@ import { _, _, _, _ } from "./chunk~4eed35ad1f.js";
 import { _ } from "./chunk~f0141d9521.js";
 import { _ } from "./chunk~4c13037b22.js";
 import { _, _ } from "./chunk~5adf866415.js";
-import { _ } from "./chunk~684e72ad45.js";
-import "./chunk~8681f5c764.js";
+import { _ } from "./chunk~b7e6359825.js";
+import {
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+} from "./chunk~4c65b375ad.js";
+import { _ } from "./chunk~5412a9f1de.js";
 import { _ } from "./chunk~2f085f1384.js";
 import { _ } from "./chunk~eefd71512b.js";
 import { _ } from "./chunk~2f8c67b4de.js";
-import { _ } from "./chunk~91ae5e1167.js";
 import { _ } from "./chunk~710e3cfd2f.js";
 import { _ } from "./chunk~a8b8151a67.js";
 import { _ } from "./chunk~5e5f1b9ccf.js";
@@ -559,31 +577,116 @@ import {
   _,
   _,
   _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
 } from "./main.js";
 import { _ } from "./chunk~ec93a260ba.js";
 import { _ } from "./chunk~65da1d3223.js";
 import { _ } from "./chunk~d7992cfd18.js";
-import {
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-} from "./chunk~4c65b375ad.js";
 import { _, _ } from "./chunk~f6ebb80c8b.js";
 import { _, _, _ } from "./chunk~c0f9f0eb46.js";
 import { _ } from "./chunk~10ec219681.js";
-var _ = _(_());
+var _ = _(_(), 1),
+  _ = _(_(), 1),
+  _ = _();
+function _(_) {
+  let { extracted: _, remaining: _ } = _(_),
+    {
+      value: _,
+      onTextChange: _,
+      onTextClear: _,
+      clearable: _,
+      onChange: _,
+      radius: _,
+      variant: _,
+      size: _,
+      beforeContent: _,
+      afterContent: _,
+      inputRef: _,
+      ref: _,
+      disabled: _,
+      gamepadFocusable: _ = !0,
+      status: _,
+      ..._
+    } = _,
+    _ = _(),
+    _ = (_) => {
+      _ || (_(_.target.value), _ && _(_));
+    },
+    _ = () => {
+      (_(``), _ && _());
+    },
+    _ = !!_ && _,
+    _ = _
+      ? (0, _.jsx)(_, {
+          onClick: _,
+          cursor: `pointer`,
+          hitSlop: !0,
+        })
+      : _,
+    _ = _(`TextInput`, _),
+    _ = {
+      ..._,
+      variant: _,
+      size: _,
+      radius: _,
+      status: _,
+      beforeContent: _,
+      afterContent: _,
+      ref: _,
+      disabled: _,
+    },
+    _ = (0, _.useRef)(null),
+    _ = (_) => {
+      _.current && _.target !== _.current && _.current.focus();
+    },
+    _ = _ && _,
+    _ = _ ? _ : `input`,
+    _ =
+      _ && _ && !_
+        ? {
+            onSecondaryButton: _,
+            actionDescriptionMap: {
+              [_.SECONDARY]: _.Localize(`#Clear`),
+            },
+          }
+        : {};
+  return (0, _.jsx)(_, {
+    cursor: `text`,
+    ..._,
+    onClick: _,
+    children: (0, _.jsx)(_, {
+      ref: _(_, _),
+      type: `text`,
+      "aria-disabled": _,
+      readOnly: _,
+      className: (0, _.default)(_(), _()),
+      value: _ || ``,
+      onChange: _,
+      ..._,
+      ..._,
+    }),
+  });
+}
+function _(_) {
+  return (0, _.jsx)(_, {
+    noFocusRing: !0,
+    ..._,
+  });
+}
 function _() {
   return (
     (_ = Object.assign
@@ -3583,17 +3686,6 @@ var _ = {
       ref: _,
     });
   }),
-  _ = [`axis`],
-  _ = (0, _.forwardRef)((_, _) =>
-    _.createElement(_, {
-      chartName: `ComposedChart`,
-      defaultTooltipEventType: `axis`,
-      validateTooltipEventTypes: _,
-      tooltipPayloadSearcher: _,
-      categoricalChartProps: _,
-      ref: _,
-    }),
-  ),
   _ = _(_(), 1),
   _ = class _ extends _.Message {
     static ImplementsStaticInterface() {}
@@ -7891,8 +7983,7 @@ var _ = `GwOTkls9wBU-`,
   _ = `_2KGKjN-sgQI-`,
   _ = `s5xhgmFvlcc-`,
   _ = `RT0zcREZx6Q-`,
-  _ = `okfAhWg-xsA-`,
-  _ = _();
+  _ = `okfAhWg-xsA-`;
 function _(_) {
   return _.isHidden === void 0 && _.achievement.hidden
     ? (0, _.jsx)(_, {
@@ -9293,6 +9384,7 @@ function _(_, _) {
     userYearInReview: _.useMemo(() => {
       if (_ == 1 && _) return new _(_, _, _, _, _);
     }, [_, _, _, _, _, _]),
+    bNoReplay: _ == 42 || _ == 18,
     isLoading: _,
   };
 }
@@ -9983,23 +10075,25 @@ var _ = new URL(
     AddToWishlist: () => _,
     AnimateCap: () => _,
     Appear: () => _,
+    AuroraBlob: () => _,
+    AuroraDrift0: () => _,
+    AuroraDrift1: () => _,
+    AuroraDrift2: () => _,
     BackgroundImage: () => _,
     BackgroundImageFull: () => _,
     BadgeBarFiller: () => _,
     BadgeBoxIntro: () => _,
     BigNum: () => _,
-    ButtonCtn: () => _,
-    ButtonIcon: () => _,
     CapRow: () => _,
     CapsuleCtn: () => _,
     ChartStuff: () => _,
     ChartWidthHelper: () => _,
     ContentWrapper: () => _,
     DemoPlayDetails: () => _,
-    Disabled: () => _,
     ElementFadeIn: () => _,
     EvenGradient: () => _,
     FirstPlayCtn: () => _,
+    FlipX: () => _,
     FullWidth: () => _,
     GameChart: () => _,
     GameChartCtn: () => _,
@@ -10026,11 +10120,15 @@ var _ = new URL(
     NumSubtitle: () => _,
     OddGradient: () => _,
     PieCtn: () => _,
+    PieCursorTooltip: () => _,
+    PieTooltipCtn: () => _,
+    PlatformAurora: () => _,
     PlatformChartsCtn: () => _,
     PlatformChartsRow: () => _,
     PlatformDetailsSetup: () => _,
     PlatformSpacing: () => _,
     PlaytestPlayDetails: () => _,
+    Reverse: () => _,
     SelectedInfoCtn: () => _,
     ShowMoreBtn: () => _,
     SpecialFlags: () => _,
@@ -10046,11 +10144,19 @@ var _ = new URL(
     TopGameBlockContainer: () => _,
     TopGameTitle: () => _,
     TopGameTitleCtn: () => _,
+    TopGamesArt: () => _,
+    TopGamesArtGlow: () => _,
+    TopGamesArtRow: () => _,
+    TopGamesArtRows: () => _,
+    TopGamesArtSlide: () => _,
+    TopGamesArtTile: () => _,
     TopGamesContainer: () => _,
     TotalHoursContainer: () => _,
     TotalHoursSubtitle: () => _,
+    Touch: () => _,
     UnavailableGame: () => _,
     Visible: () => _,
+    WithArt: () => _,
     default: () => _,
     strGameDetailsTransitionTimeMS: () => _,
   }),
@@ -10061,7 +10167,15 @@ var _ = new URL(
   _ = `nFWRruBwpxI-`,
   _ = `JM6qKRW4grY-`,
   _ = `_4RT2F1qWDf0-`,
+  _ = `UUeXtD-PSYU-`,
   _ = `mNRC0alPlMM-`,
+  _ = `qdTUIIjBKoE-`,
+  _ = `BV8ZmVxBQPQ-`,
+  _ = `_1HN1mGCc7Dw-`,
+  _ = `qdyw3k57I7A-`,
+  _ = `Z4xKKi2LoNI-`,
+  _ = `_71j-P4t16FA-`,
+  _ = `sokzK8lieR8-`,
   _ = `ZUs2MlmX1nw-`,
   _ = `xsI-Ph4IYTU-`,
   _ = `EunXAzl3zkY-`,
@@ -10104,7 +10218,16 @@ var _ = new URL(
   _ = `MAfKrCX7pZU-`,
   _ = `_8yz-q4EfKbc-`,
   _ = `finR-g0jShM-`,
+  _ = `FxJ1PC05C2Q-`,
+  _ = `F0A-MKaEBpQ-`,
+  _ = `jJlWbDTErdA-`,
+  _ = `mWOJ906XyS0-`,
   _ = `zt5AycfIbtY-`,
+  _ = `_7fcS6bv5CJE-`,
+  _ = `KjZpnI6zUqs-`,
+  _ = `JzRtMkeIaVs-`,
+  _ = `FspsuP7sOrY-`,
+  _ = `-tjRXhp4pmQ-`,
   _ = `_2fuIOljIHpg-`,
   _ = `hvOxlXCSt2s-`,
   _ = `X6gvHabLLJk-`,
@@ -10117,9 +10240,6 @@ var _ = new URL(
   _ = `_9tm73MPUptI-`,
   _ = `eAjysxH-TgY-`,
   _ = `eFHWwCj3bVQ-`,
-  _ = `p6eqlCr2YT0-`,
-  _ = `mzZt1E4LKBc-`,
-  _ = `sNJz4ri3Yvk-`,
   _ = `_2y76lTJ5USE-`,
   _ = `maE92CVTDsk-`,
   _ = `z4JPVbkRELk-`,
@@ -10134,7 +10254,15 @@ var _ = new URL(
     FullWidth: _,
     TopGamesContainer: _,
     TopGameTitleCtn: _,
+    WithArt: _,
     TopGameTitle: _,
+    TopGamesArt: _,
+    TopGamesArtGlow: _,
+    TopGamesArtRows: _,
+    TopGamesArtRow: _,
+    TopGamesArtSlide: _,
+    Reverse: _,
+    TopGamesArtTile: _,
     TopGameBlockContainer: _,
     LoadingCtn: _,
     OddGradient: _,
@@ -10177,7 +10305,16 @@ var _ = new URL(
     PlatformSpacing: _,
     PlatformChartsRow: _,
     PieCtn: _,
+    PieTooltipCtn: _,
+    PieCursorTooltip: _,
+    FlipX: _,
+    Touch: _,
     GraphTitle: _,
+    PlatformAurora: _,
+    AuroraBlob: _,
+    AuroraDrift0: _,
+    AuroraDrift1: _,
+    AuroraDrift2: _,
     PlatformDetailsSetup: _,
     LongestStreakGamesWrapper: _,
     CapRow: _,
@@ -10190,9 +10327,6 @@ var _ = new URL(
     GameDetailsPopup: _,
     Visible: _,
     ContentWrapper: _,
-    ButtonCtn: _,
-    ButtonIcon: _,
-    Disabled: _,
     GameWrapper: _,
     GamepadUI: _,
     MoreButtonContainer: _,
@@ -10206,6 +10340,9 @@ var _ = new URL(
     avatar_url: ``,
     themeStyle: {},
   });
+function _() {
+  return !_(`(prefers-reduced-motion: reduce)`);
+}
 function _() {
   return (0, _.useContext)(_).bIsUser;
 }
@@ -10604,6 +10741,7 @@ var _ = _({
   _ = `_7yIZmyI8qQk-`,
   _ = `omJUDnVgRY4-`,
   _ = `bAEra0XJfE4-`,
+  _ = `XkJDYZQGVW8-`,
   _ = `wqTsvDkdQRg-`,
   _ = `HJLVd81kwnI-`,
   _ = `TwAc8u5RE4g-`,
@@ -10628,6 +10766,7 @@ var _ = _({
     CapRow: _,
     PlatformContentsCtn: _,
     SteamMachine: _,
+    SteamMachineBacklight: _,
     _: _,
     SectionTitle: _,
     BackgroundImage: _,
@@ -10646,15 +10785,30 @@ var _ = _({
     BadgeBoxIntro: `XGtVJBBHDi4-`,
     BadgeBarFiller: `_-0RNm-50A-I-`,
     Appear: `_52VPPk07IBk-`,
-  },
-  _ = _(_(), 1);
+  };
 function _(_) {
-  let { className: _, children: _, strClassOnFirstVisible: _ } = _,
-    [_, _] = (0, _.useState)(!1);
+  let {
+      className: _,
+      children: _,
+      strClassOnFirstVisible: _,
+      bPauseAnimationsOffscreen: _,
+    } = _,
+    [_, _] = (0, _.useState)(!1),
+    [_, _] = (0, _.useState)(!1),
+    _ = (_) => {
+      (_(_), _ && _(!0));
+    },
+    _ =
+      _ && !_
+        ? {
+            "--yir-animation-play-state": `paused`,
+          }
+        : void 0;
   return (0, _.jsx)(_, {
-    trigger: `once`,
+    trigger: _ ? `repeated` : `once`,
     onVisibilityChange: _,
     className: (0, _.default)(_, _ ? _ || `NowVisible` : void 0),
+    style: _,
     children: _,
   });
 }
@@ -10675,15 +10829,29 @@ function _(_) {
       nTotalSessions: _,
       nTotalPercentage: _,
     } = (0, _.useMemo)(() => _(_, _), [_, _]),
+    _ = _ == `demo` || _ == `playtest`,
     { rgResults: _, nTotalResultCount: _ } = (0, _.useMemo)(
-      () => _(_, _, 5, _),
-      [_, _, _, 5],
+      () => _(_, _, _ ? 1 / 0 : 5, _),
+      [_, _, _, _, 5],
+    ),
+    _ = (0, _.useMemo)(
+      () => (_ ? _.filter((_) => !!_.parent_appid) : _),
+      [_, _],
     ),
     _ = (0, _.useMemo)(() => _.map((_) => _.parent_appid || _.appid), [_]),
     [_, _] = (0, _.useState)(
       _.length > 0 ? _[0].parent_appid || _[0].appid : 0,
     ),
     { isLoading: _, data: _ } = _(_, _ == `vr`),
+    _ = (0, _.useMemo)(
+      () =>
+        _
+          ? _.filter(
+              (_) => !!_.parent_appid && !!_?.get(_.parent_appid)?.info.visible,
+            ).slice(0, 5)
+          : _,
+      [_, _, _, 5],
+    ),
     _ = _(_, _, _, _),
     _ = _ === `overall` || _ === `controller` || _ == `demo` || _ == `playtest`;
   return (0, _.jsxs)(`div`, {
@@ -10811,7 +10979,6 @@ function _(_) {
 }
 function _(_) {
   let { rgGamePercentages: _, category: _, fnOnHoverApp: _ } = _,
-    _ = _.map((_) => _.appid),
     _;
   switch (_) {
     case `demo`:
@@ -10820,6 +10987,18 @@ function _(_) {
     case `playtest`:
       _ = 12;
   }
+  let _ = (_) => (_ === void 0 ? _.appid : _.parent_appid),
+    _ = [];
+  for (let _ of _) {
+    let _ = _(_);
+    _ && _.push(_);
+  }
+  let { data: _ } = _(_),
+    _ = _.filter((_) => {
+      let _ = _(_);
+      return _ ? !!_?.get(_)?.info.visible : !1;
+    }),
+    _ = _.map((_) => _.appid);
   return (0, _.jsx)(_, {
     "flow-children": `grid`,
     className: (0, _.default)(_, _, _),
@@ -10864,9 +11043,9 @@ function _(_) {
         })
       : null;
   let _ = _(_.assets, `library_capsule`);
-  return (0, _.jsxs)(`a`, {
+  return (0, _.jsxs)(_, {
     className: _,
-    onClick: _,
+    onActivate: _,
     onMouseEnter: _,
     children: [
       _
@@ -11101,7 +11280,7 @@ function _(_) {
       _ &&
         (0, _.jsx)(`div`, {
           className: `z4JPVbkRELk-`,
-          children: (0, _.jsx)(`button`, {
+          children: (0, _.jsx)(_, {
             type: `button`,
             className: `dUBouRPf5BM-`,
             onClick: () => _(!0),
@@ -11190,7 +11369,7 @@ function _(_) {
         _ &&
           (0, _.jsx)(`div`, {
             className: `z4JPVbkRELk-`,
-            children: (0, _.jsx)(`button`, {
+            children: (0, _.jsx)(_, {
               type: `button`,
               className: `dUBouRPf5BM-`,
               onClick: () => _(!0),
@@ -11249,15 +11428,13 @@ function _(_) {
     _ = _();
   if (!_ || !_.info.visible) return null;
   let _ = _(_.assets, `library_capsule`);
-  return (0, _.jsx)(`div`, {
+  return (0, _.jsx)(_, {
     className: (0, _.default)({
       [_]: !0,
       [_]: !0,
       [void 0]: _,
     }),
-    onClick: (_) => {
-      _ && (_.preventDefault(), _());
-    },
+    onActivate: _,
     children: (0, _.jsx)(_, {
       appid: _,
       children: (0, _.jsxs)(`a`, {
@@ -11408,6 +11585,7 @@ function _(_) {
     className: _(_, _.className),
     src: _.strImageURL,
     alt: ``,
+    loading: _.bLazy ? `lazy` : void 0,
   });
 }
 function _(_) {
@@ -11427,6 +11605,7 @@ function _(_) {
           children: _,
         });
 }
+var _ = 24;
 function _(_) {
   let { rgAppIDs: _, children: _ } = _,
     _ = _(),
@@ -11450,7 +11629,7 @@ function _(_) {
             className: (0, _.default)(_, _.ImagesCtn),
           }),
           (0, _.jsx)(_, {
-            className: _,
+            className: (0, _.default)(_, _.TilesCtn),
             squareClassName: _,
             gridClassName: (0, _.default)({
               [_]: !0,
@@ -11460,16 +11639,18 @@ function _(_) {
             }),
             bFadeInTiles: !0,
             bDrift: !0,
-            children: _.map((_, _) =>
-              (0, _.jsx)(
+            children: _.map((_, _) => {
+              let _ = _ >= _;
+              return (0, _.jsx)(
                 _,
                 {
                   strImageURL: _,
-                  className: _,
+                  className: (0, _.default)(_, _ && `tdOGbG7nMnQ-`),
+                  bLazy: _,
                 },
                 _,
-              ),
-            ),
+              );
+            }),
           }),
           (0, _.jsxs)(`div`, {
             className: _,
@@ -11668,7 +11849,7 @@ function _(_) {
               _.length > _ &&
               (0, _.jsx)(`div`, {
                 className: `z4JPVbkRELk-`,
-                children: (0, _.jsx)(`button`, {
+                children: (0, _.jsx)(_, {
                   type: `button`,
                   className: `dUBouRPf5BM-`,
                   onClick: () => _(!0),
@@ -12047,6 +12228,30 @@ function _() {
         `Cannot find configureTextMeasurement. Recharts not patched correctly for this context.`,
       );
 }
+function _(_) {
+  let {
+      nCount: _,
+      nIndex: _,
+      onIndexChange: _,
+      bReversed: _,
+      bWrap: _,
+      ..._
+    } = _,
+    _ = (_) => {
+      let _ = (_ ?? 0) + (_ ? -_ : _);
+      return (_ && (_ = (_ + _) % _), _ < 0 || _ >= _ ? !1 : (_(_), !0));
+    };
+  return (0, _.jsx)(_, {
+    ..._,
+    focusable: !0,
+    noFocusRing: !0,
+    onMoveLeft: () => _(-1),
+    onMoveRight: () => _(1),
+  });
+}
+function _(_, _) {
+  return (_ - _) % _;
+}
 _();
 var _ = () => {
     let _ = _();
@@ -12205,6 +12410,7 @@ function _(_) {
   _.GetYear();
   let _ = _(),
     _ = _(),
+    _ = _(),
     _ = _.GetPlayTimeStats().summary_stats?.total_achievements || 0,
     _ = _.GetFilteredGameSummary()?.length || 0,
     _ = _.GetPlayTimeStats().playtime_streak?.longest_consecutive_days || 0,
@@ -12230,21 +12436,21 @@ function _(_) {
     _ = (0, _.jsx)(_, {
       endValue: _,
       maxValue: (_ * 100) / _,
-      duration: 2e3,
+      duration: _ ? 2e3 : 0,
       startAnimation: _,
       delay: 500,
     }),
     _ = (0, _.jsx)(_, {
       endValue: _,
       maxValue: (_ * 100) / _,
-      duration: 2e3,
+      duration: _ ? 2e3 : 0,
       startAnimation: _,
       delay: 700,
     }),
     _ = (0, _.jsx)(_, {
       endValue: _,
       maxValue: (_ * 100) / _,
-      duration: 2e3,
+      duration: _ ? 2e3 : 0,
       startAnimation: _,
       delay: 900,
     });
@@ -12319,6 +12525,7 @@ function _(_) {
     (_ = _(_, 0, 100)),
     (0, _.jsxs)(_, {
       className: _,
+      bPauseAnimationsOffscreen: !0,
       children: [
         (0, _.jsx)(`div`, {
           className: _,
@@ -12386,10 +12593,12 @@ function _(_) {
   let { userYearInReview: _ } = _,
     _ = _.GetYear(),
     _ = _(),
+    _ = _(),
     _ = _.new_games_color,
     _ = _.used_games_color,
     _ = _.old_games_color,
     [_, _] = (0, _.useState)(`NewActive`),
+    _ = [`NewActive`, `UsedActive`, `OldActive`],
     _ = _(),
     _ = _.GetGlobalGameplayDistribition(),
     _ = {
@@ -12464,8 +12673,12 @@ function _(_) {
       (0, _.jsxs)(`div`, {
         className: _,
         children: [
-          (0, _.jsx)(`div`, {
+          (0, _.jsx)(_, {
             className: _,
+            bWrap: !0,
+            nCount: _.length,
+            nIndex: _(_.indexOf(_), _.length),
+            onIndexChange: (_) => _(_[_(_, _.length)]),
             children: (0, _.jsx)(_, {
               responsive: !0,
               style: {
@@ -12485,6 +12698,7 @@ function _(_) {
                 minAngle: 2,
                 startAngle: 45,
                 endAngle: 405,
+                isAnimationActive: _,
                 children: [
                   (0, _.jsx)(
                     _,
@@ -12625,6 +12839,7 @@ function _(_) {
 function _(_) {
   let { userYearInReview: _ } = _,
     _ = _.GetUserAggregateTagData(),
+    _ = _(),
     { data: _ } = _(_.LANGUAGE),
     _ = _(),
     _ = _(),
@@ -12686,7 +12901,7 @@ function _(_) {
               fill: `#8884d8`,
               fillOpacity: 1,
               animationDuration: 2e3,
-              isAnimationActive: !0,
+              isAnimationActive: _,
             }),
           ],
         }),
@@ -12941,7 +13156,14 @@ function _(_) {
   return `${_.STORE_CDN_URL}public/images/yearinreview/${_}`;
 }
 var _ = `cQe-oob-ixY-`,
+  _ = `O0T8iAiqtVc-`,
   _ = `-HSFNuNAxB0-`,
+  _ = `pPwpUEnDT40-`,
+  _ = `WybyBqAhG6c-`,
+  _ = `HQCtBTIpbLk-`,
+  _ = `wM-niaYjtH0-`,
+  _ = `r9Wf9Jk0-PQ-`,
+  _ = `_5yy7oNmx6uo-`,
   _ = `tv7SmCaHL8c-`,
   _ = `QEvd6eyhjtk-`,
   _ = `D9ns95UQol0-`,
@@ -12953,6 +13175,7 @@ _();
 var _ = 100;
 function _(_) {
   let { userYearInReview: _ } = _,
+    _ = _(),
     _ = _.GetPlayTimeStats(),
     _ = _.total_stats,
     _ = _.game_summary,
@@ -13056,148 +13279,272 @@ function _(_) {
     }, [_, _]);
   if (_.length < 2) return null;
   let _ = _(_);
-  return (0, _.jsx)(_, {
+  return (0, _.jsxs)(_, {
     className: (0, _.default)(_, _.PlatformChartsCtn),
-    children: (0, _.jsxs)(`div`, {
-      className: (0, _.default)(_, _),
-      children: [
-        (0, _.jsx)(`div`, {
-          className: _,
-          children: _(`#YIR_Platform`),
+    bPauseAnimationsOffscreen: !0,
+    children: [
+      !!_.platform_aurora &&
+        (0, _.jsx)(_, {
+          rgData: _,
+          themeStyles: _,
         }),
-        (0, _.jsxs)(`div`, {
-          className: _,
-          children: [
-            (0, _.jsxs)(`div`, {
-              className: _,
-              children: [
-                (0, _.jsx)(`div`, {
-                  className: _,
-                  children: _.Localize(`#YIR_Platform_playtime`),
-                }),
-                (0, _.jsxs)(_, {
-                  responsive: !0,
-                  style: {
-                    width: `90%`,
-                    aspectRatio: 1,
-                  },
-                  children: [
-                    (0, _.jsx)(_, {
-                      data: _,
-                      dataKey: `value`,
-                      nameKey: `name`,
-                      _: `50%`,
-                      _: `50%`,
-                      innerRadius: `40%`,
-                      outerRadius: `80%`,
-                      fill: `#8884d8`,
-                      paddingAngle: 1,
-                      children: _.map((_, _) =>
-                        (0, _.jsx)(
-                          _,
-                          {
-                            fill: _[`pie_${_._}`],
-                          },
-                          `cell-${_}`,
-                        ),
-                      ),
-                    }),
-                    (0, _.jsx)(_, {
-                      content: (_) =>
-                        (0, _.jsx)(_, {
-                          active: _.active,
-                          payload: _.payload,
-                        }),
-                    }),
-                    (0, _.jsx)(_, {}),
-                  ],
-                }),
-              ],
-            }),
-            (0, _.jsxs)(`div`, {
-              className: _,
-              children: [
-                (0, _.jsx)(`div`, {
-                  className: _,
-                  children: _.Localize(`#YIR_Platform_games`),
-                }),
-                (0, _.jsxs)(_, {
-                  responsive: !0,
-                  style: {
-                    width: `90%`,
-                    aspectRatio: 1,
-                  },
-                  children: [
-                    (0, _.jsx)(_, {
-                      data: _,
-                      dataKey: `value`,
-                      nameKey: `name`,
-                      _: `50%`,
-                      _: `50%`,
-                      innerRadius: `40%`,
-                      outerRadius: `80%`,
-                      fill: `#82ca9d`,
-                      paddingAngle: 1,
-                      children: _.map((_, _) =>
-                        (0, _.jsx)(
-                          _,
-                          {
-                            fill: _[`pie_${_._}`],
-                          },
-                          `cell-${_}`,
-                        ),
-                      ),
-                    }),
-                    (0, _.jsx)(_, {
-                      content: (_) =>
-                        (0, _.jsx)(_, {
-                          active: _.active,
-                          payload: _.payload,
-                        }),
-                    }),
-                    (0, _.jsx)(_, {}),
-                  ],
-                }),
-              ],
-            }),
-          ],
-        }),
-        (_.bDeck || _.bSteamMachine || _.bVR) &&
+      (0, _.jsxs)(`div`, {
+        className: (0, _.default)(_, _),
+        children: [
           (0, _.jsx)(`div`, {
-            className: (0, _.default)(`jKX9urC1MxY-`, `_2fuIOljIHpg-`),
-            children: _(`#YIR_Platform_DiveIn`),
+            className: _,
+            children: _(`#YIR_Platform`),
           }),
-      ],
-    }),
+          (0, _.jsxs)(`div`, {
+            className: _,
+            children: [
+              (0, _.jsxs)(`div`, {
+                className: _,
+                children: [
+                  (0, _.jsx)(`div`, {
+                    className: _,
+                    children: _.Localize(`#YIR_Platform_playtime`),
+                  }),
+                  (0, _.jsx)(_, {
+                    rgData: _,
+                    fnRenderTooltip: _,
+                    children: (_, _, _) =>
+                      (0, _.jsxs)(_, {
+                        responsive: !0,
+                        style: {
+                          width: `100%`,
+                          aspectRatio: 1,
+                        },
+                        children: [
+                          (0, _.jsx)(_, {
+                            data: _,
+                            dataKey: `value`,
+                            nameKey: `name`,
+                            _: `50%`,
+                            _: `50%`,
+                            innerRadius: `40%`,
+                            outerRadius: `80%`,
+                            fill: `#8884d8`,
+                            paddingAngle: 1,
+                            onMouseEnter: _,
+                            onMouseLeave: _,
+                            isAnimationActive: _,
+                            children: _.map((_, _) =>
+                              (0, _.jsx)(
+                                _,
+                                {
+                                  fill: _[`pie_${_._}`],
+                                  style: _(_, _),
+                                },
+                                `cell-${_}`,
+                              ),
+                            ),
+                          }),
+                          (0, _.jsx)(_, {}),
+                        ],
+                      }),
+                  }),
+                ],
+              }),
+              (0, _.jsxs)(`div`, {
+                className: _,
+                children: [
+                  (0, _.jsx)(`div`, {
+                    className: _,
+                    children: _.Localize(`#YIR_Platform_games`),
+                  }),
+                  (0, _.jsx)(_, {
+                    rgData: _,
+                    fnRenderTooltip: _,
+                    children: (_, _, _) =>
+                      (0, _.jsxs)(_, {
+                        responsive: !0,
+                        style: {
+                          width: `100%`,
+                          aspectRatio: 1,
+                        },
+                        children: [
+                          (0, _.jsx)(_, {
+                            data: _,
+                            dataKey: `value`,
+                            nameKey: `name`,
+                            _: `50%`,
+                            _: `50%`,
+                            innerRadius: `40%`,
+                            outerRadius: `80%`,
+                            fill: `#82ca9d`,
+                            paddingAngle: 1,
+                            onMouseEnter: _,
+                            onMouseLeave: _,
+                            isAnimationActive: _,
+                            children: _.map((_, _) =>
+                              (0, _.jsx)(
+                                _,
+                                {
+                                  fill: _[`pie_${_._}`],
+                                  style: _(_, _),
+                                },
+                                `cell-${_}`,
+                              ),
+                            ),
+                          }),
+                          (0, _.jsx)(_, {}),
+                        ],
+                      }),
+                  }),
+                ],
+              }),
+            ],
+          }),
+          (_.bDeck || _.bSteamMachine || _.bVR) &&
+            (0, _.jsx)(`div`, {
+              className: (0, _.default)(`jKX9urC1MxY-`, `_2fuIOljIHpg-`),
+              children: _(`#YIR_Platform_DiveIn`),
+            }),
+        ],
+      }),
+    ],
+  });
+}
+function _(_, _) {
+  return {
+    opacity: _ === null || _ === _ ? 1 : 0.35,
+    transition: `opacity 0.15s ease`,
+  };
+}
+function _(_) {
+  return (0, _.jsxs)(_.Fragment, {
+    children: [_.name, `: `, _.Localize(`#YIR_Percent_Playtime`, _(_.value))],
   });
 }
 function _(_) {
-  let { active: _, payload: _ } = _;
-  if (_ && _ && _.length) {
-    let _ = _[0].value;
-    return (0, _.jsxs)(_, {
-      children: [_[0].name, `: `, _.Localize(`#YIR_Percent_Playtime`, _(_))],
-    });
-  }
-  return null;
+  return (0, _.jsx)(_.Fragment, {
+    children: _.Localize(
+      _.value === 1
+        ? `#YIR_Platform_gamesplays_tooltip`
+        : `#YIR_Platform_gamesplays_tooltip_Plural`,
+      _(_.value),
+      _.name,
+    ),
+  });
 }
 function _(_) {
-  let { active: _, payload: _ } = _;
-  if (_ && _ && _.length) {
-    let _ = _[0].value,
-      _ = _[0].name;
-    return (0, _.jsx)(_, {
-      children: _.Localize(
-        _ === 1
-          ? `#YIR_Platform_gamesplays_tooltip`
-          : `#YIR_Platform_gamesplays_tooltip_Plural`,
-        _(_),
-        _,
-      ),
-    });
-  }
-  return null;
+  let { rgData: _, fnRenderTooltip: _, children: _ } = _,
+    [_, _] = (0, _.useState)(null),
+    [_, _] = (0, _.useState)(`mouse`),
+    _ = (0, _.useRef)(null),
+    _ = (_) => {
+      let _ = _.current;
+      if (!_ || _.pointerType !== `mouse`) return;
+      _(`mouse`);
+      let _ = _.currentTarget.getBoundingClientRect(),
+        _ = _.clientX - _.left;
+      (_.style.setProperty(`--x`, `${_}px`),
+        _.style.setProperty(`--y`, `${_.clientY - _.top}px`),
+        _.classList.toggle(_, _ > _.width / 2));
+    },
+    _ = _ === null ? void 0 : _[_],
+    _ = _ === `touch` && !!_;
+  return (
+    (0, _.useEffect)(() => {
+      if (!_) return;
+      let _ = () => _(null);
+      return (
+        window.addEventListener(`scroll`, _, {
+          passive: !0,
+          once: !0,
+        }),
+        () => window.removeEventListener(`scroll`, _)
+      );
+    }, [_]),
+    (0, _.jsxs)(_, {
+      className: _,
+      bWrap: !0,
+      nCount: _.length,
+      nIndex: _ === null ? null : _(_, _.length),
+      onIndexChange: (_) => _(_(_, _.length)),
+      onGamepadFocus: () => {
+        (_(`gamepad`), _(0));
+      },
+      onGamepadBlur: () => _(null),
+      onPointerDown: (_) => _(_.pointerType === `mouse` ? `mouse` : `touch`),
+      onPointerMove: _,
+      onMouseLeave: () => _(null),
+      children: [
+        _(
+          (_, _) => _(_),
+          () => _(null),
+          _,
+        ),
+        (0, _.jsx)(`div`, {
+          ref: _,
+          className: (0, _.default)(_, _ !== `mouse` && `mWOJ906XyS0-`),
+          hidden: !_,
+          children:
+            _ &&
+            (0, _.jsx)(_, {
+              children: _(_),
+            }),
+        }),
+      ],
+    })
+  );
 }
+function _(_) {
+  let { rgData: _, themeStyles: _ } = _,
+    _ = _.reduce((_, _) => _ + _.value, 0),
+    _ = [..._].sort((_, _) => _.value - _.value);
+  return (0, _.jsx)(`div`, {
+    className: _,
+    "aria-hidden": !0,
+    children: _.map((_, _) => {
+      let _ = _[_ % _.length],
+        _ = _ > 0 ? _.value / _ : 0,
+        _ = {
+          "--color": _[`pie_${_._}`],
+          "--size": `${30 + 60 * Math.sqrt(_)}vw`,
+          "--left": `${_.left}%`,
+          "--top": `${_.top}%`,
+          animationDuration: `${24 + _ * 7}s`,
+          animationDelay: `${-_ * 5}s`,
+        };
+      return (0, _.jsx)(
+        `div`,
+        {
+          className: (0, _.default)(_, _[`AuroraDrift${_ % 3}`]),
+          style: _,
+        },
+        _._,
+      );
+    }),
+  });
+}
+var _ = [
+  {
+    left: 28,
+    top: 40,
+  },
+  {
+    left: 74,
+    top: 62,
+  },
+  {
+    left: 55,
+    top: 18,
+  },
+  {
+    left: 18,
+    top: 82,
+  },
+  {
+    left: 86,
+    top: 22,
+  },
+  {
+    left: 48,
+    top: 88,
+  },
+];
 function _(_) {
   let { userYearInReview: _ } = _;
   return (0, _.jsxs)(_.Fragment, {
@@ -13234,22 +13581,26 @@ function _(_) {
         );
     }),
     [_, _] = _.useState(!1),
+    _ = _(),
     _ = _.useCallback((_) => {
       _ && _(!0);
     }, []),
     _ = (0, _.jsx)(_, {
       endValue: _,
-      duration: 2e3,
+      duration: _ ? 2e3 : 0,
       startAnimation: _,
     }),
     _ = (0, _.jsx)(_, {
       endValue: _,
-      duration: 2e3,
+      duration: _ ? 2e3 : 0,
       startAnimation: _,
     }),
     _ = (0, _.useRef)(null);
   return (
     _(_),
+    (0, _.useEffect)(() => {
+      _ ? _.current?.play().catch(() => {}) : _.current?.pause();
+    }, [_]),
     (0, _.jsxs)(`div`, {
       className: (0, _.default)(_, _.PlatformContentsCtn, _),
       ref: _,
@@ -13317,7 +13668,7 @@ function _(_) {
               playsInline: !0,
               loop: !0,
               muted: !0,
-              autoPlay: !0,
+              autoPlay: _,
               controls: !1,
               ref: _,
               children: [
@@ -13366,17 +13717,18 @@ function _(_) {
         );
     }),
     [_, _] = _.useState(!1),
+    _ = _(),
     _ = _.useCallback((_) => {
       _ && _(!0);
     }, []),
     _ = (0, _.jsx)(_, {
       endValue: _,
-      duration: 2e3,
+      duration: _ ? 2e3 : 0,
       startAnimation: _,
     }),
     _ = (0, _.jsx)(_, {
       endValue: _,
-      duration: 2e3,
+      duration: _ ? 2e3 : 0,
       startAnimation: _,
     });
   return (0, _.jsxs)(`div`, {
@@ -13435,13 +13787,37 @@ function _(_) {
           }),
         ],
       }),
-      (0, _.jsx)(`img`, {
+      (0, _.jsxs)(`div`, {
         className: _,
-        src: _(`SteamMachineDevice.png?v=2`),
-        alt: ``,
+        children: [
+          (0, _.jsx)(`img`, {
+            src: _(`SteamMachineDevice.png?v=2`),
+            alt: ``,
+          }),
+          (0, _.jsxs)(`div`, {
+            className: _,
+            children: [
+              (0, _.jsx)(`div`, {
+                className: _,
+                children: (0, _.jsx)(`div`, {
+                  className: _,
+                }),
+              }),
+              (0, _.jsx)(`div`, {
+                className: _,
+                children: (0, _.jsx)(`div`, {
+                  className: _,
+                  children: (0, _.jsx)(`div`, {
+                    className: _,
+                  }),
+                }),
+              }),
+            ],
+          }),
+        ],
       }),
       (0, _.jsx)(`img`, {
-        className: _,
+        className: (0, _.default)(_, _),
         src: _(`SteamMachineBackground.png?v=2`),
         alt: ``,
       }),
@@ -13466,7 +13842,7 @@ function _(_) {
     _ = _.GetYear(),
     _ = _(),
     _ = _.GetPlayTimeStats().total_stats,
-    _ = _.controller_playtime_percentagex100 + _.deck_playtime_percentagex100,
+    _ = _.controller_playtime_percentagex100,
     _ = !1;
   _ > 7e3 && (_ = !0);
   let _ = _(_);
@@ -13484,6 +13860,7 @@ function _(_) {
       !!_.bSteamMachine &&
         (0, _.jsx)(_, {
           className: (0, _.default)(_.Section, _.SteamMachine),
+          bPauseAnimationsOffscreen: !0,
           children: (0, _.jsx)(_, {
             userYearInReview: _,
           }),
@@ -13609,6 +13986,7 @@ function _(_) {
     _ = _(),
     _ = _(),
     _ = _(),
+    _ = _(),
     [_, _] = _.useState(!1),
     _ = _.useCallback((_) => {
       _ && _(!0);
@@ -13627,121 +14005,143 @@ function _(_) {
       : _.streak_games.sort((_, _) => _.appid - _.appid),
     _ = _.map((_) => _.appid),
     _ = _.streak_games.length,
-    _ = _.longest_consecutive_days ?? 0;
-  return (0, _.jsxs)(`div`, {
-    className: (0, _.default)(_, _, _, _.Section),
-    children: [
-      (0, _.jsx)(`div`, {
-        className: (0, _.default)(_, _.LongestStreakBgImage),
-      }),
-      (0, _.jsxs)(`div`, {
-        className: _,
-        children: [
-          (0, _.jsxs)(`div`, {
-            className: _,
-            children: [
-              (0, _.jsx)(_, {
-                className: _,
-                onVisibilityChange: _,
-                children: _(
-                  `#YIR_Longest_Streak_Title`,
-                  (0, _.jsx)(_, {
-                    className: _,
-                    endValue: _,
-                    duration: 2e3,
-                    startAnimation: _,
-                  }),
-                ),
-              }),
-              (0, _.jsxs)(_, {
-                className: _,
-                children: [
-                  (0, _.jsx)(`div`, {
-                    className: _,
-                  }),
-                  (0, _.jsx)(`div`, {
-                    className: (0, _.default)(_, _.StreakSizeFullBar),
-                  }),
-                  (0, _.jsx)(`div`, {
-                    className: (0, _.default)({
-                      [_]: !0,
-                      [_]: _ < 40,
+    _ = _.longest_consecutive_days ?? 0,
+    _ = _ === 1 ? _.streak_games[0] : void 0,
+    _ = _ ? _.GetGameSummaryForApp(_.appid) : void 0,
+    _ = _(_),
+    { item: _ } = _(_ == null ? _?.appid : _?.parent_appid),
+    _ = _?.info.visible ? _.info.name : void 0;
+  _ && _ == 1
+    ? (_ = _.Localize(
+        `#YIR_Longest_Streak_Game_ChildType`,
+        _,
+        _.Localize(`#YIR_Played_Demo`),
+      ))
+    : _ &&
+      _ == 12 &&
+      (_ = _.Localize(
+        `#YIR_Longest_Streak_Game_ChildType`,
+        _,
+        _.Localize(`#YIR_Played_PlayTest`),
+      ));
+  let _;
+  return (
+    (_ =
+      _ > 1
+        ? _(`#YIR_Longest_Streak_Games`, _(_))
+        : _
+          ? _(`#YIR_Longest_Streak_Games_Singular_Name`, _)
+          : _(`#YIR_Longest_Streak_Games_Singular`)),
+    (0, _.jsxs)(`div`, {
+      className: (0, _.default)(_, _, _, _.Section),
+      children: [
+        (0, _.jsx)(`div`, {
+          className: (0, _.default)(_, _.LongestStreakBgImage),
+        }),
+        (0, _.jsxs)(`div`, {
+          className: _,
+          children: [
+            (0, _.jsxs)(`div`, {
+              className: _,
+              children: [
+                (0, _.jsx)(_, {
+                  className: _,
+                  onVisibilityChange: _,
+                  children: _(
+                    `#YIR_Longest_Streak_Title`,
+                    (0, _.jsx)(_, {
+                      className: _,
+                      endValue: _,
+                      duration: _ ? 2e3 : 0,
+                      startAnimation: _,
                     }),
-                    children: (0, _.jsx)(_, {
-                      nDays: _ - 1,
+                  ),
+                }),
+                (0, _.jsxs)(_, {
+                  className: _,
+                  children: [
+                    (0, _.jsx)(`div`, {
+                      className: _,
                     }),
-                  }),
-                  (0, _.jsx)(`div`, {
-                    className: _,
-                  }),
-                ],
-              }),
-              (0, _.jsxs)(_, {
-                className: _,
-                children: [
-                  (0, _.jsx)(`div`, {
-                    className: void 0,
-                    children: _(_.rtime_start ?? 0),
-                  }),
-                  (0, _.jsx)(`div`, {
-                    className: void 0,
-                    children: _((_.rtime_start ?? 0) + _ * 24 * 60 * 60),
-                  }),
-                ],
-              }),
-            ],
-          }),
-          (0, _.jsxs)(_, {
-            onVisibilityChange: _,
-            className: (0, _.default)(_, _),
-            children: [
-              (0, _.jsx)(`div`, {
-                className: (0, _.default)(_, _ && `JoDLfdcjJPY-`),
-                children: _(
-                  _ > 1
-                    ? `#YIR_Longest_Streak_Games`
-                    : `#YIR_Longest_Streak_Games_Singular`,
-                  _(_),
-                ),
-              }),
-              (0, _.jsx)(`div`, {
-                className: (0, _.default)(_),
-                children: (0, _.jsx)(_, {
-                  "flow-children": `grid`,
-                  className: (0, _.default)(_, _, _ && `c42w8bI3Dx0-`),
-                  children: _.map((_, _) => {
-                    let _ = _.GetGameSummaryForApp(_.appid);
-                    return (0, _.jsx)(
-                      _,
-                      {
-                        appid: _.appid,
-                        index: _,
-                        loading: `lazy`,
-                        rgAppIDs: _,
-                        nParentAppID: _?.parent_appid,
-                        eChildType: _(_),
-                      },
-                      `longest_` + _.appid,
-                    );
+                    (0, _.jsx)(`div`, {
+                      className: (0, _.default)(_, _.StreakSizeFullBar),
+                    }),
+                    (0, _.jsx)(`div`, {
+                      className: (0, _.default)({
+                        [_]: !0,
+                        [_]: _ < 40,
+                      }),
+                      children: (0, _.jsx)(_, {
+                        nDays: _ - 1,
+                      }),
+                    }),
+                    (0, _.jsx)(`div`, {
+                      className: _,
+                    }),
+                  ],
+                }),
+                (0, _.jsxs)(_, {
+                  className: _,
+                  children: [
+                    (0, _.jsx)(`div`, {
+                      className: void 0,
+                      children: _(_.rtime_start ?? 0),
+                    }),
+                    (0, _.jsx)(`div`, {
+                      className: void 0,
+                      children: _((_.rtime_start ?? 0) + _ * 24 * 60 * 60),
+                    }),
+                  ],
+                }),
+              ],
+            }),
+            (0, _.jsxs)(_, {
+              onVisibilityChange: _,
+              className: (0, _.default)(_, _),
+              children: [
+                (0, _.jsx)(`div`, {
+                  className: (0, _.default)(_, _ && `JoDLfdcjJPY-`),
+                  children: _,
+                }),
+                (0, _.jsx)(`div`, {
+                  className: (0, _.default)(_),
+                  children: (0, _.jsx)(_, {
+                    "flow-children": `grid`,
+                    className: (0, _.default)(_, _, _ && `c42w8bI3Dx0-`),
+                    children: _.map((_, _) => {
+                      let _ = _.GetGameSummaryForApp(_.appid);
+                      return (0, _.jsx)(
+                        _,
+                        {
+                          appid: _.appid,
+                          index: _,
+                          loading: `lazy`,
+                          rgAppIDs: _,
+                          nParentAppID: _?.parent_appid,
+                          eChildType: _(_),
+                        },
+                        `longest_` + _.appid,
+                      );
+                    }),
                   }),
                 }),
-              }),
-            ],
-          }),
-          _ &&
-            (0, _.jsx)(`div`, {
-              className: `z4JPVbkRELk-`,
-              children: (0, _.jsx)(`button`, {
-                type: `button`,
-                className: `dUBouRPf5BM-`,
-                onClick: () => _(!0),
-                children: _.Localize(`#YIR_ShowMore`),
-              }),
+              ],
             }),
-        ],
-      }),
-    ],
-  });
+            _ &&
+              (0, _.jsx)(`div`, {
+                className: `z4JPVbkRELk-`,
+                children: (0, _.jsx)(_, {
+                  type: `button`,
+                  className: `dUBouRPf5BM-`,
+                  onClick: () => _(!0),
+                  children: _.Localize(`#YIR_ShowMore`),
+                }),
+              }),
+          ],
+        }),
+      ],
+    })
+  );
 }
 function _(_) {
   if (_?.demo) return 1;
@@ -13802,236 +14202,17 @@ function _(_) {
         ],
       });
 }
-var _ = _({
-    ActiveHint: () => _,
-    Appear: () => _,
-    Arrow: () => _,
-    ArrowDisabled: () => _,
-    BadgeBarFiller: () => _,
-    BadgeBoxIntro: () => _,
-    CarouselCtn: () => _,
-    CarouselHint: () => _,
-    CarouselHintCtn: () => _,
-    CenterImage: () => _,
-    CenterImg: () => _,
-    CloseIcon: () => _,
-    Disabled: () => _,
-    DropDownSizer: () => _,
-    DropdownButton: () => _,
-    DropdownOption: () => _,
-    ElementFadeIn: () => _,
-    Error: () => _,
-    _: () => _,
-    FeedBtn: () => _,
-    FooterCtn: () => _,
-    FormatHint: () => _,
-    ImageArrowCtn: () => _,
-    ImagesCtn: () => _,
-    ImgAndPreviewCtn: () => _,
-    InteractButton: () => _,
-    InteractButtonIcon: () => _,
-    InteractButtonText: () => _,
-    LangaugeDropdown: () => _,
-    LanguageLabel: () => _,
-    Left: () => _,
-    LeftPeak: () => _,
-    LoadingCtn: () => _,
-    MobileCtn: () => _,
-    PeakImg: () => _,
-    Peek: () => _,
-    PreviewAndIconCtn: () => _,
-    PreviewClickCtn: () => _,
-    PreviewImageCtn: () => _,
-    PreviewImage_1080x1080: () => _,
-    PreviewImage_1080x1920: () => _,
-    PreviewImage_1200x628: () => _,
-    PreviewMask: () => _,
-    PrivacyWarning: () => _,
-    _: () => _,
-    Right: () => _,
-    RightPeak: () => _,
-    SeeRewindButton: () => _,
-    ShareArea: () => _,
-    ShareButton: () => _,
-    ShareColumns: () => _,
-    ShareCtn: () => _,
-    ShareHeader: () => _,
-    ShareIcon: () => _,
-    ShareLanguagePicker: () => _,
-    ShareLinkButton: () => _,
-    ShareLinkIcon: () => _,
-    ShareLinkText: () => _,
-    ShareModal: () => _,
-    ShareModalDialogCtn: () => _,
-    ShareOptions: () => _,
-    ShareShortUrl: () => _,
-    ShareText: () => _,
-    ShareTitle: () => _,
-    ShareTypeTitle: () => _,
-    ShareURLCtn: () => _,
-    ShareURLTitle: () => _,
-    ShowcaseInfo: () => _,
-    SocialButtons: () => _,
-    SteamButtons: () => _,
-    _: () => _,
-    TooltipCtn: () => _,
-    VisBorder: () => _,
-    Visible: () => _,
-    YIRShareCtn: () => _,
-    default: () => _,
-  }),
-  _ = `GQ15KBYq0dM-`,
-  _ = `aXiQBfYGO9I-`,
-  _ = `QsTph6fo6tE-`,
-  _ = `MqMesN--4dY-`,
-  _ = `mPg8ksPIypA-`,
-  _ = `ql9xSqCdaH0-`,
+var _ = `ql9xSqCdaH0-`,
+  _ = `_4VGlfPCdHxg-`,
   _ = `j8A4NpxJ0t0-`,
   _ = `wzkr-U2Espw-`,
-  _ = `smzKi1RTbdQ-`,
-  _ = `PmXhnAChGR0-`,
+  _ = `_3K3tDOC4GJc-`,
   _ = `F8tObD0Db8k-`,
   _ = `_74rjTvdFGHA-`,
-  _ = `_3K3tDOC4GJc-`,
-  _ = `r3ltIfNjuPk-`,
   _ = `PzQjhUmqibw-`,
-  _ = `n1Fb28gGkQA-`,
   _ = `IvgYPzwuDSc-`,
   _ = `_2-Cr-SQJps0-`,
   _ = `CnI2waDfQ34-`,
-  _ = `YKCweqawRAg-`,
-  _ = `WoxdMMqJPdU-`,
-  _ = `xH2JulcKe14-`,
-  _ = `UDsOCbvSZIU-`,
-  _ = `Gr4dorQ7W5c-`,
-  _ = `ANCmTxdRftQ-`,
-  _ = `p0yOORO-3xk-`,
-  _ = `v3ht7HUJu3M-`,
-  _ = `DIelFHIZzhU-`,
-  _ = `_7cpnCIhhrPY-`,
-  _ = `_1sB-7CAJZ8k-`,
-  _ = `xPVASClAx0k-`,
-  _ = `MUHNnGqkOqY-`,
-  _ = `vBdHL5mBGrg-`,
-  _ = `Zhn0fcf8K0A-`,
-  _ = `e1abu676--0-`,
-  _ = `H-DDc-hfx8I-`,
-  _ = `YH-nSsaJzMU-`,
-  _ = `pOiTs551keM-`,
-  _ = `IwfOPZqUlI0-`,
-  _ = `J3x0rrHLezU-`,
-  _ = `fmGqpqE4kNI-`,
-  _ = `boHwEaOCYyc-`,
-  _ = `IyLe07FQrvw-`,
-  _ = `XJ0X2gf4Bj8-`,
-  _ = `G3q0v1ojD1Y-`,
-  _ = `qfIY3K5wcM0-`,
-  _ = `_7c1acrIAHH4-`,
-  _ = `wNE8ANE5TsM-`,
-  _ = `cHPBGtpOoh8-`,
-  _ = `W6T4-MeSpIc-`,
-  _ = `hbAE9JcKwtk-`,
-  _ = `OOKPlPQEH-w-`,
-  _ = `a5nzDP5fAS8-`,
-  _ = `OKLgRZL9G-8-`,
-  _ = `YZ3SbPJqfpo-`,
-  _ = `mhqjR9vpV54-`,
-  _ = `vYxszMZbMu8-`,
-  _ = `gCfLNYFfCkY-`,
-  _ = `Fszxyt7mMys-`,
-  _ = `LFvgTxoh4cM-`,
-  _ = `O8FfPGGUfsk-`,
-  _ = `DT0tk4O37yI-`,
-  _ = `ICd7j4gYWCY-`,
-  _ = `h96vh8Y0dDU-`,
-  _ = `_0XH6IlZcmBQ-`,
-  _ = `CJhunxWUcHo-`,
-  _ = `Vpkqj7M1WBw-`,
-  _ = `_7V5HmtHlzMQ-`,
-  _ = `RsGMBAZHmro-`,
-  _ = `uc6rSxuiYYU-`,
-  _ = `_6S7z8D0l51A-`,
-  _ = `W42-VaMVayE-`,
-  _ = `-Lm3gVp9t28-`,
-  _ = `Bp9o640kQcU-`,
-  _ = `F-nVb84xjt4-`,
-  _ = {
-    ShareOptions: _,
-    ShareTitle: _,
-    ShareColumns: _,
-    ShowcaseInfo: _,
-    ShareCtn: _,
-    YIRShareCtn: _,
-    ShareButton: _,
-    PrivacyWarning: _,
-    ShareTypeTitle: _,
-    ShareArea: _,
-    SeeRewindButton: _,
-    Visible: _,
-    DropDownSizer: _,
-    ShareHeader: _,
-    DropdownButton: _,
-    Error: `n1Fb28gGkQA-`,
-    DropdownOption: _,
-    ShareText: _,
-    ShareIcon: _,
-    ShareModalDialogCtn: _,
-    ShareModal: _,
-    ShareLanguagePicker: _,
-    LanguageLabel: _,
-    LangaugeDropdown: _,
-    CarouselCtn: _,
-    LoadingCtn: _,
-    PreviewImageCtn: _,
-    PreviewClickCtn: _,
-    PreviewAndIconCtn: _,
-    CloseIcon: _,
-    PreviewImage_1080x1080: _,
-    PreviewImage_1080x1920: _,
-    PreviewImage_1200x628: _,
-    ImageArrowCtn: _,
-    Arrow: _,
-    Left: _,
-    Right: _,
-    ArrowDisabled: _,
-    ImagesCtn: _,
-    CenterImage: _,
-    ImgAndPreviewCtn: _,
-    PreviewMask: _,
-    Peek: _,
-    RightPeak: _,
-    LeftPeak: _,
-    CenterImg: _,
-    PeakImg: _,
-    InteractButton: _,
-    InteractButtonIcon: _,
-    InteractButtonText: _,
-    CarouselHintCtn: _,
-    CarouselHint: _,
-    ActiveHint: _,
-    FormatHint: _,
-    FooterCtn: _,
-    TooltipCtn: _,
-    ShareURLCtn: _,
-    ShareLinkButton: _,
-    ShareShortUrl: _,
-    ShareURLTitle: _,
-    SteamButtons: _,
-    SocialButtons: _,
-    FeedBtn: _,
-    _: _,
-    _: _,
-    _: _,
-    Disabled: _,
-    VisBorder: _,
-    MobileCtn: _,
-    ShareLinkIcon: _,
-    ShareLinkText: _,
-    ElementFadeIn: _,
-    BadgeBoxIntro: _,
-    BadgeBarFiller: _,
-    Appear: _,
-  },
   _ = `0123456789abcdef`,
   _ = `bcdfghjkmnpqrtvw`;
 function _(_, _, _) {
@@ -14043,10 +14224,468 @@ function _(_, _, _) {
 function _(_) {
   return _ ? _(new _(_).GetAccountID().toString(16), _, _) : ``;
 }
+var _ = `_4l4anUhp9Yk-`,
+  _ = `usmhQgb8mT8-`,
+  _ = `QHlcNutGAY8-`,
+  _ = `NBE1u5ejot0-`,
+  _ = `d8A-ufOpK8U-`,
+  _ = `Gj-rYsdvndw-`;
+function _(_, _) {
+  let _ = _(_, _),
+    { mutateAsync: _ } = _(_, _),
+    [_, _] = (0, _.useState)(``);
+  return {
+    privacyState: _,
+    bCanShare: _ === 3 || _ === 2,
+    fnSetPrivacyState: async (_) => {
+      if (_ === _) return;
+      _(``);
+      let { eResult: _ } = await _(_);
+      _ != 1 && _(_(_));
+    },
+    strError: _,
+  };
+}
+var _ = [
+  {
+    eState: 1,
+    strToken: `#YIR_ShareVisbility_Private`,
+  },
+  {
+    eState: 2,
+    strToken: `#YIR_ShareVisbility_FriendsOnly`,
+  },
+  {
+    eState: 3,
+    strToken: `#YIR_ShareVisbility_Public`,
+  },
+];
+function _(_) {
+  switch (_) {
+    case 10:
+      return `Servers are busy, please try again later`;
+    default:
+      return ``;
+  }
+}
+function _(_) {
+  return `y${_ % 100}`;
+}
+function _(_) {
+  Reflect.get(window, `ReactNativeWebView`)?.postMessage?.(JSON.stringify(_));
+}
+function _(_) {
+  let { steamid: _, nYear: _, onClose: _ } = _,
+    [_, _] = (0, _.useState)(() => _(_.LANGUAGE)),
+    [_, _] = (0, _.useState)(null),
+    _ = _(_),
+    { isLoading: _, data: _ } = _(_, _, _),
+    _ = _(_, _),
+    _ = (0, _.useMemo)(() => {
+      let _ = new URL(`https://s.team/${_(_)}/${_(_)}`);
+      return (_.searchParams.set(`l`, _), _.href);
+    }, [_, _, _]),
+    _ = (0, _.useMemo)(() => _?.map((_) => _.name ?? ``) ?? [], [_]),
+    _ = _?.find((_) => _.name === _) ?? _?.[0],
+    _ = _ ? `${_.BASE_URL_SHARED_CDN}social_sharing/${_.url_path}` : void 0,
+    _ = () => {
+      (_(),
+        _(
+          (0, _.jsx)(_, {
+            eventLink: _,
+          }),
+          window,
+          {
+            strTitle: _.Localize(`#YIR_ShareModal_ShareOnFriendsActivity`),
+          },
+        ));
+    },
+    _ = (_) => {
+      if (!_.length || !_) return;
+      let _ = _.indexOf(_.name ?? ``);
+      _(_[(_ + _ + _.length) % _.length]);
+    };
+  return (0, _.jsx)(_, {
+    onClose: _,
+    navID: `YIRShareModal`,
+    strTitle: _.Localize(`#YIR_ShareModal_Title`),
+    className: _,
+    children: (0, _.jsxs)(_, {
+      className: _,
+      navProps: {
+        onButtonDown: ({ detail: { button: _ } }) => {
+          _ === _.BUMPER_LEFT ? _(-1) : _ === _.BUMPER_RIGHT && _(1);
+        },
+      },
+      children: [
+        (0, _.jsxs)(_, {
+          direction: `column`,
+          gap: `3`,
+          className: _,
+          children: [
+            (0, _.jsxs)(_, {
+              className: _,
+              align: `center`,
+              justify: `center`,
+              children: [
+                _ && (0, _.jsx)(_, {}),
+                !_ &&
+                  !_ &&
+                  (0, _.jsx)(_, {
+                    align: `center`,
+                    contrast: `description`,
+                    children: _.Localize(
+                      `#YIR_ShareModal_FailedToGenerateImages`,
+                    ),
+                  }),
+                !_ &&
+                  _ &&
+                  (0, _.jsx)(
+                    `img`,
+                    {
+                      className: `bNxNyhTNU4I-`,
+                      src: _,
+                      alt: _(_?.name),
+                    },
+                    _,
+                  ),
+                _.length > 1 &&
+                  (0, _.jsxs)(_.Fragment, {
+                    children: [
+                      (0, _.jsx)(`div`, {
+                        className: (0, _.default)(
+                          `j2-nyWninRI-`,
+                          `HnQ8wx65uNM-`,
+                        ),
+                        children: (0, _.jsx)(_, {
+                          color: `dull`,
+                          focusable: !1,
+                          title: _.Localize(`#YIR_ShareModal_PrevFormat`),
+                          onClick: () => _(-1),
+                          children: (0, _.jsx)(_, {
+                            direction: `left`,
+                          }),
+                        }),
+                      }),
+                      (0, _.jsx)(`div`, {
+                        className: (0, _.default)(
+                          `j2-nyWninRI-`,
+                          `LXlI8Qhz-5k-`,
+                        ),
+                        children: (0, _.jsx)(_, {
+                          color: `dull`,
+                          focusable: !1,
+                          title: _.Localize(`#YIR_ShareModal_NextFormat`),
+                          onClick: () => _(1),
+                          children: (0, _.jsx)(_, {
+                            direction: `right`,
+                          }),
+                        }),
+                      }),
+                    ],
+                  }),
+              ],
+            }),
+            _.length > 1 &&
+              (0, _.jsx)(_, {
+                justify: `center`,
+                children: (0, _.jsx)(_, {
+                  options: _,
+                  value: _?.name ?? null,
+                  onValueChange: _,
+                  getOptionLabel: _,
+                }),
+              }),
+            _ &&
+              (0, _.jsx)(`div`, {
+                className: `IOvJyQCy1vA-`,
+                children: _.map((_) =>
+                  (0, _.jsx)(
+                    _,
+                    {
+                      _: `div`,
+                      size: `1`,
+                      align: `center`,
+                      contrast: `description`,
+                      className: _ === _.name ? void 0 : `qc-9rz4oRx0-`,
+                      "aria-hidden": _ !== _.name,
+                      children: _(_),
+                    },
+                    _,
+                  ),
+                ),
+              }),
+          ],
+        }),
+        (0, _.jsxs)(_, {
+          direction: `column`,
+          gap: `5`,
+          className: _,
+          children: [
+            (0, _.jsx)(_, {
+              privacy: _,
+            }),
+            (0, _.jsx)(_, {
+              shareUrl: _,
+              bCanShare: _.bCanShare,
+            }),
+            (0, _.jsxs)(_, {
+              direction: `column`,
+              gap: `2`,
+              children: [
+                (0, _.jsx)(_, {
+                  shareUrl: _,
+                  bCanShare: _.bCanShare,
+                }),
+                (0, _.jsx)(_, {
+                  width: `100%`,
+                  color: `dull`,
+                  disabled: !_.bCanShare,
+                  onClick: _,
+                  children: _.Localize(
+                    `#YIR_ShareModal_ShareOnFriendsActivity`,
+                  ),
+                }),
+                (0, _.jsx)(_, {
+                  width: `100%`,
+                  color: `dull`,
+                  disabled: !_.bCanShare,
+                  href: `${_.COMMUNITY_BASE_URL}profiles/${_.steamid}/edit/showcases`,
+                  children: _.Localize(`#YIR_ShareModal_AddShowcase`),
+                }),
+              ],
+            }),
+          ],
+        }),
+        (0, _.jsxs)(_, {
+          gap: `2`,
+          justify: `end`,
+          className: _,
+          children: [
+            (0, _.jsx)(_, {
+              eLanguage: _,
+              onChange: _,
+            }),
+            _ &&
+              (0, _.jsx)(_, {
+                strImageURL: _,
+                shareUrl: _,
+              }),
+          ],
+        }),
+      ],
+    }),
+  });
+}
+function _(_) {
+  let _ = `#YIR_ShareModal_Format_${_}`;
+  return _.HasKey(_) ? _.Localize(_) : _;
+}
+function _(_) {
+  return _ ? _.Localize(`#YIR_ShareModal_ImageCaption_${_}`) : ``;
+}
+function _(_) {
+  let { eLanguage: _, onChange: _ } = _,
+    _ = (0, _.useMemo)(
+      () =>
+        _.GetLanguageListForRealms([_.k_ESteamRealmGlobal])
+          .filter((_) => _ !== 25)
+          .sort((_, _) => _(_).localeCompare(_(_))),
+      [],
+    );
+  return (0, _.jsx)(_, {
+    options: _,
+    selectedValue: _,
+    onSelectionChange: _,
+    getOptionLabel: _,
+    "aria-label": _.Localize(`#YIR_ShareModal_LanguagePicker`),
+  });
+}
+function _(_) {
+  return _.Localize(`#Language_${_(_)}`);
+}
+function _(_) {
+  let { strImageURL: _, shareUrl: _ } = _;
+  return _.IN_MOBILE_WEBVIEW
+    ? (0, _.jsx)(_, {
+        onClick: () =>
+          _({
+            event_name: `shareimage`,
+            link: _,
+            url: _,
+            subject: _.Localize(`#YIR_ShareModal_MobileSubject`),
+            message: _,
+            title: _.Localize(`#YIR_ShareModal_MobileMessage`),
+          }),
+        children: _.Localize(`#YIR_ShareModal_ShareImage`),
+      })
+    : _.IN_CLIENT
+      ? null
+      : (0, _.jsx)(_, {
+          onClick: async () => {
+            let _ = await (await fetch(_)).blob(),
+              _ = URL.createObjectURL(_),
+              _ = document.createElement(`a`);
+            ((_.href = _),
+              (_.download = ``),
+              _.click(),
+              URL.revokeObjectURL(_));
+          },
+          children: _.Localize(`#YIR_ShareModal_SaveImage`),
+        });
+}
+function _(_) {
+  let { options: _, value: _, onValueChange: _, getOptionLabel: _ } = _,
+    _ = _ === null ? -1 : _.indexOf(_),
+    _ = (_) => {
+      let _ = _ + _;
+      return _ < 0 || _ < 0 || _ >= _.length ? !1 : (_(_[_]), !0);
+    };
+  return (0, _.jsx)(_, {
+    navProps: {
+      focusable: !0,
+      onMoveLeft: () => _(-1),
+      onMoveRight: () => _(1),
+    },
+    children: (0, _.jsx)(_, {
+      options: _,
+      value: _,
+      onValueChange: _,
+      getOptionLabel: _,
+      radius: `sm`,
+    }),
+  });
+}
+function _(_) {
+  let {
+      privacyState: _,
+      bCanShare: _,
+      fnSetPrivacyState: _,
+      strError: _,
+    } = _.privacy,
+    _ = _.map(({ eState: _ }) => String(_)),
+    _ = String(_);
+  return (0, _.jsxs)(_, {
+    direction: `column`,
+    gap: `2`,
+    children: [
+      (0, _.jsx)(_, {
+        _: `div`,
+        weight: `medium`,
+        contrast: `title`,
+        children: _.Localize(`#YIR_ShareVisbility`),
+      }),
+      (0, _.jsx)(_, {
+        options: _,
+        value: _.includes(_) ? _ : null,
+        onValueChange: (_) => _(Number(_)),
+        getOptionLabel: (_) => _.Localize(_[_.indexOf(_)].strToken),
+      }),
+      !_ &&
+        (0, _.jsx)(_, {
+          _: `div`,
+          size: `1`,
+          contrast: `description`,
+          children: _.Localize(`#YIR_ShareModal_DisabledShareTtp`),
+        }),
+      _ &&
+        (0, _.jsx)(_, {
+          _: `div`,
+          size: `1`,
+          color: `text-error`,
+          children: _,
+        }),
+    ],
+  });
+}
+function _(_) {
+  let { shareUrl: _, bCanShare: _ } = _,
+    [_, _] = (0, _.useState)(!1);
+  return (
+    (0, _.useEffect)(() => {
+      if (!_) return;
+      let _ = setTimeout(() => _(!1), 2e3);
+      return () => clearTimeout(_);
+    }, [_]),
+    (0, _.jsxs)(_, {
+      direction: `column`,
+      gap: `2`,
+      children: [
+        (0, _.jsx)(_, {
+          _: `div`,
+          weight: `medium`,
+          contrast: `title`,
+          children: _.Localize(`#YIR_ShareModal_YourLink`),
+        }),
+        (0, _.jsxs)(_, {
+          gap: `2`,
+          align: `center`,
+          children: [
+            (0, _.jsx)(_, {
+              flexGrow: `1`,
+              minWidth: `0`,
+              children: (0, _.jsx)(_, {
+                value: _,
+                onTextChange: () => {},
+                readOnly: !0,
+                disabled: !_,
+                onFocus: (_) => _.target.select(),
+                "aria-label": _.Localize(`#YIR_ShareModal_YourLink`),
+              }),
+            }),
+            (0, _.jsx)(_, {
+              minWidth: `8.5em`,
+              disabled: !_,
+              onClick: () => {
+                (navigator.clipboard.writeText(_), _(!0));
+              },
+              children: _.Localize(
+                _
+                  ? `#YIR_ShareModal_CopyLink_Success`
+                  : `#YIR_ShareModal_CopyLink`,
+              ),
+            }),
+          ],
+        }),
+      ],
+    })
+  );
+}
+function _(_) {
+  let { shareUrl: _, bCanShare: _ } = _;
+  return !_.IN_MOBILE_WEBVIEW &&
+    (_.IN_CLIENT || typeof navigator > `u` || !navigator.share)
+    ? null
+    : (0, _.jsx)(_, {
+        width: `100%`,
+        color: `dull`,
+        disabled: !_,
+        onClick: () => {
+          let _ = _.Localize(`#YIR_ShareModal_MobileMessage`);
+          _.IN_MOBILE_WEBVIEW
+            ? _({
+                event_name: `share`,
+                link: _,
+                url: _,
+                subject: _.Localize(`#YIR_ShareModal_MobileSubject`),
+                message: _,
+                title: _,
+              })
+            : navigator
+                .share({
+                  title: _,
+                  url: _,
+                })
+                .catch(() => {});
+        },
+        children: _.Localize(`#YIR_ShareModal_ShareLink`),
+      });
+}
 function _(_) {
   let { steamid: _, nYear: _ } = _,
     _ = _(),
-    _ = _();
+    _ = _(),
+    [_, _] = (0, _.useState)(!1);
   return _.logged_in
     ? !_ && _.logged_in
       ? (0, _.jsx)(_, {
@@ -14063,18 +14702,7 @@ function _(_) {
             }),
             (0, _.jsxs)(_, {
               className: _,
-              onActivate: () => {
-                _(
-                  (0, _.jsx)(_, {
-                    steamid: _,
-                    nYear: _,
-                  }),
-                  window,
-                  {
-                    strTitle: _.Localize(`#Button_Share`),
-                  },
-                );
-              },
+              onActivate: () => _(!0),
               children: [
                 (0, _.jsx)(_, {
                   className: (0, _.default)(_),
@@ -14085,32 +14713,32 @@ function _(_) {
                 }),
               ],
             }),
+            _ &&
+              _.createPortal(
+                (0, _.jsx)(_, {
+                  steamid: _,
+                  nYear: _,
+                  onClose: () => _(!1),
+                }),
+                document.body,
+              ),
           ],
         })
     : null;
 }
 function _(_) {
   let { steamid: _, nYear: _ } = _,
-    [_, _] = (0, _.useState)(``),
-    _ = _(_, _),
-    { mutateAsync: _ } = _(_, _),
-    _ = (0, _.useMemo)(() => _ === 3 || _ === 2, [_]),
-    _ = [
-      {
-        data: 1,
-        label: _.Localize(`#YIR_ShareVisbility_Private`),
-      },
-      {
-        data: 2,
-        label: _.Localize(`#YIR_ShareVisbility_FriendsOnly`),
-      },
-      {
-        data: 3,
-        label: _.Localize(`#YIR_ShareVisbility_Public`),
-      },
-    ];
-  return (0, _.jsxs)(_, {
-    "flow-children": `column`,
+    {
+      privacyState: _,
+      bCanShare: _,
+      fnSetPrivacyState: _,
+      strError: _,
+    } = _(_, _),
+    _ = _.map(({ eState: _, strToken: _ }) => ({
+      data: _,
+      label: _.Localize(_),
+    }));
+  return (0, _.jsxs)(_.Fragment, {
     children: [
       (0, _.jsx)(`div`, {
         className: (0, _.default)(_, _ ? _ : ``),
@@ -14118,496 +14746,28 @@ function _(_) {
           ? _.Localize(`#YIR_ShareVisbility`)
           : _.Localize(`#YIR_ShareModal_DisabledShareTtp`),
       }),
-      (0, _.jsx)(`div`, {
-        className: _,
-        children: (0, _.jsx)(_, {
-          strDropDownButtonClassName: _,
-          strDropDownClassName: _,
-          rgOptions: _,
-          selectedOption: _,
-          onChange: async (_) => {
-            if (_.data !== _) {
-              let { eResult: _ } = await _(_.data),
-                _ = _ == 1 ? `` : _(_);
-              _ && _(_);
-            }
-          },
-        }),
-      }),
-      _ &&
-        (0, _.jsx)(`div`, {
-          className: `n1Fb28gGkQA-`,
-          children: _,
-        }),
-    ],
-  });
-}
-function _(_) {
-  switch (_) {
-    case 10:
-      return `Servers are busy, please try again later`;
-    default:
-      return ``;
-  }
-}
-function _(_) {
-  return `y${_ % 100}`;
-}
-var _ = `l`;
-function _(_) {
-  let { closeModal: _, steamid: _, nYear: _ } = _,
-    [_, _] = (0, _.useState)(),
-    _ = _(_, _),
-    _ = (0, _.useMemo)(() => _ === 3 || _ === 2, [_]),
-    [_, _] = (0, _.useState)(_(_.LANGUAGE)),
-    _ = (0, _.useMemo)(() => _(_), [_]),
-    _ = _(_),
-    _ = `https://s.team/${_(_)}/${_}`,
-    _ = (0, _.useMemo)(() => {
-      let _ = new URL(_);
-      return (_.searchParams.set(_, _), _.href);
-    }, [_, _]),
-    _ = () => {
-      _(!0);
-    };
-  return _
-    ? (0, _.jsx)(_, {
-        eventLink: _,
-        closeModal: _,
-      })
-    : (0, _.jsx)(_, {
-        strDescription: ``,
-        strTitle: _.Localize(`#YIR_ShareModal_Title`),
-        onCancel: _,
-        onOK: _,
-        bAlertDialog: !0,
-        modalClassName: _,
-        children: (0, _.jsxs)(`div`, {
-          className: _,
-          children: [
-            (0, _.jsx)(`div`, {
-              className: _,
-              children: (0, _.jsx)(`div`, {
-                className: _,
-                children: (0, _.jsx)(_, {
-                  selectedLang: _,
-                  fnOnLanguageChanged: _,
-                  fnFilterLanguage: (_) => _ !== 25,
-                }),
-              }),
-            }),
-            (0, _.jsx)(_, {
-              language: _,
-              steamid: _,
-              nYear: _,
-              shareUrl: _,
-            }),
-            (0, _.jsxs)(`div`, {
-              className: _,
-              children: [
-                (0, _.jsx)(_, {
-                  steamid: _,
-                  nYear: _,
-                }),
-                (0, _.jsx)(`div`, {
-                  className: (0, _.default)(_, !_ && `Vpkqj7M1WBw-`),
-                  children: _.IN_MOBILE_WEBVIEW
-                    ? (0, _.jsx)(_, {
-                        bCanShare: _,
-                        shareUrl: _,
-                        shareOnSteamActivityFeed: _,
-                      })
-                    : (0, _.jsx)(_, {
-                        nYear: _,
-                        bCanShare: _,
-                        shareUrl: _,
-                        shortAccountCode: _,
-                        language: _,
-                        shareOnSteamActivityFeed: _,
-                      }),
-                }),
-              ],
-            }),
-          ],
-        }),
-      });
-}
-function _(_) {
-  let { language: _, steamid: _, nYear: _, shareUrl: _ } = _,
-    [_, _] = (0, _.useState)(0),
-    [_, _] = (0, _.useState)(!1),
-    { isLoading: _, data: _ } = _(_, _, _),
-    _ = _ ? _.length - 1 : 0,
-    _ = `${_.BASE_URL_SHARED_CDN}social_sharing/`,
-    _ = (_) => {
-      _ > 0 && (_(_ - 1), _.stopPropagation());
-    },
-    _ = (_) => {
-      _ < _ && (_(_ + 1), _.stopPropagation());
-    };
-  return (
-    _(`ArrowLeft`, _),
-    _(`Left`, _),
-    _(`ArrowRight`, _),
-    _(`Right`, _),
-    _
-      ? (0, _.jsx)(`div`, {
-          className: (0, _.default)(_, _),
-          children: (0, _.jsx)(_, {
-            position: `center`,
-          }),
-        })
-      : _
-        ? (0, _.jsxs)(`div`, {
-            className: _,
-            children: [
-              _ &&
-                (0, _.jsx)(_, {
-                  carouselIndex: _,
-                  endPreviewImage: (_) => {
-                    (_(!1), _.stopPropagation());
-                  },
-                  onMoveLeft: _,
-                  onMoveRight: _,
-                  name: _[_].name,
-                  url: `${_}${_[_].url_path}`,
-                  maxIndex: _,
-                }),
-              (0, _.jsxs)(`div`, {
-                className: _,
-                children: [
-                  (0, _.jsx)(`div`, {
-                    className: (0, _.default)(_, _, _ === 0 && `pOiTs551keM-`),
-                    onClick: _,
-                    children: (0, _.jsx)(_, {
-                      angle: 270,
-                    }),
-                  }),
-                  (0, _.jsx)(`div`, {
-                    className: (0, _.default)(_, _, _ === _ && `pOiTs551keM-`),
-                    onClick: _,
-                    children: (0, _.jsx)(_, {
-                      angle: 90,
-                    }),
-                  }),
-                  (0, _.jsxs)(`div`, {
-                    className: _,
-                    children: [
-                      (0, _.jsx)(`div`, {
-                        className: (0, _.default)(_, _),
-                        children:
-                          _ !== 0 &&
-                          (0, _.jsx)(`img`, {
-                            alt: ``,
-                            className: `_7c1acrIAHH4-`,
-                            src: `${_}${_[_ - 1].url_path}`,
-                          }),
-                      }),
-                      (0, _.jsx)(`div`, {
-                        className: _,
-                        children: (0, _.jsxs)(`div`, {
-                          className: _,
-                          children: [
-                            (0, _.jsx)(`div`, {
-                              onClick: (_) => {
-                                (_(!0), _.stopPropagation());
-                              },
-                              className: _,
-                              children: _.Localize(
-                                `#YIR_ShareModal_FullscreenPreview`,
-                              ),
-                            }),
-                            (0, _.jsx)(`img`, {
-                              alt: ``,
-                              className: _,
-                              src: `${_}${_[_].url_path}`,
-                            }),
-                          ],
-                        }),
-                      }),
-                      (0, _.jsx)(`div`, {
-                        className: (0, _.default)(_, _),
-                        children:
-                          _ !== _ &&
-                          (0, _.jsx)(`img`, {
-                            alt: ``,
-                            className: `_7c1acrIAHH4-`,
-                            src: `${_}${_[_ + 1].url_path}`,
-                          }),
-                      }),
-                    ],
-                  }),
-                ],
-              }),
-              _.IN_MOBILE_WEBVIEW
-                ? (0, _.jsx)(_, {
-                    imageUrl: `${_}${_[_].url_path}`,
-                    shareUrl: _,
-                  })
-                : _.IN_CLIENT
-                  ? null
-                  : (0, _.jsx)(_, {
-                      imageUrl: `${_}${_[_].url_path}`,
-                    }),
-              (0, _.jsx)(`div`, {
-                className: _,
-                children: _.map((_, _) =>
-                  (0, _.jsx)(
-                    `div`,
-                    {
-                      className: (0, _.default)(_, _ === _ ? _ : null),
-                    },
-                    `${_}_hint`,
-                  ),
-                ),
-              }),
-              (0, _.jsx)(`div`, {
-                className: _,
-                children: _.Localize(
-                  `#YIR_ShareModal_ImageCaption_${_[_].name}`,
-                ),
-              }),
-            ],
-          })
-        : (0, _.jsx)(`div`, {
-            className: (0, _.default)(_, _),
-            children: (0, _.jsx)(`div`, {
-              children: _.Localize(`#YIR_ShareModal_FailedToGenerateImages`),
-            }),
-          })
-  );
-}
-function _(_) {
-  let {
-    carouselIndex: _,
-    maxIndex: _,
-    onMoveLeft: _,
-    onMoveRight: _,
-    endPreviewImage: _,
-    name: _,
-    url: _,
-  } = _;
-  return (
-    _(`Escape`, _),
-    _(`Esc`, _),
-    (0, _.jsx)(`div`, {
-      className: _,
-      children: (0, _.jsx)(`div`, {
-        className: _,
-        onClick: _,
-        children: (0, _.jsxs)(`div`, {
-          className: _,
-          children: [
-            (0, _.jsx)(`div`, {
-              className: _,
-              children: (0, _.jsx)(_, {}),
-            }),
-            (0, _.jsx)(`div`, {
-              className: (0, _.default)(_, _, _ === 0 && `pOiTs551keM-`),
-              onClick: _,
-              children: (0, _.jsx)(_, {
-                angle: 270,
-              }),
-            }),
-            (0, _.jsx)(`div`, {
-              className: (0, _.default)(_, _, _ === _ && `pOiTs551keM-`),
-              onClick: _,
-              children: (0, _.jsx)(_, {
-                angle: 90,
-              }),
-            }),
-            (0, _.jsx)(`img`, {
-              alt: ``,
-              className: _[`PreviewImage_${_}`],
-              src: _,
-            }),
-          ],
-        }),
-      }),
-    })
-  );
-}
-function _(_) {
-  return (0, _.jsxs)(`div`, {
-    className: _,
-    onClick: () => {
-      fetch(_.imageUrl)
-        .then((_) => _.blob())
-        .then((_) => URL.createObjectURL(_))
-        .then((_) => {
-          let _ = document.createElement(`a`);
-          ((_.href = _),
-            (_.download = ``),
-            document.body.appendChild(_),
-            _.click(),
-            document.body.removeChild(_));
-        });
-    },
-    children: [
-      (0, _.jsx)(_, {
-        className: _,
-      }),
-      (0, _.jsx)(`span`, {
-        className: (0, _.default)(_),
-        children: _.Localize(`#YIR_ShareModal_SaveImage`),
-      }),
-    ],
-  });
-}
-function _(_) {
-  let { imageUrl: _, shareUrl: _ } = _;
-  return (0, _.jsxs)(`div`, {
-    className: _,
-    onClick: () => {
-      let _ = Reflect.get(window, `ReactNativeWebView`);
-      if (_?.postMessage) {
-        let _ = {
-          event_name: `shareimage`,
-          link: _,
-          url: _,
-          subject: _.Localize(`#YIR_ShareModal_MobileSubject`),
-          message: _,
-          title: _.Localize(`#YIR_ShareModal_MobileMessage`),
-        };
-        _.postMessage(JSON.stringify(_));
-      }
-    },
-    children: [
-      (0, _.jsx)(_, {
-        className: _,
-      }),
-      (0, _.jsx)(`span`, {
-        className: (0, _.default)(_),
-        children: _.Localize(`#YIR_ShareModal_ShareImage`),
-      }),
-    ],
-  });
-}
-function _(_) {
-  let {
-      bCanShare: _,
-      shareUrl: _,
-      shortAccountCode: _,
-      language: _,
-      nYear: _,
-      shareOnSteamActivityFeed: _,
-    } = _,
-    [_, _] = (0, _.useState)(!1);
-  return (0, _.jsxs)(_.Fragment, {
-    children: [
-      (0, _.jsx)(`div`, {
-        className: _,
-        children: _.Localize(`#YIR_ShareModal_YourLink`),
-      }),
-      (0, _.jsxs)(`div`, {
+      (0, _.jsxs)(_, {
+        "flow-children": `column`,
         className: _,
         children: [
           (0, _.jsx)(`div`, {
             className: _,
-            children: _,
+            children: (0, _.jsx)(_, {
+              strDropDownButtonClassName: _,
+              strDropDownClassName: _,
+              rgOptions: _,
+              selectedOption: _,
+              onChange: (_) => _(_.data),
+            }),
           }),
-          (0, _.jsxs)(`div`, {
-            className: (0, _.default)(_),
-            onClick: () => {
-              (navigator.clipboard.writeText(_), _(!0));
-            },
-            children: [
-              (0, _.jsx)(_, {
-                className: _,
-              }),
-              (0, _.jsx)(`span`, {
-                className: (0, _.default)(_),
-                children: _.Localize(
-                  _
-                    ? `#YIR_ShareModal_CopyLink_Success`
-                    : `#YIR_ShareModal_CopyLink`,
-                ),
-              }),
-            ],
-          }),
-        ],
-      }),
-      (0, _.jsxs)(`div`, {
-        className: (0, _.default)(_, _),
-        children: [
-          (0, _.jsxs)(`div`, {
-            onClick: _,
-            className: (0, _.default)(_, _),
-            children: [
-              (0, _.jsx)(_, {
-                className: _,
-              }),
-              (0, _.jsx)(`span`, {
-                className: (0, _.default)(_),
-                children: _.Localize(`#YIR_ShareModal_ShareOnFriendsActivity`),
-              }),
-            ],
-          }),
-          (0, _.jsxs)(`a`, {
-            href: `${_.COMMUNITY_BASE_URL}profiles/${_.steamid}/edit/showcases`,
-            className: (0, _.default)(_, _),
-            children: [
-              (0, _.jsx)(_, {
-                className: _,
-              }),
-              (0, _.jsx)(`span`, {
-                className: (0, _.default)(_),
-                children: _.Localize(`#YIR_ShareModal_AddShowcase`),
-              }),
-            ],
-          }),
+          _ &&
+            (0, _.jsx)(`div`, {
+              className: `n1Fb28gGkQA-`,
+              children: _,
+            }),
         ],
       }),
     ],
-  });
-}
-function _(_) {
-  let { bCanShare: _, shareUrl: _, shareOnSteamActivityFeed: _ } = _;
-  return (0, _.jsx)(_.Fragment, {
-    children: (0, _.jsxs)(`div`, {
-      className: _,
-      children: [
-        (0, _.jsxs)(`div`, {
-          className: (0, _.default)(_, !_ && `Vpkqj7M1WBw-`),
-          onClick: () => {
-            let _ = Reflect.get(window, `ReactNativeWebView`);
-            if (_?.postMessage) {
-              let _ = {
-                event_name: `share`,
-                link: _,
-                url: _,
-                subject: _.Localize(`#YIR_ShareModal_MobileSubject`),
-                message: _.Localize(`#YIR_ShareModal_MobileMessage`),
-                title: _.Localize(`#YIR_ShareModal_MobileMessage`),
-              };
-              _.postMessage(JSON.stringify(_));
-            }
-          },
-          children: [
-            (0, _.jsx)(_, {
-              className: _,
-            }),
-            (0, _.jsx)(`span`, {
-              className: (0, _.default)(_),
-              children: _.Localize(`#YIR_ShareModal_ShareLink`),
-            }),
-          ],
-        }),
-        (0, _.jsxs)(`div`, {
-          onClick: _,
-          className: (0, _.default)(_, !_ && `Vpkqj7M1WBw-`),
-          children: [
-            (0, _.jsx)(_, {
-              className: _,
-            }),
-            (0, _.jsx)(`span`, {
-              className: (0, _.default)(_),
-              children: _.Localize(`#YIR_ShareModal_ShareOnFriendsActivity`),
-            }),
-          ],
-        }),
-      ],
-    }),
   });
 }
 function _(_) {
@@ -15265,9 +15425,9 @@ function _(_) {
     _ = Math.trunc(_.stats.total_sessions);
   return (0, _.jsx)(`div`, {
     className: (0, _.default)(_, _.SummaryCtnShadow),
-    children: (0, _.jsxs)(`div`, {
+    children: (0, _.jsxs)(_, {
       className: (0, _.default)(_, _, _.GridItem, _[_], _.SummaryCtn, _[_]),
-      onClick: _,
+      onActivate: _,
       children: [
         (0, _.jsx)(`div`, {
           className: _,
@@ -15341,81 +15501,98 @@ _();
 var _ = _.memo(function (_) {
     let { data: _, topMonthlyAppsAndRanks: _ } = _,
       _ = _(),
+      _ = _(),
       _ = (0, _.useCallback)((_, _) => (_[_]?.date ? _(_[_].date) : ``), [_]),
-      _ = (0, _.useRef)(void 0);
-    return (0, _.jsxs)(_, {
-      responsive: !0,
+      _ = (0, _.useRef)(void 0),
+      [_, _] = (0, _.useState)(null);
+    return (0, _.jsx)(_, {
       style: {
         width: `100%`,
         height: `100%`,
       },
-      data: _,
-      margin: {
-        top: 25,
-        left: 0,
-        right: 0,
-        bottom: 0,
-      },
-      barGap: 30,
-      children: [
-        (0, _.jsx)(_, {
-          vertical: !1,
-          stroke: `#a0aab6`,
-        }),
-        (0, _.jsx)(_, {
-          tickFormatter: _,
-          tick: {
-            fill: `white`,
-          },
-          axisLine: !0,
-        }),
-        (0, _.jsx)(_, {
-          wrapperStyle: {
-            outline: `none`,
-          },
-          allowEscapeViewBox: {
-            _: !1,
-            _: !0,
-          },
-          isAnimationActive: !1,
-          offset: 0,
-          content: (_) =>
-            (0, _.jsx)(_, {
-              active: _.active,
-              payload: _.payload,
-              hoveredBarIDRef: _,
-            }),
-        }),
-        (0, _.jsx)(_, {
-          barSize: 60,
-          dataKey: `topPlayedPercentBreakdownPerMonth.${_}`,
-          name: _,
-          stackId: `a`,
-          fill: _.monthOthersColor,
-          onMouseEnter: () => (_.current = _),
-          onMouseOut: () => (_.current = void 0),
-        }),
-        _.map((_, _) =>
-          (0, _.jsx)(
-            _,
-            {
-              barSize: 60,
-              dataKey: `topPlayedPercentBreakdownPerMonth.${_.appid}`,
-              name: _.appid.toString(),
-              stackId: `a`,
-              fill: _[`topApp_${_.rank}`],
-              onMouseEnter: () => (_.current = _.appid.toString()),
-              onMouseOut: () => (_.current = void 0),
+      nCount: _.length,
+      nIndex: _,
+      onIndexChange: _,
+      onGamepadFocus: () => _(0),
+      onGamepadBlur: () => _(null),
+      children: (0, _.jsxs)(_, {
+        responsive: !0,
+        style: {
+          width: `100%`,
+          height: `100%`,
+        },
+        data: _,
+        margin: {
+          top: 25,
+          left: 0,
+          right: 0,
+          bottom: 0,
+        },
+        barGap: 30,
+        children: [
+          (0, _.jsx)(_, {
+            vertical: !1,
+            stroke: `#a0aab6`,
+          }),
+          (0, _.jsx)(_, {
+            tickFormatter: _,
+            tick: {
+              fill: `white`,
             },
-            `${_}`,
+            axisLine: !0,
+          }),
+          (0, _.jsx)(_, {
+            active: _ !== null || void 0,
+            defaultIndex: _ ?? void 0,
+            wrapperStyle: {
+              outline: `none`,
+            },
+            allowEscapeViewBox: {
+              _: !1,
+              _: !0,
+            },
+            isAnimationActive: !1,
+            offset: 0,
+            content: (_) =>
+              (0, _.jsx)(_, {
+                active: _.active,
+                payload: _.payload,
+                hoveredBarIDRef: _,
+              }),
+          }),
+          (0, _.jsx)(_, {
+            barSize: 60,
+            isAnimationActive: _,
+            dataKey: `topPlayedPercentBreakdownPerMonth.${_}`,
+            name: _,
+            stackId: `a`,
+            fill: _.monthOthersColor,
+            onMouseEnter: () => (_.current = _),
+            onMouseOut: () => (_.current = void 0),
+          }),
+          _.map((_, _) =>
+            (0, _.jsx)(
+              _,
+              {
+                barSize: 60,
+                isAnimationActive: _,
+                dataKey: `topPlayedPercentBreakdownPerMonth.${_.appid}`,
+                name: _.appid.toString(),
+                stackId: `a`,
+                fill: _[`topApp_${_.rank}`],
+                onMouseEnter: () => (_.current = _.appid.toString()),
+                onMouseOut: () => (_.current = void 0),
+              },
+              `${_}`,
+            ),
           ),
-        ),
-        (0, _.jsx)(_, {
-          interval: 0,
-          tick: (0, _.jsx)(_, {}),
-          tickFormatter: _,
-        }),
-      ],
+          (0, _.jsx)(_, {
+            interval: 0,
+            tick: (0, _.jsx)(_, {}),
+            tickFormatter: _,
+          }),
+        ],
+      }),
     });
   }),
   _ = 7;
@@ -15615,15 +15792,27 @@ function _(_) {
 var _ = _.memo(function (_) {
   let { data: _, name: _, color: _ } = _,
     _ = _(),
+    _ = _(),
     _ = (0, _.useCallback)((_, _) => (_[_]?.date ? _(_[_].date) : ``), [_]),
     [_, _] = (0, _.useState)(!1);
   (0, _.useEffect)(() => {
     _(document.documentElement.matches(`:dir(rtl)`));
   }, []);
   let _ = `left`;
-  return (
-    _ && (_ = `right`),
-    (0, _.jsxs)(_, {
+  _ && (_ = `right`);
+  let [_, _] = (0, _.useState)(null);
+  return (0, _.jsx)(_, {
+    style: {
+      width: `100%`,
+      height: `100%`,
+    },
+    nCount: _.length,
+    nIndex: _,
+    onIndexChange: _,
+    bReversed: _,
+    onGamepadFocus: () => _(0),
+    onGamepadBlur: () => _(null),
+    children: (0, _.jsxs)(_, {
       responsive: !0,
       style: {
         width: `100%`,
@@ -15639,6 +15828,8 @@ var _ = _.memo(function (_) {
       barGap: 30,
       children: [
         (0, _.jsx)(_, {
+          active: _ !== null || void 0,
+          defaultIndex: _ ?? void 0,
           wrapperStyle: {
             outline: `1px solid ` + (_ ?? _.chartAccentColorAlt),
           },
@@ -15672,6 +15863,7 @@ var _ = _.memo(function (_) {
         }),
         (0, _.jsx)(_, {
           barSize: 60,
+          isAnimationActive: _,
           dataKey: `percent`,
           fill: _ ?? _.chartAccentColorAlt,
         }),
@@ -15685,8 +15877,8 @@ var _ = _.memo(function (_) {
           reversed: _,
         }),
       ],
-    })
-  );
+    }),
+  });
 });
 function _(_) {
   let { _: _, _: _, payload: _, bRTL: _ } = _,
@@ -15757,11 +15949,13 @@ var _ = `Md96G4kZDAE-`;
 function _(_) {
   let { userYearInReview: _ } = _,
     _ = _(),
+    _ = _(),
     _ = _.GetChartMonthlyData(),
+    _ = !!_.monthly_pattern,
     _ = _.GetTopGameIdsAndRanks(),
     _ = _.GetPlayTimeStats().games?.length ?? 0;
   return (0, _.jsx)(`div`, {
-    className: _,
+    className: (0, _.default)(_, _ && `_7Fvfk641lXk-`),
     children:
       _ > 1 &&
       (0, _.jsxs)(_, {
@@ -15834,8 +16028,8 @@ function _(_) {
     className: (0, _.default)(_, _),
     children: [
       _ &&
-        (0, _.jsx)(`div`, {
-          onClick: _,
+        (0, _.jsx)(_, {
+          onActivate: _,
           className: `_2i6-GdwcqFw-`,
           children: _.Localize(`#YIR_TopGames_ContentRestrictionAchievements`),
         }),
@@ -16093,7 +16287,8 @@ function _(_) {
             className: _,
             children: _(`#YIR_ScreenshotsThisYear`),
           }),
-          (0, _.jsx)(`div`, {
+          (0, _.jsx)(_, {
+            "flow-children": `row`,
             className: _,
             children: _.map((_, _) =>
               (0, _.jsx)(
@@ -16128,9 +16323,9 @@ function _(_) {
     _ = {
       backgroundImage: `url(${_.image_url + _})`,
     };
-  return (0, _.jsxs)(`div`, {
+  return (0, _.jsxs)(_, {
     className: _,
-    onClick: () => {
+    onActivate: () => {
       (_ && _(!1), _());
     },
     style: _,
@@ -16151,6 +16346,7 @@ function _(_) {
   let { userYearInReview: _ } = _,
     _ = _.GetTopGamesShownAppIDs(),
     _ = _(),
+    _ = !!_().top_games_art,
     _ = (0, _.useMemo)(() => _?.slice(0, 5), [0, 5, _]);
   if (!_ || _.length == 0 || 0 > _.length) return null;
   let _ = _.length > 1;
@@ -16162,12 +16358,22 @@ function _(_) {
       className: _,
       children: [
         !!_ &&
-          (0, _.jsx)(`div`, {
-            className: (0, _.default)(`_4RT2F1qWDf0-`, void 0),
-            children: (0, _.jsx)(`div`, {
-              className: `mNRC0alPlMM-`,
-              children: _(`#YIR_TopGame_mostplayed_intro`),
-            }),
+          (0, _.jsxs)(`div`, {
+            className: (0, _.default)(
+              `_4RT2F1qWDf0-`,
+              void 0,
+              _ && `UUeXtD-PSYU-`,
+            ),
+            children: [
+              _ &&
+                (0, _.jsx)(_, {
+                  rgAppIDs: _,
+                }),
+              (0, _.jsx)(`div`, {
+                className: `mNRC0alPlMM-`,
+                children: _(`#YIR_TopGame_mostplayed_intro`),
+              }),
+            ],
           }),
         _.map((_, _) =>
           (0, _.jsx)(
@@ -16189,6 +16395,70 @@ function _(_) {
       ],
     }),
   });
+}
+var _ = 7,
+  _ = 10;
+function _(_) {
+  let { rgAppIDs: _ } = _,
+    { data: _ } = _(_),
+    _ = (0, _.useMemo)(() => {
+      let _ = _.map((_) => _?.get(_)).filter((_) => !!_?.assets);
+      if (!_.length) return null;
+      let _ = [];
+      for (let _ = 0; _ < _; ++_) {
+        let _ = [];
+        for (let _ = 0; _ < _; ++_) {
+          let _ = _[(_ + _ * 2) % _.length],
+            _ =
+              (_ + _) % 2 == 1
+                ? _(_.assets, `main_capsule`)
+                : _(_.assets, `library_hero`, `main_capsule`);
+          _ && _.push(_);
+        }
+        _.push(_);
+      }
+      return _;
+    }, [_, _]),
+    _ = _(_?.get(_[0])?.assets, `library_hero`, `main_capsule`);
+  return _
+    ? (0, _.jsxs)(_, {
+        className: _,
+        bPauseAnimationsOffscreen: !0,
+        children: [
+          _ &&
+            (0, _.jsx)(`img`, {
+              className: `BV8ZmVxBQPQ-`,
+              src: _,
+              alt: ``,
+              loading: `lazy`,
+            }),
+          (0, _.jsx)(`div`, {
+            className: _,
+            children: _.map((_, _) =>
+              (0, _.jsx)(
+                `div`,
+                {
+                  className: (0, _.default)(_, _ % 2 == 1 && `_71j-P4t16FA-`),
+                  children: [..._, ..._].map((_, _) =>
+                    (0, _.jsx)(
+                      `img`,
+                      {
+                        className: _,
+                        src: _,
+                        alt: ``,
+                        loading: `lazy`,
+                      },
+                      _,
+                    ),
+                  ),
+                },
+                _,
+              ),
+            ),
+          }),
+        ],
+      })
+    : null;
 }
 function _(_) {
   let { gameSummary: _, index: _, userYearInReview: _ } = _,
@@ -16264,33 +16534,53 @@ function _(_) {
     _ = _(_),
     _ = _(_ + 1),
     _ = _(_ - 1),
-    _ = _();
-  if (_ == null && !_) return null;
+    _ = _(),
+    _ = (0, _.useRef)(void 0),
+    _ = _ && _ !== null;
+  if (
+    ((0, _.useEffect)(() => {
+      _ ? _.current?.Activate(!0) : _.current?.Deactivate();
+    }, [_, _]),
+    _ == null && !_)
+  )
+    return null;
   let _ = (0, _.default)(_, _ && `eAjysxH-TgY-`, _ && `maE92CVTDsk-`),
     _ = (0, _.jsx)(`div`, {
       className: _,
       onClick: _,
-      children: (0, _.jsxs)(`div`, {
-        className: _,
-        children: [
-          (0, _.jsx)(`div`, {
-            className: _,
-            children:
-              _ !== null &&
-              (0, _.jsx)(_, {
-                unAppID: _,
-                userYearInReview: _,
-                index: 1,
+      children: (0, _.jsx)(_, {
+        navID: `YIRGameDetailsPopup`,
+        modal: !0,
+        disabledRoot: !_,
+        navTreeRef: _,
+        onCancelButton: _,
+        onButtonDown: ({ detail: { button: _ } }) => {
+          _ === _.BUMPER_LEFT ? _() : _ === _.BUMPER_RIGHT && _();
+        },
+        children: (0, _.jsx)(`div`, {
+          className: _,
+          children: (0, _.jsxs)(_, {
+            children: [
+              (0, _.jsx)(`div`, {
+                className: _,
+                children:
+                  _ !== null &&
+                  (0, _.jsx)(_, {
+                    unAppID: _,
+                    userYearInReview: _,
+                    index: 1,
+                  }),
               }),
+              (0, _.jsx)(_, {
+                index: _,
+                numElements: _,
+                fnForward: _,
+                fnBackwards: _,
+                fnClose: _,
+              }),
+            ],
           }),
-          (0, _.jsx)(_, {
-            index: _,
-            numElements: _,
-            fnForward: _,
-            fnBackwards: _,
-            fnClose: _,
-          }),
-        ],
+        }),
       }),
     });
   return typeof document > `u` ? null : _.createPortal(_, document.body);
@@ -16627,27 +16917,31 @@ function _(_) {
       ? (0, _.jsx)(_, {
           message: _.Localize(`#YIR_Error_NoShareNoGameplayNotUser`),
         })
-      : !_ || !_
+      : _.bPreviewNotPermitted
         ? (0, _.jsx)(_, {
-            message: _.Localize(`#YIR_Error_NoData`),
+            message: _.Localize(`#YIR_Error_PreviewNotPermitted`, _),
           })
-        : (0, _.jsx)(_.Provider, {
-            value: _,
-            children: (0, _.jsx)(_, {
-              navRef: _,
+        : !_ || !_
+          ? (0, _.jsx)(_, {
+              message: _.Localize(`#YIR_Error_NoData`),
+            })
+          : (0, _.jsx)(_.Provider, {
+              value: _,
               children: (0, _.jsx)(_, {
-                steamid: _,
-                year: _,
+                navRef: _,
+                children: (0, _.jsx)(_, {
+                  steamid: _,
+                  year: _,
+                }),
               }),
-            }),
-          })
+            })
   );
 }
 function _(_) {
   let { steamid: _, year: _ } = _,
     _ = new _(_),
     [_, _] = _(_.GetAccountID()),
-    { userYearInReview: _, isLoading: _ } = _(_, _),
+    { userYearInReview: _, bNoReplay: _, isLoading: _ } = _(_, _),
     { isLoading: _, isError: _ } = _(_?.GetTopGamesShownAppIDs() ?? []),
     _ = _();
   if (_ || _ || _ || !_)
@@ -16659,11 +16953,7 @@ function _(_) {
     return (0, _.jsx)(_, {
       message: _.Localize(`#YIR_Error_NoUser`),
     });
-  if (!_ || _)
-    return (0, _.jsx)(_, {
-      message: _.Localize(`#YIR_Error_PageLoadFailed`),
-    });
-  let _ = !_.GetPlayTimeStats()?.game_summary?.length;
+  let _ = _ || (!!_ && !_.GetPlayTimeStats()?.game_summary?.length);
   return _.steamid !== _.steamid && _
     ? (0, _.jsx)(_, {
         message: _.Localize(`#YIR_Error_NoShareNoGameplayNotUser`),
@@ -16672,19 +16962,23 @@ function _(_) {
       ? (0, _.jsx)(_, {
           message: _.Localize(`#YIR_Error_NoShareNoGameplay`),
         })
-      : (0, _.jsx)(_, {
-          autoFocus: !0,
-          noFocusRing: !0,
-          focusable: !1,
-          scrollIntoViewType: _.NoTransformSparseContent,
-          children: (0, _.jsx)(`div`, {
-            className: _,
-            children: (0, _.jsx)(_, {
-              userYearInReview: _,
-              avatarAndPersona: _,
+      : !_ || _
+        ? (0, _.jsx)(_, {
+            message: _.Localize(`#YIR_Error_PageLoadFailed`),
+          })
+        : (0, _.jsx)(_, {
+            autoFocus: !0,
+            noFocusRing: !0,
+            focusable: !1,
+            scrollIntoViewType: _.NoTransformSparseContent,
+            children: (0, _.jsx)(`div`, {
+              className: _,
+              children: (0, _.jsx)(_, {
+                userYearInReview: _,
+                avatarAndPersona: _,
+              }),
             }),
-          }),
-        });
+          });
 }
 function _(_) {
   let {
@@ -16873,7 +17167,7 @@ function _(_) {
                             className: (0, _.default)(`j8A4NpxJ0t0-`),
                             children: [
                               (0, _.jsx)(_, {
-                                className: `uc6rSxuiYYU-`,
+                                className: `CnI2waDfQ34-`,
                               }),
                               (0, _.jsx)(`span`, {
                                 className: (0, _.default)(`_2-Cr-SQJps0-`),

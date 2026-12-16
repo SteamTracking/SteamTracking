@@ -2633,6 +2633,11 @@ var d = e(t(), 1),
             },
             ugc_content_type: { n: 14, br: l.readUint32, bw: r.writeUint32 },
             appid: { n: 15, br: l.readUint32, bw: r.writeUint32 },
+            quarantine_id: {
+              n: 16,
+              br: l.readFixed64String,
+              bw: r.writeFixed64String,
+            },
           },
         }),
         e.sm_m

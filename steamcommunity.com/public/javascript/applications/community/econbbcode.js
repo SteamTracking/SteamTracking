@@ -32,17 +32,17 @@ import {
   Wt as pe,
   Yf as me,
   Zf as v,
-  Zm as y,
-  _t as he,
-  dm as ge,
-  hm as _e,
-  jt as b,
-  kt as ve,
-  sd as ye,
-  vp as x,
-  vt as S,
-  xp as C,
-  yf as be,
+  Zm as he,
+  _t as ge,
+  dm as _e,
+  hm as ve,
+  jt as y,
+  kt as ye,
+  sd as be,
+  vp as b,
+  vt as x,
+  xp as S,
+  yf as C,
   yh as xe,
   zt as w,
 } from "./main.js";
@@ -103,12 +103,81 @@ var Ne = [
       cssProperty: `--object-position`,
     },
   ],
-  Pe = `_1cm7q5EIecg-`,
-  Fe = `Tc4yvV-tBrk-`,
-  Ie = `LvN4qa-aH1Q-`,
-  Le = `_3Il1fb-tnvA-`;
-function Re(e) {
-  return x.EUNIVERSE === 2 ? e === 710 : e === 730;
+  A = {};
+((A.arabic = () =>
+  v(() => import(`./chunk~df8277130c.js`), [], import.meta.url)),
+  (A.brazilian = () =>
+    v(() => import(`./chunk~624e62faa7.js`), [], import.meta.url)),
+  (A.bulgarian = () =>
+    v(() => import(`./chunk~2dab28bf00.js`), [], import.meta.url)),
+  (A.czech = () =>
+    v(() => import(`./chunk~5c580574d0.js`), [], import.meta.url)),
+  (A.danish = () =>
+    v(() => import(`./chunk~9cb9b8701f.js`), [], import.meta.url)),
+  (A.dutch = () =>
+    v(() => import(`./chunk~fad1e44128.js`), [], import.meta.url)),
+  (A.english = () =>
+    v(() => import(`./chunk~dff62a182b.js`), [], import.meta.url)),
+  (A.finnish = () =>
+    v(() => import(`./chunk~336bc0f543.js`), [], import.meta.url)),
+  (A.french = () =>
+    v(() => import(`./chunk~bc71fc4fa7.js`), [], import.meta.url)),
+  (A.german = () =>
+    v(() => import(`./chunk~ed5eab38d8.js`), [], import.meta.url)),
+  (A.greek = () =>
+    v(() => import(`./chunk~8bde6a9c1d.js`), [], import.meta.url)),
+  (A.hungarian = () =>
+    v(() => import(`./chunk~eef2431860.js`), [], import.meta.url)),
+  (A.indonesian = () =>
+    v(() => import(`./chunk~b945780e89.js`), [], import.meta.url)),
+  (A.italian = () =>
+    v(() => import(`./chunk~1755269fed.js`), [], import.meta.url)),
+  (A.japanese = () =>
+    v(() => import(`./chunk~da0b237224.js`), [], import.meta.url)),
+  (A.koreana = () =>
+    v(() => import(`./chunk~f087aedf6e.js`), [], import.meta.url)),
+  (A.latam = () =>
+    v(() => import(`./chunk~72dfb8f5d7.js`), [], import.meta.url)),
+  (A.malay = () =>
+    v(() => import(`./chunk~d239a1a2ed.js`), [], import.meta.url)),
+  (A.norwegian = () =>
+    v(() => import(`./chunk~8faa6628c1.js`), [], import.meta.url)),
+  (A.polish = () =>
+    v(() => import(`./chunk~d3ac1f45d5.js`), [], import.meta.url)),
+  (A.portuguese = () =>
+    v(() => import(`./chunk~6a2a9cc2f1.js`), [], import.meta.url)),
+  (A.romanian = () =>
+    v(() => import(`./chunk~1aecc8c977.js`), [], import.meta.url)),
+  (A.russian = () =>
+    v(() => import(`./chunk~b1220e7a02.js`), [], import.meta.url)),
+  (A.sc_schinese = () =>
+    v(() => import(`./chunk~9ca6b64b66.js`), [], import.meta.url)),
+  (A.schinese = () =>
+    v(() => import(`./chunk~99317c4a75.js`), [], import.meta.url)),
+  (A.spanish = () =>
+    v(() => import(`./chunk~b208e3a0b4.js`), [], import.meta.url)),
+  (A.swedish = () =>
+    v(() => import(`./chunk~210522a79f.js`), [], import.meta.url)),
+  (A.tchinese = () =>
+    v(() => import(`./chunk~8f5204043c.js`), [], import.meta.url)),
+  (A.thai = () =>
+    v(() => import(`./chunk~224f05f927.js`), [], import.meta.url)),
+  (A.turkish = () =>
+    v(() => import(`./chunk~4808d08850.js`), [], import.meta.url)),
+  (A.ukrainian = () =>
+    v(() => import(`./chunk~7eaca1a6b4.js`), [], import.meta.url)),
+  (A.vietnamese = () =>
+    v(() => import(`./chunk~9efd690e22.js`), [], import.meta.url)));
+async function Pe(e) {
+  if (A[e]) return await A[e]();
+}
+var Fe = C(Pe),
+  Ie = `_1cm7q5EIecg-`,
+  Le = `Tc4yvV-tBrk-`,
+  Re = `LvN4qa-aH1Q-`,
+  ze = `_3Il1fb-tnvA-`;
+function Be(e) {
+  return b.EUNIVERSE === 2 ? e === 710 : e === 730;
 }
 [
   ...[
@@ -134,7 +203,7 @@ function Re(e) {
     `weapon_bayonet`,
   ].map((e) => ({ facet: `Weapon`, tag: e })),
 ];
-var A = [
+var j = [
   `CSGO_Type_Knife`,
   `CSGO_Type_Machinegun`,
   `CSGO_Type_Pistol`,
@@ -143,9 +212,9 @@ var A = [
   `CSGO_Type_Shotgun`,
   `CSGO_Type_SniperRifle`,
 ];
-([...A],
-  [...A],
-  [...A],
+([...j],
+  [...j],
+  [...j],
   E.forwardRef(function (e, t) {
     let {
         img: n,
@@ -169,7 +238,7 @@ var A = [
         paddingX: `3`,
         paddingY: `2`,
         gap: `2`,
-        className: Le,
+        className: ze,
         overflow: `hidden`,
         children: [
           (0, O.jsx)(p, { flexGrow: `1`, minWidth: `0`, children: i }),
@@ -177,7 +246,7 @@ var A = [
             ? (0, O.jsx)(w, {
                 align: `center`,
                 justify: `center`,
-                children: (0, O.jsx)(ve, { onClick: s }),
+                children: (0, O.jsx)(ye, { onClick: s }),
               })
             : (0, O.jsx)(de, {}),
         ],
@@ -194,7 +263,7 @@ var A = [
               paddingY: c ? `0` : `1`,
               paddingX: `3`,
               flexGrow: `1`,
-              className: Fe,
+              className: Le,
               onClick: u,
               position: `relative`,
               "data-active": !!r,
@@ -240,7 +309,7 @@ var A = [
               padding: `5`,
               "data-active": !!r,
               "data-muted": !!a,
-              className: Ie,
+              className: Re,
               children: (0, O.jsx)(de, {}),
             }),
           ],
@@ -251,7 +320,7 @@ var A = [
         flexGrow: `1`,
         ref: t,
         radius: `md`,
-        className: Pe,
+        className: Ie,
         position: `relative`,
         "data-active": !!r,
         "data-muted": !!a,
@@ -259,44 +328,44 @@ var A = [
       })
     );
   }));
-var j = {
-  Home: (e) => M(``, e),
-  AppHome: (e, t) => j.Search({ ...t, search: `appid=${e}` }),
-  AdvancedSearch: (e = {}) => M(`advancedsearch`, e),
-  Search: (e = {}) => M(`search`, e),
+var M = {
+  Home: (e) => N(``, e),
+  AppHome: (e, t) => M.Search({ ...t, search: `appid=${e}` }),
+  AdvancedSearch: (e = {}) => N(`advancedsearch`, e),
+  Search: (e = {}) => N(`search`, e),
   Item: (e, t, n = {}) =>
-    M(
+    N(
       `listings/${e}/${encodeURIComponent(t)}${n.bucket ? `/${encodeURIComponent(n.bucket)}` : ``}`,
       n,
     ),
 };
-function M(e, t = {}) {
+function N(e, t = {}) {
   let n = ``;
   return (
     t?.search &&
       (n = typeof t.search == `string` ? t.search : t.search.toString()),
-    `${x.COMMUNITY_BASE_URL}market/${e}${n ? `?` + n : ``}`
+    `${b.COMMUNITY_BASE_URL}market/${e}${n ? `?` + n : ``}`
   );
 }
-function N(e) {
+function P(e) {
   let { icon_url: t, icon_url_large: n } = e;
-  return ze(n || t);
+  return Ve(n || t);
 }
-function ze(e) {
-  return `${x.COMMUNITY_CDN_URL}economy/image/${e}`;
+function Ve(e) {
+  return `${b.COMMUNITY_CDN_URL}economy/image/${e}`;
 }
-function Be(e) {
+function He(e) {
   let { appid: t, accessory: n } = e,
     { data: r } = $(t, { classid: n.classid, instanceid: n.instanceid || `0` }),
     i = n.description || r;
   if (!i) return null;
   let a = n.parent_relationship_properties || [],
     o = n.standalone_properties || [];
-  return (0, O.jsx)(qt, {
+  return (0, O.jsx)($t, {
     description: i,
     children: (0, O.jsx)(`a`, {
       className: ue(),
-      href: j.Item(t, i.market_bucket_group_id || i.market_hash_name),
+      href: M.Item(t, i.market_bucket_group_id || i.market_hash_name),
       children: (0, O.jsxs)(w, {
         align: `center`,
         gap: { initial: `1`, sm: `3` },
@@ -310,18 +379,18 @@ function Be(e) {
             maxWidth: `48px`,
             maxHeight: `48px`,
             objectFit: `contain`,
-            src: N(i),
+            src: P(i),
             alt: ``,
           }),
           (0, O.jsxs)(p, {
             minWidth: `0`,
             children: [
-              (0, O.jsx)(b, { lineClamp: 3, children: i.name }),
+              (0, O.jsx)(y, { lineClamp: 3, children: i.name }),
               a.map((e) =>
-                (0, O.jsx)(P, { appid: t, property: e }, e.propertyid),
+                (0, O.jsx)(F, { appid: t, property: e }, e.propertyid),
               ),
               o.map((e) =>
-                (0, O.jsx)(P, { appid: t, property: e }, e.propertyid),
+                (0, O.jsx)(F, { appid: t, property: e }, e.propertyid),
               ),
             ],
           }),
@@ -330,29 +399,29 @@ function Be(e) {
     }),
   });
 }
-function P(e) {
-  return (0, O.jsx)(z, {
+function F(e) {
+  return (0, O.jsx)(B, {
     ...e,
     size: { initial: `1`, sm: `2` },
     contrast: `note`,
   });
 }
-function F(e, t = x.LANGUAGE) {
-  let n = y(),
+function I(e, t = b.LANGUAGE) {
+  let n = he(),
     a = i();
-  return r({ ...Ve(a, n, e, t), enabled: !!e });
+  return r({ ...Ue(a, n, e, t), enabled: !!e });
 }
-function Ve(e, t, n, r) {
+function Ue(e, t, n, r) {
   return {
     queryKey: [`AssetPropertySchemaMap`, n, r],
     queryFn: async () => {
-      let i = await e.fetchQuery(He(t, n, r)),
+      let i = await e.fetchQuery(We(t, n, r)),
         a = new Map();
       return (i.property_schemas.forEach((e) => a.set(e.id, e)), a);
     },
   };
 }
-function He(e, t, n) {
+function We(e, t, n) {
   return {
     queryKey: [`AssetPropertySchema`, t, n],
     queryFn: async () => {
@@ -363,104 +432,104 @@ function He(e, t, n) {
     },
   };
 }
-var I = {};
-((I.arabic = () =>
+var L = {};
+((L.arabic = () =>
   v(() => import(`./chunk~7613b453bc.js`), [], import.meta.url)),
-  (I.brazilian = () =>
+  (L.brazilian = () =>
     v(() => import(`./chunk~37c8906f1f.js`), [], import.meta.url)),
-  (I.bulgarian = () =>
+  (L.bulgarian = () =>
     v(() => import(`./chunk~ecdcd246b5.js`), [], import.meta.url)),
-  (I.czech = () =>
+  (L.czech = () =>
     v(() => import(`./chunk~0256c3f60a.js`), [], import.meta.url)),
-  (I.danish = () =>
+  (L.danish = () =>
     v(() => import(`./chunk~4450764e1e.js`), [], import.meta.url)),
-  (I.dutch = () =>
+  (L.dutch = () =>
     v(() => import(`./chunk~1ae2258501.js`), [], import.meta.url)),
-  (I.english = () =>
+  (L.english = () =>
     v(() => import(`./chunk~f3f9cbe888.js`), [], import.meta.url)),
-  (I.finnish = () =>
+  (L.finnish = () =>
     v(() => import(`./chunk~6afbb0ea00.js`), [], import.meta.url)),
-  (I.french = () =>
+  (L.french = () =>
     v(() => import(`./chunk~9ea2d5a2ed.js`), [], import.meta.url)),
-  (I.german = () =>
+  (L.german = () =>
     v(() => import(`./chunk~e91ca08c39.js`), [], import.meta.url)),
-  (I.greek = () =>
+  (L.greek = () =>
     v(() => import(`./chunk~afe55566d0.js`), [], import.meta.url)),
-  (I.hungarian = () =>
+  (L.hungarian = () =>
     v(() => import(`./chunk~7482717cb5.js`), [], import.meta.url)),
-  (I.indonesian = () =>
+  (L.indonesian = () =>
     v(() => import(`./chunk~86bd892986.js`), [], import.meta.url)),
-  (I.italian = () =>
+  (L.italian = () =>
     v(() => import(`./chunk~f89bd07123.js`), [], import.meta.url)),
-  (I.japanese = () =>
+  (L.japanese = () =>
     v(() => import(`./chunk~e64835c7b5.js`), [], import.meta.url)),
-  (I.koreana = () =>
+  (L.koreana = () =>
     v(() => import(`./chunk~b08cd6031b.js`), [], import.meta.url)),
-  (I.latam = () =>
+  (L.latam = () =>
     v(() => import(`./chunk~761d3d158c.js`), [], import.meta.url)),
-  (I.malay = () =>
+  (L.malay = () =>
     v(() => import(`./chunk~091e7d40c1.js`), [], import.meta.url)),
-  (I.norwegian = () =>
+  (L.norwegian = () =>
     v(() => import(`./chunk~4b4803b799.js`), [], import.meta.url)),
-  (I.polish = () =>
+  (L.polish = () =>
     v(() => import(`./chunk~45e3403b81.js`), [], import.meta.url)),
-  (I.portuguese = () =>
+  (L.portuguese = () =>
     v(() => import(`./chunk~117c48f703.js`), [], import.meta.url)),
-  (I.romanian = () =>
+  (L.romanian = () =>
     v(() => import(`./chunk~5a39ccae78.js`), [], import.meta.url)),
-  (I.russian = () =>
+  (L.russian = () =>
     v(() => import(`./chunk~e1021bc419.js`), [], import.meta.url)),
-  (I.sc_schinese = () =>
+  (L.sc_schinese = () =>
     v(() => import(`./chunk~cdf7bda2ff.js`), [], import.meta.url)),
-  (I.schinese = () =>
+  (L.schinese = () =>
     v(() => import(`./chunk~cb510e1464.js`), [], import.meta.url)),
-  (I.spanish = () =>
+  (L.spanish = () =>
     v(() => import(`./chunk~b3f4cde693.js`), [], import.meta.url)),
-  (I.swedish = () =>
+  (L.swedish = () =>
     v(() => import(`./chunk~1adcc33513.js`), [], import.meta.url)),
-  (I.tchinese = () =>
+  (L.tchinese = () =>
     v(() => import(`./chunk~6e9690022c.js`), [], import.meta.url)),
-  (I.thai = () =>
+  (L.thai = () =>
     v(() => import(`./chunk~ab8f74c71d.js`), [], import.meta.url)),
-  (I.turkish = () =>
+  (L.turkish = () =>
     v(() => import(`./chunk~2b2974444a.js`), [], import.meta.url)),
-  (I.ukrainian = () =>
+  (L.ukrainian = () =>
     v(() => import(`./chunk~8646b70518.js`), [], import.meta.url)),
-  (I.vietnamese = () =>
+  (L.vietnamese = () =>
     v(() => import(`./chunk~b6a98c9270.js`), [], import.meta.url)));
-async function Ue(e) {
-  if (I[e]) return await I[e]();
+async function Ge(e) {
+  if (L[e]) return await L[e]();
 }
-var L = be(Ue),
-  R = L.Localize,
-  We = { Label: Ke, Value: B };
-function Ge(e) {
+var R = C(Ge),
+  z = R.Localize,
+  Ke = { Label: Je, Value: Ye };
+function qe(e) {
   let { appid: t, property: n, ...r } = e,
-    { data: i } = F(t),
+    { data: i } = I(t),
     a = i?.get(n.propertyid);
   return !a || a.hide_from_description
     ? null
-    : (0, O.jsx)(b, {
+    : (0, O.jsx)(y, {
         as: `div`,
         ...r,
-        children: L.LocalizeReact(
+        children: R.LocalizeReact(
           `#ItemDescription_AssetPropertyLabelColonValue`,
           a.localized_label,
-          (0, O.jsx)(b, {
+          (0, O.jsx)(y, {
             whiteSpace: `pre-wrap`,
-            children: (0, O.jsx)(B, { property: n }),
+            children: (0, O.jsx)(Ye, { property: n }),
           }),
         ),
       });
 }
-var z = Object.assign(Ge, We);
-function Ke(e) {
+var B = Object.assign(qe, Ke);
+function Je(e) {
   let { appid: t, property: n } = e,
-    { data: r } = F(t),
+    { data: r } = I(t),
     i = r?.get(n.propertyid);
   return i ? i.localized_label : null;
 }
-function B(e) {
+function Ye(e) {
   let { property: t } = e;
   if (t.float_value !== void 0) {
     let e =
@@ -477,17 +546,17 @@ function B(e) {
             : e < 1e-12
               ? (n = 21)
               : e < 1e-5 && (n = 15)),
-      e.toLocaleString(S(), { maximumFractionDigits: n })
+      e.toLocaleString(x(), { maximumFractionDigits: n })
     );
   }
   return t.int_value === void 0
     ? t.string_value === void 0
       ? null
       : t.string_value
-    : Number(t.int_value).toLocaleString(S());
+    : Number(t.int_value).toLocaleString(x());
 }
 var V = E.createContext(void 0);
-function qe(e) {
+function Xe(e) {
   let {
       description: t,
       asset: n,
@@ -510,10 +579,10 @@ function U() {
 function W() {
   return E.useContext(V).bInteractable;
 }
-function Je() {
+function Ze() {
   return E.useContext(V).listingID;
 }
-function Ye(e) {
+function Qe(e) {
   let { action: t } = e,
     n = U();
   if (!n) return null;
@@ -524,7 +593,7 @@ function Ye(e) {
   if (!r || !a || n?.appid != 753 || i != `6` || !r.appid || !r.item_type)
     return null;
   let { appid: o, item_type: s, border_color: c } = r;
-  return (0, O.jsx)(Xe, {
+  return (0, O.jsx)($e, {
     contextid: i,
     assetid: a,
     appid: parseInt(o),
@@ -532,9 +601,9 @@ function Ye(e) {
     border_color: parseInt(c),
   });
 }
-function Xe(e) {
+function $e(e) {
   let { contextid: t, assetid: n, appid: r, item_type: i, border_color: a } = e,
-    { data: o, isLoading: s } = Ze(r, i, a);
+    { data: o, isLoading: s } = et(r, i, a);
   return o === void 0 && !s
     ? null
     : (0, O.jsxs)(w, {
@@ -545,16 +614,16 @@ function Xe(e) {
         align: `start`,
         marginTop: `2`,
         children: [
-          (0, O.jsx)(b, {
+          (0, O.jsx)(y, {
             as: `div`,
             contrast: `body`,
-            children: L.LocalizeReact(
+            children: R.LocalizeReact(
               `#ItemDescription_ThisItemIsWorthGems`,
-              (0, O.jsx)(b, {
+              (0, O.jsx)(y, {
                 color: `sky-11`,
-                children: L.Localize(
+                children: R.Localize(
                   `#ItemDescription_XGems`,
-                  o?.toLocaleString(S()) ?? ``,
+                  o?.toLocaleString(x()) ?? ``,
                 ),
               }),
             ),
@@ -563,24 +632,24 @@ function Xe(e) {
             color: `green`,
             onClick: () => window.GrindIntoGoo(r, t, n),
             size: `1`,
-            children: R(`#ItemDescription_TurnIntoGemsButton`),
+            children: z(`#ItemDescription_TurnIntoGemsButton`),
           }),
-          (0, O.jsx)(b, {
+          (0, O.jsx)(y, {
             as: `div`,
             contrast: `body`,
-            children: ye(
-              R(`#ItemDescription_GemDescription`),
+            children: be(
+              z(`#ItemDescription_GemDescription`),
               (0, O.jsx)(l, {
                 underline: `auto`,
                 color: `greyneutral-12`,
-                href: `${x.COMMUNITY_BASE_URL}tradingcards/boostercreator/`,
+                href: `${b.COMMUNITY_BASE_URL}tradingcards/boostercreator/`,
               }),
             ),
           }),
         ],
       });
 }
-function Ze(e, t, n) {
+function et(e, t, n) {
   return r({
     queryKey: [`GetGooValue`, e, t, n],
     queryFn: async () => {
@@ -589,7 +658,7 @@ function Ze(e, t, n) {
           item_type: t.toString(),
           border_color: n.toString(),
         }),
-        i = `${x.COMMUNITY_BASE_URL}auction/ajaxgetgoovalueforitemtype/?${r.toString()}`,
+        i = `${b.COMMUNITY_BASE_URL}auction/ajaxgetgoovalueforitemtype/?${r.toString()}`,
         a = await (await fetch(i, { method: `GET` })).json();
       if (`goo_value` in a) return a.goo_value;
       throw `Error querying goo value`;
@@ -601,24 +670,30 @@ var G = E.createContext({ steamidOwner: void 0 });
 function K() {
   return E.useContext(G).steamidOwner;
 }
-function Qe(e) {
-  let { steamidOwner: t, children: n } = e,
-    r = E.useMemo(() => ({ steamidOwner: t }), [t]);
-  return (0, O.jsx)(G.Provider, { value: r, children: n });
+function tt() {
+  return E.useContext(G).marketUnavailableMessage;
 }
-function $e() {
+function nt(e) {
+  let { steamidOwner: t, marketUnavailableMessage: n, children: r } = e,
+    i = E.useMemo(
+      () => ({ steamidOwner: t, marketUnavailableMessage: n }),
+      [t, n],
+    );
+  return (0, O.jsx)(G.Provider, { value: i, children: r });
+}
+function rt() {
   let e = H(),
     t = W(),
     { actions: n } = e;
   return t ? n && (0, O.jsx)(q, { actions: n }) : null;
 }
-function et() {
+function it() {
   let e = H(),
     t = W(),
     { owner_actions: n } = e;
   return t ? n && (0, O.jsx)(q, { actions: n }) : null;
 }
-function tt() {
+function at() {
   let e = H(),
     t = W(),
     { market_actions: n } = e;
@@ -632,8 +707,8 @@ function q(e) {
       return (
         t.forEach((t, r) => {
           t.link?.startsWith(`javascript:GetGooValue`)
-            ? n.push((0, O.jsx)(Ye, { action: t }, r))
-            : e.push((0, O.jsx)(nt, { action: t }, r));
+            ? n.push((0, O.jsx)(Qe, { action: t }, r))
+            : e.push((0, O.jsx)(ot, { action: t }, r));
         }),
         [e, n]
       );
@@ -645,12 +720,12 @@ function q(e) {
     ],
   });
 }
-function nt(e) {
+function ot(e) {
   let t = K(),
     n = H(),
     r = U(),
-    i = Je();
-  return (0, O.jsx)(rt, {
+    i = Ze();
+  return (0, O.jsx)(st, {
     ...e,
     ownerSteamID: t,
     description: n,
@@ -658,7 +733,7 @@ function nt(e) {
     listingID: i,
   });
 }
-function rt(e) {
+function st(e) {
   let {
       action: t,
       description: n,
@@ -703,7 +778,7 @@ function J(e, t, n, r, i) {
 function Y(e) {
   let { description: t, asset: n, type: r = `descriptions`, ...i } = e,
     a = t[r];
-  if (Re(t.appid) && a) {
+  if (Be(t.appid) && a) {
     let e = !1;
     a = a.filter((t) =>
       t.name === `keychain_info` ||
@@ -716,11 +791,11 @@ function Y(e) {
   return (0, O.jsx)(w, {
     direction: `column`,
     children: a?.map((e, r) =>
-      (0, O.jsx)(it, { line: e, description: t, asset: n, ...i }, r),
+      (0, O.jsx)(ct, { line: e, description: t, asset: n, ...i }, r),
     ),
   });
 }
-function it(e) {
+function ct(e) {
   let { line: t, description: n, asset: r, ...i } = e,
     a = {
       as: `div`,
@@ -731,7 +806,7 @@ function it(e) {
     o = t.value?.trim() ?? ``;
   switch (((o ||= `\xA0`), (o = J(o, n, r)), t.type)) {
     case `html`:
-      return (0, O.jsx)(b, {
+      return (0, O.jsx)(y, {
         ...a,
         children: (0, O.jsx)(`span`, {
           style: { display: `contents` },
@@ -739,21 +814,21 @@ function it(e) {
         }),
       });
     case `bbcode`:
-      return (0, O.jsx)(b, {
+      return (0, O.jsx)(y, {
         ...a,
-        children: (0, O.jsx)(tn, { itemDescription: n, line: t, bbcode: o }),
+        children: (0, O.jsx)(cn, { itemDescription: n, line: t, bbcode: o }),
       });
     default:
-      return (0, O.jsx)(b, { ...a, children: o });
+      return (0, O.jsx)(y, { ...a, children: o });
   }
 }
 function X(e, t) {
   return e.name_color ? `#${e.name_color}` : t;
 }
-function at(e, t, n) {
+function lt(e, t, n) {
   let r = typeof t?.amount == `string` ? parseInt(t.amount) : t?.amount,
     i = n || e.name;
-  return (r && r > 1 ? `${he(r)} ` : ``) + i;
+  return (r && r > 1 ? `${ge(r)} ` : ``) + i;
 }
 function Z(e) {
   let {
@@ -765,14 +840,14 @@ function Z(e) {
       ...o
     } = e,
     s = i || X(t);
-  return (0, O.jsx)(b, {
+  return (0, O.jsx)(y, {
     contrast: `note`,
     ...o,
     style: { ...(a ?? {}), color: s },
-    children: at(t, n, r),
+    children: lt(t, n, r),
   });
 }
-function ot(e) {
+function ut(e) {
   let {
       description: t,
       asset: n,
@@ -787,39 +862,39 @@ function ot(e) {
     underline: `hover`,
     ...o,
     style: { ...(a ?? {}), color: s },
-    children: at(t, n, r),
+    children: lt(t, n, r),
   });
 }
-var st = `KPHI633nxrg-`,
-  ct = `s0X-oxmOBU4-`;
-function lt() {
+var dt = `KPHI633nxrg-`,
+  ft = `s0X-oxmOBU4-`;
+function pt() {
   return (0, O.jsxs)(p, {
     position: `relative`,
-    title: R(`#ItemDescription_ListedItemTooltip`),
+    title: z(`#ItemDescription_ListedItemTooltip`),
     children: [
       (0, O.jsx)(p, {
-        className: ct,
-        children: R(`#ItemDescription_ListedItem`),
+        className: ft,
+        children: z(`#ItemDescription_ListedItem`),
       }),
       (0, O.jsx)(k, {
-        className: st,
-        alt: R(`#ItemDescription_ListedItem`),
-        src: `${x.COMMUNITY_CDN_URL}public/images/economy/listed_on_market.png`,
+        className: dt,
+        alt: z(`#ItemDescription_ListedItem`),
+        src: `${b.COMMUNITY_CDN_URL}public/images/economy/listed_on_market.png`,
       }),
     ],
   });
 }
-function ut() {
+function mt() {
   let e = H(),
     t = U(),
     n = W(),
-    r = f(C.country_code),
+    r = f(S.country_code),
     i = !!e.sealed && e.sealed_type == 1;
   if (!e.marketable && e.sealed_type != 1) return null;
   let a = e.market_hash_name || e.market_name || e.name;
   if (!a) return null;
   let o = e.market_bucket_group_id || a;
-  return (0, O.jsx)(dt, {
+  return (0, O.jsx)(ht, {
     eWalletCurrency: r,
     appid: e.appid,
     hashName: a,
@@ -829,7 +904,7 @@ function ut() {
     assetid: t?.assetid,
   });
 }
-function dt(e) {
+function ht(e) {
   let {
       eWalletCurrency: t,
       appid: n,
@@ -839,7 +914,7 @@ function dt(e) {
       bItemSealed: o,
       assetid: s,
     } = e,
-    { data: c, isLoading: l } = mt(t, n, r);
+    { data: c, isLoading: l } = vt(t, n, r);
   return !a && !c?.lowest_price && !c?.volume && !l
     ? null
     : o
@@ -850,9 +925,9 @@ function dt(e) {
           direction: `column`,
           children: (0, O.jsx)(_, {
             color: `dull`,
-            href: `${x.COMMUNITY_BASE_URL}market/listings/${n}/${encodeURIComponent(i)}${s ? `?sellorderassetid=${s}` : ``}`,
+            href: `${b.COMMUNITY_BASE_URL}market/listings/${n}/${encodeURIComponent(i)}${s ? `?sellorderassetid=${s}` : ``}`,
             size: `1`,
-            children: R(`#SellOnMarket_ViewListing`),
+            children: z(`#SellOnMarket_ViewListing`),
           }),
         })
       : (0, O.jsxs)(w, {
@@ -861,114 +936,123 @@ function dt(e) {
           gapY: `3`,
           direction: `column`,
           children: [
-            (0, O.jsx)(ft, { isLoading: l, priceOverview: c }),
+            (0, O.jsx)(gt, { isLoading: l, priceOverview: c }),
             a &&
               (0, O.jsx)(_, {
                 size: `1`,
                 color: `dull`,
-                href: `${x.COMMUNITY_BASE_URL}market/listings/${n}/${encodeURIComponent(i)}`,
-                children: R(`#SellOnMarket_View`),
+                href: `${b.COMMUNITY_BASE_URL}market/listings/${n}/${encodeURIComponent(i)}`,
+                children: z(`#SellOnMarket_View`),
               }),
-            a && !o && (0, O.jsx)(pt, {}),
+            a && !o && (0, O.jsx)(_t, {}),
           ],
         });
 }
-function ft(e) {
+function gt(e) {
   let { isLoading: t, priceOverview: n } = e;
   return !t && !n?.lowest_price && !n?.volume
     ? null
     : (0, O.jsxs)(p, {
         paddingStart: `3`,
         children: [
-          (0, O.jsx)(b, {
+          (0, O.jsx)(y, {
             as: `div`,
             children: n?.lowest_price
-              ? R(`#SellOnMarket_LowestPrice`, n.lowest_price)
+              ? z(`#SellOnMarket_LowestPrice`, n.lowest_price)
               : `\xA0`,
           }),
-          (0, O.jsx)(b, {
+          (0, O.jsx)(y, {
             as: `div`,
-            children: n?.volume ? R(`#SellOnMarket_Volume`, n.volume) : `\xA0`,
+            children: n?.volume ? z(`#SellOnMarket_Volume`, n.volume) : `\xA0`,
           }),
         ],
       });
 }
-function pt() {
-  let e = K();
-  return !C.logged_in || !e || e != C.steamid
+function _t() {
+  let e = K(),
+    t = tt();
+  return !S.logged_in || !e || e != S.steamid
     ? null
-    : (0, O.jsx)(p, {
-        children: (0, O.jsx)(g, {
-          color: `green`,
-          onClick: () => window.SellCurrentSelection(),
-          size: `1`,
-          children: R(`#SellOnMarket_SellThisItem`),
-        }),
+    : (0, O.jsxs)(w, {
+        direction: `column`,
+        gapY: `3`,
+        children: [
+          t,
+          (0, O.jsx)(p, {
+            children: (0, O.jsx)(g, {
+              color: `green`,
+              disabled: !!t,
+              onClick: () => window.SellCurrentSelection(),
+              size: `1`,
+              children: z(`#SellOnMarket_SellThisItem`),
+            }),
+          }),
+        ],
       });
 }
-function mt(e, t, n) {
-  return r(ht(e, t, n));
+function vt(e, t, n) {
+  return r(yt(e, t, n));
 }
-function ht(e, t, n) {
+function yt(e, t, n) {
   return {
     queryKey: [`MarketPriceOverview`, e, t, n],
     queryFn: async () => {
       let r = new URLSearchParams({
-          country: C.country_code,
+          country: S.country_code,
           currency: e.toString(),
           appid: t.toString(),
           market_hash_name: n,
         }),
-        i = `${x.COMMUNITY_BASE_URL}market/priceoverview/?${r.toString()}`;
+        i = `${b.COMMUNITY_BASE_URL}market/priceoverview/?${r.toString()}`;
       return await (await fetch(i, { method: `GET` })).json();
     },
   };
 }
-var gt = `_1xfmrbWlObU-`,
-  _t = `ggWou2cLoQ4-`;
-function vt() {
+var bt = `_1xfmrbWlObU-`,
+  xt = `ggWou2cLoQ4-`;
+function St() {
   return (0, O.jsxs)(p, {
     position: `relative`,
-    title: R(`#ItemDescription_TradeProtectedTooltip`),
+    title: z(`#ItemDescription_TradeProtectedTooltip`),
     children: [
       (0, O.jsx)(p, {
-        className: _t,
-        children: R(`#ItemDescription_TradeProtected`),
+        className: xt,
+        children: z(`#ItemDescription_TradeProtected`),
       }),
       (0, O.jsx)(k, {
-        className: gt,
-        alt: R(`#ItemDescription_TradeProtected`),
-        src: `${x.COMMUNITY_CDN_URL}public/images/economy/protected_items_badge2.png`,
+        className: bt,
+        alt: z(`#ItemDescription_TradeProtected`),
+        src: `${b.COMMUNITY_CDN_URL}public/images/economy/protected_items_badge2.png`,
       }),
     ],
   });
 }
-var yt = `wAh8JbvC0H0-`,
-  bt = `Rtks4145anw-`,
-  xt = `_8pjoM5Ojtyk-`,
-  St = `bcj1tMFXpQk-`,
-  Ct = `C9wW-Rgfrl4-`,
-  wt = {
-    Root: qe,
-    Container: Ot,
-    Content: kt,
-    Image: jt,
-    Separator: Mt,
-    Name: Nt,
-    FraudWarnings: zt,
-    GameInfo: It,
-    GameName: Ft,
-    Descriptions: Et,
-    Actions: $e,
-    OwnerDescriptions: Dt,
-    OwnerActions: et,
-    MarketActions: tt,
-    Tags: Rt,
-    AssetProperties: Vt,
-    AssetAccessories: Ht,
-    SellOnMarket: ut,
+var Ct = `wAh8JbvC0H0-`,
+  wt = `Rtks4145anw-`,
+  Tt = `_8pjoM5Ojtyk-`,
+  Et = `bcj1tMFXpQk-`,
+  Dt = `C9wW-Rgfrl4-`,
+  Ot = {
+    Root: Xe,
+    Container: Mt,
+    Content: Nt,
+    Image: Ft,
+    Separator: It,
+    Name: Lt,
+    FraudWarnings: Gt,
+    GameInfo: Ht,
+    GameName: Vt,
+    Descriptions: At,
+    Actions: rt,
+    OwnerDescriptions: jt,
+    OwnerActions: it,
+    MarketActions: at,
+    Tags: Wt,
+    AssetProperties: qt,
+    AssetAccessories: Jt,
+    SellOnMarket: mt,
   };
-function Tt(e) {
+function kt(e) {
   let {
     description: t,
     asset: n,
@@ -1002,8 +1086,8 @@ function Tt(e) {
     }),
   });
 }
-var Q = Object.assign(Tt, wt);
-function Et() {
+var Q = Object.assign(kt, Ot);
+function At() {
   let e = H(),
     t = U();
   return (0, O.jsx)(O.Fragment, {
@@ -1015,7 +1099,7 @@ function Et() {
     }),
   });
 }
-function Dt() {
+function jt() {
   let e = H(),
     t = U();
   return (0, O.jsx)(Y, {
@@ -1026,18 +1110,18 @@ function Dt() {
     size: `3`,
   });
 }
-function Ot(e) {
+function Mt(e) {
   let { children: t, ...n } = e,
     r = H();
   return (0, O.jsx)(w, {
     direction: `column`,
     border: `2px solid ${X(r, `#3A3A3A`)}`,
-    className: yt,
+    className: Ct,
     ...n,
     children: t,
   });
 }
-function kt(e) {
+function Nt(e) {
   let { children: t, ...n } = e;
   return (0, O.jsx)(w, {
     direction: `column`,
@@ -1047,13 +1131,13 @@ function kt(e) {
     children: t,
   });
 }
-var At = { row: `330x192`, fit: `512x512` };
-function jt(e) {
+var Pt = { row: `330x192`, fit: `512x512` };
+function Ft(e) {
   let { bAllowAnimatedIcon: t = !0, size: n = `row` } = e,
     r = H(),
     i = n == `fit`,
     a =
-      `${x.COMMUNITY_CDN_URL}economy/image/${r.icon_url_large || r.icon_url}/${At[n]}` +
+      `${b.COMMUNITY_CDN_URL}economy/image/${r.icon_url_large || r.icon_url}/${Pt[n]}` +
       (t ? `?allow_animated=1` : ``);
   return (0, O.jsxs)(w, {
     height: i ? `100%` : `196px`,
@@ -1063,28 +1147,28 @@ function jt(e) {
     justify: i ? `center` : `start`,
     position: `relative`,
     children: [
-      (0, O.jsx)(`img`, { className: i ? bt : void 0, src: a, alt: r.name }),
+      (0, O.jsx)(`img`, { className: i ? wt : void 0, src: a, alt: r.name }),
       !!r.sealed &&
         r.sealed_type != 1 &&
         (0, O.jsx)(p, {
           position: `absolute`,
           style: { left: `0`, bottom: `0` },
-          children: (0, O.jsx)(vt, {}),
+          children: (0, O.jsx)(St, {}),
         }),
       !!r.sealed &&
         r.sealed_type == 1 &&
         (0, O.jsx)(p, {
           position: `absolute`,
           style: { left: `0`, bottom: `0` },
-          children: (0, O.jsx)(lt, {}),
+          children: (0, O.jsx)(pt, {}),
         }),
     ],
   });
 }
-function Mt() {
+function It() {
   return (0, O.jsx)(ke, { color: `dull-10`, size: `4`, marginY: `2` });
 }
-function Nt(e) {
+function Lt(e) {
   let t = H(),
     n = U();
   return (0, O.jsx)(c, {
@@ -1094,20 +1178,34 @@ function Nt(e) {
     children: (0, O.jsx)(Z, { description: t, asset: n }),
   });
 }
-function Pt(e) {
-  let t = H().appid,
-    { data: n } = ge({ appid: t }),
-    { data: r } = _e({ appid: t }),
-    i = n && n.community_icon ? d(n, `community_icon`) : void 0,
-    a = ee(r);
+function Rt(e) {
+  let t = H(),
+    n = t.appid,
+    { data: r } = _e({ appid: n }),
+    { storeItem: i, strName: a } = Bt(n, t.market_fee_app),
+    o = r && r.community_icon ? d(r, `community_icon`) : void 0,
+    s = ee(i);
   return {
-    gameURL: e ?? (r?.visible && r?.type !== 14 ? a : void 0),
-    iconURL: i,
-    strName: r?.name,
+    gameURL: e ?? (i?.visible && i?.type !== 14 ? s : void 0),
+    iconURL: o,
+    strName: a,
   };
 }
-function Ft(e) {
-  let { gameURL: t, strName: n } = Pt(e.hrefGame);
+function zt(e, t) {
+  if (e === 753 && t !== e) return t;
+}
+function Bt(e, t) {
+  let n = zt(e, t),
+    { data: r } = ve(e ? { appid: e } : void 0),
+    { data: i } = ve(n ? { appid: n } : void 0),
+    a = r?.name;
+  return (
+    i?.name && (a = z(`#ItemDescription_CommunityItemGameName`, i.name)),
+    { storeItem: i ?? r, strName: a }
+  );
+}
+function Vt(e) {
+  let { gameURL: t, strName: n } = Rt(e.hrefGame);
   return t
     ? (0, O.jsx)(l, {
         href: t,
@@ -1116,28 +1214,28 @@ function Ft(e) {
         underline: `hover`,
         children: n,
       })
-    : (0, O.jsx)(b, { size: `3`, contrast: `description`, children: n });
+    : (0, O.jsx)(y, { size: `3`, contrast: `description`, children: n });
 }
-function It(e) {
+function Ht(e) {
   let { hrefGame: t, compact: n } = e,
     r = H(),
-    { gameURL: i, strName: a, iconURL: o } = Pt(t);
+    { gameURL: i, strName: a, iconURL: o } = Rt(t);
   return (0, O.jsxs)(w, {
     direction: `row`,
     gapX: `2`,
     align: n ? `start` : `center`,
     children: [
-      (0, O.jsx)(Lt, {
+      (0, O.jsx)(Ut, {
         href: i,
         children: o
-          ? (0, O.jsx)(k, { alt: a ?? ``, src: o, className: n ? Ct : xt })
-          : (0, O.jsx)(p, { className: n ? Ct : St }),
+          ? (0, O.jsx)(k, { alt: a ?? ``, src: o, className: n ? Dt : Tt })
+          : (0, O.jsx)(p, { className: n ? Dt : Et }),
       }),
       (0, O.jsxs)(w, {
         direction: `column`,
         children: [
-          (0, O.jsx)(Ft, { hrefGame: t }),
-          (0, O.jsx)(b, {
+          (0, O.jsx)(Vt, { hrefGame: t }),
+          (0, O.jsx)(y, {
             size: `3`,
             contrast: `description`,
             children: r.type,
@@ -1147,26 +1245,26 @@ function It(e) {
     ],
   });
 }
-function Lt(e) {
+function Ut(e) {
   let { children: t, href: n } = e;
   return n ? (0, O.jsx)(`a`, { href: n, children: t }) : t;
 }
-function Rt() {
+function Wt() {
   let { tags: e } = H();
   return !e || !e.length
     ? null
-    : (0, O.jsxs)(b, {
+    : (0, O.jsxs)(y, {
         size: `3`,
         contrast: `note`,
         children: [
-          R(`#ItemDescription_Tags`),
+          z(`#ItemDescription_Tags`),
           ` `,
           ` `,
           e.map((e) => e.localized_tag_name).join(`, `),
         ],
       });
 }
-function zt() {
+function Gt() {
   let { fraudwarnings: e } = H();
   return !e || e.length == 0
     ? null
@@ -1176,12 +1274,12 @@ function zt() {
         background: `dull-4`,
         children: e.map((e, t) =>
           (0, O.jsxs)(
-            b,
+            y,
             {
               color: `red-9`,
               as: `div`,
               children: [
-                (0, O.jsx)(Bt, {
+                (0, O.jsx)(Kt, {
                   style: {
                     height: `1.25em`,
                     verticalAlign: `text-bottom`,
@@ -1196,7 +1294,7 @@ function zt() {
         ),
       });
 }
-function Bt(e) {
+function Kt(e) {
   return (0, O.jsx)(`svg`, {
     xmlns: `http://www.w3.org/2000/svg`,
     viewBox: `0 0 20 20`,
@@ -1210,18 +1308,18 @@ function Bt(e) {
     }),
   });
 }
-function Vt() {
+function qt() {
   let e = U();
   return !e || !e.asset_properties || e.asset_properties.length == 0
     ? null
     : (0, O.jsx)(w, {
         direction: `column`,
         children: e.asset_properties.map((t, n) =>
-          (0, O.jsx)(z, { appid: e.appid, property: t, contrast: `note` }, n),
+          (0, O.jsx)(B, { appid: e.appid, property: t, contrast: `note` }, n),
         ),
       });
 }
-function Ht() {
+function Jt() {
   let e = U(),
     t = H();
   return !e || !e.asset_accessories || e.asset_accessories.length == 0
@@ -1230,23 +1328,23 @@ function Ht() {
         direction: `column`,
         gap: `1`,
         children: [
-          (0, O.jsx)(b, {
+          (0, O.jsx)(y, {
             as: `div`,
             size: `4`,
-            children: R(`#ItemDescription_AccessoriesList_Title`),
+            children: z(`#ItemDescription_AccessoriesList_Title`),
           }),
           e.asset_accessories.map((e, n) =>
-            (0, O.jsx)(Be, { appid: t.appid, accessory: e }, n),
+            (0, O.jsx)(He, { appid: t.appid, accessory: e }, n),
           ),
         ],
       });
 }
-var Ut = e(o(), 1);
+var Yt = e(o(), 1);
 function $(e, t) {
-  let n = Gt(y(), e, x.LANGUAGE);
-  return r(Wt(n, e, t));
+  let n = Zt(he(), e, b.LANGUAGE);
+  return r(Xt(n, e, t));
 }
-function Wt(e, t, n) {
+function Xt(e, t, n) {
   let r = `${n?.classid}_${n?.instanceid}`;
   return {
     queryKey: [`AssetClassInfo`, t, r],
@@ -1254,11 +1352,11 @@ function Wt(e, t, n) {
     enabled: !!n && !!n.classid,
   };
 }
-function Gt(e, t, n, r = T.GetAssetClassInfo) {
-  return s(`AssetClassInfo_${t}_${n}`, () => Kt(e, t, n, r));
+function Zt(e, t, n, r = T.GetAssetClassInfo) {
+  return s(`AssetClassInfo_${t}_${n}`, () => Qt(e, t, n, r));
 }
-function Kt(e, t, n, r = T.GetAssetClassInfo) {
-  return new Ut.default(async (i) => {
+function Qt(e, t, n, r = T.GetAssetClassInfo) {
+  return new Yt.default(async (i) => {
     let a = xe.Init(Se);
     (a.Body().set_language(n),
       a.Body().set_appid(t),
@@ -1273,10 +1371,10 @@ function Kt(e, t, n, r = T.GetAssetClassInfo) {
     return o.Body().toObject().descriptions ?? [];
   });
 }
-function qt(e) {
+function $t(e) {
   let { children: t, bMouseOnly: n, ...r } = e,
     i = E.useRef(null),
-    a = E.useCallback(() => `${Jt}px`, []),
+    a = E.useCallback(() => `${en}px`, []),
     o = E.useCallback((e) => {
       let t = i.current;
       if (t && e.deltaY != 0) {
@@ -1298,14 +1396,14 @@ function qt(e) {
       (0, O.jsx)(m.Positioner, {
         children: (0, O.jsx)(p, {
           marginX: `2`,
-          children: (0, O.jsx)(Yt, { ...r, refHover: i }),
+          children: (0, O.jsx)(tn, { ...r, refHover: i }),
         }),
       }),
     ],
   });
 }
-var Jt = 346;
-function Yt(e) {
+var en = 346;
+function tn(e) {
   let { description: t, asset: n, bHideImage: r = !1, refHover: i } = e,
     a,
     o = t?.appid;
@@ -1346,18 +1444,18 @@ function Yt(e) {
       })
     : null;
 }
-function Xt(e) {
+function nn(e) {
   let t = e.context.itemDescription;
   if (!t.container_properties?.contained_items) return null;
   let n = t.appid,
     r = t.container_properties.contained_items;
   return (0, O.jsx)(`ul`, {
     children: r.map((e, t) =>
-      (0, O.jsx)(Qt, { appid: n, contained_item: e }, t),
+      (0, O.jsx)(an, { appid: n, contained_item: e }, t),
     ),
   });
 }
-function Zt(e) {
+function rn(e) {
   let t = e.context.itemDescription,
     n = parseInt(e.args.index || `-1`),
     r;
@@ -1372,7 +1470,7 @@ function Zt(e) {
   return r
     ? s
       ? (0, O.jsx)(
-          $t,
+          on,
           { appid: i, description: s, nameOverride: a, colorOverride: o },
           n,
         )
@@ -1381,33 +1479,33 @@ function Zt(e) {
         : null
     : null;
 }
-function Qt(e) {
+function an(e) {
   let { appid: t, contained_item: n } = e,
     { data: r } = $(t, n);
   return r
     ? (0, O.jsx)(`li`, {
-        children: (0, O.jsx)($t, { appid: t, description: r }),
+        children: (0, O.jsx)(on, { appid: t, description: r }),
       })
     : null;
 }
-function $t(e) {
+function on(e) {
   let { appid: t, description: n, nameOverride: r, colorOverride: i } = e;
-  return (0, O.jsx)(qt, {
+  return (0, O.jsx)($t, {
     description: n,
     children:
       n.marketable && n.market_hash_name
-        ? (0, O.jsx)(ot, {
+        ? (0, O.jsx)(ut, {
             description: n,
-            href: j.Item(t, n.market_bucket_group_id || n.market_hash_name),
+            href: M.Item(t, n.market_bucket_group_id || n.market_hash_name),
             nameOverride: r,
             colorOverride: i,
           })
         : (0, O.jsx)(Z, { description: n, nameOverride: r, colorOverride: i }),
   });
 }
-function en(e) {
+function sn(e) {
   let t = parseInt(e.children?.toString() ?? `0`),
-    n = me.InitFromAccountID(t, x.EUNIVERSE).ConvertTo64BitString(),
+    n = me.InitFromAccountID(t, b.EUNIVERSE).ConvertTo64BitString(),
     { data: r, isLoading: i } = u(n);
   if (!r && i) return null;
   let a = se(r, n);
@@ -1417,7 +1515,7 @@ function en(e) {
     children: r ? r.public_data.persona_name : t,
   });
 }
-function tn(e) {
+function cn(e) {
   let { itemDescription: t, line: n, bbcode: r = `` } = e,
     i = E.useMemo(() => {
       let e = (e) => new te(),
@@ -1426,18 +1524,18 @@ function tn(e) {
           ...oe,
           ...re,
           url: { Constructor: ie },
-          container_item_list: { Constructor: Xt },
-          container_item: { Constructor: Zt },
-          persona: { Constructor: en },
-          date: { Constructor: nn },
+          container_item_list: { Constructor: nn },
+          container_item: { Constructor: rn },
+          persona: { Constructor: sn },
+          date: { Constructor: ln },
         };
-      return new ne(t, e, x.LANGUAGE);
+      return new ne(t, e, b.LANGUAGE);
     }, []),
     a = E.useMemo(() => ({ itemDescription: t, line: n }), [t, n]);
   return E.useMemo(() => i.ParseBBCode(r, a), [i, r, a]);
 }
-function nn(e) {
+function ln(e) {
   let t = parseInt(e.children?.toString() ?? `0`);
-  return t ? new Date(t * 1e3).toLocaleString(S()) : null;
+  return t ? new Date(t * 1e3).toLocaleString(x()) : null;
 }
-export { N as i, ht as n, Qe as r, Q as t };
+export { Fe as a, P as i, yt as n, nt as r, Q as t };

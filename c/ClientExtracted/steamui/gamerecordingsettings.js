@@ -10,4 +10,4 @@ export {
   _ as useGameRecordingSetting,
   _ as useGameRecordingShortcuts,
   _ as useToggleForegroundRecordingShortcut,
-} from "./chunk~5ad53110ba.js?contenthash=bQ4EQnR0";
+} from "./chunk~5ad53110ba.js?contenthash=dhj2_-9d";

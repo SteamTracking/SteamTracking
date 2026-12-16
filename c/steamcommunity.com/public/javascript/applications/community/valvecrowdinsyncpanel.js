@@ -310,79 +310,6 @@ var _ = _(_()),
             }),
             window,
           ));
-      },
-      _ = async (_) => {
-        let _ = _.target.files;
-        if (_ && _.length > 0) {
-          _(!0);
-          let _ = [],
-            _ = new _();
-          for (let _ = 0; _ < _.length; ++_)
-            if (_[_]) {
-              if (_[_].name.toLocaleLowerCase().endsWith(`.csv`)) {
-                _.default.parse(_[0], {
-                  header: !0,
-                  complete: (_) => {
-                    let _ = new _().DetectAndFormatCSV(_);
-                    if (!_) {
-                      _({
-                        code: ``,
-                        message: ``,
-                        row: 0,
-                        type: `filenameerror`,
-                      });
-                      return;
-                    }
-                    let _ = _.GetLanguageListForRealms([_.k_ESteamRealmGlobal]),
-                      _ = _.fnOnImportLocData(_, _);
-                    _(_);
-                  },
-                  error: _,
-                });
-                return;
-              }
-              if (_[_].name.toLocaleLowerCase().endsWith(`.xml`)) {
-                let { language: _ } = _(_[_].name, -1);
-                if (_ == null || _ == -1) {
-                  _({
-                    code: ``,
-                    message: _(`#Localization_Error_FileLangauage`, _[_].name),
-                    row: 0,
-                    type: `filenameerror`,
-                  });
-                  return;
-                }
-                try {
-                  let _ = await _.ReadLocalizationData_XML_SingleLanguage(
-                    _[_],
-                    _,
-                  );
-                  _.fnOnImportLocData(_, [_]).forEach((_) => {
-                    _.indexOf(_) == -1 && _.push(_);
-                  });
-                } catch (_) {
-                  let _ = _(_);
-                  _({
-                    code: ``,
-                    message: _(
-                      `#Localization_Error_XMLParseError`,
-                      _.strErrorMsg,
-                    ),
-                    row: 0,
-                    type: `parseerror`,
-                  });
-                  return;
-                }
-              } else
-                _({
-                  code: ``,
-                  message: _(`#Localization_Error_FileExtention`, _[_].name),
-                  row: 0,
-                  type: `filenameerror`,
-                });
-            }
-          _(_);
-        }
       };
     return (0, _.jsx)(_, {
       className: _(_.className ? _.className : _),
@@ -406,8 +333,87 @@ var _ = _(_()),
               display: `none`,
             },
             type: `file`,
-            onSubmit: _,
-            onChange: _,
+            onChange: async (_) => {
+              let _ = _.target.files;
+              if (_ && _.length > 0) {
+                _(!0);
+                let _ = [],
+                  _ = new _();
+                for (let _ = 0; _ < _.length; ++_)
+                  if (_[_]) {
+                    if (_[_].name.toLocaleLowerCase().endsWith(`.csv`)) {
+                      _.default.parse(_[0], {
+                        header: !0,
+                        complete: (_) => {
+                          let _ = new _().DetectAndFormatCSV(_);
+                          if (!_) {
+                            _({
+                              code: ``,
+                              message: ``,
+                              row: 0,
+                              type: `filenameerror`,
+                            });
+                            return;
+                          }
+                          let _ = _.GetLanguageListForRealms([
+                              _.k_ESteamRealmGlobal,
+                            ]),
+                            _ = _.fnOnImportLocData(_, _);
+                          _(_);
+                        },
+                        error: _,
+                      });
+                      return;
+                    }
+                    if (_[_].name.toLocaleLowerCase().endsWith(`.xml`)) {
+                      let { language: _ } = _(_[_].name, -1);
+                      if (_ == null || _ == -1) {
+                        _({
+                          code: ``,
+                          message: _(
+                            `#Localization_Error_FileLangauage`,
+                            _[_].name,
+                          ),
+                          row: 0,
+                          type: `filenameerror`,
+                        });
+                        return;
+                      }
+                      try {
+                        let _ = await _.ReadLocalizationData_XML_SingleLanguage(
+                          _[_],
+                          _,
+                        );
+                        _.fnOnImportLocData(_, [_]).forEach((_) => {
+                          _.indexOf(_) == -1 && _.push(_);
+                        });
+                      } catch (_) {
+                        let _ = _(_);
+                        _({
+                          code: ``,
+                          message: _(
+                            `#Localization_Error_XMLParseError`,
+                            _.strErrorMsg,
+                          ),
+                          row: 0,
+                          type: `parseerror`,
+                        });
+                        return;
+                      }
+                    } else
+                      _({
+                        code: ``,
+                        message: _(
+                          `#Localization_Error_FileExtention`,
+                          _[_].name,
+                        ),
+                        row: 0,
+                        type: `filenameerror`,
+                      });
+                  }
+                _(_);
+              }
+            },
             multiple: !0,
           }),
         ],

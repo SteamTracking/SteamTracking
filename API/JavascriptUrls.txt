@@ -2,7 +2,7 @@ ${BASE_URL_SHARED_CDN}/store_item_assets/${filename}
 ${BASE_URL_SHARED_CDN}/store_item_assets/${}
 ${BASE_URL_SHARED_CDN}app_config/timeline/${}/${}
 ${BASE_URL_SHARED_CDN}community_assets/images/apps/${}/${}
-${BASE_URL_SHARED_CDN}social_sharing/
+${BASE_URL_SHARED_CDN}social_sharing/${url_path}
 ${BASE_URL_SHARED_CDN}store_item_assets/
 ${BASE_URL_SHARED_CDN}store_item_assets/assetportal/preview//${}/${}/${}
 ${BASE_URL_SHARED_CDN}store_item_assets/mm/${}/${}/${path}${}
@@ -1072,6 +1072,7 @@ ${STORE_BASE_URL}account/optoutappcommunication/
 ${STORE_BASE_URL}account/preferences
 ${STORE_BASE_URL}account/preferences#CommunityContentPreferences
 ${STORE_BASE_URL}account/preferences/
+${STORE_BASE_URL}account/preferences/#DiscoveryQueuePreferences
 ${STORE_BASE_URL}account/preferences/#store_broadcast_settings
 ${STORE_BASE_URL}account/savepreferences
 ${STORE_BASE_URL}account/saveuserreviewscorepreference
@@ -1214,6 +1215,7 @@ ${STORE_BASE_URL}events_admin/ajaxgetsolrdata
 ${STORE_BASE_URL}events_admin/ajaxupdateeventtype
 ${STORE_BASE_URL}events_admin/ajaxupdatetags
 ${STORE_BASE_URL}events_promotion_admin/ajaxitemsuggest
+${STORE_BASE_URL}explore/
 ${STORE_BASE_URL}explore/ajaxgetstorerelevancedata
 ${STORE_BASE_URL}explore/followgame
 ${STORE_BASE_URL}explore/followgame/
@@ -1277,6 +1279,7 @@ ${STORE_BASE_URL}mobile#mobile_section
 ${STORE_BASE_URL}mobile/
 ${STORE_BASE_URL}mobile/?show=steamapp
 ${STORE_BASE_URL}mobile?show=steamapp
+${STORE_BASE_URL}newapp/${}/?inqueue=${}
 ${STORE_BASE_URL}news/
 ${STORE_BASE_URL}news/${}
 ${STORE_BASE_URL}news/${}/view/${}
@@ -1347,7 +1350,6 @@ ${STORE_BASE_URL}sale/${strVanity}
 ${STORE_BASE_URL}sale/${vanity}
 ${STORE_BASE_URL}sale/${}
 ${STORE_BASE_URL}sale/nextfest/
-${STORE_BASE_URL}saleaction/
 ${STORE_BASE_URL}saleaction/${}
 ${STORE_BASE_URL}saleaction/${}?${}
 ${STORE_BASE_URL}saleaction/ajaxbeginfileupload
@@ -1361,6 +1363,7 @@ ${STORE_BASE_URL}saleaction/ajaxgetironsale
 ${STORE_BASE_URL}saleaction/ajaxgetitemsincontenthub
 ${STORE_BASE_URL}saleaction/ajaxgetsaletags
 ${STORE_BASE_URL}saleaction/ajaxgetsaletagsrecommendation
+${STORE_BASE_URL}saleaction/ajaxgetsaletagsrecommendation?${}
 ${STORE_BASE_URL}saleaction/ajaxgetsoundtracksonsale
 ${STORE_BASE_URL}saleaction/ajaxgetuserdeckcompatlist
 ${STORE_BASE_URL}saleaction/ajaxgetwishlistonsale
@@ -1727,6 +1730,7 @@ ${strSeeMoreURL}
 ${strSteamURL}openurl
 ${strSteamURL}url
 ${strURL}${_ ? '&' : '?'}insideModal=1
+${strURL}${}
 ${strURL}&l=${key}
 ${strURL}&l=english
 ${strWidgetURL}?t=${}

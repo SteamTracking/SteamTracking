@@ -12,6 +12,9 @@ const __vite__mapDeps = (
       "./chunk~b4171a8747.js",
       "./chunk~ca0c999570.js",
       "./chunk~1fa4b8f2ff.js",
+      "./chunk~c0bc1e08f9.js",
+      "./chunk~31ad425656.js",
+      "./chunk~bd90a5fce7.js",
       "./chunk~44f252525d.js",
       "../../../css/applications/appmgmt/chunk~1fc66b8190.css",
       "./chunk~6257ebd2d4.js",
@@ -86,146 +89,150 @@ import {
   z as ne,
 } from "./chunk~de7f2df91c.js";
 import {
-  Bt as re,
+  A as re,
   Dt as ie,
-  Ft as ae,
-  G as oe,
-  I as D,
-  It as se,
-  M as ce,
-  R as le,
-  ct as ue,
-  f as de,
-  l as fe,
-  r as pe,
-  s as me,
-  t as he,
-  u as ge,
+  L as ae,
+  Nt as oe,
+  O as D,
+  Ot as se,
+  et as ce,
+  t as le,
+  w as ue,
+  yt as de,
 } from "./chunk~25a6634263.js";
-import { a as _e, n as ve } from "./chunk~68b7e78d68.js";
+import { a as fe, n as pe } from "./chunk~68b7e78d68.js";
 import {
-  $ as ye,
-  Aa as be,
-  B as xe,
-  Bt as Se,
-  Ct as Ce,
-  Da as O,
-  Dr as we,
-  Et as Te,
-  Ft as Ee,
-  G as De,
-  Gt as k,
-  H as Oe,
-  Ht as ke,
-  In as Ae,
-  Kt as A,
-  Lt as je,
-  Pt as Me,
-  Q as Ne,
-  Qt as Pe,
-  Rt as Fe,
-  Ua as Ie,
-  V as Le,
-  Wt as Re,
-  X as ze,
-  Xa as Be,
-  Zt as Ve,
-  _a as He,
-  _n as Ue,
-  _t as We,
-  aa as Ge,
-  at as Ke,
-  ca as qe,
-  da as j,
-  dn as Je,
-  en as Ye,
-  f as Xe,
-  fa as M,
-  fn as Ze,
-  gn as Qe,
-  h as $e,
-  ht as et,
-  in as tt,
-  it as nt,
-  k as rt,
-  l as N,
-  ln as it,
-  mn as at,
-  nn as ot,
-  nt as st,
-  on as ct,
-  qt as lt,
-  sa as ut,
-  sn as dt,
-  ut as ft,
-  vn as pt,
-  wn as mt,
-  ya as ht,
-  yn as gt,
-  za as _t,
+  $ as me,
+  B as he,
+  Bt as ge,
+  Ct as _e,
+  Et as ve,
+  Ft as ye,
+  G as be,
+  Gt as O,
+  H as xe,
+  Ht as Se,
+  Kt as k,
+  Lt as Ce,
+  Pt as we,
+  Q as Te,
+  Qt as Ee,
+  Rt as De,
+  V as Oe,
+  Wt as ke,
+  X as Ae,
+  Zt as je,
+  _n as Me,
+  _t as Ne,
+  at as Pe,
+  dn as Fe,
+  en as Ie,
+  f as Le,
+  fn as Re,
+  fr as ze,
+  gn as Be,
+  h as Ve,
+  ht as He,
+  in as Ue,
+  it as We,
+  k as Ge,
+  l as A,
+  ln as Ke,
+  mn as j,
+  nn as qe,
+  nt as Je,
+  on as Ye,
+  qt as Xe,
+  sn as Ze,
+  ut as Qe,
+  vn as $e,
+  wn as et,
+  yn as tt,
 } from "./chunk~1fa4b8f2ff.js";
-import { T as vt, _ as yt, p as bt, x as xt } from "./chunk~0a99e05c44.js";
+import { T as nt, _ as rt, p as it, x as at } from "./chunk~0a99e05c44.js";
 import {
-  Dn as St,
-  Dt as Ct,
-  Et as wt,
-  Kt as Tt,
-  Mt as Et,
-  Nt as Dt,
-  On as Ot,
-  Pt as kt,
-  Ut as At,
-  dr as jt,
-  fn as Mt,
-  jt as Nt,
-  kt as Pt,
-  ln as Ft,
-  n as It,
-  o as Lt,
-  on as Rt,
-  pn as zt,
-  pr as Bt,
-  qt as Vt,
-  rr as Ht,
-  tn as Ut,
-  un as Wt,
-  wt as Gt,
+  $ as ot,
+  Dn as st,
+  G as ct,
+  J as lt,
+  K as ut,
+  Kt as dt,
+  Mt as ft,
+  Ot as pt,
+  Q as mt,
+  Tt as ht,
+  U as gt,
+  X as _t,
+  Z as vt,
+  bt as yt,
+  ct as bt,
+  dt as xt,
+  ft as St,
+  jt as Ct,
+  kt as wt,
+  n as Tt,
+  o as Et,
+  qt as Dt,
 } from "./chunk~6b8ddcaac8.js";
-import { r as Kt } from "./chunk~9a06851bec.js";
-import { a as qt, r as P } from "./chunk~44f252525d.js";
-import { i as Jt } from "./chunk~8fb30ea08b.js";
-import { t as Yt } from "./chunk~ede3e357a2.js";
-import { t as Xt } from "./chunk~9aa05d2c7d.js";
-import { t as Zt } from "./chunk~6257ebd2d4.js";
+import "./chunk~c0bc1e08f9.js";
+import { i as Ot } from "./chunk~8fb30ea08b.js";
+import { t as kt } from "./chunk~ede3e357a2.js";
+import { t as At } from "./chunk~9aa05d2c7d.js";
+import { t as jt } from "./chunk~6257ebd2d4.js";
 import {
-  a as Qt,
-  c as $t,
-  f as en,
-  l as tn,
-  m as nn,
-  n as rn,
-  o as an,
-  p as on,
-  s as sn,
-  v as cn,
+  a as Mt,
+  c as Nt,
+  f as Pt,
+  l as Ft,
+  m as It,
+  n as Lt,
+  o as Rt,
+  p as zt,
+  s as Bt,
+  v as Vt,
 } from "./chunk~03224452d3.js";
-import { t as ln } from "./chunk~4406a7b793.js";
-import { R as un } from "./chunk~a825a84845.js";
-import { n as dn, r as fn } from "./chunk~b390ee0f78.js";
-import { n as pn } from "./chunk~fa5480ab25.js";
-import { t as mn } from "./chunk~e29b7ee76a.js";
+import { t as Ht } from "./chunk~4406a7b793.js";
 import {
-  d as hn,
-  m as gn,
-  n as _n,
-  p as vn,
-  r as yn,
-  t as bn,
+  C as M,
+  H as Ut,
+  Z as Wt,
+  _ as Gt,
+  b as Kt,
+  j as qt,
+  k as Jt,
+  lt as Yt,
+  s as Xt,
+  tt as Zt,
+  w as N,
+  y as Qt,
+  z as $t,
+} from "./chunk~31ad425656.js";
+import { R as en } from "./chunk~a825a84845.js";
+import { U as tn, X as nn } from "./chunk~934e5cbcc5.js";
+import { n as rn, r as an } from "./chunk~b390ee0f78.js";
+import { n as on } from "./chunk~fa5480ab25.js";
+import {
+  i as sn,
+  l as cn,
+  o as ln,
+  s as un,
+  t as dn,
+} from "./chunk~bd90a5fce7.js";
+import { a as fn, r as P } from "./chunk~44f252525d.js";
+import { t as pn } from "./chunk~e29b7ee76a.js";
+import {
+  d as mn,
+  m as hn,
+  n as gn,
+  p as _n,
+  r as vn,
+  t as yn,
 } from "./chunk~cbbb6ae37c.js";
-import { n as F, t as I } from "./chunk~971d501580.js";
-import { a as xn, n as Sn, o as Cn } from "./chunk~5f339e9a5f.js";
-import { r as wn } from "./chunk~a292304e38.js";
-import { r as Tn, t as En } from "./chunk~baca8b8889.js";
+import { n as F, r as I } from "./chunk~95681666c7.js";
+import { a as bn, n as xn, o as Sn } from "./chunk~5f339e9a5f.js";
+import { r as Cn } from "./chunk~a292304e38.js";
+import { r as wn, t as Tn } from "./chunk~baca8b8889.js";
+import { r as En } from "./chunk~9a06851bec.js";
 import { n as L } from "./chunk~a58194c5d9.js";
 import { n as Dn, o as On, r as kn, s as An } from "./chunk~c12081e677.js";
 import { t as jn } from "./chunk~e53a8c8667.js";
@@ -357,8 +364,8 @@ function xi(e) {
       children: o,
       ...s
     } = e,
-    c = wn(r);
-  return (0, H.jsx)(F, {
+    c = Cn(r);
+  return (0, H.jsx)(I, {
     ref: a,
     role: `switch`,
     "aria-checked": !!t,
@@ -368,8 +375,9 @@ function xi(e) {
         (n(!t), e.preventDefault(), e.stopPropagation());
     },
     tabIndex: 0,
+    navProps: { noFocusRing: !0 },
     "data-accent-color": i,
-    ...Cn({ ...s, size: c, className: pi }, Ti),
+    ...Sn({ ...s, size: c, className: pi }, Ti),
     children: o,
   });
 }
@@ -381,7 +389,7 @@ function Ci(e) {
 }
 var wi = Object.assign(bi, { Root: xi, Track: Si, Handle: Ci }),
   Ti = [
-    ...Sn,
+    ...xn,
     { prop: `size`, className: (e) => fi[`Size-${e}`], responsive: !0 },
   ],
   Ei = g({
@@ -409,13 +417,13 @@ function Ni(e) {
   return (0, H.jsx)(`div`, {
     role: `separator`,
     "aria-orientation": t,
-    ...Cn({ ...r, size: n, className: Di }, Pi),
+    ...Sn({ ...r, size: n, className: Di }, Pi),
   });
 }
 var Pi = [
-  ...Sn,
+  ...xn,
   { prop: `size`, className: (e) => Ei[`Size-${e}`], responsive: !0 },
-  { prop: `color`, cssProperty: (e) => [`--separator-color`, xn(e)] },
+  { prop: `color`, cssProperty: (e) => [`--separator-color`, bn(e)] },
 ];
 function Fi() {
   return { width: 231, height: 87 };
@@ -455,13 +463,13 @@ function Gi(e) {
     }
     return (g(p || d), () => {});
   }, [p, d]);
-  let { data: v } = Bt(),
+  let { data: v } = nn(),
     y = !!v?.preferences?.disable_microtrailers,
-    x = hn(t),
-    { data: S } = yt(x),
-    C = fn(n ? S?.related_items?.parent_appid : void 0),
-    { data: w } = yt(C),
-    T = _n(x);
+    x = mn(t),
+    { data: S } = rt(x),
+    C = an(n ? S?.related_items?.parent_appid : void 0),
+    { data: w } = rt(C),
+    T = gn(x);
   if (!S || !x) return null;
   let ee = !!w && !!C,
     E = (0, H.jsx)(qi, {
@@ -474,14 +482,14 @@ function Gi(e) {
       bShowEarlyAccessBanner: l,
       bUsePanel: !o && !u,
     });
-  return (0, H.jsxs)(Ie, {
-    className: b({ [St]: !0, [Wi + i]: i == 0 }),
-    navEntryPreferPosition: oe.PREFERRED_CHILD,
+  return (0, H.jsxs)(Zt, {
+    className: b({ [dt]: !0, [Wi + i]: i == 0 }),
+    navEntryPreferPosition: ae.PREFERRED_CHILD,
     navKey: a,
     onFocusWithin: m,
     ...T,
     children: [
-      (0, H.jsxs)(kt, {
+      (0, H.jsxs)(ot, {
         appid: S.appid,
         children: [
           o
@@ -490,8 +498,8 @@ function Gi(e) {
                 onMouseLeave: () => f(!1),
                 children: E,
               })
-            : (0, H.jsx)(Dt, {
-                className: Rt,
+            : (0, H.jsx)(mt, {
+                className: ht,
                 id: x,
                 elElementToAppend: e.elElementToAppendToHover,
                 bShowDemoButton: e.bShowDemoButton,
@@ -529,21 +537,21 @@ function Ki(e) {
       childAppType: i,
       bPreferDemoStorePage: a,
     } = e,
-    o = Kt(),
+    o = En(),
     s = ne(),
-    { data: c } = bt(n),
-    l = _n(n);
+    { data: c } = it(n),
+    l = gn(n);
   return c
-    ? (0, H.jsx)(fe, {
-        className: Wt,
-        ...bn(r, o, s, a, t),
+    ? (0, H.jsx)(ln, {
+        className: wt,
+        ...yn(r, o, s, a, t),
         ...l,
-        children: (0, H.jsxs)(kt, {
+        children: (0, H.jsxs)(ot, {
           appid: r.appid,
           children: [
             (0, H.jsx)(`div`, {
-              className: Ot,
-              children: j(
+              className: Dt,
+              children: M(
                 i == 11
                   ? `#SalePage_ParentApp_SoundTrack`
                   : `#SalePage_ParentApp_DLC`,
@@ -556,7 +564,7 @@ function Ki(e) {
                 loading: `lazy`,
                 className: Ii,
                 alt: r.name || ``,
-                src: Ht(c, `small_capsule`),
+                src: tn(c, `small_capsule`),
                 ...Fi(),
               }),
             }),
@@ -580,14 +588,14 @@ function qi(e) {
       bShowEarlyAccessBanner: d,
       bPreferAssetWithoutOverride: f,
     } = e,
-    p = Kt(),
-    m = wt(),
+    p = En(),
+    m = ct(),
     h = ne(),
-    g = dn(t),
-    { data: _ } = yt(t);
+    g = rn(t),
+    { data: _ } = rt(t);
   if (!_) return null;
-  let v = r ? void 0 : Ae(Qn(`${Ct(_, u)}${i ? `?${i}` : ``}`, p, m)),
-    y = r ? Ie : me,
+  let v = r ? void 0 : Xt(Qn(`${ut(_, u)}${i ? `?${i}` : ``}`, p, m)),
+    y = r ? Zt : sn,
     x = c && h,
     S = x && o == `library`,
     C = !!l;
@@ -607,26 +615,26 @@ function qi(e) {
             preferredFocus: s,
             focusable: !0,
             children: [
-              (0, H.jsx)(yn, {
+              (0, H.jsx)(vn, {
                 appids: g,
                 hide_status_banners: n,
                 show_early_access: d,
               }),
               o != `none` &&
-                (0, H.jsx)(gn, {
+                (0, H.jsx)(hn, {
                   imageType: o,
                   id: t,
                   bPreferAssetWithoutOverride: f,
                 }),
-              (0, H.jsx)(vn, { id: t }),
+              (0, H.jsx)(_n, { id: t }),
               (0, H.jsx)(`div`, {
                 className: b({ [Hi]: x, [Ui]: S }),
-                children: (0, H.jsx)(Tt, {
+                children: (0, H.jsx)(xt, {
                   id: t,
                   active: c,
                   bIsHoverMode: !0,
                   eGrowOnActivate: S
-                    ? Vt.k_ETrailerGrowAmount_Implicit
+                    ? St.k_ETrailerGrowAmount_Implicit
                     : void 0,
                 }),
               }),
@@ -641,17 +649,17 @@ function qi(e) {
 }
 function Ji(e) {
   let { id: t, strDoubleCapsuleMessage: n, index: r } = e,
-    { data: i } = xt(t),
-    { data: a } = vt(t);
+    { data: i } = at(t),
+    { data: a } = nt(t);
   return (0, H.jsxs)(`div`, {
     className: b(zi, `TwoWidthSideInfo`),
     children: [
       (0, H.jsx)(`div`, { className: Bi, children: n }),
       (0, H.jsx)(`div`, {
         className: Vi,
-        children: (0, H.jsx)(`span`, { children: i ? At(i) : `` }),
+        children: (0, H.jsx)(`span`, { children: i ? bt(i) : `` }),
       }),
-      (0, H.jsx)(It, {
+      (0, H.jsx)(Tt, {
         bHideTitle: !0,
         rgTagIDs: a?.map((e) => e.tagid) || [],
         instanceNum: r,
@@ -673,10 +681,10 @@ function Yi(e) {
       onlyOneDiscountPct: u,
       strDoubleCapsuleMessage: d,
     } = e,
-    { data: f } = yt(t),
-    { bIsOwned: p } = jt(t);
+    { data: f } = rt(t),
+    { bIsOwned: p } = st(t);
   return i && f && f.item_type == 0 && f.appid
-    ? (0, H.jsx)(Pt, { appid: f.appid, bIsMuted: l })
+    ? (0, H.jsx)(lt, { appid: f.appid, bIsMuted: l })
     : a
       ? null
       : (0, H.jsx)($i, {
@@ -744,7 +752,7 @@ function $i(e) {
     } = e,
     d = (0, V.useRef)(null),
     [f, p] = (0, V.useState)(!1),
-    { data: m } = yt(t);
+    { data: m } = rt(t);
   if (
     ((0, V.useEffect)(() => {
       d.current && p(d.current.offsetWidth < 370);
@@ -762,7 +770,7 @@ function $i(e) {
           children: [
             o && (0, H.jsx)(ta, { creatorAccountID: o, ...e }),
             l &&
-              (0, H.jsx)(Gt, {
+              (0, H.jsx)(gt, {
                 id: t,
                 className: b(`RAahmG4F6sc-`, `oqhyMK1Krt0-`),
               }),
@@ -773,7 +781,7 @@ function $i(e) {
                 className: b(`RAahmG4F6sc-`, `GRw4r5TpD5s-`),
               }),
             !i &&
-              (0, H.jsx)(Et, {
+              (0, H.jsx)(vt, {
                 id: t,
                 bMinimizePlatforms: f,
                 bHideWindows: !0,
@@ -781,7 +789,7 @@ function $i(e) {
             !n &&
               (0, H.jsx)(`span`, {
                 className: `_0MLgqm-W-nA-`,
-                children: (0, H.jsx)(Nt, {
+                children: (0, H.jsx)(_t, {
                   id: t,
                   bShowInLibrary: r,
                   onlyOneDiscountPct: c,
@@ -795,24 +803,24 @@ function $i(e) {
 }
 function ea(e) {
   let { id: t } = e,
-    { data: n } = yt(t);
+    { data: n } = rt(t);
   return n?.name
-    ? (0, H.jsx)(`div`, { className: Ft, children: n.name })
+    ? (0, H.jsx)(`div`, { className: pt, children: n.name })
     : null;
 }
 function ta(e) {
   let { creatorAccountID: t, strClassName: n } = e,
     r = (0, V.useMemo)(() => ({ creatorid: t }), [t]),
-    { data: i } = yt(r),
-    { data: a } = bt(r);
+    { data: i } = rt(r),
+    { data: a } = it(r);
   if (!i) return null;
   let o = Zi(a?.clan_avatar, `Medium`),
     s = i.name || ``;
   return (0, H.jsxs)(`div`, {
-    className: b(Ut, n),
+    className: b(yt, n),
     children: [
-      (0, H.jsx)(`img`, { className: b(Mt), src: o, alt: s }),
-      (0, H.jsx)(`span`, { className: zt, children: s }),
+      (0, H.jsx)(`img`, { className: b(Ct), src: o, alt: s }),
+      (0, H.jsx)(`span`, { className: ft, children: s }),
     ],
   });
 }
@@ -861,11 +869,11 @@ function U(e) {
                 e.bHighlightGPRequired && `XXKNqeXLmoo-`,
                 e.bPersonalized && `aYsYtJOhj9Q-`,
               ),
-              children: j(e.strLocalizationToken),
+              children: M(e.strLocalizationToken),
             }),
             e.strTooltipString &&
-              (0, H.jsx)(Ue, {
-                toolTipContent: j(e.strTooltipString),
+              (0, H.jsx)(Me, {
+                toolTipContent: M(e.strTooltipString),
                 className: `fGXAfQIw1s8-`,
                 children: (0, H.jsx)(`span`, {
                   className: `Tu69Vg196Wk-`,
@@ -888,7 +896,7 @@ function _a(e) {
 }
 function va() {
   return (0, H.jsx)(U, {
-    tagImage: (0, H.jsx)(Ne, { className: b(ga, da), role: `presentation` }),
+    tagImage: (0, H.jsx)(Te, { className: b(ga, da), role: `presentation` }),
     strLocalizationToken: `#Store_ControllerSupport_GamepadRequired`,
     bHighlightGPRequired: !0,
     strTooltipString: `#Store_ControllerSupport_Tooltip_ControllerRequired`,
@@ -898,10 +906,10 @@ function ya() {
   return (0, H.jsxs)(`div`, {
     className: b(pa),
     children: [
-      (0, H.jsx)(st, { className: b(ma), role: `presentation` }),
+      (0, H.jsx)(Je, { className: b(ma), role: `presentation` }),
       (0, H.jsx)(`div`, {
         className: b(void 0),
-        children: j(`#Store_ControllerSupport_GamepadPreferred`),
+        children: M(`#Store_ControllerSupport_GamepadPreferred`),
       }),
     ],
   });
@@ -931,7 +939,7 @@ function xa(e) {
     } = e,
     m = [];
   if (n && r && i && a) {
-    let e = (0, H.jsx)(Le, {
+    let e = (0, H.jsx)(Oe, {
         className: da,
         controllerType: 34,
         partial: !o,
@@ -955,7 +963,7 @@ function xa(e) {
     );
   } else {
     if (n) {
-      let e = (0, H.jsx)(Le, {
+      let e = (0, H.jsx)(Oe, {
         className: da,
         controllerType: 34,
         partial: !o,
@@ -992,7 +1000,7 @@ function xa(e) {
           );
     }
     if (r) {
-      let e = (0, H.jsx)(Le, {
+      let e = (0, H.jsx)(Oe, {
         className: da,
         controllerType: 45,
         partial: !o,
@@ -1036,14 +1044,14 @@ function xa(e) {
         children: [
           (0, H.jsx)(`div`, {
             className: `_1jp-rCKW9iQ-`,
-            children: j(
+            children: M(
               o
                 ? `#Store_ControllerSupport_FullController`
                 : `#Store_ControllerSupport_PartialController`,
             ),
           }),
           (0, H.jsx)(U, {
-            tagImage: (0, H.jsx)(Le, {
+            tagImage: (0, H.jsx)(Oe, {
               className: `TP4hd63bK9g-`,
               controllerType: 32,
               partial: !o,
@@ -1058,7 +1066,7 @@ function xa(e) {
           m,
           c &&
             (0, H.jsx)(U, {
-              tagImage: (0, H.jsx)(ze, {
+              tagImage: (0, H.jsx)(Ae, {
                 className: `kFzhb-mNMzc-`,
                 bGreyOutRightSide: !o,
                 role: `presentation`,
@@ -1069,7 +1077,7 @@ function xa(e) {
             }),
           ((!p && !t) || (!c && l && !f)) &&
             (0, H.jsx)(U, {
-              tagImage: (0, H.jsx)(Te, {
+              tagImage: (0, H.jsx)(ve, {
                 className: `kFzhb-mNMzc-`,
                 role: `presentation`,
               }),
@@ -1173,7 +1181,7 @@ function Pa(e) {
     ],
     c = a,
     l = (0, H.jsx)(`div`, {
-      children: (0, H.jsx)(Fe, {
+      children: (0, H.jsx)(De, {
         labelId: null,
         value: c,
         onChange: (e) => {
@@ -1182,14 +1190,14 @@ function Pa(e) {
         },
         children: s.map((e) =>
           (0, H.jsxs)(
-            je,
+            Ce,
             {
               value: e.id,
               children: [
                 (0, H.jsx)(`div`, {
                   className: b(Ea, c == e.id && `WcqiysDrcMg-`),
                 }),
-                (0, H.jsx)(`div`, { className: Da, children: j(e.locString) }),
+                (0, H.jsx)(`div`, { className: Da, children: M(e.locString) }),
               ],
             },
             e.id,
@@ -1200,15 +1208,15 @@ function Pa(e) {
     u = (0, H.jsxs)(`div`, {
       children: [
         (0, H.jsx)(`p`, {
-          children: j(`#ControllerSupportModal_PgOne_Instructions`),
+          children: M(`#ControllerSupportModal_PgOne_Instructions`),
         }),
         (0, H.jsx)(`p`, {
-          children: j(`#ControllerSupportModal_PgOne_Instructions_VR`),
+          children: M(`#ControllerSupportModal_PgOne_Instructions_VR`),
         }),
       ],
     });
   return (0, H.jsx)(Ua, {
-    strStepName: j(`#ControllerSupportModal_StepString`, t + 1),
+    strStepName: M(`#ControllerSupportModal_StepString`, t + 1),
     strStepSubHeaderToken: `#ControllerSupportModal_PgOne_Header`,
     strInstructionsToken: u,
     strQuestionToken: `#ControllerSupportModal_PgOne_Question`,
@@ -1255,20 +1263,20 @@ function Fa(e) {
     ),
     l = a,
     u = (0, H.jsx)(`div`, {
-      children: (0, H.jsx)(Fe, {
+      children: (0, H.jsx)(De, {
         labelId: null,
         value: l,
         onChange: c,
         children: s.map((e) =>
           (0, H.jsxs)(
-            je,
+            Ce,
             {
               value: e.id,
               children: [
                 (0, H.jsx)(`div`, {
                   className: b(Ea, l == e.id && `WcqiysDrcMg-`),
                 }),
-                (0, H.jsx)(`div`, { className: Da, children: j(e.locString) }),
+                (0, H.jsx)(`div`, { className: Da, children: M(e.locString) }),
               ],
             },
             e.id,
@@ -1279,29 +1287,29 @@ function Fa(e) {
     d = (0, H.jsxs)(`div`, {
       children: [
         (0, H.jsx)(`p`, {
-          children: j(`#ControllerSupportModal_PgTwo_Instructions`),
+          children: M(`#ControllerSupportModal_PgTwo_Instructions`),
         }),
         (0, H.jsxs)(`ol`, {
           children: [
             (0, H.jsx)(`li`, {
-              children: j(`#ControllerSupportModal_PgTwo_Instructions_pt1`),
+              children: M(`#ControllerSupportModal_PgTwo_Instructions_pt1`),
             }),
             (0, H.jsx)(`li`, {
-              children: j(`#ControllerSupportModal_PgThree_Instructions_pt1`),
+              children: M(`#ControllerSupportModal_PgThree_Instructions_pt1`),
             }),
             (0, H.jsx)(`li`, {
-              children: j(`#ControllerSupportModal_PgTwo_Instructions_pt4`),
+              children: M(`#ControllerSupportModal_PgTwo_Instructions_pt4`),
             }),
             (0, H.jsx)(`li`, {
-              children: j(`#ControllerSupportModal_PgTwo_Instructions_pt5`),
+              children: M(`#ControllerSupportModal_PgTwo_Instructions_pt5`),
             }),
           ],
         }),
       ],
     });
   return (0, H.jsx)(Ua, {
-    stepIMG: (0, H.jsx)(xe, { type: `xbox` }),
-    strStepName: j(`#ControllerSupportModal_StepString`, t + 1),
+    stepIMG: (0, H.jsx)(he, { type: `xbox` }),
+    strStepName: M(`#ControllerSupportModal_StepString`, t + 1),
     strStepSubHeaderToken: `#ControllerSupportModal_PgTwo_Header`,
     strInstructionsToken: d,
     strQuestionToken: `#ControllerSupportModal_PgTwo_Question`,
@@ -1368,11 +1376,11 @@ function Ia(e) {
     o = (0, H.jsx)(`div`, {
       children: i.map((e) =>
         (0, H.jsx)(
-          A,
+          k,
           {
             checked: e.bValue,
             onChange: (t) => a(t ? e.settings : e.invertedSettings),
-            label: j(e.locString),
+            label: M(e.locString),
           },
           e.id,
         ),
@@ -1381,15 +1389,15 @@ function Ia(e) {
     s = (0, H.jsxs)(`div`, {
       children: [
         (0, H.jsx)(`p`, {
-          children: j(`#ControllerSupportModal_PgThree_Instructions`),
+          children: M(`#ControllerSupportModal_PgThree_Instructions`),
         }),
         (0, H.jsx)(`ol`, {
           children: (0, H.jsx)(`li`, {
-            children: j(`#ControllerSupportModal_PgThree_Instructions_pt1`),
+            children: M(`#ControllerSupportModal_PgThree_Instructions_pt1`),
           }),
         }),
         (0, H.jsx)(`p`, {
-          children: M(
+          children: N(
             `#ControllerSupportModal_PgThree_Instructions_note`,
             (0, H.jsx)(`span`, { style: { fontWeight: `bold` } }),
           ),
@@ -1397,8 +1405,8 @@ function Ia(e) {
       ],
     });
   return (0, H.jsx)(Ua, {
-    stepIMG: (0, H.jsx)(xe, { type: `ps4` }),
-    strStepName: j(`#ControllerSupportModal_StepString`, t + 1),
+    stepIMG: (0, H.jsx)(he, { type: `ps4` }),
+    strStepName: M(`#ControllerSupportModal_StepString`, t + 1),
     strStepSubHeaderToken: `#ControllerSupportModal_PgThree_Header`,
     strInstructionsToken: s,
     strQuestionToken: `#ControllerSupportModal_PgThree_Question`,
@@ -1434,21 +1442,21 @@ function La(e) {
     },
     l = a,
     u = (0, H.jsx)(`div`, {
-      children: (0, H.jsx)(Fe, {
+      children: (0, H.jsx)(De, {
         labelId: null,
         value: l,
         onChange: c,
         classNames: void 0,
         children: s.map((e) =>
           (0, H.jsxs)(
-            je,
+            Ce,
             {
               value: e.id,
               children: [
                 (0, H.jsx)(`div`, {
                   className: b(Ea, l == e.id && `WcqiysDrcMg-`),
                 }),
-                (0, H.jsx)(`div`, { className: Da, children: j(e.locString) }),
+                (0, H.jsx)(`div`, { className: Da, children: M(e.locString) }),
               ],
             },
             e.id,
@@ -1459,28 +1467,28 @@ function La(e) {
     d = (0, H.jsxs)(`div`, {
       children: [
         (0, H.jsx)(`p`, {
-          children: j(`#ControllerSupportModal_PgFour_Instructions`),
+          children: M(`#ControllerSupportModal_PgFour_Instructions`),
         }),
         (0, H.jsxs)(`ol`, {
           children: [
             (0, H.jsx)(`li`, {
-              children: j(`#ControllerSupportModal_PgFour_Instructions_pt1`),
+              children: M(`#ControllerSupportModal_PgFour_Instructions_pt1`),
             }),
             (0, H.jsx)(`li`, {
-              children: j(`#ControllerSupportModal_PgFour_Instructions_pt2`),
+              children: M(`#ControllerSupportModal_PgFour_Instructions_pt2`),
             }),
             (0, H.jsx)(`li`, {
-              children: j(`#ControllerSupportModal_PgFour_Instructions_pt3`),
+              children: M(`#ControllerSupportModal_PgFour_Instructions_pt3`),
             }),
           ],
         }),
         (0, H.jsx)(`p`, {
-          children: j(`#ControllerSupportModal_PgFour_Instructions_note`),
+          children: M(`#ControllerSupportModal_PgFour_Instructions_note`),
         }),
       ],
     });
   return (0, H.jsx)(Ua, {
-    strStepName: j(`#ControllerSupportModal_StepString`, t + 1),
+    strStepName: M(`#ControllerSupportModal_StepString`, t + 1),
     strStepSubHeaderToken: `#ControllerSupportModal_PgFour_Header`,
     strInstructionsToken: d,
     strQuestionToken: `#ControllerSupportModal_PgFour_Question`,
@@ -1499,7 +1507,7 @@ function Ra(e) {
         ? `#ControllerSupportModal_PgFive_Question`
         : `#ControllerSupportModal_PgFive_QuestionNoController`;
   return (0, H.jsx)(Ua, {
-    strStepName: j(`#ControllerSupportModal_StepString`, 5),
+    strStepName: M(`#ControllerSupportModal_StepString`, 5),
     strStepSubHeaderToken: `#ControllerSupportModal_PgFive_Header`,
     strInstructionsToken: void 0,
     strQuestionToken: r,
@@ -1594,7 +1602,7 @@ function Ba(e) {
   let C = (0, H.jsx)(Ha, {
       nPageIdx: d,
       nPages: 5,
-      strHeaderText: j(`#ControllerSupportModal_Title`),
+      strHeaderText: M(`#ControllerSupportModal_Title`),
     }),
     w = d == 4;
   return (0, H.jsx)(Va.Provider, {
@@ -1617,7 +1625,7 @@ function Ha(e) {
     className: b(void 0),
     children: [
       !1,
-      (0, H.jsx)(`div`, { className: ka, children: j(r) }),
+      (0, H.jsx)(`div`, { className: ka, children: M(r) }),
       (0, H.jsx)(`div`, {
         className: b(Oa, n == t - 1 && `WmNSSwbcAEk-`),
         children:
@@ -1653,19 +1661,19 @@ var Ua = V.memo(function (e) {
             }),
           (0, H.jsxs)(`div`, {
             className: ja,
-            children: [t, (0, H.jsx)(it, { children: j(n) })],
+            children: [t, (0, H.jsx)(Ke, { children: M(n) })],
           }),
         ],
       }),
       i && (0, H.jsx)(`div`, { className: `Ef5RrILbX5A-`, children: i }),
       (0, H.jsx)(`div`, {
         className: Ma,
-        children: M(a, (0, H.jsx)(`span`, { style: { fontWeight: `bold` } })),
+        children: N(a, (0, H.jsx)(`span`, { style: { fontWeight: `bold` } })),
       }),
-      (0, H.jsxs)(Je, {
+      (0, H.jsxs)(Fe, {
         children: [
-          (0, H.jsx)(lt, { children: o }),
-          (0, H.jsx)(lt, { children: s }),
+          (0, H.jsx)(Xe, { children: o }),
+          (0, H.jsx)(Xe, { children: s }),
         ],
       }),
     ],
@@ -1685,8 +1693,8 @@ function Wa(e) {
     className: Sa,
     children: [
       i,
-      (0, H.jsx)(ke, { className: Ta, children: r }),
-      (0, H.jsx)(tt, {
+      (0, H.jsx)(Se, { className: Ta, children: r }),
+      (0, H.jsx)(Ue, {
         className: Ca,
         bCancelDisabled: !n,
         onCancel: n,
@@ -1709,16 +1717,16 @@ function Ga(e) {
   return (0, H.jsxs)(H.Fragment, {
     children: [
       n && (0, H.jsx)(Ba, { appid: t, onClose: a, onCommit: a, params: e }),
-      (0, H.jsxs)(ke, {
+      (0, H.jsxs)(Se, {
         children: [
           (0, H.jsx)(`div`, {
             className: ia,
-            children: j(`#App_Landing_ControllerSupport_WizardPrompt_Desc`),
+            children: M(`#App_Landing_ControllerSupport_WizardPrompt_Desc`),
           }),
           e.bControllerSupportWizardComplete &&
             (0, H.jsx)(`div`, {
               className: `_5MTf-osqPjQ-`,
-              children: j(
+              children: M(
                 `#App_Landing_ControllerSupport_WizardPrompt_CustomerView`,
               ),
             }),
@@ -1751,7 +1759,7 @@ function Ga(e) {
                 }),
                 (0, H.jsx)(`div`, {
                   className: `aUzBfV7Mr8c-`,
-                  children: (0, H.jsx)(we, {}),
+                  children: (0, H.jsx)(ze, {}),
                 }),
                 (0, H.jsx)(`div`, {
                   className: b(`eZGIk5Qqo00-`, `-MtRKHZ31n4-`),
@@ -1763,29 +1771,29 @@ function Ga(e) {
       (0, H.jsx)(`br`, {}),
       (0, H.jsx)(`div`, {
         className: ia,
-        children: j(`#App_Landing_ControllerSupport_WizardPrompt_Upcoming`),
+        children: M(`#App_Landing_ControllerSupport_WizardPrompt_Upcoming`),
       }),
     ],
   });
 }
 function Ka(e) {
   return (0, H.jsx)(`div`, {
-    children: (0, H.jsxs)(ke, {
+    children: (0, H.jsxs)(Se, {
       children: [
-        (0, H.jsx)(Re, {
+        (0, H.jsx)(ke, {
           children: (0, H.jsx)(`div`, {
             className: aa,
-            children: j(
+            children: M(
               `#App_Landing_ControllerSupport_WizardPrompt_StatusNotStarted`,
             ),
           }),
         }),
-        (0, H.jsxs)(ct, {
+        (0, H.jsxs)(Ye, {
           className: oa,
           onClick: e.onClick,
           children: [
             ` `,
-            j(`#App_Landing_ControllerSupport_WizardPrompt_EditButton`),
+            M(`#App_Landing_ControllerSupport_WizardPrompt_EditButton`),
             ` `,
           ],
         }),
@@ -1795,22 +1803,22 @@ function Ka(e) {
 }
 function qa(e) {
   return (0, H.jsx)(`div`, {
-    children: (0, H.jsxs)(ke, {
+    children: (0, H.jsxs)(Se, {
       children: [
-        (0, H.jsx)(Re, {
+        (0, H.jsx)(ke, {
           children: (0, H.jsx)(`div`, {
             className: aa,
-            children: j(
+            children: M(
               `#App_Landing_ControllerSupport_WizardPrompt_StatusNoController`,
             ),
           }),
         }),
-        (0, H.jsxs)(k, {
+        (0, H.jsxs)(O, {
           className: oa,
           onClick: e.onClick,
           children: [
             ` `,
-            j(`#App_Landing_ControllerSupport_WizardPrompt_EditButton`),
+            M(`#App_Landing_ControllerSupport_WizardPrompt_EditButton`),
             ` `,
           ],
         }),
@@ -1853,54 +1861,54 @@ function Ya(e) {
     children: [
       (0, H.jsx)(Xa, {
         fnInsertText: i,
-        tooltip: j(`#FormattingToolbar_Bold`),
+        tooltip: M(`#FormattingToolbar_Bold`),
         start: `[b]`,
         end: `[/b]`,
-        children: (0, H.jsx)(nt, {}),
-      }),
-      (0, H.jsx)(Xa, {
-        fnInsertText: i,
-        tooltip: j(`#FormattingToolbar_Italic`),
-        start: `[i]`,
-        end: `[/i]`,
-        children: (0, H.jsx)(et, {}),
-      }),
-      (0, H.jsx)(Xa, {
-        fnInsertText: i,
-        tooltip: j(`#FormattingToolbar_Underline`),
-        start: `[u]`,
-        end: `[/u]`,
-        children: (0, H.jsx)(Ce, {}),
-      }),
-      (0, H.jsx)(Xr, {}),
-      (0, H.jsx)(Xa, {
-        fnInsertText: a,
-        tooltip: j(`#FormattingToolbar_BulletedList`),
-        start: `[list][*]`,
-        end: `[/list]`,
-        children: (0, H.jsx)(Ke, {}),
-      }),
-      (0, H.jsx)(Xa, {
-        fnInsertText: i,
-        tooltip: j(`#FormattingToolbar_HeadingLevel2`),
-        start: `[h2]`,
-        end: `[/h2]`,
-        children: (0, H.jsx)(ft, {}),
-      }),
-      (0, H.jsx)(Xr, {}),
-      (0, H.jsx)(Xa, {
-        fnInsertText: i,
-        tooltip: j(`#FormattingToolbar_InsertLink`),
-        start: `[url]`,
-        end: `[/url]`,
         children: (0, H.jsx)(We, {}),
       }),
       (0, H.jsx)(Xa, {
         fnInsertText: i,
-        tooltip: j(`#EventEditor_InsertImage`),
+        tooltip: M(`#FormattingToolbar_Italic`),
+        start: `[i]`,
+        end: `[/i]`,
+        children: (0, H.jsx)(He, {}),
+      }),
+      (0, H.jsx)(Xa, {
+        fnInsertText: i,
+        tooltip: M(`#FormattingToolbar_Underline`),
+        start: `[u]`,
+        end: `[/u]`,
+        children: (0, H.jsx)(_e, {}),
+      }),
+      (0, H.jsx)(Xr, {}),
+      (0, H.jsx)(Xa, {
+        fnInsertText: a,
+        tooltip: M(`#FormattingToolbar_BulletedList`),
+        start: `[list][*]`,
+        end: `[/list]`,
+        children: (0, H.jsx)(Pe, {}),
+      }),
+      (0, H.jsx)(Xa, {
+        fnInsertText: i,
+        tooltip: M(`#FormattingToolbar_HeadingLevel2`),
+        start: `[h2]`,
+        end: `[/h2]`,
+        children: (0, H.jsx)(Qe, {}),
+      }),
+      (0, H.jsx)(Xr, {}),
+      (0, H.jsx)(Xa, {
+        fnInsertText: i,
+        tooltip: M(`#FormattingToolbar_InsertLink`),
+        start: `[url]`,
+        end: `[/url]`,
+        children: (0, H.jsx)(Ne, {}),
+      }),
+      (0, H.jsx)(Xa, {
+        fnInsertText: i,
+        tooltip: M(`#EventEditor_InsertImage`),
         start: `[img]`,
         end: `[/img]`,
-        children: (0, H.jsx)(ye, {}),
+        children: (0, H.jsx)(me, {}),
       }),
       (0, H.jsx)(oi, {}),
       r,
@@ -1914,20 +1922,20 @@ function Xa(e) {
 function Za(e) {
   let { language: t, value: n, refTextArea: r } = e,
     i = V.useCallback((e) => n.Set(e.currentTarget.value), [n]),
-    a = le(n),
+    a = re(n),
     o = V.useCallback(
       (e) => {
-        ie(r, e?.textarea);
+        de(r, e?.textarea);
       },
       [r],
     );
-  return (0, H.jsx)(rt, {
+  return (0, H.jsx)(Ge, {
     className: ei,
     ref: o,
     nMinHeight: 96,
     value: a,
     onChange: i,
-    lang: ut(t),
+    lang: Qt(t),
   });
 }
 function Qa(e, t, n, r, i) {
@@ -1966,12 +1974,12 @@ function eo(e) {
   }
 }
 var to = V.lazy(() =>
-  Be(
+  Yt(
     () => import(`./chunk~e97d53a9c62.js`),
     __vite__mapDeps([
       0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20,
       21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38,
-      39, 40, 41, 42, 43, 44,
+      39, 40, 41, 42, 43, 44, 45, 46, 47,
     ]),
     import.meta.url,
   ),
@@ -1996,14 +2004,14 @@ function no(e) {
     } = ii(c, n, r, i),
     m = ro(),
     h = $r(),
-    g = a == `aboutthegame` ? (0, H.jsx)(ai, { children: j(eo(s)) }) : void 0;
+    g = a == `aboutthegame` ? (0, H.jsx)(ai, { children: M(eo(s)) }) : void 0;
   return (0, H.jsxs)(`div`, {
     className: ti,
     children: [
       a == `aboutthegame` && (0, H.jsx)(io, {}),
       a == `aboutthegame` && !h && (0, H.jsx)(ao, {}),
       (0, H.jsxs)(
-        pe,
+        dn,
         {
           children: [
             ` `,
@@ -2035,22 +2043,22 @@ function ro() {
 function io() {
   let e = $r(),
     t = si();
-  return (0, H.jsx)(A, {
+  return (0, H.jsx)(k, {
     style: { width: `fit-content` },
     checked: e,
-    label: j(`#StoreAdmin_GameDescription_UseRichEditor`),
+    label: M(`#StoreAdmin_GameDescription_UseRichEditor`),
     onChange: t,
   });
 }
 function ao() {
   return (0, H.jsxs)(`div`, {
     children: [
-      He(
+      Jt(
         `#StoreAdmin_GameDescription_PlainEditorImageInstructions1`,
-        (0, H.jsx)(Oe, { className: `inline_svg` }),
+        (0, H.jsx)(xe, { className: `inline_svg` }),
       ),
       (0, H.jsx)(`br`, {}),
-      j(`#StoreAdmin_GameDescription_PlainEditorImageInstructions2`),
+      M(`#StoreAdmin_GameDescription_PlainEditorImageInstructions2`),
       (0, H.jsx)(`br`, {}),
       (0, H.jsx)(`br`, {}),
     ],
@@ -2076,21 +2084,21 @@ function mo(e) {
     }, [n]),
     r
       ? null
-      : (0, H.jsxs)(pe, {
+      : (0, H.jsxs)(dn, {
           children: [
             (0, H.jsxs)(`div`, {
               className: `instructions`,
               children: [
                 (0, H.jsxs)(`h2`, {
                   children: [
-                    j(`#Create_Home_Title`),
+                    M(`#Create_Home_Title`),
                     ` `,
                     (0, H.jsx)(`span`, {
                       className: `small`,
                       children: (0, H.jsx)(`a`, {
                         href: `${l.STORE_BASE_URL}news/group/4145017/view/4578559379959234050`,
                         target: `_blank`,
-                        children: j(`#AssetRequest_General_SeeDocs`),
+                        children: M(`#AssetRequest_General_SeeDocs`),
                       }),
                     }),
                   ],
@@ -2099,7 +2107,7 @@ function mo(e) {
                 !t || t.length == 0
                   ? (0, H.jsx)(`div`, {
                       className: lo,
-                      children: M(
+                      children: N(
                         `#Create_Home_None`,
                         (0, H.jsx)(`a`, {
                           href: `${l.PARTNER_BASE_URL}doc/store/creator_homepage`,
@@ -2139,7 +2147,7 @@ function go(e) {
         let n = t.find((t) => t.linkname == e);
         if (n)
           return {
-            clan_account_id: new he(n.clan_steamid).GetAccountID(),
+            clan_account_id: new le(n.clan_steamid).GetAccountID(),
             sort_order: `salesrank`,
             featured_appids: void 0,
           };
@@ -2164,7 +2172,7 @@ function go(e) {
     c = (0, V.useMemo)(() => {
       if (a.clan_account_id == -1) {
         let e = new Set();
-        t.forEach((t) => e.add(new he(t.clan_steamid).GetAccountID()));
+        t.forEach((t) => e.add(new le(t.clan_steamid).GetAccountID()));
         let n = [];
         return (
           e.forEach((e) => {
@@ -2172,7 +2180,7 @@ function go(e) {
             n.push({
               name: t?.group_name || `` + e,
               key: `clanid` + e,
-              contents: (0, H.jsx)(pe, {
+              contents: (0, H.jsx)(dn, {
                 children: (0, H.jsx)(To, {
                   creatorHomeClanAccountID: e,
                   fnAddAppToFeaturedAppList: s,
@@ -2189,11 +2197,11 @@ function go(e) {
     }, [i, s, a.clan_account_id, a.featured_appids, t]);
   return (0, H.jsxs)(`div`, {
     children: [
-      (0, H.jsx)(`div`, { children: j(`#Create_Home_Desc`) }),
+      (0, H.jsx)(`div`, { children: M(`#Create_Home_Desc`) }),
       (0, H.jsx)(`br`, {}),
       (0, H.jsx)(`div`, {
         className: sr,
-        children: j(`#Create_Home_SelectedSource`),
+        children: M(`#Create_Home_SelectedSource`),
       }),
       (0, H.jsx)(wo, { rgCreatorHomes: t, oFeatured: a, fnSetFeatured: o }),
       (0, H.jsx)(`div`, {
@@ -2211,7 +2219,7 @@ function go(e) {
                     })
                   : (0, H.jsx)(Vn, { tabs: c }),
             })
-          : (0, H.jsx)(`span`, { children: j(`#Create_Home_Selected_None`) }),
+          : (0, H.jsx)(`span`, { children: M(`#Create_Home_Selected_None`) }),
       }),
       (0, H.jsxs)(`div`, {
         className: void 0,
@@ -2355,15 +2363,15 @@ function yo(e) {
       [c, l, i],
     );
   return !c || l == 1
-    ? (0, H.jsx)(Wn, { size: `small`, string: j(`#Loading`) })
+    ? (0, H.jsx)(Wn, { size: `small`, string: M(`#Loading`) })
     : (0, H.jsxs)(`div`, {
         className: uo,
         children: [
           (0, H.jsx)(`div`, {
             className: `DialogLabel`,
-            children: j(`#Create_Home_ManuallyFeature`),
+            children: M(`#Create_Home_ManuallyFeature`),
           }),
-          (0, H.jsx)(`div`, { children: j(`#Create_Home_Select_App_Desc`) }),
+          (0, H.jsx)(`div`, { children: M(`#Create_Home_Select_App_Desc`) }),
           (0, H.jsxs)(`div`, {
             className: po,
             children: [
@@ -2372,19 +2380,19 @@ function yo(e) {
                 classNamePrefix: `react-select`,
                 isSearchable: !0,
                 isMulti: !1,
-                placeholder: j(`#Create_Home_Select_App`),
+                placeholder: M(`#Create_Home_Select_App`),
                 options: u,
                 value: u.find((e) => e.value === o),
                 onChange: (e) => s(e.value),
                 controlShouldRenderValue: !!o,
               }),
-              (0, H.jsx)(ct, {
+              (0, H.jsx)(Ye, {
                 disabled: !o,
                 onClick: () => {
                   ((n && n.findIndex((e) => e === o) != -1) || r(t, o),
                     s(null));
                 },
-                children: j(`#Create_Home_Add_App`),
+                children: M(`#Create_Home_Add_App`),
               }),
             ],
           }),
@@ -2403,15 +2411,15 @@ function bo(e) {
     children: [
       (0, H.jsx)(`div`, {
         className: `DialogLabel`,
-        children: j(`#Create_Home_App_Featured`),
+        children: M(`#Create_Home_App_Featured`),
       }),
       (0, H.jsxs)(`div`, {
         style: { display: `flex`, flexDirection: `column` },
         className: or,
         children: [
-          (0, H.jsx)(`p`, { children: j(`#Create_Home_App_Featured_Desc`) }),
+          (0, H.jsx)(`p`, { children: M(`#Create_Home_App_Featured_Desc`) }),
           !t || t.length == 0
-            ? (0, H.jsx)(`div`, { children: j(`#Create_Home_No_Featured`) })
+            ? (0, H.jsx)(`div`, { children: M(`#Create_Home_No_Featured`) })
             : (0, H.jsx)(Ur, {
                 items: t || [],
                 render: (e, a) =>
@@ -2438,9 +2446,9 @@ function bo(e) {
                 },
                 onMove: (e, a) => {
                   let o = [...t];
-                  re(o, e, a);
+                  oe(o, e, a);
                   let s;
-                  (n && ((s = [...n]), re(s, e, a)), r(o, s, i));
+                  (n && ((s = [...n]), oe(s, e, a)), r(o, s, i));
                 },
               }),
         ],
@@ -2453,29 +2461,29 @@ function xo(e) {
     r = (0, V.useMemo)(() => {
       let e = [];
       return (
-        e.push({ label: j(`#Featured_App_None`), data: null }),
+        e.push({ label: M(`#Featured_App_None`), data: null }),
         e.push({
-          label: j(`#Featured_App_Reason_Next`),
+          label: M(`#Featured_App_Reason_Next`),
           data: `#Featured_App_Reason_Next`,
         }),
         e.push({
-          label: j(`#Featured_App_Reason_Franchise`),
+          label: M(`#Featured_App_Reason_Franchise`),
           data: `#Featured_App_Reason_Franchise`,
         }),
         e.push({
-          label: j(`#Featured_App_Reason_Similar`),
+          label: M(`#Featured_App_Reason_Similar`),
           data: `#Featured_App_Reason_Similar`,
         }),
         e.push({
-          label: j(`#Featured_App_Reason_Upcoming`),
+          label: M(`#Featured_App_Reason_Upcoming`),
           data: `#Featured_App_Reason_Upcoming`,
         }),
         e.push({
-          label: j(`#Featured_App_Reason_YouMight`),
+          label: M(`#Featured_App_Reason_YouMight`),
           data: `#Featured_App_Reason_YouMight`,
         }),
         e.push({
-          label: j(`#Featured_App_Reason_LatestEdition`),
+          label: M(`#Featured_App_Reason_LatestEdition`),
           data: `#Featured_App_Reason_LatestEdition`,
         }),
         e
@@ -2483,9 +2491,9 @@ function xo(e) {
     }, []);
   return (0, H.jsx)(`div`, {
     className: lo,
-    children: (0, H.jsx)(Ee, {
-      label: j(`#Featured_App_Name`),
-      tooltip: j(`#Featured_App_Tooltip`),
+    children: (0, H.jsx)(ye, {
+      label: M(`#Featured_App_Name`),
+      tooltip: M(`#Featured_App_Tooltip`),
       rgOptions: r,
       selectedOption: t || null,
       onChange: (e) => {
@@ -2517,7 +2525,7 @@ function So(e) {
             className: so,
             children: [
               (0, H.jsx)(`div`, {
-                children: j(`#Create_Home_Missing_Capsule`),
+                children: M(`#Create_Home_Missing_Capsule`),
               }),
               (0, H.jsxs)(`div`, { children: [`appid: (`, t, `)`] }),
             ],
@@ -2528,9 +2536,9 @@ function So(e) {
           children: [
             (0, H.jsx)(`div`, {
               className: `DialogLabel`,
-              children: j(`#Create_Home_App_FeaturedSource`),
+              children: M(`#Create_Home_App_FeaturedSource`),
             }),
-            (0, H.jsx)(en, {
+            (0, H.jsx)(Pt, {
               creatorID: o,
               bShowTagline: !1,
               bHideCreatorType: !0,
@@ -2556,13 +2564,13 @@ function wo(e) {
   let { rgCreatorHomes: t, oFeatured: n, fnSetFeatured: r } = e,
     i = (0, V.useMemo)(() => {
       let e = new Set();
-      t.forEach((t) => e.add(new he(t.clan_steamid).GetAccountID()));
+      t.forEach((t) => e.add(new le(t.clan_steamid).GetAccountID()));
       let n = [];
       return (
         n.push({
-          label: j(`#Create_Home_None_Selected`),
+          label: M(`#Create_Home_None_Selected`),
           data: 0,
-          tooltip: j(`#Create_Home_None_Selected_ttip`),
+          tooltip: M(`#Create_Home_None_Selected_ttip`),
         }),
         e.forEach((e) => {
           let t = zr.GetClanInfoByClanAccountID(e);
@@ -2570,16 +2578,16 @@ function wo(e) {
         }),
         n.length > 2 &&
           n.push({
-            label: j(`#Create_Home_All_Creators`) + ` (?)`,
+            label: M(`#Create_Home_All_Creators`) + ` (?)`,
             data: -1,
-            tooltip: j(`#Create_Home_All_Creators_ttip`),
+            tooltip: M(`#Create_Home_All_Creators_ttip`),
           }),
         n
       );
     }, [t]);
   return (0, H.jsx)(`div`, {
     className: lo,
-    children: (0, H.jsx)(Ee, {
+    children: (0, H.jsx)(ye, {
       rgOptions: i,
       selectedOption: n?.clan_account_id || 0,
       onChange: (e) => {
@@ -2604,7 +2612,7 @@ function To(e) {
     (0, H.jsxs)(`div`, {
       className: void 0,
       children: [
-        (0, H.jsx)(en, {
+        (0, H.jsx)(Pt, {
           creatorID: n,
           bShowTagline: !0,
           bHideCreatorType: !0,
@@ -2619,41 +2627,41 @@ function To(e) {
 }
 function Eo(e) {
   let { oFeatured: t, fnSetFeatured: n } = e;
-  return (0, H.jsxs)(Ve, {
+  return (0, H.jsxs)(je, {
     children: [
       (0, H.jsx)(`br`, {}),
       (0, H.jsx)(`div`, {
         className: `DialogLabel`,
-        children: j(`#Create_Home_SortBy`),
+        children: M(`#Create_Home_SortBy`),
       }),
       (0, H.jsxs)(`div`, {
         style: { display: `flex`, flexDirection: `column` },
         className: or,
         children: [
-          (0, H.jsx)(`p`, { children: j(`#Create_Home_SortBy_Desc`) }),
+          (0, H.jsx)(`p`, { children: M(`#Create_Home_SortBy_Desc`) }),
           (0, H.jsxs)(`div`, {
             className: fo,
             children: [
-              (0, H.jsx)(dt, {
+              (0, H.jsx)(Ze, {
                 checked: t.sort_order == `salesrank`,
                 controlled: !0,
                 onChange: (e) => e && n({ ...t, sort_order: `salesrank` }),
-                label: j(`#Create_Home_SortBy_Sales`),
-                tooltip: j(`#Create_Home_SortBy_Sales_ttip`),
+                label: M(`#Create_Home_SortBy_Sales`),
+                tooltip: M(`#Create_Home_SortBy_Sales_ttip`),
               }),
-              (0, H.jsx)(dt, {
+              (0, H.jsx)(Ze, {
                 checked: t.sort_order == `releasedate`,
                 controlled: !0,
                 onChange: (e) => e && n({ ...t, sort_order: `releasedate` }),
-                label: j(`#Create_Home_SortBy_Release`),
-                tooltip: j(`#Create_Home_SortBy_Release_ttip`),
+                label: M(`#Create_Home_SortBy_Release`),
+                tooltip: M(`#Create_Home_SortBy_Release_ttip`),
               }),
-              (0, H.jsx)(dt, {
+              (0, H.jsx)(Ze, {
                 checked: t.sort_order == `tags`,
                 controlled: !0,
                 onChange: (e) => e && n({ ...t, sort_order: `tags` }),
-                label: j(`#Create_Home_SortBy_Tag`),
-                tooltip: j(`#Create_Home_SortBy_Tag_ttip`),
+                label: M(`#Create_Home_SortBy_Tag`),
+                tooltip: M(`#Create_Home_SortBy_Tag_ttip`),
               }),
             ],
           }),
@@ -2664,7 +2672,7 @@ function Eo(e) {
 }
 var G = v(Hn());
 function Do(e) {
-  let { data: t, isLoading: n } = Yt({
+  let { data: t, isLoading: n } = kt({
     queryKey: [`useAppDLCListPartnerSite`, e],
     queryFn: async () => {
       let t = `${l.PARTNER_BASE_URL}apps/ajaxgetdlc`,
@@ -2690,9 +2698,9 @@ function Ao(e) {
     [i, a] = (0, V.useState)(() => t);
   return (0, H.jsxs)(Ir, {
     children: [
-      (0, H.jsx)(`h2`, { children: j(`#DLC_Dependency_Title`) }),
+      (0, H.jsx)(`h2`, { children: M(`#DLC_Dependency_Title`) }),
       (0, H.jsx)(`hr`, {}),
-      (0, H.jsx)(`p`, { children: j(`#DLC_Dependency_Desc`) }),
+      (0, H.jsx)(`p`, { children: M(`#DLC_Dependency_Desc`) }),
       (0, H.jsx)(Io, {
         parentAppID: n,
         dlcAppID: r,
@@ -2780,13 +2788,13 @@ function No(e) {
 }
 var Po = [
   {
-    label: j(`#DLC_Dependency_Require`),
-    tooltip: j(`#DLC_Dependency_Require_ttip`),
+    label: M(`#DLC_Dependency_Require`),
+    tooltip: M(`#DLC_Dependency_Require_ttip`),
     data: `dlc_required`,
   },
   {
-    label: j(`#DLC_Dependency_Recommended`),
-    tooltip: j(`#DLC_Dependency_Recommended_ttip`),
+    label: M(`#DLC_Dependency_Recommended`),
+    tooltip: M(`#DLC_Dependency_Recommended_ttip`),
     data: `dlc_recommended`,
   },
 ];
@@ -2796,8 +2804,8 @@ function Fo(e) {
     appid: t.dlc_appid,
     elEditor: (0, H.jsx)(`div`, {
       className: ko,
-      children: (0, H.jsx)(Ee, {
-        label: j(`#DLC_Dependency_Relationship`),
+      children: (0, H.jsx)(ye, {
+        label: M(`#DLC_Dependency_Relationship`),
         rgOptions: Po,
         selectedOption: t.config,
         onChange: (e) => {
@@ -2831,7 +2839,7 @@ function Io(e) {
       [s, o, r],
     );
   return !o || s == 1
-    ? (0, H.jsx)(Wn, { size: `small`, string: j(`#Loading`) })
+    ? (0, H.jsx)(Wn, { size: `small`, string: M(`#Loading`) })
     : (0, H.jsxs)(`div`, {
         className: Oo,
         children: [
@@ -2840,17 +2848,17 @@ function Io(e) {
             classNamePrefix: `react-select`,
             isSearchable: !0,
             isMulti: !1,
-            placeholder: j(`#Create_Home_Select_App`),
+            placeholder: M(`#Create_Home_Select_App`),
             options: c,
             value: c.find((e) => e.value === i),
             onChange: (e) => a(e.value),
           }),
-          (0, H.jsx)(k, {
+          (0, H.jsx)(O, {
             disabled: !i,
             onClick: () => {
               (n(i), a(void 0));
             },
-            children: j(`#DLC_Dependency_Select`),
+            children: M(`#DLC_Dependency_Select`),
           }),
         ],
       });
@@ -2929,10 +2937,10 @@ function Ho(e) {
         (n[e].highlight_reason = t.highlight_reason),
         i(n));
     },
-    u = (0, H.jsx)(k, {
+    u = (0, H.jsx)(O, {
       className: Vo,
       onClick: (e) =>
-        $e(
+        Ve(
           (0, H.jsx)(Uo, {
             rgDLCItems: r,
             parentAppID: n,
@@ -2942,9 +2950,9 @@ function Ho(e) {
               i(s);
             },
           }),
-          ue(e),
+          ce(e),
         ),
-      children: j(`#StoreAdmin_Add_DLC`) + `...`,
+      children: M(`#StoreAdmin_Add_DLC`) + `...`,
     });
   return (0, H.jsxs)(H.Fragment, {
     children: [
@@ -2977,17 +2985,17 @@ function Uo(e) {
       },
       [a, r, c],
     );
-  return (0, H.jsxs)(Xe, {
-    title: j(`#StoreAdmin_Add_DLC`),
+  return (0, H.jsxs)(Le, {
+    title: M(`#StoreAdmin_Add_DLC`),
     closeModal: t,
     className: Ro,
     children: [
-      (0, H.jsx)(ke, {
+      (0, H.jsx)(Se, {
         children: (0, H.jsxs)(`div`, {
           className: Bo,
           children: [
-            (0, H.jsx)(`div`, { children: j(`#StoreAdmin_Add_DLC_Desc`) }),
-            (0, H.jsx)(tn, {
+            (0, H.jsx)(`div`, { children: M(`#StoreAdmin_Add_DLC_Desc`) }),
+            (0, H.jsx)(Ft, {
               fnSetItemID: s,
               itemType: 0,
               fnFilterID: (e) =>
@@ -3016,28 +3024,28 @@ function Uo(e) {
           ],
         }),
       }),
-      (0, H.jsxs)(Ye, {
+      (0, H.jsxs)(Ie, {
         className: zo,
         children: [
-          (0, H.jsx)(ct, {
+          (0, H.jsx)(Ye, {
             disabled: !a,
             onClick: () => {
               (l(!0), t && t());
             },
-            children: j(`#StoreAdmin_Add_To_Top`),
+            children: M(`#StoreAdmin_Add_To_Top`),
           }),
-          (0, H.jsx)(k, {
+          (0, H.jsx)(O, {
             disabled: !a,
             onClick: () => {
               (l(!1), t && t());
             },
-            children: j(`#StoreAdmin_Add_To_Bottom`),
+            children: M(`#StoreAdmin_Add_To_Bottom`),
           }),
-          (0, H.jsx)(k, {
+          (0, H.jsx)(O, {
             onClick: () => {
               t && t();
             },
-            children: j(`#Button_Cancel`),
+            children: M(`#Button_Cancel`),
           }),
         ],
       }),
@@ -3050,12 +3058,12 @@ function Wo(e) {
     a = n == 0 && i,
     o = V.useMemo(
       () => [
-        { label: j(`#StoreAdmin_Highlight_NoneSelected`), data: `` },
-        { label: j(`#StoreAdmin_Highlight_New`), data: 1 },
-        { label: j(`#StoreAdmin_Highlight_ComingSoon`), data: 2 },
-        { label: j(`#StoreAdmin_Highlight_PlayerFavorite`), data: 3 },
-        { label: j(`#StoreAdmin_Highlight_Recommended`), data: 4 },
-        { label: j(`#StoreAdmin_Highlight_NewPlayer`), data: 5 },
+        { label: M(`#StoreAdmin_Highlight_NoneSelected`), data: `` },
+        { label: M(`#StoreAdmin_Highlight_New`), data: 1 },
+        { label: M(`#StoreAdmin_Highlight_ComingSoon`), data: 2 },
+        { label: M(`#StoreAdmin_Highlight_PlayerFavorite`), data: 3 },
+        { label: M(`#StoreAdmin_Highlight_Recommended`), data: 4 },
+        { label: M(`#StoreAdmin_Highlight_NewPlayer`), data: 5 },
       ],
       [],
     ),
@@ -3077,33 +3085,33 @@ function Wo(e) {
       t.bRetired &&
         (0, H.jsxs)(`span`, {
           className: `KCA34Yd2Ii8-`,
-          children: [`(`, j(`#StoreAdmin_Retired`), `)`],
+          children: [`(`, M(`#StoreAdmin_Retired`), `)`],
         }),
       !t.bRetired &&
         t.bUnlisted &&
         (0, H.jsxs)(`span`, {
           className: `KCA34Yd2Ii8-`,
-          children: [`(`, j(`#StoreAdmin_Unlisted`), `)`],
+          children: [`(`, M(`#StoreAdmin_Unlisted`), `)`],
         }),
       a &&
         (0, H.jsxs)(H.Fragment, {
           children: [
-            (0, H.jsx)(A, {
+            (0, H.jsx)(k, {
               className: `XiJaNY-2OMA-`,
               checked: t.highlight,
               onClick: s,
-              label: j(`#StoreAdmin_Highlight_Checkbox`),
+              label: M(`#StoreAdmin_Highlight_Checkbox`),
             }),
             t.highlight &&
               (0, H.jsxs)(H.Fragment, {
                 children: [
                   (0, H.jsx)(`div`, {
                     className: `vp-rU-Vbl0M-`,
-                    children: j(`#StoreAdmin_Highlight_Reason`),
+                    children: M(`#StoreAdmin_Highlight_Reason`),
                   }),
                   (0, H.jsx)(`div`, {
                     className: `_3olLFH72leE-`,
-                    children: (0, H.jsx)(Me, {
+                    children: (0, H.jsx)(we, {
                       rgOptions: o,
                       onChange: c,
                       selectedOption: t.highlight_reason
@@ -3197,11 +3205,11 @@ function Yo(e) {
     classNamePrefix: `react-select`,
     isSearchable: !0,
     isMulti: !1,
-    placeholder: j(`#PinnedBundles_Placeholder`),
+    placeholder: M(`#PinnedBundles_Placeholder`),
     options: r,
     onChange: n,
     controlShouldRenderValue: !1,
-    noOptionsMessage: () => j(`#PinnedBundles_NoOptions`),
+    noOptionsMessage: () => M(`#PinnedBundles_NoOptions`),
   });
 }
 function Xo(e) {
@@ -3209,7 +3217,7 @@ function Xo(e) {
   return t.length === 0
     ? (0, H.jsx)(`div`, {
         className: Go,
-        children: j(`#PinnedBundles_NoPinnedBundles`),
+        children: M(`#PinnedBundles_NoPinnedBundles`),
       })
     : (0, H.jsx)(Ur, {
         items: t,
@@ -3238,7 +3246,7 @@ function Qo() {
   let [e, t] = (0, V.useState)(() => Zo());
   return e;
 }
-var $o = v(ln()),
+var $o = v(Ht()),
   es = 20,
   ts = 9e5,
   ns = `PackagePriceChanges`,
@@ -3272,7 +3280,7 @@ function os(e, t) {
 function ss(e) {
   let t = (0, V.useMemo)(() => Array.from(new Set(e)).filter(Boolean), [e]),
     n = (0, V.useCallback)((e) => os(t, e), [t]);
-  return _e({
+  return fe({
     queries: t.map((e) => ({
       queryKey: [ns, e],
       queryFn: () => as.load(e),
@@ -3310,7 +3318,7 @@ function ls() {
 var us = class e {
   m_rgMapProposal = new Map();
   m_nTotalItems = 0;
-  m_proposalAddRemoveCallback = new ae();
+  m_proposalAddRemoveCallback = new ie();
   GetProposals() {
     return Array.from(this.m_rgMapProposal.values());
   }
@@ -3413,7 +3421,7 @@ var us = class e {
   e([se], us.prototype, `AcceptProposal`, null));
 function ds() {
   let [e, t] = (0, V.useState)(() => us.Get().GetProposals());
-  return (ce(us.Get().GetProposalListChange(), t), e);
+  return (ue(us.Get().GetProposalListChange(), t), e);
 }
 function fs() {
   return {
@@ -3627,13 +3635,13 @@ function _c(e) {
       children: `No previously published price change`,
     });
   let r = Date.now() / 1e3 - n.time < hc;
-  return (0, H.jsx)(pt, {
+  return (0, H.jsx)($e, {
     toolTipContent: (0, H.jsx)(yc, { priceChanges: t }),
     direction: `right`,
     nDelayShowMS: 150,
     children: (0, H.jsxs)(`div`, {
       className: b(ec, r && `Q6-Pa-7lTas-`),
-      children: [`Price last published `, O(n.time), ` (`, _t(n.time), `)`],
+      children: [`Price last published `, $t(n.time), ` (`, Wt(n.time), `)`],
     }),
   });
 }
@@ -3704,13 +3712,13 @@ function bc(e) {
         children: [
           (0, H.jsxs)(`td`, {
             children: [
-              O(t.time),
-              (0, H.jsx)(`div`, { className: cc, children: _t(t.time) }),
+              $t(t.time),
+              (0, H.jsx)(`div`, { className: cc, children: Wt(t.time) }),
             ],
           }),
           (0, H.jsx)(`td`, {
             className: lc,
-            children: t.usd_amount ? ve(t.usd_amount, 1) : `--`,
+            children: t.usd_amount ? pe(t.usd_amount, 1) : `--`,
           }),
           (0, H.jsx)(`td`, { children: (0, H.jsx)(xc, { change: t }) }),
           (0, H.jsxs)(`td`, {
@@ -3765,7 +3773,7 @@ function xc(e) {
       ` `,
       Math.abs(r),
       `% from `,
-      ve(t.usd_previous, 1),
+      pe(t.usd_previous, 1),
     ],
   });
 }
@@ -3788,7 +3796,7 @@ function wc(e) {
     : (0, H.jsxs)(`div`, {
         className: Sc,
         children: [
-          (0, H.jsxs)(k, {
+          (0, H.jsxs)(O, {
             onClick: async () => {
               (o(!0),
                 i(t.packageid, t.partner_will_publish, t.proposal_key)
@@ -3805,7 +3813,7 @@ function wc(e) {
                 `, publish again to bypass check`,
               ],
             }),
-          (0, H.jsx)(k, {
+          (0, H.jsx)(O, {
             onClick: (e) => {
               let i = [];
               vs(t).length > 0 && i.push(`currency_missing`);
@@ -3817,7 +3825,7 @@ function wc(e) {
                 o.rgBelowThreshold.length > 0) &&
                 i.push(`out_of_guideline`),
                 l && Cs(l) && i.push(`within_30_days`),
-                $e((0, H.jsx)(Ec, { proposal: t, errors: i }), ue(e)));
+                Ve((0, H.jsx)(Ec, { proposal: t, errors: i }), ce(e)));
             },
             children: `Reject...`,
           }),
@@ -3838,7 +3846,7 @@ function Ec(e) {
     u = hr();
   return u.bLoading
     ? (0, H.jsx)(gr, { state: u, strDialogTitle: l, closeModal: n })
-    : (0, H.jsxs)(N, {
+    : (0, H.jsxs)(A, {
         strTitle: l,
         strDescription: `Select the appropriate reasons for rejecting this price proposal. Each will surface to the user in the reject email.`,
         bDisableBackgroundDismiss: !0,
@@ -3862,10 +3870,10 @@ function Ec(e) {
               }));
         },
         children: [
-          (0, H.jsx)(ot, { children: `Rejection type:` }),
+          (0, H.jsx)(qe, { children: `Rejection type:` }),
           Array.from(Tc.keys()).map((e) =>
             (0, H.jsx)(
-              A,
+              k,
               {
                 checked: i.includes(e),
                 onChange: (t) => {
@@ -3879,7 +3887,7 @@ function Ec(e) {
           ),
           (0, H.jsx)(`br`, {}),
           (0, H.jsx)(`hr`, {}),
-          (0, H.jsx)(ot, {
+          (0, H.jsx)(qe, {
             children: `Optionally include custom message text in rejection email`,
           }),
           (0, H.jsx)(`textarea`, {
@@ -4428,7 +4436,7 @@ var Jc;
   e.GetApplicationLogDemand = n;
 })((Jc ||= {}));
 function Yc(e, t, n) {
-  return Yt({
+  return kt({
     queryKey: [`PartnerTickets`, e, t, n],
     queryFn: async () => {
       let r = { nPublisherId: e, eHelpIssue: t, eHelpRequestType: n };
@@ -4442,8 +4450,8 @@ function Yc(e, t, n) {
   });
 }
 function Xc(e, t, n, r, i) {
-  let a = Jt();
-  return Zt({
+  let a = Ot();
+  return jt({
     mutationFn: async (a) => {
       i.fnSetLoading(!0);
       let o = new FormData();
@@ -4536,7 +4544,7 @@ function el(e) {
                     ],
                   }),
               `Created on `,
-              O(t.time_created),
+              $t(t.time_created),
             ],
           }),
           (0, H.jsx)(`br`, {}),
@@ -4544,7 +4552,7 @@ function el(e) {
           (0, H.jsx)(`div`, {}),
           !!(t.time_last_response && t.time_last_response > t.time_created) &&
             (0, H.jsxs)(`div`, {
-              children: [`Last Update `, O(t.time_last_response)],
+              children: [`Last Update `, $t(t.time_last_response)],
             }),
           (0, H.jsx)(`br`, {}),
           (0, H.jsx)(`a`, {
@@ -4560,15 +4568,15 @@ function tl(e) {
   let { nAccountIDProposer: t, packageID: n, mapPartnerPaidByPackage: r } = e,
     i = r.get(n);
   return i
-    ? (0, H.jsx)(k, {
+    ? (0, H.jsx)(O, {
         onClick: (e) =>
-          $e(
+          Ve(
             (0, H.jsx)(rl, {
               nAccountIDProposer: t,
               packageID: n,
               partnerID: i[0],
             }),
-            ue(e),
+            ce(e),
           ),
         children: `Create Ticket`,
       })
@@ -4583,7 +4591,7 @@ function rl(e) {
     [a] = Jr(t),
     [o] = yr(n, nl),
     s = (0, V.useMemo)(
-      () => he.InitFromAccountID(i, T.EUNIVERSE).ConvertTo64BitString(),
+      () => le.InitFromAccountID(i, T.EUNIVERSE).ConvertTo64BitString(),
       [i],
     ),
     [c, l] = (0, V.useState)(() => o?.GetAppID() || 0),
@@ -4601,7 +4609,7 @@ function rl(e) {
         strDialogTitle: `Create Ticket for Partner`,
         closeModal: r,
       })
-    : (0, H.jsxs)(N, {
+    : (0, H.jsxs)(A, {
         strTitle: `Create Ticket for Partner`,
         strDescription: `Create a pricing ticket for partner ${a?.name} (${t}) for Package ${n}. App ${u?.GetName() || ``} with ${c}. Please update ticket title and body`,
         bOKDisabled: !c || d.trim().length == 0 || p.trim().length == 0,
@@ -4611,21 +4619,21 @@ function rl(e) {
         onCancel: r,
         bDisableBackgroundDismiss: p.trim().length > 0,
         children: [
-          (0, H.jsx)(Se, {
+          (0, H.jsx)(ge, {
             type: `text`,
             label: `Ticket Title`,
             placeholder: `Enter Ticket Title`,
             value: d,
             onChange: (e) => f(e.currentTarget.value || ``),
           }),
-          (0, H.jsx)(ot, { children: `Enter Ticket Body` }),
+          (0, H.jsx)(qe, { children: `Enter Ticket Body` }),
           (0, H.jsx)(`textarea`, {
             value: p,
             onChange: (e) => m(e.currentTarget.value),
             cols: 80,
             rows: 20,
           }),
-          (0, H.jsx)(Se, {
+          (0, H.jsx)(ge, {
             type: `number`,
             label: `AppID to Associate with Ticket`,
             value: c,
@@ -4666,7 +4674,7 @@ function il(e) {
           i && i.BIsVisible()
             ? `Release On: ` +
               (i.GetReleaseDateRTime()
-                ? O(i.GetReleaseDateRTime())
+                ? $t(i.GetReleaseDateRTime())
                 : ` No Release date`)
             : `Store Visibility: Hidden`,
       }),
@@ -4715,7 +4723,7 @@ function sl(e) {
 }
 function q(e) {
   return e
-    ? (e / 100).toLocaleString(mn(), {
+    ? (e / 100).toLocaleString(pn(), {
         minimumFractionDigits: 2,
         maximumFractionDigits: 2,
       })
@@ -4729,7 +4737,7 @@ function cl(e) {
           (0, H.jsx)(
             `td`,
             {
-              children: (0, H.jsx)(Ue, {
+              children: (0, H.jsx)(Me, {
                 toolTipContent: Gn(e),
                 children: Jn(e),
               }),
@@ -4741,7 +4749,7 @@ function cl(e) {
           (0, H.jsx)(
             `td`,
             {
-              children: (0, H.jsx)(Ue, {
+              children: (0, H.jsx)(Me, {
                 toolTipContent: Fn(e),
                 children: Ln(e),
               }),
@@ -4825,7 +4833,7 @@ function fl(e) {
     (0, H.jsxs)(`td`, {
       className: Rc,
       children: [
-        (0, H.jsx)(Ue, {
+        (0, H.jsx)(Me, {
           toolTipContent: a,
           children: (0, H.jsx)(sl, {
             className: i,
@@ -4900,13 +4908,13 @@ function ml(e) {
           }),
         ],
       }),
-      (0, H.jsx)(A, {
+      (0, H.jsx)(k, {
         label: `Show All Price Comparison Rows`,
         tooltip: `Displays the price comparison rows for all of the section below.`,
         checked: o,
         onChange: s,
       }),
-      (0, H.jsx)(A, {
+      (0, H.jsx)(k, {
         label: `Show Prices with Open Tickets`,
         tooltip: `Displays the price comparison rows for those with open tickets against them.`,
         checked: c,
@@ -5202,7 +5210,7 @@ function El(e) {
         className: Xs,
         children: [
           `This game released less than 30 days ago, on `,
-          O(n.GetReleaseDateRTime()),
+          $t(n.GetReleaseDateRTime()),
         ],
       })
     : null;
@@ -5211,7 +5219,7 @@ function Dl(e) {
   let { bForceShowComparisonRows: t } = e,
     [n, r] = (0, V.useState)(!1);
   return !n && !t
-    ? (0, H.jsx)(A, {
+    ? (0, H.jsx)(k, {
         label: `Show Price Comparison Row`,
         onChange: () => r(!0),
       })
@@ -5328,7 +5336,7 @@ function Ml(e) {
 function Nl(e) {
   let [t] = (0, V.useState)(() => o(`filter_name`, `application_config`) || ``),
     n = ds(),
-    r = pn(),
+    r = on(),
     i = Qo(),
     a = ls(),
     s = ss((0, V.useMemo)(() => n.map((e) => e.packageid), [n])),
@@ -5339,7 +5347,7 @@ function Nl(e) {
       {
         name: `Price Delta`,
         key: `delta`,
-        contents: (0, H.jsx)(pe, {
+        contents: (0, H.jsx)(dn, {
           children: (0, H.jsx)(ml, {
             rgProposals: n,
             oGuideline: r,
@@ -5353,7 +5361,7 @@ function Nl(e) {
       {
         name: `Submissions Raw Table`,
         key: `raw`,
-        contents: (0, H.jsx)(pe, {
+        contents: (0, H.jsx)(dn, {
           children: (0, H.jsx)(Ol, {
             rgProposals: n,
             oGuideline: r,
@@ -5366,7 +5374,7 @@ function Nl(e) {
       },
     ];
   return (0, H.jsx)(Ir, {
-    children: (0, H.jsx)(pe, {
+    children: (0, H.jsx)(dn, {
       children: (0, H.jsxs)(`div`, {
         className: b(Dr, Tr),
         children: [
@@ -5655,7 +5663,7 @@ function iu(e, t, n) {
   });
 }
 function J(e) {
-  return (0, H.jsx)(F, { paddingY: `1`, paddingX: `2`, ...e });
+  return (0, H.jsx)(I, { paddingY: `1`, paddingX: `2`, ...e });
 }
 function au(e) {
   let {
@@ -5671,7 +5679,7 @@ function au(e) {
     textAlign: t.bNumeric ? `end` : `start`,
     onClick: () => i(t.eColumn),
     style: { cursor: `pointer`, userSelect: `none` },
-    children: (0, H.jsxs)(I, {
+    children: (0, H.jsxs)(F, {
       direction: `column`,
       justify: `between`,
       height: `100%`,
@@ -5689,9 +5697,9 @@ function au(e) {
           ],
         }),
         a &&
-          (0, H.jsx)(F, {
+          (0, H.jsx)(I, {
             textAlign: `end`,
-            children: (0, H.jsx)(at, {
+            children: (0, H.jsx)(j, {
               small: !0,
               tooltip: (0, H.jsx)(`span`, { style: $l, children: a }),
             }),
@@ -5716,7 +5724,7 @@ function ou(e) {
             t > 0 ? `+` : ``,
             t.toFixed(1),
             `%`,
-            n && (0, H.jsx)(at, { small: !0, tooltip: n }),
+            n && (0, H.jsx)(j, { small: !0, tooltip: n }),
           ],
         }),
       });
@@ -5784,7 +5792,7 @@ function du(e) {
         children: (0, H.jsx)(L, {
           weight: r ? `heavy` : void 0,
           style: Ql,
-          children: ve(t, n),
+          children: pe(t, n),
         }),
       });
 }
@@ -5800,7 +5808,7 @@ function fu(e) {
         children: (0, H.jsxs)(L, {
           color: t < 0 ? `text-error` : t > 0 ? `text-success` : `text-body`,
           style: Ql,
-          children: [t > 0 ? `+` : ``, ve(t, n)],
+          children: [t > 0 ? `+` : ``, pe(t, n)],
         }),
       });
 }
@@ -5879,7 +5887,7 @@ function mu(e) {
           ],
         }),
         n &&
-          (0, H.jsx)(F, {
+          (0, H.jsx)(I, {
             gridColumn: `1 / -1`,
             paddingStart: `6`,
             paddingBottom: `2`,
@@ -5951,7 +5959,7 @@ function mu(e) {
                     children: [
                       `USD Discount (Existing, At Launch)`,
                       i &&
-                        (0, H.jsx)(at, {
+                        (0, H.jsx)(j, {
                           small: !0,
                           tooltip: `USD @ ${pu(i.rt_date)}`,
                         }),
@@ -5966,7 +5974,7 @@ function mu(e) {
                     children: [
                       `USD Discount (Staged)`,
                       a &&
-                        (0, H.jsx)(at, {
+                        (0, H.jsx)(j, {
                           small: !0,
                           tooltip: `USD @ ${pu(a.rt_date)}`,
                         }),
@@ -6092,10 +6100,10 @@ function hu(e) {
                 }),
               ],
             }),
-            (0, H.jsx)(F, {
+            (0, H.jsx)(I, {
               children:
                 e.nCount > 0 &&
-                (0, H.jsxs)(En, {
+                (0, H.jsxs)(Tn, {
                   size: `1`,
                   variant: `outline`,
                   onClick: () => i(e.eMovement),
@@ -6147,15 +6155,15 @@ function gu(e) {
       ? (n.find((e) => e.eCurrencyCode === 23 && e.eRegionCode === 0)
           ?.flAvgUSDDiscountStaged ?? null)
       : null;
-  return (0, H.jsxs)(F, {
+  return (0, H.jsxs)(I, {
     marginTop: `4`,
     children: [
-      (0, H.jsxs)(I, {
+      (0, H.jsxs)(F, {
         align: `center`,
         gap: `4`,
         children: [
           (0, H.jsx)(jn, { level: `3`, children: t }),
-          (0, H.jsx)(En, {
+          (0, H.jsx)(Tn, {
             size: `1`,
             variant: `outline`,
             onClick: () => y(`all`),
@@ -6266,10 +6274,10 @@ function _u(e) {
     [r, i, a] = D(),
     [o, s] = (0, V.useState)(null),
     [c, l] = (0, V.useState)(null);
-  return (0, H.jsxs)(F, {
+  return (0, H.jsxs)(I, {
     marginTop: `6`,
     children: [
-      (0, H.jsx)(En, {
+      (0, H.jsx)(Tn, {
         onClick: i,
         disabled: !t || !n,
         children: `Stage New Pricing`,
@@ -6291,7 +6299,7 @@ function _u(e) {
       c && (0, H.jsx)(L, { as: `div`, marginTop: `2`, children: c }),
       (0, H.jsx)(R, {
         active: r,
-        children: (0, H.jsx)(N, {
+        children: (0, H.jsx)(A, {
           strTitle: `Stage New Pricing`,
           onOK: async () => {
             if (!t || !n) return;
@@ -6339,7 +6347,7 @@ function _u(e) {
       }),
       (0, H.jsx)(R, {
         active: o !== null,
-        children: (0, H.jsx)(N, {
+        children: (0, H.jsx)(A, {
           strTitle: `New Pricing Staged`,
           strDescription: `Staged ${o} rows. Reload the page to compare them.`,
           bAlertDialog: !0,
@@ -6413,7 +6421,7 @@ function yu(e) {
                 children: `Significant movement`,
               }),
               `: Currencies or regions moving more than +/-`,
-              (0, H.jsx)(F, {
+              (0, H.jsx)(I, {
                 display: `inline-block`,
                 width: `48px`,
                 marginX: `1`,
@@ -6486,25 +6494,25 @@ function Ku(e) {
 function qu(e) {
   switch (e.kind) {
     case Vu:
-      return j(`#StoreAdmin_PurchaseOptionsOrder_InvalidKindError`);
+      return M(`#StoreAdmin_PurchaseOptionsOrder_InvalidKindError`);
     case Wu:
       return Ku(e.header)
         ? null
-        : j(`#StoreAdmin_PurchaseOptionsOrder_MissingHeaderError`);
+        : M(`#StoreAdmin_PurchaseOptionsOrder_MissingHeaderError`);
     case Hu:
       return e.package_id
         ? null
-        : j(`#StoreAdmin_PurchaseOptionsOrder_MissingPackageError`);
+        : M(`#StoreAdmin_PurchaseOptionsOrder_MissingPackageError`);
     case Uu:
       return e.bundle_id
         ? null
-        : j(`#StoreAdmin_PurchaseOptionsOrder_MissingBundleError`);
+        : M(`#StoreAdmin_PurchaseOptionsOrder_MissingBundleError`);
     case Gu:
       return Ku(e.dropdown_title)
         ? !e.dropdown_items || e.dropdown_items.length < 2
-          ? j(`#StoreAdmin_PurchaseOptionsOrder_MissingDropdownItemsError`)
+          ? M(`#StoreAdmin_PurchaseOptionsOrder_MissingDropdownItemsError`)
           : null
-        : j(`#StoreAdmin_PurchaseOptionsOrder_MissingDropdownTitleError`);
+        : M(`#StoreAdmin_PurchaseOptionsOrder_MissingDropdownTitleError`);
   }
 }
 var Ju = (0, V.createContext)(null);
@@ -6559,7 +6567,7 @@ function Xu(e) {
           .filter((e) => !t.has(e.packageid))
           .map((e) => ({
             value: e.packageid,
-            label: j(
+            label: M(
               `#StoreAdmin_PurchaseOptionsOrder_NameWithId`,
               e.name,
               e.packageid,
@@ -6569,7 +6577,7 @@ function Xu(e) {
           .filter((t) => !e.has(t.bundleid))
           .map((e) => ({
             value: e.bundleid,
-            label: j(
+            label: M(
               `#StoreAdmin_PurchaseOptionsOrder_NameWithId`,
               e.name,
               e.bundleid,
@@ -6578,7 +6586,7 @@ function Xu(e) {
       ];
     }, [r, i, c]),
     f = (0, V.useMemo)(
-      () => a.map((e) => ({ value: e, label: j(`#Language_${e}`) })),
+      () => a.map((e) => ({ value: e, label: M(`#Language_${e}`) })),
       [a],
     ),
     p = n.length === 0 || Yu(c, n),
@@ -6595,18 +6603,18 @@ function Xu(e) {
     className: Au,
     children: [
       (0, H.jsx)(`h2`, {
-        children: j(`#StoreAdmin_PurchaseOptionsOrder_Title`),
+        children: M(`#StoreAdmin_PurchaseOptionsOrder_Title`),
       }),
       (0, H.jsx)(`p`, {
-        children: j(`#StoreAdmin_PurchaseOptionsOrder_Description`),
+        children: M(`#StoreAdmin_PurchaseOptionsOrder_Description`),
       }),
       (0, H.jsxs)(`div`, {
         className: ju,
         children: [
-          (0, H.jsx)(Ze, { value: o, onChange: (e) => s(e) }),
+          (0, H.jsx)(Re, { value: o, onChange: (e) => s(e) }),
           (0, H.jsx)(`div`, {
             className: void 0,
-            children: j(`#StoreAdmin_PurchaseOptionsOrder_ToggleLabel`),
+            children: M(`#StoreAdmin_PurchaseOptionsOrder_ToggleLabel`),
           }),
           (0, H.jsx)(`input`, {
             type: `hidden`,
@@ -6625,8 +6633,8 @@ function Xu(e) {
                   (0, H.jsxs)(`div`, {
                     className: `wjYQ5CXuaew-`,
                     children: [
-                      (0, H.jsx)(De, { className: `AYWb5sTbnZM-` }),
-                      j(
+                      (0, H.jsx)(be, { className: `AYWb5sTbnZM-` }),
+                      M(
                         `#StoreAdmin_PurchaseOptionsOrder_FirstItemMustBeBaseGame`,
                       ),
                       `\xA0 `,
@@ -6640,12 +6648,12 @@ function Xu(e) {
                   component: $u,
                   noItemsPlaceholder: (0, H.jsx)(`p`, {
                     className: `JieVCTtA-aE-`,
-                    children: j(
+                    children: M(
                       `#StoreAdmin_PurchaseOptionsOrder_NoPurchaseOptionsPlaceholder`,
                     ),
                   }),
                   emptyItem: () => ({ kind: Vu }),
-                  addText: j(`#StoreAdmin_PurchaseOptionsOrder_Add`),
+                  addText: M(`#StoreAdmin_PurchaseOptionsOrder_Add`),
                 }),
               ],
             }),
@@ -6799,10 +6807,10 @@ function $u(e) {
       ((t.kind = e.target.value), r(t));
     },
     s = [
-      { value: Hu, label: j(`#StoreAdmin_PurchaseOptionsOrder_Package`) },
-      { value: Uu, label: j(`#StoreAdmin_PurchaseOptionsOrder_Bundle`) },
-      { value: Wu, label: j(`#StoreAdmin_PurchaseOptionsOrder_Header`) },
-      { value: Gu, label: j(`#StoreAdmin_PurchaseOptionsOrder_Dropdown`) },
+      { value: Hu, label: M(`#StoreAdmin_PurchaseOptionsOrder_Package`) },
+      { value: Uu, label: M(`#StoreAdmin_PurchaseOptionsOrder_Bundle`) },
+      { value: Wu, label: M(`#StoreAdmin_PurchaseOptionsOrder_Header`) },
+      { value: Gu, label: M(`#StoreAdmin_PurchaseOptionsOrder_Dropdown`) },
     ],
     c;
   switch (n.kind) {
@@ -6846,7 +6854,7 @@ function $u(e) {
           (0, H.jsx)(`a`, {
             className: Eu,
             onClick: i,
-            children: j(`#StoreAdmin_PurchaseOptionsOrder_Remove`),
+            children: M(`#StoreAdmin_PurchaseOptionsOrder_Remove`),
           }),
         ],
       }),
@@ -6859,7 +6867,7 @@ function ed(e) {
     ? null
     : (0, H.jsxs)(`div`, {
         className: Mu,
-        children: [(0, H.jsx)(De, { className: Nu }), e.message],
+        children: [(0, H.jsx)(be, { className: Nu }), e.message],
       });
 }
 function td(e) {
@@ -6876,7 +6884,7 @@ function nd(e) {
     o = i.rgAllPackages.find((e) => e.packageid === t.package_id),
     s = {
       value: t.package_id,
-      label: o ? o.name : j(`#StoreAdmin_PurchaseOptionsOrder_Loading`),
+      label: o ? o.name : M(`#StoreAdmin_PurchaseOptionsOrder_Loading`),
     };
   return (0, H.jsxs)(`div`, {
     className: Pu,
@@ -6890,7 +6898,7 @@ function nd(e) {
         name: i.bHasErrors
           ? void 0
           : `app[purchase_options_order][order][${n}][package_id]`,
-        placeholder: j(`#StoreAdmin_PurchaseOptionsOrder_PackagePlaceholder`),
+        placeholder: M(`#StoreAdmin_PurchaseOptionsOrder_PackagePlaceholder`),
         options: i.rgUnusedPackages,
         value: s,
         onChange: a,
@@ -6910,7 +6918,7 @@ function rd(e) {
     let e = t.rgAllBundles.find((e) => e.bundleid === n.bundle_id);
     o = {
       value: n.bundle_id,
-      label: j(
+      label: M(
         `#StoreAdmin_PurchaseOptionsOrder_NameWithId`,
         e.name,
         n.bundle_id,
@@ -6930,7 +6938,7 @@ function rd(e) {
         name: t.bHasErrors
           ? void 0
           : `app[purchase_options_order][order][${i}][bundle_id]`,
-        placeholder: j(`#StoreAdmin_PurchaseOptionsOrder_BundlePlaceholder`),
+        placeholder: M(`#StoreAdmin_PurchaseOptionsOrder_BundlePlaceholder`),
         options: t.rgUnusedBundles,
         onChange: a,
       }),
@@ -6955,7 +6963,7 @@ function id(e) {
           }),
           (0, H.jsx)(`input`, {
             type: `text`,
-            onInput: (e) => {
+            onChange: (e) => {
               let t = e.target.value,
                 n = structuredClone(r);
               (n.header === void 0 && (n.header = {}), (n.header[a] = t), i(n));
@@ -7027,14 +7035,14 @@ function ad(e) {
         className: Iu,
         children: [
           (0, H.jsx)(`label`, {
-            children: j(`#StoreAdmin_PurchaseOptionsOrder_DropdownTitleLabel`),
+            children: M(`#StoreAdmin_PurchaseOptionsOrder_DropdownTitleLabel`),
           }),
           (0, H.jsx)(`input`, {
             type: `text`,
             className: Lu,
             name: `app[purchase_options_order][order][${i}][dropdown_title][${a}]`,
             value: (n.dropdown_title && n.dropdown_title[a]) || ``,
-            placeholder: j(
+            placeholder: M(
               `#StoreAdmin_PurchaseOptionsOrder_DropdownTitlePlaceholder`,
             ),
             onChange: l,
@@ -7070,7 +7078,7 @@ function ad(e) {
         className: Ru,
         children: [
           (0, H.jsx)(`label`, {
-            children: j(
+            children: M(
               `#StoreAdmin_PurchaseOptionsOrder_DropdownDescriptionLabel`,
             ),
           }),
@@ -7090,7 +7098,7 @@ function ad(e) {
         name: `app[purchase_options_order][order][${i}][description][${s}]`,
         value: (n.description && n.description[s]) || ``,
         onChange: u,
-        placeholder: j(
+        placeholder: M(
           `#StoreAdmin_PurchaseOptionsOrder_DropdownDescriptionPlaceholder`,
         ),
       }),
@@ -7115,14 +7123,14 @@ function ad(e) {
         className: Bu,
         children: [
           (0, H.jsx)(`label`, {
-            children: j(`#StoreAdmin_PurchaseOptionsOrder_DropdownItemsLabel`),
+            children: M(`#StoreAdmin_PurchaseOptionsOrder_DropdownItemsLabel`),
           }),
           (0, H.jsx)(Hr._default, {
             className: `react-select-container`,
             classNamePrefix: `react-select`,
             isSearchable: !0,
             isMulti: !1,
-            placeholder: j(
+            placeholder: M(
               `#StoreAdmin_PurchaseOptionsOrder_PackagePlaceholder`,
             ),
             options: f,
@@ -7139,7 +7147,7 @@ function ad(e) {
                   className: void 0,
                   children: (0, H.jsx)(`a`, {
                     href: `${T.PARTNER_BASE_URL}store/packagelanding/${e.package_id}`,
-                    children: j(
+                    children: M(
                       `#StoreAdmin_PurchaseOptionsOrder_NameWithId`,
                       n.name,
                       e.package_id,
@@ -7153,7 +7161,7 @@ function ad(e) {
                   className: void 0,
                   children: (0, H.jsx)(`a`, {
                     href: `${T.PARTNER_BASE_URL}bundles/view/${e.bundle_id}`,
-                    children: j(
+                    children: M(
                       `#StoreAdmin_PurchaseOptionsOrder_NameWithId`,
                       n.name,
                       e.bundle_id,
@@ -7292,7 +7300,7 @@ var cd = `vZHzprwxhsg-`,
 function fd(e) {
   let { appid: t } = e,
     [n] = br(t, dd),
-    r = Kt(),
+    r = En(),
     i = n?.GetAssets();
   return !n || !t || !i
     ? null
@@ -7324,19 +7332,19 @@ function pd(e) {
       className: s,
     } = e,
     c = ur(),
-    l = Ge.GetLanguageListForRealms(o),
+    l = Gt.GetLanguageListForRealms(o),
     u = [];
   r &&
     l.forEach((e) => {
       u.push(
         (0, H.jsx)(
           `input`,
-          { type: `hidden`, name: `${r}[${x(e, `english`)}]`, value: Qt(t, e) },
+          { type: `hidden`, name: `${r}[${x(e, `english`)}]`, value: Mt(t, e) },
           r + `_` + e,
         ),
       );
     });
-  let d = Qt(t, c) || ``;
+  let d = Mt(t, c) || ``;
   return (0, H.jsxs)(`div`, {
     className: s,
     children: [
@@ -7344,7 +7352,7 @@ function pd(e) {
         ? (0, H.jsx)(`div`, { children: d || (0, H.jsx)(`i`, { children: n }) })
         : (0, H.jsx)(`input`, {
             type: `text`,
-            placeholder: j(n || `#KVInputBox_Default`),
+            placeholder: M(n || `#KVInputBox_Default`),
             value: d,
             onChange: (e) => i(e.currentTarget.value, c),
           }),
@@ -7512,28 +7520,28 @@ function Fd(e) {
     ? p.length == 0 && a
       ? (0, H.jsx)(`div`, {
           className: b(fr, `ErrorCtn`),
-          children: j(`#SeasonPass_NoDLC`),
+          children: M(`#SeasonPass_NoDLC`),
         })
       : (0, H.jsxs)(H.Fragment, {
           children: [
-            (0, H.jsx)(Ee, {
-              label: o || j(`#SeasonPass_ShipDLC`),
-              tooltip: s || j(`#SeasonPass_ShipDLC_ttip`),
+            (0, H.jsx)(ye, {
+              label: o || M(`#SeasonPass_ShipDLC`),
+              tooltip: s || M(`#SeasonPass_ShipDLC_ttip`),
               selectedOption: t,
               onChange: (e) => n(e.data),
               rgOptions: p,
             }),
             !!(t && c) &&
-              (0, H.jsx)(k, {
+              (0, H.jsx)(O, {
                 onClick: c,
-                children: j(`#SeasonPass_CustomerComingSoonDLC_clear`),
+                children: M(`#SeasonPass_CustomerComingSoonDLC_clear`),
               }),
           ],
         })
     : (0, H.jsx)(Wn, {
         size: `small`,
         position: `center`,
-        string: j(`#Loading`),
+        string: M(`#Loading`),
       });
 }
 var Id = { include_release: !0 };
@@ -7546,8 +7554,8 @@ function Ld(e) {
           t.name,
           ` - (`,
           n.BIsComingSoon()
-            ? j(`#SeasonPass_Customer_ComingSoon_Mark`)
-            : O(n.GetReleaseDateRTime()),
+            ? M(`#SeasonPass_Customer_ComingSoon_Mark`)
+            : $t(n.GetReleaseDateRTime()),
           `)`,
         ],
       })
@@ -7562,9 +7570,9 @@ function Rd(e) {
       rgShippedMilestoneIDs: a,
     } = e,
     [o, s, c] = D(),
-    l = V.useMemo(() => qe(i), [i]),
+    l = V.useMemo(() => Kt(i), [i]),
     u = V.useMemo(
-      () => $t(t?.milestone_desc || { english: `` }),
+      () => Nt(t?.milestone_desc || { english: `` }),
       [t?.milestone_desc],
     ),
     d = V.useMemo(
@@ -7579,7 +7587,7 @@ function Rd(e) {
         dr.Get().SetCurEditLanguage(e);
       }
     }, [f.strActiveLanguage, o]),
-    ce(dr.Get().GetCallback(), (e) => {
+    ue(dr.Get().GetCallback(), (e) => {
       f.setActiveLanguage(x(e));
     }),
     (0, H.jsxs)(`div`, {
@@ -7587,11 +7595,11 @@ function Rd(e) {
       children: [
         o && (0, H.jsx)(zd, { hideModal: c, bCreate: r, ...e, ...f }),
         !r && f.rctHiddenInputs,
-        (0, H.jsxs)(k, {
+        (0, H.jsxs)(O, {
           onClick: s,
           children: [
-            j(r ? `#SeasonPass_ItemNew` : `#Button_Edit`),
-            r && (0, H.jsx)(at, { tooltip: j(`#SeasonPass_ItemNew_desc`) }),
+            M(r ? `#SeasonPass_ItemNew` : `#Button_Edit`),
+            r && (0, H.jsx)(j, { tooltip: M(`#SeasonPass_ItemNew_desc`) }),
           ],
         }),
       ],
@@ -7630,16 +7638,16 @@ function zd(e) {
           : [h.k_ESteamRealmGlobal],
       [u],
     ),
-    oe = j(r ? `#SeasonPass_Update` : `#SeasonPass_Create`),
+    oe = M(r ? `#SeasonPass_Update` : `#SeasonPass_Create`),
     D = f?.includes(i);
   return (0, H.jsx)(R, {
     active: !0,
-    children: (0, H.jsx)(N, {
+    children: (0, H.jsx)(A, {
       strTitle: oe,
-      strDescription: j(`#SeasonPass_Create_desc`),
+      strDescription: M(`#SeasonPass_Create_desc`),
       bAllowFullSize: !0,
       bDisableBackgroundDismiss: !0,
-      strOKButtonText: j(r ? `#Button_Update` : `#Button_Create`),
+      strOKButtonText: M(r ? `#Button_Update` : `#Button_Create`),
       bOKDisabled: x.english.length < 3,
       onOK: () => {
         let e = {};
@@ -7673,37 +7681,37 @@ function zd(e) {
         children: [
           (0, H.jsxs)(`h3`, {
             children: [
-              j(`#SeasonPass_CustomerTitle`),
+              M(`#SeasonPass_CustomerTitle`),
               (0, H.jsx)(`span`, {
                 className: `DialogInputRequirementLabel`,
-                children: j(`#Steamworks_Generic_Required`),
+                children: M(`#Steamworks_Generic_Required`),
               }),
             ],
           }),
-          (0, H.jsx)(`p`, { children: j(`#SeasonPass_CustomerSubtitle`) }),
+          (0, H.jsx)(`p`, { children: M(`#SeasonPass_CustomerSubtitle`) }),
           (0, H.jsx)(pd, {
             text: x,
             className: Od,
             onChangeText: (e, t) => {
-              (sn(x, t, e), S({ ...x }));
+              (Bt(x, t, e), S({ ...x }));
             },
             kvName: void 0,
             rgRealms: ae,
           }),
           (0, H.jsxs)(`h3`, {
             children: [
-              j(`#SeasonPass_CustomerDescription_Title`),
+              M(`#SeasonPass_CustomerDescription_Title`),
               (0, H.jsx)(`span`, {
                 className: `DialogInputRequirementLabel`,
-                children: j(`#Steamworks_Generic_Required`),
+                children: M(`#Steamworks_Generic_Required`),
               }),
             ],
           }),
           (0, H.jsx)(`p`, {
-            children: j(`#SeasonPass_CustomerDescription_Subtitle`),
+            children: M(`#SeasonPass_CustomerDescription_Subtitle`),
           }),
           (0, H.jsx)(`p`, {
-            children: j(`#SeasonPass_CustomerDescription_Images`),
+            children: M(`#SeasonPass_CustomerDescription_Images`),
           }),
           (0, H.jsx)(ui, {
             language: o,
@@ -7719,8 +7727,8 @@ function zd(e) {
               setAppID: ee,
               rgExcludeAppIDs: null,
               seasonPassID: n,
-              strLocalizedLabel: j(`#SeasonPass_CustomerComingSoonDLC`),
-              strLocalizedTooltip: j(`#SeasonPass_CustomerComingSoonDLC_ttip`),
+              strLocalizedLabel: M(`#SeasonPass_CustomerComingSoonDLC`),
+              strLocalizedTooltip: M(`#SeasonPass_CustomerComingSoonDLC_ttip`),
             }),
           !D &&
             (0, H.jsxs)(`div`, {
@@ -7731,14 +7739,14 @@ function zd(e) {
                     (0, H.jsxs)(`div`, {
                       children: [
                         (0, H.jsx)(`h3`, {
-                          children: j(
+                          children: M(
                             E
                               ? `#SeasonPass_Backfill_date`
                               : `#SeasonPass_Delivery`,
                           ),
                         }),
                         (0, H.jsx)(`p`, {
-                          children: j(
+                          children: M(
                             E
                               ? `#SeasonPass_Backfill_date_ttip`
                               : `#SeasonPass_Delivery_ttip`,
@@ -7750,7 +7758,7 @@ function zd(e) {
                           fnSetTimeToUpdate: v,
                           fnIsValidDateTime: () => (E ? _ < p : p < _),
                           strInvalidDateTimeLocalizedMsg: E
-                            ? j(`#SeasonPass_BackFill_invalid_date`)
+                            ? M(`#SeasonPass_BackFill_invalid_date`)
                             : void 0,
                         }),
                       ],
@@ -7759,10 +7767,10 @@ function zd(e) {
                       (0, H.jsxs)(`div`, {
                         children: [
                           (0, H.jsx)(`h3`, {
-                            children: j(`#SeasonPass_CustomerDisplay`),
+                            children: M(`#SeasonPass_CustomerDisplay`),
                           }),
                           (0, H.jsx)(`p`, {
-                            children: j(`#SeasonPass_CustomerDisplay_ttip`),
+                            children: M(`#SeasonPass_CustomerDisplay_ttip`),
                           }),
                           (0, H.jsx)(Mr, {
                             value: y,
@@ -7775,10 +7783,10 @@ function zd(e) {
                       }),
                   ],
                 }),
-                (0, H.jsx)(A, {
+                (0, H.jsx)(k, {
                   ref: ne,
-                  label: j(`#SeasonPass_Backfill_check`),
-                  tooltip: j(`#SeasonPass_Backfill_check_ttip`),
+                  label: M(`#SeasonPass_Backfill_check`),
+                  tooltip: M(`#SeasonPass_Backfill_check_ttip`),
                   onChange: (e) => {
                     let t = !(!e && _ < p);
                     (ie(!t), t ? te(e) : ne.current.SetChecked(!0, !1));
@@ -7788,7 +7796,7 @@ function zd(e) {
                 re &&
                   (0, H.jsx)(`div`, {
                     className: `n7RXDTH-Wf8-`,
-                    children: j(`#SeasonPass_Backfill_warning`),
+                    children: M(`#SeasonPass_Backfill_warning`),
                   }),
               ],
             }),
@@ -7808,16 +7816,16 @@ function Bd(e) {
         children: [
           (0, H.jsx)(R, {
             active: i,
-            children: (0, H.jsx)(N, {
-              strTitle: j(`#Button_Delete`),
-              strDescription: j(`#Dialog_AreYouSure`),
+            children: (0, H.jsx)(A, {
+              strTitle: M(`#Button_Delete`),
+              strDescription: M(`#Dialog_AreYouSure`),
               onOK: r,
               bDestructiveWarning: !0,
               bDisableBackgroundDismiss: !1,
               closeModal: o,
             }),
           }),
-          (0, H.jsx)(k, { onClick: a, children: j(`#Button_Delete`) }),
+          (0, H.jsx)(O, { onClick: a, children: M(`#Button_Delete`) }),
         ],
       });
 }
@@ -7835,11 +7843,11 @@ function Vd(e) {
     [u, d] = (0, V.useState)(null);
   return (0, H.jsx)(R, {
     active: !0,
-    children: (0, H.jsxs)(N, {
+    children: (0, H.jsxs)(A, {
       bAllowFullSize: !0,
       bDisableBackgroundDismiss: !0,
-      strTitle: j(`#SeasonPass_PostShipLink`),
-      strDescription: j(`#SeasonPass_PostShipLink_Desc`),
+      strTitle: M(`#SeasonPass_PostShipLink`),
+      strDescription: M(`#SeasonPass_PostShipLink_Desc`),
       closeModal: t,
       bOKDisabled: !c && !u,
       onOK: () => {
@@ -7853,7 +7861,7 @@ function Vd(e) {
           (0, H.jsxs)(`div`, {
             className: `Hpp3eg4SQiA-`,
             children: [
-              (0, H.jsx)(ot, { children: j(`#SeasonPass_UpdateLaunch_dlc`) }),
+              (0, H.jsx)(qe, { children: M(`#SeasonPass_UpdateLaunch_dlc`) }),
               (0, H.jsx)(Fd, {
                 appid: c,
                 setAppID: l,
@@ -7867,13 +7875,13 @@ function Vd(e) {
           (0, H.jsxs)(`div`, {
             className: `Hpp3eg4SQiA-`,
             children: [
-              (0, H.jsxs)(ot, {
+              (0, H.jsxs)(qe, {
                 children: [
-                  j(`#SeasonPass_UpdateLaunch_update`),
-                  (0, H.jsx)(at, { tooltip: j(`#SeasonPass_AddLaunchEvent`) }),
+                  M(`#SeasonPass_UpdateLaunch_update`),
+                  (0, H.jsx)(j, { tooltip: M(`#SeasonPass_AddLaunchEvent`) }),
                 ],
               }),
-              (0, H.jsx)(rn, {
+              (0, H.jsx)(Lt, {
                 appid: i.parentAppID,
                 selectedEventGID: u,
                 fnSetUpdateEvent: (e, t) => d(t),
@@ -7937,7 +7945,7 @@ function Ud(e) {
         (0, H.jsx)(`a`, {
           href: `${T.STORE_BASE_URL}news/app/${r.parentAppID}/view/${t.completed_event_gid}`,
           target: `_blank`,
-          children: j(`#SeasonPass_ViewLaunchEvent`),
+          children: M(`#SeasonPass_ViewLaunchEvent`),
         }),
       !m &&
         (0, H.jsxs)(H.Fragment, {
@@ -7950,9 +7958,9 @@ function Ud(e) {
                 seasonPassID: r,
                 hideModal: u,
               }),
-            (0, H.jsx)(k, {
+            (0, H.jsx)(O, {
               onClick: l,
-              children: j(
+              children: M(
                 t.completed_appid ||
                   t.completed_event_gid ||
                   t.backfilled_release
@@ -7973,13 +7981,13 @@ function Ud(e) {
                 rgExcludedAppIDs: Wd(i, r, t.milestone_id),
                 seasonPassID: r,
               }),
-            (0, H.jsx)(Qe, {
-              toolTipContent: j(`#SeasonPass_PostShipLink_Button_ttip`),
-              children: (0, H.jsxs)(k, {
+            (0, H.jsx)(Be, {
+              toolTipContent: M(`#SeasonPass_PostShipLink_Button_ttip`),
+              children: (0, H.jsxs)(O, {
                 onClick: f,
                 children: [
-                  j(`#SeasonPass_PostShipLink_Button`),
-                  (0, H.jsx)(at, { tooltip: void 0 }),
+                  M(`#SeasonPass_PostShipLink_Button`),
+                  (0, H.jsx)(j, { tooltip: void 0 }),
                 ],
               }),
             }),
@@ -8012,14 +8020,14 @@ function Gd(e) {
     [f, p] = (0, V.useState)(!!n.completed_event_gid);
   return (0, H.jsx)(R, {
     active: !0,
-    children: (0, H.jsx)(N, {
+    children: (0, H.jsx)(A, {
       bAllowFullSize: !0,
       bDisableBackgroundDismiss: !0,
-      strTitle: He(
+      strTitle: Jt(
         `#SeasonPass_UpdateLaunch_title`,
         n.localized_title?.[T.LANGUAGE] || n.localized_title?.english,
       ),
-      strDescription: j(
+      strDescription: M(
         n.backfilled_release
           ? `#SeasonPass_UpdateLaunch_desc_backfill`
           : `#SeasonPass_UpdateLaunch_desc`,
@@ -8034,21 +8042,21 @@ function Gd(e) {
         children: [
           (0, H.jsx)(`div`, {
             className: b(Dd),
-            children: (0, H.jsxs)(Ve, {
+            children: (0, H.jsxs)(je, {
               children: [
-                (0, H.jsx)(Pe, {
-                  children: j(`#SeasonPass_UpdateLaunch_radio_label`),
+                (0, H.jsx)(Ee, {
+                  children: M(`#SeasonPass_UpdateLaunch_radio_label`),
                 }),
-                (0, H.jsx)(dt, {
+                (0, H.jsx)(Ze, {
                   checked: !u,
                   onChange: (e) => e && d(!1),
-                  label: j(`#SeasonPass_UpdateLaunch_radio_label_1`),
+                  label: M(`#SeasonPass_UpdateLaunch_radio_label_1`),
                 }),
-                (0, H.jsx)(dt, {
+                (0, H.jsx)(Ze, {
                   checked: u,
                   onChange: (e) => e && d(!0),
-                  label: j(`#SeasonPass_UpdateLaunch_radio_label_2`),
-                  tooltip: j(`#SeasonPass_UpdateLaunch_radio_label_2_ttip`),
+                  label: M(`#SeasonPass_UpdateLaunch_radio_label_2`),
+                  tooltip: M(`#SeasonPass_UpdateLaunch_radio_label_2_ttip`),
                 }),
               ],
             }),
@@ -8059,15 +8067,13 @@ function Gd(e) {
             (0, H.jsxs)(`div`, {
               className: `Hpp3eg4SQiA-`,
               children: [
-                (0, H.jsxs)(ot, {
+                (0, H.jsxs)(qe, {
                   children: [
-                    j(`#SeasonPass_UpdateLaunch_update`),
-                    (0, H.jsx)(at, {
-                      tooltip: j(`#SeasonPass_AddLaunchEvent`),
-                    }),
+                    M(`#SeasonPass_UpdateLaunch_update`),
+                    (0, H.jsx)(j, { tooltip: M(`#SeasonPass_AddLaunchEvent`) }),
                   ],
                 }),
-                (0, H.jsx)(rn, {
+                (0, H.jsx)(Lt, {
                   appid: i.parentAppID,
                   selectedEventGID: c,
                   fnSetUpdateEvent: (e, t) => l(t),
@@ -8086,7 +8092,7 @@ function Gd(e) {
             (0, H.jsxs)(`div`, {
               className: `Hpp3eg4SQiA-`,
               children: [
-                (0, H.jsx)(ot, { children: j(`#SeasonPass_UpdateLaunch_dlc`) }),
+                (0, H.jsx)(qe, { children: M(`#SeasonPass_UpdateLaunch_dlc`) }),
                 (0, H.jsx)(Fd, {
                   appid: o,
                   setAppID: s,
@@ -8103,8 +8109,8 @@ function Gd(e) {
             !f &&
             (0, H.jsx)(`div`, {
               className: `Hpp3eg4SQiA-`,
-              children: (0, H.jsx)(A, {
-                label: j(`#SeaosnPass_OptionalEvents`),
+              children: (0, H.jsx)(k, {
+                label: M(`#SeaosnPass_OptionalEvents`),
                 checked: f,
                 onChange: (e) => p(e),
               }),
@@ -8126,7 +8132,7 @@ function Kd(e) {
   return (0, H.jsxs)(`div`, {
     className: bd,
     children: [
-      (0, H.jsx)(ot, { children: j(`#SeasonPass_Milestone_table`) }),
+      (0, H.jsx)(qe, { children: M(`#SeasonPass_Milestone_table`) }),
       (0, H.jsxs)(`table`, {
         className: `landingTable`,
         children: [
@@ -8134,7 +8140,7 @@ function Kd(e) {
             children: (0, H.jsxs)(`tr`, {
               children: [
                 (0, H.jsx)(`th`, {
-                  children: j(`#SeasonPass_Milestone_Title`),
+                  children: M(`#SeasonPass_Milestone_Title`),
                 }),
                 (0, H.jsx)(`th`, {}),
               ],
@@ -8248,7 +8254,7 @@ function Jd(e) {
       [a],
     ),
     g = ur(),
-    _ = Ge.GetELanguageFallback(g);
+    _ = Gt.GetELanguageFallback(g);
   return (0, H.jsxs)(`tr`, {
     children: [
       (0, H.jsx)(`td`, {
@@ -8262,38 +8268,38 @@ function Jd(e) {
               onChangeText: null,
               kvName: `app[seasonpass][commitments][${n}][localized_title]`,
               bOnlyDisplay: !0,
-              placeholderToken: j(
+              placeholderToken: M(
                 `#SeasonPass_NoLang_Fallback`,
-                j(`#Language_` + x(g)),
-                j(`#Language_` + x(_)),
+                M(`#Language_` + x(g)),
+                M(`#Language_` + x(_)),
               ),
               rgRealms: m,
             }),
             f
               ? (0, H.jsx)(`div`, {
                   className: b(xd, Sd),
-                  children: j(`#SeasonPass_Released`),
+                  children: M(`#SeasonPass_Released`),
                 })
               : (0, H.jsx)(H.Fragment, {
                   children: l?.backfilled_release
                     ? (0, H.jsx)(`div`, {
                         className: jd,
-                        children: j(`#SeasonPass_Backfill_require_publish`),
+                        children: M(`#SeasonPass_Backfill_require_publish`),
                       })
                     : (0, H.jsxs)(`div`, {
                         className: b(xd),
                         children: [
-                          (0, H.jsxs)(Ue, {
+                          (0, H.jsxs)(Me, {
                             toolTipContent:
-                              j(`#SeasonPass_Delivery`) +
+                              M(`#SeasonPass_Delivery`) +
                               `: ` +
-                              O(l.expected_delivery) +
+                              $t(l.expected_delivery) +
                               ` @ ` +
-                              be(l.expected_delivery),
+                              Ut(l.expected_delivery),
                             children: [
-                              j(`#SeasonPass_Coming`),
+                              M(`#SeasonPass_Coming`),
                               (0, H.jsx)(`br`, {}),
-                              un(
+                              en(
                                 l.display_format,
                                 l.expected_delivery,
                                 null,
@@ -8304,7 +8310,7 @@ function Jd(e) {
                           p &&
                             (0, H.jsx)(`div`, {
                               className: b(p ? `wizbFzhGtBc-` : void 0),
-                              children: j(`#SeasonPass_PassDueNote`),
+                              children: M(`#SeasonPass_PassDueNote`),
                             }),
                         ],
                       }),
@@ -8363,7 +8369,7 @@ function Yd(e) {
     d = (0, V.useCallback)(
       (e) =>
         !!a.commitments?.some(
-          (t) => an(t.localized_title, e) || an(t.milestone_desc, e),
+          (t) => Rt(t.localized_title, e) || Rt(t.milestone_desc, e),
         ),
       [a.commitments],
     ),
@@ -8404,15 +8410,15 @@ function Yd(e) {
       !!C.is_support &&
         (0, H.jsx)(`div`, {
           className: `u6DPgTclyv4-`,
-          children: (0, H.jsx)(k, {
+          children: (0, H.jsx)(O, {
             onClick: (e) =>
-              $e(
-                (0, H.jsx)(N, {
+              Ve(
+                (0, H.jsx)(A, {
                   strTitle: `Clear?`,
                   strDescription: `Are you sure?`,
                   onOK: () => o({ commitments: [] }),
                 }),
-                ue(e),
+                ce(e),
               ),
             children: `(VO) Clear All Milestones (in memory)`,
           }),
@@ -8439,14 +8445,14 @@ function Xd(e) {
           (0, H.jsxs)(`div`, {
             className: b(`title2`),
             children: [
-              j(`#SeasonPass_Title`),
+              M(`#SeasonPass_Title`),
               ` `,
               (0, H.jsx)(`span`, {
                 className: `small`,
                 children: (0, H.jsx)(`a`, {
                   href: `${T.PARTNER_BASE_URL}doc/store/seasonpass`,
                   target: `_blank`,
-                  children: j(`#AssetRequest_General_SeeDocs`),
+                  children: M(`#AssetRequest_General_SeeDocs`),
                 }),
               }),
             ],
@@ -8462,15 +8468,15 @@ function Xd(e) {
                   (0, H.jsx)(`div`, {
                     className: `instructions_table_cell left`,
                     children: (0, H.jsx)(`strong`, {
-                      children: j(`#Appmgmg_Generic_Title_Overview`),
+                      children: M(`#Appmgmg_Generic_Title_Overview`),
                     }),
                   }),
                   (0, H.jsxs)(`div`, {
                     className: `instructions_table_cell`,
                     children: [
-                      (0, H.jsx)(`p`, { children: j(`#SeasonPass_Desc`) }),
-                      (0, H.jsx)(`p`, { children: j(`#SeasonPass_Desc2`) }),
-                      (0, H.jsx)(`p`, { children: j(`#SeasonPass_Desc3`) }),
+                      (0, H.jsx)(`p`, { children: M(`#SeasonPass_Desc`) }),
+                      (0, H.jsx)(`p`, { children: M(`#SeasonPass_Desc2`) }),
+                      (0, H.jsx)(`p`, { children: M(`#SeasonPass_Desc3`) }),
                     ],
                   }),
                 ],
@@ -8481,7 +8487,7 @@ function Xd(e) {
                   (0, H.jsx)(`div`, {
                     className: `instructions_table_cell left`,
                     children: (0, H.jsx)(`strong`, {
-                      children: j(`#Appmgmg_Generic_Title_Releasing`),
+                      children: M(`#Appmgmg_Generic_Title_Releasing`),
                     }),
                   }),
                   (0, H.jsx)(`div`, {
@@ -8489,7 +8495,7 @@ function Xd(e) {
                     children: (0, H.jsxs)(`p`, {
                       children: [
                         ` `,
-                        M(
+                        N(
                           `#SeasonPass_Desc_Releasing`,
                           (0, H.jsx)(`a`, {
                             href: `${T.PARTNER_BASE_URL}doc/store/seasonpass#release`,
@@ -8546,7 +8552,7 @@ function Zd(e) {
           o &&
           (0, H.jsx)(`div`, {
             className: `wizbFzhGtBc-`,
-            children: j(`#SeasonPass_PassDue`),
+            children: M(`#SeasonPass_PassDue`),
           }),
       })
     : null;
@@ -8589,7 +8595,7 @@ function rf(e) {
               e.type === `qqlink`,
           )
           .map((e) => ({
-            label: j(`#StoreAdmin_SocialMedia_Type_${e.type}`),
+            label: M(`#StoreAdmin_SocialMedia_Type_${e.type}`),
             data: e.type,
           }))
           .sort((e, t) => (e.label < t.label ? -1 : 1)),
@@ -8601,7 +8607,7 @@ function rf(e) {
     },
     s = (e, r) => {
       let i = t.slice();
-      (re(i, e, r), n(i));
+      (oe(i, e, r), n(i));
     },
     c = (e, r) => {
       let i = t.map((t, n) => (n === e ? { ...t, link: r } : t));
@@ -8638,8 +8644,8 @@ function af(e) {
   let { options: t, onAddLink: n } = e;
   return (0, H.jsx)(`div`, {
     className: tf,
-    children: (0, H.jsx)(Me, {
-      strDefaultLabel: j(`#StoreAdmin_SocialMedia_Add`),
+    children: (0, H.jsx)(we, {
+      strDefaultLabel: M(`#StoreAdmin_SocialMedia_Add`),
       controlled: !0,
       rgOptions: t,
       onChange: (e) => {
@@ -8657,11 +8663,11 @@ function of(e, t) {
     t.prefix
       ? ((r =
           e.type === `mastodon`
-            ? j(
+            ? M(
                 `#StoreAdmin_SocialMedia_ValidationMastodon`,
                 t.prefix.join(`, `),
               )
-            : j(
+            : M(
                 `#StoreAdmin_SocialMedia_ValidationPrefix`,
                 t.prefix.join(`, `),
               )),
@@ -8671,13 +8677,13 @@ function of(e, t) {
             e.link.startsWith(t) && (n = !0);
           })))
       : t.number
-        ? ((r = j(`#StoreAdmin_SocialMedia_ValidationNumber`)),
+        ? ((r = M(`#StoreAdmin_SocialMedia_ValidationNumber`)),
           e.link && (n = /^\d+$/.test(e.link)))
         : t.text
-          ? (r = j(`#StoreAdmin_SocialMedia_ValidationText`))
+          ? (r = M(`#StoreAdmin_SocialMedia_ValidationText`))
           : t.regex &&
             e.type === `tumblr` &&
-            (r = j(`#StoreAdmin_SocialMedia_ValidationTumblr`)),
+            (r = M(`#StoreAdmin_SocialMedia_ValidationTumblr`)),
     { bValid: n, strTooltip: r }
   );
 }
@@ -8685,19 +8691,19 @@ function sf(e) {
   let { item: t, onUpdateLink: n, validationData: r } = e,
     i;
   i = r.number
-    ? j(`#StoreAdmin_SocialMedia_EnterNumber`)
+    ? M(`#StoreAdmin_SocialMedia_EnterNumber`)
     : r.text
-      ? j(`#StoreAdmin_SocialMedia_EnterName`)
-      : j(`#StoreAdmin_SocialMedia_EnterLink`);
+      ? M(`#StoreAdmin_SocialMedia_EnterName`)
+      : M(`#StoreAdmin_SocialMedia_EnterLink`);
   let { bValid: a, strTooltip: o } = of(t, r);
   return (0, H.jsxs)(`div`, {
     className: Qd,
     children: [
       (0, H.jsx)(`div`, {
         className: $d,
-        children: j(`#StoreAdmin_SocialMedia_Type_${t.type}`),
+        children: M(`#StoreAdmin_SocialMedia_Type_${t.type}`),
       }),
-      (0, H.jsx)(ge, {
+      (0, H.jsx)(un, {
         className: ef,
         type: `text`,
         value: t.link,
@@ -8705,7 +8711,7 @@ function sf(e) {
         onChange: (e) => n(e.target.value),
       }),
       o &&
-        (0, H.jsx)(Ue, {
+        (0, H.jsx)(Me, {
           className: `vIGgULQ6INU-`,
           toolTipContent: o,
           children: `(?)`,
@@ -8786,7 +8792,7 @@ function yf(e) {
     o = (0, V.useMemo)(
       () =>
         Object.entries(n).map(([e, t]) => ({
-          label: j(`#StoreAdmin_AntiCheat_Type_${e}`),
+          label: M(`#StoreAdmin_AntiCheat_Type_${e}`),
           data: e,
         })),
       [n],
@@ -8808,12 +8814,12 @@ function yf(e) {
     className: `section`,
     id: `anti_cheat`,
     children: [
-      (0, H.jsx)(`h2`, { children: j(`#StoreAdmin_AntiCheat_Header`) }),
+      (0, H.jsx)(`h2`, { children: M(`#StoreAdmin_AntiCheat_Header`) }),
       (0, H.jsx)(`div`, { className: `grayRule` }),
-      (0, H.jsx)(`p`, { children: j(`#StoreAdmin_AntiCheat_Description`) }),
-      (0, H.jsx)(`p`, { children: j(`#StoreAdmin_AntiCheat_Description2`) }),
+      (0, H.jsx)(`p`, { children: M(`#StoreAdmin_AntiCheat_Description`) }),
+      (0, H.jsx)(`p`, { children: M(`#StoreAdmin_AntiCheat_Description2`) }),
       (0, H.jsx)(bf, {
-        label: j(`#StoreAdmin_AntiCheat_ServiceLabel`),
+        label: M(`#StoreAdmin_AntiCheat_ServiceLabel`),
         children: (0, H.jsx)(Cf, {
           options: o,
           selectedOption: c,
@@ -8861,7 +8867,7 @@ function Cf(e) {
   let { options: t, selectedOption: n, onSelectionChanged: r } = e;
   return (0, H.jsx)(`div`, {
     className: uf,
-    children: (0, H.jsx)(Me, {
+    children: (0, H.jsx)(we, {
       controlled: !0,
       rgOptions: t,
       onChange: r,
@@ -8878,11 +8884,11 @@ function wf(e) {
       rctHiddenInputs: o,
     } = ii(n, t, `app`, [`game`, `3panticheat`, `othernameloc`]),
     s = i.get(r),
-    c = le(s);
+    c = re(s);
   return (0, H.jsxs)(bf, {
     children: [
       (0, H.jsx)(`div`, { className: hf, children: a }),
-      (0, H.jsx)(Se, {
+      (0, H.jsx)(ge, {
         className: df,
         type: `text`,
         value: c,
@@ -8898,15 +8904,15 @@ function Tf(e) {
   let { checked: t, onChange: n } = e;
   return (0, H.jsxs)(bf, {
     children: [
-      (0, H.jsx)(A, {
+      (0, H.jsx)(k, {
         className: b(ff, pf),
-        label: j(`#StoreAdmin_AntiCheat_KernelModeLabel`),
+        label: M(`#StoreAdmin_AntiCheat_KernelModeLabel`),
         checked: t,
         onChange: n,
       }),
       (0, H.jsx)(`div`, {
         className: mf,
-        children: j(`#StoreAdmin_AntiCheat_KernelModelDescription_Other`),
+        children: M(`#StoreAdmin_AntiCheat_KernelModelDescription_Other`),
       }),
     ],
   });
@@ -8915,24 +8921,24 @@ function Ef(e) {
   let { checked: t, onChange: n } = e;
   return (0, H.jsxs)(bf, {
     children: [
-      (0, H.jsx)(A, {
+      (0, H.jsx)(k, {
         className: pf,
-        label: j(`#StoreAdmin_AntiCheat_UninstallCompletelyLabel`),
+        label: M(`#StoreAdmin_AntiCheat_UninstallCompletelyLabel`),
         checked: t,
         onChange: n,
       }),
       (0, H.jsx)(`div`, {
         className: mf,
-        children: j(`#StoreAdmin_AntiCheat_UninstallCompletelyDescription`),
+        children: M(`#StoreAdmin_AntiCheat_UninstallCompletelyDescription`),
       }),
     ],
   });
 }
 function Df(e) {
   return e == `none`
-    ? j(`#StoreAdmin_AntiCheat_BootProtection_None`)
+    ? M(`#StoreAdmin_AntiCheat_BootProtection_None`)
     : e == `secureboot_tpm2`
-      ? j(`#StoreAdmin_AntiCheat_BootProtection_SecureBootTPM2`)
+      ? M(`#StoreAdmin_AntiCheat_BootProtection_SecureBootTPM2`)
       : e;
 }
 function Of(e) {
@@ -8944,15 +8950,15 @@ function Of(e) {
     children: (0, H.jsxs)(xf, {
       children: [
         (0, H.jsxs)(Sf, {
-          children: [j(`#StoreAdmin_AntiCheat_BootProtectionLabel`), ` `],
+          children: [M(`#StoreAdmin_AntiCheat_BootProtectionLabel`), ` `],
         }),
         (0, H.jsx)(`div`, {
           className: vf,
-          children: j(`#StoreAdmin_AntiCheat_BootProtectionDescription`),
+          children: M(`#StoreAdmin_AntiCheat_BootProtectionDescription`),
         }),
         (0, H.jsx)(`div`, {
           className: uf,
-          children: (0, H.jsx)(Me, {
+          children: (0, H.jsx)(we, {
             controlled: !0,
             rgOptions: i,
             onChange: (e) => {
@@ -9077,10 +9083,10 @@ function Bf(e) {
               className: `tr heading`,
               children: [
                 (0, H.jsx)(`th`, {
-                  children: j(`#StoreAdmin_NonAppContent_TableHeader_Name`),
+                  children: M(`#StoreAdmin_NonAppContent_TableHeader_Name`),
                 }),
                 (0, H.jsx)(`th`, {
-                  children: j(`#StoreAdmin_NonAppContent_TableHeader_Visible`),
+                  children: M(`#StoreAdmin_NonAppContent_TableHeader_Visible`),
                 }),
               ],
             }),
@@ -9091,7 +9097,7 @@ function Bf(e) {
                 (0, H.jsx)(`tr`, {
                   children: (0, H.jsx)(`td`, {
                     colSpan: 2,
-                    children: j(`#StoreAdmin_NonAppContent_NoNonAppItems`),
+                    children: M(`#StoreAdmin_NonAppContent_NoNonAppItems`),
                   }),
                 }),
               e.rgItems.length > 0 &&
@@ -9107,7 +9113,7 @@ function Bf(e) {
           className: b(`btnv6_blue_hoverfade btn_small`),
           onClick: () => n(!0),
           children: (0, H.jsx)(`span`, {
-            children: j(`#StoreAdmin_NonAppContent_Edit`),
+            children: M(`#StoreAdmin_NonAppContent_Edit`),
           }),
         }),
       }),
@@ -9116,25 +9122,25 @@ function Bf(e) {
 }
 function Vf(e) {
   let { item: t, language: n } = e,
-    r = j(`#StoreAdmin_NonAppContent_MissingLanguage`);
+    r = M(`#StoreAdmin_NonAppContent_MissingLanguage`);
   return (
     t.localized_title &&
       (r =
         t.localized_title[n] ??
         t.localized_title.english ??
-        j(`#StoreAdmin_NonAppContent_MissingLanguage`)),
-    j(`#StoreAdmin_NonAppContent_MissingLanguage`),
+        M(`#StoreAdmin_NonAppContent_MissingLanguage`)),
+    M(`#StoreAdmin_NonAppContent_MissingLanguage`),
     t.localized_description &&
       (t.localized_description[n] ??
         t.localized_description.english ??
-        j(`#StoreAdmin_NonAppContent_MissingLanguage`)),
+        M(`#StoreAdmin_NonAppContent_MissingLanguage`)),
     (0, H.jsxs)(`tr`, {
       className: `tr highlightHover`,
       children: [
         (0, H.jsx)(`td`, { className: `td`, children: r }),
         (0, H.jsx)(`td`, {
           className: `td`,
-          children: j(
+          children: M(
             t.visible === `1`
               ? `#StoreAdmin_NonAppContent_Editor_Yes`
               : `#StoreAdmin_NonAppContent_Editor_No`,
@@ -9189,7 +9195,7 @@ function Hf(e) {
         className: jf,
         children: [
           (0, H.jsx)(`h1`, {
-            children: j(`#StoreAdmin_NonAppContent_Editor_Header`),
+            children: M(`#StoreAdmin_NonAppContent_Editor_Header`),
           }),
           (0, H.jsxs)(`div`, {
             className: Nf,
@@ -9204,15 +9210,15 @@ function Hf(e) {
                 }),
               a.items.length === 0 &&
                 (0, H.jsx)(`div`, {
-                  children: j(
+                  children: M(
                     `#StoreAdmin_NonAppContent_Editor_NoNonAppItems`,
-                    j(`#StoreAdmin_NonAppContent_Editor_AddItemButton`),
+                    M(`#StoreAdmin_NonAppContent_Editor_AddItemButton`),
                   ),
                 }),
               (0, H.jsx)(`button`, {
                 className: b(`btn_green_white_innerfade`, Mf),
                 onClick: u,
-                children: j(`#StoreAdmin_NonAppContent_Editor_AddItemButton`),
+                children: M(`#StoreAdmin_NonAppContent_Editor_AddItemButton`),
               }),
             ],
           }),
@@ -9222,11 +9228,11 @@ function Hf(e) {
               (0, H.jsx)(`button`, {
                 className: `btn_green_white_innerfade`,
                 onClick: f,
-                children: j(`#StoreAdmin_NonAppContent_Save`),
+                children: M(`#StoreAdmin_NonAppContent_Save`),
               }),
               (0, H.jsx)(`button`, {
                 onClick: p,
-                children: j(`#StoreAdmin_NonAppContent_Cancel`),
+                children: M(`#StoreAdmin_NonAppContent_Cancel`),
               }),
             ],
           }),
@@ -9238,35 +9244,35 @@ function Hf(e) {
         ? (0, H.jsxs)(`div`, {
             children: [
               (0, H.jsx)(`h1`, {
-                children: j(
+                children: M(
                   `#StoreAdmin_NonAppContent_Editor_SuccessfullySaved_Header`,
                 ),
               }),
               (0, H.jsx)(`p`, {
-                children: j(
+                children: M(
                   `#StoreAdmin_NonAppContent_Editor_SuccessfullySaved_Description`,
                 ),
               }),
               (0, H.jsx)(`button`, {
                 onClick: m,
-                children: j(`#StoreAdmin_NonAppContent_Editor_OK`),
+                children: M(`#StoreAdmin_NonAppContent_Editor_OK`),
               }),
             ],
           })
         : (0, H.jsxs)(`div`, {
             children: [
               (0, H.jsx)(`h1`, {
-                children: j(`#StoreAdmin_NonAppContent_Editor_Error_Header`),
+                children: M(`#StoreAdmin_NonAppContent_Editor_Error_Header`),
               }),
               (0, H.jsx)(`p`, {
-                children: j(
+                children: M(
                   `#StoreAdmin_NonAppContent_Editor_Error_Description`,
                 ),
               }),
               (0, H.jsx)(`p`, { children: c }),
               (0, H.jsx)(`button`, {
                 onClick: m,
-                children: j(`#StoreAdmin_NonAppContent_Editor_OK`),
+                children: M(`#StoreAdmin_NonAppContent_Editor_OK`),
               }),
             ],
           });
@@ -9275,7 +9281,7 @@ function Uf(e) {
   let { state: t } = e,
     { item: n, setItem: r, deleteItem: i } = t,
     [a, o] = V.useState(`english`),
-    s = qe(!1),
+    s = Kt(!1),
     c = (e) => {
       o(e.target.value);
     },
@@ -9304,7 +9310,7 @@ function Uf(e) {
             (0, H.jsx)(`input`, {
               className: void 0,
               type: `text`,
-              placeholder: j(
+              placeholder: M(
                 `#StoreAdmin_NonAppContent_Editor_TitlePlaceholder`,
               ),
               value: f,
@@ -9313,7 +9319,7 @@ function Uf(e) {
             }),
             (0, H.jsx)(`select`, {
               onChange: c,
-              children: ht(s, (e, t) =>
+              children: qt(s, (e, t) =>
                 (0, H.jsx)(`option`, { value: t, children: e }, t),
               ),
             }),
@@ -9322,10 +9328,10 @@ function Uf(e) {
         (0, H.jsxs)(`div`, {
           className: Lf,
           children: [
-            (0, H.jsx)(Ze, { value: n.visible === `1`, onChange: d }),
+            (0, H.jsx)(Re, { value: n.visible === `1`, onChange: d }),
             ` `,
             (0, H.jsx)(`span`, {
-              children: j(`#StoreAdmin_NonAppContent_Editor_Visible`),
+              children: M(`#StoreAdmin_NonAppContent_Editor_Visible`),
             }),
           ],
         }),
@@ -9333,10 +9339,10 @@ function Uf(e) {
           className: Rf,
           children: [
             (0, H.jsx)(`p`, {
-              children: j(`#StoreAdmin_NonAppContent_Editor_Description`),
+              children: M(`#StoreAdmin_NonAppContent_Editor_Description`),
             }),
             (0, H.jsx)(`textarea`, {
-              placeholder: j(
+              placeholder: M(
                 `#StoreAdmin_NonAppContent_Editor_DescriptionPlaceholder`,
               ),
               maxLength: 300,
@@ -9351,7 +9357,7 @@ function Uf(e) {
   );
 }
 function Wf(e) {
-  return Zt({
+  return jt({
     mutationKey: [`save_nonapp_contents`, e],
     mutationFn: async (t) => {
       let n = new FormData();
@@ -9433,13 +9439,13 @@ function qf(e) {
             (0, H.jsxs)(H.Fragment, {
               children: [
                 (0, H.jsx)(`h1`, {
-                  children: j(`#StoreAdmin_EditPackageDisplay_Header`),
+                  children: M(`#StoreAdmin_EditPackageDisplay_Header`),
                 }),
                 !e.bHideShowCapsuleCheckbox &&
                   (0, H.jsxs)(H.Fragment, {
                     children: [
                       (0, H.jsx)(`p`, {
-                        children: j(
+                        children: M(
                           `#StoreAdmin_EditPackageDisplay_ShowCapsuleArt_Description`,
                         ),
                       }),
@@ -9452,7 +9458,7 @@ function qf(e) {
                           }),
                           (0, H.jsx)(`span`, {
                             className: `v-vFVKJQ-iU-`,
-                            children: j(
+                            children: M(
                               `#StoreAdmin_EditPackageDisplay_ShowCapsuleArt_Label`,
                             ),
                           }),
@@ -9461,7 +9467,7 @@ function qf(e) {
                     ],
                   }),
                 (0, H.jsx)(`p`, {
-                  children: j(
+                  children: M(
                     `#StoreAdmin_EditPackageDisplay_HidePrefix_Description`,
                   ),
                 }),
@@ -9474,7 +9480,7 @@ function qf(e) {
                     }),
                     (0, H.jsx)(`span`, {
                       className: `v-vFVKJQ-iU-`,
-                      children: j(
+                      children: M(
                         `#StoreAdmin_EditPackageDisplay_HidePrefix_Label`,
                       ),
                     }),
@@ -9488,12 +9494,12 @@ function qf(e) {
                       onClick: h,
                       disabled:
                         n === e.bShowCapsuleArt && i === e.bHideItemPrefixes,
-                      children: j(`#StoreAdmin_ShowCapsuleArt_SaveAndPublish`),
+                      children: M(`#StoreAdmin_ShowCapsuleArt_SaveAndPublish`),
                     }),
                     (0, H.jsx)(`button`, {
                       className: `btnv6_blue_hoverfade btn_medium`,
                       onClick: m,
-                      children: j(`#StoreAdmin_ShowCapsuleArt_Cancel`),
+                      children: M(`#StoreAdmin_ShowCapsuleArt_Cancel`),
                     }),
                   ],
                 }),
@@ -9503,7 +9509,7 @@ function qf(e) {
             (0, H.jsxs)(H.Fragment, {
               children: [
                 (0, H.jsx)(`h1`, {
-                  children: j(`#StoreAdmin_EditPackageDisplay_Header`),
+                  children: M(`#StoreAdmin_EditPackageDisplay_Header`),
                 }),
                 (0, H.jsx)(Wn, { size: `large` }),
               ],
@@ -9513,16 +9519,16 @@ function qf(e) {
             (0, H.jsxs)(H.Fragment, {
               children: [
                 (0, H.jsx)(`h1`, {
-                  children: j(`#StoreAdmin_EditPackageDisplay_Header`),
+                  children: M(`#StoreAdmin_EditPackageDisplay_Header`),
                 }),
                 (0, H.jsx)(`p`, {
-                  children: j(
+                  children: M(
                     `#StoreAdmin_NonAppContent_Editor_SuccessfullySaved_Description`,
                   ),
                 }),
                 (0, H.jsx)(`button`, {
                   onClick: g,
-                  children: j(`#StoreAdmin_NonAppContent_Editor_OK`),
+                  children: M(`#StoreAdmin_NonAppContent_Editor_OK`),
                 }),
               ],
             }),
@@ -9531,17 +9537,17 @@ function qf(e) {
             (0, H.jsxs)(H.Fragment, {
               children: [
                 (0, H.jsx)(`h1`, {
-                  children: j(`#StoreAdmin_EditPackageDisplay_Header`),
+                  children: M(`#StoreAdmin_EditPackageDisplay_Header`),
                 }),
                 (0, H.jsx)(`p`, {
-                  children: j(
+                  children: M(
                     `#StoreAdmin_NonAppContent_Editor_Error_Description`,
                   ),
                 }),
                 (0, H.jsx)(`p`, { children: l }),
                 (0, H.jsx)(`button`, {
                   onClick: g,
-                  children: j(`#StoreAdmin_NonAppContent_Editor_OK`),
+                  children: M(`#StoreAdmin_NonAppContent_Editor_OK`),
                 }),
               ],
             }),
@@ -9557,15 +9563,15 @@ function qf(e) {
               checked: n,
               onChange: d,
             }),
-            (0, H.jsx)(Qe, {
-              toolTipContent: j(
+            (0, H.jsx)(Be, {
+              toolTipContent: M(
                 `#StoreAdmin_EditPackageDisplay_ShowCapsuleArt_Description`,
               ),
               children: (0, H.jsxs)(`div`, {
                 className: void 0,
                 children: [
                   (0, H.jsx)(`span`, {
-                    children: j(
+                    children: M(
                       `#StoreAdmin_EditPackageDisplay_ShowCapsuleArt_Label`,
                     ),
                   }),
@@ -9585,22 +9591,22 @@ function qf(e) {
               checked: n,
               disabled: !0,
             }),
-            (0, H.jsx)(Qe, {
-              toolTipContent: j(
+            (0, H.jsx)(Be, {
+              toolTipContent: M(
                 `#StoreAdmin_EditPackageDisplay_ShowCapsuleArt_Description`,
               ),
               children: (0, H.jsxs)(`div`, {
                 className: void 0,
                 children: [
                   (0, H.jsx)(`span`, {
-                    children: j(
+                    children: M(
                       `#StoreAdmin_EditPackageDisplay_ShowCapsuleArt_Label`,
                     ),
                   }),
                   ` (?)`,
                   (0, H.jsx)(`br`, {}),
                   (0, H.jsx)(`span`, {
-                    children: j(
+                    children: M(
                       `#StoreAdmin_EditPackageDisplay_UseEditStorePackage`,
                     ),
                   }),
@@ -9618,15 +9624,15 @@ function qf(e) {
             checked: i,
             onChange: d,
           }),
-          (0, H.jsx)(Qe, {
-            toolTipContent: j(
+          (0, H.jsx)(Be, {
+            toolTipContent: M(
               `#StoreAdmin_EditPackageDisplay_HidePrefix_Description`,
             ),
             children: (0, H.jsxs)(`div`, {
               className: void 0,
               children: [
                 (0, H.jsx)(`span`, {
-                  children: j(
+                  children: M(
                     `#StoreAdmin_EditPackageDisplay_HidePrefix_Label`,
                   ),
                 }),
@@ -9640,7 +9646,7 @@ function qf(e) {
   });
 }
 function Jf(e) {
-  return Zt({
+  return jt({
     mutationKey: [`save_show_capsule_art_toggle`, e],
     mutationFn: async (t) => {
       let n = new FormData();
@@ -9694,7 +9700,7 @@ function np(e) {
     u = V.useCallback(() => {
       (window.SubmitImageUpload(a, o, s, c, !0), l());
     }, [s, c, o, a]);
-  return (0, H.jsx)(pe, {
+  return (0, H.jsx)(dn, {
     children: (0, H.jsx)(R, {
       active: r,
       children: (0, H.jsx)(ip, {
@@ -9750,21 +9756,21 @@ function ip(e) {
   let c = t.map((e) =>
     (0, H.jsx)(ap, { image: e, onCheckboxChange: o }, e.image_def.name),
   );
-  return (0, H.jsxs)(N, {
+  return (0, H.jsxs)(A, {
     className: Yf,
-    strTitle: j(`#StoreAdmin_GraphicalAssets_ConfirmDialog_Title`),
+    strTitle: M(`#StoreAdmin_GraphicalAssets_ConfirmDialog_Title`),
     bOKDisabled: !s,
     closeModal: r,
-    strOKButtonText: j(`#StoreAdmin_GraphicalAssets_ConfirmDialog_ConfirmBtn`),
+    strOKButtonText: M(`#StoreAdmin_GraphicalAssets_ConfirmDialog_ConfirmBtn`),
     onOK: n,
     bDestructiveWarning: !s,
     bDisableBackgroundDismiss: !0,
     children: [
       (0, H.jsx)(`div`, {
         className: Xf,
-        children: M(
+        children: N(
           `#StoreAdmin_GraphicalAssets_ConfirmDialog_Desc`,
-          (0, H.jsx)(mt, {
+          (0, H.jsx)(et, {
             href: `${l.PARTNER_BASE_URL}doc/store/assets/rules`,
           }),
         ),
@@ -9780,10 +9786,10 @@ function ap(e) {
   for (let e of r)
     i.push(
       (0, H.jsx)(
-        A,
+        k,
         {
           onChange: (r) => n(t.image_def.name, e, r),
-          label: j(`#StoreAdmin_GraphicalAssets_ConfirmDialog_${e}`),
+          label: M(`#StoreAdmin_GraphicalAssets_ConfirmDialog_${e}`),
         },
         `${t.image_def.name}_Checkbox_${e}`,
       ),
@@ -9802,7 +9808,7 @@ function ap(e) {
 }
 var op = `usePartnerActiveCreatorClans`;
 function sp(e, t) {
-  return cn({
+  return Vt({
     queryKey: [op, e],
     queryFn: async () => {
       let n = te.Init(nr);
@@ -9837,7 +9843,7 @@ function sp(e, t) {
 var cp = `useCreatorHomeClanLinksByApp`;
 function lp(e) {
   let t = Wr(),
-    n = Yt({
+    n = kt({
       queryKey: [cp, e],
       queryFn: async () => {
         let n = te.Init(er);
@@ -9867,7 +9873,7 @@ async function up(e) {
 }
 var dp = `useCreatorHomeFranchiseVerdict`;
 function fp(e, t, n) {
-  return Yt({
+  return kt({
     queryKey: [dp, e],
     queryFn: async () =>
       (await up([e])).find((t) => t.clan_account_id === e) ?? null,
@@ -9878,7 +9884,7 @@ function fp(e, t, n) {
 }
 function pp(e, t, n) {
   let r = hp();
-  return Zt({
+  return jt({
     mutationFn: async ({ clanAccountID: i, bReuseExistingClan: a }) => {
       let o = {
         appid: t,
@@ -9888,7 +9894,7 @@ function pp(e, t, n) {
         partner_id: e,
         link: {
           appid: t,
-          clan_steamid: he
+          clan_steamid: le
             .InitFromClanID(i, T.EUNIVERSE)
             .ConvertTo64BitString(),
           relation: 0,
@@ -9902,7 +9908,7 @@ function pp(e, t, n) {
 }
 function mp(e, t, n) {
   let r = hp();
-  return Zt({
+  return jt({
     mutationFn: async () => {
       let i = {
         appid: e,
@@ -9910,7 +9916,7 @@ function mp(e, t, n) {
         update_json_only: !1,
         link: {
           appid: e,
-          clan_steamid: he
+          clan_steamid: le
             .InitFromClanID(t, T.EUNIVERSE)
             .ConvertTo64BitString(),
           relation: 0,
@@ -9924,7 +9930,7 @@ function mp(e, t, n) {
 }
 function hp() {
   let e = Wr();
-  return Zt({
+  return jt({
     mutationFn: async (t) => {
       let n = te.Init(ar);
       (n.Body().set_appid(t.appid),
@@ -9939,7 +9945,7 @@ function hp() {
         n.Body().link().set_json(t.link.json));
       let r = await tr.SetDevPageLink(e, n);
       return r.GetEResult() == 1
-        ? (Xt.invalidateQueries({ queryKey: [cp, t.appid] }), !0)
+        ? (At.invalidateQueries({ queryKey: [cp, t.appid] }), !0)
         : (console.error(
             `useSetDevPageLink on AppID ${t.appid} failed with ${r.GetEResult()}`,
           ),
@@ -9951,7 +9957,7 @@ function gp(e) {
   let [t, n, r] = D();
   return (0, H.jsxs)(H.Fragment, {
     children: [
-      (0, H.jsx)(k, { onClick: n, children: j(`#Button_Unlink`) }),
+      (0, H.jsx)(O, { onClick: n, children: M(`#Button_Unlink`) }),
       (0, H.jsx)(R, {
         active: t,
         children: (0, H.jsx)(_p, { ...e, closeModal: r }),
@@ -9966,26 +9972,26 @@ function _p(e) {
   return o.bLoading
     ? (0, H.jsx)(gr, {
         state: o,
-        strDialogTitle: j(`#Button_Unlink`),
+        strDialogTitle: M(`#Button_Unlink`),
         closeModal: i,
       })
-    : (0, H.jsx)(N, {
+    : (0, H.jsx)(A, {
         onCancel: i,
-        strTitle: j(`#Button_Unlink`),
-        strDescription: j(`#AppLanding_Creator_UnlinkDesc`, r || n, t.linkname),
+        strTitle: M(`#Button_Unlink`),
+        strDescription: M(`#AppLanding_Creator_UnlinkDesc`, r || n, t.linkname),
         onOK: () => {
           (o.fnSetLoading(!0),
             a
               .mutateAsync()
               .then((e) => {
                 e
-                  ? (o.fnSetStrSuccess(j(`#EventDisplay_Share_Success`)),
+                  ? (o.fnSetStrSuccess(M(`#EventDisplay_Share_Success`)),
                     o.fnSetSuccess(!0))
-                  : (o.fnSetStrError(j(`#Error_ErrorCommunicatingWithNetwork`)),
+                  : (o.fnSetStrError(M(`#Error_ErrorCommunicatingWithNetwork`)),
                     o.fnSetError(!0));
               })
               .catch((e) => {
-                (o.fnSetStrError(j(`#Error_ErrorCommunicatingWithNetwork`)),
+                (o.fnSetStrError(M(`#Error_ErrorCommunicatingWithNetwork`)),
                   o.fnSetError(!0),
                   console.error(
                     `unlinking failed appid ${t.appid} with error ${z(e).strErrorMsg} `,
@@ -9995,7 +10001,7 @@ function _p(e) {
         children: (0, H.jsx)(L, {
           as: `p`,
           size: `2`,
-          children: j(`#Dialog_AreYouSure`),
+          children: M(`#Dialog_AreYouSure`),
         }),
       });
 }
@@ -10005,7 +10011,7 @@ var vp = `QAHIS4yjZBQ-`,
   xp = `wb-tIma93jE-`,
   Sp = `useClanLinkableForMeViaCreatorHome`;
 function Cp() {
-  return cn({
+  return Vt({
     queryKey: [Sp, y.accountid],
     queryFn: async () => {
       let e = `${T.PARTNER_BASE_URL}creatorhome/ajaxgetgroupsforuser`,
@@ -10042,7 +10048,7 @@ function Ep(e) {
     [r, i, a] = D();
   return (0, H.jsxs)(H.Fragment, {
     children: [
-      (0, H.jsx)(k, { onClick: i, children: j(`#Button_Link`) }),
+      (0, H.jsx)(O, { onClick: i, children: M(`#Button_Link`) }),
       (0, H.jsx)(R, {
         active: r,
         children: (0, H.jsx)(kp, { closeModal: a, ...e }),
@@ -10058,9 +10064,9 @@ function kp(e) {
     [o, s] = (0, V.useState)(null),
     c = Wr(),
     l = n > 0,
-    u = Yt(sp(n, c)),
+    u = kt(sp(n, c)),
     d = u.data ?? Dp,
-    f = Yt(Cp()),
+    f = kt(Cp()),
     p = f.data ?? Op;
   (0, V.useEffect)(() => {
     (l ||
@@ -10080,46 +10086,46 @@ function kp(e) {
     g = kn({ rgOptions: m, selectedValue: o, onSelectionChange: s }),
     _ = hr();
   return u.isLoading || f.isLoading
-    ? (0, H.jsx)(N, {
-        strTitle: j(`#Button_Link`),
+    ? (0, H.jsx)(A, {
+        strTitle: M(`#Button_Link`),
         bAlertDialog: !0,
         closeModal: i,
-        children: (0, H.jsxs)(I, {
+        children: (0, H.jsxs)(F, {
           align: `center`,
           gap: `2`,
           children: [
-            (0, H.jsx)(Tn, { size: `1` }),
+            (0, H.jsx)(wn, { size: `1` }),
             (0, H.jsx)(L, {
               size: `2`,
               contrast: `description`,
-              children: j(`#Loading`),
+              children: M(`#Loading`),
             }),
           ],
         }),
       })
     : u.isError || f.isError
-      ? (0, H.jsx)(N, {
-          strTitle: j(`#Button_Link`),
+      ? (0, H.jsx)(A, {
+          strTitle: M(`#Button_Link`),
           bAlertDialog: !0,
           closeModal: i,
           children: (0, H.jsx)(L, {
             as: `p`,
             size: `2`,
             color: `text-error`,
-            children: j(`#AppLanding_Creator_Linking_Failed`),
+            children: M(`#AppLanding_Creator_Linking_Failed`),
           }),
         })
       : _.bLoading
         ? (0, H.jsx)(gr, {
             state: _,
-            strDialogTitle: j(`#Button_Link`),
+            strDialogTitle: M(`#Button_Link`),
             closeModal: i,
           })
-        : (0, H.jsx)(N, {
+        : (0, H.jsx)(A, {
             onCancel: i,
             bAllowFullSize: !0,
-            strTitle: j(`#AppLAnding_Creator_LinkingTitle`, r),
-            strDescription: j(`#AppLAnding_Creator_LinkingDesc`, r),
+            strTitle: M(`#AppLAnding_Creator_LinkingTitle`, r),
+            strDescription: M(`#AppLAnding_Creator_LinkingDesc`, r),
             bOKDisabled: !o,
             onOK: async () => {
               _.fnSetLoading(!0);
@@ -10128,43 +10134,43 @@ function kp(e) {
                 .mutateAsync(e)
                 .then((e) => {
                   e
-                    ? (_.fnSetStrSuccess(j(`#EventDisplay_Share_Success`)),
+                    ? (_.fnSetStrSuccess(M(`#EventDisplay_Share_Success`)),
                       _.fnSetSuccess(!0))
                     : (_.fnSetStrError(
-                        j(`#Error_ErrorCommunicatingWithNetwork`),
+                        M(`#Error_ErrorCommunicatingWithNetwork`),
                       ),
                       _.fnSetError(!0));
                 })
                 .catch((e) => {
-                  (_.fnSetStrError(j(`#Error_ErrorCommunicatingWithNetwork`)),
+                  (_.fnSetStrError(M(`#Error_ErrorCommunicatingWithNetwork`)),
                     _.fnSetError(!0),
                     console.error(
                       `linking failed appid ${t} with error ${z(e).strErrorMsg} `,
                     ));
                 });
             },
-            children: (0, H.jsxs)(I, {
+            children: (0, H.jsxs)(F, {
               direction: `column`,
               gap: `3`,
               children: [
                 (0, H.jsx)(L, {
                   as: `p`,
                   size: `2`,
-                  children: j(`#AppLanding_Creator_LinkingNote`),
+                  children: M(`#AppLanding_Creator_LinkingNote`),
                 }),
                 !l &&
                   (0, H.jsx)(L, {
                     as: `p`,
                     size: `2`,
                     contrast: `description`,
-                    children: j(`#AppLanding_Creator_Linking_NoPartner`),
+                    children: M(`#AppLanding_Creator_Linking_NoPartner`),
                   }),
                 m.length == 0
                   ? (0, H.jsx)(L, {
                       as: `p`,
                       size: `2`,
                       contrast: `description`,
-                      children: j(`#AppLanding_Creator_Linking_NoOptions`),
+                      children: M(`#AppLanding_Creator_Linking_NoOptions`),
                     })
                   : (0, H.jsx)(`div`, {
                       className: wp,
@@ -10180,7 +10186,7 @@ function kp(e) {
                                   bExistingLink: h.has(o),
                                 })
                               : (0, H.jsx)(Dn.Placeholder, {
-                                  children: j(`#AppLanding_Creator_Choice`),
+                                  children: M(`#AppLanding_Creator_Choice`),
                                 }),
                           }),
                           (0, H.jsx)(Dn.Options, {
@@ -10209,9 +10215,9 @@ function Ap(e) {
   let { clanAccountID: t, bExistingLink: n } = e,
     [r, i] = Rr(t),
     a = i ? i.group_name + `(${t})` : `` + t;
-  return (0, H.jsx)(Qe, {
-    toolTipContent: n ? j(`#AppLanding_Creator_Existing`) : void 0,
-    children: (0, H.jsxs)(I, {
+  return (0, H.jsx)(Be, {
+    toolTipContent: n ? M(`#AppLanding_Creator_Existing`) : void 0,
+    children: (0, H.jsxs)(F, {
       align: `center`,
       gap: `2`,
       wrap: `nowrap`,
@@ -10246,7 +10252,7 @@ function jp(e) {
         e.linkname.trim().toLocaleLowerCase() == r.trim().toLocaleLowerCase(),
     ),
     h = (0, V.useMemo)(
-      () => (m ? new he(m.clan_steamid).GetAccountID() : 0),
+      () => (m ? new le(m.clan_steamid).GetAccountID() : 0),
       [m],
     ),
     { data: g } = fp(
@@ -10257,28 +10263,28 @@ function jp(e) {
     _ = (0, V.useMemo)(() => {
       if (!m) return null;
       if (a?.includes(h))
-        return { strIssue: j(`#AppLanding_Creator_FranchiseSameAsDevPub`) };
+        return { strIssue: M(`#AppLanding_Creator_FranchiseSameAsDevPub`) };
       if (s && g?.franchise_links_suppressed)
         return {
-          strIssue: j(`#AppLanding_Creator_FranchiseIsDevPubElsewhere`),
+          strIssue: M(`#AppLanding_Creator_FranchiseIsDevPubElsewhere`),
           rgDevPubAppIDs: g.devpub_appids,
           cDevPubApps: g.devpub_app_count,
         };
       if (c && g?.franchise_too_few_games)
-        return { strIssue: j(`#AppLanding_Creator_FranchiseTooFewGames`) };
+        return { strIssue: M(`#AppLanding_Creator_FranchiseTooFewGames`) };
       let e = l?.filter((e) => e.clanAccountID === h);
       return e?.length && !e.some((e) => e.strMatchKey === u)
-        ? { strIssue: j(`#AppLanding_Creator_DeveloperNameMismatch`) }
+        ? { strIssue: M(`#AppLanding_Creator_DeveloperNameMismatch`) }
         : null;
     }, [m, h, a, s, c, g, l, u]);
-  return (0, H.jsxs)(I, {
+  return (0, H.jsxs)(F, {
     align: `start`,
     gap: `2`,
     wrap: `nowrap`,
     className: vp,
     children: [
-      (0, H.jsx)(Qe, {
-        toolTipContent: m && j(`#AppLanding_CreatorLocked`),
+      (0, H.jsx)(Be, {
+        toolTipContent: m && M(`#AppLanding_CreatorLocked`),
         children: (0, H.jsx)(`input`, {
           type: `text`,
           size: 30,
@@ -10304,14 +10310,14 @@ function jp(e) {
           size: `2`,
           contrast: `description`,
           marginTop: `2`,
-          children: j(`#AppLanding_Creator_SaveRequires`),
+          children: M(`#AppLanding_Creator_SaveRequires`),
         }),
     ],
   });
 }
 var Mp = { direction: `right`, style: { minWidth: `350px` } };
 function Np(e, t) {
-  let n = (0, V.useMemo)(() => new he(e.clan_steamid).GetAccountID(), [e]),
+  let n = (0, V.useMemo)(() => new le(e.clan_steamid).GetAccountID(), [e]),
     { creatorHome: r } = ir(n),
     [i, a] = Rr(n),
     o = (0, V.useMemo)(() => {
@@ -10333,17 +10339,17 @@ function Pp(e) {
   let { pageLink: t, strKvTargetName: n, linkIssue: r } = e,
     i = r?.strIssue,
     { clanAccountID: a, clanInfo: o, strURL: s } = Np(t, n);
-  return (0, H.jsxs)(I, {
+  return (0, H.jsxs)(F, {
     justify: `between`,
     align: `start`,
     gap: `2`,
     wrap: `nowrap`,
     flexGrow: `1`,
     children: [
-      (0, H.jsxs)(I, {
+      (0, H.jsxs)(F, {
         direction: `column`,
         children: [
-          (0, H.jsxs)(I, {
+          (0, H.jsxs)(F, {
             align: `center`,
             gap: `2`,
             wrap: `nowrap`,
@@ -10355,14 +10361,14 @@ function Pp(e) {
                   weight: `heavy`,
                   children: `✖`,
                 }),
-              He(
+              Jt(
                 `#AppLanding_CreatorLinked`,
                 (0, H.jsx)(Lp, { clanAccountID: a, strURL: s, clanInfo: o }),
               ),
             ],
           }),
           !!i &&
-            (0, H.jsx)(Qe, {
+            (0, H.jsx)(Be, {
               toolTipContent:
                 r.rgDevPubAppIDs?.length > 0 &&
                 (0, H.jsx)(Fp, {
@@ -10390,16 +10396,16 @@ function Pp(e) {
 }
 function Fp(e) {
   let { rgAppIDs: t, cTotal: n } = e;
-  return (0, H.jsxs)(I, {
+  return (0, H.jsxs)(F, {
     direction: `column`,
     children: [
       (0, H.jsx)(`div`, {
-        children: j(`#AppLanding_Creator_FranchiseIsDevPubElsewhere_Apps`),
+        children: M(`#AppLanding_Creator_FranchiseIsDevPubElsewhere_Apps`),
       }),
       t.map((e) => (0, H.jsx)(Ip, { appid: e }, e)),
       n > t.length &&
         (0, H.jsx)(`div`, {
-          children: j(
+          children: M(
             `#AppLanding_Creator_FranchiseIsDevPubElsewhere_More`,
             n - t.length,
           ),
@@ -10409,7 +10415,7 @@ function Fp(e) {
 }
 function Ip(e) {
   let { appid: t } = e,
-    { data: n } = yt({ appid: t });
+    { data: n } = rt({ appid: t });
   return (0, H.jsx)(`div`, {
     children: n?.visible && n.name ? `${n.name} (${t})` : t,
   });
@@ -10420,10 +10426,10 @@ function Lp(e) {
   return (0, H.jsxs)(H.Fragment, {
     children: [
       (0, H.jsx)(Nn, { href: r, target: `_blank`, children: i }),
-      (0, H.jsx)(Lt, {
+      (0, H.jsx)(Et, {
         className: bp,
         hoverProps: Mp,
-        hoverContent: (0, H.jsx)(on, { clanInfo: n }),
+        hoverContent: (0, H.jsx)(zt, { clanInfo: n }),
         children: (0, H.jsx)(Nn, {
           href: r,
           target: `_blank`,
@@ -10438,7 +10444,7 @@ function Lp(e) {
 }
 function Rp(e, t) {
   let [n, r] = (0, V.useState)(() => (t > 0 ? t : null)),
-    i = nn(n > 0 ? null : e);
+    i = It(n > 0 ? null : e);
   return (
     (0, V.useEffect)(() => {
       !n &&
@@ -10482,9 +10488,9 @@ function zp(e) {
           isMutatePending: c,
           fnGetImage: (e, t) => (0, H.jsx)(`img`, { src: d(e, t) }),
         }),
-      (0, H.jsx)(En, {
+      (0, H.jsx)(Tn, {
         onClick: n,
-        children: j(`#StoreAdmin_EditAltText_Button`),
+        children: M(`#StoreAdmin_EditAltText_Button`),
       }),
     ],
   });
@@ -10495,7 +10501,7 @@ function Bp(e) {
       data: n,
       refetch: r,
       isFetching: i,
-    } = Yt({
+    } = kt({
       queryKey: [`StoreAppScreenshots`, t],
       queryFn: async () => {
         let e = await fetch(t);
@@ -10513,7 +10519,7 @@ function Bp(e) {
 }
 function Vp() {
   let e = Qr(`quickupdateajax`);
-  return Zt({
+  return jt({
     mutationFn: async ({ nIndex: t, mapAltText: n }) => {
       if (t == null || !n) return !1;
       let r = new FormData();
@@ -10527,7 +10533,7 @@ function Vp() {
     },
     onError: (e) => {
       console.error(
-        j(
+        M(
           `#StoreAdmin_UploadError_Generic`,
           typeof e == `string` ? e : e.message,
         ),
@@ -10564,8 +10570,8 @@ function Wp(e) {
     ? null
     : (0, H.jsxs)(`div`, {
         children: [
-          (0, H.jsx)(`h3`, { children: j(`#AppLinding_Creator_Broken`) }),
-          (0, H.jsx)(`p`, { children: j(`#AppLinding_Creator_Broken_desc`) }),
+          (0, H.jsx)(`h3`, { children: M(`#AppLinding_Creator_Broken`) }),
+          (0, H.jsx)(`p`, { children: M(`#AppLinding_Creator_Broken_desc`) }),
           a.map((e) => (0, H.jsx)(Gp, { pageLink: e }, `dp_` + e.linkname)),
         ],
       });
@@ -10583,7 +10589,7 @@ function Gp(e) {
       }),
       (0, H.jsx)(`div`, {
         className: Up,
-        children: He(
+        children: Jt(
           `#AppLanding_Creator_Broken_Link`,
           (0, H.jsx)(H.Fragment, { children: t.linkname }),
           (0, H.jsx)(Lp, { clanAccountID: n, strURL: i, clanInfo: r }),
@@ -10608,7 +10614,7 @@ async function qp(e) {
 }
 var Jp = `useCreatorHomeLinkHistory`;
 function Yp(e, t) {
-  return Yt({
+  return kt({
     queryKey: [Jp, e],
     queryFn: () => qp(e),
     enabled: t && e > 0,
@@ -10623,22 +10629,22 @@ var Xp = `_9JcrL-59Dfc-`,
 function tm(e) {
   let { nAppID: t } = e,
     [n, r] = (0, V.useState)(!1);
-  return (0, H.jsxs)(F, {
+  return (0, H.jsxs)(I, {
     marginTop: `5`,
     children: [
-      (0, H.jsxs)(I, {
+      (0, H.jsxs)(F, {
         align: `center`,
         gap: `4`,
         children: [
           (0, H.jsx)(jn, {
             level: `3`,
-            children: j(`#AppLanding_Creator_History`),
+            children: M(`#AppLanding_Creator_History`),
           }),
-          (0, H.jsx)(En, {
+          (0, H.jsx)(Tn, {
             size: `1`,
             variant: `outline`,
             onClick: () => r(!n),
-            children: j(
+            children: M(
               n
                 ? `#AppLanding_Creator_History_Hide`
                 : `#AppLanding_Creator_History_Show`,
@@ -10657,16 +10663,16 @@ function nm(e) {
     a = (0, V.useMemo)(() => [...(n.data ?? [])].reverse(), [n.data]),
     o = (0, V.useMemo)(() => (r ? a.filter((e) => !!e.is_active) : a), [a, r]);
   if (n.isLoading)
-    return (0, H.jsxs)(I, {
+    return (0, H.jsxs)(F, {
       align: `center`,
       gap: `2`,
       marginTop: `3`,
       children: [
-        (0, H.jsx)(Tn, { size: `1` }),
+        (0, H.jsx)(wn, { size: `1` }),
         (0, H.jsx)(L, {
           size: `2`,
           contrast: `description`,
-          children: j(`#AppLanding_Creator_History_Loading`),
+          children: M(`#AppLanding_Creator_History_Loading`),
         }),
       ],
     });
@@ -10677,7 +10683,7 @@ function nm(e) {
       size: `2`,
       color: `text-error`,
       marginTop: `3`,
-      children: j(
+      children: M(
         e
           ? `#AppLanding_Creator_History_Denied`
           : `#AppLanding_Creator_History_Failed`,
@@ -10690,21 +10696,21 @@ function nm(e) {
         size: `2`,
         contrast: `description`,
         marginTop: `3`,
-        children: j(`#AppLanding_Creator_History_Empty`),
+        children: M(`#AppLanding_Creator_History_Empty`),
       })
-    : (0, H.jsxs)(I, {
+    : (0, H.jsxs)(F, {
         direction: `column`,
         gap: `3`,
         marginTop: `3`,
         children: [
-          (0, H.jsxs)(I, {
+          (0, H.jsxs)(F, {
             align: `center`,
             gap: `2`,
             children: [
               (0, H.jsx)(wi, { size: `1`, value: r, onChange: i }),
               (0, H.jsx)(L, {
                 size: `2`,
-                children: j(`#AppLanding_Creator_History_HideRemoved`),
+                children: M(`#AppLanding_Creator_History_HideRemoved`),
               }),
             ],
           }),
@@ -10713,7 +10719,7 @@ function nm(e) {
                 as: `p`,
                 size: `2`,
                 contrast: `description`,
-                children: j(`#AppLanding_Creator_History_NoneActive`),
+                children: M(`#AppLanding_Creator_History_NoneActive`),
               })
             : (0, H.jsxs)(Pn, {
                 columns: `minmax(140px, 1fr) 2fr 2fr 2fr`,
@@ -10746,14 +10752,14 @@ function nm(e) {
       });
 }
 function rm(e) {
-  return (0, H.jsx)(F, {
+  return (0, H.jsx)(I, {
     paddingY: `1`,
     className: Zp,
     children: (0, H.jsx)(L, {
       size: `1`,
       contrast: `description`,
       whiteSpace: `nowrap`,
-      children: j(e.strToken),
+      children: M(e.strToken),
     }),
   });
 }
@@ -10776,7 +10782,7 @@ function im(e) {
     s = o ? void 0 : `description`;
   return (0, H.jsxs)(H.Fragment, {
     children: [
-      (0, H.jsx)(F, {
+      (0, H.jsx)(I, {
         paddingY: `2`,
         className: Qp,
         children: (0, H.jsx)(L, {
@@ -10787,10 +10793,10 @@ function im(e) {
           children: n.linkname,
         }),
       }),
-      (0, H.jsx)(F, {
+      (0, H.jsx)(I, {
         paddingY: `2`,
         className: Qp,
-        children: (0, H.jsx)(I, {
+        children: (0, H.jsx)(F, {
           align: `center`,
           gap: `2`,
           wrap: `nowrap`,
@@ -10802,28 +10808,28 @@ function im(e) {
           }),
         }),
       }),
-      (0, H.jsx)(F, {
+      (0, H.jsx)(I, {
         paddingY: `2`,
         className: Qp,
         children: (0, H.jsx)(L, {
           size: `2`,
           contrast: s,
-          children: He(
+          children: Jt(
             `#AppLanding_Creator_History_ByOn`,
             (0, H.jsx)(am, { accountID: t.created_by_accountid }),
             (0, H.jsx)(H.Fragment, { children: om(t.time_created) }),
           ),
         }),
       }),
-      (0, H.jsx)(F, {
+      (0, H.jsx)(I, {
         paddingY: `2`,
         className: Qp,
         children: (0, H.jsx)(L, {
           size: `2`,
           contrast: s,
           children: o
-            ? j(`#AppLanding_Creator_History_Active`)
-            : He(
+            ? M(`#AppLanding_Creator_History_Active`)
+            : Jt(
                 `#AppLanding_Creator_History_RemovedByOn`,
                 (0, H.jsx)(am, { accountID: t.updated_by_accountid }),
                 (0, H.jsx)(H.Fragment, { children: om(t.time_modified) }),
@@ -10836,18 +10842,18 @@ function im(e) {
 function am(e) {
   let { accountID: t } = e;
   return (t ?? 0) > 0
-    ? (0, H.jsx)(I, {
+    ? (0, H.jsx)(F, {
         inline: !0,
         align: `center`,
         className: em,
         children: (0, H.jsx)(qr, { accountID: t }),
       })
     : (0, H.jsx)(H.Fragment, {
-        children: j(`#AppLanding_Creator_History_UnknownAccount`),
+        children: M(`#AppLanding_Creator_History_UnknownAccount`),
       });
 }
 function om(e) {
-  return (e ?? 0) > 0 ? O(e) : ``;
+  return (e ?? 0) > 0 ? $t(e) : ``;
 }
 var sm = `ut9Zlzvv8tU-`,
   cm = `_918ET1T3Q44-`,
@@ -10950,7 +10956,7 @@ function Sm(e) {
     open: t,
     onToggle: (e) => n(e.currentTarget.open),
     children: [
-      (0, H.jsxs)(de, {
+      (0, H.jsxs)(cn, {
         className: cm,
         children: [
           (0, H.jsx)(`div`, {
@@ -10964,8 +10970,8 @@ function Sm(e) {
               (0, H.jsx)(`span`, {
                 className: hm,
                 children: t
-                  ? j(`#AccessibilityFeatures`)
-                  : j(`#AccessibilityFeaturesWithCount`, i.length),
+                  ? M(`#AccessibilityFeatures`)
+                  : M(`#AccessibilityFeaturesWithCount`, i.length),
               }),
               (0, H.jsx)(`a`, {
                 className: _m,
@@ -11060,7 +11066,7 @@ function wm(e) {
   let t = V.useId();
   return (0, H.jsxs)(H.Fragment, {
     children: [
-      (0, H.jsx)(`span`, { className: fm, id: t, children: j(xm[e.group]) }),
+      (0, H.jsx)(`span`, { className: fm, id: t, children: M(xm[e.group]) }),
       (0, H.jsx)(`ul`, {
         className: pm,
         "aria-labelledby": t,
@@ -11076,7 +11082,7 @@ function wm(e) {
   });
 }
 function Tm(e) {
-  return (0, H.jsx)(me, {
+  return (0, H.jsx)(sn, {
     href: `${T.STORE_BASE_URL}category/${ym[e.feature]}`,
     className: mm,
     focusable: e.open,
@@ -11084,7 +11090,7 @@ function Tm(e) {
       className: dm,
       children: (0, H.jsx)(`span`, {
         className: hm,
-        children: j(vm[e.feature]),
+        children: M(vm[e.feature]),
       }),
     }),
   });
@@ -11106,16 +11112,16 @@ function Im() {
     className: Y,
     children: [
       (0, H.jsx)(Z, {
-        subtitle: j(`#App_Landing_AccessibilityFeatures_Wizard_Gameplay`),
+        subtitle: M(`#App_Landing_AccessibilityFeatures_Wizard_Gameplay`),
       }),
       (0, H.jsxs)(`div`, {
         className: X,
         children: [
           (0, H.jsx)(`p`, {
-            children: j(`#App_Landing_AccessibilityFeatures_WizardPrompt_Desc`),
+            children: M(`#App_Landing_AccessibilityFeatures_WizardPrompt_Desc`),
           }),
           (0, H.jsx)(`p`, {
-            children: M(
+            children: N(
               `#App_Landing_AccessibilityFeatures_Wizard_Gameplay_Instructions`,
               (0, H.jsx)(`a`, {
                 href: `${T.PARTNER_BASE_URL}doc/accessibility_features#gameplay`,
@@ -11127,24 +11133,24 @@ function Im() {
       }),
       (0, H.jsx)(`div`, {
         className: Fm,
-        children: j(
+        children: M(
           `#App_Landing_AccessibilityFeatures_Wizard_Gameplay_Question`,
         ),
       }),
       (0, H.jsx)(Q, {
-        name: j(
+        name: M(
           `#App_Landing_AccessibilityFeatures_Wizard_Feature_AdjustableDifficulty`,
         ),
-        description: j(
+        description: M(
           `#App_Landing_AccessibilityFeatures_Wizard_Feature_AdjustableDifficulty_Desc`,
         ),
         id: `bAccessibilityDifficultyLevels`,
       }),
       (0, H.jsx)(Q, {
-        name: j(
+        name: M(
           `#App_Landing_AccessibilityFeatures_Wizard_Feature_SaveAnytime`,
         ),
-        description: j(
+        description: M(
           `#App_Landing_AccessibilityFeatures_Wizard_Feature_SaveAnytime_Desc`,
         ),
         id: `bAccessibilitySaveAnytime`,
@@ -11159,14 +11165,14 @@ function Lm() {
     className: Y,
     children: [
       (0, H.jsx)(Z, {
-        subtitle: j(
+        subtitle: M(
           `#App_Landing_AccessibilityFeatures_Wizard_Feature_NarratedMenus`,
         ),
       }),
       (0, H.jsx)(`div`, {
         className: X,
         children: (0, H.jsx)(`p`, {
-          children: M(
+          children: N(
             `#App_Landing_AccessibilityFeatures_Wizard_NarratedMenus_Instructions`,
             (0, H.jsx)(`a`, {
               href: `https://learn.microsoft.com/windows/win32/winauto/entry-uiauto-win32`,
@@ -11182,7 +11188,7 @@ function Lm() {
       (0, H.jsx)(`div`, {
         id: n,
         className: Fm,
-        children: j(
+        children: M(
           `#App_Landing_AccessibilityFeatures_Wizard_NarratedMenus_Question`,
         ),
       }),
@@ -11191,13 +11197,13 @@ function Lm() {
         options: [
           {
             id: `yes`,
-            name: j(
+            name: M(
               `#App_Landing_AccessibilityFeatures_Wizard_NarratedMenus_Yes`,
             ),
           },
           {
             id: `no`,
-            name: j(
+            name: M(
               `#App_Landing_AccessibilityFeatures_Wizard_NarratedMenus_No`,
             ),
           },
@@ -11221,14 +11227,14 @@ function Rm() {
     className: Y,
     children: [
       (0, H.jsx)(Z, {
-        subtitle: j(
+        subtitle: M(
           `#App_Landing_AccessibilityFeatures_Wizard_Feature_PlayableWithoutVision`,
         ),
       }),
       (0, H.jsx)(`div`, {
         className: X,
         children: (0, H.jsx)(`p`, {
-          children: j(
+          children: M(
             `#App_Landing_AccessibilityFeatures_Wizard_PlayableWithoutVision_Instructions`,
           ),
         }),
@@ -11236,7 +11242,7 @@ function Rm() {
       (0, H.jsx)(`div`, {
         id: n,
         className: Fm,
-        children: j(
+        children: M(
           `#App_Landing_AccessibilityFeatures_Wizard_PlayableWithoutVision_Question`,
         ),
       }),
@@ -11245,13 +11251,13 @@ function Rm() {
         options: [
           {
             id: `yes`,
-            name: j(
+            name: M(
               `#App_Landing_AccessibilityFeatures_Wizard_PlayableWithoutVision_Yes`,
             ),
           },
           {
             id: `no`,
-            name: j(
+            name: M(
               `#App_Landing_AccessibilityFeatures_Wizard_PlayableWithoutVision_No`,
             ),
           },
@@ -11275,14 +11281,14 @@ function zm() {
     className: Y,
     children: [
       (0, H.jsx)(Z, {
-        subtitle: j(
+        subtitle: M(
           `#App_Landing_AccessibilityFeatures_Wizard_Feature_CustomVolumeControls`,
         ),
       }),
       (0, H.jsx)(`div`, {
         className: X,
         children: (0, H.jsx)(`p`, {
-          children: M(
+          children: N(
             `#App_Landing_AccessibilityFeatures_Wizard_CustomVolumeControls_Instructions`,
             (0, H.jsx)(`a`, {
               href: `${T.PARTNER_BASE_URL}doc/accessibility_features#volume_controls`,
@@ -11294,7 +11300,7 @@ function zm() {
       (0, H.jsx)(`div`, {
         id: n,
         className: Fm,
-        children: j(
+        children: M(
           `#App_Landing_AccessibilityFeatures_Wizard_CustomVolumeControls_Question`,
         ),
       }),
@@ -11303,13 +11309,13 @@ function zm() {
         options: [
           {
             id: `yes`,
-            name: j(
+            name: M(
               `#App_Landing_AccessibilityFeatures_Wizard_CustomVolumeControls_Yes`,
             ),
           },
           {
             id: `no`,
-            name: j(
+            name: M(
               `#App_Landing_AccessibilityFeatures_Wizard_CustomVolumeControls_No`,
             ),
           },
@@ -11333,14 +11339,14 @@ function Bm() {
     className: Y,
     children: [
       (0, H.jsx)(Z, {
-        subtitle: j(
+        subtitle: M(
           `#App_Landing_AccessibilityFeatures_Wizard_DirectionalAudio`,
         ),
       }),
       (0, H.jsx)(`div`, {
         className: X,
         children: (0, H.jsx)(`p`, {
-          children: j(
+          children: M(
             `#App_Landing_AccessibilityFeatures_Wizard_DirectionalAudio_Instructions`,
           ),
         }),
@@ -11348,7 +11354,7 @@ function Bm() {
       (0, H.jsx)(`div`, {
         id: n,
         className: Fm,
-        children: j(
+        children: M(
           `#App_Landing_AccessibilityFeatures_Wizard_DirectionalAudio_Question`,
         ),
       }),
@@ -11357,19 +11363,19 @@ function Bm() {
         options: [
           {
             id: `surround`,
-            name: j(
+            name: M(
               `#App_Landing_AccessibilityFeatures_Wizard_DirectionalAudio_SurroundSound`,
             ),
           },
           {
             id: `stereo`,
-            name: j(
+            name: M(
               `#App_Landing_AccessibilityFeatures_Wizard_DirectionalAudio_StereoSound`,
             ),
           },
           {
             id: `none`,
-            name: j(
+            name: M(
               `#App_Landing_AccessibilityFeatures_Wizard_DirectionalAudio_None`,
             ),
           },
@@ -11400,12 +11406,12 @@ function Vm() {
     className: Y,
     children: [
       (0, H.jsx)(Z, {
-        subtitle: j(`#App_Landing_AccessibilityFeatures_Wizard_Visual`),
+        subtitle: M(`#App_Landing_AccessibilityFeatures_Wizard_Visual`),
       }),
       (0, H.jsx)(`div`, {
         className: X,
         children: (0, H.jsx)(`p`, {
-          children: M(
+          children: N(
             `#App_Landing_AccessibilityFeatures_Wizard_Visual_Instructions`,
             (0, H.jsx)(`a`, {
               href: `${T.PARTNER_BASE_URL}doc/accessibility_features#visual_recommendations`,
@@ -11416,58 +11422,58 @@ function Vm() {
       }),
       (0, H.jsx)(`div`, {
         className: Fm,
-        children: j(
+        children: M(
           `#App_Landing_AccessibilityFeatures_Wizard_Visual_Question`,
         ),
       }),
       (0, H.jsx)(Q, {
-        name: j(
+        name: M(
           `#App_Landing_AccessibilityFeatures_Wizard_Feature_AdjustableTextSize`,
         ),
-        description: j(
+        description: M(
           `#App_Landing_AccessibilityFeatures_Wizard_Feature_AdjustableTextSize_Desc`,
         ),
         id: `bAccessibilityResizableUI`,
       }),
       (0, H.jsx)(Q, {
-        name: j(`#App_Landing_AccessibilityFeatures_Wizard_Feature_Captions`),
-        description: j(
+        name: M(`#App_Landing_AccessibilityFeatures_Wizard_Feature_Captions`),
+        description: M(
           `#App_Landing_AccessibilityFeatures_Wizard_Feature_Captions_Desc`,
         ),
         id: `bAccessibilityCaptions`,
       }),
       (0, H.jsx)(Q, {
-        name: j(
+        name: M(
           `#App_Landing_AccessibilityFeatures_Wizard_Feature_SubtitleOptions`,
         ),
-        description: j(
+        description: M(
           `#App_Landing_AccessibilityFeatures_Wizard_Feature_SubtitleOptions_Desc`,
         ),
         id: `bAccessibilitySubtitles`,
       }),
       (0, H.jsx)(Q, {
-        name: j(
+        name: M(
           `#App_Landing_AccessibilityFeatures_Wizard_Feature_ColorAlternatives`,
         ),
-        description: j(
+        description: M(
           `#App_Landing_AccessibilityFeatures_Wizard_Feature_ColorAlternatives_Desc`,
         ),
         id: `bAccessibilityColorAlternatives`,
       }),
       (0, H.jsx)(Q, {
-        name: j(
+        name: M(
           `#App_Landing_AccessibilityFeatures_Wizard_Feature_ContrastControls`,
         ),
-        description: j(
+        description: M(
           `#App_Landing_AccessibilityFeatures_Wizard_Feature_ContrastControls_Desc`,
         ),
         id: `bAccessibilityContrastControls`,
       }),
       (0, H.jsx)(Q, {
-        name: j(
+        name: M(
           `#App_Landing_AccessibilityFeatures_Wizard_Feature_CameraComfort`,
         ),
-        description: j(
+        description: M(
           `#App_Landing_AccessibilityFeatures_Wizard_Feature_CameraComfort_Desc`,
         ),
         id: `bAccessibilityCameraComfort`,
@@ -11480,12 +11486,12 @@ function Hm() {
     className: Y,
     children: [
       (0, H.jsx)(Z, {
-        subtitle: j(`#App_Landing_AccessibilityFeatures_Wizard_Input`),
+        subtitle: M(`#App_Landing_AccessibilityFeatures_Wizard_Input`),
       }),
       (0, H.jsx)(`div`, {
         className: X,
         children: (0, H.jsx)(`p`, {
-          children: M(
+          children: N(
             `#App_Landing_AccessibilityFeatures_Wizard_Input_Instructions`,
             (0, H.jsx)(`a`, {
               href: `${T.PARTNER_BASE_URL}doc/accessibility_features#input_recommendations`,
@@ -11496,31 +11502,31 @@ function Hm() {
       }),
       (0, H.jsx)(`div`, {
         className: Fm,
-        children: j(`#App_Landing_AccessibilityFeatures_Wizard_Input_Question`),
+        children: M(`#App_Landing_AccessibilityFeatures_Wizard_Input_Question`),
       }),
       (0, H.jsx)(Q, {
-        name: j(
+        name: M(
           `#App_Landing_AccessibilityFeatures_Wizard_Feature_KeyboardOnlyOption`,
         ),
-        description: j(
+        description: M(
           `#App_Landing_AccessibilityFeatures_Wizard_Feature_KeyboardOnlyOption_Desc`,
         ),
         id: `bAccessibilityKeyboardOnlyOption`,
       }),
       (0, H.jsx)(Q, {
-        name: j(
+        name: M(
           `#App_Landing_AccessibilityFeatures_Wizard_Feature_MouseOnlyOption`,
         ),
-        description: j(
+        description: M(
           `#App_Landing_AccessibilityFeatures_Wizard_Feature_MouseOnlyOption_Desc`,
         ),
         id: `bAccessibilityMouseOnlyOption`,
       }),
       (0, H.jsx)(Q, {
-        name: j(
+        name: M(
           `#App_Landing_AccessibilityFeatures_Wizard_Feature_TouchOnlyOption`,
         ),
-        description: j(
+        description: M(
           `#App_Landing_AccessibilityFeatures_Wizard_Feature_TouchOnlyOption_Desc`,
         ),
         id: `bAccessibilityTouchOnlyOption`,
@@ -11535,14 +11541,14 @@ function Um() {
     className: Y,
     children: [
       (0, H.jsx)(Z, {
-        subtitle: j(
+        subtitle: M(
           `#App_Landing_AccessibilityFeatures_Wizard_QuickTimeEvents`,
         ),
       }),
       (0, H.jsx)(`div`, {
         className: X,
         children: (0, H.jsx)(`p`, {
-          children: j(
+          children: M(
             `#App_Landing_AccessibilityFeatures_Wizard_QuickTimeEvents_Instructions`,
           ),
         }),
@@ -11550,7 +11556,7 @@ function Um() {
       (0, H.jsx)(`div`, {
         id: n,
         className: Fm,
-        children: j(
+        children: M(
           `#App_Landing_AccessibilityFeatures_Wizard_QuickTimeEvents_Question`,
         ),
       }),
@@ -11559,19 +11565,19 @@ function Um() {
         options: [
           {
             id: `no`,
-            name: j(
+            name: M(
               `#App_Landing_AccessibilityFeatures_Wizard_QuickTimeEvents_No`,
             ),
           },
           {
             id: `playable_without_quick_time_events`,
-            name: j(
+            name: M(
               `#App_Landing_AccessibilityFeatures_Wizard_QuickTimeEvents_NoQTE`,
             ),
           },
           {
             id: `playable_at_your_own_pace`,
-            name: j(
+            name: M(
               `#App_Landing_AccessibilityFeatures_Wizard_QuickTimeEvents_NoTimedInput`,
             ),
           },
@@ -11607,14 +11613,14 @@ function Wm() {
     className: Y,
     children: [
       (0, H.jsx)(Z, {
-        subtitle: j(
+        subtitle: M(
           `#App_Landing_AccessibilityFeatures_Wizard_TextToSpeechAndSpeechToText`,
         ),
       }),
       (0, H.jsx)(`div`, {
         className: X,
         children: (0, H.jsx)(`p`, {
-          children: M(
+          children: N(
             `#App_Landing_AccessibilityFeatures_Wizard_TextToSpeechAndSpeechToText_Instructions`,
             (0, H.jsx)(`a`, {
               href: `${T.PARTNER_BASE_URL}doc/accessibility_features#tts`,
@@ -11625,24 +11631,24 @@ function Wm() {
       }),
       (0, H.jsx)(`div`, {
         className: Fm,
-        children: j(
+        children: M(
           `#App_Landing_AccessibilityFeatures_Wizard_TextToSpeechAndSpeechToText_Question`,
         ),
       }),
       (0, H.jsx)(Q, {
-        name: j(
+        name: M(
           `#App_Landing_AccessibilityFeatures_Wizard_Feature_TextToSpeech`,
         ),
-        description: j(
+        description: M(
           `#App_Landing_AccessibilityFeatures_Wizard_Feature_TextToSpeech_Desc`,
         ),
         id: `bAccessibilityChatTexttoSpeech`,
       }),
       (0, H.jsx)(Q, {
-        name: j(
+        name: M(
           `#App_Landing_AccessibilityFeatures_Wizard_Feature_SpeechToText`,
         ),
-        description: j(
+        description: M(
           `#App_Landing_AccessibilityFeatures_Wizard_Feature_SpeechToText_Desc`,
         ),
         id: `bAccessibilityChatSpeechtoText`,
@@ -11655,200 +11661,200 @@ function Gm() {
     className: Y,
     children: [
       (0, H.jsx)(Z, {
-        subtitle: j(`#App_Landing_AccessibilityFeatures_Wizard_Summary`),
+        subtitle: M(`#App_Landing_AccessibilityFeatures_Wizard_Summary`),
       }),
       (0, H.jsx)(`div`, {
         className: X,
         children: (0, H.jsx)(`p`, {
-          children: j(
+          children: M(
             `#App_Landing_AccessibilityFeatures_Wizard_Summary_Instructions`,
           ),
         }),
       }),
-      (0, H.jsxs)(Je, {
+      (0, H.jsxs)(Fe, {
         children: [
-          (0, H.jsxs)(lt, {
+          (0, H.jsxs)(Xe, {
             children: [
               (0, H.jsx)(Q, {
-                name: j(
+                name: M(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_AdjustableDifficulty`,
                 ),
-                description: j(
+                description: M(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_AdjustableDifficulty_Desc`,
                 ),
                 id: `bAccessibilityDifficultyLevels`,
               }),
               (0, H.jsx)(Q, {
-                name: j(
+                name: M(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_SaveAnytime`,
                 ),
-                description: j(
+                description: M(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_SaveAnytime_Desc`,
                 ),
                 id: `bAccessibilitySaveAnytime`,
               }),
               (0, H.jsx)(Q, {
-                name: j(
+                name: M(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_CustomVolumeControls`,
                 ),
-                description: j(
+                description: M(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_CustomVolumeControls_Desc`,
                 ),
                 id: `bAccessibilityBackgroundVolumeControls`,
               }),
               (0, H.jsx)(Q, {
-                name: j(
+                name: M(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_NarratedMenus`,
                 ),
-                description: j(
+                description: M(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_NarratedMenus_Desc`,
                 ),
                 id: `bAccessibilityNarratedMenus`,
               }),
               (0, H.jsx)(Q, {
-                name: j(
+                name: M(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_StereoSound`,
                 ),
-                description: j(
+                description: M(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_StereoSound_Desc`,
                 ),
                 id: `bAccessibilityStereoSound`,
               }),
               (0, H.jsx)(Q, {
-                name: j(
+                name: M(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_SurroundSound`,
                 ),
-                description: j(
+                description: M(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_SurroundSound_Desc`,
                 ),
                 id: `bAccessibilitySurroundSound`,
               }),
               (0, H.jsx)(Q, {
-                name: j(
+                name: M(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_AdjustableTextSize`,
                 ),
-                description: j(
+                description: M(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_AdjustableTextSize_Desc`,
                 ),
                 id: `bAccessibilityResizableUI`,
               }),
               (0, H.jsx)(Q, {
-                name: j(
+                name: M(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_Captions`,
                 ),
-                description: j(
+                description: M(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_Captions_Desc`,
                 ),
                 id: `bAccessibilityCaptions`,
               }),
               (0, H.jsx)(Q, {
-                name: j(
+                name: M(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_SubtitleOptions`,
                 ),
-                description: j(
+                description: M(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_SubtitleOptions_Desc`,
                 ),
                 id: `bAccessibilitySubtitles`,
               }),
               (0, H.jsx)(Q, {
-                name: j(
+                name: M(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_ColorAlternatives`,
                 ),
-                description: j(
+                description: M(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_ColorAlternatives_Desc`,
                 ),
                 id: `bAccessibilityColorAlternatives`,
               }),
             ],
           }),
-          (0, H.jsxs)(lt, {
+          (0, H.jsxs)(Xe, {
             children: [
               (0, H.jsx)(Q, {
-                name: j(
+                name: M(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_ContrastControls`,
                 ),
-                description: j(
+                description: M(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_ContrastControls_Desc`,
                 ),
                 id: `bAccessibilityContrastControls`,
               }),
               (0, H.jsx)(Q, {
-                name: j(
+                name: M(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_CameraComfort`,
                 ),
-                description: j(
+                description: M(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_CameraComfort_Desc`,
                 ),
                 id: `bAccessibilityCameraComfort`,
               }),
               (0, H.jsx)(Q, {
-                name: j(
+                name: M(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_PlayableWithoutVision`,
                 ),
-                description: j(
+                description: M(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_PlayableWithoutVision_Desc`,
                 ),
                 id: `bAccessibilityPlayableWithoutVision`,
               }),
               (0, H.jsx)(Q, {
-                name: j(
+                name: M(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_KeyboardOnlyOption`,
                 ),
-                description: j(
+                description: M(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_KeyboardOnlyOption_Desc`,
                 ),
                 id: `bAccessibilityKeyboardOnlyOption`,
               }),
               (0, H.jsx)(Q, {
-                name: j(
+                name: M(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_MouseOnlyOption`,
                 ),
-                description: j(
+                description: M(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_MouseOnlyOption_Desc`,
                 ),
                 id: `bAccessibilityMouseOnlyOption`,
               }),
               (0, H.jsx)(Q, {
-                name: j(
+                name: M(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_TouchOnlyOption`,
                 ),
-                description: j(
+                description: M(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_TouchOnlyOption_Desc`,
                 ),
                 id: `bAccessibilityTouchOnlyOption`,
               }),
               (0, H.jsx)(Q, {
-                name: j(
+                name: M(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_WithoutQuickTimeEvents`,
                 ),
-                description: j(
+                description: M(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_WithoutQuickTimeEvents_Desc`,
                 ),
                 id: `bAccessibilityPlayableWithoutQuicktimeEvents`,
               }),
               (0, H.jsx)(Q, {
-                name: j(
+                name: M(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_PlayableAtYourOwnPace`,
                 ),
-                description: j(
+                description: M(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_PlayableAtYourOwnPace_Desc`,
                 ),
                 id: `bAccessibilityPlayableAtYourOwnPace`,
               }),
               (0, H.jsx)(Q, {
-                name: j(
+                name: M(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_TextToSpeech`,
                 ),
-                description: j(
+                description: M(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_TextToSpeech_Desc`,
                 ),
                 id: `bAccessibilityChatTexttoSpeech`,
               }),
               (0, H.jsx)(Q, {
-                name: j(
+                name: M(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_SpeechToText`,
                 ),
-                description: j(
+                description: M(
                   `#App_Landing_AccessibilityFeatures_Wizard_Feature_SpeechToText_Desc`,
                 ),
                 id: `bAccessibilityChatSpeechtoText`,
@@ -11911,12 +11917,12 @@ function Zm(e) {
     m = f;
   s === 0 && (m = t);
   let h = p,
-    g = j(`#Wizard_NextButton`);
+    g = M(`#Wizard_NextButton`);
   s === l.length - 1 &&
     ((h = () => {
       (eh(u), t());
     }),
-    (g = j(`#Wizard_SaveAndExitButton`)));
+    (g = M(`#Wizard_SaveAndExitButton`)));
   let _ = (e, t) => {
       d((n) => ({ ...n, [e]: t }));
     },
@@ -11932,13 +11938,13 @@ function Zm(e) {
         bEditMode: r,
         children: [
           (0, H.jsx)(Qm, { nPages: l.length }),
-          (0, H.jsx)(ke, { className: void 0, children: (0, H.jsx)(v, {}) }),
+          (0, H.jsx)(Se, { className: void 0, children: (0, H.jsx)(v, {}) }),
         ],
       }),
-      (0, H.jsx)(tt, {
+      (0, H.jsx)(Ue, {
         className: Om,
         onCancel: m,
-        strCancelText: j(`#Wizard_BackButton`),
+        strCancelText: M(`#Wizard_BackButton`),
         onOK: h,
         strOKText: g,
       }),
@@ -11953,7 +11959,7 @@ function Qm(e) {
     children: [
       (0, H.jsx)(`div`, {
         className: km,
-        children: j(`#App_Landing_AccessibilityFeatures_Wizard_Title`),
+        children: M(`#App_Landing_AccessibilityFeatures_Wizard_Title`),
       }),
       (0, H.jsx)(`div`, {
         className: b(Em, n == t - 1 && `hhq9DnjJtjs-`),
@@ -11976,15 +11982,15 @@ function Z(e) {
         children: (0, H.jsxs)(`div`, {
           className: jm,
           children: [
-            j(`#Wizard_StepNumber`, t + 1),
-            e.subtitle && (0, H.jsx)(it, { children: e.subtitle }),
+            M(`#Wizard_StepNumber`, t + 1),
+            e.subtitle && (0, H.jsx)(Ke, { children: e.subtitle }),
           ],
         }),
       });
 }
 function Q(e) {
   let { currentValues: t, fnSetValue: n } = Ym();
-  return (0, H.jsx)(A, {
+  return (0, H.jsx)(k, {
     label: (0, H.jsxs)(`div`, {
       className: Pm,
       children: [
@@ -11993,9 +11999,9 @@ function Q(e) {
             e.name,
             ` `,
             e.tooltip &&
-              (0, H.jsx)(at, {
+              (0, H.jsx)(j, {
                 customTooltip: !0,
-                tooltip: (0, H.jsx)(gt, {
+                tooltip: (0, H.jsx)(tt, {
                   className: `NsfGoNs6DSg-`,
                   children: e.tooltip,
                 }),
@@ -12011,20 +12017,20 @@ function Q(e) {
 }
 function $m(e) {
   let t = e.fnCalculateSelectedOption();
-  return (0, H.jsx)(Fe, {
+  return (0, H.jsx)(De, {
     labelId: e.labelId,
     value: t,
     onChange: e.fnSetValues,
     children: e.options.map((e) =>
       (0, H.jsxs)(
-        je,
+        Ce,
         {
           value: e.id,
           children: [
             (0, H.jsx)(`div`, {
               className: b(Mm, t == e.id && `R0zkKZzrcMM-`),
             }),
-            (0, H.jsx)(`div`, { className: Nm, children: j(e.name) }),
+            (0, H.jsx)(`div`, { className: Nm, children: M(e.name) }),
           ],
         },
         e.id,
@@ -12130,16 +12136,16 @@ function ph(e) {
     : (0, H.jsx)(mh, { onStart: () => i(1) });
 }
 function mh(e) {
-  return (0, H.jsxs)(ke, {
+  return (0, H.jsxs)(Se, {
     children: [
-      (0, H.jsx)(Re, {
+      (0, H.jsx)(ke, {
         className: th,
-        children: j(`#App_Landing_AccessibilityFeatures_WizardPrompt_Desc`),
+        children: M(`#App_Landing_AccessibilityFeatures_WizardPrompt_Desc`),
       }),
-      (0, H.jsx)(ct, {
+      (0, H.jsx)(Ye, {
         className: lh,
         onClick: e.onStart,
-        children: j(
+        children: M(
           `#App_Landing_AccessibilityFeatures_WizardPrompt_StartButton`,
         ),
       }),
@@ -12147,22 +12153,22 @@ function mh(e) {
   });
 }
 function hh(e) {
-  return (0, H.jsxs)(ke, {
+  return (0, H.jsxs)(Se, {
     children: [
-      (0, H.jsx)(Re, {
+      (0, H.jsx)(ke, {
         className: th,
         children: e.bHasAnyAccessibilityFeatures
-          ? j(`#App_Landing_AccessibilityFeatures_Summary`)
-          : j(`#App_Landing_AccessibilityFeatures_Summary_NoFeatures`),
+          ? M(`#App_Landing_AccessibilityFeatures_Summary`)
+          : M(`#App_Landing_AccessibilityFeatures_Summary_NoFeatures`),
       }),
       e.bHasAnyAccessibilityFeatures &&
         (0, H.jsx)(gh, { features: e.features, onEdit: e.onEdit }),
       (0, H.jsx)(`div`, {
         className: uh,
-        children: (0, H.jsx)(ct, {
+        children: (0, H.jsx)(Ye, {
           className: lh,
           onClick: e.onStart,
-          children: j(
+          children: M(
             `#App_Landing_AccessibilityFeatures_WizardPrompt_StartButton`,
           ),
         }),
@@ -12175,28 +12181,28 @@ function hh(e) {
               className: `qIUPAIKcRAM-`,
               children: (0, H.jsx)(`span`, {
                 className: `BkqJ6iwg4Ho-`,
-                children: j(`#Callout_NEW`),
+                children: M(`#Callout_NEW`),
               }),
             }),
             (0, H.jsxs)(`div`, {
               children: [
                 (0, H.jsx)(`p`, {
-                  children: j(
+                  children: M(
                     `#App_Landing_AccessibilityFeatures_WizardPrompt_Update_Desc`,
                   ),
                 }),
                 (0, H.jsxs)(`div`, {
                   className: `vX67tzlTw4U-`,
                   children: [
-                    (0, H.jsx)(ct, {
+                    (0, H.jsx)(Ye, {
                       className: `EDLrEp6Q3Mg-`,
                       onClick: e.onChanged,
-                      children: j(
+                      children: M(
                         `#App_Landing_AccessibilityFeatures_WizardPrompt_UpdateButton`,
                       ),
                     }),
                     (0, H.jsx)(`span`, {
-                      children: j(
+                      children: M(
                         `#App_Landing_AccessibilityFeatures_WizardPrompt_UpdateButton_Desc`,
                       ),
                     }),
@@ -12225,7 +12231,7 @@ function gh(e) {
         onClick: e.onEdit,
         children: [
           (0, H.jsx)(`div`, { className: b(ah, oh) }),
-          (0, H.jsx)(`div`, { className: ch, children: (0, H.jsx)(we, {}) }),
+          (0, H.jsx)(`div`, { className: ch, children: (0, H.jsx)(ze, {}) }),
           (0, H.jsx)(`div`, { className: b(ah, sh) }),
         ],
       }),
@@ -12233,7 +12239,7 @@ function gh(e) {
   });
 }
 function _h(e) {
-  return (0, H.jsxs)(qt, {
+  return (0, H.jsxs)(fn, {
     children: [
       (0, H.jsx)(P, {
         path: B.GameEdit(`:action(${Nr.join(`|`)})`, `:itemid`),

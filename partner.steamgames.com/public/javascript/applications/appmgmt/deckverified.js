@@ -26,48 +26,49 @@ import {
   z as ee,
 } from "./chunk~de7f2df91c.js";
 import {
-  Ft as x,
-  G as te,
-  I as ne,
-  It as S,
-  M as re,
-  Mt as C,
-  Nt as ie,
-  _t as ae,
-  r as w,
-  s as oe,
-  wt as se,
+  Dt as x,
+  L as te,
+  O as ne,
+  Ot as S,
+  Tt as re,
+  gt as ie,
+  lt as ae,
+  w as oe,
+  wt as C,
 } from "./chunk~25a6634263.js";
 import {
-  Ai as T,
-  Cn as ce,
-  Fi as le,
-  Ha as E,
-  Ht as ue,
-  Ii as de,
-  Li as D,
-  Mi as O,
-  Ni as fe,
-  Oi as pe,
-  Pa as me,
-  R as he,
-  Ua as k,
-  Xn as ge,
-  _n as _e,
-  da as A,
-  f as ve,
-  ji as j,
-  ki as ye,
-  na as M,
-  o as be,
-  r as xe,
-  ra as N,
-  s as Se,
+  Cn as se,
+  Hi as w,
+  Ht as ce,
+  R as le,
+  Si as T,
+  Vi as E,
+  _i as D,
+  _n as ue,
+  bi as de,
+  f as fe,
+  gi as O,
+  hi as k,
+  mi as pe,
+  o as me,
+  pi as he,
+  r as ge,
+  s as _e,
+  vi as ve,
+  xi as ye,
 } from "./chunk~1fa4b8f2ff.js";
-import { _ as Ce, w as we } from "./chunk~0a99e05c44.js";
-import "./chunk~44f252525d.js";
-import { n as Te } from "./chunk~f8b6a4beb3.js";
-import { t as Ee } from "./chunk~ede3e357a2.js";
+import { _ as be, w as xe } from "./chunk~0a99e05c44.js";
+import "./chunk~c0bc1e08f9.js";
+import { n as Se } from "./chunk~f8b6a4beb3.js";
+import { t as Ce } from "./chunk~ede3e357a2.js";
+import {
+  C as A,
+  K as we,
+  et as j,
+  h as Te,
+  tt as M,
+} from "./chunk~31ad425656.js";
+import { i as Ee, t as N } from "./chunk~bd90a5fce7.js";
 import { r as De } from "./chunk~8681f5c764.js";
 import { t as Oe } from "./chunk~f4e4ed5c17.js";
 import { t as P } from "./chunk~c55709d290.js";
@@ -114,7 +115,7 @@ function Ve() {
 }
 function He(e) {
   let { id: t, eHWCompat: n, className: r } = e,
-    { data: i } = we(t);
+    { data: i } = xe(t);
   if (!i) return null;
   switch (n) {
     case 1:
@@ -145,41 +146,41 @@ var Ue = (e) => {
     let { category: t = 0, className: n } = e,
       r = z(t);
     return (0, R.jsxs)(`div`, {
-      className: h(N, n),
-      children: [(0, R.jsx)(pe, {}), (0, R.jsx)(r, { className: M })],
+      className: h(w, n),
+      children: [(0, R.jsx)(he, {}), (0, R.jsx)(r, { className: E })],
     });
   },
   We = (e) => {
     let { category: t = 0, className: n } = e,
       r = z(t);
     return (0, R.jsxs)(`div`, {
-      className: h(N, n),
-      children: [(0, R.jsx)(le, {}), (0, R.jsx)(r, { className: M })],
+      className: h(w, n),
+      children: [(0, R.jsx)(de, {}), (0, R.jsx)(r, { className: E })],
     });
   },
   Ge = (e) => {
     let { category: t = 0, className: n } = e,
       r = z(t);
     return (0, R.jsxs)(`div`, {
-      className: h(N, n),
-      children: [(0, R.jsx)(fe, {}), (0, R.jsx)(r, { className: M })],
+      className: h(w, n),
+      children: [(0, R.jsx)(ve, {}), (0, R.jsx)(r, { className: E })],
     });
   },
   Ke = (e) => {
     let { category: t = 0, elControllerSupport: n } = e,
       r = Ye(t);
     return (0, R.jsxs)(`div`, {
-      className: h(N, e.className),
-      children: [n, (0, R.jsx)(r, { className: M })],
+      className: h(w, e.className),
+      children: [n, (0, R.jsx)(r, { className: E })],
     });
   },
-  qe = { 1: j, 2: ye, 3: O, 0: T },
-  Je = { 0: T, 1: j, 2: D };
+  qe = { 1: O, 2: pe, 3: D, 0: k },
+  Je = { 0: k, 1: O, 2: T };
 function z(e) {
-  return qe[e] || T;
+  return qe[e] || k;
 }
 function Ye(e) {
-  return Je[e] || T;
+  return Je[e] || k;
 }
 var Xe = p(Oe()),
   B = class e {
@@ -259,7 +260,7 @@ e([S], B.prototype, `LoadAppCompabitilityResult`, null);
 function Ze(e) {
   let [t, n] = L.useState(B.Get().GetCompatabilityResultForApp(e));
   return (
-    re(B.Get().GetCallbackForAppList(e), n),
+    oe(B.Get().GetCallbackForAppList(e), n),
     L.useEffect(() => {
       B.Get().BHasCompatabilityResultForApp(e) ||
         B.Get()
@@ -353,7 +354,7 @@ var H = class e {
   m_defaultActions = new Map();
   m_globalActionsSubscriptions = [];
   m_actionDescriptionChangedCallbackRegistrations = [];
-  static Log = new ie(`ActionDescription`).Debug;
+  static Log = new re(`ActionDescription`).Debug;
   m_nodeForCurrentDescriptions;
   InitContext(e) {
     let t = new ae();
@@ -470,7 +471,7 @@ var H = class e {
       if (!this.m_boundActions.has(t)) return !1;
       this.m_boundActions.delete(t);
     } else {
-      if (se(this.m_boundActions.get(t), n)) return !1;
+      if (ie(this.m_boundActions.get(t), n)) return !1;
       this.m_boundActions.set(t, n);
     }
     return !0;
@@ -1963,8 +1964,8 @@ function wn(e) {
       bSticky: f,
       bChecklistMode: p,
     } = e,
-    m = Se(),
-    g = be(),
+    m = _e(),
+    g = me(),
     [_, v] = (0, L.useState)(
       () => r || (!n && F(m, `tab`) ? (F(m, `tab`) ?? ``) : ``),
     );
@@ -1990,7 +1991,7 @@ function wn(e) {
     ne = u ? (r ?? b[0].key) : void 0,
     S = (0, R.jsxs)(R.Fragment, {
       children: [
-        (0, R.jsx)(k, {
+        (0, R.jsx)(M, {
           className: h(
             mn,
             d && `iBLrw-7gAIM-`,
@@ -2014,10 +2015,10 @@ function wn(e) {
             ),
           ),
         }),
-        x && (0, R.jsx)(k, { className: l, children: x.contents }),
+        x && (0, R.jsx)(M, { className: l, children: x.contents }),
       ],
     });
-  return d ? (0, R.jsx)(k, { className: h(gn), children: S }) : S;
+  return d ? (0, R.jsx)(M, { className: h(gn), children: S }) : S;
 }
 function Tn(e) {
   let { statusType: t = `success`, bShowStatusBox: n, children: r } = e,
@@ -2044,21 +2045,21 @@ function En(e) {
     active: a,
     preferredFocus: o,
   } = e;
-  return (0, R.jsx)(ce, {
+  return (0, R.jsx)(se, {
     condition: !!(t.statusToolTip || t.tooltip),
     wrap: (e) =>
-      (0, R.jsx)(_e, {
+      (0, R.jsx)(ue, {
         toolTipContent: t.statusToolTip || t.tooltip,
         children: e,
       }),
-    children: (0, R.jsxs)(k, {
+    children: (0, R.jsxs)(M, {
       className: h(hn, a && `Tw-TchJW1T8-`, a && `ActiveTab`, r),
       onActivate: () => n(t),
       preferredFocus: o,
       focusRingHasBorderRadius: i,
       children: [
         !!t.vo_warning &&
-          (0, R.jsx)(_e, {
+          (0, R.jsx)(ue, {
             toolTipContent: t.vo_warning,
             children: (0, R.jsx)(`div`, {
               className: `OpvmjD098-U-`,
@@ -2276,8 +2277,8 @@ var Z = p(s(), 1),
   e.GetGameFrameRateStats = t;
 })((An ||= {}));
 function jn(e) {
-  let t = Te(),
-    { data: n } = Ee({
+  let t = Se(),
+    { data: n } = Ce({
       queryKey: [`performancestats_` + e],
       queryFn: async () => {
         if (!e) return null;
@@ -2290,7 +2291,7 @@ function jn(e) {
   return n ?? void 0;
 }
 function Mn(e, t = !0) {
-  return Ee({
+  return Ce({
     queryKey: [`GetControllersUsed`],
     queryFn: async () => {
       let e;
@@ -2329,7 +2330,7 @@ function Bn({ active: e, payload: t }) {
   let n = t[0].payload;
   return (0, R.jsx)(`div`, {
     className: Rn,
-    children: `${E.Localize(`#GamePerformanceStats_FPS`, n.framerate ?? 0)}: ${n.percentage ?? 0}%`,
+    children: `${j.Localize(`#GamePerformanceStats_FPS`, n.framerate ?? 0)}: ${n.percentage ?? 0}%`,
   });
 }
 function Vn(e) {
@@ -2358,7 +2359,7 @@ function Vn(e) {
         children: [
           (0, R.jsx)(`div`, {
             className: In,
-            children: E.Localize(`#GamePerformanceStats_SessionLabel`),
+            children: j.Localize(`#GamePerformanceStats_SessionLabel`),
           }),
           (0, R.jsx)(je, {
             width: `100%`,
@@ -2378,7 +2379,7 @@ function Vn(e) {
                   dataKey: `framerate`,
                   stroke: `white`,
                   label: {
-                    value: E.Localize(`#GamePerformanceStats_Framerate`),
+                    value: j.Localize(`#GamePerformanceStats_Framerate`),
                     position: `bottom`,
                     fill: `#A9A9A9`,
                     fontSize: 14,
@@ -2408,7 +2409,7 @@ function Vn(e) {
         className: h(Fn, n),
         children: (0, R.jsx)(`div`, {
           className: Ln,
-          children: E.Localize(
+          children: j.Localize(
             `#GamePerformanceStats_StillGatheringData_NoDevice`,
           ),
         }),
@@ -2515,7 +2516,7 @@ function Gn(e) {
     p = null;
   if (
     (t.steam_deck_blog_url &&
-      ((d.onOptionsActionDescription = E.Localize(
+      ((d.onOptionsActionDescription = j.Localize(
         `#SteamDeckVerified_ViewDeveloperPost`,
       )),
       (d.onOptionsButton = u),
@@ -2537,7 +2538,7 @@ function Gn(e) {
       l = (0, R.jsx)($, { category: t.resolved_category });
     return (
       c == 3
-        ? ((e = E.Localize(
+        ? ((e = j.Localize(
             `#SteamMachineCompatibility_Store_CompatSectionHeader_GamepadUI`,
           )),
           (s = (0, R.jsx)(lr, {
@@ -2547,7 +2548,7 @@ function Gn(e) {
           })),
           (l = (0, R.jsx)($, { category: t.machine_resolved_category })))
         : c == 2
-          ? ((e = E.Localize(
+          ? ((e = j.Localize(
               `#SteamOSCompatibility_Store_CompatSectionHeader_GamepadUI`,
             )),
             (s = (0, R.jsx)(cr, {
@@ -2558,7 +2559,7 @@ function Gn(e) {
             (l = (0, R.jsx)(or, { category: t.steamos_resolved_category })),
             (a = p))
           : c == 4
-            ? ((e = E.Localize(
+            ? ((e = j.Localize(
                 `#SteamFrameCompatibility_Store_CompatSectionHeader_GamepadUI`,
               )),
               (s = (0, R.jsx)(ur, {
@@ -2567,7 +2568,7 @@ function Gn(e) {
                 appName: i,
               })),
               (l = (0, R.jsx)($, { category: t.frame_resolved_category })))
-            : ((e = E.Localize(
+            : ((e = j.Localize(
                 `#SteamDeckVerified_Store_CompatSectionHeader_GamepadUI`,
               )),
               (s = (0, R.jsx)(sr, {
@@ -2576,7 +2577,7 @@ function Gn(e) {
               })),
               (a = f)),
       (0, R.jsx)(Kn, {
-        children: (0, R.jsxs)(k, {
+        children: (0, R.jsxs)(M, {
           autoFocus: o,
           focusableIfEmpty: o,
           noFocusRing: !0,
@@ -2619,7 +2620,7 @@ function Gn(e) {
       default:
         t = (0, R.jsx)(Jn, { ...e, deckBlogContent: f });
     }
-    return (0, R.jsx)(w, { children: (0, R.jsx)(Kn, { children: t }) });
+    return (0, R.jsx)(N, { children: (0, R.jsx)(Kn, { children: t }) });
   }
   let v = (e) =>
       window.sessionStorage.setItem(`steamdeckcompatibility`, `?tab=${e.key}`),
@@ -2628,12 +2629,12 @@ function Gn(e) {
         name: (0, R.jsxs)(`div`, {
           className: q,
           children: [
-            (0, R.jsx)(pe, { className: Dt }),
+            (0, R.jsx)(he, { className: Dt }),
             (0, R.jsx)(m, { className: J }),
           ],
         }),
         key: `1`,
-        contents: (0, R.jsx)(w, {
+        contents: (0, R.jsx)(N, {
           children: (0, R.jsx)(Jn, { ...e, deckBlogContent: f }),
         }),
         onClick: v,
@@ -2642,12 +2643,12 @@ function Gn(e) {
         name: (0, R.jsxs)(`div`, {
           className: q,
           children: [
-            (0, R.jsx)(le, { className: Tt }),
+            (0, R.jsx)(de, { className: Tt }),
             (0, R.jsx)(g, { className: J }),
           ],
         }),
         key: `3`,
-        contents: (0, R.jsx)(w, { children: (0, R.jsx)(Yn, { ...e }) }),
+        contents: (0, R.jsx)(N, { children: (0, R.jsx)(Yn, { ...e }) }),
         onClick: v,
       },
       {
@@ -2656,7 +2657,7 @@ function Gn(e) {
           children: [`steamos`, (0, R.jsx)(h, { className: J })],
         }),
         key: `2`,
-        contents: (0, R.jsx)(w, {
+        contents: (0, R.jsx)(N, {
           children: (0, R.jsx)(qn, { ...e, deckBlogContent: p }),
         }),
         onClick: v,
@@ -2665,12 +2666,12 @@ function Gn(e) {
         name: (0, R.jsxs)(`div`, {
           className: q,
           children: [
-            (0, R.jsx)(fe, { className: Et }),
+            (0, R.jsx)(ve, { className: Et }),
             (0, R.jsx)(_, { className: J }),
           ],
         }),
         key: `4`,
-        contents: (0, R.jsx)(w, { children: (0, R.jsx)(Xn, { ...e }) }),
+        contents: (0, R.jsx)(N, { children: (0, R.jsx)(Xn, { ...e }) }),
         onClick: v,
       },
     ];
@@ -2693,11 +2694,11 @@ function Kn(e) {
       let e = r.current;
       e && n(e.scrollHeight > e.clientHeight);
     }, []),
-    a = ge(i);
-  return (0, R.jsx)(xe, {
+    a = Te(i);
+  return (0, R.jsx)(ge, {
     ref: r,
     className: mt,
-    children: (0, R.jsx)(k, {
+    children: (0, R.jsx)(M, {
       ref: a,
       className: ht,
       focusableIfEmpty: t,
@@ -2718,7 +2719,7 @@ function Q(e) {
       children: c,
     } = e,
     l = i ?? {};
-  return (0, R.jsxs)(k, {
+  return (0, R.jsxs)(M, {
     className: at,
     ...l,
     children: [
@@ -2736,7 +2737,7 @@ function Q(e) {
         ],
       }),
       s,
-      (0, R.jsx)(k, {
+      (0, R.jsx)(M, {
         autoFocus: r,
         focusableIfEmpty: r,
         noFocusRing: !0,
@@ -2759,7 +2760,7 @@ function qn(e) {
     c = r.steamos_resolved_items && r.steamos_resolved_items?.length > 0;
   return (0, R.jsx)(Q, {
     titleId: t,
-    title: E.Localize(
+    title: j.Localize(
       `#SteamOSCompatibility_Store_CompatSectionHeader_GamepadUI`,
     ),
     ratingIcon: s,
@@ -2778,7 +2779,7 @@ function qn(e) {
                   className: `-vnBPYbU1nw-`,
                   children: [
                     (0, R.jsx)($n, { displaytype: e.display_type }),
-                    (0, R.jsx)(`span`, { children: E.Localize(e.loc_token) }),
+                    (0, R.jsx)(`span`, { children: j.Localize(e.loc_token) }),
                   ],
                 },
                 e.loc_token + e.display_type,
@@ -2796,7 +2797,7 @@ function qn(e) {
                     className: `-vnBPYbU1nw-`,
                     children: [
                       (0, R.jsx)($n, { displaytype: e.display_type }),
-                      (0, R.jsx)(`span`, { children: E.Localize(e.loc_token) }),
+                      (0, R.jsx)(`span`, { children: j.Localize(e.loc_token) }),
                     ],
                   },
                   e.loc_token + e.display_type,
@@ -2815,7 +2816,7 @@ function Jn(e) {
     c = r.resolved_items && r.resolved_items?.length > 0;
   return (0, R.jsx)(Q, {
     titleId: t,
-    title: E.Localize(`#SteamDeckVerified_Store_CompatSectionHeader_GamepadUI`),
+    title: j.Localize(`#SteamDeckVerified_Store_CompatSectionHeader_GamepadUI`),
     ratingIcon: s,
     ratingSummary: o,
     ...e,
@@ -2835,8 +2836,8 @@ function Jn(e) {
                     (0, R.jsx)(`span`, {
                       children:
                         e.loc_token.charAt(0) == `#`
-                          ? E.Localize(e.loc_token)
-                          : E.Localize(`#` + e.loc_token),
+                          ? j.Localize(e.loc_token)
+                          : j.Localize(`#` + e.loc_token),
                     }),
                   ],
                 },
@@ -2855,7 +2856,7 @@ function Jn(e) {
                   {
                     className: `_00kSG69QbjI-`,
                     children: (0, R.jsx)(`span`, {
-                      children: E.Localize(e.loc_token),
+                      children: j.Localize(e.loc_token),
                     }),
                   },
                   e.loc_token + e.display_type,
@@ -2879,7 +2880,7 @@ function Yn(e) {
     c = r.machine_resolved_items && r.machine_resolved_items?.length > 0;
   return (0, R.jsx)(Q, {
     titleId: t,
-    title: E.Localize(
+    title: j.Localize(
       `#SteamMachineCompatibility_Store_CompatSectionHeader_GamepadUI`,
     ),
     ratingIcon: s,
@@ -2898,7 +2899,7 @@ function Yn(e) {
                   className: `-vnBPYbU1nw-`,
                   children: [
                     (0, R.jsx)(Qn, { displaytype: e.display_type }),
-                    (0, R.jsx)(`span`, { children: E.Localize(e.loc_token) }),
+                    (0, R.jsx)(`span`, { children: j.Localize(e.loc_token) }),
                   ],
                 },
                 e.loc_token + e.display_type,
@@ -2916,7 +2917,7 @@ function Yn(e) {
                   {
                     className: `_00kSG69QbjI-`,
                     children: (0, R.jsx)(`span`, {
-                      children: E.Localize(e.loc_token),
+                      children: j.Localize(e.loc_token),
                     }),
                   },
                   e.loc_token + e.display_type,
@@ -2939,7 +2940,7 @@ function Xn(e) {
     c = r.frame_resolved_items && r.frame_resolved_items?.length > 0;
   return (0, R.jsx)(Q, {
     titleId: t,
-    title: E.Localize(
+    title: j.Localize(
       `#SteamFrameCompatibility_Store_CompatSectionHeader_GamepadUI`,
     ),
     ratingIcon: s,
@@ -2958,7 +2959,7 @@ function Xn(e) {
                   className: `-vnBPYbU1nw-`,
                   children: [
                     (0, R.jsx)(Qn, { displaytype: e.display_type }),
-                    (0, R.jsx)(`span`, { children: E.Localize(e.loc_token) }),
+                    (0, R.jsx)(`span`, { children: j.Localize(e.loc_token) }),
                   ],
                 },
                 e.loc_token + e.display_type,
@@ -2976,7 +2977,7 @@ function Xn(e) {
                   {
                     className: `_00kSG69QbjI-`,
                     children: (0, R.jsx)(`span`, {
-                      children: E.Localize(e.loc_token),
+                      children: j.Localize(e.loc_token),
                     }),
                   },
                   e.loc_token + e.display_type,
@@ -2994,8 +2995,8 @@ function Zn(e) {
   if (r) {
     let e =
       n == 2
-        ? E.Localize(`#SteamOS_DescriptionHeader_DeveloperBlog`)
-        : E.Localize(`#SteamDeckVerified_DescriptionHeader_DeveloperBlog`);
+        ? j.Localize(`#SteamOS_DescriptionHeader_DeveloperBlog`)
+        : j.Localize(`#SteamDeckVerified_DescriptionHeader_DeveloperBlog`);
     return (0, R.jsxs)(`div`, {
       className: W,
       children: [
@@ -3009,8 +3010,8 @@ function Zn(e) {
   }
   let i =
     n == 2
-      ? E.Localize(`#SteamOS_DescriptionHeader_DeveloperBlog_Desktop`)
-      : E.Localize(
+      ? j.Localize(`#SteamOS_DescriptionHeader_DeveloperBlog_Desktop`)
+      : j.Localize(
           `#SteamDeckVerified_DescriptionHeader_DeveloperBlog_Desktop`,
         );
   return (0, R.jsxs)(`div`, {
@@ -3020,7 +3021,7 @@ function Zn(e) {
       (0, R.jsx)(`a`, {
         href: t,
         className: $e,
-        children: E.Localize(`#SteamDeckVerified_ViewDeveloperPost`),
+        children: j.Localize(`#SteamDeckVerified_ViewDeveloperPost`),
       }),
     ],
   });
@@ -3029,13 +3030,13 @@ function Qn(e) {
   let { displaytype: t } = e;
   switch (t) {
     case 4:
-      return (0, R.jsx)(O, { className: K });
+      return (0, R.jsx)(D, { className: K });
     case 3:
-      return (0, R.jsx)(ye, { className: K });
+      return (0, R.jsx)(pe, { className: K });
     case 2:
-      return (0, R.jsx)(j, { className: K });
+      return (0, R.jsx)(O, { className: K });
     case 0:
-      return (0, R.jsx)(T, { className: K });
+      return (0, R.jsx)(k, { className: K });
     case 1:
       return null;
   }
@@ -3044,9 +3045,9 @@ function $n(e) {
   let { displaytype: t } = e;
   switch (t) {
     case 3:
-      return (0, R.jsx)(D, { className: K });
+      return (0, R.jsx)(T, { className: K });
     case 1:
-      return (0, R.jsx)(de, { className: K });
+      return (0, R.jsx)(ye, { className: K });
     default:
       return null;
   }
@@ -3054,8 +3055,8 @@ function $n(e) {
 function er(e) {
   let { histogram: t, deviceName: n, nFrameLimit: r, appName: i } = e,
     a = i
-      ? E.Localize(`#GamePerformanceStats_FrameRateDistribution`, i, n)
-      : E.Localize(`#GamePerformanceStats_FrameRateDistribution_ThisGame`, n);
+      ? j.Localize(`#GamePerformanceStats_FrameRateDistribution`, i, n)
+      : j.Localize(`#GamePerformanceStats_FrameRateDistribution_ThisGame`, n);
   return (0, R.jsxs)(`div`, {
     className: dt,
     children: [
@@ -3063,7 +3064,7 @@ function er(e) {
         children: [
           (0, R.jsx)(`div`, {
             className: ft,
-            children: E.Localize(`#GamePerformanceStats_MoreInfoTitle`),
+            children: j.Localize(`#GamePerformanceStats_MoreInfoTitle`),
           }),
           (0, R.jsx)(`div`, { children: a }),
         ],
@@ -3071,20 +3072,20 @@ function er(e) {
       (0, R.jsx)(Vn, { histogram: t, minWidth: 200, minHeight: 200 }),
       (0, R.jsx)(`div`, {
         className: ft,
-        children: E.Localize(`#GamePerformanceStats_MoreDetailsTitle`),
+        children: j.Localize(`#GamePerformanceStats_MoreDetailsTitle`),
       }),
       (0, R.jsxs)(`div`, {
         className: pt,
         children: [
           (0, R.jsx)(`div`, {
-            children: E.Localize(
+            children: j.Localize(
               `#GamePerformanceStats_MoreDetails_Filtering`,
               n,
               r,
             ),
           }),
           (0, R.jsx)(`div`, {
-            children: E.Localize(
+            children: j.Localize(
               `#GamePerformanceStats_MoreDetails_VSync`,
               r / 2,
               r,
@@ -3129,8 +3130,8 @@ function nr(e) {
     f = L.useMemo(
       () =>
         new Map([
-          [3, E.Localize(`#GamePerformanceStats_SteamDeckLCD`)],
-          [4, E.Localize(`#GamePerformanceStats_SteamDeckOLED`)],
+          [3, j.Localize(`#GamePerformanceStats_SteamDeckLCD`)],
+          [4, j.Localize(`#GamePerformanceStats_SteamDeckOLED`)],
         ]),
       [],
     );
@@ -3142,7 +3143,7 @@ function nr(e) {
         (0, R.jsx)(`div`, { className: bt }),
         (0, R.jsx)(`div`, {
           className: st,
-          children: E.Localize(
+          children: j.Localize(
             `#GamePerformanceStats_StillGatheringData_NoDevice`,
           ),
         }),
@@ -3151,7 +3152,7 @@ function nr(e) {
   let p = tr.map((e) => ({
       name: (0, R.jsx)(`div`, { className: q, children: f.get(e) }),
       key: e.toString(),
-      contents: (0, R.jsx)(w, {
+      contents: (0, R.jsx)(N, {
         children: (0, R.jsx)(er, {
           histogram: u.get(e)?.histogram,
           deviceName: f.get(e) ?? ``,
@@ -3169,13 +3170,13 @@ function nr(e) {
   if (g) {
     let e = (0, R.jsx)(`span`, {
       className: lt,
-      children: E.Localize(`#GameFrameRate_FPS`, g),
+      children: j.Localize(`#GameFrameRate_FPS`, g),
     });
-    v = E.LocalizeReact(`#GameFrameRate_Description_ThisGame`, h, e);
+    v = j.LocalizeReact(`#GameFrameRate_Description_ThisGame`, h, e);
   } else
     v = n
-      ? E.Localize(`#GamePerformanceStats_StillGatheringData`, n, h)
-      : E.Localize(`#GamePerformanceStats_StillGatheringData_ThisGame`, h);
+      ? j.Localize(`#GamePerformanceStats_StillGatheringData`, n, h)
+      : j.Localize(`#GamePerformanceStats_StillGatheringData_ThisGame`, h);
   let y = !!g && !a;
   return (0, R.jsxs)(`div`, {
     className: ot,
@@ -3185,7 +3186,7 @@ function nr(e) {
     },
     children: [
       (0, R.jsx)(`div`, { className: bt }),
-      (0, R.jsxs)(k, {
+      (0, R.jsxs)(M, {
         className: st,
         onActivate: y ? () => o(!a) : void 0,
         focusable: y,
@@ -3195,7 +3196,7 @@ function nr(e) {
             children: [
               v,
               y &&
-                (0, R.jsx)(he, {
+                (0, R.jsx)(le, {
                   className: `heKA7rr02xo-`,
                   direction: a ? `up` : `down`,
                 }),
@@ -3205,7 +3206,7 @@ function nr(e) {
             _ > 0 &&
             (0, R.jsx)(`div`, {
               className: `HKN5tcQd-XE-`,
-              children: E.Localize(`#GameFrameRate_LastUpdated`, me(_)),
+              children: j.Localize(`#GameFrameRate_LastUpdated`, we(_)),
             }),
         ],
       }),
@@ -3230,8 +3231,8 @@ function nr(e) {
 }
 function rr(e) {
   let { id: t, compatibility: n, onShowDialog: r } = e,
-    { data: i } = Ce(t),
-    { data: a } = we(t),
+    { data: i } = be(t),
+    { data: a } = xe(t),
     [o, s, c] = ne();
   if (!i || !a || i.item_type !== 0) return null;
   let l = null,
@@ -3239,25 +3240,25 @@ function rr(e) {
   if (n == 4) {
     let e = a.steam_frame_compat_category || 0;
     ((l = (0, R.jsx)(Ge, { category: e })),
-      (u = E.Localize(
+      (u = j.Localize(
         `#SteamFrameCompatibility_Store_CompatSectionHeader_GamepadUI`,
       )));
   } else if (n == 3) {
     let e = a.steam_machine_compat_category || 0;
     ((l = (0, R.jsx)(We, { category: e })),
-      (u = E.Localize(
+      (u = j.Localize(
         `#SteamMachineCompatibility_Store_CompatSectionHeader_GamepadUI`,
       )));
   } else {
     let e = a.steam_deck_compat_category || 0;
     ((l = (0, R.jsx)(Ue, { category: e })),
-      (u = E.Localize(`#SteamDeckVerified_Store_CompatSectionHeader_Desktop`)));
+      (u = j.Localize(`#SteamDeckVerified_Store_CompatSectionHeader_Desktop`)));
   }
   return (0, R.jsxs)(`div`, {
     className: h(et, `LearnMoreCtn`),
     children: [
       l,
-      (0, R.jsx)(oe, {
+      (0, R.jsx)(Ee, {
         onClick: (e) => {
           (e.preventDefault(), (r ?? s)());
         },
@@ -3290,13 +3291,13 @@ function ar(e) {
   let { nAppID: t, appName: n, startingTab: r, closeModal: i } = e,
     a = Ze(t),
     o = L.useId();
-  return (0, R.jsx)(ve, {
+  return (0, R.jsx)(fe, {
     "aria-labelledby": o,
     modalClassName: `DeckVerifiedModalDialog`,
     closeModal: i,
     onCancel: i,
-    children: (0, R.jsx)(ue, {
-      children: (0, R.jsx)(k, {
+    children: (0, R.jsx)(ce, {
+      children: (0, R.jsx)(M, {
         focusable: !1,
         "flow-children": `column`,
         className: gt,
@@ -3310,7 +3311,7 @@ function ar(e) {
           : (0, R.jsx)(Re, {
               size: `medium`,
               position: `center`,
-              string: E.Localize(`#Loading`),
+              string: j.Localize(`#Loading`),
             }),
       }),
     }),
@@ -3320,24 +3321,24 @@ function $(e) {
   let { category: t } = e;
   switch (t) {
     case 3:
-      return (0, R.jsx)(O, { className: U, role: `presentation` });
+      return (0, R.jsx)(D, { className: U, role: `presentation` });
     case 2:
-      return (0, R.jsx)(ye, { className: U, role: `presentation` });
+      return (0, R.jsx)(pe, { className: U, role: `presentation` });
     case 1:
-      return (0, R.jsx)(j, { className: U, role: `presentation` });
+      return (0, R.jsx)(O, { className: U, role: `presentation` });
     default:
-      return (0, R.jsx)(T, { className: U, role: `presentation` });
+      return (0, R.jsx)(k, { className: U, role: `presentation` });
   }
 }
 function or(e) {
   let { category: t } = e;
   switch (t) {
     case 2:
-      return (0, R.jsx)(D, { className: U, role: `presentation` });
-    case 1:
-      return (0, R.jsx)(j, { className: U, role: `presentation` });
-    default:
       return (0, R.jsx)(T, { className: U, role: `presentation` });
+    case 1:
+      return (0, R.jsx)(O, { className: U, role: `presentation` });
+    default:
+      return (0, R.jsx)(k, { className: U, role: `presentation` });
   }
 }
 function sr(e) {
@@ -3347,11 +3348,11 @@ function sr(e) {
       id: t,
       className: W,
       children: r
-        ? E.LocalizeReact(
+        ? j.LocalizeReact(
             `#SteamDeckVerified_DescriptionHeader_Unknown_WithAppName`,
             (0, R.jsx)(`b`, { children: I(r) }),
           )
-        : E.Localize(`#SteamDeckVerified_DescriptionHeader_Unknown`),
+        : j.Localize(`#SteamDeckVerified_DescriptionHeader_Unknown`),
     });
   let a = ``,
     o = null;
@@ -3365,16 +3366,16 @@ function sr(e) {
     case 1:
       ((a = `#SteamDeckVerified_DescriptionHeader_Unsupported`), (o = G));
   }
-  let s = (0, R.jsx)(`span`, { className: o, children: E.Localize(dr(n)) }),
-    c = (0, R.jsx)(`span`, { className: W, children: E.Localize(i || a) }),
+  let s = (0, R.jsx)(`span`, { className: o, children: j.Localize(dr(n)) }),
+    c = (0, R.jsx)(`span`, { className: W, children: j.Localize(i || a) }),
     l = r
-      ? E.LocalizeReact(
+      ? j.LocalizeReact(
           `#SteamDeckVerified_DescriptionHeader_WithAppName`,
           (0, R.jsx)(`b`, { children: I(r) }),
           s,
           c,
         )
-      : E.LocalizeReact(`#SteamDeckVerified_DescriptionHeader`, s, c);
+      : j.LocalizeReact(`#SteamDeckVerified_DescriptionHeader`, s, c);
   return (0, R.jsx)(`div`, { id: t, className: W, children: l });
 }
 function cr(e) {
@@ -3383,11 +3384,11 @@ function cr(e) {
     return (0, R.jsx)(`div`, {
       className: W,
       children: r
-        ? E.LocalizeReact(
+        ? j.LocalizeReact(
             `#SteamOSCompatibility_DescriptionHeader_Unknown_WithAppName`,
             (0, R.jsx)(`b`, { children: I(r) }),
           )
-        : E.Localize(`#SteamOSCompatibility_DescriptionHeader_Unknown`),
+        : j.Localize(`#SteamOSCompatibility_DescriptionHeader_Unknown`),
     });
   let a = ``,
     o = null;
@@ -3398,16 +3399,16 @@ function cr(e) {
     case 1:
       ((a = `#SteamOSCompatibility_DescriptionHeader_Unsupported`), (o = G));
   }
-  let s = (0, R.jsx)(`span`, { className: o, children: E.Localize(fr(n)) }),
-    c = (0, R.jsx)(`span`, { className: W, children: E.Localize(i || a) }),
+  let s = (0, R.jsx)(`span`, { className: o, children: j.Localize(fr(n)) }),
+    c = (0, R.jsx)(`span`, { className: W, children: j.Localize(i || a) }),
     l = r
-      ? E.LocalizeReact(
+      ? j.LocalizeReact(
           `#SteamOSCompatibility_DescriptionHeader_WithAppName`,
           (0, R.jsx)(`b`, { children: I(r) }),
           s,
           c,
         )
-      : E.LocalizeReact(`#SteamOSCompatibility_DescriptionHeader`, s, c);
+      : j.LocalizeReact(`#SteamOSCompatibility_DescriptionHeader`, s, c);
   return (0, R.jsx)(`div`, { id: t, className: W, children: l });
 }
 function lr(e) {
@@ -3416,11 +3417,11 @@ function lr(e) {
     return (0, R.jsx)(`div`, {
       className: W,
       children: r
-        ? E.LocalizeReact(
+        ? j.LocalizeReact(
             `#SteamMachineVerified_DescriptionHeader_Unknown_WithAppName`,
             (0, R.jsx)(`b`, { children: I(r) }),
           )
-        : E.Localize(`#SteamMachineVerified_DescriptionHeader_Unknown`),
+        : j.Localize(`#SteamMachineVerified_DescriptionHeader_Unknown`),
     });
   let a = ``,
     o = null;
@@ -3434,16 +3435,16 @@ function lr(e) {
     case 1:
       ((a = `#SteamMachineVerified_DescriptionHeader_Unsupported`), (o = G));
   }
-  let s = (0, R.jsx)(`span`, { className: o, children: E.Localize(dr(n)) }),
-    c = (0, R.jsx)(`span`, { className: W, children: E.Localize(i || a) }),
+  let s = (0, R.jsx)(`span`, { className: o, children: j.Localize(dr(n)) }),
+    c = (0, R.jsx)(`span`, { className: W, children: j.Localize(i || a) }),
     l = r
-      ? E.LocalizeReact(
+      ? j.LocalizeReact(
           `#SteamMachineVerified_DescriptionHeader_WithAppName`,
           (0, R.jsx)(`b`, { children: I(r) }),
           s,
           c,
         )
-      : E.LocalizeReact(`#SteamMachineVerified_DescriptionHeader`, s, c);
+      : j.LocalizeReact(`#SteamMachineVerified_DescriptionHeader`, s, c);
   return (0, R.jsx)(`div`, { id: t, className: W, children: l });
 }
 function ur(e) {
@@ -3452,11 +3453,11 @@ function ur(e) {
     return (0, R.jsx)(`div`, {
       className: W,
       children: r
-        ? E.LocalizeReact(
+        ? j.LocalizeReact(
             `#SteamFrameVerified_DescriptionHeader_Unknown_WithAppName`,
             (0, R.jsx)(`b`, { children: I(r) }),
           )
-        : E.Localize(`#SteamFrameVerified_DescriptionHeader_Unknown`),
+        : j.Localize(`#SteamFrameVerified_DescriptionHeader_Unknown`),
     });
   let a = ``,
     o = null;
@@ -3470,16 +3471,16 @@ function ur(e) {
     case 1:
       ((a = `#SteamFrameVerified_DescriptionHeader_Unsupported`), (o = G));
   }
-  let s = (0, R.jsx)(`span`, { className: o, children: E.Localize(dr(n)) }),
-    c = (0, R.jsx)(`span`, { className: W, children: E.Localize(i || a) }),
+  let s = (0, R.jsx)(`span`, { className: o, children: j.Localize(dr(n)) }),
+    c = (0, R.jsx)(`span`, { className: W, children: j.Localize(i || a) }),
     l = r
-      ? E.LocalizeReact(
+      ? j.LocalizeReact(
           `#SteamFrameVerified_DescriptionHeader_WithAppName`,
           (0, R.jsx)(`b`, { children: I(r) }),
           s,
           c,
         )
-      : E.LocalizeReact(`#SteamFrameVerified_DescriptionHeader`, s, c);
+      : j.LocalizeReact(`#SteamFrameVerified_DescriptionHeader`, s, c);
   return (0, R.jsx)(`div`, { id: t, className: W, children: l });
 }
 function dr(e) {

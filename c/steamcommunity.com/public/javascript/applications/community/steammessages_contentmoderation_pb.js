@@ -3077,6 +3077,11 @@ var _ = _(_(), 1),
               _: _.readUint32,
               _: _.writeUint32,
             },
+            quarantine_id: {
+              _: 16,
+              _: _.readFixed64String,
+              _: _.writeFixed64String,
+            },
           },
         }),
         _.sm_m

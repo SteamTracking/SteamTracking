@@ -6,7 +6,7 @@ import { It as t, ct as n, ot as r } from "./chunk~01cfc309bf.js";
 import { r as i } from "./chunk~0278ae6236.js";
 import { t as a } from "./chunk~a35e3605eb.js";
 import { t as o } from "./chunk~cc40f6af5e.js";
-import { Qy as s, Sy as c, jx as l, vx as u } from "./main.js";
+import { Lx as s, Vy as c, Xx as l, _b as u } from "./main.js";
 var d = e(t());
 function f(e) {
   let t = c(),
@@ -22,13 +22,13 @@ var m = d.createContext({
   loadPersonaState: async (e, t) => {
     if (e == null) return null;
     let n = await _(t).load(
-      s.InitFromAccountID(e, u.EUNIVERSE).ConvertTo64BitString(),
+      u.InitFromAccountID(e, s.EUNIVERSE).ConvertTo64BitString(),
     );
-    return v(s.InitFromAccountID(e, u.EUNIVERSE), n);
+    return v(u.InitFromAccountID(e, s.EUNIVERSE), n);
   },
 });
 function h(e, t, n) {
-  let r = typeof n == `string` ? new s(n).GetAccountID() : n;
+  let r = typeof n == `string` ? new u(n).GetAccountID() : n;
   return {
     queryKey: [`PlayerSummary`, r],
     queryFn: () => e.loadPersonaState(r, t),

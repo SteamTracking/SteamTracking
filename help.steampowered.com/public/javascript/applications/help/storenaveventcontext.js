@@ -14,14 +14,15 @@ var require_react_production = __commonJSMin((t) => {
       m = Symbol.for(`react.suspense`),
       h = Symbol.for(`react.memo`),
       g = Symbol.for(`react.lazy`),
-      _ = Symbol.iterator;
-    function v(t) {
+      _ = Symbol.for(`react.activity`),
+      v = Symbol.iterator;
+    function y(t) {
       return typeof t != `object` || !t
         ? null
-        : ((t = (_ && t[_]) || t[`@@iterator`]),
+        : ((t = (v && t[v]) || t[`@@iterator`]),
           typeof t == `function` ? t : null);
     }
-    var y = {
+    var x = {
         isMounted: function () {
           return !1;
         },
@@ -29,51 +30,56 @@ var require_react_production = __commonJSMin((t) => {
         enqueueReplaceState: function () {},
         enqueueSetState: function () {},
       },
-      x = Object.assign,
-      S = {};
-    function C(t, n, r) {
+      S = Object.assign,
+      C = {};
+    function w(t, n, r) {
       ((this.props = t),
         (this.context = n),
-        (this.refs = S),
-        (this.updater = r || y));
+        (this.refs = C),
+        (this.updater = r || x));
     }
-    ((C.prototype.isReactComponent = {}),
-      (C.prototype.setState = function (t, n) {
+    ((w.prototype.isReactComponent = {}),
+      (w.prototype.setState = function (t, n) {
         if (typeof t != `object` && typeof t != `function` && t != null)
           throw Error(
             `takes an object of state variables to update or a function which returns an object of state variables.`,
           );
         this.updater.enqueueSetState(this, t, n, `setState`);
       }),
-      (C.prototype.forceUpdate = function (t) {
+      (w.prototype.forceUpdate = function (t) {
         this.updater.enqueueForceUpdate(this, t, `forceUpdate`);
       }));
-    function w() {}
-    w.prototype = C.prototype;
-    function T(t, n, r) {
+    function T() {}
+    T.prototype = w.prototype;
+    function E(t, n, r) {
       ((this.props = t),
         (this.context = n),
-        (this.refs = S),
-        (this.updater = r || y));
+        (this.refs = C),
+        (this.updater = r || x));
     }
-    var E = (T.prototype = new w());
-    ((E.constructor = T), x(E, C.prototype), (E.isPureReactComponent = !0));
-    var D = Array.isArray,
-      O = { H: null, A: null, T: null, S: null, V: null },
-      k = Object.prototype.hasOwnProperty;
-    function A(t, r, i, o, s, l) {
-      return (
-        (i = l.ref),
-        { $$typeof: n, type: t, key: r, ref: i === void 0 ? null : i, props: l }
-      );
+    var D = (E.prototype = new T());
+    ((D.constructor = E), S(D, w.prototype), (D.isPureReactComponent = !0));
+    var O = Array.isArray;
+    function k() {}
+    var A = { H: null, A: null, T: null, S: null },
+      j = Object.prototype.hasOwnProperty;
+    function M(t, r, i) {
+      var o = i.ref;
+      return {
+        $$typeof: n,
+        type: t,
+        key: r,
+        ref: o === void 0 ? null : o,
+        props: i,
+      };
     }
-    function j(t, n) {
-      return A(t.type, n, void 0, void 0, void 0, t.props);
+    function N(t, n) {
+      return M(t.type, n, t.props);
     }
-    function M(t) {
+    function P(t) {
       return typeof t == `object` && !!t && t.$$typeof === n;
     }
-    function N(t) {
+    function F(t) {
       var n = { "=": `=0`, ":": `=2` };
       return (
         `$` +
@@ -82,14 +88,13 @@ var require_react_production = __commonJSMin((t) => {
         })
       );
     }
-    var P = /\/+/g;
-    function F(t, n) {
+    var I = /\/+/g;
+    function L(t, n) {
       return typeof t == `object` && t && t.key != null
-        ? N(`` + t.key)
+        ? F(`` + t.key)
         : n.toString(36);
     }
-    function I() {}
-    function L(t) {
+    function R(t) {
       switch (t.status) {
         case `fulfilled`:
           return t.value;
@@ -98,7 +103,7 @@ var require_react_production = __commonJSMin((t) => {
         default:
           switch (
             (typeof t.status == `string`
-              ? t.then(I, I)
+              ? t.then(k, k)
               : ((t.status = `pending`),
                 t.then(
                   function (n) {
@@ -120,7 +125,7 @@ var require_react_production = __commonJSMin((t) => {
       }
       throw t;
     }
-    function R(t, i, o, s, l) {
+    function z(t, i, o, s, l) {
       var u = typeof t;
       (u === `undefined` || u === `boolean`) && (t = null);
       var p = !1;
@@ -139,27 +144,27 @@ var require_react_production = __commonJSMin((t) => {
                 p = !0;
                 break;
               case g:
-                return ((p = t._init), R(p(t._payload), i, o, s, l));
+                return ((p = t._init), z(p(t._payload), i, o, s, l));
             }
         }
       if (p)
         return (
           (l = l(t)),
-          (p = s === `` ? `.` + F(t, 0) : s),
-          D(l)
+          (p = s === `` ? `.` + L(t, 0) : s),
+          O(l)
             ? ((o = ``),
-              p != null && (o = p.replace(P, `$&/`) + `/`),
-              R(l, i, o, ``, function (t) {
+              p != null && (o = p.replace(I, `$&/`) + `/`),
+              z(l, i, o, ``, function (t) {
                 return t;
               }))
             : l != null &&
-              (M(l) &&
-                (l = j(
+              (P(l) &&
+                (l = N(
                   l,
                   o +
                     (l.key == null || (t && t.key === l.key)
                       ? ``
-                      : (`` + l.key).replace(P, `$&/`) + `/`) +
+                      : (`` + l.key).replace(I, `$&/`) + `/`) +
                     p,
                 )),
               i.push(l)),
@@ -167,14 +172,14 @@ var require_react_production = __commonJSMin((t) => {
         );
       p = 0;
       var m = s === `` ? `.` : s + `:`;
-      if (D(t))
+      if (O(t))
         for (var h = 0; h < t.length; h++)
-          ((s = t[h]), (u = m + F(s, h)), (p += R(s, i, o, u, l)));
-      else if (((h = v(t)), typeof h == `function`))
+          ((s = t[h]), (u = m + L(s, h)), (p += z(s, i, o, u, l)));
+      else if (((h = y(t)), typeof h == `function`))
         for (t = h.call(t), h = 0; !(s = t.next()).done;)
-          ((s = s.value), (u = m + F(s, h++)), (p += R(s, i, o, u, l)));
+          ((s = s.value), (u = m + L(s, h++)), (p += z(s, i, o, u, l)));
       else if (u === `object`) {
-        if (typeof t.then == `function`) return R(L(t), i, o, s, l);
+        if (typeof t.then == `function`) return z(R(t), i, o, s, l);
         throw (
           (i = String(t)),
           Error(
@@ -188,18 +193,18 @@ var require_react_production = __commonJSMin((t) => {
       }
       return p;
     }
-    function z(t, n, r) {
+    function B(t, n, r) {
       if (t == null) return t;
       var i = [],
         o = 0;
       return (
-        R(t, i, ``, ``, function (t) {
+        z(t, i, ``, ``, function (t) {
           return n.call(r, t, o++);
         }),
         i
       );
     }
-    function B(t) {
+    function V(t) {
       if (t._status === -1) {
         var n = t._result;
         ((n = n()),
@@ -218,80 +223,81 @@ var require_react_production = __commonJSMin((t) => {
       if (t._status === 1) return t._result.default;
       throw t._result;
     }
-    var V =
-      typeof reportError == `function`
-        ? reportError
-        : function (t) {
-            if (
-              typeof window == `object` &&
-              typeof window.ErrorEvent == `function`
-            ) {
-              var n = new window.ErrorEvent(`error`, {
-                bubbles: !0,
-                cancelable: !0,
-                message:
-                  typeof t == `object` && t && typeof t.message == `string`
-                    ? String(t.message)
-                    : String(t),
-                error: t,
-              });
-              if (!window.dispatchEvent(n)) return;
-            } else if (
-              typeof process == `object` &&
-              typeof process.emit == `function`
-            ) {
-              process.emit(`uncaughtException`, t);
-              return;
-            }
-            console.error(t);
-          };
-    function H() {}
-    ((t.Children = {
-      map: z,
-      forEach: function (t, n, r) {
-        z(
-          t,
-          function () {
-            n.apply(this, arguments);
-          },
-          r,
-        );
-      },
-      count: function (t) {
-        var n = 0;
-        return (
-          z(t, function () {
-            n++;
-          }),
-          n
-        );
-      },
-      toArray: function (t) {
-        return (
-          z(t, function (t) {
-            return t;
-          }) || []
-        );
-      },
-      only: function (t) {
-        if (!M(t))
-          throw Error(
-            `React.Children.only expected to receive a single React element child.`,
+    var H =
+        typeof reportError == `function`
+          ? reportError
+          : function (t) {
+              if (
+                typeof window == `object` &&
+                typeof window.ErrorEvent == `function`
+              ) {
+                var n = new window.ErrorEvent(`error`, {
+                  bubbles: !0,
+                  cancelable: !0,
+                  message:
+                    typeof t == `object` && t && typeof t.message == `string`
+                      ? String(t.message)
+                      : String(t),
+                  error: t,
+                });
+                if (!window.dispatchEvent(n)) return;
+              } else if (
+                typeof process == `object` &&
+                typeof process.emit == `function`
+              ) {
+                process.emit(`uncaughtException`, t);
+                return;
+              }
+              console.error(t);
+            },
+      U = {
+        map: B,
+        forEach: function (t, n, r) {
+          B(
+            t,
+            function () {
+              n.apply(this, arguments);
+            },
+            r,
           );
-        return t;
-      },
-    }),
-      (t.Component = C),
+        },
+        count: function (t) {
+          var n = 0;
+          return (
+            B(t, function () {
+              n++;
+            }),
+            n
+          );
+        },
+        toArray: function (t) {
+          return (
+            B(t, function (t) {
+              return t;
+            }) || []
+          );
+        },
+        only: function (t) {
+          if (!P(t))
+            throw Error(
+              `React.Children.only expected to receive a single React element child.`,
+            );
+          return t;
+        },
+      };
+    ((t.Activity = _),
+      (t.Children = U),
+      (t.Component = w),
       (t.Fragment = i),
       (t.Profiler = s),
-      (t.PureComponent = T),
+      (t.PureComponent = E),
       (t.StrictMode = o),
       (t.Suspense = m),
-      (t.__CLIENT_INTERNALS_DO_NOT_USE_OR_WARN_USERS_THEY_CANNOT_UPGRADE = O),
+      (t.__CLIENT_INTERNALS_DO_NOT_USE_OR_WARN_USERS_THEY_CANNOT_UPGRADE = A),
       (t.__COMPILER_RUNTIME = {
         __proto__: null,
         c: function (t) {
-          return O.H.useMemoCache(t);
+          return A.H.useMemoCache(t);
         },
       }),
       (t.cache = function (t) {
@@ -299,31 +305,31 @@ var require_react_production = __commonJSMin((t) => {
           return t.apply(null, arguments);
         };
       }),
+      (t.cacheSignal = function () {
+        return null;
+      }),
       (t.cloneElement = function (t, n, r) {
         if (t == null)
           throw Error(
             `The argument must be a React element, but you passed ` + t + `.`,
           );
-        var i = x({}, t.props),
-          o = t.key,
-          s = void 0;
+        var i = S({}, t.props),
+          o = t.key;
         if (n != null)
-          for (l in (n.ref !== void 0 && (s = void 0),
-          n.key !== void 0 && (o = `` + n.key),
-          n))
-            !k.call(n, l) ||
-              l === `key` ||
-              l === `__self` ||
-              l === `__source` ||
-              (l === `ref` && n.ref === void 0) ||
-              (i[l] = n[l]);
-        var l = arguments.length - 2;
-        if (l === 1) i.children = r;
-        else if (1 < l) {
-          for (var u = Array(l), p = 0; p < l; p++) u[p] = arguments[p + 2];
-          i.children = u;
+          for (s in (n.key !== void 0 && (o = `` + n.key), n))
+            !j.call(n, s) ||
+              s === `key` ||
+              s === `__self` ||
+              s === `__source` ||
+              (s === `ref` && n.ref === void 0) ||
+              (i[s] = n[s]);
+        var s = arguments.length - 2;
+        if (s === 1) i.children = r;
+        else if (1 < s) {
+          for (var l = Array(s), u = 0; u < s; u++) l[u] = arguments[u + 2];
+          i.children = l;
         }
-        return A(t.type, o, void 0, void 0, s, i);
+        return M(t.type, o, i);
       }),
       (t.createContext = function (t) {
         return (
@@ -346,7 +352,7 @@ var require_react_production = __commonJSMin((t) => {
           s = null;
         if (n != null)
           for (i in (n.key !== void 0 && (s = `` + n.key), n))
-            k.call(n, i) &&
+            j.call(n, i) &&
               i !== `key` &&
               i !== `__self` &&
               i !== `__source` &&
@@ -359,7 +365,7 @@ var require_react_production = __commonJSMin((t) => {
         }
         if (t && t.defaultProps)
           for (i in ((l = t.defaultProps), l)) o[i] === void 0 && (o[i] = l[i]);
-        return A(t, s, void 0, void 0, null, o);
+        return M(t, s, o);
       }),
       (t.createRef = function () {
         return { current: null };
@@ -367,92 +373,90 @@ var require_react_production = __commonJSMin((t) => {
       (t.forwardRef = function (t) {
         return { $$typeof: p, render: t };
       }),
-      (t.isValidElement = M),
+      (t.isValidElement = P),
       (t.lazy = function (t) {
-        return { $$typeof: g, _payload: { _status: -1, _result: t }, _init: B };
+        return { $$typeof: g, _payload: { _status: -1, _result: t }, _init: V };
       }),
       (t.memo = function (t, n) {
         return { $$typeof: h, type: t, compare: n === void 0 ? null : n };
       }),
       (t.startTransition = function (t) {
-        var n = O.T,
+        var n = A.T,
           r = {};
-        O.T = r;
+        A.T = r;
         try {
           var i = t(),
-            o = O.S;
+            o = A.S;
           (o !== null && o(r, i),
             typeof i == `object` &&
               i &&
               typeof i.then == `function` &&
-              i.then(H, V));
+              i.then(k, H));
         } catch (t) {
-          V(t);
+          H(t);
         } finally {
-          O.T = n;
+          (n !== null && r.types !== null && (n.types = r.types), (A.T = n));
         }
       }),
       (t.unstable_useCacheRefresh = function () {
-        return O.H.useCacheRefresh();
+        return A.H.useCacheRefresh();
       }),
       (t.use = function (t) {
-        return O.H.use(t);
+        return A.H.use(t);
       }),
       (t.useActionState = function (t, n, r) {
-        return O.H.useActionState(t, n, r);
+        return A.H.useActionState(t, n, r);
       }),
       (t.useCallback = function (t, n) {
-        return O.H.useCallback(t, n);
+        return A.H.useCallback(t, n);
       }),
       (t.useContext = function (t) {
-        return O.H.useContext(t);
+        return A.H.useContext(t);
       }),
       (t.useDebugValue = function () {}),
       (t.useDeferredValue = function (t, n) {
-        return O.H.useDeferredValue(t, n);
+        return A.H.useDeferredValue(t, n);
       }),
-      (t.useEffect = function (t, n, r) {
-        var i = O.H;
-        if (typeof r == `function`)
-          throw Error(
-            `useEffect CRUD overload is not enabled in this build of React.`,
-          );
-        return i.useEffect(t, n);
+      (t.useEffect = function (t, n) {
+        return A.H.useEffect(t, n);
+      }),
+      (t.useEffectEvent = function (t) {
+        return A.H.useEffectEvent(t);
       }),
       (t.useId = function () {
-        return O.H.useId();
+        return A.H.useId();
       }),
       (t.useImperativeHandle = function (t, n, r) {
-        return O.H.useImperativeHandle(t, n, r);
+        return A.H.useImperativeHandle(t, n, r);
       }),
       (t.useInsertionEffect = function (t, n) {
-        return O.H.useInsertionEffect(t, n);
+        return A.H.useInsertionEffect(t, n);
       }),
       (t.useLayoutEffect = function (t, n) {
-        return O.H.useLayoutEffect(t, n);
+        return A.H.useLayoutEffect(t, n);
       }),
       (t.useMemo = function (t, n) {
-        return O.H.useMemo(t, n);
+        return A.H.useMemo(t, n);
       }),
       (t.useOptimistic = function (t, n) {
-        return O.H.useOptimistic(t, n);
+        return A.H.useOptimistic(t, n);
       }),
       (t.useReducer = function (t, n, r) {
-        return O.H.useReducer(t, n, r);
+        return A.H.useReducer(t, n, r);
       }),
       (t.useRef = function (t) {
-        return O.H.useRef(t);
+        return A.H.useRef(t);
       }),
       (t.useState = function (t) {
-        return O.H.useState(t);
+        return A.H.useState(t);
       }),
       (t.useSyncExternalStore = function (t, n, r) {
-        return O.H.useSyncExternalStore(t, n, r);
+        return A.H.useSyncExternalStore(t, n, r);
       }),
       (t.useTransition = function () {
-        return O.H.useTransition();
+        return A.H.useTransition();
       }),
-      (t.version = `19.1.1`));
+      (t.version = `19.2.9`));
   }),
   require_react = __commonJSMin((t, n) => {
     n.exports = require_react_production();
@@ -627,7 +631,7 @@ var require_react_production = __commonJSMin((t) => {
       (t.useFormStatus = function () {
         return u.H.useHostTransitionStatus();
       }),
-      (t.version = `19.1.1`));
+      (t.version = `19.2.9`));
   }),
   require_react_dom = __commonJSMin((t, n) => {
     function r() {
@@ -16029,6 +16033,16 @@ var CCallbackList = class {
             },
             frame_rate_limit: {
               n: 7,
+              br: ReaderProto.readUint32,
+              bw: WriterProto.writeUint32,
+            },
+            width: {
+              n: 8,
+              br: ReaderProto.readUint32,
+              bw: WriterProto.writeUint32,
+            },
+            height: {
+              n: 9,
               br: ReaderProto.readUint32,
               bw: WriterProto.writeUint32,
             },

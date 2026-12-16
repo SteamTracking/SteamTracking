@@ -4,15 +4,15 @@
 import { o as e } from "./chunk~f025431ab0.js";
 import { It as t, dt as n, ot as r } from "./chunk~01cfc309bf.js";
 import {
-  Du as i,
-  Eu as a,
-  Sy as o,
-  by as s,
-  hy as c,
-  kx as l,
-  lS as u,
-  nu as d,
-  vy as f,
+  Jx as i,
+  Ly as a,
+  OS as o,
+  Py as s,
+  Uu as c,
+  Vy as l,
+  Wu as u,
+  yu as d,
+  zy as f,
 } from "./main.js";
 var p = e(t()),
   m = n(),
@@ -26,10 +26,10 @@ function _(e) {
 var v = `StoreQueryStore`;
 function y(e, t, n, i) {
   let a = g(),
-    s = o();
-  a || u(!1, `useStoreQuery called outside of a <StoreQueryRoot>`);
+    s = l();
+  a || o(!1, `useStoreQuery called outside of a <StoreQueryRoot>`);
   let c = a.defaultOptions,
-    l = p.useMemo(() => {
+    u = p.useMemo(() => {
       let e = [];
       return (
         i?.content_descriptors_excluded
@@ -47,20 +47,20 @@ function y(e, t, n, i) {
   return (
     i?.reactQuery && (f = { ...f, ...i.reactQuery }),
     r({
-      queryKey: [v, l, n ?? {}, i ?? {}],
-      queryFn: () => b(s, e, l, n ?? {}, d),
+      queryKey: [v, u, n ?? {}, i ?? {}],
+      queryFn: () => b(s, e, u, n ?? {}, d),
       ...f,
     })
   );
 }
 async function b(e, t, n, r, o) {
-  let u = l.Init(f);
-  (a(u),
-    r && i(u, r),
-    o && u.Body().set_override_country_code(o),
-    u.Body().set_query(c.fromObject(n)),
-    u.Body().set_query_name(t));
-  let d = await s.Query(e, u);
+  let l = i.Init(a);
+  (c(l),
+    r && u(l, r),
+    o && l.Body().set_override_country_code(o),
+    l.Body().set_query(s.fromObject(n)),
+    l.Body().set_query_name(t));
+  let d = await f.Query(e, l);
   if (d.GetEResult() != 1)
     throw `Error executing StoreQuery "${t}", EResult: ${d.GetEResult()}`;
   return new x(d, r);
@@ -83,7 +83,7 @@ var x = class {
   }
   ReadResults(e, t) {
     this.m_Items ||=
-      (u(
+      (o(
         e.Body().metadata().start() == 0,
         `Empty item list - expected to start at 0`,
       ),

@@ -15,7 +15,8 @@ import {
   _,
 } from "./chunk~de7f2df91c.js";
 import { _, _ } from "./chunk~25a6634263.js";
-import { _, _, _, _, _, _, _, _ } from "./chunk~1fa4b8f2ff.js";
+import { _, _, _, _, _, _, _ } from "./chunk~1fa4b8f2ff.js";
+import { _ } from "./chunk~31ad425656.js";
 import { _ } from "./chunk~44f252525d.js";
 import { _, _ } from "./chunk~90b9831ad2.js";
 import { _ } from "./chunk~f4e4ed5c17.js";
@@ -1135,7 +1136,6 @@ var _ = (_) => {
         _: `-1`,
         _: 14,
         fontSize: _,
-        textAnchor: `bottom`,
         fontWeight: `200`,
         fill: _,
         children: _,

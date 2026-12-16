@@ -2585,6 +2585,7 @@ HelpRequestPage = {
 
 	m_strSystemReport: "",
 	m_rgLogsAndDumps : undefined,
+	m_bListeningForBrowserViewMessages: false,
 
 	ShowCreateHelpRequestFormOnPageLoad: function( bScrollIntoView )
 	{
@@ -2657,7 +2658,11 @@ HelpRequestPage = {
 				}
 				else if ( ( 'BrowserView' in window.SteamClient ) && ( 'PostMessageToParent' in window.SteamClient.BrowserView ) )
 				{
-					window.SteamClient.BrowserView.RegisterForMessageFromParent( HelpRequestPage.BrowserViewHandleMessageFromParent );
+					if ( !HelpRequestPage.m_bListeningForBrowserViewMessages )
+					{
+						RegisterForMessageFromParent( HelpRequestPage.BrowserViewHandleMessageFromParent );
+						HelpRequestPage.m_bListeningForBrowserViewMessages = true;
+					}
 					window.SteamClient.BrowserView.PostMessageToParent( 'RequestSupportSystemReport', '' );
 				}
 			}

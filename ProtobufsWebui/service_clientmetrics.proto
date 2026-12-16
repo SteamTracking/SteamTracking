@@ -176,6 +176,8 @@ message CClientMetrics_GamePerformance_Notification_FrameRate {
 	optional .GamePerformanceSettings game_settings = 5;
 	optional uint32 seconds_since_active = 6;
 	optional uint32 frame_rate_limit = 7;
+	optional uint32 width = 8;
+	optional uint32 height = 9;
 }
 
 message CClientMetrics_IPv6Connectivity_Notification {

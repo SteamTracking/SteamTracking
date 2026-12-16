@@ -11,10 +11,11 @@ import {
   t as o,
   vt as s,
 } from "./chunk~de7f2df91c.js";
-import { Ot as c } from "./chunk~25a6634263.js";
-import { $i as l, T as u, da as d, on as f } from "./chunk~1fa4b8f2ff.js";
-import { w as p } from "./chunk~44f252525d.js";
-import { a as m } from "./chunk~f8b6a4beb3.js";
+import { bt as c } from "./chunk~25a6634263.js";
+import { Ri as l, T as u, on as d } from "./chunk~1fa4b8f2ff.js";
+import { t as f } from "./chunk~c0bc1e08f9.js";
+import { a as p } from "./chunk~f8b6a4beb3.js";
+import { C as m } from "./chunk~31ad425656.js";
 var h = a(t()),
   g = `PnqfSYRVFFE-`,
   _ = `SmIdDo8BaVc-`,
@@ -90,7 +91,7 @@ async function k(e, t, n) {
 }
 var A = new E();
 function j() {
-  let e = m();
+  let e = p();
   return (
     (0, h.useEffect)(() => {
       A.Init(e);
@@ -100,7 +101,7 @@ function j() {
 }
 function M(e) {
   let t = j(),
-    { bShowTour: n, stopElems: r } = p(() => ({
+    { bShowTour: n, stopElems: r } = f(() => ({
       bShowTour: !t.BHasSeenTour(e),
       stopElems: t.GetTrackedStops(e),
     }));
@@ -125,8 +126,8 @@ function P(e) {
   let u = () => {
       (l(c + 1), a());
     },
-    { id: p, title: m, content: g } = r[c],
-    _ = s[p];
+    { id: f, title: p, content: g } = r[c],
+    _ = s[f];
   if (!_ || !_.elem) return null;
   let v = g;
   return (
@@ -136,7 +137,7 @@ function P(e) {
       ..._,
       children: (0, T.jsxs)(L, {
         tour: n,
-        title: m,
+        title: p,
         onRequestClose: o,
         children: [
           v,
@@ -146,11 +147,11 @@ function P(e) {
               r.length > 1 &&
                 (0, T.jsx)(`div`, {
                   className: `heY0SzmLbNE-`,
-                  children: d(`#Tour_TipCount`, c + 1, r.length),
+                  children: m(`#Tour_TipCount`, c + 1, r.length),
                 }),
               c < r.length - 1
-                ? (0, T.jsx)(f, { onClick: u, children: d(`#Button_Next`) })
-                : (0, T.jsx)(f, { onClick: o, children: d(`#Button_Done`) }),
+                ? (0, T.jsx)(d, { onClick: u, children: m(`#Button_Next`) })
+                : (0, T.jsx)(d, { onClick: o, children: m(`#Button_Done`) }),
             ],
           }),
         ],

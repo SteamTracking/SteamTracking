@@ -2,12 +2,12 @@
  ****/
 
 import { S as e, m as t } from "./chunk~f57d770d64.js";
-import { Qy as n, rx as r } from "./main.js";
+import { Sx as n, _b as r } from "./main.js";
 function i(i, o, s, c) {
   let l = new e();
   return (
     (l.type = o),
-    (l.clanSteamID = new n(i, r.EUNIVERSE, 7, 0)),
+    (l.clanSteamID = new r(i, n.EUNIVERSE, 7, 0)),
     (l.GID = `fakeevent_` + a++),
     (l.visibility_state = t.k_EEventStateUnlisted),
     (l.visibilityStartTime = c - 1),

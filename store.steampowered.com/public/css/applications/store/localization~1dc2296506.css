@@ -1096,26 +1096,25 @@
   color: #e23477;
 }
 .KI5YLGnRg58- {
-  background: radial-gradient(70% 50% at 100% 100vh, #071005 30%, #193b12 77%) 0
-    0/100%;
-  animation: 2s cubic-bezier(0.075, 0.82, 0.165, 1) forwards _4cgyZKApV2I-;
+  background:
+    radial-gradient(70vw 80vh at 82% 0, #26561a 0%, #0000 100%),
+    radial-gradient(80vw 90vh at 5% 70%, #182d10 0%, #0000 100%), #0b140c;
+}
+.uovYpd9ZAi4- {
+  --yir-tile-filter: saturate(0.55) opacity(0.3);
 }
 .CqM-LEC78bM- {
-  background: radial-gradient(
-    108.31% 162.89% at 18.99% -21.75%,
-    #589c30 0%,
-    #8fb100 52.6%
-  );
+  background: #0b140c;
 }
 .CqM-LEC78bM- .HCDmtyrnNyk- {
-  background: linear-gradient(135deg, #589c30 0%, #8fb100 100%);
+  background: linear-gradient(135deg, #26561a 0%, #182d10 100%);
 }
 .ainB07v6xYw- {
   background: radial-gradient(
     94.31% 143.89% at 2.99% -1.75%,
     #589c30 0%,
     #071005 52.6%,
-    #7a8872
+    #182d10
   );
 }
 .ainB07v6xYw- .UIZG1JdeJWA- {
@@ -1185,27 +1184,15 @@
 .iXgPqzzFsyU- {
   background: #8fb100;
 }
-@keyframes AMDZ7B5c7GE- {
-  0% {
-    background-position: 0 100%;
-  }
-  50% {
-    background-position: 100% 100%;
-  }
-  to {
-    background-position: 0 100%;
-  }
-}
 .JR2K1LUZovU- {
-  background: radial-gradient(#589c30 0%, #071005 40%) 0 0/300% 200%;
-  animation: 15s infinite AMDZ7B5c7GE-;
+  background: #071005;
 }
 .TKe0kUd-IAQ- {
   background: radial-gradient(
     125% 125% at -8%,
     #589c30 10%,
-    #051d00 50%,
-    #193b12 100%
+    #071005 50%,
+    #182d10 100%
   );
 }
 .TKe0kUd-IAQ- .VKG9VOOWjeE- span {

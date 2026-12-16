@@ -12,19 +12,17 @@ import {
   vt as s,
   yt as c,
 } from "./chunk~de7f2df91c.js";
-import { Ft as l, It as u, M as d, ct as f } from "./chunk~25a6634263.js";
+import { Dt as l, Ot as u, et as d, w as f } from "./chunk~25a6634263.js";
 import {
   Bt as p,
-  Da as m,
-  Ft as h,
-  Gt as g,
-  Ha as _,
-  da as v,
-  h as y,
-  l as b,
-  nn as x,
+  Ft as m,
+  Gt as h,
+  h as g,
+  l as _,
+  nn as v,
 } from "./chunk~1fa4b8f2ff.js";
-import { c as ee, l as S, s as te, t as C } from "./chunk~428594b857.js";
+import { c as ee, d as y, l as te, t as b } from "./chunk~428594b857.js";
+import { C as x, et as S, z as C } from "./chunk~31ad425656.js";
 import { t as w } from "./chunk~726542bc75.js";
 import "./chunk~8681f5c764.js";
 import { t as T } from "./chunk~c55709d290.js";
@@ -61,11 +59,11 @@ function W(e) {
       reservedHardwareDetail: o,
       bHideLabel: s,
     } = e,
-    c = _.Localize(`#Sale_Reservation_Fallback_V2`),
+    c = S.Localize(`#Sale_Reservation_Fallback_V2`),
     l = !1;
   if (
     (i
-      ? (c = _.Localize(`#Sale_Reservation_Fallback_user_V2`))
+      ? (c = S.Localize(`#Sale_Reservation_Fallback_user_V2`))
       : a &&
         o &&
         !o.position_is_waitlist &&
@@ -93,21 +91,21 @@ function W(e) {
       break;
     case `#Sale_Reservation_MonthYear`:
     case `#Sale_Reservation_AfterMonthYear`:
-      ((f = v(`#Sale_Reservation_MonthNoun_` + d)), (p = `` + u.getFullYear()));
+      ((f = x(`#Sale_Reservation_MonthNoun_` + d)), (p = `` + u.getFullYear()));
       break;
     case `#Sale_Reservation_TwoMonthRangeYear`:
-      ((f = v(`#Sale_Reservation_MonthNoun_` + U(d, 1))),
-        (p = v(`#Sale_Reservation_MonthNoun_` + d)),
+      ((f = x(`#Sale_Reservation_MonthNoun_` + U(d, 1))),
+        (p = x(`#Sale_Reservation_MonthNoun_` + d)),
         (m = `` + u.getFullYear()));
       break;
     case `#Sale_Reservation_ThreeMonthRangeYear`:
-      ((f = v(`#Sale_Reservation_MonthNoun_` + U(d, 2))),
-        (p = v(`#Sale_Reservation_MonthNoun_` + d)),
+      ((f = x(`#Sale_Reservation_MonthNoun_` + U(d, 2))),
+        (p = x(`#Sale_Reservation_MonthNoun_` + d)),
         (m = `` + u.getFullYear()));
       break;
     case `#Sale_Reservation_FourMonthRangeYear`:
-      ((f = v(`#Sale_Reservation_MonthNoun_` + U(d, 3))),
-        (p = v(`#Sale_Reservation_MonthNoun_` + d)),
+      ((f = x(`#Sale_Reservation_MonthNoun_` + U(d, 3))),
+        (p = x(`#Sale_Reservation_MonthNoun_` + d)),
         (m = `` + u.getFullYear()));
       break;
     case `#Sale_Reservation_Quarter_ThreeMonths`:
@@ -116,17 +114,17 @@ function W(e) {
       break;
     case `#Sale_Reservation_AfterQuarter_ThreeMonths`:
       ((h = `#Sale_Reservation_AfterQuarter` + (Math.floor((d - 1) / 3) + 1)),
-        (f = v(`#Sale_Reservation_MonthNoun_` + d)),
+        (f = x(`#Sale_Reservation_MonthNoun_` + d)),
         (p = `` + u.getFullYear()));
       break;
     case `#Sale_Reservation_ByYear`:
       f = `` + u.getFullYear();
       break;
     case `#Sale_Reservation_ByMonthYear`:
-      ((f = v(`#Sale_Reservation_MonthNoun_` + d)), (p = `` + u.getFullYear()));
+      ((f = x(`#Sale_Reservation_MonthNoun_` + d)), (p = `` + u.getFullYear()));
       break;
     case `#Sale_Reservation_BetweenNowAndLastDay`:
-      ((f = v(`#Sale_Reservation_MonthNoun_` + d)),
+      ((f = x(`#Sale_Reservation_MonthNoun_` + d)),
         (p = `` + new Date(u.getFullYear(), u.getMonth(), 0).getDate()),
         (m = `` + u.getFullYear()));
       break;
@@ -155,14 +153,14 @@ function W(e) {
         children:
           !s &&
           !!h &&
-          v(
+          x(
             i
               ? `#Sale_Reservation_YourExpectedDate`
               : `#Sale_Reservation_ExpectedDate`,
           ),
       }),
       (0, V.jsx)(K, {
-        elReservationMessage: h ? v(h, f, p, m, ``) : c,
+        elReservationMessage: h ? x(h, f, p, m, ``) : c,
         strUrlLearnMoreLink: r,
       }),
     ],
@@ -178,7 +176,7 @@ function K(e) {
           (0, V.jsx)(E, {
             url: n,
             className: G,
-            children: _.Localize(`#Button_Learn`),
+            children: S.Localize(`#Button_Learn`),
           }),
         ],
       })
@@ -238,7 +236,7 @@ var Y = class e {
       this.GetProductListChangeCallback().Dispatch(this.GetAllProducts()));
   }
   async SetPositionMessages(e) {
-    let t = c.Init(ee);
+    let t = c.Init(te);
     if (e.length == 0)
       return (
         console.log(
@@ -256,7 +254,7 @@ var Y = class e {
     });
     let n = null;
     try {
-      let r = await S.SetReservationPositionMessage(
+      let r = await y.SetReservationPositionMessage(
         this.m_steamInterface.GetServiceTransport(),
         t,
       );
@@ -298,13 +296,13 @@ var Y = class e {
     );
   }
   async DeletePositionMessage(e) {
-    let t = c.Init(C);
+    let t = c.Init(b);
     (t.Body().set_edistributor(e.edistributor),
       t.Body().set_product_identifier(e.product_identifier),
       t.Body().set_start_queue_position(e.start_queue_position));
     let n = null;
     try {
-      let r = await S.DeleteReservationPositionMessage(
+      let r = await y.DeleteReservationPositionMessage(
         this.m_steamInterface.GetServiceTransport(),
         t,
       );
@@ -336,8 +334,8 @@ var Y = class e {
     );
   }
   async ReloadReservationPositionMessages() {
-    let e = c.Init(te);
-    return await S.ReloadAllReservationPositionMessages(
+    let e = c.Init(ee);
+    return await y.ReloadAllReservationPositionMessages(
       this.m_steamInterface.GetServiceTransport(),
       e,
     );
@@ -382,11 +380,11 @@ var Y = class e {
   e([u], Y.prototype, `ReloadReservationPositionMessages`, null));
 function X() {
   let [e, t] = (0, B.useState)(() => Y.Get().GetAllProducts());
-  return (d(Y.Get().GetProductListChangeCallback(), t), e);
+  return (f(Y.Get().GetProductListChangeCallback(), t), e);
 }
 function se(e) {
   let [t, n] = (0, B.useState)(() => Y.Get().GetPositionMessagingForProduct(e));
-  return (d(Y.Get().GetPositionListChangeCallback(e), n), t);
+  return (f(Y.Get().GetPositionListChangeCallback(e), n), t);
 }
 function Z() {
   let e = Y.Get();
@@ -408,12 +406,12 @@ function fe(e) {
     console.log(`AddProductToReservationPositionMessage selected: `, t),
     (0, V.jsxs)(`div`, {
       children: [
-        (0, V.jsx)(x, { children: `Add Product SKU:` }),
+        (0, V.jsx)(v, { children: `Add Product SKU:` }),
         (0, V.jsx)(`p`, {
           children: `Select an item for which we want to communicate a reservation status.`,
         }),
         (0, V.jsx)(pe, { selected: t, setSelected: n }),
-        (0, V.jsxs)(g, {
+        (0, V.jsxs)(h, {
           disabled: !t,
           onClick: () => {
             (r(t), n(null));
@@ -493,7 +491,7 @@ function me(e) {
 function Q(e) {
   return (0, V.jsxs)(`div`, {
     children: [
-      (0, V.jsx)(x, { children: `instructions:` }),
+      (0, V.jsx)(v, { children: `instructions:` }),
       (0, V.jsx)(`p`, {
         children: `Select an item from the drop-down to the left to set it as a visible item that we're taking reservations for.`,
       }),
@@ -511,15 +509,15 @@ function he(e) {
     X(),
     (0, V.jsxs)(`div`, {
       children: [
-        (0, V.jsx)(x, { children: `Force update:` }),
+        (0, V.jsx)(v, { children: `Force update:` }),
         (0, V.jsx)(`p`, {
           children: `By default, the server caches the list in memory and that list will refresh from SQL every hour. You can use the force button to refresh immediately across all of the servers.`,
         }),
         (0, V.jsx)(`p`, {
           children: `We recommend we force a refresh when all changes are done, otherwise, it will be somewhat random (within an hour) between each server picking up the updates -- so users might get different messages if they reload the page until all servers refresh.`,
         }),
-        (0, V.jsx)(g, {
-          onClick: (e) => y((0, V.jsx)(ye, {}), f(e)),
+        (0, V.jsx)(h, {
+          onClick: (e) => g((0, V.jsx)(ye, {}), d(e)),
           children: `Force Reload Definitions on Steam Servers`,
         }),
       ],
@@ -537,8 +535,8 @@ function ge(e) {
         title: r,
         tooltip: `distributor enum: ${n.edistributor}, part number: ${n.part_number}, product identifier: ${n.product_identifier}`,
         children: [
-          (0, V.jsx)(g, {
-            onClick: (e) => y((0, V.jsx)($, { productID: t }), f(e)),
+          (0, V.jsx)(h, {
+            onClick: (e) => g((0, V.jsx)($, { productID: t }), d(e)),
             children: `Add new start position`,
           }),
           (0, V.jsxs)(`table`, {
@@ -584,7 +582,7 @@ function _e(e) {
   return (0, V.jsxs)(`tr`, {
     children: [
       (0, V.jsx)(`td`, { children: w(t.start_queue_position) }),
-      (0, V.jsx)(`td`, { children: m(t.rtime_estimated_notification) }),
+      (0, V.jsx)(`td`, { children: C(t.rtime_estimated_notification) }),
       (0, V.jsx)(`td`, {
         children: (0, V.jsx)(W, {
           strUrlLearnMoreLink: void 0,
@@ -601,18 +599,18 @@ function _e(e) {
           }),
           (0, V.jsx)(`br`, {}),
           `On: `,
-          m(t.rtime_created),
+          C(t.rtime_created),
         ],
       }),
       (0, V.jsxs)(`td`, {
         children: [
-          (0, V.jsx)(g, {
+          (0, V.jsx)(h, {
             onClick: (e) =>
-              y((0, V.jsx)($, { productID: t, existingPositionMsg: t }), f(e)),
+              g((0, V.jsx)($, { productID: t, existingPositionMsg: t }), d(e)),
             children: `Update`,
           }),
-          (0, V.jsx)(g, {
-            onClick: (e) => y((0, V.jsx)(ve, { positionMsg: t }), f(e)),
+          (0, V.jsx)(h, {
+            onClick: (e) => g((0, V.jsx)(ve, { positionMsg: t }), d(e)),
             children: `Delete`,
           }),
         ],
@@ -633,7 +631,7 @@ function $(e) {
     m = M();
   return m.bLoading
     ? (0, V.jsx)(N, { state: m, strDialogTitle: f, closeModal: r })
-    : (0, V.jsx)(b, {
+    : (0, V.jsx)(_, {
         bDisableBackgroundDismiss: !0,
         strTitle: f,
         onCancel: r,
@@ -694,7 +692,7 @@ function ve(e) {
     a = M();
   return a.bLoading
     ? (0, V.jsx)(N, { state: a, strDialogTitle: i, closeModal: n })
-    : (0, V.jsx)(b, {
+    : (0, V.jsx)(_, {
         strTitle: i,
         strDescription: `Are you sure, this action is no undo'able?`,
         onCancel: n,
@@ -720,7 +718,7 @@ function ye(e) {
     (0, B.useEffect)(() => {
       n().then(() => i(!0));
     }, [n]),
-    (0, V.jsx)(b, {
+    (0, V.jsx)(_, {
       bAlertDialog: !0,
       strTitle: `Reload Definition`,
       strDescription: r
@@ -763,7 +761,7 @@ function xe(e) {
     );
   return (0, V.jsxs)(`div`, {
     children: [
-      (0, V.jsx)(h, {
+      (0, V.jsx)(m, {
         strDropDownClassName: A,
         label: `Date Format`,
         rgOptions: i,
@@ -779,7 +777,7 @@ function xe(e) {
             className: de,
             children: [
               (0, V.jsx)(`div`, {
-                children: v(`#Sale_Reservation_ExpectedDate`),
+                children: x(`#Sale_Reservation_ExpectedDate`),
               }),
               (0, V.jsx)(W, {
                 strUrlLearnMoreLink: void 0,
@@ -822,7 +820,7 @@ function Se(e) {
               (0, V.jsxs)(`div`, {
                 className: P,
                 children: [
-                  (0, V.jsx)(x, { children: `Useful Links:` }),
+                  (0, V.jsx)(v, { children: `Useful Links:` }),
                   (0, V.jsx)(`ul`, {
                     children: (0, V.jsx)(`li`, {
                       children: (0, V.jsx)(`a`, {

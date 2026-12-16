@@ -16,7 +16,7 @@ import { l as d, m as f } from "./chunk~3f4314f3b4.js";
 import { t as p } from "./chunk~6eb508043a.js";
 import { t as m } from "./chunk~eefd71512b.js";
 import { i as h } from "./chunk~437071091c.js";
-import { $ as g, H as _, U as v, W as y } from "./chunk~21cdc464a1.js";
+import { F as g, G as _, I as v, P as y } from "./chunk~21cdc464a1.js";
 import { W as b } from "./chunk~2bb3c0c267.js";
 import { t as x } from "./chunk~c55d6473b2.js";
 import {
@@ -101,9 +101,9 @@ function Q(e) {
                                       `#EventBrowse_MoreEventsBtn`,
                                     ),
                                   })
-                                : (0, W.jsx)(y, {
+                                : (0, W.jsx)(v, {
                                     eventModel: r[0],
-                                    route: v.k_eViewWebSiteHub,
+                                    route: g.k_eViewWebSiteHub,
                                     className: `d-5nAi7tljQ-`,
                                     children: R.Localize(
                                       `#EventBrowse_MoreEventsBtn`,
@@ -116,7 +116,7 @@ function Q(e) {
                       className: `YZMD3BYfIGw-`,
                       children: r.slice(0, d).map((e) => {
                         let t =
-                          i && !_()
+                          i && !y()
                             ? (t) => {
                                 (i(e), t.stopPropagation(), t.preventDefault());
                               }
@@ -148,9 +148,9 @@ function te(e) {
       }),
       n || !r
         ? (0, W.jsx)(T, { className: X, onClick: n, children: i })
-        : (0, W.jsx)(y, {
+        : (0, W.jsx)(v, {
             eventModel: r,
-            route: v.k_eView,
+            route: g.k_eView,
             className: X,
             children: i,
           }),
@@ -178,9 +178,9 @@ function ne(e) {
                 onClick: o,
                 children: R.Localize(`#EventBrowse_MoreEventsBtn`),
               })
-            : (0, W.jsx)(y, {
+            : (0, W.jsx)(v, {
                 eventModel: i,
-                route: v.k_eViewWebSiteHub,
+                route: g.k_eViewWebSiteHub,
                 className: K,
                 children: R.Localize(`#EventBrowse_MoreEventsBtn`),
               }),
@@ -465,7 +465,7 @@ function le(e) {
     }, []),
     n
       ? null
-      : (0, W.jsx)(g.Provider, {
+      : (0, W.jsx)(_.Provider, {
           value: { bCanUseLink: !0 },
           children: (0, W.jsxs)(t, {
             children: [

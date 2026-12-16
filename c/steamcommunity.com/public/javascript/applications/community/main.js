@@ -4849,6 +4849,16 @@ var _ = class _ extends _.Message {
               _: _.readUint32,
               _: _.writeUint32,
             },
+            width: {
+              _: 8,
+              _: _.readUint32,
+              _: _.writeUint32,
+            },
+            height: {
+              _: 9,
+              _: _.readUint32,
+              _: _.writeUint32,
+            },
           },
         }),
         _.sm_m
@@ -15180,6 +15190,11 @@ var _ = class _ extends _.Message {
               _: _.readString,
               _: _.writeString,
             },
+            apply_user_preferences: {
+              _: 6,
+              _: _.readBool,
+              _: _.writeBool,
+            },
           },
         }),
         _.sm_m
@@ -24153,6 +24168,9 @@ var _ = class _ {
   }
   SetReady(_) {
     this.m_bReady = _;
+  }
+  DisableMissingTokenReports() {
+    this.m_bReportIndividualMissingTokens = !1;
   }
   AddTokens(_, _) {
     (Object.keys(_).forEach((_) => {
@@ -55370,128 +55388,6 @@ var _ = class _ extends _.Message {
     static ImplementsStaticInterface() {}
     constructor(_ = null) {
       (super(),
-        _.prototype.steamid || _(_._()),
-        _.Message.initialize(this, _, 0, -1, void 0, null));
-    }
-    static sm_m;
-    static sm_mbf;
-    static M() {
-      return (
-        (_.sm_m ||= {
-          proto: _,
-          fields: {
-            steamid: {
-              _: 1,
-              _: _.readFixed64String,
-              _: _.writeFixed64String,
-            },
-            language: {
-              _: 2,
-              _: _.readString,
-              _: _.writeString,
-            },
-          },
-        }),
-        _.sm_m
-      );
-    }
-    static MBF() {
-      return ((_.sm_mbf ||= _(_._())), _.sm_mbf);
-    }
-    toObject(_ = !1) {
-      return _.toObject(_, this);
-    }
-    static toObject(_, _) {
-      return _(_._(), _, _);
-    }
-    static fromObject(_) {
-      return _(_._(), _);
-    }
-    static deserializeBinary(_) {
-      let _ = new _.BinaryReader(_),
-        _ = new _();
-      return _.deserializeBinaryFromReader(_, _);
-    }
-    static deserializeBinaryFromReader(_, _) {
-      return _(_.MBF(), _, _);
-    }
-    serializeBinary() {
-      var _ = new _.BinaryWriter();
-      return (_.serializeBinaryToWriter(this, _), _.getResultBuffer());
-    }
-    static serializeBinaryToWriter(_, _) {
-      _(_._(), _, _);
-    }
-    serializeBase64String() {
-      var _ = new _.BinaryWriter();
-      return (_.serializeBinaryToWriter(this, _), _.getResultBase64String());
-    }
-    getClassName() {
-      return `CPlayer_GetSteamDeckKeyboardSkin_Request`;
-    }
-  },
-  _ = class _ extends _.Message {
-    static ImplementsStaticInterface() {}
-    constructor(_ = null) {
-      (super(),
-        _.prototype.steam_deck_keyboard_skin || _(_._()),
-        _.Message.initialize(this, _, 0, -1, void 0, null));
-    }
-    static sm_m;
-    static sm_mbf;
-    static M() {
-      return (
-        (_.sm_m ||= {
-          proto: _,
-          fields: {
-            steam_deck_keyboard_skin: {
-              _: 1,
-              _: _,
-            },
-          },
-        }),
-        _.sm_m
-      );
-    }
-    static MBF() {
-      return ((_.sm_mbf ||= _(_._())), _.sm_mbf);
-    }
-    toObject(_ = !1) {
-      return _.toObject(_, this);
-    }
-    static toObject(_, _) {
-      return _(_._(), _, _);
-    }
-    static fromObject(_) {
-      return _(_._(), _);
-    }
-    static deserializeBinary(_) {
-      let _ = new _.BinaryReader(_),
-        _ = new _();
-      return _.deserializeBinaryFromReader(_, _);
-    }
-    static deserializeBinaryFromReader(_, _) {
-      return _(_.MBF(), _, _);
-    }
-    serializeBinary() {
-      var _ = new _.BinaryWriter();
-      return (_.serializeBinaryToWriter(this, _), _.getResultBuffer());
-    }
-    static serializeBinaryToWriter(_, _) {
-      _(_._(), _, _);
-    }
-    serializeBase64String() {
-      var _ = new _.BinaryWriter();
-      return (_.serializeBinaryToWriter(this, _), _.getResultBase64String());
-    }
-    getClassName() {
-      return `CPlayer_GetSteamDeckKeyboardSkin_Response`;
-    }
-  },
-  _ = class _ extends _.Message {
-    static ImplementsStaticInterface() {}
-    constructor(_ = null) {
-      (super(),
         _.prototype.communityitemid || _(_._()),
         _.Message.initialize(this, _, 0, -1, void 0, null));
     }
@@ -63748,14 +63644,6 @@ var _ = class _ extends _.Message {
   }
   _.SetAnimatedAvatar = _;
   function _(_, _, _) {
-    return _.SendMsg(`Player.GetSteamDeckKeyboardSkin#1`, _(_, _, _), _, {
-      bConstMethod: !0,
-      ePrivilege: 2,
-      eWebAPIKeyRequirement: 1,
-    });
-  }
-  _.GetSteamDeckKeyboardSkin = _;
-  function _(_, _, _) {
     return _.SendMsg(`Player.SetSteamDeckKeyboardSkin#1`, _(_, _, _), _, {
       ePrivilege: 1,
       rgBrowserAPISites: [`store`],
@@ -67503,6 +67391,7 @@ var _ = _({
     Button: () => _,
     Icon: () => _,
     MinWidth: () => _,
+    SimpleFocus: () => _,
     "Size-1": () => _,
     "Size-2": () => _,
     "Size-3": () => _,
@@ -67516,6 +67405,7 @@ var _ = _({
     default: () => _,
   }),
   _ = `Yyx5Rkc0C04-`,
+  _ = `LLan086m3yE-`,
   _ = `_-56FHcFNl2U-`,
   _ = `hRuF7XXiT3w-`,
   _ = `j8iZOirRLc8-`,
@@ -67530,6 +67420,7 @@ var _ = _({
   _ = `n-Q3jnI7IeY-`,
   _ = {
     Button: _,
+    SimpleFocus: _,
     "Size-1": `_-56FHcFNl2U-`,
     Icon: _,
     "Size-2": `j8iZOirRLc8-`,
@@ -67543,7 +67434,11 @@ var _ = _({
     Width: _,
     MinWidth: _,
   },
-  _ = _({
+  _ = `Qq0VJLggr78-`;
+function _() {
+  return _;
+}
+var _ = _({
     ChildContainer: () => _,
     LoadingSpinnerAmin: () => _,
     "Size-1": () => _,
@@ -67720,6 +67615,7 @@ function _(_) {
       : _,
     _ = _ ? void 0 : _,
     _ = _ ?? _?.focusable ?? !!_,
+    _ = _ && (_ || !!_),
     _ = _(`Button`, _),
     _ = {
       type: `button`,
@@ -67730,16 +67626,17 @@ function _(_) {
           size: _,
           minWidth: _,
           color: _,
-          className: (0, _.default)(_, _ && `hRuF7XXiT3w-`),
+          className: (0, _.default)(_, _ && `hRuF7XXiT3w-`, _ ? _() : _),
           onClick: _,
         },
         _,
       ),
       children: _,
     };
-  return _ && (_ || _)
+  return _
     ? (0, _.jsx)(_, {
         ..._,
+        noFocusRing: !0,
         ...(_ || {}),
         focusable: _,
       })
@@ -67767,7 +67664,7 @@ function _(_) {
         variant: _,
         size: _,
         minWidth: _,
-        className: (0, _.default)(_, _ && `hRuF7XXiT3w-`, _()),
+        className: (0, _.default)(_, _ && `hRuF7XXiT3w-`, _, _()),
       },
       _,
     );
@@ -68026,16 +67923,22 @@ function _(_, _, _, _) {
   return _(_ || _, _, _);
 }
 var _ = `_3jpwJsAoUYI-`,
-  _ = `_1ogKYNGwSuc-`;
+  _ = `_1ogKYNGwSuc-`,
+  _ = `bd8TgcyHNCM-`;
 function _(_) {
   let { render: _, ..._ } = _;
   return _(
     _,
-    (0, _.jsx)(_, {
-      radius: `sm`,
-      background: `dull-8`,
-      className: _,
-    }),
+    _()
+      ? (0, _.jsx)(_, {
+          background: `greyneutral-6`,
+          className: (0, _.default)(_, _),
+        })
+      : (0, _.jsx)(_, {
+          radius: `sm`,
+          background: `dull-8`,
+          className: _,
+        }),
     {
       role: `listbox`,
       ..._,
@@ -68044,24 +67947,39 @@ function _(_) {
 }
 function _(_) {
   let {
-    selected: _,
-    focused: _,
-    label: _ = null,
-    render: _,
-    disabled: _,
-    ..._
-  } = _;
+      selected: _,
+      focused: _,
+      label: _ = null,
+      render: _,
+      disabled: _,
+      ..._
+    } = _,
+    _ = _ ? `true` : `false`,
+    _ = _ ? `true` : void 0;
   return _(
     _,
-    (0, _.jsx)(_, {
-      focusable: !0,
-      "data-selected": _ ? `true` : `false`,
-      "data-focused": _ ? `true` : void 0,
-      "aria-disabled": _,
-      className: _,
-      paddingY: `2`,
-      paddingX: `3`,
-    }),
+    _()
+      ? (0, _.jsx)(_, {
+          focusable: !0,
+          navProps: {
+            noFocusRing: !0,
+          },
+          "data-selected": _,
+          "data-focused": _,
+          "aria-disabled": _,
+          className: (0, _.default)(_, _),
+          paddingY: `3`,
+          paddingX: `4`,
+        })
+      : (0, _.jsx)(_, {
+          focusable: !0,
+          "data-selected": _,
+          "data-focused": _,
+          "aria-disabled": _,
+          className: _,
+          paddingY: `2`,
+          paddingX: `3`,
+        }),
     {
       role: `option`,
       ..._,
@@ -68624,6 +68542,7 @@ var _ = {
     Disabled: () => _,
     Focusable: () => _,
     Hoverable: () => _,
+    SimpleFocus: () => _,
     "Size-1": () => _,
     "Size-2": () => _,
     "Size-3": () => _,
@@ -68639,6 +68558,7 @@ var _ = {
   }),
   _ = `WvP1Y18EUvo-`,
   _ = `jwWjaxXPsDM-`,
+  _ = `v-iPLczD4mw-`,
   _ = `cD3sooLYRIw-`,
   _ = `D6wVVV-X5y0-`,
   _ = `DNP-2w2VuQY-`,
@@ -68656,6 +68576,7 @@ var _ = {
   _ = {
     "Variant-basic": `WvP1Y18EUvo-`,
     "Size-3": `jwWjaxXPsDM-`,
+    SimpleFocus: _,
     "Variant-inset": `cD3sooLYRIw-`,
     "Variant-inset-focus": `D6wVVV-X5y0-`,
     Focusable: _,
@@ -68672,9 +68593,28 @@ var _ = {
     "Size-2": `_0OUc2St8owc-`,
   };
 function _(_) {
-  let { children: _, beforeContent: _, afterContent: _, hasValue: _, ..._ } = _,
-    _ = _(_);
+  let {
+      children: _,
+      beforeContent: _,
+      afterContent: _,
+      hasValue: _,
+      className: _,
+      navProps: _,
+      ..._
+    } = _,
+    _ = _() && _.focusable !== !1,
+    _ = _ ? _() : _,
+    _ = _({
+      ..._,
+      className: (0, _.default)(_, _),
+    });
   return (0, _.jsxs)(_, {
+    navProps: _
+      ? {
+          ..._,
+          noFocusRing: !0,
+        }
+      : _,
     ..._,
     align: `center`,
     "data-has-value": !!_,
@@ -69788,6 +69728,35 @@ function _(_, _, _) {
         }
   );
 }
+function _(_) {
+  let {
+      accentColor: _,
+      dullColor: _,
+      successColor: _,
+      warningColor: _,
+      errorColor: _,
+      bodyTextColor: _,
+      successTextColor: _,
+      warningTextColor: _,
+      errorTextColor: _,
+    } = _,
+    _ = {};
+  return (
+    _ && _(_, `accent`, _),
+    _ && _(_, `dull`, _),
+    _ && _(_, `success`, _),
+    _ && _(_, `warning`, _),
+    _ && _(_, `error`, _),
+    _ && _(_, `body`, _),
+    _ && _(_, `success`, _),
+    _ && _(_, `warning`, _),
+    _ && _(_, `error`, _),
+    `:root{${Object.entries(_)
+      .filter(([, _]) => !/[<{};]/.test(_))
+      .map(([_, _]) => `${_}:${_}`)
+      .join(`;`)}}`
+  );
+}
 function _(_, _, _) {
   if (typeof _ == `string`)
     for (let _ of _) _[`--color-${_}-${_}`] = `var(--color-${_}-${_})`;
@@ -69816,17 +69785,26 @@ var _ = _.memo(function (_) {
       zoo: _,
       ..._
     } = _,
-    _ = _.useRef(null);
-  return (
-    _(_, _, _, _),
-    (0, _.jsx)(_, {
+    _ = _({
+      accentColor: _,
+      dullColor: _,
+      successColor: _,
+      warningColor: _,
+      errorColor: _,
+      bodyTextColor: _,
+      successTextColor: _,
+      warningTextColor: _,
+      errorTextColor: _,
+    });
+  return (0, _.jsx)(_, {
+    children: (0, _.jsx)(_, {
+      breakpoints: _,
       children: (0, _.jsx)(_, {
-        breakpoints: _,
-        children: (0, _.jsx)(_, {
-          children: (0, _.jsx)(`div`, {
-            ref: _,
-            className: (0, _.default)(_, `noOpinionatedGlobalStyles`),
-            children: (0, _.jsxs)(_, {
+        children: (0, _.jsxs)(`div`, {
+          className: (0, _.default)(_, `noOpinionatedGlobalStyles`),
+          children: [
+            _,
+            (0, _.jsxs)(_, {
               ..._,
               accentColor: _,
               dullColor: _,
@@ -69841,31 +69819,42 @@ var _ = _.memo(function (_) {
               popoverPresentation: _,
               children: [_, !1],
             }),
-          }),
+          ],
         }),
       }),
-    })
-  );
+    }),
+  });
 });
-function _(_, _, _, _) {
-  _.useLayoutEffect(() => {
-    let _ = _.current?.ownerDocument.documentElement;
-    if (!_) return;
-    let _ = [],
-      _ = (_, _) => {
-        typeof _ == `string` &&
-          (_.push([_, _.getAttribute(_)]), _.setAttribute(_, _));
-      };
-    return (
-      _(`data-accent-color`, _),
-      _(`data-dull-color`, _),
-      _(`data-body-text-color`, _),
-      () => {
-        for (let [_, _] of _)
-          _ === null ? _.removeAttribute(_) : _.setAttribute(_, _);
-      }
+function _(_) {
+  let {
+      accentColor: _,
+      dullColor: _,
+      successColor: _,
+      warningColor: _,
+      errorColor: _,
+      bodyTextColor: _,
+      successTextColor: _,
+      warningTextColor: _,
+      errorTextColor: _,
+    } = _,
+    _ = _.useMemo(
+      () =>
+        _({
+          accentColor: _,
+          dullColor: _,
+          successColor: _,
+          warningColor: _,
+          errorColor: _,
+          bodyTextColor: _,
+          successTextColor: _,
+          warningTextColor: _,
+          errorTextColor: _,
+        }),
+      [_, _, _, _, _, _, _, _, _],
     );
-  }, [_, _, _, _]);
+  return (0, _.jsx)(`style`, {
+    children: _,
+  });
 }
 function _(_) {
   let { children: _ } = _,
@@ -92439,8 +92428,8 @@ var _ = _.lazy(() =>
       () => import(`./chunk~3056eb587a.js`),
       __vite__mapDeps([
         24, 1, 2, 25, 26, 27, 5, 6, 28, 29, 30, 7, 8, 9, 10, 11, 12, 13, 14, 31,
-        32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 15, 17, 44, 45, 46, 47,
-        48, 49, 50, 51, 16, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64,
+        32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 15, 16, 17, 44, 45, 46,
+        47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64,
         65, 66, 67, 68, 18, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81,
         19, 20, 82, 83, 84, 85, 86, 87, 88, 89, 90,
       ]),
@@ -92452,8 +92441,8 @@ var _ = _.lazy(() =>
       () => import(`./chunk~3d19a4d13e.js`),
       __vite__mapDeps([
         91, 1, 2, 25, 26, 27, 5, 6, 28, 29, 30, 7, 8, 9, 10, 11, 12, 13, 14, 31,
-        32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 15, 17, 44, 45, 46, 47,
-        48, 49, 50, 51, 16, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64,
+        32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 15, 16, 17, 44, 45, 46,
+        47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64,
         65, 66, 67, 68, 18, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81,
         19, 20, 82, 83, 84, 85, 86, 87, 88, 89, 92, 93, 94, 95, 96, 97, 98, 99,
       ]),
@@ -92465,8 +92454,8 @@ var _ = _.lazy(() =>
       () => import(`./chunk~b4379065c0.js`),
       __vite__mapDeps([
         100, 1, 2, 25, 26, 27, 5, 6, 28, 29, 30, 7, 8, 9, 10, 11, 12, 13, 14,
-        31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 15, 17, 44, 45, 46,
-        47, 48, 49, 50, 51, 16, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63,
+        31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 15, 16, 17, 44, 45,
+        46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63,
         64, 65, 66, 67, 68, 18, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80,
         81, 19, 20, 82, 83, 84, 85, 86, 87, 88, 89, 101,
       ]),
@@ -92485,8 +92474,8 @@ var _ = _.lazy(() =>
       () => import(`./chunk~a660b35c87.js`),
       __vite__mapDeps([
         103, 1, 2, 25, 26, 27, 5, 6, 28, 29, 30, 7, 8, 9, 10, 11, 12, 13, 14,
-        31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 15, 17, 44, 45, 46,
-        47, 48, 49, 50, 51, 16, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63,
+        31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 15, 16, 17, 44, 45,
+        46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63,
         64, 65, 66, 67, 68, 18, 69, 70, 71, 72, 73, 74, 75, 76, 78, 104, 105,
         106, 107, 108, 83, 109, 110, 111, 94, 112, 21, 22, 113,
       ]),
@@ -92514,8 +92503,8 @@ var _ = _.lazy(() =>
       () => import(`./chunk~084244ab43.js`),
       __vite__mapDeps([
         120, 1, 2, 26, 27, 5, 6, 28, 29, 30, 7, 8, 9, 10, 11, 12, 13, 14, 31,
-        32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 15, 17, 44, 53, 54, 67,
-        68, 18, 69, 72, 63, 64, 46, 47, 48, 49, 50, 51, 16, 52, 55, 73, 121,
+        32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 15, 16, 17, 44, 53, 54,
+        67, 68, 18, 69, 72, 63, 64, 46, 47, 48, 49, 50, 51, 52, 55, 73, 121,
         122, 87, 88, 95, 96, 123,
       ]),
       import.meta.url,
@@ -92526,8 +92515,8 @@ var _ = _.lazy(() =>
       () => import(`./chunk~a14d6256c9.js`),
       __vite__mapDeps([
         124, 1, 2, 26, 27, 5, 6, 28, 29, 30, 7, 8, 9, 10, 11, 12, 13, 14, 31,
-        32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 15, 17, 44, 45, 46, 47,
-        48, 49, 50, 51, 16, 52, 53, 54, 55, 125, 78, 104, 105, 93, 106, 107,
+        32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 15, 16, 17, 44, 45, 46,
+        47, 48, 49, 50, 51, 52, 53, 54, 55, 125, 78, 104, 105, 93, 106, 107,
         108, 83, 109, 110, 111, 94, 112, 84, 126, 127, 121, 122, 128, 68, 18,
         129, 85, 86, 130,
       ]),
@@ -92597,7 +92586,7 @@ var _ = _.lazy(() =>
     _(
       () => import(`./chunk~8dc488a70b.js`),
       __vite__mapDeps([
-        147, 1, 2, 148, 27, 56, 57, 47, 48, 81, 31, 42, 8, 9, 70, 71, 82, 140,
+        147, 1, 2, 47, 48, 148, 27, 56, 57, 81, 31, 42, 8, 9, 70, 71, 82, 140,
         149,
       ]),
       import.meta.url,

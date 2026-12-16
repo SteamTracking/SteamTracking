@@ -4,12 +4,12 @@
 import { o as e } from "./chunk~f025431ab0.js";
 import { It as t, M as n, dt as r } from "./chunk~01cfc309bf.js";
 import {
-  El as i,
-  Hc as a,
-  Nc as o,
-  Tl as s,
-  Va as c,
-  ex as l,
+  Hl as i,
+  Ul as a,
+  Xc as o,
+  al as s,
+  io as c,
+  yx as l,
 } from "./main.js";
 var u = e(t(), 1),
   d = e(n(), 1),
@@ -81,16 +81,16 @@ function _(e) {
 }
 function v(e) {
   let { navID: t, onClose: n, children: r } = e,
-    a = u.useCallback(() => n(`cancelbutton`), [n]),
-    o = u.useRef(void 0);
+    o = u.useCallback(() => n(`cancelbutton`), [n]),
+    s = u.useRef(void 0);
   return (
-    s(o, !0, !0),
+    i(s, !0, !0),
     l()
-      ? (0, m.jsx)(i, {
+      ? (0, m.jsx)(a, {
           navID: t ?? `ModalDialog`,
-          onCancelButton: a,
+          onCancelButton: o,
           modal: !0,
-          navTreeRef: o,
+          navTreeRef: s,
           children: r,
         })
       : (0, m.jsx)(m.Fragment, { children: r })
@@ -114,7 +114,7 @@ function w(e) {
     className: n,
     navID: r,
     children: i,
-    strTitle: s,
+    strTitle: a,
     wideMode: c,
     ...l
   } = e;
@@ -126,10 +126,10 @@ function w(e) {
       className: (0, d.default)(n, b, c && `GJxb9L6ppZw-`),
       children: [
         ` `,
-        (0, m.jsxs)(a, {
+        (0, m.jsxs)(s, {
           className: x,
           children: [
-            s && (0, m.jsx)(`div`, { className: `pxN-7GRnbkY-`, children: s }),
+            a && (0, m.jsx)(`div`, { className: `pxN-7GRnbkY-`, children: a }),
             (0, m.jsx)(`button`, {
               onClick: (e) => (t(`xclick`), e.preventDefault(), !1),
               className: S,

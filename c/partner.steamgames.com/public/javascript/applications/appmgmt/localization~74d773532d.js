@@ -1,5 +1,5 @@
-import { _ } from "./chunk~1fa4b8f2ff.js";
-import { _ } from "./chunk~44f252525d.js";
+import { _ } from "./chunk~c0bc1e08f9.js";
+import { _ } from "./chunk~31ad425656.js";
 var _ = {};
 ((_.arabic = () =>
   _(() => import(`./chunk~5e59f5eb52.js`), [], import.meta.url)),

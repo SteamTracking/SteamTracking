@@ -9,32 +9,32 @@ import {
   z as i,
 } from "./chunk~de7f2df91c.js";
 import {
-  C as a,
-  H as o,
-  N as s,
-  Ot as c,
-  Rt as l,
-  r as u,
-  ut as d,
+  P as a,
+  T as o,
+  bt as s,
+  h as c,
+  jt as l,
+  nt as u,
 } from "./chunk~25a6634263.js";
-import { Wa as f } from "./chunk~1fa4b8f2ff.js";
+import { Ui as d } from "./chunk~1fa4b8f2ff.js";
+import { t as f } from "./chunk~bd90a5fce7.js";
 var p = t(e(), 1),
   m = r(),
   h = p.forwardRef(function (e, t) {
-    let { children: n, navTreeRef: r, ...s } = e,
+    let { children: n, navTreeRef: r, ...o } = e,
       l = p.useRef(void 0),
-      u = c(l, r),
-      d = i(),
-      h = o(`__nav_tree_root`);
-    return (0, m.jsx)(a, {
-      ...s,
+      u = s(l, r),
+      f = i(),
+      h = a(`__nav_tree_root`);
+    return (0, m.jsx)(c, {
+      ...o,
       navTreeRef: u,
       ref: t,
       parentEmbeddedNavTree: h,
-      disabledRoot: !d,
+      disabledRoot: !f,
       historyMode: `navigationapi`,
       "flow-children": `column`,
-      children: (0, m.jsx)(f, { disableFocusRing: !d, children: n }),
+      children: (0, m.jsx)(d, { disableFocusRing: !f, children: n }),
     });
   }),
   g = t(n());
@@ -74,7 +74,7 @@ function v(e) {
 }
 function y(e) {
   let { featureName: t } = e,
-    n = s(),
+    n = o(),
     r = p.useRef([]),
     i = p.useRef(0);
   return (
@@ -87,7 +87,7 @@ function y(e) {
       let s = new MutationObserver((t) => {
         let r = !1;
         for (let n of t)
-          d(
+          u(
             n,
             (t) => {
               S(t, e).forEach((e) => {
@@ -130,13 +130,13 @@ function b(e) {
     }, [a, s]),
     i
       ? (0, g.createPortal)(
-          (0, m.jsx)(u, {
+          (0, m.jsx)(f, {
             children: (0, m.jsx)(p.Suspense, { children: r(o) }),
           }),
           n,
         )
       : (0, g.createPortal)(
-          (0, m.jsx)(u, {
+          (0, m.jsx)(f, {
             children: (0, m.jsx)(h, {
               navID: `FeatureTarget_${t}`,
               navTreeRef: s,

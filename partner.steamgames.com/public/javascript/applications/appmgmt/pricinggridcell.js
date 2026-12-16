@@ -11,28 +11,30 @@ import {
   rt as o,
   vt as s,
 } from "./chunk~de7f2df91c.js";
-import { I as c, Ot as l, Pt as u, ot as d } from "./chunk~25a6634263.js";
+import { Et as c, O as l, Q as u, bt as d } from "./chunk~25a6634263.js";
 import { n as f } from "./chunk~68b7e78d68.js";
 import {
-  Bt as p,
-  Ha as m,
-  Tr as h,
-  Ua as g,
-  Wa as _,
-  Xa as v,
-  _n as y,
-  da as b,
-  gn as x,
-  l as S,
-  mr as C,
-  nr as w,
-  u as T,
-  ua as E,
+  $n as p,
+  Bt as m,
+  Ui as h,
+  Vn as g,
+  _n as _,
+  gn as v,
+  l as y,
+  u as b,
+  ur as x,
 } from "./chunk~1fa4b8f2ff.js";
-import { P as D } from "./chunk~0a99e05c44.js";
-import { t as O } from "./chunk~6257ebd2d4.js";
+import { L as S } from "./chunk~0a99e05c44.js";
+import { t as C } from "./chunk~6257ebd2d4.js";
+import {
+  C as w,
+  S as T,
+  et as E,
+  lt as D,
+  tt as O,
+} from "./chunk~31ad425656.js";
 import { n as k, t as A } from "./chunk~fa5480ab25.js";
-import { n as j } from "./chunk~971d501580.js";
+import { r as j } from "./chunk~95681666c7.js";
 import { t as M } from "./chunk~baca8b8889.js";
 import { n as N } from "./chunk~a58194c5d9.js";
 import {
@@ -50,7 +52,7 @@ import { n as oe, t as se } from "./chunk~95ecbf576c.js";
 /* empty css                                     */ import { r as ce } from "./chunk~d382bdf2cf.js";
 import { t as L } from "./chunk~74d773532d.js";
 var R = i(e(), 1),
-  le = i(u(), 1),
+  le = i(c(), 1),
   ue = `hYGYOUjTOx4-`;
 function de() {
   return !(
@@ -62,13 +64,13 @@ function de() {
 async function fe() {
   de() &&
     (
-      await v(() => import(`./chunk~952edc70be.js`), [], import.meta.url)
+      await D(() => import(`./chunk~952edc70be.js`), [], import.meta.url)
     ).apply();
 }
 var z = s();
 fe();
 function pe(e) {
-  let [t, n] = D(e, `-`);
+  let [t, n] = S(e, `-`);
   return t === `left` || t === `right` ? [void 0, t] : [t, n];
 }
 function B(e) {
@@ -83,7 +85,7 @@ function B(e) {
     s = (0, R.useRef)(!1),
     c = (0, R.useRef)(!1),
     l = (0, R.useRef)(null),
-    [u, f] = (0, R.useState)(!1),
+    [d, f] = (0, R.useState)(!1),
     [p, m] = (0, R.useMemo)(() => pe(t), [t]),
     h = (0, R.useCallback)(() => {
       if (!l.current || !o.current) return;
@@ -150,11 +152,11 @@ function B(e) {
               )));
     }, [m, n, r, p]),
     g = (0, R.useMemo)(() => {
-      if (l.current) return d(l.current);
+      if (l.current) return u(l.current);
     }, [l.current]);
   (0, R.useEffect)(
     () =>
-      u
+      d
         ? (o.current?.matches(`:popover-open`) || o.current?.showPopover(),
           h(),
           g?.addEventListener(`scroll`, h),
@@ -168,7 +170,7 @@ function B(e) {
             o.current?.matches(`:popover-open`) &&
             o.current.hidePopover(),
           () => {}),
-    [u, h, g],
+    [d, h, g],
   );
   let _ = (0, R.useCallback)(() => {
       (h(), f(!0), (c.current = !0));
@@ -205,9 +207,9 @@ function B(e) {
     }, [S, v]),
     T = (0, R.useCallback)(
       (e) => {
-        e.key === `Enter` && (e.preventDefault(), u ? v() : _());
+        e.key === `Enter` && (e.preventDefault(), d ? v() : _());
       },
-      [v, _, u],
+      [v, _, d],
     ),
     E = (0, R.useCallback)(
       (e) => {
@@ -233,26 +235,26 @@ function B(e) {
     ),
     k = (0, R.useCallback)(
       (e) => {
-        o.current?.contains(e.target) && (u && i ? w() : s.current && _());
+        o.current?.contains(e.target) && (d && i ? w() : s.current && _());
       },
-      [w, i, u, _],
+      [w, i, d, _],
     ),
     A = (0, R.useCallback)(
       (e) => {
         o.current?.contains(e.target) &&
-          (e.key === `Enter` && u && i ? w() : _(),
-          e.key === `Escape` && u && (w(), e.stopPropagation()));
+          (e.key === `Enter` && d && i ? w() : _(),
+          e.key === `Escape` && d && (w(), e.stopPropagation()));
       },
-      [w, i, u, _],
+      [w, i, d, _],
     ),
     j;
-  a === 0 && !u
+  a === 0 && !d
     ? (j = (e) => {
         (e.preventDefault(), _());
       })
-    : a === 1 && (j = u ? v : _);
+    : a === 1 && (j = d ? v : _);
   let M = {
-      "aria-expanded": u,
+      "aria-expanded": d,
       role: `button`,
       onMouseEnter: a === 0 ? _ : void 0,
       onMouseLeave: a === 0 ? v : void 0,
@@ -279,7 +281,7 @@ function B(e) {
       v,
       w,
     ]),
-    { isShowingMenu: u, triggerProps: M, menuProps: N, closeMenu: w }
+    { isShowingMenu: d, triggerProps: M, menuProps: N, closeMenu: w }
   );
 }
 function V(e, t) {
@@ -297,18 +299,18 @@ function H(e) {
       menuTarget: o,
       className: s,
       children: c,
-      renderWhenClosed: u = !0,
-      ...d
+      renderWhenClosed: l = !0,
+      ...u
     } = e,
-    { isShowingMenu: f, triggerProps: p, menuProps: m, closeMenu: h } = B(e),
-    v = R.useRef(null),
-    y = l(v, o.props.navRef),
-    b = R.useRef(null);
+    { isShowingMenu: f, triggerProps: p, menuProps: m, closeMenu: g } = B(e),
+    _ = R.useRef(null),
+    v = d(_, o.props.navRef),
+    y = R.useRef(null);
   return (
     R.useEffect(() => {
       f
-        ? b.current?.TakeFocus()
-        : b.current?.BFocusWithin() && v.current?.TakeFocus();
+        ? y.current?.TakeFocus()
+        : y.current?.BFocusWithin() && _.current?.TakeFocus();
     }, [f]),
     (0, z.jsxs)(z.Fragment, {
       children: [
@@ -316,17 +318,17 @@ function H(e) {
           ...p,
           onMouseEnter: V(o.props.onMouseEnter, p.onMouseEnter),
           onMouseLeave: V(o.props.onMouseLeave, p.onMouseLeave),
-          navRef: y,
+          navRef: v,
         }),
-        (0, z.jsx)(g, {
-          ...d,
+        (0, z.jsx)(O, {
+          ...u,
           ...m,
           className: (0, le.default)(m.className, s),
-          navRef: b,
-          onCancel: h,
-          onFocusWithin: (e) => !e && h(),
+          navRef: y,
+          onCancel: g,
+          onFocusWithin: (e) => !e && g(),
           childFocusDisabled: !f,
-          children: (0, z.jsx)(_, { children: (u || f) && c }),
+          children: (0, z.jsx)(h, { children: (l || f) && c }),
         }),
       ],
     })
@@ -336,7 +338,7 @@ var U = (function (e) {
   return ((e.k_FreeToPlay = `freetoplay`), (e.k_Free = `free`), e);
 })({});
 function me(e, t) {
-  return O({
+  return C({
     mutationKey: [`settofree`, t],
     mutationFn: async (i) => {
       let { displayOption: a, fnOnStoreSaveSucceed: o } = i;
@@ -385,10 +387,10 @@ function me(e, t) {
 function he(e) {
   let { strButtonOverride: t, appids: n, nPackageID: r, onClick: i } = e,
     a = W(),
-    [o, s, l] = c();
+    [o, s, c] = l();
   return (0, z.jsxs)(z.Fragment, {
     children: [
-      (0, z.jsx)(x, {
+      (0, z.jsx)(v, {
         toolTipContent: a
           ? L.Localize(`#FreeOnDemand_Button_ttip`)
           : L.Localize(`#FreeOnDemand_Button_disabled_ttip`),
@@ -404,8 +406,8 @@ function he(e) {
         active: o,
         children:
           a && n && n.length == 1
-            ? (0, z.jsx)(ge, { closeModal: l, nPackageID: r, nAppID: n[0] })
-            : (0, z.jsx)(_e, { closeModal: l }),
+            ? (0, z.jsx)(ge, { closeModal: c, nPackageID: r, nAppID: n[0] })
+            : (0, z.jsx)(_e, { closeModal: c }),
       }),
     ],
   });
@@ -426,7 +428,7 @@ function ge(e) {
             t());
         },
       })
-    : (0, z.jsxs)(S, {
+    : (0, z.jsxs)(y, {
         strTitle: L.Localize(`#FreeOnDemand_Title`),
         strDescription: L.Localize(`#FreeOnDemand_Desc`),
         strOKButtonText: L.Localize(`#FreeOnDemand_Button_Confirm`),
@@ -448,7 +450,7 @@ function ge(e) {
               c.fnSetStrError(
                 e instanceof Error
                   ? e.message
-                  : m.Localize(`#Error_ErrorCommunicatingWithNetwork`),
+                  : E.Localize(`#Error_ErrorCommunicatingWithNetwork`),
               ));
           }
         },
@@ -483,7 +485,7 @@ function ge(e) {
 function _e(e) {
   let { closeModal: t } = e,
     n = `${o.SUPPORT_BASE_URL}wizard/HelpWithPublishing?issueid=915`;
-  return (0, z.jsxs)(T, {
+  return (0, z.jsxs)(b, {
     strTitle: L.Localize(`#FreeOnDemand_Title`),
     strDescription: L.Localize(`#FreeOnDemand_Desc_NotPermitted`),
     closeModal: t,
@@ -511,7 +513,7 @@ var ve = `_3K6UndZwcp4-`,
   Se = `X6JiGhh9z-Y-`,
   Ce = `ffBlm-5By18-`;
 function we(e) {
-  let t = (0, z.jsx)(`button`, { className: ve, children: (0, z.jsx)(h, {}) });
+  let t = (0, z.jsx)(`button`, { className: ve, children: (0, z.jsx)(x, {}) });
   return (0, z.jsx)(K, { menuTarget: t, ...e });
 }
 function Te(e) {
@@ -519,13 +521,13 @@ function Te(e) {
     r = (0, z.jsxs)(M, {
       onClick: () => {},
       children: [
-        (0, z.jsx)(x, {
+        (0, z.jsx)(v, {
           toolTipContent: n,
           children: (0, z.jsx)(`span`, { children: t }),
         }),
         (0, z.jsx)(`div`, {
           className: a(G, `DialogDropDown_Arrow`),
-          children: (0, z.jsx)(h, {}),
+          children: (0, z.jsx)(x, {}),
         }),
       ],
     });
@@ -637,39 +639,39 @@ function Be(e) {
         className: q,
         children: [
           !!i &&
-            (0, z.jsxs)(y, {
+            (0, z.jsxs)(_, {
               className: `QJXb3tYHa2s-`,
               direction: `left`,
-              toolTipContent: b(`#PricingDashboard_CurrentPriceOnStore_ttip`),
+              toolTipContent: w(`#PricingDashboard_CurrentPriceOnStore_ttip`),
               children: [
                 (0, z.jsx)(`div`, {
                   className: `dIR-rFd35NQ-`,
-                  children: b(`#PricingDashboard_CurrentPriceOnStore`),
+                  children: w(`#PricingDashboard_CurrentPriceOnStore`),
                 }),
                 (0, z.jsx)(`div`, {
                   className: `COSWR-duOjY-`,
                   children: I(i, n).join(``),
                 }),
-                (0, z.jsx)(y, {
+                (0, z.jsx)(_, {
                   className: a(`-SR0r-VcbgY-`, i == r && `_0TfgESjlOKw-`),
                   onClick: () => c(i),
                   bDisabled: i == r,
-                  toolTipContent: b(`#PricingDashboard_UseThisOldPrice_ttip`),
-                  children: b(`#PricingDashboard_UseThisPrice_Button`),
+                  toolTipContent: w(`#PricingDashboard_UseThisOldPrice_ttip`),
+                  children: w(`#PricingDashboard_UseThisPrice_Button`),
                 }),
               ],
             }),
           u &&
-            (0, z.jsxs)(y, {
+            (0, z.jsxs)(_, {
               className: `QJXb3tYHa2s-`,
               direction: `left`,
               toolTipContent: h
-                ? b(`#PricingDashboard_ApprovedPrice_ttip`)
-                : b(`#PricingDashboard_ProposedPrice_ttip`, m, f),
+                ? w(`#PricingDashboard_ApprovedPrice_ttip`)
+                : w(`#PricingDashboard_ProposedPrice_ttip`, m, f),
               children: [
                 (0, z.jsx)(`div`, {
                   className: `dIR-rFd35NQ-`,
-                  children: b(
+                  children: w(
                     h
                       ? `#PricingDashboard_ApprovedPrice`
                       : `#PricingDashboard_ProposedPrice`,
@@ -679,17 +681,17 @@ function Be(e) {
                   className: `COSWR-duOjY-`,
                   children: I(o, n).join(``),
                 }),
-                (0, z.jsx)(y, {
+                (0, z.jsx)(_, {
                   className: a(`-SR0r-VcbgY-`, o == r && `_0TfgESjlOKw-`),
                   onClick: () => c(o),
                   bDisabled: o == r,
-                  toolTipContent: b(`#PricingDashboard_UseThisNewPrice_ttip`),
-                  children: b(`#PricingDashboard_UseThisPrice_Button`),
+                  toolTipContent: w(`#PricingDashboard_UseThisNewPrice_ttip`),
+                  children: w(`#PricingDashboard_UseThisPrice_Button`),
                 }),
               ],
             }),
           !!s &&
-            (0, z.jsxs)(y, {
+            (0, z.jsxs)(_, {
               className: `QJXb3tYHa2s-`,
               direction: `left`,
               toolTipContent: L.Localize(
@@ -707,12 +709,12 @@ function Be(e) {
                   className: `COSWR-duOjY-`,
                   children: I(s, n).join(``),
                 }),
-                (0, z.jsx)(y, {
+                (0, z.jsx)(_, {
                   className: a(`-SR0r-VcbgY-`, s == r && `_0TfgESjlOKw-`),
                   onClick: () => c(s),
                   bDisabled: s == r,
-                  toolTipContent: b(`#PricingDashboard_UseThisNewPrice_ttip`),
-                  children: b(`#PricingDashboard_UseThisPrice_Button`),
+                  toolTipContent: w(`#PricingDashboard_UseThisNewPrice_ttip`),
+                  children: w(`#PricingDashboard_UseThisPrice_Button`),
                 }),
               ],
             }),
@@ -731,7 +733,7 @@ function Ve(e) {
     } = P(r, i),
     [l, u, d] = I(a, i),
     f = re(i),
-    m = R.useRef(void 0),
+    p = R.useRef(void 0),
     h = (e) => {
       let t = e.target.value.replace(/[^0-9]/g, ``),
         n = Number(t || 0);
@@ -744,7 +746,7 @@ function Ve(e) {
     _ = i == `USD`,
     v = s ?? o;
   return (0, z.jsxs)(`div`, {
-    ref: m,
+    ref: p,
     onKeyDown: ie,
     className: g,
     children: [
@@ -753,7 +755,7 @@ function Ve(e) {
       (0, z.jsx)(H, {
         menuTarget: (0, z.jsx)(`div`, {
           className: je,
-          children: (0, z.jsx)(p, {
+          children: (0, z.jsx)(m, {
             value: u,
             className: Me,
             onChange: h,
@@ -795,12 +797,12 @@ function X(e) {
   let { packageID: t, strPriceKey: n } = e,
     { strPriceWarning: r, bBadPrice: i, bShowWarningIcon: a } = Z(t, n);
   return a
-    ? (0, z.jsx)(y, {
+    ? (0, z.jsx)(_, {
         className: Fe,
         strTooltipClassname: J,
         toolTipContent: r,
         direction: `top`,
-        children: (0, z.jsx)(C, { color: i ? `rgb(194, 45, 0)` : `#e5af37` }),
+        children: (0, z.jsx)(p, { color: i ? `rgb(194, 45, 0)` : `#e5af37` }),
       })
     : null;
 }
@@ -827,57 +829,57 @@ function Z(e, t) {
     v = !!l && n == l && !!c,
     y = !1;
   m
-    ? (y = b(`#PricingDashboard_PriceIncreaseDisallowed`))
+    ? (y = w(`#PricingDashboard_PriceIncreaseDisallowed`))
     : p && !f
-      ? (y = b(`#PricingDashboard_PriceTooLow_Grandfathered`))
+      ? (y = w(`#PricingDashboard_PriceTooLow_Grandfathered`))
       : p
-        ? (y = b(`#PricingDashboard_PriceTooLow`, I(o, t).join(``)))
+        ? (y = w(`#PricingDashboard_PriceTooLow`, I(o, t).join(``)))
         : h
-          ? (y = b(
+          ? (y = w(
               `#PricingDashboard_PriceMuchHigherThanMethod`,
               I(l, t).join(``),
             ))
           : g && _
-            ? (y = b(
+            ? (y = w(
                 `#PricingDashboard_PriceMuchLowerThanMethod_AndLimitDiscount`,
                 I(l, t).join(``),
                 c,
               ))
             : g
-              ? (y = b(
+              ? (y = w(
                   `#PricingDashboard_PriceMuchLowerThanMethod`,
                   I(l, t).join(``),
                 ))
               : _
-                ? (y = b(
+                ? (y = w(
                     `#PricingDashboard_PriceCheapAndLowerThanGuidelines`,
                     c,
                   ))
-                : v && (y = b(`#PricingDashboard_PriceCheap`, c));
-  let x = m || p,
-    S = h || g,
-    C = x || S || _,
-    w = !f && !!i && (!r || i != r),
+                : v && (y = w(`#PricingDashboard_PriceCheap`, c));
+  let b = m || p,
+    x = h || g,
+    S = b || x || _,
+    C = !f && !!i && (!r || i != r),
     T = u?.eState == 4,
     E = a(
       De,
       d && `_2jxaWr3nXmY-`,
       f && `_-58NL0goqOE-`,
-      w && `gWq-S1xg768-`,
+      C && `gWq-S1xg768-`,
       T && `zJrzoJbAzQ4-`,
-      C && `YhX-7qIsx74-`,
-      S && `rVG5SliiqF4-`,
-      x && `Q7bnsMFI6lE-`,
+      S && `YhX-7qIsx74-`,
+      x && `rVG5SliiqF4-`,
+      b && `Q7bnsMFI6lE-`,
     );
   return R.useMemo(
     () => ({
       strPriceWarning: y,
       strClassName: E,
-      bBadPrice: x,
-      bShowSevereWarning: S,
-      bShowWarningIcon: C,
+      bBadPrice: b,
+      bShowSevereWarning: x,
+      bShowWarningIcon: S,
     }),
-    [y, E, x, S, C],
+    [y, E, b, x, S],
   );
 }
 function Q(e) {
@@ -886,11 +888,11 @@ function Q(e) {
     i = null,
     o = null,
     s = null;
-  if (!n) ((r = b(`#PricingDashboard_PriceIsNew_Short`)), (s = a(Pe)));
+  if (!n) ((r = w(`#PricingDashboard_PriceIsNew_Short`)), (s = a(Pe)));
   else {
     let e = Math.ceil((100 * (t - n)) / n),
       c = t > n;
-    ((o = b(
+    ((o = w(
       c
         ? `#PricingDashboard_PriceIncreaseBy`
         : `#PricingDashboard_PriceLowerBy`,
@@ -899,11 +901,11 @@ function Q(e) {
       (s = a(Ne, c && `JsrDuEwdS04-`)),
       (i = (0, z.jsx)(`div`, {
         className: Ie,
-        children: (0, z.jsx)(w, { angle: c ? 0 : 180 }),
+        children: (0, z.jsx)(g, { angle: c ? 0 : 180 }),
       })),
       (r = e + `%`));
   }
-  return (0, z.jsxs)(y, {
+  return (0, z.jsxs)(_, {
     className: s,
     strTooltipClassname: J,
     toolTipContent: o,
@@ -912,7 +914,7 @@ function Q(e) {
   });
 }
 function $(e) {
-  return new Date(e * 1e3).toLocaleString(E.GetPreferredLocales(), {
+  return new Date(e * 1e3).toLocaleString(T.GetPreferredLocales(), {
     weekday: `long`,
     month: `long`,
     day: `numeric`,

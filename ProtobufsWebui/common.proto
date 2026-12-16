@@ -692,6 +692,7 @@ message CMsgClientLogon {
 	optional uint32 qos_level = 21;
 	optional fixed64 client_supplied_steam_id = 22;
 	optional .CMsgIPAddress public_ip = 23;
+	optional uint32 cm_connection_type = 24;
 	optional bytes machine_id = 30;
 	optional uint32 launcher_type = 31 [default = 0];
 	optional uint32 ui_mode = 32 [default = 0];

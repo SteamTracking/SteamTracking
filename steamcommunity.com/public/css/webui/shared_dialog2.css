@@ -97,7 +97,9 @@
 .BVUyBAN4vUI- > path:nth-child(8) {
   animation-delay: -0.4s;
 }
-.mOyzY60JBs0- > * {
+.mOyzY60JBs0- > :where(._080tIGIe5-E-),
+.mOyzY60JBs0- > :where(.xSaLLjd7tEk-),
+.mOyzY60JBs0- > :where(.F2-BEYiUOq0-) {
   animation-duration: 1s;
   animation-timing-function: linear;
   animation-iteration-count: infinite;
@@ -1070,7 +1072,7 @@ dialog.djO4HBSaVEk-::backdrop {
   justify-content: center;
   align-items: center;
 }
-.S-ML1xJ2g6g-._7vVqomqu9DQ- > :first-child {
+.S-ML1xJ2g6g-._7vVqomqu9DQ- > :where(._6zj1EJeADnw-):first-child {
   border-radius: 0;
   border-top: 2px solid #282c2f;
   border-bottom: 2px solid #282c2f;
@@ -1079,7 +1081,7 @@ dialog.djO4HBSaVEk-::backdrop {
   border-start-start-radius: 20px;
   border-end-start-radius: 20px;
 }
-.S-ML1xJ2g6g-._7vVqomqu9DQ- > :last-child,
+.S-ML1xJ2g6g-._7vVqomqu9DQ- > :where(._6zj1EJeADnw-):last-child,
 .S-ML1xJ2g6g-._7vVqomqu9DQ- > :last-child.mHUNUyJB78w-,
 .S-ML1xJ2g6g-._7vVqomqu9DQ- > :last-child.mHUNUyJB78w-:hover {
   border-radius: 0;

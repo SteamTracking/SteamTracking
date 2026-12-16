@@ -3,8 +3,8 @@
 
 import { At as e, Q as t, vt as n } from "./chunk~de7f2df91c.js";
 import { C as r, E as i } from "./chunk~54f70c90c1.js";
-import { a, r as o } from "./chunk~44f252525d.js";
-import { i as s, n as c, r as l, t as u } from "./chunk~9fc22a4638.js";
+import { i as a, n as o, r as s, t as c } from "./chunk~9fc22a4638.js";
+import { a as l, r as u } from "./chunk~44f252525d.js";
 import { t as d } from "./chunk~eefd71512b.js";
 import { p as f } from "./chunk~fd80c4b5eb.js";
 import { n as p, t as m } from "./chunk~59af5622dd.js";
@@ -62,7 +62,7 @@ function y(e) {
   return (0, _.jsxs)(`div`, {
     children: [
       (0, _.jsx)(`div`, { children: t.pageid }),
-      (0, _.jsx)(c, {
+      (0, _.jsx)(o, {
         to: x.SaleMigrationPageDebug(t.pageid),
         children: `Debug Data`,
       }),
@@ -76,7 +76,7 @@ function b(e) {
   return r
     ? (0, _.jsxs)(`div`, {
         children: [
-          (0, _.jsx)(c, {
+          (0, _.jsx)(o, {
             to: x.SaleMigrationTool(),
             children: `< Return to Migration Toolset`,
           }),
@@ -109,24 +109,24 @@ var x = {
   SaleMigrationPageDebug: (e) => `/migration/debug/${e}/`,
 };
 function S(e) {
-  return (0, _.jsx)(u, {
-    basename: l() + `sales/`,
-    children: (0, _.jsxs)(a, {
+  return (0, _.jsx)(c, {
+    basename: s() + `sales/`,
+    children: (0, _.jsxs)(l, {
       children: [
-        (0, _.jsx)(o, {
+        (0, _.jsx)(u, {
           exact: !0,
-          path: s.DiagData(),
+          path: a.DiagData(),
           render: (e) =>
             (0, _.jsx)(m, { ...e, strConfigID: `application_config` }),
         }),
-        (0, _.jsx)(o, { exact: !0, path: x.SaleDashboardView(), component: r }),
-        (0, _.jsx)(o, { exact: !0, path: x.SaleMigrationTool(), component: v }),
-        (0, _.jsx)(o, {
+        (0, _.jsx)(u, { exact: !0, path: x.SaleDashboardView(), component: r }),
+        (0, _.jsx)(u, { exact: !0, path: x.SaleMigrationTool(), component: v }),
+        (0, _.jsx)(u, {
           exact: !0,
           path: x.SaleMigrationPageDebug(`:pageid`),
           render: (e) => (0, _.jsx)(b, { pageid: e.match.params.pageid }),
         }),
-        (0, _.jsx)(o, { component: h }),
+        (0, _.jsx)(u, { component: h }),
       ],
     }),
   });

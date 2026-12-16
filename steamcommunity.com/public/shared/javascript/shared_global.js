@@ -111,6 +111,43 @@ Steam = {
 	}
 };
 
+// Use this instead of SteamClient.BrowserView.RegisterForMessageFromParent, which keeps only one callback per page.
+// Listeners share the Set on window.g_BrowserViewMessageListeners with web_src/shared/js/browserviewmessages.ts;
+// whoever finds it missing creates it and registers the page's one callback, which calls everything in it.
+function RegisterForMessageFromParent( fnListener )
+{
+	if ( !window.SteamClient || !window.SteamClient.BrowserView || !window.SteamClient.BrowserView.RegisterForMessageFromParent )
+		return { unregister: function() {} };
+
+	var setListeners = window.g_BrowserViewMessageListeners;
+	if ( !setListeners )
+	{
+		setListeners = new Set();
+		window.SteamClient.BrowserView.RegisterForMessageFromParent( function( strMessage, strArguments )
+		{
+			setListeners.forEach( function( fnEach )
+			{
+				// One listener throwing must not stop the rest.
+				try
+				{
+					fnEach( strMessage, strArguments );
+				}
+				catch ( e )
+				{
+					console.error( e );
+				}
+			} );
+		} );
+		window.g_BrowserViewMessageListeners = setListeners;
+	}
+
+	// A fresh function per call, so adding the same listener twice gives two independent registrations.
+	var fnEntry = function( strMessage, strArguments ) { fnListener( strMessage, strArguments ); };
+	setListeners.add( fnEntry );
+
+	return { unregister: function() { setListeners.delete( fnEntry ); } };
+}
+
 function OpenFriendChat( steamid, accountid )
 {
 	if ( Steam.BIsUserInClientOrOverlay() )

@@ -1,6 +1,22 @@
 import { _ } from "./chunk~f025431ab0.js";
 import { _, _, _, _ } from "./chunk~01cfc309bf.js";
-import { _, _, _, _, _, _, _ } from "./main.js";
+import { _, _, _, _, _, _, _, _, _ } from "./main.js";
+var _ = `WKhffzvaq2A-`;
+function _() {
+  return _;
+}
+var _ = _(_(), 1),
+  _ = _(),
+  _ = (_) =>
+    (0, _.jsx)(_, {
+      icon: !0,
+      ..._,
+    }),
+  _ = (_) =>
+    (0, _.jsx)(_, {
+      icon: !0,
+      ..._,
+    });
 function _(_) {
   let { appid: _, profileUrl: _, dlc: _ } = _,
     _ = _
@@ -11,8 +27,7 @@ function _(_) {
 function _(_) {
   return _(_);
 }
-var _ = _(_(), 1),
-  _ = `CK7wluN09Eo-`,
+var _ = `CK7wluN09Eo-`,
   _ = `dc7pWlMQLmU-`,
   _ = `gKxbRyrbiIU-`,
   _ = {};
@@ -363,8 +378,7 @@ async function _(_, _, _) {
     );
   return _(_, _, _.Body(), _.Body()?.schema_hash() ?? 0);
 }
-var _ = _(),
-  _ = (0, _.createContext)({});
+var _ = (0, _.createContext)({});
 function _() {
   return (0, _.useContext)(_);
 }

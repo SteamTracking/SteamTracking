@@ -4,15 +4,15 @@
 import { o as e, r as t } from "./chunk~f025431ab0.js";
 import { It as n, M as r, dt as i } from "./chunk~01cfc309bf.js";
 import {
-  Aa as a,
-  Da as o,
-  Ma as s,
-  Oa as c,
-  Pa as l,
-  _a as u,
-  ex as d,
-  ha as f,
-  ka as p,
+  Ga as a,
+  Ka as o,
+  Oa as s,
+  Ua as c,
+  Ya as l,
+  Za as u,
+  ja as d,
+  qa as f,
+  yx as p,
 } from "./main.js";
 var m = e(n(), 1),
   h = t({
@@ -60,12 +60,12 @@ function j(e) {
   let { level: t = `auto`, className: n, color: r } = e,
     i = N(t, k());
   return (0, D.jsx)(i, {
-    ...s({ ...e, className: (0, A.default)(c(), g, n) }, M),
+    ...l({ ...e, className: (0, A.default)(a(), g, n) }, M),
   });
 }
 var M = [
-  ...u,
-  ...a,
+  ...d,
+  ...f,
   { prop: `size`, responsive: !0, className: (e) => h[`HeadingSize-${e}`] },
 ];
 function N(e, t) {
@@ -95,21 +95,21 @@ var P = `DpD67dmxucQ-`,
   q = `Ptd-YqbMTf8-`;
 function J(e) {
   let { as: t = `div`, ref: n, focusable: r, navProps: i, ...a } = e,
-    o = d(),
-    c = s({ ...a, className: (0, A.default)(P, e.className) }, Y),
-    u = r ?? i?.focusable ?? !!a.onClick,
-    f = (0, D.jsx)(t, { ref: n, ...c });
+    o = p(),
+    s = l({ ...a, className: (0, A.default)(P, e.className) }, Y),
+    c = r ?? i?.focusable ?? !!a.onClick,
+    d = (0, D.jsx)(t, { ref: n, ...s });
   return o
-    ? (0, D.jsx)(l, {
+    ? (0, D.jsx)(u, {
         "flow-children": `grid`,
         ...(i || {}),
-        focusable: u,
-        children: f,
+        focusable: c,
+        children: d,
       })
-    : f;
+    : d;
 }
 var Y = [
-  ...p,
+  ...o,
   {
     prop: `display`,
     responsive: !0,
@@ -194,10 +194,10 @@ function X(e) {
       bTooltipMode: i,
       popoverProps: a,
     } = e,
-    [s, c] = (0, m.useState)(!1);
-  return (0, D.jsxs)(f.Root, {
-    open: s,
-    onOpenChange: c,
+    [o, l] = (0, m.useState)(!1);
+  return (0, D.jsxs)(s.Root, {
+    open: o,
+    onOpenChange: l,
     interactions: {
       hover: (e) => {
         let t = { ...e, delay: { open: r, close: 0 } };
@@ -207,8 +207,8 @@ function X(e) {
     presentation: `anchor`,
     ...a,
     children: [
-      (0, D.jsx)(f.Anchor, { children: t }),
-      (0, D.jsx)(f.Positioner, { children: (0, D.jsx)(o, { children: n }) }),
+      (0, D.jsx)(s.Anchor, { children: t }),
+      (0, D.jsx)(s.Positioner, { children: (0, D.jsx)(c, { children: n }) }),
     ],
   });
 }

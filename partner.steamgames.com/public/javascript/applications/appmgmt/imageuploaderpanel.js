@@ -11,24 +11,23 @@ import {
   vt as o,
   wt as s,
 } from "./chunk~de7f2df91c.js";
-import { Ft as c, M as l, X as u, ct as d } from "./chunk~25a6634263.js";
+import { Dt as c, H as l, et as u, w as d } from "./chunk~25a6634263.js";
 import {
-  $i as f,
-  Bn as p,
-  Ft as m,
-  Gt as h,
-  Ha as g,
-  aa as ee,
-  da as _,
-  gn as te,
-  h as v,
-  l as y,
+  An as f,
+  Ft as p,
+  Gt as m,
+  Ri as ee,
+  gn as h,
+  h as g,
+  l as te,
   m as ne,
   on as re,
-  q as ie,
-  u as b,
+  q as _,
+  u as v,
 } from "./chunk~1fa4b8f2ff.js";
-import { C as ae, w as x } from "./chunk~44f252525d.js";
+import { t as y } from "./chunk~c0bc1e08f9.js";
+import { C as b, _ as ie, et as x } from "./chunk~31ad425656.js";
+import { C as ae } from "./chunk~44f252525d.js";
 import { n as S } from "./chunk~16aefcf65f.js";
 import "./chunk~8681f5c764.js";
 import { t as C } from "./chunk~c55709d290.js";
@@ -73,7 +72,7 @@ function D(e, t) {
           ? (s = t.constructor(o !== `false`))
           : t != null && t != null && (s = t.constructor(o))
         : (s = o)),
-    l(O.Get().GetLocalStoreChangeCallback(e), r),
+    d(O.Get().GetLocalStoreChangeCallback(e), r),
     [s, a]
   );
 }
@@ -331,7 +330,7 @@ function We(e) {
       (0, z.jsx)(Je, { hsva: c, fnSetColor: d }),
       (0, z.jsx)(U, {
         className: De,
-        strLabel: g.Localize(`#ColorPicker_Hue`),
+        strLabel: x.Localize(`#ColorPicker_Hue`),
         nMax: 360,
         nValue: Math.round(c.h),
         strValueText: `${Math.round(c.h)}°`,
@@ -340,7 +339,7 @@ function We(e) {
       !a &&
         (0, z.jsx)(U, {
           className: `xV4lUfTUFc4-`,
-          strLabel: g.Localize(`#ColorPicker_Opacity`),
+          strLabel: x.Localize(`#ColorPicker_Opacity`),
           nMax: 100,
           nValue: Math.round(c.a * 100),
           strValueText: `${Math.round(c.a * 100)}%`,
@@ -408,7 +407,7 @@ function Je(e) {
     className: we,
     role: `slider`,
     tabIndex: 0,
-    "aria-label": g.Localize(`#ColorPicker_SaturationBrightness`),
+    "aria-label": x.Localize(`#ColorPicker_SaturationBrightness`),
     "aria-valuemin": 0,
     "aria-valuemax": 100,
     "aria-valuenow": Math.round(t.v * 100),
@@ -486,7 +485,7 @@ function Ye(e) {
             type: `text`,
             spellCheck: !1,
             autoComplete: `off`,
-            "aria-label": g.Localize(`#ColorPicker_ColorValue`),
+            "aria-label": x.Localize(`#ColorPicker_ColorValue`),
             "aria-invalid": f,
             value: l ?? d,
             onChange: (e) => p(e.currentTarget.value),
@@ -501,7 +500,7 @@ function Ye(e) {
       f &&
         (0, z.jsx)(`div`, {
           className: `tHsVe8Ptn-s-`,
-          children: g.Localize(`#ColorPicker_InvalidColor`),
+          children: x.Localize(`#ColorPicker_InvalidColor`),
         }),
       (0, z.jsx)(`div`, {
         className: Ne,
@@ -535,21 +534,21 @@ function Xe(e) {
       let e = V((await new window.EyeDropper().open()).sRGBHex, t.h, n);
       e && r({ ...e, a: t.a });
     } catch (e) {
-      console.warn(g.Localize(`#Sale_EyeDropperFailed`), e);
+      console.warn(x.Localize(`#Sale_EyeDropperFailed`), e);
     } finally {
       e.classList.remove(B);
     }
   };
   if (!i) return null;
-  let s = g.Localize(`#Sale_BackgroundColorPicker`);
-  return (0, z.jsx)(te, {
+  let s = x.Localize(`#Sale_BackgroundColorPicker`);
+  return (0, z.jsx)(h, {
     toolTipContent: s,
     children: (0, z.jsx)(`button`, {
       type: `button`,
       className: Me,
       "aria-label": s,
       onClick: o,
-      children: (0, z.jsx)(ie, {}),
+      children: (0, z.jsx)(_, {}),
     }),
   });
 }
@@ -558,7 +557,7 @@ function Ze(e) {
   return (0, z.jsx)(`div`, {
     className: Fe,
     role: `group`,
-    "aria-label": g.Localize(`#ColorPicker_Palette`),
+    "aria-label": x.Localize(`#ColorPicker_Palette`),
     children: ze.map((e) => {
       let a = n && e === t;
       return (0, z.jsx)(
@@ -650,7 +649,7 @@ function $e(e) {
       children: (0, z.jsx)(We, {
         color: t,
         disableAlpha: a,
-        strTitle: o ?? g.Localize(`#Button_Color`),
+        strTitle: o ?? x.Localize(`#Button_Color`),
         onChange: p,
         onSubmit: m,
         children: (0, z.jsxs)(`div`, {
@@ -660,13 +659,13 @@ function $e(e) {
               type: `button`,
               className: r(R, Re),
               onClick: m,
-              children: g.Localize(`#Button_Save`),
+              children: x.Localize(`#Button_Save`),
             }),
             (0, z.jsx)(`button`, {
               type: `button`,
               className: R,
               onClick: i,
-              children: g.Localize(`#Button_Cancel`),
+              children: x.Localize(`#Button_Cancel`),
             }),
           ],
         }),
@@ -690,7 +689,7 @@ function G(e, t, n) {
         o || ((o = !0), a?.Hide(), t.onClose?.());
       },
     });
-  a = (e instanceof HTMLElement, p(s, e, { bDisablePopTop: !0 }));
+  a = (e instanceof HTMLElement, f(s, e, { bDisablePopTop: !0 }));
 }
 function et() {
   let e = (0, T.useContext)(W);
@@ -734,7 +733,7 @@ function q(e) {
           n(!0);
       }, []),
       onDragLeave: T.useCallback((e) => {
-        u(e) && n(!1);
+        l(e) && n(!1);
       }, []),
       onDragEnd: T.useCallback(() => n(!1), []),
       onDragOver: t ? J : void 0,
@@ -776,7 +775,7 @@ function Y(e) {
     className: r(s ? rt : nt, `DragAndDropContainer`),
     children: [
       n?.(),
-      (0, z.jsx)(`div`, { children: a || _(`#ImagePicker_DragAndDrop`) }),
+      (0, z.jsx)(`div`, { children: a || b(`#ImagePicker_DragAndDrop`) }),
       (0, z.jsxs)(`div`, {
         className: it,
         children: [
@@ -785,11 +784,11 @@ function Y(e) {
             onClick: l,
             children: [
               (0, z.jsxs)(`span`, {
-                children: [_(`#ImagePicker_OrBrowse`), ` `],
+                children: [b(`#ImagePicker_OrBrowse`), ` `],
               }),
               (0, z.jsx)(`span`, {
                 className: at,
-                children: _(`#selectimage_select_file`),
+                children: b(`#selectimage_select_file`),
               }),
             ],
           }),
@@ -817,7 +816,7 @@ function dt(e) {
       elAdditonalButtons: a,
       rgRealmList: o,
     } = e,
-    [s, c] = x(() => [t.GetUploadImages(), se.Get().GetCurEditLanguage()]),
+    [s, c] = y(() => [t.GetUploadImages(), se.Get().GetCurEditLanguage()]),
     l = T.useCallback(
       async (e) => {
         let n = Array.from(e),
@@ -835,9 +834,9 @@ function dt(e) {
                     ` file=` +
                     i.name,
                 ),
-                v(
-                  (0, z.jsx)(b, {
-                    strDescription: _(`#ImagePicker_Error`, i.name),
+                g(
+                  (0, z.jsx)(v, {
+                    strDescription: b(`#ImagePicker_Error`, i.name),
                   }),
                   window,
                 )));
@@ -847,9 +846,9 @@ function dt(e) {
               `ImageUploaderPanel.OnDropFiles: ` + t.strErrorMsg,
               t,
             ),
-              v(
-                (0, z.jsx)(b, {
-                  strDescription: _(`#EventError_Code`, t.strErrorMsg ?? ``),
+              g(
+                (0, z.jsx)(v, {
+                  strDescription: b(`#EventError_Code`, t.strErrorMsg ?? ``),
                 }),
                 window,
               ));
@@ -867,7 +866,7 @@ function dt(e) {
       [a],
     );
   return (
-    x(() => s.map((e) => ({ a: e.GetCurrentImageOption(), b: e.language }))),
+    y(() => s.map((e) => ({ a: e.GetCurrentImageOption(), b: e.language }))),
     (0, z.jsxs)(Y, {
       onDropFiles: l,
       elAdditonalButtons: u,
@@ -903,7 +902,7 @@ function dt(e) {
 }
 function ft(e) {
   let { imageUploader: t, fnOnUploadImageRequested: n } = e,
-    [r] = x(() => [t.GetUploadImages()]),
+    [r] = y(() => [t.GetUploadImages()]),
     i = r.some((e) => e.status == `pending`),
     a = r.some(
       (e) =>
@@ -916,18 +915,18 @@ function ft(e) {
     className: ct,
     children: [
       !!r.length &&
-        (0, z.jsx)(h, {
+        (0, z.jsx)(m, {
           style: { margin: `8px` },
           onClick: n,
           disabled: !i,
-          children: _(`#ImageUpload_Upload`),
+          children: b(`#ImageUpload_Upload`),
         }),
       !!r.length &&
-        (0, z.jsx)(h, {
+        (0, z.jsx)(m, {
           style: { margin: `8px` },
           onClick: t.ClearImages,
           disabled: a,
-          children: _(`#ImageUpload_Clear`),
+          children: b(`#ImageUpload_Clear`),
         }),
     ],
   });
@@ -944,7 +943,7 @@ function mt(e) {
             forceResolution: e.forceResolution,
             fileType: e.forceFileType || 3,
           });
-        ne(r, n, `CropModal`, { strTitle: _(`#ImageUpload_CropModalTitle`) });
+        ne(r, n, `CropModal`, { strTitle: b(`#ImageUpload_CropModalTitle`) });
       } else
         console.log(
           `ImageUploadEmbeddedDialog trying to crop non image`,
@@ -958,8 +957,8 @@ function mt(e) {
         n;
       (e.bEnforceDimensions && (t += ` - ${e.width}x${e.height}`),
         e.bDeprecated &&
-          ((t += ` ${_(`#ImageUpload_Deprecated`)}`),
-          (n = _(`#ImageUpload_Deprecated_ttip`))));
+          ((t += ` ${b(`#ImageUpload_Deprecated`)}`),
+          (n = b(`#ImageUpload_Deprecated_ttip`))));
       let r;
       return (
         (i.BIsOriginalMinimumDimensions(e) && i.FileTypeMatchesImageTypes(e)) ||
@@ -968,39 +967,39 @@ function mt(e) {
       );
     }).filter((e) => !e.data.bHiddenFromDropdown),
     c = {
-      pending: _(`#ImageUpload_Pending`),
-      waiting: _(`#ImageUpload_Waiting`),
-      uploading: _(`#ImageUpload_Uploading`),
-      processing: _(`#ImageUpload_Processing`),
-      success: _(`#ImageUpload_SuccessCard`),
-      failed: _(`#ImageUpload_Failed`),
+      pending: b(`#ImageUpload_Pending`),
+      waiting: b(`#ImageUpload_Waiting`),
+      uploading: b(`#ImageUpload_Uploading`),
+      processing: b(`#ImageUpload_Processing`),
+      success: b(`#ImageUpload_SuccessCard`),
+      failed: b(`#ImageUpload_Failed`),
     },
     l = i.BSupportsLanguages()
-      ? $(ee.GetLanguageListForRealms(o ?? [t.k_ESteamRealmGlobal]))
+      ? $(ie.GetLanguageListForRealms(o ?? [t.k_ESteamRealmGlobal]))
       : null,
     u = i.IsValidAssetType(e.forceResolution, e.forceFileType),
     d = i.status == `pending`,
-    p = c[i.status];
+    f = c[i.status];
   i.status == `pending` &&
     (u.needsCrop
-      ? (p = _(`#ImageUpload_NeedsCrop`))
-      : u.error && (p = _(`#ImageUpload_Invalid`)));
-  let h,
-    g = i.GetCurrentImageOption();
+      ? (f = b(`#ImageUpload_NeedsCrop`))
+      : u.error && (f = b(`#ImageUpload_Invalid`)));
+  let m,
+    h = i.GetCurrentImageOption();
   return (
-    g && (h = s?.find((e) => e.data.sKey == g.sKey)?.data),
-    (h ||= s?.[0]?.data),
+    h && (m = s?.find((e) => e.data.sKey == h.sKey)?.data),
+    (m ||= s?.[0]?.data),
     (0, z.jsxs)(`div`, {
       className: ut,
       children: [
         (0, z.jsx)(`div`, {
           className: lt,
           onClick: () => a(i),
-          children: (0, z.jsx)(f, {}),
+          children: (0, z.jsx)(ee, {}),
         }),
         (0, z.jsx)(ht, { asset: i }),
         l &&
-          (0, z.jsx)(m, {
+          (0, z.jsx)(p, {
             strDropDownClassName: `ZsXFGEgobIY-`,
             rgOptions: l,
             selectedOption: i.language,
@@ -1009,10 +1008,10 @@ function mt(e) {
           }),
         s &&
           s?.length > 1 &&
-          (0, z.jsx)(m, {
+          (0, z.jsx)(p, {
             label: i.GetImageOptionLabel(),
             rgOptions: s,
-            selectedOption: h,
+            selectedOption: m,
             onChange: (e) => i.SetCurrentImageOption(e.data),
             disabled: !d,
           }),
@@ -1035,7 +1034,7 @@ function mt(e) {
         (0, z.jsxs)(`div`, {
           className: r({ [oe]: !0, [X]: i.status == `failed` }),
           children: [
-            p,
+            f,
             ue(i.status) &&
               (0, z.jsx)(`div`, {
                 className: `RPxGbDpMPvc-`,
@@ -1051,7 +1050,7 @@ function mt(e) {
           u.needsCrop &&
           (0, z.jsx)(re, {
             onClick: () => n(i),
-            children: _(`#ImageUpload_OpenEditor`),
+            children: b(`#ImageUpload_OpenEditor`),
           }),
       ],
     })
@@ -1062,7 +1061,7 @@ function ht(e) {
   return t.BIsVideo()
     ? (0, z.jsxs)(`div`, {
         className: Z,
-        onClick: (e) => v((0, z.jsx)(gt, { asset: t }), d(e)),
+        onClick: (e) => g((0, z.jsx)(gt, { asset: t }), u(e)),
         children: [
           (0, z.jsxs)(`span`, {
             className: Q,
@@ -1089,7 +1088,7 @@ function ht(e) {
 }
 function gt(e) {
   let { asset: t, closeModal: n } = e;
-  return (0, z.jsx)(y, {
+  return (0, z.jsx)(te, {
     bAlertDialog: !0,
     closeModal: n,
     bAllowFullSize: !0,
@@ -1107,7 +1106,7 @@ function $(e) {
     n = [];
   for (let t of e) {
     if (t == 25) continue;
-    let e = _(`#Language_` + i(t));
+    let e = b(`#Language_` + i(t));
     n.push({ label: e, data: t });
   }
   return (

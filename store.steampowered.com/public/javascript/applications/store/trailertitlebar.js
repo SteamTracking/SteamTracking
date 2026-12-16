@@ -13,53 +13,53 @@ import {
   l as c,
 } from "./chunk~01cfc309bf.js";
 import { t as l } from "./chunk~eefd71512b.js";
-import { r as u } from "./chunk~e867464c75.js";
-import { n as d, r as f, t as p } from "./chunk~b980797e15.js";
+import { n as u, r as d, t as f } from "./chunk~b980797e15.js";
 import {
-  AS as m,
-  Bi as h,
-  Bu as g,
-  Co as _,
-  Fc as v,
-  Gl as y,
-  Hc as ee,
-  Hu as b,
-  Ib as x,
-  Il as S,
-  Jl as C,
-  Ju as w,
-  Jx as te,
-  Li as T,
-  Ml as E,
-  Oi as ne,
-  Ri as D,
-  Ru as O,
-  Sn as re,
-  Ul as ie,
-  Uu as ae,
-  Vx as oe,
-  Wb as se,
-  Xl as ce,
-  Xr as le,
-  ai as ue,
-  bb as k,
-  bt as A,
-  eS as j,
-  eu as de,
-  ex as fe,
-  gi as pe,
-  hl as me,
-  hx as he,
-  ii as ge,
-  lS as _e,
-  oS as ve,
-  qb as M,
-  qn as ye,
-  qx as be,
-  rx as xe,
-  tu as N,
-  tx as P,
-  zi as Se,
+  $l as p,
+  Bi as m,
+  Ct as h,
+  Ml as g,
+  OS as _,
+  Oi as v,
+  Pn as y,
+  Px as b,
+  Qc as x,
+  Qi as S,
+  Sx as C,
+  TS as ee,
+  Xi as w,
+  YS as T,
+  Yi as E,
+  Yl as te,
+  Zi as D,
+  _i as ne,
+  _u as re,
+  ad as O,
+  al as k,
+  ar as ie,
+  bx as A,
+  ci as ae,
+  cu as oe,
+  dd as se,
+  du as ce,
+  fS as le,
+  fx as j,
+  gi as ue,
+  lx as de,
+  oS as fe,
+  od as pe,
+  on as me,
+  ou as he,
+  pS as ge,
+  pu as _e,
+  rd as ve,
+  td as ye,
+  tx as be,
+  vu as M,
+  yS as N,
+  yx as xe,
+  zb as P,
+  zo as Se,
 } from "./main.js";
 var F = e(r()),
   I = o();
@@ -177,7 +177,7 @@ var Me = 5,
   B = class {
     m_elVideo = null;
     m_player = null;
-    m_listeners = new se();
+    m_listeners = new de();
     m_persistState = {};
     m_fnOnPlaybackEnd;
     m_fnOnPlayPauseChange;
@@ -189,7 +189,7 @@ var Me = 5,
     m_bUserInputNeeded = !1;
     m_bMuted = !1;
     m_nVolume = 1;
-    m_eFailureReason = d.Invalid;
+    m_eFailureReason = u.Invalid;
     m_maxDimensions = null;
     m_bPlaybackStarted = !1;
     m_bBuffering = !0;
@@ -298,7 +298,7 @@ var Me = 5,
           this.OnCaptionsChange,
         ),
         this.m_listeners.AddEventListener(window, `pagehide`, this.SendStats),
-        (this.m_player = new p(this.m_elVideo)),
+        (this.m_player = new f(this.m_elVideo)),
         this.m_player.SetTimeoutAfterFailedDownload(!1));
       let a =
         this.m_persistState.m_bAudioMuted !== void 0 &&
@@ -360,7 +360,7 @@ var Me = 5,
     }
     OnDownloadFailed(e) {
       (console.log(`video download failed`, e.detail),
-        (this.m_eFailureReason = e.detail || d.PlaybackError));
+        (this.m_eFailureReason = e.detail || u.PlaybackError));
     }
     OnUserInputNeeded() {
       this.m_bUserInputNeeded = !0;
@@ -482,38 +482,38 @@ var Me = 5,
         (this.m_bSentStats = !0));
     }
   };
-(M([s], B.prototype, `m_bPaused`, void 0),
-  M([s], B.prototype, `m_bUserInputNeeded`, void 0),
-  M([s], B.prototype, `m_bMuted`, void 0),
-  M([s], B.prototype, `m_nVolume`, void 0),
-  M([s], B.prototype, `m_eFailureReason`, void 0),
-  M([s], B.prototype, `m_maxDimensions`, void 0),
-  M([s], B.prototype, `m_bPlaybackStarted`, void 0),
-  M([s], B.prototype, `m_bBuffering`, void 0),
-  M([s], B.prototype, `m_bHasCaptions`, void 0),
-  M([s], B.prototype, `m_bShowingCaption`, void 0),
-  M([s], B.prototype, `m_nPlaybackTime`, void 0),
-  M([s], B.prototype, `m_nVideoStartTime`, void 0),
-  M([s], B.prototype, `m_nVideoDuration`, void 0),
-  M([s], B.prototype, `m_nBufferedEndTime`, void 0),
-  M([a.bound], B.prototype, `OnVideoPlaying`, null),
-  M([j], B.prototype, `OnVideoPause`, null),
-  M([a.bound], B.prototype, `OnVideoTimeUpdate`, null),
-  M([j], B.prototype, `OnVolumeChange`, null),
-  M([j], B.prototype, `OnVideoEnd`, null),
-  M([j], B.prototype, `OnVideoValveEnded`, null),
-  M([j], B.prototype, `OnDownloadFailed`, null),
-  M([j], B.prototype, `OnUserInputNeeded`, null),
-  M([a.bound], B.prototype, `OnMetadataChanged`, null),
-  M([a.bound], B.prototype, `OnCaptionsChange`, null),
-  M([j], B.prototype, `UserInputReceived`, null),
-  M([a.bound], B.prototype, `SetMuteInternal`, null),
-  M([j], B.prototype, `SendStats`, null));
+(j([s], B.prototype, `m_bPaused`, void 0),
+  j([s], B.prototype, `m_bUserInputNeeded`, void 0),
+  j([s], B.prototype, `m_bMuted`, void 0),
+  j([s], B.prototype, `m_nVolume`, void 0),
+  j([s], B.prototype, `m_eFailureReason`, void 0),
+  j([s], B.prototype, `m_maxDimensions`, void 0),
+  j([s], B.prototype, `m_bPlaybackStarted`, void 0),
+  j([s], B.prototype, `m_bBuffering`, void 0),
+  j([s], B.prototype, `m_bHasCaptions`, void 0),
+  j([s], B.prototype, `m_bShowingCaption`, void 0),
+  j([s], B.prototype, `m_nPlaybackTime`, void 0),
+  j([s], B.prototype, `m_nVideoStartTime`, void 0),
+  j([s], B.prototype, `m_nVideoDuration`, void 0),
+  j([s], B.prototype, `m_nBufferedEndTime`, void 0),
+  j([a.bound], B.prototype, `OnVideoPlaying`, null),
+  j([N], B.prototype, `OnVideoPause`, null),
+  j([a.bound], B.prototype, `OnVideoTimeUpdate`, null),
+  j([N], B.prototype, `OnVolumeChange`, null),
+  j([N], B.prototype, `OnVideoEnd`, null),
+  j([N], B.prototype, `OnVideoValveEnded`, null),
+  j([N], B.prototype, `OnDownloadFailed`, null),
+  j([N], B.prototype, `OnUserInputNeeded`, null),
+  j([a.bound], B.prototype, `OnMetadataChanged`, null),
+  j([a.bound], B.prototype, `OnCaptionsChange`, null),
+  j([N], B.prototype, `UserInputReceived`, null),
+  j([a.bound], B.prototype, `SetMuteInternal`, null),
+  j([N], B.prototype, `SendStats`, null));
 function Pe(e, t, n, r, i, a, o) {
   let s = z(),
     c = (0, F.useRef)(void 0);
   c.current ||= new B(s);
-  let l = N(
+  let l = M(
     (i) => {
       if (i) return (c.current.Start(i, e, t, n, r), () => c.current.Stop());
     },
@@ -559,7 +559,7 @@ function Le(e, t, n) {
   if (!navigator || navigator.sendBeacon === void 0) return;
   let r = e.GetDASHPlayerStats().GetPlayerStatsSummary(),
     i = e.GetAndCloseWatchedIntervals();
-  if (i.reduce((e, t) => e + (t[1] - t[0]), 0) < Me && n == d.Invalid) return;
+  if (i.reduce((e, t) => e + (t[1] - t[0]), 0) < Me && n == u.Invalid) return;
   let a = {
       strManifest: e.IsPlayingHLS() ? e.GetHLSURL() : e.GetMPDURL(),
       watched: i,
@@ -571,7 +571,7 @@ function Le(e, t, n) {
   (s.append(`stats`, o), navigator.sendBeacon(t, s));
 }
 function Re(e, t) {
-  if (!e || O(e) || w(e) || !t) return;
+  if (!e || ye(e) || se(e) || !t) return;
   let n = e.getElementsByTagName(`video`);
   if (n.length == 0) return;
   let r = n[0];
@@ -595,12 +595,12 @@ function Be(e) {
     a = (0, F.useRef)(null),
     o = (0, F.useRef)(null),
     [s, c] = (0, F.useState)(`none`);
-  (ye(s == `theater`), (n = !!n), (r = !!r));
-  let l = N(
+  (ie(s == `theater`), (n = !!n), (r = !!r));
+  let l = M(
       (e) => {
         if (((o.current = e), !e)) return;
         let t = () => {
-          c((t) => (O(e) ? `fullscreen` : t == `fullscreen` ? `none` : t));
+          c((t) => (ye(e) ? `fullscreen` : t == `fullscreen` ? `none` : t));
         };
         return (
           e.addEventListener(`fullscreenchange`, t),
@@ -609,7 +609,7 @@ function Be(e) {
       },
       [c],
     ),
-    u = N(
+    u = M(
       (e) => {
         if (((a.current = e), !e)) return;
         let t = () => {
@@ -621,14 +621,14 @@ function Be(e) {
           r = (e) => {
             e.newState == `close` && t();
           },
-          i = new se();
+          i = new de();
         return (
           V(e)
             ? (i.AddEventListener(e, `close`, t),
               i.AddEventListener(e, `click`, n))
             : ze(e)
               ? i.AddEventListener(e, `beforetoggle`, r)
-              : _e(!1, `Was expecting a dialog or popover`),
+              : _(!1, `Was expecting a dialog or popover`),
           () => i.Unregister()
         );
       },
@@ -639,7 +639,7 @@ function Be(e) {
         let n = o.current,
           r = a.current;
         (n &&
-          (e != `fullscreen` && O(n) && b(n), e == `fullscreen` && Re(n, !!t)),
+          (e != `fullscreen` && ye(n) && O(n), e == `fullscreen` && Re(n, !!t)),
           V(r) &&
             (e != `theater` && r.open && r.close(),
             e == `theater` && r.showModal()),
@@ -691,7 +691,7 @@ var He = `A5RRwjvEUvY-`,
   Qe = `ntDKWvpd0tk-`,
   $e = `m9RGLw-x46M-`;
 function et() {
-  return N((e) => {
+  return M((e) => {
     if (!e) return;
     let t = (t) => {
         t.target == e && (e.style.pointerEvents = `none`);
@@ -714,7 +714,7 @@ function et() {
 var tt = (0, F.forwardRef)(function (e, t) {
     let { children: n, ...r } = e,
       i = et(),
-      a = de(i, t);
+      a = re(i, t);
     return (0, I.jsx)(`div`, { ref: a, ...r, children: n });
   }),
   G = 2e3,
@@ -737,7 +737,7 @@ function at() {
 }
 function ot() {
   let e = it();
-  _e(e, `Missing controls context`);
+  _(e, `Missing controls context`);
   let t = e.m_fnSetMenuVisible;
   return ((0, F.useEffect)(() => (t(!0), () => t(!1)), [t]), e.m_refMenuLayer);
 }
@@ -752,7 +752,7 @@ function ct() {
   return nt;
 }
 function lt(e) {
-  let [t, n] = Z(),
+  let [t, n] = X(),
     r = (0, F.useRef)(void 0),
     i = (0, F.useRef)(!1),
     a = (0, F.useRef)({ element: void 0, bKeepControls: !1 }),
@@ -770,8 +770,8 @@ function lt(e) {
       },
       [a, i, n],
     );
-  (Q(e),
-    dt(
+  (Z(e),
+    ft(
       e,
       (0, F.useCallback)(
         (e) => {
@@ -780,7 +780,7 @@ function lt(e) {
         [i, s],
       ),
     ),
-    ft(
+    pt(
       e,
       (0, F.useCallback)(() => {
         s(G);
@@ -844,7 +844,7 @@ function ut(e) {
   }
   return !1;
 }
-function X(e) {
+function dt(e) {
   let t = (0, F.useRef)(K);
   return {
     onPointerDown: (0, F.useCallback)(
@@ -873,7 +873,7 @@ function X(e) {
     ),
   };
 }
-function Z() {
+function X() {
   let [e, t] = (0, F.useState)(!1),
     n = (0, F.useRef)(void 0),
     r = (0, F.useCallback)(
@@ -894,15 +894,15 @@ function Z() {
     [e, r]
   );
 }
-function dt(e, t) {
+function ft(e, t) {
   let n = (0, F.useRef)(!0),
-    r = Q(e);
+    r = Z(e);
   (0, F.useEffect)(() => {
     let e = n.current;
     ((n.current = !1), (!e || r) && t(r));
   }, [r, t, n]);
 }
-function ft(e, t) {
+function pt(e, t) {
   let n = (0, F.useRef)(!0),
     r = c(() => e.GetMuted());
   (0, F.useEffect)(() => {
@@ -910,7 +910,7 @@ function ft(e, t) {
     ((n.current = !1), !e && t());
   }, [r, t, n]);
 }
-function pt(e) {
+function mt(e) {
   let [t, n] = c(() => [e.GetMuted(), e.GetVolume()]);
   return [
     t,
@@ -924,25 +924,25 @@ function pt(e) {
     (0, F.useCallback)(() => e.SetMute(!t), [t, e]),
   ];
 }
-function mt(e) {
+function ht(e) {
   return c(() => [
     e.GetPlaybackTime(),
     e.GetTimelineDuration(),
     e.GetBufferedEndTime(),
   ]);
 }
-function ht(e) {
+function gt(e) {
   return c(() => e.GetFailureReason());
 }
-function Q(e) {
+function Z(e) {
   return c(() => e.IsPaused());
 }
-function gt(e) {
+function _t(e) {
   return (0, F.useCallback)(() => {
     e.TogglePlayPause();
   }, [e]);
 }
-function _t(e, n) {
+function vt(e, n) {
   (0, F.useEffect)(() => {
     let r = t(() => {
       let t = e.GetMaxVideoDimensions();
@@ -951,67 +951,67 @@ function _t(e, n) {
     return () => r();
   }, [e, n]);
 }
-function vt(e) {
+function yt(e) {
   return c(() => e.HasPlaybackStarted());
 }
-function yt(e) {
+function bt(e) {
   return c(() => ({
     bHasCaptions: e.HasCaptions(),
     bShowingCaption: e.IsShowingCaption(),
   }));
 }
-var bt = `cOcEiRe-dIg-`,
-  xt = `QkF4JCVWpWw-`,
-  St = `_8RH876Wgr7A-`,
-  Ct = `b0G5PgYKHAM-`,
-  wt = `_68B-8ItOIlc-`,
-  Tt = `GsDewiltMCM-`,
-  Et = `BffT7IQWKYg-`,
-  Dt = `aejFKWIp7Dg-`,
-  Ot = `eBjRkRA8NpA-`,
-  kt = `RrXwg35xzWc-`,
-  At = `_98b2uQrBfN4-`,
-  jt = `LCeQJ5hJTnk-`,
-  Mt = `OPuK3adv80Y-`,
-  Nt = `qFZtjvdCOxo-`,
-  Pt = `vzX4l4uGgUg-`,
-  Ft = `HOEA4Jz0kQU-`,
-  It = `AAuicaihzn0-`;
-function Lt(e) {
+var xt = `cOcEiRe-dIg-`,
+  St = `QkF4JCVWpWw-`,
+  Ct = `_8RH876Wgr7A-`,
+  wt = `b0G5PgYKHAM-`,
+  Tt = `_68B-8ItOIlc-`,
+  Et = `GsDewiltMCM-`,
+  Dt = `BffT7IQWKYg-`,
+  Ot = `aejFKWIp7Dg-`,
+  kt = `eBjRkRA8NpA-`,
+  At = `RrXwg35xzWc-`,
+  jt = `_98b2uQrBfN4-`,
+  Mt = `LCeQJ5hJTnk-`,
+  Nt = `OPuK3adv80Y-`,
+  Pt = `qFZtjvdCOxo-`,
+  Ft = `vzX4l4uGgUg-`,
+  It = `HOEA4Jz0kQU-`,
+  Lt = `AAuicaihzn0-`;
+function Rt(e) {
   switch (e) {
     case 1:
-      return A.Localize(`#StoreTrailer_Title_Category_Gameplay`);
+      return h.Localize(`#StoreTrailer_Title_Category_Gameplay`);
     case 2:
-      return A.Localize(`#StoreTrailer_Title_Category_Teaser`);
+      return h.Localize(`#StoreTrailer_Title_Category_Teaser`);
     case 3:
-      return A.Localize(`#StoreTrailer_Title_Category_Cinematic`);
+      return h.Localize(`#StoreTrailer_Title_Category_Cinematic`);
     case 4:
-      return A.Localize(`#StoreTrailer_Title_Category_Update`);
+      return h.Localize(`#StoreTrailer_Title_Category_Update`);
     case 5:
-      return A.Localize(`#StoreTrailer_Title_Category_Accolades`);
+      return h.Localize(`#StoreTrailer_Title_Category_Accolades`);
     case 6:
-      return A.Localize(`#StoreTrailer_Title_Category_Interview`);
+      return h.Localize(`#StoreTrailer_Title_Category_Interview`);
   }
-  return A.Localize(`#StoreTrailer_Title_Category_Unknown`);
+  return h.Localize(`#StoreTrailer_Title_Category_Unknown`);
 }
-var Rt = e(n(), 1),
-  zt = `12px`,
-  Bt = `LzRinklSJ-4-`,
-  Vt = `_2uk-hbrhKFI-`,
-  Ht = `Y9S-qDK8XPE-`,
-  Ut = 4,
-  Wt = parseInt(zt);
-function Gt(e) {
+var zt = e(n(), 1),
+  Bt = `12px`,
+  Vt = `LzRinklSJ-4-`,
+  Ht = `_2uk-hbrhKFI-`,
+  Ut = `Y9S-qDK8XPE-`,
+  Wt = 4,
+  Gt = parseInt(Bt);
+function Kt(e) {
   let { refButton: t, onClose: n, scroll: r, children: i } = e,
     a = (0, F.useRef)(null),
     [o, s] = (0, F.useState)({ nLeft: 0, nTop: 0 }),
     c = ot(),
-    l = N(
+    l = M(
       (e) => {
         if (((a.current = e), !e)) return;
         let r = (r) => {
-          let i = g(e, r.target),
-            a = g(t.current, r.target);
+          let i = ve(e, r.target),
+            a = ve(t.current, r.target);
           !i && !a && n();
         };
         if (e.ownerDocument.defaultView)
@@ -1032,16 +1032,16 @@ function Gt(e) {
         o = r.right - r.left,
         l = r.left - n.left + o / 2,
         u = e.right - e.left,
-        d = oe(l - u / 2, 0 + Ut, i - u - Ut),
+        d = fe(l - u / 2, 0 + Wt, i - u - Wt),
         f = e.bottom - e.top,
-        p = r.top - Wt - f - n.top;
+        p = r.top - Gt - f - n.top;
       s({ nLeft: d, nTop: p });
     }, [a, t, c]),
     !c.current || !i)
   )
     return null;
   let u = { left: o.nLeft, top: o.nTop },
-    d = v(Bt, !!r && `kaHR0KlvcO4-`),
+    d = x(Vt, !!r && `kaHR0KlvcO4-`),
     f = (0, I.jsx)(`div`, {
       ref: l,
       style: u,
@@ -1049,15 +1049,15 @@ function Gt(e) {
       role: `menu`,
       children: i,
     });
-  return Rt.createPortal(f, c.current);
-}
-function Kt(e) {
-  return (0, I.jsx)(`div`, { className: Ht, role: `separator` });
+  return zt.createPortal(f, c.current);
 }
 function qt(e) {
+  return (0, I.jsx)(`div`, { className: Ut, role: `separator` });
+}
+function Jt(e) {
   let { onClick: t, checked: n, children: r } = e,
-    [i, a] = C(),
-    o = v(Vt, n && `vi2dzrdIGJY-`),
+    [i, a] = ce(),
+    o = x(Ht, n && `vi2dzrdIGJY-`),
     s = `#2d73ff`,
     c = `#00ccff`;
   return (
@@ -1072,20 +1072,20 @@ function qt(e) {
         (e.key === `Enter` || e.key === ` `) && (e.preventDefault(), t());
       },
       ...a,
-      children: [r, n && (0, I.jsx)(_, { color: s, highlightColor: c })],
+      children: [r, n && (0, I.jsx)(Se, { color: s, highlightColor: c })],
     })
   );
 }
-function Jt(e) {
+function Yt(e) {
   let { player: t, refButton: n, onClose: r } = e,
     i = z(),
     a = t.GetVideoRepresentations().map((e) => {
       let n = () => {
           (t.SetVideoRepresentation(e), r());
         },
-        i = Xt(e);
+        i = Zt(e);
       return (0, I.jsx)(
-        qt,
+        Jt,
         { onClick: n, checked: e.selected, children: i },
         e.id,
       );
@@ -1093,17 +1093,17 @@ function Jt(e) {
     o = a.length > 1,
     s = !!i.m_fnSetAutoplayEnabled,
     c = o || !s;
-  return (0, I.jsxs)(Gt, {
+  return (0, I.jsxs)(Kt, {
     refButton: n,
     onClose: r,
     children: [
       c && a,
-      s && c && (0, I.jsx)(Kt, {}),
-      s && (0, I.jsx)(Yt, { onClose: r }),
+      s && c && (0, I.jsx)(qt, {}),
+      s && (0, I.jsx)(Xt, { onClose: r }),
     ],
   });
 }
-function Yt(e) {
+function Xt(e) {
   let { onClose: t } = e,
     n = z(),
     r = n.m_bAutoplayEnabled == 1,
@@ -1111,34 +1111,34 @@ function Yt(e) {
       (n.m_fnSetAutoplayEnabled && n.m_fnSetAutoplayEnabled(!r), t());
     }, [r, n, t]);
   return (
-    F.use(A.Ready()),
-    (0, I.jsx)(qt, {
+    F.use(h.Ready()),
+    (0, I.jsx)(Jt, {
       onClick: i,
       checked: r,
-      children: A.Localize(`#StoreTrailer_AutoPlayVideos`),
+      children: h.Localize(`#StoreTrailer_AutoPlayVideos`),
     })
   );
 }
-function Xt(e) {
-  return f(e)
-    ? A.Localize(`#TrailerPlayer_Quality_Auto`)
+function Zt(e) {
+  return d(e)
+    ? h.Localize(`#TrailerPlayer_Quality_Auto`)
     : e.height == 2160
       ? `2160p (4k)`
       : `${e.height}p`;
 }
-function Zt(e) {
+function Qt(e) {
   let { player: t, refButton: n, onClose: r } = e,
-    i = m(xe.LANGUAGE),
+    i = T(C.LANGUAGE),
     a = (0, F.useMemo)(() => {
       let e = [...t.GetCaptionRepresentations()],
         n = e.findIndex((e) => e.m_eLanguage == i);
-      return (n > 0 && ve(e, n, 0), e);
+      return (n > 0 && ee(e, n, 0), e);
     }, [i, t]),
     o = [];
   for (let e of a)
     (o.push(
       (0, I.jsx)(
-        qt,
+        Jt,
         {
           onClick: () => {
             (t.SetCaptionRepresentation(e.m_eLanguage), r());
@@ -1149,14 +1149,14 @@ function Zt(e) {
         e.m_eLanguage,
       ),
     ),
-      e.m_eLanguage == i && o.push((0, I.jsx)(Kt, {})));
+      e.m_eLanguage == i && o.push((0, I.jsx)(qt, {})));
   return o.length == 0
     ? null
-    : (0, I.jsx)(Gt, { refButton: n, onClose: r, scroll: !0, children: o });
+    : (0, I.jsx)(Kt, { refButton: n, onClose: r, scroll: !0, children: o });
 }
-var Qt = 4,
-  $t = 130,
-  $ = F.forwardRef(function (e, t) {
+var $t = 4,
+  en = 130,
+  Q = F.forwardRef(function (e, t) {
     let {
         tooltip: n,
         onActivate: r,
@@ -1165,85 +1165,85 @@ var Qt = 4,
         disableTooltip: o,
       } = e,
       s = at(),
-      c = X(r);
-    return (0, I.jsx)(le, {
+      c = dt(r);
+    return (0, I.jsx)(ae, {
       toolTipContent: n,
       direction: `top`,
       usePointerEvents: !0,
       bDisabled: s || o,
       children: (0, I.jsx)(`div`, {
         ref: t,
-        className: bt,
+        className: xt,
         ...c,
         "data-keepcontrols": !0,
         children: a,
       }),
     });
   });
-function en(e) {
+function tn(e) {
   let { player: t } = e,
-    [n, r] = mt(t),
-    i = k(n, !1),
-    a = k(r, !1);
+    [n, r] = ht(t),
+    i = P(n, !1),
+    a = P(r, !1);
   return (0, I.jsxs)(`div`, {
-    className: xt,
+    className: St,
     children: [
       (0, I.jsx)(`span`, { children: i }),
-      (0, I.jsx)(`span`, { className: St, children: `/` }),
+      (0, I.jsx)(`span`, { className: Ct, children: `/` }),
       (0, I.jsx)(`span`, { children: a }),
     ],
   });
 }
-function tn(e) {
+function nn(e) {
   let t = U(),
     n = W(t, `theater`);
   if (!t || !t.bSupportsTheater) return null;
-  F.use(A.Ready());
+  F.use(h.Ready());
   let r = t.strMode == `theater`,
     i = r ? (0, I.jsx)(we, {}) : (0, I.jsx)(Te, {}),
-    a = A.Localize(
+    a = h.Localize(
       r
         ? `#TrailerPlayer_ExitTheater_Tooltip`
         : `#TrailerPlayer_EnterTheater_Tooltip`,
     );
-  return (0, I.jsx)($, { onActivate: n, tooltip: a, children: i });
+  return (0, I.jsx)(Q, { onActivate: n, tooltip: a, children: i });
 }
-function nn(e) {
+function $(e) {
   let t = U(),
     n = W(t, `fullscreen`);
   if (!t || !t.bSupportsFullscreen) return null;
-  F.use(A.Ready());
+  F.use(h.Ready());
   let r = t.strMode == `fullscreen`,
-    i = r ? (0, I.jsx)(pe, {}) : (0, I.jsx)(Ce, {}),
-    a = A.Localize(
+    i = r ? (0, I.jsx)(v, {}) : (0, I.jsx)(Ce, {}),
+    a = h.Localize(
       r
         ? `#TrailerPlayer_ExitFullScreen_Tooltip`
         : `#TrailerPlayer_FullScreen_Tooltip`,
     );
-  return (0, I.jsx)($, { onActivate: n, tooltip: a, children: i });
+  return (0, I.jsx)(Q, { onActivate: n, tooltip: a, children: i });
 }
 function rn(e) {
   let { player: t } = e,
     [n, r] = (0, F.useState)(!1),
     i = (0, F.useCallback)(() => r(!1), [r]),
     a = (0, F.useRef)(null),
-    o = P(),
+    o = A(),
     s = (0, F.useCallback)(() => {
       r((e) => !e);
     }, [r]),
-    c = v(Ct, n && `cXAaD-hLPZ0-`);
+    c = x(wt, n && `cXAaD-hLPZ0-`);
   return (
-    F.use(A.Ready()),
+    F.use(h.Ready()),
     (0, I.jsxs)(I.Fragment, {
       children: [
-        (0, I.jsx)($, {
+        (0, I.jsx)(Q, {
           ref: a,
           onActivate: s,
-          tooltip: A.Localize(`#TrailerPlayer_Settings_Tooltip`),
+          tooltip: h.Localize(`#TrailerPlayer_Settings_Tooltip`),
           disableTooltip: o,
-          children: (0, I.jsx)(ne, { className: c }),
+          children: (0, I.jsx)(m, { className: c }),
         }),
-        n && (0, I.jsx)(Jt, { player: t, refButton: a, onClose: i }),
+        n && (0, I.jsx)(Yt, { player: t, refButton: a, onClose: i }),
       ],
     })
   );
@@ -1253,22 +1253,22 @@ function an(e) {
     [n, r] = (0, F.useState)(!1),
     i = (0, F.useCallback)(() => r(!1), [r]),
     a = (0, F.useRef)(null),
-    { bHasCaptions: o, bShowingCaption: s } = yt(t),
+    { bHasCaptions: o, bShowingCaption: s } = bt(t),
     c = (0, F.useCallback)(() => {
       s ? t.DisableCaptions() : r((e) => !e);
     }, [r, t, s]);
   return (
-    F.use(A.Ready()),
+    F.use(h.Ready()),
     o
       ? (0, I.jsxs)(I.Fragment, {
           children: [
-            (0, I.jsxs)($, {
+            (0, I.jsxs)(Q, {
               ref: a,
               onActivate: c,
-              tooltip: A.Localize(`#TrailerPlayer_Captions_Tooltip`),
-              children: [s && (0, I.jsx)(ue, {}), !s && (0, I.jsx)(ge, {})],
+              tooltip: h.Localize(`#TrailerPlayer_Captions_Tooltip`),
+              children: [s && (0, I.jsx)(ne, {}), !s && (0, I.jsx)(ue, {})],
             }),
-            n && (0, I.jsx)(Zt, { player: t, refButton: a, onClose: i }),
+            n && (0, I.jsx)(Qt, { player: t, refButton: a, onClose: i }),
           ],
         })
       : null
@@ -1276,9 +1276,9 @@ function an(e) {
 }
 function on(e) {
   let { player: t, showHoverThumb: n, onTouchSeek: r } = e;
-  F.use(A.Ready());
+  F.use(h.Ready());
   let i = (0, F.useRef)(null),
-    [a, o, s] = mt(t),
+    [a, o, s] = ht(t),
     [c, l] = dn(t, r),
     u = sn();
   at() && (l = null);
@@ -1286,30 +1286,30 @@ function on(e) {
   l || (d = void 0);
   let f = { display: `none` };
   l && ((f.left = l.nTickOffset), (f.display = `block`));
-  let p = be(a, 0, o, 0, 100),
-    m = be(s, 0, o, 0, 100),
-    h = { width: `${p.toFixed(1)}%` },
-    g = { width: `${m.toFixed(1)}%` },
-    _ = (e) => {
+  let p = le(a, 0, o, 0, 100),
+    m = le(s, 0, o, 0, 100),
+    g = { width: `${p.toFixed(1)}%` },
+    _ = { width: `${m.toFixed(1)}%` },
+    v = (e) => {
       e.key === `Home`
         ? (e.preventDefault(), t.Seek(0))
         : e.key === `End` &&
           (e.preventDefault(), t.Seek(t.GetTimelineDuration()));
     },
-    y = v(wt, l && `OXlEV5w6w1E-`);
+    y = x(Tt, l && `OXlEV5w6w1E-`);
   return (0, I.jsxs)(`div`, {
     ref: u,
     className: y,
     "data-keepcontrols": !!l,
     role: `slider`,
     tabIndex: 0,
-    "aria-label": A.Localize(`#TrailerPlayer_Seek_Label`),
+    "aria-label": h.Localize(`#TrailerPlayer_Seek_Label`),
     "aria-valuemin": 0,
     "aria-valuemax": Math.round(o),
     "aria-valuenow": Math.round(a),
-    "aria-valuetext": `${k(a, !1)} / ${k(o, !1)}`,
+    "aria-valuetext": `${P(a, !1)} / ${P(o, !1)}`,
     onClick: d,
-    onKeyDown: _,
+    onKeyDown: v,
     onPointerMove: c.onPointerMove,
     onPointerLeave: c.onPointerLeave,
     onPointerDown: c.onPointerDown,
@@ -1317,12 +1317,12 @@ function on(e) {
     children: [
       (0, I.jsxs)(`div`, {
         ref: i,
-        className: Tt,
+        className: Et,
         onPointerEnter: c.onPointerEnter,
         children: [
-          (0, I.jsx)(`div`, { className: v(Et, Dt), style: g }),
-          (0, I.jsx)(`div`, { className: v(Et, Ot), style: h }),
-          (0, I.jsx)(`div`, { className: v(kt), style: f }),
+          (0, I.jsx)(`div`, { className: x(Dt, Ot), style: _ }),
+          (0, I.jsx)(`div`, { className: x(Dt, kt), style: g }),
+          (0, I.jsx)(`div`, { className: x(At), style: f }),
         ],
       }),
       (0, I.jsx)(cn, { refTimeline: i, hoverState: l, showHoverThumb: n }),
@@ -1330,7 +1330,7 @@ function on(e) {
   });
 }
 function sn() {
-  return N((e) => {
+  return M((e) => {
     if (!e) return;
     let t = (e) => {
         e.stopPropagation();
@@ -1359,8 +1359,8 @@ function cn(e) {
         r = i.current.getBoundingClientRect(),
         a = e.right - e.left,
         s = r.right - r.left,
-        c = oe(n.nTickOffset - s / 2, 0 + Qt, a - s - Qt),
-        l = ae(
+        c = fe(n.nTickOffset - s / 2, 0 + $t, a - s - $t),
+        l = pe(
           i.current.ownerDocument.documentElement,
           i.current,
           `data-trailer-player`,
@@ -1386,7 +1386,7 @@ function cn(e) {
     c,
     l = r ? n.thumbnail : null;
   if (l) {
-    let e = $t / l.nThumbnailHeight;
+    let e = en / l.nThumbnailHeight;
     c = {
       width: `${l.nThumbnailWidth * e}px`,
       height: `${l.nThumbnailHeight * e}px`,
@@ -1399,12 +1399,12 @@ function cn(e) {
   return (0, I.jsxs)(`div`, {
     ref: i,
     style: s,
-    className: At,
+    className: jt,
     children: [
       !!l && (0, I.jsx)(`div`, { style: c, className: `nCXGrQlbkbg-` }),
       (0, I.jsx)(`span`, {
-        className: jt,
-        children: u(n.nPlaybackSeconds, !0),
+        className: Mt,
+        children: me(n.nPlaybackSeconds, !0),
       }),
     ],
   });
@@ -1424,7 +1424,7 @@ function ln(e) {
 function un(e, t, n) {
   let r = n - t.left,
     i = t.right - t.left;
-  r = oe(r, 0, i);
+  r = fe(r, 0, i);
   let a = r / i,
     o = Math.floor(e.GetTimelineDuration() * a),
     s = e.GetThumbnail(o);
@@ -1505,16 +1505,16 @@ function dn(e, t) {
 }
 function fn(e) {
   let { player: t } = e,
-    n = ht(t);
-  F.use(A.Ready());
+    n = gt(t);
+  F.use(h.Ready());
   let r = ``;
   return (
-    n == d.UnsupportedMediaType
-      ? (r = A.Localize(`#TrailerPlayer_Error_UnsupportedCodec`))
-      : n != d.Invalid && (r = A.Localize(`#TrailerPlayer_Error_Playback`)),
+    n == u.UnsupportedMediaType
+      ? (r = h.Localize(`#TrailerPlayer_Error_UnsupportedCodec`))
+      : n != u.Invalid && (r = h.Localize(`#TrailerPlayer_Error_Playback`)),
     r
       ? (0, I.jsx)(`div`, {
-          className: Mt,
+          className: Nt,
           children: (0, I.jsx)(`span`, { children: r }),
         })
       : null
@@ -1522,14 +1522,14 @@ function fn(e) {
 }
 function pn(e) {
   let { player: t } = e,
-    [n, r, i, a] = pt(t);
-  F.use(A.Ready());
-  let o = P(),
-    s = n ? (0, I.jsx)(h, {}) : (0, I.jsx)(T, {}),
-    c = A.Localize(
+    [n, r, i, a] = mt(t);
+  F.use(h.Ready());
+  let o = A(),
+    s = n ? (0, I.jsx)(S, {}) : (0, I.jsx)(E, {}),
+    c = h.Localize(
       n ? `#TrailerPlayer_Unmute_Tooltip` : `#TrailerPlayer_Mute_Tooltip`,
     );
-  return (0, I.jsx)($, {
+  return (0, I.jsx)(Q, {
     onActivate: a,
     tooltip: c,
     disableTooltip: o,
@@ -1538,29 +1538,29 @@ function pn(e) {
 }
 function mn(e) {
   let { player: t } = e,
-    n = Q(t);
-  F.use(A.Ready());
+    n = Z(t);
+  F.use(h.Ready());
   let r = n ? (0, I.jsx)(L, {}) : (0, I.jsx)(R, {}),
-    i = A.Localize(
+    i = h.Localize(
       n ? `#TrailerPlayer_Play_Tooltip` : `#TrailerPlayer_Pause_Tooltip`,
     ),
-    a = gt(t);
-  return (0, I.jsx)($, { onActivate: a, tooltip: i, children: r });
+    a = _t(t);
+  return (0, I.jsx)(Q, { onActivate: a, tooltip: i, children: r });
 }
 function hn(e) {
   let { category: t, title: n } = e,
-    r = Lt(t);
+    r = Rt(t);
   return (0, I.jsxs)(`div`, {
-    className: Nt,
+    className: Pt,
     children: [
-      (0, I.jsx)(`span`, { className: Pt, children: r }),
-      (0, I.jsx)(`span`, { className: Ft }),
-      (0, I.jsx)(`span`, { className: It, children: n }),
+      (0, I.jsx)(`span`, { className: Ft, children: r }),
+      (0, I.jsx)(`span`, { className: It }),
+      (0, I.jsx)(`span`, { className: Lt, children: n }),
     ],
   });
 }
 function gn(e, t, n) {
-  let r = vt(t),
+  let r = yt(t),
     [i, a] = (0, F.useState)(``),
     o = (0, F.useRef)(0);
   ((0, F.useEffect)(() => {
@@ -1590,8 +1590,8 @@ function yn(e) {
     d = J(l, u, a);
   s ||= l;
   let f = bn(t),
-    p = ce(!!i),
-    m = v(We, s && `YnJEGhfB0wI-`);
+    p = _e(!!i),
+    m = x(We, s && `YnJEGhfB0wI-`);
   return (0, I.jsx)(q.Provider, {
     value: d,
     children: (0, I.jsxs)(`div`, {
@@ -1619,7 +1619,7 @@ function yn(e) {
                       children: [
                         (0, I.jsx)(mn, { player: t }),
                         (0, I.jsx)(En, { player: t, refControlsHover: o }),
-                        (0, I.jsx)(en, { player: t }),
+                        (0, I.jsx)(tn, { player: t }),
                       ],
                     }),
                     (0, I.jsxs)(`div`, {
@@ -1627,8 +1627,8 @@ function yn(e) {
                       children: [
                         (0, I.jsx)(an, { player: t }),
                         (0, I.jsx)(rn, { player: t }),
-                        (0, I.jsx)(tn, {}),
                         (0, I.jsx)(nn, {}),
+                        (0, I.jsx)($, {}),
                       ],
                     }),
                   ],
@@ -1702,14 +1702,14 @@ function xn(e, t) {
       },
       [i],
     ),
-    { refBackground: n, inputEvents: X(s), clickEvents: a, fnRemoveEvent: c }
+    { refBackground: n, inputEvents: dt(s), clickEvents: a, fnRemoveEvent: c }
   );
 }
 function Sn(e) {
   let { player: t, controlsVisible: n, category: r, title: i } = e,
     a = gn(`once`, t, n);
   if (r == 0 || !i) return null;
-  let o = v(qe, a && `YnJEGhfB0wI-`);
+  let o = x(qe, a && `YnJEGhfB0wI-`);
   return (0, I.jsx)(`div`, {
     className: o,
     children: (0, I.jsx)(hn, { category: r, title: i }),
@@ -1723,7 +1723,7 @@ function Cn(e) {
       clickEvents: a,
       fnRemoveEvent: o,
     } = xn(t, W(U(), `fullscreen`)),
-    s = v(He, n && `T3UUyZ88ees-`);
+    s = x(He, n && `T3UUyZ88ees-`);
   return (0, I.jsx)(`div`, {
     ref: r,
     className: s,
@@ -1752,18 +1752,18 @@ function Tn(e) {
 }
 function En(e) {
   let { player: t, refControlsHover: n } = e,
-    [r, i, a, o] = pt(t),
+    [r, i, a, o] = mt(t),
     [s, c] = Dn(n),
     l;
   l =
     r || i === 0
-      ? (0, I.jsx)(h, {})
+      ? (0, I.jsx)(S, {})
       : i < 0.3
-        ? (0, I.jsx)(D, {})
+        ? (0, I.jsx)(w, {})
         : i < 0.6
-          ? (0, I.jsx)(Se, {})
-          : (0, I.jsx)(T, {});
-  let u = A.Localize(
+          ? (0, I.jsx)(D, {})
+          : (0, I.jsx)(E, {});
+  let u = h.Localize(
     r ? `#TrailerPlayer_Unmute_Tooltip` : `#TrailerPlayer_Mute_Tooltip`,
   );
   return (0, I.jsxs)(`div`, {
@@ -1771,11 +1771,11 @@ function En(e) {
     onMouseEnter: c,
     "data-keepcontrols": !0,
     children: [
-      (0, I.jsx)($, { onActivate: o, tooltip: u, children: l }),
+      (0, I.jsx)(Q, { onActivate: o, tooltip: u, children: l }),
       s &&
         (0, I.jsx)(`div`, {
           className: `KiYQJsCfGxI-`,
-          children: (0, I.jsx)(re, {
+          children: (0, I.jsx)(y, {
             min: 0,
             max: 1,
             value: r ? 0 : i,
@@ -1791,7 +1791,7 @@ function Dn(e) {
   let [t, n] = (0, F.useState)(!1),
     r = (0, F.useCallback)(() => n(!0), [n]);
   return (
-    y(e, `mouseleave`, (e) => {
+    oe(e, `mouseleave`, (e) => {
       e.target == e.currentTarget && n(!1);
     }),
     [t, r]
@@ -1819,8 +1819,8 @@ function Vn(e) {
     u = J(c, l, s);
   a ||= c;
   let [d, f] = qn(t),
-    p = v(kn, a && `CjbQpCvOpk4-`),
-    m = v(Nn, !!d && `X3KS6LYOx9o-`);
+    p = x(kn, a && `CjbQpCvOpk4-`),
+    m = x(Nn, !!d && `X3KS6LYOx9o-`);
   return (0, I.jsx)(q.Provider, {
     value: u,
     children: (0, I.jsxs)(`div`, {
@@ -1850,7 +1850,7 @@ function Vn(e) {
                   children: [
                     (0, I.jsx)(`div`, {
                       className: Ln,
-                      children: (0, I.jsx)(en, { player: t }),
+                      children: (0, I.jsx)(tn, { player: t }),
                     }),
                     (0, I.jsxs)(`div`, {
                       className: Rn,
@@ -1858,7 +1858,7 @@ function Vn(e) {
                         (0, I.jsx)(pn, { player: t }),
                         (0, I.jsx)(an, { player: t }),
                         (0, I.jsx)(rn, { player: t }),
-                        (0, I.jsx)(nn, {}),
+                        (0, I.jsx)($, {}),
                       ],
                     }),
                   ],
@@ -1883,10 +1883,10 @@ function Hn(e, t, n) {
   return ((r ||= n), [r, i]);
 }
 function Un(e, t) {
-  let [n, r] = Z(),
+  let [n, r] = X(),
     i = (0, F.useRef)(null),
     a = (0, F.useRef)(!0),
-    o = Q(t);
+    o = Z(t);
   return (
     (0, F.useEffect)(() => {
       let e = a.current;
@@ -1924,7 +1924,7 @@ function Wn(e) {
   let { player: t, controlsVisible: n, category: r, title: i } = e,
     a = gn(`standard`, t, n);
   if (r == 0 || !i) return null;
-  let o = v(Mn, a && !n && `lwGDx-ob6f4-`, n && `FEfadjF0-XY-`);
+  let o = x(Mn, a && !n && `lwGDx-ob6f4-`, n && `FEfadjF0-XY-`);
   return (0, I.jsx)(`div`, {
     className: o,
     children: (0, I.jsx)(hn, { category: r, title: i }),
@@ -1991,8 +1991,8 @@ function qn(e) {
 }
 function Jn(e) {
   let { player: t } = e,
-    n = Q(t),
-    r = X(gt(t)),
+    n = Z(t),
+    r = dt(_t(t)),
     i = n ? (0, I.jsx)(L, {}) : (0, I.jsx)(R, {});
   return (0, I.jsx)(`div`, { className: Pn, ...r, children: i });
 }
@@ -2010,10 +2010,10 @@ var Yn = `_3uW6UUMmrCg-`,
 function or(e) {
   let { player: t, category: n, title: r } = e,
     [i, a] = sr(t, !1),
-    o = Q(t),
+    o = Z(t),
     s = cr(t, a),
-    c = gt(t),
-    [l, u, d, f] = pt(t),
+    c = _t(t),
+    [l, u, d, f] = mt(t),
     p = (0, F.useCallback)(() => {
       (f(), a());
     }, [f, a]),
@@ -2023,26 +2023,26 @@ function or(e) {
       },
       [t],
     ),
-    h = (0, F.useRef)(null),
-    [g, _] = (0, F.useState)(!1),
-    y = J(g, _, h),
+    g = (0, F.useRef)(null),
+    [_, v] = (0, F.useState)(!1),
+    y = J(_, v, g),
     b = l ? `#TrailerPlayer_Unmute_Tooltip` : `#TrailerPlayer_Mute_Tooltip`,
-    x = o ? `#TrailerPlayer_Play_Tooltip` : `#TrailerPlayer_Pause_Tooltip`,
-    S = v(Xn, i && `wXx6UBVpmP0-`);
+    S = o ? `#TrailerPlayer_Play_Tooltip` : `#TrailerPlayer_Pause_Tooltip`,
+    C = x(Xn, i && `wXx6UBVpmP0-`);
   return (0, I.jsx)(q.Provider, {
     value: y,
-    children: (0, I.jsxs)(ee, {
+    children: (0, I.jsxs)(k, {
       className: Yn,
       focusable: !0,
       onClick: m,
-      onOKActionDescription: A.Localize(x),
+      onOKActionDescription: h.Localize(S),
       onOKButton: c,
       onSecondaryButton: p,
-      onSecondaryActionDescription: A.Localize(b),
+      onSecondaryActionDescription: h.Localize(b),
       onButtonDown: s,
       children: [
         (0, I.jsxs)(`div`, {
-          className: S,
+          className: C,
           children: [
             (0, I.jsx)(ur, {}),
             (0, I.jsxs)(`div`, {
@@ -2056,7 +2056,7 @@ function or(e) {
                       className: tr,
                       children: [
                         (0, I.jsx)(mn, { player: t }),
-                        (0, I.jsx)(en, { player: t }),
+                        (0, I.jsx)(tn, { player: t }),
                       ],
                     }),
                     (0, I.jsx)(`div`, {
@@ -2075,15 +2075,15 @@ function or(e) {
           category: n,
           title: r,
         }),
-        (0, I.jsx)(`div`, { ref: h, className: void 0 }),
+        (0, I.jsx)(`div`, { ref: g, className: void 0 }),
       ],
     }),
   });
 }
 function sr(e, t) {
-  let [n, r] = Z(),
+  let [n, r] = X(),
     i = (0, F.useRef)(!0),
-    a = Q(e);
+    a = Z(e);
   return (
     (0, F.useEffect)(() => {
       let e = i.current;
@@ -2100,10 +2100,10 @@ function sr(e, t) {
 function cr(e, t) {
   return (0, F.useCallback)(
     (n) => {
-      if (n.detail.button == E.TRIGGER_LEFT && e) {
+      if (n.detail.button == te.TRIGGER_LEFT && e) {
         let r = Math.max(0, e.GetPlaybackTime() - 10);
         (e.Seek(r), t(), n.preventDefault(), n.stopPropagation());
-      } else if (n.detail.button == E.TRIGGER_RIGHT && e) {
+      } else if (n.detail.button == te.TRIGGER_RIGHT && e) {
         let r = Math.min(e.GetTimelineDuration(), e.GetPlaybackTime() + 10);
         (e.Seek(r), t(), n.preventDefault(), n.stopPropagation());
       }
@@ -2115,7 +2115,7 @@ function lr(e) {
   let { player: t, controlsVisible: n, category: r, title: i } = e,
     a = gn(`standard`, t, n);
   if (r == 0 || !i) return null;
-  let o = v(Zn, a && `wXx6UBVpmP0-`);
+  let o = x(Zn, a && `wXx6UBVpmP0-`);
   return (0, I.jsx)(`div`, {
     className: o,
     children: (0, I.jsx)(`div`, {
@@ -2158,52 +2158,46 @@ function mr(e) {
     uiMode: f,
     altText: p,
     title: m,
-    category: h,
-    statsURL: g,
-    muteWhenAutoplayBlocked: _,
+    category: g,
+    statsURL: _,
+    muteWhenAutoplayBlocked: v,
     localContext: y,
-    focus: ee,
+    focus: b,
   } = e;
-  ((m ||= ``), (h ||= 0));
-  let [b, x] = Pe(n, r, i, g, l, u, d);
-  (hr(t, x), Fe(x, !!_));
-  let [S, C] = gr(x),
-    w = U(),
-    te = y && w ? w.refFullscreen : null,
-    T = de(S, te),
-    E = Ie(x, !!o),
-    ne = E ? void 0 : b,
-    D = {};
-  C && ((D.width = `${C.nWidth}px`), (D.height = `${C.nHeight}px`));
-  let O = c(() => x.IsBuffering());
+  ((m ||= ``), (g ||= 0));
+  let [S, C] = Pe(n, r, i, _, l, u, d);
+  (hr(t, C), Fe(C, !!v));
+  let [ee, w] = gr(C),
+    T = U(),
+    E = y && T ? T.refFullscreen : null,
+    te = re(ee, E),
+    D = Ie(C, !!o),
+    ne = D ? void 0 : S,
+    O = {};
+  w && ((O.width = `${w.nWidth}px`), (O.height = `${w.nHeight}px`));
+  let k = c(() => C.IsBuffering());
   (F.useEffect(() => {
-    O || (s && s());
-  }, [O, s]),
-    F.use(A.Ready()));
-  let re = v(Ee, fr);
+    k || (s && s());
+  }, [k, s]),
+    F.use(h.Ready()));
+  let ie = x(Ee, fr);
   return (0, I.jsxs)(`div`, {
-    ref: T,
-    className: re,
+    ref: te,
+    className: ie,
     "data-trailer-player": !0,
     children: [
       (0, I.jsx)(`video`, {
         ref: ne,
-        style: D,
+        style: O,
         controls: !1,
         playsInline: !0,
         "aria-label": p,
         crossOrigin: `anonymous`,
       }),
-      (0, I.jsx)(_r, {
-        player: x,
-        uiMode: f,
-        category: h,
-        title: m,
-        focus: ee,
-      }),
-      (0, I.jsx)(vr, { player: x }),
-      !E && (0, I.jsx)(yr, { player: x, screenshot: a }),
-      !E && (0, I.jsx)(fn, { player: x }),
+      (0, I.jsx)(_r, { player: C, uiMode: f, category: g, title: m, focus: b }),
+      (0, I.jsx)(vr, { player: C }),
+      !D && (0, I.jsx)(yr, { player: C, screenshot: a }),
+      !D && (0, I.jsx)(fn, { player: C }),
     ],
   });
 }
@@ -2237,19 +2231,19 @@ function gr(e) {
   let t = (0, F.useRef)(null),
     n = (0, F.useRef)(null),
     r = (0, F.useRef)(null),
-    i = S(),
+    i = p(),
     a = (0, F.useCallback)(() => {
       let e = n.current,
         a = t.current;
       if (!e || !a) return;
-      let [o, s] = te(a.nWidth, a.nHeight, e.nWidth, e.nHeight);
+      let [o, s] = ge(a.nWidth, a.nHeight, e.nWidth, e.nHeight);
       ((o = e.nWidth - o < 2 ? e.nWidth : Math.ceil(o)),
         (s = e.nHeight - s < 2 ? e.nHeight : Math.ceil(s)));
       let c = r.current;
       (c && c.nWidth == o && c.nHeight == s) ||
         ((r.current = { nWidth: o, nHeight: s }), i());
     }, [t, n, r, i]);
-  _t(
+  vt(
     e,
     (0, F.useCallback)(
       (e) => {
@@ -2268,14 +2262,14 @@ function gr(e) {
     },
     [n, a],
   );
-  return [me(o), r.current];
+  return [g(o), r.current];
 }
 function _r(e) {
   let { player: t, uiMode: n, category: r, title: i, focus: a } = e,
-    o = fe(),
-    s = P();
+    o = xe(),
+    s = A();
   return (
-    (n && n != `auto`) || (n = he() || s ? `touch` : o ? `gamepad` : `desktop`),
+    (n && n != `auto`) || (n = b() || s ? `touch` : o ? `gamepad` : `desktop`),
     n == `touch`
       ? (0, I.jsx)(Vn, { player: t, category: r, title: i })
       : n == `gamepad`
@@ -2301,7 +2295,7 @@ function vr(e) {
       return () => window.clearTimeout(e);
     }, [i, r]));
   let a = n != `norender`,
-    o = v(De, n == `fadein` && `ZxF0VUYsuGU-`);
+    o = x(De, n == `fadein` && `ZxF0VUYsuGU-`);
   return (0, I.jsx)(`div`, {
     className: o,
     children: a && (0, I.jsx)(l, { size: `large`, position: `center` }),
@@ -2310,7 +2304,7 @@ function vr(e) {
 function yr(e) {
   let { player: t, screenshot: n } = e,
     r = c(() => t.GetUserInputNeeded()),
-    i = ie(r, dr),
+    i = he(r, dr),
     [a, o] = (0, F.useState)(!1),
     s = F.useCallback(() => {
       (t.UserInputReceived(), o(!0));
@@ -2324,7 +2318,7 @@ function yr(e) {
     !i)
   )
     return null;
-  F.use(A.Ready());
+  F.use(h.Ready());
   let l = {};
   return (
     n && (l.backgroundImage = `url('${n}')`),
@@ -2333,13 +2327,13 @@ function yr(e) {
       className: Oe,
       role: `button`,
       tabIndex: 0,
-      "aria-label": A.Localize(`#TrailerPlayer_Play_Tooltip`),
+      "aria-label": h.Localize(`#TrailerPlayer_Play_Tooltip`),
       onClick: s,
       onKeyDown: (e) => {
         (e.key === `Enter` || e.key === ` `) && (e.preventDefault(), s());
       },
       children: (0, I.jsx)(`div`, {
-        className: v(ke, a && `_5fVtqw5G7SE-`),
+        className: x(ke, a && `_5fVtqw5G7SE-`),
         children: (0, I.jsx)(L, {}),
       }),
     })
@@ -2370,10 +2364,10 @@ function wr(e) {
     n == null || r == 0)
   )
     return;
-  let s = r == 1 ? x.Localize(`#StoreTrailer_Title_TrailerPreview`) : Lt(n);
+  let s = r == 1 ? be.Localize(`#StoreTrailer_Title_TrailerPreview`) : Rt(n);
   return (0, I.jsx)(`div`, {
-    className: v({ [xr]: !0, [Cr]: a }),
-    children: x.LocalizeReact(
+    className: x({ [xr]: !0, [Cr]: a }),
+    children: be.LocalizeReact(
       `#StoreTrailer_Title_Combiner`,
       (0, I.jsx)(`span`, { className: Sr, children: s }),
       t,
@@ -2381,14 +2375,14 @@ function wr(e) {
   });
 }
 export {
-  tn as a,
+  nn as a,
   ct as c,
   Be as d,
   U as f,
   L as g,
   z as h,
-  nn as i,
-  Z as l,
+  $ as i,
+  X as l,
   je as m,
   br as n,
   ut as o,

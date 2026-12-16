@@ -2265,7 +2265,12 @@ function Z(e) {
   return e.GetSaleURL(t?.GetCreatorHomeURL(`developer`));
 }
 function Q(e) {
-  if (!e) return;
+  if (
+    !e ||
+    typeof document > `u` ||
+    !document.getElementById(`application_config`)
+  )
+    return;
   let t = s(`creator_home_list_info`, `application_config`);
   if (typeof t != `object` || !t || Array.isArray(t)) return;
   let n = t[e];

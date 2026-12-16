@@ -2,8 +2,8 @@
  ****/
 
 import { At as e, cn as t, vt as n } from "./chunk~de7f2df91c.js";
-import { r } from "./chunk~25a6634263.js";
-import { t as i } from "./chunk~9aa05d2c7d.js";
+import { t as r } from "./chunk~9aa05d2c7d.js";
+import { t as i } from "./chunk~bd90a5fce7.js";
 import { t as a } from "./chunk~eefd71512b.js";
 import { r as o } from "./chunk~7b4b9eb713.js";
 var s = t(e()),
@@ -20,10 +20,10 @@ function u(e) {
         (async () => {
           let e = [];
           for (let n = 0; n < t.length; n += 10) {
-            let r = t
+            let i = t
                 .slice(n, n + 10)
-                .map((e) => i.fetchQuery(o(Number(e.accountid)))),
-              a = await Promise.all(r);
+                .map((e) => r.fetchQuery(o(Number(e.accountid)))),
+              a = await Promise.all(i);
             e.push(...a);
             let s = [...e].sort(
               (e, t) => t.GetNumFollowers() - e.GetNumFollowers(),
@@ -35,7 +35,7 @@ function u(e) {
     }, [t]),
     !f || !t
       ? (0, l.jsx)(a, {})
-      : (0, l.jsxs)(r, {
+      : (0, l.jsxs)(i, {
           children: [
             n &&
               (0, l.jsxs)(`span`, {

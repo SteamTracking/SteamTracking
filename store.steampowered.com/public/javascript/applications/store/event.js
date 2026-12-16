@@ -11,7 +11,6 @@ const __vite__mapDeps = (
       "./chunk~6b8ddcaac8.js",
       "./chunk~68b7e78d68.js",
       "./chunk~f57d770d64.js",
-      "./chunk~e867464c75.js",
       "./chunk~521597d5f9.js",
       "./main.js",
       "../../../css/applications/store/chunk~bcf59b1f6b.css",
@@ -104,238 +103,238 @@ import {
   l as h,
 } from "./chunk~01cfc309bf.js";
 import {
-  Ft as g,
-  Js as _,
+  Bt as g,
+  Kn as _,
+  Kt as ee,
   Lt as v,
-  Pt as y,
-  Un as b,
-  Ut as ee,
-  Yt as te,
-  ft as ne,
-  qs as re,
+  Qt as y,
+  Rt as te,
+  Xs as ne,
+  Zs as re,
+  ht as ie,
 } from "./chunk~6b8ddcaac8.js";
 import {
-  I as ie,
-  L as ae,
-  P as oe,
-  Q as se,
-  W as ce,
-  nt as le,
+  I as ae,
+  L as oe,
+  P as se,
+  Q as ce,
+  W as le,
+  nt as b,
   o as ue,
 } from "./chunk~f57d770d64.js";
 import {
   C as de,
-  D as x,
-  E as S,
-  K as fe,
-  O as C,
-  S as w,
-  T,
-  b as pe,
-  gt as me,
-  k as he,
-  m as ge,
-  p as _e,
-  q as ve,
-  t as ye,
-  w as E,
-  x as D,
-  y as be,
+  E as x,
+  G as fe,
+  K as pe,
+  S,
+  T as C,
+  _ as me,
+  b as he,
+  ht as ge,
+  k as _e,
+  m as ve,
+  p as ye,
+  t as be,
+  v as xe,
+  w,
+  x as Se,
+  y as T,
 } from "./chunk~3135e25ddf.js";
-import { t as xe } from "./chunk~751f63337e.js";
-import { A as Se, S as Ce } from "./chunk~4eed35ad1f.js";
-import { u as we } from "./chunk~8c66e1c7a5.js";
-import { a as Te } from "./chunk~7b4b9eb713.js";
+import { t as Ce } from "./chunk~751f63337e.js";
+import { A as we, S as Te } from "./chunk~4eed35ad1f.js";
+import { u as Ee } from "./chunk~8c66e1c7a5.js";
+import { a as De } from "./chunk~7b4b9eb713.js";
 import {
-  $ as Ee,
-  At as De,
-  B as Oe,
-  Bt as ke,
-  C as Ae,
-  Ct as je,
-  D as Me,
-  Dt as Ne,
-  E as Pe,
-  F as Fe,
-  G as Ie,
-  I as Le,
-  J as Re,
-  K as ze,
-  M as Be,
-  O as Ve,
-  Q as He,
-  R as Ue,
-  Rt as We,
-  S as Ge,
-  St as Ke,
-  Tt as qe,
-  U as Je,
-  V as Ye,
-  X as Xe,
-  Y as Ze,
-  Z as Qe,
-  _t as $e,
-  c as et,
-  ct as tt,
-  d as nt,
-  et as rt,
-  f as it,
-  ft as at,
-  it as ot,
-  lt as st,
-  mt as ct,
-  nt as lt,
-  o as ut,
-  ot as dt,
-  r as ft,
-  rt as pt,
-  s as mt,
-  st as ht,
-  tt as gt,
-  u as _t,
-  ut as vt,
-  w as yt,
-  wt as bt,
-  x as xt,
-  xt as St,
-  yt as Ct,
-  z as wt,
-  zt as Tt,
+  $ as Oe,
+  At as ke,
+  B as Ae,
+  Bt as je,
+  C as Me,
+  Ct as Ne,
+  D as Pe,
+  Dt as Fe,
+  E as Ie,
+  F as Le,
+  G as Re,
+  I as ze,
+  J as Be,
+  K as Ve,
+  M as He,
+  O as Ue,
+  Q as We,
+  R as Ge,
+  Rt as Ke,
+  S as qe,
+  St as Je,
+  Tt as Ye,
+  U as Xe,
+  V as Ze,
+  X as Qe,
+  Y as $e,
+  Z as et,
+  _t as tt,
+  c as nt,
+  ct as rt,
+  d as it,
+  et as at,
+  f as ot,
+  ft as st,
+  it as ct,
+  lt,
+  mt as ut,
+  nt as dt,
+  o as ft,
+  ot as pt,
+  r as mt,
+  rt as ht,
+  s as gt,
+  st as _t,
+  tt as vt,
+  u as yt,
+  ut as bt,
+  w as xt,
+  wt as St,
+  x as Ct,
+  xt as wt,
+  yt as Tt,
+  z as Et,
+  zt as Dt,
 } from "./chunk~cf3721cc1c.js";
 import {
-  a as Et,
-  c as Dt,
-  n as O,
-  r as Ot,
-  s as kt,
-  t as At,
+  a as Ot,
+  c as kt,
+  n as E,
+  r as At,
+  s as jt,
+  t as Mt,
 } from "./chunk~673650a653.js";
 import "./chunk~8681f5c764.js";
-import { i as jt } from "./chunk~2f085f1384.js";
-import { t as Mt } from "./chunk~f4c928a27a.js";
-import { t as Nt } from "./chunk~92931c6310.js";
+import { i as Nt } from "./chunk~2f085f1384.js";
+import { t as Pt } from "./chunk~f4c928a27a.js";
+import { t as Ft } from "./chunk~92931c6310.js";
 import {
-  a as Pt,
-  i as Ft,
-  n as It,
-  o as Lt,
-  r as Rt,
-  t as k,
+  a as It,
+  i as Lt,
+  n as Rt,
+  o as zt,
+  r as Bt,
+  t as D,
 } from "./chunk~af36c62e9f.js";
-import { t as A } from "./chunk~eefd71512b.js";
-import { a as zt } from "./chunk~e867464c75.js";
+import { t as O } from "./chunk~eefd71512b.js";
 import {
-  N as Bt,
-  _ as Vt,
-  b as Ht,
-  g as Ut,
-  h as Wt,
-  i as Gt,
-  m as Kt,
-  o as qt,
-  w as Jt,
-  y as Yt,
+  N as Vt,
+  _ as Ht,
+  b as Ut,
+  g as Wt,
+  h as Gt,
+  i as Kt,
+  m as qt,
+  o as Jt,
+  w as Yt,
+  y as Xt,
 } from "./chunk~2f8c67b4de.js";
-import { t as Xt } from "./chunk~466a63c735.js";
-import { n as Zt } from "./chunk~0111fcd096.js";
-import { a as Qt, o as $t } from "./chunk~5a091db425.js";
-import { s as en } from "./chunk~6cf3fe3e07.js";
-import { a as tn, r as nn } from "./chunk~e70aabe4d7.js";
-import { r as rn } from "./chunk~21cdc464a1.js";
-import { n as an } from "./chunk~710e3cfd2f.js";
-import { _ as on, n as sn, v as cn } from "./chunk~3ea79bd96d.js";
-import { n as ln } from "./chunk~a7c5e71e12.js";
-import { n as un, r as dn } from "./chunk~221bff5eed.js";
-import { a as fn } from "./chunk~3720b337f3.js";
-import { t as pn } from "./chunk~d902bc74d6.js";
-import { t as mn } from "./chunk~e60a8972cb.js";
-import { n as j } from "./chunk~fc8a9e4879.js";
+import { t as Zt } from "./chunk~466a63c735.js";
+import { n as Qt } from "./chunk~0111fcd096.js";
+import { a as $t, o as en } from "./chunk~5a091db425.js";
+import { s as tn } from "./chunk~6cf3fe3e07.js";
+import { a as nn, r as rn } from "./chunk~e70aabe4d7.js";
+import { r as an } from "./chunk~21cdc464a1.js";
+import { n as on } from "./chunk~710e3cfd2f.js";
+import { _ as sn, n as cn, v as ln } from "./chunk~3ea79bd96d.js";
+import { n as un } from "./chunk~a7c5e71e12.js";
+import { n as dn, r as fn } from "./chunk~221bff5eed.js";
+import { a as pn } from "./chunk~3720b337f3.js";
+import { t as mn } from "./chunk~d902bc74d6.js";
+import { t as hn } from "./chunk~e60a8972cb.js";
+import { n as k } from "./chunk~fc8a9e4879.js";
 import {
-  $v as hn,
-  AS as M,
-  Ar as gn,
-  Dl as _n,
-  ES as vn,
-  Eb as yn,
-  Ec as bn,
-  Fc as N,
-  Hc as xn,
-  IS as Sn,
-  Il as Cn,
-  Ka as wn,
-  Ku as Tn,
-  Lb as P,
-  Ln as En,
-  Lr as Dn,
-  Nd as On,
-  Ob as kn,
-  Ol as An,
-  Pu as jn,
-  Qu as F,
-  Qy as I,
-  R as Mn,
-  Rb as Nn,
-  Rn as Pn,
-  Ss as Fn,
-  St as In,
-  TS as Ln,
-  To as Rn,
-  Ub as zn,
-  Un as Bn,
-  V as Vn,
-  Vr as L,
-  Wn as Hn,
-  Wv as Un,
-  Xr as Wn,
-  Zb as Gn,
-  Zr as Kn,
-  Zu as qn,
-  _l as Jn,
-  _r as Yn,
-  as as Xn,
-  bs as Zn,
-  bx as R,
-  cS as Qn,
-  cx as $n,
-  dc as er,
-  eS as z,
-  ec as tr,
-  es as nr,
-  ex as rr,
-  fb as ir,
-  gr as ar,
-  hb as or,
-  jr as sr,
-  ju as cr,
-  kl as lr,
-  lS as ur,
-  lr as dr,
-  ls as fr,
-  lx as pr,
-  mb as mr,
-  mr as hr,
-  nl as gr,
-  ns as _r,
-  nu as B,
-  ob as vr,
-  ox as yr,
-  pl as br,
-  pr as xr,
-  qb as V,
-  rb as Sr,
-  rx as Cr,
-  sa as wr,
-  sb as H,
-  sl as U,
-  sr as Tr,
-  t as Er,
-  vb as Dr,
-  vr as Or,
-  vx as W,
-  xr as kr,
-  yo as Ar,
-  zr as jr,
-  zv as Mr,
+  $l as gn,
+  $r as A,
+  Al as _n,
+  Ar as vn,
+  B as yn,
+  DS as bn,
+  Dx as xn,
+  Eb as j,
+  Er as Sn,
+  Es as Cn,
+  Fo as wn,
+  GS as Tn,
+  Gb as En,
+  Gl as Dn,
+  Hr as On,
+  Ju as kn,
+  Kl as An,
+  L as jn,
+  Lb as Mn,
+  Ls as Nn,
+  Lx as M,
+  Nb as Pn,
+  Nr as Fn,
+  OS as In,
+  Oc as Ln,
+  Or as Rn,
+  Ox as zn,
+  Pb as Bn,
+  Pl as Vn,
+  Qc as N,
+  Qd as Hn,
+  Sb as Un,
+  Ss as Wn,
+  Sx as Gn,
+  Tb as Kn,
+  Tr as qn,
+  Tt as Jn,
+  Tx as Yn,
+  Uc as Xn,
+  Ur as Zn,
+  Vo as Qn,
+  WS as $n,
+  Wl as er,
+  Xn as tr,
+  YS as P,
+  Yn as nr,
+  Yr as rr,
+  Zr as ir,
+  Zu as ar,
+  _b as F,
+  _c as or,
+  _s as sr,
+  al as I,
+  ba as cr,
+  ci as L,
+  cn as lr,
+  cx as ur,
+  fx as R,
+  gx as dr,
+  hd as z,
+  iy as fr,
+  jb as pr,
+  kr as mr,
+  ld as hr,
+  li as gr,
+  lo as _r,
+  ly as vr,
+  md as yr,
+  nr as br,
+  nx as B,
+  qb as xr,
+  rx as Sr,
+  t as Cr,
+  tC as wr,
+  tr as Tr,
+  vy as Er,
+  wl as V,
+  xr as Dr,
+  yS as H,
+  yl as Or,
+  yr as kr,
+  ys as Ar,
+  yu as U,
+  yx as jr,
+  zs as Mr,
+  zx as W,
 } from "./main.js";
 import { n as Nr, r as Pr, t as G } from "./chunk~437071091c.js";
 import { t as Fr } from "./chunk~6eb508043a.js";
@@ -345,42 +344,42 @@ var K = e(i(), 1),
   q = f();
 function Vr(e) {
   let { events: t, clanAccountID: n, onViewAll: r, children: i } = e,
-    { data: a } = we(n);
+    { data: a } = Ee(n);
   return !t.length || !a
     ? null
-    : (0, q.jsx)(U, {
+    : (0, q.jsx)(V, {
         children: (0, q.jsxs)(`div`, {
-          className: N(cn, `OtherEventsCtn`),
+          className: N(ln, `OtherEventsCtn`),
           children: [
             (0, q.jsxs)(`div`, {
-              className: Vt,
+              className: Ht,
               children: [
                 (0, q.jsx)(`div`, {
-                  className: N(Ut, `EventSectionTitle`),
-                  children: ir(`#EventBrowse_MoreEventsTitle`, a.group_name),
+                  className: N(Wt, `EventSectionTitle`),
+                  children: pr(`#EventBrowse_MoreEventsTitle`, a.group_name),
                 }),
-                (0, q.jsx)(`div`, { className: Wt, children: `\xA0` }),
+                (0, q.jsx)(`div`, { className: Gt, children: `\xA0` }),
                 r
-                  ? (0, q.jsx)(xn, {
+                  ? (0, q.jsx)(I, {
                       focusable: !0,
-                      className: Kt,
+                      className: qt,
                       onActivate: r,
-                      children: H(`#EventBrowse_MoreEventsBtn`),
+                      children: j(`#EventBrowse_MoreEventsBtn`),
                     })
-                  : (0, q.jsx)(Ot, {
+                  : (0, q.jsx)(At, {
                       eventModel: t[0],
-                      route: O.k_eViewWebSiteHub,
-                      className: Kt,
-                      children: H(`#EventBrowse_MoreEventsBtn`),
+                      route: E.k_eViewWebSiteHub,
+                      className: qt,
+                      children: j(`#EventBrowse_MoreEventsBtn`),
                     }),
               ],
             }),
-            (0, q.jsx)(xn, {
-              className: on,
+            (0, q.jsx)(I, {
+              className: sn,
               "flow-children": `row`,
-              navEntryPreferPosition: An.PREFERRED_CHILD,
+              navEntryPreferPosition: Dn.PREFERRED_CHILD,
               children: t.map((e) =>
-                (0, q.jsx)(he, { event: e }, e.AnnouncementGID),
+                (0, q.jsx)(_e, { event: e }, e.AnnouncementGID),
               ),
             }),
             i,
@@ -390,93 +389,93 @@ function Vr(e) {
 }
 var J = {};
 ((J.arabic = () =>
-  P(() => import(`./chunk~4ff60cec4c.js`), [], import.meta.url)),
+  B(() => import(`./chunk~4ff60cec4c.js`), [], import.meta.url)),
   (J.brazilian = () =>
-    P(() => import(`./chunk~62cdd1b5b7.js`), [], import.meta.url)),
+    B(() => import(`./chunk~62cdd1b5b7.js`), [], import.meta.url)),
   (J.bulgarian = () =>
-    P(() => import(`./chunk~965712f9ec.js`), [], import.meta.url)),
+    B(() => import(`./chunk~965712f9ec.js`), [], import.meta.url)),
   (J.czech = () =>
-    P(() => import(`./chunk~b333653d43.js`), [], import.meta.url)),
+    B(() => import(`./chunk~b333653d43.js`), [], import.meta.url)),
   (J.danish = () =>
-    P(() => import(`./chunk~9646e18d0e.js`), [], import.meta.url)),
+    B(() => import(`./chunk~9646e18d0e.js`), [], import.meta.url)),
   (J.dutch = () =>
-    P(() => import(`./chunk~80fab0f5a6.js`), [], import.meta.url)),
+    B(() => import(`./chunk~80fab0f5a6.js`), [], import.meta.url)),
   (J.english = () =>
-    P(() => import(`./chunk~9984759367.js`), [], import.meta.url)),
+    B(() => import(`./chunk~9984759367.js`), [], import.meta.url)),
   (J.filipino = () =>
-    P(() => import(`./chunk~aa0724eeff.js`), [], import.meta.url)),
+    B(() => import(`./chunk~aa0724eeff.js`), [], import.meta.url)),
   (J.finnish = () =>
-    P(() => import(`./chunk~0eda901494.js`), [], import.meta.url)),
+    B(() => import(`./chunk~0eda901494.js`), [], import.meta.url)),
   (J.french = () =>
-    P(() => import(`./chunk~5138103270.js`), [], import.meta.url)),
+    B(() => import(`./chunk~5138103270.js`), [], import.meta.url)),
   (J.german = () =>
-    P(() => import(`./chunk~4de62a836c.js`), [], import.meta.url)),
+    B(() => import(`./chunk~4de62a836c.js`), [], import.meta.url)),
   (J.greek = () =>
-    P(() => import(`./chunk~7348634ddb.js`), [], import.meta.url)),
+    B(() => import(`./chunk~7348634ddb.js`), [], import.meta.url)),
   (J.hungarian = () =>
-    P(() => import(`./chunk~cb3c8087e9.js`), [], import.meta.url)),
+    B(() => import(`./chunk~cb3c8087e9.js`), [], import.meta.url)),
   (J.indonesian = () =>
-    P(() => import(`./chunk~592e04efaf.js`), [], import.meta.url)),
+    B(() => import(`./chunk~592e04efaf.js`), [], import.meta.url)),
   (J.italian = () =>
-    P(() => import(`./chunk~8c95e9ee59.js`), [], import.meta.url)),
+    B(() => import(`./chunk~8c95e9ee59.js`), [], import.meta.url)),
   (J.japanese = () =>
-    P(() => import(`./chunk~54e13d714d.js`), [], import.meta.url)),
+    B(() => import(`./chunk~54e13d714d.js`), [], import.meta.url)),
   (J.koreana = () =>
-    P(() => import(`./chunk~f03929c44f.js`), [], import.meta.url)),
+    B(() => import(`./chunk~f03929c44f.js`), [], import.meta.url)),
   (J.latam = () =>
-    P(() => import(`./chunk~aeaf280e01.js`), [], import.meta.url)),
+    B(() => import(`./chunk~aeaf280e01.js`), [], import.meta.url)),
   (J.malay = () =>
-    P(() => import(`./chunk~1483ad3bff.js`), [], import.meta.url)),
+    B(() => import(`./chunk~1483ad3bff.js`), [], import.meta.url)),
   (J.norwegian = () =>
-    P(() => import(`./chunk~1d9ca40add.js`), [], import.meta.url)),
+    B(() => import(`./chunk~1d9ca40add.js`), [], import.meta.url)),
   (J.polish = () =>
-    P(() => import(`./chunk~59d99c0c5c.js`), [], import.meta.url)),
+    B(() => import(`./chunk~59d99c0c5c.js`), [], import.meta.url)),
   (J.portuguese = () =>
-    P(() => import(`./chunk~4772fce186.js`), [], import.meta.url)),
+    B(() => import(`./chunk~4772fce186.js`), [], import.meta.url)),
   (J.romanian = () =>
-    P(() => import(`./chunk~474180feaf.js`), [], import.meta.url)),
+    B(() => import(`./chunk~474180feaf.js`), [], import.meta.url)),
   (J.russian = () =>
-    P(() => import(`./chunk~bd165a9bd8.js`), [], import.meta.url)),
+    B(() => import(`./chunk~bd165a9bd8.js`), [], import.meta.url)),
   (J.sc_schinese = () =>
-    P(() => import(`./chunk~71e050c990.js`), [], import.meta.url)),
+    B(() => import(`./chunk~71e050c990.js`), [], import.meta.url)),
   (J.schinese = () =>
-    P(() => import(`./chunk~14f321c4bb.js`), [], import.meta.url)),
+    B(() => import(`./chunk~14f321c4bb.js`), [], import.meta.url)),
   (J.spanish = () =>
-    P(() => import(`./chunk~cde53ebcf0.js`), [], import.meta.url)),
+    B(() => import(`./chunk~cde53ebcf0.js`), [], import.meta.url)),
   (J.swedish = () =>
-    P(() => import(`./chunk~904fbd4daf.js`), [], import.meta.url)),
+    B(() => import(`./chunk~904fbd4daf.js`), [], import.meta.url)),
   (J.tchinese = () =>
-    P(() => import(`./chunk~6a4fd6dc09.js`), [], import.meta.url)),
+    B(() => import(`./chunk~6a4fd6dc09.js`), [], import.meta.url)),
   (J.thai = () =>
-    P(() => import(`./chunk~c907a83cae.js`), [], import.meta.url)),
+    B(() => import(`./chunk~c907a83cae.js`), [], import.meta.url)),
   (J.turkish = () =>
-    P(() => import(`./chunk~b7832a75ba.js`), [], import.meta.url)),
+    B(() => import(`./chunk~b7832a75ba.js`), [], import.meta.url)),
   (J.ukrainian = () =>
-    P(() => import(`./chunk~5cdf85606d.js`), [], import.meta.url)),
+    B(() => import(`./chunk~5cdf85606d.js`), [], import.meta.url)),
   (J.vietnamese = () =>
-    P(() => import(`./chunk~f8bf01115c.js`), [], import.meta.url)));
+    B(() => import(`./chunk~f8bf01115c.js`), [], import.meta.url)));
 async function Hr(e) {
   if (J[e]) return await J[e]();
 }
-var Ur = Nn(Hr);
+var Ur = Sr(Hr);
 function Wr(e) {
   let { appid: t } = e,
-    { data: n } = Un(t ? { appid: t } : void 0);
-  return !t || !yr.logged_in || n?.type != 12
+    { data: n } = vr(t ? { appid: t } : void 0);
+  return !t || !Yn.logged_in || n?.type != 12
     ? null
     : (0, q.jsx)(Gr, { appid: t });
 }
 function Gr(e) {
-  return Ce(e.appid) === !1
+  return Te(e.appid) === !1
     ? (0, q.jsxs)(`div`, {
-        className: ht,
+        className: _t,
         children: [
           (0, q.jsx)(`span`, {
-            className: st,
+            className: lt,
             children: Ur.Localize(`#PartnerEvents_PlaytestOnly_Header`),
           }),
           (0, q.jsx)(`span`, {
-            className: tt,
+            className: rt,
             children: Ur.Localize(`#PartnerEvents_PlaytestOnly_Detail`),
           }),
         ],
@@ -493,22 +492,22 @@ var Kr = d((e) => {
         postbody: o,
         footer: s,
       } = e,
-      c = nn(t, `background`, n),
-      { data: l } = hn(t.appid ? { appid: t.appid } : void 0),
-      { data: u } = we(t.clanSteamID.GetAccountID()),
+      c = rn(t, `background`, n),
+      { data: l } = Er(t.appid ? { appid: t.appid } : void 0),
+      { data: u } = Ee(t.clanSteamID.GetAccountID()),
       d = t.BIsImageSafeForAllAges(`background`, n, {
         bAppHasAgeSafeScreenshots: (l?.all_ages_screenshots?.length ?? 0) > 0,
         clanInfo: u ?? void 0,
       }),
-      f = `lang_` + vn(n),
+      f = `lang_` + Tn(n),
       p = !!c && t.BImageNeedScreenshotFallback(`background`, n);
-    return (0, q.jsxs)(xn, {
-      scrollIntoViewType: lr.NoTransformSparseContent,
+    return (0, q.jsxs)(I, {
+      scrollIntoViewType: An.NoTransformSparseContent,
       className: N(
-        pt,
+        ht,
         f,
-        Jt,
-        d ? Pe : Me,
+        Yt,
+        d ? Ie : Pe,
         !c && `u0Scnt9OeIA-`,
         p && `udKyBXdwthE-`,
       ),
@@ -518,17 +517,17 @@ var Kr = d((e) => {
         (0, q.jsx)(Wr, { appid: t.appid }),
         (0, q.jsx)(qr, { strImageURL: c }),
         (0, q.jsx)(Jr, { strImageURL: c, body: a, postbody: o }),
-        !!s && (0, q.jsx)(U, { children: s }),
+        !!s && (0, q.jsx)(V, { children: s }),
       ],
     });
   }),
   qr = (e) => {
     let { strImageURL: t } = e;
     return (0, q.jsxs)(`div`, {
-      className: ze,
+      className: Ve,
       children: [
         (0, q.jsx)(`div`, {
-          className: Ie,
+          className: Re,
           children:
             t &&
             (0, q.jsxs)(q.Fragment, {
@@ -557,24 +556,24 @@ var Kr = d((e) => {
   Jr = (e) => {
     let { body: t, postbody: n, strImageURL: r } = e;
     return (0, q.jsxs)(`div`, {
-      className: Oe,
+      className: Ae,
       children: [
-        (0, q.jsx)(`div`, { className: Ue }),
+        (0, q.jsx)(`div`, { className: Ge }),
         (0, q.jsxs)(`div`, {
-          className: Ye,
+          className: Ze,
           children: [
             (0, q.jsxs)(`div`, {
-              className: wt,
+              className: Et,
               children: [
                 !!r &&
                   (0, q.jsx)(`div`, {
                     className: `V-UPj6R9FQU-`,
                     style: { backgroundImage: `url(${r})` },
                   }),
-                (0, q.jsx)(U, { children: t }),
+                (0, q.jsx)(V, { children: t }),
               ],
             }),
-            !!n && (0, q.jsx)(U, { children: n }),
+            !!n && (0, q.jsx)(V, { children: n }),
           ],
         }),
       ],
@@ -589,8 +588,8 @@ var Kr = d((e) => {
         trackingLocation: i,
         bViewAllShowInfiniteScroll: a,
       } = e,
-      o = I.InitFromClanID(t, W.EUNIVERSE),
-      s = Mn(),
+      o = F.InitFromClanID(t, M.EUNIVERSE),
+      s = jn(),
       c = (0, K.useRef)(null),
       [l, u] = (0, K.useState)([]),
       [d, f] = (0, K.useState)(!0),
@@ -602,7 +601,7 @@ var Kr = d((e) => {
             c.current && c.current(`PartnerEventRow Initializng new mount`);
             let e = Y.default.CancelToken.source();
             c.current = e.cancel;
-            let a = I.InitFromClanID(t, W.EUNIVERSE),
+            let a = F.InitFromClanID(t, M.EUNIVERSE),
               o = await r.LoadAdjacentPartnerEventsByAnnouncement(
                 n,
                 a,
@@ -617,7 +616,7 @@ var Kr = d((e) => {
               let e = o
                 .filter((e) => e.GetAnnouncementGID() != n)
                 .map((e) => e.AnnouncementGID);
-              Qn(e);
+              bn(e);
               let t = e
                 .slice(0, 3)
                 .map((e) => r.GetClanEventFromAnnouncementGID(e))
@@ -653,7 +652,7 @@ var Kr = d((e) => {
         [t, n, r, i, s],
       ),
       d
-        ? (0, q.jsx)(A, { position: `center`, size: `medium` })
+        ? (0, q.jsx)(O, { position: `center`, size: `medium` })
         : (0, q.jsx)(Vr, {
             events: l,
             clanAccountID: t,
@@ -673,28 +672,28 @@ var Kr = d((e) => {
 function Xr(e) {
   let { appid: t, creatorHome: n } = e;
   return (0, q.jsx)(`div`, {
-    className: Ge,
+    className: qe,
     children: (0, q.jsxs)(`div`, {
-      className: Ye,
+      className: Ze,
       children: [t ? (0, q.jsx)(Zr, { appid: t }) : null, n],
     }),
   });
 }
 function Zr(e) {
   let { appid: t } = e,
-    { data: n } = Un({ appid: t });
+    { data: n } = vr({ appid: t });
   if (!n) return null;
-  let r = me(n.type ?? 0);
+  let r = ge(n.type ?? 0);
   return (0, q.jsxs)(`div`, {
-    className: yt,
+    className: xt,
     children: [
       (0, q.jsx)(`span`, {
-        className: $e,
-        children: H(`#CreatorHome_ThisGame`),
+        className: tt,
+        children: j(`#CreatorHome_ThisGame`),
       }),
       (0, q.jsx)(`div`, {
-        className: N(Ae, `AppSummaryWidgetCtn`),
-        children: (0, q.jsx)(Mt, {
+        className: N(Me, `AppSummaryWidgetCtn`),
+        children: (0, q.jsx)(Pt, {
           id: t,
           type: r,
           bPreferAssetWithoutOverride: !1,
@@ -705,34 +704,34 @@ function Zr(e) {
 }
 var Qr = d(function (e) {
     let { event: t, bIsOGG: n, summary: r } = e,
-      i = b();
-    return (0, q.jsxs)(U, {
+      i = _();
+    return (0, q.jsxs)(V, {
       children: [
         (0, q.jsxs)(`div`, {
-          className: Fe,
+          className: Le,
           children: [
             (0, q.jsxs)(`div`, {
-              className: Le,
+              className: ze,
               children: [
-                (0, q.jsx)(`span`, { children: H(`#EventEditor_Comments`) }),
-                (0, q.jsx)(`span`, { children: In(t.nCommentCount) }),
+                (0, q.jsx)(`span`, { children: j(`#EventEditor_Comments`) }),
+                (0, q.jsx)(`span`, { children: Jn(t.nCommentCount) }),
               ],
             }),
             (0, q.jsxs)(`div`, {
-              className: Le,
+              className: ze,
               children: [
-                (0, q.jsx)(`span`, { children: H(`#EventEditor_UpVotes`) }),
+                (0, q.jsx)(`span`, { children: j(`#EventEditor_UpVotes`) }),
                 (0, q.jsx)(`span`, {
-                  children: t.nVotesUp ? In(t.nVotesUp) : 0,
+                  children: t.nVotesUp ? Jn(t.nVotesUp) : 0,
                 }),
               ],
             }),
             (0, q.jsxs)(`div`, {
-              className: Le,
+              className: ze,
               children: [
-                (0, q.jsx)(`span`, { children: H(`#EventEditor_DownVotes`) }),
+                (0, q.jsx)(`span`, { children: j(`#EventEditor_DownVotes`) }),
                 (0, q.jsx)(`span`, {
-                  children: t.nVotesDown ? In(t.nVotesDown) : 0,
+                  children: t.nVotesDown ? Jn(t.nVotesDown) : 0,
                 }),
               ],
             }),
@@ -742,7 +741,7 @@ var Qr = d(function (e) {
           (0, q.jsxs)(`div`, {
             className: `W-arcmNojEY-`,
             children: [
-              H(`#EventDashBoard_SummaryStats_Admin_Title`),
+              j(`#EventDashBoard_SummaryStats_Admin_Title`),
               (0, q.jsx)(Ir, {
                 summary: r,
                 bIsAllowedInLibrary: n,
@@ -765,25 +764,25 @@ var Qr = d(function (e) {
         editorInfo: o,
         meetSteamInfo: s,
       } = e,
-      c = b(),
+      c = _(),
       l = t.appid,
       u = t.clanSteamID,
       d = r || t.GetStartTimeAndDateUnixSeconds(),
-      { data: f, isPending: p } = Un(l ? { appid: l } : void 0),
-      { data: m, isPending: h } = we(u.GetAccountID());
+      { data: f, isPending: p } = vr(l ? { appid: l } : void 0),
+      { data: m, isPending: h } = Ee(u.GetAccountID());
     return h || (l && p)
       ? null
       : (0, q.jsx)(`div`, {
-          className: He,
+          className: We,
           children: (0, q.jsxs)(`div`, {
-            className: ot,
+            className: ct,
             children: [
               (m?.is_ogg ?? !!l)
                 ? (0, q.jsx)(ei, { appid: m?.appid || l })
                 : (0, q.jsx)(ti, { clanSteamID: u }),
-              (0, q.jsx)(bt, {
+              (0, q.jsx)(St, {
                 event: t,
-                className: Ze,
+                className: $e,
                 nOverrideEndTime: i,
                 nOverrideStartTime: r,
               }),
@@ -792,14 +791,14 @@ var Qr = d(function (e) {
                 c < d &&
                 (0, q.jsx)(`div`, { className: `qpxV4nQHXMc-`, children: a }),
               (0, q.jsxs)(`div`, {
-                className: Ee,
+                className: Oe,
                 children: [
                   (0, q.jsx)(`div`, {
-                    className: ct,
-                    children: H(`#EventDisplay_RightColumnTitle_EventType`),
+                    className: ut,
+                    children: j(`#EventDisplay_RightColumnTitle_EventType`),
                   }),
                   (0, q.jsxs)(`div`, {
-                    className: dt,
+                    className: pt,
                     children: [t.GetCategoryAsString(), ` `],
                   }),
                 ],
@@ -812,18 +811,18 @@ var Qr = d(function (e) {
   });
 function ei(e) {
   let { appid: t } = e;
-  ur(t && t != 0, `Expected Appid In Game Info Section`);
-  let { data: n, isPending: r } = Un(t ? { appid: t } : void 0);
+  In(t && t != 0, `Expected Appid In Game Info Section`);
+  let { data: n, isPending: r } = vr(t ? { appid: t } : void 0);
   return (0, q.jsxs)(`div`, {
-    className: Re,
+    className: Be,
     children: [
       (0, q.jsx)(`div`, {
-        className: ct,
-        children: ie.some((e) => t === e)
-          ? H(`#EventDisplay_RightColumnTitle_Blog`)
-          : H(`#EventDisplay_RightColumnTitle_Game`),
+        className: ut,
+        children: ae.some((e) => t === e)
+          ? j(`#EventDisplay_RightColumnTitle_Blog`)
+          : j(`#EventDisplay_RightColumnTitle_Game`),
       }),
-      (0, q.jsx)(sn, {
+      (0, q.jsx)(cn, {
         imageType: `header`,
         capsule: { id: t, type: `game` },
         bHidePriceIfOwned: !0,
@@ -831,16 +830,16 @@ function ei(e) {
         bPreferAssetWithoutOverride: !1,
       }),
       (0, q.jsxs)(`div`, {
-        className: N(vt),
+        className: N(bt),
         children: [
           n &&
-            (0, q.jsx)(pn, {
+            (0, q.jsx)(mn, {
               appid: t,
               bIsFree: !!n.is_free,
               bIsComingSoon: !!n.is_coming_soon,
               className: `T-oflieec2c-`,
             }),
-          r && (0, q.jsx)(A, { size: `small`, position: `center` }),
+          r && (0, q.jsx)(O, { size: `small`, position: `center` }),
         ],
       }),
     ],
@@ -849,23 +848,23 @@ function ei(e) {
 function ti(e) {
   let { clanSteamID: t } = e,
     n = t.GetAccountID(),
-    { data: r } = we(n),
-    { data: i } = _(n);
+    { data: r } = Ee(n),
+    { data: i } = re(n);
   if (!r) return null;
   let a = i
-    ? re(i, `developer`)
-    : Cr.COMMUNITY_BASE_URL +
+    ? ne(i, `developer`)
+    : Gn.COMMUNITY_BASE_URL +
       (r.vanity_url
         ? `groups/` + r.vanity_url
         : `gid/` + t.ConvertTo64BitString());
   return (0, q.jsxs)(`div`, {
-    className: Re,
+    className: Be,
     children: [
-      (0, q.jsx)(`div`, { className: ct, children: r.group_name }),
-      (0, q.jsx)(ve, {
-        href: gr(a),
+      (0, q.jsx)(`div`, { className: ut, children: r.group_name }),
+      (0, q.jsx)(pe, {
+        href: Or(a),
         children: (0, q.jsx)(`div`, {
-          className: rt,
+          className: at,
           style: { backgroundImage: `url(${r.avatar_full_url})` },
         }),
       }),
@@ -877,7 +876,7 @@ var ni = `i4n3Txt5Cl4-`,
 function ii(e) {
   let { event: t, lang: n } = e,
     r = h(() => t.jsondata.meet_steam_groups),
-    { data: i } = ke(t.clanSteamID.GetAccountID()),
+    { data: i } = je(t.clanSteamID.GetAccountID()),
     [a, o, s] = (0, K.useMemo)(() => {
       let e = new Map(),
         t = new Map(),
@@ -900,14 +899,14 @@ function ii(e) {
     : (0, q.jsxs)(`div`, {
         className: N(ri, ni),
         children: [
-          (0, q.jsx)(Or, { children: `(VO) Meet Steam URLs` }),
+          (0, q.jsx)(vn, { children: `(VO) Meet Steam URLs` }),
           Array.from(a.keys()).map((e) => {
             let n = a.get(e);
             return (0, q.jsx)(
               `div`,
               {
                 children: (0, q.jsxs)(`a`, {
-                  href: `${W.STORE_BASE_URL}meetsteam/${t.GID}/${e}`,
+                  href: `${M.STORE_BASE_URL}meetsteam/${t.GID}/${e}`,
                   target: `_blank`,
                   children: [
                     `Shows Sessions: `,
@@ -927,7 +926,7 @@ function ii(e) {
           !!s &&
             (0, q.jsx)(`div`, {
               children: (0, q.jsx)(`a`, {
-                href: `${W.STORE_BASE_URL}meetsteam/${t.GID}`,
+                href: `${M.STORE_BASE_URL}meetsteam/${t.GID}`,
                 target: `_blank`,
                 children: `Show all public sessions`,
               }),
@@ -936,14 +935,14 @@ function ii(e) {
       });
 }
 var ai = K.lazy(() =>
-    P(
+    B(
       () => import(`./chunk~404eafa76f.js`),
       __vite__mapDeps([
         0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19,
         20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37,
         38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55,
         56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73,
-        74, 75, 76, 77,
+        74, 75, 76,
       ]),
       import.meta.url,
     ),
@@ -962,52 +961,52 @@ var ai = K.lazy(() =>
       l = t.appid,
       u = t.clanSteamID.GetAccountID(),
       d = ee(),
-      f = b(),
-      { data: p, isPending: m } = Un(l ? { appid: l } : void 0),
-      { data: h, isPending: g } = we(u);
+      f = _(),
+      { data: p, isPending: m } = vr(l ? { appid: l } : void 0),
+      { data: h, isPending: g } = Ee(u);
     if (
       (K.useEffect(() => {
         window.scrollTo(0, 0);
       }, [l, u]),
       !d && t.GetEventType() == 36)
     )
-      return (0, q.jsx)(kt, {
+      return (0, q.jsx)(jt, {
         eventModel: t,
-        route: O.k_eStoreSalePage,
+        route: E.k_eStoreSalePage,
         bPopup: !1,
       });
-    let _ = Dt(t, O.k_eStoreNewsHub, `allowRelative`),
-      v = Dt(t, O.k_eStoreUsersNewsHub, `allowRelative`),
-      y = Dt(t, O.k_eStoreSalePage, `forceAbsolute`);
+    let v = kt(t, E.k_eStoreNewsHub, `allowRelative`),
+      y = kt(t, E.k_eStoreUsersNewsHub, `allowRelative`),
+      te = kt(t, E.k_eStoreSalePage, `forceAbsolute`);
     if (!t.bLoaded || g || (l && m))
       return (0, q.jsx)(`div`, {
-        className: Er,
+        className: Cr,
         style: { height: `400px` },
-        children: (0, q.jsx)(A, { size: `medium`, string: H(`#Loading`) }),
+        children: (0, q.jsx)(O, { size: `medium`, string: j(`#Loading`) }),
       });
-    let te = p?.name || h?.group_name,
-      ne = t.GetDescriptionWithFallback(n),
-      re = d && !t.BIsVisibleEvent(f) && y ? y + `?preview=1` : void 0;
+    let ne = p?.name || h?.group_name,
+      re = t.GetDescriptionWithFallback(n),
+      ie = d && !t.BIsVisibleEvent(f) && te ? te + `?preview=1` : void 0;
     return (0, q.jsx)(Kr, {
       event: t,
       lang: n,
       titleBar: c,
-      banner: (0, q.jsx)(mt, { appId: t.appid, clanId: u }),
-      body: (0, q.jsxs)(U, {
+      banner: (0, q.jsx)(gt, { appId: t.appid, clanId: u }),
+      body: (0, q.jsxs)(V, {
         children: [
           (0, q.jsxs)(`div`, {
-            className: Qe,
+            className: et,
             children: [
               (0, q.jsx)(Br, {
                 crumbs: [
-                  { name: H(`#BreadCrumbs_AllEvents`), url: v },
-                  ...(te
-                    ? [{ name: H(`#BreadCrumbs_GameEvents`, te), url: _ }]
+                  { name: j(`#BreadCrumbs_AllEvents`), url: y },
+                  ...(ne
+                    ? [{ name: j(`#BreadCrumbs_GameEvents`, ne), url: v }]
                     : []),
                 ],
               }),
               (0, q.jsx)(`div`, {
-                className: Xe,
+                className: Qe,
                 children: t.GetNameWithFallback(n),
               }),
               t.BHasSubTitle(n) &&
@@ -1030,29 +1029,29 @@ var ai = K.lazy(() =>
               }),
             }),
           (0, q.jsxs)(`div`, {
-            className: N(Je, `EventDetail`),
+            className: N(Xe, `EventDetail`),
             children: [
               (0, q.jsxs)(`div`, {
-                className: lt,
+                className: dt,
                 children: [
-                  (0, q.jsxs)(U, {
+                  (0, q.jsxs)(V, {
                     children: [
                       t.BHasTag(`steam_award_nomination_request`) &&
-                        (0, q.jsx)(nt, { event: t, lang: n, previewMode: d }),
+                        (0, q.jsx)(it, { event: t, lang: n, previewMode: d }),
                       t.BHasTag(`steam_award_vote_request`) &&
-                        (0, q.jsx)(it, {
+                        (0, q.jsx)(ot, {
                           appID: t.appid,
                           bIsEventActionEnabled: t.BIsEventActionEnabled(f),
                           voteCategories: t.GetSteamAwardNomineeCategories(),
                         }),
                     ],
                   }),
-                  (0, q.jsx)(U, {
+                  (0, q.jsx)(V, {
                     children: (0, q.jsxs)(`div`, {
-                      className: N(`EventDetailsBody`, gt),
+                      className: N(`EventDetailsBody`, vt),
                       children: [
-                        (0, q.jsx)(Ct, {
-                          text: ne || ``,
+                        (0, q.jsx)(Tt, {
+                          text: re || ``,
                           showErrorInfo: d,
                           event: t,
                           languageOverride: n,
@@ -1060,13 +1059,13 @@ var ai = K.lazy(() =>
                         !!(
                           t.jsondata.bSaleEnabled && t.jsondata.sale_vanity_id
                         ) &&
-                          (0, q.jsx)(fn, {
+                          (0, q.jsx)(pn, {
                             event: t,
                             language: n,
-                            strSaleURL: re,
+                            strSaleURL: ie,
                           }),
                         !!t.jsondata.associated_appid &&
-                          (0, q.jsx)($t, {
+                          (0, q.jsx)(en, {
                             id: t.jsondata.associated_appid,
                             inputType: `game`,
                             bApplyUserContentPref: !1,
@@ -1074,22 +1073,22 @@ var ai = K.lazy(() =>
                       ],
                     }),
                   }),
-                  (0, q.jsx)(U, { children: (0, q.jsx)(ut, { event: t }) }),
+                  (0, q.jsx)(V, { children: (0, q.jsx)(ft, { event: t }) }),
                   !!t.jsondata.read_more_link &&
                     (0, q.jsx)(`div`, {
                       className: N(`iMj27DR-pkY-`),
-                      children: (0, q.jsx)(gn, {
+                      children: (0, q.jsx)(On, {
                         className: N(`yYL-OrX9PtQ-`),
                         href: t.jsondata.read_more_link,
-                        children: H(`#EventEmail_Button_ClickForMoreDetails`),
+                        children: j(`#EventEmail_Button_ClickForMoreDetails`),
                       }),
                     }),
-                  (0, q.jsx)(`span`, { className: qt }),
-                  (0, q.jsxs)(U, {
+                  (0, q.jsx)(`span`, { className: Jt }),
+                  (0, q.jsxs)(V, {
                     children: [
-                      !!t.appid && (0, q.jsx)(un, { appid: t.appid }),
+                      !!t.appid && (0, q.jsx)(dn, { appid: t.appid }),
                       !!t.jsondata.sale_social_media_items &&
-                        (0, q.jsx)(dn, {
+                        (0, q.jsx)(fn, {
                           gidClanEvent: t.GID,
                           rgSocial: t.jsondata.sale_social_media_items,
                         }),
@@ -1097,13 +1096,13 @@ var ai = K.lazy(() =>
                   }),
                 ],
               }),
-              (0, q.jsx)(U, {
+              (0, q.jsx)(V, {
                 children: (0, q.jsx)($r, {
                   event: t,
                   lang: n,
                   nOverrideStartTime: i,
                   nOverrideEndTime: a,
-                  reminder: (0, q.jsx)(qe, { eventModel: t, lang: n }),
+                  reminder: (0, q.jsx)(Ye, { eventModel: t, lang: n }),
                   editorInfo: (0, q.jsx)(si, {
                     event: t,
                     bIsOGG: h?.is_ogg ?? !!l,
@@ -1113,20 +1112,20 @@ var ai = K.lazy(() =>
               }),
             ],
           }),
-          (0, q.jsx)(Ke, { eventModel: t, emoticonStore: r }),
+          (0, q.jsx)(Je, { eventModel: t, emoticonStore: r }),
         ],
       }),
-      postbody: (0, q.jsxs)(U, { children: [o, s] }),
+      postbody: (0, q.jsxs)(V, { children: [o, s] }),
       footer: (0, q.jsx)(Xr, {
         appid: t.appid,
-        creatorHome: (0, q.jsx)(ge, { appid: t.appid, bSmallFormat: !0 }),
+        creatorHome: (0, q.jsx)(ve, { appid: t.appid, bSmallFormat: !0 }),
       }),
     });
   });
 function si(e) {
   let { event: t, bIsOGG: n } = e,
-    r = b(),
-    { data: i } = ke(t.clanSteamID.GetAccountID()),
+    r = _(),
+    { data: i } = je(t.clanSteamID.GetAccountID()),
     a = !!i?.can_edit,
     o = t.clanSteamID,
     s = t.GID,
@@ -1159,7 +1158,7 @@ var ci = `FDyPgF-sqXU-`,
           this.m_LoadingPriviledgePromise);
     }
     async InternalLoadAppApprovalPriviledge() {
-      let e = W.STORE_BASE_URL + `events_admin/ajaxgetscapprovalpriviledge`;
+      let e = M.STORE_BASE_URL + `events_admin/ajaxgetscapprovalpriviledge`;
       try {
         let t = await Y.default.get(e, { withCredentials: !0 });
         if (t?.data?.success == 1)
@@ -1168,7 +1167,7 @@ var ci = `FDyPgF-sqXU-`,
             this.m_objApprovalPriviledge
           );
       } catch (e) {
-        let t = qn(e);
+        let t = yr(e);
         console.error(
           `CCuratorListStore.InternalLoadAppApprovalPriviledge: error on load: ` +
             t.strErrorMsg,
@@ -1183,11 +1182,11 @@ var ci = `FDyPgF-sqXU-`,
     }
     constructor() {
       a(this);
-      let e = pr(`sc_app_privildge`, `application_config`);
+      let e = zn(`sc_app_privildge`, `application_config`);
       this.ValidateStoreDefault(e)
         ? ((this.m_objApprovalPriviledge = e),
           (this.m_LoadingPriviledgePromise = null))
-        : (R.logged_in && W.EREALM === Sn.k_ESteamRealmChina) ||
+        : (W.logged_in && M.EREALM === wr.k_ESteamRealmChina) ||
           (this.m_objApprovalPriviledge = { bHasAccess: !1 });
     }
     ValidateStoreDefault(e) {
@@ -1195,25 +1194,25 @@ var ci = `FDyPgF-sqXU-`,
       return t && typeof t == `object` && typeof t.bHasAccess == `boolean`;
     }
   };
-V([m], li.prototype, `m_objApprovalPriviledge`, void 0);
+R([m], li.prototype, `m_objApprovalPriviledge`, void 0);
 var ui = d((e) => {
     let [t, n] = K.useState(null),
       { eventModel: r } = e,
       i = r.clanSteamID.GetAccountID(),
-      { data: a } = ke(i);
+      { data: a } = je(i);
     return (
       K.useEffect(() => {
         let e = Y.default.CancelToken.source();
         return (
           (async () => {
             let t = await li.Get().HintLoadAppApprovalPriviledge();
-            e.token.reason || n(R.is_support || !!a?.can_edit || t.bHasAccess);
+            e.token.reason || n(W.is_support || !!a?.can_edit || t.bHasAccess);
           })(),
           () => e.cancel(`SteamChinaAdminPanel is unmounting`)
         );
       }, [i, a]),
-      R.is_support || a?.can_edit
-        ? (0, q.jsx)(mn, {
+      W.is_support || a?.can_edit
+        ? (0, q.jsx)(hn, {
             eventModel: r,
             partnerEventStore: e.partnerEventStore,
             addtionalAdminButtons: t
@@ -1222,11 +1221,11 @@ var ui = d((e) => {
           })
         : li.Get().BHasSteamChinaAppApprovalPriviledge()
           ? (0, q.jsxs)(`div`, {
-              className: Ve,
+              className: Ue,
               children: [
                 (0, q.jsx)(`span`, {
-                  className: Be,
-                  children: H(`#EventDisplay_Admin_Title`),
+                  className: He,
+                  children: j(`#EventDisplay_Admin_Title`),
                 }),
                 (0, q.jsx)(di, { eventModel: r }, `removesteamchina`),
               ],
@@ -1238,13 +1237,13 @@ var ui = d((e) => {
     let { eventModel: t } = e,
       n = async () => {
         let n = new URLSearchParams();
-        (n.append(`sessionid`, $n()),
+        (n.append(`sessionid`, xn()),
           n.append(`clan_accountid`, `` + t.clanSteamID.GetAccountID()),
           n.append(`gid_clan_event`, `` + t.GID));
         let r = !1,
           i = 0;
         try {
-          let e = `${W.STORE_BASE_URL}/events_admin/ajaxhidefromsteamchina`,
+          let e = `${M.STORE_BASE_URL}/events_admin/ajaxhidefromsteamchina`,
             a = await Y.default.post(e, n, { withCredentials: !0 });
           ((r = a?.data?.success == 1 || a?.data?.success == 29),
             a?.data?.success == 29 &&
@@ -1253,7 +1252,7 @@ var ui = d((e) => {
               ),
             (i = a?.data?.success));
         } catch (e) {
-          let t = qn(e);
+          let t = yr(e);
           ((i = t.errorCode),
             console.error(
               `RemoveEventFromSteamChinaButton: error ` + t.strErrorMsg,
@@ -1261,56 +1260,56 @@ var ui = d((e) => {
             ));
         }
         (e.closeModal && e.closeModal(),
-          Bn(
+          Tr(
             r
-              ? (0, q.jsx)(En, {
+              ? (0, q.jsx)(nr, {
                   bAlertDialog: !0,
-                  children: H(`#EventDisplay_Share_Success`),
+                  children: j(`#EventDisplay_Share_Success`),
                 })
-              : (0, q.jsx)(Pn, {
-                  children: H(`#EventDisplay_Share_Failure`) + ` ` + i,
+              : (0, q.jsx)(tr, {
+                  children: j(`#EventDisplay_Share_Failure`) + ` ` + i,
                 }),
             window,
           ));
       };
     return (0, q.jsx)(`div`, {
-      className: N(Gt, xt, Bt),
+      className: N(Kt, Ct, Vt),
       onClick: (t) => {
         let r = !1;
-        Bn(
-          (0, q.jsx)(En, {
-            strTitle: H(`#EventAdmin_Moderation_HideEventInSC`),
-            strDescription: H(`#EventAdmin_Moderation_HideEventInSC_Desc`),
+        Tr(
+          (0, q.jsx)(nr, {
+            strTitle: j(`#EventAdmin_Moderation_HideEventInSC`),
+            strDescription: j(`#EventAdmin_Moderation_HideEventInSC_Desc`),
             bDestructiveWarning: !0,
             closeModal: e.closeModal,
             onOK: () => {
               ((r = !0), n());
             },
             children:
-              r && (0, q.jsx)(A, { size: `medium`, position: `center` }),
+              r && (0, q.jsx)(O, { size: `medium`, position: `center` }),
           }),
-          Tn(t),
+          hr(t),
         );
       },
-      children: H(`#EventAdmin_Moderation_HideEventInSC`),
+      children: j(`#EventAdmin_Moderation_HideEventInSC`),
     });
   },
-  X = ft.Get(),
-  fi = ft.GetSummaryStore();
+  X = mt.Get(),
+  fi = mt.GetSummaryStore();
 function pi() {
   document.body.classList.contains(`events_hub`) &&
     document.body.classList.remove(`events_hub`);
 }
 function mi(e) {
   let t;
-  if (e && e.appid) t = B.Get().GetApp(e.appid)?.GetName();
+  if (e && e.appid) t = U.Get().GetApp(e.appid)?.GetName();
   else if (e && e.clanSteamID) {
     let n = G.GetClanInfoByClanAccountID(e.clanSteamID.GetAccountID());
     t = n && n.group_name;
   }
-  let n = e && e.GetNameWithFallback(M(W.LANGUAGE));
+  let n = e && e.GetNameWithFallback(P(M.LANGUAGE));
   if (e && t && n) {
-    let e = H(`#EventCalendar_TabTitle_GroupNameAndEventDetail`, t, n);
+    let e = j(`#EventCalendar_TabTitle_GroupNameAndEventDetail`, t, n);
     document.title != e && (document.title = e);
   }
 }
@@ -1323,7 +1322,7 @@ var hi = d((e) => {
         appid: a,
       } = e,
       [o, s] = (0, K.useState)(n ? X.GetClanEventModel(n) : void 0),
-      [, c] = ln(o?.appid, {
+      [, c] = un(o?.appid, {
         include_assets: !0,
         include_release: !0,
         include_platforms: !0,
@@ -1334,7 +1333,7 @@ var hi = d((e) => {
         t.token.reason || (s(e), mi(e));
       },
       f = (e) => {
-        let t = qn(e);
+        let t = yr(e);
         (console.error(`StoreEventDetailView failed ` + t.strErrorMsg, t),
           u(!0));
       };
@@ -1362,11 +1361,11 @@ var hi = d((e) => {
           }
         );
       }, [n, i, a, r, o]));
-    let p = Dt(o, O.k_eStoreNewsHub, `allowRelative`);
+    let p = kt(o, E.k_eStoreNewsHub, `allowRelative`);
     if (l || !o || (o?.appid && c == 1)) {
-      let e = `lang_` + vn(M(W.LANGUAGE));
+      let e = `lang_` + Tn(P(M.LANGUAGE));
       return (0, q.jsxs)(`div`, {
-        className: N(pt, e, Jt, at),
+        className: N(ht, e, Yt, st),
         children: [
           (0, q.jsx)(`div`, { style: { height: `100px` } }),
           (0, q.jsx)(qr, { strImageURL: `` }),
@@ -1375,16 +1374,16 @@ var hi = d((e) => {
             body: l
               ? (0, q.jsx)(`div`, {
                   className: ci,
-                  children: ir(
+                  children: pr(
                     `#Events_FailedToFind`,
                     (0, q.jsx)(`a`, {
-                      href: W.STORE_BASE_URL + `news/`,
-                      children: H(`#EventDisplay_NewsHubSubtitle`),
+                      href: M.STORE_BASE_URL + `news/`,
+                      children: j(`#EventDisplay_NewsHubSubtitle`),
                     }),
                   ),
                 })
-              : (0, q.jsx)(A, {
-                  string: H(`#Loading`),
+              : (0, q.jsx)(O, {
+                  string: j(`#Loading`),
                   size: `medium`,
                   position: `center`,
                 }),
@@ -1400,7 +1399,7 @@ var hi = d((e) => {
       });
     }
     return t
-      ? (0, q.jsx)(U, {
+      ? (0, q.jsx)(V, {
           children: (0, q.jsx)(Fr, {
             appid: o.appid,
             trackingLocation: 7,
@@ -1411,14 +1410,14 @@ var hi = d((e) => {
             closeModal: () => e.history.push(p),
           }),
         })
-      : (0, q.jsx)(U, {
+      : (0, q.jsx)(V, {
           children: (0, q.jsx)(oi, {
-            lang: M(W.LANGUAGE),
+            lang: P(M.LANGUAGE),
             event: o,
             adminPanel:
-              W.EREALM === Sn.k_ESteamRealmChina
+              M.EREALM === wr.k_ESteamRealmChina
                 ? (0, q.jsx)(ui, { eventModel: o })
-                : (0, q.jsx)(mn, { eventModel: o, partnerEventStore: X }),
+                : (0, q.jsx)(hn, { eventModel: o, partnerEventStore: X }),
             otherEventRow: (0, q.jsx)(Yr, {
               clanAccountID: o.clanSteamID.GetAccountID(),
               gidAnnouncement: o.AnnouncementGID,
@@ -1465,10 +1464,10 @@ var hi = d((e) => {
       return this.GetNewsCuratorForAccount(e) !== void 0;
     }
     async Init() {
-      Sr.GetLanguageListForRealms([W.EREALM]).forEach((e) =>
+      Un.GetLanguageListForRealms([M.EREALM]).forEach((e) =>
         this.m_mapLangToNewsCurators.set(e, []),
       );
-      let e = W.STORE_BASE_URL + `events/ajaxgetnewscurators`,
+      let e = M.STORE_BASE_URL + `events/ajaxgetnewscurators`,
         t = { origin: self.origin },
         r = await Y.default.get(e, { params: t });
       n(() => {
@@ -1489,11 +1488,11 @@ var hi = d((e) => {
         }
     }
   };
-(V([m], Z.prototype, `m_mapNewsCurators`, void 0),
-  V([m], Z.prototype, `m_bIsLoadComplete`, void 0),
-  V([m], Z.prototype, `m_mapLangToNewsCurators`, void 0),
-  V([c], Z.prototype, `allNewsCurators`, null),
-  V([s], Z.prototype, `HandleCuratorResponse`, null));
+(R([m], Z.prototype, `m_mapNewsCurators`, void 0),
+  R([m], Z.prototype, `m_bIsLoadComplete`, void 0),
+  R([m], Z.prototype, `m_mapLangToNewsCurators`, void 0),
+  R([c], Z.prototype, `allNewsCurators`, null),
+  R([s], Z.prototype, `HandleCuratorResponse`, null));
 var _i = `_4gJW-1D-qoo-`,
   vi = `g-Xc-fP6jvg-`,
   yi = `_1Wx2O8pIAbo-`,
@@ -1525,7 +1524,7 @@ var Ci = 300,
       [`apps`, 0],
       [`curators`, 0],
     ]);
-    m_timerForChange = new zn();
+    m_timerForChange = new ur();
     componentWillUnmount() {
       this.m_timerForChange.Cancel();
     }
@@ -1556,10 +1555,10 @@ var Ci = 300,
           if (
             (this.props.fnFilterSuggestion &&
               !this.props.fnFilterSuggestion(i)) ||
-            jn.Get().BIsIgnoringCurator(t.clanAccountID)
+            ar.Get().BIsIgnoringCurator(t.clanAccountID)
           )
             continue;
-          let e = jn.Get().BIsFollowingCurator(t.clanAccountID),
+          let e = ar.Get().BIsFollowingCurator(t.clanAccountID),
             r = (0, q.jsx)(
               Ti,
               {
@@ -1590,17 +1589,17 @@ var Ci = 300,
         this.props.rgCorporaToSearch.indexOf(`dlc`) >= 0 &&
           (n.push(`dlc`), n.push(`music`)));
       let r = {
-          cc: W.COUNTRY,
-          l: W.LANGUAGE,
-          realm: Sn.k_ESteamRealmGlobal,
+          cc: M.COUNTRY,
+          l: M.LANGUAGE,
+          realm: wr.k_ESteamRealmGlobal,
           origin: self.origin,
           f: `jsonfull`,
           term: e.replace(` `, `+`),
           require_type: n.join(`,`),
-          excluded_tags: jn.Get().GetExcludedTagsSortedByID(),
-          excluded_content_descriptors: jn.Get().ExcludedContentDescriptor,
+          excluded_tags: ar.Get().GetExcludedTagsSortedByID(),
+          excluded_content_descriptors: ar.Get().ExcludedContentDescriptor,
         },
-        i = `${W.STORE_BASE_URL}search/suggest`,
+        i = `${M.STORE_BASE_URL}search/suggest`,
         a = await Y.default.get(i, { params: r, withCredentials: !0 });
       if (t < (this.m_mapHighestReceivedRequestIDFromBackEnd.get(`apps`) ?? 0))
         return;
@@ -1675,7 +1674,7 @@ var Ci = 300,
         d =
           u &&
           c &&
-          H(
+          j(
             n.indexOf(`dlc`) >= 0
               ? `#EventCalendar_SearchResultsHeader_GameAndDLCSection`
               : `#EventCalendar_SearchResultsHeader_GameSection`,
@@ -1689,7 +1688,7 @@ var Ci = 300,
       return (0, q.jsxs)(`div`, {
         className: _i,
         children: [
-          (0, q.jsx)(Tr, {
+          (0, q.jsx)(kr, {
             type: `text`,
             label: e,
             onChange: this.UpdateSuggestions,
@@ -1723,7 +1722,7 @@ var Ci = 300,
                         u &&
                           (0, q.jsx)(`div`, {
                             className: `KIFc7JoTW0c-`,
-                            children: H(
+                            children: j(
                               `#EventCalendar_SearchResultsHeader_CuratorSection`,
                             ),
                           }),
@@ -1737,18 +1736,18 @@ var Ci = 300,
                     `div`,
                     {
                       className: `jciUsTxtI2I-`,
-                      children: H(`#EventCalendar_GameSearch_NoneFound`),
+                      children: j(`#EventCalendar_GameSearch_NoneFound`),
                     },
                     `empty-results`,
                   ),
-                f && (0, q.jsx)(A, { size: `small` }),
+                f && (0, q.jsx)(O, { size: `small` }),
               ],
             }),
         ],
       });
     }
   };
-V([z], wi.prototype, `UpdateSuggestions`, null);
+R([H], wi.prototype, `UpdateSuggestions`, null);
 var Ti = (e) =>
     (0, q.jsxs)(
       `div`,
@@ -1759,12 +1758,12 @@ var Ti = (e) =>
           (0, q.jsx)(`img`, { src: e.suggestion.img, className: yi }),
           (0, q.jsxs)(`div`, {
             className: bi,
-            children: [` `, zt(e.suggestion.name), ` `],
+            children: [` `, lr(e.suggestion.name), ` `],
           }),
           e.bShowFollowingLabel &&
             (0, q.jsx)(`div`, {
               className: `uKt-HtVvtDo-`,
-              children: H(`#EventCalendar_FollowingCurator`),
+              children: j(`#EventCalendar_FollowingCurator`),
             }),
         ],
       },
@@ -1781,52 +1780,52 @@ var Ti = (e) =>
   Pi = `LuMqJf79rpI-`;
 function Fi(e) {
   let { closeModal: t } = e;
-  return (0, q.jsx)(En, {
-    strTitle: H(`#EventCalendar_GameSource_UnhideCuratorsDialog_Title`),
-    strDescription: H(
+  return (0, q.jsx)(nr, {
+    strTitle: j(`#EventCalendar_GameSource_UnhideCuratorsDialog_Title`),
+    strDescription: j(
       `#EventCalendar_GameSource_UnhideCuratorsDialog_Description`,
     ),
-    strOKButtonText: H(
+    strOKButtonText: j(
       `#EventCalendar_GameSource_UnhideCuratorsDialog_OKButton`,
     ),
-    strCancelButtonText: H(
+    strCancelButtonText: j(
       `#EventCalendar_GameSource_UnhideCuratorsDialog_CancelButton`,
     ),
     onOK: () => {
-      (D().m_visibilityStore.SetGameSourceAllowed(x.k_ECurator, !0), t && t());
+      (T().m_visibilityStore.SetGameSourceAllowed(C.k_ECurator, !0), t && t());
     },
     onCancel: () => {
-      (D().m_visibilityStore.SetCuratorUnhideOnFollowDialogDismissed(!0),
+      (T().m_visibilityStore.SetCuratorUnhideOnFollowDialogDismissed(!0),
         t && t());
     },
   });
 }
 function Ii(e) {
   e ||
-    (pe() &&
-      (D().m_visibilityStore.BCuratorUnhideOnFollowDialogDismissed() ||
-        D().m_visibilityStore.BIsGameSourceAllowed(x.k_ECurator) ||
-        Bn((0, q.jsx)(Fi, {}), window)));
+    (xe() &&
+      (T().m_visibilityStore.BCuratorUnhideOnFollowDialogDismissed() ||
+        T().m_visibilityStore.BIsGameSourceAllowed(C.k_ECurator) ||
+        Tr((0, q.jsx)(Fi, {}), window)));
 }
 var Li = (e) =>
-    (0, q.jsx)(Hn, {
+    (0, q.jsx)(br, {
       onEscKeypress: e.closeModal,
-      children: (0, q.jsx)(U, {
-        children: (0, q.jsxs)(hr, {
+      children: (0, q.jsx)(V, {
+        children: (0, q.jsxs)(Sn, {
           children: [
-            (0, q.jsx)(Yn, { children: H(`#EventCurator_BrowseDialog_Title`) }),
-            (0, q.jsxs)(dr, {
+            (0, q.jsx)(mr, { children: j(`#EventCurator_BrowseDialog_Title`) }),
+            (0, q.jsxs)(Dr, {
               children: [
                 (0, q.jsx)(`div`, {
-                  children: H(`#EventCurator_BrowseDialog_Desc`),
+                  children: j(`#EventCurator_BrowseDialog_Desc`),
                 }),
                 (0, q.jsx)(zi, {}),
               ],
             }),
-            (0, q.jsx)(ar, {
-              children: (0, q.jsx)(kr, {
+            (0, q.jsx)(Rn, {
+              children: (0, q.jsx)(Fn, {
                 onClick: e.closeModal,
-                children: H(`#Button_Dismiss`),
+                children: j(`#Button_Dismiss`),
               }),
             }),
           ],
@@ -1835,8 +1834,8 @@ var Li = (e) =>
     }),
   Ri = (e) =>
     (0, q.jsx)(Fo, {
-      title: H(`#EventCurator_BrowseDialog_Title`),
-      description: H(`#EventCurator_BrowseDialog_Desc`),
+      title: j(`#EventCurator_BrowseDialog_Title`),
+      description: j(`#EventCurator_BrowseDialog_Desc`),
       children: (0, q.jsx)(zi, {}),
     }),
   zi = (e) => {
@@ -1850,16 +1849,16 @@ var Li = (e) =>
     let r = [];
     return (
       t &&
-        vr
-          .GetELanguageFallbackOrder([Sn.k_ESteamRealmGlobal])
-          .forEach((e) => r.push((0, q.jsx)(Bi, { lang: e }, `curlang` + e))),
+        Kn.GetELanguageFallbackOrder([wr.k_ESteamRealmGlobal]).forEach((e) =>
+          r.push((0, q.jsx)(Bi, { lang: e }, `curlang` + e)),
+        ),
       (0, q.jsx)(q.Fragment, {
         children: t
           ? (0, q.jsx)(K.Fragment, { children: r })
-          : (0, q.jsx)(A, {
+          : (0, q.jsx)(O, {
               size: `medium`,
               position: `center`,
-              string: H(`#Loading`),
+              string: j(`#Loading`),
             }),
       })
     );
@@ -1883,9 +1882,9 @@ var Li = (e) =>
       children: [
         (0, q.jsx)(`div`, {
           className: Ei,
-          children: H(
+          children: j(
             `#EventCurator_BrowseDialog_LangCurator`,
-            H(`#Language_` + Ln(e.lang)),
+            j(`#Language_` + $n(e.lang)),
           ),
         }),
         r,
@@ -1902,14 +1901,14 @@ var Li = (e) =>
       },
       r = (0, q.jsx)(`div`, {
         className: Pi,
-        children: (0, q.jsx)(_e, {
+        children: (0, q.jsx)(ye, {
           creatorID: n,
           bSmallFormat: !0,
           bHideCreatorType: !0,
           bHideFollowButton: !0,
         }),
       });
-    return (0, q.jsx)(Kn, {
+    return (0, q.jsx)(gr, {
       toolTipContent: r,
       bTopmost: !0,
       children: e.children,
@@ -1918,10 +1917,10 @@ var Li = (e) =>
   Hi = (e) => {
     let [t, n] = K.useState(!1),
       r = () => {
-        (Bn(
-          (0, q.jsx)(Pn, {
-            strDescription: H(`#EventCurator_NoEventsFound_Body`),
-            strTitle: H(`#EventCurator_NoEventsFound_Title`),
+        (Tr(
+          (0, q.jsx)(tr, {
+            strDescription: j(`#EventCurator_NoEventsFound_Body`),
+            strTitle: j(`#EventCurator_NoEventsFound_Title`),
           }),
           window,
         ),
@@ -1929,7 +1928,7 @@ var Li = (e) =>
       },
       i = () =>
         t
-          ? (0, q.jsx)(U, {
+          ? (0, q.jsx)(V, {
               children: (0, q.jsx)(Fr, {
                 onEventNotFound: r,
                 appid: 0,
@@ -1937,7 +1936,7 @@ var Li = (e) =>
                 trackingLocation: 8,
                 eventModel: void 0,
                 announcementGID: void 0,
-                partnerEventStore: j,
+                partnerEventStore: k,
                 showAppHeader: !0,
                 closeModal: () => n(!1),
               }),
@@ -1948,7 +1947,7 @@ var Li = (e) =>
       c = (0, q.jsx)(Vi, {
         clanid: a.clanSteamID.GetAccountID(),
         children: (0, q.jsxs)(`div`, {
-          className: N(Yt, Ai),
+          className: N(Xt, Ai),
           onClick: () => n(!0),
           children: [
             (0, q.jsx)(`img`, {
@@ -1961,13 +1960,13 @@ var Li = (e) =>
         }),
       });
     return (0, q.jsxs)(`div`, {
-      className: N(Ht, s),
+      className: N(Ut, s),
       children: [
         i(),
         (0, q.jsx)(`div`, { onClick: () => n(!0), children: c }),
         (0, q.jsx)(`div`, {
-          className: N(Yt, ji),
-          children: (0, q.jsx)(ne, {
+          className: N(Xt, ji),
+          children: (0, q.jsx)(ie, {
             clanAccountID: a.clanAccountID,
             className: Ni,
             fnSuccessCallback: Ii,
@@ -2048,9 +2047,9 @@ var Li = (e) =>
   io = `OS05IXLXqrA-`,
   ao = `PJz5mrc1q-s-`,
   oo = `NXNrp52mykc-`,
-  so = e(Xt()),
+  so = e(Zt()),
   co = class {
-    m_dateLoadTime = Zt.GetTimeNowWithOverrideAsDate();
+    m_dateLoadTime = Qt.GetTimeNowWithOverrideAsDate();
     IsCurrentlyVisible(e) {
       return (
         (!e.startVisible || e.startVisible <= this.m_dateLoadTime) &&
@@ -2058,14 +2057,14 @@ var Li = (e) =>
       );
     }
     static IsCurrentlyActive(e) {
-      let t = Zt.GetTimeNowWithOverrideAsDate();
+      let t = Qt.GetTimeNowWithOverrideAsDate();
       return (
         (!e.startEvent || e.startEvent <= t) && (!e.endEvent || e.endEvent >= t)
       );
     }
     static LocalizeDateString(e) {
       if (!e.startEvent) return null;
-      let t = e.startEvent.toLocaleDateString(vr.GetPreferredLocales(), {
+      let t = e.startEvent.toLocaleDateString(Kn.GetPreferredLocales(), {
         month: `long`,
         day: `numeric`,
       });
@@ -2075,7 +2074,7 @@ var Li = (e) =>
           e.startEvent.getMonth() == e.endEvent.getMonth() ? void 0 : `long`,
         day: `numeric`,
       };
-      return `${t} - ${e.endEvent.toLocaleDateString(vr.GetPreferredLocales(), n)}`;
+      return `${t} - ${e.endEvent.toLocaleDateString(Kn.GetPreferredLocales(), n)}`;
     }
     GetVisibleSpecialEvents() {
       return [
@@ -2102,15 +2101,15 @@ var Li = (e) =>
   uo = class extends K.Component {
     render() {
       let { specialEvent: e } = this.props,
-        t = window.location.href === W.STORE_BASE_URL + e.newshubUrl,
+        t = window.location.href === M.STORE_BASE_URL + e.newshubUrl,
         n = co.IsCurrentlyActive(e),
         r = co.LocalizeDateString(e);
-      return (0, q.jsx)(cr, {
+      return (0, q.jsx)(kn, {
         to: `/` + e.newshubUrl,
         children: (0, q.jsxs)(`div`, {
           className: N(Ba, t && void 0, n && void 0),
           children: [
-            (0, q.jsx)(`div`, { className: Va, children: H(e.sLocToken) }),
+            (0, q.jsx)(`div`, { className: Va, children: j(e.sLocToken) }),
             r && (0, q.jsx)(`div`, { className: `_5I-2eN6CnII-`, children: r }),
           ],
         }),
@@ -2127,7 +2126,7 @@ var Li = (e) =>
             children: [
               (0, q.jsx)(`div`, {
                 className: Ra,
-                children: H(`#Events_SpecialEvents`),
+                children: j(`#Events_SpecialEvents`),
               }),
               (0, q.jsx)(`div`, {
                 className: za,
@@ -2149,10 +2148,10 @@ var Li = (e) =>
   bo = `_0D-fKtXb90E-`,
   xo = `-YMuG9CeZOo-`;
 function So() {
-  return Dr(new Date());
+  return Mn(new Date());
 }
 var Co = (e) => {
-    let t = W.PUBLIC_SHARED_URL + `images/`;
+    let t = M.PUBLIC_SHARED_URL + `images/`;
     return (0, q.jsxs)(`div`, {
       className: po,
       children: [
@@ -2160,23 +2159,23 @@ var Co = (e) => {
           className: go,
           children: [
             (0, q.jsx)(`a`, {
-              href: W.STORE_BASE_URL + `about`,
+              href: M.STORE_BASE_URL + `about`,
               children: `关于蒸汽平台`,
             }),
             `\xA0 | \xA0`,
             (0, q.jsx)(`a`, {
-              href: W.STORE_BASE_URL + `steam_refunds`,
+              href: M.STORE_BASE_URL + `steam_refunds`,
               children: `退款政策`,
             }),
             `\xA0 | \xA0`,
             (0, q.jsx)(`a`, {
-              href: W.STORE_BASE_URL + `subscriber_agreement`,
+              href: M.STORE_BASE_URL + `subscriber_agreement`,
               children: `软件许可服务协议`,
             }),
             `\xA0 | \xA0`,
             (0, q.jsx)(`br`, {}),
             (0, q.jsx)(`a`, {
-              href: W.STORE_BASE_URL + `privacy_agreement`,
+              href: M.STORE_BASE_URL + `privacy_agreement`,
               children: `个人信息保护政策`,
             }),
             `\xA0 | \xA0`,
@@ -2255,15 +2254,15 @@ var Co = (e) => {
       className: po,
       children: [
         (0, q.jsx)(`img`, {
-          src: W.STORE_CDN_URL + `public/images/footerLogo_valve_new.png`,
+          src: M.STORE_CDN_URL + `public/images/footerLogo_valve_new.png`,
         }),
         (0, q.jsx)(`div`, {
           className: mo,
-          children: H(`#Legal_Footer_WithYear`, So()),
+          children: j(`#Legal_Footer_WithYear`, So()),
         }),
       ],
     }),
-  To = (e) => (Gn() ? (0, q.jsx)(Co, {}) : (0, q.jsx)(wo, {})),
+  To = (e) => (dr() ? (0, q.jsx)(Co, {}) : (0, q.jsx)(wo, {})),
   Eo = class e {
     m_curDisplay = `desktop_navigation`;
     m_fnGetRouterHistory = void 0;
@@ -2276,7 +2275,7 @@ var Co = (e) => {
     }
     UpdateLocation(e, t) {
       this.m_fnGetRouterHistory = e;
-      let n = k(t, `optionpane`);
+      let n = D(t, `optionpane`);
       if (n)
         switch (n) {
           case `event_filter`:
@@ -2292,7 +2291,7 @@ var Co = (e) => {
     SetDisplay(e) {
       ((this.m_curDisplay = e),
         this.m_fnGetRouterHistory &&
-          Ft(
+          Lt(
             this.m_fnGetRouterHistory(),
             `optionpane`,
             this.m_curDisplay == `desktop_navigation`
@@ -2306,13 +2305,13 @@ var Co = (e) => {
     ShowBrowseCurator(t) {
       jl()
         ? e.Get().SetDisplay(`browse_curator`)
-        : Bn((0, q.jsx)(Li, {}), Tn(t));
+        : Tr((0, q.jsx)(Li, {}), hr(t));
     }
   };
-V([m], Eo.prototype, `m_curDisplay`, void 0);
+R([m], Eo.prototype, `m_curDisplay`, void 0);
 var Do = class extends K.Component {
   GetVisibilityStore() {
-    return D().m_visibilityStore;
+    return T().m_visibilityStore;
   }
   OnEventTypeChange(e, t) {
     (this.GetVisibilityStore().SetEventTypeGroupAllowed(e, t),
@@ -2321,12 +2320,12 @@ var Do = class extends K.Component {
   RenderEventTypeCheckbox(e) {
     let t = this.GetVisibilityStore().BIsEventTypeGroupAllowed(e);
     return (0, q.jsx)(
-      Wn,
+      L,
       {
-        toolTipContent: H(`#EventCalendar_EventTypeGroup_ttip_` + e),
+        toolTipContent: j(`#EventCalendar_EventTypeGroup_ttip_` + e),
         direction: `top`,
         children: (0, q.jsx)(Po, {
-          label: H(`#EventCalendar_EventTypeGroup_` + e),
+          label: j(`#EventCalendar_EventTypeGroup_` + e),
           checked: t,
           onChange: (t) => this.OnEventTypeChange(e, t),
         }),
@@ -2341,19 +2340,19 @@ var Do = class extends K.Component {
   RenderGameSourceCheckbox(e, t) {
     let n =
       this.GetVisibilityStore().BIsGameSourceAllowed(e) ||
-      (e == x.k_ELibrary &&
-        this.GetVisibilityStore().BIsGameSourceAllowed(x.k_ERecent));
+      (e == C.k_ELibrary &&
+        this.GetVisibilityStore().BIsGameSourceAllowed(C.k_ERecent));
     return (0, q.jsx)(
-      Wn,
+      L,
       {
         direction: `top`,
-        toolTipContent: H(
+        toolTipContent: j(
           t
             ? `#EventCalendar_DisabledFilter_LoginPrompt`
             : `#EventCalendar_GameSource_ttip_` + e,
         ),
         children: (0, q.jsx)(Po, {
-          label: H(`#EventCalendar_GameSource_` + e),
+          label: j(`#EventCalendar_GameSource_` + e),
           checked: n,
           disabled: t,
           onChange: (t) => this.OnGameSourceChange(e, t),
@@ -2364,23 +2363,23 @@ var Do = class extends K.Component {
   }
   render() {
     let { bUserIsLoggedIn: e } = this.props,
-      t = D(),
+      t = T(),
       n = !0;
     if (t.BIsSingleGroupCalendar()) {
       let e = G.GetClanInfoByClanAccountID(t.GetSingleGroupID());
       e && e.has_rss_feed && (n = !1);
     } else
       t.BIsCollectionCalendar() &&
-        (t.GetKey().collectionid == E.Press ||
-          t.GetKey().collectionid == E.Dev_Sales ||
-          t.GetKey().collectionid == E.Dev_AssociatedPress) &&
+        (t.GetKey().collectionid == S.Press ||
+          t.GetKey().collectionid == S.Dev_Sales ||
+          t.GetKey().collectionid == S.Dev_AssociatedPress) &&
         (n = !1);
     let r = Yo(t),
-      i = de.Get().GetMutedSourceCount(),
+      i = Se.Get().GetMutedSourceCount(),
       a = t.BIsSingleSourceMuted() || (!t.BIsSingleSourceCalendar() && i > 0);
     return (0, q.jsxs)(Fo, {
-      title: H(`#EventCalendar_FiltersTitle`),
-      description: H(
+      title: j(`#EventCalendar_FiltersTitle`),
+      description: j(
         t.BIsGlobalCalendar()
           ? `#EventCalendar_FiltersDescription`
           : `#EventCalendar_FiltersDescription_NonPersonalized`,
@@ -2393,49 +2392,49 @@ var Do = class extends K.Component {
               (0, q.jsxs)(Oo, {
                 children: [
                   (0, q.jsx)(ko, {
-                    children: H(
+                    children: j(
                       `#EventCalendar_FilterSubSection_EventTypeGroups`,
                     ),
                   }),
-                  this.RenderEventTypeCheckbox(S.k_EEvents),
-                  this.RenderEventTypeCheckbox(S.k_EStreaming),
-                  this.RenderEventTypeCheckbox(S.k_EUpdates),
-                  this.RenderEventTypeCheckbox(S.k_EReleases),
-                  this.RenderEventTypeCheckbox(S.k_ESales),
-                  this.RenderEventTypeCheckbox(S.k_ENews),
+                  this.RenderEventTypeCheckbox(w.k_EEvents),
+                  this.RenderEventTypeCheckbox(w.k_EStreaming),
+                  this.RenderEventTypeCheckbox(w.k_EUpdates),
+                  this.RenderEventTypeCheckbox(w.k_EReleases),
+                  this.RenderEventTypeCheckbox(w.k_ESales),
+                  this.RenderEventTypeCheckbox(w.k_ENews),
                 ],
               }),
             !!t.BIsGlobalCalendar() &&
               (0, q.jsxs)(Oo, {
                 children: [
                   (0, q.jsx)(ko, {
-                    children: H(`#EventCalendar_FilterSubSection_GameSources`),
+                    children: j(`#EventCalendar_FilterSubSection_GameSources`),
                   }),
-                  this.RenderGameSourceCheckbox(x.k_ELibrary, !e),
+                  this.RenderGameSourceCheckbox(C.k_ELibrary, !e),
                   (0, q.jsx)(`div`, {
                     className: `CJP1VU5BCsw-`,
-                    children: this.RenderGameSourceCheckbox(x.k_ERecent, !e),
+                    children: this.RenderGameSourceCheckbox(C.k_ERecent, !e),
                   }),
-                  this.RenderGameSourceCheckbox(x.k_EWishlist, !e),
-                  g() && this.RenderGameSourceCheckbox(x.k_EFollowing, !e),
-                  this.RenderGameSourceCheckbox(x.k_ERecommended, !e),
-                  this.RenderGameSourceCheckbox(x.k_ESteam),
-                  Zt.bIncludeFeaturedAsGameSource &&
-                    this.RenderGameSourceCheckbox(x.k_EFeatured),
+                  this.RenderGameSourceCheckbox(C.k_EWishlist, !e),
+                  te() && this.RenderGameSourceCheckbox(C.k_EFollowing, !e),
+                  this.RenderGameSourceCheckbox(C.k_ERecommended, !e),
+                  this.RenderGameSourceCheckbox(C.k_ESteam),
+                  Qt.bIncludeFeaturedAsGameSource &&
+                    this.RenderGameSourceCheckbox(C.k_EFeatured),
                 ],
               }),
-            !!(y() && (t.BIsGlobalCalendar() || t.BIsSingleAppCalendar())) &&
+            !!(v() && (t.BIsGlobalCalendar() || t.BIsSingleAppCalendar())) &&
               (0, q.jsxs)(Oo, {
                 children: [
                   (0, q.jsx)(ko, {
-                    children: H(
+                    children: j(
                       `#EventCalendar_FilterSubSection_CuratorSources`,
                     ),
                   }),
-                  this.RenderGameSourceCheckbox(x.k_ECurator, !e),
+                  this.RenderGameSourceCheckbox(C.k_ECurator, !e),
                   (0, q.jsx)(Ao, {
                     onClick: Eo.Get().ShowBrowseCurator,
-                    children: H(`#EventCalendar_BrowseCurators`),
+                    children: j(`#EventCalendar_BrowseCurators`),
                   }),
                 ],
               }),
@@ -2446,7 +2445,7 @@ var Do = class extends K.Component {
               }),
             !!t.BIsSingleSourceMuted() &&
               (0, q.jsx)(`div`, {
-                children: H(
+                children: j(
                   t.BIsSingleGroupCalendar()
                     ? `#EventCalendar_SingleGroupIsMuted`
                     : `#EventCalendar_SingleAppIsMuted`,
@@ -2458,14 +2457,14 @@ var Do = class extends K.Component {
           className: ua,
           children: [
             a &&
-              (0, q.jsx)(gn, {
+              (0, q.jsx)(On, {
                 className: `b-LIxOOiVlM-`,
-                href: W.STORE_BASE_URL + `account/emailoptout/app`,
+                href: M.STORE_BASE_URL + `account/emailoptout/app`,
                 bDisableContextMenu: !0,
                 children: (0, q.jsxs)(Ao, {
                   children: [
-                    (0, q.jsx)(bn, { muted: !0 }),
-                    H(`#EventCalendar_ManageMutedSources`),
+                    (0, q.jsx)(Xn, { muted: !0 }),
+                    j(`#EventCalendar_ManageMutedSources`),
                     (0, q.jsx)(`div`, {
                       className: `oLxn7HICsb0-`,
                       children: i,
@@ -2473,13 +2472,13 @@ var Do = class extends K.Component {
                   ],
                 }),
               }),
-            (0, q.jsx)(gn, {
-              href: W.STORE_BASE_URL + `account/preferences`,
+            (0, q.jsx)(On, {
+              href: M.STORE_BASE_URL + `account/preferences`,
               bDisableContextMenu: !0,
               children: (0, q.jsxs)(Ao, {
                 children: [
-                  (0, q.jsx)(wn, {}),
-                  H(`#EventCalendar_ManageStorePref`),
+                  (0, q.jsx)(_r, {}),
+                  j(`#EventCalendar_ManageStorePref`),
                 ],
               }),
             }),
@@ -2489,20 +2488,20 @@ var Do = class extends K.Component {
     });
   }
 };
-Do = V([d], Do);
-var Oo = sr(ma),
-  ko = sr(ha),
-  Ao = sr(da);
+Do = R([d], Do);
+var Oo = Zn(ma),
+  ko = Zn(ha),
+  Ao = Zn(da);
 function jo(e) {
   let { calendar: t, onFilterChange: n } = e,
     [r, i] = h(() => [
       t
         .GetAllClans()
         .filter((e) => G.GetClanInfoByClanAccountID(e)?.group_name),
-      t.GetAllApps().filter((e) => B.Get().GetApp(e)?.GetName()),
+      t.GetAllApps().filter((e) => U.Get().GetApp(e)?.GetName()),
     ]);
   return (
-    ur(
+    In(
       t.BIsCollectionCalendar,
       `Attempted to render collection source filters for a non collection calendar`,
     ),
@@ -2510,7 +2509,7 @@ function jo(e) {
       ? (0, q.jsxs)(Oo, {
           children: [
             (0, q.jsx)(ko, {
-              children: H(`#EventCalendar_FilterSubSection_CollectionSources`),
+              children: j(`#EventCalendar_FilterSubSection_CollectionSources`),
             }),
             r.map((e) =>
               (0, q.jsx)(Mo, { calendar: t, clanid: e, onFilterChange: n }, e),
@@ -2538,7 +2537,7 @@ function No(e) {
   let { calendar: t, appid: n, onFilterChange: r } = e,
     i = t.m_visibilityStore.BIsAppVisible(n);
   return (0, q.jsx)(Po, {
-    label: B.Get().GetApp(n)?.GetName(),
+    label: U.Get().GetApp(n)?.GetName(),
     checked: i,
     onChange: (e) => {
       (t.m_visibilityStore.SetAppVisibility(n, e), r());
@@ -2548,7 +2547,7 @@ function No(e) {
 function Po(e) {
   return (0, q.jsx)(`div`, {
     className: la,
-    children: (0, q.jsx)(xr, { ...e }),
+    children: (0, q.jsx)(qn, { ...e }),
   });
 }
 var Fo = (e) =>
@@ -2581,9 +2580,9 @@ var Lo = d(function (e) {
         onClick: () => {
           (Io(!1), i());
         },
-        children: (0, q.jsx)(Fn, {}),
+        children: (0, q.jsx)(Mr, {}),
       }),
-      c = rr(),
+      c = jr(),
       l = r ? Math.max(0, n) : 0,
       u =
         o || c
@@ -2594,7 +2593,7 @@ var Lo = d(function (e) {
               children: (0, q.jsx)(`div`, {
                 style: { marginTop: `${l}px` },
                 className: ia,
-                children: (0, q.jsx)(Rn, { angle: r ? 180 : 0 }),
+                children: (0, q.jsx)(Qn, { angle: r ? 180 : 0 }),
               }),
             }),
       d = o
@@ -2605,12 +2604,12 @@ var Lo = d(function (e) {
             children: (0, q.jsx)(`div`, {
               style: { marginTop: `${l}px` },
               className: ia,
-              children: (0, q.jsx)(Fn, {}),
+              children: (0, q.jsx)(Mr, {}),
             }),
           }),
       f = Eo.Get().GetDisplay() == `desktop_navigation` ? u : d,
       p = r ? void 0 : { top: `${n}px` };
-    D();
+    T();
     let m;
     switch (Eo.Get().GetDisplay()) {
       case `event_filter`:
@@ -2623,7 +2622,7 @@ var Lo = d(function (e) {
         m = (0, q.jsx)(Ro, { ...e, fnOpenFilterSettings: Io });
     }
     return (0, q.jsx)(K.Fragment, {
-      children: (0, q.jsx)(xn, {
+      children: (0, q.jsx)(I, {
         className: N(na, r && `Lny0vLSKJv0-`),
         style: p,
         "flow-children": `column`,
@@ -2645,20 +2644,20 @@ var Lo = d(function (e) {
       r =
         `Responsive_RequestMobileView` in window &&
         window.Responsive_RequestMobileView,
-      i = rr();
+      i = jr();
     return (0, q.jsxs)(K.Fragment, {
       children: [
-        (0, q.jsx)(`div`, { className: aa, children: (0, q.jsx)(tr, {}) }),
+        (0, q.jsx)(`div`, { className: aa, children: (0, q.jsx)(or, {}) }),
         (0, q.jsx)(`div`, {
           className: sa,
-          children: ir(`#EventCalendar_Title`, (0, q.jsx)(`br`, {})),
+          children: pr(`#EventCalendar_Title`, (0, q.jsx)(`br`, {})),
         }),
         (0, q.jsx)(qo, { bIsUpcoming: n }),
         (0, q.jsx)(fo, {}),
         (0, q.jsx)(`div`, {
           className: Xa,
           children: (0, q.jsx)(zo, {
-            label: H(`#EventCalendar_UniversalSearch`),
+            label: j(`#EventCalendar_UniversalSearch`),
           }),
         }),
         (0, q.jsx)(Jo, { bIsUpcoming: n }),
@@ -2668,14 +2667,14 @@ var Lo = d(function (e) {
             children: (0, q.jsxs)(`div`, {
               className: N(`aNHqqAqPfAg-`, `_55sl-K26NHU-`),
               onClick: () => e.fnOpenFilterSettings(!0),
-              children: [(0, q.jsx)(Zn, {}), H(`#EventCalendar_EditFilters`)],
+              children: [(0, q.jsx)(Nn, {}), j(`#EventCalendar_EditFilters`)],
             }),
           }),
         r &&
           (0, q.jsx)(`div`, {
             className: N(`Yhmcnc2ixQ0-`, `m4BNbAMqtL0-`),
             onClick: r,
-            children: H(`#EventCalendar_ShowResponsiveView`),
+            children: j(`#EventCalendar_ShowResponsiveView`),
           }),
         t && (0, q.jsx)(To, {}),
       ],
@@ -2689,11 +2688,11 @@ var Lo = d(function (e) {
           e.corpus == `curators`
             ? (n = `group/` + e.id)
             : e.corpus == `games` &&
-              (ur(xe(e.type), `Unexpected app type ` + e.type),
+              (In(Ce(e.type), `Unexpected app type ` + e.type),
               (n = `app/` + e.id)),
           (0, q.jsx)(
-            Jn,
-            { href: `/${Et()}/${n}/`, children: t },
+            Vn,
+            { href: `/${Ot()}/${n}/`, children: t },
             `suggestion-${e.id}`,
           )
         );
@@ -2710,25 +2709,25 @@ var Lo = d(function (e) {
       });
     }
   };
-zo = V([d], zo);
+zo = R([d], zo);
 function Bo() {
-  if (!D().BIsGlobalCalendar() || !R.logged_in) return;
-  let e = D().GetStoreInitializationTimestamp().getTime() / 1e3,
-    t = D().GetCurrentlyLoadedEventCount(e);
+  if (!T().BIsGlobalCalendar() || !W.logged_in) return;
+  let e = T().GetStoreInitializationTimestamp().getTime() / 1e3,
+    t = T().GetCurrentlyLoadedEventCount(e);
   if (t)
-    return D().BHitEventHorizon(`forward`) ? String(t.nCount) : t.nCount + `+`;
+    return T().BHitEventHorizon(`forward`) ? String(t.nCount) : t.nCount + `+`;
 }
 function Q(e, t) {
-  let n = T(e);
-  if ((ur(!!n, `Must define collection ` + e), !n)) return null;
-  let r = D().GetCollectionID() == e,
+  let n = de(e);
+  if ((In(!!n, `Must define collection ` + e), !n)) return null;
+  let r = T().GetCollectionID() == e,
     i;
   switch (e) {
-    case E.Default:
-      r = D().BIsGlobalCalendar() && !t;
+    case S.Default:
+      r = T().BIsGlobalCalendar() && !t;
       break;
-    case E.Upcoming:
-      ((r = D().BIsGlobalCalendar() && t), (i = Bo()));
+    case S.Upcoming:
+      ((r = T().BIsGlobalCalendar() && t), (i = Bo()));
   }
   return {
     name: n.strName,
@@ -2743,32 +2742,32 @@ function Q(e, t) {
 }
 function Vo(e, t) {
   let n = [];
-  return (n.push(Q(E.Default, e)), n.push(Q(E.Upcoming, e)), n);
+  return (n.push(Q(S.Default, e)), n.push(Q(S.Upcoming, e)), n);
 }
 function Ho(e, t) {
   let n = [];
   return (
-    n.push(Q(E.Featured, e)),
-    n.push(Q(E.Steam, e)),
-    Zt.GetTimeNowWithOverride() < 1668160800 && n.push(Q(E.Halloween, e)),
+    n.push(Q(S.Featured, e)),
+    n.push(Q(S.Steam, e)),
+    Qt.GetTimeNowWithOverride() < 1668160800 && n.push(Q(S.Halloween, e)),
     n
   );
 }
 function Uo(e, t) {
-  (D().BIsCollectionCalendar(), Et());
+  (T().BIsCollectionCalendar(), Ot());
   let n = [];
-  if ((y() && n.push(Q(E.Press, e)), t))
+  if ((v() && n.push(Q(S.Press, e)), t))
     for (let e of lo.GetVisibleSpecialEvents())
       n.push({
-        name: H(e.sLocToken),
+        name: j(e.sLocToken),
         url: e.newshubUrl,
         onPage: !1,
         key: `event_` + e.sLocToken,
       });
   return (
-    n.push(Q(E.Dev_Sales, e)),
-    R.is_support &&
-      (n.push(Q(E.Dev_All, e)), n.push(Q(E.Dev_AssociatedPress, e))),
+    n.push(Q(S.Dev_Sales, e)),
+    W.is_support &&
+      (n.push(Q(S.Dev_All, e)), n.push(Q(S.Dev_AssociatedPress, e))),
     n
   );
 }
@@ -2781,9 +2780,9 @@ var Wo = (e) => {
       count: a,
       bValveOnly: o,
     } = e.element;
-    return !R.is_support && o
+    return !W.is_support && o
       ? null
-      : (0, q.jsx)(cr, {
+      : (0, q.jsx)(kn, {
           to: `/` + r,
           children: (0, q.jsxs)(`div`, {
             className: N(to, i && `OH3M5fhybLw-`),
@@ -2813,12 +2812,12 @@ var Wo = (e) => {
           (0, q.jsx)(`div`, {
             className: Qa,
             onClick: this.props.fnToggleCollapsed,
-            children: (0, q.jsx)(Zn, {}),
+            children: (0, q.jsx)(Nn, {}),
           }),
           (0, q.jsx)(`div`, {
             className: N(Qa, e && `F-oQOYMXtaY-`),
             onClick: () => this.onExpandSearch(!e),
-            children: (0, q.jsx)(_r, {}),
+            children: (0, q.jsx)(Ar, {}),
           }),
           e &&
             (0, q.jsxs)(K.Fragment, {
@@ -2844,7 +2843,7 @@ var Wo = (e) => {
       });
     }
   };
-(V([z], Go.prototype, `onExpandSearch`, null), (Go = V([d], Go)));
+(R([H], Go.prototype, `onExpandSearch`, null), (Go = R([d], Go)));
 function Ko(e) {
   let {
     key: t,
@@ -2856,12 +2855,12 @@ function Ko(e) {
     bValveOnly: s,
     icon: c,
   } = e.element;
-  return !R.is_support && s
+  return !W.is_support && s
     ? null
-    : (0, q.jsx)(Jn, {
+    : (0, q.jsx)(Vn, {
         href: `/` + i,
         children: (0, q.jsxs)(`div`, {
-          className: N({ [Ga]: !0, [qa]: a, [Bt]: s }),
+          className: N({ [Ga]: !0, [qa]: a, [Vt]: s }),
           children: [
             !!c && (0, q.jsx)(`img`, { className: N(`R1REIT575ow-`), src: c }),
             (0, q.jsxs)(`div`, {
@@ -2890,7 +2889,7 @@ var qo = class extends K.Component {
       children: [
         (0, q.jsx)(`div`, {
           className: Ua,
-          children: H(`#EventCalendar_NewsChannels`),
+          children: j(`#EventCalendar_NewsChannels`),
         }),
         (0, q.jsx)(`div`, {
           className: Wa,
@@ -2898,7 +2897,7 @@ var qo = class extends K.Component {
         }),
         (0, q.jsx)(`div`, {
           className: Ua,
-          children: H(`#EventCalendar_NewsChannels_Global`),
+          children: j(`#EventCalendar_NewsChannels_Global`),
         }),
         (0, q.jsx)(`div`, {
           className: Wa,
@@ -2908,7 +2907,7 @@ var qo = class extends K.Component {
     });
   }
 };
-qo = V([d], qo);
+qo = R([d], qo);
 function Jo(e) {
   let { bIsUpcoming: t } = e,
     n = Uo(t, !1);
@@ -2918,7 +2917,7 @@ function Jo(e) {
         children: [
           (0, q.jsx)(`div`, {
             className: Ua,
-            children: H(`#EventCalendar_NewsChannels_Discover`),
+            children: j(`#EventCalendar_NewsChannels_Discover`),
           }),
           (0, q.jsx)(`div`, {
             className: Wa,
@@ -3162,56 +3161,56 @@ var Xo = t({
     let { eventModel: t, calendarEvent: n, history: r } = e,
       i = (e) => {
         let t = n.GetEntityName();
-        Bn(
-          (0, q.jsx)(En, {
-            strTitle: H(`#EventCalendar_MuteApp_Title`, t),
-            strDescription: H(`#EventCalendar_MuteApp_details`, t),
-            onOK: () => D().UpdateEventBlockFromCalendarEvent(n, !1),
+        Tr(
+          (0, q.jsx)(nr, {
+            strTitle: j(`#EventCalendar_MuteApp_Title`, t),
+            strDescription: j(`#EventCalendar_MuteApp_details`, t),
+            onOK: () => T().UpdateEventBlockFromCalendarEvent(n, !1),
             children: (0, q.jsx)(`a`, {
-              href: W.STORE_BASE_URL + `account/emailoptout/app`,
-              target: W.IN_CLIENT ? void 0 : `_blank`,
-              children: H(`#EventCalendar_ManageMutedSources`),
+              href: M.STORE_BASE_URL + `account/emailoptout/app`,
+              target: M.IN_CLIENT ? void 0 : `_blank`,
+              children: j(`#EventCalendar_ManageMutedSources`),
             }),
           }),
-          Tn(e),
+          hr(e),
         );
       },
       a = () => {
-        D().UpdateEventBlockFromCalendarEvent(n, !0);
+        T().UpdateEventBlockFromCalendarEvent(n, !0);
       },
       o = () => {
         let e = s().MapClanEventTypeToGroup(t.GetEventType());
         s().SetEventTypeGroupAllowed(e, !1);
       },
-      s = () => D().m_visibilityStore,
+      s = () => T().m_visibilityStore,
       c = (e, t, n, r = !0) => {
         s().BIsGameSourceAllowed(t) &&
           (r &&
             e.push(
               (0, q.jsx)(
-                L,
+                A,
                 {
                   disabled: !0,
                   onSelected: () => {},
-                  children: H(`#EventCalender_Reason_` + t),
+                  children: j(`#EventCalender_Reason_` + t),
                 },
                 `item-source-${n}-${t}`,
               ),
             ),
           e.push(
             (0, q.jsx)(
-              L,
+              A,
               {
                 onSelected: () => {
                   s().SetGameSourceAllowed(t, !1);
                 },
-                children: H(`#EventCalender_Hide_Reason_` + t),
+                children: j(`#EventCalender_Hide_Reason_` + t),
               },
               `item-hidesource-${n}-${t}`,
             ),
           ));
       },
-      l = Dt(t, O.k_eStoreNewsHub, `allowRelative`),
+      l = kt(t, E.k_eStoreNewsHub, `allowRelative`),
       u = () => {
         l.startsWith(`http`) ? (window.location.href = l) : r.push(l);
       };
@@ -3221,42 +3220,42 @@ var Xo = t({
         let r = [],
           l = n.GetSource(),
           d = n.unique_id,
-          f = Gn(),
-          p = D();
+          f = dr(),
+          p = T();
         (p.BIsGlobalCalendar() &&
           (l &&
-            l & C.k_eLibrary &&
-            (s().BIsGameSourceAllowed(x.k_ERecent) && n.appInfo
+            l & x.k_eLibrary &&
+            (s().BIsGameSourceAllowed(C.k_ERecent) && n.appInfo
               ? (r.push(
                   (0, q.jsx)(
-                    L,
+                    A,
                     {
                       disabled: !0,
                       onSelected: () => {},
-                      children: H(
+                      children: j(
                         `#EventCalender_LastPlayed`,
-                        kn(Zt.GetTimeNowWithOverride() - n.appInfo.last_played),
+                        xr(Qt.GetTimeNowWithOverride() - n.appInfo.last_played),
                       ),
                     },
                     `item-source-${d}-lastplayed`,
                   ),
                 ),
-                c(r, x.k_ERecent, d, !1))
-              : c(r, x.k_ELibrary, d)),
-          l && l & C.k_eWishlist && c(r, x.k_EWishlist, d),
-          l && l & C.k_eFollowing && c(r, x.k_EFollowing, d),
-          !f && l && l & C.k_eCurator && c(r, x.k_ECurator, d),
-          l && l & C.k_eRecommended && c(r, x.k_ERecommended, d),
-          l && l & C.k_eSteam && c(r, x.k_ESteam, d),
-          l && l & C.k_eFeatured && c(r, x.k_EFeatured, d)),
+                c(r, C.k_ERecent, d, !1))
+              : c(r, C.k_ELibrary, d)),
+          l && l & x.k_eWishlist && c(r, C.k_EWishlist, d),
+          l && l & x.k_eFollowing && c(r, C.k_EFollowing, d),
+          !f && l && l & x.k_eCurator && c(r, C.k_ECurator, d),
+          l && l & x.k_eRecommended && c(r, C.k_ERecommended, d),
+          l && l & x.k_eSteam && c(r, C.k_ESteam, d),
+          l && l & x.k_eFeatured && c(r, C.k_EFeatured, d)),
           r.push(
             (0, q.jsx)(
-              L,
+              A,
               {
                 onSelected: o,
-                children: H(
+                children: j(
                   `#EVentCalendar_Hide_EventType`,
-                  H(
+                  j(
                     `#EventCalendar_EventTypeGroup_` +
                       s().MapClanEventTypeToGroup(t.GetEventType()),
                   ),
@@ -3265,16 +3264,16 @@ var Xo = t({
               t.GID + `hidetype`,
             ),
           ),
-          R.logged_in &&
-            (de.Get().BIsEventBlocked(n)
+          W.logged_in &&
+            (Se.Get().BIsEventBlocked(n)
               ? r.push(
                   (0, q.jsx)(
-                    L,
+                    A,
                     {
                       onSelected: a,
-                      children: (0, q.jsx)(Wn, {
-                        toolTipContent: H(`#EventCalendar_UnMuteApp_ttip`),
-                        children: H(
+                      children: (0, q.jsx)(L, {
+                        toolTipContent: j(`#EventCalendar_UnMuteApp_ttip`),
+                        children: j(
                           `#EventCalendar_UnMuteApp_Title`,
                           n.GetEntityName(),
                         ),
@@ -3285,12 +3284,12 @@ var Xo = t({
                 )
               : r.push(
                   (0, q.jsx)(
-                    L,
+                    A,
                     {
                       onSelected: i,
-                      children: (0, q.jsx)(Wn, {
-                        toolTipContent: H(`#EventCalendar_MuteApp_ttip`),
-                        children: H(
+                      children: (0, q.jsx)(L, {
+                        toolTipContent: j(`#EventCalendar_MuteApp_ttip`),
+                        children: j(
                           `#EventCalendar_MuteApp_Title`,
                           n.GetEntityName(),
                         ),
@@ -3305,10 +3304,10 @@ var Xo = t({
           p.BIsSingleSourceCalendar() ||
             r.push(
               (0, q.jsx)(
-                L,
+                A,
                 {
                   onSelected: u,
-                  children: H(
+                  children: j(
                     `#EventCalendar_Goto_SpecificCalendar`,
                     n.GetEntityName(),
                   ),
@@ -3319,45 +3318,45 @@ var Xo = t({
           t.appid &&
             r.push(
               (0, q.jsx)(
-                L,
+                A,
                 {
                   onSelected: () =>
-                    (window.location.href = gr(
-                      W.STORE_BASE_URL + `app/` + t.appid,
+                    (window.location.href = Or(
+                      M.STORE_BASE_URL + `app/` + t.appid,
                     )),
-                  children: H(`#EventDisplay_ViewStorePage`),
+                  children: j(`#EventDisplay_ViewStorePage`),
                 },
                 t.GID + `goto`,
               ),
             ),
-          Dn((0, q.jsx)(jr, { children: r }), e));
+          rr((0, q.jsx)(ir, { children: r }), e));
       },
-      children: (0, q.jsx)(Xn, {}),
+      children: (0, q.jsx)(Wn, {}),
     });
   });
 function yc(e) {
   let { eventModel: t, calendarEvent: n } = e,
-    r = v(t.clanSteamID.GetAccountID()),
-    { elDialogElement: i, fnShowLogonDialog: a } = te(),
+    r = g(t.clanSteamID.GetAccountID()),
+    { elDialogElement: i, fnShowLogonDialog: a } = y(),
     o = K.useCallback(async () => {
-      R.logged_in
-        ? (await jn.Get().UpdateFollowOrIgnoreCurator(t.clanSteamID, !0, !r),
+      W.logged_in
+        ? (await ar.Get().UpdateFollowOrIgnoreCurator(t.clanSteamID, !0, !r),
           Ii(!!r))
         : a();
     }, [r, t.clanSteamID, a]);
   return (0, q.jsxs)(q.Fragment, {
     children: [
       (0, q.jsx)(
-        L,
+        A,
         {
           onSelected: o,
-          children: (0, q.jsx)(Wn, {
-            toolTipContent: H(
+          children: (0, q.jsx)(L, {
+            toolTipContent: j(
               r
                 ? `#EventCalendar_UnFollowCurator_ttip`
                 : `#EventCalendar_FollowCurator_ttip`,
             ),
-            children: H(
+            children: j(
               r
                 ? `#EventCalendar_UnFollowCurator`
                 : `#EventCalendar_FollowCurator`,
@@ -3382,14 +3381,14 @@ function xc(e) {
       fnOnClicked: o,
     } = e,
     [s, c] = K.useState(!1),
-    l = De(),
-    u = Se(t.GetAppIDOrReferenceAppID());
-  Mr(u);
-  let d = tn(t);
+    l = ke(),
+    u = we(t.GetAppIDOrReferenceAppID());
+  fr(u);
+  let d = nn(t);
   Pr(n.clanInfo?.clanid);
-  let f = M(W.LANGUAGE),
+  let f = P(M.LANGUAGE),
     p = `capsule`,
-    [m, g, _, v, y, b, ee, te, ne, re, ie] = h(() => [
+    [m, g, _, ee, v, y, te, ne, re, ie, ae] = h(() => [
       t.has_live_stream,
       t.GetEventType(),
       t.GetAllTags(),
@@ -3402,16 +3401,16 @@ function xc(e) {
       t.GetSubTitleWithLanguageFallback(f),
       t.GetSummaryWithFallback(f),
     ]),
-    [ae, se] = K.useState(() => (jt() && g == 14 ? le.full : le.capsule_main)),
-    ce = en(),
-    ue = nn(b && ee && d ? void 0 : t, p, f, ae, ce) ?? d,
+    [oe, ce] = K.useState(() => (Nt() && g == 14 ? b.full : b.capsule_main)),
+    le = tn(),
+    ue = rn(y && te && d ? void 0 : t, p, f, oe, le) ?? d,
     de = Cc(t, i),
-    x = Vn(te),
-    S = Xo[`EventType${g}`],
-    fe = _.map((e) => Xo[`Tag-${e}`]),
-    C = N(
+    x = yn(ne),
+    fe = Xo[`EventType${g}`],
+    pe = _.map((e) => Xo[`Tag-${e}`]),
+    S = N(
       ns,
-      S,
+      fe,
       m && `MVfZPnoopw0-`,
       r ? void 0 : ts,
       s && `utI2vL1PRLs-`,
@@ -3420,75 +3419,75 @@ function xc(e) {
       i === `wide` && void 0,
       i === `carousel` && `_6IHSOcZWQTI-`,
       i === `upcoming` && `i7ABr2eulso-`,
-      ...fe,
+      ...pe,
     ),
-    w = re,
-    T = ie;
-  (w === T && (T = void 0), w === y && (w = void 0));
-  let pe = oe(ue),
-    me = (0, q.jsx)(Tc, {
+    C = ie,
+    he = ae;
+  (C === he && (he = void 0), C === v && (C = void 0));
+  let ge = se(ue),
+    _e = (0, q.jsx)(Tc, {
       setVideoPlayerReady: c,
       calendarEvent: n,
       eventModel: t,
       mode: i,
       artworkType: p,
-      strCapsuleImgURLForBackground: pe,
-      fnSetCoverSize: se,
+      strCapsuleImgURLForBackground: ge,
+      fnSetCoverSize: ce,
     }),
-    he = r && g != 14 && !(s && i !== `carousel`),
-    ge = he && me,
-    _e = !he && me,
-    ve = g !== 28 && g !== 12 && Zt.GetTimeNowWithOverride() < ne,
-    ye = i !== `wide` || r,
-    E =
-      ve &&
+    ve = r && g != 14 && !(s && i !== `carousel`),
+    ye = ve && _e,
+    be = !ve && _e,
+    xe = g !== 28 && g !== 12 && Qt.GetTimeNowWithOverride() < re,
+    w = i !== `wide` || r,
+    Se =
+      xe &&
       (0, q.jsx)(`div`, {
-        className: N(`-VpcmDHYJBs-`, ye && `_8hZf0ZZtftA-`),
-        children: (0, q.jsx)(qe, {
+        className: N(`-VpcmDHYJBs-`, w && `_8hZf0ZZtftA-`),
+        children: (0, q.jsx)(Ye, {
           eventModel: t,
           lang: f,
           bShowStartTime: !0,
-          bOnlyShowIcon: ye,
-          bExpandLeft: ye,
+          bOnlyShowIcon: w,
+          bExpandLeft: w,
         }),
       }),
-    D = !!(g !== 12 && T),
-    xe = !(!w || (D && Sc(w, T)));
+    T = !!(g !== 12 && he),
+    Ce = !(!C || (T && Sc(C, he)));
   return (0, q.jsxs)(`div`, {
-    className: C,
+    className: S,
     children: [
-      (0, q.jsx)(be, { event: t, recordNewsHubStats: !0 }),
-      (0, q.jsx)(Ot, {
+      (0, q.jsx)(me, { event: t, recordNewsHubStats: !0 }),
+      (0, q.jsx)(At, {
         eventModel: t,
-        route: O.k_eView,
+        route: E.k_eView,
         children: (0, q.jsxs)(`div`, {
           className: Ds,
           onClick: (e) => {
-            (l.RecordInteraction(Ne.k_eClickThrough),
-              !At() && (o(t), e.stopPropagation(), e.preventDefault()));
+            (l.RecordInteraction(Fe.k_eClickThrough),
+              !Mt() && (o(t), e.stopPropagation(), e.preventDefault()));
           },
           children: [
             g === 14 &&
               (0, q.jsx)(`div`, {
-                className: N(`TtzbM79RcOo-`, b && `yI-XQCfZhjU-`),
-                style: { backgroundImage: `url(${pe})` },
+                className: N(`TtzbM79RcOo-`, y && `yI-XQCfZhjU-`),
+                style: { backgroundImage: `url(${ge})` },
               }),
             (0, q.jsxs)(`div`, {
               className: Os,
               children: [
-                _e,
+                be,
                 (0, q.jsxs)(`div`, {
                   className: js,
                   children: [
                     g == 12 &&
                       (0, q.jsx)(`div`, {
                         className: `wdp2jpfiGas-`,
-                        children: (0, q.jsx)(fr, {}),
+                        children: (0, q.jsx)(Cn, {}),
                       }),
                     (0, q.jsxs)(`div`, {
                       className: Vs,
                       children: [
-                        ge,
+                        ye,
                         !a &&
                           (0, q.jsxs)(`div`, {
                             className: `HcQu8--ilOI-`,
@@ -3497,37 +3496,37 @@ function xc(e) {
                               n && (0, q.jsx)(kc, { calendarEvent: n }),
                             ],
                           }),
-                        (0, q.jsx)(`div`, { className: Ns, children: y }),
+                        (0, q.jsx)(`div`, { className: Ns, children: v }),
                         (0, q.jsxs)(`div`, {
                           className: hs,
                           children: [
                             (0, q.jsx)(`div`, {
-                              className: N(vs, S),
-                              children: v,
+                              className: N(vs, fe),
+                              children: ee,
                             }),
                             (0, q.jsx)(Oc, {
                               eventModel: t,
-                              className: N(ye && `_6qTH13L4IdM-`),
+                              className: N(w && `_6qTH13L4IdM-`),
                             }),
-                            ye && E,
+                            w && Se,
                           ],
                         }),
-                        xe &&
+                        Ce &&
                           (0, q.jsx)(`div`, {
                             className: `_9lDmRzgjqs4-`,
-                            children: w,
+                            children: C,
                           }),
-                        D &&
+                        T &&
                           (0, q.jsx)(`div`, {
                             className: N(
                               `O79JneSzM9g-`,
-                              w ? `h-oZBBAdgfo-` : ``,
+                              C ? `h-oZBBAdgfo-` : ``,
                             ),
-                            children: T,
+                            children: he,
                           }),
                       ],
                     }),
-                    !ye && E,
+                    !w && Se,
                   ],
                 }),
               ],
@@ -3551,10 +3550,10 @@ function Cc(e, t) {
 function wc(e) {
   let { eventModel: t, fnSetVideoStateReady: n, mode: r } = e,
     { video_preview_id: i, type: a } = e.eventModel,
-    o = De(),
-    s = M(W.LANGUAGE),
-    c = jt() && a == 14 ? le.full : le.capsule_main,
-    l = Qt(t, `capsule`, s, c, !0);
+    o = ke(),
+    s = P(M.LANGUAGE),
+    c = Nt() && a == 14 ? b.full : b.capsule_main,
+    l = $t(t, `capsule`, s, c, !0);
   return r === `carousel`
     ? (0, q.jsx)(Rr, { altImgWithFallback: l, video: i, className: ks })
     : (0, q.jsx)(zr, {
@@ -3566,7 +3565,7 @@ function wc(e) {
         controls: !0,
         imageClassnames: ks,
         onPlayerActivated: () => {
-          (o.RecordInteraction(Ne.k_ePlayedVideo), n(!0));
+          (o.RecordInteraction(Fe.k_ePlayedVideo), n(!0));
         },
         preloadYoutubeScripts: !0,
         playsInline: !0,
@@ -3582,7 +3581,7 @@ function Tc(e) {
       setVideoPlayerReady: o,
       fnSetCoverSize: s,
     } = e,
-    c = M(W.LANGUAGE),
+    c = P(M.LANGUAGE),
     l = Cc(t, r),
     u = !Cc(t, r) && r !== `upcoming`,
     [d, f, p, m, g, _] = h(() => [
@@ -3598,15 +3597,15 @@ function Tc(e) {
       let e = new Image();
       ((e.src = a),
         (e.onerror = () => {
-          s(le.full);
+          s(b.full);
         }));
     }
   }, [a, s]);
-  let [, v] = Nr(m),
-    y = v && !v.is_ogg,
-    b = t.GetSummaryWithFallback(c);
+  let [, ee] = Nr(m),
+    v = ee && !ee.is_ogg,
+    y = t.GetSummaryWithFallback(c);
   return (
-    t.GetSubTitleWithLanguageFallback(c) === b && (b = void 0),
+    t.GetSubTitleWithLanguageFallback(c) === y && (y = void 0),
     (0, q.jsxs)(`div`, {
       className: rs,
       children: [
@@ -3629,14 +3628,14 @@ function Tc(e) {
                         className: N({
                           "fzWS9zjHBQA-": !0,
                           "yI-XQCfZhjU-": _,
-                          "zEB6Vo-lSoU-": y,
+                          "zEB6Vo-lSoU-": v,
                         }),
                         style: { backgroundImage: `url(${g})` },
                       }),
                     }),
                     (0, q.jsx)(`div`, {
                       className: `NH4KbTPWsVo-`,
-                      children: b,
+                      children: y,
                     }),
                   ],
                 }),
@@ -3648,7 +3647,7 @@ function Tc(e) {
                       className: N({
                         "_1ZYmIx0m7bo-": !0,
                         "yI-XQCfZhjU-": _,
-                        "zEB6Vo-lSoU-": y,
+                        "zEB6Vo-lSoU-": v,
                       }),
                       style: { backgroundImage: `url(${a})` },
                     }),
@@ -3656,12 +3655,12 @@ function Tc(e) {
                     f &&
                       (0, q.jsx)(`div`, {
                         className: `_0hsSPkL5myo-`,
-                        children: H(`#home_page_live_broadcast`),
+                        children: j(`#home_page_live_broadcast`),
                       }),
                     p &&
                       (0, q.jsx)(`div`, {
                         className: `VideoHintText`,
-                        children: H(`#EventCalendar_WatchLiveBroadcast`),
+                        children: j(`#EventCalendar_WatchLiveBroadcast`),
                       }),
                   ],
                 }),
@@ -3678,7 +3677,7 @@ var Ec = d((e) => {
         bSuppressHoverEffects: r,
         history: i,
       } = e,
-      a = Dt(t, O.k_eStoreNewsHub, `allowRelative`),
+      a = kt(t, E.k_eStoreNewsHub, `allowRelative`),
       o = (e) => {
         (a.startsWith(`http`) ? (window.location.href = a) : i.push(a),
           e.stopPropagation(),
@@ -3687,7 +3686,7 @@ var Ec = d((e) => {
       s = n.GetEntityName(),
       c = n.GetGameIcon(),
       l = N(Qo, r ? void 0 : ts);
-    return (0, q.jsx)(U, {
+    return (0, q.jsx)(V, {
       children: (0, q.jsx)(`div`, {
         className: zs,
         children: (0, q.jsxs)(`div`, {
@@ -3704,35 +3703,35 @@ var Ec = d((e) => {
   Dc = l(Ec),
   Oc = d((e) => {
     let { eventModel: t, calendarEvent: n, className: r } = e,
-      i = D().GetStoreInitializationTimestamp().getTime() / 1e3,
+      i = T().GetStoreInitializationTimestamp().getTime() / 1e3,
       a = t ? t.GetStartTimeAndDateUnixSeconds() : n.start_time,
-      o = t && ce(t.type) && t.GetEndTimeAndDateUnixSeconds();
+      o = t && le(t.type) && t.GetEndTimeAndDateUnixSeconds();
     if (o && a < i && i < o) {
       let e = o - i,
-        t = kn(e, !0);
+        t = xr(e, !0);
       return (0, q.jsxs)(`div`, {
         className: N(as, r),
         children: [
-          (0, q.jsx)(Tt, {
+          (0, q.jsx)(Dt, {
             rtFullDate: a,
             stylesmodule: Xo,
             children: (0, q.jsx)(`div`, {
               className: os,
-              children: H(`#EventCalendar_LiveNow`),
+              children: j(`#EventCalendar_LiveNow`),
             }),
           }),
-          (0, q.jsx)(Tt, {
+          (0, q.jsx)(Dt, {
             rtFullDate: o,
             stylesmodule: Xo,
-            children: H(`#EventCalendar_TimeLeft`, t),
+            children: j(`#EventCalendar_TimeLeft`, t),
           }),
         ],
       });
     }
     if (a < i) {
       let e = i - a,
-        t = e < 86400 ? kn(e, !1, !0) : yn(a);
-      return (0, q.jsx)(Tt, {
+        t = e < 86400 ? xr(e, !1, !0) : En(a);
+      return (0, q.jsx)(Dt, {
         className: r,
         rtFullDate: a,
         stylesmodule: Xo,
@@ -3744,15 +3743,15 @@ var Ec = d((e) => {
       e.setHours(0, 0, 0, 1);
       let t = e.getTime() / 1e3,
         n = Math.floor((a - t) / 86400),
-        o = n > 1 && n <= 5 ? or(new Date(a * 1e3)) : yn(a),
-        s = We(a);
-      return (0, q.jsx)(Tt, {
+        o = n > 1 && n <= 5 ? Bn(new Date(a * 1e3)) : En(a),
+        s = Ke(a);
+      return (0, q.jsx)(Dt, {
         className: r,
         rtFullDate: a,
         stylesmodule: Xo,
         children: (0, q.jsx)(`div`, {
           className: ss,
-          children: H(`#EventCalendar_WillStartAtDateTime`, o, s),
+          children: j(`#EventCalendar_WillStartAtDateTime`, o, s),
         }),
       });
     }
@@ -3760,40 +3759,40 @@ var Ec = d((e) => {
   kc = d((e) => {
     let t = e.calendarEvent.GetSource(),
       n = [],
-      r = D().m_visibilityStore;
-    (t & C.k_eLibrary && r.BIsGameSourceAllowed(x.k_ELibrary)
+      r = T().m_visibilityStore;
+    (t & x.k_eLibrary && r.BIsGameSourceAllowed(C.k_ELibrary)
       ? n.push({
-          id: C.k_eLibrary,
+          id: x.k_eLibrary,
           name: `#EventCalendar_GameSource_inLibrary`,
           ttip: `#EventCalendar_GameSource_EventExplanation_ttip_library`,
           styles: void 0,
         })
-      : t & C.k_eWishlist && r.BIsGameSourceAllowed(x.k_EWishlist)
+      : t & x.k_eWishlist && r.BIsGameSourceAllowed(C.k_EWishlist)
         ? n.push({
-            id: C.k_eWishlist,
+            id: x.k_eWishlist,
             name: `#EventCalendar_GameSource_onWishlist`,
             ttip: `#EventCalendar_GameSource_EventExplanation_ttip_wishlist`,
             styles: void 0,
           })
-        : t & C.k_eRecommended && r.BIsGameSourceAllowed(x.k_ERecommended)
+        : t & x.k_eRecommended && r.BIsGameSourceAllowed(C.k_ERecommended)
           ? n.push({
-              id: C.k_eRecommended,
+              id: x.k_eRecommended,
               name: `#EventCalendar_GameSource_recommended_Verbose`,
               ttip: `#EventCalendar_GameSource_EventExplanation_ttip_recommended`,
               styles: fs,
             })
-          : t & C.k_eFeatured &&
-            r.BIsGameSourceAllowed(x.k_EFeatured) &&
+          : t & x.k_eFeatured &&
+            r.BIsGameSourceAllowed(C.k_EFeatured) &&
             n.push({
-              id: C.k_eFeatured,
+              id: x.k_eFeatured,
               name: `#EventCalendar_GameSource_featured`,
               ttip: `#EventCalendar_GameSource_ttip_featured`,
               styles: void 0,
             }),
-      t & C.k_eFollowing &&
-        r.BIsGameSourceAllowed(x.k_EFollowing) &&
+      t & x.k_eFollowing &&
+        r.BIsGameSourceAllowed(C.k_EFollowing) &&
         n.push({
-          id: C.k_eFollowing,
+          id: x.k_eFollowing,
           name: `#EventCalendar_GameSource_followed`,
           ttip: `#EventCalendar_GameSource_EventExplanation_ttip_following`,
           styles: void 0,
@@ -3812,17 +3811,17 @@ var Ec = d((e) => {
   }),
   Ac = (e, t, n, r, i) =>
     (0, q.jsx)(
-      Wn,
+      L,
       {
         className: N(ds, r),
-        toolTipContent: H(n),
-        children: H(t) + (i ? `, ` : ``),
+        toolTipContent: j(n),
+        children: j(t) + (i ? `, ` : ``),
       },
       e,
     );
 function jc(e) {
-  return R.logged_in
-    ? R.is_limited
+  return W.logged_in
+    ? W.is_limited
       ? Qs
       : e === `up`
         ? $s
@@ -3833,14 +3832,14 @@ function jc(e) {
 }
 function Mc(e) {
   let { eventModel: t } = e,
-    n = De(),
-    { myVote: r, Vote: i } = je(t, { bAsk: !1 }),
+    n = ke(),
+    { myVote: r, Vote: i } = Ne(t, { bAsk: !1 }),
     [, a] = Nr(t.clanSteamID.GetAccountID()),
     o = () => {
-      r !== `up` && St() && (i(`up`), n.RecordInteraction(Ne.k_eThumbsUp));
+      r !== `up` && wt() && (i(`up`), n.RecordInteraction(Fe.k_eThumbsUp));
     },
     s = () => {
-      n.RecordInteraction(Ne.k_eDiscussions);
+      n.RecordInteraction(Fe.k_eDiscussions);
     },
     [c, l, u] = h(() => [
       Math.max(0, t.nVotesUp - t.nVotesDown),
@@ -3848,7 +3847,7 @@ function Mc(e) {
       t.nCommentCount,
     ]),
     d = jc(r),
-    f = !Gn() && l,
+    f = !dr() && l,
     p = t.live_stream_viewer_count > 0 ? t.live_stream_viewer_count : void 0;
   return (0, q.jsx)(`div`, {
     className: Hs,
@@ -3856,13 +3855,13 @@ function Mc(e) {
       className: rc,
       children: [
         !!p &&
-          (0, q.jsx)(`div`, { className: `zxaNRVKQnTM-`, children: In(p) }),
+          (0, q.jsx)(`div`, { className: `zxaNRVKQnTM-`, children: Jn(p) }),
         (0, q.jsxs)(`div`, {
           className: N(oc, void 0, d),
           onClick: o,
           children: [
-            (0, q.jsx)(er, { className: ec }),
-            (0, q.jsx)(`span`, { children: In(Number(c)) }),
+            (0, q.jsx)(Ln, { className: ec }),
+            (0, q.jsx)(`span`, { children: Jn(Number(c)) }),
           ],
         }),
         f &&
@@ -3874,8 +3873,8 @@ function Mc(e) {
               target: `_blank`,
               onClick: s,
               children: [
-                (0, q.jsx)(Ar, { className: `Ilo9d6Bcf60-` }),
-                (0, q.jsx)(`span`, { children: In(Number(u)) }),
+                (0, q.jsx)(wn, { className: `Ilo9d6Bcf60-` }),
+                (0, q.jsx)(`span`, { children: Jn(Number(u)) }),
               ],
             }),
           }),
@@ -3887,12 +3886,12 @@ function Mc(e) {
 function Nc(e, t, n) {
   let r = [];
   (r.push(t.QueueLoadPartnerEvent(e.clanid, e.unique_id)),
-    e.appid && r.push(B.Get().QueueAppRequest(e.appid, Pc)),
+    e.appid && r.push(U.Get().QueueAppRequest(e.appid, Pc)),
     e.clanInfo && r.push(G.LoadClanInfoForClanAccountID(e.clanInfo.clanid)),
     Promise.all(r).then(() => {
       let r = t.GetClanEventModel(e.unique_id);
-      r && r.appid && r.appid != e.appid && !B.Get().BHasApp(r.appid, Pc)
-        ? B.Get().QueueAppRequest(r.appid, Pc).then(n)
+      r && r.appid && r.appid != e.appid && !U.Get().BHasApp(r.appid, Pc)
+        ? U.Get().QueueAppRequest(r.appid, Pc).then(n)
         : n();
     }));
 }
@@ -3901,8 +3900,8 @@ function Fc(e, t) {
   let n = t.GetClanEventModel(e.unique_id);
   return !(
     !n ||
-    (e.appid && !B.Get().BHasApp(e.appid, Pc)) ||
-    (n.appid && n.appid != e.appid && !B.Get().BHasApp(n.appid, Pc)) ||
+    (e.appid && !U.Get().BHasApp(e.appid, Pc)) ||
+    (n.appid && n.appid != e.appid && !U.Get().BHasApp(n.appid, Pc)) ||
     (e.clanInfo && !G.HasLoadedClanAccountID(e.clanInfo.clanid))
   );
 }
@@ -3917,7 +3916,7 @@ var Ic = d((e) => {
       o = Xo[`EventType${t.event_type}`],
       s = N(ns, o),
       c = r === `carousel`,
-      l = br(
+      l = _n(
         {
           onEnter: () => {
             Nc(t, n, i);
@@ -3931,7 +3930,7 @@ var Ic = d((e) => {
       children: [
         (0, q.jsx)(`div`, {
           className: N(Ds, lc),
-          children: c && (0, q.jsx)(A, {}),
+          children: c && (0, q.jsx)(O, {}),
         }),
         (0, q.jsx)(`div`, { className: Hs }),
       ],
@@ -3941,7 +3940,7 @@ var Ic = d((e) => {
     let { partnerEventStore: t, calendarEvent: n, ...r } = e,
       i = t.GetClanEventModel(n.unique_id),
       a = Fc(n, t),
-      o = Cn();
+      o = gn();
     return a
       ? (0, q.jsx)(xc, { eventModel: i, calendarEvent: n, ...r })
       : (0, q.jsx)(Ic, {
@@ -3963,14 +3962,14 @@ function Gc() {
   return e && e.bDismissed;
 }
 function Kc() {
-  let e = vr.GetELanguageFallbackOrder();
+  let e = Kn.GetELanguageFallbackOrder();
   e.find((e) => e === 0) === void 0 && e.push(0);
   let t = [];
   for (let n of e) {
     let e = Z.Get().GetCuratorsForLang(n);
     if (!e) continue;
-    let r = e.filter((e) => !jn.Get().BIsIgnoringCurator(e.clanAccountID));
-    (Qn(r), t.push(...r));
+    let r = e.filter((e) => !ar.Get().BIsIgnoringCurator(e.clanAccountID));
+    (bn(r), t.push(...r));
   }
   return t;
 }
@@ -3980,7 +3979,7 @@ function qc(e) {
     [i, a] = (0, K.useState)(0),
     [o, s] = (0, K.useState)(null),
     c = (0, K.useRef)(null),
-    l = Nt(`CuratorFeedSuggestRow`),
+    l = Ft(`CuratorFeedSuggestRow`),
     u = (0, K.useCallback)(() => {
       if (!l.token.reason) {
         if (!c.current) a(0);
@@ -4021,7 +4020,7 @@ function qc(e) {
         )
       : null;
   });
-  return (0, q.jsx)(U, {
+  return (0, q.jsx)(V, {
     children: (0, q.jsx)(`div`, {
       className: Rc,
       children: (0, q.jsxs)(`div`, {
@@ -4029,16 +4028,16 @@ function qc(e) {
         children: [
           (0, q.jsx)(`div`, {
             className: Bc,
-            children: H(`#EventCurator_FeedCaption_Long`),
+            children: j(`#EventCurator_FeedCaption_Long`),
           }),
           t &&
             (0, q.jsx)(`div`, {
               className: `dOIuQRkhLak-`,
               onClick: (e) => {
-                Bn(
-                  (0, q.jsx)(En, {
-                    strTitle: H(`#EventCurator_DismissTitle`),
-                    strDescription: H(`#EventCurator_DismissBody`),
+                Tr(
+                  (0, q.jsx)(nr, {
+                    strTitle: j(`#EventCurator_DismissTitle`),
+                    strDescription: j(`#EventCurator_DismissBody`),
                     onOK: () => {
                       (localStorage.setItem(
                         Wc,
@@ -4047,21 +4046,21 @@ function qc(e) {
                         l.token.reason || r(!0));
                     },
                   }),
-                  Tn(e),
+                  hr(e),
                 );
               },
-              children: (0, q.jsx)(Fn, {}),
+              children: (0, q.jsx)(Mr, {}),
             }),
-          (0, q.jsxs)(xn, {
+          (0, q.jsxs)(I, {
             className: Vc,
             ref: c,
             "flow-children": `row`,
             children: [
-              d || (0, q.jsx)(A, {}),
+              d || (0, q.jsx)(O, {}),
               (0, q.jsx)(`div`, {
                 className: Uc,
                 onClick: Eo.Get().ShowBrowseCurator,
-                children: H(`#EventCurator_BrowseMore`),
+                children: j(`#EventCurator_BrowseMore`),
               }),
             ],
           }),
@@ -4112,12 +4111,12 @@ var Jc = `_7wtqpIaQJlI-`,
             children: [
               (0, q.jsx)(`div`, {
                 className: Zc,
-                children: t.startsWith(`#`) ? H(t) : t,
+                children: t.startsWith(`#`) ? j(t) : t,
               }),
               n &&
                 (0, q.jsx)(`div`, {
                   className: `o1aL-5aRB7w-`,
-                  children: n.startsWith(`#`) ? H(n) : n,
+                  children: n.startsWith(`#`) ? j(n) : n,
                 }),
             ],
           }),
@@ -4126,9 +4125,9 @@ var Jc = `_7wtqpIaQJlI-`,
     });
   };
 function el(e) {
-  let t = T(e);
+  let t = de(e);
   return (
-    ur(!!t, `Must define collection ` + e),
+    In(!!t, `Must define collection ` + e),
     {
       collection: e,
       smallHeight: 80,
@@ -4155,17 +4154,17 @@ function nl(e, t, n, r) {
   return i ? i.component(t, n, r) : null;
 }
 function rl(e, t) {
-  return !e || !j.GetClanEventModel(e) ? 0 : t ? 200 : 80;
+  return !e || !k.GetClanEventModel(e) ? 0 : t ? 200 : 80;
 }
 function il(e, t) {
   if (!e) return null;
-  let n = j.GetClanEventModel(e);
+  let n = k.GetClanEventModel(e);
   return n ? (0, q.jsx)(al, { bLargeHeader: t, eventModel: n }) : null;
 }
 function al(e) {
   let { bLargeHeader: t, eventModel: n } = e,
-    r = M(W.LANGUAGE),
-    i = nn(n, `capsule`, r, le.capsule_main);
+    r = P(M.LANGUAGE),
+    i = rn(n, `capsule`, r, b.capsule_main);
   return (0, q.jsx)($c, {
     largeHeader: t,
     titleToken: n.GetNameWithFallback(r) ?? ``,
@@ -4176,7 +4175,7 @@ function al(e) {
 var ol = null;
 function sl() {
   return (
-    ol || ((ol = []), ol.push(el(E.Press)), ol.push(el(E.Halloween))), ol
+    ol || ((ol = []), ol.push(el(S.Press)), ol.push(el(S.Halloween))), ol
   );
 }
 var cl = `_8cquMQJOr-c-`,
@@ -4201,7 +4200,7 @@ var cl = `_8cquMQJOr-c-`,
               children: (0, q.jsx)(`div`, { className: dl, children: n }),
             })
           : null;
-      let i = !!(r.appid === 0 && R.accountid);
+      let i = !!(r.appid === 0 && W.accountid);
       return (0, q.jsxs)(`div`, {
         className: ul,
         children: [
@@ -4215,13 +4214,13 @@ var cl = `_8cquMQJOr-c-`,
           i &&
             (0, q.jsx)(`div`, {
               className: `C9sbbTu0HGw-`,
-              children: (0, q.jsx)(ne, { clanAccountID: r.clanid }),
+              children: (0, q.jsx)(ie, { clanAccountID: r.clanid }),
             }),
         ],
       });
     }
   };
-ml = V([d], ml);
+ml = R([d], ml);
 var hl = (pl = class extends K.Component {
   state = {
     bScreenIsWide: pl.IsWideScreen(),
@@ -4259,7 +4258,7 @@ var hl = (pl = class extends K.Component {
         Lc,
         {
           calendarEvent: i,
-          partnerEventStore: j,
+          partnerEventStore: k,
           fnOnClicked: t,
           bSuppressHoverEffects: n,
           mode: e.length > 1 ? `carousel` : `wide`,
@@ -4278,7 +4277,7 @@ var hl = (pl = class extends K.Component {
         }),
         (0, q.jsx)(`div`, {
           className: N(cl, `EventTileCarouselCtn`),
-          children: (0, q.jsx)(rn, {
+          children: (0, q.jsx)(an, {
             ...this.props,
             hideArrows: !0,
             visibleElements: Math.min(
@@ -4297,7 +4296,7 @@ var hl = (pl = class extends K.Component {
     });
   }
 });
-(V([z], hl.prototype, `OnResize`, null), (hl = pl = V([d], hl)));
+(R([H], hl.prototype, `OnResize`, null), (hl = pl = R([d], hl)));
 var gl = `g9t-2syJNnE-`,
   _l = `_4O47-h0zJ1s-`,
   vl = `x1sf2kCIcTg-`,
@@ -4310,9 +4309,9 @@ var gl = `g9t-2syJNnE-`,
   Tl = (e) => {
     let t = [];
     return (
-      W.SUPPORTED_LANGUAGES?.length
-        ? (t = W.SUPPORTED_LANGUAGES.map((e) => e.localizedName))
-        : t.push(H(`#Language_` + W.LANGUAGE)),
+      M.SUPPORTED_LANGUAGES?.length
+        ? (t = M.SUPPORTED_LANGUAGES.map((e) => e.localizedName))
+        : t.push(j(`#Language_` + M.LANGUAGE)),
       (0, q.jsx)(`div`, { className: Sl, children: t.join(`, `) })
     );
   },
@@ -4324,11 +4323,11 @@ var gl = `g9t-2syJNnE-`,
           return e && e.bDismissed;
         })(),
       );
-    if (n || Gn()) return null;
+    if (n || dr()) return null;
     let i = () => {
         (r(!0), localStorage.setItem(t, JSON.stringify({ bDismissed: !0 })));
       },
-      a = W.STORE_BASE_URL + `account/languagepreferences/`;
+      a = M.STORE_BASE_URL + `account/languagepreferences/`;
     return (0, q.jsx)(`div`, {
       className: gl,
       children: (0, q.jsxs)(`div`, {
@@ -4337,30 +4336,30 @@ var gl = `g9t-2syJNnE-`,
           (0, q.jsx)(`div`, {
             className: wl,
             onClick: i,
-            children: (0, q.jsx)(Fn, {}),
+            children: (0, q.jsx)(Mr, {}),
           }),
           (0, q.jsxs)(`div`, {
             className: vl,
             children: [
               (0, q.jsx)(`div`, {
                 className: yl,
-                children: (0, q.jsx)(nr, {}),
+                children: (0, q.jsx)(sr, {}),
               }),
               (0, q.jsxs)(`div`, {
                 className: bl,
                 children: [
                   (0, q.jsx)(`div`, {
                     className: xl,
-                    children: H(`#EventCalendar_NewsLanguage_Title`),
+                    children: j(`#EventCalendar_NewsLanguage_Title`),
                   }),
                   (0, q.jsx)(Tl, {}),
                   (0, q.jsx)(`div`, {
                     className: Cl,
-                    children: ir(
+                    children: pr(
                       `#EventCalendar_NewsLanguage_Text`,
                       (0, q.jsx)(`a`, {
                         href: a,
-                        children: H(
+                        children: j(
                           `#EventCalendar_NewsLanguage_TextInHyperlink`,
                         ),
                       }),
@@ -4382,13 +4381,13 @@ function Al() {
   if (e && getComputedStyle(e).display != `none`) return e;
   let t = document.getElementsByClassName(`responsive_header`);
   return (
-    ur(t.length <= 1, `Must have at most one responsive_header`),
+    In(t.length <= 1, `Must have at most one responsive_header`),
     t.length == 1 ? t[0] : null
   );
 }
 function jl() {
   let e = Al();
-  return (e && e.id != kl) || W.IN_MOBILE_WEBVIEW;
+  return (e && e.id != kl) || M.IN_MOBILE_WEBVIEW;
 }
 function Ml() {
   return jl() || window.innerWidth < 1e3;
@@ -4398,7 +4397,7 @@ var $ = class extends K.Component {
     Dl = this;
   }
   state = {
-    bUserIsLoggedIn: R.logged_in,
+    bUserIsLoggedIn: W.logged_in,
     nVisibleHeight: 0,
     nScrollTop: 0,
     bControlBarIsCollapsed: Ml(),
@@ -4421,11 +4420,11 @@ var $ = class extends K.Component {
       this.setState({ nVisibleHeight: window.innerHeight }),
       window.scrollTo(0, 0),
       this.UpdateEventControlLocationAndVisibility(),
-      W.IN_MOBILE_WEBVIEW &&
+      M.IN_MOBILE_WEBVIEW &&
         this.props.location &&
         this.props.history.length == 0 &&
         this.props.history.push(this.props.location),
-      _n());
+      er());
   }
   componentDidUpdate(e, t) {
     ((t.bUserIsLoggedIn != this.state.bUserIsLoggedIn ||
@@ -4469,22 +4468,22 @@ var $ = class extends K.Component {
     e && (e.style.transform = ``);
   }
   GetCurrentHubBannerHeight(e) {
-    let t = e && !jt(),
-      n = D().GetCollectionID();
+    let t = e && !Nt(),
+      n = T().GetCollectionID();
     if (n) return tl(n, t);
-    let r = D().GetSaleID();
+    let r = T().GetSaleID();
     return r
       ? rl(r, t)
-      : D().BIsSingleSourceCalendar()
+      : T().BIsSingleSourceCalendar()
         ? parseInt(t ? qi : Ki) - 1
         : 0;
   }
   BShowLogInBanner() {
-    return !(this.state.bUserIsLoggedIn || !D().BIsGlobalCalendar());
+    return !(this.state.bUserIsLoggedIn || !T().BIsGlobalCalendar());
   }
   GetCurrentHeaderHeights(e) {
     let t = jl(),
-      n = jt(),
+      n = Nt(),
       r = 0;
     Al() && ((r = parseInt(t ? Gi : Wi)), --r);
     let i = parseInt(n ? Yi : Ji) - 1,
@@ -4503,32 +4502,32 @@ var $ = class extends K.Component {
     );
   }
   async LoadEventToShowAsModal() {
-    let e = k(this.props.location, `megaphone`);
+    let e = D(this.props.location, `megaphone`);
     if (e && e !== `0` && e !== `false`) {
-      It(this.props.history, `megaphone`, null);
-      let e = await j.LoadAdjacentPartnerEvents(null, void 0, ae, 0, 1, {
+      Rt(this.props.history, `megaphone`, null);
+      let e = await k.LoadAdjacentPartnerEvents(null, void 0, oe, 0, 1, {
         exclude_tags: [`patchnotes`, `skip_megaphone`],
       });
       if (e?.length == 1) {
         let t = e[0];
-        Rt(this.props.history, {
+        Bt(this.props.history, {
           emclan: t.clanSteamID.ConvertTo64BitString(),
           emgid: t.GID,
         });
       } else console.error(`Could not find the most recent Steam Blog post.`);
     }
-    let t = k(this.props.location, `clientpatchnotes`);
+    let t = D(this.props.location, `clientpatchnotes`);
     if (t && t !== `0` && t !== `false`) {
-      It(this.props.history, `clientpatchnotes`, null);
-      let e = ae,
+      Rt(this.props.history, `clientpatchnotes`, null);
+      let e = oe,
         n;
-      t === `beta` && ((e = void 0), (n = I.InitFromClanID(se, W.EUNIVERSE)));
-      let r = await j.LoadAdjacentPartnerEvents(null, n, e, 0, 1, {
+      t === `beta` && ((e = void 0), (n = F.InitFromClanID(ce, M.EUNIVERSE)));
+      let r = await k.LoadAdjacentPartnerEvents(null, n, e, 0, 1, {
         require_tags: [`patchnotes`],
       });
       if (r?.length == 1) {
         let e = r[0];
-        Rt(this.props.history, {
+        Bt(this.props.history, {
           emclan: e.clanSteamID.ConvertTo64BitString(),
           emgid: e.GID,
         });
@@ -4537,10 +4536,10 @@ var $ = class extends K.Component {
           `Could not find the most recent Steam client patch notes.`,
         );
     }
-    let n = k(this.props.location, `emclan`),
-      r = k(this.props.location, `emgid`);
+    let n = D(this.props.location, `emclan`),
+      r = D(this.props.location, `emgid`);
     if (n && r) {
-      let e = new I(n);
+      let e = new F(n);
       if (
         this.state.modalEvent &&
         this.state.modalEvent.clanSteamID.ConvertTo64BitString() ==
@@ -4548,19 +4547,19 @@ var $ = class extends K.Component {
         this.state.modalEvent.GID == r
       )
         return;
-      let t = await j.LoadPartnerEventFromClanEventGIDAndClanSteamID(e, r, 0);
+      let t = await k.LoadPartnerEventFromClanEventGIDAndClanSteamID(e, r, 0);
       this.setState({ modalEvent: t });
     } else this.state.modalEvent && this.setState({ modalEvent: null });
   }
   BShowFutureView() {
-    let e = k(this.props.location, `upcoming`);
+    let e = D(this.props.location, `upcoming`);
     return !!e && e != `false`;
   }
   BShowUpdatesOnly() {
     return !!(
       this.props.filter_to_appids &&
       this.props.filter_to_appids.length == 1 &&
-      k(this.props.location, `updates`) == `true`
+      D(this.props.location, `updates`) == `true`
     );
   }
   BShowPatchNotesOnly() {
@@ -4569,7 +4568,7 @@ var $ = class extends K.Component {
       t =
         this.props.filter_to_clanids &&
         this.props.filter_to_clanids.length == 1;
-    return !e && !t ? !1 : k(this.props.location, `patchnotes`) == `true`;
+    return !e && !t ? !1 : D(this.props.location, `patchnotes`) == `true`;
   }
   GetModalEventParams() {
     if (this.BShowPatchNotesOnly()) return { require_tags: [`patchnotes`] };
@@ -4578,36 +4577,36 @@ var $ = class extends K.Component {
   UpdateDocumentUI() {
     let e,
       t,
-      n = D();
+      n = T();
     if (n.BIsGlobalCalendar()) {
-      let t = T(this.BShowFutureView() ? E.Upcoming : E.Default);
+      let t = de(this.BShowFutureView() ? S.Upcoming : S.Default);
       e = t?.strHeaderTitle ?? t?.strName;
     } else if (n.BIsSingleAppCalendar()) {
       let t = n.GetSingleAppID();
-      t !== void 0 && (e = B.Get().GetApp(t)?.GetName());
+      t !== void 0 && (e = U.Get().GetApp(t)?.GetName());
     } else if (n.BIsSingleGroupCalendar()) {
       let t = n.GetSingleGroupID();
       t && (e = G.GetClanInfoByClanAccountID(t)?.group_name);
     } else if (n.BIsCollectionCalendar()) {
       let t = n.GetCollectionID(),
-        r = T(t);
+        r = de(t);
       e = r?.strHeaderTitle ?? r?.strName;
     } else if (n.BIsSaleCalendar()) {
-      let r = j.GetClanEventModel(n.GetSaleID());
+      let r = k.GetClanEventModel(n.GetSaleID());
       if (r) {
-        if (r.appid) e = B.Get().GetApp(r.appid)?.GetName();
+        if (r.appid) e = U.Get().GetApp(r.appid)?.GetName();
         else {
           let t = r.clanSteamID?.GetAccountID();
           t && (e = G.GetClanInfoByClanAccountID(t)?.group_name);
         }
-        t = r && r.GetNameWithFallback(M(W.LANGUAGE));
+        t = r && r.GetNameWithFallback(P(M.LANGUAGE));
       }
     }
-    let r = H(`#EventCalendar_TabTitle_Global`);
+    let r = j(`#EventCalendar_TabTitle_Global`);
     (e &&
       (r = t
-        ? H(`#EventCalendar_TabTitle_GroupNameAndEventDetail`, e, t)
-        : H(`#EventCalendar_TabTitle_GroupHub`, e)),
+        ? j(`#EventCalendar_TabTitle_GroupNameAndEventDetail`, e, t)
+        : j(`#EventCalendar_TabTitle_GroupHub`, e)),
       document.title != r && (document.title = r),
       document.body.classList.contains(`events_hub`) ||
         document.body.classList.add(`events_hub`));
@@ -4671,12 +4670,12 @@ var $ = class extends K.Component {
         bSectionByDay: this.props.section_by_day,
         rgTags: this.BShowPatchNotesOnly() ? [`patchnotes`] : void 0,
       },
-      t = w(e, this.props.initialFilters),
-      n = D();
-    de.Get();
-    let r = !!(this.state.bUserIsLoggedIn && R.accountid),
+      t = he(e, this.props.initialFilters),
+      n = T();
+    Se.Get();
+    let r = !!(this.state.bUserIsLoggedIn && W.accountid),
       i = n.BIsGlobalCalendar() && r ? `local` : `session`,
-      a = n.BIsGlobalCalendar() ? `U` + R.accountid : t;
+      a = n.BIsGlobalCalendar() ? `U` + W.accountid : t;
     n.m_visibilityStore.Init(
       r,
       this.BShowUpdatesOnly(),
@@ -4689,10 +4688,10 @@ var $ = class extends K.Component {
       (n.SetFilteredView((e) => n.m_visibilityStore.BShouldDisplayEvent(e), o),
       Dl.m_bInitialLoad)
     ) {
-      let e = pr(`metadatainfo`, `application_config`);
+      let e = zn(`metadatainfo`, `application_config`);
       n.SetCollectionMetaData(n.ValidateCollectionMetadata(e) ? e : void 0);
     }
-    let s = Dl.m_bInitialLoad && pr(`initialEvents`, `application_config`);
+    let s = Dl.m_bInitialLoad && zn(`initialEvents`, `application_config`);
     if (
       (s
         ? (await n.RegisterCalendarEventsAndModels(s), (Dl.m_bInitialLoad = !1))
@@ -4702,7 +4701,7 @@ var $ = class extends K.Component {
       if (n.BIsSingleAppCalendar()) {
         let e = n.GetSingleAppID();
         e !== void 0 &&
-          B.Get().QueueAppRequest(e, {
+          U.Get().QueueAppRequest(e, {
             include_assets: !0,
             include_platforms: !0,
             include_basic_info: !0,
@@ -4711,7 +4710,7 @@ var $ = class extends K.Component {
       } else {
         let e = n.GetSingleGroupID();
         e !== void 0 &&
-          G.LoadClanInfoForClanSteamID(I.InitFromClanID(e, W.EUNIVERSE));
+          G.LoadClanInfoForClanSteamID(F.InitFromClanID(e, M.EUNIVERSE));
       }
     }
     this.OnResize();
@@ -4750,7 +4749,7 @@ var $ = class extends K.Component {
       (e.style.transform = `translateY(${this.state.nDisappearingHeaderTop}px)`),
       this.props.history.action === `PUSH`
         ? this.props.history.goBack()
-        : Pt(this.props.history, { emclan: void 0, emgid: void 0 }));
+        : It(this.props.history, { emclan: void 0, emgid: void 0 }));
   }
   async OnEventClicked(e) {
     this.props.tracker.RecordEventRead(e, 8);
@@ -4760,21 +4759,21 @@ var $ = class extends K.Component {
         this.state.nMobileNavBannerHeight,
       n = Al();
     (n && (n.style.transform = `translateY(${-1 * t}px)`),
-      Pt(this.props.history, {
+      It(this.props.history, {
         emclan: e.clanSteamID.ConvertTo64BitString(),
         emgid: e.GID,
       }));
   }
   ToggleFutureView() {
-    Ft(
+    Lt(
       this.props.history,
       `upcoming`,
       this.BShowFutureView() ? `false` : `true`,
     );
   }
   ResetAllFilters() {
-    (Ft(this.props.history, `updates`, void 0),
-      D().m_visibilityStore.InitDefaultCheckboxes(
+    (Lt(this.props.history, `updates`, void 0),
+      T().m_visibilityStore.InitDefaultCheckboxes(
         this.state.bUserIsLoggedIn,
         !1,
       ));
@@ -4793,23 +4792,23 @@ var $ = class extends K.Component {
         ? 0
         : this.state.nDisappearingHeaderTop + this.state.nSteamNavHeaderHeight,
       o = i ? 0 : this.state.nDisappearingHeaderTop + e,
-      s = D().m_visibilityStore.BAreAnyEventsFiltered(
+      s = T().m_visibilityStore.BAreAnyEventsFiltered(
         this.state.bUserIsLoggedIn,
       )
         ? this.ResetAllFilters
         : void 0;
     return (0, q.jsx)(K.Fragment, {
-      children: (0, q.jsxs)(xn, {
+      children: (0, q.jsxs)(I, {
         className: N(_a, this.state.bControlBarIsCollapsed ? va : ``),
         "flow-children": `row`,
         children: [
-          (0, q.jsx)(U, {
+          (0, q.jsx)(V, {
             children: this.state.modalEvent
               ? (0, q.jsx)(Fr, {
                   appid: this.state.modalEvent.appid,
                   trackingLocation: 8,
                   announcementGID: this.state.modalEvent.GetAnnouncementGID(),
-                  partnerEventStore: j,
+                  partnerEventStore: k,
                   eventModel: this.state.modalEvent,
                   additionalParams: this.GetModalEventParams(),
                   showAppHeader: !0,
@@ -4817,7 +4816,7 @@ var $ = class extends K.Component {
                 })
               : null,
           }),
-          (0, q.jsx)(U, {
+          (0, q.jsx)(V, {
             children: (0, q.jsx)(Lo, {
               bUserIsLoggedIn: this.state.bUserIsLoggedIn,
               nDisappearingHeaderVisibleHeight: a,
@@ -4828,23 +4827,23 @@ var $ = class extends K.Component {
               fnOnFilterChange: this.OnControlBarChange,
             }),
           }),
-          (0, q.jsx)(U, {
-            children: (0, q.jsxs)(xn, {
+          (0, q.jsx)(V, {
+            children: (0, q.jsxs)(I, {
               className: N(
                 ya,
                 !this.state.bControlBarIsCollapsed && `LH-GwC6nGI4-`,
               ),
               "flow-children": `column`,
               children: [
-                (0, q.jsx)(U, {
+                (0, q.jsx)(V, {
                   children:
                     this.state.nLogInBannerHeight > 0 &&
                     (0, q.jsx)(Hl, {
                       nTopOffset: n,
-                      bLargeMode: this.state.nScrollTop <= 0 && !jt(),
+                      bLargeMode: this.state.nScrollTop <= 0 && !Nt(),
                     }),
                 }),
-                (0, q.jsxs)(U, {
+                (0, q.jsxs)(V, {
                   children: [
                     this.state.nMobileNavBannerHeight > 0 &&
                       (0, q.jsx)(Go, {
@@ -4854,11 +4853,11 @@ var $ = class extends K.Component {
                       }),
                     (0, q.jsx)(Pl, {
                       nTopOffset: r,
-                      bLargeMode: this.state.nScrollTop <= 0 && !jt(),
+                      bLargeMode: this.state.nScrollTop <= 0 && !Nt(),
                     }),
                   ],
                 }),
-                (0, q.jsx)(U, {
+                (0, q.jsx)(V, {
                   children: (0, q.jsx)(Il, {
                     bShowFutureViewOnly: this.BShowFutureView(),
                     bShowUpdatesOnly: this.BShowUpdatesOnly(),
@@ -4869,7 +4868,7 @@ var $ = class extends K.Component {
                     nScrollTop: this.state.nScrollTop,
                     nDisappearingHeaderVisibleHeight: o,
                     bUserIsLoggedIn: !!(
-                      this.state.bUserIsLoggedIn && R.accountid
+                      this.state.bUserIsLoggedIn && W.accountid
                     ),
                   }),
                 }),
@@ -4881,21 +4880,21 @@ var $ = class extends K.Component {
     });
   }
 };
-(V([z], $.prototype, `OnResize`, null),
-  V([z], $.prototype, `OnScroll`, null),
-  V([z], $.prototype, `MobileNavOpenSettings`, null),
-  V([z], $.prototype, `ToggleControlBarCollapsed`, null),
-  V([z], $.prototype, `OnControlBarChange`, null),
-  V([z], $.prototype, `CloseEventModal`, null),
-  V([z], $.prototype, `OnEventClicked`, null),
-  V([z], $.prototype, `ToggleFutureView`, null),
-  V([z], $.prototype, `ResetAllFilters`, null),
-  ($ = Dl = V([d], $)));
+(R([H], $.prototype, `OnResize`, null),
+  R([H], $.prototype, `OnScroll`, null),
+  R([H], $.prototype, `MobileNavOpenSettings`, null),
+  R([H], $.prototype, `ToggleControlBarCollapsed`, null),
+  R([H], $.prototype, `OnControlBarChange`, null),
+  R([H], $.prototype, `CloseEventModal`, null),
+  R([H], $.prototype, `OnEventClicked`, null),
+  R([H], $.prototype, `ToggleFutureView`, null),
+  R([H], $.prototype, `ResetAllFilters`, null),
+  ($ = Dl = R([d], $)));
 var Nl = l(function (e) {
-  return (0, q.jsx)($, { ...e, tracker: Mn() });
+  return (0, q.jsx)($, { ...e, tracker: jn() });
 });
 function Pl(e) {
-  let t = h(() => D()),
+  let t = h(() => T()),
     [n, r, i, a, o, s, c] = h(() => [
       t.GetCollectionMetaData()?.clan_event_gid || void 0,
       t.GetCollectionID(),
@@ -4906,15 +4905,15 @@ function Pl(e) {
       t.BIsSingleGroupCalendar() ? t.GetSingleGroupID() : void 0,
     ]),
     [l, u] = K.useState(!1),
-    d = M(W.LANGUAGE);
+    d = P(M.LANGUAGE);
   if (
     (K.useEffect(() => {
       let e = t.GetCollectionMetaData()?.clanid;
-      if (i && e && n && !j.GetClanEventModel(n)) {
+      if (i && e && n && !k.GetClanEventModel(n)) {
         u(!0);
-        let t = I.InitFromClanID(e, W.EUNIVERSE);
+        let t = F.InitFromClanID(e, M.EUNIVERSE);
         (async () => {
-          (await j.LoadPartnerEventFromClanEventGIDAndClanSteamID(t, n, 0),
+          (await k.LoadPartnerEventFromClanEventGIDAndClanSteamID(t, n, 0),
             u(!1));
         })();
       }
@@ -4923,14 +4922,14 @@ function Pl(e) {
   ) {
     let t;
     return (
-      i && !l && (t = j.GetClanEventModel(n)),
+      i && !l && (t = k.GetClanEventModel(n)),
       (0, q.jsx)(Fl, { ...e, collectionID: r, eventModel: t, language: d })
     );
   }
   if (a) {
     let t = il(a, e.bLargeMode);
     if (!t) return null;
-    let n = N($i, _t);
+    let n = N($i, yt);
     return (0, q.jsx)(`div`, {
       style: { transform: `translateY(${e.nTopOffset}px)` },
       className: n,
@@ -4940,14 +4939,14 @@ function Pl(e) {
   if (o) {
     let t = N(
       $i,
-      _t,
+      yt,
       e.bLargeMode && `mnYmd2J72yY-`,
       e.bLargeMode && `iBRlCPA5wLk-`,
     );
     return (0, q.jsx)(`div`, {
       style: { transform: `translateY(${e.nTopOffset}px)` },
       className: t,
-      children: (0, q.jsx)(et, {
+      children: (0, q.jsx)(nt, {
         appId: s ?? 0,
         clanId: c ?? 0,
         bShowRSSFeed: !0,
@@ -4958,11 +4957,11 @@ function Pl(e) {
 }
 function Fl(e) {
   let { collectionID: t, language: n, eventModel: r } = e,
-    i = nn(r, `capsule`, n, le.capsule_main),
-    a = Te(r) ?? void 0,
+    i = rn(r, `capsule`, n, b.capsule_main),
+    a = De(r) ?? void 0,
     o = nl(t, e.bLargeMode, i, a);
   if (!o) return null;
-  let s = N($i, _t);
+  let s = N($i, yt);
   return (0, q.jsx)(`div`, {
     style: { transform: `translateY(${e.nTopOffset}px)` },
     className: s,
@@ -4972,7 +4971,7 @@ function Fl(e) {
 var Il = class extends K.Component {
   GetCurrentSectionLayout() {
     let e = 0;
-    return D()
+    return T()
       .GetCalendarSections(this.props.bShowFutureViewOnly)
       .map((t) => {
         let n = Math.max(e, t.nTopOffset);
@@ -4980,9 +4979,9 @@ var Il = class extends K.Component {
       });
   }
   GetMergeEventsType() {
-    let e = D(),
+    let e = T(),
       t = e.GetCollectionID();
-    return e.BIsSingleSourceCalendar() || t === E.Steam
+    return e.BIsSingleSourceCalendar() || t === S.Steam
       ? `none`
       : e.BIsShowingFeaturedFeed()
         ? `full`
@@ -4992,17 +4991,17 @@ var Il = class extends K.Component {
   }
   GetCuratorSuggestionSettings(e) {
     let t = 1e3;
-    if (R.accountid && y()) {
+    if (W.accountid && v()) {
       if (e.BIsGlobalCalendar() && !this.props.bShowFutureViewOnly) {
-        if (e.m_visibilityStore.BIsGameSourceAllowed(x.k_ECurator))
+        if (e.m_visibilityStore.BIsGameSourceAllowed(C.k_ECurator))
           return { nInlineOffset: t, bInlineDismissable: !0, bShowAtEnd: !0 };
-      } else if (e.GetCollectionID() === E.Press)
+      } else if (e.GetCollectionID() === S.Press)
         return { nInlineOffset: t, bInlineDismissable: !1, bShowAtEnd: !1 };
     }
     return { nInlineOffset: void 0, bInlineDismissable: !1, bShowAtEnd: !1 };
   }
   render() {
-    let e = D(),
+    let e = T(),
       {
         bShowFutureViewOnly: t,
         bShowUpdatesOnly: n,
@@ -5014,7 +5013,7 @@ var Il = class extends K.Component {
       } = this.props,
       c = e.GetCalendarSections(t);
     if (c.length == 0) return null;
-    let l = jt(),
+    let l = Nt(),
       u = e.m_visibilityStore.BAreAllEventsHidden(),
       d = o,
       f = !0,
@@ -5033,16 +5032,16 @@ var Il = class extends K.Component {
                   nRenderedHeight: g,
                 } = e,
                 _ = n < d,
-                v = N(wa, f && `SqY7DmeCIqo-`);
+                ee = N(wa, f && `SqY7DmeCIqo-`);
               g > 0 &&
                 ((f = !f),
                 p.nInlineOffset !== void 0 &&
                   n >= p.nInlineOffset &&
                   m === void 0 &&
                   (m = a));
-              let y = !t && h;
+              let v = !t && h;
               return (0, q.jsx)(
-                an,
+                on,
                 {
                   className: oo,
                   placeholderHeight: g,
@@ -5052,10 +5051,10 @@ var Il = class extends K.Component {
                     strSectionLabel: s,
                     rtSectionStart: c,
                     rtSectionEnd: u,
-                    strSectionClassname: v,
-                    bUseHorizontalLayout: y,
+                    strSectionClassname: ee,
+                    bUseHorizontalLayout: v,
                     fnOnSeeFutureClick: i,
-                    bShowEarliestFirst: t || y,
+                    bShowEarliestFirst: t || v,
                     section: e,
                     fnOnEventClick: r,
                     bSuppressHoverEffects: l,
@@ -5076,37 +5075,37 @@ var Il = class extends K.Component {
           `CuratorSuggestions`,
         ),
       ),
-      e.GetCollectionID() === E.Press &&
+      e.GetCollectionID() === S.Press &&
         h.splice(0, 0, (0, q.jsx)(El, {}, `LanguageFeedRow`)));
     let g = c[0].rtSectionStart,
-      _ = D().GetCurrentlyLoadedEventCount(0, g),
-      v = D().GetCurrentlyLoadedEventCount(g),
-      y =
+      _ = T().GetCurrentlyLoadedEventCount(0, g),
+      ee = T().GetCurrentlyLoadedEventCount(g),
+      v =
         _ &&
         (_.nCount
           ? `#EventCalendar_NoMorePastEvents`
           : `#EventCalendar_NoPastEvents`),
-      b =
+      y =
         a &&
         (0, q.jsx)(
-          Wn,
+          L,
           {
-            toolTipContent: H(`#EventCalendar_ResetFilters_ttip`),
+            toolTipContent: j(`#EventCalendar_ResetFilters_ttip`),
             className: N(`_1-we0jg7skM-`, `j0zYlXH6S-E-`),
             onClick: a,
-            children: H(`#EventCalendar_ResetFiltersButton`),
+            children: j(`#EventCalendar_ResetFiltersButton`),
           },
           `link-back`,
         );
     u && this.props.fnResetFilters
-      ? (y = `#EventCalendar_EmptyCalendar`)
+      ? (v = `#EventCalendar_EmptyCalendar`)
       : t
-        ? ((y =
-            v &&
-            (v.nCount
+        ? ((v =
+            ee &&
+            (ee.nCount
               ? `#EventCalendar_NoMoreFutureEvents`
               : `#EventCalendar_NoFutureEvents`)),
-          (b =
+          (y =
             _ &&
             (0, q.jsxs)(
               `div`,
@@ -5114,7 +5113,7 @@ var Il = class extends K.Component {
                 className: `_1-we0jg7skM-`,
                 onClick: i,
                 children: [
-                  H(`#EventCalendar_PastEventsLink`),
+                  j(`#EventCalendar_PastEventsLink`),
                   (0, q.jsx)(`span`, {
                     className: `RdMlBc0C1Rk-`,
                     children: _.nCount + (_.bIsComplete ? `` : `+`),
@@ -5124,15 +5123,15 @@ var Il = class extends K.Component {
               `link-back`,
             )))
         : n &&
-          (y =
+          (v =
             _ &&
             (_.nCount
               ? `#EventCalendar_NoMorePastUpdates`
               : `#EventCalendar_NoPastUpdates`));
-    let ee = null;
+    let te = null;
     return (
       (u || e.BHitEventHorizon(t ? `forward` : `backward`)) &&
-        (ee = (0, q.jsxs)(K.Fragment, {
+        (te = (0, q.jsxs)(K.Fragment, {
           children: [
             (0, q.jsx)(
               `div`,
@@ -5140,14 +5139,14 @@ var Il = class extends K.Component {
                 className: N(Fa, Da),
                 children: (0, q.jsxs)(`div`, {
                   className: void 0,
-                  children: [` `, H(y), ` `],
+                  children: [` `, j(v), ` `],
                 }),
               },
               `no-more-events`,
             ),
             p.bShowAtEnd &&
               (0, q.jsx)(qc, { bCanDismiss: !1 }, `CuratorSuggestions`),
-            b,
+            y,
           ],
         })),
       (0, q.jsx)(`div`, {
@@ -5159,21 +5158,21 @@ var Il = class extends K.Component {
             n &&
               (0, q.jsx)(`div`, {
                 className: `u4e7qyvvG4Q-`,
-                children: H(`#EventCalendar_UpdatesViewHeader`),
+                children: j(`#EventCalendar_UpdatesViewHeader`),
               }),
             h,
-            ee,
+            te,
           ],
         }),
       })
     );
   }
 };
-Il = V([d], Il);
+Il = R([d], Il);
 var Ll = class extends K.Component {
   render() {
     let e = this.props.rgCalendarItems[0].start_time,
-      t = D().GetCurrentlyLoadedEventCount(e);
+      t = T().GetCurrentlyLoadedEventCount(e);
     return this.props.rgCalendarItems.length <= 1
       ? null
       : (0, q.jsxs)(
@@ -5182,7 +5181,7 @@ var Ll = class extends K.Component {
             className: Ia,
             onClick: this.props.fnOnSeeFutureClick,
             children: [
-              H(`#EventCalendar_FutureEventsLink`),
+              j(`#EventCalendar_FutureEventsLink`),
               (0, q.jsx)(`span`, {
                 className: Ma,
                 children: t.nCount + (t.bIsComplete ? `` : `+`),
@@ -5193,7 +5192,7 @@ var Ll = class extends K.Component {
         );
   }
 };
-Ll = V([d], Ll);
+Ll = R([d], Ll);
 var Rl = class extends K.Component {
   render() {
     let {
@@ -5209,7 +5208,7 @@ var Rl = class extends K.Component {
           children: (0, q.jsxs)(`div`, {
             className: N(Na, `HorizontalTileCtn`),
             children: [
-              (0, q.jsx)(xn, {
+              (0, q.jsx)(I, {
                 className: Pa,
                 "flow-children": `row`,
                 children: e.map((n) =>
@@ -5217,13 +5216,13 @@ var Rl = class extends K.Component {
                     Lc,
                     {
                       calendarEvent: n,
-                      partnerEventStore: j,
+                      partnerEventStore: k,
                       fnOnClicked: t,
                       bSuppressHoverEffects: r,
                       mode: e.length > 1 ? `upcoming` : `wide`,
                       bHideGameTitle:
-                        D().BIsSingleSourceCalendar() &&
-                        D().BEventMatchCalendarSingleSource(n),
+                        T().BIsSingleSourceCalendar() &&
+                        T().BEventMatchCalendarSingleSource(n),
                     },
                     `ht-` + n.unique_id,
                   ),
@@ -5235,10 +5234,10 @@ var Rl = class extends K.Component {
         });
   }
 };
-Rl = V([d], Rl);
+Rl = R([d], Rl);
 var zl = d((e) => {
     let { calendarItem: t, bSuppressHoverEffects: n } = e,
-      r = j.GetClanEventModel(t.unique_id);
+      r = k.GetClanEventModel(t.unique_id);
     return r
       ? (0, q.jsx)(`div`, {
           className: Oa,
@@ -5280,20 +5279,20 @@ var zl = d((e) => {
         });
     }
     get cachedCalendarItems() {
-      return D().GetCalendarItemsInTimeRange(
+      return T().GetCalendarItemsInTimeRange(
         u(() => this.rtSectionStart),
         u(() => this.rtSectionEnd),
       );
     }
     GetCarouselGroupTitle(e) {
       return e.BIsShowingFeaturedFeed()
-        ? H(`#EventCalendar_GroupTitle_FeaturedCurators`)
+        ? j(`#EventCalendar_GroupTitle_FeaturedCurators`)
         : e.BIsGlobalCalendar()
-          ? H(`#EventCalendar_GroupTitle_Curators`)
+          ? j(`#EventCalendar_GroupTitle_Curators`)
           : ``;
     }
     GenerateKeyFromItem(e, t) {
-      return t.GetSource() & C.k_eSteam
+      return t.GetSource() & x.k_eSteam
         ? t.clanid
         : !t.appid && e === `full`
           ? 1
@@ -5315,7 +5314,7 @@ var zl = d((e) => {
           bSuppressHoverEffects: n,
           strMergeEvents: r,
         } = this.props,
-        i = D(),
+        i = T(),
         a = null;
       if (r !== `none`) {
         a = new Map();
@@ -5394,7 +5393,7 @@ var zl = d((e) => {
                 className: Da,
                 children: (0, q.jsx)(Lc, {
                   calendarEvent: s,
-                  partnerEventStore: j,
+                  partnerEventStore: k,
                   mode: `wide`,
                   fnOnClicked: t,
                   bSuppressHoverEffects: n,
@@ -5450,7 +5449,7 @@ var zl = d((e) => {
                   className: `QgcGWkkF5Is-`,
                   onClick: i,
                   children: [
-                    H(`#EventCalendar_FutureEventsLink`),
+                    j(`#EventCalendar_FutureEventsLink`),
                     (0, q.jsx)(`span`, {
                       className: `RdMlBc0C1Rk-`,
                       children: c.length + (l ? `` : `+`),
@@ -5461,7 +5460,7 @@ var zl = d((e) => {
           }),
         }));
       let d =
-          !Zt.bRequireAllEventsLoadedInTimeBlock || l || (r && c.length >= 3),
+          !Qt.bRequireAllEventsLoadedInTimeBlock || l || (r && c.length >= 3),
         f = null;
       return (
         d &&
@@ -5489,33 +5488,33 @@ var zl = d((e) => {
       );
     }
   });
-(V([m], Bl.prototype, `rtSectionStart`, void 0),
-  V([m], Bl.prototype, `rtSectionEnd`, void 0),
-  V([c], Bl.prototype, `cachedCalendarItems`, null),
-  (Bl = Ol = V([d], Bl)));
+(R([m], Bl.prototype, `rtSectionStart`, void 0),
+  R([m], Bl.prototype, `rtSectionEnd`, void 0),
+  R([c], Bl.prototype, `cachedCalendarItems`, null),
+  (Bl = Ol = R([d], Bl)));
 var Vl = (e) => {
-    let t = D().GetTimeEdgeForDirection(
+    let t = T().GetTimeEdgeForDirection(
       e.bShowEarliestFirst ? `forward` : `backward`,
       void 0,
     );
     return (0, q.jsxs)(`div`, {
       className: Sa,
       children: [
-        (0, q.jsx)(A, { size: `xlarge`, position: `center` }),
+        (0, q.jsx)(O, { size: `xlarge`, position: `center` }),
         t &&
           (0, q.jsxs)(K.Fragment, {
             children: [
               (0, q.jsx)(`div`, {
                 className: `bCGiT56jHnw-`,
-                children: H(
+                children: j(
                   `#EventCalendar_LoadEventsProgress`,
-                  wr(Number(D().GetNumEventsLoaded())),
-                  mr(t),
+                  cr(Number(T().GetNumEventsLoaded())),
+                  Pn(t),
                 ),
               }),
               (0, q.jsx)(`div`, {
                 className: `_1x0FeYlLIa8-`,
-                children: H(`#EventCalendar_LoadEventsFilters`),
+                children: j(`#EventCalendar_LoadEventsFilters`),
               }),
             ],
           }),
@@ -5523,7 +5522,7 @@ var Vl = (e) => {
     });
   },
   Hl = (e) => {
-    let { elDialogElement: t, fnShowLogonDialog: n } = te();
+    let { elDialogElement: t, fnShowLogonDialog: n } = y();
     return (0, q.jsxs)(`div`, {
       className: N(ba, !e.bLargeMode && `ZyWFq6-rPTk-`),
       style: { transform: `translateY(${e.nTopOffset}px)` },
@@ -5533,16 +5532,16 @@ var Vl = (e) => {
           children: [
             (0, q.jsx)(`div`, {
               className: io,
-              children: H(`#EventCalendar_SignIn_Title`),
+              children: j(`#EventCalendar_SignIn_Title`),
             }),
             (0, q.jsx)(`button`, {
               onClick: n,
               className: ao,
-              children: H(`#Login_SignIn`),
+              children: j(`#Login_SignIn`),
             }),
             (0, q.jsx)(`div`, {
               className: no,
-              children: H(`#EventCalendar_SignIn_Text`),
+              children: j(`#EventCalendar_SignIn_Text`),
             }),
           ],
         }),
@@ -5551,16 +5550,16 @@ var Vl = (e) => {
     });
   },
   Ul = (e) => {
-    let [t] = Lt(`byday`, !1),
-      [n] = Lt(`upcoming`, !1);
-    return On(W.LANGUAGE)
-      ? (0, q.jsx)(ye, {
+    let [t] = zt(`byday`, !1),
+      [n] = zt(`upcoming`, !1);
+    return Hn(M.LANGUAGE)
+      ? (0, q.jsx)(be, {
           bSalePage: !0,
           children: (0, q.jsxs)(r, {
             children: [
               (0, q.jsx)(o, {
                 exact: !0,
-                path: F.EventViewByApp(
+                path: z.EventViewByApp(
                   `:appid(\\d+)`,
                   `:event_gid(\\d+)`,
                   `:vanity?`,
@@ -5581,7 +5580,7 @@ var Vl = (e) => {
               }),
               (0, q.jsx)(o, {
                 exact: !0,
-                path: F.EventViewByGroup(
+                path: z.EventViewByGroup(
                   `:groupid(\\d+)`,
                   `:event_gid(\\d+)`,
                   `:vanity?`,
@@ -5591,7 +5590,7 @@ var Vl = (e) => {
                     gi,
                     {
                       ...e,
-                      clansteamid: new I(e.match.params.groupid),
+                      clansteamid: new F(e.match.params.groupid),
                       event_gid: e.match.params.event_gid,
                       bInfiniteScroll: e.match.params.viewtype == `inline`,
                     },
@@ -5600,7 +5599,7 @@ var Vl = (e) => {
               }),
               (0, q.jsx)(o, {
                 exact: !0,
-                path: F.OldAnnouncementViewByApp(
+                path: z.OldAnnouncementViewByApp(
                   `:appid(\\d+)`,
                   `:announcement_gid(\\d+)`,
                   `:vanity?`,
@@ -5621,7 +5620,7 @@ var Vl = (e) => {
               }),
               (0, q.jsx)(o, {
                 exact: !0,
-                path: F.OldAnnouncementViewByGroup(
+                path: z.OldAnnouncementViewByGroup(
                   `:groupid(\\d+)`,
                   `:announcement_gid(\\d+)`,
                   `:vanity?`,
@@ -5631,7 +5630,7 @@ var Vl = (e) => {
                     gi,
                     {
                       ...e,
-                      clansteamid: new I(e.match.params.groupid),
+                      clansteamid: new F(e.match.params.groupid),
                       announcement_gid: e.match.params.announcement_gid,
                       bInfiniteScroll: e.match.params.viewtype == `old_inline`,
                     },
@@ -5640,7 +5639,7 @@ var Vl = (e) => {
               }),
               (0, q.jsx)(o, {
                 exact: !0,
-                path: F.NewsHubApp(`:appid(\\d+)`, `:vanity?`),
+                path: z.NewsHubApp(`:appid(\\d+)`, `:vanity?`),
                 render: (e) =>
                   (0, q.jsx)(
                     Nl,
@@ -5654,7 +5653,7 @@ var Vl = (e) => {
               }),
               (0, q.jsx)(o, {
                 exact: !0,
-                path: F.NewsHubGroup(`:groupid(\\d+)`, `:vanity?`),
+                path: z.NewsHubGroup(`:groupid(\\d+)`, `:vanity?`),
                 render: (e) =>
                   (0, q.jsx)(
                     Nl,
@@ -5668,7 +5667,7 @@ var Vl = (e) => {
               }),
               (0, q.jsx)(o, {
                 exact: !0,
-                path: F.NewsHubCollection(`:collectionid`, `:vanity?`),
+                path: z.NewsHubCollection(`:collectionid`, `:vanity?`),
                 render: (e) =>
                   (0, q.jsx)(
                     Nl,
@@ -5683,7 +5682,7 @@ var Vl = (e) => {
               }),
               (0, q.jsx)(o, {
                 exact: !0,
-                path: F.NewsHubSale(`:saleid`, `:vanity?`),
+                path: z.NewsHubSale(`:saleid`, `:vanity?`),
                 render: (e) =>
                   (0, q.jsx)(
                     Nl,
@@ -5697,7 +5696,7 @@ var Vl = (e) => {
               }),
               (0, q.jsx)(o, {
                 exact: !0,
-                path: F.NewsHubContentHub(
+                path: z.NewsHubContentHub(
                   `:hubtype`,
                   `:category_or_language?`,
                   `:tag_name?`,
@@ -5722,7 +5721,7 @@ var Vl = (e) => {
               }),
               (0, q.jsx)(o, {
                 exact: !0,
-                path: F.NewsHub(),
+                path: z.NewsHub(),
                 render: (e) =>
                   (0, q.jsx)(Nl, { ...e, section_by_day: t }, `global`),
               }),
@@ -5733,6 +5732,6 @@ var Vl = (e) => {
   };
 function Wl(e) {
   if (e === `steam` && new URLSearchParams().get(`branch`) !== `beta`)
-    return { rgHiddenClans: [se] };
+    return { rgHiddenClans: [ce] };
 }
 export { Ul as default };

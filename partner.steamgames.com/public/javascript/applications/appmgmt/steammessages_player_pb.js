@@ -511,7 +511,10 @@ var f = u(r(), 1),
       return (
         (r.sm_m ||= {
           proto: r,
-          fields: { public_data: { n: 1, c: h }, private_data: { n: 2, c: g } },
+          fields: {
+            public_data: { n: 1, c: se },
+            private_data: { n: 2, c: h },
+          },
         }),
         r.sm_m
       );
@@ -551,7 +554,7 @@ var f = u(r(), 1),
       return `CPlayer_GetPlayerLinkDetails_Response_PlayerLinkDetails`;
     }
   },
-  h = class r extends f.Message {
+  se = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -624,7 +627,7 @@ var f = u(r(), 1),
       return `CPlayer_GetPlayerLinkDetails_Response_PlayerLinkDetails_AccountPublicData`;
     }
   },
-  g = class r extends f.Message {
+  h = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -736,7 +739,7 @@ var f = u(r(), 1),
       return `CPlayer_GetPlayerLinkDetails_Response_PlayerLinkDetails_AccountPrivateData`;
     }
   },
-  se = class e extends f.Message {
+  ce = class e extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(), f.Message.initialize(this, e, 0, -1, void 0, null));
@@ -771,7 +774,7 @@ var f = u(r(), 1),
       return `CPlayer_GetMutualFriendsForIncomingInvites_Request`;
     }
   },
-  _ = class r extends f.Message {
+  g = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -838,7 +841,7 @@ var f = u(r(), 1),
       return `CPlayer_IncomingInviteMutualFriendList`;
     }
   },
-  ce = class r extends f.Message {
+  le = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -852,7 +855,7 @@ var f = u(r(), 1),
         (r.sm_m ||= {
           proto: r,
           fields: {
-            incoming_invite_mutual_friends_lists: { n: 1, c: _, r: !0, q: !0 },
+            incoming_invite_mutual_friends_lists: { n: 1, c: g, r: !0, q: !0 },
           },
         }),
         r.sm_m
@@ -893,7 +896,7 @@ var f = u(r(), 1),
       return `CPlayer_GetMutualFriendsForIncomingInvites_Response`;
     }
   },
-  le = class r extends f.Message {
+  ue = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -973,7 +976,7 @@ var f = u(r(), 1),
       return `CPlayer_GetOwnedGames_Request`;
     }
   },
-  ue = class r extends f.Message {
+  de = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -988,7 +991,7 @@ var f = u(r(), 1),
           proto: r,
           fields: {
             game_count: { n: 1, br: d.readUint32, bw: c.writeUint32 },
-            games: { n: 2, c: v, r: !0, q: !0 },
+            games: { n: 2, c: _, r: !0, q: !0 },
           },
         }),
         r.sm_m
@@ -1029,7 +1032,7 @@ var f = u(r(), 1),
       return `CPlayer_GetOwnedGames_Response`;
     }
   },
-  v = class r extends f.Message {
+  _ = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -1122,7 +1125,7 @@ var f = u(r(), 1),
       return `CPlayer_GetOwnedGames_Response_Game`;
     }
   },
-  de = class r extends f.Message {
+  fe = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -1185,7 +1188,7 @@ var f = u(r(), 1),
       return `CPlayer_GetPlayNext_Request`;
     }
   },
-  fe = class r extends f.Message {
+  pe = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -1248,7 +1251,7 @@ var f = u(r(), 1),
       return `CPlayer_GetPlayNext_Response`;
     }
   },
-  pe = class r extends f.Message {
+  me = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -1261,7 +1264,7 @@ var f = u(r(), 1),
       return (
         (r.sm_m ||= {
           proto: r,
-          fields: { play_sessions: { n: 3, c: y, r: !0, q: !0 } },
+          fields: { play_sessions: { n: 3, c: v, r: !0, q: !0 } },
         }),
         r.sm_m
       );
@@ -1301,7 +1304,7 @@ var f = u(r(), 1),
       return `CPlayer_RecordDisconnectedPlaytime_Request`;
     }
   },
-  y = class r extends f.Message {
+  v = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -1360,7 +1363,7 @@ var f = u(r(), 1),
       return `CPlayer_RecordDisconnectedPlaytime_Request_PlayHistory`;
     }
   },
-  me = class e extends f.Message {
+  he = class e extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(), f.Message.initialize(this, e, 0, -1, void 0, null));
@@ -1395,7 +1398,7 @@ var f = u(r(), 1),
       return `CPlayer_RecordDisconnectedPlaytime_Response`;
     }
   },
-  he = class r extends f.Message {
+  ge = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -1448,7 +1451,7 @@ var f = u(r(), 1),
       return `CPlayer_GetGameBadgeLevels_Request`;
     }
   },
-  ge = class r extends f.Message {
+  _e = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -1463,7 +1466,7 @@ var f = u(r(), 1),
           proto: r,
           fields: {
             player_level: { n: 1, br: d.readUint32, bw: c.writeUint32 },
-            badges: { n: 2, c: b, r: !0, q: !0 },
+            badges: { n: 2, c: y, r: !0, q: !0 },
           },
         }),
         r.sm_m
@@ -1504,7 +1507,7 @@ var f = u(r(), 1),
       return `CPlayer_GetGameBadgeLevels_Response`;
     }
   },
-  b = class r extends f.Message {
+  y = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -1561,7 +1564,7 @@ var f = u(r(), 1),
       return `CPlayer_GetGameBadgeLevels_Response_Badge`;
     }
   },
-  x = class r extends f.Message {
+  b = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -1593,7 +1596,7 @@ var f = u(r(), 1),
             movie_webm_small: { n: 13, br: d.readString, bw: c.writeString },
             movie_mp4_small: { n: 14, br: d.readString, bw: c.writeString },
             equipped_flags: { n: 12, br: d.readUint32, bw: c.writeUint32 },
-            profile_colors: { n: 15, c: S, r: !0, q: !0 },
+            profile_colors: { n: 15, c: x, r: !0, q: !0 },
             tiled: { n: 16, br: d.readBool, bw: c.writeBool },
           },
         }),
@@ -1635,7 +1638,7 @@ var f = u(r(), 1),
       return `ProfileItem`;
     }
   },
-  S = class r extends f.Message {
+  x = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -1691,7 +1694,7 @@ var f = u(r(), 1),
       return `ProfileItem_ProfileColor`;
     }
   },
-  _e = class r extends f.Message {
+  ve = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -1751,7 +1754,7 @@ var f = u(r(), 1),
       return `CPlayer_GetProfileBackground_Request`;
     }
   },
-  ve = class r extends f.Message {
+  ye = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -1764,7 +1767,7 @@ var f = u(r(), 1),
       return (
         (r.sm_m ||= {
           proto: r,
-          fields: { profile_background: { n: 1, c: x } },
+          fields: { profile_background: { n: 1, c: b } },
         }),
         r.sm_m
       );
@@ -1804,7 +1807,7 @@ var f = u(r(), 1),
       return `CPlayer_GetProfileBackground_Response`;
     }
   },
-  ye = class r extends f.Message {
+  be = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -1863,7 +1866,7 @@ var f = u(r(), 1),
       return `CPlayer_SetProfileBackground_Request`;
     }
   },
-  be = class e extends f.Message {
+  xe = class e extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(), f.Message.initialize(this, e, 0, -1, void 0, null));
@@ -1898,7 +1901,7 @@ var f = u(r(), 1),
       return `CPlayer_SetProfileBackground_Response`;
     }
   },
-  xe = class r extends f.Message {
+  Se = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -1958,7 +1961,7 @@ var f = u(r(), 1),
       return `CPlayer_GetMiniProfileBackground_Request`;
     }
   },
-  Se = class r extends f.Message {
+  Ce = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -1971,7 +1974,7 @@ var f = u(r(), 1),
       return (
         (r.sm_m ||= {
           proto: r,
-          fields: { profile_background: { n: 1, c: x } },
+          fields: { profile_background: { n: 1, c: b } },
         }),
         r.sm_m
       );
@@ -2011,7 +2014,7 @@ var f = u(r(), 1),
       return `CPlayer_GetMiniProfileBackground_Response`;
     }
   },
-  Ce = class r extends f.Message {
+  we = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -2070,7 +2073,7 @@ var f = u(r(), 1),
       return `CPlayer_SetMiniProfileBackground_Request`;
     }
   },
-  we = class e extends f.Message {
+  Te = class e extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(), f.Message.initialize(this, e, 0, -1, void 0, null));
@@ -2105,7 +2108,7 @@ var f = u(r(), 1),
       return `CPlayer_SetMiniProfileBackground_Response`;
     }
   },
-  Te = class r extends f.Message {
+  Ee = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -2165,7 +2168,7 @@ var f = u(r(), 1),
       return `CPlayer_GetAvatarFrame_Request`;
     }
   },
-  Ee = class r extends f.Message {
+  De = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -2176,7 +2179,7 @@ var f = u(r(), 1),
     static sm_mbf;
     static M() {
       return (
-        (r.sm_m ||= { proto: r, fields: { avatar_frame: { n: 1, c: x } } }),
+        (r.sm_m ||= { proto: r, fields: { avatar_frame: { n: 1, c: b } } }),
         r.sm_m
       );
     }
@@ -2215,7 +2218,7 @@ var f = u(r(), 1),
       return `CPlayer_GetAvatarFrame_Response`;
     }
   },
-  De = class r extends f.Message {
+  Oe = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -2274,7 +2277,7 @@ var f = u(r(), 1),
       return `CPlayer_SetAvatarFrame_Request`;
     }
   },
-  Oe = class e extends f.Message {
+  ke = class e extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(), f.Message.initialize(this, e, 0, -1, void 0, null));
@@ -2309,7 +2312,7 @@ var f = u(r(), 1),
       return `CPlayer_SetAvatarFrame_Response`;
     }
   },
-  ke = class r extends f.Message {
+  Ae = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -2369,7 +2372,7 @@ var f = u(r(), 1),
       return `CPlayer_GetAnimatedAvatar_Request`;
     }
   },
-  Ae = class r extends f.Message {
+  je = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -2380,7 +2383,7 @@ var f = u(r(), 1),
     static sm_mbf;
     static M() {
       return (
-        (r.sm_m ||= { proto: r, fields: { avatar: { n: 1, c: x } } }), r.sm_m
+        (r.sm_m ||= { proto: r, fields: { avatar: { n: 1, c: b } } }), r.sm_m
       );
     }
     static MBF() {
@@ -2418,7 +2421,7 @@ var f = u(r(), 1),
       return `CPlayer_GetAnimatedAvatar_Response`;
     }
   },
-  je = class r extends f.Message {
+  Me = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -2477,7 +2480,7 @@ var f = u(r(), 1),
       return `CPlayer_SetAnimatedAvatar_Request`;
     }
   },
-  Me = class e extends f.Message {
+  Ne = class e extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(), f.Message.initialize(this, e, 0, -1, void 0, null));
@@ -2512,120 +2515,7 @@ var f = u(r(), 1),
       return `CPlayer_SetAnimatedAvatar_Response`;
     }
   },
-  Ne = class r extends f.Message {
-    static ImplementsStaticInterface() {}
-    constructor(e = null) {
-      (super(),
-        r.prototype.steamid || a(r.M()),
-        f.Message.initialize(this, e, 0, -1, void 0, null));
-    }
-    static sm_m;
-    static sm_mbf;
-    static M() {
-      return (
-        (r.sm_m ||= {
-          proto: r,
-          fields: {
-            steamid: {
-              n: 1,
-              br: d.readFixed64String,
-              bw: c.writeFixed64String,
-            },
-            language: { n: 2, br: d.readString, bw: c.writeString },
-          },
-        }),
-        r.sm_m
-      );
-    }
-    static MBF() {
-      return ((r.sm_mbf ||= t(r.M())), r.sm_mbf);
-    }
-    toObject(e = !1) {
-      return r.toObject(e, this);
-    }
-    static toObject(e, t) {
-      return o(r.M(), e, t);
-    }
-    static fromObject(e) {
-      return n(r.M(), e);
-    }
-    static deserializeBinary(e) {
-      let t = new f.BinaryReader(e),
-        n = new r();
-      return r.deserializeBinaryFromReader(n, t);
-    }
-    static deserializeBinaryFromReader(t, n) {
-      return e(r.MBF(), t, n);
-    }
-    serializeBinary() {
-      var e = new f.BinaryWriter();
-      return (r.serializeBinaryToWriter(this, e), e.getResultBuffer());
-    }
-    static serializeBinaryToWriter(e, t) {
-      s(r.M(), e, t);
-    }
-    serializeBase64String() {
-      var e = new f.BinaryWriter();
-      return (r.serializeBinaryToWriter(this, e), e.getResultBase64String());
-    }
-    getClassName() {
-      return `CPlayer_GetSteamDeckKeyboardSkin_Request`;
-    }
-  },
   Pe = class r extends f.Message {
-    static ImplementsStaticInterface() {}
-    constructor(e = null) {
-      (super(),
-        r.prototype.steam_deck_keyboard_skin || a(r.M()),
-        f.Message.initialize(this, e, 0, -1, void 0, null));
-    }
-    static sm_m;
-    static sm_mbf;
-    static M() {
-      return (
-        (r.sm_m ||= {
-          proto: r,
-          fields: { steam_deck_keyboard_skin: { n: 1, c: x } },
-        }),
-        r.sm_m
-      );
-    }
-    static MBF() {
-      return ((r.sm_mbf ||= t(r.M())), r.sm_mbf);
-    }
-    toObject(e = !1) {
-      return r.toObject(e, this);
-    }
-    static toObject(e, t) {
-      return o(r.M(), e, t);
-    }
-    static fromObject(e) {
-      return n(r.M(), e);
-    }
-    static deserializeBinary(e) {
-      let t = new f.BinaryReader(e),
-        n = new r();
-      return r.deserializeBinaryFromReader(n, t);
-    }
-    static deserializeBinaryFromReader(t, n) {
-      return e(r.MBF(), t, n);
-    }
-    serializeBinary() {
-      var e = new f.BinaryWriter();
-      return (r.serializeBinaryToWriter(this, e), e.getResultBuffer());
-    }
-    static serializeBinaryToWriter(e, t) {
-      s(r.M(), e, t);
-    }
-    serializeBase64String() {
-      var e = new f.BinaryWriter();
-      return (r.serializeBinaryToWriter(this, e), e.getResultBase64String());
-    }
-    getClassName() {
-      return `CPlayer_GetSteamDeckKeyboardSkin_Response`;
-    }
-  },
-  Fe = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -2684,7 +2574,7 @@ var f = u(r(), 1),
       return `CPlayer_SetSteamDeckKeyboardSkin_Request`;
     }
   },
-  Ie = class e extends f.Message {
+  Fe = class e extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(), f.Message.initialize(this, e, 0, -1, void 0, null));
@@ -2719,7 +2609,7 @@ var f = u(r(), 1),
       return `CPlayer_SetSteamDeckKeyboardSkin_Response`;
     }
   },
-  Le = class r extends f.Message {
+  Ie = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -2782,7 +2672,7 @@ var f = u(r(), 1),
       return `CPlayer_GetProfileItemsOwned_Request`;
     }
   },
-  Re = class r extends f.Message {
+  Le = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -2796,13 +2686,13 @@ var f = u(r(), 1),
         (r.sm_m ||= {
           proto: r,
           fields: {
-            profile_backgrounds: { n: 1, c: x, r: !0, q: !0 },
-            mini_profile_backgrounds: { n: 2, c: x, r: !0, q: !0 },
-            avatar_frames: { n: 3, c: x, r: !0, q: !0 },
-            animated_avatars: { n: 4, c: x, r: !0, q: !0 },
-            profile_modifiers: { n: 5, c: x, r: !0, q: !0 },
-            steam_deck_keyboard_skins: { n: 6, c: x, r: !0, q: !0 },
-            steam_deck_startup_movies: { n: 7, c: x, r: !0, q: !0 },
+            profile_backgrounds: { n: 1, c: b, r: !0, q: !0 },
+            mini_profile_backgrounds: { n: 2, c: b, r: !0, q: !0 },
+            avatar_frames: { n: 3, c: b, r: !0, q: !0 },
+            animated_avatars: { n: 4, c: b, r: !0, q: !0 },
+            profile_modifiers: { n: 5, c: b, r: !0, q: !0 },
+            steam_deck_keyboard_skins: { n: 6, c: b, r: !0, q: !0 },
+            steam_deck_startup_movies: { n: 7, c: b, r: !0, q: !0 },
           },
         }),
         r.sm_m
@@ -2843,7 +2733,7 @@ var f = u(r(), 1),
       return `CPlayer_GetProfileItemsOwned_Response`;
     }
   },
-  ze = class r extends f.Message {
+  Re = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -2903,7 +2793,7 @@ var f = u(r(), 1),
       return `CPlayer_GetProfileItemsEquipped_Request`;
     }
   },
-  Be = class r extends f.Message {
+  ze = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -2917,12 +2807,12 @@ var f = u(r(), 1),
         (r.sm_m ||= {
           proto: r,
           fields: {
-            profile_background: { n: 1, c: x },
-            mini_profile_background: { n: 2, c: x },
-            avatar_frame: { n: 3, c: x },
-            animated_avatar: { n: 4, c: x },
-            profile_modifier: { n: 5, c: x },
-            steam_deck_keyboard_skin: { n: 6, c: x },
+            profile_background: { n: 1, c: b },
+            mini_profile_background: { n: 2, c: b },
+            avatar_frame: { n: 3, c: b },
+            animated_avatar: { n: 4, c: b },
+            profile_modifier: { n: 5, c: b },
+            steam_deck_keyboard_skin: { n: 6, c: b },
           },
         }),
         r.sm_m
@@ -2963,7 +2853,7 @@ var f = u(r(), 1),
       return `CPlayer_GetProfileItemsEquipped_Response`;
     }
   },
-  Ve = class r extends f.Message {
+  Be = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -3023,7 +2913,7 @@ var f = u(r(), 1),
       return `CPlayer_SetEquippedProfileItemFlags_Request`;
     }
   },
-  He = class e extends f.Message {
+  Ve = class e extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(), f.Message.initialize(this, e, 0, -1, void 0, null));
@@ -3058,7 +2948,7 @@ var f = u(r(), 1),
       return `CPlayer_SetEquippedProfileItemFlags_Response`;
     }
   },
-  Ue = class e extends f.Message {
+  He = class e extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(), f.Message.initialize(this, e, 0, -1, void 0, null));
@@ -3093,7 +2983,7 @@ var f = u(r(), 1),
       return `CPlayer_GetEmoticonList_Request`;
     }
   },
-  We = class r extends f.Message {
+  Ue = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -3106,7 +2996,7 @@ var f = u(r(), 1),
       return (
         (r.sm_m ||= {
           proto: r,
-          fields: { emoticons: { n: 1, c: C, r: !0, q: !0 } },
+          fields: { emoticons: { n: 1, c: S, r: !0, q: !0 } },
         }),
         r.sm_m
       );
@@ -3146,7 +3036,7 @@ var f = u(r(), 1),
       return `CPlayer_GetEmoticonList_Response`;
     }
   },
-  C = class r extends f.Message {
+  S = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -3206,7 +3096,7 @@ var f = u(r(), 1),
       return `CPlayer_GetEmoticonList_Response_Emoticon`;
     }
   },
-  Ge = class r extends f.Message {
+  We = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -3262,7 +3152,7 @@ var f = u(r(), 1),
       return `CPlayer_GetCommunityBadgeProgress_Request`;
     }
   },
-  Ke = class r extends f.Message {
+  Ge = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -3275,7 +3165,7 @@ var f = u(r(), 1),
       return (
         (r.sm_m ||= {
           proto: r,
-          fields: { quests: { n: 1, c: w, r: !0, q: !0 } },
+          fields: { quests: { n: 1, c: C, r: !0, q: !0 } },
         }),
         r.sm_m
       );
@@ -3315,7 +3205,7 @@ var f = u(r(), 1),
       return `CPlayer_GetCommunityBadgeProgress_Response`;
     }
   },
-  w = class r extends f.Message {
+  C = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -3371,7 +3261,7 @@ var f = u(r(), 1),
       return `CPlayer_GetCommunityBadgeProgress_Response_Quest`;
     }
   },
-  T = class r extends f.Message {
+  w = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -3427,7 +3317,7 @@ var f = u(r(), 1),
       return `CPlayer_PostStatusToFriends_Request`;
     }
   },
-  qe = class e extends f.Message {
+  Ke = class e extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(), f.Message.initialize(this, e, 0, -1, void 0, null));
@@ -3462,7 +3352,7 @@ var f = u(r(), 1),
       return `CPlayer_PostStatusToFriends_Response`;
     }
   },
-  Je = class r extends f.Message {
+  qe = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -3518,7 +3408,7 @@ var f = u(r(), 1),
       return `CPlayer_GetPostedStatus_Request`;
     }
   },
-  Ye = class r extends f.Message {
+  Je = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -3577,7 +3467,7 @@ var f = u(r(), 1),
       return `CPlayer_GetPostedStatus_Response`;
     }
   },
-  Xe = class r extends f.Message {
+  Ye = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -3632,7 +3522,7 @@ var f = u(r(), 1),
       return `CPlayer_DeletePostedStatus_Request`;
     }
   },
-  Ze = class e extends f.Message {
+  Xe = class e extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(), f.Message.initialize(this, e, 0, -1, void 0, null));
@@ -3667,7 +3557,7 @@ var f = u(r(), 1),
       return `CPlayer_DeletePostedStatus_Response`;
     }
   },
-  Qe = class r extends f.Message {
+  Ze = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -3732,7 +3622,7 @@ var f = u(r(), 1),
       return `CPlayer_GetTopAchievementsForGames_Request`;
     }
   },
-  $e = class r extends f.Message {
+  Qe = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -3745,7 +3635,7 @@ var f = u(r(), 1),
       return (
         (r.sm_m ||= {
           proto: r,
-          fields: { games: { n: 1, c: D, r: !0, q: !0 } },
+          fields: { games: { n: 1, c: E, r: !0, q: !0 } },
         }),
         r.sm_m
       );
@@ -3785,7 +3675,7 @@ var f = u(r(), 1),
       return `CPlayer_GetTopAchievementsForGames_Response`;
     }
   },
-  E = class r extends f.Message {
+  T = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -3851,7 +3741,7 @@ var f = u(r(), 1),
       return `CPlayer_GetTopAchievementsForGames_Response_Achievement`;
     }
   },
-  D = class r extends f.Message {
+  E = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -3867,7 +3757,7 @@ var f = u(r(), 1),
           fields: {
             appid: { n: 1, br: d.readUint32, bw: c.writeUint32 },
             total_achievements: { n: 2, br: d.readUint32, bw: c.writeUint32 },
-            achievements: { n: 3, c: E, r: !0, q: !0 },
+            achievements: { n: 3, c: T, r: !0, q: !0 },
           },
         }),
         r.sm_m
@@ -3908,7 +3798,7 @@ var f = u(r(), 1),
       return `CPlayer_GetTopAchievementsForGames_Response_Game`;
     }
   },
-  et = class r extends f.Message {
+  $e = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -3968,7 +3858,7 @@ var f = u(r(), 1),
       return `CPlayer_GetUserStats_Request`;
     }
   },
-  tt = class r extends f.Message {
+  et = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -3985,7 +3875,7 @@ var f = u(r(), 1),
             sha_schema: { n: 1, br: d.readBytes, bw: c.writeBytes },
             crc_stats: { n: 2, br: d.readUint32, bw: c.writeUint32 },
             schema: { n: 3, br: d.readBytes, bw: c.writeBytes },
-            stats: { n: 4, c: k, r: !0, q: !0 },
+            stats: { n: 4, c: O, r: !0, q: !0 },
             crc_schema: { n: 5, br: d.readUint32, bw: c.writeUint32 },
           },
         }),
@@ -4027,7 +3917,7 @@ var f = u(r(), 1),
       return `CPlayer_GetUserStats_Response`;
     }
   },
-  O = class r extends f.Message {
+  D = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -4083,7 +3973,7 @@ var f = u(r(), 1),
       return `CPlayer_GetUserStats_Response_Unlock_Time`;
     }
   },
-  k = class r extends f.Message {
+  O = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -4099,7 +3989,7 @@ var f = u(r(), 1),
           fields: {
             stat_id: { n: 1, br: d.readUint32, bw: c.writeUint32 },
             stat_value: { n: 2, br: d.readUint32, bw: c.writeUint32 },
-            unlock_times: { n: 3, c: O, r: !0, q: !0 },
+            unlock_times: { n: 3, c: D, r: !0, q: !0 },
           },
         }),
         r.sm_m
@@ -4140,7 +4030,7 @@ var f = u(r(), 1),
       return `CPlayer_GetUserStats_Response_Stats`;
     }
   },
-  nt = class r extends f.Message {
+  tt = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -4205,7 +4095,7 @@ var f = u(r(), 1),
       return `CPlayer_GetAchievementsProgress_Request`;
     }
   },
-  rt = class r extends f.Message {
+  nt = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -4218,7 +4108,7 @@ var f = u(r(), 1),
       return (
         (r.sm_m ||= {
           proto: r,
-          fields: { achievement_progress: { n: 1, c: A, r: !0, q: !0 } },
+          fields: { achievement_progress: { n: 1, c: k, r: !0, q: !0 } },
         }),
         r.sm_m
       );
@@ -4258,7 +4148,7 @@ var f = u(r(), 1),
       return `CPlayer_GetAchievementsProgress_Response`;
     }
   },
-  A = class r extends f.Message {
+  k = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -4332,7 +4222,7 @@ var f = u(r(), 1),
       return `CPlayer_GetAchievementsProgress_Response_AchievementProgress`;
     }
   },
-  it = class r extends f.Message {
+  rt = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -4408,7 +4298,7 @@ var f = u(r(), 1),
       return `CPlayer_GetGamesWithAchievementProgress_Request`;
     }
   },
-  at = class r extends f.Message {
+  it = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -4421,7 +4311,7 @@ var f = u(r(), 1),
       return (
         (r.sm_m ||= {
           proto: r,
-          fields: { groups: { n: 1, c: j, r: !0, q: !0 } },
+          fields: { groups: { n: 1, c: A, r: !0, q: !0 } },
         }),
         r.sm_m
       );
@@ -4461,7 +4351,7 @@ var f = u(r(), 1),
       return `CPlayer_GetGamesWithAchievementProgress_Response`;
     }
   },
-  j = class r extends f.Message {
+  A = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -4532,7 +4422,7 @@ var f = u(r(), 1),
       return `CPlayer_GetGamesWithAchievementProgress_Response_GroupProgress`;
     }
   },
-  ot = class r extends f.Message {
+  at = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -4589,7 +4479,7 @@ var f = u(r(), 1),
       return `CPlayer_GetGameAchievements_Request`;
     }
   },
-  st = class r extends f.Message {
+  ot = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -4603,9 +4493,9 @@ var f = u(r(), 1),
         (r.sm_m ||= {
           proto: r,
           fields: {
-            achievements: { n: 1, c: M, r: !0, q: !0 },
+            achievements: { n: 1, c: j, r: !0, q: !0 },
             schema_version: { n: 2, br: d.readInt32, bw: c.writeInt32 },
-            groups: { n: 3, c: N, r: !0, q: !0 },
+            groups: { n: 3, c: M, r: !0, q: !0 },
             schema_hash: { n: 4, br: d.readUint32, bw: c.writeUint32 },
           },
         }),
@@ -4647,7 +4537,7 @@ var f = u(r(), 1),
       return `CPlayer_GetGameAchievements_Response`;
     }
   },
-  M = class r extends f.Message {
+  j = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -4720,7 +4610,7 @@ var f = u(r(), 1),
       return `CPlayer_GetGameAchievements_Response_Achievement`;
     }
   },
-  N = class r extends f.Message {
+  M = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -4787,7 +4677,7 @@ var f = u(r(), 1),
       return `CPlayer_GetGameAchievements_Response_Group`;
     }
   },
-  ct = class r extends f.Message {
+  st = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -4843,7 +4733,7 @@ var f = u(r(), 1),
       return `CPlayer_GetUserAchievements_Request`;
     }
   },
-  lt = class r extends f.Message {
+  ct = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -4857,10 +4747,10 @@ var f = u(r(), 1),
         (r.sm_m ||= {
           proto: r,
           fields: {
-            achievements: { n: 1, c: P, r: !0, q: !0 },
+            achievements: { n: 1, c: N, r: !0, q: !0 },
             schema_version: { n: 2, br: d.readInt32, bw: c.writeInt32 },
             schema_hash: { n: 3, br: d.readUint32, bw: c.writeUint32 },
-            groups: { n: 4, c: F, r: !0, q: !0 },
+            groups: { n: 4, c: P, r: !0, q: !0 },
           },
         }),
         r.sm_m
@@ -4901,7 +4791,7 @@ var f = u(r(), 1),
       return `CPlayer_GetUserAchievements_Response`;
     }
   },
-  P = class r extends f.Message {
+  N = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -4960,7 +4850,7 @@ var f = u(r(), 1),
       return `CPlayer_GetUserAchievements_Response_Achievement`;
     }
   },
-  F = class r extends f.Message {
+  P = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -5023,7 +4913,7 @@ var f = u(r(), 1),
       return `CPlayer_GetUserAchievements_Response_Group`;
     }
   },
-  ut = class r extends f.Message {
+  lt = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -5076,7 +4966,7 @@ var f = u(r(), 1),
       return `CPlayer_GetGlobalAchievementPercentages_Request`;
     }
   },
-  dt = class r extends f.Message {
+  ut = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -5090,8 +4980,8 @@ var f = u(r(), 1),
         (r.sm_m ||= {
           proto: r,
           fields: {
-            achievements: { n: 1, c: ft, r: !0, q: !0 },
-            groups: { n: 2, c: I, r: !0, q: !0 },
+            achievements: { n: 1, c: F, r: !0, q: !0 },
+            groups: { n: 2, c: dt, r: !0, q: !0 },
           },
         }),
         r.sm_m
@@ -5132,7 +5022,7 @@ var f = u(r(), 1),
       return `CPlayer_GetGlobalAchievementPercentages_Response`;
     }
   },
-  ft = class r extends f.Message {
+  F = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -5192,7 +5082,7 @@ var f = u(r(), 1),
       return `CPlayer_GetGlobalAchievementPercentages_Response_Achievement`;
     }
   },
-  I = class r extends f.Message {
+  dt = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -5252,7 +5142,7 @@ var f = u(r(), 1),
       return `CPlayer_GetGlobalAchievementPercentages_Response_Group`;
     }
   },
-  pt = class r extends f.Message {
+  ft = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -5307,7 +5197,7 @@ var f = u(r(), 1),
       return `CPlayer_GetFavoriteBadge_Request`;
     }
   },
-  mt = class r extends f.Message {
+  pt = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -5372,7 +5262,7 @@ var f = u(r(), 1),
       return `CPlayer_GetFavoriteBadge_Response`;
     }
   },
-  ht = class r extends f.Message {
+  mt = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -5432,7 +5322,7 @@ var f = u(r(), 1),
       return `CPlayer_SetFavoriteBadge_Request`;
     }
   },
-  gt = class e extends f.Message {
+  ht = class e extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(), f.Message.initialize(this, e, 0, -1, void 0, null));
@@ -5467,7 +5357,7 @@ var f = u(r(), 1),
       return `CPlayer_SetFavoriteBadge_Response`;
     }
   },
-  L = class r extends f.Message {
+  I = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -5555,7 +5445,7 @@ var f = u(r(), 1),
       return `ProfileCustomizationSlot`;
     }
   },
-  R = class r extends f.Message {
+  L = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -5571,7 +5461,7 @@ var f = u(r(), 1),
           fields: {
             customization_type: { n: 1, br: d.readEnum, bw: c.writeEnum },
             large: { n: 2, br: d.readBool, bw: c.writeBool },
-            slots: { n: 3, c: L, r: !0, q: !0 },
+            slots: { n: 3, c: I, r: !0, q: !0 },
             active: { n: 4, br: d.readBool, bw: c.writeBool },
             customization_style: { n: 5, br: d.readEnum, bw: c.writeEnum },
             purchaseid: {
@@ -5620,7 +5510,7 @@ var f = u(r(), 1),
       return `ProfileCustomization`;
     }
   },
-  z = class r extends f.Message {
+  R = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -5676,7 +5566,7 @@ var f = u(r(), 1),
       return `ProfileTheme`;
     }
   },
-  B = class r extends f.Message {
+  z = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -5731,7 +5621,7 @@ var f = u(r(), 1),
       return `ProfilePreferences`;
     }
   },
-  _t = class r extends f.Message {
+  gt = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -5800,7 +5690,7 @@ var f = u(r(), 1),
       return `CPlayer_GetProfileCustomization_Request`;
     }
   },
-  vt = class r extends f.Message {
+  _t = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -5814,11 +5704,11 @@ var f = u(r(), 1),
         (r.sm_m ||= {
           proto: r,
           fields: {
-            customizations: { n: 1, c: R, r: !0, q: !0 },
+            customizations: { n: 1, c: L, r: !0, q: !0 },
             slots_available: { n: 2, br: d.readUint32, bw: c.writeUint32 },
-            profile_theme: { n: 3, c: z },
-            purchased_customizations: { n: 4, c: V, r: !0, q: !0 },
-            profile_preferences: { n: 5, c: B },
+            profile_theme: { n: 3, c: R },
+            purchased_customizations: { n: 4, c: B, r: !0, q: !0 },
+            profile_preferences: { n: 5, c: z },
           },
         }),
         r.sm_m
@@ -5859,7 +5749,7 @@ var f = u(r(), 1),
       return `CPlayer_GetProfileCustomization_Response`;
     }
   },
-  V = class r extends f.Message {
+  B = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -5920,7 +5810,7 @@ var f = u(r(), 1),
       return `CPlayer_GetProfileCustomization_Response_PurchasedCustomization`;
     }
   },
-  yt = class r extends f.Message {
+  vt = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -5979,7 +5869,7 @@ var f = u(r(), 1),
       return `CPlayer_GetPurchasedProfileCustomizations_Request`;
     }
   },
-  bt = class r extends f.Message {
+  yt = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -5992,7 +5882,7 @@ var f = u(r(), 1),
       return (
         (r.sm_m ||= {
           proto: r,
-          fields: { purchased_customizations: { n: 1, c: H, r: !0, q: !0 } },
+          fields: { purchased_customizations: { n: 1, c: V, r: !0, q: !0 } },
         }),
         r.sm_m
       );
@@ -6032,7 +5922,7 @@ var f = u(r(), 1),
       return `CPlayer_GetPurchasedProfileCustomizations_Response`;
     }
   },
-  H = class r extends f.Message {
+  V = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -6092,7 +5982,7 @@ var f = u(r(), 1),
       return `CPlayer_GetPurchasedProfileCustomizations_Response_PurchasedCustomization`;
     }
   },
-  xt = class r extends f.Message {
+  bt = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -6151,7 +6041,7 @@ var f = u(r(), 1),
       return `CPlayer_GetPurchasedAndUpgradedProfileCustomizations_Request`;
     }
   },
-  St = class r extends f.Message {
+  xt = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -6165,8 +6055,8 @@ var f = u(r(), 1),
         (r.sm_m ||= {
           proto: r,
           fields: {
-            purchased_customizations: { n: 1, c: U, r: !0, q: !0 },
-            upgraded_customizations: { n: 2, c: W, r: !0, q: !0 },
+            purchased_customizations: { n: 1, c: H, r: !0, q: !0 },
+            upgraded_customizations: { n: 2, c: U, r: !0, q: !0 },
           },
         }),
         r.sm_m
@@ -6207,7 +6097,7 @@ var f = u(r(), 1),
       return `CPlayer_GetPurchasedAndUpgradedProfileCustomizations_Response`;
     }
   },
-  U = class r extends f.Message {
+  H = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -6263,7 +6153,7 @@ var f = u(r(), 1),
       return `CPlayer_GetPurchasedAndUpgradedProfileCustomizations_Response_PurchasedCustomization`;
     }
   },
-  W = class r extends f.Message {
+  U = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -6319,7 +6209,7 @@ var f = u(r(), 1),
       return `CPlayer_GetPurchasedAndUpgradedProfileCustomizations_Response_UpgradedCustomization`;
     }
   },
-  Ct = class e extends f.Message {
+  St = class e extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(), f.Message.initialize(this, e, 0, -1, void 0, null));
@@ -6354,7 +6244,7 @@ var f = u(r(), 1),
       return `CPlayer_GetProfileThemesAvailable_Request`;
     }
   },
-  wt = class r extends f.Message {
+  Ct = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -6367,7 +6257,7 @@ var f = u(r(), 1),
       return (
         (r.sm_m ||= {
           proto: r,
-          fields: { profile_themes: { n: 1, c: z, r: !0, q: !0 } },
+          fields: { profile_themes: { n: 1, c: R, r: !0, q: !0 } },
         }),
         r.sm_m
       );
@@ -6407,7 +6297,7 @@ var f = u(r(), 1),
       return `CPlayer_GetProfileThemesAvailable_Response`;
     }
   },
-  Tt = class r extends f.Message {
+  wt = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -6460,7 +6350,7 @@ var f = u(r(), 1),
       return `CPlayer_SetProfileTheme_Request`;
     }
   },
-  Et = class e extends f.Message {
+  Tt = class e extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(), f.Message.initialize(this, e, 0, -1, void 0, null));
@@ -6495,7 +6385,7 @@ var f = u(r(), 1),
       return `CPlayer_SetProfileTheme_Response`;
     }
   },
-  Dt = class r extends f.Message {
+  Et = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -6508,7 +6398,7 @@ var f = u(r(), 1),
       return (
         (r.sm_m ||= {
           proto: r,
-          fields: { profile_preferences: { n: 1, c: B } },
+          fields: { profile_preferences: { n: 1, c: z } },
         }),
         r.sm_m
       );
@@ -6548,7 +6438,7 @@ var f = u(r(), 1),
       return `CPlayer_SetProfilePreferences_Request`;
     }
   },
-  Ot = class e extends f.Message {
+  Dt = class e extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(), f.Message.initialize(this, e, 0, -1, void 0, null));
@@ -6583,7 +6473,7 @@ var f = u(r(), 1),
       return `CPlayer_SetProfilePreferences_Response`;
     }
   },
-  kt = class r extends f.Message {
+  Ot = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -6639,7 +6529,7 @@ var f = u(r(), 1),
       return `CPlayer_GetFriendsGameplayInfo_Request`;
     }
   },
-  At = class r extends f.Message {
+  kt = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -6653,12 +6543,12 @@ var f = u(r(), 1),
         (r.sm_m ||= {
           proto: r,
           fields: {
-            your_info: { n: 1, c: K },
-            in_game: { n: 2, c: G, r: !0, q: !0 },
-            played_recently: { n: 3, c: G, r: !0, q: !0 },
-            played_ever: { n: 4, c: G, r: !0, q: !0 },
-            owns: { n: 5, c: G, r: !0, q: !0 },
-            in_wishlist: { n: 6, c: G, r: !0, q: !0 },
+            your_info: { n: 1, c: G },
+            in_game: { n: 2, c: W, r: !0, q: !0 },
+            played_recently: { n: 3, c: W, r: !0, q: !0 },
+            played_ever: { n: 4, c: W, r: !0, q: !0 },
+            owns: { n: 5, c: W, r: !0, q: !0 },
+            in_wishlist: { n: 6, c: W, r: !0, q: !0 },
           },
         }),
         r.sm_m
@@ -6699,7 +6589,7 @@ var f = u(r(), 1),
       return `CPlayer_GetFriendsGameplayInfo_Response`;
     }
   },
-  G = class r extends f.Message {
+  W = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -6764,7 +6654,7 @@ var f = u(r(), 1),
       return `CPlayer_GetFriendsGameplayInfo_Response_FriendsGameplayInfo`;
     }
   },
-  K = class r extends f.Message {
+  G = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -6831,7 +6721,7 @@ var f = u(r(), 1),
       return `CPlayer_GetFriendsGameplayInfo_Response_OwnGameplayInfo`;
     }
   },
-  jt = class e extends f.Message {
+  At = class e extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(), f.Message.initialize(this, e, 0, -1, void 0, null));
@@ -6866,7 +6756,7 @@ var f = u(r(), 1),
       return `CPlayer_GetTimeSSAAccepted_Request`;
     }
   },
-  Mt = class r extends f.Message {
+  jt = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -6927,7 +6817,7 @@ var f = u(r(), 1),
       return `CPlayer_GetTimeSSAAccepted_Response`;
     }
   },
-  Nt = class r extends f.Message {
+  Mt = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -6983,7 +6873,7 @@ var f = u(r(), 1),
       return `CPlayer_AcceptSSA_Request`;
     }
   },
-  Pt = class e extends f.Message {
+  Nt = class e extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(), f.Message.initialize(this, e, 0, -1, void 0, null));
@@ -7018,7 +6908,7 @@ var f = u(r(), 1),
       return `CPlayer_AcceptSSA_Response`;
     }
   },
-  q = class e extends f.Message {
+  K = class e extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(), f.Message.initialize(this, e, 0, -1, void 0, null));
@@ -7053,7 +6943,7 @@ var f = u(r(), 1),
       return `CPlayer_GetNicknameList_Request`;
     }
   },
-  Ft = class r extends f.Message {
+  Pt = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -7066,7 +6956,7 @@ var f = u(r(), 1),
       return (
         (r.sm_m ||= {
           proto: r,
-          fields: { nicknames: { n: 1, c: J, r: !0, q: !0 } },
+          fields: { nicknames: { n: 1, c: q, r: !0, q: !0 } },
         }),
         r.sm_m
       );
@@ -7106,7 +6996,7 @@ var f = u(r(), 1),
       return `CPlayer_GetNicknameList_Response`;
     }
   },
-  J = class r extends f.Message {
+  q = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -7162,7 +7052,7 @@ var f = u(r(), 1),
       return `CPlayer_GetNicknameList_Response_PlayerNickname`;
     }
   },
-  Y = class r extends f.Message {
+  J = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -7229,7 +7119,7 @@ var f = u(r(), 1),
       return `PerFriendPreferences`;
     }
   },
-  It = class e extends f.Message {
+  Ft = class e extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(), f.Message.initialize(this, e, 0, -1, void 0, null));
@@ -7264,7 +7154,7 @@ var f = u(r(), 1),
       return `CPlayer_GetPerFriendPreferences_Request`;
     }
   },
-  Lt = class r extends f.Message {
+  It = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -7277,7 +7167,7 @@ var f = u(r(), 1),
       return (
         (r.sm_m ||= {
           proto: r,
-          fields: { preferences: { n: 1, c: Y, r: !0, q: !0 } },
+          fields: { preferences: { n: 1, c: J, r: !0, q: !0 } },
         }),
         r.sm_m
       );
@@ -7317,7 +7207,7 @@ var f = u(r(), 1),
       return `CPlayer_GetPerFriendPreferences_Response`;
     }
   },
-  Rt = class r extends f.Message {
+  Lt = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -7328,7 +7218,7 @@ var f = u(r(), 1),
     static sm_mbf;
     static M() {
       return (
-        (r.sm_m ||= { proto: r, fields: { preferences: { n: 1, c: Y } } }),
+        (r.sm_m ||= { proto: r, fields: { preferences: { n: 1, c: J } } }),
         r.sm_m
       );
     }
@@ -7367,7 +7257,7 @@ var f = u(r(), 1),
       return `CPlayer_SetPerFriendPreferences_Request`;
     }
   },
-  zt = class e extends f.Message {
+  Rt = class e extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(), f.Message.initialize(this, e, 0, -1, void 0, null));
@@ -7402,7 +7292,7 @@ var f = u(r(), 1),
       return `CPlayer_SetPerFriendPreferences_Response`;
     }
   },
-  Bt = class r extends f.Message {
+  zt = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -7461,7 +7351,7 @@ var f = u(r(), 1),
       return `CPlayer_AddFriend_Request`;
     }
   },
-  Vt = class r extends f.Message {
+  Bt = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -7518,7 +7408,7 @@ var f = u(r(), 1),
       return `CPlayer_AddFriend_Response`;
     }
   },
-  Ht = class r extends f.Message {
+  Vt = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -7577,7 +7467,7 @@ var f = u(r(), 1),
       return `CPlayer_RemoveFriend_Request`;
     }
   },
-  Ut = class r extends f.Message {
+  Ht = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -7632,7 +7522,7 @@ var f = u(r(), 1),
       return `CPlayer_RemoveFriend_Response`;
     }
   },
-  Wt = class r extends f.Message {
+  Ut = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -7692,7 +7582,7 @@ var f = u(r(), 1),
       return `CPlayer_IgnoreFriend_Request`;
     }
   },
-  Gt = class r extends f.Message {
+  Wt = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -7747,7 +7637,7 @@ var f = u(r(), 1),
       return `CPlayer_IgnoreFriend_Response`;
     }
   },
-  X = class r extends f.Message {
+  Y = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -7820,7 +7710,7 @@ var f = u(r(), 1),
       return `CPlayer_CommunityPreferences`;
     }
   },
-  Z = class e extends f.Message {
+  X = class e extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(), f.Message.initialize(this, e, 0, -1, void 0, null));
@@ -7855,7 +7745,7 @@ var f = u(r(), 1),
       return `CPlayer_GetCommunityPreferences_Request`;
     }
   },
-  Kt = class r extends f.Message {
+  Gt = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -7869,7 +7759,7 @@ var f = u(r(), 1),
         (r.sm_m ||= {
           proto: r,
           fields: {
-            preferences: { n: 1, c: X },
+            preferences: { n: 1, c: Y },
             content_descriptor_preferences: { n: 2, c: i },
           },
         }),
@@ -7911,7 +7801,7 @@ var f = u(r(), 1),
       return `CPlayer_GetCommunityPreferences_Response`;
     }
   },
-  qt = class r extends f.Message {
+  Kt = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -7922,7 +7812,7 @@ var f = u(r(), 1),
     static sm_mbf;
     static M() {
       return (
-        (r.sm_m ||= { proto: r, fields: { preferences: { n: 1, c: X } } }),
+        (r.sm_m ||= { proto: r, fields: { preferences: { n: 1, c: Y } } }),
         r.sm_m
       );
     }
@@ -7961,7 +7851,7 @@ var f = u(r(), 1),
       return `CPlayer_SetCommunityPreferences_Request`;
     }
   },
-  Jt = class e extends f.Message {
+  qt = class e extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(), f.Message.initialize(this, e, 0, -1, void 0, null));
@@ -7996,7 +7886,7 @@ var f = u(r(), 1),
       return `CPlayer_SetCommunityPreferences_Response`;
     }
   },
-  Q = class r extends f.Message {
+  Z = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -8069,7 +7959,7 @@ var f = u(r(), 1),
       return `CPlayer_TextFilterWords`;
     }
   },
-  Yt = class e extends f.Message {
+  Q = class e extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(), f.Message.initialize(this, e, 0, -1, void 0, null));
@@ -8104,7 +7994,7 @@ var f = u(r(), 1),
       return `CPlayer_GetTextFilterWords_Request`;
     }
   },
-  Xt = class r extends f.Message {
+  Jt = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -8115,7 +8005,7 @@ var f = u(r(), 1),
     static sm_mbf;
     static M() {
       return (
-        (r.sm_m ||= { proto: r, fields: { words: { n: 1, c: Q } } }), r.sm_m
+        (r.sm_m ||= { proto: r, fields: { words: { n: 1, c: Z } } }), r.sm_m
       );
     }
     static MBF() {
@@ -8153,7 +8043,7 @@ var f = u(r(), 1),
       return `CPlayer_GetTextFilterWords_Response`;
     }
   },
-  Zt = class r extends f.Message {
+  Yt = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -8206,7 +8096,7 @@ var f = u(r(), 1),
       return `CPlayer_GetNewSteamAnnouncementState_Request`;
     }
   },
-  Qt = class r extends f.Message {
+  Xt = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -8273,7 +8163,7 @@ var f = u(r(), 1),
       return `CPlayer_GetNewSteamAnnouncementState_Response`;
     }
   },
-  $t = class r extends f.Message {
+  Zt = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -8333,7 +8223,7 @@ var f = u(r(), 1),
       return `CPlayer_UpdateSteamAnnouncementLastRead_Request`;
     }
   },
-  en = class e extends f.Message {
+  Qt = class e extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(), f.Message.initialize(this, e, 0, -1, void 0, null));
@@ -8440,7 +8330,7 @@ var f = u(r(), 1),
       return `CPrivacySettings`;
     }
   },
-  tn = class e extends f.Message {
+  $t = class e extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(), f.Message.initialize(this, e, 0, -1, void 0, null));
@@ -8475,7 +8365,7 @@ var f = u(r(), 1),
       return `CPlayer_GetPrivacySettings_Request`;
     }
   },
-  nn = class r extends f.Message {
+  en = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -8525,7 +8415,7 @@ var f = u(r(), 1),
       return `CPlayer_GetPrivacySettings_Response`;
     }
   },
-  rn = class r extends f.Message {
+  tn = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -8578,7 +8468,7 @@ var f = u(r(), 1),
       return `CPlayer_GetDurationControl_Request`;
     }
   },
-  an = class r extends f.Message {
+  nn = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -8644,7 +8534,7 @@ var f = u(r(), 1),
       return `CPlayer_GetDurationControl_Response`;
     }
   },
-  on = class r extends f.Message {
+  rn = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -8705,7 +8595,7 @@ var f = u(r(), 1),
       return `CPlayer_GetMiniprofileData_Request`;
     }
   },
-  sn = class r extends f.Message {
+  an = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -8723,12 +8613,12 @@ var f = u(r(), 1),
             persona_name: { n: 2, br: d.readString, bw: c.writeString },
             avatar_hash: { n: 3, br: d.readString, bw: c.writeString },
             nickname: { n: 4, br: d.readString, bw: c.writeString },
-            favorite_badge: { n: 5, c: cn },
-            playtime: { n: 6, c: ln },
-            in_game: { n: 7, c: dn },
-            mini_profile_background: { n: 8, c: x },
-            avatar_frame: { n: 9, c: x },
-            animated_avatar: { n: 10, c: x },
+            favorite_badge: { n: 5, c: on },
+            playtime: { n: 6, c: sn },
+            in_game: { n: 7, c: ln },
+            mini_profile_background: { n: 8, c: b },
+            avatar_frame: { n: 9, c: b },
+            animated_avatar: { n: 10, c: b },
             golden_profile_appid: {
               n: 11,
               br: d.readUint32,
@@ -8774,7 +8664,7 @@ var f = u(r(), 1),
       return `CPlayer_GetMiniprofileData_Response`;
     }
   },
-  cn = class r extends f.Message {
+  on = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -8837,7 +8727,7 @@ var f = u(r(), 1),
       return `CPlayer_GetMiniprofileData_Response_FavoriteBadge`;
     }
   },
-  ln = class r extends f.Message {
+  sn = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -8893,7 +8783,7 @@ var f = u(r(), 1),
       return `CPlayer_GetMiniprofileData_Response_Playtime`;
     }
   },
-  un = class r extends f.Message {
+  cn = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -8949,7 +8839,7 @@ var f = u(r(), 1),
       return `CPlayer_GetMiniprofileData_Response_RichPresenceKey`;
     }
   },
-  dn = class r extends f.Message {
+  ln = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -8966,7 +8856,7 @@ var f = u(r(), 1),
             is_non_steam: { n: 1, br: d.readBool, bw: c.writeBool },
             name: { n: 2, br: d.readString, bw: c.writeString },
             appid: { n: 3, br: d.readUint32, bw: c.writeUint32 },
-            rich_presence: { n: 4, c: un, r: !0, q: !0 },
+            rich_presence: { n: 4, c: cn, r: !0, q: !0 },
             os_type: { n: 5, br: d.readInt32, bw: c.writeInt32 },
             gaming_device_type: { n: 6, br: d.readInt32, bw: c.writeInt32 },
             device_name: { n: 7, br: d.readString, bw: c.writeString },
@@ -9010,7 +8900,7 @@ var f = u(r(), 1),
       return `CPlayer_GetMiniprofileData_Response_InGame`;
     }
   },
-  fn = class r extends f.Message {
+  un = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -9063,7 +8953,7 @@ var f = u(r(), 1),
       return `CPlayer_LastPlayedTimes_Notification`;
     }
   },
-  pn = class r extends f.Message {
+  dn = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -9120,7 +9010,7 @@ var f = u(r(), 1),
       return `CPlayer_FriendNicknameChanged_Notification`;
     }
   },
-  mn = class r extends f.Message {
+  fn = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -9175,7 +9065,7 @@ var f = u(r(), 1),
       return `CPlayer_FriendEquippedProfileItemsChanged_Notification`;
     }
   },
-  hn = class r extends f.Message {
+  pn = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -9242,7 +9132,7 @@ var f = u(r(), 1),
       return `CPlayer_NewSteamAnnouncementState_Notification`;
     }
   },
-  gn = class r extends f.Message {
+  mn = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -9256,7 +9146,7 @@ var f = u(r(), 1),
         (r.sm_m ||= {
           proto: r,
           fields: {
-            preferences: { n: 1, c: X },
+            preferences: { n: 1, c: Y },
             content_descriptor_preferences: { n: 2, c: i },
           },
         }),
@@ -9298,7 +9188,7 @@ var f = u(r(), 1),
       return `CPlayer_CommunityPreferencesChanged_Notification`;
     }
   },
-  _n = class r extends f.Message {
+  hn = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -9309,7 +9199,7 @@ var f = u(r(), 1),
     static sm_mbf;
     static M() {
       return (
-        (r.sm_m ||= { proto: r, fields: { words: { n: 1, c: Q } } }), r.sm_m
+        (r.sm_m ||= { proto: r, fields: { words: { n: 1, c: Z } } }), r.sm_m
       );
     }
     static MBF() {
@@ -9347,7 +9237,7 @@ var f = u(r(), 1),
       return `CPlayer_TextFilterWordsChanged_Notification`;
     }
   },
-  vn = class r extends f.Message {
+  gn = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -9362,7 +9252,7 @@ var f = u(r(), 1),
           proto: r,
           fields: {
             accountid: { n: 1, br: d.readFixed32, bw: c.writeFixed32 },
-            preferences: { n: 2, c: Y },
+            preferences: { n: 2, c: J },
           },
         }),
         r.sm_m
@@ -9403,7 +9293,7 @@ var f = u(r(), 1),
       return `CPlayer_PerFriendPreferencesChanged_Notification`;
     }
   },
-  yn = class r extends f.Message {
+  _n = class r extends f.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
       (super(),
@@ -9453,7 +9343,7 @@ var f = u(r(), 1),
       return `CPlayer_PrivacySettingsChanged_Notification`;
     }
   },
-  bn;
+  vn;
 (function (e) {
   function t(e, t, n) {
     return e.SendMsg(
@@ -9476,14 +9366,14 @@ var f = u(r(), 1),
   function r(e, t, n) {
     return e.SendMsg(
       `Player.GetMutualFriendsForIncomingInvites#1`,
-      l(se, t, n),
-      ce,
+      l(ce, t, n),
+      le,
       { bConstMethod: !0, ePrivilege: 1 },
     );
   }
   e.GetMutualFriendsForIncomingInvites = r;
   function i(e, t, n) {
-    return e.SendMsg(`Player.GetOwnedGames#1`, l(le, t, n), ue, {
+    return e.SendMsg(`Player.GetOwnedGames#1`, l(ue, t, n), de, {
       bConstMethod: !0,
       ePrivilege: 1,
       eWebAPIKeyRequirement: 2,
@@ -9492,14 +9382,14 @@ var f = u(r(), 1),
   }
   e.GetOwnedGames = i;
   function a(e, t, n) {
-    return e.SendMsg(`Player.GetPlayNext#1`, l(de, t, n), fe, {
+    return e.SendMsg(`Player.GetPlayNext#1`, l(fe, t, n), pe, {
       bConstMethod: !0,
       ePrivilege: 1,
     });
   }
   e.GetPlayNext = a;
   function o(e, t, n) {
-    return e.SendMsg(`Player.GetFriendsGameplayInfo#1`, l(kt, t, n), At, {
+    return e.SendMsg(`Player.GetFriendsGameplayInfo#1`, l(Ot, t, n), kt, {
       bConstMethod: !0,
       ePrivilege: 1,
       rgBrowserAPISites: [`all`],
@@ -9507,14 +9397,14 @@ var f = u(r(), 1),
   }
   e.GetFriendsGameplayInfo = o;
   function s(e, t, n) {
-    return e.SendMsg(`Player.GetGameBadgeLevels#1`, l(he, t, n), ge, {
+    return e.SendMsg(`Player.GetGameBadgeLevels#1`, l(ge, t, n), _e, {
       bConstMethod: !0,
       ePrivilege: 1,
     });
   }
   e.GetGameBadgeLevels = s;
   function c(e, t, n) {
-    return e.SendMsg(`Player.GetProfileBackground#1`, l(_e, t, n), ve, {
+    return e.SendMsg(`Player.GetProfileBackground#1`, l(ve, t, n), ye, {
       bConstMethod: !0,
       ePrivilege: 2,
       eWebAPIKeyRequirement: 1,
@@ -9522,14 +9412,14 @@ var f = u(r(), 1),
   }
   e.GetProfileBackground = c;
   function u(e, t, n) {
-    return e.SendMsg(`Player.SetProfileBackground#1`, l(ye, t, n), be, {
+    return e.SendMsg(`Player.SetProfileBackground#1`, l(be, t, n), xe, {
       ePrivilege: 1,
       rgBrowserAPISites: [`all`],
     });
   }
   e.SetProfileBackground = u;
   function d(e, t, n) {
-    return e.SendMsg(`Player.GetMiniProfileBackground#1`, l(xe, t, n), Se, {
+    return e.SendMsg(`Player.GetMiniProfileBackground#1`, l(Se, t, n), Ce, {
       bConstMethod: !0,
       ePrivilege: 2,
       eWebAPIKeyRequirement: 1,
@@ -9537,14 +9427,14 @@ var f = u(r(), 1),
   }
   e.GetMiniProfileBackground = d;
   function f(e, t, n) {
-    return e.SendMsg(`Player.SetMiniProfileBackground#1`, l(Ce, t, n), we, {
+    return e.SendMsg(`Player.SetMiniProfileBackground#1`, l(we, t, n), Te, {
       ePrivilege: 1,
       rgBrowserAPISites: [`all`],
     });
   }
   e.SetMiniProfileBackground = f;
   function p(e, t, n) {
-    return e.SendMsg(`Player.GetAvatarFrame#1`, l(Te, t, n), Ee, {
+    return e.SendMsg(`Player.GetAvatarFrame#1`, l(Ee, t, n), De, {
       bConstMethod: !0,
       ePrivilege: 2,
       eWebAPIKeyRequirement: 1,
@@ -9552,122 +9442,114 @@ var f = u(r(), 1),
   }
   e.GetAvatarFrame = p;
   function m(e, t, n) {
-    return e.SendMsg(`Player.SetAvatarFrame#1`, l(De, t, n), Oe, {
+    return e.SendMsg(`Player.SetAvatarFrame#1`, l(Oe, t, n), ke, {
       ePrivilege: 1,
       rgBrowserAPISites: [`all`],
     });
   }
   e.SetAvatarFrame = m;
   function oe(e, t, n) {
-    return e.SendMsg(`Player.GetAnimatedAvatar#1`, l(ke, t, n), Ae, {
+    return e.SendMsg(`Player.GetAnimatedAvatar#1`, l(Ae, t, n), je, {
       bConstMethod: !0,
       ePrivilege: 2,
       eWebAPIKeyRequirement: 1,
     });
   }
   e.GetAnimatedAvatar = oe;
-  function h(e, t, n) {
-    return e.SendMsg(`Player.SetAnimatedAvatar#1`, l(je, t, n), Me, {
+  function se(e, t, n) {
+    return e.SendMsg(`Player.SetAnimatedAvatar#1`, l(Me, t, n), Ne, {
       ePrivilege: 1,
       rgBrowserAPISites: [`all`],
     });
   }
-  e.SetAnimatedAvatar = h;
-  function g(e, t, n) {
-    return e.SendMsg(`Player.GetSteamDeckKeyboardSkin#1`, l(Ne, t, n), Pe, {
-      bConstMethod: !0,
-      ePrivilege: 2,
-      eWebAPIKeyRequirement: 1,
-    });
-  }
-  e.GetSteamDeckKeyboardSkin = g;
-  function _(e, t, n) {
-    return e.SendMsg(`Player.SetSteamDeckKeyboardSkin#1`, l(Fe, t, n), Ie, {
+  e.SetAnimatedAvatar = se;
+  function h(e, t, n) {
+    return e.SendMsg(`Player.SetSteamDeckKeyboardSkin#1`, l(Pe, t, n), Fe, {
       ePrivilege: 1,
       rgBrowserAPISites: [`store`],
     });
   }
-  e.SetSteamDeckKeyboardSkin = _;
+  e.SetSteamDeckKeyboardSkin = h;
+  function g(e, t, n) {
+    return e.SendMsg(`Player.GetProfileItemsOwned#1`, l(Ie, t, n), Le, {
+      bConstMethod: !0,
+      ePrivilege: 1,
+      rgBrowserAPISites: [`community`],
+    });
+  }
+  e.GetProfileItemsOwned = g;
+  function _(e, t, n) {
+    return e.SendMsg(`Player.GetProfileItemsEquipped#1`, l(Re, t, n), ze, {
+      bConstMethod: !0,
+      ePrivilege: 1,
+      eWebAPIKeyRequirement: 1,
+      rgBrowserAPISites: [`all`],
+    });
+  }
+  e.GetProfileItemsEquipped = _;
   function v(e, t, n) {
-    return e.SendMsg(`Player.GetProfileItemsOwned#1`, l(Le, t, n), Re, {
-      bConstMethod: !0,
+    return e.SendMsg(`Player.SetEquippedProfileItemFlags#1`, l(Be, t, n), Ve, {
       ePrivilege: 1,
       rgBrowserAPISites: [`community`],
     });
   }
-  e.GetProfileItemsOwned = v;
+  e.SetEquippedProfileItemFlags = v;
   function y(e, t, n) {
-    return e.SendMsg(`Player.GetProfileItemsEquipped#1`, l(ze, t, n), Be, {
+    return e.SendMsg(`Player.GetEmoticonList#1`, l(He, t, n), Ue, {
       bConstMethod: !0,
       ePrivilege: 1,
-      eWebAPIKeyRequirement: 1,
-      rgBrowserAPISites: [`all`],
     });
   }
-  e.GetProfileItemsEquipped = y;
+  e.GetEmoticonList = y;
   function b(e, t, n) {
-    return e.SendMsg(`Player.SetEquippedProfileItemFlags#1`, l(Ve, t, n), He, {
-      ePrivilege: 1,
-      rgBrowserAPISites: [`community`],
+    return e.SendMsg(`Player.GetCommunityBadgeProgress#1`, l(We, t, n), Ge, {
+      bConstMethod: !0,
+      ePrivilege: 2,
+      eWebAPIKeyRequirement: 2,
+      rgBrowserAPISites: [`all`],
     });
   }
-  e.SetEquippedProfileItemFlags = b;
+  e.GetCommunityBadgeProgress = b;
   function x(e, t, n) {
-    return e.SendMsg(`Player.GetEmoticonList#1`, l(Ue, t, n), We, {
-      bConstMethod: !0,
-      ePrivilege: 1,
-    });
-  }
-  e.GetEmoticonList = x;
-  function S(e, t, n) {
-    return e.SendMsg(`Player.GetCommunityBadgeProgress#1`, l(Ge, t, n), Ke, {
-      bConstMethod: !0,
-      ePrivilege: 2,
-      eWebAPIKeyRequirement: 2,
-      rgBrowserAPISites: [`all`],
-    });
-  }
-  e.GetCommunityBadgeProgress = S;
-  function C(e, t, n) {
-    return e.SendMsg(`Player.GetTopAchievementsForGames#1`, l(Qe, t, n), $e, {
+    return e.SendMsg(`Player.GetTopAchievementsForGames#1`, l(Ze, t, n), Qe, {
       bConstMethod: !0,
       ePrivilege: 2,
       eWebAPIKeyRequirement: 2,
       rgBrowserAPISites: [`community`],
     });
   }
-  e.GetTopAchievementsForGames = C;
-  function w(e, t, n) {
-    return e.SendMsg(`Player.GetAchievementsProgress#1`, l(nt, t, n), rt, {
+  e.GetTopAchievementsForGames = x;
+  function S(e, t, n) {
+    return e.SendMsg(`Player.GetAchievementsProgress#1`, l(tt, t, n), nt, {
       ePrivilege: 1,
       eWebAPIKeyRequirement: 2,
       rgBrowserAPISites: [`all`],
     });
   }
-  e.GetAchievementsProgress = w;
+  e.GetAchievementsProgress = S;
+  function C(e, t, n) {
+    return e.SendMsg(`Player.GetGameAchievements#1`, l(at, t, n), ot, {
+      bConstMethod: !0,
+      ePrivilege: 2,
+      eWebAPIKeyRequirement: 1,
+      rgBrowserAPISites: [`all`],
+    });
+  }
+  e.GetGameAchievements = C;
+  function T(e, t, n) {
+    return e.SendMsg(`Player.GetUserAchievements#1`, l(st, t, n), ct, {
+      bConstMethod: !0,
+      ePrivilege: 2,
+      eWebAPIKeyRequirement: 1,
+      rgBrowserAPISites: [`all`],
+    });
+  }
+  e.GetUserAchievements = T;
   function E(e, t, n) {
-    return e.SendMsg(`Player.GetGameAchievements#1`, l(ot, t, n), st, {
-      bConstMethod: !0,
-      ePrivilege: 2,
-      eWebAPIKeyRequirement: 1,
-      rgBrowserAPISites: [`all`],
-    });
-  }
-  e.GetGameAchievements = E;
-  function D(e, t, n) {
-    return e.SendMsg(`Player.GetUserAchievements#1`, l(ct, t, n), lt, {
-      bConstMethod: !0,
-      ePrivilege: 2,
-      eWebAPIKeyRequirement: 1,
-      rgBrowserAPISites: [`all`],
-    });
-  }
-  e.GetUserAchievements = D;
-  function O(e, t, n) {
     return e.SendMsg(
       `Player.GetGlobalAchievementPercentages#1`,
-      l(ut, t, n),
-      dt,
+      l(lt, t, n),
+      ut,
       {
         bConstMethod: !0,
         ePrivilege: 2,
@@ -9676,60 +9558,60 @@ var f = u(r(), 1),
       },
     );
   }
-  e.GetGlobalAchievementPercentages = O;
-  function k(e, t, n) {
+  e.GetGlobalAchievementPercentages = E;
+  function D(e, t, n) {
     return e.SendMsg(
       `Player.GetGamesWithAchievementProgress#1`,
-      l(it, t, n),
-      at,
+      l(rt, t, n),
+      it,
       { bConstMethod: !0, ePrivilege: 2, rgBrowserAPISites: [`community`] },
     );
   }
-  e.GetGamesWithAchievementProgress = k;
-  function A(e, t, n) {
-    return e.SendMsg(`Player.GetUserStats#1`, l(et, t, n), tt, {
+  e.GetGamesWithAchievementProgress = D;
+  function O(e, t, n) {
+    return e.SendMsg(`Player.GetUserStats#1`, l($e, t, n), et, {
       bConstMethod: !0,
       ePrivilege: 2,
     });
   }
-  e.GetUserStats = A;
-  function j(e, t, n) {
-    return e.SendMsg(`Player.GetFavoriteBadge#1`, l(pt, t, n), mt, {
+  e.GetUserStats = O;
+  function k(e, t, n) {
+    return e.SendMsg(`Player.GetFavoriteBadge#1`, l(ft, t, n), pt, {
       bConstMethod: !0,
       ePrivilege: 2,
       eWebAPIKeyRequirement: 1,
     });
   }
-  e.GetFavoriteBadge = j;
-  function M(e, t, n) {
-    return e.SendMsg(`Player.SetFavoriteBadge#1`, l(ht, t, n), gt, {
+  e.GetFavoriteBadge = k;
+  function A(e, t, n) {
+    return e.SendMsg(`Player.SetFavoriteBadge#1`, l(mt, t, n), ht, {
       ePrivilege: 1,
       rgBrowserAPISites: [`community`],
     });
   }
-  e.SetFavoriteBadge = M;
-  function N(e, t, n) {
-    return e.SendMsg(`Player.GetProfileCustomization#1`, l(_t, t, n), vt, {
+  e.SetFavoriteBadge = A;
+  function j(e, t, n) {
+    return e.SendMsg(`Player.GetProfileCustomization#1`, l(gt, t, n), _t, {
       bConstMethod: !0,
       ePrivilege: 2,
       eWebAPIKeyRequirement: 1,
     });
   }
-  e.GetProfileCustomization = N;
-  function P(e, t, n) {
+  e.GetProfileCustomization = j;
+  function M(e, t, n) {
     return e.SendMsg(
       `Player.GetPurchasedProfileCustomizations#1`,
-      l(yt, t, n),
-      bt,
+      l(vt, t, n),
+      yt,
       { bConstMethod: !0, ePrivilege: 2, eWebAPIKeyRequirement: 1 },
     );
   }
-  e.GetPurchasedProfileCustomizations = P;
-  function F(e, t, n) {
+  e.GetPurchasedProfileCustomizations = M;
+  function N(e, t, n) {
     return e.SendMsg(
       `Player.GetPurchasedAndUpgradedProfileCustomizations#1`,
-      l(xt, t, n),
-      St,
+      l(bt, t, n),
+      xt,
       {
         bConstMethod: !0,
         ePrivilege: 2,
@@ -9738,48 +9620,48 @@ var f = u(r(), 1),
       },
     );
   }
-  e.GetPurchasedAndUpgradedProfileCustomizations = F;
-  function ft(e, t, n) {
-    return e.SendMsg(`Player.GetProfileThemesAvailable#1`, l(Ct, t, n), wt, {
+  e.GetPurchasedAndUpgradedProfileCustomizations = N;
+  function P(e, t, n) {
+    return e.SendMsg(`Player.GetProfileThemesAvailable#1`, l(St, t, n), Ct, {
       bConstMethod: !0,
       ePrivilege: 1,
     });
   }
-  e.GetProfileThemesAvailable = ft;
-  function I(e, t, n) {
-    return e.SendMsg(`Player.SetProfileTheme#1`, l(Tt, t, n), Et, {
+  e.GetProfileThemesAvailable = P;
+  function F(e, t, n) {
+    return e.SendMsg(`Player.SetProfileTheme#1`, l(wt, t, n), Tt, {
       ePrivilege: 1,
       rgBrowserAPISites: [`community`],
     });
   }
-  e.SetProfileTheme = I;
-  function L(e, t, n) {
-    return e.SendMsg(`Player.SetProfilePreferences#1`, l(Dt, t, n), Ot, {
+  e.SetProfileTheme = F;
+  function dt(e, t, n) {
+    return e.SendMsg(`Player.SetProfilePreferences#1`, l(Et, t, n), Dt, {
       ePrivilege: 1,
     });
   }
-  e.SetProfilePreferences = L;
-  function R(e, t, n) {
-    return e.SendMsg(`Player.PostStatusToFriends#1`, l(T, t, n), qe, {
+  e.SetProfilePreferences = dt;
+  function I(e, t, n) {
+    return e.SendMsg(`Player.PostStatusToFriends#1`, l(w, t, n), Ke, {
       ePrivilege: 3,
       rgBrowserAPISites: [`all`],
     });
   }
-  e.PostStatusToFriends = R;
-  function z(e, t, n) {
-    return e.SendMsg(`Player.GetPostedStatus#1`, l(Je, t, n), Ye, {
+  e.PostStatusToFriends = I;
+  function L(e, t, n) {
+    return e.SendMsg(`Player.GetPostedStatus#1`, l(qe, t, n), Je, {
       bConstMethod: !0,
       ePrivilege: 1,
     });
   }
-  e.GetPostedStatus = z;
-  function B(e, t, n) {
-    return e.SendMsg(`Player.DeletePostedStatus#1`, l(Xe, t, n), Ze, {
+  e.GetPostedStatus = L;
+  function R(e, t, n) {
+    return e.SendMsg(`Player.DeletePostedStatus#1`, l(Ye, t, n), Xe, {
       ePrivilege: 1,
     });
   }
-  e.DeletePostedStatus = B;
-  function V(e, t, n) {
+  e.DeletePostedStatus = R;
+  function z(e, t, n) {
     return e.SendMsg(`Player.ClientGetLastPlayedTimes#1`, l(ne, t, n), re, {
       bConstMethod: !0,
       ePrivilege: 1,
@@ -9787,151 +9669,151 @@ var f = u(r(), 1),
       rgBrowserAPISites: [`store`],
     });
   }
-  e.ClientGetLastPlayedTimes = V;
+  e.ClientGetLastPlayedTimes = z;
+  function B(e, t, n) {
+    return e.SendMsg(`Player.GetTimeSSAAccepted#1`, l(At, t, n), jt, {
+      bConstMethod: !0,
+      ePrivilege: 1,
+    });
+  }
+  e.GetTimeSSAAccepted = B;
+  function V(e, t, n) {
+    return e.SendMsg(`Player.AcceptSSA#1`, l(Mt, t, n), Nt, { ePrivilege: 1 });
+  }
+  e.AcceptSSA = V;
   function H(e, t, n) {
-    return e.SendMsg(`Player.GetTimeSSAAccepted#1`, l(jt, t, n), Mt, {
+    return e.SendMsg(`Player.GetNicknameList#1`, l(K, t, n), Pt, {
       bConstMethod: !0,
       ePrivilege: 1,
+      rgBrowserAPISites: [`all`],
     });
   }
-  e.GetTimeSSAAccepted = H;
+  e.GetNicknameList = H;
   function U(e, t, n) {
-    return e.SendMsg(`Player.AcceptSSA#1`, l(Nt, t, n), Pt, { ePrivilege: 1 });
+    return e.SendMsg(`Player.GetPerFriendPreferences#1`, l(Ft, t, n), It, {
+      bConstMethod: !0,
+      ePrivilege: 1,
+    });
   }
-  e.AcceptSSA = U;
+  e.GetPerFriendPreferences = U;
   function W(e, t, n) {
-    return e.SendMsg(`Player.GetNicknameList#1`, l(q, t, n), Ft, {
-      bConstMethod: !0,
+    return e.SendMsg(`Player.SetPerFriendPreferences#1`, l(Lt, t, n), Rt, {
       ePrivilege: 1,
-      rgBrowserAPISites: [`all`],
     });
   }
-  e.GetNicknameList = W;
+  e.SetPerFriendPreferences = W;
   function G(e, t, n) {
-    return e.SendMsg(`Player.GetPerFriendPreferences#1`, l(It, t, n), Lt, {
-      bConstMethod: !0,
+    return e.SendMsg(`Player.AddFriend#1`, l(zt, t, n), Bt, { ePrivilege: 1 });
+  }
+  e.AddFriend = G;
+  function q(e, t, n) {
+    return e.SendMsg(`Player.RemoveFriend#1`, l(Vt, t, n), Ht, {
       ePrivilege: 1,
     });
   }
-  e.GetPerFriendPreferences = G;
-  function K(e, t, n) {
-    return e.SendMsg(`Player.SetPerFriendPreferences#1`, l(Rt, t, n), zt, {
-      ePrivilege: 1,
-    });
-  }
-  e.SetPerFriendPreferences = K;
+  e.RemoveFriend = q;
   function J(e, t, n) {
-    return e.SendMsg(`Player.AddFriend#1`, l(Bt, t, n), Vt, { ePrivilege: 1 });
+    return e.SendMsg(`Player.IgnoreFriend#1`, l(Ut, t, n), Wt, {
+      ePrivilege: 1,
+    });
   }
-  e.AddFriend = J;
+  e.IgnoreFriend = J;
   function Y(e, t, n) {
-    return e.SendMsg(`Player.RemoveFriend#1`, l(Ht, t, n), Ut, {
-      ePrivilege: 1,
-    });
-  }
-  e.RemoveFriend = Y;
-  function X(e, t, n) {
-    return e.SendMsg(`Player.IgnoreFriend#1`, l(Wt, t, n), Gt, {
-      ePrivilege: 1,
-    });
-  }
-  e.IgnoreFriend = X;
-  function Q(e, t, n) {
-    return e.SendMsg(`Player.GetCommunityPreferences#1`, l(Z, t, n), Kt, {
+    return e.SendMsg(`Player.GetCommunityPreferences#1`, l(X, t, n), Gt, {
       ePrivilege: 1,
       rgBrowserAPISites: [`all`],
     });
   }
-  e.GetCommunityPreferences = Q;
+  e.GetCommunityPreferences = Y;
+  function Z(e, t, n) {
+    return e.SendMsg(`Player.SetCommunityPreferences#1`, l(Kt, t, n), qt, {
+      ePrivilege: 1,
+    });
+  }
+  e.SetCommunityPreferences = Z;
   function $(e, t, n) {
-    return e.SendMsg(`Player.SetCommunityPreferences#1`, l(qt, t, n), Jt, {
-      ePrivilege: 1,
-    });
-  }
-  e.SetCommunityPreferences = $;
-  function cn(e, t, n) {
-    return e.SendMsg(`Player.GetTextFilterWords#1`, l(Yt, t, n), Xt, {
+    return e.SendMsg(`Player.GetTextFilterWords#1`, l(Q, t, n), Jt, {
       ePrivilege: 1,
       rgBrowserAPISites: [`all`],
     });
   }
-  e.GetTextFilterWords = cn;
-  function ln(e, t, n) {
-    return e.SendMsg(`Player.GetNewSteamAnnouncementState#1`, l(Zt, t, n), Qt, {
+  e.GetTextFilterWords = $;
+  function on(e, t, n) {
+    return e.SendMsg(`Player.GetNewSteamAnnouncementState#1`, l(Yt, t, n), Xt, {
       bConstMethod: !0,
       ePrivilege: 1,
     });
   }
-  e.GetNewSteamAnnouncementState = ln;
-  function un(e, t, n) {
+  e.GetNewSteamAnnouncementState = on;
+  function sn(e, t, n) {
     return e.SendMsg(
       `Player.UpdateSteamAnnouncementLastRead#1`,
-      l($t, t, n),
-      en,
+      l(Zt, t, n),
+      Qt,
       { ePrivilege: 1 },
     );
   }
-  e.UpdateSteamAnnouncementLastRead = un;
+  e.UpdateSteamAnnouncementLastRead = sn;
+  function cn(e, t, n) {
+    return e.SendMsg(`Player.GetPrivacySettings#1`, l($t, t, n), en, {
+      ePrivilege: 1,
+    });
+  }
+  e.GetPrivacySettings = cn;
+  function ln(e, t, n) {
+    return e.SendMsg(`Player.GetDurationControl#1`, l(tn, t, n), nn, {
+      ePrivilege: 1,
+    });
+  }
+  e.GetDurationControl = ln;
+  function un(e, t, n) {
+    return e.SendMsg(`Player.RecordDisconnectedPlaytime#1`, l(me, t, n), he, {
+      ePrivilege: 1,
+    });
+  }
+  e.RecordDisconnectedPlaytime = un;
   function dn(e, t, n) {
-    return e.SendMsg(`Player.GetPrivacySettings#1`, l(tn, t, n), nn, {
-      ePrivilege: 1,
-    });
-  }
-  e.GetPrivacySettings = dn;
-  function fn(e, t, n) {
-    return e.SendMsg(`Player.GetDurationControl#1`, l(rn, t, n), an, {
-      ePrivilege: 1,
-    });
-  }
-  e.GetDurationControl = fn;
-  function pn(e, t, n) {
-    return e.SendMsg(`Player.RecordDisconnectedPlaytime#1`, l(pe, t, n), me, {
-      ePrivilege: 1,
-    });
-  }
-  e.RecordDisconnectedPlaytime = pn;
-  function mn(e, t, n) {
-    return e.SendMsg(`Player.GetMiniprofileData#1`, l(on, t, n), sn, {
+    return e.SendMsg(`Player.GetMiniprofileData#1`, l(rn, t, n), an, {
       bConstMethod: !0,
       ePrivilege: 2,
       eWebAPIKeyRequirement: 1,
     });
   }
-  e.GetMiniprofileData = mn;
-})((bn ||= {}));
-var xn;
+  e.GetMiniprofileData = dn;
+})((vn ||= {}));
+var yn;
 (function (e) {
   ((e.NotifyLastPlayedTimesHandler = {
     name: `PlayerClient.NotifyLastPlayedTimes#1`,
-    request: fn,
+    request: un,
   }),
     (e.NotifyFriendNicknameChangedHandler = {
       name: `PlayerClient.NotifyFriendNicknameChanged#1`,
-      request: pn,
+      request: dn,
     }),
     (e.NotifyFriendEquippedProfileItemsChangedHandler = {
       name: `PlayerClient.NotifyFriendEquippedProfileItemsChanged#1`,
-      request: mn,
+      request: fn,
     }),
     (e.NotifyNewSteamAnnouncementStateHandler = {
       name: `PlayerClient.NotifyNewSteamAnnouncementState#1`,
-      request: hn,
+      request: pn,
     }),
     (e.NotifyCommunityPreferencesChangedHandler = {
       name: `PlayerClient.NotifyCommunityPreferencesChanged#1`,
-      request: gn,
+      request: mn,
     }),
     (e.NotifyTextFilterWordsChangedHandler = {
       name: `PlayerClient.NotifyTextFilterWordsChanged#1`,
-      request: _n,
+      request: hn,
     }),
     (e.NotifyPerFriendPreferencesChangedHandler = {
       name: `PlayerClient.NotifyPerFriendPreferencesChanged#1`,
-      request: vn,
+      request: gn,
     }),
     (e.NotifyPrivacyPrivacySettingsChangedHandler = {
       name: `PlayerClient.NotifyPrivacyPrivacySettingsChanged#1`,
-      request: yn,
+      request: _n,
     }));
-})((xn ||= {}));
-export { T as a, bn as c, Yt as i, Z as n, Q as o, q as r, xn as s, X as t };
+})((yn ||= {}));
+export { w as a, vn as c, Q as i, X as n, Z as o, K as r, yn as s, Y as t };

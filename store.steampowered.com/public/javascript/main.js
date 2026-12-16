@@ -1558,6 +1558,12 @@ function AddToAccountCart( subid )
 	}
 }
 
+function GetNavDataAppIDFromCartForm( $Form )
+{
+	var unAppID = $Form.length ? parseInt( $Form.find( 'input[name=navdata_appid]' ).val() ) : 0;
+	return unAppID ? unAppID : undefined;
+}
+
 // Function to add a package to a cart, assumes form setup on the page
 function addToCart( subid, dedupe )
 {
@@ -1596,7 +1602,7 @@ function addToCart( subid, dedupe )
 				if ( typeof GStoreItemData !== 'undefined' )
 					navdata = $Form.find('input[name=originating_snr]').length > 0 ? GStoreItemData.GetPreviousPageNavParamObj() : GStoreItemData.GetCurrentPageNavParamObj();
 
-				window.AddItemToCart( actualSubID, undefined /* bundleid */, navdata );
+				window.AddItemToCart( actualSubID, undefined /* bundleid */, navdata, undefined /* bIsGift */, GetNavDataAppIDFromCartForm( $Form ) );
 				return;
 			}
 		}
@@ -1803,7 +1809,7 @@ function addBundleToCart( bundleid, dedupe, bIsGift )
 				if ( typeof GStoreItemData !== 'undefined' )
 					navdata = $Form.find('input[name=originating_snr]').length > 0 ? GStoreItemData.GetPreviousPageNavParamObj() : GStoreItemData.GetCurrentPageNavParamObj();
 
-				window.AddItemToCart( null, bundleid, navdata, bIsGift );
+				window.AddItemToCart( null, bundleid, navdata, bIsGift, GetNavDataAppIDFromCartForm( $Form ) );
 				return;
 			}
 		}

@@ -9,45 +9,51 @@ const __vite__mapDeps = (
       "./chunk~de7f2df91c.js",
       "./chunk~25a6634263.js",
       "./chunk~1fa4b8f2ff.js",
+      "./chunk~c0bc1e08f9.js",
+      "./chunk~31ad425656.js",
+      "./chunk~bd90a5fce7.js",
       "./chunk~44f252525d.js",
       "../../../css/applications/appmgmt/chunk~1fc66b8190.css",
       "./chunk~6b8ddcaac8.js",
       "./chunk~68b7e78d68.js",
       "./chunk~8fb30ea08b.js",
       "./chunk~ede3e357a2.js",
-      "./chunk~b4171a8747.js",
-      "./chunk~ca0c999570.js",
       "./chunk~0a99e05c44.js",
       "./chunk~f8b6a4beb3.js",
       "./chunk~4406a7b793.js",
-      "./chunk~9a06851bec.js",
-      "./chunk~9aa05d2c7d.js",
-      "./chunk~bf46c905a4.js",
+      "./chunk~f23141dfba.js",
       "./chunk~6257ebd2d4.js",
+      "./chunk~bf46c905a4.js",
       "./chunk~428594b857.js",
       "./chunk~d9c3dab17a.js",
       "./chunk~a825a84845.js",
+      "./chunk~934e5cbcc5.js",
+      "./chunk~b4171a8747.js",
+      "./chunk~ca0c999570.js",
+      "./chunk~9aa05d2c7d.js",
+      "./chunk~f4e4ed5c17.js",
+      "./chunk~c55709d290.js",
+      "./chunk~e867464c75.js",
+      "./chunk~a6b9ae1345.js",
+      "./chunk~521597d5f9.js",
+      "../../../css/applications/appmgmt/chunk~045178cb69.css",
       "./chunk~b390ee0f78.js",
       "./chunk~90b9831ad2.js",
       "./chunk~e29b7ee76a.js",
+      "./chunk~9a06851bec.js",
       "./chunk~8681f5c764.js",
       "./chunk~2201b8cb3d.js",
-      "./chunk~f4e4ed5c17.js",
-      "./chunk~c55709d290.js",
       "./chunk~af36c62e9f.js",
       "./chunk~b00bc5ccc1.js",
       "./chunk~29743c399d.js",
       "./chunk~eefd71512b.js",
       "../../../css/applications/appmgmt/chunk~73d2876771.css",
-      "./chunk~e867464c75.js",
       "../../../css/applications/appmgmt/chunk~8a883cca81.css",
       "./chunk~92931c6310.js",
       "./chunk~38a44beba7.js",
       "./chunk~8ceeb46076.js",
-      "./chunk~a6b9ae1345.js",
       "./chunk~7b4b9eb713.js",
       "./chunk~f3a565e188.js",
-      "./chunk~521597d5f9.js",
       "./chunk~2f8c67b4de.js",
       "../../../css/applications/appmgmt/chunk~bc10934db3.css",
       "./chunk~0278ae6236.js",
@@ -56,6 +62,7 @@ const __vite__mapDeps = (
       "../../../css/applications/appmgmt/chunk~7e3e341a02.css",
       "./chunk~43407e91ef.js",
       "./chunk~9d71b14b50.js",
+      "./chunk~03152989b9.js",
       "./chunk~710e3cfd2f.js",
       "./chunk~967b42dac9.js",
       "../../../css/applications/appmgmt/chunk~84f339f8d2.css",
@@ -64,7 +71,6 @@ const __vite__mapDeps = (
       "./chunk~cbbb6ae37c.js",
       "../../../css/applications/appmgmt/chunk~9f001c4d7c.css",
       "../../../css/applications/appmgmt/chunk~6e16192cd9.css",
-      "./chunk~e7f5a67b58.js",
       "./chunk~05a38bc848.js",
       "./chunk~af1574091f.js",
       "../../../css/applications/appmgmt/chunk~bc29451df5.css",
@@ -74,6 +80,10 @@ const __vite__mapDeps = (
       "./chunk~70c16cc80c.js",
       "../../../css/applications/appmgmt/chunk~d22a22fa8b.css",
       "./chunk~f0141d9521.js",
+      "./chunk~ceada343dc.js",
+      "./chunk~e7f5a67b58.js",
+      "./chunk~618fb52a90.js",
+      "../../../css/applications/appmgmt/chunk~51eda6e553.css",
       "./chunk~93fc7377c2.js",
       "./chunk~9658266888.js",
       "../../../css/applications/appmgmt/chunk~a22934a9e6.css",
@@ -107,14 +117,14 @@ const __vite__mapDeps = (
       "../../../css/applications/appmgmt/chunk~6bd2e40da3.css",
       "./chunk~2e8feda0b1.js",
       "./chunk~baca8b8889.js",
-      "./chunk~971d501580.js",
+      "./chunk~95681666c7.js",
       "./chunk~f7fdc3d084.js",
       "./chunk~4cdb5412a1.js",
       "./chunk~5f339e9a5f.js",
       "../../../css/applications/appmgmt/chunk~14131c2b6b.css",
       "./chunk~a292304e38.js",
       "../../../css/applications/appmgmt/chunk~909c5188bd.css",
-      "../../../css/applications/appmgmt/chunk~2deb5b0668.css",
+      "../../../css/applications/appmgmt/chunk~4db1fc3e91.css",
       "./chunk~b066ecd357.js",
       "../../../css/applications/appmgmt/chunk~76e31ebf24.css",
       "../../../css/applications/appmgmt/chunk~21fdd7c699.css",
@@ -151,101 +161,105 @@ import {
   z as x,
 } from "./chunk~de7f2df91c.js";
 import {
-  I as S,
-  It as C,
-  K as w,
-  Vt as ee,
-  Z as T,
-  ct as te,
-  dt as ne,
-  ht as re,
-  r as ie,
-  s as ae,
-  t as E,
+  O as S,
+  Ot as C,
+  Pt as w,
+  R as T,
+  U as E,
+  et as ee,
+  rt as te,
+  st as ne,
+  t as D,
 } from "./chunk~25a6634263.js";
-import { a as oe } from "./chunk~68b7e78d68.js";
+import { a as re } from "./chunk~68b7e78d68.js";
 import {
-  $i as se,
-  Bi as D,
-  Bt as ce,
-  Ci as le,
-  Ei as ue,
-  Ft as de,
-  Gn as fe,
+  $r as ie,
+  Bt as ae,
+  Fn as oe,
+  Ft as se,
+  Gr as ce,
   Gt as O,
-  Ha as k,
-  In as A,
-  Kt as pe,
-  Nr as me,
-  Rn as j,
-  Si as he,
-  Ti as ge,
-  Tn as _e,
-  Ua as M,
-  Vt as ve,
-  Xa as ye,
-  _a as be,
-  _i as xe,
+  Jr as le,
+  Kr as ue,
+  Kt as de,
+  Qr as fe,
+  Ri as pe,
+  Ti as me,
+  Tn as he,
+  Ur as ge,
+  Vt as _e,
+  Wr as ve,
+  Xr as ye,
+  Yr as be,
+  Zr as xe,
   _n as Se,
   ai as Ce,
-  bi as we,
-  ci as Te,
-  da as N,
-  di as Ee,
-  ei as De,
-  fi as Oe,
-  ga as ke,
-  gi as Ae,
-  h as P,
-  hi as je,
-  hr as Me,
-  ii as Ne,
-  l as Pe,
-  li as Fe,
-  mi as Ie,
-  oi as Le,
-  on as Re,
-  pi as ze,
-  r as Be,
-  si as Ve,
-  u as He,
-  ui as Ue,
-  vi as We,
-  wi as Ge,
-  wn as Ke,
-  xi as qe,
-  yi as Je,
+  ci as we,
+  di as Te,
+  ei as Ee,
+  er as De,
+  h as k,
+  ii as Oe,
+  l as ke,
+  li as Ae,
+  ni as je,
+  oi as Me,
+  on as Ne,
+  qr as Pe,
+  r as Fe,
+  ri as Ie,
+  si as Le,
+  ti as Re,
+  u as ze,
+  ui as Be,
+  vr as Ve,
+  wn as He,
+  zr as Ue,
 } from "./chunk~1fa4b8f2ff.js";
 import {
-  _ as F,
-  i as Ye,
-  p as Xe,
-  s as Ze,
-  v as Qe,
+  _ as A,
+  i as We,
+  p as Ge,
+  s as Ke,
+  v as qe,
 } from "./chunk~0a99e05c44.js";
 import {
-  Dt as $e,
-  F as et,
-  J as tt,
-  K as nt,
-  N as rt,
-  Nt as it,
-  Ot as at,
-  Y as ot,
-  c as st,
-  l as ct,
-  q as lt,
-  rr as ut,
-  rt as dt,
-  s as ft,
+  K as Je,
+  N as Ye,
+  Q as Xe,
+  c as Ze,
+  l as Qe,
+  q as $e,
+  s as et,
 } from "./chunk~6b8ddcaac8.js";
-import { C as I, w as L } from "./chunk~44f252525d.js";
-import { n as pt, r as mt } from "./chunk~f8b6a4beb3.js";
-import { i as ht } from "./chunk~8fb30ea08b.js";
-import { t as R } from "./chunk~ede3e357a2.js";
-import { t as gt } from "./chunk~6257ebd2d4.js";
-import { q as _t } from "./chunk~a825a84845.js";
+import { t as j } from "./chunk~c0bc1e08f9.js";
+import { n as tt, r as nt } from "./chunk~f8b6a4beb3.js";
+import { i as rt } from "./chunk~8fb30ea08b.js";
+import { t as M } from "./chunk~ede3e357a2.js";
+import { t as it } from "./chunk~6257ebd2d4.js";
+import {
+  C as N,
+  O as at,
+  et as P,
+  k as ot,
+  l as F,
+  lt as st,
+  s as I,
+  tt as L,
+} from "./chunk~31ad425656.js";
+import { q as ct } from "./chunk~a825a84845.js";
+import {
+  C as lt,
+  U as ut,
+  h as dt,
+  m as ft,
+  p as pt,
+  t as mt,
+  u as ht,
+} from "./chunk~934e5cbcc5.js";
+import { i as gt, t as _t } from "./chunk~bd90a5fce7.js";
 import { n as vt, r as yt } from "./chunk~43407e91ef.js";
+import { C as R } from "./chunk~44f252525d.js";
 import { t as bt } from "./chunk~fc8a9e4879.js";
 import { n as xt } from "./chunk~9d71b14b50.js";
 import { n as St, r as z } from "./chunk~8681f5c764.js";
@@ -273,24 +287,24 @@ import {
   x as Vt,
 } from "./chunk~fd80c4b5eb.js";
 import {
-  d as Ht,
-  f as Ut,
-  g as Wt,
-  l as Gt,
-  p as Kt,
-  s as qt,
-  t as Jt,
-  u as Yt,
-} from "./chunk~3f2c78281d.js";
-import {
-  _ as Xt,
-  g as Zt,
-  n as Qt,
-  t as $t,
-  u as en,
-  x as tn,
+  _ as Ht,
+  g as Ut,
+  n as Wt,
+  t as Gt,
+  u as Kt,
+  x as qt,
 } from "./chunk~2f8c67b4de.js";
-import { a as nn, n as rn } from "./chunk~0111fcd096.js";
+import { a as Jt, n as Yt } from "./chunk~0111fcd096.js";
+import {
+  c as Xt,
+  i as Zt,
+  l as Qt,
+  o as $t,
+  p as en,
+  s as tn,
+  t as nn,
+  u as rn,
+} from "./chunk~3f2c78281d.js";
 import { t as an } from "./chunk~4d16ce5d1a.js";
 import { t as on } from "./chunk~3ee5188744.js";
 import { n as sn } from "./chunk~5c6be4668b.js";
@@ -320,9 +334,9 @@ function kn(e, t) {
   return [`GetClanAnnouncementVoteForUser`, t, e];
 }
 function An(e, t, n, r) {
-  let i = ht(),
+  let i = rt(),
     a = kn(e, g.accountid),
-    { data: o } = R({
+    { data: o } = M({
       queryKey: a,
       queryFn: async () => await n.GetMyEventVote(e),
       initialData: r?.initialVote,
@@ -330,7 +344,7 @@ function An(e, t, n, r) {
       staleTime: 1 / 0,
       gcTime: 1 / 0,
     }),
-    { mutate: s } = gt({
+    { mutate: s } = it({
       mutationFn: async (r) => {
         let i = await n.RateEvent(e, t, r);
         if (i != 1) throw Error(`RateClanAnnouncement failed with ${i}`);
@@ -371,7 +385,7 @@ var Fn = { GetMyEventVote: Nn, RateEvent: Pn },
   V = d(n(), 1),
   H = y(),
   In = V.lazy(() =>
-    ye(
+    st(
       () =>
         import(`./chunk~1be18041c2.js`).then((e) => ({
           default: e.ShareEventDialogBody,
@@ -381,7 +395,8 @@ var Fn = { GetMyEventVote: Nn, RateEvent: Pn },
         20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37,
         38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55,
         56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73,
-        74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89,
+        74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91,
+        92, 93, 94, 95, 96, 97, 98, 99,
       ]),
       import.meta.url,
     ),
@@ -399,15 +414,15 @@ function Ln(e) {
 function Rn(e) {
   let { eventModel: t, emoticonStore: n } = e,
     [r, i, a] = S(),
-    o = Wt(t);
+    o = en(t);
   return (0, H.jsxs)(H.Fragment, {
     children: [
-      (0, H.jsxs)(M, {
+      (0, H.jsxs)(L, {
         focusable: !0,
-        className: p($t, Xt, pn),
+        className: p(Gt, Ht, pn),
         onActivate: i,
         children: [
-          (0, H.jsx)(Ne, { className: gn }),
+          (0, H.jsx)(ge, { className: gn }),
           (0, H.jsx)(`span`, { className: vn, children: N(`#Button_Share`) }),
         ],
       }),
@@ -436,7 +451,7 @@ function Gn(e) {
 }
 function Kn(e) {
   let { appid: t } = e,
-    { data: n } = Qe({ appid: t });
+    { data: n } = qe({ appid: t });
   return !n || n.length == 0
     ? null
     : (0, H.jsx)(qn, {
@@ -450,7 +465,7 @@ function qn(e) {
   return (0, H.jsxs)(H.Fragment, {
     children: [
       (0, H.jsx)(`div`, {
-        className: p(en, `EventEditorTextTitle`),
+        className: p(Kt, `EventEditorTextTitle`),
         children: t,
       }),
       (0, H.jsx)(Yn, { id: n, rgSocialMedia: r }),
@@ -484,7 +499,7 @@ function Xn(e) {
   let { social: t } = e;
   return t.url
     ? (0, H.jsx)(`a`, {
-        href: A(t.url, !0),
+        href: I(t.url, !0),
         target: c.IN_CLIENT ? void 0 : `_blank`,
         rel: `noopener noreferrer`,
         children: (0, H.jsx)(Se, {
@@ -512,30 +527,30 @@ function Qn(e) {
   return (0, H.jsx)(er, { linkType: t.link_type || 0, className: Hn });
 }
 var $n = {
-  1: ue,
-  2: Fe,
-  3: he,
-  4: qe,
-  5: Ve,
-  6: ze,
-  18: ze,
-  23: ze,
-  7: le,
-  8: Ce,
-  9: ge,
-  10: je,
-  11: Ue,
-  12: we,
-  13: We,
-  14: Je,
-  15: Ae,
-  16: Ee,
-  17: Ge,
-  19: Te,
-  20: Le,
-  21: Oe,
-  22: xe,
-  24: Ie,
+  1: Te,
+  2: le,
+  3: Le,
+  4: Me,
+  5: ue,
+  6: fe,
+  18: fe,
+  23: fe,
+  7: we,
+  8: ve,
+  9: Be,
+  10: Ee,
+  11: be,
+  12: Ce,
+  13: Ie,
+  14: Oe,
+  15: Re,
+  16: ye,
+  17: Ae,
+  19: Pe,
+  20: ce,
+  21: xe,
+  22: je,
+  24: ie,
 };
 function er(e) {
   let { linkType: t, ...n } = e,
@@ -554,7 +569,7 @@ var tr = class e extends bt {
           t,
         i = await zn.default.post(r, n);
       if (i.data.success != 1) throw i.data;
-      return (this.RemoveGIDFromList(e, tt + t), i.data);
+      return (this.RemoveGIDFromList(e, ft + t), i.data);
     }
     static sm_Instance;
     static sm_SummaryInstance;
@@ -576,7 +591,7 @@ var tr = class e extends bt {
   rr = `YHODzfld870-`;
 function ir(e) {
   let { id: t, event: n, className: r, dateRangeLayout: i = `horizontal` } = e,
-    [a, o, s] = L(() => [
+    [a, o, s] = j(() => [
       n.GetStartTimeAndDateUnixSeconds(),
       n.GetEndTimeAndDateUnixSeconds(),
       n.type,
@@ -590,7 +605,7 @@ function ir(e) {
       children: (0, H.jsx)(Ft, {
         startDateAndTime: a,
         endDateAndTime: o,
-        bHideEndTime: !ot(s),
+        bHideEndTime: !dt(s),
         stylesmodule: c,
       }),
     })
@@ -614,8 +629,8 @@ function ar(e, t) {
   };
 }
 function or() {
-  let { useActiveCMInterface: e } = mt(),
-    t = pt(),
+  let { useActiveCMInterface: e } = nt(),
+    t = tt(),
     n = !!e;
   return V.useMemo(
     () =>
@@ -678,7 +693,7 @@ function ur(e) {
     repost: c,
     share: l,
   } = e;
-  return (0, H.jsxs)(M, {
+  return (0, H.jsxs)(L, {
     className: yn,
     "flow-children": `row`,
     focusable: !1,
@@ -691,26 +706,26 @@ function ur(e) {
             children: [
               (0, H.jsxs)(`div`, {
                 className: dn,
-                children: [(0, H.jsx)(D, { className: ln }), xt(t)],
+                children: [(0, H.jsx)(me, { className: ln }), xt(t)],
               }),
-              (0, H.jsxs)(M, {
+              (0, H.jsxs)(L, {
                 focusable: !0,
-                className: p($t, Xt, pn, r == `up` ? mn : ``),
+                className: p(Gt, Ht, pn, r == `up` ? mn : ``),
                 onActivate: () => i(`up`),
                 children: [
-                  (0, H.jsx)(D, { className: r == `up` ? un : fn }),
+                  (0, H.jsx)(me, { className: r == `up` ? un : fn }),
                   (0, H.jsx)(`span`, {
                     className: vn,
                     children: N(`#Button_RateUp`),
                   }),
                 ],
               }),
-              (0, H.jsx)(M, {
+              (0, H.jsx)(L, {
                 focusable: !0,
-                className: p($t, Xt, pn, r == `down` ? mn : ``),
+                className: p(Gt, Ht, pn, r == `down` ? mn : ``),
                 onActivate: () => i(`down`),
                 "aria-label": N(`#Button_RateDown`),
-                children: (0, H.jsx)(D, { className: r == `down` ? xn : cn }),
+                children: (0, H.jsx)(me, { className: r == `down` ? xn : cn }),
               }),
             ],
           }),
@@ -734,15 +749,15 @@ function dr(e) {
     children: [
       (0, H.jsxs)(`div`, {
         className: bn,
-        children: [(0, H.jsx)(Me, {}), xt(t)],
+        children: [(0, H.jsx)(De, {}), xt(t)],
       }),
       n &&
-        (0, H.jsx)(ae, {
-          href: j(n),
+        (0, H.jsx)(gt, {
+          href: F(n),
           children: (0, H.jsxs)(`div`, {
             className: p(`yYL-OrX9PtQ-`, `DPUYf3XM-3s-`, `yGT3R-m6gZk-`),
             children: [
-              (0, H.jsx)(Me, {}),
+              (0, H.jsx)(De, {}),
               (0, H.jsx)(`span`, {
                 className: `x25qTcshK-4-`,
                 children: N(`#Button_Discuss`),
@@ -751,12 +766,12 @@ function dr(e) {
           }),
         }),
       !n &&
-        (0, H.jsxs)(M, {
+        (0, H.jsxs)(L, {
           focusable: !0,
           onActivate: r,
           className: p(`yYL-OrX9PtQ-`, `DPUYf3XM-3s-`, `yGT3R-m6gZk-`),
           children: [
-            (0, H.jsx)(Me, {}),
+            (0, H.jsx)(De, {}),
             (0, H.jsx)(`span`, {
               className: `x25qTcshK-4-`,
               children: N(`#Button_Discuss`),
@@ -768,17 +783,17 @@ function dr(e) {
 }
 function fr() {
   return f.logged_in
-    ? !f.is_limited || (P((0, H.jsx)(ct, {}), window), !1)
+    ? !f.is_limited || (k((0, H.jsx)(Qe, {}), window), !1)
     : (_.IN_CLIENT
         ? console.log(
             `EventDiscussionWidget: In Client: Cannot use login widget. We expect to be already logged in.`,
           )
-        : P(
-            (0, H.jsx)(Pe, {
+        : k(
+            (0, H.jsx)(ke, {
               strTitle: N(`#EventDisplay_Share_NotLoggedIn`),
               strDescription: N(`#EventDisplay_Share_NotLoggedIn_Description`),
               strOKButtonText: N(`#MobileLogin_SignIn`),
-              onOK: () => at(),
+              onOK: () => $e(),
             }),
             window,
           ),
@@ -793,18 +808,18 @@ function pr(e) {
     },
     [, c] = En(t.clanSteamID.GetAccountID()),
     l = (e) => {
-      let t = te(e);
+      let t = ee(e);
       t &&
-        P(
-          (0, H.jsx)(He, {
+        k(
+          (0, H.jsx)(ze, {
             strDescription: N(`#EventDisplay_Share_CommentMigrationInProcess`),
           }),
           t,
         );
     },
-    [u, d, f, p] = L(() => [
+    [u, d, f, p] = j(() => [
       b(t.nVotesUp - t.nVotesDown, 0, 2 ** 53 - 1),
-      A(t.GetDiscussionURL(c?.vanity_url)),
+      I(t.GetDiscussionURL(c?.vanity_url)),
       t.BIsUnlistedEvent(),
       t.nCommentCount,
     ]),
@@ -857,7 +872,7 @@ Cr[2026] = {
 function wr(e) {
   return Cr[e];
 }
-var W = d(nn(), 1);
+var W = d(Jt(), 1);
 ((0, W.default)(`2026-11-23T09:30:00-08:00`).unix(),
   (0, W.default)(`2026-11-30T10:00:00-08:00`).unix());
 function Tr() {
@@ -926,14 +941,14 @@ function Fr(e) {
   return [`StoreSales.GetUserVotes`, e, G];
 }
 function Ir(e, t) {
-  let n = ht(),
+  let n = rt(),
     r = Pr(g.accountid),
-    { data: i, isPending: a } = R({
+    { data: i, isPending: a } = M({
       queryKey: r,
       queryFn: async () => await t.GetMySteamAwardNominations(),
       enabled: !!g.accountid,
     }),
-    { mutate: o } = gt({
+    { mutate: o } = it({
       mutationFn: async (n) => {
         let r = await t.NominateForSteamAward(n, e);
         if (r != 1)
@@ -955,14 +970,14 @@ function Ir(e, t) {
   };
 }
 function Lr(e, t) {
-  let n = ht(),
+  let n = rt(),
     r = Fr(g.accountid),
-    { data: i, isPending: a } = R({
+    { data: i, isPending: a } = M({
       queryKey: r,
       queryFn: async () => await t.GetMySteamAwardVotes(),
       enabled: !!g.accountid,
     }),
-    { mutate: o } = gt({
+    { mutate: o } = it({
       mutationFn: async (n) => {
         let r = await t.SetSteamAwardVote(n, e);
         if (r != 1) throw Error(`StoreSales.SetVote failed with ${r}`);
@@ -1028,7 +1043,7 @@ function ci(e) {
     };
   return (0, H.jsxs)(`div`, {
     style: c,
-    className: p(Rr, tn),
+    className: p(Rr, qt),
     children: [
       (0, H.jsxs)(`div`, {
         className: zr,
@@ -1063,11 +1078,11 @@ function li() {
     className: Rr,
     size: `medium`,
     position: `center`,
-    string: k.Localize(`#Loading`),
+    string: P.Localize(`#Loading`),
   });
 }
 function ui(e) {
-  let { elDialogElement: t, fnShowLogonDialog: n } = et(),
+  let { elDialogElement: t, fnShowLogonDialog: n } = Ye(),
     [r, i, a] = S();
   return {
     elDialogElement: (0, H.jsxs)(H.Fragment, {
@@ -1085,13 +1100,13 @@ function ui(e) {
 }
 function di(e) {
   let { bVote: t, closeModal: n } = e;
-  return (0, H.jsx)(Pe, {
-    strTitle: k.Localize(`#Informational_Message`),
+  return (0, H.jsx)(ke, {
+    strTitle: P.Localize(`#Informational_Message`),
     onCancel: n,
     onOK: n,
     bAlertDialog: !0,
     children: (0, H.jsx)(`div`, {
-      children: k.LocalizeReact(
+      children: P.LocalizeReact(
         t
           ? `#SteamAward_Vote_LimitedAccount`
           : `#SteamAward_Nominate_LimitedAccount`,
@@ -1099,7 +1114,7 @@ function di(e) {
           href: `${c.HELP_BASE_URL}wizard/HelpWithLimitedAccount`,
           target: c.IN_CLIENT ? void 0 : `_blank`,
           rel: `noreferrer`,
-          children: k.Localize(`#User_LimitedAccount_UrlInfo`),
+          children: P.Localize(`#User_LimitedAccount_UrlInfo`),
         }),
       ),
     }),
@@ -1113,15 +1128,15 @@ function fi(e) {
       fnOnConfirm: i,
       closeModal: a,
     } = e,
-    { data: o } = F({ appid: n }),
-    { data: s } = F({ appid: r }),
-    { data: c } = Xe({ appid: n }),
-    { data: l } = Xe({ appid: r }),
+    { data: o } = A({ appid: n }),
+    { data: s } = A({ appid: r }),
+    { data: c } = Ge({ appid: n }),
+    { data: l } = Ge({ appid: r }),
     u = c ? ut(c, `small_capsule`) : void 0,
     d = l ? ut(l, `small_capsule`) : void 0;
-  return (0, H.jsx)(Pe, {
+  return (0, H.jsx)(ke, {
     modalClassName: ni,
-    strTitle: k.Localize(
+    strTitle: P.Localize(
       t == `Vote`
         ? `#SteamAward_VoteConflictWarning_Title`
         : `#SteamAward_NominationConflictWarning_Title`,
@@ -1132,7 +1147,7 @@ function fi(e) {
     children: (0, H.jsxs)(`div`, {
       className: ri,
       children: [
-        k.LocalizeReact(
+        P.LocalizeReact(
           t == `Vote`
             ? `#SteamAward_VoteConflictWarning_Explanation`
             : `#SteamAward_NominationConflictWarning_Explanation`,
@@ -1151,7 +1166,7 @@ function fi(e) {
           : (0, H.jsx)(B, {
               size: `small`,
               position: `center`,
-              string: k.Localize(`#Loading`),
+              string: P.Localize(`#Loading`),
             }),
       ],
     }),
@@ -1160,7 +1175,7 @@ function fi(e) {
 function pi(e) {
   let { unAppID: t, widget: n, actions: r, bNominationsOpen: i } = e,
     a = n.rgCategories[0],
-    { data: o } = F({ appid: t }),
+    { data: o } = A({ appid: t }),
     { unNominatedAppID: s, bAnswered: c, Nominate: l } = Ir(a.eCategoryID, r),
     { elDialogElement: u, BCanTakeAction: d } = ui(!1),
     {
@@ -1174,50 +1189,50 @@ function pi(e) {
     x = h?.[a.internal_name] ?? g;
   if (!n.bNominationsLive) return null;
   if (!c) return (0, H.jsx)(li, {});
-  let C = A(Dr(`nominations/`)),
+  let C = I(Dr(`nominations/`)),
     w = s == t,
-    ee = n.rgCategories.length == 1,
-    T = i && !a.bLaborOfLove;
+    T = n.rgCategories.length == 1,
+    E = i && !a.bLaborOfLove;
   return (0, H.jsxs)(ci, {
-    strMainTitle: k.Localize(`#SteamAwards_EventMainTitle`),
+    strMainTitle: P.Localize(`#SteamAwards_EventMainTitle`),
     subtitle: (0, H.jsxs)(`div`, {
       className: Ur,
       children: [
         i
-          ? k.Localize(`#SteamAwards_EventCallToAction`)
-          : k.Localize(`#SteamAwards_EventVotingDateTeaser`, Tr()),
+          ? P.Localize(`#SteamAwards_EventCallToAction`)
+          : P.Localize(`#SteamAwards_EventVotingDateTeaser`, Tr()),
         i &&
           (0, H.jsxs)(`a`, {
             href: C,
             className: `OztIiH5vYRE-`,
             children: [
               `(`,
-              k.Localize(`#EventDisplay_CallToAction_LearnMore`),
+              P.Localize(`#EventDisplay_CallToAction_LearnMore`),
               `)`,
             ],
           }),
       ],
     }),
     headerText: i
-      ? ee
-        ? k.Localize(`#SteamAwards_EventNominateGamePrompt_Long`, o?.name ?? ``)
+      ? T
+        ? P.Localize(`#SteamAwards_EventNominateGamePrompt_Long`, o?.name ?? ``)
         : (0, H.jsx)(`a`, {
             className: Gr,
             href: C,
-            children: k.Localize(
+            children: P.Localize(
               `#SteamAwards_EventNominateGamePrompt_NoCategory`,
               o?.name ?? ``,
             ),
           })
-      : k.Localize(`#SteamAwards_Event_NominationsClosed`),
+      : P.Localize(`#SteamAwards_Event_NominationsClosed`),
     footer:
-      T &&
+      E &&
       (0, H.jsx)(`a`, {
         href: C,
-        children: k.Localize(`#SteamAwards_EventNominationAlternativeLinkText`),
+        children: P.Localize(`#SteamAwards_EventNominationAlternativeLinkText`),
       }),
     children: [
-      !!(ee && (i || w)) &&
+      !!(T && (i || w)) &&
         (0, H.jsx)(`div`, {
           style: { background: x },
           className: p(`eU1VNUlajE0-`, `eWqTMj--x0o-`),
@@ -1227,7 +1242,7 @@ function pi(e) {
               (0, H.jsx)(`div`, {
                 style: { background: f, color: m },
                 className: p(`SNoK7p5tEVU-`, w && `eIE9nuLmVLE-`),
-                children: (0, H.jsx)(pe, {
+                children: (0, H.jsx)(de, {
                   controlled: !0,
                   className: p(`_1IIojhfpy34-`, w && `eIE9nuLmVLE-`),
                   checked: w,
@@ -1239,7 +1254,7 @@ function pi(e) {
                   highlightColor: m,
                   label: (0, H.jsx)(`div`, {
                     className: `bwYOMwZYlP0-`,
-                    children: k.Localize(
+                    children: P.Localize(
                       w
                         ? `#SteamAwards_NominateWidget_CTA_PastTense`
                         : `#SteamAwards_NominateWidget_CTA`,
@@ -1272,16 +1287,16 @@ function pi(e) {
 }
 function mi(e) {
   let { unAppID: t, widget: n, actions: r, bVotesOpen: i } = e,
-    { data: a } = F({ appid: t }),
-    o = A(Dr());
+    { data: a } = A({ appid: t }),
+    o = I(Dr());
   return (0, H.jsx)(ci, {
-    strMainTitle: k.Localize(`#SteamAwards_EventMainTitleCombined`),
+    strMainTitle: P.Localize(`#SteamAwards_EventMainTitleCombined`),
     headerText: i
-      ? k.Localize(`#SteamAwards_EventVoteForGamePrompt`, a?.name ?? ``)
+      ? P.Localize(`#SteamAwards_EventVoteForGamePrompt`, a?.name ?? ``)
       : (0, H.jsx)(`a`, {
           href: o,
           className: Gr,
-          children: k.Localize(`#SteamAwards_Event_VotesClosed`),
+          children: P.Localize(`#SteamAwards_Event_VotesClosed`),
         }),
     headerContent: (0, H.jsx)(`div`, {
       className: ti,
@@ -1295,7 +1310,7 @@ function mi(e) {
     }),
     footer: (0, H.jsx)(`a`, {
       href: o,
-      children: k.Localize(`#EventDisplay_CallToAction_LearnMore`),
+      children: P.Localize(`#EventDisplay_CallToAction_LearnMore`),
     }),
   });
 }
@@ -1323,7 +1338,7 @@ function hi(e) {
                     className: $r,
                     children: (0, H.jsx)(`span`, {
                       className: Qr,
-                      children: k.Localize(`#SteamAward_VoteButton_VotedText`),
+                      children: P.Localize(`#SteamAward_VoteButton_VotedText`),
                     }),
                   })
                 : (0, H.jsx)(`button`, {
@@ -1333,7 +1348,7 @@ function hi(e) {
                     },
                     children: (0, H.jsx)(`span`, {
                       className: Qr,
-                      children: k.Localize(`#SteamAward_VoteButton_PromptText`),
+                      children: P.Localize(`#SteamAward_VoteButton_PromptText`),
                     }),
                   }),
             ],
@@ -1353,7 +1368,7 @@ function hi(e) {
       });
 }
 function gi(e) {
-  let t = pt();
+  let t = tt();
   return (0, V.useMemo)(
     () => ({
       GetMySteamAwardNominations: () => At(t),
@@ -1383,7 +1398,7 @@ function vi(e, t, n) {
     : { bLoading: !1 };
 }
 function yi(e) {
-  let { data: t, isPending: n } = R({
+  let { data: t, isPending: n } = M({
     queryKey: [`SteamAwards.WidgetStyle`],
     queryFn: async () => {
       let e = await fetch(kr(), { credentials: `omit` });
@@ -1405,7 +1420,7 @@ function xi(e) {
 }
 function Si(e) {
   let { event: t, previewMode: n } = e,
-    [r, i] = L(() => [t.GetSteamAwardCategory(), t.appid]),
+    [r, i] = j(() => [t.GetSteamAwardCategory(), t.appid]),
     a = Ar(t, jt()),
     { widgets: o, bLoading: s } = vi([r], _i, a),
     { widgetStyle: c, bLoading: l } = yi(!!o?.nomination),
@@ -1490,7 +1505,7 @@ function ra(e) {
       strExtraBannerGroupStyle: a,
       actions: o,
     } = e,
-    s = t !== lt,
+    s = t !== pt,
     c = V.useMemo(() => (t ? { appid: t } : { creatorid: n }), [t, n]),
     l = (0, H.jsx)(`img`, { className: Ii, src: r });
   return x()
@@ -1507,7 +1522,7 @@ function ra(e) {
             children: [
               s
                 ? t
-                  ? (0, H.jsx)(it, {
+                  ? (0, H.jsx)(Xe, {
                       id: c,
                       className: Fi,
                       hoverProps: {
@@ -1561,7 +1576,7 @@ function ia(e, t) {
               });
           });
       else if (t) {
-        let e = E.InitFromClanID(t, _.EUNIVERSE);
+        let e = D.InitFromClanID(t, _.EUNIVERSE);
         Dn.LoadClanInfoForClanSteamID(e).then((n) => {
           n &&
             !i?.token?.reason &&
@@ -1594,7 +1609,7 @@ function aa(e) {
     l =
       _.STORE_BASE_URL +
       `feeds/` +
-      Kt() +
+      rn() +
       (t ? `/app/` + t : `/group/` + n) +
       `/?cc=` +
       _.COUNTRY +
@@ -1602,7 +1617,7 @@ function aa(e) {
       _.LANGUAGE,
     { data: u } = Vt(n),
     d = !!(u?.can_edit || u?.support_user),
-    f = rt.Get().BOwnsApp(t),
+    f = mt.Get().BOwnsApp(t),
     p = (0, V.useMemo)(() => {
       let e = [];
       return (
@@ -1615,25 +1630,25 @@ function aa(e) {
         i &&
           e.push({
             label: N(`#EventDisplay_ViewStorePage_ExtraShort`),
-            data: j(i),
+            data: F(i),
           }),
         c ||
           (o &&
             e.push({
               label: N(`#EventDisplay_ViewCommunityPage_ExtraShort`),
-              data: j(o),
+              data: F(o),
             }),
           s &&
             e.push({
               label: N(`#EventDisplay_ViewForum_ExtraShort`),
-              data: j(s),
+              data: F(s),
             }),
           r &&
             e.push({
               label: (0, H.jsxs)(`div`, {
                 className: Ui,
                 children: [
-                  (0, H.jsx)(De, {}),
+                  (0, H.jsx)(Ue, {}),
                   N(`#EventDisplay_RSSFeed_ExtraShort`),
                 ],
               }),
@@ -1642,12 +1657,12 @@ function aa(e) {
         d &&
           e.push({
             label: N(`#EventDisplay_Admin_ExtraShort`),
-            data: Ut(t, E.InitFromClanID(n, _.EUNIVERSE), `admin`),
+            data: Qt(t, D.InitFromClanID(n, _.EUNIVERSE), `admin`),
           }),
         e
       );
     }, [f, i, c, d, o, s, r, l, t, n]);
-  return (0, H.jsx)(de, {
+  return (0, H.jsx)(se, {
     strDefaultLabel: N(`#EventDisplay_LinksDropDown_ExtraShort`),
     strClassName: zi,
     strDropDownButtonClassName: Bi,
@@ -1656,11 +1671,11 @@ function aa(e) {
     arrowClassName: Vi,
     rgOptions: p,
     onChange: (e, t, n) => {
-      n && _e(n, e.data);
+      n && he(n, e.data);
     },
   });
 }
-var oa = I((e) => {
+var oa = R((e) => {
   let { appId: t, clanId: n } = e,
     {
       strCapsuleUrl: r,
@@ -1668,8 +1683,8 @@ var oa = I((e) => {
       strExtraBannerGroupStyle: a,
     } = ia(t, n),
     o = (0, V.useMemo)(() => (t ? { appid: t } : { creatorid: n }), [t, n]),
-    { data: s } = F(o),
-    c = rt.Get().BOwnsApp(t);
+    { data: s } = A(o),
+    c = mt.Get().BOwnsApp(t);
   return (0, H.jsx)(ra, {
     appId: t,
     clanId: n,
@@ -1691,8 +1706,8 @@ var oa = I((e) => {
         (0, H.jsx)(`div`, {
           className: Ri,
           children: t
-            ? (0, H.jsx)(ft, { appid: t, className: Li })
-            : (0, H.jsx)(st, { clanAccountID: n, className: Li }),
+            ? (0, H.jsx)(et, { appid: t, className: Li })
+            : (0, H.jsx)(Ze, { clanAccountID: n, className: Li }),
         }),
         (0, H.jsx)(aa, { ...e }),
       ],
@@ -1708,10 +1723,10 @@ function sa(e) {
 var ca = `WbZZkptWLHg-`;
 function la(e) {
   let { event: t } = e,
-    n = L(() => t.jsondata?.referenced_appids || []),
-    r = Ye(),
-    i = oe({
-      queries: n.map((e) => Ze(r, { appid: e })),
+    n = j(() => t.jsondata?.referenced_appids || []),
+    r = We(),
+    i = re({
+      queries: n.map((e) => Ke(r, { appid: e })),
       combine: (e) => ({
         bLoaded: e.every((e) => !e.isPending),
         data: e.map((e) => e.data),
@@ -1720,33 +1735,34 @@ function la(e) {
   if (!n.length || !i.bLoaded) return null;
   let a = i.data
       .flatMap((e) =>
-        e?.store_url_path && e?.name ? [`[url="${$e(e)}"]${e.name}[/url]`] : [],
+        e?.store_url_path && e?.name ? [`[url="${Je(e)}"]${e.name}[/url]`] : [],
       )
       .join(N(`#EventDisplay_ReferencedApps_Joiner`)),
-    o = ke(`#EventDisplay_ReferencedApps`, n.length, a);
+    o = at(`#EventDisplay_ReferencedApps`, n.length, a);
   return (0, H.jsx)(`div`, {
     className: ca,
-    children: (0, H.jsx)(qt, { text: o, event: t }),
+    children: (0, H.jsx)(Zt, { text: o, event: t }),
   });
 }
 function ua(e) {
   let { children: t } = e;
   return x() && !_.IN_STEAMUI
-    ? (0, H.jsx)(Be, { className: Zt, children: t })
+    ? (0, H.jsx)(Fe, { className: Ut, children: t })
     : (0, H.jsx)(H.Fragment, { children: t });
 }
 var da = 56,
   fa = 136,
   pa = V.lazy(() =>
-    ye(
+    st(
       () => import(`./chunk~404eafa76f.js`),
       __vite__mapDeps([
-        90, 1, 2, 3, 4, 5, 12, 13, 8, 9, 14, 6, 7, 10, 11, 15, 16, 17, 18, 19,
+        100, 1, 2, 3, 4, 5, 6, 7, 8, 13, 14, 11, 12, 15, 9, 10, 16, 17, 18, 19,
         20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37,
-        38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 91, 55, 56, 57, 58, 92, 93,
-        94, 76, 50, 66, 63, 72, 65, 80, 81, 95, 96, 97, 98, 99, 100, 101, 102,
-        103, 59, 104, 105, 106, 107, 108, 109, 110, 111, 112, 51, 60, 61, 62,
-        52, 64, 67, 113, 114, 115, 84, 85, 73, 86, 116, 117,
+        38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 101,
+        62, 63, 64, 65, 102, 103, 104, 86, 56, 72, 69, 82, 71, 90, 91, 105, 106,
+        77, 78, 107, 108, 109, 110, 111, 112, 113, 76, 114, 115, 116, 117, 118,
+        119, 120, 121, 122, 58, 66, 67, 68, 59, 70, 73, 123, 124, 125, 94, 95,
+        83, 96, 126, 127,
       ]),
       import.meta.url,
     ),
@@ -1819,7 +1835,7 @@ var K = class extends V.Component {
       timing: `cubic-in-out`,
       onComplete: this.OnScrollComplete,
     };
-    ((this.m_scrollAnimation = new ve(t, { scrollTop: e }, n)),
+    ((this.m_scrollAnimation = new _e(t, { scrollTop: e }, n)),
       this.m_scrollAnimation.Start());
   }
   ScrollToBottom() {
@@ -1897,7 +1913,7 @@ var K = class extends V.Component {
   SuppressUnwantedScrollEventsBecauseSafariIsDumb(e, t) {
     let n = this.m_refScroll.current;
     if (!n) return;
-    let r = ne(e.target) && T(n, e.target),
+    let r = te(e.target) && E(n, e.target),
       i = t < 0 && n.scrollTop < 1,
       a = n.scrollHeight - n.scrollTop <= n.clientHeight;
     (!r || i || (t > 0 && a)) && e.cancelable && e.preventDefault();
@@ -1913,7 +1929,7 @@ var K = class extends V.Component {
   }
   componentDidMount() {
     let e = this.m_refScroll.current;
-    e && !T(e, e.ownerDocument.activeElement) && e.focus();
+    e && !E(e, e.ownerDocument.activeElement) && e.focus();
     let t = this.m_refPage.current;
     (t &&
       (t.addEventListener(`touchstart`, this.OnTouchStart),
@@ -1926,7 +1942,7 @@ var K = class extends V.Component {
     if (n === null) return;
     let r = this.m_refScroll.current;
     if (!r) return;
-    T(r, r.ownerDocument.activeElement) || r.focus();
+    E(r, r.ownerDocument.activeElement) || r.focus();
     let i = this.m_refScrollAnchor.current
       ? this.m_refScrollAnchor.current.GetDOM()
       : null;
@@ -1974,21 +1990,21 @@ var K = class extends V.Component {
     }
     return (
       (this.m_nCurrentRenderCount = i.length),
-      (0, H.jsxs)(M, {
+      (0, H.jsxs)(L, {
         onCancelButton: this.props.closeModal,
         className: wi,
         ref: this.m_refPage,
         children: [
           this.props.showAppHeader &&
             (0, H.jsx)(sa, { appId: a ?? 0, clanId: o ?? 0 }),
-          (0, H.jsx)(M, {
+          (0, H.jsx)(L, {
             className: p(Di, void 0),
             ref: this.m_refScroll,
             onScroll: this.OnScroll,
             onClick: this.OnBackgroundClick,
             tabIndex: -1,
             onKeyDown: this.OnKeyDown,
-            scrollIntoViewType: w.NoTransformSparseContent,
+            scrollIntoViewType: T.NoTransformSparseContent,
             children: n
               ? (0, H.jsx)(`div`, {
                   className: ki,
@@ -2011,7 +2027,7 @@ var K = class extends V.Component {
                               (0, H.jsx)(`div`, {
                                 className: p(`TlGGn2-aFiY-`, `ibKXDplBVRg-`),
                                 onClick: this.Close,
-                                children: (0, H.jsx)(se, {}),
+                                children: (0, H.jsx)(pe, {}),
                               }),
                             !t &&
                               (0, H.jsx)(`div`, {
@@ -2021,7 +2037,7 @@ var K = class extends V.Component {
                                   `ibKXDplBVRg-`,
                                 ),
                                 onClick: this.ScrollToPrevEvent,
-                                children: (0, H.jsx)(me, { angle: 0 }),
+                                children: (0, H.jsx)(Ve, { angle: 0 }),
                               }),
                             !t &&
                               (0, H.jsx)(`div`, {
@@ -2031,7 +2047,7 @@ var K = class extends V.Component {
                                   `ibKXDplBVRg-`,
                                 ),
                                 onClick: this.ScrollToNextEvent,
-                                children: (0, H.jsx)(me, { angle: 180 }),
+                                children: (0, H.jsx)(Ve, { angle: 180 }),
                               }),
                             this.props.onAppIconClick &&
                               (0, H.jsx)(ma, {
@@ -2079,8 +2095,8 @@ var K = class extends V.Component {
   t([C], K.prototype, `OnTouchStart`, null),
   t([C], K.prototype, `OnTouchMove`, null),
   t([C], K.prototype, `OnWheel`, null),
-  (K = t([I], K)));
-var ha = I((e) => {
+  (K = t([R], K)));
+var ha = R((e) => {
     let t = e.loader.GetNewerState(),
       n = e.loader.GetOlderState();
     return t == 2 && n == 2
@@ -2098,7 +2114,7 @@ var ha = I((e) => {
   ga = V.forwardRef(function (e, t) {
     let n = x(),
       [r, i] = Cn(e.event.appid, { include_assets: !0 }),
-      a = _t(e.event.appid),
+      a = ct(e.event.appid),
       o = sn();
     return (0, H.jsx)(q, {
       ref: t,
@@ -2111,7 +2127,7 @@ var ha = I((e) => {
   }),
   q = class extends V.Component {
     m_refContent = V.createRef();
-    m_sendReadInfo = new re();
+    m_sendReadInfo = new ne();
     m_bSentRead = !1;
     OnEnterVisible() {
       this.m_bSentRead ||
@@ -2152,7 +2168,7 @@ var ha = I((e) => {
           (v =
             Dn.GetClanInfoByClanAccountID(e.clanSteamID.GetAccountID())
               ?.group_name ?? ``);
-      let y = rn.GetTimeNowWithOverride(),
+      let y = Yt.GetTimeNowWithOverride(),
         b = g !== 28 && y < e.GetStartTimeAndDateUnixSeconds() && !s,
         x = null;
       return (
@@ -2213,9 +2229,9 @@ var ha = I((e) => {
                           className: br,
                           children: e.GetNameWithFallback(u),
                         })
-                      : (0, H.jsx)(Ht, {
+                      : (0, H.jsx)(Xt, {
                           eventModel: e,
-                          route: Yt.k_eView,
+                          route: tn.k_eView,
                           className: br,
                           children: e.GetNameWithFallback(u),
                         }),
@@ -2252,17 +2268,17 @@ var ha = I((e) => {
                 children: [
                   (0, H.jsxs)(`div`, {
                     className: p(yr, Ki, c && `Vye1545x6hY-`),
-                    onContextMenu: _.IN_CLIENT ? fe : void 0,
+                    onContextMenu: _.IN_CLIENT ? oe : void 0,
                     children: [
                       (0, H.jsx)(Nt, { text: d, event: e }),
-                      (0, H.jsx)(`span`, { className: Qt }),
+                      (0, H.jsx)(`span`, { className: Wt }),
                     ],
                   }),
                   (0, H.jsx)(la, { event: this.props.event }),
                   !!e.jsondata.read_more_link &&
                     (0, H.jsx)(`div`, {
                       className: p(`Hr-OMRnVpqk-`),
-                      children: (0, H.jsx)(Ke, {
+                      children: (0, H.jsx)(He, {
                         className: p(`yYL-OrX9PtQ-`),
                         href: e.jsondata.read_more_link,
                         children: N(`#EventEmail_Button_ClickForMoreDetails`),
@@ -2281,7 +2297,7 @@ var ha = I((e) => {
   };
 (t([C], q.prototype, `OnEnterVisible`, null),
   t([C], q.prototype, `OnLeaveVisible`, null),
-  (q = t([I], q)));
+  (q = t([R], q)));
 function _a(e) {
   let {
       event: t,
@@ -2292,7 +2308,7 @@ function _a(e) {
     } = e,
     o = t.BImageNeedScreenshotFallback(`background`, i),
     s = t.type,
-    c = Gt(t, `background`, i, dt.background_main, !o);
+    c = $t(t, `background`, i, lt.background_main, !o);
   return (
     n && c && (c = n(c)),
     (0, H.jsxs)(H.Fragment, {
@@ -2319,7 +2335,7 @@ function _a(e) {
 var J = class {
   k_nMaxPerDirection = 3;
   m_nAppID = 0;
-  m_clanSteamID = new E();
+  m_clanSteamID = new D();
   m_partnerEventStore;
   m_additionalParams;
   m_rgEvents = [];
@@ -2482,7 +2498,7 @@ var va = `rde3mdS-0gs-`,
   };
 (t([C], Y.prototype, `escFunction`, null),
   t([C], Y.prototype, `OnBackgroundClick`, null),
-  (Y = t([I], Y)));
+  (Y = t([R], Y)));
 var ya = `CTh2D28nj8Q-`,
   ba = `_6Et65dUyXmI-`,
   xa = `TBpCjwaivo4-`,
@@ -2504,7 +2520,7 @@ var ya = `CTh2D28nj8Q-`,
   Ia = `uM-vzMkUMTY-`,
   La = `zwvQr7NqKZg-`;
 function Z(e, t, n) {
-  let r = e && e.length > n ? [...e] : ee(e || [], n + 1, ``);
+  let r = e && e.length > n ? [...e] : w(e || [], n + 1, ``);
   return ((r[n] = t), r);
 }
 function Q(e, t) {
@@ -2558,9 +2574,9 @@ async function za(e, t, n) {
   return null;
 }
 function Ba(e, t) {
-  let n = new nt();
+  let n = new ht();
   ((n.GID = `PreviewPartnerEventRow_0`),
-    (n.clanSteamID = new E(f.steamid)),
+    (n.clanSteamID = new D(f.steamid)),
     (n.postTime = Date.now() / 1e3),
     (n.startTime = Date.now() / 1e3),
     (n.createTime = Date.now() / 1e3),
@@ -2648,7 +2664,7 @@ function Ha(e) {
       : [u.k_ESteamRealmGlobal],
     S = Ra(r, a),
     C = _.COMMUNITY_BASE_URL + `ogg/` + e.appId + `/partnerevents/create/`;
-  return (0, H.jsxs)(ie, {
+  return (0, H.jsxs)(_t, {
     children: [
       (0, H.jsxs)(`div`, {
         className: ya,
@@ -2677,7 +2693,7 @@ function Ha(e) {
                   }),
                   (0, H.jsx)(`div`, {
                     className: wa,
-                    children: be(`#BuildNotes_Desc2`),
+                    children: ot(`#BuildNotes_Desc2`),
                   }),
                   (0, H.jsx)(`a`, {
                     href: C,
@@ -2768,7 +2784,7 @@ var Ua = (e) => {
                     for (let r = 0; r < 32; r++)
                       (e.SetLocalization(`Title`, r, t),
                         e.SetLocalization(`Description`, r, n));
-                    P(
+                    k(
                       (0, H.jsx)(zt, {
                         sampleLocData: e,
                         sampleFilename: `patchnote_loc_sample`,
@@ -2789,7 +2805,7 @@ var Ua = (e) => {
             }),
           ],
         }),
-        (0, H.jsx)(ce, {
+        (0, H.jsx)(ae, {
           value: o(n),
           placeholder: N(`#BuildNotes_TitlePlaceholder`),
           onChange: (e) => s(n, e.currentTarget.value),
@@ -2799,7 +2815,7 @@ var Ua = (e) => {
           className: Da,
           children: N(`#BuildNotes_PatchnotesDesc`),
         }),
-        (0, H.jsx)(Jt, {
+        (0, H.jsx)(nn, {
           fnGetCurText: () => c(n),
           fnOnTextChange: (e) => l(n, e.currentTarget.value),
           fnSetText: (e) => l(n, e),
@@ -2813,7 +2829,7 @@ var Ua = (e) => {
           className: Oa,
           children: [
             !t &&
-              (0, H.jsx)(Re, {
+              (0, H.jsx)(Ne, {
                 onClick: d,
                 children: N(`#BuildNotes_Preview`),
               }),
@@ -2851,7 +2867,7 @@ var Ua = (e) => {
               className: Oa,
               children: [
                 (0, H.jsx)(O, { onClick: i, children: N(`#BuildNotes_Close`) }),
-                (0, H.jsx)(Re, {
+                (0, H.jsx)(Ne, {
                   onClick: a,
                   children: N(`#BuildNotes_PostNotes`),
                 }),

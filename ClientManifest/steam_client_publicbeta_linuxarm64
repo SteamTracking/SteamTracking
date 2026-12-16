@@ -1,6 +1,6 @@
 "linuxarm64"
 {
-	"version"		"1797291921"
+	"version"		"1797376590"
 	"tenfoot_images_all"
 	{
 		"file"		"tenfoot_images_all.zip.86419c7a56c12dd107b5e0d46f50c8a9b121f3cc"
@@ -11,11 +11,11 @@
 	}
 	"steamui_websrc_all"
 	{
-		"file"		"steamui_websrc_all.zip.1d69a795bd88d1f1cf31edb9a8f448bbd62272b6"
-		"size"		"43416376"
-		"sha2"		"19c8bc88873f59572eba20f2c12f3c9047535fdc7d684b03965ce4016bd903af"
-		"zipvz"		"steamui_websrc_all.zip.vz.9e83070c9e3dc0e5e35a6c95e2aed34c04452d8e_29491217"
-		"sha2vz"		"628526b546c0f6700704928018ff86d637b815f4fae99973bd131e64b3ce0f9b"
+		"file"		"steamui_websrc_all.zip.cc6d80d8ecb4cd4c94e814e9e2e6cccbae1117bc"
+		"size"		"43485083"
+		"sha2"		"2bc32756c5563ff531564572f1abf0a6a2e7f4363149fc660f1fe429e6b52b88"
+		"zipvz"		"steamui_websrc_all.zip.vz.cfa9da68e7d0a97117d07bc2c38c4359a4bea297_29510258"
+		"sha2vz"		"4896ec1f66ffaf7f2e84a1d317bd6b561460d82a98e3b6289301a1e6a053b263"
 	}
 	"resources_misc_all"
 	{
@@ -57,11 +57,11 @@
 	}
 	"public_all"
 	{
-		"file"		"public_all.zip.5fe1cad1bc186fd0b029d7d440f95fdece8e56aa"
-		"size"		"32423003"
-		"sha2"		"d221f5d016491914a4d33e60a61ece3c14357e007052c7ba85c78598aab3da03"
-		"zipvz"		"public_all.zip.vz.56f81c5b4dc0ac124ab5d0755cc19fee8acc448b_25344023"
-		"sha2vz"		"47f2f069c25c672b5e3bf390509e8128629440ec99f78831b8e4814e58de14df"
+		"file"		"public_all.zip.58615cf79e79660c24bd52b9a4ea7bad06df11a6"
+		"size"		"40125618"
+		"sha2"		"8cd056dfe1a48bff9fa0e5c73d05ac033a80b4ede74adc86d68fd92fdc273e2e"
+		"zipvz"		"public_all.zip.vz.13b035173327b14401d8b57e096f3770d6e7bdf5_32535604"
+		"sha2vz"		"1e5475bde91d2be4d4072739c97520546d9fe22d5fb22c39f5518ff8142588c3"
 	}
 	"bins_hardware_all"
 	{
@@ -87,11 +87,11 @@
 	}
 	"bins_misc_linuxarm64"
 	{
-		"file"		"bins_misc_linuxarm64.zip.ac5e9886824af194843eba17a730fa20800e4b87"
-		"size"		"22824888"
-		"sha2"		"d63b948394b1db100099b0352740c2d71de7ec6a1da853f616c28d1f3c91a7a9"
-		"zipvz"		"bins_misc_linuxarm64.zip.vz.60a355fdd8492def185b7df420b6fa4e6d9302af_15334059"
-		"sha2vz"		"af89394dfa94f5081478e605ba589964a0301b09cee5690195cae99cf7943a64"
+		"file"		"bins_misc_linuxarm64.zip.45e079f1852802ecd777c0c2db15b8e13fab184a"
+		"size"		"22824894"
+		"sha2"		"6b4d2abad7727f990a332d4e484df0832888813b51af4008ff0d3119cb839216"
+		"zipvz"		"bins_misc_linuxarm64.zip.vz.753c7b112764e0e59dca4c574fd5f1a05cb91867_15338202"
+		"sha2vz"		"6cd488f85206888ba6a38d4a002513071ff0833a2b064cabb6693a93c3c3da07"
 	}
 	"steam_linuxarm64"
 	{
@@ -118,11 +118,11 @@
 	}
 	"sdl3_linuxarm64_linuxarm64"
 	{
-		"file"		"sdl3_linuxarm64_linuxarm64.zip.c1e13cb4ca114802898f034fd7a1faac9b24735d"
+		"file"		"sdl3_linuxarm64_linuxarm64.zip.deff7f5703bdec9b76cc304f66991aa267a98e25"
 		"size"		"9331191"
-		"sha2"		"4dfbcd12103ccd102f19285ec74de172f7954989296b25df2ec12fbfa2033748"
-		"zipvz"		"sdl3_linuxarm64_linuxarm64.zip.vz.b397da649fc6b5531b3b5f560330d9d5c35707c7_6645513"
-		"sha2vz"		"12ca71a1d67223a3f31924a2d12c5ea3f4add2675468ace59536aca4671f99f6"
+		"sha2"		"94882069fcc41031c7d009880a3517aa1020daf4dc2214558e6588273c177fb2"
+		"zipvz"		"sdl3_linuxarm64_linuxarm64.zip.vz.6d940a2ac445ff49c80ecb42764e40b279e7f8e6_6645459"
+		"sha2vz"		"62040c014e2cfa08ce241221e1cfa145d3ea5b877b5b445d0a4cb70daeb2b697"
 	}
 	"codecs_linuxarm64_linuxarm64"
 	{
@@ -134,35 +134,35 @@
 	}
 	"bins_linuxarm64_linuxarm64"
 	{
-		"file"		"bins_linuxarm64_linuxarm64.zip.942d3d07d6898de6ddec1ccbf26b07f5d2bb6383"
-		"size"		"123196754"
-		"sha2"		"05cb5461e05d3e13b012e04f0e0e086c7862b2a58e6e0da94f6a371cfdb152a2"
-		"zipvz"		"bins_linuxarm64_linuxarm64.zip.vz.acedc908d1f2b2e2aeed8a10e6b47bfe17ab4e10_69290540"
-		"sha2vz"		"87fab8b4021f3406d6c5d7edb9afa54d2d68e65d51074c86b0bae62070fcdb6b"
+		"file"		"bins_linuxarm64_linuxarm64.zip.4ce6cadeeded7d3eeb1595bc55e95e64e5c3324f"
+		"size"		"123196765"
+		"sha2"		"f76df6244d3ad090b22e4c8bee275732036a29b5b0cdc5723a349616d7ae39e1"
+		"zipvz"		"bins_linuxarm64_linuxarm64.zip.vz.4dfcf52ae2e8ba5d1730170fd94385098529bf94_69314323"
+		"sha2vz"		"1fcc8a697ba41f7e22bdd1b2f9cca1bec5af63d9bf3b77244abc94a8e18612cc"
 	}
 	"bins_sdk_linuxarm64_linuxarm64"
 	{
-		"file"		"bins_sdk_linuxarm64_linuxarm64.zip.5afeaaa135610c84e249a5597c9d544719708e6e"
-		"size"		"17740529"
-		"sha2"		"6f8a7c06349bdae338880c0fa1fb40e009ab4c9b0a05a703984ec20390411036"
-		"zipvz"		"bins_sdk_linuxarm64_linuxarm64.zip.vz.a9086be447fd411a2dca4f361a31bda9cb343314_11477778"
-		"sha2vz"		"5ece869334d64cf2c660de61ffbea148e3bb0e9297dc4d79d5438bfc9c5f3142"
+		"file"		"bins_sdk_linuxarm64_linuxarm64.zip.7dc4557f2ccb557b756ec7505a3a56691ed2d4e9"
+		"size"		"17740530"
+		"sha2"		"038ade9ae7f03f9cdc09514b0163445670eba3e47018946fbd33ba032135957b"
+		"zipvz"		"bins_sdk_linuxarm64_linuxarm64.zip.vz.f1e643f75a09fc0281464a5a860a24e20ea30268_11474976"
+		"sha2vz"		"3d1314087ae067ec468c6f18d780f56841fe2834dd4a862f862799a7cf76e638"
 	}
 	"bins_sdk_linuxarm64"
 	{
-		"file"		"bins_sdk_linuxarm64.zip.fed734d77dd19c669435eac6e9fb8b48bfdf37e7"
-		"size"		"39456195"
-		"sha2"		"f8c6b9b74f98bcc9aa0d0456076bb27f1a28051e7418f34f9f1ea6622491dbc6"
-		"zipvz"		"bins_sdk_linuxarm64.zip.vz.7b27ed06db7be28431fa801ef7c257287f67d6a3_26698557"
-		"sha2vz"		"6b1c217093e96434cf9da09f326d0a2e5bcd3af0bda5e1bcb06813770e844b5a"
+		"file"		"bins_sdk_linuxarm64.zip.2950a1d1d8ff0c49c164d0011aaa0b7089f371af"
+		"size"		"39456129"
+		"sha2"		"52a744176e93909de857bae330e77aa809566237b30398fb9864e2d83c8007c2"
+		"zipvz"		"bins_sdk_linuxarm64.zip.vz.ecc16d676f3a00aeb9026d0c185174c43775dbc0_26695539"
+		"sha2vz"		"7bfa0819b6c6350598f526240c210853ca4e98c5bcd9c9da6a7d0ef62341ddb0"
 	}
 	"bins_androidarm64_linuxarm64"
 	{
-		"file"		"bins_androidarm64_linuxarm64.zip.3a2b3476f167e91e0defb9cca3838af7a98c0494"
-		"size"		"22276410"
-		"sha2"		"081207f194722bcaa6117094c12b1b7565e2244627343164d96e48a953197297"
-		"zipvz"		"bins_androidarm64_linuxarm64.zip.vz.348f3f791a5b84b346c51f0e8805ab74741dccc0_11554378"
-		"sha2vz"		"b57afb9c1124282db51ae5a8a1175b09eed109032a1a2de23328e9110a1cbf71"
+		"file"		"bins_androidarm64_linuxarm64.zip.b383c079a3e54c3e5b18896ed2770563b57e93dd"
+		"size"		"22276740"
+		"sha2"		"361cd9059b8d1a502b2801996f19d0c1606e9102cdeb16fc4b30ee905659b51c"
+		"zipvz"		"bins_androidarm64_linuxarm64.zip.vz.40c74530920f6fea8e23458696cc06a147aaca6a_11554312"
+		"sha2vz"		"cb6baeb26cdbf09a047d5a748277ac9b2827a052af059c199c48d82d54d00ce9"
 	}
 	"resource_linuxarm64_linuxarm64"
 	{
@@ -173,9 +173,9 @@
 }
 "kvsign2"
 {
-	"linuxarm64"		"a0d0ae8aacde19db3a0a8690a9b70fab4215970dbb12c3b3d13dcdfbbc03c4f234e27cfffcc6e810ea2a8b1130fffff91ace994a21a77fb59245e3725df6aa03"
+	"linuxarm64"		"53c0476d386f1632a61f7ed77163f990314d0c010bfd7873fab5f35b434742c48fa58e44640418705ec4ef0ea7a00a0d1e77df6ae23203d495c33a15698a5e0b"
 }
 "kvsignatures"
 {
-	"linuxarm64"		"7d22b8169125816697c1533ed47da4d49b1d79937dde50dec84e9c19e3bfdaa29e12a77fbb9bfb42304360be66e57f81c0c7ef51df52c65650b1b9bae33a4e4c781f26f458c9f9ff2cc1bb3997f01fc28c1150e19d3fe20908c5e87ef5e7f31dcdbd2ec2518f7fd31e7f75673b6a17b5f3845f601bf50d942e9d2856a35a05fb"
+	"linuxarm64"		"6f18395c9a8b1222e0b50bb5b359e9a67200649aa415282d61aafcd0779c8728a0f16c80c96c327c14606a41b9e3ac00e64b1b87c596507187f9a2c8a349ad7b6a7509fbe7d6f134149f56bbecc3b64b3b8216952ca9f6fccbf0c5b2c71746e083007fca702107407504b7129dbbb833a6c9c486593c919aa60d5689ffd544dc"
 }

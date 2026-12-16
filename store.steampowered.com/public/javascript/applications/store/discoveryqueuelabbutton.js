@@ -5,13 +5,13 @@ import { o as e } from "./chunk~f025431ab0.js";
 import { It as t, dt as n } from "./chunk~01cfc309bf.js";
 import "./chunk~8681f5c764.js";
 import {
-  Hc as r,
-  Rn as i,
-  Un as a,
-  bx as o,
-  g as s,
-  sb as c,
-  vx as l,
+  Eb as r,
+  Lx as i,
+  Xn as a,
+  al as o,
+  h as s,
+  tr as c,
+  zx as l,
 } from "./main.js";
 import { t as u } from "./chunk~237be05bcf.js";
 var d = e(t()),
@@ -20,26 +20,26 @@ function p(e) {
   let t = u(),
     { showDiscoveryQueue: n } = s(0),
     p = d.useCallback(() => {
-      o.logged_in
+      l.logged_in
         ? n()
-        : a(
-            (0, f.jsx)(i, {
+        : c(
+            (0, f.jsx)(a, {
               onOK: () => {
-                window.location.href = `${l.STORE_BASE_URL}login?redir=${encodeURIComponent(document.location.href)}`;
+                window.location.href = `${i.STORE_BASE_URL}login?redir=${encodeURIComponent(document.location.href)}`;
               },
-              strOKButtonText: c(`#DiscoveryQueue_Error_Login_Title`),
-              strDescription: c(`#DiscoveryQueue_Error_Login`),
-              strTitle: c(`#DiscoveryQueue_Error_Login_Title`),
+              strOKButtonText: r(`#DiscoveryQueue_Error_Login_Title`),
+              strDescription: r(`#DiscoveryQueue_Error_Login`),
+              strTitle: r(`#DiscoveryQueue_Error_Login_Title`),
             }),
             window,
           );
     }, [n]);
   return t
-    ? (0, f.jsx)(r, {
+    ? (0, f.jsx)(o, {
         children: (0, f.jsx)(`a`, {
           onClick: p,
           className: `experiment-button`,
-          children: c(`#DiscoveryQueue_OpenWizard`),
+          children: r(`#DiscoveryQueue_OpenWizard`),
         }),
       })
     : (0, f.jsx)(`div`, {

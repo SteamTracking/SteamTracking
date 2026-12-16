@@ -15,10 +15,10 @@ import {
   lt as d,
 } from "./chunk~01cfc309bf.js";
 import {
-  Es as f,
-  Ji as p,
-  T as m,
-  Ts as h,
+  T as f,
+  Us as p,
+  Ws as m,
+  fa as h,
   g,
   p as _,
 } from "./chunk~3f4314f3b4.js";
@@ -215,9 +215,9 @@ var Ie =
           delete r.enter,
           delete r.exit,
           t === null
-            ? A.createElement(f.Provider, { value: i }, a)
+            ? A.createElement(m.Provider, { value: i }, a)
             : A.createElement(
-                f.Provider,
+                m.Provider,
                 { value: i },
                 A.createElement(t, r, a),
               )
@@ -303,7 +303,7 @@ var Re = 500,
         ...o,
         className: ge(`crossfade`, r),
         children: (0, P.jsx)(
-          h,
+          p,
           {
             nodeRef: a,
             classNames: `crossfade-anim`,
@@ -2046,7 +2046,7 @@ var Z = class extends A.Component {
         }),
         i && (0, P.jsx)(Ve, { gidEvent: v.gidEvent }),
         r &&
-          (0, P.jsx)(p, {
+          (0, P.jsx)(h, {
             id:
               v.bValid && v.stream && v.stream[e.m_steamIDBroadcast]
                 ? v.appID
@@ -2189,7 +2189,7 @@ var $ = class extends A.Component {
             this.props.editMode &&
               this.state.sizableRegion.map((e, t) =>
                 (0, P.jsx)(
-                  m,
+                  f,
                   {
                     index: t,
                     deleteFn: this.DeleteRegion,

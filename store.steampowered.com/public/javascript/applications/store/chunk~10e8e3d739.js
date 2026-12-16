@@ -1,7 +1,7 @@
 /**** (c) Valve Corporation. Use is governed by the terms of the Steam Subscriber Agreement http://store.steampowered.com/subscriber_agreement/.
  ****/
 
-import { Yu as e } from "./main.js";
+import { fd as e } from "./main.js";
 function t(t) {
   if (!e(`BrowserView.RegisterForMessageFromParent`))
     return { unregister: () => {} };

@@ -18,6 +18,14 @@
   flex-direction: column;
   display: flex;
 }
+.kyjY09OhJaU- .qoajHcIVN-k- {
+  width: calc(100% - 340px);
+}
+@media screen and (aspect-ratio <= 10/9), screen and (width <= 910px) {
+  .kyjY09OhJaU- .qoajHcIVN-k- {
+    width: 100%;
+  }
+}
 .tEeWm8grpys- {
   min-height: 540px;
   position: relative;

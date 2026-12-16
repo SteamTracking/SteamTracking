@@ -13,27 +13,27 @@ import {
   m as te,
   o as u,
   p as d,
-  s as f,
-  u as ne,
+  s as ne,
+  u as re,
 } from "./chunk~a19d1add1e.js";
-import { n as p } from "./chunk~a7c5e71e12.js";
-import { t as re } from "./chunk~e3c69795ea.js";
+import { n as f } from "./chunk~a7c5e71e12.js";
+import { t as ie } from "./chunk~e3c69795ea.js";
 import {
-  Ar as m,
-  Fc as h,
-  Hc as g,
-  K as _,
-  Lr as ie,
-  Ml as ae,
-  Xr as v,
-  eS as oe,
-  fb as y,
-  qb as b,
-  sb as x,
-  sr as se,
-  vl as ce,
-  vx as S,
-  zr as C,
+  Eb as p,
+  Fl as ae,
+  G as m,
+  Hr as h,
+  Lx as g,
+  Qc as _,
+  Yl as v,
+  Yr as oe,
+  Zr as y,
+  al as b,
+  ci as x,
+  fx as S,
+  jb as C,
+  yS as se,
+  yr as ce,
 } from "./main.js";
 var w = e(t());
 function T(e, t, n = !1) {
@@ -64,11 +64,11 @@ var le = `_6Ymd3Ej4NCU-`,
         i = e.length > 1,
         a = i
           ? ({ detail: { button: t } }) => {
-              t === ae.BUMPER_LEFT
+              t === v.BUMPER_LEFT
                 ? this.setState({
                     activeIndex: Math.max(0, this.state.activeIndex - 1),
                   })
-                : t === ae.BUMPER_RIGHT &&
+                : t === v.BUMPER_RIGHT &&
                   this.setState({
                     activeIndex: Math.min(
                       e.length - 1,
@@ -77,7 +77,7 @@ var le = `_6Ymd3Ej4NCU-`,
                   });
             }
           : void 0;
-      return (0, D.jsxs)(g, {
+      return (0, D.jsxs)(b, {
         className: le,
         onButtonDown: a,
         children: [i && (0, D.jsx)(be, { children: this.RenderTabs() }), r],
@@ -99,7 +99,7 @@ var le = `_6Ymd3Ej4NCU-`,
     }
   };
 function be(e) {
-  return (0, D.jsx)(g, {
+  return (0, D.jsx)(b, {
     className: ue,
     "flow-children": `row`,
     children: e.children,
@@ -110,12 +110,12 @@ function k(e) {
 }
 function xe(e) {
   let { active: t, children: n, onClick: r } = e;
-  return (0, D.jsx)(g, {
-    className: h(de, t && `f-iRFuUHuSo-`),
+  return (0, D.jsx)(b, {
+    className: _(de, t && `f-iRFuUHuSo-`),
     focusClassName: E,
     onActivate: r,
     children: (0, D.jsx)(`div`, {
-      className: h(fe, t && `f-iRFuUHuSo-`),
+      className: _(fe, t && `f-iRFuUHuSo-`),
       children: n,
     }),
   });
@@ -130,7 +130,7 @@ function A(e) {
     } = e,
     o = t.map((e, a) =>
       (0, D.jsx)(
-        g,
+        b,
         {
           className: he,
           onActivate: () => r(t[a]),
@@ -143,7 +143,7 @@ function A(e) {
     );
   return (
     t.length === 0 && a && (o = a()),
-    (0, D.jsx)(g, { "flow-children": `grid`, className: me, children: o })
+    (0, D.jsx)(b, { "flow-children": `grid`, className: me, children: o })
   );
 }
 function j(e) {
@@ -189,9 +189,9 @@ function P(e) {
   let { value: t, onChange: n, onSubmit: r } = e;
   return (0, D.jsx)(`div`, {
     className: _e,
-    children: (0, D.jsx)(se, {
+    children: (0, D.jsx)(ce, {
       type: `text`,
-      placeholder: x(`#AddonPicker_Search`),
+      placeholder: p(`#AddonPicker_Search`),
       className: ve,
       value: t,
       onChange: (e) => n(e.target.value),
@@ -201,7 +201,7 @@ function P(e) {
 }
 function F(e) {
   let { className: t, ...n } = e;
-  return (0, D.jsx)(`div`, { className: h(t, ye), ...n });
+  return (0, D.jsx)(`div`, { className: _(t, ye), ...n });
 }
 var Se = 1e3;
 function I(e) {
@@ -246,8 +246,8 @@ var we = r((e) => {
         s.push({
           renderTab: (e) =>
             (0, D.jsx)(`span`, {
-              title: x(`#AddonPicker_RecentlyUsed`),
-              className: h(d, f, e && void 0),
+              title: p(`#AddonPicker_RecentlyUsed`),
+              className: _(d, ne, e && void 0),
               children: (0, D.jsx)(Z, {}),
             }),
           renderContent: () =>
@@ -258,15 +258,15 @@ var we = r((e) => {
               flairGroupID: r,
             }),
         }),
-      (0, D.jsx)(C, {
+      (0, D.jsx)(y, {
         children: (0, D.jsx)(O, {
           config: [
             ...s,
             {
               renderTab: (e) =>
                 (0, D.jsx)(`span`, {
-                  title: x(`#AddonPicker_Emoticons`),
-                  className: h(d, e && void 0),
+                  title: p(`#AddonPicker_Emoticons`),
+                  className: _(d, e && void 0),
                   children: (0, D.jsx)(X, {}),
                 }),
               renderContent: () =>
@@ -279,8 +279,8 @@ var we = r((e) => {
             {
               renderTab: (e) =>
                 (0, D.jsx)(`span`, {
-                  title: x(`#AddonPicker_Stickers`),
-                  className: h(d, e && void 0),
+                  title: p(`#AddonPicker_Stickers`),
+                  className: _(d, e && void 0),
                   children: (0, D.jsx)(Y, {}),
                 }),
               renderContent: () =>
@@ -289,8 +289,8 @@ var we = r((e) => {
             {
               renderTab: (e) =>
                 (0, D.jsx)(`span`, {
-                  title: x(`#AddonPicker_RoomEffects`),
-                  className: h(d, e && void 0),
+                  title: p(`#AddonPicker_RoomEffects`),
+                  className: _(d, e && void 0),
                   children: (0, D.jsx)(je, {}),
                 }),
               renderContent: () =>
@@ -333,8 +333,8 @@ var we = r((e) => {
           i.push({
             renderTab: (e) =>
               (0, D.jsx)(`span`, {
-                title: x(`#AddonPicker_RecentlyUsed`),
-                className: h(d, f, e && void 0),
+                title: p(`#AddonPicker_RecentlyUsed`),
+                className: _(d, ne, e && void 0),
                 children: (0, D.jsx)(Z, {}),
               }),
             renderContent: () =>
@@ -345,15 +345,15 @@ var we = r((e) => {
                 flairGroupID: r,
               }),
           }),
-        (0, D.jsx)(C, {
+        (0, D.jsx)(y, {
           children: (0, D.jsx)(O, {
             config: [
               ...i,
               {
                 renderTab: (e) =>
                   (0, D.jsx)(`span`, {
-                    title: x(`#AddonPicker_Emoticons`),
-                    className: h(d, e && void 0),
+                    title: p(`#AddonPicker_Emoticons`),
+                    className: _(d, e && void 0),
                     children: (0, D.jsx)(X, {}),
                   }),
                 renderContent: () =>
@@ -366,8 +366,8 @@ var we = r((e) => {
               {
                 renderTab: (e) =>
                   (0, D.jsx)(`span`, {
-                    title: x(`#AddonPicker_Stickers`),
-                    className: h(d, e && void 0),
+                    title: p(`#AddonPicker_Stickers`),
+                    className: _(d, e && void 0),
                     children: (0, D.jsx)(Y, {}),
                   }),
                 renderContent: () =>
@@ -379,7 +379,7 @@ var we = r((e) => {
       );
     }
   };
-z = b([r], z);
+z = S([r], z);
 var Te = class extends w.Component {
     m_disposeEmoticonStore;
     constructor(e) {
@@ -396,13 +396,13 @@ var Te = class extends w.Component {
       this.m_disposeEmoticonStore && this.m_disposeEmoticonStore();
     }
     render() {
-      return (0, D.jsx)(C, {
+      return (0, D.jsx)(y, {
         children: (0, D.jsx)(O, {
           config: [
             {
               renderTab: () =>
                 (0, D.jsx)(`span`, {
-                  title: x(`#AddonPicker_Emoticons`),
+                  title: p(`#AddonPicker_Emoticons`),
                   className: d,
                   children: (0, D.jsx)(X, {}),
                 }),
@@ -434,13 +434,13 @@ var Te = class extends w.Component {
       this.m_disposeEmoticonStore && this.m_disposeEmoticonStore();
     }
     render() {
-      return (0, D.jsx)(C, {
+      return (0, D.jsx)(y, {
         children: (0, D.jsx)(O, {
           config: [
             {
               renderTab: () =>
                 (0, D.jsx)(`span`, {
-                  title: x(`#AddonPicker_Emoticons`),
+                  title: p(`#AddonPicker_Emoticons`),
                   className: d,
                   children: (0, D.jsx)(X, {}),
                 }),
@@ -465,30 +465,30 @@ var Te = class extends w.Component {
       return (
         I(e) &&
           i.push({
-            title: x(`#AddonPicker_RecentEmoticons`),
-            items: _.FilterEmoticons(I(e), r),
+            title: p(`#AddonPicker_RecentEmoticons`),
+            items: m.FilterEmoticons(I(e), r),
             onItemSelect: t,
             renderItem: (e) => (0, D.jsx)(K, { emoticon: e }),
             keyExtractor: (e) => e.name,
             renderEmpty: () =>
               (0, D.jsx)(F, {
                 children: r
-                  ? x(`#AddonPicker_NoResults`)
-                  : x(`#AddonPicker_NoRecent`, x(`#AddonPicker_Emoticons`)),
+                  ? p(`#AddonPicker_NoResults`)
+                  : p(`#AddonPicker_NoRecent`, p(`#AddonPicker_Emoticons`)),
               }),
           }),
         L(e).length &&
           i.push({
-            title: x(`#AddonPicker_RecentStickers`),
-            items: _.FilterStickers(L(e), r),
+            title: p(`#AddonPicker_RecentStickers`),
+            items: m.FilterStickers(L(e), r),
             onItemSelect: n,
             renderItem: (e) => (0, D.jsx)(q, { sticker: e }),
             keyExtractor: ({ name: e }) => e,
             renderEmpty: () =>
               (0, D.jsx)(F, {
                 children: r
-                  ? x(`#AddonPicker_NoResults`)
-                  : x(`#AddonPicker_NoRecent`, x(`#AddonPicker_Stickers`)),
+                  ? p(`#AddonPicker_NoResults`)
+                  : p(`#AddonPicker_NoRecent`, p(`#AddonPicker_Stickers`)),
               }),
           }),
         (0, D.jsx)(M, {
@@ -505,9 +505,9 @@ var Te = class extends w.Component {
       let { store: e, onItemSelect: t, flairGroupID: n } = this.props,
         { filter: r } = this.state,
         i = !r && n ? e.GetFlairListByGroupID(n) : e.emoticon_list,
-        a = _.FilterEmoticons(i, r).slice(0, Se);
+        a = m.FilterEmoticons(i, r).slice(0, Se);
       return (0, D.jsx)(j, {
-        title: x(`#AddonPicker_Emoticons`),
+        title: p(`#AddonPicker_Emoticons`),
         items: a,
         onItemSelect: t,
         renderItem: (e) => (0, D.jsx)(K, { emoticon: e }),
@@ -517,7 +517,7 @@ var Te = class extends w.Component {
         onSubmit: () => t(a[0]),
         renderEmpty: () =>
           r
-            ? (0, D.jsx)(F, { children: x(`#AddonPicker_NoResults`) })
+            ? (0, D.jsx)(F, { children: p(`#AddonPicker_NoResults`) })
             : (0, D.jsx)(H, {}),
       });
     }
@@ -526,18 +526,18 @@ function H() {
   return (0, D.jsxs)(D.Fragment, {
     children: [
       (0, D.jsx)(F, {
-        children: x(`#AddonPicker_NoneOwned`, x(`#AddonPicker_Emoticons`)),
+        children: p(`#AddonPicker_NoneOwned`, p(`#AddonPicker_Emoticons`)),
       }),
       (0, D.jsx)(F, {
-        children: y(
+        children: C(
           `#AddonPicker_AcquireAtPointsShopOrMarket`,
-          (0, D.jsx)(m, {
-            href: `${S.STORE_BASE_URL}points/shop/c/emoticons`,
-            children: x(`#AddonPicker_AcquireAtPointsShop_Link`),
+          (0, D.jsx)(h, {
+            href: `${g.STORE_BASE_URL}points/shop/c/emoticons`,
+            children: p(`#AddonPicker_AcquireAtPointsShop_Link`),
           }),
-          (0, D.jsx)(m, {
-            href: `${S.COMMUNITY_BASE_URL}market`,
-            children: x(`#AddonPicker_AcquireAtPointsShopOrMarket_Link`),
+          (0, D.jsx)(h, {
+            href: `${g.COMMUNITY_BASE_URL}market`,
+            children: p(`#AddonPicker_AcquireAtPointsShopOrMarket_Link`),
           }),
         ),
       }),
@@ -549,9 +549,9 @@ var U = class extends w.Component {
     render() {
       let { store: e, onItemSelect: t } = this.props,
         { filter: n } = this.state,
-        r = _.FilterStickers(e.GetStickerList(), n);
+        r = m.FilterStickers(e.GetStickerList(), n);
       return (0, D.jsx)(j, {
-        title: x(`#EmoticonPicker_StickerHeading`),
+        title: p(`#EmoticonPicker_StickerHeading`),
         items: r,
         onItemSelect: t,
         renderItem: (e) => (0, D.jsx)(q, { sticker: e }),
@@ -561,21 +561,21 @@ var U = class extends w.Component {
         onSubmit: () => t(r[0]),
         renderEmpty: () =>
           n
-            ? (0, D.jsx)(F, { children: x(`#AddonPicker_NoResults`) })
+            ? (0, D.jsx)(F, { children: p(`#AddonPicker_NoResults`) })
             : (0, D.jsxs)(D.Fragment, {
                 children: [
                   (0, D.jsx)(F, {
-                    children: x(
+                    children: p(
                       `#AddonPicker_NoneOwned`,
-                      x(`#AddonPicker_Stickers`),
+                      p(`#AddonPicker_Stickers`),
                     ),
                   }),
                   (0, D.jsx)(F, {
-                    children: y(
+                    children: C(
                       `#AddonPicker_AcquireAtPointsShop`,
-                      (0, D.jsx)(m, {
-                        href: `${S.STORE_BASE_URL}points/shop/c/stickers`,
-                        children: x(`#AddonPicker_AcquireAtPointsShop_Link`),
+                      (0, D.jsx)(h, {
+                        href: `${g.STORE_BASE_URL}points/shop/c/stickers`,
+                        children: p(`#AddonPicker_AcquireAtPointsShop_Link`),
                       }),
                     ),
                   }),
@@ -591,7 +591,7 @@ var U = class extends w.Component {
         { filter: r } = this.state,
         i = e.GetEffectList().filter(({ name: e }) => e.indexOf(r) > -1);
       return (0, D.jsx)(j, {
-        title: x(`#EmoticonPicker_EffectHeading`),
+        title: p(`#EmoticonPicker_EffectHeading`),
         items: i,
         onItemSelect: n,
         renderItem: (e) => (0, D.jsx)(ke, { effect: e, roomEffectSettings: t }),
@@ -601,21 +601,21 @@ var U = class extends w.Component {
         onSubmit: () => n(i[0]),
         renderEmpty: () =>
           r
-            ? (0, D.jsx)(F, { children: x(`#AddonPicker_NoResults`) })
+            ? (0, D.jsx)(F, { children: p(`#AddonPicker_NoResults`) })
             : (0, D.jsxs)(D.Fragment, {
                 children: [
                   (0, D.jsx)(F, {
-                    children: x(
+                    children: p(
                       `#AddonPicker_NoneOwned`,
-                      x(`#AddonPicker_RoomEffects`),
+                      p(`#AddonPicker_RoomEffects`),
                     ),
                   }),
                   (0, D.jsx)(F, {
-                    children: y(
+                    children: C(
                       `#AddonPicker_AcquireAtPointsShop`,
-                      (0, D.jsx)(m, {
-                        href: `${S.STORE_BASE_URL}points/shop/c/chateffects`,
-                        children: x(`#AddonPicker_AcquireAtPointsShop_Link`),
+                      (0, D.jsx)(h, {
+                        href: `${g.STORE_BASE_URL}points/shop/c/chateffects`,
+                        children: p(`#AddonPicker_AcquireAtPointsShop_Link`),
                       }),
                     ),
                   }),
@@ -633,16 +633,16 @@ var U = class extends w.Component {
       return (
         I(e).length &&
           i.push({
-            title: x(`#AddonPicker_RecentEmoticons`),
-            items: _.FilterEmoticons(I(e), r),
+            title: p(`#AddonPicker_RecentEmoticons`),
+            items: m.FilterEmoticons(I(e), r),
             onItemSelect: t,
             renderItem: (e) => (0, D.jsx)(K, { emoticon: e }),
             keyExtractor: (e) => e.name,
             renderEmpty: () =>
               (0, D.jsx)(F, {
                 children: r
-                  ? x(`#AddonPicker_NoResults`)
-                  : x(`#AddonPicker_NoRecent`, x(`#AddonPicker_Emoticons`)),
+                  ? p(`#AddonPicker_NoResults`)
+                  : p(`#AddonPicker_NoRecent`, p(`#AddonPicker_Emoticons`)),
               }),
           }),
         (0, D.jsx)(M, {
@@ -651,14 +651,14 @@ var U = class extends w.Component {
           sections: [
             ...i,
             {
-              title: x(`#AddonPicker_AllEmoticons`),
-              items: _.FilterStickers(e.emoticon_list, r).slice(0, Se),
+              title: p(`#AddonPicker_AllEmoticons`),
+              items: m.FilterStickers(e.emoticon_list, r).slice(0, Se),
               onItemSelect: t,
               renderItem: (e) => (0, D.jsx)(K, { emoticon: e }),
               keyExtractor: (e) => e.name,
               renderEmpty: () =>
                 r
-                  ? (0, D.jsx)(F, { children: x(`#AddonPicker_NoResults`) })
+                  ? (0, D.jsx)(F, { children: p(`#AddonPicker_NoResults`) })
                   : (0, D.jsx)(H, {}),
             },
           ],
@@ -666,7 +666,7 @@ var U = class extends w.Component {
       );
     }
   };
-W = b([r], W);
+W = S([r], W);
 var G = class extends w.Component {
   state = { filter: `` };
   render() {
@@ -677,26 +677,26 @@ var G = class extends w.Component {
       filter: r,
       sections: [
         {
-          title: x(`#ChatEntryButton_Flair`),
-          items: _.FilterStickers(e.GetFlairListByGroupID(n), r),
+          title: p(`#ChatEntryButton_Flair`),
+          items: m.FilterStickers(e.GetFlairListByGroupID(n), r),
           onItemSelect: t,
           renderItem: (e) => (0, D.jsx)(K, { emoticon: e }),
           keyExtractor: (e) => e.name,
           renderEmpty: () =>
             r
-              ? (0, D.jsx)(F, { children: x(`#AddonPicker_NoResults`) })
+              ? (0, D.jsx)(F, { children: p(`#AddonPicker_NoResults`) })
               : (0, D.jsx)(H, {}),
         },
       ],
     });
   }
 };
-G = b([r], G);
+G = S([r], G);
 var K = (e) => {
     let { emoticon: t, large: n } = e,
       r = !t.last_used && t.time_received;
     return (0, D.jsxs)(`div`, {
-      className: ne,
+      className: re,
       children: [
         (0, D.jsx)(a, { emoticon: t.name, large: n }),
         r && (0, D.jsx)(J, {}),
@@ -708,10 +708,10 @@ var K = (e) => {
     m_ref = w.createRef();
     render() {
       let { sticker: e, className: t, ...n } = this.props,
-        r = T(S.COMMUNITY_CDN_URL, e.name);
+        r = T(g.COMMUNITY_CDN_URL, e.name);
       return (0, D.jsxs)(`div`, {
         ref: this.m_ref,
-        className: h(t, te),
+        className: _(t, te),
         onMouseOver: () => this.setState({ showHover: !0 }),
         onFocus: () => this.setState({ showHover: !0 }),
         onMouseLeave: () => this.setState({ showHover: !1 }),
@@ -731,13 +731,13 @@ var K = (e) => {
         target: t,
         sticker: { name: n, appid: r },
       } = e,
-      [i] = p(r, {});
+      [i] = f(r, {});
     return (0, D.jsx)(u, {
       target: t,
       title: n,
       subtitle: i?.GetName(),
       children: (0, D.jsx)(`img`, {
-        src: T(S.COMMUNITY_CDN_URL, n),
+        src: T(g.COMMUNITY_CDN_URL, n),
         className: l,
       }),
     });
@@ -754,7 +754,7 @@ var K = (e) => {
         onFocus: () => this.setState({ showHover: !0 }),
         onMouseLeave: () => this.setState({ showHover: !1 }),
         onBlur: () => this.setState({ showHover: !1 }),
-        className: h(n, o),
+        className: _(n, o),
         ...r,
         children: [
           i.renderEffectIcon(),
@@ -776,7 +776,7 @@ var K = (e) => {
         roomEffectSettings: i,
       } = e,
       a = i[n],
-      [o] = p(r, {});
+      [o] = f(r, {});
     return (0, D.jsx)(u, {
       target: t,
       title: n,
@@ -878,7 +878,7 @@ function je(e) {
 function Z(e) {
   let { className: t, ...n } = e;
   return (0, D.jsx)(`svg`, {
-    className: h(`SVGIcon_Button SVGIcon_Clock`, t),
+    className: _(`SVGIcon_Button SVGIcon_Clock`, t),
     version: `1.1`,
     x: `0px`,
     y: `0px`,
@@ -937,7 +937,7 @@ var Me = `pvP8JT4e7EA-`,
                   strFlairGroupID: this.props.strFlairGroupID,
                   OnSelected: this.props.OnEmoticonSelected,
                 })),
-        ie(
+        oe(
           l,
           e,
           i || {
@@ -973,31 +973,31 @@ var Me = `pvP8JT4e7EA-`,
         e ? i.push(`disabled`) : this.BHaveUnseenEmoticons() && (a = !0),
         n && i.push(`ttip`),
         r
-          ? (0, D.jsx)(g, {
+          ? (0, D.jsx)(b, {
               onClick: this.OnEmoticonClick,
-              onOKActionDescription: x(`#ChatEntryButton_Emoticon`),
+              onOKActionDescription: p(`#ChatEntryButton_Emoticon`),
               focusable: !0,
-              children: (0, D.jsx)(v, {
+              children: (0, D.jsx)(x, {
                 toolTipContent: n,
                 children: (0, D.jsx)(`img`, {
                   src: this.props.useImg,
-                  className: h(...i),
-                  title: this.props.title || x(`#ChatEntryButton_Emoticon`),
+                  className: _(...i),
+                  title: this.props.title || p(`#ChatEntryButton_Emoticon`),
                 }),
               }),
             })
           : (i.push(Le, Re),
-            (0, D.jsx)(ce, {
-              className: h(...i),
-              onOKActionDescription: x(`#ChatEntryButton_Emoticon`),
+            (0, D.jsx)(ae, {
+              className: _(...i),
+              onOKActionDescription: p(`#ChatEntryButton_Emoticon`),
               type: `button`,
               onClick: this.OnEmoticonClick,
-              title: this.props.title || x(`#ChatEntryButton_Emoticon`),
+              title: this.props.title || p(`#ChatEntryButton_Emoticon`),
               disabled: e,
-              children: (0, D.jsxs)(v, {
+              children: (0, D.jsxs)(x, {
                 toolTipContent: n,
                 children: [
-                  this.props.buttonIcon || (0, D.jsx)(re, {}),
+                  this.props.buttonIcon || (0, D.jsx)(ie, {}),
                   a && (0, D.jsx)(J, {}),
                 ],
               }),
@@ -1005,7 +1005,7 @@ var Me = `pvP8JT4e7EA-`,
       );
     }
   };
-(b([oe], $.prototype, `OnEmoticonClick`, null), ($ = b([r], $)));
+(S([se], $.prototype, `OnEmoticonClick`, null), ($ = S([r], $)));
 var Be = $;
 export {
   Le as a,

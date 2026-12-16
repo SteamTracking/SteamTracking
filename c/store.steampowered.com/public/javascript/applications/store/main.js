@@ -9,7 +9,6 @@ const __vite__mapDeps = (
       "./chunk~6b8ddcaac8.js",
       "./chunk~68b7e78d68.js",
       "./chunk~f57d770d64.js",
-      "./chunk~e867464c75.js",
       "./chunk~521597d5f9.js",
       "./chunk~4eed35ad1f.js",
       "../../../css/applications/store/chunk~0c0e8c89c4.css",
@@ -136,6 +135,8 @@ const __vite__mapDeps = (
       "../../../css/applications/store/chunk~186cbd6ad9.css",
       "./chunk~de7a25f8e2.js",
       "../../../css/applications/store/chunk~ba5a40c901.css",
+      "./chunk~5412a9f1de.js",
+      "../../../css/applications/store/chunk~68fae779af.css",
       "./chunk~16aefcf65f.js",
       "../../../css/applications/store/chunk~65c4848332.css",
       "./chunk~3ea79bd96d.js",
@@ -163,6 +164,8 @@ const __vite__mapDeps = (
       "../../../css/applications/store/chunk~e1e706f740.css",
       "./chunk~2cd73352d8.js",
       "../../../css/applications/store/chunk~03be8913a5.css",
+      "./chunk~4c65b375ad.js",
+      "../../../css/applications/store/chunk~da62e838c9.css",
       "./chunk~21654e981a.js",
       "../../../css/applications/store/chunk~90cae29160.css",
       "./chunk~9265c24730.js",
@@ -170,14 +173,12 @@ const __vite__mapDeps = (
       "./chunk~6eb508043a.js",
       "./chunk~f116c95379.js",
       "../../../css/applications/store/chunk~f116c95379.css",
-      "./chunk~4c65b375ad.js",
-      "../../../css/applications/store/chunk~da62e838c9.css",
       "./chunk~71ac6b59f3.js",
       "../../../css/applications/store/chunk~4d7555c417.css",
       "./chunk~60675c9a27.js",
       "./chunk~f3699411bf.js",
       "./chunk~379edc388d.js",
-      "../../../css/applications/store/chunk~bbf4f5dc0e.css",
+      "../../../css/applications/store/chunk~bbf4f5dc0e2.css",
       "../../../css/applications/store/chunk~60675c9a27.css",
       "./chunk~404eafa76f.js",
       "./chunk~05a38bc848.js",
@@ -201,7 +202,8 @@ const __vite__mapDeps = (
       "./chunk~91ae5e1167.js",
       "./chunk~0be5d7b286.js",
       "../../../css/applications/store/chunk~c92dd43dd8.css",
-      "../../../css/applications/store/chunk~3360c4795c.css",
+      "./chunk~da10f84ec7.js",
+      "../../../css/applications/store/chunk~d8c63fb0b8.css",
       "./chunk~e60a8972cb.js",
       "./chunk~ec644f97c6.js",
       "../../../css/applications/store/chunk~2b9f3c130a.css",
@@ -231,7 +233,7 @@ const __vite__mapDeps = (
       "../../../css/applications/store/chunk~ec2a077c3e.css",
       "./chunk~91c3eb0e77.js",
       "./chunk~0411c935a1.js",
-      "../../../css/applications/store/chunk~9a4b0369522.css",
+      "../../../css/applications/store/chunk~9a4b036952.css",
       "../../../css/applications/store/chunk~91c3eb0e77.css",
       "./chunk~106d72159f.js",
       "../../../css/applications/store/chunk~106d72159f.css",
@@ -5052,6 +5054,16 @@ var _ = class {
             },
             frame_rate_limit: {
               _: 7,
+              _: _.readUint32,
+              _: _.writeUint32,
+            },
+            width: {
+              _: 8,
+              _: _.readUint32,
+              _: _.writeUint32,
+            },
+            height: {
+              _: 9,
               _: _.readUint32,
               _: _.writeUint32,
             },
@@ -15950,6 +15962,9 @@ var _ = class _ {
   SetReady(_) {
     this.m_bReady = _;
   }
+  DisableMissingTokenReports() {
+    this.m_bReportIndividualMissingTokens = !1;
+  }
   AddTokens(_, _) {
     (Object.keys(_).forEach((_) => {
       this.m_mapTokens.set(_, _[_]);
@@ -24154,6 +24169,11 @@ var _ = class _ extends _.Message {
               _: _.readString,
               _: _.writeString,
             },
+            apply_user_preferences: {
+              _: 6,
+              _: _.readBool,
+              _: _.writeBool,
+            },
           },
         }),
         _.sm_m
@@ -26710,11 +26730,12 @@ function _(_, _, _, _, _, _) {
     staleTime: 6e5,
   };
 }
-async function _(_, _, _, _, _, _) {
+async function _(_, _, _, _, _, _, _) {
   let _ = _.Init(_);
   (_(_, _),
     _ && _(_, _.data_request),
     _ && _.Body().set_override_country_code(_),
+    _ && _.Body().set_apply_user_preferences(!0),
     _.Body().set_query(_.fromObject(_)),
     _.Body().set_query_name(_));
   let _ = await _.Query(_, _);
@@ -32067,6 +32088,9 @@ function _() {
 function _(_, _) {
   return _(_(), _, _);
 }
+function _() {
+  return _(_());
+}
 function _(_, _, _) {
   return {
     ..._,
@@ -32093,6 +32117,10 @@ function _(_, _) {
       ),
     [_, _, _],
   );
+}
+function _() {
+  let _ = _();
+  return _.useMemo(() => _.GetSNRLinkParam(_), [_]);
 }
 function _(_, _, _, _) {
   let _ = _.GetSNRLinkParam(
@@ -51574,20 +51602,6 @@ function _() {
   });
 }
 function _(_) {
-  return (0, _.jsx)(`svg`, {
-    width: `25`,
-    height: `15`,
-    viewBox: `0 0 25 15`,
-    fill: `black`,
-    xmlns: `http://www.w3.org/2000/svg`,
-    ..._,
-    children: (0, _.jsx)(`path`, {
-      _: `M20.4983 14.9998H5.50068C4.77794 15.0049 4.05853 14.901 3.36635 14.6914C2.73245 14.5017 2.13941 14.1939 1.6178 13.7838C1.09666 13.3667 0.67927 12.8325 0.398748 12.2237C0.118225 11.615 -0.0177451 10.9486 0.00185477 10.2775C-0.0054678 9.70509 0.0977818 9.13666 0.305747 8.60408C0.498657 8.12872 0.785143 7.69778 1.14794 7.33745C1.81398 6.67001 2.78944 6.15547 4.04731 5.80829C4.10841 4.25269 4.75842 2.77984 5.86348 1.69365C6.96903 0.60364 8.45437 -0.00449463 9.99987 2.50132e-05C11.0001 0.00807229 11.9825 0.267715 12.8582 0.7555C13.7339 1.24329 14.4753 1.9437 15.0152 2.79335C15.4947 2.6343 15.994 2.54414 16.4984 2.52541C17.9193 2.52443 19.2832 3.08972 20.2932 4.09833C21.3094 5.10022 21.9038 6.45906 21.9527 7.89189C22.9609 8.23234 23.6526 8.60787 24.1302 9.07289C24.7185 9.65279 25.0339 10.4583 24.9971 11.2875C25.0059 11.8527 24.8841 12.4122 24.6414 12.9216C24.4147 13.3796 24.0837 13.7769 23.6754 14.0808C22.8776 14.6823 21.7794 14.9998 20.4983 14.9998ZM10.6373 8.62986L9.91893 9.35485L12.1391 11.6L12.4984 11.9464L12.8573 11.6L15.0793 9.35506L14.361 8.63007L12.9987 10.005V5.55515H11.9997V10.005L10.6373 8.62986Z`,
-      fill: `currentColor`,
-    }),
-  });
-}
-function _(_) {
   let {
       shape: _ = `full`,
       fullcolor: _,
@@ -55489,8 +55503,11 @@ function _(_) {
       })
     : _;
 }
-var _ = _,
-  _ = `PmISXgz3FoQ-`,
+var _ = _;
+function _(_) {
+  return _(_, _);
+}
+var _ = `PmISXgz3FoQ-`,
   _ = `Bj8vGJI7AGo-`,
   _ = `_2AVS3LuARvU-`,
   _ = `rC6xro2ZWbk-`,
@@ -55636,6 +55653,7 @@ var _ = _({
     Button: () => _,
     Icon: () => _,
     MinWidth: () => _,
+    SimpleFocus: () => _,
     "Size-1": () => _,
     "Size-2": () => _,
     "Size-3": () => _,
@@ -55649,6 +55667,7 @@ var _ = _({
     default: () => _,
   }),
   _ = `Yyx5Rkc0C04-`,
+  _ = `LLan086m3yE-`,
   _ = `_-56FHcFNl2U-`,
   _ = `hRuF7XXiT3w-`,
   _ = `j8iZOirRLc8-`,
@@ -55663,6 +55682,7 @@ var _ = _({
   _ = `n-Q3jnI7IeY-`,
   _ = {
     Button: _,
+    SimpleFocus: _,
     "Size-1": `_-56FHcFNl2U-`,
     Icon: _,
     "Size-2": `j8iZOirRLc8-`,
@@ -55676,7 +55696,11 @@ var _ = _({
     Width: _,
     MinWidth: _,
   },
-  _ = _({
+  _ = `Qq0VJLggr78-`;
+function _() {
+  return _;
+}
+var _ = _({
     ChildContainer: () => _,
     LoadingSpinnerAmin: () => _,
     "Size-1": () => _,
@@ -55853,6 +55877,7 @@ function _(_) {
       : _,
     _ = _ ? void 0 : _,
     _ = _ ?? _?.focusable ?? !!_,
+    _ = _ && (_ || !!_),
     _ = _(`Button`, _),
     _ = {
       type: `button`,
@@ -55863,16 +55888,17 @@ function _(_) {
           size: _,
           minWidth: _,
           color: _,
-          className: (0, _.default)(_, _ && `hRuF7XXiT3w-`),
+          className: (0, _.default)(_, _ && `hRuF7XXiT3w-`, _ ? _() : _),
           onClick: _,
         },
         _,
       ),
       children: _,
     };
-  return _ && (_ || _)
+  return _
     ? (0, _.jsx)(_, {
         ..._,
+        noFocusRing: !0,
         ...(_ || {}),
         focusable: _,
       })
@@ -55900,7 +55926,7 @@ function _(_) {
         variant: _,
         size: _,
         minWidth: _,
-        className: (0, _.default)(_, _ && `hRuF7XXiT3w-`, _()),
+        className: (0, _.default)(_, _ && `hRuF7XXiT3w-`, _, _()),
       },
       _,
     );
@@ -56159,16 +56185,22 @@ function _(_, _, _, _) {
   return _(_ || _, _, _);
 }
 var _ = `_3jpwJsAoUYI-`,
-  _ = `_1ogKYNGwSuc-`;
+  _ = `_1ogKYNGwSuc-`,
+  _ = `bd8TgcyHNCM-`;
 function _(_) {
   let { render: _, ..._ } = _;
   return _(
     _,
-    (0, _.jsx)(_, {
-      radius: `sm`,
-      background: `dull-8`,
-      className: _,
-    }),
+    _()
+      ? (0, _.jsx)(_, {
+          background: `greyneutral-6`,
+          className: (0, _.default)(_, _),
+        })
+      : (0, _.jsx)(_, {
+          radius: `sm`,
+          background: `dull-8`,
+          className: _,
+        }),
     {
       role: `listbox`,
       ..._,
@@ -56177,24 +56209,39 @@ function _(_) {
 }
 function _(_) {
   let {
-    selected: _,
-    focused: _,
-    label: _ = null,
-    render: _,
-    disabled: _,
-    ..._
-  } = _;
+      selected: _,
+      focused: _,
+      label: _ = null,
+      render: _,
+      disabled: _,
+      ..._
+    } = _,
+    _ = _ ? `true` : `false`,
+    _ = _ ? `true` : void 0;
   return _(
     _,
-    (0, _.jsx)(_, {
-      focusable: !0,
-      "data-selected": _ ? `true` : `false`,
-      "data-focused": _ ? `true` : void 0,
-      "aria-disabled": _,
-      className: _,
-      paddingY: `2`,
-      paddingX: `3`,
-    }),
+    _()
+      ? (0, _.jsx)(_, {
+          focusable: !0,
+          navProps: {
+            noFocusRing: !0,
+          },
+          "data-selected": _,
+          "data-focused": _,
+          "aria-disabled": _,
+          className: (0, _.default)(_, _),
+          paddingY: `3`,
+          paddingX: `4`,
+        })
+      : (0, _.jsx)(_, {
+          focusable: !0,
+          "data-selected": _,
+          "data-focused": _,
+          "aria-disabled": _,
+          className: _,
+          paddingY: `2`,
+          paddingX: `3`,
+        }),
     {
       role: `option`,
       ..._,
@@ -56757,6 +56804,7 @@ var _ = {
     Disabled: () => _,
     Focusable: () => _,
     Hoverable: () => _,
+    SimpleFocus: () => _,
     "Size-1": () => _,
     "Size-2": () => _,
     "Size-3": () => _,
@@ -56772,6 +56820,7 @@ var _ = {
   }),
   _ = `WvP1Y18EUvo-`,
   _ = `jwWjaxXPsDM-`,
+  _ = `v-iPLczD4mw-`,
   _ = `cD3sooLYRIw-`,
   _ = `D6wVVV-X5y0-`,
   _ = `DNP-2w2VuQY-`,
@@ -56789,6 +56838,7 @@ var _ = {
   _ = {
     "Variant-basic": `WvP1Y18EUvo-`,
     "Size-3": `jwWjaxXPsDM-`,
+    SimpleFocus: _,
     "Variant-inset": `cD3sooLYRIw-`,
     "Variant-inset-focus": `D6wVVV-X5y0-`,
     Focusable: _,
@@ -56805,9 +56855,28 @@ var _ = {
     "Size-2": `_0OUc2St8owc-`,
   };
 function _(_) {
-  let { children: _, beforeContent: _, afterContent: _, hasValue: _, ..._ } = _,
-    _ = _(_);
+  let {
+      children: _,
+      beforeContent: _,
+      afterContent: _,
+      hasValue: _,
+      className: _,
+      navProps: _,
+      ..._
+    } = _,
+    _ = _() && _.focusable !== !1,
+    _ = _ ? _() : _,
+    _ = _({
+      ..._,
+      className: (0, _.default)(_, _),
+    });
   return (0, _.jsxs)(_, {
+    navProps: _
+      ? {
+          ..._,
+          noFocusRing: !0,
+        }
+      : _,
     ..._,
     align: `center`,
     "data-has-value": !!_,
@@ -58023,6 +58092,35 @@ function _(_, _, _) {
         }
   );
 }
+function _(_) {
+  let {
+      accentColor: _,
+      dullColor: _,
+      successColor: _,
+      warningColor: _,
+      errorColor: _,
+      bodyTextColor: _,
+      successTextColor: _,
+      warningTextColor: _,
+      errorTextColor: _,
+    } = _,
+    _ = {};
+  return (
+    _ && _(_, `accent`, _),
+    _ && _(_, `dull`, _),
+    _ && _(_, `success`, _),
+    _ && _(_, `warning`, _),
+    _ && _(_, `error`, _),
+    _ && _(_, `body`, _),
+    _ && _(_, `success`, _),
+    _ && _(_, `warning`, _),
+    _ && _(_, `error`, _),
+    `:root{${Object.entries(_)
+      .filter(([, _]) => !/[<{};]/.test(_))
+      .map(([_, _]) => `${_}:${_}`)
+      .join(`;`)}}`
+  );
+}
 function _(_, _, _) {
   if (typeof _ == `string`)
     for (let _ of _) _[`--color-${_}-${_}`] = `var(--color-${_}-${_})`;
@@ -58051,17 +58149,26 @@ var _ = _.memo(function (_) {
       zoo: _,
       ..._
     } = _,
-    _ = _.useRef(null);
-  return (
-    _(_, _, _, _),
-    (0, _.jsx)(_, {
+    _ = _({
+      accentColor: _,
+      dullColor: _,
+      successColor: _,
+      warningColor: _,
+      errorColor: _,
+      bodyTextColor: _,
+      successTextColor: _,
+      warningTextColor: _,
+      errorTextColor: _,
+    });
+  return (0, _.jsx)(_, {
+    children: (0, _.jsx)(_, {
+      breakpoints: _,
       children: (0, _.jsx)(_, {
-        breakpoints: _,
-        children: (0, _.jsx)(_, {
-          children: (0, _.jsx)(`div`, {
-            ref: _,
-            className: (0, _.default)(_, `noOpinionatedGlobalStyles`),
-            children: (0, _.jsxs)(_, {
+        children: (0, _.jsxs)(`div`, {
+          className: (0, _.default)(_, `noOpinionatedGlobalStyles`),
+          children: [
+            _,
+            (0, _.jsxs)(_, {
               ..._,
               accentColor: _,
               dullColor: _,
@@ -58076,31 +58183,42 @@ var _ = _.memo(function (_) {
               popoverPresentation: _,
               children: [_, !1],
             }),
-          }),
+          ],
         }),
       }),
-    })
-  );
+    }),
+  });
 });
-function _(_, _, _, _) {
-  _.useLayoutEffect(() => {
-    let _ = _.current?.ownerDocument.documentElement;
-    if (!_) return;
-    let _ = [],
-      _ = (_, _) => {
-        typeof _ == `string` &&
-          (_.push([_, _.getAttribute(_)]), _.setAttribute(_, _));
-      };
-    return (
-      _(`data-accent-color`, _),
-      _(`data-dull-color`, _),
-      _(`data-body-text-color`, _),
-      () => {
-        for (let [_, _] of _)
-          _ === null ? _.removeAttribute(_) : _.setAttribute(_, _);
-      }
+function _(_) {
+  let {
+      accentColor: _,
+      dullColor: _,
+      successColor: _,
+      warningColor: _,
+      errorColor: _,
+      bodyTextColor: _,
+      successTextColor: _,
+      warningTextColor: _,
+      errorTextColor: _,
+    } = _,
+    _ = _.useMemo(
+      () =>
+        _({
+          accentColor: _,
+          dullColor: _,
+          successColor: _,
+          warningColor: _,
+          errorColor: _,
+          bodyTextColor: _,
+          successTextColor: _,
+          warningTextColor: _,
+          errorTextColor: _,
+        }),
+      [_, _, _, _, _, _, _, _, _],
     );
-  }, [_, _, _, _]);
+  return (0, _.jsx)(`style`, {
+    children: _,
+  });
 }
 function _(_) {
   let { children: _ } = _,
@@ -70776,6 +70894,70 @@ function _(_, _ = `height`, _ = 250) {
     }
   );
 }
+function _(_, _) {
+  return _ < _ ? -1 : +(_ > _);
+}
+function _(_, _) {
+  return _(_.toLocaleLowerCase(), _.toLocaleLowerCase());
+}
+function _(_, _) {
+  let _ = _.toString(),
+    _ = ``;
+  for (let _ = 0; _ < _ - _.length; _++) _ += `0`;
+  return _ + _;
+}
+function _(_, _ = !1) {
+  if (Number.isNaN(_) || !Number.isFinite(_)) return ``;
+  let _ = _ < 0;
+  _ = Math.abs(_);
+  let _ = Math.floor(_ / 3600),
+    _ = Math.floor((_ % 3600) / 60),
+    _ = Math.floor(_ % 60),
+    _ = _ ? `-` : ``;
+  return !_ || _ > 0 ? `${_}${_}:${_(_, 2)}:${_(_, 2)}` : `${_}${_}:${_(_, 2)}`;
+}
+function _(_) {
+  return _
+    ? DOMParser
+      ? new DOMParser().parseFromString(_, `text/html`).documentElement
+          .textContent
+      : _
+    : ``;
+}
+function _(_, _ = ``) {
+  return _.replace(/\bhttps?:\/\/\S+/gi, _);
+}
+function _(_, _, _ = !0) {
+  let _ = _.trim();
+  if (((_ = _.replace(_ ? /\s+/g : /[ \t]+/g, ` `)), _.length > _)) {
+    _ = _.substring(0, _);
+    let _ = _.replace(/^(.*([.!?])) .*$/, `$1`),
+      _ = _.length;
+    ((_ < _ * 0.6 || _ == _) && (_ = _.replace(/ [^ ]*$/, `...`)),
+      (_ = _ ? _.replace(/(\r\n|\n|\r)/gm, ``) : _));
+  }
+  return _;
+}
+function _(_) {
+  let _ = 0,
+    _,
+    _;
+  if (_.length === 0) return _;
+  for (_ = 0; _ < _.length; _++)
+    ((_ = _.charCodeAt(_)), (_ = (_ << 5) - _ + _), (_ |= 0));
+  return _;
+}
+function _(_) {
+  return _.length <= 1
+    ? _.toUpperCase()
+    : _.charAt(0).toUpperCase() + _.slice(1);
+}
+function _(_) {
+  return atob(_.replace(/-/g, `+`).replace(/_/g, `/`));
+}
+function _(_) {
+  return btoa(_).replace(/\+/g, `-`).replace(`///g`, `_`).replace(/=/g, ``);
+}
 function _(_) {
   let { appID: _, feature: _, depth: _, children: _ } = _,
     _ = _(_, _),
@@ -71380,6 +71562,11 @@ var _ = class _ extends _.Message {
             navdata: {
               _: 3,
               _: _,
+            },
+            navdata_appid: {
+              _: 4,
+              _: _.readUint32,
+              _: _.writeUint32,
             },
           },
         }),
@@ -74175,7 +74362,12 @@ function _(_) {
   });
 }
 function _(_, _, _, _, _, _) {
-  let { navData: _, nAccountIDGiftee: _, bIsGift: _ = !1 } = _ ?? {};
+  let {
+    navData: _,
+    navDataAppID: _,
+    nAccountIDGiftee: _,
+    bIsGift: _ = !1,
+  } = _ ?? {};
   if (_(_)) {
     let _ = (_ || []).map((_) => ({
       packageid: _,
@@ -74189,7 +74381,7 @@ function _(_, _, _, _, _, _) {
           bIsGift: _,
           nAccountIDGiftee: _,
         }),
-      _(_, _.country_code, _, _).then(
+      _(_, _.country_code, _, _, _).then(
         ([_, _]) => (
           _(),
           _ == 1
@@ -74252,7 +74444,7 @@ async function _(_, _, _, _, _) {
   let _ = await _.json();
   return [_?.success ? 1 : 2, _?.contents];
 }
-async function _(_, _, _, _) {
+async function _(_, _, _, _, _) {
   let _ = _.Init(_);
   if (!_ || _.length === 0)
     return (
@@ -74274,6 +74466,7 @@ async function _(_, _, _, _) {
           _.gift_info(!0).set_accountid_giftee(_.nAccountIDGiftee)));
   }),
     _ && _.Body().set_navdata(_.fromObject(_(_))),
+    _ && _ && _.Body().set_navdata_appid(_),
     _.Body().set_user_country(_));
   let _ = await _.AddItemsToCart(_, _);
   return (
@@ -74742,16 +74935,51 @@ function _() {
 function _(_) {
   return [`AccountIgnoreApps`, _ ?? 0];
 }
+var _ = {
+    name: `queue_type`,
+    preferenceControls: {
+      isTechnicallyNecessary: !0,
+    },
+  },
+  _ = [0, 3, 1];
+function _() {
+  let _ = Number.parseInt(_(_) ?? ``);
+  return _.find((_) => _ === _) ?? 0;
+}
 function _(_ = 0, _ = void 0) {
   let _ = _();
   return _(_(_, _, !1, _));
 }
 function _(_, _, _ = !1, _ = void 0) {
   return {
-    queryKey: [`DiscoveryQueue`, _, _],
+    queryKey: _(_, _),
     queryFn: () => _(_, _, _, _),
     enabled: _.logged_in,
   };
+}
+function _(_) {
+  return !!(_?.nSaleTagID || _?.strContentHubType || _?.nCreatorClanAccountId);
+}
+function _(_, _) {
+  return [`DiscoveryQueue`, _, _];
+}
+function _(_) {
+  let [_, _] = _.split(`_`),
+    _ = _ ? Number(_) : 0,
+    _;
+  if (_)
+    try {
+      _ = JSON.parse(_(_));
+    } catch {
+      _ = void 0;
+    }
+  return {
+    eStoreDiscoveryQueueType: _,
+    storePageFilter: _,
+  };
+}
+function _(_) {
+  return _ && _ !== `0` ? String(_()) : void 0;
 }
 async function _(_, _, _ = !1, _ = void 0) {
   let _ = _.Init(_);
@@ -74759,8 +74987,7 @@ async function _(_, _, _ = !1, _ = void 0) {
     _.Body().set_country_code(_.COUNTRY),
     _.Body().set_rebuild_queue(_),
     _.Body().set_rebuild_queue_if_stale(!0),
-    (_?.nSaleTagID || _?.strContentHubType || _?.nCreatorClanAccountId) &&
-      _.Body().set_store_page_filter(_(_, !0)));
+    _(_) && _.Body().set_store_page_filter(_(_, !0)));
   let _ = await _.GetDiscoveryQueue(_, _);
   if (!_.BSuccess())
     throw `Error loading discovery queue: ${_.GetErrorMessage()}`;
@@ -77803,128 +78030,6 @@ var _ = class _ extends _.Message {
     }
     getClassName() {
       return `CPlayer_SetAnimatedAvatar_Response`;
-    }
-  },
-  _ = class _ extends _.Message {
-    static ImplementsStaticInterface() {}
-    constructor(_ = null) {
-      (super(),
-        _.prototype.steamid || _(_._()),
-        _.Message.initialize(this, _, 0, -1, void 0, null));
-    }
-    static sm_m;
-    static sm_mbf;
-    static M() {
-      return (
-        (_.sm_m ||= {
-          proto: _,
-          fields: {
-            steamid: {
-              _: 1,
-              _: _.readFixed64String,
-              _: _.writeFixed64String,
-            },
-            language: {
-              _: 2,
-              _: _.readString,
-              _: _.writeString,
-            },
-          },
-        }),
-        _.sm_m
-      );
-    }
-    static MBF() {
-      return ((_.sm_mbf ||= _(_._())), _.sm_mbf);
-    }
-    toObject(_ = !1) {
-      return _.toObject(_, this);
-    }
-    static toObject(_, _) {
-      return _(_._(), _, _);
-    }
-    static fromObject(_) {
-      return _(_._(), _);
-    }
-    static deserializeBinary(_) {
-      let _ = new _.BinaryReader(_),
-        _ = new _();
-      return _.deserializeBinaryFromReader(_, _);
-    }
-    static deserializeBinaryFromReader(_, _) {
-      return _(_.MBF(), _, _);
-    }
-    serializeBinary() {
-      var _ = new _.BinaryWriter();
-      return (_.serializeBinaryToWriter(this, _), _.getResultBuffer());
-    }
-    static serializeBinaryToWriter(_, _) {
-      _(_._(), _, _);
-    }
-    serializeBase64String() {
-      var _ = new _.BinaryWriter();
-      return (_.serializeBinaryToWriter(this, _), _.getResultBase64String());
-    }
-    getClassName() {
-      return `CPlayer_GetSteamDeckKeyboardSkin_Request`;
-    }
-  },
-  _ = class _ extends _.Message {
-    static ImplementsStaticInterface() {}
-    constructor(_ = null) {
-      (super(),
-        _.prototype.steam_deck_keyboard_skin || _(_._()),
-        _.Message.initialize(this, _, 0, -1, void 0, null));
-    }
-    static sm_m;
-    static sm_mbf;
-    static M() {
-      return (
-        (_.sm_m ||= {
-          proto: _,
-          fields: {
-            steam_deck_keyboard_skin: {
-              _: 1,
-              _: _,
-            },
-          },
-        }),
-        _.sm_m
-      );
-    }
-    static MBF() {
-      return ((_.sm_mbf ||= _(_._())), _.sm_mbf);
-    }
-    toObject(_ = !1) {
-      return _.toObject(_, this);
-    }
-    static toObject(_, _) {
-      return _(_._(), _, _);
-    }
-    static fromObject(_) {
-      return _(_._(), _);
-    }
-    static deserializeBinary(_) {
-      let _ = new _.BinaryReader(_),
-        _ = new _();
-      return _.deserializeBinaryFromReader(_, _);
-    }
-    static deserializeBinaryFromReader(_, _) {
-      return _(_.MBF(), _, _);
-    }
-    serializeBinary() {
-      var _ = new _.BinaryWriter();
-      return (_.serializeBinaryToWriter(this, _), _.getResultBuffer());
-    }
-    static serializeBinaryToWriter(_, _) {
-      _(_._(), _, _);
-    }
-    serializeBase64String() {
-      var _ = new _.BinaryWriter();
-      return (_.serializeBinaryToWriter(this, _), _.getResultBase64String());
-    }
-    getClassName() {
-      return `CPlayer_GetSteamDeckKeyboardSkin_Response`;
     }
   },
   _ = class _ extends _.Message {
@@ -86187,14 +86292,6 @@ var _ = class _ extends _.Message {
   }
   _.SetAnimatedAvatar = _;
   function _(_, _, _) {
-    return _.SendMsg(`Player.GetSteamDeckKeyboardSkin#1`, _(_, _, _), _, {
-      bConstMethod: !0,
-      ePrivilege: 2,
-      eWebAPIKeyRequirement: 1,
-    });
-  }
-  _.GetSteamDeckKeyboardSkin = _;
-  function _(_, _, _) {
     return _.SendMsg(`Player.SetSteamDeckKeyboardSkin#1`, _(_, _, _), _, {
       ePrivilege: 1,
       rgBrowserAPISites: [`store`],
@@ -90937,7 +91034,7 @@ var _ = _.lazy(() =>
       __vite__mapDeps([
         0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19,
         20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37,
-        38, 39,
+        38,
       ]),
       import.meta.url,
     ),
@@ -90951,7 +91048,7 @@ var _ = _.lazy(() =>
       __vite__mapDeps([
         0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19,
         20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37,
-        38, 39,
+        38,
       ]),
       import.meta.url,
     ),
@@ -90988,10 +91085,11 @@ function _(_) {
     _ = _(),
     _ = _(),
     _ = _.useCallback(
-      (_, _, _, _) => {
+      (_, _, _, _, _) => {
         _(_, _, _, typeof _ == `number` ? [_] : _, _, {
           navData: _,
           bIsGift: _,
+          navDataAppID: _,
         }).then(
           ({
             success: _,
@@ -98053,10 +98151,10 @@ var _ = _.lazy(() =>
   _(
     () => import(`./chunk~91057a6c77.js`),
     __vite__mapDeps([
-      40, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20,
-      21, 22, 23, 24, 25, 26, 27, 28, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50,
-      51, 52, 34, 53, 54, 37, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66,
-      67, 68, 69, 70, 71,
+      39, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20,
+      21, 22, 23, 24, 25, 26, 27, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50,
+      51, 33, 52, 53, 36, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66,
+      67, 68, 69, 70,
     ]),
     import.meta.url,
   ),
@@ -98199,8 +98297,7 @@ var _ = _(() =>
     _(
       () => import(`./chunk~ef6e72cfc2.js`),
       __vite__mapDeps([
-        72, 1, 2, 73, 49, 24, 50, 51, 52, 34, 4, 61, 10, 11, 12, 74, 75, 76, 6,
-        77,
+        71, 1, 2, 72, 48, 23, 49, 50, 51, 33, 4, 60, 9, 10, 11, 73, 74, 75, 76,
       ]),
       import.meta.url,
     ),
@@ -98209,8 +98306,8 @@ var _ = _(() =>
     _(
       () => import(`./chunk~49e25c32c9.js`),
       __vite__mapDeps([
-        78, 1, 2, 79, 41, 14, 15, 16, 80, 19, 20, 81, 17, 7, 82, 49, 24, 50, 51,
-        52, 34, 4, 53, 83, 62, 63, 64, 84, 85, 86,
+        77, 1, 2, 78, 40, 13, 14, 15, 79, 18, 19, 80, 16, 6, 81, 48, 23, 49, 50,
+        51, 33, 4, 52, 82, 61, 62, 63, 83, 84, 85,
       ]),
       import.meta.url,
     ),
@@ -98219,16 +98316,16 @@ var _ = _(() =>
     _(
       () => import(`./chunk~4d7555c417.js`).then((_) => _._),
       __vite__mapDeps([
-        87, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19,
-        20, 21, 22, 23, 24, 25, 26, 27, 28, 88, 89, 90, 91, 63, 92, 93, 94, 95,
-        96, 97, 98, 99, 100, 101, 82, 81, 102, 103, 104, 105, 79, 41, 80, 106,
-        107, 31, 32, 108, 109, 110, 111, 112, 113, 42, 43, 44, 114, 115, 116,
-        56, 57, 117, 118, 46, 119, 120, 48, 47, 45, 121, 122, 53, 123, 124, 125,
-        126, 127, 128, 52, 61, 129, 130, 131, 132, 133, 134, 33, 34, 35, 135,
-        136, 137, 138, 139, 51, 140, 141, 55, 58, 59, 142, 143, 38, 144, 60,
-        145, 146, 147, 148, 149, 150, 70, 151, 152, 153, 154, 155, 29, 30, 156,
-        157, 158, 159, 66, 160, 161, 162, 163, 164, 165, 166, 74, 75, 76, 69,
-        84, 167, 168, 85, 169, 170,
+        86, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19,
+        20, 21, 22, 23, 24, 25, 26, 27, 87, 88, 89, 90, 62, 91, 92, 93, 94, 95,
+        96, 97, 98, 99, 100, 81, 80, 101, 102, 103, 104, 78, 40, 79, 105, 106,
+        30, 31, 107, 108, 109, 110, 111, 112, 41, 42, 43, 113, 114, 115, 55, 56,
+        116, 117, 45, 118, 119, 47, 46, 44, 120, 121, 52, 122, 123, 124, 125,
+        126, 127, 51, 60, 128, 129, 130, 131, 132, 133, 134, 135, 32, 33, 34,
+        136, 137, 138, 139, 140, 50, 141, 142, 54, 57, 58, 143, 144, 37, 145,
+        59, 146, 147, 148, 149, 150, 151, 69, 152, 153, 154, 155, 156, 28, 29,
+        157, 158, 159, 160, 161, 162, 65, 163, 164, 165, 166, 167, 168, 169, 73,
+        74, 75, 68, 83, 84, 170, 171,
       ]),
       import.meta.url,
     ),
@@ -98237,11 +98334,11 @@ var _ = _(() =>
     _(
       () => import(`./chunk~60675c9a27.js`),
       __vite__mapDeps([
-        171, 1, 2, 172, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
-        19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 107, 79, 41, 80, 31, 32, 108,
-        106, 89, 109, 110, 100, 116, 56, 57, 117, 118, 137, 90, 91, 138, 114,
-        42, 43, 44, 115, 120, 111, 112, 135, 127, 136, 125, 113, 126, 139, 173,
-        174, 175,
+        172, 1, 2, 173, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19, 20, 21, 22, 23, 24, 25, 26, 27, 106, 78, 40, 79, 30, 31, 107, 105,
+        88, 108, 109, 99, 115, 55, 56, 116, 117, 138, 89, 90, 139, 113, 41, 42,
+        43, 114, 119, 110, 111, 136, 126, 137, 124, 112, 125, 140, 174, 175,
+        176,
       ]),
       import.meta.url,
     ),
@@ -98250,11 +98347,11 @@ var _ = _(() =>
     _(
       () => import(`./chunk~404eafa76f.js`),
       __vite__mapDeps([
-        176, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19,
-        20, 21, 22, 23, 24, 25, 26, 27, 28, 73, 79, 41, 80, 107, 31, 32, 108,
-        106, 89, 109, 110, 98, 99, 100, 101, 117, 120, 121, 122, 53, 177, 67,
-        178, 179, 144, 148, 43, 149, 81, 82, 128, 52, 180, 83, 181, 182, 183,
-        184, 185, 125, 111, 112, 113, 126, 186, 187,
+        177, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19,
+        20, 21, 22, 23, 24, 25, 26, 27, 72, 78, 40, 79, 106, 30, 31, 107, 105,
+        88, 108, 109, 97, 98, 99, 100, 116, 119, 120, 121, 52, 178, 66, 179,
+        180, 145, 149, 42, 150, 80, 81, 127, 51, 181, 82, 182, 183, 184, 185,
+        186, 124, 110, 111, 112, 125, 187, 188,
       ]),
       import.meta.url,
     ),
@@ -98262,7 +98359,7 @@ var _ = _(() =>
   _ = _(() =>
     _(
       () => import(`./chunk~1db98ab6ab.js`),
-      __vite__mapDeps([188, 1, 2, 117, 189]),
+      __vite__mapDeps([189, 1, 2, 116, 190]),
       import.meta.url,
     ),
   ),
@@ -98270,12 +98367,12 @@ var _ = _(() =>
     _(
       () => import(`./chunk~f70b83a774.js`),
       __vite__mapDeps([
-        190, 1, 2, 191, 5, 6, 7, 93, 3, 4, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17,
-        18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 63, 94, 95, 96, 97, 98, 99,
-        100, 101, 82, 81, 102, 103, 104, 105, 79, 41, 80, 106, 89, 107, 31, 32,
-        108, 109, 110, 111, 112, 113, 42, 43, 44, 114, 115, 116, 56, 57, 117,
-        118, 46, 119, 120, 48, 47, 45, 121, 122, 53, 123, 124, 125, 126, 127,
-        128, 52, 61, 129, 130, 131, 132, 160, 161, 192,
+        191, 1, 2, 192, 5, 6, 92, 3, 4, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17,
+        18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 62, 93, 94, 95, 96, 97, 98, 99,
+        100, 81, 80, 101, 102, 103, 104, 78, 40, 79, 105, 88, 106, 30, 31, 107,
+        108, 109, 110, 111, 112, 41, 42, 43, 113, 114, 115, 55, 56, 116, 117,
+        45, 118, 119, 47, 46, 44, 120, 121, 52, 122, 123, 124, 125, 126, 127,
+        51, 60, 128, 129, 130, 131, 163, 164, 193,
       ]),
       import.meta.url,
     ),
@@ -98284,15 +98381,15 @@ var _ = _(() =>
     _(
       () => import(`./chunk~00d83d99a5.js`),
       __vite__mapDeps([
-        193, 1, 2, 88, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
-        19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 89, 90, 91, 63, 92, 93, 94, 95,
-        96, 97, 98, 99, 100, 101, 82, 81, 102, 103, 104, 105, 79, 41, 80, 106,
-        107, 31, 32, 108, 109, 110, 111, 112, 113, 42, 43, 44, 114, 115, 116,
-        56, 57, 117, 118, 46, 119, 120, 48, 47, 45, 121, 122, 53, 123, 124, 125,
-        126, 127, 128, 52, 61, 129, 130, 131, 132, 133, 134, 33, 34, 35, 135,
-        136, 137, 138, 139, 51, 140, 141, 55, 58, 59, 142, 143, 38, 144, 60,
-        145, 146, 147, 148, 149, 150, 70, 151, 152, 153, 154, 155, 173, 194,
-        195, 196, 184, 185, 197, 198, 199, 200, 201, 202, 203,
+        194, 1, 2, 87, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19, 20, 21, 22, 23, 24, 25, 26, 27, 88, 89, 90, 62, 91, 92, 93, 94, 95,
+        96, 97, 98, 99, 100, 81, 80, 101, 102, 103, 104, 78, 40, 79, 105, 106,
+        30, 31, 107, 108, 109, 110, 111, 112, 41, 42, 43, 113, 114, 115, 55, 56,
+        116, 117, 45, 118, 119, 47, 46, 44, 120, 121, 52, 122, 123, 124, 125,
+        126, 127, 51, 60, 128, 129, 130, 131, 132, 133, 134, 135, 32, 33, 34,
+        136, 137, 138, 139, 140, 50, 141, 142, 54, 57, 58, 143, 144, 37, 145,
+        59, 146, 147, 148, 149, 150, 151, 69, 152, 153, 154, 155, 156, 174, 195,
+        196, 197, 185, 186, 198, 199, 200, 201, 202, 203, 204, 205,
       ]),
       import.meta.url,
     ),
@@ -98300,7 +98397,7 @@ var _ = _(() =>
   _ = _(() =>
     _(
       () => import(`./chunk~574c3b25b0.js`),
-      __vite__mapDeps([204, 1, 2, 19, 20, 205, 206, 202, 207]),
+      __vite__mapDeps([206, 1, 2, 18, 19, 207, 208, 204, 209]),
       import.meta.url,
     ),
   ),
@@ -98308,8 +98405,8 @@ var _ = _(() =>
     _(
       () => import(`./chunk~c8e8dafd29.js`),
       __vite__mapDeps([
-        208, 1, 2, 5, 6, 7, 11, 12, 95, 94, 13, 19, 20, 103, 14, 104, 128, 52,
-        24, 17, 21, 209,
+        210, 1, 2, 5, 6, 10, 11, 94, 93, 12, 18, 19, 102, 13, 103, 127, 51, 23,
+        16, 20, 211,
       ]),
       import.meta.url,
     ),
@@ -98318,8 +98415,8 @@ var _ = _(() =>
     _(
       () => import(`./chunk~93b8b017f5.js`),
       __vite__mapDeps([
-        210, 1, 2, 5, 6, 7, 95, 94, 13, 19, 20, 208, 11, 12, 103, 14, 104, 128,
-        52, 24, 17, 21, 209, 211, 212,
+        212, 1, 2, 5, 6, 94, 93, 12, 18, 19, 210, 10, 11, 102, 13, 103, 127, 51,
+        23, 16, 20, 211, 213, 214,
       ]),
       import.meta.url,
     ),
@@ -98327,7 +98424,7 @@ var _ = _(() =>
   _ = _(() =>
     _(
       () => import(`./chunk~f9aa6459e5.js`),
-      __vite__mapDeps([213, 123, 1, 2, 22, 23, 124]),
+      __vite__mapDeps([215, 122, 1, 2, 21, 22, 123]),
       import.meta.url,
     ),
   ),
@@ -98335,10 +98432,10 @@ var _ = _(() =>
     _(
       () => import(`./chunk~ac3d64bd4b.js`),
       __vite__mapDeps([
-        214, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19,
-        20, 21, 22, 23, 24, 25, 26, 27, 28, 90, 89, 91, 99, 100, 135, 107, 79,
-        41, 80, 31, 32, 108, 109, 120, 127, 136, 53, 128, 52, 153, 61, 215, 216,
-        217,
+        216, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19,
+        20, 21, 22, 23, 24, 25, 26, 27, 89, 88, 90, 98, 99, 136, 106, 78, 40,
+        79, 30, 31, 107, 108, 119, 126, 137, 52, 127, 51, 154, 60, 217, 218,
+        219,
       ]),
       import.meta.url,
     ),
@@ -98346,16 +98443,14 @@ var _ = _(() =>
   _ = _(() =>
     _(
       () => import(`./chunk~1dfa129f1a.js`),
-      __vite__mapDeps([218, 1, 2, 14, 145, 60, 6]),
+      __vite__mapDeps([220, 1, 2, 13, 146, 59]),
       import.meta.url,
     ),
   ),
   _ = _(() =>
     _(
       () => import(`./chunk~d423f9e04e.js`),
-      __vite__mapDeps([
-        219, 2, 1, 117, 150, 45, 46, 47, 48, 60, 6, 145, 70, 151,
-      ]),
+      __vite__mapDeps([221, 2, 1, 116, 151, 44, 45, 46, 47, 59, 146, 69, 152]),
       import.meta.url,
     ),
   ),
@@ -98363,8 +98458,8 @@ var _ = _(() =>
     _(
       () => import(`./chunk~3eceeebbf4.js`),
       __vite__mapDeps([
-        220, 1, 2, 8, 5, 6, 7, 9, 109, 13, 116, 56, 57, 117, 118, 120, 221, 222,
-        146, 147, 223,
+        222, 1, 2, 7, 5, 6, 8, 108, 12, 115, 55, 56, 116, 117, 119, 223, 224,
+        147, 148, 225,
       ]),
       import.meta.url,
     ),
@@ -98373,11 +98468,11 @@ var _ = _(() =>
     _(
       () => import(`./chunk~ec2a077c3e.js`),
       __vite__mapDeps([
-        224, 1, 2, 172, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
-        19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 107, 79, 41, 80, 31, 32, 108,
-        106, 89, 109, 110, 100, 116, 56, 57, 117, 118, 137, 90, 91, 138, 114,
-        42, 43, 44, 115, 120, 111, 112, 135, 127, 136, 125, 113, 126, 139, 173,
-        174, 221, 222, 225,
+        226, 1, 2, 173, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19, 20, 21, 22, 23, 24, 25, 26, 27, 106, 78, 40, 79, 30, 31, 107, 105,
+        88, 108, 109, 99, 115, 55, 56, 116, 117, 138, 89, 90, 139, 113, 41, 42,
+        43, 114, 119, 110, 111, 136, 126, 137, 124, 112, 125, 140, 174, 175,
+        223, 224, 227,
       ]),
       import.meta.url,
     ),
@@ -98386,15 +98481,15 @@ var _ = _(() =>
     _(
       () => import(`./chunk~91c3eb0e77.js`),
       __vite__mapDeps([
-        226, 1, 2, 5, 6, 7, 88, 3, 4, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
-        19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 89, 90, 91, 63, 92, 93, 94, 95,
-        96, 97, 98, 99, 100, 101, 82, 81, 102, 103, 104, 105, 79, 41, 80, 106,
-        107, 31, 32, 108, 109, 110, 111, 112, 113, 42, 43, 44, 114, 115, 116,
-        56, 57, 117, 118, 46, 119, 120, 48, 47, 45, 121, 122, 53, 123, 124, 125,
-        126, 127, 128, 52, 61, 129, 130, 131, 132, 133, 134, 33, 34, 35, 135,
-        136, 137, 138, 139, 51, 140, 141, 55, 58, 59, 142, 143, 38, 144, 60,
-        145, 146, 147, 148, 149, 150, 70, 151, 152, 153, 154, 155, 49, 50, 196,
-        184, 185, 197, 227, 228, 191, 160, 161, 192, 229,
+        228, 1, 2, 5, 6, 87, 3, 4, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19, 20, 21, 22, 23, 24, 25, 26, 27, 88, 89, 90, 62, 91, 92, 93, 94, 95,
+        96, 97, 98, 99, 100, 81, 80, 101, 102, 103, 104, 78, 40, 79, 105, 106,
+        30, 31, 107, 108, 109, 110, 111, 112, 41, 42, 43, 113, 114, 115, 55, 56,
+        116, 117, 45, 118, 119, 47, 46, 44, 120, 121, 52, 122, 123, 124, 125,
+        126, 127, 51, 60, 128, 129, 130, 131, 132, 133, 134, 135, 32, 33, 34,
+        136, 137, 138, 139, 140, 50, 141, 142, 54, 57, 58, 143, 144, 37, 145,
+        59, 146, 147, 148, 149, 150, 151, 69, 152, 153, 154, 155, 156, 48, 49,
+        197, 185, 186, 198, 229, 230, 192, 163, 164, 193, 231,
       ]),
       import.meta.url,
     ),
@@ -98403,15 +98498,15 @@ var _ = _(() =>
     _(
       () => import(`./chunk~106d72159f.js`),
       __vite__mapDeps([
-        230, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19,
-        20, 21, 22, 23, 24, 25, 26, 27, 28, 88, 89, 90, 91, 63, 92, 93, 94, 95,
-        96, 97, 98, 99, 100, 101, 82, 81, 102, 103, 104, 105, 79, 41, 80, 106,
-        107, 31, 32, 108, 109, 110, 111, 112, 113, 42, 43, 44, 114, 115, 116,
-        56, 57, 117, 118, 46, 119, 120, 48, 47, 45, 121, 122, 53, 123, 124, 125,
-        126, 127, 128, 52, 61, 129, 130, 131, 132, 133, 134, 33, 34, 35, 135,
-        136, 137, 138, 139, 51, 140, 141, 55, 58, 59, 142, 143, 38, 144, 60,
-        145, 146, 147, 148, 149, 150, 70, 151, 152, 153, 154, 155, 199, 164,
-        211, 212, 215, 216, 231,
+        232, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19,
+        20, 21, 22, 23, 24, 25, 26, 27, 87, 88, 89, 90, 62, 91, 92, 93, 94, 95,
+        96, 97, 98, 99, 100, 81, 80, 101, 102, 103, 104, 78, 40, 79, 105, 106,
+        30, 31, 107, 108, 109, 110, 111, 112, 41, 42, 43, 113, 114, 115, 55, 56,
+        116, 117, 45, 118, 119, 47, 46, 44, 120, 121, 52, 122, 123, 124, 125,
+        126, 127, 51, 60, 128, 129, 130, 131, 132, 133, 134, 135, 32, 33, 34,
+        136, 137, 138, 139, 140, 50, 141, 142, 54, 57, 58, 143, 144, 37, 145,
+        59, 146, 147, 148, 149, 150, 151, 69, 152, 153, 154, 155, 156, 201, 167,
+        213, 214, 217, 218, 233,
       ]),
       import.meta.url,
     ),
@@ -98425,7 +98520,7 @@ var _ = _(() =>
             GameRatingBlock: _,
           };
         },
-        __vite__mapDeps([162, 1, 2, 163]),
+        __vite__mapDeps([165, 1, 2, 166]),
         import.meta.url,
       )
     ).GameRatingBlock,
@@ -98433,14 +98528,14 @@ var _ = _(() =>
   _ = _(() =>
     _(
       () => import(`./chunk~46fb64637c.js`),
-      __vite__mapDeps([232, 1, 2, 19, 20, 27, 12, 180, 14, 83, 181, 182, 233]),
+      __vite__mapDeps([234, 1, 2, 18, 19, 26, 11, 181, 13, 82, 182, 183, 235]),
       import.meta.url,
     ),
   ),
   _ = _(() =>
     _(
       () => import(`./chunk~60edce3a63.js`),
-      __vite__mapDeps([234, 1, 2, 83, 181, 19, 20, 182, 235]),
+      __vite__mapDeps([236, 1, 2, 82, 182, 18, 19, 183, 237]),
       import.meta.url,
     ),
   ),
@@ -98448,8 +98543,8 @@ var _ = _(() =>
     _(
       () => import(`./chunk~47a0a99af9.js`).then((_) => _._),
       __vite__mapDeps([
-        236, 1, 2, 14, 19, 20, 6, 81, 17, 7, 82, 25, 26, 48, 46, 45, 51, 52, 24,
-        50, 53, 142, 143, 180, 83, 181, 182, 62, 63, 64, 169, 237, 238, 239,
+        238, 1, 2, 13, 18, 19, 80, 16, 6, 81, 24, 25, 47, 45, 44, 50, 51, 23,
+        49, 52, 143, 144, 181, 82, 182, 183, 61, 62, 63, 170, 239, 240, 241,
       ]),
       import.meta.url,
     ),
@@ -98458,10 +98553,10 @@ var _ = _(() =>
     _(
       () => import(`./chunk~1c004abcf4.js`).then((_) => _._),
       __vite__mapDeps([
-        240, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19,
-        20, 21, 22, 23, 24, 25, 26, 27, 28, 52, 107, 79, 41, 80, 31, 32, 108,
-        106, 89, 109, 110, 102, 82, 113, 114, 42, 43, 44, 115, 135, 120, 127,
-        136, 140, 128, 152, 85, 241,
+        242, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19,
+        20, 21, 22, 23, 24, 25, 26, 27, 51, 106, 78, 40, 79, 30, 31, 107, 105,
+        88, 108, 109, 101, 81, 112, 113, 41, 42, 43, 114, 136, 119, 126, 137,
+        141, 127, 153, 84, 243,
       ]),
       import.meta.url,
     ),
@@ -98470,8 +98565,8 @@ var _ = _(() =>
     _(
       () => import(`./chunk~7e328a4b72.js`),
       __vite__mapDeps([
-        242, 1, 2, 18, 19, 20, 81, 17, 7, 82, 103, 14, 104, 128, 5, 6, 52, 24,
-        21, 131, 94, 102, 200, 22, 23, 201, 243, 244, 245, 246,
+        244, 1, 2, 17, 18, 19, 80, 16, 6, 81, 102, 13, 103, 127, 5, 51, 23, 20,
+        130, 93, 101, 202, 21, 22, 203, 245, 246, 247, 248,
       ]),
       import.meta.url,
     ),
@@ -98479,7 +98574,7 @@ var _ = _(() =>
   _ = _(() =>
     _(
       () => import(`./chunk~9a587079be.js`).then((_) => _._),
-      __vite__mapDeps([156, 1, 2, 157]),
+      __vite__mapDeps([157, 1, 2, 158]),
       import.meta.url,
     ),
   ),
@@ -98487,9 +98582,9 @@ var _ = _(() =>
     _(
       () => import(`./chunk~f116c95379.js`),
       __vite__mapDeps([
-        165, 1, 2, 8, 5, 6, 7, 9, 116, 56, 57, 117, 118, 135, 3, 4, 10, 11, 12,
-        13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 107, 79,
-        41, 80, 31, 32, 108, 109, 120, 127, 136, 166,
+        168, 1, 2, 7, 5, 6, 8, 115, 55, 56, 116, 117, 136, 3, 4, 9, 10, 11, 12,
+        13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 106, 78, 40,
+        79, 30, 31, 107, 108, 119, 126, 137, 169,
       ]),
       import.meta.url,
     ),
@@ -98498,15 +98593,15 @@ var _ = _(() =>
     _(
       () => import(`./chunk~658231aff7.js`),
       __vite__mapDeps([
-        194, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19,
-        20, 21, 22, 23, 24, 25, 26, 27, 28, 88, 89, 90, 91, 63, 92, 93, 94, 95,
-        96, 97, 98, 99, 100, 101, 82, 81, 102, 103, 104, 105, 79, 41, 80, 106,
-        107, 31, 32, 108, 109, 110, 111, 112, 113, 42, 43, 44, 114, 115, 116,
-        56, 57, 117, 118, 46, 119, 120, 48, 47, 45, 121, 122, 53, 123, 124, 125,
-        126, 127, 128, 52, 61, 129, 130, 131, 132, 133, 134, 33, 34, 35, 135,
-        136, 137, 138, 139, 51, 140, 141, 55, 58, 59, 142, 143, 38, 144, 60,
-        145, 146, 147, 148, 149, 150, 70, 151, 152, 153, 154, 155, 195, 196,
-        184, 185, 197, 198, 199, 200, 201, 202, 203,
+        195, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19,
+        20, 21, 22, 23, 24, 25, 26, 27, 87, 88, 89, 90, 62, 91, 92, 93, 94, 95,
+        96, 97, 98, 99, 100, 81, 80, 101, 102, 103, 104, 78, 40, 79, 105, 106,
+        30, 31, 107, 108, 109, 110, 111, 112, 41, 42, 43, 113, 114, 115, 55, 56,
+        116, 117, 45, 118, 119, 47, 46, 44, 120, 121, 52, 122, 123, 124, 125,
+        126, 127, 51, 60, 128, 129, 130, 131, 132, 133, 134, 135, 32, 33, 34,
+        136, 137, 138, 139, 140, 50, 141, 142, 54, 57, 58, 143, 144, 37, 145,
+        59, 146, 147, 148, 149, 150, 151, 69, 152, 153, 154, 155, 156, 196, 197,
+        185, 186, 198, 199, 200, 201, 202, 203, 204, 205,
       ]),
       import.meta.url,
     ),
@@ -98514,7 +98609,7 @@ var _ = _(() =>
   _ = _(() =>
     _(
       () => import(`./chunk~9fe38bd43c.js`),
-      __vite__mapDeps([247, 1, 2, 48, 154, 248]),
+      __vite__mapDeps([249, 1, 2, 47, 155, 250]),
       import.meta.url,
     ),
   ),
@@ -98522,9 +98617,9 @@ var _ = _(() =>
     _(
       () => import(`./chunk~1115df2b94.js`),
       __vite__mapDeps([
-        249, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19,
-        20, 21, 22, 23, 24, 25, 26, 27, 28, 92, 63, 106, 89, 107, 79, 41, 80,
-        31, 32, 108, 109, 110, 138, 114, 42, 43, 44, 115, 120, 58, 250,
+        251, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19,
+        20, 21, 22, 23, 24, 25, 26, 27, 91, 62, 105, 88, 106, 78, 40, 79, 30,
+        31, 107, 108, 109, 139, 113, 41, 42, 43, 114, 119, 57, 252,
       ]),
       import.meta.url,
     ),
@@ -98533,12 +98628,13 @@ var _ = _(() =>
     _(
       () => import(`./chunk~3d56397c7b.js`),
       __vite__mapDeps([
-        251, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19,
-        20, 21, 22, 23, 24, 25, 26, 27, 28, 63, 79, 41, 80, 195, 196, 184, 185,
-        197, 198, 117, 252, 98, 99, 100, 101, 105, 95, 94, 106, 89, 107, 31, 32,
-        108, 109, 110, 111, 112, 113, 42, 43, 44, 114, 115, 116, 56, 57, 118,
-        46, 119, 51, 52, 49, 50, 34, 177, 53, 67, 178, 205, 206, 54, 37, 253,
-        38, 75, 62, 64, 152, 167, 168, 243, 254, 255, 244, 245, 256,
+        253, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19,
+        20, 21, 22, 23, 24, 25, 26, 27, 62, 78, 40, 79, 28, 29, 161, 162, 132,
+        133, 116, 254, 97, 98, 99, 100, 104, 94, 93, 105, 88, 106, 30, 31, 107,
+        108, 109, 110, 111, 112, 41, 42, 43, 113, 114, 115, 55, 56, 117, 45,
+        118, 50, 51, 48, 49, 33, 197, 185, 186, 198, 178, 52, 66, 179, 207, 208,
+        53, 36, 199, 200, 255, 37, 74, 61, 63, 153, 245, 256, 257, 246, 247,
+        258,
       ]),
       import.meta.url,
     ),
@@ -98552,7 +98648,7 @@ var _ = _(() =>
             GlobalFooter: _,
           };
         },
-        __vite__mapDeps([257, 1, 2, 158, 159, 96, 97, 258, 259]),
+        __vite__mapDeps([259, 1, 2, 159, 160, 95, 96, 260, 261]),
         import.meta.url,
       )
     ).GlobalFooter,
@@ -98561,9 +98657,9 @@ var _ = _(() =>
     _(
       () => import(`./chunk~46a1109511.js`),
       __vite__mapDeps([
-        260, 1, 2, 133, 134, 135, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15,
-        16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 107, 79, 41, 80, 31,
-        32, 108, 109, 120, 127, 136, 91, 53, 180, 83, 181, 182, 261,
+        262, 1, 2, 132, 133, 134, 135, 136, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13,
+        14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 106, 78, 40, 79,
+        30, 31, 107, 108, 119, 126, 137, 90, 52, 181, 82, 182, 183, 263,
       ]),
       import.meta.url,
     ),
@@ -98572,11 +98668,11 @@ var _ = _(() =>
     _(
       () => import(`./chunk~0540942c42.js`),
       __vite__mapDeps([
-        262, 1, 2, 8, 5, 6, 7, 9, 116, 56, 57, 117, 118, 120, 125, 3, 4, 10, 11,
-        12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 106,
-        89, 107, 79, 41, 80, 31, 32, 108, 109, 110, 111, 112, 113, 126, 128, 52,
-        224, 172, 100, 137, 90, 91, 138, 114, 42, 43, 44, 115, 135, 127, 136,
-        139, 173, 174, 221, 222, 225, 147, 180, 83, 181, 182, 263,
+        264, 1, 2, 7, 5, 6, 8, 115, 55, 56, 116, 117, 119, 124, 3, 4, 9, 10, 11,
+        12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 105, 88,
+        106, 78, 40, 79, 30, 31, 107, 108, 109, 110, 111, 112, 125, 127, 51,
+        226, 173, 99, 138, 89, 90, 139, 113, 41, 42, 43, 114, 136, 126, 137,
+        140, 174, 175, 223, 224, 227, 148, 181, 82, 182, 183, 265,
       ]),
       import.meta.url,
     ),
@@ -98584,7 +98680,7 @@ var _ = _(() =>
   _ = _(() =>
     _(
       () => import(`./chunk~6ee2c399d4.js`),
-      __vite__mapDeps([264, 1, 2, 19, 20, 51, 52, 24, 53, 83, 181, 182, 265]),
+      __vite__mapDeps([266, 1, 2, 18, 19, 50, 51, 23, 52, 82, 182, 183, 267]),
       import.meta.url,
     ),
   );

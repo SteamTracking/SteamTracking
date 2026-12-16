@@ -18,16 +18,17 @@ import {
   vt as p,
 } from "./chunk~de7f2df91c.js";
 import {
-  Ft as m,
-  It as h,
-  M as g,
-  Vt as _,
-  ht as v,
-  t as y,
+  Dt as m,
+  Ot as h,
+  Pt as g,
+  st as _,
+  t as v,
+  w as y,
 } from "./chunk~25a6634263.js";
-import { Va as b, aa as x } from "./chunk~1fa4b8f2ff.js";
-import { H as S, J as C, V as w } from "./chunk~6b8ddcaac8.js";
-import { t as T } from "./chunk~ede3e357a2.js";
+import { B as b, z as x } from "./chunk~6b8ddcaac8.js";
+import { t as S } from "./chunk~ede3e357a2.js";
+import { $ as C, _ as w } from "./chunk~31ad425656.js";
+import { m as T } from "./chunk~934e5cbcc5.js";
 import "./chunk~19394a4118.js";
 import { t as E } from "./chunk~f4e4ed5c17.js";
 import { t as D } from "./chunk~92931c6310.js";
@@ -81,7 +82,7 @@ function B(e) {
 }
 function V(e) {
   let t = D(`usePreloadPartnerEventsByEventGID`),
-    n = T({
+    n = S({
       queryKey: [`PreloadPartnerEventsByEventGID`],
       queryFn: () => (
         K.Init(),
@@ -102,7 +103,7 @@ function H(e, t, n) {
         try {
           if (r?.GID != t && t && e) {
             K.Init();
-            let r = y.InitFromClanID(e, d.EUNIVERSE),
+            let r = v.InitFromClanID(e, d.EUNIVERSE),
               a;
             try {
               a = await K.LoadPartnerEventFromClanEventGIDAndClanSteamID(
@@ -127,7 +128,7 @@ function H(e, t, n) {
 }
 function U(e) {
   let t = `` + e,
-    n = x.GetELanguageFallback(e);
+    n = w.GetELanguageFallback(e);
   return (e != n && (t += `_` + n), t);
 }
 var W = class {
@@ -164,7 +165,7 @@ var W = class {
     m_rgQueuedEventsClanIDs = [];
     m_rgQueuedEventsUniqueIDs = [];
     m_rgQueuedEventsForEditFlags = [];
-    m_QueuedEventTimeout = new v();
+    m_QueuedEventTimeout = new _();
     m_PendingInfoPromise;
     m_PendingInfoResolve;
     m_bLoadedFromConfig = !1;
@@ -174,23 +175,23 @@ var W = class {
         this.ValidateStoreDefault(t) &&
           t.forEach((e) => {
             if (e) {
-              let t = new y(e.clan_steamid),
+              let t = new v(e.clan_steamid),
                 n = this.InsertEventModelFromClanEventData(t, e);
               e.announcement_body &&
-                this.m_mapExistingEvents.set(C + e.announcement_body.gid, n);
+                this.m_mapExistingEvents.set(T + e.announcement_body.gid, n);
             }
           });
         let n = e(`partnereventstore`, `application_config`);
         this.ValidateStoreDefault(n) &&
           n.forEach((e) => {
             if (e) {
-              let t = new y(e.clan_steamid),
+              let t = new v(e.clan_steamid),
                 n = this.InsertEventModelFromClanEventData(t, e);
               e.announcement_body &&
                 !this.m_mapExistingEvents.has(
                   `old_announce_` + e.announcement_body.gid,
                 ) &&
-                this.m_mapExistingEvents.set(C + e.announcement_body.gid, n);
+                this.m_mapExistingEvents.set(T + e.announcement_body.gid, n);
             }
           });
         let r = e(`partnereventadjacents`, `application_config`);
@@ -267,9 +268,9 @@ var W = class {
     RegisterClanEvents(e) {
       if (e)
         for (let t of e) {
-          let e = w(t);
+          let e = x(t);
           if (!this.m_mapExistingEvents.has(e)) {
-            let e = new y(t.clan_steamid);
+            let e = new v(t.clan_steamid);
             this.InsertEventModelFromClanEventData(e, t);
           }
         }
@@ -289,7 +290,7 @@ var W = class {
       return (n.sort(this.DefaultEventSortFunction), n);
     }
     InsertEventModelFromClanEventData(e, t) {
-      let n = S(e, t);
+      let n = b(e, t);
       return (
         this.InsertUniqueEventGID(e.GetAccountID(), n.appid, n.GID),
         this.m_mapExistingEvents.set(n.GID, n),
@@ -303,7 +304,7 @@ var W = class {
       if ((e.jsondata.sale_num_headers ?? 0) > 1) {
         e.jsondata.localized_per_day_sales_header = [];
         for (let t = 0; t < (e.jsondata.sale_num_headers ?? 0); ++t)
-          e.jsondata.localized_per_day_sales_header.push(_([], 32, null));
+          e.jsondata.localized_per_day_sales_header.push(g([], 32, null));
         e.m_overrideCurrentDay = 0;
       } else e.m_overrideCurrentDay = void 0;
     }
@@ -454,9 +455,9 @@ var W = class {
           if (a?.data?.success == 1)
             i(() => {
               for (let e of a.data.events) {
-                let t = w(e);
+                let t = x(e);
                 if (!this.m_mapExistingEvents.has(t)) {
-                  let t = new y(e.clan_steamid);
+                  let t = new v(e.clan_steamid);
                   this.InsertEventModelFromClanEventData(n || t, e);
                 }
                 l.push(this.m_mapExistingEvents.get(t));
@@ -543,9 +544,9 @@ var W = class {
         let e = await z.default.get(s, { params: c });
         i(() => {
           for (let t of e.data.events) {
-            let e = w(t);
+            let e = x(t);
             if (!this.m_mapExistingEvents.has(e)) {
-              let e = new y(t.clan_steamid);
+              let e = new v(t.clan_steamid);
               this.InsertEventModelFromClanEventData(e, t);
             }
             o.push(this.m_mapExistingEvents.get(e));
@@ -577,9 +578,9 @@ var W = class {
       return (
         i(() => {
           for (let e of s.data.events) {
-            let t = w(e);
+            let t = x(e);
             if (!this.m_mapExistingEvents.has(t)) {
-              let t = new y(e.clan_steamid);
+              let t = new v(e.clan_steamid);
               this.InsertEventModelFromClanEventData(t, e);
             }
             let n = {
@@ -614,9 +615,9 @@ var W = class {
       return (
         i(() => {
           for (let e of f.data.events) {
-            let t = w(e);
+            let t = x(e);
             if (!this.m_mapExistingEvents.has(t)) {
-              let t = new y(e.clan_steamid);
+              let t = new v(e.clan_steamid);
               this.InsertEventModelFromClanEventData(t, e);
             }
             s.push(this.m_mapExistingEvents.get(t));
@@ -667,7 +668,7 @@ var W = class {
           this.m_mapExistingEvents.delete(e)),
         t &&
           (this.m_mapExistingEvents.has(`old_announce_` + t) &&
-            this.m_mapExistingEvents.delete(C + t),
+            this.m_mapExistingEvents.delete(T + t),
           this.m_mapAnnouncementBodyToEvent.has(t)))
       ) {
         let e = this.m_mapAnnouncementBodyToEvent.get(t);
@@ -718,7 +719,7 @@ var W = class {
         let e = await z.default.get(p, l);
         if (e.data.success !== 1) return;
         let t = e.data.event,
-          n = w(t);
+          n = x(t);
         if (
           !this.m_mapExistingEvents.has(n) ||
           (this.m_mapExistingEvents.get(n).rtime32_last_modified ?? 0) <
@@ -727,7 +728,7 @@ var W = class {
             (t.rtime_mod_reviewed ?? 0)
         ) {
           f(t.clan_steamid, `ClanSteamID is missing from data we received`);
-          let e = new y(t.clan_steamid);
+          let e = new v(t.clan_steamid);
           this.InsertEventModelFromClanEventData(e, t);
         }
         return this.m_mapExistingEvents.get(n);
@@ -747,7 +748,7 @@ var W = class {
         return this.m_mapExistingEvents.get(n);
       if (r) {
         if (this.m_mapExistingEvents.has(`old_announce_` + r))
-          return this.m_mapExistingEvents.get(C + r);
+          return this.m_mapExistingEvents.get(T + r);
         if (this.m_mapAnnouncementBodyToEvent.has(r)) {
           let e = this.m_mapAnnouncementBodyToEvent.get(r);
           if (e && this.m_mapExistingEvents.has(e))
@@ -833,7 +834,7 @@ var W = class {
       );
     }
     async HintLoadImportantUpdates() {
-      let e = b(36e5);
+      let e = C(36e5);
       if (e != this.m_tsUpdatedAppsQueryTime) {
         this.m_tsUpdatedAppsQueryTime = e;
         let t = { page: 1, numPerPage: 500, includeAnnouncements: !1 },
@@ -923,9 +924,9 @@ var W = class {
           e.forEach((e) => {
             if (e && e.data && e.data.events)
               for (let t of e.data.events) {
-                let e = w(t);
+                let e = x(t);
                 if (!this.m_mapExistingEvents.has(e)) {
-                  let e = new y(t.clan_steamid);
+                  let e = new v(t.clan_steamid);
                   this.InsertEventModelFromClanEventData(e, t);
                 }
                 r.push(this.m_mapExistingEvents.get(e));
@@ -1011,7 +1012,7 @@ A(`g_PartnerEventSummaryStore`, q);
 function J(e, t, n = !1) {
   let [r, i] = (0, j.useState)(() => K.GetClanEventModel(t)),
     [a, o] = (0, j.useState)(!0),
-    s = (0, j.useMemo)(() => y.InitFromClanID(e, d.EUNIVERSE), [e]);
+    s = (0, j.useMemo)(() => v.InitFromClanID(e, d.EUNIVERSE), [e]);
   return (
     (0, j.useEffect)(() => {
       !r &&
@@ -1021,7 +1022,7 @@ function J(e, t, n = !1) {
           .then(i)
           .finally(() => o(!1)));
     }, [s, t, r, e, n]),
-    g(n ? K.GetPartnerEventChangeCallback(t) : void 0, i),
+    y(n ? K.GetPartnerEventChangeCallback(t) : void 0, i),
     { eventModel: r, bLoading: a }
   );
 }

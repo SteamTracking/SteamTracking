@@ -116,6 +116,75 @@ var _ = [
       cssProperty: `--object-position`,
     },
   ],
+  _ = {};
+((_.arabic = () =>
+  _(() => import(`./chunk~df8277130c.js`), [], import.meta.url)),
+  (_.brazilian = () =>
+    _(() => import(`./chunk~624e62faa7.js`), [], import.meta.url)),
+  (_.bulgarian = () =>
+    _(() => import(`./chunk~2dab28bf00.js`), [], import.meta.url)),
+  (_.czech = () =>
+    _(() => import(`./chunk~5c580574d0.js`), [], import.meta.url)),
+  (_.danish = () =>
+    _(() => import(`./chunk~9cb9b8701f.js`), [], import.meta.url)),
+  (_.dutch = () =>
+    _(() => import(`./chunk~fad1e44128.js`), [], import.meta.url)),
+  (_.english = () =>
+    _(() => import(`./chunk~dff62a182b.js`), [], import.meta.url)),
+  (_.finnish = () =>
+    _(() => import(`./chunk~336bc0f543.js`), [], import.meta.url)),
+  (_.french = () =>
+    _(() => import(`./chunk~bc71fc4fa7.js`), [], import.meta.url)),
+  (_.german = () =>
+    _(() => import(`./chunk~ed5eab38d8.js`), [], import.meta.url)),
+  (_.greek = () =>
+    _(() => import(`./chunk~8bde6a9c1d.js`), [], import.meta.url)),
+  (_.hungarian = () =>
+    _(() => import(`./chunk~eef2431860.js`), [], import.meta.url)),
+  (_.indonesian = () =>
+    _(() => import(`./chunk~b945780e89.js`), [], import.meta.url)),
+  (_.italian = () =>
+    _(() => import(`./chunk~1755269fed.js`), [], import.meta.url)),
+  (_.japanese = () =>
+    _(() => import(`./chunk~da0b237224.js`), [], import.meta.url)),
+  (_.koreana = () =>
+    _(() => import(`./chunk~f087aedf6e.js`), [], import.meta.url)),
+  (_.latam = () =>
+    _(() => import(`./chunk~72dfb8f5d7.js`), [], import.meta.url)),
+  (_.malay = () =>
+    _(() => import(`./chunk~d239a1a2ed.js`), [], import.meta.url)),
+  (_.norwegian = () =>
+    _(() => import(`./chunk~8faa6628c1.js`), [], import.meta.url)),
+  (_.polish = () =>
+    _(() => import(`./chunk~d3ac1f45d5.js`), [], import.meta.url)),
+  (_.portuguese = () =>
+    _(() => import(`./chunk~6a2a9cc2f1.js`), [], import.meta.url)),
+  (_.romanian = () =>
+    _(() => import(`./chunk~1aecc8c977.js`), [], import.meta.url)),
+  (_.russian = () =>
+    _(() => import(`./chunk~b1220e7a02.js`), [], import.meta.url)),
+  (_.sc_schinese = () =>
+    _(() => import(`./chunk~9ca6b64b66.js`), [], import.meta.url)),
+  (_.schinese = () =>
+    _(() => import(`./chunk~99317c4a75.js`), [], import.meta.url)),
+  (_.spanish = () =>
+    _(() => import(`./chunk~b208e3a0b4.js`), [], import.meta.url)),
+  (_.swedish = () =>
+    _(() => import(`./chunk~210522a79f.js`), [], import.meta.url)),
+  (_.tchinese = () =>
+    _(() => import(`./chunk~8f5204043c.js`), [], import.meta.url)),
+  (_.thai = () =>
+    _(() => import(`./chunk~224f05f927.js`), [], import.meta.url)),
+  (_.turkish = () =>
+    _(() => import(`./chunk~4808d08850.js`), [], import.meta.url)),
+  (_.ukrainian = () =>
+    _(() => import(`./chunk~7eaca1a6b4.js`), [], import.meta.url)),
+  (_.vietnamese = () =>
+    _(() => import(`./chunk~9efd690e22.js`), [], import.meta.url)));
+async function _(_) {
+  if (_[_]) return await _[_]();
+}
+var _ = _(_),
   _ = `_1cm7q5EIecg-`,
   _ = `Tc4yvV-tBrk-`,
   _ = `LvN4qa-aH1Q-`,
@@ -682,13 +751,17 @@ var _ = _.createContext({
 function _() {
   return _.useContext(_).steamidOwner;
 }
+function _() {
+  return _.useContext(_).marketUnavailableMessage;
+}
 function _(_) {
-  let { steamidOwner: _, children: _ } = _,
+  let { steamidOwner: _, marketUnavailableMessage: _, children: _ } = _,
     _ = _.useMemo(
       () => ({
         steamidOwner: _,
+        marketUnavailableMessage: _,
       }),
-      [_],
+      [_, _],
     );
   return (0, _.jsx)(_.Provider, {
     value: _,
@@ -1054,16 +1127,25 @@ function _(_) {
       });
 }
 function _() {
-  let _ = _();
+  let _ = _(),
+    _ = _();
   return !_.logged_in || !_ || _ != _.steamid
     ? null
-    : (0, _.jsx)(_, {
-        children: (0, _.jsx)(_, {
-          color: `green`,
-          onClick: () => window.SellCurrentSelection(),
-          size: `1`,
-          children: _(`#SellOnMarket_SellThisItem`),
-        }),
+    : (0, _.jsxs)(_, {
+        direction: `column`,
+        gapY: `3`,
+        children: [
+          _,
+          (0, _.jsx)(_, {
+            children: (0, _.jsx)(_, {
+              color: `green`,
+              disabled: !!_,
+              onClick: () => window.SellCurrentSelection(),
+              size: `1`,
+              children: _(`#SellOnMarket_SellThisItem`),
+            }),
+          }),
+        ],
       });
 }
 function _(_, _, _) {
@@ -1279,20 +1361,47 @@ function _(_) {
   });
 }
 function _(_) {
-  let _ = _().appid,
+  let _ = _(),
+    _ = _.appid,
     { data: _ } = _({
       appid: _,
     }),
-    { data: _ } = _({
-      appid: _,
-    }),
+    { storeItem: _, strName: _ } = _(_, _.market_fee_app),
     _ = _ && _.community_icon ? _(_, `community_icon`) : void 0,
     _ = _(_);
   return {
     gameURL: _ ?? (_?.visible && _?.type !== 14 ? _ : void 0),
     iconURL: _,
-    strName: _?.name,
+    strName: _,
   };
+}
+function _(_, _) {
+  if (_ === 753 && _ !== _) return _;
+}
+function _(_, _) {
+  let _ = _(_, _),
+    { data: _ } = _(
+      _
+        ? {
+            appid: _,
+          }
+        : void 0,
+    ),
+    { data: _ } = _(
+      _
+        ? {
+            appid: _,
+          }
+        : void 0,
+    ),
+    _ = _?.name;
+  return (
+    _?.name && (_ = _(`#ItemDescription_CommunityItemGameName`, _.name)),
+    {
+      storeItem: _ ?? _,
+      strName: _,
+    }
+  );
 }
 function _(_) {
   let { gameURL: _, strName: _ } = _(_.hrefGame);

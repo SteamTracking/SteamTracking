@@ -1,7 +1,7 @@
 /**** (c) Valve Corporation. Use is governed by the terms of the Steam Subscriber Agreement http://store.steampowered.com/subscriber_agreement/.
  ****/
 
-import { vx as e } from "./main.js";
+import { Lx as e } from "./main.js";
 function t(t, n) {
   if (t?.asset_url_format && typeof t[n] == `string`)
     return (

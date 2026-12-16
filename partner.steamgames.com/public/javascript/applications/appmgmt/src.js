@@ -5,15 +5,14 @@ import {
   A as e,
   At as t,
   cn as n,
-  kt as r,
-  nn as i,
-  rn as a,
-  t as o,
-  tn as s,
-  vt as c,
-  wt as l,
+  nn as r,
+  rn as i,
+  t as a,
+  tn as o,
+  vt as s,
+  wt as c,
 } from "./chunk~de7f2df91c.js";
-function u(e, t = 0, n = Math.random) {
+function l(e, t = 0, n = Math.random) {
   if (e?.length > 1) {
     let r = t > 0 ? Math.min(t, e.length) : e.length;
     for (; r !== 0;) {
@@ -25,25 +24,25 @@ function u(e, t = 0, n = Math.random) {
   }
   return e;
 }
-function d(e, t) {
+function u(e, t) {
   let n = e.slice();
-  return (u(n), n.slice(0, t));
+  return (l(n), n.slice(0, t));
 }
-function f(e, t, n) {
+function d(e, t, n) {
   if (t >= 0 && n >= 0) {
     let r = e.splice(t, 1)[0];
     n >= e.length ? (e[n] = r) : e.splice(n, 0, r);
   }
   return e;
 }
-function p(e, t) {
-  return m(e, (e) => t == e);
+function f(e, t) {
+  return p(e, (e) => t == e);
 }
-function m(e, t) {
+function p(e, t) {
   let n = e.findIndex(t);
   return n >= 0 && (e.splice(n, 1), !0);
 }
-function h(e, t) {
+function m(e, t) {
   let n = 0,
     r = e.length - 1;
   for (; n <= r;) {
@@ -59,11 +58,11 @@ function h(e, t) {
   }
   return r;
 }
-function g(e, t, n) {
-  let r = h(e, (e) => n(t, e));
+function h(e, t, n) {
+  let r = m(e, (e) => n(t, e));
   e.splice(r + 1, 0, t);
 }
-function _(e, t, n) {
+function g(e, t, n) {
   return e
     ? e.length < t
       ? e.concat(Array(t - e.length).fill(n))
@@ -73,17 +72,17 @@ function _(e, t, n) {
       ),
       []);
 }
-function v(e) {
+function _(e) {
   return Array.from(new Set(e));
 }
-function ee(e, t) {
+function v(e, t) {
   let n = Math.min(e.length, t.length);
   return Array.from({ length: n }, (n, r) => [e[r], t[r]]);
 }
-function te(e, t) {
+function y(e, t) {
   return e.reduce((e, n) => (e.set(t(n), n), e), new Map());
 }
-function y(e, t, n = !0) {
+function ee(e, t, n = !0) {
   return !e || e.length == 0
     ? e
     : t
@@ -94,7 +93,10 @@ function y(e, t, n = !0) {
           return r == i ? 0 : n ? (r < i ? -1 : 1) : r > i ? -1 : 1;
         });
 }
-function b(e, t, n) {
+function b(e) {
+  return e.filter((e) => e != null);
+}
+function x(e, t, n) {
   return {
     get() {
       let e = n.value.bind(this);
@@ -106,14 +108,14 @@ function b(e, t, n) {
     },
   };
 }
-var x = class {
+var S = class {
     m_vecCallbacks = [];
     Register(e) {
       return (
         this.m_vecCallbacks.push(e),
         {
           Unregister: () => {
-            p(this.m_vecCallbacks, e);
+            f(this.m_vecCallbacks, e);
           },
         }
       );
@@ -137,7 +139,7 @@ var x = class {
       });
     }
   },
-  ne = a((e, t) => {
+  te = i((e, t) => {
     (function () {
       var e = {}.hasOwnProperty;
       function n() {
@@ -174,15 +176,13 @@ var x = class {
           : (window.classNames = n);
     })();
   }),
-  S = n(t(), 1),
-  C = n(ne(), 1),
-  w = class {
+  C = class {
     m_sName;
     m_fnIdGenerator = void 0;
     constructor(e, t) {
       ((this.m_sName = e),
         (this.m_fnIdGenerator = t),
-        T.Get().RegisterLogName(e));
+        w.Get().RegisterLogName(e));
     }
     Debug(...e) {
       this.Log(0, ...e);
@@ -200,25 +200,25 @@ var x = class {
       e || this.Log(3, `Assertion failed:`, ...t);
     }
     IsDebugEnabled() {
-      return T.Get().IsDebugLogEnabled(this.m_sName);
+      return w.Get().IsDebugLogEnabled(this.m_sName);
     }
     Log(e, ...t) {
-      let n = T.Get().IsDebugLogEnabled(this.m_sName);
+      let n = w.Get().IsDebugLogEnabled(this.m_sName);
       if (e == 0 && !n) return;
       let r = this.m_sName,
         i = this.m_fnIdGenerator?.() ?? null;
       i != null && (r += ` (` + i + `)`);
-      let a = T.Get().IncludeBacktraceInLog,
-        o = T.Get().AllowCSSInLogStyling;
-      oe(e, n, a, o, r, this.m_sName, ...t);
+      let a = w.Get().IncludeBacktraceInLog,
+        o = w.Get().AllowCSSInLogStyling;
+      ae(e, n, a, o, r, this.m_sName, ...t);
     }
   };
-(e([b], w.prototype, `Debug`, null),
-  e([b], w.prototype, `Info`, null),
-  e([b], w.prototype, `Warning`, null),
-  e([b], w.prototype, `Error`, null),
-  e([b], w.prototype, `Assert`, null));
-var T = class e {
+(e([x], C.prototype, `Debug`, null),
+  e([x], C.prototype, `Info`, null),
+  e([x], C.prototype, `Warning`, null),
+  e([x], C.prototype, `Error`, null),
+  e([x], C.prototype, `Assert`, null));
+var w = class e {
   static k_EnabledLogNames_StorageKey = `EnabledWebLogs`;
   static k_IncludeBacktraceInLog_StorageKey = `IncludeBacktraceInLog`;
   static k_AllowCSSInLogColors_StorageKey = `AllowCSSInLogColors`;
@@ -226,13 +226,13 @@ var T = class e {
   m_setEnabledDebugLogs = new Set();
   m_bIncludeBacktraceInLog = !1;
   m_bAllowCSSInLogStyling = !0;
-  m_SettingsChangedCallback = new x();
+  m_SettingsChangedCallback = new S();
   m_bLoading = !0;
   constructor() {
     this.LoadSettings();
   }
   LogAsLogManager(...e) {
-    oe(
+    ae(
       1,
       !0,
       this.IncludeBacktraceInLog,
@@ -368,15 +368,15 @@ var T = class e {
     return Array.from(this.LogNames).sort();
   }
 };
-function re(e) {
+function ne(e) {
   let t = 0;
   for (let n = 0; n < e.length; n++) t = e.charCodeAt(n) + ((t << 5) - t);
   return [(t | 0) & 255, (t >> 8) & 255, (t >> 16) & 255];
 }
-function ie(e) {
+function re(e) {
   return (e[0] * 299 + e[1] * 587 + e[2] * 114) / 1e3 >= 128;
 }
-function ae(e) {
+function ie(e) {
   switch (e) {
     case 0:
       return String.fromCodePoint(128027);
@@ -388,17 +388,17 @@ function ae(e) {
       return String.fromCodePoint(128165);
   }
 }
-function oe(e, t, n, r, i, a, ...o) {
+function ae(e, t, n, r, i, a, ...o) {
   let s = i;
-  n && (s = ae(e) + ` ` + s);
+  n && (s = ie(e) + ` ` + s);
   let c;
   if (r && t) {
-    let e = re(a).map((e, t) =>
+    let e = ne(a).map((e, t) =>
         Math.round(
           Math.max(0, Math.min(255, ((e / 255 - 0.5) * 0.8 + 0.15) * 255)),
         ),
       ),
-      t = ie(e),
+      t = re(e),
       n = o.length >= 1 && typeof o[0] == `string` && o[0].includes(`%c`),
       r = n && o.shift();
     c = [
@@ -426,62 +426,63 @@ function oe(e, t, n, r, i, a, ...o) {
         console.clogerror ? console.clogerror(3, ...c) : console.error(...c);
     }
 }
-((window.DebugLogEnable = (...e) => T.Get().SetDebugLogsEnabled(!0, ...e)),
-  (window.DebugLogDisable = (...e) => T.Get().SetDebugLogsEnabled(!1, ...e)),
-  (window.DebugLogEnableAll = () => T.Get().SetAllDebugLogsEnabled(!0)),
-  (window.DebugLogDisableAll = () => T.Get().SetAllDebugLogsEnabled(!1)),
-  (window.DebugLogEnableBacktrace = () => T.Get().SetIncludeBacktraceInLog(!0)),
+((window.DebugLogEnable = (...e) => w.Get().SetDebugLogsEnabled(!0, ...e)),
+  (window.DebugLogDisable = (...e) => w.Get().SetDebugLogsEnabled(!1, ...e)),
+  (window.DebugLogEnableAll = () => w.Get().SetAllDebugLogsEnabled(!0)),
+  (window.DebugLogDisableAll = () => w.Get().SetAllDebugLogsEnabled(!1)),
+  (window.DebugLogEnableBacktrace = () => w.Get().SetIncludeBacktraceInLog(!0)),
   (window.DebugLogDisableBacktrace = () =>
-    T.Get().SetIncludeBacktraceInLog(!1)),
-  (window.DebugLogNames = () => T.Get().GetLogNames()),
-  (window.DebugLogEnabled = (...e) => T.Get().PrintEnabledLogs(...e)),
+    w.Get().SetIncludeBacktraceInLog(!1)),
+  (window.DebugLogNames = () => w.Get().GetLogNames()),
+  (window.DebugLogEnabled = (...e) => w.Get().PrintEnabledLogs(...e)),
   (window.EnableSteamConsole = (e = !0) =>
-    T.Get().SetDebugLogEnabled(`SteamClient`, e)));
-var E = (function (e) {
-  return (
-    (e[(e.INVALID = 0)] = `INVALID`),
-    (e[(e.OK = 1)] = `OK`),
-    (e[(e.CANCEL = 2)] = `CANCEL`),
-    (e[(e.SECONDARY = 3)] = `SECONDARY`),
-    (e[(e.OPTIONS = 4)] = `OPTIONS`),
-    (e[(e.BUMPER_LEFT = 5)] = `BUMPER_LEFT`),
-    (e[(e.BUMPER_RIGHT = 6)] = `BUMPER_RIGHT`),
-    (e[(e.TRIGGER_LEFT = 7)] = `TRIGGER_LEFT`),
-    (e[(e.TRIGGER_RIGHT = 8)] = `TRIGGER_RIGHT`),
-    (e[(e.DIR_UP = 9)] = `DIR_UP`),
-    (e[(e.DIR_DOWN = 10)] = `DIR_DOWN`),
-    (e[(e.DIR_LEFT = 11)] = `DIR_LEFT`),
-    (e[(e.DIR_RIGHT = 12)] = `DIR_RIGHT`),
-    (e[(e.SELECT = 13)] = `SELECT`),
-    (e[(e.START = 14)] = `START`),
-    (e[(e.LSTICK_CLICK = 15)] = `LSTICK_CLICK`),
-    (e[(e.RSTICK_CLICK = 16)] = `RSTICK_CLICK`),
-    (e[(e.LSTICK_TOUCH = 17)] = `LSTICK_TOUCH`),
-    (e[(e.RSTICK_TOUCH = 18)] = `RSTICK_TOUCH`),
-    (e[(e.LPAD_TOUCH = 19)] = `LPAD_TOUCH`),
-    (e[(e.LPAD_CLICK = 20)] = `LPAD_CLICK`),
-    (e[(e.RPAD_TOUCH = 21)] = `RPAD_TOUCH`),
-    (e[(e.RPAD_CLICK = 22)] = `RPAD_CLICK`),
-    (e[(e.REAR_LEFT_UPPER = 23)] = `REAR_LEFT_UPPER`),
-    (e[(e.REAR_LEFT_LOWER = 24)] = `REAR_LEFT_LOWER`),
-    (e[(e.REAR_RIGHT_UPPER = 25)] = `REAR_RIGHT_UPPER`),
-    (e[(e.REAR_RIGHT_LOWER = 26)] = `REAR_RIGHT_LOWER`),
-    (e[(e.STEAM_GUIDE = 27)] = `STEAM_GUIDE`),
-    (e[(e.STEAM_QUICK_MENU = 28)] = `STEAM_QUICK_MENU`),
-    (e[(e.DUMMY_INPUT = 29)] = `DUMMY_INPUT`),
-    e
-  );
-})({});
+    w.Get().SetDebugLogEnabled(`SteamClient`, e)));
+var T = (function (e) {
+    return (
+      (e[(e.INVALID = 0)] = `INVALID`),
+      (e[(e.OK = 1)] = `OK`),
+      (e[(e.CANCEL = 2)] = `CANCEL`),
+      (e[(e.SECONDARY = 3)] = `SECONDARY`),
+      (e[(e.OPTIONS = 4)] = `OPTIONS`),
+      (e[(e.BUMPER_LEFT = 5)] = `BUMPER_LEFT`),
+      (e[(e.BUMPER_RIGHT = 6)] = `BUMPER_RIGHT`),
+      (e[(e.TRIGGER_LEFT = 7)] = `TRIGGER_LEFT`),
+      (e[(e.TRIGGER_RIGHT = 8)] = `TRIGGER_RIGHT`),
+      (e[(e.DIR_UP = 9)] = `DIR_UP`),
+      (e[(e.DIR_DOWN = 10)] = `DIR_DOWN`),
+      (e[(e.DIR_LEFT = 11)] = `DIR_LEFT`),
+      (e[(e.DIR_RIGHT = 12)] = `DIR_RIGHT`),
+      (e[(e.SELECT = 13)] = `SELECT`),
+      (e[(e.START = 14)] = `START`),
+      (e[(e.LSTICK_CLICK = 15)] = `LSTICK_CLICK`),
+      (e[(e.RSTICK_CLICK = 16)] = `RSTICK_CLICK`),
+      (e[(e.LSTICK_TOUCH = 17)] = `LSTICK_TOUCH`),
+      (e[(e.RSTICK_TOUCH = 18)] = `RSTICK_TOUCH`),
+      (e[(e.LPAD_TOUCH = 19)] = `LPAD_TOUCH`),
+      (e[(e.LPAD_CLICK = 20)] = `LPAD_CLICK`),
+      (e[(e.RPAD_TOUCH = 21)] = `RPAD_TOUCH`),
+      (e[(e.RPAD_CLICK = 22)] = `RPAD_CLICK`),
+      (e[(e.REAR_LEFT_UPPER = 23)] = `REAR_LEFT_UPPER`),
+      (e[(e.REAR_LEFT_LOWER = 24)] = `REAR_LEFT_LOWER`),
+      (e[(e.REAR_RIGHT_UPPER = 25)] = `REAR_RIGHT_UPPER`),
+      (e[(e.REAR_RIGHT_LOWER = 26)] = `REAR_RIGHT_LOWER`),
+      (e[(e.STEAM_GUIDE = 27)] = `STEAM_GUIDE`),
+      (e[(e.STEAM_QUICK_MENU = 28)] = `STEAM_QUICK_MENU`),
+      (e[(e.DUMMY_INPUT = 29)] = `DUMMY_INPUT`),
+      e
+    );
+  })({}),
+  E = n(t(), 1);
 function D(e, t) {
   e != null &&
     (typeof e == `function` ? e(t) : `current` in e && (e.current = t));
 }
-function se(...e) {
-  return S.useCallback((t) => {
+function oe(...e) {
+  return E.useCallback((t) => {
     for (let n of e) D(n, t);
   }, e);
 }
-function ce(...e) {
+function se(...e) {
   if (e && e.length !== 0)
     return e.length === 1
       ? e[0]
@@ -491,33 +492,33 @@ function ce(...e) {
             else return;
           });
 }
-function le(e, t) {
-  let n = S.useRef(void 0);
-  return S.useCallback((t) => {
+function ce(e, t) {
+  let n = E.useRef(void 0);
+  return E.useCallback((t) => {
     (n.current && n.current(), (n.current = e(t)));
   }, t);
 }
-function ue(e) {
-  let t = S.useRef(null);
-  return { refWithValue: t, refForElement: se(e, t) };
+function le(e) {
+  let t = E.useRef(null);
+  return { refWithValue: t, refForElement: oe(e, t) };
 }
-function de(e, t) {
-  let n = S.useRef(!1);
-  (S.useLayoutEffect(
+function ue(e, t) {
+  let n = E.useRef(!1);
+  (E.useLayoutEffect(
     () => () => {
       n.current && D(e, void 0);
     },
     [e],
   ),
-    S.useLayoutEffect(() => {
+    E.useLayoutEffect(() => {
       (t || n.current) && (D(e, t), (n.current = !!t));
     }, [e, t]));
 }
-function fe(e) {
+function de(e) {
   return typeof e == `object` && !!e && `value` in e;
 }
-function pe(e, t) {
-  return fe(e) && fe(t)
+function fe(e, t) {
+  return de(e) && de(t)
     ? e.value === t.value &&
         !!e.bShowOnLeft == !!t.bShowOnLeft &&
         !!e.bShowOnFloatingVRFooter == !!t.bShowOnFloatingVRFooter
@@ -533,44 +534,44 @@ var O = (function (e) {
     e
   );
 })({});
-(E.OK, E.CANCEL, E.SECONDARY, E.OPTIONS, E.START);
+(T.OK, T.CANCEL, T.SECONDARY, T.OPTIONS, T.START);
 function k(e, t, n) {
-  return (e.addEventListener(t, n), () => me(e, t, n));
+  return (e.addEventListener(t, n), () => pe(e, t, n));
 }
-function me(e, t, n) {
+function pe(e, t, n) {
   e.removeEventListener(t, n);
 }
-function he(e, t) {
+function me(e, t) {
   return k(e, `vgp_onbuttondown`, t);
 }
-function ge(e, t) {
+function he(e, t) {
   return k(e, `vgp_onbuttonup`, t);
 }
-function _e(e, t) {
+function ge(e, t) {
   return k(e, `vgp_onok`, A(t));
 }
-function ve(e, t) {
+function _e(e, t) {
   return k(e, `vgp_oncancel`, A(t));
 }
-function ye(e, t) {
+function ve(e, t) {
   return k(e, `vgp_onsecondaryaction`, A(t));
 }
-function be(e, t) {
+function ye(e, t) {
   return k(e, `vgp_onoptions`, A(t));
 }
-function xe(e, t) {
+function be(e, t) {
   return k(e, `vgp_onmenu`, A(t));
 }
-function Se(e, t) {
+function xe(e, t) {
   return k(e, `vgp_ondirection`, A(t));
 }
-function Ce(e, t) {
+function Se(e, t) {
   return k(e, `vgp_onfocus`, t);
 }
-function we(e, t) {
+function Ce(e, t) {
   return k(e, `vgp_onblur`, t);
 }
-function Te(e, t) {
+function we(e, t) {
   return k(e, `vgp_requestfocus`, A(t));
 }
 function A(e) {
@@ -578,7 +579,7 @@ function A(e) {
     e(t) !== !1 && (t.stopPropagation(), t.preventDefault());
   };
 }
-function Ee(e) {
+function Te(e) {
   let {
       onOKActionDescription: t,
       onCancelActionDescription: n,
@@ -589,18 +590,17 @@ function Ee(e) {
     } = e,
     s = { ...o };
   return (
-    t !== void 0 && (s[E.OK] = t),
-    n !== void 0 && (s[E.CANCEL] = n),
-    r !== void 0 && (s[E.SECONDARY] = r),
-    i !== void 0 && (s[E.OPTIONS] = i),
-    a !== void 0 && (s[E.START] = a),
+    t !== void 0 && (s[T.OK] = t),
+    n !== void 0 && (s[T.CANCEL] = n),
+    r !== void 0 && (s[T.SECONDARY] = r),
+    i !== void 0 && (s[T.OPTIONS] = i),
+    a !== void 0 && (s[T.START] = a),
     s
   );
 }
-var j = c(),
-  De = new w(`FocusHistory`),
-  Oe = De.Debug,
-  M = class e {
+var Ee = new C(`FocusHistory`),
+  De = Ee.Debug,
+  j = class e {
     m_root;
     constructor(e) {
       this.m_root = e;
@@ -631,84 +631,84 @@ var j = c(),
       });
     }
     static RestoreSerializedNavNode(t, n, r = 0) {
-      let { sNavKey: i, iActiveChild: a = -1, rgChildren: o } = n;
-      (i && s(i == t.NavKey, `navkey mismatch`), t.SetActiveChild(a));
-      let c = De.IsDebugEnabled() ? `[${t.Tree.id}]${Ne(r)}` : ``;
-      if (o && o.length) {
+      let { sNavKey: i, iActiveChild: a = -1, rgChildren: s } = n;
+      (i && o(i == t.NavKey, `navkey mismatch`), t.SetActiveChild(a));
+      let c = Ee.IsDebugEnabled() ? `[${t.Tree.id}]${Me(r)}` : ``;
+      if (s && s.length) {
         let [n] = t.GetChildren();
-        if (a != -1 && De.IsDebugEnabled()) {
-          let e = o.length != n.length;
-          Oe(
-            `${c}Restoring node ${t.NavKey} which had active child ${a} of ${o.length}${e ? `- now ${n.length} children.` : ``}`,
+        if (a != -1 && Ee.IsDebugEnabled()) {
+          let e = s.length != n.length;
+          De(
+            `${c}Restoring node ${t.NavKey} which had active child ${a} of ${s.length}${e ? `- now ${n.length} children.` : ``}`,
           );
         }
         let i = new Map();
         n.forEach((e) => {
           e.NavKey && i.set(e.NavKey, e);
         });
-        for (let t of o) {
+        for (let t of s) {
           if (!t.sNavKey) continue;
           let n = i.get(t.sNavKey);
           n && e.RestoreSerializedNavNode(n, t, r + 1);
         }
-        if (a != -1 && o[a]?.sNavKey) {
-          let e = i.get(o[a].sNavKey);
-          (Oe(
-            `${c}Restoring node ${t.NavKey}, child with focus: ${o[a].sNavKey} ${e === void 0 ? `MISSING!!` : ``}`,
+        if (a != -1 && s[a]?.sNavKey) {
+          let e = i.get(s[a].sNavKey);
+          (De(
+            `${c}Restoring node ${t.NavKey}, child with focus: ${s[a].sNavKey} ${e === void 0 ? `MISSING!!` : ``}`,
           ),
             e && t.SetActiveChild(n.indexOf(e)));
         }
-        let s = 0,
+        let o = 0,
           l = 0;
-        for (; s < n.length && l < o.length;) {
-          for (; s < n.length && n[s].NavKey;) s++;
-          for (; l < o.length && o[l].sNavKey;) l++;
-          if (s >= n.length || l >= o.length) break;
-          (e.RestoreSerializedNavNode(n[s], o[l], r + 1), s++, l++);
+        for (; o < n.length && l < s.length;) {
+          for (; o < n.length && n[o].NavKey;) o++;
+          for (; l < s.length && s[l].sNavKey;) l++;
+          if (o >= n.length || l >= s.length) break;
+          (e.RestoreSerializedNavNode(n[o], s[l], r + 1), o++, l++);
         }
       }
     }
   };
-function ke(e) {
-  return M.SerializeNavState(e, !0, !1);
+function Oe(e) {
+  return j.SerializeNavState(e, !0, !1);
 }
-function Ae(e, t, n = 0) {
-  return M.RestoreSerializedNavState(e, t, n);
+function ke(e, t, n = 0) {
+  return j.RestoreSerializedNavState(e, t, n);
 }
-var je = class extends M {
+var Ae = class extends j {
     m_rgHistory = [];
     PushState() {
-      this.m_rgHistory.push(M.SerializeNavState(this.m_root));
+      this.m_rgHistory.push(j.SerializeNavState(this.m_root));
     }
     PopState(e = 0) {
       this.m_rgHistory.length &&
-        M.RestoreSerializedNavState(this.m_root, this.m_rgHistory.pop(), e);
+        j.RestoreSerializedNavState(this.m_root, this.m_rgHistory.pop(), e);
     }
   },
-  Me = class extends M {
+  je = class extends j {
     m_mapHistory = new Map();
     SaveState(e) {
-      this.m_mapHistory.set(e, M.SerializeNavState(this.m_root));
+      this.m_mapHistory.set(e, j.SerializeNavState(this.m_root));
     }
     RestoreState(e, t = 0) {
       let n = this.m_mapHistory.get(e);
       return n
         ? (console.log(`Restoring history for state ${e}`),
-          M.RestoreSerializedNavState(this.m_root, n, t),
+          j.RestoreSerializedNavState(this.m_root, n, t),
           !0)
         : !1;
     }
   };
-function Ne(e) {
+function Me(e) {
   if (e == 0) return ``;
   let t = ``;
   for (let n = 0; n < e; n++) t += `*`;
   return ((t += ` `), t);
 }
-function Pe(e) {
+function Ne(e) {
   return e != null && e.focus !== void 0;
 }
-function Fe(e, t) {
+function Pe(e, t) {
   let n = 0,
     r = 0;
   return (
@@ -721,14 +721,14 @@ function Fe(e, t) {
     Math.sqrt(n * n + r * r)
   );
 }
-function Ie(e) {
+function Fe(e) {
   let t;
   return (e && (t = e.ownerDocument.defaultView), t);
 }
-function Le(e, t) {
+function Ie(e, t) {
   let n = e?.parentElement;
   for (; n;) {
-    if (Pe(n)) {
+    if (Ne(n)) {
       let e = window.getComputedStyle(n);
       if (
         e.position == `fixed` ||
@@ -741,36 +741,36 @@ function Le(e, t) {
     }
     n = n.parentElement;
   }
-  return Pe(n) ? n : null;
+  return Ne(n) ? n : null;
 }
-function Re(e, t) {
+function Le(e, t) {
   let n = e;
   for (; n;) {
     if (t(n)) return n;
     n = n.parentElement;
   }
 }
-function ze(e, t) {
+function Re(e, t) {
   if (!(`ownerDocument` in e)) return !0;
   let n = e.ownerDocument.defaultView.getComputedStyle(e),
     r = t === `x` ? n.overflowX : n.overflowY;
   return r === `auto` || r === `scroll`;
 }
-var N = { x: `y`, y: `x` };
-function Be() {
+var M = { x: `y`, y: `x` };
+function ze() {
   return { x: 0, y: 0 };
 }
-function Ve(e, t) {
+function Be(e, t) {
   return e.x * t.x + e.y * t.y;
 }
-function He(e, t) {
+function Ve(e, t) {
   return { x: t.x - e.x, y: t.y - e.y };
 }
-function Ue(e, t) {
-  let n = He(e, t);
-  return Math.sqrt(Ve(n, n));
+function He(e, t) {
+  let n = Ve(e, t);
+  return Math.sqrt(Be(n, n));
 }
-var We = class {
+var Ue = class {
   SyncStore(e) {
     return this.Subscribe(e).Unsubscribe;
   }
@@ -778,16 +778,16 @@ var We = class {
     return this.Value;
   }
 };
-(e([b], We.prototype, `SyncStore`, null),
-  e([b], We.prototype, `GetValue`, null));
-var Ge = class extends We {},
-  Ke = class extends Ge {
+(e([x], Ue.prototype, `SyncStore`, null),
+  e([x], Ue.prototype, `GetValue`, null));
+var We = class extends Ue {},
+  Ge = class extends We {
     m_callbacks;
     m_currentValue;
     m_fnEquals;
     constructor(e, t) {
       (super(),
-        (this.m_callbacks = new x()),
+        (this.m_callbacks = new S()),
         (this.m_currentValue = e),
         (this.m_fnEquals = t));
     }
@@ -807,10 +807,10 @@ var Ge = class extends We {},
       return this.m_callbacks.CountRegistered();
     }
   };
-function qe(e, t) {
-  return new Ke(e, t);
+function Ke(e, t) {
+  return new Ge(e, t);
 }
-var Je = class {
+var qe = class {
   m_schTimer;
   m_fnCallback;
   m_fnOnCancel;
@@ -846,8 +846,8 @@ var Je = class {
     (this.Reset(), e?.());
   }
 };
-e([b], Je.prototype, `ScheduledInternal`, null);
-var Ye = class {
+e([x], qe.prototype, `ScheduledInternal`, null);
+var Je = class {
     m_rgListeners = [];
     AddEventListener(e, t, n) {
       (e.addEventListener(t, n),
@@ -859,13 +859,13 @@ var Ye = class {
       this.m_rgListeners = [];
     }
   },
-  Xe = class {
+  Ye = class {
     m_vecCallbacks = [];
     Push(e) {
       this.m_vecCallbacks.push(e);
     }
     PushArrayRemove(e, t) {
-      this.m_vecCallbacks.push(() => p(e, t));
+      this.m_vecCallbacks.push(() => f(e, t));
     }
     Unregister() {
       for (let e of this.m_vecCallbacks) e();
@@ -875,8 +875,8 @@ var Ye = class {
       return this.Unregister;
     }
   };
-e([b], Xe.prototype, `Unregister`, null);
-function Ze(e, t, n) {
+e([x], Ye.prototype, `Unregister`, null);
+function Xe(e, t, n) {
   return e == null || t == null
     ? e === t
     : typeof e != `object` ||
@@ -886,18 +886,18 @@ function Ze(e, t, n) {
       : ((n ??= (e, t) => e === t),
         Object.keys(e).every((r) => t.hasOwnProperty(r) && n(e[r], t[r])));
 }
-function Qe(e, t) {
+function Ze(e, t) {
   let n = t.lastIndexOf(`.`);
   if (n == -1) return !1;
   let r = t.substring(0, n),
     i = t.substring(n + 1),
-    a = et(e, r);
+    a = $e(e, r);
   return a !== null && typeof a[i] == `function`;
 }
-function $e(e) {
-  return Qe(window, e);
+function Qe(e) {
+  return Ze(window, e);
 }
-function et(e, t) {
+function $e(e, t) {
   let n = (e) => e && typeof e == `object`,
     r = e?.SteamClient;
   for (let e of t.split(`.`)) {
@@ -906,12 +906,12 @@ function et(e, t) {
   }
   return n(r) ? r : null;
 }
-function P(e) {
+function N(e) {
   return e != null && e.focus !== void 0;
 }
-function tt(e) {
+function et(e) {
   if (!e.clientX && !e.clientY && !e.screenX && !e.screenY) return !0;
-  if (e.relatedTarget) return !nt(e.currentTarget, e.relatedTarget);
+  if (e.relatedTarget) return !tt(e.currentTarget, e.relatedTarget);
   {
     let t = e.currentTarget.getBoundingClientRect();
     return e.clientX <= t.left ||
@@ -924,7 +924,7 @@ function tt(e) {
       : !1;
   }
 }
-function nt(e, t) {
+function tt(e, t) {
   let n = t;
   for (; n;) {
     if (
@@ -937,7 +937,7 @@ function nt(e, t) {
   }
   return !1;
 }
-function rt(e, t) {
+function nt(e, t) {
   let n = 0,
     r = 0;
   return (
@@ -950,7 +950,7 @@ function rt(e, t) {
     Math.sqrt(n * n + r * r)
   );
 }
-function it(e, t) {
+function rt(e, t) {
   return {
     top: e.screenTop + t.top,
     bottom: e.screenTop + t.bottom,
@@ -958,7 +958,7 @@ function it(e, t) {
     right: e.screenLeft + t.right,
   };
 }
-function at(e) {
+function it(e) {
   let t = 1,
     n = e;
   for (; n != null && n.tagName != `HTML`;) {
@@ -971,18 +971,18 @@ function at(e) {
   }
   return t;
 }
-function ot(e) {
+function at(e) {
   let t;
   return (
-    e && P(e.currentTarget) && (t = e.currentTarget.ownerDocument.defaultView),
+    e && N(e.currentTarget) && (t = e.currentTarget.ownerDocument.defaultView),
     t
   );
 }
-function st(e) {
+function ot(e) {
   let t;
   return (e && (t = e.ownerDocument.defaultView), t);
 }
-function ct(e) {
+function st(e) {
   let t = window.top ?? window,
     n = t.document,
     r = n.createElement(`textarea`);
@@ -992,7 +992,7 @@ function ct(e) {
     r.select());
   try {
     if (
-      (Qe(t, `Browser.NotifyUserActivation`) &&
+      (Ze(t, `Browser.NotifyUserActivation`) &&
         t.SteamClient.Browser.NotifyUserActivation(),
       !n.execCommand(`copy`))
     )
@@ -1003,10 +1003,10 @@ function ct(e) {
     n.body.removeChild(r);
   }
 }
-function lt(e) {
-  (e.startsWith(`steam://openurl/`) && (e = e.slice(16)), ct(e));
+function ct(e) {
+  (e.startsWith(`steam://openurl/`) && (e = e.slice(16)), st(e));
 }
-function ut(e) {
+function lt(e) {
   let t = e.ownerDocument;
   return !!(
     t.fullscreen ||
@@ -1015,7 +1015,7 @@ function ut(e) {
     t.msFullscreenElement
   );
 }
-function dt(e, t) {
+function ut(e, t) {
   let n = e;
   return n.requestFullscreen
     ? (n.requestFullscreen(), !0)
@@ -1029,7 +1029,7 @@ function dt(e, t) {
             ? (n.msRequestFullscreen(), !0)
             : !1;
 }
-function ft(e) {
+function dt(e) {
   let t = e.ownerDocument;
   t.exitFullscreen
     ? t.exitFullscreen()
@@ -1041,21 +1041,21 @@ function ft(e) {
           ? t.mozCancelFullScreen()
           : t.msExitFullscreen && t.msExitFullscreen();
 }
-function pt(e, t) {
+function ft(e, t) {
   let n = e;
   return (
     (n.lastModifiedDate = new Date()), (n.name = t || Date.now().toString()), e
   );
 }
-function mt(e, t, n) {
+function pt(e, t, n) {
   let r = t.parentElement;
   for (; r && r !== e && !r.hasAttribute(n);) r = r.parentElement;
   return r || e;
 }
-function ht(e, t) {
+function mt(e, t) {
   let n = e?.parentElement;
   for (; n;) {
-    if (P(n)) {
+    if (N(n)) {
       if (!t || t == `x`) {
         let e = window.getComputedStyle(n);
         if (
@@ -1077,19 +1077,19 @@ function ht(e, t) {
     }
     n = n.parentElement;
   }
-  return P(n) ? n : null;
+  return N(n) ? n : null;
 }
-function gt(e, t) {
+function ht(e, t) {
   let n = e;
   for (; n;) {
     if (t(n)) return n;
     n = n.parentElement;
   }
 }
-function _t() {
-  return vt(document);
+function gt() {
+  return _t(document);
 }
-function vt(e) {
+function _t(e) {
   let t = {};
   return (
     e.querySelectorAll(`link[rel="stylesheet"]`).forEach((e) => {
@@ -1098,10 +1098,10 @@ function vt(e) {
     t
   );
 }
-function yt(e, t) {
-  bt(e.document, t, !0);
+function vt(e, t) {
+  yt(e.document, t, !0);
 }
-function bt(e, t, n) {
+function yt(e, t, n) {
   let r = Object.assign({}, t),
     i = e.getElementsByTagName(`head`)[0],
     a = i.getElementsByTagName(`link`),
@@ -1122,7 +1122,7 @@ function bt(e, t, n) {
   }
   return (i.prepend(...s), s);
 }
-function xt(e, t, n) {
+function bt(e, t, n) {
   if (e.type === `childList`) {
     for (let n = 0; n < e.addedNodes.length; n++) {
       let r = e.addedNodes[n];
@@ -1137,18 +1137,18 @@ function xt(e, t, n) {
     }
   }
 }
-function St(e, t, n) {
+function xt(e, t, n) {
   let r = [],
     [i, a] = e.GetChildren(),
     o = e.GetActiveChild(),
     s,
     c = o ? o.Element?.getBoundingClientRect() : null;
   if (o) {
-    let e = Tt(o, t, n);
+    let e = wt(o, t, n);
     if (
       e &&
       !e.offScreen &&
-      ((s = Ct(o, e, e.overlap, n)), s && !s.visibility.offScreen)
+      ((s = St(o, e, e.overlap, n)), s && !s.visibility.offScreen)
     )
       return s;
     e && r.push({ child: o, visibility: e });
@@ -1157,10 +1157,10 @@ function St(e, t, n) {
   for (let e = 0; e < i.length; e++) {
     let n = i[e];
     if (n == o) continue;
-    let a = Tt(n, t, l ?? void 0);
+    let a = wt(n, t, l ?? void 0);
     a && r.push({ child: n, visibility: a });
   }
-  r.sort(wt);
+  r.sort(Ct);
   let u;
   for (let e of r) {
     let { child: n, visibility: r } = e;
@@ -1171,22 +1171,22 @@ function St(e, t, n) {
         (r.distance && r.distance > u.visibility.distance))
     )
       break;
-    let i = n == o ? s : Ct(n, r, r.overlap || t, l ?? void 0);
-    i && (!u || wt(i, u) < 0) && (u = i);
+    let i = n == o ? s : St(n, r, r.overlap || t, l ?? void 0);
+    i && (!u || Ct(i, u) < 0) && (u = i);
   }
   return u;
 }
-function Ct(e, t, n, r) {
+function St(e, t, n, r) {
   switch (e.GetFocusable()) {
     case `none`:
       return;
     case `children`:
-      return St(e, t.overlap || n, r);
+      return xt(e, t.overlap || n, r);
     case `self`:
       return { child: e, visibility: t };
   }
 }
-function wt(e, t) {
+function Ct(e, t) {
   let n = e.visibility,
     r = t.visibility;
   return n.offScreen
@@ -1197,7 +1197,7 @@ function wt(e, t) {
       ? -1
       : n.distance - r.distance;
 }
-function Tt(e, t, n) {
+function wt(e, t, n) {
   let r = e.Element?.getBoundingClientRect(),
     i = e.GetFocusable(),
     a;
@@ -1216,7 +1216,7 @@ function Tt(e, t, n) {
       if (e > t.bottom) return { offScreen: `bottom`, distance: e - t.bottom };
       if (n < t.left) return { offScreen: `left`, distance: t.left - n };
     }
-    n && (a = rt(r, n));
+    n && (a = nt(r, n));
   } else if (i == `children`) {
     let n = e.Element;
     if (!n) return null;
@@ -1244,7 +1244,7 @@ function Tt(e, t, n) {
     distance: a,
   };
 }
-var Et = class {
+var Tt = class {
     m_options;
     m_msStart;
     m_msEnd;
@@ -1314,7 +1314,7 @@ var Et = class {
       this.m_bActive = !1;
     }
   },
-  Dt = class extends Et {
+  Et = class extends Tt {
     m_fnCallback;
     constructor(e, t, n) {
       (super(e, t), (this.m_fnCallback = n));
@@ -1323,12 +1323,12 @@ var Et = class {
       this.m_fnCallback(e);
     }
   },
-  Ot = class extends Et {
+  Dt = class extends Tt {
     m_object;
     m_propTargets;
     m_props = {};
     constructor(e, t, n) {
-      (super(`ownerDocument` in e ? Ie(e) : e, n),
+      (super(`ownerDocument` in e ? Fe(e) : e, n),
         (this.m_object = e),
         (this.m_propTargets = t));
     }
@@ -1349,10 +1349,10 @@ var Et = class {
       }
     }
   },
-  F = new w(`ScrollSnap`).Debug,
-  kt,
-  At = 500;
-function jt(e, t, n, r, i) {
+  P = new C(`ScrollSnap`).Debug,
+  Ot,
+  kt = 500;
+function At(e, t, n, r, i) {
   let a = e.Element;
   if (!a) return;
   let o = [{ node: e, eScrollType: e.m_Properties?.scrollIntoViewType }];
@@ -1371,48 +1371,48 @@ function jt(e, t, n, r, i) {
     let { node: r, eScrollType: s } = o.pop(),
       c = o.length == 0;
     if (
-      (s === void 0 && (s = Yt.Standard),
+      (s === void 0 && (s = Jt.Standard),
       r?.m_Properties?.fnScrollIntoViewHandler &&
         r.m_Properties.fnScrollIntoViewHandler(e, t, r) !== !1)
     )
       continue;
     let l = r.m_element,
-      u = s == Yt.NoTransform || s == Yt.NoTransformSparseContent || !c;
+      u = s == Jt.NoTransform || s == Jt.NoTransformSparseContent || !c;
     if (!t && n !== O.GAMEPAD)
-      (F(`No previous element for scrolling, will jump`),
+      (P(`No previous element for scrolling, will jump`),
         u
-          ? Ht(a, l, `auto`)
-          : (F(`Scrolling Into View ('auto' via browser scrollIntoView):`, l),
+          ? Vt(a, l, `auto`)
+          : (P(`Scrolling Into View ('auto' via browser scrollIntoView):`, l),
             l?.scrollIntoView({
               behavior: `auto`,
               block: `nearest`,
               inline: `nearest`,
             })));
     else {
-      let t = u ? Ft(l) : l.getBoundingClientRect(),
+      let t = u ? Pt(l) : l.getBoundingClientRect(),
         n = l.ownerDocument.defaultView.innerHeight,
         r = i ? 40 : Math.max(n * 0.4, 40),
         o = !1,
-        s = kt && performance.now() - kt < At;
+        s = Ot && performance.now() - Ot < kt;
       (s || t.bottom < -r || t.top > n + r) &&
         ((o = !0),
         s ||
-          F(
+          P(
             `Disabling smooth scrolling, ${t.bottom} < ${-r}, ${t.top} > ${n} + ${r} `,
           ));
       let c = o ? `auto` : `smooth`;
-      (o && (kt = performance.now()),
+      (o && (Ot = performance.now()),
         e.Tree.Controller.BIsRestoringHistory() && (c = `auto`),
         u
-          ? Ht(a, l, c)
-          : (F(`Scrolling Into View ('${c}' via browser scrollIntoView):`, l),
+          ? Vt(a, l, c)
+          : (P(`Scrolling Into View ('${c}' via browser scrollIntoView):`, l),
             l.scrollIntoView({ behavior: c, block: `nearest` })));
     }
   }
-  Mt(e, r);
+  jt(e, r);
 }
-function Mt(e, t) {
-  let n = cn(t);
+function jt(e, t) {
+  let n = R(t);
   if (!n) return;
   let r = null;
   for (let t = e; t; t = t.GetNavParentCrossingTrees())
@@ -1426,32 +1426,32 @@ function Mt(e, t) {
         (i != e &&
           i.Element &&
           i.m_Properties?.scrollRegionToStartOrEnd &&
-          Nt(i.Element, t, n, i == i.Tree.Root, e.Element),
+          Mt(i.Element, t, n, i == i.Tree.Root, e.Element),
         i.HasMovementHandler(t)) ||
         i == r
       );
       i = i.GetNavParentCrossingTrees()
     );
 }
-function Nt(e, t, n, r, i) {
+function Mt(e, t, n, r, i) {
   let a = e,
     o = a.ownerDocument;
   if (
-    ((r || a == o.body) && o.defaultView && !ze(a, n) && (a = o.defaultView),
-    !ze(a, n))
+    ((r || a == o.body) && o.defaultView && !Re(a, n) && (a = o.defaultView),
+    !Re(a, n))
   )
     return;
-  let s = Gt(a);
+  let s = Wt(a);
   if (n == `y`) {
-    let e = t == E.DIR_DOWN ? s.MaxScrollTop() : 0;
-    if (t == E.DIR_UP && i && Pt(a, i)) return;
+    let e = t == T.DIR_DOWN ? s.MaxScrollTop() : 0;
+    if (t == T.DIR_UP && i && Nt(a, i)) return;
     s.scrollTo({ top: e, behavior: `smooth` });
   } else {
-    let e = t == E.DIR_RIGHT ? s.MaxScrollLeft() : 0;
+    let e = t == T.DIR_RIGHT ? s.MaxScrollLeft() : 0;
     s.scrollTo({ left: e, behavior: `smooth` });
   }
 }
-function Pt(e, t) {
+function Nt(e, t) {
   let n = `ownerDocument` in e ? e : null;
   for (let e = t; e && e != n; e = e.parentElement) {
     let t = e.ownerDocument.defaultView?.getComputedStyle(e).position;
@@ -1466,7 +1466,7 @@ function Pt(e, t) {
   let o = t.getBoundingClientRect();
   return o.height > i ? !1 : o.bottom - r + a > i + 1;
 }
-function Ft(e) {
+function Pt(e) {
   if (!e) return { left: 0, top: 0, right: 0, bottom: 0 };
   if (!(`ownerDocument` in e))
     return { left: 0, right: e.innerWidth, top: 0, bottom: e.innerHeight };
@@ -1481,7 +1481,7 @@ function Ft(e) {
     ((t += r.offsetTop), (n += r.offsetLeft), (r = r.offsetParent));
   }
   for (r = e?.parentElement; r;) {
-    let { scrollTop: e, scrollLeft: i } = Kt(r);
+    let { scrollTop: e, scrollLeft: i } = Gt(r);
     if (((t -= e), (n -= i), `ownerDocument` in r)) {
       let e = window.getComputedStyle(r);
       if (e.position === `fixed` || e.position === `sticky`) break;
@@ -1495,15 +1495,15 @@ function Ft(e) {
     bottom: t + e.offsetHeight,
   };
 }
-function It(e, t) {
+function Ft(e, t) {
   return t == `x`
     ? [e.left, e.right, e.right - e.left]
     : [e.top, e.bottom, e.bottom - e.top];
 }
-function Lt(e, t, n, r) {
-  let [i, a, o] = It(e, r),
-    [s, c, l] = It(t, r),
-    [u, d] = It(n, r);
+function It(e, t, n, r) {
+  let [i, a, o] = Ft(e, r),
+    [s, c, l] = Ft(t, r),
+    [u, d] = Ft(n, r);
   if (i < s && a > c) return 0;
   let f = i - u,
     p = a + d,
@@ -1514,14 +1514,14 @@ function Lt(e, t, n, r) {
       ? p - c
       : 0;
 }
-function I(e) {
+function F(e) {
   return e == `auto`
     ? 0
     : e.endsWith(`px`)
       ? parseInt(e)
       : (console.log(`Unsupported length`, e), 0);
 }
-function Rt(e) {
+function Lt(e) {
   let t;
   return (
     (t =
@@ -1531,25 +1531,25 @@ function Rt(e) {
             window.document.documentElement,
           )),
     {
-      left: I(t.scrollPaddingLeft),
-      right: I(t.scrollPaddingRight),
-      top: I(t.scrollPaddingTop),
-      bottom: I(t.scrollPaddingBottom),
+      left: F(t.scrollPaddingLeft),
+      right: F(t.scrollPaddingRight),
+      top: F(t.scrollPaddingTop),
+      bottom: F(t.scrollPaddingBottom),
     }
   );
 }
-function zt(e) {
+function Rt(e) {
   if (!(`ownerDocument` in e)) return { left: 0, right: 0, top: 0, bottom: 0 };
   let t = e.ownerDocument.defaultView.getComputedStyle(e);
   return {
-    left: I(t.scrollMarginLeft),
-    right: I(t.scrollMarginRight),
-    top: I(t.scrollMarginTop),
-    bottom: I(t.scrollMarginBottom),
+    left: F(t.scrollMarginLeft),
+    right: F(t.scrollMarginRight),
+    top: F(t.scrollMarginTop),
+    bottom: F(t.scrollMarginBottom),
   };
 }
-function Bt(e, t) {
-  let n = Rt(e);
+function zt(e, t) {
+  let n = Lt(e);
   return {
     left: Math.max(0, t.left + n.left),
     right: Math.max(0, t.right - n.right),
@@ -1557,28 +1557,28 @@ function Bt(e, t) {
     bottom: Math.max(0, t.bottom - n.bottom),
   };
 }
-function Vt(e) {
+function Bt(e) {
   return e > -1 && e < 1;
 }
-function Ht(e, t, n, r, i) {
-  (F(
+function Vt(e, t, n, r, i) {
+  (P(
     `----------------------------------------------------------------------------------`,
   ),
-    F(`Scrolling Into View (NoTransform):`, t));
+    P(`Scrolling Into View (NoTransform):`, t));
   let a = [],
     o = t,
-    s = Ft(t),
-    c = i ?? Number.MAX_VALUE;
+    s = Pt(t),
+    l = i ?? Number.MAX_VALUE;
   for (; o;) {
-    let e = Le(o);
-    e ||= Ie(o);
-    let t = zt(o),
-      n = Ft(e),
-      u = Bt(e, n),
-      d = Gt(e),
+    let e = Ie(o);
+    e ||= Fe(o);
+    let t = Rt(o),
+      n = Pt(e),
+      u = zt(e, n),
+      d = Wt(e),
       f = { element: e, left: 0, top: 0 };
     if (
-      (F(
+      (P(
         `Checking scroll div`,
         e,
         `scroll y:${d.scrollTop} of ${d.MaxScrollTop()}, x:${d.scrollLeft} of ${d.MaxScrollLeft()}, adjusted =>`,
@@ -1587,23 +1587,23 @@ function Ht(e, t, n, r, i) {
         s,
       ),
       (!r || r == `y`) &&
-        ze(e, `y`) &&
-        ((f.top = Lt(s, u, t, `y`)),
-        (f.top = l(f.top, -d.scrollTop, d.MaxScrollTop() - d.scrollTop)),
+        Re(e, `y`) &&
+        ((f.top = It(s, u, t, `y`)),
+        (f.top = c(f.top, -d.scrollTop, d.MaxScrollTop() - d.scrollTop)),
         i &&
-          ((f.top = Math.min(c, Math.abs(f.top)) * (f.top < 0 ? -1 : 1)),
-          (c -= Math.abs(f.top))),
-        F(`- checked y: ${f.top}`)),
+          ((f.top = Math.min(l, Math.abs(f.top)) * (f.top < 0 ? -1 : 1)),
+          (l -= Math.abs(f.top))),
+        P(`- checked y: ${f.top}`)),
       (!r || r == `x`) &&
-        ze(e, `x`) &&
-        ((f.left = Lt(s, u, t, `x`)),
-        (f.left = l(f.left, -d.scrollLeft, d.MaxScrollLeft() - d.scrollLeft)),
+        Re(e, `x`) &&
+        ((f.left = It(s, u, t, `x`)),
+        (f.left = c(f.left, -d.scrollLeft, d.MaxScrollLeft() - d.scrollLeft)),
         i &&
-          ((f.left = Math.min(c, Math.abs(f.left)) * (f.left < 0 ? -1 : 1)),
-          (c -= Math.abs(f.left))),
-        F(`- checked x: ${f.left}`)),
+          ((f.left = Math.min(l, Math.abs(f.left)) * (f.left < 0 ? -1 : 1)),
+          (l -= Math.abs(f.left))),
+        P(`- checked x: ${f.left}`)),
       a.push(f),
-      (i && !c) || !(`ownerDocument` in e))
+      (i && !l) || !(`ownerDocument` in e))
     )
       break;
     let p = window.getComputedStyle(e);
@@ -1618,19 +1618,19 @@ function Ht(e, t, n, r, i) {
   }
   let u = !1;
   for (let e of a) {
-    if (Vt(e.left) && Vt(e.top)) continue;
-    let t = Gt(e.element),
+    if (Bt(e.left) && Bt(e.top)) continue;
+    let t = Wt(e.element),
       r = t.scrollTop + e.top,
       i = t.scrollLeft + e.left;
-    ((i = l(i, 0, t.MaxScrollLeft())),
-      (r = l(r, 0, t.MaxScrollTop())),
-      !(Vt(t.scrollLeft - i) && Vt(t.scrollTop - r)) &&
+    ((i = c(i, 0, t.MaxScrollLeft())),
+      (r = c(r, 0, t.MaxScrollTop())),
+      !(Bt(t.scrollLeft - i) && Bt(t.scrollTop - r)) &&
         (t.scrollTo({ left: i, top: r, behavior: n }),
-        (u ||= (F(`Scrolling:`), !0)),
-        F(`- ${e.top},${e.left} => ${r}, ${i}, behavior: ${n}`, e.element)));
+        (u ||= (P(`Scrolling:`), !0)),
+        P(`- ${e.top},${e.left} => ${r}, ${i}, behavior: ${n}`, e.element)));
   }
 }
-var Ut = class {
+var Ht = class {
   m_element;
   m_fnOriginalScrollTo;
   m_window;
@@ -1679,7 +1679,7 @@ var Ut = class {
         if (this.m_window) {
           let r = this.currentScrollLeft,
             i = this.currentScrollTop;
-          this.m_animation = new Dt(this.m_window, e, (e) => {
+          this.m_animation = new Et(this.m_window, e, (e) => {
             this.m_window?.scrollTo({
               left: r + (t - r) * e,
               top: i + (n - i) * e,
@@ -1688,7 +1688,7 @@ var Ut = class {
           });
         } else
           ((this.m_element.style.scrollSnapType = `initial`),
-            (this.m_animation = new Ot(
+            (this.m_animation = new Dt(
               this.m_element,
               { scrollTop: n, scrollLeft: t },
               e,
@@ -1734,21 +1734,21 @@ var Ut = class {
     return this.scrollWidth - this.clientWidth;
   }
 };
-e([b], Ut.prototype, `ResetScrollState`, null);
-var Wt = new WeakMap();
-function Gt(e) {
-  let t = Wt.get(e);
-  return (t || ((t = new Ut(e)), Wt.set(e, t)), t);
+e([x], Ht.prototype, `ResetScrollState`, null);
+var Ut = new WeakMap();
+function Wt(e) {
+  let t = Ut.get(e);
+  return (t || ((t = new Ht(e)), Ut.set(e, t)), t);
 }
-function Kt(e) {
-  let t = Wt.get(e);
+function Gt(e) {
+  let t = Ut.get(e);
   return t
     ? { scrollLeft: t.scrollLeft, scrollTop: t.scrollTop }
     : { scrollLeft: e.scrollLeft, scrollTop: e.scrollTop };
 }
-var qt = new w(`FocusNavigationMovement`),
-  L = qt.Debug,
-  R = (function (e) {
+var Kt = new C(`FocusNavigationMovement`),
+  I = Kt.Debug,
+  L = (function (e) {
     return (
       (e[(e.NONE = 0)] = `NONE`),
       (e[(e.COLUMN = 1)] = `COLUMN`),
@@ -1760,7 +1760,7 @@ var qt = new w(`FocusNavigationMovement`),
       e
     );
   })({}),
-  Jt = (function (e) {
+  qt = (function (e) {
     return (
       (e[(e.FIRST = 0)] = `FIRST`),
       (e[(e.LAST = 1)] = `LAST`),
@@ -1770,7 +1770,7 @@ var qt = new w(`FocusNavigationMovement`),
       e
     );
   })({}),
-  Yt = (function (e) {
+  Jt = (function (e) {
     return (
       (e[(e.Standard = 0)] = `Standard`),
       (e[(e.NoTransform = 1)] = `NoTransform`),
@@ -1778,7 +1778,7 @@ var qt = new w(`FocusNavigationMovement`),
       e
     );
   })({}),
-  Xt = (function (e) {
+  Yt = (function (e) {
     return (
       (e[(e.INVALID = 0)] = `INVALID`),
       (e[(e.FORWARD = 1)] = `FORWARD`),
@@ -1786,7 +1786,7 @@ var qt = new w(`FocusNavigationMovement`),
       e
     );
   })({}),
-  Zt = class e {
+  Xt = class e {
     m_Tree;
     m_Parent;
     m_rgChildren = [];
@@ -1799,9 +1799,9 @@ var qt = new w(`FocusNavigationMovement`),
     m_bAutoFocusChild = !1;
     m_bMounted = !1;
     m_nDepth;
-    m_Focused = qe(!1);
-    m_FocusWithin = qe(!1);
-    m_ActionDescriptionsChangedCallbackList = new x();
+    m_Focused = Ke(!1);
+    m_FocusWithin = Ke(!1);
+    m_ActionDescriptionsChangedCallbackList = new S();
     m_FocusableIfEmptyAncestor = null;
     m_rgNavigationHandlers = [];
     m_rgFocusHandlers = [];
@@ -1812,7 +1812,7 @@ var qt = new w(`FocusNavigationMovement`),
         (this.m_nDepth = t ? t.m_nDepth + 1 : 0));
     }
     CreateHandle() {
-      return new $t(this);
+      return new Qt(this);
     }
     get Tree() {
       return this.m_Tree;
@@ -1837,10 +1837,10 @@ var qt = new w(`FocusNavigationMovement`),
       return null;
     }
     SetProperties(e) {
-      let t = !Ze(
+      let t = !Xe(
           this.m_Properties?.actionDescriptionMap,
           e?.actionDescriptionMap,
-          pe,
+          fe,
         ),
         n = this.m_Properties?.focusableIfEmpty,
         r = this.m_Properties?.noFocusRing;
@@ -1954,7 +1954,7 @@ var qt = new w(`FocusNavigationMovement`),
             e.SetFocusableIfEmptyAncestor(this.m_FocusableIfEmptyAncestor),
         this.m_bMounted &&
           e.BFocusWithin() &&
-          (s(
+          (o(
             (!this.m_ActiveChild || this.m_ActiveChild == e) &&
               this.BFocusWithin(),
             `Invalid focus state in AddChild`,
@@ -1965,7 +1965,7 @@ var qt = new w(`FocusNavigationMovement`),
       ((this.m_element = e),
         this.m_Parent
           ? this.m_Parent.AddChild(this)
-          : s(this == this.m_Tree.Root, `Only root should have no parent`),
+          : o(this == this.m_Tree.Root, `Only root should have no parent`),
         (this.m_bMounted = !0),
         this.RegisterDOMEvents());
       let t =
@@ -1992,7 +1992,7 @@ var qt = new w(`FocusNavigationMovement`),
         let e = this.m_rgChildren.findIndex((e) => e.BFocusWithin());
         e != -1 &&
           (this.SetActiveChild(e),
-          s(
+          o(
             this.BFocusWithin(),
             `Child has focus, we should be m_bFocusWithin`,
           ));
@@ -2007,7 +2007,7 @@ var qt = new w(`FocusNavigationMovement`),
         (this.m_bMounted = !1));
       let e = this.Tree.DeferredFocus.BIsQueuedFocusNode(this);
       ((this.BHasFocus() || e) &&
-        (L(
+        (I(
           `The focused node is unmounting, ${this.m_FocusableIfEmptyAncestor ? `will transfer to retain focus ancestor` : `will blur`}.`,
         ),
         e && this.Tree.DeferredFocus.RequestFocus(null),
@@ -2017,7 +2017,7 @@ var qt = new w(`FocusNavigationMovement`),
         this.UnregisterDOMEvents(),
         this.m_Parent
           ? this.m_Parent.RemoveChild(this)
-          : s(this == this.m_Tree.Root, `Only root should have no parent`));
+          : o(this == this.m_Tree.Root, `Only root should have no parent`));
     }
     RegisterDOMEvents() {
       (!this.m_rgNavigationHandlers.length &&
@@ -2029,7 +2029,7 @@ var qt = new w(`FocusNavigationMovement`),
           this.m_Properties.onMoveDown ||
           this.m_Properties.onMoveLeft) &&
         this.m_rgNavigationHandlers.push(
-          Se(this.m_element, this.OnNavigationEvent),
+          xe(this.m_element, this.OnNavigationEvent),
         ),
         (this.m_Properties?.focusable ||
           this.m_Properties?.focusableIfEmpty ||
@@ -2044,7 +2044,7 @@ var qt = new w(`FocusNavigationMovement`),
     }
     RemoveChild(e) {
       let t = this.m_rgChildren.indexOf(e);
-      (s(t !== -1, `Child was not found to remove`),
+      (o(t !== -1, `Child was not found to remove`),
         t !== -1 &&
           (this.m_ActiveChild == e && (this.m_ActiveChild = void 0),
           this.m_rgChildren.splice(t, 1)));
@@ -2112,7 +2112,7 @@ var qt = new w(`FocusNavigationMovement`),
         if (this.GetFocusable() == `children`) {
           let e = this.FindFocusableDescendant();
           if (e && e !== this) {
-            (L(
+            (I(
               `Browser gave node focus but we are marked focusableIfEmpty, transfering focus to descendant.`,
               this.m_element,
               e.m_element,
@@ -2168,19 +2168,19 @@ var qt = new w(`FocusNavigationMovement`),
       return this.InternalFocusDescendant(n, e, t);
     }
     BFocusFirstChild(e) {
-      let t = this.FindNextFocusableChildInDirection(-1, 1, E.INVALID);
+      let t = this.FindNextFocusableChildInDirection(-1, 1, T.INVALID);
       return this.InternalFocusDescendant(t, e);
     }
     BFocusLastChild(e) {
       let t = this.FindNextFocusableChildInDirection(
         this.m_rgChildren.length,
         2,
-        E.INVALID,
+        T.INVALID,
       );
       return this.InternalFocusDescendant(t, e);
     }
     FindFocusableDescendant(e, t) {
-      let n = cn(e),
+      let n = R(e),
         { focusableIfEmpty: r, childFocusDisabled: i } =
           this.m_Properties ?? {};
       if (i) return null;
@@ -2198,23 +2198,23 @@ var qt = new w(`FocusNavigationMovement`),
               : 0);
         let c, l;
         if (
-          (i == 2 ? (l = `x`) : i == 3 ? (l = `y`) : s == 6 && n && (l = N[n]),
+          (i == 2 ? (l = `x`) : i == 3 ? (l = `y`) : s == 6 && n && (l = M[n]),
           (l || t) && n)
         ) {
           let r = this.m_Tree.GetLastFocusedNode();
-          if (t || (r && l == N[n])) {
+          if (t || (r && l == M[n])) {
             let a =
               t ||
               this.AdjustRectForLastMovementOnTangentAxis(
                 r.GetBoundingRect(),
                 n,
               );
-            (L(
-              `Taking focus while preserving ${i && Jt[i]} preserved: ${l} movement: ${n}, node:`,
+            (I(
+              `Taking focus while preserving ${i && qt[i]} preserved: ${l} movement: ${n}, node:`,
               a,
             ),
               (c = this.FindClosestFocusableNodeToRect(e, a)));
-          } else if (l != N[n]) {
+          } else if (l != M[n]) {
             let t = this.ComputeRelativeDirection(e, 5),
               n = t == 2 ? this.m_rgChildren.length : -1;
             c = this.FindNextFocusableChildInDirection(n, t, e);
@@ -2248,9 +2248,9 @@ var qt = new w(`FocusNavigationMovement`),
     BVisibleChildTakeFocus(e) {
       let t = this.Element?.ownerDocument?.defaultView ?? window,
         n = { top: 0, left: 0, right: t.innerWidth, bottom: t.innerHeight },
-        r = St(this, n);
+        r = xt(this, n);
       return (
-        L(
+        I(
           `Focusing visible child, best child match is ${r?.child?.Element?.className} - ${JSON.stringify(r?.visibility)}`,
         ),
         r ? r.child.BTakeFocus(e) : !1
@@ -2261,7 +2261,7 @@ var qt = new w(`FocusNavigationMovement`),
         ? this.m_Properties.layout
         : this.m_rgChildren.length < 2
           ? 0
-          : sn(this.m_element);
+          : on(this.m_element);
     }
     OnNavigationEvent(e) {
       let t = e.detail.button;
@@ -2274,16 +2274,16 @@ var qt = new w(`FocusNavigationMovement`),
         } = this.m_Properties ?? {},
         o = !1;
       switch (t) {
-        case E.DIR_UP:
+        case T.DIR_UP:
           n && (o = n(e.detail, this));
           break;
-        case E.DIR_RIGHT:
+        case T.DIR_RIGHT:
           r && (o = r(e.detail, this));
           break;
-        case E.DIR_DOWN:
+        case T.DIR_DOWN:
           i && (o = i(e.detail, this));
           break;
-        case E.DIR_LEFT:
+        case T.DIR_LEFT:
           a && (o = a(e.detail, this));
       }
       return o;
@@ -2303,13 +2303,13 @@ var qt = new w(`FocusNavigationMovement`),
     }
     HasMovementHandler(e) {
       switch (e) {
-        case E.DIR_UP:
+        case T.DIR_UP:
           return !!this.m_Properties?.onMoveUp;
-        case E.DIR_DOWN:
+        case T.DIR_DOWN:
           return !!this.m_Properties?.onMoveDown;
-        case E.DIR_LEFT:
+        case T.DIR_LEFT:
           return !!this.m_Properties?.onMoveLeft;
-        case E.DIR_RIGHT:
+        case T.DIR_RIGHT:
           return !!this.m_Properties?.onMoveRight;
       }
       return !1;
@@ -2334,19 +2334,19 @@ var qt = new w(`FocusNavigationMovement`),
       );
     }
     BTryInternalNavigation(e, t) {
-      L(
-        `Handling navigation event ${E[e]} - ${R[this.GetLayout()]}`,
+      I(
+        `Handling navigation event ${T[e]} - ${L[this.GetLayout()]}`,
         this.m_element,
       );
       let n = this.FindNextFocusableChild(e);
       if (!n) return !1;
-      let r = cn(e),
+      let r = R(e),
         i = this.ComputeRelativeDirection(e, this.GetLayout());
       if (this.GetScrollIntoViewType() == 2 || n.GetScrollIntoViewType() == 2) {
         let e = n.Element?.ownerDocument.defaultView;
         if (e) {
           let a = (r == `y` ? e.innerHeight : e.innerWidth) / (t ? 4.5 : 3.33),
-            o = Ft(n.Element),
+            o = Pt(n.Element),
             s = !1;
           if (
             (r == `y`
@@ -2360,8 +2360,8 @@ var qt = new w(`FocusNavigationMovement`),
             s)
           )
             return (
-              L(`Element too far away, scrolling ${a} on ${r} axis `),
-              Ht(n.Element, n.Element, `smooth`, r, a),
+              I(`Element too far away, scrolling ${a} on ${r} axis `),
+              Vt(n.Element, n.Element, `smooth`, r, a),
               !0
             );
         }
@@ -2385,9 +2385,9 @@ var qt = new w(`FocusNavigationMovement`),
         case 2:
         case 4:
           switch (e) {
-            case E.DIR_LEFT:
+            case T.DIR_LEFT:
               return n ? 1 : 2;
-            case E.DIR_RIGHT:
+            case T.DIR_RIGHT:
               return n ? 2 : 1;
             default:
               return 0;
@@ -2395,9 +2395,9 @@ var qt = new w(`FocusNavigationMovement`),
         case 1:
         case 3:
           switch (e) {
-            case E.DIR_UP:
+            case T.DIR_UP:
               return n ? 1 : 2;
-            case E.DIR_DOWN:
+            case T.DIR_DOWN:
               return n ? 2 : 1;
             default:
               return 0;
@@ -2405,11 +2405,11 @@ var qt = new w(`FocusNavigationMovement`),
         case 5:
         case 6:
           switch (e) {
-            case E.DIR_LEFT:
-            case E.DIR_UP:
+            case T.DIR_LEFT:
+            case T.DIR_UP:
               return n ? 1 : 2;
-            case E.DIR_RIGHT:
-            case E.DIR_DOWN:
+            case T.DIR_RIGHT:
+            case T.DIR_DOWN:
               return n ? 2 : 1;
             default:
               return 0;
@@ -2436,11 +2436,11 @@ var qt = new w(`FocusNavigationMovement`),
       return -1;
     }
     FindNextFocusableChildInGrid(e, t, n) {
-      let r = n == E.DIR_UP || n == E.DIR_DOWN,
+      let r = n == T.DIR_UP || n == T.DIR_DOWN,
         i = this.GetLastFocusElement();
       if (!i || i == this.m_element)
         return (
-          s(
+          o(
             !1,
             `No active child for grid navigation`,
             this.m_iLastActiveChildIndex,
@@ -2451,7 +2451,7 @@ var qt = new w(`FocusNavigationMovement`),
         );
       let a = this.GetActiveDescendant().GetBoundingRect();
       if (
-        ((n == E.DIR_UP || n == E.DIR_DOWN) &&
+        ((n == T.DIR_UP || n == T.DIR_DOWN) &&
           (a = this.AdjustRectForLastMovementOnTangentAxis(a, `y`)),
         r)
       ) {
@@ -2460,7 +2460,7 @@ var qt = new w(`FocusNavigationMovement`),
           let e = this.ScanChildren(
             this.AdvanceIndex(r, t),
             t,
-            (e) => !en(`y`, a, e.GetBoundingRect()),
+            (e) => !$t(`y`, a, e.GetBoundingRect()),
           );
           if (e != -1) {
             let r = this.m_rgChildren[e].GetBoundingRect(),
@@ -2484,7 +2484,7 @@ var qt = new w(`FocusNavigationMovement`),
           i += r
         ) {
           let e = this.m_rgChildren[i];
-          if (!en(`y`, a, e.GetBoundingRect())) return null;
+          if (!$t(`y`, a, e.GetBoundingRect())) return null;
           let t = e.FindFocusableNode(n);
           if (t) return t;
         }
@@ -2495,7 +2495,7 @@ var qt = new w(`FocusNavigationMovement`),
       let n = this.GetLastFocusElement();
       if (!n || n == this.m_element)
         return (
-          s(
+          o(
             !1,
             `No active child for geometric navigation`,
             this.m_iLastActiveChildIndex,
@@ -2504,7 +2504,7 @@ var qt = new w(`FocusNavigationMovement`),
           ),
           this.FindFocusableDescendant(t)
         );
-      let r = cn(t);
+      let r = R(t);
       if (!r) return null;
       let i = this.AdjustRectForLastMovementOnTangentAxis(
         this.GetActiveDescendant().GetBoundingRect(),
@@ -2513,7 +2513,7 @@ var qt = new w(`FocusNavigationMovement`),
       return this.FindClosetChildInDirection(r, i, e, t);
     }
     AdjustRectForLastMovementOnTangentAxis(e, t) {
-      let n = this.m_Tree.GetLastFocusedMovementRect(N[t]);
+      let n = this.m_Tree.GetLastFocusedMovementRect(M[t]);
       return n
         ? t == `x`
           ? { left: e.left, right: e.right, top: n.top, bottom: n.bottom }
@@ -2521,14 +2521,14 @@ var qt = new w(`FocusNavigationMovement`),
         : e;
     }
     FindClosestFocusableNodeToRect(e, t) {
-      let n = cn(e),
-        r = n && N[n],
+      let n = R(e),
+        r = n && M[n],
         i = [];
       for (let e of this.m_rgChildren) {
         let n = e.GetBoundingRect();
         if (n) {
-          let a = Fe(t, n),
-            o = r ? tn(r, t, n) : 0;
+          let a = Pe(t, n),
+            o = r ? en(r, t, n) : 0;
           i.push({ child: e, overlap: o, dist: a });
         }
       }
@@ -2542,18 +2542,18 @@ var qt = new w(`FocusNavigationMovement`),
       return null;
     }
     FindClosetChildInDirection(e, t, n, r) {
-      L(
+      I(
         `Find child closest to rect, rect is at left ${t.left} top ${t.top} right ${t.right} bottom ${t.bottom}`,
       );
-      let i = nn(e, t),
+      let i = tn(e, t),
         a = [];
       for (let r of this.m_rgChildren) {
         let o = r.GetBoundingRect();
         if (o) {
-          let s = nn(e, o),
+          let s = tn(e, o),
             c;
           ((c = n == 1 ? s.min - i.max : i.min - s.max),
-            c >= 0 && a.push({ child: r, overlap: tn(N[e], t, o), dist: c }));
+            c >= 0 && a.push({ child: r, overlap: en(M[e], t, o), dist: c }));
         }
       }
       if (
@@ -2563,7 +2563,7 @@ var qt = new w(`FocusNavigationMovement`),
           } else if (t.overlap) return 1;
           return e.dist - t.dist || t.overlap - e.overlap;
         }),
-        qt.IsDebugEnabled())
+        Kt.IsDebugEnabled())
       ) {
         let e = a
           .slice(0, 3)
@@ -2571,7 +2571,7 @@ var qt = new w(`FocusNavigationMovement`),
             ({ dist: e, overlap: t, child: n }) =>
               `[ node: ${n.m_element?.className} dist: ${e} overlap: ${t} ]`,
           );
-        L(`Found nodes on axis, top 3 (of ${a.length}: ${e.join(`, `)}`);
+        I(`Found nodes on axis, top 3 (of ${a.length}: ${e.join(`, `)}`);
       }
       for (let { child: e } of a) {
         let n = e.FindFocusableNode(r, t);
@@ -2583,13 +2583,13 @@ var qt = new w(`FocusNavigationMovement`),
       (!i || i < 0) && (i = 0);
       let o = [];
       if (!r) return null;
-      let s = an(r);
+      let s = rn(r);
       (this.ScanChildren(i, t, (t) => {
         let n = t.GetBoundingRect();
         return n
-          ? a && !en(N[e], a, n)
+          ? a && !$t(M[e], a, n)
             ? !0
-            : (o.push({ child: t, overlap: tn(e, r, n), dist: rn(e, s, n) }),
+            : (o.push({ child: t, overlap: en(e, r, n), dist: nn(e, s, n) }),
               !1)
           : !1;
       }),
@@ -2638,25 +2638,25 @@ var qt = new w(`FocusNavigationMovement`),
       (this.UpdateParentActiveChild(),
         this.m_Tree.OnChildActivated(e),
         this.m_Tree.BIsActiveFocus()
-          ? (s(
+          ? (o(
               !this.m_Tree.BUseVirtualFocus(),
               `Virtual focus tree should not have browser focus`,
             ),
             this.m_element?.focus({ preventScroll: !0 }))
           : this.m_Tree.BUseVirtualFocus() ||
-            L(
+            I(
               `Didn't move focus to element as tree ${this.m_Tree.id} is not active focus tree`,
             ),
-        this.m_Tree.BIsActive() && jt(this, t, e, n, r));
+        this.m_Tree.BIsActive() && At(this, t, e, n, r));
     }
   };
-(e([b], Zt.prototype, `OnDOMFocus`, null),
-  e([b], Zt.prototype, `OnDOMBlur`, null),
-  e([b], Zt.prototype, `OnNavigationEvent`, null));
-function Qt(e, t = window) {
+(e([x], Xt.prototype, `OnDOMFocus`, null),
+  e([x], Xt.prototype, `OnDOMBlur`, null),
+  e([x], Xt.prototype, `OnNavigationEvent`, null));
+function Zt(e, t = window) {
   return t[e];
 }
-var $t = class {
+var Qt = class {
   m_node;
   m_History;
   m_StateHistory;
@@ -2685,23 +2685,23 @@ var $t = class {
     return this.m_node.NavKey;
   }
   PushState() {
-    ((this.m_History ||= new je(this.m_node)), this.m_History.PushState());
+    ((this.m_History ||= new Ae(this.m_node)), this.m_History.PushState());
   }
   PopState(e = 0) {
     this.m_History && this.m_History.PopState(e);
   }
   SaveState(e) {
-    ((this.m_StateHistory ||= new Me(this.m_node)),
+    ((this.m_StateHistory ||= new je(this.m_node)),
       this.m_StateHistory.SaveState(e));
   }
   RestoreState(e, t = 0) {
     return this.m_StateHistory ? this.m_StateHistory.RestoreState(e, t) : !1;
   }
   GetFocusSnapshot() {
-    return ke(this.m_node);
+    return Oe(this.m_node);
   }
   RestoreFocusSnapshot(e, t = 0) {
-    return Ae(this.m_node, e, t);
+    return ke(this.m_node, e, t);
   }
   NavTree() {
     return this.m_node.Tree;
@@ -2710,60 +2710,60 @@ var $t = class {
     return this.m_node;
   }
 };
-function en(e, t, n, r = 0.001) {
+function $t(e, t, n, r = 0.001) {
   return e == `x`
     ? t.right > n.left + r && t.left + r < n.right
     : e == `y`
       ? t.bottom > n.top + r && t.top + r < n.bottom
-      : (s(!1, `Invalid axis ${e}`), !1);
+      : (o(!1, `Invalid axis ${e}`), !1);
 }
-function tn(e, t, n) {
+function en(e, t, n) {
   let r;
   return (
     e == `x`
       ? (r = Math.min(t.right, n.right) - Math.max(t.left, n.left))
       : e == `y`
         ? (r = Math.min(t.bottom, n.bottom) - Math.max(t.top, n.top))
-        : (s(!1, `Invalid axis ${e}`), (r = 0)),
+        : (o(!1, `Invalid axis ${e}`), (r = 0)),
     r < 0 ? 0 : r
   );
 }
-function nn(e, t) {
+function tn(e, t) {
   return e == `x`
     ? { min: t.left, max: t.right }
     : { min: t.top, max: t.bottom };
 }
-function rn(e, t, n) {
+function nn(e, t, n) {
   let r = t[e],
-    i = nn(e, n);
+    i = tn(e, n);
   return r < i.min ? i.min - r : r > i.max ? r - i.max : 0;
 }
-function an(e) {
+function rn(e) {
   return { x: e.left, y: e.top };
 }
-var on = {
+var an = {
   OnBlur: () => {},
   OnFocus: () => {},
   OnFocusChange: () => {},
   OnForceMeasureFocusRing: () => {},
 };
-function sn(e) {
-  if (!e) return R.NONE;
+function on(e) {
+  if (!e) return L.NONE;
   let t = e.ownerDocument.defaultView,
     n = t.getComputedStyle(e);
   if (n.display == `flex`)
     switch (n.flexDirection) {
       case `row`:
-        return n.flexWrap == `wrap` ? R.GRID : R.ROW;
+        return n.flexWrap == `wrap` ? L.GRID : L.ROW;
       case `row-reverse`:
-        return R.ROW_REVERSE;
+        return L.ROW_REVERSE;
       case `column`:
-        return R.COLUMN;
+        return L.COLUMN;
       case `column-reverse`:
-        return R.COLUMN_REVERSE;
+        return L.COLUMN_REVERSE;
     }
   else if (n.display == `grid`)
-    return n.gridTemplateAreas === `none` ? R.GRID : R.GEOMETRIC;
+    return n.gridTemplateAreas === `none` ? L.GRID : L.GEOMETRIC;
   else if (e.childElementCount > 0) {
     let r = t.getComputedStyle(e.firstElementChild),
       i = r.float;
@@ -2774,28 +2774,28 @@ function sn(e) {
           ((i = `right`), n.direction === `rtl` && (i = `left`)),
       i === `left`)
     )
-      return R.ROW;
-    if (i === `right`) return R.ROW_REVERSE;
-    if (r.display === `inline` || r.display === `inline-block`) return R.GRID;
+      return L.ROW;
+    if (i === `right`) return L.ROW_REVERSE;
+    if (r.display === `inline` || r.display === `inline-block`) return L.GRID;
   }
-  return R.COLUMN;
+  return L.COLUMN;
 }
-function cn(e) {
+function R(e) {
   switch (e) {
-    case E.DIR_UP:
-    case E.DIR_DOWN:
+    case T.DIR_UP:
+    case T.DIR_DOWN:
       return `y`;
-    case E.DIR_LEFT:
-    case E.DIR_RIGHT:
+    case T.DIR_LEFT:
+    case T.DIR_RIGHT:
       return `x`;
     default:
       return;
   }
 }
-function ln(e, t, n = [], r = !0) {
-  let i = S.useRef(e);
+function sn(e, t, n = [], r = !0) {
+  let i = E.useRef(e);
   ((i.current = e),
-    S.useEffect(() => {
+    E.useEffect(() => {
       if (!i.current || !r) return;
       let e = setInterval(() => {
         i.current && i.current();
@@ -2803,12 +2803,12 @@ function ln(e, t, n = [], r = !0) {
       return () => clearInterval(e);
     }, [t, r, ...n]));
 }
-function un() {
-  let [, e] = S.useState(0);
-  return S.useCallback(() => e((e) => e + 1), []);
+function cn() {
+  let [, e] = E.useState(0);
+  return E.useCallback(() => e((e) => e + 1), []);
 }
-function dn(e) {
-  let t = S.useRef({
+function ln(e) {
+  let t = E.useRef({
     flLastExecutionTimeMs: 0,
     fnLatestCallback: null,
     nTimeoutHandle: 0,
@@ -2822,11 +2822,11 @@ function dn(e) {
     },
   });
   return (
-    S.useEffect(() => {
+    E.useEffect(() => {
       let e = t.current;
       return () => e.fnExecuteLatestCallback();
     }, []),
-    S.useCallback(
+    E.useCallback(
       (n) => {
         let r = t.current;
         r.fnLatestCallback = n;
@@ -2842,33 +2842,33 @@ function dn(e) {
     )
   );
 }
-function fn(e, t) {
-  S.useLayoutEffect(() => {
+function un(e, t) {
+  E.useLayoutEffect(() => {
     if (!t || !e) return;
     let n = e.Register(t);
     return () => n.Unregister();
   }, [e, t]);
 }
-function pn(e) {
-  return mn;
+function dn(e) {
+  return fn;
 }
-function mn() {}
-function hn(e) {
-  return S.useSyncExternalStore(
-    e ? e.SyncStore : pn,
-    e ? e.GetValue : mn,
-    e ? e.GetValue : mn,
+function fn() {}
+function pn(e) {
+  return E.useSyncExternalStore(
+    e ? e.SyncStore : dn,
+    e ? e.GetValue : fn,
+    e ? e.GetValue : fn,
   );
 }
-function gn(e, t) {
-  S.useEffect(() => {
+function mn(e, t) {
+  E.useEffect(() => {
     if (e && t) return e.Subscribe(t).Unsubscribe;
   }, [e, t]);
 }
-function _n(e, t) {
-  let [n, r] = S.useState(e);
+function hn(e, t) {
+  let [n, r] = E.useState(e);
   return (
-    S.useEffect(() => {
+    E.useEffect(() => {
       if (e) r(!0);
       else {
         let e = window.setTimeout(() => r(!1), t);
@@ -2878,16 +2878,16 @@ function _n(e, t) {
     n
   );
 }
-function vn(e, t) {
-  return _n(e, t) || e;
+function gn(e, t) {
+  return hn(e, t) || e;
 }
-function yn(e = !1) {
-  let [t, n] = S.useState(e);
-  return [t, S.useCallback(() => n(!0), []), S.useCallback(() => n(!1), [])];
+function _n(e = !1) {
+  let [t, n] = E.useState(e);
+  return [t, E.useCallback(() => n(!0), []), E.useCallback(() => n(!1), [])];
 }
-function bn(e) {
-  let t = S.useRef(void 0);
-  return S.useCallback(
+function vn(e) {
+  let t = E.useRef(void 0);
+  return E.useCallback(
     () => (
       (t.current && t.current.factory == e) ||
         (t.current = { value: e(), factory: e }),
@@ -2896,15 +2896,15 @@ function bn(e) {
     [e],
   );
 }
-function xn(e) {
-  let t = S.useRef(e);
+function yn(e) {
+  let t = E.useRef(e);
   return (
     (t.current.length !== e.length || t.current.some((t, n) => t !== e[n])) &&
       (t.current = e),
     t.current
   );
 }
-var Sn = (function (e) {
+var bn = (function (e) {
     return (
       (e[(e.LaunchGame = 0)] = `LaunchGame`),
       (e[(e.FriendMessage = 1)] = `FriendMessage`),
@@ -2938,9 +2938,9 @@ var Sn = (function (e) {
       e
     );
   })({}),
-  Cn = new (class {
-    m_fnCallbackOnPlaySound = new x();
-    m_fnCallbackOnSuppressSound = new x();
+  xn = new (class {
+    m_fnCallbackOnPlaySound = new S();
+    m_fnCallbackOnSuppressSound = new S();
     RegisterCallbackOnPlaySound(e) {
       return this.m_fnCallbackOnPlaySound.Register(e);
     }
@@ -2954,8 +2954,9 @@ var Sn = (function (e) {
       this.m_fnCallbackOnSuppressSound.Dispatch();
     }
   })(),
-  wn = new w(`GamepadEvents`).Debug;
-function Tn(e, t, n) {
+  z = s(),
+  Sn = new C(`GamepadEvents`).Debug;
+function Cn(e, t, n) {
   (n === void 0 &&
     (n = [
       e.onButtonDown,
@@ -2969,34 +2970,34 @@ function Tn(e, t, n) {
       e.onGamepadFocus,
       e.onGamepadBlur,
     ]),
-    S.useEffect(() => {
+    E.useEffect(() => {
       let n = t.current,
         r = [];
       return (
         n &&
-          (e.onButtonDown && r.push(he(n, e.onButtonDown)),
-          e.onButtonUp && r.push(ge(n, e.onButtonUp)),
-          e.onOKButton && r.push(_e(n, e.onOKButton)),
-          e.onCancelButton && r.push(ve(n, e.onCancelButton)),
-          e.onSecondaryButton && r.push(ye(n, e.onSecondaryButton)),
-          e.onOptionsButton && r.push(be(n, e.onOptionsButton)),
-          e.onMenuButton && r.push(xe(n, e.onMenuButton)),
-          e.onGamepadDirection && r.push(Se(n, e.onGamepadDirection)),
-          e.onGamepadFocus && r.push(Ce(n, e.onGamepadFocus)),
-          e.onGamepadBlur && r.push(we(n, e.onGamepadBlur))),
+          (e.onButtonDown && r.push(me(n, e.onButtonDown)),
+          e.onButtonUp && r.push(he(n, e.onButtonUp)),
+          e.onOKButton && r.push(ge(n, e.onOKButton)),
+          e.onCancelButton && r.push(_e(n, e.onCancelButton)),
+          e.onSecondaryButton && r.push(ve(n, e.onSecondaryButton)),
+          e.onOptionsButton && r.push(ye(n, e.onOptionsButton)),
+          e.onMenuButton && r.push(be(n, e.onMenuButton)),
+          e.onGamepadDirection && r.push(xe(n, e.onGamepadDirection)),
+          e.onGamepadFocus && r.push(Se(n, e.onGamepadFocus)),
+          e.onGamepadBlur && r.push(Ce(n, e.onGamepadBlur))),
         () => r.forEach((e) => e())
       );
     }, n));
 }
-function z(e) {
+function B(e) {
   return (e.stopPropagation(), !1);
 }
-function En(e, t, n) {
+function wn(e, t, n) {
   let { onButtonDown: r, ...i } = e,
-    a = S.useCallback(
+    a = E.useCallback(
       (e) => {
         (r && r(e),
-          wn(
+          Sn(
             `Gamepad Event fired:`,
             e.detail.button,
             `, handled:`,
@@ -3008,44 +3009,44 @@ function En(e, t, n) {
       },
       [r, n],
     );
-  (Tn(i, t),
-    Tn(
+  (Cn(i, t),
+    Cn(
       {
         onButtonDown: a,
-        onButtonUp: z,
-        onOKButton: z,
-        onCancelButton: z,
-        onSecondaryButton: z,
-        onOptionsButton: z,
-        onMenuButton: z,
-        onGamepadDirection: z,
-        onGamepadFocus: z,
-        onGamepadBlur: z,
+        onButtonUp: B,
+        onOKButton: B,
+        onCancelButton: B,
+        onSecondaryButton: B,
+        onOptionsButton: B,
+        onMenuButton: B,
+        onGamepadDirection: B,
+        onGamepadFocus: B,
+        onGamepadBlur: B,
       },
       t,
       [a],
     ));
 }
-function Dn(e) {
-  if (!e) return R.NONE;
+function Tn(e) {
+  if (!e) return L.NONE;
   switch (e) {
     case `column`:
-      return R.COLUMN;
+      return L.COLUMN;
     case `column-reverse`:
-      return R.COLUMN_REVERSE;
+      return L.COLUMN_REVERSE;
     case `row`:
-      return R.ROW;
+      return L.ROW;
     case `row-reverse`:
-      return R.ROW_REVERSE;
+      return L.ROW_REVERSE;
     case `grid`:
-      return R.GRID;
+      return L.GRID;
     case `geometric`:
-      return R.GEOMETRIC;
+      return L.GEOMETRIC;
     default:
-      return (i(e, `Unhandled flow-children: ${e}`), R.NONE);
+      return (r(e, `Unhandled flow-children: ${e}`), L.NONE);
   }
 }
-function On(e) {
+function En(e) {
   return {
     ShowVirtualKeyboard: () => {},
     ShowModalKeyboard: () => {},
@@ -3056,18 +3057,18 @@ function On(e) {
     BIsElementValidForInput: () => !1,
   };
 }
-var kn = S.createContext(On);
-function An(e, t) {
+var Dn = E.createContext(En);
+function On(e, t) {
   let { onTextEntered: n, ...r } = e,
-    i = S.useRef(null),
-    a = S.useRef({});
+    i = E.useRef(null),
+    a = E.useRef({});
   Object.assign(a.current, {
     ...r,
     BIsElementValidForInput: () =>
       i.current && document.activeElement == i.current,
   });
-  let o = jn(a.current),
-    s = S.useCallback(
+  let o = kn(a.current),
+    s = E.useCallback(
       (e) => {
         (document.hasFocus() || document.activeElement != i.current) &&
           (e.currentTarget == i.current
@@ -3080,14 +3081,14 @@ function An(e, t) {
       },
       [o],
     ),
-    c = S.useCallback((e) => !o.bInVR && e.pointerType === `mouse`, [o]),
-    l = S.useCallback(
+    c = E.useCallback((e) => !o.bInVR && e.pointerType === `mouse`, [o]),
+    l = E.useCallback(
       (e) => {
         c(e) || o.ShowVirtualKeyboard();
       },
       [o, c],
     ),
-    u = le(
+    u = ce(
       (e) => {
         i.current = e;
         let t = [];
@@ -3102,15 +3103,15 @@ function An(e, t) {
             ),
             e.addEventListener(`click`, l),
             t.push(() => e.removeEventListener(`click`, l)),
-            t.push(_e(e, o.ShowVirtualKeyboard)),
-            t.push(we(e, s))),
+            t.push(ge(e, o.ShowVirtualKeyboard)),
+            t.push(Ce(e, s))),
           () => t.forEach((e) => e())
         );
       },
       [s, l, o],
     );
   return (
-    S.useLayoutEffect(
+    E.useLayoutEffect(
       () => (
         D(t, {
           TakeFocusAndShowKeyboard: (e) => {
@@ -3130,12 +3131,12 @@ function An(e, t) {
     u
   );
 }
-function jn(e) {
-  let t = S.useRef(void 0),
-    n = S.useContext(kn);
+function kn(e) {
+  let t = E.useRef(void 0),
+    n = E.useContext(Dn);
   return ((t.current ||= n(e || {})), t.current);
 }
-function Mn(e) {
+function An(e) {
   let {
     onEnterKeyPress: t,
     strEnterKeyLabel: n,
@@ -3159,21 +3160,21 @@ function Mn(e) {
     props: c,
   };
 }
-var Nn = S.createContext(void 0);
-function Pn() {
-  return S.useContext(Nn);
+var jn = E.createContext(void 0);
+function Mn() {
+  return E.useContext(jn);
 }
+function Nn() {
+  return pn(Mn()?.GetShowDebugFocusRing()) ?? !1;
+}
+var Pn = E.createContext({ focusNavWindow: null, bSupportsFocus: !0 });
 function Fn() {
-  return hn(Pn()?.GetShowDebugFocusRing()) ?? !1;
+  return E.useContext(Pn)?.focusNavWindow;
 }
-var In = S.createContext({ focusNavWindow: null, bSupportsFocus: !0 });
-function Ln() {
-  return S.useContext(In)?.focusNavWindow;
+function In(e = !0) {
+  return E.useContext(Pn)?.bSupportsFocus ?? e;
 }
-function Rn(e = !0) {
-  return S.useContext(In)?.bSupportsFocus ?? e;
-}
-var zn = S.forwardRef(function (e, t) {
+var Ln = E.forwardRef(function (e, t) {
   let {
       navID: n,
       onActivated: r,
@@ -3191,9 +3192,9 @@ var zn = S.forwardRef(function (e, t) {
       "flow-children": h,
       ...g
     } = e,
-    { elemProps: _, navOptions: v, gamepadEvents: ee } = Zn(g);
-  return Pn()
-    ? (0, j.jsx)(Bn, {
+    { elemProps: _, navOptions: v, gamepadEvents: y } = Xn(g);
+  return Mn()
+    ? (0, z.jsx)(Rn, {
         navID: n,
         onActivated: r,
         onDeactivated: i,
@@ -3209,12 +3210,12 @@ var zn = S.forwardRef(function (e, t) {
         excludeTreeFromScrollRegionSearch: m,
         "flow-children": h,
         ...v,
-        ...ee,
-        children: (0, j.jsx)(`div`, { ..._, ref: t }),
+        ...y,
+        children: (0, z.jsx)(`div`, { ..._, ref: t }),
       })
-    : (0, j.jsx)(`div`, { ..._, ref: t });
+    : (0, z.jsx)(`div`, { ..._, ref: t });
 });
-function Bn(e) {
+function Rn(e) {
   let {
       navID: t,
       onActivated: n,
@@ -3233,8 +3234,8 @@ function Bn(e) {
       "flow-children": h,
       ...g
     } = e,
-    { elemProps: _, navOptions: v, gamepadEvents: ee } = Zn(g),
-    { refDiv: te, tree: y } = Vn({
+    { elemProps: _, navOptions: v, gamepadEvents: y } = Xn(g),
+    { refDiv: ee, tree: b } = zn({
       navID: t,
       parentEmbeddedNavTree: u,
       disabledRoot: p,
@@ -3246,24 +3247,24 @@ function Bn(e) {
       historyMode: c,
       excludeTreeFromScrollRegionSearch: m,
     });
-  (fn(y.OnActivateCallbacks, n),
-    fn(y.OnDeactivateCallbacks, r),
-    En(ee, te, y),
-    S.useLayoutEffect(() => {
-      let e = Dn(h);
-      y.Root.SetProperties({ ...v, layout: e });
+  (un(b.OnActivateCallbacks, n),
+    un(b.OnDeactivateCallbacks, r),
+    wn(y, ee, b),
+    E.useLayoutEffect(() => {
+      let e = Tn(h);
+      b.Root.SetProperties({ ...v, layout: e });
     }));
-  let b = se(te, l.props.ref);
-  return (0, j.jsx)(Un, {
-    tree: p ? null : y,
+  let x = oe(ee, l.props.ref);
+  return (0, z.jsx)(Vn, {
+    tree: p ? null : b,
     disableFocusClasses: f || p,
-    children: (0, j.jsx)(Gn.Provider, {
-      value: p ? null : y.Root,
-      children: S.cloneElement(l, { id: t, "data-react-nav-root": t, ref: b }),
+    children: (0, z.jsx)(Wn.Provider, {
+      value: p ? null : b.Root,
+      children: E.cloneElement(l, { id: t, "data-react-nav-root": t, ref: x }),
     }),
   });
 }
-function Vn(e) {
+function zn(e) {
   let {
       navID: t,
       parentEmbeddedNavTree: n,
@@ -3274,48 +3275,48 @@ function Vn(e) {
       onGlobalButtonDown: s,
       ...c
     } = e,
-    l = Pn(),
-    u = Ln() || l.GetDefaultContext(),
-    d = S.useContext(Gn),
-    [f] = S.useState(() =>
+    l = Mn(),
+    u = Fn() || l.GetDefaultContext(),
+    d = E.useContext(Wn),
+    [f] = E.useState(() =>
       l.NewGamepadNavigationTree(u, t, n ?? d?.Tree, {
         ...c,
         bIsEmbeddedInLegacyTree: !!n,
       }),
     ),
-    p = S.useRef(null);
+    p = E.useRef(null);
   return (
     f.SetOnGlobalButtonDown(s),
-    S.useEffect(() => f.RegisterNavigationItem(f.Root, p.current), [f, p]),
-    S.useEffect(() => {
+    E.useEffect(() => f.RegisterNavigationItem(f.Root, p.current), [f, p]),
+    E.useEffect(() => {
       f.SetIsEnabled(a);
     }, [f, a]),
-    S.useEffect(() => {
+    E.useEffect(() => {
       f.SetExcludeFromScrollRegionSearch(i);
     }, [f, i]),
-    S.useEffect(() => {
+    E.useEffect(() => {
       if (!r)
         return l.RegisterGamepadNavigationTree(
           f,
           p.current.ownerDocument.defaultView,
         );
     }, [l, f, r]),
-    S.useEffect(() => (D(o, f), () => D(o, null)), [o, f]),
+    E.useEffect(() => (D(o, f), () => D(o, null)), [o, f]),
     { refDiv: p, tree: f }
   );
 }
-var Hn = S.createContext({
+var Bn = E.createContext({
   bActiveTree: !1,
   bActiveTreeWithinWindow: !1,
   bDisableFocusClasses: !1,
   bIsMounted: !1,
 });
-function Un(e) {
+function Vn(e) {
   let { tree: t, disableFocusClasses: n = !1, children: r } = e,
-    [i, a] = S.useState(t?.BIsActive() || !1),
-    [o, s] = S.useState(t?.BIsActiveWithinWindow() || !1),
-    c = hn(t?.SubscribableIsMounted) ?? !1;
-  S.useEffect(() => {
+    [i, a] = E.useState(t?.BIsActive() || !1),
+    [o, s] = E.useState(t?.BIsActiveWithinWindow() || !1),
+    c = pn(t?.SubscribableIsMounted) ?? !1;
+  E.useEffect(() => {
     if (!t) {
       (a(!1), s(!1));
       return;
@@ -3331,7 +3332,7 @@ function Un(e) {
       (e.Unregister(), n.Unregister());
     };
   }, [t]);
-  let l = S.useMemo(
+  let l = E.useMemo(
     () => ({
       bActiveTree: i,
       bActiveTreeWithinWindow: o,
@@ -3340,15 +3341,16 @@ function Un(e) {
     }),
     [i, n, o, c],
   );
-  return (0, j.jsx)(Hn.Provider, { value: l, children: r });
+  return (0, z.jsx)(Bn.Provider, { value: l, children: r });
 }
-function Wn() {
-  return S.useContext(Hn);
+function Hn() {
+  return E.useContext(Bn);
 }
-var Gn = S.createContext(null),
-  Kn = S.createContext(on);
-function qn(e, t) {
-  let n = S.useRef(null);
+var Un = n(te(), 1),
+  Wn = E.createContext(null),
+  Gn = E.createContext(an);
+function Kn(e, t) {
+  let n = E.useRef(null);
   return (
     e &&
       (!n.current || n.current.m_Parent != e) &&
@@ -3356,46 +3358,46 @@ function qn(e, t) {
     n.current
   );
 }
-function Jn(e) {
+function qn(e) {
   let { navRef: t, ...n } = e,
-    r = S.useRef(null),
-    i = (0, S.useContext)(Gn),
-    a = qn(i, (0, S.useContext)(Kn));
+    r = E.useRef(null),
+    i = (0, E.useContext)(Wn),
+    a = Kn(i, (0, E.useContext)(Gn));
   return (
-    S.useLayoutEffect(() => {
+    E.useLayoutEffect(() => {
       a && a.SetProperties(n);
     }),
-    S.useLayoutEffect(() => {
+    E.useLayoutEffect(() => {
       if (!i) return;
       let e = i.Tree.RegisterNavigationItem(a, r.current);
       return () => {
         e();
       };
     }, [i, a, r]),
-    S.useLayoutEffect(() => {
+    E.useLayoutEffect(() => {
       if (a && t) return (D(t, a.CreateHandle()), () => D(t, null));
     }, [a, t]),
     { ref: r, node: a }
   );
 }
-function Yn(e) {
-  let t = S.useRef(null),
-    n = S.useRef(null);
+function Jn(e) {
+  let t = E.useRef(null),
+    n = E.useRef(null);
   return (
-    S.useEffect(
+    E.useEffect(
       () => () => {
         n.current?.();
       },
       [],
     ),
-    S.useCallback(
+    E.useCallback(
       (r) => {
         t.current !== r &&
           ((t.current = r),
           n.current?.(),
           (n.current = null),
           r &&
-            (n.current = Te(r, (t) =>
+            (n.current = we(r, (t) =>
               !e || e.GetFocusable() == `none`
                 ? !1
                 : e.BTakeFocus(void 0, t.detail.button),
@@ -3405,7 +3407,7 @@ function Yn(e) {
     )
   );
 }
-function Xn(e) {
+function Yn(e) {
   let {
       onButtonDown: t,
       onButtonUp: n,
@@ -3439,7 +3441,7 @@ function Xn(e) {
     l !== void 0 && (v.onGamepadBlur = l),
     {
       gamepadEvents: v,
-      actionDescriptions: Ee({
+      actionDescriptions: Te({
         onOKActionDescription: d,
         onCancelActionDescription: f,
         onSecondaryActionDescription: p,
@@ -3451,7 +3453,7 @@ function Xn(e) {
     }
   );
 }
-function Zn(e) {
+function Xn(e) {
   let {
       autoFocus: t,
       preferredFocus: n,
@@ -3471,18 +3473,18 @@ function Zn(e) {
       onMoveRight: g,
       onMoveDown: _,
       onMoveLeft: v,
-      navEntryPreferPosition: ee,
-      scrollIntoViewWhenChildFocused: te,
-      fnScrollIntoViewHandler: y,
-      scrollIntoViewType: b,
-      resetNavOnEntry: x,
-      scrollRegionToStartOrEnd: ne,
-      excludeFromScrollRegionSearch: S,
-      ...C
+      navEntryPreferPosition: y,
+      scrollIntoViewWhenChildFocused: ee,
+      fnScrollIntoViewHandler: b,
+      scrollIntoViewType: x,
+      resetNavOnEntry: S,
+      scrollRegionToStartOrEnd: te,
+      excludeFromScrollRegionSearch: C,
+      ...w
     } = e,
-    { gamepadEvents: w, actionDescriptions: T, props: re } = Xn(C);
+    { gamepadEvents: ne, actionDescriptions: re, props: ie } = Yn(w);
   return {
-    elemProps: re,
+    elemProps: ie,
     navOptions: {
       autoFocus: t,
       preferredFocus: n,
@@ -3501,19 +3503,19 @@ function Zn(e) {
       onMoveRight: g,
       onMoveDown: _,
       onMoveLeft: v,
-      navEntryPreferPosition: ee,
-      scrollIntoViewWhenChildFocused: te,
-      fnScrollIntoViewHandler: y,
-      scrollIntoViewType: b,
-      resetNavOnEntry: x,
-      scrollRegionToStartOrEnd: ne,
-      excludeFromScrollRegionSearch: S,
-      actionDescriptionMap: { ...m, ...T },
+      navEntryPreferPosition: y,
+      scrollIntoViewWhenChildFocused: ee,
+      fnScrollIntoViewHandler: b,
+      scrollIntoViewType: x,
+      resetNavOnEntry: S,
+      scrollRegionToStartOrEnd: te,
+      excludeFromScrollRegionSearch: C,
+      actionDescriptionMap: { ...m, ...re },
     },
-    gamepadEvents: w,
+    gamepadEvents: ne,
   };
 }
-function Qn(e) {
+function Zn(e) {
   return function (t) {
     let {
         focusClassName: n,
@@ -3526,61 +3528,61 @@ function Qn(e) {
         children: l,
         ...u
       } = t,
-      d = Rn(),
-      f = hn(s.SubscribableHasFocus) && d,
-      p = hn(s.SubscribableFocusWithin) && d,
+      d = In(),
+      f = pn(s.SubscribableHasFocus) && d,
+      p = pn(s.SubscribableFocusWithin) && d,
       {
         bActiveTree: m,
         bActiveTreeWithinWindow: h,
         bDisableFocusClasses: g,
         bIsMounted: _,
-      } = Wn(),
+      } = Hn(),
       v = m && !g,
-      ee = _ && !h && (c !== void 0 || i);
-    return S.createElement(
+      y = _ && !h && (c !== void 0 || i);
+    return E.createElement(
       e,
       {
         ...u,
-        className: (0, C.default)(a, f && v && n, p && v && r),
-        tabIndex: ee ? -1 : c,
+        className: (0, Un.default)(a, f && v && n, p && v && r),
+        tabIndex: y ? -1 : c,
         ref: o,
       },
       l,
     );
   };
 }
-var $n = Qn(`div`);
-function er(e) {
+var Qn = Zn(`div`);
+function $n(e) {
   return (
-    Cn.PlayNavSound(Sn.DefaultOk),
-    P(e.currentTarget) && e.currentTarget.click(),
+    xn.PlayNavSound(bn.DefaultOk),
+    N(e.currentTarget) && e.currentTarget.click(),
     !0
   );
 }
-var tr = S.createContext(void 0);
-tr.Provider;
-function nr(e, t, n, r, i) {
+var er = E.createContext(void 0);
+er.Provider;
+function tr(e, t, n, r, i) {
   let {
       elemProps: { focusClassName: a, children: o, "flow-children": s, ...c },
       navOptions: l,
       gamepadEvents: u,
-    } = Zn(n),
+    } = Xn(n),
     {
       bFocusableByDefault: d = !0,
       bActivateByDefault: f = !1,
       bDOMElementFocusByDefault: p = d,
     } = i || {};
   l.focusable === void 0 && !c.disabled && d && (l.focusable = !0);
-  let { ref: m, node: h } = Jn({ layout: Dn(s), ...l });
+  let { ref: m, node: h } = qn({ layout: Tn(s), ...l });
   (u.onOKButton ||
     (((`onClick` in c && c.onClick) || (f && (f === !0 || f(c)))) &&
-      (u.onOKButton = er)),
+      (u.onOKButton = $n)),
     l.focusable && !p
       ? (c.tabIndex = c.tabIndex || 0)
       : !l.focusable && p && (c.tabIndex = c.tabIndex ?? -1),
-    Tn(u, m));
-  let g = se(r, m, Yn(h)),
-    _ = (0, S.useContext)(tr)?.Component,
+    Cn(u, m));
+  let g = oe(r, m, Jn(h)),
+    _ = (0, E.useContext)(er)?.Component,
     v = { ...c };
   return (
     `onClick` in c && (v.role ??= `button`),
@@ -3589,200 +3591,54 @@ function nr(e, t, n, r, i) {
           ...v,
           divRef: g,
           node: h,
-          focusClassName: (0, C.default)(a, `gpfocus`),
+          focusClassName: (0, Un.default)(a, `gpfocus`),
           focusWithinClassName: `gpfocuswithin`,
           bFocusableByDefault: p,
-          className: (0, C.default)(c.className, `Focusable`),
+          className: (0, Un.default)(c.className, `Focusable`),
         }),
-        (0, j.jsx)(Gn.Provider, {
+        (0, z.jsx)(Wn.Provider, {
           value: h,
           children: _
-            ? S.createElement(_, { ...v, Component: t }, o)
-            : S.createElement(t, v, o),
+            ? E.createElement(_, { ...v, Component: t }, o)
+            : E.createElement(t, v, o),
         }))
-      : S.createElement(
+      : E.createElement(
           e,
-          { ...v, ref: r, className: (0, C.default)(c.className, `Focusable`) },
+          {
+            ...v,
+            ref: r,
+            className: (0, Un.default)(c.className, `Focusable`),
+          },
           o,
         )
   );
 }
-function B(e, t) {
-  let n = Qn(e);
-  return S.forwardRef(function (r, i) {
-    return nr(e, n, r, i, t);
+function nr(e, t) {
+  let n = Zn(e);
+  return E.forwardRef(function (r, i) {
+    return tr(e, n, r, i, t);
   });
 }
 function rr(e) {
-  let t = Qn(e);
-  return S.forwardRef(function (n, r) {
+  let t = Zn(e);
+  return E.forwardRef(function (n, r) {
     let {
         virtualKeyboardProps: i,
         props: { refKeyboardHandle: a, ...o },
-      } = Mn(n),
-      s = se(r, An(i, a));
-    return nr(e, t, o, s);
+      } = An(n),
+      s = oe(r, On(i, a));
+    return tr(e, t, o, s);
   });
 }
-function ir() {
-  return S.createRef();
-}
-var ar = B(`div`, { bDOMElementFocusByDefault: !1 }),
-  or = B(`button`, { bActivateByDefault: (e) => e.type === `submit` }),
-  sr = B(`a`, { bActivateByDefault: !0, bDOMElementFocusByDefault: !1 }),
-  cr = S.forwardRef(function (e, t) {
-    let { href: n = `#`, ...r } = e;
-    return (0, j.jsx)(sr, { ref: t, href: n, ...r });
-  }),
-  lr = rr(`input`),
-  ur = rr(`textarea`);
-(B(`img`, { bDOMElementFocusByDefault: !1 }),
-  B(`label`, { bActivateByDefault: !0, bDOMElementFocusByDefault: !1 }),
-  B(`section`, { bFocusableByDefault: !1 }),
-  B(`form`, { bFocusableByDefault: !1 }));
-var dr = B(`summary`, { bActivateByDefault: !0 });
-B(`details`, { bFocusableByDefault: !1 });
-function fr(e, t, n = !1) {
-  S.useEffect(() => {
-    let r = e.current;
-    r && (t ? r.Activate(n) : r.Deactivate());
-  }, [t, n, e]);
-}
-var pr = n(o());
-function mr(e, t, n) {
-  return pr.createPortal(
-    S.createElement(S.Suspense, { fallback: null }, e),
+var ir = n(a());
+function ar(e, t, n) {
+  return ir.createPortal(
+    E.createElement(E.Suspense, { fallback: null }, e),
     t,
     n,
   );
 }
-function hr(e) {
-  return function (t) {
-    return (0, j.jsx)(gr, { children: (0, j.jsx)(e, { ...t }) });
-  };
-}
-var gr = class extends S.Component {
-  state = {};
-  constructor(e) {
-    (super(e), (this.state.lastErrorKey = e.errorKey));
-  }
-  componentDidCatch(e, t) {
-    (r()
-      .ReportError(e, { strComponentStack: t.componentStack || void 0 })
-      .then((e) => e && this.setState({ identifierHash: e.identifierHash })),
-      this.setState({
-        error: { error: e, info: t },
-        lastErrorKey: this.props.errorKey,
-      }));
-  }
-  Reset() {
-    this.setState({ error: void 0 });
-  }
-  render() {
-    let { children: e, fallback: t, errorKey: n } = this.props,
-      { error: i, identifierHash: a, lastErrorKey: o } = this.state;
-    return i && n == o
-      ? t === void 0
-        ? r().reporting_enabled
-          ? (0, j.jsx)(vr, {
-              error: i,
-              identifierHash: a,
-              store: r(),
-              onRefresh: this.Reset,
-            })
-          : (0, j.jsx)(_r, { error: i, onDismiss: this.Reset })
-        : typeof t == `function`
-          ? t(i.error)
-          : t
-      : e || null;
-  }
-};
-e([b], gr.prototype, `Reset`, null);
-var _r = ({ error: e, onDismiss: t }) => {
-    let n = e.error ? e.error.stack : `Stack missing`,
-      r = e.info ? e.info.componentStack : ``,
-      i = (e.error && e.error.message) || `unknown error`;
-    return (0, j.jsxs)(br, {
-      children: [
-        (0, j.jsxs)(xr, { children: [`Error: "`, i, `"`] }),
-        `\xA0\xA0\xA0`,
-        (0, j.jsx)(yr, { onClick: t, children: `(x) Dismiss` }),
-        (0, j.jsx)(`br`, {}),
-        (0, j.jsx)(Sr, { children: n }),
-        (0, j.jsxs)(Sr, {
-          children: [`The error occurred while rendering:`, r],
-        }),
-      ],
-    });
-  },
-  vr = (e) => {
-    let { error: t, onRefresh: n, identifierHash: r, store: i } = e,
-      a = (t.error && t.error.message) || `unknown error`,
-      o = `${i.product}_${i.version}_${r}`;
-    return (0, j.jsxs)(br, {
-      children: [
-        (0, j.jsxs)(xr, {
-          children: [
-            `Something went wrong while displaying this content. `,
-            (0, j.jsx)(yr, { onClick: n, children: `Refresh` }),
-          ],
-        }),
-        (0, j.jsxs)(Sr, { children: [`Error Reference: `, o] }),
-        (0, j.jsx)(Sr, { children: a }),
-      ],
-    });
-  },
-  yr = ({ onClick: e, children: t }) => {
-    let n = S.useRef(null),
-      r = Rn();
-    return (
-      S.useEffect(() => {
-        let e = n.current;
-        r && e && !e.NavTree().GetLastFocusedNode() && e.TakeFocus();
-      }, [r]),
-      (0, j.jsx)(cr, {
-        navRef: n,
-        style: {
-          color: `inherit`,
-          textDecoration: `underline`,
-          cursor: `pointer`,
-        },
-        onClick: (t) => {
-          (t.preventDefault(), e());
-        },
-        children: t,
-      })
-    );
-  },
-  br = ({ children: e }) =>
-    (0, j.jsx)(`div`, {
-      style: {
-        overflow: `auto`,
-        marginLeft: `15px`,
-        color: `white`,
-        fontSize: `16px`,
-        userSelect: `auto`,
-        backgroundColor: `black`,
-      },
-      className: `ErrorBoundary`,
-      children: e,
-    }),
-  xr = ({ children: e }) =>
-    (0, j.jsx)(`h1`, {
-      style: {
-        fontSize: `20px`,
-        display: `inline-block`,
-        marginTop: `15px`,
-        userSelect: `auto`,
-      },
-      children: e,
-    }),
-  Sr = ({ children: e }) =>
-    (0, j.jsx)(`pre`, {
-      style: { marginTop: `15px`, opacity: 0.7, userSelect: `auto` },
-      children: e,
-    }),
-  V = null;
+var V = null;
 try {
   V = new WebAssembly.Instance(
     new WebAssembly.Module(
@@ -3817,34 +3673,34 @@ function H(e, t, n) {
 function U(e) {
   return (e && e.__isLong__) === !0;
 }
-function Cr(e) {
+function or(e) {
   var t = Math.clz32(e & -e);
   return e ? 31 - t : t;
 }
 H.isLong = U;
-var wr = {},
-  Tr = {};
+var sr = {},
+  cr = {};
 function W(e, t) {
   var n, r, i;
   return t
     ? ((e >>>= 0),
-      (i = 0 <= e && e < 256) && ((r = Tr[e]), r)
+      (i = 0 <= e && e < 256) && ((r = cr[e]), r)
         ? r
-        : ((n = K(e, 0, !0)), i && (Tr[e] = n), n))
+        : ((n = K(e, 0, !0)), i && (cr[e] = n), n))
     : ((e |= 0),
-      (i = -128 <= e && e < 128) && ((r = wr[e]), r)
+      (i = -128 <= e && e < 128) && ((r = sr[e]), r)
         ? r
-        : ((n = K(e, e < 0 ? -1 : 0, !1)), i && (wr[e] = n), n));
+        : ((n = K(e, e < 0 ? -1 : 0, !1)), i && (sr[e] = n), n));
 }
 H.fromInt = W;
 function G(e, t) {
   if (isNaN(e)) return t ? X : Y;
   if (t) {
     if (e < 0) return X;
-    if (e >= Ar) return Ir;
+    if (e >= pr) return yr;
   } else {
-    if (e <= -jr) return Q;
-    if (e + 1 >= jr) return Fr;
+    if (e <= -mr) return Q;
+    if (e + 1 >= mr) return vr;
   }
   return e < 0 ? G(-e, t).neg() : K((e % J) | 0, (e / J) | 0, t);
 }
@@ -3853,8 +3709,8 @@ function K(e, t, n) {
   return new H(e, t, n);
 }
 H.fromBits = K;
-var Er = Math.pow;
-function Dr(e, t, n) {
+var lr = Math.pow;
+function ur(e, t, n) {
   if (e.length === 0) throw Error(`empty string`);
   if (
     (typeof t == `number` ? ((n = t), (t = !1)) : (t = !!t),
@@ -3864,46 +3720,46 @@ function Dr(e, t, n) {
   if (((n ||= 10), n < 2 || 36 < n)) throw RangeError(`radix`);
   var r;
   if ((r = e.indexOf(`-`)) > 0) throw Error(`interior hyphen`);
-  if (r === 0) return Dr(e.substring(1), t, n).neg();
-  for (var i = G(Er(n, 8)), a = Y, o = 0; o < e.length; o += 8) {
+  if (r === 0) return ur(e.substring(1), t, n).neg();
+  for (var i = G(lr(n, 8)), a = Y, o = 0; o < e.length; o += 8) {
     var s = Math.min(8, e.length - o),
       c = parseInt(e.substring(o, o + s), n);
     if (s < 8) {
-      var l = G(Er(n, s));
+      var l = G(lr(n, s));
       a = a.mul(l).add(G(c));
     } else ((a = a.mul(i)), (a = a.add(G(c))));
   }
   return ((a.unsigned = t), a);
 }
-H.fromString = Dr;
+H.fromString = ur;
 function q(e, t) {
   return typeof e == `number`
     ? G(e, t)
     : typeof e == `string`
-      ? Dr(e, t)
+      ? ur(e, t)
       : K(e.low, e.high, typeof t == `boolean` ? t : e.unsigned);
 }
 H.fromValue = q;
-var Or = 65536,
-  kr = 1 << 24,
-  J = Or * Or,
-  Ar = J * J,
-  jr = Ar / 2,
-  Mr = W(kr),
+var dr = 65536,
+  fr = 1 << 24,
+  J = dr * dr,
+  pr = J * J,
+  mr = pr / 2,
+  hr = W(fr),
   Y = W(0);
 H.ZERO = Y;
 var X = W(0, !0);
 H.UZERO = X;
 var Z = W(1);
 H.ONE = Z;
-var Nr = W(1, !0);
-H.UONE = Nr;
-var Pr = W(-1);
-H.NEG_ONE = Pr;
-var Fr = K(-1, 2147483647, !1);
-H.MAX_VALUE = Fr;
-var Ir = K(-1, -1, !0);
-H.MAX_UNSIGNED_VALUE = Ir;
+var gr = W(1, !0);
+H.UONE = gr;
+var _r = W(-1);
+H.NEG_ONE = _r;
+var vr = K(-1, 2147483647, !1);
+H.MAX_VALUE = vr;
+var yr = K(-1, -1, !0);
+H.MAX_UNSIGNED_VALUE = yr;
 var Q = K(0, -2147483648, !1);
 H.MIN_VALUE = Q;
 var $ = H.prototype;
@@ -3927,7 +3783,7 @@ var $ = H.prototype;
       }
       return `-` + this.neg().toString(e);
     }
-    for (var i = G(Er(e, 6), this.unsigned), a = this, o = ``; ;) {
+    for (var i = G(lr(e, 6), this.unsigned), a = this, o = ``; ;) {
       var s = a.div(i),
         c = (a.sub(s.mul(i)).toInt() >>> 0).toString(e);
       if (((a = s), a.isZero())) return c + o;
@@ -4082,7 +3938,7 @@ var $ = H.prototype;
     if (this.isNegative())
       return e.isNegative() ? this.neg().mul(e.neg()) : this.neg().mul(e).neg();
     if (e.isNegative()) return this.mul(e.neg()).neg();
-    if (this.lt(Mr) && e.lt(Mr))
+    if (this.lt(hr) && e.lt(hr))
       return G(this.toNumber() * e.toNumber(), this.unsigned);
     var t = this.high >>> 16,
       n = this.high & 65535,
@@ -4143,11 +3999,11 @@ var $ = H.prototype;
     var t, n, r;
     if (this.unsigned) {
       if ((e.unsigned || (e = e.toUnsigned()), e.gt(this))) return X;
-      if (e.gt(this.shru(1))) return Nr;
+      if (e.gt(this.shru(1))) return gr;
       r = X;
     } else {
       if (this.eq(Q))
-        return e.eq(Z) || e.eq(Pr)
+        return e.eq(Z) || e.eq(_r)
           ? Q
           : e.eq(Q)
             ? Z
@@ -4155,7 +4011,7 @@ var $ = H.prototype;
               t.eq(Y)
                 ? e.isNegative()
                   ? Z
-                  : Pr
+                  : _r
                 : ((n = this.sub(e.mul(t))), (r = t.add(n.div(e))), r));
       if (e.eq(Q)) return this.unsigned ? X : Y;
       if (this.isNegative())
@@ -4169,7 +4025,7 @@ var $ = H.prototype;
       t = Math.max(1, Math.floor(n.toNumber() / e.toNumber()));
       for (
         var i = Math.ceil(Math.log(t) / Math.LN2),
-          a = i <= 48 ? 1 : Er(2, i - 48),
+          a = i <= 48 ? 1 : lr(2, i - 48),
           o = G(t),
           s = o.mul(e);
         s.isNegative() || s.gt(n);
@@ -4207,7 +4063,7 @@ var $ = H.prototype;
   }),
   ($.clz = $.countLeadingZeros),
   ($.countTrailingZeros = function () {
-    return this.low ? Cr(this.low) : Cr(this.high) + 32;
+    return this.low ? or(this.low) : or(this.high) + 32;
   }),
   ($.ctz = $.countTrailingZeros),
   ($.and = function (e) {
@@ -4392,7 +4248,7 @@ var $ = H.prototype;
         (BigInt(this.unsigned ? this.high >>> 0 : this.high) << BigInt(32)) | e
       );
     })));
-var Lr = class e {
+var br = class e {
   m_ulSteamID = H.UZERO;
   constructor(t = 0, n, r, i) {
     t instanceof e
@@ -4554,105 +4410,99 @@ var Lr = class e {
   }
 };
 export {
-  ft as $,
-  Cn as A,
-  le as At,
-  dn as B,
-  f as Bt,
-  zn as C,
-  Le as Ct,
-  jn as D,
-  D as Dt,
-  Fn as E,
-  ce as Et,
-  bn as F,
-  x as Ft,
-  Jt as G,
-  te as Gt,
-  Qt as H,
-  y as Ht,
-  yn as I,
-  b as It,
-  bt as J,
-  Yt as K,
-  v as Kt,
-  xn as L,
-  p as Lt,
-  fn as M,
-  E as Mt,
-  un as N,
-  w as Nt,
-  Dn as O,
-  se as Ot,
-  ln as P,
-  ne as Pt,
-  pt as Q,
-  hn as R,
-  m as Rt,
-  Bn as S,
-  Re as St,
-  Rn as T,
-  O as Tt,
-  Xt as U,
-  h as Ut,
-  vn as V,
-  _ as Vt,
-  R as W,
-  g as Wt,
-  tt as X,
-  ut as Y,
-  nt as Z,
-  $n as _,
-  Xe as _t,
-  mr as a,
-  gt as at,
-  Jn as b,
-  Ue as bt,
-  or as c,
-  ot as ct,
-  ur as d,
-  P as dt,
-  it as et,
-  dr as f,
-  dt as ft,
-  Zn as g,
-  Ye as gt,
-  Xn as h,
-  Je as ht,
-  hr as i,
-  mt as it,
-  Sn as j,
-  de as jt,
-  Tn as k,
-  ue as kt,
-  ar as l,
-  _t as lt,
-  er as m,
-  Qe as mt,
+  ot as $,
+  pn as A,
+  f as At,
+  yt as B,
+  _ as Bt,
+  bn as C,
+  ue as Ct,
+  vn as D,
+  S as Dt,
+  sn as E,
+  te as Et,
+  Yt as F,
+  l as Ft,
+  dt as G,
+  et as H,
+  L as I,
+  ee as It,
+  st as J,
+  rt as K,
+  qt as L,
+  m as Lt,
+  ln as M,
+  u as Mt,
+  gn as N,
+  d as Nt,
+  _n as O,
+  x as Ot,
+  Zt as P,
+  g as Pt,
+  mt as Q,
+  Jt as R,
+  h as Rt,
+  xn as S,
+  ce as St,
+  cn as T,
+  C as Tt,
+  tt as U,
+  lt as V,
+  v as Vt,
+  ft as W,
+  pt as X,
+  ct as Y,
+  ht as Z,
+  In as _,
+  O as _t,
+  Yn as a,
+  Qe as at,
+  Tn as b,
+  oe as bt,
+  Gn as c,
+  Je as ct,
+  Wn as d,
+  Ve as dt,
+  at as et,
+  qn as f,
+  He as ft,
+  Hn as g,
+  fe as gt,
+  Ln as h,
+  Ie as ht,
+  $n as i,
+  ut as it,
+  mn as j,
+  p as jt,
+  yn as k,
+  b as kt,
+  nr as l,
+  Ye as lt,
+  Rn as m,
+  Le as mt,
   H as n,
-  ct as nt,
-  ir as o,
-  ht as ot,
-  fr as p,
-  $e as pt,
-  yt as q,
-  ee as qt,
-  gr as r,
-  lt as rt,
-  cr as s,
-  st,
-  Lr as t,
-  at as tt,
-  lr as u,
-  xt as ut,
-  Kn as v,
-  qe as vt,
-  Wn as w,
-  pe as wt,
-  Yn as x,
-  Be as xt,
-  Gn as y,
-  He as yt,
-  gn as z,
-  d as zt,
+  bt as nt,
+  Xn as o,
+  Ze as ot,
+  Jn as p,
+  ze as pt,
+  it as q,
+  ar as r,
+  N as rt,
+  Qn as s,
+  qe as st,
+  br as t,
+  gt as tt,
+  rr as u,
+  Ke as ut,
+  Nn as v,
+  se as vt,
+  un as w,
+  T as wt,
+  Cn as x,
+  le as xt,
+  kn as y,
+  D as yt,
+  vt as z,
+  y as zt,
 };

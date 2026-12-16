@@ -3,165 +3,165 @@
 
 import { i as e, n as t } from "./chunk~f025431ab0.js";
 import {
-  $ as n,
-  $n as r,
-  A as i,
-  Bn as a,
-  Cr as o,
-  G as s,
-  Gn as c,
-  J as l,
-  Jt as u,
-  L as d,
-  Ln as f,
-  N as p,
-  Pt as m,
-  Qn as h,
-  W as g,
-  Xn as _,
-  Yn as v,
-  Zn as y,
-  _t as ee,
-  er as b,
-  h as x,
-  hn as S,
-  it as te,
-  lt as ne,
-  nr as C,
-  o as w,
-  qn as re,
-  qt as ie,
-  rr as ae,
-  s as oe,
-  st as se,
-  tr as T,
-  u as ce,
-  v as le,
+  Cn as n,
+  F as r,
+  Gn as i,
+  K as a,
+  M as o,
+  Mr as s,
+  X as c,
+  Yn as l,
+  _ as u,
+  ar as d,
+  b as f,
+  bt as p,
+  cr as m,
+  d as h,
+  dr as g,
+  er as _,
+  fr as v,
+  ft as y,
+  ir as b,
+  lr as x,
+  nn as S,
+  nr as ee,
+  o as C,
+  or as w,
+  q as T,
+  s as te,
+  sr as E,
+  st as ne,
+  tn as re,
+  tt as ie,
+  ur as D,
+  ut as ae,
+  z as O,
+  zt as oe,
 } from "./chunk~d3515eca4e.js";
 import {
-  $ as ue,
-  A as de,
-  B as fe,
-  C as pe,
-  Ct as me,
-  D as he,
-  E as ge,
-  F as _e,
-  Fr as ve,
-  G as ye,
-  Gr as be,
-  H as xe,
-  I as Se,
-  J as Ce,
-  Jn as we,
-  Js as Te,
-  K as Ee,
-  L as De,
-  M as Oe,
-  N as ke,
-  Nn as E,
-  O as Ae,
-  P as je,
-  Pn as Me,
-  Q as Ne,
-  R as Pe,
-  S as Fe,
+  $ as se,
+  $t as ce,
+  Br as k,
+  Bt as le,
+  Ct as ue,
+  Dt as de,
+  Ec as A,
+  Et as fe,
+  Ft as pe,
+  G as me,
+  Gt as he,
+  H as ge,
+  Hi as _e,
+  Ia as ve,
+  It as ye,
+  J as be,
+  Jl as xe,
+  Jn as Se,
+  Jt as Ce,
+  Kt as we,
+  Lt as Te,
+  Mt as Ee,
+  Nt as De,
+  Ot as Oe,
+  Ou as ke,
+  Pa as Ae,
+  Pt as je,
+  Q as Me,
+  Qt as Ne,
+  Rt as Pe,
+  Si as Fe,
   St as Ie,
-  T as Le,
-  To as Re,
-  Tt as D,
-  U as ze,
+  Tt as Le,
+  U as Re,
+  Ut as ze,
   V as Be,
-  Vs as Ve,
-  Wt as He,
-  X as Ue,
-  Y as We,
-  Z as Ge,
-  _ as Ke,
-  _r as qe,
-  _t as Je,
-  a as Ye,
-  ac as Xe,
-  ar as Ze,
-  at as Qe,
-  b as $e,
+  Vr as Ve,
+  W as He,
+  Wc as Ue,
+  Wt as We,
+  X as Ge,
+  Xt as Ke,
+  Yt as qe,
+  Z as Je,
+  Zt as Ye,
+  _o as Xe,
+  _t as Ze,
+  an as Qe,
+  at as $e,
   bt as et,
-  c as tt,
-  cs as nt,
+  cn as tt,
+  cr as nt,
   ct as rt,
-  d as it,
-  dt as at,
-  et as ot,
-  f as st,
+  dt as it,
+  du as at,
+  fi as ot,
+  fo as st,
   ft as ct,
-  g as lt,
-  gi as ut,
-  gt as dt,
-  hi as ft,
-  hr as pt,
-  i as mt,
-  ic as ht,
-  it as gt,
-  j as _t,
-  k as vt,
-  ls as yt,
-  lt as bt,
-  mc as xt,
-  n as O,
-  or as k,
-  ot as St,
-  p as Ct,
-  pi as wt,
-  pt as Tt,
-  q as Et,
-  qr as Dt,
-  r as Ot,
-  rn as kt,
-  rr as At,
+  fu as lt,
+  gt as ut,
+  ho as dt,
+  ht as ft,
+  il as pt,
+  in as mt,
+  it as ht,
+  jt as gt,
+  kt as _t,
+  lt as vt,
+  mo as yt,
+  mt as bt,
+  nl as xt,
+  nn as St,
+  nt as Ct,
+  on as wt,
+  ot as Tt,
+  pi as j,
+  pt as Et,
+  q as Dt,
+  qt as Ot,
+  rl as kt,
+  rn as At,
   rt as jt,
-  s as Mt,
-  ss as Nt,
-  st as Pt,
-  t as Ft,
-  u as It,
+  sn as Mt,
+  st as Nt,
+  ti as Pt,
+  tu as Ft,
+  ui as It,
   ut as Lt,
-  v as Rt,
-  vi as zt,
-  vt as Bt,
-  w as Vt,
-  x as Ht,
-  xt as Ut,
-  y as Wt,
-  yc as Gt,
-  yo as A,
-  yt as Kt,
-  z as qt,
+  vn as Rt,
+  vt as zt,
+  wi as Bt,
+  wt as Vt,
+  xn as M,
+  xt as Ht,
+  xu as Ut,
+  yt as Wt,
+  zt as Gt,
 } from "./chunk~e464778a03.js";
-import { a as j, n as Jt } from "./chunk~0ef0cd2c00.js";
+import { a as N, n as Kt } from "./chunk~0ef0cd2c00.js";
 import {
-  _ as M,
-  a as Yt,
-  b as Xt,
-  c as Zt,
-  d as Qt,
-  f as $t,
-  h as N,
-  i as en,
-  l as tn,
-  m as nn,
-  n as rn,
-  o as an,
-  p as on,
-  r as P,
-  s as sn,
-  u as cn,
-  v as F,
-  x as ln,
-  y as I,
+  _ as P,
+  a as qt,
+  b as Jt,
+  c as Yt,
+  d as Xt,
+  f as Zt,
+  h as F,
+  i as Qt,
+  l as $t,
+  m as en,
+  n as tn,
+  o as nn,
+  p as rn,
+  r as I,
+  s as an,
+  u as on,
+  v as L,
+  x as sn,
+  y as R,
 } from "./chunk~4c84692d6e.js";
 import "./chunk~198b531c82.js";
-var un = `steam_`,
-  dn = (function (e) {
+var cn = `steam_`,
+  ln = (function (e) {
     return (
       (e[(e.White = 0)] = `White`),
       (e[(e.Red = 1)] = `Red`),
@@ -175,7 +175,7 @@ var un = `steam_`,
       e
     );
   })({});
-function fn(e) {
+function un(e) {
   switch (e) {
     default:
     case 0:
@@ -198,11 +198,11 @@ function fn(e) {
       return `#B8BCBF`;
   }
 }
-function pn(e) {
+function dn(e) {
   return Object.keys(e).filter((e) => !Number.isNaN(e));
 }
-var mn = pn(dn).map((e) => dn[e]),
-  hn = class e {
+var fn = dn(ln).map((e) => ln[e]),
+  pn = class e {
     m_mapSteamTimelineMarkers = new Map();
     GetMarkerByID(e) {
       let t = e.toLowerCase().startsWith(`steam_`)
@@ -212,12 +212,12 @@ var mn = pn(dn).map((e) => dn[e]),
       if (n) return n;
       let r = parseInt(t);
       return typeof r == `number` && r >= 0 && r <= 99
-        ? { func: (e) => ue({ nNumber: r }), color: 8 }
-        : yn();
+        ? { func: (e) => Gt({ nNumber: r }), color: 8 }
+        : _n();
     }
     GetAllUseableMarkerID() {
       return Array.from(this.m_mapSteamTimelineMarkers.keys()).map(
-        (e) => un + e,
+        (e) => cn + e,
       );
     }
     static s_Singleton;
@@ -230,77 +230,77 @@ var mn = pn(dn).map((e) => dn[e]),
     AddMarker(e, t, n) {
       let r = n ?? 0;
       this.m_mapSteamTimelineMarkers.set(e, { func: t, color: r });
-      for (let n of mn) {
-        let r = `${e}_${dn[n]}`.toLowerCase();
+      for (let n of fn) {
+        let r = `${e}_${ln[n]}`.toLowerCase();
         this.m_mapSteamTimelineMarkers.set(r, { func: t, color: n });
       }
     }
     Init() {
-      (this.AddMarker(`explosion`, Be, 8),
-        this.AddMarker(`attack`, Ht, 8),
-        this.AddMarker(`defend`, De, 8),
-        this.AddMarker(`combat`, ke, 8),
-        this.AddMarker(`chest`, de, 8),
-        this.AddMarker(`view`, et, 8),
-        ee() ? this.AddMarker(`death`, Ie, 8) : this.AddMarker(`death`, Se, 8),
-        this.AddMarker(`x`, Ie, 8),
-        this.AddMarker(`plus`, jt, 8),
-        this.AddMarker(`minus`, Ne, 8),
-        this.AddMarker(`info`, Ce, 8),
-        this.AddMarker(`bolt`, Fe, 8),
-        this.AddMarker(`caution`, he, 8),
-        this.AddMarker(`completed`, je, 8),
-        this.AddMarker(`checkmark`, vt, 8),
+      (this.AddMarker(`explosion`, de, 8),
+        this.AddMarker(`attack`, Nt, 8),
+        this.AddMarker(`defend`, ue, 8),
+        this.AddMarker(`combat`, Wt, 8),
+        this.AddMarker(`chest`, ut, 8),
+        this.AddMarker(`view`, wt, 8),
+        p() ? this.AddMarker(`death`, tt, 8) : this.AddMarker(`death`, Ie, 8),
+        this.AddMarker(`x`, tt, 8),
+        this.AddMarker(`plus`, ze, 8),
+        this.AddMarker(`minus`, Pe, 8),
+        this.AddMarker(`info`, je, 8),
+        this.AddMarker(`bolt`, rt, 8),
+        this.AddMarker(`caution`, Et, 8),
+        this.AddMarker(`completed`, et, 8),
+        this.AddMarker(`checkmark`, ft, 8),
         this.AddMarker(`effect`, fe, 8),
-        this.AddMarker(`purchase`, gt, 8),
-        this.AddMarker(`ribbon`, St, 8),
-        this.AddMarker(`scroll`, bt, 8),
-        this.AddMarker(`crown`, _e, 8),
-        this.AddMarker(`starburst`, Tt, 8),
-        this.AddMarker(`flag`, ze, 8),
-        this.AddMarker(`cart`, ge, 8),
-        this.AddMarker(`timer`, dt, 8),
-        this.AddMarker(`chat`, Ae, 8),
-        this.AddMarker(`wrench`, xe, 8),
-        this.AddMarker(`transfer`, Je, 8),
-        this.AddMarker(`edit`, qt, 8),
-        this.AddMarker(`bookmark`, pe, 8),
-        this.AddMarker(`invalid`, We, 8),
-        this.AddMarker(`star`, ct, 8),
-        this.AddMarker(`circle`, _t, 8),
-        this.AddMarker(`square`, at, 8),
-        this.AddMarker(`triangle`, Bt, 8),
-        this.AddMarker(`heart`, Et, 8),
-        this.AddMarker(`diamond`, Pe, 8),
-        this.AddMarker(`gem`, ye, 8),
+        this.AddMarker(`purchase`, We, 8),
+        this.AddMarker(`ribbon`, we, 8),
+        this.AddMarker(`scroll`, qe, 8),
+        this.AddMarker(`crown`, Ht, 8),
+        this.AddMarker(`starburst`, ce, 8),
+        this.AddMarker(`flag`, _t, 8),
+        this.AddMarker(`cart`, ct, 8),
+        this.AddMarker(`timer`, St, 8),
+        this.AddMarker(`chat`, bt, 8),
+        this.AddMarker(`wrench`, Oe, 8),
+        this.AddMarker(`transfer`, At, 8),
+        this.AddMarker(`edit`, Le, 8),
+        this.AddMarker(`bookmark`, vt, 8),
+        this.AddMarker(`invalid`, pe, 8),
+        this.AddMarker(`star`, Ne, 8),
+        this.AddMarker(`circle`, Ze, 8),
+        this.AddMarker(`square`, Ye, 8),
+        this.AddMarker(`triangle`, mt, 8),
+        this.AddMarker(`heart`, De, 8),
+        this.AddMarker(`diamond`, Vt, 8),
+        this.AddMarker(`gem`, gt, 8),
         this.AddMarker(`group`, Ee, 8),
-        this.AddMarker(`pair`, ot, 8),
-        this.AddMarker(`single`, Kt, 8),
-        this.AddMarker(`trophy`, Wt, 8),
-        this.AddMarker(`achievement`, Wt, 8),
-        this.AddMarker(`screenshot`, rt, 8),
-        this.AddMarker(`bug`, Vt, 8),
-        this.AddMarker(`fix`, xe, 8),
-        this.AddMarker(`person`, Kt, 8),
-        this.AddMarker(`question`, Qe, 8));
+        this.AddMarker(`pair`, le, 8),
+        this.AddMarker(`single`, Qe, 8),
+        this.AddMarker(`trophy`, $e, 8),
+        this.AddMarker(`achievement`, $e, 8),
+        this.AddMarker(`screenshot`, Ce, 8),
+        this.AddMarker(`bug`, Lt, 8),
+        this.AddMarker(`fix`, Oe, 8),
+        this.AddMarker(`person`, Qe, 8),
+        this.AddMarker(`question`, he, 8));
     }
   };
-function gn(e) {
-  return hn.Get().GetMarkerByID(e);
+function mn(e) {
+  return pn.Get().GetMarkerByID(e);
+}
+function hn() {
+  return { func: Te, color: 5 };
+}
+function gn() {
+  return { func: $e, color: 0 };
 }
 function _n() {
-  return { func: Ge, color: 5 };
+  return { func: Te, color: 8 };
 }
-function vn() {
-  return { func: Wt, color: 0 };
-}
-function yn() {
-  return { func: Ge, color: 8 };
-}
-function bn(e) {
+function vn(e) {
   return e && e.toLowerCase().startsWith(`steam_`);
 }
-var xn = (function (e) {
+var yn = (function (e) {
     return (
       (e[(e.None = 0)] = `None`),
       (e[(e.DownloadFailed = 1)] = `DownloadFailed`),
@@ -309,10 +309,10 @@ var xn = (function (e) {
       e
     );
   })({}),
-  L = class {
+  z = class {
     m_elVideo = null;
     m_player = null;
-    m_listeners = new i();
+    m_listeners = new o();
     m_nDownloadFailureCount = 0;
     m_bInitailized = !1;
     m_bPaused = !1;
@@ -331,9 +331,9 @@ var xn = (function (e) {
     m_nVideoStartTime = 0;
     m_nVideoDuration = 0;
     m_nVolume = 1;
-    m_eSeekType = yt.Absolute;
+    m_eSeekType = pt.Absolute;
     constructor(e) {
-      (g(this), (this.m_bAutoPlay = !!e));
+      (a(this), (this.m_bAutoPlay = !!e));
     }
     IsPaused() {
       return this.m_bPaused;
@@ -354,12 +354,12 @@ var xn = (function (e) {
       return this.m_bUserInputNeeded;
     }
     GetPlaybackTime() {
-      return this.m_eSeekType === yt.Absolute
+      return this.m_eSeekType === pt.Absolute
         ? this.m_nPlaybackTime
         : this.m_nPlaybackTime - this.m_nVideoStartTime;
     }
     GetTimelineDuration() {
-      return this.m_eSeekType === yt.Absolute
+      return this.m_eSeekType === pt.Absolute
         ? this.m_nVideoDuration
         : this.m_nVideoDuration - this.m_nVideoStartTime;
     }
@@ -390,7 +390,7 @@ var xn = (function (e) {
     GetLoadedMetadata() {
       return this.m_bLoadedMetadata;
     }
-    Start(e, t, n, r = yt.Absolute) {
+    Start(e, t, n, r = pt.Absolute) {
       (this.Stop(),
         (this.m_bAtEnd = !1),
         (this.m_elVideo = e),
@@ -469,17 +469,17 @@ var xn = (function (e) {
           `loadedmetadata`,
           this.OnLoadedMetadata,
         ),
-        (this.m_player = new Nt(this.m_elVideo)),
+        (this.m_player = new xt(this.m_elVideo)),
         this.m_player.SetUserPlayChoice(this.m_bAutoPlay),
         this.m_player.PlayMPD(t),
-        (this.m_bMuted = Tn(`muted`)),
-        (this.m_nVolume = Tn(`volume`)),
+        (this.m_bMuted = Cn(`muted`)),
+        (this.m_nVolume = Cn(`volume`)),
         this.m_player.SetMuted(this.m_bMuted),
         this.m_player.SetVolume(this.m_nVolume),
         (this.m_bSeekReadyToPlay = !1),
         (this.m_eSeekType = r));
       let i = `seeking_${t}_${n.toFixed(3)}`;
-      (F(`CGameRecordingVideo:: perf mark ${i}`),
+      (L(`CGameRecordingVideo:: perf mark ${i}`),
         performance.mark(i),
         this.m_player.Seek(n, this.m_eSeekType),
         (this.m_bPaused = this.m_player.IsPaused()),
@@ -519,10 +519,10 @@ var xn = (function (e) {
       ((this.m_bVideoElementPlaying = !0),
         (this.m_bIsWaiting = !1),
         this.SetPlaybackSpeed(this.m_nPlaybackSpeed),
-        M(`video playing`));
+        P(`video playing`));
     }
     OnVideoPause() {
-      ((this.m_bVideoElementPlaying = !1), M(`video paused`));
+      ((this.m_bVideoElementPlaying = !1), P(`video paused`));
     }
     OnVideoTimeUpdate() {
       ((this.m_nVideoStartTime = this.m_player.GetAvailableVideoStartTime()),
@@ -532,10 +532,10 @@ var xn = (function (e) {
     OnVideoEnd() {
       ((this.m_bVideoElementPlaying = !1),
         (this.m_bAtEnd = !0),
-        M(`video ended`));
+        P(`video ended`));
     }
     OnSeeking() {
-      (M(`video on seeking`),
+      (P(`video on seeking`),
         (this.m_bVideoElementPlaying = !1),
         (this.m_bIsWaiting = !0),
         (this.m_bAtEnd = !1));
@@ -544,28 +544,28 @@ var xn = (function (e) {
       this.m_bLoadedMetadata = !0;
     }
     async OnDownloadFailed(e) {
-      (e.detail || nt.PlaybackError) == nt.UnsupportedMediaType
-        ? (I(`media type error`), (this.m_ePlayerError = 3))
-        : (I(`video download failed`, e.detail),
+      (e.detail || kt.PlaybackError) == kt.UnsupportedMediaType
+        ? (R(`media type error`), (this.m_ePlayerError = 3))
+        : (R(`video download failed`, e.detail),
           this.m_nDownloadFailureCount < 2
             ? (await this.m_player?.UpdateMPD(), this.m_nDownloadFailureCount++)
             : (this.m_ePlayerError = 1));
     }
     OnPlaybackError() {
       ((this.m_bVideoElementPlaying = !1),
-        I(`video playback error`),
+        R(`video playback error`),
         (this.m_ePlayerError = 2));
     }
     OnUserInputNeeded() {
       ((this.m_bUserInputNeeded = !0),
         !this.m_bMuted &&
           this.m_elVideo.autoplay &&
-          (Xt(`Failed to autoplay video. Muting and trying again.`),
+          (Jt(`Failed to autoplay video. Muting and trying again.`),
           this.SetMute(!0),
           this.Play()));
     }
     OnVolumeChange() {
-      M(`volume change`);
+      P(`volume change`);
     }
     OnVideoWaiting() {
       ((this.m_bIsWaiting = !0),
@@ -579,14 +579,14 @@ var xn = (function (e) {
     }
     SetVolume(e) {
       ((this.m_nVolume = e),
-        En(`volume`, e),
+        wn(`volume`, e),
         e > 0 ? this.SetMute(!1, !0) : this.SetMute(!0, !0),
         this.IsInitialized() && this.m_player.SetVolume(e));
     }
     SetMute(e, t) {
       (this.IsInitialized() && this.m_player.SetMuted(e),
         (this.m_bMuted = e),
-        t && En(`muted`, e));
+        t && wn(`muted`, e));
     }
     TogglePlayPause() {
       this.IsInitialized() &&
@@ -611,51 +611,51 @@ var xn = (function (e) {
       ((this.m_bAtEnd = !1),
         (this.m_bSeekReadyToPlay = !1),
         performance.mark(t),
-        F(`CGameRecordingVideo:: perf mark ${t}`),
-        F(`CGameRecordingVideo::Seek to ${e}`),
+        L(`CGameRecordingVideo:: perf mark ${t}`),
+        L(`CGameRecordingVideo::Seek to ${e}`),
         (this.m_nPlaybackTime = e),
         this.m_player.Seek(e, this.m_eSeekType));
     }
   };
-(p([s], L.prototype, `m_bInitailized`, void 0),
-  p([s], L.prototype, `m_bPaused`, void 0),
-  p([s], L.prototype, `m_bAtEnd`, void 0),
-  p([s], L.prototype, `m_strMediaTypeError`, void 0),
-  p([s], L.prototype, `m_ePlayerError`, void 0),
-  p([s], L.prototype, `m_bUserInputNeeded`, void 0),
-  p([s], L.prototype, `m_bMuted`, void 0),
-  p([s], L.prototype, `m_bSeekReadyToPlay`, void 0),
-  p([s], L.prototype, `m_bVideoElementPlaying`, void 0),
-  p([s], L.prototype, `m_nPlaybackSpeed`, void 0),
-  p([s], L.prototype, `m_bIsWaiting`, void 0),
-  p([s], L.prototype, `m_bLoadedMetadata`, void 0),
-  p([s], L.prototype, `m_nPlaybackTime`, void 0),
-  p([s], L.prototype, `m_nVideoStartTime`, void 0),
-  p([s], L.prototype, `m_nVideoDuration`, void 0),
-  p([s], L.prototype, `m_nVolume`, void 0),
-  p([s], L.prototype, `m_eSeekType`, void 0),
-  p([d], L.prototype, `Start`, null),
-  p([d], L.prototype, `Stop`, null),
-  p([f], L.prototype, `OnCanPlay`, null),
-  p([f], L.prototype, `OnUserPauseChange`, null),
-  p([f], L.prototype, `OnVideoPlaying`, null),
-  p([f], L.prototype, `OnVideoPause`, null),
-  p([f], L.prototype, `OnVideoTimeUpdate`, null),
-  p([f], L.prototype, `OnVideoEnd`, null),
-  p([f], L.prototype, `OnSeeking`, null),
-  p([f], L.prototype, `OnLoadedMetadata`, null),
-  p([f], L.prototype, `OnDownloadFailed`, null),
-  p([f], L.prototype, `OnPlaybackError`, null),
-  p([f], L.prototype, `OnUserInputNeeded`, null),
-  p([f], L.prototype, `OnVolumeChange`, null),
-  p([f], L.prototype, `OnVideoWaiting`, null),
-  p([f], L.prototype, `UserInputReceived`, null));
-function Sn(e, t) {
-  return ne((n) => (t(n), () => e()), [t]);
+(r([T], z.prototype, `m_bInitailized`, void 0),
+  r([T], z.prototype, `m_bPaused`, void 0),
+  r([T], z.prototype, `m_bAtEnd`, void 0),
+  r([T], z.prototype, `m_strMediaTypeError`, void 0),
+  r([T], z.prototype, `m_ePlayerError`, void 0),
+  r([T], z.prototype, `m_bUserInputNeeded`, void 0),
+  r([T], z.prototype, `m_bMuted`, void 0),
+  r([T], z.prototype, `m_bSeekReadyToPlay`, void 0),
+  r([T], z.prototype, `m_bVideoElementPlaying`, void 0),
+  r([T], z.prototype, `m_nPlaybackSpeed`, void 0),
+  r([T], z.prototype, `m_bIsWaiting`, void 0),
+  r([T], z.prototype, `m_bLoadedMetadata`, void 0),
+  r([T], z.prototype, `m_nPlaybackTime`, void 0),
+  r([T], z.prototype, `m_nVideoStartTime`, void 0),
+  r([T], z.prototype, `m_nVideoDuration`, void 0),
+  r([T], z.prototype, `m_nVolume`, void 0),
+  r([T], z.prototype, `m_eSeekType`, void 0),
+  r([O], z.prototype, `Start`, null),
+  r([O], z.prototype, `Stop`, null),
+  r([i], z.prototype, `OnCanPlay`, null),
+  r([i], z.prototype, `OnUserPauseChange`, null),
+  r([i], z.prototype, `OnVideoPlaying`, null),
+  r([i], z.prototype, `OnVideoPause`, null),
+  r([i], z.prototype, `OnVideoTimeUpdate`, null),
+  r([i], z.prototype, `OnVideoEnd`, null),
+  r([i], z.prototype, `OnSeeking`, null),
+  r([i], z.prototype, `OnLoadedMetadata`, null),
+  r([i], z.prototype, `OnDownloadFailed`, null),
+  r([i], z.prototype, `OnPlaybackError`, null),
+  r([i], z.prototype, `OnUserInputNeeded`, null),
+  r([i], z.prototype, `OnVolumeChange`, null),
+  r([i], z.prototype, `OnVideoWaiting`, null),
+  r([i], z.prototype, `UserInputReceived`, null));
+function bn(e, t) {
+  return y((n) => (t(n), () => e()), [t]);
 }
-var Cn;
-function wn() {
-  if (!Cn) {
+var xn;
+function Sn() {
+  if (!xn) {
     let e = window.localStorage.getItem(`gameRecordingPlayer`) || `{}`,
       t;
     try {
@@ -663,21 +663,21 @@ function wn() {
     } catch {
       t = {};
     }
-    Cn = { muted: t.muted || !1, volume: t.volume || 1 };
+    xn = { muted: t.muted || !1, volume: t.volume || 1 };
   }
-  return Cn;
+  return xn;
 }
-function Tn(e) {
-  return wn()[e];
+function Cn(e) {
+  return Sn()[e];
 }
-function En(e, t) {
-  let n = wn();
+function wn(e, t) {
+  let n = Sn();
   n[e] = t;
   let r = JSON.stringify(n);
   window.localStorage.setItem(`gameRecordingPlayer`, r);
 }
-var R = e(o(), 1),
-  Dn = (function (e) {
+var B = e(s(), 1),
+  Tn = (function (e) {
     return (
       (e.NotRunning = `NotRunning`),
       (e.NotRecording = `NotRecording`),
@@ -686,8 +686,8 @@ var R = e(o(), 1),
       e
     );
   })({});
-function On(e) {
-  let { app: t } = Ke(e);
+function En(e) {
+  let { app: t } = jt(e);
   if (!t) return `NotRecording`;
   switch (t.recording_type) {
     default:
@@ -700,8 +700,8 @@ function On(e) {
       return `BackgroundRecording`;
   }
 }
-var z = Jt(),
-  kn = (function (e) {
+var V = Kt(),
+  Dn = (function (e) {
     return (
       (e.Overlay = `Overlay`),
       (e.Clips = `Clips`),
@@ -712,11 +712,11 @@ var z = Jt(),
       e
     );
   })({}),
-  An = 3 * rn,
-  jn = 5 * rn,
-  Mn = rn + 2e3,
-  Nn = 1e3,
-  B = class {
+  On = 3 * tn,
+  kn = 5 * tn,
+  An = tn + 2e3,
+  jn = 1e3,
+  H = class {
     m_gameRecordingVideo = null;
     m_timelineLoader = null;
     m_fnUnregisterLoader = null;
@@ -728,15 +728,15 @@ var z = Jt(),
     m_nPendingSeekSec = -1;
     m_playbackDefinition = null;
     m_pendingStop = null;
-    m_durationMS = P(null);
-    m_lastRecordingGlobalMS = P(null);
+    m_durationMS = I(null);
+    m_lastRecordingGlobalMS = I(null);
     m_bWasLiveEdge = !1;
     m_nGlobalTimelinePlaybackMS = null;
     m_nGlobalTimelinePlaybackSec = null;
     m_fnUnregisterAutorun = [];
     m_eGameRecordingMode;
     m_rgSeekPerf = [];
-    m_eRecordingState = Dn.NotRecording;
+    m_eRecordingState = Tn.NotRecording;
     m_eRecordingSetting = `Never`;
     m_bGamepadMode = !1;
     m_bControlsVisible = !0;
@@ -747,19 +747,19 @@ var z = Jt(),
     m_nRelativeTimeForDisplay = void 0;
     m_rgClipOffsets = [];
     m_phasePreview = void 0;
-    constructor(e, t, n, r, i, a, o, s) {
-      (g(this),
+    constructor(e, t, n, r, i, o, s, l) {
+      (a(this),
         (this.m_fnGetManifest = t),
-        (this.m_gameRecordingVideo = new L(!0)),
+        (this.m_gameRecordingVideo = new z(!0)),
         (this.m_eGameRecordingMode = n),
         (this.m_bGamepadMode = i),
-        (this.m_playbackDefinition = o),
+        (this.m_playbackDefinition = s),
         r != null && (this.m_bControlsVisible = r),
         n === `Overlay` && (this.m_bHidePlayer = !0),
-        s && this.SetClipOffsets(s),
-        (this.m_fnRenderGlyph = a),
+        l && this.SetClipOffsets(l),
+        (this.m_fnRenderGlyph = o),
         this.m_fnUnregisterAutorun.push(
-          l(
+          c(
             () => ({
               bIsAtEnd: this.m_gameRecordingVideo.IsAtEnd(),
               bIsPaused: this.m_gameRecordingVideo.IsPaused(),
@@ -771,7 +771,7 @@ var z = Jt(),
           ),
         ),
         this.m_fnUnregisterAutorun.push(
-          l(
+          c(
             () => this.m_gameRecordingVideo.GetPlaybackTime(),
             (e) => {
               if (
@@ -791,7 +791,7 @@ var z = Jt(),
           ),
         ),
         this.m_fnUnregisterAutorun.push(
-          l(
+          c(
             () => ({
               playback: this.m_gameRecordingVideo.GetPlaybackTime(),
               bVideoPlaying: this.m_gameRecordingVideo.BVideoElementPlaying(),
@@ -824,7 +824,7 @@ var z = Jt(),
           ),
         ),
         this.m_fnUnregisterAutorun.push(
-          l(
+          c(
             () => ({
               globalPlaybackMS: this.m_nGlobalTimelinePlaybackMS,
               bVideoPaused: this.m_gameRecordingVideo.IsPaused(),
@@ -860,7 +860,7 @@ var z = Jt(),
           ),
         ),
         this.m_fnUnregisterAutorun.push(
-          l(
+          c(
             () => this.m_gameRecordingVideo.BSeekReadyToPlay(),
             (e) => {
               if (e) {
@@ -868,12 +868,12 @@ var z = Jt(),
                 try {
                   let t = `measure_${this.m_strRecordingID}_${this.m_gameRecordingVideo.GetPlaybackTime().toFixed(3)}`,
                     n = performance.measure(t, e);
-                  (F(
+                  (L(
                     `CGameRecordingVideo:: perf measure ${e} duration ${n.duration}`,
                   ),
                     n && this.m_rgSeekPerf.push(n.duration));
                 } catch (t) {
-                  F(`CGameRecordingVideo:: cant measure ${e}, error: ${t}`);
+                  L(`CGameRecordingVideo:: cant measure ${e}, error: ${t}`);
                 }
               }
             },
@@ -883,7 +883,7 @@ var z = Jt(),
         this.SetLoader(e));
     }
     AddEventListener(e) {
-      return (this.m_rgListeners.push(e), () => a(this.m_rgListeners, e));
+      return (this.m_rgListeners.push(e), () => l(this.m_rgListeners, e));
     }
     FireEvent(e, ...t) {
       for (let n of this.m_rgListeners) {
@@ -908,7 +908,7 @@ var z = Jt(),
     OnInvalidateRecording(e, t) {
       let n = this.m_fnGetManifest(t);
       this.m_gameRecordingVideo.GetMPDURL() == n &&
-        (F(`Recording invalidated for ${t}. Reloading MPD`),
+        (L(`Recording invalidated for ${t}. Reloading MPD`),
         this.m_gameRecordingVideo.UpdateMPD());
     }
     OnLoaderInitialized() {
@@ -917,7 +917,7 @@ var z = Jt(),
           this.m_timelineLoader.GetEndOfRecordingsMS()),
         (this.m_bWasLiveEdge = !0),
         this.TryPlayInitialTimelineVideo());
-      let e = Ot(this.m_timelineLoader.GetGameID());
+      let e = Re(this.m_timelineLoader.GetGameID());
       this.SetClipOffsets(e);
     }
     OnInvalidate(e) {
@@ -969,7 +969,7 @@ var z = Jt(),
         (this.m_nextHighlightEntry = null));
     }
     CalculatePreviousHighlightEntry(e, t) {
-      let n = t ? 1 : Nn * this.m_gameRecordingVideo.GetPlaybackSpeed(),
+      let n = t ? 1 : jn * this.m_gameRecordingVideo.GetPlaybackSpeed(),
         r = this.m_timelineLoader.GetClosestPreviousEntryInGlobalTimeline(
           e - n,
         );
@@ -981,7 +981,7 @@ var z = Jt(),
     CalculateNextHighlightEntry(e, t) {
       let n = this.m_timelineLoader.GetClosestNextEntryInGlobalTimeline(e);
       if (n.timelineState === `loaded` && !n.entry) {
-        let n = t ? 1 : Nn * this.m_gameRecordingVideo.GetPlaybackSpeed();
+        let n = t ? 1 : jn * this.m_gameRecordingVideo.GetPlaybackSpeed();
         this.m_nextHighlightEntry =
           this.m_timelineLoader.GetClosestNextEntryInGlobalTimeline(e - n);
       } else this.m_nextHighlightEntry = n;
@@ -1218,8 +1218,8 @@ var z = Jt(),
         this.m_eGameRecordingMode === `Overlay` &&
         this.m_lastRecordingGlobalMS
       ) {
-        let e = Math.max(0, this.m_lastRecordingGlobalMS.valMS - An - 1e3);
-        return P(e);
+        let e = Math.max(0, this.m_lastRecordingGlobalMS.valMS - On - 1e3);
+        return I(e);
       }
       return this.GetTotalMS();
     }
@@ -1228,15 +1228,15 @@ var z = Jt(),
         this.m_eGameRecordingMode === `Overlay` &&
         this.m_lastRecordingGlobalMS
       ) {
-        let e = Math.max(0, this.m_lastRecordingGlobalMS.valMS - Mn);
-        return P(e);
+        let e = Math.max(0, this.m_lastRecordingGlobalMS.valMS - An);
+        return I(e);
       }
-      return P(Math.max(0, this.GetTotalMS().valMS - 1));
+      return I(Math.max(0, this.GetTotalMS().valMS - 1));
     }
     GetTimelineAndOffsetRelativeToCurrentPlayback(e = 0) {
       return (
         this.GetCurrentPlaybackGlobalMS(e) ||
-        (I(
+        (R(
           `failed to find offset for ${this.m_strRecordingID} at ${Math.floor(this.m_gameRecordingVideo.GetPlaybackTime() * 1e3)} MS`,
         ),
         null)
@@ -1255,12 +1255,12 @@ var z = Jt(),
           return;
         }
       }
-      let n =
+      let r =
           this.m_eGameRecordingMode === `Overlay`
             ? this.GetLiveEdgeMS().valMS
             : this.GetTotalMS().valMS,
-        r = S(t.valMS + e, 0, n - 1e3);
-      this.SetPlaytimeFromGlobalMS(P(r));
+        i = n(t.valMS + e, 0, r - 1e3);
+      this.SetPlaytimeFromGlobalMS(I(i));
     }
     ConvertGlobaOffsetToRecordingAndRelativeOffset(e) {
       return this.m_timelineLoader.ConvertGlobaOffsetToRecordingAndRelativeOffset(
@@ -1276,7 +1276,7 @@ var z = Jt(),
       ((t = this.m_strRecordingID
         ? this.m_timelineLoader.GetNextRecording(this.m_strRecordingID)
         : this.m_timelineLoader.GetClosestNextRecordingInGlobalTimeline(
-            P(this.m_nGlobalTimelinePlaybackMS),
+            I(this.m_nGlobalTimelinePlaybackMS),
           )?.recording_id),
         t
           ? this.SetPlaytimeFromRecordingOffset(t, 0)
@@ -1334,8 +1334,8 @@ var z = Jt(),
       }
       let i = this.GetManifestFromRecordingID(e),
         a = this.m_timelineLoader.BRecordingHasZeroOffset(e)
-          ? yt.Absolute
-          : yt.FromAvailableStart;
+          ? pt.Absolute
+          : pt.FromAvailableStart;
       (this.m_gameRecordingVideo.Start(this.m_videoRef, i, t, a),
         (n || r) && this.m_gameRecordingVideo.Pause());
     }
@@ -1356,7 +1356,7 @@ var z = Jt(),
         : this.m_gameRecordingVideo.Pause();
     }
     GetGlobalMSPlaytime() {
-      return P(this.m_nGlobalTimelinePlaybackMS);
+      return I(this.m_nGlobalTimelinePlaybackMS);
     }
     GetGlobalPlaytimeSec() {
       return this.m_nGlobalTimelinePlaybackSec;
@@ -1368,7 +1368,7 @@ var z = Jt(),
         this.m_lastRecordingGlobalMS &&
           this.m_lastRecordingGlobalMS.valMS !== null)
       ) {
-        let e = this.m_bWasLiveEdge ? jn : An;
+        let e = this.m_bWasLiveEdge ? kn : On;
         this.m_bWasLiveEdge =
           this.m_lastRecordingGlobalMS.valMS -
             (this.GetGlobalMSPlaytime()?.valMS || 0) <
@@ -1459,11 +1459,11 @@ var z = Jt(),
       let r = this.m_timelineLoader.GetTimelineOffsetFromGlobal(e.valMS, 0);
       if (r) {
         let e = this.m_timelineLoader.GetGameID(),
-          { fnCreateUserTimelineMarkers: i } = tt(),
+          { fnCreateUserTimelineMarkers: i } = be(),
           a = this.m_timelineLoader.GetTimelineStartBeforeGlobalZeroMS(
             r.strTimelineID,
           );
-        D.ReportTrackedAction(t);
+        M.ReportTrackedAction(t);
         let o = `steam_marker`,
           s = await i(e, this.GetClipID(), {
             timeline_id: r.strTimelineID,
@@ -1484,7 +1484,7 @@ var z = Jt(),
       }
     }
     async RemoveUserMarker(e, t) {
-      let { fnRemoveUserTimelineMarker: n } = tt();
+      let { fnRemoveUserTimelineMarker: n } = be();
       return (await n(
         this.m_timelineLoader.GetGameID(),
         this.GetClipID(),
@@ -1492,10 +1492,10 @@ var z = Jt(),
         t,
       )) == 1
         ? (this.m_timelineLoader.RemoveUserMarker(e, t), !0)
-        : (M(`Failed to delete user marker for timeline ${e} entry ${t}`), !1);
+        : (P(`Failed to delete user marker for timeline ${e} entry ${t}`), !1);
     }
     async UpdateUserMarker(e, t, n, r) {
-      let { fnUpdateUserTimelineMarkers: i } = tt(),
+      let { fnUpdateUserTimelineMarkers: i } = be(),
         a = this.m_timelineLoader.GetGameID(),
         o = {
           timeline_id: e,
@@ -1554,35 +1554,35 @@ var z = Jt(),
       e != null && (this.m_bControlsVisible = e);
     }
   };
-(p([s], B.prototype, `m_bHidePlayer`, void 0),
-  p([s], B.prototype, `m_strRecordingID`, void 0),
-  p([s], B.prototype, `m_durationMS`, void 0),
-  p([s], B.prototype, `m_lastRecordingGlobalMS`, void 0),
-  p([s], B.prototype, `m_nGlobalTimelinePlaybackMS`, void 0),
-  p([s], B.prototype, `m_nGlobalTimelinePlaybackSec`, void 0),
-  p([s], B.prototype, `m_rgSeekPerf`, void 0),
-  p([s], B.prototype, `m_eRecordingState`, void 0),
-  p([s], B.prototype, `m_eRecordingSetting`, void 0),
-  p([s], B.prototype, `m_bGamepadMode`, void 0),
-  p([s], B.prototype, `m_bControlsVisible`, void 0),
-  p([s], B.prototype, `m_fnRenderGlyph`, void 0),
-  p([s], B.prototype, `m_previousHighlightEntry`, void 0),
-  p([s], B.prototype, `m_nextHighlightEntry`, void 0),
-  p([s], B.prototype, `m_displayHighlightEntry`, void 0),
-  p([s], B.prototype, `m_nRelativeTimeForDisplay`, void 0),
-  p([s.ref], B.prototype, `m_rgClipOffsets`, void 0),
-  p([s.ref], B.prototype, `m_phasePreview`, void 0),
-  p([f], B.prototype, `SetVideoElement`, null),
-  p([f], B.prototype, `OnInvalidateRecording`, null),
-  p([d], B.prototype, `OnLoaderInitialized`, null),
-  p([f], B.prototype, `OnInvalidate`, null),
-  p([f], B.prototype, `OnTimelineLoaded`, null),
-  p([f], B.prototype, `GetLiveEdgeMS`, null),
-  p([f], B.prototype, `StopPlayback`, null),
-  p([f], B.prototype, `TogglePlayPause`, null),
-  p([d], B.prototype, `UpdateGlobalPlayTime`, null));
-var Pn = R.createContext({ timelinePlaybackCoordinator: null });
-function Fn(e) {
+(r([T], H.prototype, `m_bHidePlayer`, void 0),
+  r([T], H.prototype, `m_strRecordingID`, void 0),
+  r([T], H.prototype, `m_durationMS`, void 0),
+  r([T], H.prototype, `m_lastRecordingGlobalMS`, void 0),
+  r([T], H.prototype, `m_nGlobalTimelinePlaybackMS`, void 0),
+  r([T], H.prototype, `m_nGlobalTimelinePlaybackSec`, void 0),
+  r([T], H.prototype, `m_rgSeekPerf`, void 0),
+  r([T], H.prototype, `m_eRecordingState`, void 0),
+  r([T], H.prototype, `m_eRecordingSetting`, void 0),
+  r([T], H.prototype, `m_bGamepadMode`, void 0),
+  r([T], H.prototype, `m_bControlsVisible`, void 0),
+  r([T], H.prototype, `m_fnRenderGlyph`, void 0),
+  r([T], H.prototype, `m_previousHighlightEntry`, void 0),
+  r([T], H.prototype, `m_nextHighlightEntry`, void 0),
+  r([T], H.prototype, `m_displayHighlightEntry`, void 0),
+  r([T], H.prototype, `m_nRelativeTimeForDisplay`, void 0),
+  r([T.ref], H.prototype, `m_rgClipOffsets`, void 0),
+  r([T.ref], H.prototype, `m_phasePreview`, void 0),
+  r([i], H.prototype, `SetVideoElement`, null),
+  r([i], H.prototype, `OnInvalidateRecording`, null),
+  r([O], H.prototype, `OnLoaderInitialized`, null),
+  r([i], H.prototype, `OnInvalidate`, null),
+  r([i], H.prototype, `OnTimelineLoaded`, null),
+  r([i], H.prototype, `GetLiveEdgeMS`, null),
+  r([i], H.prototype, `StopPlayback`, null),
+  r([i], H.prototype, `TogglePlayPause`, null),
+  r([O], H.prototype, `UpdateGlobalPlayTime`, null));
+var Mn = B.createContext({ timelinePlaybackCoordinator: null });
+function Nn(e) {
   let {
       children: t,
       mode: n,
@@ -1596,49 +1596,49 @@ function Fn(e) {
       playbackDefinition: u,
       clipSummaries: d,
     } = e,
-    [f] = R.useState(() => new B(i, r, n, o, s, c, u, d));
-  ((0, R.useEffect)(() => {
+    [f] = B.useState(() => new H(i, r, n, o, s, c, u, d));
+  ((0, B.useEffect)(() => {
     f.SetLoader(i);
   }, [f, i]),
-    (0, R.useEffect)(() => {
+    (0, B.useEffect)(() => {
       f.SetRecordingState(a);
     }, [f, a]),
-    (0, R.useEffect)(() => {
+    (0, B.useEffect)(() => {
       f.SetRecordingSetting(l);
     }, [f, l]),
-    (0, R.useEffect)(() => {
+    (0, B.useEffect)(() => {
       f.SetGetManifest(r);
     }, [f, r]),
-    (0, R.useEffect)(() => {
+    (0, B.useEffect)(() => {
       f.SetControlsVisible(o);
     }, [f, o]),
-    (0, R.useEffect)(() => {
+    (0, B.useEffect)(() => {
       f.SetGamepadMode(s);
     }, [f, s]),
-    (0, R.useEffect)(() => {
+    (0, B.useEffect)(() => {
       f.SetRenderGlyph(c);
     }, [f, c]),
-    (0, R.useEffect)(() => {
+    (0, B.useEffect)(() => {
       f.SetClipOffsets(d);
     }, [f, d]),
-    (0, R.useEffect)(() => () => f.dispose(), [f]));
-  let p = R.useMemo(() => ({ timelinePlaybackCoordinator: f }), [f]);
-  return (0, z.jsx)(Pn.Provider, { value: p, children: t });
+    (0, B.useEffect)(() => () => f.dispose(), [f]));
+  let p = B.useMemo(() => ({ timelinePlaybackCoordinator: f }), [f]);
+  return (0, V.jsx)(Mn.Provider, { value: p, children: t });
 }
-function V() {
-  return (0, R.useContext)(Pn).timelinePlaybackCoordinator;
+function U() {
+  return (0, B.useContext)(Mn).timelinePlaybackCoordinator;
 }
-function In() {
-  let e = V();
-  return [j(() => e?.GetPhasePreview() || null), (t) => e?.SetPhasePreview(t)];
+function Pn() {
+  let e = U();
+  return [N(() => e?.GetPhasePreview() || null), (t) => e?.SetPhasePreview(t)];
 }
-var Ln = `-z6QUhW0BuI-`,
-  Rn = `EQ4TcbQ23mE-`,
-  zn = `_1SMhCEq4AkI-`,
-  Bn = `kkFDcE4F2W8-`,
-  Vn = `YscTTqT4K6I-`,
-  Hn = `T4Y0jki8FF0-`;
-function Un(e) {
+var Fn = `-z6QUhW0BuI-`,
+  In = `EQ4TcbQ23mE-`,
+  Ln = `_1SMhCEq4AkI-`,
+  Rn = `kkFDcE4F2W8-`,
+  zn = `YscTTqT4K6I-`,
+  Bn = `T4Y0jki8FF0-`;
+function Vn(e) {
   let {
     entry: t,
     strMarkerIcon: n,
@@ -1651,128 +1651,128 @@ function Un(e) {
     faded: l,
     bSelectedMarker: u,
   } = e;
-  return (0, z.jsx)(`div`, {
+  return (0, V.jsx)(`div`, {
     style: c ?? {},
-    className: A(s, { [Rn]: !0, [Ln]: u, [Bn]: l }),
+    className: A(s, { [In]: !0, [Fn]: u, [Rn]: l }),
     onClick: (e) => {
       r && r(e);
     },
     onContextMenu: o,
     onMouseEnter: i,
     onMouseLeave: a,
-    children: (0, z.jsx)(Wn, { entry: t, strMarkerIcon: n }),
+    children: (0, V.jsx)(Hn, { entry: t, strMarkerIcon: n }),
   });
+}
+function Hn(e) {
+  let { entry: t, strMarkerIcon: n } = e,
+    r = U().GetGameID();
+  return Yt(t)
+    ? (0, V.jsx)(Un, { achievementEntry: t, strGameID: r })
+    : Xt(t)
+      ? (0, V.jsx)(Kn, {})
+      : vn(n)
+        ? (0, V.jsx)(Wn, { entry: t, strMarkerIcon: n })
+        : (0, V.jsx)(qn, { strMarkerIcon: n, strGameID: r });
+}
+function Un(e) {
+  let { achievementEntry: t, strGameID: n } = e,
+    r = new ge(n),
+    i = se(r.GetAppID(), t.achievement_name),
+    a,
+    o;
+  if (i) ((a = `white`), (o = (0, V.jsx)(`img`, { src: i.iconURL })));
+  else {
+    let e = gn();
+    ((a = un(e.color)), (o = e.func({})));
+  }
+  return (0, V.jsx)(`div`, { className: zn, style: { color: a }, children: o });
 }
 function Wn(e) {
   let { entry: t, strMarkerIcon: n } = e,
-    r = V().GetGameID();
-  return Zt(t)
-    ? (0, z.jsx)(Gn, { achievementEntry: t, strGameID: r })
-    : Qt(t)
-      ? (0, z.jsx)(Jn, {})
-      : bn(n)
-        ? (0, z.jsx)(Kn, { entry: t, strMarkerIcon: n })
-        : (0, z.jsx)(Yn, { strMarkerIcon: n, strGameID: r });
-}
-function Gn(e) {
-  let { achievementEntry: t, strGameID: n } = e,
-    r = new O(n),
-    i = Ct(r.GetAppID(), t.achievement_name),
-    a,
-    o;
-  if (i) ((a = `white`), (o = (0, z.jsx)(`img`, { src: i.iconURL })));
-  else {
-    let e = vn();
-    ((a = fn(e.color)), (o = e.func({})));
-  }
-  return (0, z.jsx)(`div`, { className: Vn, style: { color: a }, children: o });
-}
-function Kn(e) {
-  let { entry: t, strMarkerIcon: n } = e,
     r,
     i;
-  N(t) ? ((r = _n()), (i = zn)) : (r = gn(n));
-  let a = fn(r.color);
-  return (0, z.jsx)(Zn, {
+  F(t) ? ((r = hn()), (i = Ln)) : (r = mn(n));
+  let a = un(r.color);
+  return (0, V.jsx)(Yn, {
     color: a,
-    children: (0, z.jsx)(`div`, { className: i, children: r.func({}) }),
+    children: (0, V.jsx)(`div`, { className: i, children: r.func({}) }),
+  });
+}
+function Gn(e) {
+  let { icon: t, className: n } = e;
+  return mn(t).func({ className: n });
+}
+function Kn(e) {
+  let t = mn(`steam_invalid`),
+    n = un(t.color);
+  return (0, V.jsx)(Yn, {
+    color: n,
+    children: (0, V.jsx)(`div`, { children: t.func({}) }),
   });
 }
 function qn(e) {
-  let { icon: t, className: n } = e;
-  return gn(t).func({ className: n });
+  let { strMarkerIcon: t, strGameID: n } = e;
+  return (0, V.jsx)(Yn, { children: (0, V.jsx)(Jn, { icon: t, gameID: n }) });
 }
 function Jn(e) {
-  let t = gn(`steam_invalid`),
-    n = fn(t.color);
-  return (0, z.jsx)(Zn, {
-    color: n,
-    children: (0, z.jsx)(`div`, { children: t.func({}) }),
-  });
-}
-function Yn(e) {
-  let { strMarkerIcon: t, strGameID: n } = e;
-  return (0, z.jsx)(Zn, { children: (0, z.jsx)(Xn, { icon: t, gameID: n }) });
-}
-function Xn(e) {
   let { icon: t, gameID: n, className: r } = e,
-    i = new O(n).GetAppID(),
-    a = Rt(i, t);
-  if (bn(t)) return (0, z.jsx)(qn, { ...e });
+    i = new ge(n).GetAppID(),
+    a = ht(i, t);
+  if (vn(t)) return (0, V.jsx)(Gn, { ...e });
   if (a === null) return null;
   if (a === void 0) {
-    let e = yn();
-    return (0, z.jsx)(`div`, { className: r, children: e.func({}) });
+    let e = _n();
+    return (0, V.jsx)(`div`, { className: r, children: e.func({}) });
   }
   if (`strImageURL` in a)
-    return (0, z.jsx)(`img`, {
+    return (0, V.jsx)(`img`, {
       src: a.strImageURL,
       alt: ``,
-      className: A(r, Hn),
+      className: A(r, Bn),
     });
   let o = ``;
   return (
     (o = typeof a == `string` ? a : new XMLSerializer().serializeToString(a)),
-    (0, z.jsx)(`svg`, {
+    (0, V.jsx)(`svg`, {
       xmlns: `http://www.w3.org/2000/svg`,
       viewBox: `0 0 36 36`,
-      className: A(r, Hn),
-      children: (0, z.jsx)(`g`, { dangerouslySetInnerHTML: { __html: o } }),
+      className: A(r, Bn),
+      children: (0, V.jsx)(`g`, { dangerouslySetInnerHTML: { __html: o } }),
     })
   );
 }
-function Zn(e) {
+function Yn(e) {
   let { children: t, color: n } = e;
-  return (0, z.jsx)(`div`, {
+  return (0, V.jsx)(`div`, {
     className: void 0,
-    children: (0, z.jsx)(`div`, {
-      className: Vn,
+    children: (0, V.jsx)(`div`, {
+      className: zn,
       style: n ? { color: n } : null,
       children: t,
     }),
   });
 }
-var Qn = `bDOiLLvSs2Y-`,
-  $n = `kcQuGr4J3rc-`,
-  er = `j-2U-sbnQJU-`,
-  tr = `_6l4s8j-Bcq8-`,
-  nr = `_8YeucRtc8oU-`,
-  rr = `ZAjnqtDcso0-`,
-  ir = `vhGz8D5Y1Bk-`,
-  ar = `OMn6m4jRit8-`,
-  or = `H-FSa2NK0ko-`,
-  sr = `EkzDm2rgmn4-`,
-  cr = `_7rO2L4URLVo-`,
-  lr = `UMVMer37ORc-`,
-  ur = `cyiE161LN-s-`,
-  dr = `Vert6EPn2bo-`,
-  fr = `-BKlW5DP2XE-`,
-  pr = `wvlXf51vGb4-`,
-  mr = `S7iF3xbHMfk-`,
-  hr = `SPq-vUvAUJ0-`,
-  gr = `p3cd5ToZ5HI-`,
-  _r = { nBeforeMS: 0, nAfterMS: 12e3 },
-  H = R.createContext({
+var Xn = `bDOiLLvSs2Y-`,
+  Zn = `kcQuGr4J3rc-`,
+  Qn = `j-2U-sbnQJU-`,
+  $n = `_6l4s8j-Bcq8-`,
+  er = `_8YeucRtc8oU-`,
+  tr = `ZAjnqtDcso0-`,
+  nr = `vhGz8D5Y1Bk-`,
+  rr = `OMn6m4jRit8-`,
+  ir = `H-FSa2NK0ko-`,
+  ar = `EkzDm2rgmn4-`,
+  or = `_7rO2L4URLVo-`,
+  sr = `UMVMer37ORc-`,
+  cr = `cyiE161LN-s-`,
+  lr = `Vert6EPn2bo-`,
+  ur = `-BKlW5DP2XE-`,
+  dr = `wvlXf51vGb4-`,
+  fr = `S7iF3xbHMfk-`,
+  pr = `SPq-vUvAUJ0-`,
+  mr = `p3cd5ToZ5HI-`,
+  hr = { nBeforeMS: 0, nAfterMS: 12e3 },
+  W = B.createContext({
     globalStartMS: void 0,
     globalEndMS: void 0,
     setRange: null,
@@ -1789,47 +1789,47 @@ var Qn = `bDOiLLvSs2Y-`,
     zoomIntoSelection: null,
     zoomOutSelection: null,
   });
-function vr() {
-  let e = (0, R.useContext)(H);
+function gr() {
+  let e = (0, B.useContext)(W);
   return { nGlobalStartMS: e.globalStartMS, nGlobalEndMS: e.globalEndMS };
 }
+function _r() {
+  return (0, B.useContext)(W).globalStartMS;
+}
+function vr() {
+  return (0, B.useContext)(W).globalEndMS;
+}
 function yr() {
-  return (0, R.useContext)(H).globalStartMS;
+  return (0, B.useContext)(W).setRange;
 }
 function br() {
-  return (0, R.useContext)(H).globalEndMS;
+  return (0, B.useContext)(W).setStartMS;
 }
 function xr() {
-  return (0, R.useContext)(H).setRange;
+  return (0, B.useContext)(W).setEndMS;
 }
 function Sr() {
-  return (0, R.useContext)(H).setStartMS;
-}
-function Cr() {
-  return (0, R.useContext)(H).setEndMS;
-}
-function wr() {
-  let e = (0, R.useContext)(H);
+  let e = (0, B.useContext)(W);
   return {
     selectedMarker: e.selectedMarker,
     setSelectedMarker: e.setSelectedMarker,
   };
 }
-function Tr() {
-  let e = (0, R.useContext)(H);
+function Cr() {
+  let e = (0, B.useContext)(W);
   return !isNaN(e.globalStartMS?.valMS) && !isNaN(e.globalEndMS?.valMS);
 }
-function Er() {
-  return (0, R.useContext)(H).clearSelection;
+function wr() {
+  return (0, B.useContext)(W).clearSelection;
 }
-function Dr() {
-  let e = xr(),
-    t = Sr(),
-    n = Cr(),
-    r = vr(),
-    i = kr(),
-    a = Or();
-  return R.useCallback(
+function Tr() {
+  let e = yr(),
+    t = br(),
+    n = xr(),
+    r = gr(),
+    i = Dr(),
+    a = Er();
+  return B.useCallback(
     (o, s, c, l) => {
       if (c === void 0 && l === void 0) return;
       let u = r.nGlobalStartMS !== void 0 || r.nGlobalEndMS !== void 0,
@@ -1839,9 +1839,9 @@ function Dr() {
         f &&
         f.valMS <= d.valMS &&
         (c === void 0 ? (d = void 0) : (f = void 0));
-      let p = _r.nBeforeMS + _r.nAfterMS;
-      (d === void 0 && (d = P(f.valMS - p)),
-        f === void 0 && (f = P(d.valMS + p)));
+      let p = hr.nBeforeMS + hr.nAfterMS;
+      (d === void 0 && (d = I(f.valMS - p)),
+        f === void 0 && (f = I(d.valMS + p)));
       let m = d != r.nGlobalStartMS,
         h = f != r.nGlobalEndMS;
       (m && h ? e(s, d, f) : m ? t(s, d) : h && n(s, f),
@@ -1850,33 +1850,33 @@ function Dr() {
     [r, e, t, n, i, a],
   );
 }
-function Or() {
-  return (0, R.useContext)(H).zoomIntoSelection;
+function Er() {
+  return (0, B.useContext)(W).zoomIntoSelection;
 }
-function kr() {
-  return (0, R.useContext)(H).selectionZoomCount;
+function Dr() {
+  return (0, B.useContext)(W).selectionZoomCount;
 }
-function Ar(e) {
-  let t = (0, R.useContext)(H),
+function Or(e) {
+  let t = (0, B.useContext)(W),
     n = t.selectionZoomCount,
     r = t.globalStartMS,
     i = t.globalEndMS,
-    a = (0, R.useRef)(n),
-    o = (0, R.useRef)(null);
+    a = (0, B.useRef)(n),
+    o = (0, B.useRef)(null);
   ((o.current = e),
-    (0, R.useEffect)(() => {
+    (0, B.useEffect)(() => {
       if (!o.current) return;
       let e = !isNaN(r?.valMS) && !isNaN(i?.valMS);
       (a.current == n && e) ||
         ((a.current = n), e && n ? o.current(r, i) : o.current(null, null));
     }, [n, r, i, a, o]));
 }
-var jr = 5e3,
-  Mr = 3e5,
-  Nr = 1e3,
-  Pr = 10,
-  Fr = 10,
-  U = (function (e) {
+var kr = 5e3,
+  Ar = 3e5,
+  jr = 1e3,
+  Mr = 10,
+  Nr = 10,
+  G = (function (e) {
     return (
       (e.Playhead = `Playhead`),
       (e.RangeLeft = `RangeLeft`),
@@ -1885,13 +1885,13 @@ var jr = 5e3,
       e
     );
   })({}),
-  Ir = class {
+  Pr = class {
     m_fnUnregisterFromLoader;
     m_loader;
     m_maskBounds = [-1, -1];
     m_eventTarget;
     constructor(e, t) {
-      (g(this), (this.m_loader = e), (this.m_eventTarget = t));
+      (a(this), (this.m_loader = e), (this.m_eventTarget = t));
     }
     Init() {
       ((this.m_fnUnregisterFromLoader = this.m_loader.AddEventListener(this)),
@@ -1910,7 +1910,7 @@ var jr = 5e3,
       return this.m_loader.IsActiveTimeline(e);
     }
     GetStateDescriptionAtGlobalMS(e) {
-      return this.m_loader.GetStateDescriptionAtGlobalMS(P(e));
+      return this.m_loader.GetStateDescriptionAtGlobalMS(I(e));
     }
     GetTimelineOffsetFromGlobal(e, t) {
       return this.m_loader.GetTimelineOffsetFromGlobal(e, t);
@@ -1961,13 +1961,13 @@ var jr = 5e3,
         this.m_eventTarget.OnInvalidateRecording(e, t);
     }
   },
-  W = class {
+  K = class {
     m_playbackCoordinator;
     m_fnUnregisterPlaybackCoordinator;
     m_refTimelineParentCtn;
     m_timelineMask;
     m_durationMS = 0;
-    m_mapTimelineClips = s.map([], { deep: !1 });
+    m_mapTimelineClips = T.map([], { deep: !1 });
     m_scrollLeftPX = 0;
     m_scrollWindowWidth = null;
     m_scrollWindowOffsetPX = null;
@@ -1978,16 +1978,16 @@ var jr = 5e3,
     m_bUserClipping = !1;
     m_prevLeftAndVisible = null;
     m_rgTimelineOffsets = [];
-    m_mapTimelineEntries = s.map([], { deep: !1 });
+    m_mapTimelineEntries = T.map([], { deep: !1 });
     m_bInitialized = !1;
     m_eThumbnailComponent = null;
     m_nGlobalRelativeThumbnailPositionPX = void 0;
     m_thumbnailHighlightEntry = void 0;
     m_phaseToHighlight = void 0;
     constructor(e, t, n) {
-      (g(this),
+      (a(this),
         (this.m_playbackCoordinator = t),
-        (this.m_timelineMask = new Ir(e, this)),
+        (this.m_timelineMask = new Pr(e, this)),
         (this.m_fnUnregisterPlaybackCoordinator = t.AddEventListener(this)),
         this.UpdateClipSummaries(n),
         this.m_timelineMask.Init());
@@ -2011,58 +2011,58 @@ var jr = 5e3,
         ));
     }
     OnTimelineLoaded(e) {
-      (F(`OnTimelineLoaded`, e),
+      (L(`OnTimelineLoaded`, e),
         this.FindTimelineOffsets(e)
           ? this.ComputeEntriesForTimeline(e)
-          : M(`Missing timeline offset metadata for`, e));
+          : P(`Missing timeline offset metadata for`, e));
     }
     OnInvalidate(e) {
-      F(`on invalidate`, e);
+      L(`on invalidate`, e);
       let t = this.m_timelineMask.GetGlobalTimelineEndMS().valMS,
-        n = t - this.m_durationMS,
-        r = this.m_durationMS <= 0,
-        i;
+        r = t - this.m_durationMS,
+        i = this.m_durationMS <= 0,
+        a;
       this.m_durationMS = t;
-      let a = this.IsTempZoom() || this.m_bCustomZoom || this.m_bUserClipping;
-      if (n > 0 && r) this.m_msVisible = this.ComputeDefaultMSVisible();
-      else if (n > 0 && !this.m_bAutoScrollPaused && !a)
+      let o = this.IsTempZoom() || this.m_bCustomZoom || this.m_bUserClipping;
+      if (r > 0 && i) this.m_msVisible = this.ComputeDefaultMSVisible();
+      else if (r > 0 && !this.m_bAutoScrollPaused && !o)
         this.m_msVisible = this.ComputeDefaultMSVisible();
-      else if (n < 0 && this.m_msVisible > t)
+      else if (r < 0 && this.m_msVisible > t)
         ((this.m_msVisible = this.ComputeDefaultMSVisible()),
           this.ScrollToOffset(0));
-      else if (n < 0) {
+      else if (r < 0) {
         let e = this.FindClosestTimelineStartForOffsetPX(this.m_scrollLeftPX);
         if (e) {
           let t = this.ConvertGlobalMSToGlobalPXOffset(e.globalOffsetMS),
             n = this.ConvertDeltaPXToDurationMS(this.m_scrollLeftPX - t);
-          i = { strTimelineID: e.timelineID, nTimelineOffsetMS: n };
+          a = { strTimelineID: e.timelineID, nTimelineOffsetMS: n };
         }
       }
-      let o = this.m_timelineMask.GetTimelines(),
-        s = 0;
+      let s = this.m_timelineMask.GetTimelines(),
+        c = 0;
       if (this.BInitialized() && e) {
-        let t = o.findIndex((t) => t.metadata.timeline_id === e);
-        t >= 0 && (s = t);
+        let t = s.findIndex((t) => t.metadata.timeline_id === e);
+        t >= 0 && (c = t);
       }
       if (
-        ((this.m_rgTimelineOffsets = o.map((e, t) =>
-          t >= s ? this.ComputeTimelineOffset(e) : this.m_rgTimelineOffsets[t],
+        ((this.m_rgTimelineOffsets = s.map((e, t) =>
+          t >= c ? this.ComputeTimelineOffset(e) : this.m_rgTimelineOffsets[t],
         )),
-        i)
+        a)
       ) {
-        let e = this.FindTimelineOffsets(i.strTimelineID);
+        let e = this.FindTimelineOffsets(a.strTimelineID);
         if (e) {
-          let t = e.globalOffsetMS + i.nTimelineOffsetMS,
-            n = S(
+          let t = e.globalOffsetMS + a.nTimelineOffsetMS,
+            r = n(
               this.ConvertGlobalMSToGlobalPXOffset(t),
               0,
               this.GetMaxScrollLeftPX(),
             );
-          this.ScrollToOffset(n);
+          this.ScrollToOffset(r);
         }
       }
-      o.forEach((e, t) => {
-        t >= s && this.ComputeEntriesForTimeline(e.metadata.timeline_id);
+      s.forEach((e, t) => {
+        t >= c && this.ComputeEntriesForTimeline(e.metadata.timeline_id);
       });
     }
     OnFocusGlobalMS(e) {
@@ -2110,12 +2110,12 @@ var jr = 5e3,
     }
     ComputeDefaultMSVisible() {
       let e = this.GetTimelineMarginWidth() * 2,
-        t = Fr * (this.m_rgTimelineOffsets.length - 1),
+        t = Nr * (this.m_rgTimelineOffsets.length - 1),
         n = Math.max(1, this.m_scrollWindowWidth - t - e),
         r = Math.ceil(
           ((e + t) * this.m_durationMS) / (this.m_scrollWindowWidth - (e + t)),
         ),
-        i = Nr * n;
+        i = jr * n;
       return Math.min(this.m_durationMS + r, i);
     }
     ZoomIn(e, t) {
@@ -2133,7 +2133,7 @@ var jr = 5e3,
       let n =
         this.m_durationMS +
         this.ConvertDeltaPXToDurationMS(
-          Fr * (this.m_rgTimelineOffsets.length - 1) +
+          Nr * (this.m_rgTimelineOffsets.length - 1) +
             this.GetTimelineMarginWidth() * 2,
         );
       if (this.m_msVisible >= n) return;
@@ -2167,7 +2167,7 @@ var jr = 5e3,
       this.m_bUserClipping = e;
     }
     GetTimelineGapWidth() {
-      return Fr;
+      return Nr;
     }
     GetTimelineMarginWidth() {
       return 12;
@@ -2257,7 +2257,7 @@ var jr = 5e3,
       this.ScrollToOffsetCentered(t);
     }
     ScrollToOffset(e) {
-      this.m_scrollLeftPX = S(e, 0, this.GetMaxScrollLeftPX());
+      this.m_scrollLeftPX = n(e, 0, this.GetMaxScrollLeftPX());
     }
     ScrollToOffsetCentered(e) {
       let t = Math.max(0, e - 0.5 * this.m_scrollWindowWidth);
@@ -2281,7 +2281,7 @@ var jr = 5e3,
         clearTimeout(this.m_autoScrollPauseTimeout),
         (this.m_autoScrollPauseTimeout = null));
     }
-    SetAutoScrollPauseTimeout(e = jr) {
+    SetAutoScrollPauseTimeout(e = kr) {
       (this.ClearAutoScrollPauseTimeout(),
         (this.m_autoScrollPauseTimeout = window.setTimeout(() => {
           this.SetAutoScrollPaused(!1);
@@ -2307,12 +2307,12 @@ var jr = 5e3,
       let e = this.m_rgTimelineOffsets.length - 1,
         t = this.m_rgTimelineOffsets[e];
       return (
-        e * Fr +
+        e * Nr +
         this.ConvertDurationMSToDeltaPX(t.globalOffsetMS + t.nDurationMS)
       );
     }
     GetOverscanWidth() {
-      return (this.GetScrollWindowWidth() * Pr) / 100;
+      return (this.GetScrollWindowWidth() * Mr) / 100;
     }
     GetScrollWindowWidth() {
       return this.m_scrollWindowWidth;
@@ -2346,7 +2346,7 @@ var jr = 5e3,
       return Math.max(this.m_scrollLeftPX - this.GetOverscanWidth(), 0);
     }
     GetVirtualWindowWidthPX() {
-      let e = S(this.m_scrollLeftPX, 0, this.GetOverscanWidth()),
+      let e = n(this.m_scrollLeftPX, 0, this.GetOverscanWidth()),
         t = Math.min(
           this.GetScrollableWidthPX() -
             (this.m_scrollLeftPX + this.m_scrollWindowWidth),
@@ -2494,8 +2494,8 @@ var jr = 5e3,
       return this.ConvertGlobalMSToGlobalPXOffset(e) - this.m_scrollLeftPX;
     }
     ConvertGlobalMSToGlobalPXOffset(e, t = -1) {
-      t < 0 && (t = c(this.m_rgTimelineOffsets, (t) => e - t.globalOffsetMS));
-      let n = t * Fr;
+      t < 0 && (t = _(this.m_rgTimelineOffsets, (t) => e - t.globalOffsetMS));
+      let n = t * Nr;
       return this.ConvertDurationMSToDeltaPX(e) + n;
     }
     ConvertPXOffsetToGlobalMS(e, t = !0) {
@@ -2519,7 +2519,7 @@ var jr = 5e3,
       return t < 0 ? null : this.m_rgTimelineOffsets[t];
     }
     FindIndexOfClosestTimelineEndForOffsetPX(e) {
-      return c(
+      return _(
         this.m_rgTimelineOffsets,
         (t) =>
           e -
@@ -2528,7 +2528,7 @@ var jr = 5e3,
       );
     }
     FindIndexOfClosestTimelineStartForOffsetPX(e) {
-      return c(
+      return _(
         this.m_rgTimelineOffsets,
         (t) => e - this.ConvertGlobalMSToGlobalPXOffset(t.globalOffsetMS),
       );
@@ -2561,31 +2561,31 @@ var jr = 5e3,
       return this.m_phaseToHighlight;
     }
   };
-(p([s], W.prototype, `m_durationMS`, void 0),
-  p([s], W.prototype, `m_scrollLeftPX`, void 0),
-  p([s], W.prototype, `m_scrollWindowWidth`, void 0),
-  p([s], W.prototype, `m_scrollWindowOffsetPX`, void 0),
-  p([s], W.prototype, `m_bAutoScrollPaused`, void 0),
-  p([s], W.prototype, `m_autoScrollPauseTimeout`, void 0),
-  p([s], W.prototype, `m_msVisible`, void 0),
-  p([s.ref], W.prototype, `m_rgTimelineOffsets`, void 0),
-  p([s], W.prototype, `m_bInitialized`, void 0),
-  p([s], W.prototype, `m_eThumbnailComponent`, void 0),
-  p([s], W.prototype, `m_nGlobalRelativeThumbnailPositionPX`, void 0),
-  p([s], W.prototype, `m_thumbnailHighlightEntry`, void 0),
-  p([s], W.prototype, `m_phaseToHighlight`, void 0),
-  p([d], W.prototype, `OnLoaderInitialized`, null),
-  p([d], W.prototype, `InitDefaultsIfReady`, null),
-  p([d], W.prototype, `OnInvalidate`, null),
-  p([d], W.prototype, `ZoomIn`, null),
-  p([d], W.prototype, `ZoomOut`, null),
-  p([d], W.prototype, `SetTempZoomScale`, null),
-  p([d], W.prototype, `ClearTempZoomScale`, null),
-  p([d], W.prototype, `UpdateClipSummaries`, null),
-  p([f], W.prototype, `BReachedMaxScroll`, null),
-  p([f], W.prototype, `BReachedMinScroll`, null));
-var Lr = R.createContext(null);
-function Rr(e) {
+(r([T], K.prototype, `m_durationMS`, void 0),
+  r([T], K.prototype, `m_scrollLeftPX`, void 0),
+  r([T], K.prototype, `m_scrollWindowWidth`, void 0),
+  r([T], K.prototype, `m_scrollWindowOffsetPX`, void 0),
+  r([T], K.prototype, `m_bAutoScrollPaused`, void 0),
+  r([T], K.prototype, `m_autoScrollPauseTimeout`, void 0),
+  r([T], K.prototype, `m_msVisible`, void 0),
+  r([T.ref], K.prototype, `m_rgTimelineOffsets`, void 0),
+  r([T], K.prototype, `m_bInitialized`, void 0),
+  r([T], K.prototype, `m_eThumbnailComponent`, void 0),
+  r([T], K.prototype, `m_nGlobalRelativeThumbnailPositionPX`, void 0),
+  r([T], K.prototype, `m_thumbnailHighlightEntry`, void 0),
+  r([T], K.prototype, `m_phaseToHighlight`, void 0),
+  r([O], K.prototype, `OnLoaderInitialized`, null),
+  r([O], K.prototype, `InitDefaultsIfReady`, null),
+  r([O], K.prototype, `OnInvalidate`, null),
+  r([O], K.prototype, `ZoomIn`, null),
+  r([O], K.prototype, `ZoomOut`, null),
+  r([O], K.prototype, `SetTempZoomScale`, null),
+  r([O], K.prototype, `ClearTempZoomScale`, null),
+  r([O], K.prototype, `UpdateClipSummaries`, null),
+  r([i], K.prototype, `BReachedMaxScroll`, null),
+  r([i], K.prototype, `BReachedMinScroll`, null));
+var Fr = B.createContext(null);
+function Ir(e) {
   let {
       loader: t,
       playbackCoordinator: n,
@@ -2593,27 +2593,27 @@ function Rr(e) {
       clipSummaries: i,
       refTimelineParentCtn: a,
     } = e,
-    [o, s] = (0, R.useState)(null);
+    [o, s] = (0, B.useState)(null);
   return (
-    (0, R.useEffect)(() => {
+    (0, B.useEffect)(() => {
       if (!t) return;
-      let e = new W(t, n, i);
+      let e = new K(t, n, i);
       return (s(e), () => e.Close());
     }, [t]),
-    (0, R.useEffect)(() => {
+    (0, B.useEffect)(() => {
       o && o.UpdateClipSummaries(i);
     }, [o, i]),
-    (0, R.useEffect)(() => {
+    (0, B.useEffect)(() => {
       o && a && o.SetTimelineParentCtnRef(a.current);
     }, [o, a]),
-    Br(o),
-    zr(o),
-    o ? (0, z.jsx)(Lr.Provider, { value: o, children: r }) : null
+    Rr(o),
+    Lr(o),
+    o ? (0, V.jsx)(Fr.Provider, { value: o, children: r }) : null
   );
 }
-function zr(e) {
-  Ar(
-    R.useCallback(
+function Lr(e) {
+  Or(
+    B.useCallback(
       (t, n) => {
         if (!e) return;
         if (!t || !n) {
@@ -2622,7 +2622,7 @@ function zr(e) {
         }
         let r = Math.floor((n.valMS - t.valMS) * 0.1),
           i = n.valMS - t.valMS;
-        i < Mr * 0.9 && (r = Math.floor((Mr - i) / 2));
+        i < Ar * 0.9 && (r = Math.floor((Ar - i) / 2));
         let a = t.valMS - r,
           o = n.valMS + r;
         e.SetTempZoomScale(a, o);
@@ -2631,29 +2631,29 @@ function zr(e) {
     ),
   );
 }
-function Br(e) {
-  let t = Tr();
-  (0, R.useEffect)(() => {
+function Rr(e) {
+  let t = Cr();
+  (0, B.useEffect)(() => {
     e && e.SetUserIsClipping(t);
   }, [e, t]);
 }
-function G() {
-  return (0, R.useContext)(Lr);
+function q() {
+  return (0, B.useContext)(Fr);
 }
-var Vr = `BAvp4rqoXrI-`,
-  Hr = `MvaB420caso-`,
-  Ur = `KHooprC7Eh8-`,
-  Wr = `S49EhbfI3MU-`,
-  Gr = `_5URRAlchke4-`,
-  Kr = 20,
-  qr = [1e3, 5e3, 3e4, 6e4, 15e4, 3e5, 9e5, 18e5],
-  Jr = R.memo(function (e) {
-    let t = G(),
-      n = j(() => t.GetVisibleTimelines());
-    return (0, z.jsx)(z.Fragment, {
+var zr = `BAvp4rqoXrI-`,
+  Br = `MvaB420caso-`,
+  Vr = `KHooprC7Eh8-`,
+  Hr = `S49EhbfI3MU-`,
+  Ur = `_5URRAlchke4-`,
+  Wr = 20,
+  Gr = [1e3, 5e3, 3e4, 6e4, 15e4, 3e5, 9e5, 18e5],
+  Kr = B.memo(function (e) {
+    let t = q(),
+      n = N(() => t.GetVisibleTimelines());
+    return (0, V.jsx)(V.Fragment, {
       children: n.map((e) =>
-        (0, z.jsx)(
-          Yr,
+        (0, V.jsx)(
+          qr,
           {
             msVisibleStart: e.msVisibleStart,
             pxVisibleDuration: e.pxVisibleDuration,
@@ -2665,19 +2665,19 @@ var Vr = `BAvp4rqoXrI-`,
       ),
     });
   }),
-  Yr = R.memo(function (e) {
+  qr = B.memo(function (e) {
     let {
         msVisibleStart: t,
         msTimelineStart: n,
         pxVisibleDuration: r,
         pxVisibleStart: i,
       } = e,
-      { msTickSpacing: a, pxTickSpacing: o } = Zr(),
-      s = G(),
+      { msTickSpacing: a, pxTickSpacing: o } = Yr(),
+      s = q(),
       c = Math.ceil((t - n) / a),
       l = n + c * a,
       u = s.ConvertGlobalMSToGlobalPXOffset(l),
-      d = (0, R.useMemo)(() => {
+      d = (0, B.useMemo)(() => {
         let e = Math.ceil(r / o),
           t = [];
         for (let n = 0; n < e; n++) {
@@ -2689,15 +2689,15 @@ var Vr = `BAvp4rqoXrI-`,
         return t;
       }, [r, o, l, a, u, c]);
     return d
-      ? (0, z.jsxs)(z.Fragment, {
+      ? (0, V.jsxs)(V.Fragment, {
           children: [
-            (0, z.jsx)(`div`, {
-              className: Vr,
+            (0, V.jsx)(`div`, {
+              className: zr,
               style: { transform: `translateX(${i}px)`, width: r },
             }),
             d.map((e) =>
-              (0, z.jsx)(
-                Xr,
+              (0, V.jsx)(
+                Jr,
                 {
                   timelineRelativeIndex: e.iTimelineRelativeTick,
                   globalOffsetPX: e.offsetPX,
@@ -2709,31 +2709,31 @@ var Vr = `BAvp4rqoXrI-`,
         })
       : null;
   });
-function Xr(e) {
+function Jr(e) {
   let { globalOffsetPX: t, timelineRelativeIndex: n } = e,
-    r = n % Kr === 0 ? Wr : Gr;
-  return (0, z.jsx)(`div`, {
-    className: Hr,
+    r = n % Wr === 0 ? Hr : Ur;
+  return (0, V.jsx)(`div`, {
+    className: Br,
     style: { transform: `translateX(${t}px)` },
-    children: (0, z.jsx)(`div`, { className: A(Ur, r) }),
+    children: (0, V.jsx)(`div`, { className: A(Vr, r) }),
   });
 }
-function Zr() {
-  let e = G(),
-    t = j(() => e.GetCurrentZoomScale()),
+function Yr() {
+  let e = q(),
+    t = N(() => e.GetCurrentZoomScale()),
     n = (e) => Math.abs(300 - e / t),
-    r = qr.reduce((e, t) => (n(e) - n(t) < 0 ? e : t)) / Kr;
+    r = Gr.reduce((e, t) => (n(e) - n(t) < 0 ? e : t)) / Wr;
   return { msTickSpacing: r, pxTickSpacing: r / t };
 }
-var Qr = `pOdfi3iG-Qk-`,
-  $r = `RgeHxBkcuYI-`,
-  ei = `bEIIxIyUIRw-`,
-  ti = `vfkh8xz76sA-`,
-  ni = `Z4wMZP9AtrA-`;
-function ri(e, t) {
+var Xr = `pOdfi3iG-Qk-`,
+  Zr = `RgeHxBkcuYI-`,
+  Qr = `bEIIxIyUIRw-`,
+  $r = `vfkh8xz76sA-`,
+  ei = `Z4wMZP9AtrA-`;
+function ti(e, t) {
   return !(e.nStart >= t.nEnd || e.nEnd <= t.nStart);
 }
-var ii = class {
+var ni = class {
     m_reservations = [];
     m_nIconWidth;
     constructor(e) {
@@ -2748,32 +2748,32 @@ var ii = class {
       for (; n < this.m_reservations.length; n++) {
         let e = this.m_reservations[n];
         if (e.nStart >= t.nEnd) break;
-        if (ri(t, e)) return !1;
+        if (ti(t, e)) return !1;
       }
       return (this.m_reservations.splice(n, 0, t), !0);
     }
   },
-  ai = (0, R.createContext)({});
-function K() {
-  return (0, R.useContext)(ai);
+  ri = (0, B.createContext)({});
+function J() {
+  return (0, B.useContext)(ri);
 }
-var oi = `DzuECh3SiO8-`,
-  si = `OzJbKH40jVQ-`,
-  ci = `CcS1u3HYQgY-`,
-  li = `Q2--kfqg0oc-`,
-  ui = `GBjFGdfE0Qc-`,
-  di = `tg-75b6-Ee4-`,
-  fi = `-BFT24TRL3c-`,
-  pi = `_2B3LwZM5S-w-`;
-function mi(e) {
-  let [t, n] = (0, R.useState)(() => !!e),
-    [r, i] = (0, R.useState)(!1),
-    [a, o] = (0, R.useState)(!1),
-    [s, c] = (0, R.useState)(null),
-    [l, u] = (0, R.useState)(null),
-    [d, f] = (0, R.useState)(null),
-    [p, m] = (0, R.useState)(null),
-    [h, g] = (0, R.useState)(null);
+var ii = `DzuECh3SiO8-`,
+  ai = `OzJbKH40jVQ-`,
+  oi = `CcS1u3HYQgY-`,
+  si = `Q2--kfqg0oc-`,
+  ci = `GBjFGdfE0Qc-`,
+  li = `tg-75b6-Ee4-`,
+  ui = `-BFT24TRL3c-`,
+  di = `_2B3LwZM5S-w-`;
+function fi(e) {
+  let [t, n] = (0, B.useState)(() => !!e),
+    [r, i] = (0, B.useState)(!1),
+    [a, o] = (0, B.useState)(!1),
+    [s, c] = (0, B.useState)(null),
+    [l, u] = (0, B.useState)(null),
+    [d, f] = (0, B.useState)(null),
+    [p, m] = (0, B.useState)(null),
+    [h, g] = (0, B.useState)(null);
   return {
     bLoading: t,
     bError: r,
@@ -2793,7 +2793,7 @@ function mi(e) {
     fnSetThrobber: g,
   };
 }
-function hi(e) {
+function pi(e) {
   let { strDialogTitle: t, state: n, closeModal: r, strThrobber: i } = e,
     {
       bLoading: a,
@@ -2806,42 +2806,42 @@ function hi(e) {
       strThrobber: f,
     } = n;
   return o || c || d
-    ? (0, z.jsxs)(He, {
+    ? (0, V.jsxs)(Se, {
         strTitle: t,
         bAlertDialog: !0,
         closeModal: r,
-        className: pi,
+        className: di,
         children: [
           !!c &&
-            (0, z.jsx)(`div`, {
+            (0, V.jsx)(`div`, {
               className: `wizbFzhGtBc-`,
-              children: c || w(`#Error_ErrorCommunicatingWithNetwork`),
+              children: c || C(`#Error_ErrorCommunicatingWithNetwork`),
             }),
           !!d && d,
         ],
       })
     : s || l || u
-      ? (0, z.jsx)(He, {
+      ? (0, V.jsx)(Se, {
           strTitle: t,
-          strDescription: l || w(`#EventDisplay_Share_Success`),
+          strDescription: l || C(`#EventDisplay_Share_Success`),
           bAlertDialog: !0,
           closeModal: r,
-          className: pi,
-          children: (0, z.jsx)(z.Fragment, { children: !!u && u }),
+          className: di,
+          children: (0, V.jsx)(V.Fragment, { children: !!u && u }),
         })
-      : (0, z.jsx)(He, {
+      : (0, V.jsx)(Se, {
           strTitle: t,
-          className: pi,
+          className: di,
           bProgressDialog: !0,
           closeModal: () => {},
-          children: (0, z.jsx)(me, {
-            string: i || f || w(`#Loading`),
+          children: (0, V.jsx)(Rt, {
+            string: i || f || C(`#Loading`),
             size: `medium`,
             position: `center`,
           }),
         });
 }
-function gi(e) {
+function mi(e) {
   let {
       closeModal: t,
       strTimelineID: n,
@@ -2849,47 +2849,47 @@ function gi(e) {
       playbackCoordinator: i,
       fnClearSelection: a,
     } = e,
-    [o, s] = R.useState(r.title || ``),
-    [c, l] = R.useState(r.description || ``),
-    u = mi();
+    [o, s] = B.useState(r.title || ``),
+    [c, l] = B.useState(r.description || ``),
+    u = fi();
   return u.bLoading
-    ? (0, z.jsx)(hi, {
+    ? (0, V.jsx)(pi, {
         state: u,
-        strDialogTitle: w(`#Marker_Dialog`),
+        strDialogTitle: C(`#Marker_Dialog`),
         closeModal: t,
       })
-    : (0, z.jsxs)(He, {
-        strTitle: w(`#Marker_Dialog`),
-        strMiddleButtonText: w(`#Marker_Action_Delete`),
+    : (0, V.jsxs)(Se, {
+        strTitle: C(`#Marker_Dialog`),
+        strMiddleButtonText: C(`#Marker_Action_Delete`),
         onCancel: t,
         onOK: async () => {
           (u.fnSetLoading(!0),
             (await i.UpdateUserMarker(n, r, o, c))
               ? t()
-              : (u.fnSetError(!0), u.fnSetStrError(w(`#Marker_UpdateFailed`))));
+              : (u.fnSetError(!0), u.fnSetStrError(C(`#Marker_UpdateFailed`))));
         },
         children: [
-          (0, z.jsx)(kt, {
+          (0, V.jsx)(nt, {
             type: `text`,
             value: o,
             onChange: (e) => s(e.currentTarget.value),
-            label: w(`#Marker_Title`),
+            label: C(`#Marker_Title`),
           }),
-          (0, z.jsx)(kt, {
+          (0, V.jsx)(nt, {
             type: `text`,
             value: c,
             onChange: (e) => l(e.currentTarget.value),
-            label: w(`#Marker_Description`),
+            label: C(`#Marker_Description`),
           }),
         ],
       });
 }
-var q = `YwXy-p3jOGA-`,
-  J = `DYV4-rbHkCQ-`,
-  _i = `NodVylkJJmk-`,
-  vi = `NBLBqJkBBNA-`,
-  yi = `muIMDgnfzVw-`,
-  bi = class {
+var Y = `YwXy-p3jOGA-`,
+  X = `DYV4-rbHkCQ-`,
+  hi = `NodVylkJJmk-`,
+  gi = `NBLBqJkBBNA-`,
+  _i = `muIMDgnfzVw-`,
+  vi = class {
     m_bCreationWasTemporary;
     m_fnCreate;
     m_creationResult;
@@ -2918,7 +2918,7 @@ var q = `YwXy-p3jOGA-`,
         bExistingClip: !1,
         nClipLengthSeconds: this.m_nClipLengthSeconds,
         strSuggestedClipName: this.m_strSuggestedClipName,
-        gameID: new O(this.m_strGameID),
+        gameID: new ge(this.m_strGameID),
         strSrcClipID: this.m_strSrcClipID,
         eInitMethod: this.m_eInitMethod,
         startMetrics: this.m_startMetrics,
@@ -2930,8 +2930,8 @@ var q = `YwXy-p3jOGA-`,
         this.m_creationResult ||
           ((this.m_creationResult = await this.m_fnCreate(e, t)),
           (this.m_bCreationWasTemporary = e),
-          it(
-            new O(this.m_strGameID),
+          Je(
+            new ge(this.m_strGameID),
             this.m_eInitMethod,
             this.m_nClipLengthSeconds,
             this.m_startMetrics,
@@ -2947,15 +2947,15 @@ var q = `YwXy-p3jOGA-`,
         ((this.m_bCleanedUp = !0),
         this.m_creationResult?.clipSummary && this.m_bCreationWasTemporary)
       ) {
-        let { fnDeleteClip: e } = mt();
+        let { fnDeleteClip: e } = He();
         await e(this.m_creationResult.clipSummary.clip_id);
       }
     }
   };
-(p([f], bi.prototype, `create`, null), p([f], bi.prototype, `cleanup`, null));
-function xi(e, t, n, r, i, a, o, s, c, l, u) {
-  return new bi(
-    (s, c) => Si(e, t, n, r, i, a, o, s, c),
+(r([i], vi.prototype, `create`, null), r([i], vi.prototype, `cleanup`, null));
+function yi(e, t, n, r, i, a, o, s, c, l, u) {
+  return new vi(
+    (s, c) => bi(e, t, n, r, i, a, o, s, c),
     s / 1e3,
     n,
     e,
@@ -2965,9 +2965,9 @@ function xi(e, t, n, r, i, a, o, s, c, l, u) {
     u,
   ).Request();
 }
-async function Si(e, t, n, r, i, a, o, s, c) {
-  let { fnSaveClip: l } = Ye();
-  M(`start ${r} @ ${i} upto ${a} @ ${o}`);
+async function bi(e, t, n, r, i, a, o, s, c) {
+  let { fnSaveClip: l } = me();
+  P(`start ${r} @ ${i} upto ${a} @ ${o}`);
   try {
     let u = await l(
         e,
@@ -2980,17 +2980,17 @@ async function Si(e, t, n, r, i, a, o, s, c) {
       ),
       { clipSummary: d, result: f } = u;
     return (
-      M(d ? `Clip ${d.clip_id} created` : `Clip was not created: ${f}`), u
+      P(d ? `Clip ${d.clip_id} created` : `Clip was not created: ${f}`), u
     );
   } catch (e) {
-    I(e);
+    R(e);
   }
   return { result: 2 };
 }
-function Ci(e, t, n, r) {
+function xi(e, t, n, r) {
   let i = n + 1,
     a = i + r - 2;
-  return xi(
+  return yi(
     e,
     void 0,
     void 0,
@@ -3004,8 +3004,8 @@ function Ci(e, t, n, r) {
     { latestRangeMethod: 7, originalRangeMethod: 7, relativeMS: 0 },
   ).create(!1);
 }
-var wi = `u-2dfrrZjSE-`,
-  Ti = R.createContext({
+var Si = `u-2dfrrZjSE-`,
+  Ci = B.createContext({
     bInContainer: !1,
     bContainerFocus: !1,
     nMouseClientXPX: null,
@@ -3015,125 +3015,125 @@ var wi = `u-2dfrrZjSE-`,
     bContextMenuOpen: !1,
     setContextMenuOpen: () => {},
   });
-function Ei(e) {
+function wi(e) {
   let { children: t } = e,
-    [n, r] = (0, R.useState)(!1),
-    [i, a] = (0, R.useState)(!1),
-    [o, s] = (0, R.useState)(!1),
-    [c, l] = (0, R.useState)(),
-    u = (0, R.useRef)(void 0),
-    d = G(),
-    f = j(() => d.GetScrollableWidthPX()),
-    p = j(() => d.GetVisualWindowStartPX()),
-    m = j(() => d.GetScrollWindowWidth()),
-    h = j(() => d.GetScrollWindowOffset()),
-    g = j(() => d.GetTimelineMarginWidth()),
-    _ = R.useMemo(() => {
-      if (u.current) {
-        let e = p - h - g;
-        return en(S(c + e, 0, f));
+    [r, i] = (0, B.useState)(!1),
+    [a, o] = (0, B.useState)(!1),
+    [s, c] = (0, B.useState)(!1),
+    [l, u] = (0, B.useState)(),
+    d = (0, B.useRef)(void 0),
+    f = q(),
+    p = N(() => f.GetScrollableWidthPX()),
+    m = N(() => f.GetVisualWindowStartPX()),
+    h = N(() => f.GetScrollWindowWidth()),
+    g = N(() => f.GetScrollWindowOffset()),
+    _ = N(() => f.GetTimelineMarginWidth()),
+    v = B.useMemo(() => {
+      if (d.current) {
+        let e = m - g - _;
+        return Qt(n(l + e, 0, p));
       }
-      return en(0);
-    }, [g, c, h, p, f]),
-    v = R.useMemo(() => {
-      if (u.current) {
-        let e = u.current.getBoundingClientRect(),
-          t = f > m ? h : e.x;
-        return Yt(S(c - t, 0, m));
+      return Qt(0);
+    }, [_, l, g, m, p]),
+    y = B.useMemo(() => {
+      if (d.current) {
+        let e = d.current.getBoundingClientRect(),
+          t = p > h ? g : e.x;
+        return qt(n(l - t, 0, h));
       }
-      return Yt(0);
-    }, [c, h, m, f]),
-    y = (0, R.useCallback)(
+      return qt(0);
+    }, [l, g, h, p]),
+    b = (0, B.useCallback)(
       (e, t) => (
-        u.current && u.current.addEventListener(e, t),
-        () => u.current?.removeEventListener(e, t)
+        d.current && d.current.addEventListener(e, t),
+        () => d.current?.removeEventListener(e, t)
       ),
       [],
     ),
-    ee = (0, R.useCallback)(() => r(!0), []),
-    b = (0, R.useCallback)(() => r(!1), []),
-    x = (0, R.useCallback)((e) => l(e.clientX), []),
-    te = (0, R.useCallback)((e) => a(!0), []),
-    ne = (0, R.useCallback)((e) => a(!1), []);
-  (0, R.useEffect)(() => {
-    let e = ht(u.current);
+    x = (0, B.useCallback)(() => i(!0), []),
+    S = (0, B.useCallback)(() => i(!1), []),
+    ee = (0, B.useCallback)((e) => u(e.clientX), []),
+    C = (0, B.useCallback)((e) => o(!0), []),
+    w = (0, B.useCallback)((e) => o(!1), []);
+  (0, B.useEffect)(() => {
+    let e = at(d.current);
     return (
-      e.addEventListener(`mousemove`, x),
-      () => e.removeEventListener(`mousemove`, x)
+      e.addEventListener(`mousemove`, ee),
+      () => e.removeEventListener(`mousemove`, ee)
     );
-  }, [x]);
-  let C = (0, R.useMemo)(
+  }, [ee]);
+  let T = (0, B.useMemo)(
     () => ({
-      bContainerFocus: i,
-      bInContainer: n,
-      nMouseClientXPX: c,
-      globalMouseXPX: _,
-      scrollWindowMouseXPX: v,
-      fnRegisterMouseEvent: y,
-      bContextMenuOpen: o,
-      setContextMenuOpen: s,
+      bContainerFocus: a,
+      bInContainer: r,
+      nMouseClientXPX: l,
+      globalMouseXPX: v,
+      scrollWindowMouseXPX: y,
+      fnRegisterMouseEvent: b,
+      bContextMenuOpen: s,
+      setContextMenuOpen: c,
     }),
-    [i, n, o, c, _, v, y],
+    [a, r, s, l, v, y, b],
   );
-  return (0, z.jsx)(Ti.Provider, {
-    value: C,
-    children: (0, z.jsx)(`div`, {
-      ref: u,
-      onMouseOver: te,
-      onFocus: te,
-      onMouseOut: ne,
-      onBlur: ne,
-      onMouseEnter: ee,
-      onMouseLeave: b,
-      className: wi,
+  return (0, V.jsx)(Ci.Provider, {
+    value: T,
+    children: (0, V.jsx)(`div`, {
+      ref: d,
+      onMouseOver: C,
+      onFocus: C,
+      onMouseOut: w,
+      onBlur: w,
+      onMouseEnter: x,
+      onMouseLeave: S,
+      className: Si,
       children: t,
     }),
   });
 }
-function Y() {
-  return (0, R.useContext)(Ti);
+function Ti() {
+  return (0, B.useContext)(Ci);
+}
+function Ei() {
+  return Ti().globalMouseXPX;
 }
 function Di() {
-  return Y().globalMouseXPX;
+  return Ti().scrollWindowMouseXPX;
 }
 function Oi() {
-  return Y().scrollWindowMouseXPX;
+  return Ti().bInContainer;
 }
 function ki() {
-  return Y().bInContainer;
+  return Ti().bContainerFocus;
 }
 function Ai() {
-  return Y().bContainerFocus;
-}
-function ji() {
-  let e = Y();
+  let e = Ti();
   return [e.bContextMenuOpen, e.setContextMenuOpen];
 }
-function Mi(e, t) {
-  let n = Y().fnRegisterMouseEvent,
-    r = (0, R.useRef)(void 0),
-    i = (0, R.useCallback)(() => {
+function ji(e, t) {
+  let n = Ti().fnRegisterMouseEvent,
+    r = (0, B.useRef)(void 0),
+    i = (0, B.useCallback)(() => {
       r.current = n(e, t);
     }, [n, t, e]),
-    a = (0, R.useCallback)(() => {
+    a = (0, B.useCallback)(() => {
       r.current && r.current();
     }, []);
-  (0, R.useEffect)(() => (i(), () => a()), [i, a]);
+  (0, B.useEffect)(() => (i(), () => a()), [i, a]);
 }
-function Ni() {
-  let e = G(),
-    t = V(),
-    n = Dr(),
-    r = j(() => !t.ShouldModeShowClipControls()),
-    i = lt(),
-    { onMarkerCreated: a, onNavigateToClip: o } = K(),
-    [s, c] = ji();
-  return R.useCallback(
+function Mi() {
+  let e = q(),
+    t = U(),
+    n = Tr(),
+    r = N(() => !t.ShouldModeShowClipControls()),
+    i = Ct(),
+    { onMarkerCreated: a, onNavigateToClip: o } = J(),
+    [s, c] = Ai();
+  return B.useCallback(
     (s, l, u, d) =>
       r || i
         ? null
-        : At(
-            (0, z.jsx)(Pi, {
+        : It(
+            (0, V.jsx)(Ni, {
               isCurrentPlayback: u,
               nGlobalOffsetMS: l,
               playbackCoordinator: t,
@@ -3149,7 +3149,7 @@ function Ni() {
     [r, i, t, e, n, a, o, c],
   );
 }
-function Pi(e) {
+function Ni(e) {
   let {
       playbackCoordinator: t,
       timelineView: n,
@@ -3158,18 +3158,18 @@ function Pi(e) {
       isCurrentPlayback: a,
       onMarkerCreated: o,
       onNavigateToClip: s,
-      onContextMenuOpenChange: l,
+      onContextMenuOpenChange: c,
     } = e,
-    u = j(() => t.GetClipsAtGlobalMS(r)),
-    d = Li(n);
-  (0, R.useEffect)(() => (l(!0), () => l(!1)), [l]);
-  let f = (() => {
+    l = N(() => t.GetClipsAtGlobalMS(r)),
+    u = Ii(n);
+  (0, B.useEffect)(() => (c(!0), () => c(!1)), [c]);
+  let d = (() => {
       let { strTimelineID: e, nTimelineOffsetMS: n } =
         t.ConvertGlobalOffsetToTimelineRelativeOffset(r.valMS);
       if (!e) return null;
       let i = t.GetLoader().GetTimelineData(e);
       if (!i) return null;
-      let a = c(i.m_rgPhases, (e) => n.valMS - parseInt(e.time));
+      let a = _(i.m_rgPhases, (e) => n.valMS - parseInt(e.time));
       if (a < 0) return null;
       let o = i.m_rgPhases[a];
       return n.valMS >= parseInt(o.time) &&
@@ -3177,7 +3177,7 @@ function Pi(e) {
         ? { strTimelineID: e, phase: o }
         : null;
     })(),
-    p = (e) => {
+    f = (e) => {
       (t.AddUserMarkerAtGlobalMS(
         r,
         `/GameRecording/AddMarker/TimelineCtxMenu`,
@@ -3188,44 +3188,44 @@ function Pi(e) {
         t.SetPlaytimeFromGlobalMS(r),
         t.FocusGlobalMS(r));
     },
-    m = () => {
+    p = () => {
       (i(t, 4, r, void 0), t.SetPlaytimeFromGlobalMS(r), t.FocusGlobalMS(r));
     },
-    h = () => {
+    m = () => {
       (i(t, 4, void 0, r), t.SetPlaytimeFromGlobalMS(r), t.FocusGlobalMS(r));
     },
-    g = () => {
-      u.length > 0 &&
-        (D.ReportTrackedAction(
+    h = () => {
+      l.length > 0 &&
+        (M.ReportTrackedAction(
           `/GameRecording/Tooltip/ViewClip/TimelineCtxMenu`,
         ),
-        s && s(u[0].strClipID));
+        s && s(l[0].strClipID));
     },
-    _ = () => {
+    g = () => {
       let { strTimelineID: e, nTimelineOffsetMS: n } =
         t.ConvertGlobalOffsetToTimelineRelativeOffset(r.valMS);
       (t.GetLoader().GetTimelineStartBeforeGlobalZeroMS(e),
-        st(t.GetGameID(), e, n, t.GetClipID()));
+        Me(t.GetGameID(), e, n, t.GetClipID()));
     },
     v = () => {
-      if (!f) return;
-      let { phase: e, strTimelineID: n } = f;
-      Ci(t.GetGameID(), n, parseInt(e.time), parseInt(e.duration));
+      if (!d) return;
+      let { phase: e, strTimelineID: n } = d;
+      xi(t.GetGameID(), n, parseInt(e.time), parseInt(e.duration));
     },
     y = (e) => n.SetPhaseToHighlight(e);
   return (
-    (0, R.useEffect)(() => () => n.SetPhaseToHighlight(null), [n]),
-    (0, z.jsxs)(Ze, {
-      refInstance: d,
+    (0, B.useEffect)(() => () => n.SetPhaseToHighlight(null), [n]),
+    (0, V.jsxs)(ot, {
+      refInstance: u,
       children: [
-        (0, z.jsx)(k, {
-          onSelected: p,
-          className: q,
-          children: (0, z.jsxs)(`div`, {
-            className: A(J, _i),
+        (0, V.jsx)(j, {
+          onSelected: f,
+          className: Y,
+          children: (0, V.jsxs)(`div`, {
+            className: A(X, hi),
             children: [
-              (0, z.jsx)(Ge, {}),
-              w(
+              (0, V.jsx)(Te, {}),
+              C(
                 a
                   ? `#Playback_UserSelectionControls_AddUserMarker`
                   : `#TimelineDialog_AddMarker`,
@@ -3233,14 +3233,14 @@ function Pi(e) {
             ],
           }),
         }),
-        (0, z.jsx)(k, {
-          onSelected: _,
-          className: q,
-          children: (0, z.jsxs)(`div`, {
-            className: A(J, vi),
+        (0, V.jsx)(j, {
+          onSelected: g,
+          className: Y,
+          children: (0, V.jsxs)(`div`, {
+            className: A(X, gi),
             children: [
-              (0, z.jsx)(Le, {}),
-              w(
+              (0, V.jsx)(it, {}),
+              C(
                 a
                   ? `#Playback_UserSelectionControls_TakeScreenshot`
                   : `#TimelineDialog_TakeScreenshot`,
@@ -3248,14 +3248,14 @@ function Pi(e) {
             ],
           }),
         }),
-        (0, z.jsx)(k, {
-          onSelected: m,
-          className: q,
-          children: (0, z.jsxs)(`div`, {
-            className: A(J, yi),
+        (0, V.jsx)(j, {
+          onSelected: p,
+          className: Y,
+          children: (0, V.jsxs)(`div`, {
+            className: A(X, _i),
             children: [
-              (0, z.jsx)(Lt, { direction: `left` }),
-              w(
+              (0, V.jsx)(Ke, { direction: `left` }),
+              C(
                 a
                   ? `#Playback_UserSelectionControls_SetClipStart`
                   : `#TimelineContext_SetClipStart`,
@@ -3263,14 +3263,14 @@ function Pi(e) {
             ],
           }),
         }),
-        (0, z.jsx)(k, {
-          onSelected: h,
-          className: q,
-          children: (0, z.jsxs)(`div`, {
-            className: A(J, yi),
+        (0, V.jsx)(j, {
+          onSelected: m,
+          className: Y,
+          children: (0, V.jsxs)(`div`, {
+            className: A(X, _i),
             children: [
-              (0, z.jsx)(Lt, { direction: `right` }),
-              w(
+              (0, V.jsx)(Ke, { direction: `right` }),
+              C(
                 a
                   ? `#Playback_UserSelectionControls_SetClipEnd`
                   : `#TimelineContext_SetClipEnd`,
@@ -3278,42 +3278,42 @@ function Pi(e) {
             ],
           }),
         }),
-        !!f &&
-          (0, z.jsx)(k, {
+        !!d &&
+          (0, V.jsx)(j, {
             onSelected: v,
             className: `YwXy-p3jOGA-`,
-            onMouseOver: () => y([f.strTimelineID, f.phase.time]),
+            onMouseOver: () => y([d.strTimelineID, d.phase.time]),
             onMouseLeave: () => y(null),
-            children: (0, z.jsxs)(`div`, {
+            children: (0, V.jsxs)(`div`, {
               className: A(`DYV4-rbHkCQ-`, `cTZ4oCV0rfc-`),
-              children: [(0, z.jsx)(Oe, {}), w(`#TimelineDialog_ClipPhase`)],
+              children: [(0, V.jsx)(zt, {}), C(`#TimelineDialog_ClipPhase`)],
             }),
           }),
-        u.length > 0 &&
-          (0, z.jsx)(k, {
-            onSelected: g,
+        l.length > 0 &&
+          (0, V.jsx)(j, {
+            onSelected: h,
             className: `YwXy-p3jOGA-`,
-            children: (0, z.jsxs)(`div`, {
+            children: (0, V.jsxs)(`div`, {
               className: A(`DYV4-rbHkCQ-`, `opmNw-e94ys-`),
-              children: [(0, z.jsx)(zt, {}), w(`#TimelineDialog_ViewClip`)],
+              children: [(0, V.jsx)(Xe, {}), C(`#TimelineDialog_ViewClip`)],
             }),
           }),
       ],
     })
   );
 }
-function Fi() {
-  let e = V(),
-    t = Dr(),
-    n = j(() => !e.ShouldModeShowClipControls()),
-    r = lt(),
-    { onMarkerCreated: i } = K();
-  return R.useCallback(
+function Pi() {
+  let e = U(),
+    t = Tr(),
+    n = N(() => !e.ShouldModeShowClipControls()),
+    r = Ct(),
+    { onMarkerCreated: i } = J();
+  return B.useCallback(
     (a, o) => {
       n ||
         r ||
-        At(
-          (0, z.jsx)(Ii, {
+        It(
+          (0, V.jsx)(Fi, {
             onMarkerCreated: i,
             playbackCoordinator: e,
             fnSetSelectionClipRange: t,
@@ -3325,14 +3325,14 @@ function Fi() {
     [n, r, i, e, t],
   );
 }
-function Ii(e) {
+function Fi(e) {
   let { playbackCoordinator: t, fnSetSelectionClipRange: n } = e,
-    r = (0, R.useRef)(void 0),
-    { onMarkerCreated: i } = K();
-  return (0, z.jsxs)(Ze, {
+    r = (0, B.useRef)(void 0),
+    { onMarkerCreated: i } = J();
+  return (0, V.jsxs)(ot, {
     refInstance: r,
     children: [
-      (0, z.jsx)(k, {
+      (0, V.jsx)(j, {
         onSelected: (e) => {
           let n = (t, n) => {
               i && i(t, n, e);
@@ -3346,98 +3346,98 @@ function Ii(e) {
             t.SetPlaytimeFromGlobalMS(r),
             t.FocusGlobalMS(r));
         },
-        className: q,
-        children: (0, z.jsxs)(`div`, {
-          className: A(J, _i),
+        className: Y,
+        children: (0, V.jsxs)(`div`, {
+          className: A(X, hi),
           children: [
-            (0, z.jsx)($e, {}),
-            w(`#Playback_UserSelectionControls_AddUserMarker`),
+            (0, V.jsx)(Tt, {}),
+            C(`#Playback_UserSelectionControls_AddUserMarker`),
           ],
         }),
       }),
-      (0, z.jsx)(k, {
+      (0, V.jsx)(j, {
         onSelected: () => {
           let e = t.GetGlobalMSPlaytime(),
             { strTimelineID: n, nTimelineOffsetMS: r } =
               t.ConvertGlobalOffsetToTimelineRelativeOffset(e.valMS);
           (t.GetLoader().GetTimelineStartBeforeGlobalZeroMS(n),
-            st(t.GetGameID(), n, r, t.GetClipID()));
+            Me(t.GetGameID(), n, r, t.GetClipID()));
         },
-        className: q,
-        children: (0, z.jsxs)(`div`, {
-          className: A(J, vi),
+        className: Y,
+        children: (0, V.jsxs)(`div`, {
+          className: A(X, gi),
           children: [
-            (0, z.jsx)(Le, {}),
-            w(`#Playback_UserSelectionControls_TakeScreenshot`),
+            (0, V.jsx)(it, {}),
+            C(`#Playback_UserSelectionControls_TakeScreenshot`),
           ],
         }),
       }),
-      (0, z.jsx)(k, {
+      (0, V.jsx)(j, {
         onSelected: () => {
           let e = t.GetGlobalMSPlaytime();
           (n(t, 4, e, void 0),
             t.SetPlaytimeFromGlobalMS(e),
             t.FocusGlobalMS(e));
         },
-        className: q,
-        children: (0, z.jsxs)(`div`, {
-          className: A(J, yi),
+        className: Y,
+        children: (0, V.jsxs)(`div`, {
+          className: A(X, _i),
           children: [
-            (0, z.jsx)(Lt, { direction: `left` }),
-            w(`#Playback_UserSelectionControls_SetClipStart`),
+            (0, V.jsx)(Ke, { direction: `left` }),
+            C(`#Playback_UserSelectionControls_SetClipStart`),
           ],
         }),
       }),
-      (0, z.jsx)(k, {
+      (0, V.jsx)(j, {
         onSelected: () => {
           let e = t.GetGlobalMSPlaytime();
           (n(t, 4, void 0, e),
             t.SetPlaytimeFromGlobalMS(e),
             t.FocusGlobalMS(e));
         },
-        className: q,
-        children: (0, z.jsxs)(`div`, {
-          className: A(J, yi),
+        className: Y,
+        children: (0, V.jsxs)(`div`, {
+          className: A(X, _i),
           children: [
-            (0, z.jsx)(Lt, { direction: `right` }),
-            w(`#Playback_UserSelectionControls_SetClipEnd`),
+            (0, V.jsx)(Ke, { direction: `right` }),
+            C(`#Playback_UserSelectionControls_SetClipEnd`),
           ],
         }),
       }),
     ],
   });
 }
-function Li(e) {
-  let t = j(() => e.GetAutoScrollPauseTimeout()),
-    n = j(() => e.GetVisualWindowStartPX()),
-    r = (0, R.useRef)(void 0),
-    i = (0, R.useRef)(void 0);
+function Ii(e) {
+  let t = N(() => e.GetAutoScrollPauseTimeout()),
+    n = N(() => e.GetVisualWindowStartPX()),
+    r = (0, B.useRef)(void 0),
+    i = (0, B.useRef)(void 0);
   return (
-    (0, R.useEffect)(() => {
+    (0, B.useEffect)(() => {
       r.current && i.current ? i.current.Hide() : (r.current = !0);
     }, [n]),
-    (0, R.useEffect)(() => {
+    (0, B.useEffect)(() => {
       e.SetAutoScrollPaused(!0);
     }, [e]),
-    (0, R.useEffect)(() => {
+    (0, B.useEffect)(() => {
       t && e.ClearAutoScrollPauseTimeout();
     }, [t, e]),
     i
   );
 }
-function Ri() {
-  let e = G(),
-    t = V(),
-    { setSelectedMarker: n } = wr(),
-    r = Er(),
-    { onNavigateToClip: i, onNavigateToScreenshot: a } = K(),
-    o = lt(),
-    s = j(() => !t.ShouldModeShowClipControls());
-  return R.useCallback(
+function Li() {
+  let e = q(),
+    t = U(),
+    { setSelectedMarker: n } = Sr(),
+    r = wr(),
+    { onNavigateToClip: i, onNavigateToScreenshot: a } = J(),
+    o = Ct(),
+    s = N(() => !t.ShouldModeShowClipControls());
+  return B.useCallback(
     (c, l, u) => {
       s ||
-        At(
-          (0, z.jsx)(zi, {
+        It(
+          (0, V.jsx)(Ri, {
             markerInfo: l,
             playbackCoordinator: t,
             timelineView: e,
@@ -3454,7 +3454,7 @@ function Ri() {
     [s, o, t, e, n, i, a, r],
   );
 }
-function zi(e) {
+function Ri(e) {
   let {
       playbackCoordinator: t,
       timelineView: n,
@@ -3465,70 +3465,70 @@ function zi(e) {
       onNavigateToClip: s,
       onNavigateToScreenshot: c,
     } = e,
-    l = j(() => n.ConvertGlobalMSToClipOrNone(r.nGlobalMS.valMS)),
-    u = j(() =>
+    l = N(() => n.ConvertGlobalMSToClipOrNone(r.nGlobalMS.valMS)),
+    u = N(() =>
       t.ConvertGlobaOffsetToRecordingAndRelativeOffset(r.nGlobalMS.valMS),
     ),
-    d = Li(n),
+    d = Ii(n),
     f = (e) => {
-      let n = Bi,
-        a = Vi;
-      on(r.entry) && ((n = 0), (a = parseInt(r.entry.duration)));
+      let n = zi,
+        a = Bi;
+      rn(r.entry) && ((n = 0), (a = parseInt(r.entry.duration)));
       let [o, s] = t
         .GetLoader()
         .CreateGlobalRangeForTimeline(r.strTimelineID, r.nGlobalMS.valMS, n, a);
-      (t.SetPlaytimeFromGlobalMS(P(o)),
+      (t.SetPlaytimeFromGlobalMS(I(o)),
         i?.(r.entry.id, r.strTimelineID, o, s),
-        D.ReportTrackedAction(
+        M.ReportTrackedAction(
           `/GameRecording/HighlightCtxMenu/ClipFromHighlight`,
         ),
         e.stopPropagation());
     },
     p = () => {
       l &&
-        (D.ReportTrackedAction(
+        (M.ReportTrackedAction(
           `/GameRecording/MarkerCtxMenu/ViewClip/${r.entry.type}`,
         ),
         s && s(l.clipID));
     },
     m = (e) => {
-      if (!N(r.entry)) return;
-      D.ReportTrackedAction(
+      if (!F(r.entry)) return;
+      M.ReportTrackedAction(
         `/GameRecording/HighlightCtxMenu/Marker/Edit/${r.entry.type}`,
       );
-      let n = (0, z.jsx)(gi, {
+      let n = (0, V.jsx)(mi, {
         entry: r.entry,
         playbackCoordinator: t,
         fnClearSelection: a,
         strTimelineID: r.strTimelineID,
       });
-      (we(n, Xe(e)), e.stopPropagation(), e.preventDefault());
+      (Pt(n, lt(e)), e.stopPropagation(), e.preventDefault());
     },
     h = (e) => {
-      N(r.entry) &&
-        (D.ReportTrackedAction(
+      F(r.entry) &&
+        (M.ReportTrackedAction(
           `/GameRecording/HighlightCtxMenu/Marker/Delete/${r.entry.type}`,
         ),
         t.RemoveUserMarker(r.strTimelineID, r.entry.id));
     },
     g = () => {
-      nn(r.entry) &&
+      en(r.entry) &&
         r.entry?.handle &&
-        (D.ReportTrackedAction(`/GameRecording/HighlightCtxMenu/Screenshot`),
+        (M.ReportTrackedAction(`/GameRecording/HighlightCtxMenu/Screenshot`),
         c(n.GetGameID(), r.entry.handle));
     },
     _ = [];
   return (
-    N(r.entry) &&
+    F(r.entry) &&
       _.push(
-        (0, z.jsx)(
-          k,
+        (0, V.jsx)(
+          j,
           {
             onSelected: m,
-            className: oi,
-            children: (0, z.jsxs)(`div`, {
-              className: A(si, ci),
-              children: [(0, z.jsx)(qt, {}), w(`#Marker_Action_Edit`)],
+            className: ii,
+            children: (0, V.jsxs)(`div`, {
+              className: A(ai, oi),
+              children: [(0, V.jsx)(Le, {}), C(`#Marker_Action_Edit`)],
             }),
           },
           `edit`,
@@ -3537,31 +3537,31 @@ function zi(e) {
     u?.strRecordingID &&
       !o &&
       _.push(
-        (0, z.jsx)(
-          k,
+        (0, V.jsx)(
+          j,
           {
             onSelected: f,
-            className: oi,
-            children: (0, z.jsxs)(`div`, {
-              className: A(si, li),
-              children: [(0, z.jsx)(Pt, {}), w(`#TimelineDialog_ClipVideo`)],
+            className: ii,
+            children: (0, V.jsxs)(`div`, {
+              className: A(ai, si),
+              children: [(0, V.jsx)(Ot, {}), C(`#TimelineDialog_ClipVideo`)],
             }),
           },
           `clip`,
         ),
       ),
-    nn(r.entry) &&
+    en(r.entry) &&
       _.push(
-        (0, z.jsx)(
-          k,
+        (0, V.jsx)(
+          j,
           {
             onSelected: g,
-            className: oi,
-            children: (0, z.jsxs)(`div`, {
-              className: A(si, di),
+            className: ii,
+            children: (0, V.jsxs)(`div`, {
+              className: A(ai, li),
               children: [
-                (0, z.jsx)(rt, {}),
-                w(`#TimelineDialog_ViewScreenshot`),
+                (0, V.jsx)(Ce, {}),
+                C(`#TimelineDialog_ViewScreenshot`),
               ],
             }),
           },
@@ -3571,41 +3571,41 @@ function zi(e) {
     l &&
       p &&
       _.push(
-        (0, z.jsx)(
-          k,
+        (0, V.jsx)(
+          j,
           {
             onSelected: p,
-            className: oi,
-            children: (0, z.jsxs)(`div`, {
-              className: A(si, fi),
-              children: [(0, z.jsx)(Ut, {}), w(`#TimelineDialog_ViewClip`)],
+            className: ii,
+            children: (0, V.jsxs)(`div`, {
+              className: A(ai, ui),
+              children: [(0, V.jsx)(Mt, {}), C(`#TimelineDialog_ViewClip`)],
             }),
           },
           `view_clip`,
         ),
       ),
-    N(r.entry) &&
+    F(r.entry) &&
       _.push(
-        (0, z.jsx)(
-          k,
+        (0, V.jsx)(
+          j,
           {
             onSelected: h,
-            className: oi,
-            children: (0, z.jsxs)(`div`, {
-              className: A(si, ui),
-              children: [(0, z.jsx)(ut, {}), w(`#Marker_Action_Delete`)],
+            className: ii,
+            children: (0, V.jsxs)(`div`, {
+              className: A(ai, ci),
+              children: [(0, V.jsx)(dt, {}), C(`#Marker_Action_Delete`)],
             }),
           },
           `delete`,
         ),
       ),
-    _.length ? (0, z.jsx)(Ze, { refInstance: d, children: _ }) : null
+    _.length ? (0, V.jsx)(ot, { refInstance: d, children: _ }) : null
   );
 }
-var Bi = 5e3,
-  Vi = 3e3,
-  Hi = 5e3;
-function Ui(e) {
+var zi = 5e3,
+  Bi = 3e3,
+  Vi = 5e3;
+function Hi(e) {
   let {
       markerInfo: t,
       view: n,
@@ -3616,24 +3616,24 @@ function Ui(e) {
       faded: s,
     } = e,
     c = t.nGlobalMS,
-    l = j(() => n.ConvertGlobalMSToGlobalPXOffset(c.valMS)),
-    u = j(() => {
+    l = N(() => n.ConvertGlobalMSToGlobalPXOffset(c.valMS)),
+    u = N(() => {
       let e = n.GetThumbnailComponent();
-      return e && e !== U.Highlight;
+      return e && e !== G.Highlight;
     }),
-    d = Ri(),
-    { selectedMarker: f } = wr(),
+    d = Li(),
+    { selectedMarker: f } = Sr(),
     p = t.entry?.id == f?.strEntryID && t.strTimelineID == f?.strTimelineID,
-    { ref: m, ...h } = Gi(n, t),
-    g = R.useCallback(
+    { ref: m, ...h } = Wi(n, t),
+    g = B.useCallback(
       (e) => {
-        let i = c.valMS - Hi,
+        let i = c.valMS - Vi,
           a = n.FindTimelineOffsets(o),
           s = Math.max(i, a.globalOffsetMS);
-        (r.SetPlaytimeFromGlobalMS(P(s)),
+        (r.SetPlaytimeFromGlobalMS(I(s)),
           r.SetDisplayHighlightEntry(t.entry),
           e.stopPropagation(),
-          D.ReportTrackedAction(`/GameRecording/Marker/Click/${t.entry.type}`));
+          M.ReportTrackedAction(`/GameRecording/Marker/Click/${t.entry.type}`));
       },
       [r, c.valMS, o, n, t],
     ),
@@ -3642,21 +3642,21 @@ function Ui(e) {
         e.stopPropagation());
     },
     v = { transform: `translateX( calc( ${l}px - 50% ))` };
-  return (0, z.jsxs)(`div`, {
-    className: A(Qr, u && `fKVXzdV7f4k-`, s && `NF7Pk6zJyl4-`),
+  return (0, V.jsxs)(`div`, {
+    className: A(Xr, u && `fKVXzdV7f4k-`, s && `NF7Pk6zJyl4-`),
     style: v,
     ref: m,
     onContextMenu: _,
     ...h,
     children: [
-      (0, z.jsx)(
+      (0, V.jsx)(
         `div`,
         {
-          className: A($r),
-          children: (0, z.jsx)(
-            Un,
+          className: A(Zr),
+          children: (0, V.jsx)(
+            Vn,
             {
-              classNames: ei,
+              classNames: Qr,
               entry: t.entry,
               strMarkerIcon: t.strMarkerIcon,
               faded: s,
@@ -3668,18 +3668,18 @@ function Ui(e) {
         },
         c.valMS,
       ),
-      (0, z.jsx)(`div`, {
-        className: ti,
-        children: (0, z.jsx)(`div`, { className: A(ni) }),
+      (0, V.jsx)(`div`, {
+        className: $r,
+        children: (0, V.jsx)(`div`, { className: A(ei) }),
       }),
     ],
   });
 }
-var Wi = 150;
-function Gi(e, t) {
-  let n = R.useRef(void 0),
-    r = R.useRef(void 0),
-    i = R.useCallback(
+var Ui = 150;
+function Wi(e, t) {
+  let n = B.useRef(void 0),
+    r = B.useRef(void 0),
+    i = B.useCallback(
       (t) => {
         if (!n.current) return;
         let i = n.current.getBoundingClientRect();
@@ -3693,21 +3693,21 @@ function Gi(e, t) {
           return;
         }
         let a = i.left + 0.5 * i.width;
-        (t.clientX < a - Wi || t.clientX > a + Wi) &&
+        (t.clientX < a - Ui || t.clientX > a + Ui) &&
           (e.SetThumbnailComponent(null),
           r.current && r.current(),
           (r.current = null));
       },
       [e],
     ),
-    a = R.useCallback(
+    a = B.useCallback(
       (n) => {
         if (
-          (e.SetThumbnailComponent(U.Highlight),
+          (e.SetThumbnailComponent(G.Highlight),
           e.SetThumbnailEntry(t),
           !r.current)
         ) {
-          let e = Xe(n);
+          let e = lt(n);
           (e.addEventListener(`mousemove`, i),
             (r.current = () => e.removeEventListener(`mousemove`, i)));
         }
@@ -3715,7 +3715,7 @@ function Gi(e, t) {
       },
       [i, t, e],
     ),
-    o = R.useCallback(
+    o = B.useCallback(
       (t) => {
         let i = n.current.getBoundingClientRect(),
           a = i.left,
@@ -3724,7 +3724,7 @@ function Gi(e, t) {
           ? (e.SetThumbnailComponent(null),
             r.current && r.current(),
             (r.current = null))
-          : (Te(n.current, t.relatedTarget) ||
+          : (Ft(n.current, t.relatedTarget) ||
               (t.clientY - i.top > 1 &&
                 i.bottom - t.clientY > 1 &&
                 t.clientX - i.left > 1 &&
@@ -3737,12 +3737,12 @@ function Gi(e, t) {
       [e],
     );
   return (
-    R.useEffect(() => () => r.current && r.current(), []),
+    B.useEffect(() => () => r.current && r.current(), []),
     { ref: n, onMouseOver: a, onMouseLeave: o }
   );
 }
-var Ki = 16;
-function qi(e) {
+var Gi = 16;
+function Ki(e) {
   switch (e.type) {
     case `achievement`:
       return 9e3;
@@ -3750,43 +3750,43 @@ function qi(e) {
       return e.priority;
   }
 }
-var Ji = R.memo(function (e) {
-    let t = G(),
-      n = j(() => t.GetVisibleTimelines());
-    return (0, z.jsx)(z.Fragment, {
-      children: n.map((e) => (0, z.jsx)(Zi, { timeline: e }, e.timelineID)),
+var qi = B.memo(function (e) {
+    let t = q(),
+      n = N(() => t.GetVisibleTimelines());
+    return (0, V.jsx)(V.Fragment, {
+      children: n.map((e) => (0, V.jsx)(Xi, { timeline: e }, e.timelineID)),
     });
   }),
-  Yi = { screenshot: 0, event: 0, achievement: 1, usermarker: 2 };
-function Xi(e, t) {
-  if (Yi[e.type] !== Yi[t.type]) return Yi[t.type] - Yi[e.type];
-  let n = qi(e),
-    r = qi(t);
+  Ji = { screenshot: 0, event: 0, achievement: 1, usermarker: 2 };
+function Yi(e, t) {
+  if (Ji[e.type] !== Ji[t.type]) return Ji[t.type] - Ji[e.type];
+  let n = Ki(e),
+    r = Ki(t);
   return n == r
     ? e.time == t.time
       ? e.id.localeCompare(t.id)
       : parseInt(e.time) - parseInt(t.time)
     : r - n;
 }
-var Zi = R.memo(function (e) {
+var Xi = B.memo(function (e) {
   let { timeline: t } = e,
-    n = G(),
-    r = V(),
-    i = j(() => n.GetVisibleTimelineHighlights(t.timelineID) || [])
+    n = q(),
+    r = U(),
+    i = N(() => n.GetVisibleTimelineHighlights(t.timelineID) || [])
       .slice()
-      .sort(Xi),
-    a = j(() => n.GetTimelineOffsetMS(t.timelineID)),
+      .sort(Yi),
+    a = N(() => n.GetTimelineOffsetMS(t.timelineID)),
     o = t.globalOffsetMS - a,
     s = r.GetGameID(),
     c = r.GetClipID(),
-    l = new ii(n.GetCurrentZoomScale() * Ki);
+    l = new ni(n.GetCurrentZoomScale() * Gi);
   return i.map((e, i) => {
-    if ($i(e) !== `highlight`) return null;
+    if (Qi(e) !== `highlight`) return null;
     let a = `${e.type}_${e.id}_${t.timelineID}_${i}`,
-      u = Qi(t.timelineID, o, e),
+      u = Zi(t.timelineID, o, e),
       d = l.BAllowIcon(u.nGlobalMS.valMS);
-    return (0, z.jsx)(
-      Ui,
+    return (0, V.jsx)(
+      Hi,
       {
         gameID: s,
         clipID: c,
@@ -3800,31 +3800,31 @@ var Zi = R.memo(function (e) {
     );
   });
 });
-function Qi(e, t, n) {
+function Zi(e, t, n) {
   if (
     ![`event`, `usermarker`, `screenshot`, `achievement`, `error`].includes(
       n.type,
     )
   )
     return (
-      F(
+      L(
         `Unexpected timeline entry type ${n.type}, returning empty highlight marker`,
       ),
       null
     );
   let r = n,
-    i = Zt(r);
+    i = Yt(r);
   return {
     entry: r,
     strMarkerIcon: i ? `steam_achievement` : r.icon,
-    nMarkerPriority: qi(r),
+    nMarkerPriority: Ki(r),
     strTimelineID: e,
     strTitle: (!i && r.title) || ``,
     strDescription: (!i && r.description) || ``,
-    nGlobalMS: P(parseInt(r.time) + t),
+    nGlobalMS: I(parseInt(r.time) + t),
   };
 }
-function $i(e) {
+function Qi(e) {
   switch (e.type) {
     case `usermarker`:
     case `achievement`:
@@ -3837,21 +3837,21 @@ function $i(e) {
       return `none`;
   }
 }
-var ea = `-X0PMxvY3QE-`,
-  ta = `cbzcIa1ocN4-`,
-  na = `MMJtgRs0Os4-`,
-  ra = `m6U62VPiE5I-`,
-  ia = `KT1NiRNa2wQ-`;
-function aa(e) {
+var $i = `-X0PMxvY3QE-`,
+  ea = `cbzcIa1ocN4-`,
+  ta = `MMJtgRs0Os4-`,
+  na = `m6U62VPiE5I-`,
+  ra = `KT1NiRNa2wQ-`;
+function ia(e) {
   let { view: t, entry: n, nGlobalEntryEndMS: r, nGlobalTLStartMS: i } = e,
-    a = V(),
-    o = P(parseInt(n.time) + i.valMS),
-    s = j(() => {
+    a = U(),
+    o = I(parseInt(n.time) + i.valMS),
+    s = N(() => {
       let e = t.ConvertGlobalMSToGlobalPXOffset(o.valMS),
         n = t.GetVirtualWindowStartPX();
       return n < e ? e : n;
     }),
-    c = j(() => {
+    c = N(() => {
       let e = t.ConvertGlobalMSToGlobalPXOffset(r.valMS),
         n = t.GetVirtualWindowEndPX();
       return n < e ? n : e;
@@ -3859,68 +3859,68 @@ function aa(e) {
     l = !!a.GetClipID(),
     u = { transform: `translateX( ${s}px )`, width: c - s },
     d = A({
-      [ia]: n.mode === sn.Invalid,
-      [na]: n.mode === sn.Staging,
-      [ra]: n.mode === sn.Menus,
-      [ta]: n.mode === sn.Playing,
+      [ra]: n.mode === an.Invalid,
+      [ta]: n.mode === an.Staging,
+      [na]: n.mode === an.Menus,
+      [ea]: n.mode === an.Playing,
     });
-  return (0, z.jsx)(
+  return (0, V.jsx)(
     `div`,
-    { className: A(ea, d, l && `dM-k3XLATgY-`), style: u },
+    { className: A($i, d, l && `dM-k3XLATgY-`), style: u },
     n.id,
   );
 }
-var oa = R.memo(function (e) {
-    let t = G(),
-      n = j(() => t.GetVisibleTimelines());
-    return (0, z.jsx)(z.Fragment, {
-      children: n.map((e) => (0, z.jsx)(sa, { timeline: e }, e.timelineID)),
+var aa = B.memo(function (e) {
+    let t = q(),
+      n = N(() => t.GetVisibleTimelines());
+    return (0, V.jsx)(V.Fragment, {
+      children: n.map((e) => (0, V.jsx)(oa, { timeline: e }, e.timelineID)),
     });
   }),
-  sa = R.memo(function (e) {
+  oa = B.memo(function (e) {
     let { timelineID: t, globalOffsetMS: n, nDurationMS: r } = e.timeline,
-      i = G(),
-      a = j(() => {
+      i = q(),
+      a = N(() => {
         let e = i.GetVisibleTimelineGameModes(t);
         return !e || e.length === 0
-          ? [{ time: `0`, type: `gamemode`, mode: sn.Invalid, id: `synthetic` }]
+          ? [{ time: `0`, type: `gamemode`, mode: an.Invalid, id: `synthetic` }]
           : e;
       }),
-      o = P(n + r),
+      o = I(n + r),
       s = n - i.GetTimelineOffsetMS(t),
       c = [];
     for (let e = 0; e < a.length; e++) {
-      let n = P(e < a.length - 1 ? parseInt(a[e + 1].time) + s : o.valMS - 1);
+      let n = I(e < a.length - 1 ? parseInt(a[e + 1].time) + s : o.valMS - 1);
       c.push(
-        (0, z.jsx)(
-          aa,
+        (0, V.jsx)(
+          ia,
           {
             view: i,
             entry: a[e],
             nGlobalEntryEndMS: n,
-            nGlobalTLStartMS: P(s),
+            nGlobalTLStartMS: I(s),
           },
           `gameMode_${t}_${e}`,
         ),
       );
     }
-    return (0, z.jsx)(z.Fragment, { children: c });
+    return (0, V.jsx)(V.Fragment, { children: c });
   }),
-  ca = `XVi5a5ZkmMc-`,
-  la = `-nn0AHNIP3k-`,
-  ua = `-IpQtGedcoc-`,
-  da = `LsIeUCU634s-`,
-  fa = `QNUH0lZ0VfY-`,
-  pa = `wQLCIzL88LU-`,
-  ma = `JtIym43tUFo-`,
-  ha = `a23JQkVm40o-`,
-  ga = 500,
-  _a = (0, R.memo)(function (e) {
-    let t = V(),
-      n = j(() => t.GetHidePlayer()),
-      [r, i] = (0, R.useState)({ bDragActive: !1, bPausedOnDragStart: !1 }),
-      a = G(),
-      o = j(() => {
+  sa = `XVi5a5ZkmMc-`,
+  ca = `-nn0AHNIP3k-`,
+  la = `-IpQtGedcoc-`,
+  ua = `LsIeUCU634s-`,
+  da = `QNUH0lZ0VfY-`,
+  fa = `wQLCIzL88LU-`,
+  pa = `JtIym43tUFo-`,
+  ma = `a23JQkVm40o-`,
+  ha = 500,
+  ga = (0, B.memo)(function (e) {
+    let t = U(),
+      n = N(() => t.GetHidePlayer()),
+      [r, i] = (0, B.useState)({ bDragActive: !1, bPausedOnDragStart: !1 }),
+      a = q(),
+      o = N(() => {
         if (
           a.GetAutoScrollPaused() ||
           a.BReachedMaxScroll() ||
@@ -3935,102 +3935,102 @@ var oa = R.memo(function (e) {
         );
       });
     return n
-      ? (0, z.jsx)(ya, { setDragActive: i })
+      ? (0, V.jsx)(va, { setDragActive: i })
       : o
-        ? (0, z.jsx)(va, { view: a, setDragActive: i })
-        : (0, z.jsx)(ba, { dragState: r, setDragActive: i });
+        ? (0, V.jsx)(_a, { view: a, setDragActive: i })
+        : (0, V.jsx)(ya, { dragState: r, setDragActive: i });
   });
-function va(e) {
+function _a(e) {
   let { view: t, setDragActive: n } = e,
-    r = j(() => t.GetVisualWindowStartPX() + t.GetScrollWindowWidth() / 2);
-  return (0, z.jsx)(Ea, {
+    r = N(() => t.GetVisualWindowStartPX() + t.GetScrollWindowWidth() / 2);
+  return (0, V.jsx)(Ta, {
     playheadPosition: r,
-    children: (0, z.jsx)(xa, { setDragActive: n, bDragActive: !1 }),
+    children: (0, V.jsx)(ba, { setDragActive: n, bDragActive: !1 }),
   });
 }
-var ya = (0, R.memo)(function (e) {
+var va = (0, B.memo)(function (e) {
     let { setDragActive: t } = e,
-      n = G(),
-      r = j(() => n.GetScrollableWidthPX()),
-      i = Gt(100),
-      a = (0, R.useCallback)(
+      n = q(),
+      r = N(() => n.GetScrollableWidthPX()),
+      i = ke(100),
+      a = (0, B.useCallback)(
         (e) => {
           n.GetAutoScrollPaused() || i(() => n.ScrollToOffset(e));
         },
         [i, n],
       );
     return (
-      (0, R.useEffect)(() => n.ScrollToEnd(), [n]),
-      (0, R.useEffect)(() => a(r), [r, a]),
-      (0, z.jsx)(Ea, {
+      (0, B.useEffect)(() => n.ScrollToEnd(), [n]),
+      (0, B.useEffect)(() => a(r), [r, a]),
+      (0, V.jsx)(Ta, {
         playheadPosition: r,
-        children: (0, z.jsx)(xa, { setDragActive: t, bDragActive: !1 }),
+        children: (0, V.jsx)(ba, { setDragActive: t, bDragActive: !1 }),
       })
     );
   }),
-  ba = (0, R.memo)(function (e) {
+  ya = (0, B.memo)(function (e) {
     let { dragState: t, setDragActive: n } = e,
       { bDragActive: r, bPausedOnDragStart: i } = t,
-      a = V(),
-      o = G(),
-      s = Di(),
-      c = wa(Oi(), o, r, s, a);
+      a = U(),
+      o = q(),
+      s = Ei(),
+      c = Ca(Di(), o, r, s, a);
     return (
-      (0, R.useEffect)(() => {
+      (0, B.useEffect)(() => {
         if (!r) return;
         o.SetThumbnailPosition(c);
         let e = o.ConvertPXOffsetToGlobalMS(c, !1);
         if (!e) return;
         let t = a.GetLiveEdgeMS();
-        a.SetPlaytimeFromGlobalMS(t.valMS < e ? t : P(e), i, !0, !0);
+        a.SetPlaytimeFromGlobalMS(t.valMS < e ? t : I(e), i, !0, !0);
       }, [c, i, r, a, o]),
-      (0, z.jsx)(`div`, {
-        className: A(fa, r && `FOu6nwXsE7c-`),
-        children: (0, z.jsx)(Ea, {
-          className: r ? ma : void 0,
+      (0, V.jsx)(`div`, {
+        className: A(da, r && `FOu6nwXsE7c-`),
+        children: (0, V.jsx)(Ta, {
+          className: r ? pa : void 0,
           playheadPosition: c,
-          children: (0, z.jsx)(xa, { setDragActive: n, bDragActive: r }),
+          children: (0, V.jsx)(ba, { setDragActive: n, bDragActive: r }),
         }),
       })
     );
   }),
-  xa = (0, R.memo)(function (e) {
+  ba = (0, B.memo)(function (e) {
     let { setDragActive: t, bDragActive: n } = e,
-      r = G(),
+      r = q(),
       i = (e) => {
-        (n || r.SetThumbnailComponent(U.Playhead), e.stopPropagation());
+        (n || r.SetThumbnailComponent(G.Playhead), e.stopPropagation());
       },
       a = (e) => {
         (n || r.SetThumbnailComponent(null), e.stopPropagation());
       };
-    return (0, z.jsx)(`div`, {
-      className: ha,
+    return (0, V.jsx)(`div`, {
+      className: ma,
       onMouseOver: i,
       onMouseOut: a,
       onFocus: i,
       onBlur: a,
-      children: (0, z.jsx)(Sa, { setDragActive: t }),
+      children: (0, V.jsx)(xa, { setDragActive: t }),
     });
   }),
-  Sa = R.memo(function (e) {
+  xa = B.memo(function (e) {
     let { setDragActive: t } = e,
-      n = V(),
-      r = Ni(),
-      i = G(),
-      a = j(() => {
+      n = U(),
+      r = Mi(),
+      i = q(),
+      a = N(() => {
         let e = i.GetThumbnailComponent();
-        return e === U.RangeLeft || e === U.RangeRight;
+        return e === G.RangeLeft || e === G.RangeRight;
       }),
-      o = (0, R.useCallback)(
+      o = (0, B.useCallback)(
         (e) => {
           if (e.button != 0) return;
-          let r = Xe(e),
+          let r = lt(e),
             a,
             o,
             s = () => {
               let e = n.GetGameRecordingVideo().IsPaused();
               (t({ bDragActive: !0, bPausedOnDragStart: e }),
-                i.SetThumbnailComponent(U.Playhead),
+                i.SetThumbnailComponent(G.Playhead),
                 a());
             };
           (r.addEventListener(`mousemove`, s),
@@ -4046,7 +4046,7 @@ var ya = (0, R.memo)(function (e) {
         },
         [n, t, i],
       ),
-      s = (0, R.useCallback)(
+      s = (0, B.useCallback)(
         (e) => {
           let t = n.GetGlobalMSPlaytime();
           (r(e, t, !0, {
@@ -4059,15 +4059,15 @@ var ya = (0, R.memo)(function (e) {
         },
         [n, r],
       );
-    return (0, z.jsx)(`div`, {
-      className: A(da, a && `Twzqk-0-bXc-`),
+    return (0, V.jsx)(`div`, {
+      className: A(ua, a && `Twzqk-0-bXc-`),
       onMouseDown: o,
       onContextMenu: s,
-      children: (0, z.jsx)(Ca, {}),
+      children: (0, V.jsx)(Sa, {}),
     });
   });
-function Ca(e) {
-  return (0, z.jsxs)(`svg`, {
+function Sa(e) {
+  return (0, V.jsxs)(`svg`, {
     ...e,
     width: `12`,
     height: `32`,
@@ -4075,101 +4075,101 @@ function Ca(e) {
     fill: `none`,
     xmlns: `http://www.w3.org/2000/svg`,
     children: [
-      (0, z.jsx)(`rect`, {
+      (0, V.jsx)(`rect`, {
         x: `5`,
         y: `4`,
         width: `2`,
         height: `40`,
         fill: `currentColor`,
       }),
-      (0, z.jsx)(`path`, {
+      (0, V.jsx)(`path`, {
         d: `M6 6L0.803849 -9.78799e-07L11.1962 -7.02746e-08L6 6Z`,
         fill: `currentColor`,
       }),
     ],
   });
 }
-function wa(e, t, n, r, i) {
-  let a = (0, R.useRef)(void 0),
-    o = j(() => t.GetScrollableWidthPX()),
-    s = j(() => t.GetScrollWindowWidth()),
-    [c, l] = (0, R.useState)(0),
-    u = (0, R.useRef)(void 0),
-    d = (0, R.useRef)(void 0),
-    { clearPlaybackAnimation: f, startPlaybackAnimation: p } = Ta(i, t, l);
-  (0, R.useEffect)(
+function Ca(e, t, r, i, a) {
+  let o = (0, B.useRef)(void 0),
+    s = N(() => t.GetScrollableWidthPX()),
+    c = N(() => t.GetScrollWindowWidth()),
+    [l, u] = (0, B.useState)(0),
+    d = (0, B.useRef)(void 0),
+    f = (0, B.useRef)(void 0),
+    { clearPlaybackAnimation: p, startPlaybackAnimation: m } = wa(a, t, u);
+  (0, B.useEffect)(
     () => () => {
-      (u.current &&
-        (cancelAnimationFrame(u.current),
-        (u.current = null),
-        (d.current = null)),
-        f());
+      (d.current &&
+        (cancelAnimationFrame(d.current),
+        (d.current = null),
+        (f.current = null)),
+        p());
     },
-    [f],
+    [p],
   );
-  let m = R.useCallback(
-    (e, t, n, r, i) => {
-      if (i(t))
-        (l(S(t.GetVisualWindowStartPX() + n, 0, t.GetScrollableWidthPX())),
-          cancelAnimationFrame(u.current),
-          (u.current = null),
-          (d.current = null));
+  let h = B.useCallback(
+    (e, t, r, i, a) => {
+      if (a(t))
+        (u(n(t.GetVisualWindowStartPX() + r, 0, t.GetScrollableWidthPX())),
+          cancelAnimationFrame(d.current),
+          (d.current = null),
+          (f.current = null));
       else {
         if (
-          ((u.current &&= requestAnimationFrame((e) => m(e, t, n, r, i))),
-          d.current)
+          ((d.current &&= requestAnimationFrame((e) => h(e, t, r, i, a))),
+          f.current)
         ) {
-          let n = ((e - d.current) / ga) * r;
-          (t.ScrollBy(n), l((e) => S(e + n, 0, t.GetScrollableWidthPX())));
+          let r = ((e - f.current) / ha) * i;
+          (t.ScrollBy(r), u((e) => n(e + r, 0, t.GetScrollableWidthPX())));
         }
-        d.current = e;
+        f.current = e;
       }
     },
-    [l],
+    [u],
   );
   return (
-    (0, R.useEffect)(() => {
-      let i = s * (1 - Sc),
-        c = s * Sc;
+    (0, B.useEffect)(() => {
+      let a = c * (1 - Sc),
+        l = c * Sc;
       if (
-        (u.current &&
-          (cancelAnimationFrame(u.current),
-          (u.current = null),
-          (d.current = null)),
-        !n)
+        (d.current &&
+          (cancelAnimationFrame(d.current),
+          (d.current = null),
+          (f.current = null)),
+        !r)
       )
-        p();
-      else if ((f(), e.valPX < c && !t.BReachedMinScroll())) {
-        if (e.valPX <= a.current) {
-          let n = e.valPX - c,
-            r = S(Math.abs(n / c), 0, 1) * n;
-          u.current = requestAnimationFrame((n) =>
-            m(n, t, e.valPX, r, t.BReachedMinScroll),
+        m();
+      else if ((p(), e.valPX < l && !t.BReachedMinScroll())) {
+        if (e.valPX <= o.current) {
+          let r = e.valPX - l,
+            i = n(Math.abs(r / l), 0, 1) * r;
+          d.current = requestAnimationFrame((n) =>
+            h(n, t, e.valPX, i, t.BReachedMinScroll),
           );
         }
-        a.current = e.valPX;
-      } else if (e.valPX > i && !t.BReachedMaxScroll()) {
-        if (e.valPX >= a.current) {
-          let n = e.valPX - i,
-            r = S(Math.abs(n / (s - i)), 0, 1) * n;
-          u.current = requestAnimationFrame((n) =>
-            m(n, t, e.valPX, r, t.BReachedMaxScroll),
+        o.current = e.valPX;
+      } else if (e.valPX > a && !t.BReachedMaxScroll()) {
+        if (e.valPX >= o.current) {
+          let r = e.valPX - a,
+            i = n(Math.abs(r / (c - a)), 0, 1) * r;
+          d.current = requestAnimationFrame((n) =>
+            h(n, t, e.valPX, i, t.BReachedMaxScroll),
           );
         }
-        a.current = e.valPX;
-      } else l(S(r.valPX, 0, o));
-    }, [n, f, r.valPX, s, o, m, e.valPX, p, t]),
-    c
+        o.current = e.valPX;
+      } else u(n(i.valPX, 0, s));
+    }, [r, p, i.valPX, c, s, h, e.valPX, m, t]),
+    l
   );
 }
-function Ta(e, t, n) {
-  let r = (0, R.useRef)(void 0),
+function wa(e, t, n) {
+  let r = (0, B.useRef)(void 0),
     i = e.GetGameRecordingVideo(),
-    a = (0, R.useRef)(void 0),
-    o = (0, R.useRef)(void 0),
-    s = (0, R.useRef)(void 0),
-    c = (0, R.useRef)(void 0),
-    l = (0, R.useCallback)(() => {
+    a = (0, B.useRef)(void 0),
+    o = (0, B.useRef)(void 0),
+    s = (0, B.useRef)(void 0),
+    c = (0, B.useRef)(void 0),
+    l = (0, B.useCallback)(() => {
       if (!r.current) return;
       let u = e.GetGlobalMSPlaytime();
       if (u.valMS >= 0) {
@@ -4202,169 +4202,169 @@ function Ta(e, t, n) {
       r.current = requestAnimationFrame(l);
     }, [e, n, t, i]);
   return {
-    clearPlaybackAnimation: (0, R.useCallback)(() => {
+    clearPlaybackAnimation: (0, B.useCallback)(() => {
       (r.current && cancelAnimationFrame(r.current),
         (r.current = null),
         (a.current = null),
         (o.current = null),
         (s.current = null));
     }, []),
-    startPlaybackAnimation: (0, R.useCallback)(() => {
+    startPlaybackAnimation: (0, B.useCallback)(() => {
       r.current ||= requestAnimationFrame(l);
     }, [l]),
   };
 }
-function Ea(e) {
+function Ta(e) {
   let { className: t, playheadPosition: n, children: r } = e;
-  return (0, z.jsx)(`div`, {
-    className: A(pa, t),
+  return (0, V.jsx)(`div`, {
+    className: A(fa, t),
     style: { transform: `translateX( calc(${n}px - 50% ))` },
     children: r,
   });
 }
-var Da = t({
-    AddMarker: () => io,
-    Button: () => X,
-    CreateClipButton: () => oo,
-    DeleteMarker: () => co,
-    Description: () => Va,
-    DescriptionBlock: () => za,
-    Duration: () => _o,
-    EditMarker: () => so,
-    GoToClip: () => ao,
-    GoToClipFromMarker: () => lo,
-    Header: () => La,
-    Hide: () => ja,
-    Highlight: () => Ya,
-    Icon: () => Ra,
-    ImageAndInfoBoxContainer: () => Ma,
-    ImageContainer: () => Na,
-    ImageHighlightBlock: () => ho,
-    ImageHighlightPosition: () => mo,
-    InfoBoxContainer: () => Ia,
-    NoRecordedContent: () => Fa,
-    Overlay: () => Ua,
-    Playhead: () => Za,
-    RangeIcon: () => vo,
-    RangeLeft: () => Qa,
-    RangeRight: () => $a,
-    StateDescription: () => no,
-    ThumbnailContainerOffset: () => ka,
-    ThumbnailContents: () => Aa,
-    ThumbnailHitBoxPadding: () => Ha,
-    ThumbnailImage: () => Pa,
-    ThumbnailTooltip: () => Ja,
-    TimeDisplayContainer: () => Xa,
-    Timestamp: () => eo,
-    Title: () => Ba,
-    TooltipButtons: () => ro,
-    TooltipChildren: () => Ga,
-    TooltipContainer: () => po,
-    TooltipContents: () => Wa,
-    TooltipHitBox: () => fo,
-    TooltipImage: () => Ka,
-    TooltipImageCtn: () => qa,
-    TooltipInteractionRegion: () => to,
-    TooltipOffset: () => Oa,
-    TooltipRangeContainer: () => go,
-    ViewScreenshot: () => uo,
-    default: () => yo,
+var Ea = t({
+    AddMarker: () => ro,
+    Button: () => Z,
+    CreateClipButton: () => ao,
+    DeleteMarker: () => so,
+    Description: () => Ba,
+    DescriptionBlock: () => Ra,
+    Duration: () => go,
+    EditMarker: () => oo,
+    GoToClip: () => io,
+    GoToClipFromMarker: () => co,
+    Header: () => Ia,
+    Hide: () => Aa,
+    Highlight: () => Ja,
+    Icon: () => La,
+    ImageAndInfoBoxContainer: () => ja,
+    ImageContainer: () => Ma,
+    ImageHighlightBlock: () => mo,
+    ImageHighlightPosition: () => po,
+    InfoBoxContainer: () => Fa,
+    NoRecordedContent: () => Pa,
+    Overlay: () => Ha,
+    Playhead: () => Xa,
+    RangeIcon: () => _o,
+    RangeLeft: () => Za,
+    RangeRight: () => Qa,
+    StateDescription: () => to,
+    ThumbnailContainerOffset: () => Oa,
+    ThumbnailContents: () => ka,
+    ThumbnailHitBoxPadding: () => Va,
+    ThumbnailImage: () => Na,
+    ThumbnailTooltip: () => qa,
+    TimeDisplayContainer: () => Ya,
+    Timestamp: () => $a,
+    Title: () => za,
+    TooltipButtons: () => no,
+    TooltipChildren: () => Wa,
+    TooltipContainer: () => fo,
+    TooltipContents: () => Ua,
+    TooltipHitBox: () => uo,
+    TooltipImage: () => Ga,
+    TooltipImageCtn: () => Ka,
+    TooltipInteractionRegion: () => eo,
+    TooltipOffset: () => Da,
+    TooltipRangeContainer: () => ho,
+    ViewScreenshot: () => lo,
+    default: () => vo,
     thumbnailWidth: () => `320`,
   }),
-  Oa = `M-05lIt-Rm8-`,
-  ka = `demzX-Fs4-4-`,
-  Aa = `NcHGwBV4SNQ-`,
-  ja = `ap-Q4oooopI-`,
-  Ma = `_9zxrJRU-CaI-`,
-  Na = `eQvnQVTk-sI-`,
-  Pa = `tN6d6cDs7Do-`,
-  Fa = `B0nXthAtEI8-`,
-  Ia = `KxFaAst23zY-`,
-  La = `aiwhhTjZ6Pk-`,
-  Ra = `_9HkA8d7x9kg-`,
-  za = `wCw8FA-GNZw-`,
-  Ba = `_3-l3Dnlgyfo-`,
-  Va = `_00G4k2IDvBQ-`,
-  Ha = `UYDbMZ6G3WU-`,
-  Ua = `RAeRf-oNWq8-`,
-  Wa = `Vc6eo-Q-cRw-`,
-  Ga = `u2eqeMJHtic-`,
-  Ka = `_-6Xh-VqwYeg-`,
-  qa = `TkM9nyNO0Xs-`,
-  Ja = `mdK6jpS4jRU-`,
-  Ya = `VrSRUKXDErM-`,
-  Xa = `PYo3kx2RfSs-`,
-  Za = `_1UvMCudnsIs-`,
-  Qa = `vx9pJ002RM0-`,
-  $a = `BgeUu9u9wW8-`,
-  eo = `qP9-v-34gEw-`,
-  to = `VTDf1a6CPQI-`,
-  no = `iHtJ7ZAsX5A-`,
-  ro = `k9NX76-rrPo-`,
-  X = `zB0JoG7vSrU-`,
-  io = `Qmw3lo2yg3Y-`,
-  ao = `lzzqqN6opQo-`,
-  oo = `NcXSUT9Wrrk-`,
-  so = `h-9-LkDvmE4-`,
-  co = `ZtdjDDcQX4Q-`,
-  lo = `ncTrqKkwHVg-`,
-  uo = `WaQJkS8Zl-8-`,
-  fo = `a2muS1tYn9s-`,
-  po = `_8PD3oDSkC5Y-`,
-  mo = `BmRL3GyDFyw-`,
-  ho = `_1k7fgO2abtE-`,
-  go = `E9tORfFSTjw-`,
-  _o = `HjxSSeO2NmQ-`,
-  vo = `zjZlS00iLU4-`,
-  yo = {
+  Da = `M-05lIt-Rm8-`,
+  Oa = `demzX-Fs4-4-`,
+  ka = `NcHGwBV4SNQ-`,
+  Aa = `ap-Q4oooopI-`,
+  ja = `_9zxrJRU-CaI-`,
+  Ma = `eQvnQVTk-sI-`,
+  Na = `tN6d6cDs7Do-`,
+  Pa = `B0nXthAtEI8-`,
+  Fa = `KxFaAst23zY-`,
+  Ia = `aiwhhTjZ6Pk-`,
+  La = `_9HkA8d7x9kg-`,
+  Ra = `wCw8FA-GNZw-`,
+  za = `_3-l3Dnlgyfo-`,
+  Ba = `_00G4k2IDvBQ-`,
+  Va = `UYDbMZ6G3WU-`,
+  Ha = `RAeRf-oNWq8-`,
+  Ua = `Vc6eo-Q-cRw-`,
+  Wa = `u2eqeMJHtic-`,
+  Ga = `_-6Xh-VqwYeg-`,
+  Ka = `TkM9nyNO0Xs-`,
+  qa = `mdK6jpS4jRU-`,
+  Ja = `VrSRUKXDErM-`,
+  Ya = `PYo3kx2RfSs-`,
+  Xa = `_1UvMCudnsIs-`,
+  Za = `vx9pJ002RM0-`,
+  Qa = `BgeUu9u9wW8-`,
+  $a = `qP9-v-34gEw-`,
+  eo = `VTDf1a6CPQI-`,
+  to = `iHtJ7ZAsX5A-`,
+  no = `k9NX76-rrPo-`,
+  Z = `zB0JoG7vSrU-`,
+  ro = `Qmw3lo2yg3Y-`,
+  io = `lzzqqN6opQo-`,
+  ao = `NcXSUT9Wrrk-`,
+  oo = `h-9-LkDvmE4-`,
+  so = `ZtdjDDcQX4Q-`,
+  co = `ncTrqKkwHVg-`,
+  lo = `WaQJkS8Zl-8-`,
+  uo = `a2muS1tYn9s-`,
+  fo = `_8PD3oDSkC5Y-`,
+  po = `BmRL3GyDFyw-`,
+  mo = `_1k7fgO2abtE-`,
+  ho = `E9tORfFSTjw-`,
+  go = `HjxSSeO2NmQ-`,
+  _o = `zjZlS00iLU4-`,
+  vo = {
     thumbnailWidth: `320`,
-    TooltipOffset: Oa,
-    ThumbnailContainerOffset: ka,
-    ThumbnailContents: Aa,
-    Hide: ja,
-    ImageAndInfoBoxContainer: Ma,
-    ImageContainer: Na,
-    ThumbnailImage: Pa,
-    NoRecordedContent: Fa,
-    InfoBoxContainer: Ia,
-    Header: La,
-    Icon: Ra,
-    DescriptionBlock: za,
-    Title: Ba,
-    Description: Va,
-    ThumbnailHitBoxPadding: Ha,
-    Overlay: Ua,
-    TooltipContents: Wa,
-    TooltipChildren: Ga,
-    TooltipImage: Ka,
-    TooltipImageCtn: qa,
-    ThumbnailTooltip: Ja,
-    Highlight: Ya,
-    TimeDisplayContainer: Xa,
-    Playhead: Za,
-    RangeLeft: Qa,
-    RangeRight: $a,
-    Timestamp: eo,
-    TooltipInteractionRegion: to,
-    StateDescription: no,
-    TooltipButtons: ro,
-    Button: X,
-    AddMarker: io,
-    GoToClip: ao,
-    CreateClipButton: oo,
-    EditMarker: so,
-    DeleteMarker: co,
-    GoToClipFromMarker: lo,
-    ViewScreenshot: uo,
-    TooltipHitBox: fo,
-    TooltipContainer: po,
-    ImageHighlightPosition: mo,
-    ImageHighlightBlock: ho,
-    TooltipRangeContainer: go,
-    Duration: _o,
-    RangeIcon: vo,
+    TooltipOffset: Da,
+    ThumbnailContainerOffset: Oa,
+    ThumbnailContents: ka,
+    Hide: Aa,
+    ImageAndInfoBoxContainer: ja,
+    ImageContainer: Ma,
+    ThumbnailImage: Na,
+    NoRecordedContent: Pa,
+    InfoBoxContainer: Fa,
+    Header: Ia,
+    Icon: La,
+    DescriptionBlock: Ra,
+    Title: za,
+    Description: Ba,
+    ThumbnailHitBoxPadding: Va,
+    Overlay: Ha,
+    TooltipContents: Ua,
+    TooltipChildren: Wa,
+    TooltipImage: Ga,
+    TooltipImageCtn: Ka,
+    ThumbnailTooltip: qa,
+    Highlight: Ja,
+    TimeDisplayContainer: Ya,
+    Playhead: Xa,
+    RangeLeft: Za,
+    RangeRight: Qa,
+    Timestamp: $a,
+    TooltipInteractionRegion: eo,
+    StateDescription: to,
+    TooltipButtons: no,
+    Button: Z,
+    AddMarker: ro,
+    GoToClip: io,
+    CreateClipButton: ao,
+    EditMarker: oo,
+    DeleteMarker: so,
+    GoToClipFromMarker: co,
+    ViewScreenshot: lo,
+    TooltipHitBox: uo,
+    TooltipContainer: fo,
+    ImageHighlightPosition: po,
+    ImageHighlightBlock: mo,
+    TooltipRangeContainer: ho,
+    Duration: go,
+    RangeIcon: _o,
   };
-function bo(e, t) {
+function yo(e, t) {
   return (
     e.strRecordingID === t.strRecordingID &&
     e.strClipID === t.strClipID &&
@@ -4374,10 +4374,10 @@ function bo(e, t) {
     e.bPreciseTiming == t.bPreciseTiming
   );
 }
-var xo = class e {
+var bo = class e {
   k_QueueWaitUntilRequestMS = 10;
   k_nMaxBatchSize = 50;
-  m_nMaxCacheSize = 18e5 / rn;
+  m_nMaxCacheSize = 18e5 / tn;
   m_LRUTrackerSet = new Set();
   m_mapPromises = new Map();
   m_mapThumbnailImages = new Map();
@@ -4388,7 +4388,7 @@ var xo = class e {
   k_AlreadyResolvedOK = Promise.resolve(!0);
   m_rgThumbnailPerf = [];
   constructor() {
-    g(this);
+    a(this);
   }
   AddPerfMeasure(e) {
     this.m_rgThumbnailPerf.push(e);
@@ -4412,7 +4412,7 @@ var xo = class e {
   }
   GetKey(e, t, n, r, i, a, o) {
     let s = i + r;
-    return `${e}_${t}_${n}_${o ? s : s - (s % rn)}_${a}_${o}`;
+    return `${e}_${t}_${n}_${o ? s : s - (s % tn)}_${a}_${o}`;
   }
   GetThumbnailData(e) {
     let t = this.m_mapThumbnailImages.get(e);
@@ -4454,7 +4454,7 @@ var xo = class e {
             let t = performance.measure(`measure_${u}`, u);
             t && e.Get().AddPerfMeasure(t.duration);
           } catch (e) {
-            F(`CThumbnailCache:: cant measure ${u}, error: ${e}`);
+            L(`CThumbnailCache:: cant measure ${u}, error: ${e}`);
           }
         }),
         (l = this.GetThumbnailData(c)));
@@ -4490,7 +4490,7 @@ var xo = class e {
       bPreciseTiming: o,
     };
     return (
-      this.m_rgPendingRequest.some((e) => bo(e, l)) ||
+      this.m_rgPendingRequest.some((e) => yo(e, l)) ||
         (this.m_rgPendingRequest.push(l),
         this.m_mapPromises.set(s, this.m_PendingInfoPromise)),
       this.m_PendingInfoPromise
@@ -4511,7 +4511,7 @@ var xo = class e {
     e.sort((e, t) => e.nRecordingOffsetMS - t.nRecordingOffsetMS);
     try {
       let t = e.map((e) => e.nRecordingOffsetMS * 1e3),
-        n = await It(
+        n = await Ge(
           e[0].strRecordingID,
           e[0].strClipID,
           void 0,
@@ -4519,7 +4519,7 @@ var xo = class e {
           e[0].cPxMajorAxis,
           e[0].bPreciseTiming,
         );
-      re(
+      ee(
         n?.length == t.length,
         `CThumbnailCache.InternalLoadMultipleThumbnails request ${t.length} and got back ${n?.length}`,
       );
@@ -4538,7 +4538,7 @@ var xo = class e {
         this.SetThumbnailData(i, { data: a, bIsLoading: !1 });
       }
     } catch (t) {
-      I(`Failed to load multiple request thumbnails`, t);
+      R(`Failed to load multiple request thumbnails`, t);
       for (let t = 0; t < e.length; ++t) {
         let n = e[t],
           r = this.GetKey(
@@ -4569,14 +4569,14 @@ var xo = class e {
   async InternalLoadThumbnail(e, t, n, r, i, a, o) {
     let s = this.GetKey(e, t, n, r, i, a, o);
     try {
-      let e = await It(t, n, void 0, [r * 1e3], a, o);
+      let e = await Ge(t, n, void 0, [r * 1e3], a, o);
       if (e?.length > 0) {
         let t = e ? e[0].image_data() : null;
         return (this.SetThumbnailData(s, { data: t, bIsLoading: !1 }), !0);
       }
-      ln(`ThumbnailImage: got empty jpeg ${e.length} list back ${t} @ ${r}`);
+      sn(`ThumbnailImage: got empty jpeg ${e.length} list back ${t} @ ${r}`);
     } catch (e) {
-      (I(`ThumbnailImage: Fail to load thumbnail ${t} @ ${r} with ${e}`),
+      (R(`ThumbnailImage: Fail to load thumbnail ${t} @ ${r} with ${e}`),
         this.SetThumbnailData(s, { data: null, bIsLoading: !1 }));
     }
     return !1;
@@ -4586,13 +4586,13 @@ var xo = class e {
     return ((e.s_Singleton ||= new e()), e.s_Singleton);
   }
 };
-p([s], xo.prototype, `m_mapThumbnailImages`, void 0);
-function So(e) {
-  let t = (0, R.useRef)(null),
-    n = xt(),
-    r = Ft(`useThumbnailAsURL`);
+r([T], bo.prototype, `m_mapThumbnailImages`, void 0);
+function xo(e) {
+  let t = (0, B.useRef)(null),
+    n = Ut(),
+    r = Be(`useThumbnailAsURL`);
   return (
-    (0, R.useEffect)(() => {
+    (0, B.useEffect)(() => {
       if (e && !r?.token?.reason) {
         let r = new Blob([e], { type: `image/jpeg` }),
           i = URL.createObjectURL(r);
@@ -4605,67 +4605,67 @@ function So(e) {
     t.current
   );
 }
-function Co() {
-  return xo.Get().GetPerfMeasures();
+function So() {
+  return bo.Get().GetPerfMeasures();
 }
-function wo(e, t, n, r, i, a, o) {
-  return So(j(() => xo.Get().GetOrQueueThumbnail(e, n, t, r, i, a, o))?.data);
+function Co(e, t, n, r, i, a, o) {
+  return xo(N(() => bo.Get().GetOrQueueThumbnail(e, n, t, r, i, a, o))?.data);
 }
-var To = 320,
-  Eo = R.forwardRef(function (e, t) {
+var wo = 320,
+  To = B.forwardRef(function (e, t) {
     let { globalMS: n, children: r, imgClassName: i, className: a, ...o } = e,
-      s = V(),
+      s = U(),
       c = s.GetGameID(),
       l = s.GetClipID(),
-      u = j(() => s.GetRecordingMode()),
-      d = j(() => s.ConvertGlobaOffsetToRecordingAndRelativeOffset(n));
-    Tr();
+      u = N(() => s.GetRecordingMode()),
+      d = N(() => s.ConvertGlobaOffsetToRecordingAndRelativeOffset(n));
+    Cr();
     let f = d?.nRecordingOffsetMS,
-      p = wo(c, l, d?.strRecordingID, f, d?.nStartOffsetMS, To, !1),
-      [m, h] = (0, R.useState)();
+      p = Co(c, l, d?.strRecordingID, f, d?.nStartOffsetMS, wo, !1),
+      [m, h] = (0, B.useState)();
     return (
-      (0, R.useEffect)(() => {
+      (0, B.useEffect)(() => {
         p && h(p);
       }, [p]),
-      (0, z.jsxs)(`div`, {
+      (0, V.jsxs)(`div`, {
         ref: t,
-        className: A(ka, Da[u], a),
+        className: A(Oa, Ea[u], a),
         ...o,
         children: [
-          (0, z.jsxs)(`div`, {
-            className: A(Aa, d?.strRecordingID && !m && `ap-Q4oooopI-`, Da[u]),
+          (0, V.jsxs)(`div`, {
+            className: A(ka, d?.strRecordingID && !m && `ap-Q4oooopI-`, Ea[u]),
             children: [
-              (0, z.jsx)(`div`, {
-                className: Ma,
-                children: (0, z.jsxs)(`div`, {
-                  className: Na,
+              (0, V.jsx)(`div`, {
+                className: ja,
+                children: (0, V.jsxs)(`div`, {
+                  className: Ma,
                   children: [
                     d?.strRecordingID
-                      ? (0, z.jsx)(`img`, { className: Pa, src: m })
-                      : (0, z.jsx)(`div`, {
-                          className: Fa,
-                          children: w(`#GameRecording_PlayerNoContent`),
+                      ? (0, V.jsx)(`img`, { className: Na, src: m })
+                      : (0, V.jsx)(`div`, {
+                          className: Pa,
+                          children: C(`#GameRecording_PlayerNoContent`),
                         }),
-                    (0, z.jsx)(Do, {}),
+                    (0, V.jsx)(Eo, {}),
                   ],
                 }),
               }),
-              (0, z.jsx)(`div`, { className: A(Ga), children: r }),
+              (0, V.jsx)(`div`, { className: A(Wa), children: r }),
             ],
           }),
-          (0, z.jsx)(`div`, { className: A(Ha) }),
+          (0, V.jsx)(`div`, { className: A(Va) }),
         ],
       })
     );
   });
-function Do() {
-  let e = G(),
-    t = j(() => e.GetGameID()),
-    n = j(() => e.GetThumbnailComponent()),
-    r = j(() => e.GetThumbnailEntry());
-  if (!r || n !== U.Highlight) return null;
-  if (Zt(r.entry))
-    return (0, z.jsx)(Oo, {
+function Eo() {
+  let e = q(),
+    t = N(() => e.GetGameID()),
+    n = N(() => e.GetThumbnailComponent()),
+    r = N(() => e.GetThumbnailEntry());
+  if (!r || n !== G.Highlight) return null;
+  if (Yt(r.entry))
+    return (0, V.jsx)(Do, {
       thumbnailEntry: r,
       achievementEntry: r.entry,
       strGameID: t,
@@ -4673,131 +4673,131 @@ function Do() {
   let i = ``,
     a = ``;
   return (
-    Qt(r.entry)
-      ? (a = w(r.entry.description) || `#GameRecording_UnknownError`)
-      : N(r.entry)
-        ? ((i = r.entry.title ? r.entry.title : w(`#Marker_UserMarker_Title`)),
+    Xt(r.entry)
+      ? (a = C(r.entry.description) || `#GameRecording_UnknownError`)
+      : F(r.entry)
+        ? ((i = r.entry.title ? r.entry.title : C(`#Marker_UserMarker_Title`)),
           (a = r.entry.description || ``))
-        : $t(r.entry) &&
+        : Zt(r.entry) &&
           ((i = r.entry.title || ``), (a = r.entry.description || ``)),
     !i && !a
       ? null
-      : (0, z.jsx)(ko, { title: i, description: a, thumbnailEntry: r })
+      : (0, V.jsx)(Oo, { title: i, description: a, thumbnailEntry: r })
   );
 }
-function Oo(e) {
+function Do(e) {
   let { strGameID: t, thumbnailEntry: n, achievementEntry: r } = e,
-    i = new O(t),
-    a = Ct(i.GetAppID(), r.achievement_name);
+    i = new ge(t),
+    a = se(i.GetAppID(), r.achievement_name);
   return a
-    ? (0, z.jsx)(ko, {
+    ? (0, V.jsx)(Oo, {
         title: a.name ?? ``,
         description: a.description ?? ``,
         thumbnailEntry: n,
       })
     : null;
 }
-function ko(e) {
+function Oo(e) {
   let { title: t, description: n, thumbnailEntry: r } = e;
-  return (0, z.jsxs)(`div`, {
-    className: Ia,
+  return (0, V.jsxs)(`div`, {
+    className: Fa,
     children: [
-      (0, z.jsxs)(`div`, {
-        className: La,
+      (0, V.jsxs)(`div`, {
+        className: Ia,
         children: [
-          (0, z.jsx)(`div`, {
-            className: Ra,
-            children: (0, z.jsx)(Wn, {
+          (0, V.jsx)(`div`, {
+            className: La,
+            children: (0, V.jsx)(Hn, {
               entry: r.entry,
               strMarkerIcon: r.strMarkerIcon,
             }),
           }),
-          t && (0, z.jsx)(`div`, { className: `_3-l3Dnlgyfo-`, children: t }),
+          t && (0, V.jsx)(`div`, { className: `_3-l3Dnlgyfo-`, children: t }),
         ],
       }),
-      (0, z.jsx)(`div`, {
-        className: za,
+      (0, V.jsx)(`div`, {
+        className: Ra,
         children:
-          n && (0, z.jsx)(`div`, { className: `_00G4k2IDvBQ-`, children: n }),
+          n && (0, V.jsx)(`div`, { className: `_00G4k2IDvBQ-`, children: n }),
       }),
     ],
   });
 }
-var Ao = R.forwardRef(function (e, t) {
+var ko = B.forwardRef(function (e, t) {
   let { globalPX: n, onMouseEnter: r, onMouseLeave: i } = e,
-    a = G(),
-    o = j(() => a.ConvertPXOffsetToGlobalMS(n, !1)),
-    s = j(() => a.GetThumbnailComponent()),
-    c = V(),
-    l = j(() => c.GetRecordingMode());
-  return (0, z.jsxs)(Eo, {
-    className: A(Ja, Da[l], Da[s]),
+    a = q(),
+    o = N(() => a.ConvertPXOffsetToGlobalMS(n, !1)),
+    s = N(() => a.GetThumbnailComponent()),
+    c = U(),
+    l = N(() => c.GetRecordingMode());
+  return (0, V.jsxs)(To, {
+    className: A(qa, Ea[l], Ea[s]),
     globalMS: o,
     ref: t,
     onMouseEnter: r,
     onMouseLeave: i,
     children: [
-      (0, z.jsx)(No, { globalMS: o }),
-      (0, z.jsx)(jo, { globalMS: o }),
-      (0, z.jsxs)(`div`, {
-        className: to,
+      (0, V.jsx)(Mo, { globalMS: o }),
+      (0, V.jsx)(Ao, { globalMS: o }),
+      (0, V.jsxs)(`div`, {
+        className: eo,
         children: [
-          s === U.Highlight
-            ? (0, z.jsx)(Po, {})
-            : (0, z.jsx)(Fo, { globalPX: n }),
-          (0, z.jsx)(Io, { globalMS: o }),
+          s === G.Highlight
+            ? (0, V.jsx)(No, {})
+            : (0, V.jsx)(Po, { globalPX: n }),
+          (0, V.jsx)(Fo, { globalMS: o }),
         ],
       }),
     ],
   });
 });
-function jo(e) {
+function Ao(e) {
   let { globalMS: t } = e,
-    n = G(),
-    r = j(() => n.GetStateDescriptionAtGlobalMS(t));
+    n = q(),
+    r = N(() => n.GetStateDescriptionAtGlobalMS(t));
   return r?.title
-    ? (0, z.jsx)(`div`, { className: no, children: r.title })
+    ? (0, V.jsx)(`div`, { className: to, children: r.title })
     : null;
 }
-function Mo(e, t) {
+function jo(e, t) {
   return e.priority - t.priority;
 }
-function No(e) {
+function Mo(e) {
   let { globalMS: t } = e,
-    { setSelectedMarker: n } = wr(),
-    r = G(),
-    i = V(),
-    a = j(() => r.FindRangeEventsAtGlobalMS(t)),
-    o = a.length > 3 ? a.sort(Mo).slice(0, 3) : a,
+    { setSelectedMarker: n } = Sr(),
+    r = q(),
+    i = U(),
+    a = N(() => r.FindRangeEventsAtGlobalMS(t)),
+    o = a.length > 3 ? a.sort(jo).slice(0, 3) : a,
     s = (e, r) => {
       let a = parseInt(r.duration),
         { nTimelineOffsetMS: o, strTimelineID: s } =
           i.ConvertGlobalOffsetToTimelineRelativeOffset(t),
         c = t - o.valMS + parseInt(r.time),
         [l, u] = i.GetLoader().CreateGlobalRangeForTimeline(s, c, 0, a);
-      (i.SetPlaytimeFromGlobalMS(P(l)),
+      (i.SetPlaytimeFromGlobalMS(I(l)),
         n?.(r.id, s, l, u),
-        D.ReportTrackedAction(`/GameRecording/Tooltip/ClipFromRangeEvent`),
+        M.ReportTrackedAction(`/GameRecording/Tooltip/ClipFromRangeEvent`),
         e.stopPropagation());
     };
-  return (0, z.jsx)(z.Fragment, {
+  return (0, V.jsx)(V.Fragment, {
     children: o.map((e, t) =>
-      (0, z.jsxs)(
+      (0, V.jsxs)(
         `div`,
         {
-          className: go,
+          className: ho,
           onClick: (t) => s(t, e),
           children: [
             e.icon &&
-              (0, z.jsx)(Xn, {
+              (0, V.jsx)(Jn, {
                 gameID: i.GetGameID(),
                 icon: e.icon,
                 className: `zjZlS00iLU4-`,
               }),
-            (0, z.jsx)(`div`, { className: Ba, children: e.title }),
-            (0, z.jsx)(`div`, {
-              className: _o,
-              children: x(parseInt(e.duration) / 1e3, !1),
+            (0, V.jsx)(`div`, { className: za, children: e.title }),
+            (0, V.jsx)(`div`, {
+              className: go,
+              children: u(parseInt(e.duration) / 1e3, !1),
             }),
           ],
         },
@@ -4806,97 +4806,97 @@ function No(e) {
     ),
   });
 }
-function Po() {
-  let e = V(),
-    t = j(() => e.GetRecordingMode()),
-    n = G(),
-    r = j(() => n.GetThumbnailEntry());
+function No() {
+  let e = U(),
+    t = N(() => e.GetRecordingMode()),
+    n = q(),
+    r = N(() => n.GetThumbnailEntry());
   if (!r) return null;
   let i = n.GetTimelineOffsetMS(r.strTimelineID),
     a = parseInt(r.entry.time),
-    o = an(a - i),
+    o = nn(a - i),
     s = e.MakeRelativeToTimelineEndIfActive(r.strTimelineID, o.valMS),
     c = ``;
-  if (on(r.entry)) {
+  if (rn(r.entry)) {
     let e = s + parseInt(r.entry.duration);
     if (s < 0) {
-      let t = x(Math.abs(s / 1e3), !1, !1),
-        n = x(Math.abs(e / 1e3), !1, !1);
-      c = w(`#Duration_WrittenNegation`, t + ` - ` + n);
+      let t = u(Math.abs(s / 1e3), !1, !1),
+        n = u(Math.abs(e / 1e3), !1, !1);
+      c = C(`#Duration_WrittenNegation`, t + ` - ` + n);
     } else {
-      let t = x(s / 1e3, !1, !1),
-        n = x(e / 1e3, !1, !1);
+      let t = u(s / 1e3, !1, !1),
+        n = u(e / 1e3, !1, !1);
       c = t + ` - ` + n;
     }
-  } else c = x(s / 1e3, !1, !0);
-  return (0, z.jsx)(`div`, { className: A(Xa, Ya, Da[t]), children: c });
+  } else c = u(s / 1e3, !1, !0);
+  return (0, V.jsx)(`div`, { className: A(Ya, Ja, Ea[t]), children: c });
 }
-function Fo(e) {
+function Po(e) {
   let { globalPX: t } = e,
-    n = G(),
-    r = j(() => n.ConvertPXToTimelineRelativeMS(t, `end-if-active`));
+    n = q(),
+    r = N(() => n.ConvertPXToTimelineRelativeMS(t, `end-if-active`));
   return r
-    ? (0, z.jsx)(`div`, { className: Xa, children: x(r / 1e3, !1, !0) })
+    ? (0, V.jsx)(`div`, { className: Ya, children: u(r / 1e3, !1, !0) })
     : null;
 }
-function Io(e) {
+function Fo(e) {
   let { globalMS: t } = e,
-    n = G(),
-    r = j(() => n.GetGameID()),
-    i = j(() => n.GetThumbnailComponent()),
-    a = j(() => n.GetThumbnailEntry()),
+    n = q(),
+    r = N(() => n.GetGameID()),
+    i = N(() => n.GetThumbnailComponent()),
+    a = N(() => n.GetThumbnailEntry()),
     o = [
-      (0, z.jsx)(Ho, { globalMS: t }, `add_marker`),
-      (0, z.jsx)(Uo, { globalMS: t }, `view_clip`),
+      (0, V.jsx)(Vo, { globalMS: t }, `add_marker`),
+      (0, V.jsx)(Ho, { globalMS: t }, `view_clip`),
     ];
   return (
-    i == U.Highlight &&
+    i == G.Highlight &&
       a &&
-      (Qt(a.entry) || Zt(a.entry) || $t(a.entry)
+      (Xt(a.entry) || Yt(a.entry) || Zt(a.entry)
         ? (o = [
-            (0, z.jsx)(Lo, { markerInfo: a }, `create_marker_clip`),
-            (0, z.jsx)(Ro, { markerInfo: a }, `view_clip`),
+            (0, V.jsx)(Io, { markerInfo: a }, `create_marker_clip`),
+            (0, V.jsx)(Lo, { markerInfo: a }, `view_clip`),
           ])
-        : nn(a.entry)
+        : en(a.entry)
           ? (o = [
-              (0, z.jsx)(Lo, { markerInfo: a }, `create_marker_clip`),
-              (0, z.jsx)(Vo, { entry: a.entry, gameID: r }, `view_screen`),
-              (0, z.jsx)(Ro, { markerInfo: a }, `view_clip`),
+              (0, V.jsx)(Io, { markerInfo: a }, `create_marker_clip`),
+              (0, V.jsx)(Bo, { entry: a.entry, gameID: r }, `view_screen`),
+              (0, V.jsx)(Lo, { markerInfo: a }, `view_clip`),
             ])
-          : N(a.entry) &&
+          : F(a.entry) &&
             (o = [
-              (0, z.jsx)(Bo, { markerInfo: a }, `edit_user`),
-              (0, z.jsx)(Lo, { markerInfo: a }, `create_marker_clip`),
-              (0, z.jsx)(zo, { markerInfo: a }, `delete_user`),
-              (0, z.jsx)(Ro, { markerInfo: a }, `view_clip`),
+              (0, V.jsx)(zo, { markerInfo: a }, `edit_user`),
+              (0, V.jsx)(Io, { markerInfo: a }, `create_marker_clip`),
+              (0, V.jsx)(Ro, { markerInfo: a }, `delete_user`),
+              (0, V.jsx)(Lo, { markerInfo: a }, `view_clip`),
             ])),
-    (0, z.jsx)(`div`, { className: ro, children: o })
+    (0, V.jsx)(`div`, { className: no, children: o })
   );
 }
-function Lo(e) {
-  let { setSelectedMarker: t } = wr(),
+function Io(e) {
+  let { setSelectedMarker: t } = Sr(),
     { markerInfo: n } = e,
-    r = V(),
-    i = j(() => r.ShouldModeShowClipControls()),
-    a = j(() =>
+    r = U(),
+    i = N(() => r.ShouldModeShowClipControls()),
+    a = N(() =>
       r.ConvertGlobaOffsetToRecordingAndRelativeOffset(n.nGlobalMS.valMS),
     ),
-    o = lt(),
-    s = Or();
+    o = Ct(),
+    s = Er();
   return !a?.strRecordingID || !i
     ? null
-    : (0, z.jsx)(E, {
-        toolTipContent: w(
+    : (0, V.jsx)(k, {
+        toolTipContent: C(
           o ? `#RecordingState_Clip_LowDiskSpace` : `#TimelineDialog_ClipVideo`,
         ),
         direction: `top`,
         bTopmost: !0,
-        children: (0, z.jsx)(`div`, {
-          className: A(X, oo),
+        children: (0, V.jsx)(`div`, {
+          className: A(Z, ao),
           onClick: (e) => {
-            let i = Bi,
-              a = Vi;
-            on(n.entry) && ((i = 0), (a = parseInt(n.entry.duration)));
+            let i = zi,
+              a = Bi;
+            rn(n.entry) && ((i = 0), (a = parseInt(n.entry.duration)));
             let [o, c] = r
               .GetLoader()
               .CreateGlobalRangeForTimeline(
@@ -4905,175 +4905,175 @@ function Lo(e) {
                 i,
                 a,
               );
-            (r.SetPlaytimeFromGlobalMS(P(o)),
+            (r.SetPlaytimeFromGlobalMS(I(o)),
               t?.(n.entry.id, n.strTimelineID, o, c),
               s(),
-              D.ReportTrackedAction(`/GameRecording/Tooltip/ClipFromHighlight`),
+              M.ReportTrackedAction(`/GameRecording/Tooltip/ClipFromHighlight`),
               e.stopPropagation());
           },
-          children: (0, z.jsx)(Pt, {}),
+          children: (0, V.jsx)(Ot, {}),
         }),
       });
 }
-function Ro(e) {
+function Lo(e) {
   let { markerInfo: t } = e,
-    n = G(),
-    r = j(() => n.ConvertGlobalMSToClipOrNone(t.nGlobalMS.valMS)),
-    { onNavigateToClip: i } = K();
+    n = q(),
+    r = N(() => n.ConvertGlobalMSToClipOrNone(t.nGlobalMS.valMS)),
+    { onNavigateToClip: i } = J();
   return r
-    ? (0, z.jsx)(E, {
-        toolTipContent: w(`#TimelineDialog_ViewClip`),
+    ? (0, V.jsx)(k, {
+        toolTipContent: C(`#TimelineDialog_ViewClip`),
         direction: `top`,
         bTopmost: !0,
-        children: (0, z.jsx)(`div`, {
-          className: A(X, lo),
+        children: (0, V.jsx)(`div`, {
+          className: A(Z, co),
           onClick: () => {
             r &&
-              (D.ReportTrackedAction(
+              (M.ReportTrackedAction(
                 `/GameRecording/Tooltip/ViewClip/${t.entry.type}`,
               ),
               i(r.clipID));
           },
-          children: (0, z.jsx)(zt, {}),
+          children: (0, V.jsx)(Xe, {}),
         }),
       })
     : null;
 }
-function zo(e) {
+function Ro(e) {
   let { markerInfo: t } = e,
-    n = V(),
-    r = G();
-  return (0, z.jsx)(E, {
-    toolTipContent: w(`#Marker_Action_Delete`),
+    n = U(),
+    r = q();
+  return (0, V.jsx)(k, {
+    toolTipContent: C(`#Marker_Action_Delete`),
     direction: `top`,
     bTopmost: !0,
-    children: (0, z.jsx)(`div`, {
-      className: A(X, co),
+    children: (0, V.jsx)(`div`, {
+      className: A(Z, so),
       onClick: (e) => {
-        N(t.entry) &&
-          (D.ReportTrackedAction(
+        F(t.entry) &&
+          (M.ReportTrackedAction(
             `/GameRecording/Marker/Delete/${t.entry.type}`,
           ),
           n.RemoveUserMarker(t.strTimelineID, t.entry.id),
           r.SetThumbnailComponent(null));
       },
-      children: (0, z.jsx)(ut, {}),
+      children: (0, V.jsx)(dt, {}),
     }),
   });
 }
-function Bo(e) {
+function zo(e) {
   let { markerInfo: t } = e,
-    n = V(),
-    r = Er();
-  return (0, z.jsx)(E, {
-    toolTipContent: w(`#Marker_Action_Edit`),
+    n = U(),
+    r = wr();
+  return (0, V.jsx)(k, {
+    toolTipContent: C(`#Marker_Action_Edit`),
     direction: `top`,
     bTopmost: !0,
-    children: (0, z.jsx)(`div`, {
-      className: A(X, so),
+    children: (0, V.jsx)(`div`, {
+      className: A(Z, oo),
       onClick: (e) => {
-        if (!N(t.entry)) return;
-        D.ReportTrackedAction(`/GameRecording/Marker/Edit/${t.entry.type}`);
-        let i = (0, z.jsx)(gi, {
+        if (!F(t.entry)) return;
+        M.ReportTrackedAction(`/GameRecording/Marker/Edit/${t.entry.type}`);
+        let i = (0, V.jsx)(mi, {
           entry: t.entry,
           playbackCoordinator: n,
           fnClearSelection: r,
           strTimelineID: t.strTimelineID,
         });
-        (we(i, Xe(e)), e.stopPropagation(), e.preventDefault());
+        (Pt(i, lt(e)), e.stopPropagation(), e.preventDefault());
       },
-      children: (0, z.jsx)(qt, {}),
+      children: (0, V.jsx)(Le, {}),
+    }),
+  });
+}
+function Bo(e) {
+  let { entry: t, gameID: n } = e,
+    r = t.handle,
+    { onNavigateToScreenshot: i } = J();
+  return (0, V.jsx)(k, {
+    toolTipContent: C(`#TimelineDialog_ViewScreenshot`),
+    direction: `top`,
+    bTopmost: !0,
+    children: (0, V.jsx)(`div`, {
+      className: A(Z, lo),
+      onClick: () => {
+        r &&
+          (M.ReportTrackedAction(`/GameRecording/Tooltip/Screenshot`), i(n, r));
+      },
+      children: (0, V.jsx)(Ce, {}),
     }),
   });
 }
 function Vo(e) {
-  let { entry: t, gameID: n } = e,
-    r = t.handle,
-    { onNavigateToScreenshot: i } = K();
-  return (0, z.jsx)(E, {
-    toolTipContent: w(`#TimelineDialog_ViewScreenshot`),
-    direction: `top`,
-    bTopmost: !0,
-    children: (0, z.jsx)(`div`, {
-      className: A(X, uo),
-      onClick: () => {
-        r &&
-          (D.ReportTrackedAction(`/GameRecording/Tooltip/Screenshot`), i(n, r));
-      },
-      children: (0, z.jsx)(rt, {}),
-    }),
-  });
-}
-function Ho(e) {
   let { globalMS: t } = e,
-    n = V();
-  return j(() => n.ConvertGlobaOffsetToRecordingAndRelativeOffset(t))
+    n = U();
+  return N(() => n.ConvertGlobaOffsetToRecordingAndRelativeOffset(t))
     ?.strRecordingID
-    ? (0, z.jsx)(E, {
-        toolTipContent: w(`#TimelineDialog_AddMarker`),
+    ? (0, V.jsx)(k, {
+        toolTipContent: C(`#TimelineDialog_AddMarker`),
         direction: `top`,
-        children: (0, z.jsx)(`div`, {
-          className: A(X, io),
+        children: (0, V.jsx)(`div`, {
+          className: A(Z, ro),
           onClick: () => {
             (n.AddUserMarkerAtGlobalMS(
-              P(t),
+              I(t),
               `/GameRecording/AddMarker/Thumbnail`,
               null,
             ),
-              n.SetPlaytimeFromGlobalMS(P(t)));
+              n.SetPlaytimeFromGlobalMS(I(t)));
           },
-          children: (0, z.jsx)(Ge, {}),
+          children: (0, V.jsx)(Te, {}),
         }),
       })
     : null;
 }
-function Uo(e) {
+function Ho(e) {
   let { globalMS: t } = e,
-    n = G(),
-    r = j(() => n.ConvertGlobalMSToClipOrNone(t)),
-    { onNavigateToClip: i } = K();
+    n = q(),
+    r = N(() => n.ConvertGlobalMSToClipOrNone(t)),
+    { onNavigateToClip: i } = J();
   return r
-    ? (0, z.jsx)(E, {
-        toolTipContent: w(`#TimelineDialog_ViewClip`),
+    ? (0, V.jsx)(k, {
+        toolTipContent: C(`#TimelineDialog_ViewClip`),
         direction: `top`,
-        children: (0, z.jsx)(`div`, {
-          className: A(X, ao),
+        children: (0, V.jsx)(`div`, {
+          className: A(Z, io),
           onClick: () => {
             r &&
-              (D.ReportTrackedAction(
+              (M.ReportTrackedAction(
                 `/GameRecording/Tooltip/ViewClip/timeline`,
               ),
               i(r.clipID));
           },
-          children: (0, z.jsx)(zt, {}),
+          children: (0, V.jsx)(Xe, {}),
         }),
       })
     : null;
 }
-var Wo = R.memo(function (e) {
-    let t = Y(),
-      n = Ai(),
-      r = G(),
-      i = V(),
-      a = Ni(),
-      o = (0, R.useCallback)(
+var Uo = B.memo(function (e) {
+    let t = Ti(),
+      r = ki(),
+      i = q(),
+      a = U(),
+      o = Mi(),
+      s = (0, B.useCallback)(
         (e) => {
-          if (!n) return;
+          if (!r) return;
           let t = e.currentTarget.getBoundingClientRect(),
-            a = S(e.clientX - t.x, 0, t.width),
-            o = r.ConvertPXOffsetToGlobalMS(a, !1);
-          o && i.SetPlaytimeFromGlobalMS(P(o), void 0, void 0, !0);
+            o = n(e.clientX - t.x, 0, t.width),
+            s = i.ConvertPXOffsetToGlobalMS(o, !1);
+          s && a.SetPlaytimeFromGlobalMS(I(s), void 0, void 0, !0);
         },
-        [n, i, r],
+        [r, a, i],
       ),
-      s = (0, R.useCallback)(
+      c = (0, B.useCallback)(
         (e) => {
-          if (!n) return;
+          if (!r) return;
           let t = e.currentTarget.getBoundingClientRect(),
-            i = S(e.clientX - t.x, 0, t.width),
-            o = r.ConvertPXOffsetToGlobalMS(i, !1);
-          o &&
-            (a(e, P(o), !1, {
+            a = n(e.clientX - t.x, 0, t.width),
+            s = i.ConvertPXOffsetToGlobalMS(a, !1);
+          s &&
+            (o(e, I(s), !1, {
               bDisableMouseOverlay: !0,
               bForcePopup: !0,
               bAlwaysOnTop: !0,
@@ -5081,32 +5081,32 @@ var Wo = R.memo(function (e) {
             e.preventDefault(),
             e.stopPropagation());
         },
-        [n, r, a],
+        [r, i, o],
       );
     return (
-      Mi(`click`, o),
-      Mi(`contextmenu`, s),
-      (0, z.jsx)(Go, { globalMouseXPX: t.globalMouseXPX.valPX || 0 })
+      ji(`click`, s),
+      ji(`contextmenu`, c),
+      (0, V.jsx)(Wo, { globalMouseXPX: t.globalMouseXPX.valPX || 0 })
     );
   }),
-  Go = R.memo(function (e) {
+  Wo = B.memo(function (e) {
     let { globalMouseXPX: t } = e,
-      n = ki(),
-      r = G(),
-      i = Ai(),
-      a = j(() => {
+      n = Oi(),
+      r = q(),
+      i = ki(),
+      a = N(() => {
         if (r.GetThumbnailComponent()) return r.GetThumbnailPosition();
       }),
-      [o, s] = (0, R.useState)(),
-      [c, l] = (0, R.useState)();
+      [o, s] = (0, B.useState)(),
+      [c, l] = (0, B.useState)();
     return (
-      (0, R.useEffect)(() => {
+      (0, B.useEffect)(() => {
         isNaN(a) ? !c && n && s(t) : s(a);
       }, [c, n, i, t, a]),
-      (0, z.jsx)(`div`, {
-        className: ca,
+      (0, V.jsx)(`div`, {
+        className: sa,
         style: { transform: `translateX( calc(${o}px - 50%))` },
-        children: (0, z.jsx)(Ko, {
+        children: (0, V.jsx)(Go, {
           globalPX: o,
           setInteractingWithThumbnail: l,
           bInteractingWithThumbnail: c,
@@ -5114,24 +5114,24 @@ var Wo = R.memo(function (e) {
       })
     );
   });
-function Ko(e) {
+function Go(e) {
   let {
       globalPX: t,
       setInteractingWithThumbnail: n,
       bInteractingWithThumbnail: r,
     } = e,
-    i = G(),
-    a = V(),
-    o = j(() => a.GetRecordingMode() === `Overlay`),
-    s = j(() => i.ConvertPXOffsetToGlobalMS(t, !1)),
-    c = j(() => i.GetTimelineParentCtnRef()),
-    l = (0, R.useRef)(void 0),
-    u = (0, R.useRef)(void 0),
-    d = (0, R.useRef)(void 0),
-    f = j(() => i.GetThumbnailComponent()),
-    p = Ai(),
-    m = Me({
-      toolTipContent: (0, z.jsx)(Ao, {
+    i = q(),
+    a = U(),
+    o = N(() => a.GetRecordingMode() === `Overlay`),
+    s = N(() => i.ConvertPXOffsetToGlobalMS(t, !1)),
+    c = N(() => i.GetTimelineParentCtnRef()),
+    l = (0, B.useRef)(void 0),
+    u = (0, B.useRef)(void 0),
+    d = (0, B.useRef)(void 0),
+    f = N(() => i.GetThumbnailComponent()),
+    p = ki(),
+    m = Ve({
+      toolTipContent: (0, V.jsx)(ko, {
         globalPX: t,
         ref: l,
         onMouseEnter: () => n(!0),
@@ -5143,7 +5143,7 @@ function Ko(e) {
       nAllowOffscreenPx: 0,
     }),
     { setHovered: h, setTarget: g } = m.stateHandlers,
-    _ = (0, R.useCallback)(() => {
+    _ = (0, B.useCallback)(() => {
       (h(!1),
         n(!1),
         d.current && d.current(),
@@ -5151,7 +5151,7 @@ function Ko(e) {
         i.GetAutoScrollPaused() && i.SetAutoScrollPauseTimeout(),
         i.SetThumbnailComponent(null));
     }, [n, h, i]),
-    v = (0, R.useCallback)(
+    v = (0, B.useCallback)(
       (e, t) => {
         if (!u.current || !l.current) return;
         let n = u.current.getBoundingClientRect(),
@@ -5167,136 +5167,136 @@ function Ko(e) {
       },
       [o, _],
     ),
-    y = (0, R.useCallback)(
+    y = (0, B.useCallback)(
       (e) => {
         let t = i.GetThumbnailComponent();
-        (t && t !== U.Highlight) || v(e.clientX, e.clientY);
+        (t && t !== G.Highlight) || v(e.clientX, e.clientY);
       },
       [v, i],
     ),
-    ee = (0, R.useCallback)(
+    b = (0, B.useCallback)(
       (e) => {
         v(e.clientX, e.clientY);
       },
       [v],
     );
-  (Mi(
+  (ji(
     `mouseenter`,
-    (0, R.useCallback)(() => {
+    (0, B.useCallback)(() => {
       (h(!0), g(u.current));
-      let e = ht(u.current);
+      let e = at(u.current);
       e &&
         !d.current &&
         (e.addEventListener(`mousemove`, y),
-        e.addEventListener(`mouseup`, ee),
+        e.addEventListener(`mouseup`, b),
         (d.current = () => {
           (e.removeEventListener(`mousemove`, y),
-            e.removeEventListener(`mouseup`, ee));
+            e.removeEventListener(`mouseup`, b));
         }));
-    }, [y, ee, h, g]),
+    }, [y, b, h, g]),
   ),
-    (0, R.useEffect)(() => {
+    (0, B.useEffect)(() => {
       let e = (e) => {
         let t = i.GetThumbnailComponent();
-        (t && t === U.Playhead) ||
-          t === U.RangeLeft ||
-          t === U.RangeRight ||
-          (l.current && !Te(l.current, e.relatedTarget) && _());
+        (t && t === G.Playhead) ||
+          t === G.RangeLeft ||
+          t === G.RangeRight ||
+          (l.current && !Ft(l.current, e.relatedTarget) && _());
       };
       return (
         c && c.addEventListener(`mouseleave`, e),
         () => c && c.removeEventListener(`mouseleave`, e)
       );
     }, [_, c, i]),
-    (0, R.useEffect)(() => _, [_]));
-  let b = (p || r) && s && !f;
-  return (0, z.jsxs)(`div`, {
+    (0, B.useEffect)(() => _, [_]));
+  let x = (p || r) && s && !f;
+  return (0, V.jsxs)(`div`, {
     ref: u,
-    className: la,
+    className: ca,
     children: [
-      (0, z.jsx)(Ca, { className: A(ua, b && `_52Luj95k6TU-`) }),
+      (0, V.jsx)(Sa, { className: A(la, x && `_52Luj95k6TU-`) }),
       !!s && m.tooltip,
     ],
   });
 }
-var qo = `hmHZe5aDrq8-`,
-  Jo = `VE-8JY5P2Qo-`,
-  Yo = `bvHF-aIx6oc-`,
-  Xo = `EFP0lnhKJeo-`,
-  Zo = `MkCCKg4MUdU-`,
-  Qo = `_1xOfco9qmxw-`,
-  $o = `fXvcT3pVP7Q-`,
-  es = `_2ytscAh4R6M-`,
-  ts = 500,
-  ns = (0, R.memo)(function () {
-    let [e, t] = (0, R.useState)(`none`),
-      n = xr(),
-      r = yr(),
-      i = br();
+var Ko = `hmHZe5aDrq8-`,
+  qo = `VE-8JY5P2Qo-`,
+  Jo = `bvHF-aIx6oc-`,
+  Yo = `EFP0lnhKJeo-`,
+  Xo = `MkCCKg4MUdU-`,
+  Zo = `_1xOfco9qmxw-`,
+  Qo = `fXvcT3pVP7Q-`,
+  $o = `_2ytscAh4R6M-`,
+  es = 500,
+  ts = (0, B.memo)(function () {
+    let [e, t] = (0, B.useState)(`none`),
+      n = yr(),
+      r = _r(),
+      i = vr();
     return !n || !r || !i
       ? null
-      : (0, z.jsx)(`div`, {
-          className: qo,
-          children: (0, z.jsx)(rs, {
+      : (0, V.jsx)(`div`, {
+          className: Ko,
+          children: (0, V.jsx)(ns, {
             activeControlState: e,
             setActiveControlState: t,
           }),
         });
   }),
-  rs = (0, R.memo)(function (e) {
+  ns = (0, B.memo)(function (e) {
     let { activeControlState: t, setActiveControlState: n } = e,
-      [r, i] = (0, R.useState)(),
-      [a, o] = (0, R.useState)(),
-      s = yr(),
-      c = br(),
-      l = G(),
-      u = j(() => l.ConvertGlobalMSToGlobalPXOffset(s.valMS)),
-      d = j(() => l.ConvertGlobalMSToGlobalPXOffset(c.valMS)),
-      f = (0, R.useCallback)(
+      [r, i] = (0, B.useState)(),
+      [a, o] = (0, B.useState)(),
+      s = _r(),
+      c = vr(),
+      l = q(),
+      u = N(() => l.ConvertGlobalMSToGlobalPXOffset(s.valMS)),
+      d = N(() => l.ConvertGlobalMSToGlobalPXOffset(c.valMS)),
+      f = (0, B.useCallback)(
         (e) => {
           (i(e), l.SetAutoScrollPauseTimeout());
         },
         [l],
       ),
-      p = (0, R.useCallback)(
+      p = (0, B.useCallback)(
         (e) => {
           (o(e), l.SetAutoScrollPauseTimeout());
         },
         [l],
       ),
-      m = (0, R.useCallback)(
+      m = (0, B.useCallback)(
         (e) => {
           t === `none` && e.stopPropagation();
         },
         [t],
       ),
-      h = (0, R.useCallback)(
+      h = (0, B.useCallback)(
         (e) => {
           t === `none` && e.stopPropagation();
         },
         [t],
       );
-    return (0, z.jsx)(`div`, {
-      className: A(Jo, t !== `none` && `r9kdAFASyBY-`),
+    return (0, V.jsx)(`div`, {
+      className: A(qo, t !== `none` && `r9kdAFASyBY-`),
       onMouseOver: m,
       onMouseOut: h,
       onFocus: m,
       onBlur: h,
-      children: (0, z.jsxs)(`div`, {
-        className: Qo,
+      children: (0, V.jsxs)(`div`, {
+        className: Zo,
         children: [
-          (0, z.jsx)(os, {
+          (0, V.jsx)(as, {
             isActive: t === `left`,
             setControlState: n,
             setRangeControlPX: f,
             pxOffset: r,
           }),
-          (0, z.jsx)(fs, {
+          (0, V.jsx)(ds, {
             startOffsetPX: (t === `left` && r) || u,
             endOffsetPX: (t === `right` && a) || d,
-            className: Xo,
+            className: Yo,
           }),
-          (0, z.jsx)(cs, {
+          (0, V.jsx)(ss, {
             isActive: t === `right`,
             setControlState: n,
             setRangeControlPX: p,
@@ -5306,241 +5306,241 @@ var qo = `hmHZe5aDrq8-`,
       }),
     });
   });
-function is(e, t, n) {
-  let r = t.GetVisualWindowStartPX() - t.GetTimelineMarginWidth(),
-    i = r + t.GetVisualWidth(),
-    a = Math.max(0, r + 3),
-    o = Math.min(t.GetScrollableWidthPX(), i - 3);
-  n(S(e, a, o));
+function rs(e, t, r) {
+  let i = t.GetVisualWindowStartPX() - t.GetTimelineMarginWidth(),
+    a = i + t.GetVisualWidth(),
+    o = Math.max(0, i + 3),
+    s = Math.min(t.GetScrollableWidthPX(), a - 3);
+  r(n(e, o, s));
 }
-function as(e, t, n, r, i, a) {
-  let o = (0, R.useRef)(void 0),
-    s = (0, R.useRef)(!1),
-    c = (0, R.useRef)(void 0),
-    l = (0, R.useRef)(void 0),
-    u = j(() => t.GetScrollableWidthPX()),
-    d = j(() => t.GetScrollWindowWidth());
-  (0, R.useEffect)(
+function is(e, t, r, i, a, o) {
+  let s = (0, B.useRef)(void 0),
+    c = (0, B.useRef)(!1),
+    l = (0, B.useRef)(void 0),
+    u = (0, B.useRef)(void 0),
+    d = N(() => t.GetScrollableWidthPX()),
+    f = N(() => t.GetScrollWindowWidth());
+  (0, B.useEffect)(
     () => () => {
-      c.current &&
-        (cancelAnimationFrame(c.current),
-        (c.current = null),
-        (l.current = null));
+      l.current &&
+        (cancelAnimationFrame(l.current),
+        (l.current = null),
+        (u.current = null));
     },
     [],
   );
-  let f = R.useCallback(
-    (e, t, n, r, i) => {
-      if (i(t))
-        (a(S(t.GetVisualWindowStartPX() + n, 0, t.GetScrollableWidthPX())),
-          cancelAnimationFrame(c.current),
-          (c.current = null),
-          (l.current = null));
+  let p = B.useCallback(
+    (e, t, r, i, a) => {
+      if (a(t))
+        (o(n(t.GetVisualWindowStartPX() + r, 0, t.GetScrollableWidthPX())),
+          cancelAnimationFrame(l.current),
+          (l.current = null),
+          (u.current = null));
       else {
         if (
-          ((c.current &&= requestAnimationFrame((e) => f(e, t, n, r, i))),
-          l.current)
+          ((l.current &&= requestAnimationFrame((e) => p(e, t, r, i, a))),
+          u.current)
         ) {
-          let n = ((e - l.current) / ts) * r;
-          (t.ScrollBy(n), a((e) => S(e + n, 0, t.GetScrollableWidthPX())));
+          let r = ((e - u.current) / es) * i;
+          (t.ScrollBy(r), o((e) => n(e + r, 0, t.GetScrollableWidthPX())));
         }
-        l.current = e;
+        u.current = e;
       }
     },
-    [a],
+    [o],
   );
-  (0, R.useEffect)(() => {
-    c.current &&
-      (cancelAnimationFrame(c.current), (c.current = null), (l.current = null));
-    let p = d * (1 - Sc),
-      m = d * Sc,
-      h = t.ConvertGlobalMSToGlobalPXOffset(n.valMS),
-      g = t.ConvertGlobalMSToScrollWindowPXOffset(n.valMS);
-    if (r.valPX > h) (a(h), i(`right`), t.SetThumbnailComponent(U.RangeRight));
+  (0, B.useEffect)(() => {
+    l.current &&
+      (cancelAnimationFrame(l.current), (l.current = null), (u.current = null));
+    let m = f * (1 - Sc),
+      h = f * Sc,
+      g = t.ConvertGlobalMSToGlobalPXOffset(r.valMS),
+      _ = t.ConvertGlobalMSToScrollWindowPXOffset(r.valMS);
+    if (i.valPX > g) (o(g), a(`right`), t.SetThumbnailComponent(G.RangeRight));
     else {
-      if (e.valPX < m && !t.BReachedMinScroll()) {
-        if (e.valPX > o.current) s.current = !0;
-        else if (e.valPX < o.current || !s.current) {
-          let n = Math.min(m, g),
-            r = e.valPX - n,
-            i = S(Math.abs(r / n), 0, 1) * r;
-          ((c.current = requestAnimationFrame((n) =>
-            f(n, t, e.valPX, i, t.BReachedMinScroll),
+      if (e.valPX < h && !t.BReachedMinScroll()) {
+        if (e.valPX > s.current) c.current = !0;
+        else if (e.valPX < s.current || !c.current) {
+          let r = Math.min(h, _),
+            i = e.valPX - r,
+            a = n(Math.abs(i / r), 0, 1) * i;
+          ((l.current = requestAnimationFrame((n) =>
+            p(n, t, e.valPX, a, t.BReachedMinScroll),
           )),
-            (s.current = !1));
+            (c.current = !1));
         }
-        is(r.valPX, t, a);
-      } else if (e.valPX > p && g > p && !t.BReachedMaxScroll()) {
-        if (e.valPX < o.current) s.current = !0;
-        else if (e.valPX > o.current || !s.current) {
-          let r = (e) => {
-              let t = e.ConvertGlobalMSToScrollWindowPXOffset(n.valMS);
-              return e.BReachedMaxScroll() || t <= p;
+        rs(i.valPX, t, o);
+      } else if (e.valPX > m && _ > m && !t.BReachedMaxScroll()) {
+        if (e.valPX < s.current) c.current = !0;
+        else if (e.valPX > s.current || !c.current) {
+          let i = (e) => {
+              let t = e.ConvertGlobalMSToScrollWindowPXOffset(r.valMS);
+              return e.BReachedMaxScroll() || t <= m;
             },
-            i = e.valPX - p,
-            a = S(Math.abs(i / (d - p)), 0, 1) * i;
-          ((c.current = requestAnimationFrame((n) => f(n, t, e.valPX, a, r))),
-            (s.current = !1));
+            a = e.valPX - m,
+            o = n(Math.abs(a / (f - m)), 0, 1) * a;
+          ((l.current = requestAnimationFrame((n) => p(n, t, e.valPX, o, i))),
+            (c.current = !1));
         }
-        is(r.valPX, t, a);
-      } else a(S(r.valPX, 0, u));
-      o.current = e.valPX;
+        rs(i.valPX, t, o);
+      } else o(n(i.valPX, 0, d));
+      s.current = e.valPX;
     }
-  }, [r.valPX, n.valMS, e.valPX, i, t, a, u, f, d]);
+  }, [i.valPX, r.valMS, e.valPX, a, t, o, d, p, f]);
 }
-var os = (0, R.memo)(function (e) {
+var as = (0, B.memo)(function (e) {
   let {
       isActive: t,
       setControlState: n,
       setRangeControlPX: r,
       pxOffset: i,
     } = e,
-    a = yr();
+    a = _r();
   return t
-    ? (0, z.jsx)(ss, { setControlState: n, setRangeControlPX: r, pxOffset: i })
-    : (0, z.jsx)(ds, {
+    ? (0, V.jsx)(os, { setControlState: n, setRangeControlPX: r, pxOffset: i })
+    : (0, V.jsx)(us, {
         offsetMS: a.valMS,
         direction: `left`,
         setControlState: n,
         setRangeControlPX: r,
       });
 });
-function ss(e) {
+function os(e) {
   let { setControlState: t, setRangeControlPX: n, pxOffset: r } = e,
-    i = Sr(),
-    a = br(),
-    o = G(),
-    s = Di();
+    i = br(),
+    a = vr(),
+    o = q(),
+    s = Ei();
   return (
-    as(Oi(), o, a, s, t, n),
-    (0, R.useEffect)(() => {
+    is(Di(), o, a, s, t, n),
+    (0, B.useEffect)(() => {
       isNaN(r) ||
-        (o.SetThumbnailPosition(r), i(5, P(o.ConvertPXOffsetToGlobalMS(r))));
+        (o.SetThumbnailPosition(r), i(5, I(o.ConvertPXOffsetToGlobalMS(r))));
     }, [r, i, o]),
-    (0, z.jsx)(ps, { offsetPX: r, direction: `left` })
+    (0, V.jsx)(fs, { offsetPX: r, direction: `left` })
   );
 }
-var cs = (0, R.memo)(function (e) {
+var ss = (0, B.memo)(function (e) {
   let {
       isActive: t,
       setControlState: n,
       setRangeControlPX: r,
       pxOffset: i,
     } = e,
-    a = br();
+    a = vr();
   return t
-    ? (0, z.jsx)(ls, { setControlState: n, setRangeControlPX: r, pxOffset: i })
-    : (0, z.jsx)(ds, {
+    ? (0, V.jsx)(cs, { setControlState: n, setRangeControlPX: r, pxOffset: i })
+    : (0, V.jsx)(us, {
         offsetMS: a.valMS,
         direction: `right`,
         setControlState: n,
         setRangeControlPX: r,
       });
 });
-function ls(e) {
+function cs(e) {
   let { setControlState: t, setRangeControlPX: n, pxOffset: r } = e,
-    i = Cr(),
-    a = yr(),
-    o = G(),
-    s = Di();
+    i = xr(),
+    a = _r(),
+    o = q(),
+    s = Ei();
   return (
-    us(Oi(), o, a, s, t, n),
-    (0, R.useEffect)(() => {
+    ls(Di(), o, a, s, t, n),
+    (0, B.useEffect)(() => {
       isNaN(r) ||
-        (o.SetThumbnailPosition(r), i(5, P(o.ConvertPXOffsetToGlobalMS(r))));
+        (o.SetThumbnailPosition(r), i(5, I(o.ConvertPXOffsetToGlobalMS(r))));
     }, [r, i, o]),
-    (0, z.jsx)(ps, { offsetPX: r, direction: `right` })
+    (0, V.jsx)(fs, { offsetPX: r, direction: `right` })
   );
 }
-function us(e, t, n, r, i, a) {
-  let o = (0, R.useRef)(void 0),
-    s = (0, R.useRef)(!1),
-    c = (0, R.useRef)(void 0),
-    l = (0, R.useRef)(void 0),
-    u = j(() => t.GetScrollableWidthPX()),
-    d = j(() => t.GetScrollWindowWidth());
-  (0, R.useEffect)(
+function ls(e, t, r, i, a, o) {
+  let s = (0, B.useRef)(void 0),
+    c = (0, B.useRef)(!1),
+    l = (0, B.useRef)(void 0),
+    u = (0, B.useRef)(void 0),
+    d = N(() => t.GetScrollableWidthPX()),
+    f = N(() => t.GetScrollWindowWidth());
+  (0, B.useEffect)(
     () => () => {
-      c.current &&
-        (cancelAnimationFrame(c.current),
-        (c.current = null),
-        (l.current = null));
+      l.current &&
+        (cancelAnimationFrame(l.current),
+        (l.current = null),
+        (u.current = null));
     },
     [],
   );
-  let f = R.useCallback(
-    (e, t, n, r, i) => {
-      if (i(t))
-        (a(S(t.GetVisualWindowStartPX() + n, 0, t.GetScrollableWidthPX())),
-          cancelAnimationFrame(c.current),
-          (c.current = null),
-          (l.current = null));
+  let p = B.useCallback(
+    (e, t, r, i, a) => {
+      if (a(t))
+        (o(n(t.GetVisualWindowStartPX() + r, 0, t.GetScrollableWidthPX())),
+          cancelAnimationFrame(l.current),
+          (l.current = null),
+          (u.current = null));
       else {
         if (
-          ((c.current &&= requestAnimationFrame((e) => f(e, t, n, r, i))),
-          l.current)
+          ((l.current &&= requestAnimationFrame((e) => p(e, t, r, i, a))),
+          u.current)
         ) {
-          let n = ((e - l.current) / ts) * r;
-          (t.ScrollBy(n), a((e) => S(e + n, 0, t.GetScrollableWidthPX())));
+          let r = ((e - u.current) / es) * i;
+          (t.ScrollBy(r), o((e) => n(e + r, 0, t.GetScrollableWidthPX())));
         }
-        l.current = e;
+        u.current = e;
       }
     },
-    [a],
+    [o],
   );
-  (0, R.useEffect)(() => {
-    c.current &&
-      (cancelAnimationFrame(c.current), (c.current = null), (l.current = null));
-    let p = d * (1 - Sc),
-      m = d * Sc,
-      h = t.ConvertGlobalMSToGlobalPXOffset(n.valMS),
-      g = t.ConvertGlobalMSToScrollWindowPXOffset(n.valMS);
-    if (r.valPX < h) (a(h), i(`left`), t.SetThumbnailComponent(U.RangeLeft));
+  (0, B.useEffect)(() => {
+    l.current &&
+      (cancelAnimationFrame(l.current), (l.current = null), (u.current = null));
+    let m = f * (1 - Sc),
+      h = f * Sc,
+      g = t.ConvertGlobalMSToGlobalPXOffset(r.valMS),
+      _ = t.ConvertGlobalMSToScrollWindowPXOffset(r.valMS);
+    if (i.valPX < g) (o(g), a(`left`), t.SetThumbnailComponent(G.RangeLeft));
     else {
-      if (e.valPX > p && !t.BReachedMaxScroll()) {
-        if (e.valPX < o.current) s.current = !0;
-        else if (e.valPX > o.current || !s.current) {
-          let n = Math.max(p, g),
-            r = e.valPX - n,
-            i = S(Math.abs(r / (d - n)), 0, 1) * r;
-          ((c.current = requestAnimationFrame((n) =>
-            f(n, t, e.valPX, i, t.BReachedMaxScroll),
+      if (e.valPX > m && !t.BReachedMaxScroll()) {
+        if (e.valPX < s.current) c.current = !0;
+        else if (e.valPX > s.current || !c.current) {
+          let r = Math.max(m, _),
+            i = e.valPX - r,
+            a = n(Math.abs(i / (f - r)), 0, 1) * i;
+          ((l.current = requestAnimationFrame((n) =>
+            p(n, t, e.valPX, a, t.BReachedMaxScroll),
           )),
-            (s.current = !1));
+            (c.current = !1));
         }
-        is(r.valPX, t, a);
+        rs(i.valPX, t, o);
       } else if (
-        e.valPX < m &&
-        g < m &&
-        e.valPX <= o.current &&
+        e.valPX < h &&
+        _ < h &&
+        e.valPX <= s.current &&
         !t.BReachedMinScroll()
       ) {
-        if (e.valPX > o.current) s.current = !0;
-        else if (e.valPX < o.current || !s.current) {
-          let r = e.valPX - m,
-            i = S(Math.abs(r / m), 0, 1) * r,
-            a = (e) =>
-              e.ConvertGlobalMSToScrollWindowPXOffset(n.valMS) > m ||
+        if (e.valPX > s.current) c.current = !0;
+        else if (e.valPX < s.current || !c.current) {
+          let i = e.valPX - h,
+            a = n(Math.abs(i / h), 0, 1) * i,
+            o = (e) =>
+              e.ConvertGlobalMSToScrollWindowPXOffset(r.valMS) > h ||
               e.BReachedMinScroll();
-          ((c.current = requestAnimationFrame((n) => f(n, t, e.valPX, i, a))),
-            (s.current = !1));
+          ((l.current = requestAnimationFrame((n) => p(n, t, e.valPX, a, o))),
+            (c.current = !1));
         }
-        is(r.valPX, t, a);
-      } else a(S(r.valPX, 0, u));
-      o.current = e.valPX;
+        rs(i.valPX, t, o);
+      } else o(n(i.valPX, 0, d));
+      s.current = e.valPX;
     }
-  }, [n.valMS, e.valPX, i, t, a, u, d, r.valPX, f]);
+  }, [r.valMS, e.valPX, a, t, o, d, f, i.valPX, p]);
 }
-function ds(e) {
+function us(e) {
   let {
       offsetMS: t,
       direction: n,
       setControlState: r,
       setRangeControlPX: i,
     } = e,
-    a = G(),
-    o = j(() => a.ConvertGlobalMSToGlobalPXOffset(t));
-  (0, R.useEffect)(
+    a = q(),
+    o = N(() => a.ConvertGlobalMSToGlobalPXOffset(t));
+  (0, B.useEffect)(
     () => (
       i(void 0),
       () => {
@@ -5549,15 +5549,15 @@ function ds(e) {
     ),
     [o, i],
   );
-  let s = (0, R.useCallback)(
+  let s = (0, B.useCallback)(
       (e) => {
-        let t = Xe(e),
+        let t = lt(e),
           i,
           o,
           s = () => {
             (r(n),
               a.SetThumbnailComponent(
-                n === `left` ? U.RangeLeft : U.RangeRight,
+                n === `left` ? G.RangeLeft : G.RangeRight,
               ),
               i());
           };
@@ -5572,67 +5572,67 @@ function ds(e) {
       [n, r, a],
     ),
     c = (e) => {
-      a.SetThumbnailComponent(n === `left` ? U.RangeLeft : U.RangeRight);
+      a.SetThumbnailComponent(n === `left` ? G.RangeLeft : G.RangeRight);
     },
     l = (e) => {
       a.SetThumbnailComponent(null);
     };
-  return (0, z.jsx)(`div`, {
-    className: Yo,
+  return (0, V.jsx)(`div`, {
+    className: Jo,
     onMouseDown: s,
     onMouseOver: c,
     onFocus: c,
     onMouseOut: l,
     onBlur: l,
-    children: (0, z.jsx)(ps, { offsetPX: o, direction: n }),
+    children: (0, V.jsx)(fs, { offsetPX: o, direction: n }),
   });
 }
-var fs = (0, R.memo)(function (e) {
+var ds = (0, B.memo)(function (e) {
     let { startOffsetPX: t, endOffsetPX: n, className: r } = e;
     if (isNaN(t) || isNaN(n)) return null;
     let i = { width: n - t || 0, transform: `translateX(${t}px)` };
-    return (0, z.jsx)(`div`, { className: A(es, r), style: i });
+    return (0, V.jsx)(`div`, { className: A($o, r), style: i });
   }),
-  ps = (0, R.memo)(function (e) {
+  fs = (0, B.memo)(function (e) {
     let { direction: t, offsetPX: n } = e,
       r = { transform: `translateX( calc( ${n}px - 50%) )` },
-      i = G(),
-      a = j(() => i.GetThumbnailComponent() === U.Playhead);
-    return (0, z.jsx)(`div`, {
+      i = q(),
+      a = N(() => i.GetThumbnailComponent() === G.Playhead);
+    return (0, V.jsx)(`div`, {
       style: r,
-      className: A($o),
-      children: (0, z.jsx)(`div`, {
-        className: A(Zo, t === `left` && void 0, a && `o23F9bJf68E-`),
-        children: (0, z.jsx)(ms, { innerFill: `#171d25`, direction: t }),
+      className: A(Qo),
+      children: (0, V.jsx)(`div`, {
+        className: A(Xo, t === `left` && void 0, a && `o23F9bJf68E-`),
+        children: (0, V.jsx)(ps, { innerFill: `#171d25`, direction: t }),
       }),
     });
   });
-function ms(e) {
-  return (0, z.jsxs)(`svg`, {
+function ps(e) {
+  return (0, V.jsxs)(`svg`, {
     xmlns: `http://www.w3.org/2000/svg`,
     viewBox: `0 0 3 36`,
     fill: `none`,
     style: { transform: `rotate(${e.direction === `right` ? 180 : 0}deg)` },
     children: [
-      (0, z.jsx)(`rect`, {
+      (0, V.jsx)(`rect`, {
         fill: `currentColor`,
         width: `3`,
         height: `6.00006`,
         transform: `matrix(-1 0 0 1 3 0)`,
       }),
-      (0, z.jsx)(`rect`, {
+      (0, V.jsx)(`rect`, {
         fill: `currentColor`,
         width: `3`,
         height: `6.00006`,
         transform: `matrix(-1 0 0 1 3 10)`,
       }),
-      (0, z.jsx)(`rect`, {
+      (0, V.jsx)(`rect`, {
         fill: `currentColor`,
         width: `3`,
         height: `6.00006`,
         transform: `matrix(-1 0 0 1 3 20)`,
       }),
-      (0, z.jsx)(`rect`, {
+      (0, V.jsx)(`rect`, {
         fill: `currentColor`,
         width: `3`,
         height: `6.00006`,
@@ -5641,28 +5641,28 @@ function ms(e) {
     ],
   });
 }
-var hs = `peJfRpya9Fs-`,
-  gs = 100,
-  _s = R.memo(function (e) {
-    let t = G(),
-      n = j(() => t.GetVisibleWindowRelativeTimelines()),
-      r = V().GetRecordingMode(),
+var ms = `peJfRpya9Fs-`,
+  hs = 100,
+  gs = B.memo(function (e) {
+    let t = q(),
+      n = N(() => t.GetVisibleWindowRelativeTimelines()),
+      r = U().GetRecordingMode(),
       i = [],
       a = ``;
     for (let e of n) {
       let n = t.GetTimeRecorded(e.timelineID),
-        r = le(n);
+        r = f(n);
       r != a && (i.push({ timeline: e, strLabel: r }), (a = r));
     }
     for (let e = i.length - 2; e >= 0; e--) {
       let t = i[e];
-      i[e + 1].timeline.nVisibleStartPX - t.timeline.nVisibleStartPX >= gs ||
+      i[e + 1].timeline.nVisibleStartPX - t.timeline.nVisibleStartPX >= hs ||
         i.splice(e, 1);
     }
-    return (0, z.jsx)(z.Fragment, {
+    return (0, V.jsx)(V.Fragment, {
       children: i.map((e) =>
-        (0, z.jsx)(
-          vs,
+        (0, V.jsx)(
+          _s,
           {
             startPX: e.timeline.nVisibleStartPX,
             label: e.strLabel,
@@ -5673,24 +5673,24 @@ var hs = `peJfRpya9Fs-`,
       ),
     });
   });
-function vs(e) {
+function _s(e) {
   let { label: t, startPX: n, recordingMode: r } = e,
-    i = r == kn.Overlay;
-  return (0, z.jsx)(`div`, {
-    className: A(hs, i && `r-oc0eIT1Lw-`),
+    i = r == Dn.Overlay;
+  return (0, V.jsx)(`div`, {
+    className: A(ms, i && `r-oc0eIT1Lw-`),
     style: { transform: `translateX(${n}px)` },
     children: t,
   });
 }
-var ys = `rpb9NP30tgc-`,
-  bs = `JCH5UEpUzxo-`,
-  xs = (0, R.memo)(function (e) {
-    let t = G(),
-      n = j(() => t.GetVisibleRecordings());
-    return (0, z.jsx)(z.Fragment, {
+var vs = `rpb9NP30tgc-`,
+  ys = `JCH5UEpUzxo-`,
+  bs = (0, B.memo)(function (e) {
+    let t = q(),
+      n = N(() => t.GetVisibleRecordings());
+    return (0, V.jsx)(V.Fragment, {
       children: n.map((e) =>
-        (0, z.jsx)(
-          Ss,
+        (0, V.jsx)(
+          xs,
           {
             startPX: e.nStartPX,
             endPX: e.nEndPX,
@@ -5702,123 +5702,123 @@ var ys = `rpb9NP30tgc-`,
       ),
     });
   });
-function Ss(e) {
+function xs(e) {
   let { isActive: t, endPX: n, startPX: r, recordingType: i } = e,
     a = { width: n - r || 0, transform: `translateX(${r}px)` },
-    o = Tr(),
+    o = Cr(),
     s = i === 4,
     c = i === 2;
-  return (0, z.jsxs)(z.Fragment, {
+  return (0, V.jsxs)(V.Fragment, {
     children: [
-      (0, z.jsx)(`div`, {
+      (0, V.jsx)(`div`, {
         className: A(
-          ys,
+          vs,
           s && `xg0PXeGNr6o-`,
           c && `DlYcvPsKhnQ-`,
           o && `pbiBKOrHy28-`,
         ),
         style: a,
       }),
-      t && (0, z.jsx)(Cs, { endPX: n }),
+      t && (0, V.jsx)(Ss, { endPX: n }),
     ],
   });
 }
-function Cs(e) {
+function Ss(e) {
   let { endPX: t } = e,
-    n = V(),
-    r = G(),
-    i = j(() => n.GetRecordingMode() === `Overlay`),
-    a = On(n.GetGameID()),
-    o = j(() => n.GetIsLiveEdge() && !n.GetHidePlayer()),
-    s = j(() => {
+    n = U(),
+    r = q(),
+    i = N(() => n.GetRecordingMode() === `Overlay`),
+    a = En(n.GetGameID()),
+    o = N(() => n.GetIsLiveEdge() && !n.GetHidePlayer()),
+    s = N(() => {
       let e = n.GetLiveEdgeBufferWindowStartMS();
       return r.ConvertGlobalMSToGlobalPXOffset(e.valMS);
     });
-  if (!i || a !== Dn.BackgroundRecording) return null;
+  if (!i || a !== Tn.BackgroundRecording) return null;
   let c = { width: t - s || 0, transform: `translateX(${s}px)` };
-  return (0, z.jsx)(`div`, { className: A(bs, o && `ObPDU8jrJGI-`), style: c });
+  return (0, V.jsx)(`div`, { className: A(ys, o && `ObPDU8jrJGI-`), style: c });
 }
-var ws = `etyWD-mczjA-`,
-  Ts = (0, R.memo)(function (e) {
-    let t = G(),
-      n = j(() => t.GetVisibleClips());
-    return (0, z.jsx)(z.Fragment, {
+var Cs = `etyWD-mczjA-`,
+  ws = (0, B.memo)(function (e) {
+    let t = q(),
+      n = N(() => t.GetVisibleClips());
+    return (0, V.jsx)(V.Fragment, {
       children: n.map((e) =>
-        (0, z.jsx)(
-          Es,
+        (0, V.jsx)(
+          Ts,
           { startPX: e.pxClipStart, endPX: e.pxClipEnd },
           e.clipID,
         ),
       ),
     });
   }),
-  Es = (0, R.memo)(function (e) {
+  Ts = (0, B.memo)(function (e) {
     let { endPX: t, startPX: n } = e,
       r = { width: t - n || 0, transform: `translateX(${n}px)` };
-    return (0, z.jsx)(`div`, { className: ws, style: r });
+    return (0, V.jsx)(`div`, { className: Cs, style: r });
   }),
-  Ds = `r7Pr1Bv8r30-`,
-  Os = `V3xSKJyklXQ-`,
-  ks = `nT24tktVM-s-`,
-  As = `a9purv61CPI-`,
-  js = `O-J-KNmIhN8-`,
-  Ms = `lMpHX8arl8s-`,
-  Ns = `hMUPhnvIP90-`,
-  Ps = `M5wPU20T76E-`,
-  Fs = `H3EDFnaZgvI-`,
-  Is = `iAKyxjjcF38-`,
-  Ls = `pEzP-JpCCcQ-`,
-  Rs = `hBDI48p9XRY-`,
-  zs = `PZt-x5Tu8rg-`,
-  Bs = `_57e4oWLUba0-`,
-  Vs = `diJRy3nTnTM-`;
-function Hs() {
-  let e = On(V().GetGameID());
-  return e === Dn.NotRecording || e === Dn.NotRunning
+  Es = `r7Pr1Bv8r30-`,
+  Ds = `V3xSKJyklXQ-`,
+  Os = `nT24tktVM-s-`,
+  ks = `a9purv61CPI-`,
+  As = `O-J-KNmIhN8-`,
+  js = `lMpHX8arl8s-`,
+  Ms = `hMUPhnvIP90-`,
+  Ns = `M5wPU20T76E-`,
+  Ps = `H3EDFnaZgvI-`,
+  Fs = `iAKyxjjcF38-`,
+  Is = `pEzP-JpCCcQ-`,
+  Ls = `hBDI48p9XRY-`,
+  Rs = `PZt-x5Tu8rg-`,
+  zs = `_57e4oWLUba0-`,
+  Bs = `diJRy3nTnTM-`;
+function Vs() {
+  let e = En(U().GetGameID());
+  return e === Tn.NotRecording || e === Tn.NotRunning
     ? null
-    : (0, z.jsx)(Us, {});
+    : (0, V.jsx)(Hs, {});
 }
-function Us(e) {
-  let t = V(),
-    n = j(() => t.GetIsLiveEdge() && !t.GetHidePlayer()),
-    r = R.useCallback(() => {
+function Hs(e) {
+  let t = U(),
+    n = N(() => t.GetIsLiveEdge() && !t.GetHidePlayer()),
+    r = B.useCallback(() => {
       (t.SetHidePlayer(!1), t.GetGameRecordingVideo().Play());
       let e = t.GetLiveEdgeMS();
       (t.SetPlaytimeFromGlobalMS(e), t.FocusGlobalMS(e));
     }, [t]);
-  return (0, z.jsx)(E, {
-    className: zs,
-    toolTipContent: w(n ? `#Playback_AtLatest` : `#Playback_JumpToLatest`),
+  return (0, V.jsx)(k, {
+    className: Rs,
+    toolTipContent: C(n ? `#Playback_AtLatest` : `#Playback_JumpToLatest`),
     direction: `bottom`,
-    children: (0, z.jsx)(pt, {
+    children: (0, V.jsx)(Fe, {
       onClick: r,
-      className: A(Bs, n && `FuL7350j26I-`),
-      children: (0, z.jsx)(Ue, { className: A(Vs) }),
+      className: A(zs, n && `FuL7350j26I-`),
+      children: (0, V.jsx)(ye, { className: A(Bs) }),
     }),
   });
 }
-var Ws = (0, R.forwardRef)(function (e, t) {
-    let n = G();
-    return j(() => !n.BEmpty())
-      ? (0, z.jsx)(Ks, { ...e, timelineView: n, ref: t })
-      : (0, z.jsx)(Gs, { ref: t });
+var Us = (0, B.forwardRef)(function (e, t) {
+    let n = q();
+    return N(() => !n.BEmpty())
+      ? (0, V.jsx)(Gs, { ...e, timelineView: n, ref: t })
+      : (0, V.jsx)(Ws, { ref: t });
   }),
-  Gs = (0, R.forwardRef)(function (e, t) {
-    return (0, z.jsx)(`div`, { ref: t, className: A(Os, e.className) });
+  Ws = (0, B.forwardRef)(function (e, t) {
+    return (0, V.jsx)(`div`, { ref: t, className: A(Ds, e.className) });
   }),
-  Ks = (0, R.forwardRef)(function (e, t) {
-    let n = V(),
+  Gs = (0, B.forwardRef)(function (e, t) {
+    let n = U(),
       { children: r, className: i, timelineView: a, disableZoom: o } = e,
-      [s, c] = (0, R.useState)(),
-      l = R.useCallback(
+      [s, c] = (0, B.useState)(),
+      l = B.useCallback(
         (e) => {
           let t = e.target.getBoundingClientRect();
           (a.SetScrollWindowOffset(t.x), a.SetScrollWindowWidth(t.width), c(t));
         },
         [a],
       ),
-      u = te(l),
-      d = R.useCallback(
+      u = ne(l),
+      d = B.useCallback(
         (e) => {
           if (e.ctrlKey && !o) {
             let t = s ? (e.clientX - s.x) / s.width : 0.5;
@@ -5830,68 +5830,68 @@ var Ws = (0, R.forwardRef)(function (e, t) {
         [o, s, a],
       );
     return (
-      nc(n, a),
-      (0, z.jsxs)(`div`, {
+      tc(n, a),
+      (0, V.jsxs)(`div`, {
         ref: t,
         onWheel: d,
         onMouseOver: () => a.SetAutoScrollPaused(!0),
         onFocus: () => {},
         onMouseLeave: () => a.SetAutoScrollPauseTimeout(),
         children: [
-          (0, z.jsxs)(`div`, {
-            className: ks,
+          (0, V.jsxs)(`div`, {
+            className: Os,
             children: [
-              (0, z.jsxs)(`div`, {
+              (0, V.jsxs)(`div`, {
                 ref: u,
-                className: A(Ds, i),
-                children: [r, (0, z.jsx)(qs, { timelineView: a })],
+                className: A(Es, i),
+                children: [r, (0, V.jsx)(Ks, { timelineView: a })],
               }),
-              n.GetRecordingMode() === kn.Overlay && (0, z.jsx)(Hs, {}),
+              n.GetRecordingMode() === Dn.Overlay && (0, V.jsx)(Vs, {}),
             ],
           }),
-          (0, z.jsx)(`div`, {
-            className: Ns,
-            children: !n.GetGamepadMode() && (0, z.jsx)(Js, {}),
+          (0, V.jsx)(`div`, {
+            className: Ms,
+            children: !n.GetGamepadMode() && (0, V.jsx)(qs, {}),
           }),
         ],
       })
     );
   });
-function qs(e) {
+function Ks(e) {
   let { timelineView: t } = e,
-    n = j(() => t.GetVisualWindowStartPX()),
-    r = j(() => t.BReachedMaxScroll());
-  return (0, z.jsxs)(`div`, {
-    className: As,
+    n = N(() => t.GetVisualWindowStartPX()),
+    r = N(() => t.BReachedMaxScroll());
+  return (0, V.jsxs)(`div`, {
+    className: ks,
     children: [
-      (0, z.jsx)(`div`, { className: A(js, n === 0 && `geyoRt0NNcM-`) }),
-      (0, z.jsx)(`div`, { className: A(Ms, r && `geyoRt0NNcM-`) }),
+      (0, V.jsx)(`div`, { className: A(As, n === 0 && `geyoRt0NNcM-`) }),
+      (0, V.jsx)(`div`, { className: A(js, r && `geyoRt0NNcM-`) }),
     ],
   });
 }
-function Js() {
-  let [e, t] = (0, R.useState)({ scrollBarWidth: 0, scrollBarXOffset: 0 }),
-    n = R.useCallback((e) => {
+function qs() {
+  let [e, t] = (0, B.useState)({ scrollBarWidth: 0, scrollBarXOffset: 0 }),
+    n = B.useCallback((e) => {
       let n = e.target.getBoundingClientRect();
       t({ scrollBarWidth: n.width, scrollBarXOffset: n.x });
     }, []),
-    r = G(),
-    i = j(() => r.GetScrollableWidthPX() + 2 * r.GetTimelineMarginWidth()),
-    a = j(() => r.GetVisualWidth()),
-    o = (0, R.useMemo)(
+    r = q(),
+    i = N(() => r.GetScrollableWidthPX() + 2 * r.GetTimelineMarginWidth()),
+    a = N(() => r.GetVisualWidth()),
+    o = (0, B.useMemo)(
       () => (a * e.scrollBarWidth) / i || 0,
       [a, e.scrollBarWidth, i],
     ),
-    s = te(n);
-  return (0, z.jsxs)(`div`, {
+    s = ne(n);
+  return (0, V.jsxs)(`div`, {
     className: A(
-      Ps,
+      Ns,
       Math.round(o) === Math.round(e.scrollBarWidth) && `cyfpsKb1Pow-`,
     ),
     ref: s,
     children: [
-      (0, z.jsx)(Ys, { timelineView: r, scrollSize: e }),
-      (0, z.jsx)(ec, {
+      (0, V.jsx)(Js, { timelineView: r, scrollSize: e }),
+      (0, V.jsx)($s, {
         scrollSize: e,
         timelineView: r,
         timelineWidth: i,
@@ -5900,42 +5900,42 @@ function Js() {
     ],
   });
 }
-function Ys(e) {
-  let { timelineView: t, scrollSize: n } = e,
-    r = V(),
-    i = Xs(t, n),
-    a = j(() => t.GetTimelineMarginWidth()),
-    o = j(() => t.GetScrollableWidthPX()),
-    s = (0, R.useCallback)(
+function Js(e) {
+  let { timelineView: t, scrollSize: r } = e,
+    i = U(),
+    a = Ys(t, r),
+    o = N(() => t.GetTimelineMarginWidth()),
+    s = N(() => t.GetScrollableWidthPX()),
+    c = (0, B.useCallback)(
       (e) => {
-        let t = e + a;
-        return S((t * n.scrollBarWidth) / o, 0, n.scrollBarWidth);
+        let t = e + o;
+        return n((t * r.scrollBarWidth) / s, 0, r.scrollBarWidth);
       },
-      [n.scrollBarWidth, a, o],
+      [r.scrollBarWidth, o, s],
     );
-  return (0, z.jsxs)(`div`, {
-    className: Fs,
-    ...i,
+  return (0, V.jsxs)(`div`, {
+    className: Ps,
+    ...a,
     children: [
-      (0, z.jsx)(Zs, {
+      (0, V.jsx)(Xs, {
         timelineView: t,
-        playbackCoordinator: r,
-        fnConvertGlobalPXToTrackPX: s,
-        scrollBarWidth: n.scrollBarWidth,
+        playbackCoordinator: i,
+        fnConvertGlobalPXToTrackPX: c,
+        scrollBarWidth: r.scrollBarWidth,
       }),
-      (0, z.jsx)($s, { timelineView: t, fnConvertGlobalPXToTrackPX: s }),
+      (0, V.jsx)(Qs, { timelineView: t, fnConvertGlobalPXToTrackPX: c }),
     ],
   });
 }
-function Xs(e, t) {
-  let n = (0, R.useRef)(void 0),
-    r = (0, R.useRef)(void 0),
-    i = j(() => e.GetScrollableWidthPX()),
-    a = (0, R.useCallback)(
-      (e) => en((i * e) / t.scrollBarWidth),
+function Ys(e, t) {
+  let n = (0, B.useRef)(void 0),
+    r = (0, B.useRef)(void 0),
+    i = N(() => e.GetScrollableWidthPX()),
+    a = (0, B.useCallback)(
+      (e) => Qt((i * e) / t.scrollBarWidth),
       [t.scrollBarWidth, i],
     ),
-    o = (0, R.useCallback)(() => {
+    o = (0, B.useCallback)(() => {
       if (!n.current) return;
       let t = e.GetScrollWindowWidth(),
         i = e.GetVisualWindowStartPX() + t / 2;
@@ -5949,24 +5949,24 @@ function Xs(e, t) {
           (r.current = requestAnimationFrame(() => o())));
       } else e.ScrollToOffsetCentered(n.current.valPX);
     }, [e]),
-    s = (0, R.useCallback)(
+    s = (0, B.useCallback)(
       (e) => {
         ((n.current = a(e.clientX - t.scrollBarXOffset)),
           (r.current = requestAnimationFrame(() => o())));
       },
       [a, o, t.scrollBarXOffset],
     ),
-    c = (0, R.useCallback)(() => {
+    c = (0, B.useCallback)(() => {
       r.current && cancelAnimationFrame(r.current);
     }, []),
-    l = (0, R.useCallback)(
+    l = (0, B.useCallback)(
       (e) => {
         n.current = a(e.clientX - t.scrollBarXOffset);
       },
       [a, t.scrollBarXOffset],
     );
   return (
-    (0, R.useEffect)(
+    (0, B.useEffect)(
       () => () => {
         r.current && cancelAnimationFrame(r.current);
       },
@@ -5975,15 +5975,15 @@ function Xs(e, t) {
     { onMouseDown: s, onMouseMove: l, onMouseUp: c, onMouseLeave: c }
   );
 }
-function Zs(e) {
+function Xs(e) {
   let {
       timelineView: t,
       playbackCoordinator: n,
       fnConvertGlobalPXToTrackPX: r,
       scrollBarWidth: i,
     } = e,
-    a = j(() => n.GetHidePlayer()),
-    o = j(() => {
+    a = N(() => n.GetHidePlayer()),
+    o = N(() => {
       let e = n.GetGlobalMSPlaytime();
       if (e && t.BInitialized()) {
         let n = Math.floor(t.ConvertGlobalMSToGlobalPXOffset(e.valMS));
@@ -5992,35 +5992,35 @@ function Zs(e) {
       return null;
     });
   return o
-    ? (0, z.jsx)(`div`, {
-        className: Is,
+    ? (0, V.jsx)(`div`, {
+        className: Fs,
         onClick: () => {
           let e = n.GetGlobalMSPlaytime();
           (a && (e = n.GetLiveEdgeMS()), t.ScrollToCenteredGlobalMS(e.valMS));
         },
         style: { transform: `translateX(${a ? i : o}px)` },
-        children: (0, z.jsx)(Qs, {}),
+        children: (0, V.jsx)(Zs, {}),
       })
     : null;
 }
-function Qs() {
-  return (0, z.jsx)(`svg`, {
+function Zs() {
+  return (0, V.jsx)(`svg`, {
     width: `52`,
     height: `31`,
     viewBox: `0 0 52 31`,
     fill: `none`,
     xmlns: `http://www.w3.org/2000/svg`,
-    children: (0, z.jsx)(`path`, {
+    children: (0, V.jsx)(`path`, {
       d: `M26 31L51.1147 0.25H0.885263L26 31Z`,
       fill: `#D9D9D9`,
     }),
   });
 }
-function $s(e) {
+function Qs(e) {
   let { timelineView: t, fnConvertGlobalPXToTrackPX: n } = e,
-    r = Tr(),
-    i = vr(),
-    a = j(() => {
+    r = Cr(),
+    i = gr(),
+    a = N(() => {
       if (r && t.BInitialized()) {
         let e = Math.floor(
             t.ConvertGlobalMSToGlobalPXOffset(i.nGlobalStartMS.valMS),
@@ -6034,8 +6034,8 @@ function $s(e) {
       return null;
     });
   return a
-    ? (0, z.jsx)(`div`, {
-        className: Ls,
+    ? (0, V.jsx)(`div`, {
+        className: Is,
         onClick: () => {
           t.ScrollToCenteredGlobalMS(i.nGlobalStartMS.valMS);
         },
@@ -6046,79 +6046,79 @@ function $s(e) {
       })
     : null;
 }
-function ec(e) {
+function $s(e) {
   let { scrollSize: t, timelineWidth: n, thumbWidth: r, timelineView: i } = e,
-    { thumbPositionPX: a, onMouseDown: o, bHiglightThumb: s } = tc(t, n, r, i);
-  return (0, z.jsx)(`div`, {
-    className: A(Rs, s && `jBCmf-dRAeA-`),
+    { thumbPositionPX: a, onMouseDown: o, bHiglightThumb: s } = ec(t, n, r, i);
+  return (0, V.jsx)(`div`, {
+    className: A(Ls, s && `jBCmf-dRAeA-`),
     style: { width: r, transform: `translateX(${a}px)` },
     onMouseDown: o,
   });
 }
-function tc(e, t, n, r) {
-  let [i, a] = (0, R.useState)(!1),
-    [o, s] = (0, R.useState)(0),
-    c = j(() => {
-      let i = r.BInitialized(),
-        a = r.GetVisualWindowStartPX();
-      return i ? S((a * e.scrollBarWidth) / t, 0, e.scrollBarWidth - n) : 0;
+function ec(e, t, r, i) {
+  let [a, o] = (0, B.useState)(!1),
+    [s, c] = (0, B.useState)(0),
+    l = N(() => {
+      let a = i.BInitialized(),
+        o = i.GetVisualWindowStartPX();
+      return a ? n((o * e.scrollBarWidth) / t, 0, e.scrollBarWidth - r) : 0;
     }),
-    [l, u] = (0, R.useState)(!1),
-    d = (0, R.useRef)(void 0);
-  (0, R.useEffect)(() => {
-    if (r.GetAutoScrollPaused())
+    [u, d] = (0, B.useState)(!1),
+    f = (0, B.useRef)(void 0);
+  (0, B.useEffect)(() => {
+    if (i.GetAutoScrollPaused())
       return (
-        u(!0),
-        (d.current = window.setTimeout(() => {
-          u(!1);
+        d(!0),
+        (f.current = window.setTimeout(() => {
+          d(!1);
         }, 500)),
-        () => window.clearTimeout(d.current)
+        () => window.clearTimeout(f.current)
       );
-  }, [c, r]);
-  let f = (0, R.useCallback)(
+  }, [l, i]);
+  let p = (0, B.useCallback)(
       (t) => {
-        (s(c), a(!0));
+        (c(l), o(!0));
         let n = t.nativeEvent.offsetX,
-          i = r.GetTimelineParentCtnRef() ?? Xe(t),
-          o,
-          l,
+          r = i.GetTimelineParentCtnRef() ?? lt(t),
+          a,
+          s,
           u,
           d = (t) => {
-            s(t.clientX - e.scrollBarXOffset - n);
+            c(t.clientX - e.scrollBarXOffset - n);
           };
-        (i.addEventListener(`mousemove`, d),
-          (o = () => i.removeEventListener(`mousemove`, d)));
+        (r.addEventListener(`mousemove`, d),
+          (a = () => r.removeEventListener(`mousemove`, d)));
         let f = () => {
-          (a(!1), o(), l(), u());
+          (o(!1), a(), s(), u());
         };
-        (i.addEventListener(`mouseup`, f),
-          i.addEventListener(`mouseleave`, f),
-          (l = () => i.removeEventListener(`mouseup`, f)),
-          (u = () => i.removeEventListener(`mouseleave`, f)));
+        (r.addEventListener(`mouseup`, f),
+          r.addEventListener(`mouseleave`, f),
+          (s = () => r.removeEventListener(`mouseup`, f)),
+          (u = () => r.removeEventListener(`mouseleave`, f)));
       },
-      [c, e.scrollBarXOffset, r],
+      [l, e.scrollBarXOffset, i],
     ),
-    p = (0, R.useMemo)(
-      () => (i ? S(o, 0, e.scrollBarWidth - n) : c),
-      [o, i, c, e.scrollBarWidth, n],
+    m = (0, B.useMemo)(
+      () => (a ? n(s, 0, e.scrollBarWidth - r) : l),
+      [s, a, l, e.scrollBarWidth, r],
     );
   return (
-    (0, R.useEffect)(() => {
-      if (i) {
-        let n = (t * p) / e.scrollBarWidth;
-        r.ScrollToOffset(n);
+    (0, B.useEffect)(() => {
+      if (a) {
+        let n = (t * m) / e.scrollBarWidth;
+        i.ScrollToOffset(n);
       }
-    }, [i, e.scrollBarWidth, p, r, t]),
-    { thumbPositionPX: p, onMouseDown: f, bHiglightThumb: l }
+    }, [a, e.scrollBarWidth, m, i, t]),
+    { thumbPositionPX: m, onMouseDown: p, bHiglightThumb: u }
   );
 }
-function nc(e, t) {
-  let n = j(
+function tc(e, t) {
+  let n = N(
     () =>
       !t.GetAutoScrollPaused() &&
       e.GetGameRecordingVideo().BVideoElementPlaying(),
   );
-  (0, R.useEffect)(() => {
+  (0, B.useEffect)(() => {
     if (!n) return () => {};
     let r = !1,
       i = e.GetGlobalMSPlaytime(),
@@ -6134,14 +6134,14 @@ function nc(e, t) {
     return (requestAnimationFrame(o), () => (r = !0));
   }, [e, t, n]);
 }
-n();
-var Z = class {
+ie();
+var nc = class {
   m_tours = {};
   m_strActiveTour = ``;
   m_storage = void 0;
   m_bReady = !1;
   constructor() {
-    g(this);
+    a(this);
   }
   async Init(e) {
     if (this.m_storage) return;
@@ -6182,12 +6182,12 @@ var Z = class {
     return ac(this.m_storage, e, void 0);
   }
 };
-(p([s], Z.prototype, `m_tours`, void 0),
-  p([s], Z.prototype, `m_strActiveTour`, void 0),
-  p([s], Z.prototype, `m_bReady`, void 0),
-  p([d.bound], Z.prototype, `UpdateStop`, null),
-  p([d], Z.prototype, `ActivateTour`, null),
-  p([d], Z.prototype, `DismissTour`, null));
+(r([T], nc.prototype, `m_tours`, void 0),
+  r([T], nc.prototype, `m_strActiveTour`, void 0),
+  r([T], nc.prototype, `m_bReady`, void 0),
+  r([O.bound], nc.prototype, `UpdateStop`, null),
+  r([O], nc.prototype, `ActivateTour`, null),
+  r([O], nc.prototype, `DismissTour`, null));
 var rc = `tour_history`;
 async function ic(e) {
   let t = await e.GetObject(rc);
@@ -6197,11 +6197,11 @@ async function ac(e, t, n) {
   let r = await ic(e);
   return e.StoreObject(rc, { ...r, [t]: n });
 }
-var oc = new Z();
+var oc = new nc();
 function sc() {
-  let e = Dt();
+  let e = ve();
   return (
-    (0, R.useEffect)(() => {
+    (0, B.useEffect)(() => {
       oc.Init(e);
     }, [e]),
     oc
@@ -6209,37 +6209,37 @@ function sc() {
 }
 function cc(e) {
   let t = sc(),
-    { bShowTour: n, stopElems: r } = j(() => ({
+    { bShowTour: n, stopElems: r } = N(() => ({
       bShowTour: !t.BHasSeenTour(e),
       stopElems: t.GetTrackedStops(e),
     }));
   return {
     bShowTour: n,
     stopElems: r,
-    onInteraction: (0, R.useCallback)(() => t.MarkTourSeen(e), [t, e]),
-    onDismiss: (0, R.useCallback)(() => t.DismissTour(e), [t, e]),
-    onActivate: (0, R.useCallback)(() => t.ActivateTour(e), [t, e]),
+    onInteraction: (0, B.useCallback)(() => t.MarkTourSeen(e), [t, e]),
+    onDismiss: (0, B.useCallback)(() => t.DismissTour(e), [t, e]),
+    onActivate: (0, B.useCallback)(() => t.ActivateTour(e), [t, e]),
     updateStop: t.UpdateStop,
   };
 }
 function lc(e) {
   let { name: t, tour: n, options: r, children: i } = e,
     { updateStop: a } = cc(n),
-    o = (0, R.useCallback)((e) => a(n, t, r, e), [a, n, t]),
-    s = R.Children.only(i),
-    c = se(o, s.props.ref);
-  return (0, R.cloneElement)(R.Children.only(i), { ref: c });
+    o = (0, B.useCallback)((e) => a(n, t, r, e), [a, n, t]),
+    s = B.Children.only(i),
+    c = ae(o, s.props.ref);
+  return (0, B.cloneElement)(B.Children.only(i), { ref: c });
 }
 var uc = `ntKPAM1NZ9k-`,
   dc = `JXv-qDT9fmY-`,
   fc = `Rg3Qyz2aIKM-`;
 function pc(e) {
-  let t = G(),
-    n = j(() => t.GetVisibleTimelines());
-  return (0, z.jsx)(z.Fragment, {
+  let t = q(),
+    n = N(() => t.GetVisibleTimelines());
+  return (0, V.jsx)(V.Fragment, {
     children: n.flatMap((e) =>
       e.phaseOffsets.map((t, n) =>
-        (0, R.createElement)(mc, {
+        (0, B.createElement)(mc, {
           ...t,
           timeline: e,
           key: `${e.timelineID}_${n}`,
@@ -6250,9 +6250,9 @@ function pc(e) {
 }
 function mc(e) {
   let { timelineOffsetMS: t, nDurationMS: n, phase: r, timeline: i } = e;
-  return (0, z.jsxs)(hc, {
+  return (0, V.jsxs)(hc, {
     ...e,
-    children: [(0, z.jsx)(_c, {}), (0, z.jsx)(gc, {}), (0, z.jsx)(_c, {})],
+    children: [(0, V.jsx)(_c, {}), (0, V.jsx)(gc, {}), (0, V.jsx)(_c, {})],
   });
 }
 function hc(e) {
@@ -6263,16 +6263,16 @@ function hc(e) {
       nDurationMS: i,
       phase: a,
     } = e,
-    o = G(),
-    s = V(),
-    c = Di()?.valPX || -1,
-    l = ki(),
-    [u] = ji(),
+    o = q(),
+    s = U(),
+    c = Ei()?.valPX || -1,
+    l = Oi(),
+    [u] = Ai(),
     {
       pxStart: d,
       pxWidth: f,
       bHighlight: p,
-    } = j(() => {
+    } = N(() => {
       let e = o.GetPhaseToHighlight();
       return {
         pxStart: o.ConvertGlobalMSToGlobalPXOffset(n.globalOffsetMS + r),
@@ -6282,7 +6282,7 @@ function hc(e) {
       };
     }),
     m = (l || u) && c >= d && c <= d + f,
-    [h, g] = In(),
+    [h, g] = Pn(),
     _ = () => {
       let e = s.GetLoader(),
         t = e.GetTimelineData(n.timelineID),
@@ -6291,7 +6291,7 @@ function hc(e) {
       a && g({ entry: a, timeline: i });
     },
     v = () => g(void 0);
-  return (0, z.jsx)(`div`, {
+  return (0, V.jsx)(`div`, {
     className: A(uc, m && `_7iKrpiRqfb4-`, p && `-VGOLVELQNE-`),
     style: { transform: `translateX( ${d}px )`, width: `${f}px` },
     onMouseOver: _,
@@ -6302,30 +6302,30 @@ function hc(e) {
   });
 }
 function gc(e) {
-  return (0, z.jsx)(`div`, { className: dc });
+  return (0, V.jsx)(`div`, { className: dc });
 }
 function _c(e) {
-  return (0, z.jsx)(`div`, { className: fc });
+  return (0, V.jsx)(`div`, { className: fc });
 }
 var vc = `YTX0fQkY6BM-`;
 function yc(e) {
-  let t = G(),
-    n = j(() => t.GetVisibleTimelines());
-  return (0, z.jsx)(z.Fragment, {
-    children: n.map((e) => (0, z.jsx)(bc, { timeline: e }, e.timelineID)),
+  let t = q(),
+    n = N(() => t.GetVisibleTimelines());
+  return (0, V.jsx)(V.Fragment, {
+    children: n.map((e) => (0, V.jsx)(bc, { timeline: e }, e.timelineID)),
   });
 }
 function bc(e) {
   let { timeline: t } = e,
-    n = G(),
-    r = j(() => n.GetVisibleTimelineHighlights(t.timelineID) || []),
-    i = j(() => n.GetTimelineOffsetMS(t.timelineID)),
+    n = q(),
+    r = N(() => n.GetVisibleTimelineHighlights(t.timelineID) || []),
+    i = N(() => n.GetTimelineOffsetMS(t.timelineID)),
     a = t.globalOffsetMS - i;
-  return (0, z.jsx)(z.Fragment, {
+  return (0, V.jsx)(V.Fragment, {
     children: r
-      .filter((e) => $i(e) === `range_highlight`)
+      .filter((e) => Qi(e) === `range_highlight`)
       .map((e) =>
-        (0, z.jsx)(
+        (0, V.jsx)(
           xc,
           { entry: e, timeline: t, timelineView: n, timelineOffset: a },
           e.id,
@@ -6336,15 +6336,15 @@ function bc(e) {
 function xc(e) {
   let { timelineView: t, entry: n, timelineOffset: r } = e,
     i = r + parseInt(n.time),
-    { pxStart: a, pxWidth: o } = j(() => ({
+    { pxStart: a, pxWidth: o } = N(() => ({
       pxStart: t.ConvertGlobalMSToGlobalPXOffset(i),
       pxWidth: t.ConvertDurationMSToDeltaPX(parseInt(n.duration)),
     })),
     s = { width: `${o}px`, transform: `translateX( ${a}px )` };
-  return (0, z.jsx)(`svg`, {
+  return (0, V.jsx)(`svg`, {
     className: vc,
     style: s,
-    children: (0, z.jsx)(`line`, {
+    children: (0, V.jsx)(`line`, {
       x1: `0`,
       x2: o,
       y1: `0`,
@@ -6367,46 +6367,46 @@ function Cc(e) {
       refTimelineParentCtn: i,
       disableZoom: a,
     } = e,
-    o = j(() => t.BInitialized()),
-    s = V();
-  if (!o) return (0, z.jsx)(`div`, { className: Qn });
-  let c = A($n, s.GetGamepadMode() && `xP7qeNW99Qo-`, n);
-  return (0, z.jsx)(Rr, {
+    o = N(() => t.BInitialized()),
+    s = U();
+  if (!o) return (0, V.jsx)(`div`, { className: Xn });
+  let c = A(Zn, s.GetGamepadMode() && `xP7qeNW99Qo-`, n);
+  return (0, V.jsx)(Ir, {
     loader: t,
     clipSummaries: r,
     playbackCoordinator: s,
     refTimelineParentCtn: i,
-    children: (0, z.jsxs)(`div`, {
+    children: (0, V.jsxs)(`div`, {
       className: c,
       dir: `ltr`,
       children: [
-        (0, z.jsx)(Ec, {}),
-        (0, z.jsx)(Dc, {}),
-        (0, z.jsx)(lc, {
+        (0, V.jsx)(Ec, {}),
+        (0, V.jsx)(Dc, {}),
+        (0, V.jsx)(lc, {
           tour: `recording_timeline`,
           name: `timeline`,
           options: { position: `left`, offset: 20 },
-          children: (0, z.jsx)(Ws, {
-            className: er,
+          children: (0, V.jsx)(Us, {
+            className: Qn,
             disableZoom: a,
-            children: (0, z.jsx)(wc, {}),
+            children: (0, V.jsx)(wc, {}),
           }),
         }),
       ],
     }),
   });
 }
-var wc = (0, R.memo)(function (e) {
-  let t = G();
-  return j(() => t.BInitialized()) ? (0, z.jsx)(Tc, {}) : null;
+var wc = (0, B.memo)(function (e) {
+  let t = q();
+  return N(() => t.BInitialized()) ? (0, V.jsx)(Tc, {}) : null;
 });
 function Tc() {
-  let e = G(),
-    t = j(() => e.GetScrollableWidthPX()),
-    n = j(() => e.GetVisualWindowStartPX()),
-    r = j(() => e.GetTimelineMarginWidth());
-  return (0, z.jsxs)(`div`, {
-    className: tr,
+  let e = q(),
+    t = N(() => e.GetScrollableWidthPX()),
+    n = N(() => e.GetVisualWindowStartPX()),
+    r = N(() => e.GetTimelineMarginWidth());
+  return (0, V.jsxs)(`div`, {
+    className: $n,
     style: {
       minWidth: t || 0,
       marginRight: r,
@@ -6414,62 +6414,62 @@ function Tc() {
       transform: `translateX(${-n}px)`,
     },
     children: [
-      (0, z.jsx)(Q, {
+      (0, V.jsx)(Q, {
         id: `recordings`,
-        className: ir,
-        children: (0, z.jsx)(xs, {}),
+        className: nr,
+        children: (0, V.jsx)(bs, {}),
       }),
-      (0, z.jsx)(Q, {
+      (0, V.jsx)(Q, {
         id: `clips`,
-        className: ar,
-        children: (0, z.jsx)(Ts, {}),
+        className: rr,
+        children: (0, V.jsx)(ws, {}),
       }),
-      (0, z.jsx)(Q, {
+      (0, V.jsx)(Q, {
         id: `game_modes`,
-        className: or,
-        children: (0, z.jsx)(oa, {}),
+        className: ir,
+        children: (0, V.jsx)(aa, {}),
       }),
-      (0, z.jsx)(Q, {
+      (0, V.jsx)(Q, {
         id: `date_decorators`,
-        className: sr,
-        children: (0, z.jsx)(_s, {}),
+        className: ar,
+        children: (0, V.jsx)(gs, {}),
       }),
-      (0, z.jsx)(Q, {
+      (0, V.jsx)(Q, {
         id: `ticks`,
-        className: cr,
-        children: (0, z.jsx)(Jr, {}),
+        className: or,
+        children: (0, V.jsx)(Kr, {}),
       }),
-      (0, z.jsxs)(Ei, {
+      (0, V.jsxs)(wi, {
         children: [
-          (0, z.jsx)(Q, {
+          (0, V.jsx)(Q, {
             id: `highlights`,
-            className: lr,
-            children: (0, z.jsx)(Ji, {}),
+            className: sr,
+            children: (0, V.jsx)(qi, {}),
           }),
-          (0, z.jsx)(Q, {
+          (0, V.jsx)(Q, {
             id: `range_selection`,
-            className: dr,
-            children: (0, z.jsx)(ns, {}),
+            className: lr,
+            children: (0, V.jsx)(ts, {}),
           }),
-          (0, z.jsx)(Q, {
+          (0, V.jsx)(Q, {
             id: `seek_scrub`,
-            className: fr,
-            children: (0, z.jsx)(Wo, {}),
-          }),
-          (0, z.jsx)(Q, {
-            id: `play_head`,
-            className: pr,
-            children: (0, z.jsx)(_a, {}),
-          }),
-          (0, z.jsx)(Q, {
-            id: `phases`,
-            className: gr,
-            children: (0, z.jsx)(pc, {}),
-          }),
-          (0, z.jsx)(Q, {
-            id: `range_highlights`,
             className: ur,
-            children: (0, z.jsx)(yc, {}),
+            children: (0, V.jsx)(Uo, {}),
+          }),
+          (0, V.jsx)(Q, {
+            id: `play_head`,
+            className: dr,
+            children: (0, V.jsx)(ga, {}),
+          }),
+          (0, V.jsx)(Q, {
+            id: `phases`,
+            className: mr,
+            children: (0, V.jsx)(pc, {}),
+          }),
+          (0, V.jsx)(Q, {
+            id: `range_highlights`,
+            className: cr,
+            children: (0, V.jsx)(yc, {}),
           }),
         ],
       }),
@@ -6478,26 +6478,26 @@ function Tc() {
 }
 function Q(e) {
   let { children: t, id: n, className: r } = e;
-  return (0, z.jsx)(`div`, {
+  return (0, V.jsx)(`div`, {
     id: n,
-    className: A(r, nr),
-    children: (0, z.jsx)(`div`, { className: rr, children: t }),
+    className: A(r, er),
+    children: (0, V.jsx)(`div`, { className: tr, children: t }),
   });
 }
 function Ec(e) {
-  let t = V().GetRenderGlyph();
-  return t ? t(ve.TRIGGER_LEFT, !1, !1, mr) : null;
+  let t = U().GetRenderGlyph();
+  return t ? t(_e.TRIGGER_LEFT, !1, !1, fr) : null;
 }
 function Dc(e) {
-  let t = V().GetRenderGlyph();
-  return t ? t(ve.TRIGGER_RIGHT, !1, !1, hr) : null;
+  let t = U().GetRenderGlyph();
+  return t ? t(_e.TRIGGER_RIGHT, !1, !1, pr) : null;
 }
-var $ = e(ae(), 1),
+var $ = e(v(), 1),
   Oc = class e extends $.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.representation_name || v(e.M()),
+        e.prototype.representation_name || b(e.M()),
         $.Message.initialize(this, t, 0, -1, [11], null));
     }
     static sm_m;
@@ -6507,22 +6507,22 @@ var $ = e(ae(), 1),
         (e.sm_m ||= {
           proto: e,
           fields: {
-            representation_name: { n: 2, br: h.readString, bw: C.writeString },
+            representation_name: { n: 2, br: E.readString, bw: g.writeString },
             horizontal_resolution: {
               n: 3,
-              br: h.readUint32,
-              bw: C.writeUint32,
+              br: E.readUint32,
+              bw: g.writeUint32,
             },
-            vertical_resolution: { n: 4, br: h.readUint32, bw: C.writeUint32 },
-            frame_rate: { n: 5, br: h.readDouble, bw: C.writeDouble },
-            bandwidth: { n: 6, br: h.readUint32, bw: C.writeUint32 },
-            audio_sample_rate: { n: 7, br: h.readUint32, bw: C.writeUint32 },
-            frame_rate_string: { n: 8, br: h.readString, bw: C.writeString },
-            codec: { n: 9, br: h.readString, bw: C.writeString },
+            vertical_resolution: { n: 4, br: E.readUint32, bw: g.writeUint32 },
+            frame_rate: { n: 5, br: E.readDouble, bw: g.writeDouble },
+            bandwidth: { n: 6, br: E.readUint32, bw: g.writeUint32 },
+            audio_sample_rate: { n: 7, br: E.readUint32, bw: g.writeUint32 },
+            frame_rate_string: { n: 8, br: E.readString, bw: g.writeString },
+            codec: { n: 9, br: E.readString, bw: g.writeString },
             audio_channel_config: {
               n: 10,
-              br: h.readUint32,
-              bw: C.writeUint32,
+              br: E.readUint32,
+              bw: g.writeUint32,
             },
             segment_info: { n: 11, c: jc, r: !0, q: !0 },
           },
@@ -6531,16 +6531,16 @@ var $ = e(ae(), 1),
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= r(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= m(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return T(e.M(), t, n);
+      return D(e.M(), t, n);
     }
     static fromObject(t) {
-      return y(e.M(), t);
+      return w(e.M(), t);
     }
     static deserializeBinary(t) {
       let n = new $.BinaryReader(t),
@@ -6548,14 +6548,14 @@ var $ = e(ae(), 1),
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return _(e.MBF(), t, n);
+      return d(e.MBF(), t, n);
     }
     serializeBinary() {
       var t = new $.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      b(e.M(), t, n);
+      x(e.M(), t, n);
     }
     serializeBase64String() {
       var t = new $.BinaryWriter();
@@ -6569,7 +6569,7 @@ var $ = e(ae(), 1),
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.component_name || v(e.M()),
+        e.prototype.component_name || b(e.M()),
         $.Message.initialize(this, t, 0, -1, [5], null));
     }
     static sm_m;
@@ -6579,10 +6579,10 @@ var $ = e(ae(), 1),
         (e.sm_m ||= {
           proto: e,
           fields: {
-            component_name: { n: 1, br: h.readString, bw: C.writeString },
-            contents: { n: 2, br: h.readUint32, bw: C.writeUint32 },
-            segment_size: { n: 3, br: h.readUint32, bw: C.writeUint32 },
-            file_type: { n: 4, br: h.readString, bw: C.writeString },
+            component_name: { n: 1, br: E.readString, bw: g.writeString },
+            contents: { n: 2, br: E.readUint32, bw: g.writeUint32 },
+            segment_size: { n: 3, br: E.readUint32, bw: g.writeUint32 },
+            file_type: { n: 4, br: E.readString, bw: g.writeString },
             representations: { n: 5, c: Oc, r: !0, q: !0 },
           },
         }),
@@ -6590,16 +6590,16 @@ var $ = e(ae(), 1),
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= r(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= m(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return T(e.M(), t, n);
+      return D(e.M(), t, n);
     }
     static fromObject(t) {
-      return y(e.M(), t);
+      return w(e.M(), t);
     }
     static deserializeBinary(t) {
       let n = new $.BinaryReader(t),
@@ -6607,14 +6607,14 @@ var $ = e(ae(), 1),
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return _(e.MBF(), t, n);
+      return d(e.MBF(), t, n);
     }
     serializeBinary() {
       var t = new $.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      b(e.M(), t, n);
+      x(e.M(), t, n);
     }
     serializeBase64String() {
       var t = new $.BinaryWriter();
@@ -6628,7 +6628,7 @@ var $ = e(ae(), 1),
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.steamid || v(e.M()),
+        e.prototype.steamid || b(e.M()),
         $.Message.initialize(this, t, 0, -1, [7], null));
     }
     static sm_m;
@@ -6638,22 +6638,22 @@ var $ = e(ae(), 1),
         (e.sm_m ||= {
           proto: e,
           fields: {
-            steamid: { n: 1, br: h.readUint64String, bw: C.writeUint64String },
-            app_id: { n: 2, br: h.readUint32, bw: C.writeUint32 },
-            num_segments: { n: 3, br: h.readUint32, bw: C.writeUint32 },
-            length_milliseconds: { n: 4, br: h.readUint32, bw: C.writeUint32 },
+            steamid: { n: 1, br: E.readUint64String, bw: g.writeUint64String },
+            app_id: { n: 2, br: E.readUint32, bw: g.writeUint32 },
+            num_segments: { n: 3, br: E.readUint32, bw: g.writeUint32 },
+            length_milliseconds: { n: 4, br: E.readUint32, bw: g.writeUint32 },
             segment_duration_timescale: {
               n: 5,
-              br: h.readUint32,
-              bw: C.writeUint32,
+              br: E.readUint32,
+              bw: g.writeUint32,
             },
-            segment_duration: { n: 6, br: h.readUint32, bw: C.writeUint32 },
+            segment_duration: { n: 6, br: E.readUint32, bw: g.writeUint32 },
             components: { n: 7, c: kc, r: !0, q: !0 },
-            start_time_ms: { n: 8, br: h.readUint32, bw: C.writeUint32 },
+            start_time_ms: { n: 8, br: E.readUint32, bw: g.writeUint32 },
             start_offset_in_timeline_ms: {
               n: 9,
-              br: h.readUint32,
-              bw: C.writeUint32,
+              br: E.readUint32,
+              bw: g.writeUint32,
             },
           },
         }),
@@ -6661,16 +6661,16 @@ var $ = e(ae(), 1),
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= r(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= m(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return T(e.M(), t, n);
+      return D(e.M(), t, n);
     }
     static fromObject(t) {
-      return y(e.M(), t);
+      return w(e.M(), t);
     }
     static deserializeBinary(t) {
       let n = new $.BinaryReader(t),
@@ -6678,14 +6678,14 @@ var $ = e(ae(), 1),
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return _(e.MBF(), t, n);
+      return d(e.MBF(), t, n);
     }
     serializeBinary() {
       var t = new $.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      b(e.M(), t, n);
+      x(e.M(), t, n);
     }
     serializeBase64String() {
       var t = new $.BinaryWriter();
@@ -6699,7 +6699,7 @@ var $ = e(ae(), 1),
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.segment_number || v(e.M()),
+        e.prototype.segment_number || b(e.M()),
         $.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
@@ -6709,30 +6709,30 @@ var $ = e(ae(), 1),
         (e.sm_m ||= {
           proto: e,
           fields: {
-            segment_number: { n: 1, br: h.readUint32, bw: C.writeUint32 },
+            segment_number: { n: 1, br: E.readUint32, bw: g.writeUint32 },
             segment_size_bytes: {
               n: 2,
-              br: h.readUint64String,
-              bw: C.writeUint64String,
+              br: E.readUint64String,
+              bw: g.writeUint64String,
             },
-            component_name: { n: 3, br: h.readString, bw: C.writeString },
-            representation_name: { n: 4, br: h.readString, bw: C.writeString },
+            component_name: { n: 3, br: E.readString, bw: g.writeString },
+            representation_name: { n: 4, br: E.readString, bw: g.writeString },
           },
         }),
         e.sm_m
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= r(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= m(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return T(e.M(), t, n);
+      return D(e.M(), t, n);
     }
     static fromObject(t) {
-      return y(e.M(), t);
+      return w(e.M(), t);
     }
     static deserializeBinary(t) {
       let n = new $.BinaryReader(t),
@@ -6740,14 +6740,14 @@ var $ = e(ae(), 1),
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return _(e.MBF(), t, n);
+      return d(e.MBF(), t, n);
     }
     serializeBinary() {
       var t = new $.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      b(e.M(), t, n);
+      x(e.M(), t, n);
     }
     serializeBase64String() {
       var t = new $.BinaryWriter();
@@ -6761,7 +6761,7 @@ var $ = e(ae(), 1),
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.segment_info || v(e.M()),
+        e.prototype.segment_info || b(e.M()),
         $.Message.initialize(this, t, 0, -1, [5], null));
     }
     static sm_m;
@@ -6772,9 +6772,9 @@ var $ = e(ae(), 1),
           proto: e,
           fields: {
             segment_info: { n: 1, c: jc },
-            url_host: { n: 2, br: h.readString, bw: C.writeString },
-            url_path: { n: 3, br: h.readString, bw: C.writeString },
-            use_https: { n: 4, br: h.readBool, bw: C.writeBool },
+            url_host: { n: 2, br: E.readString, bw: g.writeString },
+            url_path: { n: 3, br: E.readString, bw: g.writeString },
+            use_https: { n: 4, br: E.readBool, bw: g.writeBool },
             request_headers: { n: 5, c: Nc, r: !0, q: !0 },
           },
         }),
@@ -6782,16 +6782,16 @@ var $ = e(ae(), 1),
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= r(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= m(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return T(e.M(), t, n);
+      return D(e.M(), t, n);
     }
     static fromObject(t) {
-      return y(e.M(), t);
+      return w(e.M(), t);
     }
     static deserializeBinary(t) {
       let n = new $.BinaryReader(t),
@@ -6799,14 +6799,14 @@ var $ = e(ae(), 1),
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return _(e.MBF(), t, n);
+      return d(e.MBF(), t, n);
     }
     serializeBinary() {
       var t = new $.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      b(e.M(), t, n);
+      x(e.M(), t, n);
     }
     serializeBase64String() {
       var t = new $.BinaryWriter();
@@ -6820,7 +6820,7 @@ var $ = e(ae(), 1),
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.name || v(e.M()),
+        e.prototype.name || b(e.M()),
         $.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
@@ -6830,24 +6830,24 @@ var $ = e(ae(), 1),
         (e.sm_m ||= {
           proto: e,
           fields: {
-            name: { n: 1, br: h.readString, bw: C.writeString },
-            value: { n: 2, br: h.readString, bw: C.writeString },
+            name: { n: 1, br: E.readString, bw: g.writeString },
+            value: { n: 2, br: E.readString, bw: g.writeString },
           },
         }),
         e.sm_m
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= r(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= m(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return T(e.M(), t, n);
+      return D(e.M(), t, n);
     }
     static fromObject(t) {
-      return y(e.M(), t);
+      return w(e.M(), t);
     }
     static deserializeBinary(t) {
       let n = new $.BinaryReader(t),
@@ -6855,14 +6855,14 @@ var $ = e(ae(), 1),
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return _(e.MBF(), t, n);
+      return d(e.MBF(), t, n);
     }
     serializeBinary() {
       var t = new $.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      b(e.M(), t, n);
+      x(e.M(), t, n);
     }
     serializeBase64String() {
       var t = new $.BinaryWriter();
@@ -6876,7 +6876,7 @@ var $ = e(ae(), 1),
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.video_manager_clip_id || v(e.M()),
+        e.prototype.video_manager_clip_id || b(e.M()),
         $.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
@@ -6888,38 +6888,38 @@ var $ = e(ae(), 1),
           fields: {
             video_manager_clip_id: {
               n: 1,
-              br: h.readFixed64String,
-              bw: C.writeFixed64String,
+              br: E.readFixed64String,
+              bw: g.writeFixed64String,
             },
             video_manager_video_id: {
               n: 2,
-              br: h.readFixed64String,
-              bw: C.writeFixed64String,
+              br: E.readFixed64String,
+              bw: g.writeFixed64String,
             },
             server_timeline_id: {
               n: 3,
-              br: h.readFixed64String,
-              bw: C.writeFixed64String,
+              br: E.readFixed64String,
+              bw: g.writeFixed64String,
             },
-            manifest_url: { n: 4, br: h.readString, bw: C.writeString },
-            duration_ms: { n: 5, br: h.readUint32, bw: C.writeUint32 },
-            start_offset_ms: { n: 6, br: h.readUint32, bw: C.writeUint32 },
+            manifest_url: { n: 4, br: E.readString, bw: g.writeString },
+            duration_ms: { n: 5, br: E.readUint32, bw: g.writeUint32 },
+            start_offset_ms: { n: 6, br: E.readUint32, bw: g.writeUint32 },
           },
         }),
         e.sm_m
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= r(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= m(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return T(e.M(), t, n);
+      return D(e.M(), t, n);
     }
     static fromObject(t) {
-      return y(e.M(), t);
+      return w(e.M(), t);
     }
     static deserializeBinary(t) {
       let n = new $.BinaryReader(t),
@@ -6927,14 +6927,14 @@ var $ = e(ae(), 1),
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return _(e.MBF(), t, n);
+      return d(e.MBF(), t, n);
     }
     serializeBinary() {
       var t = new $.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      b(e.M(), t, n);
+      x(e.M(), t, n);
     }
     serializeBase64String() {
       var t = new $.BinaryWriter();
@@ -6948,7 +6948,7 @@ var $ = e(ae(), 1),
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.clip_id || v(e.M()),
+        e.prototype.clip_id || b(e.M()),
         $.Message.initialize(this, t, 0, -1, [9], null));
     }
     static sm_m;
@@ -6960,40 +6960,40 @@ var $ = e(ae(), 1),
           fields: {
             clip_id: {
               n: 1,
-              br: h.readFixed64String,
-              bw: C.writeFixed64String,
+              br: E.readFixed64String,
+              bw: g.writeFixed64String,
             },
-            gameid: { n: 2, br: h.readUint64String, bw: C.writeUint64String },
-            date_recorded: { n: 4, br: h.readUint32, bw: C.writeUint32 },
+            gameid: { n: 2, br: E.readUint64String, bw: g.writeUint64String },
+            date_recorded: { n: 4, br: E.readUint32, bw: g.writeUint32 },
             total_file_size_bytes: {
               n: 7,
-              br: h.readUint64String,
-              bw: C.writeUint64String,
+              br: E.readUint64String,
+              bw: g.writeUint64String,
             },
             video_ids: { n: 9, c: Pc, r: !0, q: !0 },
             owner_steamid: {
               n: 10,
-              br: h.readFixed64String,
-              bw: C.writeFixed64String,
+              br: E.readFixed64String,
+              bw: g.writeFixed64String,
             },
-            upload_complete: { n: 11, br: h.readBool, bw: C.writeBool },
-            duration_ms: { n: 12, br: h.readUint32, bw: C.writeUint32 },
+            upload_complete: { n: 11, br: E.readBool, bw: g.writeBool },
+            duration_ms: { n: 12, br: E.readUint32, bw: g.writeUint32 },
           },
         }),
         e.sm_m
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= r(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= m(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return T(e.M(), t, n);
+      return D(e.M(), t, n);
     }
     static fromObject(t) {
-      return y(e.M(), t);
+      return w(e.M(), t);
     }
     static deserializeBinary(t) {
       let n = new $.BinaryReader(t),
@@ -7001,14 +7001,14 @@ var $ = e(ae(), 1),
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return _(e.MBF(), t, n);
+      return d(e.MBF(), t, n);
     }
     serializeBinary() {
       var t = new $.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      b(e.M(), t, n);
+      x(e.M(), t, n);
     }
     serializeBase64String() {
       var t = new $.BinaryWriter();
@@ -7022,7 +7022,7 @@ var $ = e(ae(), 1),
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.clip || v(e.M()),
+        e.prototype.clip || b(e.M()),
         $.Message.initialize(this, t, 0, -1, [3], null));
     }
     static sm_m;
@@ -7040,16 +7040,16 @@ var $ = e(ae(), 1),
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= r(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= m(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return T(e.M(), t, n);
+      return D(e.M(), t, n);
     }
     static fromObject(t) {
-      return y(e.M(), t);
+      return w(e.M(), t);
     }
     static deserializeBinary(t) {
       let n = new $.BinaryReader(t),
@@ -7057,14 +7057,14 @@ var $ = e(ae(), 1),
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return _(e.MBF(), t, n);
+      return d(e.MBF(), t, n);
     }
     serializeBinary() {
       var t = new $.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      b(e.M(), t, n);
+      x(e.M(), t, n);
     }
     serializeBase64String() {
       var t = new $.BinaryWriter();
@@ -7078,7 +7078,7 @@ var $ = e(ae(), 1),
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.clip || v(e.M()),
+        e.prototype.clip || b(e.M()),
         $.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
@@ -7089,16 +7089,16 @@ var $ = e(ae(), 1),
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= r(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= m(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return T(e.M(), t, n);
+      return D(e.M(), t, n);
     }
     static fromObject(t) {
-      return y(e.M(), t);
+      return w(e.M(), t);
     }
     static deserializeBinary(t) {
       let n = new $.BinaryReader(t),
@@ -7106,14 +7106,14 @@ var $ = e(ae(), 1),
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return _(e.MBF(), t, n);
+      return d(e.MBF(), t, n);
     }
     serializeBinary() {
       var t = new $.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      b(e.M(), t, n);
+      x(e.M(), t, n);
     }
     serializeBase64String() {
       var t = new $.BinaryWriter();
@@ -7127,7 +7127,7 @@ var $ = e(ae(), 1),
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.clip_id || v(e.M()),
+        e.prototype.clip_id || b(e.M()),
         $.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
@@ -7139,8 +7139,8 @@ var $ = e(ae(), 1),
           fields: {
             clip_id: {
               n: 2,
-              br: h.readFixed64String,
-              bw: C.writeFixed64String,
+              br: E.readFixed64String,
+              bw: g.writeFixed64String,
             },
           },
         }),
@@ -7148,16 +7148,16 @@ var $ = e(ae(), 1),
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= r(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= m(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return T(e.M(), t, n);
+      return D(e.M(), t, n);
     }
     static fromObject(t) {
-      return y(e.M(), t);
+      return w(e.M(), t);
     }
     static deserializeBinary(t) {
       let n = new $.BinaryReader(t),
@@ -7165,14 +7165,14 @@ var $ = e(ae(), 1),
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return _(e.MBF(), t, n);
+      return d(e.MBF(), t, n);
     }
     serializeBinary() {
       var t = new $.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      b(e.M(), t, n);
+      x(e.M(), t, n);
     }
     serializeBase64String() {
       var t = new $.BinaryWriter();
@@ -7221,7 +7221,7 @@ var $ = e(ae(), 1),
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.clip_id || v(e.M()),
+        e.prototype.clip_id || b(e.M()),
         $.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
@@ -7233,8 +7233,8 @@ var $ = e(ae(), 1),
           fields: {
             clip_id: {
               n: 2,
-              br: h.readFixed64String,
-              bw: C.writeFixed64String,
+              br: E.readFixed64String,
+              bw: g.writeFixed64String,
             },
           },
         }),
@@ -7242,16 +7242,16 @@ var $ = e(ae(), 1),
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= r(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= m(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return T(e.M(), t, n);
+      return D(e.M(), t, n);
     }
     static fromObject(t) {
-      return y(e.M(), t);
+      return w(e.M(), t);
     }
     static deserializeBinary(t) {
       let n = new $.BinaryReader(t),
@@ -7259,14 +7259,14 @@ var $ = e(ae(), 1),
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return _(e.MBF(), t, n);
+      return d(e.MBF(), t, n);
     }
     serializeBinary() {
       var t = new $.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      b(e.M(), t, n);
+      x(e.M(), t, n);
     }
     serializeBase64String() {
       var t = new $.BinaryWriter();
@@ -7280,7 +7280,7 @@ var $ = e(ae(), 1),
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.clip || v(e.M()),
+        e.prototype.clip || b(e.M()),
         $.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
@@ -7291,16 +7291,16 @@ var $ = e(ae(), 1),
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= r(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= m(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return T(e.M(), t, n);
+      return D(e.M(), t, n);
     }
     static fromObject(t) {
-      return y(e.M(), t);
+      return w(e.M(), t);
     }
     static deserializeBinary(t) {
       let n = new $.BinaryReader(t),
@@ -7308,14 +7308,14 @@ var $ = e(ae(), 1),
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return _(e.MBF(), t, n);
+      return d(e.MBF(), t, n);
     }
     serializeBinary() {
       var t = new $.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      b(e.M(), t, n);
+      x(e.M(), t, n);
     }
     serializeBase64String() {
       var t = new $.BinaryWriter();
@@ -7329,7 +7329,7 @@ var $ = e(ae(), 1),
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.recording_id || v(e.M()),
+        e.prototype.recording_id || b(e.M()),
         $.Message.initialize(this, t, 0, -1, [4], null));
     }
     static sm_m;
@@ -7341,11 +7341,11 @@ var $ = e(ae(), 1),
           fields: {
             recording_id: {
               n: 1,
-              br: h.readUint64String,
-              bw: C.writeUint64String,
+              br: E.readUint64String,
+              bw: g.writeUint64String,
             },
-            component_name: { n: 2, br: h.readString, bw: C.writeString },
-            representation_name: { n: 3, br: h.readString, bw: C.writeString },
+            component_name: { n: 2, br: E.readString, bw: g.writeString },
+            representation_name: { n: 3, br: E.readString, bw: g.writeString },
             segments_to_store: { n: 4, c: jc, r: !0, q: !0 },
           },
         }),
@@ -7353,16 +7353,16 @@ var $ = e(ae(), 1),
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= r(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= m(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return T(e.M(), t, n);
+      return D(e.M(), t, n);
     }
     static fromObject(t) {
-      return y(e.M(), t);
+      return w(e.M(), t);
     }
     static deserializeBinary(t) {
       let n = new $.BinaryReader(t),
@@ -7370,14 +7370,14 @@ var $ = e(ae(), 1),
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return _(e.MBF(), t, n);
+      return d(e.MBF(), t, n);
     }
     serializeBinary() {
       var t = new $.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      b(e.M(), t, n);
+      x(e.M(), t, n);
     }
     serializeBase64String() {
       var t = new $.BinaryWriter();
@@ -7391,7 +7391,7 @@ var $ = e(ae(), 1),
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.segments_needed || v(e.M()),
+        e.prototype.segments_needed || b(e.M()),
         $.Message.initialize(this, t, 0, -1, [1], null));
     }
     static sm_m;
@@ -7402,23 +7402,23 @@ var $ = e(ae(), 1),
           proto: e,
           fields: {
             segments_needed: { n: 1, c: Mc, r: !0, q: !0 },
-            call_again: { n: 2, br: h.readBool, bw: C.writeBool },
+            call_again: { n: 2, br: E.readBool, bw: g.writeBool },
           },
         }),
         e.sm_m
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= r(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= m(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return T(e.M(), t, n);
+      return D(e.M(), t, n);
     }
     static fromObject(t) {
-      return y(e.M(), t);
+      return w(e.M(), t);
     }
     static deserializeBinary(t) {
       let n = new $.BinaryReader(t),
@@ -7426,14 +7426,14 @@ var $ = e(ae(), 1),
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return _(e.MBF(), t, n);
+      return d(e.MBF(), t, n);
     }
     serializeBinary() {
       var t = new $.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      b(e.M(), t, n);
+      x(e.M(), t, n);
     }
     serializeBase64String() {
       var t = new $.BinaryWriter();
@@ -7447,7 +7447,7 @@ var $ = e(ae(), 1),
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.recording_id || v(e.M()),
+        e.prototype.recording_id || b(e.M()),
         $.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
@@ -7459,30 +7459,30 @@ var $ = e(ae(), 1),
           fields: {
             recording_id: {
               n: 1,
-              br: h.readUint64String,
-              bw: C.writeUint64String,
+              br: E.readUint64String,
+              bw: g.writeUint64String,
             },
-            component_name: { n: 2, br: h.readString, bw: C.writeString },
-            representation_name: { n: 3, br: h.readString, bw: C.writeString },
-            first_segment_number: { n: 4, br: h.readUint32, bw: C.writeUint32 },
-            num_segments: { n: 5, br: h.readUint32, bw: C.writeUint32 },
-            upload_result: { n: 6, br: h.readUint32, bw: C.writeUint32 },
+            component_name: { n: 2, br: E.readString, bw: g.writeString },
+            representation_name: { n: 3, br: E.readString, bw: g.writeString },
+            first_segment_number: { n: 4, br: E.readUint32, bw: g.writeUint32 },
+            num_segments: { n: 5, br: E.readUint32, bw: g.writeUint32 },
+            upload_result: { n: 6, br: E.readUint32, bw: g.writeUint32 },
           },
         }),
         e.sm_m
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= r(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= m(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return T(e.M(), t, n);
+      return D(e.M(), t, n);
     }
     static fromObject(t) {
-      return y(e.M(), t);
+      return w(e.M(), t);
     }
     static deserializeBinary(t) {
       let n = new $.BinaryReader(t),
@@ -7490,14 +7490,14 @@ var $ = e(ae(), 1),
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return _(e.MBF(), t, n);
+      return d(e.MBF(), t, n);
     }
     serializeBinary() {
       var t = new $.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      b(e.M(), t, n);
+      x(e.M(), t, n);
     }
     serializeBase64String() {
       var t = new $.BinaryWriter();
@@ -7546,7 +7546,7 @@ var $ = e(ae(), 1),
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.recording_id || v(e.M()),
+        e.prototype.recording_id || b(e.M()),
         $.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
@@ -7558,8 +7558,8 @@ var $ = e(ae(), 1),
           fields: {
             recording_id: {
               n: 1,
-              br: h.readUint64String,
-              bw: C.writeUint64String,
+              br: E.readUint64String,
+              bw: g.writeUint64String,
             },
           },
         }),
@@ -7567,16 +7567,16 @@ var $ = e(ae(), 1),
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= r(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= m(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return T(e.M(), t, n);
+      return D(e.M(), t, n);
     }
     static fromObject(t) {
-      return y(e.M(), t);
+      return w(e.M(), t);
     }
     static deserializeBinary(t) {
       let n = new $.BinaryReader(t),
@@ -7584,14 +7584,14 @@ var $ = e(ae(), 1),
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return _(e.MBF(), t, n);
+      return d(e.MBF(), t, n);
     }
     serializeBinary() {
       var t = new $.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      b(e.M(), t, n);
+      x(e.M(), t, n);
     }
     serializeBase64String() {
       var t = new $.BinaryWriter();
@@ -7605,7 +7605,7 @@ var $ = e(ae(), 1),
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.segments_needed || v(e.M()),
+        e.prototype.segments_needed || b(e.M()),
         $.Message.initialize(this, t, 0, -1, [1], null));
     }
     static sm_m;
@@ -7620,16 +7620,16 @@ var $ = e(ae(), 1),
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= r(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= m(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return T(e.M(), t, n);
+      return D(e.M(), t, n);
     }
     static fromObject(t) {
-      return y(e.M(), t);
+      return w(e.M(), t);
     }
     static deserializeBinary(t) {
       let n = new $.BinaryReader(t),
@@ -7637,14 +7637,14 @@ var $ = e(ae(), 1),
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return _(e.MBF(), t, n);
+      return d(e.MBF(), t, n);
     }
     serializeBinary() {
       var t = new $.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      b(e.M(), t, n);
+      x(e.M(), t, n);
     }
     serializeBase64String() {
       var t = new $.BinaryWriter();
@@ -7658,7 +7658,7 @@ var $ = e(ae(), 1),
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
-        e.prototype.recording_id || v(e.M()),
+        e.prototype.recording_id || b(e.M()),
         $.Message.initialize(this, t, 0, -1, [2], null));
     }
     static sm_m;
@@ -7670,8 +7670,8 @@ var $ = e(ae(), 1),
           fields: {
             recording_id: {
               n: 1,
-              br: h.readUint64String,
-              bw: C.writeUint64String,
+              br: E.readUint64String,
+              bw: g.writeUint64String,
             },
             segments_uploaded: { n: 2, c: jc, r: !0, q: !0 },
           },
@@ -7680,16 +7680,16 @@ var $ = e(ae(), 1),
       );
     }
     static MBF() {
-      return ((e.sm_mbf ||= r(e.M())), e.sm_mbf);
+      return ((e.sm_mbf ||= m(e.M())), e.sm_mbf);
     }
     toObject(t = !1) {
       return e.toObject(t, this);
     }
     static toObject(t, n) {
-      return T(e.M(), t, n);
+      return D(e.M(), t, n);
     }
     static fromObject(t) {
-      return y(e.M(), t);
+      return w(e.M(), t);
     }
     static deserializeBinary(t) {
       let n = new $.BinaryReader(t),
@@ -7697,14 +7697,14 @@ var $ = e(ae(), 1),
       return e.deserializeBinaryFromReader(r, n);
     }
     static deserializeBinaryFromReader(t, n) {
-      return _(e.MBF(), t, n);
+      return d(e.MBF(), t, n);
     }
     serializeBinary() {
       var t = new $.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
-      b(e.M(), t, n);
+      x(e.M(), t, n);
     }
     serializeBase64String() {
       var t = new $.BinaryWriter();
@@ -7752,13 +7752,13 @@ var $ = e(ae(), 1),
   Xc;
 (function (e) {
   function t(e, t, n) {
-    return e.SendMsg(`GameRecordingClip.CreateShareClip#1`, u(Ic, t, n), Lc, {
+    return e.SendMsg(`GameRecordingClip.CreateShareClip#1`, S(Ic, t, n), Lc, {
       ePrivilege: 1,
     });
   }
   e.CreateShareClip = t;
   function n(e, t, n) {
-    return e.SendMsg(`GameRecordingClip.DeleteSharedClip#1`, u(Rc, t, n), zc, {
+    return e.SendMsg(`GameRecordingClip.DeleteSharedClip#1`, S(Rc, t, n), zc, {
       ePrivilege: 1,
     });
   }
@@ -7766,7 +7766,7 @@ var $ = e(ae(), 1),
   function r(e, t, n) {
     return e.SendMsg(
       `GameRecordingClip.GetSingleSharedClip#1`,
-      u(Bc, t, n),
+      S(Bc, t, n),
       Vc,
       {
         bConstMethod: !0,
@@ -7783,7 +7783,7 @@ var Zc;
   function t(e, t, n) {
     return e.SendMsg(
       `VideoClip.BeginGameRecordingSegmentsUpload#1`,
-      u(Hc, t, n),
+      S(Hc, t, n),
       Uc,
       { ePrivilege: 1 },
     );
@@ -7792,7 +7792,7 @@ var Zc;
   function n(e, t, n) {
     return e.SendMsg(
       `VideoClip.CommitGameRecordingSegmentsUpload#1`,
-      u(Wc, t, n),
+      S(Wc, t, n),
       Gc,
       { ePrivilege: 1 },
     );
@@ -7801,14 +7801,14 @@ var Zc;
   function r(e, t, n) {
     return e.SendMsg(
       `VideoClip.GetNextBatchOfSegmentsToUpload#1`,
-      u(Kc, t, n),
+      S(Kc, t, n),
       qc,
       { ePrivilege: 1 },
     );
   }
   e.GetNextBatchOfSegmentsToUpload = r;
   function i(e, t, n) {
-    return e.SendMsg(`VideoClip.CommitSegmentUploads#1`, u(Jc, t, n), Yc, {
+    return e.SendMsg(`VideoClip.CommitSegmentUploads#1`, S(Jc, t, n), Yc, {
       ePrivilege: 1,
     });
   }
@@ -7822,19 +7822,19 @@ var Qc = `N0YgUOFrVbA-`,
   rl = `miEfWFJ-lNg-`;
 function il(e) {
   let { previewURL: t } = e,
-    [n, r] = R.useState(!1);
+    [n, r] = B.useState(!1);
   return n
-    ? (0, z.jsx)(al, { ...e })
-    : (0, z.jsxs)(`div`, {
+    ? (0, V.jsx)(al, { ...e })
+    : (0, V.jsxs)(`div`, {
         className: el,
         onClick: () => {
           r(!0);
         },
         children: [
-          (0, z.jsx)(`img`, { className: tl, src: t }),
-          (0, z.jsx)(`div`, {
+          (0, V.jsx)(`img`, { className: tl, src: t }),
+          (0, V.jsx)(`div`, {
             className: nl,
-            children: (0, z.jsx)(wt, { className: rl }),
+            children: (0, V.jsx)(st, { className: rl }),
           }),
         ],
       });
@@ -7843,8 +7843,8 @@ function al(e) {
   let { clipID: t } = e,
     n = sl(t);
   return n.data
-    ? (0, z.jsx)(ll, { clip: n.data, mode: kn.ChatClip })
-    : (0, z.jsx)(`div`, { style: { color: `white` }, children: `Loading...` });
+    ? (0, V.jsx)(ll, { clip: n.data, mode: Dn.ChatClip })
+    : (0, V.jsx)(`div`, { style: { color: `white` }, children: `Loading...` });
 }
 function ol(e, t) {
   return {
@@ -7856,16 +7856,16 @@ function ol(e, t) {
   };
 }
 function sl(e) {
-  let t = be();
-  return Re({
+  let t = Ae();
+  return Ue({
     queryKey: [`grclip`, e],
     queryFn: async () => {
-      let n = ie.Init(Bc);
+      let n = re.Init(Bc);
       n.Body().set_clip_id(e);
       let r = await Xc.GetSingleSharedClip(t, n);
       if (r.GetEResult() != 1)
         throw (
-          I(`GetSingleSharedClip failed`),
+          R(`GetSingleSharedClip failed`),
           r.DEBUG_LogToConsole(),
           Error(`Failed to load clip with result: ${r.GetEResult()}`)
         );
@@ -7873,7 +7873,7 @@ function sl(e) {
         a = [];
       if (i.video_ids.length == 0)
         throw (
-          I(`No video ids in clip`, e),
+          R(`No video ids in clip`, e),
           r.DEBUG_LogToConsole(),
           Error(`No video ids in clip`)
         );
@@ -7893,8 +7893,8 @@ function sl(e) {
   });
 }
 function cl(e) {
-  let t = R.useMemo(() => Mt(e), [e]),
-    n = R.useCallback(
+  let t = B.useMemo(() => Dt(e), [e]),
+    n = B.useCallback(
       (t) => {
         for (let n of e.timelines)
           for (let e of n.recordings)
@@ -7903,29 +7903,29 @@ function cl(e) {
       [e],
     );
   return (
-    R.useEffect(() => () => t && t.release(), [t]),
+    B.useEffect(() => () => t && t.release(), [t]),
     { loader: t.loader, fnGetManifest: n }
   );
 }
 function ll(e) {
   let { clip: t, mode: n } = e,
     { loader: r, fnGetManifest: i } = cl(t);
-  return (0, z.jsx)(z.Fragment, {
-    children: (0, z.jsx)(Fn, {
+  return (0, V.jsx)(V.Fragment, {
+    children: (0, V.jsx)(Nn, {
       loader: r,
       fnGetManifest: i,
       mode: n,
-      children: (0, z.jsxs)(`div`, {
+      children: (0, V.jsxs)(`div`, {
         className: Qc,
         children: [
-          (0, z.jsx)(`div`, {
+          (0, V.jsx)(`div`, {
             className: $c,
-            children: (0, z.jsx)(Nl, {
+            children: (0, V.jsx)(Nl, {
               positionAbsolute: !1,
-              autoPlay: n != kn.ChatClip,
+              autoPlay: n != Dn.ChatClip,
             }),
           }),
-          (0, z.jsx)(Cc, { loader: r }),
+          (0, V.jsx)(Cc, { loader: r }),
         ],
       }),
     }),
@@ -7946,13 +7946,13 @@ var ul = `KQ-hi7DkQBE-`,
   Sl = `gtWJUpDp-gM-`,
   Cl = parseInt(_l);
 function wl() {
-  let e = V(),
-    t = j(() => e.GetDisplayHighlightEntry()),
-    [n, r] = (0, R.useState)(null),
-    i = R.useRef(0);
+  let e = U(),
+    t = N(() => e.GetDisplayHighlightEntry()),
+    [n, r] = (0, B.useState)(null),
+    i = B.useRef(0);
   return (
-    (0, R.useEffect)(() => {
-      if (!t?.entry || tn(t.entry) || cn(t.entry)) r(null);
+    (0, B.useEffect)(() => {
+      if (!t?.entry || $t(t.entry) || on(t.entry)) r(null);
       else
         return (
           r(t.entry),
@@ -7965,47 +7965,47 @@ function wl() {
           () => window.clearTimeout(i.current)
         );
     }, [t, e]),
-    n ? (0, z.jsx)(Tl, { entry: n }) : null
+    n ? (0, V.jsx)(Tl, { entry: n }) : null
   );
 }
 function Tl(e) {
   let { entry: t } = e,
-    n = V(),
-    r = j(() => n.GetGameID()),
+    n = U(),
+    r = N(() => n.GetGameID()),
     i = n.GetGameRecordingVideo(),
-    a = j(() => n.GetRecordingID()),
-    o = j(() => i.IsInitialized()),
+    a = N(() => n.GetRecordingID()),
+    o = N(() => i.IsInitialized()),
     s = i.GetVideoHeight(),
     c = i.GetVideoWidth(),
     l = a && o && s > 0 && c > 0 ? { height: s, width: c } : {},
     u;
   return (
-    Zt(t)
-      ? (u = (0, z.jsx)(El, { entry: t, strGameID: r }))
-      : N(t)
-        ? (u = (0, z.jsx)(
+    Yt(t)
+      ? (u = (0, V.jsx)(El, { entry: t, strGameID: r }))
+      : F(t)
+        ? (u = (0, V.jsx)(
             Dl,
             {
               entry: t,
               strMarkerIcon: t.icon,
-              title: t.title ? t.title : w(`#Marker_UserMarker_Title`),
+              title: t.title ? t.title : C(`#Marker_UserMarker_Title`),
               description: t.description || ``,
             },
             t.id,
           ))
-        : nn(t)
-          ? (u = (0, z.jsx)(
+        : en(t)
+          ? (u = (0, V.jsx)(
               Dl,
               {
                 entry: t,
                 strMarkerIcon: t.icon,
-                title: w(`#MediaManager_ItemType_Screenshot`),
+                title: C(`#MediaManager_ItemType_Screenshot`),
                 description: ``,
               },
               t.id,
             ))
-          : $t(t) &&
-            (u = (0, z.jsx)(
+          : Zt(t) &&
+            (u = (0, V.jsx)(
               Dl,
               {
                 entry: t,
@@ -8015,15 +8015,15 @@ function Tl(e) {
               },
               t.id,
             )),
-    (0, z.jsx)(`div`, { className: vl, style: l, children: u })
+    (0, V.jsx)(`div`, { className: vl, style: l, children: u })
   );
 }
 function El(e) {
   let { entry: t, strGameID: n } = e,
-    r = new O(n),
-    i = Ct(r.GetAppID(), t.achievement_name);
+    r = new ge(n),
+    i = se(r.GetAppID(), t.achievement_name);
   return i
-    ? (0, z.jsx)(
+    ? (0, V.jsx)(
         Dl,
         {
           entry: t,
@@ -8037,20 +8037,20 @@ function El(e) {
 }
 function Dl(e) {
   let { entry: t, strMarkerIcon: n, title: r, description: i } = e;
-  return (0, z.jsx)(`div`, {
+  return (0, V.jsx)(`div`, {
     className: yl,
-    children: (0, z.jsxs)(`div`, {
+    children: (0, V.jsxs)(`div`, {
       className: bl,
       children: [
-        (0, z.jsx)(`div`, {
+        (0, V.jsx)(`div`, {
           className: xl,
-          children: (0, z.jsx)(Wn, { entry: t, strMarkerIcon: n }),
+          children: (0, V.jsx)(Hn, { entry: t, strMarkerIcon: n }),
         }),
-        (0, z.jsxs)(`div`, {
+        (0, V.jsxs)(`div`, {
           className: Sl,
           children: [
-            r && (0, z.jsx)(`div`, { className: `_2T-PgLx6Dr4-`, children: r }),
-            i && (0, z.jsx)(`div`, { className: `bBDKWYyxu48-`, children: i }),
+            r && (0, V.jsx)(`div`, { className: `_2T-PgLx6Dr4-`, children: r }),
+            i && (0, V.jsx)(`div`, { className: `bBDKWYyxu48-`, children: i }),
           ],
         }),
       ],
@@ -8062,17 +8062,17 @@ var Ol = `2000ms`,
   Al = `_-5QSadyUEvk-`,
   jl = parseInt(Ol);
 function Ml() {
-  let e = V(),
+  let e = U(),
     t = e.GetGameRecordingVideo(),
-    n = j(() => e.GetRecordingID()),
-    r = j(() => t.IsInitialized()),
+    n = N(() => e.GetRecordingID()),
+    r = N(() => t.IsInitialized()),
     i = t.GetVideoHeight(),
     a = t.GetVideoWidth(),
     o = n && r && i > 0 && a > 0 ? { height: i, width: a } : {},
-    s = R.useRef(0),
-    c = j(() => e.GetRelativeTimeForDisplay()),
-    l = j(() => e.GetGameRecordingVideo().IsInitialized()),
-    u = (0, R.useMemo)(() => {
+    s = B.useRef(0),
+    c = N(() => e.GetRelativeTimeForDisplay()),
+    l = N(() => e.GetGameRecordingVideo().IsInitialized()),
+    u = (0, B.useMemo)(() => {
       if (isNaN(c) || !l) return null;
       let t = e.ConvertGlobalOffsetToTimelineRelativeOffset(c);
       if (t && e.GetIsActiveTimeline(t.strTimelineID)) {
@@ -8080,12 +8080,12 @@ function Ml() {
           t.strTimelineID,
           t.nTimelineOffsetMS.valMS,
         );
-        return ce(n / 1e3, !1, !0);
+        return h(n / 1e3, !1, !0);
       }
       return null;
     }, [l, c, e]);
   return (
-    (0, R.useEffect)(() => {
+    (0, B.useEffect)(() => {
       if (!isNaN(c))
         return (
           (s.current = window.setTimeout(() => {
@@ -8096,10 +8096,10 @@ function Ml() {
     }, [c, e]),
     isNaN(c)
       ? null
-      : (0, z.jsx)(`div`, {
+      : (0, V.jsx)(`div`, {
           className: kl,
           style: o,
-          children: (0, z.jsx)(`div`, { className: Al, children: u }, u),
+          children: (0, V.jsx)(`div`, { className: Al, children: u }, u),
         })
   );
 }
@@ -8111,215 +8111,215 @@ function Nl(e) {
       style: i,
       fullscreen: a,
     } = e,
-    o = V(),
-    s = Sn(o.StopPlayback, o.SetVideoElement),
+    o = U(),
+    s = bn(o.StopPlayback, o.SetVideoElement),
     c = o.GetGameRecordingVideo(),
-    l = j(() => o.GetRecordingID()),
-    u = j(() => c.GetPlaybackError()),
-    d = j(() => o.GetRecordingMode() === `Overlay`),
+    l = N(() => o.GetRecordingID()),
+    u = N(() => c.GetPlaybackError()),
+    d = N(() => o.GetRecordingMode() === `Overlay`),
     f = Pl(),
-    p = Tr(),
-    h = u || !l,
-    g = R.useRef(void 0),
-    _ = se(s, r),
-    v = Fi();
-  function y() {
+    p = Cr(),
+    m = u || !l,
+    h = B.useRef(void 0),
+    g = ae(s, r),
+    _ = Pi();
+  function v() {
     l && o.TogglePlayPause();
   }
-  function ee() {
+  function y() {
     l && a && a.fnToggleFullscreen();
   }
-  let b = R.useCallback(
+  let b = B.useCallback(
       (e) => {
-        h ||
-          v(e, { bDisableMouseOverlay: !0, bForcePopup: !0, bAlwaysOnTop: !0 });
+        m ||
+          _(e, { bDisableMouseOverlay: !0, bForcePopup: !0, bAlwaysOnTop: !0 });
       },
-      [h, v],
+      [m, _],
     ),
-    x = !m.IN_STEAMUI && !!e.autoPlay,
+    x = !oe.IN_STEAMUI && !!e.autoPlay,
     S = A(
       ul,
-      h && `_3P0prb9XLTM-`,
+      m && `_3P0prb9XLTM-`,
       n && `YECphMawhtQ-`,
       p && `gzjiwBe8B5g-`,
       d && `NluAI6IOvZc-`,
       f && `_6MZt8I3nnWM-`,
     );
-  return (0, z.jsxs)(`div`, {
-    ref: g,
+  return (0, V.jsxs)(`div`, {
+    ref: h,
     className: S,
-    onClick: y,
+    onClick: v,
     onContextMenu: b,
     style: i,
-    onDoubleClick: ee,
+    onDoubleClick: y,
     children: [
-      (0, z.jsx)(`video`, {
-        ref: _,
+      (0, V.jsx)(`video`, {
+        ref: g,
         controls: !1,
         muted: t,
         autoPlay: x,
         playsInline: x,
       }),
-      (0, z.jsx)(Rl, { player: c }),
-      (0, z.jsx)(Fl, {}),
-      (0, z.jsx)(Il, {}),
-      (0, z.jsx)(Ll, {}),
-      !l && (0, z.jsx)(zl, {}),
-      (0, z.jsx)(wl, {}),
-      (0, z.jsx)(Ml, {}),
+      (0, V.jsx)(Rl, { player: c }),
+      (0, V.jsx)(Fl, {}),
+      (0, V.jsx)(Il, {}),
+      (0, V.jsx)(Ll, {}),
+      !l && (0, V.jsx)(zl, {}),
+      (0, V.jsx)(wl, {}),
+      (0, V.jsx)(Ml, {}),
     ],
   });
 }
 function Pl() {
-  let e = V(),
-    t = j(() => e.GetGlobalMSPlaytime()),
-    { nGlobalEndMS: n, nGlobalStartMS: r } = vr(),
+  let e = U(),
+    t = N(() => e.GetGlobalMSPlaytime()),
+    { nGlobalEndMS: n, nGlobalStartMS: r } = gr(),
     i = e.GetGameRecordingVideo();
-  return j(() => i.GetPlaybackError()) || !t || !r || !n
+  return N(() => i.GetPlaybackError()) || !t || !r || !n
     ? !1
     : t.valMS >= r.valMS && t.valMS <= n.valMS;
 }
 function Fl() {
-  let e = V(),
-    t = Ve.Get().IsDebugLogEnabled(`GR`),
-    n = j(() => e.GetPlaybackStats());
+  let e = U(),
+    t = xe.Get().IsDebugLogEnabled(`GR`),
+    n = N(() => e.GetPlaybackStats());
   return !t || !n
     ? null
-    : (0, z.jsxs)(`div`, {
+    : (0, V.jsxs)(`div`, {
         className: ml,
         children: [
-          (0, z.jsxs)(`div`, {
+          (0, V.jsxs)(`div`, {
             children: [
-              (0, z.jsx)(`span`, { children: `Average Seek MS: ` }),
-              (0, z.jsx)(`span`, { children: n.nMean.toFixed(3) }),
+              (0, V.jsx)(`span`, { children: `Average Seek MS: ` }),
+              (0, V.jsx)(`span`, { children: n.nMean.toFixed(3) }),
             ],
           }),
-          (0, z.jsxs)(`div`, {
+          (0, V.jsxs)(`div`, {
             children: [
-              (0, z.jsx)(`span`, { children: `StdDev Seek MS: ` }),
-              (0, z.jsx)(`span`, { children: n.nStdDev.toFixed(3) }),
+              (0, V.jsx)(`span`, { children: `StdDev Seek MS: ` }),
+              (0, V.jsx)(`span`, { children: n.nStdDev.toFixed(3) }),
             ],
           }),
-          (0, z.jsxs)(`div`, {
+          (0, V.jsxs)(`div`, {
             children: [
-              (0, z.jsx)(`span`, { children: `Slowest Seek MS: ` }),
-              (0, z.jsx)(`span`, { children: n.nMax.toFixed(3) }),
+              (0, V.jsx)(`span`, { children: `Slowest Seek MS: ` }),
+              (0, V.jsx)(`span`, { children: n.nMax.toFixed(3) }),
             ],
           }),
-          (0, z.jsxs)(`div`, {
+          (0, V.jsxs)(`div`, {
             children: [
-              (0, z.jsx)(`span`, { children: `Fastest Seek MS: ` }),
-              (0, z.jsx)(`span`, { children: n.nMin.toFixed(3) }),
+              (0, V.jsx)(`span`, { children: `Fastest Seek MS: ` }),
+              (0, V.jsx)(`span`, { children: n.nMin.toFixed(3) }),
             ],
           }),
-          (0, z.jsxs)(`div`, {
+          (0, V.jsxs)(`div`, {
             children: [
-              (0, z.jsx)(`span`, { children: `# Seeks: ` }),
-              (0, z.jsx)(`span`, { children: n.nLength }),
+              (0, V.jsx)(`span`, { children: `# Seeks: ` }),
+              (0, V.jsx)(`span`, { children: n.nLength }),
             ],
           }),
-          (0, z.jsxs)(`div`, {
+          (0, V.jsxs)(`div`, {
             children: [
-              (0, z.jsx)(`span`, { children: `Last Val: ` }),
-              (0, z.jsx)(`span`, { children: n.nLastVal.toFixed(3) }),
+              (0, V.jsx)(`span`, { children: `Last Val: ` }),
+              (0, V.jsx)(`span`, { children: n.nLastVal.toFixed(3) }),
             ],
           }),
         ],
       });
 }
 function Il() {
-  let e = Ve.Get().IsDebugLogEnabled(`GR`),
-    t = V();
-  j(() => {
+  let e = xe.Get().IsDebugLogEnabled(`GR`),
+    t = U();
+  N(() => {
     t.GetGlobalMSPlaytime();
   });
-  let n = Co();
+  let n = So();
   return !e || !n
     ? null
-    : (0, z.jsxs)(`div`, {
+    : (0, V.jsxs)(`div`, {
         className: hl,
         children: [
-          (0, z.jsxs)(`div`, {
+          (0, V.jsxs)(`div`, {
             children: [
-              (0, z.jsx)(`span`, { children: `Avg Thumbnail Load MS: ` }),
-              (0, z.jsx)(`span`, { children: n.nMean.toFixed(3) }),
+              (0, V.jsx)(`span`, { children: `Avg Thumbnail Load MS: ` }),
+              (0, V.jsx)(`span`, { children: n.nMean.toFixed(3) }),
             ],
           }),
-          (0, z.jsxs)(`div`, {
+          (0, V.jsxs)(`div`, {
             children: [
-              (0, z.jsx)(`span`, { children: `StdDev Thumbnail Load MS: ` }),
-              (0, z.jsx)(`span`, { children: n.nStdDev.toFixed(3) }),
+              (0, V.jsx)(`span`, { children: `StdDev Thumbnail Load MS: ` }),
+              (0, V.jsx)(`span`, { children: n.nStdDev.toFixed(3) }),
             ],
           }),
-          (0, z.jsxs)(`div`, {
+          (0, V.jsxs)(`div`, {
             children: [
-              (0, z.jsx)(`span`, { children: `Slowest Thumbnail Load MS: ` }),
-              (0, z.jsx)(`span`, { children: n.nMax.toFixed(3) }),
+              (0, V.jsx)(`span`, { children: `Slowest Thumbnail Load MS: ` }),
+              (0, V.jsx)(`span`, { children: n.nMax.toFixed(3) }),
             ],
           }),
-          (0, z.jsxs)(`div`, {
+          (0, V.jsxs)(`div`, {
             children: [
-              (0, z.jsx)(`span`, { children: `Fastest Thumbnail Load MS: ` }),
-              (0, z.jsx)(`span`, { children: n.nMin.toFixed(3) }),
+              (0, V.jsx)(`span`, { children: `Fastest Thumbnail Load MS: ` }),
+              (0, V.jsx)(`span`, { children: n.nMin.toFixed(3) }),
             ],
           }),
-          (0, z.jsxs)(`div`, {
+          (0, V.jsxs)(`div`, {
             children: [
-              (0, z.jsx)(`span`, { children: `# Loaded: ` }),
-              (0, z.jsx)(`span`, { children: n.nLength }),
+              (0, V.jsx)(`span`, { children: `# Loaded: ` }),
+              (0, V.jsx)(`span`, { children: n.nLength }),
             ],
           }),
-          (0, z.jsxs)(`div`, {
+          (0, V.jsxs)(`div`, {
             children: [
-              (0, z.jsx)(`span`, { children: `Last Load: ` }),
-              (0, z.jsx)(`span`, { children: n.nLastVal.toFixed(3) }),
+              (0, V.jsx)(`span`, { children: `Last Load: ` }),
+              (0, V.jsx)(`span`, { children: n.nLastVal.toFixed(3) }),
             ],
           }),
         ],
       });
 }
 function Ll() {
-  let e = V(),
+  let e = U(),
     t = e.GetGameRecordingVideo(),
     n = t.GetVideoHeight(),
-    r = j(() => t.BVideoElementWaiting()),
-    i = j(() => t.IsPaused()),
-    a = j(() => t.GetPlaybackError()),
-    o = j(() => t.IsInitialized());
-  return !j(() => e.GetRecordingID()) || (o && !r) || a || i
+    r = N(() => t.BVideoElementWaiting()),
+    i = N(() => t.IsPaused()),
+    a = N(() => t.GetPlaybackError()),
+    o = N(() => t.IsInitialized());
+  return !N(() => e.GetRecordingID()) || (o && !r) || a || i
     ? null
-    : (0, z.jsx)(`div`, {
+    : (0, V.jsx)(`div`, {
         className: gl,
         style: { height: n },
-        children: (0, z.jsx)(ft, {}),
+        children: (0, V.jsx)(yt, {}),
       });
 }
 function Rl(e) {
   let { player: t } = e,
-    n = j(() => t.GetPlaybackError()),
+    n = N(() => t.GetPlaybackError()),
     r = ``;
   switch (n) {
-    case xn.DownloadFailed:
-    case xn.PlaybackError:
-    case xn.MediaTypeError:
+    case yn.DownloadFailed:
+    case yn.PlaybackError:
+    case yn.MediaTypeError:
       r = `#GameRecording_PlayerError_Generic`;
   }
   return r
-    ? (0, z.jsx)(`div`, {
+    ? (0, V.jsx)(`div`, {
         className: dl,
-        children: (0, z.jsx)(`div`, { className: void 0, children: w(r) }),
+        children: (0, V.jsx)(`div`, { className: void 0, children: C(r) }),
       })
     : null;
 }
 function zl() {
-  let e = V(),
-    t = j(() => e.GetGamepadMode()),
-    { onNavigateToClip: n, onNavigateToFAQ: r } = K(),
-    i = j(() => e.GetGlobalMSPlaytime()),
+  let e = U(),
+    t = N(() => e.GetGamepadMode()),
+    { onNavigateToClip: n, onNavigateToFAQ: r } = J(),
+    i = N(() => e.GetGlobalMSPlaytime()),
     a = e.GetClosestPreviousRecordingForGlobalMS(i),
     o = e.GetClosestNextRecordingForGlobalMS(i),
-    s = j(() => e.GetClipsAtGlobalMS(i)),
-    c = (0, R.useCallback)(
+    s = N(() => e.GetClipsAtGlobalMS(i)),
+    c = (0, B.useCallback)(
       (t) => {
         if (a) {
           let n = Math.max(parseInt(a.duration_ms) - 500, 0);
@@ -8329,7 +8329,7 @@ function zl() {
       },
       [e, a],
     ),
-    l = (0, R.useCallback)(
+    l = (0, B.useCallback)(
       (t) => {
         o &&
           (e.SetPlaytimeFromRecordingOffset(o.recording_id, 0),
@@ -8337,10 +8337,10 @@ function zl() {
       },
       [e, o],
     ),
-    u = (0, R.useCallback)(
+    u = (0, B.useCallback)(
       (e) => {
         s.length > 0 &&
-          (D.ReportTrackedAction(
+          (M.ReportTrackedAction(
             `/GameRecording/Tooltip/ViewClip/PlayerNoContent`,
           ),
           n(s[0].strClipID),
@@ -8348,63 +8348,63 @@ function zl() {
       },
       [s, n],
     );
-  return (0, z.jsxs)(`div`, {
+  return (0, V.jsxs)(`div`, {
     className: dl,
     children: [
-      (0, z.jsx)(`div`, {
+      (0, V.jsx)(`div`, {
         className: fl,
-        children: w(`#GameRecording_PlayerNoContent`),
+        children: C(`#GameRecording_PlayerNoContent`),
       }),
-      (0, z.jsx)(`div`, {
+      (0, V.jsx)(`div`, {
         className: pl,
-        children: oe(
+        children: te(
           `#GameRecording_PlayerNoContentDescription`,
-          (0, z.jsx)(qe, { href: `#`, onClick: r }),
+          (0, V.jsx)(Bt, { href: `#`, onClick: r }),
         ),
       }),
       !t &&
-        (0, z.jsxs)(`div`, {
+        (0, V.jsxs)(`div`, {
           className: `pvmcYqcba9M-`,
           children: [
-            (0, z.jsx)(E, {
+            (0, V.jsx)(k, {
               direction: `bottom`,
-              toolTipContent: w(
+              toolTipContent: C(
                 a
                   ? `#GameRecording_PlayerNoContentJumpPrevious_tooltip`
                   : `#GameRecording_PlayerNoContentJumpNoContent_tooltip`,
               ),
-              children: (0, z.jsx)(pt, {
+              children: (0, V.jsx)(Fe, {
                 className: A(`tZ0QBApivQk-`, void 0, !a && `anur1mdo7JE-`),
                 onClick: c,
                 onActivate: c,
-                children: w(`#GameRecording_PlayerNoContentJumpPrevious`),
+                children: C(`#GameRecording_PlayerNoContentJumpPrevious`),
               }),
             }),
             s.length > 0 &&
-              (0, z.jsx)(E, {
+              (0, V.jsx)(k, {
                 direction: `bottom`,
-                toolTipContent: w(
+                toolTipContent: C(
                   `#GameRecording_PlayerNoContentSeeClip_tooltip`,
                 ),
-                children: (0, z.jsx)(pt, {
+                children: (0, V.jsx)(Fe, {
                   onClick: u,
                   onActivate: u,
                   className: A(`tZ0QBApivQk-`, void 0),
-                  children: w(`#GameRecording_PlayerNoContentSeeClip`),
+                  children: C(`#GameRecording_PlayerNoContentSeeClip`),
                 }),
               }),
-            (0, z.jsx)(E, {
+            (0, V.jsx)(k, {
               direction: `bottom`,
-              toolTipContent: w(
+              toolTipContent: C(
                 o
                   ? `#GameRecording_PlayerNoContentJumpNext_tooltip`
                   : `#GameRecording_PlayerNoContentJumpNoContent_tooltip`,
               ),
-              children: (0, z.jsx)(pt, {
+              children: (0, V.jsx)(Fe, {
                 className: A(`tZ0QBApivQk-`, void 0, !o && `anur1mdo7JE-`),
                 onClick: l,
                 onActivate: l,
-                children: w(`#GameRecording_PlayerNoContentJumpNext`),
+                children: C(`#GameRecording_PlayerNoContentJumpNext`),
               }),
             }),
           ],

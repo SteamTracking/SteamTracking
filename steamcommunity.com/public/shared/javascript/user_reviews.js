@@ -1,5 +1,6 @@
 
 var g_dialogSavedHardware;
+var g_bListeningForBrowserViewMessages = false;
 function BrowserViewHandleMessageFromParent( strMessage, strArguments )
 {
 	if ( strMessage == 'OnCloseSaveHardwareDialog' )
@@ -13,7 +14,11 @@ function OnAddNewHardware()
 	if ( Steam.BIsUserInSteamClient() && ( Steam.GetClientPackageVersion() == 0 || Steam.GetClientPackageVersion() >= 1770934110 ) )
 	{
 		g_dialogSavedHardware.Dismiss();
-		window.SteamClient.BrowserView.RegisterForMessageFromParent( BrowserViewHandleMessageFromParent );
+		if ( !g_bListeningForBrowserViewMessages )
+		{
+			RegisterForMessageFromParent( BrowserViewHandleMessageFromParent );
+			g_bListeningForBrowserViewMessages = true;
+		}
 		window.SteamClient.BrowserView.PostMessageToParent( 'ShowSavedHardwareDialog', '' );
 	}
 	else

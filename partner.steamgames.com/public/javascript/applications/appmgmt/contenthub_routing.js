@@ -2,7 +2,7 @@
  ****/
 
 import { At as e, cn as t, rt as n, vt as r } from "./chunk~de7f2df91c.js";
-import { I as i } from "./chunk~25a6634263.js";
+import { O as i } from "./chunk~25a6634263.js";
 import {
   Bt as a,
   Ft as o,
@@ -11,18 +11,18 @@ import {
   Kt as l,
   Wt as u,
   Xt as d,
-  da as f,
-  en as p,
-  f as m,
-  gr as h,
-  h as g,
-  in as _,
-  l as v,
-  nn as y,
-  on as b,
+  en as f,
+  f as p,
+  h as m,
+  in as ee,
+  l as h,
+  nn as g,
+  on as _,
+  tr as v,
 } from "./chunk~1fa4b8f2ff.js";
-import { a as ee, r as x, t as te } from "./chunk~44f252525d.js";
-import { r as ne, t as re } from "./chunk~9fc22a4638.js";
+import { C as y } from "./chunk~31ad425656.js";
+import { r as te, t as b } from "./chunk~9fc22a4638.js";
+import { a as ne, r as x, t as re } from "./chunk~44f252525d.js";
 import { t as ie } from "./chunk~c12081e677.js";
 import { r as ae } from "./chunk~8681f5c764.js";
 import { t as oe } from "./chunk~f4e4ed5c17.js";
@@ -76,11 +76,11 @@ function se(e) {
     default:
       throw `Invalid content descriptor.`;
   }
-  return f(t);
+  return y(t);
 }
 function ce(e) {
-  return (0, q.jsx)(te, {
-    message: (e) => !k() || f(`#Generel_Discard_Warning`),
+  return (0, q.jsx)(re, {
+    message: (e) => !k() || y(`#Generel_Discard_Warning`),
   });
 }
 var le = `ZPIxJReBVKs-`,
@@ -140,9 +140,9 @@ var le = `ZPIxJReBVKs-`,
             (0, q.jsxs)(`div`, {
               className: ue,
               children: [
-                (0, q.jsx)(b, {
+                (0, q.jsx)(_, {
                   onClick: () =>
-                    g(
+                    m(
                       (0, q.jsx)(Ee, {
                         categories: e,
                         onSave: () => {
@@ -154,12 +154,12 @@ var le = `ZPIxJReBVKs-`,
                   children: a
                     ? (0, q.jsx)(q.Fragment, { children: `Save` })
                     : (0, q.jsxs)(q.Fragment, {
-                        children: [(0, q.jsx)(h, {}), `Saved`],
+                        children: [(0, q.jsx)(v, {}), `Saved`],
                       }),
                 }),
                 (0, q.jsx)(s, {
                   onClick: () =>
-                    g((0, q.jsx)(De, { onPublish: () => l(!1) }), window),
+                    m((0, q.jsx)(De, { onPublish: () => l(!1) }), window),
                   children: `Publish`,
                 }),
               ],
@@ -242,7 +242,7 @@ function xe(e) {
         (0, q.jsxs)(`a`, {
           onClick: (e) => l(e, t),
           children: [
-            (0, q.jsx)(`b`, { children: t.loc_token ? f(t.loc_token) : `` }),
+            (0, q.jsx)(`b`, { children: t.loc_token ? y(t.loc_token) : `` }),
             t.loc_token ? ` (` + t.handle + `)` : t.handle,
           ],
         }),
@@ -292,7 +292,7 @@ function Se(e) {
       [],
     ),
     d = K.useCallback((e) => i((t) => ({ ...t, content_descriptors: e })), [i]);
-  return (0, q.jsxs)(m, {
+  return (0, q.jsxs)(p, {
     title: `Edit Category (ID ${r.id})`,
     bAllowFullSize: !0,
     onCancel: n,
@@ -318,7 +318,7 @@ function Se(e) {
                   onChange: (e) =>
                     i((t) => ({ ...t, loc_token: e.target.value })),
                 }),
-                r.loc_token && (0, q.jsx)(u, { children: f(r.loc_token) }),
+                r.loc_token && (0, q.jsx)(u, { children: y(r.loc_token) }),
                 (0, q.jsx)(a, {
                   label: `Description Loc Token`,
                   tooltip: `A localized token explaining this content hub to customers`,
@@ -327,7 +327,7 @@ function Se(e) {
                     i((t) => ({ ...t, description_loc_token: e.target.value })),
                 }),
                 r.description_loc_token &&
-                  (0, q.jsx)(u, { children: f(r.description_loc_token) }),
+                  (0, q.jsx)(u, { children: y(r.description_loc_token) }),
               ],
             }),
             (0, q.jsx)(l, {
@@ -366,8 +366,8 @@ function Se(e) {
           ],
         }),
       }),
-      (0, q.jsx)(p, {
-        children: (0, q.jsx)(_, {
+      (0, q.jsx)(f, {
+        children: (0, q.jsx)(ee, {
           onCancel: n,
           onOK: () => {
             (t(r), n());
@@ -466,7 +466,7 @@ function we(e) {
     n = L(t.must, t.any, t.mustnot);
   if (!n)
     return (0, q.jsx)(C, {
-      string: f(`#Loading`),
+      string: y(`#Loading`),
       position: `center`,
       size: `medium`,
     });
@@ -554,7 +554,7 @@ var Q = K.memo(function (e) {
   return (0, q.jsxs)(`div`, {
     className: _e,
     children: [
-      (0, q.jsx)(y, { children: i }),
+      (0, q.jsx)(g, { children: i }),
       (0, q.jsx)(G, {
         bDisabled: !0,
         items: t[r] ?? [],
@@ -619,7 +619,7 @@ function Ee(e) {
         e ? a(e.strErrorMsg) : (n(), r && r());
       });
     }, [t, r, n]),
-    (0, q.jsx)(v, {
+    (0, q.jsx)(h, {
       strTitle: `Saving`,
       bAlertDialog: !0,
       bDisableBackgroundDismiss: !0,
@@ -642,7 +642,7 @@ function De(e) {
           e ? o(e.strErrorMsg) : (t(), i(!1), n && n());
         });
     }, [r, n, t]),
-    (0, q.jsx)(v, {
+    (0, q.jsx)(h, {
       strTitle: r ? `Publishing` : `Really Publish?`,
       strDescription:
         !r && `Publishing will make your changes immediately visible to users.`,
@@ -667,11 +667,11 @@ function De(e) {
 }
 var $ = { ContentHubCategories: () => `/categories/` };
 function Oe(e) {
-  return (0, q.jsxs)(re, {
-    basename: ne() + `admin/store/contenthub/`,
+  return (0, q.jsxs)(b, {
+    basename: te() + `admin/store/contenthub/`,
     children: [
       (0, q.jsx)(ce, {}),
-      (0, q.jsxs)(ee, {
+      (0, q.jsxs)(ne, {
         children: [
           (0, q.jsx)(x, { path: $.ContentHubCategories(), component: ve }),
           (0, q.jsx)(x, { component: w }),

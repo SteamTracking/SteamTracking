@@ -7,13 +7,13 @@ import { t as r } from "./chunk~684e72ad45.js";
 import "./chunk~8681f5c764.js";
 import { i } from "./chunk~2f085f1384.js";
 import {
-  Bn as a,
-  Fc as o,
-  bn as s,
-  hs as c,
-  jc as l,
-  sb as u,
-  zo as d,
+  Eb as a,
+  Jc as o,
+  Mn as s,
+  Ms as c,
+  Qc as l,
+  Qn as u,
+  ts as d,
 } from "./main.js";
 var f = e(t(), 1),
   p = n(),
@@ -44,8 +44,8 @@ function x(e) {
     c = f.useCallback(() => {
       n && r + 1 >= o ? i(0) : i(r + 1);
     }, [r, n, o]);
-  return (0, p.jsxs)(a, {
-    title: u(`#SaleTech_Screenshot_Viewer`),
+  return (0, p.jsxs)(u, {
+    title: a(`#SaleTech_Screenshot_Viewer`),
     bAllowFullSize: !0,
     bOKDisabled: !0,
     closeModal: t,
@@ -72,16 +72,16 @@ function S(e) {
     index: t,
     numElements: n,
     fnForward: i,
-    fnBackwards: a,
-    fnClose: s,
-    bCircular: c,
+    fnBackwards: s,
+    fnClose: c,
+    bCircular: u,
   } = e;
-  (r(`ArrowLeft`, () => a?.(), !0, !0),
-    r(`Left`, () => a?.(), !0, !0),
+  (r(`ArrowLeft`, () => s?.(), !0, !0),
+    r(`Left`, () => s?.(), !0, !0),
     r(`ArrowRight`, () => i?.(), !0, !0),
     r(`Right`, () => i?.(), !0, !0),
-    r(`Escape`, () => s && s(), !0, !0),
-    r(`Esc`, () => s && s(), !0, !0));
+    r(`Escape`, () => c && c(), !0, !0),
+    r(`Esc`, () => c && c(), !0, !0));
   let f = n > 1;
   return (0, p.jsxs)(`div`, {
     className: v,
@@ -91,22 +91,22 @@ function S(e) {
           children: [
             (0, p.jsx)(`button`, {
               type: `button`,
-              className: o(
+              className: l(
                 `-WD8g17w7iA-`,
-                t === 0 && !c ? `apJ9YvEIT9k-` : null,
+                t === 0 && !u ? `apJ9YvEIT9k-` : null,
               ),
-              onClick: a,
-              "aria-label": u(`#Carousel_Prev`),
+              onClick: s,
+              "aria-label": a(`#Carousel_Prev`),
               children: (0, p.jsx)(d, { angle: 270 }),
             }),
             (0, p.jsx)(`button`, {
               type: `button`,
-              className: o(
+              className: l(
                 `-WD8g17w7iA-`,
-                t === n - 1 && !c ? `apJ9YvEIT9k-` : null,
+                t === n - 1 && !u ? `apJ9YvEIT9k-` : null,
               ),
               onClick: i,
-              "aria-label": u(`#Carousel_Next`),
+              "aria-label": a(`#Carousel_Next`),
               children: (0, p.jsx)(d, { angle: 90 }),
             }),
           ],
@@ -114,9 +114,9 @@ function S(e) {
       (0, p.jsx)(`button`, {
         type: `button`,
         className: y,
-        onClick: s,
-        "aria-label": u(`#Button_Close`),
-        children: (0, p.jsx)(l, {}),
+        onClick: c,
+        "aria-label": a(`#Button_Close`),
+        children: (0, p.jsx)(o, {}),
       }),
     ],
   });
@@ -134,8 +134,8 @@ function O(e) {
       displayWidth: 0,
       displayHeight: 0,
     }),
-    s = (0, f.useRef)(null),
-    [l, u] = b();
+    o = (0, f.useRef)(null),
+    [s, u] = b();
   return (
     (0, f.useEffect)(() => {
       r.naturalWidth > r.displayWidth * T &&
@@ -152,16 +152,16 @@ function O(e) {
             (0, p.jsx)(`span`, { className: w, children: (0, p.jsx)(c, {}) }),
             (0, p.jsx)(`img`, {
               ...e,
-              className: o({ ...(e.className && { [e.className]: !0 }) }),
+              className: l({ ...(e.className && { [e.className]: !0 }) }),
               onClick: (t) => {
-                e.src && l([e.src]);
+                e.src && s([e.src]);
               },
             }),
           ],
         })
       : (0, p.jsx)(`img`, {
           ...e,
-          ref: s,
+          ref: o,
           onLoad: (e) => {
             if (!e.currentTarget.closest(`a`) && !i()) {
               let {
@@ -218,32 +218,32 @@ function A(e) {
     {
       className: r,
       src: i,
-      lazyLoad: a,
-      width: o,
-      height: s,
-      alt: c,
-      crossOrigin: l,
+      lazyLoad: o,
+      width: s,
+      height: c,
+      alt: l,
+      crossOrigin: u,
     } = e;
   return t
     ? (0, p.jsxs)(`div`, {
         className: m,
         children: [
-          (0, p.jsx)(`p`, { children: u(`#Image_ErrorTitle`, i) }),
+          (0, p.jsx)(`p`, { children: a(`#Image_ErrorTitle`, i) }),
           (0, p.jsx)(`ul`, {
-            children: (0, p.jsx)(`li`, { children: u(`#Image_Error_msg1`) }),
+            children: (0, p.jsx)(`li`, { children: a(`#Image_Error_msg1`) }),
           }),
-          (0, p.jsx)(`p`, { children: u(`#Image_Error_suggestion`) }),
+          (0, p.jsx)(`p`, { children: a(`#Image_Error_suggestion`) }),
         ],
       })
     : (0, p.jsx)(O, {
         className: r,
         src: i,
         onError: () => n(!0),
-        crossOrigin: l,
-        loading: a ? `lazy` : void 0,
-        width: o,
-        height: s,
-        alt: c,
+        crossOrigin: u,
+        loading: o ? `lazy` : void 0,
+        width: s,
+        height: c,
+        alt: l,
       });
 }
 export { b as a, S as i, k as n, m as o, O as r, A as t };

@@ -8,97 +8,97 @@ import {
   B as o,
   D as s,
   E as c,
-  I as l,
-  J as u,
-  L as d,
-  O as f,
-  Q as p,
-  R as m,
-  Rn as h,
-  Ut as g,
-  X as _,
-  Z as v,
+  Kt as l,
+  O as u,
+  Pn as d,
+  R as f,
+  U as p,
+  V as m,
+  Vn as h,
+  X as g,
+  Z as _,
+  _r as v,
   a as y,
   c as b,
   d as x,
   et as S,
-  f as C,
-  j as ee,
-  jn as w,
-  k as te,
-  l as ne,
-  mr as T,
-  o as re,
-  q as E,
-  rn as D,
-  s as ie,
-  tt as ae,
-  z as O,
+  f as ee,
+  it as te,
+  j as ne,
+  k as re,
+  l as ie,
+  nt as C,
+  o as ae,
+  on as oe,
+  rt as w,
+  s as se,
+  tt as T,
+  z as E,
 } from "./chunk~6b8ddcaac8.js";
-import { k as oe, s as se } from "./chunk~f57d770d64.js";
+import { k as ce, s as D } from "./chunk~f57d770d64.js";
 import {
-  a as ce,
-  f as le,
-  n as k,
-  s as A,
-  u as ue,
+  a as le,
+  f as ue,
+  n as O,
+  s as k,
+  u as de,
 } from "./chunk~4eed35ad1f.js";
-import { f as j, i as M, o as N, t as P } from "./chunk~cbbb6ae37c.js";
-import { r as F } from "./chunk~f4c928a27a.js";
-import { n as de } from "./chunk~a393b9c0b6.js";
+import { f as A, i as j, o as M, t as N } from "./chunk~cbbb6ae37c.js";
+import { r as P } from "./chunk~f4c928a27a.js";
+import { n as fe } from "./chunk~a393b9c0b6.js";
 import "./chunk~21cdc464a1.js";
-import { n as fe, t as pe } from "./chunk~710e3cfd2f.js";
+import { n as pe, t as me } from "./chunk~710e3cfd2f.js";
 import {
-  C as me,
-  T as I,
-  a as he,
-  c as ge,
-  d as _e,
-  f as ve,
-  h as ye,
-  i as be,
-  l as xe,
-  o as Se,
-  p as L,
-  r as Ce,
-  s as we,
-  t as Te,
-  u as Ee,
+  C as he,
+  T as F,
+  a as ge,
+  c as _e,
+  d as ve,
+  f as ye,
+  h as be,
+  i as xe,
+  l as Se,
+  o as Ce,
+  p as I,
+  r as we,
+  s as Te,
+  t as Ee,
+  u as De,
 } from "./chunk~b8ca037aae.js";
 import {
-  c as De,
-  f as Oe,
-  g as ke,
-  h as Ae,
+  c as Oe,
+  f as ke,
+  g as Ae,
+  h as L,
   n as je,
   p as Me,
   r as Ne,
-  s as Pe,
-  t as Fe,
-  u as Ie,
+  s as R,
+  t as Pe,
+  u as Fe,
 } from "./chunk~3720b337f3.js";
-import { t as Le } from "./chunk~379edc388d.js";
+import { t as Ie } from "./chunk~379edc388d.js";
 import {
-  AS as Re,
-  Av as ze,
-  Cv as R,
-  Ev as z,
-  Fc as B,
-  Fv as Be,
-  Lv as V,
-  Pv as Ve,
-  Tv as He,
-  _t as Ue,
-  bv as H,
-  ex as U,
-  jv as We,
-  ox as Ge,
-  rx as Ke,
-  sb as W,
-  wv as G,
-  z as qe,
+  $v as Le,
+  Eb as z,
+  Gv as B,
+  Hv as V,
+  Qc as H,
+  R as Re,
+  Sx as ze,
+  Tx as Be,
+  Uv as U,
+  Wv as Ve,
+  Xv as He,
+  YS as Ue,
+  Yv as We,
+  bt as Ge,
+  ey as Ke,
+  ny as W,
+  yx as G,
+  zv as K,
 } from "./main.js";
-async function K(e, t = 1e3) {
+async function q(e, t = 1e3) {
   return await new Promise((n, r) => {
     let i = new Image();
     ((i.src = e),
@@ -107,102 +107,102 @@ async function K(e, t = 1e3) {
       t > 0 && window.setTimeout(() => n(`timeout`), t));
   });
 }
-var q = e(t(), 1);
-async function J(e, t, n, r, i) {
+var J = e(t(), 1);
+async function Y(e, t, n, r, i) {
   let { queryClient: a, storeItemLoader: o } = e,
     l = s(t, n),
-    u = n.prefer_assets_without_overrides ? G : R,
+    u = n.prefer_assets_without_overrides ? U : V,
     d = r.flatMap((e) => {
-      let t = T(e);
+      let t = v(e);
       return t ? [t] : [];
     }),
     f = await Promise.all(
       d.map(async (e) => {
         try {
           let [t, n, r] = await Promise.all([
-            a.fetchQuery(V(o, e)),
-            a.fetchQuery(z(o, e)),
+            a.fetchQuery(W(o, e)),
+            a.fetchQuery(B(o, e)),
             a.fetchQuery(u(o, e)),
           ]);
           if (!n?.visible || c(t, l)) return;
           let i = r,
-            s = P(n, r, `header`);
+            s = N(n, r, `header`);
           if (s) {
             let [e, t] = await Promise.all([
-              a.fetchQuery(z(o, s)),
+              a.fetchQuery(B(o, s)),
               a.fetchQuery(u(o, s)),
             ]);
             e?.visible && (i = t);
           }
-          return i ? j(i, !0)[0] : void 0;
+          return i ? A(i, !0)[0] : void 0;
         } catch {
           return;
         }
       }),
     );
-  for (let e of f.filter((e) => !!e).slice(0, i)) K(e, 0);
+  for (let e of f.filter((e) => !!e).slice(0, i)) q(e, 0);
 }
-async function Y(e, t, n, r = Je(t, n)) {
+async function X(e, t, n, r = qe(t, n)) {
   let { queryClient: i, storeItemLoader: a } = e,
-    o = t.prefer_assets_without_overrides ? G : R,
+    o = t.prefer_assets_without_overrides ? U : V,
     s = n.flatMap((e) => {
-      let t = T(e);
+      let t = v(e);
       return t ? [t] : [];
     });
   if (
     (await Promise.all([
-      i.ensureQueryData(N()).catch(() => void 0),
+      i.ensureQueryData(M()).catch(() => void 0),
       ...s.flatMap((e) => [
-        i.prefetchQuery(z(a, e)),
+        i.prefetchQuery(B(a, e)),
         i.prefetchQuery(o(a, e)),
-        i.prefetchQuery(ze(a, e)),
-        i.prefetchQuery(Be(a, e)),
-        i.prefetchQuery(Ve(a, e)),
-        i.prefetchQuery(V(a, e)),
-        ...(r ? [i.prefetchQuery(He(a, e)), i.prefetchQuery(We(a, e))] : []),
+        i.prefetchQuery(We(a, e)),
+        i.prefetchQuery(Ke(a, e)),
+        i.prefetchQuery(Le(a, e)),
+        i.prefetchQuery(W(a, e)),
+        ...(r ? [i.prefetchQuery(Ve(a, e)), i.prefetchQuery(He(a, e))] : []),
       ]),
     ]),
-    !xe(t))
+    !Se(t))
   )
     return;
   let c = new Set();
   for (let e of s) {
-    let t = i.getQueryData(z(a, e).queryKey)?.related_items?.parent_appid;
+    let t = i.getQueryData(B(a, e).queryKey)?.related_items?.parent_appid;
     t && c.add(t);
   }
-  await Promise.all(Array.from(c, (e) => i.prefetchQuery(z(a, { appid: e }))));
+  await Promise.all(Array.from(c, (e) => i.prefetchQuery(B(a, { appid: e }))));
 }
-function Je(e, t) {
+function qe(e, t) {
   return t.length === 1
     ? !0
     : e.capsule_style_per_row_array
       ? e.capsule_style_per_row_array.includes(`fullrow`)
-      : Ee(e, !1);
+      : De(e, !1);
 }
-var X = q.createContext(10),
+var Je = J.createContext(10),
   Ye = 500;
 function Xe(e, t) {
-  let n = q.useContext(X),
-    r = q.useRef(void 0),
-    i = q.useCallback(() => {
+  let n = J.useContext(Je),
+    r = J.useRef(void 0),
+    i = J.useCallback(() => {
       (window.clearTimeout(r.current), (r.current = void 0));
     }, []),
-    a = q.useCallback(() => {
+    a = J.useCallback(() => {
       r.current === void 0 &&
         n !== null &&
         e &&
         t &&
         (r.current = window.setTimeout(() => {
-          ((r.current = void 0), qe().MarkEventShown(t, e, n));
+          ((r.current = void 0), Re().MarkEventShown(t, e, n));
         }, Ye));
     }, [e, t, n]);
-  return (q.useEffect(() => i, [i]), { onEnter: a, onLeave: i });
+  return (J.useEffect(() => i, [i]), { onEnter: a, onLeave: i });
 }
-var Ze = q.createContext(void 0),
-  Qe = q.createContext(void 0);
+var Ze = J.createContext(void 0),
+  Qe = J.createContext(void 0);
 function $e(e) {
   return (
-    (se(e) || !!e.sale_tag_filter) &&
+    (D(e) || !!e.sale_tag_filter) &&
     !e.enable_faceted_browsing &&
     !e.disable_visibility_tracking &&
     e.section_type !== `trailercarousel`
@@ -215,17 +215,17 @@ function et(e, t, n, r) {
   return a.length ? (r && i.length < n ? i : i.concat(a)) : e;
 }
 function tt(e, t, n, r) {
-  let i = q.useContext(Ze),
-    a = q.useContext(M),
-    o = q.useContext(Qe),
-    s = q.useMemo(
+  let i = J.useContext(Ze),
+    a = J.useContext(j),
+    o = J.useContext(Qe),
+    s = J.useMemo(
       () =>
         o ?? (a ? e.GetSaleSectionIncludingFooterSections().indexOf(a) : -1),
       [e, a, o],
     ),
-    c = q.useId(),
-    l = _e(t, 0, r) || n?.length || 0,
-    u = q.useMemo(() => {
+    c = J.useId(),
+    l = ve(t, 0, r) || n?.length || 0,
+    u = J.useMemo(() => {
       if (!i || !n || s < 0) return n;
       let e = $e(t)
         ? et(
@@ -238,7 +238,7 @@ function tt(e, t, n, r) {
       return (i.SetFirstPage(c, s, e.slice(0, l)), e);
     }, [i, n, s, t, l, c]);
   return (
-    q.useEffect(() => {
+    J.useEffect(() => {
       if (!(!i || !u || s < 0))
         return (i.SetFirstPage(c, s, u.slice(0, l)), () => i.Remove(c));
     }, [i, u, s, l, c]),
@@ -253,98 +253,98 @@ function rt(e) {
       section: n,
       language: r,
       promotedSaleEvent: i,
-      Frame: a = ge,
+      Frame: a = _e,
       nMaxCapsules: o,
     } = e,
-    s = U(),
-    c = ae(t, n),
-    l = g(),
-    { nMaxCapsulesPerRow: u, bScreenIsWide: d } = ue(n.section_type),
-    p = q.useContext(le),
-    m = q.useContext(ce),
-    h = ne(t, n, !0),
-    _ = tt(t, n, h, s),
-    { capsules: v, nHiddenCapsules: x } = te(t, n, _, void 0, !0),
+    s = G(),
+    c = te(t, n),
+    d = l(),
+    { nMaxCapsulesPerRow: f, bScreenIsWide: p } = de(n.section_type),
+    m = J.useContext(ue),
+    h = J.useContext(le),
+    g = ie(t, n, !0),
+    _ = tt(t, n, g, s),
+    { capsules: v, nHiddenCapsules: x } = re(t, n, _, void 0, !0),
     S = o ? v?.slice(0, o) : v,
-    w = q.useMemo(() => me(n, S?.length), [n, S?.length]),
-    T = it(w, S),
-    E = b(t, n),
-    D = C(t, n),
-    [O, se] = q.useState(0),
-    k = L(w, s),
-    A = p && !d && !s && oe(n),
-    j = A ? st(w, k, s) : void 0;
-  if (re(t, n) === `personalized_carousel`) {
-    let e = y(t, n, E);
+    C = J.useMemo(() => he(n, S?.length), [n, S?.length]),
+    oe = it(C, S),
+    w = b(t, n),
+    T = ee(t, n),
+    [E, D] = J.useState(0),
+    O = I(C, s),
+    k = m && !p && !s && ce(n),
+    A = k ? st(C, O, s) : void 0;
+  if (ae(t, n) === `personalized_carousel`) {
+    let e = y(t, n, w);
     if (e === void 0)
-      return (0, Z.jsx)(F, { capsules_per_row: k, swipe_row: j });
-    if (e === null || (v && v.length < ee(n) && !l)) return null;
+      return (0, Z.jsx)(P, { capsules_per_row: O, swipe_row: A });
+    if (e === null || (v && v.length < ne(n) && !d)) return null;
   }
-  let M;
-  if (!S) M = (0, Z.jsx)(F, { capsules_per_row: k, swipe_row: j });
+  let j;
+  if (!S) j = (0, Z.jsx)(P, { capsules_per_row: O, swipe_row: A });
   else {
-    let e = we({
+    let e = Te({
         saleEvent: t,
-        section: w,
+        section: C,
         capsules: S,
         language: r,
         bInGamepadUI: s,
-        nMaxCapsulesPerRow: u,
-        bScreenIsWide: d,
-        nShowAdditionalRows: O,
-        bPaginationPills: p,
-        bDropShortLastCarouselPage: m,
+        nMaxCapsulesPerRow: f,
+        bScreenIsWide: p,
+        nShowAdditionalRows: E,
+        bPaginationPills: m,
+        bDropShortLastCarouselPage: h,
       }),
-      { content: i, bAdditionalContent: a } = ye({
+      { content: i, bAdditionalContent: a } = be({
         ...e,
-        fnBCapsuleHasNoTallArt: T,
+        fnBCapsuleHasNoTallArt: oe,
       });
-    if (((M = i), !M && !l)) return null;
-    M &&
+    if (((j = i), !j && !d)) return null;
+    j &&
       a &&
-      (M = (0, Z.jsxs)(Z.Fragment, {
+      (j = (0, Z.jsxs)(Z.Fragment, {
         children: [
-          M,
-          (0, Z.jsx)(Se, {
-            section: w,
-            nRowsWithNext: I(w, O) + 1,
+          j,
+          (0, Z.jsx)(Ce, {
+            section: C,
+            nRowsWithNext: F(C, E) + 1,
             nCapsules: S.length,
-            rgRowSizes: k,
-            onShowMore: () => se(O + he(n)),
+            rgRowSizes: O,
+            onShowMore: () => D(E + ge(n)),
           }),
         ],
       }));
   }
-  let { feature: N, depth: P } = be(n, t, D);
-  return (0, Z.jsx)(Ue, {
-    feature: N,
-    depth: P,
+  let { feature: M, depth: N } = xe(n, t, T);
+  return (0, Z.jsx)(Ge, {
+    feature: M,
+    depth: N,
     children: (0, Z.jsxs)(a, {
       event: t,
       section: n,
       language: r,
       bInGamepadUI: s,
-      placeholderHeight: (A ? nt : ct(w, S?.length ?? 0, k)) + `px`,
+      placeholderHeight: (k ? nt : ct(C, S?.length ?? 0, O)) + `px`,
       nHiddenCapsules: x,
-      personalizedCarousels: E,
+      personalizedCarousels: w,
       promotedSaleEvent: i,
       title: c?.strTitle,
       subtitle: c?.strDescription,
       children: [
-        (0, Z.jsx)(ie, { event: t, section: n }),
-        (0, Z.jsx)(f, { capsules: h }),
-        M,
+        (0, Z.jsx)(se, { event: t, section: n }),
+        (0, Z.jsx)(u, { capsules: g }),
+        j,
       ],
     }),
   });
 }
 function it(e, t) {
-  let r = H(),
-    i = e.prefer_assets_without_overrides ? G : R,
+  let r = K(),
+    i = e.prefer_assets_without_overrides ? U : V,
     a = e.fallback_tall_half_capsule
-      ? (t ?? []).filter((e) => `appid` in (T(e) ?? {}))
+      ? (t ?? []).filter((e) => `appid` in (v(e) ?? {}))
       : [],
-    o = n({ queries: a.map((e) => i(r, T(e))) }),
+    o = n({ queries: a.map((e) => i(r, v(e))) }),
     s = e.fallback_tall_half_capsule === `no_store_vertical`,
     c = new Set(
       a.filter((e, t) => {
@@ -361,78 +361,78 @@ function ot(e) {
 function st(e, t, n) {
   return t[0] === 1
     ? { width: `80vw`, height: `320px` }
-    : ve(e, n)[0] === `tall`
+    : ye(e, n)[0] === `tall`
       ? `tall_capsule`
       : `capsule`;
 }
 function ct(e, t, n) {
   let r = 0;
   if (n.length > 0) for (let e = t; e > 0; r++) e -= n[r % n.length];
-  let i = Math.min(r, I(e, 0));
+  let i = Math.min(r, F(e, 0));
   return Math.max(1, i) * nt;
 }
 function lt(e) {
   let { bLoadNow: t = !1, ...r } = e,
-    { event: i, section: s } = r,
-    c = Re(Ke.LANGUAGE),
-    l = q.useMemo(() => v(s), [s]),
-    [u] = x(S),
-    f = n({ queries: l.map((e) => ({ ...Q(e, c), enabled: !1 })) }),
-    m = Ae(l, !0),
-    h = l.map((e, t) => (d(e) ? m[t].data : f[t].data)),
-    g = l.some((e, t) => (ut(e) && f[t].isPending) || m[t].bPending),
-    [_] = q.useState(g);
-  if (a(s).length <= 1 || g) {
-    let e = l[0] ?? s,
-      n = h[0],
-      a = (0, Z.jsx)($, {
+    { event: i, section: a } = r,
+    o = Ue(ze.LANGUAGE),
+    s = J.useMemo(() => S(a), [a]),
+    [c] = x(w),
+    l = n({ queries: s.map((e) => ({ ...Q(e, o), enabled: !1 })) }),
+    u = L(s, !0),
+    f = s.map((e, t) => (E(e) ? u[t].data : l[t].data)),
+    m = s.some((e, t) => (ut(e) && l[t].isPending) || u[t].bPending),
+    [h] = J.useState(m);
+  if (C(a).length <= 1 || m) {
+    let e = s[0] ?? a,
+      n = f[0],
+      c = (0, Z.jsx)($, {
         ...r,
         section: e,
-        bPageItems: !o(s),
+        bPageItems: !p(a),
         promotedSaleEvent: n,
-        bPending: g,
+        bPending: m,
         strForcedLayout: null,
-        bDrawAtOnce: _,
+        bDrawAtOnce: h,
       }),
-      u = o(s) ? (0, Z.jsx)(ft, { section: e, children: a }) : a,
-      d = (0, Z.jsx)(dt, {
+      l = p(a) ? (0, Z.jsx)(ft, { section: e, children: c }) : c,
+      u = (0, Z.jsx)(dt, {
         event: i,
-        rgSlideSections: l,
-        eLanguage: c,
+        rgSlideSections: s,
+        eLanguage: o,
         strForcedLayout: null,
-        bSideBySide: o(s),
+        bSideBySide: p(a),
       }),
-      f = g
+      d = m
         ? (0, Z.jsxs)(Z.Fragment, {
             children: [
-              u,
-              t ? d : (0, Z.jsx)(fe, { rootMargin: A, children: d }),
+              l,
+              t ? u : (0, Z.jsx)(pe, { rootMargin: k, children: u }),
             ],
           })
-        : u;
-    return !g && p(e, n) !== null
-      ? f
+        : l;
+    return !m && T(e, n) !== null
+      ? d
       : (0, Z.jsx)(pt, {
           ...r,
-          rgLayouts: [E(e, n, null)],
-          strHeading: Pe([n]),
-          children: f,
+          rgLayouts: [g(e, n, null)],
+          strHeading: R([n]),
+          children: d,
         });
   }
-  let y = l.flatMap((e, t) => {
-    let n = h[t];
-    return p(e, n) === null ? [{ slide: e, promotedSaleEvent: n }] : [];
+  let _ = s.flatMap((e, t) => {
+    let n = f[t];
+    return T(e, n) === null ? [{ slide: e, promotedSaleEvent: n }] : [];
   });
-  if (y.length === 0)
+  if (_.length === 0)
     return (0, Z.jsx)($, {
       ...r,
-      section: l[0],
-      promotedSaleEvent: h[0],
+      section: s[0],
+      promotedSaleEvent: f[0],
       bPending: !1,
       strForcedLayout: null,
-      bDrawAtOnce: _,
+      bDrawAtOnce: h,
     });
-  let b = y.map(({ slide: e, promotedSaleEvent: t }, n) =>
+  let v = _.map(({ slide: e, promotedSaleEvent: t }, n) =>
       (0, Z.jsx)(
         $,
         {
@@ -441,40 +441,40 @@ function lt(e) {
           promotedSaleEvent: t,
           bPending: !1,
           strForcedLayout: null,
-          bDrawAtOnce: _,
+          bDrawAtOnce: h,
         },
         n,
       ),
     ),
-    C = o(s);
+    y = p(a);
   return (0, Z.jsx)(pt, {
     ...r,
-    rgLayouts: y.map(({ slide: e, promotedSaleEvent: t }) => E(e, t, null)),
-    strHeading: Pe(y.map(({ promotedSaleEvent: e }) => e)),
-    children: C
+    rgLayouts: _.map(({ slide: e, promotedSaleEvent: t }) => g(e, t, null)),
+    strHeading: R(_.map(({ promotedSaleEvent: e }) => e)),
+    children: y
       ? (0, Z.jsx)(`div`, {
-          className: B(w, Me),
-          children: b.map((e, t) =>
-            (0, Z.jsx)(ft, { section: y[t].slide, children: e }, t),
+          className: H(d, Me),
+          children: v.map((e, t) =>
+            (0, Z.jsx)(ft, { section: _[t].slide, children: e }, t),
           ),
         })
-      : (0, Z.jsx)(Te, { event: i, section: s, rgSlides: b }),
+      : (0, Z.jsx)(Ee, { event: i, section: a, rgSlides: v }),
   });
 }
 function ut(e) {
-  let t = a(e)[0];
+  let t = C(e)[0];
   return !!t?.event_gid && !!t.clan_account_id;
 }
 function Q(e, t) {
-  let n = a(e)[0];
+  let n = C(e)[0];
   return {
-    ...Ce(
+    ...we(
       {
         clanAccountID: n?.clan_account_id ?? 0,
         strEventGID: n?.event_gid ?? ``,
         eLanguage: t,
       },
-      ke,
+      Ae,
     ),
     enabled: ut(e),
   };
@@ -487,17 +487,17 @@ function dt(e) {
     strForcedLayout: o,
     bSideBySide: s,
   } = e;
-  (n({ queries: r.map((e) => Q(e, a)) }), Ae(r));
+  (n({ queries: r.map((e) => Q(e, a)) }), L(r));
   let c = i(),
-    l = H();
+    l = K();
   return (
-    q.useEffect(() => {
+    J.useEffect(() => {
       let e = { queryClient: c, storeItemLoader: l };
       r.forEach((n, r) => {
         let i = n.capsules ?? [];
-        if (i.length && (Y(e, n, i), r === 0 || s)) {
-          let r = u(E(n, void 0, o));
-          J(e, t, n, i, r);
+        if (i.length && (X(e, n, i), r === 0 || s)) {
+          let r = _(g(n, void 0, o));
+          Y(e, t, n, i, r);
         }
       });
     }, [t, r, o, s, c, l]),
@@ -506,9 +506,9 @@ function dt(e) {
 }
 function ft(e) {
   let { section: t, children: n } = e,
-    r = a(t)[0]?.comparison_label;
+    r = C(t)[0]?.comparison_label;
   return (0, Z.jsxs)(`div`, {
-    className: Ie,
+    className: Fe,
     children: [
       r && (0, Z.jsx)(`div`, { className: `P1C9O-r-7FI-`, children: r }),
       n,
@@ -516,23 +516,23 @@ function ft(e) {
   });
 }
 function pt(e) {
-  let { section: t, language: n, rgLayouts: r, strHeading: i, children: a } = e,
-    o = q.useContext(Ne),
-    s = _(t, n);
-  if (l(t) || (!s && i && mt(r)) || (!s && (!r.some(m) || (o && !i))))
-    return (0, Z.jsx)(Z.Fragment, { children: a });
-  let c = i;
+  let { section: t, language: n, rgLayouts: r, strHeading: i, children: s } = e,
+    c = J.useContext(Ne),
+    l = a(t, n);
+  if (f(t) || (!l && i && mt(r)) || (!l && (!r.some(o) || (c && !i))))
+    return (0, Z.jsx)(Z.Fragment, { children: s });
+  let u = i;
   return (
-    s
-      ? (c = s)
-      : c == null &&
-        Ge.logged_in &&
-        (c = W(`#Sale_CrossPromoSale_EventCapsuleHeading_Recommended`)),
+    l
+      ? (u = l)
+      : u == null &&
+        Be.logged_in &&
+        (u = z(`#Sale_CrossPromoSale_EventCapsuleHeading_Recommended`)),
     (0, Z.jsx)(ht, {
       ...e,
-      strHeading: c,
+      strHeading: u,
       bOneSlide: r.length === 1,
-      children: (0, Z.jsx)(je, { value: !0, children: a }),
+      children: (0, Z.jsx)(je, { value: !0, children: s }),
     })
   );
 }
@@ -548,27 +548,27 @@ function ht(e) {
       bOneSlide: a,
       children: o,
     } = e,
-    s = U(),
-    [c, l] = q.useState(null);
+    s = G(),
+    [c, l] = J.useState(null);
   return (0, Z.jsxs)(`div`, {
-    className: B(w, Oe),
+    className: H(d, ke),
     children: [
       (0, Z.jsxs)(`div`, {
         className: h,
         children: [
-          (0, Z.jsx)(D, {
+          (0, Z.jsx)(oe, {
             section: n,
             event: t,
             language: r,
             promotedSale: null,
-            title: i || W(`#Sale_CrossPromoSale_EventCapsuleHeading`),
+            title: i || z(`#Sale_CrossPromoSale_EventCapsuleHeading`),
           }),
           s &&
             c &&
-            (0, Z.jsx)(k, { label: c.strLabel, shown: c.bShown, button: `X` }),
+            (0, Z.jsx)(O, { label: c.strLabel, shown: c.bShown, button: `X` }),
         ],
       }),
-      (0, Z.jsx)(Fe, { value: a ? l : null, children: o }),
+      (0, Z.jsx)(Pe, { value: a ? l : null, children: o }),
     ],
   });
 }
@@ -578,43 +578,43 @@ function $(e) {
       language: n,
       promotedSaleEvent: r,
       bPending: i,
-      strForcedLayout: o,
-      bDrawAtOnce: s = !1,
-      bPageItems: c = !1,
-      ...l
+      strForcedLayout: a,
+      bDrawAtOnce: o = !1,
+      bPageItems: s = !1,
+      ...c
     } = e,
-    d = U(),
-    f = a(t)[0],
-    m = Xe(f?.clan_account_id, f?.event_gid),
-    h = E(t, r, o),
-    g = u(h),
-    _ = d ? 2 : g,
-    v = O(h),
-    y = q.useMemo(
+    l = G(),
+    u = C(t)[0],
+    d = Xe(u?.clan_account_id, u?.event_gid),
+    f = g(t, r, a),
+    p = _(f),
+    h = l ? 2 : p,
+    v = m(f),
+    y = J.useMemo(
       () => ({
         ...t,
-        capsules_per_row_array: [_],
+        capsules_per_row_array: [h],
         show_as_carousel: v ? !0 : t.show_as_carousel,
         carousel_rows: v ? 1 : t.carousel_rows,
       }),
-      [t, _, v],
+      [t, h, v],
     );
-  if (i) return (0, Z.jsx)(F, { capsules_per_row: L(y, d) });
-  if (p(t, r) !== null) return null;
+  if (i) return (0, Z.jsx)(P, { capsules_per_row: I(y, l) });
+  if (T(t, r) !== null) return null;
   let b = (0, Z.jsx)(rt, {
-      ...l,
+      ...c,
       section: y,
       language: n,
       promotedSaleEvent: r ?? void 0,
-      Frame: De[h],
-      nMaxCapsules: v ? (c ? 12 : g) : void 0,
+      Frame: Oe[f],
+      nMaxCapsules: v ? (s ? 12 : p) : void 0,
     }),
-    x = s ? (0, Z.jsx)(pe, { enabled: !1, children: b }) : b;
-  return f?.event_gid ? (0, Z.jsx)(de, { ...m, children: x }) : x;
+    x = o ? (0, Z.jsx)(me, { enabled: !1, children: b }) : b;
+  return u?.event_gid ? (0, Z.jsx)(fe, { ...d, children: x }) : x;
 }
 function gt(e, t) {
   return {
-    ...Le(`crosspromotesalepage`, ``),
+    ...Ie(`crosspromotesalepage`, ``),
     sale_page_cross_promo_sales: e,
     use_random_order: !1,
     show_as_carousel: !0,
@@ -625,12 +625,12 @@ function gt(e, t) {
 }
 export {
   rt as a,
-  J as c,
+  Y as c,
   Q as i,
-  K as l,
+  q as l,
   ht as n,
-  X as o,
+  Je as o,
   lt as r,
-  Y as s,
+  X as s,
   gt as t,
 };

@@ -28,15 +28,11 @@ import {
   vt as C,
   yt as w,
 } from "./chunk~de7f2df91c.js";
-import {
-  It as T,
-  Nt as E,
-  Pt as ee,
-  r as te,
-  u as ne,
-} from "./chunk~25a6634263.js";
-import { Ha as D, Ka as re, T as ie, Ua as ae } from "./chunk~1fa4b8f2ff.js";
-import { r as oe, t as se } from "./chunk~d9c3dab17a.js";
+import { Et as T, Ot as E, Tt as ee } from "./chunk~25a6634263.js";
+import { T as te } from "./chunk~1fa4b8f2ff.js";
+import { r as ne, t as re } from "./chunk~d9c3dab17a.js";
+import { et as D, it as ie, tt as ae } from "./chunk~31ad425656.js";
+import { s as oe, t as se } from "./chunk~bd90a5fce7.js";
 import { t as ce } from "./chunk~baca8b8889.js";
 import { t as le } from "./chunk~f4e4ed5c17.js";
 import { n as ue, t as de } from "./chunk~eefd71512b.js";
@@ -134,7 +130,7 @@ var me = `ZhRwp4aSW-8-`,
   At = `qeijEUL7oHU-`,
   jt = `SoYZJobaqlk-`,
   Mt = `KQdWHvm1kCY-`,
-  A = v(ee(), 1),
+  A = v(T(), 1),
   j = C();
 function Nt(e) {
   let {
@@ -204,7 +200,7 @@ function Nt(e) {
   for (let e = 0; e < t; e++)
     v.push(
       (0, j.jsx)(
-        ne,
+        oe,
         {
           noFocusRing: !0,
           type: `text`,
@@ -4341,7 +4337,7 @@ var ji = function (e, t) {
       return ((n[--t] = 2), (n[--t] = 0), new F(n));
     },
   },
-  Fi = new E(`Login`),
+  Fi = new ee(`Login`),
   Ii = Fi.Info;
 Fi.Debug;
 var Li = Fi.Warning,
@@ -4587,13 +4583,13 @@ var q = class {
     return Bt.fromObject(e);
   }
 };
-(e([T], q.prototype, `Subscribe`, null),
-  e([T], q.prototype, `GetSnapshot`, null),
-  e([T], q.prototype, `PollForUpdate`, null),
-  e([T], q.prototype, `SetTokenToRevoke`, null));
+(e([E], q.prototype, `Subscribe`, null),
+  e([E], q.prototype, `GetSnapshot`, null),
+  e([E], q.prototype, `PollForUpdate`, null),
+  e([E], q.prototype, `SetTokenToRevoke`, null));
 function Wi(e) {
   let t = new FormData();
-  (t.append(`nonce`, e), t.append(`sessionid`, se(oe) ?? ``));
+  (t.append(`nonce`, e), t.append(`sessionid`, re(ne) ?? ``));
   let n = new URL(location.href),
     r = new URLSearchParams(n.search);
   (r.has(`need_password`) &&
@@ -6411,16 +6407,16 @@ var J = class extends q {
     this.m_onLoginComplete = e;
   }
 };
-(e([T], J.prototype, `Start`, null),
-  e([T], J.prototype, `SendSteamGuardCode`, null),
-  e([T], J.prototype, `UseCodeOverride`, null),
-  e([T], J.prototype, `CantAccessCode`, null),
-  e([T], J.prototype, `StartMoveAuthenticator`, null),
-  e([T], J.prototype, `ResendMoveCode`, null),
-  e([T], J.prototype, `FinishMoveAuthenticator`, null),
-  e([T], J.prototype, `FinishMoveRecovery`, null),
-  e([T], J.prototype, `GoBack`, null),
-  e([T], J.prototype, `SetOnLoginComplete`, null));
+(e([E], J.prototype, `Start`, null),
+  e([E], J.prototype, `SendSteamGuardCode`, null),
+  e([E], J.prototype, `UseCodeOverride`, null),
+  e([E], J.prototype, `CantAccessCode`, null),
+  e([E], J.prototype, `StartMoveAuthenticator`, null),
+  e([E], J.prototype, `ResendMoveCode`, null),
+  e([E], J.prototype, `FinishMoveAuthenticator`, null),
+  e([E], J.prototype, `FinishMoveRecovery`, null),
+  e([E], J.prototype, `GoBack`, null),
+  e([E], J.prototype, `SetOnLoginComplete`, null));
 async function va(e, t) {
   let n = w.Init(Rt);
   (n.Body().set_account_name(t), n.SetEMsg(r));
@@ -7850,7 +7846,7 @@ function so(e) {
 }
 function co(e) {
   let { embedded: t, children: n, ...r } = e;
-  return (0, j.jsx)(te, {
+  return (0, j.jsx)(se, {
     children: (0, j.jsx)(ao.Provider, {
       value: t ?? !1,
       children: (0, j.jsxs)(`div`, {
@@ -8258,13 +8254,13 @@ function _o(e) {
 }
 var vo = 700;
 function yo(e) {
-  let t = ie(),
+  let t = te(),
     [n, r] = (0, O.useState)(!1);
   return (
     (0, O.useLayoutEffect)(() => {
       r(t.ownerWindow.screen.width < vo);
     }, [t.ownerWindow]),
-    re(t.ownerWindow, `resize`, () => {
+    ie(t.ownerWindow, `resize`, () => {
       r(t.ownerWindow.screen.width < vo);
     }),
     (0, j.jsx)(`div`, {

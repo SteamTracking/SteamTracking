@@ -288,6 +288,12 @@ import {
   _,
   _,
   _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
 } from "./chunk~3f4314f3b4.js";
 import { _, _, _, _, _ } from "./chunk~6eb508043a.js";
 import { _ } from "./chunk~e53a8c8667.js";
@@ -299,8 +305,8 @@ import { _ } from "./chunk~c17e16859d.js";
 import { _ } from "./chunk~eefd71512b.js";
 import { _, _, _, _, _, _, _ } from "./chunk~437071091c.js";
 import { _, _, _, _, _, _ } from "./chunk~05a38bc848.js";
-import { _, _, _, _, _, _, _ } from "./chunk~77ea210942.js";
-import { _, _, _, _, _, _, _, _, _, _, _, _ } from "./chunk~21cdc464a1.js";
+import { _, _, _, _ } from "./chunk~77ea210942.js";
+import { _, _, _, _, _, _, _, _, _ } from "./chunk~21cdc464a1.js";
 import { _ } from "./chunk~2e61cac879.js";
 import { _ } from "./chunk~92931c6310.js";
 import { _ } from "./chunk~af36c62e9f.js";
@@ -47620,7 +47626,7 @@ function _(_) {
   let { nSelected: _, fnUpdate: _ } = _,
     [_] = (0, _.useMemo)(() => {
       let _ = [];
-      for (let _ = 0; _ < 72; ++_)
+      for (let _ = 0; _ < 76; ++_)
         _.push({
           label: _(_),
           data: _,
@@ -53633,35 +53639,30 @@ function _(_) {
           ],
         }),
         (0, _.jsx)(`div`, {
-          children: _(`#Sale_CrossPromoSale_Sales_ttip`),
+          children: _(`#Sale_CrossPromoSale_OneSale_ttip`),
         }),
-        !!_ &&
-          (0, _.jsx)(_, {
-            items: _,
-            onReorder: () => _.SetDirty(_.jsondata_sales),
-            onDelete:
-              _.length > 1
-                ? (_) => {
-                    (_.splice(_, 1), _.SetDirty(_.jsondata_sales));
-                  }
-                : void 0,
-            render: (_) =>
-              (0, _.jsx)(_, {
-                sale: _,
-                saleSection: _,
-                editModel: _,
+        (_?.length ?? 0) > 1 &&
+          (0, _.jsxs)(`div`, {
+            className: `MzgzuwLY7no-`,
+            children: [
+              (0, _.jsx)(`div`, {
+                children: _(
+                  `#Sale_CrossPromoSale_SplitSales_Warning`,
+                  _.length,
+                ),
               }),
+              (0, _.jsx)(_, {
+                onClick: () => _(_, _),
+                children: _(`#Sale_CrossPromoSale_SplitSales`),
+              }),
+            ],
           }),
-        (0, _.jsx)(_, {
-          onClick: () => {
-            ((_.sale_page_cross_promo_sales = [
-              ...(_.sale_page_cross_promo_sales ?? []),
-              {},
-            ]),
-              _.SetDirty(_.jsondata_sales));
-          },
-          children: _(`#Sale_CrossPromoSale_AddSale`),
-        }),
+        _?.[0] &&
+          (0, _.jsx)(_, {
+            sale: _[0],
+            saleSection: _,
+            editModel: _,
+          }),
         (0, _.jsx)(`br`, {}),
         (0, _.jsx)(_, {
           ..._,
@@ -53710,6 +53711,21 @@ function _(_) {
     })
   );
 }
+var _ = _((_, _) => {
+  let _ = _.GetEventModel().jsondata.sale_sections,
+    _ = _.sale_page_cross_promo_sales ?? [],
+    _ = _.indexOf(_);
+  for (let _ of _.slice(1)) {
+    let _ = {
+      ...JSON.parse(JSON.stringify(_)),
+      unique_id: _.GenerateSaleSectionUniqueID(),
+      sale_page_cross_promo_sales: [JSON.parse(JSON.stringify(_))],
+    };
+    _.splice(++_, 0, _);
+  }
+  ((_.sale_page_cross_promo_sales = _.slice(0, 1)),
+    _.SetDirty(_.jsondata_sales));
+});
 function _(_) {
   let { sale: _, editModel: _ } = _,
     [_, _] = (0, _.useState)(() => !!_.creator_clan_account_id),

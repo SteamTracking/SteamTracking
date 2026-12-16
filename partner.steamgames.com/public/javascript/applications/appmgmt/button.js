@@ -8,46 +8,50 @@ import {
   vt as r,
   z as i,
 } from "./chunk~de7f2df91c.js";
-import { Pt as a, c as o } from "./chunk~25a6634263.js";
-import { n as s, t as c } from "./chunk~971d501580.js";
-import { n as l, o as u } from "./chunk~5f339e9a5f.js";
-import { a as d, i as f, r as p } from "./chunk~a292304e38.js";
-import { t as m } from "./chunk~b066ecd357.js";
+import { Et as a } from "./chunk~25a6634263.js";
+import { a as o } from "./chunk~bd90a5fce7.js";
+import { n as s, r as c, t as l } from "./chunk~95681666c7.js";
+import { n as u, o as d } from "./chunk~5f339e9a5f.js";
+import { a as f, i as p, r as m } from "./chunk~a292304e38.js";
+import { t as h } from "./chunk~b066ecd357.js";
 e();
-var h = n(a(), 1),
-  g = t({
-    Button: () => _,
-    Icon: () => y,
-    MinWidth: () => k,
-    "Size-1": () => v,
-    "Size-2": () => b,
-    "Size-3": () => x,
-    "Variant-basic": () => S,
-    "Variant-dark": () => C,
-    "Variant-ghost": () => E,
-    "Variant-inverted": () => w,
-    "Variant-outline": () => T,
-    "Variant-vibrant": () => D,
-    Width: () => O,
-    default: () => A,
+var g = n(a(), 1),
+  _ = t({
+    Button: () => v,
+    Icon: () => x,
+    MinWidth: () => j,
+    SimpleFocus: () => y,
+    "Size-1": () => b,
+    "Size-2": () => S,
+    "Size-3": () => C,
+    "Variant-basic": () => w,
+    "Variant-dark": () => T,
+    "Variant-ghost": () => O,
+    "Variant-inverted": () => E,
+    "Variant-outline": () => D,
+    "Variant-vibrant": () => k,
+    Width: () => A,
+    default: () => M,
   }),
-  _ = `Yyx5Rkc0C04-`,
-  v = `_-56FHcFNl2U-`,
-  y = `hRuF7XXiT3w-`,
-  b = `j8iZOirRLc8-`,
-  x = `ZTzpqIMdFCM-`,
-  S = `XSeLQJSkxyo-`,
-  C = `efbor0Of1bY-`,
-  w = `qOJkwUKt2Zo-`,
-  T = `BvwOpySHMzk-`,
-  E = `oKBOG5g3nvk-`,
-  D = `_3PvnjdbEKFQ-`,
-  O = `_5M7IKs5LW3Y-`,
-  k = `n-Q3jnI7IeY-`,
-  A = {
-    Button: _,
+  v = `Yyx5Rkc0C04-`,
+  y = `LLan086m3yE-`,
+  b = `_-56FHcFNl2U-`,
+  x = `hRuF7XXiT3w-`,
+  S = `j8iZOirRLc8-`,
+  C = `ZTzpqIMdFCM-`,
+  w = `XSeLQJSkxyo-`,
+  T = `efbor0Of1bY-`,
+  E = `qOJkwUKt2Zo-`,
+  D = `BvwOpySHMzk-`,
+  O = `oKBOG5g3nvk-`,
+  k = `_3PvnjdbEKFQ-`,
+  A = `_5M7IKs5LW3Y-`,
+  j = `n-Q3jnI7IeY-`,
+  M = {
+    Button: v,
+    SimpleFocus: y,
     "Size-1": `_-56FHcFNl2U-`,
-    Icon: y,
+    Icon: x,
     "Size-2": `j8iZOirRLc8-`,
     "Size-3": `ZTzpqIMdFCM-`,
     "Variant-basic": `XSeLQJSkxyo-`,
@@ -56,35 +60,35 @@ var h = n(a(), 1),
     "Variant-outline": `BvwOpySHMzk-`,
     "Variant-ghost": `oKBOG5g3nvk-`,
     "Variant-vibrant": `_3PvnjdbEKFQ-`,
-    Width: O,
-    MinWidth: k,
+    Width: A,
+    MinWidth: j,
   },
-  j = t({
-    ChildContainer: () => V,
-    LoadingSpinnerAmin: () => N,
-    "Size-1": () => P,
-    "Size-2": () => F,
-    "Size-3": () => I,
-    "Size-4": () => L,
-    "Size-5": () => R,
-    Spinner: () => M,
-    "Variant-bright": () => B,
-    "Variant-solid": () => z,
-    default: () => H,
+  N = t({
+    ChildContainer: () => U,
+    LoadingSpinnerAmin: () => F,
+    "Size-1": () => I,
+    "Size-2": () => L,
+    "Size-3": () => R,
+    "Size-4": () => z,
+    "Size-5": () => B,
+    Spinner: () => P,
+    "Variant-bright": () => H,
+    "Variant-solid": () => V,
+    default: () => W,
   }),
-  M = `ghKPu7ElHI4-`,
-  N = `THS4EmXO7Qo-`,
-  P = `_2tFyZDh3n70-`,
-  F = `y-F5xF-Ar74-`,
-  I = `Fqhcc7xFmsM-`,
-  L = `h9zlfqYx76Q-`,
-  R = `iTGGFwEa2MQ-`,
-  z = `_88ugmg-q8D8-`,
-  B = `MKSxe-MWyrs-`,
-  V = `n-XnuapupJI-`,
-  H = {
-    Spinner: M,
-    LoadingSpinnerAmin: N,
+  P = `ghKPu7ElHI4-`,
+  F = `THS4EmXO7Qo-`,
+  I = `_2tFyZDh3n70-`,
+  L = `y-F5xF-Ar74-`,
+  R = `Fqhcc7xFmsM-`,
+  z = `h9zlfqYx76Q-`,
+  B = `iTGGFwEa2MQ-`,
+  V = `_88ugmg-q8D8-`,
+  H = `MKSxe-MWyrs-`,
+  U = `n-XnuapupJI-`,
+  W = {
+    Spinner: P,
+    LoadingSpinnerAmin: F,
     "Size-1": `_2tFyZDh3n70-`,
     "Size-2": `y-F5xF-Ar74-`,
     "Size-3": `Fqhcc7xFmsM-`,
@@ -92,10 +96,10 @@ var h = n(a(), 1),
     "Size-5": `iTGGFwEa2MQ-`,
     "Variant-solid": `_88ugmg-q8D8-`,
     "Variant-bright": `MKSxe-MWyrs-`,
-    ChildContainer: V,
+    ChildContainer: U,
   },
-  U = r();
-function W(e) {
+  G = r();
+function K(e) {
   let {
       size: t = `3`,
       loading: n = !0,
@@ -104,44 +108,44 @@ function W(e) {
       variant: a,
       ...o
     } = e,
-    l = f(`LoadingSpinner`, a);
+    l = p(`LoadingSpinner`, a);
   return r || !n
-    ? (0, U.jsxs)(s, {
+    ? (0, G.jsxs)(c, {
         position: `relative`,
         ...o,
         width: `fit-content`,
         children: [
-          (0, U.jsx)(`div`, {
+          (0, G.jsx)(`div`, {
             "data-visibility": !n,
-            className: V,
+            className: U,
             children: r,
           }),
           n &&
-            (0, U.jsx)(c, {
+            (0, G.jsx)(s, {
               position: `absolute`,
               inset: `0`,
               justify: `center`,
               align: `center`,
-              children: (0, U.jsx)(G, { size: t, color: i, variant: l }),
+              children: (0, G.jsx)(q, { size: t, color: i, variant: l }),
             }),
         ],
       })
-    : (0, U.jsx)(G, { size: t, color: i, variant: l, ...o });
+    : (0, G.jsx)(q, { size: t, color: i, variant: l, ...o });
 }
-function G(e) {
-  let { className: t, color: n, ...r } = u(e, K);
-  return (0, U.jsx)(`div`, {
+function q(e) {
+  let { className: t, color: n, ...r } = d(e, J);
+  return (0, G.jsx)(`div`, {
     "data-accent-color": n,
-    className: (0, h.default)(t, M),
+    className: (0, g.default)(t, P),
     ...r,
   });
 }
-var K = [
-  ...l,
-  { prop: `size`, responsive: !0, className: (e) => j[`Size-${e}`] },
-  { prop: `variant`, className: (e) => j[`Variant-${e}`] },
+var J = [
+  ...u,
+  { prop: `size`, responsive: !0, className: (e) => N[`Size-${e}`] },
+  { prop: `variant`, className: (e) => N[`Variant-${e}`] },
 ];
-function q(e) {
+function Y(e) {
   let {
       variant: t,
       size: n,
@@ -149,41 +153,42 @@ function q(e) {
       color: a,
       loading: s,
       children: c,
-      onClick: l,
-      icon: d,
-      focusable: m,
-      navProps: g,
-      ...v
+      onClick: u,
+      icon: f,
+      focusable: h,
+      navProps: _,
+      ...b
     } = e,
-    y = i(),
-    b = p(n),
-    x = s
-      ? (0, U.jsx)(W, { size: b, color: a, variant: `bright`, children: c })
+    x = i(),
+    S = m(n),
+    C = s
+      ? (0, G.jsx)(K, { size: S, color: a, variant: `bright`, children: c })
       : c,
-    S = s ? void 0 : l,
-    C = m ?? g?.focusable ?? !!S,
-    w = f(`Button`, t),
-    T = {
+    w = s ? void 0 : u,
+    T = h ?? _?.focusable ?? !!w,
+    E = x && (T || !!_),
+    D = p(`Button`, t),
+    O = {
       type: `button`,
-      ...u(
+      ...d(
         {
-          ...v,
-          variant: w,
-          size: b,
+          ...b,
+          variant: D,
+          size: S,
           minWidth: r,
           color: a,
-          className: (0, h.default)(_, d && `hRuF7XXiT3w-`),
-          onClick: S,
+          className: (0, g.default)(v, f && `hRuF7XXiT3w-`, E ? l() : y),
+          onClick: w,
         },
-        X,
+        Q,
       ),
-      children: x,
+      children: C,
     };
-  return y && (C || g)
-    ? (0, U.jsx)(o, { ...T, ...(g || {}), focusable: C })
-    : (0, U.jsx)(`button`, { ...T });
+  return E
+    ? (0, G.jsx)(o, { ...O, noFocusRing: !0, ...(_ || {}), focusable: T })
+    : (0, G.jsx)(`button`, { ...O });
 }
-function J(e) {
+function X(e) {
   let {
       variant: t,
       size: n,
@@ -193,38 +198,38 @@ function J(e) {
       onClick: o,
       ...s
     } = e,
-    c = f(`Button`, t),
-    l = p(n),
-    g = u(
+    c = p(`Button`, t),
+    l = m(n),
+    u = d(
       {
-        onClick: i ? Y : o,
+        onClick: i ? Z : o,
         "aria-disabled": i,
         ...s,
         variant: c,
         size: l,
         minWidth: r,
-        className: (0, h.default)(_, a && `hRuF7XXiT3w-`, d()),
+        className: (0, g.default)(v, a && `hRuF7XXiT3w-`, y, f()),
       },
-      X,
+      Q,
     );
-  return (0, U.jsx)(m, { ...g });
+  return (0, G.jsx)(h, { ...u });
 }
-function Y(e) {
+function Z(e) {
   e.preventDefault();
 }
-var X = [
-    ...l,
-    { prop: `size`, responsive: !0, className: (e) => g[`Size-${e}`] },
-    { prop: `variant`, className: (e) => g[`Variant-${e}`] },
+var Q = [
+    ...u,
+    { prop: `size`, responsive: !0, className: (e) => _[`Size-${e}`] },
+    { prop: `variant`, className: (e) => _[`Variant-${e}`] },
     { prop: `color`, dataProperty: (e) => [`accent-color`, `${e}`] },
-    { prop: `width`, className: O, cssProperty: `--width`, responsive: !0 },
+    { prop: `width`, className: A, cssProperty: `--width`, responsive: !0 },
     {
       prop: `minWidth`,
-      className: k,
+      className: j,
       cssProperty: `--min-width`,
       responsive: !0,
     },
   ],
-  Z = q,
-  Q = J;
-export { Q as n, W as r, Z as t };
+  $ = Y,
+  ee = X;
+export { ee as n, K as r, $ as t };

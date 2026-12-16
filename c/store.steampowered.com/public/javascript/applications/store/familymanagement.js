@@ -4,7 +4,6 @@ import { _, _, _ } from "./chunk~6b8ddcaac8.js";
 import { _ } from "./chunk~4eed35ad1f.js";
 import { _ } from "./chunk~8681f5c764.js";
 import { _ } from "./chunk~eefd71512b.js";
-import { _ } from "./chunk~e867464c75.js";
 import { _ } from "./chunk~466a63c735.js";
 import { _, _ } from "./chunk~c0171774da.js";
 import { _, _ } from "./chunk~d382bdf2cf.js";
@@ -12,6 +11,7 @@ import { _, _, _, _, _ } from "./chunk~a7c5e71e12.js";
 import { _, _, _ } from "./chunk~a6c148633d.js";
 import { _, _, _, _, _, _ } from "./chunk~aeb15068c6.js";
 import {
+  _,
   _,
   _,
   _,
@@ -1292,10 +1292,9 @@ function _(_) {
     children: (0, _.jsx)(`div`, {
       style: {
         position: `absolute`,
-        top: 0,
+        top: _,
         left: 0,
         width: `100%`,
-        transform: `translateY( ${_}px )`,
       },
       children: _.map((_) =>
         (0, _.jsx)(

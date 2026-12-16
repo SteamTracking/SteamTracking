@@ -2,19 +2,19 @@
  ****/
 
 import {
-  Dn as e,
-  G as t,
-  Ln as n,
-  N as r,
-  Pt as i,
-  Sn as a,
-  W as o,
-  Y as s,
-  _ as c,
-  qn as l,
-  qt as u,
+  An as e,
+  F as t,
+  Fn as n,
+  Gn as r,
+  K as i,
+  Z as a,
+  nr as o,
+  q as s,
+  tn as c,
+  y as l,
+  zt as u,
 } from "./chunk~d3515eca4e.js";
-import { n as d } from "./chunk~e464778a03.js";
+import { H as d } from "./chunk~e464778a03.js";
 import {
   _ as f,
   g as p,
@@ -60,7 +60,7 @@ function x(e, t) {
 }
 var S = class {
   constructor() {
-    o(this);
+    i(this);
   }
   m_rgAppsWithBackgroundVideo = [];
   m_mapTimelineLoaders = new Map();
@@ -84,7 +84,7 @@ var S = class {
   async Init(e, t) {
     ((this.m_transport = e),
       (this.m_fnGetAchievementInfo = t),
-      i.IN_STEAMUI &&
+      u.IN_STEAMUI &&
         (v.RegisterForNotifyTimelineChanged(this.OnTimelineChanged),
         v.RegisterForNotifyRecordingSessionChanged(
           this.OnRecordingSessionChanged,
@@ -120,7 +120,7 @@ var S = class {
     return this.m_bEnableH265Recording;
   }
   GetTimelineLoaderForGame(e) {
-    l(e, `Invalid GameID: ` + e);
+    o(e, `Invalid GameID: ` + e);
     let t = this.m_mapTimelineLoaders.get(e);
     if (!t) {
       let n = new m();
@@ -148,7 +148,7 @@ var S = class {
     );
   }
   GetTimelineLoaderForClip(e) {
-    l(e, `Invalid ClipID: ` + e);
+    o(e, `Invalid ClipID: ` + e);
     let t = this.m_mapClipLoaders.get(e);
     if (!t) {
       let n = new m();
@@ -168,7 +168,7 @@ var S = class {
     );
   }
   GetTimelineLoaderForSharedClip(e) {
-    l(e, `Invalid clip`);
+    o(e, `Invalid clip`);
     let t = this.m_mapSharedClipLoaders.get(e.clip_id);
     if (!t) {
       let n = new m();
@@ -237,11 +237,11 @@ var S = class {
   }
   OnTimelineEntryChanged(e) {
     if (!e.Body().entry(!1))
-      return (l(!1, `OnTimelineEntryChanged received an invalid protobuf`), 1);
+      return (o(!1, `OnTimelineEntryChanged received an invalid protobuf`), 1);
     let { entry: t } = e.Body().toObject();
     if (!t)
       return (
-        l(
+        o(
           !1,
           `OnTimelineEntryChanged received an invalid protobuf after conversion`,
         ),
@@ -285,19 +285,19 @@ var S = class {
     return (this.InternalAddClipSummary(t), f(`New clip saved:`, t), 1);
   }
   async UploadClip(e, t, n, r) {
-    let a = await v.UploadClipToSteam({
+    let i = await v.UploadClipToSteam({
         clip_id: e,
         title: t,
         desc: n,
         visibility: r,
       }),
-      o;
-    if (a.GetEResult() == 1) {
-      let e = a.Body().summary().toObject();
+      a;
+    if (i.GetEResult() == 1) {
+      let e = i.Body().summary().toObject();
       (this.InternalAddClipSummary(e),
-        (o = `${i.COMMUNITY_BASE_URL}sharedfiles/filedetails/?id=${e.published_file_id}`));
+        (a = `${u.COMMUNITY_BASE_URL}sharedfiles/filedetails/?id=${e.published_file_id}`));
     }
-    return { eResult: a.GetEResult(), strURL: o };
+    return { eResult: i.GetEResult(), strURL: a };
   }
   async LoadAppsWithBackgroundVideo() {
     try {
@@ -307,7 +307,7 @@ var S = class {
         return;
       }
       (h(`Loaded ${e.Body().apps().length} apps with timelines`),
-        s(() => {
+        a(() => {
           ((this.m_bLoadingAppsWithBackgroundVideo = !1),
             (this.m_rgAppsWithBackgroundVideo = e
               .Body()
@@ -452,7 +452,7 @@ var S = class {
       try {
         this.m_bClipLoadingTriggered = !0;
         let e = await v.GetClips({});
-        s(() => {
+        a(() => {
           (e
             .Body()
             .clip()
@@ -592,7 +592,7 @@ var S = class {
   }
   GetBestClipTitle(e) {
     let t = this.GetClipSummary(e);
-    return t ? t.name || c(t.date_recorded) : ``;
+    return t ? t.name || l(t.date_recorded) : ``;
   }
   ManuallyDeleteRecordingForApps(e) {
     v.ManuallyDeleteRecordingsForApps({ game_ids: e });
@@ -610,29 +610,29 @@ var S = class {
     let e = await v.GetAvailableDiskSpace({});
     return e.BSuccess() ? e.Body().size() : 0;
   }
-  ReportClipShare(t, n, r, i, a) {
-    (h(`ReportClipShare ${JSON.stringify(t)} ${n} ${r} ${i} ${a}`),
-      e.ReportClipShare(this.m_transport, {
-        gameid: t.ConvertTo64BitString(),
-        share_method: n,
+  ReportClipShare(e, t, r, i, a) {
+    (h(`ReportClipShare ${JSON.stringify(e)} ${t} ${r} ${i} ${a}`),
+      n.ReportClipShare(this.m_transport, {
+        gameid: e.ConvertTo64BitString(),
+        share_method: t,
         seconds: r,
         bytes: i.toString(),
         eresult: a,
       }));
   }
-  ReportClipRange(t, n, r, i, o) {
-    h(`ReportClipRange`, JSON.stringify(t), n, r, i, o);
-    let s = u.Init(a);
+  ReportClipRange(t, r, i, a, o) {
+    h(`ReportClipRange`, JSON.stringify(t), r, i, a, o);
+    let s = c.Init(e);
     (s.Body().set_gameid(t.ConvertTo64BitString()),
-      s.Body().set_original_range_method(n),
-      s.Body().set_seconds(r),
-      s.Body().start().set_original_range_method(i.originalRangeMethod),
-      s.Body().start().set_latest_range_method(i.latestRangeMethod),
-      s.Body().start().set_delta_ms(Math.ceil(i.relativeMS)),
+      s.Body().set_original_range_method(r),
+      s.Body().set_seconds(i),
+      s.Body().start().set_original_range_method(a.originalRangeMethod),
+      s.Body().start().set_latest_range_method(a.latestRangeMethod),
+      s.Body().start().set_delta_ms(Math.ceil(a.relativeMS)),
       s.Body().end().set_original_range_method(o.originalRangeMethod),
       s.Body().end().set_latest_range_method(o.latestRangeMethod),
       s.Body().end().set_delta_ms(Math.ceil(o.relativeMS)),
-      e.ReportClipRange(this.m_transport, s));
+      n.ReportClipRange(this.m_transport, s));
   }
   GetRecordingState() {
     return this.m_recordingState;
@@ -657,39 +657,39 @@ var S = class {
     ).map((e) => e.toObject());
   }
 };
-(r([t.shallow], S.prototype, `m_rgAppsWithBackgroundVideo`, void 0),
-  r([t], S.prototype, `m_bLoadingClips`, void 0),
-  r([t], S.prototype, `m_bLoadingAppsWithBackgroundVideo`, void 0),
-  r([t], S.prototype, `m_clips`, void 0),
-  r([t], S.prototype, `m_clipsGroupByGame`, void 0),
-  r([t], S.prototype, `m_clipExportProgress`, void 0),
-  r([t], S.prototype, `m_currentlyExportingClip`, void 0),
-  r([t], S.prototype, `m_recordingState`, void 0),
-  r([t], S.prototype, `m_bEnoughDiskSpace`, void 0),
-  r([n], S.prototype, `OnStateChanged`, null),
-  r([n], S.prototype, `GetTimelineLoaderForGame`, null),
-  r([n], S.prototype, `GetTimelineLoaderForClip`, null),
-  r([n], S.prototype, `GetTimelineLoaderForSharedClip`, null),
-  r([n], S.prototype, `OnTimelineChanged`, null),
-  r([n], S.prototype, `OnRecordingSessionChanged`, null),
-  r([n], S.prototype, `OnTimelineEntryChanged`, null),
-  r([n], S.prototype, `OnTimelineEntryRemoved`, null),
-  r([n], S.prototype, `OnClipCreated`, null),
-  r([n], S.prototype, `UploadClip`, null),
-  r([n], S.prototype, `SaveClip`, null),
-  r([n], S.prototype, `DeleteClip`, null),
-  r([n], S.prototype, `ExportClip`, null),
-  r([n], S.prototype, `UpdateClipExportPath`, null),
-  r([n], S.prototype, `OnExportProgress`, null),
-  r([n], S.prototype, `TakeScreenshot`, null),
-  r([n], S.prototype, `RegisterManualRecordingCallback`, null),
-  r([n], S.prototype, `StartRecording`, null),
-  r([n], S.prototype, `StopRecording`, null),
-  r([n], S.prototype, `SwitchRecordedGame`, null),
-  r([n], S.prototype, `CreateUserTimelineMarkers`, null),
-  r([n], S.prototype, `UpdateUserTimelineMarkers`, null),
-  r([n], S.prototype, `RemoveUserTimelineMarker`, null),
-  r([n], S.prototype, `LoadThumbnails`, null),
-  r([n], S.prototype, `GetAchievementInfo`, null),
-  r([n], S.prototype, `OnLowDiskSpace`, null));
+(t([s.shallow], S.prototype, `m_rgAppsWithBackgroundVideo`, void 0),
+  t([s], S.prototype, `m_bLoadingClips`, void 0),
+  t([s], S.prototype, `m_bLoadingAppsWithBackgroundVideo`, void 0),
+  t([s], S.prototype, `m_clips`, void 0),
+  t([s], S.prototype, `m_clipsGroupByGame`, void 0),
+  t([s], S.prototype, `m_clipExportProgress`, void 0),
+  t([s], S.prototype, `m_currentlyExportingClip`, void 0),
+  t([s], S.prototype, `m_recordingState`, void 0),
+  t([s], S.prototype, `m_bEnoughDiskSpace`, void 0),
+  t([r], S.prototype, `OnStateChanged`, null),
+  t([r], S.prototype, `GetTimelineLoaderForGame`, null),
+  t([r], S.prototype, `GetTimelineLoaderForClip`, null),
+  t([r], S.prototype, `GetTimelineLoaderForSharedClip`, null),
+  t([r], S.prototype, `OnTimelineChanged`, null),
+  t([r], S.prototype, `OnRecordingSessionChanged`, null),
+  t([r], S.prototype, `OnTimelineEntryChanged`, null),
+  t([r], S.prototype, `OnTimelineEntryRemoved`, null),
+  t([r], S.prototype, `OnClipCreated`, null),
+  t([r], S.prototype, `UploadClip`, null),
+  t([r], S.prototype, `SaveClip`, null),
+  t([r], S.prototype, `DeleteClip`, null),
+  t([r], S.prototype, `ExportClip`, null),
+  t([r], S.prototype, `UpdateClipExportPath`, null),
+  t([r], S.prototype, `OnExportProgress`, null),
+  t([r], S.prototype, `TakeScreenshot`, null),
+  t([r], S.prototype, `RegisterManualRecordingCallback`, null),
+  t([r], S.prototype, `StartRecording`, null),
+  t([r], S.prototype, `StopRecording`, null),
+  t([r], S.prototype, `SwitchRecordedGame`, null),
+  t([r], S.prototype, `CreateUserTimelineMarkers`, null),
+  t([r], S.prototype, `UpdateUserTimelineMarkers`, null),
+  t([r], S.prototype, `RemoveUserTimelineMarker`, null),
+  t([r], S.prototype, `LoadThumbnails`, null),
+  t([r], S.prototype, `GetAchievementInfo`, null),
+  t([r], S.prototype, `OnLowDiskSpace`, null));
 export { S as CGameRecordingStore, S as default, b as k_strGRFAQ };

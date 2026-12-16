@@ -9,22 +9,18 @@ import {
   vt as i,
   z as a,
 } from "./chunk~de7f2df91c.js";
-import { Ua as o, _a as s, da as c, er as l } from "./chunk~1fa4b8f2ff.js";
-import {
-  R as u,
-  a as d,
-  ar as f,
-  i as p,
-  ir as m,
-  r as h,
-} from "./chunk~6b8ddcaac8.js";
-import { n as g } from "./chunk~e70aabe4d7.js";
+import { zn as o } from "./chunk~1fa4b8f2ff.js";
+import { I as s, a as c, i as l, r as u, xn as d } from "./chunk~6b8ddcaac8.js";
+import { n as f } from "./chunk~e70aabe4d7.js";
+import { C as p, k as m, tt as h } from "./chunk~31ad425656.js";
+import { q as g } from "./chunk~934e5cbcc5.js";
 import { c as _ } from "./chunk~fc8a9e4879.js";
 import { i as v } from "./chunk~7b4b9eb713.js";
+import "./chunk~618fb52a90.js";
 import { c as y } from "./chunk~3f4314f3b4.js";
 var b = t(e(), 1);
 function x(e, t) {
-  let n = g(e ?? void 0, `capsule`, t);
+  let n = f(e ?? void 0, `capsule`, t);
   if (!e) return;
   let r = e.clanSteamID.GetAccountID();
   return {
@@ -40,7 +36,7 @@ function x(e, t) {
       e.jsondata.sale_cross_promo_carousel_background?.image,
     ),
     strScrimColor: e.jsondata.sale_cross_promo_scrim_color || void 0,
-    strLogoURL: d(e, t),
+    strLogoURL: c(e, t),
     eDesktopLayout:
       e.jsondata.sale_cross_promo_desktop_layout === `logo_top`
         ? `logo_top`
@@ -67,12 +63,12 @@ function P(e) {
   let { event: t, language: r, strSaleURL: i } = e,
     a = x(t, r);
   if (!a) return null;
-  let s = i ? { ...a, strSaleURL: i } : a;
-  return s.strSaleURL
-    ? (0, M.jsx)(o, {
+  let o = i ? { ...a, strSaleURL: i } : a;
+  return o.strSaleURL
+    ? (0, M.jsx)(h, {
         className: n(C, T, E),
         "flow-children": `row`,
-        children: (0, M.jsx)(F, { saleEvent: s, bExploreButtonBelow: !0 }),
+        children: (0, M.jsx)(F, { saleEvent: o, bExploreButtonBelow: !0 }),
       })
     : null;
 }
@@ -81,12 +77,12 @@ function F(e) {
       saleEvent: t,
       bExploreButtonBelow: r,
       bShowExploreHint: i,
-      bExploreHintInHeading: o,
-      children: s,
+      bExploreHintInHeading: c,
+      children: l,
     } = e,
-    d = t?.strSaleURL,
-    p = t?.eCreatorRole,
-    m = p || !e.strExploreLabel ? V(p) : e.strExploreLabel,
+    f = t?.strSaleURL,
+    m = t?.eCreatorRole,
+    h = m || !e.strExploreLabel ? V(m) : e.strExploreLabel,
     g = t?.strCapsuleURL,
     v = t?.strSummary,
     y = _(),
@@ -94,7 +90,7 @@ function F(e) {
     S = x && i !== void 0,
     C = b.useContext(N),
     T = t?.rtEndTime
-      ? f(t.rtEndTime, {
+      ? d(t.rtEndTime, {
           weekday: void 0,
           year: void 0,
           month: `short`,
@@ -108,31 +104,31 @@ function F(e) {
         className: w,
         children: [
           g &&
-            !p &&
+            !m &&
             (0, M.jsx)(`div`, {
               className: `qbRGxo4aWcc-`,
               style: { backgroundImage: `url(${g})` },
             }),
           g &&
             (0, M.jsx)(`div`, {
-              className: n(`HgvxVtFlDis-`, p && `Lp2CuPiW8Lo-`),
+              className: n(`HgvxVtFlDis-`, m && `Lp2CuPiW8Lo-`),
               style: { backgroundImage: `url(${g})` },
             }),
-          p && (0, M.jsx)(R, { rgAppIDs: t?.rgCreatorAppIDs, strAvatarURL: g }),
+          m && (0, M.jsx)(R, { rgAppIDs: t?.rgCreatorAppIDs, strAvatarURL: g }),
         ],
       }),
       (0, M.jsxs)(`div`, {
         className: D,
         children: [
-          p &&
+          m &&
             g &&
-            (0, M.jsx)(h, {
-              url: d,
+            (0, M.jsx)(u, {
+              url: f,
               className: `X4LW9zxgdTo-`,
               bFocusable: !1,
               children: (0, M.jsx)(`img`, { src: g, alt: `` }),
             }),
-          p &&
+          m &&
             t &&
             (0, M.jsxs)(`div`, {
               className: `_6jMisrq5Zfo-`,
@@ -148,14 +144,14 @@ function F(e) {
                   }),
               ],
             }),
-          !p &&
+          !m &&
             (0, M.jsxs)(`div`, {
               className: `_6jMisrq5Zfo-`,
               children: [
                 (0, M.jsx)(`div`, {
                   className: `XBv92QzB8Xc-`,
-                  children: (0, M.jsx)(h, {
-                    url: d,
+                  children: (0, M.jsx)(u, {
+                    url: f,
                     className: `NjUCqxvhkHk-`,
                     bFocusable: !1,
                     children: t?.strName,
@@ -165,7 +161,7 @@ function F(e) {
                   ? T &&
                     (0, M.jsx)(`div`, {
                       className: `_6iUHDist0Jc-`,
-                      children: c(`#Sale_CrossPromoSale_NowThrough`, T),
+                      children: p(`#Sale_CrossPromoSale_NowThrough`, T),
                     })
                   : C &&
                     (0, M.jsx)(`div`, {
@@ -174,25 +170,25 @@ function F(e) {
                     }),
               ],
             }),
-          d &&
+          f &&
             !r &&
             !S &&
-            (0, M.jsx)(h, {
-              url: d,
+            (0, M.jsx)(u, {
+              url: f,
               className: n(`_6O6T0vupYYc-`, `DuNM8zA4oz0-`),
-              fnCanTakeFocus: l,
-              children: m,
+              fnCanTakeFocus: o,
+              children: h,
             }),
-          d && S && !o && (0, M.jsx)(u, { label: m, shown: !!i, button: `X` }),
+          f && S && !c && (0, M.jsx)(s, { label: h, shown: !!i, button: `X` }),
         ],
       }),
       (0, M.jsxs)(`div`, {
-        className: n(O, p && `ZONqp3dzTMI-`),
+        className: n(O, m && `ZONqp3dzTMI-`),
         children: [
           g &&
-            (0, M.jsxs)(h, {
-              url: d,
-              className: n(`oztjxXYIBAk-`, p && `CDF-2WDX3lg-`),
+            (0, M.jsxs)(u, {
+              url: f,
+              className: n(`oztjxXYIBAk-`, m && `CDF-2WDX3lg-`),
               bFocusable: !!x,
               children: [
                 (0, M.jsx)(`img`, { src: g, alt: `` }),
@@ -206,18 +202,18 @@ function F(e) {
                   }),
               ],
             }),
-          s,
+          l,
         ],
       }),
-      d &&
+      f &&
         !S &&
         (0, M.jsx)(`div`, {
           className: n(`T1fHkhyvNkM-`, r && `SAqjQ-F71kA-`),
-          children: (0, M.jsx)(h, {
-            url: d,
+          children: (0, M.jsx)(u, {
+            url: f,
             className: `_6O6T0vupYYc-`,
-            fnCanTakeFocus: l,
-            children: m,
+            fnCanTakeFocus: o,
+            children: h,
           }),
         }),
     ],
@@ -228,7 +224,7 @@ var I = 60,
 function R(e) {
   let { rgAppIDs: t, strAvatarURL: n } = e,
     r = b.useMemo(() => S(t), [t]),
-    i = p(r, !1),
+    i = l(r, !1),
     a = b.useMemo(() => {
       let e = (i ?? []).slice(0, 24);
       return e.length < L
@@ -254,7 +250,7 @@ function R(e) {
     : null;
 }
 function z(e) {
-  let t = m(e.id, `header`);
+  let t = g(e.id, `header`);
   return t
     ? (0, M.jsx)(`img`, { src: t, alt: ``, loading: `lazy` })
     : (0, M.jsx)(`div`, {});
@@ -262,17 +258,17 @@ function z(e) {
 function B(e) {
   let t = r.logged_in ? `Recommended_` : ``,
     n = e.strSaleURL
-      ? (0, M.jsx)(h, {
+      ? (0, M.jsx)(u, {
           url: e.strSaleURL,
           className: k,
           bFocusable: !1,
           children: e.strName,
         })
       : e.strName;
-  return s(`#Sale_CrossPromoCreator_Heading_${t}${e.eCreatorRole}`, n);
+  return m(`#Sale_CrossPromoCreator_Heading_${t}${e.eCreatorRole}`, n);
 }
 function V(e) {
-  return c(
+  return p(
     e
       ? `#Sale_CrossPromoCreator_Visit_${e}`
       : `#Sale_CrossPromoSale_ExploreEvent`,

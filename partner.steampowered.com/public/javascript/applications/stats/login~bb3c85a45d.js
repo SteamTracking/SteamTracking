@@ -1123,37 +1123,40 @@ function oa(e) {
 }
 var sa = _({
     Button: () => ca,
-    Icon: () => ua,
-    MinWidth: () => ba,
-    "Size-1": () => la,
-    "Size-2": () => da,
-    "Size-3": () => fa,
-    "Variant-basic": () => pa,
-    "Variant-dark": () => ma,
-    "Variant-ghost": () => _a,
-    "Variant-inverted": () => ha,
-    "Variant-outline": () => ga,
-    "Variant-vibrant": () => va,
-    Width: () => ya,
-    default: () => xa,
+    Icon: () => da,
+    MinWidth: () => xa,
+    SimpleFocus: () => la,
+    "Size-1": () => ua,
+    "Size-2": () => fa,
+    "Size-3": () => pa,
+    "Variant-basic": () => ma,
+    "Variant-dark": () => ha,
+    "Variant-ghost": () => va,
+    "Variant-inverted": () => ga,
+    "Variant-outline": () => _a,
+    "Variant-vibrant": () => ya,
+    Width: () => ba,
+    default: () => Sa,
   }),
   ca = `Yyx5Rkc0C04-`,
-  la = `_-56FHcFNl2U-`,
-  ua = `hRuF7XXiT3w-`,
-  da = `j8iZOirRLc8-`,
-  fa = `ZTzpqIMdFCM-`,
-  pa = `XSeLQJSkxyo-`,
-  ma = `efbor0Of1bY-`,
-  ha = `qOJkwUKt2Zo-`,
-  ga = `BvwOpySHMzk-`,
-  _a = `oKBOG5g3nvk-`,
-  va = `_3PvnjdbEKFQ-`,
-  ya = `_5M7IKs5LW3Y-`,
-  ba = `n-Q3jnI7IeY-`,
-  xa = {
+  la = `LLan086m3yE-`,
+  ua = `_-56FHcFNl2U-`,
+  da = `hRuF7XXiT3w-`,
+  fa = `j8iZOirRLc8-`,
+  pa = `ZTzpqIMdFCM-`,
+  ma = `XSeLQJSkxyo-`,
+  ha = `efbor0Of1bY-`,
+  ga = `qOJkwUKt2Zo-`,
+  _a = `BvwOpySHMzk-`,
+  va = `oKBOG5g3nvk-`,
+  ya = `_3PvnjdbEKFQ-`,
+  ba = `_5M7IKs5LW3Y-`,
+  xa = `n-Q3jnI7IeY-`,
+  Sa = {
     Button: ca,
+    SimpleFocus: la,
     "Size-1": `_-56FHcFNl2U-`,
-    Icon: ua,
+    Icon: da,
     "Size-2": `j8iZOirRLc8-`,
     "Size-3": `ZTzpqIMdFCM-`,
     "Variant-basic": `XSeLQJSkxyo-`,
@@ -1162,35 +1165,39 @@ var sa = _({
     "Variant-outline": `BvwOpySHMzk-`,
     "Variant-ghost": `oKBOG5g3nvk-`,
     "Variant-vibrant": `_3PvnjdbEKFQ-`,
-    Width: ya,
-    MinWidth: ba,
+    Width: ba,
+    MinWidth: xa,
   },
-  Sa = _({
-    ChildContainer: () => Ma,
-    LoadingSpinnerAmin: () => wa,
-    "Size-1": () => Ta,
-    "Size-2": () => Ea,
-    "Size-3": () => Da,
-    "Size-4": () => Oa,
-    "Size-5": () => ka,
-    Spinner: () => Ca,
-    "Variant-bright": () => ja,
-    "Variant-solid": () => Aa,
-    default: () => Na,
+  Ca = `Qq0VJLggr78-`;
+function wa() {
+  return Ca;
+}
+var Ta = _({
+    ChildContainer: () => Fa,
+    LoadingSpinnerAmin: () => Da,
+    "Size-1": () => Oa,
+    "Size-2": () => ka,
+    "Size-3": () => Aa,
+    "Size-4": () => ja,
+    "Size-5": () => Ma,
+    Spinner: () => Ea,
+    "Variant-bright": () => Pa,
+    "Variant-solid": () => Na,
+    default: () => Ia,
   }),
-  Ca = `ghKPu7ElHI4-`,
-  wa = `THS4EmXO7Qo-`,
-  Ta = `_2tFyZDh3n70-`,
-  Ea = `y-F5xF-Ar74-`,
-  Da = `Fqhcc7xFmsM-`,
-  Oa = `h9zlfqYx76Q-`,
-  ka = `iTGGFwEa2MQ-`,
-  Aa = `_88ugmg-q8D8-`,
-  ja = `MKSxe-MWyrs-`,
-  Ma = `n-XnuapupJI-`,
-  Na = {
-    Spinner: Ca,
-    LoadingSpinnerAmin: wa,
+  Ea = `ghKPu7ElHI4-`,
+  Da = `THS4EmXO7Qo-`,
+  Oa = `_2tFyZDh3n70-`,
+  ka = `y-F5xF-Ar74-`,
+  Aa = `Fqhcc7xFmsM-`,
+  ja = `h9zlfqYx76Q-`,
+  Ma = `iTGGFwEa2MQ-`,
+  Na = `_88ugmg-q8D8-`,
+  Pa = `MKSxe-MWyrs-`,
+  Fa = `n-XnuapupJI-`,
+  Ia = {
+    Spinner: Ea,
+    LoadingSpinnerAmin: Da,
     "Size-1": `_2tFyZDh3n70-`,
     "Size-2": `y-F5xF-Ar74-`,
     "Size-3": `Fqhcc7xFmsM-`,
@@ -1198,9 +1205,9 @@ var sa = _({
     "Size-5": `iTGGFwEa2MQ-`,
     "Variant-solid": `_88ugmg-q8D8-`,
     "Variant-bright": `MKSxe-MWyrs-`,
-    ChildContainer: Ma,
+    ChildContainer: Fa,
   };
-function Pa(e) {
+function La(e) {
   let {
       size: t = `3`,
       loading: n = !0,
@@ -1218,7 +1225,7 @@ function Pa(e) {
         children: [
           (0, M.jsx)(`div`, {
             "data-visibility": !n,
-            className: Ma,
+            className: Fa,
             children: r,
           }),
           n &&
@@ -1227,26 +1234,26 @@ function Pa(e) {
               inset: `0`,
               justify: `center`,
               align: `center`,
-              children: (0, M.jsx)(Fa, { size: t, color: i, variant: s }),
+              children: (0, M.jsx)(Ra, { size: t, color: i, variant: s }),
             }),
         ],
       })
-    : (0, M.jsx)(Fa, { size: t, color: i, variant: s, ...o });
+    : (0, M.jsx)(Ra, { size: t, color: i, variant: s, ...o });
 }
-function Fa(e) {
-  let { className: t, color: n, ...r } = Ne(e, Ia);
+function Ra(e) {
+  let { className: t, color: n, ...r } = Ne(e, za);
   return (0, M.jsx)(`div`, {
     "data-accent-color": n,
-    className: (0, P.default)(t, Ca),
+    className: (0, P.default)(t, Ea),
     ...r,
   });
 }
-var Ia = [
+var za = [
   ...Ri,
-  { prop: `size`, responsive: !0, className: (e) => Sa[`Size-${e}`] },
-  { prop: `variant`, className: (e) => Sa[`Variant-${e}`] },
+  { prop: `size`, responsive: !0, className: (e) => Ta[`Size-${e}`] },
+  { prop: `variant`, className: (e) => Ta[`Variant-${e}`] },
 ];
-function La(e) {
+function Ba(e) {
   let {
       variant: t,
       size: n,
@@ -1263,46 +1270,47 @@ function La(e) {
     f = ve(),
     p = oa(n),
     m = a
-      ? (0, M.jsx)(Pa, { size: p, color: i, variant: `bright`, children: o })
+      ? (0, M.jsx)(La, { size: p, color: i, variant: `bright`, children: o })
       : o,
     h = a ? void 0 : s,
     g = l ?? u?.focusable ?? !!h,
-    _ = ia(`Button`, t),
-    v = {
+    _ = f && (g || !!u),
+    v = ia(`Button`, t),
+    y = {
       type: `button`,
       ...Ne(
         {
           ...d,
-          variant: _,
+          variant: v,
           size: p,
           minWidth: r,
           color: i,
-          className: (0, P.default)(ca, c && `hRuF7XXiT3w-`),
+          className: (0, P.default)(ca, c && `hRuF7XXiT3w-`, _ ? wa() : la),
           onClick: h,
         },
-        Ra,
+        Va,
       ),
       children: m,
     };
-  return f && (g || u)
-    ? (0, M.jsx)(ne, { ...v, ...(u || {}), focusable: g })
-    : (0, M.jsx)(`button`, { ...v });
+  return _
+    ? (0, M.jsx)(ne, { ...y, noFocusRing: !0, ...(u || {}), focusable: g })
+    : (0, M.jsx)(`button`, { ...y });
 }
-var Ra = [
+var Va = [
     ...Ri,
     { prop: `size`, responsive: !0, className: (e) => sa[`Size-${e}`] },
     { prop: `variant`, className: (e) => sa[`Variant-${e}`] },
     { prop: `color`, dataProperty: (e) => [`accent-color`, `${e}`] },
-    { prop: `width`, className: ya, cssProperty: `--width`, responsive: !0 },
+    { prop: `width`, className: ba, cssProperty: `--width`, responsive: !0 },
     {
       prop: `minWidth`,
-      className: ba,
+      className: xa,
       cssProperty: `--min-width`,
       responsive: !0,
     },
   ],
-  za = La;
-function Ba(e, ...t) {
+  Ha = Ba;
+function Ua(e, ...t) {
   let n = [],
     r = new RegExp(/(.*?)<(\d+)>(.*?)<\/(\2)>/, `gs`),
     i = 0,
@@ -1311,7 +1319,7 @@ function Ba(e, ...t) {
     ((i += a[0].length), n.push(a[1]));
     let e = parseInt(a[2]),
       r = a[3] || ``,
-      o = Ba(r, ...t),
+      o = Ua(r, ...t),
       s =
         e >= 1 && e <= t.length && t[e - 1]
           ? j.cloneElement(t[e - 1], {}, r ? o : null)
@@ -1320,7 +1328,7 @@ function Ba(e, ...t) {
   }
   return (n.push(e.substr(i)), j.createElement(j.Fragment, null, ...n));
 }
-var Va = E((e, t) => {
+var Wa = E((e, t) => {
     t.exports = function (e, t) {
       return function () {
         for (var n = Array(arguments.length), r = 0; r < n.length; r++)
@@ -1330,7 +1338,7 @@ var Va = E((e, t) => {
     };
   }),
   F = E((e, t) => {
-    var n = Va(),
+    var n = Wa(),
       r = Object.prototype.toString,
       i = (function (e) {
         return function (t) {
@@ -1512,7 +1520,7 @@ var Va = E((e, t) => {
       isFileList: v,
     };
   }),
-  Ha = E((e, t) => {
+  Ga = E((e, t) => {
     var n = F();
     function r(e) {
       return encodeURIComponent(e)
@@ -1550,7 +1558,7 @@ var Va = E((e, t) => {
       return e;
     };
   }),
-  Ua = E((e, t) => {
+  Ka = E((e, t) => {
     var n = F();
     function r() {
       this.handlers = [];
@@ -1576,7 +1584,7 @@ var Va = E((e, t) => {
       }),
       (t.exports = r));
   }),
-  Wa = E((e, t) => {
+  qa = E((e, t) => {
     var n = F();
     t.exports = function (e, t) {
       n.forEach(e, function (n, r) {
@@ -1586,7 +1594,7 @@ var Va = E((e, t) => {
       });
     };
   }),
-  Ga = E((e, t) => {
+  I = E((e, t) => {
     var n = F();
     function r(e, t, n, r, i) {
       (Error.call(this),
@@ -1647,14 +1655,14 @@ var Va = E((e, t) => {
       }),
       (t.exports = r));
   }),
-  Ka = E((e, t) => {
+  Ja = E((e, t) => {
     t.exports = {
       silentJSONParsing: !0,
       forcedJSONParsing: !0,
       clarifyTimeoutError: !1,
     };
   }),
-  qa = E((e, t) => {
+  Ya = E((e, t) => {
     var n = F();
     function r(e, t) {
       t ||= new FormData();
@@ -1698,8 +1706,8 @@ var Va = E((e, t) => {
     }
     t.exports = r;
   }),
-  Ja = E((e, t) => {
-    var n = Ga();
+  Xa = E((e, t) => {
+    var n = I();
     t.exports = function (e, t, r) {
       var i = r.config.validateStatus;
       !r.status || !i || i(r.status)
@@ -1717,7 +1725,7 @@ var Va = E((e, t) => {
           );
     };
   }),
-  Ya = E((e, t) => {
+  Za = E((e, t) => {
     var n = F();
     t.exports = n.isStandardBrowserEnv()
       ? (function () {
@@ -1752,24 +1760,24 @@ var Va = E((e, t) => {
           };
         })();
   }),
-  Xa = E((e, t) => {
+  Qa = E((e, t) => {
     t.exports = function (e) {
       return /^([a-z][a-z\d+\-.]*:)?\/\//i.test(e);
     };
   }),
-  Za = E((e, t) => {
+  $a = E((e, t) => {
     t.exports = function (e, t) {
       return t ? e.replace(/\/+$/, ``) + `/` + t.replace(/^\/+/, ``) : e;
     };
   }),
-  Qa = E((e, t) => {
-    var n = Xa(),
-      r = Za();
+  eo = E((e, t) => {
+    var n = Qa(),
+      r = $a();
     t.exports = function (e, t) {
       return e && !n(t) ? r(e, t) : t;
     };
   }),
-  $a = E((e, t) => {
+  to = E((e, t) => {
     var n = F(),
       r = [
         `age`,
@@ -1818,7 +1826,7 @@ var Va = E((e, t) => {
       );
     };
   }),
-  eo = E((e, t) => {
+  no = E((e, t) => {
     var n = F();
     t.exports = n.isStandardBrowserEnv()
       ? (function () {
@@ -1857,8 +1865,8 @@ var Va = E((e, t) => {
           };
         })();
   }),
-  to = E((e, t) => {
-    var n = Ga(),
+  ro = E((e, t) => {
+    var n = I(),
       r = F();
     function i(e) {
       (n.call(this, e ?? `canceled`, n.ERR_CANCELED),
@@ -1866,24 +1874,24 @@ var Va = E((e, t) => {
     }
     (r.inherits(i, n, { __CANCEL__: !0 }), (t.exports = i));
   }),
-  no = E((e, t) => {
+  io = E((e, t) => {
     t.exports = function (e) {
       var t = /^([-+\w]{1,25})(:?\/\/|:)/.exec(e);
       return (t && t[1]) || ``;
     };
   }),
-  ro = E((e, t) => {
+  ao = E((e, t) => {
     var n = F(),
-      r = Ja(),
-      i = Ya(),
-      a = Ha(),
-      o = Qa(),
-      s = $a(),
-      c = eo(),
-      l = Ka(),
-      u = Ga(),
-      d = to(),
-      f = no();
+      r = Xa(),
+      i = Za(),
+      a = Ga(),
+      o = eo(),
+      s = to(),
+      c = no(),
+      l = Ja(),
+      u = I(),
+      d = ro(),
+      f = io();
     t.exports = function (e) {
       return new Promise(function (t, p) {
         var m = e.data,
@@ -2003,15 +2011,15 @@ var Va = E((e, t) => {
       });
     };
   }),
-  io = E((e, t) => {
+  oo = E((e, t) => {
     t.exports = null;
   }),
-  ao = E((e, t) => {
+  so = E((e, t) => {
     var n = F(),
-      r = Wa(),
-      i = Ga(),
-      a = Ka(),
-      o = qa(),
+      r = qa(),
+      i = I(),
+      a = Ja(),
+      o = Ya(),
       s = { "Content-Type": `application/x-www-form-urlencoded` };
     function c(e, t) {
       !n.isUndefined(e) &&
@@ -2024,7 +2032,7 @@ var Va = E((e, t) => {
         (typeof XMLHttpRequest < `u` ||
           (typeof process < `u` &&
             Object.prototype.toString.call(process) === `[object process]`)) &&
-          (e = ro()),
+          (e = ao()),
         e
       );
     }
@@ -2094,7 +2102,7 @@ var Va = E((e, t) => {
       xsrfHeaderName: `X-XSRF-TOKEN`,
       maxContentLength: -1,
       maxBodyLength: -1,
-      env: { FormData: io() },
+      env: { FormData: oo() },
       validateStatus: function (e) {
         return e >= 200 && e < 300;
       },
@@ -2108,9 +2116,9 @@ var Va = E((e, t) => {
       }),
       (t.exports = d));
   }),
-  oo = E((e, t) => {
+  co = E((e, t) => {
     var n = F(),
-      r = ao();
+      r = so();
     t.exports = function (e, t, i) {
       var a = this || r;
       return (
@@ -2121,17 +2129,17 @@ var Va = E((e, t) => {
       );
     };
   }),
-  so = E((e, t) => {
+  lo = E((e, t) => {
     t.exports = function (e) {
       return !!(e && e.__CANCEL__);
     };
   }),
-  co = E((e, t) => {
+  uo = E((e, t) => {
     var n = F(),
-      r = oo(),
-      i = so(),
-      a = ao(),
-      o = to();
+      r = co(),
+      i = lo(),
+      a = so(),
+      o = ro();
     function s(e) {
       if (
         (e.cancelToken && e.cancelToken.throwIfRequested(),
@@ -2182,7 +2190,7 @@ var Va = E((e, t) => {
       );
     };
   }),
-  lo = E((e, t) => {
+  fo = E((e, t) => {
     var n = F();
     t.exports = function (e, t) {
       t ||= {};
@@ -2250,12 +2258,12 @@ var Va = E((e, t) => {
       );
     };
   }),
-  uo = E((e, t) => {
+  po = E((e, t) => {
     t.exports = { version: `0.27.2` };
   }),
-  fo = E((e, t) => {
-    var n = uo().version,
-      r = Ga(),
+  mo = E((e, t) => {
+    var n = po().version,
+      r = I(),
       i = {};
     [`object`, `boolean`, `number`, `function`, `string`, `symbol`].forEach(
       function (e, t) {
@@ -2319,14 +2327,14 @@ var Va = E((e, t) => {
     }
     t.exports = { assertOptions: o, validators: i };
   }),
-  po = E((e, t) => {
+  ho = E((e, t) => {
     var n = F(),
-      r = Ha(),
-      i = Ua(),
-      a = co(),
-      o = lo(),
-      s = Qa(),
-      c = fo(),
+      r = Ga(),
+      i = Ka(),
+      a = uo(),
+      o = fo(),
+      s = eo(),
+      c = mo(),
       l = c.validators;
     function u(e) {
       ((this.defaults = e),
@@ -2421,8 +2429,8 @@ var Va = E((e, t) => {
       }),
       (t.exports = u));
   }),
-  mo = E((e, t) => {
-    var n = to();
+  go = E((e, t) => {
+    var n = ro();
     function r(e) {
       if (typeof e != `function`)
         throw TypeError(`executor must be a function.`);
@@ -2482,25 +2490,25 @@ var Va = E((e, t) => {
       }),
       (t.exports = r));
   }),
-  ho = E((e, t) => {
+  _o = E((e, t) => {
     t.exports = function (e) {
       return function (t) {
         return e.apply(null, t);
       };
     };
   }),
-  go = E((e, t) => {
+  vo = E((e, t) => {
     var n = F();
     t.exports = function (e) {
       return n.isObject(e) && e.isAxiosError === !0;
     };
   }),
-  _o = E((e, t) => {
+  yo = E((e, t) => {
     var n = F(),
-      r = Va(),
-      i = po(),
-      a = lo(),
-      o = ao();
+      r = Wa(),
+      i = ho(),
+      a = fo(),
+      o = so();
     function s(e) {
       var t = new i(e),
         o = r(i.prototype.request, t);
@@ -2515,31 +2523,31 @@ var Va = E((e, t) => {
     }
     var c = s(o);
     ((c.Axios = i),
-      (c.CanceledError = to()),
-      (c.CancelToken = mo()),
-      (c.isCancel = so()),
-      (c.VERSION = uo().version),
-      (c.toFormData = qa()),
-      (c.AxiosError = Ga()),
+      (c.CanceledError = ro()),
+      (c.CancelToken = go()),
+      (c.isCancel = lo()),
+      (c.VERSION = po().version),
+      (c.toFormData = Ya()),
+      (c.AxiosError = I()),
       (c.Cancel = c.CanceledError),
       (c.all = function (e) {
         return Promise.all(e);
       }),
-      (c.spread = ho()),
-      (c.isAxiosError = go()),
+      (c.spread = _o()),
+      (c.isAxiosError = vo()),
       (t.exports = c),
       (t.exports.default = c));
   }),
-  vo = E((e, t) => {
-    t.exports = _o();
+  bo = E((e, t) => {
+    t.exports = yo();
   }),
-  I = e(d(), 1),
-  yo = class e extends I.Message {
+  L = e(d(), 1),
+  xo = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
         e.prototype.account_name || f(e.M()),
-        I.Message.initialize(this, t, 0, -1, void 0, null));
+        L.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -2567,7 +2575,7 @@ var Va = E((e, t) => {
       return A(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -2575,26 +2583,26 @@ var Va = E((e, t) => {
       return v(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
       c(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CAuthentication_GetPasswordRSAPublicKey_Request`;
     }
   },
-  bo = class e extends I.Message {
+  So = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
         e.prototype.publickey_mod || f(e.M()),
-        I.Message.initialize(this, t, 0, -1, void 0, null));
+        L.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -2628,7 +2636,7 @@ var Va = E((e, t) => {
       return A(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -2636,26 +2644,26 @@ var Va = E((e, t) => {
       return v(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
       c(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CAuthentication_GetPasswordRSAPublicKey_Response`;
     }
   },
-  xo = class e extends I.Message {
+  Co = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
         e.prototype.device_friendly_name || f(e.M()),
-        I.Message.initialize(this, t, 0, -1, void 0, null));
+        L.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -2689,7 +2697,7 @@ var Va = E((e, t) => {
       return A(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -2697,26 +2705,26 @@ var Va = E((e, t) => {
       return v(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
       c(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CAuthentication_DeviceDetails`;
     }
   },
-  So = class e extends I.Message {
+  wo = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
         e.prototype.confirmation_type || f(e.M()),
-        I.Message.initialize(this, t, 0, -1, void 0, null));
+        L.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -2745,7 +2753,7 @@ var Va = E((e, t) => {
       return A(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -2753,26 +2761,26 @@ var Va = E((e, t) => {
       return v(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
       c(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CAuthentication_AllowedConfirmation`;
     }
   },
-  Co = class e extends I.Message {
+  To = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
         e.prototype.device_friendly_name || f(e.M()),
-        I.Message.initialize(this, t, 0, -1, void 0, null));
+        L.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -2783,7 +2791,7 @@ var Va = E((e, t) => {
           fields: {
             device_friendly_name: { n: 1, br: n.readString, bw: C.writeString },
             platform_type: { n: 2, br: n.readEnum, bw: C.writeEnum },
-            device_details: { n: 3, c: xo },
+            device_details: { n: 3, c: Co },
             website_id: {
               n: 4,
               d: `Unknown`,
@@ -2808,7 +2816,7 @@ var Va = E((e, t) => {
       return A(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -2816,26 +2824,26 @@ var Va = E((e, t) => {
       return v(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
       c(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CAuthentication_BeginAuthSessionViaQR_Request`;
     }
   },
-  wo = class e extends I.Message {
+  Eo = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
         e.prototype.client_id || f(e.M()),
-        I.Message.initialize(this, t, 0, -1, [5], null));
+        L.Message.initialize(this, t, 0, -1, [5], null));
     }
     static sm_m;
     static sm_mbf;
@@ -2852,7 +2860,7 @@ var Va = E((e, t) => {
             challenge_url: { n: 2, br: n.readString, bw: C.writeString },
             request_id: { n: 3, br: n.readBytes, bw: C.writeBytes },
             interval: { n: 4, br: n.readFloat, bw: C.writeFloat },
-            allowed_confirmations: { n: 5, c: So, r: !0, q: !0 },
+            allowed_confirmations: { n: 5, c: wo, r: !0, q: !0 },
             version: { n: 6, br: n.readInt32, bw: C.writeInt32 },
           },
         }),
@@ -2872,7 +2880,7 @@ var Va = E((e, t) => {
       return A(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -2880,26 +2888,26 @@ var Va = E((e, t) => {
       return v(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
       c(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CAuthentication_BeginAuthSessionViaQR_Response`;
     }
   },
-  To = class e extends I.Message {
+  Do = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
         e.prototype.device_friendly_name || f(e.M()),
-        I.Message.initialize(this, t, 0, -1, void 0, null));
+        L.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -2925,7 +2933,7 @@ var Va = E((e, t) => {
               br: n.readString,
               bw: C.writeString,
             },
-            device_details: { n: 9, c: xo },
+            device_details: { n: 9, c: Co },
             guard_data: { n: 10, br: n.readString, bw: C.writeString },
             language: { n: 11, br: n.readUint32, bw: C.writeUint32 },
             qos_level: { n: 12, d: 2, br: n.readInt32, bw: C.writeInt32 },
@@ -2947,7 +2955,7 @@ var Va = E((e, t) => {
       return A(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -2955,26 +2963,26 @@ var Va = E((e, t) => {
       return v(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
       c(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CAuthentication_BeginAuthSessionViaCredentials_Request`;
     }
   },
-  Eo = class e extends I.Message {
+  Oo = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
         e.prototype.client_id || f(e.M()),
-        I.Message.initialize(this, t, 0, -1, [4], null));
+        L.Message.initialize(this, t, 0, -1, [4], null));
     }
     static sm_m;
     static sm_mbf;
@@ -2990,7 +2998,7 @@ var Va = E((e, t) => {
             },
             request_id: { n: 2, br: n.readBytes, bw: C.writeBytes },
             interval: { n: 3, br: n.readFloat, bw: C.writeFloat },
-            allowed_confirmations: { n: 4, c: So, r: !0, q: !0 },
+            allowed_confirmations: { n: 4, c: wo, r: !0, q: !0 },
             steamid: { n: 5, br: n.readUint64String, bw: C.writeUint64String },
             weak_token: { n: 6, br: n.readString, bw: C.writeString },
             agreement_session_url: {
@@ -3021,7 +3029,7 @@ var Va = E((e, t) => {
       return A(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -3029,26 +3037,26 @@ var Va = E((e, t) => {
       return v(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
       c(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CAuthentication_BeginAuthSessionViaCredentials_Response`;
     }
   },
-  Do = class e extends I.Message {
+  ko = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
         e.prototype.client_id || f(e.M()),
-        I.Message.initialize(this, t, 0, -1, void 0, null));
+        L.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -3086,7 +3094,7 @@ var Va = E((e, t) => {
       return A(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -3094,26 +3102,26 @@ var Va = E((e, t) => {
       return v(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
       c(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CAuthentication_PollAuthSessionStatus_Request`;
     }
   },
-  Oo = class e extends I.Message {
+  Ao = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
         e.prototype.new_client_id || f(e.M()),
-        I.Message.initialize(this, t, 0, -1, void 0, null));
+        L.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -3156,7 +3164,7 @@ var Va = E((e, t) => {
       return A(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -3164,26 +3172,26 @@ var Va = E((e, t) => {
       return v(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
       c(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CAuthentication_PollAuthSessionStatus_Response`;
     }
   },
-  ko = class e extends I.Message {
+  jo = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
         e.prototype.client_id || f(e.M()),
-        I.Message.initialize(this, t, 0, -1, void 0, null));
+        L.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -3215,7 +3223,7 @@ var Va = E((e, t) => {
       return A(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -3223,26 +3231,26 @@ var Va = E((e, t) => {
       return v(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
       c(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CAuthentication_GetAuthSessionInfo_Request`;
     }
   },
-  Ao = class e extends I.Message {
+  Mo = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
         e.prototype.ip || f(e.M()),
-        I.Message.initialize(this, t, 0, -1, void 0, null));
+        L.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -3287,7 +3295,7 @@ var Va = E((e, t) => {
       return A(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -3295,26 +3303,26 @@ var Va = E((e, t) => {
       return v(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
       c(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CAuthentication_GetAuthSessionInfo_Response`;
     }
   },
-  jo = class e extends I.Message {
+  No = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
         e.prototype.client_id || f(e.M()),
-        I.Message.initialize(this, t, 0, -1, void 0, null));
+        L.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -3347,7 +3355,7 @@ var Va = E((e, t) => {
       return A(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -3355,26 +3363,26 @@ var Va = E((e, t) => {
       return v(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
       c(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CAuthentication_GetAuthSessionRiskInfo_Request`;
     }
   },
-  Mo = class e extends I.Message {
+  Po = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
         e.prototype.location_confirmer || f(e.M()),
-        I.Message.initialize(this, t, 0, -1, void 0, null));
+        L.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -3405,7 +3413,7 @@ var Va = E((e, t) => {
       return A(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -3413,26 +3421,26 @@ var Va = E((e, t) => {
       return v(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
       c(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CAuthentication_GetAuthSessionRiskInfo_Response`;
     }
   },
-  No = class e extends I.Message {
+  Fo = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
         e.prototype.client_id || f(e.M()),
-        I.Message.initialize(this, t, 0, -1, void 0, null));
+        L.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -3446,7 +3454,7 @@ var Va = E((e, t) => {
               br: n.readUint64String,
               bw: C.writeUint64String,
             },
-            results: { n: 2, c: Po },
+            results: { n: 2, c: Io },
             selected_action: { n: 3, br: n.readString, bw: C.writeString },
             did_confirm_login: { n: 4, br: n.readBool, bw: C.writeBool },
           },
@@ -3467,7 +3475,7 @@ var Va = E((e, t) => {
       return A(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -3475,26 +3483,26 @@ var Va = E((e, t) => {
       return v(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
       c(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CAuthentication_NotifyRiskQuizResults_Notification`;
     }
   },
-  Po = class e extends I.Message {
+  Io = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
         e.prototype.platform || f(e.M()),
-        I.Message.initialize(this, t, 0, -1, void 0, null));
+        L.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -3524,7 +3532,7 @@ var Va = E((e, t) => {
       return A(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -3532,24 +3540,24 @@ var Va = E((e, t) => {
       return v(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
       c(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CAuthentication_NotifyRiskQuizResults_Notification_RiskQuizResults`;
     }
   },
-  Fo = class e extends I.Message {
+  Lo = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
-      (super(), I.Message.initialize(this, e, 0, -1, void 0, null));
+      (super(), L.Message.initialize(this, e, 0, -1, void 0, null));
     }
     toObject(t = !1) {
       return e.toObject(t, this);
@@ -3561,7 +3569,7 @@ var Va = E((e, t) => {
       return new e();
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -3569,24 +3577,24 @@ var Va = E((e, t) => {
       return e;
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(e, t) {}
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CAuthentication_GetAuthSessionsForAccount_Request`;
     }
   },
-  Io = class e extends I.Message {
+  Ro = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
         e.prototype.client_ids || f(e.M()),
-        I.Message.initialize(this, t, 0, -1, [1], null));
+        L.Message.initialize(this, t, 0, -1, [1], null));
     }
     static sm_m;
     static sm_mbf;
@@ -3621,7 +3629,7 @@ var Va = E((e, t) => {
       return A(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -3629,26 +3637,26 @@ var Va = E((e, t) => {
       return v(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
       c(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CAuthentication_GetAuthSessionsForAccount_Response`;
     }
   },
-  Lo = class e extends I.Message {
+  zo = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
         e.prototype.version || f(e.M()),
-        I.Message.initialize(this, t, 0, -1, void 0, null));
+        L.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -3689,7 +3697,7 @@ var Va = E((e, t) => {
       return A(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -3697,24 +3705,24 @@ var Va = E((e, t) => {
       return v(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
       c(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CAuthentication_UpdateAuthSessionWithMobileConfirmation_Request`;
     }
   },
-  Ro = class e extends I.Message {
+  Bo = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
-      (super(), I.Message.initialize(this, e, 0, -1, void 0, null));
+      (super(), L.Message.initialize(this, e, 0, -1, void 0, null));
     }
     toObject(t = !1) {
       return e.toObject(t, this);
@@ -3726,7 +3734,7 @@ var Va = E((e, t) => {
       return new e();
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -3734,24 +3742,24 @@ var Va = E((e, t) => {
       return e;
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(e, t) {}
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CAuthentication_UpdateAuthSessionWithMobileConfirmation_Response`;
     }
   },
-  zo = class e extends I.Message {
+  Vo = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
         e.prototype.client_id || f(e.M()),
-        I.Message.initialize(this, t, 0, -1, void 0, null));
+        L.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -3790,7 +3798,7 @@ var Va = E((e, t) => {
       return A(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -3798,26 +3806,26 @@ var Va = E((e, t) => {
       return v(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
       c(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CAuthentication_UpdateAuthSessionWithSteamGuardCode_Request`;
     }
   },
-  Bo = class e extends I.Message {
+  Ho = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
         e.prototype.agreement_session_url || f(e.M()),
-        I.Message.initialize(this, t, 0, -1, void 0, null));
+        L.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -3849,7 +3857,7 @@ var Va = E((e, t) => {
       return A(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -3857,26 +3865,26 @@ var Va = E((e, t) => {
       return v(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
       c(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CAuthentication_UpdateAuthSessionWithSteamGuardCode_Response`;
     }
   },
-  Vo = class e extends I.Message {
+  Uo = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
         e.prototype.refresh_token || f(e.M()),
-        I.Message.initialize(this, t, 0, -1, void 0, null));
+        L.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -3910,7 +3918,7 @@ var Va = E((e, t) => {
       return A(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -3918,26 +3926,26 @@ var Va = E((e, t) => {
       return v(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
       c(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CAuthentication_AccessToken_GenerateForApp_Request`;
     }
   },
-  Ho = class e extends I.Message {
+  Wo = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
         e.prototype.access_token || f(e.M()),
-        I.Message.initialize(this, t, 0, -1, void 0, null));
+        L.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -3966,7 +3974,7 @@ var Va = E((e, t) => {
       return A(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -3974,26 +3982,26 @@ var Va = E((e, t) => {
       return v(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
       c(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CAuthentication_AccessToken_GenerateForApp_Response`;
     }
   },
-  Uo = class e extends I.Message {
+  Go = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
         e.prototype.include_revoked || f(e.M()),
-        I.Message.initialize(this, t, 0, -1, void 0, null));
+        L.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -4021,7 +4029,7 @@ var Va = E((e, t) => {
       return A(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -4029,26 +4037,26 @@ var Va = E((e, t) => {
       return v(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
       c(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CAuthentication_RefreshToken_Enumerate_Request`;
     }
   },
-  Wo = class e extends I.Message {
+  Ko = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
         e.prototype.refresh_tokens || f(e.M()),
-        I.Message.initialize(this, t, 0, -1, [1], null));
+        L.Message.initialize(this, t, 0, -1, [1], null));
     }
     static sm_m;
     static sm_mbf;
@@ -4057,7 +4065,7 @@ var Va = E((e, t) => {
         (e.sm_m ||= {
           proto: e,
           fields: {
-            refresh_tokens: { n: 1, c: Ko, r: !0, q: !0 },
+            refresh_tokens: { n: 1, c: Jo, r: !0, q: !0 },
             requesting_token: {
               n: 2,
               br: n.readFixed64String,
@@ -4081,7 +4089,7 @@ var Va = E((e, t) => {
       return A(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -4089,26 +4097,26 @@ var Va = E((e, t) => {
       return v(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
       c(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CAuthentication_RefreshToken_Enumerate_Response`;
     }
   },
-  Go = class e extends I.Message {
+  qo = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
         e.prototype.time || f(e.M()),
-        I.Message.initialize(this, t, 0, -1, void 0, null));
+        L.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -4141,7 +4149,7 @@ var Va = E((e, t) => {
       return A(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -4149,26 +4157,26 @@ var Va = E((e, t) => {
       return v(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
       c(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CAuthentication_RefreshToken_Enumerate_Response_TokenUsageEvent`;
     }
   },
-  Ko = class e extends I.Message {
+  Jo = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
         e.prototype.token_id || f(e.M()),
-        I.Message.initialize(this, t, 0, -1, void 0, null));
+        L.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -4189,8 +4197,8 @@ var Va = E((e, t) => {
             os_platform: { n: 6, br: n.readUint32, bw: C.writeUint32 },
             auth_type: { n: 7, br: n.readUint32, bw: C.writeUint32 },
             gaming_device_type: { n: 8, br: n.readUint32, bw: C.writeUint32 },
-            first_seen: { n: 9, c: Go },
-            last_seen: { n: 10, c: Go },
+            first_seen: { n: 9, c: qo },
+            last_seen: { n: 10, c: qo },
             os_type: { n: 11, br: n.readInt32, bw: C.writeInt32 },
             authentication_type: { n: 12, br: n.readEnum, bw: C.writeEnum },
             effective_token_state: { n: 13, br: n.readEnum, bw: C.writeEnum },
@@ -4212,7 +4220,7 @@ var Va = E((e, t) => {
       return A(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -4220,26 +4228,26 @@ var Va = E((e, t) => {
       return v(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
       c(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CAuthentication_RefreshToken_Enumerate_Response_RefreshTokenDescription`;
     }
   },
-  qo = class e extends I.Message {
+  Yo = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
         e.prototype.token || f(e.M()),
-        I.Message.initialize(this, t, 0, -1, void 0, null));
+        L.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -4268,7 +4276,7 @@ var Va = E((e, t) => {
       return A(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -4276,24 +4284,24 @@ var Va = E((e, t) => {
       return v(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
       c(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CAuthentication_Token_Revoke_Request`;
     }
   },
-  Jo = class e extends I.Message {
+  Xo = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
-      (super(), I.Message.initialize(this, e, 0, -1, void 0, null));
+      (super(), L.Message.initialize(this, e, 0, -1, void 0, null));
     }
     toObject(t = !1) {
       return e.toObject(t, this);
@@ -4305,7 +4313,7 @@ var Va = E((e, t) => {
       return new e();
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -4313,24 +4321,24 @@ var Va = E((e, t) => {
       return e;
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(e, t) {}
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CAuthentication_Token_Revoke_Response`;
     }
   },
-  Yo = class e extends I.Message {
+  Zo = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
         e.prototype.token_id || f(e.M()),
-        I.Message.initialize(this, t, 0, -1, void 0, null));
+        L.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -4369,7 +4377,7 @@ var Va = E((e, t) => {
       return A(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -4377,24 +4385,24 @@ var Va = E((e, t) => {
       return v(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
       c(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CAuthentication_RefreshToken_Revoke_Request`;
     }
   },
-  Xo = class e extends I.Message {
+  Qo = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
-      (super(), I.Message.initialize(this, e, 0, -1, void 0, null));
+      (super(), L.Message.initialize(this, e, 0, -1, void 0, null));
     }
     toObject(t = !1) {
       return e.toObject(t, this);
@@ -4406,7 +4414,7 @@ var Va = E((e, t) => {
       return new e();
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -4414,24 +4422,24 @@ var Va = E((e, t) => {
       return e;
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(e, t) {}
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CAuthentication_RefreshToken_Revoke_Response`;
     }
   },
-  Zo = class e extends I.Message {
+  $o = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
         e.prototype.token_id || f(e.M()),
-        I.Message.initialize(this, t, 0, -1, void 0, null));
+        L.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -4458,8 +4466,8 @@ var Va = E((e, t) => {
             os_type: { n: 8, br: n.readInt32, bw: C.writeInt32 },
             auth_type: { n: 9, br: n.readUint32, bw: C.writeUint32 },
             gaming_device_type: { n: 10, br: n.readUint32, bw: C.writeUint32 },
-            first_seen: { n: 11, c: Qo },
-            last_seen: { n: 12, c: Qo },
+            first_seen: { n: 11, c: es },
+            last_seen: { n: 12, c: es },
           },
         }),
         e.sm_m
@@ -4478,7 +4486,7 @@ var Va = E((e, t) => {
       return A(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -4486,26 +4494,26 @@ var Va = E((e, t) => {
       return v(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
       c(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CSupportRefreshTokenDescription`;
     }
   },
-  Qo = class e extends I.Message {
+  es = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
         e.prototype.time || f(e.M()),
-        I.Message.initialize(this, t, 0, -1, void 0, null));
+        L.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -4537,7 +4545,7 @@ var Va = E((e, t) => {
       return A(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -4545,26 +4553,26 @@ var Va = E((e, t) => {
       return v(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
       c(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CSupportRefreshTokenDescription_TokenUsageEvent`;
     }
   },
-  $o = class e extends I.Message {
+  ts = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
         e.prototype.action || f(e.M()),
-        I.Message.initialize(this, t, 0, -1, void 0, null));
+        L.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -4595,7 +4603,7 @@ var Va = E((e, t) => {
       return A(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -4603,26 +4611,26 @@ var Va = E((e, t) => {
       return v(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
       c(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CSupportRefreshTokenAudit`;
     }
   },
-  es = class e extends I.Message {
+  ns = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
         e.prototype.steamid || f(e.M()),
-        I.Message.initialize(this, t, 0, -1, void 0, null));
+        L.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -4655,7 +4663,7 @@ var Va = E((e, t) => {
       return A(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -4663,26 +4671,26 @@ var Va = E((e, t) => {
       return v(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
       c(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CAuthenticationSupport_QueryRefreshTokensByAccount_Request`;
     }
   },
-  ts = class e extends I.Message {
+  rs = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
         e.prototype.refresh_tokens || f(e.M()),
-        I.Message.initialize(this, t, 0, -1, [1], null));
+        L.Message.initialize(this, t, 0, -1, [1], null));
     }
     static sm_m;
     static sm_mbf;
@@ -4691,7 +4699,7 @@ var Va = E((e, t) => {
         (e.sm_m ||= {
           proto: e,
           fields: {
-            refresh_tokens: { n: 1, c: Zo, r: !0, q: !0 },
+            refresh_tokens: { n: 1, c: $o, r: !0, q: !0 },
             last_token_reset: { n: 2, br: n.readInt32, bw: C.writeInt32 },
           },
         }),
@@ -4711,7 +4719,7 @@ var Va = E((e, t) => {
       return A(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -4719,26 +4727,26 @@ var Va = E((e, t) => {
       return v(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
       c(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CAuthenticationSupport_QueryRefreshTokensByAccount_Response`;
     }
   },
-  ns = class e extends I.Message {
+  is = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
         e.prototype.token_id || f(e.M()),
-        I.Message.initialize(this, t, 0, -1, void 0, null));
+        L.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -4770,7 +4778,7 @@ var Va = E((e, t) => {
       return A(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -4778,26 +4786,26 @@ var Va = E((e, t) => {
       return v(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
       c(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CAuthenticationSupport_QueryRefreshTokenByID_Request`;
     }
   },
-  rs = class e extends I.Message {
+  as = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
         e.prototype.refresh_tokens || f(e.M()),
-        I.Message.initialize(this, t, 0, -1, [1], null));
+        L.Message.initialize(this, t, 0, -1, [1], null));
     }
     static sm_m;
     static sm_mbf;
@@ -4805,7 +4813,7 @@ var Va = E((e, t) => {
       return (
         (e.sm_m ||= {
           proto: e,
-          fields: { refresh_tokens: { n: 1, c: Zo, r: !0, q: !0 } },
+          fields: { refresh_tokens: { n: 1, c: $o, r: !0, q: !0 } },
         }),
         e.sm_m
       );
@@ -4823,7 +4831,7 @@ var Va = E((e, t) => {
       return A(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -4831,26 +4839,26 @@ var Va = E((e, t) => {
       return v(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
       c(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CAuthenticationSupport_QueryRefreshTokenByID_Response`;
     }
   },
-  is = class e extends I.Message {
+  os = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
         e.prototype.token_id || f(e.M()),
-        I.Message.initialize(this, t, 0, -1, void 0, null));
+        L.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -4887,7 +4895,7 @@ var Va = E((e, t) => {
       return A(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -4895,24 +4903,24 @@ var Va = E((e, t) => {
       return v(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
       c(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CAuthenticationSupport_RevokeToken_Request`;
     }
   },
-  as = class e extends I.Message {
+  ss = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
-      (super(), I.Message.initialize(this, e, 0, -1, void 0, null));
+      (super(), L.Message.initialize(this, e, 0, -1, void 0, null));
     }
     toObject(t = !1) {
       return e.toObject(t, this);
@@ -4924,7 +4932,7 @@ var Va = E((e, t) => {
       return new e();
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -4932,24 +4940,24 @@ var Va = E((e, t) => {
       return e;
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(e, t) {}
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CAuthenticationSupport_RevokeToken_Response`;
     }
   },
-  os = class e extends I.Message {
+  cs = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
         e.prototype.token_id || f(e.M()),
-        I.Message.initialize(this, t, 0, -1, void 0, null));
+        L.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -4981,7 +4989,7 @@ var Va = E((e, t) => {
       return A(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -4989,26 +4997,26 @@ var Va = E((e, t) => {
       return v(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
       c(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CAuthenticationSupport_GetTokenHistory_Request`;
     }
   },
-  ss = class e extends I.Message {
+  ls = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
         e.prototype.history || f(e.M()),
-        I.Message.initialize(this, t, 0, -1, [1], null));
+        L.Message.initialize(this, t, 0, -1, [1], null));
     }
     static sm_m;
     static sm_mbf;
@@ -5016,7 +5024,7 @@ var Va = E((e, t) => {
       return (
         (e.sm_m ||= {
           proto: e,
-          fields: { history: { n: 1, c: $o, r: !0, q: !0 } },
+          fields: { history: { n: 1, c: ts, r: !0, q: !0 } },
         }),
         e.sm_m
       );
@@ -5034,7 +5042,7 @@ var Va = E((e, t) => {
       return A(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -5042,26 +5050,26 @@ var Va = E((e, t) => {
       return v(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
       c(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CAuthenticationSupport_GetTokenHistory_Response`;
     }
   },
-  cs = class e extends I.Message {
+  us = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
         e.prototype.steamid || f(e.M()),
-        I.Message.initialize(this, t, 0, -1, void 0, null));
+        L.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -5098,7 +5106,7 @@ var Va = E((e, t) => {
       return A(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -5106,24 +5114,24 @@ var Va = E((e, t) => {
       return v(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
       c(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CAuthenticationSupport_MarkTokenCompromised_Request`;
     }
   },
-  ls = class e extends I.Message {
+  ds = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
-      (super(), I.Message.initialize(this, e, 0, -1, void 0, null));
+      (super(), L.Message.initialize(this, e, 0, -1, void 0, null));
     }
     toObject(t = !1) {
       return e.toObject(t, this);
@@ -5135,7 +5143,7 @@ var Va = E((e, t) => {
       return new e();
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -5143,24 +5151,24 @@ var Va = E((e, t) => {
       return e;
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(e, t) {}
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CAuthenticationSupport_MarkTokenCompromised_Response`;
     }
   },
-  us = class e extends I.Message {
+  fs = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
         e.prototype.appid || f(e.M()),
-        I.Message.initialize(this, t, 0, -1, void 0, null));
+        L.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -5189,7 +5197,7 @@ var Va = E((e, t) => {
       return A(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -5197,26 +5205,26 @@ var Va = E((e, t) => {
       return v(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
       c(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CCloudGaming_TimeRemaining`;
     }
   },
-  ds = class e extends I.Message {
+  ps = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
         e.prototype.platform || f(e.M()),
-        I.Message.initialize(this, t, 0, -1, [2], null));
+        L.Message.initialize(this, t, 0, -1, [2], null));
     }
     static sm_m;
     static sm_mbf;
@@ -5252,7 +5260,7 @@ var Va = E((e, t) => {
       return A(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -5260,26 +5268,26 @@ var Va = E((e, t) => {
       return v(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
       c(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CCloudGaming_GetTimeRemaining_Request`;
     }
   },
-  fs = class e extends I.Message {
+  ms = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
         e.prototype.entries || f(e.M()),
-        I.Message.initialize(this, t, 0, -1, [2], null));
+        L.Message.initialize(this, t, 0, -1, [2], null));
     }
     static sm_m;
     static sm_mbf;
@@ -5287,7 +5295,7 @@ var Va = E((e, t) => {
       return (
         (e.sm_m ||= {
           proto: e,
-          fields: { entries: { n: 2, c: us, r: !0, q: !0 } },
+          fields: { entries: { n: 2, c: fs, r: !0, q: !0 } },
         }),
         e.sm_m
       );
@@ -5305,7 +5313,7 @@ var Va = E((e, t) => {
       return A(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -5313,27 +5321,27 @@ var Va = E((e, t) => {
       return v(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
       c(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CCloudGaming_GetTimeRemaining_Response`;
     }
   },
-  L;
+  R;
 (function (e) {
   function t(e, t, n) {
     return e.SendMsg(
       `Authentication.GetPasswordRSAPublicKey#1`,
-      o(yo, t, n),
-      bo,
+      o(xo, t, n),
+      So,
       {
         bConstMethod: !0,
         ePrivilege: 0,
@@ -5346,8 +5354,8 @@ var Va = E((e, t) => {
   function n(e, t, n) {
     return e.SendMsg(
       `Authentication.BeginAuthSessionViaQR#1`,
-      o(Co, t, n),
-      wo,
+      o(To, t, n),
+      Eo,
       { ePrivilege: 0, eWebAPIKeyRequirement: 1, rgBrowserAPISites: [`all`] },
     );
   }
@@ -5355,8 +5363,8 @@ var Va = E((e, t) => {
   function r(e, t, n) {
     return e.SendMsg(
       `Authentication.BeginAuthSessionViaCredentials#1`,
-      o(To, t, n),
-      Eo,
+      o(Do, t, n),
+      Oo,
       { ePrivilege: 0, eWebAPIKeyRequirement: 1, rgBrowserAPISites: [`all`] },
     );
   }
@@ -5364,14 +5372,14 @@ var Va = E((e, t) => {
   function i(e, t, n) {
     return e.SendMsg(
       `Authentication.PollAuthSessionStatus#1`,
-      o(Do, t, n),
-      Oo,
+      o(ko, t, n),
+      Ao,
       { ePrivilege: 0, eWebAPIKeyRequirement: 1, rgBrowserAPISites: [`all`] },
     );
   }
   e.PollAuthSessionStatus = i;
   function a(e, t, n) {
-    return e.SendMsg(`Authentication.GetAuthSessionInfo#1`, o(ko, t, n), Ao, {
+    return e.SendMsg(`Authentication.GetAuthSessionInfo#1`, o(jo, t, n), Mo, {
       ePrivilege: 1,
     });
   }
@@ -5379,8 +5387,8 @@ var Va = E((e, t) => {
   function s(e, t, n) {
     return e.SendMsg(
       `Authentication.GetAuthSessionRiskInfo#1`,
-      o(jo, t, n),
-      Mo,
+      o(No, t, n),
+      Po,
       { ePrivilege: 1 },
     );
   }
@@ -5388,7 +5396,7 @@ var Va = E((e, t) => {
   function c(e, t) {
     return e.SendNotification(
       `Authentication.NotifyRiskQuizResults#1`,
-      o(No, t),
+      o(Fo, t),
       { ePrivilege: 1 },
     );
   }
@@ -5396,8 +5404,8 @@ var Va = E((e, t) => {
   function l(e, t, n) {
     return e.SendMsg(
       `Authentication.UpdateAuthSessionWithMobileConfirmation#1`,
-      o(Lo, t, n),
-      Ro,
+      o(zo, t, n),
+      Bo,
       { ePrivilege: 1 },
     );
   }
@@ -5405,8 +5413,8 @@ var Va = E((e, t) => {
   function u(e, t, n) {
     return e.SendMsg(
       `Authentication.UpdateAuthSessionWithSteamGuardCode#1`,
-      o(zo, t, n),
-      Bo,
+      o(Vo, t, n),
+      Ho,
       { ePrivilege: 0, eWebAPIKeyRequirement: 1, rgBrowserAPISites: [`all`] },
     );
   }
@@ -5414,14 +5422,14 @@ var Va = E((e, t) => {
   function d(e, t, n) {
     return e.SendMsg(
       `Authentication.GenerateAccessTokenForApp#1`,
-      o(Vo, t, n),
-      Ho,
+      o(Uo, t, n),
+      Wo,
       { ePrivilege: 1, eWebAPIKeyRequirement: 1 },
     );
   }
   e.GenerateAccessTokenForApp = d;
   function f(e, t, n) {
-    return e.SendMsg(`Authentication.EnumerateTokens#1`, o(Uo, t, n), Wo, {
+    return e.SendMsg(`Authentication.EnumerateTokens#1`, o(Go, t, n), Ko, {
       ePrivilege: 1,
     });
   }
@@ -5429,34 +5437,34 @@ var Va = E((e, t) => {
   function p(e, t, n) {
     return e.SendMsg(
       `Authentication.GetAuthSessionsForAccount#1`,
-      o(Fo, t, n),
-      Io,
+      o(Lo, t, n),
+      Ro,
       { bConstMethod: !0, ePrivilege: 1 },
     );
   }
   e.GetAuthSessionsForAccount = p;
   function m(e, t, n) {
-    return e.SendMsg(`Authentication.RevokeToken#1`, o(qo, t, n), Jo, {
+    return e.SendMsg(`Authentication.RevokeToken#1`, o(Yo, t, n), Xo, {
       ePrivilege: 0,
       eWebAPIKeyRequirement: 1,
     });
   }
   e.RevokeToken = m;
   function h(e, t, n) {
-    return e.SendMsg(`Authentication.RevokeRefreshToken#1`, o(Yo, t, n), Xo, {
+    return e.SendMsg(`Authentication.RevokeRefreshToken#1`, o(Zo, t, n), Qo, {
       ePrivilege: 2,
       eWebAPIKeyRequirement: 1,
     });
   }
   e.RevokeRefreshToken = h;
-})((L ||= {}));
-var ps;
+})((R ||= {}));
+var hs;
 (function (e) {
   function t(e, t, n) {
     return e.SendMsg(
       `AuthenticationSupport.QueryRefreshTokensByAccount#1`,
-      o(es, t, n),
-      ts,
+      o(ns, t, n),
+      rs,
       { bConstMethod: !0, ePrivilege: 5, rgBrowserAPISites: [`support`] },
     );
   }
@@ -5464,14 +5472,14 @@ var ps;
   function n(e, t, n) {
     return e.SendMsg(
       `AuthenticationSupport.QueryRefreshTokenByID#1`,
-      o(ns, t, n),
-      rs,
+      o(is, t, n),
+      as,
       { bConstMethod: !0, ePrivilege: 5 },
     );
   }
   e.QueryRefreshTokenByID = n;
   function r(e, t, n) {
-    return e.SendMsg(`AuthenticationSupport.RevokeToken#1`, o(is, t, n), as, {
+    return e.SendMsg(`AuthenticationSupport.RevokeToken#1`, o(os, t, n), ss, {
       ePrivilege: 5,
       rgBrowserAPISites: [`support`],
     });
@@ -5480,8 +5488,8 @@ var ps;
   function i(e, t, n) {
     return e.SendMsg(
       `AuthenticationSupport.GetTokenHistory#1`,
-      o(os, t, n),
-      ss,
+      o(cs, t, n),
+      ls,
       { bConstMethod: !0, ePrivilege: 5, rgBrowserAPISites: [`support`] },
     );
   }
@@ -5489,26 +5497,26 @@ var ps;
   function a(e, t, n) {
     return e.SendMsg(
       `AuthenticationSupport.MarkTokenCompromised#1`,
-      o(cs, t, n),
-      ls,
+      o(us, t, n),
+      ds,
       { ePrivilege: 5, rgBrowserAPISites: [`support`] },
     );
   }
   e.MarkTokenCompromised = a;
-})((ps ||= {}));
-var ms;
+})((hs ||= {}));
+var gs;
 (function (e) {
   function t(e, t, n) {
-    return e.SendMsg(`CloudGaming.GetTimeRemaining#1`, o(ds, t, n), fs, {
+    return e.SendMsg(`CloudGaming.GetTimeRemaining#1`, o(ps, t, n), ms, {
       bConstMethod: !0,
       ePrivilege: 1,
     });
   }
   e.GetTimeRemaining = t;
-})((ms ||= {}));
-var R,
-  hs = !0;
-function z(e, t, n) {
+})((gs ||= {}));
+var z,
+  _s = !0;
+function B(e, t, n) {
   e != null &&
     (typeof e == `number`
       ? this.fromNumber(e, t, n)
@@ -5516,17 +5524,17 @@ function z(e, t, n) {
         ? this.fromString(e, 256)
         : this.fromString(e, t));
 }
-function B() {
-  return new z(null);
+function V() {
+  return new B(null);
 }
-function gs(e, t, n, r, i, a) {
+function vs(e, t, n, r, i, a) {
   for (; --a >= 0;) {
     var o = t * this[e++] + n[r] + i;
     ((i = Math.floor(o / 67108864)), (n[r++] = o & 67108863));
   }
   return i;
 }
-function _s(e, t, n, r, i, a) {
+function ys(e, t, n, r, i, a) {
   for (var o = t & 32767, s = t >> 15; --a >= 0;) {
     var c = this[e] & 32767,
       l = this[e++] >> 15,
@@ -5537,7 +5545,7 @@ function _s(e, t, n, r, i, a) {
   }
   return i;
 }
-function vs(e, t, n, r, i, a) {
+function bs(e, t, n, r, i, a) {
   for (var o = t & 16383, s = t >> 14; --a >= 0;) {
     var c = this[e] & 16383,
       l = this[e++] >> 14,
@@ -5548,46 +5556,46 @@ function vs(e, t, n, r, i, a) {
   }
   return i;
 }
-(hs && navigator.appName == `Microsoft Internet Explorer`
-  ? ((z.prototype.am = _s), (R = 30))
-  : hs && navigator.appName != `Netscape`
-    ? ((z.prototype.am = gs), (R = 26))
-    : ((z.prototype.am = vs), (R = 28)),
-  (z.prototype.DB = R),
-  (z.prototype.DM = (1 << R) - 1),
-  (z.prototype.DV = 1 << R));
-var ys = 52;
-((z.prototype.FV = 2 ** ys),
-  (z.prototype.F1 = ys - R),
-  (z.prototype.F2 = 2 * R - ys));
+(_s && navigator.appName == `Microsoft Internet Explorer`
+  ? ((B.prototype.am = ys), (z = 30))
+  : _s && navigator.appName != `Netscape`
+    ? ((B.prototype.am = vs), (z = 26))
+    : ((B.prototype.am = bs), (z = 28)),
+  (B.prototype.DB = z),
+  (B.prototype.DM = (1 << z) - 1),
+  (B.prototype.DV = 1 << z));
+var xs = 52;
+((B.prototype.FV = 2 ** xs),
+  (B.prototype.F1 = xs - z),
+  (B.prototype.F2 = 2 * z - xs));
 for (
-  var bs = `0123456789abcdefghijklmnopqrstuvwxyz`, xs = [], Ss = 48, V = 0;
-  V <= 9;
-  ++V
+  var Ss = `0123456789abcdefghijklmnopqrstuvwxyz`, Cs = [], ws = 48, H = 0;
+  H <= 9;
+  ++H
 )
-  xs[Ss++] = V;
-for (Ss = 97, V = 10; V < 36; ++V) xs[Ss++] = V;
-for (Ss = 65, V = 10; V < 36; ++V) xs[Ss++] = V;
-function Cs(e) {
-  return bs.charAt(e);
-}
-function ws(e, t) {
-  return xs[e.charCodeAt(t)] ?? -1;
-}
+  Cs[ws++] = H;
+for (ws = 97, H = 10; H < 36; ++H) Cs[ws++] = H;
+for (ws = 65, H = 10; H < 36; ++H) Cs[ws++] = H;
 function Ts(e) {
+  return Ss.charAt(e);
+}
+function Es(e, t) {
+  return Cs[e.charCodeAt(t)] ?? -1;
+}
+function Ds(e) {
   for (var t = this.t - 1; t >= 0; --t) e[t] = this[t];
   ((e.t = this.t), (e.s = this.s));
 }
-function Es(e) {
+function Os(e) {
   ((this.t = 1),
     (this.s = e < 0 ? -1 : 0),
     e > 0 ? (this[0] = e) : e < -1 ? (this[0] = e + DV) : (this.t = 0));
 }
-function H(e) {
-  var t = B();
+function U(e) {
+  var t = V();
   return (t.fromInt(e), t);
 }
-function Ds(e, t) {
+function ks(e, t) {
   var n;
   if (t == 16) n = 4;
   else if (t == 8) n = 3;
@@ -5601,7 +5609,7 @@ function Ds(e, t) {
   }
   ((this.t = 0), (this.s = 0));
   for (var r = e.length, i = !1, a = 0; --r >= 0;) {
-    var o = n == 8 ? e[r] & 255 : ws(e, r);
+    var o = n == 8 ? e[r] & 255 : Es(e, r);
     o < 0
       ? e.charAt(r) == `-` && (i = !0)
       : ((i = !1),
@@ -5619,12 +5627,12 @@ function Ds(e, t) {
     ((this.s = -1),
     a > 0 && (this[this.t - 1] |= ((1 << (this.DB - a)) - 1) << a)),
     this.clamp(),
-    i && z.ZERO.subTo(this, this));
+    i && B.ZERO.subTo(this, this));
 }
-function Os() {
+function As() {
   for (var e = this.s & this.DM; this.t > 0 && this[this.t - 1] == e;) --this.t;
 }
-function ks(e) {
+function js(e) {
   if (this.s < 0) return `-` + this.negate().toString(e);
   var t;
   if (e == 16) t = 4;
@@ -5641,7 +5649,7 @@ function ks(e) {
     s = this.DB - ((o * this.DB) % t);
   if (o-- > 0)
     for (
-      s < this.DB && (r = this[o] >> s) > 0 && ((i = !0), (a = Cs(r)));
+      s < this.DB && (r = this[o] >> s) > 0 && ((i = !0), (a = Ts(r)));
       o >= 0;
     )
       (s < t
@@ -5649,17 +5657,17 @@ function ks(e) {
           (r |= this[--o] >> (s += this.DB - t)))
         : ((r = (this[o] >> (s -= t)) & n), s <= 0 && ((s += this.DB), --o)),
         r > 0 && (i = !0),
-        i && (a += Cs(r)));
+        i && (a += Ts(r)));
   return i ? a : `0`;
 }
-function As() {
-  var e = B();
-  return (z.ZERO.subTo(this, e), e);
+function Ms() {
+  var e = V();
+  return (B.ZERO.subTo(this, e), e);
 }
-function js() {
+function Ns() {
   return this.s < 0 ? this.negate() : this;
 }
-function Ms(e) {
+function Ps(e) {
   var t = this.s - e.s;
   if (t != 0) return t;
   var n = this.t;
@@ -5667,7 +5675,7 @@ function Ms(e) {
   for (; --n >= 0;) if ((t = this[n] - e[n]) != 0) return t;
   return 0;
 }
-function Ns(e) {
+function Fs(e) {
   var t = 1,
     n;
   return (
@@ -5679,21 +5687,21 @@ function Ns(e) {
     t
   );
 }
-function Ps() {
+function Is() {
   return this.t <= 0
     ? 0
-    : this.DB * (this.t - 1) + Ns(this[this.t - 1] ^ (this.s & this.DM));
+    : this.DB * (this.t - 1) + Fs(this[this.t - 1] ^ (this.s & this.DM));
 }
-function Fs(e, t) {
+function Ls(e, t) {
   for (var n = this.t - 1; n >= 0; --n) t[n + e] = this[n];
   for (n = e - 1; n >= 0; --n) t[n] = 0;
   ((t.t = this.t + e), (t.s = this.s));
 }
-function Is(e, t) {
+function Rs(e, t) {
   for (var n = e; n < this.t; ++n) t[n - e] = this[n];
   ((t.t = Math.max(this.t - e, 0)), (t.s = this.s));
 }
-function Ls(e, t) {
+function zs(e, t) {
   for (
     var n = e % this.DB,
       r = this.DB - n,
@@ -5708,7 +5716,7 @@ function Ls(e, t) {
   for (s = a - 1; s >= 0; --s) t[s] = 0;
   ((t[a] = o), (t.t = this.t + a + 1), (t.s = this.s), t.clamp());
 }
-function Rs(e, t) {
+function Bs(e, t) {
   t.s = this.s;
   var n = Math.floor(e / this.DB);
   if (n >= this.t) t.t = 0;
@@ -5724,7 +5732,7 @@ function Rs(e, t) {
       t.clamp());
   }
 }
-function zs(e, t) {
+function Vs(e, t) {
   for (var n = 0, r = 0, i = Math.min(e.t, this.t); n < i;)
     ((r += this[n] - e[n]), (t[n++] = r & this.DM), (r >>= this.DB));
   if (e.t < this.t) {
@@ -5741,15 +5749,15 @@ function zs(e, t) {
     (t.t = n),
     t.clamp());
 }
-function Bs(e, t) {
+function Hs(e, t) {
   var n = this.abs(),
     r = e.abs(),
     i = n.t;
   for (t.t = i + r.t; --i >= 0;) t[i] = 0;
   for (i = 0; i < r.t; ++i) t[i + n.t] = n.am(0, r[i], t, i, 0, n.t);
-  ((t.s = 0), t.clamp(), this.s != e.s && z.ZERO.subTo(t, t));
+  ((t.s = 0), t.clamp(), this.s != e.s && B.ZERO.subTo(t, t));
 }
-function Vs(e) {
+function Us(e) {
   for (var t = this.abs(), n = (e.t = 2 * t.t); --n >= 0;) e[n] = 0;
   for (n = 0; n < t.t - 1; ++n) {
     var r = t.am(n, t[n], e, 2 * n, 0, 1);
@@ -5760,17 +5768,17 @@ function Vs(e) {
     (e.s = 0),
     e.clamp());
 }
-function Hs(e, t, n) {
+function Ws(e, t, n) {
   var r = e.abs();
   if (!(r.t <= 0)) {
     var i = this.abs();
     if (i.t < r.t) (t?.fromInt(0), n != null && this.copyTo(n));
     else {
-      n ??= B();
-      var a = B(),
+      n ??= V();
+      var a = V(),
         o = this.s,
         s = e.s,
-        c = this.DB - Ns(r[r.t - 1]);
+        c = this.DB - Fs(r[r.t - 1]);
       c > 0 ? (r.lShiftTo(c, a), i.lShiftTo(c, n)) : (r.copyTo(a), i.copyTo(n));
       var l = a.t,
         u = a[l - 1];
@@ -5781,11 +5789,11 @@ function Hs(e, t, n) {
           m = 1 << this.F2,
           h = n.t,
           g = h - l,
-          _ = t ?? B();
+          _ = t ?? V();
         for (
           a.dlShiftTo(g, _),
             n.compareTo(_) >= 0 && ((n[n.t++] = 1), n.subTo(_, n)),
-            z.ONE.dlShiftTo(l, _),
+            B.ONE.dlShiftTo(l, _),
             _.subTo(a, a);
           a.t < l;
         )
@@ -5796,47 +5804,47 @@ function Hs(e, t, n) {
           if ((n[h] += a.am(0, v, n, g, 0, l)) < v)
             for (a.dlShiftTo(g, _), n.subTo(_, n); n[h] < --v;) n.subTo(_, n);
         }
-        (t != null && (n.drShiftTo(l, t), o != s && z.ZERO.subTo(t, t)),
+        (t != null && (n.drShiftTo(l, t), o != s && B.ZERO.subTo(t, t)),
           (n.t = l),
           n.clamp(),
           c > 0 && n.rShiftTo(c, n),
-          o < 0 && z.ZERO.subTo(n, n));
+          o < 0 && B.ZERO.subTo(n, n));
       }
     }
   }
 }
-function Us(e) {
-  var t = B();
+function Gs(e) {
+  var t = V();
   return (
     this.abs().divRemTo(e, null, t),
-    this.s < 0 && t.compareTo(z.ZERO) > 0 && e.subTo(t, t),
+    this.s < 0 && t.compareTo(B.ZERO) > 0 && e.subTo(t, t),
     t
   );
 }
-function U(e) {
+function W(e) {
   this.m = e;
 }
-function Ws(e) {
+function Ks(e) {
   return e.s < 0 || e.compareTo(this.m) >= 0 ? e.mod(this.m) : e;
 }
-function Gs(e) {
+function qs(e) {
   return e;
 }
-function Ks(e) {
+function Js(e) {
   e.divRemTo(this.m, null, e);
 }
-function qs(e, t, n) {
+function Ys(e, t, n) {
   (e.multiplyTo(t, n), this.reduce(n));
 }
-function Js(e, t) {
+function Xs(e, t) {
   (e.squareTo(t), this.reduce(t));
 }
-((U.prototype.convert = Ws),
-  (U.prototype.revert = Gs),
-  (U.prototype.reduce = Ks),
-  (U.prototype.mulTo = qs),
-  (U.prototype.sqrTo = Js));
-function Ys() {
+((W.prototype.convert = Ks),
+  (W.prototype.revert = qs),
+  (W.prototype.reduce = Js),
+  (W.prototype.mulTo = Ys),
+  (W.prototype.sqrTo = Xs));
+function Zs() {
   if (this.t < 1) return 0;
   var e = this[0];
   if (!(e & 1)) return 0;
@@ -5849,7 +5857,7 @@ function Ys() {
     t > 0 ? this.DV - t : -t
   );
 }
-function W(e) {
+function G(e) {
   ((this.m = e),
     (this.mp = e.invDigit()),
     (this.mpl = this.mp & 32767),
@@ -5857,20 +5865,20 @@ function W(e) {
     (this.um = (1 << (e.DB - 15)) - 1),
     (this.mt2 = 2 * e.t));
 }
-function Xs(e) {
-  var t = B();
+function Qs(e) {
+  var t = V();
   return (
     e.abs().dlShiftTo(this.m.t, t),
     t.divRemTo(this.m, null, t),
-    e.s < 0 && t.compareTo(z.ZERO) > 0 && this.m.subTo(t, t),
+    e.s < 0 && t.compareTo(B.ZERO) > 0 && this.m.subTo(t, t),
     t
   );
 }
-function Zs(e) {
-  var t = B();
+function $s(e) {
+  var t = V();
   return (e.copyTo(t), this.reduce(t), t);
 }
-function Qs(e) {
+function ec(e) {
   for (; e.t <= this.mt2;) e[e.t++] = 0;
   for (var t = 0; t < this.m.t; ++t) {
     var n = e[t] & 32767,
@@ -5888,26 +5896,26 @@ function Qs(e) {
     e.drShiftTo(this.m.t, e),
     e.compareTo(this.m) >= 0 && e.subTo(this.m, e));
 }
-function $s(e, t) {
+function tc(e, t) {
   (e.squareTo(t), this.reduce(t));
 }
-function ec(e, t, n) {
+function nc(e, t, n) {
   (e.multiplyTo(t, n), this.reduce(n));
 }
-((W.prototype.convert = Xs),
-  (W.prototype.revert = Zs),
-  (W.prototype.reduce = Qs),
-  (W.prototype.mulTo = ec),
-  (W.prototype.sqrTo = $s));
-function tc() {
+((G.prototype.convert = Qs),
+  (G.prototype.revert = $s),
+  (G.prototype.reduce = ec),
+  (G.prototype.mulTo = nc),
+  (G.prototype.sqrTo = tc));
+function rc() {
   return (this.t > 0 ? this[0] & 1 : this.s) == 0;
 }
-function nc(e, t) {
-  if (e > 4294967295 || e < 1) return z.ONE;
-  var n = B(),
-    r = B(),
+function ic(e, t) {
+  if (e > 4294967295 || e < 1) return B.ONE;
+  var n = V(),
+    r = V(),
     i = t.convert(this),
-    a = Ns(e) - 1;
+    a = Fs(e) - 1;
   for (i.copyTo(n); --a >= 0;)
     if ((t.sqrTo(n, r), (e & (1 << a)) > 0)) t.mulTo(r, i, n);
     else {
@@ -5916,39 +5924,39 @@ function nc(e, t) {
     }
   return t.revert(n);
 }
-function rc(e, t) {
-  var n = e < 256 || t.isEven() ? new U(t) : new W(t);
+function ac(e, t) {
+  var n = e < 256 || t.isEven() ? new W(t) : new G(t);
   return this.exp(e, n);
 }
-((z.prototype.copyTo = Ts),
-  (z.prototype.fromInt = Es),
-  (z.prototype.fromString = Ds),
-  (z.prototype.clamp = Os),
-  (z.prototype.dlShiftTo = Fs),
-  (z.prototype.drShiftTo = Is),
-  (z.prototype.lShiftTo = Ls),
-  (z.prototype.rShiftTo = Rs),
-  (z.prototype.subTo = zs),
-  (z.prototype.multiplyTo = Bs),
-  (z.prototype.squareTo = Vs),
-  (z.prototype.divRemTo = Hs),
-  (z.prototype.invDigit = Ys),
-  (z.prototype.isEven = tc),
-  (z.prototype.exp = nc),
-  (z.prototype.toString = ks),
-  (z.prototype.negate = As),
-  (z.prototype.abs = js),
-  (z.prototype.compareTo = Ms),
-  (z.prototype.bitLength = Ps),
-  (z.prototype.mod = Us),
-  (z.prototype.modPowInt = rc),
-  (z.ZERO = H(0)),
-  (z.ONE = H(1)));
-function ic() {
-  var e = B();
+((B.prototype.copyTo = Ds),
+  (B.prototype.fromInt = Os),
+  (B.prototype.fromString = ks),
+  (B.prototype.clamp = As),
+  (B.prototype.dlShiftTo = Ls),
+  (B.prototype.drShiftTo = Rs),
+  (B.prototype.lShiftTo = zs),
+  (B.prototype.rShiftTo = Bs),
+  (B.prototype.subTo = Vs),
+  (B.prototype.multiplyTo = Hs),
+  (B.prototype.squareTo = Us),
+  (B.prototype.divRemTo = Ws),
+  (B.prototype.invDigit = Zs),
+  (B.prototype.isEven = rc),
+  (B.prototype.exp = ic),
+  (B.prototype.toString = js),
+  (B.prototype.negate = Ms),
+  (B.prototype.abs = Ns),
+  (B.prototype.compareTo = Ps),
+  (B.prototype.bitLength = Is),
+  (B.prototype.mod = Gs),
+  (B.prototype.modPowInt = ac),
+  (B.ZERO = U(0)),
+  (B.ONE = U(1)));
+function oc() {
+  var e = V();
   return (this.copyTo(e), e);
 }
-function ac() {
+function sc() {
   if (this.s < 0) {
     if (this.t == 1) return this[0] - this.DV;
     if (this.t == 0) return -1;
@@ -5956,38 +5964,38 @@ function ac() {
   else if (this.t == 0) return 0;
   return ((this[1] & ((1 << (32 - this.DB)) - 1)) << this.DB) | this[0];
 }
-function oc() {
+function cc() {
   return this.t == 0 ? this.s : (this[0] << 24) >> 24;
 }
-function sc() {
+function lc() {
   return this.t == 0 ? this.s : (this[0] << 16) >> 16;
 }
-function cc(e) {
+function uc(e) {
   return Math.floor((Math.LN2 * this.DB) / Math.log(e));
 }
-function lc() {
+function dc() {
   return this.s < 0 ? -1 : this.t <= 0 || (this.t == 1 && this[0] <= 0) ? 0 : 1;
 }
-function uc(e) {
+function fc(e) {
   if (((e ??= 10), this.signum() == 0 || e < 2 || e > 36)) return `0`;
   var t = this.chunkSize(e),
     n = e ** +t,
-    r = H(n),
-    i = B(),
-    a = B(),
+    r = U(n),
+    i = V(),
+    a = V(),
     o = ``;
   for (this.divRemTo(r, i, a); i.signum() > 0;)
     ((o = (n + a.intValue()).toString(e).substr(1) + o), i.divRemTo(r, i, a));
   return a.intValue().toString(e) + o;
 }
-function dc(e, t) {
+function pc(e, t) {
   (this.fromInt(0), (t ??= 10));
   for (
     var n = this.chunkSize(t), r = t ** +n, i = !1, a = 0, o = 0, s = 0;
     s < e.length;
     ++s
   ) {
-    var c = ws(e, s);
+    var c = Es(e, s);
     c < 0
       ? e.charAt(s) == `-` && this.signum() == 0 && (i = !0)
       : ((o = t * o + c),
@@ -5995,21 +6003,21 @@ function dc(e, t) {
           (this.dMultiply(r), this.dAddOffset(o, 0), (a = 0), (o = 0)));
   }
   (a > 0 && (this.dMultiply(t ** +a), this.dAddOffset(o, 0)),
-    i && z.ZERO.subTo(this, this));
+    i && B.ZERO.subTo(this, this));
 }
-function fc(e, t, n) {
+function mc(e, t, n) {
   if (typeof t == `number`) {
     if (e < 2) this.fromInt(1);
     else
       for (
         this.fromNumber(e, n),
           this.testBit(e - 1) ||
-            this.bitwiseTo(z.ONE.shiftLeft(e - 1), bc, this),
+            this.bitwiseTo(B.ONE.shiftLeft(e - 1), Sc, this),
           this.isEven() && this.dAddOffset(1, 0);
         !this.isProbablePrime(t);
       )
         (this.dAddOffset(2, 0),
-          this.bitLength() > e && this.subTo(z.ONE.shiftLeft(e - 1), this));
+          this.bitLength() > e && this.subTo(B.ONE.shiftLeft(e - 1), this));
   } else {
     var r = [],
       i = e & 7;
@@ -6019,7 +6027,7 @@ function fc(e, t, n) {
       this.fromString(r, 256));
   }
 }
-function pc() {
+function hc() {
   var e = this.t,
     t = [];
   t[0] = this.s;
@@ -6042,16 +6050,16 @@ function pc() {
         (i > 0 || r != this.s) && (t[i++] = r));
   return t;
 }
-function mc(e) {
+function gc(e) {
   return this.compareTo(e) == 0;
 }
-function hc(e) {
+function _c(e) {
   return this.compareTo(e) < 0 ? this : e;
 }
-function gc(e) {
+function vc(e) {
   return this.compareTo(e) > 0 ? this : e;
 }
-function _c(e, t, n) {
+function yc(e, t, n) {
   var r,
     i,
     a = Math.min(e.t, this.t);
@@ -6065,47 +6073,47 @@ function _c(e, t, n) {
   }
   ((n.s = t(this.s, e.s)), n.clamp());
 }
-function vc(e, t) {
+function bc(e, t) {
   return e & t;
 }
-function yc(e) {
-  var t = B();
-  return (this.bitwiseTo(e, vc, t), t);
-}
-function bc(e, t) {
-  return e | t;
-}
 function xc(e) {
-  var t = B();
+  var t = V();
   return (this.bitwiseTo(e, bc, t), t);
 }
 function Sc(e, t) {
-  return e ^ t;
+  return e | t;
 }
 function Cc(e) {
-  var t = B();
+  var t = V();
   return (this.bitwiseTo(e, Sc, t), t);
 }
 function wc(e, t) {
-  return e & ~t;
+  return e ^ t;
 }
 function Tc(e) {
-  var t = B();
+  var t = V();
   return (this.bitwiseTo(e, wc, t), t);
 }
-function Ec() {
-  for (var e = B(), t = 0; t < this.t; ++t) e[t] = this.DM & ~this[t];
-  return ((e.t = this.t), (e.s = ~this.s), e);
+function Ec(e, t) {
+  return e & ~t;
 }
 function Dc(e) {
-  var t = B();
-  return (e < 0 ? this.rShiftTo(-e, t) : this.lShiftTo(e, t), t);
+  var t = V();
+  return (this.bitwiseTo(e, Ec, t), t);
 }
-function Oc(e) {
-  var t = B();
-  return (e < 0 ? this.lShiftTo(-e, t) : this.rShiftTo(e, t), t);
+function Oc() {
+  for (var e = V(), t = 0; t < this.t; ++t) e[t] = this.DM & ~this[t];
+  return ((e.t = this.t), (e.s = ~this.s), e);
 }
 function kc(e) {
+  var t = V();
+  return (e < 0 ? this.rShiftTo(-e, t) : this.lShiftTo(e, t), t);
+}
+function Ac(e) {
+  var t = V();
+  return (e < 0 ? this.lShiftTo(-e, t) : this.rShiftTo(e, t), t);
+}
+function jc(e) {
   if (e == 0) return -1;
   var t = 0;
   return (
@@ -6117,38 +6125,38 @@ function kc(e) {
     t
   );
 }
-function Ac() {
+function Mc() {
   for (var e = 0; e < this.t; ++e)
-    if (this[e] != 0) return e * this.DB + kc(this[e]);
+    if (this[e] != 0) return e * this.DB + jc(this[e]);
   return this.s < 0 ? this.t * this.DB : -1;
 }
-function jc(e) {
+function Nc(e) {
   for (var t = 0; e != 0;) ((e &= e - 1), ++t);
   return t;
 }
-function Mc() {
+function Pc() {
   for (var e = 0, t = this.s & this.DM, n = 0; n < this.t; ++n)
-    e += jc(this[n] ^ t);
+    e += Nc(this[n] ^ t);
   return e;
 }
-function Nc(e) {
+function Fc(e) {
   var t = Math.floor(e / this.DB);
   return t >= this.t ? this.s != 0 : !!(this[t] & (1 << (e % this.DB)));
 }
-function Pc(e, t) {
-  var n = z.ONE.shiftLeft(e);
+function Ic(e, t) {
+  var n = B.ONE.shiftLeft(e);
   return (this.bitwiseTo(n, t, n), n);
-}
-function Fc(e) {
-  return this.changeBit(e, bc);
-}
-function Ic(e) {
-  return this.changeBit(e, wc);
 }
 function Lc(e) {
   return this.changeBit(e, Sc);
 }
-function Rc(e, t) {
+function Rc(e) {
+  return this.changeBit(e, Ec);
+}
+function zc(e) {
+  return this.changeBit(e, wc);
+}
+function Bc(e, t) {
   for (var n = 0, r = 0, i = Math.min(e.t, this.t); n < i;)
     ((r += this[n] + e[n]), (t[n++] = r & this.DM), (r >>= this.DB));
   if (e.t < this.t) {
@@ -6165,59 +6173,59 @@ function Rc(e, t) {
     (t.t = n),
     t.clamp());
 }
-function zc(e) {
-  var t = B();
+function Vc(e) {
+  var t = V();
   return (this.addTo(e, t), t);
 }
-function Bc(e) {
-  var t = B();
+function Hc(e) {
+  var t = V();
   return (this.subTo(e, t), t);
 }
-function Vc(e) {
-  var t = B();
+function Uc(e) {
+  var t = V();
   return (this.multiplyTo(e, t), t);
 }
-function Hc(e) {
-  var t = B();
+function Wc(e) {
+  var t = V();
   return (this.divRemTo(e, t, null), t);
 }
-function Uc(e) {
-  var t = B();
+function Gc(e) {
+  var t = V();
   return (this.divRemTo(e, null, t), t);
 }
-function Wc(e) {
-  var t = B(),
-    n = B();
+function Kc(e) {
+  var t = V(),
+    n = V();
   return (this.divRemTo(e, t, n), [t, n]);
 }
-function Gc(e) {
+function qc(e) {
   ((this[this.t] = this.am(0, e - 1, this, 0, 0, this.t)),
     ++this.t,
     this.clamp());
 }
-function Kc(e, t) {
+function Jc(e, t) {
   for (; this.t <= t;) this[this.t++] = 0;
   for (this[t] += e; this[t] >= this.DV;)
     ((this[t] -= this.DV), ++t >= this.t && (this[this.t++] = 0), ++this[t]);
 }
-function qc() {}
-function Jc(e) {
+function Yc() {}
+function Xc(e) {
   return e;
 }
-function Yc(e, t, n) {
+function Zc(e, t, n) {
   e.multiplyTo(t, n);
 }
-function Xc(e, t) {
+function Qc(e, t) {
   e.squareTo(t);
 }
-((qc.prototype.convert = Jc),
-  (qc.prototype.revert = Jc),
-  (qc.prototype.mulTo = Yc),
-  (qc.prototype.sqrTo = Xc));
-function Zc(e) {
-  return this.exp(e, new qc());
+((Yc.prototype.convert = Xc),
+  (Yc.prototype.revert = Xc),
+  (Yc.prototype.mulTo = Zc),
+  (Yc.prototype.sqrTo = Qc));
+function $c(e) {
+  return this.exp(e, new Yc());
 }
-function Qc(e, t, n) {
+function el(e, t, n) {
   var r = Math.min(this.t + e.t, t);
   for (n.s = 0, n.t = r; r > 0;) n[--r] = 0;
   for (var i = n.t - this.t; r < i; ++r)
@@ -6225,7 +6233,7 @@ function Qc(e, t, n) {
   for (i = Math.min(e.t, t); r < i; ++r) this.am(0, e[r], n, r, 0, t - r);
   n.clamp();
 }
-function $c(e, t, n) {
+function tl(e, t, n) {
   --t;
   var r = (n.t = this.t + e.t - t);
   for (n.s = 0; --r >= 0;) n[r] = 0;
@@ -6233,23 +6241,23 @@ function $c(e, t, n) {
     n[this.t + r - t] = this.am(t - r, e[r], n, 0, 0, this.t + r - t);
   (n.clamp(), n.drShiftTo(1, n));
 }
-function G(e) {
-  ((this.r2 = B()),
-    (this.q3 = B()),
-    z.ONE.dlShiftTo(2 * e.t, this.r2),
+function nl(e) {
+  ((this.r2 = V()),
+    (this.q3 = V()),
+    B.ONE.dlShiftTo(2 * e.t, this.r2),
     (this.mu = this.r2.divide(e)),
     (this.m = e));
 }
-function el(e) {
+function rl(e) {
   if (e.s < 0 || e.t > 2 * this.m.t) return e.mod(this.m);
   if (e.compareTo(this.m) < 0) return e;
-  var t = B();
+  var t = V();
   return (e.copyTo(t), this.reduce(t), t);
 }
-function tl(e) {
+function il(e) {
   return e;
 }
-function nl(e) {
+function al(e) {
   for (
     e.drShiftTo(this.m.t - 1, this.r2),
       e.t > this.m.t + 1 && ((e.t = this.m.t + 1), e.clamp()),
@@ -6260,40 +6268,40 @@ function nl(e) {
     e.dAddOffset(1, this.m.t + 1);
   for (e.subTo(this.r2, e); e.compareTo(this.m) >= 0;) e.subTo(this.m, e);
 }
-function rl(e, t) {
+function ol(e, t) {
   (e.squareTo(t), this.reduce(t));
 }
-function il(e, t, n) {
+function sl(e, t, n) {
   (e.multiplyTo(t, n), this.reduce(n));
 }
-((G.prototype.convert = el),
-  (G.prototype.revert = tl),
-  (G.prototype.reduce = nl),
-  (G.prototype.mulTo = il),
-  (G.prototype.sqrTo = rl));
-function al(e, t) {
+((nl.prototype.convert = rl),
+  (nl.prototype.revert = il),
+  (nl.prototype.reduce = al),
+  (nl.prototype.mulTo = sl),
+  (nl.prototype.sqrTo = ol));
+function cl(e, t) {
   var n = e.bitLength(),
     r,
-    i = H(1),
+    i = U(1),
     a;
   if (n <= 0) return i;
   ((r = n < 18 ? 1 : n < 48 ? 3 : n < 144 ? 4 : n < 768 ? 5 : 6),
-    (a = n < 8 ? new U(t) : t.isEven() ? new G(t) : new W(t)));
+    (a = n < 8 ? new W(t) : t.isEven() ? new nl(t) : new G(t)));
   var o = [],
     s = 3,
     c = r - 1,
     l = (1 << r) - 1;
   if (((o[1] = a.convert(this)), r > 1)) {
-    var u = B();
+    var u = V();
     for (a.sqrTo(o[1], u); s <= l;)
-      ((o[s] = B()), a.mulTo(u, o[s - 2], o[s]), (s += 2));
+      ((o[s] = V()), a.mulTo(u, o[s - 2], o[s]), (s += 2));
   }
   var d = e.t - 1,
     f,
     p = !0,
-    m = B(),
+    m = V(),
     h;
-  for (n = Ns(e[d]) - 1; d >= 0;) {
+  for (n = Fs(e[d]) - 1; d >= 0;) {
     for (
       n >= c
         ? (f = (e[d] >> (n - c)) & l)
@@ -6318,7 +6326,7 @@ function al(e, t) {
   }
   return a.revert(i);
 }
-function ol(e) {
+function ll(e) {
   var t = this.s < 0 ? this.negate() : this.clone(),
     n = e.s < 0 ? e.negate() : e.clone();
   if (t.compareTo(n) < 0) {
@@ -6339,7 +6347,7 @@ function ol(e) {
         : (n.subTo(t, n), n.rShiftTo(1, n)));
   return (a > 0 && n.lShiftTo(a, n), n);
 }
-function sl(e) {
+function ul(e) {
   if (e <= 0) return 0;
   var t = this.DV % e,
     n = this.s < 0 ? e - 1 : 0;
@@ -6349,11 +6357,11 @@ function sl(e) {
   }
   return n;
 }
-function cl(e) {
+function dl(e) {
   var t = e.isEven();
-  if ((this.isEven() && t) || e.signum() == 0) return z.ZERO;
+  if ((this.isEven() && t) || e.signum() == 0) return B.ZERO;
   for (
-    var n = e.clone(), r = this.clone(), i = H(1), a = H(0), o = H(0), s = H(1);
+    var n = e.clone(), r = this.clone(), i = U(1), a = U(0), o = U(0), s = U(1);
     n.signum() != 0;
   ) {
     for (; n.isEven();)
@@ -6374,7 +6382,7 @@ function cl(e) {
       ? (n.subTo(r, n), t && i.subTo(o, i), a.subTo(s, a))
       : (r.subTo(n, r), t && o.subTo(i, o), s.subTo(a, s));
   }
-  if (r.compareTo(z.ONE) != 0) return z.ZERO;
+  if (r.compareTo(B.ONE) != 0) return B.ZERO;
   if (s.compareTo(e) >= 0) return s.subtract(e);
   if (s.signum() < 0) s.addTo(e, s);
   else return s;
@@ -6389,8 +6397,8 @@ var K = [
     421, 431, 433, 439, 443, 449, 457, 461, 463, 467, 479, 487, 491, 499, 503,
     509,
   ],
-  ll = (1 << 26) / K[K.length - 1];
-function ul(e) {
+  fl = (1 << 26) / K[K.length - 1];
+function pl(e) {
   var t,
     n = this.abs();
   if (n.t == 1 && n[0] <= K[K.length - 1]) {
@@ -6399,78 +6407,78 @@ function ul(e) {
   }
   if (n.isEven()) return !1;
   for (t = 1; t < K.length;) {
-    for (var r = K[t], i = t + 1; i < K.length && r < ll;) r *= K[i++];
+    for (var r = K[t], i = t + 1; i < K.length && r < fl;) r *= K[i++];
     for (r = n.modInt(r); t < i;) if (r % K[t++] == 0) return !1;
   }
   return n.millerRabin(e);
 }
-function dl(e) {
-  var t = this.subtract(z.ONE),
+function ml(e) {
+  var t = this.subtract(B.ONE),
     n = t.getLowestSetBit();
   if (n <= 0) return !1;
   var r = t.shiftRight(n);
   ((e = (e + 1) >> 1), e > K.length && (e = K.length));
-  for (var i = B(), a = 0; a < e; ++a) {
+  for (var i = V(), a = 0; a < e; ++a) {
     i.fromInt(K[a]);
     var o = i.modPow(r, this);
-    if (o.compareTo(z.ONE) != 0 && o.compareTo(t) != 0) {
+    if (o.compareTo(B.ONE) != 0 && o.compareTo(t) != 0) {
       for (var s = 1; s++ < n && o.compareTo(t) != 0;)
-        if (((o = o.modPowInt(2, this)), o.compareTo(z.ONE) == 0)) return !1;
+        if (((o = o.modPowInt(2, this)), o.compareTo(B.ONE) == 0)) return !1;
       if (o.compareTo(t) != 0) return !1;
     }
   }
   return !0;
 }
-((z.prototype.chunkSize = cc),
-  (z.prototype.toRadix = uc),
-  (z.prototype.fromRadix = dc),
-  (z.prototype.fromNumber = fc),
-  (z.prototype.bitwiseTo = _c),
-  (z.prototype.changeBit = Pc),
-  (z.prototype.addTo = Rc),
-  (z.prototype.dMultiply = Gc),
-  (z.prototype.dAddOffset = Kc),
-  (z.prototype.multiplyLowerTo = Qc),
-  (z.prototype.multiplyUpperTo = $c),
-  (z.prototype.modInt = sl),
-  (z.prototype.millerRabin = dl),
-  (z.prototype.clone = ic),
-  (z.prototype.intValue = ac),
-  (z.prototype.byteValue = oc),
-  (z.prototype.shortValue = sc),
-  (z.prototype.signum = lc),
-  (z.prototype.toByteArray = pc),
-  (z.prototype.equals = mc),
-  (z.prototype.min = hc),
-  (z.prototype.max = gc),
-  (z.prototype.and = yc),
-  (z.prototype.or = xc),
-  (z.prototype.xor = Cc),
-  (z.prototype.andNot = Tc),
-  (z.prototype.not = Ec),
-  (z.prototype.shiftLeft = Dc),
-  (z.prototype.shiftRight = Oc),
-  (z.prototype.getLowestSetBit = Ac),
-  (z.prototype.bitCount = Mc),
-  (z.prototype.testBit = Nc),
-  (z.prototype.setBit = Fc),
-  (z.prototype.clearBit = Ic),
-  (z.prototype.flipBit = Lc),
-  (z.prototype.add = zc),
-  (z.prototype.subtract = Bc),
-  (z.prototype.multiply = Vc),
-  (z.prototype.divide = Hc),
-  (z.prototype.remainder = Uc),
-  (z.prototype.divideAndRemainder = Wc),
-  (z.prototype.modPow = al),
-  (z.prototype.modInverse = cl),
-  (z.prototype.pow = Zc),
-  (z.prototype.gcd = ol),
-  (z.prototype.isProbablePrime = ul));
-var fl = function (e, t) {
-    ((this.modulus = new z(e, 16)), (this.encryptionExponent = new z(t, 16)));
+((B.prototype.chunkSize = uc),
+  (B.prototype.toRadix = fc),
+  (B.prototype.fromRadix = pc),
+  (B.prototype.fromNumber = mc),
+  (B.prototype.bitwiseTo = yc),
+  (B.prototype.changeBit = Ic),
+  (B.prototype.addTo = Bc),
+  (B.prototype.dMultiply = qc),
+  (B.prototype.dAddOffset = Jc),
+  (B.prototype.multiplyLowerTo = el),
+  (B.prototype.multiplyUpperTo = tl),
+  (B.prototype.modInt = ul),
+  (B.prototype.millerRabin = ml),
+  (B.prototype.clone = oc),
+  (B.prototype.intValue = sc),
+  (B.prototype.byteValue = cc),
+  (B.prototype.shortValue = lc),
+  (B.prototype.signum = dc),
+  (B.prototype.toByteArray = hc),
+  (B.prototype.equals = gc),
+  (B.prototype.min = _c),
+  (B.prototype.max = vc),
+  (B.prototype.and = xc),
+  (B.prototype.or = Cc),
+  (B.prototype.xor = Tc),
+  (B.prototype.andNot = Dc),
+  (B.prototype.not = Oc),
+  (B.prototype.shiftLeft = kc),
+  (B.prototype.shiftRight = Ac),
+  (B.prototype.getLowestSetBit = Mc),
+  (B.prototype.bitCount = Pc),
+  (B.prototype.testBit = Fc),
+  (B.prototype.setBit = Lc),
+  (B.prototype.clearBit = Rc),
+  (B.prototype.flipBit = zc),
+  (B.prototype.add = Vc),
+  (B.prototype.subtract = Hc),
+  (B.prototype.multiply = Uc),
+  (B.prototype.divide = Wc),
+  (B.prototype.remainder = Gc),
+  (B.prototype.divideAndRemainder = Kc),
+  (B.prototype.modPow = cl),
+  (B.prototype.modInverse = dl),
+  (B.prototype.pow = $c),
+  (B.prototype.gcd = ll),
+  (B.prototype.isProbablePrime = pl));
+var hl = function (e, t) {
+    ((this.modulus = new B(e, 16)), (this.encryptionExponent = new B(t, 16)));
   },
-  pl = {
+  gl = {
     base64: `ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/=`,
     encode: function (e) {
       if (!e) return !1;
@@ -6521,7 +6529,7 @@ var fl = function (e, t) {
       return t;
     },
   },
-  ml = {
+  _l = {
     hex: `0123456789abcdef`,
     encode: function (e) {
       if (!e) return !1;
@@ -6548,9 +6556,9 @@ var fl = function (e, t) {
       return t;
     },
   },
-  hl = {
+  vl = {
     getPublicKey: function (e, t) {
-      return new fl(e, t);
+      return new hl(e, t);
     },
     encrypt: function (e, t) {
       return !t ||
@@ -6559,29 +6567,29 @@ var fl = function (e, t) {
         ? !1
         : ((e = e.toString(16)),
           (e.length & 1) == 1 && (e = `0` + e),
-          pl.encode(ml.decode(e)));
+          gl.encode(_l.decode(e)));
     },
     pkcs1pad2: function (e, t) {
       if (t < e.length + 11) return null;
       for (var n = [], r = e.length - 1; r >= 0 && t > 0;)
         n[--t] = e.charCodeAt(r--);
       for (n[--t] = 0; t > 2;) n[--t] = Math.floor(Math.random() * 254) + 1;
-      return ((n[--t] = 2), (n[--t] = 0), new z(n));
+      return ((n[--t] = 2), (n[--t] = 0), new B(n));
     },
   },
-  gl = new ce(`Login`),
-  _l = gl.Info;
-gl.Debug;
-var vl = gl.Warning,
-  q = gl.Error;
-function yl(e, t) {
-  let n = hl.getPublicKey(t.publickey_mod, t.publickey_exp),
-    r = hl.encrypt(e, n);
+  yl = new ce(`Login`),
+  bl = yl.Info;
+yl.Debug;
+var xl = yl.Warning,
+  q = yl.Error;
+function Sl(e, t) {
+  let n = vl.getPublicKey(t.publickey_mod, t.publickey_exp),
+    r = vl.encrypt(e, n);
   return r === !1 ? null : r;
 }
-var J = e(vo(), 1),
-  bl = e(me(), 1),
-  Y = (function (e) {
+var Cl = e(bo(), 1),
+  wl = e(me(), 1),
+  J = (function (e) {
     return (
       (e[(e.None = 0)] = `None`),
       (e[(e.Generic = 1)] = `Generic`),
@@ -6593,7 +6601,7 @@ var J = e(vo(), 1),
       e
     );
   })({});
-function xl(e, t) {
+function Tl(e, t) {
   if (e !== 1) return e;
   switch (t) {
     case 84:
@@ -6606,7 +6614,7 @@ function xl(e, t) {
   }
   return e;
 }
-function Sl(e) {
+function El(e) {
   let {
     shared_secret: t,
     identity_secret: n,
@@ -6617,13 +6625,13 @@ function Sl(e) {
     ...s
   } = e;
   return {
-    shared_secret: bl.fromByteArray(t),
-    identity_secret: bl.fromByteArray(n),
-    secret_1: bl.fromByteArray(r),
+    shared_secret: wl.fromByteArray(t),
+    identity_secret: wl.fromByteArray(n),
+    secret_1: wl.fromByteArray(r),
     ...s,
   };
 }
-var Cl = (function (e) {
+var Dl = (function (e) {
   return (
     (e[(e.k_Success = 0)] = `k_Success`),
     (e[(e.k_PrimaryDomainFail = 1)] = `k_PrimaryDomainFail`),
@@ -6631,13 +6639,13 @@ var Cl = (function (e) {
     e
   );
 })({});
-function wl(e, t) {
+function Ol(e, t) {
   let n = Object.keys(e);
   return (
     n.length === Object.keys(t).length && n.every((n) => Object.is(e[n], t[n]))
   );
 }
-var Tl = class {
+var kl = class {
   m_setListeners = new Set();
   m_snapshot;
   m_bNotifyPending = !1;
@@ -6695,7 +6703,7 @@ var Tl = class {
   GetSnapshot() {
     let e = this.BuildSnapshot();
     return (
-      (this.m_snapshot && wl(this.m_snapshot, e)) || (this.m_snapshot = e),
+      (this.m_snapshot && Ol(this.m_snapshot, e)) || (this.m_snapshot = e),
       this.m_snapshot
     );
   }
@@ -6722,13 +6730,13 @@ var Tl = class {
   }
   async PollForUpdate() {
     try {
-      let e = g.Init(Do);
+      let e = g.Init(ko);
       (e.SetEMsg(s),
         e.Body().set_client_id(this.m_strClientID),
         e.Body().set_request_id(this.m_rgRequestID),
         this.m_strTokenToRevoke &&
           e.Body().set_token_to_revoke(this.m_strTokenToRevoke));
-      let t = await L.PollAuthSessionStatus(this.m_transport, e),
+      let t = await R.PollAuthSessionStatus(this.m_transport, e),
         n = t.GetEResult();
       if (n !== 1) {
         if (n === 2) {
@@ -6757,7 +6765,7 @@ var Tl = class {
           return (this.m_onCompleteCallback({ bSuccess: !1 }), n);
         } else
           (q(`Failed to poll auth session. Result: ${n}`),
-            (this.m_eFailureState = xl(1, n)));
+            (this.m_eFailureState = Tl(1, n)));
         return (this.m_onCompleteCallback({ bSuccess: !1 }), n);
       }
       let {
@@ -6812,14 +6820,14 @@ var Tl = class {
   }
   async GetDeviceDetails() {
     let e = await this.m_onDeviceDetailsCallback();
-    return xo.fromObject(e);
+    return Co.fromObject(e);
   }
 };
-(t([k], Tl.prototype, `Subscribe`, null),
-  t([k], Tl.prototype, `GetSnapshot`, null),
-  t([k], Tl.prototype, `PollForUpdate`, null),
-  t([k], Tl.prototype, `SetTokenToRevoke`, null));
-function El(e) {
+(t([k], kl.prototype, `Subscribe`, null),
+  t([k], kl.prototype, `GetSnapshot`, null),
+  t([k], kl.prototype, `PollForUpdate`, null),
+  t([k], kl.prototype, `SetTokenToRevoke`, null));
+function Al(e) {
   let t = new FormData();
   (t.append(`nonce`, e), t.append(`sessionid`, oe(te) ?? ``));
   let n = new URL(location.href),
@@ -6828,7 +6836,7 @@ function El(e) {
     (r.delete(`need_password`), (n.search = r.toString())),
     t.append(`redir`, n.toString()));
   let i = `${D.LOGIN_BASE_URL}jwt/finalizelogin`;
-  return J.default.post(i, t, { withCredentials: !0 }).then(
+  return Cl.default.post(i, t, { withCredentials: !0 }).then(
     (e) => {
       let { data: t } = e;
       if (
@@ -6840,16 +6848,16 @@ function El(e) {
         return (q(`Result of finalizelogin does not match expectations!`), 1);
       let { transfer_info: n, steamID: r, primary_domain: i } = t;
       return Promise.all(
-        n.map(({ url: e, params: t }) => Ol(e, { ...t, steamID: r })),
+        n.map(({ url: e, params: t }) => Ml(e, { ...t, steamID: r })),
       ).then(
-        (e) => Dl(e, i),
+        (e) => jl(e, i),
         () => 2,
       );
     },
     () => (q(`Failed to finalize login. Initial call failed.`), 1),
   );
 }
-function Dl(e, t) {
+function jl(e, t) {
   let n = 0;
   return (
     e.forEach((e) => {
@@ -6861,13 +6869,13 @@ function Dl(e, t) {
     n
   );
 }
-async function Ol(e, t) {
+async function Ml(e, t) {
   let n = new URL(e),
     r = !0;
   try {
     let i = new FormData();
     Object.keys(t).forEach((e) => i.append(e, t[e]));
-    let a = await J.default.post(e, i, { withCredentials: !0, timeout: 1e4 });
+    let a = await Cl.default.post(e, i, { withCredentials: !0, timeout: 1e4 });
     a.status === 200
       ? a.data.result !== 1 &&
         (q(`Transfer login to ${n.host} failed with result: ${a.data.result}`),
@@ -6879,12 +6887,12 @@ async function Ol(e, t) {
   }
   return { bSuccess: r, domain: n.host };
 }
-var kl = class e extends I.Message {
+var Nl = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
         e.prototype.time || f(e.M()),
-        I.Message.initialize(this, t, 0, -1, void 0, null));
+        L.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -6915,7 +6923,7 @@ var kl = class e extends I.Message {
       return A(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -6923,26 +6931,26 @@ var kl = class e extends I.Message {
       return v(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
       c(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CTwoFactor_UsageEvent`;
     }
   },
-  Al = class e extends I.Message {
+  Pl = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
         e.prototype.sender_time || f(e.M()),
-        I.Message.initialize(this, t, 0, -1, void 0, null));
+        L.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -6974,7 +6982,7 @@ var kl = class e extends I.Message {
       return A(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -6982,26 +6990,26 @@ var kl = class e extends I.Message {
       return v(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
       c(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CTwoFactor_Time_Request`;
     }
   },
-  jl = class e extends I.Message {
+  Fl = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
         e.prototype.server_time || f(e.M()),
-        I.Message.initialize(this, t, 0, -1, void 0, null));
+        L.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -7061,7 +7069,7 @@ var kl = class e extends I.Message {
       return A(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -7069,26 +7077,26 @@ var kl = class e extends I.Message {
       return v(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
       c(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CTwoFactor_Time_Response`;
     }
   },
-  Ml = class e extends I.Message {
+  Il = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
         e.prototype.steamid || f(e.M()),
-        I.Message.initialize(this, t, 0, -1, void 0, null));
+        L.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -7121,7 +7129,7 @@ var kl = class e extends I.Message {
       return A(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -7129,26 +7137,26 @@ var kl = class e extends I.Message {
       return v(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
       c(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CTwoFactor_Status_Request`;
     }
   },
-  Nl = class e extends I.Message {
+  Ll = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
         e.prototype.state || f(e.M()),
-        I.Message.initialize(this, t, 0, -1, [16], null));
+        L.Message.initialize(this, t, 0, -1, [16], null));
     }
     static sm_m;
     static sm_mbf;
@@ -7184,7 +7192,7 @@ var kl = class e extends I.Message {
               br: n.readFixed64String,
               bw: C.writeFixed64String,
             },
-            usages: { n: 16, c: kl, r: !0, q: !0 },
+            usages: { n: 16, c: Nl, r: !0, q: !0 },
           },
         }),
         e.sm_m
@@ -7203,7 +7211,7 @@ var kl = class e extends I.Message {
       return A(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -7211,26 +7219,26 @@ var kl = class e extends I.Message {
       return v(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
       c(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CTwoFactor_Status_Response`;
     }
   },
-  Pl = class e extends I.Message {
+  Rl = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
         e.prototype.steamid || f(e.M()),
-        I.Message.initialize(this, t, 0, -1, [7], null));
+        L.Message.initialize(this, t, 0, -1, [7], null));
     }
     static sm_m;
     static sm_mbf;
@@ -7282,7 +7290,7 @@ var kl = class e extends I.Message {
       return A(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -7290,26 +7298,26 @@ var kl = class e extends I.Message {
       return v(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
       c(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CTwoFactor_AddAuthenticator_Request`;
     }
   },
-  Fl = class e extends I.Message {
+  zl = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
         e.prototype.shared_secret || f(e.M()),
-        I.Message.initialize(this, t, 0, -1, void 0, null));
+        L.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -7357,7 +7365,7 @@ var kl = class e extends I.Message {
       return A(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -7365,26 +7373,26 @@ var kl = class e extends I.Message {
       return v(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
       c(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CTwoFactor_AddAuthenticator_Response`;
     }
   },
-  Il = class e extends I.Message {
+  Bl = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
         e.prototype.steamid || f(e.M()),
-        I.Message.initialize(this, t, 0, -1, [5], null));
+        L.Message.initialize(this, t, 0, -1, [5], null));
     }
     static sm_m;
     static sm_mbf;
@@ -7431,7 +7439,7 @@ var kl = class e extends I.Message {
       return A(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -7439,26 +7447,26 @@ var kl = class e extends I.Message {
       return v(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
       c(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CTwoFactor_FinalizeAddAuthenticator_Request`;
     }
   },
-  Ll = class e extends I.Message {
+  Vl = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
         e.prototype.success || f(e.M()),
-        I.Message.initialize(this, t, 0, -1, void 0, null));
+        L.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -7493,7 +7501,7 @@ var kl = class e extends I.Message {
       return A(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -7501,26 +7509,26 @@ var kl = class e extends I.Message {
       return v(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
       c(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CTwoFactor_FinalizeAddAuthenticator_Response`;
     }
   },
-  Rl = class e extends I.Message {
+  Hl = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
         e.prototype.revocation_code || f(e.M()),
-        I.Message.initialize(this, t, 0, -1, void 0, null));
+        L.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -7555,7 +7563,7 @@ var kl = class e extends I.Message {
       return A(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -7563,26 +7571,26 @@ var kl = class e extends I.Message {
       return v(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
       c(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CTwoFactor_RemoveAuthenticator_Request`;
     }
   },
-  zl = class e extends I.Message {
+  Ul = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
         e.prototype.success || f(e.M()),
-        I.Message.initialize(this, t, 0, -1, void 0, null));
+        L.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -7620,7 +7628,7 @@ var kl = class e extends I.Message {
       return A(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -7628,24 +7636,24 @@ var kl = class e extends I.Message {
       return v(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
       c(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CTwoFactor_RemoveAuthenticator_Response`;
     }
   },
-  Bl = class e extends I.Message {
+  Wl = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
-      (super(), I.Message.initialize(this, e, 0, -1, void 0, null));
+      (super(), L.Message.initialize(this, e, 0, -1, void 0, null));
     }
     toObject(t = !1) {
       return e.toObject(t, this);
@@ -7657,7 +7665,7 @@ var kl = class e extends I.Message {
       return new e();
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -7665,24 +7673,24 @@ var kl = class e extends I.Message {
       return e;
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(e, t) {}
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CTwoFactor_RemoveAuthenticatorViaChallengeStart_Request`;
     }
   },
-  Vl = class e extends I.Message {
+  Gl = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
         e.prototype.success || f(e.M()),
-        I.Message.initialize(this, t, 0, -1, void 0, null));
+        L.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -7708,7 +7716,7 @@ var kl = class e extends I.Message {
       return A(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -7716,26 +7724,26 @@ var kl = class e extends I.Message {
       return v(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
       c(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CTwoFactor_RemoveAuthenticatorViaChallengeStart_Response`;
     }
   },
-  Hl = class e extends I.Message {
+  Kl = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
         e.prototype.sms_code || f(e.M()),
-        I.Message.initialize(this, t, 0, -1, void 0, null));
+        L.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -7767,7 +7775,7 @@ var kl = class e extends I.Message {
       return A(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -7775,26 +7783,26 @@ var kl = class e extends I.Message {
       return v(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
       c(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CTwoFactor_RemoveAuthenticatorViaChallengeContinue_Request`;
     }
   },
-  Ul = class e extends I.Message {
+  ql = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
         e.prototype.shared_secret || f(e.M()),
-        I.Message.initialize(this, t, 0, -1, void 0, null));
+        L.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -7845,7 +7853,7 @@ var kl = class e extends I.Message {
       return A(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -7853,26 +7861,26 @@ var kl = class e extends I.Message {
       return v(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
       c(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CRemoveAuthenticatorViaChallengeContinue_Replacement_Token`;
     }
   },
-  Wl = class e extends I.Message {
+  Jl = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
         e.prototype.success || f(e.M()),
-        I.Message.initialize(this, t, 0, -1, void 0, null));
+        L.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -7882,7 +7890,7 @@ var kl = class e extends I.Message {
           proto: e,
           fields: {
             success: { n: 1, br: n.readBool, bw: C.writeBool },
-            replacement_token: { n: 2, c: Ul },
+            replacement_token: { n: 2, c: ql },
           },
         }),
         e.sm_m
@@ -7901,7 +7909,7 @@ var kl = class e extends I.Message {
       return A(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -7909,26 +7917,26 @@ var kl = class e extends I.Message {
       return v(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
       c(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CTwoFactor_RemoveAuthenticatorViaChallengeContinue_Response`;
     }
   },
-  Gl = class e extends I.Message {
+  Yl = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
         e.prototype.steamid || f(e.M()),
-        I.Message.initialize(this, t, 0, -1, void 0, null));
+        L.Message.initialize(this, t, 0, -1, void 0, null));
     }
     static sm_m;
     static sm_mbf;
@@ -7962,7 +7970,7 @@ var kl = class e extends I.Message {
       return A(e.M(), t);
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -7970,24 +7978,24 @@ var kl = class e extends I.Message {
       return v(e.MBF(), t, n);
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(t, n) {
       c(e.M(), t, n);
     }
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CTwoFactor_UpdateTokenVersion_Request`;
     }
   },
-  Kl = class e extends I.Message {
+  Xl = class e extends L.Message {
     static ImplementsStaticInterface() {}
     constructor(e = null) {
-      (super(), I.Message.initialize(this, e, 0, -1, void 0, null));
+      (super(), L.Message.initialize(this, e, 0, -1, void 0, null));
     }
     toObject(t = !1) {
       return e.toObject(t, this);
@@ -7999,7 +8007,7 @@ var kl = class e extends I.Message {
       return new e();
     }
     static deserializeBinary(t) {
-      let n = new I.BinaryReader(t),
+      let n = new L.BinaryReader(t),
         r = new e();
       return e.deserializeBinaryFromReader(r, n);
     }
@@ -8007,22 +8015,22 @@ var kl = class e extends I.Message {
       return e;
     }
     serializeBinary() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBuffer());
     }
     static serializeBinaryToWriter(e, t) {}
     serializeBase64String() {
-      var t = new I.BinaryWriter();
+      var t = new L.BinaryWriter();
       return (e.serializeBinaryToWriter(this, t), t.getResultBase64String());
     }
     getClassName() {
       return `CTwoFactor_UpdateTokenVersion_Response`;
     }
   },
-  ql;
+  Zl;
 (function (e) {
   function t(e, t, n) {
-    return e.SendMsg(`TwoFactor.QueryTime#1`, o(Al, t, n), jl, {
+    return e.SendMsg(`TwoFactor.QueryTime#1`, o(Pl, t, n), Fl, {
       ePrivilege: 0,
       eWebAPIKeyRequirement: 1,
       rgBrowserAPISites: [`all`],
@@ -8030,32 +8038,32 @@ var kl = class e extends I.Message {
   }
   e.QueryTime = t;
   function n(e, t, n) {
-    return e.SendMsg(`TwoFactor.QueryStatus#1`, o(Ml, t, n), Nl, {
+    return e.SendMsg(`TwoFactor.QueryStatus#1`, o(Il, t, n), Ll, {
       ePrivilege: 1,
     });
   }
   e.QueryStatus = n;
   function r(e, t, n) {
-    return e.SendMsg(`TwoFactor.AddAuthenticator#1`, o(Pl, t, n), Fl, {
+    return e.SendMsg(`TwoFactor.AddAuthenticator#1`, o(Rl, t, n), zl, {
       ePrivilege: 1,
     });
   }
   e.AddAuthenticator = r;
   function i(e, t, n) {
-    return e.SendMsg(`TwoFactor.FinalizeAddAuthenticator#1`, o(Il, t, n), Ll, {
+    return e.SendMsg(`TwoFactor.FinalizeAddAuthenticator#1`, o(Bl, t, n), Vl, {
       ePrivilege: 1,
     });
   }
   e.FinalizeAddAuthenticator = i;
   function a(e, t, n) {
-    return e.SendMsg(`TwoFactor.UpdateTokenVersion#1`, o(Gl, t, n), Kl, {
+    return e.SendMsg(`TwoFactor.UpdateTokenVersion#1`, o(Yl, t, n), Xl, {
       ePrivilege: 0,
       eWebAPIKeyRequirement: 1,
     });
   }
   e.UpdateTokenVersion = a;
   function s(e, t, n) {
-    return e.SendMsg(`TwoFactor.RemoveAuthenticator#1`, o(Rl, t, n), zl, {
+    return e.SendMsg(`TwoFactor.RemoveAuthenticator#1`, o(Hl, t, n), Ul, {
       ePrivilege: 9,
     });
   }
@@ -8063,8 +8071,8 @@ var kl = class e extends I.Message {
   function c(e, t, n) {
     return e.SendMsg(
       `TwoFactor.RemoveAuthenticatorViaChallengeStart#1`,
-      o(Bl, t, n),
-      Vl,
+      o(Wl, t, n),
+      Gl,
       { ePrivilege: 9 },
     );
   }
@@ -8072,16 +8080,16 @@ var kl = class e extends I.Message {
   function l(e, t, n) {
     return e.SendMsg(
       `TwoFactor.RemoveAuthenticatorViaChallengeContinue#1`,
-      o(Hl, t, n),
-      Wl,
+      o(Kl, t, n),
+      Jl,
       { ePrivilege: 9 },
     );
   }
   e.RemoveAuthenticatorViaChallengeContinue = l;
-})((ql ||= {}));
-var Jl = 1,
-  Yl = 2,
-  Xl = (function (e) {
+})((Zl ||= {}));
+var Ql = 1,
+  $l = 2,
+  eu = (function (e) {
     return (
       (e[(e.RetryCode = 0)] = `RetryCode`),
       (e[(e.MoveComplete = 1)] = `MoveComplete`),
@@ -8089,10 +8097,10 @@ var Jl = 1,
       e
     );
   })({});
-async function Zl(e) {
+async function tu(e) {
   try {
-    let t = g.Init(Bl),
-      n = await ql.RemoveAuthenticatorViaChallengeStart(e, t),
+    let t = g.Init(Wl),
+      n = await Zl.RemoveAuthenticatorViaChallengeStart(e, t),
       r = n.GetEResult();
     return (
       r !== 1 &&
@@ -8106,20 +8114,20 @@ async function Zl(e) {
     );
   }
 }
-async function Ql(e, t, n, r) {
+async function nu(e, t, n, r) {
   let i, a;
   try {
-    let n = g.Init(Hl);
+    let n = g.Init(Kl);
     (n.Body().set_sms_code(t),
       n.Body().set_generate_new_token(!0),
-      n.Body().set_version(Yl),
-      n.Body().set_caller_version(Jl),
+      n.Body().set_version($l),
+      n.Body().set_caller_version(Ql),
       r && n.Body().set_device_identifier(r));
-    let o = await ql.RemoveAuthenticatorViaChallengeContinue(e, n);
+    let o = await Zl.RemoveAuthenticatorViaChallengeContinue(e, n);
     i = o.GetEResult();
     let s = o.Body().replacement_token();
     i === 1 && o.Body().success() && s
-      ? (a = Sl(s.toObject()))
+      ? (a = El(s.toObject()))
       : (o.DEBUG_LogToConsole(),
         q(
           `RemoveAuthenticatorViaChallengeContinue failed, eresult: ${i}, success: ${o.Body().success()}`,
@@ -8132,7 +8140,7 @@ async function Ql(e, t, n, r) {
     );
   }
   if (a) {
-    let e = n ? await $l(n, a) : void 0;
+    let e = n ? await ru(n, a) : void 0;
     return { eNextStep: 1, eResult: i, guardData: a, eSaveResult: e };
   }
   switch (i) {
@@ -8147,7 +8155,7 @@ async function Ql(e, t, n, r) {
       return { eNextStep: 2, eResult: i };
   }
 }
-async function $l(e, t) {
+async function ru(e, t) {
   try {
     let n = await e(t);
     return (n !== 1 && q(`Failed to save the moved authenticator`, n), n);
@@ -8155,7 +8163,7 @@ async function $l(e, t) {
     return (q(`Unexpected error saving the moved authenticator`, e), 2);
   }
 }
-var X = class extends Tl {
+var Y = class extends kl {
   m_eStatusValue = 0;
   get m_eStatus() {
     return this.m_eStatusValue;
@@ -8220,17 +8228,17 @@ var X = class extends Tl {
     if (
       ((this.m_eStatus = 1), (this.m_bUsingCodeOverride = !1), e == `anonymous`)
     )
-      return (this.SetFailureState(Y.AnonymousLogin, Z.EResult(12)), 12);
+      return (this.SetFailureState(J.AnonymousLogin, X.EResult(12)), 12);
     try {
-      let t = await eu(this.m_transport, r);
+      let t = await iu(this.m_transport, r);
       if (!t)
         return (
           q(`Cannot start auth session without a valid RSA key`),
-          this.SetFailureState(Y.Network, Z.EResult(20)),
+          this.SetFailureState(J.Network, X.EResult(20)),
           20
         );
-      let a = yl(i, t),
-        o = g.Init(To);
+      let a = Sl(i, t),
+        o = g.Init(Do);
       (o.SetEMsg(s),
         o.Body().set_account_name(r),
         o.Body().set_encrypted_password(a ?? void 0),
@@ -8251,7 +8259,7 @@ var X = class extends Tl {
         e.eresult == 1 && o.Body().set_guard_data(e.data);
       }
       await this.m_transport.MakeReady();
-      let l = await L.BeginAuthSessionViaCredentials(this.m_transport, o);
+      let l = await R.BeginAuthSessionViaCredentials(this.m_transport, o);
       l.DEBUG_LogToConsole();
       let d = l.GetEResult(),
         f = l.Hdr().transport_error();
@@ -8261,9 +8269,9 @@ var X = class extends Tl {
             return ((this.m_eStatus = 2), d);
           case 20:
           case 3:
-            return (this.SetFailureState(Y.Network, Z.EResult(20)), d);
+            return (this.SetFailureState(J.Network, X.EResult(20)), d);
           case 84:
-            return (this.SetFailureStateWithEResult(Y.RateLimitExceeded, d), d);
+            return (this.SetFailureStateWithEResult(J.RateLimitExceeded, d), d);
           case 118: {
             let e = l.Body().agreement_session_url();
             if (
@@ -8285,7 +8293,7 @@ var X = class extends Tl {
             return (
               q(`Failed to start auth session. Result: ${d} Transport: ${f}`),
               this.SetFailureStateWithEResult(
-                Y.Generic,
+                J.Generic,
                 d,
                 l.Body().extended_error_message(),
               ),
@@ -8321,7 +8329,7 @@ var X = class extends Tl {
         try {
           if (
             (
-              await J.default.post(t, e, {
+              await Cl.default.post(t, e, {
                 headers: { "Content-Type": `multipart/form-data` },
                 withCredentials: !0,
               })
@@ -8330,22 +8338,22 @@ var X = class extends Tl {
             return ((this.m_eStatus = 4), this.StartPolling(!0), 1);
         } catch (e) {
           if (
-            (_l(`checkdevice ajax to ${t} failed: ${e.message}`),
-            e instanceof J.AxiosError)
+            (bl(`checkdevice ajax to ${t} failed: ${e.message}`),
+            e instanceof Cl.AxiosError)
           ) {
             let t = e;
             return t.response
               ? (this.SetFailureState(
-                  Y.Network,
-                  Z.AjaxFailureWithCode(t.response.status),
+                  J.Network,
+                  X.AjaxFailureWithCode(t.response.status),
                 ),
                 20)
-              : (this.SetFailureState(Y.Network, Z.AjaxFailureNoCode()), 20);
+              : (this.SetFailureState(J.Network, X.AjaxFailureNoCode()), 20);
           }
-          return (this.SetFailureState(Y.Network, Z.EResult(79)), 79);
+          return (this.SetFailureState(J.Network, X.EResult(79)), 79);
         }
       }
-      let S = nu(
+      let S = ou(
           _.map(
             ({ confirmation_type: e }) => (
               u(
@@ -8381,8 +8389,8 @@ var X = class extends Tl {
     } catch (e) {
       return (
         q(`Failed to start auth session. Exception: ${JSON.stringify(e)}`),
-        _l(e),
-        this.SetFailureState(Y.Generic, Z.FailedToStart()),
+        bl(e),
+        this.SetFailureState(J.Generic, X.FailedToStart()),
         this.m_onCompleteCallback({ bSuccess: !1 }),
         2
       );
@@ -8429,13 +8437,13 @@ var X = class extends Tl {
     try {
       await this.m_transport.MakeReady();
       let n = this.m_eStatus === 3 || this.m_eStatus === 10,
-        r = g.Init(zo);
+        r = g.Init(Vo);
       (r.SetEMsg(s),
         r.Body().set_client_id(this.m_strClientID),
         r.Body().set_steamid(this.m_steamid),
         r.Body().set_code(e),
         r.Body().set_code_type(n ? 2 : 3));
-      let i = await L.UpdateAuthSessionWithSteamGuardCode(this.m_transport, r),
+      let i = await R.UpdateAuthSessionWithSteamGuardCode(this.m_transport, r),
         a = i.GetEResult();
       if (a !== 1) {
         if (!t)
@@ -8451,13 +8459,13 @@ var X = class extends Tl {
             return ((this.m_eStatus = n ? 10 : 11), a);
           case 27:
             return (
-              this.SetFailureStateWithEResult(Y.Expired, a),
+              this.SetFailureStateWithEResult(J.Expired, a),
               this.m_onCompleteCallback({ bSuccess: !1 }),
               a
             );
           case 84:
             return (
-              this.SetFailureStateWithEResult(Y.RateLimitExceeded, a),
+              this.SetFailureStateWithEResult(J.RateLimitExceeded, a),
               this.m_onCompleteCallback({ bSuccess: !1 }),
               a
             );
@@ -8481,7 +8489,7 @@ var X = class extends Tl {
           default:
             return (
               q(`Failed to update auth session with SG code. Result: ${a}`),
-              this.SetFailureStateWithEResult(Y.Generic, a),
+              this.SetFailureStateWithEResult(J.Generic, a),
               this.m_onCompleteCallback({ bSuccess: !1 }),
               a
             );
@@ -8491,7 +8499,7 @@ var X = class extends Tl {
     } catch (e) {
       return (
         q(`Failed to update auth session with SG code. ${e}`),
-        this.SetFailureState(Y.Generic, Z.FailedToAddCode()),
+        this.SetFailureState(J.Generic, X.FailedToAddCode()),
         this.m_onCompleteCallback({ bSuccess: !1 }),
         2
       );
@@ -8520,12 +8528,12 @@ var X = class extends Tl {
       D.WEBAPI_BASE_URL,
       this.m_strWeakAuthToken,
     );
-    let e = await Zl(this.m_weakAuthWebInterface.GetServiceTransport());
+    let e = await tu(this.m_weakAuthWebInterface.GetServiceTransport());
     return (
       (this.m_eMoveResult = e),
       e === 1
         ? (this.m_eStatus = 8)
-        : this.SetFailureStateWithEResult(Y.MoveAuthenticator, e),
+        : this.SetFailureStateWithEResult(J.MoveAuthenticator, e),
       e
     );
   }
@@ -8534,7 +8542,7 @@ var X = class extends Tl {
       !!this.m_weakAuthWebInterface,
       `Resending move code before StartMoveAuthenticator`,
     ),
-      await Zl(this.m_weakAuthWebInterface.GetServiceTransport()),
+      await tu(this.m_weakAuthWebInterface.GetServiceTransport()),
       (this.m_eMoveResult = void 0),
       (this.m_eStatus = 8));
   }
@@ -8543,25 +8551,25 @@ var X = class extends Tl {
       !!this.m_weakAuthWebInterface,
       `Finishing authenticator move before StartMoveAuthenticator`,
     );
-    let r = await Ql(
+    let r = await nu(
       this.m_weakAuthWebInterface.GetServiceTransport(),
       e,
       t,
       n,
     );
     switch (((this.m_eMoveResult = r.eResult), r.eNextStep)) {
-      case Xl.MoveComplete:
+      case eu.MoveComplete:
         ((this.m_replacementAuthenticator = r.guardData),
           (this.m_eMoveSaveResult = r.eSaveResult),
           (this.m_bUsingCodeOverride = !1),
           (this.m_eStatus = 9));
         break;
-      case Xl.RetryCode:
+      case eu.RetryCode:
         this.m_eStatus = 12;
         break;
-      case Xl.Failed:
+      case eu.Failed:
       default:
-        this.SetFailureStateWithEResult(Y.MoveAuthenticator, r.eResult);
+        this.SetFailureStateWithEResult(J.MoveAuthenticator, r.eResult);
     }
     return r.eResult;
   }
@@ -8617,7 +8625,7 @@ var X = class extends Tl {
       (this.m_strExtendedErrorMessage = n));
   }
   SetFailureStateWithEResult(e, t, n = ``) {
-    this.SetFailureState(xl(e, t), Z.EResult(t), n);
+    this.SetFailureState(Tl(e, t), X.EResult(t), n);
   }
   onAuthComplete = (e) => {
     this.m_eStatus = e.bSuccess ? 14 : 15;
@@ -8639,22 +8647,22 @@ var X = class extends Tl {
     this.m_onLoginComplete = e;
   }
 };
-(t([k], X.prototype, `Start`, null),
-  t([k], X.prototype, `SendSteamGuardCode`, null),
-  t([k], X.prototype, `UseCodeOverride`, null),
-  t([k], X.prototype, `CantAccessCode`, null),
-  t([k], X.prototype, `StartMoveAuthenticator`, null),
-  t([k], X.prototype, `ResendMoveCode`, null),
-  t([k], X.prototype, `FinishMoveAuthenticator`, null),
-  t([k], X.prototype, `FinishMoveRecovery`, null),
-  t([k], X.prototype, `GoBack`, null),
-  t([k], X.prototype, `SetOnLoginComplete`, null));
-async function eu(e, t) {
-  let n = g.Init(yo);
+(t([k], Y.prototype, `Start`, null),
+  t([k], Y.prototype, `SendSteamGuardCode`, null),
+  t([k], Y.prototype, `UseCodeOverride`, null),
+  t([k], Y.prototype, `CantAccessCode`, null),
+  t([k], Y.prototype, `StartMoveAuthenticator`, null),
+  t([k], Y.prototype, `ResendMoveCode`, null),
+  t([k], Y.prototype, `FinishMoveAuthenticator`, null),
+  t([k], Y.prototype, `FinishMoveRecovery`, null),
+  t([k], Y.prototype, `GoBack`, null),
+  t([k], Y.prototype, `SetOnLoginComplete`, null));
+async function iu(e, t) {
+  let n = g.Init(xo);
   (n.Body().set_account_name(t), n.SetEMsg(s));
   try {
     await e.MakeReady();
-    let t = await L.GetPasswordRSAPublicKey(e, n);
+    let t = await R.GetPasswordRSAPublicKey(e, n);
     if ((t.DEBUG_LogToConsole(), t.GetEResult() !== 1))
       return (q(`Failed to get RSA key with EResult: ${t.GetEResult()}`), null);
     let {
@@ -8672,13 +8680,13 @@ async function eu(e, t) {
     return (q(`Failed to get RSA key: ${JSON.stringify(e)}`), null);
   }
 }
-var tu = [4, 3, 2, 1, 0, 5].reduce((e, t, n) => ((e[t] = n), e), {});
-function nu(e) {
+var au = [4, 3, 2, 1, 0, 5].reduce((e, t, n) => ((e[t] = n), e), {});
+function ou(e) {
   let t = e[0] || 0;
-  return (e.length > 1 && (t = e.sort((e, t) => tu[e] - tu[t])[0]), t);
+  return (e.length > 1 && (t = e.sort((e, t) => au[e] - au[t])[0]), t);
 }
-function ru(e) {
-  let [t, n] = (0, j.useState)(() => new X(e));
+function su(e) {
+  let [t, n] = (0, j.useState)(() => new Y(e));
   return (
     (0, j.useEffect)(() => {
       t?.SetOnLoginComplete(e.onComplete);
@@ -8693,29 +8701,29 @@ function ru(e) {
       resendMoveCode: t.ResendMoveCode,
       finishMoveAuthenticator: t.FinishMoveAuthenticator,
       finishMoveRecovery: t.FinishMoveRecovery,
-      reset: () => n(new X(e)),
+      reset: () => n(new Y(e)),
       goBack: t.GoBack,
       setTokenToRevoke: t.SetTokenToRevoke,
     }
   );
 }
-function iu(e) {
+function cu(e) {
   return e ? 7 : 5;
 }
-function au(e, t) {
-  return /[23456789BCDFGHJKMNPQRTVWXY]*/g.test(e) && e.length <= iu(t);
+function lu(e, t) {
+  return /[23456789BCDFGHJKMNPQRTVWXY]*/g.test(e) && e.length <= cu(t);
 }
-function ou(e, t) {
-  return au(e, t) && e.length === iu(t);
+function uu(e, t) {
+  return lu(e, t) && e.length === cu(t);
 }
-var Z = {
+var X = {
     EResult: (e) => `e${e}`,
     FailedToStart: () => `c-fts`,
     FailedToAddCode: () => `c-ftac`,
     AjaxFailureNoCode: () => `af`,
     AjaxFailureWithCode: (e) => `af-${e}`,
   },
-  su = class extends Tl {
+  du = class extends kl {
     m_eStatusValue = 0;
     get m_eStatus() {
       return this.m_eStatusValue;
@@ -8767,7 +8775,7 @@ var Z = {
       this.m_eStatus = 1;
       try {
         await this.m_transport.MakeReady();
-        let e = g.Init(Co);
+        let e = g.Init(To);
         e.SetEMsg(s);
         try {
           e.Body().set_device_details(await this.GetDeviceDetails());
@@ -8776,7 +8784,7 @@ var Z = {
         }
         let t = y();
         t && e.Body().set_website_id(t.WEBSITE_ID);
-        let n = await L.BeginAuthSessionViaQR(this.m_transport, e),
+        let n = await R.BeginAuthSessionViaQR(this.m_transport, e),
           r = n.GetEResult(),
           i = n.Hdr().transport_error();
         if (r !== 1)
@@ -8784,7 +8792,7 @@ var Z = {
             console.error(
               `Failed to start auth session. Result: ${r} Transport: ${i}`,
             ),
-            (this.m_eFailureState = Y.Generic),
+            (this.m_eFailureState = J.Generic),
             this.m_onCompleteCallback({ bSuccess: !1 }),
             r
           );
@@ -8807,7 +8815,7 @@ var Z = {
       } catch (e) {
         return (
           console.error(`Failed to start auth session: ${JSON.stringify(e)}`),
-          (this.m_eFailureState = Y.Generic),
+          (this.m_eFailureState = J.Generic),
           this.m_onCompleteCallback({ bSuccess: !1 }),
           2
         );
@@ -8826,8 +8834,8 @@ var Z = {
       return this.m_eStatus;
     }
   };
-function cu(e) {
-  let [t, n] = (0, j.useState)(() => new su(e));
+function fu(e) {
+  let [t, n] = (0, j.useState)(() => new du(e));
   return (
     (0, j.useEffect)(
       () => (
@@ -8840,12 +8848,12 @@ function cu(e) {
     ),
     {
       ...(0, j.useSyncExternalStore)(t.Subscribe, t.GetSnapshot, t.GetSnapshot),
-      reset: () => n(new su({ ...e, preloaded: void 0 })),
+      reset: () => n(new du({ ...e, preloaded: void 0 })),
       setTokenToRevoke: t.SetTokenToRevoke,
     }
   );
 }
-async function lu() {
+async function pu() {
   let [e, t, n, r] = await Promise.all([
     SteamClient.System.GetOSType(),
     SteamClient.System.GetSystemInfo(),
@@ -8860,11 +8868,11 @@ async function lu() {
     gaming_device_type: t.eGamingDeviceType,
   };
 }
-async function uu() {
+async function mu() {
   return { device_friendly_name: window.navigator.userAgent, platform_type: 2 };
 }
-var du = `Login_RememberMeSetting`;
-function fu(e) {
+var hu = `Login_RememberMeSetting`;
+function gu(e) {
   let { onSuccess: t, secureComputer: n = !0, isProbablySharedPC: r = !1 } = e,
     i = (0, j.useCallback)(
       (e) => {
@@ -8885,7 +8893,7 @@ function fu(e) {
       },
       [t],
     ),
-    a = ru({
+    a = su({
       transport: e.transport,
       onComplete: i,
       onDeviceDetails: e.onDeviceDetails,
@@ -8899,7 +8907,7 @@ function fu(e) {
     [u, d] = (0, j.useState)(``),
     [f, p] = (0, j.useState)(n && !r);
   (0, j.useLayoutEffect)(() => {
-    typeof localStorage < `u` && localStorage.getItem(du) == `0` && p(!1);
+    typeof localStorage < `u` && localStorage.getItem(hu) == `0` && p(!1);
   }, []);
   let m = a.eStatus !== 0 && a.eStatus !== 1 && a.eStatus !== 2;
   return (
@@ -8918,55 +8926,55 @@ function fu(e) {
       onPasswordChange: d,
       bRememberMe: f,
       onRememberMeChange: (e) => {
-        (p(e), localStorage?.setItem(du, e ? `1` : `0`));
+        (p(e), localStorage?.setItem(hu, e ? `1` : `0`));
       },
       onPasswordSubmit: () =>
         !c || !u ? Promise.resolve(8) : a.start(c, u, f),
       bInPasswordFlow: m,
       onTryOffline: () => {
-        (_l(`Logging in offline with username ${c}`),
+        (bl(`Logging in offline with username ${c}`),
           SteamClient.User.SetLoginCredentials(c, u, f),
           SteamClient.User.StartOffline(!0));
       },
     }
   );
 }
-function pu(e, t = ``) {
+function _u(e, t = ``) {
   let n = { title: ``, description: `` };
   switch (e) {
-    case Y.None:
+    case J.None:
       return { title: ``, description: `` };
-    case Y.Expired:
+    case J.Expired:
       n = {
         title: O.Localize(`#Login_Error_Expired_Title`),
         description: O.Localize(`#Login_Error_Expired_Description`),
       };
       break;
-    case Y.Network:
+    case J.Network:
       n = {
         title: O.Localize(`#Login_Error_Network_Title`),
         description: O.Localize(`#Login_Error_Network_Description`),
       };
       break;
-    case Y.MoveAuthenticator:
+    case J.MoveAuthenticator:
       n = {
         title: O.Localize(`#Error_Generic`),
         description: O.Localize(`#Login_Error_MoveAuthenticator_Description`),
       };
       break;
-    case Y.RateLimitExceeded:
+    case J.RateLimitExceeded:
       n = {
         title: O.Localize(`#Login_Error_RateLimit_Title`),
         description: O.Localize(`#Login_Error_RateLimit_Description`),
       };
       break;
-    case Y.AnonymousLogin:
+    case J.AnonymousLogin:
       n = {
         title: O.Localize(`#Login_Error_Anonymous_Title`),
         description: O.Localize(`#Login_Error_Anonymous_Description`),
       };
       break;
-    case Y.Generic:
+    case J.Generic:
     default:
       n = {
         title: O.Localize(`#Error_Generic`),
@@ -8975,79 +8983,79 @@ function pu(e, t = ``) {
   }
   return (t && (n.description = t), n);
 }
-var mu = `ZhRwp4aSW-8-`,
-  hu = `QV15rhpdkBI-`,
-  gu = `_3M1tVbU6uAM-`,
-  _u = `p0lt1P2vwbI-`,
-  vu = `Lw5H9Bgq0ww-`,
-  yu = `HD-XkY2oIS0-`,
-  bu = `t972389vN-Y-`,
-  xu = `_5U7-qgmzcvo-`,
-  Su = `-HdQ6mrZKtA-`,
-  Cu = `Tr28R97XrnU-`,
-  wu = `_17vA1ePJ-dw-`,
-  Tu = `hYiUBswjB8E-`,
-  Eu = `l-m0O8YsKvg-`,
-  Du = `WNU0cJCzPqA-`,
-  Ou = `sljnSz9B7VM-`,
-  ku = `KE-CI3fCrt4-`,
-  Au = `F2-23fRyFdg-`,
-  ju = `_9ehBJOSNpjY-`,
-  Mu = `H2e67uoFTZo-`,
-  Nu = `_0O9XQ4NvNgg-`,
-  Pu = `SJJMt5-Nlqc-`,
-  Fu = `_5HbDhenxKKA-`,
-  Iu = `JRre8-r--eY-`,
-  Lu = `-wYn7tUZ-Qc-`,
-  Ru = `Y0ZBzWFxTiU-`,
-  zu = `Rq9MD5lNpxw-`,
-  Bu = `aDxXoSR2-2M-`,
-  Vu = `A44IVG2oXaA-`,
-  Hu = `DJzHz8vrR58-`,
-  Uu = `_6uA-qQnXgqs-`,
-  Wu = `zS2JKIAoqLs-`,
-  Gu = `g2m1tomZf5Y-`,
-  Ku = `DSy9L5eaj5o-`,
-  qu = `riI5q82cESo-`,
-  Ju = `gjs7dr1G9B4-`,
-  Yu = `_8tHxNur8iVQ-`,
-  Xu = `QDXFvQ1VRGs-`,
-  Zu = `iI4-KPYmClQ-`,
-  Qu = `FCVI1-X5QXI-`,
-  $u = `_-7t7WL8ib4U-`,
-  ed = `_4cSRMvOczro-`,
-  td = `urTXd9G8cNM-`,
-  nd = `tk1GT5on9gQ-`,
-  rd = `EUZmbwRThEY-`,
-  id = `koI0X-poWGo-`,
-  ad = `ik9s3tnOv3M-`,
-  od = `e5FVer86lmY-`,
-  sd = `O8iS-RxIxMc-`,
-  cd = `EWu0dHs0CgM-`,
-  ld = `G3u-Es6yEe8-`,
-  ud = `nr0J1UoEl8s-`,
-  dd = `_19NDBszdpt8-`,
-  fd = `_4p53BqicMtw-`,
-  pd = `LJXTU0Fs0Mc-`,
-  md = `NoRFObwpjo0-`,
-  hd = `u95III-ojfU-`,
-  gd = `dfnWU-vLcuI-`,
-  _d = `-iy7zxvavFA-`,
-  vd = `_0wUoYmLYupw-`,
-  yd = `V6VD9IECTcA-`,
-  bd = `eDuVIFYKU84-`,
-  xd = `sH-b0kW7QCY-`,
-  Sd = `z8NjGLKg3z0-`,
-  Cd = `_4pLGekYMMsE-`,
-  wd = `X1k4Ip6MIC8-`,
-  Td = `qeijEUL7oHU-`;
-function Ed() {
+var vu = `ZhRwp4aSW-8-`,
+  yu = `QV15rhpdkBI-`,
+  bu = `_3M1tVbU6uAM-`,
+  xu = `p0lt1P2vwbI-`,
+  Su = `Lw5H9Bgq0ww-`,
+  Cu = `HD-XkY2oIS0-`,
+  wu = `t972389vN-Y-`,
+  Tu = `_5U7-qgmzcvo-`,
+  Eu = `-HdQ6mrZKtA-`,
+  Du = `Tr28R97XrnU-`,
+  Ou = `_17vA1ePJ-dw-`,
+  ku = `hYiUBswjB8E-`,
+  Au = `l-m0O8YsKvg-`,
+  ju = `WNU0cJCzPqA-`,
+  Mu = `sljnSz9B7VM-`,
+  Nu = `KE-CI3fCrt4-`,
+  Pu = `F2-23fRyFdg-`,
+  Fu = `_9ehBJOSNpjY-`,
+  Iu = `H2e67uoFTZo-`,
+  Lu = `_0O9XQ4NvNgg-`,
+  Ru = `SJJMt5-Nlqc-`,
+  zu = `_5HbDhenxKKA-`,
+  Bu = `JRre8-r--eY-`,
+  Vu = `-wYn7tUZ-Qc-`,
+  Hu = `Y0ZBzWFxTiU-`,
+  Uu = `Rq9MD5lNpxw-`,
+  Wu = `aDxXoSR2-2M-`,
+  Gu = `A44IVG2oXaA-`,
+  Ku = `DJzHz8vrR58-`,
+  qu = `_6uA-qQnXgqs-`,
+  Ju = `zS2JKIAoqLs-`,
+  Yu = `g2m1tomZf5Y-`,
+  Xu = `DSy9L5eaj5o-`,
+  Zu = `riI5q82cESo-`,
+  Qu = `gjs7dr1G9B4-`,
+  $u = `_8tHxNur8iVQ-`,
+  ed = `QDXFvQ1VRGs-`,
+  td = `iI4-KPYmClQ-`,
+  nd = `FCVI1-X5QXI-`,
+  rd = `_-7t7WL8ib4U-`,
+  id = `_4cSRMvOczro-`,
+  ad = `urTXd9G8cNM-`,
+  od = `tk1GT5on9gQ-`,
+  sd = `EUZmbwRThEY-`,
+  cd = `koI0X-poWGo-`,
+  ld = `ik9s3tnOv3M-`,
+  ud = `e5FVer86lmY-`,
+  dd = `O8iS-RxIxMc-`,
+  fd = `EWu0dHs0CgM-`,
+  pd = `G3u-Es6yEe8-`,
+  md = `nr0J1UoEl8s-`,
+  hd = `_19NDBszdpt8-`,
+  gd = `_4p53BqicMtw-`,
+  _d = `LJXTU0Fs0Mc-`,
+  vd = `NoRFObwpjo0-`,
+  yd = `u95III-ojfU-`,
+  bd = `dfnWU-vLcuI-`,
+  xd = `-iy7zxvavFA-`,
+  Sd = `_0wUoYmLYupw-`,
+  Cd = `V6VD9IECTcA-`,
+  wd = `eDuVIFYKU84-`,
+  Td = `sH-b0kW7QCY-`,
+  Ed = `z8NjGLKg3z0-`,
+  Dd = `_4pLGekYMMsE-`,
+  Od = `X1k4Ip6MIC8-`,
+  kd = `qeijEUL7oHU-`;
+function Ad() {
   let e = be();
   return e ? ye(e.LAUNCHER_TYPE) : !1;
 }
-var Dd = `SoYZJobaqlk-`,
-  Od = `KQdWHvm1kCY-`;
-function kd(e) {
+var jd = `SoYZJobaqlk-`,
+  Md = `KQdWHvm1kCY-`;
+function Nd(e) {
   let {
     length: t,
     value: n,
@@ -9132,14 +9140,14 @@ function kd(e) {
           autoComplete: `none`,
           autoFocus: e === 0 && o,
           disabled: s || c,
-          className: Od,
+          className: Md,
         },
         e,
       ),
     );
   return (0, M.jsxs)(_e, {
     className: (0, P.default)(
-      Dd,
+      jd,
       a === `danger` && `faQ-XEuPsJg-`,
       s && `mIAxC7mq9-I-`,
       l && `eQsO7wBQCBc-`,
@@ -9149,18 +9157,18 @@ function kd(e) {
       c &&
         (0, M.jsx)(`div`, {
           className: `_4vkP-m3oW-0-`,
-          children: (0, M.jsx)(vp, { size: `small` }),
+          children: (0, M.jsx)(Sp, { size: `small` }),
         }),
       v,
     ],
   });
 }
-function Ad() {
+function Pd() {
   let e = `svgid_` + (0, j.useId)().replace(/[^A-Za-z0-9_-]/g, ``);
   return [e, `url(#${e})`];
 }
-function jd(e) {
-  let [t, n] = Ad();
+function Fd(e) {
+  let [t, n] = Pd();
   return (0, M.jsxs)(`svg`, {
     xmlns: `http://www.w3.org/2000/svg`,
     viewBox: `0 0 15 23`,
@@ -9189,7 +9197,7 @@ function jd(e) {
     ],
   });
 }
-function Md(e) {
+function Id(e) {
   let { color: t = `#fff`, ...n } = e;
   return (0, M.jsx)(`svg`, {
     version: `1.1`,
@@ -9212,39 +9220,39 @@ function Md(e) {
     }),
   });
 }
-var Nd = `_5ZSIN7wAn6E-`,
-  Pd = `zuEsqPx3FlM-`,
-  Fd = `lSX5-sK13fE-`,
-  Id = `_9ifT2fGdq30-`,
-  Ld = `OZPDdNP4BlE-`,
-  Rd = `CiER6ovkLN4-`,
-  zd = `ap9xoluiWE8-`,
-  Bd = `Kpi0-rRHJgM-`,
-  Vd = `DSe4gwh02MM-`,
-  Hd = `Lkyq1egj6es-`,
-  Ud = `whGFWgAsd0U-`,
-  Wd = `_2JDR7sA0aXg-`,
-  Gd = `m2hvR7gx-6w-`,
-  Kd = `qqqupBFca0w-`,
-  qd = `KEh8FE6CS3A-`,
-  Jd = `G-Ild6re3CI-`,
-  Yd = `-GTUE7hcPdE-`,
-  Xd = `JFEDQymQuzM-`,
-  Zd = `EDwB-WhQu6w-`,
-  Qd = `d-47LK5oiRI-`,
-  $d = `yFS9xOKggIk-`,
-  ef = `LTHCVV1OMTQ-`,
-  tf = `G4dDPXGgXx8-`,
-  nf = `_4ccJpuR0F8o-`,
-  rf = `NVuf9TmVDOU-`,
-  af = `EexJySqIon8-`,
-  of = `aK59xJ2GP9s-`,
-  sf = `_7sOsy8KxW18-`,
-  cf = new URL(
+var Ld = `_5ZSIN7wAn6E-`,
+  Rd = `zuEsqPx3FlM-`,
+  zd = `lSX5-sK13fE-`,
+  Bd = `_9ifT2fGdq30-`,
+  Vd = `OZPDdNP4BlE-`,
+  Hd = `CiER6ovkLN4-`,
+  Ud = `ap9xoluiWE8-`,
+  Wd = `Kpi0-rRHJgM-`,
+  Gd = `DSe4gwh02MM-`,
+  Kd = `Lkyq1egj6es-`,
+  qd = `whGFWgAsd0U-`,
+  Jd = `_2JDR7sA0aXg-`,
+  Yd = `m2hvR7gx-6w-`,
+  Xd = `qqqupBFca0w-`,
+  Zd = `KEh8FE6CS3A-`,
+  Qd = `G-Ild6re3CI-`,
+  $d = `-GTUE7hcPdE-`,
+  ef = `JFEDQymQuzM-`,
+  tf = `EDwB-WhQu6w-`,
+  nf = `d-47LK5oiRI-`,
+  rf = `yFS9xOKggIk-`,
+  af = `LTHCVV1OMTQ-`,
+  of = `G4dDPXGgXx8-`,
+  sf = `_4ccJpuR0F8o-`,
+  cf = `NVuf9TmVDOU-`,
+  lf = `EexJySqIon8-`,
+  uf = `aK59xJ2GP9s-`,
+  df = `_7sOsy8KxW18-`,
+  ff = new URL(
     `../../../images/applications/stats/steam_spinner.png?v=valveisgoodatcaching`,
     import.meta.url,
   ).href,
-  lf = j.memo(function (e) {
+  pf = j.memo(function (e) {
     let {
         className: t,
         size: n,
@@ -9253,18 +9261,18 @@ var Nd = `_5ZSIN7wAn6E-`,
         static: a,
         msDelayAppear: o,
       } = e,
-      s = [Nd, `SteamLogoThrobber`, uf(n)],
+      s = [Ld, `SteamLogoThrobber`, mf(n)],
       [c, l] = j.useState(!o),
-      u = !Ed();
+      u = !Ad();
     return (
       (0, j.useEffect)(() => {
         if (c) return;
         let e = setTimeout(() => l(!0), o);
         return () => clearTimeout(e);
       }, [o, c]),
-      r === void 0 && s.push(Id),
+      r === void 0 && s.push(Bd),
       t && s.push(t),
-      a && s.push(Pd),
+      a && s.push(Rd),
       (0, M.jsxs)(`div`, {
         className: le(
           i == `center` && `CnlxA61G8kY-`,
@@ -9278,7 +9286,7 @@ var Nd = `_5ZSIN7wAn6E-`,
               className: s.join(` `),
               children: (0, M.jsx)(`div`, {
                 className: `Laj-8wPgPBM-`,
-                children: (0, M.jsx)(`img`, { src: xe(cf) }),
+                children: (0, M.jsx)(`img`, { src: xe(ff) }),
               }),
             }),
           !!r && (0, M.jsx)(`div`, { className: `flvSd6Licro-`, children: r }),
@@ -9295,7 +9303,7 @@ j.memo(function (e) {
       static: a,
       msDelayAppear: o,
     } = e,
-    s = [Nd, `SteamLogoThrobber`, uf(n)],
+    s = [Ld, `SteamLogoThrobber`, mf(n)],
     [c, l] = j.useState(!o);
   return (
     (0, j.useEffect)(() => {
@@ -9303,9 +9311,9 @@ j.memo(function (e) {
       let e = setTimeout(() => l(!0), o);
       return () => clearTimeout(e);
     }, [o, c]),
-    r === void 0 && s.push(Id),
+    r === void 0 && s.push(Bd),
     t && s.push(t),
-    a && s.push(Pd),
+    a && s.push(Rd),
     (0, M.jsxs)(`div`, {
       className: le(
         i == `center` && `CnlxA61G8kY-`,
@@ -9319,8 +9327,8 @@ j.memo(function (e) {
             children: (0, M.jsxs)(`div`, {
               className: `kfL-m23H5XM-`,
               children: [
-                (0, M.jsx)(df, { className: void 0 }),
-                (0, M.jsx)(df, { className: `hxxrDeXoxWQ-` }),
+                (0, M.jsx)(hf, { className: void 0 }),
+                (0, M.jsx)(hf, { className: `hxxrDeXoxWQ-` }),
               ],
             }),
           }),
@@ -9329,21 +9337,21 @@ j.memo(function (e) {
     })
   );
 });
-function uf(e) {
+function mf(e) {
   switch (e) {
     case `small`:
-      return Ld;
+      return Vd;
     case `medium`:
-      return Rd;
+      return Hd;
     case `xlarge`:
-      return of;
+      return uf;
     case `xxlarge`:
-      return sf;
+      return df;
     default:
-      return zd;
+      return Ud;
   }
 }
-function df(e) {
+function hf(e) {
   let t = `SVGIcon_Button SVGIcon_Throbber `;
   return (
     e.className && (t += e.className),
@@ -9362,7 +9370,7 @@ function df(e) {
           className: void 0,
           children: [
             (0, M.jsx)(`path`, {
-              className: Vd,
+              className: Gd,
               fill: `none`,
               stroke: `#ffffff`,
               strokeWidth: `6`,
@@ -9370,7 +9378,7 @@ function df(e) {
               d: `M27.66,156.37 c12.355,43.698,52.503,75.733,100.16,75.733c57.495,0,104.104-46.61,104.104-104.105S185.314,23.895,127.82,23.895`,
             }),
             (0, M.jsx)(`path`, {
-              className: Vd,
+              className: Gd,
               fill: `none`,
               stroke: `#ffffff`,
               strokeWidth: `6`,
@@ -9378,7 +9386,7 @@ function df(e) {
               d: `M201.432,101.166`,
             }),
             (0, M.jsx)(`path`, {
-              className: Vd,
+              className: Gd,
               fill: `none`,
               stroke: `#ffffff`,
               strokeWidth: `6`,
@@ -9391,7 +9399,7 @@ function df(e) {
           className: void 0,
           children: [
             (0, M.jsx)(`path`, {
-              className: Hd,
+              className: Kd,
               fill: `none`,
               stroke: `#ffffff`,
               strokeWidth: `6`,
@@ -9399,7 +9407,43 @@ function df(e) {
               d: `M127.82,23.895 c-54.686,0-99.487,42.167-103.745,95.754l55.797,23.069c4.729-3.231,10.44-5.122,16.584-5.122c0.551,0,1.098,0.014,1.642,0.047 l24.815-35.968c0-0.17-0.004-0.338-0.004-0.509c0-21.647,17.61-39.261,39.26-39.261s39.263,17.613,39.263,39.261 c0,21.65-17.611,39.264-39.263,39.264c-0.299,0-0.593-0.007-0.887-0.014l-35.392,25.251c0.018,0.462,0.035,0.931,0.035,1.396 c0,16.252-13.22,29.472-29.469,29.472c-14.265,0-26.19-10.185-28.892-23.666L27.66,156.37 c12.355,43.698,52.503,75.733,100.16,75.733c57.495,0,104.104-46.61,104.104-104.105S185.314,23.895,127.82,23.895z`,
             }),
             (0, M.jsx)(`path`, {
-              className: Bd,
+              className: Wd,
+              strokeLinecap: `butt`,
+              fill: `none`,
+              stroke: `#ffffff`,
+              strokeWidth: `6`,
+              strokeMiterlimit: `10`,
+              d: `M127.82,23.895 c-54.686,0-99.487,42.167-103.745,95.754l55.797,23.069c4.729-3.231,10.44-5.122,16.584-5.122c0.551,0,1.098,0.014,1.642,0.047 l24.815-35.968c0-0.17-0.004-0.338-0.004-0.509c0-21.647,17.61-39.261,39.26-39.261s39.263,17.613,39.263,39.261 c0,21.65-17.611,39.264-39.263,39.264c-0.299,0-0.593-0.007-0.887-0.014l-35.392,25.251c0.018,0.462,0.035,0.931,0.035,1.396 c0,16.252-13.22,29.472-29.469,29.472c-14.265,0-26.19-10.185-28.892-23.666L27.66,156.37 c12.355,43.698,52.503,75.733,100.16,75.733c57.495,0,104.104-46.61,104.104-104.105S185.314,23.895,127.82,23.895z`,
+            }),
+            (0, M.jsx)(`path`, {
+              className: lf,
+              strokeLinecap: `butt`,
+              fill: `none`,
+              stroke: `#ffffff`,
+              strokeWidth: `6`,
+              strokeMiterlimit: `10`,
+              d: `M127.82,23.895 c-54.686,0-99.487,42.167-103.745,95.754l55.797,23.069c4.729-3.231,10.44-5.122,16.584-5.122c0.551,0,1.098,0.014,1.642,0.047 l24.815-35.968c0-0.17-0.004-0.338-0.004-0.509c0-21.647,17.61-39.261,39.26-39.261s39.263,17.613,39.263,39.261 c0,21.65-17.611,39.264-39.263,39.264c-0.299,0-0.593-0.007-0.887-0.014l-35.392,25.251c0.018,0.462,0.035,0.931,0.035,1.396 c0,16.252-13.22,29.472-29.469,29.472c-14.265,0-26.19-10.185-28.892-23.666L27.66,156.37 c12.355,43.698,52.503,75.733,100.16,75.733c57.495,0,104.104-46.61,104.104-104.105S185.314,23.895,127.82,23.895z`,
+            }),
+            (0, M.jsx)(`path`, {
+              className: cf,
+              strokeLinecap: `butt`,
+              fill: `none`,
+              stroke: `#ffffff`,
+              strokeWidth: `6`,
+              strokeMiterlimit: `10`,
+              d: `M127.82,23.895 c-54.686,0-99.487,42.167-103.745,95.754l55.797,23.069c4.729-3.231,10.44-5.122,16.584-5.122c0.551,0,1.098,0.014,1.642,0.047 l24.815-35.968c0-0.17-0.004-0.338-0.004-0.509c0-21.647,17.61-39.261,39.26-39.261s39.263,17.613,39.263,39.261 c0,21.65-17.611,39.264-39.263,39.264c-0.299,0-0.593-0.007-0.887-0.014l-35.392,25.251c0.018,0.462,0.035,0.931,0.035,1.396 c0,16.252-13.22,29.472-29.469,29.472c-14.265,0-26.19-10.185-28.892-23.666L27.66,156.37 c12.355,43.698,52.503,75.733,100.16,75.733c57.495,0,104.104-46.61,104.104-104.105S185.314,23.895,127.82,23.895z`,
+            }),
+            (0, M.jsx)(`path`, {
+              className: sf,
+              strokeLinecap: `butt`,
+              fill: `none`,
+              stroke: `#ffffff`,
+              strokeWidth: `6`,
+              strokeMiterlimit: `10`,
+              d: `M127.82,23.895 c-54.686,0-99.487,42.167-103.745,95.754l55.797,23.069c4.729-3.231,10.44-5.122,16.584-5.122c0.551,0,1.098,0.014,1.642,0.047 l24.815-35.968c0-0.17-0.004-0.338-0.004-0.509c0-21.647,17.61-39.261,39.26-39.261s39.263,17.613,39.263,39.261 c0,21.65-17.611,39.264-39.263,39.264c-0.299,0-0.593-0.007-0.887-0.014l-35.392,25.251c0.018,0.462,0.035,0.931,0.035,1.396 c0,16.252-13.22,29.472-29.469,29.472c-14.265,0-26.19-10.185-28.892-23.666L27.66,156.37 c12.355,43.698,52.503,75.733,100.16,75.733c57.495,0,104.104-46.61,104.104-104.105S185.314,23.895,127.82,23.895z`,
+            }),
+            (0, M.jsx)(`path`, {
+              className: of,
               strokeLinecap: `butt`,
               fill: `none`,
               stroke: `#ffffff`,
@@ -9506,53 +9550,17 @@ function df(e) {
               strokeMiterlimit: `10`,
               d: `M127.82,23.895 c-54.686,0-99.487,42.167-103.745,95.754l55.797,23.069c4.729-3.231,10.44-5.122,16.584-5.122c0.551,0,1.098,0.014,1.642,0.047 l24.815-35.968c0-0.17-0.004-0.338-0.004-0.509c0-21.647,17.61-39.261,39.26-39.261s39.263,17.613,39.263,39.261 c0,21.65-17.611,39.264-39.263,39.264c-0.299,0-0.593-0.007-0.887-0.014l-35.392,25.251c0.018,0.462,0.035,0.931,0.035,1.396 c0,16.252-13.22,29.472-29.469,29.472c-14.265,0-26.19-10.185-28.892-23.666L27.66,156.37 c12.355,43.698,52.503,75.733,100.16,75.733c57.495,0,104.104-46.61,104.104-104.105S185.314,23.895,127.82,23.895z`,
             }),
-            (0, M.jsx)(`path`, {
-              className: qd,
-              strokeLinecap: `butt`,
-              fill: `none`,
-              stroke: `#ffffff`,
-              strokeWidth: `6`,
-              strokeMiterlimit: `10`,
-              d: `M127.82,23.895 c-54.686,0-99.487,42.167-103.745,95.754l55.797,23.069c4.729-3.231,10.44-5.122,16.584-5.122c0.551,0,1.098,0.014,1.642,0.047 l24.815-35.968c0-0.17-0.004-0.338-0.004-0.509c0-21.647,17.61-39.261,39.26-39.261s39.263,17.613,39.263,39.261 c0,21.65-17.611,39.264-39.263,39.264c-0.299,0-0.593-0.007-0.887-0.014l-35.392,25.251c0.018,0.462,0.035,0.931,0.035,1.396 c0,16.252-13.22,29.472-29.469,29.472c-14.265,0-26.19-10.185-28.892-23.666L27.66,156.37 c12.355,43.698,52.503,75.733,100.16,75.733c57.495,0,104.104-46.61,104.104-104.105S185.314,23.895,127.82,23.895z`,
-            }),
-            (0, M.jsx)(`path`, {
-              className: Kd,
-              strokeLinecap: `butt`,
-              fill: `none`,
-              stroke: `#ffffff`,
-              strokeWidth: `6`,
-              strokeMiterlimit: `10`,
-              d: `M127.82,23.895 c-54.686,0-99.487,42.167-103.745,95.754l55.797,23.069c4.729-3.231,10.44-5.122,16.584-5.122c0.551,0,1.098,0.014,1.642,0.047 l24.815-35.968c0-0.17-0.004-0.338-0.004-0.509c0-21.647,17.61-39.261,39.26-39.261s39.263,17.613,39.263,39.261 c0,21.65-17.611,39.264-39.263,39.264c-0.299,0-0.593-0.007-0.887-0.014l-35.392,25.251c0.018,0.462,0.035,0.931,0.035,1.396 c0,16.252-13.22,29.472-29.469,29.472c-14.265,0-26.19-10.185-28.892-23.666L27.66,156.37 c12.355,43.698,52.503,75.733,100.16,75.733c57.495,0,104.104-46.61,104.104-104.105S185.314,23.895,127.82,23.895z`,
-            }),
-            (0, M.jsx)(`path`, {
-              className: Gd,
-              strokeLinecap: `butt`,
-              fill: `none`,
-              stroke: `#ffffff`,
-              strokeWidth: `6`,
-              strokeMiterlimit: `10`,
-              d: `M127.82,23.895 c-54.686,0-99.487,42.167-103.745,95.754l55.797,23.069c4.729-3.231,10.44-5.122,16.584-5.122c0.551,0,1.098,0.014,1.642,0.047 l24.815-35.968c0-0.17-0.004-0.338-0.004-0.509c0-21.647,17.61-39.261,39.26-39.261s39.263,17.613,39.263,39.261 c0,21.65-17.611,39.264-39.263,39.264c-0.299,0-0.593-0.007-0.887-0.014l-35.392,25.251c0.018,0.462,0.035,0.931,0.035,1.396 c0,16.252-13.22,29.472-29.469,29.472c-14.265,0-26.19-10.185-28.892-23.666L27.66,156.37 c12.355,43.698,52.503,75.733,100.16,75.733c57.495,0,104.104-46.61,104.104-104.105S185.314,23.895,127.82,23.895z`,
-            }),
-            (0, M.jsx)(`path`, {
-              className: Wd,
-              strokeLinecap: `butt`,
-              fill: `none`,
-              stroke: `#ffffff`,
-              strokeWidth: `6`,
-              strokeMiterlimit: `10`,
-              d: `M127.82,23.895 c-54.686,0-99.487,42.167-103.745,95.754l55.797,23.069c4.729-3.231,10.44-5.122,16.584-5.122c0.551,0,1.098,0.014,1.642,0.047 l24.815-35.968c0-0.17-0.004-0.338-0.004-0.509c0-21.647,17.61-39.261,39.26-39.261s39.263,17.613,39.263,39.261 c0,21.65-17.611,39.264-39.263,39.264c-0.299,0-0.593-0.007-0.887-0.014l-35.392,25.251c0.018,0.462,0.035,0.931,0.035,1.396 c0,16.252-13.22,29.472-29.469,29.472c-14.265,0-26.19-10.185-28.892-23.666L27.66,156.37 c12.355,43.698,52.503,75.733,100.16,75.733c57.495,0,104.104-46.61,104.104-104.105S185.314,23.895,127.82,23.895z`,
-            }),
           ],
         }),
         (0, M.jsx)(`g`, {
-          className: Fd,
+          className: zd,
           children: (0, M.jsx)(`path`, {
             fill: `#ffffff`,
             d: `M89.226,181.579L76.5,176.321c2.256,4.696,6.159,8.628,11.339,10.786 c11.197,4.668,24.11-0.647,28.779-11.854c2.259-5.425,2.274-11.405,0.033-16.841c-2.237-5.436-6.46-9.675-11.886-11.938 c-5.384-2.24-11.151-2.156-16.22-0.244l13.146,5.436c8.261,3.443,12.166,12.93,8.725,21.189 C106.976,181.115,97.486,185.022,89.226,181.579`,
           }),
         }),
         (0, M.jsx)(`g`, {
-          className: Ud,
+          className: qd,
           children: (0, M.jsx)(`circle`, {
             fill: `none`,
             stroke: `#ffffff`,
@@ -9567,11 +9575,11 @@ function df(e) {
     })
   );
 }
-var ff = new URL(
+var gf = new URL(
     `../../../images/applications/stats/login_mobile_auth.png?v=valveisgoodatcaching`,
     import.meta.url,
   ).href,
-  pf = E((e, t) => {
+  _f = E((e, t) => {
     t.exports = {
       MODE_NUMBER: 1,
       MODE_ALPHA_NUM: 2,
@@ -9579,8 +9587,8 @@ var ff = new URL(
       MODE_KANJI: 8,
     };
   }),
-  mf = E((e, t) => {
-    var n = pf();
+  vf = E((e, t) => {
+    var n = _f();
     function r(e) {
       ((this.mode = n.MODE_8BIT_BYTE), (this.data = e));
     }
@@ -9595,11 +9603,11 @@ var ff = new URL(
     }),
       (t.exports = r));
   }),
-  hf = E((e, t) => {
+  yf = E((e, t) => {
     t.exports = { L: 1, M: 0, Q: 3, H: 2 };
   }),
-  gf = E((e, t) => {
-    var n = hf();
+  bf = E((e, t) => {
+    var n = yf();
     function r(e, t) {
       ((this.totalCount = e), (this.dataCount = t));
     }
@@ -9796,7 +9804,7 @@ var ff = new URL(
       }),
       (t.exports = r));
   }),
-  _f = E((e, t) => {
+  xf = E((e, t) => {
     function n() {
       ((this.buffer = []), (this.length = 0));
     }
@@ -9820,7 +9828,7 @@ var ff = new URL(
     }),
       (t.exports = n));
   }),
-  vf = E((e, t) => {
+  Sf = E((e, t) => {
     for (
       var n = {
           glog: function (e) {
@@ -9849,8 +9857,8 @@ var ff = new URL(
     for (var r = 0; r < 255; r++) n.LOG_TABLE[n.EXP_TABLE[r]] = r;
     t.exports = n;
   }),
-  yf = E((e, t) => {
-    var n = vf();
+  Cf = E((e, t) => {
+    var n = Sf();
     function r(e, t) {
       if (e.length == null) throw Error(e.length + `/` + t);
       for (var n = 0; n < e.length && e[n] == 0;) n++;
@@ -9891,10 +9899,10 @@ var ff = new URL(
     }),
       (t.exports = r));
   }),
-  bf = E((e, t) => {
-    var n = pf(),
-      r = yf(),
-      i = vf(),
+  wf = E((e, t) => {
+    var n = _f(),
+      r = Cf(),
+      i = Sf(),
       a = {
         PATTERN000: 0,
         PATTERN001: 1,
@@ -10087,12 +10095,12 @@ var ff = new URL(
       };
     t.exports = o;
   }),
-  xf = E((e, t) => {
-    var n = mf(),
-      r = gf(),
-      i = _f(),
-      a = bf(),
-      o = yf();
+  Tf = E((e, t) => {
+    var n = vf(),
+      r = bf(),
+      i = xf(),
+      a = wf(),
+      o = Cf();
     function s(e, t) {
       ((this.typeNumber = e),
         (this.errorCorrectLevel = t),
@@ -10351,9 +10359,9 @@ var ff = new URL(
       }),
       (t.exports = s));
   }),
-  Sf = E((e, t) => {
-    var n = xf(),
-      r = hf(),
+  Ef = E((e, t) => {
+    var n = Tf(),
+      r = yf(),
       i = function (e, t) {
         t ||= {};
         var i = new n(t.typeNumber || -1, t.errorCorrectLevel || r.H);
@@ -10361,10 +10369,10 @@ var ff = new URL(
       };
     ((i.ErrorCorrectLevel = r), (t.exports = i));
   }),
-  Cf = `RuVnOcF9yRI-`,
-  wf = `QhysrBJX1dU-`,
-  Tf = e(Sf(), 1),
-  Ef = (function (e) {
+  Df = `RuVnOcF9yRI-`,
+  Of = `QhysrBJX1dU-`,
+  kf = e(Ef(), 1),
+  Af = (function (e) {
     return (
       (e[(e.L = 1)] = `L`),
       (e[(e.M = 0)] = `M`),
@@ -10373,7 +10381,7 @@ var ff = new URL(
       e
     );
   })({});
-function Df(e, t, n) {
+function jf(e, t, n) {
   let r = e.length,
     i = e[0].length,
     a = (r + 2) * i,
@@ -10434,7 +10442,7 @@ function Df(e, t, n) {
   }
   return ((o[s++] = 1), (o[s++] = 129), (o[s++] = 0), (o[s++] = 59), o);
 }
-function Of(
+function Mf(
   e,
   {
     activeBitColor: t = [33, 35, 40],
@@ -10443,7 +10451,7 @@ function Of(
   } = {},
   i = {},
 ) {
-  let a = (0, Tf.default)(e, i).modules;
+  let a = (0, kf.default)(e, i).modules;
   if (!a) return null;
   let o = [];
   for (let e = 0; e < r; e++) o.push(Array(a.length + r * 2).fill(!1));
@@ -10454,9 +10462,9 @@ function Of(
       ...Array.from({ length: r }, () => !1),
     ]);
   for (let e = 0; e < r; e++) o.push(Array(a.length + r * 2).fill(!1));
-  return Df(o, t, n);
+  return jf(o, t, n);
 }
-function kf(e) {
+function Nf(e) {
   let {
       quality: t = 0,
       children: n,
@@ -10466,7 +10474,7 @@ function kf(e) {
       borderWidth: o = 3,
       typeNumber: s = 6,
     } = e,
-    c = Af(n, {
+    c = Pf(n, {
       typeNumber: s,
       errorCorrectLevel: t,
       activeBitColor: i,
@@ -10476,12 +10484,12 @@ function kf(e) {
   if (!c) return null;
   let l = `rgb(${a[0]}, ${a[1]}, ${a[2]})`;
   return (0, M.jsx)(`div`, {
-    className: (0, P.default)(Cf, r),
+    className: (0, P.default)(Df, r),
     style: { "--qr-bright-color": l },
-    children: (0, M.jsx)(`img`, { className: wf, src: c, alt: `` }),
+    children: (0, M.jsx)(`img`, { className: Of, src: c, alt: `` }),
   });
 }
-function Af(e, t) {
+function Pf(e, t) {
   let {
     typeNumber: n,
     errorCorrectLevel: r,
@@ -10490,18 +10498,18 @@ function Af(e, t) {
     borderWidth: o,
   } = t;
   return (0, j.useMemo)(() => {
-    let t = Of(
+    let t = Mf(
       e,
       { activeBitColor: i, inactiveBitColor: a, borderWidth: o },
       { typeNumber: n, errorCorrectLevel: r },
     );
-    return t ? `data:image/gif;base64,${(0, bl.fromByteArray)(t)}` : null;
+    return t ? `data:image/gif;base64,${(0, wl.fromByteArray)(t)}` : null;
   }, [e, n, r, i, a, o]);
 }
-var jf = `WrkY9vjgO-o-`,
-  Mf = `S5cukRF3668-`,
-  Nf = `_-8GxbX7BdEU-`;
-function Pf(e) {
+var Ff = `WrkY9vjgO-o-`,
+  If = `S5cukRF3668-`,
+  Lf = `_-8GxbX7BdEU-`;
+function Rf(e) {
   let {
       transport: t,
       onComplete: n,
@@ -10518,10 +10526,10 @@ function Pf(e) {
       bHadRemoteInteraction: d,
       reset: f,
       setTokenToRevoke: p,
-    } = cu({
+    } = fu({
       transport: t,
       onComplete: n,
-      onDeviceDetails: D.IN_STEAMUI ? lu : uu,
+      onDeviceDetails: D.IN_STEAMUI ? pu : mu,
       preloaded: s,
     });
   (0, j.useEffect)(() => r && r(c), [r, c]);
@@ -10530,11 +10538,11 @@ function Pf(e) {
     g = c === 4,
     _ = c === 3,
     v = _
-      ? (0, M.jsx)(zf, {})
+      ? (0, M.jsx)(Uf, {})
       : g
-        ? (0, M.jsx)(Lf, { reset: f })
+        ? (0, M.jsx)(Vf, { reset: f })
         : h
-          ? (0, M.jsx)(If, { size: `small` })
+          ? (0, M.jsx)(Bf, { size: `small` })
           : null,
     y = h || g || _;
   (0, j.useEffect)(() => {
@@ -10543,17 +10551,17 @@ function Pf(e) {
   let b = D.EUNIVERSE !== 1,
     x = `rgb(${o}, ${o}, ${o})`;
   return (0, M.jsx)(`div`, {
-    className: Mf,
+    className: If,
     children: (0, M.jsxs)(`div`, {
       style: { position: `relative` },
       children: [
-        (0, M.jsx)(kf, {
+        (0, M.jsx)(Nf, {
           borderWidth: 0,
           activeBitColor: [21, 23, 28],
           inactiveBitColor: b ? [o, 0, o] : [o, o, o],
-          quality: Ff(m),
+          quality: zf(m),
           className: (0, P.default)(
-            jf,
+            Ff,
             a == `deck` && `LfwdeqflbQQ-`,
             a == `vr` && `DlrZAVV1kSM-`,
             y && `AME4jRbjhDs-`,
@@ -10574,29 +10582,29 @@ function Pf(e) {
     }),
   });
 }
-function Ff(e) {
-  return e.length <= 90 ? Ef.Q : void 0;
+function zf(e) {
+  return e.length <= 90 ? Af.Q : void 0;
 }
-function If(e) {
+function Bf(e) {
   let { size: t } = e;
   return (0, M.jsx)(`div`, {
     className: (0, P.default)(
-      Nf,
+      Lf,
       t == `small` && `UmXCdAcOnc0-`,
       (t == `medium` || !t) && `dkcbyneVVOc-`,
       t == `large` && `y6M90bbs5Os-`,
     ),
   });
 }
-function Lf(e) {
-  return (0, M.jsx)(za, {
+function Vf(e) {
+  return (0, M.jsx)(Ha, {
     color: `dull`,
     variant: `ghost`,
     onClick: e.reset,
-    children: (0, M.jsx)(Rf, {}),
+    children: (0, M.jsx)(Hf, {}),
   });
 }
-function Rf(e) {
+function Hf(e) {
   return (0, M.jsxs)(`svg`, {
     version: `1.1`,
     id: `Layer_2`,
@@ -10623,7 +10631,7 @@ function Rf(e) {
     ],
   });
 }
-function zf() {
+function Uf() {
   return (0, M.jsx)(`svg`, {
     version: `1.1`,
     id: `base`,
@@ -10645,59 +10653,59 @@ function zf() {
     }),
   });
 }
-var Bf = (0, j.createContext)(!1),
-  Vf = () => (0, j.useContext)(Bf);
-function Hf() {
+var Wf = (0, j.createContext)(!1),
+  Gf = () => (0, j.useContext)(Wf);
+function Kf() {
   return (0, M.jsx)(`div`, {
-    className: mu,
-    children: (0, M.jsx)(bp, {
+    className: vu,
+    children: (0, M.jsx)(wp, {
       reset: () => window.location.reload(),
-      failure: Y.Generic,
+      failure: J.Generic,
     }),
   });
 }
-function Uf(e) {
-  Hp(e.redirectUrl);
+function qf(e) {
+  Gp(e.redirectUrl);
   let t = (t) => {
     let { strRefreshToken: n } = t;
-    El(n).then(
+    Al(n).then(
       (t) => e.onComplete(t),
-      () => e.onComplete(Cl.k_PrimaryDomainFail),
+      () => e.onComplete(Dl.k_PrimaryDomainFail),
     );
   };
-  return (0, M.jsx)(Wf, {
+  return (0, M.jsx)(Jf, {
     ...e,
     creationRedirectUrl: e.redirectUrl,
     onSuccess: t,
     embedded: e.theme === `modal`,
   });
 }
-function Wf(e) {
+function Jf(e) {
   let { embedded: t, children: n, ...r } = e;
   return (0, M.jsx)(he, {
-    children: (0, M.jsx)(Bf.Provider, {
+    children: (0, M.jsx)(Wf.Provider, {
       value: t ?? !1,
       children: (0, M.jsxs)(`div`, {
-        className: mu,
-        children: [(0, M.jsx)(Yf, { ...r }), n],
+        className: vu,
+        children: [(0, M.jsx)($f, { ...r }), n],
       }),
     }),
   });
 }
-function Gf(e) {
-  if (Ed()) return null;
+function Yf(e) {
+  if (Ad()) return null;
   let { variant: t } = e;
   return typeof t == `function`
-    ? (0, M.jsx)(Q, { onClick: t, children: O.Localize(`#Login_Help_SignIn`) })
-    : (0, M.jsx)(Q, {
+    ? (0, M.jsx)(Z, { onClick: t, children: O.Localize(`#Login_Help_SignIn`) })
+    : (0, M.jsx)(Z, {
         href: `${D.HELP_BASE_URL}wizard/HelpWithLogin?redir=${encodeURIComponent(location.href)}`,
         children: O.Localize(`#Login_Help_SignIn`),
       });
 }
-function Kf(e) {
+function Xf(e) {
   let { variant: t, redirectUrl: n } = e;
   if (typeof t == `function`)
-    return (0, M.jsx)(Q, {
+    return (0, M.jsx)(Z, {
       inline: !0,
       onClick: t,
       children: O.Localize(`#Login_CreateAccount`),
@@ -10707,13 +10715,13 @@ function Kf(e) {
     switch (t ?? `normal`) {
       default:
       case `normal`:
-        return (0, M.jsx)(Q, {
+        return (0, M.jsx)(Z, {
           inline: !0,
           href: `${D.STORE_BASE_URL}join/${e}`,
           children: O.Localize(`#Login_CreateAccount`),
         });
       case `partner`:
-        return (0, M.jsx)(Q, {
+        return (0, M.jsx)(Z, {
           inline: !0,
           href: `${D.PARTNER_BASE_URL}${e}`,
           children: O.Localize(`#Login_CreateSteamworksAccount`),
@@ -10723,7 +10731,7 @@ function Kf(e) {
     }
   }
 }
-function qf(e) {
+function Zf(e) {
   let { launcherType: t, variant: n, redirectUrl: r } = e;
   if (t === 8 || n == `none`) return null;
   let i = t !== void 0,
@@ -10737,27 +10745,27 @@ function qf(e) {
       a = `#Login_NoSteamworksAccount`;
   }
   return (0, M.jsxs)(`div`, {
-    className: (0, P.default)(vd, i && `Kv7QdVcb2UI-`),
+    className: (0, P.default)(Sd, i && `Kv7QdVcb2UI-`),
     children: [
-      (0, M.jsx)(`span`, { className: yd, children: O.Localize(a) }),
-      (0, M.jsx)(Kf, { variant: n, redirectUrl: r }),
+      (0, M.jsx)(`span`, { className: Cd, children: O.Localize(a) }),
+      (0, M.jsx)(Xf, { variant: n, redirectUrl: r }),
     ],
   });
 }
-function Jf() {
+function Qf() {
   let e =
     window?.location &&
     new URLSearchParams(window.location.search).getAll(`need_password`).pop();
   return e !== void 0 && e !== `false` && e !== `0`;
 }
-function Yf(e) {
+function $f(e) {
   let {
       transport: t,
       onSuccess: n,
       platform: r,
       autoFocus: i,
       refreshInfo: o,
-      renderSuccess: s = () => (0, M.jsx)(Vp, {}),
+      renderSuccess: s = () => (0, M.jsx)(Wp, {}),
       lastResult: c,
       joinLinkVariant: l,
       defaultAccountName: d,
@@ -10767,10 +10775,10 @@ function Yf(e) {
       creationRedirectUrl: h,
       preloadedQRSession: g,
     } = e,
-    _ = D.IN_STEAMUI ? lu : uu,
+    _ = D.IN_STEAMUI ? pu : mu,
     v = D.IN_STEAMUI ? (e) => SteamClient.Auth.GetSteamGuardData(e) : null,
-    y = Jf(),
-    b = fu({
+    y = Qf(),
+    b = gu({
       transport: t,
       platform: r,
       onSuccess: n,
@@ -10782,14 +10790,14 @@ function Yf(e) {
       isProbablySharedPC: p,
       onShowAgreement: m,
     }),
-    x = Vf(),
+    x = Gf(),
     S = (0, j.useId)();
   if (c != null && c != 1)
     return (0, M.jsx)(`div`, {
-      className: mu,
-      children: (0, M.jsx)(bp, {
+      className: vu,
+      children: (0, M.jsx)(wp, {
         reset: () => window.location.reload(),
-        failure: Y.Generic,
+        failure: J.Generic,
         errorReference: c.toString(),
         extendedErrorMessage: b.password.strExtendedErrorMessage,
       }),
@@ -10797,9 +10805,9 @@ function Yf(e) {
   let C = D.EREALM !== a.k_ESteamRealmChina;
   if (!b.bInPasswordFlow) {
     let n = (0, M.jsxs)(`div`, {
-      className: (0, P.default)(hu, x && `rvRWTXNBcK4-`),
+      className: (0, P.default)(yu, x && `rvRWTXNBcK4-`),
       children: [
-        (0, M.jsx)(Qf, {
+        (0, M.jsx)(np, {
           strAccountName: b.strAccountName,
           onAccountNameChange: b.onAccountNameChange,
           strPassword: b.strPassword,
@@ -10813,7 +10821,7 @@ function Yf(e) {
           refreshInfo: e.refreshInfo,
         }),
         C &&
-          (0, M.jsx)(ep, {
+          (0, M.jsx)(ip, {
             transport: t,
             onQRStatusChange: b.onQRStatusChange,
             onComplete: b.onComplete,
@@ -10826,24 +10834,24 @@ function Yf(e) {
     if (x) {
       let t = D.IN_STEAMUI,
         r = be()?.LAUNCHER_TYPE;
-      return (0, M.jsxs)($, {
-        className: (0, P.default)(hd, t && `Kv7QdVcb2UI-`),
+      return (0, M.jsxs)(Q, {
+        className: (0, P.default)(yd, t && `Kv7QdVcb2UI-`),
         children: [
           !t && !1,
           !e.refreshInfo &&
-            (0, M.jsx)(Lp, {
+            (0, M.jsx)(Bp, {
               realm: D.EREALM,
               launcherType: r,
               className: `_19NDBszdpt8-`,
               onBack: e.onBack,
             }),
-          (0, M.jsx)(Xf, { refreshInfo: o }),
+          (0, M.jsx)(ep, { refreshInfo: o }),
           n,
           (0, M.jsxs)(`div`, {
-            className: (0, P.default)(_d, t && `Kv7QdVcb2UI-`),
+            className: (0, P.default)(xd, t && `Kv7QdVcb2UI-`),
             children: [
-              (0, M.jsx)(Gf, { variant: e.helpLinkVariant }),
-              (0, M.jsx)(qf, { launcherType: r, variant: l, redirectUrl: h }),
+              (0, M.jsx)(Yf, { variant: e.helpLinkVariant }),
+              (0, M.jsx)(Zf, { launcherType: r, variant: l, redirectUrl: h }),
             ],
           }),
         ],
@@ -10859,19 +10867,19 @@ function Yf(e) {
       children: [
         !1,
         (0, M.jsx)(`h2`, {
-          className: ld,
+          className: pd,
           id: S,
           children: e.refreshInfo
             ? O.Localize(`#Login_RefreshSignIn`)
             : O.Localize(`#Login_SignInTitle`),
         }),
-        (0, M.jsx)(Xf, { refreshInfo: e.refreshInfo }),
+        (0, M.jsx)(ep, { refreshInfo: e.refreshInfo }),
       ],
     });
-    return (0, M.jsxs)(Ip, {
+    return (0, M.jsxs)($, {
       title: a,
       titleId: S,
-      children: [y && (0, M.jsx)(Zf, {}), n],
+      children: [y && (0, M.jsx)(tp, {}), n],
     });
   }
   let w = b.password.eStatus;
@@ -10879,7 +10887,7 @@ function Yf(e) {
     case 13:
       return e.renderLoading
         ? (0, M.jsx)(M.Fragment, { children: e.renderLoading() })
-        : (0, M.jsx)(_p, {});
+        : (0, M.jsx)(xp, {});
     case 5:
     case 11:
     case 3:
@@ -10890,7 +10898,7 @@ function Yf(e) {
           `Missing account name in login session for status`,
           w,
         ),
-        (0, M.jsx)(Sp, {
+        (0, M.jsx)(Ep, {
           type: w === 5 || w === 11 ? `mobile` : `email`,
           onSubmitCode: b.password.addCode,
           status: w,
@@ -10908,7 +10916,7 @@ function Yf(e) {
           `Missing account name in login session for status`,
           w,
         ),
-        (0, M.jsx)(jp, {
+        (0, M.jsx)(Fp, {
           type: w === 6 ? `mobile` : `email`,
           accountName: b.password.strAccountName,
           onUseCodeOverride: b.password.useCodeOverride,
@@ -10916,9 +10924,9 @@ function Yf(e) {
         })
       );
     case 16:
-      return (0, M.jsx)(xp, { reset: b.password.reset });
+      return (0, M.jsx)(Tp, { reset: b.password.reset });
     case 15:
-      return (0, M.jsx)(bp, {
+      return (0, M.jsx)(wp, {
         reset: b.password.reset,
         failure: b.password.eFailureState,
         onRequestOffline: b.onTryOffline,
@@ -10926,13 +10934,13 @@ function Yf(e) {
         extendedErrorMessage: b.password.strExtendedErrorMessage,
       });
     case 14:
-      return (0, M.jsx)(Ip, { compact: !0, children: s() });
+      return (0, M.jsx)($, { compact: !0, children: s() });
     default:
       return (
         q(`Unknown Phase: ${w}`),
-        (0, M.jsx)(bp, {
+        (0, M.jsx)(wp, {
           reset: b.password.reset,
-          failure: Y.Generic,
+          failure: J.Generic,
           onRequestOffline: b.onTryOffline,
           errorReference: b.password.strErrorReference,
           extendedErrorMessage: b.password.strExtendedErrorMessage,
@@ -10940,7 +10948,7 @@ function Yf(e) {
       );
   }
 }
-function Xf(e) {
+function ep(e) {
   if (!e.refreshInfo) return null;
   let t;
   switch (e.refreshInfo?.reason ?? 2) {
@@ -10977,23 +10985,23 @@ function Xf(e) {
       t = `#Login_RefreshReason_RateLimitExceeded`;
   }
   return (0, M.jsxs)(`div`, {
-    className: gd,
+    className: bd,
     children: [
       (0, M.jsx)(`div`, {
-        className: od,
+        className: ud,
         children: O.Localize(`#Login_RefreshSignIn`),
       }),
-      (0, M.jsx)(`div`, { className: sd, children: O.Localize(t) }),
+      (0, M.jsx)(`div`, { className: dd, children: O.Localize(t) }),
     ],
   });
 }
-function Zf() {
+function tp() {
   return (0, M.jsx)(`div`, {
-    className: _u,
+    className: xu,
     children: O.Localize(`#Login_ConfirmCredentials`),
   });
 }
-function Qf(e) {
+function np(e) {
   let {
       onSubmit: t,
       status: n,
@@ -11008,8 +11016,8 @@ function Qf(e) {
       secureComputer: d = !0,
     } = e,
     [f, p] = (0, j.useState)(!1),
-    m = Vf(),
-    h = Wp(),
+    m = Gf(),
+    h = qp(),
     g = () => {
       t().then(() => {
         h() && p(!1);
@@ -11018,20 +11026,20 @@ function Qf(e) {
     _ = n === 1 || n === 13,
     v = n === 2 && !f,
     y = v
-      ? (0, M.jsx)(gp, { children: O.Localize(`#Login_CheckCredentials`) })
-      : (0, M.jsx)(gp, { children: `\xA0` }),
+      ? (0, M.jsx)(bp, { children: O.Localize(`#Login_CheckCredentials`) })
+      : (0, M.jsx)(bp, { children: `\xA0` }),
     b = r && !a,
     x = r && !!a,
     S = !!e.refreshInfo,
     C = (0, j.useId)(),
     w = (0, j.useId)();
-  return (0, M.jsxs)(Mp, {
+  return (0, M.jsxs)(Ip, {
     onSubmit: g,
-    className: ku,
+    className: Nu,
     children: [
-      (0, M.jsx)(ap, {
+      (0, M.jsx)(lp, {
         tone: v ? `danger` : void 0,
-        label: (0, M.jsx)(op, {
+        label: (0, M.jsx)(up, {
           highlight: !0,
           inputId: C,
           children: O.Localize(`#Login_SignIn_WithAccountName`),
@@ -11044,9 +11052,9 @@ function Qf(e) {
         disabled: S,
         id: C,
       }),
-      (0, M.jsx)(ap, {
+      (0, M.jsx)(lp, {
         tone: v ? `danger` : void 0,
-        label: (0, M.jsx)(op, {
+        label: (0, M.jsx)(up, {
           inputId: w,
           children: O.Localize(`#Login_Password`),
         }),
@@ -11059,20 +11067,20 @@ function Qf(e) {
         id: w,
       }),
       d
-        ? (0, M.jsx)(lp, {
+        ? (0, M.jsx)(pp, {
             label: O.Localize(`#Login_RememberMe_Short`),
             title: O.Localize(`#Login_RememberMe_Tooltip`),
             value: l,
             onChange: u,
           })
         : (0, M.jsx)(`div`, {
-            className: cd,
+            className: fd,
             children: O.Localize(`#Login_InsecureComputer`),
           }),
-      (0, M.jsx)(dp, { loading: _, refreshLogin: S }),
+      (0, M.jsx)(hp, { loading: _, refreshLogin: S }),
       y,
       !m &&
-        (0, M.jsx)(Q, {
+        (0, M.jsx)(Z, {
           href: `${D.HELP_BASE_URL}wizard/HelpWithLogin?redir=${encodeURIComponent(location.href)}`,
           align: `center`,
           children: O.Localize(`#Login_Help_SignIn`),
@@ -11080,62 +11088,62 @@ function Qf(e) {
     ],
   });
 }
-var $f = 700;
-function ep(e) {
+var rp = 700;
+function ip(e) {
   let t = fe(),
     [n, r] = (0, j.useState)(!1);
   return (
     (0, j.useLayoutEffect)(() => {
-      r(t.ownerWindow.screen.width < $f);
+      r(t.ownerWindow.screen.width < rp);
     }, [t.ownerWindow]),
     p(t.ownerWindow, `resize`, () => {
-      r(t.ownerWindow.screen.width < $f);
+      r(t.ownerWindow.screen.width < rp);
     }),
     (0, M.jsx)(`div`, {
-      className: vu,
-      children: n ? (0, M.jsx)(np, { ...e }) : (0, M.jsx)(tp, { ...e }),
+      className: Su,
+      children: n ? (0, M.jsx)(op, { ...e }) : (0, M.jsx)(ap, { ...e }),
     })
   );
 }
-function tp(e) {
-  return (0, M.jsx)(ip, { ...e });
+function ap(e) {
+  return (0, M.jsx)(cp, { ...e });
 }
-function np(e) {
+function op(e) {
   let [t, n] = (0, j.useState)(!1);
   return t
-    ? (0, M.jsx)(ip, { ...e, bShowHideButton: !0, setShowQR: n })
-    : (0, M.jsx)(rp, { setShowQR: n });
+    ? (0, M.jsx)(cp, { ...e, bShowHideButton: !0, setShowQR: n })
+    : (0, M.jsx)(sp, { setShowQR: n });
 }
-function rp(e) {
+function sp(e) {
   return (0, M.jsxs)(`div`, {
-    className: yu,
+    className: Cu,
     children: [
       (0, M.jsx)(`div`, {
-        className: bu,
+        className: wu,
         children: O.Localize(`#Login_MobileFlow_New`),
       }),
       (0, M.jsx)(`div`, {
-        className: xu,
+        className: Tu,
         children: (0, M.jsx)(`div`, {
-          className: xu,
+          className: Tu,
           children: O.Localize(`#Login_MobileFlow_SignIn_ScanQR`),
         }),
       }),
       (0, M.jsx)(`button`, {
         type: `button`,
-        className: Su,
+        className: Eu,
         onClick: () => e.setShowQR(!0),
         children: O.Localize(`#Login_MobileFlow_ShowMeQR_Button`),
       }),
       (0, M.jsx)(`a`, {
         href: `${D.STORE_BASE_URL}mobile`,
-        className: Cu,
+        className: Du,
         children: O.Localize(`#Login_JoinBeta_Button`),
       }),
     ],
   });
 }
-function ip(e) {
+function cp(e) {
   let {
     onQRStatusChange: t,
     transport: n,
@@ -11147,15 +11155,15 @@ function ip(e) {
     setShowQR: c,
   } = e;
   return (0, M.jsxs)(`div`, {
-    className: wu,
+    className: Ou,
     children: [
-      (0, M.jsx)(op, {
+      (0, M.jsx)(up, {
         highlight: !0,
         children: O.Localize(`#Login_SignIn_OrWithQRCode`),
       }),
       (0, M.jsx)(`div`, {
-        className: Tu,
-        children: (0, M.jsx)(Pf, {
+        className: ku,
+        children: (0, M.jsx)(Rf, {
           onStatusChange: t,
           transport: n,
           onComplete: r,
@@ -11173,36 +11181,36 @@ function ip(e) {
           children: O.Localize(`#Button_Hide`),
         }),
       (0, M.jsx)(`div`, {
-        className: Eu,
-        children: Ba(
+        className: Au,
+        children: Ua(
           O.Localize(`#Login_UseMobileAppForQR_Inline`),
-          (0, M.jsx)(Q, { href: `${D.STORE_BASE_URL}mobile`, align: `center` }),
+          (0, M.jsx)(Z, { href: `${D.STORE_BASE_URL}mobile`, align: `center` }),
         ),
       }),
     ],
   });
 }
-function ap(e) {
+function lp(e) {
   let { label: t, error: n, tone: r, autoFocus: i, id: a, ...o } = e,
     s = r ?? (n ? `danger` : void 0);
   return (0, M.jsxs)(`div`, {
-    className: Du,
+    className: ju,
     children: [
-      typeof t == `string` ? (0, M.jsx)(op, { inputId: a, children: t }) : t,
-      n && (0, M.jsx)(cp, { type: `error`, children: n }),
-      (0, M.jsx)(sp, { autoFocus: i, tone: s, id: a, ...o }),
+      typeof t == `string` ? (0, M.jsx)(up, { inputId: a, children: t }) : t,
+      n && (0, M.jsx)(fp, { type: `error`, children: n }),
+      (0, M.jsx)(dp, { autoFocus: i, tone: s, id: a, ...o }),
     ],
   });
 }
-function op(e) {
+function up(e) {
   let { children: t, inputId: n, highlight: r } = e;
   return (0, M.jsx)(`label`, {
-    className: (0, P.default)(Au, r && `jAjiX6ujKzY-`),
+    className: (0, P.default)(Pu, r && `jAjiX6ujKzY-`),
     htmlFor: n,
     children: t,
   });
 }
-function sp(e) {
+function dp(e) {
   let {
     value: t,
     onChange: n,
@@ -11218,19 +11226,19 @@ function sp(e) {
     type: r,
     autoFocus: o,
     onChange: (e) => n(e.target.value),
-    className: (0, P.default)(Ou, i === `danger` && `kbZo38RXgJ0-`, a),
+    className: (0, P.default)(Mu, i === `danger` && `kbZo38RXgJ0-`, a),
     disabled: s,
     id: c,
   });
 }
-function cp(e) {
+function fp(e) {
   let { children: t, type: n } = e;
   return (0, M.jsx)(`div`, {
     className: (0, P.default)(void 0, n === `error` && void 0),
     children: t,
   });
 }
-function lp(e) {
+function pp(e) {
   let { label: t, title: n, onChange: r, value: i } = e,
     a = () => {
       r && r(!i);
@@ -11238,23 +11246,23 @@ function lp(e) {
     o = (0, j.useId)();
   return (0, M.jsxs)(`div`, {
     role: `presentation`,
-    className: ju,
+    className: Fu,
     title: n,
     onClick: a,
     onKeyPress: (e) => {
       e.key == ` ` && (a(), e.preventDefault());
     },
     children: [
-      (0, M.jsx)(up, { labelledBy: o, value: i }),
-      (0, M.jsx)(`label`, { id: o, className: Mu, children: t }),
+      (0, M.jsx)(mp, { labelledBy: o, value: i }),
+      (0, M.jsx)(`label`, { id: o, className: Iu, children: t }),
     ],
   });
 }
-function up(e) {
+function mp(e) {
   let { value: t, labelledBy: n } = e;
   return (0, M.jsx)(`div`, {
     tabIndex: 0,
-    className: Nu,
+    className: Lu,
     "aria-labelledby": n,
     role: `checkbox`,
     "aria-checked": t,
@@ -11262,50 +11270,50 @@ function up(e) {
       t &&
       (0, M.jsx)(`div`, {
         className: `GHsuNp6HqyY-`,
-        children: (0, M.jsx)(Md, { strokeWidth: 35 }),
+        children: (0, M.jsx)(Id, { strokeWidth: 35 }),
       }),
   });
 }
-function dp(e) {
+function hp(e) {
   let { refreshLogin: t, ...n } = e;
   return t &&
     `SteamClient` in globalThis &&
     `User` in SteamClient &&
     `StartShutdown` in SteamClient.User
-    ? (0, M.jsx)(pp, {})
-    : (0, M.jsx)(fp, { ...n });
+    ? (0, M.jsx)(_p, {})
+    : (0, M.jsx)(gp, { ...n });
 }
-function fp(e) {
+function gp(e) {
   return (0, M.jsx)(`div`, {
-    className: Fu,
-    children: (0, M.jsx)(mp, { ...e, children: O.Localize(`#Login_SignIn`) }),
+    className: zu,
+    children: (0, M.jsx)(vp, { ...e, children: O.Localize(`#Login_SignIn`) }),
   });
 }
-function pp() {
+function _p() {
   return (0, M.jsxs)(`div`, {
-    className: Pu,
+    className: Ru,
     children: [
       (0, M.jsx)(`button`, {
-        className: zu,
+        className: Uu,
         type: `submit`,
         children: O.Localize(`#Login_SignIn`),
       }),
       (0, M.jsx)(`button`, {
-        className: Iu,
+        className: Bu,
         onClick: () => SteamClient.User.StartShutdown(!0),
         children: O.Localize(`#Login_ExitSteam`),
       }),
     ],
   });
 }
-function mp(e) {
-  return (0, M.jsx)(hp, { type: `submit`, ...e });
+function vp(e) {
+  return (0, M.jsx)(yp, { type: `submit`, ...e });
 }
-function hp(e) {
+function yp(e) {
   let { className: t, loading: n, disabled: r, children: i, ...a } = e,
     o = r || n;
   return (0, M.jsxs)(`button`, {
-    className: (0, P.default)(zu, n && `QAA-fChDQFA-`, t),
+    className: (0, P.default)(Uu, n && `QAA-fChDQFA-`, t),
     disabled: o,
     ...a,
     children: [
@@ -11313,25 +11321,25 @@ function hp(e) {
       n &&
         (0, M.jsx)(`div`, {
           className: `_7C2-lQ9GWRA-`,
-          children: (0, M.jsx)(vp, { size: `small` }),
+          children: (0, M.jsx)(Sp, { size: `small` }),
         }),
     ],
   });
 }
-function gp(e) {
+function bp(e) {
   let t = e.children || `\xA0`;
-  return (0, M.jsx)(`div`, { className: Vu, children: t });
+  return (0, M.jsx)(`div`, { className: Gu, children: t });
 }
-function _p() {
-  return (0, M.jsx)(Ip, {
+function xp() {
+  return (0, M.jsx)($, {
     compact: !0,
-    children: (0, M.jsxs)($, {
+    children: (0, M.jsxs)(Q, {
       alignItems: `center`,
-      className: (0, P.default)(Td, D.IN_STEAMUI && `ZV64fnc7PdA-`),
+      className: (0, P.default)(kd, D.IN_STEAMUI && `ZV64fnc7PdA-`),
       children: [
-        (0, M.jsx)(lf, { size: `xlarge` }),
+        (0, M.jsx)(pf, { size: `xlarge` }),
         (0, M.jsx)(`div`, {
-          className: (0, P.default)(Ku),
+          className: (0, P.default)(Xu),
           children: O.Localize(
             D.IN_STEAMUI
               ? `#Login_ConnectingToSteam`
@@ -11342,28 +11350,28 @@ function _p() {
     }),
   });
 }
-function vp(e) {
+function Sp(e) {
   let { size: t } = e;
   return (0, M.jsx)(`div`, {
     className: (0, P.default)(
-      wd,
+      Od,
       t == `small` && `-GciojHJFJo-`,
       (t == `medium` || !t) && `aNnjBlEgXeE-`,
       t == `large` && `SkijseWcXzM-`,
     ),
   });
 }
-function yp(e) {
+function Cp(e) {
   return (0, M.jsx)(`div`, {
-    className: Cd,
+    className: Dd,
     children: (0, M.jsx)(`button`, {
-      className: Lu,
+      className: Vu,
       onClick: e.onRequestOffline,
       children: O.Localize(`#Login_GoOffline_Button`),
     }),
   });
 }
-function bp(e) {
+function wp(e) {
   let {
       reset: t,
       failure: n,
@@ -11371,31 +11379,31 @@ function bp(e) {
       errorReference: i,
       extendedErrorMessage: a,
     } = e,
-    { title: o, description: s } = pu(n, a),
-    c = D.IN_STEAMUI && n == Y.Network;
-  return (0, M.jsxs)(Ip, {
+    { title: o, description: s } = _u(n, a),
+    c = D.IN_STEAMUI && n == J.Network;
+  return (0, M.jsxs)($, {
     compact: !0,
     children: [
-      (0, M.jsxs)($, {
+      (0, M.jsxs)(Q, {
         alignItems: `center`,
         gap: 12,
         children: [
-          (0, M.jsx)(`div`, { className: bd, children: o }),
-          (0, M.jsx)(`div`, { className: xd, children: s }),
+          (0, M.jsx)(`div`, { className: wd, children: o }),
+          (0, M.jsx)(`div`, { className: Td, children: s }),
           c &&
             (0, M.jsx)(`div`, {
               className: `sH-b0kW7QCY-`,
               children: O.Localize(`#Login_GoOffline_Description`),
             }),
-          (0, M.jsxs)(Np, {
-            className: Sd,
+          (0, M.jsxs)(Lp, {
+            className: Ed,
             children: [
-              (0, M.jsx)(hp, {
-                className: Ru,
+              (0, M.jsx)(yp, {
+                className: Hu,
                 onClick: t,
                 children: O.Localize(`#Button_Retry`),
               }),
-              c && r && (0, M.jsx)(yp, { onRequestOffline: r }),
+              c && r && (0, M.jsx)(Cp, { onRequestOffline: r }),
             ],
           }),
         ],
@@ -11408,11 +11416,11 @@ function bp(e) {
     ],
   });
 }
-function xp(e) {
+function Tp(e) {
   let { reset: t } = e;
-  return (0, M.jsx)(bp, { reset: t, failure: Y.Generic });
+  return (0, M.jsx)(wp, { reset: t, failure: J.Generic });
 }
-function Sp(e) {
+function Ep(e) {
   let {
       type: t,
       onSubmitCode: n,
@@ -11428,7 +11436,7 @@ function Sp(e) {
     [h, g] = (0, j.useState)(0),
     _ = t === `mobile`,
     v = s.join(``),
-    y = ou(v, p),
+    y = uu(v, p),
     b = (e) => {
       (f(!0),
         n(e).then(() => {
@@ -11438,7 +11446,7 @@ function Sp(e) {
     x = (e) => {
       (l || u(!0), c(e));
       let t = e.join(``);
-      ou(t, p) && b(t);
+      uu(t, p) && b(t);
     },
     S = () => {
       y && b(v);
@@ -11452,36 +11460,36 @@ function Sp(e) {
   return (
     p
       ? t === `mobile`
-        ? ((E = (0, M.jsx)(wp, {})), (T = `#Login_UseMobileCode`))
-        : ((E = (0, M.jsx)(wp, {})), (T = `#Login_UseEmailCode`))
+        ? ((E = (0, M.jsx)(Op, {})), (T = `#Login_UseMobileCode`))
+        : ((E = (0, M.jsx)(Op, {})), (T = `#Login_UseEmailCode`))
       : ((E =
           t === `mobile`
-            ? (0, M.jsx)(Tp, {})
-            : (0, M.jsx)(Ep, { emailAddress: a })),
+            ? (0, M.jsx)(kp, {})
+            : (0, M.jsx)(Ap, { emailAddress: a })),
         (T = `#Login_UseBackupCode`)),
-    (0, M.jsx)(Ip, {
-      title: (0, M.jsx)(Lp, {}),
+    (0, M.jsx)($, {
+      title: (0, M.jsx)(Bp, {}),
       compact: !0,
-      children: (0, M.jsx)(Mp, {
+      children: (0, M.jsx)(Ip, {
         onSubmit: S,
-        children: (0, M.jsxs)($, {
+        children: (0, M.jsxs)(Q, {
           alignItems: `center`,
           gap: 14,
           children: [
-            (0, M.jsx)(Dp, { type: t, accountName: i }),
+            (0, M.jsx)(jp, { type: t, accountName: i }),
             (0, M.jsxs)(`div`, {
-              className: Yu,
+              className: $u,
               children: [
-                (0, M.jsxs)($, {
+                (0, M.jsxs)(Q, {
                   alignItems: `center`,
                   gap: 2,
                   children: [
                     w &&
-                      (0, M.jsx)(gp, {
+                      (0, M.jsx)(bp, {
                         children: O.Localize(`#Login_IncorrectSteamGuard`),
                       }),
                     (0, M.jsx)(
-                      Pp,
+                      Rp,
                       {
                         value: s,
                         onChange: x,
@@ -11497,20 +11505,20 @@ function Sp(e) {
               ],
             }),
             _ &&
-              (0, M.jsx)(Q, {
+              (0, M.jsx)(Z, {
                 onClick: C,
                 align: `center`,
                 children: O.Localize(T),
               }),
-            (0, M.jsx)(Cp, { type: t, onCodeHelp: e.onCodeHelp }),
+            (0, M.jsx)(Dp, { type: t, onCodeHelp: e.onCodeHelp }),
           ],
         }),
       }),
     })
   );
 }
-function Cp(e) {
-  if (Ed()) return null;
+function Dp(e) {
+  if (Ad()) return null;
   let t, n;
   return (
     e.type === `mobile`
@@ -11519,105 +11527,105 @@ function Cp(e) {
       : ((t = `${D.HELP_BASE_URL}wizard/HelpWithSteamGuardCode`),
         (n = O.Localize(`#Login_Help_AccessEmail`))),
     e.onCodeHelp
-      ? (0, M.jsx)(Q, {
+      ? (0, M.jsx)(Z, {
           onClick: () => e.onCodeHelp(t),
           align: `center`,
           children: n,
         })
-      : (0, M.jsx)(Q, { href: t, align: `center`, children: n })
+      : (0, M.jsx)(Z, { href: t, align: `center`, children: n })
   );
 }
-function wp() {
-  return (0, M.jsx)(Np, {
+function Op() {
+  return (0, M.jsx)(Lp, {
     justifyContent: `space-evenly`,
     alignItems: `center`,
-    className: ed,
-    children: (0, M.jsxs)($, {
+    className: id,
+    children: (0, M.jsxs)(Q, {
       children: [
         (0, M.jsx)(`div`, {
-          className: rd,
+          className: sd,
           children: O.Localize(`#Login_EnterBackupCode`),
         }),
         (0, M.jsx)(`div`, {
-          className: Wu,
+          className: Ju,
           children: O.Localize(`#Login_EnterBackupCodeDescription`),
         }),
       ],
     }),
   });
 }
-function Tp() {
-  return (0, M.jsxs)(Np, {
+function kp() {
+  return (0, M.jsxs)(Lp, {
     justifyContent: `space-evenly`,
     alignItems: `center`,
-    className: td,
+    className: ad,
     children: [
       (0, M.jsx)(`div`, {
-        className: rd,
+        className: sd,
         children: O.Localize(`#Login_EnterMobileCode`),
       }),
-      (0, M.jsx)(kp, { className: Xu }),
+      (0, M.jsx)(Np, { className: ed }),
     ],
   });
 }
-function Ep(e) {
-  return (0, M.jsxs)(Np, {
+function Ap(e) {
+  return (0, M.jsxs)(Lp, {
     justifyContent: `space-evenly`,
     alignItems: `center`,
-    className: nd,
+    className: od,
     children: [
-      (0, M.jsx)(Fp, {
+      (0, M.jsx)(zp, {
         align: `center`,
         spacing: 6,
         children: (0, M.jsx)(`div`, {
-          className: id,
+          className: cd,
           children: O.LocalizeReact(
             `#Login_EnterEmailCode`,
-            (0, M.jsx)(`span`, { className: ad, children: e.emailAddress }),
+            (0, M.jsx)(`span`, { className: ld, children: e.emailAddress }),
           ),
         }),
       }),
-      (0, M.jsx)(Ap, { className: Zu }),
+      (0, M.jsx)(Pp, { className: td }),
     ],
   });
 }
-function Dp(e) {
+function jp(e) {
   let { accountName: t, type: n } = e,
     r =
       n === `mobile`
         ? O.Localize(`#Login_MobileProtectingAccount`)
         : O.Localize(`#Login_EmailProtectingAccount`),
-    i = Vf();
+    i = Gf();
   return (0, M.jsxs)(`div`, {
-    className: Uu,
+    className: qu,
     children: [
       (0, M.jsx)(`div`, {
-        className: Wu,
+        className: Ju,
         children: O.LocalizeReact(
           `#Login_ActiveAccountName`,
-          (0, M.jsx)(`span`, { className: Gu, children: t }),
+          (0, M.jsx)(`span`, { className: Yu, children: t }),
         ),
       }),
       !i && (0, M.jsx)(`div`, { className: `DSy9L5eaj5o-`, children: r }),
     ],
   });
 }
-function Op() {
-  return (0, M.jsx)($, {
+function Mp() {
+  return (0, M.jsx)(Q, {
     alignItems: `center`,
     children: (0, M.jsxs)(`div`, {
-      className: qu,
+      className: Zu,
       children: [
-        (0, M.jsx)(`img`, { src: xe(ff), alt: `` }),
+        (0, M.jsx)(`img`, { src: xe(gf), alt: `` }),
         (0, M.jsx)(`div`, {
-          className: Ju,
-          children: Ba(O.Localize(`#Login_AwaitingMobileConfirmation`)),
+          className: Qu,
+          children: Ua(O.Localize(`#Login_AwaitingMobileConfirmation`)),
         }),
       ],
     }),
   });
 }
-function kp(e) {
+function Np(e) {
   return (0, M.jsxs)(`svg`, {
     viewBox: `0 0 33 49`,
     fill: `currentColor`,
@@ -11652,7 +11660,7 @@ function kp(e) {
     ],
   });
 }
-function Ap(e) {
+function Pp(e) {
   return (0, M.jsx)(`svg`, {
     viewBox: `0 0 58 56`,
     fill: `none`,
@@ -11663,43 +11671,43 @@ function Ap(e) {
     }),
   });
 }
-function jp(e) {
+function Fp(e) {
   let { type: t, accountName: n, onUseCodeOverride: r } = e,
-    i = Vf(),
-    a = (0, M.jsx)(Cp, { type: `mobile`, onCodeHelp: e.onCodeHelp }),
+    i = Gf(),
+    a = (0, M.jsx)(Dp, { type: `mobile`, onCodeHelp: e.onCodeHelp }),
     o = i
       ? (0, M.jsx)(`div`, {
           style: { paddingBottom: `20px` },
-          children: (0, M.jsx)(Q, {
+          children: (0, M.jsx)(Z, {
             align: `center`,
             onClick: r,
             children: O.Localize(`#Login_EnterCodeInstead`),
           }),
         })
       : (0, M.jsx)(`div`, {
-          className: $u,
-          children: (0, M.jsx)(Q, {
+          className: rd,
+          children: (0, M.jsx)(Z, {
             align: `center`,
             onClick: r,
             children: O.Localize(`#Login_EnterCodeInstead`),
           }),
         });
-  return (0, M.jsx)(Ip, {
-    title: (0, M.jsx)(Lp, {}),
+  return (0, M.jsx)($, {
+    title: (0, M.jsx)(Bp, {}),
     compact: !0,
-    children: (0, M.jsxs)($, {
+    children: (0, M.jsxs)(Q, {
       gap: D.IN_STEAMUI ? 24 : 40,
       children: [
-        (0, M.jsx)(Dp, { type: t, accountName: n }),
-        (0, M.jsx)(Op, {}),
-        (0, M.jsxs)(`div`, { className: Qu, children: [o, a] }),
+        (0, M.jsx)(jp, { type: t, accountName: n }),
+        (0, M.jsx)(Mp, {}),
+        (0, M.jsxs)(`div`, { className: nd, children: [o, a] }),
       ],
     }),
   });
 }
-function Q(e) {
+function Z(e) {
   let { children: t, align: n, inline: r } = e,
-    i = (0, P.default)(Bu, n === `center` && `p1pxbjr1kTM-`);
+    i = (0, P.default)(Wu, n === `center` && `p1pxbjr1kTM-`);
   if (`href` in e) {
     let n = D.IN_STEAMUI ? `steam://openurl_external/${e.href}` : e.href;
     return (0, M.jsx)(`a`, { className: i, href: n, children: t });
@@ -11710,7 +11718,7 @@ function Q(e) {
     children: t,
   });
 }
-function Mp(e) {
+function Ip(e) {
   let { onSubmit: t, children: n, className: r } = e;
   return (0, M.jsx)(`form`, {
     onSubmit: (e) => (e.preventDefault(), t(), !1),
@@ -11718,7 +11726,7 @@ function Mp(e) {
     children: n,
   });
 }
-function $(e) {
+function Q(e) {
   let {
       alignItems: t,
       justifyContent: n,
@@ -11728,7 +11736,7 @@ function $(e) {
       children: o,
     } = e,
     s = (0, P.default)(
-      Hu,
+      Ku,
       t === `center` && `mQfJWqZo0U8-`,
       n === `center` && `h53Pyn--gk4-`,
       i,
@@ -11741,7 +11749,7 @@ function $(e) {
     children: o,
   });
 }
-function Np(e) {
+function Lp(e) {
   let { children: t, justifyContent: n, alignItems: r, className: i } = e;
   return (0, M.jsx)(`div`, {
     style: {
@@ -11754,22 +11762,22 @@ function Np(e) {
     children: t,
   });
 }
-function Pp(e) {
+function Rp(e) {
   let { onChange: t, backupCode: n = !1, ...r } = e;
-  return (0, M.jsx)(kd, {
-    length: iu(n),
+  return (0, M.jsx)(Nd, {
+    length: cu(n),
     backupCode: n,
     onChange: (e) => {
-      ((e = e.map((e) => e.toUpperCase())), au(e.join(``).trim(), n) && t(e));
+      ((e = e.map((e) => e.toUpperCase())), lu(e.join(``).trim(), n) && t(e));
     },
     autoFocus: !0,
     ...r,
     allowCharacter: (e) => /\w/g.test(e),
   });
 }
-function Fp(e) {
+function zp(e) {
   let { children: t, spacing: n = 0, align: r } = e;
-  return (0, M.jsx)($, {
+  return (0, M.jsx)(Q, {
     alignItems: r,
     children: j.Children.map(t, (e, t) =>
       e
@@ -11781,14 +11789,14 @@ function Fp(e) {
     )?.filter(Boolean),
   });
 }
-function Ip(e) {
+function $(e) {
   let { title: t, titleId: n, children: r, compact: i } = e,
-    a = Vf(),
+    a = Gf(),
     o = (0, j.useId)();
-  return (0, M.jsxs)($, {
+  return (0, M.jsxs)(Q, {
     gap: D.IN_STEAMUI ? 0 : 32,
     className: (0, P.default)(
-      gu,
+      bu,
       a && `rvRWTXNBcK4-`,
       i && `L35Fcv9fbYo-`,
       D.IN_STEAMUI && `IN_CLIENT`,
@@ -11796,43 +11804,43 @@ function Ip(e) {
     ariaLabelledBy: n ?? o,
     children: [
       typeof t == `string`
-        ? (0, M.jsx)(`div`, { className: ld, id: n ?? o, children: t })
+        ? (0, M.jsx)(`div`, { className: pd, id: n ?? o, children: t })
         : t,
-      (0, M.jsx)(`div`, { className: ud, children: r }),
+      (0, M.jsx)(`div`, { className: md, children: r }),
     ],
   });
 }
-function Lp(e) {
+function Bp(e) {
   let {
     realm: t = D.EREALM,
     launcherType: n = be()?.LAUNCHER_TYPE,
-    className: r = dd,
+    className: r = hd,
   } = e;
   return n === 8
     ? (0, M.jsx)(`div`, { className: r })
     : (0, M.jsxs)(`div`, {
-        className: fd,
+        className: gd,
         children: [
-          (0, M.jsx)(Rp, { onBack: e.onBack }),
+          (0, M.jsx)(Vp, { onBack: e.onBack }),
           t === a.k_ESteamRealmChina
-            ? (0, M.jsx)(Bp, { className: r })
-            : (0, M.jsx)(zp, { className: r }),
+            ? (0, M.jsx)(Up, { className: r })
+            : (0, M.jsx)(Hp, { className: r }),
           ` `,
         ],
       });
 }
-function Rp(e) {
+function Vp(e) {
   return e.onBack
     ? (0, M.jsx)(`button`, {
         type: `button`,
-        className: pd,
+        className: _d,
         onClick: e.onBack,
         "aria-label": O.Localize(`#Button_Back`),
-        children: (0, M.jsx)(jd, { className: md }),
+        children: (0, M.jsx)(Fd, { className: vd }),
       })
     : null;
 }
-function zp(e) {
+function Hp(e) {
   return (0, M.jsxs)(`svg`, {
     viewBox: `0 0 153 46`,
     fill: `none`,
@@ -11878,7 +11886,7 @@ function zp(e) {
     ],
   });
 }
-function Bp(e) {
+function Up(e) {
   return (0, M.jsxs)(`svg`, {
     viewBox: `0 0 232.73 46.07`,
     xmlns: `http://www.w3.org/2000/svg`,
@@ -11948,38 +11956,38 @@ function Bp(e) {
     ],
   });
 }
-function Vp() {
-  return (0, M.jsx)($, {
+function Wp() {
+  return (0, M.jsx)(Q, {
     alignItems: `center`,
     justifyContent: `center`,
-    children: (0, M.jsx)(lf, {}),
+    children: (0, M.jsx)(pf, {}),
   });
 }
-function Hp(e) {
+function Gp(e) {
   let t = (0, j.useRef)(e);
   ((t.current = e),
     (0, j.useEffect)(() => {
       new URLSearchParams(location.search).get(`need_password`) ||
         (t.current &&
-          Up(t.current).catch((e) => {
-            vl(`PerformRefresh exception`, e);
+          Kp(t.current).catch((e) => {
+            xl(`PerformRefresh exception`, e);
           }));
     }, [t]));
 }
-async function Up(e) {
+async function Kp(e) {
   let t = new FormData();
   t.append(`redir`, e);
   let n = `${D.LOGIN_BASE_URL}jwt/ajaxrefresh`,
-    r = await J.default.post(n, t, { timeout: 1e4, withCredentials: !0 });
+    r = await Cl.default.post(n, t, { timeout: 1e4, withCredentials: !0 });
   if (r.status !== 200 || !r?.data?.success) return !1;
   let { success: i, login_url: a, error: o, ...s } = r.data,
     c = new FormData();
   Object.entries(s).forEach(([e, t]) => c.append(e, t));
-  let l = await J.default.post(a, c),
+  let l = await Cl.default.post(a, c),
     u = l.status === 200 && l.data.result === 1;
   return (u && window.location.assign(e), u);
 }
-function Wp() {
+function qp() {
   let e = (0, j.useRef)(!0);
   return (
     (0, j.useEffect)(
@@ -11991,23 +11999,23 @@ function Wp() {
     (0, j.useCallback)(() => e.current, [e])
   );
 }
-var Gp = `_9-qRKyX6pp4-`;
-function Kp(e) {
+var Jp = `_9-qRKyX6pp4-`;
+function Yp(e) {
   let { redirectUrl: t = r.STATS_BASE_URL } = e,
     [n] = (0, j.useState)(
       new de(new ge(r.WEBAPI_BASE_URL)).GetAnonymousServiceTransport(),
     ),
     [i, a] = (0, j.useState)(!1);
   return (0, M.jsx)(`div`, {
-    className: Gp,
+    className: Jp,
     children: i
-      ? (0, M.jsx)(Hf, {})
-      : (0, M.jsx)(Uf, {
+      ? (0, M.jsx)(Kf, {})
+      : (0, M.jsx)(qf, {
           autoFocus: !0,
           transport: n,
           platform: 2,
           onComplete: (e) => {
-            e == Cl.k_PrimaryDomainFail ? a(!0) : window.location.assign(t);
+            e == Dl.k_PrimaryDomainFail ? a(!0) : window.location.assign(t);
           },
           redirectUrl: t,
           theme: `modal`,
@@ -12015,4 +12023,4 @@ function Kp(e) {
         }),
   });
 }
-export { Kp as default };
+export { Yp as default };

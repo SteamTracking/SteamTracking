@@ -151,6 +151,7 @@ function InitShowcaseEditor( strSelectID, iSlot )
 
 	g_rgShowcaseSelects.push( $Select );
 	$Select.data( 'lastval', -1 );
+	$Select.data( 'lastpurchaseid', -1 );
 }
 
 function OnSelectChange( $Previews, $PreviewsNone, $StyleCtn, $Select, iSlot )
@@ -160,6 +161,7 @@ function OnSelectChange( $Previews, $PreviewsNone, $StyleCtn, $Select, iSlot )
 
 	var eShowcase = $Select.val();
 	var eShowcasePrevious = $Select.data( 'lastval' );
+	var eShowcasePreviousPurchaseID = $Select.data( 'lastpurchaseid' );
 	var nShowcasePurchaseID = $Select.find(":selected").data( 'purchaseid' );
 
 	var nShowcaseSlot = $Select.data( 'slot' );
@@ -168,7 +170,7 @@ function OnSelectChange( $Previews, $PreviewsNone, $StyleCtn, $Select, iSlot )
 	var elemPurchaseID = parent.find( '#showcase_' + nShowcaseSlot + '_purchaseid' );
 	elemPurchaseID.val( nShowcasePurchaseID );
 
-	if ( eShowcase != eShowcasePrevious )
+	if ( eShowcase != eShowcasePrevious || eShowcasePreviousPurchaseID != nShowcasePurchaseID )
 	{
 		for ( var i = 0; i < g_rgShowcaseSelects.length; i++ )
 		{
@@ -176,7 +178,7 @@ function OnSelectChange( $Previews, $PreviewsNone, $StyleCtn, $Select, iSlot )
 			if ( $OtherSelect != $Select )
 			{
 				if ( eShowcasePrevious != 0 )
-					SetSelectOptionDisabled( $OtherSelect, eShowcasePrevious, nShowcasePurchaseID, false );
+					SetSelectOptionDisabled( $OtherSelect, eShowcasePrevious, eShowcasePreviousPurchaseID, false );
 				if ( eShowcase != 0 )
 					SetSelectOptionDisabled( $OtherSelect, eShowcase, nShowcasePurchaseID, true );
 			}
@@ -198,6 +200,7 @@ function OnSelectChange( $Previews, $PreviewsNone, $StyleCtn, $Select, iSlot )
 			$Previews.show();
 		}
 		$Select.data( 'lastval', eShowcase );
+		$Select.data( 'lastpurchaseid', nShowcasePurchaseID );
 	}
 }
 

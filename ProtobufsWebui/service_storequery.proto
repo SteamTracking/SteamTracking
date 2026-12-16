@@ -107,6 +107,7 @@ message CStoreQuery_Query_Request {
 	optional .StoreBrowseContext context = 3;
 	optional .StoreBrowseItemDataRequest data_request = 4;
 	optional string override_country_code = 5;
+	optional bool apply_user_preferences = 6;
 }
 
 message CStoreQuery_Query_Response {

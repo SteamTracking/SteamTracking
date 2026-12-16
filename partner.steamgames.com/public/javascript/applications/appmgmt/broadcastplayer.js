@@ -33,43 +33,41 @@ import {
   yt as ae,
 } from "./chunk~de7f2df91c.js";
 import {
-  $ as oe,
-  It as C,
-  Rt as se,
-  Y as ce,
-  Z as le,
-  ft as ue,
-  gt as de,
-  ht as w,
-  pt as T,
+  G as oe,
+  Ot as C,
+  U as se,
+  V as ce,
+  at as w,
+  ct as le,
+  it as ue,
+  jt as de,
+  st as T,
 } from "./chunk~25a6634263.js";
 import {
-  $i as fe,
-  Bn as pe,
-  Gr as E,
-  Hn as me,
-  Ji as he,
-  On as ge,
-  Qn as _e,
-  Tr as ve,
-  Vn as ye,
-  Wn as be,
-  Xr as xe,
-  Zn as Se,
-  Zr as Ce,
-  da as D,
-  ga as we,
-  la as Te,
-  ni as Ee,
-  qi as De,
-  ri as Oe,
-  ti as ke,
-  vr as Ae,
-  wn as je,
+  An as fe,
+  Ar as E,
+  Br as pe,
+  Fr as me,
+  Hr as he,
+  In as ge,
+  Ir as _e,
+  Ln as ve,
+  Mi as ye,
+  Mn as be,
+  Ni as xe,
+  On as Se,
+  Pn as Ce,
+  Ri as we,
+  Vr as Te,
+  jn as Ee,
+  rr as De,
+  ur as Oe,
+  wn as ke,
 } from "./chunk~1fa4b8f2ff.js";
-import { C as O, S as Me, x as Ne, y as Pe } from "./chunk~44f252525d.js";
-import { t as Fe } from "./chunk~9aa05d2c7d.js";
-import { _ as Ie } from "./chunk~e70aabe4d7.js";
+import { t as Ae } from "./chunk~9aa05d2c7d.js";
+import { i as je } from "./chunk~e70aabe4d7.js";
+import { C as D, O as Me, x as Ne } from "./chunk~31ad425656.js";
+import { C as O, S as Pe, x as Fe, y as Ie } from "./chunk~44f252525d.js";
 import { n as Le, r as Re } from "./chunk~90b9831ad2.js";
 import { t as ze } from "./chunk~aae8417744.js";
 import { o as Be } from "./chunk~fc8a9e4879.js";
@@ -192,7 +190,7 @@ var ut =
     },
   },
   ft = (function (e) {
-    Pe(t, e);
+    Ie(t, e);
     function t(t, n) {
       var r = e.call(this, t, n) || this;
       return (
@@ -227,7 +225,7 @@ var ut =
           (e.props.onExited && e.props.onExited(t),
           this.mounted &&
             this.setState(function (t) {
-              var n = Me({}, t.children);
+              var n = Pe({}, t.children);
               return (delete n[e.key], { children: n });
             }));
       }),
@@ -235,7 +233,7 @@ var ut =
         var e = this.props,
           t = e.component,
           n = e.childFactory,
-          r = Ne(e, [`component`, `childFactory`]),
+          r = Fe(e, [`component`, `childFactory`]),
           i = this.state.contextValue,
           a = ut(this.state.children).map(n);
         return (
@@ -477,13 +475,13 @@ var F = class extends Error {},
     m_peerConnection = null;
     m_strBroadcastSteamID = ``;
     m_ulWebRTCSessionID = ``;
-    m_schCandidateTimer = new w();
+    m_schCandidateTimer = new T();
     m_nHostCandidateGeneration = 0;
     m_nCandidateUpdateIntervalMS = 0;
-    m_listeners = new de();
+    m_listeners = new le();
     m_bFirstPlay = !0;
     m_bStatsViewVisible = !1;
-    m_schCaptureDisplayStatsTrigger = new w();
+    m_schCaptureDisplayStatsTrigger = new T();
     m_stats = new Qe();
     constructor(e) {
       (l(this), (this.m_elVideo = e));
@@ -1447,7 +1445,7 @@ async function It(e, t, n) {
 }
 var Lt = class {
     m_rtUnlockTime = 0;
-    m_schUnlockTimeout = new w();
+    m_schUnlockTimeout = new T();
     m_broadcast;
     m_video;
     UnlockH264(e, t) {
@@ -1462,17 +1460,17 @@ var Lt = class {
         : e.SetState(4, D(`#BroadcastWatch_MinBrowser`));
     }
     BCanUnlockH264() {
-      return T(`RemotePlay.UnlockH264`)
+      return w(`RemotePlay.UnlockH264`)
         ? (console.log(`Client supports direct H.264 unlock`), !0)
-        : T(`BrowserView.PostMessageToParent`)
+        : w(`BrowserView.PostMessageToParent`)
           ? (console.log(`Client supports browserview H.264 unlock`), !0)
           : (console.log(`Client does not support H.264 unlock`), !1);
     }
     RequestUnlockH264() {
-      T(`RemotePlay.UnlockH264`)
+      w(`RemotePlay.UnlockH264`)
         ? (console.log(`Requesting direct H.264 unlock`),
           SteamClient.RemotePlay.UnlockH264())
-        : T(`BrowserView.PostMessageToParent`)
+        : w(`BrowserView.PostMessageToParent`)
           ? (console.log(`Requesting browserview unlock`),
             SteamClient.BrowserView.PostMessageToParent(
               `UnlockH264Request`,
@@ -1509,8 +1507,8 @@ var Lt = class {
     m_eWatchState = 0;
     m_strStateDescription = ``;
     m_rgVideos = [];
-    m_schManifestTimeout = new w();
-    m_schHeartbeatTimeout = new w();
+    m_schManifestTimeout = new T();
+    m_schHeartbeatTimeout = new T();
     SetState(e, t = ``) {
       ((this.m_eWatchState = e),
         (this.m_strStateDescription = t),
@@ -1531,7 +1529,7 @@ var B = class {
   m_strThumbnailUrl = ``;
   m_nViewerCount = 0;
   m_bIsOnline = !1;
-  m_schUpdateTimeout = new w();
+  m_schUpdateTimeout = new T();
   m_nRefCount = 0;
   constructor(e) {
     (l(this), (this.m_steamIDBroadcast = e));
@@ -1575,7 +1573,7 @@ var Rt = class extends V {
     m_mapVODs = new Map();
     m_activeVideo = null;
     m_broadcastSettings = { nVolume: 1, bMuted: !1, ulViewerToken: `0` };
-    m_schSaveSettings = new w();
+    m_schSaveSettings = new T();
     m_broadcastInfos = {};
     constructor() {
       (l(this), this.LoadBroadcastSettings());
@@ -1689,7 +1687,7 @@ var Rt = class extends V {
         n &&
           (n.m_ulBroadcastID &&
             It(t, n.m_ulBroadcastID, this.m_broadcastSettings.ulViewerToken),
-          se(n.m_rgVideos, (t) => t == e),
+          de(n.m_rgVideos, (t) => t == e),
           this.RemoveBroadcastIfUnused(n)));
     }
     StartInfo(e) {
@@ -1914,7 +1912,7 @@ var Rt = class extends V {
     }
     async GetVODManifest(e, t) {
       e.SetState(2, ``);
-      let n = await Fe.fetchQuery(rt(e.m_nAppIDVOD)).catch((t) => {
+      let n = await Ae.fetchQuery(rt(e.m_nAppIDVOD)).catch((t) => {
         console.error(
           `BroadcastWatchStore:GetVODManifest: Failed to load VOD ` +
             e.m_nAppIDVOD,
@@ -2023,7 +2021,7 @@ var H = (function (e) {
   U = class {
     m_elVideo;
     m_player = null;
-    m_listeners = new de();
+    m_listeners = new le();
     m_gameDataParser = null;
     m_eWatchLocation = 0;
     m_bStartWithSubtitles = !1;
@@ -2148,7 +2146,7 @@ var H = (function (e) {
       return null;
     }
     SetSubtitles(e) {
-      let t = e ? Te[e] : -1;
+      let t = e ? Ne[e] : -1;
       this.m_player.SetSubtitles(t);
     }
     SetStartWithSubtitles(e) {
@@ -2601,7 +2599,7 @@ var Kt = O((e) => {
         className: `BroadcastVideoUserInputNeeded`,
         onClick: this.OnClick,
         children: [
-          (0, G.jsx)(Ce, {}),
+          (0, G.jsx)(_e, {}),
           (0, G.jsx)(`span`, {
             children: D(`#DASHPlayerControls_ClickToPlay`),
           }),
@@ -2625,7 +2623,7 @@ var Jt = class extends A.Component {
         (0, G.jsx)(`button`, {
           className: `dash_stat_close_button`,
           onClick: this.HideStats,
-          children: (0, G.jsx)(fe, {}),
+          children: (0, G.jsx)(we, {}),
         }),
         (0, G.jsxs)(`div`, {
           children: [
@@ -2924,9 +2922,9 @@ var K = class extends A.Component {
   }
   OnMouseUp(e) {
     (this.m_elClickListener?.removeEventListener(`mouseup`, this.OnMouseUp, !0),
-      le(this.m_elSettingsPanel, e.target) ||
+      se(this.m_elSettingsPanel, e.target) ||
         this.setState({ bSettingsOpen: !1 }),
-      le(this.m_elSubtitlesPanel.current, e.target) ||
+      se(this.m_elSubtitlesPanel.current, e.target) ||
         this.setState({ bSubtitlesOpen: !1 }));
   }
   bindSettingsButton(e) {
@@ -2957,7 +2955,7 @@ var K = class extends A.Component {
         (i = this.props.video.GetVideoRepresentations()),
         (a = i.map((e) =>
           (0, G.jsx)(
-            Se,
+            ge,
             {
               onClick: () => {
                 (this.props.video.SetVideoRepresentation(e),
@@ -2972,7 +2970,7 @@ var K = class extends A.Component {
         a.push(s),
         a.push(
           (0, G.jsxs)(
-            _e,
+            ve,
             {
               onClick: this.OnShowStats,
               children: [D(`#Broadcast_VideoContext_ToggleStats`), `	`],
@@ -2987,7 +2985,7 @@ var K = class extends A.Component {
         (a = []),
         a.push(
           (0, G.jsx)(
-            Se,
+            ge,
             {
               onClick: () => {
                 (this.props.video.SetSubtitles(null),
@@ -3006,7 +3004,7 @@ var K = class extends A.Component {
         let t = this.props.video.ListSubtitles()[e];
         a.push(
           (0, G.jsx)(
-            Se,
+            ge,
             {
               onClick: () => {
                 (this.props.video.SetSubtitles(t.language),
@@ -3033,7 +3031,7 @@ var K = class extends A.Component {
               `videoControlButton` + (c ? ` ClosedCaptionsActive` : ``),
             onClick: this.OnSubtitlesClick,
             ref: this.m_elSubtitlesButton,
-            children: (0, G.jsx)(Ae, {}),
+            children: (0, G.jsx)(De, {}),
           }),
         (0, G.jsx)(`div`, {
           className:
@@ -3041,7 +3039,7 @@ var K = class extends A.Component {
             (e ? ` VideoSettingsOpen` : ``),
           onClick: this.OnVideoControlClick,
           ref: this.bindSettingsButton,
-          children: (0, G.jsx)(Oe, {}),
+          children: (0, G.jsx)(he, {}),
         }),
         (0, G.jsx)(q, { video: n }),
         r &&
@@ -3101,7 +3099,7 @@ var Xt = !0,
     }
     k_nHideSliderTimeout = 1500;
     m_bShowSlider = Xt;
-    m_schHideSlider = new w();
+    m_schHideSlider = new T();
     m_bChildDragging = !1;
     m_bMouseOver = !1;
     componentWillUnmount() {
@@ -3157,7 +3155,7 @@ var Xt = !0,
               (0, G.jsx)(`div`, {
                 className: r,
                 onClick: this.ToggleMute,
-                children: (0, G.jsx)(he, {}),
+                children: (0, G.jsx)(xe, {}),
               }),
               (0, G.jsx)(J, { video: e, onDrag: this.OnChildDrag }),
             ],
@@ -3248,13 +3246,13 @@ var J = class extends A.Component {
 var Zt = 3200,
   Qt = 15,
   Y = class extends A.Component {
-    m_schHideControls = new w();
-    m_schUnmountControls = new w();
+    m_schHideControls = new T();
+    m_schUnmountControls = new T();
     m_elVideo = null;
     m_elBroadcastPlayer = null;
     m_bMouseDown = !1;
     m_elMouseDown = null;
-    m_listeners = new de();
+    m_listeners = new le();
     constructor(e) {
       (super(e),
         (this.state = {
@@ -3416,7 +3414,7 @@ var Zt = 3200,
     }
     OnContextMenu(e) {
       this.state.bFullscreen ||
-        (pe((0, G.jsx)(me, { children: this.GetContextMenuItems() }), e),
+        (fe((0, G.jsx)(be, { children: this.GetContextMenuItems() }), e),
         e.preventDefault());
     }
     ToggleStatsView(e) {
@@ -3441,7 +3439,7 @@ var Zt = 3200,
       return (
         e.push(
           (0, G.jsx)(
-            ye,
+            Ee,
             {
               bChecked: this.state.bShowStats,
               onSelected: (e) => {
@@ -3457,7 +3455,7 @@ var Zt = 3200,
           Number.parseInt(n.m_strAppId) != 7 &&
           e.push(
             (0, G.jsx)(
-              be,
+              Ce,
               {
                 onSelected: (e) => {
                   this.ShowStorePage(e);
@@ -3670,7 +3668,7 @@ var tn = class extends A.PureComponent {
         ? (0, G.jsx)(`div`, {
             className: `STV_BroadcastClose`,
             onClick: this.props.onClick,
-            children: (0, G.jsx)(fe, {}),
+            children: (0, G.jsx)(we, {}),
           })
         : null;
     }
@@ -3768,7 +3766,7 @@ var rn = O((e) => {
       return (0, G.jsx)(`div`, {
         className: `videoControlButton buttonPlayPause`,
         onClick: this.OnTogglePlayPause,
-        children: e ? (0, G.jsx)(Ce, {}) : (0, G.jsx)(xe, {}),
+        children: e ? (0, G.jsx)(_e, {}) : (0, G.jsx)(me, {}),
       });
     }
   };
@@ -3861,7 +3859,7 @@ var on = (e) =>
     onMouseDown: e.onMouseDown ? e.onMouseDown : void 0,
     children: (0, G.jsx)(`div`, {
       className: `timelineMarkerIcon`,
-      children: (0, G.jsx)(Ee, {}),
+      children: (0, G.jsx)(Te, {}),
     }),
   });
 function sn(e) {
@@ -4159,7 +4157,7 @@ var Q = class extends A.Component {
                     className: `STV_timelineGrabber` + h,
                     children: (0, G.jsx)(`div`, {
                       className: `STV_timelineGrabberArrow`,
-                      children: (0, G.jsx)(ke, {}),
+                      children: (0, G.jsx)(pe, {}),
                     }),
                   }),
                 }),
@@ -4253,8 +4251,8 @@ var cn = class extends A.Component {
                     (0, G.jsxs)(`div`, {
                       className: `BroadcastDetailsHeader_ViewerCount`,
                       children: [
-                        (0, G.jsx)(De, {}),
-                        we(`#Broadcast_ViewerCount`, t),
+                        (0, G.jsx)(ye, {}),
+                        Me(`#Broadcast_ViewerCount`, t),
                       ],
                     }),
                 ],
@@ -4273,7 +4271,7 @@ var cn = class extends A.Component {
         }),
         i && (0, G.jsx)(Wt, { gidEvent: P.gidEvent }),
         r &&
-          (0, G.jsx)(Ie, {
+          (0, G.jsx)(je, {
             id:
               P.bValid && P.stream && P.stream[e.m_steamIDBroadcast]
                 ? P.appID
@@ -4291,12 +4289,12 @@ var ln = class extends A.Component {
     let { options: t, value: n, onChange: r } = this.props,
       i = Object.keys(t).map((e) =>
         (0, G.jsx)(
-          ye,
+          Ee,
           { onSelected: () => r(e), bChecked: e === n, children: D(t[e]) },
           e,
         ),
       );
-    pe((0, G.jsx)(me, { children: i }), e);
+    fe((0, G.jsx)(be, { children: i }), e);
   }
   render() {
     let { value: e, options: t } = this.props,
@@ -4308,7 +4306,7 @@ var ln = class extends A.Component {
         (0, G.jsxs)(`span`, { children: [`\xA0- `, D(n)] }),
         (0, G.jsx)(`div`, {
           className: `ContextMenuButton`,
-          children: (0, G.jsx)(ve, {}),
+          children: (0, G.jsx)(Oe, {}),
         }),
       ],
     });
@@ -4388,9 +4386,9 @@ var $ = class extends A.Component {
           children: [
             !this.props.editMode && this.props.linkRegions
               ? this.props.linkRegions.map((e) => {
-                  let t = ge(e.url);
+                  let t = Se(e.url);
                   return (0, G.jsx)(
-                    je,
+                    ke,
                     {
                       href: e.url,
                       bForceExternal: t,

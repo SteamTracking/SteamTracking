@@ -12,11 +12,11 @@ import {
 } from "./chunk~de7f2df91c.js";
 import { t as s } from "./chunk~25a6634263.js";
 import { a as c, t as l } from "./chunk~68b7e78d68.js";
-import { Ra as u, Va as d, da as f } from "./chunk~1fa4b8f2ff.js";
-import { n as p } from "./chunk~f8b6a4beb3.js";
-import { t as m } from "./chunk~ede3e357a2.js";
-import { t as h } from "./chunk~9aa05d2c7d.js";
-import { t as g } from "./chunk~4406a7b793.js";
+import { n as u } from "./chunk~f8b6a4beb3.js";
+import { t as d } from "./chunk~ede3e357a2.js";
+import { t as f } from "./chunk~9aa05d2c7d.js";
+import { t as p } from "./chunk~4406a7b793.js";
+import { $ as m, C as h, X as g } from "./chunk~31ad425656.js";
 import "./chunk~a6b9ae1345.js";
 import { n as _, t as v } from "./chunk~0278ae6236.js";
 import { c as y } from "./chunk~f25232ab1e.js";
@@ -160,7 +160,7 @@ var x = i(t()),
           return e.Localize(t, this.m_mapRichPresence);
         }
       } else if (this.HasStateFlag(8))
-        return f(`#PersonaStateRemotePlayTogether`);
+        return h(`#PersonaStateRemotePlayTogether`);
       return ``;
     }
     GetCurrentGameStatus() {
@@ -178,13 +178,13 @@ var x = i(t()),
       return ((t *= n > 86400 ? e : n > 2 * e ? 60 : 15), t);
     }
     GetOfflineStatusTime() {
-      if (this.last_seen_online == 0) return f(`#PersonaStateOffline`);
+      if (this.last_seen_online == 0) return h(`#PersonaStateOffline`);
       let e = this.GetOfflineStatusUpdateRate();
-      (!a.IN_MOBILE || e <= 60) && d(e);
+      (!a.IN_MOBILE || e <= 60) && m(e);
       let t = b.CMInterface.GetServerRTime32() - this.last_seen_online;
       return t < 60
-        ? f(`#PersonaStateLastSeen_JustNow`)
-        : f(`#PersonaStateLastSeen`, u(t));
+        ? h(`#PersonaStateLastSeen_JustNow`)
+        : h(`#PersonaStateLastSeen`, g(t));
     }
     GetLocalizedOnlineStatus() {
       switch (this.m_ePersonaState) {
@@ -192,17 +192,17 @@ var x = i(t()),
         case 7:
           return this.GetOfflineStatusTime();
         case 1:
-          return f(`#PersonaStateOnline`);
+          return h(`#PersonaStateOnline`);
         case 2:
-          return f(`#PersonaStateBusy`);
+          return h(`#PersonaStateBusy`);
         case 3:
-          return f(`#PersonaStateAway`);
+          return h(`#PersonaStateAway`);
         case 4:
-          return f(`#PersonaStateSnooze`);
+          return h(`#PersonaStateSnooze`);
         case 5:
-          return f(`#PersonaStateLookingToTrade`);
+          return h(`#PersonaStateLookingToTrade`);
         case 6:
-          return f(`#PersonaStateLookingToPlay`);
+          return h(`#PersonaStateLookingToPlay`);
         default:
           return ``;
       }
@@ -292,7 +292,7 @@ var x = i(t()),
   e([n], S.prototype, `m_bCommunityBanned`, void 0),
   e([n], S.prototype, `m_eGamingDeviceType`, void 0),
   e([n], S.prototype, `m_bNameInitialized`, void 0));
-var C = i(g(), 1);
+var C = i(p(), 1);
 function w(e, t) {
   return new C.default(
     async (t) => {
@@ -317,9 +317,9 @@ function T(e) {
   return l(`PlayerLinkDetails`, () => w(e));
 }
 function E(e) {
-  let t = p(),
+  let t = u(),
     n = x.useContext(A);
-  return m(j(n, t, e));
+  return d(j(n, t, e));
 }
 function D(e) {
   let t = x.useRef(void 0),
@@ -332,12 +332,12 @@ function D(e) {
       { ...n, data: t.current });
 }
 function O(e) {
-  let t = p(),
+  let t = u(),
     n = x.useContext(A);
   return c({ queries: e.map((e) => j(n, t, e)) });
 }
 function k(e) {
-  return h.getQueryData([`PlayerSummary`, e]);
+  return f.getQueryData([`PlayerSummary`, e]);
 }
 var A = x.createContext({
   loadPersonaState: async (e, t) => {

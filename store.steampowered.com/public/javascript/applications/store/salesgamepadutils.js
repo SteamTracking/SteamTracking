@@ -4,30 +4,30 @@
 import { A as e, C as t, g as n, h as r } from "./chunk~4eed35ad1f.js";
 import { t as i } from "./chunk~4c13037b22.js";
 import {
-  Ib as a,
-  Kc as o,
-  Ku as s,
-  Wv as c,
-  el as l,
-  ex as u,
-  in as d,
-  lS as f,
-  od as p,
-  ox as m,
+  OS as a,
+  Td as o,
+  Tx as s,
+  _l as c,
+  gn as l,
+  ld as u,
+  ll as d,
+  ly as f,
+  tx as p,
+  yx as m,
 } from "./main.js";
-function h(e, t, n, c, u, d) {
+function h(e, t, n, o, s, l) {
   if (!n) return;
   if (!r(e.item_type)) {
-    f(!1, `StoreItemWidgetSalePageAction: unexpected type: ` + e.item_type);
+    a(!1, `StoreItemWidgetSalePageAction: unexpected type: ` + e.item_type);
     return;
   }
-  let p = o(`${i(e, c)}${u ? `?${u}` : ``}`, t);
+  let f = d(`${i(e, o)}${s ? `?${s}` : ``}`, t);
   return {
     onClick: (e) => {
-      let t = s(e) || window;
-      d ? d(e) : p.startsWith(`steam://`) || (t.location.href = l(p));
+      let t = u(e) || window;
+      l ? l(e) : f.startsWith(`steam://`) || (t.location.href = c(f));
     },
-    onOKActionDescription: a.Localize(`#Sale_Gamepad_Action_Select`),
+    onOKActionDescription: p.Localize(`#Sale_Gamepad_Action_Select`),
   };
 }
 function g(e) {
@@ -43,20 +43,20 @@ function g(e) {
     }
 }
 function _(r) {
-  let i = u(),
-    { data: o } = c(i ? r : void 0),
-    s = g(o),
-    l = !!d(s),
-    { bIsOwned: f } = t(e(s)),
-    h = p(),
-    { mutate: _ } = n(s, !l, h),
-    v = !!f && o?.type != 10;
-  return !i || !m.logged_in || !s || v
+  let i = m(),
+    { data: a } = f(i ? r : void 0),
+    c = g(a),
+    u = !!l(c),
+    { bIsOwned: d } = t(e(c)),
+    h = o(),
+    { mutate: _ } = n(c, !u, h),
+    v = !!d && a?.type != 10;
+  return !i || !s.logged_in || !c || v
     ? {}
     : {
         onOptionsButton: () => _(),
-        onOptionsActionDescription: a.Localize(
-          l ? `#Sale_RemoveFromWishlist` : `#Sale_AddToWishlist`,
+        onOptionsActionDescription: p.Localize(
+          u ? `#Sale_RemoveFromWishlist` : `#Sale_AddToWishlist`,
         ),
       };
 }

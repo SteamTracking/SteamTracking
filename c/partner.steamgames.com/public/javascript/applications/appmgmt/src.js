@@ -1,4 +1,4 @@
-import { _, _, _, _, _, _, _, _, _, _ } from "./chunk~de7f2df91c.js";
+import { _, _, _, _, _, _, _, _, _ } from "./chunk~de7f2df91c.js";
 function _(_, _ = 0, _ = Math.random) {
   if (_?.length > 1) {
     let _ = _ > 0 ? Math.min(_, _.length) : _.length;
@@ -85,6 +85,9 @@ function _(_, _, _ = !0) {
           return _ == _ ? 0 : _ ? (_ < _ ? -1 : 1) : _ > _ ? -1 : 1;
         });
 }
+function _(_) {
+  return _.filter((_) => _ != null);
+}
 function _(_, _, _) {
   return {
     get() {
@@ -167,8 +170,6 @@ var _ = class {
           : (window.classNames = _);
     })();
   }),
-  _ = _(_(), 1),
-  _ = _(_(), 1),
   _ = class {
     m_sName;
     m_fnIdGenerator = void 0;
@@ -431,40 +432,41 @@ function _(_, _, _, _, _, _, ..._) {
   (window.EnableSteamConsole = (_ = !0) =>
     _.Get().SetDebugLogEnabled(`SteamClient`, _)));
 var _ = (function (_) {
-  return (
-    (_[(_.INVALID = 0)] = `INVALID`),
-    (_[(_._ = 1)] = `OK`),
-    (_[(_.CANCEL = 2)] = `CANCEL`),
-    (_[(_.SECONDARY = 3)] = `SECONDARY`),
-    (_[(_.OPTIONS = 4)] = `OPTIONS`),
-    (_[(_.BUMPER_LEFT = 5)] = `BUMPER_LEFT`),
-    (_[(_.BUMPER_RIGHT = 6)] = `BUMPER_RIGHT`),
-    (_[(_.TRIGGER_LEFT = 7)] = `TRIGGER_LEFT`),
-    (_[(_.TRIGGER_RIGHT = 8)] = `TRIGGER_RIGHT`),
-    (_[(_.DIR_UP = 9)] = `DIR_UP`),
-    (_[(_.DIR_DOWN = 10)] = `DIR_DOWN`),
-    (_[(_.DIR_LEFT = 11)] = `DIR_LEFT`),
-    (_[(_.DIR_RIGHT = 12)] = `DIR_RIGHT`),
-    (_[(_.SELECT = 13)] = `SELECT`),
-    (_[(_.START = 14)] = `START`),
-    (_[(_.LSTICK_CLICK = 15)] = `LSTICK_CLICK`),
-    (_[(_.RSTICK_CLICK = 16)] = `RSTICK_CLICK`),
-    (_[(_.LSTICK_TOUCH = 17)] = `LSTICK_TOUCH`),
-    (_[(_.RSTICK_TOUCH = 18)] = `RSTICK_TOUCH`),
-    (_[(_.LPAD_TOUCH = 19)] = `LPAD_TOUCH`),
-    (_[(_.LPAD_CLICK = 20)] = `LPAD_CLICK`),
-    (_[(_.RPAD_TOUCH = 21)] = `RPAD_TOUCH`),
-    (_[(_.RPAD_CLICK = 22)] = `RPAD_CLICK`),
-    (_[(_.REAR_LEFT_UPPER = 23)] = `REAR_LEFT_UPPER`),
-    (_[(_.REAR_LEFT_LOWER = 24)] = `REAR_LEFT_LOWER`),
-    (_[(_.REAR_RIGHT_UPPER = 25)] = `REAR_RIGHT_UPPER`),
-    (_[(_.REAR_RIGHT_LOWER = 26)] = `REAR_RIGHT_LOWER`),
-    (_[(_.STEAM_GUIDE = 27)] = `STEAM_GUIDE`),
-    (_[(_.STEAM_QUICK_MENU = 28)] = `STEAM_QUICK_MENU`),
-    (_[(_.DUMMY_INPUT = 29)] = `DUMMY_INPUT`),
-    _
-  );
-})({});
+    return (
+      (_[(_.INVALID = 0)] = `INVALID`),
+      (_[(_._ = 1)] = `OK`),
+      (_[(_.CANCEL = 2)] = `CANCEL`),
+      (_[(_.SECONDARY = 3)] = `SECONDARY`),
+      (_[(_.OPTIONS = 4)] = `OPTIONS`),
+      (_[(_.BUMPER_LEFT = 5)] = `BUMPER_LEFT`),
+      (_[(_.BUMPER_RIGHT = 6)] = `BUMPER_RIGHT`),
+      (_[(_.TRIGGER_LEFT = 7)] = `TRIGGER_LEFT`),
+      (_[(_.TRIGGER_RIGHT = 8)] = `TRIGGER_RIGHT`),
+      (_[(_.DIR_UP = 9)] = `DIR_UP`),
+      (_[(_.DIR_DOWN = 10)] = `DIR_DOWN`),
+      (_[(_.DIR_LEFT = 11)] = `DIR_LEFT`),
+      (_[(_.DIR_RIGHT = 12)] = `DIR_RIGHT`),
+      (_[(_.SELECT = 13)] = `SELECT`),
+      (_[(_.START = 14)] = `START`),
+      (_[(_.LSTICK_CLICK = 15)] = `LSTICK_CLICK`),
+      (_[(_.RSTICK_CLICK = 16)] = `RSTICK_CLICK`),
+      (_[(_.LSTICK_TOUCH = 17)] = `LSTICK_TOUCH`),
+      (_[(_.RSTICK_TOUCH = 18)] = `RSTICK_TOUCH`),
+      (_[(_.LPAD_TOUCH = 19)] = `LPAD_TOUCH`),
+      (_[(_.LPAD_CLICK = 20)] = `LPAD_CLICK`),
+      (_[(_.RPAD_TOUCH = 21)] = `RPAD_TOUCH`),
+      (_[(_.RPAD_CLICK = 22)] = `RPAD_CLICK`),
+      (_[(_.REAR_LEFT_UPPER = 23)] = `REAR_LEFT_UPPER`),
+      (_[(_.REAR_LEFT_LOWER = 24)] = `REAR_LEFT_LOWER`),
+      (_[(_.REAR_RIGHT_UPPER = 25)] = `REAR_RIGHT_UPPER`),
+      (_[(_.REAR_RIGHT_LOWER = 26)] = `REAR_RIGHT_LOWER`),
+      (_[(_.STEAM_GUIDE = 27)] = `STEAM_GUIDE`),
+      (_[(_.STEAM_QUICK_MENU = 28)] = `STEAM_QUICK_MENU`),
+      (_[(_.DUMMY_INPUT = 29)] = `DUMMY_INPUT`),
+      _
+    );
+  })({}),
+  _ = _(_(), 1);
 function _(_, _) {
   _ != null &&
     (typeof _ == `function` ? _(_) : `current` in _ && (_.current = _));
@@ -595,8 +597,7 @@ function _(_) {
     _
   );
 }
-var _ = _(),
-  _ = new _(`FocusHistory`),
+var _ = new _(`FocusHistory`),
   _ = _.Debug,
   _ = class _ {
     m_root;
@@ -3115,6 +3116,7 @@ var _ = (function (_) {
       this.m_fnCallbackOnSuppressSound.Dispatch();
     }
   })(),
+  _ = _(),
   _ = new _(`GamepadEvents`).Debug;
 function _(_, _, _) {
   (_ === void 0 &&
@@ -3528,7 +3530,8 @@ function _(_) {
 function _() {
   return _.useContext(_);
 }
-var _ = _.createContext(null),
+var _ = _(_(), 1),
+  _ = _.createContext(null),
   _ = _.createContext(_);
 function _(_, _) {
   let _ = _.useRef(null);
@@ -3829,54 +3832,6 @@ function _(_) {
     return _(_, _, _, _);
   });
 }
-function _() {
-  return _.createRef();
-}
-var _ = _(`div`, {
-    bDOMElementFocusByDefault: !1,
-  }),
-  _ = _(`button`, {
-    bActivateByDefault: (_) => _.type === `submit`,
-  }),
-  _ = _(`a`, {
-    bActivateByDefault: !0,
-    bDOMElementFocusByDefault: !1,
-  }),
-  _ = _.forwardRef(function (_, _) {
-    let { href: _ = `#`, ..._ } = _;
-    return (0, _.jsx)(_, {
-      ref: _,
-      href: _,
-      ..._,
-    });
-  }),
-  _ = _(`input`),
-  _ = _(`textarea`);
-(_(`img`, {
-  bDOMElementFocusByDefault: !1,
-}),
-  _(`label`, {
-    bActivateByDefault: !0,
-    bDOMElementFocusByDefault: !1,
-  }),
-  _(`section`, {
-    bFocusableByDefault: !1,
-  }),
-  _(`form`, {
-    bFocusableByDefault: !1,
-  }));
-var _ = _(`summary`, {
-  bActivateByDefault: !0,
-});
-_(`details`, {
-  bFocusableByDefault: !1,
-});
-function _(_, _, _ = !1) {
-  _.useEffect(() => {
-    let _ = _.current;
-    _ && (_ ? _.Activate(_) : _.Deactivate());
-  }, [_, _, _]);
-}
 var _ = _(_());
 function _(_, _, _) {
   return _.createPortal(
@@ -3891,171 +3846,7 @@ function _(_, _, _) {
     _,
   );
 }
-function _(_) {
-  return function (_) {
-    return (0, _.jsx)(_, {
-      children: (0, _.jsx)(_, {
-        ..._,
-      }),
-    });
-  };
-}
-var _ = class extends _.Component {
-  state = {};
-  constructor(_) {
-    (super(_), (this.state.lastErrorKey = _.errorKey));
-  }
-  componentDidCatch(_, _) {
-    (_()
-      .ReportError(_, {
-        strComponentStack: _.componentStack || void 0,
-      })
-      .then(
-        (_) =>
-          _ &&
-          this.setState({
-            identifierHash: _.identifierHash,
-          }),
-      ),
-      this.setState({
-        error: {
-          error: _,
-          info: _,
-        },
-        lastErrorKey: this.props.errorKey,
-      }));
-  }
-  Reset() {
-    this.setState({
-      error: void 0,
-    });
-  }
-  render() {
-    let { children: _, fallback: _, errorKey: _ } = this.props,
-      { error: _, identifierHash: _, lastErrorKey: _ } = this.state;
-    return _ && _ == _
-      ? _ === void 0
-        ? _().reporting_enabled
-          ? (0, _.jsx)(_, {
-              error: _,
-              identifierHash: _,
-              store: _(),
-              onRefresh: this.Reset,
-            })
-          : (0, _.jsx)(_, {
-              error: _,
-              onDismiss: this.Reset,
-            })
-        : typeof _ == `function`
-          ? _(_.error)
-          : _
-      : _ || null;
-  }
-};
-_([_], _.prototype, `Reset`, null);
-var _ = ({ error: _, onDismiss: _ }) => {
-    let _ = _.error ? _.error.stack : `Stack missing`,
-      _ = _.info ? _.info.componentStack : ``,
-      _ = (_.error && _.error.message) || `unknown error`;
-    return (0, _.jsxs)(_, {
-      children: [
-        (0, _.jsxs)(_, {
-          children: [`Error: "`, _, `"`],
-        }),
-        `\xA0\xA0\xA0`,
-        (0, _.jsx)(_, {
-          onClick: _,
-          children: `(x) Dismiss`,
-        }),
-        (0, _.jsx)(`br`, {}),
-        (0, _.jsx)(_, {
-          children: _,
-        }),
-        (0, _.jsxs)(_, {
-          children: [`The error occurred while rendering:`, _],
-        }),
-      ],
-    });
-  },
-  _ = (_) => {
-    let { error: _, onRefresh: _, identifierHash: _, store: _ } = _,
-      _ = (_.error && _.error.message) || `unknown error`,
-      _ = `${_.product}_${_.version}_${_}`;
-    return (0, _.jsxs)(_, {
-      children: [
-        (0, _.jsxs)(_, {
-          children: [
-            `Something went wrong while displaying this content. `,
-            (0, _.jsx)(_, {
-              onClick: _,
-              children: `Refresh`,
-            }),
-          ],
-        }),
-        (0, _.jsxs)(_, {
-          children: [`Error Reference: `, _],
-        }),
-        (0, _.jsx)(_, {
-          children: _,
-        }),
-      ],
-    });
-  },
-  _ = ({ onClick: _, children: _ }) => {
-    let _ = _.useRef(null),
-      _ = _();
-    return (
-      _.useEffect(() => {
-        let _ = _.current;
-        _ && _ && !_.NavTree().GetLastFocusedNode() && _.TakeFocus();
-      }, [_]),
-      (0, _.jsx)(_, {
-        navRef: _,
-        style: {
-          color: `inherit`,
-          textDecoration: `underline`,
-          cursor: `pointer`,
-        },
-        onClick: (_) => {
-          (_.preventDefault(), _());
-        },
-        children: _,
-      })
-    );
-  },
-  _ = ({ children: _ }) =>
-    (0, _.jsx)(`div`, {
-      style: {
-        overflow: `auto`,
-        marginLeft: `15px`,
-        color: `white`,
-        fontSize: `16px`,
-        userSelect: `auto`,
-        backgroundColor: `black`,
-      },
-      className: `ErrorBoundary`,
-      children: _,
-    }),
-  _ = ({ children: _ }) =>
-    (0, _.jsx)(`h1`, {
-      style: {
-        fontSize: `20px`,
-        display: `inline-block`,
-        marginTop: `15px`,
-        userSelect: `auto`,
-      },
-      children: _,
-    }),
-  _ = ({ children: _ }) =>
-    (0, _.jsx)(`pre`, {
-      style: {
-        marginTop: `15px`,
-        opacity: 0.7,
-        userSelect: `auto`,
-      },
-      children: _,
-    }),
-  _ = null;
+var _ = null;
 try {
   _ = new WebAssembly.Instance(
     new WebAssembly.Module(

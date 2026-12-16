@@ -3,7 +3,7 @@
 
 import { o as e } from "./chunk~f025431ab0.js";
 import { It as t, dt as n } from "./chunk~01cfc309bf.js";
-import { Hc as r, yt as i } from "./main.js";
+import { St as r, al as i } from "./main.js";
 var a = e(t(), 1),
   o = n(),
   s = a.createContext({ enabled: !0 });
@@ -60,7 +60,7 @@ function l(e) {
     (r !== void 0 || e !== void 0) && (S = { ...f, minHeight: r, minWidth: e });
   }
   let C = b ? `repeated` : `once`,
-    w = (0, o.jsx)(i, {
+    w = (0, o.jsx)(r, {
       containerRef: y,
       style: S,
       ...h,
@@ -70,7 +70,7 @@ function l(e) {
     });
   return (
     c &&
-      (w = (0, o.jsx)(r, {
+      (w = (0, o.jsx)(i, {
         focusableIfEmpty: !0,
         style: { height: `100%` },
         fnCanTakeFocus: l && _.bRenderChildren ? u : void 0,

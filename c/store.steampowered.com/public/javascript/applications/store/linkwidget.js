@@ -24,6 +24,7 @@ import {
   _,
   _,
   _,
+  _,
 } from "./chunk~6b8ddcaac8.js";
 import { _, _, _, _, _, _, _, _, _ } from "./chunk~f57d770d64.js";
 import { _ } from "./chunk~961c06e93e.js";
@@ -32,7 +33,6 @@ import { _ } from "./chunk~5adf866415.js";
 import { _ } from "./chunk~2f085f1384.js";
 import { _, _ } from "./chunk~f4c928a27a.js";
 import { _ } from "./chunk~eefd71512b.js";
-import { _ } from "./chunk~e867464c75.js";
 import { _ } from "./chunk~4e9767668d.js";
 import { _, _, _ } from "./chunk~2f8c67b4de.js";
 import { _ } from "./chunk~618fb52a90.js";
@@ -41,6 +41,7 @@ import { _ } from "./chunk~710e3cfd2f.js";
 import { _, _ } from "./chunk~3ea79bd96d.js";
 import { _, _ } from "./chunk~3720b337f3.js";
 import {
+  _,
   _,
   _,
   _,
@@ -1170,12 +1171,15 @@ function _(_) {
 var _ = `partnereventaction/eventsummaries`;
 function _(_) {
   let _ = new Map();
-  for (let _ of _)
-    _.has(_.strEventGID) ||
-      _.set(_.strEventGID, {
+  for (let _ of _) {
+    let _ = _(_);
+    _.has(_) ||
+      _.set(_, {
         clanAccountID: _.clanAccountID,
         strEventGID: _.strEventGID,
+        bAnnouncementGID: _.bAnnouncementGID,
       });
+  }
   return [..._.values()].sort(
     (_, _) =>
       _.strEventGID.length - _.strEventGID.length ||
@@ -1183,9 +1187,10 @@ function _(_) {
   );
 }
 function _(_) {
-  return _(_)
-    .map((_) => `${_.clanAccountID}:${_.strEventGID}`)
-    .join(`,`);
+  return `${_.clanAccountID}:${_.strEventGID}${_.bAnnouncementGID ? `:a` : ``}`;
+}
+function _(_) {
+  return _(_).map(_).join(`,`);
 }
 function _(_) {
   let _ = new URLSearchParams();
@@ -1243,7 +1248,7 @@ function _(_) {
       ? (0, _.jsx)(_.Fragment, {
           children: _[0],
         })
-      : !_ || _
+      : !_ || _ || !_(_)
         ? (0, _.jsx)(`div`, {
             className: _,
             children: _.map((_, _) =>

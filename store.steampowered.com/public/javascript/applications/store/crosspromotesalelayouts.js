@@ -4,16 +4,16 @@
 import { o as e } from "./chunk~f025431ab0.js";
 import { It as t, ct as n, dt as r } from "./chunk~01cfc309bf.js";
 import {
-  $ as i,
-  H as a,
-  Ks as o,
-  V as s,
-  Y as c,
-  fn as l,
-  i as u,
-  jn as d,
-  mr as f,
-  qs as p,
+  G as i,
+  Pn as a,
+  Q as o,
+  W as s,
+  Xs as c,
+  Ys as l,
+  _r as u,
+  hn as d,
+  i as f,
+  nt as p,
   u as m,
 } from "./chunk~6b8ddcaac8.js";
 import { it as h, k as g } from "./chunk~f57d770d64.js";
@@ -24,28 +24,28 @@ import { f as re } from "./chunk~618fb52a90.js";
 import { r as ie } from "./chunk~e70aabe4d7.js";
 import { n as ae } from "./chunk~710e3cfd2f.js";
 import {
-  Fc as b,
-  Hc as x,
-  Ib as S,
-  Kr as C,
-  Ol as oe,
-  Tv as se,
-  Vc as ce,
-  Zi as le,
-  bv as ue,
-  ex as de,
-  fb as fe,
-  la as pe,
-  ox as w,
-  rx as T,
-  sa as me,
-  sb as E,
+  Eb as b,
+  Gl as oe,
+  Qc as x,
+  Sa as se,
+  Sx as S,
+  Tx as C,
+  Wv as ce,
+  al as w,
+  ba as le,
+  ii as T,
+  il as ue,
+  jb as de,
+  tx as E,
+  ua as fe,
+  yx as pe,
+  zv as me,
 } from "./main.js";
 var D = e(t(), 1);
 function O(e, t) {
   return !t || t.startsWith(`https://`) || t.startsWith(`http://`)
     ? t
-    : `${T.CLAN_CDN_ASSET_URL}images/clan/${e}/${t}`;
+    : `${S.CLAN_CDN_ASSET_URL}images/clan/${e}/${t}`;
 }
 var k = `poster`,
   he = `${k}.avif`,
@@ -64,7 +64,7 @@ function ve(e, t) {
         strEventGID: ``,
         strName: e.name ?? ``,
         strCapsuleURL: e.avatar_url_full_size || void 0,
-        strSaleURL: p(e, t === `creator` ? null : t),
+        strSaleURL: c(e, t === `creator` ? null : t),
         eCreatorRole: t,
         rgCreatorAppIDs: e.appids,
       };
@@ -79,7 +79,7 @@ function ye(e) {
     rtEndTime: e.rtime32_end_time || void 0,
     strSummary: e.summary || void 0,
     strCapsuleURL: M(e),
-    strSaleURL: e.store_path ? T.STORE_BASE_URL + e.store_path : void 0,
+    strSaleURL: e.store_path ? S.STORE_BASE_URL + e.store_path : void 0,
     strBackgroundURL: O(e.clan_accountid, t?.background_image),
     strScrimColor: t?.scrim_color || void 0,
     strLogoURL: j(e.clan_accountid, t?.logo?.image),
@@ -103,7 +103,7 @@ function A(e, t) {
       e.jsondata.sale_cross_promo_carousel_background?.image,
     ),
     strScrimColor: e.jsondata.sale_cross_promo_scrim_color || void 0,
-    strLogoURL: c(e, t),
+    strLogoURL: o(e, t),
     eDesktopLayout:
       e.jsondata.sale_cross_promo_desktop_layout === `logo_top`
         ? `logo_top`
@@ -124,36 +124,36 @@ function N(e) {
   return (e ?? []).slice(0, 48).map((e) => ({ appid: e }));
 }
 function P(e) {
-  return s(e) ? (i(e)[0]?.capsules ?? []).flatMap((e) => f(e) ?? []) : [];
+  return s(e) ? (p(e)[0]?.capsules ?? []).flatMap((e) => u(e) ?? []) : [];
 }
 function be(e, t) {
-  let r = ue(),
-    i = n({
+  let r = me(),
+    a = n({
       queries: e.map((e) => {
         let n = s(e),
-          r = o(n);
+          r = l(n);
         return t ? { ...r, enabled: !1 } : r;
       }),
     }),
-    c = e.map(P),
-    l = n({
-      queries: c.flat().map((e) => {
-        let n = se(r, e);
+    o = e.map(P),
+    c = n({
+      queries: o.flat().map((e) => {
+        let n = ce(r, e);
         return t ? { ...n, enabled: !1 } : n;
       }),
     }),
     u = 0;
   return e.map((e, t) => {
-    let n = c[t].length,
-      r = l.slice(u, u + n);
+    let n = o[t].length,
+      r = c.slice(u, u + n);
     u += n;
-    let o = s(e);
-    if (!o) return { data: void 0, bPending: !1 };
-    let d = i[t];
+    let l = s(e);
+    if (!l) return { data: void 0, bPending: !1 };
+    let d = a[t];
     if (d.isPending || r.some((e) => e.isPending))
       return { data: void 0, bPending: !0 };
-    let f = a(
-      o,
+    let f = i(
+      l,
       r.map((e) => e.data),
     );
     return { data: ve(d.data, f), bPending: !1 };
@@ -291,13 +291,13 @@ function U(e) {
     children: (0, z.jsx)(W, {
       saleEvent: t,
       bShowExploreHint: s,
-      strCreatorSubtitle: a.default_subtitle ? E(a.default_subtitle) : void 0,
+      strCreatorSubtitle: a.default_subtitle ? b(a.default_subtitle) : void 0,
       bExploreHintInHeading: l,
       strExploreLabel: $(a),
       children: (0, z.jsx)(Y, {
         nItemsToFeature: r,
         eCreatorRole: t?.eCreatorRole,
-        children: (0, z.jsx)(x, { preferredFocus: !0, children: n }),
+        children: (0, z.jsx)(w, { preferredFocus: !0, children: n }),
       }),
     }),
   });
@@ -308,8 +308,8 @@ function Ye(e) {
   if (!i) return null;
   let a = r ? { ...i, strSaleURL: r } : i;
   return a.strSaleURL
-    ? (0, z.jsx)(x, {
-        className: b(F, I, ke),
+    ? (0, z.jsx)(w, {
+        className: x(F, I, ke),
         "flow-children": `row`,
         children: (0, z.jsx)(W, { saleEvent: a, bExploreButtonBelow: !0 }),
       })
@@ -327,18 +327,18 @@ function W(e) {
     s = t?.eCreatorRole,
     c = s || !e.strExploreLabel ? J(s) : e.strExploreLabel,
     l = t?.strCapsuleURL,
-    d = t?.strSummary,
-    f = pe(),
-    p = de(),
+    u = t?.strSummary,
+    d = se(),
+    p = pe(),
     m = p && r !== void 0,
     h = D.useContext(We),
     g = t?.rtEndTime
-      ? le(t.rtEndTime, {
+      ? fe(t.rtEndTime, {
           weekday: void 0,
           year: void 0,
           month: `short`,
           day: `numeric`,
-          timeZone: f,
+          timeZone: d,
         })
       : void 0;
   return (0, z.jsxs)(z.Fragment, {
@@ -354,7 +354,7 @@ function W(e) {
             }),
           l &&
             (0, z.jsx)(`div`, {
-              className: b(`HgvxVtFlDis-`, s && `Lp2CuPiW8Lo-`),
+              className: x(`HgvxVtFlDis-`, s && `Lp2CuPiW8Lo-`),
               style: { backgroundImage: `url(${l})` },
             }),
           s &&
@@ -366,7 +366,7 @@ function W(e) {
         children: [
           s &&
             l &&
-            (0, z.jsx)(u, {
+            (0, z.jsx)(f, {
               url: o,
               className: `X4LW9zxgdTo-`,
               bFocusable: !1,
@@ -394,7 +394,7 @@ function W(e) {
               children: [
                 (0, z.jsx)(`div`, {
                   className: `XBv92QzB8Xc-`,
-                  children: (0, z.jsx)(u, {
+                  children: (0, z.jsx)(f, {
                     url: o,
                     className: `NjUCqxvhkHk-`,
                     bFocusable: !1,
@@ -405,7 +405,7 @@ function W(e) {
                   ? g &&
                     (0, z.jsx)(`div`, {
                       className: `_6iUHDist0Jc-`,
-                      children: E(`#Sale_CrossPromoSale_NowThrough`, g),
+                      children: b(`#Sale_CrossPromoSale_NowThrough`, g),
                     })
                   : h &&
                     (0, z.jsx)(`div`, {
@@ -417,31 +417,31 @@ function W(e) {
           o &&
             !n &&
             !m &&
-            (0, z.jsx)(u, {
+            (0, z.jsx)(f, {
               url: o,
-              className: b(`_6O6T0vupYYc-`, `DuNM8zA4oz0-`),
-              fnCanTakeFocus: C,
+              className: x(`_6O6T0vupYYc-`, `DuNM8zA4oz0-`),
+              fnCanTakeFocus: T,
               children: c,
             }),
           o && m && !i && (0, z.jsx)(_, { label: c, shown: !!r, button: `X` }),
         ],
       }),
       (0, z.jsxs)(`div`, {
-        className: b(R, s && `ZONqp3dzTMI-`),
+        className: x(R, s && `ZONqp3dzTMI-`),
         children: [
           l &&
-            (0, z.jsxs)(u, {
+            (0, z.jsxs)(f, {
               url: o,
-              className: b(`oztjxXYIBAk-`, s && `CDF-2WDX3lg-`),
+              className: x(`oztjxXYIBAk-`, s && `CDF-2WDX3lg-`),
               bFocusable: !!p,
               children: [
                 (0, z.jsx)(`img`, { src: l, alt: `` }),
-                d &&
+                u &&
                   (0, z.jsx)(`div`, {
                     className: `_7CUHH8Trg28-`,
                     children: (0, z.jsx)(`div`, {
                       className: `ZMGnYjKDOEI-`,
-                      children: d,
+                      children: u,
                     }),
                   }),
               ],
@@ -452,11 +452,11 @@ function W(e) {
       o &&
         !m &&
         (0, z.jsx)(`div`, {
-          className: b(`T1fHkhyvNkM-`, n && `SAqjQ-F71kA-`),
-          children: (0, z.jsx)(u, {
+          className: x(`T1fHkhyvNkM-`, n && `SAqjQ-F71kA-`),
+          children: (0, z.jsx)(f, {
             url: o,
             className: `_6O6T0vupYYc-`,
-            fnCanTakeFocus: C,
+            fnCanTakeFocus: T,
             children: c,
           }),
         }),
@@ -494,7 +494,7 @@ function Ze(e) {
     : null;
 }
 function Qe(e) {
-  let t = ce(e.id, `header`);
+  let t = ue(e.id, `header`);
   return t
     ? (0, z.jsx)(`img`, { src: t, alt: ``, loading: `lazy` })
     : (0, z.jsx)(`div`, {});
@@ -510,8 +510,8 @@ function $e(e) {
         children: (0, z.jsxs)(`div`, {
           className: je,
           children: [
-            (0, z.jsx)(`div`, { className: b(Me, v), children: `\xA0` }),
-            (0, z.jsx)(`div`, { className: b(Ne, v), children: `\xA0` }),
+            (0, z.jsx)(`div`, { className: x(Me, v), children: `\xA0` }),
+            (0, z.jsx)(`div`, { className: x(Ne, v), children: `\xA0` }),
           ],
         }),
       }),
@@ -520,7 +520,7 @@ function $e(e) {
         children: [
           (0, z.jsx)(y, {
             className: Ae,
-            children: (0, z.jsx)(`div`, { className: b(v, Pe) }),
+            children: (0, z.jsx)(`div`, { className: x(v, Pe) }),
           }),
           (0, z.jsx)(Y, { nItemsToFeature: n, children: t }),
         ],
@@ -536,25 +536,25 @@ function et(e) {
   let t = e[0];
   if (t?.eCreatorRole && e.every((e) => !!e?.eCreatorRole))
     return e.length > 1
-      ? E(
-          `#Sale_CrossPromoCreator_Heading_${w.logged_in ? `Recommended_` : ``}Several`,
+      ? b(
+          `#Sale_CrossPromoCreator_Heading_${C.logged_in ? `Recommended_` : ``}Several`,
         )
       : (0, z.jsx)(`div`, { children: q(t) });
 }
 function q(e) {
-  let t = w.logged_in ? `Recommended_` : ``,
+  let t = C.logged_in ? `Recommended_` : ``,
     n = e.strSaleURL
-      ? (0, z.jsx)(u, {
+      ? (0, z.jsx)(f, {
           url: e.strSaleURL,
           className: Fe,
           bFocusable: !1,
           children: e.strName,
         })
       : e.strName;
-  return fe(`#Sale_CrossPromoCreator_Heading_${t}${e.eCreatorRole}`, n);
+  return de(`#Sale_CrossPromoCreator_Heading_${t}${e.eCreatorRole}`, n);
 }
 function J(e) {
-  return E(
+  return b(
     e
       ? `#Sale_CrossPromoCreator_Visit_${e}`
       : `#Sale_CrossPromoSale_ExploreEvent`,
@@ -572,9 +572,9 @@ function Y(e) {
     s = D.useContext(B),
     c = !i && !s,
     l = i || !e.strExploreLabel ? J(i) : e.strExploreLabel,
-    d = w.logged_in
-      ? S.Localize(K.strSignedIn)
-      : S.LocalizePlural(K.strSignedOut, n ?? 0);
+    u = C.logged_in
+      ? E.Localize(K.strSignedIn)
+      : E.LocalizePlural(K.strSignedOut, n ?? 0);
   return (0, z.jsxs)(`div`, {
     className: Ee,
     children: [
@@ -582,12 +582,12 @@ function Y(e) {
         (0, z.jsxs)(`div`, {
           className: `ypQ9RrTsvmE-`,
           children: [
-            c && (0, z.jsx)(`div`, { className: `aMHZOpwLiBw-`, children: d }),
+            c && (0, z.jsx)(`div`, { className: `aMHZOpwLiBw-`, children: u }),
             o &&
-              (0, z.jsx)(u, {
+              (0, z.jsx)(f, {
                 url: r,
-                className: b(`_6O6T0vupYYc-`, `DuNM8zA4oz0-`),
-                fnCanTakeFocus: C,
+                className: x(`_6O6T0vupYYc-`, `DuNM8zA4oz0-`),
+                fnCanTakeFocus: T,
                 children: l,
               }),
             a &&
@@ -606,10 +606,10 @@ function Y(e) {
       o &&
         (0, z.jsx)(`div`, {
           className: `T1fHkhyvNkM-`,
-          children: (0, z.jsx)(u, {
+          children: (0, z.jsx)(f, {
             url: r,
             className: `_6O6T0vupYYc-`,
-            fnCanTakeFocus: C,
+            fnCanTakeFocus: T,
             children: l,
           }),
         }),
@@ -622,15 +622,15 @@ function X(e) {
     bInGamepadUI: n,
     placeholderHeight: r,
     className: i,
-    "flow-children": a,
-    panelProps: o,
-    children: s,
+    "flow-children": o,
+    panelProps: s,
+    children: c,
   } = e;
   return (0, z.jsx)(ae, {
     placeholderHeight: r,
-    className: b({
-      [d]: !0,
-      [l]: g(t),
+    className: x({
+      [a]: !0,
+      [d]: g(t),
       [re]: !0,
       SaleSectionForCustomCSS: !0,
       [F]: !0,
@@ -638,9 +638,9 @@ function X(e) {
     }),
     rootMargin: te,
     holdGamepadFocus: n,
-    "flow-children": a,
-    ...o,
-    children: s,
+    "flow-children": o,
+    ...s,
+    children: c,
   });
 }
 function Z(e) {
@@ -649,7 +649,7 @@ function Z(e) {
   let { strBackgroundURL: n, strScrimColor: r } = t,
     i = n ? { backgroundImage: `url(${n})` } : void 0;
   return (0, z.jsxs)(`div`, {
-    className: b(Se, r && `Q2Etnziq-Ow-`),
+    className: x(Se, r && `Q2Etnziq-Ow-`),
     style: r ? { backgroundColor: r } : void 0,
     children: [
       i && (0, z.jsx)(`div`, { className: `hcF0Za7ucCA-`, style: i }),
@@ -660,7 +660,7 @@ function Z(e) {
 function Q(e) {
   let { promotedSaleEvent: t } = e;
   return t?.strLogoURL
-    ? (0, z.jsx)(u, {
+    ? (0, z.jsx)(f, {
         url: t.strSaleURL,
         className: Te,
         bFocusable: !1,
@@ -673,8 +673,8 @@ function $(e) {
   let t = e.sale_page_cross_promo_sales?.[0]?.total_items ?? 0,
     n = tt.find((e) => t >= e);
   return n
-    ? E(`#Sale_CrossPromoSale_ExploreItems`, me(n))
-    : E(`#Sale_CrossPromoSale_ExploreEvent`);
+    ? b(`#Sale_CrossPromoSale_ExploreItems`, le(n))
+    : b(`#Sale_CrossPromoSale_ExploreEvent`);
 }
 export {
   A as _,

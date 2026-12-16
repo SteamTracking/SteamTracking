@@ -1,9 +1,10 @@
 import { _, _, _, _, _ } from "./chunk~de7f2df91c.js";
-import { _, _, _, _ } from "./chunk~25a6634263.js";
-import { _ } from "./chunk~1fa4b8f2ff.js";
-import { _ } from "./chunk~44f252525d.js";
+import { _, _, _ } from "./chunk~25a6634263.js";
+import { _ } from "./chunk~c0bc1e08f9.js";
+import { _ } from "./chunk~31ad425656.js";
+import { _ } from "./chunk~bd90a5fce7.js";
 import { _ } from "./chunk~25a66342632.js";
-import { _, _ } from "./chunk~971d501580.js";
+import { _, _, _ } from "./chunk~95681666c7.js";
 import { _, _, _, _ } from "./chunk~5f339e9a5f.js";
 import { _, _ } from "./chunk~a292304e38.js";
 import { _ } from "./chunk~a58194c5d9.js";
@@ -128,42 +129,61 @@ function _(_) {
   });
 }
 var _ = `_3jpwJsAoUYI-`,
-  _ = `_1ogKYNGwSuc-`;
+  _ = `_1ogKYNGwSuc-`,
+  _ = `bd8TgcyHNCM-`;
 function _(_) {
-  let { render: _, ..._ } = _;
-  return _(
-    _,
-    (0, _.jsx)(_, {
-      radius: `sm`,
-      background: `dull-8`,
-      className: _,
-    }),
-    {
-      role: `listbox`,
-      ..._,
-    },
-  );
+  let { render: _, ..._ } = _,
+    _ = _()
+      ? (0, _.jsx)(_, {
+          background: `greyneutral-6`,
+          className: (0, _.default)(_, _),
+        })
+      : (0, _.jsx)(_, {
+          radius: `sm`,
+          background: `dull-8`,
+          className: _,
+        });
+  return _(_, _, {
+    role: `listbox`,
+    ..._,
+  });
 }
 function _(_) {
   let {
-    selected: _,
-    focused: _,
-    label: _ = null,
-    render: _,
-    disabled: _,
-    ..._
-  } = _;
+      selected: _,
+      focused: _,
+      label: _ = null,
+      render: _,
+      disabled: _,
+      ..._
+    } = _,
+    _ = _ ? `true` : `false`,
+    _ = _ ? `true` : void 0,
+    _ = _()
+      ? (0, _.jsx)(_, {
+          focusable: !0,
+          navProps: {
+            noFocusRing: !0,
+          },
+          "data-selected": _,
+          "data-focused": _,
+          "aria-disabled": _,
+          className: (0, _.default)(_, _),
+          paddingY: `3`,
+          paddingX: `4`,
+        })
+      : (0, _.jsx)(_, {
+          focusable: !0,
+          "data-selected": _,
+          "data-focused": _,
+          "aria-disabled": _,
+          className: _,
+          paddingY: `2`,
+          paddingX: `3`,
+        });
   return _(
     _,
-    (0, _.jsx)(_, {
-      focusable: !0,
-      "data-selected": _ ? `true` : `false`,
-      "data-focused": _ ? `true` : void 0,
-      "aria-disabled": _,
-      className: _,
-      paddingY: `2`,
-      paddingX: `3`,
-    }),
+    _,
     {
       role: `option`,
       ..._,
@@ -475,6 +495,7 @@ var _ = {
     Disabled: () => _,
     Focusable: () => _,
     Hoverable: () => _,
+    SimpleFocus: () => _,
     "Size-1": () => _,
     "Size-2": () => _,
     "Size-3": () => _,
@@ -490,6 +511,7 @@ var _ = {
   }),
   _ = `WvP1Y18EUvo-`,
   _ = `jwWjaxXPsDM-`,
+  _ = `v-iPLczD4mw-`,
   _ = `cD3sooLYRIw-`,
   _ = `D6wVVV-X5y0-`,
   _ = `DNP-2w2VuQY-`,
@@ -507,6 +529,7 @@ var _ = {
   _ = {
     "Variant-basic": `WvP1Y18EUvo-`,
     "Size-3": `jwWjaxXPsDM-`,
+    SimpleFocus: _,
     "Variant-inset": `cD3sooLYRIw-`,
     "Variant-inset-focus": `D6wVVV-X5y0-`,
     Focusable: _,
@@ -523,9 +546,28 @@ var _ = {
     "Size-2": `_0OUc2St8owc-`,
   };
 function _(_) {
-  let { children: _, beforeContent: _, afterContent: _, hasValue: _, ..._ } = _,
-    _ = _(_);
+  let {
+      children: _,
+      beforeContent: _,
+      afterContent: _,
+      hasValue: _,
+      className: _,
+      navProps: _,
+      ..._
+    } = _,
+    _ = _() && _.focusable !== !1,
+    _ = _ ? _() : _,
+    _ = _({
+      ..._,
+      className: (0, _.default)(_, _),
+    });
   return (0, _.jsxs)(_, {
+    navProps: _
+      ? {
+          ..._,
+          noFocusRing: !0,
+        }
+      : _,
     ..._,
     align: `center`,
     "data-has-value": !!_,

@@ -3,58 +3,61 @@
 
 import { i as e } from "./chunk~f025431ab0.js";
 import {
-  Cr as t,
-  Ft as n,
-  G as r,
-  L as i,
-  Ln as a,
-  N as o,
-  Nt as s,
-  Pt as c,
-  W as l,
-  ft as u,
-  hn as d,
-  l as f,
-  o as p,
+  Bt as t,
+  Cn as n,
+  F as r,
+  Gn as i,
+  K as a,
+  Lt as o,
+  Mr as s,
+  ht as c,
+  o as l,
+  q as u,
+  u as ee,
+  z as d,
+  zt as f,
 } from "./chunk~d3515eca4e.js";
 import {
-  Hs as ee,
-  Qi as te,
-  Ur as m,
-  Xa as h,
-  Xn as g,
-  Yn as _,
-  bn as v,
-  fn as y,
-  gc as b,
-  hn as ne,
-  ia as re,
-  ln as x,
-  oo as ie,
-  qn as ae,
-  sn as oe,
-  ya as se,
-  yn as ce,
+  Cs as p,
+  Cu as m,
+  Fc as h,
+  Hc as g,
+  Ma as _,
+  Mc as te,
+  Tr as v,
+  Yl as y,
+  _r as b,
+  br as x,
+  cs as ne,
+  ec as re,
+  ei as ie,
+  fr as ae,
+  mr as S,
+  ni as oe,
+  ns as se,
+  pc as ce,
+  ri as le,
+  wr as ue,
 } from "./chunk~e464778a03.js";
 import {
-  _ as S,
-  a as le,
-  c as C,
-  f as w,
-  i as T,
-  l as E,
-  m as D,
-  r as O,
-  s as k,
-  u as A,
-  x as j,
+  a as C,
+  c as w,
+  f as T,
+  g as E,
+  i as D,
+  l as O,
+  p as k,
+  r as A,
+  s as j,
+  u as M,
+  y as N,
 } from "./chunk~8ef2f32a67.js";
-import { n as M, t as N } from "./chunk~eee3bbd4cd.js";
-import { Et as P } from "./chunk~37ff8cec8b.js";
-import { i as F, n as I, t as L } from "./chunk~0ef0cd2c00.js";
-import { a as R, c as ue, h as z, t as B, x as V } from "./chunk~10c934b72c.js";
-var H = e(t()),
-  U = I(),
+import { n as P, t as F } from "./chunk~eee3bbd4cd.js";
+import { i as I, n as L, t as R } from "./chunk~0ef0cd2c00.js";
+import { s as z, t as B } from "./chunk~10c934b72c.js";
+import { r as V } from "./chunk~fc8a9e4879.js";
+var H = e(s()),
+  U = L(),
   de = ({ group: e, onClick: t }) => {
     let n = e.watching_broadcast_steamid;
     return (0, U.jsx)(`button`, {
@@ -63,7 +66,7 @@ var H = e(t()),
       children: (0, U.jsxs)(`div`, {
         className: `ChatRoomListGroupItem_header`,
         children: [
-          (0, U.jsx)(C, { group: e, small: !0 }),
+          (0, U.jsx)(w, { group: e, small: !0 }),
           (0, U.jsxs)(`div`, {
             className: `groupNameStatusContainer`,
             children: [
@@ -74,7 +77,7 @@ var H = e(t()),
               n &&
                 (0, U.jsx)(`div`, {
                   className: `chatRoomDetails`,
-                  children: p(`#Broadcast_WatchParty_Viewers_NoneActive`),
+                  children: l(`#Broadcast_WatchParty_Viewers_NoneActive`),
                 }),
             ],
           }),
@@ -108,8 +111,8 @@ var H = e(t()),
         r
           ? e.SetChatRoomGroupWatchingBroadcast(void 0, r)
           : e.SetChatRoomGroupWatchingBroadcast(t));
-      let a = S.UIStore.ShowAndOrActivateChatRoomGroup(n, e, !0);
-      (i && S.UIStore.CloseTabByID(i),
+      let a = E.UIStore.ShowAndOrActivateChatRoomGroup(n, e, !0);
+      (i && E.UIStore.CloseTabByID(i),
         this.props.bIsNewSteamTVDialog || a.ShowBroadcast());
     }
     Close() {
@@ -118,43 +121,43 @@ var H = e(t()),
     }
     render() {
       let { closeModal: e, initialFriend: t } = this.props,
-        n = S.ChatStore.currentChatRoomGroups.filter((e) =>
+        n = E.ChatStore.currentChatRoomGroups.filter((e) =>
           e.BCanIAssociateBroadcast(),
         ),
         r = t;
       return (0, U.jsx)(`div`, {
         className: `chatModalCover`,
-        children: (0, U.jsx)(_, {
+        children: (0, U.jsx)(oe, {
           onEscKeypress: e,
-          children: (0, U.jsxs)(y, {
+          children: (0, U.jsxs)(b, {
             className: `watchPartyDialog`,
             children: [
-              (0, U.jsxs)(oe, {
+              (0, U.jsxs)(ae, {
                 children: [
                   (0, U.jsx)(`div`, {
                     className: `watchPartyPrompt`,
-                    children: p(`#Broadcast_WatchPrompt`),
+                    children: l(`#Broadcast_WatchPrompt`),
                   }),
-                  (0, U.jsxs)(ce, {
+                  (0, U.jsxs)(ue, {
                     children: [
                       !this.props.bIsNewSteamTVDialog &&
-                        (0, U.jsx)(x, {
-                          svgicon: te,
+                        (0, U.jsx)(S, {
+                          svgicon: se,
                           className: `watchHowButton`,
                           onClick: this.WatchAlone,
-                          children: p(`#Broadcast_WatchAlone`),
+                          children: l(`#Broadcast_WatchAlone`),
                         }),
                       r &&
-                        (0, U.jsxs)(x, {
+                        (0, U.jsxs)(S, {
                           className: `watchHowButton`,
                           onClick: () => this.CreateWatchParty(!0),
                           children: [
-                            (0, U.jsx)(k, {
+                            (0, U.jsx)(j, {
                               friend: r,
                               context: null,
                               bLarge: !1,
                             }),
-                            f(
+                            ee(
                               `#Broadcast_WatchWith`,
                               (0, U.jsxs)(`span`, {
                                 className: `highlight`,
@@ -167,7 +170,7 @@ var H = e(t()),
                         (0, U.jsxs)(H.Fragment, {
                           children: [
                             (0, U.jsx)(v, {
-                              children: p(
+                              children: l(
                                 `#Broadcast_WatchWithExistingWatchParty`,
                               ),
                             }),
@@ -183,49 +186,49 @@ var H = e(t()),
                             ),
                           ],
                         }),
-                      (0, U.jsx)(x, {
+                      (0, U.jsx)(S, {
                         className: `watchHowButton newWatchGroup`,
-                        svgicon: se,
+                        svgicon: p,
                         onClick: () => this.CreateWatchParty(!1),
-                        children: p(`#Broadcast_LinkBroadcastToGroup_New`),
+                        children: l(`#Broadcast_LinkBroadcastToGroup_New`),
                       }),
                     ],
                   }),
                 ],
               }),
-              (0, U.jsx)(ne, {}),
+              (0, U.jsx)(x, {}),
             ],
           }),
         }),
       });
     }
   };
-(o([a], W.prototype, `WatchAlone`, null), o([a], W.prototype, `Close`, null));
+(r([i], W.prototype, `WatchAlone`, null), r([i], W.prototype, `Close`, null));
 function fe(e, t, n, r) {
-  ae(
-    (0, U.jsx)(D, {
+  ie(
+    (0, U.jsx)(k, {
       browserContext: e,
       bHideChatNameEntry: !1,
       vecInvitePlayers: r,
       chatViewToReplace: void 0,
       creationOptions: { unBroadcastAccountId: n },
-      strTitle: p(`#Broadcast_CreateWatchParty`),
+      strTitle: l(`#Broadcast_CreateWatchParty`),
     }),
     t,
     `CreateChatDialog`,
     {
-      strTitle: p(`#Broadcast_CreateWatchParty`),
+      strTitle: l(`#Broadcast_CreateWatchParty`),
       popupWidth: 450,
       popupHeight: 600,
     },
-    le(t),
+    C(t),
   );
 }
-var pe = e(L()),
+var pe = e(R()),
   me = 2500,
   G = class {
     constructor() {
-      l(this);
+      a(this);
     }
     m_fnLaunchChat;
     m_iTimeoutLogin = void 0;
@@ -234,7 +237,7 @@ var pe = e(L()),
     m_reactRoot;
     Init(e) {
       ((this.m_fnLaunchChat = e),
-        (this.m_steamID = s.steamid),
+        (this.m_steamID = o.steamid),
         window.addEventListener(`message`, this.HandlePostMessage),
         (this.m_reactRoot = pe.createRoot(
           document.getElementById(`friendslist-container`),
@@ -248,11 +251,11 @@ var pe = e(L()),
       (this.m_reactRoot.unmount(),
         window.removeEventListener(`message`, this.HandlePostMessage),
         window.clearTimeout(this.m_iTimeoutLogin),
-        O(s.steamid),
+        A(o.steamid),
         this.m_fnLaunchChat());
     }
     GetLoginURL() {
-      return `${c.STORE_BASE_URL}login/?steamtv`;
+      return `${f.STORE_BASE_URL}login/?steamtv`;
     }
     BIsPerformingLogonCheck() {
       return this.m_eLogonState == 0 || this.m_eLogonState == 1;
@@ -268,8 +271,8 @@ var pe = e(L()),
     }
     HandlePostMessage(e) {
       if (
-        e.origin != this.ExtractOrigin(c.STORE_BASE_URL) &&
-        e.origin != this.ExtractOrigin(c.CHAT_BASE_URL)
+        e.origin != this.ExtractOrigin(f.STORE_BASE_URL) &&
+        e.origin != this.ExtractOrigin(f.CHAT_BASE_URL)
       ) {
         console.warn(`Ignoring message from untrusted domain "${e.origin}"`);
         return;
@@ -286,10 +289,10 @@ var pe = e(L()),
       }
     }
   };
-(o([r], G.prototype, `m_eLogonState`, void 0),
-  o([r], G.prototype, `m_steamID`, void 0),
-  o([i], G.prototype, `LaunchChat`, null),
-  o([i.bound], G.prototype, `HandlePostMessage`, null));
+(r([u], G.prototype, `m_eLogonState`, void 0),
+  r([u], G.prototype, `m_steamID`, void 0),
+  r([d], G.prototype, `LaunchChat`, null),
+  r([d.bound], G.prototype, `HandlePostMessage`, null));
 var K = class extends H.Component {
   m_broadcastInfo = null;
   constructor(e) {
@@ -318,7 +321,7 @@ var K = class extends H.Component {
               `StandalonePlayer` +
               (this.state.bTheaterMode ? ` TheaterMode` : ``),
             children: [
-              (0, U.jsx)(P, {
+              (0, U.jsx)(V, {
                 className: `FullpageBroadcastBackdrop`,
                 src: t.m_strThumbnailUrl,
                 draggable: !1,
@@ -332,7 +335,7 @@ var K = class extends H.Component {
                     children: [
                       (0, U.jsx)(`div`, {
                         className: `STV_Logo`,
-                        children: (0, U.jsx)(h, {}),
+                        children: (0, U.jsx)(re, {}),
                       }),
                       (0, U.jsxs)(`div`, {
                         className:
@@ -365,36 +368,36 @@ var K = class extends H.Component {
     });
   }
 };
-(o([a], K.prototype, `ToggleChat`, null),
-  o([a], K.prototype, `ToggleTheaterMode`, null),
-  (K = o([F], K)));
+(r([i], K.prototype, `ToggleChat`, null),
+  r([i], K.prototype, `ToggleTheaterMode`, null),
+  (K = r([I], K)));
 function he() {
-  return R(new ue(c.WEBAPI_BASE_URL));
+  return te(new h(f.WEBAPI_BASE_URL));
 }
 function ge(e) {
-  let { children: t } = e,
-    r = H.useCallback(() => S?.CMInterface, []),
-    i = b(H.useCallback(() => new w(), [])),
-    a = b(he);
-  return (0, U.jsx)(z, {
-    children: (0, U.jsx)(u, {
-      children: (0, U.jsx)(g, {
-        children: n.logged_in
-          ? (0, U.jsx)(m, {
+  let { children: n } = e,
+    r = H.useCallback(() => E?.CMInterface, []),
+    i = m(H.useCallback(() => new T(), [])),
+    a = m(he);
+  return (0, U.jsx)(g, {
+    children: (0, U.jsx)(c, {
+      children: (0, U.jsx)(le, {
+        children: t.logged_in
+          ? (0, U.jsx)(_, {
               useActiveCMInterface: r,
               useStorage: i,
-              children: t,
+              children: n,
             })
-          : (0, U.jsx)(m, {
+          : (0, U.jsx)(_, {
               useActiveSteamInterface: a,
               useStorage: i,
-              children: t,
+              children: n,
             }),
       }),
     }),
   });
 }
-var _e = F(({ app: e }) =>
+var _e = I(({ app: e }) =>
   e.BIsPerformingLogonCheck()
     ? (0, U.jsx)(`div`, {
         children: (0, U.jsx)(`iframe`, {
@@ -408,19 +411,19 @@ function q(e) {
   return (0, U.jsxs)(`div`, {
     className: `BroadcastButton WatchWithFriends`,
     onClick: e.onClick,
-    children: [(0, U.jsx)(ie, {}), p(`#Broadcast_WatchWithFriends`)],
+    children: [(0, U.jsx)(ce, {}), l(`#Broadcast_WatchWithFriends`)],
   });
 }
 function J(e) {
   return (0, U.jsx)(`div`, {
     className: `ToggleBroadcastChat`,
-    title: p(`#Broadcast_ToggleChat`),
+    title: l(`#Broadcast_ToggleChat`),
     onClick: e.onClick,
-    children: (0, U.jsx)(re, { showChat: e.hideIcon }),
+    children: (0, U.jsx)(ne, { showChat: e.hideIcon }),
   });
 }
 function Y() {
-  return j.STEAM_TV ? 1 : 3;
+  return N.STEAM_TV ? 1 : 3;
 }
 var X = class extends H.Component {
   m_broadcastInfo = null;
@@ -440,7 +443,7 @@ var X = class extends H.Component {
     this.setState({ bChatCollapsed: !this.state.bChatCollapsed });
   }
   ToggleTheaterMode() {
-    S.UIStore.SetTheaterMode(!S.UIStore.GetTheaterMode());
+    E.UIStore.SetTheaterMode(!E.UIStore.GetTheaterMode());
   }
   render() {
     let { broadcastView: e, popup: t, style: n } = this.props,
@@ -452,7 +455,7 @@ var X = class extends H.Component {
             broadcastAccountId: e.GetSteamID().GetAccountID(),
             broadcastTabId: e.GetUniqueID(),
             initialFriend: e.m_watchPromptInitialFriend,
-            browserContext: ee,
+            browserContext: y,
             ownerWindow: t,
           })
         : null;
@@ -460,7 +463,7 @@ var X = class extends H.Component {
       className: `BroadcastTab`,
       style: n,
       children: [
-        (0, U.jsx)(P, {
+        (0, U.jsx)(V, {
           className: `FullpageBroadcastBackdrop`,
           src: this.m_broadcastInfo.m_strThumbnailUrl,
           draggable: !1,
@@ -497,22 +500,22 @@ var X = class extends H.Component {
     });
   }
 };
-(o([a], X.prototype, `OnWatchWithFriends`, null),
-  o([a], X.prototype, `ToggleChat`, null),
-  o([a], X.prototype, `ToggleTheaterMode`, null),
-  (X = o([F], X)));
+(r([i], X.prototype, `OnWatchWithFriends`, null),
+  r([i], X.prototype, `ToggleChat`, null),
+  r([i], X.prototype, `ToggleTheaterMode`, null),
+  (X = r([I], X)));
 var Z = class extends H.Component {
   m_strLocalSteamID = ``;
   m_refBroadcastContainer = H.createRef();
   m_elMainContent;
   constructor(e) {
-    (super(e), l(this), (this.state = { info: null }));
+    (super(e), a(this), (this.state = { info: null }));
   }
   componentDidMount() {
-    V.stream[`76561198208088121`] && c.LANGUAGE === `chinese`
+    z.stream[`76561198208088121`] && f.LANGUAGE === `chinese`
       ? this.OnLocalStreamChange(`76561198208088121`)
-      : V.stream[`76561198207552741`] &&
-        c.LANGUAGE === `russian` &&
+      : z.stream[`76561198207552741`] &&
+        f.LANGUAGE === `russian` &&
         this.OnLocalStreamChange(`76561198207552741`);
   }
   static getDerivedStateFromProps(e, t) {
@@ -531,24 +534,24 @@ var Z = class extends H.Component {
   }
   CalculateBroadcastSectionStyles(e) {
     if (this.props.bHideChat) return { width: `100%`, height: `100%` };
-    let t, n;
-    T &&
-      ((t = T.UIDisplayPrefs.nWatchPartyBroadcastHeightPercentage),
-      (n = T.UIDisplayPrefs.nWatchPartyBroadcastWidthPercentage));
-    let r = {};
+    let t, r;
+    D &&
+      ((t = D.UIDisplayPrefs.nWatchPartyBroadcastHeightPercentage),
+      (r = D.UIDisplayPrefs.nWatchPartyBroadcastWidthPercentage));
+    let i = {};
     if (e) {
       let e = t || 66;
-      if (((r.height = `${e}%`), this.m_elMainContent)) {
-        let { clientWidth: t, clientHeight: n } = this.m_elMainContent,
-          i = (9 / 16) * t + 50;
-        r.height = `${d(e, 1, (i / n) * 100)}%`;
+      if (((i.height = `${e}%`), this.m_elMainContent)) {
+        let { clientWidth: t, clientHeight: r } = this.m_elMainContent,
+          a = (9 / 16) * t + 50;
+        i.height = `${n(e, 1, (a / r) * 100)}%`;
       }
     } else
-      ((r.width = n ? `${n}%` : `66%`),
-        (r.minWidth = n ? `${n}%` : `66%`),
-        (r.maxWidth = `calc( 100% - 316px )`),
-        (r.overflowY = `auto`));
-    return r;
+      ((i.width = r ? `${r}%` : `66%`),
+        (i.minWidth = r ? `${r}%` : `66%`),
+        (i.maxWidth = `calc( 100% - 316px )`),
+        (i.overflowY = `auto`));
+    return i;
   }
   OnGrabberMouseDown(e) {
     let t = e.currentTarget.ownerDocument.defaultView;
@@ -559,13 +562,13 @@ var Z = class extends H.Component {
   HandleMouseMove(e) {
     (e.preventDefault(), e.stopPropagation());
     let t = this.m_refBroadcastContainer.current.getBoundingClientRect(),
-      n =
+      r =
         this.m_refBroadcastContainer.current.parentElement.getBoundingClientRect(),
-      r = t.left,
-      i = e.clientX,
-      a = n.width,
-      o = d(((i - r) / a) * 100, 1, 100);
-    T.SetUIDisplayPref(`nWatchPartyBroadcastWidthPercentage`, o);
+      i = t.left,
+      a = e.clientX,
+      o = r.width,
+      s = n(((a - i) / o) * 100, 1, 100);
+    D.SetUIDisplayPref(`nWatchPartyBroadcastWidthPercentage`, s);
   }
   UnregisterDragEvents(e) {
     (e.view.removeEventListener(`mousemove`, this.HandleMouseMove),
@@ -573,22 +576,22 @@ var Z = class extends H.Component {
       this.setState({ bDraggingChatGrabber: !1 }));
   }
   render() {
-    let { steamID: e, children: t } = this.props,
+    let { steamID: e, children: n } = this.props,
       r = this.m_strLocalSteamID || e,
       i = this.state.info.m_bIsOnline,
       a = null,
       o = this.CalculateBroadcastSectionStyles(!1);
     ((o.flexGrow = this.props.bHideChat ? 1 : null),
-      V.bValid && (a = (0, U.jsx)(Q, { info: V })));
+      z.bValid && (a = (0, U.jsx)(Q, { info: z })));
     let s = (0, U.jsx)(`div`, {
         className: `LoginDiv`,
         children: (0, U.jsx)(`a`, {
-          className: A,
-          href: `${c.STORE_BASE_URL}login?steamtv=1&allow_password=1`,
-          children: p(`#BroadcastChat_Login`),
+          className: M,
+          href: `${f.STORE_BASE_URL}login?steamtv=1&allow_password=1`,
+          children: l(`#BroadcastChat_Login`),
         }),
       }),
-      l = B.GetBroadcast(r) ? B.GetBroadcast(r).m_ulBroadcastID : `0`;
+      c = B.GetBroadcast(r) ? B.GetBroadcast(r).m_ulBroadcastID : `0`;
     return (0, U.jsxs)(`div`, {
       className: `BroadcastContainer`,
       children: [
@@ -602,7 +605,7 @@ var Z = class extends H.Component {
               children: [
                 i &&
                   (0, U.jsx)(
-                    M,
+                    P,
                     {
                       steamIDBroadcast: r,
                       watchLocation: this.props.watchLocation,
@@ -614,10 +617,10 @@ var Z = class extends H.Component {
                 (0, U.jsx)(`div`, { className: `videoContainerSizer` }),
               ],
             }),
-            t,
+            n,
             (0, U.jsx)(`div`, {
               className: `BroadcastDetailsSection`,
-              children: (0, U.jsx)(N, {
+              children: (0, U.jsx)(F, {
                 steamID: r,
                 onLocalStreamChange: this.OnLocalStreamChange,
                 bVerticalBroadcastChat: !0,
@@ -639,35 +642,35 @@ var Z = class extends H.Component {
             minWidth: `300px`,
           },
           children: [
-            (0, U.jsx)(E, {
-              emoticonStore: S ? S.ChatStore.EmoticonStore : null,
-              broadcastID: l,
+            (0, U.jsx)(O, {
+              emoticonStore: E ? E.ChatStore.EmoticonStore : null,
+              broadcastID: c,
               steamID: r,
               watchLocation: this.props.watchLocation,
               hidden: this.props.bHideChat,
             }),
-            n && n.logged_in ? null : s,
+            t && t.logged_in ? null : s,
           ],
         }),
       ],
     });
   }
 };
-(o([r], Z.prototype, `m_strLocalSteamID`, void 0),
-  o([a], Z.prototype, `OnLocalStreamChange`, null),
-  o([a], Z.prototype, `SetMainContentRef`, null),
-  o([a], Z.prototype, `OnGrabberMouseDown`, null),
-  o([a], Z.prototype, `HandleMouseMove`, null),
-  o([a], Z.prototype, `UnregisterDragEvents`, null),
-  (Z = o([F], Z)));
+(r([u], Z.prototype, `m_strLocalSteamID`, void 0),
+  r([i], Z.prototype, `OnLocalStreamChange`, null),
+  r([i], Z.prototype, `SetMainContentRef`, null),
+  r([i], Z.prototype, `OnGrabberMouseDown`, null),
+  r([i], Z.prototype, `HandleMouseMove`, null),
+  r([i], Z.prototype, `UnregisterDragEvents`, null),
+  (Z = r([I], Z)));
 function Q(e) {
-  let t = `url( "${c.CHAT_BASE_URL + e.info.offlineImage}" )`;
+  let t = `url( "${f.CHAT_BASE_URL + e.info.offlineImage}" )`;
   return (0, U.jsx)(`div`, {
     style: { backgroundImage: t },
     className: `BroadcastOffline`,
   });
 }
 function $() {
-  return `${c.STORE_BASE_URL}login?steamtv=1`;
+  return `${f.STORE_BASE_URL}login?steamtv=1`;
 }
 export { X as BroadcastTab, G as CBroadcastApp };

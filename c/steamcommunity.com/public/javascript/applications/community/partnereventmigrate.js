@@ -39,6 +39,7 @@ const __vite__mapDeps = (
       "./chunk~8d2b90a325.js",
       "./chunk~395a1fb77b.js",
       "./chunk~0278ae6236.js",
+      "./chunk~4e18b7e430.js",
       "./chunk~c55d6473b2.js",
       "../../../css/applications/community/chunk~863c097d06.css",
       "./chunk~10c934b72c.js",
@@ -404,6 +405,19 @@ import {
   _,
   _,
   _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
+  _,
 } from "./chunk~3f4314f3b4.js";
 import {
   _,
@@ -512,18 +526,8 @@ import {
   _,
   _,
   _,
-  _,
-  _,
-  _,
 } from "./chunk~77ea210942.js";
 import {
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
-  _,
   _,
   _,
   _,
@@ -5228,10 +5232,16 @@ function _(_, _) {
 }
 function _(_, _, _ = !1, _ = void 0) {
   return {
-    queryKey: [`DiscoveryQueue`, _, _],
+    queryKey: _(_, _),
     queryFn: () => _(_, _, _, _),
     enabled: _.logged_in,
   };
+}
+function _(_) {
+  return !!(_?.nSaleTagID || _?.strContentHubType || _?.nCreatorClanAccountId);
+}
+function _(_, _) {
+  return [`DiscoveryQueue`, _, _];
 }
 async function _(_, _, _ = !1, _ = void 0) {
   let _ = _.Init(_);
@@ -5239,8 +5249,7 @@ async function _(_, _, _ = !1, _ = void 0) {
     _.Body().set_country_code(_.COUNTRY),
     _.Body().set_rebuild_queue(_),
     _.Body().set_rebuild_queue_if_stale(!0),
-    (_?.nSaleTagID || _?.strContentHubType || _?.nCreatorClanAccountId) &&
-      _.Body().set_store_page_filter(_(_, !0)));
+    _(_) && _.Body().set_store_page_filter(_(_, !0)));
   let _ = await _.GetDiscoveryQueue(_, _);
   if (!_.BSuccess())
     throw `Error loading discovery queue: ${_.GetErrorMessage()}`;
@@ -5306,6 +5315,15 @@ function _(_, _, _) {
     nPruneTagID: _.jsondata.optin_prune_tagid,
     bOptInOnly: _.jsondata.optin_only,
     nCreatorClanAccountId: _ ? _.clanSteamID.GetAccountID() : void 0,
+  };
+}
+function _(_) {
+  return !!(_.nSaleTagID || _.strContentHubType || _.nCreatorClanAccountId);
+}
+function _(_, _) {
+  return {
+    ..._(_, !1, _ && !_.BUsesContentHubForItemSource()),
+    strOptInName: void 0,
   };
 }
 var _ = 4;
@@ -6578,12 +6596,15 @@ function _(_) {
 var _ = `partnereventaction/eventsummaries`;
 function _(_) {
   let _ = new Map();
-  for (let _ of _)
-    _.has(_.strEventGID) ||
-      _.set(_.strEventGID, {
+  for (let _ of _) {
+    let _ = _(_);
+    _.has(_) ||
+      _.set(_, {
         clanAccountID: _.clanAccountID,
         strEventGID: _.strEventGID,
+        bAnnouncementGID: _.bAnnouncementGID,
       });
+  }
   return [..._.values()].sort(
     (_, _) =>
       _.strEventGID.length - _.strEventGID.length ||
@@ -6591,9 +6612,10 @@ function _(_) {
   );
 }
 function _(_) {
-  return _(_)
-    .map((_) => `${_.clanAccountID}:${_.strEventGID}`)
-    .join(`,`);
+  return `${_.clanAccountID}:${_.strEventGID}${_.bAnnouncementGID ? `:a` : ``}`;
+}
+function _(_) {
+  return _(_).map(_).join(`,`);
 }
 function _(_) {
   let _ = new URLSearchParams();
@@ -6632,7 +6654,7 @@ function _(_) {
       ? (0, _.jsx)(_.Fragment, {
           children: _[0],
         })
-      : !_ || _
+      : !_ || _ || !_(_)
         ? (0, _.jsx)(`div`, {
             className: _,
             children: _.map((_, _) =>
@@ -6973,7 +6995,58 @@ var _ = `-OomaIfLjJ4-`,
   _ = `e9WCUZaMy9U-`,
   _ = `XZfi9cFd-yM-`,
   _ = `_2TAxQjx4kkI-`,
-  _ = `dN7XyOPtpDA-`,
+  _ = 604800;
+function _(_, _, _) {
+  let _ = {
+    _: _.COUNTRY || `US`,
+    _: _.LANGUAGE,
+    count: _.smart_section_max_apps,
+    show_recent_first: !!_.event_schedule_show_recent_first,
+    tabuniqueid: _?.unique_id || void 0,
+    tabfilter: _?.store_filter || void 0,
+    sectionid: _.unique_id || void 0,
+    sectionfilter: _.store_filter || void 0,
+  };
+  return _.GetEventType() == 36
+    ? {
+        strPath: `ajaxrecenttaggedsaleevents`,
+        params: {
+          ..._,
+          clanid: _.clanSteamID.GetAccountID(),
+          sort: _.recent_tagged_events_sort || void 0,
+          ..._(_, 4, 0),
+        },
+      }
+    : {
+        strPath: `ajaxrecentsaleevents`,
+        params: {
+          ..._,
+          clan_account_id: _.clanSteamID.GetAccountID(),
+          clan_event_gid: _.GID,
+          hubtype: _.GetContentHub()?.type,
+          category: _.GetContentHub()?.category,
+          tagid: _.GetContentHub()?.tagid,
+          prune_list_optin_name: _.jsondata.prune_list_optin_name || void 0,
+          optin_tagid: _.jsondata.optin_tagid || void 0,
+          optin_prune_tagid: _.jsondata.optin_prune_tagid || void 0,
+          optin_only: _.jsondata.optin_only || void 0,
+          ..._(_, 2, 1),
+        },
+      };
+}
+function _(_, _, _) {
+  if (!_.event_schedule_use_relative_time)
+    return {
+      start_time: _.event_schedule_rtime_start ?? void 0,
+      end_time: _.event_schedule_rtime_end ?? void 0,
+    };
+  let _ = Date.now() / 1e3;
+  return {
+    start_time: _ - (_.event_schedule_start_weeks || _) * _,
+    end_time: _ + (_.event_schedule_end_weeks || _) * _,
+  };
+}
+var _ = `dN7XyOPtpDA-`,
   _ = class _ extends _.Component {
     state = {
       bInScroll: !1,
@@ -9252,6 +9325,34 @@ function _(_) {
     ],
   });
 }
+function _(_) {
+  let _ = Number(_.trailer_carousel_intro_video_appid),
+    _ = Number(_.trailer_carousel_intro_trailer_base_id);
+  return _ && _
+    ? {
+        appid: _,
+        nTrailerBaseID: _,
+      }
+    : void 0;
+}
+var _ = `trailercarousel_seen_intro_video`;
+function _() {
+  try {
+    return JSON.parse(localStorage.getItem(_) ?? `[]`) ?? [];
+  } catch {
+    return [];
+  }
+}
+function _(_) {
+  return _().includes(_);
+}
+function _(_) {
+  let _ = _();
+  if (!_.includes(_))
+    try {
+      localStorage.setItem(_, JSON.stringify([..._, _]));
+    } catch {}
+}
 var _ = `g-DklrWFQXk-`,
   _ = `tYEw8zCMszM-`,
   _ = `NCpHzW0zAz4-`,
@@ -9682,7 +9783,7 @@ function _(_) {
         {
           controlled: !0,
           checked: _,
-          className: _,
+          className: _(_, _),
           style: _,
           label: _.Localize(`#StoreTrailer_AutoPlayVideos`),
           onChange: _,
@@ -21029,38 +21130,118 @@ function _(_) {
       bFullScreen: _,
       setFullScreen: _,
       nFullScreenItemWidthPercentage: _,
+      bVirtualized: _,
       ..._
     } = _,
-    [_, _] = _(_, _, _);
-  return (0, _.jsxs)(_.Fragment, {
-    children: [
-      (0, _.jsx)(_, {
-        active: _,
-        children: (0, _.jsx)(_, {
-          onEscKeypress: () => _(!1),
-          className: _,
-          padding: `none`,
+    [_, _] = _(_, _, _),
+    [_, _] = _.useState(_),
+    _ = _,
+    _ = _;
+  return (
+    _ || ((_ = _), (_ = _)),
+    (0, _.jsxs)(_.Fragment, {
+      children: [
+        (0, _.jsx)(_, {
+          active: _,
           children: (0, _.jsx)(_, {
+            onEscKeypress: () => _(!1),
+            className: _,
+            padding: `none`,
+            children: (0, _.jsx)(_, {
+              name: _,
+              fnOnFocusedColumnChange: _,
+              focusedColumn: _,
+              setFocusedColumn: _,
+              itemWidthPercentage: _,
+              closeModal: () => _(!1),
+              navEntryPreferPosition: _.PREFERRED_CHILD,
+              ..._,
+            }),
+          }),
+        }),
+        _ &&
+          (0, _.jsx)(_, {
             name: _,
             fnOnFocusedColumnChange: _,
             focusedColumn: _,
             setFocusedColumn: _,
-            itemWidthPercentage: _,
-            closeModal: () => _(!1),
             navEntryPreferPosition: _.PREFERRED_CHILD,
             ..._,
           }),
-        }),
-      }),
-      (0, _.jsx)(_, {
-        name: _,
-        fnOnFocusedColumnChange: _,
-        focusedColumn: _,
-        setFocusedColumn: _,
-        navEntryPreferPosition: _.PREFERRED_CHILD,
-        ..._,
-      }),
-    ],
+        !_ &&
+          (0, _.jsx)(_, {
+            name: _,
+            fnOnFocusedColumnChange: _,
+            focusedColumn: _,
+            setFocusedColumn: _,
+            navEntryPreferPosition: _.PREFERRED_CHILD,
+            ..._,
+          }),
+      ],
+    })
+  );
+}
+function _(_) {
+  let {
+      focusedColumn: _,
+      setFocusedColumn: _,
+      fnOnFocusedColumnChange: _,
+      className: _,
+      nNumItems: _,
+      nItemHeight: _,
+      nItemMarginX: _,
+      fnGetColumnWidth: _,
+      fnGetId: _,
+      fnItemRenderer: _,
+      navEntryPreferPosition: _,
+      "aria-label": _,
+      "aria-labelledby": _,
+    } = _,
+    _ = _.useRef(new Map()),
+    _ = _.useRef(_);
+  _.useLayoutEffect(() => {
+    _ != _.current &&
+      ((_.current = _),
+      _.current.get(_)?.scrollIntoView({
+        block: `nearest`,
+        inline: `start`,
+      }));
+  }, [_]);
+  let _ = (_) => {
+      _ != _ && ((_.current = _), _?.(_, _), _(_));
+    },
+    _ = (_, _) => {
+      _ ? _.current.set(_, _) : _.current.delete(_);
+    };
+  return (0, _.jsx)(_, {
+    role: `list`,
+    "aria-label": _,
+    "aria-labelledby": _,
+    navEntryPreferPosition: _,
+    children: (0, _.jsx)(_, {
+      className: _,
+      gap: _,
+      children: Array.from(
+        {
+          length: _,
+        },
+        (_, _) =>
+          (0, _.jsx)(
+            _,
+            {
+              ref: (_) => _(_, _),
+              focusable: !1,
+              preferredFocus: _ == _,
+              onFocus: () => _(_),
+              role: `listitem`,
+              "aria-setsize": _,
+              "aria-posinset": _ + 1,
+              children: _(_, _(_), _, 0),
+            },
+            _(_),
+          ),
+      ),
+    }),
   });
 }
 var _ = `xjXt41DylHw-`,
@@ -21077,6 +21258,7 @@ function _(_) {
       getTitle: _,
       mapTags: _,
       onItemFocusChanged: _,
+      bVirtualized: _,
     } = _,
     [_, _] = _.useState(!1),
     [_, _] = _.useState(void 0),
@@ -21143,7 +21325,8 @@ function _(_) {
         bFullScreen: _,
         setFullScreen: _,
         nFullScreenItemWidthPercentage: 80,
-        className: _,
+        className: _(_, !_ && `Hm5K6f61EY0-`),
+        bVirtualized: _,
         "aria-labelledby": _,
         scrollToAlignment: `center`,
         nNumItems: _,
@@ -21180,6 +21363,7 @@ function _(_) {
     getTitle: _,
     mapTags: _,
     onItemFocusChanged: _,
+    bVirtualized: !0,
   });
 }
 function _(_) {
@@ -21214,6 +21398,7 @@ function _(_) {
     nFriendReviews: _,
     getTitle: _,
     mapTags: _,
+    bVirtualized: !1,
   });
 }
 var _ = `LWIioibsq6U-`;
@@ -30699,7 +30884,7 @@ var _ = _.lazy(() =>
       __vite__mapDeps([
         16, 1, 2, 17, 18, 4, 5, 3, 6, 19, 20, 21, 7, 8, 9, 10, 11, 12, 13, 14,
         22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39,
-        40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55,
+        40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56,
       ]),
       import.meta.url,
     ),
@@ -37711,7 +37896,7 @@ var _ = class _ {
       __vite__mapDeps([
         16, 1, 2, 17, 18, 4, 5, 3, 6, 19, 20, 21, 7, 8, 9, 10, 11, 12, 13, 14,
         22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39,
-        40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55,
+        40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56,
       ]),
       import.meta.url,
     ),
@@ -41347,11 +41532,12 @@ var _ = class _ {
       }
       return this.m_rgMySaleTags;
     }
-    async GetTagRecommendorForThisSale(_, _, _, _, _, _, _) {
+    async GetTagRecommendorForThisSale(_, _, _, _, _, _, _, _) {
       if (
         !this.m_rgMyTagRecommendation &&
         (_ == null &&
           _ == null &&
+          !_?.nCreatorClanAccountId &&
           (this.m_rgMyTagRecommendation = _(
             `tag_recommender`,
             `application_config`,
@@ -41373,6 +41559,7 @@ var _ = class _ {
             tabfilter: _,
             bPrioritizeDiscounts: _,
             strSectionFilter: _,
+            storepagefilter: _ && JSON.stringify(_),
           },
           _ = await _.default.get(_, {
             params: _,
@@ -44730,22 +44917,22 @@ function _(_) {
   }
   return null;
 }
-function _(_, _) {
+function _(_, _, _) {
   let _ = _.GetClanInfoByClanAccountID(_.clanSteamID.GetAccountID());
-  return _(_, _ || !1, _(_, _));
+  return _(_, _ || !1, _ ?? _(_, _));
 }
-function _(_, _) {
+function _(_, _, _) {
   return {
-    storePageFilter: _(_, _.prioritize_discounts),
+    storePageFilter: _(_, _.prioritize_discounts, _),
     eStoreDiscoveryQueueType: _?.discovery_queue_type || 0,
   };
 }
 function _(_) {
-  let { event: _, section: _, language: _ } = _,
+  let { event: _, section: _, language: _, bGameLock: _ } = _,
     _ = _(),
     { storePageFilter: _, eStoreDiscoveryQueueType: _ } = _.useMemo(
-      () => _(_, _),
-      [_, _],
+      () => _(_, _, _),
+      [_, _, _],
     ),
     _ = _.GetELanguageFallback(_),
     _ =
@@ -46342,46 +46529,12 @@ var _ = class _ {
     let _ = this.m_rgRecentEvent.get(_);
     _.forEach((_) => _.push(_));
   }
-  GetEventTimeRange(_, _, _) {
-    if (_.event_schedule_use_relative_time) {
-      let _ = _.event_schedule_start_weeks ? _.event_schedule_start_weeks : _,
-        _ = _.event_schedule_end_weeks ? _.event_schedule_end_weeks : _,
-        _ = Date.now() / 1e3;
-      return {
-        start_time: _ - _ * _.PerWeek,
-        end_time: _ + _ * _.PerWeek,
-      };
-    }
-    return {
-      start_time: _.event_schedule_rtime_start ?? void 0,
-      end_time: _.event_schedule_rtime_end ?? void 0,
-    };
-  }
-  async GetRecentGameEventsForSalesPage(_, _, _, _) {
+  async GetRecentEventsForSalesPage(_, _, _, _) {
     let _ = _(`recent_events`, _, _?.unique_id, _);
     if (!_) return [];
     if (!this.m_rgRecentEvent.has(_) && !this.m_mapPromises.has(_)) {
-      let _ = {
-        _: _.COUNTRY || `US`,
-        _: _.LANGUAGE,
-        clan_account_id: _.clanSteamID.GetAccountID(),
-        clan_event_gid: _.GID,
-        count: _.smart_section_max_apps,
-        show_recent_first: !!_.event_schedule_show_recent_first,
-        hubtype: _.GetContentHub()?.type,
-        category: _.GetContentHub()?.category,
-        tagid: _.GetContentHub()?.tagid,
-        tabuniqueid: _?.unique_id || void 0,
-        tabfilter: _?.store_filter || void 0,
-        sectionid: _?.unique_id || void 0,
-        sectionfilter: _?.store_filter || void 0,
-        prune_list_optin_name: _.jsondata.prune_list_optin_name || void 0,
-        optin_tagid: _.jsondata.optin_tagid || void 0,
-        optin_prune_tagid: _.jsondata.optin_prune_tagid || void 0,
-        optin_only: _.jsondata.optin_only || void 0,
-        ...this.GetEventTimeRange(_, 2, 1),
-      };
-      this.m_mapPromises.set(_, this.InternalEventForSalePageSection(0, _, _));
+      let { strPath: _, params: _ } = _(_, _, _);
+      this.m_mapPromises.set(_, this.InternalEventForSalePageSection(_, _, _));
     }
     return this.m_mapPromises.get(_) ?? this.m_rgRecentEvent.get(_) ?? [];
   }
@@ -46407,41 +46560,21 @@ var _ = class _ {
         sectionfilter: _?.store_filter || void 0,
         sort: _?.recent_tagged_events_sort || void 0,
       };
-      this.m_mapPromises.set(_, this.InternalEventForSalePageSection(2, _, _));
-    }
-    return this.m_mapPromises.get(_) ?? this.m_rgRecentEvent.get(_) ?? [];
-  }
-  async GetRecentClanEventsForSalesPage(_, _, _, _) {
-    let _ = _(`recent_events`, _, _?.unique_id, _);
-    if (!_) return [];
-    if (!this.m_rgRecentEvent.has(_) && !this.m_mapPromises.has(_)) {
-      let _ = {
-        _: _.COUNTRY || `US`,
-        _: _.LANGUAGE,
-        count: _.smart_section_max_apps,
-        show_recent_first: !!_.event_schedule_show_recent_first,
-        clanid: _.clanSteamID.GetAccountID(),
-        tabuniqueid: _?.unique_id || void 0,
-        tabfilter: _?.store_filter || void 0,
-        sectionid: _?.unique_id || void 0,
-        sectionfilter: _?.store_filter || void 0,
-        sort: _?.recent_tagged_events_sort || void 0,
-        ...this.GetEventTimeRange(_, 4, 0),
-      };
-      this.m_mapPromises.set(_, this.InternalEventForSalePageSection(2, _, _));
+      this.m_mapPromises.set(
+        _,
+        this.InternalEventForSalePageSection(
+          `ajaxrecenttaggedsaleevents`,
+          _,
+          _,
+        ),
+      );
     }
     return this.m_mapPromises.get(_) ?? this.m_rgRecentEvent.get(_) ?? [];
   }
   async InternalEventForSalePageSection(_, _, _) {
     if ((this.Init(_), !this.m_rgRecentEvent.has(_))) {
       this.m_rgRecentEvent.set(_, []);
-      let _ = _.STORE_BASE_URL + `saleaction/`;
-      _ +=
-        _ == 0
-          ? `ajaxrecentsaleevents`
-          : _ == 1
-            ? `ajaxgetlivesaleevents`
-            : `ajaxrecenttaggedsaleevents`;
+      let _ = _.STORE_BASE_URL + `saleaction/` + _;
       try {
         let _ = await _.default.get(_, {
           params: _,
@@ -46495,7 +46628,10 @@ var _ = class _ {
         sectionfilter: _?.store_filter || void 0,
         origin: self.origin,
       };
-      this.m_mapPromises.set(_, this.InternalEventForSalePageSection(1, _, _));
+      this.m_mapPromises.set(
+        _,
+        this.InternalEventForSalePageSection(`ajaxgetlivesaleevents`, _, _),
+      );
     }
     return (
       this.m_mapPromises.get(_) ??
@@ -47306,6 +47442,7 @@ async function _(_, _, _, _, _, _, _, _, _, _, _ = 0) {
             _?.GetStoreFilter(),
             _,
             _(_),
+            _(_, _),
           )));
         break;
       case `ir_subscription`:
@@ -47340,6 +47477,14 @@ async function _(_, _, _, _, _, _, _, _, _, _, _ = 0) {
       bMoreRemaining: !1,
     }
   );
+}
+function _(_, _) {
+  if (_) return;
+  let _ = _.GetClanInfoByClanAccountID(_.clanSteamID.GetAccountID()),
+    _ = _(_, _(_, _));
+  if (!_(_)) return;
+  let _ = _.BIsVisibleEvent() && !_.BIsEventInFuture();
+  if (!_.nSaleTagID || _) return _;
 }
 async function _(_, _, _, _, _, _, _, _, _, _, _ = 0, _, _, _, _) {
   let _ = _(_, _, _, _);
@@ -47524,20 +47669,7 @@ async function _(_, _, _, _) {
     _ = [];
   return (
     _ === `recent_events`
-      ? (_ =
-          _.GetEventType() == 36
-            ? await _.Get().GetRecentClanEventsForSalesPage(
-                _,
-                _,
-                _?.GetTab(),
-                _,
-              )
-            : await _.Get().GetRecentGameEventsForSalesPage(
-                _,
-                _,
-                _?.GetTab(),
-                _,
-              ))
+      ? (_ = await _.Get().GetRecentEventsForSalesPage(_, _, _?.GetTab(), _))
       : _ === `recent_tagged_events`
         ? ((_ = await _.Get().GetRecentTaggedEventsForSalesPage(
             _,
@@ -53575,7 +53707,6 @@ var _ = {
     include_reviews: !0,
   },
   _ = new _(`TrailerAppVideo`),
-  _ = `trailercarousel_seen_intro_video`,
   _ = 3;
 function _(_) {
   let {
@@ -53590,13 +53721,7 @@ function _(_) {
       history: _,
     } = _,
     _ = _(),
-    _ =
-      _.trailer_carousel_intro_video_appid &&
-      Number(_.trailer_carousel_intro_video_appid) &&
-      _.trailer_carousel_intro_trailer_base_id &&
-      Number(_.trailer_carousel_intro_trailer_base_id)
-        ? Number(_.trailer_carousel_intro_video_appid)
-        : void 0,
+    _ = _(_)?.appid,
     _ = _.useMemo(
       () =>
         _ && _ > 0
@@ -53609,7 +53734,7 @@ function _(_) {
           : [],
       [_],
     ),
-    _ = _(_),
+    _ = _.useMemo(() => !!_ && _(_), [_]),
     [_, _] = _.useState(_ && _ ? 1 : 0),
     [_, _] = _.useState(!0),
     {
@@ -53620,11 +53745,7 @@ function _(_) {
     _ = _ && _ === _,
     _ = _.useCallback(
       (_) => {
-        if (_) {
-          let _ = _();
-          _.includes(_) ||
-            (_.push(_), localStorage.setItem(_, JSON.stringify(_)));
-        }
+        _ && _(_);
         let _ = ((_ % _) + _) % _;
         (_(_), _(!1));
       },
@@ -53771,16 +53892,6 @@ function _(_, _, _, _, _, _, _, _, _, _) {
     nAppIDCount: _.length,
     bInitialLoad: _,
   };
-}
-function _() {
-  try {
-    return JSON.parse(localStorage.getItem(_) ?? `[]`) ?? [];
-  } catch {
-    return [];
-  }
-}
-function _(_) {
-  return _.useMemo(() => (_ ? _().includes(_) : !1), [_]);
 }
 function _(_, _, _) {
   return (

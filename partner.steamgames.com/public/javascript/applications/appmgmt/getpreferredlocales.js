@@ -2,7 +2,7 @@
  ****/
 
 import { W as e } from "./chunk~de7f2df91c.js";
-import { D as t } from "./chunk~44f252525d.js";
+import { s as t } from "./chunk~c0bc1e08f9.js";
 function n() {
   return t().languages.map((e) => r(e.strISOCode));
 }

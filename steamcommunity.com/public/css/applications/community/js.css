@@ -912,7 +912,7 @@ dialog.djO4HBSaVEk-::backdrop {
   justify-content: center;
   align-items: center;
 }
-.S-ML1xJ2g6g-._7vVqomqu9DQ- > :first-child {
+.S-ML1xJ2g6g-._7vVqomqu9DQ- > :where(._6zj1EJeADnw-):first-child {
   border-radius: 0;
   border-top: 2px solid #282c2f;
   border-bottom: 2px solid #282c2f;
@@ -921,7 +921,7 @@ dialog.djO4HBSaVEk-::backdrop {
   border-start-start-radius: 20px;
   border-end-start-radius: 20px;
 }
-.S-ML1xJ2g6g-._7vVqomqu9DQ- > :last-child,
+.S-ML1xJ2g6g-._7vVqomqu9DQ- > :where(._6zj1EJeADnw-):last-child,
 .S-ML1xJ2g6g-._7vVqomqu9DQ- > :last-child.mHUNUyJB78w-,
 .S-ML1xJ2g6g-._7vVqomqu9DQ- > :last-child.mHUNUyJB78w-:hover {
   border-radius: 0;
@@ -1216,7 +1216,9 @@ dialog.djO4HBSaVEk-::backdrop {
 .BVUyBAN4vUI- > path:nth-child(8) {
   animation-delay: -0.4s;
 }
-.mOyzY60JBs0- > * {
+.mOyzY60JBs0- > :where(._080tIGIe5-E-),
+.mOyzY60JBs0- > :where(.xSaLLjd7tEk-),
+.mOyzY60JBs0- > :where(.F2-BEYiUOq0-) {
   animation-duration: 1s;
   animation-timing-function: linear;
   animation-iteration-count: infinite;
@@ -5227,7 +5229,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-text-green-description: #00af00;
   --color-text-green-note: #006b00;
 }
-:root[data-accent-color="greyneutral"],
 :root [data-accent-color="greyneutral"] {
   --color-accent-1: var(--color-greyneutral-1);
   --color-accent-2: var(--color-greyneutral-2);
@@ -5242,7 +5243,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-accent-11: var(--color-greyneutral-11);
   --color-accent-12: var(--color-greyneutral-12);
 }
-:root[data-dull-color="greyneutral"],
 :root [data-dull-color="greyneutral"] {
   --color-dull-1: var(--color-greyneutral-1);
   --color-dull-2: var(--color-greyneutral-2);
@@ -5257,7 +5257,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-dull-11: var(--color-greyneutral-11);
   --color-dull-12: var(--color-greyneutral-12);
 }
-:root[data-accent-color="mauve"],
 :root [data-accent-color="mauve"] {
   --color-accent-1: var(--color-mauve-1);
   --color-accent-2: var(--color-mauve-2);
@@ -5272,7 +5271,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-accent-11: var(--color-mauve-11);
   --color-accent-12: var(--color-mauve-12);
 }
-:root[data-dull-color="mauve"],
 :root [data-dull-color="mauve"] {
   --color-dull-1: var(--color-mauve-1);
   --color-dull-2: var(--color-mauve-2);
@@ -5287,7 +5285,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-dull-11: var(--color-mauve-11);
   --color-dull-12: var(--color-mauve-12);
 }
-:root[data-accent-color="slate"],
 :root [data-accent-color="slate"] {
   --color-accent-1: var(--color-slate-1);
   --color-accent-2: var(--color-slate-2);
@@ -5302,7 +5299,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-accent-11: var(--color-slate-11);
   --color-accent-12: var(--color-slate-12);
 }
-:root[data-dull-color="slate"],
 :root [data-dull-color="slate"] {
   --color-dull-1: var(--color-slate-1);
   --color-dull-2: var(--color-slate-2);
@@ -5317,7 +5313,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-dull-11: var(--color-slate-11);
   --color-dull-12: var(--color-slate-12);
 }
-:root[data-accent-color="sage"],
 :root [data-accent-color="sage"] {
   --color-accent-1: var(--color-sage-1);
   --color-accent-2: var(--color-sage-2);
@@ -5332,7 +5327,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-accent-11: var(--color-sage-11);
   --color-accent-12: var(--color-sage-12);
 }
-:root[data-dull-color="sage"],
 :root [data-dull-color="sage"] {
   --color-dull-1: var(--color-sage-1);
   --color-dull-2: var(--color-sage-2);
@@ -5347,7 +5341,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-dull-11: var(--color-sage-11);
   --color-dull-12: var(--color-sage-12);
 }
-:root[data-accent-color="olive"],
 :root [data-accent-color="olive"] {
   --color-accent-1: var(--color-olive-1);
   --color-accent-2: var(--color-olive-2);
@@ -5362,7 +5355,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-accent-11: var(--color-olive-11);
   --color-accent-12: var(--color-olive-12);
 }
-:root[data-dull-color="olive"],
 :root [data-dull-color="olive"] {
   --color-dull-1: var(--color-olive-1);
   --color-dull-2: var(--color-olive-2);
@@ -5377,7 +5369,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-dull-11: var(--color-olive-11);
   --color-dull-12: var(--color-olive-12);
 }
-:root[data-accent-color="sand"],
 :root [data-accent-color="sand"] {
   --color-accent-1: var(--color-sand-1);
   --color-accent-2: var(--color-sand-2);
@@ -5392,7 +5383,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-accent-11: var(--color-sand-11);
   --color-accent-12: var(--color-sand-12);
 }
-:root[data-dull-color="sand"],
 :root [data-dull-color="sand"] {
   --color-dull-1: var(--color-sand-1);
   --color-dull-2: var(--color-sand-2);
@@ -5407,7 +5397,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-dull-11: var(--color-sand-11);
   --color-dull-12: var(--color-sand-12);
 }
-:root[data-accent-color="tomato"],
 :root [data-accent-color="tomato"] {
   --color-accent-1: var(--color-tomato-1);
   --color-accent-2: var(--color-tomato-2);
@@ -5422,7 +5411,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-accent-11: var(--color-tomato-11);
   --color-accent-12: var(--color-tomato-12);
 }
-:root[data-dull-color="tomato"],
 :root [data-dull-color="tomato"] {
   --color-dull-1: var(--color-tomato-1);
   --color-dull-2: var(--color-tomato-2);
@@ -5437,7 +5425,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-dull-11: var(--color-tomato-11);
   --color-dull-12: var(--color-tomato-12);
 }
-:root[data-accent-color="red"],
 :root [data-accent-color="red"] {
   --color-accent-1: var(--color-red-1);
   --color-accent-2: var(--color-red-2);
@@ -5452,7 +5439,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-accent-11: var(--color-red-11);
   --color-accent-12: var(--color-red-12);
 }
-:root[data-dull-color="red"],
 :root [data-dull-color="red"] {
   --color-dull-1: var(--color-red-1);
   --color-dull-2: var(--color-red-2);
@@ -5467,7 +5453,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-dull-11: var(--color-red-11);
   --color-dull-12: var(--color-red-12);
 }
-:root[data-accent-color="ruby"],
 :root [data-accent-color="ruby"] {
   --color-accent-1: var(--color-ruby-1);
   --color-accent-2: var(--color-ruby-2);
@@ -5482,7 +5467,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-accent-11: var(--color-ruby-11);
   --color-accent-12: var(--color-ruby-12);
 }
-:root[data-dull-color="ruby"],
 :root [data-dull-color="ruby"] {
   --color-dull-1: var(--color-ruby-1);
   --color-dull-2: var(--color-ruby-2);
@@ -5497,7 +5481,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-dull-11: var(--color-ruby-11);
   --color-dull-12: var(--color-ruby-12);
 }
-:root[data-accent-color="crimson"],
 :root [data-accent-color="crimson"] {
   --color-accent-1: var(--color-crimson-1);
   --color-accent-2: var(--color-crimson-2);
@@ -5512,7 +5495,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-accent-11: var(--color-crimson-11);
   --color-accent-12: var(--color-crimson-12);
 }
-:root[data-dull-color="crimson"],
 :root [data-dull-color="crimson"] {
   --color-dull-1: var(--color-crimson-1);
   --color-dull-2: var(--color-crimson-2);
@@ -5527,7 +5509,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-dull-11: var(--color-crimson-11);
   --color-dull-12: var(--color-crimson-12);
 }
-:root[data-accent-color="pink"],
 :root [data-accent-color="pink"] {
   --color-accent-1: var(--color-pink-1);
   --color-accent-2: var(--color-pink-2);
@@ -5542,7 +5523,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-accent-11: var(--color-pink-11);
   --color-accent-12: var(--color-pink-12);
 }
-:root[data-dull-color="pink"],
 :root [data-dull-color="pink"] {
   --color-dull-1: var(--color-pink-1);
   --color-dull-2: var(--color-pink-2);
@@ -5557,7 +5537,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-dull-11: var(--color-pink-11);
   --color-dull-12: var(--color-pink-12);
 }
-:root[data-accent-color="plum"],
 :root [data-accent-color="plum"] {
   --color-accent-1: var(--color-plum-1);
   --color-accent-2: var(--color-plum-2);
@@ -5572,7 +5551,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-accent-11: var(--color-plum-11);
   --color-accent-12: var(--color-plum-12);
 }
-:root[data-dull-color="plum"],
 :root [data-dull-color="plum"] {
   --color-dull-1: var(--color-plum-1);
   --color-dull-2: var(--color-plum-2);
@@ -5587,7 +5565,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-dull-11: var(--color-plum-11);
   --color-dull-12: var(--color-plum-12);
 }
-:root[data-accent-color="purple"],
 :root [data-accent-color="purple"] {
   --color-accent-1: var(--color-purple-1);
   --color-accent-2: var(--color-purple-2);
@@ -5602,7 +5579,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-accent-11: var(--color-purple-11);
   --color-accent-12: var(--color-purple-12);
 }
-:root[data-dull-color="purple"],
 :root [data-dull-color="purple"] {
   --color-dull-1: var(--color-purple-1);
   --color-dull-2: var(--color-purple-2);
@@ -5617,7 +5593,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-dull-11: var(--color-purple-11);
   --color-dull-12: var(--color-purple-12);
 }
-:root[data-accent-color="violet"],
 :root [data-accent-color="violet"] {
   --color-accent-1: var(--color-violet-1);
   --color-accent-2: var(--color-violet-2);
@@ -5632,7 +5607,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-accent-11: var(--color-violet-11);
   --color-accent-12: var(--color-violet-12);
 }
-:root[data-dull-color="violet"],
 :root [data-dull-color="violet"] {
   --color-dull-1: var(--color-violet-1);
   --color-dull-2: var(--color-violet-2);
@@ -5647,7 +5621,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-dull-11: var(--color-violet-11);
   --color-dull-12: var(--color-violet-12);
 }
-:root[data-accent-color="iris"],
 :root [data-accent-color="iris"] {
   --color-accent-1: var(--color-iris-1);
   --color-accent-2: var(--color-iris-2);
@@ -5662,7 +5635,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-accent-11: var(--color-iris-11);
   --color-accent-12: var(--color-iris-12);
 }
-:root[data-dull-color="iris"],
 :root [data-dull-color="iris"] {
   --color-dull-1: var(--color-iris-1);
   --color-dull-2: var(--color-iris-2);
@@ -5677,7 +5649,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-dull-11: var(--color-iris-11);
   --color-dull-12: var(--color-iris-12);
 }
-:root[data-accent-color="indigo"],
 :root [data-accent-color="indigo"] {
   --color-accent-1: var(--color-indigo-1);
   --color-accent-2: var(--color-indigo-2);
@@ -5692,7 +5663,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-accent-11: var(--color-indigo-11);
   --color-accent-12: var(--color-indigo-12);
 }
-:root[data-dull-color="indigo"],
 :root [data-dull-color="indigo"] {
   --color-dull-1: var(--color-indigo-1);
   --color-dull-2: var(--color-indigo-2);
@@ -5707,7 +5677,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-dull-11: var(--color-indigo-11);
   --color-dull-12: var(--color-indigo-12);
 }
-:root[data-accent-color="blue"],
 :root [data-accent-color="blue"] {
   --color-accent-1: var(--color-blue-1);
   --color-accent-2: var(--color-blue-2);
@@ -5722,7 +5691,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-accent-11: var(--color-blue-11);
   --color-accent-12: var(--color-blue-12);
 }
-:root[data-dull-color="blue"],
 :root [data-dull-color="blue"] {
   --color-dull-1: var(--color-blue-1);
   --color-dull-2: var(--color-blue-2);
@@ -5737,7 +5705,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-dull-11: var(--color-blue-11);
   --color-dull-12: var(--color-blue-12);
 }
-:root[data-accent-color="cyan"],
 :root [data-accent-color="cyan"] {
   --color-accent-1: var(--color-cyan-1);
   --color-accent-2: var(--color-cyan-2);
@@ -5752,7 +5719,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-accent-11: var(--color-cyan-11);
   --color-accent-12: var(--color-cyan-12);
 }
-:root[data-dull-color="cyan"],
 :root [data-dull-color="cyan"] {
   --color-dull-1: var(--color-cyan-1);
   --color-dull-2: var(--color-cyan-2);
@@ -5767,7 +5733,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-dull-11: var(--color-cyan-11);
   --color-dull-12: var(--color-cyan-12);
 }
-:root[data-accent-color="teal"],
 :root [data-accent-color="teal"] {
   --color-accent-1: var(--color-teal-1);
   --color-accent-2: var(--color-teal-2);
@@ -5782,7 +5747,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-accent-11: var(--color-teal-11);
   --color-accent-12: var(--color-teal-12);
 }
-:root[data-dull-color="teal"],
 :root [data-dull-color="teal"] {
   --color-dull-1: var(--color-teal-1);
   --color-dull-2: var(--color-teal-2);
@@ -5797,7 +5761,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-dull-11: var(--color-teal-11);
   --color-dull-12: var(--color-teal-12);
 }
-:root[data-accent-color="jade"],
 :root [data-accent-color="jade"] {
   --color-accent-1: var(--color-jade-1);
   --color-accent-2: var(--color-jade-2);
@@ -5812,7 +5775,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-accent-11: var(--color-jade-11);
   --color-accent-12: var(--color-jade-12);
 }
-:root[data-dull-color="jade"],
 :root [data-dull-color="jade"] {
   --color-dull-1: var(--color-jade-1);
   --color-dull-2: var(--color-jade-2);
@@ -5827,7 +5789,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-dull-11: var(--color-jade-11);
   --color-dull-12: var(--color-jade-12);
 }
-:root[data-accent-color="green"],
 :root [data-accent-color="green"] {
   --color-accent-1: var(--color-green-1);
   --color-accent-2: var(--color-green-2);
@@ -5842,7 +5803,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-accent-11: var(--color-green-11);
   --color-accent-12: var(--color-green-12);
 }
-:root[data-dull-color="green"],
 :root [data-dull-color="green"] {
   --color-dull-1: var(--color-green-1);
   --color-dull-2: var(--color-green-2);
@@ -5857,7 +5817,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-dull-11: var(--color-green-11);
   --color-dull-12: var(--color-green-12);
 }
-:root[data-accent-color="grass"],
 :root [data-accent-color="grass"] {
   --color-accent-1: var(--color-grass-1);
   --color-accent-2: var(--color-grass-2);
@@ -5872,7 +5831,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-accent-11: var(--color-grass-11);
   --color-accent-12: var(--color-grass-12);
 }
-:root[data-dull-color="grass"],
 :root [data-dull-color="grass"] {
   --color-dull-1: var(--color-grass-1);
   --color-dull-2: var(--color-grass-2);
@@ -5887,7 +5845,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-dull-11: var(--color-grass-11);
   --color-dull-12: var(--color-grass-12);
 }
-:root[data-accent-color="storegreen"],
 :root [data-accent-color="storegreen"] {
   --color-accent-1: var(--color-storegreen-1);
   --color-accent-2: var(--color-storegreen-2);
@@ -5902,7 +5859,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-accent-11: var(--color-storegreen-11);
   --color-accent-12: var(--color-storegreen-12);
 }
-:root[data-dull-color="storegreen"],
 :root [data-dull-color="storegreen"] {
   --color-dull-1: var(--color-storegreen-1);
   --color-dull-2: var(--color-storegreen-2);
@@ -5917,7 +5873,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-dull-11: var(--color-storegreen-11);
   --color-dull-12: var(--color-storegreen-12);
 }
-:root[data-accent-color="brown"],
 :root [data-accent-color="brown"] {
   --color-accent-1: var(--color-brown-1);
   --color-accent-2: var(--color-brown-2);
@@ -5932,7 +5887,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-accent-11: var(--color-brown-11);
   --color-accent-12: var(--color-brown-12);
 }
-:root[data-dull-color="brown"],
 :root [data-dull-color="brown"] {
   --color-dull-1: var(--color-brown-1);
   --color-dull-2: var(--color-brown-2);
@@ -5947,7 +5901,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-dull-11: var(--color-brown-11);
   --color-dull-12: var(--color-brown-12);
 }
-:root[data-accent-color="bronze"],
 :root [data-accent-color="bronze"] {
   --color-accent-1: var(--color-bronze-1);
   --color-accent-2: var(--color-bronze-2);
@@ -5962,7 +5915,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-accent-11: var(--color-bronze-11);
   --color-accent-12: var(--color-bronze-12);
 }
-:root[data-dull-color="bronze"],
 :root [data-dull-color="bronze"] {
   --color-dull-1: var(--color-bronze-1);
   --color-dull-2: var(--color-bronze-2);
@@ -5977,7 +5929,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-dull-11: var(--color-bronze-11);
   --color-dull-12: var(--color-bronze-12);
 }
-:root[data-accent-color="gold"],
 :root [data-accent-color="gold"] {
   --color-accent-1: var(--color-gold-1);
   --color-accent-2: var(--color-gold-2);
@@ -5992,7 +5943,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-accent-11: var(--color-gold-11);
   --color-accent-12: var(--color-gold-12);
 }
-:root[data-dull-color="gold"],
 :root [data-dull-color="gold"] {
   --color-dull-1: var(--color-gold-1);
   --color-dull-2: var(--color-gold-2);
@@ -6007,7 +5957,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-dull-11: var(--color-gold-11);
   --color-dull-12: var(--color-gold-12);
 }
-:root[data-accent-color="sky"],
 :root [data-accent-color="sky"] {
   --color-accent-1: var(--color-sky-1);
   --color-accent-2: var(--color-sky-2);
@@ -6022,7 +5971,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-accent-11: var(--color-sky-11);
   --color-accent-12: var(--color-sky-12);
 }
-:root[data-dull-color="sky"],
 :root [data-dull-color="sky"] {
   --color-dull-1: var(--color-sky-1);
   --color-dull-2: var(--color-sky-2);
@@ -6037,7 +5985,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-dull-11: var(--color-sky-11);
   --color-dull-12: var(--color-sky-12);
 }
-:root[data-accent-color="mint"],
 :root [data-accent-color="mint"] {
   --color-accent-1: var(--color-mint-1);
   --color-accent-2: var(--color-mint-2);
@@ -6052,7 +5999,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-accent-11: var(--color-mint-11);
   --color-accent-12: var(--color-mint-12);
 }
-:root[data-dull-color="mint"],
 :root [data-dull-color="mint"] {
   --color-dull-1: var(--color-mint-1);
   --color-dull-2: var(--color-mint-2);
@@ -6067,7 +6013,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-dull-11: var(--color-mint-11);
   --color-dull-12: var(--color-mint-12);
 }
-:root[data-accent-color="lime"],
 :root [data-accent-color="lime"] {
   --color-accent-1: var(--color-lime-1);
   --color-accent-2: var(--color-lime-2);
@@ -6082,7 +6027,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-accent-11: var(--color-lime-11);
   --color-accent-12: var(--color-lime-12);
 }
-:root[data-dull-color="lime"],
 :root [data-dull-color="lime"] {
   --color-dull-1: var(--color-lime-1);
   --color-dull-2: var(--color-lime-2);
@@ -6097,7 +6041,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-dull-11: var(--color-lime-11);
   --color-dull-12: var(--color-lime-12);
 }
-:root[data-accent-color="yellow"],
 :root [data-accent-color="yellow"] {
   --color-accent-1: var(--color-yellow-1);
   --color-accent-2: var(--color-yellow-2);
@@ -6112,7 +6055,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-accent-11: var(--color-yellow-11);
   --color-accent-12: var(--color-yellow-12);
 }
-:root[data-dull-color="yellow"],
 :root [data-dull-color="yellow"] {
   --color-dull-1: var(--color-yellow-1);
   --color-dull-2: var(--color-yellow-2);
@@ -6127,7 +6069,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-dull-11: var(--color-yellow-11);
   --color-dull-12: var(--color-yellow-12);
 }
-:root[data-accent-color="amber"],
 :root [data-accent-color="amber"] {
   --color-accent-1: var(--color-amber-1);
   --color-accent-2: var(--color-amber-2);
@@ -6142,7 +6083,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-accent-11: var(--color-amber-11);
   --color-accent-12: var(--color-amber-12);
 }
-:root[data-dull-color="amber"],
 :root [data-dull-color="amber"] {
   --color-dull-1: var(--color-amber-1);
   --color-dull-2: var(--color-amber-2);
@@ -6157,7 +6097,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-dull-11: var(--color-amber-11);
   --color-dull-12: var(--color-amber-12);
 }
-:root[data-accent-color="orange"],
 :root [data-accent-color="orange"] {
   --color-accent-1: var(--color-orange-1);
   --color-accent-2: var(--color-orange-2);
@@ -6172,7 +6111,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-accent-11: var(--color-orange-11);
   --color-accent-12: var(--color-orange-12);
 }
-:root[data-dull-color="orange"],
 :root [data-dull-color="orange"] {
   --color-dull-1: var(--color-orange-1);
   --color-dull-2: var(--color-orange-2);
@@ -6187,7 +6125,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-dull-11: var(--color-orange-11);
   --color-dull-12: var(--color-orange-12);
 }
-:root[data-accent-color="valveonly"],
 :root [data-accent-color="valveonly"] {
   --color-accent-1: var(--color-valveonly-1);
   --color-accent-2: var(--color-valveonly-2);
@@ -6202,7 +6139,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-accent-11: var(--color-valveonly-11);
   --color-accent-12: var(--color-valveonly-12);
 }
-:root[data-dull-color="valveonly"],
 :root [data-dull-color="valveonly"] {
   --color-dull-1: var(--color-valveonly-1);
   --color-dull-2: var(--color-valveonly-2);
@@ -6245,7 +6181,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-dull-11: var(--color-accent-11);
   --color-dull-12: var(--color-accent-12);
 }
-:root[data-body-text-color="text-light"],
 :root [data-body-text-color="text-light"] {
   --color-text-body-title: var(--color-text-light-title);
   --color-text-body-subtitle: var(--color-text-light-subtitle);
@@ -6253,7 +6188,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-text-body-description: var(--color-text-light-description);
   --color-text-body-note: var(--color-text-light-note);
 }
-:root[data-body-text-color="text-red"],
 :root [data-body-text-color="text-red"] {
   --color-text-body-title: var(--color-text-red-title);
   --color-text-body-subtitle: var(--color-text-red-subtitle);
@@ -6261,7 +6195,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-text-body-description: var(--color-text-red-description);
   --color-text-body-note: var(--color-text-red-note);
 }
-:root[data-body-text-color="text-yellow"],
 :root [data-body-text-color="text-yellow"] {
   --color-text-body-title: var(--color-text-yellow-title);
   --color-text-body-subtitle: var(--color-text-yellow-subtitle);
@@ -6269,7 +6202,6 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   --color-text-body-description: var(--color-text-yellow-description);
   --color-text-body-note: var(--color-text-yellow-note);
 }
-:root[data-body-text-color="text-green"],
 :root [data-body-text-color="text-green"] {
   --color-text-body-title: var(--color-text-green-title);
   --color-text-body-subtitle: var(--color-text-green-subtitle);
@@ -7354,7 +7286,7 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
 .Yyx5Rkc0C04-:hover {
   background: var(--hover-background, var(--background));
 }
-.Yyx5Rkc0C04-:focus-visible {
+.Yyx5Rkc0C04-.LLan086m3yE-:focus-visible {
   outline-offset: -2px;
   outline: 2px solid #fff;
 }
@@ -7464,6 +7396,54 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
 }
 .Yyx5Rkc0C04-:where(.n-Q3jnI7IeY-) {
   min-width: var(--min-width);
+}
+:where(.Qq0VJLggr78-) {
+  position: relative;
+}
+.Qq0VJLggr78-:focus:after,
+.Qq0VJLggr78-.gpfocus:after,
+.Qq0VJLggr78-:has(:is(input, textarea):focus):after {
+  content: "";
+  z-index: 1;
+  pointer-events: none;
+  outline-offset: 2px;
+  outline: 2px solid #fff9;
+  animation:
+    0.5s zIiZtaXu-R0-,
+    0.4s MRL4pVWMKpA-,
+    0.4s _2acRvVdEZvI-,
+    1.2s ease-in-out 0.4s 20 _5l1PjtUHD8k-;
+  position: absolute;
+  inset: 0;
+}
+@keyframes zIiZtaXu-R0- {
+  0% {
+    background-color: #ffffff14;
+  }
+  to {
+    background-color: #fff0;
+  }
+}
+@keyframes MRL4pVWMKpA- {
+  0% {
+    outline: 12px solid;
+  }
+  to {
+    outline: 2px solid;
+  }
+}
+@keyframes _2acRvVdEZvI- {
+  0% {
+    outline-color: #fff0;
+  }
+  to {
+    outline-color: #fff9;
+  }
+}
+@keyframes _5l1PjtUHD8k- {
+  50% {
+    opacity: 0.4;
+  }
 }
 .ghKPu7ElHI4- {
   --spinner-color: var(--color-accent-8);
@@ -7685,6 +7665,27 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
 ._1ogKYNGwSuc-[aria-disabled="true"][data-focused="true"] {
   background: var(--color-dull-9);
 }
+._3jpwJsAoUYI-.bd8TgcyHNCM- {
+  filter: drop-shadow(0 0 8px #00000080);
+}
+._1ogKYNGwSuc-.bd8TgcyHNCM- {
+  color: var(--color-greyneutral-12);
+  font-size: var(--text-size-4);
+  line-height: var(--line-height-4);
+}
+._1ogKYNGwSuc-.bd8TgcyHNCM-[aria-disabled="true"] {
+  color: #ffffff4d;
+  background: 0 0;
+}
+._1ogKYNGwSuc-.bd8TgcyHNCM-[data-selected="true"] {
+  background: var(--color-greyneutral-8);
+  color: #fff;
+}
+._1ogKYNGwSuc-.bd8TgcyHNCM-[data-focused="true"],
+._1ogKYNGwSuc-.bd8TgcyHNCM-:focus {
+  color: var(--color-greyneutral-2);
+  background: #fff;
+}
 @keyframes l5sgPaiJkkY- {
   0% {
     opacity: 0;
@@ -7736,7 +7737,7 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
 :where(.WvP1Y18EUvo-).jwWjaxXPsDM- {
   --padding: 0 var(--spacing-3);
 }
-:where(.WvP1Y18EUvo-):focus-visible:not(textarea) {
+:where(.WvP1Y18EUvo-):where(.v-iPLczD4mw-):focus-visible:not(textarea) {
   outline-offset: -2px;
   outline: 2px solid #fff;
 }
@@ -7826,7 +7827,7 @@ button.DialogButton._1k0t2Q-C2OU-._1k0t2Q-C2OU-:enabled:active:hover {
   outline-offset: -1px;
   --bg-color: var(--color-dull-8);
 }
-:where(.rVesyBhAePM-):focus-visible:not(textarea) {
+:where(.rVesyBhAePM-):where(.v-iPLczD4mw-):focus-visible:not(textarea) {
   outline-offset: -2px;
   outline: 2px solid #fff;
 }

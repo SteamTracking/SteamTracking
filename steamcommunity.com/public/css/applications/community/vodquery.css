@@ -38,6 +38,12 @@
   opacity: 0.5;
   pointer-events: none;
 }
+@media (pointer: coarse) {
+  .-WD8g17w7iA- {
+    margin: 4px;
+    padding: 10px;
+  }
+}
 .Og4Odc3VLI8- {
   background-color: #ff69b4;
   border: 1px solid;

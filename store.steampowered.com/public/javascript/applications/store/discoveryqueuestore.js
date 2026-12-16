@@ -3,25 +3,25 @@
 
 import { o as e } from "./chunk~f025431ab0.js";
 import { It as t, Ot as n, kt as r } from "./chunk~01cfc309bf.js";
-import { n as i, t as a } from "./chunk~e867464c75.js";
 import {
-  $x as o,
-  Ay as s,
-  Fl as c,
-  Fy as l,
-  Hl as u,
-  Kb as d,
-  My as f,
-  bx as p,
-  ft as m,
-  kx as h,
-  lx as g,
-  pt as _,
-  qb as v,
-  tb as y,
+  Jx as i,
+  Ox as a,
+  Ql as o,
+  Yy as s,
+  Zy as c,
+  an as l,
+  au as u,
+  bb as d,
+  dt as f,
+  dx as p,
+  eb as m,
+  ft as h,
+  fx as g,
+  vS as _,
+  zx as v,
 } from "./main.js";
-var b = e(t());
-function x(e, t) {
+var y = e(t());
+function b(e, t) {
   let n = e.toString();
   if (
     t?.strContentHubType != `newreleases` &&
@@ -48,13 +48,10 @@ function x(e, t) {
   }
   return n;
 }
-function S(e) {
-  return i(JSON.stringify(e));
+function x(e) {
+  return l(JSON.stringify(e));
 }
-function C(e) {
-  return JSON.parse(a(e));
-}
-var w = class e {
+var S = class e {
   m_transport;
   m_mapDiscoveryQueues = new Map();
   m_mapSkippedApps = new Map();
@@ -64,47 +61,47 @@ var w = class e {
   m_setExhuasted = new Set();
   m_mapExhuastedCallback = new Map();
   GetTotalSkippedAppsForDiscoveryQueue(e, t) {
-    let n = x(e, t);
+    let n = b(e, t);
     return this.m_mapDiscoveryQueues.get(n)?.skipped ?? 0;
   }
   GetNumAppsSeenForDiscoveryQueue(e, t) {
-    let n = x(e, t);
+    let n = b(e, t);
     return this.m_mapSkippedAppCount.get(n) || 0;
   }
   GetSkippedAppKey(e, t, n) {
-    return `${e}_${x(t, n)}`;
+    return `${e}_${b(t, n)}`;
   }
   GetInClientCompletedQueues(e, t) {
-    let n = x(e, t);
+    let n = b(e, t);
     return this.m_mapInClientCompleted.get(n) || 0;
   }
   GetInClientCompletedQueuesCallback(e, t) {
-    let n = x(e, t);
+    let n = b(e, t);
     return (
       this.m_mapInClientCompletedCallback.has(n) ||
-        this.m_mapInClientCompletedCallback.set(n, new o()),
+        this.m_mapInClientCompletedCallback.set(n, new _()),
       this.m_mapInClientCompletedCallback.get(n)
     );
   }
   GetExhaustedCallback(e, t) {
-    let n = x(e, t);
+    let n = b(e, t);
     return (
       this.m_mapExhuastedCallback.has(n) ||
-        this.m_mapExhuastedCallback.set(n, d(!1)),
+        this.m_mapExhuastedCallback.set(n, p(!1)),
       this.m_mapExhuastedCallback.get(n)
     );
   }
   BIsExhausted(e, t) {
-    let n = x(e, t);
+    let n = b(e, t);
     return this.m_setExhuasted.has(n);
   }
   async LoadDiscoveryQueue(e, t, n) {
-    let r = x(e, n);
+    let r = b(e, n);
     if (!this.m_transport) return 2;
     try {
-      let i = m(this.m_transport, e, t, n);
-      t && (await y.invalidateQueries({ queryKey: i.queryKey }));
-      let a = await y.fetchQuery(i);
+      let i = f(this.m_transport, e, t, n);
+      t && (await d.invalidateQueries({ queryKey: i.queryKey }));
+      let a = await d.fetchQuery(i);
       return (
         this.m_mapDiscoveryQueues.set(r, a),
         a.exhausted
@@ -130,7 +127,7 @@ var w = class e {
     }
   }
   async GetDiscoveryQueueAppsOfType(e, t, n) {
-    let r = x(e, n);
+    let r = b(e, n);
     return (
       (!t && this.m_mapDiscoveryQueues.has(r)) ||
         (await this.LoadDiscoveryQueue(e, t, n)),
@@ -143,37 +140,37 @@ var w = class e {
   async SkipDiscoveryQueueItem(e, t, n) {
     let r = this.GetSkippedAppKey(e, t, n);
     if (!this.m_mapSkippedApps.has(r)) {
-      let i = x(t, n),
-        a = this.m_mapDiscoveryQueues.get(i)?.appids,
-        o = a?.[a.length - 1] == e;
+      let a = b(t, n),
+        o = this.m_mapDiscoveryQueues.get(a)?.appids,
+        s = o?.[o.length - 1] == e;
       (this.m_mapSkippedApps.set(r, !0),
         this.m_mapSkippedAppCount.set(
-          i,
-          (this.m_mapSkippedAppCount.get(i) || 0) + 1,
+          a,
+          (this.m_mapSkippedAppCount.get(a) || 0) + 1,
         ));
-      let s = h.Init(f);
+      let l = i.Init(c);
       if (
-        (s.Body().set_appid(e),
-        s.Body().set_queue_type(t),
+        (l.Body().set_appid(e),
+        l.Body().set_queue_type(t),
         (n?.nSaleTagID || n?.strContentHubType) &&
-          s.Body().set_store_page_filter(_(n, !0)),
+          l.Body().set_store_page_filter(h(n, !0)),
         !this.m_transport)
       ) {
         (console.warn(`Error`, `no transport`, `failed to skip appid `, e),
           this.m_mapSkippedApps.delete(r));
         return;
       }
-      let c = (
-        await l.SkipDiscoveryQueueItem(this.m_transport, s)
+      let u = (
+        await m.SkipDiscoveryQueueItem(this.m_transport, l)
       ).GetEResult();
-      c != 1 && c != 29
-        ? (console.warn(`Error`, c, `failed to skip appid `, e),
+      u != 1 && u != 29
+        ? (console.warn(`Error`, u, `failed to skip appid `, e),
           this.m_mapSkippedApps.delete(r))
-        : o && this.MarkDiscoveryQueueCompleted(t, n);
+        : s && this.MarkDiscoveryQueueCompleted(t, n);
     }
   }
   MarkDiscoveryQueueCompleted(e, t) {
-    let n = x(e, t);
+    let n = b(e, t);
     if (this.m_mapInClientCompleted.has(n)) {
       let r = this.m_mapInClientCompleted.get(n) + 1;
       (this.m_mapInClientCompleted.set(n, r),
@@ -183,13 +180,13 @@ var w = class e {
         this.GetInClientCompletedQueuesCallback(e, t).Dispatch(0));
   }
   async LoadSkippedApps(e, t) {
-    x(e, t);
-    let n = h.Init(s);
+    b(e, t);
+    let n = i.Init(s);
     if (
-      (n.Body().set_steamid(p.steamid),
+      (n.Body().set_steamid(v.steamid),
       n.Body().set_queue_type(e),
       (t?.nSaleTagID || t?.strContentHubType) &&
-        n.Body().set_store_page_filter(_(t, !0)),
+        n.Body().set_store_page_filter(h(t, !0)),
       !this.m_transport)
     )
       return (
@@ -200,7 +197,7 @@ var w = class e {
         ),
         []
       );
-    let r = await l.GetDiscoveryQueueSkippedApps(this.m_transport, n);
+    let r = await m.GetDiscoveryQueueSkippedApps(this.m_transport, n);
     return r.GetEResult() === 1
       ? r.Body().appids() || []
       : (console.warn(
@@ -227,16 +224,16 @@ var w = class e {
     n(this);
   }
 };
-v([r], w.prototype, `m_mapDiscoveryQueues`, void 0);
+g([r], S.prototype, `m_mapDiscoveryQueues`, void 0);
+function C(e, t) {
+  let [n, r] = (0, y.useState)(S.Get().GetInClientCompletedQueues(e, t));
+  return (o(S.Get().GetInClientCompletedQueuesCallback(e, t), r), n);
+}
+function w(e, t) {
+  return u(S.Get().GetExhaustedCallback(e, t));
+}
 function T(e, t) {
-  let [n, r] = (0, b.useState)(w.Get().GetInClientCompletedQueues(e, t));
-  return (c(w.Get().GetInClientCompletedQueuesCallback(e, t), r), n);
-}
-function E(e, t) {
-  return u(w.Get().GetExhaustedCallback(e, t));
-}
-function D(e, t) {
-  let n = b.useMemo(() => g(`discovery_queue_name`, `application_config`), []);
+  let n = y.useMemo(() => a(`discovery_queue_name`, `application_config`), []);
   return typeof n == `string` && n.length > 0 ? n : ``;
 }
-export { T as a, D as i, w as n, E as o, C as r, S as t };
+export { w as a, C as i, S as n, T as r, x as t };

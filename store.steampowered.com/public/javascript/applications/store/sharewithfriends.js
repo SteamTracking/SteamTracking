@@ -13,66 +13,66 @@ import {
 import { X as s, Y as c, it as l, pt as u } from "./chunk~f57d770d64.js";
 import "./chunk~8681f5c764.js";
 import { t as d } from "./chunk~eefd71512b.js";
-import { A as f, a as p, t as m } from "./chunk~a19d1add1e.js";
-import { v as h } from "./chunk~2f8c67b4de.js";
-import { n as g } from "./chunk~91ae5e1167.js";
-import { r as _ } from "./chunk~5a091db425.js";
-import { o as v } from "./chunk~6cf3fe3e07.js";
-import { t as y } from "./chunk~c55d6473b2.js";
-import { n as b } from "./chunk~d382bdf2cf.js";
-import { l as ee, n as te, p as x } from "./chunk~0be5d7b286.js";
-import { l as ne, t as S } from "./chunk~05a38bc848.js";
+import { A as f, a as p, t as ee } from "./chunk~a19d1add1e.js";
+import { v as m } from "./chunk~2f8c67b4de.js";
+import { r as h } from "./chunk~5a091db425.js";
+import { o as g } from "./chunk~6cf3fe3e07.js";
+import { t as _ } from "./chunk~c55d6473b2.js";
+import { n as v } from "./chunk~d382bdf2cf.js";
+import { l as y, n as te, p as b } from "./chunk~0be5d7b286.js";
+import { l as ne, t as x } from "./chunk~05a38bc848.js";
 import "./chunk~6f51836c6e.js";
 import { n as re } from "./chunk~a6c148633d.js";
+import { t as ie } from "./chunk~da10f84ec7.js";
 import {
-  Bn as ie,
-  Fc as C,
-  Hn as w,
-  Ku as T,
-  Ln as E,
-  Lr as ae,
-  Or as oe,
-  Qy as D,
-  Rn as se,
-  Un as O,
-  Vr as ce,
-  Xr as k,
-  Zu as le,
-  _x as ue,
-  br as de,
-  bx as fe,
-  cx as pe,
-  dr as me,
-  dt as he,
-  eS as A,
-  er as ge,
-  fb as _e,
-  fr as j,
-  gr as ve,
-  kx as ye,
-  lS as be,
-  lr as xe,
-  ox as Se,
-  qb as M,
-  rt as Ce,
-  rx as N,
-  sb as P,
-  sr as F,
-  vx as I,
+  $r as ae,
+  Br as oe,
+  Cr as se,
+  Dx as ce,
+  Eb as S,
+  Ix as le,
+  Jx as ue,
+  Lx as C,
+  Mr as de,
+  OS as fe,
+  Or as pe,
+  Qc as w,
+  Qn as me,
+  Sx as T,
+  Tx as he,
+  Xn as ge,
+  Yn as E,
+  Yr as _e,
+  _b as D,
+  ci as O,
+  er as k,
+  fr as ve,
+  fx as A,
+  jb as ye,
+  ld as j,
+  md as be,
+  nt as xe,
+  tr as M,
+  ut as Se,
+  wr as N,
+  xr as Ce,
+  yS as P,
+  yr as F,
+  zx as we,
 } from "./main.js";
-var L = e(n()),
-  we = e(o()),
+var I = e(n()),
+  L = e(o()),
   Te = `_0ayR5P4snOQ-`,
   Ee = `CTubiAgon4c-`,
   De = `_4Y5F2iyNmd4-`,
   Oe = `_7zJSazZLpTI-`,
   ke = `xFTxNDMXZvw-`,
   R = a(),
-  z = class extends L.Component {
+  z = class extends I.Component {
     m_strLastSearch;
     m_rgCurrentMatches = [];
     m_mapMatchByKey = new Map();
-    containerRef = L.createRef();
+    containerRef = I.createRef();
     constructor(e) {
       (super(e),
         (this.m_hMobxSearchDisposer = t(async () => {
@@ -247,12 +247,12 @@ var L = e(n()),
       });
     }
   };
-(M([A], z.prototype, `OnKeyDown`, null),
-  M([A], z.prototype, `OnClickSuggestion`, null),
-  M([A], z.prototype, `OnMouseOverSuggestion`, null),
-  M([A], z.prototype, `BindSelectedElement`, null));
-var Ae = class extends L.PureComponent {
-  containerRef = L.createRef();
+(A([P], z.prototype, `OnKeyDown`, null),
+  A([P], z.prototype, `OnClickSuggestion`, null),
+  A([P], z.prototype, `OnMouseOverSuggestion`, null),
+  A([P], z.prototype, `BindSelectedElement`, null));
+var Ae = class extends I.PureComponent {
+  containerRef = I.createRef();
   OnMouseOver(e) {
     this.props.fnOnMouseOver(this.props.matchKey);
   }
@@ -261,7 +261,7 @@ var Ae = class extends L.PureComponent {
   }
   render() {
     return (0, R.jsx)(`div`, {
-      className: C(De, Oe, this.props.bIsSelected ? ke : ``),
+      className: w(De, Oe, this.props.bIsSelected ? ke : ``),
       onMouseEnter: this.OnMouseOver,
       onClick: this.OnClick,
       ref: this.containerRef,
@@ -269,8 +269,8 @@ var Ae = class extends L.PureComponent {
     });
   }
 };
-(M([A], Ae.prototype, `OnMouseOver`, null),
-  M([A], Ae.prototype, `OnClick`, null));
+(A([P], Ae.prototype, `OnMouseOver`, null),
+  A([P], Ae.prototype, `OnClick`, null));
 var je = `ARyrUoFBJKQ-`,
   Me = class extends z {
     performSearch(e) {
@@ -284,7 +284,7 @@ var je = `ARyrUoFBJKQ-`,
     }
     renderMatch(e) {
       return (0, R.jsxs)(`div`, {
-        className: C(void 0, e.recent ? `Recent` : ``),
+        className: w(void 0, e.recent ? `Recent` : ``),
         children: [
           (0, R.jsxs)(`div`, {
             className: je,
@@ -333,7 +333,7 @@ var je = `ARyrUoFBJKQ-`,
       return (0, R.jsxs)(
         `div`,
         {
-          className: C(void 0),
+          className: w(void 0),
           children: [
             (0, R.jsx)(`div`, { className: Ne, children: e.name }),
             `[`,
@@ -349,7 +349,7 @@ var je = `ARyrUoFBJKQ-`,
     renderNoMatchMessage() {
       return (0, R.jsx)(
         `div`,
-        { className: C(Oe, void 0), children: P(`#Bbcode_No_Match`) },
+        { className: w(Oe, void 0), children: S(`#Bbcode_No_Match`) },
         `nomatches`,
       );
     }
@@ -363,8 +363,8 @@ var je = `ARyrUoFBJKQ-`,
       return Number.MAX_VALUE;
     }
   },
-  B = class extends L.Component {
-    descTextAreaRef = L.createRef();
+  B = class extends I.Component {
+    descTextAreaRef = I.createRef();
     m_MentionDialog;
     m_bDisabled = !0;
     m_iMentionSearchStartOffset;
@@ -538,7 +538,7 @@ var je = `ARyrUoFBJKQ-`,
             ref: this.BindMentionDialog,
           });
       }
-      return (0, R.jsxs)(L.Fragment, {
+      return (0, R.jsxs)(I.Fragment, {
         children: [
           i,
           (0, R.jsx)(`textarea`, {
@@ -553,16 +553,16 @@ var je = `ARyrUoFBJKQ-`,
       });
     }
   };
-(M([A], B.prototype, `BindMentionDialog`, null),
-  M([A], B.prototype, `OnKeyDown`, null),
-  M([A], B.prototype, `OnFocus`, null),
-  M([A], B.prototype, `OnKeyPress`, null),
-  M([A], B.prototype, `OnClick`, null),
-  M([A], B.prototype, `OnEmoticonSuggestionSelected`, null),
-  M([A], B.prototype, `OnBBCodeSuggestionSelected`, null),
-  M([A], B.prototype, `FocusTextInput`, null),
-  M([A], B.prototype, `GetTextAreaRef`, null),
-  M([A], B.prototype, `GetTextAreaCurrent`, null));
+(A([P], B.prototype, `BindMentionDialog`, null),
+  A([P], B.prototype, `OnKeyDown`, null),
+  A([P], B.prototype, `OnFocus`, null),
+  A([P], B.prototype, `OnKeyPress`, null),
+  A([P], B.prototype, `OnClick`, null),
+  A([P], B.prototype, `OnEmoticonSuggestionSelected`, null),
+  A([P], B.prototype, `OnBBCodeSuggestionSelected`, null),
+  A([P], B.prototype, `FocusTextInput`, null),
+  A([P], B.prototype, `GetTextAreaRef`, null),
+  A([P], B.prototype, `GetTextAreaCurrent`, null));
 var Fe = `nIUbxO5p4A8-`,
   Ie = `_0VP7ctGOadU-`,
   Le = `siVkCB-BeMc-`,
@@ -589,18 +589,18 @@ var Fe = `nIUbxO5p4A8-`,
         nHeight: i,
         setImage: a,
       } = e,
-      o = L.useMemo(() => ({ width: r, height: i }), [r, i]),
-      [s, c] = L.useState(void 0),
-      [u, f] = L.useState(!!n),
-      [p, m] = L.useState(!1),
-      h = te(t, `dummy`),
-      _ = L.useCallback(
+      o = I.useMemo(() => ({ width: r, height: i }), [r, i]),
+      [s, c] = I.useState(void 0),
+      [u, f] = I.useState(!!n),
+      [p, ee] = I.useState(!1),
+      m = te(t, `dummy`),
+      h = I.useCallback(
         async (e) => {
           if (
-            (h.ClearImages(), e && (f(!0), await h.AddExistingClanImage(e, 0)))
+            (m.ClearImages(), e && (f(!0), await m.AddExistingClanImage(e, 0)))
           ) {
             c(e);
-            let t = h.GetUploadImages()[0].IsValidAssetType(o);
+            let t = m.GetUploadImages()[0].IsValidAssetType(o);
             t.error.length != 0 ||
               t.needsCrop ||
               (n && n.image_hash == e.image_hash) ||
@@ -608,23 +608,26 @@ var Fe = `nIUbxO5p4A8-`,
           }
           f(!1);
         },
-        [h, n, a, o],
+        [m, n, a, o],
       );
-    L.useEffect(() => {
-      _(n);
-    }, [_, n]);
-    let v = (e) => {
-        let t = new D(ue.CLANSTEAMID);
-        O(
-          (0, R.jsx)(g, { clanSteamID: t, fnImageSelectCallBack: (e) => _(e) }),
-          T(e) ?? window,
+    I.useEffect(() => {
+      h(n);
+    }, [h, n]);
+    let g = (e) => {
+        let t = new D(le.CLANSTEAMID);
+        M(
+          (0, R.jsx)(ie, {
+            clanSteamID: t,
+            fnImageSelectCallBack: (e) => h(e),
+          }),
+          j(e) ?? window,
         );
       },
-      y = (e) => {
-        let t = T(e) ?? window,
-          n = h.GetUploadImages()[0];
-        O(
-          (0, R.jsx)(ee, {
+      _ = (e) => {
+        let t = j(e) ?? window,
+          n = m.GetUploadImages()[0];
+        M(
+          (0, R.jsx)(y, {
             ownerWin: t,
             uploadFile: n,
             forceResolution: { width: r, height: i },
@@ -633,13 +636,13 @@ var Fe = `nIUbxO5p4A8-`,
           t,
         );
       },
-      b = async () => {
-        m(!0);
+      v = async () => {
+        ee(!0);
         try {
-          let e = await h.UploadAllImages(o),
+          let e = await m.UploadAllImages(o),
             n = Object.values(e);
           if (n && n.length > 0) {
-            be(
+            fe(
               n.length == 1,
               `ClanImagePickForCertainSize expected size 1, got ` + n.length,
             );
@@ -664,57 +667,57 @@ var Fe = `nIUbxO5p4A8-`,
             }
           }
         } finally {
-          m(!1);
+          ee(!1);
         }
       },
-      x = ``,
+      b = ``,
       ne = !1,
-      S;
-    if (h && h.GetFilesToUpload().length > 0) {
-      S = h.GetUploadImages()[0];
-      let e = S.IsValidAssetType(o);
-      ((x = e.error), (ne = e.needsCrop));
+      x;
+    if (m && m.GetFilesToUpload().length > 0) {
+      x = m.GetUploadImages()[0];
+      let e = x.IsValidAssetType(o);
+      ((b = e.error), (ne = e.needsCrop));
     }
     return (0, R.jsxs)(R.Fragment, {
       children: [
         u
-          ? (0, R.jsx)(d, { size: `medium`, string: P(`#Loading`) })
+          ? (0, R.jsx)(d, { size: `medium`, string: S(`#Loading`) })
           : s &&
             (0, R.jsx)(`div`, {
               className: `_9Z5REaLWRq4-`,
               style: {
-                backgroundImage: `url( '${S ? S.dataUrl : s.url}' )`,
+                backgroundImage: `url( '${x ? x.dataUrl : s.url}' )`,
                 height: `${i}px`,
                 width: `${r}px`,
               },
             }),
-        !!x && (0, R.jsx)(`p`, { children: x }),
-        ne && (0, R.jsx)(j, { onClick: y, children: P(`#BBCode_ResizeImage`) }),
-        S &&
-          S.bCropped &&
+        !!b && (0, R.jsx)(`p`, { children: b }),
+        ne && (0, R.jsx)(N, { onClick: _, children: S(`#BBCode_ResizeImage`) }),
+        x &&
+          x.bCropped &&
           (0, R.jsxs)(R.Fragment, {
             children: [
               (0, R.jsx)(`div`, {
-                children: P(`#ClanImagePickAndResize_UploadStatus`, S.status),
+                children: S(`#ClanImagePickAndResize_UploadStatus`, x.status),
               }),
               p
-                ? (0, R.jsx)(d, { string: P(`#Uploading`), size: `small` })
-                : (0, R.jsx)(j, {
-                    onClick: b,
-                    children: P(`#ClanImagePickAndResize_UploadImage`),
+                ? (0, R.jsx)(d, { string: S(`#Uploading`), size: `small` })
+                : (0, R.jsx)(N, {
+                    onClick: v,
+                    children: S(`#ClanImagePickAndResize_UploadImage`),
                   }),
             ],
           }),
-        (0, R.jsx)(j, { onClick: v, children: P(`#BBCode_ChooseImage`, r, i) }),
+        (0, R.jsx)(N, { onClick: g, children: S(`#BBCode_ChooseImage`, r, i) }),
       ],
     });
   }),
   U,
-  W = class extends L.Component {
+  W = class extends I.Component {
     static {
       U = this;
     }
-    m_cancelSignal = we.default.CancelToken.source();
+    m_cancelSignal = L.default.CancelToken.source();
     static s_formattingHelp = new Map();
     constructor(e) {
       (super(e),
@@ -726,7 +729,7 @@ var Fe = `nIUbxO5p4A8-`,
     }
     componentDidMount() {
       this.AjaxGetFormattingHelp().catch((e) => {
-        this.setState(le(e));
+        this.setState(be(e));
       });
     }
     componentWillUnmount() {
@@ -734,7 +737,7 @@ var Fe = `nIUbxO5p4A8-`,
     }
     static GetHelpURL(e, t) {
       return (
-        I.COMMUNITY_BASE_URL +
+        C.COMMUNITY_BASE_URL +
         `comment/` +
         e +
         `/formattinghelp` +
@@ -743,9 +746,9 @@ var Fe = `nIUbxO5p4A8-`,
     }
     async AjaxGetFormattingHelp() {
       if (this.state.formattingHelp.__html == ``) {
-        let e = { sessionid: pe() },
+        let e = { sessionid: ce() },
           t;
-        ((t = await we.default.get(U.GetHelpURL(this.props.formatType, !0), {
+        ((t = await L.default.get(U.GetHelpURL(this.props.formatType, !0), {
           params: e,
           cancelToken: this.m_cancelSignal.token,
         })),
@@ -765,7 +768,7 @@ var Fe = `nIUbxO5p4A8-`,
         : this.state.formattingHelp.__html == ``
           ? (0, R.jsx)(d, {})
           : (0, R.jsx)(E, {
-              strTitle: P(`#EventEditor_FormattingHelp_GetHelpLink`),
+              strTitle: S(`#EventEditor_FormattingHelp_GetHelpLink`),
               strDescription: ``,
               closeModal: this.props.closeModal,
               onOK: this.props.closeModal,
@@ -778,18 +781,18 @@ var Fe = `nIUbxO5p4A8-`,
             });
     }
   };
-W = U = M([i], W);
+W = U = A([i], W);
 var G,
-  K = class extends L.Component {
-    descAutoTextAreaRef = L.createRef();
+  K = class extends I.Component {
+    descAutoTextAreaRef = I.createRef();
     constructor(e) {
       (super(e), (this.state = { bShowDragTarget: !1 }));
     }
     componentDidMount() {
-      x.AddClanImageDragListener(this.ClanImageDragListener);
+      b.AddClanImageDragListener(this.ClanImageDragListener);
     }
     componentWillUnmount() {
-      x.RemoveClanImageDragListener(this.ClanImageDragListener);
+      b.RemoveClanImageDragListener(this.ClanImageDragListener);
     }
     ClanImageDragListener(e, t) {
       this.state.bShowDragTarget != t && this.setState({ bShowDragTarget: t });
@@ -821,11 +824,11 @@ var G,
       return this.descAutoTextAreaRef.current?.GetTextAreaRef();
     }
     render() {
-      return (0, R.jsxs)(L.Fragment, {
+      return (0, R.jsxs)(I.Fragment, {
         children: [
           (0, R.jsx)(J, {
             pathToImages:
-              I.COMMUNITY_CDN_URL + `public/images/sharedfiles/guides/`,
+              C.COMMUNITY_CDN_URL + `public/images/sharedfiles/guides/`,
             fnTextareaRef: this.GetTextAreaRef,
             emoticonStore: this.props.emoticonStore,
             supportBBCodes: this.props.limitBBCode ? this.props.limitBBCode : c,
@@ -835,7 +838,7 @@ var G,
             clanSteamID: this.props.clanSteamID,
           }),
           (0, R.jsx)(`div`, {
-            className: C(
+            className: w(
               Ie,
               H,
               this.state.bShowDragTarget ? Fe : ``,
@@ -845,7 +848,7 @@ var G,
               cols: 90,
               rows: this.props.nOverridesRows || 22,
               maxLength: 64e3,
-              className: C(
+              className: w(
                 Re,
                 this.props.classNameForTextArea
                   ? this.props.classNameForTextArea
@@ -867,11 +870,11 @@ var G,
       });
     }
   };
-(M([A], K.prototype, `ClanImageDragListener`, null),
-  M([A], K.prototype, `onFocus`, null),
-  M([A], K.prototype, `OnTextAreaDropListener`, null),
-  M([A], K.prototype, `GetTextAreaRef`, null),
-  (K = M([i], K)));
+(A([P], K.prototype, `ClanImageDragListener`, null),
+  A([P], K.prototype, `onFocus`, null),
+  A([P], K.prototype, `OnTextAreaDropListener`, null),
+  A([P], K.prototype, `GetTextAreaRef`, null),
+  (K = A([i], K)));
 var q = class e {
     static BIsFireFox() {
       return !!new RegExp(/Firefox\/([0-9\.]+)(?:\s|$)/i).exec(
@@ -937,8 +940,8 @@ var q = class e {
       t.focus();
     }
   },
-  J = class extends L.Component {
-    m_linkPopupRef = L.createRef();
+  J = class extends I.Component {
+    m_linkPopupRef = I.createRef();
     onBold() {
       q.wrapBBCode(`[b]`, `[/b]`, this.props.fnTextareaRef()?.current);
     }
@@ -1003,37 +1006,37 @@ var q = class e {
     }
     OnAddLink(e) {
       let t = this.props.fnTextareaRef();
-      t && w((0, R.jsx)(Z, { textareaRef: t }), T(e) ?? window);
+      t && k((0, R.jsx)(Z, { textareaRef: t }), j(e) ?? window);
     }
     ShowHelpDialog(e) {
       this.props.showFormatHelp &&
-        w(
+        k(
           (0, R.jsx)(W, { formatType: this.props.showFormatHelp }),
-          T(e) ?? window,
+          j(e) ?? window,
         );
     }
     OnConvertHTMLToBBCodeDialog(e) {
       let t = this.props.fnTextareaRef();
       if (!t) return;
-      let n = T(e) ?? window;
-      w((0, R.jsx)($, { ownerWindow: n, textareaRef: t }), n);
+      let n = j(e) ?? window;
+      k((0, R.jsx)($, { ownerWindow: n, textareaRef: t }), n);
     }
     OnOpenYoutubeDialog(e) {
       let t = this.props.fnTextareaRef();
       if (!t) return;
-      let n = I.IMG_URL + `applications/community/`;
-      w((0, R.jsx)(X, { textareaRef: t, pathToImages: n }), T(e) ?? window);
+      let n = C.IMG_URL + `applications/community/`;
+      k((0, R.jsx)(X, { textareaRef: t, pathToImages: n }), j(e) ?? window);
     }
     OnOpenImageDialog(e) {
       let t = this.props.fnTextareaRef();
-      t && w((0, R.jsx)(Q, { textareaRef: t }), T(e) ?? window);
+      t && k((0, R.jsx)(Q, { textareaRef: t }), j(e) ?? window);
     }
     OnOpenSpeakerDialog(e) {
       let t = this.props.fnTextareaRef(),
         n = this.props.clanSteamID;
       t &&
         n &&
-        O((0, R.jsx)(Qe, { clanSteamID: n, textareaRef: t }), T(e) ?? window);
+        M((0, R.jsx)(Qe, { clanSteamID: n, textareaRef: t }), j(e) ?? window);
     }
     OnEmoticonSelected(e, t = !1) {
       let n = `\u02D0${e}\u02D0`;
@@ -1055,29 +1058,29 @@ var q = class e {
         e &&
           (i = t
             ? (0, R.jsx)(`span`, {
-                className: C(`ttip`, void 0),
-                children: (0, R.jsx)(k, {
-                  toolTipContent: P(`#EventEditor_FormattingHelp_GetHelpLink`),
+                className: w(`ttip`, void 0),
+                children: (0, R.jsx)(O, {
+                  toolTipContent: S(`#EventEditor_FormattingHelp_GetHelpLink`),
                   children: (0, R.jsxs)(`a`, {
                     href: W.GetHelpURL(e, !1),
-                    target: I.IN_CLIENT ? void 0 : `_blank`,
+                    target: C.IN_CLIENT ? void 0 : `_blank`,
                     children: [
                       (0, R.jsx)(`img`, { src: r + `/action_help.png` }),
                       ` `,
-                      P(`#EventEditor_FormattingHelp_GetHelpLink`),
+                      S(`#EventEditor_FormattingHelp_GetHelpLink`),
                     ],
                   }),
                 }),
               })
             : (0, R.jsx)(`span`, {
                 onClick: this.ShowHelpDialog,
-                className: C(`ttip`, void 0),
-                children: (0, R.jsxs)(k, {
-                  toolTipContent: P(`#EventEditor_FormattingHelp_GetHelpLink`),
+                className: w(`ttip`, void 0),
+                children: (0, R.jsxs)(O, {
+                  toolTipContent: S(`#EventEditor_FormattingHelp_GetHelpLink`),
                   children: [
                     (0, R.jsx)(`img`, { src: r + `/action_help.png` }),
                     ` `,
-                    P(`#EventEditor_FormattingHelp_GetHelpLink`),
+                    S(`#EventEditor_FormattingHelp_GetHelpLink`),
                   ],
                 }),
               })),
@@ -1087,78 +1090,78 @@ var q = class e {
             this.BSupports(`b`) &&
               (0, R.jsx)(Y, {
                 onClick: this.onBold,
-                tooltip: P(`#Editor_Bold`),
+                tooltip: S(`#Editor_Bold`),
                 imgURL: this.props.pathToImages + `/format_bold.png`,
               }),
             this.BSupports(`u`) &&
               (0, R.jsx)(Y, {
                 onClick: this.onUnderline,
-                tooltip: P(`#Editor_Underline`),
+                tooltip: S(`#Editor_Underline`),
                 imgURL: this.props.pathToImages + `/format_underline.png`,
               }),
             this.BSupports(`i`) &&
               (0, R.jsx)(Y, {
                 onClick: this.onItalics,
-                tooltip: P(`#Editor_Italics`),
+                tooltip: S(`#Editor_Italics`),
                 imgURL: this.props.pathToImages + `/format_italic.png`,
               }),
             this.BSupports(`strike`) &&
               (0, R.jsx)(Y, {
                 onClick: this.onStrikeThrough,
-                tooltip: P(`#Editor_StrikeThrough`),
+                tooltip: S(`#Editor_StrikeThrough`),
                 imgURL: this.props.pathToImages + `/format_strike.png`,
               }),
             !(!this.BSupports(`url`) || t) &&
               (0, R.jsx)(Y, {
                 onClick: this.OnAddLink,
-                tooltip: P(`#Editor_Link`),
+                tooltip: S(`#Editor_Link`),
                 imgURL: this.props.pathToImages + `/format_link.png`,
               }),
             this.BSupports(`list`) &&
               (0, R.jsx)(Y, {
                 onClick: this.onUnorderedList,
-                tooltip: P(`#Editor_Unordered`),
+                tooltip: S(`#Editor_Unordered`),
                 imgURL: this.props.pathToImages + `/format_bullet.png`,
               }),
             this.BSupports(`olist`) &&
               (0, R.jsx)(Y, {
                 onClick: this.onOrderedList,
-                tooltip: P(`#Editor_Ordered`),
+                tooltip: S(`#Editor_Ordered`),
                 imgURL: this.props.pathToImages + `/format_numbered.png`,
               }),
             this.BSupports(`h1`) &&
               (0, R.jsx)(Y, {
                 onClick: this.onHeader,
-                tooltip: P(`#Editor_Header`),
+                tooltip: S(`#Editor_Header`),
                 imgURL: this.props.pathToImages + `/format_header1.png`,
               }),
             this.BSupports(`h2`) &&
               (0, R.jsx)(Y, {
                 onClick: this.onHeader2,
-                tooltip: P(`#Editor_Header2`),
+                tooltip: S(`#Editor_Header2`),
                 imgURL: this.props.pathToImages + `/format_header2.png`,
               }),
             this.BSupports(`h3`) &&
               (0, R.jsx)(Y, {
                 onClick: this.onHeader3,
-                tooltip: P(`#Editor_Header3`),
+                tooltip: S(`#Editor_Header3`),
                 imgURL: this.props.pathToImages + `/format_header3.png`,
               }),
             this.BSupports(`previewyoutube`) &&
               (0, R.jsx)(Y, {
                 onClick: this.OnOpenYoutubeDialog,
-                tooltip: P(`#EventEditor_InsertYouTube`),
+                tooltip: S(`#EventEditor_InsertYouTube`),
                 imgURL: `data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAA4AAAAOCAYAAAAfSC3RAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyBpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvIiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RSZWY9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZVJlZiMiIHhtcDpDcmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIENTNSBXaW5kb3dzIiB4bXBNTTpJbnN0YW5jZUlEPSJ4bXAuaWlkOkYyNjlFOEM1MjJEMzExRTJCNTVBQkZGOUQyOTI0ODU5IiB4bXBNTTpEb2N1bWVudElEPSJ4bXAuZGlkOkYyNjlFOEM2MjJEMzExRTJCNTVBQkZGOUQyOTI0ODU5Ij4gPHhtcE1NOkRlcml2ZWRGcm9tIHN0UmVmOmluc3RhbmNlSUQ9InhtcC5paWQ6RjI2OUU4QzMyMkQzMTFFMkI1NUFCRkY5RDI5MjQ4NTkiIHN0UmVmOmRvY3VtZW50SUQ9InhtcC5kaWQ6RjI2OUU4QzQyMkQzMTFFMkI1NUFCRkY5RDI5MjQ4NTkiLz4gPC9yZGY6RGVzY3JpcHRpb24+IDwvcmRmOlJERj4gPC94OnhtcG1ldGE+IDw/eHBhY2tldCBlbmQ9InIiPz4IrEPeAAABJ0lEQVR42mL8//8/AzmABUScEOZJI1HfLBaoppmk2sh4Ql/r/69HD0jSxCanwMD07eVzhl9ADgz/ZmJikMjOY2CUlEIRR8YgPYzbBLhQQoeJl4/B7uY9hv9//jC8XLWc4UFfD8OPZ08xbGX6CSSQ8XdgKH/79o3h+69fDHwBwQy6ew8ySOYXMfxiZERRx/ILPTqA/K9fv8K5f4EG3Pn5i+EfSB2SWpaf6G6A2vgP6NSrWzYz3J8zk0Hk9SsGVka0ePzLxs7w9ydC+3+gpn29PQzv9uxiEHz7mkEY6ESQPb+QHMbMwcHAwiotw/Dj3h2E6L+/DIyrljKIgCMLGMoMmCmLQ0qagdnh66fn/xgYfP+B9BCJv79/lw5KcrPISKqzGMlN5AABBgBSmY83jVsiQAAAAABJRU5ErkJggg==`,
               }),
             (0, R.jsx)(`span`, {
               className: `ttip`,
               children:
                 this.props.emoticonStore &&
-                (0, R.jsx)(k, {
-                  toolTipContent: P(`#Editor_Emoticon`),
-                  children: (0, R.jsx)(S, {
+                (0, R.jsx)(O, {
+                  toolTipContent: S(`#Editor_Emoticon`),
+                  children: (0, R.jsx)(x, {
                     title: ` `,
-                    className: C(`_5LFNlKLTFJM-`),
+                    className: w(`_5LFNlKLTFJM-`),
                     disabled: !1,
                     OnEmoticonSelected: this.OnEmoticonSelected,
                     rtLastAckedNewEmoticons: Number.MAX_VALUE,
@@ -1174,25 +1177,25 @@ var q = class e {
             !(!this.BSupports(`img`) || t) &&
               (0, R.jsx)(Y, {
                 onClick: this.OnOpenImageDialog,
-                tooltip: P(`#EventEditor_InsertImage`),
+                tooltip: S(`#EventEditor_InsertImage`),
                 imgURL: this.props.pathToImages + `/insert_img.png`,
               }),
             !!(
-              fe.is_support &&
+              we.is_support &&
               this.props.clanSteamID &&
               this.BSupports(`speaker`)
             ) &&
               (0, R.jsx)(Y, {
                 onClick: this.OnOpenSpeakerDialog,
-                tooltip: P(`#EventEditor_AddSpeaker`),
+                tooltip: S(`#EventEditor_AddSpeaker`),
                 imgURL: this.props.pathToImages + `/insert_img.png`,
               }),
             !(!n || t) &&
               (0, R.jsx)(Y, {
                 onClick: this.OnConvertHTMLToBBCodeDialog,
                 className: void 0,
-                tooltip: P(`#EventEditor_ImportFromHTML_ttip`),
-                children: P(`#EventEditor_ImportHTML`),
+                tooltip: S(`#EventEditor_ImportFromHTML_ttip`),
+                children: S(`#EventEditor_ImportHTML`),
               }),
             i,
           ],
@@ -1200,28 +1203,28 @@ var q = class e {
       );
     }
   };
-(M([A], J.prototype, `onBold`, null),
-  M([A], J.prototype, `onItalics`, null),
-  M([A], J.prototype, `onUnderline`, null),
-  M([A], J.prototype, `onStrikeThrough`, null),
-  M([A], J.prototype, `onHeader`, null),
-  M([A], J.prototype, `onHeader2`, null),
-  M([A], J.prototype, `onHeader3`, null),
-  M([A], J.prototype, `onUnorderedList`, null),
-  M([A], J.prototype, `onOrderedList`, null),
-  M([A], J.prototype, `OnAddLink`, null),
-  M([A], J.prototype, `ShowHelpDialog`, null),
-  M([A], J.prototype, `OnConvertHTMLToBBCodeDialog`, null),
-  M([A], J.prototype, `OnOpenYoutubeDialog`, null),
-  M([A], J.prototype, `OnOpenImageDialog`, null),
-  M([A], J.prototype, `OnOpenSpeakerDialog`, null),
-  M([A], J.prototype, `OnEmoticonSelected`, null),
-  (J = M([i], J)));
+(A([P], J.prototype, `onBold`, null),
+  A([P], J.prototype, `onItalics`, null),
+  A([P], J.prototype, `onUnderline`, null),
+  A([P], J.prototype, `onStrikeThrough`, null),
+  A([P], J.prototype, `onHeader`, null),
+  A([P], J.prototype, `onHeader2`, null),
+  A([P], J.prototype, `onHeader3`, null),
+  A([P], J.prototype, `onUnorderedList`, null),
+  A([P], J.prototype, `onOrderedList`, null),
+  A([P], J.prototype, `OnAddLink`, null),
+  A([P], J.prototype, `ShowHelpDialog`, null),
+  A([P], J.prototype, `OnConvertHTMLToBBCodeDialog`, null),
+  A([P], J.prototype, `OnOpenYoutubeDialog`, null),
+  A([P], J.prototype, `OnOpenImageDialog`, null),
+  A([P], J.prototype, `OnOpenSpeakerDialog`, null),
+  A([P], J.prototype, `OnEmoticonSelected`, null),
+  (J = A([i], J)));
 function Y(e) {
   return (0, R.jsx)(`span`, {
     onClick: e.onClick,
     className: e.className,
-    children: (0, R.jsxs)(k, {
+    children: (0, R.jsxs)(O, {
       toolTipContent: e.tooltip,
       className: `ttip`,
       children: [
@@ -1231,11 +1234,11 @@ function Y(e) {
     }),
   });
 }
-var X = class extends L.Component {
+var X = class extends I.Component {
   state = { youtubeInput: ``, alignment: f.left };
   OnYoutubeInsertLink() {
-    let e = this.state.youtubeInput && v(this.state.youtubeInput);
-    if (!e) alert(P(`#EventEditor_InsertYouTube_NoURL`));
+    let e = this.state.youtubeInput && g(this.state.youtubeInput);
+    if (!e) alert(S(`#EventEditor_InsertYouTube_NoURL`));
     else {
       if (this.state.alignment == f.summary) {
         let t =
@@ -1270,12 +1273,12 @@ var X = class extends L.Component {
   OnOuterDivClickPassDown(e) {}
   render() {
     return (0, R.jsx)(E, {
-      strTitle: P(`#EventEditor_InsertYouTube`),
+      strTitle: S(`#EventEditor_InsertYouTube`),
       strDescription: ``,
       closeModal: this.props.closeModal,
       onCancel: this.props.closeModal,
       onOK: this.OnYoutubeInsertLink,
-      strOKButtonText: P(`#EventEditor_InsertYouTube`),
+      strOKButtonText: S(`#EventEditor_InsertYouTube`),
       className: H,
       children: (0, R.jsxs)(`div`, {
         className: Ue,
@@ -1286,7 +1289,7 @@ var X = class extends L.Component {
               children: [
                 (0, R.jsx)(`div`, {
                   className: `DialogLabel`,
-                  children: P(`#EventEditor_InsertYouTube_URL`),
+                  children: S(`#EventEditor_InsertYouTube_URL`),
                 }),
                 (0, R.jsx)(`div`, {
                   className: `DialogInput_Wrapper`,
@@ -1298,7 +1301,7 @@ var X = class extends L.Component {
                     type: `text`,
                     value: this.state.youtubeInput,
                     onChange: this.OnUrlChange,
-                    placeholder: P(`#EventEditor_InsertYouTube_Placholder`),
+                    placeholder: S(`#EventEditor_InsertYouTube_Placholder`),
                   }),
                 }),
               ],
@@ -1309,7 +1312,7 @@ var X = class extends L.Component {
             children: [
               (0, R.jsx)(`div`, {
                 className: `DialogLabel`,
-                children: P(`#EventEditor_InsertYouTube_Position`),
+                children: S(`#EventEditor_InsertYouTube_Position`),
               }),
               (0, R.jsxs)(`div`, {
                 className: V,
@@ -1326,7 +1329,7 @@ var X = class extends L.Component {
                   (0, R.jsx)(`label`, {
                     htmlFor: f.left,
                     children: (0, R.jsx)(`span`, {
-                      children: P(`#EventEditor_InsertYouTube_Left`),
+                      children: S(`#EventEditor_InsertYouTube_Left`),
                     }),
                   }),
                 ],
@@ -1346,7 +1349,7 @@ var X = class extends L.Component {
                   (0, R.jsx)(`label`, {
                     htmlFor: f.right,
                     children: (0, R.jsx)(`span`, {
-                      children: P(`#EventEditor_InsertYouTube_Right`),
+                      children: S(`#EventEditor_InsertYouTube_Right`),
                     }),
                   }),
                 ],
@@ -1366,7 +1369,7 @@ var X = class extends L.Component {
                   (0, R.jsx)(`label`, {
                     htmlFor: f.full,
                     children: (0, R.jsx)(`span`, {
-                      children: P(`#EventEditor_InsertYouTube_Full`),
+                      children: S(`#EventEditor_InsertYouTube_Full`),
                     }),
                   }),
                 ],
@@ -1386,7 +1389,7 @@ var X = class extends L.Component {
                   (0, R.jsx)(`label`, {
                     htmlFor: f.summary,
                     children: (0, R.jsx)(`span`, {
-                      children: P(`#EventEditor_InsertYouTube_Summary`),
+                      children: S(`#EventEditor_InsertYouTube_Summary`),
                     }),
                   }),
                 ],
@@ -1398,15 +1401,15 @@ var X = class extends L.Component {
     });
   }
 };
-(M([A], X.prototype, `OnYoutubeInsertLink`, null),
-  M([A], X.prototype, `OnUrlChange`, null),
-  M([A], X.prototype, `OnLeftSelected`, null),
-  M([A], X.prototype, `OnRightSelected`, null),
-  M([A], X.prototype, `OnFullSelected`, null),
-  M([A], X.prototype, `OnSummarySelected`, null),
-  M([A], X.prototype, `OnOuterDivClickPassDown`, null),
-  (X = M([i], X)));
-var Z = class extends L.Component {
+(A([P], X.prototype, `OnYoutubeInsertLink`, null),
+  A([P], X.prototype, `OnUrlChange`, null),
+  A([P], X.prototype, `OnLeftSelected`, null),
+  A([P], X.prototype, `OnRightSelected`, null),
+  A([P], X.prototype, `OnFullSelected`, null),
+  A([P], X.prototype, `OnSummarySelected`, null),
+  A([P], X.prototype, `OnOuterDivClickPassDown`, null),
+  (X = A([i], X)));
+var Z = class extends I.Component {
   static {
     G = this;
   }
@@ -1438,12 +1441,12 @@ var Z = class extends L.Component {
   }
   render() {
     return (0, R.jsx)(E, {
-      strTitle: P(`#Editor_Link`),
+      strTitle: S(`#Editor_Link`),
       strDescription: ``,
       closeModal: this.props.closeModal,
       onOK: this.onInsertLink,
       onCancel: this.props.closeModal,
-      strOKButtonText: P(`#EventEditor_InsertLinkURL`),
+      strOKButtonText: S(`#EventEditor_InsertLinkURL`),
       className: H,
       children: (0, R.jsxs)(`div`, {
         className: Le,
@@ -1454,7 +1457,7 @@ var Z = class extends L.Component {
               children: [
                 (0, R.jsx)(`div`, {
                   className: `DialogLabel`,
-                  children: P(`#EventEditor_LinkDescription`),
+                  children: S(`#EventEditor_LinkDescription`),
                 }),
                 (0, R.jsx)(`div`, {
                   className: `DialogInput_Wrapper`,
@@ -1474,7 +1477,7 @@ var Z = class extends L.Component {
               children: [
                 (0, R.jsx)(`div`, {
                   className: `DialogLabel`,
-                  children: P(`#EventEditor_LinkURL`),
+                  children: S(`#EventEditor_LinkURL`),
                 }),
                 (0, R.jsx)(`div`, {
                   className: `DialogInput_Wrapper`,
@@ -1493,12 +1496,12 @@ var Z = class extends L.Component {
     });
   }
 };
-(M([A], Z.prototype, `onLinkTitleUpdate`, null),
-  M([A], Z.prototype, `onLinkURLUpdate`, null),
-  M([A], Z.prototype, `onInsertLink`, null),
-  (Z = G = M([i], Z)));
-var Q = class extends L.Component {
-  refFirstInput = L.createRef();
+(A([P], Z.prototype, `onLinkTitleUpdate`, null),
+  A([P], Z.prototype, `onLinkURLUpdate`, null),
+  A([P], Z.prototype, `onInsertLink`, null),
+  (Z = G = A([i], Z)));
+var Q = class extends I.Component {
+  refFirstInput = I.createRef();
   state = { imgURL: ``, anchorURL: `` };
   componentDidMount() {
     this.refFirstInput.current?.focus();
@@ -1523,24 +1526,24 @@ var Q = class extends L.Component {
   render() {
     let { imgURL: e, anchorURL: t } = this.state;
     return (0, R.jsx)(E, {
-      strTitle: P(`#EventEditor_InsertImage_Title`),
+      strTitle: S(`#EventEditor_InsertImage_Title`),
       strDescription: ``,
       closeModal: this.props.closeModal,
       onCancel: this.props.closeModal,
       onOK: this.OnImageInsert,
-      strOKButtonText: P(`#EventEditor_InsertImage_Title`),
+      strOKButtonText: S(`#EventEditor_InsertImage_Title`),
       className: H,
       children: (0, R.jsxs)(`div`, {
         className: Le,
         children: [
-          (0, R.jsx)(`p`, { children: P(`#EventEditor_InsertImage_Desc`) }),
+          (0, R.jsx)(`p`, { children: S(`#EventEditor_InsertImage_Desc`) }),
           (0, R.jsx)(`div`, {
             className: `DialogInputLabelGroup`,
             children: (0, R.jsxs)(`label`, {
               children: [
                 (0, R.jsx)(`div`, {
                   className: `DialogLabel`,
-                  children: P(`#EventEditor_InsertImage_URL`),
+                  children: S(`#EventEditor_InsertImage_URL`),
                 }),
                 (0, R.jsx)(`div`, {
                   className: `DialogInput_Wrapper`,
@@ -1549,7 +1552,7 @@ var Q = class extends L.Component {
                     type: `text`,
                     value: e,
                     onChange: this.OnImageURLChange,
-                    placeholder: P(`#EventEditor_InsertImage_Placeholder`),
+                    placeholder: S(`#EventEditor_InsertImage_Placeholder`),
                     ref: this.refFirstInput,
                   }),
                 }),
@@ -1562,7 +1565,7 @@ var Q = class extends L.Component {
               children: [
                 (0, R.jsx)(`div`, {
                   className: `DialogLabel`,
-                  children: P(`#EventEditor_InsertImage_Anchor`),
+                  children: S(`#EventEditor_InsertImage_Anchor`),
                 }),
                 (0, R.jsx)(`div`, {
                   className: `DialogInput_Wrapper`,
@@ -1571,7 +1574,7 @@ var Q = class extends L.Component {
                     type: `text`,
                     value: t,
                     onChange: this.OnAnchorURLChange,
-                    placeholder: P(`#EventEditor_InsertImage_Placeholder`),
+                    placeholder: S(`#EventEditor_InsertImage_Placeholder`),
                   }),
                 }),
               ],
@@ -1582,20 +1585,20 @@ var Q = class extends L.Component {
     });
   }
 };
-(M([A], Q.prototype, `OnImageInsert`, null),
-  M([A], Q.prototype, `OnImageURLChange`, null),
-  M([A], Q.prototype, `OnAnchorURLChange`, null),
-  (Q = M([i], Q)));
+(A([P], Q.prototype, `OnImageInsert`, null),
+  A([P], Q.prototype, `OnImageURLChange`, null),
+  A([P], Q.prototype, `OnAnchorURLChange`, null),
+  (Q = A([i], Q)));
 var Qe = (e) => {
-  let [t, n] = L.useState(``),
-    [r, i] = L.useState(``),
-    [a, o] = L.useState(``),
-    [s, c] = L.useState(``),
-    [f, p] = L.useState(void 0),
-    [h, g] = L.useState(void 0),
-    { data: _ } = re(),
-    { isLoading: v, data: y } = b(h?.GetAccountID()),
-    ee = () => {
+  let [t, n] = I.useState(``),
+    [r, i] = I.useState(``),
+    [a, o] = I.useState(``),
+    [s, c] = I.useState(``),
+    [f, p] = I.useState(void 0),
+    [m, h] = I.useState(void 0),
+    { data: g } = re(),
+    { isLoading: _, data: y } = v(m?.GetAccountID()),
+    te = () => {
       let n = `[speaker name="${t.trim()}"`;
       if (
         (r.trim().length > 0 && (n += ` title="${r}"`),
@@ -1605,25 +1608,25 @@ var Qe = (e) => {
         let e = u + `/` + f.clanAccountID + `/` + l.GetHashAndExt(f);
         n += ` photo="${e}"`;
       }
-      (h && (n += ` steamid="${h.ConvertTo64BitString()}"`),
+      (m && (n += ` steamid="${m.ConvertTo64BitString()}"`),
         (n += `]${s}[/speaker]`),
         q.replaceSelection(e.textareaRef.current, n));
     },
-    te = t.trim().length != 0 && s.trim().length != 0;
+    b = t.trim().length != 0 && s.trim().length != 0;
   return (0, R.jsx)(E, {
-    strTitle: P(`#EventEditor_AddSpeaker`),
-    strDescription: P(`#EventEditor_AddSpeaker_Desc`),
+    strTitle: S(`#EventEditor_AddSpeaker`),
+    strDescription: S(`#EventEditor_AddSpeaker_Desc`),
     closeModal: e.closeModal,
     onCancel: e.closeModal,
-    bOKDisabled: !te,
-    onOK: ee,
+    bOKDisabled: !b,
+    onOK: te,
     className: H,
     children: (0, R.jsxs)(`div`, {
       className: Ge,
       children: [
         (0, R.jsx)(F, {
           type: `text`,
-          label: P(`#EventEditor_AddSpeaker_Name`),
+          label: S(`#EventEditor_AddSpeaker_Name`),
           value: t,
           onChange: (e) => n(e.target.value),
           focusOnMount: !0,
@@ -1633,33 +1636,33 @@ var Qe = (e) => {
           children: [
             (0, R.jsx)(F, {
               type: `text`,
-              label: P(`#EventEditor_AddSpeaker_Title`),
+              label: S(`#EventEditor_AddSpeaker_Title`),
               value: r,
               onChange: (e) => i(e.target.value),
             }),
             (0, R.jsx)(F, {
               type: `text`,
-              label: P(`#EventEditor_AddSpeaker_Company`),
+              label: S(`#EventEditor_AddSpeaker_Company`),
               value: a,
               onChange: (e) => o(e.target.value),
             }),
           ],
         }),
-        (0, R.jsx)(k, {
-          toolTipContent: P(`#EventEditor_AssociateSteamAccount_ttip`),
+        (0, R.jsx)(O, {
+          toolTipContent: S(`#EventEditor_AssociateSteamAccount_ttip`),
           children: (0, R.jsxs)(`div`, {
             className: `DialogLabel`,
-            children: [P(`#EventEditor_AssociateSteamAccount`), ` (?)`],
+            children: [S(`#EventEditor_AssociateSteamAccount`), ` (?)`],
           }),
         }),
         (0, R.jsxs)(`div`, {
           children: [
-            v && (0, R.jsx)(d, { string: P(`#Loading`), size: `small` }),
-            h &&
+            _ && (0, R.jsx)(d, { string: S(`#Loading`), size: `small` }),
+            m &&
               y &&
               (0, R.jsxs)(`a`, {
                 href:
-                  I.COMMUNITY_BASE_URL + `profiles/` + h.ConvertTo64BitString(),
+                  C.COMMUNITY_BASE_URL + `profiles/` + m.ConvertTo64BitString(),
                 target: `_blank`,
                 children: [
                   y
@@ -1674,18 +1677,18 @@ var Qe = (e) => {
             (0, R.jsxs)(`div`, {
               className: qe,
               children: [
-                (0, R.jsx)(j, {
-                  onClick: () => g(new D(fe.steamid)),
-                  children: P(`#EventEditor_SteamAccount_addme`),
+                (0, R.jsx)(N, {
+                  onClick: () => h(new D(we.steamid)),
+                  children: S(`#EventEditor_SteamAccount_addme`),
                 }),
-                (0, R.jsx)(j, {
+                (0, R.jsx)(N, {
                   onClick: (e) =>
-                    ae((0, R.jsx)($e, { friends: _ ?? [], setSteamID: g }), e),
-                  children: P(`#EventEditor_SteamAccount_addfriend`),
+                    _e((0, R.jsx)($e, { friends: g ?? [], setSteamID: h }), e),
+                  children: S(`#EventEditor_SteamAccount_addfriend`),
                 }),
-                (0, R.jsx)(j, {
-                  onClick: () => g(void 0),
-                  children: P(`#EventEditor_SteamAccount_clear`),
+                (0, R.jsx)(N, {
+                  onClick: () => h(void 0),
+                  children: S(`#EventEditor_SteamAccount_clear`),
                 }),
               ],
             }),
@@ -1696,7 +1699,7 @@ var Qe = (e) => {
           children: [
             (0, R.jsx)(`div`, {
               className: `DialogLabel`,
-              children: P(`#EventEditor_ChoosePhoto`),
+              children: S(`#EventEditor_ChoosePhoto`),
             }),
             (0, R.jsx)(Ze, {
               clanSteamID: e.clanSteamID,
@@ -1712,15 +1715,15 @@ var Qe = (e) => {
           children: [
             (0, R.jsx)(`div`, {
               className: `DialogLabel`,
-              children: P(`#EventEditor_AddSpeaker_About`),
+              children: S(`#EventEditor_AddSpeaker_About`),
             }),
-            (0, R.jsx)(ge, {
+            (0, R.jsx)(ve, {
               value: s,
               onChange: (e) => c(e.target.value),
               rows: 8,
               cols: 80,
               nMinHeight: 40,
-              placeholder: P(`#EventEditor_AddSpeaker_About_Placeholder`),
+              placeholder: S(`#EventEditor_AddSpeaker_About_Placeholder`),
             }),
           ],
         }),
@@ -1729,9 +1732,9 @@ var Qe = (e) => {
           children: [
             (0, R.jsx)(`div`, {
               className: `DialogLabel`,
-              children: P(`#Button_Preview`),
+              children: S(`#Button_Preview`),
             }),
-            (0, R.jsx)(m, {
+            (0, R.jsx)(ee, {
               company: a,
               name: t,
               title: r,
@@ -1753,8 +1756,8 @@ function $e(e) {
 }
 function et(e) {
   let { steamid: t, setSteamID: n } = e,
-    { data: r } = b(t);
-  return (0, R.jsx)(ce, {
+    { data: r } = v(t);
+  return (0, R.jsx)(ae, {
     onSelected: () => n(new D(t)),
     children: (0, R.jsxs)(`div`, {
       style: { display: `flex`, alignItems: `center` },
@@ -1766,7 +1769,7 @@ function et(e) {
     }),
   });
 }
-var $ = class extends L.Component {
+var $ = class extends I.Component {
   m_isMounted = !1;
   m_bAppend = !1;
   constructor(e) {
@@ -1790,8 +1793,8 @@ var $ = class extends L.Component {
       n.append(`content`, e),
       n.append(`preserve_newlines`, t ? `1` : `0`),
       (
-        await we.default.post(
-          I.COMMUNITY_BASE_URL + `/actions/ConvertHTMLToBBCode`,
+        await L.default.post(
+          C.COMMUNITY_BASE_URL + `/actions/ConvertHTMLToBBCode`,
           n,
         )
       ).data.content
@@ -1811,10 +1814,10 @@ var $ = class extends L.Component {
             this.setState({ bConverting: !1, bFinishedConverting: !0 }));
         })
         .catch((e) => {
-          O(
-            (0, R.jsx)(se, {
-              strTitle: P(`#EventEditor_ConvertHTML_Error`),
-              strDescription: P(
+          M(
+            (0, R.jsx)(ge, {
+              strTitle: S(`#EventEditor_ConvertHTML_Error`),
+              strDescription: S(
                 `#EventEditor_ConvertHTML_Error_Desc`,
                 e.response && e.response.data ? e.response.data.msg : e,
               ),
@@ -1822,7 +1825,7 @@ var $ = class extends L.Component {
               bDestructiveWarning: !0,
             }),
             this.props.ownerWindow,
-            { strTitle: P(`#EventEditor_ConvertHTML_Error`) },
+            { strTitle: S(`#EventEditor_ConvertHTML_Error`) },
           );
         }));
   }
@@ -1838,8 +1841,8 @@ var $ = class extends L.Component {
     let { closeModal: e } = this.props;
     return this.state.bConverting
       ? (0, R.jsx)(E, {
-          strTitle: P(`#EventEditor_ImportFromHTML`),
-          strDescription: P(`#EventEditor_ImportFromHTML_ConversionInProgress`),
+          strTitle: S(`#EventEditor_ImportFromHTML`),
+          strDescription: S(`#EventEditor_ImportFromHTML_ConversionInProgress`),
           closeModal: e,
           bAlertDialog: !0,
           onOK: e,
@@ -1848,32 +1851,32 @@ var $ = class extends L.Component {
         })
       : this.state.bFinishedConverting
         ? (0, R.jsx)(E, {
-            strTitle: P(`#EventEditor_ImportFromHTML`),
-            strDescription: P(`#EventEditor_ImportFromHTML_ConvertFinished`),
+            strTitle: S(`#EventEditor_ImportFromHTML`),
+            strDescription: S(`#EventEditor_ImportFromHTML_ConvertFinished`),
             closeModal: e,
             bAlertDialog: !0,
             onOK: e,
             onCancel: e,
           })
-        : (0, R.jsx)(ie, {
-            title: P(`#EventEditor_ImportFromHTML`),
+        : (0, R.jsx)(me, {
+            title: S(`#EventEditor_ImportFromHTML`),
             onOK: this.OnConvertAndOverriteHTML,
             onCancel: e,
             className: H,
-            children: (0, R.jsxs)(xe, {
+            children: (0, R.jsxs)(Ce, {
               children: [
-                (0, R.jsx)(me, {
+                (0, R.jsx)(se, {
                   children: (0, R.jsxs)(`div`, {
-                    className: C(h, ze),
+                    className: w(m, ze),
                     children: [
                       (0, R.jsx)(`div`, {
-                        className: h,
-                        children: _e(
+                        className: m,
+                        children: ye(
                           `#EventEditor_ImportFromHTML_ConvertDescription`,
                           (0, R.jsx)(`a`, {
-                            target: I.IN_CLIENT ? void 0 : `_blank`,
+                            target: C.IN_CLIENT ? void 0 : `_blank`,
                             href: `https://partner.steamgames.com/doc/marketing/event_tools/import`,
-                            children: P(
+                            children: S(
                               `#EventEditor_ImportFromHTML_ConvertLearn`,
                             ),
                           }),
@@ -1881,7 +1884,7 @@ var $ = class extends L.Component {
                       }),
                       (0, R.jsx)(`textarea`, {
                         value: this.state.strHTMLData,
-                        placeholder: P(
+                        placeholder: S(
                           `#EventEditor_ImportFromHTML_Instruction`,
                         ),
                         className: Be,
@@ -1902,9 +1905,9 @@ var $ = class extends L.Component {
                           (0, R.jsxs)(`label`, {
                             htmlFor: `ImportFromHTMLNewLines`,
                             children: [
-                              P(`#EventEditor_ImportFromHTML_PreserveNewlines`),
+                              S(`#EventEditor_ImportFromHTML_PreserveNewlines`),
                               (0, R.jsx)(oe, {
-                                tooltip: P(
+                                tooltip: S(
                                   `#EventEditor_ImportFromHTML_PreserveNewlines_Hint`,
                                 ),
                               }),
@@ -1913,19 +1916,19 @@ var $ = class extends L.Component {
                         ],
                       }),
                       (0, R.jsx)(`div`, {
-                        children: P(
+                        children: S(
                           `#EventEditor_ImportFromHTML_ConvertToBBCode`,
                         ),
                       }),
                     ],
                   }),
                 }),
-                (0, R.jsx)(ve, {
+                (0, R.jsx)(pe, {
                   children: (0, R.jsx)(de, {
                     onCancel: () => e?.(),
-                    strOKText: P(`#Button_Overwrite`),
+                    strOKText: S(`#Button_Overwrite`),
                     onUpdate: this.OnConvertAndAppendHTML,
-                    strUpdateText: P(`#Button_Append`),
+                    strUpdateText: S(`#Button_Append`),
                   }),
                 }),
               ],
@@ -1933,11 +1936,11 @@ var $ = class extends L.Component {
           });
   }
 };
-(M([A], $.prototype, `OnConvertAndOverriteHTML`, null),
-  M([A], $.prototype, `OnConvertAndAppendHTML`, null),
-  M([A], $.prototype, `OnCheckboxChange`, null),
-  M([A], $.prototype, `OnTextAreaChange`, null),
-  ($ = M([i], $)));
+(A([P], $.prototype, `OnConvertAndOverriteHTML`, null),
+  A([P], $.prototype, `OnConvertAndAppendHTML`, null),
+  A([P], $.prototype, `OnCheckboxChange`, null),
+  A([P], $.prototype, `OnTextAreaChange`, null),
+  ($ = A([i], $)));
 var tt = `j59mI0R4Mls-`,
   nt = `hYzeNZ6Fv5E-`,
   rt = `_7KwGD4ys9So-`,
@@ -1952,11 +1955,11 @@ function at(e, t) {
     : t;
 }
 async function ot(e, t, n) {
-  if (N.IN_STEAMUI) {
-    let e = ye.Init(Ce);
+  if (T.IN_STEAMUI) {
+    let e = ue.Init(xe);
     (e.Body().set_appid(t), e.Body().set_status_text(n));
-    let r = await he.PostStatusToFriends(
-      y.CMInterface.GetServiceTransport(),
+    let r = await Se.PostStatusToFriends(
+      _.CMInterface.GetServiceTransport(),
       e,
     );
     if (r.GetEResult() != 1) throw Error(String(r.GetEResult()));
@@ -1965,7 +1968,7 @@ async function ot(e, t, n) {
   let r = new FormData();
   (r.append(`appid`, String(t ?? 0)),
     r.append(`status_text`, n),
-    r.append(`sessionid`, pe()));
+    r.append(`sessionid`, ce()));
   let i = await fetch(e + `ajaxpostuserstatus`, {
       method: `POST`,
       body: r,
@@ -1981,29 +1984,29 @@ async function ot(e, t, n) {
 }
 function st(e) {
   let { appid: t, eventLink: n, emoticonStore: i, closeModal: a } = e,
-    { data: o } = b(Se.steamid),
-    [c, l] = L.useState(``),
+    { data: o } = v(he.steamid),
+    [c, l] = I.useState(``),
     u =
-      N.COMMUNITY_BASE_URL +
+      T.COMMUNITY_BASE_URL +
       `profiles/` +
-      D.InitFromAccountID(Se.accountid, N.EUNIVERSE).ConvertTo64BitString() +
+      D.InitFromAccountID(he.accountid, T.EUNIVERSE).ConvertTo64BitString() +
       `/`,
     f = r({ mutationFn: () => ot(u, t, at(c, n)) });
   return f.isIdle
     ? (0, R.jsx)(E, {
         strDescription: ``,
-        strTitle: P(`#Button_Share`),
+        strTitle: S(`#Button_Share`),
         onCancel: a,
         onOK: () => f.mutate(),
-        strOKButtonText: P(`#Button_Post`),
+        strOKButtonText: S(`#Button_Post`),
         children: (0, R.jsxs)(`div`, {
-          className: h,
+          className: m,
           children: [
             (0, R.jsx)(`div`, {
-              children: P(`#EventDisplay_Share_OnMyStatus_Details`),
+              children: S(`#EventDisplay_Share_OnMyStatus_Details`),
             }),
             (0, R.jsxs)(`div`, {
-              className: C(tt, h),
+              className: w(tt, m),
               children: [
                 (0, R.jsxs)(`div`, {
                   children: [
@@ -2011,12 +2014,12 @@ function st(e) {
                       className: nt,
                       src: o?.avatar_url,
                       alt: ``,
-                      "data-miniprofile": `s` + Se.steamid,
+                      "data-miniprofile": `s` + he.steamid,
                     }),
                     (0, R.jsx)(`div`, {
-                      className: C(h),
+                      className: w(m),
                       children: (0, R.jsx)(K, {
-                        strPlaceholder: P(
+                        strPlaceholder: S(
                           `#EventDisplay_Share_OnMyStatus_Placeholder`,
                         ),
                         fnGetCurText: () => c,
@@ -2034,7 +2037,7 @@ function st(e) {
                 }),
                 (0, R.jsx)(`div`, {
                   className: it,
-                  children: (0, R.jsx)(_, { text: n }),
+                  children: (0, R.jsx)(h, { text: n }),
                 }),
               ],
             }),
@@ -2043,15 +2046,15 @@ function st(e) {
       })
     : (0, R.jsx)(E, {
         strDescription: ``,
-        strTitle: P(`#Button_Share`),
+        strTitle: S(`#Button_Share`),
         onCancel: a,
         onOK: a,
         bAlertDialog: !0,
         children: (0, R.jsxs)(`div`, {
-          className: h,
+          className: m,
           children: [
             (0, R.jsx)(`div`, {
-              children: P(`#EventDisplay_Share_OnMyStatus_Details`),
+              children: S(`#EventDisplay_Share_OnMyStatus_Details`),
             }),
             (0, R.jsxs)(`div`, {
               className: tt,
@@ -2059,12 +2062,12 @@ function st(e) {
                 f.isPending && (0, R.jsx)(d, { position: `center` }),
                 f.isSuccess &&
                   (0, R.jsx)(`div`, {
-                    children: P(`#EventDisplay_Share_Success`),
+                    children: S(`#EventDisplay_Share_Success`),
                   }),
                 f.isError &&
                   (0, R.jsx)(`div`, {
                     children:
-                      P(`#EventDisplay_Share_Failure`) +
+                      S(`#EventDisplay_Share_Failure`) +
                       `
 
 ` +
@@ -2073,9 +2076,9 @@ function st(e) {
                 f.isSuccess &&
                   (0, R.jsx)(`a`, {
                     href: u + `home`,
-                    target: N.IN_CLIENT ? void 0 : `_blank`,
+                    target: T.IN_CLIENT ? void 0 : `_blank`,
                     rel: `noreferrer`,
-                    children: P(`#EventDisplay_Share_OpenActivityFeed`),
+                    children: S(`#EventDisplay_Share_OpenActivityFeed`),
                   }),
               ],
             }),

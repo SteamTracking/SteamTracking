@@ -8,7 +8,8 @@ import {
   lt as r,
   vt as i,
 } from "./chunk~de7f2df91c.js";
-import { Qi as a, _n as o, da as s, gr as c } from "./chunk~1fa4b8f2ff.js";
+import { Li as a, _n as o, tr as s } from "./chunk~1fa4b8f2ff.js";
+import { C as c } from "./chunk~31ad425656.js";
 import { t as l } from "./chunk~f4e4ed5c17.js";
 import { t as u } from "./chunk~eefd71512b.js";
 import { t as d } from "./chunk~802e967112.js";
@@ -38,7 +39,7 @@ function j(e) {
     children: [
       (0, A.jsx)(`span`, {
         className: n(D, t ? O : k),
-        children: t ? (0, A.jsx)(c, {}) : (0, A.jsx)(a, {}),
+        children: t ? (0, A.jsx)(s, {}) : (0, A.jsx)(a, {}),
       }),
       (0, A.jsx)(o, { toolTipContent: i, children: r }),
     ],
@@ -115,7 +116,7 @@ function F(e) {
       fnDeletAssetLang: i,
       imageClassname: a,
       fnDeleteAllAssets: o,
-      showDeleteAll: c = !0,
+      showDeleteAll: s = !0,
       bVerifyAssets: l,
       bVideoAsset: u,
     } = e,
@@ -144,7 +145,7 @@ function F(e) {
           children: [
             (0, A.jsx)(`div`, {
               className: y,
-              children: s(`#ImageUpload_LocalizedAssets`),
+              children: c(`#ImageUpload_LocalizedAssets`),
             }),
             (0, A.jsx)(`div`, {
               className: g,
@@ -161,7 +162,7 @@ function F(e) {
                 ),
               ),
             }),
-            c &&
+            s &&
               !!x.length &&
               (0, A.jsx)(`a`, {
                 href: `#`,
@@ -169,7 +170,7 @@ function F(e) {
                 onClick: (e) => {
                   (w(), e.preventDefault());
                 },
-                children: s(`#Button_DeleteAll`),
+                children: c(`#Button_DeleteAll`),
               }),
             !!l && (0, A.jsx)(M, { rgAssetURL: T, rgLang: t, bIsImage: !u }),
           ],
@@ -218,7 +219,7 @@ function L(e) {
   if (!t)
     return (0, A.jsx)(`div`, {
       className: T,
-      children: s(`#ImageDisplay_NoAssetUploaded`),
+      children: c(`#ImageDisplay_NoAssetUploaded`),
     });
   let r = p(t);
   return m.includes(r)

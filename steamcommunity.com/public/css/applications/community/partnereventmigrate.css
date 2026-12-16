@@ -37,6 +37,9 @@
   width: 100%;
   display: block;
 }
+.SteamChartsShell .AtwSCnEe4FE- {
+  min-width: 0;
+}
 @media only screen and (width <= 768px) {
   .AtwSCnEe4FE- {
     grid-row-start: 2;
@@ -4890,6 +4893,12 @@ html.responsive.touch .R--RU8rbDbo- {
 .xjXt41DylHw- ._8W1NCga0Hlg- {
   padding-inline-start: var(--horizontal-bleed-space);
   padding-inline-end: var(--horizontal-bleed-space);
+}
+.xjXt41DylHw- .Hm5K6f61EY0- {
+  scrollbar-width: none;
+}
+.GamepadMode .xjXt41DylHw- .Hm5K6f61EY0- {
+  scroll-padding-inline: var(--horizontal-bleed-space);
 }
 ._5kDozVFNe-I- {
   background-color: #0003;

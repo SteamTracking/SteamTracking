@@ -10,15 +10,11 @@ import {
   lt as a,
   vt as o,
 } from "./chunk~de7f2df91c.js";
-import { It as s } from "./chunk~25a6634263.js";
-import {
-  Aa as c,
-  Pa as l,
-  _n as u,
-  aa as d,
-  da as f,
-} from "./chunk~1fa4b8f2ff.js";
-import { C as p, w as m } from "./chunk~44f252525d.js";
+import { Ot as s } from "./chunk~25a6634263.js";
+import { _n as c } from "./chunk~1fa4b8f2ff.js";
+import { t as l } from "./chunk~c0bc1e08f9.js";
+import { C as u, H as d, K as f, _ as p } from "./chunk~31ad425656.js";
+import { C as m } from "./chunk~44f252525d.js";
 import { E as h, y as g } from "./chunk~2f8c67b4de.js";
 import { t as _ } from "./chunk~802e967112.js";
 var v = r(t()),
@@ -36,20 +32,20 @@ var v = r(t()),
         e.push(
           (0, y.jsx)(
             `option`,
-            { value: -1, children: f(`#language_selection_none`) },
+            { value: -1, children: u(`#language_selection_none`) },
             `langpicker_unset`,
           ),
         );
-      let u = [],
-        p = this.props.realms || [n.k_ESteamRealmGlobal];
-      for (let e of d.GetLanguageListForRealms(p)) {
+      let c = [],
+        l = this.props.realms || [n.k_ESteamRealmGlobal];
+      for (let e of p.GetLanguageListForRealms(l)) {
         if (t && !t(e)) continue;
         let n = a(e),
-          r = f(`#Language_` + n),
+          r = u(`#Language_` + n),
           i = !!(s && s(e));
-        u.push({ eLang: e, sLocName: r, bSupported: i });
+        c.push({ eLang: e, sLocName: r, bSupported: i });
       }
-      u.sort((e, t) =>
+      c.sort((e, t) =>
         e.bSupported == t.bSupported
           ? e.sLocName.localeCompare(t.sLocName)
           : e.bSupported
@@ -57,7 +53,7 @@ var v = r(t()),
             : 1,
       );
       let m = !1;
-      for (let t of u) {
+      for (let t of c) {
         t.bSupported != m &&
           (e.push(
             (0, y.jsx)(
@@ -65,7 +61,7 @@ var v = r(t()),
               {
                 className: h,
                 disabled: !0,
-                children: f(
+                children: u(
                   t.bSupported
                     ? `#LanguageGroup_Supported`
                     : `#LanguageGroup_Unsupported`,
@@ -81,9 +77,9 @@ var v = r(t()),
         (a &&
           a !== 0 &&
           ((s += ` `),
-          (s += f(
+          (s += u(
             `#Language_Last_Update`,
-            l(a) + ` @ ` + c(a, { bForce24HourClock: !1 }),
+            f(a) + ` @ ` + d(a, { bForce24HourClock: !1 }),
           ))),
           e.push(
             (0, y.jsx)(
@@ -107,7 +103,7 @@ var v = r(t()),
     render() {
       let { selectedLang: e, bDisabled: t, strTooltip: n } = this.props,
         r = this.GenerateLanguageOptions();
-      return (0, y.jsx)(u, {
+      return (0, y.jsx)(c, {
         toolTipContent: n,
         children: (0, y.jsx)(`select`, {
           value: e,
@@ -118,9 +114,9 @@ var v = r(t()),
       });
     }
   };
-(e([s], b.prototype, `OnLanguageChange`, null), (b = e([p], b)));
+(e([s], b.prototype, `OnLanguageChange`, null), (b = e([m], b)));
 function x(e) {
-  let [t, n] = m(() => [
+  let [t, n] = l(() => [
     _.Get().GetHasLocalizationContext(),
     _.Get().GetCurEditLanguage(),
   ]);
@@ -129,7 +125,7 @@ function x(e) {
     fnLangHasData: _.Get().BHasLanguageData,
     fnOnLanguageChanged: _.Get().SetCurEditLanguage,
     bDisabled: !t,
-    strTooltip: t ? void 0 : f(`#Localization_EditorNotInFocus`),
+    strTooltip: t ? void 0 : u(`#Localization_EditorNotInFocus`),
   });
 }
 function S(e) {
@@ -141,7 +137,7 @@ function S(e) {
     ),
     [],
   );
-  let n = m(() => {
+  let n = l(() => {
     let e = [];
     for (let n = 0; n < 32; ++n) e[n] = !!(t && t(n));
     return e;

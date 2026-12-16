@@ -14442,6 +14442,11 @@ var Ma = class e extends L.Message {
             },
             ugc_content_type: { n: 14, br: x.readUint32, bw: _.writeUint32 },
             appid: { n: 15, br: x.readUint32, bw: _.writeUint32 },
+            quarantine_id: {
+              n: 16,
+              br: x.readFixed64String,
+              bw: _.writeFixed64String,
+            },
           },
         }),
         e.sm_m

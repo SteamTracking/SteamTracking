@@ -4353,7 +4353,12 @@ function Tt(e) {
   return e.GetSaleURL(t?.GetCreatorHomeURL(`developer`));
 }
 function X(e) {
-  if (!e) return;
+  if (
+    !e ||
+    typeof document > `u` ||
+    !document.getElementById(`application_config`)
+  )
+    return;
   let t = S(`creator_home_list_info`, `application_config`);
   if (typeof t != `object` || !t || Array.isArray(t)) return;
   let n = t[e];

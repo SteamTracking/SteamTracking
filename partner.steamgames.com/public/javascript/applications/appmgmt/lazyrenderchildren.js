@@ -2,8 +2,8 @@
  ****/
 
 import { At as e, cn as t, vt as n } from "./chunk~de7f2df91c.js";
-import { Dt as r, St as i } from "./chunk~25a6634263.js";
-import { Kn as a, Ua as o } from "./chunk~1fa4b8f2ff.js";
+import { mt as r, yt as i } from "./chunk~25a6634263.js";
+import { d as a, tt as o } from "./chunk~31ad425656.js";
 var s = t(e(), 1),
   c = n(),
   l = class e extends s.Component {
@@ -63,7 +63,7 @@ var s = t(e(), 1),
         (this.m_observer.observe(t), (this.m_elTracked = t));
     }
     FindScrollableAncestor(t) {
-      return i(t, (t) => {
+      return r(t, (t) => {
         let n = this.props.horizontal
           ? window.getComputedStyle(t).overflowX
           : window.getComputedStyle(t).overflowY;
@@ -75,8 +75,8 @@ var s = t(e(), 1),
       });
     }
     HandleRef = (e) => {
-      (r(this.m_refElement, e),
-        this.props.containerRef && r(this.props.containerRef, e));
+      (i(this.m_refElement, e),
+        this.props.containerRef && i(this.props.containerRef, e));
     };
     OnIntersection = (e) => {
       let t = !1;

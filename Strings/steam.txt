@@ -2666,6 +2666,8 @@ $ORIGIN
 21IWorkThreadPoolSignal
 21UserSystemInformation
 222x
+22:54:54
+22:55:02
 22CBaseScheduledFunction
 22CClanMatchEventByRange
 22CClientStructNetPacket
@@ -2673,8 +2675,6 @@ $ORIGIN
 22CEC25519PrivateKeyBase
 22CFutureSharedStateBase
 22ISSLConnectionCallback
-23:31:58
-23:32:11
 23:59:59
 23CActivationCodeItemInfo
 23CClanEventUserNewsTuple
@@ -5299,7 +5299,7 @@ Date
 Days
 Debit Card (Nodwin)
 Debug
-Dec 14 2026
+Dec 15 2026
 December
 Decipher Only
 Deckard
@@ -9747,7 +9747,7 @@ StartSteamRTLogger
 Starting packet has timeout of 0?  Caller should not have sent it!
 Startup
 Startup - Steam Client launched with: %s%s
-Startup - updater built Dec 14 2026 23:32:11
+Startup - updater built Dec 15 2026 22:55:02
 State
 StaticFileWriterThread()
 Steam

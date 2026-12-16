@@ -1,6 +1,7 @@
 {
     "ItemDescription_AccessoriesList_Title": "Accessories",
     "ItemDescription_AssetPropertyLabelColonValue": "%1$s: %2$s",
+    "ItemDescription_CommunityItemGameName": "%1$s (Steam Community Items)",
     "ItemDescription_GemDescription": "This item can be broken down into Gems to use to create Booster Packs.  <1>Learn more here</1>.",
     "ItemDescription_ListedItem": "On Market",
     "ItemDescription_ListedItemTooltip": "While you have this item listed for sale, you cannot modify or consume it.",

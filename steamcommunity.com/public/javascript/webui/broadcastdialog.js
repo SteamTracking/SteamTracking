@@ -2,11 +2,11 @@
  ****/
 
 import { i as e } from "./chunk~f025431ab0.js";
-import { Cr as t, N as n } from "./chunk~d3515eca4e.js";
-import { g as r } from "./chunk~8ef2f32a67.js";
+import { F as t, Mr as n } from "./chunk~d3515eca4e.js";
+import { h as r } from "./chunk~8ef2f32a67.js";
 import { i, n as a } from "./chunk~0ef0cd2c00.js";
 import { BroadcastTab as o } from "./chunk~a9aae670bb.js";
-var s = e(t()),
+var s = e(n()),
   c = a(),
   l = class extends s.Component {
     render() {
@@ -19,6 +19,6 @@ var s = e(t()),
       );
     }
   };
-l = n([i], l);
+l = t([i], l);
 var u = l;
 export { u as default };

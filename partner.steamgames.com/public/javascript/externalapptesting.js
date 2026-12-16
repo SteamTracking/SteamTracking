@@ -74,7 +74,8 @@ function BuildReportDetails( appid, report, report_date )
 		{
 			row = $J( '<div/>', { class: 'tr highlightHover' } );
 			row.append( $J( '<div/>', { class: 'td', text: 'Help Request' } ) );
-			row.append( $J( '<div/>', { class: 'td', html: '<a href="' + 'https://help.steampowered.com/en/ticketmaster/ticket/' + report['help_request_reference_code'] + '">' + report['help_request_reference_code'] + '</a>' } ) );
+			var strReportRefCode = FormatHelpRequestReferenceCode( report['help_request_reference_code'].trim() );
+			row.append( $J( '<div/>', { class: 'td', html: '<a href="' + 'https://help.steampowered.com/en/ticketmaster/ticket/' + strReportRefCode + '">' + strReportRefCode + '</a>' } ) );
 			reportDetails.append( row );
 		}
 
@@ -166,9 +167,16 @@ function GetAppTestTypeName( test_type )
 	return 'External';
 }
 
+// matches CHTMLHelpers::FormatHelpRequestReferenceCode
+function FormatHelpRequestReferenceCode( strReferenceCode )
+{
+	strReferenceCode = strReferenceCode.toUpperCase();
+	return strReferenceCode.substr( 0, 2 ) + '-' + strReferenceCode.substr( 2, 4 ) + '-' + strReferenceCode.substr( 6, 4 ) + '-' + strReferenceCode.substr( 10, 4 );
+}
+
 function AppendTestingRequestRow( content, request )
 {
-	var strRefCode = request.help_request_reference_code;
+	var strRefCode = request.help_request_reference_code ? FormatHelpRequestReferenceCode( request.help_request_reference_code ) : '';
 
 	var requestDiv = $J( '<div/>', { class: "tr testingRequest" } );
 	requestDiv.append( $J( '<div/>', { class: "td", text: FormatTestingDate( request.request_date ) } ) );

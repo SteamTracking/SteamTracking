@@ -5,14 +5,14 @@ import { o as e } from "./chunk~f025431ab0.js";
 import { It as t, dt as n, l as r } from "./chunk~01cfc309bf.js";
 import { s as i } from "./chunk~2f8c67b4de.js";
 import {
-  Fc as a,
-  Jr as o,
-  Or as s,
-  fr as c,
-  os as l,
-  rs as u,
-  sb as d,
-  sl as f,
+  Br as a,
+  Cs as o,
+  Eb as s,
+  Qc as c,
+  bs as l,
+  oi as u,
+  wl as d,
+  wr as f,
 } from "./main.js";
 var p = e(t()),
   m = `-POP4zTRo6U-`,
@@ -25,31 +25,31 @@ function y(e) {
       title: t,
       tooltip: n,
       getMinimized: o,
-      toggleMinimized: c,
+      toggleMinimized: s,
       className: l,
       children: u,
-      elAdditionalButtons: d,
+      elAdditionalButtons: f,
     } = e,
     p = r(() => o());
   return (0, v.jsxs)(v.Fragment, {
     children: [
       (0, v.jsxs)(`div`, {
-        className: a(l, m, g, `SectionTitleHeader`),
+        className: c(l, m, g, `SectionTitleHeader`),
         children: [
           (0, v.jsxs)(`div`, {
-            className: a(i, `EventEditorTextTitle`),
-            children: [t, !!n && (0, v.jsx)(s, { tooltip: n })],
+            className: c(i, `EventEditorTextTitle`),
+            children: [t, !!n && (0, v.jsx)(a, { tooltip: n })],
           }),
           (0, v.jsxs)(`div`, {
             className: h,
             children: [
-              d,
-              (0, v.jsx)(x, { bIsMinimized: p, fnToggleMinimize: c }),
+              f,
+              (0, v.jsx)(x, { bIsMinimized: p, fnToggleMinimize: s }),
             ],
           }),
         ],
       }),
-      !p && (0, v.jsx)(f, { children: u }),
+      !p && (0, v.jsx)(d, { children: u }),
     ],
   });
 }
@@ -64,14 +64,14 @@ function b(e) {
 }
 function x(e) {
   let { bIsMinimized: t, fnToggleMinimize: n } = e;
-  return (0, v.jsx)(o, {
-    toolTipContent: d(
+  return (0, v.jsx)(u, {
+    toolTipContent: s(
       t ? `#Section_Maximize_Tooltip` : `#Section_Minimize_Tooltip`,
     ),
-    children: (0, v.jsx)(c, {
+    children: (0, v.jsx)(f, {
       className: _,
       onClick: n,
-      children: e.bIsMinimized ? (0, v.jsx)(u, {}) : (0, v.jsx)(l, {}),
+      children: e.bIsMinimized ? (0, v.jsx)(l, {}) : (0, v.jsx)(o, {}),
     }),
   });
 }

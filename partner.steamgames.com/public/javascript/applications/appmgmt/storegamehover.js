@@ -2,10 +2,10 @@
  ****/
 
 import { At as e, W as t, cn as n, vt as r } from "./chunk~de7f2df91c.js";
-import { s as i } from "./chunk~25a6634263.js";
-import { In as a } from "./chunk~1fa4b8f2ff.js";
-import { O as o } from "./chunk~0a99e05c44.js";
-import { Et as s } from "./chunk~6b8ddcaac8.js";
+import { O as i } from "./chunk~0a99e05c44.js";
+import { G as a } from "./chunk~6b8ddcaac8.js";
+import { s as o } from "./chunk~31ad425656.js";
+import { i as s } from "./chunk~bd90a5fce7.js";
 import { r as c } from "./chunk~9a06851bec.js";
 import { c as l } from "./chunk~8ceeb46076.js";
 var u = n(e(), 1),
@@ -22,8 +22,8 @@ function p(e) {
       id: t,
       hoverClassName: n,
       fnGetIDOverride: r,
-      fnHoverState: i,
-      disableScreenshots: a,
+      fnHoverState: a,
+      disableScreenshots: o,
       children: s,
     } = e,
     c = u.useRef(null),
@@ -31,27 +31,27 @@ function p(e) {
       (e) => {
         let n = f(t);
         n &&
-          (i && i(!0),
+          (a && a(!0),
           window.GameHover &&
             (c.current &&
-              a &&
+              o &&
               (c.current.dataset.hoverDisableScreenshots = `true`),
             window.GameHover(r ? r() : c.current, e, `global_hover`, {
               type: n,
-              id: o(t).id,
+              id: i(t).id,
               v6: 1,
             })));
       },
-      [i, r, a, t],
+      [a, r, o, t],
     ),
     p = u.useCallback(
       (e) => {
         f(t) &&
-          (i && e.relatedTarget && i(!1),
+          (a && e.relatedTarget && a(!1),
           window.HideGameHover &&
             window.HideGameHover(r ? r() : c.current, e, `global_hover`));
       },
-      [t, i, r],
+      [t, a, r],
     );
   return (0, d.jsx)(`div`, {
     ref: c,
@@ -66,20 +66,20 @@ function p(e) {
 function m(e) {
   let { id: n, strExtraParams: r, fnOnClickOverride: u, strOverrideURL: m } = e,
     h = c(),
-    g = s(),
-    _ = a(
+    g = a(),
+    _ = o(
       m ||
         (n && `creatorid` in n
-          ? l(`${t.STORE_BASE_URL}curator/${o(n).id}${r ? `?${r}` : ``}`, h, g)
+          ? l(`${t.STORE_BASE_URL}curator/${i(n).id}${r ? `?${r}` : ``}`, h, g)
           : l(
-              `${t.STORE_BASE_URL}${f(n)}/${o(n).id}${r ? `?${r}` : ``}`,
+              `${t.STORE_BASE_URL}${f(n)}/${i(n).id}${r ? `?${r}` : ``}`,
               h,
               g,
             )),
     );
   return (0, d.jsx)(p, {
     ...e,
-    children: (0, d.jsx)(i, {
+    children: (0, d.jsx)(s, {
       className: e.className,
       href: u ? void 0 : _,
       target: t.IN_CLIENT || u ? void 0 : `_blank`,

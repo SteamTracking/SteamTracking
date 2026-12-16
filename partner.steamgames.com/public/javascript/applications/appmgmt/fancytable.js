@@ -17,14 +17,15 @@ import {
   vt as f,
 } from "./chunk~de7f2df91c.js";
 import {
-  At as p,
-  Ct as m,
-  Et as h,
-  G as g,
-  Ot as ee,
-  Pt as _,
+  Et as p,
+  L as m,
+  St as h,
+  bt as g,
+  ht as ee,
+  vt as _,
 } from "./chunk~25a6634263.js";
-import { Ua as v, mn as y } from "./chunk~1fa4b8f2ff.js";
+import { mn as v } from "./chunk~1fa4b8f2ff.js";
+import { tt as y } from "./chunk~31ad425656.js";
 import { t as b } from "./chunk~e7f5a67b58.js";
 import {
   i as te,
@@ -6312,7 +6313,7 @@ function cn(e) {
     n.current
   );
 }
-var Q = u(_(), 1),
+var Q = u(p(), 1),
   ln = `tvTeNwj1vLY-`,
   un = `ZhnXk5Ms3Xo-`,
   dn = `wJ7wIpGx18c-`,
@@ -6334,7 +6335,7 @@ var Q = u(_(), 1),
         (e, n, i) => (t.scrollToIndex(a, { align: r }), !0),
         [t, a, r],
       );
-    return (0, $.jsx)(v, {
+    return (0, $.jsx)(y, {
       ref: n ? t.measureElement : void 0,
       navKey: `VirtualizedListIndex-${a}`,
       "data-index": a,
@@ -6345,7 +6346,7 @@ var Q = u(_(), 1),
     });
   });
 function gn(e) {
-  return p(
+  return h(
     (t) => {
       if (!t) return;
       let n = new t.ownerDocument.defaultView.ResizeObserver((t) => {
@@ -6381,10 +6382,10 @@ I.forwardRef(function (e, t) {
       forceVirtualizeType: d,
       hintVirtualizeType: f,
       scrollAlign: p,
-      bNativeScrollIntoView: h,
-      bNoOverscanOffscreen: g,
+      bNativeScrollIntoView: m,
+      bNoOverscanOffscreen: h,
       bBrowserScrollAnchoring: _,
-      initialOffset: y,
+      initialOffset: v,
       onOffsetChange: b,
       ...te
     } = e,
@@ -6396,7 +6397,7 @@ I.forwardRef(function (e, t) {
     O = I.useCallback(
       (e) => {
         if (!e) return;
-        let t = m(e, `y`),
+        let t = ee(e, `y`),
           n = _n(e, d == `window` ? null : t),
           r = t?.getBoundingClientRect(),
           i = () => {
@@ -6413,9 +6414,9 @@ I.forwardRef(function (e, t) {
               E(n),
               d || ne(t ? `element` : `window`));
           };
-        g ? i() : (0, I.startTransition)(i);
+        h ? i() : (0, I.startTransition)(i);
       },
-      [d, g],
+      [d, h],
     ),
     k = I.useRef(S);
   k.current = S;
@@ -6428,7 +6429,7 @@ I.forwardRef(function (e, t) {
         });
       }, []),
     ),
-    A = ee(O, D, ie, t),
+    A = g(O, D, ie, t),
     j = {
       nRows: n,
       nItemHeight: r,
@@ -6441,13 +6442,13 @@ I.forwardRef(function (e, t) {
       forceVirtualizeType: d,
       hintVirtualizeType: f,
       scrollAlign: p,
-      bNativeScrollIntoView: h,
-      bNoOverscanOffscreen: g,
+      bNativeScrollIntoView: m,
+      bNoOverscanOffscreen: h,
       bBrowserScrollAnchoring: _,
-      initialOffset: y,
+      initialOffset: v,
       onOffsetChange: b,
     };
-  return (0, $.jsx)(v, {
+  return (0, $.jsx)(y, {
     className: u,
     ref: A,
     ...te,
@@ -6621,18 +6622,12 @@ function Cn(e) {
     u = n == `all` ? c : l ? [l] : [],
     d = u.length ? u[0].start - t.options.scrollMargin : 0,
     f = Math.max(0, t.getTotalSize());
-  return (0, $.jsx)(v, {
+  return (0, $.jsx)(y, {
     "flow-children": `column`,
-    navEntryPreferPosition: g.MAINTAIN_Y,
+    navEntryPreferPosition: m.MAINTAIN_Y,
     style: { height: `${f}px`, width: `100%`, position: `relative` },
     children: (0, $.jsx)(`div`, {
-      style: {
-        position: `absolute`,
-        top: 0,
-        left: 0,
-        width: `100%`,
-        transform: `translateY( ${d}px )`,
-      },
+      style: { position: `absolute`, top: d, left: 0, width: `100%` },
       children: u.map((e) =>
         (0, $.jsx)(
           hn,
@@ -6832,7 +6827,7 @@ var An = I.forwardRef(function (e, t) {
     });
   }, [M, c]);
   let ce = M.getVirtualItems(),
-    le = ce[0]?.start ?? 0,
+    le = ce[0] ? ce[0].start - (s ?? 0) : 0,
     ue = M.getTotalSize(),
     N = re({
       estimateSize(e) {
@@ -7150,7 +7145,7 @@ function In(e) {
           t.isPlaceholder
             ? null
             : rn(t.column.columnDef.header, t.getContext()),
-          o && (0, $.jsx)(y, { tooltip: o }),
+          o && (0, $.jsx)(v, { tooltip: o }),
           a &&
             !t.column.columnDef.meta?.bDisableSortButton &&
             (0, $.jsx)(`div`, { className: `j07R6ewhtEs-` }),
@@ -7175,7 +7170,7 @@ function In(e) {
 function Ln(e) {
   let { cell: t, rowVirtualizer: n, index: r, transform: i } = e,
     a = I.useRef(null),
-    o = h(a, n.measure);
+    o = _(a, n.measure);
   return (
     Fn(t.column, a),
     (0, $.jsx)(`div`, {

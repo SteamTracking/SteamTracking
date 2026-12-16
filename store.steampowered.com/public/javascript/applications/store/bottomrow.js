@@ -4,22 +4,22 @@
 import { o as e } from "./chunk~f025431ab0.js";
 import { It as t, dt as n } from "./chunk~01cfc309bf.js";
 import {
-  $a as r,
-  Do as i,
-  Kn as a,
-  Oo as o,
-  Xo as s,
-  Yo as c,
-  _o as l,
-  _r as u,
-  bo as d,
-  co as f,
-  ir as p,
+  $o as r,
+  Ao as i,
+  Co as a,
+  Qo as o,
+  Sr as s,
+  Yn as c,
+  bo as l,
+  br as u,
+  do as d,
+  gr as f,
+  jo as p,
   n as m,
-  pr as h,
+  no as h,
   sr as g,
-  xo as _,
-  yr as v,
+  ur as _,
+  wo as v,
 } from "./chunk~6b8ddcaac8.js";
 import {
   A as y,
@@ -35,24 +35,24 @@ import { n as k, t as A } from "./chunk~56437c278a.js";
 import { t as j } from "./chunk~4d16ce5d1a.js";
 import { n as M } from "./chunk~d902bc74d6.js";
 import {
-  Ed as N,
-  Fc as P,
-  G as F,
-  Hc as I,
-  Lc as ee,
-  Ol as te,
-  Qt as L,
-  Wv as R,
-  Zv as ne,
+  Eb as N,
+  Gd as P,
+  Gl as F,
+  Il as ee,
+  Pl as te,
+  Qc as I,
+  Sd as L,
+  Sy as R,
+  W as ne,
   _l as re,
+  al as z,
   el as ie,
-  ex as z,
-  qc as ae,
-  rd as B,
-  ry as V,
-  sb as H,
-  yl as U,
-  zv as W,
+  gy as ae,
+  iy as B,
+  ly as V,
+  tn as H,
+  ul as U,
+  yx as W,
 } from "./main.js";
 function G() {
   return { width: 231, height: 87 };
@@ -99,61 +99,61 @@ function Pe(e) {
       elElementToAppendToHover: r,
       index: i,
       navKey: a,
-      bHideStoreHover: o,
-      onlyOneDiscountPct: s,
-      bPreferDemoStorePage: d,
-      bShowEarlyAccessBanner: f,
+      bHideStoreHover: c,
+      onlyOneDiscountPct: d,
+      bPreferDemoStorePage: f,
+      bShowEarlyAccessBanner: p,
     } = e,
-    p = z(),
-    [m, h] = K.useState(!1),
-    [g, _] = K.useState(!1),
+    m = W(),
+    [h, g] = K.useState(!1),
+    [_, v] = K.useState(!1),
     [b, x] = K.useState(!1),
     C = K.useRef(!1);
   K.useEffect(() => {
-    if (g && !C.current) {
+    if (_ && !C.current) {
       let e = window.setTimeout(() => {
         ((C.current = !0), x(!0));
       }, 500);
       return () => window.clearTimeout(e);
     }
-    return (x(g || m), () => {});
-  }, [g, m]);
-  let { data: w } = N(),
+    return (x(_ || h), () => {});
+  }, [_, h]);
+  let { data: w } = P(),
     T = !!w?.preferences?.disable_microtrailers,
     E = u(t),
-    { data: D } = R(E),
+    { data: D } = V(E),
     O = y(n ? D?.related_items?.parent_appid : void 0),
-    { data: A } = R(O),
+    { data: A } = V(O),
     j = k(E);
   if (!D || !E) return null;
   let M = !!A && !!O,
-    F = (0, Z.jsx)(Ie, {
+    N = (0, Z.jsx)(Ie, {
       ...e,
       strExtraParams: e.strExtraParams,
       id: E,
       bIsHovered: b && !T,
       bHasParentAppToDisplay: M,
-      onlyOneDiscountPct: s,
-      bShowEarlyAccessBanner: f,
-      bUsePanel: !o && !p,
+      onlyOneDiscountPct: d,
+      bShowEarlyAccessBanner: p,
+      bUsePanel: !c && !m,
     });
-  return (0, Z.jsxs)(I, {
-    className: P({ [c]: !0, [Q + i]: i == 0 }),
-    navEntryPreferPosition: te.PREFERRED_CHILD,
+  return (0, Z.jsxs)(z, {
+    className: I({ [o]: !0, [Q + i]: i == 0 }),
+    navEntryPreferPosition: F.PREFERRED_CHILD,
     navKey: a,
-    onFocusWithin: _,
+    onFocusWithin: v,
     ...j,
     children: [
       (0, Z.jsxs)(S, {
         appid: D.appid,
         children: [
-          o
+          c
             ? (0, Z.jsx)(`div`, {
-                onMouseEnter: () => h(!0),
-                onMouseLeave: () => h(!1),
-                children: F,
+                onMouseEnter: () => g(!0),
+                onMouseLeave: () => g(!1),
+                children: N,
               })
-            : (0, Z.jsx)(v, {
+            : (0, Z.jsx)(s, {
                 className: l,
                 id: E,
                 elElementToAppend: e.elElementToAppendToHover,
@@ -168,7 +168,7 @@ function Pe(e) {
                 nWidthMultiplier: e.nWidthMultiplier,
                 bShowIgnoreButton: e.bShowIgnoreButton,
                 bShowDescription: e.bShowDescriptionInHover,
-                children: F,
+                children: N,
               }),
           !!r && (0, Z.jsx)(Z.Fragment, { children: r }),
         ],
@@ -179,7 +179,7 @@ function Pe(e) {
           parentID: O,
           parentStoreItemDefaultInfo: A,
           childAppType: D.type,
-          bPreferDemoStorePage: !!d,
+          bPreferDemoStorePage: !!f,
         }),
     ],
   });
@@ -188,26 +188,26 @@ function Fe(e) {
   let {
       strExtraParams: t,
       parentID: n,
-      parentStoreItemDefaultInfo: r,
-      childAppType: i,
-      bPreferDemoStorePage: a,
+      parentStoreItemDefaultInfo: i,
+      childAppType: a,
+      bPreferDemoStorePage: o,
     } = e,
-    o = B(),
-    c = z(),
-    { data: l } = W(n),
+    s = L(),
+    c = W(),
+    { data: l } = B(n),
     u = k(n);
   return l
-    ? (0, Z.jsx)(U, {
-        className: _,
-        ...A(r, o, c, a, t),
+    ? (0, Z.jsx)(ee, {
+        className: v,
+        ...A(i, s, c, o, t),
         ...u,
         children: (0, Z.jsxs)(S, {
-          appid: r.appid,
+          appid: i.appid,
           children: [
             (0, Z.jsx)(`div`, {
-              className: s,
-              children: H(
-                i == 11
+              className: r,
+              children: N(
+                a == 11
                   ? `#SalePage_ParentApp_SoundTrack`
                   : `#SalePage_ParentApp_DLC`,
               ),
@@ -218,8 +218,8 @@ function Fe(e) {
               children: (0, Z.jsx)(`img`, {
                 loading: `lazy`,
                 className: Y,
-                alt: r.name || ``,
-                src: ee(l, `small_capsule`),
+                alt: i.name || ``,
+                src: ie(l, `small_capsule`),
                 ...G(),
               }),
             }),
@@ -243,21 +243,21 @@ function Ie(e) {
       bShowEarlyAccessBanner: d,
       bPreferAssetWithoutOverride: f,
     } = e,
-    p = B(),
-    m = L(),
-    h = z(),
+    p = L(),
+    m = H(),
+    h = W(),
     g = x(t),
-    { data: _ } = R(t);
+    { data: _ } = V(t);
   if (!_) return null;
-  let v = r ? void 0 : ie(ae(`${T(_, u)}${i ? `?${i}` : ``}`, p, m)),
-    y = r ? I : re,
+  let v = r ? void 0 : re(U(`${T(_, u)}${i ? `?${i}` : ``}`, p, m)),
+    y = r ? z : te,
     b = c && h,
     S = b && o == `library`,
     k = !!l;
   return (0, Z.jsxs)(Z.Fragment, {
     children: [
       (0, Z.jsxs)(`div`, {
-        className: P({ [Oe]: k }),
+        className: I({ [Oe]: k }),
         children: [
           (0, Z.jsxs)(y, {
             href: v,
@@ -266,7 +266,7 @@ function Ie(e) {
               cursor: `pointer`,
               position: h ? `relative` : void 0,
             },
-            className: P({ [ke]: k }),
+            className: I({ [ke]: k }),
             preferredFocus: s,
             focusable: !0,
             children: [
@@ -283,7 +283,7 @@ function Ie(e) {
                 }),
               (0, Z.jsx)(E, { id: t }),
               (0, Z.jsx)(`div`, {
-                className: P({ [Me]: b, [Ne]: S }),
+                className: I({ [Me]: b, [Ne]: S }),
                 children: (0, Z.jsx)(C, {
                   id: t,
                   active: c,
@@ -301,21 +301,21 @@ function Ie(e) {
   });
 }
 function Le(e) {
-  let { id: t, strDoubleCapsuleMessage: n, index: i } = e,
-    { data: a } = ne(t),
-    { data: o } = V(t);
+  let { id: t, strDoubleCapsuleMessage: n, index: r } = e,
+    { data: i } = ae(t),
+    { data: a } = R(t);
   return (0, Z.jsxs)(`div`, {
-    className: P(Ae, `TwoWidthSideInfo`),
+    className: I(Ae, `TwoWidthSideInfo`),
     children: [
       (0, Z.jsx)(`div`, { className: X, children: n }),
       (0, Z.jsx)(`div`, {
         className: je,
-        children: (0, Z.jsx)(`span`, { children: a ? r(a) : `` }),
+        children: (0, Z.jsx)(`span`, { children: i ? h(i) : `` }),
       }),
       (0, Z.jsx)(m, {
         bHideTitle: !0,
-        rgTagIDs: o?.map((e) => e.tagid) || [],
-        instanceNum: i,
+        rgTagIDs: a?.map((e) => e.tagid) || [],
+        instanceNum: r,
       }),
     ],
   });
@@ -334,16 +334,16 @@ function Re(e) {
       onlyOneDiscountPct: u,
       strDoubleCapsuleMessage: d,
     } = e,
-    { data: f } = R(t),
-    { bIsOwned: m } = b(t);
+    { data: f } = V(t),
+    { bIsOwned: p } = b(t);
   return i && f && f.item_type == 0 && f.appid
-    ? (0, Z.jsx)(p, { appid: f.appid, bIsMuted: l })
+    ? (0, Z.jsx)(g, { appid: f.appid, bIsMuted: l })
     : a
       ? null
       : (0, Z.jsx)($, {
           id: t,
           bHidePrice: o,
-          bShowInLibraryInsteadOfPrice: !!(m && n),
+          bShowInLibraryInsteadOfPrice: !!(p && n),
           bHidePlatforms: s,
           creatorAccountID: c,
           bShowName: e.bShowName,
@@ -357,49 +357,49 @@ function $(e) {
       bHidePrice: n,
       bShowInLibraryInsteadOfPrice: r,
       bHidePlatforms: i,
-      strClassName: o,
-      creatorAccountID: s,
-      bShowName: c,
+      strClassName: a,
+      creatorAccountID: o,
+      bShowName: s,
       onlyOneDiscountPct: l,
       bShowAddToCart: u,
       bShowWishlistButton: d,
     } = e,
-    f = (0, K.useRef)(null),
-    [p, m] = (0, K.useState)(!1),
-    { data: _ } = R(t);
+    p = (0, K.useRef)(null),
+    [m, h] = (0, K.useState)(!1),
+    { data: g } = V(t);
   if (
     ((0, K.useEffect)(() => {
-      f.current && m(f.current.offsetWidth < 370);
-    }, [f]),
+      p.current && h(p.current.offsetWidth < 370);
+    }, [p]),
     !t || !(`appid` in t || `bundleid` in t || `packageid` in t))
   )
     return null;
-  let v = !!(d && _?.item_type == 0);
+  let v = !!(d && g?.item_type == 0);
   return (0, Z.jsxs)(Z.Fragment, {
     children: [
-      !(!s && !u && !v && i && n) &&
+      !(!o && !u && !v && i && n) &&
         (0, Z.jsxs)(`div`, {
-          ref: f,
-          className: P(`fNtXEMzHz58-`, `CapsuleBottomBar`, o),
+          ref: p,
+          className: I(`fNtXEMzHz58-`, `CapsuleBottomBar`, a),
           children: [
-            s && (0, Z.jsx)(Be, { creatorAccountID: s, ...e }),
+            o && (0, Z.jsx)(Be, { creatorAccountID: o, ...e }),
             u &&
-              (0, Z.jsx)(a, {
+              (0, Z.jsx)(c, {
                 id: t,
-                className: P(`RAahmG4F6sc-`, `oqhyMK1Krt0-`),
+                className: I(`RAahmG4F6sc-`, `oqhyMK1Krt0-`),
               }),
             v &&
               `appid` in t &&
               (0, Z.jsx)(M, {
                 appid: t.appid,
-                className: P(`RAahmG4F6sc-`, `GRw4r5TpD5s-`),
+                className: I(`RAahmG4F6sc-`, `GRw4r5TpD5s-`),
               }),
             !i &&
-              (0, Z.jsx)(h, { id: t, bMinimizePlatforms: p, bHideWindows: !0 }),
+              (0, Z.jsx)(f, { id: t, bMinimizePlatforms: m, bHideWindows: !0 }),
             !n &&
               (0, Z.jsx)(`span`, {
                 className: `_0MLgqm-W-nA-`,
-                children: (0, Z.jsx)(g, {
+                children: (0, Z.jsx)(_, {
                   id: t,
                   bShowInLibrary: r,
                   onlyOneDiscountPct: l,
@@ -407,28 +407,28 @@ function $(e) {
               }),
           ],
         }),
-      c && (0, Z.jsx)(ze, { id: t }),
+      s && (0, Z.jsx)(ze, { id: t }),
     ],
   });
 }
 function ze(e) {
   let { id: t } = e,
-    { data: n } = R(t);
-  return n?.name ? (0, Z.jsx)(`div`, { className: d, children: n.name }) : null;
+    { data: n } = V(t);
+  return n?.name ? (0, Z.jsx)(`div`, { className: a, children: n.name }) : null;
 }
 function Be(e) {
   let { creatorAccountID: t, strClassName: n } = e,
     r = (0, K.useMemo)(() => ({ creatorid: t }), [t]),
-    { data: a } = R(r),
-    { data: s } = W(r);
+    { data: a } = V(r),
+    { data: o } = B(r);
   if (!a) return null;
-  let c = F(s?.clan_avatar, `Medium`),
-    l = a.name || ``;
+  let s = ne(o?.clan_avatar, `Medium`),
+    c = a.name || ``;
   return (0, Z.jsxs)(`div`, {
-    className: P(f, n),
+    className: I(d, n),
     children: [
-      (0, Z.jsx)(`img`, { className: P(i), src: c, alt: l }),
-      (0, Z.jsx)(`span`, { className: o, children: l }),
+      (0, Z.jsx)(`img`, { className: I(i), src: s, alt: c }),
+      (0, Z.jsx)(`span`, { className: p, children: c }),
     ],
   });
 }

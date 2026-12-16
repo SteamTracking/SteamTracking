@@ -1,5 +1,5 @@
 import { _ } from "./chunk~de7f2df91c.js";
-import { _ } from "./chunk~44f252525d.js";
+import { _ } from "./chunk~c0bc1e08f9.js";
 function _() {
   return _().languages.map((_) => _(_.strISOCode));
 }

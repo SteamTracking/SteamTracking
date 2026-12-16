@@ -20,16 +20,16 @@ import {
   yt as h,
 } from "./chunk~de7f2df91c.js";
 import {
-  B as g,
-  F as _,
-  I as v,
-  L as ee,
-  M as y,
-  N as te,
-  P as b,
-  R as x,
-  z as S,
-} from "./chunk~44f252525d.js";
+  _ as g,
+  b as _,
+  f as v,
+  g as y,
+  h as b,
+  m as ee,
+  p as te,
+  v as x,
+  y as S,
+} from "./chunk~c0bc1e08f9.js";
 import { n as ne } from "./chunk~f8b6a4beb3.js";
 import { i as re } from "./chunk~8fb30ea08b.js";
 import { t as C } from "./chunk~ede3e357a2.js";
@@ -122,7 +122,7 @@ var T = u(i(), 1),
               br: f.readInt32,
               bw: c.writeInt32,
             },
-            store_page_filter: { n: 44, c: g },
+            store_page_filter: { n: 44, c: _ },
             parent_appids: {
               n: 45,
               r: !0,
@@ -790,7 +790,7 @@ var T = u(i(), 1),
       return `CStoreQueryFilters_CategoryFilter`;
     }
   },
-  he = class e extends T.Message {
+  D = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -848,7 +848,7 @@ var T = u(i(), 1),
       return `CStoreQueryParams`;
     }
   },
-  ge = class e extends T.Message {
+  he = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -909,7 +909,7 @@ var T = u(i(), 1),
       return `CStoreQueryPerResultMetadata`;
     }
   },
-  D = class e extends T.Message {
+  O = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -926,7 +926,7 @@ var T = u(i(), 1),
             total_matching_records: { n: 1, br: f.readInt32, bw: c.writeInt32 },
             start: { n: 2, br: f.readInt32, bw: c.writeInt32 },
             count: { n: 3, br: f.readInt32, bw: c.writeInt32 },
-            per_result_metadata: { n: 4, c: ge, r: !0, q: !0 },
+            per_result_metadata: { n: 4, c: he, r: !0, q: !0 },
             spellcheck_suggestions: {
               n: 5,
               r: !0,
@@ -974,7 +974,7 @@ var T = u(i(), 1),
       return `CStoreQueryResultMetadata`;
     }
   },
-  _e = class e extends T.Message {
+  k = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -989,14 +989,15 @@ var T = u(i(), 1),
           proto: e,
           fields: {
             query_name: { n: 1, br: f.readString, bw: c.writeString },
-            query: { n: 2, c: he },
-            context: { n: 3, c: _ },
-            data_request: { n: 4, c: v },
+            query: { n: 2, c: D },
+            context: { n: 3, c: b },
+            data_request: { n: 4, c: y },
             override_country_code: {
               n: 5,
               br: f.readString,
               bw: c.writeString,
             },
+            apply_user_preferences: { n: 6, br: f.readBool, bw: c.writeBool },
           },
         }),
         e.sm_m
@@ -1037,7 +1038,7 @@ var T = u(i(), 1),
       return `CStoreQuery_Query_Request`;
     }
   },
-  ve = class e extends T.Message {
+  ge = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -1051,7 +1052,7 @@ var T = u(i(), 1),
         (e.sm_m ||= {
           proto: e,
           fields: {
-            metadata: { n: 1, c: D },
+            metadata: { n: 1, c: O },
             ids: { n: 2, c: S, r: !0, q: !0 },
             store_items: { n: 3, c: x, r: !0, q: !0 },
           },
@@ -1094,7 +1095,7 @@ var T = u(i(), 1),
       return `CStoreQuery_Query_Response`;
     }
   },
-  ye = class e extends T.Message {
+  _e = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -1109,11 +1110,11 @@ var T = u(i(), 1),
           proto: e,
           fields: {
             query_name: { n: 1, br: f.readString, bw: c.writeString },
-            context: { n: 2, c: _ },
+            context: { n: 2, c: b },
             search_term: { n: 3, br: f.readString, bw: c.writeString },
             max_results: { n: 4, br: f.readUint32, bw: c.writeUint32 },
             filters: { n: 5, c: E },
-            data_request: { n: 6, c: v },
+            data_request: { n: 6, c: y },
             use_spellcheck: { n: 7, br: f.readBool, bw: c.writeBool },
             search_tags: { n: 8, br: f.readBool, bw: c.writeBool },
             search_creators: { n: 9, br: f.readBool, bw: c.writeBool },
@@ -1158,7 +1159,7 @@ var T = u(i(), 1),
       return `CStoreQuery_SearchSuggestions_Request`;
     }
   },
-  be = class e extends T.Message {
+  ve = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -1172,7 +1173,7 @@ var T = u(i(), 1),
         (e.sm_m ||= {
           proto: e,
           fields: {
-            metadata: { n: 1, c: D },
+            metadata: { n: 1, c: O },
             ids: { n: 2, c: S, r: !0, q: !0 },
             store_items: { n: 3, c: x, r: !0, q: !0 },
           },
@@ -1215,7 +1216,7 @@ var T = u(i(), 1),
       return `CStoreQuery_SearchSuggestions_Response`;
     }
   },
-  xe = class e extends T.Message {
+  ye = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -1230,12 +1231,12 @@ var T = u(i(), 1),
           proto: e,
           fields: {
             query_name: { n: 1, br: f.readString, bw: c.writeString },
-            context: { n: 2, c: _ },
-            data_request: { n: 3, c: v },
+            context: { n: 2, c: b },
+            data_request: { n: 3, c: y },
             item_id: { n: 4, c: S },
             count: { n: 5, d: 20, br: f.readInt32, bw: c.writeInt32 },
             filters: { n: 6, c: E },
-            options: { n: 7, c: Se },
+            options: { n: 7, c: be },
           },
         }),
         e.sm_m
@@ -1276,7 +1277,7 @@ var T = u(i(), 1),
       return `CStoreQuery_MoreLikeThis_Request`;
     }
   },
-  Se = class e extends T.Message {
+  be = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -1337,7 +1338,7 @@ var T = u(i(), 1),
       return `CStoreQuery_MoreLikeThis_Request_MoreLikeThisOptions`;
     }
   },
-  Ce = class e extends T.Message {
+  xe = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -1351,7 +1352,7 @@ var T = u(i(), 1),
         (e.sm_m ||= {
           proto: e,
           fields: {
-            metadata: { n: 1, c: D },
+            metadata: { n: 1, c: O },
             ids: { n: 2, c: S, r: !0, q: !0 },
             store_items: { n: 3, c: x, r: !0, q: !0 },
           },
@@ -1394,7 +1395,7 @@ var T = u(i(), 1),
       return `CStoreQuery_MoreLikeThis_Response`;
     }
   },
-  we = class e extends T.Message {
+  Se = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -1408,10 +1409,10 @@ var T = u(i(), 1),
         (e.sm_m ||= {
           proto: e,
           fields: {
-            filters: { n: 2, c: g },
-            sections: { n: 6, c: Te, r: !0, q: !0 },
-            context: { n: 5, c: _ },
-            recommended_tags: { n: 7, c: Ee, r: !0, q: !0 },
+            filters: { n: 2, c: _ },
+            sections: { n: 6, c: Ce, r: !0, q: !0 },
+            context: { n: 5, c: b },
+            recommended_tags: { n: 7, c: we, r: !0, q: !0 },
           },
         }),
         e.sm_m
@@ -1452,7 +1453,7 @@ var T = u(i(), 1),
       return `CStoreQuery_GetItemsByUserRecommendedTags_Request`;
     }
   },
-  Te = class e extends T.Message {
+  Ce = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -1513,7 +1514,7 @@ var T = u(i(), 1),
       return `CStoreQuery_GetItemsByUserRecommendedTags_Request_Section`;
     }
   },
-  Ee = class e extends T.Message {
+  we = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -1569,7 +1570,7 @@ var T = u(i(), 1),
       return `CStoreQuery_GetItemsByUserRecommendedTags_Request_RecommendedTag`;
     }
   },
-  De = class e extends T.Message {
+  Te = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -1582,7 +1583,7 @@ var T = u(i(), 1),
       return (
         (e.sm_m ||= {
           proto: e,
-          fields: { sections: { n: 1, c: Oe, r: !0, q: !0 } },
+          fields: { sections: { n: 1, c: Ee, r: !0, q: !0 } },
         }),
         e.sm_m
       );
@@ -1622,7 +1623,7 @@ var T = u(i(), 1),
       return `CStoreQuery_GetItemsByUserRecommendedTags_Response`;
     }
   },
-  Oe = class e extends T.Message {
+  Ee = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -1679,7 +1680,7 @@ var T = u(i(), 1),
       return `CStoreQuery_GetItemsByUserRecommendedTags_Response_Section`;
     }
   },
-  ke = class e extends T.Message {
+  De = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -1698,8 +1699,8 @@ var T = u(i(), 1),
             randomize: { n: 3, br: f.readBool, bw: c.writeBool },
             include_packages: { n: 4, d: !1, br: f.readBool, bw: c.writeBool },
             include_bundles: { n: 5, d: !1, br: f.readBool, bw: c.writeBool },
-            filters: { n: 6, c: g },
-            context: { n: 7, c: _ },
+            filters: { n: 6, c: _ },
+            context: { n: 7, c: b },
           },
         }),
         e.sm_m
@@ -1740,7 +1741,7 @@ var T = u(i(), 1),
       return `CStoreQuery_GetItemByUserCombinedTagsPriority_Request`;
     }
   },
-  Ae = class e extends T.Message {
+  Oe = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -1810,7 +1811,7 @@ var T = u(i(), 1),
       return `CStoreQuery_GetItemByUserCombinedTagsPriority_Response`;
     }
   },
-  je = class e extends T.Message {
+  ke = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -1824,9 +1825,9 @@ var T = u(i(), 1),
         (e.sm_m ||= {
           proto: e,
           fields: {
-            context: { n: 1, c: _ },
+            context: { n: 1, c: b },
             flavor: { n: 2, br: f.readEnum, bw: c.writeEnum },
-            store_page_filter: { n: 3, c: g },
+            store_page_filter: { n: 3, c: _ },
             excluded_content_descriptors: {
               n: 4,
               r: !0,
@@ -1881,7 +1882,7 @@ var T = u(i(), 1),
       return `CStoreQuery_GetSaleBrowserItems_Request`;
     }
   },
-  Me = class e extends T.Message {
+  Ae = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -1898,7 +1899,7 @@ var T = u(i(), 1),
             ids: { n: 1, c: S, r: !0, q: !0 },
             total_matching: { n: 2, br: f.readInt32, bw: c.writeInt32 },
             more_results_remaining: { n: 3, br: f.readBool, bw: c.writeBool },
-            facet_fields: { n: 4, c: Pe, r: !0, q: !0 },
+            facet_fields: { n: 4, c: Me, r: !0, q: !0 },
           },
         }),
         e.sm_m
@@ -1939,7 +1940,7 @@ var T = u(i(), 1),
       return `CStoreQuery_GetSaleBrowserItems_Response`;
     }
   },
-  Ne = class e extends T.Message {
+  je = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -1995,7 +1996,7 @@ var T = u(i(), 1),
       return `CStoreQuery_GetSaleBrowserItems_Response_FacetValue`;
     }
   },
-  Pe = class e extends T.Message {
+  Me = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -2010,7 +2011,7 @@ var T = u(i(), 1),
           proto: e,
           fields: {
             field: { n: 1, br: f.readString, bw: c.writeString },
-            values: { n: 2, c: Ne, r: !0, q: !0 },
+            values: { n: 2, c: je, r: !0, q: !0 },
           },
         }),
         e.sm_m
@@ -2051,10 +2052,10 @@ var T = u(i(), 1),
       return `CStoreQuery_GetSaleBrowserItems_Response_FacetField`;
     }
   },
-  Fe;
+  A;
 (function (e) {
   function t(e, t, n) {
-    return e.SendMsg(`StoreQuery.Query#1`, l(_e, t, n), ve, {
+    return e.SendMsg(`StoreQuery.Query#1`, l(k, t, n), ge, {
       bConstMethod: !0,
       ePrivilege: 1,
       eWebAPIKeyRequirement: 1,
@@ -2063,7 +2064,7 @@ var T = u(i(), 1),
   }
   e.Query = t;
   function n(e, t, n) {
-    return e.SendMsg(`StoreQuery.SearchSuggestions#1`, l(ye, t, n), be, {
+    return e.SendMsg(`StoreQuery.SearchSuggestions#1`, l(_e, t, n), ve, {
       bConstMethod: !0,
       ePrivilege: 2,
       eWebAPIKeyRequirement: 1,
@@ -2072,7 +2073,7 @@ var T = u(i(), 1),
   }
   e.SearchSuggestions = n;
   function r(e, t, n) {
-    return e.SendMsg(`StoreQuery.MoreLikeThis#1`, l(xe, t, n), Ce, {
+    return e.SendMsg(`StoreQuery.MoreLikeThis#1`, l(ye, t, n), xe, {
       bConstMethod: !0,
       ePrivilege: 1,
       eWebAPIKeyRequirement: 1,
@@ -2082,8 +2083,8 @@ var T = u(i(), 1),
   function i(e, t, n) {
     return e.SendMsg(
       `StoreQuery.GetItemsByUserRecommendedTags#1`,
-      l(we, t, n),
-      De,
+      l(Se, t, n),
+      Te,
       { bConstMethod: !0, ePrivilege: 1, rgBrowserAPISites: [`all`] },
     );
   }
@@ -2091,40 +2092,40 @@ var T = u(i(), 1),
   function a(e, t, n) {
     return e.SendMsg(
       `StoreQuery.GetItemByUserCombinedTagsPriority#1`,
-      l(ke, t, n),
-      Ae,
+      l(De, t, n),
+      Oe,
       { bConstMethod: !0, ePrivilege: 1 },
     );
   }
   e.GetItemByUserCombinedTagsPriority = a;
   function o(e, t, n) {
-    return e.SendMsg(`StoreQuery.GetSaleBrowserItems#1`, l(je, t, n), Me, {
+    return e.SendMsg(`StoreQuery.GetSaleBrowserItems#1`, l(ke, t, n), Ae, {
       bConstMethod: !0,
       ePrivilege: 0,
       rgBrowserAPISites: [`all`],
     });
   }
   e.GetSaleBrowserItems = o;
-})((Fe ||= {}));
-function O(e) {
+})((A ||= {}));
+function j(e) {
   if (e.bIncludeUnpublished) return `partner-unpublished`;
   if (e.bUsePartnerAPI) return `partner`;
 }
-function Ie(e, t) {
-  t.Body().set_context(Le(e));
+function Ne(e, t) {
+  t.Body().set_context(Pe(e));
 }
-function Le(e) {
-  let t = new _();
+function Pe(e) {
+  let t = new b();
   return (
     e.bUsePartnerAPI || t.set_country_code(e.country),
     t.set_language(e.language),
     t
   );
 }
-function Re(e, t) {
-  e.Body().set_data_request(v.fromObject(t));
+function Fe(e, t) {
+  e.Body().set_data_request(y.fromObject(t));
 }
-var k = class e extends T.Message {
+var M = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -2138,7 +2139,7 @@ var k = class e extends T.Message {
         (e.sm_m ||= {
           proto: e,
           fields: {
-            getitems_request: { n: 1, c: y },
+            getitems_request: { n: 1, c: v },
             include_unpublished: { n: 2, br: f.readBool, bw: c.writeBool },
           },
         }),
@@ -2180,7 +2181,7 @@ var k = class e extends T.Message {
       return `CPartnerStoreBrowse_GetItems_Request`;
     }
   },
-  A = class e extends T.Message {
+  N = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -2233,7 +2234,7 @@ var k = class e extends T.Message {
       return `CPartnerStoreBrowse_GetCountryRestrictions_Request`;
     }
   },
-  ze = class e extends T.Message {
+  Ie = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -2247,7 +2248,7 @@ var k = class e extends T.Message {
         (e.sm_m ||= {
           proto: e,
           fields: {
-            results: { n: 1, c: Be, r: !0, q: !0 },
+            results: { n: 1, c: Le, r: !0, q: !0 },
             no_info: { n: 2, c: S, r: !0, q: !0 },
           },
         }),
@@ -2289,7 +2290,7 @@ var k = class e extends T.Message {
       return `CPartnerStoreBrowse_GetCountryRestrictions_Response`;
     }
   },
-  Be = class e extends T.Message {
+  Le = class e extends T.Message {
     static ImplementsStaticInterface() {}
     constructor(t = null) {
       (super(),
@@ -2359,10 +2360,10 @@ var k = class e extends T.Message {
       return `CPartnerStoreBrowse_GetCountryRestrictions_Response_CCountryRestrictions`;
     }
   },
-  j;
+  P;
 (function (e) {
   function t(e, t, n) {
-    return e.SendMsg(`PartnerStoreBrowse.GetItems#1`, l(k, t, n), te, {
+    return e.SendMsg(`PartnerStoreBrowse.GetItems#1`, l(M, t, n), te, {
       bConstMethod: !0,
       ePrivilege: 1,
       rgBrowserAPISites: [`partner`, `community`, `store`, `support`, `help`],
@@ -2372,14 +2373,14 @@ var k = class e extends T.Message {
   function n(e, t, n) {
     return e.SendMsg(
       `PartnerStoreBrowse.GetCountryRestrictions#1`,
-      l(A, t, n),
-      ze,
+      l(N, t, n),
+      Ie,
       { bConstMethod: !0, ePrivilege: 1, rgBrowserAPISites: [`partner`] },
     );
   }
   e.GetCountryRestrictions = n;
-})((j ||= {}));
-function M(e) {
+})((P ||= {}));
+function F(e) {
   return `appid` in e
     ? `app_${e.appid}`
     : `packageid` in e
@@ -2396,7 +2397,7 @@ function M(e) {
                 ? `salepage_${e.salepagegid}`
                 : (d(e, `Unknown store item id type`), ``);
 }
-function Ve(e, t) {
+function Re(e, t) {
   switch (e) {
     case 0:
       return `app_${t}`;
@@ -2416,12 +2417,12 @@ function Ve(e, t) {
     case -1:
       return ``;
     default:
-      return (d(e, `Unknown EStoreItemType ${e} ${b(e)} `), ``);
+      return (d(e, `Unknown EStoreItemType ${e} ${ee(e)} `), ``);
   }
 }
-var N = /^(app|package|bundle|mtx|tag|creator|hubcategory|salepage)_(\d*)$/;
-function He(e) {
-  let t = e.match(N);
+var I = /^(app|package|bundle|mtx|tag|creator|hubcategory|salepage)_(\d*)$/;
+function ze(e) {
+  let t = e.match(I);
   if (t)
     switch (t[1]) {
       case `app`:
@@ -2441,8 +2442,8 @@ function He(e) {
     }
   p(!1, `Failed to parse StoreItemID ${e}`);
 }
-function Ue(e) {
-  let t = e.match(N);
+function Be(e) {
+  let t = e.match(I);
   if (t)
     switch (t[1]) {
       case `app`:
@@ -2462,7 +2463,7 @@ function Ue(e) {
     }
   return { item_type: -1, id: t ? parseInt(t[2]) : 0 };
 }
-function We(e) {
+function Ve(e) {
   if (e) {
     if (`appid` in e) return { item_type: 0, id: e.appid };
     if (`packageid` in e) return { item_type: 1, id: e.packageid };
@@ -2475,7 +2476,7 @@ function We(e) {
   }
   return { item_type: -1, id: 0 };
 }
-function P(e) {
+function L(e) {
   let t = e.item_type ?? -1,
     n = e.id || 0;
   switch (t) {
@@ -2497,17 +2498,17 @@ function P(e) {
     case -1:
       return;
     default:
-      d(t, `Unknown EStoreItemType ${t} ${b(t)} `);
+      d(t, `Unknown EStoreItemType ${t} ${ee(t)} `);
       return;
   }
 }
-var Ge = u(ie(), 1);
-function Ke(e, t, n, r, i = !1) {
+var He = u(ie(), 1);
+function Ue(e, t, n, r, i = !1) {
   p(
     !t.bIncludeUnpublished || !!t.bUsePartnerAPI,
     `bIncludeUnpublished requires bUsePartnerAPI`,
   );
-  let a = new Ge.default(
+  let a = new He.default(
     async (n) => {
       let a = new Set(),
         o = new Map(),
@@ -2531,20 +2532,20 @@ function Ke(e, t, n, r, i = !1) {
         let { include_included_items: e, ...t } = c;
         c.included_item_data_request = t;
       }
-      let l = h.Init(y);
-      (Ie(t, l), Re(l, c));
+      let l = h.Init(v);
+      (Ne(t, l), Fe(l, c));
       let u = [];
       a.forEach((e) => {
-        let t = He(e);
+        let t = ze(e);
         t && (l.Body().add_ids(S.fromObject(t)), u.push(e));
       });
       let d;
       if (t.bUsePartnerAPI) {
-        let n = h.Init(k);
+        let n = h.Init(M);
         (n.Body().set_getitems_request(l.Body()),
           n.Body().set_include_unpublished(!!t.bIncludeUnpublished),
-          (d = await j.GetItems(e, n)));
-      } else d = await ee.GetItems(e, l);
+          (d = await P.GetItems(e, n)));
+      } else d = await g.GetItems(e, l);
       if (i && !d.BSuccess())
         throw `Error loading store items: ${d.GetErrorMessage()}`;
       let f = new Map();
@@ -2553,24 +2554,24 @@ function Ke(e, t, n, r, i = !1) {
         .store_items()
         .forEach((e, t) => {
           let n = e.item_type(),
-            r = n === void 0 ? u[t] : Ve(n, e.gid() ?? e.id());
+            r = n === void 0 ? u[t] : Re(n, e.gid() ?? e.id());
           r && f.set(r, e);
         }),
-        r && qe(f, s, o, c.included_item_data_request, r));
+        r && We(f, s, o, c.included_item_data_request, r));
       let p = new Map();
       return n.map((e) => {
         let [t] = w(e, `|`),
           n = f.get(t);
-        if (!n) return { ...Ue(t), success: 2 };
+        if (!n) return { ...Be(t), success: 2 };
         let r = p.get(t);
         return (r || ((r = n.toObject()), p.set(t, r)), r);
       });
     },
     { maxBatchSize: 500, cache: !1, ...n },
   );
-  return ((a.cacheScope = O(t)), a);
+  return ((a.cacheScope = j(t)), a);
 }
-function qe(e, t, n, r, i) {
+function We(e, t, n, r, i) {
   e.forEach((e, a) => {
     let o = n.get(a);
     if ((p(o, `Missing request data for ${a}`), !o)) return;
@@ -2601,17 +2602,17 @@ function qe(e, t, n, r, i) {
         i(e, r);
   });
 }
-function Je(e) {
+function Ge(e) {
   let t = $();
-  return C(G(t, e));
+  return C(q(t, e));
 }
-function Ye(e) {
-  return F(e, G);
+function Ke(e) {
+  return R(e, q);
 }
-function Xe(e) {
-  return F(e, L, `include_assets`);
+function qe(e) {
+  return R(e, B, `include_assets`);
 }
-function F(e, t, n) {
+function R(e, t, n) {
   let r = $(),
     i = re(),
     a = e && `packageid` in e && !!e.packageid,
@@ -2622,10 +2623,10 @@ function F(e, t, n) {
       t.included_appids?.length == 1 &&
       (o = { appid: t.included_appids[0] });
   }
-  let { data: s } = C({ ...Ze(r, e, n), enabled: a && !o });
+  let { data: s } = C({ ...Je(r, e, n), enabled: a && !o });
   return (s && s.length == 1 && (o = { appid: s[0] }), C(t(r, a && o ? o : e)));
 }
-function Ze(e, t, n) {
+function Je(e, t, n) {
   let r = t && `appid` in t && !!t.appid;
   return {
     queryKey: J(t, `include_included_items`, e.cacheScope),
@@ -2637,155 +2638,155 @@ function Ze(e, t, n) {
     enabled: !r,
   };
 }
-function Qe(e, t, n, r) {
+function Ye(e, t, n, r) {
   e.setQueryData(J(t, `include_included_items`, r), n.included_appids ?? []);
 }
-function $e(e) {
-  let t = $();
-  return C(I(t, e));
-}
-function et(e) {
-  let t = $();
-  return C(K(t, e));
-}
-function tt(e) {
-  let t = $();
-  return C(q(t, e));
-}
-function nt(e) {
-  let t = $();
-  return C(e && `bundleid` in e ? K(t, e) : Pt(t, e));
-}
-function rt(e, t = !1) {
-  let n = $();
-  return C(t ? bt(n, e) : L(n, e));
-}
-function it(e) {
-  let t = $();
-  return C(R(t, e));
-}
-function at(e) {
-  let t = $();
-  return C(gt(t, e));
-}
-function ot(e) {
-  let t = $();
-  return C(vt(t, e));
-}
-function st(e) {
-  let t = $();
-  return C(St(t, e));
-}
-function ct(e) {
-  let t = $();
-  return C(wt(t, e));
-}
-function lt(e) {
+function Xe(e) {
   let t = $();
   return C(z(t, e));
 }
-function ut(e) {
+function Ze(e) {
   let t = $();
-  return C(B(t, e));
+  return C(Mt(t, e));
 }
-function dt(e) {
+function Qe(e) {
+  let t = $();
+  return C(Pt(t, e));
+}
+function $e(e) {
+  let t = $();
+  return C(e && `bundleid` in e ? Mt(t, e) : Nt(t, e));
+}
+function et(e, t = !1) {
+  let n = $();
+  return C(t ? _t(n, e) : B(n, e));
+}
+function tt(e) {
   let t = $();
   return C(V(t, e));
 }
-function I(e, t) {
-  return U(e, t, `include_basic_info`, `basic_info`);
+function nt(e) {
+  let t = $();
+  return C(pt(t, e));
+}
+function rt(e) {
+  let t = $();
+  return C(ht(t, e));
+}
+function it(e) {
+  let t = $();
+  return C(yt(t, e));
+}
+function at(e) {
+  let t = $();
+  return C(xt(t, e));
+}
+function ot(e) {
+  let t = $();
+  return C(H(t, e));
+}
+function st(e) {
+  let t = $();
+  return C(U(t, e));
+}
+function ct(e) {
+  let t = $();
+  return C(Tt(t, e));
+}
+function z(e, t) {
+  return G(e, t, `include_basic_info`, `basic_info`);
+}
+function lt(e, t, n, r) {
+  K(e, t, n, `include_basic_info`, `basic_info`, r);
+}
+function ut(e, t, n, r) {
+  K(e, t, n, `include_full_description`, `full_description_bbcode`, r);
+}
+function B(e, t) {
+  return G(e, t, `include_assets`, `assets`);
+}
+function dt(e, t, n, r) {
+  K(e, t, n, `include_assets`, `assets`, r);
+}
+function V(e, t) {
+  return G(e, t, `include_screenshots`, `screenshots`);
 }
 function ft(e, t, n, r) {
-  W(e, t, n, `include_basic_info`, `basic_info`, r);
+  K(e, t, n, `include_screenshots`, `screenshots`, r);
 }
-function pt(e, t, n, r) {
-  W(e, t, n, `include_full_description`, `full_description_bbcode`, r);
-}
-function L(e, t) {
-  return U(e, t, `include_assets`, `assets`);
+function pt(e, t) {
+  return G(e, t, `include_links`, `links`);
 }
 function mt(e, t, n, r) {
-  W(e, t, n, `include_assets`, `assets`, r);
+  K(e, t, n, `include_links`, `links`, r);
 }
-function R(e, t) {
-  return U(e, t, `include_screenshots`, `screenshots`);
+function ht(e, t) {
+  return G(e, t, `include_trailers`, `trailers`);
 }
-function ht(e, t, n, r) {
-  W(e, t, n, `include_screenshots`, `screenshots`, r);
+function gt(e, t, n, r) {
+  K(e, t, n, `include_trailers`, `trailers`, r);
 }
-function gt(e, t) {
-  return U(e, t, `include_links`, `links`);
-}
-function _t(e, t, n, r) {
-  W(e, t, n, `include_links`, `links`, r);
-}
-function vt(e, t) {
-  return U(e, t, `include_trailers`, `trailers`);
-}
-function yt(e, t, n, r) {
-  W(e, t, n, `include_trailers`, `trailers`, r);
-}
-function bt(e, t) {
-  return U(
+function _t(e, t) {
+  return G(
     e,
     t,
     `include_assets_without_overrides`,
     `assets_without_overrides`,
   );
 }
-function xt(e, t, n, r) {
-  W(e, t, n, `include_assets_without_overrides`, `assets_without_overrides`, r);
+function vt(e, t, n, r) {
+  K(e, t, n, `include_assets_without_overrides`, `assets_without_overrides`, r);
 }
-function St(e, t) {
-  return U(e, t, `include_reviews`, `reviews`);
+function yt(e, t) {
+  return G(e, t, `include_reviews`, `reviews`);
+}
+function bt(e, t, n, r) {
+  K(e, t, n, `include_reviews`, `reviews`, r);
+}
+function xt(e, t) {
+  return G(e, t, `include_release`, `release`);
+}
+function St(e, t, n, r) {
+  K(e, t, n, `include_release`, `release`, r);
+}
+function H(e, t) {
+  return G(e, t, `top_tags`, `tags`);
 }
 function Ct(e, t, n, r) {
-  W(e, t, n, `include_reviews`, `reviews`, r);
+  K(e, t, n, `top_tags`, `tags`, r);
 }
-function wt(e, t) {
-  return U(e, t, `include_release`, `release`);
+function U(e, t) {
+  return G(e, t, `include_platforms`, `platforms`);
 }
-function Tt(e, t, n, r) {
-  W(e, t, n, `include_release`, `release`, r);
+function wt(e, t, n, r) {
+  K(e, t, n, `include_platforms`, `platforms`, r);
 }
-function z(e, t) {
-  return U(e, t, `top_tags`, `tags`);
+function Tt(e, t) {
+  return G(e, t, `apply_user_filters`, `user_filter_failure`);
 }
 function Et(e, t, n, r) {
-  W(e, t, n, `top_tags`, `tags`, r);
-}
-function B(e, t) {
-  return U(e, t, `include_platforms`, `platforms`);
+  K(e, t, n, `apply_user_filters`, `user_filter_failure`, r);
 }
 function Dt(e, t, n, r) {
-  W(e, t, n, `include_platforms`, `platforms`, r);
-}
-function V(e, t) {
-  return U(e, t, `apply_user_filters`, `user_filter_failure`);
-}
-function Ot(e, t, n, r) {
-  W(e, t, n, `apply_user_filters`, `user_filter_failure`, r);
-}
-function kt(e, t, n, r) {
   e.setQueryData(J(t, `include_all_purchase_options`, r), {
     purchase_options: n.purchase_options,
     package_groups: n.package_groups,
     purchase_notes: n.purchase_notes,
   });
 }
+function Ot(e, t, n, r) {
+  K(e, t, n, `include_supported_languages`, `supported_languages`, r);
+}
+function kt(e, t, n, r) {
+  K(e, t, n, `include_extra_details`, `extra_details`, r);
+}
 function At(e, t, n, r) {
-  W(e, t, n, `include_supported_languages`, `supported_languages`, r);
+  K(e, t, n, `include_ratings`, `game_rating`, r);
 }
 function jt(e, t, n, r) {
-  W(e, t, n, `include_extra_details`, `extra_details`, r);
+  K(e, t, n, `include_optin_registration_tags`, `optin_registration_tags`, r);
 }
-function Mt(e, t, n, r) {
-  W(e, t, n, `include_ratings`, `game_rating`, r);
-}
-function Nt(e, t, n, r) {
-  W(e, t, n, `include_optin_registration_tags`, `optin_registration_tags`, r);
-}
-function H(e) {
+function W(e) {
   return e
     ? `appid` in e && !e.appid
       ? (p(!1, `Invalid appid passed to useStoreItem`), !1)
@@ -2794,35 +2795,35 @@ function H(e) {
         : !0
     : !1;
 }
-function U(e, t, n, r) {
+function G(e, t, n, r) {
   return {
     queryKey: J(t, n, e.cacheScope),
     queryFn: async () => (await X(e, t, n))[r] || null,
     staleTime: 216e5,
-    enabled: H(t),
+    enabled: W(t),
   };
 }
-function W(e, t, n, r, i, a) {
+function K(e, t, n, r, i, a) {
   e.setQueryData(J(t, r, a), n[i] ?? null);
 }
-function G(e, t) {
+function q(e, t) {
   return {
     queryKey: J(t, `default_info`, e.cacheScope),
     queryFn: async () => Lt(await X(e, t, `default_info`)),
     staleTime: 216e5,
-    enabled: H(t),
+    enabled: W(t),
   };
 }
-function K(e, t) {
+function Mt(e, t) {
   return {
-    ...G(e, t),
+    ...q(e, t),
     select: (e) => e.best_purchase_option || null,
     staleTime: 6e5,
   };
 }
-function Pt(e, t) {
+function Nt(e, t) {
   return {
-    ...q(e, t),
+    ...Pt(e, t),
     select: (e) =>
       e?.purchase_options && e.purchase_options.length > 0
         ? e.purchase_options[0]
@@ -2830,7 +2831,7 @@ function Pt(e, t) {
     staleTime: 6e5,
   };
 }
-function q(e, t) {
+function Pt(e, t) {
   let n = `include_all_purchase_options`;
   return {
     queryKey: J(t, n, e.cacheScope),
@@ -2843,36 +2844,36 @@ function q(e, t) {
       };
     },
     staleTime: 6e5,
-    enabled: H(t),
+    enabled: W(t),
   };
 }
 var Ft = `StoreItem`;
 function J(e, t, n) {
-  let r = [Ft, e && M(e), t];
+  let r = [Ft, e && F(e), t];
   return (n && r.push(n), r);
 }
 function Y(e, t, n, r) {
-  let i = P(t);
+  let i = L(t);
   i &&
     (Rt(e, i, t, r),
-    n.include_basic_info && ft(e, i, t, r),
-    n.include_assets && mt(e, i, t, r),
-    n.include_screenshots && ht(e, i, t, r),
-    n.include_links && _t(e, i, t, r),
-    n.include_trailers && yt(e, i, t, r),
-    n.include_assets_without_overrides && xt(e, i, t, r),
-    n.include_reviews && Ct(e, i, t, r),
-    n.include_release && Tt(e, i, t, r),
-    n.include_tag_count && n.include_tag_count > 0 && Et(e, i, t, r),
-    n.include_platforms && Dt(e, i, t, r),
-    n.apply_user_filters && Ot(e, i, t, r),
-    n.include_all_purchase_options && kt(e, i, t, r),
-    n.include_full_description && pt(e, i, t, r),
-    n.include_supported_languages && At(e, i, t, r),
-    n.include_extra_details && jt(e, i, t, r),
-    n.include_ratings && Mt(e, i, t, r),
-    n.include_optin_registration_tags && Nt(e, i, t, r),
-    n.include_included_items && Qe(e, i, t, r),
+    n.include_basic_info && lt(e, i, t, r),
+    n.include_assets && dt(e, i, t, r),
+    n.include_screenshots && ft(e, i, t, r),
+    n.include_links && mt(e, i, t, r),
+    n.include_trailers && gt(e, i, t, r),
+    n.include_assets_without_overrides && vt(e, i, t, r),
+    n.include_reviews && bt(e, i, t, r),
+    n.include_release && St(e, i, t, r),
+    n.include_tag_count && n.include_tag_count > 0 && Ct(e, i, t, r),
+    n.include_platforms && wt(e, i, t, r),
+    n.apply_user_filters && Et(e, i, t, r),
+    n.include_all_purchase_options && Dt(e, i, t, r),
+    n.include_full_description && ut(e, i, t, r),
+    n.include_supported_languages && Ot(e, i, t, r),
+    n.include_extra_details && kt(e, i, t, r),
+    n.include_ratings && At(e, i, t, r),
+    n.include_optin_registration_tags && jt(e, i, t, r),
+    n.include_included_items && Ye(e, i, t, r),
     n.include_included_items &&
       n.included_item_data_request &&
       (t.included_items?.included_apps?.forEach((t) =>
@@ -2919,7 +2920,7 @@ function Rt(e, t, n, r) {
   e.setQueryData(J(t, `default_info`, r), Lt(n));
 }
 async function X(e, t, n) {
-  return await e.load(`${M(t)}|${n}`);
+  return await e.load(`${F(t)}|${n}`);
 }
 var Z = u(e(), 1),
   zt = m(),
@@ -2954,7 +2955,7 @@ function Ht(e) {
       }),
       [l, u, d, f],
     ),
-    m = O(p),
+    m = j(p),
     h = Z.useCallback(
       (e, t) => {
         (Y(c, e.toObject(), t, m), i && i(e, t));
@@ -2964,7 +2965,7 @@ function Ht(e) {
     g = r || s,
     _ = Z.useMemo(() => {
       let e = n ? Ut(n) : void 0;
-      return Ke(g, p, { cache: !1, batchScheduleFn: e }, h, a);
+      return Ue(g, p, { cache: !1, batchScheduleFn: e }, h, a);
     }, [g, h, p, n, a]),
     v = Z.useMemo(
       () => ({ dataLoader: _, storeBrowseContext: p, cacheStoreItemData: h }),
@@ -2984,38 +2985,41 @@ function Ut(e) {
   };
 }
 export {
-  M as A,
-  it as C,
-  dt as D,
-  ot as E,
-  k as M,
-  j as N,
-  We as O,
-  w as P,
-  st as S,
-  lt as T,
-  Je as _,
-  L as a,
-  Xe as b,
-  R as c,
-  V as d,
-  tt as f,
-  nt as g,
-  et as h,
+  F as A,
+  tt as C,
+  ct as D,
+  rt as E,
+  k as F,
+  A as I,
+  w as L,
+  M,
+  P as N,
+  Ve as O,
+  D as P,
+  it as S,
+  ot as T,
+  Ge as _,
+  B as a,
+  qe as b,
+  V as c,
+  Tt as d,
+  Qe as f,
+  $e as g,
+  Ze as h,
   $ as i,
-  A as j,
-  P as k,
-  B as l,
-  $e as m,
+  N as j,
+  L as k,
+  U as l,
+  Xe as m,
   Vt as n,
-  I as o,
-  rt as p,
+  z as o,
+  et as p,
   Bt as r,
-  G as s,
+  q as s,
   Ht as t,
-  z as u,
-  at as v,
-  ut as w,
-  ct as x,
-  Ye as y,
+  H as u,
+  nt as v,
+  st as w,
+  at as x,
+  Ke as y,
 };

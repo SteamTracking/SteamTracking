@@ -4100,6 +4100,8 @@ input.new_tool_ds {
     max-width: 700px;
 }
 .bundleFilter_inputArea input {
+	width: 100%;
+	box-sizing: border-box;
 	height: 22px;
 	background: rgba(0,0,0,0.3);
 	border: 1px solid #000;

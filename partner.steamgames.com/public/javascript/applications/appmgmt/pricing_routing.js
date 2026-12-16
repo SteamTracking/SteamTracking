@@ -8,22 +8,23 @@ import {
   rt as r,
   vt as i,
 } from "./chunk~de7f2df91c.js";
-import { I as a, Pt as o, ct as s, r as c } from "./chunk~25a6634263.js";
+import { Et as a, O as o, et as s } from "./chunk~25a6634263.js";
 import {
-  Gt as l,
-  Kt as u,
-  Pt as d,
-  Tn as f,
-  _n as p,
-  da as m,
-  h,
-  l as g,
-  on as _,
-  p as v,
+  Gt as c,
+  Kt as l,
+  Pt as u,
+  Tn as d,
+  _n as f,
+  h as p,
+  l as m,
+  on as h,
+  p as g,
 } from "./chunk~1fa4b8f2ff.js";
-import { a as y, r as b } from "./chunk~44f252525d.js";
-import { r as ee } from "./chunk~fa5480ab25.js";
-import { i as te, r as ne, t as re } from "./chunk~9fc22a4638.js";
+import { C as _ } from "./chunk~31ad425656.js";
+import { r as v } from "./chunk~fa5480ab25.js";
+import { i as y, r as ee, t as te } from "./chunk~9fc22a4638.js";
+import { t as ne } from "./chunk~bd90a5fce7.js";
+import { a as re, r as b } from "./chunk~44f252525d.js";
 import {
   D as x,
   E as S,
@@ -92,17 +93,17 @@ var U = t(e()),
   Ve = `WRUj-LrOB9Q-`,
   He = `M9BYw5UX3Q0-`,
   Ue = `tUdsbh1Y4uw-`,
-  We = t(o()),
+  We = t(a()),
   G = i();
 function Ge(e) {
   let {
       bCompactMode: t,
       setCompactMode: r,
       rgGridData: i,
-      strPackageFilter: o,
+      strPackageFilter: a,
       setPackageFilter: s,
       bFilterToBelowMinPrice: c,
-      setFilterToBelowMinPrice: l,
+      setFilterToBelowMinPrice: d,
     } = e,
     f = (0, U.useMemo)(() => i.filter((e) => D(e.packageID)).length, [i]),
     p = U.useCallback(
@@ -111,35 +112,35 @@ function Ge(e) {
       },
       [s],
     ),
-    h = U.useMemo(
+    m = U.useMemo(
       () => [
         {
-          label: m(`#PricingDashboard_ShowOnlyReleasedPackages`),
+          label: _(`#PricingDashboard_ShowOnlyReleasedPackages`),
           data: `released`,
         },
-        { label: m(`#PricingDashboard_ShowAllPackages`), data: `all` },
+        { label: _(`#PricingDashboard_ShowAllPackages`), data: `all` },
         {
-          label: m(`#PricingDashboard_ShowOnlyUnreleasedPackages`),
+          label: _(`#PricingDashboard_ShowOnlyUnreleasedPackages`),
           data: `unreleased`,
         },
         {
-          label: m(`#PricingDashboard_ShowOnlyChangedPackages`),
+          label: _(`#PricingDashboard_ShowOnlyChangedPackages`),
           data: `changed`,
         },
         {
-          label: m(`#PricingDashboard_ShowSubmittedChanges`),
+          label: _(`#PricingDashboard_ShowSubmittedChanges`),
           data: `proposed`,
         },
       ],
       [],
     ),
-    [g, v, y] = a();
+    [g, v, y] = o();
   return (0, G.jsxs)(`div`, {
     className: Re,
     children: [
-      (0, G.jsx)(d, {
-        rgOptions: h,
-        selectedOption: o,
+      (0, G.jsx)(u, {
+        rgOptions: m,
+        selectedOption: a,
         strDropDownClassName: void 0,
         onChange: p,
         contextMenuPositionOptions: { bMatchWidth: !1 },
@@ -147,27 +148,27 @@ function Ge(e) {
       !!(f || c) &&
         (0, G.jsx)(`div`, {
           className: n(`YqydI8xRHW0-`, `qcPQ4JjPk1w-`),
-          children: (0, G.jsx)(u, {
+          children: (0, G.jsx)(l, {
             checked: c,
-            onChange: l,
-            label: m(`#PricingDashboard_FilterToLowPrice`, f),
+            onChange: d,
+            label: _(`#PricingDashboard_FilterToLowPrice`, f),
           }),
         }),
       (0, G.jsx)(`div`, {
         className: n(W, void 0),
-        children: (0, G.jsx)(u, {
+        children: (0, G.jsx)(l, {
           checked: t,
           onChange: r,
-          label: m(`#PricingDashboard_ShowCompactModeCheckBoxLabel`),
+          label: _(`#PricingDashboard_ShowCompactModeCheckBoxLabel`),
         }),
       }),
       (0, G.jsx)(`div`, { className: n(W), children: (0, G.jsx)(Pe, {}) }),
       (0, G.jsxs)(`div`, {
         className: n(W),
         children: [
-          (0, G.jsx)(_, {
+          (0, G.jsx)(h, {
             onClick: v,
-            children: m(`#PricingDashboard_ApplyGuidelinesDialog_Button`),
+            children: _(`#PricingDashboard_ApplyGuidelinesDialog_Button`),
           }),
           (0, G.jsx)(j, {
             active: g,
@@ -208,8 +209,8 @@ function qe(e, t, n) {
       let o = a.grouped_app_name;
       o ||=
         a.appids.length > 1
-          ? m(`#PackageGrid_MultipleBaseGamesFoundForPackage`)
-          : m(`#PackageGrid_NoBaseGameFoundForPackage`);
+          ? _(`#PackageGrid_MultipleBaseGamesFoundForPackage`)
+          : _(`#PackageGrid_NoBaseGameFoundForPackage`);
       let s = {
         appids: a.appids.sort(),
         appName: o,
@@ -232,7 +233,7 @@ function Je(e) {
   return (0, G.jsxs)(`div`, {
     className: ze,
     children: [
-      (0, G.jsx)(p, {
+      (0, G.jsx)(f, {
         toolTipContent: r,
         direction: `top`,
         className: void 0,
@@ -259,12 +260,12 @@ function Xe() {
   return U.useMemo(
     () =>
       me().accessor(`proposalState`, {
-        header: m(`#PricingDashboard_Column_PriceProposalState`),
+        header: _(`#PricingDashboard_Column_PriceProposalState`),
         enableSorting: !1,
         cell: Ye,
         size: 200,
         meta: {
-          strHeaderTooltip: m(
+          strHeaderTooltip: _(
             `#PricingDashboard_Column_PriceProposalState_ttip`,
           ),
         },
@@ -305,43 +306,43 @@ var $e = U.memo(function (e) {
     [r, i] = U.useState(!1),
     a = U.useRef(null),
     [o, s] = M(`filter`, `released`),
-    [l, u] = M(`filter_below_min_price`, !1),
-    d = new URLSearchParams(window.location.search),
-    f = d.has(`pn`) ? decodeURIComponent(d.get(`pn`)) : ``,
-    p = Ze(r),
-    m = qe(t, o, {
-      bFilterToOnlyBelowMinimumPrice: l,
-      strSearchStringFromURL: f,
+    [c, l] = M(`filter_below_min_price`, !1),
+    u = new URLSearchParams(window.location.search),
+    d = u.has(`pn`) ? decodeURIComponent(u.get(`pn`)) : ``,
+    f = Ze(r),
+    p = qe(t, o, {
+      bFilterToOnlyBelowMinimumPrice: c,
+      strSearchStringFromURL: d,
     }),
-    h = ie(),
-    g = () => h(a.current),
-    _ = T(),
-    v = je();
+    m = ie(),
+    h = () => m(a.current),
+    g = T(),
+    _ = je();
   return (0, G.jsxs)(G.Fragment, {
     children: [
       (0, G.jsx)(Ge, {
         bCompactMode: r,
         setCompactMode: i,
-        rgGridData: m,
+        rgGridData: p,
         strPackageFilter: o,
         setPackageFilter: s,
-        bFilterToBelowMinPrice: l,
-        setFilterToBelowMinPrice: u,
+        bFilterToBelowMinPrice: c,
+        setFilterToBelowMinPrice: l,
       }),
       (0, G.jsx)(`div`, {
         className: Ie,
         children: (0, G.jsx)(`div`, {
           className: n(Le, r && `CompactMode`),
-          children: (0, G.jsxs)(c, {
+          children: (0, G.jsxs)(ne, {
             children: [
               (0, G.jsx)(ge, {
-                fnBLocalChangesExist: _,
-                fnWarnUser: v,
+                fnBLocalChangesExist: g,
+                fnWarnUser: _,
                 children: (0, G.jsx)(he, {
                   ref: a,
                   className: (0, We.default)(He, `noGlobalButtonStyle`),
-                  columns: p,
-                  data: m,
+                  columns: f,
+                  data: p,
                   getRowKey: (e, t) => t.packageID,
                   stickyHeader: !0,
                   nItemHeight: 43,
@@ -349,7 +350,7 @@ var $e = U.memo(function (e) {
                   overscan: 12,
                   initialExpanded: !0,
                   initialSorting: [{ id: `appName`, desc: !1 }],
-                  initialColumnFilters: [{ id: `packageName`, value: f }],
+                  initialColumnFilters: [{ id: `packageName`, value: d }],
                   initialGrouping: [`appName`],
                   initialColumnVisibility: { packageType: !1, appids: !1 },
                   initialColumnPinning: {
@@ -361,8 +362,8 @@ var $e = U.memo(function (e) {
                       `USD`,
                     ],
                   },
-                  onGroupingChange: g,
-                  onVisibleRowsChange: g,
+                  onGroupingChange: h,
+                  onVisibleRowsChange: h,
                   renderGroup: xe,
                 }),
               }),
@@ -385,7 +386,7 @@ function et(e) {
       children: (0, G.jsx)(`div`, {
         className: R,
         onClick: r,
-        children: m(`#PricingDashboard_RevertAllCurrency`, n),
+        children: _(`#PricingDashboard_RevertAllCurrency`, n),
       }),
     }),
   });
@@ -405,27 +406,27 @@ function rt(e) {
     a = E(),
     o = le(),
     s = `prices_all_${n}_${i}.csv`,
-    c = `prices_${n}_${i}.csv`,
+    l = `prices_${n}_${i}.csv`,
     u = o.length == 0;
-  return (0, G.jsxs)(g, {
+  return (0, G.jsxs)(m, {
     bAllowFullSize: !1,
     closeModal: t,
     bAlertDialog: !0,
-    strTitle: m(`#PricingDashboard_ImportExportHeader`),
+    strTitle: _(`#PricingDashboard_ImportExportHeader`),
     children: [
-      m(`#PricingDashboard_ImportExport_GeneralInstructions`),
+      _(`#PricingDashboard_ImportExport_GeneralInstructions`),
       (0, G.jsx)(`br`, {}),
       (0, G.jsx)(`a`, {
         href: r.PARTNER_BASE_URL + `doc/store/pricing/csv`,
         target: `_blank`,
-        children: m(`#PricingDashboard_ImportExport_DocLink`),
+        children: _(`#PricingDashboard_ImportExport_DocLink`),
       }),
       (0, G.jsx)(`br`, {}),
       (0, G.jsx)(`br`, {}),
-      (0, G.jsx)(`h3`, { children: m(`#PricingDashboard_SubtitleExport`) }),
+      (0, G.jsx)(`h3`, { children: _(`#PricingDashboard_SubtitleExport`) }),
       (0, G.jsx)(`div`, {
         className: K,
-        children: m(`#PricingDashboard_ImportExport_DownloadInstructions`),
+        children: _(`#PricingDashboard_ImportExport_DownloadInstructions`),
       }),
       (0, G.jsxs)(`div`, {
         className: q,
@@ -436,18 +437,18 @@ function rt(e) {
               children: [
                 (0, G.jsx)(`span`, {
                   className: `xS20dcdZdD4-`,
-                  children: m(
+                  children: _(
                     `#PricingDashboard_ImportExport_DownloadVisible_Desc`,
                   ),
                 }),
-                (0, G.jsxs)(l, {
+                (0, G.jsxs)(c, {
                   className: `PlbQyglM-gI-`,
                   disabled: u,
-                  onClick: () => Q(o, c),
+                  onClick: () => Q(o, l),
                   children: [
-                    m(`#PricingDashboard_ImportExport_DownloadVisible_Button`),
+                    _(`#PricingDashboard_ImportExport_DownloadVisible_Button`),
                     (0, G.jsx)(`span`, {
-                      children: m(`#PricingDashboard_PackageCount`, o.length),
+                      children: _(`#PricingDashboard_PackageCount`, o.length),
                     }),
                   ],
                 }),
@@ -458,16 +459,16 @@ function rt(e) {
             children: [
               (0, G.jsx)(`span`, {
                 className: Z,
-                children: m(`#PricingDashboard_ImportExport_DownloadAll_Desc`),
+                children: _(`#PricingDashboard_ImportExport_DownloadAll_Desc`),
               }),
-              (0, G.jsxs)(l, {
+              (0, G.jsxs)(c, {
                 className: J,
                 disabled: u,
                 onClick: () => Q(a, s),
                 children: [
-                  m(`#PricingDashboard_ImportExport_DownloadAll_Button`),
+                  _(`#PricingDashboard_ImportExport_DownloadAll_Button`),
                   (0, G.jsx)(`span`, {
-                    children: m(`#PricingDashboard_PackageCount`, a.length),
+                    children: _(`#PricingDashboard_PackageCount`, a.length),
                   }),
                 ],
               }),
@@ -477,10 +478,10 @@ function rt(e) {
       }),
       (0, G.jsx)(`br`, {}),
       (0, G.jsx)(`br`, {}),
-      (0, G.jsx)(`h3`, { children: m(`#PricingDashboard_SubtitleImport`) }),
+      (0, G.jsx)(`h3`, { children: _(`#PricingDashboard_SubtitleImport`) }),
       (0, G.jsx)(`div`, {
         className: K,
-        children: m(`#PricingDashboard_ImportExport_UploadInstructions`),
+        children: _(`#PricingDashboard_ImportExport_UploadInstructions`),
       }),
       (0, G.jsx)(`div`, {
         className: q,
@@ -489,16 +490,16 @@ function rt(e) {
           children: [
             (0, G.jsx)(`span`, {
               className: Z,
-              children: m(`#PricingDashboard_ImportExport_Upload_Desc`),
+              children: _(`#PricingDashboard_ImportExport_Upload_Desc`),
             }),
-            (0, G.jsx)(l, {
+            (0, G.jsx)(c, {
               className: J,
               disabled: u,
               children: (0, G.jsxs)(`label`, {
                 className: Y,
                 htmlFor: `import-price-input`,
                 children: [
-                  m(`#PricingDashboard_ImportExport_Upload_Button`),
+                  _(`#PricingDashboard_ImportExport_Upload_Button`),
                   (0, G.jsx)(`input`, {
                     id: `import-price-input`,
                     type: `file`,
@@ -517,7 +518,7 @@ function rt(e) {
 function Q(e, t) {
   let n = [],
     r = w(),
-    i = [m(`#PackageGrid_Column_PackageName`), `ID`];
+    i = [_(`#PackageGrid_Column_PackageName`), `ID`];
   for (let e of r) i.push(e);
   n.push(i);
   for (let t of e) {
@@ -536,7 +537,7 @@ async function it(e, t) {
     let n = s(e),
       r = e.target.files[0],
       i = await H.ParseCSVFile(r);
-    (v((0, G.jsx)(st, { strFilename: r.name, parseResult: i }), n), t());
+    (g((0, G.jsx)(st, { strFilename: r.name, parseResult: i }), n), t());
   }
 }
 function at(e, t) {
@@ -578,32 +579,32 @@ function st(e) {
   )
     return (0, G.jsx)(N, { position: `center` });
   let d = s.length > 0,
-    f = m(d ? `#PackageGrid_SaveChangesDialogButton` : `#Button_Close`);
-  return (0, G.jsxs)(g, {
-    strTitle: m(`#PricingDashboard_ImportExport_UploadProgressTitle`),
-    strDescription: m(
+    f = _(d ? `#PackageGrid_SaveChangesDialogButton` : `#Button_Close`);
+  return (0, G.jsxs)(m, {
+    strTitle: _(`#PricingDashboard_ImportExport_UploadProgressTitle`),
+    strDescription: _(
       `#PricingDashboard_ImportExport_UploadProgressDetails`,
       l,
     ),
     bAlertDialog: !d,
     strOKButtonText: f,
     onOK: () => {
-      d && h((0, G.jsx)(Me, {}), window);
+      d && p((0, G.jsx)(Me, {}), window);
     },
-    strCancelButtonText: m(`#Button_OK`),
+    strCancelButtonText: _(`#Button_OK`),
     closeModal: t,
     children: [
       (0, G.jsx)(`div`, {
         className: nt,
-        children: m(`#PricingDashboard_ImportExport_UploadResults`, s.length),
+        children: _(`#PricingDashboard_ImportExport_UploadResults`, s.length),
       }),
-      d && m(`#PricingDashboard_ImportExport_UploadNextStepInstructions`),
+      d && _(`#PricingDashboard_ImportExport_UploadNextStepInstructions`),
       !!r.errors?.length &&
         (0, G.jsxs)(G.Fragment, {
           children: [
             (0, G.jsx)(`div`, {
               className: `pT-mBtArqF0-`,
-              children: m(
+              children: _(
                 `#PricingDashboard_ImportExport_UploadErrorsHeader`,
                 r.errors?.length,
               ),
@@ -644,22 +645,22 @@ function ct(e) {
         (0, G.jsxs)(`div`, {
           className: Ee,
           children: [
-            m(`#PricingDashboard_Title`),
+            _(`#PricingDashboard_Title`),
             (0, G.jsx)(`div`, { className: Ne }),
             (0, G.jsxs)(`div`, {
               className: Oe,
               children: [
-                (0, G.jsx)(l, {
-                  onClick: (e) => h((0, G.jsx)(rt, {}), s(e)),
-                  children: m(`#PricingDashboard_ImportExportButton`),
+                (0, G.jsx)(c, {
+                  onClick: (e) => p((0, G.jsx)(rt, {}), s(e)),
+                  children: _(`#PricingDashboard_ImportExportButton`),
                 }),
-                (0, G.jsx)(l, {
-                  onClick: (e) => f(e, n),
-                  children: m(`#PricingDashboard_DocumentationButton`),
+                (0, G.jsx)(c, {
+                  onClick: (e) => d(e, n),
+                  children: _(`#PricingDashboard_DocumentationButton`),
                 }),
-                (0, G.jsx)(l, {
-                  onClick: (e) => f(e, i),
-                  children: m(`#PricingDashboard_ContactUsButton`),
+                (0, G.jsx)(c, {
+                  onClick: (e) => d(e, i),
+                  children: _(`#PricingDashboard_ContactUsButton`),
                 }),
               ],
             }),
@@ -668,7 +669,7 @@ function ct(e) {
         t.length == 0 &&
           (0, G.jsx)(`div`, {
             className: `ChHauw6JZ6E-`,
-            children: m(`#PricingDashboard_Error_NoPackages`),
+            children: _(`#PricingDashboard_Error_NoPackages`),
           }),
         t.length > 0 &&
           (0, G.jsxs)(G.Fragment, {
@@ -684,14 +685,14 @@ function ct(e) {
 var $ = { PricingDashboard: () => `/dashboard/:publisherid(\\d*)` };
 function lt(e) {
   return (0, G.jsx)(pe, {
-    children: (0, G.jsx)(ee, {
-      children: (0, G.jsx)(re, {
-        basename: ne() + `pricing/`,
-        children: (0, G.jsxs)(y, {
+    children: (0, G.jsx)(v, {
+      children: (0, G.jsx)(te, {
+        basename: ee() + `pricing/`,
+        children: (0, G.jsxs)(re, {
           children: [
             (0, G.jsx)(b, {
               exact: !0,
-              path: te.DiagData(),
+              path: y.DiagData(),
               render: (e) =>
                 (0, G.jsx)(B, { ...e, strConfigID: `application_config` }),
             }),

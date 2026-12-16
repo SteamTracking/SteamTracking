@@ -2,7 +2,7 @@
  ****/
 
 import { Ot as e, kt as t } from "./chunk~01cfc309bf.js";
-import { lS as n, qb as r, rx as i } from "./main.js";
+import { OS as n, Sx as r, fx as i } from "./main.js";
 var a = class {
   m_ItemDefinition = {};
   m_ItemKV = {};
@@ -63,9 +63,9 @@ var a = class {
     return this.m_ItemDefinition;
   }
 };
-(r([t], a.prototype, `m_ItemDefinition`, void 0),
-  r([t], a.prototype, `m_ItemKV`, void 0));
+(i([t], a.prototype, `m_ItemDefinition`, void 0),
+  i([t], a.prototype, `m_ItemKV`, void 0));
 function o(e, t) {
-  return `${i.MEDIA_CDN_COMMUNITY_URL}images/items/${e}/${t}`;
+  return `${r.MEDIA_CDN_COMMUNITY_URL}images/items/${e}/${t}`;
 }
 export { o as t };

@@ -26,51 +26,55 @@ import {
   vt as b,
   yt as x,
 } from "./chunk~de7f2df91c.js";
-import { I as S, r as C, t as w } from "./chunk~25a6634263.js";
+import { O as S, t as C } from "./chunk~25a6634263.js";
 import { a as te } from "./chunk~68b7e78d68.js";
 import {
-  Aa as ne,
-  Bt as T,
-  Da as re,
-  Ft as ie,
-  Gt as E,
-  Kt as D,
-  Ma as ae,
-  Ta as oe,
-  _a as se,
-  da as O,
-  ia as k,
-  l as A,
-  mn as ce,
-  nn as j,
-  on as le,
-  sn as ue,
-  wa as de,
+  Bt as w,
+  Ft as ne,
+  Gt as T,
+  Kt as E,
+  l as D,
+  mn as O,
+  nn as k,
+  on as re,
+  sn as ie,
 } from "./chunk~1fa4b8f2ff.js";
-import { _ as fe } from "./chunk~0a99e05c44.js";
-import { Nt as pe, ar as me, or as he } from "./chunk~6b8ddcaac8.js";
-import { a as ge, r as M, u as _e, w as ve } from "./chunk~44f252525d.js";
-import { i as N } from "./chunk~8fb30ea08b.js";
-import { t as P } from "./chunk~ede3e357a2.js";
-import { t as ye } from "./chunk~9aa05d2c7d.js";
-import { t as be } from "./chunk~4406a7b793.js";
-import { r as xe } from "./chunk~b390ee0f78.js";
-import { i as Se, r as Ce, t as we } from "./chunk~9fc22a4638.js";
-import { n as Te, o as Ee, s as De } from "./chunk~fc8a9e4879.js";
-import { t as Oe } from "./chunk~e29b7ee76a.js";
-import { t as F } from "./chunk~726542bc75.js";
-import { r as I } from "./chunk~8681f5c764.js";
-import { l as ke } from "./chunk~2201b8cb3d.js";
-import { t as Ae } from "./chunk~f4e4ed5c17.js";
-import { t as L } from "./chunk~c55709d290.js";
-import { r as je } from "./chunk~af36c62e9f.js";
-import { t as R } from "./chunk~eefd71512b.js";
+import { _ as ae } from "./chunk~0a99e05c44.js";
+import { Q as oe, Sn as se, xn as ce } from "./chunk~6b8ddcaac8.js";
+import { t as le } from "./chunk~c0bc1e08f9.js";
+import { i as A } from "./chunk~8fb30ea08b.js";
+import { t as j } from "./chunk~ede3e357a2.js";
+import { t as ue } from "./chunk~9aa05d2c7d.js";
+import { t as de } from "./chunk~4406a7b793.js";
+import {
+  C as M,
+  H as fe,
+  I as pe,
+  L as me,
+  W as he,
+  g as N,
+  k as ge,
+  z as _e,
+} from "./chunk~31ad425656.js";
+import { r as ve } from "./chunk~b390ee0f78.js";
+import { i as ye, r as be, t as xe } from "./chunk~9fc22a4638.js";
+import { t as P } from "./chunk~bd90a5fce7.js";
+import { a as Se, r as F, u as Ce } from "./chunk~44f252525d.js";
+import { n as we, o as Te, s as Ee } from "./chunk~fc8a9e4879.js";
+import { t as De } from "./chunk~e29b7ee76a.js";
+import { t as I } from "./chunk~726542bc75.js";
+import { r as L } from "./chunk~8681f5c764.js";
+import { l as Oe } from "./chunk~2201b8cb3d.js";
+import { t as ke } from "./chunk~f4e4ed5c17.js";
+import { t as R } from "./chunk~c55709d290.js";
+import { r as Ae } from "./chunk~af36c62e9f.js";
+import { t as z } from "./chunk~eefd71512b.js";
 import "./chunk~a6b9ae1345.js";
-import { r as Me, t as Ne } from "./chunk~70c16cc80c.js";
-import { r as Pe } from "./chunk~2f8c67b4de.js";
-import { a as Fe, r as Ie } from "./chunk~0111fcd096.js";
+import { r as je, t as Me } from "./chunk~70c16cc80c.js";
+import { r as Ne } from "./chunk~2f8c67b4de.js";
+import { a as Pe, r as Fe } from "./chunk~0111fcd096.js";
 import "./chunk~739842ca30.js";
-import { t as z } from "./chunk~93fc7377c2.js";
+import { t as Ie } from "./chunk~93fc7377c2.js";
 import { t as Le } from "./chunk~3ee5188744.js";
 import { i as Re, r as ze, t as Be } from "./chunk~d382bdf2cf.js";
 import { t as Ve } from "./chunk~59af5622dd.js";
@@ -1298,7 +1302,7 @@ var K = m(o(), 1),
   }
   e.GetBatchPartnerEmailAndName = s;
 })((q ||= {}));
-var J = m(Ae());
+var J = m(ke());
 function Wt(e, t = !1) {
   let [n, r = `00:00:00`] = e.trim().split(/\s+/),
     [i, a, o] = n.split(`-`).map(Number),
@@ -1310,8 +1314,8 @@ function Wt(e, t = !1) {
 }
 function Gt() {
   let [e] = G.useState(() => a(`events_list`, `application_config`)),
-    [t] = je(`filter`),
-    n = Ie(),
+    [t] = Ae(`filter`),
+    n = Fe(),
     [r, i] = G.useMemo(() => {
       let t = [],
         r = [];
@@ -1340,14 +1344,14 @@ async function qt(e) {
   return (await J.default.get(t, { params: n }))?.data?.data;
 }
 function Jt(e) {
-  let t = P({ queryKey: Kt(e), queryFn: async () => qt(e), enabled: !!e });
+  let t = j({ queryKey: Kt(e), queryFn: async () => qt(e), enabled: !!e });
   return t.isLoading ? null : t.data;
 }
 function Yt(e, t) {
   return e.getQueryData([`usePartnerRevAndBestAppSlow`, t]);
 }
 function Xt(e, t, n) {
-  return P({
+  return j({
     queryKey: [`useMeetSteamGetAllRegistration`, t, n],
     queryFn: async () => {
       let n = x.Init(jt);
@@ -1364,7 +1368,7 @@ function Xt(e, t, n) {
   });
 }
 function Zt(e) {
-  let t = P({
+  let t = j({
     queryKey: [`useMeetSteamSaleOperators`],
     queryFn: async () => {
       let t = x.Init(Rt),
@@ -1384,14 +1388,14 @@ function Zt(e) {
 function Qt(e) {
   let [t, n] = (0, G.useState)(!1),
     [r, i] = (0, G.useState)(0),
-    a = N();
+    a = A();
   return (
     (0, G.useEffect)(() => {
       (async () => {
         let t = 0;
         for (let n of e) {
           let e = n.results.partner_id;
-          (new w(n.steamid).GetAccountID(),
+          (new C(n.steamid).GetAccountID(),
             await Promise.all([
               bt(e),
               a.prefetchQuery({ queryKey: Kt(e), queryFn: async () => qt(e) }),
@@ -1406,7 +1410,7 @@ function Qt(e) {
     { bComplete: t, nCount: r }
   );
 }
-var $t = m(Fe()),
+var $t = m(Pe()),
   en = `ANKJ3z6hmzE-`,
   tn = `Wqwr2wBU5l4-`,
   nn = `qjW9VuTG-ok-`,
@@ -1487,7 +1491,7 @@ var bn = () => {
       return ((e.s_Singleton ||= new e()), e.s_Singleton);
     }
     constructor() {
-      this.m_steamInterface = Ne(new Me(y.WEBAPI_BASE_URL));
+      this.m_steamInterface = Me(new je(y.WEBAPI_BASE_URL));
     }
   };
 function An() {
@@ -1511,7 +1515,7 @@ async function jn(e) {
   return i.lists ?? [];
 }
 function Mn(e) {
-  return P({
+  return j({
     queryKey: [],
     queryFn: async () => await jn(e),
     enabled: e && e.length > 0,
@@ -1527,7 +1531,7 @@ async function Nn(e) {
   return r.partners ?? [];
 }
 function Pn(e) {
-  return P({
+  return j({
     queryKey: [`MeetSteamPartnersForAccount`, e],
     queryFn: () => Nn(e),
     enabled: e > 0,
@@ -1537,7 +1541,7 @@ function Fn(e) {
   let t = e.trim();
   if (!/^\d+$/.test(t)) return 0;
   if (Number(t) > 4294967295) {
-    let e = new w(t);
+    let e = new C(t);
     return e.BIsValid() && e.BIsIndividualAccount() ? e.GetAccountID() : 0;
   }
   return Number(t);
@@ -1556,11 +1560,11 @@ function In(e) {
     ee = An(),
     v = Pn(g),
     b = v.data,
-    x = P({
+    x = j({
       queryKey: [`MeetSteamInviteDirectDialog`, n, g],
       queryFn: async () => {
         let e = {
-            steamid: w.InitFromAccountID(g, y.EUNIVERSE).ConvertTo64BitString(),
+            steamid: C.InitFromAccountID(g, y.EUNIVERSE).ConvertTo64BitString(),
             gid: n,
             type: 6,
           },
@@ -1580,7 +1584,7 @@ function In(e) {
           m(x.data.allow_registration_if_full ?? !1));
       }
     }, [x.isLoading, x.isSuccess, x.data, b]),
-    (0, Y.jsxs)(A, {
+    (0, Y.jsxs)(D, {
       strTitle: `Invite User`,
       bOKDisabled: !g || r || x.isLoading,
       onOK: async () => {
@@ -1612,7 +1616,7 @@ function In(e) {
               (0, Y.jsx)(`div`, {
                 children: `Saving sends an invitation email to this account only, and only if it has not been sent one for this event already. It does not send the invitation emails queued for anyone else. Use the Invitation And Registration Status dialog for those.`,
               }),
-              (0, Y.jsx)(T, {
+              (0, Y.jsx)(w, {
                 type: `text`,
                 label: `Account ID or Steam ID`,
                 description: `Accepts either the 32-bit account id or the 64-bit steam id`,
@@ -1629,7 +1633,7 @@ function In(e) {
                 !x.isLoading &&
                 (0, Y.jsxs)(Y.Fragment, {
                   children: [
-                    (0, Y.jsx)(T, {
+                    (0, Y.jsx)(w, {
                       type: `number`,
                       label: `Partner ID (optional)`,
                       onChange: (e) => u(e.currentTarget.value),
@@ -1642,13 +1646,13 @@ function In(e) {
                       strPartnerID: l,
                       SetPartnerID: u,
                     }),
-                    (0, Y.jsx)(T, {
+                    (0, Y.jsx)(w, {
                       type: `text`,
                       label: `Email override (optional)`,
                       onChange: (e) => f(e.currentTarget.value.trim()),
                       value: d,
                     }),
-                    (0, Y.jsx)(D, {
+                    (0, Y.jsx)(E, {
                       controlled: !0,
                       checked: p,
                       onChange: m,
@@ -1659,16 +1663,16 @@ function In(e) {
             ],
           }),
         r &&
-          (0, Y.jsx)(R, {
+          (0, Y.jsx)(z, {
             size: `small`,
             position: `center`,
-            string: O(`#Saving`),
+            string: M(`#Saving`),
           }),
         x.isLoading &&
-          (0, Y.jsx)(R, {
+          (0, Y.jsx)(z, {
             size: `small`,
             position: `center`,
-            string: O(`#Loading`),
+            string: M(`#Loading`),
           }),
       ],
     })
@@ -1678,17 +1682,17 @@ function Ln(e) {
   let { nAccountID: t } = e,
     [n, r] = ht(t);
   if (r)
-    return (0, Y.jsx)(R, {
+    return (0, Y.jsx)(z, {
       size: `small`,
       position: `center`,
-      string: O(`#Loading`),
+      string: M(`#Loading`),
     });
   if (!n)
     return (0, Y.jsx)(`div`, {
       className: void 0,
       children: `We could not find an account for ${t}.`,
     });
-  let i = w.InitFromAccountID(t, y.EUNIVERSE).ConvertTo64BitString();
+  let i = C.InitFromAccountID(t, y.EUNIVERSE).ConvertTo64BitString();
   return (0, Y.jsxs)(`div`, {
     className: Sn,
     children: [
@@ -1719,7 +1723,7 @@ function Rn(e) {
     SetPartnerID: a,
   } = e;
   return n
-    ? (0, Y.jsx)(R, {
+    ? (0, Y.jsx)(z, {
         size: `small`,
         position: `center`,
         string: `Looking up partner membership`,
@@ -1765,7 +1769,7 @@ function zn(e) {
     [s, c] = (0, G.useState)(null),
     [l, u] = (0, G.useState)(null),
     [d, f] = (0, G.useState)(null);
-  return (0, Y.jsxs)(A, {
+  return (0, Y.jsxs)(D, {
     strTitle: `Invite Users`,
     bOKDisabled: !r || r.length == 0 || l != null,
     strCancelButtonText: l === null ? `Cancel` : `Close`,
@@ -1786,16 +1790,16 @@ function zn(e) {
         (0, Y.jsxs)(`div`, {
           children: [
             `Invited `,
-            F(l),
+            I(l),
             ` accounts, skipped previously invited `,
-            F(d),
+            I(d),
           ],
         }),
       a &&
-        (0, Y.jsx)(R, {
+        (0, Y.jsx)(z, {
           size: `small`,
           position: `center`,
-          string: O(`#Saving`),
+          string: M(`#Saving`),
         }),
       (0, Y.jsx)(`div`, {
         children: `Saving sends an invitation email to the accounts imported here that have not been sent one for this event already. It does not send the invitation emails queued for anyone else on the event.`,
@@ -1887,7 +1891,7 @@ function Vn(e) {
       }),
       (0, Y.jsx)(`br`, {}),
       (0, Y.jsx)(`br`, {}),
-      (0, Y.jsx)(E, {
+      (0, Y.jsx)(T, {
         children: (0, Y.jsxs)(`label`, {
           className: xn,
           htmlFor: `import-discount-input`,
@@ -1941,21 +1945,21 @@ async function Hn(e, t, n) {
   try {
     let e = await J.default.post(c, s, { withCredentials: !0 });
     if (e?.data?.success != 1) {
-      let t = L(e);
+      let t = R(e);
       console.error(`DisplayPartnerEventRow error: ` + t.strErrorMsg, t);
     }
     return e?.data;
   } catch (e) {
-    let t = L(e);
+    let t = R(e);
     console.error(`DisplayPartnerEventRow error: ` + t.strErrorMsg, t);
   }
   return null;
 }
-var Un = m(be());
+var Un = m(de());
 function Wn(e) {
   let t = An(),
     n = G.useContext(Kn),
-    r = P(qn(n, t, e));
+    r = j(qn(n, t, e));
   return r.isLoading ? null : r.data;
 }
 function Gn(e) {
@@ -1993,7 +1997,7 @@ function Yn(e) {
                 let t = JSON.parse(e.jsondata());
                 (`steamid` in t && t.steamid) ||
                   ((t.steamid = e.steamid()),
-                  (t.accountid = new w(t.steamid).GetAccountID()));
+                  (t.accountid = new C(t.steamid).GetAccountID()));
                 let n = e.gid();
                 return (i.has(n) ? i.get(n).push(t) : i.set(n, [t]), [t]);
               } catch {
@@ -2011,7 +2015,7 @@ function Yn(e) {
 function Xn(e, t) {
   let n = H(),
     r = G.useContext($n),
-    i = P(er(r, n, e, t));
+    i = j(er(r, n, e, t));
   return i.isLoading ? null : i.data;
 }
 function Zn(e, t) {
@@ -2020,7 +2024,7 @@ function Zn(e, t) {
   return te({ queries: e.map((e, i) => er(r, n, e, t[i])) });
 }
 function Qn(e, t) {
-  return ye.getQueryData([`PartnerEmailAndName`, e, t]);
+  return ue.getQueryData([`PartnerEmailAndName`, e, t]);
 }
 var $n = G.createContext({
   loadPartnerEmailAndName: async (e, t, n) =>
@@ -2074,10 +2078,10 @@ function rr(e) {
         },
         children: `Analyse Top Partner Coverage`,
       }),
-      (0, Y.jsx)(I, {
+      (0, Y.jsx)(L, {
         active: n,
-        children: (0, Y.jsx)(C, {
-          children: (0, Y.jsx)(A, {
+        children: (0, Y.jsx)(P, {
+          children: (0, Y.jsx)(D, {
             closeModal: i,
             bAllowFullSize: !0,
             bDisableBackgroundDismiss: !0,
@@ -2087,7 +2091,7 @@ function rr(e) {
                 : (0, Y.jsxs)(Y.Fragment, {
                     children: [
                       (0, Y.jsx)(sr, { rgGidMeetSteamEvents: a }),
-                      (0, Y.jsx)(E, {
+                      (0, Y.jsx)(T, {
                         onClick: () => o(null),
                         children: `Reset Selection`,
                       }),
@@ -2218,11 +2222,11 @@ function sr(e) {
   }
   return (0, Y.jsxs)(Y.Fragment, {
     children: [
-      (0, Y.jsx)(j, { children: `Partner Analysis` }),
+      (0, Y.jsx)(k, { children: `Partner Analysis` }),
       a
-        ? (0, Y.jsxs)(C, {
+        ? (0, Y.jsxs)(P, {
             children: [
-              (0, Y.jsx)(E, {
+              (0, Y.jsx)(T, {
                 id: `download-csv`,
                 onClick: s,
                 style: { width: `120px` },
@@ -2237,7 +2241,7 @@ function sr(e) {
                 overscan: n.length,
               }),
               (0, Y.jsx)(`br`, {}),
-              (0, Y.jsx)(E, {
+              (0, Y.jsx)(T, {
                 id: `download-csv`,
                 onClick: s,
                 style: { width: `120px` },
@@ -2245,7 +2249,7 @@ function sr(e) {
               }),
             ],
           })
-        : (0, Y.jsx)(R, { string: O(`#Loading`), position: `center` }),
+        : (0, Y.jsx)(z, { string: M(`#Loading`), position: `center` }),
     ],
   });
 }
@@ -2253,17 +2257,17 @@ function cr(e) {
   let { rgEventGIDs: t, fnSelectedEvents: n } = e,
     [r, i] = (0, G.useState)([]),
     { bShowArchived: a, setShowArchived: o } = bn(),
-    { bIsLoading: s, events: c } = De(t),
+    { bIsLoading: s, events: c } = Ee(t),
     l = (0, G.useMemo)(() => {
       let e = Math.floor(new Date().getTime() / 1e3);
       return a && c ? [...c] : c?.filter((t) => t.endTime >= e);
     }, [c, a]);
   return s
-    ? (0, Y.jsx)(R, { string: `Loading...` })
+    ? (0, Y.jsx)(z, { string: `Loading...` })
     : (0, Y.jsxs)(Y.Fragment, {
         children: [
-          (0, Y.jsx)(D, { checked: a, onChange: o, label: `Show Past Events` }),
-          (0, Y.jsx)(j, { children: `Choose Events` }),
+          (0, Y.jsx)(E, { checked: a, onChange: o, label: `Show Past Events` }),
+          (0, Y.jsx)(k, { children: `Choose Events` }),
           l.map((e) =>
             (0, Y.jsx)(
               lr,
@@ -2271,7 +2275,7 @@ function cr(e) {
               e.GID,
             ),
           ),
-          (0, Y.jsx)(E, {
+          (0, Y.jsx)(T, {
             disabled: r.length == 0,
             onClick: () => n(r),
             children: `Continue`,
@@ -2281,8 +2285,8 @@ function cr(e) {
 }
 function lr(e) {
   let { gidClanEvent: t, rgSelected: n, fnSetSelected: r } = e,
-    i = Ee(t).GetNameWithFallback(0);
-  return (0, Y.jsx)(D, {
+    i = Te(t).GetNameWithFallback(0);
+  return (0, Y.jsx)(E, {
     label: i,
     checked: n.includes(t),
     onChange: (e) => {
@@ -2305,7 +2309,7 @@ var dr = `_8ooyF9fBMl4-`,
 function pr(e) {
   let { hideModal: t, gid: n } = e,
     r = Wn(n),
-    i = N(),
+    i = A(),
     [a, o] = (0, G.useMemo)(
       () =>
         r
@@ -2319,7 +2323,7 @@ function pr(e) {
           : [0, 0],
       [r],
     );
-  return (0, Y.jsxs)(A, {
+  return (0, Y.jsxs)(D, {
     bAlertDialog: !0,
     bAllowFullSize: !0,
     bDisableBackgroundDismiss: !0,
@@ -2328,10 +2332,10 @@ function pr(e) {
     strTitle: `Invitation And Registration Status`,
     children: [
       !r &&
-        (0, Y.jsx)(R, {
+        (0, Y.jsx)(z, {
           size: `medium`,
           position: `center`,
-          string: O(`#Loading`),
+          string: M(`#Loading`),
         }),
       r &&
         (0, Y.jsxs)(Y.Fragment, {
@@ -2340,7 +2344,7 @@ function pr(e) {
               children: [`There are `, a, ` invitation/registration records.`],
             }),
             o > 0 &&
-              (0, Y.jsxs)(E, {
+              (0, Y.jsxs)(T, {
                 onClick: async () => {
                   await br(i, n);
                 },
@@ -2400,7 +2404,7 @@ function hr(e) {
         n = new Map();
       return (
         e?.forEach((e) => {
-          let r = new w(e.steamid).GetAccountID();
+          let r = new C(e.steamid).GetAccountID();
           if ((t.set(r, e), e.jsondata)) {
             let t = JSON.parse(e.jsondata);
             t.pre_event_partner_questions &&
@@ -2410,8 +2414,8 @@ function hr(e) {
         [t, n]
       );
     }, [a, c]),
-    d = s?.filter((e) => l.has(new w(e.steamid).GetAccountID()));
-  return (0, Y.jsxs)(A, {
+    d = s?.filter((e) => l.has(new C(e.steamid).GetAccountID()));
+  return (0, Y.jsxs)(D, {
     bAlertDialog: !0,
     bAllowFullSize: !0,
     bDisableBackgroundDismiss: !0,
@@ -2441,7 +2445,7 @@ function hr(e) {
                 (0, Y.jsxs)(`th`, {
                   children: [
                     `Guest Count `,
-                    (0, Y.jsx)(ce, {
+                    (0, Y.jsx)(O, {
                       tooltip: `Additional guests, doesn't include main registrant`,
                     }),
                   ],
@@ -2454,7 +2458,7 @@ function hr(e) {
           }),
           (0, Y.jsx)(`tbody`, {
             children: d?.flatMap((e) => {
-              let t = new w(e.steamid).GetAccountID(),
+              let t = new C(e.steamid).GetAccountID(),
                 n = [
                   (0, Y.jsx)(
                     vr,
@@ -2507,7 +2511,7 @@ function gr(e, t, n, r, i, a) {
         n.push(t.game ? `Game: ${t.game}` : ``),
         n.push(t.email_override),
         n.push(`` + (t.guests_registered ? t.guests_registered - 1 : 0)));
-      let s = new w(t.steamid);
+      let s = new C(t.steamid);
       if (i.has(s.GetAccountID())) {
         let e = _r(i.get(s.GetAccountID()), t);
         if (e) {
@@ -2529,7 +2533,7 @@ function gr(e, t, n, r, i, a) {
       }
     }));
   let c =
-    `meetsteam_${n}_${re(t.rtime_start)}_at_${he(t.rtime_start)}.csv`.replace(
+    `meetsteam_${n}_${_e(t.rtime_start)}_at_${se(t.rtime_start)}.csv`.replace(
       /[ <>:"/\\|?*\x00-\x1F]/g,
       `_`,
     );
@@ -2555,7 +2559,7 @@ function vr(e) {
       (0, Y.jsx)(`td`, {
         children: n.guests_registered ? n.guests_registered - 1 : 0,
       }),
-      (0, Y.jsx)(`td`, { children: o ? re(o) : `` }),
+      (0, Y.jsx)(`td`, { children: o ? _e(o) : `` }),
       r.ask_registration_question &&
         (0, Y.jsx)(`td`, {
           children: i?.find((e) => e.group_id == r.group_id)?.question || ``,
@@ -2579,7 +2583,7 @@ async function br(e, t) {
   try {
     let i = await J.default.post(r, n, { withCredentials: !0 });
     if (i?.data?.success != 1) {
-      let e = L(i);
+      let e = R(i);
       console.error(`AsyncSendInviteEmails error: ` + e.strErrorMsg, e);
     }
     return (
@@ -2589,7 +2593,7 @@ async function br(e, t) {
       i?.data
     );
   } catch (e) {
-    let t = L(e);
+    let t = R(e);
     console.error(`AsyncSendInviteEmails error: ` + t.strErrorMsg, t);
   }
   return null;
@@ -2608,10 +2612,10 @@ function xr(e) {
         },
         children: `Show Registration Across Events`,
       }),
-      (0, Y.jsx)(I, {
+      (0, Y.jsx)(L, {
         active: n,
-        children: (0, Y.jsx)(C, {
-          children: (0, Y.jsx)(A, {
+        children: (0, Y.jsx)(P, {
+          children: (0, Y.jsx)(D, {
             closeModal: i,
             bAllowFullSize: !0,
             bDisableBackgroundDismiss: !0,
@@ -2621,7 +2625,7 @@ function xr(e) {
                 : (0, Y.jsxs)(Y.Fragment, {
                     children: [
                       (0, Y.jsx)(Cr, { rgGidMeetSteamEvents: a }),
-                      (0, Y.jsx)(E, {
+                      (0, Y.jsx)(T, {
                         onClick: () => o(null),
                         children: `Reset Selection`,
                       }),
@@ -2636,7 +2640,7 @@ function xr(e) {
 function Sr(e) {
   let t = Gn(e),
     n = U(),
-    { bIsLoading: r, events: i } = De(e),
+    { bIsLoading: r, events: i } = Ee(e),
     { data: a } = Mn(e),
     [o, s, c] = (0, G.useMemo)(() => {
       if (
@@ -2662,14 +2666,14 @@ function Sr(e) {
             t.sessions?.forEach((n) => {
               s.set(
                 `${e.GID}_${t.group_id}_${n.id}`,
-                `${t.localized_session_title[0]}@${me(n.rtime_start)} ${he(n.rtime_start)}`,
+                `${t.localized_session_title[0]}@${ce(n.rtime_start)} ${se(n.rtime_start)}`,
               );
             });
           });
         }),
         a.forEach((e) => {
           e.rgRegistrations.forEach((t) => {
-            let n = new w(t.steamid).GetAccountID(),
+            let n = new C(t.steamid).GetAccountID(),
               r =
                 s.get(`${e.gid}_${t.group_id}_${t.session_id}`) ||
                 `${t.group_id}:${t.session_id}`;
@@ -2727,7 +2731,7 @@ function Cr(e) {
                 ? i
                     .filter((e) => e.is_business_contact)
                     .map((t) => {
-                      let n = new w(t.steamid);
+                      let n = new C(t.steamid);
                       return e.get(n.GetAccountID())?.displayName || t.steamid;
                     })
                     .join(`,`)
@@ -2740,12 +2744,12 @@ function Cr(e) {
     }, [o, n, i, a]),
     c = wr();
   return !o || !r || !s
-    ? (0, Y.jsx)(R, { string: O(`#Loading`) })
+    ? (0, Y.jsx)(z, { string: M(`#Loading`) })
     : (0, Y.jsxs)(Y.Fragment, {
         children: [
-          (0, Y.jsx)(j, { children: `Registations` }),
+          (0, Y.jsx)(k, { children: `Registations` }),
           s
-            ? (0, Y.jsxs)(C, {
+            ? (0, Y.jsxs)(P, {
                 children: [
                   (0, Y.jsx)(Tr, { rgData: s }),
                   (0, Y.jsx)(et, {
@@ -2760,7 +2764,7 @@ function Cr(e) {
                   (0, Y.jsx)(Tr, { rgData: s }),
                 ],
               })
-            : (0, Y.jsx)(R, { string: O(`#Loading`), position: `center` }),
+            : (0, Y.jsx)(z, { string: M(`#Loading`), position: `center` }),
         ],
       });
 }
@@ -2784,7 +2788,7 @@ function wr() {
 function Tr(e) {
   let { rgData: t } = e,
     n = wr();
-  return (0, Y.jsx)(E, {
+  return (0, Y.jsx)(T, {
     id: `download-csv`,
     onClick: () =>
       ft(
@@ -2851,11 +2855,11 @@ function jr(e) {
   });
 }
 function Mr(e) {
-  let t = w.InitFromClanID(z(), y.EUNIVERSE),
+  let t = C.InitFromClanID(Ie(), y.EUNIVERSE),
     n = Wr(),
     { bShowArchived: r, setShowArchived: i } = bn(),
     { strSearch: a, setSearch: o } = Or(),
-    { bIsLoading: s, events: c } = De(n),
+    { bIsLoading: s, events: c } = Ee(n),
     {
       rgEventsByMonth: l,
       cEvents: u,
@@ -2874,7 +2878,7 @@ function Mr(e) {
       );
     }, [c, r, a]);
   return s
-    ? (0, Y.jsx)(R, {})
+    ? (0, Y.jsx)(z, {})
     : l
       ? (0, Y.jsxs)(`div`, {
           children: [
@@ -2888,7 +2892,7 @@ function Mr(e) {
                 (0, Y.jsx)(xr, { rgEventGIDs: n }),
               ],
             }),
-            (0, Y.jsx)(D, {
+            (0, Y.jsx)(E, {
               checked: r,
               onChange: i,
               label: `Show Past Events`,
@@ -2896,7 +2900,7 @@ function Mr(e) {
             (0, Y.jsxs)(`div`, {
               className: ln,
               children: [
-                (0, Y.jsx)(T, {
+                (0, Y.jsx)(w, {
                   type: `text`,
                   placeholder: `Search events`,
                   tooltip: `In-memory search of the event id, title and description, and of the session group titles, descriptions and intended audience`,
@@ -2940,10 +2944,10 @@ function Nr(e, t) {
   let n = [e.GID, e.GetNameWithFallback(0), e.GetDescriptionWithFallback(0)];
   return (
     e.jsondata.meet_steam_groups?.forEach((e) => {
-      (n.push(k.GetWithFallback(e.localized_session_title, 0)),
-        n.push(k.GetWithFallback(e.localized_session_description, 0)),
-        n.push(k.GetWithFallback(e.localized_intended_audience, 0)),
-        n.push(k.GetWithFallback(e.localized_sesssion_faq, 0)));
+      (n.push(N.GetWithFallback(e.localized_session_title, 0)),
+        n.push(N.GetWithFallback(e.localized_session_description, 0)),
+        n.push(N.GetWithFallback(e.localized_intended_audience, 0)),
+        n.push(N.GetWithFallback(e.localized_sesssion_faq, 0)));
     }),
     n.some((e) => kr(e, t))
   );
@@ -2968,8 +2972,8 @@ function Pr(e) {
 function Fr(e) {
   let { oEvent: t } = e,
     n = t.GID,
-    r = w.InitFromClanID(z(), y.EUNIVERSE),
-    i = Xe(z(), n),
+    r = C.InitFromClanID(Ie(), y.EUNIVERSE),
+    i = Xe(Ie(), n),
     a = i.isSuccess ? i.data : null,
     o = t.GetNameWithFallback(0),
     s = (0, G.useMemo)(() => {
@@ -2996,7 +3000,7 @@ function Fr(e) {
                 className: an,
                 children: (0, Y.jsx)(jr, { text: o }),
               }),
-              (0, Y.jsx)(`div`, { className: on, children: re(t?.startTime) }),
+              (0, Y.jsx)(`div`, { className: on, children: _e(t?.startTime) }),
             ],
           }),
           (0, Y.jsxs)(`div`, {
@@ -3159,13 +3163,13 @@ function Lr(e) {
         },
         children: [
           `Invite via CSV`,
-          (0, Y.jsx)(ce, {
+          (0, Y.jsx)(O, {
             tooltip: `This will email invitee and show the users on the dashboard (if not already invited).  We need csv with accountid,partnerid,email_override (optional)`,
           }),
         ],
       }),
-      (0, Y.jsx)(C, {
-        children: (0, Y.jsx)(I, {
+      (0, Y.jsx)(P, {
+        children: (0, Y.jsx)(L, {
           active: n,
           children: (0, Y.jsx)(zn, { hideModal: i, gid: t }),
         }),
@@ -3186,8 +3190,8 @@ function Rr(e) {
         },
         children: `Invite`,
       }),
-      (0, Y.jsx)(C, {
-        children: (0, Y.jsx)(I, {
+      (0, Y.jsx)(P, {
+        children: (0, Y.jsx)(L, {
           active: n,
           children: (0, Y.jsx)(In, { hideModal: i, gid: t }),
         }),
@@ -3208,8 +3212,8 @@ function zr(e) {
         },
         children: `Show Invites`,
       }),
-      (0, Y.jsx)(C, {
-        children: (0, Y.jsx)(I, {
+      (0, Y.jsx)(P, {
+        children: (0, Y.jsx)(L, {
           active: n,
           children: (0, Y.jsx)(pr, { hideModal: i, gid: t }),
         }),
@@ -3233,9 +3237,9 @@ function Br(e) {
         },
         children: `Email Self`,
       }),
-      (0, Y.jsx)(I, {
+      (0, Y.jsx)(L, {
         active: r,
-        children: (0, Y.jsxs)(A, {
+        children: (0, Y.jsxs)(D, {
           bAlertDialog: !0,
           strTitle: `Test Emails`,
           closeModal: () => {
@@ -3246,7 +3250,7 @@ function Br(e) {
             (0, Y.jsx)(`div`, {
               children: `This will temporarily register and then de-register you from the event as a way to test the email sending code.`,
             }),
-            a == null && (0, Y.jsx)(R, { string: O(`#Loading`) }),
+            a == null && (0, Y.jsx)(z, { string: M(`#Loading`) }),
             a == 1 && (0, Y.jsx)(`div`, { children: `Test Emails Sent` }),
             !!(a && a != 1) &&
               (0, Y.jsx)(`div`, {
@@ -3260,7 +3264,7 @@ function Br(e) {
 }
 async function Vr(e, t) {
   let n = x.Init(It),
-    r = w.InitFromClanID(z(), y.EUNIVERSE);
+    r = C.InitFromClanID(Ie(), y.EUNIVERSE);
   (n.Body().set_clan_event_gid(t),
     n.Body().set_steamid(r.ConvertTo64BitString()));
   let i = await q.TestFireEmails(e, n);
@@ -3272,7 +3276,7 @@ function Hr(e, t) {
     i = r.utcOffset() - n.utcOffset(),
     a = new Date((e + i * 60) * 1e3),
     o = new Date();
-  return `${a.getFullYear() == o.getFullYear() ? de(a, !1, !1) : oe(a, !1, !1)} ${ne(e + i * 60)} ${r.format(`z`)}`;
+  return `${a.getFullYear() == o.getFullYear() ? pe(a, !1, !1) : me(a, !1, !1)} ${fe(e + i * 60)} ${r.format(`z`)}`;
 }
 function Ur(e) {
   let {
@@ -3282,9 +3286,9 @@ function Ur(e) {
       session: i,
       firstSession: a = !0,
     } = e,
-    o = k.GetWithFallback(n?.localized_session_title, 0),
-    s = k.GetWithFallback(n?.localized_session_description, 0),
-    c = k.GetWithFallback(n?.localized_intended_audience, 0),
+    o = N.GetWithFallback(n?.localized_session_title, 0),
+    s = N.GetWithFallback(n?.localized_session_description, 0),
+    c = N.GetWithFallback(n?.localized_intended_audience, 0),
     l = r?.find((e) => e.group_id == n.group_id && e.session_id == i.id),
     [u, d, f] = S(),
     p = Xt(H(), t, n?.group_id),
@@ -3302,7 +3306,7 @@ function Ur(e) {
         ? (0, Y.jsxs)(`td`, {
             children: [
               (0, Y.jsx)(jr, { text: o }),
-              (0, Y.jsx)(ce, { tooltip: s }),
+              (0, Y.jsx)(O, { tooltip: s }),
               !!c &&
                 (0, Y.jsx)(`div`, { children: (0, Y.jsx)(jr, { text: c }) }),
             ],
@@ -3311,7 +3315,7 @@ function Ur(e) {
       (0, Y.jsx)(`td`, {
         children: (0, Y.jsx)(`span`, { children: Hr(i.rtime_start, v) }),
       }),
-      (0, Y.jsx)(`td`, { children: ae(i.rtime_end - i.rtime_start) }),
+      (0, Y.jsx)(`td`, { children: he(i.rtime_end - i.rtime_start) }),
       (0, Y.jsxs)(`td`, {
         children: [
           l?.guest_count || 0,
@@ -3345,9 +3349,9 @@ function Ur(e) {
       }),
       (0, Y.jsxs)(`td`, {
         children: [
-          (0, Y.jsx)(E, { onClick: d, children: `Details` }),
-          (0, Y.jsx)(C, {
-            children: (0, Y.jsx)(I, {
+          (0, Y.jsx)(T, { onClick: d, children: `Details` }),
+          (0, Y.jsx)(P, {
+            children: (0, Y.jsx)(L, {
               active: u,
               children: (0, Y.jsx)(hr, {
                 gid: t,
@@ -3388,14 +3392,14 @@ function Gr(e) {
   return (0, Y.jsxs)(`div`, {
     className: en,
     children: [
-      (0, Y.jsx)(T, {
+      (0, Y.jsx)(w, {
         type: `text`,
         value: i,
         onChange: (e) => a(e.currentTarget.value.trim()),
         label: `Filter`,
       }),
       (0, Y.jsxs)(`div`, {
-        children: [`Total Survey Responses: `, F(r?.length || 0)],
+        children: [`Total Survey Responses: `, I(r?.length || 0)],
       }),
       (0, Y.jsxs)(`div`, {
         children: [
@@ -3403,8 +3407,8 @@ function Gr(e) {
           (0, Y.jsx)(`a`, { href: l, children: l }),
         ],
       }),
-      (0, Y.jsx)(D, {
-        label: `Show past events (${F(n.length)})`,
+      (0, Y.jsx)(E, {
+        label: `Show past events (${I(n.length)})`,
         checked: o,
         onChange: s,
       }),
@@ -3429,7 +3433,7 @@ function Gr(e) {
 function Kr(e) {
   let { conf: t, bAlternateRow: n, nInterestCount: r, rgSurveyInterest: i } = e;
   return (0, Y.jsx)(_t, {
-    title: `${t.name} in ${t.place} around ${t.time}: Interest: ${F(r)}`,
+    title: `${t.name} in ${t.place} around ${t.time}: Interest: ${I(r)}`,
     className: g(tn, n && `MAol-1tDrvE-`),
     bStartMinimized: !0,
     children: (0, Y.jsx)(Jr, { conf: t, rgSurveyInterest: i }),
@@ -3463,21 +3467,21 @@ function Jr(e) {
       ? !r || r.length == 0
         ? (0, Y.jsx)(`div`, { children: `No users with interest` })
         : (0, Y.jsx)(Yr, { conf: t, rgSurveyInterest: r })
-      : (0, Y.jsx)(R, {
+      : (0, Y.jsx)(z, {
           position: `center`,
           string: `Loading Valve Account info (this shouldn't take long)`,
         })
-    : (0, Y.jsx)(R, {
+    : (0, Y.jsx)(z, {
         position: `center`,
         string: `Loading ${o} of ${r.length}`,
       });
 }
 function Yr(e) {
   let { conf: t, rgSurveyInterest: n } = e,
-    r = N();
+    r = A();
   return (0, Y.jsxs)(`div`, {
     children: [
-      (0, Y.jsx)(E, {
+      (0, Y.jsx)(T, {
         onClick: () => {
           let e = [];
           (e.push([
@@ -3502,7 +3506,7 @@ function Yr(e) {
           ]),
             n.forEach((t) => {
               let n = [],
-                i = new w(t.steamid);
+                i = new C(t.steamid);
               n.push(`` + i.GetAccountID());
               let a = Be(i.GetAccountID()),
                 o = t.results.partner_id;
@@ -3602,7 +3606,7 @@ function Xr(e) {
   return (0, Y.jsxs)(`tr`, {
     children: [
       (0, Y.jsx)(`td`, { children: (0, Y.jsx)(Zr, { ...e }) }),
-      (0, Y.jsx)(`td`, { children: new w(e.strsteamid).GetAccountID() }),
+      (0, Y.jsx)(`td`, { children: new C(e.strsteamid).GetAccountID() }),
       (0, Y.jsx)(`td`, { children: n.have_you_met_steam ? `` : `NO` }),
       (0, Y.jsx)(Qr, { nPartnerID: t }),
       (0, Y.jsx)(`td`, { children: n.attending.length }),
@@ -3613,14 +3617,14 @@ function Xr(e) {
             : ``,
       }),
       (0, Y.jsx)(`td`, { children: n.country_code }),
-      (0, Y.jsx)(`td`, { children: re(n.submit_time) }),
+      (0, Y.jsx)(`td`, { children: _e(n.submit_time) }),
     ],
   });
 }
 function Zr(e) {
   let { strsteamid: t, partnerID: n, registration: r } = e,
     i = Re(t),
-    a = Xn(new w(t).GetAccountID(), n),
+    a = Xn(new C(t).GetAccountID(), n),
     o = a?.realname || i.data?.m_strPlayerName;
   return (0, Y.jsxs)(Y.Fragment, {
     children: [
@@ -3635,7 +3639,7 @@ function Qr(e) {
     [n] = yt(t),
     r = Jt(t),
     i = pt(t),
-    a = N();
+    a = A();
   return (0, Y.jsxs)(Y.Fragment, {
     children: [
       (0, Y.jsx)(`td`, { children: n ? n?.name + ` (${t})` : t }),
@@ -3662,16 +3666,16 @@ function Qr(e) {
           r?.nBestAppLongTermSalesRank >= 0 ? r.nBestAppLongTermSalesRank : ``,
       }),
       (0, Y.jsx)(`td`, {
-        children: r?.nBestAppWishlists >= 0 ? F(r.nBestAppWishlists) : ``,
+        children: r?.nBestAppWishlists >= 0 ? I(r.nBestAppWishlists) : ``,
       }),
     ],
   });
 }
 function $r(e) {
   let { appid: t } = e,
-    n = xe(t),
-    { data: r } = fe(n);
-  return (0, Y.jsx)(pe, {
+    n = ve(t),
+    { data: r } = ae(n);
+  return (0, Y.jsx)(oe, {
     id: n,
     children: (0, Y.jsx)(`span`, { children: r?.name || t }),
   });
@@ -3685,7 +3689,7 @@ function ei() {
 }
 function ti(e) {
   let { rgSurveyInterest: t } = e,
-    n = N();
+    n = A();
   U();
   let r = (0, G.useMemo)(
     () => t.filter((e) => e.results?.suggestion?.trim().length > 0),
@@ -3695,7 +3699,7 @@ function ti(e) {
     title: `Alternative Suggestions (${r.length})`,
     bStartMinimized: !0,
     children: [
-      (0, Y.jsx)(E, {
+      (0, Y.jsx)(T, {
         onClick: () => {
           let e = [];
           (e.push([
@@ -3716,7 +3720,7 @@ function ti(e) {
           ]),
             r.forEach((t) => {
               let r = [],
-                i = new w(t.steamid);
+                i = new C(t.steamid);
               r.push(`` + i.GetAccountID());
               let a = Be(i.GetAccountID()),
                 o = t.results.partner_id;
@@ -3781,7 +3785,7 @@ function ti(e) {
 }
 function ni(e) {
   let { survey: t } = e,
-    n = new w(t.steamid);
+    n = new C(t.steamid);
   return (0, Y.jsxs)(`tr`, {
     children: [
       (0, Y.jsx)(`td`, {
@@ -3799,10 +3803,10 @@ function ni(e) {
 }
 function ri(e) {
   let t = G.useContext(ai);
-  return P(oi(t, e));
+  return j(oi(t, e));
 }
 function ii(e) {
-  return ye.getQueryData([`UserEmailAndLangs`, e]);
+  return ue.getQueryData([`UserEmailAndLangs`, e]);
 }
 var ai = G.createContext({
   loadUserEmailAndLangs: async (e) => await ci().load(e),
@@ -3823,11 +3827,11 @@ function ci() {
           n = { sessionid: l(), strAccountIDs: e.join(`,`) },
           r = await J.default.get(t, { params: n, withCredentials: !0 });
         if (!r || r?.status != 200 || r?.data?.success != 1)
-          throw `Failed to load app to user email and langs: ${L(r).strErrorMsg}`;
+          throw `Failed to load app to user email and langs: ${R(r).strErrorMsg}`;
         let i = new Map();
         return (
           r.data.users.forEach((e) => {
-            let t = new w(e.steamid);
+            let t = new C(e.steamid);
             i.set(t.GetAccountID(), e);
           }),
           e.map((e) => i.get(e) ?? null)
@@ -3852,7 +3856,7 @@ function li(e) {
   return i
     ? (0, Y.jsxs)(`div`, {
         children: [
-          (0, Y.jsxs)(E, {
+          (0, Y.jsxs)(T, {
             onClick: () => {
               let e = [];
               (e.push([`User Name`, `account id`, `Email`, `Event Count`]),
@@ -3863,14 +3867,14 @@ function li(e) {
                     n?.m_strPlayerName || ``,
                     `` + t.accountid,
                     r?.email_address || ``,
-                    t.clan_event_gids?.length.toLocaleString(Oe()),
+                    t.clan_event_gids?.length.toLocaleString(De()),
                   ]);
                 }),
                 V.WriteCSVToFile(e, `sale_operators.csv`));
             },
             children: [
               `CSV Export`,
-              (0, Y.jsx)(ce, {
+              (0, Y.jsx)(O, {
                 tooltip: `Wait until the page finishes loading before export`,
               }),
             ],
@@ -3895,13 +3899,13 @@ function li(e) {
           }),
         ],
       })
-    : (0, Y.jsx)(R, { string: O(`#Loading`), size: `medium` });
+    : (0, Y.jsx)(z, { string: M(`#Loading`), size: `medium` });
 }
 function ui(e) {
   let { organizer: t } = e,
     n = (0, G.useMemo)(
       () =>
-        w.InitFromAccountID(t.accountid, y.EUNIVERSE).ConvertTo64BitString(),
+        C.InitFromAccountID(t.accountid, y.EUNIVERSE).ConvertTo64BitString(),
       [t],
     ),
     r = Re(n),
@@ -3925,13 +3929,13 @@ function di(e) {
     [r, i, a] = S();
   return (0, Y.jsxs)(Y.Fragment, {
     children: [
-      (0, Y.jsxs)(E, {
+      (0, Y.jsxs)(T, {
         onClick: i,
-        children: [`See `, F(n.length), ` Events`],
+        children: [`See `, I(n.length), ` Events`],
       }),
-      (0, Y.jsx)(I, {
+      (0, Y.jsx)(L, {
         active: r,
-        children: (0, Y.jsx)(A, {
+        children: (0, Y.jsx)(D, {
           bAlertDialog: !0,
           closeModal: a,
           strTitle: `${t}'s Events`,
@@ -3943,7 +3947,7 @@ function di(e) {
 }
 function fi(e) {
   let { gid: t } = e,
-    n = Ee(t);
+    n = Te(t);
   return n
     ? (0, Y.jsxs)(`a`, {
         href: `${y.COMMUNITY_BASE_URL}gid/${n.clanSteamID.ConvertTo64BitString()}/partnerevents/edit/${t}`,
@@ -3962,25 +3966,25 @@ function pi(t) {
       {
         name: `Interest Survey Results`,
         key: `survey`,
-        contents: (0, Y.jsx)(C, { children: (0, Y.jsx)(Gr, {}) }),
+        contents: (0, Y.jsx)(P, { children: (0, Y.jsx)(Gr, {}) }),
         onClick: n,
       },
       {
         name: `Event Management`,
         key: `event`,
-        contents: (0, Y.jsx)(C, { children: (0, Y.jsx)(Mr, {}) }),
+        contents: (0, Y.jsx)(P, { children: (0, Y.jsx)(Mr, {}) }),
         onClick: n,
       },
       {
         name: `Sale Operators`,
         key: `saleops`,
-        contents: (0, Y.jsx)(C, { children: (0, Y.jsx)(li, {}) }),
+        contents: (0, Y.jsx)(P, { children: (0, Y.jsx)(li, {}) }),
         onClick: n,
       },
       {
         name: `Post Event Surveys`,
         key: `postsurvey`,
-        contents: (0, Y.jsx)(C, { children: (0, Y.jsx)(gn, {}) }),
+        contents: (0, Y.jsx)(P, { children: (0, Y.jsx)(gn, {}) }),
         onClick: n,
       },
     ];
@@ -3997,8 +4001,8 @@ function pi(t) {
             ],
           }),
           (0, Y.jsx)(`hr`, {}),
-          (0, Y.jsx)(ke, { tabs: r }),
-          (0, Y.jsx)(`div`, { className: Pe }),
+          (0, Y.jsx)(Oe, { tabs: r }),
+          (0, Y.jsx)(`div`, { className: Ne }),
           (0, Y.jsx)(`br`, {}),
         ],
       }),
@@ -4021,17 +4025,17 @@ function bi(e) {
     [d, f] = (0, G.useState)(() => JSON.parse(JSON.stringify(n)));
   return t
     ? !r || r.m_bPlayerNamePending
-      ? (0, Y.jsx)(R, {
+      ? (0, Y.jsx)(z, {
           size: `medium`,
           position: `center`,
-          string: O(`#Loading`),
+          string: M(`#Loading`),
         })
       : (0, Y.jsxs)(`div`, {
           className: g(Ke, mi),
           children: [
             (0, Y.jsx)(`div`, {
               className: Ue,
-              children: O(`#MeetSteam_MainTitle`),
+              children: M(`#MeetSteam_MainTitle`),
             }),
             (0, Y.jsx)(`hr`, {}),
             (0, Y.jsx)(`div`, {
@@ -4045,7 +4049,7 @@ function bi(e) {
                       (0, Y.jsxs)(`h1`, {
                         children: [
                           ` `,
-                          se(
+                          ge(
                             `#MeetSteam_Intro`,
                             r.m_strPlayerName,
                             (0, Y.jsx)(`br`, {}),
@@ -4054,7 +4058,7 @@ function bi(e) {
                       }),
                       (0, Y.jsx)(`p`, {
                         className: Je,
-                        children: O(`#MeetSteam_Desc1`),
+                        children: M(`#MeetSteam_Desc1`),
                       }),
                     ],
                   }),
@@ -4075,7 +4079,7 @@ function bi(e) {
                   (0, Y.jsxs)(`div`, {
                     className: g(B, qe),
                     children: [
-                      (0, Y.jsx)(le, {
+                      (0, Y.jsx)(re, {
                         onClick: async () => {
                           (s(!0), a(!1), u(!1));
                           let e = `${y.PARTNER_BASE_URL}meetsteam/ajaxregisterinterest`,
@@ -4097,19 +4101,19 @@ function bi(e) {
                           }
                           s(!1);
                         },
-                        children: O(`#Button_Submit`),
+                        children: M(`#Button_Submit`),
                       }),
                       o &&
-                        (0, Y.jsx)(R, {
+                        (0, Y.jsx)(z, {
                           size: `medium`,
                           position: `center`,
-                          string: O(`#Saving`),
+                          string: M(`#Saving`),
                         }),
-                      c && (0, Y.jsx)(`div`, { children: O(`#Button_Saved`) }),
+                      c && (0, Y.jsx)(`div`, { children: M(`#Button_Saved`) }),
                       i &&
                         (0, Y.jsx)(`div`, {
                           className: `wizbFzhGtBc-`,
-                          children: O(`#Error_ErrorCommunicatingWithNetwork`),
+                          children: M(`#Error_ErrorCommunicatingWithNetwork`),
                         }),
                     ],
                   }),
@@ -4118,55 +4122,55 @@ function bi(e) {
             }),
           ],
         })
-    : (0, Y.jsx)(`div`, { className: mi, children: O(`#MeetSteam_closed`) });
+    : (0, Y.jsx)(`div`, { className: mi, children: M(`#MeetSteam_closed`) });
 }
 function xi(e) {
   let { oRegistration: t, fnSetRegistration: n } = e,
     { rgEvents: r, rgOldEvents: i, selectConference: o } = Gt();
   return (0, Y.jsxs)(Y.Fragment, {
     children: [
-      (0, Y.jsx)(`h1`, { children: O(`#MeetSteam_Events_Interest`) }),
+      (0, Y.jsx)(`h1`, { children: M(`#MeetSteam_Events_Interest`) }),
       (0, Y.jsxs)(`p`, {
         children: [
-          se(
+          ge(
             `#MeetSteam_Events_title`,
             a(`meet_steam_year`, `application_config`) || `2025`,
           ),
           ` `,
-          O(`#MeetSteam_Events_DatesNote`),
+          M(`#MeetSteam_Events_DatesNote`),
         ],
       }),
       (0, Y.jsxs)(`p`, {
         children: [
           (0, Y.jsx)(`span`, { className: hi, children: `*` }),
           ` `,
-          se(`#MeetSteam_Events_desc`),
+          ge(`#MeetSteam_Events_desc`),
         ],
       }),
       !!o &&
         (0, Y.jsxs)(Y.Fragment, {
           children: [
             (0, Y.jsx)(`hr`, {}),
-            (0, Y.jsx)(`p`, { children: O(`#MeetSteam_ConferenceOrg`) }),
+            (0, Y.jsx)(`p`, { children: M(`#MeetSteam_ConferenceOrg`) }),
             (0, Y.jsx)(Si, { ...e, rgConference: [o] }),
             (0, Y.jsx)(`br`, {}),
             (0, Y.jsx)(`br`, {}),
             (0, Y.jsx)(`hr`, {}),
-            (0, Y.jsx)(`h2`, { children: O(`#MeetSteam_OtherConference`) }),
+            (0, Y.jsx)(`h2`, { children: M(`#MeetSteam_OtherConference`) }),
           ],
         }),
       (0, Y.jsx)(Si, { ...e, rgConference: r }),
       (0, Y.jsx)(`br`, {}),
-      (0, Y.jsx)(T, {
+      (0, Y.jsx)(w, {
         type: `text`,
         value: t.suggestion || ``,
         onChange: (e) => n({ ...t, suggestion: e.currentTarget.value }),
-        label: O(`#MeetSteam_others`),
+        label: M(`#MeetSteam_others`),
       }),
       i?.length > 0 &&
         (0, Y.jsx)(_t, {
           bStartMinimized: !0,
-          title: O(`#MeetSteam_PastEvents`, i.length),
+          title: M(`#MeetSteam_PastEvents`, i.length),
           children: (0, Y.jsx)(Si, { ...e, rgConference: i }),
         }),
     ],
@@ -4220,7 +4224,7 @@ function Si(e) {
 }
 function Ci(e) {
   let { oRegistration: t, fnSetRegistration: n, conf: r } = e;
-  return (0, Y.jsx)(D, {
+  return (0, Y.jsx)(E, {
     checked: t.attending?.includes(r.id),
     onChange: (e) => {
       let i = t.attending ? [...t.attending] : [];
@@ -4230,7 +4234,7 @@ function Ci(e) {
           i.includes(r.id) &&
           (i.splice(i.indexOf(r.id), 1), n({ ...t, attending: i }));
     },
-    tooltip: O(`#MeetSteam_attend_ttip`),
+    tooltip: M(`#MeetSteam_attend_ttip`),
   });
 }
 function wi(e) {
@@ -4240,7 +4244,7 @@ function wi(e) {
     [a, o] = (0, G.useState)(
       () => !!((t.email_override && t.email_override != i) || !i),
     ),
-    [s, c, l] = ve(() => [
+    [s, c, l] = le(() => [
       !t.have_you_met_steam,
       !!t.english_not_good,
       t.preferred_language,
@@ -4248,11 +4252,11 @@ function wi(e) {
   return r.data
     ? (0, Y.jsxs)(`div`, {
         children: [
-          (0, Y.jsx)(`h1`, { children: O(`#MeetSteam_You`) }),
-          (0, Y.jsx)(`p`, { children: O(`#MeetSteam_You_Desc`) }),
+          (0, Y.jsx)(`h1`, { children: M(`#MeetSteam_You`) }),
+          (0, Y.jsx)(`p`, { children: M(`#MeetSteam_You_Desc`) }),
           (0, Y.jsx)(Ti, {
             nPartnerID: t.partner_id,
-            label: O(`#MeetSteam_You_Company`),
+            label: M(`#MeetSteam_You_Company`),
             setPartnerID: (e) => n({ ...t, partner_id: e }),
           }),
           (0, Y.jsxs)(`div`, {
@@ -4260,37 +4264,37 @@ function wi(e) {
             children: [
               (0, Y.jsx)(`div`, {
                 className: _i,
-                children: (0, Y.jsx)(T, {
+                children: (0, Y.jsx)(w, {
                   type: `string`,
-                  label: O(`#MeetSteam_You_Email`),
+                  label: M(`#MeetSteam_You_Email`),
                   disabled: !a,
                   value: t.email_override || i || ``,
-                  placeholder: O(`#MeetSteam_You_EmailMissing`),
+                  placeholder: M(`#MeetSteam_You_EmailMissing`),
                   mustBeEmail: !0,
                   onChange: (e) =>
                     n({ ...t, email_override: e.currentTarget.value }),
                 }),
               }),
               !a &&
-                (0, Y.jsx)(D, {
+                (0, Y.jsx)(E, {
                   checked: a,
                   onChange: o,
-                  label: O(`#MeetSteam_You_Update`),
-                  tooltip: O(`#MeetSteam_You_Update_ttip`),
+                  label: M(`#MeetSteam_You_Update`),
+                  tooltip: M(`#MeetSteam_You_Update_ttip`),
                 }),
             ],
           }),
-          (0, Y.jsx)(j, { children: O(`#MeetSteam_NeverMet`) }),
-          (0, Y.jsx)(D, {
-            label: O(`#MeetSteam_NeverMetNo`),
+          (0, Y.jsx)(k, { children: M(`#MeetSteam_NeverMet`) }),
+          (0, Y.jsx)(E, {
+            label: M(`#MeetSteam_NeverMetNo`),
             checked: s,
             onChange: (e) => n({ ...t, have_you_met_steam: !e }),
           }),
-          (0, Y.jsx)(j, { children: O(`#MeetSteam_CapabableEnglish`) }),
+          (0, Y.jsx)(k, { children: M(`#MeetSteam_CapabableEnglish`) }),
           (0, Y.jsxs)(`div`, {
             className: yi,
             children: [
-              (0, Y.jsx)(ue, {
+              (0, Y.jsx)(ie, {
                 className: vi,
                 checked: !c,
                 onChange: (e) =>
@@ -4300,9 +4304,9 @@ function wi(e) {
                     english_not_good: void 0,
                     preferred_language: void 0,
                   }),
-                label: O(`#MeetSteam_CapabableEnglish_Yes`),
+                label: M(`#MeetSteam_CapabableEnglish_Yes`),
               }),
-              (0, Y.jsx)(ue, {
+              (0, Y.jsx)(ie, {
                 className: vi,
                 checked: c,
                 onChange: (e) =>
@@ -4312,7 +4316,7 @@ function wi(e) {
                     english_not_good: !0,
                     preferred_language: ee(y.LANGUAGE),
                   }),
-                label: O(`#MeetSteam_CapabableEnglish_No`),
+                label: M(`#MeetSteam_CapabableEnglish_No`),
               }),
             ],
           }),
@@ -4320,11 +4324,11 @@ function wi(e) {
             (0, Y.jsxs)(Y.Fragment, {
               children: [
                 (0, Y.jsx)(`br`, {}),
-                (0, Y.jsx)(j, { children: O(`#MeetSteam_LanguagePref`) }),
+                (0, Y.jsx)(k, { children: M(`#MeetSteam_LanguagePref`) }),
                 (0, Y.jsx)(tt, {
                   selectedLang: l,
                   bAllowUnsetOption: !1,
-                  strTooltip: O(`#MeetSteam_LanguagePref_ttip`),
+                  strTooltip: M(`#MeetSteam_LanguagePref_ttip`),
                   fnOnLanguageChanged: (e) =>
                     n({ ...t, preferred_language: e }),
                 }),
@@ -4332,26 +4336,26 @@ function wi(e) {
             }),
         ],
       })
-    : (0, Y.jsx)(R, {
+    : (0, Y.jsx)(z, {
         size: `medium`,
         position: `center`,
-        string: O(`#Loading`),
+        string: M(`#Loading`),
       });
 }
 function Ti(e) {
   let { nPartnerID: t, setPartnerID: n, label: r } = e,
     i = ot(h.accountid);
   if (!i)
-    return (0, Y.jsx)(R, {
+    return (0, Y.jsx)(z, {
       size: `small`,
       position: `center`,
-      string: O(`#Loading`),
+      string: M(`#Loading`),
     });
   if (i.length == 1) return null;
   let a = [];
   return (
     i.forEach((e) => a.push({ label: e?.partner_name, data: e.partnerid })),
-    (0, Y.jsx)(ie, {
+    (0, Y.jsx)(ne, {
       layout: `inline`,
       label: r,
       rgOptions: a,
@@ -4394,22 +4398,22 @@ function Mi(e) {
     n = Ni(),
     r = Pi(),
     [i, a] = (0, G.useState)(() => r || ``),
-    { surveyGID: o } = _e(),
+    { surveyGID: o } = Ce(),
     [s, c] = (0, G.useState)(!1),
     [u, d] = (0, G.useState)(!1),
     [f, p] = (0, G.useState)(!1);
   return !t || t.m_bPlayerNamePending
-    ? (0, Y.jsx)(R, {
+    ? (0, Y.jsx)(z, {
         size: `medium`,
         position: `center`,
-        string: O(`#Loading`),
+        string: M(`#Loading`),
       })
     : (0, Y.jsxs)(`div`, {
         className: g(Ke, ji),
         children: [
           (0, Y.jsx)(`div`, {
             className: Ue,
-            children: O(`#MeetSteam_PostSurvey_Title`, n),
+            children: M(`#MeetSteam_PostSurvey_Title`, n),
           }),
           (0, Y.jsx)(`hr`, {}),
           (0, Y.jsx)(`div`, {
@@ -4421,7 +4425,7 @@ function Mi(e) {
                   className: B,
                   children: [
                     (0, Y.jsx)(`div`, {
-                      children: O(`#MeetSteam_PostSurvey_Question`),
+                      children: M(`#MeetSteam_PostSurvey_Question`),
                     }),
                     (0, Y.jsx)(`textarea`, {
                       rows: 10,
@@ -4434,7 +4438,7 @@ function Mi(e) {
                 (0, Y.jsxs)(`div`, {
                   className: g(B, qe),
                   children: [
-                    (0, Y.jsx)(le, {
+                    (0, Y.jsx)(re, {
                       onClick: async () => {
                         (d(!0), c(!1), p(!1));
                         let e = `${y.PARTNER_BASE_URL}meetsteam/ajaxsubmitsurvey/${o}`,
@@ -4461,19 +4465,19 @@ function Mi(e) {
                         }
                         d(!1);
                       },
-                      children: O(`#Button_Submit`),
+                      children: M(`#Button_Submit`),
                     }),
                     u &&
-                      (0, Y.jsx)(R, {
+                      (0, Y.jsx)(z, {
                         size: `medium`,
                         position: `center`,
-                        string: O(`#Saving`),
+                        string: M(`#Saving`),
                       }),
-                    f && (0, Y.jsx)(`div`, { children: O(`#Button_Saved`) }),
+                    f && (0, Y.jsx)(`div`, { children: M(`#Button_Saved`) }),
                     s &&
                       (0, Y.jsx)(`div`, {
                         className: `wizbFzhGtBc-`,
-                        children: O(`#Error_ErrorCommunicatingWithNetwork`),
+                        children: M(`#Error_ErrorCommunicatingWithNetwork`),
                       }),
                   ],
                 }),
@@ -4497,13 +4501,13 @@ function Fi(e) {
   let t = Bi(),
     n = Vi(),
     r = Ri(),
-    { surveyGID: i } = _e(),
-    { bIsLoading: a, events: o } = De(t),
+    { surveyGID: i } = Ce(),
+    { bIsLoading: a, events: o } = Ee(t),
     [s, c] = (0, G.useMemo)(
       () => [
         n
           .map((e) => {
-            let t = new w(e.steamid);
+            let t = new C(e.steamid);
             if (r.has(t.GetAccountID())) {
               let e = r.get(t.GetAccountID());
               return JSON.parse(e[0].jsondata).partner_id;
@@ -4511,14 +4515,14 @@ function Fi(e) {
             return null;
           })
           .filter(Boolean),
-        n.map((e) => new w(e.steamid).GetAccountID()),
+        n.map((e) => new C(e.steamid).GetAccountID()),
       ],
       [r, n],
     ),
     l = xt(s),
     u = vt(c);
   return a || !l || !u
-    ? (0, Y.jsx)(R, { string: `Loading Event, Partner and User Info` })
+    ? (0, Y.jsx)(z, { string: `Loading Event, Partner and User Info` })
     : (0, Y.jsx)(Ii, {
         rgSurveyResults: n,
         mapAccountsToReg: r,
@@ -4536,7 +4540,7 @@ function Ii(e) {
       return (
         t.forEach((t) => {
           let r = JSON.parse(t.jsondata),
-            a = new w(t.steamid),
+            a = new C(t.steamid),
             o = { feedback: r.simple_response, accountid: a.GetAccountID() };
           if (n.has(a.GetAccountID())) {
             let t = n.get(a.GetAccountID()),
@@ -4582,13 +4586,13 @@ function Ii(e) {
       [],
     );
   return i
-    ? (0, Y.jsx)(C, {
+    ? (0, Y.jsx)(P, {
         children: (0, Y.jsxs)(`div`, {
           className: Ke,
           children: [
             (0, Y.jsx)(`div`, { className: Ue, children: `Survey Results` }),
             (0, Y.jsx)(`hr`, {}),
-            (0, Y.jsx)(E, {
+            (0, Y.jsx)(T, {
               id: `download-csv`,
               onClick: () =>
                 ft(
@@ -4617,7 +4621,7 @@ function Ii(e) {
           ],
         }),
       })
-    : (0, Y.jsx)(R, { string: O(`#Loading`) });
+    : (0, Y.jsx)(z, { string: M(`#Loading`) });
 }
 function Li(e) {
   return e.getValue()?.length > 0
@@ -4631,7 +4635,7 @@ function Ri() {
     return (
       e.forEach((e, n) => {
         e.forEach((e) => {
-          let r = new w(e.steamid);
+          let r = new C(e.steamid);
           (t.has(r.GetAccountID()) || t.set(r.GetAccountID(), []),
             (e.gidEvent = n),
             t.get(r.GetAccountID()).push(e));
@@ -4672,40 +4676,40 @@ var $ = {
 function Hi(e) {
   return (
     (0, G.useEffect)(() => {
-      Te.Init();
+      we.Init();
     }, []),
     (0, Y.jsx)(Ye, {
-      children: (0, Y.jsx)(we, {
-        basename: Ce() + `meetsteam/`,
-        children: (0, Y.jsxs)(ge, {
+      children: (0, Y.jsx)(xe, {
+        basename: be() + `meetsteam/`,
+        children: (0, Y.jsxs)(Se, {
           children: [
-            (0, Y.jsx)(M, {
+            (0, Y.jsx)(F, {
               exact: !0,
-              path: Se.DiagData(),
+              path: ye.DiagData(),
               render: (e) =>
                 (0, Y.jsx)(Ve, { ...e, strConfigID: `application_config` }),
             }),
-            (0, Y.jsx)(M, {
+            (0, Y.jsx)(F, {
               exact: !0,
               path: $.AdminDashboard(`:year(\\d+)`),
               component: pi,
             }),
-            (0, Y.jsx)(M, {
+            (0, Y.jsx)(F, {
               exact: !0,
               path: $.YearlySurvery(`:year(\\d+)`),
               component: bi,
             }),
-            (0, Y.jsx)(M, {
+            (0, Y.jsx)(F, {
               exact: !0,
               path: $.PostEventSurvey(`:surveyGID(\\d+)`),
               component: Mi,
             }),
-            (0, Y.jsx)(M, {
+            (0, Y.jsx)(F, {
               exact: !0,
               path: $.PostEventSurveyResults(`:surveyGID(\\d+)`),
               component: Fi,
             }),
-            (0, Y.jsx)(M, { component: He }),
+            (0, Y.jsx)(F, { component: He }),
           ],
         }),
       }),

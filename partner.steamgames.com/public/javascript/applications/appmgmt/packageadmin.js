@@ -9,24 +9,21 @@ import {
   tn as i,
   vt as a,
 } from "./chunk~de7f2df91c.js";
-import { I as o, N as s, Pt as c, r as l } from "./chunk~25a6634263.js";
-import { n as u } from "./chunk~68b7e78d68.js";
+import { Et as o, O as s, T as c } from "./chunk~25a6634263.js";
+import { n as l } from "./chunk~68b7e78d68.js";
+import { Gt as u, l as d, mn as f } from "./chunk~1fa4b8f2ff.js";
+import { c as p, o as ee } from "./chunk~c0bc1e08f9.js";
+import { C as m, lt as h } from "./chunk~31ad425656.js";
+import { i as g, n as _, r as te, t as v } from "./chunk~fa5480ab25.js";
+import { t as y } from "./chunk~bd90a5fce7.js";
+import { a as ne, r as b } from "./chunk~44f252525d.js";
+import { n as x, r as S } from "./chunk~95681666c7.js";
+import { n as re, t as ie } from "./chunk~baca8b8889.js";
+import { n as C } from "./chunk~a58194c5d9.js";
+import { t as w } from "./chunk~e53a8c8667.js";
+import { t as T } from "./chunk~cfd048ddd7.js";
 import {
-  Gt as d,
-  Xa as f,
-  da as p,
-  l as ee,
-  mn as m,
-} from "./chunk~1fa4b8f2ff.js";
-import { E as te, O as ne, a as h, r as g } from "./chunk~44f252525d.js";
-import { i as _, n as v, r as re, t as y } from "./chunk~fa5480ab25.js";
-import { n as b, t as x } from "./chunk~971d501580.js";
-import { n as ie, t as ae } from "./chunk~baca8b8889.js";
-import { n as S } from "./chunk~a58194c5d9.js";
-import { t as C } from "./chunk~e53a8c8667.js";
-import { t as w } from "./chunk~cfd048ddd7.js";
-import {
-  B as T,
+  B as ae,
   O as E,
   R as D,
   V as oe,
@@ -67,73 +64,73 @@ import {
 import { n as G, t as Ae } from "./chunk~44547eeba5.js";
 var K = {};
 ((K.arabic = () =>
-  f(() => import(`./chunk~72e54bbf6d.js`), [], import.meta.url)),
+  h(() => import(`./chunk~72e54bbf6d.js`), [], import.meta.url)),
   (K.brazilian = () =>
-    f(() => import(`./chunk~7d38a6f239.js`), [], import.meta.url)),
+    h(() => import(`./chunk~7d38a6f239.js`), [], import.meta.url)),
   (K.bulgarian = () =>
-    f(() => import(`./chunk~0cb5d08047.js`), [], import.meta.url)),
+    h(() => import(`./chunk~0cb5d08047.js`), [], import.meta.url)),
   (K.czech = () =>
-    f(() => import(`./chunk~d3bc43fe06.js`), [], import.meta.url)),
+    h(() => import(`./chunk~d3bc43fe06.js`), [], import.meta.url)),
   (K.danish = () =>
-    f(() => import(`./chunk~08b93d9833.js`), [], import.meta.url)),
+    h(() => import(`./chunk~08b93d9833.js`), [], import.meta.url)),
   (K.dutch = () =>
-    f(() => import(`./chunk~3277a723d7.js`), [], import.meta.url)),
+    h(() => import(`./chunk~3277a723d7.js`), [], import.meta.url)),
   (K.english = () =>
-    f(() => import(`./chunk~eef15573d1.js`), [], import.meta.url)),
+    h(() => import(`./chunk~eef15573d1.js`), [], import.meta.url)),
   (K.finnish = () =>
-    f(() => import(`./chunk~44b233b9b6.js`), [], import.meta.url)),
+    h(() => import(`./chunk~44b233b9b6.js`), [], import.meta.url)),
   (K.french = () =>
-    f(() => import(`./chunk~48e7fbf52b.js`), [], import.meta.url)),
+    h(() => import(`./chunk~48e7fbf52b.js`), [], import.meta.url)),
   (K.german = () =>
-    f(() => import(`./chunk~a6a4d58219.js`), [], import.meta.url)),
+    h(() => import(`./chunk~a6a4d58219.js`), [], import.meta.url)),
   (K.greek = () =>
-    f(() => import(`./chunk~6bf37ffed6.js`), [], import.meta.url)),
+    h(() => import(`./chunk~6bf37ffed6.js`), [], import.meta.url)),
   (K.hungarian = () =>
-    f(() => import(`./chunk~17f36570c2.js`), [], import.meta.url)),
+    h(() => import(`./chunk~17f36570c2.js`), [], import.meta.url)),
   (K.indonesian = () =>
-    f(() => import(`./chunk~3f3d307b96.js`), [], import.meta.url)),
+    h(() => import(`./chunk~3f3d307b96.js`), [], import.meta.url)),
   (K.italian = () =>
-    f(() => import(`./chunk~6b64079be4.js`), [], import.meta.url)),
+    h(() => import(`./chunk~6b64079be4.js`), [], import.meta.url)),
   (K.japanese = () =>
-    f(() => import(`./chunk~d7ea1f237e.js`), [], import.meta.url)),
+    h(() => import(`./chunk~d7ea1f237e.js`), [], import.meta.url)),
   (K.koreana = () =>
-    f(() => import(`./chunk~4d1bebe549.js`), [], import.meta.url)),
+    h(() => import(`./chunk~4d1bebe549.js`), [], import.meta.url)),
   (K.latam = () =>
-    f(() => import(`./chunk~9ccda940a0.js`), [], import.meta.url)),
+    h(() => import(`./chunk~9ccda940a0.js`), [], import.meta.url)),
   (K.malay = () =>
-    f(() => import(`./chunk~07f5a4f181.js`), [], import.meta.url)),
+    h(() => import(`./chunk~07f5a4f181.js`), [], import.meta.url)),
   (K.norwegian = () =>
-    f(() => import(`./chunk~e066ec9520.js`), [], import.meta.url)),
+    h(() => import(`./chunk~e066ec9520.js`), [], import.meta.url)),
   (K.polish = () =>
-    f(() => import(`./chunk~58f74549dd.js`), [], import.meta.url)),
+    h(() => import(`./chunk~58f74549dd.js`), [], import.meta.url)),
   (K.portuguese = () =>
-    f(() => import(`./chunk~67ed6ae02b.js`), [], import.meta.url)),
+    h(() => import(`./chunk~67ed6ae02b.js`), [], import.meta.url)),
   (K.romanian = () =>
-    f(() => import(`./chunk~3c16b9d264.js`), [], import.meta.url)),
+    h(() => import(`./chunk~3c16b9d264.js`), [], import.meta.url)),
   (K.russian = () =>
-    f(() => import(`./chunk~b02253d200.js`), [], import.meta.url)),
+    h(() => import(`./chunk~b02253d200.js`), [], import.meta.url)),
   (K.sc_schinese = () =>
-    f(() => import(`./chunk~d151670123.js`), [], import.meta.url)),
+    h(() => import(`./chunk~d151670123.js`), [], import.meta.url)),
   (K.schinese = () =>
-    f(() => import(`./chunk~a1d0326e7f.js`), [], import.meta.url)),
+    h(() => import(`./chunk~a1d0326e7f.js`), [], import.meta.url)),
   (K.spanish = () =>
-    f(() => import(`./chunk~16a07847ae.js`), [], import.meta.url)),
+    h(() => import(`./chunk~16a07847ae.js`), [], import.meta.url)),
   (K.swedish = () =>
-    f(() => import(`./chunk~357b1cfff4.js`), [], import.meta.url)),
+    h(() => import(`./chunk~357b1cfff4.js`), [], import.meta.url)),
   (K.tchinese = () =>
-    f(() => import(`./chunk~5ef106b2ab.js`), [], import.meta.url)),
+    h(() => import(`./chunk~5ef106b2ab.js`), [], import.meta.url)),
   (K.thai = () =>
-    f(() => import(`./chunk~8ccfdb83ff.js`), [], import.meta.url)),
+    h(() => import(`./chunk~8ccfdb83ff.js`), [], import.meta.url)),
   (K.turkish = () =>
-    f(() => import(`./chunk~cd7b153d6d.js`), [], import.meta.url)),
+    h(() => import(`./chunk~cd7b153d6d.js`), [], import.meta.url)),
   (K.ukrainian = () =>
-    f(() => import(`./chunk~7452856e2a.js`), [], import.meta.url)),
+    h(() => import(`./chunk~7452856e2a.js`), [], import.meta.url)),
   (K.vietnamese = () =>
-    f(() => import(`./chunk~1ae8105024.js`), [], import.meta.url)));
+    h(() => import(`./chunk~1ae8105024.js`), [], import.meta.url)));
 async function je(e) {
   if (K[e]) return await K[e]();
 }
-var q = te(je);
+var q = ee(je);
 function Me(e) {
   return q.Localize(`#CurrencyCodeDescription_${I(e)}`);
 }
@@ -147,13 +144,13 @@ function Ne(e) {
     n = z(t),
     r = q.Localize(`#Region_Pricing_Tooltip_${n}`);
   return (0, Y.jsxs)(`span`, {
-    children: [n, ` `, (0, Y.jsx)(m, { tooltip: r })],
+    children: [n, ` `, (0, Y.jsx)(f, { tooltip: r })],
   });
 }
 var Pe = { PriceEdit: (e) => `/packages/pricing/${e}` },
-  Z = n(c());
+  Z = n(o());
 function Fe(e, t, n) {
-  let r = _(),
+  let r = g(),
     a = V();
   return (0, J.useMemo)(() => {
     let o = [],
@@ -236,24 +233,24 @@ function Ie(e) {
   let n = `${t.PARTNER_BASE_URL}doc/finance/taxfaq`;
   return (0, Y.jsxs)(Y.Fragment, {
     children: [
-      (0, Y.jsxs)(b, {
+      (0, Y.jsxs)(S, {
         paddingBottom: `4`,
         children: [
-          (0, Y.jsx)(S, {
+          (0, Y.jsx)(C, {
             as: `p`,
             size: `4`,
             color: `text-body`,
             contrast: `subtitle`,
             children: W.Localize(`#SinglePricingPackage_Intro_1`),
           }),
-          (0, Y.jsx)(S, {
+          (0, Y.jsx)(C, {
             as: `p`,
             size: `4`,
             color: `text-body`,
             contrast: `subtitle`,
             children: W.Localize(`#SinglePricingPackage_Intro_2`),
           }),
-          (0, Y.jsx)(S, {
+          (0, Y.jsx)(C, {
             size: `4`,
             color: `text-body`,
             contrast: `subtitle`,
@@ -270,20 +267,20 @@ function Ie(e) {
           }),
         ],
       }),
-      (0, Y.jsx)(b, {
+      (0, Y.jsx)(S, {
         paddingBottom: `4`,
-        children: (0, Y.jsx)(S, {
+        children: (0, Y.jsx)(C, {
           children: W.LocalizeReact(
             `#SinglePricingPackage_Desc_2`,
-            (0, Y.jsx)(w, {
+            (0, Y.jsx)(T, {
               href: n,
               children: W.LocalizeReact(`#SinglePricingPackage_Desc_2_Link`),
             }),
           ),
         }),
       }),
-      (0, Y.jsx)(b, {
-        children: (0, Y.jsx)(S, {
+      (0, Y.jsx)(S, {
+        children: (0, Y.jsx)(C, {
           children: W.Localize(`#SinglePricingPackage_Desc_3`),
         }),
       }),
@@ -299,7 +296,7 @@ var Le = `wo2GzPtQoTA-`,
 function Q(e) {
   return e.getValue() == -1 || !e.getValue()
     ? `--`
-    : u(e.getValue(), e.row.original.eCurrencyCode);
+    : l(e.getValue(), e.row.original.eCurrencyCode);
 }
 function Ue(e) {
   let t = e.row.original;
@@ -311,7 +308,7 @@ function Ue(e) {
       [Re]: !n && t.nProposedPrice > t.nPublishedPrice,
       [ze]: !n && t.nProposedPrice < t.nPublishedPrice,
     }),
-    children: u(t.nProposedPrice, t.eCurrencyCode),
+    children: l(t.nProposedPrice, t.eCurrencyCode),
   });
 }
 function We(e) {
@@ -324,9 +321,9 @@ function Ge(e) {
       eRegionCode: i,
       eCurrencyCode: a,
     } = e.row.original,
-    { nPriceInCents: o, nProposedPriceInCents: s } = T(t, n),
-    c = _(),
-    l = v(),
+    { nPriceInCents: o, nProposedPriceInCents: s } = ae(t, n),
+    c = g(),
+    l = _(),
     u = L(1).toUpperCase(),
     d = j(t, u) || A(t, u) || M(t, u),
     { nGuidelinesLevel: f } = oe(l, c, d, a, i),
@@ -344,11 +341,11 @@ function Ke(e) {
         align: `start`,
         paddingBottom: `4`,
         children: [
-          (0, Y.jsx)(ie, {
+          (0, Y.jsx)(re, {
             href: `${t.PARTNER_BASE_URL}pricing/dashboard/?pn=${n}`,
             children: W.Localize(`#SinglePackagePricing_Right_Edit`),
           }),
-          (0, Y.jsx)(S, {
+          (0, Y.jsx)(C, {
             children: W.Localize(`#SinglePackagePricing_Right_Edit_desc`),
           }),
         ],
@@ -357,14 +354,14 @@ function Ke(e) {
         direction: `column`,
         paddingBottom: `4`,
         children: [
-          (0, Y.jsx)(C, {
+          (0, Y.jsx)(w, {
             size: `7`,
             children: W.Localize(`#SinglePackagePricing_Right_Help_Title`),
           }),
-          (0, Y.jsx)(S, {
+          (0, Y.jsx)(C, {
             children: W.Localize(`#SinglePackagePricing_Right_Help_Desc`),
           }),
-          (0, Y.jsx)(w, {
+          (0, Y.jsx)(T, {
             href: `${t.PARTNER_BASE_URL}doc/store/pricing`,
             children: W.Localize(`#SinglePackagePricing_Right_Link`),
           }),
@@ -373,13 +370,13 @@ function Ke(e) {
       (0, Y.jsxs)(x, {
         direction: `column`,
         children: [
-          (0, Y.jsx)(C, {
+          (0, Y.jsx)(w, {
             size: `7`,
             children: W.Localize(`#SinglePackagePricing_Right_FAQ`),
           }),
-          (0, Y.jsxs)(b, {
+          (0, Y.jsxs)(S, {
             children: [
-              (0, Y.jsx)(S, {
+              (0, Y.jsx)(C, {
                 size: `4`,
                 weight: `medium`,
                 children: W.Localize(
@@ -387,10 +384,10 @@ function Ke(e) {
                 ),
               }),
               (0, Y.jsx)(`br`, {}),
-              (0, Y.jsx)(S, {
+              (0, Y.jsx)(C, {
                 children: W.LocalizeReact(
                   `#SinglePackagePricing_Right_FAQ_switching_answer`,
-                  (0, Y.jsx)(w, {
+                  (0, Y.jsx)(T, {
                     href: `${t.PARTNER_BASE_URL}wizard/HelpWithPublishing?issueid=915`,
                     children: W.Localize(
                       `#SinglePackagePricing_Right_FAQ_switching_answer_link`,
@@ -408,9 +405,9 @@ function Ke(e) {
 function qe(e) {
   let { nPackageID: t } = e,
     n = D(t),
-    [i, a, s] = o(),
+    [i, a, o] = s(),
     c = ue(t),
-    [l, u] = (0, J.useState)(!1);
+    [l, f] = (0, J.useState)(!1);
   return n
     ? (0, Y.jsxs)(`div`, {
         className: r(Oe, be),
@@ -423,23 +420,23 @@ function qe(e) {
             className: ye,
             children: [
               (0, Y.jsx)(xe, { packageID: t, bShowCancel: !1 }),
-              (0, Y.jsx)(d, {
+              (0, Y.jsx)(u, {
                 onClick: a,
                 className: r(De),
-                children: p(`#PricingDashboard_CancelPriceProposal`),
+                children: m(`#PricingDashboard_CancelPriceProposal`),
               }),
               (0, Y.jsx)(N, {
                 active: i,
-                children: (0, Y.jsx)(ee, {
-                  strTitle: p(`#PricingDashboard_CancelPriceProposal`),
-                  strDescription: p(`#Dialog_AreYouSure`),
-                  closeModal: s,
+                children: (0, Y.jsx)(d, {
+                  strTitle: m(`#PricingDashboard_CancelPriceProposal`),
+                  strDescription: m(`#Dialog_AreYouSure`),
+                  closeModal: o,
                   onOK: async () => {
-                    (u(!0), await c(), u(!1), window.location.reload());
+                    (f(!0), await c(), f(!1), window.location.reload());
                   },
                   children:
                     l &&
-                    (0, Y.jsx)(P, { string: p(`#ImageUpload_Processing`) }),
+                    (0, Y.jsx)(P, { string: m(`#ImageUpload_Processing`) }),
                 }),
               }),
             ],
@@ -456,8 +453,8 @@ function Je(e) {
   let i = Ee(),
     a = Number.parseInt(t);
   return (
-    v(),
-    (0, Y.jsx)(l, {
+    _(),
+    (0, Y.jsx)(y, {
       children: (0, Y.jsxs)(ge, {
         fnBLocalChangesExist: r,
         fnWarnUser: i,
@@ -495,7 +492,7 @@ function Je(e) {
 }
 function Ye(e) {
   let { nPackageID: t, appids: n } = e,
-    r = v(),
+    r = _(),
     {
       rgCurrencyRows: i,
       rgRegionRows: a,
@@ -504,19 +501,19 @@ function Ye(e) {
     s = D(t),
     c = !!s,
     l = s?.eState == 4,
-    { fnApplyGuidelines: u } = y(O());
+    { fnApplyGuidelines: u } = v(O());
   (0, J.useEffect)(() => {
     le([t]);
   }, [t]);
   let d = [
     $.accessor(`nPublishedPrice`, {
-      header: p(`#PackagePricing_Col_CurPrice`),
+      header: m(`#PackagePricing_Col_CurPrice`),
       meta: { cellClassname: (0, Z.default)(Be) },
       size: 120,
       cell: Q,
     }),
     $.accessor(c ? `nProposedPrice` : `strPriceKey`, {
-      header: p(
+      header: m(
         l ? `#PackagePricing_Col_Approved` : `#PackagePricing_Col_Proposal`,
       ),
       meta: { cellClassname: (0, Z.default)(Ve) },
@@ -525,10 +522,10 @@ function Ye(e) {
     }),
     $.accessor(c ? `nProposedPrice` : `strPriceKey`, {
       id: `nMaxDiscount`,
-      header: p(`#PackagePricing_Col_MaxDiscount`),
+      header: m(`#PackagePricing_Col_MaxDiscount`),
       meta: {
         cellClassname: (0, Z.default)(He),
-        strHeaderTooltip: p(`#PackagePricing_Col_MaxDiscount_ttip`),
+        strHeaderTooltip: m(`#PackagePricing_Col_MaxDiscount_ttip`),
       },
       size: 150,
       cell: Ge,
@@ -560,7 +557,7 @@ function Ye(e) {
                       (0, Y.jsxs)(x, {
                         direction: `column`,
                         children: [
-                          (0, Y.jsx)(S, {
+                          (0, Y.jsx)(C, {
                             size: `3`,
                             children: W.Localize(
                               `#PricingDashboard_Select_Price`,
@@ -573,14 +570,14 @@ function Ye(e) {
                         direction: `column`,
                         align: `start`,
                         children: [
-                          (0, Y.jsxs)(S, {
+                          (0, Y.jsxs)(C, {
                             size: `3`,
                             children: [
-                              p(
+                              m(
                                 `#PricingDashboard_ApplyGuidelinesDialog_Context_Short`,
                               ),
-                              (0, Y.jsx)(m, {
-                                tooltip: p(
+                              (0, Y.jsx)(f, {
+                                tooltip: m(
                                   `#PricingDashboard_ApplyGuidelinesDialog_Context`,
                                 ),
                               }),
@@ -608,7 +605,7 @@ function Ye(e) {
                 ),
                 columns: [
                   $.accessor(`eCurrencyCode`, {
-                    header: p(`#PackagePricing_Col_Currency`),
+                    header: m(`#PackagePricing_Col_Currency`),
                     size: 200,
                     cell: X,
                   }),
@@ -627,12 +624,12 @@ function Ye(e) {
                 ),
                 columns: [
                   $.accessor(`eRegionCode`, {
-                    header: p(`#PackagePricing_Col_Region`),
+                    header: m(`#PackagePricing_Col_Region`),
                     size: 200,
                     cell: Ne,
                   }),
                   $.accessor(`eCurrencyCode`, {
-                    header: p(`#PackagePricing_Col_Currency`),
+                    header: m(`#PackagePricing_Col_Currency`),
                     size: 100,
                     cell: X,
                   }),
@@ -643,10 +640,10 @@ function Ye(e) {
                 stickyHeader: !0,
               }),
               o.length > 0 &&
-                (0, Y.jsx)(S, {
+                (0, Y.jsx)(C, {
                   as: `p`,
                   size: `2`,
-                  children: p(`#PackagePricing_CountryOverridesRemoved`),
+                  children: m(`#PackagePricing_CountryOverridesRemoved`),
                 }),
               o.length > 0 &&
                 (0, Y.jsx)(U, {
@@ -658,12 +655,12 @@ function Ye(e) {
                   ),
                   columns: [
                     $.accessor(`strCountryOverride`, {
-                      header: p(`#PackagePricing_Col_Country`),
+                      header: m(`#PackagePricing_Col_Country`),
                       size: 200,
                       cell: We,
                     }),
                     $.accessor(`eCurrencyCode`, {
-                      header: p(`#PackagePricing_Col_Currency`),
+                      header: m(`#PackagePricing_Col_Currency`),
                       size: 100,
                       cell: X,
                     }),
@@ -682,7 +679,7 @@ function Ye(e) {
 }
 function Xe(e) {
   let { usdRow: t } = e,
-    { fnApplyGuidelines: n } = y(O());
+    { fnApplyGuidelines: n } = v(O());
   return (0, Y.jsx)(B, {
     strButton: W.Localize(`#PricingDashboard_Select_Price_button`),
     strTooltip: W.Localize(`#PricingDashboard_Select_Price_button_ttip`),
@@ -698,19 +695,19 @@ function Xe(e) {
 }
 function Ze(e) {
   let { nPackageID: t, oPricingGuideline: n } = e,
-    [r, i, a] = o(),
-    c = s();
+    [r, i, a] = s(),
+    o = c();
   return (0, Y.jsxs)(Y.Fragment, {
     children: [
-      (0, Y.jsx)(ae, {
+      (0, Y.jsx)(ie, {
         onClick: i,
-        children: p(`#PricingDashboard_ApplyGuidelinesDialog_Button`),
+        children: m(`#PricingDashboard_ApplyGuidelinesDialog_Button`),
       }),
       (0, Y.jsx)(N, {
         active: r,
         children: (0, Y.jsx)(Te, {
           closeModal: a,
-          fnOnApply: c,
+          fnOnApply: o,
           singlePackage: !0,
         }),
       }),
@@ -719,11 +716,11 @@ function Ze(e) {
 }
 function Qe(e) {
   return (
-    J.use(ne()),
-    (0, Y.jsx)(h, {
-      children: (0, Y.jsxs)(re, {
+    J.use(p()),
+    (0, Y.jsx)(ne, {
+      children: (0, Y.jsxs)(te, {
         children: [
-          (0, Y.jsx)(g, {
+          (0, Y.jsx)(b, {
             path: Pe.PriceEdit(`:packageid`),
             children: (0, Y.jsx)(pe, {
               config: {
@@ -731,7 +728,7 @@ function Qe(e) {
               },
             }),
           }),
-          (0, Y.jsx)(g, { component: me }),
+          (0, Y.jsx)(b, { component: me }),
         ],
       }),
     })
