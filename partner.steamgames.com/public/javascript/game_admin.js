@@ -113,6 +113,13 @@ function AddDraggableImageGroup( itemID, container, processing, dataPath )
 				if ( !bSuccess )
 					alert( 'Failed to update' );
 
+				// the form inputs are named by index, so reload to pick up the new order (or restore the old one on failure)
+				if ( dataPath == 'assets/screenshots' )
+				{
+					ReloadScreenshotsTab();
+					return;
+				}
+
 				processing.removeClass( 'screenshotprocessing' );
 			};
 
@@ -139,12 +146,10 @@ function DeleteScreenshot( itemID, sortableID, processingID )
 		}
 		else
 		{
-			var sortable = jQuery( sortableID );
-			var sortableParent = sortable.parent();
-			sortable.remove();
-			var sortableChildren = sortableParent.find( '.screenshot_actual' );
-			if ( sortableChildren.length == 0 )
-				sortableParent.text( 'No screenshots have been uploaded' );
+			// the server renumbers the remaining screenshots and the form inputs are named by index, so reload to
+			// pick up the new indices rather than saving fields to the wrong (or a nonexistent) screenshot
+			ReloadScreenshotsTab();
+			return;
 		}
 
 		jQuery( processingID ).removeClass( 'screenshotprocessing' );
@@ -156,6 +161,29 @@ function DeleteScreenshot( itemID, sortableID, processingID )
 
 	jQuery( processingID ).addClass( 'screenshotprocessing' );
 	SubmitQuickMessageUpdateAjax( 'https://partner.steamgames.com/admin/game/quickupdateajax/' + itemID, params, onComplete );
+}
+
+// reload the edit page scrolled to the screenshots list, keeping the alt asset params
+function ReloadScreenshotsTab()
+{
+	var url = new URL( window.location );
+	url.searchParams.set( 'activetab', 'tab_graphicalassets' );
+	url.searchParams.set( 'subtab', 'screenshots' );
+	url.hash = 'screenshot_container';
+
+	if ( url.pathname === window.location.pathname && url.search === window.location.search )
+	{
+		// only the hash differs, so assigning window.location would just scroll without reloading. Reload instead, and
+		// turn off scroll restoration so the browser jumps to the anchor rather than the old scroll position.
+		window.history.replaceState( window.history.state, '', url );
+		if ( 'scrollRestoration' in window.history )
+			window.history.scrollRestoration = 'manual';
+		window.location.reload();
+	}
+	else
+	{
+		window.location = url;
+	}
 }
 
 // known screenshots

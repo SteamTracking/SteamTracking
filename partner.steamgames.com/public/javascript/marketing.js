@@ -256,6 +256,8 @@ function SubmitQuickMessageUpdate( rgFields )
 	var updateForm = $('quick_message_update');
 	if ( $('activetab') )
 		updateForm.appendChild( new Element('input', {type: 'hidden', name: 'activetab', value: $('activetab').value}));
+	if ( $('subtab') && $('subtab').value )
+		updateForm.appendChild( new Element('input', {type: 'hidden', name: 'subtab', value: $('subtab').value}));
 	for (var key in rgFields )
 	{
 		updateForm.appendChild( new Element( 'input', {type: 'hidden', name: key, value: rgFields[key]} ) );

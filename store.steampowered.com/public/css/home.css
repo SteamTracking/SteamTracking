@@ -4876,7 +4876,11 @@ html.responsive .salerow3 .sale_capsule:nth-child(3) {
 }
 
 .hero_capsule .hero_video {
+	display: block;
 	width: 100%;
+	height: 100%;
+	object-fit: contain;
+	background: #000000;
 }
 
 .hero_capsule.valveindex .franchise_game.single {
