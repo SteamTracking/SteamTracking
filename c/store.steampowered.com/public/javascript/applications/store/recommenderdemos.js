@@ -340,7 +340,6 @@ var _ = (_) => {
             max_sales: 5,
             max_apps: 5,
             accountid: _.nAccountID,
-            include_creator_homes: 1,
           };
           try {
             let _ = await _.default.get(

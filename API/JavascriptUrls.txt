@@ -1961,6 +1961,7 @@ https://help.steampowered.com/ticketmaster/AjaxClaimTicketCategory/
 https://help.steampowered.com/ticketmaster/AjaxClaimTicketCategoryForReview/
 https://help.steampowered.com/ticketmaster/AjaxCompletedProcess/
 https://help.steampowered.com/ticketmaster/AjaxDeleteAttachment
+https://help.steampowered.com/ticketmaster/AjaxDeleteProcessAttachment
 https://help.steampowered.com/ticketmaster/AjaxDeleteQuickTextExport/
 https://help.steampowered.com/ticketmaster/AjaxFindSimilarTickets/${strReferenceCode}
 https://help.steampowered.com/ticketmaster/AjaxFindUser

@@ -1952,6 +1952,28 @@ function DeleteAttachment( strRefCode, strAttachmentID )
 	});
 }
 
+function DeleteProcessAttachment( elem, strAttachmentID )
+{
+	ShowConfirmDialog( 'Ticketmaster', 'Are you sure you want to delete this attachment?', 'Delete', 'Cancel' )
+	.done( function()
+	{
+		$J.ajax({
+			type: "POST",
+			url: "https://help.steampowered.com/ticketmaster/AjaxDeleteProcessAttachment",
+			data: { attachment_id: strAttachmentID }
+		})
+		.fail( function()
+		{
+			ShowAlertDialog( 'Ticketmaster', 'An error occurred trying to handle that request. Please give us a few minutes and try again.' );
+		})
+		.done( function()
+		{
+			// removed in place rather than reloading, so an unsaved report on the ticket page isn't lost
+			$J( elem ).closest( '.fileCard' ).remove();
+		});
+	});
+}
+
 var CreateTicket = {
 	m_nLastKeyPressTimeMS: null,
 	m_nAppID:0,

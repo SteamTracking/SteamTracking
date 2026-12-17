@@ -280,12 +280,7 @@ var J = (e) => {
     return (
       S.useEffect(() => {
         (async () => {
-          let t = {
-            max_sales: 5,
-            max_apps: 5,
-            accountid: e.nAccountID,
-            include_creator_homes: 1,
-          };
+          let t = { max_sales: 5, max_apps: 5, accountid: e.nAccountID };
           try {
             let e = await C.default.get(
               `${f.STORE_BASE_URL}recommenderdemos/getcreatorsales`,
