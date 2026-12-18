@@ -3534,6 +3534,7 @@ function _(_) {
       highlight: _,
       description: _.data,
       appid: _,
+      asset: _.assetProperties,
       actions: _,
       buyerPrice: _,
       sellerPrice: _,
@@ -3584,6 +3585,7 @@ function _(_) {
   let {
     highlight: _,
     appid: _,
+    asset: _,
     description: _,
     buyerPrice: _,
     sellerPrice: _,
@@ -3597,12 +3599,18 @@ function _(_) {
     alignItems: `center`,
     justifyItems: `center`,
     children: [
-      (0, _.jsx)(_, {
-        justifySelf: `start`,
-        children: (0, _.jsx)(_, {
-          appid: _,
-          description: _,
-        }),
+      (0, _.jsxs)(_, {
+        justifySelf: `stretch`,
+        children: [
+          (0, _.jsx)(_, {
+            appid: _,
+            description: _,
+          }),
+          (0, _.jsx)(_, {
+            appid: _,
+            asset: _,
+          }),
+        ],
       }),
       (0, _.jsx)(_, {
         textAlign: `center`,
@@ -3633,6 +3641,7 @@ function _(_) {
   let {
     highlight: _,
     appid: _,
+    asset: _,
     description: _,
     buyerPrice: _,
     sellerPrice: _,
@@ -3646,14 +3655,20 @@ function _(_) {
     alignItems: `center`,
     justifyItems: `center`,
     children: [
-      (0, _.jsx)(_, {
-        justifySelf: `start`,
+      (0, _.jsxs)(_, {
+        justifySelf: `stretch`,
         gridColumn: `1 / -1`,
-        children: (0, _.jsx)(_, {
-          compact: !0,
-          appid: _,
-          description: _,
-        }),
+        children: [
+          (0, _.jsx)(_, {
+            compact: !0,
+            appid: _,
+            description: _,
+          }),
+          (0, _.jsx)(_, {
+            appid: _,
+            asset: _,
+          }),
+        ],
       }),
       (0, _.jsx)(_, {
         textAlign: `center`,
@@ -3680,6 +3695,24 @@ function _(_) {
       }),
     ],
   });
+}
+function _(_) {
+  let { appid: _, asset: _ } = _,
+    _ = _?.asset_properties ?? [],
+    _ = _?.asset_accessories ?? [];
+  return _.length == 0 && _.length == 0
+    ? null
+    : (0, _.jsx)(_, {
+        direction: `column`,
+        gap: `1`,
+        marginTop: `1`,
+        minWidth: `0`,
+        children: (0, _.jsx)(_, {
+          appid: _,
+          properties: _,
+          accessories: _,
+        }),
+      });
 }
 function _(_) {
   let { children: _, ..._ } = _;

@@ -6,7 +6,7 @@ import { _ } from "./chunk~c55709d290.js";
 import { _ } from "./chunk~eefd71512b.js";
 import { _, _, _, _, _, _, _, _ } from "./chunk~6110f63e8e.js";
 import "./chunk~8e34816c9e.js";
-import { _, _, _, _, _, _, _, _ } from "./chunk~5ff8b33a2d.js";
+import { _, _, _, _, _, _ } from "./chunk~5ff8b33a2d.js";
 var _ = _(_()),
   _ = _(_()),
   _ = _();
@@ -148,19 +148,20 @@ function _(_) {
               })
             : `Please review and update your verification information.`,
       }),
-      (0, _.jsxs)(`div`, {
-        className: _,
-        children: [
-          (0, _.jsx)(`div`, {
-            className: _,
-            children: `Details`,
-          }),
-          (0, _.jsx)(`div`, {
-            className: _,
-            children: _?.moderationComment,
-          }),
-        ],
-      }),
+      !!_?.moderationComment &&
+        (0, _.jsxs)(`div`, {
+          className: `_9R2sb46knrc-`,
+          children: [
+            (0, _.jsx)(`div`, {
+              className: `trbOp08-2j4-`,
+              children: `Details`,
+            }),
+            (0, _.jsx)(`div`, {
+              className: `qoxPkj-n-8A-`,
+              children: _?.moderationComment,
+            }),
+          ],
+        }),
       _ &&
         (0, _.jsx)(`div`, {
           className: `_9R2sb46knrc-`,

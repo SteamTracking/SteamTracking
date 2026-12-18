@@ -30,27 +30,25 @@ import {
   c as b,
   d as x,
   f as S,
-  g as C,
-  l as w,
-  m as T,
-  s as E,
-  u as D,
+  m as C,
+  s as w,
+  u as T,
 } from "./chunk~5ff8b33a2d.js";
-var O = i(e()),
-  k = i(l()),
-  A = o();
-function j() {
-  let [e] = (0, O.useState)(t(`deadlines`, `application_config`)),
-    [n] = (0, O.useState)(t(`publisher_name`, `application_config`)),
-    [r] = (0, O.useState)(parseInt(t(`publisher_id`, `application_config`))),
-    [i] = (0, O.useState)(
+var E = i(e()),
+  D = i(l()),
+  O = o();
+function k() {
+  let [e] = (0, E.useState)(t(`deadlines`, `application_config`)),
+    [n] = (0, E.useState)(t(`publisher_name`, `application_config`)),
+    [r] = (0, E.useState)(parseInt(t(`publisher_id`, `application_config`))),
+    [i] = (0, E.useState)(
       parseInt(t(`publisher_onboarded`, `application_config`)),
     );
   return [e, n, r, i];
 }
-function M(e) {
-  let [t, n, r, i] = j(),
-    [o, s] = O.useMemo(() => {
+function A(e) {
+  let [t, n, r, i] = k(),
+    [o, s] = E.useMemo(() => {
       if (!t) return [void 0, !1];
       let e = [...t];
       return (
@@ -58,32 +56,32 @@ function M(e) {
         [e, e.length > 0 && !!e.find((e) => e.data.status == 0)]
       );
     }, [t]);
-  return (0, A.jsx)(c, {
-    children: (0, A.jsx)(`div`, {
+  return (0, O.jsx)(c, {
+    children: (0, O.jsx)(`div`, {
       className: v,
-      children: (0, A.jsxs)(`div`, {
+      children: (0, O.jsxs)(`div`, {
         className: g,
         children: [
-          (0, A.jsxs)(`div`, {
+          (0, O.jsxs)(`div`, {
             className: h,
             children: [
-              (0, A.jsxs)(`div`, {
+              (0, O.jsxs)(`div`, {
                 className: a(y, _),
                 children: [
                   `Steamworks Identity Verification`,
-                  (0, A.jsx)(`div`, { className: S, children: n }),
+                  (0, O.jsx)(`div`, { className: S, children: n }),
                 ],
               }),
               !s &&
-                (0, A.jsx)(`div`, {
+                (0, O.jsx)(`div`, {
                   className: `U-DQ8MEfWkw-`,
                   children: `This identity verification requirement is closed`,
                 }),
               s &&
                 o.length > 0 &&
                 o.map((e, t) =>
-                  (0, A.jsx)(
-                    P,
+                  (0, O.jsx)(
+                    M,
                     {
                       requirement: { deadline: e, index: t, onboarded: i != 0 },
                     },
@@ -92,31 +90,31 @@ function M(e) {
                 ),
             ],
           }),
-          (0, A.jsxs)(`div`, {
+          (0, O.jsxs)(`div`, {
             className: f,
             children: [
-              (0, A.jsx)(`div`, { className: a(y, _) }),
-              (0, A.jsxs)(`div`, {
+              (0, O.jsx)(`div`, { className: a(y, _) }),
+              (0, O.jsxs)(`div`, {
                 className: p,
                 children: [
-                  (0, A.jsx)(`div`, {
+                  (0, O.jsx)(`div`, {
                     className: m,
                     children: `Important Notice`,
                   }),
-                  (0, A.jsx)(`div`, {
+                  (0, O.jsx)(`div`, {
                     className: void 0,
                     children: `Information in this document does not constitute tax, legal, or other professional advice. If you have other questions, please contact your tax, legal, or other professional advisor.`,
                   }),
                 ],
               }),
-              (0, A.jsxs)(`div`, {
+              (0, O.jsxs)(`div`, {
                 className: p,
                 children: [
-                  (0, A.jsx)(`div`, {
+                  (0, O.jsx)(`div`, {
                     className: m,
                     children: `Third-party KYC vendor`,
                   }),
-                  (0, A.jsx)(`div`, {
+                  (0, O.jsx)(`div`, {
                     className: void 0,
                     children: `Valve uses a third-party KYC provider for KYC information collection and verification.`,
                   }),
@@ -129,57 +127,64 @@ function M(e) {
     }),
   });
 }
-var N = {
+var j = {
   ADDITIONAL_DOCUMENT_REQUIRED: `Additional documents are required`,
   ADDITIONAL_DATA_REQUIRED: `Additional data is required to complete identity verification`,
   COMPANY_INCORRECT_DATA: `Data about the company is incorrect`,
   UNSATISFACTORY_PHOTOS: `There are issues with the uploaded photos`,
   WRONG_ADDRESS: `The address in the documents does not match the address provided`,
 };
-function P(e) {
+function M(e) {
   let { requirement: t } = e,
     n = JSON.parse(t.deadline.data.description_jsondata),
     r = t.deadline.data.status == 0,
-    i = (n?.labels ?? []).map((e) => N[e]).filter((e) => !!e);
-  return (0, A.jsxs)(`div`, {
+    i = (n?.labels ?? []).map((e) => j[e]).filter((e) => !!e);
+  return (0, O.jsxs)(`div`, {
     className: a(x, p),
     children: [
-      (0, A.jsx)(`div`, {
-        className: E,
-        children: (0, A.jsx)(`div`, {
+      (0, O.jsx)(`div`, {
+        className: w,
+        children: (0, O.jsx)(`div`, {
           className: b,
           children: `Your identity verification requires attention`,
         }),
       }),
-      (0, A.jsx)(`div`, {
-        className: T,
+      (0, O.jsx)(`div`, {
+        className: C,
         children:
           i.length > 0
-            ? (0, A.jsx)(`ul`, {
-                children: i.map((e) => (0, A.jsx)(`li`, { children: e }, e)),
+            ? (0, O.jsx)(`ul`, {
+                children: i.map((e) => (0, O.jsx)(`li`, { children: e }, e)),
               })
             : `Please review and update your verification information.`,
       }),
-      (0, A.jsxs)(`div`, {
-        className: T,
-        children: [
-          (0, A.jsx)(`div`, { className: C, children: `Details` }),
-          (0, A.jsx)(`div`, { className: w, children: n?.moderationComment }),
-        ],
-      }),
-      r &&
-        (0, A.jsx)(`div`, {
+      !!n?.moderationComment &&
+        (0, O.jsxs)(`div`, {
           className: `_9R2sb46knrc-`,
-          children: (0, A.jsx)(F, { requirement: t }),
+          children: [
+            (0, O.jsx)(`div`, {
+              className: `trbOp08-2j4-`,
+              children: `Details`,
+            }),
+            (0, O.jsx)(`div`, {
+              className: `qoxPkj-n-8A-`,
+              children: n?.moderationComment,
+            }),
+          ],
+        }),
+      r &&
+        (0, O.jsx)(`div`, {
+          className: `_9R2sb46knrc-`,
+          children: (0, O.jsx)(N, { requirement: t }),
         }),
     ],
   });
 }
-function F(e) {
+function N(e) {
   let { requirement: t } = e,
-    [i, a] = (0, O.useState)(``),
-    [o, c] = (0, O.useState)(!1),
-    l = (0, O.useCallback)(async () => {
+    [i, a] = (0, E.useState)(``),
+    [o, c] = (0, E.useState)(!1),
+    l = (0, E.useCallback)(async () => {
       a(``);
       let { partnerid: e, gid: i } = t.deadline?.data ?? {};
       if (!e) {
@@ -190,7 +195,7 @@ function F(e) {
         s = new FormData();
       (s.append(`sessionid`, r()), c(!0));
       try {
-        let e = await k.default.post(o, s, { withCredentials: !0 });
+        let e = await D.default.post(o, s, { withCredentials: !0 });
         e?.status == 200 && e.data?.success == 1 && e.data.url
           ? window.open(e.data.url, `_blank`) ||
             a(
@@ -202,17 +207,17 @@ function F(e) {
       }
       c(!1);
     }, [t]);
-  return (0, A.jsxs)(A.Fragment, {
+  return (0, O.jsxs)(O.Fragment, {
     children: [
-      !!i && (0, A.jsx)(`div`, { className: `l2vAMaOL2lg-`, children: i }),
-      (0, A.jsx)(s, {
+      !!i && (0, O.jsx)(`div`, { className: `l2vAMaOL2lg-`, children: i }),
+      (0, O.jsx)(s, {
         disabled: o,
         onClick: l,
-        className: D,
+        className: T,
         children: o ? `Opening Interview` : `Open Interview`,
       }),
       o &&
-        (0, A.jsx)(d, {
+        (0, O.jsx)(d, {
           size: `small`,
           position: `center`,
           string: `Please wait, contacting our third-party identity verification provider...`,
@@ -220,4 +225,4 @@ function F(e) {
     ],
   });
 }
-export { M as default };
+export { A as default };

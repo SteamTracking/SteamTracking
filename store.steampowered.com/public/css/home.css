@@ -954,6 +954,8 @@ body.v7 .carousel_container.paging_capsules .carousel_items.hero_row > * {
 	gap: 16px;
 }
 
+@media screen and (min-width: 911px)
+{
 html:not( .GamepadMode ) body.v7 .carousel_container.paging_capsules .carousel_items.hero_row > * {
 	width: 100%;
 }
@@ -965,6 +967,7 @@ html:not( .GamepadMode ) .hero_capsule {
 }
 html:not( .GamepadMode ) .hero_capsule img.hero_capsule_img {
 	width: 100%;
+}
 }
 
 /* Add space for arrows */

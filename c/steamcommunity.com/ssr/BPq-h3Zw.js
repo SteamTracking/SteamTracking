@@ -1503,11 +1503,12 @@ function _(_) {
     : `80, 80, 80`;
 }
 function _(_) {
-  let { itemDescription: _ } = _,
+  let { itemDescription: _, asset: _ } = _,
     _ = _(_),
     _ = _.Item(_.appid, _.market_bucket_group_id || _.market_hash_name);
   return (0, _.jsx)(_, {
     description: _,
+    asset: _,
     bMouseOnly: !0,
     children: (0, _.jsx)(_, {
       aspectRatio: `1/1`,
@@ -1632,7 +1633,7 @@ var _ = {
   textOverflow: `ellipsis`,
 };
 function _(_) {
-  let { itemDescription: _, truncate: _ } = _,
+  let { itemDescription: _, truncate: _, asset: _ } = _,
     _ = _.Item(_.appid, _.market_bucket_group_id || _.market_hash_name);
   return (0, _.jsxs)(_, {
     direction: `column`,
@@ -1642,6 +1643,7 @@ function _(_) {
     children: [
       (0, _.jsx)(_, {
         description: _,
+        asset: _,
         bMouseOnly: !0,
         children: (0, _.jsx)(_, {
           description: _,
