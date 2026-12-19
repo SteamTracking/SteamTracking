@@ -49,13 +49,11 @@
 .CB81WjWbW98- .hSnGOSK6hJU- a {
   vertical-align: middle;
   white-space: nowrap;
+  color: inherit;
   flex-direction: row;
   align-items: center;
   text-decoration: none;
   display: inline-flex;
-}
-.CB81WjWbW98- .hSnGOSK6hJU- a:visited {
-  color: inherit;
 }
 .CB81WjWbW98- .Vj4E9TPa-ME- {
   margin-inline-start: 3px;

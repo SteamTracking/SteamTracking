@@ -1625,7 +1625,6 @@ function Kn(e) {
     children: [
       (0, B.jsx)(Ce, {
         as: `div`,
-        align: `center`,
         className: mn,
         children: z.LocalizeReact(`#Cart_GifteeHint_Wishlist`, g),
       }),

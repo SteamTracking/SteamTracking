@@ -3059,13 +3059,8 @@ function CheckFriendDisplay()
 	{
 		if ( $('send_via_email') )
 		{
-			if ( IsRadioButtonChecked( 'send_via_email' ) )
+			if ( !IsRadioButtonChecked( 'send_via_email' ) )
 			{
-				$( 'email_input' ).disabled = false;
-			}
-			else
-			{
-				$( 'email_input' ).disabled = true;
 				$( 'email_input' ).value = '';
 			}
 		}
@@ -3076,6 +3071,12 @@ function CheckFriendDisplay()
 	}
 }
 
+
+function SelectEmailGiftOption()
+{
+	if ( !IsRadioButtonChecked( 'send_via_email' ) )
+		$( 'send_via_email' ).click();
+}
 
 function SelectGiftRecipient( id, name )
 {
@@ -5462,7 +5463,8 @@ function SetTabEnabled( tab_name, bResetTab )
 				if ( rgFocusOnTabSelect && rgFocusOnTabSelect[curTab] )
 				{
 										try {
-						$( rgFocusOnTabSelect[curTab] ).focus();
+						if ( rgFocusOnTabSelect[curTab] != 'email_input' || IsRadioButtonChecked( 'send_via_email' ) )
+							$( rgFocusOnTabSelect[curTab] ).focus();
 					} catch(e) {
 											}
 				}
@@ -6712,10 +6714,15 @@ function ShowMatchingFriends( parentId, childClass, attr, val ) {
 	if (term) {
 		$J('#' + parentId + '>.' + childClass + ':not([' + attr + '*="' + term + '"])').hide();
 	}
+
+	var bNoMatches = term && !$J('#' + parentId + '>.' + childClass + '[' + attr + '*="' + term + '"]').length;
+	$J('#' + parentId + '_no_match').toggle( !!bNoMatches );
 }
 
 function ClearFriendsSearch () {
 	document.getElementById("seach_friends").value = "";
 	ShowMatchingFriends( 'friends_chooser', 'friend_block', 'data-search', $J('#seach_friends').val() );
+	document.getElementById("clear_friends_search").disabled = true;
+	document.getElementById("seach_friends").focus();
 }
 

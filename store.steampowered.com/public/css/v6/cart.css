@@ -142,6 +142,29 @@ body.v6 .checkout_content_box h2
 	margin-bottom: 8px;
 }
 
+html:not(.GamepadMode) .checkout_tab h3.tab_header,
+html:not(.GamepadMode) .checkout_tab h2.tab_header,
+html:not(.GamepadMode) .checkout_tab h2.purchase_confirmation_title,
+html:not(.GamepadMode) .checkout_tab h2.purchase_receipt_title,
+html:not(.GamepadMode) .checkout_tab h2.checkout_pending_purchase_title,
+html:not(.GamepadMode) #send_gift_success h2,
+html:not(.GamepadMode) #unsend_gift_success h2,
+html:not(.GamepadMode) #gift_tracking_description h2
+{
+	font-size: 28px;
+	font-weight: 700;
+	text-transform: none;
+	letter-spacing: normal;
+}
+
+html:not(.GamepadMode) .checkout_tab h2.purchase_receipt_title,
+html:not(.GamepadMode) #gift_tracking_description h2
+{
+	font-size: 20px;
+	margin-bottom: 0;
+	padding-bottom: 0;
+}
+
 .checkout_content_box a
 {
 	color: #FFFFFF;
@@ -186,6 +209,14 @@ body.v6 .checkout_content_box h2
 img.payment_method_logo {
 	display: block;
 	float: inline-start;
+}
+
+html:not(.GamepadMode) img.payment_method_logo {
+	cursor: pointer;
+}
+
+html:not(.GamepadMode) img.payment_method_logo:hover {
+	filter: brightness( 1.2 );
 }
 
 .checkout_content_box.method {
@@ -940,7 +971,7 @@ body.v6 .cart_digital_notice_ctn h2
 
 #checkout_header .content {
 	position: relative;
-	max-width: 940px;
+	max-width: 1200px;
 	min-height: 104px;
 	margin: 0 auto;
 	padding: 0 2%;
@@ -1849,8 +1880,56 @@ label.send_choice_txt {
 	color: #ffffff;
 }
 
+html:not(.GamepadMode) label.send_choice_txt {
+	font-weight: 500;
+}
+
 .send_choice_inner {
 	padding-inline-start: 17px;
+}
+
+html:not(.GamepadMode) div:has(> .send_choice_radio) {
+	display: grid;
+	grid-template-columns: auto 1fr;
+	column-gap: 4px;
+	align-items: baseline;
+}
+
+html:not(.GamepadMode) div:has(> .send_choice_radio) > * {
+	grid-column: 1 / -1;
+}
+
+html:not(.GamepadMode) div:has(> .send_choice_radio) > .send_choice_radio {
+	grid-column: 1;
+}
+
+html:not(.GamepadMode) div:has(> .send_choice_radio) > label.send_choice_txt {
+	grid-column: 2;
+}
+
+html:not(.GamepadMode) .search_friends_ctn {
+	padding-bottom: 10px;
+}
+
+html:not(.GamepadMode) #seach_friends::placeholder {
+	font-style: italic;
+	font-size: 14px;
+	color: #6b7378;
+}
+
+html:not(.GamepadMode) .send_by_steam_only_description {
+	display: none;
+}
+
+html:not(.GamepadMode) .friends_chooser_description {
+	padding-bottom: 4px;
+	font-weight: 500;
+}
+
+html:not(.GamepadMode) label[for="email_input"] {
+	display: inline-block;
+	padding-top: 20px;
+	font-weight: 500;
 }
 
 .cart_send_choice_rule {
@@ -1907,6 +1986,17 @@ label.send_choice_txt {
 	overflow: auto;
 	overflow-x: hidden;
 	position: relative;
+}
+
+#friends_chooser_no_match {
+	position: absolute;
+	inset: 0;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	font-size: 14px;
+	color: #c6d4df;
+	background-color: rgba( 0, 0, 0, 0.2 );
 }
 
 #friends_chooser .friend_block {
@@ -1988,6 +2078,24 @@ label.send_choice_txt {
 	opacity: 0.5;
 }
 
+html:not(.GamepadMode) #friends_chooser .friend_block {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	align-content: center;
+	padding-bottom: 3px;
+}
+
+html:not(.GamepadMode) #friends_chooser .friend_block .friend_ownership_info {
+	flex: 1 1 auto;
+}
+
+html:not(.GamepadMode) #friends_chooser .friend_block .friend_block_radio,
+html:not(.GamepadMode) #friends_chooser .friend_block .friend_block_avatar {
+	top: 50%;
+	transform: translateY(-50%);
+}
+
 .gift_tradable_time_notice {
 	font-size: 11px;
 	margin-top: 16px;
@@ -2005,6 +2113,14 @@ label.send_choice_txt {
 .gift_note_form_area {
 	background: rgba( 0, 0, 0, 0.2 );
 	padding: 16px;
+}
+
+html:not(.GamepadMode) .gift_note_form_area label {
+	font-size: 12px;
+}
+
+html:not(.GamepadMode) #gift_sentiment_dselect_container button.trigger {
+	font-size: 14px;
 }
 
 /* checkout - payment method */
@@ -3167,6 +3283,18 @@ body.checkout .block .block_content {
 	html.responsive body.checkout .rightcol {
 		max-width: 616px;
 		margin: 0 auto;
+	}
+
+	html.responsive:not(.GamepadMode) #col_right_gift_recipient,
+	html.responsive:not(.GamepadMode) #col_right_gift_note,
+	html.responsive:not(.GamepadMode) #col_right_gift_recipient .block_content,
+	html.responsive:not(.GamepadMode) #col_right_gift_note .block_content {
+		background: none;
+	}
+
+	html.responsive:not(.GamepadMode) #col_right_gift_recipient .block_header,
+	html.responsive:not(.GamepadMode) #col_right_gift_note .block_header {
+		display: none;
 	}
 
 	html.responsive .checkout_tab .form_right {

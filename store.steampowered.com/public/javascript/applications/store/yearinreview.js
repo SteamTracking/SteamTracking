@@ -12074,24 +12074,25 @@ function ST(e) {
     r = X(),
     i = t.GetPlayTimeStats().total_stats,
     a = i.controller_playtime_percentagex100,
-    o = !1;
-  a > 7e3 && (o = !0);
-  let s = xT(i);
+    o = i.controller_sessions,
+    s = !1;
+  a > 7e3 && (s = !0);
+  let c = xT(i);
   return (0, B.jsxs)(Tn, {
     rootMargin: `0px 0px 100% 0px`,
     children: [
-      !!s.bDeck &&
+      !!c.bDeck &&
         (0, B.jsx)($, {
           className: (0, z.default)(Q.Section, Q.Deck),
           children: (0, B.jsx)(yT, { userYearInReview: t, nYear: n }),
         }),
-      !!s.bSteamMachine &&
+      !!c.bSteamMachine &&
         (0, B.jsx)($, {
           className: (0, z.default)(Q.Section, Q.SteamMachine),
           bPauseAnimationsOffscreen: !0,
           children: (0, B.jsx)(bT, { userYearInReview: t }),
         }),
-      !!s.bVR &&
+      !!c.bVR &&
         (0, B.jsx)($, {
           className: (0, z.default)(Q.Section, Q.VR),
           children: (0, B.jsx)(Ax, {
@@ -12102,14 +12103,14 @@ function ST(e) {
             subTitle: void 0,
           }),
         }),
-      a > 1e3 &&
+      (a > 1e3 || (a >= 100 && o >= 10)) &&
         (0, B.jsx)($, {
           className: (0, z.default)(Q.Section, Q.Controller),
           children: (0, B.jsx)(Ax, {
             category: `controller`,
             userYearInReview: t,
             title: r(
-              o ? `#YIR_TopGames_controllerMost` : `#YIR_TopGames_controller`,
+              s ? `#YIR_TopGames_controllerMost` : `#YIR_TopGames_controller`,
               py(a),
             ),
             subTitle: r(
@@ -15303,6 +15304,19 @@ function uO(e) {
                   }),
                 ],
               }),
+          (0, B.jsxs)(`div`, {
+            className: Qb,
+            children: [
+              (0, B.jsx)(`div`, {
+                className: $b,
+                children: L.Localize(`#YIR_FAQ_Streaks_Q`),
+              }),
+              (0, B.jsx)(`div`, {
+                className: ex,
+                children: L.Localize(`#YIR_FAQ_Streaks_A`),
+              }),
+            ],
+          }),
         ],
       }),
     ],

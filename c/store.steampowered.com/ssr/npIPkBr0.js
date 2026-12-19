@@ -168,7 +168,6 @@ function _(_) {
     children: [
       (0, _.jsx)(_, {
         _: `div`,
-        align: `center`,
         className: _,
         children: _.LocalizeReact(`#Cart_GifteeHint_Wishlist`, _),
       }),

@@ -34,7 +34,8 @@ function _(_, _) {
       return new Map(
         _.Body()
           .toObject()
-          ?.nicknames?.map((_) => [_.accountid, _.nickname]),
+          ?.nicknames?.filter((_) => !!_.nickname)
+          .map((_) => [_.accountid, _.nickname]),
       );
     },
   };

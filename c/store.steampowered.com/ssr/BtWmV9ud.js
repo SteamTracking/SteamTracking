@@ -158,12 +158,13 @@ function _(_) {
     { nYear: _, unSaleAppID: _, bVotingOpen: _, bVotingPast: _ } = _(),
     _ = _.voteid,
     _ = _(_, _),
-    _ = _(
+    { rgAvailableAppIDs: _, bSomeRegionRestricted: _ } = _(
       _.useMemo(
         () => (_.app_discounts ?? []).map((_) => _.appid).filter(Boolean),
         [_.app_discounts],
       ),
     ),
+    _ = _(_),
     [_, _] = _.useState(!_ && !_),
     [_, _] = _.useState(!1),
     [_, _] = _.useState(void 0),
@@ -334,23 +335,32 @@ function _(_) {
                         }),
                       ],
                     }),
-                    (0, _.jsx)(`div`, {
+                    (0, _.jsxs)(`div`, {
                       className: _,
-                      children: _.map((_) =>
-                        (0, _.jsx)(
-                          _,
-                          {
-                            unAppID: _,
-                            eCategoryID: _,
-                            bCurrentlyActive: _ == _,
-                            bIsCurrentVoteApp: _ == _,
-                            bVotingOpen: _,
-                            fnOnMouseEnterApp: _,
-                            fnOnMouseLeaveApp: () => _(void 0),
-                          },
-                          _,
+                      children: [
+                        _.map((_) =>
+                          (0, _.jsx)(
+                            _,
+                            {
+                              unAppID: _,
+                              eCategoryID: _,
+                              bCurrentlyActive: _ == _,
+                              bIsCurrentVoteApp: _ == _,
+                              bVotingOpen: _,
+                              fnOnMouseEnterApp: _,
+                              fnOnMouseLeaveApp: () => _(void 0),
+                            },
+                            _,
+                          ),
                         ),
-                      ),
+                        _ &&
+                          (0, _.jsx)(`div`, {
+                            className: `_9oj1-dKIP6Y-`,
+                            children: _.Localize(
+                              `#Steamawards_Voting_Finalists_RegionRestricted`,
+                            ),
+                          }),
+                      ],
                     }),
                   ],
                 }),
@@ -362,6 +372,27 @@ function _(_) {
   );
 }
 var _ = 500;
+function _(_) {
+  let _ = _(),
+    _ = _({
+      queries: _.map((_) =>
+        _(_, {
+          appid: _,
+        }),
+      ),
+      combine: _,
+    });
+  return _.useMemo(
+    () => ({
+      rgAvailableAppIDs: _.filter((_, _) => !_[_]),
+      bSomeRegionRestricted: _.some(Boolean),
+    }),
+    [_, _],
+  );
+}
+function _(_) {
+  return _.map((_) => !!_.data?.unvailable_for_country_restriction);
+}
 function _(_) {
   let [_, _] = _.useState(void 0),
     _ = _.accountid;

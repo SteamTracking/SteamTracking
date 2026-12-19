@@ -75,9 +75,7 @@ function m(t = {}) {
 function h(e) {
   let t = new Map();
   for (let n of e ?? [])
-    n.accountid !== void 0 &&
-      n.nickname !== void 0 &&
-      t.set(n.accountid, n.nickname);
+    n.accountid !== void 0 && n.nickname && t.set(n.accountid, n.nickname);
   return t;
 }
 async function g(e, t) {

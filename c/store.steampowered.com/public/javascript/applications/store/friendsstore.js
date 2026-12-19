@@ -68,9 +68,7 @@ function _(_ = {}) {
 function _(_) {
   let _ = new Map();
   for (let _ of _ ?? [])
-    _.accountid !== void 0 &&
-      _.nickname !== void 0 &&
-      _.set(_.accountid, _.nickname);
+    _.accountid !== void 0 && _.nickname && _.set(_.accountid, _.nickname);
   return _;
 }
 async function _(_, _) {

@@ -13843,6 +13843,7 @@ function _(_) {
     _ = _(),
     _ = _.GetPlayTimeStats().total_stats,
     _ = _.controller_playtime_percentagex100,
+    _ = _.controller_sessions,
     _ = !1;
   _ > 7e3 && (_ = !0);
   let _ = _(_);
@@ -13876,7 +13877,7 @@ function _(_) {
             subTitle: void 0,
           }),
         }),
-      _ > 1e3 &&
+      (_ > 1e3 || (_ >= 100 && _ >= 10)) &&
         (0, _.jsx)(_, {
           className: (0, _.default)(_.Section, _.Controller),
           children: (0, _.jsx)(_, {
@@ -17494,6 +17495,19 @@ function _(_) {
                   }),
                 ],
               }),
+          (0, _.jsxs)(`div`, {
+            className: _,
+            children: [
+              (0, _.jsx)(`div`, {
+                className: _,
+                children: _.Localize(`#YIR_FAQ_Streaks_Q`),
+              }),
+              (0, _.jsx)(`div`, {
+                className: _,
+                children: _.Localize(`#YIR_FAQ_Streaks_A`),
+              }),
+            ],
+          }),
         ],
       }),
     ],

@@ -1582,9 +1582,14 @@ GDynamicStore = {
 			$Checkbox.data( 'BundleItem', BundleItem );
 			$Row.append( $Checkbox );
 
-			var strLabel = GStoreItemData.rgPackageData[nPackageID].name;
-			if ( rgAppIDs.length == 1 )
-				strLabel = GStoreItemData.rgAppData[rgAppIDs[0]].name;
+			// Apps/packages that are invalid or not visible to this user are left out of GStoreItemData
+			var PackageData = GStoreItemData.rgPackageData[nPackageID];
+			var AppData = rgAppIDs.length === 1 ? GStoreItemData.rgAppData[rgAppIDs[0]] : null;
+			var strLabel = nPackageID; // Worst case fall back to packageid
+			if ( AppData )
+				strLabel = AppData.name;
+			else if ( PackageData )
+				strLabel = PackageData.name;
 			$Row.append( $J('<label/>', {'for': id } ).text( strLabel ) );
 
 			$Form.append( $Row );

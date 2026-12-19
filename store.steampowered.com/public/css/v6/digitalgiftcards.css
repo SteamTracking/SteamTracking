@@ -136,6 +136,7 @@
     top: 12%;
     inset-inline-end: 1%;
     color: white;
+    font-size: calc(var(--giftcard-text-size) * 1px);
     font-weight: bold;
     z-index: 3;
 }
@@ -155,6 +156,76 @@
 .giftcard_selection {
     margin-bottom: 16px;
     padding: 16px;
+}
+
+.leftcol.giftcard_fullwidth {
+    width: 100%;
+}
+
+html:not(.GamepadMode) .giftcard_fullwidth .giftcard_description,
+html:not(.GamepadMode) #giftcard_faq {
+    max-width: 66%;
+}
+
+html:not(.GamepadMode) #giftcard_faq {
+    padding-bottom: 100px;
+}
+
+html:not(.GamepadMode) #giftcard_faq .faq_divider {
+    margin-top: 10px;
+    padding-top: 20px;
+    border-top: 1px solid #28394d;
+}
+
+html:not(.GamepadMode) #giftcard_faq #game_area_legal {
+    margin-bottom: 0;
+}
+
+html:not(.GamepadMode) #giftcard_faq #game_area_legal a {
+    color: inherit;
+    text-decoration: underline;
+}
+
+html:not(.GamepadMode) .giftcard_amounts {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 460px));
+    justify-content: center;
+    gap: 16px;
+}
+
+html:not(.GamepadMode) .giftcard_selection {
+    margin: 0;
+    padding: 0;
+}
+
+html:not(.GamepadMode) .giftcard_border {
+    display: block;
+}
+
+html:not(.GamepadMode) .giftcard_cont {
+    container-type: inline-size;
+    width: 460px;
+    max-width: 100%;
+    aspect-ratio: 460 / 215;
+}
+
+html:not(.GamepadMode) .giftcard_cont .steamlogo_overlay {
+    width: 100%;
+    height: auto;
+}
+
+html:not(.GamepadMode) .giftcard_corner {
+    width: calc(100% * 135 / 460);
+}
+
+html:not(.GamepadMode) .giftcard_cont .giftcard_text {
+    font-size: calc(var(--giftcard-text-size) * 100cqw / 460);
+}
+
+html:not(.GamepadMode) .giftcard_topseller {
+    display: block;
+    width: 100%;
+    height: 100%;
 }
 
 .block .block_header {
@@ -220,6 +291,12 @@
 
 .addfunds_linkbar {
     margin-top: 8px;
+}
+
+html:not(.GamepadMode) .block a.addfunds_linkbar {
+    height: auto;
+    padding-block: 4px 5px;
+    padding-inline-end: 8px;
 }
 
 .giftcard_border {
@@ -299,6 +376,10 @@
     line-height: 18px;
 }
 
+html:not(.GamepadMode) .faq_item p + p {
+    margin-top: 18px;
+}
+
 .card_header {
     font-family: "Motiva Sans", Sans-serif;
     font-weight: 200;
@@ -356,6 +437,17 @@
     overflow: hidden;
     margin-inline-start: 14px;
     max-width: 466px;
+}
+
+@media screen and (max-width: 768px) {
+    html.responsive:not(.GamepadMode) .giftcard_amounts {
+        grid-template-columns: minmax(0, 460px);
+    }
+
+    html.responsive:not(.GamepadMode) .giftcard_fullwidth .giftcard_description,
+    html.responsive:not(.GamepadMode) #giftcard_faq {
+        max-width: none;
+    }
 }
 
 @media screen and (max-width: 540px) {

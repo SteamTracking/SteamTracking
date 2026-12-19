@@ -301,13 +301,11 @@
 ._5qeh0wu7wXY- ._7ZqZOWW3Cpg- a {
   vertical-align: middle;
   white-space: nowrap;
+  color: inherit;
   flex-direction: row;
   align-items: center;
   text-decoration: none;
   display: inline-flex;
-}
-._5qeh0wu7wXY- ._7ZqZOWW3Cpg- a:visited {
-  color: inherit;
 }
 ._5qeh0wu7wXY- .RJOUgXsXlfE- {
   margin-inline-start: 3px;
