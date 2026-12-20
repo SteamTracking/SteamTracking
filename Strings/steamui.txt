@@ -14446,7 +14446,7 @@ Deactivated
 Debit Card (Nodwin)
 Debug
 DebugStatsSystem
-Dec 16 2026 16:39:07
+Dec 20 2026 17:04:32
 December
 Decipher Only
 Deckard
@@ -18034,11 +18034,6 @@ ImagePanel
 ImeCancelComposition
 ImeCommitString
 ImeCompositionString
-ImgCapsule
-ImgHeader
-ImgHero
-ImgIcon
-ImgLogo
 Imperial_Aramaic
 Implement me
 Import
@@ -43605,7 +43600,6 @@ setct-PInitResData
 setct-PResData
 setct-RegFormReqTBE
 setct-RegFormResTBS
-setcustomartwork
 setenv
 seterr
 setext-cv

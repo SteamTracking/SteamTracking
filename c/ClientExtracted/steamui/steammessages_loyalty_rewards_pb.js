@@ -10,7 +10,7 @@ import {
   _,
   _,
   _,
-} from "./chunk~3126832f23.js?contenthash=CGzBZlWe";
+} from "./chunk~3126832f23.js?contenthash=BvLMnz2T";
 var _ = _(_(), 1),
   _ = class _ extends _.Message {
     static ImplementsStaticInterface() {}

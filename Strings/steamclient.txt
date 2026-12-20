@@ -2579,6 +2579,7 @@ $bucketdir/steam_pipeline_cache.foz;$bucketdir/steamapp_pipeline_cache.foz
 , Type=
 , but was
 , cnonce=
+, failed to delete it
 , inprocess
 , legacy included
 , likely because it requires the use of TLS
@@ -7113,6 +7114,7 @@ $bucketdir/steam_pipeline_cache.foz;$bucketdir/steamapp_pipeline_cache.foz
 17CInternalCallbackI10CClientUGC16PostLogonState_tE
 17CInternalCallbackI10CClientUGC19AppLifetimeNotice_tE
 17CInternalCallbackI10CClientUGC21AppEventStateChange_tE
+17CInternalCallbackI10CClientUGC23AppInfoUpdateComplete_tE
 17CInternalCallbackI10CUserStats18AppUpdateStopped_tE
 17CInternalCallbackI10CUserStats19AppLifetimeNotice_tE
 17CInternalCallbackI10CUserStats26SteamServersDisconnected_tE
@@ -31488,6 +31490,7 @@ ThreadedReadFromDisk: header version: 0x%x
 ThreadedReadFromDisk: invalid appdata: deleting corrupted cache: %u - %u
 ThreadedReadFromDisk: invalid header version: 0x%x
 ThreadedReadFromDisk: loading appinfo cache from: %s
+ThreadedReadFromDisk: no apps in %s, %s, loading shards
 ThreadedReadFromDisk: truncated entry: deleting corrupted cache: %u - %u
 ThreadedReadFromDisk: unexpected file size: %llu vs %u
 ThreadedReadFromDisk: unexpected short file size: %llu
@@ -31509,7 +31512,7 @@ ThreadedValidateFiles worker
 ThreadedWriteCompletedDownload
 ThreadedWriteDownloadMetadata
 ThreadedWriteFile
-ThreadedWriteToDisk: converted %s to shards
+ThreadedWriteToDisk: converted %s to shards%s
 ThreadedWriteToDisk: failed to create %s
 ThreadedWriteToDisk: failed writing shard %02x
 ThreadedWriteToFileWriter
@@ -34115,6 +34118,7 @@ Zulu
 [AppID %u] Uploaded new content ( ManifestID %llu ) for item %llu.
 [AppID %u] Uploaded new workshop %s file %s
 [AppID %u] Warning: files in Cloud are from app build '%llu', we are at older build '%u' locally
+[AppID %u] Workshop depot %u now defined in appinfo, no longer legacy support only
 [AppID %u] Workshop depot not defined, legacy support only
 [AppID %u] Workshop depot not defined, using AppID itself
 [AppID %u] Workshop is locked, so cannot update item
@@ -37433,6 +37437,7 @@ delay_start
 delegatedNameConstraints
 delete
 delete[]
+deleted it
 deleted virtual method called\n
 delta
 delta >= 0
@@ -38675,6 +38680,7 @@ failed to create job for target: %s
 failed to create lock
 failed to create temp folder %s
 failed to decrypt
+failed to delete it
 failed to generate a valid callback handler key
 failed to generate key
 failed to get memory
@@ -42456,7 +42462,7 @@ low-pri yield - ../clientdll/clientjob.cpp:432
 low-pri yield - ../clientdll/clientjob.cpp:463
 low-pri yield - ../clientdll/clientjob.cpp:772
 low-pri yield - ../clientdll/clientjobbuildchunkstore.cpp:1009
-low-pri yield - ../clientdll/clientugc.cpp:7117
+low-pri yield - ../clientdll/clientugc.cpp:7137
 low-pri yield - ../clientdll/compatmanager.cpp:2249
 low-pri yield - ../clientdll/compatmanager.cpp:2532
 low-pri yield - ../clientdll/compatmanager.cpp:2827
@@ -49961,7 +49967,7 @@ stderr
 stdin
 stdout
 steam
-steam Dec 16 2026 16:39:01
+steam Dec 20 2026 17:04:23
 steam-runtime-launch-client
 steam-runtime-launch-client --alongside-steam --
 steam-runtime-launch-client --alongside-steam -- bash -c "for i in \`xrandr | grep ' connected' | cut -d' ' -f1 | xargs\`; do xrandr --output \$i --gamma %f:%f:%f; done" &

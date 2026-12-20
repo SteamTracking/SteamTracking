@@ -953,7 +953,6 @@ $ORIGIN
 15IGPUStatsReader
 15IOverlayOSPumps
 16 Mbps
-16:39:06
 16CHTMLProtoBufMsgI10CMsgGoBackE
 16CHTMLProtoBufMsgI10CMsgReloadE
 16CHTMLProtoBufMsgI11CMsgKeyCharE
@@ -1029,6 +1028,7 @@ $ORIGIN
 16HTMLComboBoxHost
 16IDynamicFunction
 16ListPanelDragger
+17:04:33
 17CClientWalletInfo
 17CFileWriterThread
 17CIngameFPSCPUInfo
@@ -2266,7 +2266,7 @@ Dari
 Data Exploit
 Debit Card (Nodwin)
 Debug
-Dec 16 2026
+Dec 20 2026
 December
 Deckard
 Default
