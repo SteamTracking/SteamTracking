@@ -2990,8 +2990,6 @@ ${FILENAME}
 16IStreamTransport
 16StoreBrowse_Stub
 16StoreItem_Assets
-17:03:17
-17:03:22
 17CCaptureFailedMsg
 17CClientWalletInfo
 17CFileWriterThread
@@ -3126,6 +3124,8 @@ ${FILENAME}
 21StoreItem_Screenshots
 21UserSystemInformation
 222x
+22:58:03
+22:58:08
 22AES_ECB_DecryptContext
 22AES_ECB_EncryptContext
 22AES_GCM_DecryptContext
@@ -20398,7 +20398,7 @@ lg inputtilstand for %s
 lg maskinen, der skal forbindes til
 lg maskinen, der skal forbindes til:
 lhatod r
-lib Dec 20 2026 17:03:21
+lib Dec 20 2026 22:58:07
 lib(%lu)
 libEGL.so.1
 libGL.so.1

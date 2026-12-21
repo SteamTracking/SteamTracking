@@ -2563,9 +2563,6 @@ $ORIGIN
 172.16
 172.16.3.31
 172.16.3.39
-17:03:17
-17:04:27
-17:04:29
 17CBootstrapLogFile
 17CClientWalletInfo
 17CDebugStatsSystem
@@ -2669,6 +2666,8 @@ $ORIGIN
 21IWorkThreadPoolSignal
 21UserSystemInformation
 222x
+22:58:03
+22:58:11
 22CBaseScheduledFunction
 22CClanMatchEventByRange
 22CClientStructNetPacket
@@ -9748,7 +9747,7 @@ StartSteamRTLogger
 Starting packet has timeout of 0?  Caller should not have sent it!
 Startup
 Startup - Steam Client launched with: %s%s
-Startup - updater built Dec 20 2026 17:04:27
+Startup - updater built Dec 20 2026 22:58:11
 State
 StaticFileWriterThread()
 Steam
