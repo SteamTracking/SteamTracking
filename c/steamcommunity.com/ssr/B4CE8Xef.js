@@ -58,7 +58,7 @@ function _() {
 }
 async function _() {
   if (window.SSR?.reactRoot) return;
-  _().Init(`community SSR`, `11362303`, new _().GetServiceTransport(), {
+  _().Init(`community SSR`, `11363370`, new _().GetServiceTransport(), {
     fnGetReportTags: _,
   });
   let [_, _] = await Promise.all([_(), (window.SSR?.loaderData ?? []).map(_)]);
