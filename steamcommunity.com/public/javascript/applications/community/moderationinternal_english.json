@@ -138,6 +138,7 @@
     "ugcsubjectpanel_error": "Status: failed to load moderation history",
     "ugcsubjectpanel_history": "History",
     "ugcsubjectpanel_release": "Release",
+    "ugcsubjectpanel_reportedcontentid": "Reported content ID: %1$s",
     "ugcsubjectpanel_reports": "Reports",
     "ugcsubjectpanel_status": "Status: %1$s",
     "ugcsubjectpanel_statuswithreason": "Status: %1$s (%2$s)",

@@ -1,6 +1,6 @@
 "linuxarm64"
 {
-	"version"		"1797811710"
+	"version"		"1797911874"
 	"steamcmd_public_all"
 	{
 		"file"		"steamcmd_public_all.zip.ccb216420028dee689e89677c4064ffda6b75439"
@@ -9,35 +9,35 @@
 	}
 	"steamcmd_bins_linuxarm64"
 	{
-		"file"		"steamcmd_bins_linuxarm64.zip.af49485cfe5d127cffaad6ba7920e5a480054f81"
-		"size"		"22157576"
-		"sha2"		"03e467119e7be564e9a09324e5c333e777ebf3a3ea004f986b7367c7dcfa9d52"
-		"zipvz"		"steamcmd_bins_linuxarm64.zip.vz.57324f6581065b5ed2ec228e59e9fd80685813ab_12465986"
-		"sha2vz"		"c0f0e9536d6e534b0af6e5fd9de62f5548ee40797fe61da6e9d22487ee8ddf5d"
+		"file"		"steamcmd_bins_linuxarm64.zip.8a9a5b369067d4460649bf331228935456dcf438"
+		"size"		"22157574"
+		"sha2"		"e367760f1f5c1c2544a13ea7448036c8a28aa29dc0018e0e84e59783d3025fc4"
+		"zipvz"		"steamcmd_bins_linuxarm64.zip.vz.597ab7c0c1e37e4e302c7005560dc37847f1cb7e_12470094"
+		"sha2vz"		"cfe749e2ae930e9f09a3596484f5051b23c5b78c9e2407e2a6d3e7fcd1397536"
 	}
 	"steamcmd_siteserverui_linuxarm64"
 	{
-		"file"		"steamcmd_siteserverui_linuxarm64.zip.fd8455603000964adcabd35ca2248e0a6641dbef"
-		"size"		"16262295"
-		"sha2"		"764579156e26ce52647abeb48fa6824a39a766113cbb01a783d59a0c85f3350c"
-		"zipvz"		"steamcmd_siteserverui_linuxarm64.zip.vz.fc31f8de5d29b1efd377486a7c0886fb0aa736e5_11240876"
-		"sha2vz"		"5a664ba5f51bb9c8aeff91417d2cdf9c1c216874fb21f567141755a6aabaac83"
+		"file"		"steamcmd_siteserverui_linuxarm64.zip.4995186d2aef447641168258b22b7d00b09f661f"
+		"size"		"16262292"
+		"sha2"		"75e57d2d421fb71b69566f555de36987208c3fa7c9b1e78ee1ce724509d80b3e"
+		"zipvz"		"steamcmd_siteserverui_linuxarm64.zip.vz.94ae7ef868981f692114685b90375f6386286a3d_11247923"
+		"sha2vz"		"25773dd5dfc65f1d3e1be1e9afaed4cc2cfeaf120a36a8a8bb7bf581b24be825"
 	}
 	"steamcmd_linuxarm64"
 	{
-		"file"		"steamcmd_linuxarm64.zip.a5d26eb856c83a1541e2c9a44c6ca36a8eec8e10"
-		"size"		"5131493"
-		"sha2"		"fbb25cfb1b00f176ac251b06fb1cbde8185bf3391ebd0d283b014636fdd0d106"
-		"zipvz"		"steamcmd_linuxarm64.zip.vz.3320c8ee5ea99f35c0a3feca0aefd4e173f892d7_3838511"
-		"sha2vz"		"50e7a260c733618bef8cfe7821c5059ea478d90d663cc7cd3e1e22a159e4b032"
+		"file"		"steamcmd_linuxarm64.zip.916b609a6c2884f251d29e1dc3eb0aab9747d6f7"
+		"size"		"5131494"
+		"sha2"		"f9a67fec7e65f11a0d3965a172d35d632e08d378864f05ecdcef847a1b9633f7"
+		"zipvz"		"steamcmd_linuxarm64.zip.vz.41b916dbfc54a1a94742b19d7769c3ef80e2fc0e_3836648"
+		"sha2vz"		"1cb63093fa193b1499d4e728671b98a6abbe0659a5ad62da1edf0f62783c4ccb"
 		"IsBootstrapperPackage"		"1"
 	}
 }
 "kvsign2"
 {
-	"linuxarm64"		"73780842f9f9d05a0199a730e591e5ab321da86045f77b4e686fd30be57b106dbe1d4813ad15054c3d368441dfb5745c04344cb41d45fa7d3213860e03acbc0d"
+	"linuxarm64"		"c2ee875061c67e8b0129caefb2b7b23f78e0c0d8ac7d0636de8f5b1a3faeb47d6feba12b9efb99ebf8b318ef7372aef510dc18f42f469158885f3f02f07d7106"
 }
 "kvsignatures"
 {
-	"linuxarm64"		"b38b20cf729ee49bbaea5edd42fc35d1d9824a57501d3cd6722e81e5765ddc1da6b8b91c769c4e164f4d1c73e13dc29ad260de7f7523254b0916c4e01c832e7e5e7bf7c68dc1460aa7781bc4854d905dc4bb5518628d20125bb6b4d35b720d7a57933fa00ec127996b9cccaa00719ccb1adaa3b343928d74c60aec75ecf8ad39"
+	"linuxarm64"		"1c5a6320364545244254503a75a5dd83acf775afbe34998e406aea2e57daedecb5db8c42e6a631f075747ccf510c17bd14971033deaece0d1e939ae6041f3d81ef08e5362ca5c44df4805d7b2bf8d0b5a4df9f5998df46dfb081e65c8d070eead65f68d5d6e2b164d553e13f1d060bb83fe92bb4475eb4ec0b6057c287e7d0e1"
 }

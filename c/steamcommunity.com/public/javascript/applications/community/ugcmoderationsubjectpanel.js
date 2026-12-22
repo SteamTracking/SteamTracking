@@ -1,9 +1,10 @@
 import { _ } from "./chunk~f025431ab0.js";
 import { _, _, _, _ } from "./chunk~01cfc309bf.js";
+import { _ } from "./chunk~cfd048ddd7.js";
 import { _ } from "./chunk~5412a9f1de.js";
 import { _, _, _, _ } from "./chunk~1e67c3e4e4.js";
 import { _, _, _, _ } from "./chunk~0f9e58b0a5.js";
-import { _, _, _, _, _, _, _, _, _ } from "./main.js";
+import { _, _, _, _, _, _, _, _, _, _ } from "./main.js";
 var _ = `kz--RFdqETk-`,
   _ = `_37eExA4Y63U-`,
   _ = `ec1nSO9hROk-`,
@@ -239,6 +240,22 @@ function _(_) {
       direction: `column`,
       gap: `2`,
       children: [
+        !!_.reported_content_id &&
+          (0, _.jsx)(_, {
+            size: `2`,
+            contrast: `description`,
+            children: _.LocalizeReact(
+              `#ugcsubjectpanel_reportedcontentid`,
+              (0, _.jsx)(_, {
+                color: `text-body`,
+                contrast: `title`,
+                href: `${_.COMMUNITY_BASE_URL}moderation/subject/${_.reported_content_id}`,
+                target: `_blank`,
+                rel: `noreferrer`,
+                children: _.reported_content_id,
+              }),
+            ),
+          }),
         (0, _.jsxs)(_.Root, {
           value: _,
           onValueChange: (_) => _(_),

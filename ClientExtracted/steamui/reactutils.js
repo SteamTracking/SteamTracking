@@ -8,7 +8,7 @@ import {
   fi as a,
   rt as o,
   v as s,
-} from "./chunk~3126832f23.js?contenthash=BvLMnz2T";
+} from "./chunk~3126832f23.js?contenthash=CIgNiYuq";
 var c = null;
 try {
   c = new WebAssembly.Instance(

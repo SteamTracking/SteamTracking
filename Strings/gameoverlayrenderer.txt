@@ -49,9 +49,7 @@ $ORIGIN
 *\f*\f*\f*\f*\f*\f*\f*\f*\f*\f*\f*\f*\f*\f*\f*\f
 ++CCUNG
 ++CCUNG%s: __pos (which is %zu) > __size (which is %zu)
-++CCUNGQ
 ++CCUNGstd::exception
-++CCUNGv
 ----------------------------\n
 /ValveIPCSHM_%d
 /bin/sh
@@ -89,6 +87,7 @@ $ORIGIN
 ASEs implemented
 Applying steamclient.so path workaround.\n
 Asked to unlock memory for write.. but wasn't locked
+Asking Steam to start the overlay ui, renderer type %d, texture format %d\n
 AtomID
 AtomID 0x%x
 Attrib_Color

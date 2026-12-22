@@ -44620,7 +44620,7 @@ var scriptRel = (function () {
     )),
   (paths.malay = () =>
     __vitePreload(
-      () => import(`./chunk~8a3a66fc04.js?contenthash=DhMWlb3u`),
+      () => import(`./chunk~8a3a66fc04.js?contenthash=CYl7AAiA`),
       [],
       import.meta.url,
     )),

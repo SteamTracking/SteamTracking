@@ -3,208 +3,210 @@
 
 import { o as e } from "./chunk~f025431ab0.js";
 import { E as t, Rt as n, ct as r, lt as i } from "./chunk~01cfc309bf.js";
-import { t as a } from "./chunk~5412a9f1de.js";
-import { c as o, l as s, n as c, t as l } from "./chunk~1e67c3e4e4.js";
-import { i as u, n as d, r as f, t as p } from "./chunk~0f9e58b0a5.js";
+import { t as a } from "./chunk~cfd048ddd7.js";
+import { t as o } from "./chunk~5412a9f1de.js";
+import { c as s, l as c, n as l, t as u } from "./chunk~1e67c3e4e4.js";
+import { i as d, n as f, r as p, t as m } from "./chunk~0f9e58b0a5.js";
 import {
-  B as m,
-  Nt as h,
-  Q as g,
-  V as _,
-  _t as v,
-  b as y,
-  jt as b,
-  xp as x,
-  zt as S,
+  B as h,
+  Nt as g,
+  Q as _,
+  V as v,
+  _t as y,
+  b,
+  jt as x,
+  vp as S,
+  xp as C,
+  zt as w,
 } from "./main.js";
-var C = `kz--RFdqETk-`,
-  w = `_37eExA4Y63U-`,
-  T = `ec1nSO9hROk-`,
-  E = `-NGXn8lsHRg-`,
-  D = `NQvpF1uY2-0-`,
-  O = e(t(), 1),
-  k = i();
-function A(e) {
+var T = `kz--RFdqETk-`,
+  E = `_37eExA4Y63U-`,
+  D = `ec1nSO9hROk-`,
+  O = `-NGXn8lsHRg-`,
+  k = `NQvpF1uY2-0-`,
+  A = e(t(), 1),
+  j = i();
+function M(e) {
   return !!e && e !== 3;
 }
-function j(e) {
+function N(e) {
   return (
     e.subject_type === 3 && !!e.reports?.some((e) => e.report_reason === 70)
   );
 }
-function M(e) {
-  return A(e.status)
-    ? (0, k.jsxs)(`span`, {
-        className: (0, O.default)(C, e.className),
+function P(e) {
+  return M(e.status)
+    ? (0, j.jsxs)(`span`, {
+        className: (0, A.default)(T, e.className),
         children: [e.label, e.status === 1 && `?`],
       })
     : null;
 }
-function N(e) {
-  return (0, k.jsx)(M, { status: e.status, className: w, label: `Terrorism` });
-}
-function P(e) {
-  return (0, k.jsx)(M, { status: e.status, className: T, label: `CSAM` });
-}
 function F(e) {
-  return (0, k.jsx)(M, {
+  return (0, j.jsx)(P, { status: e.status, className: E, label: `Terrorism` });
+}
+function I(e) {
+  return (0, j.jsx)(P, { status: e.status, className: D, label: `CSAM` });
+}
+function L(e) {
+  return (0, j.jsx)(P, {
     status: e.status,
-    className: E,
+    className: O,
     label: `Violent threat`,
   });
 }
-function I() {
-  return (0, k.jsx)(`span`, {
-    className: (0, O.default)(C, D),
+function R() {
+  return (0, j.jsx)(`span`, {
+    className: (0, A.default)(T, k),
     children: `Malware?`,
   });
 }
-function L(e) {
+function z(e) {
   let { subject: t } = e,
-    n = j(t);
-  return !A(t.terrorism_status) &&
-    !A(t.csam_status) &&
-    !A(t.credible_threat_of_violence_status) &&
+    n = N(t);
+  return !M(t.terrorism_status) &&
+    !M(t.csam_status) &&
+    !M(t.credible_threat_of_violence_status) &&
     !n
     ? null
-    : (0, k.jsxs)(S, {
+    : (0, j.jsxs)(w, {
         wrap: `wrap`,
         gap: `1`,
         children: [
-          (0, k.jsx)(N, { status: t.terrorism_status }),
-          (0, k.jsx)(P, { status: t.csam_status }),
-          (0, k.jsx)(F, { status: t.credible_threat_of_violence_status }),
-          n && (0, k.jsx)(I, {}),
+          (0, j.jsx)(F, { status: t.terrorism_status }),
+          (0, j.jsx)(I, { status: t.csam_status }),
+          (0, j.jsx)(L, { status: t.credible_threat_of_violence_status }),
+          n && (0, j.jsx)(R, {}),
         ],
       });
 }
-var R = `QyKPlQ4VsXM-`,
-  z = `i0Uyqkg-S5o-`,
-  B = `Nug0PHJEgnI-`,
-  V = `TtTr5Dvwsng-`,
-  H = `ltGDK3wj7iU-`,
-  U = `Mb5M5Kl46Vs-`,
-  W = `i-KGNaLie0w-`,
-  G = e(n(), 1);
-function K(e) {
+var B = `QyKPlQ4VsXM-`,
+  V = `i0Uyqkg-S5o-`,
+  H = `Nug0PHJEgnI-`,
+  U = `TtTr5Dvwsng-`,
+  W = `ltGDK3wj7iU-`,
+  G = `Mb5M5Kl46Vs-`,
+  K = `i-KGNaLie0w-`,
+  q = e(n(), 1);
+function J(e) {
   switch (e) {
     case 0:
-      return H;
+      return W;
     case 1:
-      return V;
+      return U;
     case 3:
     case 4:
       return;
     default:
-      return B;
+      return H;
   }
 }
-function q(e) {
-  let t = s(l(e.publishedFileID)),
-    [n, r] = (0, G.useState)(!1);
+function Y(e) {
+  let t = c(u(e.publishedFileID)),
+    [n, r] = (0, q.useState)(!1);
   if (t.isPending) return null;
   if (t.isError)
-    return (0, k.jsx)(b, { children: g.Localize(`#ugcsubjectpanel_error`) });
+    return (0, j.jsx)(x, { children: _.Localize(`#ugcsubjectpanel_error`) });
   let i = t.data.subjects?.[0];
   if (!i) return null;
   let a = i.resolved ?? 0,
     o = i.content_moderated_reason,
-    c = a !== 0 && !!o && o !== 1,
-    u = i.unresolved_dispute_count ?? 0;
-  return (0, k.jsxs)(S, {
+    s = a !== 0 && !!o && o !== 1,
+    l = i.unresolved_dispute_count ?? 0;
+  return (0, j.jsxs)(w, {
     direction: `column`,
     gap: `1`,
     children: [
-      (0, k.jsx)(L, { subject: i }),
-      (0, k.jsxs)(`div`, {
-        className: R,
+      (0, j.jsx)(z, { subject: i }),
+      (0, j.jsxs)(`div`, {
+        className: B,
         children: [
-          (0, k.jsx)(`span`, {
-            className: (0, O.default)(z, K(a)),
-            children: _(a),
+          (0, j.jsx)(`span`, {
+            className: (0, A.default)(V, J(a)),
+            children: v(a),
           }),
-          c &&
-            (0, k.jsx)(`span`, { className: `i0Uyqkg-S5o-`, children: m(o) }),
+          s &&
+            (0, j.jsx)(`span`, { className: `i0Uyqkg-S5o-`, children: h(o) }),
         ],
       }),
-      (0, k.jsxs)(`div`, {
-        className: U,
+      (0, j.jsxs)(`div`, {
+        className: G,
         children: [
-          (0, k.jsxs)(`span`, {
+          (0, j.jsxs)(`span`, {
             children: [
-              g.Localize(`#ugcsubjectpanel_unresolved`),
+              _.Localize(`#ugcsubjectpanel_unresolved`),
               ` `,
-              (0, k.jsx)(`span`, {
-                className: W,
-                children: v(i.unresolved_report_count ?? 0),
+              (0, j.jsx)(`span`, {
+                className: K,
+                children: y(i.unresolved_report_count ?? 0),
               }),
             ],
           }),
-          u > 0 &&
-            (0, k.jsxs)(`span`, {
+          l > 0 &&
+            (0, j.jsxs)(`span`, {
               children: [
-                g.Localize(`#ugcsubjectpanel_disputed`),
+                _.Localize(`#ugcsubjectpanel_disputed`),
                 ` `,
-                (0, k.jsx)(`span`, {
+                (0, j.jsx)(`span`, {
                   className: `i-KGNaLie0w-`,
-                  children: v(u),
+                  children: y(l),
                 }),
               ],
             }),
         ],
       }),
-      (0, k.jsxs)(S, {
+      (0, j.jsxs)(w, {
         direction: `row`,
         gap: `2`,
         children: [
-          (0, k.jsx)(h, {
+          (0, j.jsx)(g, {
             size: `1`,
             color: `dull`,
             onClick: () => r(!0),
-            children: g.Localize(`#ugcsubjectpanel_history`),
+            children: _.Localize(`#ugcsubjectpanel_history`),
           }),
-          (0, k.jsx)(J, { subject: i }),
-          (0, k.jsx)(Y, { subject: i }),
+          (0, j.jsx)(X, { subject: i }),
+          (0, j.jsx)(Z, { subject: i }),
         ],
       }),
-      n && (0, k.jsx)(X, { subject: i, onClose: () => r(!1) }),
+      n && (0, j.jsx)(Q, { subject: i, onClose: () => r(!1) }),
     ],
   });
 }
-function J(e) {
+function X(e) {
   let { subject: t } = e,
-    n = o(t.reported_content_id ? [t.reported_content_id] : []),
+    n = s(t.reported_content_id ? [t.reported_content_id] : []),
     r = !!t.assigned_moderator_steamid && t.assigned_moderator_steamid !== `0`;
   return !t.reported_content_id ||
     !r ||
-    t.assigned_moderator_steamid !== x.steamid
+    t.assigned_moderator_steamid !== C.steamid
     ? null
-    : (0, k.jsx)(h, {
+    : (0, j.jsx)(g, {
         size: `1`,
         color: `dull`,
         loading: n.isPending,
         onClick: () => n.mutate(),
-        children: g.Localize(`#ugcsubjectpanel_release`),
+        children: _.Localize(`#ugcsubjectpanel_release`),
       });
 }
-function Y(e) {
+function Z(e) {
   let { subject: t } = e,
-    [n, r] = (0, G.useState)(!1);
-  return !t.reported_content_id || !p(t)
+    [n, r] = (0, q.useState)(!1);
+  return !t.reported_content_id || !m(t)
     ? null
-    : (0, k.jsxs)(k.Fragment, {
+    : (0, j.jsxs)(j.Fragment, {
         children: [
-          (0, k.jsx)(h, {
+          (0, j.jsx)(g, {
             size: `1`,
             color: `dull`,
             onClick: () => r(!0),
-            children: g.Localize(`#moderation_escalation_escalate`),
+            children: _.Localize(`#moderation_escalation_escalate`),
           }),
           n &&
-            (0, k.jsx)(y, {
+            (0, j.jsx)(b, {
               onClose: () => r(!1),
-              strTitle: g.Localize(`#moderation_escalation_escalate`),
-              children: (0, k.jsx)(d, {
+              strTitle: _.Localize(`#moderation_escalation_escalate`),
+              children: (0, j.jsx)(f, {
                 reportedContentID: t.reported_content_id,
                 eCurrentLevel: t.required_moderator_level,
                 onClose: () => r(!1),
@@ -213,52 +215,68 @@ function Y(e) {
         ],
       });
 }
-function X(e) {
+function Q(e) {
   let { subject: t, onClose: n } = e,
-    [r, i] = (0, G.useState)(`reports`);
-  return (0, k.jsx)(y, {
+    [r, i] = (0, q.useState)(`reports`);
+  return (0, j.jsx)(b, {
     onClose: n,
-    strTitle: g.Localize(`#ugcsubjectpanel_dialogtitle`),
-    children: (0, k.jsxs)(S, {
+    strTitle: _.Localize(`#ugcsubjectpanel_dialogtitle`),
+    children: (0, j.jsxs)(w, {
       direction: `column`,
       gap: `2`,
       children: [
-        (0, k.jsxs)(a.Root, {
+        !!t.reported_content_id &&
+          (0, j.jsx)(x, {
+            size: `2`,
+            contrast: `description`,
+            children: _.LocalizeReact(
+              `#ugcsubjectpanel_reportedcontentid`,
+              (0, j.jsx)(a, {
+                color: `text-body`,
+                contrast: `title`,
+                href: `${S.COMMUNITY_BASE_URL}moderation/subject/${t.reported_content_id}`,
+                target: `_blank`,
+                rel: `noreferrer`,
+                children: t.reported_content_id,
+              }),
+            ),
+          }),
+        (0, j.jsxs)(o.Root, {
           value: r,
           onValueChange: (e) => i(e),
           children: [
-            (0, k.jsx)(a.Item, {
+            (0, j.jsx)(o.Item, {
               value: `reports`,
-              children: g.Localize(`#ugcsubjectpanel_reports`),
+              children: _.Localize(`#ugcsubjectpanel_reports`),
             }),
-            (0, k.jsx)(a.Item, {
+            (0, j.jsx)(o.Item, {
               value: `history`,
-              children: g.Localize(`#ugcsubjectpanel_history`),
+              children: _.Localize(`#ugcsubjectpanel_history`),
             }),
           ],
         }),
-        r === `reports` && (0, k.jsx)(u, { subject: t }),
+        r === `reports` && (0, j.jsx)(d, { subject: t }),
         r === `history` &&
-          (0, k.jsx)(f, { reportedContentID: t.reported_content_id }),
+          (0, j.jsx)(p, { reportedContentID: t.reported_content_id }),
       ],
     }),
   });
 }
-function Z(e) {
+function $(e) {
   let { publishedFileID: t } = e,
     n = r();
   return (
-    (0, G.useEffect)(() => {
+    (0, q.useEffect)(() => {
       let e = (e) => {
         e.detail?.publishedFileID == t &&
-          n.invalidateQueries({ queryKey: c(t) });
+          n.invalidateQueries({ queryKey: l(t) });
       };
       return (
         window.addEventListener(`ugc-moderation-resolved`, e),
         () => window.removeEventListener(`ugc-moderation-resolved`, e)
       );
     }, [n, t]),
-    (0, k.jsx)(q, { publishedFileID: t })
+    (0, j.jsx)(Y, { publishedFileID: t })
   );
 }
-export { Z as UGCModerationSubjectPanel };
+export { $ as UGCModerationSubjectPanel };
