@@ -1,4 +1,4 @@
-import { _, _ } from "./chunk~3126832f23.js?contenthash=CIgNiYuq";
+import { _, _ } from "./chunk~3126832f23.js?contenthash=C3XqriCa";
 function _() {
   return _().languages.map((_) => _(_.strISOCode));
 }

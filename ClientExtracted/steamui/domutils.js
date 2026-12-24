@@ -30942,7 +30942,7 @@ var scriptRel = (function () {
     )),
   (paths.malay = () =>
     __vitePreload(
-      () => import(`./chunk~8a3a66fc04.js?contenthash=CYl7AAiA`),
+      () => import(`./chunk~8a3a66fc04.js?contenthash=Bv_iD73V`),
       [],
       import.meta.url,
     )),
@@ -30972,7 +30972,7 @@ var scriptRel = (function () {
     )),
   (paths.russian = () =>
     __vitePreload(
-      () => import(`./chunk~862bcf150f.js?contenthash=C9awv0lq`),
+      () => import(`./chunk~862bcf150f.js?contenthash=D9aQoDaS`),
       [],
       import.meta.url,
     )),

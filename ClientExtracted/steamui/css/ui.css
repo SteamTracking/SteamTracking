@@ -100858,6 +100858,7 @@ button.TextButton.vpsRh95Uw6Y- .SfTGLuWVGpg- {
   color: #dfe3e6;
   flex-direction: column;
   flex-grow: 1;
+  min-width: 0;
   margin: 8px;
   font-size: 13px;
   display: flex;
@@ -100869,9 +100870,8 @@ button.TextButton.vpsRh95Uw6Y- .SfTGLuWVGpg- {
   overflow: hidden;
 }
 ._2udqjZxUYZ8- .DialogBody .yKYJFdL0w4Q- .wM0VaXxdUwA- {
-  white-space: nowrap;
-  text-overflow: ellipsis;
-  overflow: hidden;
+  white-space: normal;
+  overflow-wrap: anywhere;
 }
 ._2udqjZxUYZ8- .DialogBody .nH9IZR2K0pI- {
   border-left: 3px solid #0000;
@@ -100881,6 +100881,8 @@ button.TextButton.vpsRh95Uw6Y- .SfTGLuWVGpg- {
   display: flex;
 }
 ._2udqjZxUYZ8- .DialogBody .UGR5jENdtJM- {
+  white-space: nowrap;
+  flex-shrink: 0;
   justify-content: right;
   align-items: center;
   margin: 8px;

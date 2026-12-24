@@ -1,4 +1,4 @@
-import { _, _, _ } from "./chunk~3126832f23.js?contenthash=CIgNiYuq";
+import { _, _, _ } from "./chunk~3126832f23.js?contenthash=C3XqriCa";
 function _(_) {
   if (_ === void 0)
     return (console.error(`Cannot GetHostname on empty URL`), ``);

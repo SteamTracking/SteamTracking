@@ -1,4 +1,4 @@
-import { Bn as e, in as t } from "./chunk~3126832f23.js?contenthash=CIgNiYuq";
+import { Bn as e, in as t } from "./chunk~3126832f23.js?contenthash=C3XqriCa";
 function n() {
   return t().languages.map((e) => r(e.strISOCode));
 }

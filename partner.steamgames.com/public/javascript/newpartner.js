@@ -1140,7 +1140,10 @@ function CallAjaxMethodThatContactsThirdPartyService( method )
 				else
 				{
 					waitingDialog.Dismiss();
-					ShowAlertDialog( 'Error', 'An error was encountered while processing your request: ' + response.success );
+					if ( response.success == 20 )
+						ShowAlertDialog( 'Error', 'An error has occurred. Please try again later' );
+					else
+						ShowAlertDialog( 'Error', 'An error was encountered while processing your request: ' + response.success );
 				}
 			}
 		}
@@ -1155,11 +1158,6 @@ function EnterKYCDetails()
 function EnterTaxDetails()
 {
 	CallAjaxMethodThatContactsThirdPartyService( 'ajaxstarttaxidentityworkflow' );
-}
-
-function SumsubOptin()
-{
-	CallAjaxMethodThatContactsThirdPartyService( 'ajaxperformsumsuboptin' );
 }
 
 function Abandon()

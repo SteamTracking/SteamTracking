@@ -1116,7 +1116,6 @@ $ORIGIN
 21CPurchaseLineItemInfo
 21CUtlCStringConversion
 21CreateDirectoryDialog
-22:00:32
 22CFrameEventPerfTracker
 22CJSCallbackFunc_HTMLJS
 22CMsgAckPIDShuttingDown
@@ -1126,6 +1125,7 @@ $ORIGIN
 22CMsgSetPIDShuttingDown
 22CMsgSetTargetFrameRate
 22SerializedOverlayPumps
+23:06:48
 23CActivationCodeItemInfo
 23CMsgBrowserErrorStrings
 23CMsgBrowserFocusChanged
@@ -2266,7 +2266,7 @@ Dari
 Data Exploit
 Debit Card (Nodwin)
 Debug
-Dec 21 2026
+Dec 23 2026
 December
 Deckard
 Default

@@ -195,7 +195,12 @@ function _(_) {
             _(
               `Unable to open a new window. Please allow popups for this site and try again.`,
             )
-          : _(`An error occurred. ` + _(_)?.strErrorMsg);
+          : _(
+              `An error occurred. ` +
+                (_.data?.success == 20
+                  ? `Please try again later.`
+                  : _(_)?.strErrorMsg),
+            );
       } catch (_) {
         _(`An error occurred. ` + _(_)?.strErrorMsg);
       }

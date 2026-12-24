@@ -201,7 +201,12 @@ function N(e) {
             a(
               `Unable to open a new window. Please allow popups for this site and try again.`,
             )
-          : a(`An error occurred. ` + u(e)?.strErrorMsg);
+          : a(
+              `An error occurred. ` +
+                (e.data?.success == 20
+                  ? `Please try again later.`
+                  : u(e)?.strErrorMsg),
+            );
       } catch (e) {
         a(`An error occurred. ` + u(e)?.strErrorMsg);
       }
