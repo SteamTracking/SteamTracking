@@ -18,42 +18,48 @@ import {
   R as g,
   Su as _,
   V as v,
-  dt as y,
-  jt as b,
-  kp as x,
-  z as S,
-  zt as C,
+  Yf as y,
+  dt as b,
+  jt as x,
+  kp as S,
+  z as C,
+  zt as w,
 } from "./main.js";
-function w(e) {
+function T(e) {
   let { eTrustBucket: t } = e;
   return null;
 }
-var T = `xLywNz6knuU-`,
-  E = `nA9MaZPmXRU-`,
-  D = `WS9SvilWIXE-`,
-  O = `aO8lOVQNngE-`,
-  k = `hosEjyB9L6s-`,
-  A = `QTrmbby5x-U-`,
-  j = `U5fa7ynZKdY-`,
-  M = `i-jXCzZsk-I-`,
-  N = `WN24eWEAUSk-`,
-  P = `Dm1bd-TdIjE-`,
-  F = n();
-function I(e) {
-  let { reportedContentID: t } = e;
-  return t ? (0, F.jsx)(z, { ...e }) : (0, F.jsx)(L, {});
+var E = `xLywNz6knuU-`,
+  D = `nA9MaZPmXRU-`,
+  O = `WS9SvilWIXE-`,
+  k = `aO8lOVQNngE-`,
+  A = `hosEjyB9L6s-`,
+  j = `QTrmbby5x-U-`,
+  M = `U5fa7ynZKdY-`,
+  N = `i-jXCzZsk-I-`,
+  P = `WN24eWEAUSk-`,
+  F = `Dm1bd-TdIjE-`,
+  I = `yMtdDuggCPo-`,
+  L = n(),
+  R = 381131603;
+function z(e) {
+  return !!e && new y(e).GetAccountID() === R;
 }
-function L(e) {
-  return (0, F.jsx)(`div`, {
-    children: (0, F.jsxs)(`table`, {
-      className: T,
+function B(e) {
+  let { reportedContentID: t } = e;
+  return t ? (0, L.jsx)(U, { ...e }) : (0, L.jsx)(V, {});
+}
+function V(e) {
+  return (0, L.jsx)(`div`, {
+    children: (0, L.jsxs)(`table`, {
+      className: E,
       children: [
-        (0, F.jsx)(R, {}),
-        (0, F.jsx)(`tbody`, {
-          children: (0, F.jsx)(`tr`, {
-            children: (0, F.jsx)(`td`, {
+        (0, L.jsx)(H, {}),
+        (0, L.jsx)(`tbody`, {
+          children: (0, L.jsx)(`tr`, {
+            children: (0, L.jsx)(`td`, {
               colSpan: 4,
-              children: (0, F.jsx)(b, {
+              children: (0, L.jsx)(x, {
                 size: `2`,
                 children: h.Localize(`#subjectauditlog_noentries`),
               }),
@@ -64,46 +70,46 @@ function L(e) {
     }),
   });
 }
-function R() {
-  return (0, F.jsxs)(F.Fragment, {
+function H() {
+  return (0, L.jsxs)(L.Fragment, {
     children: [
-      (0, F.jsxs)(`colgroup`, {
+      (0, L.jsxs)(`colgroup`, {
         children: [
-          (0, F.jsx)(`col`, { className: E }),
-          (0, F.jsx)(`col`, { className: k }),
-          (0, F.jsx)(`col`, { className: A }),
-          (0, F.jsx)(`col`, {}),
+          (0, L.jsx)(`col`, { className: D }),
+          (0, L.jsx)(`col`, { className: A }),
+          (0, L.jsx)(`col`, { className: j }),
+          (0, L.jsx)(`col`, {}),
         ],
       }),
-      (0, F.jsx)(`thead`, {
-        children: (0, F.jsxs)(`tr`, {
+      (0, L.jsx)(`thead`, {
+        children: (0, L.jsxs)(`tr`, {
           children: [
-            (0, F.jsx)(`th`, {
-              children: (0, F.jsx)(b, {
+            (0, L.jsx)(`th`, {
+              children: (0, L.jsx)(x, {
                 size: `2`,
                 weight: `heavy`,
                 contrast: `description`,
                 children: `Date`,
               }),
             }),
-            (0, F.jsx)(`th`, {
-              children: (0, F.jsx)(b, {
+            (0, L.jsx)(`th`, {
+              children: (0, L.jsx)(x, {
                 size: `2`,
                 weight: `heavy`,
                 contrast: `description`,
                 children: `Actor`,
               }),
             }),
-            (0, F.jsx)(`th`, {
-              children: (0, F.jsx)(b, {
+            (0, L.jsx)(`th`, {
+              children: (0, L.jsx)(x, {
                 size: `2`,
                 weight: `heavy`,
                 contrast: `description`,
                 children: `Action`,
               }),
             }),
-            (0, F.jsx)(`th`, {
-              children: (0, F.jsx)(b, {
+            (0, L.jsx)(`th`, {
+              children: (0, L.jsx)(x, {
                 size: `2`,
                 weight: `heavy`,
                 contrast: `description`,
@@ -116,46 +122,46 @@ function R() {
     ],
   });
 }
-function z(e) {
+function U(e) {
   let t = a(e.reportedContentID),
     n = t?.data?.entries?.length ?? 0,
     r = t.data?.entries ?? [];
   return (
     r.sort((e, t) => t.timestamp - e.timestamp),
-    (0, F.jsx)(`div`, {
+    (0, L.jsx)(`div`, {
       children:
         n > 0 &&
-        (0, F.jsxs)(`table`, {
+        (0, L.jsxs)(`table`, {
           className: `xLywNz6knuU-`,
           children: [
-            (0, F.jsx)(R, {}),
-            (0, F.jsxs)(`tbody`, {
+            (0, L.jsx)(H, {}),
+            (0, L.jsxs)(`tbody`, {
               children: [
                 t === void 0 &&
-                  (0, F.jsx)(`tr`, {
-                    children: (0, F.jsx)(`td`, {
+                  (0, L.jsx)(`tr`, {
+                    children: (0, L.jsx)(`td`, {
                       colSpan: 4,
-                      children: (0, F.jsx)(b, {
+                      children: (0, L.jsx)(x, {
                         size: `2`,
                         children: h.Localize(`#subjectauditlog_noentries`),
                       }),
                     }),
                   }),
                 t &&
-                  (0, F.jsxs)(F.Fragment, {
+                  (0, L.jsxs)(L.Fragment, {
                     children: [
                       t.isLoading &&
-                        (0, F.jsx)(`tr`, {
-                          children: (0, F.jsx)(`td`, {
+                        (0, L.jsx)(`tr`, {
+                          children: (0, L.jsx)(`td`, {
                             colSpan: 4,
-                            children: (0, F.jsx)(u, {}),
+                            children: (0, L.jsx)(u, {}),
                           }),
                         }),
                       t.isError &&
-                        (0, F.jsx)(`tr`, {
-                          children: (0, F.jsx)(`td`, {
+                        (0, L.jsx)(`tr`, {
+                          children: (0, L.jsx)(`td`, {
                             colSpan: 4,
-                            children: (0, F.jsx)(b, {
+                            children: (0, L.jsx)(x, {
                               size: `2`,
                               children: h.Localize(`#subjectauditlog_error`),
                             }),
@@ -163,10 +169,10 @@ function z(e) {
                         }),
                       t.isSuccess &&
                         n === 0 &&
-                        (0, F.jsx)(`tr`, {
-                          children: (0, F.jsx)(`td`, {
+                        (0, L.jsx)(`tr`, {
+                          children: (0, L.jsx)(`td`, {
                             colSpan: 4,
-                            children: (0, F.jsx)(b, {
+                            children: (0, L.jsx)(x, {
                               size: `2`,
                               children: h.Localize(
                                 `#subjectauditlog_noentries`,
@@ -176,7 +182,7 @@ function z(e) {
                         }),
                       t.isSuccess &&
                         n > 0 &&
-                        r.map((e) => (0, F.jsx)(V, { entry: e }, e.timestamp)),
+                        r.map((e) => (0, L.jsx)(K, { entry: e }, e.timestamp)),
                     ],
                   }),
               ],
@@ -186,37 +192,37 @@ function z(e) {
     })
   );
 }
-function B(e) {
+function W(e) {
   let { steamid: t, strPersonaName: n, status: i } = e;
-  return (0, F.jsxs)(F.Fragment, {
+  return (0, L.jsxs)(L.Fragment, {
     children: [
-      (0, F.jsxs)(`div`, {
-        className: M,
+      (0, L.jsxs)(`div`, {
+        className: N,
         children: [
-          (0, F.jsx)(`span`, {
-            className: N,
-            children: (0, F.jsx)(r, {
-              href: `${x.COMMUNITY_BASE_URL}profiles/${t}`,
-              children: (0, F.jsx)(b, {
+          (0, L.jsx)(`span`, {
+            className: P,
+            children: (0, L.jsx)(r, {
+              href: `${S.COMMUNITY_BASE_URL}profiles/${t}`,
+              children: (0, L.jsx)(x, {
                 size: `2`,
                 truncate: !0,
                 title: n,
-                className: P,
+                className: F,
                 children: n,
               }),
             }),
           }),
-          (0, F.jsx)(w, { eTrustBucket: i?.trust_bucket }),
+          (0, L.jsx)(T, { eTrustBucket: i?.trust_bucket }),
         ],
       }),
       !!i?.is_support &&
-        (0, F.jsx)(`span`, {
+        (0, L.jsx)(`span`, {
           className: `yMtdDuggCPo-`,
           title: `Support or Admin account`,
           children: `Mod`,
         }),
       !!i?.is_developer &&
-        (0, F.jsx)(`span`, {
+        (0, L.jsx)(`span`, {
           className: `yMtdDuggCPo-`,
           title: `Partner account for this item's app`,
           children: `Dev`,
@@ -224,51 +230,66 @@ function B(e) {
     ],
   });
 }
-function V(e) {
-  let { entry: t } = e,
-    n = l(t.actor_steamid);
-  if (!n.isSuccess || !n.data) return null;
-  let i = n.data.public_data?.persona_name;
-  return (0, F.jsxs)(`tr`, {
+function G() {
+  return (0, L.jsxs)(L.Fragment, {
     children: [
-      (0, F.jsx)(`td`, {
-        children: (0, F.jsx)(b, {
+      (0, L.jsx)(x, { size: `2`, children: `Automated` }),
+      (0, L.jsx)(`span`, {
+        className: I,
+        title: `Automated system account`,
+        children: `Bot`,
+      }),
+    ],
+  });
+}
+function K(e) {
+  let { entry: t } = e,
+    n = z(t.actor_steamid),
+    i = l(n ? null : t.actor_steamid);
+  if (!n && (!i.isSuccess || !i.data)) return null;
+  let a = i.data?.public_data?.persona_name;
+  return (0, L.jsxs)(`tr`, {
+    children: [
+      (0, L.jsx)(`td`, {
+        children: (0, L.jsx)(x, {
           size: `2`,
-          children: y(t.timestamp, !1, ``),
+          children: b(t.timestamp, !1, ``),
         }),
       }),
-      (0, F.jsx)(`td`, {
-        children: (0, F.jsxs)(`div`, {
-          className: j,
+      (0, L.jsx)(`td`, {
+        children: (0, L.jsxs)(`div`, {
+          className: M,
           children: [
-            (0, F.jsx)(B, {
-              steamid: t.actor_steamid,
-              strPersonaName: i,
-              status: t.actor_account_status,
-            }),
-            (0, F.jsx)(r, {
+            n
+              ? (0, L.jsx)(G, {})
+              : (0, L.jsx)(W, {
+                  steamid: t.actor_steamid,
+                  strPersonaName: a,
+                  status: t.actor_account_status,
+                }),
+            (0, L.jsx)(r, {
               size: `2`,
-              href: `${x.COMMUNITY_BASE_URL}moderation/activity/${t.actor_steamid}`,
+              href: `${S.COMMUNITY_BASE_URL}moderation/activity/${t.actor_steamid}`,
               children: `(activity)`,
             }),
           ],
         }),
       }),
-      (0, F.jsx)(`td`, {
-        children: (0, F.jsxs)(b, {
+      (0, L.jsx)(`td`, {
+        children: (0, L.jsxs)(x, {
           size: `2`,
           children: [
             p(t.action),
             t.automated_action &&
-              (0, F.jsx)(F.Fragment, { children: `\xA0(Automated)` }),
+              (0, L.jsx)(L.Fragment, { children: `\xA0(Automated)` }),
           ],
         }),
       }),
-      (0, F.jsx)(`td`, {
-        children: (0, F.jsx)(b, {
+      (0, L.jsx)(`td`, {
+        children: (0, L.jsx)(x, {
           as: `div`,
           size: `2`,
-          children: (0, F.jsx)(H, {
+          children: (0, L.jsx)(q, {
             eAction: t.action,
             jsonData: t.additional_json_data,
           }),
@@ -277,30 +298,30 @@ function V(e) {
     ],
   });
 }
-function H(e) {
+function q(e) {
   let { eAction: t, jsonData: n } = e,
     r = {};
   n && (r = JSON.parse(n));
   let i = r.report_id
-    ? (0, F.jsxs)(`span`, { children: [`Report ID: `, r.report_id] })
+    ? (0, L.jsxs)(`span`, { children: [`Report ID: `, r.report_id] })
     : null;
   switch (t) {
     case 1:
       return i;
     case 2:
-      return (0, F.jsxs)(F.Fragment, {
+      return (0, L.jsxs)(L.Fragment, {
         children: [
           `Reason: `,
           f(r.reason),
           r.resolution !== 1 &&
             r.resolution !== 14 &&
-            (0, F.jsxs)(F.Fragment, {
-              children: [(0, F.jsx)(`br`, {}), `Resolution: `, v(r.resolution)],
+            (0, L.jsxs)(L.Fragment, {
+              children: [(0, L.jsx)(`br`, {}), `Resolution: `, v(r.resolution)],
             }),
           r.sanctions &&
-            (0, F.jsxs)(F.Fragment, {
+            (0, L.jsxs)(L.Fragment, {
               children: [
-                (0, F.jsx)(`br`, {}),
+                (0, L.jsx)(`br`, {}),
                 `Sanctions: `,
                 r.sanctions.map(g).join(`, `),
               ],
@@ -310,18 +331,18 @@ function H(e) {
     case 4:
       return i;
     case 5:
-      return (0, F.jsx)(F.Fragment, {
+      return (0, L.jsx)(L.Fragment, {
         children: JSON.stringify(r, null, `	`),
       });
     case 6:
-      return (0, F.jsxs)(F.Fragment, { children: [`New level: `, S(r.level)] });
+      return (0, L.jsxs)(L.Fragment, { children: [`New level: `, C(r.level)] });
     case 7:
       return i;
     default:
       return null;
   }
 }
-function U(e) {
+function J(e) {
   let { subject: t } = e,
     n = t && t.reports && t.reports.length > 0,
     r = [...(t?.reports ?? [])].sort(
@@ -329,46 +350,46 @@ function U(e) {
     ),
     i = s(t?.reported_content_id, !0).data?.subject?.reports ?? [],
     a = new Map(i.map((e) => [e.reporter_steamid, e.reporter_account_status]));
-  return (0, F.jsxs)(`table`, {
-    className: T,
+  return (0, L.jsxs)(`table`, {
+    className: E,
     children: [
-      (0, F.jsxs)(`colgroup`, {
+      (0, L.jsxs)(`colgroup`, {
         children: [
-          (0, F.jsx)(`col`, { className: E }),
-          (0, F.jsx)(`col`, { className: D }),
-          (0, F.jsx)(`col`, { className: O }),
-          (0, F.jsx)(`col`, {}),
+          (0, L.jsx)(`col`, { className: D }),
+          (0, L.jsx)(`col`, { className: O }),
+          (0, L.jsx)(`col`, { className: k }),
+          (0, L.jsx)(`col`, {}),
         ],
       }),
-      (0, F.jsx)(`thead`, {
-        children: (0, F.jsxs)(`tr`, {
+      (0, L.jsx)(`thead`, {
+        children: (0, L.jsxs)(`tr`, {
           children: [
-            (0, F.jsx)(`th`, {
-              children: (0, F.jsx)(b, {
+            (0, L.jsx)(`th`, {
+              children: (0, L.jsx)(x, {
                 size: `2`,
                 weight: `heavy`,
                 contrast: `description`,
                 children: `Date`,
               }),
             }),
-            (0, F.jsx)(`th`, {
-              children: (0, F.jsx)(b, {
+            (0, L.jsx)(`th`, {
+              children: (0, L.jsx)(x, {
                 size: `2`,
                 weight: `heavy`,
                 contrast: `description`,
                 children: `Reporter`,
               }),
             }),
-            (0, F.jsx)(`th`, {
-              children: (0, F.jsx)(b, {
+            (0, L.jsx)(`th`, {
+              children: (0, L.jsx)(x, {
                 size: `2`,
                 weight: `heavy`,
                 contrast: `description`,
                 children: `Status`,
               }),
             }),
-            (0, F.jsx)(`th`, {
-              children: (0, F.jsx)(b, {
+            (0, L.jsx)(`th`, {
+              children: (0, L.jsx)(x, {
                 size: `2`,
                 weight: `heavy`,
                 contrast: `description`,
@@ -378,13 +399,13 @@ function U(e) {
           ],
         }),
       }),
-      (0, F.jsxs)(`tbody`, {
+      (0, L.jsxs)(`tbody`, {
         children: [
           !n &&
-            (0, F.jsx)(`tr`, {
-              children: (0, F.jsx)(`td`, {
+            (0, L.jsx)(`tr`, {
+              children: (0, L.jsx)(`td`, {
                 colSpan: 4,
-                children: (0, F.jsx)(b, {
+                children: (0, L.jsx)(x, {
                   size: `2`,
                   children: h.Localize(`#contentreportslist_noreports`),
                 }),
@@ -392,8 +413,8 @@ function U(e) {
             }),
           n &&
             r.map((e) =>
-              (0, F.jsx)(
-                W,
+              (0, L.jsx)(
+                Y,
                 { report: e, reporterStatus: a.get(e.reporter_steamid) },
                 e.report_id,
               ),
@@ -403,99 +424,106 @@ function U(e) {
     ],
   });
 }
-function W(e) {
+function Y(e) {
   let { report: t, reporterStatus: n } = e,
-    r = l(t.reporter_steamid);
-  if (!r.isSuccess || !r.data?.public_data) return null;
-  let i = !!t.time_disputed && t.dispute_resolved === 0,
-    a = t.resolved !== 0 && (!t.time_disputed || t.dispute_resolved !== 0),
-    o = t.time_dispute_resolved !== 0,
-    s = t.resolved === 1,
-    u = r.data.public_data.persona_name;
-  return (0, F.jsxs)(`tr`, {
+    r = z(t.reporter_steamid),
+    i = l(r ? null : t.reporter_steamid);
+  if (!r && !i.data?.public_data) return null;
+  let a = !!t.time_disputed && t.dispute_resolved === 0,
+    o = t.resolved !== 0 && (!t.time_disputed || t.dispute_resolved !== 0),
+    s = t.time_dispute_resolved !== 0,
+    u = t.resolved === 1;
+  return (0, L.jsxs)(`tr`, {
     children: [
-      (0, F.jsx)(`td`, {
-        children: (0, F.jsx)(b, {
+      (0, L.jsx)(`td`, {
+        children: (0, L.jsx)(x, {
           size: `2`,
-          children: y(t.time_reported, !1, ``),
+          children: b(t.time_reported, !1, ``),
         }),
       }),
-      (0, F.jsx)(`td`, {
-        children: (0, F.jsxs)(`div`, {
-          className: j,
+      (0, L.jsx)(`td`, {
+        children: (0, L.jsxs)(`div`, {
+          className: M,
           children: [
-            (0, F.jsx)(`a`, {
-              href: `${x.COMMUNITY_BASE_URL}profiles/${t.reporter_steamid}`,
-              children: (0, F.jsx)(c, {
-                playerLinkDetails: r.data,
-                size: `X-Small`,
-                alt: `Reporter`,
+            r && (0, L.jsx)(G, {}),
+            !r &&
+              i.data &&
+              (0, L.jsxs)(L.Fragment, {
+                children: [
+                  (0, L.jsx)(`a`, {
+                    href: `${S.COMMUNITY_BASE_URL}profiles/${t.reporter_steamid}`,
+                    children: (0, L.jsx)(c, {
+                      playerLinkDetails: i.data,
+                      size: `X-Small`,
+                      alt: `Reporter`,
+                    }),
+                  }),
+                  (0, L.jsx)(W, {
+                    steamid: t.reporter_steamid,
+                    strPersonaName: i.data.public_data?.persona_name,
+                    status: n,
+                  }),
+                ],
               }),
-            }),
-            (0, F.jsx)(B, {
-              steamid: t.reporter_steamid,
-              strPersonaName: u,
-              status: n,
-            }),
           ],
         }),
       }),
-      (0, F.jsx)(`td`, {
-        children: (0, F.jsxs)(b, {
+      (0, L.jsx)(`td`, {
+        children: (0, L.jsxs)(x, {
           as: `div`,
           size: `2`,
           children: [
-            !a &&
-              (0, F.jsx)(`span`, {
+            !o &&
+              (0, L.jsx)(`span`, {
                 children: d.Localize(`#moderation_resolutionstatus_pending`),
               }),
-            s &&
-              !i &&
-              !o &&
-              (0, F.jsx)(`span`, {
+            u &&
+              !a &&
+              !s &&
+              (0, L.jsx)(`span`, {
                 children: h.Localize(
                   `#contentreportslist_acquitted_at`,
-                  y(t.time_resolved, !1, ``),
+                  b(t.time_resolved, !1, ``),
+                ),
+              }),
+            o &&
+              !u &&
+              !a &&
+              !s &&
+              (0, L.jsx)(`span`, {
+                children: h.Localize(
+                  `#contentreportslist_resolved_at`,
+                  b(t.time_resolved, !1, ``),
                 ),
               }),
             a &&
               !s &&
-              !i &&
-              !o &&
-              (0, F.jsx)(`span`, {
-                children: h.Localize(
-                  `#contentreportslist_resolved_at`,
-                  y(t.time_resolved, !1, ``),
-                ),
-              }),
-            i &&
-              !o &&
-              (0, F.jsx)(`span`, {
+              (0, L.jsx)(`span`, {
                 children: h.Localize(
                   `#contentreportslist_disputed_at`,
-                  y(t.time_disputed, !1, ``),
+                  b(t.time_disputed, !1, ``),
                 ),
               }),
-            o &&
-              (0, F.jsx)(`span`, {
+            s &&
+              (0, L.jsx)(`span`, {
                 children: h.Localize(
                   `#contentreportslist_dispute_resolved_at`,
-                  y(t.time_dispute_resolved, !1, ``),
+                  b(t.time_dispute_resolved, !1, ``),
                 ),
               }),
           ],
         }),
       }),
-      (0, F.jsxs)(`td`, {
+      (0, L.jsxs)(`td`, {
         children: [
-          (0, F.jsx)(b, { as: `div`, size: `2`, children: f(t.report_reason) }),
+          (0, L.jsx)(x, { as: `div`, size: `2`, children: f(t.report_reason) }),
           !!t.report_text &&
-            (0, F.jsxs)(b, {
+            (0, L.jsxs)(x, {
               as: `div`,
               size: `2`,
               marginTop: `1`,
               children: [
-                (0, F.jsx)(b, {
+                (0, L.jsx)(x, {
                   size: `1`,
                   weight: `heavy`,
                   contrast: `description`,
@@ -506,12 +534,12 @@ function W(e) {
             }),
           !!t.time_disputed &&
             !!t.dispute_details &&
-            (0, F.jsxs)(b, {
+            (0, L.jsxs)(x, {
               as: `div`,
               size: `2`,
               marginTop: `1`,
               children: [
-                (0, F.jsx)(b, {
+                (0, L.jsx)(x, {
                   size: `1`,
                   weight: `heavy`,
                   contrast: `description`,
@@ -525,54 +553,54 @@ function W(e) {
     ],
   });
 }
-var G = e(t(), 1),
-  K = `cjaqlMfwUaA-`,
-  q = `Ne8mPzs8UgE-`,
-  J = [
+var X = e(t(), 1),
+  Z = `cjaqlMfwUaA-`,
+  Q = `Ne8mPzs8UgE-`,
+  $ = [
     [0, `#moderation_escalationlevel_any`],
     [1, `#moderation_escalationlevel_supervisor`],
     [10, `#moderation_escalationlevel_valve`],
   ];
-function Y(e) {
+function ee(e) {
   return (e?.required_moderator_level ?? 0) < 10;
 }
-function X(e) {
+function te(e) {
   let { reportedContentID: t, onClose: n } = e,
     r = e.eCurrentLevel ?? 0,
-    a = J.filter(([e]) => e > r),
-    [s, c] = (0, G.useState)(10),
+    a = $.filter(([e]) => e > r),
+    [s, c] = (0, X.useState)(10),
     l = o(t),
-    [u, f] = (0, G.useState)(``);
-  return (0, F.jsxs)(_, {
-    className: K,
+    [u, f] = (0, X.useState)(``);
+  return (0, L.jsxs)(_, {
+    className: Z,
     children: [
-      (0, F.jsx)(_, {
+      (0, L.jsx)(_, {
         children: h.Localize(`#moderation_escalation_description`),
       }),
-      (0, F.jsx)(`select`, {
-        className: q,
+      (0, L.jsx)(`select`, {
+        className: Q,
         value: s,
         onChange: (e) => c(parseInt(e.target.value)),
         children: a.map(([e, t]) =>
-          (0, F.jsx)(`option`, { value: e, children: h.Localize(t) }, e),
+          (0, L.jsx)(`option`, { value: e, children: h.Localize(t) }, e),
         ),
       }),
-      (0, F.jsx)(`label`, {
+      (0, L.jsx)(`label`, {
         children: h.Localize(`#moderation_escalation_escalationnote`),
       }),
-      (0, F.jsx)(i, { onTextChange: f, value: u }),
-      (0, F.jsxs)(C, {
+      (0, L.jsx)(i, { onTextChange: f, value: u }),
+      (0, L.jsxs)(w, {
         direction: `row`,
         justify: `end`,
         gap: `2`,
         marginTop: `2`,
         children: [
-          (0, F.jsx)(m, {
+          (0, L.jsx)(m, {
             color: `dull`,
             onClick: n,
             children: d.Localize(`#moderation_cancel`),
           }),
-          (0, F.jsx)(m, {
+          (0, L.jsx)(m, {
             onClick: async () => {
               (await l.mutateAsync({ eNewLevel: s, strNote: u }), n());
             },
@@ -585,4 +613,4 @@ function X(e) {
     ],
   });
 }
-export { U as i, X as n, I as r, Y as t };
+export { J as i, te as n, B as r, ee as t };

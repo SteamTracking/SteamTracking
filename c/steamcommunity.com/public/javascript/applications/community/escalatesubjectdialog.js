@@ -6,7 +6,7 @@ import { _, _, _ } from "./chunk~1e67c3e4e4.js";
 import { _ } from "./chunk~6c2bf73948.js";
 import { _ } from "./chunk~bdc7e21194.js";
 import { _ } from "./chunk~eefd71512b.js";
-import { _, _, _, _, _, _, _, _, _, _, _, _, _ } from "./main.js";
+import { _, _, _, _, _, _, _, _, _, _, _, _, _, _ } from "./main.js";
 function _(_) {
   let { eTrustBucket: _ } = _;
   return null;
@@ -21,7 +21,12 @@ var _ = `xLywNz6knuU-`,
   _ = `i-jXCzZsk-I-`,
   _ = `WN24eWEAUSk-`,
   _ = `Dm1bd-TdIjE-`,
-  _ = _();
+  _ = `yMtdDuggCPo-`,
+  _ = _(),
+  _ = 381131603;
+function _(_) {
+  return !!_ && new _(_).GetAccountID() === _;
+}
 function _(_) {
   let { reportedContentID: _ } = _;
   return _
@@ -227,11 +232,27 @@ function _(_) {
     ],
   });
 }
+function _() {
+  return (0, _.jsxs)(_.Fragment, {
+    children: [
+      (0, _.jsx)(_, {
+        size: `2`,
+        children: `Automated`,
+      }),
+      (0, _.jsx)(`span`, {
+        className: _,
+        title: `Automated system account`,
+        children: `Bot`,
+      }),
+    ],
+  });
+}
 function _(_) {
   let { entry: _ } = _,
-    _ = _(_.actor_steamid);
-  if (!_.isSuccess || !_.data) return null;
-  let _ = _.data.public_data?.persona_name;
+    _ = _(_.actor_steamid),
+    _ = _(_ ? null : _.actor_steamid);
+  if (!_ && (!_.isSuccess || !_.data)) return null;
+  let _ = _.data?.public_data?.persona_name;
   return (0, _.jsxs)(`tr`, {
     children: [
       (0, _.jsx)(`td`, {
@@ -244,11 +265,13 @@ function _(_) {
         children: (0, _.jsxs)(`div`, {
           className: _,
           children: [
-            (0, _.jsx)(_, {
-              steamid: _.actor_steamid,
-              strPersonaName: _,
-              status: _.actor_account_status,
-            }),
+            _
+              ? (0, _.jsx)(_, {})
+              : (0, _.jsx)(_, {
+                  steamid: _.actor_steamid,
+                  strPersonaName: _,
+                  status: _.actor_account_status,
+                }),
             (0, _.jsx)(_, {
               size: `2`,
               href: `${_.COMMUNITY_BASE_URL}moderation/activity/${_.actor_steamid}`,
@@ -423,13 +446,13 @@ function _(_) {
 }
 function _(_) {
   let { report: _, reporterStatus: _ } = _,
-    _ = _(_.reporter_steamid);
-  if (!_.isSuccess || !_.data?.public_data) return null;
+    _ = _(_.reporter_steamid),
+    _ = _(_ ? null : _.reporter_steamid);
+  if (!_ && !_.data?.public_data) return null;
   let _ = !!_.time_disputed && _.dispute_resolved === 0,
     _ = _.resolved !== 0 && (!_.time_disputed || _.dispute_resolved !== 0),
     _ = _.time_dispute_resolved !== 0,
-    _ = _.resolved === 1,
-    _ = _.data.public_data.persona_name;
+    _ = _.resolved === 1;
   return (0, _.jsxs)(`tr`, {
     children: [
       (0, _.jsx)(`td`, {
@@ -442,19 +465,26 @@ function _(_) {
         children: (0, _.jsxs)(`div`, {
           className: _,
           children: [
-            (0, _.jsx)(`a`, {
-              href: `${_.COMMUNITY_BASE_URL}profiles/${_.reporter_steamid}`,
-              children: (0, _.jsx)(_, {
-                playerLinkDetails: _.data,
-                size: `X-Small`,
-                alt: `Reporter`,
+            _ && (0, _.jsx)(_, {}),
+            !_ &&
+              _.data &&
+              (0, _.jsxs)(_.Fragment, {
+                children: [
+                  (0, _.jsx)(`a`, {
+                    href: `${_.COMMUNITY_BASE_URL}profiles/${_.reporter_steamid}`,
+                    children: (0, _.jsx)(_, {
+                      playerLinkDetails: _.data,
+                      size: `X-Small`,
+                      alt: `Reporter`,
+                    }),
+                  }),
+                  (0, _.jsx)(_, {
+                    steamid: _.reporter_steamid,
+                    strPersonaName: _.data.public_data?.persona_name,
+                    status: _,
+                  }),
+                ],
               }),
-            }),
-            (0, _.jsx)(_, {
-              steamid: _.reporter_steamid,
-              strPersonaName: _,
-              status: _,
-            }),
           ],
         }),
       }),
