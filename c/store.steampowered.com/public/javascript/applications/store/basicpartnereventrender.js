@@ -286,6 +286,7 @@ import {
   _,
   _,
   _,
+  _,
 } from "./main.js";
 import { _, _ } from "./chunk~437071091c.js";
 import { _ } from "./chunk~dfd7856dfa.js";
@@ -5505,6 +5506,75 @@ var _ = `ilr1AjdCJXo-`,
   _ = `ycbLF-HTlIE-`,
   _ = `iYxHUHZvg5o-`,
   _ = `_15SY61ywDwg-`,
+  _ = {};
+((_.arabic = () =>
+  _(() => import(`./chunk~7137878921.js`), [], import.meta.url)),
+  (_.brazilian = () =>
+    _(() => import(`./chunk~ec0bf66fc5.js`), [], import.meta.url)),
+  (_.bulgarian = () =>
+    _(() => import(`./chunk~87e7c80d38.js`), [], import.meta.url)),
+  (_.czech = () =>
+    _(() => import(`./chunk~5697413339.js`), [], import.meta.url)),
+  (_.danish = () =>
+    _(() => import(`./chunk~869b37c52c.js`), [], import.meta.url)),
+  (_.dutch = () =>
+    _(() => import(`./chunk~701d1cf6c3.js`), [], import.meta.url)),
+  (_.english = () =>
+    _(() => import(`./chunk~c62c3b7e87.js`), [], import.meta.url)),
+  (_.finnish = () =>
+    _(() => import(`./chunk~6078ad2d77.js`), [], import.meta.url)),
+  (_.french = () =>
+    _(() => import(`./chunk~75e6b04b9d.js`), [], import.meta.url)),
+  (_.german = () =>
+    _(() => import(`./chunk~7ff789eb7b.js`), [], import.meta.url)),
+  (_.greek = () =>
+    _(() => import(`./chunk~6da64f2d14.js`), [], import.meta.url)),
+  (_.hungarian = () =>
+    _(() => import(`./chunk~6d5da1ba77.js`), [], import.meta.url)),
+  (_.indonesian = () =>
+    _(() => import(`./chunk~c2fba68650.js`), [], import.meta.url)),
+  (_.italian = () =>
+    _(() => import(`./chunk~3c87b65279.js`), [], import.meta.url)),
+  (_.japanese = () =>
+    _(() => import(`./chunk~702ec1f63d.js`), [], import.meta.url)),
+  (_.koreana = () =>
+    _(() => import(`./chunk~317138624f.js`), [], import.meta.url)),
+  (_.latam = () =>
+    _(() => import(`./chunk~5fe37134e0.js`), [], import.meta.url)),
+  (_.malay = () =>
+    _(() => import(`./chunk~f90fa5476d.js`), [], import.meta.url)),
+  (_.norwegian = () =>
+    _(() => import(`./chunk~fafe407755.js`), [], import.meta.url)),
+  (_.polish = () =>
+    _(() => import(`./chunk~bcd4efa291.js`), [], import.meta.url)),
+  (_.portuguese = () =>
+    _(() => import(`./chunk~f70f31e1f6.js`), [], import.meta.url)),
+  (_.romanian = () =>
+    _(() => import(`./chunk~0f020f1c77.js`), [], import.meta.url)),
+  (_.russian = () =>
+    _(() => import(`./chunk~3a7c7e81e2.js`), [], import.meta.url)),
+  (_.sc_schinese = () =>
+    _(() => import(`./chunk~bcf58251b8.js`), [], import.meta.url)),
+  (_.schinese = () =>
+    _(() => import(`./chunk~18c2f24895.js`), [], import.meta.url)),
+  (_.spanish = () =>
+    _(() => import(`./chunk~e9df4c66ff.js`), [], import.meta.url)),
+  (_.swedish = () =>
+    _(() => import(`./chunk~20504d3d50.js`), [], import.meta.url)),
+  (_.tchinese = () =>
+    _(() => import(`./chunk~d0b607e9e3.js`), [], import.meta.url)),
+  (_.thai = () =>
+    _(() => import(`./chunk~b88fd0da07.js`), [], import.meta.url)),
+  (_.turkish = () =>
+    _(() => import(`./chunk~370ca0583d.js`), [], import.meta.url)),
+  (_.ukrainian = () =>
+    _(() => import(`./chunk~8f7b9b0a5c.js`), [], import.meta.url)),
+  (_.vietnamese = () =>
+    _(() => import(`./chunk~54650c9161.js`), [], import.meta.url)));
+async function _(_) {
+  if (_[_]) return await _[_]();
+}
+var _ = _(_),
   _ = _.createContext(void 0);
 function _(_) {
   return (0, _.jsx)(_.Provider, {
@@ -5580,7 +5650,9 @@ function _() {
   });
 }
 function _(_) {
-  let { elDialogElement: _, fnShowLogonDialog: _ } = _(),
+  let { elDialogElement: _, fnShowLogonDialog: _ } = _(
+      _.Localize(`#Steamawards_Voting_Action_Login`),
+    ),
     [_, _, _] = _();
   return {
     elDialogElement: (0, _.jsxs)(_.Fragment, {

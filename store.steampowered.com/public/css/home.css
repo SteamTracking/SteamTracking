@@ -881,7 +881,7 @@ html.GamepadMode .home_steamawards_autoadvance {
 	display: block;
 	width: 100%;
 	height: auto;
-	aspect-ratio: 460 / 215;
+	aspect-ratio: 616 / 353;
 	object-fit: cover;
 	box-sizing: border-box;
 	border-block: 2px solid var( --winner-edge );
