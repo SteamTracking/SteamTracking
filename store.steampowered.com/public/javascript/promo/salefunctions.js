@@ -219,11 +219,14 @@ function HomeSaleSteamAwardWinnerCard( winner )
 	$Category.append( $J( '<div/>', { 'class': 'winner_category_title' } ).text( def.localization.title ) );
 	$Cap.append( $Category );
 
-	$Cap.append( $J( '<img/>', { 'class': 'winner_capsule', 'src': rgItemData.main_capsule, 'alt': '' } ) );
+	$Cap.append( $J( '<div/>', { 'class': 'winner_capsule capsule_image_ctn' } ).append( $J( '<img/>', { 'class': 'sale_capsule_image', 'src': rgItemData.main_capsule, 'alt': '' } ) ) );
 
 	let $Footer = $J( '<div/>', { 'class': 'winner_footer' } );
 	$Footer.append( $J( rgItemData.discount_block ).addClass( 'discount_block_inline' ) );
 	$Cap.append( $Footer );
+
+	GStoreItemData.BindHoverEvents( $Cap, def.winner_appid );
+	GHomepage.AddHoverEffectToCapsule( $Cap, rgItemData );
 
 	return $Cap;
 }

@@ -785,7 +785,7 @@ html.GamepadMode .home_steamawards_autoadvance {
 	--row-gap: 16px;
 	display: grid;
 	grid-auto-flow: column;
-	grid-auto-columns: calc( ( 100% - 4 * var( --row-gap ) ) / 5 );
+	grid-auto-columns: calc( ( 100% - 3 * var( --row-gap ) ) / 4 );
 	gap: var( --row-gap );
 	margin: -4px -10px -10px -4px;
 	padding: 4px 10px 10px 4px;
@@ -877,14 +877,19 @@ html.GamepadMode .home_steamawards_autoadvance {
 	text-shadow: 1px 1px 0 var( --winner-edge );
 }
 
-.winner_capsule {
-	display: block;
+/* Below .hero_click_overlay, so the art stays clickable */
+.winner_ctn .winner_capsule {
+	z-index: 0;
+	overflow: hidden;
+}
+.winner_capsule .sale_capsule_image {
 	width: 100%;
 	height: auto;
 	aspect-ratio: 616 / 353;
 	object-fit: cover;
-	box-sizing: border-box;
-	border-block: 2px solid var( --winner-edge );
+}
+.winner_capsule .sale_capsule_video {
+	object-fit: cover;
 }
 
 .winner_footer {
@@ -903,13 +908,6 @@ html.GamepadMode .home_steamawards_autoadvance {
 .winner_ctn[data-category="GOTY"] .winner_category_title {
 	color: #ffd979;
 	text-shadow: 1px 1px 0 #4e1139;
-}
-
-@media screen and ( max-width: 1200px )
-{
-	html.responsive .home_steamawards_row {
-		grid-auto-columns: calc( ( 100% - 3 * var( --row-gap ) ) / 4 );
-	}
 }
 
 @media screen and ( max-width: 910px )
